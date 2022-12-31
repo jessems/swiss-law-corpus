@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/194089/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7568"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ VI A/2/1
 Gesetz über den Finanzausgleich zwischen dem Kanton
 und den Gemeinden *
 (Finanzausgleichsgesetz, FAG)
-Vom 2. Mai 2010 (Stand 1. Januar 2020)
+
+Vom 2. Mai 2010 (Stand 1. Januar 2023)
 
 Die Landsgemeinde,
 gestützt auf Artikel 55a der Verfassung des Kantons Glarus1), *
@@ -23,6 +24,8 @@ erlässt:
 Art. 1
 
 Zweck
+
+1
 
 Der Finanzausgleich bezweckt
 a.
@@ -35,25 +38,25 @@ d.
 eine Verringerung der Unterschiede der Steuerbelastung unter den
 Gemeinden.
 2
-Der Regierungsrat legt dem Landrat im Rahmen des Amtsberichts Rechenschaft über die Wirkungen und die Zweckerreichung des Finanzausgleichs
-ab.
-1
-
+Der Regierungsrat legt dem Landrat im Rahmen des Tätigkeitsberichts Rechenschaft über die Wirkungen und die Zweckerreichung des Finanzausgleichs ab. *
 Art. 2
 
 Elemente
+
+1
 
 Der Finanzausgleich umfasst
 a.
 den Ressourcenausgleich und
 b.
 den Lastenausgleich.
-1
 
 2. Ressourcenausgleich
 Art. 3
 
 Grundsatz
+
+1
 
 Der Ressourcenausgleich mildert die Unterschiede in der Steuerkraft und
 in der Steuerbelastung unter den Gemeinden. *
@@ -63,8 +66,6 @@ Gemeinden bemessen. Er beträgt maximal 500 000 Franken. *
 3
 Liegt das Ressourcenpotenzial pro Einwohner einer Gemeinde über dem
 kantonalen Durchschnitt, so ist sie ausgleichspflichtig. Liegt das Ressourcenpotenzial pro Einwohner einer Gemeinde unter dem kantonalen Durchschnitt, so ist sie ausgleichsberechtigt. *
-1
-
 1)
 
 GS I A/1/1
@@ -78,6 +79,8 @@ Art. 4
 
 Ressourcenpotenzial und Ressourcenindex
 
+1
+
 Zur Feststellung der Unterschiede in der finanziellen Leistungsfähigkeit der
 Gemeinden wird ein Ressourcenpotenzial pro Einwohner berechnet.
 2
@@ -88,8 +91,6 @@ Einwohner der Gemeinde dividiert. *
 3
 Der Ressourcenindex bildet das Ressourcenpotenzial jeder Gemeinde im
 Verhältnis zum kantonalen Durchschnitt ab.
-1
-
 Art. 5 *
 
 ……
@@ -97,6 +98,8 @@ Art. 5 *
 Art. 6
 
 Berechnung des Ressourcenausgleichs
+
+1
 
 Der Ressourcenausgleich reduziert die Differenz des Ressourcenpotenzials
 pro Einwohner einer Gemeinde zum kantonalen Durchschnitt um 20 Prozent,
@@ -108,8 +111,6 @@ durchschnittlichen, gewichteten Gemeindesteuerfuss. Dieses Ergebnis wird
 durch 100 geteilt. *
 3
 Liegt der Ausgleichsbeitrag über 500 000 Franken, wird er auf diesen Beitrag gekürzt. Die Kürzung der einzelnen Ausgleichsbeiträge erfolgt im Verhältnis der gemäss Absatz 2 berechneten Ausgleichsbeiträge. *
-1
-
 Art. 7 *
 
 ……
@@ -119,10 +120,11 @@ Art. 8
 
 Grundsatz
 
-Der Kanton gewährt den Gemeinden, die durch spezifische und nicht beeinflussbare Verhältnisse übermässig belastet sind, einen finanziellen Ausgleich.
 1
 
+Der Kanton gewährt den Gemeinden, die durch spezifische und nicht beeinflussbare Verhältnisse übermässig belastet sind, einen finanziellen Ausgleich.
 Art. 9
+1
 
 Kriterien für den Lastenausgleich
 
@@ -131,8 +133,6 @@ a. *
 Alpen;
 b. *
 Wald;
-1
-
 2
 
 VI A/2/1
@@ -158,6 +158,8 @@ insbesondere das Verhältnis der Dotation anpassen.
 
 3a. Härteausgleich *
 Art. 10a * Härteausgleich
+1
+
 Der Kanton gewährt der Gemeinde Glarus Süd einen Härteausgleich von
 4 Millionen Franken.
 2
@@ -179,7 +181,6 @@ im Jahr 2023:
 250 000 Fr.
 3
 Er wird aus den Steuerreserven finanziert.
-1
 
 4. Berechnungsgrundlagen und Auszahlung der
 Ausgleichsbeiträge
@@ -187,19 +188,20 @@ Art. 11
 
 Berechnungsgrundlagen
 
-Die Finanzausgleichsleistungen werden jährlich aufgrund der neusten statistischen Grundlagen errechnet, die zum Zeitpunkt der Beitragsberechnung
-verfügbar sind.
 1
 
+Die Finanzausgleichsleistungen werden jährlich aufgrund der neusten statistischen Grundlagen errechnet, die zum Zeitpunkt der Beitragsberechnung
+verfügbar sind.
 Art. 12
 
 Berechnung und Auszahlung der Ausgleichsbeiträge
+
+1
 
 Die Berechnungen des Ressourcen- und des Lastenausgleichs erfolgen im
 Zusammenhang mit der vorletzten Steuerabrechnung. *
 2
 Die entsprechenden Gutschriften respektive Belastungen erfolgen zusammen mit der Schlusszahlung der Steuerguthaben der Gemeinden.
-1
 
 3
 
@@ -211,6 +213,8 @@ Die Ausgleichsbeiträge werden den Gemeinden ohne Zweckbindung ausgerichtet. *
 Art. 13
 
 Übergangsregelung
+
+1
 
 Die zur Abrechnung gelangenden Steuererträge 2011 werden aufgeteilt in
 Steuererträge des laufenden Jahres 2011 und in Steuererträge der Vorjahre.
@@ -226,9 +230,9 @@ Berichtigung des Ressourcen- und Lastenausgleichs, kann der Landrat die
 notwendigen Korrekturen vorläufig vornehmen; solche vorläufigen Anpassungen sind der Landsgemeinde zur definitiven Beschlussfassung vorzulegen.
 5
 Diese Regelung gilt bis und mit 2014.
+Art. 13a * Übergangsbestimmung zur Änderung vom 5. Mai 2019
 1
 
-Art. 13a * Übergangsbestimmung zur Änderung vom 5. Mai 2019
 Der Kanton gewährt den ressourcenschwachen Gemeinden in Zusammenhang mit der kantonalen Umsetzung des Bundesgesetzes über die
 Steuerreform und die AHV-Finanzierung (STAF) in den Jahren 2020–2023
 einen jährlichen Ausgleichsbeitrag von 1,2 Millionen Franken. Sind zwei
@@ -244,7 +248,6 @@ um 40 Prozent.
 Der Regierungsrat erstattet dem Landrat bis spätestens Dezember 2022
 Bericht über die Auswirkungen der Umsetzung des Bundesgesetzes über
 die Steuerreform und die AHV-Finanzierung (STAF) im Kanton Glarus. Er be antragt allenfalls unbefristete Ausgleichsmassnahmen.
-1
 
 4
 
@@ -253,10 +256,10 @@ Art. 14
 
 Anpassung des Verordnungsrechts
 
-Der Landrat und der Regierungsrat nehmen die Anpassungen ihrer Erlasse
-an dieses Gesetz vor.
 1
 
+Der Landrat und der Regierungsrat nehmen die Anpassungen ihrer Erlasse
+an dieses Gesetz vor.
 Art. 15
 1
 
@@ -475,6 +478,16 @@ eingefügt
 
 SBE 2019 23
 
+05.09.2021
+
+01.01.2023
+
+Art. 1 Abs. 2
+
+geändert
+
+SBE 2022 47
+
 6
 
 VI A/2/1
@@ -509,6 +522,16 @@ Ingress
 geändert
 
 SBE 2018 24
+
+Art. 1 Abs. 2
+
+05.09.2021
+
+01.01.2023
+
+geändert
+
+SBE 2022 47
 
 Art. 3 Abs. 1
 
