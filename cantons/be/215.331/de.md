@@ -3,375 +3,194 @@ jurisdiction: "BE"
 number: "215.331"
 title: "Verordnung über das Seybuch"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/120806/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21861"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über das Seybuch (SeyV)
 
-215.331
-
-Verordnung
-über das Seybuch (SeyV)
-vom 20.11.2002 (Stand 01.11.2010)
+vom 20.11.2002 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 104 Absatz 2 des Gesetzes vom 28. Mai 1911 betreffend die
-Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB 1)),
+
+gestützt auf Artikel 104 Absatz 2 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB[^1]),
+
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
 
-1 Einrichtung
-Art. 1
-Grundsatz
-1
-Die Grundbuchämter führen ein Seybuch für jede Alp, die einer Korporation
-im Sinne von Artikel 20 EG ZGB 2)gehört und in Kuhrechte eingeteilt ist, die
-selbständige Objekte des Verkehrs bilden (Art. 104 EG ZGB). Liegt die Alp in
-verschiedenen Grundbuchregionen, wird das Seybuch vom Grundbuchamt der
-Verwaltungsregion geführt, in der sich der nach dem amtlichen Wert wertvollere
-Teil befindet. *
-2
+# 1 Einrichtung
 
-Auf den für die Alp vorhandenen Grundbuchblättern ist in der Grundstückbeschreibung zu vermerken, dass für die Alp ein Seybuch besteht.
-Art. 2
-Form und Inhalt
-1
-Das Seybuch kann in Buchform, auf losen Blättern oder mittels elektronischer
-Datenverarbeitung geführt werden. Die Führung auf losen Blättern oder mit
-elektronischer Datenverarbeitung kann sich auf die Seykontrolle beschränken.
-Die Übersicht kann im Feld Bemerkungen des Alpgrundstücks geführt werden.
-2
+###### Art. 1 Grundsatz
 
-a
-b
-1)
+<sup>1</sup> Die Grundbuchämter führen ein Seybuch für jede Alp, die einer Korporation im Sinne von Artikel 20 EG ZGB [^2]gehört und in Kuhrechte eingeteilt ist, die selbständige Objekte des Verkehrs bilden (Art. 104 EG ZGB). Liegt die Alp in verschiedenen Grundbuchregionen, wird das Seybuch vom Grundbuchamt der Verwaltungsregion geführt, in der sich der nach dem amtlichen Wert wertvollere Teil befindet. \*
 
-Das Seybuch hat zu enthalten
-eine Übersicht mit dem Namen der Korporation, dem Namen der Alp, der
-Angabe der für die Alp bestehenden Grundbuchblätter, der Gesamtzahl
-der Kuhrechte und Veränderungen an derselben,
-Statuten, Reglemente etc. im Original oder als beglaubigte Abschrift,
+<sup>2</sup> Auf den für die Alp vorhandenen Grundbuchblättern ist in der Grundstückbeschreibung zu vermerken, dass für die Alp ein Seybuch besteht.
 
-BSG 211.1
-BSG 211.1
-* Änderungstabellen am Schluss des Erlasses
-03-3
-2)
+###### Art. 2 Form und Inhalt
 
-215.331
+<sup>1</sup> Das Seybuch kann in Buchform, auf losen Blättern oder mittels elektronischer Datenverarbeitung geführt werden. Die Führung auf losen Blättern oder mit elektronischer Datenverarbeitung kann sich auf die Seykontrolle beschränken. Die Übersicht kann im Feld Bemerkungen des Alpgrundstücks geführt werden.
 
-2
+<sup>2</sup> Das Seybuch hat zu enthalten
 
-c
+- a eine Übersicht mit dem Namen der Korporation, dem Namen der Alp, der Angabe der für die Alp bestehenden Grundbuchblätter, der Gesamtzahl der Kuhrechte und Veränderungen an derselben,
+- b Statuten, Reglemente etc. im Original oder als beglaubigte Abschrift,
+- c die erforderlichen technischen Mittel zur Darstellung der Rechtsverhältnisse an den Kuhrechten (Seykontrolle) und
+- d ein alphabetisches Namensverzeichnis.
 
-die erforderlichen technischen Mittel zur Darstellung der Rechtsverhältnisse an den Kuhrechten (Seykontrolle) und
-d
-ein alphabetisches Namensverzeichnis.
-3
-Das alphabetische Namensverzeichnis gemäss Absatz 2 Buchstabe d kann
-auch ins Eigentümerregister des Grundbuches integriert werden.
+<sup>3</sup> Das alphabetische Namensverzeichnis gemäss Absatz 2 Buchstabe d kann auch ins Eigentümerregister des Grundbuches integriert werden.
 
-2 Führung
-Art. 3
-Anwendbares Recht
-1
-Auf die Führung des Seybuchs finden, soweit diese Verordnung keine Regel
-enthält, die Vorschriften über die Grundbuchführung Anwendung.
-Art. 4
-Seykontrolle
-1
-Die Seykontrolle wird nach dem Personalfoliensystem geführt.
-2
+# 2 Führung
 
-Jede und jeder Alpberechtigte erhält darin ein eigenes Folio. Auf dem Folio
-werden in besonderen Kolumnen die Angaben über das Eigentum und die Verpfändung sowie über eine allfällige Nutzniessung geführt.
-3
+###### Art. 3 Anwendbares Recht
 
-Eine mit elektronischer Datenverarbeitung geführte Seykontrolle stellt die dafür notwendigen Felder in geeigneter Weise zur Verfügung.
-4
+<sup>1</sup> Auf die Führung des Seybuchs finden, soweit diese Verordnung keine Regel enthält, die Vorschriften über die Grundbuchführung Anwendung.
 
-Für die Führung mit elektronischer Datenverarbeitung kann das Personalfoliensystem durchbrochen werden und es können weitere Folios für dieselbe berechtigte Person eröffnet werden, wenn eine Nutzniessung oder ein Grundpfandrecht nicht alle Kuhrechte des Folios belasten.
-Art. 5
-Eintragungen
-1
-Im Seybuch sind alle Rechtsgeschäfte einzutragen, die den Erwerb von Kuhrechten oder von dinglichen Rechten daran betreffen.
-Art. 6
-Unzulässige Eintragungen
-1
-Der Erwerb oder die Verpfändung von weniger als einem Viertel Kuhrecht ist
-nicht eintragungsfähig. Andere Bruchteile als Viertel oder ein Mehrfaches davon sind unzulässig.
-2
+###### Art. 4 Seykontrolle
 
-Der rechtsgeschäftliche Erwerb zu Miteigentum ist nicht zulässig.
+<sup>1</sup> Die Seykontrolle wird nach dem Personalfoliensystem geführt.
 
-3
+<sup>2</sup> Jede und jeder Alpberechtigte erhält darin ein eigenes Folio. Auf dem Folio werden in besonderen Kolumnen die Angaben über das Eigentum und die Verpfändung sowie über eine allfällige Nutzniessung geführt.
 
-Verfügungen über Geiss- oder Schafrechte sind nicht eintragungsfähig.
+<sup>3</sup> Eine mit elektronischer Datenverarbeitung geführte Seykontrolle stellt die dafür notwendigen Felder in geeigneter Weise zur Verfügung.
 
-3
+<sup>4</sup> Für die Führung mit elektronischer Datenverarbeitung kann das Personalfoliensystem durchbrochen werden und es können weitere Folios für dieselbe berechtigte Person eröffnet werden, wenn eine Nutzniessung oder ein Grundpfandrecht nicht alle Kuhrechte des Folios belasten.
 
-215.331
+###### Art. 5 Eintragungen
 
-Art. 7
+<sup>1</sup> Im Seybuch sind alle Rechtsgeschäfte einzutragen, die den Erwerb von Kuhrechten oder von dinglichen Rechten daran betreffen.
 
-Inhalt der Eintragung
-1. Eigentum
-1
-Jede Mutation ist in der entsprechenden Kolumne bei der veräussernden Person als Abgang und bei der erwerbenden Person als Zuwachs einzutragen.
-Der Totalbestand der Rechte der berechtigten Person ist nachzuführen.
-2
+###### Art. 6 Unzulässige Eintragungen
 
-Bei Führung des Seybuchs mit elektronischer Datenverarbeitung kann diese
-Bestandesrechnung als Zusatz zu den Erwerbtiteln geführt werden.
-Art. 8
-2. Nutzniessung, Verpfändung
-1
-Alle Kuhrechte einer Anteilhaberin oder eines Anteilhabers müssen bei Neuerrichtung von Pfandrechten gemeinsam verpfändet werden. Ausnahmsweise
-können hinzuerworbene Kuhrechte allein verpfändet werden, wenn es sich um
-ein gesetzliches Pfandrecht handelt.
-2
+<sup>1</sup> Der Erwerb oder die Verpfändung von weniger als einem Viertel Kuhrecht ist nicht eintragungsfähig. Andere Bruchteile als Viertel oder ein Mehrfaches davon sind unzulässig.
 
-Das Alpgrundstück kann nicht mehr mit Grundpfandrechten oder Grundlasten
-belastet werden, wenn Grundpfandrechte an den Kuhrechten bestehen, es sei
-denn, sämtliche Gläubigerinnen und Gläubiger der Pfandrechte an den Kuhrechten stimmten schriftlich zu. Für andere Belastungen des Alpgrundstücks ist
-diese Zustimmung nicht erforderlich.
-3
+<sup>2</sup> Der rechtsgeschäftliche Erwerb zu Miteigentum ist nicht zulässig.
 
-Bei Pfandrechtseinträgen oder einer Nutzniessung, die nicht alle auf einem
-Blatt eingetragenen Rechte umfassen, ist durch Angabe der Anzahl betroffener
-Rechte auf diesen Umstand hinzuweisen.
-4
+<sup>3</sup> Verfügungen über Geiss- oder Schafrechte sind nicht eintragungsfähig.
 
-Im elektronisch geführten Seybuch müssen mehrere Folios angelegt werden,
-so dass pro Folio nur eine einheitliche Verpfändung oder Belastung mit einer
-Nutzniessung besteht.
+###### Art. 7 Inhalt der Eintragung 1. Eigentum
 
-3 Anlage
-Art. 9
-Grundsatz
-1
-Die Anlage des Seybuches erfolgt durch die Grundbuchverwalterin oder den
-Grundbuchverwalter.
-Art. 10
-Mitwirkung der Korporationen
-1
-Der Vorstand der Alpkorporation ist verpflichtet, der Grundbuchverwalterin
-oder dem Grundbuchverwalter alle notwendigen Angaben zu machen und die
-erforderlichen Akten zur Verfügung zu stellen.
+<sup>1</sup> Jede Mutation ist in der entsprechenden Kolumne bei der veräussernden Person als Abgang und bei der erwerbenden Person als Zuwachs einzutragen. Der Totalbestand der Rechte der berechtigten Person ist nachzuführen.
 
-215.331
+<sup>2</sup> Bei Führung des Seybuchs mit elektronischer Datenverarbeitung kann diese Bestandesrechnung als Zusatz zu den Erwerbtiteln geführt werden.
 
-4
+###### Art. 8 2. Nutzniessung, Verpfändung
 
-Art. 11
+<sup>1</sup> Alle Kuhrechte einer Anteilhaberin oder eines Anteilhabers müssen bei Neuerrichtung von Pfandrechten gemeinsam verpfändet werden. Ausnahmsweise können hinzuerworbene Kuhrechte allein verpfändet werden, wenn es sich um ein gesetzliches Pfandrecht handelt.
 
-Erste Anlage
-1. Verfahren
-1
-Ist für eine Alp kein gesetzliches Seybuch vorhanden, so hat die Grundbuchverwalterin oder der Grundbuchverwalter von Amtes wegen alle Erhebungen
-zu machen, die für die Anlage erforderlich sind. Sie oder er stützt sich dabei
-insbesondere auf die Grundbucheintragungen, vorhandene Bergbücher und Titel.
-Art. 12
-2. Auflage
-1
-Nach erfolgter Anlage ist das Seybuch während 30 Tagen auf dem Grundbuchamt öffentlich aufzulegen. Diese Auflage ist durch zweimalige Veröffentlichung im Amtsblatt und im amtlichen Anzeiger bekannt zu machen. Der Bekanntmachung ist der Hinweis auf das Recht zur Einsprache beizufügen. *
-2
+<sup>2</sup> Das Alpgrundstück kann nicht mehr mit Grundpfandrechten oder Grundlasten belastet werden, wenn Grundpfandrechte an den Kuhrechten bestehen, es sei denn, sämtliche Gläubigerinnen und Gläubiger der Pfandrechte an den Kuhrechten stimmten schriftlich zu. Für andere Belastungen des Alpgrundstücks ist diese Zustimmung nicht erforderlich.
 
-Einsprachen sind innert 30 Tagen seit Erscheinen der zweiten Veröffentlichung schriftlich und begründet beim Grundbuchamt einzureichen. *
-Art. 13
-3. Streitigkeiten
-1
-Die Grundbuchverwalterin oder der Grundbuchverwalter versucht, die eingelangten Einsprachen auf gütlichem Weg zu erledigen. Gelingt dies nicht, so trifft
-sie oder er eine Verfügung und setzt die Beteiligten davon in Kenntnis.
-2
+<sup>3</sup> Bei Pfandrechtseinträgen oder einer Nutzniessung, die nicht alle auf einem Blatt eingetragenen Rechte umfassen, ist durch Angabe der Anzahl betroffener Rechte auf diesen Umstand hinzuweisen.
 
-Diese Verfügung kann nach den Bestimmungen des Gesetzes vom 23. Mai
-1989 über die Verwaltungsrechtspflege1) angefochten werden.
+<sup>4</sup> Im elektronisch geführten Seybuch müssen mehrere Folios angelegt werden, so dass pro Folio nur eine einheitliche Verpfändung oder Belastung mit einer Nutzniessung besteht.
 
-4 Schliessung
-Art. 14
-Zwangsvollstreckung
-1
-Wird das Alpgrundstück im Rahmen einer Zwangsvollstreckung versteigert,
-so ist das Seybuch nach Abschluss des Verwertungsverfahrens zu schliessen.
-Sämtliche Einschreibungen sind zu löschen.
-Art. 15
-Konkurs der Korporation
-1
-Wird die Korporation im Konkursverfahren liquidiert, so ist das Seybuch nach
-Abschluss des Verfahrens zu schliessen. Sämtliche Einschreibungen sind zu
-löschen.
+# 3 Anlage
 
-1)
+###### Art. 9 Grundsatz
 
-BSG 155.21
+<sup>1</sup> Die Anlage des Seybuches erfolgt durch die Grundbuchverwalterin oder den Grundbuchverwalter.
 
-5
+###### Art. 10 Mitwirkung der Korporationen
 
-215.331
+<sup>1</sup> Der Vorstand der Alpkorporation ist verpflichtet, der Grundbuchverwalterin oder dem Grundbuchverwalter alle notwendigen Angaben zu machen und die erforderlichen Akten zur Verfügung zu stellen.
 
-Art. 16
-Freiwilliger Verzicht
-1
-Zählt die Korporation nicht mehr als sechs Anteilhaberinnen oder Anteilhaber,
-so können diese mit dem in Artikel 106 Absatz 2 EG ZGB 2) vorgesehenen
-Quorum auf die Führung des Seybuchs verzichten.
-2
+###### Art. 11 Erste Anlage 1. Verfahren
 
-Die Korporationsmitglieder teilen den Beschluss mittels eines beglaubigten
-Protokollauszuges der Grundbuchverwalterin oder dem Grundbuchverwalter
-mit; diese oder dieser hebt das Seybuch auf und überträgt die vorhandenen
-Einschreibungen auf das Blatt des Alpgrundstücks, welches fortan im Miteigentum der Anteilhaberinnen und Anteilhaber steht.
+<sup>1</sup> Ist für eine Alp kein gesetzliches Seybuch vorhanden, so hat die Grundbuchverwalterin oder der Grundbuchverwalter von Amtes wegen alle Erhebungen zu machen, die für die Anlage erforderlich sind. Sie oder er stützt sich dabei insbesondere auf die Grundbucheintragungen, vorhandene Bergbücher und Titel.
 
-5 Übergangs- und Schlussbestimmungen
-Art. 17
-Rechtsgeschäfte vor Anlage des Seybuchs
-1
-Wo vor der Anlage des Seybuchs Kuhrechte veräussert oder verpfändet werden sollen, kommt der Einschreibung ins Tagebuch die Wirkung der Einschreibung im Seybuch zu.
-2
+###### Art. 12 2. Auflage
 
-Die Grundbuchverwalterin oder der Grundbuchverwalter darf jedoch einen
-solchen Vertrag nur behandeln, wenn sich das Verfügungsrecht aus den Eintragungen im alten Seybuch oder aus dem Grundbuch unzweifelhaft ergibt.
-Art. 18
-Bereinigung von Bruchteilen
-1
-Verfügungen über andere Bruchteile von Kuhrechten als Viertel sind dann zulässig, wenn dadurch korrekte Bruchteile im Sinne dieser Verordnung entstehen.
-2
+<sup>1</sup> Nach erfolgter Anlage ist das Seybuch während 30 Tagen auf dem Grundbuchamt öffentlich aufzulegen. Diese Auflage ist durch zweimalige Veröffentlichung im Amtsblatt und im amtlichen Publikationsorgan der Gemeinde bekannt zu machen. Der Bekanntmachung ist der Hinweis auf das Recht zur Einsprache beizufügen. \*
 
-Bestehende Verhältnisse mit anderen Bruchteilen als Vierteln werden durch
-diese Verordnung nicht berührt.
-Art. 19
-Übertragung ins elektronisch geführte Seybuch
-1
-Bisher wie Miteigentum an Kuhrechten dargestelltes Eigentum wird anlässlich
-der Übertragung ins elektronisch geführte Seybuch im Verhältnis zu den bisherigen Anteilen den Beteiligten zu Alleineigentum zugewiesen, selbst wenn dadurch Anteile von weniger als einem Viertel Kuhrecht entstehen.
+<sup>2</sup> Einsprachen sind innert 30 Tagen seit Erscheinen der zweiten Veröffentlichung schriftlich und begründet beim Grundbuchamt einzureichen. \*
 
-2)
+###### Art. 13 3. Streitigkeiten
 
-BSG 211.1
+<sup>1</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter versucht, die eingelangten Einsprachen auf gütlichem Weg zu erledigen. Gelingt dies nicht, so trifft sie oder er eine Verfügung und setzt die Beteiligten davon in Kenntnis.
 
-215.331
+<sup>2</sup> Diese Verfügung kann nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege[^3] angefochten werden.
 
-6
+# 4 Schliessung
 
-Art. 20
+###### Art. 14 Zwangsvollstreckung
 
-Anpassungen bei Übertragung in die elektronische Datenverarbeitung
-1
-Werden bei der Übertragung von Daten in die elektronische Datenverarbeitung Anpassungen wie beispielsweise die Aufteilung eines Seybuchs notwendig, sind sie im Verfahren nach Artikel 11 ff. durchzuführen.
-Art. 21
-Einführung
-1
-Das elektronisch geführte Seybuch wird nach den Weisungen der Justiz-,
-Gemeinde- und Kirchendirektion grundsätzlich seybuchweise auf einen bestimmten Stichtag eingeführt. Die Grundbuchämter melden der Justiz-,
-Gemeinde- und Kirchendirektion die Einführung oder Teileinführung eines Seybuchs. *
-Art. 22
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 29. Dezember 1911 betreffend das Seybuch (BSG
-215.331) wird aufgehoben.
-Art. 23
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Februar 2003 in Kraft.
+<sup>1</sup> Wird das Alpgrundstück im Rahmen einer Zwangsvollstreckung versteigert, so ist das Seybuch nach Abschluss des Verwertungsverfahrens zu schliessen. Sämtliche Einschreibungen sind zu löschen.
 
-Bern, 20. November 2002
+###### Art. 15 Konkurs der Korporation
 
-Im Namen des Regierungsrates
-Die Präsidentin: Zölch-Balmer
-Der Staatsschreiber: Nuspliger
+<sup>1</sup> Wird die Korporation im Konkursverfahren liquidiert, so ist das Seybuch nach Abschluss des Verfahrens zu schliessen. Sämtliche Einschreibungen sind zu löschen.
+
+###### Art. 16 Freiwilliger Verzicht
+
+<sup>1</sup> Zählt die Korporation nicht mehr als sechs Anteilhaberinnen oder Anteilhaber, so können diese mit dem in Artikel 106 Absatz 2 EG ZGB[^4] vorgesehenen Quorum auf die Führung des Seybuchs verzichten.
+
+<sup>2</sup> Die Korporationsmitglieder teilen den Beschluss mittels eines beglaubigten Protokollauszuges der Grundbuchverwalterin oder dem Grundbuchverwalter mit; diese oder dieser hebt das Seybuch auf und überträgt die vorhandenen Einschreibungen auf das Blatt des Alpgrundstücks, welches fortan im Miteigentum der Anteilhaberinnen und Anteilhaber steht.
+
+# 5 Übergangs- und Schlussbestimmungen
+
+###### Art. 17 Rechtsgeschäfte vor Anlage des Seybuchs
+
+<sup>1</sup> Wo vor der Anlage des Seybuchs Kuhrechte veräussert oder verpfändet werden sollen, kommt der Einschreibung ins Tagebuch die Wirkung der Einschreibung im Seybuch zu.
+
+<sup>2</sup> Die Grundbuchverwalterin oder der Grundbuchverwalter darf jedoch einen solchen Vertrag nur behandeln, wenn sich das Verfügungsrecht aus den Eintragungen im alten Seybuch oder aus dem Grundbuch unzweifelhaft ergibt.
+
+###### Art. 18 Bereinigung von Bruchteilen
+
+<sup>1</sup> Verfügungen über andere Bruchteile von Kuhrechten als Viertel sind dann zulässig, wenn dadurch korrekte Bruchteile im Sinne dieser Verordnung entstehen.
+
+<sup>2</sup> Bestehende Verhältnisse mit anderen Bruchteilen als Vierteln werden durch diese Verordnung nicht berührt.
+
+###### Art. 19 Übertragung ins elektronisch geführte Seybuch
+
+<sup>1</sup> Bisher wie Miteigentum an Kuhrechten dargestelltes Eigentum wird anlässlich der Übertragung ins elektronisch geführte Seybuch im Verhältnis zu den bisherigen Anteilen den Beteiligten zu Alleineigentum zugewiesen, selbst wenn dadurch Anteile von weniger als einem Viertel Kuhrecht entstehen.
+
+###### Art. 20 Anpassungen bei Übertragung in die elektronische Datenverarbeitung
+
+<sup>1</sup> Werden bei der Übertragung von Daten in die elektronische Datenverarbeitung Anpassungen wie beispielsweise die Aufteilung eines Seybuchs notwendig, sind sie im Verfahren nach Artikel 11 ff. durchzuführen.
+
+###### Art. 21 Einführung
+
+<sup>1</sup> Das elektronisch geführte Seybuch wird nach den Weisungen der Justiz-, Gemeinde- und Kirchendirektion grundsätzlich seybuchweise auf einen bestimmten Stichtag eingeführt. Die Grundbuchämter melden der Justiz-, Gemeinde- und Kirchendirektion die Einführung oder Teileinführung eines Seybuchs. \*
+
+###### Art. 22 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 29. Dezember 1911 betreffend das Seybuch (BSG 215.331) wird aufgehoben.
+
+###### Art. 23 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Februar 2003 in Kraft.
+
+Bern, 20. November 2002 Im Namen des Regierungsrates Die Präsidentin: Zölch-Balmer Der Staatsschreiber: Nuspliger
 
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 17. Dezember 2002
 
-7
-
-215.331
-
 Änderungstabelle - nach Beschluss
-Beschluss
-20.11.2002
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-25.08.2010
 
-Inkrafttreten
-01.02.2003
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.11.2010
-
-Element
-Erlass
-Art. 1 Abs. 1
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 21 Abs. 1
-Art. 12 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-03-3
-09-119
-09-119
-09-119
-09-119
-10-68
-
-215.331
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 20.11.2002 | 01.02.2003 | Erlass | Erstfassung | 03-3 |
+| 14.10.2009 | 01.01.2010 | Art. 1 Abs. 1 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 12 Abs. 1 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 12 Abs. 2 | geändert | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 21 Abs. 1 | geändert | 09-119 |
+| 25.08.2010 | 01.11.2010 | Art. 12 Abs. 1 | geändert | 10-68 |
+| 19.10.2022 | 01.01.2023 | Art. 12 Abs. 1 | geändert | 22-088 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 1 Abs. 1
-Art. 12 Abs. 1
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 21 Abs. 1
 
-Beschluss
-20.11.2002
-14.10.2009
-14.10.2009
-25.08.2010
-14.10.2009
-14.10.2009
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.11.2002 | 01.02.2003 | Erstfassung | 03-3 |
+| Art. 1 Abs. 1 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 12 Abs. 1 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 12 Abs. 1 | 25.08.2010 | 01.11.2010 | geändert | 10-68 |
+| Art. 12 Abs. 1 | 19.10.2022 | 01.01.2023 | geändert | 22-088 |
+| Art. 12 Abs. 2 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
+| Art. 21 Abs. 1 | 14.10.2009 | 01.01.2010 | geändert | 09-119 |
 
-Inkrafttreten
-01.02.2003
-01.01.2010
-01.01.2010
-01.11.2010
-01.01.2010
-01.01.2010
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-03-3
-09-119
-09-119
-10-68
-09-119
-09-119
+[^1]: BSG 211.1
+[^2]: BSG 211.1
+[^3]: BSG 155.21
+[^4]: BSG 211.1
