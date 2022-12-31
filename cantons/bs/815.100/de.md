@@ -3,16 +3,19 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend Tagesbetreuung von Kindern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211545/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/240596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "pdf"
 ---
 
 815.100
+
+Kinderbetreuung
+
 Gesetz betreffend Tagesbetreuung von Kindern
 (Tagesbetreuungsgesetz, TBG)
-Vom 8. Mai 2019 (Stand 1. Januar 2022)
+Vom 8. Mai 2019 (Stand 1. Januar 2023)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 11 Abs. 2 lit. a und § 18 der Verfassung des Kantons Basel-Stadt vom 23. März
 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr 17.1460.01 vom 29. Mai 2018
@@ -46,7 +49,7 @@ verwendet:
 a)
 «Eltern» sind die Erziehungsberechtigten von Kindern;
 b)
-«Betreuungsbeiträge» sind individuelle, aufgrund der Einkommens- und Vermögensverhältnisse der Eltern berechnete Beiträge des Kantons und der Gemeinden an die Tagesbetreuung in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen;
+«Betreuungsbeiträge» sind individuelle, aufgrund der Einkommens- und Vermögensverhältnisse der Eltern berechnete Beiträge des Kantons und der Gemeinden an die Tagesbe treuung in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen;
 c)
 «Kindertagesstätten» sind Einrichtungen, in denen Kinder regelmässig tagsüber durch
 qualifizierte Fachpersonen und in geeigneten Räumlichkeiten betreut werden;
@@ -71,6 +74,9 @@ SG 111.100
 1
 
 815.100
+
+Kinderbetreuung
+
 § 3
 1
 
@@ -149,6 +155,9 @@ des achten Schuljahres der Primarstufe bei Betreuung in einer Tagesfamilie mit B
 2
 
 815.100
+
+Kinderbetreuung
+
 Das zuständige Departement und die zuständigen Stellen der Gemeinden können Ausnahmen von der
 Altersbegrenzung bewilligen.
 2
@@ -220,7 +229,10 @@ Es kann Kindertagesstätten Beiträge zur Förderung des Berufsnachwuchses gewä
 3
 
 815.100
-Das zuständige Departement und die Gemeinden können im Bereich der Tagesbetreuung tätige Leis tungserbringende und Personen sowie Arbeitgebende unterstützen, insbesondere durch Koordination,
+
+Kinderbetreuung
+
+Das zuständige Departement und die Gemeinden können im Bereich der Tagesbetreuung tätige Leistungserbringende und Personen sowie Arbeitgebende unterstützen, insbesondere durch Koordination,
 Beratung, Vermittlung, Förderung von Fort- und Weiterbildung sowie Beiträge an Projekte der Qualitätsentwicklung.
 3
 
@@ -247,10 +259,12 @@ f)
 ein angemessenes Verhältnis zwischen Praktikums- und Ausbildungsplätzen aufweisen;
 g)
 die branchenüblichen Anstellungsbedingungen einhalten;
-h)
-Kinder mindestens während der Hälfte der anwesenden Zeit in deutscher Sprache betreuen und
-i)
-ihren Betrieb langfristig finanzieren können.
+h) *
+Kinder mindestens während der Hälfte der anwesenden Zeit in deutscher Sprache betreuen;
+i) *
+ihren Betrieb langfristig finanzieren können und
+j) *
+einen nach § 18a gewährten Teuerungsausgleich ihren Mitarbeitenden weitergeben.
 
 Sie hat im Rahmen der Bewilligung in geeigneter Form nachzuweisen, dass sie diese Anforderungen
 erfüllt.
@@ -291,13 +305,17 @@ Einhaltung der Bestimmungen über Kindertagesstätten mit Betreuungsbeiträgen
 Das zuständige Departement überprüft, ob die Kindertagesstätten mit Betreuungsbeiträgen die Anforderungen erfüllen und die vorstehenden Pflichten einhalten.
 2
 Werden die Anforderungen nicht mehr erfüllt oder die Pflichten nicht eingehalten, so fordert das zu ständige Departement die Kindertagesstätte auf, unverzüglich die nötigen Massnahmen zu treffen.
-3
-Sind die Massnahmen erfolglos geblieben oder erscheinen sie von vornherein ungenügend, so entzieht das zuständige Departement der Kindertagesstätte die Berechtigung, Plätze mit Betreuungsbeiträgen anzubieten.
 1
 
 4
 
 815.100
+
+Kinderbetreuung
+
+Sind die Massnahmen erfolglos geblieben oder erscheinen sie von vornherein ungenügend, so entzieht das zuständige Departement der Kindertagesstätte die Berechtigung, Plätze mit Betreuungsbeiträgen anzubieten.
+3
+
 § 18
 
 Investitionsbeiträge, Anschubfinanzierung und Beiträge an die Liegenschaftskosten
@@ -306,6 +324,13 @@ Der Kanton oder die Gemeinden können Kindertagesstätten, die Plätze mit Betre
 Anschubfinanzierung gewähren.
 2
 Der Kanton oder die Gemeinden können Kindertagesstätten, deren Liegenschaftskosten nachgewiesen und begründet überdurchschnittlich hoch sind, Beiträge an die Liegenschaftskosten gewähren.
+1
+
+§ 18a *
+
+Teuerung
+
+Kindertagesstätten mit Betreuungsbeiträgen wird jährlich ein Teuerungsausgleich auf den Lohnkosten gewährt, der sich nach der Entwicklung der Personalteuerung beim Kanton richtet.
 1
 
 3. Tagesfamilien mit Betreuungsbeiträgen
@@ -341,7 +366,7 @@ Die weitere Aufgabenteilung zwischen dem Kanton und den Gemeinden wird zwischen 
 4
 Die Gemeinden können weitere Leistungen finanzieren.
 5
-Aufgaben der Einwohnergemeinde der Stadt Basel werden durch die kantonalen Organe und Behör den besorgt.
+Aufgaben der Einwohnergemeinde der Stadt Basel werden durch die kantonalen Organe und Behörden besorgt.
 1
 
 § 22
@@ -356,9 +381,16 @@ Sie beziehen die Leistungserbringenden und weitere betroffene Kreise ein.
 Die Leistungserbringenden stellen dem zuständigen Departement die erforderlichen Informationen
 sowie die notwendigen Kennzahlen für statistische Erhebungen zum Angebot und zu den Leistungen
 zur Verfügung.
-4
-Das zuständige Departement berichtet periodisch über die Entwicklung des Angebots und der Leis tungen.
 1
+
+5
+
+815.100
+
+Kinderbetreuung
+
+Das zuständige Departement berichtet periodisch über die Entwicklung des Angebots und der Leis tungen.
+4
 
 § 23
 
@@ -370,9 +402,6 @@ Aufgaben dieses Gesetzes, sofern sie nicht ausdrücklich einer anderen Behörde 
 Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
 1
 
-5
-
-815.100
 V. Datenbearbeitung und Schweigepflicht
 § 24
 
@@ -380,7 +409,7 @@ Datenbearbeitung
 
 Das zuständige Departement und die zuständigen Stellen der Gemeinden können im Rahmen ihrer
 gesetzlichen Aufgabenerfüllung, wozu namentlich die Planung, die Kontrolle und die Überprüfung der
-Wirksamkeit der Tagesbetreuungsangebote im Kanton sowie die Information der Öffentlichkeit dar über und die Information, Beratung und Unterstützung der Eltern gehören, gemäss den Bestimmungen
+Wirksamkeit der Tagesbetreuungsangebote im Kanton sowie die Information der Öffentlichkeit darüber und die Information, Beratung und Unterstützung der Eltern gehören, gemäss den Bestimmungen
 des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG)
 vom 9. Juni 2010 sowie des Harmonisierungsgesetzes Sozialleistungen Personendaten bearbeiten.
 2
@@ -395,7 +424,7 @@ Mitarbeitende in Kindertagesstätten und Tagesfamilien sind in Bezug auf Tatsach
 2
 Die Schweigepflicht gilt nicht:
 a)
-sofern die gesetzliche Vertretung eines betreuten Kindes in eine Auskunftserteilung ein gewilligt hat;
+sofern die gesetzliche Vertretung eines betreuten Kindes in eine Auskunftserteilung eingewilligt hat;
 b)
 gegenüber den Schulen im Rahmen der fachlich erforderlichen Zusammenarbeit;
 c)
@@ -409,7 +438,7 @@ VI. Rechtspflege
 
 Rechtsmittel
 
-Verfügungen, die in Anwendung dieses Gesetzes ergehen, können im Kanton nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons
+Verfügungen, die in Anwendung dieses Gesetzes ergehen, können im Kanton nach den Bestimmun gen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons
 Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher angefochten werden, in den Gemeinden nach den
 Bestimmungen der Gemeindeordnungen bei den zuständigen Stellen der Gemeinden.
 1
@@ -427,11 +456,152 @@ Nach bisherigem Recht subventionierte oder mitfinanzierte Tagesheime gelten als 
 mit Betreuungsbeiträgen und werden vom zuständigen Departement im Informationssystem aufgenommen.
 1
 
+6
+
+Kinderbetreuung
+
+815.100
+
 Schlussbestimmung
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den
 Zeitpunkt des Inkrafttretens 2). Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003 aufgehoben.
+
 2)
 
 In Kraft seit 1. Januar 2022
 
-6
+7
+
+815.100
+
+Kinderbetreuung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+08.05.2019
+
+01.01.2022
+
+Erlass
+
+Erstfassung
+
+KB 11.05.2019
+
+20.09.2023
+
+01.01.2023
+
+§ 13 Abs. 1, lit. h)
+
+geändert
+
+KB 23.09.2023
+
+20.09.2023
+
+01.01.2023
+
+§ 13 Abs. 1, lit. i)
+
+geändert
+
+KB 23.09.2023
+
+20.09.2023
+
+01.01.2023
+
+§ 13 Abs. 1, lit. j)
+
+eingefügt
+
+KB 23.09.2023
+
+20.09.2023
+
+01.01.2023
+
+§ 18a
+
+eingefügt
+
+KB 23.09.2023
+
+8
+
+815.100
+
+Kinderbetreuung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+08.05.2019
+
+01.01.2022
+
+Erstfassung
+
+KB 11.05.2019
+
+§ 13 Abs. 1, lit. h)
+
+20.09.2023
+
+01.01.2023
+
+geändert
+
+KB 23.09.2023
+
+§ 13 Abs. 1, lit. i)
+
+20.09.2023
+
+01.01.2023
+
+geändert
+
+KB 23.09.2023
+
+§ 13 Abs. 1, lit. j)
+
+20.09.2023
+
+01.01.2023
+
+eingefügt
+
+KB 23.09.2023
+
+§ 18a
+
+20.09.2023
+
+01.01.2023
+
+eingefügt
+
+KB 23.09.2023
+
+9
