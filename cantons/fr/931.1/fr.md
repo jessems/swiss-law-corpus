@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "931.1"
 title: "Gesetz über den Betrieb der Minen"
 lang: "fr"
-version: "1992-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/931.1/versions/5721/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/931.1/versions/7598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5299"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi sur l'exploitation des mines
 
-du 04.10.1850 (version entrée en vigueur le 01.01.1992)
+du 04.10.1850 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -193,7 +193,7 @@ Décrète:[^1]
 
 <sup>1</sup> Les concessionnaires ont droit aux passages nécessaires, selon les dispositions du code civil.
 
-<sup>2</sup> Ils contribuent proportionnellement à l'entretien des chemins, ruisseaux, canaux et aqueducs déjà existants et dont ils font usage, sans préjudice à l'indemnité extraordinaire prévue à l'article 84 de la loi sur les routes.
+<sup>2</sup> Ils contribuent proportionnellement à l'entretien des chemins, ruisseaux, canaux et aqueducs déjà existants et dont ils font usage.
 
 ###### Art. 30
 
@@ -246,6 +246,7 @@ BL/AGS 1850 f 496 / d 462
 | 04.10.1850 | Acte | acte de base | 04.10.1850 | BL/AGS 1850 f 496 / d 462 |
 | 09.05.1983 | Titre de l'acte | modifié | 01.07.1984 | BL/AGS 1983 f 199 / d 202 |
 | 25.09.1991 | Art. 13 | modifié | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| 05.11.2021 | Art. 29 al. 2 | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -254,5 +255,6 @@ BL/AGS 1850 f 496 / d 462
 | Acte | acte de base | 04.10.1850 | 04.10.1850 | BL/AGS 1850 f 496 / d 462 |
 | Titre de l'acte | modifié | 09.05.1983 | 01.07.1984 | BL/AGS 1983 f 199 / d 202 |
 | Art. 13 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 29 al. 2 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 
 [^1]: Selon l'art. 45 al. 2 de la loi du 27.02.1960 (RSF 931.2), cette loi n'est plus applicable à la recherche et à l'exploitation des hydrocarbures.

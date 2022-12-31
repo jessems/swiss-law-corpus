@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "931.1"
 title: "Gesetz über den Betrieb der Minen"
 lang: "de"
-version: "1992-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/931.1/versions/5721/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/931.1/versions/7598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5299"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über den Betrieb der Minen
 
-vom 04.10.1850 (Fassung in Kraft getreten am 01.01.1992)
+vom 04.10.1850 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -193,7 +193,7 @@ dekretiert:[^1]
 
 <sup>1</sup> Die Betriebsberechtigten haben das nötige Durchgangsrecht, wie solches im Zivilgesetzbuch bestimmt ist.
 
-<sup>2</sup> Sie tragen verhältnismässig zum Unterhalte der bereits bestehenden und von ihnen benützten Wege, Flüsse, Kanäle und Wasserleitungen bei, unbeschadet des ausserordentlichen Ersatzes, wovon im Artikel 84 des Strassengesetzes die Rede ist.
+<sup>2</sup> Sie tragen verhältnismässig zum Unterhalt der bereits bestehenden und von ihnen benutzten Wege, Flüsse, Kanäle und Wasserleitungen bei.
 
 ###### Art. 30
 
@@ -246,6 +246,7 @@ BL/AGS 1850 f 496 / d 462
 | 04.10.1850 | Erlass | Grunderlass | 04.10.1850 | BL/AGS 1850 f 496 / d 462 |
 | 09.05.1983 | Erlasstitel | geändert | 01.07.1984 | BL/AGS 1983 f 199 / d 202 |
 | 25.09.1991 | Art. 13 | geändert | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| 05.11.2021 | Art. 29 Abs. 2 | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -254,5 +255,6 @@ BL/AGS 1850 f 496 / d 462
 | Erlass | Grunderlass | 04.10.1850 | 04.10.1850 | BL/AGS 1850 f 496 / d 462 |
 | Erlasstitel | geändert | 09.05.1983 | 01.07.1984 | BL/AGS 1983 f 199 / d 202 |
 | Art. 13 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 29 Abs. 2 | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 
 [^1]: Gemäss Art. 45 Abs. 2 des Gesetzes vom 27.02.1960 (SGF 931.2) sind die Bestimmungen dieses Gesetzes auf die Schürfung und Ausbeutung von flüssigen und gasförmigen Kohlenwasserstoffen nicht mehr anwendbar.
