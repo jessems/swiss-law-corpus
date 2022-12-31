@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/794"
 title: "Ordonnance du DDPS du 30 novembre 2017 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH-DDPS)"
 short: "OPers-PDHH-DDPS"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/794/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-794-20180101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/794/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-794-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DDPS <br>sur le personnel affecté à la promotion de la paix, au 
 
 (OPers-PDHH-DDPS)
 
-du 30 novembre 2017 (Etat le 1<sup>er</sup> janvier 2018)
+du 30 novembre 2017 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),
 
@@ -59,11 +59,13 @@ Le centre de compétences SWISSINT peut inviter ou, lorsque les services d’ins
 
 <sup>1</sup> L’examen d’aptitude a pour but de juger le profil des candidats en fonction des exigences et leurs dispositions générales pour un engagement en service de promotion de la paix.
 
-<sup>2</sup> Les candidats sont soumis à deux types d’examens.
+<sup>2</sup>
+
+Les candidats sont soumis à deux types d’examens:
 
 - a.
   un examen général d’aptitude dont le but est d’examiner et d’établir:
-  - 1. leur état de santé,
+  - 1.[^2] leur état de santé et leur statut vaccinal,
   - 2. leurs aptitudes physiques (endurance, force, rapidité et coordination),
   - 3. leur intelligence et leur personnalité (intellect, aptitude à résoudre des problèmes, capacité de concentration, attention, flexibilité, rigueur, confiance en soi, inclinations naturelles),
   - 4. leur aptitude psychique (santé psychique, intrépidité, confiance en soi, résistance au stress, stabilité émotionnelle, sociabilité),
@@ -72,7 +74,7 @@ Le centre de compétences SWISSINT peut inviter ou, lorsque les services d’ins
   - 7. leurs connaissances linguistiques;
 - b.
   un examen d’aptitude propre à la fonction, dont le but est d’examiner et d’établir:
-  - 1. l’existence de certaines conditions personnelles particulières au sens de l’ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)[^2],
+  - 1. l’existence de certaines conditions personnelles particulières au sens de l’ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)[^3],
   - 2. l’aptitude à exercer certaines fonctions, au sein de la troupe ou en tant que cadre, selon des critères ne correspondant pas à ceux du profil général défini sous let. a.
 
 ###### Art. 4 Définition des profils d’exigences
@@ -90,9 +92,7 @@ Le centre de compétences SWISSINT:
 
 <sup>3</sup> L’examen d’aptitude médical du personnel militaire navigant et des parachutistes ainsi que des spécialistes des Forces aériennes a lieu à l’Institut de médecine aéronautique et dure une journée au maximum.
 
-###### Art. 6 Imputation
-
-Les jours consacrés à des examens d’aptitude pour le service de promotion de la paix sont, conformément à l’OMi[^3], imputés sur la durée totale des services d’instruction, pour autant que ces derniers n’aient pas encore été accomplis intégralement.
+###### Art. 6[^4]
 
 # Section 3 Instruction du personnel
 
@@ -107,13 +107,13 @@ Le futur personnel affecté aux domaines de la promotion de la paix, du renforce
 
 <sup>2</sup> L’instruction axée sur l’engagement peut être effectuée totalement ou en partie en dehors du centre de compétences SWISSINT.
 
-###### Art. 8 Imputation
+###### Art. 8[^5]
 
-L’instruction axée sur l’engagement, conformément à l’art. 43, al. 1, de la loi du 3 février 1995 sur l’armée (LAAM)[^4], donne droit à la solde et est imputée sur la durée totale des services d’instruction, pour autant que ces derniers n’aient pas encore été accomplis intégralement.
+###### Art. 9[^6] Services d’instruction selon l’OMi
 
-###### Art. 9 Services d’instruction selon l’OMi
+<sup>1</sup> Si un service d’instruction selon l’OMi[^7] coïncide totalement ou partiellement avec un engagement, le commandement des Opérations ordonne un déplacement de service pour des raisons militaires.
 
-Si un service d’instruction selon l’OMi[^5] coïncide totalement ou partiellement avec un engagement, l’autorité compétente ordonne un déplacement de service pour des raisons militaires.
+<sup>2</sup> Dans des cas exceptionnels dûment motivés, le commandement des Opérations peut autoriser des services d’instruction selon l’OMi pendant la durée d’un engagement.
 
 # Section 4 Rapports de travail et compétences
 
@@ -123,19 +123,29 @@ Si un service d’instruction selon l’OMi[^5] coïncide totalement ou partiell
 
 <sup>2</sup> Le fait d’avoir achevé l’instruction ne donne pas droit à être recruté pour un engagement.
 
-<sup>3</sup> Pendant la durée des rapports de travail, le personnel a le statut de militaire contractuel au sens de l’art. 47, al. 3, LAAM[^6], à l’exception des militaires de métier selon l’art. 47, al. 1, LAAM. Les militaires contractuels ne sont pas soumis à l’ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire[^7].
+<sup>3</sup> Pendant la durée des rapports de travail, le personnel a le statut de militaire contractuel au sens de l’art. 47, al. 3, LAAM[^8], à l’exception des militaires de métier selon l’art. 47, al. 1, LAAM. Les militaires contractuels ne sont pas soumis à l’ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire[^9].
 
 ###### Art. 11 Durée de validité du contrat de travail
 
 <sup>1</sup> Le contrat de travail pour l’instruction est limité à la durée de celle-ci.
 
-<sup>2</sup> Le contrat de travail pour l’engagement concret est limité à la durée de celui-ci. Si l’engagement est de durée indéterminée, la durée du contrat de travail est d’un an au maximum.
+<sup>2</sup> Le contrat de travail pour l’engagement concret est limité à la durée de celui-ci. Si l’engagement est de durée indéterminée, la durée du contrat de travail est en règle générale d’un an.[^10]
 
-<sup>3</sup> Si l’instruction ou l’engagement sont accomplis en partie comme service militaire avec imputation sur la durée totale des services d’instruction, le contrat de travail est conclu pour la durée restante de l’instruction ou de l’engagement.
+<sup>3</sup> …[^11]
 
-<sup>4</sup> Le contrat de travail pour l’engagement peut être prolongé une fois d’un commun accord. Le commandement des Opérations du Groupement Défense peut accorder une prolongation supplémentaire dans des cas dûment justifiés.
+<sup>4</sup> Le contrat de travail pour l’engagement peut être prolongé d’un commun accord. Après deux prolongations, une autorisation doit être demandée au commandement des Opérations du Groupement Défense pour obtenir une prolongation supplémentaire.[^12]
 
 <sup>5</sup> La durée d’un contrat de travail, ou de contrats de travail qui se succèdent sans interruption, ne doit pas excéder dix ans au total.
+
+###### Art. 11a[^13] Contrats de travail pour les spécialistes
+
+<sup>1</sup> Pour les spécialistes, des contrats de travail d’une durée maximale de cinq ans peuvent être établis. La durée maximale et la possibilité de résiliation doivent être fixées dans le contrat.
+
+<sup>2</sup> Les contrats de travail règlent tant l’instruction axée sur l’engagement que l’engagement lui-même.
+
+<sup>3</sup> Entre les engagements, les spécialistes sont engagés au sein du Groupement Défense sur la base du contrat de travail. Le service compétent met à disposition les réserves de postes nécessaires.
+
+<sup>4</sup> Le contrat de travail pour l’engagement peut être prolongé d’un commun accord. Après une prolongation, une autorisation doit être demandée au commandement des Opérations du Groupement Défense pour obtenir une prolongation supplémentaire.
 
 ###### Art. 12 Grade militaire
 
@@ -151,18 +161,18 @@ Dans le cadre de l’instruction et de l’engagement, le personnel revêt:
 
 Sont réservées:
 
-- a. la nomination au grade d’officier spécialiste selon l’art. 104 LAAM[^8];
-- b. l’attribution d’un autre grade pour une durée limitée en vertu de l’art. 76, al. 2, let. c, OMi[^9].
+- a. la nomination au grade d’officier spécialiste selon l’art. 104 LAAM[^14];
+- b. l’attribution d’un autre grade pour une durée limitée en vertu de l’art. 76, al. 2, let. c, OMi[^15].
 
 ###### Art. 13 Compétences relatives aux décisions relevant de l’employeur et à l’encadrement du personnel
 
-<sup>1</sup> Les autorités compétentes pour les décisions de l’employeur sont celles citées à l’art. 2 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^10] et dans les dispositions fondées sur cette dernière.
+<sup>1</sup> Les autorités compétentes pour les décisions de l’employeur sont celles citées à l’art. 2 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^16] et dans les dispositions fondées sur cette dernière.
 
-<sup>2</sup> Le commandement des Opérations du Groupement Défense mentionné à l’annexe 1 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^11] est compétent pour l’encadrement du personnel.
+<sup>2</sup> Le commandement des Opérations du Groupement Défense mentionné à l’annexe 1 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^17] est compétent pour l’encadrement du personnel.
 
 ###### Art. 14 Qualification et proposition
 
-Les art. 73 et 74 OMi[^12] sont applicables par analogie à la qualification et à la proposition du personnel en phase d’instruction et du personnel en engagement.
+Les art. 73 et 74 OMi[^18] sont applicables par analogie à la qualification et à la proposition du personnel en phase d’instruction et du personnel en engagement.
 
 ###### Art. 15 Annonce du personnel astreint à l’administration compétente de la taxe d’exemption de l’obligation de servir
 
@@ -204,22 +214,28 @@ Le personnel a droit à des jours de congé pour faire et défaire ses bagages, 
 
 ###### Art. 19 Abrogation d’un autre acte
 
-L’ordonnance du DDPS du 25 août 2009 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire[^13] est abrogée.
+L’ordonnance du DDPS du 25 août 2009 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire[^19] est abrogée.
 
 ###### Art. 20 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
 [^1]: RS 172.220.111.9
-[^2]: RS 512.21
+[^2]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 795).
 [^3]: RS 512.21
-[^4]: RS 510.10
-[^5]: RS 512.21
-[^6]: RS 510.10
-[^7]: RS 172.220.111.310.2
+[^4]: Abrogé par le ch. I de l’O du DDPS du 5 déc. 2022, avec effet au 1er janv. 2023 (RO 2022 795).
+[^5]: Abrogé par le ch. I de l’O du DDPS du 5 déc. 2022, avec effet au 1er janv. 2023 (RO 2022 795).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 795).
+[^7]: RS 512.21
 [^8]: RS 510.10
-[^9]: RS 512.21
-[^10]: RS 172.220.111.3
-[^11]: RS 172.010.1
-[^12]: RS 512.21
-[^13]: [RO 2009 4773, 2010 6099 ch. I 3]
+[^9]: RS 172.220.111.310.2
+[^10]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 795).
+[^11]: Abrogé par le ch. I de l’O du DDPS du 5 déc. 2022, avec effet au 1er janv. 2023 (RO 2022 795).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 795).
+[^13]: Introduit par le ch. I de l’O du DDPS du 5 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 795).
+[^14]: RS 510.10
+[^15]: RS 512.21
+[^16]: RS 172.220.111.3
+[^17]: RS 172.010.1
+[^18]: RS 512.21
+[^19]: [RO 2009 4773, 2010 6099 ch. I 3]
