@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2022-04-29"
-source: "https://www.lexfind.ch/tolv/215445/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223636/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
@@ -353,10 +353,11 @@ ospiti.12
 5I datori di alloggio e i proprietari di camere, appartamenti e case date in locazione ad uso turistico
 sono responsabili dell’incasso della tassa di soggiorno e del suo riversamento alle OTR, salvo
 laddove l’ATT sia stata delegata di tale compito (art. 15 cpv. 2 lett. l).13
-6Proprietari di appartamenti o case di vacanza, così come i membri delle loro famiglie, pagano una
-tassa di soggiorno nella forma di un importo annuale fisso. Questo importo è compreso tra 15 franchi
-e 100 franchi per posto letto, a seconda dell’accessibilità e dell’offerta turistica esistente dove è
-ubicata la residenza.14
+6I proprietari di appartamenti o di case di vacanza, così come i membri delle loro famiglie, pagano
+una tassa di soggiorno nella forma di un importo annuale fisso. Questo importo è compreso tra fr.
+15.- e fr. 100.- per posto letto, a seconda dell’accessibilità e dell’offerta turistica esistente dove è
+ubicata la residenza. Agli appartamenti e alle case di vacanza che distano più di 15 minuti a piedi
+dall’ultima strada carrozzabile si applica l’aliquota minima di fr. 15.- per posto letto.14
 7Sono pure tenuti al pagamento dell’importo annuale fisso gli ospiti nei campeggi o che hanno in
 usufrutto o che affittano camere, appartamenti e case date in locazione ad uso turistico, per un
 periodo pari o superiore a 3 mesi.15
@@ -391,14 +392,13 @@ Scuola universitaria professionale della Svizzera italiana e sugli Istituti di r
 1995;
 c) gli ospiti di stabilimenti ospedalieri e assistenziali riconosciuti dallo Stato ai sensi della
 legislazione sociale e sanitaria;
-d) i membri dell’esercito, della protezione civile o di altri organismi simili quando sono in servizio
-comandato.
-2Le OTR, sentita l’ATT, possono inoltre accordare l’esenzione in casi eccezionali.
+
 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 12 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 13 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-14 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
+14 Cpv. modificato dalla L 30.5.2022; in vigore dal 1.1.2023 - BU 2022, 200; precedente modifica: BU
+2021, 398.
 15 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 16 Art. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 10
@@ -407,7 +407,11 @@ Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 6
 
 941.100
+d)
 
+i membri dell’esercito, della protezione civile o di altri organismi simili quando sono in servizio
+comandato.
+2Le OTR, sentita l’ATT, possono inoltre accordare l’esenzione in casi eccezionali.
 Tassa di promozione
 1La tassa di promozione è destinata al finanziamento delle attività di promozione del
 Art. 23
@@ -458,9 +462,6 @@ Percentuale del sussidio
 1Il sussidio per progetti di cui all’art 27, lett. a non può superare il 30% del costo
 Art. 28
 preventivato del progetto.
-2Il sussidio per progetti di cui all’art 27, lett. b e c non può superare il 90% del costo preventivato del
-progetto.
-
 Titolo modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 19 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
@@ -472,9 +473,12 @@ Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 7
 
 941.100
-3Il Consiglio di Stato può finanziare fino al 100% specifici contratti o mandati a favore del turismo
-cantonale, di cui all’art. 27 lett. d.22
+2Il sussidio per progetti di cui all’art 27, lett. b e c non può superare il 90% del costo preventivato del
 
+progetto.
+3Il Consiglio di Stato può finanziare fino al 100% specifici contratti o mandati a favore del turismo
+
+cantonale, di cui all’art. 27 lett. d.22
 Forma del sussidio
 Art. 29
 Lo Stato può concedere sussidi nelle seguenti forme:
@@ -524,7 +528,6 @@ Contravvenzioni
 Art. 36
 Le contravvenzioni alle disposizioni della presente legge sono punibili con una multa fino
 a fr. 10’000.–, giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.
-Esecuzione forzata
 
 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319 e 333.
 Art. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
@@ -536,6 +539,7 @@ Art. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 8
 
 941.100
+Esecuzione forzata
 Art. 37
 La decisione di tassazione cresciuta in giudicato costituisce titolo di rigetto definitivo
 dell’opposizione ai sensi dell’art. 80 della legge federale sulla esecuzione e sul fallimento dell’11
