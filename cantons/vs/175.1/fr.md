@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2021-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/175.1/versions/2863/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/175.1/versions/3103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les communes
 
 (LCo)
 
-du 05.02.2004 (état 01.05.2021)
+du 05.02.2004 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -82,7 +82,7 @@ ordonne:
 - g) la protection de l'environnement;
 - h) l'enseignement dans les écoles enfantines, dans les écoles primaires et au cycle d'orientation;
 - i) la promotion du bien-être social;
-- j) l'aide sociale et la tutelle;
+- j) \* l'aide sociale et le service officiel de la curatelle;
 - k) l'encouragement des activités culturelles et sportives;
 - l) la promotion de l'économie locale;
 - m) l'approvisionnement en énergie;
@@ -1371,6 +1371,7 @@ RCV BO/Abl. 10/2004, 26/2004
 | 15.09.2011 | 01.05.2021 | Art. 117 al. 2, l) | modifié | RO/AGS 2021-025, 2021-026 |
 | 15.09.2011 | 01.05.2021 | Art. 147 al. 4 | introduit | RO/AGS 2021-025, 2021-026 |
 | 15.09.2011 | 01.05.2021 | Art. 148a | introduit | RO/AGS 2021-025, 2021-026 |
+| 17.12.2020 | 01.01.2023 | Art. 6 al. 1, j) | modifié | RO/AGS 2021-123, 2021-124 |
 
 # Tableau des modifications par disposition
 
@@ -1378,6 +1379,7 @@ RCV BO/Abl. 10/2004, 26/2004
 |---|---|---|---|---|
 | Acte législatif | 05.02.2004 | 01.07.2004 | première version | BO/Abl. 10/2004, 26/2004 |
 | Art. 6 al. 1, f) | 10.09.2010 | 01.01.2012 | modifié | BO/Abl. 39/2010, 12/2011 |
+| Art. 6 al. 1, j) | 17.12.2020 | 01.01.2023 | modifié | RO/AGS 2021-123, 2021-124 |
 | Art. 7 al. 1 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
 | Art. 7 al. 2 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
 | Art. 7 al. 3 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |

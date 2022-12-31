@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2021-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/175.1/versions/2863/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/175.1/versions/3103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GemG)
 
-vom 05.02.2004 (Stand 01.05.2021)
+vom 05.02.2004 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -82,7 +82,7 @@ verordnet:
 - g) den Umweltschutz;
 - h) den Unterricht im Kindergarten, in den Primar- und Orientierungsschulen;
 - i) die Förderung der sozialen Wohlfahrt;
-- j) das Sozialhilfe- und Vormundschaftswesen;
+- j) \* das Sozialhilfewesen und die Berufsbeistandschaft;
 - k) die Förderung der kulturellen und sportlichen Tätigkeiten;
 - l) die Förderung der lokalen Wirtschaft;
 - m) die Energieversorgung;
@@ -1371,6 +1371,7 @@ CSW BO/Abl. 10/2004, 26/2004
 | 15.09.2011 | 01.05.2021 | Art. 117 Abs. 2, l) | geändert | RO/AGS 2021-025, 2021-026 |
 | 15.09.2011 | 01.05.2021 | Art. 147 Abs. 4 | eingefügt | RO/AGS 2021-025, 2021-026 |
 | 15.09.2011 | 01.05.2021 | Art. 148a | eingefügt | RO/AGS 2021-025, 2021-026 |
+| 17.12.2020 | 01.01.2023 | Art. 6 Abs. 1, j) | geändert | RO/AGS 2021-123, 2021-124 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1378,6 +1379,7 @@ CSW BO/Abl. 10/2004, 26/2004
 |---|---|---|---|---|
 | Erlass | 05.02.2004 | 01.07.2004 | Erstfassung | BO/Abl. 10/2004, 26/2004 |
 | Art. 6 Abs. 1, f) | 10.09.2010 | 01.01.2012 | geändert | BO/Abl. 39/2010, 12/2011 |
+| Art. 6 Abs. 1, j) | 17.12.2020 | 01.01.2023 | geändert | RO/AGS 2021-123, 2021-124 |
 | Art. 7 Abs. 1 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
 | Art. 7 Abs. 2 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
 | Art. 7 Abs. 3 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
