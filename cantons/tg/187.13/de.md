@@ -3,17 +3,19 @@ jurisdiction: "TG"
 number: "187.13"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.13/versions/2420/show_as_json"
+version: "2023-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.13/versions/2604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18436"
 format: "lexwork"
 ---
 
 187.13
 
-Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche
+Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche \*
 
-vom 23.06.2003 (Stand 01.01.2022)
+(Rechtspflegeverordnung)
+
+vom 23.06.2003 (Stand 01.01.2023)
 
 # 1. Geltungsbereich und Begriffe
 
@@ -134,7 +136,7 @@ vom 23.06.2003 (Stand 01.01.2022)
 
 <sup>2</sup> In Siebenerbesetzung wählt sie den Vizepräsidenten oder die Vizepräsidentin sowie den Aktuar oder die Aktuarin.
 
-<sup>3</sup> Mitglieder einer Aufsichtskommission sind nicht in die Rekurs- und Beschwerdekommission wählbar. \*
+<sup>3</sup> … \*
 
 ###### § 17 Präsidium
 
@@ -366,8 +368,10 @@ keine Angabe
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 23.06.2003 | 01.06.2004 | Erstfassung | keine Angabe |
+| Erlasstitel | 27.06.2022 | 01.01.2023 | geändert | 51/2022 |
 | § 16 Abs. 1 | 15.03.2004 | 01.06.2004 | geändert | - |
 | § 16 Abs. 3 | 15.03.2004 | 01.06.2004 |  | - |
+| § 16 Abs. 3 | 27.06.2022 | 01.01.2023 | aufgehoben | 51/2022 |
 | § 18 Abs. 2 | 26.06.2017 | 01.10.2017 | eingefügt | 33/2017 |
 | § 22 Abs. 1 | 15.03.2004 | 01.06.2004 | geändert | - |
 | § 22 Abs. 2 | 15.03.2004 | 01.06.2004 | aufgehoben | - |
