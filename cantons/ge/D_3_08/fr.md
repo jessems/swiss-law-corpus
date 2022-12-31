@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/222496/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224686/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31836"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er février 2022
+Dernières modifications au 1er janvier 2023
 
 Loi sur l'imposition des
 personnes physiques
@@ -541,10 +541,9 @@ b) les sommes uniques ou périodiques obtenues ensuite de décès, de dommages c
 d'atteinte durable dans la santé;
 c) les indemnités obtenues lors de la cessation d'une activité ou de la renonciation à celle-ci;
 d) les indemnités obtenues lors de la renonciation à l'exercice d'un droit;
-e) les gains de loterie ou d’opérations analogues de plus de 1 000 francs;(4)
-f) la pension alimentaire obtenue pour lui-même par le contribuable divorcé ou séparé judiciairement ou de
+e) la pension alimentaire obtenue pour lui-même par le contribuable divorcé ou séparé judiciairement ou de
 fait, ainsi que les contributions d'entretien obtenues par l'un des parents pour les enfants sur lesquels il a
-l'autorité parentale.
+l'autorité parentale.(23)
 
 Section 2
 
@@ -563,9 +562,9 @@ de prévoyance professionnelle ou les utilise pour acquérir une police de libre
 d) les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation ou de la liquidation du
 régime matrimonial;
 e) les subsides provenant de fonds publics ou privés;
-f) les prestations versées en exécution d'une obligation d'entretien ou d'assistance fondée sur le droit de la
-famille, à l'exception des pensions alimentaires et des contributions d'entretien mentionnées à l’article 26,
-lettre f;
+f) les prestations versées en exécution d’une obligation d’entretien ou d’assistance fondée sur le droit de la
+famille, à l’exception des pensions alimentaires et des contributions d’entretien mentionnées à l’article 26,
+lettre e;(23)
 g) la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent
 de poche des personnes astreintes au service civil;(5)
 h) les versements à titre de réparation de tort moral;
@@ -573,17 +572,26 @@ i) les revenus perçus en vertu des législations fédérale et cantonale sur le
 l'assurance-vieillesse, survivants et invalidité;
 j) les gains en capital réalisés lors de l’aliénation d’éléments de la fortune privée; l’imposition distincte des
 gains immobiliers demeure réservée;
-k) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur
-les jeux d’argent, du 29 septembre 2017;(16)
-l) les gains de loterie ou d’opérations analogues jusqu’à concurrence de 1 000 francs;(4)
-m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour
+k) les gains provenant des jeux de casino exploités dans les maisons de jeu et autorisés par la loi fédérale
+sur les jeux d’argent, du 29 septembre 2017, pour autant que ces gains ne soient pas issus d’une activité
+lucrative indépendante;(23)
+l) les gains unitaires jusqu’à concurrence d’un montant d’un million de francs provenant de la participation à
+un jeu de grande envergure autorisé par la loi fédérale sur les jeux d’argent, du 29 septembre 2017, et de
+la participation en ligne à des jeux de casino autorisés par la loi fédérale sur les jeux d’argent, du 29
+septembre 2017;(23)
+m) les gains provenant d’un jeu de petite envergure autorisé par la loi fédérale sur les jeux d’argent, du 29
+septembre 2017;(23)
+n) les gains unitaires jusqu’à concurrence de 1 000 francs provenant d’un jeu d’adresse ou d’une loterie
+destinés à promouvoir les ventes qui ne sont pas soumis à la loi fédérale sur les jeux d’argent, du 29
+septembre 2017, selon l’article 1, alinéa 2, lettres d et e, de cette loi;(23)
+o) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour
 les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours,
 inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres
 en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires
 forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux
-administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées; (5)
-n) les revenus perçus en vertu de la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du
-19 juin 2020.(21)
+administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées; (23)
+p) les revenus perçus en vertu de la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du
+19 juin 2020.(23)
 
 Section 3
 
@@ -595,6 +603,9 @@ Le revenu net se calcule en défalquant du total des revenus imposables les déd
 mentionnés aux articles 29 à 37.
 Art. 29(8) Déductions liées à l’exercice d’une activité lucrative dépendante
 1 Sont déduits du revenu :
+Source SILGENEVE PUBLIC, 9
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 a) les frais de déplacement nécessaires entre le domicile et le lieu de travail jusqu’à concurrence de
 500 francs;(10)
 b) les frais supplémentaires résultant des repas pris hors du domicile et du travail par équipe;
@@ -603,9 +614,6 @@ c) les autres frais indispensables à l'exercice de la profession; l'article 36B
 revenu de chaque contribuable, correspondant au revenu brut après les déductions prévues à l’article 31, lettres
 a et b (avant déduction des rachats), à concurrence d'un montant minimum de 600 francs et d'un maximum de
 1 700 francs. La justification de frais effectifs plus élevés demeure réservée.
-Source SILGENEVE PUBLIC, 9
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 Art. 30
 Déductions liées à l’exercice d’une activité lucrative indépendante
 Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou professionnel. Font notamment
@@ -645,7 +653,8 @@ j) les intérêts de dettes commerciales ainsi que les intérêts versés sur le
 moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative,
 dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition;
 k) les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise,
-frais de reconversion compris.(20)
+frais de reconversion compris;(20)
+l) les sanctions visant à réduire le bénéfice, dans la mesure où elles n’ont pas de caractère pénal. (24)
 Art. 30A(15) Déduction des dépenses de recherche et de développement en cas d’activité lucrative
 indépendante
 L’article 13A de la loi sur l’imposition des personnes morales, du 23 septembre 1994, s’applique par analogie à
@@ -658,6 +667,9 @@ a) les cotisations versées par le contribuable aux caisses de compensation en v
 les assurances-vieillesse et survivants, invalidité, perte de gain, maternité, et aux caisses d'assurances
 contre le chômage, ainsi que celles versées en vertu des dispositions sur l’assurance-accidents obligatoire,
 en totalité;
+Source SILGENEVE PUBLIC, 10
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 b) les versements du contribuable à une institution de prévoyance professionnelle, au sens et dans les limites
 du droit fédéral;
 c) les versements du contribuable en vue d'acquérir des droits contractuels dans une institution reconnue de
@@ -667,9 +679,6 @@ d) 1° les primes d'assurances sur la vie et les intérêts échus des capitaux 
 contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
 Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire,
 veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de
-Source SILGENEVE PUBLIC, 10
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une
 telle institution, la limite prévue pour les époux est portée à une fois et demie;
 2° cette déduction est augmentée de 900 francs pour chaque charge de famille au sens de l'article 39,
@@ -722,6 +731,9 @@ e) les coûts d’investissement destinés à économiser l’énergie et à mé
 bâtiments existants en tant que frais d’entretien. Il en va de même des frais de démolition en vue d’une
 construction de remplacement. Ces frais sont déductibles selon les conditions fixées, en collaboration avec
 le canton, par le Département fédéral des finances en matière d’impôt fédéral direct. Lorsque ces frais ne
+Source SILGENEVE PUBLIC, 11
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 peuvent pas être entièrement pris en considération durant la période fiscale en cours pendant laquelle les
 dépenses ont été effectuées, ces coûts sont déductibles au cours des deux périodes fiscales suivantes.
 Pour son propre logement, le contribuable peut choisir de faire valoir, au lieu du montant effectif de ces
@@ -730,9 +742,6 @@ f) les frais occasionnés par des travaux de restauration de monuments historiqu
 entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour autant
 qu'ils ne soient pas subventionnés par ailleurs.(18)
 Art. 35(13) Déduction pour frais de garde des enfants
-Source SILGENEVE PUBLIC, 11
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 Un montant de 25 000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si
 l’enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais
 de garde, documentés, ont un lien de causalité direct avec l’activité lucrative, la formation ou l’incapacité de
@@ -742,9 +751,11 @@ Lorsque les époux vivent en ménage commun, un montant de 1 000 francs est déd
 bas qu’obtient l’un des conjoints pour une activité indépendante de la profession, du commerce ou de l’entreprise
 de l’autre; une déduction analogue est accordée lorsque l’un des conjoints fournit un travail important pour
 seconder l’autre dans sa profession, son commerce ou son entreprise.
-Art. 36A(4) Gains de loterie
-Sont déduits des gains de loterie ou d’opérations analogues (art. 26, lettre e) 5% à titre de mise, mais au plus
-5 000 francs.
+Art. 36A(23) Gains de loterie
+Sont déduits des gains unitaires provenant des jeux d’argent non exonérés de l’impôt selon l’article 27, lettres l
+à n, 5% à titre de mise, mais au plus 5 000 francs. Sont déduites des gains unitaires provenant de la participation
+en ligne à des jeux de casino visés à l’article 27, lettre l, les mises prélevées du compte en ligne du joueur au
+cours de l’année fiscale, mais au plus 25 000 francs.
 Art. 36B(8) Frais de formation et de formation continue à des fins professionnelles(20)
 Sont déduits du revenu les frais de formation et de formation continue à des fins professionnelles, frais de
 reconversion compris, jusqu’à concurrence de 12 000 francs pour autant que le contribuable remplisse l’une
@@ -765,21 +776,31 @@ a) soit inscrit au registre des partis conformément à l’article 76a de la lo
 17 décembre 1976;
 b) soit représenté au Grand Conseil;
 c) ait obtenu au moins 3% des voix lors de la dernière élection du Grand Conseil. (2)
-Art. 38
-Frais et dépenses non déductibles
-Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
-a) les frais d'entretien du contribuable et de sa famille, y compris les loyers du logement et les dépenses
+Art. 38(24) Frais et dépenses non déductibles
+1 Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
+a) les frais d’entretien du contribuable et de sa famille, y compris les loyers du logement et les dépenses
 privées résultant de sa situation professionnelle;
-b) (8)
-c) les sommes affectées au remboursement des dettes;
-d) les frais d'acquisition, de production ou d'amélioration d'éléments de fortune, y compris les intérêts sur
+b) les sommes affectées au remboursement des dettes;
+c) les frais d’acquisition, de production ou d’amélioration d’éléments de fortune, y compris les intérêts sur
 crédit de construction;
-e) les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et
-sur la fortune, ainsi que les impôts étrangers analogues;(3)
-f) les commissions non justifiées nominativement, qui ne sont pas conformes à l'usage commercial, ainsi que
-les intérêts de dettes chirographaires non justifiés;
-g) les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou
-étrangers.
+d) les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et
+sur la fortune, ainsi que les impôts étrangers analogues;
+e) les commissions non justifiées nominativement, qui ne sont pas conformes à l’usage commercial, ainsi
+que les intérêts de dettes chirographaires non justifiés;
+f) les versements de commissions occultes, au sens du droit pénal suisse;
+g) les dépenses qui permettent la commission d’infractions ou qui constituent la contrepartie à la commission
+d’infractions;
+h) les amendes et les peines pécuniaires;
+Source SILGENEVE PUBLIC, 12
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
+i) les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
+des sanctions au sens de l’alinéa 1, lettres h et i, ont été prononcées par une autorité pénale ou
+administrative étrangère, elles sont déductibles si :
+a) la sanction est contraire à l’ordre public suisse; ou si
+b) le contribuable peut démontrer de manière crédible qu’il a entrepris tout ce qui est raisonnablement exigible
+pour se comporter conformément au droit.
+2 Si
 
 Section 4
 
@@ -795,20 +816,14 @@ b) 6 500 francs pour chaque demi-charge de famille; lorsque le contribuable fait
 de famille une déduction pour frais de garde des enfants conformément à l’article 35, ce montant est réduit
 à 5 000 francs.
 Lorsqu’une personne est à charge de plusieurs contribuables, la déduction est répartie entre ceux-ci.(17)
-Source SILGENEVE PUBLIC, 12
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 2 Constituent des charges de famille :
-
 Enfants mineurs
 a) chaque enfant mineur sans activité lucrative ou dont le gain annuel ne dépasse pas 15 333 francs (charge
 entière) ou 23 000 francs (demi-charge), pour celui des parents qui en assure l’entretien;
 Enfants majeurs
-b) chaque enfant majeur, jusqu’à l’âge de 25 ans révolus, qui, durant l’année civile, est apprenti au bénéfice
-d’un contrat d’apprentissage ou étudiant régulièrement inscrit dans un établissement d’enseignement
-secondaire ou supérieur, et dont la fortune ne dépasse pas 87 500 francs, lorsqu’il n’a pas un revenu
-supérieur à 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui
-pourvoit à son entretien;(12)
+b) chaque enfant majeur, jusqu’à l’âge de 25 ans révolus, dont la fortune ne dépasse pas 87 500 francs,
+lorsqu’il n’a pas un revenu supérieur à 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour
+celui des parents qui pourvoit à son entretien;(21)
 Proches incapables de subvenir entièrement à leurs besoins
 c) les ascendants et descendants (dans les autres cas que ceux visés aux lettres a et b), frères, sœurs,
 oncles, tantes, neveux et nièces, incapables de subvenir entièrement à leurs besoins, qui n’ont pas une
@@ -893,6 +908,9 @@ rentiers)
 les contribuables célibataires, veufs, divorcés, séparés de corps ou de fait remplissant les conditions exigées
 pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre
 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, qui font ménage commun avec leurs
+Source SILGENEVE PUBLIC, 13
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39, alinéa
 2, et dont ils assurent pour l'essentiel l'entretien.
 3 Pour les autres contribuables remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi
@@ -941,9 +959,6 @@ Déduction
 80 000 fr.
 
 2 000 fr.
-Source SILGENEVE PUBLIC, 13
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 
 Section 5
 
@@ -1110,7 +1125,11 @@ bénéfices et gains immobiliers, perçu en application des articles 80 à 87 de
 publiques, du 9 novembre 1887, est imputé sur l'impôt sur le revenu ou remboursé pour la part qui en excède
 le montant.
 Art. 43
+
 Versements de capitaux remplaçant des prestations périodiques
+Source SILGENEVE PUBLIC, 14
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 Lorsque le revenu comprend des versements de capitaux remplaçant des prestations périodiques, l'impôt se
 calcule, compte tenu des autres revenus et des déductions autorisées, au taux qui serait applicable si une
 prestation annuelle était servie en lieu et place de la prestation unique.
@@ -1121,16 +1140,12 @@ sans tenir compte des autres revenus, ni d’éventuels frais professionnels ou 
 que l’employeur paie l’impôt dans le cadre de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale
 concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005. Les impôts cantonaux et
 communaux sur ces rémunérations sont ainsi acquittés.
-2 L’article 38A, alinéa 1, lettre a, de la loi de procédure fiscale, du 4 octobre 2001, est applicable par analogie. (19)
+2 L’article 38A, alinéa 1, lettre a, de la loi de procédure fiscale, du 4 octobre 2001, est applicable par analogie.(19)
 3 Le débiteur de la prestation imposable a l’obligation de verser périodiquement les impôts à la caisse de
 compensation AVS compétente.
 4 La caisse de compensation AVS remet au contribuable un relevé ou une attestation indiquant le montant de
 l’impôt retenu. Elle verse à l’autorité fiscale compétente les impôts encaissés.
-Source SILGENEVE PUBLIC, 14
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 5 Le droit à une commission de perception selon l’article 18, alinéa 4, de la loi sur l’imposition à la source des
-
 personnes physiques et morales, du 23 septembre 1994, est transféré à la caisse de compensation AVS
 compétente.
 6 Le Conseil d’Etat règle les modalités en tenant compte des articles 38A de la loi de procédure fiscale, du 4
@@ -1180,6 +1195,9 @@ c) l'argent comptant, les dépôts dans les banques et caisses d'épargne, les s
 tous titres représentant la possession d'une somme d'argent;
 d) les parts de placements collectifs qui possèdent des immeubles en propriété directe, pour la différence
 entre la valeur de l’ensemble des actifs du placement et celle de ses immeubles en propriété directe;
+Source SILGENEVE PUBLIC, 15
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 e) les créances hypothécaires et chirographaires;
 f) les éléments composant la fortune commerciale;
 g) les assurances-vie et vieillesse pour leur valeur de rachat;
@@ -1194,11 +1212,7 @@ Règles d’évaluation
 2 La fortune est estimée, en général, à la valeur vénale.
 3 Les biens immatériels et la fortune mobilière qui font partie de la fortune commerciale du contribuable sont
 estimés à la valeur déterminante pour l’impôt sur le revenu.(a)
-Source SILGENEVE PUBLIC, 15
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 4 Pour la fortune nette imposable, les brevets et droits comparables entrant dans le champ d’application de
-
 l’article 19C ne sont pris en compte qu’à hauteur de 50% de leur valeur déterminante pour l’impôt sur le revenu.
 Seules 50% des dettes sont déductibles à hauteur du rapport entre les brevets et droits comparables, d’une
 part, et la fortune brute, d’autre part.(15)
@@ -1244,8 +1258,13 @@ jusqu'à concurrence seulement du prix de la cession.
 Le propriétaire qui, par des travaux de rénovation, augmente la valeur de l'immeuble bénéficie de
 l'abattement prévu par le 2e paragraphe de la lettre e ci-dessus pour le montant des travaux effectués.
 Art. 51
+
 III. Déclarations de nouvelles constructions
+Source SILGENEVE PUBLIC, 16
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 1 Tout propriétaire qui fait construire un bâtiment nouveau ou qui, par des travaux quelconques, augmente la
+
 valeur d'un bâtiment ou d'une propriété, est tenu de faire au département, dans les 12 mois qui suivent
 l'achèvement de la construction ou des travaux, une déclaration indiquant la nature, l'importance et la valeur
 des modifications ou des nouvelles constructions.
@@ -1260,9 +1279,6 @@ b) Immeubles estimés
 ans appelée période décennale.
 3 Lorsque, pendant cette période, un immeuble est aliéné à titre onéreux ou à titre gratuit, ou dévolu pour cause
 de mort, la valeur d'aliénation ou la valeur de succession retenue par le département pour la perception des
-Source SILGENEVE PUBLIC, 16
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 droits d'enregistrement et de succession se substitue à la valeur d'estimation pour le reste de la période
 décennale.
 4 Pour le reste de la période décennale, l'adaptation de la valeur d'estimation selon l'alinéa 3 est suspendue :
@@ -1314,6 +1330,9 @@ comptes, quittances d'intérêts ou déclaration du créancier.
 être déduits qu'en cas d'insolvabilité constatée du débiteur principal.
 3 Les cautionnements donnés par plusieurs personnes solvables ne peuvent être déduits que pour la part qui
 incombe au contribuable.
+Source SILGENEVE PUBLIC, 17
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 Art. 57
 Répartition du passif
 Les personnes qui, outre les biens soumis à l'impôt dans le canton, possèdent hors du canton des biens non
@@ -1332,9 +1351,6 @@ a) 82 200 francs pour le contribuable célibataire, veuf, séparé de corps ou d
 164 400 francs pour les époux vivant en ménage commun et les contribuables célibataires, veufs, séparés
 de corps ou de fait ou divorcés qui tiennent ménage indépendant avec leur(s) enfant(s) mineur(s)
 considéré(s) comme charge(s) de famille au sens de la lettre b;
-Source SILGENEVE PUBLIC, 17
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 b) 41 100 francs pour chaque charge de famille au sens des dispositions qui traitent de l’impôt sur le revenu,
 la fortune personnelle de l’apprenti ou de l’étudiant étant cependant soustraite de cette somme de
 41 100 francs.
@@ -1612,6 +1628,9 @@ tranche
 
 0,4146‰
 
+Source SILGENEVE PUBLIC, 18
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 1 332 704 fr.
 
 à
@@ -1656,11 +1675,7 @@ Art. 60(a) Charge maximale
 1 Pour les contribuables domiciliés en Suisse, les impôts sur la fortune et sur le revenu – centimes additionnels
 cantonaux et communaux compris – ne peuvent excéder au total 60% du revenu net imposable. Toutefois, pour
 ce calcul, le rendement net de la fortune est fixé au moins à 1% de la fortune nette.
-Source SILGENEVE PUBLIC, 18
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 2 Sont considérés comme rendement net de la fortune, au sens de l’alinéa 1 :
-
 a) les revenus provenant de la fortune mobilière et immobilière, sous déduction des frais mentionnés à l'article
 34, lettres a, c, d et e; et
 b) un intérêt sur la fortune commerciale imposable, dont le montant ne peut cependant dépasser les revenus
@@ -1711,6 +1726,10 @@ existant à la fin de l'exercice commercial clos pendant la période fiscale.
 montant de l'impôt correspondant à cette durée est prélevé.
 4 La fortune dévolue par succession à un contribuable au cours de la période fiscale n’est imposable qu’à partir
 de la date de la dévolution.
+Source SILGENEVE PUBLIC, 19
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
+
 Art. 65
 Déductions sociales et barèmes
 1 Les déductions sociales et les barèmes sont déterminés d’après la situation existant à la fin de la période
@@ -1723,11 +1742,7 @@ Epoux; enfants sous autorité parentale
 1 En cas de mariage, les époux sont imposés globalement pour toute la période fiscale.
 2 En cas de décès de l'un des époux, les conjoints sont imposés globalement jusqu'au jour du décès. Le décès
 entraîne la fin de l'assujettissement des deux époux et le début de l'assujettissement du conjoint survivant.
-Source SILGENEVE PUBLIC, 19
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 3 En cas de divorce ou de séparation judiciaire ou de fait, chaque époux est imposé séparément pour l'ensemble
-
 de la période fiscale.
 4 Le revenu et la fortune des enfants sous autorité parentale, à l'exception du gain obtenu de leur travail, sont
 ajoutés à ceux du détenteur de l'autorité parentale jusqu'à la fin de l'année précédant celle au cours de laquelle
@@ -1742,8 +1757,8 @@ Adaptation au renchérissement
 1 Les barèmes prévus aux articles 41 et 59 sont adaptés, chaque année, en fonction de l’évolution de l’indice
 de renchérissement pour la période fiscale considérée.
 2 Tous les 4 ans, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la
-période fiscale considérée, les montants en francs prévus aux articles 14, alinéa 3, lettre a, 27, lettre m, 29,
-alinéa 1, lettre a, et alinéa 2, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58.(10)
+période fiscale considérée, les montants en francs prévus aux articles 14, alinéa 3, lettre a, 27, lettre o, 29,
+alinéa 1, lettre a, et alinéa 2, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58.(23)
 3 L’indice de renchérissement pour la période fiscale considérée (année t) correspond à la moyenne des indices
 mensuels genevois des prix à la consommation de septembre de l’année t-2 à août de l’année t-1, arrondie à
 une décimale.
@@ -1781,7 +1796,11 @@ Art. 72
 
 Dispositions transitoires
 Impôts pour les périodes fiscales antérieures à 2010
+Source SILGENEVE PUBLIC, 20
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 1 La présente loi s’applique pour la première fois pour les impôts de la période fiscale 2010. Les impôts relatifs
+
 aux périodes fiscales antérieures demeurent régis par les dispositions de l’ancien droit, même après l’entrée
 en vigueur de la présente loi.
 Rentes provenant de la prévoyance professionnelle
@@ -1793,11 +1812,7 @@ prétention;
 b) entièrement, dans les autres cas.
 Assurances de capitaux acquittées au moyen d’une prime unique conclues avant le 1 er
 janvier 1999
-Source SILGENEVE PUBLIC, 20
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 3 Les rendements des assurances de capitaux susceptibles de rachat acquittées au moyen d'une prime unique,
-
 au sens de l’article 22, alinéa 1, lettre a, et conclues avant le 1er janvier 1999 demeurent exonérés de l'impôt
 sur le revenu.
 Adaptation au renchérissement des barèmes et des montants
@@ -1815,7 +1830,7 @@ pour la période fiscale 2017. L’indice de renchérissement pour l’année de
 2014.(4)
 Modification du 29 août 2013
 8 La première adaptation, selon l’article 67, alinéa 2, du montant prévu à l’article 27, lettre m, a lieu pour la
-période fiscale 2017. L’indice de référence est celui pour l’année de l’entrée en vigueur du nouveau droit. (5)
+période fiscale 2017. L’indice de référence est celui pour l’année de l’entrée en vigueur du nouveau droit. (23)
 Modification du 18 septembre 2015
 9 L'adaptation au renchérissement, selon l'article 67, alinéa 2, des montants prévus à l'article 29, alinéa 2, est
 effectuée conformément aux alinéas 4 et 5 du présent article.(8)
@@ -1839,7 +1854,16 @@ l’entrée en vigueur du nouveau droit.(13)
 Modification du 17 octobre 2019
 15 La première adaptation au renchérissement, selon l’article 67, alinéa 2, des montants prévus aux articles 36
 et 39, alinéa 1, lettres a et b, a lieu pour la période fiscale 2021. L’indice de renchérissement pour l’année de
-référence est celui pour l’année de l’entrée en vigueur du nouveau droit.(17)
+référence est celui pour l’année de l’entrée en vigueur du nouveau droit. (17)
+Modification du 2 septembre 2022
+
+Source SILGENEVE PUBLIC, 21
+
+rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
+16 La première adaptation au renchérissement, selon l'article 67, alinéa 2, des montants prévus à l'article 36A a
+
+lieu pour la période fiscale 2025. L'indice de référence est celui pour l'année de l'entrée en vigueur du nouveau
+droit.(23)
 
 RSG
 D 3 08
@@ -1857,37 +1881,6 @@ date d’entrée en vigueur)
 4. n. : 27/l, 36A, 72/7;
 n.t. : 26/e, 32/b, 37/1, 67/2
 5. n. : 27/m, 72/8; n.t. : 27/g, 67/2
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-27.09.2009
-
-01.01.2010
-
-27.09.2009
-
-01.01.2011
-
-07.03.2010
-15.05.2011
-15.05.2011
-29.08.2013
-
-05.08.2010
-30.08.2011
-30.08.2011
-01.01.2014
-
-29.08.2013
-
-01.01.2014
-Source SILGENEVE PUBLIC, 21
-
-rsGE D 3 08: Loi sur l'imposition des personnes physiques (LIPP)
 6. n. : 18A, 18B, 18C, 18D, 49A;
 n.t. : 3/2b, 18 (note), 18/1
 7. n.t. : 35
@@ -1917,10 +1910,42 @@ n.t. : 19B/1, 22/2, 22/3, 23/1b
 20. n. : 3/2g;
 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2,
 30/k, 36B (note), 36B phr. 1
-21. n. : 27/n
+21. n.t. : 39/2b
+22. n. : 27/n
+23. n. : (d. : 27/l-n >> 27/n-p) 27/l, 27/m,
+72/16;
+n.t. : 27/f, 27/k, 27/n, 36A, 67/2, 72/8;
+a. : 26/e (d. : 26/f >> 26/e)
+24. n. : 30/l; n.t. : 38
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+27.09.2009
+
+01.01.2010
+
+27.09.2009
+
+01.01.2011
+
+07.03.2010
+15.05.2011
+15.05.2011
+29.08.2013
+
+05.08.2010
+30.08.2011
+30.08.2011
+01.01.2014
+
+29.08.2013
 20.09.2013
 
+01.01.2014
 01.01.2014
 
 19.09.2014
@@ -1959,8 +1984,16 @@ n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2,
 01.01.2021
 19.12.2020
 
+30.10.2020
 12.11.2021
+02.09.2022
 
+01.01.2023
 01.02.2022
+01.01.2023
+
+23.09.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 22
