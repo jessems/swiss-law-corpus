@@ -1,67 +1,124 @@
 ---
 jurisdiction: "SH"
 number: "850.110"
-title: "Beschluss über die Genehmigung der Änderung beim Grundbedarf für den Lebensunterhalt gemäss Art. 25 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und soziale Einrichtungen (SHEG)"
+title: "Beschluss über die Genehmigung der Änderungen beim Grundbedarf für den Lebensunterhalt gemäss Art. 25 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und soziale Einrichtungen (SHEG)"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/246447/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/246782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13999"
 format: "pdf"
 ---
 
-850.160
+Kanton Schaffhausen
+
+850.110
+
+Beschluss über die Genehmigung der
+Änderungen beim Grundbedarf für den
+Lebensunterhalt gemäss Art. 25 Abs. 3 des
+Gesetzes über die öffentliche Sozialhilfe und
+soziale Einrichtungen (SHEG)
+Vom 19. Dezember 2022 (Stand 1. Januar 2023)
+Der Kantonsrat Schaffhausen,
+gestützt auf Art. 25 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und
+soziale Einrichtungen vom 28. Oktober 2013 (SHR 850.100),
+beschliesst:
+§ 1
+Folgende Änderungen beim Grundbedarf für den Lebensunterhalt werden
+genehmigt:
+1
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+Der Grundbedarf bei einem Einpersonenhaushalt beträgt Fr. 1'031.00
+pro Monat
+Der Grundbedarf bei den Haushalten mit 2 Personen beträgt
+Fr. 1'577.00 pro Monat (Fr. 789.00 pro Person)
+Der Grundbedarf bei den Haushalten mit 3 Personen beträgt
+Fr. 1'918.00 pro Monat (Fr. 639.00 pro Person)
+Der Grundbedarf bei den Haushalten mit 4 Personen beträgt
+Fr. 2'206.00 pro Monat (Fr. 552.00 pro Person)
+Der Grundbedarf bei den Haushalten mit 5 Personen beträgt
+Fr. 2'495.00 pro Monat (Fr. 499.00 pro Person)
+Erhöhung des Grundbedarfs bei den Haushalten ab 6 Personen um
+Fr. 209.00 pro Person und Monat
+
+§ 2
+1
+
+Dieser Beschluss tritt am 1. Januar 2023 in Kraft.
+
+1
+* Änderungstabellen am Schluss des Erlasses
+
+850.110
+
+Kanton Schaffhausen
+
+Er ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+2
+
+1)
+
+2
+
+Amtsblatt 2022, S. 2381.
+
+850.110
+
+Kanton Schaffhausen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+19.12.2022
+
+01.01.2023
+
+Erlass
+
+Erstfassung
+
+Abl. 2022, S. 2381
+
+3
+
+850.110
+
+Kanton Schaffhausen
+
+Änderungstabelle - Nach Artikel
+Element
 
 Beschluss
-über die Genehmigung der Änderung beim
-Grundbedarf für den Lebensunterhalt gemäss
-Art. 25 Abs. 3 des Gesetzes über die
-öffentliche Sozialhilfe und soziale
-Einrichtungen (SHEG)
-vom 13. September 2021
 
-Der Kantonsrat Schaffhausen
-beschliesst, gestützt Art. 25 Abs. 3 des Gesetzes über die öffentliche
-Sozialhilfe und soziale Einrichtungen vom 28. Oktober 2013 (SHR
-850.100):
+Inkrafttreten
 
-I.
-Folgende Änderungen beim Grundbedarf für den Lebensunterhalt
-werden genehmigt:
-a) Erhöhung des Grundbedarfs bei einem Einpersonenhaushalt um
-9 Franken pro Monat;
-b) Erhöhung des Grundbedarfs bei den Haushalten mit 2 Personen
-um 7 Franken pro Person/Monat;
-c) Erhöhung des Grundbedarfs bei den Haushalten mit 3 Personen
-um 6 Franken pro Person/Monat;
-d) Erhöhung des Grundbedarfs bei den Haushalten mit 4 Personen
-um 5 Franken pro Person/Monat;
-e) Erhöhung des Grundbedarfs bei den Haushalten mit 5 Personen
-um 4 Franken pro Person/Monat;
-f) Erhöhung des Grundbedarfs bei den Haushalten ab 6 Personen
-um 2 Franken pro Person/Monat.
+Änderung
 
-Amtsblatt 2021, S. 1706
-Schaffhauser Rechtsbuch 1997
+Fundstelle
 
-1/2022
+Erlass
 
-1
+19.12.2022
 
-850.160
+01.01.2023
 
-B über die Genehmigung der Änderung beim Grundbedarf für den
-Lebensmittelunterhalt gemäss Art. 25 Abs. 3 über die SHEG
+Erstfassung
 
-II.
-Dieser Beschluss tritt am 1. Januar 2022 in Kraft.
-Er ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+Abl. 2022, S. 2381
 
-1
-2
-
-Fussnoten:
-1) Amtsblatt 2021, S. 1706.
-
-2
-
-Schaffhauser Rechtsbuch 1997
+4
