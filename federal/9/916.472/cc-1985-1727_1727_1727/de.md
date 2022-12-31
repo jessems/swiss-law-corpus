@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220201/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220201-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung<br>über die Gebühren des Bundesamtes <br>für Lebensmittelsicherheit und Veterinärwesen
 
-(Gebührenverordnung BLV)**<sup>[^1]</sup>**
+(Gebührenverordnung BLV)<sup>[^1]</sup>
 
-vom 30. Oktober 1985 (Stand am 1. Februar 2022)
+vom 30. Oktober 1985 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -181,19 +181,9 @@ Zusätzlich zu den Gebühren werden die folgenden Auslagen in Rechnung gestellt:
 
 ###### Art. 21a[^56]
 
-## 5. Abschnitt:[^57] Prüfung immunologischer Erzeugnisse
+## 5. Abschnitt: …
 
-###### Art. 22
-
-<sup>1</sup> Die Gebühren für die Prüfungen und Kontrollen immunologischer Erzeugnisse nach der Heilmittel- und der Tierseuchengesetzgebung betragen für:
-
-|  | Fr. |
-|---|---|
-| a. Gesuche für die Neuzulassung eines Produktes | 1500.– bis 10 000.– |
-| b. Gesuche für die periodische Erneuerung der Zulassung oder die Änderung einer bestehenden Zulassung | <br>200.– bis 3 000.– |
-| c. die Kontrolle eines Herstellungssatzes | 400.– bis 3 000.– |
-
-<sup>2</sup> Die Auslagen für die Anschaffung und Haltung von Versuchstieren werden gesondert in Rechnung gestellt.
+###### Art. 22[^57]
 
 ## 6. Abschnitt:[^58] Diagnostische Laboratorien
 
@@ -343,7 +333,7 @@ Anhang
 [^54]: Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666). Aufgehoben durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, mit Wirkung seit 1. Jan. 2016 (AS 2015 5201).
 [^55]: Aufgehoben durch Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2785).
 [^56]: Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988 (AS 1988 800). Aufgehoben durch Anhang Ziff. II 5 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, mit Wirkung seit 1. Jan. 2016 (AS 2015 5201).
-[^57]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 1422).
+[^57]: Aufgehoben durch Anhang Ziff. 4 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
 [^58]: Fassung gemäss Anhang Ziff. 3 der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
 [^59]: Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juni 2002 (AS 2002 1422).
 [^60]: Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666). Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007 (AS 2007 561).
