@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.1/versions/7208/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/785.1/versions/7594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4954"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la législation fédérale sur la navigation intérieure
 
 (LALNI)
 
-du 07.02.1991 (version entrée en vigueur le 01.01.2022)
+du 07.02.1991 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -68,7 +68,7 @@ Décrète:
 <sup>1</sup> Le Service de l'environnement a les attributions suivantes:
 
 - a) il veille au maintien de la navigabilité sur les voies d'eau (art. 5 al. 1 LNI);
-- b) il fait placer et entretient les signaux nécessaires, y compris les signaux d'avis de tempête (art. 5 al. 1 LNI; art. 36 al. 2 ONI);
+- b) …
 - c) il délivre les autorisations pour l'exploitation d'installations portuaires, d'installations de transbordement et de débarcadères (art. 8 al. 1 LNI).
 
 ###### Art. 5 Office de la circulation et de la navigation
@@ -198,6 +198,7 @@ BL/AGS 1991 f 57 / d 57
 | 31.05.2010 | Art. 16 | modifié | 01.01.2011 | 2010_066 |
 | 12.09.2016 | Art. 4 | modifié | 01.05.2016 | 2016_111 |
 | 06.10.2021 | Art. 15 al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 05.11.2021 | Art. 4 al. 1, b) | abrogé | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -207,6 +208,7 @@ BL/AGS 1991 f 57 / d 57
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
+| Art. 4 al. 1, b) | abrogé | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 14 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
