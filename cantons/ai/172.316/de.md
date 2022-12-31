@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2021-08-16"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/1939/show_as_json"
+version: "2023-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/2199/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über Spesen und weitere Vergütungen
 
-vom 21.11.2017 (Stand 16.08.2021)
+vom 21.11.2017 (Stand 01.01.2023)
 
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 
@@ -81,11 +81,11 @@ beschliesst:
 
 ###### Art. 10 Abrechnung von Spesen
 
-<sup>1</sup> Die Spesenabrechnung erfolgt monatlich auf dem vorgegebenen Formular. Die Originalbelege sind beizulegen.
+<sup>1</sup> Die Spesenabrechnung ist dem Personalamt innert eines Monats seit dem Eintritt des Spesengrundes oder der Ausgabe einzureichen. \*
 
-<sup>2</sup> Sie ist vom oder von der Vorgesetzten und vom Departementsvorsteher oder von der Departementsvorsteherin zu visieren.
+<sup>2</sup> Die Spesenabrechnung samt allen erforderlichen Belegen ist elektronisch einzureichen. Das Personalamt kann ausnahmsweise die physische Einreichung bewilligen. \*
 
-<sup>3</sup> Spesenabrechnungen sind dem Personalamt einzureichen.
+<sup>3</sup> Spesenabrechnungen sind von der vorgesetzten Person und zusätzlich vom Departementssekretär oder der Departementssekretärin, in der Ratskanzlei vom Ratschreiber oder von der Ratschreiberin, zu visieren. \*
 
 ###### Art. 11 Private Fotokopien
 
@@ -144,6 +144,9 @@ cGS -
 | 01.09.2020 | 01.10.2020 | Art. 15a | eingefügt | 2020-33 |
 | 01.09.2020 | 01.10.2020 | Art. 15b | eingefügt | 2020-33 |
 | 16.08.2021 | 16.08.2021 | Art. 7 Abs. 3 | eingefügt | 2021-24 |
+| 06.12.2022 | 01.01.2023 | Art. 10 Abs. 1 | geändert | 2022-47 |
+| 06.12.2022 | 01.01.2023 | Art. 10 Abs. 2 | geändert | 2022-47 |
+| 06.12.2022 | 01.01.2023 | Art. 10 Abs. 3 | geändert | 2022-47 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -151,5 +154,8 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | - |
 | Art. 7 Abs. 3 | 16.08.2021 | 16.08.2021 | eingefügt | 2021-24 |
+| Art. 10 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | 2022-47 |
+| Art. 10 Abs. 2 | 06.12.2022 | 01.01.2023 | geändert | 2022-47 |
+| Art. 10 Abs. 3 | 06.12.2022 | 01.01.2023 | geändert | 2022-47 |
 | Art. 15a | 01.09.2020 | 01.10.2020 | eingefügt | 2020-33 |
 | Art. 15b | 01.09.2020 | 01.10.2020 | eingefügt | 2020-33 |
