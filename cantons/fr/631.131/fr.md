@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/6935/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/7663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DFIN relative à la perception des créances fiscales
 
-du 07.11.2014 (version entrée en vigueur le 01.01.2022)
+du 07.11.2014 (version entrée en vigueur le 01.01.2023)
 
 La Direction des finances
 
@@ -21,7 +21,7 @@ Vu les articles 201 et suivants de la loi du 6 juin 2000 sur les impôts cantona
 
 Vu les articles 50 al. 2 et 58 al. 3 de la loi du 14 septembre 2007 sur l'impôt sur les successions et les donations (LISD);
 
-Vu les articles 42 al. 2 et 48 al. 3 de la loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages immobiliers (LDMG);
+Vu les articles 42 al. 2 et 48 al. 3 de la loi du 1<sup>er</sup> mai 1996 sur les droits de mutation et les droits sur les gages immobiliers (LDMG);
 
 Vu les articles 41 et suivants de la loi du 10 mai 1963 sur les impôts communaux (LICo);
 
@@ -29,7 +29,7 @@ Vu les articles 12 et suivants de la loi du 26 septembre 1990 concernant les rap
 
 Considérant:
 
-La Direction des finances fixe les taux des intérêts rémunératoires, moratoires et compensatoires afférents aux paiements d'impôts périodiques et non périodiques, à l'impôt à la source et aux amendes. Elle détermine en outre les conditions auxquelles il n'est pas compté d'intérêt pour des raisons d'économie ou par simplification administrative.
+La Direction des finances fixe les taux des intérêts rémunératoires et moratoires afférents aux paiements d'impôts périodiques et non périodiques, à l'impôt à la source et aux amendes. Elle détermine en outre les conditions auxquelles il n'est pas compté d'intérêt pour des raisons d'économie ou par simplification administrative.
 
 Ordonne:
 
@@ -49,9 +49,7 @@ Ordonne:
 
 <sup>1</sup> Le taux de l'intérêt rémunératoire bonifié sur les montants payés en trop est fixé à 3,0 %.
 
-###### Art. 4 Intérêt compensatoire
-
-<sup>1</sup> Le taux de l'intérêt compensatoire est fixé à 0 %.
+###### Art. 4 …
 
 ###### Art. 5 Limites en durée
 
@@ -69,7 +67,7 @@ Ordonne:
 
 <sup>3</sup> A l'exception des intérêts rémunératoires qui ont été comptabilisés en application de l'alinéa 2, tous les intérêts sur les impôts de l'année fiscale sont cumulés. Si ce cumul représente une valeur absolue supérieure à 10 francs, ces intérêts sont comptabilisés à la date de notification du décompte.
 
-<sup>4</sup> Lorsque, après mise en compte d'un éventuel intérêt moratoire, rémunératoire ou compensatoire, le solde en faveur de l'Etat ou du contribuable n'excède pas 10 francs, il n'y a respectivement ni encaissement ni remboursement de ce montant.
+<sup>4</sup> Lorsque, après mise en compte d'un éventuel intérêt moratoire ou rémunératoire, le solde en faveur de l'Etat ou du contribuable n'excède pas 10 francs, il n'y a respectivement ni encaissement ni remboursement de ce montant.
 
 ###### Art. 7 Disposition finale
 
@@ -86,13 +84,19 @@ Ordonne:
 | 15.12.2017 | Art. 2 | modifié | 01.01.2018 | 2017_115 |
 | 12.12.2018 | Art. 2 al. 1 | modifié | 01.01.2019 | 2018_120 |
 | 20.10.2021 | Art. 4 al. 1 | modifié | 01.01.2022 | 2021_130 |
+| 06.12.2022 | Préambule | modifié | 01.01.2023 | 2022_127 |
+| 06.12.2022 | Art. 4 | abrogé | 01.01.2023 | 2022_127 |
+| 06.12.2022 | Art. 6 al. 4 | modifié | 01.01.2023 | 2022_127 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.11.2014 | 01.01.2015 | 2014_082 |
+| Préambule | modifié | 06.12.2022 | 01.01.2023 | 2022_127 |
 | Art. 2 | modifié | 14.12.2016 | 01.01.2017 | 2016_168 |
 | Art. 2 | modifié | 15.12.2017 | 01.01.2018 | 2017_115 |
 | Art. 2 al. 1 | modifié | 12.12.2018 | 01.01.2019 | 2018_120 |
+| Art. 4 | abrogé | 06.12.2022 | 01.01.2023 | 2022_127 |
 | Art. 4 al. 1 | modifié | 20.10.2021 | 01.01.2022 | 2021_130 |
+| Art. 6 al. 4 | modifié | 06.12.2022 | 01.01.2023 | 2022_127 |
