@@ -3,56 +3,74 @@ jurisdiction: "AG"
 number: "612.320"
 title: "Dekret über den finanziellen Feinausgleich der Aufgabenverschiebungen zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2017-12-31"
-source: "https://www.lexfind.ch/tolv/193718/de"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.320/versions/3242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1814"
-format: "pdf"
+format: "lexwork"
 ---
 
 612.320
 
-Dekret
-über den finanziellen Feinausgleich der
-Aufgabenverschiebungen zwischen dem Kanton und den
-Gemeinden (Aufgabenverschiebungsdekret, AVD)
-Vom 1. März 2016 (Stand 31. Dezember 2017)
+Dekret<br>über den finanziellen Feinausgleich der Aufgabenverschiebungen zwischen dem Kanton und den Gemeinden
+
+(Aufgabenverschiebungsdekret, AVD)
+
+Vom 01.03.2016 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 5 Abs. 5 des Gesetzes über die wirkungsorientierte Steuerung von
-Aufgaben und Finanzen vom 5. Juni 2012 1),
+
+gestützt auf § 5 Abs. 5 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen vom 5. Juni 2012[^1],
+
 beschliesst:
-§ 1
-Feinausgleich von Lastenverschiebungen
-1
-Der Kanton leistet unter Vorbehalt von Absatz 2 an die Gemeinden eine jährliche
-Ausgleichszahlung von Fr. 16 Mio. zum finanziellen Feinausgleich der Lastenverschiebungen zwischen dem Kanton und den Gemeinden.
-2
-Im ersten Jahr, in dem das Gesetz über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) vom 1. März 2016 2) finanzwirksam ist, beträgt die Zahlung gemäss Absatz 1 Fr. 11 Mio., im zweiten Jahr Fr. 13
-Mio.
-§ 2
-Inkrafttreten
-1
-Der Regierungsrat setzt dieses Dekret gleichzeitig mit dem AVBiG in Kraft.
+
+###### § 1 Feinausgleich von Lastenverschiebungen
+
+<sup>1</sup> Der Kanton leistet an die Gemeinden eine jährliche Ausgleichszahlung von netto Fr. 18,5 Mio. zum finanziellen Feinausgleich der Lastenverschiebungen zwischen dem Kanton und den Gemeinden. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Nettozahlung gemäss Absatz 1 ergibt sich aus \*
+
+- a) einer Ausgleichsleistung von Fr. 19,1 Mio. zugunsten der Gemeinden aus der ordentlichen Rechnung und
+- b) einer Ausgleichsleistung von Fr. 0,6 Mio. zulasten der Gemeinden in die Spezialfinanzierung Strassenrechnung.
+
+###### § 2 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat setzt dieses Dekret gleichzeitig mit dem AVBiG[^2] in Kraft. \*
 
 Aarau, 1. März 2016
 
 Präsident des Grossen Rats
-HARDMEIER
+
+Hardmeier
+
 Protokollführerin
-OMMERLI
 
-1)
-2)
+Ommerli
 
-SAR 612.300
-SAR 615.300
-
-* Änderungstabellen am Schluss des Erlasses
-2017/9-03
-
-1
-
-612.320
 Inkrafttreten: 31. Dezember 2017
 
-2
+2017/9-03
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 01.03.2016 | 31.12.2017 | Erlass | Erstfassung | 2017/9-03 |
+| 22.03.2022 | 01.01.2023 | § 1 Abs. 1 | geändert | 2022/15-05 |
+| 22.03.2022 | 01.01.2023 | § 1 Abs. 2 | aufgehoben | 2022/15-05 |
+| 22.03.2022 | 01.01.2023 | § 1 Abs. 3 | eingefügt | 2022/15-05 |
+| 22.03.2022 | 01.01.2023 | § 2 Abs. 1 | geändert | 2022/15-05 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.03.2016 | 31.12.2017 | Erstfassung | 2017/9-03 |
+| § 1 Abs. 1 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-05 |
+| § 1 Abs. 2 | 22.03.2022 | 01.01.2023 | aufgehoben | 2022/15-05 |
+| § 1 Abs. 3 | 22.03.2022 | 01.01.2023 | eingefügt | 2022/15-05 |
+| § 2 Abs. 1 | 22.03.2022 | 01.01.2023 | geändert | 2022/15-05 |
+
+[^1]: SAR 612.300
+[^2]: Gesetz über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) vom 1. März 2016 (SAR 612.300)
