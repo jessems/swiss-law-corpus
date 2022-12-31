@@ -1,219 +1,193 @@
 ---
 jurisdiction: "VD"
 number: "814.01.1.1"
-title: "RÈGLEMENT sur le contrôle obligatoire des postes de distribution d'essence"
+title: "RÈGLEMENT sur le contrôle obligatoire des installations de distribution de carburant"
 lang: "fr"
-version: "1999-06-02"
-source: "https://www.lexfind.ch/tolv/209446/fr"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/814.01.1.1?id=95c643a5-c35f-403e-abda-972251dfa9b6"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21028"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 02.06.1999 (Actuelle)
-Document généré le : 06.10.2021
-
 RÈGLEMENT
-814.01.1.1
-sur le contrôle obligatoire des postes de distribution d'essence
-(RCODE)
-du 2 juin 1999
+
+sur le contrôle obligatoire des installations de distribution de carburant
+
+(RCDC)
+
+du 8 février 2023
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE) [A]
-vu l'ordonnance fédérale sur la protection de l'air (OPair) du 16 décembre 1985 (état le 1er
-janvier 1992) [B]
-vu la loi du 4 décembre 1985 sur l'aménagement du territoire et des constructions (LATC) [C]
-vu la loi du 29 mai 1985 sur la santé publique (LSP) [D]
-vu le préavis du Département de la sécurité et de l'environnement [E]
+
+vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE)[^1]
+
+vu l'ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)[^2]
+
+vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)[^3]
+
+vu l'ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)[^4]
+
+vu le préavis du Département de la jeunesse, de l'environnement et de la sécurité
+
 arrête
-[A] Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
-[B] Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
-[C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[D] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[E] Voir l'organigramme de l'Etat de Vaud
 
-Art. 1
+###### Art. 1 But du règlement
 
-Objet du règlement
+<sup>1</sup> Le présent règlement a pour objet le contrôle obligatoire des installations de distribution de carburant quant au système de récupération des vapeurs d'essence et aux installations de sécurisation et d'évacuation des eaux.
 
-1 Le présent règlement a pour objet le contrôle obligatoire des postes de distribution d'essence.
+###### Art. 2 Autorité compétente
 
-Art. 2
+<sup>1</sup> Le service en charge de l'environnement[^5] (ci-après : le service) est l'autorité compétente pour organiser et effectuer le contrôle des installations de distribution de carburant.
 
-Contrôle obligatoire
+<sup>2</sup> Le service peut déléguer l'organisation et l'exécution des contrôles à des organismes privés ou publics extérieurs à l'administration.
 
-1 Tous les postes de distribution d'essence situés dans le Canton de Vaud font l'objet d'un contrôle de
+###### Art. 3 Inspecteurs cantonaux
 
-réception et d'un contrôle périodique afin de vérifier leur conformité aux normes figurant dans
-l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair) [B] .
-[B] Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
+<sup>1</sup> Le service exerce ses tâches notamment par l'intermédiaire d'inspecteurs cantonaux. Ces derniers ont les compétences suivantes :
 
-Art. 3
+- a. surveiller l'exercice des tâches déléguées ;
+- b. procéder à la mesure des systèmes et installations particuliers dont le contrôle n'a pas été délégué ;
+- c. intervenir comme médiateur en cas de litiges liés au contrôle entre une entreprise spécialisée et un propriétaire ou le responsable désigné d'installations de distribution de carburant ;
+- d. effectuer des contrôles par substitution ;
+- e. exiger la mise en conformité des installations.
 
-Autorité compétente
+###### Art. 4 Délégation en faveur de l'UPSA et l'ISS
 
-1 Le Service de l'environnement et de l'énergie (SEVEN) est compétent pour organiser et effectuer le
+<sup>1</sup> L'Etat de Vaud, représenté par le service, passe une convention avec l'Union professionnelle suisse de l'automobile (UPSA) en sa qualité d'inspectorat des stations-service (ci-après : ISS) réglant la délégation de l'organisation et de l'exécution des contrôles obligatoires des installations de distribution de carburant à cet organisme.
 
-contrôle des postes de distribution d'essence.
+###### Art. 5 Contrôleurs officiels et entreprises spécialisées
 
-1
+<sup>1</sup> À l'exception des systèmes et installations contrôlés par les inspecteurs cantonaux, le service procède au contrôle par l'intermédiaire d'un contrôleur officiel faisant partie d'une entreprise spécialisée.
 
-2 Le SEVEN peut déléguer l'organisation et l'exécution des contrôles à des organismes privés ou
+<sup>2</sup> Les contrôleurs officiels et les entreprises spécialisées habilitées à effectuer des travaux de contrôle au niveau des systèmes de récupération des vapeurs d'essence des installations de distribution de carburant sont désignés par l'ISS.
 
-publics extérieurs à l'administration.
+<sup>3</sup> Le contrôleur officiel doit être reconnu par le service selon les critères définis par ce dernier. Il doit notamment avoir suivi des cours de formation et de perfectionnement reconnus par le service.
 
-Art. 4
+<sup>4</sup> Les contrôleurs officiels exécutent le contrôle obligatoire des installations de distribution de carburant selon l'état de la technique.
 
-Surveillance
+###### Art. 6 Liste des entreprises spécialisées
 
-1 Le SEVEN, par l'intermédiaire d'inspecteurs cantonaux, surveille l'exercice des tâches qu'il délègue et
+<sup>1</sup> L'ISS tient à jour une liste des entreprises spécialisées validée par le service avec lesquelles elle collabore. La liste est publique et consultable sur le site internet de l'UPSA.
 
-règle les litiges liés au contrôle.
+###### Art. 7 Devoir et révocation
 
-Art. 5
+<sup>1</sup> Les contrôleurs officiels sont soumis au secret de fonction et font preuve de conscience professionnelle et de diligence dans l'accomplissement de leurs tâches.
 
-Contrôle de réception
+<sup>2</sup> Si l'entreprise spécialisée ou le contrôleur officiel viole intentionnellement ou par négligence grave ou répétée ses obligations, l'ISS et le service peuvent la ou le révoquer temporairement ou définitivement.
 
-1 Les nouveaux postes de distribution d'essence et ceux ayant subi des transformations importantes
+###### Art. 8 Responsabilités
 
-sont soumis à un contrôle de réception par l'intermédiaire d'un contrôleur officiel dans les trois mois à
-partir de leur mise en service. Ce contrôle ne peut être confié qu'à des contrôleurs officiels qui ne sont
-liés ni au maître de l'ouvrage, ni au constructeur, ni à la marque d'essence représentée.
-2 En cas de dépassement des valeurs limites fixées par l'OPair [B] , le SEVEN impartit un délai de 30
+<sup>1</sup> Toute intervention sur les installations de distribution de carburant se fait sous la responsabilité de l'entreprise spécialisée.
 
-jours au propriétaire ou au responsable désigné pour faire procéder à une mise en conformité.
-3 Un nouveau contrôle est effectué après la mise en conformité.
+<sup>2</sup> Les entreprises spécialisées sont tenues de contracter à leur charge les assurances nécessaires à l'exercice de leur activités (RC, casco, etc.).
 
-[B] Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
+###### Art. 9 Obligations du propriétaire
 
-Art. 6
+<sup>1</sup> Le propriétaire ou le responsable désigné (ci-après : le propriétaire) d'installations de distribution de carburant a l'obligation de laisser contrôler son installation en tout temps.
 
-Contrôle périodique
+###### Art. 10 Types de contrôle
 
-1 Les postes de distribution d'essence sont soumis à un contrôle périodique par l'intermédiaire d'un
+<sup>1</sup> Les installations de distribution de carburant sises dans le Canton de Vaud font l'objet d'un contrôle qui comprend :
 
-contrôleur officiel.
+- a. un contrôle de réception en matière de protection de l'air : le premier contrôle lors de la mise en service de l'installation de distribution de carburant, nouvelle, notablement modifiée ou assainie (contrôle de réception en matière de protection de l'air), et
+- b. les contrôles périodiques suivant les mesures de réception en matière de protection de l'air et des eaux, effectués selon la périodicité au sens de l'art. 12.
 
-2 La périodicité et la forme du contrôle sont déterminées par le SEVEN sur la base des
+<sup>2</sup> Le contrôle permet de vérifier la conformité des installations de distribution des carburant à la législation en matière de protection de l'air et des eaux[^2][^3][^4], ainsi qu'aux directives en découlant selon l'état de la technique.
 
-recommandations fédérales.
+###### Art. 11 Contrôle de réception
 
-Art. 7
+<sup>1</sup> Les installations de distribution de carburant, nouvelles, notablement modifiées ou assainies, sont soumises à un contrôle de réception effectué par un contrôleur officiel dans les trois mois à partir de leur mise en service. Ce contrôle ne peut être confié qu'à des contrôleurs officiels qui ne sont liés ni au maître de l'ouvrage, ni au constructeur, ni à la marque de carburant représentée.
 
-Remise en état
+###### Art. 12 Contrôle périodique
 
-1 En cas de dépassement des valeurs limites de l'OPair [B] constaté lors du contrôle périodique, le
+<sup>1</sup> Les installations de distribution de carburant sont soumises à un contrôle périodique effectué par un contrôleur officiel.
 
-SEVEN impartit un délai de trente jours au propriétaire ou au responsable désigné pour procéder à la
-mise en conformité de l'installation par l'intermédiaire d'une entreprise spécialisée agréée par le
-SEVEN.
-2 L'entreprise spécialisée effectue un contrôle de vérification après la mise en conformité.
+<sup>2</sup> Le service et l'ISS déterminent la périodicité et la forme du contrôle sur la base des recommandations fédérales et de directives.
 
-[B] Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
+###### Art. 13 Périodicité du contrôle
 
-Art. 8
+<sup>1</sup> La conformité des installations de distribution de carburant aux exigences légales (ci-après : conformité) doit être vérifiée par le contrôleur officiel en règle générale :
 
-Assainissement
+- a. tous les 6 mois à 3 ans pour les systèmes de récupération des vapeurs d'essence, sous réserve de dispositions divergentes selon l'état de la technique ;
+- b. tous les 6 ans pour les installations de sécurisation et d'évacuation des eaux.
 
-1 Lorsqu'une installation ne peut pas être remise en conformité dans le délai imparti, le SEVEN fixe un
+<sup>2</sup> Les contrôles du système de récupération des vapeurs d'essence et de l'installation de sécurisation et d'évacuation des eaux doivent être effectués simultanément dans la mesure du possible.
 
-délai d'assainissement.
+<sup>3</sup> Après remise en état à la suite d'une déclaration de non-conformité, le service ordonne un contrôle subséquent dans un délai d'un an.
 
-Art. 9
+###### Art. 14 Rapport de contrôle
 
-Mise hors service
+<sup>1</sup> Le contrôleur officiel établit un rapport de contrôle qui conclut à la conformité ou à la non-conformité des installations de distribution de carburant. Ce rapport est transmis au propriétaire et à l'ISS.
 
-1 Lorsqu'une installation n'est pas conforme au terme du délai d'assainissement, le SEVEN peut exiger,
+<sup>2</sup> En cas de non-respect des exigences fixées par la législation en matière de protection de l'air et des eaux[^2][^3][^4]constaté lors du contrôle périodique, les installations de distribution de carburant sont déclarées non conformes.
 
-après sommation, la mise hors service de cette installation.
+<sup>3</sup> L'ISS centralise et met à disposition du service les rapports de contrôle et lui transmet les rapports concluant à la non-conformité des installations de distribution de carburant.
 
-2
+###### Art. 15 Réglage pour la protection de l'air
 
-Art. 10
+<sup>1</sup> En cas de non-conformité, le propriétaire ou le responsable désigné fait procéder dans un délai de trente jours au réglage de l'installation de distribution de carburant pour la mettre en conformité.
 
-Contrôleurs officiels et entreprises spécialisées
+<sup>2</sup> Après le réglage et dans ce même délai, le propriétaire est tenu de faire parvenir à l'ISS une attestation de mise en conformité établie par une entreprise spécialisée.
 
-1 Les contrôleurs officiels et les entreprises spécialisées habilitées à effectuer des travaux de contrôle,
+<sup>3</sup> Si l'installation de distribution de carburant n'est pas conforme après qu'un réglage ait été effectué, le propriétaire doit faire procéder à l'assainissement de l'installation.
 
-de réglage et de mise en conformité des postes de distribution d'essence sont désignés par le
-Département de la sécurité et de l'environnement.
+###### Art. 16 Assainissement
 
-2 Le Département de la sécurité et de l'environnement définit les conditions qui doivent être remplies
+<sup>1</sup> Si les installations de distribution de carburant ne sont pas conformes, le service impartit au propriétaire un délai pour faire procéder à l'assainissement de l'installation.
 
-dans des directives.
+<sup>2</sup> Au besoin, il impose une réduction de l'activité ou l'arrêt des installations de distribution de carburant pour la durée de l'assainissement.
 
-Art. 11
+<sup>3</sup> Les installations de distribution de carburant en assainissement restent soumises au contrôle.
 
-Matériel de mesure
+<sup>4</sup> Après les travaux d'assainissement et dans ce même délai, le propriétaire est tenu de faire parvenir au service et à l'ISS une attestation d'assainissement établie par une entreprise spécialisée ou un rapport de contrôle établi par un contrôleur officiel.
 
-1 Le matériel de mesure doit être homologué.
+<sup>5</sup> À l'issue de l'assainissement, l'installation de distribution de carburant doit respecter les exigences selon l'état de la technique concernant les nouvelles installations.
 
-Art. 12
+###### Art. 17 Mise hors service
 
-Tarif
+<sup>1</sup> Lorsqu'une installation de distribution de carburant n'est pas conforme au terme du délai d'assainissement, le service peut ordonner, après sommation, sa mise hors service. Il en est de même lorsque l'exploitant d'une installation de distribution de carburant s'oppose sans raison à un contrôle périodique.
 
-1 Les contrôles sont effectués aux frais du propriétaire ou du responsable désigné au tarif suivant:
+###### Art. 18 Matériel et technique de mesure
 
-a)Mesures de réception:
-- forfait de base par station
+<sup>1</sup> Le matériel de mesure doit être homologué et entretenu régulièrement selon les directives et les exigences fédérales.
 
-Fr. 240.-
+<sup>2</sup> La technique de mesure est celle décrite par l'aide à l'exécution fédérale pour les stations-service, ainsi que les recommandations reconnues.
 
-- supplément par pistolet
-- (système passif)
+###### Art. 19 Tarif et émoluments administratifs
 
-Fr. 49.-
+<sup>1</sup> Les contrôles sont effectués aux frais du propriétaire ou du responsable désigné au tarif fixé par l'entreprise spécialisée.
 
-- supplément par pistolet
-- (système actif)
+<sup>2</sup> Le service perçoit un émolument administratif pour la protection de l'air de Fr. 15.-, hors taxes, et pour la protection des eaux de Fr. 10.–, hors taxes.
 
-Fr. 65.-
+<sup>3</sup> L'ISS perçoit un émolument administratif pour la protection de l'air de Fr. 80.– et de Fr. 3. – par pistolet, hors taxes, et pour la protection des eaux de Fr. 40.-, hors taxes.
 
-- travaux en régie dès la 2e heure Fr. 124.50
-b)Contrôles périodiques:
-- forfait de base par station
+| Perception d'émoluments administratifs (hors taxes) : | Protection de l'air | Protection des eaux |
+|---|---|---|
+| Service | Fr. 15.- | Fr. 10.- |
+| ISS | Fr. 80.- + Fr. 3.- par pistolet | Fr. 40.- |
 
-Fr. 240.-
+<sup>4</sup> Tous les montants sont encaissés par l'entreprise spécialisée qui reverse tous les émoluments administratifs à l'ISS. L'ISS reverse l'émolument administratif cantonal au service. L'entreprise spécialisée fait figurer sur la facture de contrôle ses honoraires de manière séparée des émoluments administratifs.
 
-- supplément par pistolet
-- (système passif)
+###### Art. 20 Dispositions pénales
 
-Fr. 49.-
+<sup>1</sup> Le propriétaire de l'installation de distribution de carburant soumis au contrôle qui :
 
-- supplément par pistolet
-- (système actif)
+- a. refuse l'accès à l'installation à un contrôleur officiel ou à un inspecteur cantonal ou s'oppose sans motif valable au contrôle de ses installations de distribution de carburant ;
+- b. ne fait pas exécuter les travaux de réglage ou d'assainissement prescrits par le service ou ne fournit pas de rapport de mesure qui atteste de la remise en état de son installation à l'issue du délai ;
+- c. n'obtempère pas à la décision de mise hors service de l'installation<br><br>est passible d'une amende de Fr. 20'000.-- au maximum.
 
-Fr. 65.-
+<sup>2</sup> La poursuite s'exerce conformément à la loi sur les contraventions.
 
-2 Un forfait de Fr. 100.- est prélevé par l'organe de contrôle pour la gestion administrative.
-3 Les montants ci-dessus s'entendent sans TVA et peuvent être adaptés au renchérissement au 1er
+###### Art. 21
 
-janvier de chaque année.
+<sup>1</sup> Le règlement du 2 juin 1999 sur le contrôle obligatoire des postes de distribution d'essence est abrogé.
 
-Art. 13
+###### Art. 22
 
-Disposition pénale
+<sup>1</sup> Le Département de la jeunesse, de l'environnement et de la sécurité est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2023.
 
-1 Le propriétaire ou le responsable désigné qui:
-
-3
-
-a. s'oppose sans motif valable au contrôle de réception ou périodique de ses postes de
-distribution d'essence selon les dispositions du présent règlement;
-b. ne fait pas exécuter des travaux d'assainissement prescrits par le SEVEN;
-c. n'obtempère pas à la décision de mise hors service de l'installation
-est passible d'une amende de Fr. 20 000.- au maximum.
-2 La poursuite s'exerce conformément à la loi sur les contraventions [F] .
-
-[F] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-Art. 14
-1 Le règlement du 27 mars 1996 sur le contrôle obligatoire des postes de distribution d'essence est
-
-abrogé.
-
-Art. 15
-1 Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement
-
-qui entre immédiatement en vigueur.
-
-4
+[^1]: Loi fédérale du 07.10.1983 sur la protection de l'environnement, RS 814.01
+[^2]: Ordonnance du 16.12.1985 sur la protection de l'air, RS 814.318.142.1
+[^3]: Loi fédérale du 24.01.1991 sur la protection des eaux, RS 814.20
+[^4]: Ordonnance du 28.10.1998 sur la protection des eaux, RS 814.201
+[^5]: Voir l'organigramme de l'Etat de Vaud
