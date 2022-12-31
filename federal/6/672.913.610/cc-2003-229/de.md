@@ -4,8 +4,8 @@ sr: "672.913.610"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/229"
 title: "Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-229-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2003-229-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>zum schweizerisch-deutschen<br>Doppelbesteuerungsabkommen
 
-vom 30. April 2003 (Stand am 1. Januar 2022)
+vom 30. April 2003 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -33,39 +33,39 @@ verordnet:
 
 <sup>1</sup> Der in der Bundesrepublik Deutschland ansässige Anspruchsberechtigte[^6] hat die Erstattung der Verrechnungssteuer mit Formular 85 zu beantragen.
 
-<sup>2</sup> Der Antragsteller hat den Antrag im Doppel auszufüllen und beide Ausfertigungen dem für ihn zuständigen deutschen Finanzamt zu unterbreiten. Dieses behält eine Ausfertigung und gibt das für die Eidgenössische Steuerverwaltung bestimmte Exemplar mit der auf dem Formular vorgesehenen Bestätigung dem Antragsteller zurück.
+<sup>2</sup> Der Antragsteller hat den Antrag im Doppel auszufüllen und beide Ausfertigungen dem für ihn zuständigen deutschen Finanzamt zu unterbreiten. Dieses behält eine Ausfertigung und gibt das für die Eidgenössische Steuerverwaltung (ESTV) bestimmte Exemplar mit der auf dem Formular vorgesehenen Bestätigung dem Antragsteller zurück.[^7]
 
-<sup>3</sup> Der Antragsteller hat die bestätigte Ausfertigung des Antrages innert drei Jahren nach Ablauf des Kalenderjahres, in dem die Dividenden oder Zinsen fällig geworden sind, der Eidgenössischen Steuerverwaltung in Bern einzureichen.
+<sup>3</sup> Der Antragsteller hat die bestätigte Ausfertigung des Antrages innert drei Jahren nach Ablauf des Kalenderjahres, in dem die Dividenden oder Zinsen fällig geworden sind, der ESTV[^8] in Bern einzureichen.
 
-<sup>4</sup> Die Eidgenössische Steuerverwaltung prüft den Antrag auf seine Berechtigung und seine Richtigkeit. Notwendige ergänzende Auskünfte und Beweismittel holt sie direkt beim Antragsteller ein.[^7]
+<sup>4</sup> Die ESTV prüft den Antrag auf seine Berechtigung und seine Richtigkeit. Notwendige ergänzende Auskünfte und Beweismittel holt sie direkt beim Antragsteller ein.[^9]
 
-<sup>5</sup> Die Eidgenössische Steuerverwaltung teilt das Prüfungsergebnis dem Antragsteller schriftlich mit und überweist den Erstattungsbetrag an die im Antrag angegebene Adresse.[^8]
+<sup>5</sup> Die ESTV teilt das Prüfungsergebnis dem Antragsteller schriftlich mit und überweist den Erstattungsbetrag an die im Antrag angegebene Adresse.[^10]
 
-<sup>6</sup> Wird ein Antrag ganz oder teilweise abgewiesen, so kann der Antragsteller von der Eidgenössischen Steuerverwaltung einen Entscheid verlangen. Dieser wird mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.[^9]
+<sup>6</sup> Wird ein Antrag ganz oder teilweise abgewiesen, so kann der Antragsteller von der ESTV einen Entscheid verlangen. Dieser wird mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.[^11]
 
-###### Art. 3[^10] Meldeverfahren für Dividenden aus wesentlichen Beteiligungen
+###### Art. 3[^12] Meldeverfahren für Dividenden aus wesentlichen Beteiligungen
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung kann einer schweizerischen Gesellschaft auf Gesuch hin die Bewilligung erteilen, die einer deutschen Kapitalgesellschaft ausgerichteten Dividenden ohne Abzug der Verrechnungssteuer auszurichten, wenn die Voraussetzungen nach Artikel 10 Absatz 3 des Abkommens erfüllt sind.
+<sup>1</sup> Die ESTV kann einer schweizerischen Gesellschaft auf Gesuch hin die Bewilligung erteilen, die einer deutschen Gesellschaft im Sinne von Artikel 3 Absatz 1 Buchstabe e des Abkommens ausgerichteten Dividenden ohne Abzug der Verrechnungssteuer auszurichten, wenn die Voraussetzungen nach Artikel 10 Absatz 3 des Abkommens erfüllt sind.[^13]
 
 <sup>2</sup> Das Gesuch ist vor Fälligkeit der Dividenden mit amtlichem Formular einzureichen.
 
-<sup>3</sup> Die Eidgenössische Steuerverwaltung prüft das Gesuch. Eine Bewilligung wird nur erteilt, wenn feststeht, dass die deutsche Kapitalgesellschaft, auf die die Steuer zu überwälzen wäre, nach Artikel 10 Absatz 3 des Abkommens Anspruch auf die für wesentliche Beteiligungen vorgesehene Entlastung von dieser Steuer hat. Die Bewilligung wird schriftlich mitgeteilt und gilt drei Jahre.
+<sup>3</sup> Die ESTV prüft das Gesuch. Eine Bewilligung wird nur erteilt, wenn feststeht, dass die deutsche Gesellschaft, auf die die Steuer zu überwälzen wäre, nach Artikel 10 Absatz 3 des Abkommens Anspruch auf die für wesentliche Beteiligungen vorgesehene Entlastung von dieser Steuer hat. Die Bewilligung wird schriftlich mitgeteilt und gilt fünf Jahre.[^14]
 
-<sup>4</sup> Wird das Gesuch ganz oder teilweise abgelehnt, so kann die schweizerische Gesellschaft von der Eidgenössischen Steuerverwaltung einen Entscheid verlangen. Dieser wird ihr mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.
+<sup>4</sup> Wird das Gesuch ganz oder teilweise abgelehnt, so kann die schweizerische Gesellschaft von der ESTV einen Entscheid verlangen. Dieser wird ihr mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.
 
-<sup>5</sup> Die die Dividenden zahlende schweizerische Gesellschaft muss der Eidgenössischen Steuerverwaltung unverzüglich Meldung erstatten, sobald die Voraussetzungen für die Beanspruchung des Meldeverfahrens nicht mehr erfüllt sind.
+<sup>5</sup> Die die Dividenden zahlende schweizerische Gesellschaft muss der ESTV unverzüglich Meldung erstatten, sobald die Voraussetzungen für die Beanspruchung des Meldeverfahrens nicht mehr erfüllt sind.
 
-###### Art. 3a[^11] Meldung an die Eidgenössische Steuerverwaltung
+###### Art. 3a[^15] Meldung an die ESTV
 
-<sup>1</sup> Verfügt die die Dividenden zahlende schweizerische Gesellschaft über eine Bewilligung, so meldet sie die Ausrichtung der Dividende unaufgefordert und innert 30 Tagen mit Formular 108. Dieses ist zusammen mit dem amtlichen Erhebungsformular bei der Eidgenössischen Steuerverwaltung einzureichen.
+<sup>1</sup> Verfügt die die Dividenden zahlende schweizerische Gesellschaft über eine Bewilligung, so meldet sie die Ausrichtung der Dividende unaufgefordert und innert 30 Tagen mit Formular 108. Dieses ist zusammen mit dem amtlichen Erhebungsformular bei der ESTV einzureichen.
 
-<sup>2</sup> Absatz 1 gilt auch, wenn ein Bewilligungsgesuch nicht eingereicht oder noch nicht darüber entschieden wurde. Liegt ein Bewilligungsgesuch nicht vor, so ist dieses zusammen mit dem Formular 108 nachzureichen. Ergibt die Prüfung der Eidgenössischen Steuerverwaltung, dass vom Meldeverfahren zu Unrecht Gebrauch gemacht wurde, so werden die Verrechnungssteuer und ein allfälliger Verzugszins nacherhoben. Wird die Nacherhebung bestritten, so trifft die Eidgenössische Steuerverwaltung einen Entscheid.
+<sup>2</sup> Absatz 1 gilt auch, wenn ein Bewilligungsgesuch nicht eingereicht oder noch nicht darüber entschieden wurde. Liegt ein Bewilligungsgesuch nicht vor, so ist dieses zusammen mit dem Formular 108 nachzureichen. Ergibt die Prüfung der ESTV, dass vom Meldeverfahren zu Unrecht Gebrauch gemacht wurde, so werden die Verrechnungssteuer und ein allfälliger Verzugszins nacherhoben. Wird die Nacherhebung bestritten, so trifft die ESTV einen Entscheid.
 
-<sup>3</sup> Die Eidgenössische Steuerverwaltung kann den zuständigen deutschen Behörden Doppel der Formulare 108 übermitteln.
+<sup>3</sup> Die ESTV kann den zuständigen deutschen Behörden Doppel der Formulare 108 übermitteln.
 
-###### Art. 4[^12] Rechtsmittel
+###### Art. 4[^16] Rechtsmittel
 
-Entscheide der Eidgenössischen Steuerverwaltung unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
+Entscheide der ESTV unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 # 2. Abschnitt: Deutsche Quellensteuern von Dividenden, Zinsen und Lizenzgebühren
 
@@ -93,75 +93,75 @@ e. R-D 5: Dividenden, Kapitalgesellschaften mit unmittelbarer Beteiligung von mi
 
 <sup>1</sup> Die kantonale Steuerbehörde, welcher der Antrag unterbreitet wird, prüft, ob die Voraussetzungen für die Entlastung von den deutschen Steuern erfüllt sind.
 
-<sup>2</sup> Ist der Antrag begründet, so bescheinigt dies die kantonale Steuerbehörde auf den für die deutschen Behörden und die Eidgenössische Steuerverwaltung bestimmten Ausfertigungen des Antrags. Eine Ausfertigung des Antrags behält sie bei ihren Akten.
+<sup>2</sup> Ist der Antrag begründet, so bescheinigt dies die kantonale Steuerbehörde auf den für die deutschen Behörden und die ESTV bestimmten Ausfertigungen des Antrags. Eine Ausfertigung des Antrags behält sie bei ihren Akten.
 
 <sup>3</sup>
 
 Die kantonale Steuerbehörde sendet die bescheinigten Ausfertigungen:
 
 - a. eines Antrags auf Formular R-D 1 oder R-D 3, zusammen mit den Beilagen, dem Antragsteller zurück; dieser hat die Ausfertigungen innerhalb von vier Jahren nach Ablauf des Kalenderjahres, in dem die Erträge zugeflossen sind, beim Bundesamt für Finanzen in Bonn einzureichen;
-- b. eines Antrags auf Formular R-D 2, R-D 4 oder R-D 5, zusammen mit den Beilagen, der Eidgenössischen Steuerverwaltung in Bern zu; diese behält <br> eine Ausfertigung bei ihren Akten und leitet die andere mit den Beilagen an das Bundesamt für Finanzen in Bonn weiter.
+- b. eines Antrags auf Formular R-D 2, R-D 4 oder R-D 5, zusammen mit den Beilagen, der ESTV in Bern zu; diese behält eine Ausfertigung bei ihren Akten und leitet die andere mit den Beilagen an das Bundesamt für Finanzen in Bonn weiter.
 
-<sup>4</sup> Die kantonalen Steuerbehörden und die Eidgenössische Steuerverwaltung sind berechtigt, ergänzende Erhebungen anzustellen.
+<sup>4</sup> Die kantonalen Steuerbehörden und die ESTV sind berechtigt, ergänzende Erhebungen anzustellen.
 
 # 3. Abschnitt: Allgemeiner Informationsaustausch
 
 ###### Art. 8
 
-<sup>1</sup> Für die Erteilung der in Artikel 27 Absatz 1 Buchstabe a des Abkommens vor-gesehenen Auskünfte an die deutschen Behörden ist auf schweizerischer Seite die Eidgenössische Steuerverwaltung zuständig. Deutsche Auskunftsbegehren, die bei anderen Behörden eingehen, sind an die Eidgenössische Steuerverwaltung weiterzuleiten.
+<sup>1</sup> Für die Erteilung der in Artikel 27 Absatz 1 Buchstabe a des Abkommens vor-gesehenen Auskünfte an die deutschen Behörden ist auf schweizerischer Seite die ESTV zuständig. Deutsche Auskunftsbegehren, die bei anderen Behörden eingehen, sind an die ESTV weiterzuleiten.
 
-<sup>2</sup> Über Anstände, die sich wegen der Erteilung solcher Auskünfte ergeben, entscheidet die Eidgenössische Steuerverwaltung.
+<sup>2</sup> Über Anstände, die sich wegen der Erteilung solcher Auskünfte ergeben, entscheidet die ESTV.
 
-<sup>3</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^13]
+<sup>3</sup> Der Entscheid der ESTV unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^17]
 
 # 4. Abschnitt: Informationsaustausch bei Betrugsdelikten
 
 ###### Art. 9 Vorprüfung deutscher Ersuchen
 
-<sup>1</sup> Ersuchen der zuständigen deutschen Behörden um Informationsaustausch bei Betrugsdelikten nach Artikel 27 Absatz 1 Buchstabe b des Abkommens werden von der Eidgenössischen Steuerverwaltung vorgeprüft.
+<sup>1</sup> Ersuchen der zuständigen deutschen Behörden um Informationsaustausch bei Betrugsdelikten nach Artikel 27 Absatz 1 Buchstabe b des Abkommens werden von der ESTV vorgeprüft.
 
-<sup>2</sup> Kann einem Ersuchen um Informationsaustausch nicht entsprochen werden, so teilt die Eidgenössische Steuerverwaltung dies der zuständigen deutschen Behörde mit. Diese kann ihr Ersuchen ergänzen.
+<sup>2</sup> Kann einem Ersuchen um Informationsaustausch nicht entsprochen werden, so teilt die ESTV dies der zuständigen deutschen Behörde mit. Diese kann ihr Ersuchen ergänzen.
 
-<sup>3</sup> Zeigt die Vorprüfung, dass die Erfüllung der Voraussetzungen nach Artikel 27 Absatz 1 Buchstabe b des Abkommens in Verbindung mit Ziffer 3 Buchstabe a des Protokolls glaubhaft gemacht ist, so informiert die Eidgenössische Steuerverwaltung diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden.
+<sup>3</sup> Zeigt die Vorprüfung, dass die Erfüllung der Voraussetzungen nach Artikel 27 Absatz 1 Buchstabe b des Abkommens in Verbindung mit Ziffer 3 Buchstabe a des Protokolls glaubhaft gemacht ist, so informiert die ESTV diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden.
 
-<sup>4</sup> Die Eidgenössische Steuerverwaltung ersucht den Informationsinhaber gleichzeitig, ihr die Informationen zuzustellen und eine betroffene Person mit ausländischem Wohnsitz aufzufordern, in der Schweiz einen Zustellungsbevollmächtigten zu bezeichnen.
+<sup>4</sup> Die ESTV ersucht den Informationsinhaber gleichzeitig, ihr die Informationen zuzustellen und eine betroffene Person mit ausländischem Wohnsitz aufzufordern, in der Schweiz einen Zustellungsbevollmächtigten zu bezeichnen.
 
 ###### Art. 10 Beschaffung der Information
 
-<sup>1</sup> Übergibt der Informationsinhaber die verlangten Informationen der Eidgenössischen Steuerverwaltung, so prüft diese die Informationen und erlässt eine Schlussverfügung.
+<sup>1</sup> Übergibt der Informationsinhaber die verlangten Informationen der ESTV, so prüft diese die Informationen und erlässt eine Schlussverfügung.
 
-<sup>2</sup> Stimmt der Informationsinhaber oder die betroffene Person oder ihr Zustellungsbevollmächtigter der Übergabe der verlangten Informationen innerhalb von 14 Tagen nicht zu, so erlässt die Eidgenössische Steuerverwaltung gegenüber dem Informationsinhaber eine Verfügung, mit der sie die Herausgabe der im deutschen Ersuchen bezeichneten Informationen verlangt.
+<sup>2</sup> Stimmt der Informationsinhaber oder die betroffene Person oder ihr Zustellungsbevollmächtigter der Übergabe der verlangten Informationen innerhalb von 14 Tagen nicht zu, so erlässt die ESTV gegenüber dem Informationsinhaber eine Verfügung, mit der sie die Herausgabe der im deutschen Ersuchen bezeichneten Informationen verlangt.
 
 ###### Art. 11 Rechte der betroffenen Person
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung eröffnet die an den Informationsinhaber gerichtete Verfügung sowie eine Kopie des Ersuchens der zuständigen deutschen Behörde auch der betroffenen Person oder deren Zustellungsbevollmächtigtem, sofern im Ersuchen nicht ausdrücklich die Geheimhaltung verlangt wird.
+<sup>1</sup> Die ESTV eröffnet die an den Informationsinhaber gerichtete Verfügung sowie eine Kopie des Ersuchens der zuständigen deutschen Behörde auch der betroffenen Person oder deren Zustellungsbevollmächtigtem, sofern im Ersuchen nicht ausdrücklich die Geheimhaltung verlangt wird.
 
-<sup>2</sup> Hat eine betroffene Person mit ausländischem Wohnsitz keinen Zustellungsbevollmächtigten bezeichnet, so ist die Eröffnung von der zuständigen deutschen Behörde nach deutschem Recht vorzunehmen. Gleichzeitig setzt die Eidgenössische Steuerverwaltung der Person eine Frist zur Zustimmung zum Informationsaustausch oder zur Bestellung eines Zustellungsbevollmächtigten.
+<sup>2</sup> Hat eine betroffene Person mit ausländischem Wohnsitz keinen Zustellungsbevollmächtigten bezeichnet, so ist die Eröffnung von der zuständigen deutschen Behörde nach deutschem Recht vorzunehmen. Gleichzeitig setzt die ESTV der Person eine Frist zur Zustimmung zum Informationsaustausch oder zur Bestellung eines Zustellungsbevollmächtigten.
 
 <sup>3</sup>
 
 Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akten nehmen. Die Akteneinsicht und die Teilnahme am Verfahren dürfen nur verweigert werden:
 
-- a. für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe nach Artikel 80*b* Absatz 2 des Rechtshilfegesetzes vom 20. März 1981[^14] bestehen; oder
+- a. für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe nach Artikel 80*b* Absatz 2 des Rechtshilfegesetzes vom 20. März 1981[^18] bestehen; oder
 - b. wenn Artikel 27 des Abkommens dies erfordert.
 
-<sup>4</sup> Gegenstände, Dokumente und Unterlagen, die der Eidgenössischen Steuerverwaltung ausgehändigt oder von ihr beschafft wurden, dürfen nicht zur Durchsetzung des schweizerischen Steuerrechts verwendet werden. Artikel 16 Absatz 4 bleibt vorbehalten.
+<sup>4</sup> Gegenstände, Dokumente und Unterlagen, die der ESTV ausgehändigt oder von ihr beschafft wurden, dürfen nicht zur Durchsetzung des schweizerischen Steuerrechts verwendet werden. Artikel 16 Absatz 4 bleibt vorbehalten.
 
 ###### Art. 12 Zwangsmassnahmen
 
-<sup>1</sup> Werden die in der Verfügung verlangten Informationen nicht innert der verfügten Frist der Eidgenössischen Steuerverwaltung übergeben, so können Massnahmen unter Anwendung von Zwang durchgeführt werden. Dabei können Hausdurchsuchungen vorgenommen sowie Gegenstände, Dokumente und Unterlagen in Schriftform oder auf Bild- oder Datenträgern beschlagnahmt werden.
+<sup>1</sup> Werden die in der Verfügung verlangten Informationen nicht innert der verfügten Frist der ESTV übergeben, so können Massnahmen unter Anwendung von Zwang durchgeführt werden. Dabei können Hausdurchsuchungen vorgenommen sowie Gegenstände, Dokumente und Unterlagen in Schriftform oder auf Bild- oder Datenträgern beschlagnahmt werden.
 
-<sup>2</sup> Zwangsmassnahmen sind vom Direktor der Eidgenössischen Steuerverwaltung oder von dessen Stellvertreter anzuordnen. Sie sind von besonders ausgebildeten Personen durchzuführen.
+<sup>2</sup> Zwangsmassnahmen sind vom Direktor der ESTV oder von dessen Stellvertreter anzuordnen. Sie sind von besonders ausgebildeten Personen durchzuführen.
 
-<sup>3</sup> Ist Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet werden, so darf die besonders ausgebildete Person von sich aus eine Zwangsmassnahme durchführen. Die Massnahme ist innert drei Tagen vom Direktor der Eidgenössischen Steuerverwaltung oder von seinem Stellvertreter zu genehmigen.
+<sup>3</sup> Ist Gefahr im Verzug und kann eine Massnahme nicht rechtzeitig angeordnet werden, so darf die besonders ausgebildete Person von sich aus eine Zwangsmassnahme durchführen. Die Massnahme ist innert drei Tagen vom Direktor der ESTV oder von seinem Stellvertreter zu genehmigen.
 
-<sup>4</sup> Die Polizei der Kantone und Gemeinden unterstützt die Eidgenössische Steuerverwaltung bei der Durchführung der Zwangsmassnahmen.
+<sup>4</sup> Die Polizei der Kantone und Gemeinden unterstützt die ESTV bei der Durchführung der Zwangsmassnahmen.
 
 ###### Art. 13 Durchsuchung von Räumen
 
 <sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Informationsaustausch stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^15] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^19] über das Verwaltungsstrafrecht.
 
 ###### Art. 14 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -175,29 +175,29 @@ Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akte
 
 ###### Art. 15 Vereinfachte Ausführung
 
-<sup>1</sup> Stimmt die betroffene Person der Aushändigung der Informationen an die zuständige deutsche Behörde zu, so kann sie die Eidgenössische Steuerverwaltung darüber schriftlich informieren. Die Zustimmung ist unwiderruflich.
+<sup>1</sup> Stimmt die betroffene Person der Aushändigung der Informationen an die zuständige deutsche Behörde zu, so kann sie die ESTV darüber schriftlich informieren. Die Zustimmung ist unwiderruflich.
 
-<sup>2</sup> Die Eidgenössische Steuerverwaltung hält die Zustimmung schriftlich fest und schliesst das Verfahren durch Übermittlung der Informationen an die zuständige Behörde.
+<sup>2</sup> Die ESTV hält die Zustimmung schriftlich fest und schliesst das Verfahren durch Übermittlung der Informationen an die zuständige Behörde.
 
 <sup>3</sup> Betrifft die Zustimmung nur einen Teil der Informationen, so werden die restlichen Gegenstände, Dokumente oder Unterlagen nach den Artikeln 10 ff. beschafft und mittels Schlussverfügung übermittelt.
 
 ###### Art. 16 Abschluss des Verfahrens
 
-<sup>1</sup> Die Eidgenössische Steuerverwaltung erlässt eine begründete Schlussverfügung. Darin äussert sie sich zur Frage, ob ein Abgabebetrug vorliegt, und entscheidet über die Übermittlung von Gegenständen, Dokumenten und Unterlagen an die zuständige deutsche Behörde.
+<sup>1</sup> Die ESTV erlässt eine begründete Schlussverfügung. Darin äussert sie sich zur Frage, ob ein Abgabebetrug vorliegt, und entscheidet über die Übermittlung von Gegenständen, Dokumenten und Unterlagen an die zuständige deutsche Behörde.
 
 <sup>2</sup> Die Verfügung wird der betroffenen Person oder ihrem Zustellungsbevollmächtigten eröffnet.
 
 <sup>3</sup> Hat eine betroffene Person mit ausländischem Wohnsitz keinen Zustellungsbevollmächtigten bezeichnet, so erfolgt die Eröffnung durch Publikation im Bundesblatt.
 
-<sup>4</sup> Nach Eintritt der Rechtskraft der Schlussverfügung sowie im Rahmen der vereinfachten Ausführung nach Artikel 15 können die der zuständigen deutschen Behörde übermittelten Informationen von der Eidgenössischen Steuerverwaltung verwendet werden.
+<sup>4</sup> Nach Eintritt der Rechtskraft der Schlussverfügung sowie im Rahmen der vereinfachten Ausführung nach Artikel 15 können die der zuständigen deutschen Behörde übermittelten Informationen von der ESTV verwendet werden.
 
 ###### Art. 17 Rechtsmittel
 
-<sup>1</sup> Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermittlung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^16]
+<sup>1</sup> Die Schlussverfügung der ESTV über die Übermittlung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^20]
 
 <sup>2</sup> Zur Beschwerde ist auch der Informationsinhaber befugt, soweit er eigene Interessen geltend macht.
 
-<sup>3</sup> …[^17]
+<sup>3</sup> …[^21]
 
 <sup>4</sup> Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfügung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit der Schlussverfügung angefochten werden.
 
@@ -205,13 +205,17 @@ Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akte
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Februar 1973[^18] zum schweizerisch-deutschen Doppelbesteuerungsabkommen wird aufgehoben.
+Die Verordnung vom 7. Februar 1973[^22] zum schweizerisch-deutschen Doppelbesteuerungsabkommen wird aufgehoben.
 
 ###### Art. 19 Übergangsbestimmungen
 
 <sup>1</sup> Das in Artikel 3 festgelegte Verfahren ist anwendbar auf Dividenden, die nach dem 30. Juni 2003 fällig werden.
 
 <sup>2</sup> Im Falle von Dividenden nach Artikel 3, die zwischen dem 1. Januar 2002 und dem 30. Juni 2003 fällig geworden sind, wird auf Antrag hin eine Rückerstattung von 35 Prozent gewährt. Sofern bereits eine Erstattung von 30 Prozent erfolgt ist, werden die restlichen 5 Prozent auf zusätzlichen Antrag hin erstattet.
+
+###### Art. 19a[^23] Übergangsbestimmung zur Änderung vom 4. Mai 2022
+
+Auf Bewilligungsgesuche, die beim Inkrafttreten der Änderung vom 4. Mai 2022 hängig sind, ist Artikel 3 Absätze 1 und 3 bisherigen Rechts anwendbar.
 
 ###### Art. 20 Inkrafttreten
 
@@ -223,15 +227,20 @@ Diese Verordnung tritt am 1. Juli 2003 in Kraft.
 [^4]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
 [^5]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
 [^6]: In dieser Verordnung werden Personen geschlechtergerecht bezeichnet, sofern dadurch die Lesbarkeit nicht beeinträchtigt wird. Wo Personenbezeichnungen nur in der maskulinen Form stehen, sind, sofern darunter natürliche Personen verstanden werden, stets solche beiderlei Geschlechts gemeint.
-[^7]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
-[^8]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^7]: Fassung gemäss Ziff. I 3 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
+[^8]: Ausdruck gemäss Ziff. I 3 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307). Diese Änd. wurde im ganzen Text berücksichtigt.
 [^9]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
-[^10]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^10]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
 [^11]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
-[^12]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^13]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^14]: SR 351.1
-[^15]: SR 313.0
+[^12]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^13]: Fassung gemäss Ziff. I 3 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
+[^14]: Fassung gemäss Ziff. I 3 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
+[^15]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
 [^16]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^17]: Aufgehoben durch Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^18]: [AS 1973 296]
+[^17]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^18]: SR 351.1
+[^19]: SR 313.0
+[^20]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^21]: Aufgehoben durch Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^22]: [AS 1973 296]
+[^23]: Eingefügt durch Ziff. I 3 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307).
