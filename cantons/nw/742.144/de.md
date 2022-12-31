@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "742.144"
-title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2022 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
+title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2023 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213996/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/229483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13543"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 742.144
 Regierungsratsbeschluss
 über die Festlegung der Referenztarife für das Jahr
-2022 für stationäre Behandlungen im Rahmen der
+2023 für stationäre Behandlungen im Rahmen der
 obligatorischen Krankenpflegeversicherung
-vom 15. Februar 2022 (Stand 1. Januar 2022)
+vom 31. Januar 2023 (Stand 1. Januar 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 41 des Bundesgesetzes vom 18. März 1994 über die
@@ -30,7 +30,7 @@ Leistungsauftrag des Standortkantons.
 
 Ziff. 2
 Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt
-eine Referenzbaserate in der Höhe von 9‘590 Franken (SwissDRG, CW
+eine Referenzbaserate in der Höhe von 9‘690 Franken (SwissDRG, CW
 1.0).
 1
 
@@ -62,13 +62,13 @@ Für den Bereich der Kinder- und Jugendpsychiatrie gilt eine Referenzbaserate in
 5
 
 Für den Bereich der Rehabilitation gilt eine Referenzbaserate in der
-Höhe von 674 Franken (ST Reha, CW 1.0).
+Höhe von 593 Franken (ST Reha, CW 1.0).
 6
 
 Ziff. 3
 1
 
-Die Referenztarife gelten rückwirkend ab 1. Januar 2022.
+Die Referenztarife gelten rückwirkend ab 1. Januar 2023.
 
 Ziff. 4
 Der Regierungsrat behält sich vor, bei wesentlichen Änderungen, insbesondere bei endgültig genehmigten oder festgesetzten Tarifen, die
@@ -94,7 +94,6 @@ Den Einsprachen gegen diesen Beschluss wird die aufschiebende Wirkung entzogen.
 NG 742.1
 
 742.144
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -106,20 +105,19 @@ Element
 
 Fundstelle
 
-15.02.2022
+31.01.2023
 
-01.01.2022
+01.01.2023
 
 Erlass
 
 Erstfassung
 
-2022-010
+2023-005
 
 3
 
 742.144
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -133,12 +131,12 @@ Fundstelle
 
 Erlass
 
-15.02.2022
+31.01.2023
 
-01.01.2022
+01.01.2023
 
 Erstfassung
 
-2022-010
+2023-005
 
 4
