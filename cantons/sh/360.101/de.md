@@ -3,299 +3,200 @@ jurisdiction: "SH"
 number: "360.101"
 title: "Kantonale Verordnung über die Opferhilfe"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/187879/de"
+version: "2023-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/360.101/versions/1754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14360"
-format: "pdf"
+format: "lexwork"
 ---
 
 360.101
 
-Kantonale Verordnung
-über die Opferhilfe (KOHV)
-vom 1. Dezember 2015
+Kantonale Verordnung über die Opferhilfe
+
+(KOHV)
+
+Vom 01.12.2015 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung des Bundesgesetzes über die Hilfe an Opfer von
-Straftaten (Opferhilfegesetz, OHG) vom 23. März 2007,
-verordnet:
 
-I.
+in Ausführung des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 23. März 2007,
 
-Allgemeine Bestimmungen
+beschliesst:
 
-§1
-1
-Diese Verordnung regelt den Vollzug des Opferhilfegesetzes, so- Geltungsbereic
-h
-weit er dem Kanton obliegt.
-2
-Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Schweizerischen Strafprozessordnung.
-§2
-Das Departement des Innern übt die Aufsicht über den Vollzug des Departement
-des Innern
-Opferhilfegesetzes im Bereich der Opferberatung aus.
-§3
-1
-Das kantonale Sozialamt ist die zuständige kantonale Behörde für Kantonales
-den Vollzug der Opferhilfe, soweit im Rahmen dieser Verordnung Sozialamt
-oder anderer Erlasse keine abweichenden Regelungen bestehen.
-2
-Es vertritt den Kanton insbesondere bei der Geltendmachung von
-Regressansprüchen gegen Dritte, namentlich gegen die Täterin
-oder den Täter sowie gegen die Versicherer.
-3
-Das kantonale Sozialamt kann verbindliche Richtlinien über den
-Vollzug der Opferhilfe erlassen.
-§4
-1
-Das Departement des Innern anerkennt private und öffentliche Anerkennung
-Beratungsstellen, sofern:
+# 1 Allgemeine Bestimmungen
 
-Schaffhauser Rechtsbuch 1997
+###### Art. 1 Geltungsbereich
 
-1/2016
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Opferhilfegesetzes, soweit er dem Kanton obliegt.
 
-1
+<sup>2</sup> Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Schweizerischen Strafprozessordnung.
 
-360.101
+###### Art. 2 Departement des Innern
 
-Opferhilfeverordnung
+<sup>1</sup> Das Departement des Innern übt die Aufsicht über den Vollzug des Opferhilfegesetzes im Bereich der Opferberatung aus.
 
-a) deren Tätigkeiten den Anforderungen des Opferhilfegesetzes
-genügen;
-b) die Beratungsstellen eine ordnungsgemässe Buchhaltung führen;
-c) sie bei der Rechnungslegung die Grundsätze der Transparenz
-und der Vergleichbarkeit verfolgen;
-d) die Mitarbeiterinnen und Mitarbeiter über eine fachlich angemessene Ausbildung und entsprechende Berufserfahrungen
-verfügen;
-e) die Opferberatung einem Bedürfnis entspricht.
-2
-Das Gesuch um Anerkennung ist beim kantonalen Sozialamt einzureichen.
-3
-Das Departement des Innern entzieht die Anerkennung, sofern die
-Voraussetzungen durch die fragliche Beratungsstelle nicht mehr
-gegeben sind.
+###### Art. 3 Kantonales Sozialamt
 
-Berichterstattung
+<sup>1</sup> Das kantonale Sozialamt ist die zuständige kantonale Behörde für den Vollzug der Opferhilfe, soweit im Rahmen dieser Verordnung oder anderer Erlasse keine abweichenden Regelungen bestehen.
 
-§5
-Die Beratungsstellen erstatten dem Departement des Innern einmal
-jährlich Bericht über ihre Tätigkeit.
+<sup>2</sup> Es vertritt den Kanton insbesondere bei der Geltendmachung von Regressansprüchen gegen Dritte, namentlich gegen die Täterin oder den Täter sowie gegen die Versicherer.
 
-II.
-Beratungsstelle
+<sup>3</sup> Das kantonale Sozialamt kann verbindliche Richtlinien über den Vollzug der Opferhilfe erlassen.
 
-Ausführungspflicht und
-Delegation
+###### Art. 4 Anerkennung
 
-Gesuchstellung
+<sup>1</sup> Das Departement des Innern anerkennt private und öffentliche Beratungsstellen, sofern:
 
-2
+- a) deren Tätigkeiten den Anforderungen des Opferhilfegesetzes genügen
+- b) die Beratungsstellen eine ordnungsgemässe Buchhaltung führen
+- c) sie bei der Rechnungslegung die Grundsätze der Transparenz und der Vergleichbarkeit verfolgen
+- d) die Mitarbeiterinnen und Mitarbeiter über eine fachlich angemessene Ausbildung und entsprechende Berufserfahrungen verfügen
+- e) die Opferberatung einem Bedürfnis entspricht
 
-Leistungen der Beratungsstellen
+<sup>2</sup> Das Gesuch um Anerkennung ist beim kantonalen Sozialamt einzureichen.
 
-§6
-Die Beratungsstellen gewährleisten die Beratung und Hilfeleistung
-an Opfer von Straftaten (Opfer) im Sinne des Opferhilfegesetzes.
-§7
-1
-Die von einem Opfer angesprochene Beratungsstelle ist zur Beratung und Hilfeleistung verpflichtet.
-2
-Die bei einer Beratungsstelle begründete Zuständigkeit bleibt bestehen, auch wenn sie mit einer anderen Stelle zusammenarbeitet
-oder Aufgaben an andere Stellen delegiert.
-§8
-Finanzielle Opferhilfeleistungen im Sinne von Art. 13 des Opferhilfegesetzes sind vom Opfer oder von dessen Rechtsvertreter mit einem schriftlichen Gesuch bei den Beratungsstellen geltend zu machen.
-2
-Das Opfer hat wahrheitsgetreu alle für die Beurteilung des Opferhilfeleistungsanspruches erforderlichen Auskünfte zu erteilen.
-1
+<sup>3</sup> Das Departement des Innern entzieht die Anerkennung, sofern die Voraussetzungen durch die fragliche Beratungsstelle nicht mehr gegeben sind.
 
-Schaffhauser Rechtsbuch 1997
+###### Art. 5 Berichterstattung
 
-Opferhilfeverordnung
+<sup>1</sup> Die Beratungsstellen erstatten dem Departement des Innern einmal jährlich Bericht über ihre Tätigkeit.
 
-360.101
+# 2 Leistungen der Beratungsstellen
 
-§ 9 2)
-Die Beratungsstellen können Soforthilfe im Rahmen von maximal Soforthilfe
-Fr. 1'000.– und Kostengutsprache für die Unterbringung von Opfern
-von Straftaten in geeigneten Schutzeinrichtungen, namentlich
-Frauen- oder Mädchenhäusern, bis zu 35 Tagen erteilen.
-§ 10
-1
-Die Beratungsstellen leisten – wenn nötig - längerfristige Hilfe, Längerfristige
-insbesondere wenn das Opfer sie sich nicht selber beschaffen kann Hilfe
-a) Verfahren
-oder es ihm nicht zuzumuten ist.
-2
-Dafür richten sie ein Kostengutsprachegesuch für längerfristige
-Hilfe an das kantonale Sozialamt.
-3
-Das Gesuch um Kostengutsprache an das kantonale Sozialamt
-hat einen Antrag und eine Begründung zu beinhalten. Die für die
-Feststellung des Anspruches erforderlichen Unterlagen sind dem
-Gesuch beizulegen.
-4
-Es wird grundsätzlich keine rückwirkende Kostengutsprache geleistet.
-§ 11
-1
-Berücksichtigt wird nur rechtliche Hilfe durch Anwältinnen und b) Rechtliche
-Hilfe
-Anwälte.
-2
-Der Stundenansatz für die rechtliche Beratung richtet sich nach
-den Bestimmungen über die Entschädigung der amtlich bestellten
-Anwältinnen und Anwälte gemäss Anwaltsgesetzgebung.
-3
-Für die Gesuchstellung im Opferhilfeverfahren werden keine Kostengutsprachen gewährt.
-§ 12
-1
-c) PsychoBerücksichtigt werden nur psychologische Hilfen von:
-logische
-a) einer Fachärztin oder einem Facharzt für Psychiatrie und PsyHilfe
-chotherapie;
-b) einer Fachärztin oder einem Facharzt für Kinder- und Jugendpsychiatrie;
-c) einer Psychotherapeutin oder einem Psychotherapeuten mit einer Berufsausübungsbewilligung nach eidgenössischem oder
-kantonalem Recht.
-2
-In Abweichung von Absatz 1 können unter besonderen Voraussetzungen Kostenbeiträge für psychologische Hilfen bei anderen
-Therapeutinnen oder Therapeuten geleistet werden.
-3
-Jedem Gesuch ist ein aktueller Therapiebericht beizulegen.
+###### Art. 6 Beratungsstelle
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Beratungsstellen gewährleisten die Beratung und Hilfeleistung an Opfer von Straftaten (Opfer) im Sinne des Opferhilfegesetzes.
 
-1/2021
+###### Art. 7 Ausführungspflicht und Delegation
 
-3
+<sup>1</sup> Die von einem Opfer angesprochene Beratungsstelle ist zur Beratung und Hilfeleistung verpflichtet.
 
-360.101
+<sup>2</sup> Die bei einer Beratungsstelle begründete Zuständigkeit bleibt bestehen, auch wenn sie mit einer anderen Stelle zusammenarbeitet oder Aufgaben an andere Stellen delegiert.
 
-Opferhilfeverordnung
+###### Art. 8 Gesuchstellung
 
-Der Stundenansatz einer Therapie gemäss Absatz 1 Buchstabe c
-und Absatz 2 richtet sich nach der Tarifvereinbarung zwischen dem
-Schweizerischen Psychotherapeutenverband (SPV) und dem Bundesamt für Sozialversicherungen (BSV).
+<sup>1</sup> Finanzielle Opferhilfeleistungen im Sinne von Art. 13 des Opferhilfegesetzes sind vom Opfer oder von dessen Rechtsvertreter mit einem schriftlichen Gesuch bei den Beratungsstellen geltend zu machen.
 
-4
+<sup>2</sup> Das Opfer hat wahrheitsgetreu alle für die Beurteilung des Opferhilfeleistungsanspruches erforderlichen Auskünfte zu erteilen.
 
-III.
+###### Art. 9 \* Soforthilfe
 
-Genugtuung,
-Entschädigung
-oder Vorschuss
+<sup>1</sup> Die Beratungsstellen können wie folgt Soforthilfe leisten:
 
-Vorschuss
+- a) anwaltliche Beratung bis zu Fr. 1'000.00 inkl. MwSt.
+- b) bis zu 10 Stunden psychotherapeutische Sitzungen (medizinische Abklärungen und Kurztherapien)
+- c) medizinische Erstversorgung bis zu Fr. 1'000.00 inkl. MwSt. (§ 11 und 12 KOHV)
+- d) bis zu 35 Tage Aufenthalt in einer Schutzeinrichtung
+- e) bis zu 35 Tage Überbrückungsgeld
+- f) dringende Transport-, Reparatur- und Sicherungskosten bis zu einem Betrag von Fr. 1'000.00
+- g) bis zu 15 Stunden Übersetzungskosten
 
-§ 13
-1
-Das Gesuch um Genugtuung, Entschädigung oder einen Vorschuss kann dem kantonalen Sozialamt vom Opfer oder dessen
-Rechtsvertreter direkt oder über die Beratungsstelle eingereicht
-werden.
-2
-Das Gesuch hat einen Antrag und eine Begründung zu enthalten.
-Die für die Feststellung des Anspruches erforderlichen Unterlagen
-sind dem Gesuch beizulegen.
-§ 14
-Übersteigt der Vorschuss die notwendige Hilfe, ist der Mehrbetrag
-zurück zu erstatten.
-2
-Auf die Rückforderung wird verzichtet, wenn diese das Opfer in
-eine schwierige wirtschaftliche Lage bringen würde.
-1
+###### Art. 10 Längerfristige Hilfe: Verfahren
 
-IV.
-Einsprache
-gegen
-Soforthilfeentscheid
+<sup>1</sup> Die Beratungsstellen leisten – wenn nötig – längerfristige Hilfe, insbesondere wenn das Opfer sie sich nicht selber beschaffen kann oder es ihm nicht zuzumuten ist.
 
-Rekurs
+<sup>2</sup> Dafür richten sie ein Kostengutsprachegesuch für längerfristige Hilfe an das kantonale Sozialamt.
 
-4
+<sup>3</sup> Das Gesuch um Kostengutsprache an das kantonale Sozialamt hat einen Antrag und eine Begründung zu beinhalten. Die für die Feststellung des Anspruches erforderlichen Unterlagen sind dem Gesuch beizulegen.
 
-Entschädigung und Genugtuung durch den
-Kanton
+<sup>4</sup> Es wird grundsätzlich keine rückwirkende Kostengutsprache geleistet.
 
-Rechtsmittel
+###### Art. 11 Längerfristige Hilfe: Rechtliche Hilfe
 
-§ 15
-1
-Wer mit Art und Umfang der Soforthilfe nicht einverstanden ist,
-kann innert 20 Tagen nach der Behandlung seines Begehrens
-durch die Beratungsstelle einen Entscheid vom kantonalen Sozialamt verlangen.
-2
-Die Einsprache ist bei der Beratungsstelle schriftlich zu erheben.
-Sie muss einen Antrag enthalten.
-3
-Die Beratungsstelle reicht die Einsprache sowie den angefochtenen Entscheid bezüglich Soforthilfe umgehend dem kantonalen
-Sozialamt ein. Das kantonale Sozialamt überprüft den Entscheid
-der Beratungsstelle uneingeschränkt.
-§ 16
-Gegen Entscheide des kantonalen Sozialamtes betreffend Soforthilfe sowie Kostengutsprache für längerfristige Hilfe kann Rekurs
+<sup>1</sup> Berücksichtigt wird nur rechtliche Hilfe durch Anwältinnen und Anwälte.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Der Stundenansatz für die rechtliche Beratung richtet sich nach den Bestimmungen über die Entschädigung der amtlich bestellten Anwältinnen und Anwälte gemäss Anwaltsgesetzgebung.
 
-Opferhilfeverordnung
+<sup>3</sup> Für die Gesuchstellung im Opferhilfeverfahren werden keine Kostengutsprachen gewährt.
 
-360.101
+###### Art. 12 Längerfristige Hilfe: Psychologische Hilfe
 
-beim Regierungsrat gemäss Art. 16 ff. des Gesetzes über die Verwaltungsrechtspflege erhoben werden.
-§ 17
-Gegen Entscheide des kantonalen Sozialamtes über Genugtuung, Beschwerde
-Entschädigung und Vorschuss kann Verwaltungsgerichtsbeschwerde beim Obergericht gemäss Art. 44 des Justizgesetzes erhoben werden.
+<sup>1</sup> Berücksichtigt werden nur psychologische Hilfen von:
 
-V.
+- a) einer Fachärztin oder einem Facharzt für Psychiatrie und Psychotherapie
+- b) einer Fachärztin oder einem Facharzt für Kinder- und Jugendpsychiatrie
+- c) einer Psychotherapeutin oder einem Psychotherapeuten mit einer Berufsausübungsbewilligung nach eidgenössischem oder kantonalem Recht
 
-Weitere Bestimmungen
+<sup>2</sup> In Abweichung von Abs. 1 können unter besonderen Voraussetzungen Kostenbeiträge für psychologische Hilfen bei anderen Therapeutinnen oder Therapeuten geleistet werden.
 
-§ 18
-Die Beratungsstellen sowie die übrigen Vollzugsbehörden stellen Interdisziplinäre
-die Kooperation und Koordination im Bereich der Opferhilfe sicher. Zusammenarbeit
-§ 19
-1
-Der Kanton trägt die Kosten der Opferhilfe, soweit sie nicht durch Finanzierung
-Beiträge des Bundes gedeckt werden.
-2
-Die Beratungsstellen werden für den unmittelbar im Rahmen der
-Opferberatung anfallenden Aufwand angemessen entschädigt. Das
-Departement des Innern legt die Abrechnungsmodalitäten in der
-Leistungsvereinbarung mit der Beratungsstelle fest.
+<sup>3</sup> Jedem Gesuch ist ein aktueller Therapiebericht beizulegen.
 
-VI.
+<sup>4</sup> Der Stundenansatz einer Therapie gemäss Abs. 1 Bst. c und Abs. 2 richtet sich nach der Tarifvereinbarung zwischen dem Schweizerischen Psychotherapeutenverband (SPV) und dem Bundesamt für Sozialversicherungen (BSV).
 
-Schlussbestimmungen
+# 3 Entschädigung und Genugtuung durch den Kanton
 
-§ 20
-Opferberatungsstellen, mit denen bei Inkraftsetzung dieser Verord- Nachträgliche
-nung das Departement des Innern eine Leistungsvereinbarung ab- Anerkennung
-geschlossen hat, gelten als anerkannt im Sinne von § 4 dieser Verordnung.
-§ 21
-Diese Verordnung ersetzt die Verordnung über die Opferhilfe vom Aufhebung
-bisherigen
-19. Dezember 1995.
-Rechts
-§ 22
-1
-Inkraftsetzung
-Diese Verordnung tritt am 1. Januar 2016 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+###### Art. 13 Genugtuung, Entschädigung oder Vorschuss
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Das Gesuch um Genugtuung, Entschädigung oder einen Vorschuss kann dem kantonalen Sozialamt vom Opfer oder dessen Rechtsvertreter direkt oder über die Beratungsstelle eingereicht werden.
 
-1/2021
+<sup>2</sup> Das Gesuch hat einen Antrag und eine Begründung zu enthalten. Die für die Feststellung des Anspruches erforderlichen Unterlagen sind dem Gesuch beizulegen.
 
-5
+###### Art. 14 Vorschuss
 
-360.101
+<sup>1</sup> Übersteigt der Vorschuss die notwendige Hilfe, ist der Mehrbetrag zurück zu erstatten.
 
-Opferhilfeverordnung
+<sup>2</sup> Auf die Rückforderung wird verzichtet, wenn diese das Opfer in eine schwierige wirtschaftliche Lage bringen würde.
 
-Fussnoten:
-1) Amtsblatt 2015, S. 1885.
-2) Fassung gemäss RRB vom 17. März 2020, in Kraft getreten am
-1. Januar 2020 (Amtsblatt 2020, S. 478).
+# 4 Rechtsmittel
 
-6
+###### Art. 15 Einsprache gegen Soforthilfeentscheid
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Wer mit Art und Umfang der Soforthilfe nicht einverstanden ist, kann innert 20 Tagen nach der Behandlung seines Begehrens durch die Beratungsstelle einen Entscheid vom kantonalen Sozialamt verlangen.
+
+<sup>2</sup> Die Einsprache ist bei der Beratungsstelle schriftlich zu erheben. Sie muss einen Antrag enthalten.
+
+<sup>3</sup> Die Beratungsstelle reicht die Einsprache sowie den angefochtenen Entscheid bezüglich Soforthilfe umgehend dem kantonalen Sozialamt ein. Das kantonale Sozialamt überprüft den Entscheid der Beratungsstelle uneingeschränkt.
+
+###### Art. 16 Rekurs
+
+<sup>1</sup> Gegen Entscheide des kantonalen Sozialamtes betreffend Soforthilfe sowie Kostengutsprache für längerfristige Hilfe kann Rekurs beim Regierungsrat gemäss Art. 16 ff. des Gesetzes über die Verwaltungsrechtspflege erhoben werden.
+
+###### Art. 17 Beschwerde
+
+<sup>1</sup> Gegen Entscheide des kantonalen Sozialamtes über Genugtuung, Entschädigung und Vorschuss kann Verwaltungsgerichtsbeschwerde beim Obergericht gemäss Art. 44 des Justizgesetzes erhoben werden.
+
+# 5 Weitere Bestimmungen
+
+###### Art. 18 Interdisziplinäre Zusammenarbeit
+
+<sup>1</sup> Die Beratungsstellen sowie die übrigen Vollzugsbehörden stellen die Kooperation und Koordination im Bereich der Opferhilfe sicher.
+
+###### Art. 19 Finanzierung
+
+<sup>1</sup> Der Kanton trägt die Kosten der Opferhilfe, soweit sie nicht durch Beiträge des Bundes gedeckt werden.
+
+<sup>2</sup> Die Beratungsstellen werden für den unmittelbar im Rahmen der Opferberatung anfallenden Aufwand angemessen entschädigt. Das Departement des Innern legt die Abrechnungsmodalitäten in der Leistungsvereinbarung mit der Beratungsstelle fest.
+
+# 6 Schlussbestimmungen
+
+###### Art. 20 Nachträgliche Anerkennung
+
+<sup>1</sup> Opferberatungsstellen, mit denen bei Inkraftsetzung dieser Verordnung das Departement des Innern eine Leistungsvereinbarung abgeschlossen hat, gelten als anerkannt im Sinne von § 4 dieser Verordnung.
+
+###### Art. 21 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Verordnung ersetzt die Verordnung über die Opferhilfe vom 19. Dezember 1995.
+
+###### Art. 22 Inkraftsetzung
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2016 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2015, S. 1885
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.12.2015 | 01.01.2016 | Erlass | Erstfassung | Abl. 2015, S. 1885 |
+| 20.12.2022 | 01.01.2023 | Art. 9 | totalrevidiert | Abl. 2022, S. 2379 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.2015 | 01.01.2016 | Erstfassung | Abl. 2015, S. 1885 |
+| Art. 9 | 20.12.2022 | 01.01.2023 | totalrevidiert | Abl. 2022, S. 2379 |
+
+[^1]: Amtsblatt 2015, S. 1885.
