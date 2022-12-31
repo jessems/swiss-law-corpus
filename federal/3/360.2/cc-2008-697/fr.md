@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordonnance du 15 octobre 2008 sur le Système national d’enquête (Ordonnance SNE)"
 lang: "fr"
-version: "2022-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220628/fr/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220628-fr-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-697-20230101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système informatisé de la Police judiciaire fédérale
 
 (Ordonnance JANUS)
 
-du 15 octobre 2008 (Etat le 28 juin 2022)
+du 15 octobre 2008 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -215,15 +215,16 @@ Peuvent consulter JANUS en ligne, pour autant que cela soit nécessaire à l’a
 
 - a.[^35] la Police judiciaire fédérale, la division Engagement et recherches ainsi que la section Coopération policière opérationnelle de la division principale Coopération policière internationale et la section Systèmes de police de la division principale Services;
 - b. le Ministère public de la Confédération;
-- c.[^36] les services de police criminelle des cantons qui, dans le cadre de leurs attributions, collaborent avec la Police judiciaire fédérale et la division Analyse de l’office fédéral de même qu’avec la division Analyse du Service de renseignement de la Confédération (SRC) (art. 10, al. 4, let. c, et 11, al. 5, let. c, LSIP);
-- d.[^37] la division Analyse de l’office ainsi que le SRC pour effectuer des analyses dans le cadre de ses activités exercées selon la LRens;
-- e.[^38] le SRC, pour l’examen de mesures d’éloignement au sens des art. 67, al. 2, et 68 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEI)[^39] pour le maintien de la sécurité intérieure et extérieure de la Suisse;
-- f. le Service juridique de l’office pour décider de mesures d’éloignement visant à la sauvegarde de la sécurité intérieure et extérieure de la Suisse conformément à l’art. 67, al. 2, et à l’art. 68 LEI;
+- c.[^36] les services de police criminelle des cantons qui, dans le cadre de leurs attributions, collaborent avec la Police judiciaire fédérale et la division Analyse de fedpol[^37] de même qu’avec la division Analyse du Service de renseignement de la Confédération (SRC) (art. 10, al. 4, let. c, et 11, al. 5, let. c, LSIP);
+- d.[^38] la division Analyse de fedpol ainsi que le SRC pour effectuer des analyses dans le cadre de ses activités exercées selon la LRens;
+- e.[^39] le SRC, pour l’examen de mesures d’éloignement au sens des art. 67, al. 2, et 68 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEI)[^40] pour le maintien de la sécurité intérieure et extérieure de la Suisse;
+- f. le Service juridique de fedpol pour décider de mesures d’éloignement visant à la sauvegarde de la sécurité intérieure et extérieure de la Suisse conformément à l’art. 67, al. 2, et à l’art. 68 LEI;
 - g. le service de contrôle;
-- h.[^40] le conseiller ou la conseillère à la protection des données de l’office et du SRC;
+- h.[^41] le conseiller ou la conseillère à la protection des données de fedpol et du SRC;
 - i. le chef de projet et les administrateurs du système;
-- j. le Domaine de direction Entraide judiciaire internationale de l’Office fédéral de la justice, uniquement en rapport avec des procédures d’entraide judiciaire au sens de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^41];
-- k.[^42] les collaborateurs de l’Office fédéral de la douane et de la sécurité des frontières affectés à la poursuite pénale, à l’analyse des risques ainsi qu’au contrôle de personnes à la frontière ou en Suisse.[^43]
+- j. le Domaine de direction Entraide judiciaire internationale de l’Office fédéral de la justice, uniquement en rapport avec des procédures d’entraide judiciaire au sens de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^42];
+- k.[^43] les collaborateurs de l’Office fédéral de la douane et de la sécurité des frontières affectés à la poursuite pénale, à l’analyse des risques ainsi qu’au contrôle de personnes à la frontière ou en Suisse;
+- l.[^44] le service de fedpol chargé de l’accomplissement des tâches prévues par la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^45], pour traiter les demandes d’autorisation d’acquisition et d’autorisation exceptionnelle, vérifier ces autorisations et traiter les signalements d’événements suspects.[^46]
 
 <sup>2</sup> Les services de fedpol qui ne participent pas à la poursuite pénale, mais qui assurent le triage et la gestion des dossiers peuvent, pour accomplir leurs tâches légales, bénéficier d’un accès en ligne à JANUS limité à leurs besoins.
 
@@ -299,7 +300,7 @@ Lorsque ces informations sont en rapport avec des infractions relevant du crime 
 Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin et motiver ses demandes d’entraide administrative, la Police judiciaire fédérale peut communiquer des données personnelles enregistrées dans JANUS aux autorités suivantes tenues de coopérer au sens de l’art. 4 LOC:
 
 - a. les autorités de poursuite pénale, notamment les ministères publics, les juges d’instruction, les autorités d’entraide judiciaire et les organes de police judiciaire de la Confédération et des cantons;
-- b.[^44] les services de police, notamment les organes de la police de sûreté et de la police administrative de la Confédération et des cantons, ainsi que les autorités fédérales chargées de l’application de la LMSI[^45];
+- b.[^47] les services de police, notamment les organes de la police de sûreté et de la police administrative de la Confédération et des cantons, ainsi que les autorités fédérales chargées de l’application de la LMSI[^48];
 - c. les organes de surveillance des frontières et les services douaniers;
 - d. les autorités de la Confédération et des cantons assumant des tâches relevant du droit des étrangers, compétentes en matière d’entrée et de séjour des étrangers, d’octroi du droit d’asile ou encore chargées de rendre les décisions d’admission provisoire;
 - e. les contrôles des habitants et les autorités chargées de l’administration des registres du commerce, des registres d’état civil, des registres fiscaux, des registres de la circulation routière, des registres de l’aviation civile et des registres fonciers;
@@ -314,7 +315,7 @@ Afin de les assister dans l’accomplissement de leurs tâches légales, la Poli
 - b. les autorités mentionnées à l’al. 1, let. b et c, dans le cadre d’enquêtes de police judiciaire, ainsi que pour l’accomplissement de tâches relatives à l’application de la LMSI;
 - c. les autorités mentionnées à l’al. 1, let. d, chargées d’accomplir des tâches relevant du droit des étrangers, d’empêcher ou de réprimer les infractions aux dispositions relatives à l’entrée et au séjour des étrangers et à la législation en matière d’asile.
 
-<sup>3</sup> Les conditions auxquelles est soumise la transmission de renseignements par les autorités citées à l’al. 2 sont régies par l’art. 4, al. 2 à 4, de l’ordonnance du 30 novembre 2001 concernant l’exécution de tâches de police judiciaire au sein de l’Office fédéral de la police[^46].
+<sup>3</sup> Les conditions auxquelles est soumise la transmission de renseignements par les autorités citées à l’al. 2 sont régies par l’art. 4, al. 2 à 4, de l’ordonnance du 30 novembre 2001 concernant l’exécution de tâches de police judiciaire au sein de l’Office fédéral de la police[^49].
 
 ###### Art. 19 Communication de données à d’autres destinataires
 
@@ -326,11 +327,11 @@ Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin e
 - b. les tribunaux internationaux, ainsi que les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment Europol et Interpol), dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - c. les autorités financières de la Confédération et des cantons;
 - d. l’Administration fédérale des finances;
-- e. l’Autorité fédérale de surveillance des marchés financiers[^47];
-- f. l’Autorité fédérale de surveillance des marchés financiers[^48];
+- e. l’Autorité fédérale de surveillance des marchés financiers[^50];
+- f. l’Autorité fédérale de surveillance des marchés financiers[^51];
 - g. la Commission fédérale des maisons de jeu;
 - h. le Secrétariat d’État à l’Économie;
-- i.[^49] les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 2, let. a et b, LMSI[^50];
+- i.[^52] les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 2, let. a et b, LMSI[^53];
 - j. l’Office fédéral de l’aviation civile;
 - k. les autorités compétentes en matière d’acquisition de terrains par des personnes résidant à l’étranger;
 - l. les organisations non étatiques qui œuvrent notamment en faveur de la lutte contre l’exploitation sexuelle à des fins commerciales, dans la mesure où il s’agit de prévenir et d’identifier des formes spécifiques de criminalité;
@@ -344,10 +345,10 @@ La Police judiciaire fédérale peut en outre communiquer, sur demande, des donn
 - b. les tribunaux internationaux ainsi que les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment Europol et Interpol), pour le traitement d’affaires déterminées, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - c. les autorités financières de la Confédération et des cantons, pour leurs enquêtes de police judiciaire dans le domaine fiscal;
 - d. l’Administration fédérale des finances, dans le cadre des procédures pénales administratives qu’elle mène;
-- e.[^51] l’Autorité fédérale de surveillance des marchés financiers, pour l’assister dans son activité de surveillance dans le cadre de la loi sur les marchés financiers conformément à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^52], s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou susceptibles d’entraîner l’ouverture d’une procédure;
-- f.[^53] …
+- e.[^54] l’Autorité fédérale de surveillance des marchés financiers, pour l’assister dans son activité de surveillance dans le cadre de la loi sur les marchés financiers conformément à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^55], s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou susceptibles d’entraîner l’ouverture d’une procédure;
+- f.[^56] …
 - g. la Commission fédérale des maisons de jeu, pour l’assister dans son activité de surveillance découlant de la législation sur les jeux de hasard;
-- h.[^54] les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 2, let. a et b, LMSI pour leurs investigations, s’il s’agit d’informations fiables.
+- h.[^57] les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 2, let. a et b, LMSI pour leurs investigations, s’il s’agit d’informations fiables.
 
 <sup>3</sup> Toutes les données personnelles sont communiquées sur requête aux autorités de surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données et à la transparence, pour l’exercice de leurs fonctions de contrôle.
 
@@ -384,9 +385,9 @@ Les données personnelles JANUS peuvent être copiées et traitées dans un syst
 
 <sup>3</sup> Un effacement selon les dispositions des art. 15 et 16 demeure réservé.
 
-<sup>4</sup> Les données enregistrées dans les sous-catégories liées à la coopération avec Europol sont effacées conformément à l’art. 9, ch. 8, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^55].
+<sup>4</sup> Les données enregistrées dans les sous-catégories liées à la coopération avec Europol sont effacées conformément à l’art. 9, ch. 8, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^58].
 
-<sup>5</sup> Les données enregistrées dans les sous-catégories et qui ont été transmises à titre d’informations complémentaires dans le cadre de la coopération avec d’autres États Schengen sont effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai 2008[^56].
+<sup>5</sup> Les données enregistrées dans les sous-catégories et qui ont été transmises à titre d’informations complémentaires dans le cadre de la coopération avec d’autres États Schengen sont effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai 2008[^59].
 
 <sup>6</sup> Les données des sous-catégories «Gestion des affaires et des dossiers» et «Rapports de police» qui ne sont pas mises en relation avec d’autres sous-systèmes ou sous-catégories sont effacées trois ans après la saisie.
 
@@ -398,7 +399,7 @@ Lorsque des données JANUS, à l’exclusion des données concernant des tierces
 
 ###### Art. 24 Archivage
 
-<sup>1</sup> Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^57], la remise de données du système d’information aux Archives fédérales est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^58].
+<sup>1</sup> Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^60], la remise de données du système d’information aux Archives fédérales est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^61].
 
 <sup>2</sup> La Police judiciaire fédérale propose aux Archives fédérales, au plus tard lors de l’effacement d’un bloc de données, les données et documents qui s’y rapportent.
 
@@ -411,16 +412,16 @@ Lorsque des données JANUS, à l’exclusion des données concernant des tierces
 Toute demande de renseignements concernant JANUS est régie par:
 
 - a. l’art. 8 LSIP pour les données saisies en vertu de l’art. 3, al. 1;
-- b. l’art. 8 LSIP pour les données saisies en vertu de l’art. 3, al. 3; la consultation de la partie qui transmet les données demandées à l’art. 7, al. 5, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^59] a lieu dans le cadre de la vérification exercée en vertu de l’art. 8, al. 1, let. a, LSIP.
+- b. l’art. 8 LSIP pour les données saisies en vertu de l’art. 3, al. 3; la consultation de la partie qui transmet les données demandées à l’art. 7, al. 5, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^62] a lieu dans le cadre de la vérification exercée en vertu de l’art. 8, al. 1, let. a, LSIP.
 - c. l’art. 7, al. 4, LSIP pour les données saisies en vertu de l’art. 3, al. 2;
 - d. le droit cantonal pour les données saisies en vertu de l’art. 3, al. 5.
 
-###### Art. 26[^60] Sécurité des données
+###### Art. 26[^63] Sécurité des données
 
 La sécurité des données est garantie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^61];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^62].
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^64];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^65].
 
 ###### Art. 27 Journalisation
 
@@ -445,7 +446,7 @@ Les cantons assument:
 
 <sup>2</sup> Fedpol règle les détails dans le règlement sur le traitement des données.
 
-# Section 5a[^63] Plates-formes d’évaluation
+# Section 5a[^66] Plates-formes d’évaluation
 
 ###### Art. 29a Enregistrement des données
 
@@ -479,7 +480,7 @@ Outre les plates-formes d’évaluation, aucun moyen informatique de police ne p
 
 Les services suivants peuvent, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales, consulter en ligne les données de la plate-forme d’évaluation globale ou détaillée qu’ils ont traitées eux-mêmes ou qui ont été traitées sur leur mandat:
 
-- a. les services compétents de fedpol, pour accomplir leurs tâches conformément à la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres États[^64], au code de procédure pénale (CPP)[^65], à la loi du 20 mars 1981 sur l’entraide pénale internationale[^66] et à l’ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de justice et police[^67];
+- a. les services compétents de fedpol, pour accomplir leurs tâches conformément à la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres États[^67], au code de procédure pénale (CPP)[^68], à la loi du 20 mars 1981 sur l’entraide pénale internationale[^69] et à l’ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de justice et police[^70];
 - b. les services compétents de l’Office fédéral de la justice, pour accomplir leurs tâches conformément à la loi sur l’entraide pénale internationale et à l’ordonnance sur l’organisation du Département fédéral de justice et police;
 - c. les services compétents du Ministère public de la Confédération, pour accomplir leurs tâches conformément au CPP;
 - d. les services de fedpol chargés de tâches découlant du droit sur la protection des données, pour accomplir leurs tâches;
@@ -515,24 +516,24 @@ Les données personnelles enregistrées sur les plates-formes d’évaluation pe
 Si les données ont été versées au dossier d’une procédure pénale, elles sont effacées sur les plates-formes d’évaluation:
 
 - a. au moment où le jugement exécutoire est transmis;
-- b. au moment du classement de la procédure, dans la mesure où il n’a pas eu lieu en application de l’art. 319, al. 1, let. a ou c, CPP[^68];
+- b. au moment du classement de la procédure, dans la mesure où il n’a pas eu lieu en application de l’art. 319, al. 1, let. a ou c, CPP[^71];
 - c. après l’expiration du délai de prescription de l’action pénale.
 
 <sup>3</sup> Si les données ont été versées au dossier d’une procédure d’entraide judiciaire internationale, les données sont automatiquement effacées sur les plates-formes d’évaluation cinq ans après l’entrée en force d’une décision de clôture, pour autant que l’autorité d’exécution ou de surveillance ne s’y soit pas opposée. L’autorité d’exécution ou de surveillance peut,après entente avec l’État requérant l’entraide judiciaire, prolonger le délai d’effacement, qui ne doit cependant pas dépasser le délai de prescription de l’action pénale.
 
 ###### Art. 29k Consultation des dossiers
 
-La direction de la procédure ou l’autorité d’exécution ou de surveillance répond aux demandes de renseignements quant aux données traitées et conservées sur les plates-formes d’évaluation pour le système d’appui aux enquêtes de police judiciaire de la Confédération visé à l’art. 10 LSIP. Les restrictions sont régies par le CPP[^69].
+La direction de la procédure ou l’autorité d’exécution ou de surveillance répond aux demandes de renseignements quant aux données traitées et conservées sur les plates-formes d’évaluation pour le système d’appui aux enquêtes de police judiciaire de la Confédération visé à l’art. 10 LSIP. Les restrictions sont régies par le CPP[^72].
 
 ###### Art. 29l Droit d’être renseigné
 
-<sup>1</sup> Fedpol répond aux demandes de renseignements quant aux données enregistrées sur les plates-formes d’évaluation pour le système de traitement des données relatives aux infractions fédérales visé à l’art. 11 LSIP. Les restrictions sont régies par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^70].
+<sup>1</sup> Fedpol répond aux demandes de renseignements quant aux données enregistrées sur les plates-formes d’évaluation pour le système de traitement des données relatives aux infractions fédérales visé à l’art. 11 LSIP. Les restrictions sont régies par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^73].
 
 <sup>2</sup> Pour des raisons de sécurité des informations, le droit de consulter sur place les données des plates-formes d’évaluation n’est pas accordé.
 
 ###### Art. 29m Archivage des données
 
-Les données traitées sur les plates-formes d’évaluation visées à l’art. 10 LSIP sont, lorsqu’elles ne sont plus nécessaires ou avant qu’elles ne doivent être effacées, proposées aux Archives fédérales conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^71].
+Les données traitées sur les plates-formes d’évaluation visées à l’art. 10 LSIP sont, lorsqu’elles ne sont plus nécessaires ou avant qu’elles ne doivent être effacées, proposées aux Archives fédérales conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^74].
 
 ###### Art. 29n Sécurité des données
 
@@ -540,26 +541,26 @@ Les données traitées sur les plates-formes d’évaluation visées à l’art.
 
 La garantie de la sécurité des données est régie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^72];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^73].[^74]
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^75];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^76].[^77]
 
 <sup>2</sup> Fedpol prend les autres mesures nécessaires afin d’empêcher les tiers non autorisés d’accéder aux données.
 
-# Section 5b[^75] Index des données sur le terrorisme[^76]
+# Section 5b[^78] Index des données sur le terrorisme[^79]
 
 ###### Art. 29o Autorité responsable
 
 Fedpol est responsable de l’exploitation technique, de la maintenance et du développement de l’index des données sur le terrorisme.
 
-###### Art. 29p[^77]
+###### Art. 29p[^80]
 
-###### Art. 29q[^78] Comparaison d’informations
+###### Art. 29q[^81] Comparaison d’informations
 
 Fedpol utilise des technologies de pointe pour la comparaison d’informations en vertu de l’art. 17*a*, al. 2, LSIP. Il s’assure qu’aucune donnée personnelle n’est traitée illicitement.
 
 ###### Art. 29r Utilisation et accès dans des cas d’espèce
 
-<sup>1</sup> L’index des données sur le terrorisme est utilisé par les services compétents de fedpol chargés de la gestion du Bureau central national d’Interpol conformément à l’ordonnance du 21 juin 2013 concernant le Bureau central national Interpol Bern[^79].
+<sup>1</sup> L’index des données sur le terrorisme est utilisé par les services compétents de fedpol chargés de la gestion du Bureau central national d’Interpol conformément à l’ordonnance du 21 juin 2013 concernant le Bureau central national Interpol Bern[^82].
 
 <sup>2</sup>
 
@@ -568,7 +569,7 @@ Peuvent aussi y avoir accès:
 - a. les services de fedpol chargés de tâches découlant du droit sur la protection des données, pour accomplir leurs tâches;
 - b. les services de l’administration fédérale chargés de tâches techniques, pour accomplir leurs tâches.
 
-###### Art. 29s[^80]
+###### Art. 29s[^83]
 
 ###### Art. 29t Journalisation des consultations
 
@@ -582,9 +583,9 @@ Les données enregistrées dans l’index des données sur le terrorisme sont ef
 
 ###### Art. 29v Droit d’être renseigné
 
-<sup>1</sup> Fedpol répond aux demandes de renseignements quant aux données comparées au moyen de l’index des données sur le terrorisme. Les restrictions sont régies par l’art. 9 LPD[^81].
+<sup>1</sup> Fedpol répond aux demandes de renseignements quant aux données comparées au moyen de l’index des données sur le terrorisme. Les restrictions sont régies par l’art. 9 LPD[^84].
 
-<sup>2</sup> Le droit de consulter sur place les données de l’index des données sur le terrorisme n’est pas accordé.[^82]
+<sup>2</sup> Le droit de consulter sur place les données de l’index des données sur le terrorisme n’est pas accordé.[^85]
 
 ###### Art. 29w Sécurité des données
 
@@ -592,8 +593,8 @@ Les données enregistrées dans l’index des données sur le terrorisme sont ef
 
 La garantie de la sécurité des données est régie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^83];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^84].[^85]
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^86];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^87].[^88]
 
 <sup>2</sup> Fedpol prend les autres mesures nécessaires afin d’empêcher les tiers non autorisés d’accéder aux données.
 
@@ -601,7 +602,7 @@ La garantie de la sécurité des données est régie par:
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance JANUS du 30 novembre 2001[^86] est abrogée.
+L’ordonnance JANUS du 30 novembre 2001[^89] est abrogée.
 
 ###### Art. 31 Entrée en vigueur
 
@@ -619,8 +620,8 @@ Annexe 2
 
 | Poste | PV |  | JO |  |  | AN | RP | ER | GA | Intranet |  | Fausse monnaie |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux<br>d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
-| **fedpol – Police judiciaire fédérale (PJF)** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
+| fedpol – Police judiciaire fédérale (PJF) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C PJF + experts | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Officiers d’enquête | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Chefs de division | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
@@ -637,7 +638,7 @@ Annexe 2
 | Mandant de projet | D | G | D | D | G | – | A* | A* | A* | A | G | – |
 | SCOCI | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | C + collab. Service de protection des témoins | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
-| **fedpol – Coopération policière internationale (CPI)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Coopération policière internationale (CPI) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C CPI | – | – | – | – | – | – | – | – | A* | A | G | – |
 | Coopération policière opérationnelle (utilisateur) | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Coopération policière opérationnelle (superutilisateur) | D* | G | D* | D* | G | G | A* | A* | A* | A | G | – |
@@ -646,7 +647,7 @@ Annexe 2
 | Stratégie (C Div., C Dom., collab.) | – | – | – | – | – | – | – | – | A* | A | G | – |
 | Soutien à la conduite | – | – | – | – | – | – | – | – | A* | A | G | – |
 
-| *Légende:* |  |  |  |  |  |
+| Légende: |  |  |  |  |  |
 |---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |
 | A (Add) | = | Interroger | Saisir | Modifier |  |
@@ -659,58 +660,59 @@ Annexe 2
 
 | Poste | PV |  | JO |  |  | AN | RP | ER | GA | Intranet |  | Fausse monnaie |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux<br>d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
-| **fedpol – Services** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
+| fedpol – Services |  |  |  |  |  |  |  |  |  |  |  |  |
 | Systèmes de police (analyste TI) | D | G | D | D | G | G | D | D | D | D | D | D |
 | Section Hooliganisme | G | G | G | G | G | – | A* | A* | A* | A | G | – |
-| Offices centraux Explosifs, Pyrotechnie et Armes | – | – | – | – | – | – | – | – | A* | A | G | – |
+| [tab]Office central des armes | – | – | – | – | – | – | – | – | A* | A | G | – |
+| Office central des explosifs | G | G | – | – | – | – | – | – | A* | A | G | – |
 | KILA | – | – | – | – | – | – | – | – | – | A | G | – |
 | C + collab. Services AFIS ADN | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + collab. AFIS I – III | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + C suppl. Surveillance laboratoires ADN | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + C suppl. Div. princ. Services | – | – | – | – | – | – | – | – | – | A | – | – |
 | Secrétariat Div. princ. Services | – | – | – | – | – | – | – | – | – | A | – | – |
-| C + collab. N-SIS | – | – | – | – | – | – | – | – | – | A | – | – |
+| C + collab. N-SIS et applications internationales | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + C suppl. Systèmes nationaux de police | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + collab. Systèmes de police I | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + collab. Recherche de personnes RIPOL | – | – | – | – | – | – | – | – | G | A | – | – |
 | C + collab. Recherche d’objets RIPOL | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + C suppl. Div. Documents d’identité et tâches spéciales | – | – | – | – | – | – | – | – | – | A | – | – |
-| **fedpol – Service fédéral de sécurité (SFS)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Service fédéral de sécurité (SFS) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C Div., rédacteur | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + collab. GELA | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + collab. SPEVE, PVCI, SIBEL | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + collab. PVCI | – | – | – | – | – | – | – | – | – | A | – | – |
-| **fedpol – État-major** |  |  |  |  |  |  |  |  | – |  |  |  |
-| Conseiller à la protection des données + suppl. | G | G | G | G | G | G | G | G | – | A | G | – |
+| fedpol – État-major |  |  |  |  |  |  |  |  |  |  |  |  |
+| Conseiller à la protection des données + suppl. | G | G | G | G | G | G | G | G | G | A | G | – |
 | Service juridique | G | – | – | – | – | – | – | – | – | A | G | – |
 | C + collab. MROS | G | – | – | – | – | – | – | – | A* | A | G | – |
-| **SRC** |  |  |  |  |  |  |  |  |  |  |  |  |
+| SRC |  |  |  |  |  |  |  |  |  |  |  |  |
 | Évaluation / Analyse | G | G | – | – | – | G | – | – | – | A | G | – |
 | Service des étrangers | G | – | – | – | – | – | – | – | – | A | G | – |
 | Recherche | G | G | – | – | – | G | – | – | – | A | G | – |
 | Saisie de données / Triage | – | – | – | – | – | – | – | – | A* | A | G | – |
-| C + collaborateur SRC | – | – | – | – | – | – | – | – | – | A | G | – |
+| C + collab. SRC | – | – | – | – | – | – | – | – | – | A | G | – |
 | Conseiller à la protection des données SRC | G | – | – | – | – | – | – | – | – | A | – | – |
 | Domaine Sécurité | P | – | – | – | – | – | – | – | – | A | G | – |
 
-| *Légende:* |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-| G (Get) | = | Interroger |  |  |  |  |
-| A (Add) | = | Interroger | Saisir |  | Modifier |  |
-| A* (Add) | = | Interroger | Saisir |  | Modifier* |  |
-| D (Delete) | = | Interroger | Saisir |  | Modifier | Effacer |
-| D* (Delete) | = | Interroger | Saisir |  | Modifier* | Effacer* |
-| P (index national de police) | = |  | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
+| Légende: |  |  |  |  |  |
+|---|---|---|---|---|---|
+| G (Get) | = | Interroger |  |  |  |
+| A (Add) | = | Interroger | Saisir | Modifier |  |
+| A* (Add) | = | Interroger | Saisir | Modifier* |  |
+| D (Delete) | = | Interroger | Saisir | Modifier | Effacer |
+| D* (Delete) | = | Interroger | Saisir | Modifier* | Effacer* |
+| P (Index national de police) | = | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
 
 * = seulement des données de la même unité organisationnelle
 
 | Poste | PV |  | JO |  |  | AN | RP | ER | GA | Intranet |  | Fausse monnaie |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux<br>d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
-| **CSI-DFJP** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
+| CSI-DFJP |  |  |  |  |  |  |  |  |  |  |  |  |
 | Développeur | D | G | D | D | G | D | D | D | D | A | D | D |
-| **Corps de police cantonaux (Suisse)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Corps de police cantonaux (Suisse) |  |  |  |  |  |  |  |  |  |  |  |  |
 | Superutilisateur JANUS | D* | G | D* | D* | G | G | – | – | – | A | G | – |
 | Collab. des corps de police | A* | G | A* | A* | G | – | – | – | – | A | G | – |
 | Analyste | A* | G | A* | A* | G | G | – | – | – | A | G | – |
@@ -718,25 +720,25 @@ Annexe 2
 | Autres collab. des corps de police (TI, secrétariat, etc.) | – | – | – | – | – | – | – | – | – | A | G | – |
 | Soutien logistique et administratif | – | – | – | – | – | – | – | – | – | A | G | – |
 | Rédacteur web cantonal | – | – | – | – | – | – | – | – | – | A | D* | – |
-| **Autres autorités** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autres autorités |  |  |  |  |  |  |  |  |  |  |  |  |
 | Juge d’instruction + Ministère public de la Confédération | P | – | G | G | – | – | – | – | – | A | G | – |
 | Juge d’instruction + Ministères publics cantonaux | P | – | G | G | – | – | – | – | – | A | G | – |
 | Surveillance de la correspondance par poste et télécommunication SCPT (CSI-DFJP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Office fédéral de la justice (OFJ), Domaine de direction Entraide judiciaire internationale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Office fédéral de la douane et de la sécurité des frontières** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Office fédéral de la douane et de la sécurité des frontières |  |  |  |  |  |  |  |  |  |  |  |  |
 | Responsables spécialisés des applications (RSA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | – | – | – | A | G | – |
 | Responsables techniques des applications (RTA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | – | – | – | A | G | – |
-| **DD Poursuites pénales** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DD Poursuites pénales |  |  |  |  |  |  |  |  |  |  |  |  |
 | Collaborateurs Enquête préliminaire et Antifraude douanière | G | G | – | G | G | – | – | – | -– | A | G | – |
-| **DD Analyse des données et des risques** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DD Analyse des données et des risques |  |  |  |  |  |  |  |  |  |  |  |  |
 | C Domaine de direction | G | G | – | G | G | – | – | – | – | A | G | – |
 | Division Analyse des risques et statistique (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
 | Division Information et situation (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
 | Section Réseau d’informations (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
-| **DD Opérations** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DD Opérations |  |  |  |  |  |  |  |  |  |  |  |  |
 | Centrales d’engagement (C et collaborateurs) | G | G | – | G | G | – | – | – | – | A | G | – |
 | Bureaux de liaison et CCPD (C et collaborateurs) | G | G | – | G | G | – | – | – | – | A | G | – |
-| **Ministère public de la Confédération** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ministère public de la Confédération |  |  |  |  |  |  |  |  |  |  |  |  |
 | Division Protection de l’État, délits spéciaux et crime organisé | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Divisions Criminalité économique I + II | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Centre de compétences Économie et Finances | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
@@ -744,14 +746,14 @@ Annexe 2
 | Centre de compétences Terrorisme et Centre de compétences Droit pénal international | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Antennes de Lausanne, Lugano et Zurich | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 
-| *Légende:* |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-| G (Get) | = | Interroger |  |  |  |  |
-| A (Add) | = | Interroger | Saisir |  | Modifier |  |
-| A* (Add) | = | Interroger | Saisir |  | Modifier* |  |
-| D (Delete) | = | Interroger | Saisir |  | Modifier | Effacer |
-| D* (Delete) | = | Interroger | Saisir |  | Modifier* | Effacer* |
-| P (index national de police) | = |  | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
+| Légende: |  |  |  |  |  |
+|---|---|---|---|---|---|
+| G (Get) | = | Interroger |  |  |  |
+| A (Add) | = | Interroger | Saisir | Modifier |  |
+| A* (Add) | = | Interroger | Saisir | Modifier* |  |
+| D (Delete) | = | Interroger | Saisir | Modifier | Effacer |
+| D* (Delete) | = | Interroger | Saisir | Modifier* | Effacer* |
+| P (Index national de police) | = | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
 
 * = seulement des données de la même unité organisationnelle
 
@@ -759,24 +761,24 @@ Annexe 2
 
 | Poste | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
-|  | Journalisation | Gestion des<br>utilisateurs | Contrôle des<br>données | Remise aux<br>archives fédérales |
-| **fedpol** |  |  |  |  |
+|  | Journalisation | Gestion des utilisateurs | Contrôle des données | Remise aux archives fédérales |
+| fedpol |  |  |  |  |
 | Chef de projet + administrateur JANUS | G | D | G | – |
 | C + suppl. Service de contrôle KJI | D | G | D | G |
 | Collab. Service de contrôle KJI | – | – | D | – |
 | Conseiller à la protection des données + suppl. | G | G | G | – |
 | Archiviste fedpol | – | – | – | D |
-| **CSI-DFJP** |  |  |  |  |
+| CSI-DFJP |  |  |  |  |
 | Développeur | D | D | D | D |
 
-| *Légende:* |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-| G (Get) | = | Interroger |  |  |  |  |
-| A (Add) | = | Interroger | Saisir |  | Modifier |  |
-| A* (Add) | = | Interroger | Saisir |  | Modifier* |  |
-| D (Delete) | = | Interroger | Saisir |  | Modifier | Effacer |
-| D* (Delete) | = | Interroger | Saisir |  | Modifier* | Effacer* |
-| P (index national de police) | = |  | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
+| Légende: |  |  |  |  |  |
+|---|---|---|---|---|---|
+| G (Get) | = | Interroger |  |  |  |
+| A (Add) | = | Interroger | Saisir | Modifier |  |
+| A* (Add) | = | Interroger | Saisir | Modifier* |  |
+| D (Delete) | = | Interroger | Saisir | Modifier | Effacer |
+| D* (Delete) | = | Interroger | Saisir | Modifier* | Effacer* |
+| P (Index national de police) | = | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
 
 * = seulement des données de la même unité organisationnelle
 
@@ -784,8 +786,8 @@ Annexe 2
 
 | Poste | PV |  | JO |  |  | AN | RP | ER | GA | Intranet |  | Fausse monnaie |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux<br>d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
-| **fedpol – Police judiciaire fédérale (PJF)** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Identités et antécédents | Évaluation PV (interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
+| fedpol – Police judiciaire fédérale (PJF) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C PJF + experts | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Officiers d’enquête | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Chefs de division | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
@@ -802,7 +804,7 @@ Annexe 2
 | Mandant de projet | D | – | D | D | – | G | A* | A* | A* | A | G | – |
 | SCOCI | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | C + collab. Service de protection des témoins | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
-| **fedpol – Coopération policière internationale (CPI)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Coopération policière internationale (CPI) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C CPI | – | – | – | – | – | – | – | – | A* | A | G | – |
 | Coopération policière opérationnelle (utilisateur) | A* | G | A* | A* | G | – | A* | A* | A* | A | G | – |
 | Coopération policière opérationnelle (superutilisateur) | D* | G | D* | D* | G | G | A* | A* | A* | A | G | – |
@@ -811,71 +813,72 @@ Annexe 2
 | Stratégie (C Div., C Dom., collab.) | – | – | – | – | – | – | – | – | A* | A | G | – |
 | Soutien à la conduite | – | – | – | – | – | – | – | – | A* | A | G | – |
 
-| *Légende:* |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-| G (Get) | = | Interroger |  |  |  |  |
-| A (Add) | = | Interroger | Saisir |  | Modifier |  |
-| A* (Add) | = | Interroger | Saisir |  | Modifier* |  |
-| D (Delete) | = | Interroger | Saisir |  | Modifier | Effacer |
-| D* (Delete) | = | Interroger | Saisir |  | Modifier* | Effacer* |
-| P (index national de police) | = |  | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
+| Légende: |  |  |  |  |  |
+|---|---|---|---|---|---|
+| G (Get) | = | Interroger |  |  |  |
+| A (Add) | = | Interroger | Saisir | Modifier |  |
+| A* (Add) | = | Interroger | Saisir | Modifier* |  |
+| D (Delete) | = | Interroger | Saisir | Modifier | Effacer |
+| D* (Delete) | = | Interroger | Saisir | Modifier* | Effacer* |
+| P (Index national de police) | = | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
 
 * = seulement des données de la même unité organisationnelle
 
-| Poste | PV |  | JO |  |  | AN | RP | ER | GA | Intranet |  | Fausse monnaie |
+| Poste | PV |  | JO |  |  | AN | PR | ER | GA | Intranet |  | Fausse monnaie |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux<br>d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
-| **fedpol – Services** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Identités et antécédents | Évaluation PV (interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
+| fedpol – Services |  |  |  |  |  |  |  |  |  |  |  |  |
 | Systèmes de police (analyste TI) | D | G | D | D | G | G | D | D | D | D | D | D |
 | Section Hooliganisme | G | G | – | G | G | – | A* | A* | A* | A | G | – |
-| Offices centraux Explosifs, Pyrotechnie et Armes | – | – | – | – | – | – | – | – | A* | A | G | – |
+| [tab]Office central des armes | – | – | – | – | – | – | – | – | A* | A | G | – |
+| Office central des explosifs | G | G | – | – | – | – | – | – | A* | A | G | – |
 | KILA | – | – | – | – | – | – | – | – | – | A | G | – |
 | C + collab. Services AFIS ADN | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + collab. AFIS I – III | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + C suppl. Surveillance laboratoires ADN | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + C suppl. Div. princ. Services | – | – | – | – | – | – | – | – | – | A | – | – |
 | Secrétariat Div. princ. Services | – | – | – | – | – | – | – | – | – | A | – | – |
-| C + collab. N-SIS | – | – | – | – | – | – | – | – | – | A | – | – |
+| C + collab. N-SIS et applications internationales | – | – | – | – | – | – | – | – |  | A | – | – |
 | C + C suppl. Systèmes nationaux de police | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + collab. Systèmes de police I | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + collab. Recherche de personnes RIPOL | – | – | – | – | – | – | – | – | G | A | – | – |
 | C + collab. Recherche d’objets RIPOL | – | – | – | – | – | – | – | – | – | A | – | – |
 | C + C suppl. Div. Documents d’identité et tâches spéciales | – | – | – | – | – | – | – | – | – | A | – | – |
-| **fedpol – Service fédéral de sécurité (SFS)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – Service fédéral de sécurité (SFS) |  |  |  |  |  |  |  |  |  |  |  |  |
 | C Div., rédacteur | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + collab. GELA | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + collab. SPEVE, PVCI, SIBEL | – | – | – | – | – | – | – | – | A* | A | G | – |
 | C + collab. PVCI | – | – | – | – | – | – | – | – | – | A | – | – |
-| **fedpol – État-major** |  |  |  |  |  |  |  |  |  |  |  |  |
+| fedpol – État-major |  |  |  |  |  |  |  |  |  |  |  |  |
 | Conseiller à la protection des données + suppl. | G | G | G | G | G | G | G | G | G | A | G | – |
 | Service juridique | G | – | – | – | – | – | – | – | – | A | G | – |
 | C + collab. MROS | G | – | – | – | – | – | – | – | A* | A | G | – |
-| **SRC** |  |  |  |  |  |  |  |  |  |  |  |  |
+| SRC |  |  |  |  |  |  |  |  |  |  |  |  |
 | Évaluation / Analyse | G | G | – | – | – | G | – | – | – | A | G | – |
 | Service des étrangers | G | – | – | – | – | – | – | – | – | A | G | – |
 | Recherche | G | G | – | – | – | G | – | – | – | A | G | – |
 | Saisie de données / Triage | – | – | – | – | – | – | – | – | A* | A | G | – |
-| C + collaborateur SRC | – | – | – | – | – | – | – | – | – | A | G | – |
+| C + collab. SRC | – | – | – | – | – | – | – | – | – | A | G | – |
 | Conseiller à la protection des données SRC | G | – | – | – | – | – | – | – | – | A | – | – |
 | Domaine Sécurité | P | – | – | – | – | – | – | – | – | A | G | – |
 
-| *Légende:* |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-| G (Get) | = | Interroger |  |  |  |  |
-| A (Add) | = | Interroger | Saisir |  | Modifier |  |
-| A* (Add) | = | Interroger | Saisir |  | Modifier* |  |
-| D (Delete) | = | Interroger | Saisir |  | Modifier | Effacer |
-| D* (Delete) | = | Interroger | Saisir |  | Modifier* | Effacer* |
-| P (index national de police) | = |  | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
+| Légende: |  |  |  |  |  |
+|---|---|---|---|---|---|
+| G (Get) | = | Interroger |  |  |  |
+| A (Add) | = | Interroger | Saisir | Modifier |  |
+| A* (Add) | = | Interroger | Saisir | Modifier* |  |
+| D (Delete) | = | Interroger | Saisir | Modifier | Effacer |
+| D* (Delete) | = | Interroger | Saisir | Modifier* | Effacer* |
+| P (Index national de police) | = | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
 
 * = seulement des données de la même unité organisationnelle
 
 | Poste | PV |  | JO |  |  | AN | RP | ER | GA | Intranet |  | Fausse monnaie |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux<br>d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
-| **CSI-DFJP** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | Rapports de police | Procès-verbaux d’événements<br>Journaux quotidiens | Gestion des affaires et des dossiers | E-mail | Informations policières | Types et techniques de fausse monnaie |
+| CSI-DFJP |  |  |  |  |  |  |  |  |  |  |  |  |
 | Développeur | D | G | D | D | G | D | D | D | D | A | D | D |
-| **Corps de police cantonaux (Suisse)** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Corps de police cantonaux (Suisse) |  |  |  |  |  |  |  |  |  |  |  |  |
 | Superutilisateur JANUS | D* | G | D* | D* | G | G | – | – | – | A | G | – |
 | Collab. des corps de police | A* | G | A* | A* | G | – | – | – | – | A | G | – |
 | Analyste | A* | G | A* | A* | G | G | – | – | – | A | G | – |
@@ -883,58 +886,58 @@ Annexe 2
 | Autres collab. des corps de police (TI, secrétariat, etc.) | – | – | – | – | – | – | – | – | – | A | G | – |
 | Soutien logistique et administratif | – | – | – | – | – | – | – | – | – | A | G | – |
 | Rédacteur web cantonal | – | – | – | – | – | – | – | – | – | A | D* | – |
-| **Autres autorités** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autres autorités |  |  |  |  |  |  |  |  |  |  |  |  |
 | Juge d’instruction + Ministère public de la Confédération | P | – | G | G | – | – | – | – | – | A | G | – |
 | Juge d’instruction + Ministères publics cantonaux | P | – | G | G | – | – | – | – | – | A | G | – |
 | Surveillance de la correspondance par poste et télécommunication SCPT (CSI-DFJP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Office fédéral de la justice (OFJ), Domaine de direction Entraide judiciaire internationale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Office fédéral de la douane et de la sécurité des frontières** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Office fédéral de la douane et de la sécurité des frontières |  |  |  |  |  |  |  |  |  |  |  |  |
 | Responsables spécialisés des applications (RSA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | – | – | – | A | G | – |
 | Responsables techniques des applications (RTA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | – | – | – | A | G | – |
-| **DD Poursuites pénales** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DD Poursuites pénales |  |  |  |  |  |  |  |  |  |  |  |  |
 | Collaborateurs Enquête préliminaire et Antifraude douanière | G | G | – | G | G | – | – | – | -– | A | G | – |
-| **DD Analyse des données et des risques** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DD Analyse des données et des risques |  |  |  |  |  |  |  |  |  |  |  |  |
 | C Domaine de direction | G | G | – | G | G | – | – | – | – | A | G | – |
 | Division Analyse des risques et statistique (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
 | Division Information et situation (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
 | Section Réseau d’informations (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
-| **DD Opérations** |  |  |  |  |  |  |  |  |  |  |  |  |
+| DD Opérations |  |  |  |  |  |  |  |  |  |  |  |  |
 | Centrales d’engagement (C et collaborateurs) | G | G | – | G | G | – | – | – | – | A | G | – |
 | Bureaux de liaison et CCPD (C et collaborateurs) | G | G | – | G | G | – | – | – | – | A | G | – |
-| **Autorités cantonales** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autorités cantonales |  |  |  |  |  |  |  |  |  |  |  |  |
 | Police des étrangers de la ville de Berne (FREPO Bern) | G | G | G | G | G | – | – | – | – | A | G | – |
 
-| *Légende:* |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-| G (Get) | = | Interroger |  |  |  |  |
-| A (Add) | = | Interroger | Saisir |  | Modifier |  |
-| A* (Add) | = | Interroger | Saisir |  | Modifier* |  |
-| D (Delete) | = | Interroger | Saisir |  | Modifier | Effacer |
-| D* (Delete) | = | Interroger | Saisir |  | Modifier* | Effacer* |
-| P (index national de police) | = |  | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
+| Légende: |  |  |  |  |  |
+|---|---|---|---|---|---|
+| G (Get) | = | Interroger |  |  |  |
+| A (Add) | = | Interroger | Saisir | Modifier |  |
+| A* (Add) | = | Interroger | Saisir | Modifier* |  |
+| D (Delete) | = | Interroger | Saisir | Modifier | Effacer |
+| D* (Delete) | = | Interroger | Saisir | Modifier* | Effacer* |
+| P (Index national de police) | = | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
 
 * = seulement des données de la même unité organisationnelle
 
 | Poste | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Journalisation | Gestion des utilisateurs | Contrôle des données | Remise aux archives fédérales |
-| **fedpol** |  |  |  |  |
+| fedpol |  |  |  |  |
 | Chef de projet + administrateur JANUS | G | D | G | – |
 | C + suppl. Service de contrôle KJI | D | G | D | G |
 | Collab. Service de contrôle KJI | – | – | D | – |
 | Conseiller à la protection des données + suppl. | G | G | G | – |
 | Archiviste fedpol | – | – | – | D |
-| **CSI-DFJP** |  |  |  |  |
+| CSI-DFJP |  |  |  |  |
 | Développeur | D | D | D | D |
 
-| *Légende:* |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|
-| G (Get) | = | Interroger |  |  |  |  |
-| A (Add) | = | Interroger | Saisir |  | Modifier |  |
-| A* (Add) | = | Interroger | Saisir |  | Modifier* |  |
-| D (Delete) | = | Interroger | Saisir |  | Modifier | Effacer |
-| D* (Delete) | = | Interroger | Saisir |  | Modifier* | Effacer* |
-| P (index national de police) | = |  | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
+| Légende: |  |  |  |  |  |
+|---|---|---|---|---|---|
+| G (Get) | = | Interroger |  |  |  |
+| A (Add) | = | Interroger | Saisir | Modifier |  |
+| A* (Add) | = | Interroger | Saisir | Modifier* |  |
+| D (Delete) | = | Interroger | Saisir | Modifier | Effacer |
+| D* (Delete) | = | Interroger | Saisir | Modifier* | Effacer* |
+| P (Index national de police) | = | Interroger via l’index national de police, accès limité aux identités PV |  |  |  |
 
 * = seulement des données de la même unité organisationnelle
 
@@ -943,7 +946,7 @@ Annexe 2
 | Poste | PV |  | JO |  |  | AN | Intranet |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | E-mail | Informations<br>policières |
-| **fedpol – Police judiciaire fédérale (PJF)** |  |  |  |  |  |  |  |  |
+| fedpol – Police judiciaire fédérale (PJF) |  |  |  |  |  |  |  |  |
 | C PJF + experts | G | G | G | G | G | – | A | G |
 | Officiers d’enquête | G | G | G | G | G | – | A | G |
 | Chefs de division | G | G | G | G | G | – | A | G |
@@ -960,7 +963,7 @@ Annexe 2
 | Mandant de projet | D | – | D | D | – | G | A | G |
 | SCOCI | G | G | G | G | G | – | A | G |
 | C + collab. Service de protection des témoins | G | G | G | G | G | – | A | G |
-| **fedpol – Coopération policière internationale (CPI)** |  |  |  |  |  |  |  |  |
+| fedpol – Coopération policière internationale (CPI) |  |  |  |  |  |  |  |  |
 | C CPI | – | – | – | – | – | – | A | G |
 | Coopération policière opérationnelle (utilisateur) | G | G | G | G | G | – | A | G |
 | Coopération policière opérationnelle (superutilisateur) | G | G | G | G | G | G | A | G |
@@ -969,7 +972,7 @@ Annexe 2
 | Stratégie (C Div., C Dom., collab.) | – | – | – | – | – | – | A | G |
 | Soutien à la conduite | – | – | – | – | – | – | A | G |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -983,10 +986,11 @@ Annexe 2
 | Poste | PV |  | JO |  |  | AN | Intranet |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | E-mail | Informations<br>policières |
-| **fedpol – Services** |  |  |  |  |  |  |  |  |
+| fedpol – Services |  |  |  |  |  |  |  |  |
 | Systèmes de police (analyste TI) | D | G | D | D | G | G | D | D |
 | Section Hooliganisme | G | G | – | G | G | – | A | G |
-| Offices centraux Explosifs, Pyrotechnie et Armes | – | – | – | – | – | – | A | G |
+| [tab]Office central des armes | – | – | – | – | – | – | A | G |
+| Office central des explosifs | G | G | – | – | – | – | A | G |
 | KILA | – | – | – | – | – | – | A | G |
 | C + collab. Services AFIS ADN | – | – | – | – | – | – | A | – |
 | C + collab. AFIS I - III | – | – | – | – | – | – | A | – |
@@ -999,16 +1003,16 @@ Annexe 2
 | C + collab. Recherche de personnes RIPOL | – | – | – | – | – | – | A | – |
 | C + collab. Recherche d’objets RIPOL | – | – | – | – | – | – | A | – |
 | C + C. suppl. Div. Documents d’identité et tâches spéciales | – | – | – | – | – | – | A | – |
-| **fedpol – Service fédéral de sécurité (SFS)** |  |  |  |  |  |  |  |  |
+| fedpol – Service fédéral de sécurité (SFS) |  |  |  |  |  |  |  |  |
 | C Div., rédacteur | – | – | – | – | – | – | A | G |
 | C + collab. GELA | – | – | – | – | – | – | A | G |
 | C + collab. SPEVE, PVCI, SIBEL | – | – | – | – | – | – | A | G |
 | C + collab. PVCI | – | – | – | – | – | – | A | – |
-| **fedpol – État-major** |  |  |  |  |  |  |  | – |
+| fedpol – État-major |  |  |  |  |  |  |  |  |
 | Conseiller à la protection des données + suppl. | G | G | G | G | G | G | A | – |
 | Service juridique | P | – | – | – | – | – | A | G |
 | C + collab. MROS | G | – | – | – | – | – | A | G |
-| **SRC** |  |  |  |  |  |  |  |  |
+| SRC |  |  |  |  |  |  |  |  |
 | Évaluation / Analyse | P | – | – | – | – | – | A | G |
 | Service des étrangers | P | – | – | – | – | – | A | G |
 | Recherche | P | – | – | – | – | – | A | G |
@@ -1017,7 +1021,7 @@ Annexe 2
 | Conseiller à la protection des données SRC | P | – | – | – | – | – | A | G |
 | Domaine Sécurité | P | – | – | – | – | – | A | G |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1031,9 +1035,9 @@ Annexe 2
 | Poste | PV |  | JO |  |  | AN | Intranet |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Identités et antécédents | Évaluation PV<br>(interne) | Détail<br>Contrôle téléphonique | Détail<br>Journal | Évaluation JO<br>(interne) | Analyse<br>(avec outil d’analyse) | E-mail | Informations<br>policières |
-| **CSI-DFJP** |  |  |  |  |  |  |  |  |
+| CSI-DFJP |  |  |  |  |  |  |  |  |
 | Développeur | D | G | D | D | G | D | A | D |
-| **Corps de police cantonaux (Suisse)** |  |  |  |  |  |  |  |  |
+| Corps de police cantonaux (Suisse) |  |  |  |  |  |  |  |  |
 | Superutilisateur JANUS | D* | G | D* | D* | G | G | A | G |
 | Collab. des corps de police | A* | G | A* | A* | G | – | A | G |
 | Analyste | A* | G | A* | A* | G | G | A | G |
@@ -1041,26 +1045,26 @@ Annexe 2
 | Autres collab. des corps de police (TI, secrétariat, etc.) | – | – | – | – | – | – | A | G |
 | Soutien logistique et administratif | P | – | – | – | – | – | A | – |
 | Rédacteur web cantonal | – | – | – | – | – | – | A | D* |
-| **Autres autorités** |  |  |  |  |  |  |  |  |
+| Autres autorités |  |  |  |  |  |  |  |  |
 | Juge d’instruction + Ministère public de la Confédération | P | – | G | G | – | – | A | G |
 | Juge d’instruction + Ministères publics cantonaux | P | – | G | G | – | – | A | G |
 | Surveillance de la correspondance par poste et télécommunication SCPT (CSI-DFJP) | – | – | – | – | – | – | A | – |
 | Office fédéral de la justice (OFJ), Domaine de direction Entraide judiciaire internationale | – | – | – | – | – | – | A | – |
-| **Office fédéral de la douane et de la sécurité des frontières** |  |  |  |  |  |  |  |  |
+| Office fédéral de la douane et de la sécurité des frontières |  |  |  |  |  |  |  |  |
 | Responsables spécialisés des applications (RSA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | A | G |
 | Responsables techniques des applications (RTA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | A | G |
-| **DD Poursuites pénales** |  |  |  |  |  |  |  |  |
+| DD Poursuites pénales |  |  |  |  |  |  |  |  |
 | Collaborateurs Enquête préliminaire et Antifraude douanière | G | G | – | G | G | – | A | G |
-| **DD Analyse des données et des risques** |  |  |  |  |  |  |  |  |
+| DD Analyse des données et des risques |  |  |  |  |  |  |  |  |
 | C Domaine de direction | G | G | – | G | G | – | A | G |
 | Division Analyse des risques et statistique (C et collaborateurs) | G | G | – | G | G | G | A | G |
 | Division Information et situation (C et collaborateurs) | G | G | – | G | G | G | A | G |
 | Section Réseau d’informations (C et collaborateurs) | G | G | – | G | G | G | A | G |
-| **DD Opérations** |  |  |  |  |  |  |  |  |
+| DD Opérations |  |  |  |  |  |  |  |  |
 | Centrales d’engagement (C et collaborateurs) | G | G | – | G | G | – | A | G |
 | Bureaux de liaison et CCPD (C et collaborateurs) | G | G | – | G | G | – | A | G |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1071,22 +1075,22 @@ Annexe 2
 
 * = seulement des données de la même unité organisationnelle
 
-| Poste | PROT | ADMIN | KONTR | BAR |
+| <br>Poste | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Journalisation | Gestion des<br>utilisateurs | Contrôle des données | Remise aux archives fédérales |
-| **Corps de police cantonaux (Suisse)** |  |  |  |  |
+| Corps de police cantonaux (Suisse) |  |  |  |  |
 | Conseiller cantonal à la protection des données + suppl. | G* | – | G* | – |
 | Archivistes des corps de police cantonaux | – | – | – | D* |
-| **fedpol** |  |  |  |  |
+| fedpol |  |  |  |  |
 | Chef de projet + administrateur JANUS | G | D | G | – |
 | C + suppl. Service de contrôle KJI | D | G | D | G |
 | Collab. Service de contrôle KJI | – | – | D | – |
 | Conseiller à la protection des données + suppl. | G | G | G | – |
 | Archiviste fedpol | – | – | – | D |
-| **CSI-DFJP** |  |  |  |  |
+| CSI-DFJP |  |  |  |  |
 | Développeur | D | D | D | D |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1101,14 +1105,14 @@ Annexe 2
 
 | Poste | PROT | ADMIN | Plate-forme d’évaluation globale |
 |---|---|---|---|
-| **fedpol** |  |  |  |
+| fedpol |  |  |  |
 | Enquêtes Forensique et informatique (commissariats II + III) |  | D | D |
-| **CSI-DFJP** |  |  |  |
+| CSI-DFJP |  |  |  |
 | Postes chargés des tâches techniques du CSI-DFJP | D |  | D |
-| **Ministère public de la Confédération** |  |  |  |
+| Ministère public de la Confédération |  |  |  |
 | Direction de la procédure | D | D | D |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1126,14 +1130,14 @@ Annexe 2
 | Poste | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Journalisation | Gestion des utilisateurs | Contrôle des données | Remise aux archives fédérales |
-| **fedpol** |  |  |  |  |
+| fedpol |  |  |  |  |
 | Enquêtes Forensique et informatique (commissariats II + III) |  | D |  | D |
 | Conseiller à la protection des données + suppl. | D | G | G | – |
 | Archiviste fedpol | – | – | – | D |
-| **CSI-DFJP** |  |  |  |  |
+| CSI-DFJP |  |  |  |  |
 | Développeur | D | D | D | D |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1150,7 +1154,7 @@ Annexe 2
 
 | Poste | PROT | ADMIN | Plate-forme d’évaluation détaillée |
 |---|---|---|---|
-| **fedpol** |  |  |  |
+| fedpol |  |  |  |
 | Officiers d’enquête |  |  | A |
 | Enquêtes Lausanne (commissariats I + II) |  |  | A |
 | Enquêtes Zurich (commissariats I – III) |  |  | A |
@@ -1165,7 +1169,7 @@ Annexe 2
 | Coordination (commissariats I – VI) |  |  | A |
 | Commandement (commissariats I + II) |  |  | A |
 | Section Systèmes de police II |  |  | D |
-| **CSI-DFJP** |  |  |  |
+| CSI-DFJP |  |  |  |
 | Postes chargés des tâches techniques du CSI-DFJP | D |  | D |
 | **Office fédéral de la justice** |  |  |  |
 | Entraide judiciaire internationale (Extraditions + Entraide judiciaire) | D | D | D |
@@ -1177,7 +1181,7 @@ Annexe 2
 | Centre de compétences Terrorisme et Centre de compétences Droit pénal international | D | D | D |
 | Antennes de Lausanne, Lugano et Zurich | D | D | D |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1193,7 +1197,7 @@ Annexe 2
 | Poste | PROT | ADMIN | KONTR | BAR | AB |
 |---|---|---|---|---|---|
 |  | Journalisation | Gestion des utilisateurs | Contrôle des données | Remise aux archives fédérales | Interrogation |
-| **fedpol** |  |  |  |  |  |
+| fedpol |  |  |  |  |  |
 | Enquêtes Forensique et informatique (commissariats II + III) | – | D |  | D | A |
 | Section Systèmes de police II | – | D | – | – | A |
 | Conseiller à la protection des données + suppl. | D | G | G | – | A |
@@ -1210,10 +1214,10 @@ Annexe 2
 | Analyse (commissariats I – IV) |  |  |  |  | A |
 | Coordination (commissariats I – VI) |  |  |  |  | A |
 | Commandement (commissariats I + II) |  |  |  |  | A |
-| **CSI-DFJP** |  |  |  |  |  |
+| CSI-DFJP |  |  |  |  |  |
 | Développeur | D | D | D | D |  |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1230,12 +1234,12 @@ Annexe 2
 
 | Poste | Fichier Terrorisme |
 |---|---|
-| **fedpol** |  |
+| fedpol |  |
 | Enquêtes Protection de l’État (commissariats I – IV) | D |
 | Enquêtes Terrorisme (commissariats I – III) | D |
 | Section Systèmes de police II | D |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1249,13 +1253,13 @@ Annexe 2
 | Poste | PROT | ADMIN | KONTR | BAR |
 |---|---|---|---|---|
 |  | Journalisation | Gestion des utilisateurs | Contrôle des données | Remise aux archives fédérales |
-| **fedpol** |  |  |  |  |
+| fedpol |  |  |  |  |
 | Conseiller à la protection des données + suppl. | D | D | D | – |
 | Archiviste fedpol | – | – | – | D |
-| **CSI-DFJP** |  |  |  |  |
+| CSI-DFJP |  |  |  |  |
 | Développeur | D | D | D | D |
 
-| *Légende:* |  |  |  |  |  |  |
+| Légende: |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | G (Get) | = | Interroger |  |  |  |  |
 | A (Add) | = | Interroger | Saisir |  | Modifier |  |
@@ -1302,53 +1306,56 @@ Annexe 2
 [^34]: RS 120
 [^35]: Nouvelle teneur selon l’annexe 4 ch. II 14 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 [^36]: Nouvelle teneur selon l’annexe 4 ch. II 14 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^37]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^38]: Nouvelle teneur selon l’annexe 4 ch. II 14 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^39]: RS 142.20
-[^40]: Nouvelle teneur selon l’annexe 4 ch. II 14 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^41]: RS 351.1
-[^42]: Introduite par le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^43]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
-[^44]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^45]: RS 120
-[^46]: RS 360.1
-[^47]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. Précédemment: la Commission fédérale des banques.
-[^48]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. Précédemment: l’autorité de contrôle en matière de lutte contre le blanchiment d’argent.
-[^49]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^50]: RS 120
-[^51]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-[^52]: RS 956.1
-[^53]: Abrogée par l’annexe 1 ch. 5 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-[^54]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^55]: RS 0.362.2
-[^56]: RS 362.0
-[^57]: RS 235.1
-[^58]: RS 152.1
-[^59]: RS 0.362.2
-[^60]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^61]: RS 235.11
-[^62]: RS 120.73
-[^63]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 269).
-[^64]: RS 360
-[^65]: RS 312.0
-[^66]: RS 351.1
-[^67]: RS 172.213.1
+[^37]: Nouvelle expression selon l’annexe 2 ch. 5 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^38]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^39]: Nouvelle teneur selon l’annexe 4 ch. II 14 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^40]: RS 142.20
+[^41]: Nouvelle teneur selon l’annexe 4 ch. II 14 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^42]: RS 351.1
+[^43]: Introduite par le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^44]: Introduite par l’annexe 2 ch. 5 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353, 454).
+[^45]: RS 941.42
+[^46]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+[^47]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^48]: RS 120
+[^49]: RS 360.1
+[^50]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. Précédemment: la Commission fédérale des banques.
+[^51]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. Précédemment: l’autorité de contrôle en matière de lutte contre le blanchiment d’argent.
+[^52]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^53]: RS 120
+[^54]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^55]: RS 956.1
+[^56]: Abrogée par l’annexe 1 ch. 5 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
+[^57]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^58]: RS 0.362.2
+[^59]: RS 362.0
+[^60]: RS 235.1
+[^61]: RS 152.1
+[^62]: RS 0.362.2
+[^63]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^64]: RS 235.11
+[^65]: RS 120.73
+[^66]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 269).
+[^67]: RS 360
 [^68]: RS 312.0
-[^69]: RS 312.0
-[^70]: RS 235.1
-[^71]: RS 152.1
-[^72]: RS 235.11
-[^73]: RS 120.73
-[^74]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^75]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 269).
-[^76]: Nouvelle expression selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301). Il a été tenu compte de cette mod. dans tout le texte.
-[^77]: Abrogé par le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1er juin 2022 (RO 2022 301).
-[^78]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^79]: RS 366.1
+[^69]: RS 351.1
+[^70]: RS 172.213.1
+[^71]: RS 312.0
+[^72]: RS 312.0
+[^73]: RS 235.1
+[^74]: RS 152.1
+[^75]: RS 235.11
+[^76]: RS 120.73
+[^77]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^78]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 269).
+[^79]: Nouvelle expression selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301). Il a été tenu compte de cette mod. dans tout le texte.
 [^80]: Abrogé par le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1er juin 2022 (RO 2022 301).
-[^81]: RS 235.1
-[^82]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
-[^83]: RS 235.11
-[^84]: RS 120.73
-[^85]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^86]: [RO 2002 96; 2006 941; 2007 6707]
+[^81]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^82]: RS 366.1
+[^83]: Abrogé par le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1er juin 2022 (RO 2022 301).
+[^84]: RS 235.1
+[^85]: Nouvelle teneur selon le ch. I 9 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^86]: RS 235.11
+[^87]: RS 120.73
+[^88]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^89]: [RO 2002 96; 2006 941; 2007 6707]
