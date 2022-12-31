@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.714"
 title: "Reglement über die Vergütung des Bankrats der Aargauischen Kantonalbank"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.714/versions/3100/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.714/versions/3311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33669"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Vergütung des Bankrats der Aargauischen Kantonalbank
 
-Vom 21.05.2021 (Stand 01.01.2021)
+Vom 21.05.2021 (Stand 01.01.2023)
 
 Der Bankrat der Aargauischen Kantonalbank,
 
@@ -27,7 +27,7 @@ erlässt folgendes Reglement:
 
 ###### § 2 Präsidium
 
-<sup>1</sup> Zwischen der Präsidentin oder dem Präsidenten und der Aargauischen Kantonalbank besteht ein Arbeitsvertrag mit einem Pensum von 60 %, einem Jahresbruttosalär von Fr. 250'000.– und den Nebenleistungen analog denjenigen der Geschäftsleitung (Pauschalspesen und Autoentschädigung prozentual zum Arbeitspensum, Mitarbeiterkonditionen bei Bankdienstleistungen und -produkten).
+<sup>1</sup> Zwischen der Präsidentin oder dem Präsidenten und der Aargauischen Kantonalbank besteht ein Arbeitsvertrag mit einem Pensum von 60 %, einem Jahresbruttosalär von Fr. 243'000.– und den Nebenleistungen analog denjenigen der Geschäftsleitung (Pauschalspesen und Autoentschädigung prozentual zum Arbeitspensum, Mitarbeiterkonditionen bei Bankdienstleistungen und -produkten). \*
 
 <sup>2</sup> Die Präsidentin oder der Präsident ist damit exekutives Bankorganmitglied gemäss den Börsenrichtlinien.
 
@@ -43,8 +43,9 @@ erlässt folgendes Reglement:
 - b) Vizepräsidium
 - c) Prüfungs- und Risikoausschuss
 - d) Je übrige Ausschüsse
-- e) Vorsitz Strategieausschuss
+- e) \* Vorsitz Strategieausschuss
 - f) Vorsitz Prüfungs- und Risikoausschuss
+- g) \* Vorsitz Personal- und Vergütungsausschuss
 
 ###### § 4 Sitzungsgelder
 
@@ -93,12 +94,18 @@ Thomas Eichler
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 21.05.2021 | 01.01.2021 | Erlass | Erstfassung | 2021/18-03 |
+| 16.03.2023 | 01.01.2023 | § 2 Abs. 1 | geändert | 2023/05-01 |
+| 16.03.2023 | 01.01.2023 | § 3 Abs. 1, lit. e) | geändert | 2023/05-01 |
+| 16.03.2023 | 01.01.2023 | § 3 Abs. 1, lit. g) | eingefügt | 2023/05-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.05.2021 | 01.01.2021 | Erstfassung | 2021/18-03 |
+| § 2 Abs. 1 | 16.03.2023 | 01.01.2023 | geändert | 2023/05-01 |
+| § 3 Abs. 1, lit. e) | 16.03.2023 | 01.01.2023 | geändert | 2023/05-01 |
+| § 3 Abs. 1, lit. g) | 16.03.2023 | 01.01.2023 | eingefügt | 2023/05-01 |
 
 [^1]: SAR 681.100
 [^2]: SAR 681.121
