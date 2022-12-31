@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/132405/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ module. Die Details sind im Anhang geregelt.
 werden während sechs Jahren ab dem Semester ihres Erwerbs ange- von ECTSrechnet. Die Studiengangleitung entscheidet über begründete Ausnah- Credits
 men.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 1
 
@@ -116,7 +116,7 @@ standen ist und insgesamt 90 ECTS-Credits erreicht sind, und zwar:
 a. 30 ECTS-Credits in Grundlagenmodulen,
 b. 60 ECTS-Credits in Profilbildungsmodulen.
 
-1. 7. 19 - 105
+1. 1. 23 - 119
 
 3
 
@@ -131,8 +131,8 @@ Abschlussnote
 
 Titel
 
-§ 15. Das Masterstudium wird mit dem Titel «Master of Science
-ZFH in Sozialer Arbeit mit Vertiefung in Transitionen und Interventionen» abgeschlossen.
+§ 15.5 Das Masterstudium wird mit dem Titel «Master of Science
+ZHAW in Sozialer Arbeit mit Vertiefung in Transitionen und Interventionen» abgeschlossen.
 
 E. Schlussbestimmungen
 Aufhebung bisherigen Rechts
@@ -167,5 +167,31 @@ vom 23. August
 OS 74, 28; Begründung siehe ABl 2018-12-07. Vom Fachhochschulrat genehmigt am 13. November 2018.
 2 Inkrafttreten: 1. August 2019.
 3 LS 414.252.3.
+4 Eingefügt durch B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
+5 Fassung gemäss B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 
 4
+
+Masterstudiengang in Sozialer Arbeit an der ZHAW
+
+414.253.615
+
+Anhang4
+zur Studienordnung für den Masterstudiengang in Sozialer
+Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für den Masterstudiengang in Sozialer
+Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften wird
+weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher
+Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Bildung
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+1. 1. 23 - 119
+
+5
