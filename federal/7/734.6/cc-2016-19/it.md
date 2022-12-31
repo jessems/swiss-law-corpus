@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/19"
 title: "Ordinanza del 25 novembre 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (OASAE)"
 short: "OASAE"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-19-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-19-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli apparecchi e i sistemi di protezione<br>destinati a essere ut
 
 (OASAE)
 
-del 25 novembre 2015 (Stato 1° gennaio 2022)
+del 25 novembre 2015 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -263,6 +263,8 @@ Gli organi esecutivi sono:
 
 <sup>6</sup> Su richiesta di un organo esecutivo, i fornitori di servizi della società dell’informazione sono tenuti a cooperare con l’organo esecutivo nell’adozione di misure volte a eliminare o ridurre i rischi connessi ai prodotti messi in vendita online attraverso i loro servizi.[^29]
 
+<sup>7</sup> Il DATEC concorda con l’organo esecutivo di cui al capoverso 2 lettera a l’entità delle attività di sorveglianza del mercato.[^30]
+
 ###### Art. 18 Monitoraggio del mercato da parte degli operatori economici
 
 <sup>1</sup> Gli operatori economici svolgono un’attività di monitoraggio per verificare che i prodotti da loro messi a disposizione sul mercato rispettino le prescrizioni della presente ordinanza, nella misura in cui ciò appaia necessario in considerazione dei rischi per la salute e per la sicurezza derivanti dai prodotti stessi.
@@ -271,7 +273,7 @@ Gli organi esecutivi sono:
 
 <sup>3</sup> Se constatano che un prodotto non è conforme alle prescrizioni, adottano le misure necessarie e, se risulta necessario in considerazione dei rischi, informano senza indugio gli organi esecutivi in merito alle carenze riscontrate e alle misure adottate.
 
-<sup>4</sup> Se il fabbricante non ha designato né un domicilio in Svizzera né un rappresentante autorizzato e non vi è alcun importatore, il fornitore di servizi di logistica informa senza indugio l’organo esecutivo in merito alle carenze riscontrate e alle misure adottate, se ciò risulta necessario in considerazione dei rischi.[^30]
+<sup>4</sup> Se il fabbricante non ha designato né un domicilio in Svizzera né un rappresentante autorizzato e non vi è alcun importatore, il fornitore di servizi di logistica informa senza indugio l’organo esecutivo in merito alle carenze riscontrate e alle misure adottate, se ciò risulta necessario in considerazione dei rischi.[^31]
 
 ###### Art. 19 Competenze degli organi esecutivi
 
@@ -294,7 +296,7 @@ Gli organi esecutivi sono:
 
 <sup>4</sup> L’operatore economico sostiene inoltre i costi della verifica di cui al capoverso 1 lettera c se la documentazione non è stata presentata entro il termine o risulta incompleta, oppure se dalla verifica risulta che il prodotto non è conforme ai requisiti.
 
-<sup>5</sup> In assenza di altri mezzi efficaci per eliminare un grave rischio, l’organo esecutivo ha anche la facoltà di ordinare all’operatore economico o al prestatore di servizi della società dell’informazione di rimuovere contenuti relativi a un prodotto da un’interfaccia online.[^31]
+<sup>5</sup> In assenza di altri mezzi efficaci per eliminare un grave rischio, l’organo esecutivo ha anche la facoltà di ordinare all’operatore economico o al prestatore di servizi della società dell’informazione di rimuovere contenuti relativi a un prodotto da un’interfaccia online.[^32]
 
 ###### Art. 20 Misure
 
@@ -308,7 +310,7 @@ Gli organi esecutivi possono informare la popolazione della non conformità tecn
 - b. l’utilizzo a cui è destinato il prodotto;
 - c. le fotografie del prodotto e del suo imballaggio;
 - d. la data della decisione di non conformità;
-- e. le misure adottate.[^32]
+- e. le misure adottate.[^33]
 
 <sup>2</sup>
 
@@ -319,11 +321,15 @@ Conformemente alle disposizioni del regolamento applicabile, gli organi esecutiv
 
 <sup>3</sup> Gli organi esecutivi hanno la competenza di accordare assistenza amministrativa internazionale conformemente all’articolo 22 LOTC.
 
-<sup>4</sup> Possono partecipare a banche dati internazionali per lo scambio di informazioni tra autorità di sorveglianza del mercato e registrarvi informazioni di cui al capoverso 1<sup>bis</sup>. [^33]
+<sup>4</sup> Possono partecipare a banche dati internazionali per lo scambio di informazioni tra autorità di sorveglianza del mercato e registrarvi informazioni di cui al capoverso 1<sup>bis</sup>.[^34]
 
 ###### Art. 21 Coordinamento
 
 Gli organi esecutivi si informano vicendevolmente sui risultati della loro attività di controllo e indicano in particolare i difetti riscontrati sui prodotti.
+
+###### Art. 21a[^35] Finanziamento
+
+I costi per l’esecuzione della sorveglianza del mercato da parte dell’organo esecutivo di cui all’articolo 17 capoverso 2 lettera a sono a carico del DATEC, se non coperti dagli emolumenti riscossi dall’organo esecutivo sulla base della presente ordinanza.
 
 # Sezione 6: Rimedi giuridici
 
@@ -335,7 +341,7 @@ La tutela giurisdizionale contro le decisioni degli organi esecutivi secondo l�
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 marzo 1998[^34] sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi è abrogata.
+L’ordinanza del 2 marzo 1998[^36] sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi è abrogata.
 
 ###### Art. 24 Disposizioni transitorie
 
@@ -430,8 +436,10 @@ Ai fini della corretta interpretazione della direttiva ATEX 2014/34/UE alla qual
 [^27]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^28]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
 [^29]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
-[^30]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^30]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 813).
 [^31]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
 [^32]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
 [^33]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
-[^34]: [RU 1998 963, 2007 4477 n. IV 26, 2010 2583 all. 4 n. II 2 2749 n. I 2, 2013 3509 all. n. 4]
+[^34]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^35]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 813).
+[^36]: [RU 1998 963; 2007 4477 n. IV 26; 2010 2583 all. 4 n. II 2, 2749 n. I 2; 2013 3509 all. n. 4]
