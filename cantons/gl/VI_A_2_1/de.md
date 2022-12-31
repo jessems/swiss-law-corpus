@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2108/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/2/1/versions/2359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7568"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden \*
 
 (Finanzausgleichsgesetz, FAG)
 
-Vom 02.05.2010 (Stand 01.01.2020)
+Vom 02.05.2010 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -34,7 +34,7 @@ erlässt:
 - c. eine Stärkung der finanziellen Autonomie und Selbstverantwortung der Gemeinden;
 - d. eine Verringerung der Unterschiede der Steuerbelastung unter den Gemeinden.
 
-<sup>2</sup> Der Regierungsrat legt dem Landrat im Rahmen des Amtsberichts Rechenschaft über die Wirkungen und die Zweckerreichung des Finanzausgleichs ab.
+<sup>2</sup> Der Regierungsrat legt dem Landrat im Rahmen des Tätigkeitsberichts Rechenschaft über die Wirkungen und die Zweckerreichung des Finanzausgleichs ab. \*
 
 ###### Art. 2 Elemente
 
@@ -187,6 +187,7 @@ SBE XI/5 333
 | 06.05.2018 | 01.01.2019 | Art. 12 Abs. 1 | geändert | SBE 2018 24 |
 | 06.05.2018 | 01.01.2019 | Art. 12 Abs. 3 | eingefügt | SBE 2018 24 |
 | 05.05.2019 | 01.01.2020 | Art. 13a | eingefügt | SBE 2019 23 |
+| 05.09.2021 | 01.01.2023 | Art. 1 Abs. 2 | geändert | SBE 2022 47 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -195,6 +196,7 @@ SBE XI/5 333
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/5 333 |
 | Erlasstitel | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Ingress | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
+| Art. 1 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 | Art. 3 Abs. 1 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 3 Abs. 2 | 06.05.2018 | 01.01.2019 | geändert | SBE 2018 24 |
 | Art. 3 Abs. 3 | 06.05.2018 | 01.01.2019 | eingefügt | SBE 2018 24 |
