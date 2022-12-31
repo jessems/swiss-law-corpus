@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211697/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen
 Unterstützungsgesetz * (ABzUG)
-Vom 8. November 2005 (Stand 1. Januar 2022)
+Vom 8. November 2005 (Stand 1. Januar 2023)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
@@ -45,8 +45,8 @@ f)
 Lohngestehungskosten;
 g)
 Kosten des Besuchs von durch die zuständige Gemeinde anerkannten Schulen,
-Kursen, Aus-, Fort- und Weiterbildungen zuzüglich Kosten für Unterkunft und
-Verpflegung bei notwendigem auswärtigem Aufenthalt;
+Kursen, Aus-, Fort- und Weiterbildungen zuzüglich Kosten für Unterkunft
+und Verpflegung bei notwendigem auswärtigem Aufenthalt;
 h) * Kosten für die Teilnahme an Integrationsmassnahmen;
 i) * grundversorgende situationsbedingte Leistungen (grundversorgende SIL).
 1)
@@ -70,27 +70,27 @@ Pauschale pro Monat
 
 1 Person
 
-Fr. 1006.– *
+Fr. 1031.– *
 
 2 Personen
 
-Fr. 1539.– *
+Fr. 1577.– *
 
 3 Personen
 
-Fr. 1871.– *
+Fr. 1918.– *
 
 4 Personen
 
-Fr. 2153.– *
+Fr. 2206.– *
 
 5 Personen *
 
-Fr. 2435.– *
+Fr. 2495.– *
 
 pro weitere Person *
 
-Fr. 204.– *
+Fr. 209.– *
 
 Art. 4
 Einkommensfreibetrag
@@ -139,18 +139,15 @@ Fr. 2000.–
 d)
 Maximal pro Familie:
 Fr. 10 000.–
-
+2
+Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
 2
 
 546.270
-2
-
-Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
 Art. 6
 Integrationszulage
 1
-Mit der Integrationszulage werden Leistungen nicht erwerbstätiger Personen für
-ihre soziale und/oder berufliche Integration finanziell anerkannt. *
+Mit der Integrationszulage werden Leistungen nicht erwerbstätiger Personen für ihre soziale und/oder berufliche Integration finanziell anerkannt. *
 a) * …
 b) * …
 2
@@ -181,17 +178,17 @@ Vermögensfreibetrag liegt, angerechnet. *
 2
 Wer ein Motorfahrzeug regelmässig benutzt, ohne darauf aus beruflichen oder gesundheitlichen Gründen angewiesen zu sein, hat zu belegen, dass er nicht über zusätzliches Einkommen oder Vermögen verfügt und die Unterstützung nicht zweckentfremdet wird. Kann dies nicht belegt werden, wird das Budget neu berechnet oder
 werden betreffend die Benützung des Motorfahrzeuges Auflagen erlassen. *
-
-3
-
-546.270
 Art. 10
 Jugendliche und junge Erwachsene
 1
 Für die Berechnung des Unterstützungsanspruchs von Jugendlichen und jungen Erwachsenen bis zum 25. Altersjahr sind die finanziellen Verhältnisse der Eltern und
 der Lebensbedarf des elterlichen Haushaltes massgebend. In die Berechnung des
 Lebensbedarfs der Eltern sind mit Ausnahme der in Artikel 2 Litera g und h aufgeführten Fälle keine separaten Wohnkosten für Jugendliche und jugendliche Erwachsene einzubeziehen.
+3
+
+546.270
 2
+
 Jugendlichen und jungen Erwachsenen steht ein selbstständiger Unterstützungsanspruch zu, wenn sie verheiratet sind oder das Wohnen im elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstützungsanspruches von Jugendlichen und
 jungen Erwachsenen mit einem selbständigen Unterstützungsanspruch sind die effektiven Kosten, maximal aber die Ansätze für den Zweipersonenhaushalt umgerechnet auf die Einzelperson anzuwenden.
 3
@@ -222,6 +219,7 @@ kein Anspruch auf Sozialhilfe.
 2
 Ist die Rückreise aus medizinischer Sicht möglich, beschränkt sich die Nothilfe auf
 die Unterstützung bei der Rückkehr in den Wohnsitz-, Aufenthalts- oder Heimatstaat.
+
 4
 
 546.270
@@ -229,8 +227,8 @@ die Unterstützung bei der Rückkehr in den Wohnsitz-, Aufenthalts- oder Heimats
 
 Diese Bestimmung gilt auch für Arbeitssuchende nach Artikel 2 Absatz 1 Anhang I
 zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
-andererseits über die Freizügigkeit 1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum
-Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation2).
+andererseits über die Freizügigkeit3) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum
+Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation4).
 Art. 11
 Kürzung von Unterstützungsleistungen
 1
@@ -255,7 +253,7 @@ Art. 12a *
 Verwendung der Globalpauschalen
 1
 Die vom Bund dem Kanton ausgerichteten Globalpauschalen für anerkannte und
-vorläufig aufgenommene Flüchtlinge gemäss Asylverordnung 2 über Finanzierungsfragen3) werden verwendet für:
+vorläufig aufgenommene Flüchtlinge gemäss Asylverordnung 2 über Finanzierungsfragen5) werden verwendet für:
 a)
 die Sozialhilfekosten der Gemeinden für anerkannte und vorläufig aufgenommene Flüchtlinge;
 b)
@@ -266,9 +264,9 @@ Verwendung für die Sozialhilfekosten der Gemeinden
 1
 Der Kanton richtet den Gemeinden aus den Globalpauschalen Beiträge an die Sozialhilfekosten für anerkannte und vorläufig aufgenommene Flüchtlinge aus.
 
-1)
-2)
 3)
+4)
+5)
 
 SR 0.142.112.681
 SR 0.632.31
@@ -348,7 +346,8 @@ Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
 546.270
 2
 
-Laufende Unterstützungsfälle sind ab 1. April 2016 nach den ab 1. Januar 2016 geltenden Bestimmungen abzuwickeln. *
+Laufende Unterstützungsfälle sind ab 1. April 2016 nach den ab 1. Januar 2016
+geltenden Bestimmungen abzuwickeln. *
 
 7
 
@@ -665,11 +664,53 @@ Inkrafttreten
 
 01.01.2022
 
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
+13.12.2022
+
+01.01.2023
+
 Element
 Art. 1 Abs. 1
 Art. 2 Abs. 1, h)
 Art. 2 Abs. 1, i)
 Art. 8 Abs. 1
+Art. 3 Abs. 1, Tabelle, "1
+Person" / "Pauschale pro
+Monat"
+Art. 3 Abs. 1, Tabelle, "2
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "4
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
 Art. 3 Abs. 1, Tabelle, "1
 Person" / "Pauschale pro
 Monat"
@@ -723,6 +764,30 @@ geändert
 
 2021-012
 
+geändert
+
+2022-045
+
+geändert
+
+2022-045
+
+geändert
+
+2022-045
+
+geändert
+
+2022-045
+
+geändert
+
+2022-045
+
+geändert
+
+2022-045
+
 9
 
 546.270
@@ -743,6 +808,12 @@ Monat"
 Art. 3 Abs. 1, Tabelle, "1
 Person" / "Pauschale pro
 Monat"
+Art. 3 Abs. 1, Tabelle, "1
+Person" / "Pauschale pro
+Monat"
+Art. 3 Abs. 1, Tabelle, "2
+Personen" / "Pauschale
+pro Monat"
 Art. 3 Abs. 1, Tabelle, "2
 Personen" / "Pauschale
 pro Monat"
@@ -753,6 +824,12 @@ Art. 3 Abs. 1, Tabelle, "3
 Personen" / "Pauschale
 pro Monat"
 Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "4
 Personen" / "Pauschale
 pro Monat"
 Art. 3 Abs. 1, Tabelle, "4
@@ -772,26 +849,14 @@ pro Monat"
 Art. 3 Abs. 1, Tabelle, "5
 Personen" / "Pauschale
 pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
 Art. 3 Abs. 1, Tabelle,
 "pro weitere Person"
 Art. 3 Abs. 1, Tabelle,
 "pro weitere Person" /
 "Pauschale pro Monat"
-Art. 3 Abs. 1, Tabelle,
-"pro weitere Person" /
-"Pauschale pro Monat"
-Art. 4 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1, a)
-Art. 6 Abs. 1, b)
-Art. 6 Abs. 1, b)
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 6 Abs. 3
-Art. 8 Abs. 1
-Art. 9a
-Art. 9a Abs. 1
-Art. 9a Abs. 2
 
 10
 
@@ -845,6 +910,14 @@ geändert
 
 2021-012
 
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-045
+
 25.06.2019
 
 01.01.2020
@@ -861,6 +934,14 @@ geändert
 
 2021-012
 
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-045
+
 25.06.2019
 
 01.01.2020
@@ -877,6 +958,14 @@ geändert
 
 2021-012
 
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-045
+
 25.06.2019
 
 01.01.2020
@@ -892,6 +981,14 @@ geändert
 geändert
 
 2021-012
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-045
 
 15.12.2015
 
@@ -925,6 +1022,14 @@ geändert
 
 2021-012
 
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-045
+
 15.12.2015
 
 01.01.2016
@@ -941,63 +1046,26 @@ geändert
 
 2019-008
 
-16.03.2021
-
-01.01.2022
-
-geändert
-
-2021-012
-
-12.12.2006
-15.12.2015
-15.12.2015
-12.12.2006
-15.12.2015
-15.12.2015
-12.12.2006
-15.12.2015
-10.11.2020
-24.01.2012
-18.06.2013
-18.06.2013
-
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2021
-01.02.2012
-01.08.2013
-01.08.2013
-
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-
-2015-048
-2015-048
-2015-048
-2015-048
-2015-048
-2020-053
--
-
 546.270
 Element
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
+Art. 4 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 6 Abs. 3
+Art. 8 Abs. 1
+Art. 9a
+Art. 9a Abs. 1
+Art. 9a Abs. 2
 Art. 10a
 Art. 10a Abs. 1
 Art. 10a Abs. 2
@@ -1021,6 +1089,37 @@ Art. 13
 Art. 13 Abs. 2
 
 Beschluss
+16.03.2021
+
+Inkrafttreten
+01.01.2022
+
+Änderung
+geändert
+
+AGS Fundstelle
+2021-012
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-045
+
+12.12.2006
+15.12.2015
+15.12.2015
+12.12.2006
+15.12.2015
+15.12.2015
+12.12.2006
+15.12.2015
+10.11.2020
+24.01.2012
+18.06.2013
+18.06.2013
 11.12.2007
 25.09.2012
 11.12.2007
@@ -1043,7 +1142,18 @@ Beschluss
 15.12.2015
 15.12.2015
 
-Inkrafttreten
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2021
+01.02.2012
+01.08.2013
+01.08.2013
 01.01.2008
 01.11.2012
 01.01.2008
@@ -1066,7 +1176,18 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 
-Änderung
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
 totalrevidiert
 geändert
 eingefügt
@@ -1089,7 +1210,12 @@ eingefügt
 Titel geändert
 geändert
 
-AGS Fundstelle
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2020-053
 2015-016
 2015-048
 2015-048
