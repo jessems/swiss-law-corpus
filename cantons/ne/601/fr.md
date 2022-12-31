@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/225877/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/231070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -18,10 +18,10 @@ Loi
 sur les finances de l'Etat et des communes (LFinEC)
 
 Etat au
-1er juin 2022
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat du 28 août 2013,
+sur la proposition du Conseil d'Etat, du 28 août 2013,
 décrète:
 
 TITRE PREMIER
@@ -634,15 +634,13 @@ comptes et le montant minimum selon l'alinéa 1, déduction faite de l’écart
 8
 
 Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
-s’applique pas aux comptes de l’exercice 2019) et selon L du 29 mars 2022 (FO 2022 N° 17)
-avec effet au 1er juin 2022
+s’applique pas aux comptes de l’exercice 2019), L du 29 mars 2022 (FO 2022 N° 17) avec
+effet au 1er juin 2022 et un rectificatif du 5 mai 2023 (FO 2023 N° 18) avec effet immédiat
 
 601
 statistique, peut être reporté à des exercices futurs dans une limite de cinq
 ans sans être inclus dans le calcul du degré d’autofinancement. Ce volume
-est toutefois limité au montant permettant de respecter la règle de
-l’autofinancement minimal. Ce volume est toutefois limité aux
-investissements autofinancés à 100%.
+est toutefois limité aux investissements autofinancés à 100%.
 4
 
 Ne sont pas pris en considération dans le volume défini selon les alinéas 1 et
@@ -870,7 +868,7 @@ longtemps qu'un crédit complémentaire n'a pas été accordé par le législati
 12)
 13)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 
 11
@@ -958,7 +956,7 @@ compensés par:
 14)
 
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 16) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du 29
 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 15)
@@ -1272,7 +1270,7 @@ la comptabilité d'exercice, de la continuité, de l'importance, de la clarté, 
 fiabilité, de la comparabilité et de la permanence des méthodes comptables.
 20)
 
-Teneur selon L du 30 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 30 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 22) Introduit par L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 21)
@@ -1516,7 +1514,7 @@ Le contrôle de gestion est obligatoire pour les unités administratives GEM.
 
 28)
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 
 19
 
@@ -1709,7 +1707,7 @@ tenue des livres et des inventaires;
 
 22
 
-Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
 
 601
 e) tenir à la disposition du Département ou du Dicastère des finances tous les
@@ -1891,30 +1889,54 @@ pics conjoncturels par lissage statistique, le Conseil d’Etat adresse au Grand
 Conseil un rapport dans lequel il dresse un bilan de la mise en œuvre de ce
 mécanisme.
 
-Réserve pour
-investissements
-futurs
+Réserve en faveur
+du développement
+durable
 
-Art. 82b39) 1Jusqu'en 2032, le Conseil d’Etat attribue à une réserve pour
-investissements futurs, lors de la clôture des comptes d’une année, en principe
-la moitié des revenus extraordinaires de la BNS, excédant la part ordinaire du
-bénéfice allouée au canton selon convention conclue entre le Département
-fédéral des finances et la BNS.
+Art. 82b39) 1Jusqu’en 2032, le Conseil d’Etat attribue à une réserve en faveur
+du développement durable, lors de la clôture des comptes d’une année, en
+principe la moitié des revenus extraordinaires de la BNS, excédant la part
+ordinaire du bénéfice allouée au canton selon convention conclue entre le
+Département fédéral des finances et la BNS.
 2
 
-La réserve peut être utilisée pour financer des investissements dans les
-domaines de la mobilité, des énergies renouvelables et du développement
-durable.
-La réserve peut être utilisée pour financer des crédits d’investissement jusqu’à
-concurrence de 50% de ceux-ci.
+La réserve peut être utilisée uniquement pour financer des charges
+d’exploitation et des dépenses d’investissement représentant un engagement
+en faveur des générations futures dans les domaines de la politique climatique
+et du développement durable.
 3
 
+La réserve peut être utilisée pour financer les charges et les dépenses visées
+à l’alinéa 2 jusqu’à concurrence de 50% de celles-ci. Le détail des montants à
+prélever de la réserve et de leur affectation est intégré au rapport sur le budget.
+4
+
+Pour les exercices 2022 et 2023, la part des revenus de la BNS qui ne peut pas
+être attribuée à la réserve de politique conjoncturelle en raison de l’atteinte de
+la limite fixée à l’article 50, alinéa 2, est attribuée, le cas échéant, à la réserve
+en faveur du développement durable.
 Art. 82c40) Pour les exercices 2020 et 2021, en dérogation à l’article 50,
 alinéa1, lettre b, et à l’article 82a, alinéa1, les revenus extraordinaires de la
 Banque nationale suisse (BNS), excédant la part ordinaire du bénéfice allouée
 au canton selon convention conclue entre le Département fédéral des finances
 et la BNS, ne sont attribués à aucune réserve.
 
+36)
+
+Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+38) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+pas aux comptes de l’exercice 2019)
+39) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
+pas aux comptes de l’exercice 2019) et modifié par L du 7 décembre 2022 (FO 2022 N° 51)
+avec effet au 1er janvier 2023
+40) Introduit par L du 1er décembre 2020 (FO 2020 N° 51) avec effet rétroactif au 31 décembre
+2020
+37)
+
+25
+
+601
 TITRE X
 Dispositions finales
 Abrogation du droit Art. 83
@@ -1925,26 +1947,9 @@ Les actes législatifs suivants sont abrogés:
 a) loi sur les finances, du 21 octobre 198041);
 b) loi concernant l'affectation des crédits inscrits au budget des investissements,
 du 8 décembre 201042);
-
-36)
-
-Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
-38) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne s’applique
-pas aux comptes de l’exercice 2019)
-39) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique
-pas aux comptes de l’exercice 2019)
-40) Introduit par L du 1er décembre 2020 (FO 2020 N° 51) avec effet rétroactif au 31 décembre
-2020
-41) RLN VII 843
-42) FO 2010 N° 50
-37)
-
-25
-
-601
 c) décret concernant l'amortissement des différents postes de l'actif des bilans
 de l'Etat et des communes, du 23 mars 197143).
+
 Modification du
 droit en vigueur
 
@@ -1985,23 +1990,29 @@ entre le 11 août 2020 et le 15 novembre 2020, à l’accord du Grand Conseil, d
 le cadre d’un rapport financier Covid-19 en décembre 2020.
 
 Modification temporaire du 7 décembre 202146)
+
+41)
+
+RLN VII 843
+FO 2010 N° 50
+43) RLN IV 567
+44) Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
+2020
+45) Teneur selon L du 29 septembre 2020 (FO 2020 N° 43) avec effet immédiat et jusqu’au 31
+décembre 2020
+46) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+42)
+
+26
+
+601
 Pour l’exercice 2022, en raison des effets (coûts et baisses de recettes)
 engendrés par la crise sanitaire liée à la Covid-19, le prélèvement à la réserve
 de politique conjoncturelle peut déroger aux règles relatives au prélèvement
 figurant à l’article 50. Le prélèvement ne peut servir qu’à compenser des effets
 identifiés comme relatifs à la Covid-19 sur l’exercice 2022.
 
-43)
-
-RLN IV 567
-Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
-2020
-45) Teneur selon L du 29 septembre 2020 (FO 2020 N° 43) avec effet immédiat et jusqu’au 31
-décembre 2020
-46) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-44)
-
-26
+27
 
 601
 ANNEXE
@@ -2040,7 +2051,7 @@ Texte inséré dans ladite loi
 58) Texte inséré dans ladite loi
 48)
 
-27
+28
 
 601
 Art. 8259)
@@ -2068,4 +2079,4 @@ Texte inséré dans ladite loi
 63) Texte inséré dans ladite loi
 60)
 
-28
+29
