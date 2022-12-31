@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211408/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Gebührentarif
 (GebT)
-vom 17. September 2019 (Stand 1. Januar 2022)
+vom 17. September 2019 (Stand 1. Januar 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 12 und 26 der Gebührenverordnung vom 24. Juni 2019,
 beschliesst:
@@ -59,8 +59,9 @@ Die Gebühren für Bescheinigungen betragen, soweit dieser Erlass keine
 andere Vorschrift enthält, zwischen 5.-- und 50.--.
 1
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 172.513
 Art. 6
@@ -1299,15 +1300,37 @@ Eichwesen (Verordnung über das Eichwesen)
 Die amtlichen Reiseauslagen werden pauschal entschädigt (Art. 6 EichgebV) bei Eichungen und Kontrollen: *
 1
 
-1.
-2.
+1. *
 
-von Tanksäulen und Abgasmessgeräten: pro Betrieb
-mit
-von anderen Messmitteln: pro Betrieb mit
+2. *
 
-25.--;
-15.--.
+3. *
+
+20
+
+von Tanksäulen
+a. *
+je Betrieb mit 1 bis 2 Zapfhähnen mit
+b. *
+je Betrieb mit 3 bis 5 Zapfhähnen mit
+c. *
+je Betrieb mit 6 bis 9 Zapfhähnen mit
+d. *
+je Betrieb mit 10 oder mehr Zapfhähnen mit
+von Abgasmessgeräten
+a. *
+je Betrieb mit 1 Gerät mit
+b. *
+je Betrieb mit 2 oder mehr Geräten mit
+c. *
+Graufilterzuschlag
+von anderen Messmitteln: je Betrieb mit
+
+45.-55.-65.-75.-40.-55.-40.-15.--
+
+Kanton Appenzell Innerrhoden
+
+172.513
 
 Die amtlichen Auslagen im Eichwesen für die Reise und für den Transport
 von Gewichten zur Eichung und die Kontrollen von Waagen mit einer Wiegefähigkeit bis 2000 kg werden pauschal entschädigt. Sind in einem Betrieb
@@ -1316,33 +1339,25 @@ höchsten Wiegefähigkeit erhoben und für jede weitere Waage ein Zuschlag
 von 10% der für sie gültigen Pauschale. Die Pauschale beträgt bei Wiegefähigkeit: *
 2
 
-1.
-2.
-3.
-20
+1. *
+2. *
+3. *
+4. *
+5. *
+6. *
+7. *
+8. *
 
 bis 20 kg
 20 kg bis 50 kg
 50 kg bis 100 kg
-
-15.-19.-25.--
-
-Kanton Appenzell Innerrhoden
-4.
-5.
-6.
-7.
-8.
-
-172.513
-
 100 kg bis 200 kg
 200 kg bis 500 kg
 500 kg bis 1000 kg
 1000 kg bis 1500 kg
 1500 kg bis 2000 kg
 
-35.-40.-51.-62.-78.--
+22.-28.-37.-52.-60.-96.-113.-137.--
 
 Die übrigen amtlichen Auslagen im Eichwesen werden nach Aufwand erhoben. *
 3
@@ -1360,8 +1375,8 @@ Dieser Standeskommissionsbeschluss tritt am 1. Januar 2020 in Kraft.
 
 Kanton Appenzell Innerrhoden
 
-Änderungstabelle – Nach Beschluss
-Beschluss
+Änderungstabelle – Nach Beschlussdatum
+Beschlussdatum
 
 Inkrafttreten
 
@@ -1421,6 +1436,193 @@ eingefügt
 
 2021-48
 
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 1.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 1.,
+a.
+
+eingefügt
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 1.,
+b.
+
+eingefügt
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 1.,
+c.
+
+eingefügt
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 1.,
+d.
+
+eingefügt
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 2.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 2.,
+a.
+
+eingefügt
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 2.,
+b.
+
+eingefügt
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 2.,
+c.
+
+eingefügt
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 1, 3.
+
+eingefügt
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 2, 1.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 2, 2.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 2, 3.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 2, 4.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 2, 5.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 2, 6.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 2, 7.
+
+geändert
+
+2022-34
+
+13.09.2022
+
+01.01.2023
+
+Art. 35 Abs. 2, 8.
+
+geändert
+
+2022-34
+
 22
 
 172.513
@@ -1430,7 +1632,7 @@ Kanton Appenzell Innerrhoden
 Änderungstabelle – Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkrafttreten
 
@@ -1468,6 +1670,113 @@ geändert
 
 2020-18
 
+Art. 35 Abs. 1, 1.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 1, 1.,
+a.
+
+13.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-34
+
+Art. 35 Abs. 1, 1.,
+b.
+
+13.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-34
+
+Art. 35 Abs. 1, 1.,
+c.
+
+13.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-34
+
+Art. 35 Abs. 1, 1.,
+d.
+
+13.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-34
+
+Art. 35 Abs. 1, 2.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 1, 2.,
+a.
+
+13.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-34
+
+Art. 35 Abs. 1, 2.,
+b.
+
+13.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-34
+
+Art. 35 Abs. 1, 2.,
+c.
+
+13.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-34
+
+Art. 35 Abs. 1, 3.
+
+13.09.2022
+
+01.01.2023
+
+eingefügt
+
+2022-34
+
 Art. 35 Abs. 2
 
 23.06.2020
@@ -1477,6 +1786,86 @@ Art. 35 Abs. 2
 geändert
 
 2020-18
+
+Art. 35 Abs. 2, 1.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 2, 2.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 2, 3.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 2, 4.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 2, 5.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 2, 6.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 2, 7.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
+
+Art. 35 Abs. 2, 8.
+
+13.09.2022
+
+01.01.2023
+
+geändert
+
+2022-34
 
 Art. 35 Abs. 3
 
