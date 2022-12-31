@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/378"
 title: "Verordnung vom 9. Juni 2006 über die Betriebswachen von Kernanlagen (VBWK)"
 short: "VBWK"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2006-378-20090101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-378-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Betriebswachen von Kernanlagen
 
 (VBWK)
 
-vom 9. Juni 2006 (Stand am 1. Januar 2009)
+vom 9. Juni 2006 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -226,15 +226,17 @@ Der Betriebswächter oder die Betriebswächterin muss über folgende Qualifikati
 
 <sup>5</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.[^11]
 
-###### Art. 17 Gesundheitliche Eignung
+###### Art. 17[^12] Gesundheitliche Eignung
 
 <sup>1</sup> Die Überprüfung der gesundheitlichen Eignung dient dem Nachweis, dass die für die Wächtertätigkeit nötigen gesundheitlichen Voraussetzungen erfüllt sind, wie ausreichendes Wahrnehmungsvermögen, Schichtdiensttauglichkeit und keine Abhängigkeit von psychotropen Substanzen.
 
-<sup>2</sup> Ein Vertrauensarzt oder eine Vertrauensärztin der Suva untersucht jährlich im Rahmen der arbeitsmedizinischen Vorsorgeuntersuchungen die gesundheitliche Eignung der Angehörigen der Betriebswachen. Er oder sie leitet das Ergebnis der Untersuchungen an die Suva weiter.
+<sup>2</sup> Ein Arzt oder eine Ärztin untersucht jährlich die gesundheitliche Eignung der Angehörigen der Betriebswache. Ist er oder sie nicht Facharzt oder Fachärztin für Arbeitsmedizin, so leitet er oder sie das Ergebnis der Untersuchungen an einen Facharzt oder eine Fachärztin für Arbeitsmedizin weiter.
 
-<sup>3</sup> Die Suva entscheidet über die gesundheitliche Eignung und teilt das Ergebnis ihres Entscheides dem Bewilligungsinhaber schriftlich mit. Dieser nimmt die Mitteilung in seine Dokumentation nach Artikel 37 VAPK[^12] auf.
+<sup>3</sup> Der Facharzt oder die Fachärztin für Arbeitsmedizin beurteilt aufgrund der durchgeführten Untersuchungen die gesundheitliche Eignung der Angehörigen der Betriebswache. Er oder sie leitet die Beurteilung dem Bewilligungsinhaber weiter.
 
-<sup>4</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.[^13]
+<sup>4</sup> Der Bewilligungsinhaber nimmt die arbeitsmedizinische Beurteilung in seine Dokumentation nach Artikel 37 VAPK[^13] auf. Er entscheidet gestützt darauf über die gesundheitliche Eignung der Angehörigen der Betriebswache und hält das Ergebnis in seiner Dokumentation fest.
+
+<sup>5</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.
 
 # 6. Abschnitt: Datenschutz
 
@@ -311,17 +313,17 @@ Die Betriebswachen können mit folgenden Ordnungsdienstmittel ausgerüstet werde
 - – Reizstoffsprays in Grosspackungen.
 
 [^1]: SR 732.1
-[^2]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^3]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^4]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^5]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^6]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^7]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^2]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^3]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^4]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^5]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^6]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^7]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^8]: SR 412.10
-[^9]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^9]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^10]: SR 732.143.1
-[^11]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
-[^12]: SR 732.143.1
-[^13]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^11]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^12]: Fassung gemäss Ziff. I der V vom vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 806).
+[^13]: SR 732.143.1
 [^14]: SR 235.1
-[^15]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^15]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
