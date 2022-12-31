@@ -3,231 +3,140 @@ jurisdiction: "BE"
 number: "152.031.2"
 title: "Gesetz über die Aktiengesellschaft Bedag Informatik"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/128148/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22856"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Gesetz über die Aktiengesellschaft Bedag Informatik (Bedag-Gesetz, BIG)
 
-152.031.2
-
-Gesetz
-über die Aktiengesellschaft Bedag Informatik (Bedag-Gesetz, BIG)
-vom 05.06.2002 (Stand 01.01.2003)
+vom 05.06.2002 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
-1
-Dieses Gesetz regelt die Beteiligung des Kantons an der Bedag Informatik
-sowie den Zweck und die Organisation dieser Informatikunternehmung.
-Art. 2
-Rechtsform, Sitz, Firma
-1
-Unter der Firma "Bedag Informatik" (Bedag Informatique) wird eine Aktiengesellschaft gemäss Artikel 620 ff. des Obligationenrechts (OR) 1)mit Sitz in Bern
-geführt.
-Art. 3
-Zweck
-1
-Die Bedag Informatik erbringt unter Beachtung marktwirtschaftlicher Grundsätze Informatik-Dienstleistungen.
-2
+# 1 Allgemeine Bestimmungen
 
-Sie kann alle Rechtsgeschäfte tätigen, die der Gesellschaftszweck mit sich
-bringt, namentlich Grundstücke erwerben und veräussern, Mittel am Geld- und
-Kapitalmarkt aufnehmen und anlegen sowie Gesellschaften gründen, sich an
-Gesellschaften beteiligen oder auf andere Weise mit Dritten zusammenarbeiten.
-3
+###### Art. 1 Gegenstand
 
-Die Statuten regeln die Einzelheiten und setzen die Eigentümerstrategie des
-Regierungsrates um.
-Art. 4
-Zusammenarbeit zwischen Kanton und Bedag Informatik
-1
-Die Zusammenarbeit im Dienstleistungsbereich zwischen der Bedag Informatik und den zuständigen Stellen des Kantons wird durch Verträge geregelt.
-1)
+<sup>1</sup> Dieses Gesetz regelt die Beteiligung des Kantons an der Bedag Informatik sowie den Zweck und die Organisation dieser Informatikunternehmung.
 
-SR 220
-* Änderungstabellen am Schluss des Erlasses
-02-69
+###### Art. 2 Rechtsform, Sitz, Firma
 
-152.031.2
+<sup>1</sup> Unter der Firma "Bedag Informatik" (Bedag Informatique) wird eine Aktiengesellschaft gemäss Artikel 620 ff. des Obligationenrechts (OR)[^1]mit Sitz in Bern geführt.
 
-2
+###### Art. 3 Zweck
 
-Art. 5
-Beteiligung des Kantons
-1
-Der Kanton verfügt kapital- und stimmenmässig mindestens über die absolute
-Mehrheit an der Bedag Informatik. Absatz 2 bleibt vorbehalten.
-2
+<sup>1</sup> Die Bedag Informatik erbringt unter Beachtung marktwirtschaftlicher Grundsätze Informatik-Dienstleistungen.
 
-Eine Abtretung der Kapital- oder Stimmenmehrheit des Kantons bedarf der
-Zustimmung des Grossen Rates.
-Art. 6
-Organisation
-1
-Die Organisation der Bedag Informatik richtet sich nach dem Obligationenrecht und nach den Statuten.
-Art. 7
-Datenschutz
-1
-Die Bedag Informatik untersteht der Datenschutzgesetzgebung des Kantons
-Bern, soweit sie kantonale Aufgaben erfüllt.
-2
+<sup>2</sup> Sie kann alle Rechtsgeschäfte tätigen, die der Gesellschaftszweck mit sich bringt, namentlich Grundstücke erwerben und veräussern, Mittel am Geld- und Kapitalmarkt aufnehmen und anlegen sowie Gesellschaften gründen, sich an Gesellschaften beteiligen oder auf andere Weise mit Dritten zusammenarbeiten.
 
-Sie untersteht der eidgenössischen Datenschutzgesetzgebung, soweit sie für
-Dritte ohne besonderen Auftrag des Kantons gewerbliche Leistungen erbringt.
-3
+<sup>3</sup> Die Statuten regeln die Einzelheiten und setzen die Eigentümerstrategie des Regierungsrates um.
 
-Sie untersteht anderem Datenschutzrecht, soweit dies vereinbart oder durch
-die besondere Datenschutzgesetzgebung vorgesehen ist.
-Art. 8
-Informationssicherheit
-1
-Die Bedag Informatik vereinbart mit den einzelnen Leistungsbezügerinnen
-und -bezügern die von ihr im Rahmen der jeweiligen Aufträge zu beachtende
-Informationssicherheit.
-2
+###### Art. 4 Zusammenarbeit zwischen Kanton und Bedag Informatik
 
-Sie richtet eine interne Kontrolle für die Informationssicherheit ein.
+<sup>1</sup> Die Zusammenarbeit im Dienstleistungsbereich zwischen der Bedag Informatik und den zuständigen Stellen des Kantons wird durch Verträge geregelt.
 
-3
+###### Art. 5 Beteiligung des Kantons
 
-Sie lässt die Informationssicherheit jährlich durch eine unabhängige externe
-Fachstelle schwerpunktmässig überprüfen.
-4
+<sup>1</sup> Der Kanton verfügt kapital- und stimmenmässig mindestens über die absolute Mehrheit an der Bedag Informatik. Absatz 2 bleibt vorbehalten.
 
-Sie informiert die betroffenen Leistungsbezügerinnen und -bezüger in geeigneter Weise über die Ergebnisse der Prüfung gemäss Absatz 3.
-Art. 9
-Aufsicht
-1
-Die dem Kanton gegenüber der Bedag Informatik zustehenden Rechte und
-Pflichten werden im Rahmen des Aktienrechts durch den Regierungsrat wahrgenommen.
-2
+<sup>2</sup> Eine Abtretung der Kapital- oder Stimmenmehrheit des Kantons bedarf der Zustimmung des Grossen Rates.
 
-Die Aufsicht der Finanzkontrolle richtet sich nach dem Gesetz vom 1. Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG) 1).
+###### Art. 6 Organisation
 
-1)
+<sup>1</sup> Die Organisation der Bedag Informatik richtet sich nach dem Obligationenrecht und nach den Statuten.
 
-BSG 622.1
+###### Art. 7 Datenschutz
 
-3
+<sup>1</sup> Die Bedag Informatik untersteht der Datenschutzgesetzgebung des Kantons Bern, soweit sie kantonale Aufgaben erfüllt.
 
-152.031.2
+<sup>2</sup> Sie untersteht der eidgenössischen Datenschutzgesetzgebung, soweit sie für Dritte ohne besonderen Auftrag des Kantons gewerbliche Leistungen erbringt.
 
-Art. 10
-Verantwortlichkeit der Organe
-1
-Für die zivilrechtliche Verantwortlichkeit der Organe der Bedag Informatik und
-ihrer Mitglieder gelten die Bestimmungen des Bundesrechts.
+<sup>3</sup> Sie untersteht anderem Datenschutzrecht, soweit dies vereinbart oder durch die besondere Datenschutzgesetzgebung vorgesehen ist.
 
-2 Rechtsformumwandlung
-Art. 11
-Rechtsformumwandlung
-1
-Mit der Eintragung ins Handelsregister wird die bestehende öffentlich-rechtliche Anstalt Bedag Informatik ohne Liquidation in eine Aktiengesellschaft im
-Sinne von Artikel 620 ff. des Obligationenrechts umgewandelt.
-2
+###### Art. 8 Informationssicherheit
 
-Die Aktiengesellschaft Bedag Informatik führt ab diesem Zeitpunkt vollumfänglich die Rechte und Pflichten der bisherigen öffentlich-rechtlichen Anstalt
-Bedag Informatik weiter.
-Art. 12
-Mitwirkung des Grossen Rates
-1
-Die ersten Statuten der Bedag Informatik bedürfen der Genehmigung des
-Grossen Rates.
-2
+<sup>1</sup> Die Bedag Informatik vereinbart mit den einzelnen Leistungsbezügerinnen und -bezügern die von ihr im Rahmen der jeweiligen Aufträge zu beachtende Informationssicherheit.
 
-Die Zuständigkeit für spätere Statutenänderungen richtet sich nach den Bestimmungen des Obligationenrechts.
-Art. 13
-Mitwirkung des Regierungsrates
-1
-Die Rechtshandlungen zur Umwandlung der Bedag Informatik in eine Aktiengesellschaft obliegen dem Regierungsrat.
-2
+<sup>2</sup> Sie richtet eine interne Kontrolle für die Informationssicherheit ein.
 
-Der Regierungsrat kann sich durch eines seiner Mitglieder vertreten lassen,
-soweit für Rechtshandlungen gemäss Absatz 1 die öffentliche Beurkundung nötig ist.
-Art. 14
-Kosten der Umwandlung
-1
-Die Kosten der Umwandlung übernimmt die Bedag Informatik.
+<sup>3</sup> Sie lässt die Informationssicherheit jährlich durch eine unabhängige externe Fachstelle schwerpunktmässig überprüfen.
 
-3 Schlussbestimmungen
-Art. 15
-Änderung von Erlassen
-1
-Folgende Erlasse werden geändert:
-1.
-2.
-1)
-2)
+<sup>4</sup> Sie informiert die betroffenen Leistungsbezügerinnen und -bezüger in geeigneter Weise über die Ergebnisse der Prüfung gemäss Absatz 3.
 
-Datenschutzgesetz vom 19. Februar 1986:1)
-Steuergesetz vom 21. Mai 2000 (StG):2)
-BSG 152.04
-BSG 661.11
+###### Art. 9 Aufsicht
 
-152.031.2
+<sup>1</sup> Die dem Kanton gegenüber der Bedag Informatik zustehenden Rechte und Pflichten werden im Rahmen des Aktienrechts durch den Regierungsrat wahrgenommen.
 
-4
+<sup>2</sup> Die Aufsicht der Finanzkontrolle richtet sich nach dem Kantonalen Finanzkontrollgesetz vom 7. März 2022 (KFKG)[^2]. \*
 
-Art. 16
-Aufhebung eines Erlasses
-1
-Das Gesetz vom 29. August 1989 über die BEDAG Informatik (BSG
-152.031.2) wird aufgehoben.
-Art. 17
-Inkrafttreten
-1
-Dieses Gesetz tritt am 1. Januar 2003 in Kraft.
+###### Art. 10 Verantwortlichkeit der Organe
 
-Bern, 5. Juni 2002
+<sup>1</sup> Für die zivilrechtliche Verantwortlichkeit der Organe der Bedag Informatik und ihrer Mitglieder gelten die Bestimmungen des Bundesrechts.
 
-Im Namen des Grossen Rates
-Der Präsident: Widmer
-Der Staatsschreiber: Nuspliger
+# 2 Rechtsformumwandlung
 
-5
+###### Art. 11 Rechtsformumwandlung
 
-152.031.2
+<sup>1</sup> Mit der Eintragung ins Handelsregister wird die bestehende öffentlich-rechtliche Anstalt Bedag Informatik ohne Liquidation in eine Aktiengesellschaft im Sinne von Artikel 620 ff. des Obligationenrechts umgewandelt.
+
+<sup>2</sup> Die Aktiengesellschaft Bedag Informatik führt ab diesem Zeitpunkt vollumfänglich die Rechte und Pflichten der bisherigen öffentlich-rechtlichen Anstalt Bedag Informatik weiter.
+
+###### Art. 12 Mitwirkung des Grossen Rates
+
+<sup>1</sup> Die ersten Statuten der Bedag Informatik bedürfen der Genehmigung des Grossen Rates.
+
+<sup>2</sup> Die Zuständigkeit für spätere Statutenänderungen richtet sich nach den Bestimmungen des Obligationenrechts.
+
+###### Art. 13 Mitwirkung des Regierungsrates
+
+<sup>1</sup> Die Rechtshandlungen zur Umwandlung der Bedag Informatik in eine Aktiengesellschaft obliegen dem Regierungsrat.
+
+<sup>2</sup> Der Regierungsrat kann sich durch eines seiner Mitglieder vertreten lassen, soweit für Rechtshandlungen gemäss Absatz 1 die öffentliche Beurkundung nötig ist.
+
+###### Art. 14 Kosten der Umwandlung
+
+<sup>1</sup> Die Kosten der Umwandlung übernimmt die Bedag Informatik.
+
+# 3 Schlussbestimmungen
+
+###### Art. 15 Änderung von Erlassen
+
+<sup>1</sup> Folgende Erlasse werden geändert:
+
+- 1. Datenschutzgesetz vom 19. Februar 1986:[^3]
+- 2. Steuergesetz vom 21. Mai 2000 (StG):[^4]
+
+###### Art. 16 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Gesetz vom 29. August 1989 über die BEDAG Informatik (BSG 152.031.2) wird aufgehoben.
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2003 in Kraft.
+
+Bern, 5. Juni 2002 Im Namen des Grossen Rates Der Präsident: Widmer Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-05.06.2002
 
-Inkrafttreten
-01.01.2003
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-02-69
-
-152.031.2
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 05.06.2002 | 01.01.2003 | Erlass | Erstfassung | 02-69 |
+| 07.03.2022 | 01.01.2023 | Art. 9 Abs. 2 | geändert | 22-086 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-05.06.2002
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.06.2002 | 01.01.2003 | Erstfassung | 02-69 |
+| Art. 9 Abs. 2 | 07.03.2022 | 01.01.2023 | geändert | 22-086 |
 
-Inkrafttreten
-01.01.2003
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-02-69
+[^1]: SR 220
+[^2]: BSG 622.1
+[^3]: BSG 152.04
+[^4]: BSG 661.11
