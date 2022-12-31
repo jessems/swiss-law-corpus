@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192732/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245031/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Legge sulle imposte comunali e di culto (LImpCC)
-del 31 agosto 2006 (stato 1 gennaio 2021)
+del 31 agosto 2006 (stato 1 gennaio 2023)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 31 e 94 della Costituzione cantonale2),
@@ -85,7 +85,7 @@ Il comune riscuote un'imposta sul reddito e sulla sostanza calcolata in per cent
 sull'imposta cantonale semplice. Il comune stabilisce al più tardi nel mese di dicembre il tasso fiscale per l'anno fiscale successivo.
 2
 Il soggetto fiscale, l'oggetto fiscale, l'aliquota d'imposta e la determinazione
-dell'imposta si conformano alle disposizioni della legge cantonale sulle imposte 1).
+dell'imposta si conformano alle disposizioni della legge cantonale sulle imposte4).
 3
 La tassazione viene eseguita dalle autorità insieme a quella dell'imposta cantonale
 secondo la legge cantonale sulle imposte. Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni. Sono fatti salvi quei casi, in cui viene eseguita soltanto una tassazione comunale.
@@ -103,7 +103,7 @@ Frazioni esistenti configurate quali enti territoriali che al 1° gennaio 2009 r
 dieci anni.
 3
 L’articolo 4 si applica per analogia.
-1)
+4)
 
 2
 
@@ -117,7 +117,7 @@ Il comune riscuote un'imposta sugli utili da sostanza immobiliare la cui percent
 equivale a quella stabilita per l'imposta cantonale.
 2
 Il soggetto fiscale, l'oggetto fiscale, l'aliquota d'imposta e la determinazione
-dell'imposta si conformano alle disposizioni della legge cantonale sulle imposte 1).
+dell'imposta si conformano alle disposizioni della legge cantonale sulle imposte5).
 3
 La compensazione delle perdite e la determinazione dell'aliquota sono limitate al
 territorio comunale.
@@ -158,7 +158,7 @@ la concessione di un diritto di superficie dietro indennità unica.
 L'apporto di un fondo in una società di persone è soggetto all'imposta sul trapasso
 di proprietà soltanto nella misura in cui viene modificato il diritto economico.
 
-1)
+5)
 
 CSC 720.000
 
@@ -216,10 +216,12 @@ a scopi ecclesiastici e per case parrocchiali;
 4
 
 720.200
-f)
+f) *
 
-le persone giuridiche che in base all'articolo 78 capoverso 1 lettera f della legge sulle imposte1) sono esenti dall'assoggettamento, per fondi destinati direttamente, esclusivamente ed irrevocabilmente allo scopo che dà diritto all'esenzione.
-
+le persone giuridiche che in base all'articolo 78 capoverso 1 lettera f della legge cantonale sulle imposte6) sono esenti dall'assoggettamento, per fondi destinati direttamente, esclusivamente ed irrevocabilmente allo scopo che dà diritto
+all'esenzione;
+g) * le imprese di trasporto e d'infrastruttura ai sensi dell'articolo 78 capoverso 1 lettera k della legge cantonale sulle imposte per immobili funzionali
+all'attività concessionata.
 Art. 12
 6. Determinazione dell'imposta
 1
@@ -256,10 +258,10 @@ Art. 15
 9. Garanzia
 1
 L'imposta sul trapasso di proprietà è garantita con pegno immobiliare in base alla
-legge d'introduzione al codice civile svizzero2).
+legge d'introduzione al codice civile svizzero7).
 
-1)
-2)
+6)
+7)
 
 CSC 720.000
 CSC 210.100
@@ -310,8 +312,8 @@ Art. 20
 5. Garanzia
 1
 L'imposta sugli immobili è garantita con pegno immobiliare in base alla legge
-d'introduzione al codice civile svizzero1).
-1)
+d'introduzione al codice civile svizzero8).
+8)
 
 6
 
@@ -329,7 +331,7 @@ dell'imposta, riscossione e responsabilità riguardo all'imposta sull'eredità e
 3
 …*
 4
-Le disposizioni della legge cantonale sulle imposte riguardo all'obbligo fiscale 2)
+Le disposizioni della legge cantonale sulle imposte riguardo all'obbligo fiscale 9)
 trovano applicazione per analogia. Per premi e doni d'onore del Cantone, la sovranità fiscale spetta al comune di domicilio del beneficiario. Se questo ha il proprio domicilio fuori Cantone, il gettito dell'imposta spetta alla Città di Coira. *
 5
 Il comune stabilisce le aliquote d'imposta in una legge formale. Queste ammontano
@@ -361,7 +363,7 @@ assoggettate in misura illimitata all'imposizione. *
 3
 Le entrate derivanti dalla tassa per ospiti devono essere utilizzate per il finanziamento di infrastrutture e manifestazioni turistiche. Esse non possono venire impiegate per il finanziamento di compiti comunali ordinari. *
 
-2)
+9)
 
 articolo 107 della legge cantonale sulle imposte (CSC 720.000)
 
@@ -371,8 +373,7 @@ articolo 107 della legge cantonale sulle imposte (CSC 720.000)
 4
 
 La riscossione, l'incasso e l'utilizzo della tassa per ospiti possono venire delegati a
-un'organizzazione turistica comunale o regionale. Per le opposizioni deve in ogni
-caso essere stabilito un organo comunale. *
+un'organizzazione turistica comunale o regionale. Per le opposizioni deve in ogni caso essere stabilito un organo comunale. *
 5
 I comuni e le organizzazioni turistiche sono tenuti a rendere pubblico l'impiego dei
 fondi in maniera dettagliata. *
@@ -396,8 +397,7 @@ spese nell'interesse e a beneficio dei contribuenti. Esse non possono essere uti
 per il finanziamento di compiti comunali tradizionali.
 7
 La riscossione, l'incasso e l'utilizzo della tassa di alloggio possono venire delegati a
-un'organizzazione turistica comunale o regionale. Per le opposizioni deve in ogni
-caso essere stabilito un organo comunale.
+un'organizzazione turistica comunale o regionale. Per le opposizioni deve in ogni caso essere stabilito un organo comunale.
 8
 I comuni e le organizzazioni turistiche sono tenuti a rendere pubblico l'impiego dei
 fondi in maniera dettagliata.
@@ -417,6 +417,7 @@ deve in ogni caso essere stabilito un organo comunale.
 5
 I comuni e le organizzazioni turistiche sono tenuti a rendere pubblico l'impiego dei
 fondi in maniera dettagliata. *
+
 8
 
 720.200
@@ -430,9 +431,9 @@ semplice. La Chiesa riconosciuta dallo Stato rispettivamente il comune parrocchi
 stabilisce al più tardi nel mese di dicembre il tasso fiscale per l'anno successivo.
 2
 L'obbligo fiscale si basa sull'appartenenza alla Chiesa dei singoli contribuenti alla
-fine del periodo fiscale o dell'obbligo fiscale e sulle disposizioni della legge cantonale sulle imposte1). In caso di coniugi appartenenti a Chiese diverse i fattori complessivi devono essere ripartiti in ragione della metà ciascuno su entrambi i coniugi.
+fine del periodo fiscale o dell'obbligo fiscale e sulle disposizioni della legge cantonale sulle imposte10). In caso di coniugi appartenenti a Chiese diverse i fattori complessivi devono essere ripartiti in ragione della metà ciascuno su entrambi i coniugi.
 3
-L'oggetto fiscale, l'aliquota d'imposta e la determinazione dell'imposta si conformano alle disposizioni della legge cantonale sulle imposte. Il termine generale di esigi bilità corrisponde a quello delle imposte comunali.
+L'oggetto fiscale, l'aliquota d'imposta e la determinazione dell'imposta si conformano alle disposizioni della legge cantonale sulle imposte. Il termine generale di esigibilità corrisponde a quello delle imposte comunali.
 4
 La tassazione viene eseguita dall'autorità competente insieme a quella dell'imposta
 comunale. Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni.
@@ -446,7 +447,7 @@ Art. 25
 Ricuperi d'imposta e multe
 1
 I comuni, nonché le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali
-procedono al ricupero d'imposta e riscuotono un'imposta penale secondo le disposizioni della legge cantonale sulle imposte2).
+procedono al ricupero d'imposta e riscuotono un'imposta penale secondo le disposizioni della legge cantonale sulle imposte11).
 2
 In caso di imposte che essi stessi esigono, i comuni riscuotono multe disciplinari in
 base alle disposizioni della legge cantonale sulle imposte.
@@ -459,8 +460,8 @@ reddito e sulla sostanza rientra nella sfera di competenza dell'autorità canton
 Laddove la tassazione viene eseguita insieme a quella dell'imposta cantonale, le
 procedure per il ricupero d'imposta e per l'imposta penale vengono riunite.
 
-1)
-2)
+10)
+11)
 
 CSC 720.000
 CSC 720.000
@@ -476,8 +477,7 @@ I comuni disciplinano i principi della riscossione delle imposte ai sensi dell'a
 2
 Le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali disciplinano la riscossione delle imposte e le competenze in una legge in senso formale.
 3
-Le leggi secondo i capoversi 1 e 2 devono essere approvate dal Governo con effetto
-costitutivo.
+Le leggi secondo i capoversi 1 e 2 devono essere approvate dal Governo con effetto costitutivo.
 Art. 27
 
 Autorità
@@ -510,7 +510,7 @@ Art. 30
 Indennizzo del Cantone
 1
 I comuni indennizzano l'Amministrazione cantonale delle imposte per la tassazione
-dell'imposta sugli utili da sostanza immobiliare con una forfettaria per caso. Il Governo stabilisce l'ammontare.
+dell'imposta sugli utili da sostanza immobiliare con una forfettaria per caso. Il Go verno stabilisce l'ammontare.
 2
 Le Chiese riconosciute dallo Stato ed i comuni parrocchiali indennizzano l'Amministrazione cantonale delle imposte con l'1 per cento e il comune con al massimo il 2
 per cento delle imposte riscosse.
@@ -535,10 +535,10 @@ presente legge, le quali derogano regolamentazioni diverse dei comuni, delle Chi
 riconosciute dallo Stato e dei comuni parrocchiali.
 3
 Le leggi sulla tassa di soggiorno, sulla tassa di promozione turistica e sulle imposte
-speciali delle enclavi doganali che sono già state approvate dal Governo non neces sitano né di una revisione né di una nuova approvazione.
+speciali delle enclavi doganali che sono già state approvate dal Governo non necessitano né di una revisione né di una nuova approvazione.
 Art. 32
 
-Modifica del diritto previgente1)
+Modifica del diritto previgente12)
 
 Art. 33
 Disposizione transitoria
@@ -560,7 +560,7 @@ aliquote massime secondo l'articolo 21 capoverso 5.
 Per la delimitazione temporale di questa modifica legislativa risulta determinante il
 momento in cui è stata realizzata la fattispecie causante l'imposizione. Fattispecie fiscali previste dal diritto previgente continuano a essere tassate e riscosse dal comune.
 
-1)
+12)
 
 Le modifiche del diritto previgente non vengono indicate.
 
@@ -570,14 +570,14 @@ Le modifiche del diritto previgente non vengono indicate.
 Art. 34
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 2).
+La presente legge è soggetta a referendum facoltativo13).
 2
 Essa entra in vigore il 1° gennaio 2007 e viene applicata a partire dal 1° gennaio
 2009 fatto salvo il capoverso 3.
 3
 L'esenzione dei coniugi e dei discendenti diretti conformemente all'articolo 21 capoversi 2 e 3 dall'imposta sulle successioni e sulle donazioni si applica obbligatoriamente già a partire dal 1° gennaio 2008 per tutti i comuni.
 
-2)
+13)
 
 12
 
@@ -618,6 +618,8 @@ Decisione
 12.02.2019
 12.02.2019
 12.02.2019
+02.09.2022
+02.09.2022
 
 Entrata in vigore
 01.01.2007
@@ -651,6 +653,8 @@ Entrata in vigore
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2023
+01.01.2023
 
 Elemento
 atto normativo
@@ -684,6 +688,8 @@ Art. 21 cpv. 6
 Art. 21 cpv. 7
 Titolo 2.5.
 Art. 33a
+Art. 11 cpv. 1, f)
+Art. 11 cpv. 1, g)
 
 Cambiamento
 prima versione
@@ -717,6 +723,8 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica
+introduzione
 
 Rimando AGS
 2015-005
@@ -745,6 +753,8 @@ Rimando AGS
 2019-015
 2019-015
 2019-015
+2022-048
+2022-048
 
 13
 
@@ -763,6 +773,8 @@ Art. 8 cpv. 2, b)
 Art. 9 cpv. 1, b)
 Art. 11 cpv. 1, d)
 Art. 11 cpv. 1, d)
+Art. 11 cpv. 1, f)
+Art. 11 cpv. 1, g)
 Titolo 2.4.
 Art. 21 cpv. 1
 Art. 21 cpv. 2
@@ -798,6 +810,8 @@ Decisione
 31.08.2012
 13.01.2015
 02.02.2016
+02.09.2022
+02.09.2022
 12.02.2019
 12.02.2019
 12.02.2019
@@ -831,6 +845,8 @@ Entrata in vigore
 01.01.2013
 01.01.2016
 01.01.2017
+01.01.2023
+01.01.2023
 01.01.2021
 01.01.2021
 01.01.2021
@@ -865,6 +881,8 @@ modifica
 modifica
 modifica
 modifica
+introduzione
+modifica
 modifica
 modifica
 abrogazione
@@ -893,6 +911,8 @@ Rimando AGS
 2018-002
 2015-005
 2016-001
+2022-048
+2022-048
 2019-015
 2019-015
 2019-015
