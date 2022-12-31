@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/839"
 title: "Bundesgesetz vom 26. September 2014 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsgesetz, KVAG)"
 short: "KVAG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2015-839-20170101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-839-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*betreffend die Aufsicht über die <br>soziale Krankenversicher
 
 (Krankenversicherungsaufsichtsgesetz, KVAG)
 
-vom 26. September 2014 (Stand am 1. Januar 2017)
+vom 26. September 2014 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -393,29 +393,29 @@ Die Aufsichtsbehörde überwacht die Durchführung der sozialen Krankenversicher
 
 <sup>5</sup> Die Durchführung der Versicherungen nach Artikel 2 Absatz 2 wird von der FINMA nach dem VAG[^24] beaufsichtigt. Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten. Sie informieren sich gegenseitig, sobald sie von Vorkommnissen Kenntnis haben, die für die andere Aufsichtsbehörde von Bedeutung sind.
 
-###### Art. 35 Auskunfts- und Meldepflicht
+###### Art. 35 Auskunfts-, Datenweitergabe- und Meldepflicht[^25]
 
 <sup>1</sup> Die beaufsichtigten Unternehmen sind verpflichtet, der Aufsichtsbehörde, der externen Revisionsstelle oder der von der Aufsichtsbehörde beauftragten Person alle erforderlichen Auskünfte zu erteilen und Belege einzureichen, die für die Aufsicht über die soziale Krankenversicherung erforderlich sind.
 
-<sup>2</sup> Sie sind verpflichtet, jährlich Angaben über die Daten zu machen, die im Rahmen ihrer Tätigkeit im Bereich der sozialen Krankenversicherung anfallen. Die Aufsichtsbehörde kann diese Angaben auch häufiger verlangen.
+<sup>2</sup> Sie sind verpflichtet, der Aufsichtsbehörde regelmässig die für die Erfüllung ihrer Aufsichtsaufgaben nach diesem Gesetz erforderlichen Daten weiterzugeben. Die Daten sind aggregiert weiterzugeben. Der Bundesrat kann vorsehen, dass die Daten zudem pro versicherte Person weiterzugeben sind, falls dies zur Erfüllung bestimmter Aufsichtsaufgaben notwendig ist; er bezeichnet diese Aufgaben und die Daten, die pro versicherte Person weiterzugeben sind. Die Aufsichtsbehörde ist dafür verantwortlich, dass im Rahmen der Datenverwendung die Anonymität der Versicherten gewahrt ist.[^26]
 
 <sup>3</sup> Die Versicherer müssen der Aufsichtsbehörde zudem unverzüglich Vorkommnisse melden, die für die Aufsicht von wesentlicher Bedeutung sind.
 
 ###### Art. 36 Informationsaustausch und Amtshilfe
 
-<sup>1</sup> In Abweichung von Artikel 33 ATSG[^25] ist die Aufsichtsbehörde befugt, im Bereich der sozialen Krankenversicherung anderen schweizerischen Aufsichtsbehörden und den Kantonen nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen.
+<sup>1</sup> In Abweichung von Artikel 33 ATSG[^27] ist die Aufsichtsbehörde befugt, im Bereich der sozialen Krankenversicherung anderen schweizerischen Aufsichtsbehörden und den Kantonen nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen.
 
 <sup>2</sup> Die Verwaltungs- und Rechtspflegebehörden des Bundes und der Kantone sind unter Vorbehalt spezialgesetzlicher Bestimmungen verpflichtet, an Abklärungen der Aufsichtsbehörde mitzuwirken und ihr die dafür notwendigen Daten auf schriftliche und begründete Anfrage bekannt zu geben. Für die Amtshilfe dürfen der Aufsichtsbehörde keine Kosten belastet werden.
 
 ###### Art. 37 Veröffentlichung der Entscheide
 
-Die Aufsichtsbehörde kann die Öffentlichkeit in Abweichung von Artikel 33 ATSG[^26] über ihre Massnahmen und über strafrechtliche Sanktionen informieren.
+Die Aufsichtsbehörde kann die Öffentlichkeit in Abweichung von Artikel 33 ATSG[^28] über ihre Massnahmen und über strafrechtliche Sanktionen informieren.
 
 ## 2. Abschnitt: Aufsichtsmassnahmen
 
 ###### Art. 38 Sichernde Massnahmen
 
-<sup>1</sup> Die Aufsichtsbehörde trifft die sichernden Massnahmen, die ihr zur Wahrung der Interessen der Versicherten erforderlich erscheinen, wenn ein Versicherer die Bestimmungen dieses Gesetzes und des KVG[^27], nicht einhält, Anordnungen der Aufsichtsbehörde nicht nachkommt oder die Interessen der Versicherten anderweitig gefährdet erscheinen.
+<sup>1</sup> Die Aufsichtsbehörde trifft die sichernden Massnahmen, die ihr zur Wahrung der Interessen der Versicherten erforderlich erscheinen, wenn ein Versicherer die Bestimmungen dieses Gesetzes und des KVG[^29], nicht einhält, Anordnungen der Aufsichtsbehörde nicht nachkommt oder die Interessen der Versicherten anderweitig gefährdet erscheinen.
 
 <sup>2</sup>
 
@@ -431,7 +431,7 @@ Die Aufsichtsbehörde kann insbesondere:
 - h. die Umsetzung eines Finanzierungs- oder Sanierungsplans anordnen;
 - i. eine Person ernennen und ihr besondere Aufträge und Befugnisse nach Artikel 39 erteilen;
 - j. Vermögenswerte des Versicherers dem gebundenen Vermögen der sozialen Krankenversicherung bis zur Höhe des Sollbetrages nach Artikel 15 Absatz 2 zuordnen;
-- k. bei Insolvenzgefahr eines Versicherers die Nachlassstundung nach den Artikeln 293−304 des Bundesgesetzes vom 11. April 1889[^28] über Schuldbetreibung und Konkurs anordnen;
+- k. bei Insolvenzgefahr eines Versicherers die Nachlassstundung nach den Artikeln 293−304 des Bundesgesetzes vom 11. April 1889[^30] über Schuldbetreibung und Konkurs anordnen;
 - l. vom Versicherer den Abschluss eines Rückversicherungsvertrages verlangen.
 
 <sup>3</sup> Ist die finanzielle Situation eines Versicherers gefährdet und ergreifen die statutarischen Organe keine ausreichenden Massnahmen, so kann die Aufsichtsbehörde die Massnahmen nach Absatz 2 Buchstaben g und h ergreifen, damit die gesetzlichen Vorgaben in den kommenden zwei Jahren erfüllt bleiben.
@@ -514,7 +514,7 @@ Die gemeinsame Einrichtung reicht der Aufsichtsbehörde bis zum 30. Juni des Fol
 
 ###### Art. 47 Führung eines Insolvenzfonds
 
-Die gemeinsame Einrichtung führt einen Insolvenzfonds, dessen Zweck die Übernahme der Kosten für die gesetzlichen Leistungen anstelle von insolventen Versicherern nach Artikel 18 Absatz 2 KVG[^29] ist.
+Die gemeinsame Einrichtung führt einen Insolvenzfonds, dessen Zweck die Übernahme der Kosten für die gesetzlichen Leistungen anstelle von insolventen Versicherern nach Artikel 18 Absatz 2 KVG[^31] ist.
 
 ###### Art. 48 Finanzierung des Insolvenzfonds
 
@@ -543,7 +543,7 @@ Die gemeinsame Einrichtung übernimmt zulasten des Insolvenzfonds den Betrag, de
 
 - a. die Kosten für die Leistungen der obligatorischen Krankenpflegeversicherung;
 - b. die Leistungen der freiwilligen Taggeldversicherung;
-- c.[^30] die Risikoabgaben nach Artikel 16 Absatz 1 KVG[^31];
+- c.[^32] die Risikoabgaben nach Artikel 16 Absatz 1 KVG[^33];
 - d. die mit der Gewährung der Leistungen nach den Buchstaben a–c verbundenen Verwaltungskosten.
 
 <sup>2</sup> Die gemeinsame Einrichtung legt im Einzelfall die zweckmässige Art der Leistungsbearbeitung fest.
@@ -589,7 +589,7 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 - c. die nach Artikel 13 vorgesehenen Rückstellungen nicht bildet;
 - d. als Durchführungsorgan im Sinne dieses Gesetzes seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht;
 - e. sich einer von der Aufsichtsbehörde angeordneten Kontrolle widersetzt oder diese auf eine andere Weise verunmöglicht;
-- f. sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG[^32] und nach Artikel 82 KVG[^33] entzieht;
+- f. sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG[^34] und nach Artikel 82 KVG[^35] entzieht;
 - g. gegen das Verbot nach Artikel 62 Absatz 2<sup>bis</sup> oder Artikel 64 Absatz 8 KVG verstösst.
 
 <sup>2</sup> Wer in den Fällen nach Absatz 1 fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
@@ -614,7 +614,7 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden, wenn:
 
-- a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^34] über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
+- a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^36] über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
 - b. eine Busse von höchstens 20 000 Franken in Betracht fällt.
 
 # 9. Kapitel: Zuständige Aufsichtsbehörde
@@ -652,8 +652,6 @@ Sie müssen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes:
 - b. Gewähr für einwandfreie Geschäftstätigkeit nach Artikel 20 bieten.
 
 ###### Art. 60 Koordination mit der Änderung vom 21. März 2014 des KVG
-
-*Unabhängig davon, ob zuerst die Änderung vom 21. März 2014*[^35]*des KVG*[^36]*oder das vorliegende Gesetz in Kraft tritt, lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgende Besti**m**mung wie folgt:*
 
 …[^37]
 
@@ -699,18 +697,18 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^22]: SR 961.01
 [^23]: SR 832.10
 [^24]: SR 961.01
-[^25]: SR 830.1
-[^26]: SR 830.1
-[^27]: SR 832.10
-[^28]: SR 281.1
+[^25]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
+[^26]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über die Datenweitergabe der Versicherer in der obligatorischen Krankenpflegeversicherung, in Kraft seit 1. Jan. 2023 (AS 2022 731; BBl 2019 5397, 5925).
+[^27]: SR 830.1
+[^28]: SR 830.1
 [^29]: SR 832.10
-[^30]: Fassung gemäss Art. 60, in Kraft seit 1. Jan. 2017.
+[^30]: SR 281.1
 [^31]: SR 832.10
-[^32]: SR 830.1
+[^32]: Fassung gemäss Art. 60, in Kraft seit 1. Jan. 2017.
 [^33]: SR 832.10
-[^34]: SR 313.0
-[^35]: AS 2014 3345
-[^36]: SR 832.10
+[^34]: SR 830.1
+[^35]: SR 832.10
+[^36]: SR 313.0
 [^37]: Art. 51 Abs. 1 Bst. c eingefügt hiervor.
 [^38]: BRB vom 18. November 2015
 [^39]: Die Änderungen können unter AS 2015 5137 konsultiert werden.
