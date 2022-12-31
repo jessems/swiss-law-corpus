@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211715/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245071/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar la lescha federala
 davart il traffic sin via (ORtLItLTV)
-dals 08-12-2008 (versiun dals 01-01-2022)
+dals 08-12-2008 (versiun dals 01-01-2023)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 8 da december 2008
@@ -76,7 +76,7 @@ Polizia chantunala
 1
 La polizia chantunala è l'autoritad chantunala per:
 a)
-la regulaziun dal traffic en il senn da l'artitgel 6 alinea 1 LItLTV2) sco er la
+la regulaziun dal traffic en il senn da l'artitgel 6 alinea 1 LItLTV4) sco er la
 signalisaziun da las vias chantunalas en il senn da l'artitgel 7 alinea 3 LItLTV,
 uschenavant ch'i n'è betg cumpetenta in'autra autoritad;
 b)
@@ -88,7 +88,7 @@ l'artitgel 7 alinea 2 LItLTV;
 d) * la permissiun da servetschs dal traffic da lavur e da servetschs privats en il
 senn da l'artitgel 9 LItLTV;
 e) * l'ordinaziun da tut las limitaziuns da sveltezza tenor l'artitgel 32 da la Lescha
-federala davart il traffic sin via3) sin tut las vias dal territori chantunal, che na
+federala davart il traffic sin via5) sin tut las vias dal territori chantunal, che na
 tutgan betg en la cumpetenza da la Regenza.
 2
 Ella è ultra da quai cumpetenta per:
@@ -96,7 +96,7 @@ a)
 la permissiun d'occurrenzas da ciclissem d'impurtanza regiunala;
 b)
 la surveglianza da la signalisaziun sin via – en il senn da l'artitgel 105 da
-l'ordinaziun davart la signalisaziun da las vias (OSV) 4) – sco er la surveglianza
+l'ordinaziun davart la signalisaziun da las vias (OSV) 6) – sco er la surveglianza
 da las marcaziuns;
 c)
 l'ordinaziun da marcaziuns spezialas cun caracter da prescripziun, en spezial
@@ -106,9 +106,9 @@ l'artitgel 101 alinea 2 OSV;
 d)
 il consentiment per amplas da traffic entaifer ed ordaifer il vitg.
 
-2)
-3)
 4)
+5)
+6)
 
 2
 
@@ -139,9 +139,9 @@ professiunals da vehichels a motor
 1
 La polizia chantunala exequescha las ordinaziuns davart il temp da lavur e da paus
 da las manischunzas e dals manischunzs professiunals da vehichels a motor
-(ordinaziun davart ils chauffeurs, OLR 12)) sco er da las manischunzas e dals
+(ordinaziun davart ils chauffeurs, OLR 17)) sco er da las manischunzas e dals
 manischunzs professiunals da vehichels levs per transportar persunas e da vehichels
-grevs da persunas (OLR 23)).
+grevs da persunas (OLR 28)).
 2
 L'uffizi per il traffic sin via consegna ils cudeschs da lavur ed ils ulteriurs
 formulars e metta a disposiziun las datas necessarias a la polizia chantunala.
@@ -149,22 +149,25 @@ Art. 7
 4. transport da rauba privlusa sin via
 1
 La polizia chantunala exequescha l'ordinaziun davart il transport da rauba privlusa
-sin via (SDR)4).
+sin via (SDR)9).
 Art. 8
 5. mesiras
 1
 La polizia chantunala ed ils organs da polizia ch'èn autorisads per quai èn
 cumpetents da retrair immediatamain ils documents da l'auto ed ils permiss da
 manischar en il senn da la legislaziun federala.
-Art. 9
-Departament da finanzas e vischnancas
+Art. 8a *
+Uffizi da construcziun bassa
 1
-Il departament da finanzas e vischnancas fa in'assicuranza da responsabladad
-collectiva per ils vehichels cun attests d'in di sco er per velos e per velos a motor.
+L'Uffizi da construcziun bassa po dar scleriments a persunas che giavischan ina
+permissiun speziala per vehichels excepziunals u per vehichels che divergeschan da
+las prescripziuns legalas concernent la massa, concernent il pais, concernent las
+dimensiuns u concernent il radius, sch'i dovra per quest intent previsiblamain ina
+controlla posteriura da la statica da las construcziuns artifizialas.
 
-2)
-3)
-4)
+7)
+8)
+9)
 
 CS 822.221
 CS 822.222
@@ -173,6 +176,12 @@ CS 741.621
 3
 
 870.110
+Art. 9
+Departament da finanzas e vischnancas
+1
+Il Departament da finanzas e vischnancas fa in'assicuranza da responsabladad
+collectiva per ils vehichels e per ils velos a motor cun attests d'in di. *
+
 2. Viadis uffizials
 Art. 10
 Execuziun d'incumbensas publicas
@@ -217,16 +226,17 @@ La taglia da traffic vegn incassada a partir da la data da valaivladad da l'atte
 d'assicuranza u a partir da la data da consegna respectivamain da distribuziun dals
 numers d'immatriculaziun. Ella vegn messa a quint mintgamai fin la fin da l'onn
 chalendar.
+
+4
+
+870.110
 3
+
 Ella importa 100 pertschient per 365 dis e sa reducescha en cas d'ina durada pli
 curta da l'immatriculaziun dal vehichel per in 365avel per di.
 4
 En cas d'ina midada dal vehichel vegn il di da la transcripziun mess a quint al nov
 vehichel.
-
-4
-
-870.110
 Art. 14
 Restituziun
 1
@@ -248,12 +258,12 @@ Reducziun d'uffizi
 1
 La taglia da traffic vegn reducida:
 a) * per 60 pertschient per vehichels a motor levs cun ina svapur maximala da
-CO2 da 105 g/km (tenor NEDC1)) respectivamain 125 g/km (tenor WLTP2));
+CO2 da 95 g/km (tenor NEDC10)) respectivamain 110 g/km (tenor WLTP11));
 b) * per 80 pertschient per vehichels a motor levs cun ina svapur maximala da
-CO2 da 90 g/km (tenor NEDC) respectivamain 110 g/km (tenor WLTP);
-c)
-per 80 pertschient per vehichels a motor grevs da la classa EURO la pli severa
-ch'è mintgamai da survegnir sin il martgà svizzer.
+CO2 dad 80 g/km (tenor NEDC) respectivamain 100 g/km (tenor WLTP);
+c) * per 80 pertschient per vehichels a motor grevs cun il code d'emissiun
+mintgamai il pli actual ch'è da survegnir sin il martgà svizzer e che
+ademplescha la classa EURO la pli severa.
 2
 Ultra da quai na dastga la svapur da pulvra fina betg surpassar 0,01 g/km tar
 vehichels a motor levs tenor l'alinea 1 cun motors da diesel.
@@ -267,6 +277,16 @@ giada per il 1. da schaner 2011.
 5
 Il dretg da reducziun da la taglia da traffic cumenza e finescha tenor las reglas da
 l'artitgel 13 confurm al senn.
+
+10)
+11)
+
+Nov ciclus da manischar europeic
+Worldwide harmonized light vehicles test procedure
+
+5
+
+870.110
 Art. 16
 Reducziun sin dumonda
 1
@@ -280,15 +300,7 @@ document dal vehichel en il traffic da lingia public.
 Il relasch e la reducziun valan a partir da l'entrada da la dumonda. Las taglias da
 traffic ch'èn gia vegnidas pajadas vegnan restituidas mo per l'onn current ed
 applitgond l'artitgel 13 alinea 3 confurm al senn.
-1)
-2)
 
-Nov ciclus da manischar europeic
-Worldwide harmonized light vehicles test procedure
-
-5
-
-870.110
 4. Numers d'immatriculaziun per vehichels a motor e per chars
 annexs
 Art. 17
@@ -296,22 +308,62 @@ Transferiment dals numers d'immatriculaziun
 1
 Ils numers d'immatriculaziun pon vegnir transferids a terzas persunas.
 
-5. Velos e velos a motor
+5. Numers d'immatriculaziun per velos a motor *
 Art. 18
-Posts d'emissiun per vignettas e per numers d'immatriculaziun
+Post d'emissiun per numers d'immatriculaziun *
 1
-Il post d'emissiun per vignettas da velo da l'assicuranza da responsabladad
-collectiva chantunala è l'uffizi per il traffic sin via. El po delegar questa incumbensa
-a terzas persunas.
+…*
 2
-Ils posts d'emissiun per numers d'immatriculaziun da velos a motor èn las
-vischnancas. L'uffizi per il traffic sin via las metta a disposiziun ils numers
-d'immatriculaziun.
+Il post d'emissiun per numers d'immatriculaziun da velos a motor è l'Uffizi per il
+traffic sin via. *
 3
-Las vischnancas ston far giu quint mintgamai fin ils 15 da november cun las taxas e
-cun las premias ch'ellas han incassà. Ellas registreschan ils numers
-d'immatriculaziun ch'ellas han distribuì e las mutaziuns inoltradas e mettan a
-disposiziun quests registers a l'uffizi per il traffic sin via.
+…*
+
+5a. Acquist da numers d'immatriculaziun tras contract *
+Art. 18a *
+Disposiziuns generalas
+1
+Las possessuras ed ils possessurs da vehichels pon acquistar il dretg da retrair e
+d'utilisar tscherts numers d'immatriculaziun tras in contract da dretg public per il
+pretsch fixà.
+2
+L'Uffizi per il traffic sin via designescha ils numers d'immatriculaziun che pon
+vegnir acquistads tras in contract da dretg public.
+3
+El regla ils dretgs e las obligaziuns da las parts contractantas en las cundiziuns
+generalas da fatschenta.
+Art. 18b *
+Ingiant public
+1
+L'Uffizi per il traffic sin via po offrir numers d'immatriculaziun per l'acquist sur ina
+plattafurma online generalmain accessibla.
+6
+
+870.110
+2
+
+Sa participar a quest ingiant public pon tut las persunas che adempleschan las
+premissas dal dretg davart il traffic sin via per metter en circulaziun in vehichel a
+motor en il chantun Grischun confurm a l'urden.
+3
+La persuna che fa l'offerta la pli auta durant l'ingiant survegn l'agiudicaziun.
+Art. 18c *
+Aquist direct
+1
+Ils numers d'immatriculaziun mess en circulaziun, ch'èn vegnids returnads e che
+n'èn betg previs per l'ingiant public, po l'Uffizi per il traffic sin via offrir
+publicamain per l'acquist per in pretsch fix.
+Art. 18d *
+Numers d'immatriculaziun tenor giavisch
+1
+La possessura u il possessur d'in vehichel po dumandar l'Uffizi per il traffic sin via
+da survegnir il dretg da retrair e d'utilisar in numer d'immatriculaziun che n'è anc
+mai vegnì mess en circulaziun.
+2
+L'Uffizi per il traffic sin via accepta questa dumonda, sch'il numer
+d'immatriculaziun giavischà n'è betg previs per l'ingiant public e sche la possessura
+petenta u il possessur petent dal vehichel è pront da pajar il pretsch pretendì da
+l'Uffizi per il traffic sin via.
 
 6. Disposiziuns da procedura e d'organisaziun
 Art. 19
@@ -322,33 +374,32 @@ e chantunalas davart il traffic sin via è chaussa da la polizia chantunala e da
 vischnancas ch'èn autorisadas da far quai.
 2
 Ellas communitgeschan quella a la procura publica cun resalva da las disposiziuns
-spezialas da l'artitgel 19 LItLTV1).
+spezialas da l'artitgel 19 LItLTV12).
 3
 Denunzias pervia da surpassaments da las regulaziuns da traffic localas ston vegnir
 inoltradas a la vischnanca, uschenavant che quella è cumpetenta per la persecuziun e
 per il giudicament tenor la legislaziun introductiva chantunala tar il cudesch da
-procedura penala svizzer2) . *
+procedura penala svizzer13) . *
 Art. 20 *
+Procedura da multas disciplinaras tenor il dretg federal *
 1
 …*
+2
+Per incassar multas al lieu surdat la polizia chantunala a las vischnancas
+autorisadas quittanzas per multas disciplinaras e formulars cun termin da
+ponderaziun tenor las prescripziuns dal dretg federal.
 
-1)
-2)
-
-6
+12)
+13)
 
 DG 870.100
 DG 350.100
 
-Procedura da multas disciplinaras tenor il dretg federal *
+7
 
 870.110
-2
-
-Per incassar multas al lieu surdat la polizia chantunala a las vischnancas
-autorisadas quittanzas per multas disciplinaras e formulars cun termin da
-ponderaziun tenor las prescripziuns dal dretg federal.
 3
+
 Cun l'autorisaziun fixescha il departament en spezial la regulaziun areguard
 l'incassament ed areguard l'andament administrativ.
 4
@@ -361,13 +412,13 @@ Art. 21
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. da schaner 2009. Ella remplazza l'ordinaziun
-executiva da la regenza dals 24 d'october 19773).
+executiva da la regenza dals 24 d'october 197714).
 
-3)
+14)
+
+8
 
 CUL 1977, 209 e midadas tenor il register da la collecziun uffiziala da leschas
-
-7
 
 870.110
 
@@ -395,8 +446,21 @@ Conclus
 21-12-2021
 21-12-2021
 21-12-2021
-
-8
+01-03-2022
+01-03-2022
+01-03-2022
+01-03-2022
+01-03-2022
+01-03-2022
+17-10-2022
+17-10-2022
+22-11-2022
+22-11-2022
+22-11-2022
+22-11-2022
+22-11-2022
+22-11-2022
+22-11-2022
 
 Entrada en vigur
 01-01-2009
@@ -421,6 +485,21 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
 
 Element
 relasch
@@ -445,6 +524,21 @@ Art. 2 al. 1, a)
 Art. 2 al. 1, b)
 Art. 4 al. 1, d)
 Art. 4 al. 1, e)
+Art. 15 al. 1, c)
+Titel 5.
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
+Art. 8a
+Art. 9 al. 1
+Titel 5a.
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
 
 Modificaziun
 emprima versiun
@@ -469,6 +563,21 @@ midada
 aboliziun
 midada
 integraziun
+midada
+midada
+midada dal titel
+aboliziun
+midada
+aboliziun
+midada
+midada
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2010, 4817
@@ -488,6 +597,23 @@ Publicaziun en la CUL
 2021-047
 2021-047
 2021-047
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-035
+2022-035
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
+
+9
 
 870.110
 
@@ -503,18 +629,35 @@ Art. 2 al. 1, b)
 Art. 3 al. 1, d)
 Art. 4 al. 1, d)
 Art. 4 al. 1, e)
+Art. 8a
+Art. 9 al. 1
 Art. 14 al. 1
 Art. 15 al. 1, a)
 Art. 15 al. 1, a)
 Art. 15 al. 1, a)
+Art. 15 al. 1, a)
 Art. 15 al. 1, b)
 Art. 15 al. 1, b)
 Art. 15 al. 1, b)
+Art. 15 al. 1, b)
+Art. 15 al. 1, c)
 Art. 16 al. 1, b)
+Titel 5.
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Titel 5a.
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
 Art. 19 al. 3
 Art. 20
 Art. 20
 Art. 20 al. 1
+
+10
 
 Conclus
 08-12-2008
@@ -527,14 +670,29 @@ Conclus
 21-12-2010
 21-12-2021
 21-12-2021
+22-11-2022
+22-11-2022
 09-09-2014
 09-09-2014
 27-09-2016
 10-11-2020
+17-10-2022
 09-09-2014
 27-09-2016
 10-11-2020
+17-10-2022
+01-03-2022
 09-09-2014
+01-03-2022
+01-03-2022
+01-03-2022
+01-03-2022
+01-03-2022
+22-11-2022
+22-11-2022
+22-11-2022
+22-11-2022
+22-11-2022
 21-12-2010
 21-12-2010
 10-12-2019
@@ -551,14 +709,29 @@ Entrada en vigur
 01-01-2011
 01-01-2022
 01-01-2022
+01-01-2023
+01-01-2023
 01-01-2015
 01-01-2015
 01-01-2017
 01-01-2021
+01-01-2023
 01-01-2015
 01-01-2017
 01-01-2021
+01-01-2023
+01-01-2023
 01-10-2014
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
 01-01-2011
 01-01-2011
 01-01-2020
@@ -575,6 +748,7 @@ aboliziun
 aboliziun
 midada
 integraziun
+integraziun
 midada
 midada
 midada
@@ -583,6 +757,20 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+aboliziun
+midada
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 midada
 revisiun totala
 midada dal titel
@@ -598,13 +786,26 @@ Publicaziun en la CUL
 2010, 4817
 2021-047
 2021-047
+2022-036
+2022-036
 2016-022
 2020-051
+2022-035
 2016-022
 2020-051
+2022-035
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
 2010, 4817
 2010, 4817
 2019-030
 2019-030
-
-9
