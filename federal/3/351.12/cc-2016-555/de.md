@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Verordnung vom 23. September 2016 über das elektronische Personen-, Akten- und Geschäftsverwaltungssystem des Bundesamtes für Justiz (ELPAG-Verordnung)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2016-555-20210401-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2016-555-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>über das elektronische Personen-, Akten- und Geschäftsverwaltung
 
 (ELPAG-Verordnung)
 
-vom 23. September 2016 (Stand am 1. April 2021)
+vom 23. September 2016 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*h* Absatz 3 des <br>Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1]<br>und auf Artikel 11*a* Absatz 4 des Rechtshilfegesetzes vom 20. März 1981[^2] (IRSG),
+gestützt auf Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1], <br>auf Artikel 11*a* Absatz 4 des Rechtshilfegesetzes vom 20. März 1981[^2] (IRSG) <br>und auf das Fortpflanzungsmedizingesetz vom 18. Dezember 1998[^3],[^4]
 
 verordnet:
 
@@ -37,7 +37,7 @@ Diese Verordnung regelt für die Bearbeitung von Personendaten in dem vom Bundes
 - d. Zugriffsrechte;
 - e. Aufbewahrung, Archivierung und Vernichtung.
 
-<sup>2</sup> Wo diese Verordnung keine abweichenden Bestimmungen enthält, ist die GEVER-Verordnung vom 30. November 2012[^3] anwendbar.
+<sup>2</sup> Wo diese Verordnung keine abweichenden Bestimmungen enthält, ist die GEVER-Verordnung vom 30. November 2012[^5] anwendbar.
 
 ###### Art. 2 Verantwortliche Behörde
 
@@ -51,6 +51,12 @@ Das System enthält Daten der folgenden Anwendungsbereiche:
 - b. Daten im Zusammenhang mit den Aufgaben des BJ im Bereich des internationalen Privat- und Zivilprozessrechts, namentlich auf dem Gebiet der internationalen Kindsentführungen, der internationalen Adoptionen, des internationalen Kindes- und Erwachsenenschutzes, der internationalen Alimentensachen, der internationalen Erbschaftssachen und der internationalen Rechtshilfe in Zivil- und Handelssachen;
 - c. Daten im Zusammenhang mit den Aufgaben des BJ im Bereich der internationalen Amtshilfe;
 - d. Daten im Zusammenhang mit den Aufgaben des BJ im Bereich des öffentlichen Rechts auf dem Gebiet der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981.
+
+###### Art. 3a[^6] Spenderdatenregister
+
+<sup>1</sup> Zusätzlich zu den in Artikel 3 genannten Anwendungsbereichen wird im System auch das Spenderdatenregister nach dem 2. Kapitel 1. Abschnitt der Fortpflanzungsmedizinverordnung vom 4. Dezember 2000[^7] mit den Daten zur Aufbewahrung der Samenspenderdaten geführt.
+
+<sup>2</sup> Das Spenderdatenregister untersteht der Gesetzgebung über die Fortpflanzungsmedizin, insbesondere betreffend die Zugriffs- und Bearbeitungsrechte, die Aufbewahrung der Daten und die Auskunftserteilung.
 
 ###### Art. 4 Zweck des Systems
 
@@ -86,7 +92,7 @@ Das System enthält:
 
 ###### Art. 6 Trägerwandel
 
-Das BJ kann den Trägerwandel im Bearbeitungsreglement (Art. 7 der GEVER-Verordnung vom 30. Nov. 2012[^4]) abweichend von den Bestimmungen der Bundeskanzlei nach Artikel 10 Absatz 1 der GEVER-Verordnung regeln.
+Das BJ kann den Trägerwandel im Bearbeitungsreglement (Art. 7 der GEVER-Verordnung vom 30. Nov. 2012[^8]) abweichend von den Bestimmungen der Bundeskanzlei nach Artikel 10 Absatz 1 der GEVER-Verordnung regeln.
 
 # 3. Abschnitt: Zugriffs- und Bearbeitungsrechte von Dienststellen des BJ
 
@@ -134,7 +140,7 @@ Die folgenden Organisationseinheiten des Bundesamtes für Polizei haben mittels 
 
 ###### Art. 11 Nachrichtendienst des Bundes
 
-Die für den Vollzug des Bundesgesetzes vom 21. März 1997[^5] über Massnahmen zur Wahrung der inneren Sicherheit zuständigen Einheiten des Nachrichtendienstes des Bundes haben mittels Abrufverfahren Zugriff auf die Personalien derjenigen Personen, über die das BJ im Anwendungsbereich der internationalen Rechtshilfe in Strafsachen Daten bearbeitet.
+Die für den Vollzug des Bundesgesetzes vom 21. März 1997[^9] über Massnahmen zur Wahrung der inneren Sicherheit zuständigen Einheiten des Nachrichtendienstes des Bundes haben mittels Abrufverfahren Zugriff auf die Personalien derjenigen Personen, über die das BJ im Anwendungsbereich der internationalen Rechtshilfe in Strafsachen Daten bearbeitet.
 
 # 5. Abschnitt: Bekanntgabe von Daten an weitere Behörden
 
@@ -160,11 +166,11 @@ Die für den Vollzug des Bundesgesetzes vom 21. März 1997[^5] über Massnahmen 
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^6] zum Bundesgesetz über den Datenschutz;
-- b.[^7] der Cyberrisikenverordnung vom 27. Mai 2020[^8];
-- c.[^9] ....
+- a. der Verordnung vom 14. Juni 1993[^10] zum Bundesgesetz über den Datenschutz;
+- b.[^11] der Cyberrisikenverordnung vom 27. Mai 2020[^12];
+- c.[^13] …
 
-<sup>2</sup> Dokumente im System werden abweichend von Artikel 12 Absatz 2 der GEVER-Verordnung vom 30. November 2012[^10] nicht verschlüsselt; sie werden jedoch durch technische Vorkehrungen vor unbefugtem Zugriff geschützt.
+<sup>2</sup> Dokumente im System werden abweichend von Artikel 12 Absatz 2 der GEVER-Verordnung vom 30. November 2012[^14] nicht verschlüsselt; sie werden jedoch durch technische Vorkehrungen vor unbefugtem Zugriff geschützt.
 
 ###### Art. 15 Protokollierung
 
@@ -180,7 +186,7 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 17 Statistik
 
-<sup>1</sup> Die Verwendung von im System erfassten Personendaten für statistische Zwecke richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni 1992[^11] über den Datenschutz.
+<sup>1</sup> Die Verwendung von im System erfassten Personendaten für statistische Zwecke richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni 1992[^15] über den Datenschutz.
 
 <sup>2</sup> Die für statistische Zwecke verwendeten und veröffentlichten Daten müssen so aufbereitet werden, dass jegliche Rückschlüsse auf konkrete Personen unmöglich sind.
 
@@ -188,7 +194,7 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 18 Aufhebung eines anderen Erlasses
 
-Die PAGIRUS-Verordnung vom 16. Dezember 2009[^12] wird aufgehoben.
+Die PAGIRUS-Verordnung vom 16. Dezember 2009[^16] wird aufgehoben.
 
 ###### Art. 19 Übergangsbestimmungen
 
@@ -201,9 +207,13 @@ Die folgenden Daten werden nach dieser Verordnung elektronisch im System erfasst
 - a. alle im PAGIRUS elektronisch vorhandenen Daten;
 - b. Papier-Dokumente, die zur Weiterbearbeitung eines Falls benötigt werden.
 
-<sup>3</sup> Die Dokumente aus PAGIRUS-Dossiers, die im System elektronisch erfasst werden, unterstehen dem neuen Recht. Insbesondere gelten für die elektronische Erfassung von Papierdokumenten Artikel 10 der GEVER-Verordnung vom 30. November 2012[^13] und die betreffenden Bestimmungen des Bearbeitungsreglements zum Trägerwandel.
+<sup>3</sup> Die Dokumente aus PAGIRUS-Dossiers, die im System elektronisch erfasst werden, unterstehen dem neuen Recht. Insbesondere gelten für die elektronische Erfassung von Papierdokumenten Artikel 10 der GEVER-Verordnung vom 30. November 2012[^17] und die betreffenden Bestimmungen des Bearbeitungsreglements zum Trägerwandel.
 
 <sup>4</sup> Die verbleibenden PAGIRUS-Papierdossiers mit den darin noch enthaltenen Dokumenten unterstehen weiterhin dem bisherigen Recht.
+
+###### Art. 19a[^18] Übergangsbestimmung zur Änderung vom 2. November 2022
+
+Die im bisherigen Spenderdatenregister enthaltenen Daten werden in das System migriert und anschliessend im bisherigen Register vernichtet.
 
 ###### Art. 20 Inkrafttreten
 
@@ -211,14 +221,19 @@ Diese Verordnung tritt am 1. November 2016 in Kraft.
 
 [^1]: SR 172.010
 [^2]: SR 351.1
-[^3]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
-[^4]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
-[^5]: SR 120
-[^6]: SR 235.11
-[^7]: Fassung gemäss Anhang Ziff. 16 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^8]: SR 120.73
-[^9]: Aufgehoben durch Anhang Ziff. 16 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^10]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
-[^11]: SR 235.1
-[^12]: [AS 2010 1, 2012 6731 Anhang Ziff. 5, 2014 3789 Ziff. I 3]
-[^13]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^3]: SR 810.11
+[^4]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 648).
+[^5]: [AS 2012 6669; 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^6]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 648).
+[^7]: SR 810.112.2
+[^8]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^9]: SR 120
+[^10]: SR 235.11
+[^11]: Fassung gemäss Anhang Ziff. 16 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^12]: SR 120.73
+[^13]: Aufgehoben durch Anhang Ziff. 16 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^14]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^15]: SR 235.1
+[^16]: [AS 2010 1, 2012 6731 Anhang Ziff. 5, 2014 3789 Ziff. I 3]
+[^17]: [AS 2012 6669; 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^18]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 648).

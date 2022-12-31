@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Ordinanza del 23 settembre 2016 sul sistema elettronico di gestione delle persone, degli atti e delle pratiche dell'Ufficio federale di giustizia (Ordinanza EGPAP)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2016-555-20210401-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-555-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>sul sistema elettronico di gestione delle persone, degli atti<br>e 
 
 (Ordinanza EGPAP)
 
-del 23 settembre 2016 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 23 settembre 2016 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione; <br>visto l’articolo 11*a*capoverso 4 della legge federale del 20 marzo 1981[^2] <br>sull’assistenza internazionale in materia penale (AIMP),
+visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^1] <br>sull’organizzazione del Governo e dell’Amministrazione;<br>visto l’articolo 11*a* capoverso 4 della legge federale del 20 marzo 1981[^2] sull’assistenza internazionale in materia penale (AIMP); <br>vista la legge del 18 dicembre 1998[^3] sulla medicina della procreazione,[^4]
 
 ordina:
 
@@ -37,7 +37,7 @@ Ai fini del trattamento di dati personali nel sistema di gestione delle persone,
 - d. disciplina i diritti d’accesso;
 - e. disciplina la conservazione, l’archiviazione e la cancellazione dei dati.
 
-<sup>2</sup> Salvo disposizione contraria della presente ordinanza, è applicabile l’ordinanza GEVER del 30 novembre 2012[^3].
+<sup>2</sup> Salvo disposizione contraria della presente ordinanza, è applicabile l’ordinanza GEVER del 30 novembre 2012[^5].
 
 ###### Art. 2 Autorità responsabile
 
@@ -51,6 +51,12 @@ Il sistema contiene dati rientranti nei seguenti campi d’applicazione:
 - b. dati riferiti ai compiti dell’UFG nei settori del diritto internazionale privato e della procedura civile internazionale, segnatamente per quanto riguarda il rapimento internazionale di minori, le adozioni internazionali, la protezione internazionale dei minori e degli adulti, l’esazione internazionale di prestazioni alimentari, le pratiche di successione internazionali e l’assistenza giudiziaria internazionale in materia civile e commerciale;
 - c. dati riferiti ai compiti dell’UFG nel settore dell’assistenza amministrativa internazionale;
 - d. dati riferiti ai compiti dell’UFG nel settore del diritto pubblico per quanto riguarda le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981.
+
+###### Art. 3a[^6] Registro dei donatori di sperma
+
+<sup>1</sup> Oltre ai campi d’applicazione menzionati nell’articolo 3, il sistema contiene anche il registro dei donatori di sperma secondo il capitolo 2 sezione 1 dell’ordinanza del 4 dicembre 2000[^7] sulla medicina della procreazione, in cui sono conservati i dati dei donatori di sperma.
+
+<sup>2</sup> Il registro dei donatori di sperma sottostà alla legislazione sulla medicina della procreazione, concernente in particolare i diritti di accesso e trattamento, la conservazione dei dati e il rilascio di informazioni.
 
 ###### Art. 4 Scopo del sistema
 
@@ -86,7 +92,7 @@ Il sistema contiene:
 
 ###### Art. 6 Cambio del supporto
 
-L’UFG può disciplinare il cambio del supporto nel regolamento sul trattamento dei dati (art. 7 dell’ordinanza GEVER del 30 nov. 2012[^4]) derogando alle disposizioni della Cancelleria federale di cui all’articolo 10 capoverso 1 dell’ordinanza GEVER.
+L’UFG può disciplinare il cambio del supporto nel regolamento sul trattamento dei dati (art. 7 dell’ordinanza GEVER del 30 nov. 2012[^8]) derogando alle disposizioni della Cancelleria federale di cui all’articolo 10 capoverso 1 dell’ordinanza GEVER.
 
 # Sezione 3: Diritti d’accesso e di trattamento dei servizi dell’UFG
 
@@ -134,7 +140,7 @@ Le seguenti unità organizzative dell’Ufficio federale di polizia possono acce
 
 ###### Art. 11 Servizio delle attività informative della Confederazione
 
-Le unità organizzative del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 21 marzo 1997[^5] sulle misure per la salvaguardia della sicurezza interna possono accedere in linea alle generalità delle persone i cui dati sono trattati dall’UFG nel campo d’applicazione dell’assistenza giudiziaria internazionale in materia penale.
+Le unità organizzative del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 21 marzo 1997[^9] sulle misure per la salvaguardia della sicurezza interna possono accedere in linea alle generalità delle persone i cui dati sono trattati dall’UFG nel campo d’applicazione dell’assistenza giudiziaria internazionale in materia penale.
 
 # Sezione 5: Comunicazione di dati ad altre autorità
 
@@ -160,11 +166,11 @@ Le unità organizzative del Servizio delle attività informative della Confedera
 
 La sicurezza dei dati è retta:
 
-- a. dall’ordinanza del 14 giugno 1993[^6] relativa alla legge federale sulla protezione dei dati;
-- b.[^7] dall’ordinanza del 27 maggio 2020[^8] sui ciber-rischi;
-- c.[^9] ...
+- a. dall’ordinanza del 14 giugno 1993[^10] relativa alla legge federale sulla protezione dei dati;
+- b.[^11] dall’ordinanza del 27 maggio 2020[^12] sui ciber-rischi;
+- c.[^13] ...
 
-<sup>2</sup> In deroga all’articolo 12 capoverso 2 dell’ordinanza GEVER del 30 novembre 2012[^10] i documenti nel sistema non sono criptati; sono tuttavia protetti da accessi non autorizzati mediante misure tecniche.
+<sup>2</sup> In deroga all’articolo 12 capoverso 2 dell’ordinanza GEVER del 30 novembre 2012[^14] i documenti nel sistema non sono criptati; sono tuttavia protetti da accessi non autorizzati mediante misure tecniche.
 
 ###### Art. 15 Verbalizzazione
 
@@ -180,7 +186,7 @@ La sicurezza dei dati è retta:
 
 ###### Art. 17 Statistica
 
-<sup>1</sup> L’utilizzazione dei dati personali rilevati nel sistema per scopi statistici è retto dall’articolo 22 della legge federale del 19 giugno 1992[^11] sulla protezione dei dati.
+<sup>1</sup> L’utilizzazione dei dati personali rilevati nel sistema per scopi statistici è retto dall’articolo 22 della legge federale del 19 giugno 1992[^15] sulla protezione dei dati.
 
 <sup>2</sup> I dati utilizzati e pubblicati per scopi statistici devono essere trattati in modo da rendere impossibile risalire alle persone in questione.
 
@@ -188,7 +194,7 @@ La sicurezza dei dati è retta:
 
 ###### Art. 18 Abrogazione di un altro atto normativo
 
-L’ordinanza PAGIRUS del 16 dicembre 2009[^12] è abrogata.
+L’ordinanza PAGIRUS del 16 dicembre 2009[^16] è abrogata.
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -201,9 +207,13 @@ Sono rilevati elettronicamente nel sistema secondo la presente ordinanza e cance
 - a. tutti i dati disponibili in PAGIRUS in formato elettronico;
 - b. i documenti cartacei necessari per l’ulteriore trattamento di un caso.
 
-<sup>3</sup> I documenti dei dossier PAGIRUS rilevati elettronicamente nel sistema soggiacciono al nuovo diritto. Al rilevamento elettronico di documenti cartacei si applicano in particolare l’articolo 10 dell’ordinanza GEVER del 30 novembre 2012[^13] e le pertinenti disposizioni del regolamento sul trattamento concernenti il cambio di supporto.
+<sup>3</sup> I documenti dei dossier PAGIRUS rilevati elettronicamente nel sistema soggiacciono al nuovo diritto. Al rilevamento elettronico di documenti cartacei si applicano in particolare l’articolo 10 dell’ordinanza GEVER del 30 novembre 2012[^17] e le pertinenti disposizioni del regolamento sul trattamento concernenti il cambio di supporto.
 
 <sup>4</sup> I rimanenti dossier cartacei PAGIRUS con i documenti che ancora contengono continuano a essere assoggettati al diritto anteriore.
+
+###### Art. 19a[^18] Disposizione transitoria della modifica del 2 novembre 2022
+
+I dati contenuti nel precedente registro dei donatori di sperma sono trasferiti nel sistema e successivamente eliminati dal precedente registro.
 
 ###### Art. 20 Entrata in vigore
 
@@ -211,14 +221,19 @@ La presente ordinanza entra in vigore il 1° novembre 2016.
 
 [^1]: RS 172.010
 [^2]: RS 351.1
-[^3]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^4]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^5]: RS 120
-[^6]: RS 235.11
-[^7]: Nuovo testo giusta l’all. n. 16 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^8]: RS 120.73
-[^9]: Abrogata dall’all. n. 16 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^10]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^11]: RS 235.1
-[^12]: [RU 2010 1, 2012 6731 all. n. 5, 2014 3789 I 3]
-[^13]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^3]: RS 810.11
+[^4]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
+[^5]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^6]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
+[^7]: RS 810.112.2
+[^8]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^9]: RS 120
+[^10]: RS 235.11
+[^11]: Nuovo testo giusta l’all. n. 16 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^12]: RS 120.73
+[^13]: Abrogata dall’all. n. 16 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^14]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^15]: RS 235.1
+[^16]: [RU 2010 1, 2012 6731 all. n. 5, 2014 3789 I 3]
+[^17]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^18]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
