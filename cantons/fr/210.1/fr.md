@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/7162/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/7579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application du code civil suisse
 
 (LACC)
 
-du 10.02.2012 (version entrée en vigueur le 01.01.2022)
+du 10.02.2012 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -300,7 +300,11 @@ Décrète:
 
 ###### Art. 34 Immeubles sans maître (CCS 658, 664)
 
-<sup>1</sup> Les immeubles immatriculés comme biens sans maître et ceux qui ont fait l'objet d'une déréliction deviennent la propriété de l'Etat.
+<sup>1</sup> Les immeubles immatriculés comme biens sans maître et ceux qui ont fait l'objet d'une déréliction deviennent la propriété de la commune sur le territoire de laquelle ils se trouvent.
+
+<sup>2</sup> Une fois avisée, la commune décide d'affecter l'immeuble à son patrimoine administratif ou financier.
+
+<sup>3</sup> Le dernier ou la dernière propriétaire de l'immeuble avant la déréliction demeure responsable d'un dommage résultant d'un vice de construction ou d'un défaut d'entretien antérieur à son abandon.
 
 ###### Art. 35 Fouilles (CCS 686)
 
@@ -428,9 +432,9 @@ Décrète:
 
 <sup>2</sup> L'usage en appartient aux propriétaires de ces fonds ou à leurs ayants droit. Toutefois, le ou la propriétaire d'un fonds qui ne peut être commodément exploité que par un chemin rural dont il ou elle n'a pas l'usage est admis-e à utiliser ce chemin, moyennant le paiement d'une indemnité aux ayants droit.
 
-###### Art. 55 Chemins et sentiers publics (CCS 695, 740)
+###### Art. 55 Passages publics (CCS 695, 740)
 
-<sup>1</sup> Les chemins publics de dévestiture et les sentiers publics sont régis par la législation sur les routes.
+<sup>1</sup> Les passages publics sont régis par la législation sur la mobilité.
 
 ###### Art. 56 Sentier privé (CCS 695, 740)
 
@@ -452,7 +456,7 @@ Décrète:
 
 <sup>3</sup> Le voisin ou la voisine a toujours le droit d'élaguer les branches de la haie qui avancent sur son fonds.
 
-<sup>4</sup> La législation sur les routes demeure réservée pour les haies vives qui bordent les routes publiques.
+<sup>4</sup> La législation sur la mobilité demeure réservée pour les haies vives qui bordent les routes publiques.
 
 ###### Art. 59 Clôtures (CCS 697) – En limites
 
@@ -827,6 +831,12 @@ Décrète:
 | 24.06.2020 | Art. 6 al. 6 | introduit | 01.07.2020 | 2020_085 |
 | 24.06.2020 | Art. 6a | introduit | 01.01.2022 | 2020_085 |
 | 24.06.2020 | Art. 6b | introduit | 01.07.2020 | 2020_085 |
+| 05.11.2021 | Art. 34 al. 1 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 34 al. 2 | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 34 al. 3 | introduit | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 55 | titre modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 55 al. 1 | modifié | 01.01.2023 | 2021_147 |
+| 05.11.2021 | Art. 58 al. 4 | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -842,6 +852,12 @@ Décrète:
 | Art. 9a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 14 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 28 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 34 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 34 al. 2 | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 34 al. 3 | introduit | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 55 | titre modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 55 al. 1 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
+| Art. 58 al. 4 | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 
 [^1]: Actuellement: Service de l'exécution des sanctions pénales et de la probation.
 [^2]: Actuellement: Direction de la santé et des affaires sociales.
