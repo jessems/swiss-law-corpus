@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.125"
 title: "Besondere Studienordnung für den Master of Arts in Theater der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/414.263.125-101.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.263.125-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23670"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -357,7 +357,7 @@ Studienort ist grundsätzlich die ZHdK. Die Projektarbeiten und Übungen können
 
 <sup>2</sup> Von den 120 ECTS-Punkten müssen jeweils mindestens 112 ECTS-Punkte an der ZHdK, 8 ECTS-Punkte an den Campus-Partnerschulen erworben werden.
 
-<sup>3</sup> Der Masterstudiengang wird mit dem Titel «Master of Arts ZFH in Theater mit Praxisfeld in [gewähltes Praxisfeld]» abgeschlossen.
+<sup>3</sup> Der Masterstudiengang wird mit dem Titel «Master of Arts ZHdK in Theater mit Praxisfeld in [gewähltes Praxisfeld]» abgeschlossen.[^4]
 
 # H. Besonderes
 
@@ -393,4 +393,5 @@ Diese Studienordnung ersetzt die Besondere Studienordnung für den Master of Art
 
 [^1]: OS 73, 229; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 [^2]: Inkrafttreten: 1. August 2018.
-[^3]: LS 414.262.
+[^3]: Obsolet.
+[^4]: Fassung gemäss B vom 24. August 2022 (OS 77, 575; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
