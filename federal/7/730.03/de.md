@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)"
 short: "EnFV"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20220401-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung der Produktion von Elektrizität<br>aus erneu
 
 (Energieförderungsverordnung, EnFV)
 
-vom 1. November 2017 (Stand am 1. April 2022)
+vom 1. November 2017 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -92,17 +92,26 @@ Als kleine Photovoltaikanlagen gelten:
 
 <sup>2</sup> Sie üben dieses Wahlrecht mit Einreichung des Gesuchs für die eine oder andere Art der Förderung endgültig aus. Vorbehalten bleibt ein Gesuch um Einmalvergütung für kleine Photovoltaikanlagen nach Inbetriebnahme der Anlage (Art. 41).
 
-###### Art. 9 Ausnahmen von derUntergrenze bei Wasserkraftanlagen
+###### Art. 9[^5] Ausnahmen von der Untergrenze bei Wasserkraftanlagen
 
-Nebst den Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind, sind folgende Wasserkraftanlagen von der Untergrenze nach den Artikeln 19 Absatz 4 Buchstabe a und 24 Absatz 1 Buchstabe b Ziffer 2 EnG ausgenommen:
+<sup>1</sup>
+
+Nebst den Wasserkraftanlagen, die mit Trinkwasserversorgungs- oder Abwasseranlagen verbunden sind, sind folgende Wasserkraftanlagen von der Untergrenze nach Artikel 19 Absatz 4 Buchstabe a EnG ausgenommen:
 
 - a. Dotierkraftwerke;
 - b. Anlagen an künstlich geschaffenen Hochwasserentlastungskanälen, Industriekanälen und bestehenden Ausleit- und Unterwasserkanälen, sofern keine neuen Eingriffe in natürliche oder ökologisch wertvolle Gewässer bewirkt werden;
 - c. Nebennutzungsanlagen wie Wässerwasserkraftanlagen, Kraftwerke im Zusammenhang mit Beschneiungsanlagen oder der Nutzung von Tunnelwasser.
 
+<sup>2</sup>
+
+Nebst den Nebennutzungsanlagen nach Artikel 26 Absatz 4 EnG sind folgende Wasserkraftanlagen von der Untergrenze nach Artikel 26 Absatz 1 EnG ausgenommen:
+
+- a. Dotierkraftwerke;
+- b. Anlagen an künstlich geschaffenen Hochwasserentlastungskanälen, Industriekanälen und bestehenden Ausleit- und Unterwasserkanälen, sofern keine neuen Eingriffe in natürliche oder ökologisch wertvolle Gewässer bewirkt werden.
+
 ###### Art. 10 Eigenverbrauch
 
-Für den Eigenverbrauch und den Zusammenschluss zum Eigenverbrauch gelten die Bestimmungen des 4. Kapitels 2. Abschnitt der EnV[^5].
+Für den Eigenverbrauch und den Zusammenschluss zum Eigenverbrauch gelten die Bestimmungen des 4. Kapitels 2. Abschnitt der EnV[^6].
 
 # 2. Kapitel: Einspeisevergütungssystem
 
@@ -110,7 +119,7 @@ Für den Eigenverbrauch und den Zusammenschluss zum Eigenverbrauch gelten die Be
 
 ###### Art. 11 Allgemeine Anforderungen
 
-Die Anschlussbedingungen nach Artikel 10 EnV[^6] sowie die Bestimmung der zu vergütenden Elektrizitätsmenge nach Artikel 11 EnV gelten sinngemäss auch für Betreiber von Anlagen im Einspeisevergütungssystem.
+Die Anschlussbedingungen nach Artikel 10 EnV[^7] sowie die Bestimmung der zu vergütenden Elektrizitätsmenge nach Artikel 11 EnV gelten sinngemäss auch für Betreiber von Anlagen im Einspeisevergütungssystem.
 
 ###### Art. 12 Herkunftsnachweis und ökologischer Mehrwert
 
@@ -130,7 +139,7 @@ Am Einspeisevergütungssystem können nur grosse Photovoltaikanlagen teilnehmen.
 
 <sup>2</sup> Betreiber von Anlagen mit einer Leistung ab 500 kW, die bereits eine Vergütung nach bisherigem Recht erhalten, müssen in die Direktvermarktung wechseln.
 
-<sup>3</sup> Sämtliche Betreiber können jederzeit unter Einhaltung einer Meldefrist von einem Monat auf ein Quartalsende hin in die Direktvermarktung wechseln. Die Rückkehr zur Einspeisung zum Referenz-Marktpreis ist ausgeschlossen.[^7]
+<sup>3</sup> Sämtliche Betreiber können jederzeit unter Einhaltung einer Meldefrist von einem Monat auf ein Quartalsende hin in die Direktvermarktung wechseln. Die Rückkehr zur Einspeisung zum Referenz-Marktpreis ist ausgeschlossen.[^8]
 
 ###### Art. 15 Referenz-Marktpreis
 
@@ -141,7 +150,7 @@ Am Einspeisevergütungssystem können nur grosse Photovoltaikanlagen teilnehmen.
 Der Referenz-Marktpreis für Elektrizität aus den übrigen Technologien entspricht dem Durchschnitt der Preise, die an der Strombörse in folgendem Zeitraum jeweils für den Folgetag für das Marktgebiet Schweiz festgesetzt werden:
 
 - a. für lastganggemessene Anlagen: in einem Monat;
-- b. für nicht lastganggemessene Anlagen: in einem Vierteljahr.[^8]
+- b. für nicht lastganggemessene Anlagen: in einem Vierteljahr.[^9]
 
 <sup>3</sup> Das BFE berechnet und veröffentlicht die Referenz-Marktpreise vierteljährlich.
 
@@ -153,7 +162,7 @@ Der Referenz-Marktpreis für Elektrizität aus den übrigen Technologien entspri
 
 <sup>3</sup> Die Vergütungssätze werden regelmässig überprüft und bei einer wesentlichen Veränderung der Verhältnisse angepasst.
 
-<sup>4</sup> Die Einspeiseprämie reduziert sich bei Betreibern, die nach den Artikeln 10–13 des Mehrwertsteuergesetzes vom 12. Juni 2009[^9] (MWSTG) steuerpflichtig sind, um 7,1495 Prozent.[^10]
+<sup>4</sup> Die Einspeiseprämie reduziert sich bei Betreibern, die nach den Artikeln 10–13 des Mehrwertsteuergesetzes vom 12. Juni 2009[^10] (MWSTG) steuerpflichtig sind, um 7,1495 Prozent.[^11]
 
 ###### Art. 17 Vergütungsdauer und Mindestanforderungen
 
@@ -210,9 +219,9 @@ Die Anlagen auf der Warteliste für die übrigen Erzeugungstechnologien werden i
 
 <sup>2</sup> Die Projektfortschritte und die Inbetriebnahme sowie die je dafür geltenden Fristen sind in den Anhängen 1.1–1.5 festgelegt.
 
-<sup>2bis</sup> Die Fristen für die Projektfortschritte und die Inbetriebnahme stehen für die Dauer von planungs-, konzessions- oder baurechtlichen Rechtsmittelverfahren still.[^11]
+<sup>2bis</sup> Die Fristen für die Projektfortschritte und die Inbetriebnahme stehen für die Dauer von planungs-, konzessions- oder baurechtlichen Rechtsmittelverfahren still.[^12]
 
-<sup>3</sup> Kann die gesuchstellende Person die Fristen für die Projektfortschritte und die Inbetriebnahme aus anderen Gründen, für die sie nicht einzustehen hat, nicht einhalten, so kann die Vollzugsstelle diese auf Gesuch hin um maximal die Dauer der vorgesehenen Frist verlängern. Das Gesuch ist vor Ablauf der jeweiligen Frist schriftlich einzureichen.[^12]
+<sup>3</sup> Kann die gesuchstellende Person die Fristen für die Projektfortschritte und die Inbetriebnahme aus anderen Gründen, für die sie nicht einzustehen hat, nicht einhalten, so kann die Vollzugsstelle diese auf Gesuch hin um maximal die Dauer der vorgesehenen Frist verlängern. Das Gesuch ist vor Ablauf der jeweiligen Frist schriftlich einzureichen.[^13]
 
 <sup>4</sup> Die gesuchstellende Person hat die erreichten Projektfortschritte jeweils innert zwei Wochen schriftlich zu melden.
 
@@ -257,14 +266,14 @@ Die Vollzugsstelle zahlt vierteljährlich aus:
 
 <sup>5</sup> Die Vergütung wird bis und mit dem vollen Monat ausbezahlt, in dem die Vergütungsdauer ausläuft.
 
-<sup>6</sup> Reicht der Betreiber die für die Auszahlungen nach Absatz 1 notwendigen Informationen nicht vollständig und fristgerecht ein oder anerkennt er die vom BFE genehmigten Richtlinien der Bilanzgruppe für erneuerbare Energien nicht, so entfällt der Anspruch auf Vergütung, bis diese Informationen oder die Anerkennung vorliegen.[^13]
+<sup>6</sup> Reicht der Betreiber die für die Auszahlungen nach Absatz 1 notwendigen Informationen nicht vollständig und fristgerecht ein oder anerkennt er die vom BFE genehmigten Richtlinien der Bilanzgruppe für erneuerbare Energien nicht, so entfällt der Anspruch auf Vergütung, bis diese Informationen oder die Anerkennung vorliegen.[^14]
 
 <sup>7</sup>
 
 Bezieht eine Anlage mehr Elektrizität aus dem Netz, als sie einspeist, so stellt die Vollzugsstelle in Rechnung:
 
 - a. Betreibern von Anlagen in der Direktvermarktung: die Einspeiseprämie;
-- b. Betreibern, die die Elektrizität zum Referenz-Marktpreis einspeisen: die Einspeiseprämie und den Referenz-Marktpreis.[^14]
+- b. Betreibern, die die Elektrizität zum Referenz-Marktpreis einspeisen: die Einspeiseprämie und den Referenz-Marktpreis.[^15]
 
 ###### Art. 26 Bewirtschaftungsentgelt
 
@@ -291,7 +300,7 @@ Produzenten in der Direktvermarktung erhalten von der Vollzugsstelle pro kWh vie
 
 <sup>3</sup> Bei Photovoltaikanlagen wird der ursprüngliche Vergütungssatz ab der Inbetriebnahme der Erweiterung oder Erneuerung gekürzt. Der neue Vergütungssatz berechnet sich nach dem nach Leistung gewichteten Mittelwert des bei der ersten Inbetriebnahme massgeblichen Vergütungssatzes und eines Vergütungssatzes von 0 Rp./kWh für die Erweiterung oder Erneuerung.
 
-<sup>4</sup> Eine Photovoltaikanlage ist von dieser Kürzung ausgenommen, wenn sichergestellt wird, dass die vom erweiterten oder erneuerten Anlagenteil produzierte Elektrizität nicht in die Abrechnung der von der ursprünglichen Anlage produzierten Elektrizität im Einspeisevergütungssystem einfliesst.
+<sup>4</sup> …[^16]
 
 <sup>5</sup> Bei Kleinwasserkraft- und Biomasseanlagen wird der ursprüngliche Vergütungssatz ab der Inbetriebnahme der Erweiterung oder Erneuerung anteilsmässig gekürzt. Die Berechnung des neuen Vergütungssatzes richtet sich nach den Anhängen 1.1 und 1.5.
 
@@ -313,7 +322,7 @@ Produzenten in der Direktvermarktung erhalten von der Vollzugsstelle pro kWh vie
 
 Die Vollzugsstelle verfügt den Ausschluss eines Betreibers aus dem Einspeisevergütungssystem, wenn Anspruchsvoraussetzungen oder Mindestanforderungen:
 
-- a.[^15] wiederholt nicht eingehalten werden und die Einspeiseprämie deswegen in drei Kalenderjahren in Folge nicht ausbezahlt wurde (Art. 29 Abs. 1);
+- a.[^17] wiederholt nicht eingehalten werden und die Einspeiseprämie deswegen in drei Kalenderjahren in Folge nicht ausbezahlt wurde (Art. 29 Abs. 1);
 - b. nach Ablauf der Frist nach Artikel 29 Absatz 3 nicht während eines ganzen Kalenderjahres eingehalten worden sind.
 
 <sup>2</sup> Ein Austritt aus dem Einspeisevergütungssystem ist unter Einhaltung einer Kündigungsfrist von drei Monaten auf ein Quartalsende jederzeit möglich.
@@ -326,55 +335,70 @@ Die Vollzugsstelle verfügt den Ausschluss eines Betreibers aus dem Einspeisever
 
 <sup>1</sup> Solange der Betreiber für eine Anlage eine Mehrkostenfinanzierung nach Artikel 73 Absatz 4 EnG oder eine Einspeisevergütung erhält, kann ihm weder eine Einmalvergütung noch ein Investitionsbeitrag zugesprochen werden.
 
-<sup>2</sup> Von diesem Ausschluss ausgenommen sind erhebliche Erweiterungen von Photovoltaikanlagen, wenn sie nach dem 31. Dezember 2017 in Betrieb genommen wurden und die Voraussetzungen nach Artikel 28 Absatz 4 erfüllt sind.[^16]
+<sup>2</sup> …[^18]
 
-###### Art. 32 Bewilligung des früheren Baubeginns
+###### Art. 32[^19] Bewilligung des früheren Baubeginns
 
-Das BFE kann den früheren Baubeginn bei Wasserkraft- und Biomasseanlagen bewilligen, wenn es mit schwerwiegenden Nachteilen verbunden wäre, die Zusicherung dem Grundsatz nach abzuwarten. Die Bewilligung gibt keinen Anspruch auf einen Investitionsbeitrag.
+Das BFE kann den früheren Baubeginn bei Wasserkraft-, Biomasse- und Geothermieanlagen bewilligen, wenn es mit schwerwiegenden Nachteilen verbunden wäre, die Zusicherung dem Grundsatz nach abzuwarten. Die Bewilligung gibt keinen Anspruch auf einen Investitionsbeitrag.
 
-###### Art. 33 Anforderungen an den Betrieb und die Betriebstüchtigkeit der Anlage
+###### Art. 33[^20] Anforderungen an den Betrieb und die Betriebstüchtigkeit der Anlage
 
 <sup>1</sup>
 
 Eine Anlage, für die eine Einmalvergütung oder ein Investitionsbeitrag ausbezahlt wurde, muss ab Inbetriebnahme der Anlage, der Erweiterung oder der Erneuerung während mindestens der folgenden Dauer so gewartet werden, dass ein regulärer Betrieb sichergestellt ist:
 
-- a. 15 Jahre bei Photovoltaikanlagen, KVA und Wasserkraftanlagen;
-- b. 10 Jahre bei Klärgasanlagen und Holzkraftwerken von regionaler Bedeutung.
+- a. 15 Jahre bei Photovoltaikanlagen, KVA, Schlammverbrennungs-, Windenergie- und Wasserkraftanlagen;
+- b. 10 Jahre bei Biogasanlagen, Holzkraftwerken, Klärgas- und Deponiegasanlagen.
 
 <sup>2</sup> Photovoltaikanlagen sind zudem während mindestens 15 Jahren so zu betreiben, dass eine Mindestproduktion, wie sie aufgrund des Standorts und der Ausrichtung zu erwarten ist, nicht unterschritten wird.
 
+<sup>3</sup> Die Betreiber von Photovoltaikanlagen, für die eine Einmalvergütung gemäss Artikel 25 Absatz 3 EnG (hohe Einmalvergütung) gewährt wurde, dürfen während mindestens 15 Jahren ab der Inbetriebnahme der Anlage nicht vom Eigenverbrauch gemäss Artikel 16 EnG Gebrauch machen.
+
 ###### Art. 34 Rückforderung der Einmalvergütung und der Investitionsbeiträge
 
-<sup>1</sup> Für die Rückforderung der Einmalvergütung und der Investitionsbeiträge sind die Artikel 28–30 des Subventionsgesetzes vom 5. Oktober 1990[^17] sinngemäss anwendbar.
+<sup>1</sup> Für die Rückforderung der Einmalvergütung und der Investitionsbeiträge sind die Artikel 28–30 des Subventionsgesetzes vom 5. Oktober 1990[^21] sinngemäss anwendbar.
 
 <sup>2</sup> Die Einmalvergütung oder der Investitionsbeitrag wird insbesondere ganz oder teilweise zurückgefordert, wenn die Anforderungen an den Betrieb und die Betriebstüchtigkeit nach Artikel 33 nicht oder nicht mehr erfüllt sind.
 
 <sup>3</sup> Die Einmalvergütung oder der Investitionsbeitrag wird zudem ganz oder teilweise zurückgefordert, wenn die Bedingungen des Energiemarkts zu einer übermässigen Rentabilität führen.
 
-###### Art. 35[^18] Karenzfrist
+###### Art. 34a[^22] Rückforderung der Investitionsbeiträge für Prospektions- oder Erschliessungsprojekte von Geothermiereservoiren
 
-Die Mindestdauer, während der ein Betreiber für eine Anlage nicht erneut eine Einmalvergütung oder einen Investitionsbeitrag in Anspruch nehmen kann, beträgt:
+<sup>1</sup> Wird ein Prospektions- oder Erschliessungsprojekt für ein Geothermiereservoir anderweitig genutzt und damit ein Gewinn erzielt, so kann das BFE die anteilsmässige oder vollständige Rückzahlung der ausbezahlten Investitionsbeiträge verfügen.
 
-- a. 15 Jahre bei KVA;
-- b. 10 Jahre bei Klärgasanlagen und Holzkraftwerken von regionaler Bedeutung.
+<sup>2</sup>
+
+Das BFE ist vor einer anderweitigen Nutzung oder einer Veräusserung zu informieren über:
+
+- a. die geplante Art der Nutzung;
+- b. die Eigentumsverhältnisse und die Trägerschaft;
+- c. allfällige Gewinne und deren Umfang.
+
+###### Art. 35[^23] Karenzfrist
+
+Wurde für die Erstellung einer neuen Photovoltaikanlage oder für die erhebliche Erweiterung einer Photovoltaikanlage eine hohe Einmalvergütung gewährt, so kann frühestens ein Jahr nach Inbetriebnahme dieser Anlage oder Erweiterung eine weitere Photovoltaikanlage ohne Eigenverbrauch oder eine erhebliche Erweiterung einer solchen Anlage auf demselben Grundstück in Betrieb genommen werden und für diese eine hohe Einmalvergütung beantragt werden.
 
 # 4. Kapitel: Einmalvergütung für Photovoltaikanlagen
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 36 Mindestgrösse und Leistungsobergrenze für die Ausrichtung einer Einmalvergütung
+###### Art. 36[^24] Mindestgrösse für die Ausrichtung einer Einmalvergütung
 
-Eine Einmalvergütung wird für Photovoltaikanlagen mit einer Leistung von mindestens 2 kW bis höchstens 50 MW ausgerichtet.
+Eine Einmalvergütung wird für Photovoltaikanlagen mit einer Leistung von mindestens 2 kW ausgerichtet.
 
 ###### Art. 37 Erheblichkeit der Erweiterung oder Erneuerung einer Anlage
 
 Die Erweiterung oder Erneuerung einer Anlage ist erheblich, wenn die Leistung der Anlage durch die Erweiterung oder die Erneuerung um mindestens 2 kW gesteigert wird.
 
-###### Art. 38 Berechnung der Einmalvergütung und Anpassung der Ansätze
+###### Art. 38 Berechnung der Einmalvergütung und Ansätze [^25]
 
 <sup>1</sup> Die Einmalvergütung setzt sich aus einem Grund- und einem Leistungsbeitrag zusammen.
 
-<sup>1bis</sup> Für integrierte Anlagen mit einem Neigungswinkel von mindestens 75 Grad, die ab dem 1. Januar 2022 in Betrieb genommen wurden, wird der Leistungsbeitrag um einen Bonus erhöht.[^19]
+<sup>1bis</sup> Für integrierte Anlagen mit einem Neigungswinkel von mindestens 75 Grad, die ab dem 1. Januar 2022 in Betrieb genommen wurden, wird der Leistungsbeitrag um einen Bonus erhöht.[^26]
+
+<sup>1ter</sup> Für angebaute oder freistehende Anlagen mit einem Neigungswinkel von mindestens 75 Grad, die ab dem 1. Januar 2023 in Betrieb genommen wurden, wird der Leistungsbeitrag um einen Bonus erhöht.[^27]
+
+<sup>1quater</sup> Für Photovoltaikanlagen ausserhalb der Bauzonen, die nicht an ein Gebäude angebaut oder in ein Gebäude integriert wurden, wird der Leistungsbeitrag um einen Bonus erhöht, sofern sie eine Leistung von mindestens 150 kW aufweisen und auf einer Höhe von mindestens 1500 m ü. M. installiert wurden.[^28]
 
 <sup>2</sup> Die Ansätze sind im Anhang 2.1 festgelegt. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) überprüft sie jährlich. Bei einer wesentlichen Veränderung der Verhältnisse stellt es dem Bundesrat Antrag auf deren Anpassung.
 
@@ -386,11 +410,23 @@ Die Erweiterung oder Erneuerung einer Anlage ist erheblich, wenn die Leistung de
 
 <sup>6</sup> Besteht eine Anlage aus mehreren Modulfeldern, die verschiedenen Kategorien nach Artikel 6 angehören, so berechnet sich der Grundbeitrag nach dem nach Leistung gewichteten Mittelwert der Ansätze und der Leistungsbeitrag entsprechend den Anteilen der Leistung pro Kategorie.
 
+###### Art. 38a[^29] Festsetzung der Einmalvergütung durch Auktionen
+
+<sup>1</sup> Für Projekte zur Erstellung neuer Photovoltaikanlagen ohne Eigenverbrauch ab einer Leistung von 150 kW wird die Höhe der Einmalvergütung durch Auktionen bestimmt.
+
+<sup>2</sup> Für Photovoltaikanlagen, die ausserhalb von Bauzonen erstellt werden sollen und die gewisse zusätzliche Kriterien erfüllen, können separate Spezialauktionen durchgeführt werden.
+
+<sup>3</sup> Die mittels Auktionen bestimmte Einmalvergütung besteht aus einem Leistungsbeitrag pro Kilowatt installierte Leistung.
+
+<sup>4</sup> Weist eine Anlage einen Neigungswinkel von mindestens 75 Grad auf, so wird zusätzlich zum Ansatz, der im Gebot angegeben wurde, der Neigungswinkelbonus gemäss Artikel 38 Absatz 1<sup>bis</sup> oder 1<sup>ter</sup> gewährt.
+
+<sup>5</sup> Erfüllt eine Anlage die Voraussetzungen gemäss Artikel 38 Absatz 1<sup>quater</sup>, so wird zusätzlich zum Ansatz, der im Gebot angegeben wurde, der Höhenbonus gewährt.
+
 ## 2. Abschnitt: Reihenfolge der Berücksichtigung und Warteliste
 
 ###### Art. 39 Reihenfolge der Berücksichtigung
 
-<sup>1</sup> Massgebend für die Berücksichtigung eines Projekts ist das Einreichedatum des Gesuchs.
+<sup>1</sup> Massgebend für die Berücksichtigung eines Gesuchs ist das Einreichedatum.[^30]
 
 <sup>2</sup> Können nicht alle am gleichen Tag eingereichten Gesuche berücksichtigt werden, so werden die Projekte mit der grössten zusätzlichen Leistung zuerst berücksichtigt.
 
@@ -430,7 +466,7 @@ Erfüllt die Anlage die Anspruchsvoraussetzungen und stehen Mittel zur Berücksi
 
 <sup>3</sup> Ändert sich nach Gesuchseinreichung die Kategorie oder die Leistung der projektierten Anlage, so hat die gesuchstellende Person dies der Vollzugsstelle umgehend mitzuteilen.
 
-###### Art. 44[^20] Zusicherung dem Grundsatz nach
+###### Art. 44[^31] Zusicherung dem Grundsatz nach
 
 Sind die Anspruchsvoraussetzungen voraussichtlich erfüllt und stehen genügend Mittel zur Verfügung, so sichert die Vollzugsstelle die Einmalvergütung mit einer Verfügung dem Grundsatz nach zu.
 
@@ -441,7 +477,7 @@ Sind die Anspruchsvoraussetzungen voraussichtlich erfüllt und stehen genügend 
 Die Anlage ist spätestens in Betrieb zu nehmen:
 
 - a. 12 Monate nach der Zusicherung nach Artikel 44;
-- b. 6 Jahre nach der Zusicherung nach Artikel 44, wenn für die Erstellung der Anlage die raumplanerischen Grundlagen geändert werden müssen.[^21]
+- b. 6 Jahre nach der Zusicherung nach Artikel 44, wenn für die Erstellung der Anlage die raumplanerischen Grundlagen geändert werden müssen.[^32]
 
 <sup>2</sup> Die Inbetriebnahme ist der Vollzugsstelle spätestens drei Monate ab der Inbetriebnahme zu melden.
 
@@ -451,7 +487,7 @@ Die Anlage ist spätestens in Betrieb zu nehmen:
 
 ###### Art. 46 Entscheid
 
-<sup>1</sup> Erfüllt die Anlage auch nach der Inbetriebnahme die Anspruchsvoraussetzungen, so setzt die Vollzugsstelle nach Erhalt der vollständigen Inbetriebnahmemeldung anhand der im Rahmen des Herkunftsnachweiswesens beglaubigten Anlagedaten die Höhe der Einmalvergütung fest.[^22]
+<sup>1</sup> Erfüllt die Anlage auch nach der Inbetriebnahme die Anspruchsvoraussetzungen, so setzt die Vollzugsstelle nach Erhalt der vollständigen Inbetriebnahmemeldung anhand der im Rahmen des Herkunftsnachweiswesens beglaubigten Anlagedaten die Höhe der Einmalvergütung fest.[^33]
 
 <sup>2</sup> Hat eine gesuchstellende Person ihre Anlage, für die Mittel zur Verfügung stehen, in Betrieb genommen, bevor ihr die Einmalvergütung dem Grundsatz nach zugesichert wurde, so erlässt die Vollzugsstelle direkt eine Verfügung nach Absatz 1, wenn die betreffende Person die vollständige Inbetriebnahmemeldung eingereicht hat.
 
@@ -465,6 +501,96 @@ Die Vollzugsstelle widerruft die Zusicherung nach Artikel 44 und weist das Gesuc
 
 <sup>4</sup> Sie kann die Zusicherung nach Artikel 44 auch widerrufen, wenn ihr die Inbetriebnahme nicht spätestens drei Monate ab der Inbetriebnahme gemeldet wird.
 
+## 5. Abschnitt:[^34] Auktionen für die Einmalvergütung
+
+###### Art. 46a Zuständigkeiten
+
+<sup>1</sup> Das BFE legt je Auktionsrunde die Höhe des Auktionsvolumens und den zulässigen Gebotshöchstwert fest.
+
+<sup>2</sup> Es legt zudem fest, welche zusätzlichen Kriterien eine Anlage erfüllen muss, um an einer Spezialauktion (Art. 38*a*Abs. 2) teilnehmen zu können.
+
+<sup>3</sup> Die Vollzugsstelle führt die Auktionsverfahren durch.
+
+###### Art. 46b Teilnahmevoraussetzungen
+
+<sup>1</sup> Mit dem Bau der Anlage darf nicht vor dem Zuschlag begonnen werden.
+
+<sup>2</sup> Pro Grundstück und Auktionsrunde darf nur ein Gebot abgegeben werden.
+
+###### Art. 46c Auktionsverfahren
+
+<sup>1</sup> Die Vollzugsstelle gibt die Auktionsbedingungen sowie die mit dem Gebot einzureichenden Angaben und Unterlagen in der Ausschreibung bekannt.
+
+<sup>2</sup>
+
+Sie erteilt für diejenigen Gebote einen Zuschlag:
+
+- a. die die Teilnahmevoraussetzungen erfüllen;
+- b. die den günstigsten Ansatz pro Kilowatt Leistung aufweisen;
+- c. die innerhalb des ausgeschriebenen Auktionsvolumens Platz finden; und
+- d. für die innerhalb der von der Vollzugsstelle vorgegebenen Frist eine Sicherheit in der Höhe von 10 Prozent dessen, was die Einmalvergütung für die gesamte gebotene Leistung betragen würde, hinterlegt wird.
+
+<sup>3</sup> Unterschreitet die gesamte Leistung der Gebote, die die Teilnahmevoraussetzungen erfüllen, das ausgeschriebene Auktionsvolumen, so wird das Auktionsvolumen nachträglich automatisch auf 90 Prozent dieser angebotenen Leistung gekürzt.
+
+###### Art. 46d Inbetriebnahmefrist und Inbetriebnahmemeldung
+
+<sup>1</sup> Die Anlage ist spätestens 18 Monate, nachdem die Zuschlagserteilung in Rechtskraft erwächst, in Betrieb zu nehmen.
+
+<sup>2</sup> Die Inbetriebnahme ist der Vollzugsstelle spätestens drei Monate ab der Inbetriebnahme zu melden.
+
+<sup>3</sup> Die Inbetriebnahmemeldung hat die Angaben und Unterlagen nach Anhang 2.1 Ziffer 4.2 zu enthalten.
+
+<sup>4</sup> Kann die Frist für die Inbetriebnahme aus Gründen, für die der Antragsteller nicht einzustehen hat, nicht eingehalten werden, so kann die Vollzugsstelle diese auf Gesuch hin erstrecken. Das Gesuch ist vor Ablauf der Frist einzureichen.
+
+###### Art. 46e Definitive Höhe der Einmalvergütung
+
+<sup>1</sup> Die definitive Höhe der Einmalvergütung berechnet sich anhand der im Rahmen des Herkunftsnachweiswesens beglaubigten Anlagedaten und des abgegebenen Gebots.
+
+<sup>2</sup> Ist die Leistung der Anlage grösser als im Gebot angegeben, so wird die Einmalvergütung nur für die im Gebot angegebene Leistung entrichtet.
+
+<sup>3</sup>
+
+Ist die Leistung der Anlage kleiner als im Gebot angegeben, so wird:
+
+- a. die Einmalvergütung nur für die tatsächlich installierte Leistung entrichtet;
+- b. die hinterlegte Sicherheit entsprechend der Abweichung vom Gebot anteilsmässig einbehalten, wenn die tatsächlich installierte Leistung weniger als 90 Prozent der angebotenen Leistung beträgt.
+
+###### Art. 46f Widerruf des Zuschlags und Sanktion
+
+<sup>1</sup>
+
+Die Vollzugsstelle widerruft den Zuschlag und behält die hinterlegte Sicherheitsleistung als Sanktion zugunsten des Netzzuschlagsfonds ein, wenn:
+
+- a. nach der Inbetriebnahme nicht alle Anspruchsvoraussetzungen erfüllt sind;
+- b. die Inbetriebnahme nicht fristgerecht erfolgt;
+- c. der Standort der Anlage nicht dem im Gebot angegebenen Standort entspricht.
+
+<sup>2</sup> Die Vollzugsstelle kann die hinterlegte Sicherheitsleistung als Sanktion ganz oder teilweise zugunsten des Netzzuschlagsfonds einbehalten, wenn die Inbetriebnahmemeldung nicht spätestens drei Monate ab der Inbetriebnahme erfolgt.
+
+###### Art. 46g Auszahlung der Einmalvergütung und Rückzahlung der Sicherheitsleistung
+
+<sup>1</sup> Die Einmalvergütung wird spätestens drei Monate nach Erhalt der vollständigen Inbetriebnahmemeldung ausbezahlt.
+
+<sup>2</sup> Die hinterlegte Sicherheit wird zusammen mit der Einmalvergütung zurückbezahlt, soweit sie nicht gestützt auf Art. 46*e* oder 46*f* ganz oder teilweise einbehalten wird.
+
+###### Art. 46h Publikation zu den Auktionen
+
+Zu den Auktionen für die Einmalvergütung publiziert die Vollzugsstelle folgende Angaben:
+
+- a. den Gebotstermin;
+- b. den Preismechanismus;
+- c. die Anzahl der eingereichten Gebote;
+- d. die eingereichte Gebotsmenge in kW;
+- e. die Anzahl der Zuschläge;
+- f. die Anzahl der ausgeschlossenen Gebote;
+- g. die Gebotsmenge der ausgeschlossenen Gebote in kW;
+- h. den zulässigen Gebotshöchstwert in Franken pro kW;
+- i. den niedrigsten Gebotswert in Franken pro kW;
+- j. den höchsten Gebotswert in Franken pro kW;
+- k. den durchschnittlichen, mengengewichteten Zuschlagswert in Franken pro kW;
+- l. den niedrigsten Gebotswert, für den ein Zuschlag erteilt wurde, in Franken pro kW;
+- m. den höchsten Gebotswert, für den ein Zuschlag erteilt wurde, in Franken pro kW.
+
 # 5. Kapitel: Investitionsbeitrag für Wasserkraftanlagen
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
@@ -475,10 +601,10 @@ Die Vollzugsstelle widerruft die Zusicherung nach Artikel 44 und weist das Gesuc
 
 Die Erweiterung einer Anlage ist erheblich, wenn durch bauliche Massnahmen:
 
-- a.[^23] die Ausbauwassermenge aus dem bereits genutzten Gewässer um mindestens 20 Prozent erhöht wird und die erweiterte Anlage über einen Speicher verfügt, mit dessen Inhalt während sechs Volllaststunden Elektrizität produziert werden kann;
+- a.[^35] die Ausbauwassermenge aus dem bereits genutzten Gewässer um mindestens 20 Prozent erhöht wird und die erweiterte Anlage über einen Speicher verfügt, mit dessen Inhalt während sechs Volllaststunden Elektrizität produziert werden kann;
 - b. die mittlere Bruttofallhöhe um mindestens 10 Prozent erhöht wird;
 - c. zusätzliches Wasser im Umfang von mindestens 10 Prozent des Durchschnitts der in den letzten fünf vollen Betriebsjahren vor der Inbetriebnahme der Erweiterung genutzten Jahreswassermenge genutzt wird;
-- d.[^24] das nutzbare Speichervolumen sowohl um mindestens 15 Prozent als auch um 150 000 Kubikmeter vergrössert wird; oder
+- d.[^36] das nutzbare Speichervolumen sowohl um mindestens 15 Prozent als auch um 150 000 Kubikmeter vergrössert wird; oder
 - e. die durchschnittliche jährliche Nettoproduktion gegenüber dem Durchschnitt der letzten fünf vollen Betriebsjahre vor der Einreichung des Gesuchs um einen Investitionsbeitrag um mindestens 20 Prozent oder 30 GWh gesteigert wird.
 
 <sup>2</sup>
@@ -486,36 +612,37 @@ Die Erweiterung einer Anlage ist erheblich, wenn durch bauliche Massnahmen:
 Die Erneuerung einer Anlage ist erheblich, wenn:
 
 - a. mindestens eine Hauptkomponente wie Wasserfassung, Zubringerpumpen, Wehr, Speicher, Druckleitung, Maschinen oder elektromechanische Ausrüstung der Anlage ersetzt oder totalsaniert wird; und
-- b. die Investition im Verhältnis zur durchschnittlich in einem Jahr der letzten fünf vollen Betriebsjahre erzielten Nettoproduktion mindestens 7 Rp./kWh beträgt.
+- b.[^37] die Investition im Verhältnis zur Nettoproduktion, die innerhalb der letzten fünf vollen Betriebsjahre durchschnittlich in einem Jahr erzielt wurde, mindestens 14 Rp./kWh beträgt.
 
-###### Art. 48 Ansätze
+###### Art. 48[^38] Ansätze
 
-<sup>1</sup> Das BFE setzt den Investitionsbeitrag für jede Anlage individuell nach Artikel 29 Absatz 2 EnG fest.
+<sup>1</sup> Für Neuanlagen und erhebliche Erweiterungen beträgt der Investitionsbeitrag 50 Prozent der anrechenbaren Investitionskosten.
 
 <sup>2</sup>
 
-Bei Anlagen mit einer Leistung von höchstens 10 MW beträgt der Investitionsbeitrag höchstens:
+In den folgenden Fällen beträgt der Investitionsbeitrag 60 Prozent der anrechenbaren Investitionskosten:
 
-- a. 60 Prozent der anrechenbaren Investitionskosten für erhebliche Erweiterungen;
-- b. 40 Prozent der anrechenbaren Investitionskosten für erhebliche Erneuerungen.
+- a. für Neuanlagen und erhebliche Erweiterungen die unter ein Erheblichkeitskriterium gemäss Artikel 47 Absatz 1 Buchstaben a–c und e fallen, sofern mindestens 50 Prozent der zusätzlichen Produktion im Winterhalbjahr anfallen und diese Winterproduktion mindestens 5 GWh beträgt;
+- b. für erhebliche Erweiterungen, die unter das Erheblichkeitskriterium von Artikel 47 Absatz 1 Buchstabe d fallen.
 
 <sup>3</sup>
 
-Bei Anlagen mit einer Leistung von mehr als 10 MW beträgt der Investitionsbeitrag höchstens:
+Für erhebliche Erneuerungen beträgt der Investitionsbeitrag:
 
-- a. 35 Prozent der anrechenbaren Investitionskosten für Neuanlagen und erhebliche Erweiterungen;
-- b. 20 Prozent der anrechenbaren Investitionskosten für erhebliche Erneuerungen;
-- c.[^25] 40 Prozent der anrechenbaren Investitionskosten für Neuanlagen und erhebliche Erweiterungen, die aufgrund baulicher Massnahmen zur Speicherung einer zusätzlichen Energiemenge von mindestens 10 GWh führen können.
+- a. 40 Prozent der anrechenbaren Investitionskosten: für Anlagen, deren Leistung weniger als 1 MW beträgt;
+- b. 20 Prozent der anrechenbaren Investitionskosten: für Anlagen, deren Leistung mehr als 10 MW beträgt.
 
-<sup>4</sup> Das UVEK überprüft die Ansätze mindestens alle fünf Jahre. Bei einer wesentlichen Veränderung der Verhältnisse stellt es dem Bundesrat Antrag auf Anpassung der Ansätze.
+<sup>4</sup> Die Ansätze nach Absatz 3 werden bei Anlagen mit einer Leistung ab 1 MW und bis 10 MW linear gekürzt.
 
-<sup>5</sup> Bei Grenzwasserkraftanlagen wird der berechnete Investitionsbeitrag um den nicht-schweizerischen Hoheitsanteil gekürzt.
+<sup>5</sup> Bei erheblichen Erweiterungen und Erneuerungen ist die Leistung nach der Erweiterung oder Erneuerung massgebend.
+
+<sup>6</sup> Bei Grenzwasserkraftanlagen wird der berechnete Investitionsbeitrag um den nicht-schweizerischen Hoheitsanteil gekürzt.
 
 ## 2. Abschnitt: Reihenfolge der Berücksichtigung von Wasserkraftanlagen mit einer Leistung von höchstens 10 MW und Warteliste
 
 ###### Art. 49 Reihenfolge der Berücksichtigung
 
-<sup>1</sup> Massgebend für die Berücksichtigung eines Projekts, mit dem eine Wasserkraftanlage mit einer Leistung von höchstens 10 MW erheblich erweitert oder erneuert werden soll, ist das Einreichedatum des Gesuchs.
+<sup>1</sup> Massgebend für die Berücksichtigung eines Projekts, mit dem eine Wasserkraftanlage mit einer Leistung von höchstens 10 MW erstellt, erheblich erweitert oder erneuert werden soll, ist das Einreichedatum des Gesuchs.[^39]
 
 <sup>2</sup> Können nicht alle am gleichen Tag eingereichten Gesuche berücksichtigt werden, so werden die Projekte zuerst berücksichtigt, die die grösste Mehrproduktion im Verhältnis zum Investitionsbeitrag aufweisen.
 
@@ -531,15 +658,15 @@ Bei Anlagen mit einer Leistung von mehr als 10 MW beträgt der Investitionsbeitr
 
 ###### Art. 51 Zur Verfügung stehende Mittel
 
-<sup>1</sup> Die Mittel, die für Investitionsbeiträge für Wasserkraftanlagen mit einer Leistung von mehr als 10 MW verwendet werden können (Art. 36 Abs. 2 EnV[^26]), werden im Zweijahresrhythmus zugeteilt.
+<sup>1</sup> Die Mittel, die für Investitionsbeiträge für Wasserkraftanlagen mit einer Leistung von mehr als 10 MW verwendet werden können (Art. 36 Abs. 2 EnV[^40]), werden im Zweijahresrhythmus zugeteilt.
 
-<sup>2</sup> Die Zweijahresperiode beginnt am 1. Januar des Jahres, in das ein Stichtag fällt. Die Stichtage sind der 30. Juni 2018, der 31. August 2020, der 31. August 2022, der 30. Juni 2024, der 30. Juni 2026, der 30. Juni 2028 und der 30. Juni 2030.[^27]
+<sup>2</sup> Die Zweijahresperiode beginnt am 1. Januar des Jahres, in das ein Stichtag fällt. Die Stichtage sind der 30. Juni 2018, der 31. August 2020, der 31. August 2022, der 30. Juni 2024, der 30. Juni 2026, der 30. Juni 2028 und der 30. Juni 2030.[^41]
 
 <sup>3</sup> Können alle bis zu einem Stichtag eingereichten Gesuche berücksichtigt werden und stehen danach noch Mittel zur Verfügung, so können auch später eingereichte Gesuche laufend berücksichtigt werden, bis die Mittel für diese zwei Jahre ausgeschöpft sind.
 
 ###### Art. 52 Reihenfolge der Berücksichtigung
 
-<sup>1</sup> Können nicht alle bis zu einem Stichtag eingereichten Gesuche berücksichtigt werden, so werden die Projekte zur Realisierung einer Neuanlage oder einer Erweiterung zuerst berücksichtigt, die die grösste Mehrproduktion im Verhältnis zum Investitionsbeitrag aufweisen. Bei Projekten, die durch bauliche Massnahmen zur Speicherung einer zusätzlichen Menge Energie führen können, wird diese Energiemenge zur Mehrproduktion dazugerechnet.[^28]
+<sup>1</sup> Können nicht alle bis zu einem Stichtag eingereichten Gesuche berücksichtigt werden, so werden die Projekte zur Realisierung einer Neuanlage oder einer Erweiterung zuerst berücksichtigt, die die grösste Mehrproduktion im Verhältnis zum Investitionsbeitrag aufweisen. Bei Projekten, die durch bauliche Massnahmen zur Speicherung einer zusätzlichen Menge Energie führen können, wird diese Energiemenge zur Mehrproduktion dazugerechnet.[^42]
 
 <sup>2</sup> Berücksichtigt werden alle Gesuche, die vollständig mit den für die Zweijahresperiode zur Verfügung stehenden Mitteln finanziert werden können.
 
@@ -567,7 +694,7 @@ Bei Anlagen mit einer Leistung von mehr als 10 MW beträgt der Investitionsbeitr
 
 Ergibt die Prüfung des Gesuchs, dass die Anspruchsvoraussetzungen erfüllt sind, und stehen Mittel zur Berücksichtigung des Gesuchs zur Verfügung, so sichert das BFE den Investitionsbeitrag dem Grundsatz nach zu und setzt Folgendes fest:
 
-- a. die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten unter Berücksichtigung der zu erwartenden nicht amortisierbaren Mehrkosten;
+- a.[^43] die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten;
 - b. den Höchstbetrag, den der Investitionsbeitrag nicht überschreiten darf;
 - c. bis wann spätestens mit dem Bau zu beginnen ist;
 - d. den Zahlungsplan gemäss Artikel 60;
@@ -607,15 +734,9 @@ Das BFE kann die Fristen für die Inbetriebnahme und für das Einreichen der Bau
 
 Nach dem fünften vollen Betriebsjahr ist dem BFE die jährliche Nettoproduktion seit der Inbetriebnahme zu melden.
 
-###### Art. 59 Definitive Festsetzung des Investitionsbeitrags
+###### Art. 59[^44] Definitive Festsetzung des Investitionsbeitrags
 
-<sup>1</sup> Sobald die Bauabschlussmeldung und die Meldung der Nettoproduktion vorliegen, prüft das BFE, ob auch zu diesem Zeitpunkt noch sämtliche Anspruchsvoraussetzungen erfüllt sind.
-
-<sup>2</sup> Die nicht amortisierbaren Mehrkosten werden aufgrund der definitiven anrechenbaren Investitionskosten, der aktuellen Kosten für Wasserzinsen und der gemeldeten durchschnittlichen jährlichen Nettoproduktion neu berechnet.
-
-<sup>3</sup> Gestützt auf das Ergebnis der Prüfung nach Absatz 1 und die Berechnung nach Absatz 2 wird die definitive Höhe des Investitionsbeitrags festgesetzt.
-
-<sup>4</sup> Ist die durchschnittliche jährliche Nettoproduktion kleiner als die im Gesuch ausgewiesene Produktion beziehungsweise Mehrproduktion, so kann der Investitionsbeitrag angemessen gekürzt werden.
+Sind die Anspruchsvoraussetzungen zum Zeitpunkt der Meldung der Nettoproduktion noch erfüllt, so setzt das BFE den Investitionsbeitrag anhand der tatsächlich angefallenen Investitionskosten definitiv fest.
 
 ###### Art. 60 Gestaffelte Auszahlung des Investitionsbeitrags
 
@@ -644,69 +765,44 @@ Für die Berechnung des Investitionsbeitrags sind insbesondere die Erstellungs-,
 
 <sup>3</sup> Eigenleistungen des Betreibers wie eigene Planungs- oder Bauleistungen sind nur anrechenbar, wenn sie üblich sind und mittels detailliertem Arbeitsrapport nachgewiesen werden können.
 
-###### Art. 62[^29] Nicht anrechenbare Kosten
+<sup>4</sup> Werden während der Konzessionsdauer Investitionen in die Erneuerung, die Erweiterung oder den Ersatz einer bestehenden Anlage getätigt und ist die verbleibende Konzessionsrestdauer der Anlage kleiner als die mittlere, investitionsgewichtete Nutzungsdauer der massgebenden Anlageteile, so sind die anrechenbaren Investitionskosten im Verhältnis der Konzessionsrestdauer zur investitionsgewichteten Nutzungsdauer mit einem jährlichen Diskontierungssatz in der Höhe des kalkulatorischen Zinssatzes zu berücksichtigen. Dies gilt nicht, wenn eine Vereinbarung über eine Restwertentschädigung vorliegt, die einen allfälligen Investitionsbeitrag angemessen berücksichtigt.[^45]
+
+###### Art. 62[^46] Nicht anrechenbare Kosten
 
 <sup>1</sup>
 
 Nicht anrechenbar sind insbesondere Kosten:
 
 - a. die im Zusammenhang mit Anlagenteilen entstehen, die dem Umwälzbetrieb dienen;
-- b. die anderweitig vergütet werden, namentlich die Kosten für Massnahmen nach Artikel 83*a* des Gewässerschutzgesetzes vom 24. Januar 1991[^30] (GSchG) und Artikel 10 des Bundesgesetzes vom 21. Juni 1991[^31] über die Fischerei (BGF).
+- b. die anderweitig vergütet werden, namentlich die Kosten für Massnahmen nach Artikel 83*a* des Gewässerschutzgesetzes vom 24. Januar 1991[^47] (GSchG) und Artikel 10 des Bundesgesetzes vom 21. Juni 1991[^48] über die Fischerei (BGF).
 
 <sup>2</sup> Dient ein Anlagenteil nicht ausschliesslich dem Umwälzbetrieb, so können nur die Kosten nicht angerechnet werden, die auf den Umwälzbetrieb entfallen.
 
-###### Art. 63 Nicht amortisierbare Mehrkosten
+###### Art. 63[^49] Berechnung der ungedeckten Kosten und des Investitionsbeitrags im Einzelfall
 
-<sup>1</sup> Die nicht amortisierbaren Mehrkosten gemäss Artikel 29 Absatz 2 EnG entsprechen dem Nettobarwert aller anrechenbaren Geldabflüsse und aller anzurechnenden Geldzuflüsse.
+<sup>1</sup> Gibt es Anhaltspunkte, dass bei einer Anlage keine ungedeckten Kosten (Art. 29 Abs. 3 Bst. b<sup>bis</sup> EnG) vorliegen, so ist gemäss Anhang 4 zu berechnen, ob ungedeckte Kosten vorliegen.
 
-<sup>2</sup> Die anrechenbaren Geldabflüsse und anzurechnenden Geldzuflüsse sind mit dem kalkulatorischen Zinssatz gemäss Artikel 66 zu diskontieren.
+<sup>2</sup> Übersteigt der Investitionsbeitrag die ungedeckten Kosten, so wird er entsprechend gekürzt.
 
-<sup>3</sup> Bei Erweiterungen sind die aus der Erweiterung resultierenden Geldzuflüsse massgebend, die in- und ausserhalb der Anlage erzielt werden können.[^32]
-
-<sup>4</sup> Bei Erneuerungen sind die Geldzuflüsse aus der gesamten Nettoproduktion der erneuerten Anlage sowie die weiteren Geldzuflüsse, die aufgrund der Erneuerung ausserhalb der Anlage erzielt werden können, massgebend.[^33]
-
-<sup>4bis</sup> Bei Anlagen mit einem Anteil Umwälzbetrieb sind die Geldab- und die Geldzuflüsse aus dem Umwälzbetrieb nicht zu berücksichtigen.[^34]
-
-<sup>5</sup> Das BFE stellt die nötigen Grundlagen und Formulare für die Berechnung der nicht amortisierbaren Mehrkosten zur Verfügung. Darunter insbesondere ein auf stündlicher Basis erstelltes und jährlich aktualisiertes Preisszenario.
-
-###### Art. 64 Anrechenbare Geldabflüsse
-
-<sup>1</sup>
-
-Die anrechenbaren Geldabflüsse setzen sich zusammen aus den:
-
-- a. anrechenbaren Investitionskosten;
-- b. Kosten für den Anlagenbetrieb, den Unterhalt sowie den übrigen Betriebskosten;
-- c. Ersatzinvestitionen;
-- d. weiteren Kosten, insbesondere den Kosten für die Energie, die allfällige Zubringerpumpen benötigen, zu Marktpreisen und den Kosten für den Einstauersatz;
-- e. Kosten für Wasserzinsen entsprechend den jeweils geltenden gesetzlichen Regelungen;
-- f. direkten Steuern.
-
-<sup>2</sup> Sie sind über die verbleibende Konzessionsdauer zu berücksichtigen.
-
-<sup>3</sup> Die Kosten nach Absatz 1 Buchstabe b werden maximal mit jährlich 2 Prozent der Investitionskosten angerechnet.[^35]
-
-###### Art. 65 Anzurechnende Geldzuflüsse
-
-<sup>1</sup> Die anzurechnenden Geldzuflüsse berechnen sich gestützt auf ein wirtschaftlich optimiertes stündliches Profil für die Nettoproduktion über die verbleibende Konzessionsdauer und das vom BFE erstellte Preisszenario. Investitionen werden über die Nutzungsdauern gemäss Anhang 2.2 linear abgeschrieben und allfällige Restwerte werden am Ende der Konzessionsdauer als Geldzuflüsse berücksichtigt.
-
-<sup>2</sup> Für Anlagen mit einer Leistung von höchstens 10 MW können Standardproduktionsprofile verwendet werden.
-
-###### Art. 66 Kalkulatorischer Zinssatz
-
-Der kalkulatorische Zinssatz entspricht dem durchschnittlichen Kapitalkostensatz. Die Berechnung und die Bekanntgabe richten sich unter Vorbehalt der in Anhang 3 genannten Abweichungen nach Artikel 13 Absätze 3 Buchstabe b und 3<sup>bis</sup> in Verbindung mit Anhang 1 der Stromversorgungsverordnung vom 14. März 2008[^36] (StromVV).
+###### Art. 64–66[^50]
 
 # 6. Kapitel: Investitionsbeitrag für Biomasseanlagen
 
 ## 1. Abschnitt: Anspruchsvoraussetzungen
 
-###### Art. 67 Begriffe
+###### Art. 67[^51] Kategorien
 
-<sup>1</sup> Als KVA gemäss Artikel 24 Absatz 1 Buchstabe c EnG gelten Anlagen zur thermischen Behandlung von Siedlungsabfällen nach den Artikeln 31 und 32 der Abfallverordnung vom 4. Dezember 2015[^37].[^38]
+<sup>1</sup> Als Biogasanlagen gelten Anlagen zur Erzeugung von Elektrizität und Wärme aus biogenem Gas, das entweder am Standort des WKK-Moduls oder an einem mit einer betriebseigenen Gasleitung erschlossenen Standort durch die Vergärung von Biomasse erzeugt wird.
 
-<sup>2</sup> Als Klärgasanlagen gemäss Artikel 24 Absatz 1 Buchstabe c EnG gelten Anlagen zur Nutzung von Klärgas aus kommunalen Abwasserreinigungsanlagen, unabhängig davon, ob in diesen Anlagen auch angelieferte Co-Substrate vergärt werden.
+<sup>2</sup> Als Holzkraftwerke gelten Anlagen zur Erzeugung von Elektrizität und Wärme aus Holz.
 
-<sup>3</sup> Als Holzkraftwerke von regionaler Bedeutung gemäss Artikel 24 Absatz 1 Buchstabe c EnG gelten Anlagen zur Produktion von Elektrizität aus Holz, die den regionalen Energiebedarf an Elektrizität und Wärme nicht übersteigen.
+<sup>3</sup> Als KVA gelten Anlagen zur thermischen Behandlung von Siedlungsabfällen nach den Artikeln 31 und 32 der Abfallverordnung vom 4. Dezember 2015[^52] (VVEA).
+
+<sup>4</sup> Als Schlammverbrennungsanlagen gelten Anlagen zur thermischen Behandlung von Abfällen aus Biomasse insbesondere Klärschlämme, Papierschlämme und Schlämme aus der Lebensmittelindustrie nach den Artikeln 31 und 32 VVEA.
+
+<sup>5</sup> Als Klärgasanlagen gelten Anlagen zur Nutzung von Klärgas aus Abwasserreinigungsanlagen des Gemeinwesens zur Erzeugung von Elektrizität und Wärme, unabhängig davon, ob in diesen Anlagen auch angelieferte Co-Substrate vergärt werden.
+
+<sup>6</sup> Als Deponiegasanlagen gelten Anlagen zur Nutzung des Gases aus Deponien nach den Artikeln 35–43 VVEA zur Erzeugung von Elektrizität.
 
 ###### Art. 68 Erheblichkeit der Erweiterung oder Erneuerung
 
@@ -716,10 +812,10 @@ Der kalkulatorische Zinssatz entspricht dem durchschnittlichen Kapitalkostensatz
 
 Die Erneuerung einer Anlage ist erheblich, wenn die anrechenbaren Investitionskosten der Erneuerung mindestens folgende Beträge erreichen:
 
-- a. 15 Millionen Franken bei KVA;
-- b. 250 000 Franken bei Klärgasanlagen mit einem Einwohnerwert ab 50 000;
-- c. 100 000 Franken bei Klärgasanlagen mit einem Einwohnerwert von weniger als 50 000;
-- d. 600 000 Franken bei Holzkraftwerken von regionaler Bedeutung.
+- a. 100 000 Franken bei Biogasanlagen und Holzkraftwerken;
+- b. 15 Millionen Franken bei KVA und Schlammverbrennungsanlagen;
+- c. 250 000 Franken bei Klärgasanlagen mit einem Einwohnerwert ab 50 000;
+- d. 100 000 Franken bei Klärgasanlagen mit einem Einwohnerwert von weniger als 50 000 und bei Deponiegasanlagen.[^53]
 
 ###### Art. 69 Energetische Mindestanforderungen
 
@@ -727,23 +823,23 @@ Die Erneuerung einer Anlage ist erheblich, wenn die anrechenbaren Investitionsko
 
 <sup>2</sup> Bei erheblichen Erneuerungen muss die Anlage nach der Erneuerung mindestens gleich viel Elektrizität produzieren wie vorher.
 
-## 2. Abschnitt: Ansätze
+## 2. Abschnitt:[^54] Investitionsbeitrag
 
-###### Art. 70 Ansätze für die Investitionsbeiträge
+###### Art. 70 Ansätze
 
-<sup>1</sup> Das BFE setzt den Investitionsbeitrag für jede Anlage individuell nach Artikel 29 Absatz 2 EnG fest.
+Der Investitionsbeitrag beträgt:
 
-<sup>2</sup> Der Investitionsbeitrag beträgt höchstens 20 Prozent der anrechenbaren Investitionskosten.
-
-<sup>3</sup> Das UVEK überprüft diesen Ansatz mindestens alle fünf Jahre. Bei einer wesentlichen Veränderung der Verhältnisse stellt es dem Bundesrat Antrag auf Anpassung.
+- a. 50 Prozent der anrechenbaren Investitionskosten für Biogasanlagen
+- b. 40 Prozent der anrechenbaren Investitionskosten für Holzkraftwerke;
+- c. 20 Prozent der anrechenbaren Investitionskosten für KVA, Schlammverbrennungs-, Klärgas- und Deponiegasanlagen.
 
 ###### Art. 71 Höchstbeitrag
 
 Der Investitionsbeitrag darf die folgenden Beträge nicht überschreiten:
 
-- a. 6 Millionen Franken bei KVA;
-- b. 1,5 Millionen Franken bei Klärgasanlagen;
-- c. 3,75 Millionen Franken bei Holzkraftwerken von regionaler Bedeutung.
+- a. 12 Millionen Franken für Holzkraftwerke;
+- b. 6 Millionen Franken für KVA und Schlammverbrennungsanlagen;
+- c. 1 Million Franken für Klärgas- und Deponiegasanlagen.
 
 ## 3. Abschnitt: Reihenfolge der Berücksichtigung und Warteliste
 
@@ -775,7 +871,7 @@ Der Investitionsbeitrag darf die folgenden Beträge nicht überschreiten:
 
 Ergibt die Prüfung des Gesuchs, dass die Anspruchsvoraussetzungen erfüllt sind, und stehen Mittel zur Berücksichtigung des Gesuchs zur Verfügung, so sichert das BFE den Investitionsbeitrag dem Grundsatz nach zu und setzt Folgendes fest:
 
-- a. die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten unter Berücksichtigung der zu erwartenden nicht amortisierbaren Mehrkosten;
+- a.[^55] die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten;
 - b. den Höchstbetrag, den der Investitionsbeitrag nicht überschreiten darf;
 - c. bis wann spätestens mit dem Bau zu beginnen ist;
 - d. den Zahlungsplan gemäss Artikel 80;
@@ -801,15 +897,9 @@ Diese muss folgende Angaben und Unterlagen enthalten:
 
 Die Erstreckung der Fristen für die Inbetriebnahme und das Einreichen der Bauabschlussmeldung richtet sich sinngemäss nach Artikel 57.
 
-###### Art. 79 Definitive Festsetzung des Investitionsbeitrags
+###### Art. 79[^56] Definitive Festsetzung des Investitionsbeitrags
 
-<sup>1</sup> Sobald die Bauabschlussmeldung vorliegt, prüft das BFE, ob auch zu diesem Zeitpunkt noch sämtliche Anspruchsvoraussetzungen erfüllt sind.
-
-<sup>2</sup> Die nicht amortisierbaren Mehrkosten werden aufgrund der definitiven anrechenbaren Investitionskosten und der gemeldeten Nettoproduktion neu berechnet.
-
-<sup>3</sup> Gestützt auf das Ergebnis der Prüfung nach Absatz 1 und die Berechnung nach Absatz 2 wird die definitive Höhe des Investitionsbeitrags festgesetzt.
-
-<sup>4</sup> Ist die Nettoproduktion kleiner als die im Gesuch ausgewiesene Produktion beziehungsweise Mehrproduktion, so kann der Investitionsbeitrag angemessen gekürzt werden.
+Sind die Anspruchsvoraussetzungen zum Zeitpunkt der Bauabschlussmeldung noch erfüllt, so setzt das BFE den Investitionsbeitrag anhand der tatsächlich angefallenen Investitionskosten definitiv fest.
 
 ###### Art. 80 Gestaffelte Auszahlung des Investitionsbeitrags
 
@@ -823,52 +913,254 @@ Die Erstreckung der Fristen für die Inbetriebnahme und das Einreichen der Bauab
 
 ## 5. Abschnitt: Bemessungskriterien
 
-###### Art. 81 Anrechenbare Investitionskosten
+###### Art. 81[^57] Anrechenbare Investitionskosten
 
-Anrechenbar sind sinngemäss die Investitionskosten nach Artikel 61.
+Anrechenbar sind die Investitionskosten nach Artikel 61.
 
 ###### Art. 82 Nicht anrechenbare Kosten
 
 Nicht anrechenbar sind insbesondere Kosten:
 
-- a.[^39] …
+- a.[^58] …
 - b. für Anlagenteile zur thermischen Behandlung von Abfällen;
 - c. für Anlagenteile zur Behandlung von Abwässern;
 - d. für Anlagenteile zur Aufbereitung von Brennstoffen oder für den Betrieb eines Fernwärmenetzes.
 
-###### Art. 83 Nicht amortisierbare Mehrkosten
+###### Art. 83[^59] Berechnung der ungedeckten Kosten und des Investitionsbeitrags im Einzelfall
 
-Die Berechnung der nicht amortisierbaren Mehrkosten gemäss Artikel 29 Absatz 2 EnG richtet sich sinngemäss nach Artikel 63.
+<sup>1</sup> Gibt es Anhaltspunkte, dass bei einer Anlage keine ungedeckten Kosten (Art. 29 Abs. 3 Bst. b<sup>bis</sup> EnG) vorliegen, so ist gemäss Anhang 4 zu berechnen, ob ungedeckte Kosten vorliegen.
 
-###### Art. 84 Anrechenbare Geldabflüsse
+<sup>2</sup> Übersteigt der Investitionsbeitrag die ungedeckten Kosten, so wird er entsprechend gekürzt.
 
-<sup>1</sup>
+###### Art. 84–87[^60]
 
-Die anrechenbaren Geldabflüsse setzen sich zusammen aus den:
+# 6a. Kapitel:[^61] Investitionsbeitrag für Windenergieanlagen
 
-- a. anrechenbaren Investitionskosten;
-- b. Kosten für den Anlagenbetrieb, den Unterhalt sowie den übrigen Betriebskosten;
-- c. Ersatzinvestitionen.
+## 1. Abschnitt: Ansatz
 
-<sup>2</sup> Sie sind über die verbleibende Nutzungsdauer gemäss Artikel 87 zu berücksichtigen.
+###### Art. 87a
 
-<sup>3</sup> Die Kosten nach Absatz 1 Buchstabe b werden mit insgesamt jährlich 2 Prozent der Investitionskosten angerechnet.
+Der Investitionsbeitrag beträgt 60 Prozent der anrechenbaren Investitionskosten.
 
-<sup>4</sup> Bei Holzkraftwerken von regionaler Bedeutung werden zudem die direkten Steuern sowie die Energiekosten abzüglich der Erlöse aus dem Wärmeverkauf als wiederkehrende Kosten berücksichtigt.
+## 2. Abschnitt: Reihenfolge der Berücksichtigung und Warteliste
 
-###### Art. 85 Anzurechnende Geldzuflüsse
+###### Art. 87b Reihenfolge der Berücksichtigung
 
-<sup>1</sup> Die anzurechnenden Geldzuflüsse berechnen sich gestützt auf die durchschnittliche Nettoproduktion über die verbleibende Nutzungsdauer gemäss Artikel 87 und auf das vom BFE erstellte Preisszenario.
+<sup>1</sup> Massgebend für die Berücksichtigung eines Gesuchs ist das Einreichedatum.
 
-<sup>2</sup> Investitionen werden über die Nutzungsdauern gemäss Anhang 2.3 linear abgeschrieben, und allfällige Restwerte werden am Ende der verbleibenden Nutzungsdauer gemäss Artikel 87 als Geldzuflüsse berücksichtigt.
+<sup>2</sup> Können nicht alle am gleichen Tag eingereichten Gesuche berücksichtigt werden, so werden die Projekte zuerst berücksichtigt, die die grösste Mehrproduktion an Elektrizität im Verhältnis zum Investitionsbeitrag aufweisen.
 
-###### Art. 86 Kalkulatorischer Zinssatz
+###### Art. 87c Warteliste
 
-Für die Berechnung und Bekanntgabe des kalkulatorischen Zinssatzes ist Artikel 66 sinngemäss anwendbar.
+<sup>1</sup> Reichen die Mittel nicht für eine sofortige Berücksichtigung aus, so werden die Projekte in eine Warteliste aufgenommen, es sei denn, sie erfüllen die Anspruchsvoraussetzungen offensichtlich nicht.
 
-###### Art. 87 Verbleibende Nutzungsdauer
+<sup>2</sup> Das BFE teilt der gesuchstellenden Person mit, dass ihr Projekt in die Warteliste aufgenommen wurde.
 
-Zur Bestimmung der verbleibenden Nutzungsdauer wird auf die Nutzungsdauer des neu eingebauten Bestandteils abgestellt, der die längste Nutzungsdauer gemäss der Nutzungsdauertabelle in Anhang 2.3 aufweist.
+<sup>3</sup> Stehen wieder Mittel zur Verfügung, so werden die Projekte entsprechend dem Einreichedatum des Gesuchs berücksichtigt.
+
+## 3. Abschnitt: Gesuchsverfahren
+
+###### Art. 87d Gesuch
+
+<sup>1</sup> Das Gesuch um einen Investitionsbeitrag ist beim BFE einzureichen.
+
+<sup>2</sup> Es kann erst gestellt werden, wenn die Resultate von Windmessungen für den Standort einer neuen Anlage oder die Betriebsdaten bestehender Windenergieanlagen und ein Gutachten zum Energieertrag am Standort der Windenergieanlage vorliegen. Die Messungen und das Ertragsgutachten müssen die Mindestanforderungen nach Anhang 2.4 erfüllen.
+
+<sup>3</sup> Das Gesuch hat sämtliche Angaben und Unterlagen nach Anhang 2.4 zu enthalten.
+
+###### Art. 87e Zusicherung dem Grundsatz nach
+
+Ergibt die Prüfung des Gesuchs, dass die Anspruchsvoraussetzungen erfüllt sind, und stehen Mittel zur Berücksichtigung des Gesuchs zur Verfügung, so sichert das BFE den Investitionsbeitrag dem Grundsatz nach zu und setzt Folgendes fest:
+
+- a. die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten;
+- b. den Höchstbetrag, den der Investitionsbeitrag nicht überschreiten darf;
+- c. bis wann spätestens mit dem Bau zu beginnen ist;
+- d. den Zahlungsplan gemäss Artikel 87*j*;
+- e. die Frist, innerhalb der die Anlage in Betrieb zu nehmen ist.
+
+###### Art. 87f Inbetriebnahmemeldung
+
+Die Pflicht zur Einreichung der Inbetriebnahmemeldung richtet sich sinngemäss nach Artikel 55.
+
+###### Art. 87g Bauabschlussmeldung
+
+<sup>1</sup> Spätestens zwei Jahre nach der Inbetriebnahme ist dem BFE eine Bauabschlussmeldung einzureichen.
+
+<sup>2</sup>
+
+Die Meldung muss folgende Angaben und Unterlagen enthalten:
+
+- a. eine detaillierte Baukostenabrechnung;
+- b. eine Auflistung der anrechenbaren und der nicht anrechenbaren Investitionskosten.
+
+###### Art. 87h Erstrecken von Fristen
+
+Das BFE kann die Fristen für die Inbetriebnahme und für das Einreichen der Bauabschlussmeldung auf Gesuch des Antragstellers erstrecken, wenn:
+
+- a. die Frist aus Gründen, für die der Antragsteller nicht einzustehen hat, nicht eingehalten werden kann; und
+- b. das Gesuch vor Ablauf der Frist eingereicht wird.
+
+###### Art. 87i Definitive Festsetzung des Investitionsbeitrags
+
+Sind die Anspruchsvoraussetzungen zum Zeitpunkt der Bauabschlussmeldung noch erfüllt, so setzt das BFE den Investitionsbeitrag anhand der tatsächlich angefallenen Investitionskosten definitiv fest.
+
+###### Art. 87j Gestaffelte Auszahlung des Investitionsbeitrags
+
+<sup>1</sup> Der Investitionsbeitrag wird in mehreren Tranchen ausbezahlt.
+
+<sup>2</sup> Das BFE setzt den Zeitpunkt für die Auszahlung der einzelnen Tranchen und die Höhe der pro Tranche auszuzahlenden Beträge einzelfallweise in der Zusicherung nach Artikel 87*e* fest (Zahlungsplan).
+
+<sup>3</sup> Die erste Tranche darf frühestens bei Baubeginn ausbezahlt werden.
+
+<sup>4</sup> Die letzte Tranche darf erst nach der definitiven Festsetzung des Investitionsbeitrags ausbezahlt werden. Bis dahin dürfen maximal 80 Prozent des in der Zusicherung nach Artikel 87*e* festgesetzten Höchstbetrags ausbezahlt werden.
+
+## 4. Abschnitt: Bemessungskriterien
+
+###### Art. 87k Anrechenbare Investitionskosten
+
+Anrechenbar sind die Investitionskosten nach Artikel 61.
+
+###### Art. 87l Nicht anrechenbare Kosten
+
+Nicht anrechenbar sind insbesondere Kosten:
+
+- a. für den Erwerb von Grundeigentum;
+- b. für Verfahren und die anwaltliche Vertretung im Zusammenhang mit Einsprachen und Beschwerden.
+
+###### Art. 87m Berechnung der ungedeckten Kosten und des Investitionsbeitrags im Einzelfall
+
+<sup>1</sup> Gibt es Anhaltspunkte, dass bei einer Anlage keine ungedeckten Kosten (Art. 29 Abs. 3 Bst. b<sup>bis</sup> EnG) vorliegen, so ist gemäss Anhang 4 zu berechnen, ob ungedeckte Kosten vorliegen.
+
+<sup>2</sup> Übersteigt der Investitionsbeitrag die ungedeckten Kosten, so wird er entsprechend gekürzt.
+
+# 6b. Kapitel:[^62] Investitionsbeiträge für die Prospektion und die Erschliessung von Geothermiereservoiren und für neue Geothermieanlagen
+
+## 1. Abschnitt: Anspruchsvoraussetzungen und Ansätze
+
+###### Art. 87n Anspruchsvoraussetzungen
+
+<sup>1</sup> Ein Investitionsbeitrag für die Erschliessung eines Geothermiereservoirs kann nur gewährt werden, wenn im betreffenden Gebiet vorgängig eine Prospektion durchgeführt wurde und ein Prospektionsbericht über die Wahrscheinlichkeit eines vermuteten Geothermiereservoirs vorliegt.
+
+<sup>2</sup> Ein Investitionsbeitrag für die Erstellung einer Geothermieanlage kann nur zugesprochen werden, wenn im betreffenden Gebiet vorgängig eine Erschliessung durchgeführt wurde und ein Erschliessungsbericht über die erwartete Produktion des <br>Geothermiereservoirs vorliegt.
+
+###### Art. 87o Ansätze
+
+<sup>1</sup> Der Investitionsbeitrag beträgt für die Prospektion, die Erschliessung und die Erstellung einer Anlage je 60 Prozent der anrechenbaren Investitionskosten.
+
+<sup>2</sup> Der Investitionsbeitrag für eine Prospektion oder eine Erschliessung kann insbesondere dann gesenkt werden, wenn die geologischen Risiken tief sind oder wenn der technische, qualitative oder innovative Gehalt des Gesuchs klein ist.
+
+## 2. Abschnitt: Reihenfolge der Berücksichtigung und Warteliste
+
+###### Art. 87p Reihenfolge der Berücksichtigung
+
+<sup>1</sup> Massgebend für die Berücksichtigung eines Gesuchs ist das Einreichedatum.
+
+<sup>2</sup> Können nicht alle am gleichen Tag eingereichten Gesuche berücksichtigt werden, so werden die Projekte zuerst berücksichtigt, die die grösste Mehrproduktion an Elektrizität im Verhältnis zum Investitionsbeitrag aufweisen.
+
+###### Art. 87q Warteliste
+
+<sup>1</sup> Reichen die Mittel nicht für eine sofortige Berücksichtigung aus, so werden die Projekte in eine Warteliste aufgenommen, es sei denn, sie erfüllen die Anspruchsvoraussetzungen offensichtlich nicht.
+
+<sup>2</sup> Das BFE teilt der Gesuchstellerin oder dem Gesuchsteller mit, dass das Projekt in die Warteliste aufgenommen wurde.
+
+<sup>3</sup> Stehen wieder Mittel zur Verfügung, so berücksichtigt das BFE die am weitesten fortgeschrittenen Projekte. Sind mehrere Projekte gleich weit fortgeschritten, so wird das Projekt berücksichtigt, für das das vollständige Gesuch am frühesten eingereicht wurde.
+
+## 3. Abschnitt: Gesuchsverfahren
+
+###### Art. 87r Gesuch
+
+<sup>1</sup> Das Gesuch um einen Investitionsbeitrag ist beim BFE einzureichen.
+
+<sup>2</sup> Das Gesuch um einen Investitionsbeitrag für die Prospektion oder die Erschliessung kann erst gestellt werden, wenn die Gesuche für die notwendigen Bewilligungen und Konzessionen bei den zuständigen Behörden vollständig eingereicht wurden und die Finanzierung des Projekts gesichertist.
+
+<sup>3</sup> Das Gesuch um einen Investitionsbeitrag für eine Geothermieanlage kann erst gestellt werden, wenn eine rechtskräftige Baubewilligung oder Konzession vorliegt.
+
+<sup>4</sup> Ein Gesuch nach Absatz 2 oder 3 hat sämtliche Angaben und Unterlagen nach Anhang 2.5 oder 2.6 zu enthalten.
+
+###### Art. 87s Expertengremium für Prospektions- und Erschliessungsprojekte
+
+<sup>1</sup> Das BFE zieht zur Prüfung der Gesuche um einen Investitionsbeitrag für eine Prospektion oder eine Erschliessung ein vom Projekt unabhängiges Expertengremium aus bis zu sechs Fachleuten bei. Daneben kann der Standortkanton eine Vertreterin oder einen Vertreter in das Expertengremium entsenden.
+
+<sup>2</sup> Das Expertengremium begutachtet die Gesuche und gibt zuhanden des BFE eine Empfehlung für die Beurteilung des Projekts ab. Bei der Empfehlung zuhanden des BFE hat die Kantonsvertreterin oder der Kantonsvertreter keine Stimme. Das Expertengremium kann zur Erfüllung seiner Aufgaben weitere Fachleute beiziehen.
+
+###### Art. 87t Vertrag und Zusicherung dem Grundsatz nach
+
+<sup>1</sup> Sind die Anspruchsvoraussetzungen gemäss Anhang 2.5 für einen Investitionsbeitrag für eine Prospektion oder eine Erschliessung erfüllt und stehen Mittel zur Berücksichtigung des Gesuchs zur Verfügung, so schliesst der Bund mit der Gesuchstellerin oder dem Gesuchsteller einen verwaltungsrechtlichen Vertrag ab.
+
+<sup>2</sup>
+
+Sind die Anspruchsvoraussetzungen gemäss Anhang 2.6 für die Erstellung einer Geothermieanlage erfüllt und stehen Mittel zur Berücksichtigung des Gesuchs zur Verfügung, so sichert das BFE den Investitionsbeitrag dem Grundsatz nach zu und setzt Folgendes fest:
+
+- a. die Höhe des Investitionsbeitrags in Prozent der anrechenbaren Investitionskosten;
+- b. den Höchstbetrag, den der Investitionsbeitrag nicht überschreiten darf;
+- c. bis wann spätestens mit dem Bau zu beginnen ist;
+- d. den Zahlungsplan gemäss Artikel 87*z*;
+- e. die Frist, innerhalb der die Anlage in Betrieb zu nehmen ist;
+- f. die zu rapportierenden produktionsrelevanten Daten gemäss Artikel 87*w* Buchstabe d.
+
+###### Art. 87u Abschlussbericht bei Prospektion oder Erschliessung
+
+Nach Abschluss einer Prospektion oder einer Erschliessung ist dem BFE ein Abschlussbericht einzureichen. Der Inhalt des Berichts wird im Vertrag gemäss Artikel 87*t* Absatz 1 geregelt.
+
+###### Art. 87v Inbetriebnahmemeldung für Geothermieanlagen
+
+<sup>1</sup> Nach Inbetriebnahme der Geothermieanlage ist dem BFE eine Inbetriebnahmemeldung einzureichen.
+
+<sup>2</sup>
+
+Die Meldung muss mindestens folgende Angaben und Unterlagen enthalten:
+
+- a. das Inbetriebnahmedatum;
+- b. das Abnahmeprotokoll;
+- c. allfällige Änderungen gegenüber den im Gesuch gemachten Angaben.
+
+###### Art. 87w Bauabschlussmeldung bei Geothermieanlagen
+
+<sup>1</sup> Spätestens sechs Jahre nach der Inbetriebnahme der Geothermieanlage ist dem BFE eine Bauabschlussmeldung einzureichen.
+
+<sup>2</sup>
+
+Die Meldung muss mindestens folgende Angaben und Unterlagen enthalten:
+
+- a. eine detaillierte Baukostenabrechnung;
+- b. eine Auflistung der anrechenbaren und der nicht anrechenbaren Investitionskosten;
+- c. die Angabe der Nettoproduktion der ersten fünf Betriebsjahre;
+- d. alle produktionsrelevanten Daten seit der Inbetriebnahme.
+
+###### Art. 87x Erstrecken von Fristen
+
+Das BFE kann die Fristen für die Inbetriebnahme und für das Einreichen des Abschlussberichts oder der Bauabschlussmeldung auf Gesuch des Antragstellers erstrecken, wenn:
+
+- a. die Frist aus Gründen, für die der Antragsteller nicht einzustehen hat, nicht eingehalten werden kann; und
+- b. das Gesuch vor Ablauf der Frist eingereicht wird.
+
+###### Art. 87y Definitive Festsetzung des Investitionsbeitrags für Geothermieanlagen
+
+Sind die Anspruchsvoraussetzungen im Zeitpunkt der Bauabschlussmeldung noch erfüllt, so setzt das BFE den Investitionsbeitrag anhand der tatsächlich angefallenen Investitionskosten definitiv fest.
+
+###### Art. 87z Gestaffelte Auszahlung des Investitionsbeitrags
+
+<sup>1</sup> Der Investitionsbeitrag wird in mehreren Tranchen ausbezahlt.
+
+<sup>2</sup> Das BFE setzt den Zeitpunkt für die Auszahlung der einzelnen Tranchen und die Höhe der pro Tranche auszuzahlenden Beträge einzelfallweise im Vertrag (Art. 87*t* Abs. 1) oder in der Zusicherung dem Grundsatz nach (Art. 87*t* Abs. 2) fest.
+
+<sup>3</sup> Die erste Tranche darf frühestens bei Baubeginn ausbezahlt werden. Wurde nach Artikel 32 ein früherer Baubeginn bewilligt, so erfolgt die erste Auszahlung frühestens, wenn eine Zusicherung nach Artikel 87*t* Absatz 2 vorliegt.
+
+<sup>4</sup> Die letzte Tranche darf erst nach der definitiven Festsetzung des Investitionsbeitrags ausbezahlt werden. Bis dahin dürfen maximal 80 Prozent des in der Zusicherung nach Artikel 87*t* Absatz 2 festgesetzten Höchstbetrags ausbezahlt werden.
+
+## 4. Abschnitt: Bemessungskriterien
+
+###### Art. 87z<sup>bis</sup> Anrechenbare Investitionskosten
+
+<sup>1</sup> Für die Berechnung der Investitionsbeiträge für die Prospektion und die Erschliessung sind nur die Investitionskosten anrechenbar, die tatsächlich entstanden sind und unmittelbar für die wirtschaftliche und zweckmässige Ausführung des Projekts erforderlich sind. Artikel 61 gilt zudem sinngemäss.
+
+<sup>2</sup> Für die anrechenbaren Investitionskosten für Geothermieanlagen gilt Artikel 61.
+
+###### Art. 87z<sup>ter</sup> Berechnung der ungedeckten Kosten und des Investitionsbeitrags im Einzelfall
+
+<sup>1</sup> Gibt es Anhaltspunkte, dass bei einer Anlage keine ungedeckten Kosten (Art. 29 Abs. 3 Bst. b<sup>bis</sup> EnG) vorliegen, so ist gemäss Anhang 4 zu berechnen, ob ungedeckte Kosten vorliegen.
+
+<sup>2</sup> Übersteigt der Investitionsbeitrag die ungedeckten Kosten, so wird er entsprechend gekürzt.
 
 # 7. Kapitel: Marktprämie für Elektrizität aus Grosswasserkraftanlagen
 
@@ -897,7 +1189,7 @@ Grosswasserkraftanlagen von mehr als 10 MW berechtigen nicht nur zur Marktprämi
 
 <sup>3</sup> Als Marktpreis gilt, auch für ausserbörsliche gehandelte Elektrizität, der stündliche Spotpreis für die Preiszone Schweiz, zu einem durchschnittlichen Monatskurs.
 
-<sup>4</sup> Wird für eine Anlage nebst der Marktprämie auch ein Investitionsbeitrag ausgerichtet, so ist dieser für die Marktprämie zeitlich anteilmässig als Erlös anzurechnen.
+<sup>4</sup> …[^63]
 
 <sup>5</sup> Gehört zu einem Anlageverbund eine Einzelanlage im Einspeisevergütungssystem, so ist als deren Erlös die Einspeisevergütung massgebend.
 
@@ -911,7 +1203,7 @@ Als Gestehungskosten werden die für eine effiziente Produktion unmittelbar nöt
 - b. Mindererlöse aufgrund von Elektrizität, die dem Gemeinwesen kostenlos oder vergünstigt abzugeben ist;
 - c. die direkten Steuern, die Gewinnsteuer jedoch nur, wenn sie einem tatsächlichen Gewinn entspricht, nicht aber, soweit sie zugunsten des lokalen Gemeinwesens, aufgrund einer Abmachung und gewinnunabhängig geschuldet ist.
 
-<sup>2</sup> Als Gestehungskosten ebenfalls berücksichtigt werden die kalkulatorischen Kapitalkosten. Massgebend ist der Zinssatz nach Artikel 66. Abschreibungen sind grundsätzlich gemäss der bisherigen Praxis für die jeweilige Anlage vorzunehmen.
+<sup>2</sup> Als Gestehungskosten ebenfalls berücksichtigt werden die kalkulatorischen Kapitalkosten. Massgebend ist der Zinssatz nach Anhang 3. Abschreibungen sind grundsätzlich gemäss der bisherigen Praxis für die jeweilige Anlage vorzunehmen.[^64]
 
 <sup>3</sup> Das BFE legt in einer Richtlinie die anrechenbaren Betriebs- und Kapitalkosten fest.
 
@@ -923,7 +1215,7 @@ Als Gestehungskosten werden die für eine effiziente Produktion unmittelbar nöt
 
 <sup>2</sup>
 
-Statt dieses Abzugs können sie einen bereinigten Grundversorgungsabzug zur Anwendung bringen (Art. 31 Abs. 2 EnG). Diesen bilden sie, indem sie den ersten Abzug (Abs. 1) um andere Elektrizität aus erneuerbaren Energien in der Grundversorgung, die weder im Einspeisevergütungssystem noch anderweitig unterstützt wird, reduzieren. Elektrizität aus fremden Anlagen darf nur in die Menge, um die reduziert wird, einbezogen werden, wenn:[^40]
+Statt dieses Abzugs können sie einen bereinigten Grundversorgungsabzug zur Anwendung bringen (Art. 31 Abs. 2 EnG). Diesen bilden sie, indem sie den ersten Abzug (Abs. 1) um andere Elektrizität aus erneuerbaren Energien in der Grundversorgung, die weder im Einspeisevergütungssystem noch anderweitig unterstützt wird, reduzieren. Elektrizität aus fremden Anlagen darf nur in die Menge, um die reduziert wird, einbezogen werden, wenn:[^65]
 
 - a. der Bezug auf mittel- oder langfristigen Verträgen beruht und der Herkunftsnachweis zu diesem Bezug beigebracht wird; oder
 - b. die Elektrizität gemäss Artikel 15 EnG abgenommen wurde.
@@ -979,7 +1271,7 @@ In den Fällen mit Grundversorgung ist ausserdem mindestens auszuweisen:
 
 <sup>1</sup> Das BFE kann in der Verfügung, in der es die Marktprämie festlegt, einen Vorbehalt für eine nachträgliche Korrektur machen.
 
-<sup>2</sup> Reichen die Mittel für ein Jahr insgesamt nicht aus (Art. 36 Abs. 2 EnV[^41]), so kürzt das BFE die Marktprämie jedes Marktprämienempfängers um den gleichen Prozentsatz.
+<sup>2</sup> Reichen die Mittel für ein Jahr insgesamt nicht aus (Art. 36 Abs. 2 EnV[^66]), so kürzt das BFE die Marktprämie jedes Marktprämienempfängers um den gleichen Prozentsatz.
 
 <sup>3</sup> Es zahlt die Marktprämien möglichst im Jahr des Gesuchs aus, nötigenfalls mit einem einstweiligen teilweisen Rückbehalt des Geldes.
 
@@ -987,9 +1279,97 @@ In den Fällen mit Grundversorgung ist ausserdem mindestens auszuweisen:
 
 ###### Art. 96 Rückforderung
 
-Ergibt sich aus einer Überprüfung oder Kontrolle, dass jemand insbesondere wegen falscher Angaben zu Unrecht eine Marktprämie oder eine zu hohe Marktprämie erhalten hat, so fordert das BFE bis fünf Jahre ab der letzten Auszahlung die zu viel erhaltene Marktprämie aller Jahre zurück (Art. 30 Abs. 3 Subventionsgesetz vom 5. Okt. 1990[^42]).
+Ergibt sich aus einer Überprüfung oder Kontrolle, dass jemand insbesondere wegen falscher Angaben zu Unrecht eine Marktprämie oder eine zu hohe Marktprämie erhalten hat, so fordert das BFE bis fünf Jahre ab der letzten Auszahlung die zu viel erhaltene Marktprämie aller Jahre zurück (Art. 30 Abs. 3 Subventionsgesetz vom 5. Okt. 1990[^67]).
 
-# 8. Kapitel: Auswertung, Publikation, Auskünfte, Weitergabe von Daten an das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^43], Kontrolle und Massnahmen
+# 7a. Kapitel:[^68] Betriebskostenbeitrag für Biomasseanlagen
+
+## 1. Abschnitt: Ausschlussgrund und Beitragssätze
+
+###### Art. 96a Ausschlussgrund
+
+Solange der Betreiber für eine Anlage eine Mehrkostenfinanzierung nach Artikel 73 Absatz 4 EnG oder eine Einspeisevergütung erhält, kann für diese Anlage kein Betriebskostenbeitrag gewährt werden.
+
+###### Art. 96b Beitragssätze
+
+<sup>1</sup> Die Beitragssätze je Kategorie und Leistungsklasse sind in Anhang 5 festgelegt.
+
+<sup>2</sup> Der Beitragssatz für Hybridanlagen berechnet sich nach Artikel 16 Absatz 2.
+
+<sup>3</sup> Die Beitragssätze werden regelmässig überprüft und bei einer wesentlichen Veränderung der Verhältnisse angepasst.
+
+<sup>4</sup> Der Betriebskostenbeitrag reduziert sich bei Betreibern, die nach den Artikeln 10–13 MWSTG[^69] steuerpflichtig sind, um 7,1495 Prozent.
+
+## 2. Abschnitt: Reihenfolge der Berücksichtigung und Warteliste
+
+###### Art. 96c Reihenfolge der Berücksichtigung
+
+<sup>1</sup> Massgebend für die Berücksichtigung eines Gesuchs um einen Betriebskostenbeitrag ist das Einreichedatum.
+
+<sup>2</sup> Können nicht alle am gleichen Tag eingereichten Gesuche berücksichtigt werden, so werden die Projekte, die eine Mehrkostenfinanzierung nach Artikel 73 Absatz 4 EnG erhalten oder am Einspeisevergütungssystem teilgenommen hatten und deren Vergütungsdauer abgelaufen ist, zuerst berücksichtigt.
+
+###### Art. 96d Warteliste
+
+<sup>1</sup> Reichen die Mittel nicht für eine sofortige Berücksichtigung aus, so werden die Projekte entsprechend dem Einreichedatum des Gesuchs in eine Warteliste aufgenommen, es sei denn, sie erfüllen die Anspruchsvoraussetzungen offensichtlich nicht.
+
+<sup>2</sup> Die Vollzugsstelle teilt der Gesuchstellerin oder dem Gesuchsteller mit, dass das Projekt in die Warteliste aufgenommen wurde.
+
+<sup>3</sup> Stehen wieder Mittel zur Verfügung, so werden zuerst diejenigen Anlagen berücksichtigt, die eine Mehrkostenfinanzierung nach Artikel 73 Absatz 4 EnG erhalten oder am Einspeisevergütungssystem teilgenommen hatten.
+
+## 3. Abschnitt: Gesuchsverfahren
+
+###### Art. 96e Gesuch
+
+<sup>1</sup> Das Gesuch um einen Betriebskostenbeitrag ist bei der Vollzugsstelle einzureichen.
+
+<sup>2</sup> Es kann frühestens ein Jahr vor Ende der Vergütungsdauer der Mehrkostenfinanzierung nach Artikel 73 Absatz 4 EnG oder der Einspeisevergütung eingereicht werden.
+
+<sup>3</sup>
+
+Ein Gesuch kann nur für Anlagen gestellt werden:
+
+- a. die bereits in Betrieb sind; oder
+- b. die baureif sind.
+
+<sup>4</sup> Es hat sämtliche Angaben und Unterlagen nach Anhang 5 zu enthalten.
+
+###### Art. 96f Verfügung
+
+Sind die Anspruchsvoraussetzungen voraussichtlich erfüllt und stehen genügend Mittel zur Berücksichtigung zur Verfügung, so verfügt die Vollzugsstelle die Gewährung eines Betriebskostenbeitrags und den Beginn der Beitragsgewährung.
+
+## 4. Abschnitt: Laufender Betrieb, Ausschluss und Verzicht
+
+###### Art. 96g Auszahlung des Betriebskostenbeitrags
+
+<sup>1</sup> Die Vollzugsstelle zahlt den Betriebskostenbeitrag vierteljährlich aus.
+
+<sup>2</sup> Stehen für die Zahlungen nach Absatz 1 nicht genügend Mittel zur Verfügung, so nimmt sie die Auszahlungen im laufenden Jahr anteilsmässig vor. Den Differenzbetrag bezahlt sie im folgenden Jahr aus.
+
+<sup>3</sup> Sie fordert vom Betreiber Beträge, die im Verhältnis zur effektiven Produktion zu viel ausbezahlt wurden, ohne Zins zurück. Sie kann sie auch in der folgenden Zahlungsperiode verrechnen.
+
+<sup>4</sup> Übersteigt der Referenz-Marktpreis den Beitragssatz, so stellt sie den Betreibern den übersteigenden Teil vierteljährlich in Rechnung.
+
+###### Art. 96h Mindestanforderungen
+
+Die Mindestanforderungen sind in Anhang 5 festgelegt.
+
+###### Art. 96i Nichteinhalten von Anspruchsvoraussetzungen oder Mindestanforderungen
+
+Werden Anspruchsvoraussetzungen oder Mindestanforderungen nicht oder nicht mehr eingehalten, so gilt Artikel 29 sinngemäss.
+
+###### Art. 96j Ausschluss, Verzicht und neues Gesuch
+
+<sup>1</sup>
+
+Die Vollzugsstelle verfügt den Ausschluss einer Anlage von der Gewährung des Betriebskostenbeitrags, wenn Anspruchsvoraussetzungen oder Mindestanforderungen:
+
+- a. wiederholt nicht eingehalten werden und der Betriebskostenbeitrag deswegen in drei Kalenderjahren in Folge nicht ausbezahlt wurde (Art. 29 Abs. 1);
+- b. nach Ablauf der Frist nach Artikel 29 Absatz 3 nicht während eines ganzen Kalenderjahres eingehalten worden sind.
+
+<sup>2</sup> Ein Verzicht auf den Betriebskostenbeitrag ist der Vollzugsstelle unter Einhaltung einer Frist von drei Monaten auf ein Quartalsende mitzuteilen.
+
+<sup>3</sup> Ein neues Gesuch um einen Betriebskostenbeitrag kann jederzeit gestellt werden. Der Betriebskostenbeitrag wird jedoch frühestens ein Jahr nach dem letztmaligen Ausschluss oder Verzicht erneut gewährt.
+
+# 8. Kapitel: Auswertung, Publikation, Auskünfte, Weitergabe von Daten an das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^70], Kontrolle und Massnahmen
 
 ###### Art. 97 Auswertung
 
@@ -1012,7 +1392,7 @@ Zur Einspeisevergütung publiziert das BFE bei Anlagen mit einer Leistung ab 30 
 - a. den Namen oder die Firma des Betreibers sowie den Standort der Anlage;
 - b. den verwendeten Energieträger;
 - c. die Anlagenkategorie und den Anlagentyp;
-- d.[^44] die Höhe der Vergütung;
+- d.[^71] die Höhe der Vergütung;
 - e. das Gesuchsdatum;
 - f. das Inbetriebnahmedatum;
 - g. die Menge der vergüteten Elektrizität;
@@ -1038,6 +1418,17 @@ Zur Marktprämie für Grosswasserkraftanlagen publiziert es:
 - c. die Anzahl der Anlagen und die gesamte Elektrizitätsmenge, für die die Marktprämie entrichtet wird;
 - d. die gesamte Menge und den Durchschnittspreis der im Zusammenhang mit der Marktprämie in der Grundversorgung verkauften Elektrizität aus Grosswasserkraftanlagen.
 
+<sup>5</sup>
+
+Zu den Betriebskostenbeiträgen publiziert es folgende Angaben:
+
+- a. den Namen oder die Firma des Betreibers sowie den Standort der Anlage;
+- b. die Anlagenkategorie und den Anlagentyp;
+- c. die Höhe des Betriebskostenbeitrags;
+- d. die Menge der vergüteten Elektrizität.[^72]
+
+<sup>6</sup> Bei Anlagen von weniger als 30 kW erfolgt die Publikation zu den Betriebskostenbeiträgen nach Absatz 5 anonymisiert.[^73]
+
 ###### Art. 99 Auskünfte
 
 <sup>1</sup>
@@ -1060,7 +1451,7 @@ Die Kantone und Gemeinden behandeln die erhaltenen Daten vertraulich. Sie dürfe
 
 ###### Art. 100 Weitergabe von Daten an das BAZG
 
-Das BFE gibt für den Vollzug des Mineralölsteuergesetzes vom 21. Juni 1996[^45] die nachstehenden Daten von Anlagenbetreibern, die Elektrizität aus Biomasse produzieren, an das BAZG weiter:
+Das BFE gibt für den Vollzug des Mineralölsteuergesetzes vom 21. Juni 1996[^74] die nachstehenden Daten von Anlagenbetreibern, die Elektrizität aus Biomasse produzieren, an das BAZG weiter:
 
 - a. Name und Adresse von natürlichen Personen und Personenvereinigungen oder Firma und Sitz von juristischen Personen;
 - b. Angaben über die Art, Menge und Herkunft der biogenen Rohstoffe;
@@ -1086,7 +1477,7 @@ Bei Anlagen, die eine Einspeisevergütung nach bisherigem Recht erhalten, wird d
 
 ###### Art. 103 Übergangsbestimmung zum Abbau der Warteliste für die übrigen Erzeugungstechnologien
 
-Projekte, die bis zum 31. Oktober 2016 nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^46] aufgrund der vollständigen Inbetriebnahmemeldung oder der Projektfortschrittsmeldung beziehungsweise, bei Kleinwasserkraftanlagen und Windenergieanlagen, der zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, gilt folgende Berücksichtigungsreihenfolge:
+Projekte, die bis zum 31. Oktober 2016 nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^75] aufgrund der vollständigen Inbetriebnahmemeldung oder der Projektfortschrittsmeldung beziehungsweise, bei Kleinwasserkraftanlagen und Windenergieanlagen, der zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, gilt folgende Berücksichtigungsreihenfolge:
 
 - a. Projekte, die bis zum 31. Oktober 2015 vorgerückt sind: entsprechend dem Anmeldedatum;
 - b. Projekte, die bis zum 31. Oktober 2016 vorgerückt sind: entsprechend dem Anmeldedatum.
@@ -1107,7 +1498,7 @@ Projekte, die bis zum 31. Oktober 2016 nach Artikel 3*g*<sup>bis</sup> Absatz 4 
 
 <sup>1</sup> Betreiber, die ihre Elektrizität selber vermarkten müssen (Art. 14), müssen bis spätestens zwei Jahre nach Inkrafttreten dieser Verordnung in die Direktvermarktung wechseln.
 
-<sup>2</sup> Artikel 16 Absatz 4 gilt für die ab dem 1. Januar 2019 produzierte Elektrizität.[^47]
+<sup>2</sup> Artikel 16 Absatz 4 gilt für die ab dem 1. Januar 2019 produzierte Elektrizität.[^76]
 
 ###### Art. 106 Übergangsbestimmung zur nachträglichen Erweiterung oder Erneuerung von Kleinwasserkraft- und Biomasseanlagen
 
@@ -1117,13 +1508,9 @@ Die Kürzung des Vergütungssatzes nach Artikel 28 Absatz 5 gilt nicht für Betr
 
 Projekte und Anlagen, die bereits für die kostendeckende Einspeisevergütung nach bisherigem Recht angemeldet worden sind und für die bis zum 31. Dezember 2017 die Inbetriebnahmemeldung oder die Projektfortschrittsmeldung, beziehungsweise bei Kleinwasserkraftanlagen, die zweite Projektfortschrittsmeldung vollständig eingereicht wurde, werden entsprechend dem Einreichedatum dieser Meldung berücksichtigt, sofern für diese Projekte bis zum 31. März 2018 ein Gesuch um Investitionsbeitrag beim BFE eingereicht wird.
 
-###### Art. 108 Übergangsbestimmungen zur Marktprämie bei Grosswasserkraftanlagen
+###### Art. 108[^77]
 
-<sup>1</sup> Die Marktprämie kann erstmals im Jahr 2018 für Gesuche für das Jahr 2017 und letztmals im Jahr 2022 für Gesuche für das Jahr 2021 ausgerichtet werden.
-
-<sup>2</sup> Vom Recht, die in der Grundversorgung absetzbare Elektrizität auch effektiv dort und zu Gestehungskosten zu verkaufen (Art. 31 Abs. 3 EnG), dürfen die Berechtigten erstmals für das Jahr 2018 und letztmals für das Jahr 2022 Gebrauch machen.
-
-###### Art. 108a[^48] Übergangsbestimmung zur Änderung vom 24. November 2021
+###### Art. 108a[^78] Übergangsbestimmung zur Änderung vom 24. November 2021
 
 Bestehende Anlagen, die komplett ersetzt wurden oder werden und die vor dem 1. Januar 2022 einen positiven Bescheid in Bezug auf die Teilnahme am Einspeisevergütungssystem oder eine Zusicherung dem Grundsatz nach in Bezug auf einen Investitionsbeitrag erhalten haben, gelten weiterhin als Neuanlagen.
 
@@ -1133,7 +1520,7 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 Anhang 1.1
 
-(Art. 16, 17, 21, 22 und 23)
+(Art. 16, 17, 21, 23 und 28)
 
 # Wasserkraftanlagen im Einspeisevergütungssystem
 
@@ -1175,7 +1562,7 @@ Anhang 1.1
 | >50 | 1,2 |
 
 - 2.4 Wasserbau-Bonus
-- 2.4.1 Beträgt der Anteil des nach dem Stand der Technik realisierten Wasserbaus, einschliesslich der Druckleitungen, weniger als 20 Prozent der gesamten Investitionskosten des Projekts, so entfällt der Anspruch auf den Wasserbau-Bonus. Beträgt er mehr als 50 Prozent, so besteht Anspruch auf den vollen Bonus. Zwischen 20 Prozent und 50 Prozent wird er gemäss der unten stehenden Grafik linear interpoliert. Massnahmen nach Artikel 83*a* GSchG[^49] oder nach Artikel 10 BGF[^50] sind für den Bonus nicht anrechenbar.
+- 2.4.1 Beträgt der Anteil des nach dem Stand der Technik realisierten Wasserbaus, einschliesslich der Druckleitungen, weniger als 20 Prozent der gesamten Investitionskosten des Projekts, so entfällt der Anspruch auf den Wasserbau-Bonus. Beträgt er mehr als 50 Prozent, so besteht Anspruch auf den vollen Bonus. Zwischen 20 Prozent und 50 Prozent wird er gemäss der unten stehenden Grafik linear interpoliert. Massnahmen nach Artikel 83*a* GSchG[^79] oder nach Artikel 10 BGF[^80] sind für den Bonus nicht anrechenbar.
 - 2.4.2 Dotierkraftwerke haben keinen Anspruch auf den Wasserbau-Bonus. Nebennutzungsanlagen mit einer Leistung von mehr als 100 kW haben nur bis zur äquivalenten Leistung von 100 kW Anspruch auf den Wasserbau-Bonus.
 
 [Bild]
@@ -1251,21 +1638,23 @@ Anhang 1.1
 - 6.1 Für Betreiber, die für ihre Anlage bis zum 31. Dezember 2017 sowohl einen positiven Bescheid erhalten als auch die vollständige erste Projektfortschrittsmeldung nach bisherigem Recht eingereicht haben, gelten sowohl für die Vergütungsdauer wie auch für die Berechnung der Vergütung die zum Zeitpunkt der Einreichung der ersten Projektfortschrittsmeldung massgebenden Bestimmungen. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
 - 6.2 Für Betreiber, die für ihre Anlage bis zum 31. Dezember 2013 einen positiven Bescheid erhalten haben und den ersten Projektfortschritt tatsächlich erfüllt haben, gelten sowohl für die Vergütungsdauer wie auch für die Berechnung der Vergütung die im Zeitpunkt der Erreichung dieses Fortschritts massgebenden Bestimmungen. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
 - 6.3
-  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^51] aufgrund der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
+  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^81] aufgrund der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
   - a. spätestens sechs Jahre nach der Mitteilung des positiven Bescheids, sofern der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
   - b. spätestens bis zum 31. Dezember 2019, sofern der Betreiber den positiven Bescheid zwischen dem 1. Januar 2016 und dem 1. Januar 2017 erhalten hat.
-- 6.4 Eine Produktionseinschränkung aufgrund einer allfälligen behördlichen Auflage führt bei einer Anlage, die aufgrund von Artikel 3*a* der Energieverordnung vom 7. Dezember 1998[^52] eine kostendeckende Einspeisevergütung zugesprochen oder einen positiven Bescheid erhalten hat, nicht zum Ausschluss aus dem Einspeisevergütungssystem.
-- 6.5 Bei Anlagen, aufgrund von Artikel 3*a* der Energieverordnung vom 7. Dezember 1998 eine kostendeckende Einspeisevergütung zugesprochen oder einen positiven Bescheid erhalten haben und die die Mindestanforderungen aus Gründen, für die sie nicht einzustehen haben, nicht einhalten können, wird die Vergütung für eine Dauer von höchstens einem Drittel der Vergütungsdauer weiterhin ausbezahlt, wenn keine Massnahmen zur Behebung möglich sind. Halten sie die Mindestanforderungen danach erneut nicht ein, so werden sie aus dem Einspeisevergütungssystem ausgeschlossen. Diese Regelung gilt auch für das Jahr 2018.
+- 6.4 Eine Produktionseinschränkung aufgrund einer allfälligen behördlichen Auflage führt bei einer Anlage, die aufgrund von Artikel 3*a* der Energieverordnung vom 7. Dezember 1998[^82] eine kostendeckende Einspeisevergütung zugesprochen oder einen positiven Bescheid erhalten hat, nicht zum Ausschluss aus dem Einspeisevergütungssystem.
+- 6.5 Bei Anlagen, die aufgrund von Artikel 3*a* der Energieverordnung vom 7. Dezember 1998 eine kostendeckende Einspeisevergütung zugesprochen oder einen positiven Bescheid erhalten haben und die die Mindestanforderungen aus Gründen, für die sie nicht einzustehen haben, nicht einhalten können, wird die Vergütung für eine Dauer von höchstens einem Drittel der Vergütungsdauer weiterhin ausbezahlt, wenn keine Massnahmen zur Behebung möglich sind. Halten sie die Mindestanforderungen danach erneut nicht ein, so werden sie aus dem Einspeisevergütungssystem ausgeschlossen. Diese Regelung gilt auch für das Jahr 2018.
+- 6.6 Die Jahre, in denen der Grund gemäss Ziffer 6.5 in der überdurchschnittlichen Trockenheit liegt, werden bei der Berechnung des Drittels der Vergütungsdauer nicht berücksichtigt.
+- [tab]
 
 Anhang 1.2
 
-(Art. 16, 17, 21, 22 und 23)
+(Art. 16, 17, 21 und 23)
 
 # Photovoltaikanlagen im Einspeisevergütungssystem
 
 ## 1 Anlagendefinition
 
-- Eine Photovoltaikanlage besteht aus einem oder mehreren Modulfeldern und einem oder mehreren Wechselrichtern. Befinden sich vor einem Netzanschlusspunkt mehrere Einheiten von Modulfeldern und den dazugehörigen Wechselrichtern auf verschiedenen Grundstücken, so kann jede dieser Einheiten als eine Anlage gelten, insbesondere wenn sie unabhängig voneinander erstellt werden und die von ihnen produzierte Elektrizität je separat gemessen wird.
+- Eine Photovoltaikanlage besteht aus einem oder mehreren Modulfeldern, einem oder mehreren Wechselrichtern und einem Messpunkt.
 
 ## 2 Vergütungssatz
 
@@ -1311,15 +1700,19 @@ Anhang 1.2
 -
   Die Inbetriebnahmemeldung hat mindestens folgende Angaben und Unterlagen zu enthalten:
   - a. Inbetriebnahmedatum;
-  - b. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 der Niederspannungsinstallationsverordnung vom 7. November 2001[^53] (NIV) inklusive Mess- und Prüfprotokollen;
+  - b. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 der Niederspannungsinstallationsverordnung vom 7. November 2001[^83] (NIV) inklusive Mess- und Prüfprotokollen;
   - c. allfällige Änderungen gegenüber den im Gesuch gemachten Angaben;
-  - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 der Verordnung des UVEK vom 1. November 2017[^54] über den Herkunftsnachweis und die Stromkennzeichnung (HKSV).
+  - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 der Verordnung des UVEK vom 1. November 2017[^84] über den Herkunftsnachweis und die Stromkennzeichnung (HKSV).
 
 ## 5 Übergangsbestimmungen für Anlagen, die vor dem 1. Januar 2013 in Betrieb genommen wurden
 
-- 5.1 Bei Anlagen, die bis zum 31 Dezember 2012 in Betrieb genommen wurden und für die bis zum 31. Juli 2013 ein Wartelistenbescheid ausgestellt wurde (Art. 72 Abs. 4 EnG), gelten für die Anlagendefinition, die Anlagenkategorien und für die Berechnung der Vergütung Anhang 1.2 Ziffern 1, 2, 3.1.1, 3.2 und 3.4*a* der Energieverordnung vom 7. Dezember 1998, in der am 1. Januar 2017 geltenden Fassung[^55]. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
+- 5.1 Bei Anlagen, die bis zum 31 Dezember 2012 in Betrieb genommen wurden und für die bis zum 31. Juli 2013 ein Wartelistenbescheid ausgestellt wurde (Art. 72 Abs. 4 EnG), gelten für die Anlagendefinition, die Anlagenkategorien und für die Berechnung der Vergütung Anhang 1.2 Ziffern 1, 2, 3.1.1, 3.2 und 3.4*a* der Energieverordnung vom 7. Dezember 1998, in der am 1. Januar 2017 geltenden Fassung[^85]. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
 
 5.2 Für integrierte Anlagen müssen mit der Inbetriebnahmemeldung Fotos eingereicht werden, die den Solarstromgenerator während des Baus und nach der Fertigstellung zeigen und aus denen ersichtlich wird, dass eine integrierte Anlage vorliegt.
+
+## 6 Übergangsbestimmung zur Änderung vom 23. November 2022
+
+- Bei Photovoltaikanlagen, die vor dem 1. Januar 2023 in Betrieb genommen wurden, gilt die Anlagendefinition nach bisherigem Recht.
 
 Anhang 1.3
 
@@ -1442,7 +1835,7 @@ Anhang 1.3
 
 - 6.1 Für Betreiber, die für ihre Anlage bis zum 31. Dezember 2017 sowohl einen positiven Bescheid erhalten als auch die vollständige erste Projektfortschrittsmeldung nach bisherigem Recht eingereicht haben, gelten sowohl für die Vergütungsdauer wie auch für die Berechnung der Vergütung die zum Zeitpunkt der Einreichung der ersten Projektfortschrittsmeldung massgebenden Bestimmungen. Die Übergangsbestimmungen, die bis zum 31. Dezember 2017 galten, sind nicht anwendbar.
 - 6.2
-  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^56] aufgrund der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
+  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^86] aufgrund der vollständigen zweiten Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
   - a. spätestens sieben Jahre nach der Mitteilung des positiven Bescheids, sofern der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
   - b. spätestens bis zum 31. Dezember 2019, sofern der Betreiber den positiven Bescheid zwischen dem 1. Januar 2016 und dem 1. Januar 2017 erhalten hat.
 
@@ -1458,10 +1851,10 @@ Anhang 1.4
 
 ## 2 Kategorien
 
-- 2.1 Hydrothermale Geothermie
-- Hydrothermale Geothermieanlagen nutzen für die Produktion von Elektrizität und Wärme hauptsächlich natürlich vorkommendes Heisswasser aus Geothermie-Reservoiren.
+- 2.1 Hydrothermale Geothermieanlagen
+- Hydrothermale Geothermieanlagen nutzen für die Produktion von Elektrizität und Wärme hauptsächlich natürlich vorkommendes Heisswasser aus Geothermiereservoiren.
 - 2.2 Petrothermale Geothermieanlagen
-- Petrothermale Geothermieanlagen müssen für die Produktion von Elektrizität und Wärme das Geothermie-Reservoir vorgängig hydraulisch stimulieren.
+- Petrothermale Geothermieanlagen müssen für die Produktion von Elektrizität und Wärme das Geothermiereservoir vorgängig hydraulisch stimulieren.
 
 ## 3 Mindestanforderungen
 
@@ -1527,12 +1920,12 @@ Anhang 1.4
   Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
   - a. Inbetriebnahmedatum;
   - b. allfällige Änderungen gegenüber den im Gesuch oder der Projektfortschrittsmeldung gemachten Angaben;
-  - c. Bestätigung des Bundesamtes für Landestopographie, dass ihr die Projektantin oder der Projektant sämtliche Geodaten zur Bearbeitung gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^57] zur Verfügung gestellt hat.
+  - c. Bestätigung des Bundesamtes für Landestopographie, dass ihr die Projektantin oder der Projektant sämtliche Geodaten zur Bearbeitung gemäss dem Geoinformationsgesetz vom 5. Oktober 2007[^87] zur Verfügung gestellt hat.
 
 ## 7 Übergangsbestimmungen
 
 - 7.1 Für Betreiber, die für ihre Anlage vor dem 1. Januar 2018 sowohl einen positiven Bescheid erhalten als auch die vollständige Projektfortschrittsmeldung nach bisherigem Recht eingereicht haben, gilt eine Vergütungsdauer von 20 Jahren.
-- 7.2 Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^58] aufgrund der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung spätestens bis zum 31. Dezember 2029 einzureichen.
+- 7.2 Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^88] aufgrund der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung spätestens bis zum 31. Dezember 2029 einzureichen.
 - [tab]
 
 Anhang 1.5
@@ -1591,7 +1984,7 @@ Anhang 1.5
 
 - 2.3 Ökologische Mindestanforderungen
 - 2.3.1 Die Beurteilungsperiode für die ökologischen Mindestanforderungen beträgt drei Monate.
-- 2.3.2 Biogene Treibstoffe haben die Anforderungen zu erfüllen, die zu einer Steuererleichterung für biogene Treibstoffe gemäss Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^59] berechtigen würden.
+- 2.3.2 Biogene Treibstoffe haben die Anforderungen zu erfüllen, die zu einer Steuererleichterung für biogene Treibstoffe gemäss Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^89] berechtigen würden.
 - 2.3.3 Wird ein biogener Treibstoff hergestellt und direkt vor Ort zur Elektrizitätsproduktion eingesetzt, so muss bei der Inbetriebnahme der Anlage eine Bewilligung als Produktionsbetrieb mit Anrecht auf Steuererleichterung von der Oberzolldirektion vorliegen.
 - 2.3.4 Werden biogene Treibstoffe für den Antrieb einer Elektrizitätsproduktionsanlage eingesetzt, so muss im Zeitpunkt der Treibstoffannahme für jeden einzusetzenden Treibstoff eine Nachweisnummer der Oberzolldirektion vorliegen.
 - 2.3.5 Wird biogenes Gas aus dem Erdgasnetz bezogen, so gelten die ökologischen Mindestanforderungen als erfüllt, wenn der Gaslieferant nachweist, dass die bezogene Gasmenge aus dem Erdgasnetz entnommen und vollumfänglich als Biogas aus der von der Gasbranche eingesetzten Clearingstelle ausgebucht worden ist.
@@ -1602,7 +1995,7 @@ Anhang 1.5
 - 3.1.1 Der Vergütungssatz setzt sich aus einer Grundvergütung und, sofern die Voraussetzungen erfüllt sind, aus einem Bonus nach Ziffer 3.3 oder Ziffer 3.4 zusammen. Der Vergütungssatz wird jährlich neu berechnet.
 - 3.1.2 Für die Berechnung der Sätze für die Grundvergütung und die Boni ist die äquivalente Leistung der Anlage massgebend. Diese entspricht dem Quotienten aus der Nettoproduktion in kWh und der Stundensumme des jeweiligen Kalenderjahres. Für das Jahr, in dem die Anlage in Betrieb genommen oder stillgelegt wird, werden bei der Bestimmung der äquivalenten Leistung die vollen Stunden vor der Inbetriebnahme oder nach der Stilllegung der Anlage abgezogen.
 - 3.1.3 Die Sätze der Grundvergütung und der Boni werden anteilsmässig nach den Leistungsklassen gemäss den Ziffern 3.2–3.4 berechnet.
-- 3.1.4 Werden in einem Holzkraftwerk auch problematische Holzabfälle verwendet, die gemäss Artikel 2 Absatz 2 Buchstabe a der Verordnung vom 22. Juni 2005[^60] über den Verkehr mit Abfällen als Sonderabfälle bezeichnet sind, wird der Anteil der Elektrizität, der aufgrund der Verwendung dieser problematischen Holzabfälle erzielt wurde, mit dem halben Vergütungssatz vergütet. Der Anteil berechnet sich aufgrund der verwendeten Energieinhalte.
+- 3.1.4 Werden in einem Holzkraftwerk auch problematische Holzabfälle verwendet, die gemäss Artikel 2 Absatz 2 Buchstabe a der Verordnung vom 22. Juni 2005[^90] über den Verkehr mit Abfällen als Sonderabfälle bezeichnet sind, wird der Anteil der Elektrizität, der aufgrund der Verwendung dieser problematischen Holzabfälle erzielt wurde, mit dem halben Vergütungssatz vergütet. Der Anteil berechnet sich aufgrund der verwendeten Energieinhalte.
 - 3.2 Grundvergütung
 - Der Satz für die Grundvergütung beträgt bei einer Inbetriebnahme ab 1. Januar 2013 je Leistungsklasse:
 
@@ -1709,14 +2102,14 @@ Anhang 1.5
 
 - 9.1 Betreiber, die für ihre Anlage vor dem 1. Januar 2018 sowohl einen positiven Bescheid erhalten als auch die vollständige Projektfortschrittsmeldung nach bisherigem Recht eingereicht haben, haben Anspruch auf den Bonus für externe Wärmenutzung (WKK-Bonus) von 2,5 Rp./kWh gemäss bisherigem Recht.
 - 9.2
-  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^61] aufgrund der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
+  Für Anlagen, die nach Artikel 3*g*<sup>bis</sup> Absatz 4 Buchstabe b Ziffer 1 der Energieverordnung vom 7. Dezember 1998 in der Fassung vom 2. Dezember 2016[^91] aufgrund der vollständigen Projektfortschrittsmeldung auf der Warteliste vorgerückt sind, ist die Inbetriebnahmemeldung innerhalb folgender Fristen einzureichen:
   - a. spätestens sechs Jahre nach der Mitteilung des positiven Bescheids, sofern der Betreiber diesen bis zum 31. Dezember 2015 erhalten hat;
   - b. spätestens bis zum 31. Dezember 2019, sofern der Betreiber den positiven Bescheid zwischen dem 1. Januar 2016 und dem 1. Januar 2017 erhalten hat.
 - 9.3 Für KVA und Schlammverbrennungsanlagen sowie Klärgas- und Deponiegasanlagen, die bereits eine Vergütung nach bisherigem Recht erhalten, gilt für die Anspruchsvoraussetzungen, die Mindestanforderungen und den laufenden Betrieb das bisherige Recht.
 
 Anhang 2.1
 
-(Art. 36, 38 und 41–45)
+(Art. 7, 38, 41–43, 45 und 46*d*)
 
 # Einmalvergütung für Photovoltaikanlagen
 
@@ -1767,7 +2160,30 @@ Anhang 2.1
 
 - 2.5 Für Anlagen mit einer Leistung von ≥30 kW wird der Leistungsbeitrag anteilsmässig über die Leistungsklassen berechnet. Für integrierte Anlagen mit einer Leistung von ≥100 kW, die ab dem 1. Januar 2013 in Betrieb genommen wurden, wird in allen Leistungsklassen ausschliesslich auf die Ansätze für angebaute und freistehende Anlagen abgestellt.
 - 2.6 Anlagen nach Artikel 7 Absatz 3 erhalten die Ansätze für integrierte Anlagen, sofern sie der Kategorie der integrierten Anlagen angehören.
-- 2.7 Der Bonus für integrierte Anlagen mit einem Neigungswinkel von mindestens 75 Grad beträgt 250 Franken pro kW.
+- 2.7 Neigungswinkel- und Höhenbonus
+- 2.7.1 Der Bonus für integrierte Anlagen mit einem Neigungswinkel von mindestens 75 Grad beträgt 250 Franken pro kW.
+- 2.7.2 Der Bonus für angebaute oder freistehende Anlagen mit einem Neigungswinkel von mindestens 75 Grad beträgt 100 Franken pro kW.
+- 2.7.3 Der Bonus für Anlagen, die ab einer Höhe von 1500 m ü. M installiert werden, beträgt 250 Franken pro kW. Der Nachweis, dass die Anlage nicht an ein Gebäude angebaut oder in ein Gebäude integriert wurde, ist mittels Fotos zu erbringen.
+- 2.8 Für integrierte Anlagen, die ab dem 1. Januar 2023 in Betrieb genommen wurden, gelten die folgenden Ansätze:
+
+|  | Leistungsklasse |  |
+|---|---|---|
+| Grundbeitrag (Fr.) | 2–5 kW | 200 |
+|  | >5 kW | 0 |
+| Leistungsbeitrag (Fr./kW) | <30 kW | 440 |
+|  | 30–<100 kW | 330 |
+
+- 2.9 Für angebaute und freistehende Anlagen, die ab dem 1. Januar 2023 in Betrieb genommen wurden, gelten die folgenden Ansätze:
+
+|  | Leistungsklasse |  |
+|---|---|---|
+| Grundbeitrag (Fr.) | 2–5 kW | 200 |
+|  | >5 kW | 0 |
+| Leistungsbeitrag (Fr./kW) | <30 kW | 400 |
+|  | 30–<100 kW | 300 |
+|  | ≥100 kW | 270 |
+
+- 2.10 Für neue Anlagen ohne Eigenverbrauch mit einer Leistung von weniger als 150 kW und für erhebliche Erweiterungen solcher Anlagen um weniger als 150 kW Leistung beträgt der Leistungsbeitrag 450 Franken pro kW, sofern die Anlage oder die Erweiterung ab dem 1. Januar 2023 in Betrieb genommen wurde. Ein Grundbeitrag wird für diese Anlagen nicht ausgerichtet.
 
 ## 3 Gesuch für kleine Anlagen
 
@@ -1781,10 +2197,11 @@ Anhang 2.1
   - f. die Zustimmung der Grundeigentümerinnen und Grundeigentümer;
   - g. die Produzentenkategorie;
   - h. das Inbetriebnahmedatum;
-  - i. das Abnahmeprotokoll mit detaillierter Beschreibung oder der Sicherheitsnachweis nach Artikel 37 NIV[^62] inklusive Mess- und Prüfprotokolle;
-  - j. die Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^63];
+  - i. das Abnahmeprotokoll mit detaillierter Beschreibung oder der Sicherheitsnachweis nach Artikel 37 NIV[^92] inklusive Mess- und Prüfprotokolle;
+  - j. die Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^93];
   - k. für integrierte Anlagen: Fotos, die den Solarstromgenerator während des Baus und nach der Fertigstellung zeigen und aus denen ersichtlich wird, dass eine integrierte Anlage nach Artikel 6 vorliegt;
-  - l. für Anlagen nach Artikel 7 Absatz 3: die Erklärung, dass der Betreiber auf die Vergütung des Leistungsbeitrags für die Leistung ab 100 kW verzichtet.
+  - l. für Anlagen nach Artikel 7 Absatz 3: die Erklärung, dass der Betreiber auf die Vergütung des Leistungsbeitrags für die Leistung ab 100 kW verzichtet;
+  - m. die Erklärung, ob die Anlage die gesamte produzierte Elektrizität einspeist oder ob vom Eigenverbrauch gemäss Artikel 16 EnG Gebrauch gemacht wird.
 
 ## 4 Gesuch und Inbetriebnahmemeldung für grosse Anlagen
 
@@ -1796,7 +2213,8 @@ Anhang 2.1
   - d. geplante Leistung;
   - e. erwartete jährliche Produktion;
   - f. Zustimmung der Grundeigentümerinnen und Grundeigentümer;
-  - g. Produzentenkategorie.
+  - g. Produzentenkategorie;
+  - h. die Erklärung, ob die Anlage die gesamte produzierte Elektrizität einspeist oder ob vom Eigenverbrauch gemäss Artikel 16 EnG Gebrauch gemacht wird.
 - 4.2 Inbetriebnahmemeldung
 -
   Die Inbetriebnahmemeldung hat mindestens folgende Angaben und Unterlagen zu enthalten:
@@ -1808,13 +2226,14 @@ Anhang 2.1
 
 Anhang 2.2
 
-(Art. 47, 53 und 65)
+(Art. 53 und 61)
 
 # Investitionsbeitrag für Wasserkraftanlagen
 
 ## 1 Anlagendefinition
 
-- Die Definition einer Wasserkraftanlage richtet sich nach Anhang 1.1 Ziffer 1.
+- 1.1 Eine Wasserkraftanlage ist eine selbstständig betreibbare technische Einrichtung zur Produktion von Elektrizität aus Wasserkraft.
+- 1.2 Die in Artikel 9 genannten Anlagen gelten als selbständig betreibbar.
 
 ## 2 Inhalt des Gesuchs
 
@@ -1822,20 +2241,20 @@ Anhang 2.2
   Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
   - a. Angaben zur Anlage, insbesondere den Namen der berechtigten Person und den Standort der Zentrale, der Wasserfassungen, der Reservoire und der Wasserrückgabe;
   - b. Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
-  - c. den Nachweis über die Gültigkeit des Wassernutzungsrechts;
-  - d. mittlere mechanische Bruttoleistung des Wassers;
-  - e. installierte Leistung vor und nach der Investition;
-  - f. erwartete Elektrizitätsproduktion in kWh pro Kalenderjahr vor und nach der Investition;
-  - g. erwartetes stündliches Produktionsprofil eines über die Nutzungsdauer der Anlage durchschnittlichen Jahres;
-  - h. mittlere Brutto-Fallhöhe in m vor und nach der Investition;
-  - i. mittlere Netto-Fallhöhe in m vor und nach der Investition;
-  - j. Ausbauwassermenge vor und nach der Investition;
-  - k. nutzbares Speichervolumen vor und nach der Investition;
-  - l. geplantes Inbetriebnahmedatum;
-  - m. für Erweiterungen oder Erneuerungen: Unterlagen, die aufzeigen, dass die Erweiterung oder Erneuerung erheblich ist;
-  - n. technische Beschreibung der Anlage;
+  - c. technische Beschreibung der Anlage;
+  - d. für Erweiterungen oder Erneuerungen: Unterlagen, die aufzeigen, dass die Erweiterung oder Erneuerung erheblich ist;
+  - e. mittlere mechanische Bruttoleistung des Wassers vor und nach der Investition;
+  - f. installierte Leistung vor und nach der Investition;
+  - g. Nutzwassermenge in m<sup>3</sup> gemittelt über je fünf volle Kalenderjahre vor und nach der Investition;
+  - h. Elektrizitätsproduktion in kWh pro Kalenderjahr vor und nach der Investition;
+  - i. mittlere Brutto-Fallhöhe in m vor und nach der Investition;
+  - j. mittlere Netto-Fallhöhe in m vor und nach der Investition;
+  - k. Ausbauwassermenge vor und nach der Investition;
+  - l. nutzbares Speichervolumen vor und nach der Investition;
+  - m. geplantes Baubeginn- und Inbetriebnahmedatum;
+  - n. Nachweis über die Gültigkeit des Wassernutzungsrechts und die rechtskräftige Baubewilligung;
   - o. detaillierte Auflistung der Investitionskosten, aufgeteilt in anrechenbare und nicht anrechenbare Kosten;
-  - p. eine Berechnung der nicht amortisierbaren Mehrkosten.
+  - p. Angaben über anderweitige Finanzhilfen.
 
 ## 3 Nutzungsdauertabelle
 
@@ -1866,69 +2285,49 @@ Anhang 2.2
 
 Anhang 2.3
 
-(Art. 69, 74 und 87)
+(Art. 69, 74 und 83)
 
 # Investitionsbeitrag für Biomasseanlagen
 
-## 1 Kehrichtverbrennungsanlagen (KVA)
+## 1 Anlagendefinition
 
-- 1.1 Energetische Mindestanforderung
-- Ein Investitionsbeitrag wird nur gewährt, wenn die neue Anlage oder die erhebliche Erweiterung eine energetische Nettoeffizienz (ENE) von mindestens 0,9 und die erhebliche Erneuerung eine ENE von mindestens 0,85 aufweist.
-- 1.2 Inhalt des Gesuchs
+- Die Definition der Biomasseanlage richtet sich nach Anhang 1.5 Ziffer 1.
+
+## 2 Biogasanlagen
+
+- 2.1 Allgemeine Anforderungen
+- Die allgemeinen Anforderungen richten sich nach Anhang 1.5 Ziffern 2.1.1 und 2.1.2.
+- 2.2 Energetische Mindestanforderungen
+- Der Wärmebedarf der Energieanlage muss mit der Wärme der WKK-Anlage oder durch den Einsatz von erneuerbaren Energien gedeckt werden.
+- 2.3 Inhalt des Gesuchs
 -
   Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
   - a. Angaben zur Anlage, insbesondere den Namen der berechtigten Person und den Standort;
-  - b Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
-  - c. detaillierte Auflistung der Investitionskosten, aufgeteilt in anrechenbare und nicht anrechenbare Kosten;
-  - d. installierte elektrische Leistung (kWel) vor und nach der Investition;
-  - e. Brutto-Elektrizitäts- und Wärmeproduktion (kWh) pro Kalenderjahr vor und nach der Investition,
-  - f. Netto-Elektrizitätsproduktion sowie extern genutzte Wärme pro Kalenderjahr vor und nach der Investition;
-  - g. Berechnung der nicht amortisierbaren Mehrkosten;
-  - h. geplantes Inbetriebnahmedatum;
-  - i. Zustimmung der Grundeigentümerinnen und Grundeigentümer.
+  - b. Baubewilligung oder Nachweis der Baureife des Projekts, sofern keine Baubewilligung erforderlich ist;
+  - c. Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
+  - d. detaillierte Auflistung der Investitionskosten, aufgeteilt in anrechenbare und nicht anrechenbare Kosten;
+  - e. installierte elektrische Leistung (kWel) vor und nach der Investition;
+  - f. Brutto-Elektrizitäts- und Wärmeproduktion (kWh) pro Kalenderjahr vor und nach der Investition;
+  - g. Netto-Elektrizitätsproduktion sowie extern genutzte Wärme pro Kalenderjahr vor und nach der Investition;
+  - h. geplantes Inbetriebnahmedatum.
+- 2.4 Anlagenbestandteile
+- Die Kosten der folgenden Anlagenbestandteile gelten als anrechenbare Investitionskosten:
 
-1.3 Nutzungsdauertabelle
-
-- Für die Berechnung der nicht amortisierbaren Mehrkosten wird von der folgenden Nutzungsdauer der einzelnen Anlagenbestandteile ausgegangen:
-
-| Anlagenbestandteil | Jahre |
+| Anlagenbestandteil | Nutzungsdauer in Jahren |
 |---|---|
-| Strahlungszüge, Kesseltrommel, Verdampfer, Eco, Konvektionsteil | 15 |
-| Überhitzer | 10 |
-| Turbine, Generator, Hydraulikanlage, Transformator, Kühlkreislauf (Turbine, Generator), Speisewasserpumpen (2 elektrisch, 1 Dampf), Speisewasserbehälter, Luftkondensator, Ejektoren, Kesselablassentspanner, Rohrleitungen und Armaturen, Druckreduzierstation, Kondensatsystem und Speisewasservorwärmung, Turbinenhauskran, Starkstromanschluss, Notstromaggregrat | 25 |
-| Leittechnik (EMSR) | 15 |
+| Gebäudeteile Vorgrube, Zwischenlager, Lagerbehälter, Gärrestlager, Fermenter, Gasspeicher, Gebäudeanteil Blockheizkraftwerk (BHKW), Rohrleitungen, betriebseigene Gasleitungen bis 300 m, Isolationen, Armaturen | 25 |
+| Zerkleinerer, Querstromzerspaner, Siebe, Hygienisierung, Mischeinrichtung, Separation | 15 |
+| Gasaufbereitung, Wärmeauskopplung, Abgassystem, Druckluftsystem, Lüftungssystem | 10 |
+| BHKW inkl. Notkühlung, Mikrogasturbine, Druckanpassung, <br>Generator, Transformator, Kondensatsystem, Notfackel | 10 |
+| Leittechnik (Elektrische Mess-, Steuerungs- und Regeltechnik, EMSR) | 15 |
 
-## 2 Klärgasanlagen
+## 3 Holzkraftwerke
 
-- 2.1 Energetische Mindestanforderungen
-- Der Faulturm muss mit Abwärme geheizt werden und das WKK-Modul muss einen minimalen elektrischen Wirkungsgrad gemäss dem Diagramm in Anhang 1.5 Ziffer 2.2.4 Buchstabe a erreichen.
-- 2.2 Inhalt des Gesuchs
--
-  Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
-  - a. Angaben zur Anlage, insbesondere den Namen der berechtigten Person und den Standort);
-  - b. Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
-  - c. detaillierte Auflistung der Investitionskosten, aufgeteilt in anrechenbare und nicht anrechenbare Kosten;
-  - d. installierte elektrische Leistung (kWel) vor und nach der Investition;
-  - e. erwartete Elektrizitätsproduktion pro Kalenderjahr vor und nach der Investition;
-  - f. eine Berechnung der nicht amortisierbaren Mehrkosten;
-  - g. geplantes Inbetriebnahmedatum;
-  - h. Einwohnerwerte der Kläranlage;
-  - i. Zustimmung der Grundeigentümerinnen und Grundeigentümer.
-- 2.3 Nutzungsdauertabelle
-- Für die Berechnung der nicht amortisierbaren Mehrkosten wird von der folgenden Nutzungsdauer der einzelnen Anlagenbestandteile ausgegangen:
-
-| Anlagenbestandteil | Jahre |
-|---|---|
-| Gebäude Gasometer, Gebäudeanteil für BHKW, Gasmessraum, Leitungen | 25 |
-| BHKW inkl. Notkühlung | 10 |
-| Gasometer, Armaturen, Kiesfilter, Gasdruckerhöhungsgebläse, Gaskühlung, Gasreinigung, Siloxanentfernung | 15 |
-| Leittechnik (EMSR) | 15 |
-
-## 3 Holzkraftwerke von regionaler Bedeutung
-
-- 3.1 Energetische Mindestanforderungen
-- Für Blockheizkraftwerks-Anlagen gelten die energetischen Mindestanforderungen nach Anhang 1.5 Ziffer 2.2.4 und für Dampfprozesse diejenigen nach Anhang 1.5 Ziffer 2.2.3. Wenn gleichzeitig mit dem Bau oder der Erweiterung der Anlage ein Fernwärmenetz oder eine andere Einrichtung für die Nutzung der Wärme errichtet oder erweitert wird, müssen die energetischen Mindestanforderungen im Zeitpunkt der definitiven Festsetzung des Investitionsbeitrags nicht erfüllt sein; die energetischen Mindestanforderungen müssen aber voraussichtlich innerhalb einer angemessenen Frist erfüllt werden.
-- 3.2 Inhalt des Gesuchs
+- 3.1 Allgemeine Anforderungen
+- Die allgemeinen Anforderungen richten sich nach Anhang 1.5 Ziffern 2.1.1 und 2.1.2.
+- 3.2 Energetische Mindestanforderungen
+- Ein Investitionsbeitrag wird nur gewährt, wenn die neue Anlage oder die erhebliche Erweiterung die energetischen Mindestanforderungen nach Anhang 1.5 Ziffer 2.2.3 erfüllt. Wenn gleichzeitig mit dem Bau oder der Erweiterung der Anlage ein Fernwärmenetz oder eine andere Einrichtung für die Nutzung der Wärme errichtet oder erweitert wird, müssen die energetischen Mindestanforderungen im Zeitpunkt der definitiven Festsetzung des Investitionsbeitrags nicht erfüllt sein; die energetischen Mindestanforderungen müssen aber innerhalb einer angemessenen Frist erfüllt werden.
+- 3.3 Inhalt des Gesuchs
 -
   Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
   - a. Angaben zur Anlage, insbesondere den Namen der berechtigten Person und den Standort;
@@ -1937,27 +2336,288 @@ Anhang 2.3
   - d. installierte elektrische Leistung (kWel) vor und nach der Investition;
   - e. Brutto-Elektrizitäts- und Wärmeproduktion (kWh) pro Kalenderjahr vor und nach der Investition;
   - f. Netto-Elektrizitätsproduktion sowie extern genutzte Wärme pro Kalenderjahr vor und nach der Investition;
-  - g. eine Berechnung der nicht amortisierbaren Mehrkosten;
-  - h. geplantes Inbetriebnahmedatum;
-  - i. Zustimmung der Grundeigentümerinnen und Grundeigentümer.
-- 3.3 Nutzungsdauertabelle
-- Für die Berechnung der nicht amortisierbaren Mehrkosten wird von der folgenden Nutzungsdauer der einzelnen Anlagenbestandteile ausgegangen:
+  - g. geplantes Inbetriebnahmedatum.
+- 3.4 Anlagenbestandteile
+- Die Kosten der folgenden Anlagenbestandteile gelten als anrechenbare Investitionskosten:
 
-| Anlagenbestandteil | Jahre |
+| Anlagenbestandteil | Nutzungsdauer in Jahren |
 |---|---|
 | Gebäudeteile, Silo, Krananlagen | 25 |
-| Feuerung, Brennstofftransport, Entaschung, Luftventilatoren, Luftkanäle, Rauchgasventilator, Ascheförderung, Strahlungszüge, Kesseltrommel, Verdampfer, Eco, Rauchgasreinigung, ORC, Holzvergaser | 15 |
+| Feuerung, Brennstofftransport, Entaschung, Luftventilatoren, Luftkanäle, Rauchgasventilator, Ascheförderung, Strahlungszüge, Kesseltrommel, Verdampfer, Eco, Rauchgasreinigung, Organic Ranking Cycle, Holzvergaseranlage | 15 |
 | Überhitzer | 10 |
 | Turbine, Generator, Hydraulikanlage, Transformator, Kühlkreislauf (Turbine, Generator), Speisewasserpumpen, Speisewasserbehälter, Luftkondensator, Rohrleitungen und Armaturen, Druckreduzierstation, Kondensatsystem, Speisewasservorwärmung, Starkstromanschluss | 25 |
 | Leittechnik (EMSR) | 15 |
 
+## 4 Kehrichtverbrennungsanlagen
+
+- 4.1 Energetische Mindestanforderung
+- Ein Investitionsbeitrag wird nur gewährt, wenn die neue Anlage oder die erhebliche Erweiterung eine energetische Nettoeffizienz (ENE) von mindestens 0,9 und die erhebliche Erneuerung eine ENE von mindestens 0,85 aufweist.
+- 4.2 Inhalt des Gesuchs
+-
+  Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
+  - a. Angaben zur Anlage, insbesondere den Namen der berechtigten Person und den Standort;
+  - b. Baubewilligung oder Nachweis der Baureife des Projekts, sofern keine Baubewilligung erforderlich ist;
+  - c. Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
+  - d. detaillierte Auflistung der Investitionskosten, aufgeteilt in anrechenbare und nicht anrechenbare Kosten;
+  - e. installierte elektrische Leistung (kWel) vor und nach der Investition;
+  - f. Brutto-Elektrizitäts- und Wärmeproduktion (kWh) pro Kalenderjahr vor und nach der Investition;
+  - g. Netto-Elektrizitätsproduktion sowie extern genutzte Wärme pro Kalenderjahr vor und nach der Investition;
+  - h. geplantes Inbetriebnahmedatum.
+- 4.3 Anlagenbestandteile
+- Die Kosten der folgenden Anlagenbestandteile gelten als anrechenbare Investitionskosten:
+
+| Anlagenbestandteil | Nutzungsdauer in Jahren |
+|---|---|
+| Strahlungszüge, Kesseltrommel, Verdampfer, Eco, Konvektionsteil | 15 |
+| Überhitzer | 10 |
+| Turbine, Generator, Hydraulikanlage, Transformator, Kühlkreislauf (Turbine, Generator), Speisewasserpumpen (2 elektrisch, 1 Dampf), Speisewasserbehälter, Luftkondensator, Ejektoren, Kesselablassentspanner, Rohrleitungen und Armaturen, Druckreduzierstation, Kondensatsystem und Speisewasservorwärmung, Turbinenhauskran, Starkstromanschluss, Notstromaggregrat | 25 |
+| Leittechnik (EMSR) | 15 |
+
+## 5 Schlammverbrennungsanlagen
+
+- 5.1 Anforderungen an den Schlamm und die Verbrennung
+- Es darf nur entwässerter Schlamm oder biogener Abfall, der mit erneuerbarer Energie getrocknet wurde, eingesetzt werden. Als Zusatzbrennstoffe dürfen nur erneuerbare Energieträger eingesetzt werden.
+- 5.2 Für die energetischen Mindestanforderungen, Inhalt des Gesuchs und Nutzungsdauertabelle gelten dieselben Anforderungen wie für KVA.
+
+## 6 Klärgas- und Deponiegasanlagen
+
+- 6.1 Energetische Mindestanforderungen
+- Der Faulturm muss mit Abwärme geheizt werden.
+- 6.2 Inhalt des Gesuchs
+-
+  Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
+  - a. Angaben zur Anlage, insbesondere den Namen der berechtigten Person und den Standort;
+  - b. Baubewilligung oder Nachweis der Baureife des Projekts, sofern keine Baubewilligung erforderlich ist;
+  - c. Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
+  - d. detaillierte Auflistung der Investitionskosten, aufgeteilt in anrechenbare und nicht anrechenbare Kosten;
+  - e. installierte elektrische Leistung (kWel) vor und nach der Investition;
+  - f. erwartete Elektrizitätsproduktion pro Kalenderjahr vor und nach der Investition;
+  - g. geplantes Inbetriebnahmedatum;
+  - h. Einwohnerwerte der Kläranlage.
+- 6.3 Anlagenbestandteile
+- Die Kosten der folgenden Anlagenbestandteile gelten als anrechenbare Investitionskosten:
+
+| Anlagenbestandteil | Nutzungsdauer in Jahren |
+|---|---|
+| Gebäude Gasometer, Gebäudeanteil für BHKW, Gasmessraum, Leitungen | 25 |
+| BHKW inkl. Notkühlung | 10 |
+| Gasometer, Armaturen, Kiesfilter, Gasdruckerhöhungsgebläse, Gaskühlung, Gasreinigung, Siloxanentfernung, Notfackel | 15 |
+| Leittechnik (EMSR) | 15 |
+
+Anhang 2.4
+
+(Art. 87*d*)
+
+# Investitionsbeitrag für Windenergieanlagen
+
+## 1 Anlagendefinition
+
+- Die Definition der Windenergieanlage richtet sich nach Anhang 1.3 Ziffer 1.
+
+## 2 Inhalt des Gesuchs
+
+-
+  Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
+  - a. Angaben zur Anlage, insbesondere Angaben über den Perimeter des Projekts, den Standort der geplanten Windenergieanlage und den Namen der berechtigten Person;
+  - b. Projektbeschrieb mit Zeitplan der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
+  - c. technische Beschreibung der Anlage, insbesondere Angaben zum geplanten Windenergieanlagentyp und zum geplanten Netzanschluss (Netzbetreiber, Netzebene, Planskizze);
+  - d. Ertragsgutachten, das die Anforderungen nach Ziffer 3.3 erfüllt;
+  - e. detaillierte Auflistung der Investitionskosten, aufgeteilt in anrechenbare und nicht anrechenbare Kosten.
+
+## 3 Mindestanforderungen an Windmessungen, Windmessdaten und Ertragsgutachten
+
+- 3.1 Mindestanforderungen an Windmessungen für den Standort einer neuen Anlage
+-
+  Bei Windmessungen sind mindestens folgende Anforderungen einzuhalten:
+  - a. Der Windmessmast ist innerhalb des Parkperimeters zu errichten.
+  - b. Die Höhe des Windmessmastes muss mindestens 2/3 der Nabenhöhe der Windenergieanlage oder mindestens 100 m betragen. Ist der Windmessmast kleiner, so müssen ergänzende LiDAR- oder SODAR-Messungen im Parkperimeter durchgeführt werden.
+  - c. Die Messung ist mit Windrichtungssensoren und kalibrierten Windgeschwindigkeitssensoren auf mindestens zwei Höhen vorzunehmen, wobei der oberste Messpunkt höchstens 2 m unter der Mastspitze liegen darf.
+  - d. Die Windmessung muss während mindestens 12 Monaten ohne Unterbruch durchgeführt werden.
+  - e. Die Windmessdaten müssen über mindestens 80 Prozent der Zeit verfügbar sein.
+- 3.2 Mindestanforderungen an Windmessungen von bestehenden Windenergieanlagen (Betriebsdaten)
+-
+  Bei Windmessdaten von bestehenden Windenergieanlagen sind folgende Anforderungen einzuhalten:
+  - a. Die Windenergieanlage muss sich im Parkperimeter befinden.
+  - b. Die Windmessdaten müssen auf Nabenhöhe der Windturbine gemessen werden.
+  - c. Die Windmessdaten müssen für einen Zeitraum von mindestens 12 Monate ohne Unterbruch vorliegen.
+  - d. Die Windmessdaten müssen über mindestens 80 Prozent der Zeit verfügbar sein.
+- 3.3 Mindestanforderungen an Ertragsgutachten
+-
+  Ertragsgutachten haben mindestens folgende Informationen zu enthalten:
+  - a. Dokumentation der Windmessung oder der Betriebsdaten;
+  - b. Anzahl der geplanten Windenergieanlagen sowie deren Dimensionen und Nennleistung;
+  - c. Ertragsprognosen für alle geplanten Anlagenstandorte mit dem geeignetsten Windenergieanlagentyp.
+
+Anhang 2.5
+
+(Art. 87*r* und 87*t*)
+
+# Investitionsbeiträge für die Prospektion und die Erschliessung eines Geothermiereservoirs
+
+## 1 Definitionen
+
+- 1.1 Erkundung
+- Die Erkundung des Untergrunds erfolgt mittels Prospektion und Erschliessung und dient dem Nachweis eines Geothermiereservoirs, das genutzt werden soll.
+- 1.2 Prospektion
+- Die Prospektion umfasst Untersuchungen, die der Charakterisierung des Untergrunds eines vermuteten Geothermiereservoirs und der Bestimmung des obertägigen Standortes sowie des unterirdischen Landepunktes einer Explorationsbohrung dienen.
+- 1.3 Erschliessung
+- Die Erschliessung umfasst die Exploration mittels Bohrungen für das Zutage-fördern von Heisswasser sowie für eine allfällige Rückführung des entnommenen Wassers in das Geothermiereservoir.
+
+## 2 Anrechenbare Investitionskosten
+
+- 2.1
+  Im Rahmen der Prospektion sind insbesondere Kosten anrechenbar für:
+  - a. die Akquisition neuer Geodaten im Prospektionsgebiet;
+  - b. Arbeiten, die für die Akquisition neuer Geodaten anfallen;
+  - c. die Analyse und Interpretation der Geodaten.
+- 2.2
+  Im Rahmen der Erschliessung sind insbesondere Kosten anrechenbar für:
+  - a. die Vorbereitung, die Erstellung und den Abbau des Bohrplatzes;
+  - b. Bohrungen einschliesslich Verrohrung, Zementation und Komplettierung für die geplanten Produktions-, Injektions- und Horchbohrungen;
+  - c. Bohrloch- und Reservoirstimulationen;
+  - d. Bohrlochtests;
+  - e. Bohrlochmessungen inklusive Instrumentierung;
+  - f. Zirkulationstests;
+  - g. Analysen vorgefundener Substanzen;
+  - h. die geologische Begleitung, Datenanalyse und Interpretation.
+- 2.3 Nicht anrechenbar sind die Kosten, die im Rahmen von behördlichen Abläufen anfallen.
+
+## 3 Verfahren für einen Prospektionsbeitrag
+
+- 3.1 Gesuch
+-
+  Das Gesuch muss Auskunft geben über die technischen, ökonomischen, rechtlichen, sicherheits- und umweltschutzrelevanten sowie die organisatorischen Belange des Projekts, insbesondere über:
+  - a. den Stand des heutigen Wissens im Erkundungsgebiet mittels einer Aufarbeitung aller bestehenden Geodaten, Analysen und Interpretationen;
+  - b. die erdwissenschaftlichen Prospektionen, die für die Bestimmung des Standorts und des Landungspunkts der Explorationsbohrung geplant sind, die der Auffindung und Charakterisierung des Geothermiereservoirs dienen und die darüber informieren, wie hoch die Wahrscheinlichkeit ist, ein solches Reservoir zu finden;
+  - c. mögliche Nutzungskonzepte bei erfolgreicher Prospektion sowie vorläufige Wirtschaftlichkeitsberechnungen;
+  - d. die detaillierten Terminpläne und Kostenschätzungen mit Abweichungen von höchstens 20 Prozent;
+  - e. die Massnahmen, die geplant sind zur Erfassung von Gefahren und Risiken für Gesundheit, Arbeits- und Betriebssicherheit und Umwelt, insbesondere Trinkwasserressourcen, und zur Minderung der Risiken auf ein Niveau, das möglichst gering und vernünftigerweise praktikabel ist.
+- 3.2 Prüfung des Gesuchs
+- 3.2.1 Das BFE ernennt eine Vertreterin oder einen Vertreter des Bundesamtes für Landestopografie (swisstopo) insbesondere für die Beurteilung der erdwissenschaftlichen Projektkomponenten und des Mehrwerts für die Erkundung der Schweiz in das unabhängige Expertengremium.
+- 3.2.2
+  Das Expertengremium prüft und beurteilt das Gesuch anhand der Auskünfte nach Ziffer 3.1 und insbesondere hinsichtlich:
+  - a. der geplanten Prospektionsarbeiten und des Projektmanagements;
+  - b. des technischen und qualitativen Standes der geplanten Arbeiten und des Innovationsgehalts;
+  - c. der Frage, um wie viel die Prospektionsarbeiten die Wahrscheinlichkeit erhöhen, ein Geothermiereservoir mittels einer Explorationsbohrung vorzufinden;
+  - d. des Mehrwerts für die Erkundung des Untergrunds der Schweiz nach Geothermiereservoiren;
+  - e. des Managements der Risiken für die Gesundheit, die Arbeits- und Betriebssicherheit und die Umwelt.
+- 3.2.3
+  Beurteilt das Expertengremium das Projekt positiv, so gibt es dem BFE insbesondere eine Empfehlung ab über:
+  - a. die zu erwartende Erhöhung der Wahrscheinlichkeit, ein Geothermiereservoir vorzufinden;
+  - b. die Fristen für die Projektetappen;
+  - c. die Höhe des zu gewährenden Prospektionsbeitrags;
+  - d. die Einsetzung einer Vertreterin oder eines Vertreters des swisstopo als Projektbegleiterin oder als Projektbegleiter.
+- 3.3 Vertrag
+-
+  Kann der Prospektionsbeitrag gewährt werden, so werden im Vertrag nach Artikel 87*t* Absatz 1 insbesondere folgende Punkte geregelt:
+  - a. die von der Gesuchstellerin oder dem Gesuchsteller zu erreichenden Meilensteine und die einzuhaltenden Termine;
+  - b. die Informationspflicht der Gesuchstellerin oder des Gesuchstellers gegenüber dem BFE namentlich bezüglich der Finanzrapporte, der Schlussabrechnungen und allfälliger Änderungen des Projekts;
+  - c. Umfang, Bedingungen und Fälligkeiten des Prospektionsbeitrags;
+  - d. die unentgeltliche Übertragung der Anlage auf den Bund und die Einräumung eines Kaufrechts am Grundstück zugunsten des Bundes, wenn ein Projekt nicht weiterverfolgt und auch nicht anderweitig genutzt wird; vorbehalten bleiben kantonale Monopole;
+  - e. die Offenlegung aller finanzieller Daten, die zur Berechnung allfälliger Verluste oder Gewinne nach den Artikeln 34 und 34*a* notwendig sind;
+  - f. Gründe, die zur Vertragsauflösung führen;
+  - g. weitere Auflagen.
+- 3.4 Projektdurchführung und Projektabschluss
+- 3.4.1 Die Projektantin oder der Projektant führt die geplanten Prospektionsarbeiten durch.
+- 3.4.2 Die Projektbegleiterin oder der Projektbegleiter begleitet das Projekt während der Prospektionsarbeiten und evaluiert die Ergebnisse der Arbeiten der Prospektion. Sie oder er kann zur Erfüllung ihrer oder seiner Aufgaben das Expertengremium beiziehen. Sie oder er erstattet dem BFE und dem Expertengremium regelmässig Bericht.
+- 3.4.3 Werden die Meilensteine oder die Termine nach Ziffer 3.3 Buchstabe a nicht eingehalten, so kann das BFE den Vertrag unverzüglich auflösen.
+- 3.4.4 Nach Abschluss der Arbeiten evaluiert das Expertengremium zuhanden des BFE die Ergebnisse der Prospektionsarbeiten und beurteilt die Ergebnisse hinsichtlich der erwarteten Erhöhung der Wahrscheinlichkeit, ein vermutetes Geothermiereservoir vorzufinden.
+
+## 4 Verfahren für eine Unterstützung der Erschliessung
+
+- 4.1 Gesuch
+-
+  Das Gesuch muss Auskunft geben über die technischen, ökonomischen, rechtlichen, sicherheits- und umweltschutzrelevanten sowie organisatorischen Belange des Projekts, insbesondere über:
+  - a. das detaillierte Bohr-, Komplettierungs-, Mess- und Testprogramm aller geplanten Bohrungen;
+  - b. die detaillierten Terminpläne und Kostenschätzungen mit Abweichungen von höchstens 20 Prozent;
+  - c. die erwarteten Eigenschaften des vermuteten Geothermiereservoirs, insbesondere die Temperatur im Bohrloch auf Höhe des Reservoirs und die Transporteigenschaften des Reservoirs;
+  - d. die geplante Verwendung der Bohrungen und des Geothermiereservoirs, falls die Ergebnisse nicht den Erwartungen entsprechen;
+  - e. die geplanten Massnahmen zur Erfassung der Gefahren und der Risiken für Gesundheit, Arbeits- und Betriebssicherheit und Umwelt, insbesondere für Trinkwasserressourcen, und die geplanten Massnahmen für die Minderung dieser Risiken auf ein Niveau, das möglichst gering und vernünftigerweise praktikabel ist;
+  - f. die Innovationen, die geplant sind, um die Geothermiereservoire in der Schweiz erfolgversprechend und zuverlässig zu erschliessen;
+  - g. den Stellenwert der Erschliessungsarbeiten in Bezug auf die Erkundung des Untergrunds der Schweiz nach Geothermiereservoiren;
+  - h. die vorgesehene juristische Form sowie den Namen oder die Firma der Betreibergesellschaft;
+  - i. die Finanzierung und die Verwaltungskosten der Erschliessungs-, Errichtungs-, Ausbau-, Betriebs- und Rückbauphasen;
+  - j. die Inwertsetzung des Geothermiereservoirs anhand eines Nutzungskonzepts, die voraussichtlichen Strom- und Wärmeabnehmerinnen und -abnehmer sowie deren Einbindung in das Projekt und die erwarteten Minderungen der CO<sub>2</sub>-Emissionen.
+- 4.2 Prüfung des Gesuchs
+- 4.2.1 Das BFE ernennt in das unabhängige Expertengremium eine Vertreterin oder einen Vertreter des swisstopo insbesondere für die Beurteilung der erdwissenschaftlichen Projektkomponenten und des Mehrwerts für die Erkundung der Schweiz.
+- 4.2.2
+  Das Expertengremium prüft und beurteilt das Gesuch anhand der Auskünfte nach Ziffer 4.1 und insbesondere hinsichtlich:
+  - a. der erwarteten Eigenschaften des vermuteten Geothermiereservoirs, insbesondere der Temperatur im Bohrloch auf Höhe des Reservoirs und der Transporteigenschaften des Reservoirs;
+  - b. des technischen und qualitativen Standes der geplanten Arbeiten und des Innovationsgehalts;
+  - c. des Mehrwerts für die Erkundung des Untergrunds der Schweiz nach Geothermiereservoiren;
+  - d. des Managements der Risiken für Gesundheit, Arbeits- und Betriebssicherheit sowie Umwelt.
+- 4.2.3
+  Beurteilt das Expertengremium das Gesuch positiv, so gibt es dem BFE insbesondere eine Empfehlung ab über:
+  - a. die erwartete Temperatur des Reservoirs im Bohrloch auf Höhe des Reservoirs und die Transporteigenschaften des Reservoirs;
+  - b. die Fristen für die Projektetappen;
+  - c. die Höhe des zu gewährenden Erschliessungsbeitrags;
+  - d. die Einsetzung einer unabhängigen Fachperson als Projektbegleiterin oder Projektbegleiter.
+- 4.3 Vertrag
+-
+  Kann der Erschliessungsbeitrag gewährt werden, so werden im Vertrag nach Artikel 87*t* Absatz 1 insbesondere folgende Punkte geregelt:
+  - a. die von der Gesuchstellerin oder dem Gesuchsteller zu erreichenden Meilensteine und die einzuhaltenden Termine;
+  - b. die Informationspflicht der Gesuchstellerin oder des Gesuchstellers gegenüber dem BFE namentlich bezüglich der Finanzrapporte, der Schlussabrechnungen und allfälliger Änderungen des Projekts;
+  - c. Umfang, Bedingungen und Fälligkeiten des Erschliessungsbeitrags;
+  - d. die unentgeltliche Übertragung der Anlage auf den Bund und die Einräumung eines Kaufrechts am Grundstück zugunsten des Bundes, wenn ein Projekt nicht weiterverfolgt und auch nicht anderweitig genutzt wird; vorbehalten bleiben kantonale Monopole;
+  - e. die Offenlegung aller finanziellen Daten, die zur Berechnung allfälliger Verluste oder Gewinne nach den Artikeln 34 und 34*a* notwendig sind;
+  - f. Gründe, die zur Vertragsauflösung führen;
+  - g. weitere Auflagen.
+- 4.4 Projektdurchführung und Projektabschluss
+- 4.4.1 Die Projektantin oder der Projektant führt die geplanten Erschliessungsarbeiten durch.
+- 4.4.2 Die Projektbegleiterin oder der Projektbegleiter begleitet das Projekt während der Erschliessungsarbeiten und evaluiert die Ergebnisse der Erschliessungsarbeiten, insbesondere hinsichtlich Temperatur und Transporteigenschaften des Reservoirs. Sie oder er kann zur Erfüllung ihrer oder seiner Aufgaben das Expertengremium beiziehen. Sie oder er erstattet dem BFE und dem Expertengremium regelmässig Bericht.
+- 4.4.3 Werden die Meilensteine oder die Termine nach Ziffer 4.3 Buchstabe a nicht eingehalten, so kann das BFE den Vertrag unverzüglich auflösen.
+- 4.4.4 Spätestens sechs Monate nach Abschluss der Erschliessungsarbeiten evaluiert das Expertengremium die Ergebnisse der Erschliessungsarbeiten.
+- 4.4.5 Das BFE teilt der Projektantin oder dem Projektanten das Resultat der Prüfung, insbesondere dasjenige hinsichtlich des Geothermiereservoirs mit.
+
+## 5 Zugang zu den und Nutzung der Geodaten
+
+- 5.1 Die Gesuchstellerin oder der Gesuchsteller stellt dem swisstopo und dem Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen Geodaten nach den technischen Vorgaben des swisstopo unentgeltlich zur Verfügung.
+- 5.2
+  Die Geodaten dürfen genutzt werden:
+  - a. vom swisstopo gemäss den Zielsetzungen des Geoinformationsgesetzes vom 5. Oktober 2007[^94] und der Landesgeologieverordnung vom 21. Mai 2008[^95];
+  - b. von den Standortkantonen gemäss den jeweiligen kantonalen Regelungen.
+- 5.3 swisstopo stellt die primären und die prozessierten primären Geodaten innert 24 Monaten nach Abschluss der Prospektion und innert 12 Monaten nach Abschluss der Erschliessung der Öffentlichkeit zur Verfügung.
+
+Anhang 2.6
+
+(Art. 87*r* und 87*t*)
+
+# Investitionsbeitrag für Geothermieanlagen
+
+## 1 Anlagendefinition
+
+- Die Definition einer Geothermieanlagen richtet sich nach Anhang 1.4 Ziffer 1.
+
+## 2 Mindestanforderungen
+
+- Die Mindestanforderungen richten sich nach Anhang 1.4 Ziffer 3.
+
+## 3 Inhalt des Gesuchs
+
+-
+  Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
+  - a. Angaben zur Anlage, insbesondere den Namen des Betreibers und den Standort der Anlage;
+  - b. Zustimmung der Grundeigentümerinnen und Grundeigentümer;
+  - c. elektrische und thermische Nennleistung;
+  - d. projektierte jährliche Brutto- und Nettoproduktion von Elektrizität und Wärme;
+  - e. projektierte Wärmenutzung und Zustimmung der voraussichtlichen Wärmeabnehmerinnen und Wärmeabnehmer;
+  - f. Rückkühlmedium;
+  - g. Anlagenplan;
+  - h. Monitoring und Reporting-Plan, insbesondere betreffend Seismizität, Reservoirzustand und Produktivität;
+  - i. Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen für die Ausrichtung eines Investitionsbeitrags erfüllt werden;
+  - j. detaillierte Terminpläne und Kostenschätzungen mit Abweichungen von höchstens 20 Prozent.
+
 Anhang 3
 
-(Art. 66)
+(Art. 90)
 
 # Bestimmung des durchschnittlichen Kapitalkostensatzes
 
-## 1 Abweichung von Ziffer 1.1 Anhang 1 StromVV[^64]
+## 1 Kalkulatorischer Zinssatz
+
+- Der kalkulatorische Zinssatz entspricht dem durchschnittlichen Kapitalkostensatz. Die Berechnung und die Bekanntgabe richten sich unter Vorbehalt der in Ziffer 3 genannten Abweichungen nach Artikel 13 Absätze 3 Buchstabe b und 3<sup>bis</sup> in Verbindung mit Anhang 1 der Stromversorgungsverordnung vom 14. März 2008[^96] (StromVV).
+
+## 1a Abweichung von Ziffer 1.1 Anhang 1 StromVV
 
 - Der Eigenkapitalkostensatz und der Fremdkapitalkostensatz werden je mit 50 Prozent gewichtet.
 
@@ -2000,67 +2660,237 @@ Anhang 3
   - j. 2.625 Prozent oder mehr 2,75 Prozent
 - 4.2 Die Grenzwerte, deren Über- oder Unterschreitung zu berücksichtigen ist, liegen bei 0,625, 0,875, 1,125, 1,375, 1,625, 1,875, 2,125, 2,375 und 2,625 Prozent.
 
+Anhang 4
+
+(Art. 63, 83, 87*m*, 87*z*<sup>ter</sup>)
+
+# Berechnung der ungedeckten Kosten
+
+## 1 Allgemeine Berechnungsgrundlagen
+
+- 1.1 Grundsätze
+- 1.1.1 Die ungedeckten Kosten gemäss Artikel 29 Absatz 3 Buchstabe b<sup>bis</sup> EnG entsprechen dem Nettobarwert aller anrechenbaren Geldabflüsse und aller anzurechnenden Geldzuflüsse.
+- 1.1.2 Die anrechenbaren Geldabflüsse und anzurechnenden Geldzuflüsse sind mit dem kalkulatorischen Zinssatz gemäss Anhang 3 zu diskontieren.
+- 1.2. Anrechenbare Geldabflüsse
+- 1.2.1
+  Die anrechenbaren Geldabflüsse setzen sich zusammen aus:
+  - a. den anrechenbaren Investitionskosten;
+  - b. den Kosten für den Anlagenbetrieb und den Unterhalt sowie den übrigen Betriebskosten (jährlich maximal 2 Prozent der anrechenbaren Investitionskosten);
+  - c. den Ersatzinvestitionen.
+- 1.2.2 Die anrechenbaren Geldabflüsse sind über die verbleibende Nutzungsdauer des langlebigsten Anlagenbestandteils zu berücksichtigen.
+- 1.3 Anzurechnende Geldzuflüsse
+- Als anzurechnende Geldzuflüsse gelten sämtliche Geldzuflüsse, die aufgrund der Investition erzielt werden können.
+
+## 2 Berechnung bei Wasserkraftanlagen
+
+- 2.1
+  Bei Wasserkraftanlagen sind zusätzlich zu Ziffer 1.2 folgende Geldabflüsse anrechenbar:
+  - a. Kosten für die Energie, die allfällige Zubringerpumpen benötigen, zu Marktpreisen;
+  - b. Kosten für den Einstauersatz;
+  - c. Wasserzinsen;
+  - d. direkte Steuern.
+- 2.2 Benötigt eine Wasserkraftanlage eine Konzession, so sind die anrechenbaren Geldabflüsse in Abweichung von Ziffer 1.2.2 über die verbleibende Konzessionsdauer zu berücksichtigen.
+- 2.3 Die anzurechnenden Geldzuflüsse berechnen sich gestützt auf ein wirtschaftlich optimiertes stündliches Profil oder gestützt auf Standardproduktionsprofile für die Nettoproduktion über die verbleibende Konzessionsdauer.
+- 2.4 Investitionen werden über ihre Nutzungsdauer linear abgeschrieben, und allfällige Restwerte werden am Ende der Konzessionsdauer als Geldzuflüsse berücksichtigt.
+
+Anhang 5
+
+(Art. 96*b,*96*e* und 96*h*)
+
+# Betriebskostenbeitrag für Biomasseanlagen
+
+## 1 Anlagendefinition
+
+- Die Definition der Biomasseanlage richtet sich nach Anhang 1.5 Ziffer 1.
+
+## 2 Mindestanforderungen
+
+- Die Mindestanforderungen richten sich nach Anhang 1.5 Ziffer 2.
+
+## 3 Beitragssatz
+
+- 3.1 Berechnung des Beitragssatzes
+- 3.1.1 Der Beitragssatz setzt sich aus einem Grundbeitrag und, sofern die Voraussetzungen erfüllt sind, aus einem Bonus nach Ziffer 3.3, 3.4 oder 3.5 zusammen. Der Beitragssatz wird jährlich neu berechnet.
+- 3.1.2 Für die Berechnung der Sätze für den Grundbeitrag und die Boni ist die äquivalente Leistung der Anlage massgebend. Diese entspricht dem Quotienten aus der Nettoproduktion in kWh und der Stundensumme des jeweiligen Kalenderjahres. Für das Jahr, in dem die Anlage in Betrieb genommen oder stillgelegt wird, werden bei der Bestimmung der äquivalenten Leistung die vollen Stunden vor der Inbetriebnahme oder nach der Stilllegung der Anlage abgezogen.
+- 3.1.3 Die Sätze des Grundbeitrags und der Boni werden anteilsmässig nach den Leistungsklassen gemäss den Ziffern 3.2–3.5 berechnet.
+- 3.1.4 Werden in einem Holzkraftwerk auch problematische Holzabfälle verwendet, die gemäss Artikel 2 Absatz 2 Buchstabe a der Verordnung vom 22. Juni 2005[^97] über den Verkehr mit Abfällen als Sonderabfälle bezeichnet sind, so wird der Anteil der Elektrizität, der aufgrund der Verwendung dieser problematischen Holzabfälle erzielt wurde, mit dem halben Beitragssatz vergütet. Der Anteil berechnet sich aufgrund der verwendeten Energieinhalte.
+- 3.2 Grundbeitragssatz
+- Der Satz für den Grundbeitrag beträgt je Leistungsklasse:
+
+| Leistungsklasse | Grundbeitrag (Rp./kWh) |
+|---|---|
+| ≤ 50 kW | 13 |
+| ≤100 kW | 12 |
+| ≤500 kW | 11 |
+| ≤ 5 MW | 10 |
+| > 5 MW | 8 |
+
+- 3.3 Bonus für Holzkraftwerke
+- 3.3.1 Der Bonus für Holzkraftwerke wird gewährt, wenn in einer Anlage Holz als einziger Energieträger eingesetzt wird.
+- 3.3.2 Der Satz für den Bonus für Holzkraftwerke beträgt je Leistungsklasse:
+
+| Leistungsklasse | Holzbonus (Rp./kWh) |
+|---|---|
+| ≤ 50 kW | 3 |
+| ≤100 kW | 2 |
+| ≤500 kW | 2 |
+| ≤ 5 MW | 1 |
+| > 5 MW | 1 |
+
+- 3.4 Bonus für landwirtschaftliche Biomasse mit maximal 20 Prozent Co-Substraten
+- 3.4.1
+  Der Bonus für landwirtschaftliche Biomasse mit maximal 20 Prozent Co-Substraten wird gewährt, wenn:
+  - a. Hofdünger, insbesondere Gülle und Mist aus der Tierhaltung, oder Hofdünger zusammen mit Ernterückständen, Reststoffen aus der landwirtschaftlichen Produktion oder deklassierten landwirtschaftlichen Produkten eingesetzt werden;
+  - b. der Anteil nicht landwirtschaftlicher Co-Substrate ≤ 20 Prozent, bezogen auf Frischmasse, beträgt; und
+  - c. keine Energiepflanzen eingesetzt werden.
+- 3.4.2 Organische Hilfsstoffe, die zur Behebung von Prozessstörungen eingesetzt werden, werden bis zu einem Anteil von 0,2 Prozent der gesamten eingesetzten Frischmasse pro Jahr nicht als nicht landwirtschaftliche Co-Substrate angerechnet. Ihr Einsatz muss dokumentiert und begründet werden.
+- 3.4.3 Der Satz für den Bonus für landwirtschaftliche Biomasse mit maximal 20 Prozent Co-Substraten beträgt je Leistungsklasse:
+
+| Leistungsklasse | Bonus max. 20 Prozent Co-Substrate (Rp./kWh) |
+|---|---|
+| ≤ 50 kW | 8 |
+| ≤100 kW | 7 |
+| ≤500 kW | 6 |
+| ≤ 5 MW | 2 |
+| > 5 MW | 0 |
+
+- 3.5 Bonus für landwirtschaftliche Biomasse ohne Co-Substrate
+- 3.5.1
+  Der Bonus für landwirtschaftliche Biomasse ohne Co-Substrate wird gewährt, wenn:
+  - a. Hofdünger, insbesondere Gülle und Mist aus der Tierhaltung, oder Hofdünger zusammen mit Ernterückständen, Reststoffen aus der landwirtschaftlichen Produktion oder deklassierten landwirtschaftlichen Produkten eingesetzt werden; und
+  - b. keine nicht landwirtschaftlichen Co-Substrate und Energiepflanzen eingesetzt werden.
+- 3.5.2 Organische Hilfsstoffe, die zur Behebung von Prozessstörungen eingesetzt werden, dürfen bis zu einem Anteil von 0,2 Prozent der gesamten eingesetzten Frischmasse pro Jahr verwendet werden. Ihr Einsatz muss dokumentiert und begründet werden.
+- 3.5.3 Der Satz für den Bonus für landwirtschaftliche Biomasse ohne Co-Substrate beträgt je Leistungsklasse:
+
+| Leistungsklasse | Bonus 0 Prozent Co-Substrate (Rp./kWh) |
+|---|---|
+| ≤ 50 kW | 16 |
+| ≤100 kW | 16 |
+| ≤500 kW | 8 |
+| ≤ 5 MW | 0 |
+| > 5 MW | 0 |
+
+## 4 Teilzahlungen und Abrechnung
+
+- Die Vergütung wird per Ende des Kalenderjahres aufgrund des Vergütungssatzes für das betreffende Jahr und der erfassten Elektrizität abgerechnet. Vorherige Teilzahlungen werden aufgrund des Beitragssatzes des Vorjahres geleistet, bei Anlagen, die noch nicht ein volles Kalenderjahr in Betrieb sind, aufgrund der Planungswerte nach Ziffer 5.1.
+
+## 5 Gesuchsverfahren
+
+- 5.1 Gesuch
+-
+  Das Gesuch hat mindestens folgende Angaben zu enthalten:
+  - a. Angaben zur Anlage, insbesondere den Namen des Betreibers und den Standort der Anlage;
+  - b. Projektbeschrieb, der aufzeigt, dass sämtliche Voraussetzungen erfüllt werden;
+  - c. Nennleistung elektrisch und thermisch;
+  - d. erwartete Brutto-Elektrizitäts- und Wärmeproduktion (kWh), erwartete Netto-Elektrizitätsproduktion und erwartete extern genutzte Wärme (kWh) pro Kalenderjahr;
+  - e. Art und Menge der energetisch eingesetzten Biomassen;
+  - f. Art, Menge und durchschnittlicher unterer Heizwert des Zwischenproduktes;
+  - g. Inbetriebnahmemeldung oder Nachweis der Baureife und geplantes Inbetriebnahmedatum;
+  - h. Angabe über laufende oder frühere Förderungen gemäss EnFV.
+- 5.2 Inbetriebnahmemeldung
+-
+  Die Inbetriebnahmemeldung hat mindestens folgende Angaben zu enthalten:
+  - a. Inbetriebnahmedatum;
+  - b. allfällige Änderungen gegenüber Ziffer 5.1, sofern die Anlage bei Gesuchseinreichung noch nicht in Betrieb war;
+  - c. Abnahmeprotokoll mit detaillierter Beschreibung oder Sicherheitsnachweis nach Artikel 37 NIV[^98] inklusive Mess- und Prüfprotokollen;
+  - d. Beglaubigung der Anlagedaten gemäss Artikel 2 Absatz 2 HKSV[^99].
+
 [^1]: SR 730.0
 [^2]: SR 730.01
 [^3]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
 [^4]: SR 730.01
-[^5]: SR 730.01
+[^5]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
 [^6]: SR 730.01
-[^7]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
-[^8]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
-[^9]: SR 641.20
-[^10]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^7]: SR 730.01
+[^8]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
+[^9]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
+[^10]: SR 641.20
 [^11]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^12]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^12]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
 [^13]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^14]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^15]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^16]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
-[^17]: SR 616.1
-[^18]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^19]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
-[^20]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
-[^21]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^22]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
-[^23]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
-[^24]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^25]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
-[^26]: SR 730.01
-[^27]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
-[^28]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
-[^29]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^30]: SR 814.20
-[^31]: SR 923.0
+[^14]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^15]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^16]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^17]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^18]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020 (AS 2020 6129). Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^19]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^20]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^21]: SR 616.1
+[^22]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^23]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^24]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^25]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^26]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
+[^27]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^28]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^29]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^30]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^31]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
 [^32]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^33]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^34]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^35]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
-[^36]: SR 734.71
-[^37]: SR 814.600
-[^38]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^39]: Aufgehoben durch Ziff. I der V vom 27. Febr. 2019, mit Wirkung seit 1. April 2019 (AS 2019 923).
-[^40]: Die Berichtigung vom 28. Dez. 2017 betrifft nur den französischen Text (AS 2017 7783).
-[^41]: SR 730.01
-[^42]: SR 616.1
-[^43]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^44]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^45]: SR 641.61
-[^46]: AS 2016 4617
-[^47]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
-[^48]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
-[^49]: SR 814.20
-[^50]: SR 923.0
-[^51]: AS 2016 4617
-[^52]: AS 2011 4067; 2015 4781
-[^53]: SR 734.27
-[^54]: SR 730.010.1
-[^55]: [AS 2010 809, 6125 Ziff. II;2011 4067 Ziff. I und II; 2012 607, 4555; 2013 3631 Ziff. I und II; 2014 611 Ziff. I und II, 3683 Ziff. I und II; 2015 4781 Ziff. I und II; 2016 4617 Ziff. I und II]
-[^56]: [AS 2016 4617 Ziff. I und II]
-[^57]: SR 510.62
-[^58]: AS 2016 4617 Ziff. I und II
-[^59]: SR 641.61
-[^60]: SR 814.610
-[^61]: [AS 2016 4617 Ziff. I und II]
-[^62]: SR 734.27
-[^63]: SR 730.010.1
-[^64]: SR 734.71
+[^33]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
+[^34]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^35]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6129).
+[^36]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^37]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^38]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^39]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^40]: SR 730.01
+[^41]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
+[^42]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3479).
+[^43]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^44]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^45]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^46]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^47]: SR 814.20
+[^48]: SR 923.0
+[^49]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^50]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^51]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^52]: SR 814.600
+[^53]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^54]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^55]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^56]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^57]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^58]: Aufgehoben durch Ziff. I der V vom 27. Febr. 2019, mit Wirkung seit 1. April 2019 (AS 2019 923).
+[^59]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^60]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^61]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^62]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^63]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^64]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^65]: Die Berichtigung vom 28. Dez. 2017 betrifft nur den französischen Text (AS 2017 7783).
+[^66]: SR 730.01
+[^67]: SR 616.1
+[^68]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^69]: SR 641.20
+[^70]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^71]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^72]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^73]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 771).
+[^74]: SR 641.61
+[^75]: AS 2016 4617
+[^76]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 923).
+[^77]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 771).
+[^78]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 820).
+[^79]: SR 814.20
+[^80]: SR 923.0
+[^81]: AS 2016 4617
+[^82]: AS 2011 4067; 2015 4781
+[^83]: SR 734.27
+[^84]: SR 730.010.1
+[^85]: [AS 2010 809, 6125 Ziff. II;2011 4067 Ziff. I und II; 2012 607, 4555; 2013 3631 Ziff. I und II; 2014 611 Ziff. I und II, 3683 Ziff. I und II; 2015 4781 Ziff. I und II; 2016 4617 Ziff. I und II]
+[^86]: [AS 2016 4617 Ziff. I und II]
+[^87]: SR 510.62
+[^88]: AS 2016 4617 Ziff. I und II
+[^89]: SR 641.61
+[^90]: SR 814.610
+[^91]: [AS 2016 4617 Ziff. I und II]
+[^92]: SR 734.27
+[^93]: SR 730.010.1
+[^94]: SR 510.62
+[^95]: SR 510.624
+[^96]: SR 734.71
+[^97]: SR 814.610
+[^98]: SR 734.27
+[^99]: SR 730.010.1
