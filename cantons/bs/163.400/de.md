@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "163.400"
 title: "Verordnung betreffend Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/163.400/versions/5393/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/163.400/versions/5795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt
 
-Vom 13. Januar 2009 (Stand 1. Januar 2022)
+Vom 13. Januar 2009 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,15 +27,15 @@ beschliesst:
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die aufgrund ihrer Aufgaben von ihrem Arbeitgeber verpflegt werden, haben dafür einen Pauschalbeitrag zu leisten, der mit dem Lohn verrechnet wird.
 
-<sup>2</sup> Der Pauschalbeitrag pro Person beträgt grundsätzlich pro Tag Fr. 21.30 (je Fr. 8.25 für Mittagessen und Nachtessen, Fr. 4.80 für Morgenessen). Anstelle einer Einzelerfassung der individuell bezogenen Verpflegung kann eine pauschalisierende Berechnungsbasis eingeführt werden, die sich auf mehrmonatige Erfahrungswerte der betroffenen Mitarbeiterinnen und Mitarbeiter und die geltenden Pauschalbeiträge stützt. Der zuständige dezentrale Personaldienst kann eine entsprechende Weisung erlassen. \*
+<sup>2</sup> Der Pauschalbeitrag pro Person beträgt grundsätzlich pro Tag Fr. 21.90 (je Fr. 8.50 für Mittagessen und Nachtessen, Fr. 4.90 für Morgenessen). Anstelle einer Einzelerfassung der individuell bezogenen Verpflegung kann eine pauschalisierende Berechnungsbasis eingeführt werden, die sich auf mehrmonatige Erfahrungswerte der betroffenen Mitarbeiterinnen und Mitarbeiter und die geltenden Pauschalbeiträge stützt. Der zuständige dezentrale Personaldienst kann eine entsprechende Weisung erlassen. \*
 
 <sup>3</sup> Für Angehörige von Mitarbeiterinnen und Mitarbeitern, die verpflegt werden und das 20. Altersjahr noch nicht vollendet haben, betragen die Pauschalbeiträge pro Tag:
 
-| Kinder bis zum 7. Altersjahr | 30 % \* | Fr. 6.40 \* |
+| Kinder bis zum 7. Altersjahr | 30 % \* | Fr. 6.55 \* |
 |---|---|---|
-| Kinder zwischen 7 und 13 Jahren | 50 % | Fr. 10.65 \* |
-| Kinder zwischen 14 und 16 Jahren | 70 % \* | Fr. 14.95 \* |
-| Kinder zwischen 17 und 20 Jahren \* | 90 % \* | Fr. 19.25 \* |
+| Kinder zwischen 7 und 13 Jahren | 50 % | Fr. 10.95 \* |
+| Kinder zwischen 14 und 16 Jahren | 70 % \* | Fr. 15.35 \* |
+| Kinder zwischen 17 und 20 Jahren \* | 90 % \* | Fr. 19.70 \* |
 
 <sup>4</sup> Für Familien mit mehr als einem minderjährigen oder sich in Ausbildung befindenden Kind wird auf den Gesamtbetrag der Kostabzüge folgende Reduktion gewährt:
 
@@ -85,6 +85,11 @@ KB 17.01.2009
 | 14.12.2021 | 01.01.2022 | § 1 Abs. 3, Tabelle, "Kinder zwischen 14 und 16 Jahren" / "" | geändert | KB 18.12.2021 |
 | 14.12.2021 | 01.01.2022 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | geändert | KB 18.12.2021 |
 | 14.12.2021 | 01.01.2022 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | geändert | KB 18.12.2021 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 2 | geändert | KB 17.12.2022 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 3, Tabelle, "Kinder bis zum 7. Altersjahr" / "" | geändert | KB 17.12.2022 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 3, Tabelle, "Kinder zwischen 7 und 13 Jahren" / "" | geändert | KB 17.12.2022 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 3, Tabelle, "Kinder zwischen 14 und 16 Jahren" / "" | geändert | KB 17.12.2022 |
+| 06.12.2022 | 01.01.2023 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | geändert | KB 17.12.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -93,18 +98,23 @@ KB 17.01.2009
 | Erlass | 13.01.2009 | 01.01.2009 | Erstfassung | KB 17.01.2009 |
 | § 1 Abs. 2 | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
 | § 1 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
+| § 1 Abs. 2 | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
 | § 1 Abs. 3, Tabelle, "Kinder bis zum 7. Altersjahr" / "" | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
 | § 1 Abs. 3, Tabelle, "Kinder bis zum 7. Altersjahr" / "" | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
 | § 1 Abs. 3, Tabelle, "Kinder bis zum 7. Altersjahr" / "" | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
+| § 1 Abs. 3, Tabelle, "Kinder bis zum 7. Altersjahr" / "" | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 7 und 13 Jahren" / "" | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 7 und 13 Jahren" / "" | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
+| § 1 Abs. 3, Tabelle, "Kinder zwischen 7 und 13 Jahren" / "" | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 14 und 16 Jahren" / "" | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 14 und 16 Jahren" / "" | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 14 und 16 Jahren" / "" | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
+| § 1 Abs. 3, Tabelle, "Kinder zwischen 14 und 16 Jahren" / "" | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" | 18.12.2018 | 01.01.2019 | umbenannt | KB 22.12.2018 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
 | § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | 14.12.2021 | 01.01.2022 | geändert | KB 18.12.2021 |
+| § 1 Abs. 3, Tabelle, "Kinder zwischen 17 und 20 Jahren" / "" | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
 | § 4 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
 
 [^1]: SG 164.100.
