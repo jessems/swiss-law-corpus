@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-455-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-455-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Zollansätze für Waren im Verkehr <br>mit EU- und EFTA-
 
 (Freihandelsverordnung 1)
 
-vom 18. Juni 2008 (Stand am 1. Januar 2022)
+vom 18. Juni 2008 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -45,28 +45,21 @@ verordnet:
 
 ###### Art. 3 und 4[^10]
 
-###### Art. 5 Ursprungsbestimmungen
+###### Art. 5[^11] Ursprungsbestimmungen
 
-<sup>1</sup> Mit Ausnahme der Bestimmungen nach Absatz 2 gelten die Zollansätze nach Anhang 2 nur für Waren, die den Ursprungsbedingungen der in Anhang 1 genannten Übereinkommen, Abkommen und Abmachungen entsprechen.
-
-<sup>2</sup>
-
-Waren der Tarifnummern 2309.1021 und 2309.1029 werden zum «Präferenz-Zollansatz EU» nach Anhang 2 zugelassen, wenn dem Gesuch um Zuteilung eines Anteils am Zollkontingent Nr. 32 die entsprechende Ausfuhrlizenz AGREX der EU beigelegt wird und nachgewiesen wird, dass:
-
-- a. alle verwendeten Rohstoffe vollständig in der EU erzeugt worden sind; und
-- b. für die betreffenden landwirtschaftlichen Erzeugnisse keine Exporterstattungen der EU ausgerichtet worden sind.
+Die Zollansätze nach Anhang 2 gelten nur für Waren, die den Ursprungsbedingungen der in Anhang 1 genannten Übereinkommen, Abkommen und Vereinbarungen entsprechen.
 
 ###### Art. 6 Zollpräferenzen für Waren je nach Verwendungszweck
 
-Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 2006[^11] anwendbar.
+Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 2006[^12] anwendbar.
 
 ###### Art. 7 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 8. März 2002[^12] über die Zollansätze für Waren im Verkehr mit der EFTA und der EG wird aufgehoben.
+Die Verordnung vom 8. März 2002[^13] über die Zollansätze für Waren im Verkehr mit der EFTA und der EG wird aufgehoben.
 
 ###### Art. 8 Änderung bisherigen Rechts
 
-...[^13]
+…[^14]
 
 ###### Art. 9 Inkrafttreten
 
@@ -74,17 +67,17 @@ Diese Verordnung tritt am 1. August 2008 in Kraft.
 
 Anhang 1
 
-(Art. 1 Abs. 1, 5 Abs. 1)
+(Art. 1 Abs. 1 und Art. 5)
 
-# Liste der Übereinkommen, Abkommen und Vereinbarungen<br>in Form von Briefwechseln
+# Liste der Übereinkommen, Abkommen und Vereinbarungen in Form von Briefwechseln
 
 - 1.
   Abkommen und Vereinbarungen in Form von Briefwechseln mit der Europäischen Union (EU):
-  - a. Abkommen vom 22. Juli 1972[^14] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit Anhängen und Briefwechseln);
-  - b. Briefwechsel vom 14. Juli 1986[^15] zwischen der Schweiz und der EG-Kommission über die Anpassung der bestehenden Agrarvereinbarungen und die gegenseitigen Zugeständnisse für bestimmte Landwirtschaftserzeugnisse (mit Anhang);
-  - c. Briefwechsel vom 30. Juni 1996[^16] zwischen der Schweiz und der EG‑Kommission über Konsultationen, welche im Rahmen der WTO zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft stattgefunden haben;
-  - d. Abkommen vom 21. Juni 1999[^17] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte).
+  - a. Abkommen vom 22. Juli 1972[^15] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit Anhängen und Briefwechseln);
+  - b. Briefwechsel vom 14. Juli 1986[^16] zwischen der Schweiz und der EG-Kommission über die Anpassung der bestehenden Agrarvereinbarungen und die gegenseitigen Zugeständnisse für bestimmte Landwirtschaftserzeugnisse (mit Anhang);
+  - c. Abkommen vom 21. Juni 1999[^17] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte).
 - 2. Übereinkommen vom 4. Januar 1960[^18] zur Errichtung der Europäischen Freihandelsassoziation (mit Anhängen, Schlussakte und Erklärung) einschliesslich der Änderungen vom 21. Juni 2001.
+- [tab]
 
 Anhang 2
 
@@ -925,7 +918,7 @@ Anhang 3
 
 | Nr. des <br>Zollkontingents | Tarif-Nr. | Bezeichnung der Ware | Umfang des<br>Zollkontingents |
 |---|---|---|---|
-| 32 | 2309.1021/1029 | Hunde- und Katzenfutter, in Aufmachungen für den Einzelverkauf, in luftdicht verschlossenen Behältnissen | 6 000 t brutto |
+| 32 | 2309.1021/1029 | Hunde- und Katzenfutter, in Aufmachungen für den Einzelverkauf, in luftdicht verschlossenen Behältnissen | 6 000 t netto |
 | 101 | ex 0210.1191 | Schinken und Stücke davon, nicht ausgebeint, von Tieren der Schweinegattung, ausgenommen Wildschwein, gesalzen oder in Salzlake, <br>getrocknet oder geräuchert | 1 000 t netto |
 |  | ex 0210.1991 | Schinken und Stücke davon, ausgebeint, von Tieren der Schweinegattung, ausgenommen Wildschwein, gesalzen oder in Salzlake, <br>getrocknet oder geräuchert |  |
 | 102 | ex 0210.2010 | Fleisch von Tieren der Rindviehgattung, <br>getrocknet | 200 t netto |
@@ -1036,11 +1029,11 @@ Anhang 4
 [^8]: SR 916.01
 [^9]: Fassung gemäss Anhang 7 Ziff. 5 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
 [^10]: Aufgehoben durch Ziff. I der V vom 7. März 2014, mit Wirkung seit 1. April 2014 (AS 2014 607).
-[^11]: SR 631.01
-[^12]: [AS 2002 1158,2004 45994971,2005 569,2006 867Anhang Ziff. 3 29012995 Ahang 4 Ziff. II 84659, 2007 1469Anhang 4 Ziff. 22 22733417].
-[^13]: Die Änderungen können unter AS 2008 3519 konsultiert werden.
-[^14]: SR 0.632.401
-[^15]: SR 0.632.401.813
-[^16]: BBl 1997 II 714
+[^11]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 841).
+[^12]: SR 631.01
+[^13]: [AS 2002 1158;2004 4599,4971;2005 569;2006 867Anhang Ziff. 3, 2901,2995 Anhang 4 Ziff. II 8,4659; 2007 1469Anhang 4 Ziff. 22, 2273,3417].
+[^14]: Die Änderungen können unter AS 2008 3519 konsultiert werden.
+[^15]: SR 0.632.401
+[^16]: SR 0.632.401.813
 [^17]: SR 0.916.026.81
 [^18]: SR 0.632.31

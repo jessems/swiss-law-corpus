@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les Etats membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-455-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-455-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les droits de douane applicables aux marchandises dans le traf
 
 (Ordonnance sur le libre-échange 1)
 
-du 18 juin 2008 (Etat le 1<sup>er</sup> janvier 2022)
+du 18 juin 2008 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -45,28 +45,21 @@ arrête:
 
 ###### Art. 3 et 4[^10]
 
-###### Art. 5 Dispositions relatives à l’origine
+###### Art. 5[^11] Dispositions relatives à l’origine
 
-<sup>1</sup> À l’exception des dispositions selon l’al. 2, les taux des droits de douane figurant à l’annexe 2 de la présente ordonnance ne s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées dans les conventions, les accords et les arrangements mentionnés à l’annexe 1.
-
-<sup>2</sup>
-
-Les marchandises des numéros de tarif 2309.1021 et 2309.1029 ne peuvent être importées au «taux préférentiel UE» prévu à l’annexe 2 que si la demande d’attribution d’une part du contingent tarifaire n<sup>o</sup> 32 est accompagnée du permis d’exportation correspondant de l’UE (AGREX), attestant que:
-
-- a. les matières premières utilisées ont été produites exclusivement dans l’UE, et
-- b. pour les produits agricoles concernés, l’UE n’a pas accordé de subventions à l’exportation.
+Les taux des droits de douane figurant à l’annexe 2 de la présente ordonnance ne s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées dans les conventions, les accords et les arrangements mentionnés à l’annexe 1.
 
 ###### Art. 6 Préférences tarifaires selon l’emploi
 
-Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^11] sont applicables.
+Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^12] sont applicables.
 
 ###### Art. 7 Abrogation du droit en vigueur
 
-L’ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l’AELE et la CE[^12] est abrogée.
+L’ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l’AELE et la CE[^13] est abrogée.
 
 ###### Art. 8 Modification du droit en vigueur
 
-…[^13]
+…[^14]
 
 ###### Art. 9 Entrée en vigueur
 
@@ -80,11 +73,10 @@ Annexe 1
 
 - 1.
   Accords et arrangements sous forme d’un échange de lettres avec l’Union européenne (UE):
-  - a. Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)[^14],
-  - b. Échange de lettres du 14 juillet 1986 entre la Suisse et la Commission des CE concernant les adaptations des accords agricoles existants et les concessions réciproques sur certains produits agricoles (avec annexe)[^15],
-  - c. Échange de lettres du 30 juin 1996 entre la Suisse et la Commission européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC[^16],
-  - d. Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)[^17].
-- 2. Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (avec annexes, acte final et déclaration)[^18] y compris les amendements du 21 juin 2001.
+  - a. Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)[^15];
+  - b. Échange de lettres du 14 juillet 1986 entre la Suisse et la Commission des CE concernant les adaptations des accords agricoles existants et les concessions réciproques sur certains produits agricoles (avec annexe)[^16];
+  - c. Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)[^17].
+- 2. Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (avec annexes, acte final et déclaration)<sup>[^18]</sup>, y compris les amendements du 21 juin 2001.
 
 Annexe 2
 
@@ -909,7 +901,7 @@ Annexe 3
 
 | N<sup>o</sup> du contingent tarifaire | N<sup>o</sup> de tarif | Désignation de la marchandise | Volume du contingent tarifaire |
 |---|---|---|---|
-| 32 | 2309.1021/1029 | Aliments pour chiens et chats, conditionnés pour la vente au détail, en récipients fermés hermétiquement | 6 000 t brut |
+| 32 | 2309.1021/1029 | Aliments pour chiens et chats, conditionnés pour la vente au détail, en récipients fermés hermétiquement | 6 000 t net |
 | 101 | ex 0210.1191 | Jambons et leurs morceaux, non désossés, de l’espèce porcine (autres que de sangliers), salés ou en saumure, séchés ou fumés | 1 000 t net |
 |  | ex 0210.1991 | Jambons et leurs morceaux, désossés, de l’espèce porcine (autres que de sangliers), salés ou en saumure, séchés ou fumés |  |
 | 102 | ex 0210.2010 | Viandes séchées de l’espèce bovine | 200 t net |
@@ -996,7 +988,7 @@ Annexe 3
 | 144 | ex 0811.2090 | Framboises, mûres de ronce ou de mûrier, mûres-framboises et groseilles à grappes ou à maquereau, non cuites ou cuites à l’eau ou à la vapeur, congelées, sans addition de sucre ou d’autres édulcorants, non présentées en emballages pour la vente au détail, destinées à la mise en œuvre industrielle | 1200 t net |
 | 145 | 0811.9010 | Myrtilles, non cuites ou cuites à l’eau ou à la vapeur, congelées, même additionnées de sucre ou d’autres édulcorants | 200 t net |
 | 146 | 0811.9090 | Fruits comestibles, non cuits ou cuits à l’eau ou à la vapeur, congelés, même additionnés de sucre ou d’autres édulcorants (à l’exclusion des fraises, des framboises, des mûres de ronce ou de mûrier, des mûres-framboises, des groseilles à grappes ou à maquereau, des myrtilles et des fruits tropicaux) | 1 000 t net |
-| 147 | 0904.2200 | Piments du genre *Capsicum* ou du genre *Pime**n**ta*, broyés ou pulvérisés | 150 t net |
+| 147 | 0904.2200 | Piments du genre *Capsicum* ou du genre *Pimenta*, broyés ou pulvérisés | 150 t net |
 | 148 | 1001.9931/9939 | Froment (blé) et méteil (à l’exclusion du froment [blé] dur), pour l’alimentation des animaux | 50 000 t net |
 | 149 | 1005.9031/9039 | Maïs pour l’alimentation des animaux | 13 000 t net |
 | 150 | 2003.1000 | Champignons du genre *Agaricus*, préparés ou conservés autrement qu’au vinaigre ou à l’acide acétique | 1 700 t net |
@@ -1020,11 +1012,11 @@ Annexe 4
 [^8]: RS 916.01
 [^9]: Nouvelle teneur selon l’annexe 7 ch. 5 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 [^10]: Abrogés par le ch. I de l’O du 7 mars 2014, avec effet au 1er avr. 2014 (RO 2014 607).
-[^11]: RS 631.01
-[^12]: [RO 2002 1158,2004 45994971,2005 569,2006 867 annexe ch. 32901 2995 annexe 4 ch. II 84659,2007 1469 annexe 4 ch. 2222733417]
-[^13]: La mod. peut être consultée au RO 2008 3519.
-[^14]: RS 0.632.401
-[^15]: RS 0.632.401.813
-[^16]: FF 1997 II 657
+[^11]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 841).
+[^12]: RS 631.01
+[^13]: [RO 2002 1158,2004 45994971,2005 569,2006 867 annexe ch. 32901 2995 annexe 4 ch. II 84659,2007 1469 annexe 4 ch. 2222733417]
+[^14]: La mod. peut être consultée au RO 2008 3519.
+[^15]: RS 0.632.401
+[^16]: RS 0.632.401.813
 [^17]: RS 0.916.026.81
 [^18]: RS 0.632.31
