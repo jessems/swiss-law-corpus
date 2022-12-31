@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892/versions/3800/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892/versions/4020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10961"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 16.03.2015 (Stand 01.09.2021)
+vom 16.03.2015 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 ###### § 6 Grundsätze der Leistungserbringung
 
-<sup>1</sup> Die Leistungen der Sozialhilfe sind bedarfsgerecht, rechtzeitig und durch fachlich geeignete Personen zu erbringen.
+<sup>1</sup> Die Leistungen der Sozialhilfe sind bedarfsgerecht, rechtzeitig und durch fachlich geeignete Personen zu erbringen. Die fachlichen Anforderungen an die Leistungserbringer regelt der Regierungsrat durch Verordnung. \*
 
 <sup>2</sup> Die Organe der Sozialhilfe unterstützen sich gegenseitig bei der Erfüllung ihrer Aufgaben. Soweit nötig erteilen sie einander Auskünfte und gewähren einander auf Verlangen Akteneinsicht.
 
@@ -75,11 +75,13 @@ beschliesst:
 
 ###### § 7 Mitwirkungspflichten
 
-<sup>1</sup> Die hilfebedürftige Person hat bei der wirtschaftlichen Sozialhilfe, der Nothilfe und den Alimentenhilfen über ihre Verhältnisse vollständig und wahrheitsgetreu Auskunft zu geben und die zur Abklärung erforderlichen Unterlagen beizubringen. Sie hat Änderungen ihrer Verhältnisse umgehend und unaufgefordert zu melden.
+<sup>1</sup> Die hilfebedürftige Person hat bei der wirtschaftlichen Sozialhilfe, der Nothilfe und der Bevorschussung von Unterhaltsbeiträgen über ihre Verhältnisse vollständig und wahrheitsgetreu Auskunft zu geben und die zur Abklärung erforderlichen Unterlagen beizubringen. Sie hat Änderungen ihrer Verhältnisse umgehend und unaufgefordert zu melden. \*
 
-<sup>2</sup> Die hilfebedürftige Person ist verpflichtet, alle Personen und Stellen, insbesondere Arbeitgeber, Ärztinnen und Ärzte, Versicherungen und Behörden, im Einzelfall zu ermächtigen, die Auskünfte zu erteilen, die für die Abklärung des Anspruchs auf wirtschaftliche Sozialhilfe, Nothilfe und Alimentenhilfen erforderlich sind.
+<sup>2</sup> Die hilfebedürftige Person ist verpflichtet, alle Personen und Stellen, insbesondere Arbeitgeber, Ärztinnen und Ärzte, Versicherungen und Behörden, im Einzelfall zu ermächtigen, die Auskünfte zu erteilen, die für die Abklärung des Anspruchs auf wirtschaftliche Sozialhilfe, Nothilfe und Bevorschussung von Unterhaltsbeiträgen erforderlich sind. \*
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^2] über die Mitwirkung der Parteien.
+<sup>2<sup>bis</sup></sup> Die Mitwirkungspflichten bei der Inkassohilfe richten sich nach der eidgenössischen Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen vom 6. Dezember 2019[^2]. \*
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^3] über die Mitwirkung der Parteien.
 
 ###### § 8 Einholung von Auskünften
 
@@ -101,7 +103,7 @@ beschliesst:
 
 ###### § 11 Geheimhaltungspflicht
 
-<sup>1</sup> Die mit dem Vollzug dieses Gesetzes betrauten Behörden und Personen sind verpflichtet, Tatsachen, die sie in Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des Personalgesetzes vom 26. Juni 2001[^3] geheim zu halten.
+<sup>1</sup> Die mit dem Vollzug dieses Gesetzes betrauten Behörden und Personen sind verpflichtet, Tatsachen, die sie in Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des Personalgesetzes vom 26. Juni 2001[^4] geheim zu halten.
 
 ###### § 12 Vermittlungspflicht
 
@@ -111,7 +113,7 @@ beschliesst:
 
 ###### § 13 Verbot der Abschiebung
 
-<sup>1</sup> Die Organe der Sozialhilfe dürfen eine hilfebedürftige Person und ihre Familienangehörigen im Sinn des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz) vom 24. Juni 1977[^4] nicht veranlassen, aus der Einwohnergemeinde wegzuziehen, auch nicht durch Umzugsunterstützung oder andere Begünstigungen, sofern es nicht im Interesse der hilfebedürftigen Person liegt. Für die Kostentragung bei einem Verstoss gegen das Verbot der Abschiebung gilt § 36.
+<sup>1</sup> Die Organe der Sozialhilfe dürfen eine hilfebedürftige Person und ihre Familienangehörigen im Sinn des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz) vom 24. Juni 1977[^5] nicht veranlassen, aus der Einwohnergemeinde wegzuziehen, auch nicht durch Umzugsunterstützung oder andere Begünstigungen, sofern es nicht im Interesse der hilfebedürftigen Person liegt. Für die Kostentragung bei einem Verstoss gegen das Verbot der Abschiebung gilt § 36.
 
 <sup>2</sup> Für Ausländerinnen und Ausländer sind die Bestimmungen über den Widerruf von Anwesenheitsbewilligungen sowie über die Aus- und Wegweisung und die Heimschaffung vorbehalten.
 
@@ -131,27 +133,29 @@ beschliesst:
 
 <sup>1</sup> Zuständig für die Sozialhilfe ist die Einwohnergemeinde, in der die hilfebedürftige Person ihren Unterstützungswohnsitz hat. Der Unterstützungswohnsitz richtet sich nach den Bestimmungen des eidgenössischen Zuständigkeitsgesetzes.
 
+<sup>1<sup>bis</sup></sup> Bei einem Wechsel des Unterstützungswohnsitzes innerhalb des Kantons bleibt während des ersten Monats nach dem Wegzug die bisherige Einwohnergemeinde für die wirtschaftliche Sozialhilfe zuständig. \*
+
 <sup>2</sup> Hat die hilfebedürftige Person keinen Unterstützungswohnsitz oder ist sie ausserhalb ihres Unterstützungswohnsitzes auf sofortige Hilfe angewiesen, ist die Einwohnergemeinde zuständig, in der sie sich aufhält (Aufenthaltsgemeinde). Als Aufenthalt gilt die tatsächliche Anwesenheit in einer Gemeinde.
 
 <sup>3</sup> Ist eine offensichtlich hilfebedürftige Person, insbesondere wegen einer Erkrankung oder eines Unfalls, auf ärztliche oder behördliche Anordnung in eine andere Einwohnergemeinde verbracht worden, gilt diejenige Gemeinde als Aufenthaltsgemeinde, von der aus die Zuweisung erfolgte.
 
 <sup>4</sup> Ist die örtliche Zuständigkeit streitig, hat diejenige Einwohnergemeinde, bei der die hilfebedürftige Person das Gesuch um Unterstützung zuerst gestellt hat, die wirtschaftliche Sozialhilfe bis zur Klärung der Zuständigkeit als Vorleistung zu gewähren.
 
-<sup>5</sup> Vorbehalten bleiben die §§ 43 und 44 Absatz 1 über die Zuständigkeit bei den Alimentenhilfen.
+<sup>5</sup> Vorbehalten bleiben § 43 sowie Artikel 5 und Artikel 21 der eidgenössischen Inkassohilfeverordnung[^6] über die Zuständigkeit bei der Inkassohilfe und § 44 über die Zuständigkeit bei der Bevorschussung. \*
 
 ###### § 17 Organisation der Gemeinden
 
 <sup>1</sup> In der Einwohnergemeinde entscheidet der Gemeinderat über die Sozialhilfe. Er kann die Befugnis zum Entscheid ganz oder teilweise an den Sozialdienst gemäss Absatz 2 oder an Dritte delegieren.
 
-<sup>2</sup> Jede Einwohnergemeinde führt einen Sozialdienst. Er erfüllt sämtliche Aufgaben der Sozialhilfe, für die die Einwohnergemeinden zuständig sind. Er ist insbesondere Anlauf-, Abklärungs- und Beratungsstelle für hilfebedürftige Personen. Der Sozialdienst steht unter der Aufsicht des Gemeinderates.
+<sup>2</sup> Jede Einwohnergemeinde führt einen Sozialdienst. Er erfüllt sämtliche Aufgaben der Sozialhilfe, für die die Einwohnergemeinde zuständig ist, und ist die Fachstelle gemäss Artikel 2 Absatz 2 der eidgenössischen Inkassohilfeverordnung[^7]. Er ist insbesondere Anlauf-, Abklärungs- und Beratungsstelle für hilfebedürftige Personen. Er steht unter der Aufsicht des Gemeinderates. \*
 
-<sup>3</sup> Die Einwohnergemeinde kann die Erfüllung von Aufgaben des Sozialdienstes ganz oder teilweise einem Gemeindeverband oder Dritten übertragen. Der beauftragte Gemeindeverband oder Dritte sind verpflichtet, dem Gemeinderat alle Daten zur Verfügung zu stellen, die erforderlich sind, um die richtige Erfüllung des Auftrags zu kontrollieren.
+<sup>3</sup> Die Einwohnergemeinde kann die Erfüllung von Aufgaben des Sozialdienstes ganz oder teilweise einem Gemeindeverband oder Dritten übertragen. Die Inkassohilfe und die Alimentenbevorschussung können nur zusammen übertragen werden, mit Ausnahme von grenzüberschreitenden Fällen. Der beauftragte Gemeindeverband oder Dritte sind verpflichtet, dem Gemeinderat alle Daten zur Verfügung zu stellen, die erforderlich sind, um die richtige Erfüllung des Auftrags zu kontrollieren. \*
 
 ###### § 18 Organisation des Kantons
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement setzt die kantonale Sozialpolitik um und übt die Aufsicht über die Sozialhilfe des Kantons aus.
+<sup>1</sup> Das Gesundheits- und Sozialdepartement setzt die kantonale Sozialpolitik um und übt die Aufsicht über die Sozialhilfe im Kanton aus. \*
 
-<sup>2</sup> Die vom Regierungsrat als zuständig bezeichnete Dienststelle vollzieht die Sozialhilfe, die dem Kanton übertragen ist, und sie koordiniert die Sozialhilfe.
+<sup>2</sup> Der Regierungsrat bezeichnet die Dienststellen, die für den Vollzug der Sozialhilfe, die dem Kanton übertragen ist, und für die Koordination der Sozialhilfe zuständig sind. Er regelt die Einzelheiten der Koordination durch Verordnung. \*
 
 # 4 Generelle Sozialhilfe
 
@@ -196,7 +200,7 @@ beschliesst:
 
 ###### § 23 Zweckverband für institutionelle Sozialhilfe und Gesundheitsförderung
 
-<sup>1</sup> Kanton und Einwohnergemeinden bilden zur Planung, Organisation und Finanzierung der institutionellen Sozialhilfe gemäss § 21 sowie von Gesundheitsförderung und Prävention gemäss § 46 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005[^5] einen Zweckverband des kantonalen öffentlichen Rechts.
+<sup>1</sup> Kanton und Einwohnergemeinden bilden zur Planung, Organisation und Finanzierung der institutionellen Sozialhilfe gemäss § 21 sowie von Gesundheitsförderung und Prävention gemäss § 46 Absatz 3 des Gesundheitsgesetzes vom 13. September 2005[^8] einen Zweckverband des kantonalen öffentlichen Rechts.
 
 <sup>2</sup> Dem Zweckverband gehören die folgenden Verbandsmitglieder an:
 
@@ -207,7 +211,7 @@ beschliesst:
 
 <sup>4</sup> Die Ausgaben des Zweckverbandes werden von den Verbandsmitgliedern im Verhältnis ihrer Beteiligungen getragen. Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet.
 
-<sup>5</sup> Im Übrigen gilt § 56 Absatz 2 des Gemeindegesetzes vom 4. Mai 2004[^6].
+<sup>5</sup> Im Übrigen gilt § 56 Absatz 2 des Gemeindegesetzes vom 4. Mai 2004[^9].
 
 # 5 Persönliche Sozialhilfe
 
@@ -241,7 +245,7 @@ beschliesst:
 
 <sup>2</sup> Bevorschusste Unterhaltsbeiträge sind an die wirtschaftliche Sozialhilfe anzurechnen.
 
-<sup>3</sup> Soweit die Einwohnergemeinde durch die Gewährung von wirtschaftlicher Sozialhilfe für den Unterhalt eines Kindes aufkommt, geht gemäss Artikel 289 Absatz 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^7] der Unterhaltsanspruch mit allen Rechten auf sie über.
+<sup>3</sup> Soweit die Einwohnergemeinde durch die Gewährung von wirtschaftlicher Sozialhilfe für den Unterhalt eines Kindes aufkommt, geht gemäss Artikel 289 Absatz 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^10] der Unterhaltsanspruch mit allen Rechten auf sie über.
 
 ###### § 28 Arten
 
@@ -324,7 +328,7 @@ beschliesst:
 
 <sup>1</sup> Unrechtmässig erwirkte wirtschaftliche Sozialhilfe ist zurückzuerstatten. Auf die Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise verzichtet werden.
 
-<sup>2</sup> Wer in ungerechtfertigter Weise wirtschaftliche Sozialhilfe erhalten hat, hat die Bereicherung zurückzuerstatten. Im Übrigen gelten die Artikel 62 Absatz 2 und 63–66 des Schweizerischen Obligationenrechts vom 30. März 1911[^8] sinngemäss.
+<sup>2</sup> Wer in ungerechtfertigter Weise wirtschaftliche Sozialhilfe erhalten hat, hat die Bereicherung zurückzuerstatten. Im Übrigen gelten die Artikel 62 Absatz 2 und 63–66 des Schweizerischen Obligationenrechts vom 30. März 1911[^11] sinngemäss.
 
 <sup>3</sup> Der zurückzuerstattende Betrag kann mit fälligen Leistungen der wirtschaftlichen Sozialhilfe verrechnet werden.
 
@@ -346,11 +350,37 @@ beschliesst:
 
 # 7 Alimentenhilfen
 
+## 7.1 Inkassohilfe \*
+
 ###### § 43 Anspruch auf Inkassohilfe
 
-<sup>1</sup> Das unterhaltsberechtigte Kind hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen der Eltern.
+<sup>1</sup> Das unterhaltsberechtigte Kind, der unterhaltsberechtigte Ehegatte oder die unterhaltsberechtigte Ehegattin, der unterhaltsberechtigte eingetragene Partner oder die unterhaltsberechtigte eingetragene Partnerin hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf Inkassohilfe für Unterhaltsansprüche, die in einem Unterhaltstitel festgelegt sind. \*
 
-<sup>2</sup> Der unterhaltsberechtigte Ehegatte, der eingetragene Partner oder die eingetragene Partnerin hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen des anderen Ehegatten, des eingetragenen Partners oder der eingetragenen Partnerin.
+<sup>2</sup> … \*
+
+<sup>5</sup> Im Übrigen richtet sich die Inkassohilfe nach den Vorschriften der eidgenössischen Inkassohilfeverordnung[^12]. \*
+
+###### § 43a \* Kostenpflicht
+
+<sup>1</sup> Die Einwohnergemeinde am Wohnsitz der berechtigten Person trägt die Kosten ihrer Inkassohilfe.
+
+<sup>3</sup> Vorbehalten bleibt die Kostenbeteiligung berechtigter Personen gemäss § 43b.
+
+###### § 43b \* Kostenbeteiligung berechtigte Person
+
+<sup>1</sup> Leistungen der Fachstelle zur Inkassohilfe für Unterhaltsbeiträge für Kinder sind unentgeltlich.
+
+<sup>2</sup> Leistungen der Fachstelle zur Inkassohilfe für Unterhaltsbeiträge für andere berechtigte Personen sind in der Regel unentgeltlich. Verfügt die berechtigte Person über die erforderlichen Mittel, hat sie sich an den Kosten für die Leistungen der Fachstelle zu beteiligen.
+
+<sup>3</sup> Kosten für Leistungen Dritter, namentlich Betreibungs-, Verfahrens- und Übersetzungskosten, werden vom Gemeinwesen bevorschusst. Können die Kosten nicht von der verpflichteten Person erhältlich gemacht werden, werden diese der berechtigten Person vom Gemeinwesen auferlegt, wenn diese über die erforderlichen Mittel verfügt.
+
+<sup>4</sup> Der Regierungsrat bestimmt das massgebende Einkommen, bei welchem die berechtigte Person über die erforderlichen Mittel verfügt, und den Umfang der Kostenbeteiligung durch Verordnung.
+
+###### § 43c \* Kostenersatzpflicht bei Verstoss gegen das Verbot der Abschiebung
+
+<sup>1</sup> Bei Verstoss gegen das Verbot der Abschiebung im Sinn von § 13 bleibt die Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten Inkassohilfe der kostenpflichtigen Einwohnergemeinde so lange ersatzpflichtig, als das unterhaltsberechtigte Kind, der unterhaltsberechtigte Ehegatte oder die unterhaltsberechtigte Ehegattin, der unterhaltsberechtigte eingetragene Partner oder die unterhaltsberechtigte eingetragene Partnerin den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren.
+
+## 7.2 Bevorschussung \*
 
 ###### § 44 Anspruch auf Bevorschussung
 
@@ -376,7 +406,7 @@ beschliesst:
 
 <sup>1</sup> Der Umfang der Bevorschussung richtet sich nach dem im Rechtstitel genannten und nicht geleisteten Unterhaltsbeitrag.
 
-<sup>2</sup> Die Bevorschussung darf den Betrag der maximalen Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^9] nicht übersteigen.
+<sup>2</sup> Die Bevorschussung darf den Betrag der maximalen Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^13] nicht übersteigen.
 
 <sup>3</sup> Überschreitet das massgebende Einkommen gemäss § 46a eine bestimmte Grenze, reduziert sich die Bevorschussung gemäss den Absätzen 1 und 2 im Verhältnis der Höhe des massgebenden Einkommens zu dieser Grenze (Teilbevorschussung), bis der Anspruch ganz entfällt. \*
 
@@ -386,21 +416,21 @@ beschliesst:
 
 ###### § 46a \* Massgebendes Einkommen
 
-<sup>1</sup> Das für die Bevorschussung massgebende Einkommen errechnet sich nach den Bestimmungen des Gesetzes über die Verbilligung von Prämien der Krankenversicherung vom 24. Januar 1995[^10] sowie der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^11]. Dies gilt auch für Personen, die an der Quelle besteuert werden.
+<sup>1</sup> Das für die Bevorschussung massgebende Einkommen errechnet sich nach den Bestimmungen des Gesetzes über die Verbilligung von Prämien der Krankenversicherung vom 24. Januar 1995[^14] sowie der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^15]. Dies gilt auch für Personen, die an der Quelle besteuert werden.
 
 <sup>2</sup> Vom massgebenden Einkommen gemäss Absatz 1 sind die bevorschussten Unterhaltsbeiträge abzuziehen.
 
 ###### § 47 Kostenpflicht
 
-<sup>1</sup> Die Einwohnergemeinde trägt die Kosten der Inkassohilfe.
+<sup>1</sup> … \*
 
-<sup>2</sup> Sie trägt die Kosten der Bevorschussung, soweit diese vom unterhaltspflichtigen Elternteil nicht zurückgefordert werden können.
+<sup>2</sup> Die Einwohnergemeinde trägt die Kosten der Bevorschussung, soweit diese vom unterhaltspflichtigen Elternteil nicht zurückgefordert werden können. \*
 
-<sup>3</sup> Die Einwohnergemeinden können eine abweichende Regelung treffen.
+<sup>3</sup> … \*
 
 ###### § 48 Kostenersatzpflicht bei Verstoss gegen das Verbot der Abschiebung
 
-<sup>1</sup> Bei Verstoss gegen das Verbot der Abschiebung im Sinn von § 13 bleibt die Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten Alimentenhilfen der kostenpflichtigen Einwohnergemeinde so lange ersatzpflichtig, als das unterhaltsberechtigte Kind den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren.
+<sup>1</sup> Bei Verstoss gegen das Verbot der Abschiebung im Sinn von § 13 bleibt die Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten Bevorschussung der kostenpflichtigen Einwohnergemeinde so lange ersatzpflichtig, als das unterhaltsberechtigte Kind den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren. \*
 
 ###### § 49 Rückerstattung der Bevorschussung
 
@@ -422,17 +452,17 @@ beschliesst:
 
 <sup>2</sup> Die anspruchsberechtigte Einwohnergemeinde hat Kenntnis vom Rückerstattungsanspruch, sobald ein Mitarbeiter oder eine Mitarbeiterin des Sozialdienstes oder ein Mitglied der Sozialbehörde in Ausübung amtlicher Verrichtungen von den Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat.
 
-###### § 52 Strafanzeige
+###### § 52 Strafantrag \*
 
-<sup>1</sup> Der Gemeinderat ist berechtigt, bei Vernachlässigung von Unterhaltspflichten gemäss Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^12] Strafanzeige einzureichen.
+<sup>1</sup> Der Gemeinderat ist berechtigt, bei Vernachlässigung von Unterhaltspflichten gemäss Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^16] Strafantrag einzureichen. \*
 
-<sup>2</sup> Hat der Gemeinderat die Befugnis zum Entscheid über die Ansprüche auf Alimentenhilfen an den Sozialdienst, an einen Gemeindeverband oder an einen Dritten delegiert, sind diese anzeigeberechtigt.
+<sup>2</sup> Hat der Gemeinderat die Befugnis zum Entscheid über die Ansprüche auf Alimentenhilfen an den Sozialdienst, an einen Gemeindeverband oder an einen Dritten delegiert, sind diese antragsberechtigt. \*
 
 ###### § 52a \* Prüfung und Ergänzung der Anmeldung
 
-<sup>1</sup> Die Einwohnergemeinde prüft das Gesuch um Bevorschussung auf Vollständigkeit. Sie kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten des Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^13] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 1999[^14] beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
+<sup>1</sup> Die Einwohnergemeinde prüft das Gesuch um Bevorschussung auf Vollständigkeit. Sie kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten des Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^17] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 1999[^18] beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
 
-<sup>2</sup> Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 6 Absatz 1<sup>bis</sup> des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^15] gewährleisten. \*
+<sup>2</sup> Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 6 Absatz 1<sup>bis</sup> des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^19] gewährleisten. \*
 
 # 8 Sozialhilfe für Personen aus dem Asylbereich
 
@@ -450,6 +480,8 @@ beschliesst:
 
 <sup>6</sup> Halten sich vorläufig aufgenommene Personen mehr als zehn Jahre in der Schweiz auf, ist für die persönliche und wirtschaftliche Sozialhilfe die Einwohnergemeinde zuständig.
 
+<sup>7</sup> Bei einer Änderung des ausländerrechtlichen Status der hilfebedürftigen Person, mit welcher die Zuständigkeit für die persönliche und wirtschaftliche Sozialhilfe auf die Einwohnergemeinde übergeht, erfolgt der Wechsel der Zuständigkeit am Ende des Folgemonats. \*
+
 ###### § 54 Sozialhilfe für Flüchtlinge
 
 <sup>1</sup> Der Kanton gewährt Flüchtlingen, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe. Zur wirtschaftlichen Sozialhilfe gehört insbesondere die Unterbringung in Unterkünften.
@@ -464,9 +496,11 @@ beschliesst:
 
 <sup>6</sup> Halten sich Flüchtlinge mehr als zehn Jahre in der Schweiz auf, ist für die persönliche und wirtschaftliche Sozialhilfe die Einwohnergemeinde zuständig.
 
+<sup>7</sup> Bei einer Änderung des ausländerrechtlichen Status der hilfebedürftigen Person, mit welcher die Zuständigkeit für die persönliche und wirtschaftliche Sozialhilfe auf die Einwohnergemeinde übergeht, erfolgt der Wechsel der Zuständigkeit am Ende des Folgemonats. \*
+
 ###### § 55 Nothilfe
 
-<sup>1</sup> Personen aus dem Asylbereich, die nach Bundesrecht von der Sozialhilfe ausgeschlossen sind, erhalten Nothilfe.
+<sup>1</sup> Der Kanton gewährt Personen aus dem Asylbereich, die nach Bundesrecht von der Sozialhilfe ausgeschlossen sind, Nothilfe. \*
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere Art und Umfang der Nothilfe, durch Verordnung.
 
@@ -498,16 +532,16 @@ beschliesst:
 
 ###### § 60 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Gesetz über die Betreuung Erwachsener vom 10. März 1981[^16] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Betreuung Erwachsener vom 10. März 1981[^20] wird aufgehoben.
 
 ###### § 61 Änderung von Erlassen
 
-<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^17] geändert:
+<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^21] geändert:
 
-- a. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^18],
-- b. Gesundheitsgesetz vom 13. September 2005[^19],
-- c. Prämienverbilligungsgesetz vom 24. Januar 1995[^20],
-- d. Sozialhilfegesetz vom 24. Oktober 1989[^21].
+- a. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^22],
+- b. Gesundheitsgesetz vom 13. September 2005[^23],
+- c. Prämienverbilligungsgesetz vom 24. Januar 1995[^24],
+- d. Sozialhilfegesetz vom 24. Oktober 1989[^25].
 
 ###### § 62 Übergangsbestimmungen
 
@@ -523,9 +557,9 @@ beschliesst:
 
 ###### § 63 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^22]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^26]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^23]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^27]
 
 K 2015 867 | G 2015 253
 
@@ -534,14 +568,42 @@ K 2015 867 | G 2015 253
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.03.2015 | 01.01.2016 | Erstfassung | K 2015 867 \| G 2015 253 |
+| § 6 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 7 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 7 Abs. 2 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 7 Abs. 2<sup>bis</sup> | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 16 Abs. 1<sup>bis</sup> | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 16 Abs. 5 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 17 Abs. 2 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 17 Abs. 3 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 18 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 18 Abs. 2 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| Titel 7.1 | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 43 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 43 Abs. 2 | 24.10.2022 | 01.01.2023 | aufgehoben | G 2023-006 |
+| § 43 Abs. 5 | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 43a | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 43b | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 43c | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| Titel 7.2 | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
 | § 45 Abs. 1, a. | 02.12.2019 | 01.03.2020 | geändert | G 2020-008 |
 | § 45 Abs. 1, d. | 02.12.2019 | 01.03.2020 | aufgehoben | G 2020-008 |
 | § 46 Abs. 3 | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 | § 46 Abs. 4 | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 | § 46 Abs. 5 | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 | § 46a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
+| § 47 Abs. 1 | 24.10.2022 | 01.01.2023 | aufgehoben | G 2023-006 |
+| § 47 Abs. 2 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 47 Abs. 3 | 24.10.2022 | 01.01.2023 | aufgehoben | G 2023-006 |
+| § 48 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 52 | 24.10.2022 | 01.01.2023 | Titel geändert | G 2023-006 |
+| § 52 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
+| § 52 Abs. 2 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
 | § 52a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 | § 52a Abs. 2 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
+| § 53 Abs. 7 | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 54 Abs. 7 | 24.10.2022 | 01.01.2023 | eingefügt | G 2023-006 |
+| § 55 Abs. 1 | 24.10.2022 | 01.01.2023 | geändert | G 2023-006 |
 | § 62a | 02.12.2019 | 01.03.2020 | eingefügt | G 2020-008 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -558,27 +620,59 @@ K 2015 867 | G 2015 253
 | 02.12.2019 | 01.03.2020 | § 52a | eingefügt | G 2020-008 |
 | 02.12.2019 | 01.03.2020 | § 62a | eingefügt | G 2020-008 |
 | 10.05.2021 | 01.09.2021 | § 52a Abs. 2 | geändert | G 2021-054 |
+| 24.10.2022 | 01.01.2023 | § 6 Abs. 1 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 7 Abs. 1 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 7 Abs. 2 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 7 Abs. 2<sup>bis</sup> | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 16 Abs. 1<sup>bis</sup> | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 16 Abs. 5 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 17 Abs. 2 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 17 Abs. 3 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 18 Abs. 1 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 18 Abs. 2 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | Titel 7.1 | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 43 Abs. 1 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 43 Abs. 2 | aufgehoben | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 43 Abs. 5 | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 43a | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 43b | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 43c | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | Titel 7.2 | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 47 Abs. 1 | aufgehoben | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 47 Abs. 2 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 47 Abs. 3 | aufgehoben | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 48 Abs. 1 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 52 | Titel geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 52 Abs. 1 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 52 Abs. 2 | geändert | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 53 Abs. 7 | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 54 Abs. 7 | eingefügt | G 2023-006 |
+| 24.10.2022 | 01.01.2023 | § 55 Abs. 1 | geändert | G 2023-006 |
 
 [^1]: KR 2015 202
-[^2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^3]: SRL Nr. 51
-[^4]: SR 851.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^5]: SRL Nr. 800
-[^6]: SRL Nr. 150
-[^7]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^8]: SR 220
-[^9]: SR 831.10
-[^10]: SRL Nr. 866
-[^11]: SRL Nr. 866a
-[^12]: SR 311.0
-[^13]: SRL Nr. 25
-[^14]: SRL Nr. 620
-[^15]: SRL Nr. 38
-[^16]: G 1981 53 (SRL Nr. 209)
-[^17]: Die Erlassänderungen, die der Kantonsrat am 16. März 2015 zusammen mit dem Sozialhilfegesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 5. Dezember 2015 in der Gesetzessammlung veröffentlicht wurde (G 2015 271). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^18]: SRL Nr. 200
-[^19]: SRL Nr. 800
-[^20]: SRL Nr. 866
-[^21]: SRL Nr. 892
-[^22]: Der Regierungsrat setzte das Gesetz am 24. November 2015 auf den 1. Januar 2016 in Kraft (K 2015 3599).
-[^23]: Die Referendumsfrist lief am 20. Mai 2015 unbenützt ab (K 2015 1579).
+[^2]: SR 211.214.32
+[^3]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SRL Nr. 51
+[^5]: SR 851.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^6]: SR 211.214.32
+[^7]: SR 211.214.32
+[^8]: SRL Nr. 800
+[^9]: SRL Nr. 150
+[^10]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^11]: SR 220
+[^12]: SR 211.214.32
+[^13]: SR 831.10
+[^14]: SRL Nr. 866
+[^15]: SRL Nr. 866a
+[^16]: SR 311.0
+[^17]: SRL Nr. 25
+[^18]: SRL Nr. 620
+[^19]: SRL Nr. 38
+[^20]: G 1981 53 (SRL Nr. 209)
+[^21]: Die Erlassänderungen, die der Kantonsrat am 16. März 2015 zusammen mit dem Sozialhilfegesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 5. Dezember 2015 in der Gesetzessammlung veröffentlicht wurde (G 2015 271). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^22]: SRL Nr. 200
+[^23]: SRL Nr. 800
+[^24]: SRL Nr. 866
+[^25]: SRL Nr. 892
+[^26]: Der Regierungsrat setzte das Gesetz am 24. November 2015 auf den 1. Januar 2016 in Kraft (K 2015 3599).
+[^27]: Die Referendumsfrist lief am 20. Mai 2015 unbenützt ab (K 2015 1579).
