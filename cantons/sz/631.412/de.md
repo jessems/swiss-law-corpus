@@ -3,100 +3,90 @@ jurisdiction: "SZ"
 number: "631.412"
 title: "Personalreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86201/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17530"
 format: "pdf"
 ---
 
 631.412
-Personalreglement der Pädagogischen Hochschule Schwyz
-
-1
-
+Personalreglement der Pädagogischen Hochschule Schwyz 1
 (Vom 22. August 2012)
-
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 13 Abs. 2 Bst. i des Hochschulgesetzes vom 23. Mai 2012, 2
-
+gestützt auf § 13 Abs. 2 Bst. i des Hochschulgesetzes vom 23. Mai 2012,2
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
 Persönlicher Geltungsbereich
 
-Dieses Reglement gilt für das Personal an der Pädagogischen Hochschule
-Schwyz (PHSZ).
-2
-Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Männer
-und Frauen.
-1
+1 Dieses
 
-§2
+Reglement gilt für das Personal an der Pädagogischen Hochschule
+Schwyz (PHSZ).
+2 Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Männer
+und Frauen.
+§23
 
 Sachlicher Geltungsbereich
 
-Das Arbeitsverhältnis und die Besoldung des Personals der PHSZ richten sich
-nach dem Personalgesetz vom 26. Juni 19914 sowie nach der Vollzugsverordnung zum Personalgesetz5.
-2
-In Abweichung davon enthält dieses Reglement besondere Bestimmungen zum
+1 Das Arbeitsverhältnis und die Besoldung des Personals der PHSZ richten sich
+
+nach dem Personalgesetz vom 26. Juni 19914 sowie nach der Vollzugsverordnung
+zum Personalgesetz5.
+2 In Abweichung davon enthält dieses Reglement besondere Bestimmungen zum
 Personal- und Besoldungsrecht.
-3
-Die allgemeinen Bestimmungen sowie § 16 gelten für die ganze PHSZ, die
-Abschnitte II, III und IV lediglich für Dozierende.
-1
-
-§3
-
-Stellenplan
-
-Für den Stellenplan gelten die Bestimmungen des Personalgesetzes sowie dessen
-Vollzugsverordnung.
-§4
-1
-2
+3 Die allgemeinen Bestimmungen sowie § 14 gelten für die ganze PHSZ, die Abschnitte II, III und IV lediglich für Dozierende.
+§36
+§47
 
 Zuständigkeit
 
-Der Regierungsrat stellt die Führungskräfte I und II an.
-Der Rektor stellt die Führungskräfte III und die übrigen Mitarbeitenden an.
+1 Der Regierungsrat stellt die Mitglieder der Hochschulleitung an.
+2 Der Rektor stellt die weiteren Führungskräfte und die übrigen Mitarbeitenden
 
-§5
+an.
+§58
 
 Mitwirkung Personalamt
 
-Für die Aufgaben des Personalamtes gelten die Bestimmungen der Vollzugsverordnung zum Personalgesetz.
+1 Für die Aufgaben des Personalamtes gelten die Bestimmungen der Vollzugsver-
 
-SRSZ 1.1.2015
+ordnung zum Personalgesetz.
+2 Über eine Verwaltungsvereinbarung kann das Personalamt Verantwortlichkeiten
+an die PHSZ delegieren.
+
+SRSZ 1.2.2023
 
 1
 
 631.412
 II. Arbeitsverhältnis
-§6
+§69
 
 Dozierende
 
-Als Dozent gilt, wer in selbstverantwortlicher Weise Lehrverpflichtungen übernimmt und sich mit Forschung beschäftigt.
-2
-Weiter gilt als Dozent, wer in selbstverantwortlicher Weise Lehrverpflichtungen
-ohne Forschungsauftrag übernimmt.
-1
+1 Als Dozent gilt, wer Lehrverpflichtungen übernimmt.
+2 Die Dozierenden in der Ausbildung werden in folgende Kategorien eingeteilt:
 
-§7
+a) Dozierende Instrumental- und Gesangsunterricht;
+b) Dozierende III: Reduzierter Leistungsauftrag vorwiegend in Modulen der Ausbildung;
+c) Dozierende II: Leistungsauftrag vorwiegend in Modulen der Ausbildung mit
+erhöhten Qualifikationen;
+d) Dozierende I: Leistungsauftrag in mehreren Leistungsbereichen und Funktionen der PHSZ mit spezifischer Zusatzqualifikation.
+3 Dozierende der Weiterbildung werden gemäss ihrer Verantwortlichkeit und Qualifikation in die Kategorien I bis III eingestuft.
+§ 7 10
 
 Anstellungsvoraussetzungen
 
-Dozierende verfügen über einen Hochschulabschluss im zu unterrichtenden
-Fachgebiet oder einen gleichwertigen Abschluss sowie in der Regel über erwachsenen-didaktische Qualifikationen, über ein Lehrdiplom und Unterrichtserfahrung.
-2
-Dozierende mit Forschungsauftrag verfügen in der Regel zusätzlich über eine
-Promotion.
-3
-Die Hochschulleitung kann ergänzende Richtlinien erlassen und entscheidet
-über die Gleichwertigkeit von Abschlüssen. Im Übrigen entscheidet der Rektor.
-1
+1 Dozierende verfügen über einen einschlägigen Hochschulabschluss auf Master-
 
+stufe, über hochschuldidaktische Qualifikationen und in der Regel über ein Lehrdiplom und Unterrichtserfahrung.
+2 Dozierende II verfügen über eine Zusatzqualifikation im Bereich der Hochschuldidaktik.
+3 Dozierende I verfügen über eine Zusatzqualifikation im erweiterten Tätigkeitsfeld.
+4 Die Hochschulleitung kann ergänzende Richtlinien erlassen und entscheidet
+über die Gleichwertigkeit von Abschlüssen. Im Übrigen entscheidet der Rektor.
 §8
 
 Dauer
@@ -107,81 +97,76 @@ Die Anstellung kann befristet oder unbefristet erfolgen.
 Probeverhältnis
 
 Es gibt keine Probezeit.
-§ 10
+§ 10 11
 
 Beendigung
 
-Das unbefristete Arbeitsverhältnis kann seitens der Dozierenden und der Anstellungsbehörde auf Ende Januar oder Ende Juli schriftlich gekündigt werden
-mit folgenden Kündigungsfristen:
+1 Das unbefristete Arbeitsverhältnis kann seitens der Dozierenden und der An-
+
+stellungsbehörde auf Ende Januar oder Ende Juli schriftlich gekündigt werden mit
+folgenden Kündigungsfristen:
 a) im ersten Anstellungsjahr ein Monat;
 b) ab zweitem Anstellungsjahr drei Monate.
+2 Das befristete Arbeitsverhältnis endigt ohne Kündigung durch Ablauf der Vertragsdauer.
+3 Das unbefristete Arbeitsverhältnis endigt ohne Kündigung Ende Januar oder
+Ende Juli nach Erreichen der Altersgrenze. Es kann im Sinne von § 18 Abs. 4
+Personalgesetz verlängert werden.
 2
-Das befristete Arbeitsverhältnis endigt ohne Kündigung durch Ablauf der Vertragsdauer.
-3
-Das unbefristete Arbeitsverhältnis endigt ohne Kündigung Ende Januar oder
-Ende Juli nach Erreichen der Altersgrenze.
-1
 
+631.412
 III. Beruflicher Auftrag, Rechte und Pflichten
 § 11
 
 Leistungsauftrag Dozierende
 
-Der Leistungsauftrag der Dozierenden, der insbesondere die Aufgaben, den
-Leistungsumfang und die Jahresarbeitszeit umfasst, wird mit einer individuellen
-Leistungsvereinbarung festgelegt.
-2
-Die Hochschulleitung erlässt Richtlinien zum Leistungsauftrag.
-1
+1 Der Leistungsauftrag der Dozierenden, der insbesondere die Aufgaben, den Leis-
 
-2
-
-631.412
+tungsumfang und die Jahresarbeitszeit umfasst, wird mit einer individuellen Leistungsvereinbarung festgelegt.
+2 Die Hochschulleitung erlässt Richtlinien zum Leistungsauftrag.
 § 12
 
 Jahresarbeitszeit
 
-Die Jahresarbeitszeit der kantonalen Verwaltung gilt als Grundlage für die
-Berechnung der Arbeitszeit.
-2
-Der Hochschulrat setzt die Umrechnungsfaktoren für die Tätigkeit in der Lehre
-fest.
-3
-Die Hochschulleitung erlässt Richtlinien für die Umsetzung der Jahresarbeitszeit.
-1
+1 Die Jahresarbeitszeit der kantonalen Verwaltung gilt als Grundlage für die Be-
 
-§ 13 6
+rechnung der Arbeitszeit.
+2 Der Hochschulrat setzt die Umrechnungsfaktoren für die Tätigkeit in der Lehre
+fest.
+3 Die Hochschulleitung erlässt Richtlinien für die Umsetzung der Jahresarbeitszeit.
+§ 13 12
 
 Ferien, Altersentlastung
 
-Dozierende haben ihre Ferien ausserhalb der Lehrverpflichtung und den institutionellen Verpflichtungen zu beziehen.
-2
-Die Altersentlastung wird nicht in Form von zusätzlichen Ferientagen, sondern
+1 Dozierende haben ihre Ferien ausserhalb der Lehrverpflichtung und den institu-
+
+tionellen Verpflichtungen zu beziehen.
+2 Die Altersentlastung wird nicht in Form von zusätzlichen Ferientagen, sondern
 durch Reduzierung der vereinbarten Jahresarbeitszeit wie folgt gewährt:
-a)
-um 4 Prozent ab dem 50. Altersjahr;
-b)
-um 5 Prozent ab dem 60. Altersjahr.
-3
-Der Entlastungsanspruch entsteht mit Beginn des Studienjahres, in welchem
-die jeweilige Altersgrenze erreicht wird.
-1
+um 2 Prozent ab dem 50. Altersjahr.
+3 Der Entlastungsanspruch entsteht mit Beginn des Studienjahres, in welchem die
+jeweilige Altersgrenze erreicht wird.
+§ 14 13
 
-§ 14
+Langzeitweiterbildung, Auszeit
 
-Langzeitweiterbildung
+1 Für
 
-Eine besoldete Langzeitweiterbildung (Sabbatical) kann bewilligt werden, wenn
-ein Dozent seit mindestens sechs Jahren ununterbrochen an der PHSZ mit einem durchschnittlichen Pensum von mindestens 60 Prozent unterrichtet hat
-und höchstens 58 Jahre alt ist.
-2
-Der Rektor entscheidet über die besoldete Langzeitweiterbildung. Es besteht
+Dozierende, wissenschaftliche Mitarbeitende sowie Kaderpersonen kann
+eine besoldete Langzeitweiterbildung (Sabbatical) bewilligt werden, wenn der Mitarbeiter seit mindestens sechs Jahren ununterbrochen an der PHSZ mit einem
+durchschnittlichen Pensum von mindestens 60 Prozent angestellt ist und höchstens 58 Jahre alt ist.
+2 Der Rektor entscheidet über die besoldete Langzeitweiterbildung. Es besteht
 kein Anspruch auf Langzeitweiterbildung. Die Langzeitweiterbildung dauert
 höchstens sechs Monate.
-3
-Der Hochschulrat erlässt Richtlinien über die Langzeitweiterbildung.
-1
+3 Der Hochschulrat erlässt Richtlinien über die Langzeitweiterbildung.
+4 Die übrigen Mitarbeitenden haben nach Vollendung des 20. Dienstjahres Anspruch auf eine einmalige Auszeit von maximal drei Monaten, welche mit den
+Vorgesetzten abzusprechen ist. Für die Auszeit kommt die Regelung in § 53a
+Personalverordnung zur Anwendung.
 
+SRSZ 1.2.2023
+
+3
+
+631.412
 IV. Besoldung
 § 15
 
@@ -189,101 +174,73 @@ Einreihung und Besoldung
 
 Die Dozierenden werden nach Massgabe der Richtpositionen im Anhang dieses
 Reglements eingereiht und anteilmässig zum Vollpensum besoldet.
+
 V. Übergangs- und Schlussbestimmungen
-§ 16
+§ 16 14
 
 Dienstjahre
 
-Die bisherigen Dienstjahre an der PHZ Teilschule Schwyz werden für das
-Dienstaltersgeschenk, die Langzeitweiterbildung sowie bei Abfindungen und
-Entschädigung angerechnet.
+1 Die bis zum 31. Dezember 2022 gültige Jahresarbeitszeit der kantonalen Ver-
 
-SRSZ 1.1.2015
-
-3
-
-631.412
-§ 17
-
-Änderung bisherigen Rechts
-
-Der Einreihungsplan im Anhang zur Vollzugsverordnung zum Personalgesetz wird
-wie folgt geändert:
-
-Kaderlohnsystem
-Spalte Erziehung und Soziales
-Titel (neu) Bildung und Soziales
-K05
-
-Rektor, Schulleitungsmitglieder
-
-Allgemeines Lohnsystem
-Spalte Erziehung und Soziales
-Titel (neu) Bildung und Soziales
-Lohnklasse 20-25 ergänzen mit:
-
-Hochschuldozent
-
-Lohnklasse 17-20 ergänzen mit:
-
-Lehrassistent
-
-Lohnklasse 17-19 ergänzen mit:
-
-Wissenschaftlicher Mitarbeiter I
-
-Lohnklasse 13-16 ergänzen mit:
-
-Wissenschaftlicher Mitarbeiter II
-
-Lohnklasse 9-12 ergänzen mit:
-
-Wissenschaftlicher Mitarbeiter III
-
+waltung und die darauf gestützte Umsetzung der Jahresarbeitszeit für die Dozierenden mit der Altersentlastung nach geltendem Reglement bleibt bis Ende
+Juli 2023 in Kraft.
+2 Ab dem 1. August 2023 erfolgt die Umsetzung aufgrund der neuen Jahresarbeitszeit gemäss Personalgesetz (PG) und Personalverordnung (PV), die am 1. Januar 2023 in Kraft treten.
+3 Die Altersentlastung erfolgt ab 1. August 2023 für alle Dozierenden gemäss der
+neuen Regelung in § 13 Abs. 2
+§ 17 15
 § 18
-1
-2
-
-4
 
 Inkrafttreten, Veröffentlichung
 
-Dieses Reglement tritt am 1. August 2013 in Kraft. 7
-Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+1 Dieses Reglement tritt am 1. August 2013 in Kraft.16
+2 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
+Anhang Richtpositionen: 17
+Kader I: Lohnband 19
+Kader II: Lohnband 16–17
+Kader III: Lohnband 14–15
+Dozierende: Lohnband 14–16
+Lehrpersonen Vorbereitungskurs: Lohnband 14–15
+Wissenschaftliche Mitarbeitende: Lohnband 4, 11–15
+Mitarbeitende ICT: Lohnband 9–12
+Mitarbeitende Information und Dokumentation: Lohnband 8
+Mitarbeitende Administration: Lohnband 8–9
+Mitarbeitende Hausdienst: Lohnband 1
+Der Hochschulrat definiert die einzelnen Funktionen innerhalb der Richtpositionen im Personalmanagement-Konzept der PHSZ. Der Rektor erlässt gestützt darauf Ausführungsbestimmungen zur Einreihung der Mitarbeitenden.
+
+4
 
 631.412
-Anhang: Umschreibung der Richtpositionen
-A. Richtpositionen der Dozentinnen und Dozenten mit Forschungsauftrag
-Lohnklasse 25
-− Dozent mit Hochschulabschluss oder gleichwertigem Abschluss und mit
-Promotion
-B. Richtpositionen der Dozentinnen und Dozenten ohne Forschungsauftrag
-Lohnklasse 23
-− Dozent mit Hochschulabschluss oder gleichwertigem Abschluss
-C. Richtpositionen der Dozentinnen und Dozenten mit reduziertem Leistungsauftrag
-Lohnklasse 21
-− Dozent mit Hochschulabschluss oder gleichwertigem Abschluss
-Tiefere Einreihung in den Lohnklassen
-Für alle Richtpositionen gilt:
-− Fehlt der verlangte Ausbildungsabschluss oder die Promotion, erfolgt die
-Einreihung eine Lohnklasse tiefer.
-− Die fehlende Ausbildung muss innert nützlicher Frist nachgeholt werden.
-1
+Richtpositionen für Spezialfunktionen, die nicht im Personalmanagement-Konzept abgebildet sind, werden vom Rektor in Rücksprache mit dem Personalamt
+festgelegt.
+Tiefere Einreihung in den Lohnbändern: Für alle Richtpositionen gilt:
+−
+−
 
-GS 23-53 mit Änderungen vom 18. Juni 2013 (GS 23-74) und vom 17. Dezember 2013 (RRB
-Anpassung an neue Kantonsverfassung, GS 23-97).
-2
-SRSZ 631.410.
-4
-SRSZ 145.110.
-5
-SRSZ 145.111.
-6
-Abs. 2 und 3 neu eingefügt am 18. Juni 2013.
-7
-Abl 2012 2123; Änderungen vom 18. Juni 2013 am 1. August 2013 und vom 17. Dezember
-2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten (Abl 2013 1460).
+Fehlt die verlangte Qualifikation, erfolgt die Einreihung ein Lohnband tiefer.
+Die fehlende Ausbildung muss innert nützlicher Frist nachgeholt werden.
 
-SRSZ 1.1.2015
+1 GS 23-53 mit Änderungen vom 18. Juni 2013 (GS 23-74), vom 17. Dezember 2013 (RRB An-
+
+passung an neue Kantonsverfassung, GS 23-97) und vom 20. Dezember 2022 (GS 26-101).
+2 SRSZ 631.410.
+3 Abs. 3 in der Fassung vom 20. Dezember 2022.
+4 SRSZ 145.110.
+5 SRSZ 145.111.
+6 Aufgehoben am 20. Dezember 2022.
+7 Abs. 1 und 2 in der Fassung vom 20. Dezember 2022.
+8 Abs. 2 in der Fassung vom 20. Dezember 2022.
+9 Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 20. Dezember 2022.
+10 Abs. 1 bis 3 in der Fassung vom, Abs. 4 neu eingefügt am 20. Dezember 2022.
+11 Abs. 3 in der Fassung vom 20. Dezember 2022.
+12 Abs. 2 und 3 neu eingefügt am 18. Juni 2013; Abs. 2 in der Fassung vom 20. Dezember 2022.
+13 Überschrift und Abs. 1 in der Fassung vom, Abs. 4 neu eingefügt am 20. Dezember 2022.
+14 Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 20. Dezember 2022.
+15 Aufgehoben am 20. Dezember 2022.
+16 Abl 2012 2123; Änderungen vom 18. Juni 2013 am 1. August 2013 (Abl 2013 1460), vom
+17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3163) in Kraft getreten.
+17 Fassung vom 20. Dezember 2022.
+
+SRSZ 1.2.2023
 
 5
