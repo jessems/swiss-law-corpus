@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220365/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Ausführungsreglement zum Raumplanungs- und Baugesetz
 (RPBR)
-vom 01.12.2009 (Fassung in Kraft getreten am 01.02.2022)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
@@ -389,9 +389,9 @@ der möglichen Mehrfachnutzung der Parkfelder.
 2
 Das Parkplatzkonzept ist Bestandteil des Gemeinderichtplans. Dieses muss
 im Gemeinderichtplan enthalten sein, wenn die Gemeinde:
-a) sich innerhalb des Perimeters eines regionalen Verkehrsplans im Sinne
-des Verkehrsgesetzes befindet oder im Massnahmenplan nach dem
-Bundesgesetz über den Umweltschutz enthalten ist, oder
+a) sich innerhalb einer Agglomeration befindet, oder
+a)bis im Massnahmeplan nach dem Bundesgesetz über den Umweltschutz
+enthalten ist, oder
 b) mindestens 5000 Einwohnerinnen und Einwohner hat, oder
 c) zu einem Tourismusort kantonaler Bedeutung gehört.
 Art. 25
@@ -1064,11 +1064,10 @@ Art. 59
 Böschungen
 1
 Böschungen dürfen eine Linie, die im Verhältnis 2:3 (2=Höhe, 3=Länge)
-steht, nicht überschreiten (Anhang 2, Abbildung 1). Diese wird gezogen ab
-Grundstücksrand, und zwar vom natürlichen Gelände oder von der Krone der
-Stützmauer für steigende Böschungen bzw. ab Mauersockel für abfallende
-Böschungen (Anhang 2, Abbildungen 2 und 3). Die Bestimmungen der
-Strassengesetzgebung über die Nachbargrundstücke bleiben vorbehalten.
+steht, nicht überschreiten (siehe erstes Schema des Anhangs 2). Diese wird
+gezogen ab Grundstücksrand, und zwar vom natürlichen Gelände oder von
+der Krone der Stützmauer für steigende Böschungen bzw. ab Mauersockel
+für abfallende Böschungen (Anhang 2, Abbildungen 1–3). Die Bestimmungen der Mobilitätsgesetzgebung über die Nachbargrundstücke bleiben vorbehalten.
 2
 Wenn Privatpersonen Massnahmen zur Stabilisierung der Böschung treffen,
 können sie schriftlich Abweichungen von dieser Bestimmung vereinbaren.
@@ -1079,7 +1078,7 @@ Die Einfriedigungs- oder Stützmauern dürfen auf der Grenzlinie nicht höher
 als 1,20 m sein (Anhang 2, Abbildungen 2 und 3). Übersteigt eine Mauer diese Höhe, so muss sie um ebenso viel zurückgesetzt werden. Die Höhe der
 Mauer wird ab gewachsenem Boden bei der Grundstücksgrenze gemessen.
 2
-Die Bestimmungen der Strassengesetzgebung über die Nachbargrundstücke
+Die Bestimmungen des Mobilitätsgesetzes über die Nachbargrundstücke
 bleiben vorbehalten.
 Art. 61
 Zufahrten
@@ -1422,30 +1421,27 @@ f)
 Tiefbauwerke, wie Aufschüttungen, Abgrabungen, Stützmauern, die
 höher sind als 1,20 m ab gewachsenem Boden, Lärmschutzmauern und
 –wände, Leitungen, Kanalisationen, Wasserfassungen, der Ausbau von
-Wasserläufen sowie die Zugänge zu einer öffentlichen Strasse, der summarische Ausbau von Gemeindestrassen, die Strassen und Brücken, die
-nicht unter die Strassengesetzgebung fallen;
+Wasserläufen sowie die Zugänge zu einer öffentlichen Strasse;
 g) der Kiesabbau, die Deponien und die Steinbrüche sowie alle Anlagen,
 die mit diesen Installationen zusammenhängen;
-bis
-g ) Materialentnahmen aus öffentlichen Gewässern, für die ein Kurzbericht
+gbis) Materialentnahmen aus öffentlichen Gewässern, für die ein Kurzbericht
 zur Umweltverträglichkeit verfasst werden muss (Art. 58 GewR);
 h) Sport- und Freizeiteinrichtungen, wie Sportplätze, Eisbahnen, Häfen,
 öffentliche Schwimmbäder und Badestrände, Schiessstände und -anlagen, Motocrosspisten, Kartbahnen, Modellbahnen, Kunstschneeanlagen, Camping- und Wohnwagenplätze;
-
+i)
+alle Anlagen und Arbeiten, welche die Bodenform oder das Bild einer
+Landschaft, eines Ortes oder eines Quartiers merklich verändern. Vorbehalten bleibt Artikel 85 Abs. 1 Bst. a;
 31
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-i)
 j)
 k)
 l)
 m)
 
-alle Anlagen und Arbeiten, welche die Bodenform oder das Bild einer
-Landschaft, eines Ortes oder eines Quartiers merklich verändern. Vorbehalten bleibt Artikel 85 Abs. 1 Bst. a;
 Sanierungsarbeiten, die mit einer Bodenveränderung verbunden sind;
 Tankstellen, Silos und Behälter jeder Art;
 Sendeanlagen, die der NISV unterstehen;
@@ -1475,8 +1471,11 @@ g) Abgrabungen und Aufschüttungen bis zu einer maximalen Höhe von
 h) Tafeln und andere Reklameträger unter Vorbehalt von Artikel 84 Bst. i;
 i)
 Automaten;
-bis
-i ) die Standorte für das Aufstellen mobiler Küchen;
+ibis) die Standorte für das Aufstellen mobiler Küchen;
+j)
+die übrigen geringfügigen Bauten und Anlagen, die nicht zu Wohn- und
+Arbeitszwecken genutzt werden und auch nicht als solche nutzbar sind,
+wie Radioantennen, Hütten für Kleintiere (Hühnerställe, Kaninchenställe…), Garagen, Autounterstände oder Parkplätze, Gartenhäuser, unbeheizte Wintergärten, Biotope, private Schwimmbäder.
 
 32
 
@@ -1484,13 +1483,9 @@ i ) die Standorte für das Aufstellen mobiler Küchen;
 
 Raumplanungs- und Baugesetz – R
 
-j)
-
-die übrigen geringfügigen Bauten und Anlagen, die nicht zu Wohn- und
-Arbeitszwecken genutzt werden und auch nicht als solche nutzbar sind,
-wie Radioantennen, Hütten für Kleintiere (Hühnerställe, Kaninchenställe…), Garagen, Autounterstände oder Parkplätze, Gartenhäuser, unbeheizte Wintergärten, Biotope, private Schwimmbäder.
-2
 Im Zweifelsfalle holt der Gemeinderat vorher das Gutachten der Oberamtsperson ein.
+2
+
 Art. 86
 Bewilligungspflicht – Spezialgesetzgebung
 1
@@ -1501,13 +1496,15 @@ b) die freistehenden Klimatisierungs- und Heizungsanlagen sowie die Heizungen vo
 c) die Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger
 Brenn- oder Treibstoffe, die der eidgenössischen Bewilligung nicht unterstellt sind (Beschluss vom 5. Juni 1979);
 d) die Luftseilbahnen zur Personenbeförderung ohne Bundeskonzession
-(Beschluss vom 9. Dezember 1980);
+(Mobilitätsgesetz vom 5. November 2021);
 e) die Aufzüge, Warenaufzüge und Fahrtreppen (Verordnung vom 28. Dezember 1965 betreffend die Feuerpolizei und den Schutz gegen Elementarschäden);
 f)
 die Bodenverbesserungen (Gesetz vom 2. März 1999 über den Wald
 und den Schutz vor Naturereignissen und dessen Ausführungsreglement; Gesetz vom 30. Mai 1990 über die Bodenverbesserungen).
 Art. 87
-Befreiung von der Bewilligung (Art. 135 Abs. 3 RPBG)
+
+Befreiung von der Bewilligung (Art. 135 Abs. 3 RPBG) – Im
+Allgemeinen
 1
 Keine Baubewilligung ist nötig für:
 a) Unterhalts- und Ausbesserungsarbeiten, die weder das Aussehen und
@@ -1517,19 +1514,15 @@ b) kleinere Nebenanlagen wie Parabolantennen, nicht überdachte Gartenterrassen,
 nicht überdeckt und nicht beheizt sind;
 c) Garten- und Aussenraumgestaltungen oder Anlagen wie Treppen, Brunnen, Skulpturen;
 d) Einfriedungen;
-
+e) Treibhäuser und Tunnels für den Gemüse- und Gartenbau mit saisonalem Charakter und die am Ende der Saison wieder abgebaut werden;
+f)
+Wohnwagen und Mobilheime in den von der Ortsplanung dafür vorgesehenen Zonen.
 33
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-e)
-
-Treibhäuser und Tunnels für den Gemüse- und Gartenbau mit saisonalem Charakter und die am Ende der Saison wieder abgebaut werden;
-f)
-Wohnwagen und Mobilheime in den von der Ortsplanung dafür vorgesehenen Zonen.
-2
 Das vereinfachte Verfahren ist indessen anwendbar, wenn sich die in den
 Buchstaben a bis d aufgezählten Bauten und Anlagen in einer Schutzzone befinden oder in Verbindung stehen zu einem geschützten Gebäude.
 3
@@ -1539,6 +1532,22 @@ Direktion (Art. 89 Abs. 2) festgelegt.
 4
 Umnutzungen nach der Bundesgesetzgebung über Zweitwohnungen (Art. 7
 ZWV) müssen innerhalb von 30 Tagen ab Wohnungsbezug der Oberamtsperson schriftlich gemeldet werden. Die Oberamtsperson informiert das Grundbuchamt von Amtes wegen über die Umnutzung, damit dieses die Anmerkung ändern kann.
+2
+
+Art. 87a
+
+Befreiung von der Bewilligung (Art. 135 Abs. 3 RPBG) – Mobilfunk
+1
+Geringfügige Änderungen an Sendeanlagen für den Mobilfunk sind von der
+Baubewilligungspflicht befreit.
+2
+Als geringfügig gelten Änderungen, die nicht zu einer nennenswerten Erhöhung der Immissionen an Orten mit empfindlicher Nutzung im Sinne der eidgenössischen Gesetzgebung zum Schutz vor nichtionisierender Strahlung
+führen.
+3
+Geringfügige Änderungen im Sinne der Absätze 1 und 2 müssen dem Amt
+für Umwelt gemeldet werden. Die geringfügige Änderung darf erst vorgenommen werden, wenn dieses Amt seine Zustimmung erteilt hat, die höchstens dreissig Tage nach Eingang der Meldung zu erfolgen hat.
+4
+Die geringfügigen Änderungen und die Pläne und Unterlagen, die der Meldung beigelegt werden müssen, werden in einer Richtlinie der Direktion festgelegt.
 3.2.2
 
 Baubewilligungsverfahren (Art. 137, 140, 144, 147–149 RPBG)
@@ -1554,23 +1563,24 @@ Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 3
 Das Gesuch muss ebenfalls in Papierform eingereicht werden. Die Direktion legt in einer Richtlinie die Anzahl der in Papierform einzureichenden Dossiers fest.
-4
-Das BRPA holt die Stellungnahmen der interessierten Amtsstellen und Organe ein. Es gibt diese sowie die eigene Stellungnahme dem Gesuchsteller
-oder der Gesuchstellerin, der Gemeinde und der Oberamtsperson bekannt.
-5
-Für die Fälle nach Artikel 155 RPBG ist ein Vorprüfungsgesuch obligatorisch.
-Art. 89
-Hinterlegung des Baugesuchs
-1
-Die Gesuchstellerin oder der Gesuchsteller leitet das Verfahren ein, indem
-sie oder er ein Baugesuch mit der Anwendung für das Baubewilligungsverfahren bei der Gemeinde einreicht.
-
 34
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
+Das BRPA holt die Stellungnahmen der interessierten Amtsstellen und Organe ein. Es gibt diese sowie die eigene Stellungnahme dem Gesuchsteller
+oder der Gesuchstellerin, der Gemeinde und der Oberamtsperson bekannt.
+5
+Für die Fälle nach Artikel 155 RPBG ist ein Vorprüfungsgesuch obligatorisch.
+4
+
+Art. 89
+Hinterlegung des Baugesuchs
+1
+Die Gesuchstellerin oder der Gesuchsteller leitet das Verfahren ein, indem
+sie oder er ein Baugesuch mit der Anwendung für das Baubewilligungsverfahren bei der Gemeinde einreicht.
+2
 Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 3
@@ -1578,8 +1588,6 @@ Das Gesuch muss ebenfalls in Papierform eingereicht werden.
 4
 Im Gesuch müssen sämtliche zur Prüfung erforderlichen Angaben und Dokumente gemäss den Richtlinien der Direktion enthalten sein. In diesen
 Richtlinien wird die Anzahl der in Papierform einzureichenden Dossiers festgelegt.
-2
-
 Art. 89a Erfassung der Dokumente
 1
 Grundsätzlich wird das Gesuch mit den Plänen und Anhängen von der Gesuchstellerin oder vom Gesuchsteller oder von der Person, die sie oder ihn
@@ -1596,13 +1604,21 @@ Die Gemeinde prüft das Gesuch formell und materiell; nötigenfalls beantragt si
 Falls sie einen Formmangel feststellt, schickt sie der Gesuchstellerin oder
 dem Gesuchsteller das Gesuch zur Verbesserung zurück. Auf ein zweites mit
 Formmängeln behaftetes Gesuch tritt sie nicht ein.
-3
+
+35
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Widerspricht ein Projekt offensichtlich dem öffentlichen Baurecht oder
 könnte es nur mit einer Abweichung bewilligt werden, die nicht beantragt
 wurde, benachrichtigt die Gemeinde die Gesuchstellerin oder den Gesuchsteller oder die Person, die sie oder ihn vertritt, schriftlich darüber. Das Verfahren wird fortgesetzt, sofern die Gesuchstellerin oder der Gesuchsteller
 oder die Person, die sie oder ihn vertritt, die Gemeindebehörde innert dreissig
 Tagen ab Eröffnung des Mangels darüber informiert, am Gesuch festhalten
 zu wollen. Ansonsten gilt das Gesuch als zurückgezogen.
+3
+
 Art. 91
 Aufstellen von Baugespannen
 1
@@ -1611,19 +1627,11 @@ obligatorisch. Sie hat spätestens am Tag der Publikation im Amtsblatt zu erfolg
 2
 Bevor die Baubewilligung erteilt ist, dürfen die Baugespanne nicht ohne
 Einwilligung der zuständigen Behörde entfernt werden.
-
-35
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+3
 Je nach Art und Bedeutung des Baus kann die Gemeinde die Gesuchstellerin oder den Gesuchsteller von der Pflicht, Baugespanne aufzustellen, befreien.
 4
 Die Gemeinde kann das Aufstellen von Baugespannen für die Auflage eines
 Detailbebauungsplans verlangen.
-3
-
 Art. 92
 Veröffentlichung
 1
@@ -1643,9 +1651,16 @@ Einsprache (Art. 140 Abs. 3 RPBG)
 1
 Wird eine Einsprache eingereicht, so informiert die Gemeinde die Gesuchstellerin oder den Gesuchsteller darüber und leitet ihr oder ihm eine Kopie
 der Einsprache zu.
-2
+36
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Im Falle einer Einsprache kann die Gemeinde oder die Oberamtsperson die
 Parteien zu einer Einigungsverhandlung einladen.
+2
+
 Art. 94
 Stellungnahmen und Vorentscheide – Im ordentlichen Verfahren
 1
@@ -1655,21 +1670,13 @@ zu den allfälligen Einsprachen. Sie übergibt das Dossier dem BRPA innert einer
 Das BRPA konsultiert die betroffenen Amtsstellen und Organe; diese erstellen ihre Stellungnahmen in einer Frist von dreissig Tagen nach Empfang des
 Dossiers. Wenn es aufgrund des besonderen Schwierigkeitsgrads oder weil
 das Projekt nicht den Vorschriften entspricht, gerechtfertigt ist, kann auf Antrag eine Verlängerung von fünfzehn Tagen gewährt werden.
-
-36
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+3
 Es wird angenommen, dass die Amtsstelle oder das Organ, die oder das die
 anfängliche oder verlängerte Frist nicht einhält, auf eine Stellungnahme verzichtet.
 4
 Das BRPA vergewissert sich gegebenenfalls, dass es die Vorentscheide erhalten hat. Es leitet das Dossier mit seinem Gesamtgutachten der Oberamtsperson zum Entscheid weiter.
 5
 Im Übrigen gilt Artikel 90 Abs. 1 und 2 sinngemäss.
-3
-
 Art. 95
 
 Stellungnahmen und Vorentscheide – Im vereinfachten Verfahren
@@ -1691,7 +1698,12 @@ Entscheide
 Die zuständige Baubewilligungsbehörde entscheidet unverzüglich über das
 Gesuch und behält die Entschädigung Dritter und die zivilrechtlichen Streitigkeiten dem Gericht vor. Sie befindet in einem gesonderten Entscheid über
 die unerledigten Einsprachen.
-2
+37
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Im ordentlichen Verfahren muss über das Baugesuch in der Regel innert 60
 Tagen seit dem Eingang beim BRPA entschieden werden, sofern:
 a) gegen das Projekt keine Einsprache erhoben wurde und es in allen
@@ -1699,23 +1711,17 @@ Punkten den Gesetzen und Reglementen entspricht;
 b) das Dossier vollständig ist und keine besondere Komplexität aufweist.
 3
 Die Sistierung eines Baugesuchs bleibt vorbehalten.
+2
+
 Art. 97
 Projektänderung
 1
 Wird ein Projekt während des Verfahrens oder nach dem Entscheid der zuständigen Behörde geändert, so ist ein neues Auflageverfahren nach Artikel
 140 RPBG und Artikel 92 einzuleiten.
-
-37
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Handelt es sich um belanglose Änderungen während des Verfahrens, so
 kann dieses ohne neue Auflage weiterlaufen, sofern diese Änderungen nicht
 die Rechte Dritter berühren.
-2
-
 Art. 98
 Mitteilung
 1
@@ -1739,7 +1745,13 @@ c) Gegen die Arbeiten, für die der vorzeitige Baubeginn beantragt wird,
 wurde keine Einsprache eingereicht.
 d) Im Rahmen des ordentlichen Verfahrens wurde das Dossier dem BRPA
 übermittelt. Das BRPA und die Gemeinde werden vorgängig angehört.
-2
+
+38
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Falls nötig konsultiert die zuständige Behörde direkt die betroffenen Amtsstellen.
 3
 Sofern für das Vorhaben Vorentscheide anderer Behörden erforderlich sind,
@@ -1748,12 +1760,7 @@ hat die nach Artikel 139 RPBG zuständige Behörde deren Einverständnis einzuho
 Die Bewilligung zum vorzeitigen Baubeginn wird auf Kosten und Gefahr
 der Gesuchstellerin oder des Gesuchstellers erteilt, ohne den Ausgang des
 Baugesuchs zu präjudizieren. Rechte Dritter bleiben vorbehalten.
-
-38
-
-710.11
-
-Raumplanungs- und Baugesetz – R
+2
 
 Art. 100 Begriff des Baubeginns (Art. 145 RPBG)
 1
@@ -1782,10 +1789,18 @@ Gleichzeitig mit dem Bewilligungsentscheid fällt die zuständige Behörde
 einen begründeten Entscheid über das Abweichungsgesuch. Sie teilt ihn der
 Gesuchstellerin oder dem Gesuchsteller, den allfälligen Einsprechenden und
 gegebenenfalls der Gemeinde unter Angabe des Rechtsweges und der Beschwerdefrist mit.
-2
+
+39
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Ist der Entscheid über die Verweigerung der Abweichung rechtskräftig
 geworden, so hat die Gesuchstellerin oder der Gesuchsteller die bereits aufgelegten Pläne entsprechend zu ändern. Eine neue öffentliche Auflage ist
 nicht erforderlich, wenn die Änderung nur in der Beseitigung des Punktes besteht, der Gegenstand des Abweichungsgesuches war.
+2
+
 Art. 103 Abweichungen (Art. 147 ff. RPBG) – Entschädigung
 1
 Der Entschädigungsanspruch ist schriftlich geltend zu machen und muss
@@ -1793,19 +1808,12 @@ Anträge enthalten. Er ist innert der in Artikel 101 Abs. 1 vorgesehenen Frist
 mit Brief an die Gemeindeverwaltung zu richten oder dort abzugeben.
 2
 Der Entschädigungsanspruch wird in der Folge dem Dossier des Baubewilligungsgesuches beigelegt.
-39
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+3
 Soweit die zuständige Behörde eine Bewilligung mit einer Abweichung erteilt, setzt sie gleichzeitig den Anstösserinnen und Anstössern, die eine Entschädigung geltend machen, eine 30-tägige Frist, um vor dem Enteignungsrichter oder der Enteignungsrichterin Schadenersatzklage zu erheben.
 4
 Der Entschädigungsanspruch erlischt, wenn das Entschädigungsgesuch
 nicht innert der Frist nach Artikel 101 Abs. 1 eingereicht wurde oder wenn
 die Entschädigungsklage nicht innert der Frist nach Absatz 3 erhoben wurde.
-3
-
 Art. 104 Abweichungen (Art. 147 ff. RPBG) – Verzicht
 1
 Die Gesuchstellerin oder der Gesuchsteller kann jederzeit auf die bewilligte
@@ -1828,6 +1836,13 @@ Materialabbau (Art. 154 ff. RPBG)
 Art. 105 Einreichung des Bewilligungsgesuchs
 1
 Das Abbaubewilligungsgesuch muss von der Betreiberin oder vom Betreiber eingereicht werden.
+
+40
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 106 Abbaubewilligung und Verlängerung (Art. 155 RPBG)
 1
 Gestützt auf das Bewilligungsdossier und das Betriebsreglement für Aufschüttungen erteilt die Direktion die Abbaubewilligung für eine oder mehrere
@@ -1838,13 +1853,6 @@ Richtlinien der Direktion festgelegt.
 3
 Bevor die Direktion über das Verlängerungsgesuch entscheidet, hört sie so
 weit nötig die betroffenen Amtsstellen und die Gemeinde an.
-
-40
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 107
 
 Voraussetzungen zur Übertragung der Bau- und der Abbaubewilligung (Art. 157 RPBG)
@@ -1874,20 +1882,22 @@ werden kann;
 e) die zugelassenen Materialarten;
 f)
 die eingesetzten Mittel zur Kontrolle der Materialien und deren Herkunft.
-2
-Das Reglement wird dem Bewilligungsgesuch beigelegt.
-3
-Im Falle einer Änderung des Reglements ist dieses der Direktion zur Validierung zuzustellen.
-3.4 Baupolizei (Art. 165 und 166 RPBG)
-Art. 110 Arbeitsausführung
-1
-Die Arbeiten können nicht begonnen werden, bevor die Baubewilligung erteilt worden ist. Die Artikel 144 und 150 Abs. 3 RPBG bleiben vorbehalten.
 41
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
+Das Reglement wird dem Bewilligungsgesuch beigelegt.
+Im Falle einer Änderung des Reglements ist dieses der Direktion zur Validierung zuzustellen.
+2
+3
+
+3.4 Baupolizei (Art. 165 und 166 RPBG)
+Art. 110 Arbeitsausführung
+1
+Die Arbeiten können nicht begonnen werden, bevor die Baubewilligung erteilt worden ist. Die Artikel 144 und 150 Abs. 3 RPBG bleiben vorbehalten.
+2
 Die Bauherrschaft oder die für die Bauführung verantwortliche Person hat
 den Gemeinderat oder dessen zuständiges Bauamt schriftlich über den Fortschritt der Arbeiten zu benachrichtigen, damit diese folgende Kontrollen
 durchführen können:
@@ -1911,7 +1921,12 @@ jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss die Bauherrs
 7
 Nach Abschluss der Bauarbeiten hat die Bauherrschaft das Gelände innert
 nützlicher Frist instand zu stellen.
-2
+
+42
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 
 Art. 111 Wiederherstellung der Marksteine und Fixpunkte
 1
@@ -1927,17 +1942,9 @@ Art. 112 Mitteilung des Übereinstimmungsnachweises (Art. 166 RPBG)
 Der Übereinstimmungsnachweis muss der Gemeinde, dem BRPA, der
 Oberamtsperson und, sofern es sich um ein geschütztes Gebäude handelt,
 dem Amt für Kulturgüterschutz übergeben werden.
-
-42
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Für Bauten nach Artikel 168 RPBG muss der Nachweis vor Erteilung der
 Bezugsbewilligung übergeben werden.
-2
-
 4 Schlussbestimmungen
 Art. 113 Eintragung im REG
 1
@@ -1962,21 +1969,6 @@ der Alpen (SGF 482.43);
 4.
 Verordnung vom 28. Dezember 1965 betreffend die Feuerpolizei und
 den Schutz gegen Elementarschäden (SGF 731.0.11);
-5.
-Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über die
-Nutzbarmachung der Wasserkräfte (SGF 773.11);
-6.
-Ausführungsbeschluss vom 23. Juni 1992 zur Störfallverordnung des
-Bundes (SGF 810.14);
-7.
-Verordnung vom 2. Juli 2002 über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren (UVPVV) (SGF 810.15);
-8.
-Reglement vom 20. Januar 1998 über die Abfallbewirtschaftung (ABR)
-(SGF 810.21);
-9.
-Reglement vom 11. Dezember 2001 über den Wald und den Schutz vor
-Naturereignissen (WSR) (SGF 921.11).
-
 1)
 
 Anhang mit den Änderungen in der SGF nicht wiedergegeben.
@@ -1986,6 +1978,22 @@ Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 710.11
 
 Raumplanungs- und Baugesetz – R
+
+5.
+6.
+7.
+8.
+9.
+
+Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über die
+Nutzbarmachung der Wasserkräfte (SGF 773.11);
+Ausführungsbeschluss vom 23. Juni 1992 zur Störfallverordnung des
+Bundes (SGF 810.14);
+Verordnung vom 2. Juli 2002 über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren (UVPVV) (SGF 810.15);
+Reglement vom 20. Januar 1998 über die Abfallbewirtschaftung (ABR)
+(SGF 810.21);
+Reglement vom 11. Dezember 2001 über den Wald und den Schutz vor
+Naturereignissen (WSR) (SGF 921.11).
 
 Art. 115 Aufhebung bisherigen Recht
 1
@@ -2282,13 +2290,37 @@ Beschluss
 05.11.2019
 05.11.2019
 18.03.2022
+12.12.2022
+12.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
 
 Berührtes Element
 Art. 84 Abs. 1, d)
 Art. 85 Abs. 1, d)
 Art. 1 Abs. 3
+Art. 87
+Art. 87a
+Art. 24 Abs. 2, a)
+Art. 24 Abs. 2, a)bis
+Art. 59 Abs. 1
+Art. 60 Abs. 2
+Art. 84 Abs. 1, f)
+Art. 86 Abs. 1, d)
 
 Änderungstyp
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2297,11 +2329,27 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.02.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2019_095
 2019_095
 2022_032
+2022_129
+2022_129
+2022_147
+2022_147
+2022_147
+2022_147
+2022_147
+2022_147
 
 Inkrafttreten
 01.01.2010
@@ -2310,6 +2358,8 @@ Inkrafttreten
 01.07.2014
 01.01.2018
 01.01.2019
+01.01.2023
+01.01.2023
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2328,24 +2378,14 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2023
+01.01.2018
+01.01.2023
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2015
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.07.2011
-01.01.2015
-01.01.2020
-01.07.2011
-01.01.2015
 
 Quelle (ASF seit 2002)
 2009_133
@@ -2354,6 +2394,8 @@ Quelle (ASF seit 2002)
 2014_052
 2017_114
 2018_113
+2022_147
+2022_147
 2017_114
 2017_114
 2017_114
@@ -2372,24 +2414,14 @@ Quelle (ASF seit 2002)
 2017_114
 2017_114
 2017_114
+2022_147
+2017_114
+2022_147
 2017_114
 2017_114
 2017_114
 2017_114
 2017_114
-2017_114
-2017_114
-2017_114
-2015_011
-2017_114
-2017_114
-2017_114
-2017_114
-2011_061
-2014_100
-2019_095
-2011_061
-2014_100
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2399,6 +2431,8 @@ Art. 2
 Art. 3
 Art. 6
 Art. 14a
+Art. 24 Abs. 2, a)
+Art. 24 Abs. 2, a)bis
 Art. 25
 Art. 27a
 Art. 36
@@ -2417,24 +2451,14 @@ Art. 51h
 Art. 53
 Art. 56
 Art. 59
+Art. 59 Abs. 1
 Art. 60
+Art. 60 Abs. 2
 Art. 63
 Art. 68
 Art. 72
 Art. 76
 Art. 78
-Art. 79
-Art. 79a
-Art. 80
-Art. 80
-Art. 81
-Art. 83
-Art. 83a
-Art. 84
-Art. 84
-Art. 84 Abs. 1, d)
-Art. 85
-Art. 85
 
 Änderungstyp
 Grunderlass
@@ -2447,33 +2471,25 @@ geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
 geändert
-geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2487,6 +2503,8 @@ Beschluss
 27.05.2014
 11.12.2017
 04.12.2018
+20.12.2022
+20.12.2022
 11.12.2017
 11.12.2017
 11.12.2017
@@ -2505,12 +2523,79 @@ Beschluss
 11.12.2017
 11.12.2017
 11.12.2017
+20.12.2022
+11.12.2017
+20.12.2022
 11.12.2017
 11.12.2017
 11.12.2017
 11.12.2017
 11.12.2017
-11.12.2017
+
+46
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+Berührtes Element
+Art. 79
+Art. 79a
+Art. 80
+Art. 80
+Art. 81
+Art. 83
+Art. 83a
+Art. 84
+Art. 84
+Art. 84 Abs. 1, d)
+Art. 84 Abs. 1, f)
+Art. 85
+Art. 85
+Art. 85
+Art. 85
+Art. 85 Abs. 1, d)
+Art. 86 Abs. 1, d)
+Art. 87
+Art. 87
+Art. 87
+Art. 87a
+Art. 88
+Art. 89
+Art. 89a
+Art. 94
+Art. 95
+Art. 98
+
+Änderungstyp
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+Beschluss
 11.12.2017
 11.12.2017
 03.02.2015
@@ -2521,46 +2606,17 @@ Beschluss
 21.06.2011
 10.12.2014
 05.11.2019
+20.12.2022
 21.06.2011
 10.12.2014
-
-46
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-Berührtes Element
-Art. 85
-Art. 85
-Art. 85 Abs. 1, d)
-Art. 87
-Art. 87
-Art. 88
-Art. 89
-Art. 89a
-Art. 94
-Art. 95
-Art. 98
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-Beschluss
 27.06.2017
 11.12.2017
 05.11.2019
+20.12.2022
 10.12.2014
 27.06.2017
+12.12.2022
+12.12.2022
 19.06.2017
 19.06.2017
 19.06.2017
@@ -2571,11 +2627,27 @@ Beschluss
 47
 
 Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.07.2011
+01.01.2015
+01.01.2020
+01.01.2023
+01.07.2011
+01.01.2015
 01.09.2017
 01.01.2018
 01.01.2020
+01.01.2023
 01.01.2015
 01.09.2017
+01.01.2023
+01.01.2023
 01.07.2017
 01.07.2017
 01.07.2017
@@ -2584,11 +2656,27 @@ Inkrafttreten
 01.07.2017
 
 Quelle (ASF seit 2002)
+2017_114
+2017_114
+2015_011
+2017_114
+2017_114
+2017_114
+2017_114
+2011_061
+2014_100
+2019_095
+2022_147
+2011_061
+2014_100
 2017_060
 2017_114
 2019_095
+2022_147
 2014_100
 2017_060
+2022_129
+2022_129
 2017_054
 2017_054
 2017_054

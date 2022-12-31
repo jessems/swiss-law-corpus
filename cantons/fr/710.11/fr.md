@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/220365/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Règlement d'exécution de la loi sur l'aménagement du
 territoire et les constructions (ReLATeC)
-du 01.12.2009 (version entrée en vigueur le 01.02.2022)
+du 01.12.2009 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC);
@@ -387,8 +387,8 @@ de la complémentarité d'usage des places de stationnement.
 2
 Le concept de stationnement est un élément du plan directeur communal. Il
 doit obligatoirement faire partie de ce plan lorsque la commune:
-a) est comprise dans le périmètre d'un plan régional des transports au sens
-de la loi sur les transports ou du plan de mesures au sens de la loi fédé rale sur la protection de l'environnement, ou
+a) fait partie d'une agglomération, ou
+a)bis du plan de mesures au sens de la loi fédérale sur la protection de l'envi ronnement, ou
 8
 
 710.11
@@ -1090,7 +1090,8 @@ Les talus ne peuvent pas dépasser une ligne correspondant à un rapport de 2:
 3 (2 = hauteur, 3 = longueur) et tirée depuis la bordure de la propriété à partir
 soit du terrain naturel, soit du sommet du mur de soutènement pour les talus
 montants, ou du pied de ce mur pour les talus descendants (annexe 2, figures
-1 à 3). Les dispositions de la législation sur les routes relatives aux fonds voisins sont réservées.
+1 à 3). Les dispositions de la législation sur la mobilité relatives aux fonds
+voisins sont réservées.
 2
 Les particuliers peuvent convenir de déroger par écrit à cette prescription,
 moyennant la mise en œuvre de mesures constructives assurant la stabilité du
@@ -1103,7 +1104,7 @@ m dans l'alignement des bornes (annexe 2, figures 2 et 3). Si un mur dépasse
 cette valeur, il doit être reculé d'autant. La hauteur du mur se calcule à partir
 du niveau du terrain naturel en limite de propriété.
 2
-Les dispositions de la loi sur les routes relatives aux fonds voisins sont réservées.
+Les dispositions de la loi sur la mobilité relatives aux fonds voisins sont ré servées.
 
 23
 
@@ -1461,9 +1462,7 @@ e) …
 f)
 les ouvrages de génie civil tels que remblais, déblais, murs de soutènement d'une hauteur de plus de 1,20 m par rapport au terrain naturel,
 murs et parois paraphones, conduites, canalisations, captages d'eau,
-aménagements de cours d'eau, ainsi que les accès à une route publique,
-les aménagements sommaires de routes communales, les routes et les
-ponts qui ne sont pas régis par la loi sur les routes;
+aménagements de cours d'eau, ainsi que les accès à une route publique;
 g) l'exploitation de gravières, de décharges et de carrières ainsi que toutes
 les installations liées à ces exploitations;
 bis
@@ -1538,7 +1537,7 @@ b) les installations de ventilation, de climatisation et de chauffage en plein
 air, et le chauffage des piscines (loi du 9 juin 2000 sur l'énergie);
 c) les conduites servant au transport par conduites de combustibles ou carburants liquides ou gazeux non soumis à concession fédérale (arrêté du
 5 juin 1979);
-d) les téléphériques servant au transport de personnes sans concession fédérale et les téléskis (arrêté du 9 décembre 1980);
+d) les téléphériques servant au transport de personnes sans concession fédérale et les téléskis (loi sur la mobilité du 5 novembre 2021);
 e) les ascenseurs, les monte-charge et les escaliers mécaniques (règlement
 du 28 décembre 1965 sur la police du feu et la protection contre les éléments naturels);
 f)
@@ -1546,7 +1545,7 @@ les travaux d'améliorations foncières (loi du 2 mars 1999 sur les forêts
 et la protection contre les catastrophes naturelles et son règlement
 d'exécution; loi du 30 mai 1990 sur les améliorations foncières).
 Art. 87
-Dispense de permis (art. 135 al. 3 LATeC)
+Dispense de permis (art. 135 al. 3 LATeC) – En général
 1
 Ne sont pas soumis à permis de construire:
 a) les travaux d'entretien et de réparation qui ne modifient pas sensiblement l'aspect de l'ouvrage;
@@ -1582,6 +1581,20 @@ Registre foncier des changements d'utilisation afin que celui-ci procède à
 l'adaptation nécessaire des mentions.
 3
 
+Art. 87a Dispense de permis (art. 135 al. 3 LATeC) – Téléphonie mobile
+1
+Les modifications mineures sur les stations émettrices pour téléphonie mobile ne sont pas soumises à permis de construire.
+2
+Sont qualifiées de mineures les modifications qui n'aboutissent pas à une
+augmentation significative des immissions auprès des lieux à utilisation sensible au sens de la législation fédérale sur la protection contre le rayonnement
+non ionisant.
+3
+Les modifications mineures au sens des alinéas 1 et 2 doivent être annoncées au Service de l'environnement. La modification mineure ne peut être
+réalisée qu'après l'obtention de l'accord de ce Service, qui doit intervenir au
+maximum trente jours après le dépôt de l'annonce.
+4
+Les modifications mineures ainsi que les plans et les documents qui doivent
+être joints à l'annonce sont définis dans une directive édictée par la Direction.
 3.2.2
 
 Procédure de permis de construire (art. 137, 140, 144 et 147 à 149
@@ -1600,9 +1613,17 @@ La demande doit également être déposée sous forme papier. Des directives
 édictées par la Direction précisent le nombre de dossiers sur papier.
 4
 Le SeCA requiert les préavis des services et organes intéressés. Il communique ces préavis, ainsi que le sien, au requérant ou à la requérante, à la commune et au préfet.
-5
+
+34
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 La demande préalable est obligatoire pour les cas mentionnés à l'article 155
 LATeC.
+5
+
 Art. 89
 Dépôt de la demande de permis
 1
@@ -1616,13 +1637,6 @@ La demande doit également être déposée sous forme papier.
 La demande doit contenir toutes les indications et tous les documents nécessaires à son examen, conformément aux directives édictées par la Direction.
 Ces directives précisent également le nombre et le contenu des dossiers sur
 papier.
-
-34
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 Art. 89a Saisie des documents
 1
 En principe, la demande, les plans et les annexes sont numérisés par le requérant ou la requérante, ou par la personne mandatée à cet effet.
@@ -1641,6 +1655,13 @@ demande présentée pour la seconde fois est entachée de vices formels.
 Lorsqu'un projet contrevient manifestement aux prescriptions de droit public sur les constructions ou qu'il ne pourrait être autorisé que par le biais
 d'une dérogation qui n'a pas été requise, la commune en avise par écrit le re quérant ou la requérante ou son ou sa mandataire. La procédure est poursuivie lorsque, dans les trente jours dès notification de l'avis, le requérant ou la
 requérante ou son ou sa mandataire informe l'autorité communale du maintien de sa demande. Sinon, la demande est considérée comme retirée.
+
+35
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 91
 Pose des gabarits
 1
@@ -1660,13 +1681,7 @@ Publication
 Dès l'acceptation du dossier complet, la commune fait diligence pour faire
 procéder à la publication dans la Feuille officielle. Elle peut en outre publier
 l'avis par tout autre moyen de communication dont elle dispose.
-
-35
-
-Aménagement du territoire et constructions – R
-
-710.11
-
+2
 L'avis de mise à l'enquête ou, en cas de procédure simplifiée, la lettre recommandée mentionne le nom du requérant ou de la requérante, du ou de la
 propriétaire du fonds (le cas échéant, du ou de la bénéficiaire d'une promesse
 de vente), de l'architecte, de l'ingénieur-e ou de tout ou toute autre mandataire
@@ -1675,8 +1690,6 @@ nature des travaux.
 3
 L'éventuelle demande de dérogation et l'éventuel rapport d'impact sur l'environnement doivent être mentionnés dans l'avis de mise à l'enquête ou, en cas
 de procédure simplifiée, dans la lettre recommandée.
-2
-
 Art. 93
 Opposition (art. 140 al. 3 LATeC)
 1
@@ -1693,30 +1706,29 @@ au SeCA dans un délai de vingt jours dès la clôture de l'enquête.
 Le SeCA consulte les services et organes intéressés qui formulent leur préavis dans un délai de trente jours dès réception du dossier. Si la complexité
 particulière ou la non-conformité du projet le justifie, une prolongation de
 quinze jours peut être accordée sur requête.
-3
-Le service ou l'organe qui ne respecte pas le délai initial ou prolongé est
-censé avoir renoncé à émettre un préavis.
-4
-Le SeCA s'assure, le cas échéant, que les décisions préalables ont été obtenues. Il transmet le dossier, avec son préavis de synthèse, au préfet pour décision.
-5
-Pour le surplus, l'article 90 al. 1 et 2 est applicable par analogie.
-Art. 95
-Préavis et décisions préalables – dans la procédure simplifiée
-1
-Pour les objets relevant de la procédure simplifiée, le conseil communal recueille dans les plus brefs délais les préavis des services et organes nécessaires, notamment pour les objets ou sites protégés ou recensés, pour des objets situés dans un périmètre archéologique, pour des objets situés dans des
-secteurs de dangers naturels, touchant aux cours d'eau et à leurs rives ou faisant l'objet d'une mesure de protection. Il s'assure que les éventuelles décisions préalables ont été obtenues.
-
 36
 
 Aménagement du territoire et constructions – R
 
 710.11
 
+Le service ou l'organe qui ne respecte pas le délai initial ou prolongé est
+censé avoir renoncé à émettre un préavis.
+4
+Le SeCA s'assure, le cas échéant, que les décisions préalables ont été obtenues. Il transmet le dossier, avec son préavis de synthèse, au préfet pour décision.
+5
+Pour le surplus, l'article 90 al. 1 et 2 est applicable par analogie.
+3
+
+Art. 95
+Préavis et décisions préalables – dans la procédure simplifiée
+1
+Pour les objets relevant de la procédure simplifiée, le conseil communal recueille dans les plus brefs délais les préavis des services et organes nécessaires, notamment pour les objets ou sites protégés ou recensés, pour des objets situés dans un périmètre archéologique, pour des objets situés dans des
+secteurs de dangers naturels, touchant aux cours d'eau et à leurs rives ou faisant l'objet d'une mesure de protection. Il s'assure que les éventuelles décisions préalables ont été obtenues.
+2
 Les règles spéciales relatives aux boisements hors forêt sont réservées (art.
 18 al. 1 let. b du règlement du 27 mai 2014 sur la protection de la nature et du
 paysage).
-2
-
 Art. 96
 Décisions
 1
@@ -1743,6 +1755,12 @@ prévues à l'article 140 LATeC et à l'article 92.
 Lorsqu'il s'agit de modifications secondaires apportées durant la procédure,
 celle-ci peut suivre son cours sans nouvelle mise à l'enquête, dans la mesure
 où ces modifications ne touchent pas le droit des tiers.
+37
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 98
 Communication
 1
@@ -1754,13 +1772,6 @@ du permis au préfet, aux services qu'il a consultés et, pour les objets sis ho
 de la zone à bâtir, au SeCA.
 3
 D'ordinaire, l'autorité adresse ses communications par transmission électronique. Les règles concernant la notification des décisions sont réservées.
-
-37
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 Art. 99
 Début anticipé des travaux (art. 144 LATeC)
 1
@@ -1791,6 +1802,12 @@ de canalisation.
 2
 En cas d'avancement insuffisant des travaux, le ou la bénéficiaire du permis
 peut démontrer par d'autres moyens sa volonté sérieuse de poursuivre sans retard leur exécution.
+38
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 101
 
 Dérogations (art. 147ss LATeC) – ) Détermination des propriétaires voisins et de la commune
@@ -1801,12 +1818,6 @@ de trente jours dans les cas visés par l'article 3 al. 2.
 2
 Si la dérogation est de la compétence du préfet, la commune se détermine
 dans son préavis sur la demande de permis.
-38
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 Art. 102
 
 Dérogations (art. 147ss LATeC) – Décision et effet du refus de la
@@ -1837,7 +1848,13 @@ Le ou la propriétaire peut renoncer en tout temps à la dérogation accordée.
 2
 Si l'action en indemnisation a déjà été ouverte, elle devient caduque, et les
 frais sont mis à la charge du renonçant ou de la renonçante.
-3
+
+39
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Si l'action en indemnisation a fait l'objet d'un jugement, l'indemnité n'est
 due que si la construction qui l'a justifiée est réalisée. Dans le cas contraire, la
 personne à la charge de laquelle les frais de procès ont été mis peut demander
@@ -1845,12 +1862,7 @@ au ou à la juge de statuer à nouveau sur les frais en la forme sommaire.
 4
 Si un recours contre la décision octroyant le permis de construire est admis,
 les alinéas 2 et 3 sont applicables par analogie.
-
-39
-
-Aménagement du territoire et constructions – R
-
-710.11
+3
 
 3.3 Exploitation des matériaux (art. 154ss LATeC)
 Art. 105 Dépôt de la demande de permis
@@ -1886,6 +1898,12 @@ Les garanties financières doivent prendre la forme de garanties irrévocables,
 payables à la première demande.
 2
 Les services concernés procèdent, en temps opportun, aux contrôles nécessaires en vue de la libération des garanties fournies.
+40
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 109 Règlement d'exploitation relatif au remblayage (art. 163 LATeC)
 1
 L'exploitant ou l'exploitante établit un règlement d'exploitation relatif au
@@ -1893,18 +1911,9 @@ remblayage et contenant les éléments suivants:
 a) les heures d'ouverture garanties;
 b) les tarifs garantis;
 c) l'estimation des volumes annuels disponibles pour le remblayage;
-40
-
-Aménagement du territoire et constructions – R
-
-710.11
-
-d)
-e)
+d) l'indication du moment à partir duquel le remblayage peut débuter;
+e) la nature des matériaux admissibles;
 f)
-
-l'indication du moment à partir duquel le remblayage peut débuter;
-la nature des matériaux admissibles;
 les moyens mis en place pour le contrôle des matériaux et leur provenance.
 2
 Ce règlement est joint au dossier de la demande de permis.
@@ -1936,17 +1945,18 @@ s'assurer le concours d'un tiers qualifié.
 5
 Pour les constructions implantées à la limite de propriété ou à une distance
 égale ou inférieure à la distance légale ou réglementaire, le contrôle du banquetage doit être effectué par un ou une géomètre breveté-e.
-6
-Les représentants et représentantes de l'autorité communale ou cantonale ont
-en tout temps accès au chantier; le maître de l'ouvrage est tenu, s'il en est re quis, d'assister aux inspections ou de s'y faire représenter.
-7
-A la fin des travaux de construction, le maître de l'ouvrage est tenu de remettre le terrain en état dans un délai convenable.
 
 41
 
 Aménagement du territoire et constructions – R
 
 710.11
+
+Les représentants et représentantes de l'autorité communale ou cantonale ont
+en tout temps accès au chantier; le maître de l'ouvrage est tenu, s'il en est re quis, d'assister aux inspections ou de s'y faire représenter.
+7
+A la fin des travaux de construction, le maître de l'ouvrage est tenu de remettre le terrain en état dans un délai convenable.
+6
 
 Art. 111 Rétablissement des bornes et des points fixes
 1
@@ -1979,13 +1989,6 @@ règlement du 28 décembre 1981 d'exécution de la loi sur les communes
 2.
 règlement du 17 août 1993 d'exécution de la loi sur la protection des
 biens culturels (RELPBC) (RSF 482.11);
-3.
-arrêté du 10 avril 1990 relatif à la conservation du patrimoine architectural alpestre (RSF 482.43);
-4.
-règlement du 28 décembre 1965 sur la police du feu et la protection
-contre les éléments naturels (RSF 731.0.11);
-5.
-arrêté du 12 octobre 1917 pour l'exécution de la loi fédérale sur l'utilisation des forces hydrauliques (RSF 773.11);
 1)
 
 Annexe modificatrice non reproduite dans le RSF.
@@ -1994,6 +1997,9 @@ Annexe modificatrice non reproduite dans le RSF.
 
 Aménagement du territoire et constructions – R
 
+3.
+4.
+5.
 6.
 7.
 8.
@@ -2001,6 +2007,10 @@ Aménagement du territoire et constructions – R
 
 710.11
 
+arrêté du 10 avril 1990 relatif à la conservation du patrimoine architectural alpestre (RSF 482.43);
+règlement du 28 décembre 1965 sur la police du feu et la protection
+contre les éléments naturels (RSF 731.0.11);
+arrêté du 12 octobre 1917 pour l'exécution de la loi fédérale sur l'utilisation des forces hydrauliques (RSF 773.11);
 arrêté du 23 juin 1992 d'exécution de dispositions fédérales sur la protection contre les accidents majeurs (RSF 810.14);
 ordonnance du 2 juillet 2002 sur les études d'impact sur l'environnement et les procédures décisives (OEIEP) (RSF 810.15);
 règlement du 20 janvier 1998 sur la gestion des déchets (RGD) (RSF
@@ -2307,14 +2317,38 @@ Elément touché
 05.11.2019
 05.11.2019
 18.03.2022
+12.12.2022
+12.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
 
 Art. 51e al. 1, a)
 Art. 84 al. 1, d)
 Art. 85 al. 1, d)
 Art. 1 al. 3
+Art. 87
+Art. 87a
+Art. 24 al. 2, a)
+Art. 24 al. 2, a)bis
+Art. 59 al. 1
+Art. 60 al. 2
+Art. 84 al. 1, f)
+Art. 86 al. 1, d)
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+titre modifié
+introduit
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -2326,6 +2360,14 @@ vigueur
 01.01.2020
 01.01.2020
 01.02.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -2337,6 +2379,8 @@ vigueur
 01.07.2014
 01.01.2018
 01.01.2019
+01.01.2023
+01.01.2023
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2355,21 +2399,11 @@ vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2023
+01.01.2018
+01.01.2023
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2015
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.07.2011
-01.01.2015
 
 Source (ROF depuis 2002)
 
@@ -2377,6 +2411,14 @@ Source (ROF depuis 2002)
 2019_095
 2019_095
 2022_032
+2022_129
+2022_129
+2022_147
+2022_147
+2022_147
+2022_147
+2022_147
+2022_147
 
 Tableau des modifications – Par article
 Elément touché
@@ -2386,6 +2428,8 @@ Art. 2
 Art. 3
 Art. 6
 Art. 14a
+Art. 24 al. 2, a)
+Art. 24 al. 2, a)bis
 Art. 25
 Art. 27a
 Art. 36
@@ -2404,21 +2448,11 @@ Art. 51h
 Art. 53
 Art. 56
 Art. 59
+Art. 59 al. 1
 Art. 60
+Art. 60 al. 2
 Art. 63
 Art. 68
-Art. 72
-Art. 76
-Art. 78
-Art. 79
-Art. 79a
-Art. 80
-Art. 80
-Art. 81
-Art. 83
-Art. 83a
-Art. 84
-Art. 84
 
 Type de
 modification
@@ -2432,33 +2466,25 @@ modifié
 introduit
 modifié
 introduit
-introduit
 modifié
 introduit
 introduit
-introduit
-introduit
 modifié
-modifié
+introduit
 introduit
 introduit
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
+introduit
 introduit
 modifié
 modifié
 modifié
 modifié
-introduit
+modifié
+modifié
 modifié
 modifié
 
@@ -2469,6 +2495,8 @@ Adoption
 27.05.2014
 11.12.2017
 04.12.2018
+20.12.2022
+20.12.2022
 11.12.2017
 11.12.2017
 11.12.2017
@@ -2487,21 +2515,11 @@ Adoption
 11.12.2017
 11.12.2017
 11.12.2017
+20.12.2022
+11.12.2017
+20.12.2022
 11.12.2017
 11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-03.02.2015
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-21.06.2011
-10.12.2014
 
 45
 
@@ -2511,6 +2529,8 @@ Adoption
 2014_052
 2017_114
 2018_113
+2022_147
+2022_147
 2017_114
 2017_114
 2017_114
@@ -2529,34 +2549,40 @@ Adoption
 2017_114
 2017_114
 2017_114
+2022_147
+2017_114
+2022_147
 2017_114
 2017_114
-2017_114
-2017_114
-2017_114
-2017_114
-2017_114
-2017_114
-2015_011
-2017_114
-2017_114
-2017_114
-2017_114
-2011_061
-2014_100
 
 710.11
 
 Aménagement du territoire et constructions – R
 Elément touché
+Art. 72
+Art. 76
+Art. 78
+Art. 79
+Art. 79a
+Art. 80
+Art. 80
+Art. 81
+Art. 83
+Art. 83a
+Art. 84
+Art. 84
 Art. 84 al. 1, d)
+Art. 84 al. 1, f)
 Art. 85
 Art. 85
 Art. 85
 Art. 85
 Art. 85 al. 1, d)
+Art. 86 al. 1, d)
 Art. 87
 Art. 87
+Art. 87
+Art. 87a
 Art. 88
 Art. 89
 Art. 89a
@@ -2570,8 +2596,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 modifié
@@ -2580,16 +2605,49 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 
 Adoption
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+03.02.2015
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+21.06.2011
+10.12.2014
 05.11.2019
+20.12.2022
 21.06.2011
 10.12.2014
 27.06.2017
 11.12.2017
 05.11.2019
+20.12.2022
 10.12.2014
 27.06.2017
+12.12.2022
+12.12.2022
 19.06.2017
 19.06.2017
 19.06.2017
@@ -2601,14 +2659,30 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2015
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.07.2011
+01.01.2015
 01.01.2020
+01.01.2023
 01.07.2011
 01.01.2015
 01.09.2017
 01.01.2018
 01.01.2020
+01.01.2023
 01.01.2015
 01.09.2017
+01.01.2023
+01.01.2023
 01.07.2017
 01.07.2017
 01.07.2017
@@ -2617,14 +2691,30 @@ vigueur
 01.07.2017
 
 Source (ROF depuis 2002)
+2017_114
+2017_114
+2017_114
+2017_114
+2017_114
+2015_011
+2017_114
+2017_114
+2017_114
+2017_114
+2011_061
+2014_100
 2019_095
+2022_147
 2011_061
 2014_100
 2017_060
 2017_114
 2019_095
+2022_147
 2014_100
 2017_060
+2022_129
+2022_129
 2017_054
 2017_054
 2017_054
