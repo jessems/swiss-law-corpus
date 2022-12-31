@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-07-01"
-source: "https://zh.odat.ch/cc/414.252.3-105.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.252.3-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -207,7 +207,7 @@ Die Studienleitung ist für Inhalt, Leistungsnachweise und Leistungsbeurteilung 
 
 ###### § 24 Bachelortitel
 
-<sup>1</sup> Die ZHAW verleiht für einen erfolgreich absolvierten Bachelorstudiengang den akademischen Grad eines Bachelor der Zürcher Fachhochschule (ZFH).
+<sup>1</sup> Die ZHAW verleiht für einen erfolgreich absolvierten Bachelorstudiengang den akademischen Grad eines Bachelors.[^9]
 
 <sup>2</sup> Die Studienordnungen regeln die Einzelheiten und die genauen Bezeichnungen.
 
@@ -260,7 +260,7 @@ Die ZHAW verleiht den Bachelortitel Studierenden, die
 
 ###### § 30 Mastertitel
 
-<sup>1</sup> Die ZHAW verleiht für einen erfolgreich absolvierten Masterstudiengang den akademischen Grad eines Master der Zürcher Fachhochschule (ZFH). Die Studienordnungen regeln die Einzelheiten und die genauen Bezeichnungen.
+<sup>1</sup> Die ZHAW verleiht für einen erfolgreich absolvierten Masterstudiengang den akademischen Grad eines Masters. Die Studienordnungen regeln die Einzelheiten und die genauen Bezeichnungen.[^9]
 
 <sup>2</sup> Die ZHAW kann mit Partnerinstitutionen einen gemeinsamen Masterstudiengang vereinbaren und dafür einen gemeinsamen Mastertitel verleihen.
 
@@ -312,7 +312,7 @@ Die Studienordnungen regeln die im Masterstudium zu absolvierenden Module.
 
 <sup>4</sup> Die Studienordnungen regeln den Einsatz von Expertinnen und Experten.
 
-###### § 34a[^9] Nachteilsausgleich
+###### § 34a[^10] Nachteilsausgleich
 
 <sup>1</sup> Die ZHAW gewährt Studieninteressierten und Studierenden mit Behinderung im Aufnahmeverfahren, für Studienleistungen und Leistungsnachweise die Möglichkeit, einen Antrag auf Nachteilsausgleich zu stellen.
 
@@ -394,7 +394,7 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>2</sup> Die Modulbeschreibungen regeln die Gewichtung der Kursnoten innerhalb eines Moduls.
 
-<sup>3</sup> ...[^10]
+<sup>3</sup> ...[^11]
 
 ###### § 44 d. Modulgruppennoten
 
@@ -428,7 +428,7 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>3</sup> Im Übrigen gelten für Nachprüfungen und Nachbesserungen dieselben Bestimmungen wie für Leistungsnachweise.
 
-###### § 48[^11] Wiederholung von Modulen
+###### § 48[^12] Wiederholung von Modulen
 
 <sup>1</sup> Module können einmal wiederholt werden.
 
@@ -440,7 +440,7 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>5</sup> Die Studienordnungen können für Praktika oder andere praxisbezogene Ausbildungseinheiten eine Wiederholungsmöglichkeit ausschliessen, wenn schwerwiegende Gründe, die in der Person des oder der Studierenden liegen, einer Wiederholung des Praktikums entgegenstehen.
 
-###### § 48a[^12] Endgültige Abweisung
+###### § 48a[^13] Endgültige Abweisung
 
 Wer das Studium nicht mehr bestehen kann, wird endgültig abgewiesen.
 
@@ -454,7 +454,7 @@ Wer das Studium nicht mehr bestehen kann, wird endgültig abgewiesen.
 
 <sup>3</sup> Wer die Assessmentstufe nicht besteht, muss in nicht bestandenen Pflichtmodulen sämtliche Leistungsnachweise wiederholen. § 44 Abs. 3 bleibt vorbehalten.
 
-<sup>4</sup> ...[^13]
+<sup>4</sup> ...[^14]
 
 ###### § 50 Hauptstudium – a. Bestehen
 
@@ -549,7 +549,7 @@ Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt, der Anga
 
 ###### § 63[^4] Rechtsmitttel
 
-<sup>1</sup> Die Anfechtbarkeit von Anordnungen der ZHAW richtet sich nach dem Fachhochschulgesetz[^2] und dem Verwaltungsrechtspflegegesetz[^14].
+<sup>1</sup> Die Anfechtbarkeit von Anordnungen der ZHAW richtet sich nach dem Fachhochschulgesetz[^2] und dem Verwaltungsrechtspflegegesetz[^15].
 
 <sup>2</sup> Leistungsbewertungen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
@@ -569,9 +569,10 @@ Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt, der Anga
 [^6]: Fassung gemäss B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
 [^7]: Aufgehoben durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In Kraft seit 1. Juli 2019.
 [^8]: Eingefügt durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In Kraft seit 1. Juli 2019.
-[^9]: Eingefügt durch B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
-[^10]: Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
-[^11]: Fassung gemäss B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^12]: Eingefügt durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^13]: Aufgehoben durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^14]: LS 175.2.
+[^9]: Fassung gemäss B vom 12. Juli 2022 (OS 77, 488; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^10]: Eingefügt durch B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^11]: Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
+[^12]: Fassung gemäss B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^13]: Eingefügt durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^14]: Aufgehoben durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^15]: LS 175.2.
