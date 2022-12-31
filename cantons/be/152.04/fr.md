@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191738/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la protection des données * (LCPD)
-du 19.02.1986 (état au 01.11.2020)
+du 19.02.1986 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -36,30 +36,26 @@ personne physique ou morale, identifiée ou identifiable.
 
 Est considéré comme fichier tout recueil de données personnelles constitué
 de façon à permettre l'identification des personnes auxquelles elles se rapportent.
+Est considéré comme registre au sens de l’article 18 un répertoire des fichiers. *
 3
 
-Est considéré comme registre au sens de l’article 18 un répertoire des fichiers. *
 4
 
 Est considérée comme traitement de données personnelles toute activité
 ayant directement trait à ces dernières, et notamment le fait de recueillir, de
 conserver, de modifier, de combiner, de communiquer ou de détruire des données personnelles.
-5
-
 Est considéré comme communication le fait de rendre des données personnelles accessibles, notamment de les transmettre, de les publier, d'autoriser
 leur consultation ou de fournir des renseignements.
+5
+
 6
 
 Sont considérés comme autorités au sens de la présente loi *
 
-a*
-b*
-
-les services administratifs du canton et des communes avec tous leurs
+a * les services administratifs du canton et des communes avec tous leurs
 collaborateurs;
-les organes des collectivités et établissements ainsi que les personnes de
+b * les organes des collectivités et établissements ainsi que les personnes de
 droit privé dans la mesure où ils sont chargés d'une tâche publique;
-
 * Tableaux des modifications à la fin du document
 1986 d 108 | f 112
 
@@ -71,14 +67,10 @@ c * les organes des Eglises nationales et de leurs entités régionales.
 7
 Sont considérées comme autorités de surveillance au sens de la présente
 loi *
-a*
-b*
-
-l’autorité cantonale de surveillance au sens de l’article 32;
-les autorités désignées par les communes, les autres collectivités de droit
+a * l’autorité cantonale de surveillance au sens de l’article 32;
+b * les autorités désignées par les communes, les autres collectivités de droit
 communal ainsi que les Eglises nationales et leurs entités régionales au
 sens de l’article 33, alinéa 1.
-
 Art. 3
 Données particulièrement dignes de protection
 1
@@ -137,20 +129,20 @@ l'autorise expressément ou lorsqu'il sert à accomplir une tâche légale.
 
 Le but du traitement doit être défini.
 
-3
-
 Les données personnelles et le mode de traitement doivent être appropriés et
 nécessaires à l'accomplissement de la tâche.
+3
+
 4
 
 Il est interdit de traiter des données personnelles dans un but qui, en vertu du
 principe de la bonne foi, est incompatible avec le but en vue duquel elles
 avaient été recueillies ou communiquées à l'autorité. Les articles 10, 12 et 15
 sont réservés.
-5
-
 Le secret de fonction et les autres obligations particulières de garder le secret
 sont réservés.
+5
+
 Art. 6
 b données particulièrement dignes de protection
 1
@@ -192,10 +184,10 @@ Les données personnelles seront en principe recueillies auprès de la personne 
 
 L'acquisition de données à l'intérieur même de l'administration est admise
 dans la mesure où la présente loi ne s'y oppose pas.
-3
-
 Lorsqu'il n'y a pas obligation légale de renseigner, le caractère facultatif de la
 réponse doit être souligné.
+3
+
 4
 
 La base légale et le but du traitement doivent être communiqués aux personnes interrogées lorsque
@@ -244,11 +236,11 @@ les données communiquées correspondent à celles qui ont été publiées.
 
 152.04
 
-3
-
 Le Conseil-exécutif réglemente la communication de données personnelles
 pour des annuaires d'adresses ou autres ouvrages de référence similaires qui
 sont d'intérêt général ou ont une longue tradition.
+3
+
 Art. 12
 2. par le contrôle des habitants
 1
@@ -260,10 +252,10 @@ qu'elle rende vraisemblable un intérêt digne de protection.
 
 Le règlement de commune peut en outre, et aux mêmes conditions, autoriser
 la communication de renseignements sur le titre et la langue d'un particulier. *
-3
-
 Le règlement de commune peut autoriser la communication systématique de
 données au sens du 1er alinéa de façon générale ou dans des buts plus précis.
+3
+
 Art. 13
 3. droit de blocage
 1
@@ -344,11 +336,11 @@ ne soient pas identifiables.
 
 152.04
 
-2
-
 L'autorité responsable peut communiquer des données personnelles en vue
 d'un traitement sans référence aux personnes intéressées à condition qu'elle
 ait la garantie que le destinataire
+2
+
 a
 b
 c
@@ -383,11 +375,10 @@ que des moyens techniques présentant des risques particuliers pour les
 droits et les libertés des personnes concernées sont employés.
 2
 Elle soumet également à l’autorité de surveillance les modifications importantes concernant de tels traitements de données.
-3
-
 Sur requête de l’autorité responsable, l’autorité de surveillance émet dès le
 stade du contrôle préalable une recommandation au sens de l’article 35, alinéa
 3.
+3
 
 3 Fichiers
 Art. 18
@@ -426,25 +417,24 @@ b
 n'ont été constitués que pour une courte durée ou qui
 ont été publiés légalement.
 4
-L’autorité responsable établit la partie du registre qui concerne ses fichiers selon les consignes de l’autorité de surveillance et la met à jour. *
+L’autorité responsable établit la partie du registre qui concerne ses fichiers
+selon les consignes de l’autorité de surveillance et la met à jour. *
 5
 
 Les communes et les autres collectivités de droit communal ainsi que les
 Eglises nationales et leurs entités régionales peuvent *
 a
-b*
 
 réglementer la compétence en matière d’établissement et de mise à jour
 du registre en dérogation à l’alinéa 4;
-renoncer à la publication du registre sur Internet.
-
+b * renoncer à la publication du registre sur Internet.
 Art. 19
 Destruction et archivage
 1
 Toute donnée qui n'est plus utilisée doit être détruite.
+L'autorité responsable fixe pour chaque fichier la date de destruction des données personnelles.
 2
 
-L'autorité responsable fixe pour chaque fichier la date de destruction des données personnelles.
 3
 
 Passé cette date, les données personnelles peuvent être conservées uniquement si
@@ -477,9 +467,9 @@ la nature des données traitées dans un fichier qui la concernent. Elle devra j
 
 Nul ne peut d'emblée renoncer à ce droit.
 
+Les renseignements sont donnés sous une forme généralement compréhensible et, sur demande, par écrit.
 3
 
-Les renseignements sont donnés sous une forme généralement compréhensible et, sur demande, par écrit.
 4
 
 Si aucun intérêt public prépondérant ni aucun intérêt de tiers qui soit particulièrement digne de protection ne s'y oppose, la personne intéressée peut, sur
@@ -489,9 +479,9 @@ b restrictions
 1
 Un renseignement peut être refusé ou différé dans la mesure où une loi ou
 des intérêts de tiers nécessitant une protection particulière l'exigent.
+Lorsque le renseignement ne peut pas être communiqué au requérant luimême parce qu'il en serait trop affligé, il peut être donné à une personne jouissant de sa confiance.
 2
 
-Lorsque le renseignement ne peut pas être communiqué au requérant luimême parce qu'il en serait trop affligé, il peut être donné à une personne jouissant de sa confiance.
 Art. 23
 Rectification
 1
@@ -503,10 +493,10 @@ Si l'autorité responsable conteste l'inexactitude, elle doit prouver l'exactitu
 des données personnelles. La personne intéressée se doit d'entreprendre tout
 ce qui peut raisonnablement être attendu d'elle pour contribuer à éclaircir le
 point litigieux.
-3
-
 Si ni l'exactitude, ni l'inexactitude de données personnelles ne peut être prouvée, en particulier s'il s'agit de données comportant une appréciation d'un comportement humain, la personne intéressée peut exiger que soit enregistrée une
 version contradictoire appropriée.
+3
+
 Art. 24
 Autres droits
 1
@@ -518,33 +508,28 @@ illicite.
 
 10
 
-2
-
 Si la personne intéressée prouve un intérêt digne de protection, la décision
 devra être communiquée aux autorités et tierces personnes qu'elle aura désignées.
+2
+
 Art. 25
 Responsabilité
 1
 Sont responsables des dommages que leurs autorités, leurs organes, leurs
 employés et leurs mandataires causent aux personnes intéressées en traitant
 des données personnelles de façon illicite *
-a*
-b*
-c*
-
-le canton;
-les communes;
-les autres collectivités, les établissements et les personnes de droit privé,
+a * le canton;
+b * les communes;
+c * les autres collectivités, les établissements et les personnes de droit privé,
 dans la mesure où ils ont été chargés de tâches publiques ainsi que
 d * les Eglises nationales et leurs entités régionales.
 2
 Dans la mesure où la gravité de la violation le justifie et dans la mesure ou
 celle-ci ne peut pas être réparée d'une autre manière, la personne intéressée a
 droit à la réparation morale.
-3
-
 Si le dommage a été causé intentionnellement, ou s'il est dû à une négligence
 grave, celui qui est tenu de le réparer jouit d'un droit récursoire.
+3
 
 5 Procédure et protection juridique
 Art. 26 *
@@ -586,14 +571,14 @@ Art. 32 *
 a Canton
 1
 Le Grand Conseil élit, sur proposition du Conseil-exécutif, un délégué ou une
-déléguée à la protection des données qui dirige l’autorité de surveillance cantonale. Il veille à ce que le délégué ou la déléguée maîtrise les deux langues offi cielles.*1)
+déléguée à la protection des données qui dirige l’autorité de surveillance cantonale. Il veille à ce que le délégué ou la déléguée maîtrise les deux langues officielles.*1)
 2
 
 La période de fonction du délégué ou de la déléguée est de quatre ans.
 
+L’autorité cantonale de surveillance est administrativement rattachée à la Direction de l’intérieur et de la justice. *
 3
 
-L’autorité cantonale de surveillance est administrativement rattachée à la Direction de l’intérieur et de la justice. *
 Art. 33
 
 b Communes et autres collectivités de droit communal, Eglises
@@ -611,12 +596,10 @@ Art. 33a * Indépendance
 L’autorité de surveillance accomplit de manière indépendante les tâches que
 lui attribue la présente loi. Elle est soumise uniquement à la Constitution et à la
 loi.
+La législation sur les finances s’applique à la gestion financière, aux dépenses et aux autorisations de dépenses ainsi qu’au pilotage des finances et
+des prestations de l’autorité cantonale de surveillance, pour autant que la présente loi ne contienne pas de dispositions spéciales. *
 2
 
-La législation sur le pilotage des finances et des prestations s’applique à la
-gestion financière, aux dépenses et aux autorisations de dépenses ainsi qu’au
-pilotage des finances et des prestations de l’autorité cantonale de surveillance,
-pour autant que la présente loi ne contienne pas de dispositions spéciales.
 3
 
 L’autorité cantonale de surveillance fixe chaque année ses objectifs de prestation et en déduit ses besoins en ressources. Elle établit son plan intégré
@@ -631,13 +614,13 @@ l’intention du Grand Conseil.
 
 12
 
-4
-
 L’autorité cantonale de surveillance décide de l’engagement de personnel
 dans le cadre des moyens qui lui sont alloués par le budget. Elle est seule
 compétente pour autoriser les dépenses d’exploitation courantes dans le cadre
 du budget. Les compétences ordinaires en matière d’autorisation de dépenses
 s’appliquent aux investissements.
+4
+
 5
 
 Les autorités de surveillance des communes et des autres collectivités de
@@ -649,10 +632,10 @@ Art. 33b *
 Compte spécial de l’autorité cantonale de surveillance de la protection des données
 1
 L’autorité cantonale de surveillance de la protection des données tient un
-compte spécial conformément à l’article 36 de la loi du 26 mars 2002 sur le pi lotage des finances et des prestations (LFP)1).
+compte spécial conformément à l’article 55 de la loi du 15 juin 2022 sur les finances (LFin)1). *
+En dérogation à l’article 55, alinéa 2 LFin, le Grand Conseil règle les structures comptables ainsi que la tenue des comptes par voie de décret. *
 2
 
-En dérogation à l’article 36, alinéa 2 LFP, le Grand Conseil règle les structures comptables ainsi que la tenue des comptes par voie de décret.
 Art. 34 *
 Tâches
 1
@@ -710,18 +693,18 @@ dans l'accomplissement de ses tâches.
 L'autorité de surveillance peut, en dépit d'éventuelles obligations de garder le
 secret, recueillir des informations écrites ou orales auprès des autorités. Elle a
 accès à tous les documents utilisés pour des traitements déterminés, peut effectuer des visites et se faire présenter des traitements.
-3
-
 Elle recommande, sous la forme d’une proposition motivée, de remédier à
 des irrégularités et de combler des lacunes. *
+3
+
 4
 
 Si l’autorité responsable ne veut pas donner suite à la proposition au sens de
 l’alinéa 3 faite par l’autorité de surveillance ou n’est prête à le faire que partiellement, elle rend une décision dans les 30 jours. *
-5
-
 L’autorité de surveillance peut attaquer la décision mentionnée à l’alinéa 4. La
 procédure et la compétence sont régies par l’article 26. *
+5
+
 6
 
 Si des intérêts dignes de protection d'une personne intéressée sont manifestement menacés ou l'objet d'atteintes, l'autorité de surveillance demande à l'autorité responsable ou à son autorité supérieure de prendre immédiatement les
@@ -730,10 +713,9 @@ Art. 36
 Obligation de garder le secret
 1
 L'autorité de surveillance est soumise à la même obligation de garder secrètes les données personnelles que l'autorité qui les traite.
-2
-
 Elle est par ailleurs soumise au secret lorsque la nature de l'affaire ou des
 prescriptions particulières l'exigent.
+2
 
 152.04
 
@@ -748,10 +730,10 @@ accomplir les tâches que lui confère l'article 34.
 Le type et l'étendue de la coopération sont définis dans une convention écrite.
 Le délégué ou la déléguée à la protection des données est compétente pour la
 signer.
-3
-
 Les organes de surveillance de la protection des données d'autres collectivités de droit public peuvent assumer des tâches relevant de cette surveillance
 dans le canton de Berne, si un accord en ce sens a été conclu.
+3
+
 4
 
 L'autorité cantonale de surveillance peut assumer des tâches relevant de la
@@ -763,10 +745,10 @@ Obligation de rendre compte
 L’autorité cantonale de surveillance soumet chaque année au Grand Conseil
 et au Conseil-exécutif un rapport sur son activité. Elle y relève en particulier les
 lacunes constatées et les améliorations souhaitables. *
-2
-
 Dans les cas d'intérêt général, l'autorité cantonale, après en avoir averti le
 chef de la Direction compétente ou le chancelier d'Etat, informe le public.
+2
+
 3
 
 Les communes et autres collectivités de droit communal ainsi que les Eglises
@@ -1039,6 +1021,9 @@ Décision
 21.03.2018
 21.03.2018
 02.09.2020
+15.06.2022
+15.06.2022
+15.06.2022
 
 152.04
 Entrée en vigueur
@@ -1051,6 +1036,9 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.11.2020
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -1067,12 +1055,18 @@ Art. 33 al. 1
 Art. 33a al. 5
 Art. 37 al. 3
 Art. 32 al. 3
+Art. 33a al. 2
+Art. 33b al. 1
+Art. 33b al. 2
 
 introduit
 introduit
 introduit
 introduit
 titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1087,6 +1081,9 @@ modifié
 18-062
 18-062
 20-091
+22-098
+22-098
+22-098
 
 152.04
 
@@ -1146,8 +1143,8 @@ Art. 32 al. 3
 Art. 33
 Art. 33 al. 1
 Art. 33a
+Art. 33a al. 2
 Art. 33a al. 5
-Art. 33b
 
 première version
 modifié
@@ -1191,8 +1188,8 @@ modifié
 21.03.2018
 21.03.2018
 31.03.2008
+15.06.2022
 21.03.2018
-11.06.2009
 
 01.12.2008
 01.01.2020
@@ -1230,8 +1227,8 @@ modifié
 01.01.2020
 01.01.2020
 01.12.2008
+01.01.2023
 01.01.2020
-01.04.2011
 
 modifié
 modifié
@@ -1270,7 +1267,7 @@ titre modifié
 modifié
 introduit
 modifié
-introduit
+modifié
 
 08-102
 18-062
@@ -1308,8 +1305,8 @@ introduit
 18-062
 18-062
 08-102
+22-098
 18-062
-09-147
 
 19
 
@@ -1319,6 +1316,9 @@ Elément
 
 Décision
 
+Art. 33b
+Art. 33b al. 1
+Art. 33b al. 2
 Art. 34
 Art. 35
 Art. 35 al. 3
@@ -1329,6 +1329,9 @@ Art. 37 al. 1
 Art. 37 al. 3
 Art. 38
 
+11.06.2009
+15.06.2022
+15.06.2022
 31.03.2008
 31.03.2008
 31.03.2008
@@ -1340,6 +1343,9 @@ Art. 38
 31.03.2008
 
 Entrée en vigueur
+01.04.2011
+01.01.2023
+01.01.2023
 01.12.2008
 01.12.2008
 01.12.2008
@@ -1354,6 +1360,9 @@ Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -1364,6 +1373,9 @@ modifié
 modifié
 modifié
 
+09-147
+22-098
+22-098
 08-102
 08-102
 08-102
