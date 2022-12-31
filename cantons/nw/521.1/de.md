@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.1"
 title: "Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/214493/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/234729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32121"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ format: "pdf"
 Gesetz
 über die Steuern des Kantons und der Gemeinden *
 (Steuergesetz, StG)
-vom 22. März 2000 (Stand 1. Januar 2021)
+vom 22. März 2000 (Stand 1. Januar 2023)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 32 und 60 der Kantonsverfassung,
 beschliesst:
-
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -822,16 +821,18 @@ steuerpflichtigen Person aufgrund von Eigentum oder eines unentgeltlichen Nutzun
 Einkünfte aus Baurechtsverträgen;
 Einkünfte aus der Ausbeutung von Kies, Sand und anderen Bestandteilen des Bodens.
 
-Der Mietwert gemäss Abs. 1 Ziff. 2 entspricht der mittleren Marktmiete
-und wird vom Kantonalen Steueramt grundsätzlich schematisch und formelmässig nach Grundstückskategorien in Prozenten des Grundstückswertes festgelegt.
+Als Mietwert gemäss Abs. 1 Ziff. 2 gilt der Betrag, den die steuerpflichtige Person bei der Vermietung ihres Grundstückes als Miete erzielen
+könnte.
 2
 
-Der Regierungsrat legt in einer Verordnung die Prozentsätze je Grundstückskategorie so fest, dass mittlere Marktmieten erreicht werden. Er
-kann bei der Festlegung der Prozentsätze zusätzlich auch eine Differenzierung nach Gemeinde vornehmen.
+Der Mietwert von selbstgenutzten Grundstücken entspricht einem
+durch den Regierungsrat festzulegenden Prozentsatz des durch die
+amtliche Güterschatzung ermittelten Mietwertes. Der Prozentsatz ist jeweils vor Beginn der Steuerperiode derart festzulegen, dass Marktmietwerte erreicht werden.
 3
 
-Für den steuerbaren Eigenmietwert wird der Mietwert gemäss Abs. 2
-um 40 Prozent herabgesetzt.
+Der steuerbare Eigenmietwert von Grundstücken, die von der steuerpflichtigen Person an ihrem Wohnsitz dauernd selbst bewohnt werden,
+ist unter Berücksichtigung der Wohneigentumsförderung und der Selbstvorsorge massvoll festzulegen. Für den steuerbaren Eigenmietwert wird
+der Mietwert gemäss Abs. 3 um 30 Prozent herabgesetzt.
 4
 
 Der gemäss Abs. 4 errechnete Eigenmietwert ist angemessen zu reduzieren, wenn die zur Verfügung stehenden Räume den Eigengebrauch
@@ -1173,10 +1174,10 @@ für verheiratete Personen, die in rechtlich und tatsächlich
 ungetrennter Ehe leben im jeweils geltenden Umfang von
 Art. 33 Abs. 1 lit. g Ziff. 1 des Bundesgesetzes über die direkte Bundessteuer (DBG)7);
 b)
-für die übrigen Steuerpflichtigen im jeweils geltenden Umfang von Art. 33 Abs. 1 lit. g Ziff. 2 DBG.
+für die übrigen Steuerpflichtigen im jeweils geltenden Umfang von Art. 33 Abs. 1 lit. g Ziff. 2 DBG;
 c)
-Für Steuerpflichtige ohne Beiträge gemäss den Ziff. 4 und
-5 erhöhen sich diese Abzüge um die Hälfte. Diese Abzüge
+für Steuerpflichtige ohne Beiträge gemäss den Ziff. 4 und 5
+erhöhen sich diese Abzüge um die Hälfte. Diese Abzüge
 erhöhen sich für jedes Kind oder jede unterstützungsbedürftige Person, für die die steuerpflichtige Person einen
 Abzug nach Art. 39 Abs. 1 Ziff. 1 oder 4 geltend machen
 kann,
@@ -1186,7 +1187,7 @@ geltenden
 Umfang
 von
 Art. 33 Abs. 1bis lit. b DBG;
-die nachgewiesenen Kosten, jedoch höchstens Fr. 7'900.–, für
+die nachgewiesenen Kosten, jedoch höchstens Fr. 8'100.–, für
 die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht
 vollendet hat und mit der steuerpflichtigen Person, die für seinen
 Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in
@@ -1203,10 +1204,10 @@ SR 642.11
 
 die Einsatzkosten in der Höhe von 5 Prozent der einzelnen
 Gewinne aus der Teilnahme an Geldspielen, welche nicht gemäss Art. 27 Ziff. 11a–12 steuerfrei sind, jedoch höchstens
-Fr. 5'000.–. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen gemäss Art. 27 Ziff. 11a werden die
-vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 25'000.– abgezogen.
+Fr. 5'100.–. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen gemäss Art. 27 Ziff. 11a werden die
+vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 25'700.– abgezogen;
 10. * die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, bis zum Gesamtbetrag von
-Fr. 12'000.–, sofern:
+Fr. 12'400.–, sofern:
 a)
 ein erster Abschluss auf der Sekundarstufe II vorliegt; oder
 b)
@@ -1304,24 +1305,20 @@ keine Abzüge gemäss Art. 35 Abs. 1 Ziff. 3 für das Kind geltend
 gemacht werden;
 2.
 als Ausbildungsabzug zusätzlich zum Abzug gemäss Ziff. 1:
-a)
-Fr. 1'600.–, wenn das Kind gemäss Ziff. 1 ausserhalb des
-Kantons in schulischer Ausbildung steht, oder
-b)
-Fr. 5'400.– für das erste Kind gemäss Ziff. 1, das in schulischer Ausbildung steht und sich hiefür ständig am auswärtigen Ausbildungsort aufhalten muss;
-c)
-Fr. 7'600.– für jedes weitere Kind gemäss Ziff. 1, das in
+a) * Fr. 1'700.–, wenn das Kind gemäss Ziff. 1 ausserhalb des
+Kantons in schulischer Ausbildung steht; oder
+b) * Fr. 5'600.– für das erste Kind gemäss Ziff. 1, das in schulischer Ausbildung steht und sich hiefür ständig am auswärtigen Ausbildungsort aufhalten muss;
+c) * Fr. 7'800.– für jedes weitere Kind gemäss Ziff. 1, das in
 schulischer Ausbildung steht und sich hiefür ständig am
 auswärtigen Ausbildungsort aufhalten muss;
-3. * als Eigenbetreuungsabzug für Kinder: Fr. 3'000.– für jedes am
+3. * als Eigenbetreuungsabzug für Kinder: Fr. 3'100.– für jedes am
 Ende der Steuerperiode weniger als 14 Jahre alte Kind, für das
 ein Abzug gemäss Ziff. 1 geltend gemacht werden kann, für die
 eigene Betreuung;
-4. * als Unterstützungsabzug: Fr. 5'400.– für jede erwerbsunfähige
+4. * als Unterstützungsabzug: Fr. 5'600.– für jede erwerbsunfähige
 oder beschränkt erwerbsfähige Person, zu deren Unterhalt die
 steuerpflichtige Person mindestens in der Höhe des Abzuges beiträgt. Der Abzug kann nicht beansprucht werden für den Ehegatten und für Kinder, für die ein Abzug nach Ziff. 1 gewährt wird;
-5.
-als Altersabzug: Fr. 3'800.– für jede alleinstehende steuerpflichtige Person, die über 65 Jahre alt ist; dieser Abzug vermindert sich
+5. * als Altersabzug: Fr. 3'900.– für jede alleinstehende steuerpflichtige Person, die über 65 Jahre alt ist; dieser Abzug vermindert sich
 jedoch im Umfang von fünf Prozent des Reineinkommens.
 1
 
@@ -1346,12 +1343,10 @@ Art. 40
 Steuersätze
 
 Die einfache Steuer vom steuerbaren Einkommen beträgt: *
-1.
-0.00 Prozent für die ersten
-Fr. 10'900.–
-2.
-0.50 Prozent für die nächsten
-Fr. 2'200.–
+1. * 0.00 Prozent für die ersten
+Fr. 11'200.–
+2. * 0.50 Prozent für die nächsten
+Fr. 2'300.–
 3.
 1.00 Prozent für die nächsten
 Fr. 1'100.–
@@ -1377,20 +1372,20 @@ Fr. 1'100.–
 Fr. 1'100.–
 11. 2.60 Prozent für die nächsten
 Fr. 1'100.–
-12. 2.80 Prozent für die nächsten
-Fr. 7'600.–
-13. 2.90 Prozent für die nächsten
-Fr. 16'300.–
-14. 3.00 Prozent für die nächsten
-Fr. 29'300.–
-15. 3.10 Prozent für die nächsten
-Fr. 32'600.–
-16. 3.20 Prozent für die nächsten
-Fr. 30'800.–
-17. 3.30 Prozent für die nächsten
-Fr. 16'200.–
-18. 2.75 Prozent für Einkommen ab
-Fr. 155'800.–
+12. * 2.80 Prozent für die nächsten
+Fr. 7'800.–
+13. * 2.90 Prozent für die nächsten
+Fr. 16'800.–
+14. * 3.00 Prozent für die nächsten
+Fr. 30'200.–
+15. * 3.10 Prozent für die nächsten
+Fr. 33'600.–
+16. * 3.20 Prozent für die nächsten
+Fr. 31'800.–
+17. * 3.30 Prozent für die nächsten
+Fr. 16'700.–
+18. * 2.75 Prozent für Einkommen ab
+Fr. 160'300.–
 1
 
 Für die Ermittlung des Steuersatzes von gemeinsam steuerpflichtigen
@@ -1574,26 +1569,25 @@ Art. 49
 Unbewegliches Vermögen
 1. Grundsatz
 
-Der Verkehrswert der Grundstücke wird vom Kantonalen Steueramt
-bezogen auf einen Stichtag amtlich geschätzt.
+Die Grundstücke werden bezogen auf einen Stichtag amtlich geschätzt. Dieser Güterschatzungswert hat dem Verkehrswert zu entsprechen. Der Regierungsrat erlässt unter Berücksichtigung der nachfolgenden Bewertungsgrundsätze die nötigen Schatzungsvorschriften.
 1
 
-Der Regierungsrat regelt die Bewertung im Rahmen der gesetzlichen
-Bewertungsgrundsätze in einer Verordnung.
+Der Steuerwert der Grundstücke entspricht einem Prozentsatz des
+amtlichen Güterschatzungswertes. Der Regierungsrat legt den Prozentsatz jeweils vor Beginn der Steuerperiode derart fest, dass aktuelle Verkehrswerte erreicht werden.
 2
 
 Art. 50
 
 2. Bewertungsgrundsätze
-a) Grundstücke innerhalb der Bauzone
+a) nichtlandwirtschaftliche Grundstücke
 
-Nichtlandwirtschaftlich genutzte überbaute Grundstücke werden
-grundsätzlich schematisch und formelmässig je nach Grundstückskategorie zum Real- oder Ertragswert geschätzt.
+Nichtlandwirtschaftlich genutzte, überbaute Grundstücke werden unter
+Berücksichtigung von Real- und Ertragswert geschätzt, wobei der Bedeutung des Ertragswertes für den Verkehrswert durch eine entsprechende Gewichtung des Ertragswertes Rechnung zu tragen ist.
 1
 
-Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone werden zum landwirtschaftlichen Ertragswert besteuert, wenn das Grundstück nicht unmittelbar der Überbauung zugeführt werden soll. Solche
-Grundstücke müssen in der Regel mindestens eine Fläche von 2500 m²
-aufweisen.
+Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone werden zum Ertragswert besteuert, wenn das Grundstück nicht unmittelbar
+der Überbauung zugeführt werden soll. Solche Grundstücke müssen in
+der Regel mindestens eine Fläche von 2500 m² aufweisen.
 2
 
 Nichtlandwirtschaftlich genutzte unüberbaute Grundstücke innerhalb
@@ -5051,67 +5045,76 @@ finden sinngemäss Anwendung.
 8.5 Schatzungsverfahren
 Art. 216
 
-Stichtag
+Grundsatz
 
-Die Bewertungen werden vom Kantonalen Steueramt bezogen auf
-einen Stichtag vorgenommen, wobei der Stichtag für einzelne Grundstückskategorien unterschiedlich festgelegt werden kann.
+Die amtliche Güterschatzung erfolgt in der Regel aufgrund eines vorgängigen Augenscheines.
 1
 
-2–4
+Die Schatzungen werden bezogen auf einen Stichtag vorgenommen,
+wobei der Stichtag für einzelne Grundstückskategorien unterschiedlich
+festgelegt werden kann.
+2
 
-…
+Bei allgemeinen und teilweisen Neuschatzungen sind die Verhältnisse
+am Stichtag massgebend.
+3
+
+Bei Revisionsschatzungen sind die Verhältnisse bei Durchführung der
+Schatzung massgebend. Die ermittelten Werte sind auf den letzten festgelegten Stichtag umzurechnen.
+4
 
 Art. 217
 
-…
+Allgemeine oder teilweise Neuschatzung
+
+Wenn sich die Real- oder Ertragswerte aller Grundstücke oder ganzer
+Grundstückskategorien wesentlich verändern, ordnet der Regierungsrat
+eine allgemeine oder teilweise Neuschatzung der Grundstücke an.
+1
 
 Art. 218
 
-Neuermittlung des Grundstückwertes
+Revisionsschatzung
 
+Wenn sich der Real- oder Ertragswert einzelner Grundstücke seit der
+letzten allgemeinen oder teilweisen Neuschatzung wesentlich verändert,
+wird auf Antrag der Eigentümerin oder des Eigentümers, der Nutzniesserin oder des Nutzniessers beziehungsweise von Amtes wegen eine
+Revisionsschatzung durchgeführt.
 1
 
-Der Grundstückswert wird alle sieben Jahre neu ermittelt.
-
-Bei Änderung der für die Bewertung massgebenden tatsächlichen Verhältnisse und bei Wegfall der Voraussetzungen für eine Real- oder Ertragswertschatzung wird der Grundstückswert auf den Zeitpunkt der Änderung neu ermittelt.
-3
-Erweist sich ein Grundstückswert wegen Nichtbeachtung wesentlicher
-Tatsachen oder infolge unrichtiger Rechtsanwendung als unzutreffend,
-wird er neu ermittelt.
+Eine Revisionsschatzung erfolgt insbesondere bei:
+1.
+einer wesentlichen Änderung des Landwertes;
+2.
+einer wesentlichen Änderung des Zeitwertes;
+3.
+einer wesentlichen Änderung der Nutzung sowie der Nutzungsmöglichkeiten;
+4.
+bei Beendigung der Selbstbewirtschaftung von landwirtschaftlichen Grundstücken.
 2
 
+Allgemeine Veränderungen auf dem Immobilienmarkt bilden keinen
+Revisionsgrund.
+3
+
+98
+
+521.1
 Art. 219
 
 Besondere Mitwirkungspflichten
 1. Grundeigentümerinnen und Grundeigentümer sowie
 Nutzniesserinnen und Nutzniesser
 
-Die Grundeigentümerinnen und Grundeigentümer sowie die Nutzniesserinnen und Nutzniesser sind verpflichtet, die für die Bewertung nötigen Auskünfte zu erteilen und die erforderlichen Abklärungen zu dulden.
+Die Grundeigentümerinnen und Grundeigentümer sowie die Nutzniesserinnen und Nutzniesser sind verpflichtet, die für die Schatzung nötigen Auskünfte zu erteilen und die erforderlichen Abklärungen zu dulden.
 1
-
-Sie haben Änderungen der für die Bewertung massgebenden tatsächlichen Verhältnisse zu melden.
-2
 
 Art. 220
 
 2. Nidwaldner Sachversicherung
 
 Die Nidwaldner Sachversicherung ist verpflichtet, den mit dem Vollzug
-dieses Gesetzes betrauten Behörden und Instanzen die für die Bewertung oder deren Überprüfung nötigen Auskünfte zu erteilen.
-1
-
-Sie stellt die Unterlagen zur Ermittlung der Bauwerte zur Verfügung
-und meldet Neubauten und bauliche Veränderungen.
-2
-
-98
-
-521.1
-Art. 220a
-
-3. Grundbuchamt
-
-Das Grundbuchamt meldet dem Kantonalen Steueramt alle eingetragenen Handänderungen und Änderungen von Grundstücksgrenzen sowie die Begründung und Aufhebung von Baurechten, Stockwerkeigentum und selbständigem Miteigentum.
+dieses Gesetzes betrauten Behörden und Instanzen die für die Schätzung oder deren Überprüfung nötigen Auskünfte zu erteilen.
 1
 
 Art. 221
@@ -5130,19 +5133,20 @@ die Nutzniesserinnen und Nutzniesser des Grundstücks;
 Art. 202–207 gelten sinngemäss.
 
 Art. 222
+
+Kosten
+
+Im amtlichen Schatzungs- und Einspracheverfahren werden keine
+Kosten erhoben und keine Parteientschädigung ausgerichtet.
 1
 
-Gebühren
-
-Im amtlichen Bewertungsverfahren werden keine Gebühren erhoben.
-
-Für Bewertungen zu nichtsteuerlichen Zwecken wird eine durch den
-Regierungsrat festzulegende Gebühr erhoben.
 2
 
-3
+Die Kosten im Beschwerdeverfahren richten sich nach Art. 188.
 
-…
+Für Schatzungen zu nichtsteuerlichen Zwecken wird eine durch den
+Regierungsrat festzulegende Gebühr erhoben.
+3
 
 8.6 Änderung rechtskräftiger Verfügungen und Entscheide
 Art. 223
@@ -5156,19 +5160,20 @@ wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werden;
 2.
 wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt
 sein mussten, ausser Acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze verletzt hat;
-3.
-wenn ein Verbrechen oder ein Vergehen die Verfügung oder den
-Entscheid beeinflusst hat;
-4.
-wenn bei interkantonalen oder internationalen Doppelbesteuerungskonflikten die erkennende Behörde zum Schluss kommt,
-dass nach den anwendbaren Regeln der Kanton sein Besteuerungsrecht einschränken müsste;
 1
 
 99
 
 521.1
+3.
+4.
+
 5.
 
+wenn ein Verbrechen oder ein Vergehen die Verfügung oder den
+Entscheid beeinflusst hat;
+wenn bei interkantonalen oder internationalen Doppelbesteuerungskonflikten die erkennende Behörde zum Schluss kommt,
+dass nach den anwendbaren Regeln der Kanton sein Besteuerungsrecht einschränken müsste;
 wenn die Voraussetzungen für einen Aufschub der Grundstückgewinnsteuer gemäss Art. 142 Ziff. 4 und 5 erst nach rechtskräftiger Veranlagung erfüllt werden.
 
 Auf ein Revisionsbegehren wird nicht eingetreten, wenn die antragsstellende Person als Revisionsgrund vorbringt, was sie bei der ihr zumutbaren Sorgfalt schon im ordentlichen Verfahren hätte geltend machen können. Auf ein Revisionsbegehren gemäss Abs. 1 Ziff. 4 wird
@@ -5205,13 +5210,13 @@ samt Verzugszins als Nachsteuer eingefordert. *
 Hat die steuerpflichtige Person die Bestandteile der steuerbaren Leistungen oder Werte in ihrer Steuererklärung vollständig und genau angegeben und waren die für die Bewertung der einzelnen Bestandteile erforderlichen Grundlagen der Veranlagungsbehörde bekannt, kann wegen ungenügender Bewertung keine Nachsteuer erhoben werden.
 2
 
-Art. 226 *
-
 100
+
+521.1
+Art. 226 *
 
 …
 
-521.1
 Art. 227
 
 3. Verfahren
@@ -5253,6 +5258,9 @@ Die vereinfachte Nachbesteuerung ist ausgeschlossen, wenn die Erbschaft amtlich 
 Auch die Willensvollstreckerin beziehungsweise der Willensvollstrecker oder die Erbschaftsverwalterin beziehungsweise der Erbschaftsverwalter kann um eine vereinfachte Nachbesteuerung ersuchen.
 4
 
+101
+
+521.1
 Art. 228
 
 5. Kosten und Haftung
@@ -5261,9 +5269,6 @@ Die Kosten des Nachsteuerverfahrens werden der steuerpflichtigen
 Person auferlegt, wenn diese das Verfahren durch eine schuldhafte Verletzung von Verfahrenspflichten notwendig gemacht hat. Endet das Verfahren ergebnislos, entfällt die Kostenpflicht.
 1
 
-101
-
-521.1
 Die Erben haften solidarisch für die Nachsteuern und Kosten bis zum
 Betrag ihres Erbteils.
 2
@@ -5308,18 +5313,20 @@ der verstorbenen Person von Bedeutung sein können, wahrheitsgemäss Auskunft zu
 2.
 alle Geschäftsbücher, Urkunden, Ausweise und Aufzeichnungen,
 die über den Nachlass Aufschluss verschaffen können, vorzuweisen;
-3.
-alle Räumlichkeiten und Behältnisse zu öffnen, die der verstorbenen Person zur Verfügung gestanden haben.
 1
+
+102
+
+521.1
+3.
+
+alle Räumlichkeiten und Behältnisse zu öffnen, die der verstorbenen Person zur Verfügung gestanden haben.
 
 Erbinnen und Erben sowie deren gesetzliche Vertretung, die mit der
 verstorbenen Person in einem gemeinsamen Haushalt gelebt oder Vermögensgegenstände der verstorbenen Person verwahrt oder verwaltet
 haben, müssen auch Einsicht in ihre Räume und Behältnisse gewähren.
 2
 
-102
-
-521.1
 Erhält eine Erbin oder ein Erbe, deren gesetzliche Vertretung, eine
 Erbschaftsverwalterin oder ein Erbschaftsverwalter beziehungsweise
 eine Willensvollstreckerin oder ein Willensvollstrecker nach Aufnahme
@@ -5361,6 +5368,9 @@ Zur Sicherung des Inventars kann die Inventarbehörde die sofortige
 Siegelung vornehmen.
 2
 
+103
+
+521.1
 Art. 234
 
 4. Behörden
@@ -5375,9 +5385,6 @@ eine Inventaraufnahme an, ist eine Ausfertigung der Inventarbehörde
 zuzustellen. Diese kann das Inventar übernehmen und, soweit notwendig, ergänzen. *
 2
 
-103
-
-521.1
 Für die Ermittlung des Nachlassvermögens hat die Inventarbehörde
 die gleichen Befugnisse wie die Veranlagungsinstanzen.
 3
@@ -5414,6 +5421,9 @@ Beträge, die mit der Schlussrechnung in Rechnung gestellt werden, sind
 binnen 30 Tagen zu bezahlen. Auf unbezahlten Beträgen ist nach Ablauf der Zahlungsfrist ein Verzugszins geschuldet. *
 2
 
+104
+
+521.1
 Die Erbschaftssteuer wird für jede Erbin und jeden Erben sowie für
 jede Vermächtnisnehmerin und jeden Vermächtnisnehmer einzeln berechnet, jedoch gesamthaft für alle Steuerpflichtigen in Rechnung gestellt.
 3
@@ -5422,9 +5432,6 @@ Erbinnen und Erben, Erbschaftsverwalterinnen oder Erbschaftsverwalter, Willensvo
 Nachlasses betraute Personen müssen die Steuerbeträge von den Zuwendungen vor deren Ausrichtung abziehen.
 4
 
-104
-
-521.1
 Art. 236a * Verrechnung
 Sämtliche Guthaben und Forderungen bezüglich der Kantons- und
 Gemeindesteuern aller Steuerperioden können unabhängig von der
@@ -5459,6 +5466,13 @@ bei der Konkurseröffnung über die steuerpflichtige Person;
 beim Tod der steuerpflichtigen Person.
 3
 
+37)
+
+NG 532.1
+
+105
+
+521.1
 Der Fälligkeitstermin bleibt unverändert, auch wenn zu diesem Zeitpunkt die Veranlagung noch nicht vorgenommen oder wenn gegen die
 Veranlagung Einsprache oder Beschwerde erhoben worden ist.
 4
@@ -5473,13 +5487,6 @@ Die übrigen Steuern sowie die Bussen und Gebühren sind binnen 30
 Tagen nach Fälligkeit zu entrichten.
 2
 
-37)
-
-NG 532.1
-
-105
-
-521.1
 Die steuerpflichtige Person ist nach Ablauf der Zahlungsfrist zu mahnen.
 3
 
@@ -5517,13 +5524,6 @@ Akontozahlungen, Steuern, Zinsen, Bussen und Kosten vorübergehend
 stunden oder Ratenzahlungen bewilligen.
 1
 
-Zahlungserleichterungen können von einer angemessenen Sicherheitsleistung abhängig gemacht und mit Bedingungen verbunden werden.
-2
-
-Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen, an die sie geknüpft sind,
-nicht erfüllt werden.
-3
-
 38)
 
 SR 281.1
@@ -5531,6 +5531,13 @@ SR 281.1
 106
 
 521.1
+Zahlungserleichterungen können von einer angemessenen Sicherheitsleistung abhängig gemacht und mit Bedingungen verbunden werden.
+2
+
+Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn die Bedingungen, an die sie geknüpft sind,
+nicht erfüllt werden.
+3
+
 8.8.2 Steuererlass
 Art. 241 *
 
@@ -5564,15 +5571,6 @@ ist;
 2.
 ab der Steuerperiode, auf die sich das Erlassgesuch bezieht, trotz
 verfügbarer Mittel keine Rücklagen vorgenommen hat;
-3.
-im Zeitpunkt der Fälligkeit der Steuerforderung trotz verfügbarer
-Mittel keine Zahlungen geleistet hat;
-4.
-die mangelnde Leistungsfähigkeit durch freiwilligen Verzicht auf
-Einkommen oder Vermögen ohne wichtigen Grund, durch übersetzte Lebenshaltung oder dergleichen leichtsinnig oder grobfahrlässig herbeigeführt hat;
-5.
-während des Beurteilungszeitraums andere Gläubigerinnen oder
-Gläubiger bevorzugt behandelt hat.
 1
 
 39)
@@ -5582,6 +5580,18 @@ SR 281.1
 107
 
 521.1
+3.
+4.
+
+5.
+
+im Zeitpunkt der Fälligkeit der Steuerforderung trotz verfügbarer
+Mittel keine Zahlungen geleistet hat;
+die mangelnde Leistungsfähigkeit durch freiwilligen Verzicht auf
+Einkommen oder Vermögen ohne wichtigen Grund, durch übersetzte Lebenshaltung oder dergleichen leichtsinnig oder grobfahrlässig herbeigeführt hat;
+während des Beurteilungszeitraums andere Gläubigerinnen oder
+Gläubiger bevorzugt behandelt hat.
+
 Art. 242
 
 Verfahren
@@ -5616,6 +5626,9 @@ Im Übrigen richten sich insbesondere die Voraussetzungen für den
 Steuererlass, die Gründe für dessen Ablehnung sowie das Erlassverfahren nach den bundesrechtlichen Ausführungsbestimmungen. *
 7
 
+108
+
+521.1
 8.8.3 Rückforderung bezahlter Steuern
 Art. 243
 
@@ -5626,9 +5639,6 @@ zurückfordern, wenn sie irrtümlicherweise eine ganz oder teilweise nicht
 geschuldete Steuer bezahlt hat.
 1
 
-108
-
-521.1
 Art. 244
 
 Verfahren
@@ -5672,6 +5682,15 @@ Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des
 Bundesgesetzes über Schuldbetreibung und Konkurs41).
 1
 
+40)
+41)
+
+SR 281.1
+SR 281.1
+
+109
+
+521.1
 Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs42) ist nicht zulässig.
 2
 
@@ -5680,16 +5699,6 @@ Eine juristische Person darf im Handelsregister erst dann gelöscht
 werden, wenn das Kantonale Steueramt dem Handelsregisteramt angezeigt hat, dass die geschuldete Steuer bezahlt oder sichergestellt ist.
 1
 
-SR 281.1
-SR 281.1
-42)
-SR 281.1
-40)
-41)
-
-109
-
-521.1
 Art. 246b * Eintrag im Grundbuch
 Veräussert eine im Kanton ausschliesslich aufgrund von Grundeigentum steuerpflichtige natürliche oder juristische Person ein im Kanton gelegenes Grundstück, so darf die Erwerberin oder der Erwerber im
 Grundbuch nur mit schriftlicher Zustimmung des Kantonalen Steueramtes als Eigentümerin oder Eigentümer eingetragen werden.
@@ -5710,6 +5719,13 @@ Sicherheit des für die Vermittlungstätigkeit geschuldeten Steuerbetrages
 zu hinterlegen.
 1
 
+42)
+
+SR 281.1
+
+110
+
+521.1
 9 Steuerstrafrecht
 9.1 Verletzung von Verfahrenspflichten und Steuerhinterziehung
 Art. 247
@@ -5721,9 +5737,6 @@ oder nach einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz Ma
 mit Busse bis zu Fr. 1'000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 10'000.– bestraft.
 1
 
-110
-
-521.1
 Art. 248
 
 Steuerhinterziehung
@@ -5759,6 +5772,9 @@ bemüht.
 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen gemäss Abs. 3 auf einen Fünftel der hinterzogenen Steuer ermässigt. *
 4
 
+111
+
+521.1
 Art. 249
 1
 
@@ -5777,9 +5793,6 @@ Wer vorsätzlich zu einer Steuerhinterziehung anstiftet oder Hilfe leistet,
 wer vorsätzlich als Vertretung der steuerpflichtigen Person eine Steuerhinterziehung bewirkt oder an einer solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit der steuerpflichtigen Person mit Busse bestraft.
 1
 
-111
-
-521.1
 Die Busse beträgt bis zu Fr. 10'000.–, in schweren Fällen oder im Wiederholungsfall bis zu Fr. 50'000.–.
 2
 
@@ -5816,6 +5829,9 @@ die Widerhandlung keiner Steuerbehörde bekannt ist; und
 die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos unterstützt.
 4
 
+112
+
+521.1
 Art. 252 *
 
 5. Steuerhinterziehung durch Ehegatten
@@ -5838,9 +5854,6 @@ verletzt, Steuern hinterzogen oder Steuern zu hinterziehen versucht,
 wird die juristische Person gebüsst.
 1
 
-112
-
-521.1
 Werden im Geschäftsbereich einer juristischen Person Mitwirkungshandlungen an Steuerhinterziehungen von Drittpersonen begangen, ist
 Art. 250 auf die juristische Person anwendbar.
 2
@@ -5874,16 +5887,7 @@ innerhalb der Schweiz;
 2.
 nach einer Umwandlung gemäss Art. 53–68 des Fusionsgesetzes
 (FusG)43) durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
-3.
-nach einer Absorption (Art. 3 Abs. 1 lit. a FusG) oder Abspaltung
-(Art. 29 lit. b FusG) durch die weiterbestehende juristische Person
-für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 2
-
-Die straflose Selbstanzeige muss von den Organen oder Vertretern
-der juristischen Person eingereicht werden. Von einer Strafverfolgung
-gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
-3
 
 43)
 
@@ -5892,6 +5896,17 @@ SR 221.301
 113
 
 521.1
+3.
+
+nach einer Absorption (Art. 3 Abs. 1 lit. a FusG) oder Abspaltung
+(Art. 29 lit. b FusG) durch die weiterbestehende juristische Person
+für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
+
+Die straflose Selbstanzeige muss von den Organen oder Vertretern
+der juristischen Person eingereicht werden. Von einer Strafverfolgung
+gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
+3
+
 Zeigt ein ausgeschiedenes Organmitglied oder ein ausgeschiedener
 Vertreter der juristischen Person diese wegen Steuerhinterziehung erstmals an und ist die Steuerhinterziehung keiner Steuerbehörde bekannt,
 so wird von einer Strafverfolgung der juristischen Person, sämtlicher aktueller und ausgeschiedener Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertreter abgesehen. Ihre Solidarhaftung
@@ -5929,6 +5944,9 @@ Die Verjährung tritt nicht mehr ein, wenn die Steuerstrafbehörde vor
 Ablauf der Verjährungsfrist eine Verfügung erlassen hat. *
 2
 
+114
+
+521.1
 9.2 Strafverfahren
 9.2.1 Untersuchungsverfahren
 Art. 255
@@ -5938,9 +5956,6 @@ Einleitung des Verfahrens
 Besteht hinreichend Verdacht, dass eine Person sich der Steuerhinterziehung schuldig gemacht hat, wird eine Strafuntersuchung eröffnet.
 1
 
-114
-
-521.1
 Die Eröffnung wird der angeschuldigten Person unter Angabe des
 Grundes schriftlich mitgeteilt. Sie wird auf ihr Recht hingewiesen, die
 Aussage und ihre Mitwirkung zu verweigern. *
@@ -5980,6 +5995,13 @@ Die zuständige Instanz gemäss Art. 171 Abs. 3 Ziff. 4 beziehungsweise Art. 174
 die angeschuldigte Person befragt und Zeugen einvernommen werden.
 1
 
+44)
+
+SR 312.0
+
+115
+
+521.1
 Die angeschuldigte Person kann in die Akten Einsicht nehmen, sobald
 dies ohne Gefährdung des Untersuchungszweckes möglich ist. Im Übrigen gelten die im ordentlichen Veranlagungsverfahren anwendbaren
 Bestimmungen über die Verfahrensrechte der steuerpflichtigen Person
@@ -5991,13 +6013,6 @@ Protokolle geführt, welche über Inhalt, Ort und Zeit der Handlungen und
 die Namen der anwesenden Personen Auskunft geben.
 3
 
-44)
-
-SR 312.0
-
-115
-
-521.1
 Art. 258
 
 Zeugeneinvernahmen
@@ -6038,14 +6053,6 @@ und enthält eine kurze Begründung sowie eine Rechtsmittelbelehrung.
 1
 
 Art. 261–266 * …
-9.2.3 Rechtsmittel *
-Art. 267 *
-
-Einsprache- und Beschwerdeverfahren
-
-Gegen Einstellungs- oder Strafverfügungen sind die gleichen Rechtsmittel gegeben wie gegen Veranlagungsverfügungen. Die Bestimmungen über das Einsprache- und Beschwerdeverfahren gelten sinngemäss.
-1
-
 45)
 46)
 
@@ -6055,6 +6062,14 @@ SR 311.0
 116
 
 521.1
+9.2.3 Rechtsmittel *
+Art. 267 *
+
+Einsprache- und Beschwerdeverfahren
+
+Gegen Einstellungs- oder Strafverfügungen sind die gleichen Rechtsmittel gegeben wie gegen Veranlagungsverfügungen. Die Bestimmungen über das Einsprache- und Beschwerdeverfahren gelten sinngemäss.
+1
+
 9.2.4 Bezug
 Art. 268
 
@@ -6100,16 +6115,15 @@ kann mit Busse bis zu Fr. 10'000.– verbunden werden. *
 2
 
 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
+117
 
+521.1
 Liegt eine Selbstanzeige gemäss Art. 248 Abs. 3 oder Art. 253a Abs. 1
 vor, so wird von einer Strafverfolgung wegen allen anderen Straftaten
 abgesehen, die zum Zweck dieser Steuerhinterziehung begangen wurden. Diese Bestimmung ist auch in den Fällen gemäss Art. 250 Abs. 3
 und Art. 253a Abs. 3 und 4 anwendbar. *
 3
 
-117
-
-521.1
 Art. 271
 
 Veruntreuung von Quellensteuern
@@ -6244,7 +6258,20 @@ gleichgestellte Rechtsgeschäft nach dem 31. Dezember 2000 vollzogen
 wird.
 1
 
-Art. 278–279 …
+Art. 278
+
+Güterschatzungswerte
+
+Die bestehenden Güterschatzungswerte behalten, vorbehältlich Revisionsschatzungen gemäss Art. 218, ihre Gültigkeit bis zur nächsten allgemeinen oder teilweisen Neuschatzung.
+1
+
+Art. 279
+
+Eigenmietwerte
+
+Die bestehenden Eigenmietwerte behalten, vorbehältlich Revisionsschatzungen gemäss Art. 218, ihre Gültigkeit bis zur nächsten allgemeinen oder teilweisen Neuschatzung.
+1
+
 Art. 280
 
 Baukreditzinsen
@@ -6284,18 +6311,6 @@ das neue Recht anwendbar, sofern dieses milder ist als das in jenen
 Steuerperioden geltende Recht.
 1
 
-Art. 280c
-
-Übergangsbestimmung zur Änderung
-vom 27. Oktober 2021
-
-Die Güterschatzungs- und Mietwerte nach bisherigem Recht bleiben
-bis zur Bewertung nach neuem Recht bestehen.
-1
-
-121
-
-521.1
 Art. 281
 
 Vollzug
@@ -6303,6 +6318,9 @@ Vollzug
 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
 1
 
+121
+
+521.1
 Art. 282
 
 Änderung des Gerichtsgesetzes
@@ -6350,7 +6368,6 @@ NG 311.41
 122
 
 521.1
-
 Änderungstabelle - Nach Beschluss
 Beschluss Inkrafttreten Element
 
@@ -9055,13 +9072,17 @@ A 2015, 868, 2102
 
 27.05.2015 01.01.2016
 
-Art. 107a Abs. 1, 1. geändert
+Art. 107a Abs. 1, 1.
+
+geändert
 
 A 2015, 870, 1338
 
 27.05.2015 01.01.2016
 
-Art. 107a Abs. 1, 1. geändert
+Art. 107a Abs. 1, 1.
+
+geändert
 
 A 2015, 870, 1338
 
@@ -9099,13 +9120,17 @@ A 2015, 872, 1338
 
 12.04.2017 01.08.2017
 
-Art. 148 Abs. 1, 4a. eingefügt
+Art. 148 Abs. 1, 4a.
+
+eingefügt
 
 A 2017, 588, 1263
 
 12.04.2017 01.08.2017
 
-Art. 148 Abs. 1, 4a. eingefügt
+Art. 148 Abs. 1, 4a.
+
+eingefügt
 
 A 2017, 588, 1263
 
@@ -9721,25 +9746,33 @@ A 2019, 1091, A 2020, 2029
 
 26.06.2019 01.01.2021
 
-Art. 107a Abs. 1, 2. geändert
+Art. 107a Abs. 1, 2.
+
+geändert
 
 A 2019, 1091, A 2020, 2029
 
 26.06.2019 01.01.2021
 
-Art. 107a Abs. 1, 2. geändert
+Art. 107a Abs. 1, 2.
+
+geändert
 
 A 2019, 1091, A 2020, 2029
 
 26.06.2019 01.01.2021
 
-Art. 107a Abs. 1, 3. geändert
+Art. 107a Abs. 1, 3.
+
+geändert
 
 A 2019, 1091, A 2020, 2029
 
 26.06.2019 01.01.2021
 
-Art. 107a Abs. 1, 3. geändert
+Art. 107a Abs. 1, 3.
+
+geändert
 
 A 2019, 1091, A 2020, 2029
 
@@ -9857,25 +9890,33 @@ A 2020, 1119, 1846
 
 27.05.2020 01.01.2021
 
-Art. 27 Abs. 1, 11a. eingefügt
+Art. 27 Abs. 1, 11a.
+
+eingefügt
 
 A 2020, 1119, 1846
 
 27.05.2020 01.01.2021
 
-Art. 27 Abs. 1, 11a. eingefügt
+Art. 27 Abs. 1, 11a.
+
+eingefügt
 
 A 2020, 1119, 1846
 
 27.05.2020 01.01.2021
 
-Art. 27 Abs. 1, 11b. eingefügt
+Art. 27 Abs. 1, 11b.
+
+eingefügt
 
 A 2020, 1119, 1846
 
 27.05.2020 01.01.2021
 
-Art. 27 Abs. 1, 11b. eingefügt
+Art. 27 Abs. 1, 11b.
+
+eingefügt
 
 A 2020, 1119, 1846
 
@@ -11364,10 +11405,162 @@ eingefügt
 
 A 2020, 1732, 2456
 
+13.12.2022 01.01.2023
+
+Art. 35 Abs. 1, 8.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 35 Abs. 1, 9.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 35 Abs. 1, 10.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 39 Abs. 1, 2., a) geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 39 Abs. 1, 2., b) geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 39 Abs. 1, 2., c) geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 39 Abs. 1, 3.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 39 Abs. 1, 4.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 39 Abs. 1, 5.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 1.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 2.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 12.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 13.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 14.
+
+geändert
+
+2022-036
+
 139
 
 521.1
+Beschluss Inkrafttreten Element
 
+Änderung
+
+Fundstelle
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 15.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 16.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 17.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Art. 40 Abs. 1, 18.
+
+geändert
+
+2022-036
+
+13.12.2022 01.01.2023
+
+Anhang 1
+
+Inhalt geändert 2022-036
+
+140
+
+521.1
 Änderungstabelle - Nach Artikel
 Element
 
@@ -11649,7 +11842,7 @@ geändert
 
 A 2010, 501, 1348
 
-140
+141
 
 521.1
 Element
@@ -11950,7 +12143,7 @@ geändert
 
 A 2019, 1091, A 2020, 2029
 
-141
+142
 
 521.1
 Element
@@ -12097,25 +12290,33 @@ geändert
 
 A 2020, 1119, 1846
 
-Art. 27 Abs. 1, 11a. 27.05.2020 01.01.2021
+Art. 27 Abs. 1, 11a.
+
+27.05.2020 01.01.2021
 
 eingefügt
 
 A 2020, 1119, 1846
 
-Art. 27 Abs. 1, 11a. 27.05.2020 01.01.2021
+Art. 27 Abs. 1, 11a.
+
+27.05.2020 01.01.2021
 
 eingefügt
 
 A 2020, 1119, 1846
 
-Art. 27 Abs. 1, 11b. 27.05.2020 01.01.2021
+Art. 27 Abs. 1, 11b.
+
+27.05.2020 01.01.2021
 
 eingefügt
 
 A 2020, 1119, 1846
 
-Art. 27 Abs. 1, 11b. 27.05.2020 01.01.2021
+Art. 27 Abs. 1, 11b.
+
+27.05.2020 01.01.2021
 
 eingefügt
 
@@ -12248,313 +12449,6 @@ Art. 31 Abs. 4
 geändert
 
 A 2020, 1732, 2456
-
-142
-
-521.1
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
-Art. 31a
-
-26.06.2019 01.01.2021
-
-eingefügt
-
-A 2019, 1091, A 2020, 2029
-
-Art. 31a
-
-26.06.2019 01.01.2021
-
-eingefügt
-
-A 2019, 1091, A 2020, 2029
-
-Art. 32 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 32 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 34 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 34 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 35 Abs. 1, 1.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 35 Abs. 1, 1.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 35 Abs. 1, 4.
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 35 Abs. 1, 4.
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 35 Abs. 1, 7.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 35 Abs. 1, 7.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 35 Abs. 1, 8.
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 35 Abs. 1, 8.
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 35 Abs. 1, 9.
-
-27.05.2020 01.01.2021
-
-geändert
-
-A 2020, 1119, 1846
-
-Art. 35 Abs. 1, 9.
-
-27.05.2020 01.01.2021
-
-geändert
-
-A 2020, 1119, 1846
-
-Art. 35 Abs. 1, 10.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 35 Abs. 1, 10.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 36
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 36
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 37
-
-21.09.2005 01.01.2007
-
-totalrevidiert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 37
-
-21.09.2005 01.01.2007
-
-totalrevidiert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 37 Abs. 1, 3.
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 37 Abs. 1, 3.
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 38 Abs. 1, 2.
-
-26.08.2020 01.01.2021
-
-aufgehoben
-
-A 2020, 1732, 2456
-
-Art. 38 Abs. 1, 2.
-
-26.08.2020 01.01.2021
-
-aufgehoben
-
-A 2020, 1732, 2456
-
-Art. 39 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 39 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 39 Abs. 1, 1.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 39 Abs. 1, 1.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 39 Abs. 1, 3.
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 39 Abs. 1, 3.
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 39 Abs. 1, 4.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 39 Abs. 1, 4.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 39 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 39 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 40 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
 
 143
 
@@ -12565,7 +12459,23 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 40 Abs. 1
+Art. 31a
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 31a
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 32 Abs. 1
 
 17.03.2010 01.01.2011
 
@@ -12573,137 +12483,233 @@ geändert
 
 A 2010, 501, 1348
 
-Art. 40 Abs. 2
+Art. 32 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 34 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 34 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 35 Abs. 1, 1.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 35 Abs. 1, 1.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 35 Abs. 1, 4.
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 35 Abs. 1, 4.
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 35 Abs. 1, 7.
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 35 Abs. 1, 7.
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 35 Abs. 1, 8.
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 35 Abs. 1, 8.
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 35 Abs. 1, 8.
+
+13.12.2022 01.01.2023
+
+geändert
+
+2022-036
+
+Art. 35 Abs. 1, 9.
+
+27.05.2020 01.01.2021
+
+geändert
+
+A 2020, 1119, 1846
+
+Art. 35 Abs. 1, 9.
+
+27.05.2020 01.01.2021
+
+geändert
+
+A 2020, 1119, 1846
+
+Art. 35 Abs. 1, 9.
+
+13.12.2022 01.01.2023
+
+geändert
+
+2022-036
+
+Art. 35 Abs. 1, 10.
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 35 Abs. 1, 10.
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 35 Abs. 1, 10.
+
+13.12.2022 01.01.2023
+
+geändert
+
+2022-036
+
+Art. 36
+
+17.03.2010 01.01.2011
+
+totalrevidiert
+
+A 2010, 501, 1348
+
+Art. 36
+
+17.03.2010 01.01.2011
+
+totalrevidiert
+
+A 2010, 501, 1348
+
+Art. 37
 
 21.09.2005 01.01.2007
 
-geändert
+totalrevidiert
 
 A 2005, 1443, A 2006, 832, 1012,
 1217
 
-Art. 40 Abs. 2
+Art. 37
 
 21.09.2005 01.01.2007
 
-geändert
+totalrevidiert
 
 A 2005, 1443, A 2006, 832, 1012,
 1217
 
-Art. 40 Abs. 3
+Art. 37 Abs. 1, 3.
 
-26.06.2019 01.01.2021
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 37 Abs. 1, 3.
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 38 Abs. 1, 2.
+
+26.08.2020 01.01.2021
 
 aufgehoben
 
-A 2019, 1091, A 2020, 2029
+A 2020, 1732, 2456
 
-Art. 40 Abs. 3
+Art. 38 Abs. 1, 2.
 
-26.06.2019 01.01.2021
+26.08.2020 01.01.2021
 
 aufgehoben
 
-A 2019, 1091, A 2020, 2029
+A 2020, 1732, 2456
 
-Art. 40 Abs. 4
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 40 Abs. 4
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 40 Abs. 5
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 40 Abs. 5
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 40 Abs. 6
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 40 Abs. 6
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 42 Abs. 3
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 42 Abs. 3
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 42a
-
-27.06.2007 01.01.2008
-
-eingefügt
-
-A 2007, 1134, 1580
-
-Art. 42a
-
-27.06.2007 01.01.2008
-
-eingefügt
-
-A 2007, 1134, 1580
-
-Art. 42b
+Art. 39 Abs. 1
 
 17.03.2010 01.01.2011
 
-eingefügt
+geändert
 
 A 2010, 501, 1348
 
-Art. 42b
+Art. 39 Abs. 1
 
 17.03.2010 01.01.2011
 
-eingefügt
+geändert
 
 A 2010, 501, 1348
 
-Art. 42b Abs. 1
+Art. 39 Abs. 1, 1.
 
 26.08.2020 01.01.2021
 
@@ -12711,7 +12717,7 @@ geändert
 
 A 2020, 1732, 2456
 
-Art. 42b Abs. 1
+Art. 39 Abs. 1, 1.
 
 26.08.2020 01.01.2021
 
@@ -12719,151 +12725,33 @@ geändert
 
 A 2020, 1732, 2456
 
-Art. 43
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 43
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 44 Abs. 3
-
-28.05.2008 01.01.2009
+Art. 39 Abs. 1, 2., a) 13.12.2022 01.01.2023
 
 geändert
 
-A 2008, 1033, 1845
+2022-036
 
-Art. 44 Abs. 3
-
-28.05.2008 01.01.2009
+Art. 39 Abs. 1, 2., b) 13.12.2022 01.01.2023
 
 geändert
 
-A 2008, 1033, 1845
+2022-036
 
-Art. 46
+Art. 39 Abs. 1, 2., c) 13.12.2022 01.01.2023
 
-17.03.2010 01.01.2011
+geändert
 
-totalrevidiert
+2022-036
 
-A 2010, 501, 1348
-
-Art. 46
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 47 Abs. 3
-
-26.06.2013 01.01.2014
+Art. 39 Abs. 1, 3.
 
 geändert
 
 A 2013, 1095, 1536
-
-Art. 47 Abs. 3
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 48
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 48
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 54 Abs. 1
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 54 Abs. 1
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 54 Abs. 2
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 54 Abs. 2
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 64 Abs. 1
-
-14.12.2011 01.01.2013
-
-geändert
-
-A 2011, 1743; A 2012, 558
-
-Art. 64 Abs. 1
-
-14.12.2011 01.01.2013
-
-geändert
-
-A 2011, 1743; A 2012, 558
-
-Art. 64 Abs. 2
-
-12.06.2002 01.09.2002
-
-geändert
-
-A 2002, 971, 1311
-
-Art. 64 Abs. 2
-
-12.06.2002 01.09.2002
-
-geändert
-
-A 2002, 971, 1311
 
 144
+
+26.06.2013 01.01.2014
 
 521.1
 Element
@@ -12872,103 +12760,7 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 65 Abs. 2
-
-28.05.2008 01.01.2009
-
-geändert
-
-A 2008, 1033, 1845
-
-Art. 65 Abs. 2
-
-28.05.2008 01.01.2009
-
-geändert
-
-A 2008, 1033, 1845
-
-Art. 67 Abs. 1, 3.
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 67 Abs. 1, 3.
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 67 Abs. 1, 4
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 67 Abs. 1, 4
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 67 Abs. 2, 2.
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 67 Abs. 2, 2.
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 70 Abs. 1
-
-26.08.2020 01.01.2021
-
-aufgehoben
-
-A 2020, 1732, 2456
-
-Art. 70 Abs. 1
-
-26.08.2020 01.01.2021
-
-aufgehoben
-
-A 2020, 1732, 2456
-
-Art. 70 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 70 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 74 Abs. 1, 4.
+Art. 39 Abs. 1, 3.
 
 26.06.2013 01.01.2014
 
@@ -12976,49 +12768,63 @@ geändert
 
 A 2013, 1095, 1536
 
-Art. 74 Abs. 1, 4.
+Art. 39 Abs. 1, 3.
 
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 74 Abs. 1, 7.
-
-21.09.2005 01.01.2007
+13.12.2022 01.01.2023
 
 geändert
 
-A 2005, 1443, A 2006, 832, 1012,
-1217
+2022-036
 
-Art. 74 Abs. 1, 7.
+Art. 39 Abs. 1, 4.
 
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 74 Abs. 1, 8.
-
-28.05.2008 01.01.2009
+26.08.2020 01.01.2021
 
 geändert
 
-A 2008, 1033, 1845
+A 2020, 1732, 2456
 
-Art. 74 Abs. 1, 8.
+Art. 39 Abs. 1, 4.
 
-28.05.2008 01.01.2009
+26.08.2020 01.01.2021
 
 geändert
 
-A 2008, 1033, 1845
+A 2020, 1732, 2456
 
-Art. 74 Abs. 1, 9.
+Art. 39 Abs. 1, 4.
+
+13.12.2022 01.01.2023
+
+geändert
+
+2022-036
+
+Art. 39 Abs. 1, 5.
+
+13.12.2022 01.01.2023
+
+geändert
+
+2022-036
+
+Art. 39 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 39 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 40 Abs. 1
 
 17.03.2010 01.01.2011
 
@@ -13026,7 +12832,7 @@ geändert
 
 A 2010, 501, 1348
 
-Art. 74 Abs. 1, 9.
+Art. 40 Abs. 1
 
 17.03.2010 01.01.2011
 
@@ -13034,135 +12840,223 @@ geändert
 
 A 2010, 501, 1348
 
-Art. 77 Abs. 1, 3.
+Art. 40 Abs. 1, 1.
 
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 77 Abs. 1, 3.
-
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
 geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 77 Abs. 3
+Art. 40 Abs. 1, 2.
 
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
-aufgehoben
+geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 77 Abs. 3
+Art. 40 Abs. 1, 12.
 
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
-aufgehoben
+geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 77a
+Art. 40 Abs. 1, 13.
 
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
-eingefügt
+geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 77a
+Art. 40 Abs. 1, 14.
 
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
-eingefügt
+geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 77b
+Art. 40 Abs. 1, 15.
 
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
-eingefügt
+geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 77b
+Art. 40 Abs. 1, 16.
 
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
-eingefügt
+geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 77c
+Art. 40 Abs. 1, 17.
 
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
-eingefügt
+geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 77c
+Art. 40 Abs. 1, 18.
 
-26.06.2019 01.01.2021
+13.12.2022 01.01.2023
 
-eingefügt
+geändert
 
-A 2019, 1091, A 2020, 2029
+2022-036
 
-Art. 78
+Art. 40 Abs. 2
 
 21.09.2005 01.01.2007
 
-totalrevidiert
+geändert
 
 A 2005, 1443, A 2006, 832, 1012,
 1217
 
-Art. 78
+Art. 40 Abs. 2
 
 21.09.2005 01.01.2007
 
-totalrevidiert
+geändert
 
 A 2005, 1443, A 2006, 832, 1012,
 1217
 
-Art. 78 Abs. 1, 3.
+Art. 40 Abs. 3
 
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 78 Abs. 1, 3.
-
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 78 Abs. 1, 4.
-
-26.06.2013 01.01.2014
+26.06.2019 01.01.2021
 
 aufgehoben
 
-A 2013, 1095, 1536
+A 2019, 1091, A 2020, 2029
 
-Art. 78 Abs. 1, 4.
+Art. 40 Abs. 3
 
-26.06.2013 01.01.2014
+26.06.2019 01.01.2021
 
 aufgehoben
 
-A 2013, 1095, 1536
+A 2019, 1091, A 2020, 2029
+
+Art. 40 Abs. 4
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 40 Abs. 4
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 40 Abs. 5
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 40 Abs. 5
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 40 Abs. 6
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 40 Abs. 6
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 42 Abs. 3
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 42 Abs. 3
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 42a
+
+27.06.2007 01.01.2008
+
+eingefügt
+
+A 2007, 1134, 1580
+
+Art. 42a
+
+27.06.2007 01.01.2008
+
+eingefügt
+
+A 2007, 1134, 1580
+
+Art. 42b
+
+17.03.2010 01.01.2011
+
+eingefügt
+
+A 2010, 501, 1348
+
+Art. 42b
+
+17.03.2010 01.01.2011
+
+eingefügt
+
+A 2010, 501, 1348
+
+Art. 42b Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 42b Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
 
 145
 
@@ -13173,269 +13067,167 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 78 Abs. 1, 6.
+Art. 43
 
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 78 Abs. 1, 6.
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 78 Abs. 2
-
-26.06.2013 01.01.2014
-
-aufgehoben
-
-A 2013, 1095, 1536
-
-Art. 78 Abs. 2
-
-26.06.2013 01.01.2014
-
-aufgehoben
-
-A 2013, 1095, 1536
-
-Art. 78a
-
-26.06.2019 01.01.2021
-
-eingefügt
-
-A 2019, 1091, A 2020, 2029
-
-Art. 78a
-
-26.06.2019 01.01.2021
-
-eingefügt
-
-A 2019, 1091, A 2020, 2029
-
-Art. 78b
-
-26.06.2019 01.01.2021
+17.03.2010 01.01.2011
 
 totalrevidiert
 
-A 2019, 1091, A 2020, 2029
+A 2010, 501, 1348
 
-Art. 78b
+Art. 43
 
-26.06.2019 01.01.2021
+17.03.2010 01.01.2011
 
 totalrevidiert
 
-A 2019, 1091, A 2020, 2029
-
-Art. 80
-
-21.09.2005 01.01.2007
-
-totalrevidiert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 80
-
-21.09.2005 01.01.2007
-
-totalrevidiert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 80 Abs. 2
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 80 Abs. 2
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 80 Abs. 4
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 80 Abs. 4
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 81 Abs. 2, 4.
-
-17.03.2010 01.01.2011
-
-geändert
-
 A 2010, 501, 1348
 
-Art. 81 Abs. 2, 4.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 81 Abs. 4
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 81 Abs. 4
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 81 Abs. 5
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 81 Abs. 5
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 82 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 82 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 82 Abs. 2
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 82 Abs. 2
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 82 Abs. 3
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 82 Abs. 3
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 82 Abs. 4
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 82 Abs. 4
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 83
+Art. 44 Abs. 3
 
 28.05.2008 01.01.2009
 
-totalrevidiert
+geändert
 
 A 2008, 1033, 1845
 
-Art. 83
+Art. 44 Abs. 3
 
 28.05.2008 01.01.2009
 
-totalrevidiert
+geändert
 
 A 2008, 1033, 1845
 
-Art. 83a
+Art. 46
 
-26.06.2019 01.01.2021
+17.03.2010 01.01.2011
 
-eingefügt
+totalrevidiert
 
-A 2019, 1091, A 2020, 2029
+A 2010, 501, 1348
 
-Art. 83a
+Art. 46
 
-26.06.2019 01.01.2021
+17.03.2010 01.01.2011
 
-eingefügt
+totalrevidiert
 
-A 2019, 1091, A 2020, 2029
+A 2010, 501, 1348
 
-Art. 85 Abs. 1
+Art. 47 Abs. 3
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 47 Abs. 3
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 48
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 48
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 54 Abs. 1
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 54 Abs. 1
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 54 Abs. 2
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 54 Abs. 2
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 64 Abs. 1
+
+14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 64 Abs. 1
+
+14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 64 Abs. 2
+
+12.06.2002 01.09.2002
+
+geändert
+
+A 2002, 971, 1311
+
+Art. 64 Abs. 2
+
+12.06.2002 01.09.2002
+
+geändert
+
+A 2002, 971, 1311
+
+Art. 65 Abs. 2
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 65 Abs. 2
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 67 Abs. 1, 3.
 
 26.06.2019 01.01.2021
 
@@ -13443,13 +13235,135 @@ geändert
 
 A 2019, 1091, A 2020, 2029
 
-Art. 85 Abs. 1
+Art. 67 Abs. 1, 3.
 
 26.06.2019 01.01.2021
 
 geändert
 
 A 2019, 1091, A 2020, 2029
+
+Art. 67 Abs. 1, 4
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 67 Abs. 1, 4
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 67 Abs. 2, 2.
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 67 Abs. 2, 2.
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 70 Abs. 1
+
+26.08.2020 01.01.2021
+
+aufgehoben
+
+A 2020, 1732, 2456
+
+Art. 70 Abs. 1
+
+26.08.2020 01.01.2021
+
+aufgehoben
+
+A 2020, 1732, 2456
+
+Art. 70 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 70 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 74 Abs. 1, 4.
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 74 Abs. 1, 4.
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 74 Abs. 1, 7.
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 74 Abs. 1, 7.
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 74 Abs. 1, 8.
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 74 Abs. 1, 8.
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 74 Abs. 1, 9.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
 
 146
 
@@ -13460,295 +13374,145 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 85 Abs. 3
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 85 Abs. 3
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 86
+Art. 74 Abs. 1, 9.
 
 17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 77 Abs. 1, 3.
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77 Abs. 1, 3.
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77 Abs. 3
+
+26.06.2019 01.01.2021
+
+aufgehoben
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77 Abs. 3
+
+26.06.2019 01.01.2021
+
+aufgehoben
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77a
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77a
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77b
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77b
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77c
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 77c
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 78
+
+21.09.2005 01.01.2007
 
 totalrevidiert
 
-A 2010, 501, 1348
+A 2005, 1443, A 2006, 832, 1012,
+1217
 
-Art. 86
+Art. 78
 
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 87 Abs. 4, 2.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 87 Abs. 4, 2.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 87 Abs. 5, 2.
-
-26.08.2020 01.01.2021
+21.09.2005 01.01.2007
 
 totalrevidiert
 
-A 2020, 1732, 2456
+A 2005, 1443, A 2006, 832, 1012,
+1217
 
-Art. 87 Abs. 5, 2.
+Art. 78 Abs. 1, 3.
 
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 88
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 88
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 89
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 89
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 90
-
-28.05.2008 01.01.2009
-
-totalrevidiert
-
-A 2008, 1033, 1845
-
-Art. 90
-
-28.05.2008 01.01.2009
-
-totalrevidiert
-
-A 2008, 1033, 1845
-
-Art. 90 Abs. 1
-
-26.06.2019 01.01.2021
+26.06.2013 01.01.2014
 
 geändert
 
-A 2019, 1091, A 2020, 2029
+A 2013, 1095, 1536
 
-Art. 90 Abs. 1
+Art. 78 Abs. 1, 3.
 
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 91 Abs. 1
-
-17.03.2010 01.01.2011
+26.06.2013 01.01.2014
 
 geändert
 
-A 2010, 501, 1348
+A 2013, 1095, 1536
 
-Art. 91 Abs. 1
+Art. 78 Abs. 1, 4.
 
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 94
-
-26.06.2019 01.01.2021
+26.06.2013 01.01.2014
 
 aufgehoben
 
-A 2019, 1091, A 2020, 2029
+A 2013, 1095, 1536
 
-Art. 94
+Art. 78 Abs. 1, 4.
 
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 95
-
-26.06.2019 01.01.2021
+26.06.2013 01.01.2014
 
 aufgehoben
 
-A 2019, 1091, A 2020, 2029
+A 2013, 1095, 1536
 
-Art. 95
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 97 Abs. 1, 2.
-
-28.05.2008 01.01.2009
-
-geändert
-
-A 2008, 1033, 1845
-
-Art. 97 Abs. 1, 2.
-
-28.05.2008 01.01.2009
-
-geändert
-
-A 2008, 1033, 1845
-
-Art. 98 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 98 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 99
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 99
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 100
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 100
-
-26.06.2019 01.01.2021
-
-aufgehoben
-
-A 2019, 1091, A 2020, 2029
-
-Art. 101 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 101 Abs. 1
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 101 Abs. 2
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 101 Abs. 2
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 103
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 103
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 105 Abs. 3
+Art. 78 Abs. 1, 6.
 
 26.08.2020 01.01.2021
 
@@ -13756,7 +13520,145 @@ geändert
 
 A 2020, 1732, 2456
 
-Art. 105 Abs. 3
+Art. 78 Abs. 1, 6.
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 78 Abs. 2
+
+26.06.2013 01.01.2014
+
+aufgehoben
+
+A 2013, 1095, 1536
+
+Art. 78 Abs. 2
+
+26.06.2013 01.01.2014
+
+aufgehoben
+
+A 2013, 1095, 1536
+
+Art. 78a
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 78a
+
+26.06.2019 01.01.2021
+
+eingefügt
+
+A 2019, 1091, A 2020, 2029
+
+Art. 78b
+
+26.06.2019 01.01.2021
+
+totalrevidiert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 78b
+
+26.06.2019 01.01.2021
+
+totalrevidiert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 80
+
+21.09.2005 01.01.2007
+
+totalrevidiert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 80
+
+21.09.2005 01.01.2007
+
+totalrevidiert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 80 Abs. 2
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 80 Abs. 2
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 80 Abs. 4
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 80 Abs. 4
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 81 Abs. 2, 4.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 81 Abs. 2, 4.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 81 Abs. 4
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 81 Abs. 4
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 81 Abs. 5
 
 26.08.2020 01.01.2021
 
@@ -13773,7 +13675,7 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 106 Abs. 2
+Art. 81 Abs. 5
 
 26.08.2020 01.01.2021
 
@@ -13781,179 +13683,171 @@ geändert
 
 A 2020, 1732, 2456
 
-Art. 106 Abs. 2
+Art. 82 Abs. 1
 
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
 geändert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 107
+Art. 82 Abs. 1
 
-27.06.2007 01.01.2008
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 82 Abs. 2
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 82 Abs. 2
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 82 Abs. 3
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 82 Abs. 3
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 82 Abs. 4
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 82 Abs. 4
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 83
+
+28.05.2008 01.01.2009
 
 totalrevidiert
 
-A 2007, 1134, 1580
+A 2008, 1033, 1845
 
-Art. 107
+Art. 83
 
-27.06.2007 01.01.2008
+28.05.2008 01.01.2009
 
 totalrevidiert
 
-A 2007, 1134, 1580
+A 2008, 1033, 1845
 
-Titel 3.5
+Art. 83a
 
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Titel 3.5
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 107a
-
-27.06.2007 01.01.2008
+26.06.2019 01.01.2021
 
 eingefügt
 
-A 2007, 1134, 1580
+A 2019, 1091, A 2020, 2029
 
-Art. 107a
+Art. 83a
 
-27.06.2007 01.01.2008
+26.06.2019 01.01.2021
 
 eingefügt
 
-A 2007, 1134, 1580
+A 2019, 1091, A 2020, 2029
 
-Art. 107a Abs. 1, 1. 27.05.2015 01.01.2016
+Art. 85 Abs. 1
 
-geändert
-
-A 2015, 870, 1338
-
-Art. 107a Abs. 1, 1. 27.05.2015 01.01.2016
-
-geändert
-
-A 2015, 870, 1338
-
-Art. 107a Abs. 1, 2. 26.06.2019 01.01.2021
+26.06.2019 01.01.2021
 
 geändert
 
 A 2019, 1091, A 2020, 2029
 
-Art. 107a Abs. 1, 2. 26.06.2019 01.01.2021
+Art. 85 Abs. 1
+
+26.06.2019 01.01.2021
 
 geändert
 
 A 2019, 1091, A 2020, 2029
 
-Art. 107a Abs. 1, 3. 26.06.2019 01.01.2021
+Art. 85 Abs. 3
+
+26.06.2019 01.01.2021
 
 geändert
 
 A 2019, 1091, A 2020, 2029
 
-Art. 107a Abs. 1, 3. 26.06.2019 01.01.2021
+Art. 85 Abs. 3
+
+26.06.2019 01.01.2021
 
 geändert
 
 A 2019, 1091, A 2020, 2029
 
-Art. 109
+Art. 86
 
-27.06.2007 01.01.2008
-
-totalrevidiert
-
-A 2007, 1134, 1580
-
-Art. 109
-
-27.06.2007 01.01.2008
+17.03.2010 01.01.2011
 
 totalrevidiert
 
-A 2007, 1134, 1580
+A 2010, 501, 1348
 
-Art. 110
+Art. 86
 
-27.06.2007 01.01.2008
-
-totalrevidiert
-
-A 2007, 1134, 1580
-
-Art. 110
-
-27.06.2007 01.01.2008
+17.03.2010 01.01.2011
 
 totalrevidiert
 
-A 2007, 1134, 1580
+A 2010, 501, 1348
 
-Art. 111 Abs. 1
+Art. 87 Abs. 4, 2.
 
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 111 Abs. 1
-
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
 geändert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 111 Abs. 2
+Art. 87 Abs. 4, 2.
 
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 111 Abs. 2
-
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
 geändert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 112 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 112 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 113
+Art. 87 Abs. 5, 2.
 
 26.08.2020 01.01.2021
 
@@ -13961,7 +13855,7 @@ totalrevidiert
 
 A 2020, 1732, 2456
 
-Art. 113
+Art. 87 Abs. 5, 2.
 
 26.08.2020 01.01.2021
 
@@ -13969,101 +13863,109 @@ totalrevidiert
 
 A 2020, 1732, 2456
 
-Art. 114
+Art. 88
 
-26.08.2020 01.01.2021
+26.06.2019 01.01.2021
 
 aufgehoben
 
-A 2020, 1732, 2456
+A 2019, 1091, A 2020, 2029
 
-Art. 114
+Art. 88
 
-26.08.2020 01.01.2021
-
-aufgehoben
-
-A 2020, 1732, 2456
-
-Art. 115
-
-26.08.2020 01.01.2021
+26.06.2019 01.01.2021
 
 aufgehoben
 
-A 2020, 1732, 2456
+A 2019, 1091, A 2020, 2029
 
-Art. 115
+Art. 89
 
-26.08.2020 01.01.2021
+26.06.2019 01.01.2021
 
 aufgehoben
 
-A 2020, 1732, 2456
+A 2019, 1091, A 2020, 2029
 
-Art. 116 Abs. 1, 4.
+Art. 89
 
-26.06.2013 01.01.2014
+26.06.2019 01.01.2021
 
-geändert
+aufgehoben
 
-A 2013, 1095, 1536
+A 2019, 1091, A 2020, 2029
 
-Art. 116 Abs. 1, 4.
+Art. 90
 
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 116 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 116 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 118
-
-26.08.2020 01.01.2021
+28.05.2008 01.01.2009
 
 totalrevidiert
 
-A 2020, 1732, 2456
+A 2008, 1033, 1845
 
-Art. 118
+Art. 90
 
-26.08.2020 01.01.2021
+28.05.2008 01.01.2009
 
 totalrevidiert
 
-A 2020, 1732, 2456
+A 2008, 1033, 1845
 
-Art. 118a
+Art. 90 Abs. 1
 
-26.08.2020 01.01.2021
+26.06.2019 01.01.2021
 
-eingefügt
+geändert
 
-A 2020, 1732, 2456
+A 2019, 1091, A 2020, 2029
 
-Art. 118a
+Art. 90 Abs. 1
 
-26.08.2020 01.01.2021
+26.06.2019 01.01.2021
 
-eingefügt
+geändert
 
-A 2020, 1732, 2456
+A 2019, 1091, A 2020, 2029
+
+Art. 91 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 91 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 94
+
+26.06.2019 01.01.2021
+
+aufgehoben
+
+A 2019, 1091, A 2020, 2029
+
+Art. 94
+
+26.06.2019 01.01.2021
+
+aufgehoben
+
+A 2019, 1091, A 2020, 2029
+
+Art. 95
+
+26.06.2019 01.01.2021
+
+aufgehoben
+
+A 2019, 1091, A 2020, 2029
 
 148
 
@@ -14074,279 +13976,127 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Titel 5.2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Titel 5.2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 120
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 120
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 121 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 121 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 121 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 121 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 121 Abs. 4
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 121 Abs. 4
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 121 Abs. 6
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 121 Abs. 6
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 122 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 122 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 122 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 122 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 124 Abs. 2
+Art. 95
 
 26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 124 Abs. 2
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 125 Abs. 2
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 125 Abs. 2
-
-26.06.2019 01.01.2021
-
-geändert
-
-A 2019, 1091, A 2020, 2029
-
-Art. 125a
-
-26.06.2013 01.01.2014
-
-eingefügt
-
-A 2013, 1095, 1536
-
-Art. 125a
-
-26.06.2013 01.01.2014
-
-eingefügt
-
-A 2013, 1095, 1536
-
-Art. 126
-
-26.06.2013 01.01.2014
-
-totalrevidiert
-
-A 2013, 1095, 1536
-
-Art. 126
-
-26.06.2013 01.01.2014
-
-totalrevidiert
-
-A 2013, 1095, 1536
-
-Art. 127
-
-26.08.2020 01.01.2021
 
 aufgehoben
 
-A 2020, 1732, 2456
+A 2019, 1091, A 2020, 2029
 
-Art. 127
+Art. 97 Abs. 1, 2.
 
-26.08.2020 01.01.2021
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 97 Abs. 1, 2.
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 98 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 98 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 99
+
+26.06.2019 01.01.2021
 
 aufgehoben
 
-A 2020, 1732, 2456
+A 2019, 1091, A 2020, 2029
 
-Art. 128
+Art. 99
 
-26.08.2020 01.01.2021
+26.06.2019 01.01.2021
+
+aufgehoben
+
+A 2019, 1091, A 2020, 2029
+
+Art. 100
+
+26.06.2019 01.01.2021
+
+aufgehoben
+
+A 2019, 1091, A 2020, 2029
+
+Art. 100
+
+26.06.2019 01.01.2021
+
+aufgehoben
+
+A 2019, 1091, A 2020, 2029
+
+Art. 101 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 101 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 101 Abs. 2
+
+17.03.2010 01.01.2011
+
+aufgehoben
+
+A 2010, 501, 1348
+
+Art. 101 Abs. 2
+
+17.03.2010 01.01.2011
+
+aufgehoben
+
+A 2010, 501, 1348
+
+Art. 103
+
+17.03.2010 01.01.2011
 
 totalrevidiert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 128
+Art. 103
 
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
 totalrevidiert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 128a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 128a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 128b
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 128b
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 128c
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 128c
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 130 Abs. 1
+Art. 105 Abs. 3
 
 26.08.2020 01.01.2021
 
@@ -14354,7 +14104,7 @@ geändert
 
 A 2020, 1732, 2456
 
-Art. 130 Abs. 1
+Art. 105 Abs. 3
 
 26.08.2020 01.01.2021
 
@@ -14362,19 +14112,171 @@ geändert
 
 A 2020, 1732, 2456
 
-Art. 132
+Art. 106 Abs. 2
 
 26.08.2020 01.01.2021
 
-totalrevidiert
+geändert
 
 A 2020, 1732, 2456
 
-Art. 132
+Art. 106 Abs. 2
 
 26.08.2020 01.01.2021
 
+geändert
+
+A 2020, 1732, 2456
+
+Art. 107
+
+27.06.2007 01.01.2008
+
 totalrevidiert
+
+A 2007, 1134, 1580
+
+Art. 107
+
+27.06.2007 01.01.2008
+
+totalrevidiert
+
+A 2007, 1134, 1580
+
+Titel 3.5
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Titel 3.5
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 107a
+
+27.06.2007 01.01.2008
+
+eingefügt
+
+A 2007, 1134, 1580
+
+Art. 107a
+
+27.06.2007 01.01.2008
+
+eingefügt
+
+A 2007, 1134, 1580
+
+Art. 107a Abs. 1, 1.
+
+27.05.2015 01.01.2016
+
+geändert
+
+A 2015, 870, 1338
+
+Art. 107a Abs. 1, 1.
+
+27.05.2015 01.01.2016
+
+geändert
+
+A 2015, 870, 1338
+
+Art. 107a Abs. 1, 2.
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 107a Abs. 1, 2.
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 107a Abs. 1, 3.
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 107a Abs. 1, 3.
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 109
+
+27.06.2007 01.01.2008
+
+totalrevidiert
+
+A 2007, 1134, 1580
+
+Art. 109
+
+27.06.2007 01.01.2008
+
+totalrevidiert
+
+A 2007, 1134, 1580
+
+Art. 110
+
+27.06.2007 01.01.2008
+
+totalrevidiert
+
+A 2007, 1134, 1580
+
+Art. 110
+
+27.06.2007 01.01.2008
+
+totalrevidiert
+
+A 2007, 1134, 1580
+
+Art. 111 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 111 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 111 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
 
 A 2020, 1732, 2456
 
@@ -14387,7 +14289,47 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 133
+Art. 111 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 112 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 112 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 113
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 113
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 114
 
 26.08.2020 01.01.2021
 
@@ -14395,7 +14337,7 @@ aufgehoben
 
 A 2020, 1732, 2456
 
-Art. 133
+Art. 114
 
 26.08.2020 01.01.2021
 
@@ -14403,59 +14345,23 @@ aufgehoben
 
 A 2020, 1732, 2456
 
-Art. 139 Abs. 1, 5.
+Art. 115
 
-21.09.2005 01.01.2007
+26.08.2020 01.01.2021
 
-geändert
+aufgehoben
 
-A 2005, 1443, A 2006, 832, 1012,
-1217
+A 2020, 1732, 2456
 
-Art. 139 Abs. 1, 5.
+Art. 115
 
-21.09.2005 01.01.2007
+26.08.2020 01.01.2021
 
-geändert
+aufgehoben
 
-A 2005, 1443, A 2006, 832, 1012,
-1217
+A 2020, 1732, 2456
 
-Art. 142 Abs. 1, 3.
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 142 Abs. 1, 3.
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 142 Abs. 1, 5.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 142 Abs. 1, 5.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 144 Abs. 3
+Art. 116 Abs. 1, 4.
 
 26.06.2013 01.01.2014
 
@@ -14463,7 +14369,7 @@ geändert
 
 A 2013, 1095, 1536
 
-Art. 144 Abs. 3
+Art. 116 Abs. 1, 4.
 
 26.06.2013 01.01.2014
 
@@ -14471,183 +14377,221 @@ geändert
 
 A 2013, 1095, 1536
 
-Art. 146 Abs. 1, 4.
+Art. 116 Abs. 2
 
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 146 Abs. 1, 4.
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 geändert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 148 Abs. 1, 4a. 12.04.2017 01.08.2017
+Art. 116 Abs. 2
 
-eingefügt
-
-A 2017, 588, 1263
-
-Art. 148 Abs. 1, 4a. 12.04.2017 01.08.2017
-
-eingefügt
-
-A 2017, 588, 1263
-
-Art. 150 Abs. 3
-
-21.09.2005 01.01.2007
+26.08.2020 01.01.2021
 
 geändert
 
-A 2005, 1443, A 2006, 832, 1012,
-1217
+A 2020, 1732, 2456
 
-Art. 150 Abs. 3
+Art. 118
 
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 151 Abs. 1
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 151 Abs. 1
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 156
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 totalrevidiert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 156
+Art. 118
 
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 157
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 totalrevidiert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 157
+Art. 118a
 
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 157a
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 eingefügt
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 157a
+Art. 118a
 
-17.03.2010 01.01.2011
-
-eingefügt
-
-A 2010, 501, 1348
-
-Art. 157b
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 eingefügt
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 157b
+Titel 5.2
 
-17.03.2010 01.01.2011
-
-eingefügt
-
-A 2010, 501, 1348
-
-Art. 164
-
-21.09.2005 01.01.2007
-
-totalrevidiert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 164
-
-21.09.2005 01.01.2007
-
-totalrevidiert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 164 Abs. 1, 1.
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 164 Abs. 1, 1.
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 164 Abs. 1, 2.
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 geändert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 164 Abs. 1, 2.
+Titel 5.2
 
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 geändert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
+
+Art. 120
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 120
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 121 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 121 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 121 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 121 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 121 Abs. 4
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 121 Abs. 4
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 121 Abs. 6
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 121 Abs. 6
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 122 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 122 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 122 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 122 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 124 Abs. 2
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 124 Abs. 2
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 125 Abs. 2
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 125 Abs. 2
+
+26.06.2019 01.01.2021
+
+geändert
+
+A 2019, 1091, A 2020, 2029
+
+Art. 125a
+
+26.06.2013 01.01.2014
+
+eingefügt
+
+A 2013, 1095, 1536
 
 150
 
@@ -14658,7 +14602,31 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 164 Abs. 3
+Art. 125a
+
+26.06.2013 01.01.2014
+
+eingefügt
+
+A 2013, 1095, 1536
+
+Art. 126
+
+26.06.2013 01.01.2014
+
+totalrevidiert
+
+A 2013, 1095, 1536
+
+Art. 126
+
+26.06.2013 01.01.2014
+
+totalrevidiert
+
+A 2013, 1095, 1536
+
+Art. 127
 
 26.08.2020 01.01.2021
 
@@ -14666,7 +14634,7 @@ aufgehoben
 
 A 2020, 1732, 2456
 
-Art. 164 Abs. 3
+Art. 127
 
 26.08.2020 01.01.2021
 
@@ -14674,293 +14642,244 @@ aufgehoben
 
 A 2020, 1732, 2456
 
-Art. 165
+Art. 128
 
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
-aufgehoben
+totalrevidiert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 165
+Art. 128
 
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
-aufgehoben
+totalrevidiert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 166
+Art. 128a
 
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 166
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 168
-
-27.05.2015 01.01.2016
-
-aufgehoben
-
-A 2015, 872, 1338
-
-Art. 168
-
-27.05.2015 01.01.2016
-
-aufgehoben
-
-A 2015, 872, 1338
-
-Art. 169 Abs. 2, 4.
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 169 Abs. 2, 4.
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 169 Abs. 2, 6.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 169 Abs. 2, 6.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 170 Abs. 4
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 170 Abs. 4
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 171 Abs. 3, 5.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 171 Abs. 3, 5.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 171 Abs. 3, 6.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 171 Abs. 3, 6.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 171 Abs. 3, 7.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 171 Abs. 3, 7.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 171 Abs. 3, 8.
-
-25.10.2017 01.02.2018
-
-geändert
-
-A 2017, 1816; A 2018, 134
-
-Art. 171 Abs. 3, 8.
-
-25.10.2017 01.02.2018
-
-geändert
-
-A 2017, 1816; A 2018, 134
-
-Art. 171 Abs. 3, 9.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 171 Abs. 3, 9.
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 172
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 172
-
-17.03.2010 01.01.2011
-
-aufgehoben
-
-A 2010, 501, 1348
-
-Art. 174 Abs. 1
-
-12.06.2002 01.09.2002
-
-geändert
-
-A 2002, 971, 1311
-
-Art. 174 Abs. 1
-
-12.06.2002 01.09.2002
-
-geändert
-
-A 2002, 971, 1311
-
-Art. 174 Abs. 2
-
-12.06.2002 01.09.2002
-
-geändert
-
-A 2002, 971, 1311
-
-Art. 174 Abs. 2
-
-12.06.2002 01.09.2002
-
-geändert
-
-A 2002, 971, 1311
-
-Art. 179a
-
-12.06.2002 01.09.2002
+26.08.2020 01.01.2021
 
 eingefügt
 
-A 2002, 971, 1311
+A 2020, 1732, 2456
 
-Art. 179a
+Art. 128a
 
-12.06.2002 01.09.2002
+26.08.2020 01.01.2021
 
 eingefügt
 
-A 2002, 971, 1311
+A 2020, 1732, 2456
 
-Art. 179a Abs. 2
+Art. 128b
 
-27.06.2007 01.01.2008
+26.08.2020 01.01.2021
 
-geändert
+eingefügt
 
-A 2007, 1134, 1580
+A 2020, 1732, 2456
 
-Art. 179a Abs. 2
+Art. 128b
 
-27.06.2007 01.01.2008
+26.08.2020 01.01.2021
 
-geändert
+eingefügt
 
-A 2007, 1134, 1580
+A 2020, 1732, 2456
 
-Art. 179a Abs. 3
+Art. 128c
 
-27.06.2007 01.01.2008
+26.08.2020 01.01.2021
 
-geändert
+eingefügt
 
-A 2007, 1134, 1580
+A 2020, 1732, 2456
 
-Art. 179a Abs. 3
+Art. 128c
 
-27.06.2007 01.01.2008
+26.08.2020 01.01.2021
 
-geändert
+eingefügt
 
-A 2007, 1134, 1580
+A 2020, 1732, 2456
 
-Art. 179a Abs. 4
+Art. 130 Abs. 1
 
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 179a Abs. 4
-
-27.06.2007 01.01.2008
+26.08.2020 01.01.2021
 
 geändert
 
-A 2007, 1134, 1580
+A 2020, 1732, 2456
+
+Art. 130 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 132
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 132
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 133
+
+26.08.2020 01.01.2021
+
+aufgehoben
+
+A 2020, 1732, 2456
+
+Art. 133
+
+26.08.2020 01.01.2021
+
+aufgehoben
+
+A 2020, 1732, 2456
+
+Art. 139 Abs. 1, 5.
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 139 Abs. 1, 5.
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 142 Abs. 1, 3.
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 142 Abs. 1, 3.
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 142 Abs. 1, 5.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 142 Abs. 1, 5.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 144 Abs. 3
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 144 Abs. 3
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 146 Abs. 1, 4.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 146 Abs. 1, 4.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 148 Abs. 1, 4a.
+
+12.04.2017 01.08.2017
+
+eingefügt
+
+A 2017, 588, 1263
+
+Art. 148 Abs. 1, 4a.
+
+12.04.2017 01.08.2017
+
+eingefügt
+
+A 2017, 588, 1263
+
+Art. 150 Abs. 3
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 150 Abs. 3
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 151 Abs. 1
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
 
 151
 
@@ -14971,87 +14890,130 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 179a Abs. 5
+Art. 151 Abs. 1
 
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 179a Abs. 5
-
-27.06.2007 01.01.2008
+21.09.2005 01.01.2007
 
 geändert
 
-A 2007, 1134, 1580
+A 2005, 1443, A 2006, 832, 1012,
+1217
 
-Art. 179a Abs. 6
+Art. 156
 
-27.06.2007 01.01.2008
+17.03.2010 01.01.2011
+
+totalrevidiert
+
+A 2010, 501, 1348
+
+Art. 156
+
+17.03.2010 01.01.2011
+
+totalrevidiert
+
+A 2010, 501, 1348
+
+Art. 157
+
+17.03.2010 01.01.2011
+
+totalrevidiert
+
+A 2010, 501, 1348
+
+Art. 157
+
+17.03.2010 01.01.2011
+
+totalrevidiert
+
+A 2010, 501, 1348
+
+Art. 157a
+
+17.03.2010 01.01.2011
+
+eingefügt
+
+A 2010, 501, 1348
+
+Art. 157a
+
+17.03.2010 01.01.2011
+
+eingefügt
+
+A 2010, 501, 1348
+
+Art. 157b
+
+17.03.2010 01.01.2011
+
+eingefügt
+
+A 2010, 501, 1348
+
+Art. 157b
+
+17.03.2010 01.01.2011
+
+eingefügt
+
+A 2010, 501, 1348
+
+Art. 164
+
+21.09.2005 01.01.2007
+
+totalrevidiert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 164
+
+21.09.2005 01.01.2007
+
+totalrevidiert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 164 Abs. 1, 1.
+
+17.03.2010 01.01.2011
+
+aufgehoben
+
+A 2010, 501, 1348
+
+Art. 164 Abs. 1, 1.
+
+17.03.2010 01.01.2011
+
+aufgehoben
+
+A 2010, 501, 1348
+
+Art. 164 Abs. 1, 2.
+
+17.03.2010 01.01.2011
 
 geändert
 
-A 2007, 1134, 1580
+A 2010, 501, 1348
 
-Art. 179a Abs. 6
+Art. 164 Abs. 1, 2.
 
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 179a Abs. 7
-
-17.12.2008 01.05.2009
+17.03.2010 01.01.2011
 
 geändert
 
-A 2008, 2545, A 2009, 355
+A 2010, 501, 1348
 
-Art. 179a Abs. 7
-
-17.12.2008 01.05.2009
-
-geändert
-
-A 2008, 2545, A 2009, 355
-
-Art. 179a Abs. 8
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 179a Abs. 8
-
-27.06.2007 01.01.2008
-
-geändert
-
-A 2007, 1134, 1580
-
-Art. 184 Abs. 4
-
-09.06.2010 01.01.2011
-
-geändert
-
-A 2010, 1031, 1575
-
-Art. 184 Abs. 4
-
-09.06.2010 01.01.2011
-
-geändert
-
-A 2010, 1031, 1575
-
-Art. 185
+Art. 164 Abs. 3
 
 26.08.2020 01.01.2021
 
@@ -15059,7 +15021,7 @@ aufgehoben
 
 A 2020, 1732, 2456
 
-Art. 185
+Art. 164 Abs. 3
 
 26.08.2020 01.01.2021
 
@@ -15067,213 +15029,157 @@ aufgehoben
 
 A 2020, 1732, 2456
 
-Art. 192 Abs. 1
+Art. 165
 
-26.06.2019 01.01.2021
+17.03.2010 01.01.2011
 
-geändert
+aufgehoben
 
-A 2019, 1091, A 2020, 2029
+A 2010, 501, 1348
 
-Art. 192 Abs. 1
+Art. 165
 
-26.06.2019 01.01.2021
+17.03.2010 01.01.2011
 
-geändert
+aufgehoben
 
-A 2019, 1091, A 2020, 2029
+A 2010, 501, 1348
 
-Art. 192 Abs. 2
+Art. 166
 
-26.06.2019 01.01.2021
+17.03.2010 01.01.2011
 
-geändert
+aufgehoben
 
-A 2019, 1091, A 2020, 2029
+A 2010, 501, 1348
 
-Art. 192 Abs. 2
+Art. 166
 
-26.06.2019 01.01.2021
+17.03.2010 01.01.2011
 
-geändert
+aufgehoben
 
-A 2019, 1091, A 2020, 2029
+A 2010, 501, 1348
 
-Art. 193 Abs. 2
+Art. 168
 
-26.08.2020 01.01.2021
+27.05.2015 01.01.2016
 
-geändert
+aufgehoben
 
-A 2020, 1732, 2456
+A 2015, 872, 1338
 
-Art. 193 Abs. 2
+Art. 168
 
-26.08.2020 01.01.2021
+27.05.2015 01.01.2016
 
-geändert
+aufgehoben
 
-A 2020, 1732, 2456
+A 2015, 872, 1338
 
-Art. 193 Abs. 3
+Art. 169 Abs. 2, 4.
 
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
-geändert
+aufgehoben
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 193 Abs. 3
+Art. 169 Abs. 2, 4.
 
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
-geändert
+aufgehoben
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 195
+Art. 169 Abs. 2, 6.
 
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 195
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 195a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 195a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 198 Abs. 1, 4.
-
-28.05.2008 01.01.2009
+17.03.2010 01.01.2011
 
 geändert
 
-A 2008, 1033, 1845
+A 2010, 501, 1348
 
-Art. 198 Abs. 1, 4.
+Art. 169 Abs. 2, 6.
 
-28.05.2008 01.01.2009
-
-geändert
-
-A 2008, 1033, 1845
-
-Art. 198 Abs. 1, 5.
-
-26.06.2013 01.01.2014
+17.03.2010 01.01.2011
 
 geändert
 
-A 2013, 1095, 1536
+A 2010, 501, 1348
 
-Art. 198 Abs. 1, 5.
+Art. 170 Abs. 4
 
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 202 Abs. 3
-
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
 geändert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 202 Abs. 3
+Art. 170 Abs. 4
 
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 209a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 209a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 209b
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 209b
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 210
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 210
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 211 Abs. 3
-
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
 geändert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 211 Abs. 3
+Art. 171 Abs. 3, 5.
 
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
 geändert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
+
+Art. 171 Abs. 3, 5.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 171 Abs. 3, 6.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 171 Abs. 3, 6.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 171 Abs. 3, 7.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 171 Abs. 3, 7.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 171 Abs. 3, 8.
+
+25.10.2017 01.02.2018
+
+geändert
+
+A 2017, 1816; A 2018, 134
 
 152
 
@@ -15284,39 +15190,223 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 225
+Art. 171 Abs. 3, 8.
 
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 225
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 225 Abs. 1
-
-26.08.2020 01.01.2021
+25.10.2017 01.02.2018
 
 geändert
 
-A 2020, 1732, 2456
+A 2017, 1816; A 2018, 134
 
-Art. 225 Abs. 1
+Art. 171 Abs. 3, 9.
 
-26.08.2020 01.01.2021
+17.03.2010 01.01.2011
 
 geändert
 
-A 2020, 1732, 2456
+A 2010, 501, 1348
 
-Art. 226
+Art. 171 Abs. 3, 9.
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 172
+
+17.03.2010 01.01.2011
+
+aufgehoben
+
+A 2010, 501, 1348
+
+Art. 172
+
+17.03.2010 01.01.2011
+
+aufgehoben
+
+A 2010, 501, 1348
+
+Art. 174 Abs. 1
+
+12.06.2002 01.09.2002
+
+geändert
+
+A 2002, 971, 1311
+
+Art. 174 Abs. 1
+
+12.06.2002 01.09.2002
+
+geändert
+
+A 2002, 971, 1311
+
+Art. 174 Abs. 2
+
+12.06.2002 01.09.2002
+
+geändert
+
+A 2002, 971, 1311
+
+Art. 174 Abs. 2
+
+12.06.2002 01.09.2002
+
+geändert
+
+A 2002, 971, 1311
+
+Art. 179a
+
+12.06.2002 01.09.2002
+
+eingefügt
+
+A 2002, 971, 1311
+
+Art. 179a
+
+12.06.2002 01.09.2002
+
+eingefügt
+
+A 2002, 971, 1311
+
+Art. 179a Abs. 2
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 2
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 3
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 3
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 4
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 4
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 5
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 5
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 6
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 6
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 7
+
+17.12.2008 01.05.2009
+
+geändert
+
+A 2008, 2545, A 2009, 355
+
+Art. 179a Abs. 7
+
+17.12.2008 01.05.2009
+
+geändert
+
+A 2008, 2545, A 2009, 355
+
+Art. 179a Abs. 8
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 179a Abs. 8
+
+27.06.2007 01.01.2008
+
+geändert
+
+A 2007, 1134, 1580
+
+Art. 184 Abs. 4
+
+09.06.2010 01.01.2011
+
+geändert
+
+A 2010, 1031, 1575
+
+Art. 184 Abs. 4
+
+09.06.2010 01.01.2011
+
+geändert
+
+A 2010, 1031, 1575
+
+Art. 185
 
 26.08.2020 01.01.2021
 
@@ -15324,7 +15414,7 @@ aufgehoben
 
 A 2020, 1732, 2456
 
-Art. 226
+Art. 185
 
 26.08.2020 01.01.2021
 
@@ -15332,259 +15422,75 @@ aufgehoben
 
 A 2020, 1732, 2456
 
-Art. 227 Abs. 1
+Art. 192 Abs. 1
 
-28.05.2008 01.01.2009
-
-geändert
-
-A 2008, 1033, 1845
-
-Art. 227 Abs. 1
-
-28.05.2008 01.01.2009
+26.06.2019 01.01.2021
 
 geändert
 
-A 2008, 1033, 1845
+A 2019, 1091, A 2020, 2029
 
-Art. 227a
+Art. 192 Abs. 1
 
-17.03.2010 01.01.2011
-
-eingefügt
-
-A 2010, 501, 1348
-
-Art. 227a
-
-17.03.2010 01.01.2011
-
-eingefügt
-
-A 2010, 501, 1348
-
-Art. 231 Abs. 4
-
-26.06.2013 01.01.2014
+26.06.2019 01.01.2021
 
 geändert
 
-A 2013, 1095, 1536
+A 2019, 1091, A 2020, 2029
 
-Art. 231 Abs. 4
+Art. 192 Abs. 2
 
-26.06.2013 01.01.2014
-
-geändert
-
-A 2013, 1095, 1536
-
-Art. 234 Abs. 2
-
-14.12.2011 01.01.2013
+26.06.2019 01.01.2021
 
 geändert
 
-A 2011, 1743; A 2012, 558
+A 2019, 1091, A 2020, 2029
 
-Art. 234 Abs. 2
+Art. 192 Abs. 2
 
-14.12.2011 01.01.2013
+26.06.2019 01.01.2021
 
 geändert
 
-A 2011, 1743; A 2012, 558
+A 2019, 1091, A 2020, 2029
 
-Art. 235
+Art. 193 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 193 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 193 Abs. 3
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 193 Abs. 3
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 195
 
 26.08.2020 01.01.2021
 
 totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 235
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 235a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 235a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 236
-
-26.08.2020 01.01.2021
-
-Titel geändert
-
-A 2020, 1732, 2456
-
-Art. 236
-
-26.08.2020 01.01.2021
-
-Titel geändert
-
-A 2020, 1732, 2456
-
-Art. 236 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 236 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 236 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 236 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 236a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 236a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 237
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 237
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 237a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 237a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 238
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 238
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 241
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 241
-
-26.08.2020 01.01.2021
-
-totalrevidiert
-
-A 2020, 1732, 2456
-
-Art. 241a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 241a
-
-26.08.2020 01.01.2021
-
-eingefügt
-
-A 2020, 1732, 2456
-
-Art. 242 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 242 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
 
 A 2020, 1732, 2456
 
@@ -15597,41 +15503,31 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
-Art. 242 Abs. 2
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 242 Abs. 2
-
-21.09.2005 01.01.2007
-
-geändert
-
-A 2005, 1443, A 2006, 832, 1012,
-1217
-
-Art. 242 Abs. 3
+Art. 195
 
 26.08.2020 01.01.2021
 
-geändert
+totalrevidiert
 
 A 2020, 1732, 2456
 
-Art. 242 Abs. 3
+Art. 195a
 
 26.08.2020 01.01.2021
 
-geändert
+eingefügt
 
 A 2020, 1732, 2456
 
-Art. 242 Abs. 4
+Art. 195a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 198 Abs. 1, 4.
 
 28.05.2008 01.01.2009
 
@@ -15639,7 +15535,7 @@ geändert
 
 A 2008, 1033, 1845
 
-Art. 242 Abs. 4
+Art. 198 Abs. 1, 4.
 
 28.05.2008 01.01.2009
 
@@ -15647,7 +15543,23 @@ geändert
 
 A 2008, 1033, 1845
 
-Art. 242 Abs. 5
+Art. 198 Abs. 1, 5.
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 198 Abs. 1, 5.
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 202 Abs. 3
 
 26.08.2020 01.01.2021
 
@@ -15655,7 +15567,7 @@ geändert
 
 A 2020, 1732, 2456
 
-Art. 242 Abs. 5
+Art. 202 Abs. 3
 
 26.08.2020 01.01.2021
 
@@ -15663,39 +15575,7 @@ geändert
 
 A 2020, 1732, 2456
 
-Art. 242 Abs. 6
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 242 Abs. 6
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 242 Abs. 7
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 242 Abs. 7
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 246a
+Art. 209a
 
 26.08.2020 01.01.2021
 
@@ -15703,7 +15583,7 @@ eingefügt
 
 A 2020, 1732, 2456
 
-Art. 246a
+Art. 209a
 
 26.08.2020 01.01.2021
 
@@ -15711,7 +15591,7 @@ eingefügt
 
 A 2020, 1732, 2456
 
-Art. 246b
+Art. 209b
 
 26.08.2020 01.01.2021
 
@@ -15719,7 +15599,7 @@ eingefügt
 
 A 2020, 1732, 2456
 
-Art. 246b
+Art. 209b
 
 26.08.2020 01.01.2021
 
@@ -15727,135 +15607,103 @@ eingefügt
 
 A 2020, 1732, 2456
 
-Art. 246c
+Art. 210
 
 26.08.2020 01.01.2021
 
-eingefügt
+totalrevidiert
 
 A 2020, 1732, 2456
 
-Art. 246c
+Art. 210
 
 26.08.2020 01.01.2021
 
-eingefügt
+totalrevidiert
 
 A 2020, 1732, 2456
 
-Art. 248 Abs. 3
+Art. 211 Abs. 3
 
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 248 Abs. 3
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 geändert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 248 Abs. 4
+Art. 211 Abs. 3
 
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 248 Abs. 4
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 geändert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 250 Abs. 3
-
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 250 Abs. 3
+Art. 225
 
 17.03.2010 01.01.2011
 
-geändert
+totalrevidiert
 
 A 2010, 501, 1348
 
-Art. 251 Abs. 1
+Art. 225
 
 17.03.2010 01.01.2011
 
-geändert
+totalrevidiert
 
 A 2010, 501, 1348
 
-Art. 251 Abs. 1
+Art. 225 Abs. 1
 
-17.03.2010 01.01.2011
-
-geändert
-
-A 2010, 501, 1348
-
-Art. 251 Abs. 4
-
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 geändert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 251 Abs. 4
+Art. 225 Abs. 1
 
-17.03.2010 01.01.2011
+26.08.2020 01.01.2021
 
 geändert
 
-A 2010, 501, 1348
+A 2020, 1732, 2456
 
-Art. 252
+Art. 226
+
+26.08.2020 01.01.2021
+
+aufgehoben
+
+A 2020, 1732, 2456
+
+Art. 226
+
+26.08.2020 01.01.2021
+
+aufgehoben
+
+A 2020, 1732, 2456
+
+Art. 227 Abs. 1
 
 28.05.2008 01.01.2009
 
-totalrevidiert
+geändert
 
 A 2008, 1033, 1845
 
-Art. 252
+Art. 227 Abs. 1
 
 28.05.2008 01.01.2009
 
-totalrevidiert
+geändert
 
 A 2008, 1033, 1845
 
-Art. 253
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 253
-
-17.03.2010 01.01.2011
-
-totalrevidiert
-
-A 2010, 501, 1348
-
-Art. 253a
+Art. 227a
 
 17.03.2010 01.01.2011
 
@@ -15863,7 +15711,7 @@ eingefügt
 
 A 2010, 501, 1348
 
-Art. 253a
+Art. 227a
 
 17.03.2010 01.01.2011
 
@@ -15871,23 +15719,87 @@ eingefügt
 
 A 2010, 501, 1348
 
-Art. 254 Abs. 1
+Art. 231 Abs. 4
 
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 254 Abs. 1
-
-26.08.2020 01.01.2021
+26.06.2013 01.01.2014
 
 geändert
 
+A 2013, 1095, 1536
+
+Art. 231 Abs. 4
+
+26.06.2013 01.01.2014
+
+geändert
+
+A 2013, 1095, 1536
+
+Art. 234 Abs. 2
+
+14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 234 Abs. 2
+
+14.12.2011 01.01.2013
+
+geändert
+
+A 2011, 1743; A 2012, 558
+
+Art. 235
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
 A 2020, 1732, 2456
 
-Art. 254 Abs. 2
+Art. 235
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 235a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 235a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 236
+
+26.08.2020 01.01.2021
+
+Titel geändert
+
+A 2020, 1732, 2456
+
+Art. 236
+
+26.08.2020 01.01.2021
+
+Titel geändert
+
+A 2020, 1732, 2456
+
+Art. 236 Abs. 1
 
 26.08.2020 01.01.2021
 
@@ -15904,6 +15816,449 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
+Art. 236 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 236 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 236 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 236a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 236a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 237
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 237
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 237a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 237a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 238
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 238
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 241
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 241
+
+26.08.2020 01.01.2021
+
+totalrevidiert
+
+A 2020, 1732, 2456
+
+Art. 241a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 241a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 2
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 242 Abs. 2
+
+21.09.2005 01.01.2007
+
+geändert
+
+A 2005, 1443, A 2006, 832, 1012,
+1217
+
+Art. 242 Abs. 3
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 3
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 4
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 242 Abs. 4
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 242 Abs. 5
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 5
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 6
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 6
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 7
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 242 Abs. 7
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 246a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 246a
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 246b
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 246b
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 246c
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 246c
+
+26.08.2020 01.01.2021
+
+eingefügt
+
+A 2020, 1732, 2456
+
+Art. 248 Abs. 3
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 248 Abs. 3
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+155
+
+521.1
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+Art. 248 Abs. 4
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 248 Abs. 4
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 250 Abs. 3
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 250 Abs. 3
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 251 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 251 Abs. 1
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 251 Abs. 4
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 251 Abs. 4
+
+17.03.2010 01.01.2011
+
+geändert
+
+A 2010, 501, 1348
+
+Art. 252
+
+28.05.2008 01.01.2009
+
+totalrevidiert
+
+A 2008, 1033, 1845
+
+Art. 252
+
+28.05.2008 01.01.2009
+
+totalrevidiert
+
+A 2008, 1033, 1845
+
+Art. 253
+
+17.03.2010 01.01.2011
+
+totalrevidiert
+
+A 2010, 501, 1348
+
+Art. 253
+
+17.03.2010 01.01.2011
+
+totalrevidiert
+
+A 2010, 501, 1348
+
+Art. 253a
+
+17.03.2010 01.01.2011
+
+eingefügt
+
+A 2010, 501, 1348
+
+Art. 253a
+
+17.03.2010 01.01.2011
+
+eingefügt
+
+A 2010, 501, 1348
+
+Art. 254 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 254 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 254 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
 Art. 254 Abs. 2
 
 26.08.2020 01.01.2021
@@ -16072,143 +16427,7 @@ aufgehoben
 
 A 2008, 1033, 1845
 
-Art. 264
-
-28.05.2008 01.01.2009
-
-aufgehoben
-
-A 2008, 1033, 1845
-
-Art. 264
-
-28.05.2008 01.01.2009
-
-aufgehoben
-
-A 2008, 1033, 1845
-
-Art. 265
-
-28.05.2008 01.01.2009
-
-aufgehoben
-
-A 2008, 1033, 1845
-
-Art. 265
-
-28.05.2008 01.01.2009
-
-aufgehoben
-
-A 2008, 1033, 1845
-
-Art. 266
-
-28.05.2008 01.01.2009
-
-aufgehoben
-
-A 2008, 1033, 1845
-
-Art. 266
-
-28.05.2008 01.01.2009
-
-aufgehoben
-
-A 2008, 1033, 1845
-
-Titel 9.2.3
-
-28.05.2008 01.01.2009
-
-geändert
-
-A 2008, 1033, 1845
-
-Titel 9.2.3
-
-28.05.2008 01.01.2009
-
-geändert
-
-A 2008, 1033, 1845
-
-Art. 267
-
-28.05.2008 01.01.2009
-
-totalrevidiert
-
-A 2008, 1033, 1845
-
-Art. 267
-
-28.05.2008 01.01.2009
-
-totalrevidiert
-
-A 2008, 1033, 1845
-
-Art. 268 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 268 Abs. 2
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 268 Abs. 3
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 268 Abs. 3
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 268 Abs. 4
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 268 Abs. 4
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-Art. 270 Abs. 1
-
-26.08.2020 01.01.2021
-
-geändert
-
-A 2020, 1732, 2456
-
-155
+156
 
 521.1
 Element
@@ -16217,6 +16436,142 @@ Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
+Art. 264
+
+28.05.2008 01.01.2009
+
+aufgehoben
+
+A 2008, 1033, 1845
+
+Art. 264
+
+28.05.2008 01.01.2009
+
+aufgehoben
+
+A 2008, 1033, 1845
+
+Art. 265
+
+28.05.2008 01.01.2009
+
+aufgehoben
+
+A 2008, 1033, 1845
+
+Art. 265
+
+28.05.2008 01.01.2009
+
+aufgehoben
+
+A 2008, 1033, 1845
+
+Art. 266
+
+28.05.2008 01.01.2009
+
+aufgehoben
+
+A 2008, 1033, 1845
+
+Art. 266
+
+28.05.2008 01.01.2009
+
+aufgehoben
+
+A 2008, 1033, 1845
+
+Titel 9.2.3
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Titel 9.2.3
+
+28.05.2008 01.01.2009
+
+geändert
+
+A 2008, 1033, 1845
+
+Art. 267
+
+28.05.2008 01.01.2009
+
+totalrevidiert
+
+A 2008, 1033, 1845
+
+Art. 267
+
+28.05.2008 01.01.2009
+
+totalrevidiert
+
+A 2008, 1033, 1845
+
+Art. 268 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 268 Abs. 2
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 268 Abs. 3
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 268 Abs. 3
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 268 Abs. 4
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 268 Abs. 4
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
+Art. 270 Abs. 1
+
+26.08.2020 01.01.2021
+
+geändert
+
+A 2020, 1732, 2456
+
 Art. 270 Abs. 1
 
 26.08.2020 01.01.2021
@@ -16381,16 +16736,47 @@ Anhang 1
 
 Inhalt geändert A 2010, 501, 1348
 
-156
+157
+
+521.1
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Anhang 1
+
+13.12.2022 01.01.2023
+
+158
+
+Fundstelle
+
+Inhalt geändert 2022-036
 
 Anhang 521.1
 
-Steuertarif für die einfache Steuer (Art. 40 Abs. 1)1
+Steuergesetz, StG
+
+Steuertarif für die einfache Steuer (Art. 40 Abs. 1)
 Steuerbares
 Einkommen
 
-bis 10'900
-11'000
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
+Steuerbares
+Einkommen
+
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
+bis 11'200
 11'500
 12'000
 12'500
@@ -16422,85 +16808,76 @@ bis 10'900
 25'500
 26'000
 26'500
-
-Alleinstehende
-Einfache Steuer
-
-0.00
-0.50
-3.00
-5.50
-8.00
-10.50
-15.00
-20.00
-25.60
-31.60
-38.00
-45.00
-52.20
-60.20
-68.20
-77.20
-86.20
-96.00
-106.00
-116.60
-127.60
-139.00
-151.00
-163.20
-176.20
-189.20
-203.20
-217.20
-231.20
-245.20
-259.20
-273.20
-287.20
-
-Verheiratete
-Einfache Steuer
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.95
-3.70
-6.50
-8.40
-11.15
-13.90
-16.65
-18.60
-22.25
-27.80
-31.65
-37.15
-43.00
-
-Steuerbares
-Einkommen
-
 27'000
+
+0.00
+1.50
+4.00
+6.50
+9.00
+11.50
+16.50
+21.50
+27.30
+33.30
+39.90
+46.90
+54.30
+62.30
+70.50
+79.50
+88.50
+98.50
+108.50
+119.30
+130.30
+141.90
+153.90
+166.30
+179.30
+192.50
+206.50
+220.50
+234.50
+248.50
+262.50
+276.50
+290.50
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+1.40
+3.90
+6.40
+8.90
+11.40
+13.90
+16.40
+18.90
+21.55
+26.55
+31.55
+36.55
+41.55
+
 27'500
 28'000
 28'500
@@ -16533,88 +16910,98 @@ Einkommen
 42'000
 42'500
 43'000
+43'500
+
+304.50
+318.50
+332.50
+346.50
+360.50
+374.50
+388.50
+402.50
+416.80
+431.30
+445.80
+460.30
+474.80
+489.30
+503.80
+518.30
+532.80
+547.30
+561.80
+576.30
+590.80
+605.30
+619.80
+634.30
+648.80
+663.30
+677.80
+692.30
+706.80
+721.30
+735.80
+750.30
+764.80
+
+47.50
+53.50
+59.50
+65.50
+72.40
+79.40
+86.40
+93.40
+101.25
+109.25
+117.25
+125.25
+134.05
+143.05
+152.05
+161.05
+170.75
+180.75
+190.75
+200.75
+211.35
+222.35
+233.35
+244.35
+255.90
+267.90
+279.90
+291.90
+304.40
+317.40
+330.40
+343.40
+356.85
+
+Anhang 521.1
+
+Steuergesetz, StG
+
+Steuerbares
+Einkommen
 
 Alleinstehende
 Einfache Steuer
 
-301.20
-315.20
-329.20
-343.20
-357.20
-371.20
-385.20
-399.20
-413.60
-428.10
-442.60
-457.10
-471.60
-486.10
-500.60
-515.10
-529.60
-544.10
-558.60
-573.10
-587.60
-602.10
-616.60
-631.10
-645.60
-660.10
-674.60
-689.10
-703.60
-718.10
-732.60
-747.10
-761.60
+Verheiratete
+Einfache Steuer
+
+Steuerbares
+Einkommen
+
+Alleinstehende
+Einfache Steuer
 
 Verheiratete
 Einfache Steuer
 
-47.65
-54.25
-60.80
-67.75
-73.25
-80.90
-88.50
-94.10
-102.85
-111.55
-117.95
-126.65
-136.45
-146.20
-153.45
-163.25
-174.05
-182.15
-193.00
-203.80
-215.70
-224.65
-236.55
-248.40
-258.15
-271.10
-284.05
-293.90
-307.60
-321.65
-335.65
-346.30
-361.05
-
-1
-
-521.1 Anhang
-Steuerbares
-Einkommen
-
-43'500
 44'000
 44'500
 45'000
@@ -16650,95 +17037,82 @@ Einkommen
 60'000
 60'500
 61'000
-
-2
-
-Alleinstehende
-Einfache Steuer
-
-776.10
-790.60
-805.10
-819.60
-834.10
-848.60
-863.10
-877.70
-892.70
-907.70
-922.70
-937.70
-952.70
-967.70
-982.70
-997.70
-1'012.70
-1'027.70
-1'042.70
-1'057.70
-1'072.70
-1'087.70
-1'102.70
-1'117.70
-1'132.70
-1'147.70
-1'162.70
-1'177.70
-1'192.70
-1'207.70
-1'222.70
-1'237.70
-1'252.70
-1'267.70
-1'282.70
-1'297.70
-
-Steuergesetz, StG
-
-Verheiratete
-Einfache Steuer
-
-376.15
-387.65
-402.75
-417.80
-429.35
-444.40
-459.45
-474.45
-486.15
-501.15
-516.10
-527.85
-542.85
-557.80
-569.60
-584.55
-599.45
-614.40
-626.30
-641.20
-656.05
-668.05
-682.90
-697.80
-712.60
-724.65
-739.50
-754.70
-767.15
-782.55
-797.90
-810.40
-825.75
-841.10
-856.45
-869.00
-
-Steuerbares
-Einkommen
-
 61'500
+
+779.30
+793.80
+808.30
+822.80
+837.30
+851.80
+866.30
+880.80
+895.30
+910.30
+925.30
+940.30
+955.30
+970.30
+985.30
+1'000.30
+1'015.30
+1'030.30
+1'045.30
+1'060.30
+1'075.30
+1'090.30
+1'105.30
+1'120.30
+1'135.30
+1'150.30
+1'165.30
+1'180.30
+1'195.30
+1'210.30
+1'225.30
+1'240.30
+1'255.30
+1'270.30
+1'285.30
+1'300.30
+
+370.85
+384.85
+398.85
+412.85
+426.85
+440.85
+454.85
+468.85
+482.85
+496.85
+510.85
+524.85
+538.85
+552.85
+566.85
+580.85
+594.85
+608.85
+622.85
+636.85
+650.85
+664.85
+678.85
+692.85
+706.85
+720.85
+734.85
+748.85
+763.10
+777.60
+792.10
+806.60
+821.10
+835.60
+850.10
+864.60
+
 62'000
 62'500
 63'000
@@ -16774,86 +17148,81 @@ Einkommen
 78'000
 78'500
 79'000
+79'500
 
-Alleinstehende
-Einfache Steuer
+1'315.30
+1'330.30
+1'345.30
+1'360.30
+1'375.30
+1'390.30
+1'405.30
+1'420.30
+1'435.30
+1'450.30
+1'465.30
+1'480.30
+1'495.30
+1'510.30
+1'525.30
+1'540.30
+1'555.30
+1'570.30
+1'585.30
+1'600.30
+1'615.30
+1'630.30
+1'645.30
+1'660.30
+1'675.30
+1'690.30
+1'705.30
+1'720.30
+1'735.30
+1'750.30
+1'765.30
+1'780.30
+1'795.30
+1'810.60
+1'826.10
+1'841.60
 
-1'312.70
-1'327.70
-1'342.70
-1'357.70
-1'372.70
-1'387.70
-1'402.70
-1'417.70
-1'432.70
-1'447.70
-1'462.70
-1'477.70
-1'492.70
-1'507.70
-1'522.70
-1'537.70
-1'552.70
-1'567.70
-1'582.70
-1'597.70
-1'612.70
-1'627.70
-1'642.70
-1'657.70
-1'672.70
-1'687.70
-1'702.70
-1'717.70
-1'732.70
-1'747.70
-1'763.00
-1'778.50
-1'794.00
-1'809.50
-1'825.00
-1'840.50
-
-Verheiratete
-Einfache Steuer
-
-884.35
-899.65
-912.30
-927.60
-942.85
-955.55
-970.85
-986.10
-1'001.35
-1'014.10
-1'029.35
-1'044.60
-1'057.40
-1'072.60
-1'087.85
-1'100.65
-1'115.90
-1'131.10
-1'146.30
-1'159.15
-1'174.40
-1'189.55
-1'202.45
-1'217.65
-1'232.85
-1'248.00
-1'260.95
-1'276.10
-1'291.25
-1'304.25
-1'319.40
-1'334.55
-1'347.55
-1'362.70
-1'377.80
-1'392.95
+879.10
+893.60
+908.10
+922.60
+937.10
+951.60
+966.10
+980.60
+995.10
+1'009.60
+1'024.10
+1'038.60
+1'053.10
+1'067.60
+1'082.10
+1'096.60
+1'111.10
+1'125.60
+1'140.10
+1'154.60
+1'169.10
+1'183.60
+1'198.10
+1'212.60
+1'227.10
+1'241.60
+1'256.10
+1'270.60
+1'285.10
+1'299.60
+1'314.10
+1'328.60
+1'343.10
+1'357.60
+1'372.10
+1'386.60
 
 Anhang 521.1
 
@@ -16862,7 +17231,21 @@ Steuergesetz, StG
 Steuerbares
 Einkommen
 
-79'500
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
+Steuerbares
+Einkommen
+
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
 80'000
 80'500
 81'000
@@ -16898,91 +17281,82 @@ Einkommen
 96'000
 96'500
 97'000
-
-Alleinstehende
-Einfache Steuer
-
-1'856.00
-1'871.50
-1'887.00
-1'902.50
-1'918.00
-1'933.50
-1'949.00
-1'964.50
-1'980.00
-1'995.50
-2'011.00
-2'026.50
-2'042.00
-2'057.50
-2'073.00
-2'088.50
-2'104.00
-2'119.50
-2'135.00
-2'150.50
-2'166.00
-2'181.50
-2'197.00
-2'212.50
-2'228.00
-2'243.50
-2'259.00
-2'274.50
-2'290.00
-2'305.50
-2'321.00
-2'336.50
-2'352.00
-2'367.50
-2'383.00
-2'398.50
-
-Verheiratete
-Einfache Steuer
-
-1'406.00
-1'421.10
-1'436.25
-1'449.30
-1'464.40
-1'479.50
-1'492.60
-1'507.70
-1'522.80
-1'537.90
-1'551.00
-1'566.10
-1'581.20
-1'594.35
-1'609.40
-1'624.70
-1'638.20
-1'653.85
-1'669.45
-1'685.10
-1'698.65
-1'714.25
-1'729.85
-1'743.45
-1'759.05
-1'774.65
-1'790.25
-1'803.85
-1'819.45
-1'835.05
-1'848.70
-1'864.25
-1'879.85
-1'893.50
-1'909.05
-1'924.65
-
-Steuerbares
-Einkommen
-
 97'500
+
+1'857.10
+1'872.60
+1'888.10
+1'903.60
+1'919.10
+1'934.60
+1'950.10
+1'965.60
+1'981.10
+1'996.60
+2'012.10
+2'027.60
+2'043.10
+2'058.60
+2'074.10
+2'089.60
+2'105.10
+2'120.60
+2'136.10
+2'151.60
+2'167.10
+2'182.60
+2'198.10
+2'213.60
+2'229.10
+2'244.60
+2'260.10
+2'275.60
+2'291.10
+2'306.60
+2'322.10
+2'337.60
+2'353.10
+2'368.60
+2'384.10
+2'399.60
+
+1'401.10
+1'415.60
+1'430.10
+1'444.60
+1'459.10
+1'473.60
+1'488.10
+1'502.60
+1'517.10
+1'531.60
+1'546.10
+1'560.60
+1'575.10
+1'589.60
+1'604.10
+1'618.60
+1'633.10
+1'647.60
+1'662.30
+1'677.30
+1'692.30
+1'707.30
+1'722.30
+1'737.30
+1'752.30
+1'767.30
+1'782.30
+1'797.30
+1'812.30
+1'827.30
+1'842.30
+1'857.30
+1'872.30
+1'887.30
+1'902.30
+1'917.30
+
 98'000
 98'500
 99'000
@@ -17018,94 +17392,104 @@ Einkommen
 114'000
 114'500
 115'000
+115'500
+
+2'415.10
+2'430.60
+2'446.10
+2'461.60
+2'477.10
+2'492.60
+2'508.10
+2'523.60
+2'539.10
+2'554.60
+2'570.10
+2'585.60
+2'601.10
+2'616.60
+2'632.10
+2'647.60
+2'663.10
+2'678.60
+2'694.10
+2'709.60
+2'725.10
+2'740.60
+2'756.10
+2'771.60
+2'787.10
+2'802.60
+2'818.10
+2'833.60
+2'849.30
+2'865.30
+2'881.30
+2'897.30
+2'913.30
+2'929.30
+2'945.30
+2'961.30
+
+1'932.30
+1'947.30
+1'962.30
+1'977.30
+1'992.30
+2'007.30
+2'022.30
+2'037.30
+2'052.30
+2'067.30
+2'082.30
+2'097.30
+2'112.30
+2'127.30
+2'142.30
+2'157.30
+2'172.30
+2'187.30
+2'202.30
+2'217.30
+2'232.30
+2'247.30
+2'262.30
+2'277.30
+2'292.30
+2'307.30
+2'322.30
+2'337.30
+2'352.30
+2'367.30
+2'382.30
+2'397.30
+2'412.30
+2'427.30
+2'442.30
+2'457.30
+
+Anhang 521.1
+
+Steuergesetz, StG
+
+Steuerbares
+Einkommen
 
 Alleinstehende
 Einfache Steuer
 
-2'414.00
-2'429.50
-2'445.00
-2'460.50
-2'476.00
-2'491.50
-2'507.00
-2'522.50
-2'538.00
-2'553.50
-2'569.00
-2'584.50
-2'600.00
-2'615.50
-2'631.00
-2'646.50
-2'662.00
-2'677.50
-2'693.00
-2'708.50
-2'724.00
-2'739.50
-2'755.00
-2'770.70
-2'786.70
-2'802.70
-2'818.70
-2'834.70
-2'850.70
-2'866.70
-2'882.70
-2'898.70
-2'914.70
-2'930.70
-2'946.70
-2'962.70
+Verheiratete
+Einfache Steuer
+
+Steuerbares
+Einkommen
+
+Alleinstehende
+Einfache Steuer
 
 Verheiratete
 Einfache Steuer
 
-1'940.20
-1'953.90
-1'969.45
-1'985.00
-1'998.70
-2'014.25
-2'029.80
-2'043.55
-2'059.10
-2'074.60
-2'090.15
-2'103.90
-2'119.45
-2'134.95
-2'148.75
-2'164.25
-2'179.80
-2'193.55
-2'209.10
-2'224.60
-2'240.10
-2'253.90
-2'269.45
-2'284.95
-2'298.75
-2'314.25
-2'329.75
-2'345.25
-2'359.10
-2'374.60
-2'390.05
-2'403.95
-2'419.40
-2'434.90
-2'448.80
-2'464.25
-
-3
-
-521.1 Anhang
-Steuerbares
-Einkommen
-
-115'500
 116'000
 116'500
 117'000
@@ -17137,100 +17521,88 @@ Einkommen
 130'000
 130'500
 131'000
+131'500
 132'000
 132'500
 133'000
 133'500
 134'000
 
-4
+2'977.30
+2'993.30
+3'009.30
+3'025.30
+3'041.30
+3'057.30
+3'073.30
+3'089.30
+3'105.30
+3'121.30
+3'137.30
+3'153.30
+3'169.30
+3'185.30
+3'201.30
+3'217.30
+3'233.30
+3'249.30
+3'265.30
+3'281.30
+3'297.30
+3'313.30
+3'329.30
+3'345.30
+3'361.30
+3'377.30
+3'393.30
+3'409.30
+3'425.30
+3'441.30
+3'457.30
+3'473.30
+3'489.30
+3'505.30
+3'521.30
+3'537.30
+3'553.30
 
-Alleinstehende
-Einfache Steuer
-
-2'978.70
-2'994.70
-3'010.70
-3'026.70
-3'042.70
-3'058.70
-3'074.70
-3'090.70
-3'106.70
-3'122.70
-3'138.70
-3'154.70
-3'170.70
-3'186.70
-3'202.70
-3'218.70
-3'234.70
-3'250.70
-3'266.70
-3'282.70
-3'298.70
-3'314.70
-3'330.70
-3'346.70
-3'362.70
-3'378.70
-3'394.70
-3'410.70
-3'426.70
-3'442.70
-3'458.70
-3'474.70
-3'506.70
-3'522.70
-3'538.70
-3'554.70
-3'570.70
-
-Steuergesetz, StG
-
-Verheiratete
-Einfache Steuer
-
-2'479.75
-2'495.20
-2'509.10
-2'524.55
-2'540.05
-2'553.95
-2'569.40
-2'584.85
-2'598.80
-2'614.25
-2'629.70
-2'645.15
-2'659.10
-2'674.55
-2'690.00
-2'703.95
-2'719.40
-2'734.85
-2'748.80
-2'764.25
-2'779.70
-2'795.15
-2'809.10
-2'824.55
-2'839.95
-2'853.95
-2'869.40
-2'884.80
-2'900.25
-2'914.25
-2'929.70
-2'945.10
-2'974.55
-2'989.95
-3'004.00
-3'019.40
-3'034.80
-
-Steuerbares
-Einkommen
+2'472.30
+2'487.30
+2'502.30
+2'517.30
+2'532.30
+2'547.30
+2'562.30
+2'577.30
+2'592.30
+2'607.30
+2'622.30
+2'637.30
+2'652.30
+2'667.30
+2'682.30
+2'697.30
+2'712.30
+2'727.30
+2'742.30
+2'757.30
+2'772.30
+2'787.30
+2'802.30
+2'817.30
+2'832.30
+2'847.30
+2'862.30
+2'877.30
+2'892.30
+2'907.30
+2'922.30
+2'937.30
+2'952.30
+2'967.30
+2'982.30
+2'997.30
+3'012.30
 
 134'500
 135'000
@@ -17238,6 +17610,7 @@ Einkommen
 136'000
 136'500
 137'000
+137'500
 138'000
 138'500
 139'000
@@ -17268,89 +17641,82 @@ Einkommen
 151'500
 152'000
 152'500
-153'000
 
-Alleinstehende
-Einfache Steuer
+3'569.30
+3'585.30
+3'601.30
+3'617.30
+3'633.30
+3'649.30
+3'665.30
+3'681.30
+3'697.30
+3'713.30
+3'729.30
+3'745.30
+3'761.30
+3'777.30
+3'793.30
+3'809.30
+3'825.30
+3'841.30
+3'857.30
+3'873.70
+3'890.20
+3'906.70
+3'923.20
+3'939.70
+3'956.20
+3'972.70
+3'989.20
+4'005.70
+4'022.20
+4'038.70
+4'055.20
+4'071.70
+4'088.20
+4'104.70
+4'121.20
+4'137.70
+4'154.20
 
-3'586.70
-3'602.70
-3'618.70
-3'634.70
-3'650.70
-3'666.70
-3'698.70
-3'714.70
-3'730.70
-3'746.70
-3'763.10
-3'779.60
-3'796.10
-3'812.60
-3'829.10
-3'845.60
-3'862.10
-3'878.60
-3'895.10
-3'911.60
-3'928.10
-3'944.60
-3'961.10
-3'977.60
-3'994.10
-4'010.60
-4'027.10
-4'043.60
-4'060.10
-4'076.60
-4'093.10
-4'109.60
-4'126.10
-4'142.60
-4'159.10
-4'175.60
-4'192.10
-
-Verheiratete
-Einfache Steuer
-
-3'050.20
-3'064.25
-3'079.65
-3'095.05
-3'109.15
-3'124.55
-3'154.00
-3'169.40
-3'184.80
-3'200.15
-3'214.25
-3'229.65
-3'245.05
-3'259.50
-3'275.45
-3'291.40
-3'305.85
-3'321.80
-3'337.75
-3'353.65
-3'368.15
-3'384.10
-3'400.00
-3'414.50
-3'430.45
-3'446.35
-3'462.30
-3'476.80
-3'492.70
-3'508.60
-3'523.15
-3'539.05
-3'555.00
-3'569.50
-3'585.40
-3'601.35
-3'617.25
+3'027.30
+3'042.30
+3'057.30
+3'072.30
+3'087.30
+3'102.30
+3'117.30
+3'132.30
+3'147.30
+3'162.30
+3'177.30
+3'192.30
+3'207.30
+3'222.30
+3'237.30
+3'252.30
+3'267.30
+3'282.30
+3'297.30
+3'312.30
+3'327.30
+3'342.65
+3'358.15
+3'373.65
+3'389.15
+3'404.65
+3'420.15
+3'435.65
+3'451.15
+3'466.65
+3'482.15
+3'497.65
+3'513.15
+3'528.65
+3'544.15
+3'559.65
+3'575.15
 
 Anhang 521.1
 
@@ -17359,6 +17725,22 @@ Steuergesetz, StG
 Steuerbares
 Einkommen
 
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
+Steuerbares
+Einkommen
+
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
+153'000
 153'500
 154'000
 154'500
@@ -17395,93 +17777,84 @@ Einkommen
 170'000
 170'500
 171'000
+
+4'170.70
+4'187.20
+4'203.70
+4'220.20
+4'236.70
+4'253.20
+4'269.70
+4'286.20
+4'302.70
+4'319.20
+4'335.70
+4'352.20
+4'368.70
+4'385.20
+4'401.70
+4'417.10
+4'430.85
+4'444.60
+4'458.35
+4'472.10
+4'485.85
+4'499.60
+4'513.35
+4'527.10
+4'540.85
+4'554.60
+4'568.35
+4'582.10
+4'595.85
+4'609.60
+4'623.35
+4'637.10
+4'650.85
+4'664.60
+4'678.35
+4'692.10
+4'705.85
+
+3'590.65
+3'606.15
+3'621.65
+3'637.15
+3'652.65
+3'668.15
+3'683.65
+3'699.15
+3'714.65
+3'730.15
+3'745.65
+3'761.15
+3'776.65
+3'792.15
+3'807.65
+3'823.15
+3'838.65
+3'854.15
+3'869.65
+3'885.15
+3'900.65
+3'916.15
+3'931.65
+3'947.15
+3'962.65
+3'978.15
+3'993.65
+4'009.15
+4'024.65
+4'040.15
+4'055.65
+4'071.15
+4'086.65
+4'102.15
+4'117.65
+4'133.15
+4'148.65
+
 171'500
-
-Alleinstehende
-Einfache Steuer
-
-4'208.60
-4'225.10
-4'241.60
-4'258.10
-4'274.60
-4'290.00
-4'303.75
-4'317.50
-4'331.25
-4'345.00
-4'358.75
-4'372.50
-4'386.25
-4'400.00
-4'413.75
-4'427.50
-4'441.25
-4'455.00
-4'468.75
-4'482.50
-4'496.25
-4'510.00
-4'523.75
-4'537.50
-4'551.25
-4'565.00
-4'578.75
-4'592.50
-4'606.25
-4'620.00
-4'633.75
-4'647.50
-4'661.25
-4'675.00
-4'688.75
-4'702.50
-4'716.25
-
-Verheiratete
-Einfache Steuer
-
-3'631.80
-3'647.70
-3'663.60
-3'678.15
-3'694.05
-3'709.95
-3'724.50
-3'740.40
-3'756.30
-3'772.20
-3'786.80
-3'802.65
-3'818.55
-3'833.15
-3'849.05
-3'864.95
-3'879.50
-3'895.40
-3'911.30
-3'927.15
-3'941.80
-3'957.65
-3'973.55
-3'988.15
-4'004.05
-4'019.90
-4'035.80
-4'050.40
-4'066.25
-4'082.15
-4'096.75
-4'112.65
-4'128.50
-4'143.15
-4'159.00
-4'174.90
-4'190.75
-
-Steuerbares
-Einkommen
-
 172'000
 172'500
 173'000
@@ -17518,96 +17891,106 @@ Einkommen
 188'500
 189'000
 189'500
-190'000
+
+4'719.60
+4'733.35
+4'747.10
+4'760.85
+4'774.60
+4'788.35
+4'802.10
+4'815.85
+4'829.60
+4'843.35
+4'857.10
+4'870.85
+4'884.60
+4'898.35
+4'912.10
+4'925.85
+4'939.60
+4'953.35
+4'967.10
+4'980.85
+4'994.60
+5'008.35
+5'022.10
+5'035.85
+5'049.60
+5'063.35
+5'077.10
+5'090.85
+5'104.60
+5'118.35
+5'132.10
+5'145.85
+5'159.60
+5'173.35
+5'187.10
+5'200.85
+5'214.60
+
+4'164.15
+4'179.65
+4'195.15
+4'210.65
+4'226.15
+4'241.65
+4'257.15
+4'272.65
+4'288.15
+4'303.65
+4'319.15
+4'334.65
+4'350.15
+4'365.65
+4'381.15
+4'396.65
+4'412.15
+4'427.65
+4'443.15
+4'458.65
+4'474.15
+4'489.65
+4'505.15
+4'520.65
+4'536.15
+4'551.65
+4'567.15
+4'582.65
+4'598.15
+4'613.65
+4'629.15
+4'644.65
+4'660.15
+4'675.65
+4'691.15
+4'706.65
+4'722.15
+
+Anhang 521.1
+
+Steuergesetz, StG
+
+Steuerbares
+Einkommen
 
 Alleinstehende
 Einfache Steuer
 
-4'730.00
-4'743.75
-4'757.50
-4'771.25
-4'785.00
-4'798.75
-4'812.50
-4'826.25
-4'840.00
-4'853.75
-4'867.50
-4'881.25
-4'895.00
-4'908.75
-4'922.50
-4'936.25
-4'950.00
-4'963.75
-4'977.50
-4'991.25
-5'005.00
-5'018.75
-5'032.50
-5'046.25
-5'060.00
-5'073.75
-5'087.50
-5'101.25
-5'115.00
-5'128.75
-5'142.50
-5'156.25
-5'170.00
-5'183.75
-5'197.50
-5'211.25
-5'225.00
+Verheiratete
+Einfache Steuer
+
+Steuerbares
+Einkommen
+
+Alleinstehende
+Einfache Steuer
 
 Verheiratete
 Einfache Steuer
 
-4'205.40
-4'221.25
-4'237.10
-4'251.75
-4'267.65
-4'283.50
-4'298.15
-4'314.00
-4'329.85
-4'345.70
-4'360.40
-4'376.25
-4'392.10
-4'406.75
-4'422.60
-4'438.45
-4'453.15
-4'469.00
-4'484.85
-4'500.70
-4'515.40
-4'531.20
-4'547.05
-4'561.75
-4'577.60
-4'593.45
-4'609.30
-4'624.00
-4'639.80
-4'655.65
-4'670.35
-4'686.20
-4'702.05
-4'716.75
-4'732.60
-4'748.40
-4'764.25
-
-5
-
-521.1 Anhang
-Steuerbares
-Einkommen
-
+190'000
 190'500
 191'000
 191'500
@@ -17644,97 +18027,84 @@ Einkommen
 207'000
 207'500
 208'000
+
+5'228.35
+5'242.10
+5'255.85
+5'269.60
+5'283.35
+5'297.10
+5'310.85
+5'324.60
+5'338.35
+5'352.10
+5'365.85
+5'379.60
+5'393.35
+5'407.10
+5'420.85
+5'434.60
+5'448.35
+5'462.10
+5'475.85
+5'489.60
+5'503.35
+5'517.10
+5'530.85
+5'544.60
+5'558.35
+5'572.10
+5'585.85
+5'599.60
+5'613.35
+5'627.10
+5'640.85
+5'654.60
+5'668.35
+5'682.10
+5'695.85
+5'709.60
+5'723.35
+
+4'737.65
+4'753.15
+4'768.65
+4'784.15
+4'799.65
+4'815.15
+4'830.65
+4'846.15
+4'861.65
+4'877.15
+4'892.65
+4'908.15
+4'923.65
+4'939.15
+4'954.65
+4'970.15
+4'985.65
+5'001.15
+5'016.65
+5'032.15
+5'047.65
+5'063.15
+5'078.65
+5'094.15
+5'109.65
+5'125.15
+5'140.65
+5'156.15
+5'171.65
+5'187.15
+5'202.65
+5'218.15
+5'233.65
+5'249.15
+5'264.80
+5'280.80
+5'296.80
+
 208'500
-
-6
-
-Alleinstehende
-Einfache Steuer
-
-5'238.75
-5'252.50
-5'266.25
-5'280.00
-5'293.75
-5'307.50
-5'321.25
-5'335.00
-5'348.75
-5'362.50
-5'376.25
-5'390.00
-5'403.75
-5'417.50
-5'431.25
-5'445.00
-5'458.75
-5'472.50
-5'486.25
-5'500.00
-5'513.75
-5'527.50
-5'541.25
-5'555.00
-5'568.75
-5'582.50
-5'596.25
-5'610.00
-5'623.75
-5'637.50
-5'651.25
-5'665.00
-5'678.75
-5'692.50
-5'706.25
-5'720.00
-5'733.75
-
-Steuergesetz, StG
-
-Verheiratete
-Einfache Steuer
-
-4'779.00
-4'794.80
-4'810.65
-4'825.35
-4'841.20
-4'857.00
-4'871.75
-4'887.60
-4'903.40
-4'919.20
-4'933.95
-4'949.80
-4'965.60
-4'980.35
-4'996.20
-5'012.00
-5'026.75
-5'042.55
-5'058.40
-5'074.20
-5'088.95
-5'104.75
-5'120.75
-5'135.90
-5'152.25
-5'168.65
-5'185.00
-5'200.15
-5'216.50
-5'232.85
-5'248.05
-5'264.40
-5'280.75
-5'295.90
-5'312.25
-5'328.60
-5'344.95
-
-Steuerbares
-Einkommen
-
 209'000
 209'500
 210'000
@@ -17771,89 +18141,82 @@ Einkommen
 225'500
 226'000
 226'500
-227'000
 
-Alleinstehende
-Einfache Steuer
+5'737.10
+5'750.85
+5'764.60
+5'778.35
+5'792.10
+5'805.85
+5'819.60
+5'833.35
+5'847.10
+5'860.85
+5'874.60
+5'888.35
+5'902.10
+5'915.85
+5'929.60
+5'943.35
+5'957.10
+5'970.85
+5'984.60
+5'998.35
+6'012.10
+6'025.85
+6'039.60
+6'053.35
+6'067.10
+6'080.85
+6'094.60
+6'108.35
+6'122.10
+6'135.85
+6'149.60
+6'163.35
+6'177.10
+6'190.85
+6'204.60
+6'218.35
+6'232.10
 
-5'747.50
-5'761.25
-5'775.00
-5'788.75
-5'802.50
-5'816.25
-5'830.00
-5'843.75
-5'857.50
-5'871.25
-5'885.00
-5'898.75
-5'912.50
-5'926.25
-5'940.00
-5'953.75
-5'967.50
-5'981.25
-5'995.00
-6'008.75
-6'022.50
-6'036.25
-6'050.00
-6'063.75
-6'077.50
-6'091.25
-6'105.00
-6'118.75
-6'132.50
-6'146.25
-6'160.00
-6'173.75
-6'187.50
-6'201.25
-6'215.00
-6'228.75
-6'242.50
-
-Verheiratete
-Einfache Steuer
-
-5'360.15
-5'376.50
-5'392.85
-5'408.00
-5'424.35
-5'440.70
-5'455.90
-5'472.25
-5'488.60
-5'504.95
-5'520.15
-5'536.45
+5'312.80
+5'328.80
+5'344.80
+5'360.80
+5'376.80
+5'392.80
+5'408.80
+5'424.80
+5'440.80
+5'456.80
+5'472.80
+5'488.80
+5'504.80
+5'520.80
+5'536.80
 5'552.80
-5'568.00
-5'584.35
-5'600.70
-5'615.90
-5'632.25
-5'648.55
-5'664.90
-5'680.10
-5'696.45
+5'568.80
+5'584.80
+5'600.80
+5'616.80
+5'632.80
+5'648.80
+5'664.80
+5'680.80
+5'696.80
 5'712.80
-5'728.00
-5'744.35
-5'760.65
-5'777.00
-5'792.20
-5'808.55
-5'824.90
-5'840.10
-5'856.45
-5'872.75
-5'888.00
-5'904.30
-5'920.65
-5'936.95
+5'728.80
+5'744.80
+5'760.80
+5'776.80
+5'792.80
+5'808.80
+5'824.80
+5'840.80
+5'856.80
+5'872.80
+5'888.80
 
 Anhang 521.1
 
@@ -17862,6 +18225,22 @@ Steuergesetz, StG
 Steuerbares
 Einkommen
 
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
+Steuerbares
+Einkommen
+
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
+227'000
 227'500
 228'000
 228'500
@@ -17898,93 +18277,84 @@ Einkommen
 244'000
 244'500
 245'000
-245'500
 
-Alleinstehende
-Einfache Steuer
+6'245.85
+6'259.60
+6'273.35
+6'287.10
+6'300.85
+6'314.60
+6'328.35
+6'342.10
+6'355.85
+6'369.60
+6'383.35
+6'397.10
+6'410.85
+6'424.60
+6'438.35
+6'452.10
+6'465.85
+6'479.60
+6'493.35
+6'507.10
+6'520.85
+6'534.60
+6'548.35
+6'562.10
+6'575.85
+6'589.60
+6'603.35
+6'617.10
+6'630.85
+6'644.60
+6'658.35
+6'672.10
+6'685.85
+6'699.60
+6'713.35
+6'727.10
+6'740.85
 
-6'256.25
-6'270.00
-6'283.75
-6'297.50
-6'311.25
-6'325.00
-6'338.75
-6'352.50
-6'366.25
-6'380.00
-6'393.75
-6'407.50
-6'421.25
-6'435.00
-6'448.75
-6'462.50
-6'476.25
-6'490.00
-6'503.75
-6'517.50
-6'531.25
-6'545.00
-6'558.75
-6'572.50
-6'586.25
-6'600.00
-6'613.75
-6'627.50
-6'641.25
-6'655.00
-6'668.75
-6'682.50
-6'696.25
-6'710.00
-6'723.75
-6'737.50
-6'751.25
-
-Verheiratete
-Einfache Steuer
-
-5'952.20
-5'968.55
-5'984.85
-6'000.10
-6'016.40
-6'032.75
-6'048.00
-6'064.30
-6'080.60
-6'096.95
-6'112.20
-6'128.50
+5'904.80
+5'920.80
+5'936.80
+5'952.80
+5'968.80
+5'984.80
+6'000.80
+6'016.80
+6'032.80
+6'048.80
+6'064.80
+6'080.80
+6'096.80
+6'112.80
+6'128.80
 6'144.80
-6'160.10
-6'176.40
-6'192.70
-6'208.00
-6'224.30
-6'240.60
-6'256.90
-6'272.20
-6'288.50
+6'160.80
+6'176.80
+6'192.80
+6'208.80
+6'224.80
+6'240.80
+6'256.80
+6'272.80
+6'288.80
 6'304.80
-6'320.10
-6'336.40
-6'352.70
-6'369.00
-6'384.30
-6'400.60
-6'416.90
-6'432.15
-6'448.50
+6'320.80
+6'336.80
+6'352.80
+6'368.80
+6'384.80
+6'400.80
+6'416.80
+6'432.80
+6'448.80
 6'464.80
-6'480.05
-6'496.35
-6'512.65
-6'528.95
+6'480.80
 
-Steuerbares
-Einkommen
-
+245'500
 246'000
 246'500
 247'000
@@ -18021,216 +18391,219 @@ Einkommen
 262'500
 263'000
 263'500
-264'000
 
-Alleinstehende
-Einfache Steuer
+6'754.60
+6'768.35
+6'782.10
+6'795.85
+6'809.60
+6'823.35
+6'837.10
+6'850.85
+6'864.60
+6'878.35
+6'892.10
+6'905.85
+6'919.60
+6'933.35
+6'947.10
+6'960.85
+6'974.60
+6'988.35
+7'002.10
+7'015.85
+7'029.60
+7'043.35
+7'057.10
+7'070.85
+7'084.60
+7'098.35
+7'112.10
+7'125.85
+7'139.60
+7'153.35
+7'167.10
+7'180.85
+7'194.60
+7'208.35
+7'222.10
+7'235.85
+7'249.60
 
-6'765.00
-6'778.75
-6'792.50
-6'806.25
-6'820.00
-6'833.75
-6'847.50
-6'861.25
-6'875.00
-6'888.75
-6'902.50
-6'916.25
-6'930.00
-6'943.75
-6'957.50
-6'971.25
-6'985.00
-6'998.75
-7'012.50
-7'026.25
-7'040.00
-7'053.75
-7'067.50
-7'081.25
-7'095.00
-7'108.75
-7'122.50
-7'136.25
-7'150.00
-7'163.75
-7'177.50
-7'191.25
-7'205.00
-7'218.75
-7'232.50
-7'246.25
-7'260.00
-
-Verheiratete
-Einfache Steuer
-
-6'544.25
-6'560.55
-6'576.85
-6'592.15
-6'608.45
-6'624.75
-6'640.05
-6'656.35
-6'672.65
-6'688.95
-6'704.25
-6'720.55
-6'736.85
-6'752.15
-6'768.45
-6'784.75
-6'800.05
-6'816.35
-6'832.65
-6'848.90
-6'864.25
-6'880.55
+6'496.80
+6'512.80
+6'528.80
+6'544.80
+6'560.80
+6'576.80
+6'592.80
+6'608.80
+6'624.80
+6'640.80
+6'656.80
+6'672.80
+6'688.80
+6'704.80
+6'720.80
+6'736.80
+6'752.80
+6'768.80
+6'784.80
+6'800.80
+6'816.80
+6'832.80
+6'848.80
+6'864.80
+6'880.80
 6'896.80
-6'912.15
-6'928.45
-6'944.90
-6'961.75
-6'977.45
-6'994.30
-7'011.10
-7'026.80
-7'043.65
-7'060.50
-7'076.20
-7'093.05
-7'109.85
-7'126.70
+6'912.80
+6'928.80
+6'944.80
+6'960.80
+6'976.80
+6'992.80
+7'008.80
+7'024.80
+7'040.80
+7'056.80
+7'072.80
 
-7
-
-521.1 Anhang
-Steuerbares
-Einkommen
-
-Alleinstehende
-Einfache Steuer
+Anhang 521.1
 
 Steuergesetz, StG
 
-Verheiratete
+Steuerbares
+Einkommen
+
+Alleinstehende
 Einfache Steuer
 
-264'500
-7'273.75
-7'142.45
-265'000
-7'287.50
-7'159.25
-265'500
-7'301.25
-7'176.10
-266'000
-7'315.00
-7'191.80
-266'500
-7'328.75
-7'208.65
-267'000
-7'342.50
-7'225.45
-267'500
-7'356.25
-7'241.20
-268'000
-7'370.00
-7'258.00
-268'500
-7'383.75
-7'274.85
-269'000
-7'397.50
-7'291.70
-269'500
-7'411.25
-7'307.40
-270'000
-7'425.00
-7'324.25
-270'500
-7'438.75
-7'341.05
-271'000
-7'452.50
-7'356.80
-271'500
-7'466.25
-7'373.60
-272'000
-7'480.00
-7'390.45
-272'500
-7'493.75
-7'406.20
-273'000
-7'507.50
-7'423.00
-273'500
-7'521.25
-7'439.85
-274'000
-7'535.00
-7'456.65
-274'500
-7'548.75
-7'472.40
-275'000
-7'562.50
-7'489.20
-275'500
-7'576.25
-7'506.05
-276'000
-7'590.00
-7'521.80
-276'500
-7'603.75
-7'538.60
-277'000
-7'617.50
-7'555.40
-277'500
-7'631.25
-7'572.25
-278'000
-7'645.00
-7'588.00
-278'500
-7'658.75
-7'604.80
-279'000
-7'672.50
-7'621.60
-279'500
-7'686.25
-7'637.40
-280'000
-7'700.00
-7'654.20
-280'500
-7'713.75
-7'671.00
-281'000
-7'727.50
-7'686.80
-____________________
-1
-
-8
+Verheiratete
+Einfache Steuer
 
 Steuerbares
 Einkommen
 
+Alleinstehende
+Einfache Steuer
+
+Verheiratete
+Einfache Steuer
+
+264'000
+264'500
+265'000
+265'500
+266'000
+266'500
+267'000
+267'500
+268'000
+268'500
+269'000
+269'500
+270'000
+270'500
+271'000
+271'500
+272'000
+272'500
+273'000
+273'500
+274'000
+274'500
+275'000
+275'500
+276'000
+276'500
+277'000
+277'500
+278'000
+278'500
+279'000
+279'500
+280'000
+280'500
+281'000
 281'500
 282'000
+
+7'263.35
+7'277.10
+7'290.85
+7'304.60
+7'318.35
+7'332.10
+7'345.85
+7'359.60
+7'373.35
+7'387.10
+7'400.85
+7'414.60
+7'428.35
+7'442.10
+7'455.85
+7'469.60
+7'483.35
+7'497.10
+7'510.85
+7'524.60
+7'538.35
+7'552.10
+7'565.85
+7'579.60
+7'593.35
+7'607.10
+7'620.85
+7'634.60
+7'648.35
+7'662.10
+7'675.85
+7'689.60
+7'703.35
+7'717.10
+7'730.85
+7'744.60
+7'758.35
+
+7'088.80
+7'104.80
+7'120.80
+7'136.80
+7'153.15
+7'169.65
+7'186.15
+7'202.65
+7'219.15
+7'235.65
+7'252.15
+7'268.65
+7'285.15
+7'301.65
+7'318.15
+7'334.65
+7'351.15
+7'367.65
+7'384.15
+7'400.65
+7'417.15
+7'433.65
+7'450.15
+7'466.65
+7'483.15
+7'499.65
+7'516.15
+7'532.65
+7'549.15
+7'565.65
+7'582.15
+7'598.65
+7'615.15
+7'631.65
+7'648.15
+7'664.65
+7'681.15
+
 282'500
 283'000
 283'500
@@ -18243,45 +18616,107 @@ Einkommen
 287'000
 287'500
 288'000
-288'300
+288'500
+289'000
+289'500
+290'000
 
-Alleinstehende
-Einfache Steuer
+7'772.10
+7'785.85
+7'799.60
+7'813.35
+7'827.10
+7'840.85
+7'854.60
+7'868.35
+7'882.10
+7'895.85
+7'909.60
+7'923.35
+7'937.10
+7'950.85
+7'964.60
+7'978.35
 
-7'741.25
-7'755.00
-7'768.75
-7'782.50
-7'796.25
-7'810.00
-7'823.75
-7'837.50
-7'851.25
-7'865.00
-7'878.75
-7'892.50
-7'906.25
-7'920.00
-7'928.25
+7'697.65
+7'714.15
+7'730.65
+7'747.15
+7'763.65
+7'780.15
+7'796.65
+7'813.15
+7'829.65
+7'846.15
+7'862.65
+7'879.15
+7'895.65
+7'912.15
+7'928.65
+7'945.15
 
-Verheiratete
-Einfache Steuer
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
 
-7'703.60
-7'720.40
-7'737.20
-7'753.00
-7'769.80
-7'786.60
-7'802.35
-7'819.20
-7'836.00
-7'851.75
-7'868.55
-7'885.40
-7'902.20
-7'917.95
-7'928.25
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
 
-Fassung gemäss Landratsbeschluss vom 17. März 2010, A 2010, 501, 1348; in Kraft
-seit 1. Januar 2011
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
+'
