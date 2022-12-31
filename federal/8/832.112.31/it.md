@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20221001/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20221001-it-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20230101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)[^1]
 
-del 29 settembre 1995 (Stato 1° ottobre 2022)
+del 29 settembre 1995 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -111,22 +111,23 @@ L’assicurazione assume i costi delle seguenti prestazioni prescritte dai chiro
   - 4.[^21] 07.10.10 (Antiinfiammatori soli), 07.10.21 (Antiinfiammatori combinati senza corticosteroidi: solo combinazioni di antiinfiammatori, medicamenti che servono a inibire la secrezione di acidi gastrici o a proteggere la mucosa gastrica), 07.10.40 (Medicamenti per uso topico: solo quelli con sostanze attive antiinfiammatorie),
   - 5. 57.10.10 (Medicina complementare: antiinfiammatori soli);
 - c.[^22]
-  mezzi e apparecchi diagnostici o terapeutici:[^23]
+  mezzi e apparecchi diagnostici o terapeutici:
   - 1. i prodotti del gruppo 05. Bendaggi,
-  - 2. i prodotti del gruppo 09.02.01, apparecchio per l'elettroneurostimolazione transcutanea (TENS),
+  - 2. i prodotti del gruppo 09.02.01, apparecchio per l’elettroneurostimolazione transcutanea (TENS),
   - 3. i prodotti del gruppo 16. Mezzi per la crioterapia e/o termoterapia,
-  - 4. i prodotti del gruppo 23. Ortesi,
-  - 5.[^24] i prodotti del gruppo 35. Materiale per medicazione;
-- d.[^25]
+  - 4. i prodotti del gruppo 22. Ortesi prefabbricate,
+  - 5. i prodotti del gruppo 23. Ortesi su misura,
+  - 6. i prodotti del gruppo 35. Materiale per medicazione;
+- d.[^23]
   diagnostica per immagini:
   - 1. radiografia dello scheletro,
   - 2. tomografia computerizzata (TC) della colonna vertebrale e delle estremità,
   - 3. risonanza magnetica nucleare (RMN) dello scheletro assiale e delle articolazioni periferiche,
   - 4. ecografia diagnostica,
   - 5. scintigrafia dello scheletro trifasica;
-- e.[^26] prestazioni di fisioterapia di cui all’articolo 5.
+- e.[^24] prestazioni di fisioterapia di cui all’articolo 5.
 
-### Sezione 4:[^27] Prestazioni farmaceutiche
+### Sezione 4:[^25] Prestazioni farmaceutiche
 
 ###### Art. 4a
 
@@ -141,17 +142,17 @@ L’assicurazione assume i costi delle seguenti prestazioni dei farmacisti:
 
 <sup>2</sup> L’assicurazione può assumere, nell’ambito di una convenzione tariffale, i costi di prestazioni più estese atte a contenere i costi, fornite a favore di un gruppo di assicurati.
 
-### Sezione 5:[^28] Prestazioni di medicina complementare forniteda un medico
+### Sezione 5:[^26] Prestazioni di medicina complementare forniteda un medico
 
 ###### Art. 4b
 
 L’assicurazione assume i costi delle prestazioni nelle discipline seguenti se sono soddisfatte le condizioni esposte qui di seguito:
 
-- a.[^29] agopuntura, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° luglio 2015 «Agopuntura e farmacoterapia cinese – MTC (ASA)» dell’Istituto svizzero per la formazione medica (ISFM), riveduto il 23 giugno 2017[^30];
-- b. medicina antroposofica, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° gennaio 1999 «Medicina antroposofica ampliata (ASMOA)» dell’ISFM, riveduto il 16 giugno 2016[^31];
-- c.[^32] terapia medicamentosa della medicina tradizionale cinese (MTC), se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° luglio 2015 «Agopuntura e farmacoterapia cinese – MTC (ASA)» dell’ISFM, riveduto il 23 giugno 2017[^33];
-- d.[^34] omeopatia unicista (classica), se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° gennaio 1999 «Omeopatia (SSMO)» dell’ISFM, riveduto il 10 dicembre 2020[^35];
-- e. fitoterapia, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° luglio 2011 «Fitoterapia (SSFM)» dell’ISFM, riveduto il 5 novembre 2015[^36].
+- a.[^27] agopuntura, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° luglio 2015 «Agopuntura e farmacoterapia cinese – MTC (ASA)» dell’Istituto svizzero per la formazione medica (ISFM), riveduto il 23 giugno 2017[^28];
+- b. medicina antroposofica, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° gennaio 1999 «Medicina antroposofica ampliata (ASMOA)» dell’ISFM, riveduto il 16 giugno 2016[^29];
+- c.[^30] terapia medicamentosa della medicina tradizionale cinese (MTC), se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° luglio 2015 «Agopuntura e farmacoterapia cinese – MTC (ASA)» dell’ISFM, riveduto il 23 giugno 2017[^31];
+- d.[^32] omeopatia unicista (classica), se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° gennaio 1999 «Omeopatia (SSMO)» dell’ISFM, riveduto il 10 dicembre 2020[^33];
+- e. fitoterapia, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° luglio 2011 «Fitoterapia (SSFM)» dell’ISFM, riveduto il 5 novembre 2015[^34].
 
 ## Capitolo 2: Prestazioni effettuate da persone che dispensano cure previa prescrizione o mandato medico
 
@@ -161,7 +162,7 @@ L’assicurazione assume i costi delle prestazioni nelle discipline seguenti se 
 
 <sup>1</sup>
 
-L’assicurazione assume i costi delle seguenti prestazioni dei fisioterapisti autorizzati ai sensi dell’articolo 47 OAMal o delle organizzazioni di fisioterapia autorizzate ai sensi dell’articolo 52 OAMal, se effettuate previa prescrizione medica e nell’ambito del trattamento di malattie del sistema muscoloscheletrico o neurologico o di malattie dei sistemi degli organi interni e dei sistemi vascolari, sempreché possano essere trattate con la fisioterapia:[^37]
+L’assicurazione assume i costi delle seguenti prestazioni dei fisioterapisti autorizzati ai sensi dell’articolo 47 OAMal o delle organizzazioni di fisioterapia autorizzate ai sensi dell’articolo 52 OAMal, se effettuate previa prescrizione medica e nell’ambito del trattamento di malattie del sistema muscoloscheletrico o neurologico o di malattie dei sistemi degli organi interni e dei sistemi vascolari, sempreché possano essere trattate con la fisioterapia:[^35]
 
 - a. misure di esame e valutazione fisioterapici;
 - b.
@@ -173,7 +174,7 @@ L’assicurazione assume i costi delle seguenti prestazioni dei fisioterapisti a
   - 5. terapia medica di allenamento,
   - 6. fisioterapia linfologica,
   - 7. chinesiterapia in acqua,
-  - 8.[^38] ippoterapia in caso di sclerosi multipla, paresi cerebrale e trisomia 21,
+  - 8.[^36] ippoterapia in caso di sclerosi multipla, paresi cerebrale e trisomia 21,
   - 9. fisioterapia cardio-circolatoria,
   - 10. fisioterapia uroginecologica e urologica;
 - c.
@@ -183,19 +184,19 @@ L’assicurazione assume i costi delle seguenti prestazioni dei fisioterapisti a
   - 3. terapia della luce (ultravioletta, infrarossa, luce rossa),
   - 4. ultrasuoni,
   - 5. idroterapia,
-  - 6. massaggio muscolare e massaggio del tessuto connettivo.[^39]
+  - 6. massaggio muscolare e massaggio del tessuto connettivo.[^37]
 
-<sup>1bis</sup> Le misure terapeutiche di cui all’articolo 5 capoverso 1 numeri 1, 3–5, 7 e 9 possono essere eseguite individualmente o in gruppi.[^40]
+<sup>1bis</sup> Le misure terapeutiche di cui all’articolo 5 capoverso 1 numeri 1, 3–5, 7 e 9 possono essere eseguite individualmente o in gruppi.[^38]
 
-<sup>1ter</sup> La terapia medica di allenamento inizia con un’introduzione all’allenamento su macchine e si conclude al massimo tre mesi dopo tale introduzione. È preceduta da un trattamento fisioterapico individuale.[^41]
+<sup>1ter</sup> La terapia medica di allenamento inizia con un’introduzione all’allenamento su macchine e si conclude al massimo tre mesi dopo tale introduzione. È preceduta da un trattamento fisioterapico individuale.[^39]
 
-<sup>2</sup> L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di nove sedute, fermo restando che il primo trattamento deve avvenire entro cinque settimane dalla prescrizione medica.[^42]
+<sup>2</sup> L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di nove sedute, fermo restando che il primo trattamento deve avvenire entro cinque settimane dalla prescrizione medica.[^40]
 
 <sup>3</sup> Per la rimunerazione di ulteriori sedute è necessaria una nuova prescrizione medica.
 
-<sup>4</sup> Se la fisioterapia dev’essere continuata a carico dell’assicuratore dopo una cura equivalente a 36 sedute, il medico curante deve informarne il medico di fiducia e trasmettergli una proposta debitamente motivata in merito alla continuazione della terapia. Il medico di fiducia la esamina e propone se, in quale misura e per quale durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.[^43]
+<sup>4</sup> Se la fisioterapia dev’essere continuata a carico dell’assicuratore dopo una cura equivalente a 36 sedute, il medico curante deve informarne il medico di fiducia e trasmettergli una proposta debitamente motivata in merito alla continuazione della terapia. Il medico di fiducia la esamina e propone se, in quale misura e per quale durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.[^41]
 
-<sup>5</sup> Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni secondo l’articolo 13 della legge federale del 19 giugno 1959[^44] su l’assicurazione per l’invalidità, i costi per la continuazione di una fisioterapia già iniziata sono assunti, dopo il compimento dei 20 anni, in virtù del capoverso 4.[^45]
+<sup>5</sup> Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni secondo l’articolo 13 della legge federale del 19 giugno 1959[^42] su l’assicurazione per l’invalidità, i costi per la continuazione di una fisioterapia già iniziata sono assunti, dopo il compimento dei 20 anni, in virtù del capoverso 4.[^43]
 
 ### Sezione 2: Ergoterapia
 
@@ -203,20 +204,20 @@ L’assicurazione assume i costi delle seguenti prestazioni dei fisioterapisti a
 
 <sup>1</sup>
 
-L’assicurazione assume i costi delle prestazioni effettuate previa prescrizione medica dagli ergoterapisti autorizzati ai sensi dell’articolo 48 OAMal o dalle organizzazioni di ergoterapia autorizzate ai sensi dell’articolo 52*a* OAMal, sempreché:[^46]
+L’assicurazione assume i costi delle prestazioni effettuate previa prescrizione medica dagli ergoterapisti autorizzati ai sensi dell’articolo 48 OAMal o dalle organizzazioni di ergoterapia autorizzate ai sensi dell’articolo 52*a* OAMal, sempreché:[^44]
 
 - a. in caso d’affezioni somatiche procurino all’assicurato, migliorandone le funzioni corporee, l’autonomia nel compimento degli atti ordinari della vita oppure
-- b.[^47] siano effettuate nell’ambito di una cura psichiatrica.
+- b.[^45] siano effettuate nell’ambito di una cura psichiatrica.
 
-<sup>2</sup> L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di nove sedute, fermo restando che il primo trattamento deve avvenire entro otto settimane dalla prescrizione medica.[^48]
+<sup>2</sup> L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di nove sedute, fermo restando che il primo trattamento deve avvenire entro otto settimane dalla prescrizione medica.[^46]
 
 <sup>3</sup> Per la rimunerazione di ulteriori sedute è necessaria una nuova prescrizione medica.
 
-<sup>4</sup> Se l’ergoterapia dev’essere continuata a carico dell’assicuratore dopo una cura equivalente a 36 sedute, il medico curante deve informarne il medico di fiducia e trasmettergli una proposta debitamente motivata in merito alla continuazione della terapia. Il medico di fiducia la esamina e propone se, in quale misura e per quale durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.[^49]
+<sup>4</sup> Se l’ergoterapia dev’essere continuata a carico dell’assicuratore dopo una cura equivalente a 36 sedute, il medico curante deve informarne il medico di fiducia e trasmettergli una proposta debitamente motivata in merito alla continuazione della terapia. Il medico di fiducia la esamina e propone se, in quale misura e per quale durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.[^47]
 
-<sup>5</sup> Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni secondo l’articolo 13 della legge federale del 19 giugno 1959[^50] su l’assicurazione per l’invalidità, i costi per la continuazione di una ergoterapia già iniziata sono assunti, dopo il compimento dei 20 anni, in virtù del capoverso 4.[^51]
+<sup>5</sup> Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni secondo l’articolo 13 della legge federale del 19 giugno 1959[^48] su l’assicurazione per l’invalidità, i costi per la continuazione di una ergoterapia già iniziata sono assunti, dopo il compimento dei 20 anni, in virtù del capoverso 4.[^49]
 
-### Sezione 3: Cure dispensate ambulatoriamente o in una casa di cura[^52]
+### Sezione 3: Cure dispensate ambulatoriamente o in una casa di cura[^50]
 
 ###### Art. 7 Definizione delle cure
 
@@ -226,17 +227,17 @@ Sono considerate prestazioni ai sensi dell’articolo 33 lettera b OAMal gli esa
 
 - a. da infermieri (art. 49 OAMal);
 - b. da organizzazioni di cure e d’aiuto a domicilio (art. 51 OAMal);
-- c. in case di cura (art. 39 cpv. 3 della LF del 18 mar. 1994[^53] sull’assicurazione malattie; LAMal).[^54]
+- c. in case di cura (art. 39 cpv. 3 della LF del 18 mar. 1994[^51] sull’assicurazione malattie; LAMal).[^52]
 
 <sup>2</sup>
 
 Sono prestazioni ai sensi del capoverso 1:
 
-- a.[^55]
-  valutazione, consigli e coordinamento:[^56]
-  - 1.[^57] valutazione dei bisogni del paziente e dell’ambiente in cui vive e piano dei provvedimenti necessari,
+- a.[^53]
+  valutazione, consigli e coordinamento:[^54]
+  - 1.[^55] valutazione dei bisogni del paziente e dell’ambiente in cui vive e piano dei provvedimenti necessari,
   - 2. consigli al paziente ed eventualmente agli ausiliari non professionisti per l’effettuazione delle cure, segnatamente per il riconoscimento dei sintomi della malattia, la somministrazione dei medicamenti o l’impiego d’apparecchi medici come pure i controlli necessari,
-  - 3.[^58] coordinamento dei provvedimenti nonché interventi di infermieri specializzati in caso di complicazioni in situazioni di cura complesse e instabili;
+  - 3.[^56] coordinamento dei provvedimenti nonché interventi di infermieri specializzati in caso di complicazioni in situazioni di cura complesse e instabili;
 - b.
   esami e cure:
   - 1. controllo dei segni vitali (polso, pressione sanguigna, temperatura, respirazione, peso),
@@ -245,31 +246,31 @@ Sono prestazioni ai sensi del capoverso 1:
   - 4. provvedimenti inerenti la terapia respiratoria (quali somministrazione di ossigeno, inalazioni, esercizi respiratori semplici, aspirazione),
   - 5. posa di sonde e di cateteri come pure le cure corrispettive,
   - 6. cure in caso di emodialisi o di dialisi peritoneale,
-  - 7.[^59] preparazione e somministrazione di medicamenti nonché documentazione delle attività associate,
+  - 7.[^57] preparazione e somministrazione di medicamenti nonché documentazione delle attività associate,
   - 8. somministrazione enterale e parenterale di soluzioni nutritive,
   - 9. sorveglianza delle perfusioni e delle trasfusioni come pure d’apparecchi che servono al controllo e al mantenimento delle funzioni vitali o di uso terapeutico,
   - 10. lavaggio, pulitura e medicazione di piaghe (compresi decubiti e ulcere) e delle cavità del corpo (comprese cure per pazienti con stoma o tracheostoma) come pure la pedicure per diabetici,
   - 11. cure in caso di turbe dell’evacuazione urinaria o intestinale, compresa la ginnastica di riabilitazione in caso d’incontinenza,
   - 12. assistenza per bagni medicinali parziali o completi; applicazione d’impacchi, cataplasmi e fango,
-  - 13.[^60] assistenza per l’applicazione di terapie mediche nella prassi quotidiana, quali l’esercizio di strategie d’intervento e le istruzioni comportamentali per i casi di aggressione, paura e psicosi deliranti,
-  - 14.[^61] sostegno alle persone malate psichicamente in situazioni di crisi, volto segnatamente a impedire attacchi acuti pericolosi per loro stesse e per gli altri;
+  - 13.[^58] assistenza per l’applicazione di terapie mediche nella prassi quotidiana, quali l’esercizio di strategie d’intervento e le istruzioni comportamentali per i casi di aggressione, paura e psicosi deliranti,
+  - 14.[^59] sostegno alle persone malate psichicamente in situazioni di crisi, volto segnatamente a impedire attacchi acuti pericolosi per loro stesse e per gli altri;
 - c.
   cure di base:
   - 1. cure di base generali per i pazienti dipendenti quali: bendare le gambe, infilare le calze compressive, rifacimento del letto, installazione del paziente, esercizi di mobilizzazione, prevenzione antidecubito, prevenzione e cure delle lesioni cutanee conseguenti a una terapia; aiuto alle cure d’igiene corporale e della bocca, a vestire e svestire il paziente e a nutrirlo,
-  - 2.[^62] provvedimenti volti a sorvegliare e assistere persone malate psichicamente nel quadro delle attività fondamentali quotidiane, quali: l’elaborazione e l’attuazione di un ritmo di vita strutturato adeguato, una pratica mirata alla creazione e all’incoraggiamento di contatti sociali e l’assistenza nell’ambito dell’aiuto all’orientamento e dell’applicazione di misure di sicurezza.
+  - 2.[^60] provvedimenti volti a sorvegliare e assistere persone malate psichicamente nel quadro delle attività fondamentali quotidiane, quali: l’elaborazione e l’attuazione di un ritmo di vita strutturato adeguato, una pratica mirata alla creazione e all’incoraggiamento di contatti sociali e l’assistenza nell’ambito dell’aiuto all’orientamento e dell’applicazione di misure di sicurezza.
 
 <sup>2</sup>
 
 <sup>bis</sup> Devono essere soddisfatte le seguenti condizioni:
 
 - a. le prestazioni di cui al capoverso 2 lettera a numero 3 devono essere fornite da un infermiere (art. 49 OAMal) che possa attestare un’attività pratica di due anni in collaborazione interdisciplinare e reti di gestione dei pazienti;
-- b. la valutazione se occorra attuare i provvedimenti di cui al capoverso 2 lettere b numeri 13 e 14 e c numero 2 deve essere effettuata da un infermiere (art. 49 OAMal) che possa attestare un’attività pratica di due anni nel ramo della psichiatria.[^63]
+- b. la valutazione se occorra attuare i provvedimenti di cui al capoverso 2 lettere b numeri 13 e 14 e c numero 2 deve essere effettuata da un infermiere (art. 49 OAMal) che possa attestare un’attività pratica di due anni nel ramo della psichiatria.[^61]
 
-<sup>2ter</sup> Le prestazioni possono essere fornite ambulatoriamente o in una casa di cura. Possono altresì essere fornite esclusivamente durante il giorno o durante la notte.[^64]
+<sup>2ter</sup> Le prestazioni possono essere fornite ambulatoriamente o in una casa di cura. Possono altresì essere fornite esclusivamente durante il giorno o durante la notte.[^62]
 
-<sup>3</sup> Sono considerate prestazioni delle cure acute e transitorie ai sensi dell’articolo 25*a* capoverso 2 LAMal le prestazioni previste al capoverso 2, effettuate da persone e istituti di cui al capoverso 1 lettere a–c secondo la valutazione dei bisogni di cui al capoverso 2 lettera a e all’articolo 8 dopo un soggiorno ospedaliero e previa prescrizione di un medico dell’ospedale.[^65]
+<sup>3</sup> Sono considerate prestazioni delle cure acute e transitorie ai sensi dell’articolo 25*a* capoverso 2 LAMal le prestazioni previste al capoverso 2, effettuate da persone e istituti di cui al capoverso 1 lettere a–c secondo la valutazione dei bisogni di cui al capoverso 2 lettera a e all’articolo 8 dopo un soggiorno ospedaliero e previa prescrizione di un medico dell’ospedale.[^63]
 
-###### Art. 7a[^66] Contributi
+###### Art. 7a[^64] Contributi
 
 <sup>1</sup>
 
@@ -277,7 +278,7 @@ Nel caso dei fornitori di prestazioni di cui all’articolo 7 capoverso 1 letter
 
 - a. per le prestazioni di cui all’articolo 7 capoverso 2 lettera a: 76.90 franchi all’ora;
 - b. per le prestazioni di cui all’articolo 7 capoverso 2 lettera b: 63.00 franchi all’ora;
-- c. per le prestazioni di cui all’articolo 7 capoverso 2 lettera c: 52.60 franchi all’ora.[^67]
+- c. per le prestazioni di cui all’articolo 7 capoverso 2 lettera c: 52.60 franchi all’ora.[^65]
 
 <sup>2</sup> Il rimborso dei contributi di cui al capoverso 1 è calcolato per unità di tempo di 5 minuti. Il rimborso minimo è di 10 minuti.
 
@@ -296,32 +297,32 @@ Nel caso dei fornitori di prestazioni di cui all’articolo 7 capoverso 1 letter
 - i. per bisogni di cure da 161 a 180 minuti: 86.40 franchi;
 - j. per bisogni di cure da 181 a 200 minuti: 96.00 franchi;
 - k. per bisogni di cure da 201 a 220 minuti: 105.60 franchi;
-- l. per bisogni di cure superiori a 220 minuti: 115.20 franchi.[^68]
+- l. per bisogni di cure superiori a 220 minuti: 115.20 franchi.[^66]
 
 <sup>4</sup> Nel caso delle strutture diurne o notturne di cui all’articolo 7 capoverso 2<sup>ter</sup>, l’assicurazione versa per ogni giorno o per ogni notte, per le prestazioni secondo l’articolo 7 capoverso 2, i contributi previsti al capoverso 3.
 
-###### Art. 7b[^69] Assunzione dei costi per le prestazioni delle cure acute e transitorie
+###### Art. 7b[^67] Assunzione dei costi per le prestazioni delle cure acute e transitorie
 
 <sup>1</sup> Il Cantone di domicilio e gli assicuratori assumono i costi per le prestazioni delle cure acute e transitorie in funzione della loro quotaparte rispettiva. Il Cantone di domicilio fissa per ogni anno civile, al più tardi nove mesi prima dell’inizio dello stesso, la quotaparte cantonale per gli abitanti del Cantone. La quotaparte cantonale ammonta almeno al 55 per cento.
 
-<sup>2</sup> Il Cantone di domicilio versa la sua quotaparte direttamente al fornitore di prestazioni. Le modalità vengono concordate tra il fornitore di prestazioni e il Cantone di domicilio. L’assicuratore e il Cantone di domicilio possono convenire che il Cantone paghi la sua quotaparte all’assicuratore e che quest’ultimo versi entrambe le quoteparti al fornitore di prestazioni. La fatturazione tra il fornitore di prestazioni e l’assicuratore è disciplinata dall’articolo 42 LAMal[^70].
+<sup>2</sup> Il Cantone di domicilio versa la sua quotaparte direttamente al fornitore di prestazioni. Le modalità vengono concordate tra il fornitore di prestazioni e il Cantone di domicilio. L’assicuratore e il Cantone di domicilio possono convenire che il Cantone paghi la sua quotaparte all’assicuratore e che quest’ultimo versi entrambe le quoteparti al fornitore di prestazioni. La fatturazione tra il fornitore di prestazioni e l’assicuratore è disciplinata dall’articolo 42 LAMal[^68].
 
-###### Art. 8[^71] Prescrizione o mandato medico
+###### Art. 8[^69] Prescrizione o mandato medico
 
-<sup>1</sup> La prescrizione o il mandato medico determina se il paziente necessita di prestazioni secondo l’articolo 7 capoverso 2 o di cure acute e transitorie secondo l’articolo 25a capoverso 2 LAMal[^72]. Nella prescrizione o nel mandato il medico può dichiarare necessarie determinate prestazioni secondo l’articolo 7 capoverso 2.
+<sup>1</sup> La prescrizione o il mandato medico determina se il paziente necessita di prestazioni secondo l’articolo 7 capoverso 2 o di cure acute e transitorie secondo l’articolo 25a capoverso 2 LAMal[^70]. Nella prescrizione o nel mandato il medico può dichiarare necessarie determinate prestazioni secondo l’articolo 7 capoverso 2.
 
 <sup>2</sup>
 
 La durata della prescrizione o del mandato medico non può superare:
 
-- a.[^73] nove mesi per le prestazioni di cui all’articolo 7 capoverso 2;
+- a.[^71] nove mesi per le prestazioni di cui all’articolo 7 capoverso 2;
 - b. due settimane per le cure acute e transitorie di cui all’articolo 25*a* capoverso 2 LAMal.
 
 <sup>3</sup> Per le persone che ricevono un assegno per grandi invalidi dell’assicurazione vecchiaia e superstiti, dell’assicurazione invalidità o dell’assicurazione infortuni a causa di una grande invalidità di grado medio o elevato, il mandato medico o la prescrizione medica è di durata illimitata per quanto concerne le prestazioni attinenti alla grande invalidità. L’assicurato deve comunicare all’assicuratore l’esito della revisione dell’assegno per grandi invalidi. Al termine di una siffatta revisione, il mandato medico o la prescrizione medica vanno rinnovati.
 
 <sup>4</sup> Le prescrizioni e i mandati medici di cui al capoverso 2 lettera a possono essere prorogati.
 
-###### Art. 8a[^74] Valutazione dei bisogni
+###### Art. 8a[^72] Valutazione dei bisogni
 
 <sup>1</sup> I bisogni delle prestazioni di cui all’articolo 7 capoverso 2, necessarie per attuare la prescrizione o il mandato medico di cui all’articolo 8 (valutazione dei bisogni), sono valutati da un infermiere di cui all’articolo 49 OAMal in collaborazione con il paziente o i suoi familiari. Il risultato della valutazione dei bisogni deve essere trasmesso immediatamente per informazione al medico che ha emesso la prescrizione o il mandato.
 
@@ -331,13 +332,13 @@ La durata della prescrizione o del mandato medico non può superare:
 
 <sup>4</sup> Essa si basa su criteri uniformi. Il risultato è registrato in un formulario uniforme elaborato congiuntamente dai fornitori di prestazioni e dagli assicuratori. Nel formulario deve essere segnatamente indicato il tempo necessario previsto.
 
-<sup>5</sup> Lo strumento utilizzato per la valutazione dei bisogni deve consentire la registrazione di dati sugli indicatori medici della qualità di cui all’articolo 59*a* capoverso 1 lettera f LAMal[^75] per mezzo di dati di routine rilevati durante la valutazione dei bisogni.
+<sup>5</sup> Lo strumento utilizzato per la valutazione dei bisogni deve consentire la registrazione di dati sugli indicatori medici della qualità di cui all’articolo 59*a* capoverso 1 lettera f LAMal[^73] per mezzo di dati di routine rilevati durante la valutazione dei bisogni.
 
 <sup>6</sup> L’assicuratore può esigere che gli siano comunicati gli elementi della valutazione dei bisogni concernenti le prestazioni di cui all’articolo 7 capoverso 2.
 
 <sup>7</sup> Dopo una proroga o un rinnovo di un mandato medico o di una prescrizione medica, è necessaria una nuova valutazione dei bisogni.
 
-###### Art. 8b[^76] Valutazione dei bisogni nelle case di cura
+###### Art. 8b[^74] Valutazione dei bisogni nelle case di cura
 
 <sup>1</sup>
 
@@ -358,29 +359,29 @@ Gli studi dei tempi di cui al capoverso 1 lettera b devono:
 - b. essere stati effettuati in Svizzera;
 - c. essere sufficientemente rappresentativi della totalità dei pazienti delle case di cura ai quali è applicato lo strumento.
 
-###### Art. 8c[^77] Procedura di controllo
+###### Art. 8c[^75] Procedura di controllo
 
-La procedura di controllo serve a verificare la valutazione dei bisogni e a controllare il valore terapeutico e l’economicità delle prestazioni dei fornitori di prestazioni di cui all’articolo 7 capoverso 1 lettere a e b. Se la valutazione dei bisogni prevede oltre 60 ore di cure per trimestre, il medico di fiducia (art. 57 LAMal[^78]) può verificarla. Se prevede meno di 60 ore per trimestre, il medico di fiducia effettua sistematiche verifiche per campionatura. I fornitori di prestazioni e gli assicuratori possono concordare ulteriori disciplinamenti della procedura di controllo.
+La procedura di controllo serve a verificare la valutazione dei bisogni e a controllare il valore terapeutico e l’economicità delle prestazioni dei fornitori di prestazioni di cui all’articolo 7 capoverso 1 lettere a e b. Se la valutazione dei bisogni prevede oltre 60 ore di cure per trimestre, il medico di fiducia (art. 57 LAMal[^76]) può verificarla. Se prevede meno di 60 ore per trimestre, il medico di fiducia effettua sistematiche verifiche per campionatura. I fornitori di prestazioni e gli assicuratori possono concordare ulteriori disciplinamenti della procedura di controllo.
 
-###### Art. 9[^79] Fatturazione
+###### Art. 9[^77] Fatturazione
 
 <sup>1</sup> Le prestazioni di cui all’articolo 7 capoverso 2 effettuate da infermieri o da organizzazioni di cure e d’aiuto a domicilio devono essere fatturate secondo il tipo di prestazione fornita.
 
 <sup>2</sup> Le prestazioni di cui all’articolo 7 capoverso 2 effettuate nelle case di cura devono essere fatturate secondo il bisogno di cure.
 
-###### Art. 9a[^80]
+###### Art. 9a[^78]
 
-### Sezione 3a:[^81] Consulenza nutrizionale
+### Sezione 3a:[^79] Consulenza nutrizionale
 
-###### Art. 9b[^82]
+###### Art. 9b[^80]
 
 <sup>1</sup>
 
-I dietisti autorizzati ai sensi dell’articolo 50*a* OAMal e le organizzazioni di dietetica autorizzate ai sensi dell’articolo 52*c* OAMal prestano consulenza, previa prescrizione medica o su mandato medico, ai pazienti affetti dalle malattie seguenti:[^83]
+I dietisti autorizzati ai sensi dell’articolo 50*a* OAMal e le organizzazioni di dietetica autorizzate ai sensi dell’articolo 52*c* OAMal prestano consulenza, previa prescrizione medica o su mandato medico, ai pazienti affetti dalle malattie seguenti:[^81]
 
-- a.[^84] turbe del metabolismo;
-- b.[^85] obesità (indice di massa corporea [IMC] superiore a 30) e malattie conseguenti al sovrappeso e concomitanti;
-- b<sup>bis</sup>.[^86] obesità e sovrappeso nel quadro di una «terapia individuale multiprofessionale ambulatoriale strutturata per bambini e adolescenti affetti da sovrappeso o obesità » di cui all’allegato 1 numero 4;
+- a.[^82] turbe del metabolismo;
+- b.[^83] obesità (indice di massa corporea [IMC] superiore a 30) e malattie conseguenti al sovrappeso e concomitanti;
+- b<sup>bis</sup>.[^84] obesità e sovrappeso nel quadro di una «terapia individuale multiprofessionale ambulatoriale strutturata per bambini e adolescenti affetti da sovrappeso o obesità » di cui all’allegato 1 numero 4;
 - c. malattie cardiovascolari;
 - d. malattie del sistema digestivo;
 - e. malattie dei reni;
@@ -391,7 +392,7 @@ I dietisti autorizzati ai sensi dell’articolo 50*a* OAMal e le organizzazioni 
 
 <sup>3</sup> Affinché la cura continui ad essere rimunerata dopo 12 consultazioni, il medico curante deve trasmettere al medico di fiducia una proposta debitamente motivata. Il medico di fiducia propone all’assicuratore se e in quale misura la consulenza nutrizionale può essere continuata a carico dell’assicurazione.
 
-### Sezione 3b:[^87] Consulenza ai diabetici
+### Sezione 3b:[^85] Consulenza ai diabetici
 
 ###### Art. 9c
 
@@ -404,22 +405,22 @@ L’assicurazione assume i costi della consulenza ai diabetici prestata previa p
 
 <sup>2</sup> La consulenza ai diabetici comprende i consigli e l’istruzione attinenti all’ambito delle cure (*Diabetes mellitus*).
 
-<sup>3</sup> L’assicurazione assume al massimo i costi di dieci sedute per prescrizione medica. Se la consulenza dev’essere continuata a carico dell’assicuratore dopo dieci sedute, il medico curante deve informare il medico di fiducia e trasmettergli une proposta debitamente motivata. Il medico di fiducia la esamina e propone se e in quale misura la consulenza può essere continuata a carico dell’assicurazione.[^88]
+<sup>3</sup> L’assicurazione assume al massimo i costi di dieci sedute per prescrizione medica. Se la consulenza dev’essere continuata a carico dell’assicuratore dopo dieci sedute, il medico curante deve informare il medico di fiducia e trasmettergli une proposta debitamente motivata. Il medico di fiducia la esamina e propone se e in quale misura la consulenza può essere continuata a carico dell’assicurazione.[^86]
 
 <sup>4</sup> I dietisti (art. 50*a*OAMal) che operano in centri di consulenza dell’Associazione svizzera per il diabete possono effettuare le prestazioni di cui all’articolo 9*b* capoverso 1 lettera a e capoversi 2 e 3.
 
 ### Sezione 4: Logopedia
 
-###### Art. 10[^89] Principio
+###### Art. 10[^87] Principio
 
-I logopedisti autorizzati ai sensi dell’articolo 50 OAMal e le organizzazioni di logopedia autorizzate ai sensi dell’articolo 52*b*OAMal curano, previa prescrizione medica, i pazienti affetti da turbe del linguaggio, dell’articolazione, della voce, della dizione e della deglutizione conseguenti a:[^90]
+I logopedisti autorizzati ai sensi dell’articolo 50 OAMal e le organizzazioni di logopedia autorizzate ai sensi dell’articolo 52*b*OAMal curano, previa prescrizione medica, i pazienti affetti da turbe del linguaggio, dell’articolazione, della voce, della dizione e della deglutizione conseguenti a:[^88]
 
 - a. affezioni neurologiche di origine infettiva, traumatica, postoperatoria, tossica, tumorale, vascolare, ipossica o degenerativa;
 - b. affezioni foniatriche (in particolare malformazione parziale o totale delle labbra, della lingua, del palato, della mascella o della laringe; disturbi della muscolatura orofacciale o della funzione laringea di origine infettiva, traumatica, postoperatoria, tumorale o funzionale).
 
 ###### Art. 11 Condizioni
 
-<sup>1</sup> L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di dodici sedute di terapia logopedica fermo restando che il primo trattamento deve avvenire entro otto settimane dalla prescrizione medica.[^91]
+<sup>1</sup> L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di dodici sedute di terapia logopedica fermo restando che il primo trattamento deve avvenire entro otto settimane dalla prescrizione medica.[^89]
 
 <sup>2</sup> Per la rimunerazione di ulteriori sedute è necessaria una nuova prescrizione medica.
 
@@ -429,15 +430,15 @@ I logopedisti autorizzati ai sensi dell’articolo 50 OAMal e le organizzazioni 
 
 <sup>5</sup> I rapporti trasmessi al medico di fiducia in applicazione dei capoversi 3 e 4 possono contenere unicamente le indicazioni necessarie a stabilire la rimunerazione obbligatoria dell’assicuratore.
 
-### Sezione 5:[^92] Neuropsicologia
+### Sezione 5:[^90] Neuropsicologia
 
 ###### Art. 11a
 
-<sup>1</sup> L’assicurazione assume i costi delle prestazioni diagnostiche effettuate, previa prescrizione medica, da neuropsicologi autorizzati ai sensi dell’articolo 50*b*OAMal o da organizzazioni di neuropsicologia autorizzate ai sensi dell’articolo 52*d* OAMal.[^93]
+<sup>1</sup> L’assicurazione assume i costi delle prestazioni diagnostiche effettuate, previa prescrizione medica, da neuropsicologi autorizzati ai sensi dell’articolo 50*b*OAMal o da organizzazioni di neuropsicologia autorizzate ai sensi dell’articolo 52*d* OAMal.[^91]
 
 <sup>2</sup> Assume al massimo, per ogni prescrizione medica, i costi di sei sedute. Per anno e paziente sono possibili solo due prescrizioni mediche.
 
-### Sezione 6:[^94] Psicoterapia praticata da psicologi
+### Sezione 6:[^92] Psicoterapia praticata da psicologi
 
 ###### Art. 11b
 
@@ -450,7 +451,9 @@ L’assicurazione assume i costi delle prestazioni della psicoterapia praticata 
 
 <sup>2</sup> Per le prestazioni di cui al capoverso 1 lettera a l’assicurazione assume al massimo i costi di 15 sedute d’accertamento e di terapia per ogni prescrizione medica. Prima del termine delle sedute prescritte, lo psicologo psicoterapeuta redige un rapporto all’attenzione del medico prescrivente.
 
-<sup>3</sup> Se la psicoterapia per le prestazioni di cui al capoverso 1 lettera a deve proseguire dopo 30 sedute, si applica per analogia la procedura di cui all’articolo 3*b*. Il rapporto con la proposta di proseguire la psicoterapia è presentato dal medico prescrivente e contiene una valutazione del caso da parte di uno specialista in possesso di un titolo di perfezionamento in psichiatria e psicoterapia o in psichiatria e psicoterapia infantile e adolescenziale.
+<sup>3</sup> Se la psicoterapia per le prestazioni di cui al capoverso 1 lettera a deve proseguire dopo 30 sedute, si applica per analogia la procedura di cui all’articolo 3*b*. Il rapporto con la proposta di proseguire la psicoterapia è presentato dal medico prescrivente.[^93]
+
+3<sup>bis</sup> In caso di psicoterapia praticata da psicologi su prescrizione di un medico con un titolo di perfezionamento federale o estero riconosciuto in medicina interna generale o in pediatria, è necessario allegare al rapporto di cui al capoverso 3 una valutazione del caso da parte di uno specialista in possesso di un titolo di perfezionamento in psichiatria e psicoterapia o in psichiatria e psicoterapia infantile e adolescenziale.[^94]
 
 <sup>4</sup> Per le prestazioni di cui al capoverso 1 lettera b l’assicurazione assume al massimo i costi di 10 sedute d’accertamento e di terapia.
 
@@ -504,23 +507,23 @@ L’assicurazione assume i costi delle seguenti vaccinazioni profilattiche alle 
 
 | Misura | Condizione |
 |---|---|
-| a. Vaccinazione e richiami contro difterite, tetano, pertosse, poliomielite; vaccinazione contro morbillo, orecchioni, rosolia | Secondo il «Calendario vaccinale svizzero 2021» (Calendario vaccinale 2021)[^99] [^100] curato dall’Ufficio federale della sanità pubblica (UFSP) e dalla Commissione federale per le vaccinazioni (CFV). |
-| b. Vaccinazione contro l’Haemophilus influenzae | Secondo il Calendario vaccinale 2021, per i bambini fino al compimento dei 5 anni. |
-| c. Vaccinazione contro l’influenza | 1. Vaccinazione annuale per le persone esposte a un elevato rischio di complicazioni secondo il Calendario vaccinale 2021.2. In caso di minaccia di pandemia d’influenza o nel corso di tale pandemia, per coloro ai quali l’UFSP raccomanda una vaccinazione[^101]. Questa prestazione non è soggetta ad alcuna franchigia. Per la vaccinazione, compreso il vaccino, viene concordato un rimborso forfettario. |
-| d. Vaccinazione contro l’epatite B | Secondo il Calendario vaccinale 2021. Se effettuata per motivi professionali o di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
+| a. Vaccinazione e richiami contro difterite, tetano, pertosse, poliomielite; vaccinazione contro morbillo, orecchioni, rosolia | Secondo il «Calendario vaccinale svizzero 2022»[^99] (Calendario vaccinale 2022)[^100] curato dall’Ufficio federale della sanità pubblica (UFSP) e dalla Commissione federale per le vaccinazioni (CFV). |
+| b. Vaccinazione contro l’Haemophilus influenzae | Secondo il Calendario vaccinale 2022, per i bambini fino al compimento dei 5 anni. |
+| c. Vaccinazione contro l’influenza | 1. Vaccinazione annuale per le persone esposte a un elevato rischio di complicazioni secondo il Calendario vaccinale 2022.2. In caso di minaccia di pandemia d’influenza o nel corso di tale pandemia, per coloro ai quali l’UFSP raccomanda una vaccinazione[^101]. Questa prestazione non è soggetta ad alcuna franchigia. Per la vaccinazione, compreso il vaccino, viene concordato un rimborso forfettario. |
+| d. Vaccinazione contro l’epatite B | Secondo il Calendario vaccinale 2022. Se effettuata per motivi professionali o di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
 | e.[^102] ... |  |
-| f. Vaccinazione contro gli pneumococchi | Secondo il Calendario vaccinale 2021, per i bambini fino al compimento dei 5 anni. |
-| g. Vaccinazione contro <br>i meningococchi | Secondo il Calendario vaccinale 2021. Sono assunti unicamente i costi della vaccinazione effettuata con vaccini omologati per il relativo gruppo d’età. Se effettuata per motivi professionali o di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
-| h. Vaccinazione contro la tubercolosi | Con il vaccino BCG secondo il Calendario vaccinale 2021. |
-| i Vaccinazione contro l’encefalite da zecca (FSME) | Secondo il Calendario vaccinale 2021. Se effettuata per motivi professionali, i costi non sono assunti dall’assicurazione. |
-| j. Vaccinazione contro la varicella | Secondo il Calendario vaccinale 2021. |
-| k. Vaccinazione contro i virus del papilloma umano (HPV) | 1. Secondo il Calendario vaccinale 2021:a. vaccinazione di base delle ragazze dal compimento dell’11° anno di età al compimento del 15° anno di età;b. vaccinazione delle ragazze e delle donne dal compimento del 15° anno di età al compimento del 27° anno di età; c. vaccinazione complementare dei ragazzi e degli uomini dal compimento dell’11° anno di età al compimento del 27° anno di età.2. Vaccinazione nel quadro di programmi cantonali di vaccinazione che devono soddisfare i seguenti requisiti minimi:a. l’informazione ai giovani appartenenti ai gruppi target e ai loro genitori (o rappresentanti legali) in merito alla disponibilità della vaccinazione e alle raccomandazioni dell’UFSP e della CFV secondo il numero 1 è garantita;b. la completezza delle vaccinazioni è ricercata;c. le prestazioni e gli obblighi dei responsabili del programma, dei medici che effettuano le vaccinazioni e degli assicuratori-malattie sono definiti;d. il rilevamento di dati, il conteggio, i flussi delle informazioni e delle finanze sono disciplinati.3. Questa prestazione non è soggetta ad alcuna franchigia. Per la vaccinazione, compreso il vaccino, viene concordato un rimborso forfettario.4. L’assunzione dei costi del vaccino nonavalente è in fase di valutazione fino al 31 dicembre 2022. |
-| l. Vaccinazione contro l’epatite A | Secondo il Calendario vaccinale 2021. Per le seguenti persone:– per pazienti affetti da una malattia cronica del fegato– per bambini provenienti da Paesi con un’endemicità media o elevata che vivono in Svizzera e che ritornano al loro Paese d’origine per un soggiorno temporaneo– per persone che si iniettano droghe– per uomini che hanno contatti sessuali con altri uomini al di fuori di una relazione stabile. Vaccinazione post-esposizione entro sette giorni dall’esposizione. Se effettuata per motivi professionali o di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
-| m.[^103] Vaccinazione contro la rabbia | Vaccinazione in seguito a esposizione a un animale affetto, o sospettato di essere affetto, dalla rabbia secondo le Direttive e raccomandazioni del 27 gennaio 2021 dell’Ufficio federale della sanità pubblica e della Commissione federale per le vaccinazioni[^104]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
-| n.[^105] Vaccinazione contro la COVID-19 | 1. Immunizzazione di base durante un’epidemia di COVID-19 per le persone particolarmente a rischio.2. Vaccinazione di richiamo durante un’epidemia di COVID-19 per le persone particolarmente a rischio. In valutazione. Le prestazioni elencate nei numeri 1 e 2 non sono soggette a franchigia. Per la vaccinazione, incluso il vaccino, viene concordato un rimborso forfettario. |
-| o.[^106] Vaccinazione contro l’herpes zoster | Con il vaccino a subunità adiuvato. Per gruppi d’età e gruppi a rischio secondo le raccomandazioni di vaccinazione del 22 novembre 2021 dell’Ufficio federale della sanità pubblica e della Commissione federale per le vaccinazioni[^107]. |
+| f.[^103] Vaccinazione contro gli pneumococchi | Secondo il Calendario vaccinale 2022. Per i bambini fino al compimento dei 5 anni nonché per le persone a partire dai 65 anni con maggiore rischio d’infezione invasiva. |
+| g.[^104] Vaccinazione contro <br>i meningococchi | Contro i sierogruppi ACWY, secondo il Calendario vaccinale 2022. Contro il sierogruppo B secondo la «Raccomandazione di vaccinazione contro i meningococchi B per le persone con maggiore rischio di malattia» del 23 maggio 2022[^105], e la «Raccomandazione per la profilassi post-esposizione da meningococco (MIM)» del 16 maggio 2022[^106]. Sono assunti unicamente i costi della vaccinazione effettuata con vaccini omologati per il relativo gruppo d’età. Se effettuata per motivi professionali o di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
+| h. Vaccinazione contro la tubercolosi | Con il vaccino BCG secondo il Calendario vaccinale 2022. |
+| i Vaccinazione contro l’encefalite da zecca (FSME) | Secondo il Calendario vaccinale 2022. Se effettuata per motivi professionali, i costi non sono assunti dall’assicurazione. |
+| j.[^107] Vaccinazione contro la varicella | Vaccinazioni di base e di recupero secondo le raccomandazioni di vaccinazione dell’Ufficio federale della sanità pubblica e della Commissione federale per le vaccinazioni del 31 ottobre 2022[^108]. Sono assunti unicamente i costi della vaccinazione effettuata con vaccini omologati per il relativo gruppo d’età. |
+| k.[^109] Vaccinazione contro i <br>virus del papilloma umano (HPV) | 1. Secondo il Calendario vaccinale 2022:a. vaccinazione di base delle ragazze dal compimento dell’11° anno di età al compimento del 15° anno di età;b. vaccinazione delle ragazze e delle donne dal compimento del 15° anno di età al compimento del 27° anno di età; c. vaccinazione complementare dei ragazzi e degli uomini dal compimento dell’11° anno di età al compimento del 27° anno di età.2. Vaccinazione nel quadro di programmi cantonali di vaccinazione che devono soddisfare i seguenti requisiti minimi:a. l’informazione ai giovani appartenenti ai gruppi target e ai loro genitori (o rappresentanti legali) in merito alla disponibilità della vaccinazione e alle raccomandazioni dell’UFSP e della CFV secondo il numero 1 è garantita;b. la completezza delle vaccinazioni è ricercata;c. le prestazioni e gli obblighi dei responsabili del programma, dei medici che effettuano le vaccinazioni e degli assicuratori-malattie sono definiti;d. il rilevamento di dati, il conteggio, i flussi delle informazioni e delle finanze sono disciplinati.3. Questa prestazione non è soggetta ad alcuna franchigia. Per la vaccinazione, compreso il vaccino, viene concordato un rimborso forfettario. |
+| l. Vaccinazione contro l’epatite A | Secondo il Calendario vaccinale 2022. Per le seguenti persone:– per pazienti affetti da una malattia cronica del fegato– per bambini provenienti da Paesi con un’endemicità media o elevata che vivono in Svizzera e che ritornano al loro Paese d’origine per un soggiorno temporaneo– per persone che si iniettano droghe– per uomini che hanno contatti sessuali con altri uomini al di fuori di una relazione stabile. Vaccinazione post-esposizione entro sette giorni dall’esposizione. Se effettuata per motivi professionali o di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
+| m.[^110] Vaccinazione contro la rabbia | Vaccinazione in seguito a esposizione a un animale affetto, o sospettato di essere affetto, dalla rabbia secondo il Calendario vaccinale 2022. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
+| n.[^111] Vaccinazione contro la COVID-19 | 1. Immunizzazione di base durante un’epidemia di COVID-19 per le persone particolarmente a rischio.2. Vaccinazione di richiamo durante un’epidemia di COVID-19 per le persone particolarmente a rischio. In valutazione. Le prestazioni elencate nei numeri 1 e 2 non sono soggette a franchigia. Per la vaccinazione, incluso il vaccino, viene concordato un rimborso forfettario. |
+| o.[^112] Vaccinazione contro l’herpes zoster | Con il vaccino a subunità adiuvato. Per gruppi d’età e gruppi a rischio secondo il Calendario vaccinale 2022. |
 
-###### Art. 12b[^108] Misure di profilassi di malattie
+###### Art. 12b[^113] Misure di profilassi di malattie
 
 L’assicurazione assume i costi delle seguenti misure di profilassi di malattie alle condizioni elencate:
 
@@ -528,55 +531,53 @@ L’assicurazione assume i costi delle seguenti misure di profilassi di malattie
 |---|---|
 | a. Profilassi alla vitamina K | Per i neonati (3 dosi). |
 | b. Profilassi del rachitismo mediante vitamina D | Durante il primo anno. |
-| c.[^109] Profilassi post-esposizione ad HIV | Secondo le raccomandazioni dell’UFSP del 24 novembre 2014 (Bollettino dell’UFSP n. 48, 2014)[^110]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
-| d.[^111] Immunizzazione passiva post-esposizione | Secondo le raccomandazioni dell’UFSP e della CFV (direttive e raccomandazioni «immunizzazione passiva post-esposizione» dell’ottobre 2004)[^112]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
-| e.[^113] Mastectomia e/o annessectomia profilattica | Per le portatrici di mutazioni o delezioni del gene BRCA1 o BRCA2. |
-| f.[^114] Vaccinazione passiva con Epatite B-Immunglobuline | Per i neonati di madri HBsAg-positive. |
-| g.[^115] Anticorpi monoclonali per la profilassi del RSV | Indicazione secondo le raccomandazioni «Konsensus Statement zur Prävention von Respiratory Syncytial Virus (RSV)-Infektionen mit dem humanisierten monoklonalen Antikörper Palivizumab (Synagis®) (Update 2016)»[^116] del gruppo di lavoro interdisciplinare composto da membri del gruppo di malattie infettive pediatriche della Svizzera (PIGS), della Società svizzera di pneumologia pediatrica (SSPP), della Società svizzera di cardiologia pediatrica (SSCP) e della Società svizzera di neonatologia (SSN). |
-| h.[^117] Immunizzazione passiva con anticorpi anti-COVID-19 | Per le persone immunodeficienti con la massima priorità per la terapia di immunizzazione passiva secondo il «Position paper on the use of monoclonal antibodies against SARS-CoV-2 as passive immunisation treatments in severely immunocompromised persons in Switzerland», versione del 26 aprile 2022[^118], e per le persone con malattia falciforme. Sono assunti unicamente i costi per i preparati di anticorpi che hanno l’autorizzazione richiesta per le indicazioni in questione. |
-| [tab] |  |
-| [tab] |  |
+| c.[^114] Profilassi post-esposizione ad HIV | Secondo le raccomandazioni dell’UFSP del 24 novembre 2014 (Bollettino dell’UFSP n. 48, 2014)[^115]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
+| d.[^116] Immunizzazione passiva post-esposizione | Secondo le raccomandazioni dell’UFSP e della CFV (direttive e raccomandazioni «immunizzazione passiva post-esposizione» dell’ottobre 2004)[^117]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
+| e.[^118] Mastectomia e/o annessectomia profilattica | Per le portatrici di mutazioni o delezioni del gene BRCA1 o BRCA2. |
+| f.[^119] Vaccinazione passiva con Epatite B-Immunglobuline | Per i neonati di madri HBsAg-positive. |
+| g.[^120] Anticorpi monoclonali per la profilassi dell’RSV | Indicazione secondo le raccomandazioni «Konsensus Statement zur Prävention von Respiratory Syncytial Virus (RSV)-Infektionen mit dem humanisierten monoklonalen Antikörper Palivizumab (Synagis®) (Update 2016)»[^121] del gruppo di lavoro interdisciplinare composto da membri del gruppo di malattie infettive pediatriche della Svizzera (PIGS), della Società svizzera di pneumologia pediatrica (SSPP), della Società svizzera di cardiologia pediatrica (SSCP) e della Società svizzera di neonatologia (SSN). Per i bambini nati prematuri e affetti da displasia broncopolmonare: indicazione da parte di un medico specializzato in pediatria con formazione approfondita in neonatologia (programma di perfezionamento del 1° luglio 2015, riveduto il 17 giugno 2021[^122]) o pneumologia pediatrica (programma di perfezionamento del 1° luglio 2004, riveduto il 16 giugno 2016 [^123]). Per i bambini affetti da vizio cardiaco congenito emodinamicamente significativo: indicazione da parte di un medico specializzato in pediatria con formazione approfondita in cardiologia pediatrica (programma di perfezionamento del 1° luglio 2004, riveduto il 16 giugno 2016[^124]). |
+| h.[^125] Immunizzazione passiva con anticorpi anti-COVID-19 | Per le persone immunodeficienti con la massima priorità per la terapia di immunizzazione passiva secondo il «Position paper on the use of monoclonal antibodies against SARS-CoV-2 as passive immunisation treatments in severely immunocompromised persons in Switzerland», versione del 26 aprile 2022[^126], e per le persone con malattia falciforme. Sono assunti unicamente i costi per i preparati di anticorpi che hanno l’autorizzazione richiesta per le indicazioni in questione. |
 
-###### Art. 12c[^119] Esami sullo stato di salute generale
+###### Art. 12c[^127] Esami sullo stato di salute generale
 
 L’assicurazione assume i costi dei seguenti esami sullo stato di salute generale:
 
 | Misura | Condizione |
 |---|---|
-| a.[^120] Esame dello stato di salute e dello sviluppo del fanciullo in età prescolare | Secondo le liste di controllo «Esami preventivi» della Società svizzera di pediatria (4<sup>a</sup> edizione, Berna 2011[^121]). L’assunzione dei costi è prevista per al massimo otto esami. |
+| a.[^128] Esame dello stato di salute e dello sviluppo del fanciullo in età prescolare | Secondo le liste di controllo «Esami preventivi» della Società svizzera di pediatria (4<sup>a</sup> edizione, Berna 2011[^129]). L’assunzione dei costi è prevista per al massimo otto esami. |
 
-###### Art. 12d[^122] Misure per l’individuazione precoce di malattie in determinati gruppi a rischio
+###### Art. 12d[^130] Misure per l’individuazione precoce di malattie in determinati gruppi a rischio
 
 <sup>1</sup> L’assicurazione assume i costi delle seguenti misure per l’individuazione precoce di malattie in determinati gruppi a rischio alle condizioni elencate:
 
 | Misura | Condizione |
 |---|---|
-| a.[^123] Test HIV | Per i neonati di madri sieropositive. Per le altre persone, secondo la direttiva dell’UFSP del 18 maggio 2015[^124] «Test dell’HIV e consulenza su iniziativa del medico» (non disponibile in italiano). |
+| a.[^131] Test HIV | Per i neonati di madri sieropositive. Per le altre persone, secondo la direttiva dell’UFSP del 18 maggio 2015[^132] «Test dell’HIV e consulenza su iniziativa del medico» (non disponibile in italiano). |
 | b. Colonoscopia | In caso di cancro del colon in famiglia (ne sono stati affetti almeno 3 parenti di primo grado o uno prima dell’età di 30 anni). |
 | c. Esame della pelle | In caso di rischio accresciuto di melanoma in famiglia (melanoma riscontrato in un parente di primo grado). |
-| d.[^125] Mammografia digitale, <br>RMN mammaria | [tab]1.[^126] Per le donne con un rischio familiare di cancro del seno medio o molto elevato o con rischio individuale comparabile. Classificazione del rischio mediante modelli di calcolo del rischio (p. es. IBIS, CanRisk)La condizione per la classificazione nella categoria «rischio molto elevato» è una consulenza genetica secondo la lettera f. Indicazione, frequenza e metodo d’indagine adeguato al rischio e all’età secondo il documento di riferimento dell’UFSP «Protocollo di monitoraggio» (stato al 01/2021)[^127]. Il primo esame deve essere preceduto da un colloquio approfondito con spiegazioni e consulenza, che va documentato.2. Indicazione, colloquio con spiegazioni e consulenza nonché esecuzione della sorveglianza e ulteriori consulenza ed esame in caso di risultati anomali da parte di un centro di senologia certificato che soddisfi i requisiti secondo i «Criteri di qualità per la certificazione dei centri di senologia» della Lega svizzera contro il cancro e della Società svizzera di senologia, dell’ottobre 2014[^128], secondo le raccomandazioni «The requirements of a specialist Breast Centre» della European Society of Breast Cancer Specialists (EUSOMA)*,* pubblicate il 19 agosto 2013[^129], o secondo i criteri contenuti nell’«Erhebungsbogen Brustkrebszentren» della Deutsche Krebsgesellschaft e della Deutsche Gesellschaft für Senologie del 14 luglio 2016[^130].A titolo sussidiario gli esami mediante formazione d’immagini possono essere effettuati anche da fornitori di prestazioni che collaborano su base contrattuale con un centro di senologia certificato.Se l’esame deve essere eseguito in un altro centro, va precedentemente richiesta la garanzia speciale dell’assicuratore il quale tiene conto della raccomandazione del medico di fiducia. |
+| d.[^133] Mammografia digitale, <br>RMN mammaria | [tab]1.[^134] Per le donne con un rischio familiare di cancro del seno medio o molto elevato o con rischio individuale comparabile. Classificazione del rischio mediante modelli di calcolo del rischio (p. es. IBIS, CanRisk)La condizione per la classificazione nella categoria «rischio molto elevato» è una consulenza genetica secondo la lettera f. Indicazione, frequenza e metodo d’indagine adeguato al rischio e all’età secondo il documento di riferimento dell’UFSP «Protocollo di monitoraggio» (stato al 01/2021)[^135]. Il primo esame deve essere preceduto da un colloquio approfondito con spiegazioni e consulenza, che va documentato.2. Indicazione, colloquio con spiegazioni e consulenza nonché esecuzione della sorveglianza e ulteriori consulenza ed esame in caso di risultati anomali da parte di un centro di senologia certificato che soddisfi i requisiti secondo i «Criteri di qualità per la certificazione dei centri di senologia» della Lega svizzera contro il cancro e della Società svizzera di senologia, dell’ottobre 2014[^136], secondo le raccomandazioni «The requirements of a specialist Breast Centre» della European Society of Breast Cancer Specialists (EUSOMA)*,* pubblicate il 19 agosto 2013[^137], o secondo i criteri contenuti nell’«Erhebungsbogen Brustkrebszentren» della Deutsche Krebsgesellschaft e della Deutsche Gesellschaft für Senologie del 14 luglio 2016[^138].A titolo sussidiario gli esami mediante formazione d’immagini possono essere effettuati anche da fornitori di prestazioni che collaborano su base contrattuale con un centro di senologia certificato.Se l’esame deve essere eseguito in un altro centro, va precedentemente richiesta la garanzia speciale dell’assicuratore il quale tiene conto della raccomandazione del medico di fiducia. |
 | e. Test di contrattura muscolare in vitro in esito alla diagnosi di una predisposizione all’ipertermia maligna | Per persone che, durante un’anestesia, hanno presentato un episodio sospetto d’ipertermia maligna e per i consanguinei di primo grado di persone per le quali un’ipertermia maligna sotto anestesia è conosciuta ed è documentata una predisposizione all’ipertermia maligna. In un centro riconosciuto dall’European Malignant Hyperthermia Group. |
-| f.[^131] Consulenza genetica, indicazione per le analisi genetiche e prescrizione delle relative analisi di laboratorio in conformità dell’elenco delle analisi (EA), in caso di sospetta predisposizione a una malattia cancerogena ereditaria | A pazienti e familiari di primo grado di pazienti affetti da:– una sindrome ereditaria di cancro al seno e dell’ovaia– poliposi del colon/forma attenuata di poliposi del colon– sindrome ereditaria del carcinoma non poliposo del colon (hereditary non polypotic colon cancer HNPCC)– retinoblastoma. Da parte di medici specializzati in medicina genetica o di membri del «Network for Cancer Predisposition Testing and Counseling» del Gruppo svizzero di ricerca clinica sul cancro (SAAK) in grado di dimostrare di aver svolto una collaborazione scientifica con un medico specializzato in medicina genetica. |
-| g.[^132] Consulenza genetica, indicazione per le analisi genetiche e prescrizione delle relative analisi di laboratorio in conformità con l’elenco delle analisi (EA), in caso di sospetta predisposizione alla por-firia epatica acuta (porfiria intermittente acuta, porfiria variegata o coproporfiria ereditaria) | I familiari delle persone affette da una malattia sintomatica e comprovata che presentano un rischio quantomeno del 12,5 per cento di ereditare questa malattia genetica. [tab] |
+| f.[^139] Consulenza genetica, indicazione per le analisi genetiche e prescrizione delle relative analisi di laboratorio in conformità dell’elenco delle analisi (EA), in caso di sospetta predisposizione a una malattia cancerogena ereditaria | A pazienti e familiari di primo grado di pazienti affetti da:– una sindrome ereditaria di cancro al seno e dell’ovaia– poliposi del colon/forma attenuata di poliposi del colon– sindrome ereditaria del carcinoma non poliposo del colon (hereditary non polypotic colon cancer HNPCC)– retinoblastoma. Da parte di medici specializzati in medicina genetica o di membri del «Network for Cancer Predisposition Testing and Counseling» del Gruppo svizzero di ricerca clinica sul cancro (SAAK) in grado di dimostrare di aver svolto una collaborazione scientifica con un medico specializzato in medicina genetica. |
+| g.[^140] Consulenza genetica, indicazione per le analisi genetiche e prescrizione delle relative analisi di laboratorio in conformità con l’elenco delle analisi (EA), in caso di sospetta predisposizione alla por-firia epatica acuta (porfiria intermittente acuta, porfiria variegata o coproporfiria ereditaria) | I familiari delle persone affette da una malattia sintomatica e comprovata che presentano un rischio quantomeno del 12,5 per cento di ereditare questa malattia genetica. [tab] |
 
-<sup>2</sup> Se per l’attribuzione a un gruppo a rischio è presupposto un determinato grado di parentela con una o più persone malate, questo grado di parentela deve essere accertato in base a dati anamnestici in senso medico-biologico.[^133]
+<sup>2</sup> Se per l’attribuzione a un gruppo a rischio è presupposto un determinato grado di parentela con una o più persone malate, questo grado di parentela deve essere accertato in base a dati anamnestici in senso medico-biologico.[^141]
 
-###### Art. 12e[^134] Misure per l’individuazione precoce di malattie nella popolazione in generale
+###### Art. 12e[^142] Misure per l’individuazione precoce di malattie nella popolazione in generale
 
 L’assicurazione assume i costi delle seguenti misure per l’individuazione precoce di malattie nella popolazione in generale alle condizioni elencate:
 
 | Misura | Condizione |
 |---|---|
-| a.[^135] Screening di: fenilchetonuria, galattosemia, deficit in biotinidasi, sindrome adrenogenitale, ipotiroidismo congenito, carenza di acil-CoA deidrogenasi a catena media (MCAD), fibrosi cistica, aciduria glutarica di tipo 1, malattia delle urine a sciroppo d’acero, gravi deficienze immunitarie congenite. | Per i neonati. Analisi di laboratorio secondo l’Elenco delle analisi (EL). |
-| b.[^136] Esame ginecologico preventivo, compreso lo striscio | I primi due esami, compreso lo striscio (in particolare test di Papanicolau per l’individuazione precoce del carcinoma della cervice, citologia in strato sottile per l’individuazione precoce del carcinoma della cervice con metodi ThinPrep oppure Autocyte Prep/SurePath), con frequenza annuale, successivamente ogni tre anni. Questa frequenza è valevole se i risultati sono normali, altrimenti frequenza degli esami secondo la valutazione clinica. Il test per il virus del papilloma umano nello screening della cervice è escluso dall’assunzione dei costi. |
-| c.[^137] Mammografia di diagnosi precoce | Dal compimento dei 50 anni, ogni due anni. Nell’ambito di un programma di diagnosi precoce del cancro del seno secondo l’ordinanza del 23 giugno 1999[^138] sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia. Per questa prestazione non è riscossa nessuna franchigia. |
-| d.[^139] Individuazione precoce del carcinoma del colon | Persone di età compresa tra i 50 e i 69 anni. Metodi d’esame:– identificazione di sangue occulto nelle feci, ogni due anni, analisi di laboratorio secondo l’elenco delle analisi (EA), colonoscopia in caso di esito positivo oppure– colonoscopia, ogni dieci anni. Se l’esame si svolge nel quadro dei programmi nei Cantoni di Basilea Città, Berna, Friburgo, Ginevra, dei Grigioni, del Giura, di Lucerna, Neuchâtel, San Gallo, del Ticino, di Uri, Vaud o del Vallese, per la prestazione non è riscossa nessuna franchigia. |
+| a.[^143] Screening di: fenilchetonuria, galattosemia, deficit in biotinidasi, sindrome adrenogenitale, ipotiroidismo congenito, carenza di acil-CoA deidrogenasi a catena media (MCAD), fibrosi cistica, aciduria glutarica di tipo 1, malattia delle urine a sciroppo d’acero, gravi deficienze immunitarie congenite. | Per i neonati. Analisi di laboratorio secondo l’Elenco delle analisi (EL). |
+| b.[^144] Esame ginecologico preventivo, compreso lo striscio | I primi due esami, compreso lo striscio (in particolare test di Papanicolau per l’individuazione precoce del carcinoma della cervice, citologia in strato sottile per l’individuazione precoce del carcinoma della cervice con metodi ThinPrep oppure Autocyte Prep/SurePath), con frequenza annuale, successivamente ogni tre anni. Questa frequenza è valevole se i risultati sono normali, altrimenti frequenza degli esami secondo la valutazione clinica. Il test per il virus del papilloma umano nello screening della cervice è escluso dall’assunzione dei costi. |
+| c.[^145] Mammografia di diagnosi precoce | Dal compimento dei 50 anni, ogni due anni. Nell’ambito di un programma di diagnosi precoce del cancro del seno secondo l’ordinanza del 23 giugno 1999[^146] sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia. Per questa prestazione non è riscossa nessuna franchigia. |
+| d.[^147] Individuazione precoce del carcinoma del colon | Persone di età compresa tra i 50 e i 69 anni. Metodi d’esame:– identificazione di sangue occulto nelle feci, ogni due anni, analisi di laboratorio secondo l’elenco delle analisi (EA), colonoscopia in caso di esito positivo oppure– colonoscopia, ogni dieci anni. Se l’esame si svolge nel quadro dei programmi nei Cantoni di Basilea Campagna, Basilea Città, Berna, Friburgo, Ginevra, dei Grigioni, del Giura, di Lucerna, Neuchâtel, San Gallo, del Ticino, di Uri, Vaud o del Vallese, per la prestazione non è riscossa nessuna franchigia. |
 
 ## Capitolo 4: Prestazioni specifiche di maternità
 
 ###### Art. 13 Esami di controllo
 
-In caso di maternità, l’assicurazione assume gli esami di controllo seguenti (art. 29 cpv. 2 lett. a LAMal[^140]):
+In caso di maternità, l’assicurazione assume gli esami di controllo seguenti (art. 29 cpv. 2 lett. a LAMal[^148]):
 
 | Misura | Condizione |
 |---|---|
@@ -584,16 +585,16 @@ In caso di maternità, l’assicurazione assume gli esami di controllo seguenti 
 | 1. Sette esami in caso di gravidanza normale | – *Prima consultazione:* anamnesi, esame clinico e vaginale, consigli, esame delle varici e degli edemi alle gambe. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA).*–* *Ulteriori consultazioni:* controllo dello stato di salute generale, in particolare del peso, della pressione sanguigna, dello stato del fondo, uroscopia e ascoltazione dei toni cardiaci fetali. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA). Consulenza approfondita sulla gravidanza, segnatamente se insorgono disturbi in relazione ad essa.– Se i controlli sono effettuati esclusivamente da medici, questi ultimi segnalano all’assicurata che un colloquio di consulenza con la levatrice secondo l’articolo 14 è opportuno nel secondo trimestre di gravidanza. |
 | 2. In caso di gravidanza a rischio | Ripetizione di esami secondo la valutazione clinica |
 | b. Controllo agli ultrasuoni |  |
-| [tab]1.[^141] In caso di gravidanza normale: un esame di routine tra la 12<sup>a</sup> e la 14<sup>a</sup> settimana di gravidanza; un esame di routine tra la 20<sup>a</sup> e la 23<sup>a</sup> settimana di gravidanza | Dopo approfondito colloquio, con spiegazioni e consulenza, che dev’essere documentato. Effettuazione, secondo le «Raccomandazioni relative agli esami con ultrasuoni durante la gravidanza» della Società Svizzera di Ultrasuoni in Medicina (SSUM), Sezione ginecologia e ostetricia, 4<sup>a</sup> edizione (2019)[^142]. Solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012[^143]. |
+| [tab]1.[^149] In caso di gravidanza normale: un esame di routine tra la 12<sup>a</sup> e la 14<sup>a</sup> settimana di gravidanza; un esame di routine tra la 20<sup>a</sup> e la 23<sup>a</sup> settimana di gravidanza | Dopo approfondito colloquio, con spiegazioni e consulenza, che dev’essere documentato. Effettuazione, secondo le «Raccomandazioni relative agli esami con ultrasuoni durante la gravidanza» della Società Svizzera di Ultrasuoni in Medicina (SSUM), Sezione ginecologia e ostetricia, 4<sup>a</sup> edizione (2019)[^150]. Solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012[^151]. |
 | 2. In caso di gravidanza a rischio | Ripetizione di esami secondo la valutazione clinica. Solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012. |
-| [tab]b.<sup>bis</sup>Test del primo trimestre | Esame prenatale volto a valutare il rischio di trisomie 21, 18 e 13: in base alla misurazione della translucenza nucale nell’ecografia (tra la 12esima e la 14esima settimana), alla determinazione della PAPP-A e della ß-hCG libera nel sangue della madre, nonché ad altri fattori materni e fetali. Previa informazione secondo l’articolo 16 e concessione del diritto di autodeterminazione secondo l’articolo 18 della legge federale dell’8 ottobre 2004[^144] sugli esami genetici sull’essere umano (LEGU). Prescrizione e misurazione della translucenza nucale solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012. Analisi di laboratorio secondo l’elenco delle analisi (EA). |
-| [tab]b.<sup>ter</sup> Test prenatale non invasivo (TPNI) | Per l’identificazione di una trisomia 21, 18 o 13.<br> A partire dalla 12<sup>a</sup> settimana di gravidanza. Per le donne incinte presso le quali sussiste un rischio pari o superiore a 1:1000 che il feto sia affetto da una trisomia 21, 18 o 13. Determinazione del rischio e indicazione in caso di malformazioni visibili con l’ecografia secondo la comunicazione degli esperti n. 52 del 14 marzo 2018[^145] della Società svizzera di ginecologia e ostetricia (SSGO), redatta dal Gruppo <br>di lavoro dell’Accademia di medicina feto-materna e della Società svizzera di genetica medica. Nelle gravidanze gemellari i TPNI mediante microarray o polimorfismo a singolo nucleotide (SNP) sono esclusi dall’assunzione dei costi da parte dell’assicurazione. Dopo colloquio approfondito con spiegazioni e consulenza secondo gli articoli 14 e 15 LEGU, nonché previo consenso scritto della donna incinta e concessione del diritto di autodeterminazione secondo l’articolo 18 LEGU. Prescrizione solo da parte di medici specializzati in ginecologia e ostetricia con formazione approfondita in medicina feto-materna (programma di perfezionamento del 15 marzo 2012, riveduto il 16 febbraio 2017[^146]), di medici specializzati in medicina genetica e di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza SSUM», riveduto il 15 marzo 2012. Analisi di laboratorio secondo l’elenco delle analisi (EA). Se per motivi tecnici è stabilito il sesso del feto, questa informazione non può essere comunicata prima del termine di dodici settimane dall’inizio dell’ultima mestruazione. |
+| [tab]b.<sup>bis</sup>Test del primo trimestre | Esame prenatale volto a valutare il rischio di trisomie 21, 18 e 13: in base alla misurazione della translucenza nucale nell’ecografia (tra la 12esima e la 14esima settimana), alla determinazione della PAPP-A e della ß-hCG libera nel sangue della madre, nonché ad altri fattori materni e fetali. Previa informazione secondo l’articolo 16 e concessione del diritto di autodeterminazione secondo l’articolo 18 della legge federale dell’8 ottobre 2004[^152] sugli esami genetici sull’essere umano (LEGU). Prescrizione e misurazione della translucenza nucale solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012. Analisi di laboratorio secondo l’elenco delle analisi (EA). |
+| [tab]b.<sup>ter</sup> Test prenatale non invasivo (TPNI) | Per l’identificazione di una trisomia 21, 18 o 13.<br>A partire dalla 12<sup>a</sup> settimana di gravidanza. Per le donne incinte presso le quali sussiste un rischio pari o superiore a 1:1000 che il feto sia affetto da una trisomia 21, 18 o 13. Determinazione del rischio e indicazione in caso di malformazioni visibili con l’ecografia secondo la comunicazione degli esperti n. 52 del 14 marzo 2018[^153] della Società svizzera di ginecologia e ostetricia (SSGO), redatta dal Gruppo <br>di lavoro dell’Accademia di medicina feto-materna e della Società svizzera di genetica medica. Nelle gravidanze gemellari i TPNI mediante microarray o polimorfismo a singolo nucleotide (SNP) sono esclusi dall’assunzione dei costi da parte dell’assicurazione. Dopo colloquio approfondito con spiegazioni e consulenza secondo gli articoli 14 e 15 LEGU, nonché previo consenso scritto della donna incinta e concessione del diritto di autodeterminazione secondo l’articolo 18 LEGU. Prescrizione solo da parte di medici specializzati in ginecologia e ostetricia con formazione approfondita in medicina feto-materna (programma di perfezionamento del 15 marzo 2012, riveduto il 16 febbraio 2017[^154]), di medici specializzati in medicina genetica e di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza SSUM», riveduto il 15 marzo 2012. Analisi di laboratorio secondo l’elenco delle analisi (EA). Se per motivi tecnici è stabilito il sesso del feto, questa informazione non può essere comunicata prima del termine di dodici settimane dall’inizio dell’ultima mestruazione. |
 | c. Esami preparto mediante <br>cardiotocografia | In caso di gravidanza a rischio. |
 | d. Amniocentesi, prelievo di villi coriali, cordocentesi | Dopo approfondito colloquio con spiegazioni e consulenza che dev’essere documentato, nei casi seguenti:– per confermare un esito positivo nel caso di donne incinte presso le quali sussiste un sospetto di grado elevato, in base al test genetico prenatale non invasivo (NIPT), o un rischio pari o superiore a 1:380, in base al test del primo trimestre, che il feto sia affetto da una trisomia 21, 18 o 13; – nelle donne incinte presso le quali, in base all’esito dell’ecografia o all’anamnesi familiare o per un altro motivo, sussiste un rischio pari o superiore a 1:380 che il feto sia affetto da una malattia di origine esclusivamente genetica;– se il feto è in pericolo a causa di una complicazione insorta nella gravidanza, di una malattia della madre o di una malattia di origine non genetica o di un disturbo dello sviluppo del feto. Prescrizione di esami genetici solo da parte di medici specializzati in ginecologia e ostetricia con formazione approfondita in medicina feto-materna (programma di perfezionamento del 15 marzo 2012, riveduto il 16 febbraio 2017), di medici specializzati in medicina genetica e di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza SSUM», riveduto il 15 marzo 2012. Analisi di laboratorio secondo l’elenco delle analisi (EA). |
 | e. Controllo post-partum un esame | Tra la sesta e la decima settimana post-partum: anamnesi intermedia, esame clinico e ginecologico, consulenza compresa. |
-| [tab]f. Controllo dopo un aborto spontaneo | Dopo un aborto spontaneo o un’interruzione di gravidanza indicata dal profilo medico a partire dalla 13<sup>a</sup> settimana di gravidanza fino alla 23<sup>a</sup> settimana di gravidanza compresa. Anamnesi intermedia, esame clinico e ginecologico, consulenza; analisi di laboratorio ed ecografia secondo la valutazione clinica. L’ecografia può essere effettuata solo da medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012. [^147] |
+| [tab]f. Controllo dopo un aborto spontaneo | Dopo un aborto spontaneo o un’interruzione di gravidanza indicata dal profilo medico a partire dalla 13<sup>a</sup> settimana di gravidanza fino alla 23<sup>a</sup> settimana di gravidanza compresa. Anamnesi intermedia, esame clinico e ginecologico, consulenza; analisi di laboratorio ed ecografia secondo la valutazione clinica. L’ecografia può essere effettuata solo da medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012. [^155] |
 
-###### Art. 14[^148] Preparazione al parto
+###### Art. 14[^156] Preparazione al parto
 
 L’assicurazione assume un contributo di 150 franchi:
 
@@ -602,21 +603,21 @@ L’assicurazione assume un contributo di 150 franchi:
 
 ###### Art. 15 Consulenza per l’allattamento
 
-<sup>1</sup> La consulenza per l’allattamento (art. 29 cpv. 2 lett. c LAMal[^149]) è assunta dall’assicurazione se dispensata da una levatrice, un’organizzazione delle levatrici o un infermiere con relativa formazione speciale.[^150]
+<sup>1</sup> La consulenza per l’allattamento (art. 29 cpv. 2 lett. c LAMal[^157]) è assunta dall’assicurazione se dispensata da una levatrice, un’organizzazione delle levatrici o un infermiere con relativa formazione speciale.[^158]
 
 <sup>2</sup> La rimunerazione è limitata a tre sedute.
 
-###### Art. 16[^151] Prestazioni delle levatrici
+###### Art. 16[^159] Prestazioni delle levatrici
 
 <sup>1</sup>
 
-L’assicurazione assume i costi delle seguenti prestazioni delle levatrici autorizzate ai sensi dell’articolo 45 OAMal o delle organizzazioni di levatrici autorizzate ai sensi dell’articolo 45*a* OAMal:[^152]
+L’assicurazione assume i costi delle seguenti prestazioni delle levatrici autorizzate ai sensi dell’articolo 45 OAMal o delle organizzazioni di levatrici autorizzate ai sensi dell’articolo 45*a* OAMal:[^160]
 
 - a.
   le prestazioni di cui all’articolo 13 lettera a:
   - 1. in caso di gravidanza normale, la levatrice o l’organizzazione delle levatrici può effettuare sette esami di controllo; deve segnalare all’assicurata che una consultazione medica è indicata nel primo trimestre di gravidanza,
   - 2. in caso di gravidanza a rischio, senza patologia manifesta, la levatrice o l’organizzazione delle levatrici collabora con il medico; in caso di gravidanza patologica, effettua le prestazioni previa prescrizione medica;
-- a<sup>bis</sup>.[^153]
+- a<sup>bis</sup>.[^161]
   assistenza nel quadro di visite a domicilio per curare l’assicurata e sorvegliare il suo stato di salute dopo un aborto spontaneo o un’interruzione di gravidanza indicata dal profilo medico a partire dalla 13<sup>a</sup> settimana di gravidanza fino alla 23<sup>a</sup> settimana di gravidanza compresa, come segue:
   - 1. dopo l’aborto spontaneo o l’interruzione di gravidanza, la levatrice o l’organizzazione delle levatrici possono effettuare al massimo dieci visite a domicilio,
   - 2. per visite a domicilio supplementari è necessaria una prescrizione medica.
@@ -635,7 +636,7 @@ L’assicurazione assume i costi delle seguenti prestazioni delle levatrici auto
 
 ###### Art. 17 Malattie dell’apparato masticatorio
 
-L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti malattie gravi e non evitabili dell’apparato masticatorio (art. 31 cpv. 1 lett. a LAMal[^154]). La condizione è che l’affezione abbia il carattere di malattia; la cura va assunta dall’assicurazione solo in quanto la malattia la esiga:
+L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti malattie gravi e non evitabili dell’apparato masticatorio (art. 31 cpv. 1 lett. a LAMal[^162]). La condizione è che l’affezione abbia il carattere di malattia; la cura va assunta dall’assicurazione solo in quanto la malattia la esiga:
 
 - a.
   malattie dentarie:
@@ -668,13 +669,13 @@ L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti mal
   - 2. turbe gravi di deglutizione,
   - 3. asimmetrie cranio-facciali gravi.
 
-###### Art. 18 Malattie sistemiche[^155]
+###### Art. 18 Malattie sistemiche[^163]
 
 <sup>1</sup>
 
-L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gravi sistemiche seguenti o ai loro postumi e necessarie al trattamento dell’affezione: (art. 31 cpv. 1 lett. b LAMal[^156]):
+L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gravi sistemiche seguenti o ai loro postumi e necessarie al trattamento dell’affezione: (art. 31 cpv. 1 lett. b LAMal[^164]):
 
-- a.[^157]
+- a.[^165]
   malattie del sistema sanguigno:
   - 1. neutropenia, agranulocitosi,
   - 2. anemia aplastica grave,
@@ -697,28 +698,28 @@ L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gra
   - 6. AIDS,
   - 7. psicopatie gravi con lesione consecutiva grave della funzione masticatoria;
 - d. malattie delle ghiandole salivari;
-- e.[^158] ...
+- e.[^166] ...
 
-<sup>2</sup> L’assicurazione assume i costi di cui al capoverso 1 soltanto previa garanzia speciale dell’assicuratore il quale tiene conto della raccomandazione del medico di fiducia.[^159]
+<sup>2</sup> L’assicurazione assume i costi di cui al capoverso 1 soltanto previa garanzia speciale dell’assicuratore il quale tiene conto della raccomandazione del medico di fiducia.[^167]
 
-###### Art. 19[^160] Cure dentarie[^161]
+###### Art. 19[^168] Cure dentarie[^169]
 
-L’assicurazione assume i costi delle cure dentarie necessarie per conseguire le cure mediche (art. 31 cpv. 1 lett. c LAMal[^162]) in caso di:
+L’assicurazione assume i costi delle cure dentarie necessarie per conseguire le cure mediche (art. 31 cpv. 1 lett. c LAMal[^170]) in caso di:
 
 - a. sostituzione delle valvole cardiache, impianto di protesi vascolari o di shunt del cranio;
 - b. interventi che necessitano di un trattamento immunosoppressore a vita;
 - c. radioterapia o chemioterapia di una patologia maligna;
 - d. endocardite;
-- e.[^163] sindrome dell’apnea da sonno.
+- e.[^171] sindrome dell’apnea da sonno.
 
-###### Art. 19a[^164] Infermità congenite
+###### Art. 19a[^172] Infermità congenite
 
 <sup>1</sup>
 
-L’assicurazione assume i costi delle cure dentarie conseguenti ad infermità congenita di cui al capoverso 2, se:[^165]
+L’assicurazione assume i costi delle cure dentarie conseguenti ad infermità congenita di cui al capoverso 2, se:[^173]
 
 - a. le cure sono necessarie dopo il 20° anno di età;
-- b. le cure sono necessarie prima del 20° anno di età per persona soggetta alla LAMal[^166] ma non all’assicurazione federale per l’invalidità (AI).
+- b. le cure sono necessarie prima del 20° anno di età per persona soggetta alla LAMal[^174] ma non all’assicurazione federale per l’invalidità (AI).
 
 <sup>2</sup>
 
@@ -739,8 +740,8 @@ Sono infermità congenite ai sensi del capoverso 1:
 - 13. cheilo-gnato-palatoschisi (fessura labiale, mascellare, palatina);
 - 14. fessure facciali mediane, oblique e trasversali;
 - 15. fistole congenite del naso e delle labbra;
-- 16.[^167] proboscide laterale;
-- 17.[^168] displasie dentarie congenite, per quanto ne siano colpiti in modo grave almeno 12 denti della seconda dentizione dopo la crescita e se è prevedibile trattarli definitivamente mediante una posa di corone;
+- 16.[^175] proboscide laterale;
+- 17.[^176] displasie dentarie congenite, per quanto ne siano colpiti in modo grave almeno 12 denti della seconda dentizione dopo la crescita e se è prevedibile trattarli definitivamente mediante una posa di corone;
 - 18. anodontia congenita totale o anodontia congenita parziale, per assenza di almeno due denti permanenti contigui o di quattro denti permanenti per ogni mascella ad esclusione dei denti del giudizio;
 - 19. iperodontia congenita, quando il o i denti soprannumerari provocano una deformazione intramascellare o intramandibolare per cui sia necessaria una cura a mezzo di apparecchi;
 - 20.
@@ -755,8 +756,8 @@ Sono infermità congenite ai sensi del capoverso 1:
 - 25. glossoschisi;
 - 26. macroglossia e microglossia congenite, per quanto sia necessaria un’operazione della lingua;
 - 27. cisti e tumori congeniti della lingua;
-- 28.[^169] affezioni congenite delle ghiandole salivari e dei loro canali escretori (fistole, stenosi, cisti, tumori, ectasie e ipo- o aplasie di tutte le grandi ghiandole salivari importanti);
-- [tab] 28*a*.[^170] ritenzione o anchilosi congenita di denti se sono colpiti diversi molari oppure almeno due premolari o molari contigui della seconda dentizione (esclusi i denti del giudizio); l’assenza di abbozzi (esclusi i denti del giudizio) è equiparata alla ritenzione e all’anchilosi dei denti;
+- 28.[^177] affezioni congenite delle ghiandole salivari e dei loro canali escretori (fistole, stenosi, cisti, tumori, ectasie e ipo- o aplasie di tutte le grandi ghiandole salivari importanti);
+- [tab] 28*a*.[^178] ritenzione o anchilosi congenita di denti se sono colpiti diversi molari oppure almeno due premolari o molari contigui della seconda dentizione (esclusi i denti del giudizio); l’assenza di abbozzi (esclusi i denti del giudizio) è equiparata alla ritenzione e all’anchilosi dei denti;
 - 29. cisti congenite del collo, fistole e fessure cervicali congenite e tumori congeniti (cartilagine di Reichert);
 - 30. emangioma cavernoso o tuberoso;
 - 31. linfangioma congenito, se è necessaria un’operazione;
@@ -783,7 +784,7 @@ Sono infermità congenite ai sensi del capoverso 1:
 - 52. distrofie congenite del tessuto connettivo (p. es.: sindrome di Marfan, sindrome di Ehlers-Danlos, cutis laxa congenita, pseudoxanthoma elastico);
 - 53. teratomi e altri tumori delle cellule germinali (p. es.: disgerminoma, carcinoma embrionale, tumore misto delle cellule germinali, tumore vitellino, coriocarcinoma, gonadoblastoma).
 
-###### Art. 19b[^171] Anestesia generale in caso di cure dentarie
+###### Art. 19b[^179] Anestesia generale in caso di cure dentarie
 
 L’assicurazione assume i costi dell’anestesia generale per l’esecuzione di:
 
@@ -792,26 +793,26 @@ L’assicurazione assume i costi dell’anestesia generale per l’esecuzione di
 
 ## Capitolo 6: Mezzi e apparecchi diagnostici o terapeutici
 
-###### Art. 20[^172] Principio
+###### Art. 20[^180] Principio
 
 <sup>1</sup>
 
 L’assicurazione assume una determinata rimunerazione dei mezzi e degli apparecchi che servono alla cura o alla diagnosi per sorvegliare il trattamento e le conseguenze di una malattia e che:
 
 - a. sono consegnati da un centro di consegna secondo l’articolo 55 OAMal su prescrizione medica o, qualora si tratti di mezzi e apparecchi di cui all’articolo 4 lettera c, su prescrizione di un chiropratico e sono utilizzati dalla persona assicurata da sola o con lʼaiuto di una persona non professionista che collabora alla diagnosi o alla cura; oppure che
-- b. sono utilizzati nell’ambito delle cure conformemente all’articolo 25*a* LAMal[^173] previa prescrizione medica.
+- b. sono utilizzati nell’ambito delle cure conformemente all’articolo 25*a* LAMal[^181] previa prescrizione medica.
 
 <sup>2</sup> La rimunerazione dei mezzi e degli apparecchi che i fornitori di prestazioni di cui all’articolo 35 capoverso 2 LAMal, nel quadro della loro attività, non utilizzano ai sensi del capoverso 1 lettera b è fissata nelle convenzioni tariffali con la relativa diagnosi o cura.
 
-###### Art. 20a[^174] Elenco dei mezzi e degli apparecchi
+###### Art. 20a[^182] Elenco dei mezzi e degli apparecchi
 
-<sup>1</sup> I mezzi e gli apparecchi rimunerati secondo l’articolo 20 capoverso 1 figurano nell’elenco di cui all’allegato 2 secondo i gruppi di prodotti.[^175]
+<sup>1</sup> I mezzi e gli apparecchi rimunerati secondo l’articolo 20 capoverso 1 figurano nell’elenco di cui all’allegato 2 secondo i gruppi di prodotti.[^183]
 
-<sup>2</sup> ...[^176]
+<sup>2</sup> ...[^184]
 
-<sup>3</sup> Lʼelenco dei mezzi e degli apparecchi non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^177].[^178]
+<sup>3</sup> Lʼelenco dei mezzi e degli apparecchi non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^185].[^186]
 
-###### Art. 21[^179] Domanda
+###### Art. 21[^187] Domanda
 
 La domanda d’ammissione nell’elenco di nuovi mezzi e apparecchi e della corrispettiva rimunerazione va presentata all’UFSP. L’UFSP esamina la domanda e la sottopone alla Commissione federale delle analisi, dei mezzi e degli apparecchi.
 
@@ -823,7 +824,7 @@ L’ammissione nell’elenco può essere vincolata a limitazioni. La limitazione
 
 Riguardo le categorie dei mezzi e degli apparecchi indicati nell’elenco, possono essere consegnati quelli che la legislazione federale o cantonale permette di veicolare. È applicabile la legislazione del Cantone in cui ha sede il centro di consegna.
 
-###### Art. 24[^180] Entità della rimunerazione
+###### Art. 24[^188] Entità della rimunerazione
 
 <sup>1</sup> Gli importi massimi della rimunerazione sono fissati nell’allegato 2 in funzione della denominazione dei prodotti.
 
@@ -840,7 +841,7 @@ Se per prodotti che possono essere utilizzati sia secondo l’articolo 20 capove
 
 <sup>5</sup> L’assicurazione assume i costi, nei limiti dell’importo massimo della rimunerazione applicabile conformemente al capoverso 1 o 2, soltanto per mezzi e apparecchi pronti ad essere utilizzati. In caso di vendita, l’assicurazione assume i costi d’adeguamento e di manutenzione necessari, se ciò è previsto nell’elenco. I costi d’adeguamento e di manutenzione sono compresi nel prezzo di noleggio.
 
-<sup>6</sup> Gli assicuratori possono convenire tariffe secondo l’articolo 46 LAMal[^181] con il personale infermieristico, le organizzazioni di cure e d’aiuto a domicilio e le case di cura per i mezzi e gli apparecchi che figurano nell’elenco. In questo caso, la rimunerazione per i fornitori di prestazioni che hanno aderito alla convenzione tariffale è stabilita in funzione di tale convenzione.
+<sup>6</sup> Gli assicuratori possono convenire tariffe secondo l’articolo 46 LAMal[^189] con il personale infermieristico, le organizzazioni di cure e d’aiuto a domicilio e le case di cura per i mezzi e gli apparecchi che figurano nell’elenco. In questo caso, la rimunerazione per i fornitori di prestazioni che hanno aderito alla convenzione tariffale è stabilita in funzione di tale convenzione.
 
 ## Capitolo 7: Contributo alle spese di cure balneari, di trasporto e di salvataggio
 
@@ -862,21 +863,21 @@ Per salvataggi in Svizzera, l’assicurazione assume il 50 per cento delle relat
 
 ### Sezione 1: Elenco delle analisi
 
-###### Art. 28[^182]
+###### Art. 28[^190]
 
-<sup>1</sup> L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 1 LAMal[^183] è parte integrante della presente ordinanza e ne costituisce l’allegato 3 sotto il titolo Elenco delle analisi (abbreviato «EA»).[^184]
+<sup>1</sup> L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 1 LAMal[^191] è parte integrante della presente ordinanza e ne costituisce l’allegato 3 sotto il titolo Elenco delle analisi (abbreviato «EA»).[^192]
 
-<sup>2</sup> Lʼelenco delle analisi non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^185].[^186]
+<sup>2</sup> Lʼelenco delle analisi non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^193].[^194]
 
-<sup>3</sup> Per la rimunerazione delle analisi che secondo l’allegato 3 possono essere eseguite nei laboratori degli studi medici è possibile fissare tariffe secondo gli articoli 46 e 48 LAMal.[^187]
+<sup>3</sup> Per la rimunerazione delle analisi che secondo l’allegato 3 possono essere eseguite nei laboratori degli studi medici è possibile fissare tariffe secondo gli articoli 46 e 48 LAMal.[^195]
 
 ### Sezione 2: Elenco dei medicamenti con tariffa
 
-###### Art. 29[^188]
+###### Art. 29[^196]
 
-<sup>1</sup> L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal[^189] è parte integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di Elenco dei medicamenti con tariffa (abbreviato «EMT»).
+<sup>1</sup> L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal[^197] è parte integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di Elenco dei medicamenti con tariffa (abbreviato «EMT»).
 
-<sup>2</sup> Lʼelenco dei medicamenti con tariffa non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^190].[^191]
+<sup>2</sup> Lʼelenco dei medicamenti con tariffa non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^198].[^199]
 
 ### Sezione 3: Elenco delle specialità
 
@@ -884,38 +885,38 @@ Per salvataggi in Svizzera, l’assicurazione assume il 50 per cento delle relat
 
 <sup>1</sup>
 
-Un medicamento è ammesso nell’elenco delle specialità se:[^192]
+Un medicamento è ammesso nell’elenco delle specialità se:[^200]
 
-- a.[^193] ne sono dimostrati l’efficacia, il valore terapeutico e l’economicità;
-- b.[^194] è stato omologato dall’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+- a.[^201] ne sono dimostrati l’efficacia, il valore terapeutico e l’economicità;
+- b.[^202] è stato omologato dall’Istituto svizzero per gli agenti terapeutici (Swissmedic).
 
-<sup>2</sup> ...[^195]
+<sup>2</sup> ...[^203]
 
-###### Art. 30a[^196] Domanda di ammissione
+###### Art. 30a[^204] Domanda di ammissione
 
 <sup>1</sup>
 
 Una domanda di ammissione nell’elenco delle specialità deve contenere in particolare:
 
-- a.[^197] per le domande di cui all’articolo 31 capoverso 1 lettere a e c, il preavviso di Swissmedic in cui si comunicano la prevista omologazione e i dati concernenti le indicazioni e i dosaggi da omologare nonché, se già disponibili, anche la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione specializzata definitiva;
-- [tab] a<sup>bis</sup>.[^198] per le domande di cui all’articolo 31 capoverso 2, la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione specializzata definitiva e l’attestato di omologazione di Swissmedic presentato in tempo utile prima dell’adeguamento dell’elenco delle specialità;
+- a.[^205] per le domande di cui all’articolo 31 capoverso 1 lettere a e c, il preavviso di Swissmedic in cui si comunicano la prevista omologazione e i dati concernenti le indicazioni e i dosaggi da omologare nonché, se già disponibili, anche la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione specializzata definitiva;
+- [tab] a<sup>bis</sup>.[^206] per le domande di cui all’articolo 31 capoverso 2, la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione specializzata definitiva e l’attestato di omologazione di Swissmedic presentato in tempo utile prima dell’adeguamento dell’elenco delle specialità;
 - b. l’informazione specializzata fornita a Swissmedic;
-- [tab] b<sup>bis</sup>.[^199] in caso di preparati originali protetti da un brevetto: i numeri dei brevetti e i certificati protettivi complementari con la data di scadenza;
-- c.[^200] se il medicamento è già omologato all’estero, le informazioni approvate all’estero;
+- [tab] b<sup>bis</sup>.[^207] in caso di preparati originali protetti da un brevetto: i numeri dei brevetti e i certificati protettivi complementari con la data di scadenza;
+- c.[^208] se il medicamento è già omologato all’estero, le informazioni approvate all’estero;
 - d. il riassunto della documentazione clinica inoltrato a Swissmedic;
 - e. gli studi clinici più importanti;
-- f.[^201] i prezzi di fabbrica per la consegna praticati in tutti gli Stati di riferimento secondo l’articolo 34*a*<sup>bis</sup> capoverso 1;
-- g.[^202] ...
+- f.[^209] i prezzi di fabbrica per la consegna praticati in tutti gli Stati di riferimento secondo l’articolo 34*a*<sup>bis</sup> capoverso 1;
+- g.[^210] ...
 
 <sup>2</sup> Unitamente alla decisione di omologazione e al relativo attestato si devono presentare in seguito l’informazione specializzata definitiva con l’indicazione di eventuali modifiche e il prezzo d’obiettivo definitivo per la Comunità europea.
 
-###### Art. 31[^203] Procedura di ammissione
+###### Art. 31[^211] Procedura di ammissione
 
 <sup>1</sup>
 
 Previa consultazione della Commissione federale dei medicamenti (CFM), l’UFSP decide in merito alle:
 
-- a.[^204] domande di ammissione di preparati originali nell’elenco delle specialità;
+- a.[^212] domande di ammissione di preparati originali nell’elenco delle specialità;
 - b. domande di aumento del prezzo secondo l’articolo 67 capoverso 2 OAMal;
 - c. domande e conseguenze delle comunicazioni secondo l’articolo 65*f* OAMal.
 
@@ -923,42 +924,42 @@ Previa consultazione della Commissione federale dei medicamenti (CFM), l’UFSP 
 
 Senza consultare la CFM, l’UFSP decide in merito alle:
 
-- a.[^205] domande di ammissione di nuove forme galeniche di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
-- [tab] a<sup>bis</sup>.[^206] domande di ammissione di nuove grandezze d’imballaggio o di nuovi dosaggi di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
-- b. domande di ammissione dei medicamenti per cui è stata presentata una domanda presso Swissmedic secondo l’articolo 12 della legge del 15 dicembre 2000[^207] sugli agenti terapeutici e il cui preparato originale figura già nell’elenco delle specialità;
+- a.[^213] domande di ammissione di nuove forme galeniche di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
+- [tab] a<sup>bis</sup>.[^214] domande di ammissione di nuove grandezze d’imballaggio o di nuovi dosaggi di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
+- b. domande di ammissione dei medicamenti per cui è stata presentata una domanda presso Swissmedic secondo l’articolo 12 della legge del 15 dicembre 2000[^215] sugli agenti terapeutici e il cui preparato originale figura già nell’elenco delle specialità;
 - c. domande di ammissione di medicamenti in co-marketing il cui preparato di base figura già nell’elenco delle specialità.
 
 <sup>3</sup> L’UFSP può sottoporre alla CFM per consultazione le domande di ammissione di cui al capoverso 2, qualora il parere della CFM sia di particolare interesse.
 
 <sup>4</sup> La CFM trasmette all’UFSP una raccomandazione in merito alle domande su cui viene consultata.
 
-###### Art. 31a[^208] Procedura di ammissione accelerata
+###### Art. 31a[^216] Procedura di ammissione accelerata
 
-<sup>1</sup> Se Swissmedic ha approvato lo svolgimento di una procedura di omologazione accelerata secondo l’articolo 7 dell’ordinanza del 21 settembre 2018[^209] sui medicamenti, l’UFSP esegue una procedura di ammissione accelerata.
+<sup>1</sup> Se Swissmedic ha approvato lo svolgimento di una procedura di omologazione accelerata secondo l’articolo 7 dell’ordinanza del 21 settembre 2018[^217] sui medicamenti, l’UFSP esegue una procedura di ammissione accelerata.
 
 <sup>2</sup> Nella procedura di ammissione accelerata il titolare dell’omologazione può presentare una domanda fino a 30 giorni prima della seduta della CFM durante la quale tale domanda sarà trattata.
 
-###### Art. 31b[^210] Durata della procedura di ammissione nell’elenco delle specialità
+###### Art. 31b[^218] Durata della procedura di ammissione nell’elenco delle specialità
 
 Se le condizioni per l’entrata nel merito della domanda secondo l’articolo 69 capoverso 4 OAMal sono soddisfatte prima dell’omologazione definitiva da parte di Swissmedic, l’UFSP decide sull’ammissione nell’elenco delle specialità di norma entro 60 giorni dall’omologazione definitiva.
 
-###### Art. 32[^211] Efficacia
+###### Art. 32[^219] Efficacia
 
 Per la valutazione dell’efficacia, l’UFSP si avvale dei documenti su cui si è fondato Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori documenti.
 
-###### Art. 33[^212] Valore terapeutico
+###### Art. 33[^220] Valore terapeutico
 
 <sup>1</sup> Il valore terapeutico di un medicamento in relazione alla sua efficacia e alla sua composizione è valutato dal profilo clinico-farmatologico e galenico, in rapporto agli effetti secondari e al pericolo di abuso.
 
-<sup>2</sup> Per la valutazione del valore terapeutico, l’UFSP si avvale dei documenti su cui si è fondato Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori documenti.[^213]
+<sup>2</sup> Per la valutazione del valore terapeutico, l’UFSP si avvale dei documenti su cui si è fondato Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori documenti.[^221]
 
-###### Art. 34[^214]
+###### Art. 34[^222]
 
-###### Art. 34a[^215] Ammissione di nuove grandezze d’imballaggio o di nuovi dosaggi
+###### Art. 34a[^223] Ammissione di nuove grandezze d’imballaggio o di nuovi dosaggi
 
 Per una domanda secondo l’articolo 31 capoverso 2 lettera a<sup>bis</sup> l’economicità è valutata esclusivamente in base a un confronto terapeutico trasversale con le grandezze d’imballaggio o i dosaggi del medicamento che già figurano nell’elenco delle specialità.
 
-###### Art. 34a<sup>bis</sup>[^216] Confronto con i prezzi praticati all’estero: Stati di riferimento e oggetto del confronto
+###### Art. 34a<sup>bis</sup>[^224] Confronto con i prezzi praticati all’estero: Stati di riferimento e oggetto del confronto
 
 <sup>1</sup> L’economicità è valutata in base al confronto con i prezzi praticati in Germania, Danimarca, Gran Bretagna, Paesi Bassi, Francia, Austria, Belgio, Finlandia e Svezia. Il confronto può essere eseguito anche con altri Stati con strutture economiche paragonabili nel settore farmaceutico purché siano pubblicamente accessibili il prezzo di fabbrica per la consegna, il prezzo di costo per le farmacie o il prezzo all’ingrosso.
 
@@ -966,7 +967,7 @@ Per una domanda secondo l’articolo 31 capoverso 2 lettera a<sup>bis</sup> l’
 
 <sup>3</sup> Eventuali indicazioni differenti in Svizzera e negli Stati di riferimento non sono prese in considerazione.
 
-###### Art. 34b[^217] Confronto con i prezzi praticati all’estero: margini dei grossisti e sconto dei fabbricanti
+###### Art. 34b[^225] Confronto con i prezzi praticati all’estero: margini dei grossisti e sconto dei fabbricanti
 
 <sup>1</sup>
 
@@ -983,17 +984,17 @@ Per il confronto con i prezzi praticati all’estero dal prezzo di costo per le 
 Per il confronto con i prezzi praticati all’estero, dal prezzo di fabbrica per la consegna praticato in Germania sono detratti i seguenti sconti dei fabbricanti secondo l’articolo 65*b*capoverso 4 OAMal:
 
 - a. sui preparati originali, il 7 per cento, dedotta l’imposta sulla cifra d’affari;
-- b. sui generici e sui preparati originali la cui protezione del brevetto è scaduta, il 16 per cento, dedotta l’imposta sulla cifra d’affari.[^218]
+- b. sui generici e sui preparati originali la cui protezione del brevetto è scaduta, il 16 per cento, dedotta l’imposta sulla cifra d’affari.[^226]
 
 <sup>3</sup> Se il titolare dell’omologazione è in grado di dimostrare che il margine effettivo dei grossisti diverge dal margine di cui al capoverso 1 o lo sconto effettivo dei fabbricanti diverge dallo sconto di cui al capoverso 2, si detrae il margine effettivo dei grossisti o lo sconto effettivo dei fabbricanti.
 
-###### Art. 34c[^219] Confronto con i prezzi praticati all’estero: calcolo e comunicazione dei prezzi di fabbrica per la consegna negli Stati di riferimento
+###### Art. 34c[^227] Confronto con i prezzi praticati all’estero: calcolo e comunicazione dei prezzi di fabbrica per la consegna negli Stati di riferimento
 
 <sup>1</sup> Il titolare dell’omologazione deve comunicare all’UFSP i prezzi di fabbrica per la consegna praticati negli Stati di riferimento. Allega una conferma del prezzo da parte del titolare dell’omologazione nello Stato di riferimento, da parte di un’autorità o di una federazione. L’UFSP definisce in istruzioni le fonti di informazione determinanti nel caso in cui il prezzo di fabbrica per la consegna, il prezzo di costo per le farmacie o il prezzo all’ingrosso non possano essere stabiliti inequivocabilmente oppure il titolare dell’omologazione si rifiuti di comunicare i prezzi all’UFSP.
 
 <sup>2</sup> I prezzi di fabbrica per la consegna praticati negli Stati di riferimento sono convertiti in franchi svizzeri in base a un tasso di cambio medio calcolato dall’UFSP sull’arco di dodici mesi.
 
-###### Art. 34d[^220] Riesame delle condizioni di ammissione ogni tre anni: suddivisione dei medicamenti[^221]
+###### Art. 34d[^228] Riesame delle condizioni di ammissione ogni tre anni: suddivisione dei medicamenti[^229]
 
 <sup>1</sup> L’UFSP riesamina i prezzi di fabbrica per la consegna dei medicamenti di cui all’articolo 65*d* capoverso 1 OAMal una volta ogni anno civile. Riesamina contemporaneamente i medicamenti che figurano nello stesso gruppo terapeutico (gruppo IT) dell’elenco delle specialità.
 
@@ -1007,7 +1008,7 @@ I gruppi IT sono suddivisi nelle seguenti unità conformemente all’articolo 65
   - 2. metabolismo (07),
   - 3. antidoti (15),
   - 4. scambiatori di cationi (16),
-  - 5.[^222] ...
+  - 5.[^230] ...
   - 6. gastroenterologici medicina complementare (54),
   - 7. metabolismo medicina complementare (57).
 - b.
@@ -1030,22 +1031,22 @@ I gruppi IT sono suddivisi nelle seguenti unità conformemente all’articolo 65
   - 4. ginecologici (09),
   - 5. oftalmologici (11),
   - 6. otorinolaringologici (12),
-  - [tab] 6*a*.[^223] ulteriori medicamenti della medicina complementare (20),
+  - [tab] 6*a*.[^231] ulteriori medicamenti della medicina complementare (20),
   - 7. sistema cardiovascolare medicina complementare (52),
   - 8. sistema respiratorio medicina complementare (53),
   - 9. malattie infettive medicina complementare (58),
   - 10. ginecologici medicina complementare (59),
   - 11. oftalmologici medicina complementare (61),
-  - 12. otorinolaringologici medicina complementare (62).[^224]
+  - 12. otorinolaringologici medicina complementare (62).[^232]
 
 <sup>2</sup>
 
 Sono esclusi dal riesame secondo il capoverso 1 i preparati originali che:
 
-- a.[^225] dall’ultimo riesame dell’economicità sono stati sottoposti a un riesame del prezzo in base a un’estensione dell’indicazione oppure a una modificazione o soppressione di una limitazione secondo l’articolo 65*f* capoverso 4 OAMal; l’UFSP procede al riesame di questi preparati originali al più presto nel secondo anno dopo l’ultimo riesame del prezzo;
+- a.[^233] dall’ultimo riesame dell’economicità sono stati sottoposti a un riesame del prezzo in base a un’estensione dell’indicazione oppure a una modificazione o soppressione di una limitazione secondo l’articolo 65*f* capoverso 4 OAMal; l’UFSP procede al riesame di questi preparati originali al più presto nel secondo anno dopo l’ultimo riesame del prezzo;
 - b. il 1° gennaio dell’anno del riesame figurano nell’elenco delle specialità da meno di 13 mesi.
 
-###### Art. 34e[^226] Riesame delle condizioni di ammissione ogni tre anni: confronto con i prezzi praticati all’estero
+###### Art. 34e[^234] Riesame delle condizioni di ammissione ogni tre anni: confronto con i prezzi praticati all’estero
 
 <sup>1</sup> Il titolare dell’omologazione deve comunicare all’UFSP, entro il 15 febbraio dell’anno del riesame, i prezzi di fabbrica per la consegna in vigore il 1° gennaio dell’anno del riesame in tutti gli Stati di riferimento nonché i dati aggiornati, con indicazione delle informazioni relative al medicamento modificate rispetto al precedente riesame.
 
@@ -1058,9 +1059,9 @@ Su richiesta dell’UFSP il titolare dell’omologazione deve presentare all’U
 
 <sup>3</sup> Per la determinazione dei prezzi secondo il capoverso 1, il titolare dell’omologazione responsabile della distribuzione del preparato originale deve comunicare all’UFSP, per tutte le forme di commercio della medesima sostanza attiva, la confezione che ha generato la maggiore cifra d’affari nel corso dei precedenti 12 mesi in Svizzera. L’UFSP può esigere le cifre in questione.
 
-<sup>4</sup> ...[^227]
+<sup>4</sup> ...[^235]
 
-###### Art. 34f[^228] Riesame delle condizioni di ammissione ogni tre anni: confronto terapeutico trasversale
+###### Art. 34f[^236] Riesame delle condizioni di ammissione ogni tre anni: confronto terapeutico trasversale
 
 <sup>1</sup> Nel confronto terapeutico trasversale secondo l’articolo 65*b* capoverso 2 lettera b OAMal si tiene conto dei preparati originali che al momento del riesame figurano nell’elenco delle specialità e che sono utilizzati per il trattamento della stessa malattia.
 
@@ -1068,7 +1069,7 @@ Su richiesta dell’UFSP il titolare dell’omologazione deve presentare all’U
 
 <sup>3</sup> L’UFSP tiene in considerazione fino al 1° luglio dell’anno del riesame le modifiche dei dati necessari per il confronto terapeutico trasversale e dei prezzi di fabbrica per la consegna in vigore per i preparati confrontati.
 
-###### Art. 34g[^229] Riesame delle condizioni di ammissione ogni tre anni: riesame dell’economicità dei generici
+###### Art. 34g[^237] Riesame delle condizioni di ammissione ogni tre anni: riesame dell’economicità dei generici
 
 Nel quadro del riesame secondo l’articolo 34*d* capoverso 1, un generico è considerato economico se il suo prezzo di fabbrica per la consegna è inferiore almeno dei seguenti tassi percentuali al prezzo di fabbrica per la consegna del corrispondente preparato originale praticato il 1° dicembre dell’anno del riesame:
 
@@ -1078,39 +1079,39 @@ Nel quadro del riesame secondo l’articolo 34*d* capoverso 1, un generico è co
 - d. 30 per cento, nella misura in cui nei tre anni precedenti l’anno del riesame il volume del mercato svizzero del preparato originale, del relativo medicamento in co-marketing e del generico per ogni forma di commercio si situa in media tra 16 e 25 milioni di franchi all’anno;
 - e. 35 per cento, nella misura in cui nei tre anni precedenti l’anno del riesame il volume del mercato svizzero del preparato originale, del relativo medicamento in co-marketing e del generico con il medesimo principio attivo per ogni forma di commercio supera in media 25 milioni di franchi all’anno.
 
-###### Art. 34h[^230] Riesame delle condizioni di ammissione ogni tre anni: portata e momento della riduzione del prezzo di fabbrica per la consegna
+###### Art. 34h[^238] Riesame delle condizioni di ammissione ogni tre anni: portata e momento della riduzione del prezzo di fabbrica per la consegna
 
 <sup>1</sup> Se dal riesame triennale delle condizioni di ammissione risulta una riduzione di prezzo, il tasso di riduzione calcolato è applicato ai prezzi di fabbrica per la consegna di tutte le forme di commercio della medesima sostanza attiva.
 
-<sup>2</sup> L’UFSP riduce il prezzo di fabbrica per la consegna dei medicamenti con effetto dal 1° dicembre dell’anno del riesame.[^231]
+<sup>2</sup> L’UFSP riduce il prezzo di fabbrica per la consegna dei medicamenti con effetto dal 1° dicembre dell’anno del riesame.[^239]
 
-###### Art. 35[^232] Misura straordinaria per contenere l’aumento dei costi
+###### Art. 35[^240] Misura straordinaria per contenere l’aumento dei costi
 
 Aumenti dei prezzi secondo l’articolo 67 capoverso 2 OAMal sono esclusi. In via eccezionale l’UFSP può concedere aumenti dei prezzi se occorre garantire il fabbisogno in cure per la popolazione svizzera e non esistono alternative terapeutiche.
 
-###### Art. 35a[^233]
+###### Art. 35a[^241]
 
-###### Art. 35b[^234]
+###### Art. 35b[^242]
 
-###### Art. 35c[^235]
+###### Art. 35c[^243]
 
-###### Art. 36 Riesame dell’economicità durante i primi 15 anni[^236]
+###### Art. 36 Riesame dell’economicità durante i primi 15 anni[^244]
 
-<sup>1</sup> L’UFSP riesamina i medicamenti oggetto di una domanda di aumento di prezzo al fine di verificare se soddisfano ancora le condizioni di ammissione di cui all’articolo 67 capoverso 2 OAMal.[^237]
+<sup>1</sup> L’UFSP riesamina i medicamenti oggetto di una domanda di aumento di prezzo al fine di verificare se soddisfano ancora le condizioni di ammissione di cui all’articolo 67 capoverso 2 OAMal.[^245]
 
 <sup>2</sup> Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFSP rifiuta la domanda.
 
-<sup>3</sup> La CFM può proporre all’UFSP di sopprimere in tutto o in parte il premio all’innovazione se le condizioni che ne avevano determinato la concessione non sono più soddisfatte.[^238]
+<sup>3</sup> La CFM può proporre all’UFSP di sopprimere in tutto o in parte il premio all’innovazione se le condizioni che ne avevano determinato la concessione non sono più soddisfatte.[^246]
 
-###### Art. 37[^239] Riesame delle condizioni di ammissione alla scadenza del brevetto
+###### Art. 37[^247] Riesame delle condizioni di ammissione alla scadenza del brevetto
 
 Per il riesame di un preparato originale secondo l’articolo 65*e* OAMal, il titolare dell’omologazione deve comunicare spontaneamente all’UFSP, al più tardi sei mesi prima della scadenza della protezione del brevetto, i prezzi praticati in tutti gli Stati di riferimento e la cifra d’affari realizzata nei tre anni precedenti la scadenza del brevetto secondo l’articolo 65*c* capoversi 2–4 OAMal.
 
-###### Art. 37a[^240] Estensione dell’indicazione e modificazione della limitazione: documenti da presentare
+###### Art. 37a[^248] Estensione dell’indicazione e modificazione della limitazione: documenti da presentare
 
 Se il titolare dell’omologazione richiede una modificazione della limitazione o comunica una modifica dell’indicazione di un preparato originale secondo l’articolo 65*f* OAMal, deve presentare all’UFSP per il riesame i documenti di cui all’articolo 30*a*.
 
-###### Art. 37b[^241] Limitazione dell’indicazione
+###### Art. 37b[^249] Limitazione dell’indicazione
 
 <sup>1</sup>
 
@@ -1121,17 +1122,17 @@ Per il riesame di un preparato originale a seguito di una limitazione dell’ind
 - c. l’informazione specializzata definitiva;
 - d. i documenti contenenti informazioni e dati clinici in base ai quali Swissmedic ha deciso una modifica dell’omologazione.
 
-<sup>2</sup> L’UFSP può informare la CFM in merito alle limitazioni di un’indicazione ed esigere ulteriori documenti dal titolare dell’omologazione.[^242]
+<sup>2</sup> L’UFSP può informare la CFM in merito alle limitazioni di un’indicazione ed esigere ulteriori documenti dal titolare dell’omologazione.[^250]
 
-###### Art. 37c[^243]
+###### Art. 37c[^251]
 
-###### Art. 37d[^244] Portata e momento del riesame
+###### Art. 37d[^252] Portata e momento del riesame
 
 <sup>1</sup> I riesami giusta gli articoli 37–37*c* comprendono tutte le grandezze d’imballaggio, i dosaggi e le forme galeniche del preparato originale.
 
-<sup>2</sup> ...[^245]
+<sup>2</sup> ...[^253]
 
-###### Art. 37e[^246] Restituzione delle eccedenze
+###### Art. 37e[^254] Restituzione delle eccedenze
 
 <sup>1</sup>
 
@@ -1162,11 +1163,11 @@ Per il riesame di cui al capoverso 1 lettera c, le eccedenze sono calcolate in b
 
 <sup>6</sup> Se nutre sospetti fondati sulla correttezza delle indicazioni fornite dal titolare dell’omologazione, l’UFSP può richiedere che l’ufficio di revisione esterno del titolare dell’omologazione confermi tali indicazioni per il medicamento in questione.
 
-<sup>7</sup> Se riduce volontariamente il prezzo di fabbrica per la consegna del suo preparato originale prima del 1° dicembre dell’anno del riesame al prezzo di fabbrica per la consegna determinato secondo l’articolo 65*b* OAMal, il titolare dell’omologazione deve comunicare all’UFSP i prezzi di fabbrica per la consegna degli Stati di riferimento al momento in cui presenta la domanda di riduzione volontaria del prezzo. Se tale riduzione avviene entro i primi 18 mesi successivi all’ammissione del preparato originale nell’elenco delle specialità, il titolare dell’omologazione non è tenuto a restituire le eccedenze secondo l’articolo 67*a* capoverso 1 OAMal.[^247]
+<sup>7</sup> Se riduce volontariamente il prezzo di fabbrica per la consegna del suo preparato originale prima del 1° dicembre dell’anno del riesame al prezzo di fabbrica per la consegna determinato secondo l’articolo 65*b* OAMal, il titolare dell’omologazione deve comunicare all’UFSP i prezzi di fabbrica per la consegna degli Stati di riferimento al momento in cui presenta la domanda di riduzione volontaria del prezzo. Se tale riduzione avviene entro i primi 18 mesi successivi all’ammissione del preparato originale nell’elenco delle specialità, il titolare dell’omologazione non è tenuto a restituire le eccedenze secondo l’articolo 67*a* capoverso 1 OAMal.[^255]
 
 <sup>8</sup> L’UFSP stabilisce nella decisione di restituzione l’ammontare delle eccedenze e il termine entro cui queste vanno restituite all’istituzione comune.
 
-###### Art. 38[^248] Parte propria alla distribuzione
+###### Art. 38[^256] Parte propria alla distribuzione
 
 <sup>1</sup>
 
@@ -1191,9 +1192,9 @@ Il supplemento per imballaggio per medicamenti soggetti a prescrizione medica am
 
 <sup>4</sup> La parte propria alla distribuzione è fissata in modo uniforme per tutti i fornitori. L’UFSP può tenere conto di condizioni di distribuzione particolari.
 
-### Sezione 4:[^249] Aliquota percentuale dei medicamenti
+### Sezione 4:[^257] Aliquota percentuale dei medicamenti
 
-###### Art. 38a[^250]
+###### Art. 38a[^258]
 
 <sup>1</sup> Per i medicamenti il cui prezzo di fabbrica per la consegna supera almeno del 10 per cento la media dei prezzi di fabbrica per la consegna dei prodotti che rientrano nel terzo meno caro di tutti i medicamenti con il medesimo principio attivo figuranti nell’elenco delle specialità, l’aliquota percentuale ammonta al 20 per cento dei costi eccedenti la franchigia.
 
@@ -1213,15 +1214,15 @@ Il supplemento per imballaggio per medicamenti soggetti a prescrizione medica am
 
 ## Capitolo 1: ...
 
-###### Art. 39[^251]
+###### Art. 39[^259]
 
 ## Capitolo 2: ...
 
-###### Art. 40[^252]
+###### Art. 40[^260]
 
 ## Capitolo 3: ...
 
-###### Art. 41[^253]
+###### Art. 41[^261]
 
 ## Capitolo 4: Laboratori
 
@@ -1236,20 +1237,20 @@ Il supplemento per imballaggio per medicamenti soggetti a prescrizione medica am
 - a. un diploma di «laboratorista medico con formazione professionale superiore», rilasciato da un’istituzione di formazione riconosciuta dalla Croce Rossa svizzera;
 - b. un diploma rilasciato da un’istituzione di formazione riconosciuta dalla Croce Rossa svizzera, recante il titolo «tecnico in analisi biomediche SSS con la formazione superiore»;
 - c. un certificato di equivalenza per capi laboratorio della Croce rossa svizzera;
-- d. un diploma federale quale «esperto in analisi biomediche e gestione di laboratorio» o un diploma riconosciuto equipollente.[^254]
+- d. un diploma federale quale «esperto in analisi biomediche e gestione di laboratorio» o un diploma riconosciuto equipollente.[^262]
 
-<sup>3</sup> È ritenuto titolo di perfezionamento ai sensi dell’articolo 54 capoverso 3 lettera b OAMal quello in medicina di laboratorio nei settori ematologia, chimica clinica, immunologia clinica e microbiologia medica.[^255]
+<sup>3</sup> È ritenuto titolo di perfezionamento ai sensi dell’articolo 54 capoverso 3 lettera b OAMal quello in medicina di laboratorio nei settori ematologia, chimica clinica, immunologia clinica e microbiologia medica.[^263]
 
-<sup>4</sup> ...[^256]
+<sup>4</sup> ...[^264]
 
-###### Art. 43[^257] Esigenze supplementari in materia di genetica medica
+###### Art. 43[^265] Esigenze supplementari in materia di genetica medica
 
 <sup>1</sup>
 
 Le analisi del capitolo «Genetica» dell’elenco delle analisi possono essere eseguite solo nei laboratori:
 
 - a. il cui direttore attesta un titolo di perfezionamento in medicina di laboratorio in genetica medica (genetica umana specializzata sulla salute e le malattie) secondo l’articolo 54 capoverso 3 lettera b OAMal;
-- b. i quali, per tali analisi, hanno ottenuto un’autorizzazione secondo l’articolo 8 LEGU[^258].
+- b. i quali, per tali analisi, hanno ottenuto un’autorizzazione secondo l’articolo 8 LEGU[^266].
 
 <sup>2</sup>
 
@@ -1264,48 +1265,48 @@ Singole analisi del capitolo «Genetica» dell’elenco delle analisi possono an
 
 Sono abrogate:
 
-- a. l’ordinanza 2 del DFI sull’assicurazione contro le malattie del 16 febbraio 1965[^259] che stabilisce i contributi degli assicurati alle spese di diagnosi e di trattamento della tubercolosi;
-- b. l’ordinanza 3 del DFI sull’assicurazione contro le malattie del 5 maggio 1965[^260] concernente l’esercizio del diritto ai sussidi federali per la cura medica e i medicamenti degli invalidi;
-- c. l’ordinanza 4 del DFI sull’assicurazione contro le malattie del 30 luglio 1965[^261] concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
-- d. l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre 1965[^262] concernente gli istituti di chiropratica riconosciuti;
-- e. l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre 1965[^263] concernente le terapie scientificamente riconosciute che devono essere prese a carico dalle casse malati riconosciute;
-- f. l’ordinanza 8 del DFI sull’assicurazione contro le malattie del 20 dicembre 1985[^264] concernente i trattamenti psicoterapeutici a carico delle casse malati riconosciute;
-- g. l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre 1990[^265] concernente determinati provvedimenti diagnostici e terapeutici a carico delle casse malati riconosciute;
-- h. l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre 1968[^266] concernente l’ammissione di medicamenti nell’elenco delle specialità;
-- i. l’ordinanza del DFI del 28 dicembre 1989[^267] concernente i medicamenti obbligatoriamente a carico delle casse malati riconosciute;
-- k. l’ordinanza del DFI del 23 dicembre 1988[^268] concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
+- a. l’ordinanza 2 del DFI sull’assicurazione contro le malattie del 16 febbraio 1965[^267] che stabilisce i contributi degli assicurati alle spese di diagnosi e di trattamento della tubercolosi;
+- b. l’ordinanza 3 del DFI sull’assicurazione contro le malattie del 5 maggio 1965[^268] concernente l’esercizio del diritto ai sussidi federali per la cura medica e i medicamenti degli invalidi;
+- c. l’ordinanza 4 del DFI sull’assicurazione contro le malattie del 30 luglio 1965[^269] concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
+- d. l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre 1965[^270] concernente gli istituti di chiropratica riconosciuti;
+- e. l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre 1965[^271] concernente le terapie scientificamente riconosciute che devono essere prese a carico dalle casse malati riconosciute;
+- f. l’ordinanza 8 del DFI sull’assicurazione contro le malattie del 20 dicembre 1985[^272] concernente i trattamenti psicoterapeutici a carico delle casse malati riconosciute;
+- g. l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre 1990[^273] concernente determinati provvedimenti diagnostici e terapeutici a carico delle casse malati riconosciute;
+- h. l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre 1968[^274] concernente l’ammissione di medicamenti nell’elenco delle specialità;
+- i. l’ordinanza del DFI del 28 dicembre 1989[^275] concernente i medicamenti obbligatoriamente a carico delle casse malati riconosciute;
+- k. l’ordinanza del DFI del 23 dicembre 1988[^276] concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
 
-###### Art. 45[^269]
+###### Art. 45[^277]
 
-###### Art. 46 Entrata in vigore[^270]
+###### Art. 46 Entrata in vigore[^278]
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-<sup>2</sup> ...[^271]
+<sup>2</sup> ...[^279]
 
-<sup>3</sup> ...[^272]
+<sup>3</sup> ...[^280]
 
-# Disposizione finale della modifica del 17 novembre 2003[^273]
+# Disposizione finale della modifica del 17 novembre 2003[^281]
 
-I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH non comprendente la genetica medica e che, prima dell’entrata in vigore della presente modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2 possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato della FAMH che ne certifichi l’esperienza in genetica medica conformemente al punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001 (complemento «diagnostica DNA/RNA»)[^274].
+I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH non comprendente la genetica medica e che, prima dell’entrata in vigore della presente modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2 possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato della FAMH che ne certifichi l’esperienza in genetica medica conformemente al punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001 (complemento «diagnostica DNA/RNA»)[^282].
 
-# Disposizione finale della modifica del 12 dicembre 2005[^275]
+# Disposizione finale della modifica del 12 dicembre 2005[^283]
 
 Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previsto all’articolo 38*a* al più tardi entro il 1° aprile 2006.
 
-# Disposizioni finali della modifica del 3 luglio 2006[^276]
+# Disposizioni finali della modifica del 3 luglio 2006[^284]
 
-<sup>1</sup> Per il periodo compreso tra il 1<sup>°</sup> luglio e il 30 settembre 2006 l’assunzione dei costi per la tomografia ad emissione di positroni (PET) è effettuata secondo l’allegato 1 numero 9.2 della versione del 9 novembre 2005[^277].[^278]
+<sup>1</sup> Per il periodo compreso tra il 1<sup>°</sup> luglio e il 30 settembre 2006 l’assunzione dei costi per la tomografia ad emissione di positroni (PET) è effettuata secondo l’allegato 1 numero 9.2 della versione del 9 novembre 2005[^285].[^286]
 
-<sup>2</sup> ...[^279]
+<sup>2</sup> ...[^287]
 
-# Disposizioni finali della modifica del 4 aprile 2007[^280]
+# Disposizioni finali della modifica del 4 aprile 2007[^288]
 
-<sup>1</sup> I direttori di laboratori che non soddisfano le esigenze di cui all’articolo 42 capoverso 3 e che secondo il diritto anteriore erano autorizzati ad eseguire determinate analisi speciali continuano ad esserlo anche dopo l’entrata in vigore della modifica del 4 aprile 2007.[^281]
+<sup>1</sup> I direttori di laboratori che non soddisfano le esigenze di cui all’articolo 42 capoverso 3 e che secondo il diritto anteriore erano autorizzati ad eseguire determinate analisi speciali continuano ad esserlo anche dopo l’entrata in vigore della modifica del 4 aprile 2007.[^289]
 
 <sup>2</sup> Per le domande pendenti al momento dell’entrata in vigore della modifica del 4 aprile 2007 si applica il diritto anteriore.
 
-# Disposizioni finali della modifica del 21 settembre 2007[^282]
+# Disposizioni finali della modifica del 21 settembre 2007[^290]
 
 <sup>1</sup> L’UFSP esamina i prezzi di fabbrica per la consegna dei preparati originali ammessi nell’elenco delle specialità tra il 1° gennaio 1993 e il 31 dicembre 2002 e i prezzi dei corrispettivi generici.
 
@@ -1322,31 +1323,31 @@ Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previs
 
 <sup>6</sup> Se in base all’esame determina un nuovo prezzo per un preparato originale, l’UFSP adegua pure i prezzi dei corrispettivi generici secondo le disposizioni vigenti.
 
-# Disposizioni transitorie della modifica del 30 giugno 2010[^283]
+# Disposizioni transitorie della modifica del 30 giugno 2010[^291]
 
-# Disposizioni transitorie della modifica del 2 febbraio 2011[^284]
+# Disposizioni transitorie della modifica del 2 febbraio 2011[^292]
 
 <sup>1</sup> In deroga all’articolo 38*a* capoverso 3, la media del terzo meno caro è determinata nel 2011 solo il 1° luglio e nel 2012 il 1° gennaio e il 1° novembre.
 
 <sup>2</sup> Per tutti i preparati originali e i medicamenti in co-marketing il cui prezzo di fabbrica per la consegna è stato ridotto prima del 1° luglio 2009 in un’unica volta al livello di prezzo del generico in vigore allo scadere del brevetto, l’aliquota percentuale secondo l’articolo 38*a* capoverso 1 è determinata il 1° luglio 2011.
 
-# Disposizioni transitorie della modifica del 21 marzo 2012[^285]
+# Disposizioni transitorie della modifica del 21 marzo 2012[^293]
 
-# Disposizioni transitorie della modifica del 29 aprile 2015[^286]
+# Disposizioni transitorie della modifica del 29 aprile 2015[^294]
 
-<sup>1</sup> Nel 2016 non si svolge alcun riesame delle condizioni di ammissione secondo gli articoli 34*d*–34*h*.[^287]
+<sup>1</sup> Nel 2016 non si svolge alcun riesame delle condizioni di ammissione secondo gli articoli 34*d*–34*h*.[^295]
 
 <sup>2</sup> Le disposizioni della modifica del 29 aprile 2015 si applicano anche alle domande che al momento dell’entrata in vigore di tale modifica sono pendenti presso l’UFSP.
 
 <sup>3</sup> La restituzione delle eccedenze per i medicamenti che sono stati ammessi nell’elenco delle specialità prima dell’entrata in vigore della modifica del 29 aprile 2015 e che fino ad allora non sono stati ancora riesaminati conformemente all’articolo 65*d* è valutata in occasione del successivo riesame triennale delle condizioni di ammissione conformemente all’articolo 35*c* OPre nel suo tenore previgente.
 
-# Disposizioni transitorie della modifica del 21 ottobre 2015[^288]
+# Disposizioni transitorie della modifica del 21 ottobre 2015[^296]
 
-<sup>1</sup> ...[^289]
+<sup>1</sup> ...[^297]
 
-<sup>2</sup> Per la restituzione delle eccedenze riguardanti i medicamenti che sono stati ammessi nell’elenco delle specialità anteriormente al 1° giugno 2015, si applica il capoverso 3 delle disposizioni transitorie della modifica del 29 aprile 2015[^290].
+<sup>2</sup> Per la restituzione delle eccedenze riguardanti i medicamenti che sono stati ammessi nell’elenco delle specialità anteriormente al 1° giugno 2015, si applica il capoverso 3 delle disposizioni transitorie della modifica del 29 aprile 2015[^298].
 
-# Disposizioni transitorie della modifica del 1° febbraio 2017[^291]
+# Disposizioni transitorie della modifica del 1° febbraio 2017[^299]
 
 <sup>1</sup> Le disposizioni della modifica del 1° febbraio 2017 si applicano anche alle domande che al momento dell’entrata in vigore della presente modifica sono pendenti presso l’UFSP.
 
@@ -1356,15 +1357,15 @@ Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previs
 
 <sup>4</sup> Nel 2017 sono esclusi aumenti del prezzo secondo l’articolo 67 capoverso 2 OAMal. In via eccezionale l’UFSP può autorizzare aumenti del prezzo se deve essere garantito il fabbisogno della popolazione svizzera e non esistono alternative terapeutiche.
 
-# Disposizione transitoria della modifica del 2 luglio 2019[^292]
+# Disposizione transitoria della modifica del 2 luglio 2019[^300]
 
 <sup>1</sup>La valutazione dei bisogni nelle case di cura può essere effettuata secondo il diritto anteriore fino al 31 dicembre 2021*.*
 
-<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2023.[^293]
+<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2023.[^301]
 
-# Disposizione transitoria della modifica del 19 marzo 2021[^294]
+# Disposizione transitoria della modifica del 19 marzo 2021[^302]
 
-# Disposizione transitoria della modifica del 23 giugno 2021[^295]
+# Disposizione transitoria della modifica del 23 giugno 2021[^303]
 
 L’assicurazione assume i costi delle prestazioni di psicoterapia delegata fino a un massimo di sei mesi dall’entrata in vigore della modifica del 23 giugno 2021.
 
@@ -1372,31 +1373,31 @@ Allegato 1
 
 (art. 1)
 
-# Rimunerazione da parte dellʼassicurazione obbligatoria delle cure medico-sanitarie di determinate prestazioni mediche[^296]
+# Rimunerazione da parte dellʼassicurazione obbligatoria delle cure medico-sanitarie di determinate prestazioni mediche[^304]
 
 Allegato 1a
 
 (art. 3*c* cpv. 4)
 
-# Limitazione dellʼassunzione dei costi per determinati interventi elettivi[^297]
+# Limitazione dellʼassunzione dei costi per determinati interventi elettivi[^305]
 
 Allegato 2
 
 (art. 20*a*)
 
-# Elenco dei mezzi e degli apparecchi[^298]
+# Elenco dei mezzi e degli apparecchi[^306]
 
 Allegato 3
 
 (art. 28)
 
-# Elenco delle analisi[^299]
+# Elenco delle analisi[^307]
 
 Allegato 4
 
 (art. 29)
 
-# Elenco dei medicamenti con tariffa (EMT)[^300]
+# Elenco dei medicamenti con tariffa (EMT)[^308]
 
 [^1]: Nuovo testo giusta il n. I dellʼO del DFI del 7 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3670).
 [^2]: RS 832.102
@@ -1419,282 +1420,290 @@ Allegato 4
 [^19]: Nuovo testo giusta lʼall. 6 n. II 5 dellʼO del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
 [^20]: Nuovo testo giusta il n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
 [^21]: Nuovo testo giusta il n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
-[^22]: Nuovo testo giusta il n. I dellʼO del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1925).
-[^23]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^24]: Nuovo testo giusta il n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-[^25]: Introdotta dal n. I dellʼO del DFI del 10 lug. 2000 (RU 2000 2546). Nuovo testo giusta il n. I dellʼO del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1925).
-[^26]: Introdotta dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^27]: Introdotta dal n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^28]: Introdotta dal n. I dellʼO del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017 (RU 2017 3689).
-[^29]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^30]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^31]: Il doc. può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e francese).
-[^32]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^33]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^34]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
-[^35]: Il doc. può essere consultato al seguente indirizzo www.ufsp.ch/rif (disponibile in tedesco e francese)
-[^36]: Il doc. può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e francese).
-[^37]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^38]: Nuovo testo giusta il n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
-[^39]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^40]: Introdotto dal n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^41]: Introdotto dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-[^42]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^43]: Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
-[^44]: RS 831.20
-[^45]: Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^46]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^47]: Nuovo testo giusta il n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
-[^48]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^49]: Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
-[^50]: RS 831.20
-[^51]: Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-[^52]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^53]: RS 832.10
-[^54]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 RU 2009 3527 6849 n. I).
-[^55]: Nuovo testo giusta il n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
-[^56]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^57]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^58]: Introdotto dal n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^59]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^60]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
-[^61]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
-[^62]: Nuovo testo giusta il n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
-[^63]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006 (RU 2006 5769). Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^22]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^23]: Introdotta dal n. I dellʼO del DFI del 10 lug. 2000 (RU 2000 2546). Nuovo testo giusta il n. I dellʼO del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1925).
+[^24]: Introdotta dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^25]: Introdotta dal n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^26]: Introdotta dal n. I dellʼO del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017 (RU 2017 3689).
+[^27]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^28]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
+[^29]: Il doc. può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e francese).
+[^30]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^31]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
+[^32]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
+[^33]: Il doc. può essere consultato al seguente indirizzo www.ufsp.ch/rif (disponibile in tedesco e francese)
+[^34]: Il doc. può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e francese).
+[^35]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^36]: Nuovo testo giusta il n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
+[^37]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^38]: Introdotto dal n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^39]: Introdotto dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
+[^40]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^41]: Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
+[^42]: RS 831.20
+[^43]: Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^44]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^45]: Nuovo testo giusta il n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
+[^46]: Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^47]: Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
+[^48]: RS 831.20
+[^49]: Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+[^50]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^51]: RS 832.10
+[^52]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 RU 2009 3527 6849 n. I).
+[^53]: Nuovo testo giusta il n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
+[^54]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^55]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^56]: Introdotto dal n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^57]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^58]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
+[^59]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
+[^60]: Nuovo testo giusta il n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5769).
+[^61]: Introdotto dal n. I dellʼO del DFI del 20 dic. 2006 (RU 2006 5769). Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^62]: Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^63]: Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
 [^64]: Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^65]: Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^66]: Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^67]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^68]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^69]: Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849).
+[^65]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^66]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^67]: Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849).
+[^68]: RS 832.10
+[^69]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
 [^70]: RS 832.10
-[^71]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^72]: RS 832.10
-[^73]: Correzione del 24 set. 2019 (RU 2019 3039).
-[^74]: Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145). Vedi anche la disp. fin. mod. 2 lug. 2019 alla fine del presente testo.
-[^75]: RS 832.10
-[^76]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^77]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-[^78]: RS 832.10
-[^79]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^80]: Introdotto dal n. I dellʼO del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato dal n. I dellʼO del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
-[^81]: Introdotta dal n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° lug. 1997 (RU 1997 564).
-[^82]: Originario art. 9a.
-[^83]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^84]: Nuovo testo giusta il n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
-[^85]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^86]: Introdotta dal n. I dellʼO del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5329).
-[^87]: Introdotta dal n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
-[^88]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2002, in vigore dal 1° gen. 2003 (RU 2002 4253).
-[^89]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 519).
-[^90]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^91]: Nuovo testo giusta il n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
-[^92]: Introdotta dal n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° lug. 2017 (RU 2016 4933).
-[^93]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^94]: Introdotto dal n. I dellʼO del DFI del 19 mar. 2021 (RU 2021 189). Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° lug. 2022 (RU 2021 440). Vedi anche la disp. trans. di detta mod. alla fine del testo.
+[^71]: Correzione del 24 set. 2019 (RU 2019 3039).
+[^72]: Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145). Vedi anche la disp. fin. mod. 2 lug. 2019 alla fine del presente testo.
+[^73]: RS 832.10
+[^74]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^75]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+[^76]: RS 832.10
+[^77]: Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^78]: Introdotto dal n. I dellʼO del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato dal n. I dellʼO del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527 6849 n. I).
+[^79]: Introdotta dal n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° lug. 1997 (RU 1997 564).
+[^80]: Originario art. 9a.
+[^81]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^82]: Nuovo testo giusta il n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
+[^83]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^84]: Introdotta dal n. I dellʼO del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5329).
+[^85]: Introdotta dal n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 528).
+[^86]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2002, in vigore dal 1° gen. 2003 (RU 2002 4253).
+[^87]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 519).
+[^88]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^89]: Nuovo testo giusta il n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
+[^90]: Introdotta dal n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° lug. 2017 (RU 2016 4933).
+[^91]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^92]: Introdotto dal n. I dellʼO del DFI del 19 mar. 2021 (RU 2021 189). Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° lug. 2022 (RU 2021 440). Vedi anche la disp. trans. di detta mod. alla fine del testo.
+[^93]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^94]: Introdotto dal n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
 [^95]: Introdotta dal n. I dellʼO del DFI del 25 mag. 2021 (RU 2021 324). Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
 [^96]: Nuovo testo giusta il n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
 [^97]: RS 832.10
 [^98]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007 (RU 2007 6839). Nuovo testo giusta il n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539 2829).
-[^99]: Nuova espr. giusta il n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392). Di detta mod. é tenuto conto in tutto il presente testo.
-[^100]: Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+[^99]: Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+[^100]: Nuova espr. giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^101]: Vedi l’O del 29 apr. 2015 sulle epidemie (RS 818.101.1).
 [^102]: Abrogata dal n. I dell’O del DFI dell’8 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 392).
-[^103]: Nuovo testo giusta il n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
-[^104]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^105]: Introdotta dal n. I dellʼO del DFI del 30 nov. 2020 (RU 2020 6327). Nuovo testo giusta il n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022, il n. 2 fino al 31 dic. 2022 (RU 2022 369).
-[^106]: Introdotta dal n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
-[^107]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
-[^108]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^109]: Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
-[^110]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^111]: Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
-[^112]: I doc. possono essere consultati allʼindirizzo www.bag.admin.ch > Assicurazione malattie > Basi giuridiche e dʼesecuzione> Diritto applicabile > Documenti di riferimento.
-[^113]: Introdotta dal n. I dellʼO del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta il n. I dellʼO del DFI del 12 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3553).
-[^114]: Introdotta dal n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
-[^115]: Introdotta dal n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
-[^116]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
-[^117]: Introdotta dal n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
-[^118]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
-[^119]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^120]: Nuovo testo giusta il n. I dellʼO del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4639).
-[^121]: Le liste possono essere consultate allʼindirizzo: www.bag.admin.ch/ref (solo in versione tedesca o francese).
-[^122]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^123]: Nuovo testo giusta il n. I dellʼO del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019 (RU 2019 439).
-[^124]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^125]: Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
-[^126]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^127]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^128]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^129]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^130]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^131]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^132]: Introdotta dal n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
-[^133]: Introdotto dal n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
-[^134]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^135]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5085).
-[^136]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^137]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5125).
-[^138]: RS 832.102.4
-[^139]: Introdotta dal n. I dellʼO del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta il n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
-[^140]: RS 832.10
-[^141]: Nuovo testo giusta il n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
-[^142]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^143]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^144]: RS 810.12
-[^145]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^146]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^147]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^148]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^149]: RS 832.10
-[^150]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^151]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^152]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^153]: Introdotta dal n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
-[^154]: RS 832.10
-[^155]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
-[^156]: RS 832.10
-[^157]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
-[^158]: Abrogata dal n. I dellʼO del DFI del 9 lug. 1998, con effetto dal 1° gen. 1999 (RU 1998 2923).
-[^159]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7151).
-[^160]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
-[^161]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^103]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^104]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^105]: Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+[^106]: Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+[^107]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^108]: Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+[^109]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^110]: Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^111]: Introdotta dal n. I dellʼO del DFI del 30 nov. 2020 (RU 2020 6327). Nuovo testo giusta il n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022, n. 2 sino al 31 dic. 2022, prorogato sino al 31 dic. 2023 (RU 2022 369, 840 n. III 2).
+[^112]: Introdotta dal n. I dellʼO del DFI del 1° dic. 2021 (RU 2021 885). Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^113]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^114]: Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
+[^115]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^116]: Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
+[^117]: I doc. possono essere consultati allʼindirizzo www.bag.admin.ch > Assicurazione malattie > Basi giuridiche e dʼesecuzione> Diritto applicabile > Documenti di riferimento.
+[^118]: Introdotta dal n. I dellʼO del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta il n. I dellʼO del DFI del 12 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3553).
+[^119]: Introdotta dal n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
+[^120]: Introdotta dal n. I dellʼO del DFI del 2 giu. 2022 (RU 2022 369). Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^121]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif. (disp. solamente in ted.)
+[^122]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
+[^123]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
+[^124]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
+[^125]: Introdotta dal n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
+[^126]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif.
+[^127]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^128]: Nuovo testo giusta il n. I dellʼO del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4639).
+[^129]: Le liste possono essere consultate allʼindirizzo: www.bag.admin.ch/ref (solo in versione tedesca o francese).
+[^130]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^131]: Nuovo testo giusta il n. I dellʼO del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019 (RU 2019 439).
+[^132]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^133]: Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
+[^134]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^135]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
+[^136]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^137]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^138]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^139]: Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^140]: Introdotta dal n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
+[^141]: Introdotto dal n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
+[^142]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^143]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5085).
+[^144]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^145]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5125).
+[^146]: RS 832.102.4
+[^147]: Introdotta dal n. I dellʼO del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 840).
+[^148]: RS 832.10
+[^149]: Nuovo testo giusta il n. I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
+[^150]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
+[^151]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
+[^152]: [RU 2007 635; 2013 3215 all. n. 3. RU 2022 537 all. n. I]. Vedi ora: O del 15 giu. 2018 (RS 810.12).
+[^153]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
+[^154]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
+[^155]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^156]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^157]: RS 832.10
+[^158]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^159]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^160]: Nuovo testo giusta il n. I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^161]: Introdotta dal n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
 [^162]: RS 832.10
-[^163]: Introdotta dal n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^164]: Introdotto dal n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
-[^165]: Nuovo testo giusta il n. I dellʼO del DFI del 4 lug. 1997, in vigore dal 1° gen. 1998 (RU 1997 2697).
-[^166]: RS 832.10
-[^167]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
-[^168]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
-[^169]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
-[^170]: Introdotto dal n. I dellʼO del DFI del 9 lug. 1998 (RU 1998 2923). Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
-[^171]: Introdotto dal n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-[^172]: Nuovo testo giusta il n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^173]: RS 832.10
-[^174]: Introdotto dal n. I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3581).
-[^175]: Nuovo testo giusta il n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^176]: Abrogato dal n. I dellʼO del DFI del 4 giu. 2021, con effetto dal 1° ott. 2021 (RU 2021 347).
-[^177]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi analisi (EMAp)
-[^178]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^179]: Nuovo testo giusta il n. I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 3581).
+[^163]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^164]: RS 832.10
+[^165]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^166]: Abrogata dal n. I dellʼO del DFI del 9 lug. 1998, con effetto dal 1° gen. 1999 (RU 1998 2923).
+[^167]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n. I dellʼO del DFI del 28 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7151).
+[^168]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^169]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^170]: RS 832.10
+[^171]: Introdotta dal n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^172]: Introdotto dal n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
+[^173]: Nuovo testo giusta il n. I dellʼO del DFI del 4 lug. 1997, in vigore dal 1° gen. 1998 (RU 1997 2697).
+[^174]: RS 832.10
+[^175]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
+[^176]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
+[^177]: Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
+[^178]: Introdotto dal n. I dellʼO del DFI del 9 lug. 1998 (RU 1998 2923). Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
+[^179]: Introdotto dal n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
 [^180]: Nuovo testo giusta il n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
 [^181]: RS 832.10
-[^182]: Nuovo testo giusta il n. I dellʼO del DFI del 3 lug. 1996, in vigore dal 1° ott. 1996 (RU 1996 2430).
-[^183]: RS 832.10
-[^184]: Nuovo testo giusta il n. I dellʼO del DFI del 10 lug. 2000, in vigore dal 1° gen. 2001 (RU 2000 2546).
-[^185]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA)
+[^182]: Introdotto dal n. I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3581).
+[^183]: Nuovo testo giusta il n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^184]: Abrogato dal n. I dellʼO del DFI del 4 giu. 2021, con effetto dal 1° ott. 2021 (RU 2021 347).
+[^185]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi analisi (EMAp)
 [^186]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^187]: Introdotto dal n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^188]: Nuovo testo giusta il n. I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
+[^187]: Nuovo testo giusta il n. I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 3581).
+[^188]: Nuovo testo giusta il n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
 [^189]: RS 832.10
-[^190]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
-[^191]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^192]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^193]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^194]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^195]: Abrogato dal n. II 2 dellʼO del DFI del 26 ott. 2001, con effetto dal 1° gen. 2002 (RU 2001 3397).
-[^196]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^197]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^198]: Introdotta dal n. I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta il n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
-[^199]: Introdotta dal n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^200]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^201]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^202]: Abrogata dal n. I dellʼO del DFI dellʼ8 mag. 2013, con effetto dal 1° giu. 2013 (RU 2013 1357).
-[^203]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^204]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^190]: Nuovo testo giusta il n. I dellʼO del DFI del 3 lug. 1996, in vigore dal 1° ott. 1996 (RU 1996 2430).
+[^191]: RS 832.10
+[^192]: Nuovo testo giusta il n. I dellʼO del DFI del 10 lug. 2000, in vigore dal 1° gen. 2001 (RU 2000 2546).
+[^193]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA)
+[^194]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^195]: Introdotto dal n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^196]: Nuovo testo giusta il n. I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
+[^197]: RS 832.10
+[^198]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
+[^199]: Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^200]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^201]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^202]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
+[^203]: Abrogato dal n. II 2 dellʼO del DFI del 26 ott. 2001, con effetto dal 1° gen. 2002 (RU 2001 3397).
+[^204]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
 [^205]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^206]: Introdotta dal n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^207]: RS 812.21
-[^208]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^209]: RS 812.212.21. Il rimando è stato adeguato in applicazione dellʼart. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^210]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^211]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^212]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^213]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^214]: Abrogato dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^215]: Introdotto dal n. I dellʼO del DFI del 21 ott. 2015 (RU 2015 4189). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^216]: Originario art. 34a. Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^217]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^218]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^219]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^220]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. delle mod. del 29.04.2015 e del 21.10.2015 alla fine del presente testo.
-[^221]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^222]: Abrogata dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^223]: Introdotto dal n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
-[^224]: Introdotto dal n. I dellʼO del DFI del 21 ott. 2015, in vigore dal 15 nov. 2015 (RU 2015 4189).
-[^225]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^226]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^227]: Abrogato dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^228]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^229]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^230]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^231]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^232]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 al 31 dic. 2022 (RU 2020 6327; 2021 885).
-[^233]: Introdotto dal n. I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^234]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^235]: Introdotto dal n. I dellʼO del DFI del 30 giu. 2010 (RU 2010 3249). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^236]: Nuovo testo giusta il n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^237]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^238]: Nuovo testo giusta il n. I dellʼO del DFI dellʼ8 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1357).
-[^239]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^240]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^241]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^242]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^243]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I dellʼO del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
-[^244]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^245]: Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^246]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^247]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^248]: Originario art. 35a. Introdotto dal n. I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Nuovo testo giusta il n. I dellʼO del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
-[^249]: Introdotta dal n. I dellʼO del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2006 23).
-[^250]: Introdotto dal n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^251]: Abrogato dal n. I dellʼO del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002 (RU 2002 3013).
-[^252]: Abrogato dal n. I dellʼO del DFI del 23 giu. 2021, con effetto dal 1° gen. 2022 (RU 2021 440).
-[^253]: Abrogato dal n. I dellʼO del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000 (RU 1999 2517).
-[^254]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^255]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^256]: Abrogato dal n. I dellʼO del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007 (RU 2007 1367).
-[^257]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^258]: RS 810.12
-[^259]: [RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
-[^260]: [RU 1965 423, 1968 968, 1974 688, 1986 891]
-[^261]: [RU 1965 612, 1986 1487 n. II]
-[^262]: [RU 1965 1201, 1986 1487 n. II, 1988 973]
-[^263]: [RU 1965 1202, 1968 754, 1971 1258, 1986 1487 n. II, 1988 2012, 1993 349, 1995 890]
-[^264]: [RU 1986 87]
-[^265]: [RU 1991 519, 1994 743 1078, 1995 891]
-[^266]: [RU 1968 1463, 1986 1487]
-[^267]: [RU 1990 127, 1991 959, 1994 765]
-[^268]: [RU 1989 374, 1995 750 3688]
-[^269]: Abrogato dal n. I dellʼO del DFI del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3088).
-[^270]: Nuovo testo giusta il n. I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
-[^271]: Abrogato dal n. I dellʼO del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996 (RU 1996 909).
-[^272]: Abrogato dal n. I dellʼO del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996 (RU 1996 1232).
-[^273]: RU 2003 5283
-[^274]: Non pubblicato nella RU. Il regolamento può essere consultato presso lʼUfficio federale della sanità pubblica.
-[^275]: RU 2006 21
-[^276]: RU 2006 2957
-[^277]: RU 2006 23
-[^278]: In vigore dal 1° lug. 2006.
-[^279]: Abrogato dal n. I dellʼO del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6487).
-[^280]: RU 2007 1367
-[^281]: La mod. entra in vigore il 1° apr. 2007.
-[^282]: RU 2007 4443
-[^283]: RU 2010 3249
-[^284]: RU 2011 657
-[^285]: Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
-[^286]: RU 2015 1359
-[^287]: Nuovo testo giusta il n. I dellʼO del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016 (RU 2016 1177).
-[^288]: RU 2015 4189
-[^289]: Abrogato dal n. I dellʼO del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016 (RU 2016 1177).
-[^290]: RU 2015 1359
-[^291]: RU 2017 633
-[^292]: RU 2019 2145
-[^293]: Introdotto dal n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^294]: RU 2021 118, 440
-[^295]: RU 2021 440
-[^296]: Non pubblicato nella RU. Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1 dell’Ordinanza sulle prestazioni (OPre).
-[^297]: Non pubblicato nella RU. Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1a dell OPre.
-[^298]: Non pubblicato nella RU. Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/527 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^299]: Non pubblicato nella RU. Le mod. possono essere consultate all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
-[^300]: Lʼelenco può essere consultata all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
+[^206]: Introdotta dal n. I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta il n. I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
+[^207]: Introdotta dal n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
+[^208]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^209]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^210]: Abrogata dal n. I dellʼO del DFI dellʼ8 mag. 2013, con effetto dal 1° giu. 2013 (RU 2013 1357).
+[^211]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^212]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^213]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^214]: Introdotta dal n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^215]: RS 812.21
+[^216]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^217]: RS 812.212.21. Il rimando è stato adeguato in applicazione dellʼart. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+[^218]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^219]: Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
+[^220]: Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^221]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^222]: Abrogato dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^223]: Introdotto dal n. I dellʼO del DFI del 21 ott. 2015 (RU 2015 4189). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^224]: Originario art. 34a. Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^225]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^226]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^227]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^228]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. delle mod. del 29.04.2015 e del 21.10.2015 alla fine del presente testo.
+[^229]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^230]: Abrogata dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^231]: Introdotto dal n. I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
+[^232]: Introdotto dal n. I dellʼO del DFI del 21 ott. 2015, in vigore dal 15 nov. 2015 (RU 2015 4189).
+[^233]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^234]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^235]: Abrogato dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^236]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^237]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^238]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^239]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^240]: Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 al 31 dic. 2022, prorogata sino al 31 dic. 2023 (RU 2020 6327; 2021 885; 2022 840 n. III 3).
+[^241]: Introdotto dal n. I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^242]: Introdotto dal n. I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^243]: Introdotto dal n. I dellʼO del DFI del 30 giu. 2010 (RU 2010 3249). Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^244]: Nuovo testo giusta il n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
+[^245]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^246]: Nuovo testo giusta il n. I dellʼO del DFI dellʼ8 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1357).
+[^247]: Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^248]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^249]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^250]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^251]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I dellʼO del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
+[^252]: Introdotto dal n. I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
+[^253]: Abrogato dal n. I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^254]: Introdotto dal n. I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^255]: Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^256]: Originario art. 35a. Introdotto dal n. I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Nuovo testo giusta il n. I dellʼO del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
+[^257]: Introdotta dal n. I dellʼO del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2006 23).
+[^258]: Introdotto dal n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^259]: Abrogato dal n. I dellʼO del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002 (RU 2002 3013).
+[^260]: Abrogato dal n. I dellʼO del DFI del 23 giu. 2021, con effetto dal 1° gen. 2022 (RU 2021 440).
+[^261]: Abrogato dal n. I dellʼO del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000 (RU 1999 2517).
+[^262]: Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^263]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^264]: Abrogato dal n. I dellʼO del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007 (RU 2007 1367).
+[^265]: Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^266]: [RU 2007 635; 2013 3215 all. n. 3. RU 2022 537 all. n. I]. Vedi ora: O del 15 giu. 2018 (RS 810.12).
+[^267]: [RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
+[^268]: [RU 1965 423, 1968 968, 1974 688, 1986 891]
+[^269]: [RU 1965 612, 1986 1487 n. II]
+[^270]: [RU 1965 1201, 1986 1487 n. II, 1988 973]
+[^271]: [RU 1965 1202, 1968 754, 1971 1258, 1986 1487 n. II, 1988 2012, 1993 349, 1995 890]
+[^272]: [RU 1986 87]
+[^273]: [RU 1991 519; 1994 743, 1078; 1995 891]
+[^274]: [RU 1968 1463, 1986 1487]
+[^275]: [RU 1990 127, 1991 959, 1994 765]
+[^276]: [RU 1989 374; 1995 750, 3688]
+[^277]: Abrogato dal n. I dellʼO del DFI del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3088).
+[^278]: Nuovo testo giusta il n. I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
+[^279]: Abrogato dal n. I dellʼO del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996 (RU 1996 909).
+[^280]: Abrogato dal n. I dellʼO del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996 (RU 1996 1232).
+[^281]: RU 2003 5283
+[^282]: Non pubblicato nella RU. Il regolamento può essere consultato presso lʼUfficio federale della sanità pubblica.
+[^283]: RU 2006 21
+[^284]: RU 2006 2957
+[^285]: RU 2006 23
+[^286]: In vigore dal 1° lug. 2006.
+[^287]: Abrogato dal n. I dellʼO del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6487).
+[^288]: RU 2007 1367
+[^289]: La mod. entra in vigore il 1° apr. 2007.
+[^290]: RU 2007 4443
+[^291]: RU 2010 3249
+[^292]: RU 2011 657
+[^293]: Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
+[^294]: RU 2015 1359
+[^295]: Nuovo testo giusta il n. I dellʼO del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016 (RU 2016 1177).
+[^296]: RU 2015 4189
+[^297]: Abrogato dal n. I dellʼO del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016 (RU 2016 1177).
+[^298]: RU 2015 1359
+[^299]: RU 2017 633
+[^300]: RU 2019 2145
+[^301]: Introdotto dal n. I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^302]: RU 2021 118, 440
+[^303]: RU 2021 440
+[^304]: Il contenuto dell’all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/840 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^305]: Il contenuto dell’all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/840 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^306]: Il contenuto dell’all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/840 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^307]: Il contenuto dell’all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/858 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^308]: Lʼelenco può essere consultata all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
