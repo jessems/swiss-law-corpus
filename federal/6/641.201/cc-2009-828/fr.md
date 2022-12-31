@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordonnance du 27 novembre 2009 régissant la taxe sur la valeur ajoutée (OTVA)"
 short: "OTVA"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220701-fr-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-828-20230101-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>régissant la taxe sur la valeur ajoutée[^1]*
 
 (OTVA)
 
-du 27 novembre 2009 (Etat le 1<sup>er</sup> juillet 2022)
+du 27 novembre 2009 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1757,9 +1757,9 @@ En cas de livraison sur le territoire suisse de biens en provenance de l’étra
 [^33]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er janv. 2010 (RO 2010 2833).
 [^35]: Introduite par le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3839).
-[^36]: Introduite par le ch. II de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 891).
+[^36]: Introduite par le ch. II de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022, prolongée jusqu’au 30 juin 2024 (RO 2021 891; 2022 838 ch. III).
 [^37]: RS 818.101.24
-[^38]: Introduite par le ch. II de l’O du 27 janv. 2021 (RO 2021 53). Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 825).
+[^38]: Introduite par le ch. II de l’O du 27 janv. 2021 (RO 2021 53). Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022, prolongée jusqu’au 31 déc. 2023 (RO 2021 825; 2022 835 ch. II).
 [^39]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6307).
 [^40]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6307).
 [^41]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
@@ -1767,7 +1767,7 @@ En cas de livraison sur le territoire suisse de biens en provenance de l’étra
 [^43]: RS 101
 [^44]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
 [^45]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6307).
-[^46]: RS 632.10 annexe
+[^46]: RS 632.10 annexe. Actuellement: 7118.9010, 9705.3100 et 9705.3900
 [^47]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3839).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3839).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).

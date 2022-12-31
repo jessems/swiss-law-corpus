@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 short: "MWSTV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220701-de-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20230101-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mehrwertsteuerverordnung
 
 (MWSTV)
 
-vom 27. November 2009 (Stand am 1. Juli 2022)
+vom 27. November 2009 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1417,7 +1417,7 @@ Aus der Umsatzabstimmung muss ersichtlich sein, wie die Deklaration für die Ste
 
 Die Korrektur von Mängeln in zurückliegenden Abrechnungen muss getrennt von den ordentlichen Abrechnungen erfolgen.
 
-## 2. Kapitel: Auskunftspflicht von Drittpersonen <br>(Art. 73 Abs. 2 Bst. c MWSTG)
+## 2. Kapitel: Auskunftspflicht von Drittpersonen (Art. 73 Abs. 2 Bst. c MWSTG)
 
 ###### Art. 130
 
@@ -1757,9 +1757,9 @@ Werden Gegenstände aus dem Ausland ins Inland geliefert, die aufgrund des gerin
 [^21]: SR 616.1
 [^22]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^23]: Eingefügt durch Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3839).
-[^24]: Eingefügt durch Ziff. II der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 891).
+[^24]: Eingefügt durch Ziff. II der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022, verlängert bis zum 30. Juni 2024 (AS 2021 891; 2022 838).
 [^25]: SR 818.101.24
-[^26]: Eingefügt durch Ziff. II der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 825).
+[^26]: Eingefügt durch Ziff. II der V vom 27. Jan. 2021 (AS 2021 53). Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022, verlängert bis zum 31. Dez. 2023 (AS 2021 825; 2022 835 Ziff. II).
 [^27]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
 [^28]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
 [^29]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
@@ -1767,7 +1767,7 @@ Werden Gegenstände aus dem Ausland ins Inland geliefert, die aufgrund des gerin
 [^31]: SR 101
 [^32]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^33]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
-[^34]: SR 632.10 Anhang
+[^34]: SR 632.10 Anhang. Heute: 7118.9010, 9705.3100 und 9705.3900.
 [^35]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3839).
 [^36]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3839).
 [^37]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
