@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.611"
 title: "Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://zh.odat.ch/cc/414.253.611-116.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.611-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23811"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -114,9 +114,9 @@ Die Praxisausbildung findet in einer vom Departement Soziale Arbeit anerkannten 
 
 # E. Studienabschluss und Bachelordiplom
 
-###### § 13 Titel
+###### § 13[^7] Titel
 
-Das Bachelorstudium wird mit dem Titel «Bachelor of Science ZFH in Sozialer Arbeit» abgeschlossen.
+Das Bachelorstudium wird mit dem Titel «Bachelor of Science ZHAW in Sozialer Arbeit» abgeschlossen.
 
 ###### § 14 Bestehensvoraussetzungen
 
@@ -144,13 +144,13 @@ Diese Studienordnung ersetzt das Reglement betreffend den Bachelorstudiengang in
 
 <sup>2</sup> Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen durch individuelle Transferregelungen.
 
-# Anhang[^4] zur Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^7] zur Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -158,9 +158,7 @@ Postfach
 
 8400 Winterthur
 
-bezogen oder unter (
-
-www.zhaw.ch ) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
 [^1]: OS 66, 264; Begründung siehe ABl 2011, 36. Vom Fachhochschulrat genehmigt am 14. Dezember 2010.
 [^2]: Inkrafttreten: 1. August 2011.
@@ -168,3 +166,4 @@ www.zhaw.ch ) eingesehen werden.
 [^4]: Eingefügt durch B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^5]: Fassung gemäss B vom 26. August 2021 (OS 77, 13; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^6]: Fassung gemäss B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^7]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
