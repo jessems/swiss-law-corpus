@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850/versions/3091/show_as_json"
+version: "2023-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850/versions/3428/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Sozial- und die Jugendhilfe \*
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.01.2022)
+Vom 21.06.2001 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -59,11 +59,13 @@ beschliesst:
 
 ###### § 4 Anspruch auf Hilfe
 
-<sup>1</sup> Notleidende Personen haben Anspruch auf unentgeltliche Beratung und auf materielle Unterstützung.
+<sup>1</sup> Hilfesuchende Personen haben Anspruch auf unentgeltliche Beratung und bei vorliegender Bedürftigkeit Anspruch auf materielle Unterstützung. \*
 
-<sup>2</sup> Die zuständige Gemeinde hat alle hilfesuchenden und hilfsbedürftigen Personen fachgerecht zu beraten und im erforderlichen Umfang zu unterstützen. \*
+<sup>2</sup> Die zuständige Gemeinde hat alle hilfesuchenden und hilfsbedürftigen Personen fachgerecht zu beraten, aktiv über ihre Rechte und Pflichten aufzuklären und im erforderlichen Umfang zu unterstützen. \*
 
 <sup>3</sup> Die Festlegung der Hilfe soll zusammen mit der hilfesuchenden Person erfolgen. Die Hilfe kann mit Gegenleistungen verknüpft werden.
+
+<sup>4</sup> Bei der Festlegung der Hilfe ist auf das Wohl der Kinder besonders Rücksicht zu nehmen. \*
 
 ###### § 4a \* Zuständigkeit
 
@@ -84,7 +86,7 @@ beschliesst:
 - a. Personen ohne Anwesenheitsbewilligung in der Schweiz oder im Kanton,
 - b. Ausländerinnen und Ausländer, die sich lediglich zum Zweck der Stellensuche in der Schweiz aufhalten sowie deren Familienangehörige,
 - c. Touristinnen und Touristen sowie
-- d. Personen mit einer rechtskräftigen ausländerrechtlichen Wegweisungsverfügung ab Ablauf der festgesetzten Ausreisefrist.
+- d. \* Personen mit einer rechtskräftigen ausländerrechtlichen Wegweisungsverfügung.
 
 <sup>2</sup> Auf Antrag wird Nothilfe im Sinne von Art. 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft[^4] ausgerichtet.
 
@@ -102,13 +104,17 @@ beschliesst:
 
 <sup>1</sup> Unterstützungen werden an die Aufwendungen für den Grundbedarf, eine angemessene Wohnung, obligatorische Versicherungen, medizinische Behandlung und Pflege, Tagesbetreuung, familienstützende Massnahmen sowie an weitere notwendige Aufwendungen gewährt. \*
 
+<sup>1<sup>bis</sup></sup> Unterstützten Personen, insbesondere Kindern, Jugendlichen und jungen Erwachsenen, ist eine ihren Fähigkeiten entsprechende persönliche Förderung und Ausbildung zu ermöglichen. \*
+
 <sup>2</sup> Unterstützungen werden nur an laufende Aufwendungen gemäss Abs. 1 gewährt. Ausnahmsweise können Unterstützungen zur Schuldentilgung, insbesondere von Wohnungs- oder Gesundheitskosten, gewährt werden, wenn damit einer bestehenden oder drohenden Notlage zweckmässig begegnet werden kann. \*
 
 <sup>2<sup>bis</sup></sup> Es können ausnahmsweise Unterstützungen gewährt werden zur Tilgung von Schulden, die während der Unterstützung aufgrund nicht bestimmungsgemässer Verwendung der Unterstützungsleistung entstehen. \*
 
 <sup>2<sup>ter</sup></sup> Materielle Unterstützungen gemäss den Abs. 2 und 2<sup>bis</sup> können von der laufenden Unterstützung bis maximal 30 % des Grundbedarfs abgezogen werden. Ausgenommen sind unterstützte Personen, bei denen sich der Grundbedarf nach § 10 der Sozialhilfeverordnung[^5] richtet. \*
 
-<sup>3</sup> Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach der Grösse des Haushalts und Alterskategorie ab. Er kann sich dabei an den Richtlinien der Schweizerischen Konferenz für Sozialhilfe orientieren. \*
+<sup>2<sup>quater</sup></sup> Bei der Ausrichtung der Unterstützung darf die Nothilfe nicht unterschritten werden. \*
+
+<sup>3</sup> Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach der Grösse des Haushalts, Alterskategorie und weiteren Kriterien ab. Er kann sich dabei an den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS) orientieren. Er passt die Unterstützung der Teuerung an. Betreffend die Teuerung übernimmt er die Empfehlungen der Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren (SODK). \*
 
 ###### § 6a \* Besitz, Unterhalt und Betrieb eines Motorfahrzeugs
 
@@ -181,7 +187,7 @@ beschliesst:
 
 <sup>2</sup> Das unterstützende Gemeinwesen kann die Leistungen Dritter direkt bei diesen einfordern und mit der zurückzuerstattenden Unterstützung verrechnen.
 
-###### § 13 Rückerstattung aufgrund wirtschaftlicher Verhältnisse
+###### § 13 \* Rückerstattung aufgrund wirtschaftlicher Verhältnisse
 
 <sup>1</sup> Die unterstützte Person ist verpflichtet, bezogene Unterstützungen zurückzuerstatten, wenn sich ihre wirtschaftlichen Verhältnisse so weit gebessert haben, dass eine Rückerstattung ganz oder teilweise zumutbar ist. \*
 
@@ -211,7 +217,7 @@ beschliesst:
 
 <sup>1</sup> Nicht der Rückerstattungspflicht gemäss § 13 Abs. 1 unterliegen Unterstützungen an junge Erwachsene bis zum vollendeten 25. Lebensjahr, die diese aufgrund eigenen Rechts erhalten haben.
 
-<sup>2</sup> Die Kosten für die Förderungsprogramme, für die Beschäftigungen sowie für die Anreizbeiträge unterliegen keiner Rückerstattungspflicht.
+<sup>2</sup> Die Kosten für die Integrationsmassnahmen, die Zuschüsse sowie die Anreizbeiträge unterliegen keiner Rückerstattungspflicht. \*
 
 ## 2.3 Überbrückungshilfen
 
@@ -223,35 +229,69 @@ beschliesst:
 
 # 3 Eingliederung bedürftiger Personen \*
 
-###### § 16 \* Förderungsprogramme
+###### § 15a \* Assessmentcenter
 
-<sup>1</sup> Die Gemeinden bieten unterstützten Personen Programme an, die deren Arbeitsmarktfähigkeit fördern (kurz: Förderungsprogramme). \*
+<sup>1</sup> Der Kanton betreibt ein Assessmentcenter als Anlaufs-, Beratungs- und Koordinationsstelle.
 
-<sup>2</sup> Sie können die Teilnahme an Förderungsprogrammen anordnen. \*
+<sup>2</sup> Das Assessmentcenter hat zum Ziel, durch geeignete Massnahmen einer Sozialhilfeabhängigkeit frühzeitig entgegenzuwirken. Dies erfolgt insbesondere durch Förderung der Arbeitsmarktfähigkeit unter Einbezug und Koordination der einzelnen Institutionen.
 
-<sup>3</sup> Die Förderungsprogramme umfassen alle zweckgerichteten Arten von Tätigkeiten, Schulungen und Weiterbildungen und sind auf bereits erfolgte Förderungsmassnahmen abzustimmen. Sie sind auf die Vereinbarkeit von beruflichen und familiären Aufgaben auszurichten und haben die Verbesserung der Geschlechtervertretung in den verschiedenen Funktionen zu fördern.
+<sup>3</sup> Das Assessmentcenter richtet sich in erster Linie an im Kanton wohnhafte erwerbslose Personen, insbesondere an Personen, denen eine Aussteuerung droht.
+
+<sup>4</sup> Personen, die von der Sozialhilfe unterstützt werden, können unter bestimmten Voraussetzungen durch die Gemeinden dem Assessmentcenter zugewiesen werden.
+
+<sup>5</sup> Das Nähere regelt der Regierungsrat.
+
+###### § 16 \* Integrationsmassnahmen \*
+
+<sup>1</sup> Die Gemeinden ermöglichen den unterstützten Personen die Teilnahme an Integrationsmassnahmen. \*
+
+<sup>2</sup> Integrationsmassnahmen sind: \*
+
+- a. \* Förderungsprogramme,
+- b. \* Sprachförderungskurse,
+- c. \* Grundkompetenzkurse,
+- d. \* Beschäftigungsprogramme,
+- e. \* Massnahmen der sozialen Integration,
+- f. \* Massnahmen der frühen Sprachförderung.
+
+<sup>3</sup> Die Gemeinden können die Teilnahme an Integrationsmassnahmen anordnen. \*
+
+<sup>4</sup> Integrationsmassnahmen sind auf bereits erfolgte Integrationsmassnahmen abzustimmen. Sie sind auf die Vereinbarkeit von beruflichen und familiären Aufgaben auszurichten. \*
+
+###### § 16a \* Definitionen der Integrationsmassnahmen
+
+<sup>1</sup> Förderungsprogramme dienen der Förderung der Arbeitsmarktfähigkeit.
+
+<sup>2</sup> Sprachförderungskurse dienen dem Erwerb der deutschen Sprache.
+
+<sup>3</sup> Grundkompetenzkurse dienen dem Erlangen von grundlegenden Kenntnissen und Fähigkeiten in den Bereichen Lesen, Schreiben, mündliche Ausdrucksfähigkeit, Grundkenntnisse der Mathematik sowie Anwendung von Informations- und Kommunikationstechnologien.
+
+<sup>4</sup> Beschäftigungsprogramme dienen einer geordneten Alltagsbewältigung.
+
+<sup>5</sup> Massnahmen der sozialen Integration dienen der Förderung des Zusammenlebens, insbesondere der einheimischen und der zugewanderten Bevölkerung.
+
+<sup>6</sup> Massnahmen der frühen Sprachförderung dienen dem Erwerb der deutschen Sprache im Vorschulalter.
 
 ###### § 17 \* Anreizbeiträge an Arbeitgebende
 
-<sup>1</sup> Die Gemeinden vergüten Arbeitgebenden, die unterstützte, leistungsreduzierte Personen anstellen, die Lohnnebenkosten und richten ihnen eine Betreuungspauschale aus (kurz: Anreizbeitrag).
+<sup>1</sup> Anreizbeiträge fördern die Eingliederung in den ersten Arbeitsmarkt und zielen auf die Ablösung von der Sozialhilfe ab. \*
 
-<sup>2</sup> Vor Ausrichtung eines Anreizbeitrags ist die Stellungnahme der Sozialpartner einzuholen.
+<sup>1<sup>bis</sup></sup> Anreizbeiträge setzen sich zusammen aus: \*
+
+- a. den Lohnnebenkosten (arbeitgeberseitig) und
+- b. der Betreuungspauschale.
+
+<sup>1<sup>ter</sup></sup> Die Gemeinden vergüten Arbeitgebenden, die unterstützte leistungsreduzierte Personen anstellen, für in der Regel maximal 1 Jahr die Lohnnebenkosten (arbeitgeberseitig) und richten ihnen eine Betreuungspauschale aus. \*
+
+<sup>2</sup> Die Gemeinden können Arbeitgebenden, die unterstützte Personen anstellen, für eine begrenzte Zeit die Lohnnebenkosten (arbeitgeberseitig) ausrichten. \*
 
 <sup>3</sup> Die Arbeitgebenden dürfen die Personen nicht an Einsatzbetriebe verleihen.
 
-###### § 18 \* Ausführungsbestimmungen
+<sup>4</sup> Das Nähere regelt der Regierungsrat. \*
 
-<sup>1</sup> Der Regierungsrat legt die Betreuungspauschale fest.
+###### § 18 \* …
 
-<sup>2</sup> Die Gemeinden überprüfen mindestens einmal jährlich den Grad der Leistungsreduktion.
-
-###### § 19 \* Beschäftigungen
-
-<sup>1</sup> Die Gemeinden bieten unterstützten Personen zumutbare Beschäftigungen an, die deren geordnete Alltagsbewältigung fördern oder erhalten (kurz: Beschäftigungen).
-
-<sup>2</sup> Sie können die Ausübung einer Beschäftigung anordnen.
-
-<sup>3</sup> Die Beschäftigungen können insbesondere zugunsten der Allgemeinheit und gemeinnütziger Institutionen erfolgen.
+###### § 19 \* …
 
 # 4 Therapien für alkohol- oder drogenkranke Personen
 
@@ -413,7 +453,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 33 Im Bereich der Rückerstattung \*
+###### § 33 \* Im Bereich der Rückerstattung \*
 
 <sup>1</sup> Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat, klärt periodisch die Voraussetzungen der Rückerstattung ab und vollzieht bei Vorliegen der Voraussetzungen die Rückerstattung. \*
 
@@ -425,11 +465,11 @@ beschliesst:
 
 ###### § 34 \* Im Bereich der Eingliederung bedürftiger Personen
 
-<sup>1</sup> Die Gemeinden tragen die mit den Förderungsprogrammen und Beschäftigungen zusammenhängenden Kosten sowie die Anreizbeiträge.
+<sup>1</sup> Die Gemeinden tragen die mit den Integrationsmassnahmen zusammenhängenden Kosten sowie die Lohnnebenkosten gemäss § 17 Abs. 1<sup>bis</sup> Bst. a. \*
 
-<sup>2</sup> Der Kanton vergütet der Gemeinde, welche die Unterstützung ausgerichtet hat, die Hälfte der angefallenen Kosten für die Förderungsprogramme und Beschäftigungen. Der Regierungsrat legt die Voraussetzungen sowie eine Obergrenze für die Kantonsvergütungen fest. \*
+<sup>2</sup> Der Kanton vergütet der Gemeinde, welche die Unterstützung ausgerichtet hat, die Hälfte der angefallenen Kosten für die Integrationsmassnahmen. Der Regierungsrat legt die Voraussetzungen sowie eine Obergrenze für die Kantonsvergütungen fest. \*
 
-<sup>3</sup> Er vergütet der Gemeinde, welche die Unterstützung ausgerichtet hat, die Hälfte der ausgerichteten Anreizbeiträge. \*
+<sup>3</sup> Der Kanton trägt die Betreuungspauschale gemäss § 17 Abs. 1<sup>bis</sup> Bst. b und vergütet diese der Gemeinde. \*
 
 ###### § 35 Im Bereich der Unterstützungen für stationäre Drogentherapien
 
@@ -453,7 +493,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeindeordnung bestimmt das Wahlorgan der Sozialhilfebehörde sowie die Zahl derer Mitglieder. Sie kann vorsehen, dass ein Mitglied dem Gemeinderat angehört. \*
 
-###### § 38 Schweigepflicht
+###### § 38 \* Schweigepflicht
 
 <sup>1</sup> Personen, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, haben über Angelegenheiten, die ihnen dabei zur Kenntnis gelangen, zu schweigen. \*
 
@@ -473,7 +513,7 @@ beschliesst:
 
 ###### § 38b \* Weitergabe von Informationen unter den Sozialhilfebehörden
 
-<sup>1</sup> Die Sozialhilfebehörden können untereinander die für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Informationen austauschen, die für eine effiziente und sachliche Bearbeitung der Unterstützungsfälle angezeigt sind.
+<sup>1</sup> Die Sozialhilfebehörden tauschen untereinander die für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Informationen aus, die für eine effiziente und sachliche Bearbeitung der Unterstützungsfälle angezeigt sind. \*
 
 <sup>2</sup> Auf Nachfrage erteilen die Sozialhilfebehörden einer nachfolgenden Gemeinde bei Wechsel des Unterstützungswohnsitzes einer unterstützten Person die für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Auskünfte.
 
@@ -566,50 +606,54 @@ beschliesst:
 
 ###### § 43 \* …
 
-# 10 Schlussbestimmungen
+# 10 Übergangs- und Schlussbestimmungen \*
+
+###### § 43a \* Übergangsbestimmung zur Änderung vom 4. November 2021
+
+<sup>1</sup> Zuschüsse gemäss § 6<sup>bis</sup> und Minderungen gemäss § 6<sup>ter</sup> werden per Inkrafttreten der Änderung vom 4. November 2021[^10] auch auf laufende Unterstützungsfälle angewendet.
 
 ###### § 44 Änderung des Einführungsgesetzes zur AHV und IV
 
-<sup>1</sup> Das Einführungsgesetz vom 22. September 1994[^10] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^11]
+<sup>1</sup> Das Einführungsgesetz vom 22. September 1994[^11] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^12]
 
 ###### § 45 Änderung des Einführungsgesetzes zur Krankenversicherung
 
-<sup>1</sup> Das Einführungsgesetz vom 25. März 1996[^12] zum Bundesgesetz über die Krankenversicherung wird wie folgt geändert: ...[^13]
+<sup>1</sup> Das Einführungsgesetz vom 25. März 1996[^13] zum Bundesgesetz über die Krankenversicherung wird wie folgt geändert: ...[^14]
 
 ###### § 46 Änderung des Gesundheitsgesetzes
 
-<sup>1</sup> Das Gesundheitsgesetz vom 10. Dezember 1973[^14] wird wie folgt geändert: ...[^15]
+<sup>1</sup> Das Gesundheitsgesetz vom 10. Dezember 1973[^15] wird wie folgt geändert: ...[^16]
 
 ###### § 47 Änderung des Jugendstrafrechtspflegegesetzes
 
-<sup>1</sup> Das Gesetz vom 1. Dezember 1980[^16] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^17]
+<sup>1</sup> Das Gesetz vom 1. Dezember 1980[^17] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^18]
 
 ###### § 48 Änderung des Gemeindegesetzes
 
-<sup>1</sup> Das Gesetz vom 28. Mai 1970[^18] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^19]
+<sup>1</sup> Das Gesetz vom 28. Mai 1970[^19] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^20]
 
 ###### § 49 Änderung des Steuer- und Finanzgesetzes
 
-<sup>1</sup> Das Gesetz vom 7. Februar 1974[^20] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^21]
+<sup>1</sup> Das Gesetz vom 7. Februar 1974[^21] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^22]
 
 ###### § 50 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. das Gesetz vom 24. September 1951[^22] über die Kinder- und Erziehungsheime;
-- b. das Gesetz vom 29. April 1965[^23] betreffend das Fürsorgewesen für Alkoholgefährdete;
-- c. das Dekret vom 27. September 1965[^24] über das Fürsorgewesen für Alkoholgefährdete;
-- d. das Fürsorgegesetz vom 6. Mai 1974[^25];
-- e. das Fürsorgedekret vom 17. April 1975[^26];
-- f. die Verordnung von 17. Oktober 1983[^27] über die Bevorschussung von Alimenten;
-- g. die Verordnung vom 27. Mai 1997[^28] über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
-- h. § 13 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973[^29] zur AHV und IV,
-- i. § 16a Abs. 4 des Spitalgesetzes vom 24. Juni 1976[^30];
-- k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980[^31] über die Erbschafts- und die Schenkungssteuer.
+- a. das Gesetz vom 24. September 1951[^23] über die Kinder- und Erziehungsheime;
+- b. das Gesetz vom 29. April 1965[^24] betreffend das Fürsorgewesen für Alkoholgefährdete;
+- c. das Dekret vom 27. September 1965[^25] über das Fürsorgewesen für Alkoholgefährdete;
+- d. das Fürsorgegesetz vom 6. Mai 1974[^26];
+- e. das Fürsorgedekret vom 17. April 1975[^27];
+- f. die Verordnung von 17. Oktober 1983[^28] über die Bevorschussung von Alimenten;
+- g. die Verordnung vom 27. Mai 1997[^29] über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
+- h. § 13 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973[^30] zur AHV und IV,
+- i. § 16a Abs. 4 des Spitalgesetzes vom 24. Juni 1976[^31];
+- k. § 22 Satz 2 des Gesetzes vom 7. Januar 1980[^32] über die Erbschafts- und die Schenkungssteuer.
 
 ###### § 51 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^32]. Er kann ein gestaffeltes Inkrafttreten vorsehen.
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^33]. Er kann ein gestaffeltes Inkrafttreten vorsehen.
 
 ###### § 52 \* …
 
@@ -617,13 +661,17 @@ GS 34.0143
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10600)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13998)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 21.06.2001 | 01.01.2002 | Erlass | Erstfassung | GS 34.0143 |
+| 01.12.1999 | 01.01.2000 | § 8 | totalrevidiert | GS 2015.$$$ |
+| 01.12.1999 | 01.01.2000 | § 13 | totalrevidiert | GS 2015.$$$ |
+| 01.12.1999 | 01.01.2000 | § 33 | totalrevidiert | GS 2015.$$$ |
+| 01.12.1999 | 01.01.2000 | § 38 | totalrevidiert | GS 2015.$$$ |
 | 05.06.2003 | 01.08.2003 | § 36 Abs. 2 | geändert | GS 34.1134 |
 | 05.06.2003 | 01.08.2003 | § 36 Abs. 3 | geändert | GS 34.1134 |
 | 10.06.2004 | 01.01.2005 | § 39a | eingefügt | GS 35.0304 |
@@ -785,6 +833,41 @@ GS 34.0143
 | 16.12.2020 | 01.01.2022 | § 30 Abs. 3 | eingefügt | GS 2021.077 |
 | 16.12.2020 | 01.01.2022 | § 36 Abs. 1 | geändert | GS 2021.077 |
 | 16.12.2020 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.077 |
+| 04.11.2021 | 01.01.2023 | § 4 Abs. 1 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 4 Abs. 2 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 4 Abs. 4 | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 4c Abs. 1, Bst. d. | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 6 Abs. 1<sup>bis</sup> | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 6 Abs. 2<sup>quater</sup> | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 6 Abs. 3 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 14a Abs. 2 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 15a | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 | Titel geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 1 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 2 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 2, Bst. a. | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 2, Bst. b. | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 2, Bst. c. | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 2, Bst. d. | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 2, Bst. e. | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 2, Bst. f. | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 3 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16 Abs. 4 | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 16a | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 17 Abs. 1 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 17 Abs. 1<sup>bis</sup> | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 17 Abs. 1<sup>ter</sup> | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 17 Abs. 2 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 17 Abs. 4 | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 18 | aufgehoben | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 19 | aufgehoben | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 34 Abs. 1 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 34 Abs. 2 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 34 Abs. 3 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 38b Abs. 1 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | Titel 10 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | § 43a | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.079 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -801,21 +884,29 @@ GS 34.0143
 | § 3 Abs. 1 | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
 | § 3a | 26.11.2009 | 01.07.2010 | eingefügt | GS 37.0062 |
 | § 3a | 10.09.2015 | 01.01.2016 | aufgehoben | GS 2015.071 |
+| § 4 Abs. 1 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 4 Abs. 2 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 4 Abs. 2 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
+| § 4 Abs. 4 | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
 | § 4a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 4b | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 4c | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 4c Abs. 1, Bst. d. | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 5 Abs. 1 | 30.05.2013 | 01.01.2014 | geändert | GS 38.0229 |
 | § 5 Abs. 2 | 30.05.2013 | 01.01.2014 | geändert | GS 38.0229 |
 | § 5 Abs. 3 | 26.11.2009 | 01.07.2010 | eingefügt | GS 37.0062 |
 | § 5 Abs. 3 | 10.09.2015 | 01.01.2016 | aufgehoben | GS 2015.071 |
 | § 6 Abs. 1 | 26.01.2006 | 01.01.2007 | geändert | GS 35.1013 |
+| § 6 Abs. 1<sup>bis</sup> | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
 | § 6 Abs. 2 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 6 Abs. 2<sup>bis</sup> | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 6 Abs. 2<sup>ter</sup> | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 6 Abs. 2<sup>quater</sup> | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
 | § 6 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 6 Abs. 3 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 6a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 7a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 8 | 01.12.1999 | 01.01.2000 | totalrevidiert | GS 2015.$$$ |
 | § 8 | 26.11.2009 | 01.07.2010 | totalrevidiert | GS 37.0062 |
 | § 8 | 10.09.2015 | 01.01.2016 | Titel geändert | GS 2015.071 |
 | § 8 Abs. 1 | 02.11.2006 | 01.01.2007 | geändert | GS 36.0009 |
@@ -834,20 +925,42 @@ GS 34.0143
 | § 11 Abs. 2, Bst. g. | 10.09.2015 | 01.01.2016 | aufgehoben | GS 2015.071 |
 | § 11 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 11 Abs. 4 | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 13 | 01.12.1999 | 01.01.2000 | totalrevidiert | GS 2015.$$$ |
 | § 13 Abs. 1 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 13 Abs. 2 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 13a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 14 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 14 Abs. 4 | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 14a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 14a Abs. 2 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | Titel 3 | 25.04.2013 | 01.01.2014 | geändert | GS 38.0204 |
+| § 15a | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
 | § 16 | 25.04.2013 | 01.01.2014 | totalrevidiert | GS 38.0204 |
+| § 16 | 04.11.2021 | 01.01.2023 | Titel geändert | GS 2022.079 |
 | § 16 Abs. 1 | 22.06.2006 | 01.01.2007 | geändert | GS 35.0969 |
+| § 16 Abs. 1 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 16 Abs. 2 | 22.06.2006 | 01.01.2007 | geändert | GS 35.0969 |
+| § 16 Abs. 2 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
+| § 16 Abs. 2, Bst. a. | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 16 Abs. 2, Bst. b. | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 16 Abs. 2, Bst. c. | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 16 Abs. 2, Bst. d. | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 16 Abs. 2, Bst. e. | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 16 Abs. 2, Bst. f. | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 16 Abs. 3 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
+| § 16 Abs. 4 | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 16a | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
 | § 17 | 25.04.2013 | 01.01.2014 | totalrevidiert | GS 38.0204 |
+| § 17 Abs. 1 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
+| § 17 Abs. 1<sup>bis</sup> | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 17 Abs. 1<sup>ter</sup> | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
+| § 17 Abs. 2 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
+| § 17 Abs. 4 | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
 | § 18 | 25.04.2013 | 01.01.2014 | totalrevidiert | GS 38.0205 |
+| § 18 | 04.11.2021 | 01.01.2023 | aufgehoben | GS 2022.079 |
 | § 19 | 22.06.2006 | 01.01.2007 | totalrevidiert | GS 35.0969 |
 | § 19 | 25.04.2013 | 01.01.2014 | totalrevidiert | GS 38.0205 |
+| § 19 | 04.11.2021 | 01.01.2023 | aufgehoben | GS 2022.079 |
 | § 21 Abs. 1 | 08.03.2012 | 01.01.2013 | geändert | GS 37.0916 |
 | § 21 Abs. 1 | 19.11.2020 | 01.01.2021 | geändert | GS 2021.007 |
 | § 21 Abs. 2 | 19.11.2020 | 01.01.2021 | eingefügt | GS 2021.007 |
@@ -909,6 +1022,7 @@ GS 34.0143
 | § 31 Abs. 3 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
 | § 31 Abs. 3, Bst. a. | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 31 Abs. 4 | 26.11.2009 | 01.07.2010 | aufgehoben | GS 37.0064 |
+| § 33 | 01.12.1999 | 01.01.2000 | totalrevidiert | GS 2015.$$$ |
 | § 33 | 30.05.2013 | 01.01.2014 | Titel geändert | GS 38.0229 |
 | § 33 Abs. 1 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
 | § 33 Abs. 1 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
@@ -920,9 +1034,12 @@ GS 34.0143
 | § 33 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 33 Abs. 4 | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 34 | 25.04.2013 | 01.01.2014 | totalrevidiert | GS 38.0205 |
+| § 34 Abs. 1 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 34 Abs. 2 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
 | § 34 Abs. 2 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 34 Abs. 2 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 34 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
+| § 34 Abs. 3 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 35 Abs. 2 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
 | § 35 Abs. 2 | 19.11.2020 | 01.01.2021 | geändert | GS 2021.007 |
 | § 36 Abs. 1 | 25.06.2009 | 01.01.2010 | geändert | GS 36.1181 |
@@ -931,10 +1048,12 @@ GS 34.0143
 | § 36 Abs. 2 | 25.06.2009 | 01.01.2010 | aufgehoben | GS 36.1181 |
 | § 36 Abs. 3 | 05.06.2003 | 01.08.2003 | geändert | GS 34.1134 |
 | § 37 Abs. 2 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
+| § 38 | 01.12.1999 | 01.01.2000 | totalrevidiert | GS 2015.$$$ |
 | § 38 Abs. 1 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 38 Abs. 2 | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 38a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 38b | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 38b Abs. 1 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
 | § 38c | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 39 Abs. 1 | 25.04.2013 | 01.01.2014 | geändert | GS 38.0205 |
 | § 39a | 10.06.2004 | 01.01.2005 | eingefügt | GS 35.0304 |
@@ -945,6 +1064,8 @@ GS 34.0143
 | § 42 Abs. 3 | 10.09.2015 | 01.01.2016 | aufgehoben | GS 2015.071 |
 | § 42a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 43 | 21.02.2008 | 01.09.2008 | aufgehoben | GS 36.0690 |
+| Titel 10 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
+| § 43a | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
 | § 52 | 22.06.2006 | 01.01.2007 | totalrevidiert | GS 35.0970 |
 | § 52 | 25.04.2013 | 01.01.2014 | aufgehoben | GS 38.0204 |
 | Anhang 1 | 31.10.2013 | 01.08.2015 | Inhalt geändert | GS 2015.045 |
@@ -952,6 +1073,7 @@ GS 34.0143
 | Anhang 1 | 29.09.2016 | 01.01.2017 | Inhalt geändert | GS 2016.071 |
 | Anhang 1 | 19.11.2020 | 01.01.2021 | Inhalt geändert | GS 2021.007 |
 | Anhang 1 | 16.12.2020 | 01.01.2022 | Inhalt geändert | GS 2021.077 |
+| Anhang 1 | 04.11.2021 | 01.01.2023 | Inhalt geändert | GS 2022.079 |
 
 [^1]: SGS 100
 [^2]: SGS 180
@@ -962,26 +1084,27 @@ GS 34.0143
 [^7]: SR 851.1
 [^8]: SGS 175
 [^9]: SGS 175
-[^10]: SGS 831
-[^11]: GS 34.154
-[^12]: SGS 362
-[^13]: GS 34.154
-[^14]: GS 25.379
-[^15]: GS 34.154
-[^16]: GS 27.672
-[^17]: GS 34.155
-[^18]: SGS 180
-[^19]: GS 34.155
-[^20]: SGS 331
-[^21]: GS 34.156
-[^22]: GS 20.352, SGS 855
-[^23]: GS 23.164
-[^24]: GS 23.183, SGS 852.1
-[^25]: GS 25.568, SGS 851
-[^26]: GS 25.829, SGS 851.1
-[^27]: GS 28.514, SGS 851.2
-[^28]: GS 32.822, SGS 837.11
-[^29]: GS 25.130, SGS 833
-[^30]: GS 26.187
-[^31]: GS 27.476, SGS 334
-[^32]: Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
+[^10]: Vom Regierungsrat am 25. Oktober 2022 mit RRB Nr. 2022-1556 gestaffelt in Kraft gesetzt per 1. Januar 2023, ausgenommen die §§ 6<sup>bis</sup>, 6<sup>ter</sup> und 7 SHG: Diese treten per 1. April 2023 in Kraft.
+[^11]: SGS 831
+[^12]: GS 34.154
+[^13]: SGS 362
+[^14]: GS 34.154
+[^15]: GS 25.379
+[^16]: GS 34.154
+[^17]: GS 27.672
+[^18]: GS 34.155
+[^19]: SGS 180
+[^20]: GS 34.155
+[^21]: SGS 331
+[^22]: GS 34.156
+[^23]: GS 20.352, SGS 855
+[^24]: GS 23.164
+[^25]: GS 23.183, SGS 852.1
+[^26]: GS 25.568, SGS 851
+[^27]: GS 25.829, SGS 851.1
+[^28]: GS 28.514, SGS 851.2
+[^29]: GS 32.822, SGS 837.11
+[^30]: GS 25.130, SGS 833
+[^31]: GS 26.187
+[^32]: GS 27.476, SGS 334
+[^33]: Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
