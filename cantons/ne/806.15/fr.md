@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/222718/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
 
 Etat au
-1er octobre 2022
+1er janvier 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -169,9 +169,9 @@ Fr.
 Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014, A du 15
 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017 et A du 14 septembre 2022
 (FO 2022 N° 37) avec effet au 1er octobre 2022
-17) Teneur selon A du 29 janvier 2020 (FO 2020 N° 5) avec effet rétroactif au 1 er janvier 2020, A
-du 22 février 2021 (FO 2021 N° 8) avec effet immédiat et A du 6 décembre 2021 (FO 2021 N°
-49) avec effet immédiat
+17) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet immédiat, A du 6 décembre 2021
+(FO 2021 N° 49) avec effet immédiat et A du 5 décembre 2022 (FO 2022 N° 49) avec effet au
+1er janvier 2023
 
 2
 
@@ -816,7 +816,7 @@ validation d'un certificat pour l'exportation
 
 Fr.
 
-40.–
+80.–
 
 9.5
 
@@ -907,7 +907,8 @@ parahôtellerie d’une capacité inférieure ou
 égale à 6 personnes
 – Tenir un établissement public, préparant des
 denrées alimentaires
-– Tenir une manifestation publique taille A ou B
+– Tenir une manifestation publique taille A
+– Tenir une manifestation publique taille B
 – Tenir une manifestation publique taille C
 – Tenir une manifestation publique taille D et
 supérieure
@@ -950,7 +951,7 @@ Fr.
 
 Fr.
 
-300.–
+350.–
 
 Fr.
 
@@ -959,14 +960,16 @@ Fr.
 Fr.
 Fr.
 Fr.
+Fr.
 
-700.–
+750.–
 50.–
-100.–
+80.–
+130.–
 
 Fr.
 
-300.–
+350.–
 
 Fr.
 Fr.
@@ -984,7 +987,7 @@ Fr.
 
 Fr.
 
-300.–
+350.–
 
 Fr.
 
@@ -1054,6 +1057,8 @@ réduction du domaine d’activité, ajout de
 domaine d’activité sans impact sur la sécurité
 alimentaire, cessation d’activité sans demande
 de chiffre d’affaires
+– Modification ou suppression de demande
+d’autorisation pour manifestation publique
 – Cessation d’activité avec demande de chiffre
 d’affaires
 – Ajout de domaine d’activité avec impact sur la
@@ -1077,10 +1082,6 @@ acquises de tiers
 – Etablissement d’hôtellerie ou de parahôtellerie
 d’une capacité inférieure ou égale à 6
 personnes
-– Nouvel examen suite à demandes de
-correction:
-selon tarif horaire fixé à l’article premier
-– Exploitation d’une piscine publique
 
 Fr.
 
@@ -1104,7 +1105,11 @@ Fr.
 
 Fr.
 
-50.–
+75.–
+
+Fr.
+
+30.-
 
 Fr.
 
@@ -1140,11 +1145,13 @@ Fr.
 
 50.–
 
-Fr.
-
-250.- à 500.9
+9
 
 806.15
+– Nouvel examen suite à demandes de
+correction:
+selon tarif horaire fixé à l’article premier
+– Exploitation d’une piscine publique
 11.8
 
 11.9
@@ -1166,7 +1173,11 @@ tiers bénéficiaire
 
 Fr.
 
-50.–
+250.- à 500.-
+
+Fr.
+
+90.–
 
 Fr.
 
@@ -1174,7 +1185,7 @@ Fr.
 
 Fr.
 
-50.–
+90.–
 
 Art. 318) 1Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon
 les règles suivantes:
@@ -1218,26 +1229,23 @@ pour le travail supplémentaire induit.
 Abrogation du droit Art. 4
 en vigueur
 
-Sont abrogées les dispositions légales suivantes:
-
-- l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
-cantonal, du 22 janvier 200322);
-- l'arrêté concernant les émoluments perçus par le service vétérinaire cantonal,
-du 12 novembre 200323);
-
 18)
+
+Sont abrogées les dispositions légales suivantes:
 
 Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 er janvier 2012
 Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
 20) RSN 400.1
 21) Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
-22) FO 2003 N° 8
-23) FO 2003 N° 88
 19)
 
 10
 
 806.15
+- l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
+cantonal, du 22 janvier 200322);
+- l'arrêté concernant les émoluments perçus par le service vétérinaire cantonal,
+du 12 novembre 200323);
 - le règlement concernant l'office de vérification en métrologie, du 23 décembre
 199824).
 Entrée en vigueur
@@ -1253,8 +1261,11 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-24)
+22)
 
-FO 1999 N° 1
+FO 2003 N° 8
+FO 2003 N° 88
+24) FO 1999 N° 1
+23)
 
 11
