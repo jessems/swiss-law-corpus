@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7107/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la Feuille officielle
 
-du 21.12.2010 (version entrée en vigueur le 01.01.2022)
+du 21.12.2010 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -57,7 +57,7 @@ Arrête:
 
 <sup>1</sup> Les prix pour la Feuille officielle sont les suivants:
 
-- a) Abonnement annuel papier: Fr. 87
+- a) Abonnement annuel papier: Fr. 97
 - b) Abonnement annuel numérique (version électronique + version e-paper): Fr. 78
 - c) Abonnement annuel combiné (papier + numérique): Fr. 97
 - d) Vente au numéro individuel de la version papier: Fr. 2
@@ -106,6 +106,7 @@ Arrête:
 | 27.11.2018 | Art. 4b | introduit | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 4c | introduit | 01.01.2019 | 2018_110 |
 | 31.01.2022 | Art. 4c al. 1, b) | modifié | 01.01.2022 | 2022_010 |
+| 14.11.2022 | Art. 4b al. 1, a) | modifié | 01.01.2023 | 2022_115 |
 
 # Tableau des modifications – Par article
 
@@ -114,5 +115,6 @@ Arrête:
 | Acte | acte de base | 21.12.2010 | 01.01.2011 | 2010_163 |
 | Art. 4a | introduit | 30.11.2015 | 01.01.2016 | 2015_124 |
 | Art. 4b | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 4b al. 1, a) | modifié | 14.11.2022 | 01.01.2023 | 2022_115 |
 | Art. 4c | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 4c al. 1, b) | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
