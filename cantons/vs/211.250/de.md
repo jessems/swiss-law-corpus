@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/95542/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,15 +14,13 @@ format: "pdf"
 Verordnung
 über den Kindes- und Erwachsenenschutz
 (VKES)
-vom 22.08.2012 (Stand 01.02.2018)
+vom 28.09.2022 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
-eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
-eingesehen das Kapitel 1.2 des Einführungsgesetzes zum Schweizerischen
-Zivilgesetzbuch vom 24. März 1998 (Änderung vom 11. Februar 2009) und
-insbesondere die Artikel 16, 34 Absätze 1 und 2, 36 Absatz 3, 37 Absatz 1;
-auf Antrag des Departementes für Sicherheit, Sozialwesen und Integration,
-verordnet: 1)
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
+eingesehen Kapitel 1.2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 24. März 1998 (EGZGB), insbesondere die Artikel 16 Absatz 1, 19f Absatz 2, 31, 34 Absatz 1, 36 Absatz 3, 37 Absatz 1;
+auf Antrag des für die Sicherheit zuständigen Departements,
+verordnet:
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -32,21 +30,23 @@ Zweck
 
 Die vorliegende Verordnung regelt:
 
-a) * die administrative Aufsicht über die Kindes- und Erwachsenenschutzbehörden (KESB; Art. 13, 14 und 111 EGZGB);
+a)
 b)
-die administrative und betriebliche Organisation der KESB;
 c)
-die Geschäftsführung der KESB;
 d)
-die Führung der Inventare, der Rechnungen und Berichterstattungen,
-ihre Prüfung und Genehmigung;
 e)
+f)
+
+die administrative und organisatorische Aufsicht über die Kindes- und
+Erwachsenenschutzbehörden (KESB) und ihre administrative Angliederung;
+die administrative Organisation der KESB;
+die Ausbildung der privaten Beistände und Vormunde sowie ihre Ernennung;
+die Geschäftsführung;
+die Führung der Inventare, der Rechnungen und Berichte, ihre Prüfung
+und ihre Genehmigung;
 die anderen für den Vollzug der Entscheide der KESB erforderlichen
 Zusatzbestimmungen.
 
-1)
-
-Jede in der vorliegenden Verordnung benutzte Bezeichnung einer Person, eines Statuts, einer Funktion oder eines Berufes wird für Frau und Mann im gleichen Sinne verwendet.
 * Änderungstabellen am Schluss des Erlasses
 
 1
@@ -60,594 +60,600 @@ Die Bestimmungen der vorliegenden Verordnung betreffend den Beistand
 sind unter Vorbehalt gegenteiliger Bestimmungen ebenfalls auf den Vormund des Kindes anwendbar.
 1
 
+2 Administrative und organisatorische Aufsicht sowie
+administrative Angliederung der KESB
 Art. 3
+
+Angliederung und Zuständigkeit
+
+Die KESB sind administrativ dem für die Sicherheit zuständigen Departement (nachfolgend: das Departement) angegliedert, über den Rechtsdienst
+für Sicherheit und Justiz (nachfolgend: die Dienststelle).
 1
 
-Rechtsgleiche Behandlung
-
-Die vorliegende Verordnung muss unparteiisch angewendet werden.
-
-Es darf keine unterschiedliche Behandlung erfolgen, welche sich namentlich auf die Rasse, das Geschlecht, die Sprache, die Religion, die politische
-Ansicht oder jede andere Ansicht, die nationale oder soziale Herkunft, die
-Geburt oder die wirtschaftliche Situation stützt.
+Das Departement betraut die Dienststelle mit der administrativen und organisatorischen Aufsicht über die KESB.
 2
+
+Die Dienststelle erfüllt die Funktion der zentralen kantonalen Behörde für
+den internationalen Schutz von Erwachsenen gemäss dem Haager Übereinkommen vom 13. Januar 2000.
+3
 
 Art. 4
-
-Gesetzeslücken
-
-Beim Fehlen einer anwendbaren gesetzlichen Bestimmung handelt die
-Behörde nach jenen Regeln, die sie anstelle des Gesetzgebers erlassen
-würde.
 1
 
-Sie berücksichtigt die von der Rechtsprechung eingeführten Lösungen sowie die Grundsätze, welche die vorliegende Verordnung, die Bundes- und
-Kantonsgesetzgebung festlegen.
-2
+Die administrative Aufsicht durch die Dienststelle beinhaltet:
 
-Die Handlungen der Behörden müssen im öffentlichen Interesse liegen
-und den Grundsatz der Verhältnismässigkeit berücksichtigen.
-3
+a)
 
-2 Administrative Aufsicht über die KESB *
-Art. 5
-
-Zuständigkeiten
-
-Die administrative Aufsicht über die KESB fällt in die Zuständigkeit des
-Staatsrates, welcher diese dem mit der Sicherheit beauftragten Departement anvertraut (nachfolgend: Departement). *
-1
-
-Das Departement übt die administrative Aufsicht durch die Inspektoren
-aus.
-2
-
-Der Staatsrat ernennt für jeden Kreis einen Inspektor. Der erste Kreis besteht aus den Bezirken des Oberwallis, der zweite Kreis aus den Bezirken
-des Mittelwallis und der dritte Kreis aus den Bezirken des Unterwallis.
-3
+b)
+c)
 
 2
+
+Umfang der administrativen Aufsicht
+
+auf dem Gebiet der Information:
+1.
+Informationen und Empfehlungen vermitteln,
+2
+Rechtsprechung, Lehrmeinungen oder andere Dokumente zur
+Verfügung stellen,
+3.
+allgemeine Anweisungen zu bestimmten Themen veröffentlichen;
+auf dem Gebiet der Unterstützung: auf Anfrage allgemeine Informationen erteilen, aber keine Beratung in Einzelfällen;
+auf dem Gebiet der Kontrolle:
+1.
+die Koordinierung und einheitliche Anwendung des materiellen
+und formellen Erwachsenen- und Kindesschutzrechts
+gewährleisten,
+2.
+prüfen, ob allenfalls ein mangelndes Verständnis des materiellen
+oder formellen Rechts festgestellt werden kann und diesem mittels Empfehlungen, Rundschreiben und Leitlinien entgegenwirken,
 
 211.250
-Der Inspektor darf kein Amt als Beistand oder Vormund ausüben und nicht
-Mitglied einer KESB sein.
-4
+
+d)
+
+e)
+
+3.
+Klagen bearbeiten, die bei ihr eingereicht werden;
+auf dem Gebiet der Geschäftsführung:
+1.
+sicherstellen, dass die Aufgaben, die den KESB obliegen, in
+Übereinstimmung mit dem Gesetz, auf effiziente und kostengünstige Weise ausgeführt werden,
+2.
+dafür sorgen, dass diese Arbeit mit Gewissenhaftigkeit, Sorgfalt
+und Genauigkeit erledigt wird;
+auf dem Gebiet der primären Haftung des Kantons: die an sie gerichteten Fälle und gegebenenfalls die sich daraus ergebenden Regressansprüche behandeln.
+
+Die Kontrolle über die Anwendung des materiellen und formellen Rechts in
+einem konkreten Fall fällt nicht unter die administrative Aufsicht. Sie beinhaltet kein Weisungsrecht zur Untersuchung oder zur Änderung der getroffenen
+Massnahmen in einem besonderen Fall.
+2
+
+Art. 5
+
+Mittel zur Intervention und Kontrolle
+
+Die Dienststelle handelt von Amtes wegen oder auf Antrag hin. Im Zusammenhang mit einer Beschwerde kommt dem Beschwerdeführer keine Parteistellung zu.
+1
+
+Die Dienststelle prüft die in Kraft getretenen und nicht anonymisierten Entscheide des Kantonsgerichts in Kindes- und Erwachsenenschutzfragen, die
+ihr zugestellt werden.
+2
+
+Sie analysiert regelmässig die Statistiken über die durch die KESB behandelten Fälle.
+3
 
 Art. 6
 
-Inspektion der KESB
+Umfang der organisatorischen Aufsicht
 
-Die administrative Aufsicht der KESB besteht in der Kontrolle ihrer Organisation (Art. 12 ff.) und der genauen Prüfung der Verzeichnisse, der Akten,
-der Rechnungen und der Archive.
+Die organisatorische Aufsicht der KESB besteht in der Kontrolle ihrer Organisation und der Prüfung ihrer Verzeichnisse, Akten, Rechnungen und Archive.
 1
 
-Die Kontrolle über die Anwendung des materiellen Rechts in einem konkreten Fall fällt nicht unter die administrative Aufsicht. Sie beinhaltet kein
-Weisungsrecht zur Untersuchung oder zur Änderung der getroffenen Massnahmen in einem besonderen Fall.
 2
 
-Grundsätzlich findet die Inspektion einmal im Jahr statt; der Inspektor
-kann jedoch von Fall zu Fall über eine zweijährige Inspektion entscheiden.
-Von Amtes wegen oder auf Gesuch des Departementes hin kann der Inspektor zusätzliche Kontrollen vornehmen.
+Grundsätzlich findet die Inspektion einmal im Jahr statt.
+
+Von Amtes wegen oder auf Gesuch des Departementes hin kann die
+Dienststelle zusätzliche Kontrollen vornehmen und allenfalls die notwendigen Abhilfemassnahmen anordnen.
 3
 
+Der Alterspräsident oder der Präsident der KESB ist verpflichtet, der Inspektion beizuwohnen.
 4
-
-Der Präsident des KESB ist verpflichtet, der Inspektion beizuwohnen.
-
-Der Inspektor erstellt in eigener Verantwortung einen detaillierten Bericht
-über die Tätigkeit der KESB. Eine der Kopien des detaillierten Berichtes
-wird in den Archiven der inspizierten Behörden hinterlegt.
-5
-
-Der Inspektor erstellt einen Synthesebericht, welcher dem Departement
-zuhanden des Staatsrates zugestellt wird.
-6
-
-Der Inspektor ordnet die erforderlichen Korrekturmassnahmen an. Sein
-Entscheid kann mittels Beschwerde beim Departement und danach beim
-Kantonsgericht angefochten werden.
-7
-
-Art. 7 *
-
-…
-
-Art. 8
-
-Besondere Zuständigkeit des Inspektors
-
-Der Inspektor gewährt die durch die Umstände gebotene Beratung und Instruktionen.
-1
-
-2
-
-Er gewährleistet eine koordinierte Praxis der KESB in seinem Kreis.
-
-Art. 9
-
-Besondere Zuständigkeit des Departementes
-
-Das Departement kann jederzeit eine Inspektion einer KESB vornehmen
-lassen. *
-1
 
 3
 
 211.250
-Es kann eine Untersuchung betreffend eine von einer KESB getroffenen
-und angefochtenen Schutzmassnahme anordnen, wenn die Anfechtung in
-einem schlechten Funktionieren dieser Behörde oder in der Verletzung einer Bestimmungen über die Organisation (Art. 12 ff.) oder die Geschäftsführung (Art. 18 ff.) begründet ist.
-2
+Die Dienststelle verfasst einen Inspektionsbericht, von dem der Alterspräsident oder der Präsident eine Kopie erhält. Sie kann Empfehlungen aussprechen oder Zielvorgaben und Abhilfemassnahmen festlegen.
+5
 
-Im Falle der Nichtbeachtung der in der vorliegenden Verordnung enthaltenen Vorschriften kann das Departement:
-3
+6
 
-a) * unbeschadet der zivilrechtlichen Verantwortlichkeit der Betroffenen
-und unter Vorbehalt der Straf-klage gegen die Mitglieder der KESB
-eine Busse entsprechend den Bestimmungen über die administrativen Strafentscheide aussprechen;
-b) * ein Mitglied der KESB, das in schwerer Weise und wiederholt gegen
-seine Verpflichtungen verstos-sen hat, mangels eines Entscheides
-der Ernennungsbehörde absetzen.
-Art. 10
+Sie erstellt zuhanden des Staatsrates einen zusammenfassenden Bericht.
 
-Absetzung
+3 Administrative Organisation der KESB
+Art. 7
 
-Die Absetzung eines Mitglieds der KESB durch das Departement wird im
-Anschluss an eine Untersu-chung und nach Anhörung der Ernennungsbehörde und des Betroffenen ausgesprochen. *
+Kammern der KESB
+
+Falls sich die KESB aus mehreren Kammern zusammensetzt, bestimmt die
+Dienststelle einen Alterspräsidenten.
 1
 
-Im Übrigen gilt das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
+Der Alterspräsident wird aufgrund seiner Erfahrung, seines Dienstalters
+und seines Beschäftigungsgrads gewählt.
+2
+
+Er erhält für seine Funktion eine jährliche Pauschalentschädigung, die auf
+6'000 Franken festgesetzt wird.
+3
+
+Art. 8
+
+Arbeitsverhältnisse
+
+Der Leiter der Dienststelle ist der Vorgesetzte der Alterspräsidenten und
+der Präsidenten.
+1
+
+Mit Ausnahme der Beisitzer unterliegen die Arbeitsverhältnisse der Gesetzgebung über das Personal des Staates Wallis.
+2
+
+Art. 9
+
+Finanzkompetenzen der Alterspräsidenten und der Präsidenten
+der KESB
+
+Der Alterspräsident oder der Präsident der KESB achtet auf die Einhaltung
+der Bestimmungen:
+1
+
+a)
+b)
+
+des Gesetzes über die Geschäftsführung und den Finanzhaushalt des
+Kantons und deren Kontrolle (FHG) sowie der zugehörigen Vollzugsverordnungen;
+der Weisungen des Finanzinspektorats, der Finanzverwaltung, des
+Controllings des Staates und des Departements sowie des Leiters der
+Dienststelle.
+
+Der Departementsvorsteher überträgt dem Alterspräsidenten oder dem
+Präsidenten der KESB die Kompetenz, Betriebsausgaben bis zu einem Betrag von maximal 10'000 Franken zu tätigen.
+2
+
+4
+
+211.250
+Der Leiter der Dienststelle tätigt Auslagen der KESB von mehr als 10'000
+Franken, höchstens aber von 50'000 Franken. Im Übrigen gelten die Bestimmungen der Verordnung betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und Dienststellen.
+3
+
+Art. 10
+
+Ausbildung
+
+Die Dienststelle sorgt für die Ausbildung der Alterspräsidenten, der Präsidenten, der Mitglieder und Stellvertreter, der Schreiber sowie des Sekretariats der KESB. Zu diesem Zweck leitet er externe Weiterbildungsangebote
+an die KESB weiter.
+1
+
+Das für die Jugend zuständige Departement stellt den KESB ein Verzeichnis der verschiedenen Institutionen und der verschiedenen zuständigen
+Dienststellen im Bereich des Jugendschutzes zur Verfügung.
 2
 
 Art. 11
 
-Entlöhnung des Inspektors
+Ernennung der Mitglieder und der Stellvertreter der KESB
 
-Die Entlöhnung des Inspektors wird durch einen Entscheid des Departementes festgelegt; diese wird der Staatskasse belastet.
+Die Mitglieder der KESB und ihre Stellvertreter werden durch den Staatsrat
+ernannt.
 1
 
-3 Administrative und betriebliche Organisation der KESB
 Art. 12
-
-Grundsatz
-
-Für die administrative und betriebliche Organisation der KESB ist unter
-Vorbehalt des Bundes- und Kantonsrechts die Gemeinde oder die Gemeindevereinigung zuständig.
 1
 
-Die Organisation der KESB muss ihnen ein völlig unabhängiges Handeln
-garantieren sowie den Datenschutz gewährleisten.
+Ernennung und Entschädigung der Beisitzer
+
+Die Beisitzer werden durch den Präsidenten der KESB ernannt.
+
+Die Entlöhnung der Beisitzer wird mittels Branchenvereinbarungen geregelt.
 2
 
-4
-
-211.250
 Art. 13
+
+Amts- und Dienstgeheimnis
+
+Mit Ausnahme der Beisitzer und Beistände, die nur dem Beistandsgeheimnis unterliegen, unterliegt auch das Personal der KESB dem Amtsgeheimnis
+gemäss der Walliser Personalgesetzgebung.
 1
 
-Die Gemeinden stellen den KESB zur Verfügung:
-
-a)
-b)
-c)
-
-ein angemessenes Sitzungslokal;
-das notwendige Mobiliar und Material;
-die Archive oder Archivschränke, welche die Akten vor Feuer und Naturgewalten schützen und deren Zugang ausschliesslich den Mitgliedern der KESB, dem Schreiber und dem Sekretär vorbehalten ist.
-
-Art. 14
-1
-
-Bibliothek
-
-Jede KESB muss über folgende Unterlagen verfügen:
-
-a)
-b)
-
-c)
-d)
-
-e)
-f)
-
-Büro und Mobiliar
-
-das Schweizerische Zivilgesetzbuch und die ergänzende Gesetzgebung;
-das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch, das
-VVRG, das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden (GTar), das Gesetz
-über die unentgeltliche Rechtspflege und das Gesetz über die Eingliederung und die Sozialhilfe;
-die vorliegende Verordnung;
-einen Ordner mit den Rundschreiben, den Weisungen der Aufsichtsbehörden, den Inspektionsberichten und anderen vergleichbaren Dokumenten;
-die grundsätzlichen Werke zum Kindes- und Erwachsenenschutzrecht;
-einen Anschluss an die Internetseite der Konferenz der Kantone für
-Kindes- und Erwachsenenschutz (KOKES).
-
-Jede KESB hat die Zeitschrift für Kindes- und Erwachsenenschutz (ZKE)
-zu abonnieren.
+Der Staatsrat ist dafür zuständig, die Präsidenten, die Mitglieder und deren
+Stellvertreter, die Beisitzer, die juristischen Schreiber sowie das Sekretariat
+der KESB vom Amts- oder Beistandsgeheimnis zu entbinden und ihnen zu
+gestatten, vor Gericht auszusagen.
 2
 
-Art. 15
-1
-
-Ausbildung
-
-Das Departement sorgt für die Ausbildung der Mitglieder der KESB. *
-
-Das für die Jugend beauftragte Departement stellt den KESB ein Verzeichnis der verschiedenen Institutionen und der verschiedenen zuständigen Dienststellen im Bereich des Jugendschutzes zur Verfügung. *
-2
-
-Die Ausbildungskosten gehen zu Lasten der Gemeinde oder der Gemeindevereinigung.
+Der Beistand muss die Entbindung vom Beistandsgeheimnis bei der KESB
+und gegebenenfalls die Entbindung vom Amtsgeheimnis bei seiner Anstellungsbehörde beantragen.
 3
 
 5
 
 211.250
-Art. 16 *
+Art. 14
 
-…
+Gesprächsrunden und Versammlungen
+
+Der Leiter der Dienststelle organisiert Gesprächsrunden mit den Alterspräsidenten und Präsidenten der KESB, namentlich zum Austausch über Themen und die Funktionsweise der KESB oder bei Bedarf.
+1
+
+Er kann Generalversammlungen mit dem gesamten Personal der KESB organisieren.
+2
+
+Art. 15
+
+Institutionelle Tagung
+
+Der Dienstchef organisiert zusammen mit den Alterspräsidenten sowie den
+Präsidenten der betroffenen KESB mindestens einmal jährlich Koordinationssitzungen, an der die institutionellen und privaten Partner teilnehmen.
+1
+
+4 Ausbildung der privaten Beistände und Ernennung der
+Beistände
+Art. 16
+
+Grundausbildung der privaten Beistände
+
+Für das Management der Erstausbildung von privaten Beiständen schliesst
+die Dienststelle Dienstleistungsverträge ab.
+1
+
+2
+
+Die kostenlose Schulung kann tagsüber oder abends stattfinden.
+
+3
+
+Sie besteht aus 3 Modulen:
+
+a)
+b)
+c)
+4
+
+das Erwachsenenschutzrecht;
+die ersten Schritte im Rahmen des Auftrags, die Finanzverwaltung und
+die soziale Begleitung;
+die Einnahmen und Ausgaben der betroffenen Person.
+
+Diese Ausbildung kann bei Bedarf durch andere Module ergänzt werden.
+
+Berufsbeistände, Beistände mit Fachkenntnissen und Beistände von Angehörigen können an dieser Ausbildung teilnehmen.
+5
 
 Art. 17
 
+Weiterbildung der privaten Beistände
+
+Die KESB melden der Dienststelle den konkreten Weiterbildungsbedarf der
+privaten Beistände.
+1
+
+6
+
+211.250
+Art. 18
+
 Beistandschaft von Angehörigen
 
-Unter Vorbehalt einer Befreiung der KESB gelten für die Beistandschaft
-von Angehörigen die Vorschriften der vorliegenden Verordnung betreffend
-die Geschäftsführung, die Führung der Inventare, der Rechnungen und Geschäftsberichte.
+Unter Vorbehalt einer Befreiung durch den Präsidenten der KESB gelten
+für die Beistandschaft von Angehörigen die Vorschriften der vorliegenden
+Verordnung betreffend die Geschäftsführung, die Erstellung der Inventare,
+der Rechnungen und Geschäftsberichte.
 1
 
-4 Geschäftsführung
-Art. 18
-1
-
-Grundsätze
-
-Die KESB hat die Verpflichtung zu führen:
-
-a)
-
-für die Erwachsenen und für die Minderjährigen eine elektronische
-Datenbank der persönlichen Daten, die mindestens die vom Departement verlangten Informationen enthält und welche zur Führung der
-Fälle und der Statistik dient;
-b) * …
-c) * …
+Die Dienststelle kann für Beistände von Angehörigen abendliche Austauschveranstaltungen organisieren.
 2
 
-Im Übrigen führt sie für jeden Fall:
+Art. 19
+
+Bedingungen für die Ernennung von privaten Beiständen sowie
+von Beiständen anderer professioneller Einrichtungen
+
+Falls aus dem dem Betreibungsregisterauszug hervorgeht, dass die für die
+Ausübung eines Mandats vorgesehene Person in den letzten 5 Jahren laufende Betreibungen hatte, ob zu Unrecht eingeleitet oder nicht, die eingestellt oder durch Zahlung beendet wurden, muss die KESB von Fall zu Fall
+nach Anhörung der betroffenen Person beurteilen, ob diese ein Hindernis für
+die Ausübung des Mandats darstellen.
+1
+
+5 Aktenführung
+Art. 20
+
+Grundsatz
+
+Die KESB ist verpflichtet, für die Erwachsenen und für die Minderjährigen
+eine elektronische personenbezogene Datenbank zu führen, die mindestens
+die von der Dienststelle verlangten Informationen enthält und die namentlich
+der Betreuung der Fälle und der Statistik dient.
+1
+
+2
+
+Für jede betroffene Person führt sie:
 
 a)
 b)
 c)
 
 eine auf den Namen lautende Akte;
-die Übernahme-, Ergänzungs- und Korrekturinventare;
-eine Schlussrechnung.
+Inventare bei Amtsantritt, Ergänzungs- und Korrekturinventare in den
+vom Gesetz vorgesehenen Fällen;
+Schlussrechnungen in den vom Gesetz vorgesehenen Fällen.
 
-Art. 19 *
-
-…
-
-Art. 20 *
-
-…
-
-Art. 21
-
-Aktenführung
-
-Sobald sich die KESB mit einem Fall betreffend das Kindes- und Erwachsenenschutzrecht zu befassen hat, eröffnet sie systematisch eine
-Akte.
-1
-
-2
-
-6
+3
 
 Jede Akte ist nummeriert und in einer Kartei verzeichnet.
 
-211.250
-Ein und dieselbe Akte folgt der gleichen Schutzmassnahme von deren Errichtung bis zur Aufhebung.
-3
-
-Art. 22
-
-Archivierung
-
-Nach Ablauf eines Jahres seit seinem Abschluss werden die Akten im Archiv der KESB aufbewahrt.
-1
-
-Die Ablegung im Archiv wird im entsprechenden Blatt des Personenverzeichnisses vermerkt oder in der elektronischen Datenbank erfasst, falls
-sich die KESB für die Eintragung dieser Informationen dazu entschieden
-hat.
-2
-
-Unter Vorbehalt gegenteiliger kommunaler Bestimmungen werden die Akten unbefristet archiviert. Die Buchungsbelege können nach 10 Jahren seit
-ihrer Ablegung im Archiv vernichtet werden.
-3
-
-Im Übrigen sind die Bestimmungen des Gesetzes über die Information der
-Öffentlichkeit, den Datenschutz und die Archivierung anwendbar.
 4
 
-Art. 23
-
-Protokolle
-
-Die KESB ist verpflichtet, ihre Verhandlungen schriftlich festzuhalten. Sie
-erfüllt diese Verpflichtung, indem sie entweder einen Beschluss erlässt oder
-ein vorschriftsmässiges Protokoll verfasst.
-1
-
-Art. 24
-
-Zustimmung der KESB
-
-Die Handlungen, welche der Zustimmung der KESB unterstellt sind, bilden
-Gegenstand einer Beratung, welche die Tragweite des Beschlusses und die
-an die Zustimmung geknüpften Bedingungen präzisiert. Diese Beratung
-wird in einem Protokoll übertragen.
-1
-
-Das Protokoll über den Abschluss eines Erbteilungsvertrages führt summarisch die den Berechtigten zugeteilten Lose auf.
-2
-
-Das Protokoll, welches die Zustimmung über die Aufnahme oder Gewährung von erheblichen Darlehen enthält, erwähnt die Summe, den Zinssatz
-und die Dauer des abgeschlossenen Vertrages.
-3
-
-Das Protokoll, welches eine Vereinbarung über den Unterhaltsbeitrag des
-Kindes genehmigt, enthält den Unterhaltsbeitrag sowie die Angaben, die
-seine Festlegung ermöglichten.
-4
+Ein und dieselbe Akte wird für die betroffene Person geführt.
 
 7
 
 211.250
-5 Inventar, Rechnung und Berichterstattung
-Art. 25
+Art. 21
 
-Inventar beim Amtsantritt
+Protokolle und Beratungen
 
-Das Inventar beim Amtsantritt wird in Zusammenarbeit mit der KESB, ja
-sogar mit der ÖBB wenn dieses Inventar für einen privaten Beistand mit einem besonderen Aufwand verbunden ist, entsprechend den Regeln des
-Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch errichtet.
+Falls die betroffene Person angehört wird, erstellt die KESB darüber ein
+Protokoll. Es wird, ausser in Ausnahmefällen, gelesen und von den Erschienenen unterzeichnet.
 1
 
+Im Protokoll der Anhörung des Kindes werden nur die für den Entscheid
+wesentlichen Ergebnisse festgehalten.
 2
 
-Das Original des Inventars bleibt im Besitze der KESB.
+Die KESB hält das Ergebnis ihrer Beratungen schriftlich in zusammengefasster Form fest.
+3
 
-Art. 26
+6 Inventar, Rechnung und Tätigkeitsbericht
+Art. 22
+
+Inventar bei Amtsantritt
+
+Das Inventar beim Amtsantritt wird in Zusammenarbeit mit der KESB, allenfalls zusammen mit einer Berufsbeistandschaft, wenn dieses Inventar für
+einen privaten Beistand mit besonderem Aufwand verbunden ist, entsprechend den Regeln des EGZGB errichtet.
+1
+
+Es wird vom Beistand und, soweit möglich, von der betroffenen Person unterzeichnet.
+2
+
+Das Original des Inventars bleibt im Besitze der KESB nach dem Genehmigungsentscheid.
+3
+
+Art. 23
 
 Periodische Rechnung
 
-Die Rechnung muss entsprechend den bei der kaufmännischen Buchführung zu beachtenden Grundsätzen vorgelegt werden. Die KESB kann den
-Beistand ermächtigen, die Rechnung in Form von Bankauszügen vorzulegen.
+Die Rechnung muss mindestens alle 2 Jahre gemäss den bei der kaufmännischen Buchführung zu beachtenden Grundsätzen vorgelegt werden. Der
+Präsident der KESB kann den Beistand ermächtigen, die Rechnung in Form
+von Bankauszügen vorzulegen.
 1
 
-Die Rechnung muss die Rechnungsbelege (Quittungen, Erklärungen, Urkunden, usw.) und eine Berichterstattung (Art. 27) enthalten. Der Beistand
-unterschreibt die Rechnung und die Berichterstattung. *
+Die Rechnung muss die Rechnungsbelege (Quittungen, Erklärungen, Urkunden, usw.) und einen Tätigkeitsbericht enthalten.
 2
 
-Wenn mit Zustimmung der KESB eine Einnahme oder Ausgabe erzielt
-wurde, muss das Datum dieser Einwilligung angegeben werden.
 3
 
-Das Original der Rechnung bleibt im Besitz der KESB. Sie wird mit dem
-Vermerk der Genehmigung versehen und vom Präsidenten der KESB oder
-seinem Stellvertreter und vom Schreiber oder seinem Stellvertreter unterschrieben.
+Grundsätzlich werden die Konten per 31. Dezember abgeschlossen.
+
+Der Beistand unterschreibt die Rechnung und den Tätigkeitsbericht. Wo
+immer möglich, werden diese auch von der betroffenen Person unterzeichnet.
 4
 
-Art. 27
-
-Berichterstattung
-
-Die schriftliche Berichterstattung orientiert die KESB über die im Laufe
-des Rechnungsjahres vorgenommenen Handlungen sowie die persönlichen
-Kontakte des Beistandes mit der betroffenen Person, über die ihr zur Verfügung stehenden Mittel, ihre Bedürfnisse, ihre Lebensbedingungen und Erziehung, ihr Verhalten sowie alle anderen, aussagekräftigen und wissenswerten Umstände.
-1
+Das Original der Rechnung bleibt zusammen mit den Belegen im Besitz
+der KESB nach dem Genehmigungsentscheid.
+5
 
 8
 
 211.250
-Art. 28
+Art. 24
 
-Schlussrechnung
+Tätigkeitsbericht
 
-Die Schlussrechnung gibt alle Daten, Buchungen sowie die finanziellen
-Vorgänge wieder. Sie enthält in chronologischer Reihenfolge:
+Der Tätigkeitsbericht orientiert die KESB über die Tätigkeit des Beistands
+entsprechend der Art und dem Umfang des erteilten Mandats, über die Entwicklung der Situation der betroffenen Person und über die für die nächste
+Periode gesetzten Ziele.
 1
 
-a)
-b)
-
-c)
-d)
-e)
-f)
-
-g)
-
-die vom Beistand in Zusammenarbeit mit der KESB, ja sogar mit der
-ÖBB, erstellten Inventare;
-die Inventare des Kindesgutes, welche im Anschluss an die von der
-KESB erlassenen Massnahmen zum Schutze des Kindesgutes erstellt und hinterlegt wurden;
-die öffentlichen Inventare;
-die ergänzenden Inventare;
-die Rechnungen und die begleitenden Berichte;
-die Beratungen und Beschlüsse, die sich auf die Prüfung und die Genehmigung der unter a, b, d und e erwähnten Inventare, Berichte und
-Rechungen beziehen;
-die Angabe der dem Beistand zugesprochenen Entschädigung.
-
-Die Schlussrechnung wird vom Beistand unterzeichnet; sie wird vom Präsident der KESB oder seinem Stellvertreter und vom Schreiber oder seinem Stellvertreter genehmigt.
+Er enthält einen Vorschlag, in dem der Beistand seine Meinung über die
+Notwendigkeit oder die Angemessenheit der Massnahme, seinen Wunsch
+nach Fortsetzung oder Entlassung aus dem Mandat sowie seinen Entschädigungsanspruch und allenfalls auch die Angabe der Arbeitsbelastung durch
+das Mandat zum Ausdruck bringt.
 2
 
-Art. 29
+3
 
-Aufbewahrung von Wertsachen
+Das Original des Berichts verbleibt bei der KESB.
 
-Der die Rechnung begleitende Bericht gibt an, welche wichtigen Dokumente und Wertgegenstände in einer durch die Bundesverordnung über die
-Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft anerkannten Einrichtung aufbewahrt werden.
+Art. 25
+
+Bericht und Schlussrechnung
+
+Der Bericht und die Schlussrechnung werden vom Beistand und, wenn
+möglich, von der betroffenen Person unterzeichnet.
 1
 
-Eine Quittung oder Empfangsbestätigung des Aufbewahrers wird den Akten beigelegt.
+Nach dem Genehmigungsentscheid verbleibt das Original des Berichts und
+der Schlussrechnung mit den Belegen bei der KESB.
 2
 
-Art. 30
+Art. 26
 
-Prüfungsverfahren der Rechnung und der Berichterstattung
+Prüfungsverfahren der Rechnung und des Tätigkeitsberichts
 
-Die Rechnung und die Berichte müssen bei der KESB innert der von ihr
-festgesetzten Frist hinterlegt werden. Wenn die Rechnung nach zweimaliger Mahnung nicht vorgelegt wird, so lässt die KESB diese auf Kosten des
-Beistandes durch einen Dritten erstellen. Im Übrigen sind die Bestimmungen über die Zwangsvollstreckung von Verwaltungsentscheiden anwendbar.
+Die Rechnung und der Tätigkeitsbericht müssen bei der KESB innert der
+von ihr festgesetzten Frist hinterlegt werden. Wenn die Rechnung nach
+zweimaliger Mahnung nicht vorgelegt wurde, lässt die KESB diese auf
+Kosten des Beistandes durch einen Dritten erstellen.
 1
+
+Die KESB prüft die Rechnung und den Tätigkeitsbericht sowohl unter dem
+Gesichtspunkt der Einhaltung der gesetzlichen Bestimmungen als auch der
+Notwendigkeit der verschiedenen Handlungen und der Richtigkeit der Buchführung.
+2
+
+Die KESB kann vom Beistand sämtliche zusätzliche Auskünfte verlangen
+und, falls erforderlich, eine Frist zur Ergänzung oder Berichtigung der Rechnung festlegen. Sie kann dies auch selbst auf Kosten des Beistandes vornehmen.
+3
+
+Unter Vorbehalt einer Befreiung durch den Präsidenten der KESB werden
+die Rechnung und der Tätigkeitsbericht der Beistandschaft von Angehörigen
+wie die Rechnung und die Tätigkeitsberichte einer ordentlichen Beistandschaft geprüft.
+4
 
 9
 
 211.250
-Die KESB prüft die Berichte und die Rechnung sowohl unter dem Gesichtspunkt der Einhaltung der gesetzlichen Bestimmungen als auch der
-Notwendigkeit der verschiedenen Handlungen und der Richtigkeit der
-Buchführung.
-2
-
-Die KESB kann vom Beistand sämtliche zusätzliche Auskünfte verlangen
-und falls erforderlich eine Frist zur Ergänzung oder Berichtigung der Rechnung festlegen. Sie kann dies auch selber auf Kosten des Beistandes vornehmen.
-3
-
-Unter Vorbehalt einer Befreiung der KESB werden die Rechnung und die
-Berichte der Beistandschaft von Angehörigen wie die Rechnung und die
-Berichte einer ordentlichen Beistandschaft von der KESB geprüft.
-4
-
-Art. 31
+Art. 27
 
 Genehmigungsverfahren
 
-Die Genehmigung des Berichtes und gegebenenfalls der Rechnung durch
-die KESB muss spätestens innert drei Monaten nach ihrer Hinterlegung erfolgen.
+Die Genehmigung der Rechnung und des Tätigkeitsberichts durch den
+Präsidenten der KESB hat grundsätzlich innerhalb von 3 Monaten nach deren Einreichung zu erfolgen.
 1
 
-Die Vorlegung des Berichtes und gegebenenfalls der Rechnung erfolgen
-in laufender Sitzung. Im Beschluss oder im Protokoll wird die Anwesenheit
-der Mitglieder der KESB, der Eltern und gegebenenfalls der betroffenen
-Person erwähnt.
-2
+7 Vermögenswerte, Kapitalanlagen und Vermögen
+Art. 28
 
-Art. 32
+Aufbewahrung der Vermögenswerte
 
-Aufbewahrung der Akten
-
-Die KESB ist für die Aufbewahrung der Rechnungen, der Berichte, der
-Genehmigungsbeschlüsse der Rechnungen, der Beweisunterlagen und der
-Inventare in einem geeigneten Lokal verantwortlich. Auf ein begründetes
-Gesuch kann die KESB dem Beistand eine Kopie aushändigen.
+Der die Rechnung begleitende Tätigkeitsbericht gibt an, welche wichtigen
+Dokumente und Wertgegenstände in einer durch die Verordnung des Bundes über die Vermögensverwaltung im Rahmen einer Beistandschaft oder
+Vormundschaft (VBVV) anerkannten Einrichtung aufbewahrt werden.
 1
 
-Das Departement kann Weisungen für die Aufbewahrung der Akten mittels
-elektronischer Datenverarbeitung erlassen.
+Art. 29
+
+Anlagen
+
+Die Anlage und die Erhaltung des Vermögens von Personen, deren Vermögen von einem Beistand verwaltet wird oder die unter Vormundschaft stehen, wird durch die VBVV geregelt.
+1
+
+Art. 30
+
+Wesentliche bewegliche Vermögenswerte
+
+Wesentliche bewegliche Vermögenswerte sind Vermögenswerte von
+500’000 Franken oder mehr.
+1
+
+Es handelt sich um das bewegliche Nettovermögen, d.h. das direkt verfügbare Vermögen (Bargeld, Bank- oder Postguthaben, Wertpapiere usw.),
+nach Abzug der kurzfristigen Schulden und ohne Einkommen. BVG-Guthaben, Mietzinsdepots, Lebensversicherungen und auch das unbewegliche
+Vermögen der betroffenen Person werden nicht angerechnet.
 2
 
-Vorbehalten bleibt das Gesetz über die Information der Öffentlichkeit, den
-Datenschutz und die Archivierung.
-3
+Art. 31
+
+Wesentliche Immobilienwerte
+
+Wesentliche Immobilienwerte sind Immobilienwerte von 1'000'000 Franken
+oder mehr.
+1
+
+Dabei handelt es sich um den amtlichen Wert oder den Wert, der sich aus
+einer neueren Immobilienschätzung oder -bewertung ergibt, abzüglich der
+Hypothekarschuld.
+2
 
 10
 
 211.250
-5a Entlöhnung des Beistandes *
-Art. 32a * Entlöhnung und Spesenentschädigung des Beistandes
-Die Entlöhnung und Spesenentschädigung des privaten oder Berufsbeistandes werden ganz oder teilweise vom Vermögen der betroffenen Person
-entnommen, sofern diese nicht bedürftig ist.
+Bei der Ernennung des Beistandes berücksichtigt die KESB, ob das unbewegliche Vermögen ausschliesslich aus der Wohnung der betroffenen Person besteht und gibt in diesem Fall der Ernennung eines Angehörigen zum
+Beistand den Vorzug.
+3
+
+8 Entlöhnung des Beistands und Kosten der KESB
+Art. 32
+
+Entlöhnung und Rückerstattung der Kosten des Beistands
+
+Die Entlöhnung und die Kostenerstattung des privaten Beistands oder des
+Berufsbeistands werden ganz oder teilweise dem Vermögen der betroffenen
+Person entnommen, sofern diese nicht bedürftig ist.
 1
 
 Ist die betroffene Person bedürftig, werden diese Beträge von ihrer Wohngemeinde vorgeschossen.
 2
 
-Die Entlöhnung des Beistandes oder des Vormundes eines Minderjährigen und seine Spesenentschädigung werden in der Jugendgesetzgebung
-geregelt.
+Die Eltern sind ausschliesslich Schuldner für die Zahlung der Entlöhnung
+des Beistands oder Vormunds des Kindes und die Erstattung seiner Auslagen, unter Vorbehalt der Jugendgesetzgebung.
 3
 
-Art. 32b * Ermitteln der Bedürftigkeit
-Die Bedürftigkeit der betroffenen Person wird sinngemäss zu den Bestimmungen über den gerichtlichen Rechtsbeistand ermittelt.
+Art. 33
+
+Ermitteln der Bedürftigkeit
+
+Die Bedürftigkeit der betroffenen Person wird nach den für die unentgeltliche Rechtspflege geltenden Grundsätzen festgestellt, unter Vorbehalt des
+folgenden Absatzes.
 1
 
-Ist die betroffene Person Sozialhilfeempfängerin, gilt die Bedürftigkeit als
-erwiesen.
+Als bedürftig gilt eine Person, die - ohne ihre Ersparnisse für Notfälle zu
+belasten - nicht über ausreichende Mittel verfügt, um für die Vergütung ihres
+Beistands aufzukommen.
 2
 
-Art. 32c * Rückerstattung an die Gemeinde
-Die betroffene Person ist zur Rückerstattung des Vorschusses der Wohngemeinde verpflichtet, sobald sie zu neuem Vermögen kommt.
+Art. 34
+
+Rückerstattung an die Gemeinde
+
+Die betroffene Person bzw. die Eltern des minderjährigen Kindes ist, bzw.
+sind zur Rückerstattung des Vorschusses der Wohngemeinde verpflichtet,
+sobald sich ihre wirtschaftliche Lage verbessert hat.
 1
 
-Die Forderung der Gemeinde verjährt zehn Jahre nach der Erbringung
-der letzten Leistung.
+Die Forderung der Gemeinde verjährt 10 Jahre nach der Erbringung der
+letzten Leistung.
 2
 
 Die Forderung der Gemeinde wird nicht als Sozialhilfeleistung anerkannt.
-Unter Vorbehalt der Rückerstattung durch die betroffene Person, bleibt sie
+Unter Vorbehalt der Rückerstattung durch die betroffene Person bleibt sie
 vollständig zu Lasten der Gemeinde.
 3
-
-Ansonsten gilt sinngemäss das Gesetz über die unentgeltliche Rechtspflege. *
-4
 
 11
 
 211.250
-Art. 32d * Entscheid der KESB
-Stellt die KESB die Entlöhnung und Spesenentschädigung des Beistandes
-ein, entweder grundsätzlich durch einen Genehmigungsentscheid betreffend den Tätigkeitsbericht und die Konten, bezeichnet sie ebenfalls den
-Schuldner der Entlöhnung (die betroffene Person oder die Gemeinde) und
-gegebenenfalls sogar den Grundsatz der Rückerstattungspflicht an die
-Wohngemeinde.
-1
-
-6 Verschiedene Bestimmungen, Übergangs- und
-Schlussbestimmungen
-Art. 33
-
-Werte und Anlagen
-
-Die Anlage und die Erhaltung des Vermögens von Personen, die einen
-Beistand mit ihrer Vermögensverwaltung beauftragt haben oder die unter
-Vormundschaft stehen, wird durch die Bundesverordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder einer Vormundschaft
-geregelt.
-1
-
-Art. 34
-
-Kosten und Entschädigungen
-
-Die eidgenössische Zivilprozessordnung definiert die Begriffe der Kosten
-und Entschädigungen und beschliesst ihre Verteilung und Liquidation.
-1
-
-Die Kriterien für die Festsetzung des Gebührentarifs und der Auslagen
-sind im GTar aufgeführt, insbesondere in den Artikel 18 und 34.
-2
+Ansonsten gilt sinngemäss das Gesetz über die unentgeltliche Rechtspflege.
+4
 
 Art. 35
 
-Mitwirkungspflicht und Amtshilfe
+Entscheide der KESB
 
-Die Mitwirkungspflicht der am Verfahren beteiligten Personen und Dritten
-sowie die Hilfe der Verwaltungsbehörden und der Gerichte werden durch
-das Schweizerische Zivilgesetzbuch geregelt.
+Stellt der Präsident der KESB die Entlöhnung und die Rückerstattung der
+Kosten des Beistandes ein, dies grundsätzlich im Rahmen des Genehmigungsentscheides betreffend die Schlussrechnung und den Schlussbericht,
+bezeichnet er ebenfalls den Schuldner der Entlöhnung und allenfalls auch
+den Grundsatz der Rückerstattungspflicht an die Wohngemeinde.
 1
 
-Ein Gesuch um Amtshilfe sollte schriftlich und mit entsprechender Begründung erfolgen.
-2
-
-12
-
-211.250
 Art. 36
+
+Kosten
+
+Die durch die KESB erhobenen Kosten werden in einem Reglement festgelegt.
+1
+
+9 Bestimmungen betreffend die fürsorgerische Unterbringung
+Art. 37
 
 Aufnahme in der für die fürsorgerische Unterbringung geeigneten Anstalt
 
 Wenn die Unterbringung infolge einer psychischen Störung im Sinne von
-Artikel 426 ZGB angeordnet wird, wendet sich die zuständige Behörde vorab an den Verantwortlichen der sanitären Einrichtung, die sie für den vorliegenden Fall als geeignet erachtet. Gegebenenfalls trifft der Chefarzt des
-Departements Psychiatrie des Spitalzentrums Unterwallis oder der Chefarzt
+Artikel 426 ZGB angeordnet wird, wendet sich die zuständige Behörde vorab
+an den Verantwortlichen der Gesundheitseinrichtung, die sie für den vorliegenden Fall als geeignet erachtet. Gegebenenfalls trifft der Chefarzt des Departements Psychiatrie des Spitalzentrums Unterwallis oder der Chefarzt
 des Departements Psychiatrie des Spitalzentrums Oberwallis die nötigen
 Massnahmen, um eine Aufnahme in der als geeignet erscheinenden Einrichtung zu garantieren.
 1
@@ -655,21 +661,23 @@ Massnahmen, um eine Aufnahme in der als geeignet erscheinenden Einrichtung zu ga
 Wenn die Unterbringung einer erwachsenen Person aus einem anderen
 Grund im Sinne von Artikel 426 ZGB angeordnet wird, wendet sich die
 KESB über die Dienststelle für Sozialwesen an das Zentrum für Indikation
-und Weiterbehandlung (ZIW) und übermittelt ihm eine vollständige Akte,
+und Weiterbehandlung (ZIW) und übermittelt dieser eine vollständige Akte,
 welche alle nützlichen Auskünfte über die zu platzierende Person und die
-Gründe der Massnahme enthält. Im Notfall wird die durch eine fürsorgerische Unterbringung zu platzierende Person ohne besonderes Verfahren in
+Gründe der Massnahme enthält. Im Notfall wird die durch eine fürsorgerische Unterbringung zu platzierender Person ohne besonderes Verfahren in
 der durch eine Weisung der Dienststelle für Sozialwesen bestimmten Einrichtung für die in dieser Weisung festgelegte Maximaldauer aufgenommen.
 2
 
-Art. 37
+12
+
+211.250
+Art. 38
 
 Zentrum für Indikation und Weiterbehandlung
 
-Das ZIW ist das zuständige Organ für den Vollzug der Unterbringungsentscheide im Sinne des Artikels 36 Absatz 2.
+Das ZIW ist das zuständige Organ für den Vollzug der Unterbringungsentscheide im Sinne des Artikels 37 Absatz 2.
 1
 
-Es umfasste zwei Zentren, für das Ober- und Unterwallis, bestehend aus
-Vertretern:
+Es umfasste 2 Zentren, für das Ober- und Unterwallis, bestehend aus Vertretern:
 2
 
 a)
@@ -680,108 +688,87 @@ der Dienststelle für Sozialwesen;
 der Spezialeinrichtungen;
 des Spitals Wallis und der kantonalen Struktur der Koordinationsinstanz.
 
-Es beauftragt eine Fachorganisation mit der Suche nach der für den vorliegenden Fall geeignet erscheinenden Einrichtung und der Bereitstellung
-der vorbeugenden und therapeutischen Massnahmen.
+Es beauftragt eine Fachorganisation mit der Suche nach der für den vorliegenden Fall geeignet erscheinenden Einrichtung und der Bereitstellung der
+vorbeugenden und therapeutischen Massnahmen.
 3
 
-Anhand eines Berichtes der Fachorganisation, beauftragt das ZIW mit einem Leistungsauftrag die geeignete Einrichtung mit der nötigen Behandlung.
+Anhand eines Berichtes der Fachorganisation, beauftragt das ZIW mittels
+eines Leistungsauftrags die geeignete Einrichtung mit der nötigen Behandlung.
 4
 
 Sobald das ZIW beauftragt wird, kann es im Rahmen eines Platzierungsentscheides alle geeigneten Massnahmen bis zur Aufnahme in der geeigneten Einrichtung anordnen.
 5
 
-13
-
-211.250
-Anhand des GTar erlässt der Staatsrat Weisungen über die Untersuchungskosten des ZIW und der mit der Beurteilung beauftragten Fachorganisation (Abs. 3). Das ZIW wacht über das Inkasso der Kosten durch die
-KESB.
+Anhand des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden (GTar) erlässt der Staatsrat
+Weisungen über die Untersuchungskosten des ZIW und der mit der Beurteilung beauftragten Fachorganisation (Abs. 3). Das ZIW wacht über das Inkasso der Kosten durch die KESB.
 6
-
-Art. 38
-
-Aufsicht über Wohn- und Pflegeeinrichtungen
-
-Die Aufsicht über Wohn- und Pflegeeinrichtungen, in denen urteilsunfähige
-Personen betreut werden, wird durch das Gesundheitsgesetz geregelt.
-1
 
 Art. 39
 
-Aufsicht über die sozialtherapeutischen Krankenanstalten und
--institutionen
-
-Die sozialtherapeutischen Krankenanstalten und -institutionen, in denen
-unzurechnungsfähige Personen betreut werden, werden von einem qualifizierten Vertreter der KESB sooft als nötig, aber mindestens einmal alle
-zwei Jahre, aufgesucht.
-1
-
-Der Vertreter der Behörde informiert sich insbesondere bei Besprechungen über die Verfassung der Pensionäre und über die Art, wie man sich um
-sie kümmert.
-2
-
-Falls Verstösse festgestellt werden, informiert der Vertreter der Behörde
-das mit dem Sozialwesen beauftragte Departement, welches sämtliche
-nützlichen Massnahmen ergreift.
-3
-
-Art. 40
-
-Massnahmen zur Einschränkung der Bewegungsfreiheit
-
-Jede sozialmedizinische Anstalt oder Heim im Sinne der Artikel 382 und
-folgende ZGB sowie jede für die fürsorgerische Unterbringung von Personen geeignete Anstalt (Art. 426 ff. ZGB) hat die Pflicht zu bezeichnen:
-1
-
-a)
-b)
-c)
-
-die Personen, welche eine Massnahme zur Einschränkung der Bewegungsfreiheit anordnen können;
-die verschiedenen zur Verfügung stehenden Massnahmen zur Einschränkung;
-die Abstände, nach welchen die angeordnete Massnahme auf ihre
-Berechtigung hin überprüft werden muss.
-
-Für die dem Departement für Gesundheitswesen unterstellten Krankenanstalten und -institutionen sind subsidiär die Bestimmungen des Gesundheitsgesetzes über die Zwangsmassnahmen anwendbar.
-2
-
-14
-
-211.250
-Art. 41
-
 Begutachtung - Kostenvorschuss
 
-Die KESB erforscht den Sachverhalt von Amtes wegen und leistet für die
+Die KESB ergründet den Sachverhalt von Amtes wegen und leistet für die
 von ihr angeordneten Begutachtungen Kostenvorschuss.
 1
 
 Sofern eine Partei eine Begutachtung verlangt, kann die KESB ihre Anordnung von einem Kostenvorschuss abhängig machen.
 2
 
-Art. 42
+13
+
+211.250
+10 Aufbewahrung der Akten und Archivierung
+Art. 40
+
+Aufbewahrung der Akten
+
+Die KESB muss alle Akten aufbewahren, welche insbesondere die Korrespondenz, die Rechnungen, Berichte, Genehmigungsbeschlüsse, Entscheide, Gutachten, Belege und Inventare umfassen.
 1
 
-Übergangsbestimmungen
+2
 
-Die vorliegende Verordnung wir nach ihrem Inkrafttreten angewendet.
+Die Buchungsbelege werden nach Ablauf von 10 Jahren vernichtet.
 
-Art. 43
+Die Modalitäten der Aufbewahrung werden durch Weisungen der Dienststelle geregelt.
+3
 
-Aufhebungen und Änderungen
+Vorbehalten bleibt das Gesetz über die Information der Öffentlichkeit, den
+Datenschutz und die Archivierung (GIDA).
+4
 
-Aufgehoben sind alle der vorliegenden Verordnung widersprechende Bestimmungen, insbesondere die Verordnung über die Vormundschaft vom
-27. Oktober 1999.
-1.
+Art. 41
 
-Die allgemeine Ausführungsverordnung zum Einführungsgesetz zum
-Schweizerischen Zivilgesetzbuch vom 4. Oktober 2000 wird abgeändert.
-2.
+Archivierung
 
-Art. 44
+Die KESB übergeben die Akten 10 Jahre nach deren Abschluss an das
+Staatsarchiv Wallis (nachstehend: das Archiv), unabhängig vom Speichermedium.
+1
 
-Inkrafttreten
+Die an das Archiv übergebenen Akten erfüllen die Vorgaben des Handbuches "Record Management" für die Kantonsverwaltung.
+2
 
-Die vorliegende Verordnung wird im Amtsblatt veröffentlicht, um am 1. Januar 2013 in Kraft zu treten.
+Vor der Abgabe an das Archiv wird ein Verzeichnis erstellt, das vom Alterspräsidenten oder vom Präsidenten der KESB und dem Kantonsarchivar
+als verbindlich anerkannt wird.
+3
+
+Vor der Vernichtung der Akten legt der Kantonsarchivar dem Alterspräsidenten oder dem Präsidenten der KESB eine Kassationsliste gemäss den
+Vorschriften des Handbuches "Record Management" für die Kantonsverwaltung zur Genehmigung vor.
+4
+
+Akten die vor dem 1. Januar 2013 von den Vormundschaftsämtern geschlossen wurden, werden von den Gemeinden archiviert.
+5
+
+6
+
+14
+
+Im Übrigen gelten die Bestimmungen des GIDA.
+
+211.250
+11 Übergangsbestimmung
+Art. 42
+Beschwerden, die im Sinne von Artikel 419 ZGB bis zum 31. Dezember
+2022 bei den kommunalen/interkommunalen KESB eingereicht werden, werden automatisch an die zuständige kantonale KESB überwiesen.
 1
 
 15
@@ -790,258 +777,38 @@ Die vorliegende Verordnung wird im Amtsblatt veröffentlicht, um am 1. Januar 20
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-22.08.2012
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-17.01.2018
+28.09.2022
 
 16
 
 Inkrafttreten
-01.01.2013
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2018
+01.01.2023
 
 Element
 Erlass
-Titel 5a
-Art. 32a
-Art. 32b
-Art. 32c
-Art. 32d
-Art. 1 Abs. 1, a)
-Titel 2
-Art. 5 Abs. 1
-Art. 7
-Art. 9 Abs. 1
-Art. 9 Abs. 3, a)
-Art. 9 Abs. 3, b)
-Art. 10 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 16
-Art. 18 Abs. 1, b)
-Art. 18 Abs. 1, c)
-Art. 19
-Art. 20
-Art. 26 Abs. 2
-Art. 32c Abs. 4
 
 Änderung
 Erstfassung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
 
 Quelle Publikation
-BO/Abl 39/2012
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 4/2018
+RO/AGS 2022-071
 
 211.250
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 1 Abs. 1, a)
-Titel 2
-Art. 5 Abs. 1
-Art. 7
-Art. 9 Abs. 1
-Art. 9 Abs. 3, a)
-Art. 9 Abs. 3, b)
-Art. 10 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 16
-Art. 18 Abs. 1, b)
-Art. 18 Abs. 1, c)
-Art. 19
-Art. 20
-Art. 26 Abs. 2
-Titel 5a
-Art. 32a
-Art. 32b
-Art. 32c
-Art. 32c Abs. 4
-Art. 32d
 
 Beschluss
-22.08.2012
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-13.04.2016
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-25.01.2017
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-17.01.2018
-27.05.2015
+28.09.2022
 
 Inkrafttreten
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.02.2017
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.02.2018
-01.07.2015
+01.01.2023
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
 
 Quelle Publikation
-BO/Abl 39/2012
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl 5/2017
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl 4/2018
-BO/Abl. 23/2015
+RO/AGS 2022-071
 
 17
