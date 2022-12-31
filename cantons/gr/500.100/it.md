@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211701/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227425/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.100
 
 Ordinanza sulle tasse in campo sanitario
-del 12 aprile 2011 (stato 1 gennaio 2022)
+del 12 aprile 2011 (stato 1 gennaio 2023)
 
 emanata dal Governo il 12 aprile 2011
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 75 cpv. 3 della legge sulla
@@ -20,8 +20,8 @@ giustizia amministrativa2) *
 Art. 1
 Campo d'applicazione
 1
-La presente ordinanza disciplina le tasse di autorizzazione, ispezione e cancelleria
-riscosse dall'Ufficio dell'igiene pubblica.
+La presente ordinanza disciplina le tasse riscosse dall'Ufficio dell'igiene pubblica
+nell'adempimento dei compiti a esso delegati. *
 Art. 2
 Autorizzazioni all'esercizio della professione
 1
@@ -44,7 +44,7 @@ Art. 2a *
 Riconoscimento per infermieri diplomati
 1
 La tassa per il riconoscimento di infermieri diplomati indipendenti quali fornitori di
-prestazioni aventi diritto a sussidi ammonta a 400 franchi.
+prestazioni aventi diritto a sussidi ammonta a un importo tra i 250 e i 500 franchi. *
 1)
 2)
 
@@ -107,14 +107,20 @@ questo è necessario ricorrere a terzi, viene fatturato il loro onere lavorativo
 2
 
 500.100
-5
-
 In aggiunta alle tasse secondo il capoverso 4, vengono fatturate le spese seguenti di
 terzi ai quali si è fatto ricorso:
 a)
 per ispezioni ordinarie una forfetaria di 150 franchi;
 b)
 per ispezioni straordinarie le spese effettive.
+5
+
+Art. 3c *
+
+Riconoscimento di spese supplementari in caso di ospiti straordinariamente bisognosi di cure e di assistenza
+1
+La tassa per l'esame di una domanda di riconoscimento di spese supplementari in
+caso di ospiti straordinariamente bisognosi di cure e di assistenza ammonta per l'isti tuzione a un importo tra i 200 e i 1000 franchi, a seconda dell'onere.
 Art. 4
 Legislazione sugli agenti terapeutici
 1
@@ -147,7 +153,10 @@ scientifici viene riscossa una tassa di 200 franchi. *
 In aggiunta alla tassa secondo il capoverso 1, per ispezioni, nonché per la relativa
 preparazione e post-elaborazione, viene riscossa una tassa di 220 franchi all'ora, secondo il tempo impiegato. Se per questo è necessario ricorrere a terzi, viene fatturato
 il loro onere. *
+
 3
+
+500.100
 Per la consegna di ricettari per la prescrizione di stupefacenti vengono riscosse le
 seguenti tasse: *
 a)
@@ -156,13 +165,22 @@ b)
 15 franchi a partire dal secondo blocco per invio;
 c)
 25 franchi in caso di ripetizione dell'invio di un blocco.
+4
+Per lo smaltimento di sostanze controllate vengono fatturate le spese effettive
+dell'inceneritore. In aggiunta, per la vigilanza sul corretto smaltimento viene fatturata una tassa di 220 franchi all'ora, in funzione del tempo impiegato. *
+3
+
 Art. 6 *
 
 …
 
-3
-
-500.100
+Art. 6a *
+Protezione dalle radiazioni non ionizzanti
+1
+Per i controlli svolti dall'Ufficio dell'igiene pubblica nei solarium e in caso di uti lizzo di prodotti per scopi estetici nonché per le misure disposte vengono riscosse
+tasse in funzione del tempo impiegato. La tariffa oraria ammonta a un importo tra i
+70 e i 200 franchi a seconda delle conoscenze tecniche necessarie e della classe di
+funzione del personale esecutivo.
 Art. 7
 Esperimenti clinici
 1
@@ -174,10 +192,11 @@ alcuno sponsor, le tasse possono essere ridotte o condonate.
 3
 La tassa da versare per la perizia etico-medica viene determinata in base al regolamento della Commissione etica cantonale di Zurigo 1). *
 Art. 8
-Adeguamento di autorizzazioni *
+
+Adeguamento di autorizzazioni e di autorizzazioni a esercitare a carico dell'assicurazione obbligatoria delle cure medico-sanitarie *
 1
 Per l'adeguamento di autorizzazioni esistenti, nei seguenti casi viene riscossa una
-tassa da 80 a 300 franchi: *
+tassa da 80 a 500 franchi: *
 a) * rilevamento da parte di un nuovo ente responsabile o di una nuova istituzione;
 b) * cambiamento del nome dell'ente responsabile o dell'istituzione;
 c) * cambiamento dell'ente responsabile o dell'istituzione;
@@ -185,7 +204,16 @@ d) * nuovo proprietario;
 e) * cambiamento del nome del titolare dell'autorizzazione;
 f) * cambiamento della persona responsabile o del direttore oppure del farmacista
 consulente;
-g) * nuova sede o cambiamento di indirizzo.
+g) * nuova sede o cambiamento di indirizzo;
+
+1)
+
+4
+
+www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
+
+500.100
+h) * nuova assunzione di persone in seno a un'organizzazione autorizzata a esercitare a carico dell'assicurazione obbligatoria delle cure medico-sanitarie.
 Art. 9
 Autenticazioni
 1
@@ -206,17 +234,15 @@ La presente ordinanza entra in vigore il 1° maggio 2011.
 2
 L'ordinanza sulle tasse in campo sanitario del 1° dicembre 1998 4) è abrogata.
 
-1)
 2)
 3)
 4)
 
-4
-
-www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
 CSC 370.100
 Le modifiche del diritto previgente non vengono indicate.
 AGS 1998, 4405
+
+5
 
 500.100
 
@@ -262,6 +288,18 @@ Decisione
 21.03.2017
 20.06.2017
 21.12.2021
+13.12.2022
+13.12.2022
+13.12.2022
+13.12.2022
+13.12.2022
+13.12.2022
+13.12.2022
+13.12.2022
+13.12.2022
+13.12.2022
+
+6
 
 Entrata in vigore
 01.05.2011
@@ -304,6 +342,16 @@ Entrata in vigore
 01.04.2017
 01.01.2018
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elemento
 atto normativo
@@ -346,6 +394,16 @@ Art. 8 cpv. 1, f)
 Art. 8 cpv. 1, g)
 Art. 6
 Art. 3b
+Art. 1 cpv. 1
+Art. 2a cpv. 1
+Art. 3c
+Art. 5 cpv. 4
+Art. 6a
+Art. 8
+Art. 8 cpv. 1
+Art. 8 cpv. 1, e)
+Art. 8 cpv. 1, g)
+Art. 8 cpv. 1, h)
 
 Cambiamento
 prima versione
@@ -388,6 +446,16 @@ introduzione
 introduzione
 abrogazione
 introduzione
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2016-012
@@ -411,8 +479,16 @@ Rimando AGS
 2017-013
 2017-024
 2021-048
-
-5
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
 
 500.100
 
@@ -420,6 +496,7 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 ingresso
+Art. 1 cpv. 1
 Art. 2 cpv. 1
 Art. 2 cpv. 2
 Art. 2 cpv. 3
@@ -427,12 +504,14 @@ Art. 2 cpv. 4
 Art. 2 cpv. 5
 Art. 2 cpv. 6
 Art. 2a
+Art. 2a cpv. 1
 Art. 3 cpv. 1, f)
 Art. 3 cpv. 1, g)
 Art. 3 cpv. 1, h)
 Art. 3 cpv. 2
 Art. 3a
 Art. 3b
+Art. 3c
 Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, c)
@@ -446,24 +525,30 @@ Art. 4 cpv. 3
 Art. 5 cpv. 1
 Art. 5 cpv. 2
 Art. 5 cpv. 3
+Art. 5 cpv. 4
 Art. 6
+Art. 6a
 Art. 7 cpv. 3
 Art. 8
+Art. 8
+Art. 8 cpv. 1
 Art. 8 cpv. 1
 Art. 8 cpv. 1, a)
 Art. 8 cpv. 1, b)
 Art. 8 cpv. 1, c)
 Art. 8 cpv. 1, d)
 Art. 8 cpv. 1, e)
+Art. 8 cpv. 1, e)
 Art. 8 cpv. 1, f)
 Art. 8 cpv. 1, g)
+Art. 8 cpv. 1, g)
+Art. 8 cpv. 1, h)
 Art. 11
-
-6
 
 Decisione
 12.04.2011
 21.03.2017
+13.12.2022
 01.07.2014
 01.07.2014
 01.07.2014
@@ -471,12 +556,14 @@ Decisione
 01.07.2014
 01.07.2014
 01.07.2014
+13.12.2022
 01.07.2014
 01.07.2014
 01.07.2014
 01.07.2014
 13.06.2016
 21.12.2021
+13.12.2022
 21.03.2017
 21.03.2017
 21.03.2017
@@ -490,22 +577,30 @@ Decisione
 01.07.2014
 01.07.2014
 01.07.2014
+13.12.2022
 20.06.2017
+13.12.2022
+21.03.2017
+21.03.2017
+13.12.2022
+21.03.2017
+13.12.2022
 21.03.2017
 21.03.2017
 21.03.2017
 21.03.2017
 21.03.2017
+13.12.2022
 21.03.2017
 21.03.2017
-21.03.2017
-21.03.2017
-21.03.2017
+13.12.2022
+13.12.2022
 21.05.2013
 
 Entrata in vigore
 01.05.2011
 01.04.2017
+01.01.2023
 01.08.2014
 01.08.2014
 01.08.2014
@@ -513,12 +608,14 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2023
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.01.2017
 01.01.2022
+01.01.2023
 01.04.2017
 01.04.2017
 01.04.2017
@@ -532,17 +629,24 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2023
 01.01.2018
+01.01.2023
+01.04.2017
+01.04.2017
+01.01.2023
+01.04.2017
+01.01.2023
 01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
+01.01.2023
 01.04.2017
 01.04.2017
-01.04.2017
-01.04.2017
-01.04.2017
+01.01.2023
+01.01.2023
 01.06.2013
 
 Cambiamento
@@ -552,18 +656,21 @@ modifica
 modifica
 modifica
 modifica
-introduzione
-introduzione
-introduzione
-modifica
 modifica
 introduzione
-modifica
 introduzione
 introduzione
 modifica
 modifica
 modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -573,24 +680,34 @@ modifica
 introduzione
 modifica
 modifica
+introduzione
 introduzione
 abrogazione
 introduzione
+introduzione
 modifica titolo
+modifica titolo
+modifica
 modifica
 introduzione
 introduzione
 introduzione
 introduzione
 introduzione
+modifica
 introduzione
+introduzione
+modifica
 introduzione
 revisione totale
 
 Rimando AGS
 2017-013
+2022-047
+2022-047
 2016-012
 2021-048
+2022-047
 2017-013
 2017-013
 2017-013
@@ -598,15 +715,24 @@ Rimando AGS
 2017-013
 2017-013
 2017-013
+2022-047
 2017-024
+2022-047
+2017-013
+2017-013
+2022-047
+2017-013
+2022-047
 2017-013
 2017-013
 2017-013
 2017-013
 2017-013
+2022-047
 2017-013
 2017-013
-2017-013
-2017-013
-2017-013
+2022-047
+2022-047
 -
+
+7

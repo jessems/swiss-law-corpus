@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211701/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227425/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.100
 
 Ordinaziun davart las taxas per il sectur da sanadad
-dals 12-04-2011 (versiun dals 01-01-2022)
+dals 12-04-2011 (versiun dals 01-01-2023)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 75 al. 3 da la
 lescha davart la giurisdicziun administrativa2), *
@@ -20,8 +20,8 @@ relaschada da la regenza ils 12 d'avrigl 2011
 Art. 1
 Champ d'applicaziun
 1
-Questa ordinaziun regla las taxas da permissiun, d'inspecziun e da chanzlia che
-l'uffizi da sanadad incassescha.
+Questa ordinaziun regla las taxas che l'Uffizi da sanadad incassescha per ademplir
+las incumbensas delegadas ad el. *
 Art. 2
 Permissiuns per pratitgar la professiun
 1
@@ -61,7 +61,7 @@ Renconuschientscha per tgirunzas e tgirunzs
 1
 La taxa per la reconuschientscha da tgirunzas e da tgirunzs cun activitad da gudogn
 independenta sco furnituras e furniturs da prestaziuns che han il dretg da survegnir
-contribuziuns importa 400 francs.
+contribuziuns importa 250 fin 500 francs. *
 Art. 3
 Permissiuns da manaschi
 1
@@ -115,8 +115,6 @@ impundida 500 fin 1500 francs, tant per persunas singulas sco er per organisaziu
 2
 
 500.100
-2
-
 Sch'ina petenta u in petent sto vegnir intimà repetidamain d'inoltrar documents,
 vegn incassada – cun la segunda intimaziun – ina taxa da 50 francs
 supplementarmain a la taxa per conceder l'admissiun.
@@ -134,6 +132,17 @@ a)
 per inspecziuns ordinarias: ina pauschala da 150 francs;
 b)
 per inspecziuns extraordinarias: ils custs effectivs.
+2
+
+Art. 3c *
+
+Renconuschientscha da custs supplementars per abitantas ed abitants
+che dovran extraordinariamain blera tgira ed assistenza
+1
+La taxa per examinar ina dumonda per la renconuschientscha da custs
+supplementars per abitantas ed abitants che dovran extraordinariamain blera tgira ed
+assistenza importa per l'instituziun – tut tenor la lavur impundida – 200 fin 1000
+francs.
 Art. 4
 Legislaziun davart ils products terapeutics
 1
@@ -160,6 +169,10 @@ a)
 per inspecziuns ordinarias ina pauschala da 150 francs;
 b)
 per inspecziuns extraordinarias ils custs effectivs.
+
+3
+
+500.100
 Art. 5
 Legislaziun da narcotics
 1
@@ -172,10 +185,6 @@ Ultra da la taxa tenor l'alinea 1 vegn incassada ina taxa tenor il temp impundì
 posteriura da talas. Sch'i ston vegnir engaschadas per quai terzas persunas, vegnan
 messas a quint las indemnisaziuns ch'ellas han da bun. *
 3
-
-500.100
-3
-
 Per consegnar formulars da recept che servan ad ordinar ils narcotics vegnan
 incassadas las suandantas taxas : *
 a)
@@ -184,10 +193,22 @@ b)
 15 francs davent dal segund bloc per consegna;
 c)
 25 francs per repeter la consegna d'in bloc.
+4
+Per la dismessa da substanzas controlladas vegnan mess a quint ils custs effectivs
+da l'ardera. Ultra da quai vegn messa a quint ina taxa da 220 francs per ura tenor il
+temp impundì per survegliar la dismessa correcta. *
 Art. 6 *
 
 …
 
+Art. 6a *
+Protecziun cunter radiaziun nunionisanta
+1
+Per las controllas realisadas e per las mesiras ordinadas tras l'Uffizi da sanadad en
+ils solariums ed en cas d'utilisaziuns da products per intents cosmetics vegnan
+incassadas taxas tenor il temp impundì. La tariffa importa 70 fin 200 francs per ura,
+tut tenor las cumpetenzas necessarias ed il stgalim da funcziun necessari dal
+persunal che exequescha las lavurs.
 Art. 7
 Experiments clinics
 1
@@ -201,18 +222,35 @@ sustegnids d'in sponsur pon las taxas vegnir reducidas u relaschadas.
 La taxa che sto vegnir pajada per l'expertisa etica-medicinala sa drizza tenor il
 reglament da la cumissiun chantunala d'etica da Turitg 1). *
 Art. 8
-Adattaziun da permissiuns *
+
+Adattaziun da permissiuns ed admissiuns a l'activitad a quint da
+l'assicuranza obligatorica per la tgira da malsauns *
 1
-Per far adattaziuns da permissiuns existentas vegn incassada ina taxa dad 80 fin
-300 francs en ils suandants cas: *
+Per far adattaziuns da permissiuns e d'admissiuns existentas vegn incassada ina
+taxa dad 80 fin 500 francs en ils suandants cas: *
 a) * surpigliada tras in nov purtader u tras ina nova instituziun;
-b) * midada dal num dal purtader u da l'instituziun;
-c) * midada dal purtader u da l'instituziun;
-d) * nova possessura respectivamain nov possessur;
-e) * midada dal num da la titulara respectivamain dal titular da la permissiun;
-f) * midada da la persuna responsabla u directiva u da l'apotecra conciliara
+1)
+
+4
+
+www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
+
+500.100
+b) *
+c) *
+d) *
+e) *
+f) *
+
+midada dal num dal purtader u da l'instituziun;
+midada dal purtader u da l'instituziun;
+nova possessura respectivamain nov possessur;
+midada dal num da la titulara u dal titular da la permissiun u da l'admissiun;
+midada da la persuna responsabla u directiva u da l'apotecra conciliara
 respectivamain da l'apotecher conciliar;
-g) * nov lieu u midada da l'adressa.
+g) * nov lieu u midada da l'adressa;
+h) * entrada da novas persunas en in'organisaziun ch'è admessa a l'activitad a quint
+da l'assicuranza obligatorica per la tgira da persunas malsaunas.
 Art. 9
 Legalisaziuns
 1
@@ -224,16 +262,6 @@ Per permissiuns che n'èn betg numnadas explicitamain en ils artitgels 1 fin 9 d
 questa ordinaziun, per disposiziuns, per controllas sco er per autras activitads e per
 auters scleriments sa drizzan ils custs da procedura tenor la lescha davart la
 giurisdicziun administrativa2).
-
-1)
-2)
-
-4
-
-www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
-DG 370.100
-
-500.100
 Art. 11 *
 
 Midada da relaschs3)
@@ -243,12 +271,14 @@ Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur il 1. da matg 2011.
 2
-L'ordinaziun davart las taxas per il sectur da sanadad dal 1. da december 1998 3)
+L'ordinaziun davart las taxas per il sectur da sanadad dal 1. da december 1998 4)
 vegn abolida.
 
+2)
 3)
-3)
+4)
 
+DG 370.100
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 CUL 1998, 4405
 
@@ -298,6 +328,16 @@ Conclus
 21-03-2017
 20-06-2017
 21-12-2021
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
+13-12-2022
 
 6
 
@@ -342,6 +382,16 @@ Entrada en vigur
 01-04-2017
 01-01-2018
 01-01-2022
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
 
 Element
 relasch
@@ -384,6 +434,16 @@ Art. 8 al. 1, f)
 Art. 8 al. 1, g)
 Art. 6
 Art. 3b
+Art. 1 al. 1
+Art. 2a al. 1
+Art. 3c
+Art. 5 al. 4
+Art. 6a
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 1, e)
+Art. 8 al. 1, g)
+Art. 8 al. 1, h)
 
 Modificaziun
 emprima versiun
@@ -426,6 +486,16 @@ integraziun
 integraziun
 aboliziun
 integraziun
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2016-012
@@ -449,6 +519,16 @@ Publicaziun en la CUL
 2017-013
 2017-024
 2021-048
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
+2022-047
 
 500.100
 
@@ -456,6 +536,7 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 ingress
+Art. 1 al. 1
 Art. 2 al. 1
 Art. 2 al. 2
 Art. 2 al. 3
@@ -463,12 +544,14 @@ Art. 2 al. 4
 Art. 2 al. 5
 Art. 2 al. 6
 Art. 2a
+Art. 2a al. 1
 Art. 3 al. 1, f)
 Art. 3 al. 1, g)
 Art. 3 al. 1, h)
 Art. 3 al. 2
 Art. 3a
 Art. 3b
+Art. 3c
 Art. 4 al. 1, a)
 Art. 4 al. 1, b)
 Art. 4 al. 1, c)
@@ -482,22 +565,30 @@ Art. 4 al. 3
 Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 3
+Art. 5 al. 4
 Art. 6
+Art. 6a
 Art. 7 al. 3
 Art. 8
+Art. 8
+Art. 8 al. 1
 Art. 8 al. 1
 Art. 8 al. 1, a)
 Art. 8 al. 1, b)
 Art. 8 al. 1, c)
 Art. 8 al. 1, d)
 Art. 8 al. 1, e)
+Art. 8 al. 1, e)
 Art. 8 al. 1, f)
 Art. 8 al. 1, g)
+Art. 8 al. 1, g)
+Art. 8 al. 1, h)
 Art. 11
 
 Conclus
 12-04-2011
 21-03-2017
+13-12-2022
 01-07-2014
 01-07-2014
 01-07-2014
@@ -505,12 +596,14 @@ Conclus
 01-07-2014
 01-07-2014
 01-07-2014
+13-12-2022
 01-07-2014
 01-07-2014
 01-07-2014
 01-07-2014
 13-06-2016
 21-12-2021
+13-12-2022
 21-03-2017
 21-03-2017
 21-03-2017
@@ -524,22 +617,30 @@ Conclus
 01-07-2014
 01-07-2014
 01-07-2014
+13-12-2022
 20-06-2017
+13-12-2022
+21-03-2017
+21-03-2017
+13-12-2022
+21-03-2017
+13-12-2022
 21-03-2017
 21-03-2017
 21-03-2017
 21-03-2017
 21-03-2017
+13-12-2022
 21-03-2017
 21-03-2017
-21-03-2017
-21-03-2017
-21-03-2017
+13-12-2022
+13-12-2022
 21-05-2013
 
 Entrada en vigur
 01-05-2011
 01-04-2017
+01-01-2023
 01-08-2014
 01-08-2014
 01-08-2014
@@ -547,12 +648,14 @@ Entrada en vigur
 01-08-2014
 01-08-2014
 01-08-2014
+01-01-2023
 01-08-2014
 01-08-2014
 01-08-2014
 01-08-2014
 01-01-2017
 01-01-2022
+01-01-2023
 01-04-2017
 01-04-2017
 01-04-2017
@@ -566,17 +669,24 @@ Entrada en vigur
 01-08-2014
 01-08-2014
 01-08-2014
+01-01-2023
 01-01-2018
+01-01-2023
+01-04-2017
+01-04-2017
+01-01-2023
+01-04-2017
+01-01-2023
 01-04-2017
 01-04-2017
 01-04-2017
 01-04-2017
 01-04-2017
+01-01-2023
 01-04-2017
 01-04-2017
-01-04-2017
-01-04-2017
-01-04-2017
+01-01-2023
+01-01-2023
 01-06-2013
 
 Modificaziun
@@ -586,18 +696,21 @@ midada
 midada
 midada
 midada
-integraziun
-integraziun
-integraziun
-midada
 midada
 integraziun
-midada
 integraziun
 integraziun
 midada
 midada
 midada
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
 midada
 midada
 midada
@@ -607,24 +720,34 @@ midada
 integraziun
 midada
 midada
+integraziun
 integraziun
 aboliziun
 integraziun
+integraziun
 midada dal titel
+midada dal titel
+midada
 midada
 integraziun
 integraziun
 integraziun
 integraziun
 integraziun
+midada
 integraziun
+integraziun
+midada
 integraziun
 revisiun totala
 
 Publicaziun en la CUL
 2017-013
+2022-047
+2022-047
 2016-012
 2021-048
+2022-047
 2017-013
 2017-013
 2017-013
@@ -632,17 +755,24 @@ Publicaziun en la CUL
 2017-013
 2017-013
 2017-013
+2022-047
 2017-024
+2022-047
+2017-013
+2017-013
+2022-047
+2017-013
+2022-047
 2017-013
 2017-013
 2017-013
 2017-013
 2017-013
+2022-047
 2017-013
 2017-013
-2017-013
-2017-013
-2017-013
+2022-047
+2022-047
 -
 
 7
