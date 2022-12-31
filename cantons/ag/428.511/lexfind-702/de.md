@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211382/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einrichtungen für Menschen mit besonderen
 Betreuungsbedürfnissen * (Betreuungsverordnung, BeV)
-Vom 8. November 2006 (Stand 1. Januar 2022)
+Vom 8. November 2006 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2,
@@ -27,6 +27,10 @@ vom 27. Juni 2017 2), die §§ 28 Abs. 5 und 91 des Schulgesetzes vom 17. März 
 1994 4) sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
 23. November 1977 5), *
 beschliesst:
+
+1. Allgemeine Bestimmungen
+1.1. Einrichtungen für Kinder, Jugendliche, junge Erwachsene und
+Familien *
 
 1)
 2)
@@ -46,9 +50,6 @@ SAR 661.110
 1
 
 428.511
-1. Allgemeine Bestimmungen
-1.1. Einrichtungen für Kinder, Jugendliche, junge Erwachsene und
-Familien *
 § 1
 Einrichtungen für besondere Förder- und Stützmassnahmen *
 1 Als Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetzgebung gelten *
@@ -78,14 +79,18 @@ und Jugendlichen mit schweren Behinderungen übernehmen stunden- oder tageweise
 die Betreuung und Pflege im familiären Umfeld, um Aufenthalte in einer stationären
 Einrichtung oder einer Pflegefamilie zu vermeiden und den Eltern die notwendige
 Erholung zu ermöglichen.
-2 Eine schwere Behinderung liegt vor, wenn der behinderungsbedingte Aufwand in
-der Betreuung und Pflege mindestens 42.5 Stunden pro Woche beträgt.
+2 Eine schwere Behinderung liegt vor bei Kindern und Jugendlichen, die gemäss Art.
+42ter Abs. 3 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni
+1959 2) Anspruch auf einen Intensivpflegezuschlag zur Hilflosenentschädigung haben
+und im Tagesdurchschnitt einen invaliditätsbedingten Betreuungsaufwand von mindestens 6 Stunden pro Tag aufweisen. *
 
 1)
+2)
 
 2
 
 SAR 428.513
+SR 831.20
 
 428.511
 § 2
@@ -96,23 +101,21 @@ Sonderschulen
 Stationäre Kinder- und Jugendeinrichtungen
 1 Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen Unterkunft, Verpflegung und Betreuung anbieten, wenn diese aufgrund gravierender familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären sozialpädagogischen Betreuung bedürfen. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. *
 1bis Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von
-Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. *
+Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. *
 2 Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1
 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 1). *
-3 Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis zum Abschluss der Erstausbildung, sofern sie vor Erreichen
-der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen
-Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten
-25. Altersjahr. *
+3 Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind.
+Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. *
 § 3a * Dienstleistungsanbieter in der Familienpflege
-1 Dienstleistungsanbieter in der Familienpflege vermitteln Kinder und Jugendliche in
-inner- und ausserkantonale Pflegefamilien, die ihnen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. Die Vermittlung umfasst die Eignungsabklärung der
-Pflegeeltern und die Passung zwischen dem Kind oder Jugendlichen und der Pflegefamilie. Zudem stellen Dienstleistungsanbieter in der Familienpflege die Qualität des
-Pflegeverhältnisses sicher, begleiten und unterstützen die Pflegefamilien und entrichten den Pflegeeltern ein angemessenes Pflegegeld.
+1 Dienstleistungsanbieter in der Familienpflege vermitteln Kinder, Jugendliche
+und junge Erwachsene in inner- und ausserkantonale Pflegefamilien, die ihnen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. Die Vermittlung umfasst die Eignungsabklärung der Pflegeeltern und die Passung zwischen dem Kind, der oder dem
+Jugendlichen oder der jungen erwachsenen Person und der Pflegefamilie. Zudem stellen Dienstleistungsanbieter in der Familienpflege die Qualität des Pflegeverhältnisses
+sicher, begleiten und unterstützen die Pflegefamilien und entrichten den Pflegeeltern
+ein angemessenes Pflegegeld. *
 2 Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von
-Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist.
-§ 3b * Kinder oder Jugendliche mit Behinderungen
-1 Kinder und Jugendliche mit Behinderungen sind minderjährige Personen, bei denen
-eine Behinderung gemäss § 2a VSBF nachgewiesen ist.
+Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. *
+3 Als junge Erwachsene gelten volljährige Personen gemäss § 3 Abs. 3 Satz 1. *
+
 1)
 
 SR 211.222.338
@@ -120,24 +123,29 @@ SR 211.222.338
 3
 
 428.511
+§ 3b * Kinder oder Jugendliche mit Behinderungen
+1 Kinder und Jugendliche mit Behinderungen sind minderjährige Personen, bei denen
+eine Behinderung gemäss § 2a VSBF nachgewiesen ist.
+
 1.2. Einrichtungen für Erwachsene
 § 4
 Stationäre Einrichtungen
 1 Stationäre Einrichtungen für erwachsene Menschen mit Behinderungen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung, Betreuung und
 Pflege anbieten. *
-2 Stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung und
+2
+Stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen sind Einrichtungen, die vier oder mehr Personen Unterkunft, Verpflegung und
 Betreuung anbieten. *
 § 4a *
 
 Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen Wohnens
 1 Einrichtungen mit ambulanten Angeboten zur Unterstützung des selbständigen
 Wohnens unterstützen und begleiten erwachsene Menschen mit Behinderungen, die
-selbstbestimmt in einer selbständigen Wohnform leben und die Voraussetzungen für
-den Bezug eines Assistenzbeitrags gemäss Art. 42quater des Bundesgesetzes über die
-Invalidenversicherung (IVG) vom 19. Juni 1959 1) nicht erfüllen oder nicht in der
-Lage sind, die Arbeitgeberfunktion gegenüber der Assistenzperson wahrzunehmen.
+selbstbestimmt in einer selbständigen Wohnform leben und die *
+a) * in der Regel einen Invaliditätsgrad von mindestens 40 % aufweisen, und
+b) * die Voraussetzungen für den Bezug eines Assistenzbeitrags gemäss Art. 42 quater
+IVG nicht erfüllen oder nicht in der Lage sind, die Arbeitgeberfunktion gegenüber der Assistenzperson wahrzunehmen.
 2 Als selbständige Wohnformen gelten Wohnverhältnisse, welche die Voraussetzungen gemäss Art. 35ter Abs. 4 der Verordnung über die Invalidenversicherung (IVV)
-vom 17. Januar 1961 2) erfüllen.
+vom 17. Januar 1961 1) erfüllen.
 3 Die Angebote umfassen auch die Vorbereitung auf ein selbstbestimmtes Leben in
 einer selbständigen Wohnform.
 § 5
@@ -148,6 +156,14 @@ für vier oder mehr erwachsene Menschen mit Behinderungen an. Sie können ertrag
 angemessene Entschädigung unter Berücksichtigung ihrer Leistung. *
 3 Zum Leistungsangebot gehören Beschäftigungsangebote, geschützte Arbeitsplätze
 in eigenen Werkstattabteilungen oder von der Werk- und Tagesstätte betreute Arbeitsplätze im ersten Arbeitsmarkt. *
+
+1)
+
+4
+
+SR 831.201
+
+428.511
 § 6*
 
 …
@@ -156,24 +172,15 @@ in eigenen Werkstattabteilungen oder von der Werk- und Tagesstätte betreute Arb
 
 …
 
-1)
-2)
-
-4
-
-SR 831.20
-SR 831.201
-
-428.511
 § 7a *
 
 Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt
 1 Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt
 beraten, unterstützen und begleiten erwachsene Menschen mit Behinderungen, die in
-der Regel mindestens einen Invaliditätsgrad von 70 % aufweisen müssen, sowie deren
+der Regel einen Invaliditätsgrad von mindestens 70 % aufweisen müssen, sowie deren
 Arbeitgebende an inner- oder ausserkantonalen Arbeitsplätzen. Die begleitenden
 Leistungen können gegen Entschädigung teilweise an die Arbeitgebenden delegiert
-werden.
+werden. *
 2 Die Angebote umfassen auch die Prüfung des beruflichen Potenzials und die Unterstützung bei der Suche einer geeigneten Arbeitsstelle.
 § 8
 Erwachsene Menschen mit Behinderungen
@@ -300,8 +307,7 @@ Menschen zu entsprechen. *
 BKS einzuholen. Für Bauvorhaben gelten die §§ 40–46. *
 § 20
 Rechnungsführung und Jahresrechnung
-1 Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE 1) von CURAVIVA 2). Für die Rechnungsführung und Jahresrechnung
-gelten folgende Grundsätze: *
+1 Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE 1) von ARTISET 2). Für die Rechnungsführung und Jahresrechnung gelten folgende Grundsätze: *
 a)
 Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes der
 Vermögens- und Ertragslage,
@@ -333,9 +339,9 @@ BKS. *
 
 8
 
-Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002 (SAR
-428.030)
-Verband Heime und Institutionen Schweiz
+Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002
+(SAR 428.030)
+Föderation der Branchenverbände der Dienstleister für Menschen mit Unterstützungsbedarf
 
 428.511
 2.3. Gemeinsame Bestimmungen
@@ -455,15 +461,17 @@ Jahre überprüft.
 § 33
 Grundsatz und Form der Leistungsabgeltung
 1 Die Leistungsabgeltung bezieht sich auf diejenigen Leistungen, die im Leistungsvertrag zwischen dem Kanton und den anerkannten Einrichtungen festgehalten sind. *
+
+11
+
+428.511
 2 Die Leistungsabgeltung erfolgt mit Fall-, Tages- oder Monatspauschalen oder einer
+
 Pauschale pro Stunde der Leistungserbringung. *
 a) * …
 b) * …
 c) * …
 d) * …
-11
-
-428.511
 e) * …
 2bis Die Leistungsabgeltung von anerkannten Werk- und Tagesstätten sowie anerkannten stationären Einrichtungen für erwachsene Menschen mit Behinderungen erfolgt
 mit Tages- oder Monatspauschalen, die nach dem individuellen Betreuungsbedarf abgestuft werden. Der individuelle Betreuungsbedarf wird mit dem Instrument "Individueller Betreuungsbedarf (IBB) der SODK Ost+ZH" 1) erhoben. *
@@ -480,7 +488,7 @@ Vorgaben gemäss den §§ 35, 43 und 46. *
 § 35
 Anrechenbare Aufwendungen
 1 Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kontenklassen
-drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von CURAVIVA.
+drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von ARTISET. *
 1bis Auf ausstehende Forderungen kann höchstens ein Delkredere von 5 %, auf solche
 gegenüber dem Kanton kein Delkredere vorgenommen werden. *
 1ter Debitorenverluste können nur bei Vorliegen von Verlustscheinen geltend gemacht
@@ -492,11 +500,6 @@ b)
 Fremdkapitalkosten von immobilen Sachanlagen.
 1quinquies Der Beitrag an die Instandhaltung der immobilen Sachanlagen zu Gunsten des
 Instandhaltungsfonds gemäss § 39a berechnet sich nach einem vom BKS vorgegebenen Immobilienbewirtschaftungssystem. *
-2 Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom Anschaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
-a) * 3 % auf immobilen Sachanlagen,
-b) * 20 % auf Mobilien, Maschinen und Fahrzeugen,
-c)
-33 ⅓ % auf Informatik- und Kommunikationssystemen.
 
 1)
 
@@ -505,12 +508,20 @@ c)
 IBB der Schweizerischen Sozialdirektorenkonferenz Ost plus Kanton Zürich
 
 428.511
-3 Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sowie immobile
+2 Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom An-
 
+schaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
+a) * 3 % auf immobilen Sachanlagen,
+b) * 20 % auf Mobilien, Maschinen und Fahrzeugen,
+c)
+33 ⅓ % auf Informatik- und Kommunikationssystemen.
+2bis Das BKS kann in begründeten Fällen Ausnahmen vom maximalen Abschreibungssatz gemäss Absatz 2 lit. a bewilligen. *
+3 Objekte mit einem Anschaffungswert von Fr. 3'000.– oder mehr sowie immobile
 Sachanlagen und Instandsetzungen mit einem Anschaffungswert von Fr. 50'000.–
 oder mehr sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist
 der gesamte Anschaffungswert für die Aktivierung massgebend. *
-4…*
+4
+…*
 5 Nicht als anrechenbare Aufwendungen gelten
 a) * Abschreibungen auf bebautem und unbebautem Land,
 b)
@@ -518,8 +529,7 @@ individuelle Nebenkosten der Betreuten insbesondere für Kleider, Taschengeld,
 individuelle Freizeitaktivitäten ausserhalb der Einrichtung, externe Therapien,
 ärztliche und zahnärztliche Behandlungen sowie individuelle Medikamente,
 c) * Kosten für Schülertransporte.
-6
-…*
+6…*
 § 36
 Anrechenbare Erträge
 1 Als anrechenbare Erträge gelten
@@ -534,16 +544,11 @@ nicht separat erfasst und nicht verrechnet werden, im Aufwand jedoch enthalten
 sind.
 § 36a * Spenden
 1 Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSERichtlinien zur Leistungsabgeltung und zur Kostenrechnung 1). *
-2 Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 einbezogen werden *
+2
+Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 einbezogen werden *
 a) * zur Kostentragung von Vorhaben der anerkannten Einrichtungen,
 b) * zur Deckung eines Negativsaldos des Rücklagenfonds gemäss § 39.
-3 Das BKS legt nach Anhörung der anerkannten Einrichtung fest, ob beziehungsweise
-in welchem Umfang ein Einbezug von Spendengeldern gemäss Absatz 2 lit. a stattfindet. *
-§ 37
-Rechnungsstellung und Abzüge
-1 Die anerkannten Einrichtungen stellen dem BKS monatlich eine Sammelrechnung
-für die von ihnen unterstützten oder betreuten Menschen zu. Im Leistungsvertrag kann
-eine andere Rechnungsperiode vereinbart werden. *
+
 1)
 
 Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
@@ -551,8 +556,15 @@ Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
 13
 
 428.511
-2 Von der vereinbarten Leistungsabgeltung abgezogen werden: *
+3 Das BKS legt nach Anhörung der anerkannten Einrichtung fest, ob beziehungsweise
 
+in welchem Umfang ein Einbezug von Spendengeldern gemäss Absatz 2 lit. a stattfindet. *
+§ 37
+Rechnungsstellung und Abzüge
+1 Die anerkannten Einrichtungen stellen dem BKS monatlich eine Sammelrechnung
+für die von ihnen unterstützten oder betreuten Menschen zu. Im Leistungsvertrag kann
+eine andere Rechnungsperiode vereinbart werden. *
+2 Von der vereinbarten Leistungsabgeltung abgezogen werden: *
 a) * Individuelle Leistungen wie Einzelbeiträge der Sozialversicherungen, die nicht
 als anrechenbarer Ertrag gemäss § 36 Abs. 1 lit. f gelten,
 b) * Beiträge der Gemeinden gemäss den §§ 25, 27 Abs. 3, 29a Abs. 4 und 30 Abs. 3
@@ -580,32 +592,32 @@ seiner Überprüfung mit. Diese werden bei Bedarf gemeinsam besprochen. *
 Leistungsvertrag sowie für allfällige Anpassungen bei den Entwicklungsschwerpunkten. *
 4 Die anerkannten Einrichtungen können vom BKS verpflichtet werden, die Revision
 auf weitere von der Betreuungsgesetzgebung oder dem Leistungsvertrag vorgeschriebene Elemente auszuweiten. *
-§ 39
-Rücklagenfonds *
-1 Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. *
-
 14
 
 428.511
+§ 39
+Rücklagenfonds *
+1 Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. *
 2 Der Saldo des Rücklagenfonds darf folgende Maximalbeträge nicht überschreiten: *
-
 a) * Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung von weniger als 1 Million Franken: 40 % der jährlichen Leistungsabgeltung,
 b) * Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung zwischen
 1 Million und 3 Millionen Franken: 30 % der jährlichen Leistungsabgeltung,
 c) * Anerkannte Einrichtungen mit einer jährlichen Leistungsabgeltung von mehr
 als 3 Millionen Franken: 20 % der jährlichen Leistungsabgeltung.
-2bis Ein über den Maximalbetrag gemäss Absatz 2 hinausgehender Betrag ist dem BKS
+2bis
+Ein über den Maximalbetrag gemäss Absatz 2 hinausgehender Betrag ist dem BKS
 zu erstatten. *
 3 Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis
 und zur Deckung von Rückstellungsrisiken. *
-4
-Ausserdem kann das zuständige Organ der Trägerschaft dem Rücklagenfonds, unter
+4 Ausserdem kann das zuständige Organ der Trägerschaft dem Rücklagenfonds, unter
 Berücksichtigung der Grundsätze gemäss § 20 und wenn kein Negativsaldo besteht,
 pro Jahr bis 30 % des zugewiesenen Überschusses des Vorjahres entnehmen und für
 Angebote oder Vorhaben im Rahmen des Vertragszwecks verwenden. Für darüber
 hinausgehende Entnahmen ist die Zustimmung des BKS erforderlich. *
 4bis Besteht beim Rücklagenfonds am Ende des Rechnungsjahrs ein Negativsaldo, der
 20 % der jährlichen Leistungsabgeltung überschreitet, sind die notwendigen Sanierungsmassnahmen im Leistungsvertrag zu vereinbaren. Kommt keine Einigung zustande, werden sie vom BKS angeordnet. *
+4ter Ein Negativsaldo des Rücklagenfonds wird bei Wegfall der Anerkennung vom
+BKS weder übernommen noch durch Zahlung ausgeglichen. *
 5…*
 6…*
 § 39a * Instandhaltungsfonds
@@ -899,7 +911,10 @@ Beiträge an Organisationen
 1 Folgende Dienstleistungen von gemeinnützigen Organisationen können vom Kanton
 mit Beiträgen unterstützt werden: *
 a) * kantonsweite Entlastung, Erwachsenenbildung sowie Rechts- und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
-b) * das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau.
+b) * das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau,
+c) * Selbstvertretung der Interessen von Menschen mit Behinderungen in Einrichtungen im Kanton Aargau,
+d) * Angebotsplattformen für Menschen mit besonderen Betreuungsbedürfnissen
+mit zivilrechtlichem Wohnsitz im Kanton Aargau.
 
 7. Schluss- und Übergangsbestimmungen
 § 62 *
@@ -937,8 +952,8 @@ DR. GRÜNENFELDER
 25
 
 428.511
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 07.11.2007
 07.11.2007
 07.11.2007
@@ -1271,7 +1286,7 @@ AGS Fundstelle
 2010/5-18
 
 428.511
-Beschluss
+Beschlussdatum
 30.05.2012
 30.05.2012
 07.11.2012
@@ -1619,7 +1634,7 @@ AGS Fundstelle
 27
 
 428.511
-Beschluss
+Beschlussdatum
 26.06.2019
 26.06.2019
 26.06.2019
@@ -1967,7 +1982,7 @@ AGS Fundstelle
 2021/12-16
 
 428.511
-Beschluss
+Beschlussdatum
 31.03.2021
 31.03.2021
 31.03.2021
@@ -2315,7 +2330,7 @@ AGS Fundstelle
 29
 
 428.511
-Beschluss
+Beschlussdatum
 31.03.2021
 31.03.2021
 31.03.2021
@@ -2663,7 +2678,7 @@ AGS Fundstelle
 2021/12-16
 
 428.511
-Beschluss
+Beschlussdatum
 31.03.2021
 31.03.2021
 31.03.2021
@@ -2682,6 +2697,23 @@ Beschluss
 31.03.2021
 31.03.2021
 31.03.2021
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
 
 Inkrafttreten
 01.01.2022
@@ -2702,6 +2734,23 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 § 55
@@ -2722,6 +2771,23 @@ Titel 5.3
 § 60 Abs. 1, lit. b)
 § 60 Abs. 3
 § 63c Abs. 1
+§ 1b Abs. 2
+§ 3 Abs. 1bis
+§ 3 Abs. 3
+§ 3a Abs. 1
+§ 3a Abs. 2
+§ 3a Abs. 3
+§ 4a Abs. 1
+§ 4a Abs. 1, lit. a)
+§ 4a Abs. 1, lit. b)
+§ 7a Abs. 1
+§ 20 Abs. 1
+§ 35 Abs. 1
+§ 35 Abs. 2bis
+§ 39 Abs. 4ter
+§ 61 Abs. 1, lit. b)
+§ 61 Abs. 1, lit. c)
+§ 61 Abs. 1, lit. d)
 
 Änderung
 Titel geändert
@@ -2742,6 +2808,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2021/12-16
@@ -2762,6 +2845,23 @@ AGS Fundstelle
 2021/12-16
 2021/12-16
 2021/12-16
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
+2022/18-11
 
 31
 
@@ -2786,20 +2886,29 @@ Titel 1.1.
 § 1 Abs. 2
 § 1a
 § 1b
+§ 1b Abs. 2
 § 2 Abs. 2
 § 2 Abs. 2
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1bis
+§ 3 Abs. 1bis
 § 3 Abs. 2
 § 3 Abs. 3
 § 3 Abs. 3
+§ 3 Abs. 3
 § 3a
+§ 3a Abs. 1
+§ 3a Abs. 2
+§ 3a Abs. 3
 § 3b
 § 4 Abs. 1
 § 4 Abs. 2
 § 4a
+§ 4a Abs. 1
+§ 4a Abs. 1, lit. a)
+§ 4a Abs. 1, lit. b)
 §5
 § 5 Abs. 1
 § 5 Abs. 2
@@ -2807,6 +2916,7 @@ Titel 1.1.
 §6
 §7
 § 7a
+§ 7a Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1, lit. a)
 § 8 Abs. 1, lit. b)
@@ -2822,20 +2932,10 @@ Titel 1.1.
 § 13 Abs. 1
 § 13 Abs. 4
 § 13 Abs. 4
-§ 14 Abs. 1
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 2
-§ 14 Abs. 2
-§ 15
-§ 15 Abs. 1
-§ 15 Abs. 1, lit. c)
-§ 15 Abs. 1, lit. d)
-§ 15 Abs. 1, lit. d)
 
 32
 
-Beschluss
+Beschlussdatum
 31.03.2021
 30.05.2012
 14.09.2016
@@ -2854,20 +2954,29 @@ Beschluss
 31.03.2021
 31.03.2021
 31.03.2021
+26.10.2022
 07.11.2018
 31.03.2021
 15.09.2010
 07.11.2012
 31.03.2021
 31.03.2021
+26.10.2022
 07.11.2012
 07.11.2007
 25.10.2017
+26.10.2022
 31.03.2021
+26.10.2022
+26.10.2022
+26.10.2022
 31.03.2021
 15.09.2010
 15.09.2010
 31.03.2021
+26.10.2022
+26.10.2022
+26.10.2022
 31.03.2021
 31.03.2021
 31.03.2021
@@ -2875,6 +2984,7 @@ Beschluss
 31.03.2021
 31.03.2021
 31.03.2021
+26.10.2022
 31.03.2021
 31.03.2021
 31.03.2021
@@ -2889,16 +2999,6 @@ Beschluss
 31.03.2021
 31.03.2021
 07.11.2007
-31.03.2021
-26.06.2019
-31.03.2021
-07.11.2007
-15.09.2010
-31.03.2021
-26.06.2019
-26.06.2019
-26.06.2019
-26.06.2019
 31.03.2021
 
 Inkrafttreten
@@ -2920,20 +3020,29 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2019
 01.01.2022
 01.01.2011
 01.01.2013
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2013
 01.01.2008
 01.01.2018
+01.01.2023
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
 01.01.2011
 01.01.2011
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2941,6 +3050,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2955,16 +3065,6 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2008
-01.01.2022
-01.01.2020
-01.01.2022
-01.01.2008
-01.01.2011
-01.01.2022
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
 01.01.2022
 
 Änderung
@@ -2991,14 +3091,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
-geändert
 eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -3008,6 +3117,7 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -3018,16 +3128,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 eingefügt
@@ -3052,20 +3152,29 @@ AGS Fundstelle
 2021/12-16
 2021/12-16
 2021/12-16
+2022/18-11
 2018/7-19
 2021/12-16
 2010/5-18
 2012/7-30
 2021/12-16
 2021/12-16
+2022/18-11
 2012/7-30
 2007 S. 519
 2017/9-22
+2022/18-11
 2021/12-16
+2022/18-11
+2022/18-11
+2022/18-11
 2021/12-16
 2010/5-18
 2010/5-18
 2021/12-16
+2022/18-11
+2022/18-11
+2022/18-11
 2021/12-16
 2021/12-16
 2021/12-16
@@ -3073,6 +3182,7 @@ AGS Fundstelle
 2021/12-16
 2021/12-16
 2021/12-16
+2022/18-11
 2021/12-16
 2021/12-16
 2021/12-16
@@ -3088,19 +3198,19 @@ AGS Fundstelle
 2021/12-16
 2007 S. 519
 2021/12-16
-2019/6-03
-2021/12-16
-2007 S. 519
-2010/5-18
-2021/12-16
-2019/6-03
-2019/6-03
-2019/6-03
-2019/6-03
-2021/12-16
 
 428.511
 Element
+§ 14 Abs. 1
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 2
+§ 14 Abs. 2
+§ 15
+§ 15 Abs. 1
+§ 15 Abs. 1, lit. c)
+§ 15 Abs. 1, lit. d)
+§ 15 Abs. 1, lit. d)
 § 16 Abs. 1, lit. d)
 § 17 Abs. 2
 § 18
@@ -3121,6 +3231,7 @@ Element
 § 19 Abs. 1
 § 19 Abs. 2
 § 19 Abs. 2
+§ 20 Abs. 1
 § 20 Abs. 1
 § 20 Abs. 1bis
 § 20 Abs. 1bis
@@ -3157,19 +3268,18 @@ Titel 3.
 § 30
 § 31
 § 32
-Titel 3bis.
-§ 32a
-§ 32b
-§ 32c
-Titel 4.1.
-§ 33 Abs. 1
-§ 33 Abs. 2
-§ 33 Abs. 2
-§ 33 Abs. 2, lit. a)
-§ 33 Abs. 2, lit. a)
-§ 33 Abs. 2, lit. b)
 
-Beschluss
+Beschlussdatum
+26.06.2019
+31.03.2021
+07.11.2007
+15.09.2010
+31.03.2021
+26.06.2019
+26.06.2019
+26.06.2019
+26.06.2019
+31.03.2021
 26.06.2019
 31.03.2021
 26.06.2019
@@ -3191,6 +3301,7 @@ Beschluss
 26.06.2019
 31.03.2021
 31.03.2021
+26.10.2022
 07.11.2007
 07.11.2012
 31.03.2021
@@ -3226,19 +3337,18 @@ Beschluss
 14.09.2016
 14.09.2016
 14.09.2016
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2018
-31.03.2021
-07.11.2007
-07.11.2018
-07.11.2007
 
 Inkrafttreten
+01.01.2020
+01.01.2022
+01.01.2008
+01.01.2011
+01.01.2022
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2022
 01.01.2020
 01.01.2022
 01.01.2020
@@ -3260,6 +3370,7 @@ Inkrafttreten
 01.01.2020
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2008
 01.01.2013
 01.01.2022
@@ -3295,19 +3406,18 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2019
-01.01.2022
-01.01.2008
-01.01.2019
-01.01.2008
 
 Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -3329,6 +3439,7 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -3364,19 +3475,18 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
 
 AGS Fundstelle
+2019/6-03
+2021/12-16
+2007 S. 519
+2010/5-18
+2021/12-16
+2019/6-03
+2019/6-03
+2019/6-03
+2019/6-03
+2021/12-16
 2019/6-03
 2021/12-16
 2019/6-03
@@ -3398,6 +3508,7 @@ AGS Fundstelle
 2019/6-03
 2021/12-16
 2021/12-16
+2022/18-11
 2007 S. 519
 2012/7-30
 2021/12-16
@@ -3433,22 +3544,22 @@ AGS Fundstelle
 2017/5-10
 2017/5-10
 2017/5-10
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2018/7-19
-2021/12-16
-2007 S. 519
-2018/7-19
-2007 S. 519
 
 33
 
 428.511
 Element
+Titel 3bis.
+§ 32a
+§ 32b
+§ 32c
+Titel 4.1.
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 2
+§ 33 Abs. 2, lit. a)
+§ 33 Abs. 2, lit. a)
+§ 33 Abs. 2, lit. b)
 § 33 Abs. 2, lit. b)
 § 33 Abs. 2, lit. c)
 § 33 Abs. 2, lit. c)
@@ -3461,6 +3572,7 @@ Element
 § 34
 § 34 Abs. 1
 § 34 Abs. 2
+§ 35 Abs. 1
 § 35 Abs. 1bis
 § 35 Abs. 1ter
 § 35 Abs. 1ter
@@ -3470,6 +3582,7 @@ Element
 § 35 Abs. 1quinquies
 § 35 Abs. 2, lit. a)
 § 35 Abs. 2, lit. b)
+§ 35 Abs. 2bis
 § 35 Abs. 3
 § 35 Abs. 3
 § 35 Abs. 4
@@ -3503,23 +3616,21 @@ Element
 § 37 Abs. 5
 § 37 Abs. 5
 § 38 Abs. 1
-§ 38 Abs. 1, lit. a)
-§ 38 Abs. 1, lit. b)
-§ 38 Abs. 1, lit. d)
-§ 38 Abs. 1, lit. d)
-§ 38 Abs. 1, lit. e)
-§ 38 Abs. 1, lit. e)
-§ 38 Abs. 2
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 38 Abs. 3
-§ 38 Abs. 4
-§ 38 Abs. 4
-§ 39
 
 34
 
-Beschluss
+Beschlussdatum
+31.03.2021
+31.03.2021
+31.03.2021
+31.03.2021
+31.03.2021
+31.03.2021
+07.11.2018
+31.03.2021
+07.11.2007
+07.11.2018
+07.11.2007
 07.11.2018
 07.11.2007
 07.11.2018
@@ -3532,6 +3643,7 @@ Beschluss
 07.11.2007
 07.11.2018
 26.06.2019
+26.10.2022
 07.11.2018
 07.11.2018
 31.03.2021
@@ -3541,6 +3653,7 @@ Beschluss
 31.03.2021
 26.06.2019
 07.11.2007
+26.10.2022
 07.11.2012
 26.06.2019
 15.09.2010
@@ -3574,21 +3687,19 @@ Beschluss
 07.11.2007
 31.03.2021
 31.03.2021
-26.06.2019
-26.06.2019
-07.11.2007
-26.06.2019
-07.11.2007
-26.06.2019
-07.11.2007
-31.03.2021
-07.11.2007
-26.06.2019
-26.06.2019
-31.03.2021
-07.11.2012
 
 Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2019
+01.01.2022
+01.01.2008
+01.01.2019
+01.01.2008
 01.01.2019
 01.01.2008
 01.01.2019
@@ -3601,6 +3712,7 @@ Inkrafttreten
 01.01.2008
 01.01.2019
 01.01.2020
+01.01.2023
 01.01.2019
 01.01.2019
 01.01.2022
@@ -3610,6 +3722,7 @@ Inkrafttreten
 01.01.2022
 01.01.2020
 01.01.2008
+01.01.2023
 01.01.2013
 01.01.2020
 01.01.2011
@@ -3643,21 +3756,19 @@ Inkrafttreten
 01.01.2008
 01.01.2022
 01.01.2022
-01.01.2020
-01.01.2020
-01.01.2008
-01.01.2020
-01.01.2008
-01.01.2020
-01.01.2008
-01.01.2022
-01.01.2008
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2013
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -3670,15 +3781,17 @@ aufgehoben
 totalrevidiert
 geändert
 eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3712,21 +3825,19 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
 
 AGS Fundstelle
+2021/12-16
+2021/12-16
+2021/12-16
+2021/12-16
+2021/12-16
+2021/12-16
+2018/7-19
+2021/12-16
+2007 S. 519
+2018/7-19
+2007 S. 519
 2018/7-19
 2007 S. 519
 2018/7-19
@@ -3739,6 +3850,7 @@ AGS Fundstelle
 2007 S. 519
 2018/7-19
 2019/6-03
+2022/18-11
 2018/7-19
 2018/7-19
 2021/12-16
@@ -3748,6 +3860,7 @@ AGS Fundstelle
 2021/12-16
 2019/6-03
 2007 S. 519
+2022/18-11
 2012/7-30
 2019/6-03
 2010/5-18
@@ -3781,22 +3894,22 @@ AGS Fundstelle
 2007 S. 519
 2021/12-16
 2021/12-16
-2019/6-03
-2019/6-03
-2007 S. 519
-2019/6-03
-2007 S. 519
-2019/6-03
-2007 S. 519
-2021/12-16
-2007 S. 519
-2019/6-03
-2019/6-03
-2021/12-16
-2012/7-30
 
 428.511
 Element
+§ 38 Abs. 1, lit. a)
+§ 38 Abs. 1, lit. b)
+§ 38 Abs. 1, lit. d)
+§ 38 Abs. 1, lit. d)
+§ 38 Abs. 1, lit. e)
+§ 38 Abs. 1, lit. e)
+§ 38 Abs. 2
+§ 38 Abs. 2
+§ 38 Abs. 3
+§ 38 Abs. 3
+§ 38 Abs. 4
+§ 38 Abs. 4
+§ 39
 § 39 Abs. 1
 § 39 Abs. 1
 § 39 Abs. 2
@@ -3815,6 +3928,7 @@ Element
 § 39 Abs. 4
 § 39 Abs. 4
 § 39 Abs. 4bis
+§ 39 Abs. 4ter
 § 39 Abs. 5
 § 39 Abs. 5
 § 39 Abs. 6
@@ -3850,22 +3964,21 @@ Element
 § 43 Abs. 2
 § 43a
 § 43a Abs. 1
-§ 43a Abs. 1
-§ 44 Abs. 1
-§ 45 Abs. 1
-§ 45 Abs. 1
-§ 46 Abs. 1
-Titel 4.3.
-§ 47
-§ 48
-§ 49 Abs. 1
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. a)
-§ 49 Abs. 1, lit. c)
-§ 49 Abs. 1, lit. c)
 
-Beschluss
+Beschlussdatum
+26.06.2019
+26.06.2019
+07.11.2007
+26.06.2019
+07.11.2007
+26.06.2019
+07.11.2007
+31.03.2021
+07.11.2007
+26.06.2019
+26.06.2019
+31.03.2021
+07.11.2012
 07.11.2012
 31.03.2021
 17.12.2014
@@ -3884,6 +3997,7 @@ Beschluss
 07.11.2012
 31.03.2021
 31.03.2021
+26.10.2022
 07.11.2007
 07.11.2012
 07.11.2012
@@ -3919,22 +4033,21 @@ Beschluss
 31.03.2021
 07.11.2012
 26.06.2019
-31.03.2021
-26.06.2019
-26.06.2019
-31.03.2021
-31.03.2021
-26.06.2019
-07.11.2007
-07.11.2007
-07.11.2012
-07.11.2007
-15.09.2010
-07.11.2012
-07.11.2007
-07.11.2012
 
 Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2008
+01.01.2022
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2022
+01.01.2013
 01.01.2013
 01.01.2022
 01.01.2015
@@ -3953,6 +4066,7 @@ Inkrafttreten
 01.01.2013
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2008
 01.01.2013
 01.01.2013
@@ -3988,23 +4102,22 @@ Inkrafttreten
 01.01.2022
 01.01.2013
 01.01.2020
-01.01.2022
-01.01.2020
-01.01.2020
-01.01.2022
-01.01.2022
-01.01.2020
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2008
-01.01.2011
-01.01.2013
-01.01.2008
-01.01.2013
 
 Änderung
 geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -4021,6 +4134,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -4057,22 +4171,21 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 AGS Fundstelle
+2019/6-03
+2019/6-03
+2007 S. 519
+2019/6-03
+2007 S. 519
+2019/6-03
+2007 S. 519
+2021/12-16
+2007 S. 519
+2019/6-03
+2019/6-03
+2021/12-16
+2012/7-30
 2012/7-30
 2021/12-16
 2014/6-22
@@ -4091,6 +4204,7 @@ AGS Fundstelle
 2012/7-30
 2021/12-16
 2021/12-16
+2022/18-11
 2007 S. 519
 2012/7-30
 2012/7-30
@@ -4126,25 +4240,25 @@ AGS Fundstelle
 2021/12-16
 2012/7-30
 2019/6-03
-2021/12-16
-2019/6-03
-2019/6-03
-2021/12-16
-2021/12-16
-2019/6-03
-2007 S. 519
-2007 S. 519
-2012/7-30
-2007 S. 519
-2010/5-18
-2012/7-30
-2007 S. 519
-2012/7-30
 
 35
 
 428.511
 Element
+§ 43a Abs. 1
+§ 44 Abs. 1
+§ 45 Abs. 1
+§ 45 Abs. 1
+§ 46 Abs. 1
+Titel 4.3.
+§ 47
+§ 48
+§ 49 Abs. 1
+§ 49 Abs. 1, lit. a)
+§ 49 Abs. 1, lit. a)
+§ 49 Abs. 1, lit. a)
+§ 49 Abs. 1, lit. c)
+§ 49 Abs. 1, lit. c)
 § 49 Abs. 3
 § 49a
 § 49a Abs. 1
@@ -4198,24 +4312,24 @@ Titel 5.3
 § 56
 § 56
 § 56 Abs. 1
-§ 56 Abs. 1, lit. a)
-§ 56 Abs. 1, lit. b)
-§ 56 Abs. 2
-§ 56 Abs. 2
-§ 56 Abs. 3
-§ 56a
-§ 56b
-§ 57
-§ 57 Abs. 1
-§ 57 Abs. 1
-§ 57 Abs. 2
-§ 57 Abs. 3
-§ 58
-§ 58 Abs. 1
 
 36
 
-Beschluss
+Beschlussdatum
+31.03.2021
+26.06.2019
+26.06.2019
+31.03.2021
+31.03.2021
+26.06.2019
+07.11.2007
+07.11.2007
+07.11.2012
+07.11.2007
+15.09.2010
+07.11.2012
+07.11.2007
+07.11.2012
 07.11.2007
 07.11.2007
 31.03.2021
@@ -4269,22 +4383,22 @@ Beschluss
 15.09.2010
 31.03.2021
 15.09.2010
-15.09.2010
-15.09.2010
-07.11.2007
-15.09.2010
-15.09.2010
-31.03.2021
-31.03.2021
-31.03.2021
-15.09.2010
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
 
 Inkrafttreten
+01.01.2022
+01.01.2020
+01.01.2020
+01.01.2022
+01.01.2022
+01.01.2020
+01.01.2008
+01.01.2008
+01.01.2013
+01.01.2008
+01.01.2011
+01.01.2013
+01.01.2008
+01.01.2013
 01.01.2008
 01.01.2008
 01.01.2022
@@ -4338,23 +4452,23 @@ Inkrafttreten
 01.01.2011
 01.01.2022
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2011
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4406,23 +4520,23 @@ geändert
 eingefügt
 Titel geändert
 aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 
 AGS Fundstelle
+2021/12-16
+2019/6-03
+2019/6-03
+2021/12-16
+2021/12-16
+2019/6-03
+2007 S. 519
+2007 S. 519
+2012/7-30
+2007 S. 519
+2010/5-18
+2012/7-30
+2007 S. 519
+2012/7-30
 2007 S. 519
 2007 S. 519
 2021/12-16
@@ -4476,23 +4590,23 @@ AGS Fundstelle
 2010/5-18
 2021/12-16
 2010/5-18
-2010/5-18
-2010/5-18
-2007 S. 519
-2010/5-18
-2010/5-18
-2021/12-16
-2021/12-16
-2021/12-16
-2010/5-18
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
 
 428.511
 Element
+§ 56 Abs. 1, lit. a)
+§ 56 Abs. 1, lit. b)
+§ 56 Abs. 2
+§ 56 Abs. 2
+§ 56 Abs. 3
+§ 56a
+§ 56b
+§ 57
+§ 57 Abs. 1
+§ 57 Abs. 1
+§ 57 Abs. 2
+§ 57 Abs. 3
+§ 58
+§ 58 Abs. 1
 § 58a
 § 59
 § 59
@@ -4504,6 +4618,9 @@ Element
 § 61 Abs. 1, lit. a)
 § 61 Abs. 1, lit. a)
 § 61 Abs. 1, lit. b)
+§ 61 Abs. 1, lit. b)
+§ 61 Abs. 1, lit. c)
+§ 61 Abs. 1, lit. d)
 § 62
 § 63
 § 63a
@@ -4512,7 +4629,21 @@ Element
 § 63c
 § 63c Abs. 1
 
-Beschluss
+Beschlussdatum
+15.09.2010
+15.09.2010
+07.11.2007
+15.09.2010
+15.09.2010
+31.03.2021
+31.03.2021
+31.03.2021
+15.09.2010
+31.03.2021
+31.03.2021
+31.03.2021
+31.03.2021
+31.03.2021
 31.03.2021
 07.11.2007
 31.03.2021
@@ -4524,6 +4655,9 @@ Beschluss
 22.10.2014
 26.06.2019
 15.09.2010
+26.10.2022
+26.10.2022
+26.10.2022
 15.09.2010
 15.09.2010
 17.12.2014
@@ -4533,6 +4667,20 @@ Beschluss
 31.03.2021
 
 Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2011
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2022
 01.01.2008
 01.01.2022
@@ -4544,6 +4692,9 @@ Inkrafttreten
 01.01.2015
 01.01.2020
 01.01.2011
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2011
 01.01.2011
 01.01.2015
@@ -4553,6 +4704,20 @@ Inkrafttreten
 01.01.2022
 
 Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 eingefügt
 totalrevidiert
 aufgehoben
@@ -4564,6 +4729,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
@@ -4573,6 +4741,20 @@ eingefügt
 geändert
 
 AGS Fundstelle
+2010/5-18
+2010/5-18
+2007 S. 519
+2010/5-18
+2010/5-18
+2021/12-16
+2021/12-16
+2021/12-16
+2010/5-18
+2021/12-16
+2021/12-16
+2021/12-16
+2021/12-16
+2021/12-16
 2021/12-16
 2007 S. 519
 2021/12-16
@@ -4584,6 +4766,9 @@ AGS Fundstelle
 2014/6-08
 2019/6-03
 2010/5-18
+2022/18-11
+2022/18-11
+2022/18-11
 2010/5-18
 2010/5-18
 2014/6-22
