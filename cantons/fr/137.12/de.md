@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.12"
 title: "Reglement über das Notariatspraktikum und die Notariatsprüfungen"
 lang: "de"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/6877/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/7707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5685"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über das Notariatspraktikum und die Notariatsprüfungen
 
-vom 13.12.1977 (Fassung in Kraft getreten am 01.09.2021)
+vom 13.12.1977 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -34,7 +34,7 @@ beschliesst:
 - a) handlungsfähig sein;
 - b) …
 - c) nicht wegen Handlungen verurteilt worden sein, die der Würde des Berufs widersprechen, ausser er sei rehabilitiert worden;
-- d) das Rechtslizentiat einer schweizerischen Universität besitzen;
+- d) das Rechtslizentiat oder den Bachelor of Law und den Master of Law einer schweizerischen Universität besitzen;
 - e) für die Dauer des Praktikums auf einem oder mehreren der in Artikel 7 angegebenen Büros angestellt sein.
 
 ###### Art. 2 Bewilligung – Gesuch
@@ -44,7 +44,7 @@ beschliesst:
 - a) eine Bescheinigung darüber, dass er handlungsfähig ist;
 - b) …
 - c) einen Auszug aus dem Strafregister;
-- d) sein Rechtslizentiatendiplom oder eine diesbezügliche Bescheinigung;
+- d) seine Universitätsdiplome oder eine diesbezügliche Bescheinigung;
 - e) Bescheinigungen über seine Anstellung als Praktikant.
 
 ###### Art. 3 Bewilligung – Dauer
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>1</sup> Das Praktikum besteht in anhaltender Arbeit während einer Dauer von mindestens zwei Jahren.
 
-<sup>2</sup> Die Notariatskommission kann jedoch diese Dauer um acht Monate herabsetzen, wenn der Bewerber mindestens ein Jahr lang eine juristische Tätigkeit ausgeübt hat, die der Ausbildung zum Notar förderlich ist.
+<sup>2</sup> Die Notariatskommission kann diese Dauer jedoch um höchstens acht Monate herabsetzen, wenn der Bewerber eine juristische Tätigkeit ausgeübt hat, die der Ausbildung zum Notar förderlich ist.
 
 ###### Art. 6 Dauer des Praktikums – Unterbrüche
 
@@ -71,9 +71,9 @@ beschliesst:
 
 <sup>1</sup> …
 
-<sup>2</sup> Das Notariatspraktikum ist während mindestens sechzehn Monaten auf dem Büro eines im Kanton niedergelassenen Notars zu absolvieren; der übrige Teil des Praktikums kann bei einem Grundbuchamt geleistet werden.
+<sup>2</sup> Das Notariatspraktikum ist während mindestens sechzehn Monaten im Büro eines im Kanton niedergelassenen Notars zu absolvieren; der übrige Teil des Praktikums kann in Form einer beliebigen juristischen Tätigkeit, welche die Kommission als zweckdienlich für die Notariatsausbildung erachtet, absolviert werden.
 
-<sup>3</sup> Das Praktikum ist in der Regel auf einem einzigen Anwalts- beziehungsweise Notariatsbüro zu absolvieren. Die Notariatskommission kann auf begründetes, schriftliches Gesuch hin Ausnahmen bewilligen.
+<sup>3</sup> Das Praktikum ist in der Regel in einem einzigen Anwalts- beziehungsweise Notariatsbüro zu absolvieren. Die Notariatskommission kann auf begründetes und schriftliches Gesuch hin Ausnahmen bewilligen.
 
 ###### Art. 8 …
 
@@ -97,7 +97,7 @@ beschliesst:
 
 ###### Art. 12 Sessionen
 
-<sup>1</sup> Es finden jährlich drei Examenssessionen statt, die im Januar, im Mai und im September beginnen.
+<sup>1</sup> Es finden jährlich zwei Examenssessionen statt, von denen eine im April und eine im September beginnt.
 
 <sup>2</sup> Die Dauer einer Session beträgt höchstens fünf Monate.
 
@@ -109,11 +109,13 @@ beschliesst:
 
 <sup>2</sup> Das Zulassungsgesuch muss innert folgender Fristen an das Amt gerichtet werden:
 
-- a) vom 10. bis 28. Februar für die im Mai beginnende Session;
-- b) vom 15. bis 30. Juni für die im September beginnende Session;
-- c) vom 15. bis 31. Oktober für die im Januar beginnende Session.
+- a) vom 10. bis 28. Januar für die im April beginnende Session;
+- b) vom 1. bis 15. Juni für die im September beginnende Session.
+- c) …
 
 <sup>3</sup> Der Kandidat, der ein einziges Examen wiederholen muss, kann ein Zulassungsgesuch für die nächste Session innert zehn Tagen seit der Bewertungssitzung stellen, an der sein Misserfolg festgestellt wurde.
+
+<sup>4</sup> Gesuche um eine Neueinschreibung für die nächsten schriftlichen oder mündlichen Prüfungen können jederzeit innert der Fristen nach Artikel 13 Abs. 2 eingereicht werden.
 
 ###### Art. 14 Zulassung – Gebühr
 
@@ -169,6 +171,17 @@ beschliesst:
 
 ###### Art. 21 …
 
+###### Art. 21a Prüfungsbetrug
+
+<sup>1</sup> Einen Prüfungsbetrug begeht, wer die Prüfungsresultate in unzulässiger Weise beeinflusst oder zu beeinflussen versucht, namentlich wer:
+
+- a) während der schriftlichen oder mündlichen Prüfung nicht erlaubte Mittel verwendet oder zu verwenden versucht;
+- b) während der schriftlichen oder mündlichen Prüfung die Hilfe Dritter oder anderer Kandidaten in Anspruch nimmt oder solche Handlungen versucht.
+
+<sup>2</sup> Prüfungsbetrug wird mit dem Ausschluss von der Examenssession und einem Misserfolg bei den Prüfungen bestraft.
+
+<sup>3</sup> Der Misserfolg und der Ausschluss von der Examenssession wegen Betrug werden in einem Entscheid der Prüfungskommission festgehalten.
+
 # 3 Schriftliche Prüfungen
 
 ###### Art. 22 …
@@ -181,7 +194,7 @@ beschliesst:
 
 ###### Art. 26 Gegenstand
 
-<sup>1</sup> Die schriftlichen Prüfungen bestehen in der Abfassung von sechs notariellen Urkunden.
+<sup>1</sup> Die schriftlichen Prüfungen bestehen in der Abfassung von sechs notariellen Urkunden. Der Kandidat kann angewiesen werden, seine Argumentation in Fussnoten zu begründen.
 
 ###### Art. 27 Bedingungen
 
@@ -199,9 +212,9 @@ beschliesst:
 
 ###### Art. 29 Ergebnis
 
-<sup>1</sup> Der Kandidat hat die Prüfungen bestanden, wenn jede Urkunde angenommen wird.
+<sup>1</sup> Der Kandidat hat die schriftlichen Prüfungen bestanden, wenn alle Urkunden angenommen werden oder wenn in derselben Examenssession mindestens fünf Urkunden angenommen werden.
 
-<sup>2</sup> Wer nicht bestanden hat und erneut zum Examen antritt, hat wiederum sechs Urkunden abzufassen; wurde jedoch nur eine Urkunde nicht angenommen, so sind nur noch drei Urkunden abzufassen.
+<sup>2</sup> Wer nicht bestanden hat und erneut zum Examen antritt, hat wiederum sechs Urkunden abzufassen; wurden jedoch nur zwei Urkunden nicht angenommen, so sind nur noch drei Urkunden abzufassen.
 
 <sup>3</sup> Wer ohne genügenden Grund sich vom Examen zurückzieht, zu einer Prüfung nicht antritt oder im Verlauf einer Prüfung aufgibt, gilt als durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender Grund vorliegt und wieviele Urkunden gegebenenfalls noch abgefasst werden müssen.
 
@@ -224,11 +237,12 @@ beschliesst:
 - a) Zivilrecht;
 - b) Obligationen- und Handelsrecht;
 - c) Steuerrecht;
-- d) Gesetzgebung über das Notariat.
+- d) Gesetzgebung über das Notariat;
+- e) Spezialgesetzgebungen (namentlich Bundesgesetzgebungen über den Erwerb von Grundstücken durch Personen im Ausland, über das bäuerliche Bodenrecht und über das Internationale Privatrecht).
 
-Die Dauer der Befragung beträgt in der Regel dreissig Minuten pro Fach.
+Die Dauer der Befragung beträgt in der Regel zwanzig Minuten pro Fach.
 
-<sup>2</sup> Für Rechtsanwälte, die das Notariatsexamen ablegen, beschränkt sich die mündliche Prüfung auf das Steuerrecht und die Gesetzgebung über das Notariat.
+<sup>2</sup> …
 
 ###### Art. 33 Ergebnis
 
@@ -247,6 +261,10 @@ Die Dauer der Befragung beträgt in der Regel dreissig Minuten pro Fach.
 <sup>1</sup> Die Prüfungskommission stellt dem Kandidaten, der das Examen mit Erfolg bestanden hat, einen Befähigungsausweis aus.
 
 # 5 Schlussbestimmungen
+
+###### Art. 34a
+
+<sup>1</sup> Die Änderung vom 2. November 2022 gilt ab ihrem Inkrafttreten für alle Kandidaten, mit Ausnahme des neuen Wortlauts von Artikel 7 Abs. 2 und 3, der für Personen, die ihr Praktikum vor 1. Januar 2023 angetreten haben, nicht gilt.
 
 ###### Art. 35 Aufhebung
 
@@ -340,6 +358,24 @@ BL/AGS 1977 f 305 / d 312
 | 27.06.2017 | Art. 17 | geändert | 01.07.2017 | 2017_059 |
 | 15.06.2021 | Art. 1 Abs. 2, b) | aufgehoben | 01.09.2021 | 2017_082 |
 | 15.06.2021 | Art. 2 Abs. 1, b) | aufgehoben | 01.09.2021 | 2017_082 |
+| 02.11.2022 | Art. 1 Abs. 2, d) | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 2 Abs. 1, d) | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 5 Abs. 2 | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 7 Abs. 2 | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 7 Abs. 3 | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 12 Abs. 1 | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 13 Abs. 2, a) | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 13 Abs. 2, b) | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 13 Abs. 2, c) | aufgehoben | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 13 Abs. 4 | eingefügt | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 21a | eingefügt | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 26 Abs. 1 | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 29 Abs. 1 | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 29 Abs. 2 | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 32 Abs. 1 | geändert | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 32 Abs. 1, e) | eingefügt | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 32 Abs. 2 | aufgehoben | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 34a | eingefügt | 01.01.2023 | 2022_112 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -357,28 +393,38 @@ BL/AGS 1977 f 305 / d 312
 | Art. 1 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 1 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
 | Art. 1 Abs. 2, b) | aufgehoben | 15.06.2021 | 01.09.2021 | 2017_082 |
+| Art. 1 Abs. 2, d) | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 2 | geändert | 04.06.2002 | 01.06.2002 | 2002_046 |
 | Art. 2 Abs. 1, b) | aufgehoben | 15.06.2021 | 01.09.2021 | 2017_082 |
+| Art. 2 Abs. 1, d) | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 4 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 4 | aufgehoben | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 5 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 5 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 5 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 5 Abs. 2 | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 6 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 6 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
 | Art. 7 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 7 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 7 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 7 Abs. 2 | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 7 Abs. 3 | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 8 | aufgehoben | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
 | Art. 10 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 12 | geändert | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
 | Art. 12 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 12 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 12 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 12 Abs. 1 | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 13 | geändert | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
 | Art. 13 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 13 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 13 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 13 Abs. 2, a) | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 13 Abs. 2, b) | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 13 Abs. 2, c) | aufgehoben | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 13 Abs. 4 | eingefügt | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 14 | geändert | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
 | Art. 14 | geändert | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 880 / d 895 |
 | Art. 14 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
@@ -404,16 +450,24 @@ BL/AGS 1977 f 305 / d 312
 | Art. 19 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 20 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 21 | aufgehoben | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| Art. 21a | eingefügt | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Abschnitt 3 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 22 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 23 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 24 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 25 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 26 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 26 Abs. 1 | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 28 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 29 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 29 Abs. 1 | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 29 Abs. 2 | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 31 | geändert | 03.11.2008 | 01.01.2009 | 2008_123 |
 | Art. 31 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 32 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 32 Abs. 1 | geändert | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 32 Abs. 1, e) | eingefügt | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 32 Abs. 2 | aufgehoben | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 33 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 34 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 34a | eingefügt | 02.11.2022 | 01.01.2023 | 2022_112 |

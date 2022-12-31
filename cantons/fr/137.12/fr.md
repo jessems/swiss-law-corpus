@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.12"
 title: "Reglement über das Notariatspraktikum und die Notariatsprüfungen"
 lang: "fr"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/6877/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/7707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5685"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement sur le stage et les examens de notaire
 
-du 13.12.1977 (version entrée en vigueur le 01.09.2021)
+du 13.12.1977 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -34,7 +34,7 @@ Arrête:
 - a) avoir l'exercice des droits civils;
 - b) …
 - c) ne pas avoir été condamné pour des actes contraires à la dignité de la profession, à moins d'avoir été réhabilité;
-- d) être titulaire d'une licence en droit d'une université suisse;
+- d) être titulaire d'une licence en droit ou d'un Bachelor of Law et d'un Master of Law d'une université suisse;
 - e) être engagé pour la durée du stage par un ou des maîtres de stage visés à l'article 7.
 
 ###### Art. 2 Autorisation – Requête
@@ -44,7 +44,7 @@ Arrête:
 - a) une attestation selon laquelle il a l'exercice des droits civils;
 - b) …
 - c) un extrait du casier judiciaire;
-- d) son diplôme de licencié en droit ou une attestation y relative;
+- d) ses diplômes universitaires ou une attestation y relative;
 - e) les pièces attestant son engagement comme stagiaire.
 
 ###### Art. 3 Autorisation – Durée
@@ -59,7 +59,7 @@ Arrête:
 
 <sup>1</sup> Le stage consiste en un travail assidu d'une durée minimale de deux ans.
 
-<sup>2</sup> Toutefois, la Commission du notariat peut réduire de huit mois cette durée pour qui a exercé durant une année au moins une activité juridique utile à la formation du notaire.
+<sup>2</sup> Toutefois, la Commission du notariat peut réduire cette durée de huit mois au plus pour la personne qui a exercé une activité juridique utile à la formation de notaire.
 
 ###### Art. 6 Durée du stage – Interruptions
 
@@ -71,9 +71,9 @@ Arrête:
 
 <sup>1</sup> …
 
-<sup>2</sup> Le stage de notaire est fait durant seize mois au moins dans l'étude d'un notaire établi dans le canton; l'autre partie du stage peut être accomplie auprès d'un bureau du registre foncier.
+<sup>2</sup> Le stage de notaire est accompli durant seize mois au moins dans l'étude d'un notaire établi dans le canton; l'autre partie du stage peut être réalisée sous la forme de toute activité juridique que la Commission jugera pertinente pour la formation de notaire.
 
-<sup>3</sup> En règle générale, le stage est fait dans une seule étude. La Commission du notariat peut autoriser des exceptions sur le vu d'une demande écrite motivée.
+<sup>3</sup> En règle générale, le stage est accompli dans une seule étude. La Commission du notariat peut autoriser des exceptions sur demande écrite motivée.
 
 ###### Art. 8 …
 
@@ -97,7 +97,7 @@ Arrête:
 
 ###### Art. 12 Sessions
 
-<sup>1</sup> Il y a trois sessions d'examens par année, commençant en janvier, en mai et en septembre.
+<sup>1</sup> Il y a deux sessions d'examens par année, l'une commençant en avril et l'autre en septembre.
 
 <sup>2</sup> Une session dure cinq mois au maximum.
 
@@ -109,11 +109,13 @@ Arrête:
 
 <sup>2</sup> La demande d'admission est adressée au Service dans les délais suivants:
 
-- a) du 10 au 28 février pour la session commençant en mai;
-- b) du 15 au 30 juin pour la session commençant en septembre;
-- c) du 15 au 31 octobre pour la session commençant en janvier.
+- a) du 10 au 28 janvier pour la session commençant en avril;
+- b) du 1<sup>er</sup> au 15 juin pour la session commençant en septembre.
+- c) …
 
 <sup>3</sup> Le candidat qui ne doit subir à nouveau qu'une épreuve peut encore demander son admission pour la prochaine session dans les dix jours à compter de la séance d'appréciation où fut constaté son échec.
+
+<sup>4</sup> Une demande de réinscription, pour les prochaines épreuves écrites ou orales, peut toujours être adressée dans les délais mentionnés à l'article 13 al. 2.
 
 ###### Art. 14 Admission – Emolument
 
@@ -169,6 +171,17 @@ Arrête:
 
 ###### Art. 21 …
 
+###### Art. 21a Fraude
+
+<sup>1</sup> Commet une fraude la personne qui influe ou tente d'influer de manière illicite sur les résultats des examens, en particulier qui:
+
+- a) pendant l'épreuve écrite ou orale, utilise ou tente d'utiliser des moyens non autorisés;
+- b) pendant l'épreuve écrite ou orale, accepte l'aide d'un tiers, l'aide d'autres candidats, ou tente de tels actes.
+
+<sup>2</sup> La fraude est sanctionnée par une exclusion de la session et un échec aux examens.
+
+<sup>3</sup> L'échec aux examens et l'exclusion de la session pour cause de fraude font l'objet d'une décision de la Commission.
+
 # 3 Epreuves écrites
 
 ###### Art. 22 …
@@ -181,7 +194,7 @@ Arrête:
 
 ###### Art. 26 Objet
 
-<sup>1</sup> Les épreuves écrites consistent en la rédaction de six actes.
+<sup>1</sup> Les épreuves écrites consistent en la rédaction de six actes. Le candidat peut être amené à justifier son raisonnement dans des notes de bas de page.
 
 ###### Art. 27 Modalités
 
@@ -199,9 +212,9 @@ Arrête:
 
 ###### Art. 29 Résultat
 
-<sup>1</sup> Le candidat a réussi les épreuves écrites si chaque acte est admis.
+<sup>1</sup> Le candidat a réussi les épreuves écrites si chaque acte est admis ou si au moins cinq actes sont admis lors de la même session.
 
-<sup>2</sup> Celui qui a échoué et qui se présente une nouvelle fois à l'examen rédige de nouveau six actes; il n'a toutefois que trois actes à rédiger lorsque seul un acte n'a pas été admis.
+<sup>2</sup> Celui qui a échoué et qui se présente une nouvelle fois à l'examen rédige de nouveau six actes; il n'a toutefois que trois actes à rédiger lorsque seuls deux actes n'ont pas été admis.
 
 <sup>3</sup> Le candidat qui, sans motif légitime, se retire de l'examen, ne se présente pas à une épreuve ou abandonne une épreuve en cours, est censé avoir échoué. La Commission d'examen décide si le motif est légitime et, le cas échéant, combien d'actes doivent encore être rédigés.
 
@@ -224,11 +237,12 @@ Arrête:
 - a) droit civil;
 - b) droit des obligations et droit commercial;
 - c) droit fiscal;
-- d) législation sur le notariat.
+- d) législation sur le notariat;
+- e) législations spéciales (notamment les législations fédérales sur l'acquisition d'immeubles par des personnes à l'étranger, sur le droit foncier rural et sur le droit international privé).
 
-En règle générale, la durée d'une interrogation est de trente minutes.
+En règle générale, la durée d'une interrogation est de vingt minutes.
 
-<sup>2</sup> Pour l'avocat candidat au notariat, l'épreuve orale porte sur le droit fiscal et la législation sur le notariat.
+<sup>2</sup> …
 
 ###### Art. 33 Résultat
 
@@ -247,6 +261,10 @@ En règle générale, la durée d'une interrogation est de trente minutes.
 <sup>1</sup> La Commission d'examen délivre un brevet de capacité au candidat qui a subi l'examen avec succès.
 
 # 5 Dispositions finales
+
+###### Art. 34a
+
+<sup>1</sup> La modification du 2 novembre 2022 s'applique dès son entrée en vigueur à toute personne candidate, à l'exception de la nouvelle teneur de l'article 7 al. 2 et 3 qui ne s'applique pas aux personnes ayant débuté leur stage avant le 1<sup>er</sup> janvier 2023.
 
 ###### Art. 35 Abrogation
 
@@ -340,6 +358,24 @@ BL/AGS 1977 f 305 / d 312
 | 27.06.2017 | Art. 17 | modifié | 01.07.2017 | 2017_059 |
 | 15.06.2021 | Art. 1 al. 2, b) | abrogé | 01.09.2021 | 2017_082 |
 | 15.06.2021 | Art. 2 al. 1, b) | abrogé | 01.09.2021 | 2017_082 |
+| 02.11.2022 | Art. 1 al. 2, d) | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 2 al. 1, d) | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 5 al. 2 | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 7 al. 2 | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 7 al. 3 | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 12 al. 1 | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 13 al. 2, a) | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 13 al. 2, b) | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 13 al. 2, c) | abrogé | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 13 al. 4 | introduit | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 21a | introduit | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 26 al. 1 | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 29 al. 1 | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 29 al. 2 | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 32 al. 1 | modifié | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 32 al. 1, e) | introduit | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 32 al. 2 | abrogé | 01.01.2023 | 2022_112 |
+| 02.11.2022 | Art. 34a | introduit | 01.01.2023 | 2022_112 |
 
 # Tableau des modifications – Par article
 
@@ -357,28 +393,38 @@ BL/AGS 1977 f 305 / d 312
 | Art. 1 | modifié | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 1 | modifié | 27.06.2017 | 01.07.2017 | 2017_059 |
 | Art. 1 al. 2, b) | abrogé | 15.06.2021 | 01.09.2021 | 2017_082 |
+| Art. 1 al. 2, d) | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 2 | modifié | 04.06.2002 | 01.06.2002 | 2002_046 |
 | Art. 2 al. 1, b) | abrogé | 15.06.2021 | 01.09.2021 | 2017_082 |
+| Art. 2 al. 1, d) | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 4 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 4 | abrogé | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 5 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 5 | modifié | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 5 | modifié | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 5 al. 2 | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 6 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 6 | modifié | 27.06.2017 | 01.07.2017 | 2017_059 |
 | Art. 7 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 7 | modifié | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 7 | modifié | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 7 al. 2 | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 7 al. 3 | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 8 | abrogé | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
 | Art. 10 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 12 | modifié | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
 | Art. 12 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 12 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 12 | modifié | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 12 al. 1 | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 13 | modifié | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
 | Art. 13 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 13 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 13 | modifié | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 13 al. 2, a) | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 13 al. 2, b) | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 13 al. 2, c) | abrogé | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 13 al. 4 | introduit | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 14 | modifié | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
 | Art. 14 | modifié | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 880 / d 895 |
 | Art. 14 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
@@ -404,16 +450,24 @@ BL/AGS 1977 f 305 / d 312
 | Art. 19 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 20 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 21 | abrogé | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| Art. 21a | introduit | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Section 3 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 22 | abrogé | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 23 | abrogé | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 24 | abrogé | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 25 | abrogé | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 26 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 26 al. 1 | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 28 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 29 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 29 al. 1 | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 29 al. 2 | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 31 | modifié | 03.11.2008 | 01.01.2009 | 2008_123 |
 | Art. 31 | abrogé | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 32 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 32 al. 1 | modifié | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 32 al. 1, e) | introduit | 02.11.2022 | 01.01.2023 | 2022_112 |
+| Art. 32 al. 2 | abrogé | 02.11.2022 | 01.01.2023 | 2022_112 |
 | Art. 33 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 34 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 34a | introduit | 02.11.2022 | 01.01.2023 | 2022_112 |
