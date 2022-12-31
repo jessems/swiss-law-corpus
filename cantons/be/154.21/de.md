@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221420/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.10.2022)
+vom 22.02.1995 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1235,8 +1235,8 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
-01.08.2001
 01.01.2001
+01.08.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1548,8 +1548,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-aufgehoben
 Inhalt geändert
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2908,10 +2908,22 @@ Anhang 02E
 Anhang 02H
 
 24.08.2022
+16.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
 01.10.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Anhang 02I
+Anhang 01
+Anhang 03A
+Anhang 05A
+Anhang 05C
 
 Änderung
 Inhalt geändert
@@ -2920,6 +2932,10 @@ Inhalt geändert
 Name und Inhalt
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-040
@@ -2927,6 +2943,10 @@ BAG-Fundstelle
 22-074
 22-074
 22-074
+22-099
+22-105
+22-109
+22-109
 
 154.21
 
@@ -3468,6 +3488,7 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
 Anhang 02A
 
 Beschluss
@@ -3477,6 +3498,7 @@ Beschluss
 27.05.2009
 22.09.2010
 09.11.2011
+16.11.2022
 23.10.2019
 
 Inkrafttreten
@@ -3486,6 +3508,7 @@ Inkrafttreten
 01.08.2009
 01.01.2011
 01.01.2012
+01.01.2023
 01.01.2020
 
 Anhang 02B
@@ -3524,7 +3547,6 @@ Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02C
-Anhang 02C
 
 23.10.1996
 23.10.1996
@@ -3562,7 +3584,6 @@ Anhang 02C
 20.03.2019
 24.08.2022
 20.09.1995
-23.10.1996
 
 01.01.1997
 01.01.1997
@@ -3600,9 +3621,9 @@ Anhang 02C
 01.05.2019
 01.10.2022
 01.01.1996
-01.01.1997
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3647,7 +3668,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
 03-40
@@ -3656,6 +3676,7 @@ BAG-Fundstelle
 09-57
 10-71
 11-134
+22-099
 19-062
 96-96
 96-97
@@ -3693,7 +3714,6 @@ BAG-Fundstelle
 19-017
 22-074
 95-63
-96-97
 
 154.21
 
@@ -3712,8 +3732,10 @@ Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
+Anhang 02C
 
 Beschluss
+23.10.1996
 26.11.1997
 21.10.1998
 27.10.1999
@@ -3728,6 +3750,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.1997
 01.02.1998
 01.01.1999
 01.01.2000
@@ -3849,6 +3872,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 eingefügt
@@ -3884,6 +3908,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+96-97
 98-2
 98-75
 99-92
@@ -4015,6 +4040,7 @@ Anhang 03
 Anhang 03
 Anhang 03A
 Anhang 03A
+Anhang 03A
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -4033,6 +4059,7 @@ Anhang 04A
 30.06.2021
 30.06.2021
 24.11.2021
+23.11.2022
 25.10.1995
 20.10.1999
 25.10.2000
@@ -4051,6 +4078,7 @@ Anhang 04A
 01.08.2021
 01.08.2021
 01.01.2022
+01.01.2023
 01.01.1996
 01.01.2000
 01.01.2001
@@ -4065,12 +4093,6 @@ Anhang 04A
 01.04.2017
 01.01.2019
 01.01.2020
-
-Anhang 04A
-
-23.06.2021
-
-01.01.2022
 
 Änderung
 Name und Inhalt
@@ -4115,9 +4137,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
-Inhalt geändert
 
 BAG-Fundstelle
 22-074
@@ -4147,6 +4169,7 @@ BAG-Fundstelle
 21-057
 21-057
 21-123
+22-105
 95-102
 99-90
 00-110
@@ -4161,13 +4184,13 @@ BAG-Fundstelle
 17-006
 18-081
 19-062
-21-060
 
 154.21
 
 34
 
 Element
+Anhang 04A
 Anhang 04B
 Anhang 04B
 Anhang 04B
@@ -4195,6 +4218,7 @@ Anhang 05A
 Anhang 05A
 
 Beschluss
+23.06.2021
 29.08.2007
 14.10.2009
 09.11.2011
@@ -4222,6 +4246,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2022
 01.11.2007
 01.01.2010
 01.01.2012
@@ -4269,8 +4294,7 @@ Anhang 05A
 
 01.01.2022
 
-Anhang 05B
-Anhang 05B
+Anhang 05A
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -4282,6 +4306,7 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 
+23.11.2022
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4292,9 +4317,8 @@ Anhang 05B
 20.10.2004
 17.05.2006
 25.10.2006
-20.08.2008
-12.08.2009
 
+01.01.2023
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4305,8 +4329,6 @@ Anhang 05B
 01.01.2005
 01.01.2007
 01.11.2006
-01.11.2008
-01.11.2009
 
 Änderung
 Inhalt geändert
@@ -4333,16 +4355,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt
-geändert
-Name und Inhalt
-geändert
 Inhalt geändert
 Name und Inhalt
 geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4356,6 +4378,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+21-060
 07-93
 09-119
 11-134
@@ -4385,6 +4408,7 @@ BAG-Fundstelle
 19-084
 20-133
 21-127
+22-109
 96-10
 96-35
 97-1
@@ -4395,8 +4419,6 @@ BAG-Fundstelle
 04-84
 06-66
 06-114
-08-94
-09-91
 
 35
 Element
@@ -4407,6 +4429,8 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -4419,6 +4443,7 @@ Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
+Anhang 05C
 Anhang 06
 Anhang 06
 Anhang 06
@@ -4432,9 +4457,6 @@ Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
-Anhang 07
-Anhang 07
-Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
@@ -4448,6 +4470,8 @@ Anhang 07
 
 154.21
 Beschluss
+20.08.2008
+12.08.2009
 11.01.2012
 19.02.2014
 03.12.2014
@@ -4467,6 +4491,7 @@ Beschluss
 20.11.2019
 20.11.2019
 01.12.2021
+23.11.2022
 18.10.1995
 27.11.2002
 20.10.2004
@@ -4490,11 +4515,10 @@ Beschluss
 23.06.2004
 30.06.2004
 05.04.2005
-07.11.2007
-07.05.2008
-09.11.2011
 
 Inkrafttreten
+01.11.2008
+01.11.2009
 01.04.2012
 01.05.2014
 01.02.2015
@@ -4514,6 +4538,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2022
+01.01.2023
 01.01.1996
 01.01.2003
 01.01.2005
@@ -4537,11 +4562,10 @@ Inkrafttreten
 01.08.2004
 01.09.2004
 01.08.2005
-01.08.2008
-01.08.2008
-01.01.2012
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4585,10 +4609,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+08-94
+09-91
 12-15
 14-29
 15-4
@@ -4608,6 +4632,7 @@ BAG-Fundstelle
 19-078
 19-084
 21-127
+22-109
 95-86
 03-4
 04-86
@@ -4631,9 +4656,6 @@ BAG-Fundstelle
 04-54
 04-55
 05-32
-08-9
-08-57
-11-134
 
 154.21
 
@@ -4646,8 +4668,14 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
 
 Beschluss
+07.11.2007
+07.05.2008
+09.11.2011
 21.05.2014
 26.10.2016
 08.02.2017
@@ -4656,6 +4684,9 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.08.2008
+01.08.2008
+01.01.2012
 01.08.2014
 01.01.2017
 01.04.2017
@@ -4698,9 +4729,6 @@ Anhang 09
 Anhang 09
 Anhang 09
 Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
 
 24.11.2021
 17.09.1997
@@ -4737,9 +4765,6 @@ Anhang 09
 20.12.1995
 01.04.1998
 12.05.1999
-05.07.2000
-18.09.2002
-14.10.2009
 
 01.01.2022
 01.01.1998
@@ -4776,11 +4801,11 @@ Anhang 09
 01.03.1996
 01.07.1998
 01.08.1999
-01.10.2000
-22.08.2002
-01.01.2010
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4823,11 +4848,11 @@ aufgehoben
 eingefügt
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+08-9
+08-57
+11-134
 14-52
 16-069
 17-006
@@ -4869,12 +4894,12 @@ BAG-Fundstelle
 96-11
 98-20
 99-51
-00-60
-02-58
-09-119
 
 37
 Element
+Anhang 09
+Anhang 09
+Anhang 09
 Anhang 09
 Anhang 09
 Anhang 09
@@ -4886,6 +4911,9 @@ Anhang 10
 
 154.21
 Beschluss
+05.07.2000
+18.09.2002
+14.10.2009
 24.10.2012
 05.12.2012
 05.12.2012
@@ -4896,6 +4924,9 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.10.2000
+22.08.2002
+01.01.2010
 01.01.2013
 01.04.2013
 01.04.2013
@@ -4912,10 +4943,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+00-60
+02-58
+09-119
 12-97
 13-7
 13-7
@@ -4930,7 +4967,7 @@ BAG-Fundstelle
 154.21-A1
 
 Anhang 1: Gebührentarif der Staatskanzlei
-(Stand 01.01.2012)
+(Stand 01.01.2023)
 
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -4975,8 +5012,8 @@ höchstens aber
 Für den Bezug einzelner Teile werden die Gebühren anteilmässig nach Seiten erhoben.
 Die Mitglieder des Grossen Rates sowie die bernischen Mitglieder der eidgenössischen
 Räte bezahlen 20 Prozent der Ansätze.
-Voranschlag/Aufgaben- und Finanzplan und Geschäftsbericht
-Voranschlag/Aufgaben- und Finanzplan
+Budget/Aufgaben- und Finanzplan und Geschäftsbericht
+Budget/Aufgaben- und Finanzplan
 a...
 b Geschäftsbericht (Band 1)
 c...
@@ -6671,7 +6708,7 @@ gebührenfrei
 
 Anhang 3A: Gebührentarif der Gesundheits-, Sozial- und
 Integrationsdirektion
-(Stand 01.01.2022)
+(Stand 01.01.2023)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6744,7 +6781,7 @@ tel
 Analyse beanstandeter Untersuchungsmuster (Art. 65 Abs. 4 der Verordnung
 1.5.6 vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen
 [Gesundheitsverordnung, GesV]1)
-1.5.7 Mitberichte und Gutachten des Sanitätskollegiums oder der Fachkommissionen
+1.5.7 …
 Genehmigungen, Kontrollmassnahmen und weitere Anordnungen der Ethik1.5.8
 kommission
 2.
@@ -6774,7 +6811,7 @@ Erneuerung und Änderung von Bewilligungen
 3.2
 
 Widerruf und Entzug von Bewilligungen
-Ermächtigung für die Bereitstellung eines Leistungsangebots der institutionellen Sozialhilfe (Art. 60 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe [Sozialhilfegesetz, SHG]3)
+Ermächtigung für die Bereitstellung eines sozialen Leistungsangebots nach Artikel 15 Absatz 2 Buchstabe d des Gesetzes vom 9. März 2021 über die sozialen Leistungsangebote (SLG)3
 Durch die besondere Gesetzgebung vorgeschriebene Betriebsinspektionen
 (diese sind von der inspizierten Person oder dem Betrieb zu tragen und bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand, können aber für die einzelnen Bereiche pauschaliert werden)
 Generalsekretariat
@@ -6792,13 +6829,13 @@ Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertra
 
 BSG 811.111
 SR 312.5
-BSG 860.1
+BSG 860.2
 
 Taxpunkte
 20
 20
 200
-100 bis 10’000
+
 200 bis 10’000
 
 gebührenfrei
@@ -7582,7 +7619,7 @@ BSG 215.326.2
 
 Anhang 5A: Gebührentarif der Sicherheitsdirektion
 (ohne SVSA und Kapo)
-(Stand 01.01.2022)
+(Stand 01.01.2023)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -7752,7 +7789,7 @@ kostenfrei
 ...
 pro Schutzraum 51 bis 200 SP
 ...
-pro Schutzraum ab 201 SP
+…
 Prüfung von Schutzraum-Baubewilligungsgesuchen nach den «Technischen Weisungen für spezielle Schutzräume, TWS 1982», pro Schutzraum
 ...
 ...
@@ -7767,7 +7804,7 @@ BSG 123.22
 BSG 341.1
 
 360
-480
+
 480
 
 180
@@ -7815,7 +7852,7 @@ Taxpunkte
 ...
 pro Schutzraum 51 bis 200 SP
 ...
-Pro Schutzraum ab 201 SP
+…
 Abnahme der fertiggestellten Schutzräume nach den «Technischen Weisungen für
 spezielle Schutzräume, TWS 1982», pro Schutzraum
 ...
@@ -7856,7 +7893,7 @@ Reservationen für ausserdienstliche Anlässe sind gebührenfrei, sofern die Bew
 Parkplätze
 
 240
-300
+
 300
 
 90
@@ -8781,7 +8818,7 @@ nach Aufwand
 154.21-A5C
 
 Anhang 5C: Gebührentarif Kantonspolizei (Kapo)
-(Stand 01.01.2022)
+(Stand 01.01.2023)
 
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 Absatz 2 vom allgemeinen
 Teil angegebenen Werts. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -8811,9 +8848,9 @@ Erstellen von Unfallplänen und anderen räumlichen Plänen
 Arbeiten für Dritte (im Auftragsverhältnis)
 Über den ordentlichen Polizeidienst (Grundversorgung) hinausgehender Sicherheitsdienst inkl. Pikettstellung bei Anlässen und Veranstaltungen, sofern nicht anderweitig durch ein anderes Gemeinwesen geregelt
 Suchaktionen (einzelfallweise)
-Verfügungen gestützt auf das Polizeigesetz vom 8. Juni 1997 (PolG 1) und das
-Konkordat vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich
-von Sportveranstaltungen
+Verfügungen gestützt auf das Polizeigesetz vom 10. Februar 2019 (PolG)1 und
+das Konkordat vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+Überprüfungen und Empfehlungen im Zusammenhang mit der Zuverlässigkeitsüberprüfung gemäss Luftfahrtgesetzgebung
 Einsatzmittel, Material und Gerätschaften
 Einsatzmittel
 Allgemeine Einsatzmittel (Atemluftteste, Urinschnellteste usw.)
@@ -8831,10 +8868,8 @@ Ausleihgebühr Signalisationsmaterial pro Stück und Tag
 Lagerungskosten Material
 
 2.2.7
-2.3
 
 Vernichtungskosten Material
-Gerätschaften
 
 1.2
 1.3
@@ -8844,6 +8879,7 @@ Gerätschaften
 1.7
 1.8
 1.9
+1.10
 
 1
 
@@ -8858,6 +8894,7 @@ nach Zeitaufwand
 nach Zeitaufwand
 nach Zeitaufwand
 50 bis 1000
+55
 
 nach Aufwand
 300
@@ -8873,6 +8910,7 @@ nach Aufwand
 
 154.21-A5C
 Taxpunkte
+2.3
 2.3.1
 2.3.1.1
 2.3.1.2
@@ -8912,8 +8950,8 @@ Taxpunkte
 3.5.1
 3.5.2
 3.6
-3.6.1
 
+Gerätschaften
 Pauschale Einsatzgebühr für Apparatebenutzung inkl. Unterhalt des Gerätes (zusätzlich zu Kostenverrechnung Ziffer 1 des Tarifs)
 Gerätschaften im Wert bis CHF 5000.–
 Gerätschaften im Wert von CHF 5000.– bis 10’000.–
@@ -8953,7 +8991,6 @@ Abgabe Betriebsstoffe bei Panne
 Benzin/5 Liter
 Diesel/20 Liter
 Einstellgebühren
-Einstellgebühr für polizeilich sichergestellte Fahrzeuge aller Art pro Tag (ab Zeitpunkt der Freigabe, der Beschlagnahmungsverfügung usw.)
 
 100
 200
@@ -8988,12 +9025,11 @@ nach Aufwand
 70
 100
 
-10
-
 3
 
 154.21-A5C
 Taxpunkte
+3.6.1
 3.6.2
 3.6.3
 4.
@@ -9028,9 +9064,8 @@ Taxpunkte
 5.3.1
 5.3.2
 5.3.3
-5.4
-5.5
 
+Einstellgebühr für polizeilich sichergestellte Fahrzeuge aller Art pro Tag (ab Zeitpunkt der Freigabe, der Beschlagnahmungsverfügung usw.)
 Einstellgebühr für polizeilich sichergestellte Schiffe aller Art pro Tag (ab Zeitpunkt
 der Freigabe, der Beschlagnahmungsverfügung usw.)
 Einstellgebühr für alle nicht polizeilich sichergestellten Fahrzeuge aller Art pro
@@ -9069,9 +9104,8 @@ durch Private
 Verfahren auf Erteilung einer Betriebsbewilligung (Erteilung oder Ablehnung)
 Verwarnung oder Entzug einer Betriebsbewilligung
 Kontrolltätigkeit
-Hafterstehungsfähigkeitsprüfung
-Instruktionskurs Verkehrsdienste
 
+10
 40
 10
 
@@ -9102,12 +9136,12 @@ nach Zeitaufwand
 500 bis 1000
 300 bis 800
 nach Zeitaufwand
-nach Zeitaufwand
-200 bis 400
 
 4
 
 154.21-A5C
+5.4
+5.5
 5.6
 5.7
 6.
@@ -9117,6 +9151,8 @@ nach Zeitaufwand
 6.1.3
 6.2
 
+Hafterstehungsfähigkeitsprüfung
+Instruktionskurs Verkehrsdienste
 Instruktionskurs Identitätsfeststellung
 Instruktionskurs Ordnungsbussen
 Verschiedenes
@@ -9129,6 +9165,8 @@ gemeinnützigen oder wohltätigen Zweck erfolgt.
 ...
 
 Taxpunkte
+nach Zeitaufwand
+200 bis 400
 200 bis 400
 200 bis 400
 
