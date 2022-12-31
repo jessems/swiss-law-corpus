@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accordo multilaterale del 29 ottobre 2014 tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari (con all.)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-759-20220101-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-759-20230101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo multilaterale<br>tra autorità competenti concernente lo scambio<br>auto
 
 Concluso il 29 ottobre 2014<br>Approvato dall’Assemblea federale il 18 dicembre 2015[^1]<br>Entrato in vigore il 1° gennaio 2017
 
-(Stato 1° gennaio 2022)
+(Stato 1° gennaio 2023)
 
 Considerato che le giurisdizioni dei firmatari dell’Accordo multilaterale tra Autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari («Accordo») sono le Parti della Convenzione sull’assistenza amministrativa in materia fiscale o della Convenzione sull’assistenza amministrativa in materia fiscale secondo le modifiche definite dal Protocollo di modifica alla Convenzione sull’assistenza amministrativa in materia fiscale («Convenzione»), o i territori compresi da questa Convenzione, o che hanno firmato o espresso la loro intenzione di firmare la Convenzione e riconosciuto che la Convenzione deve essere in vigore ed effettiva nei loro confronti prima che vi sia il primo scambio di informazioni relative a conti finanziari;
 
@@ -505,7 +505,7 @@ A. Una giurisdizione è tenuta ad adottare norme e procedure amministrative inte
 - 4. procedure amministrative intese a garantire che le Entità e i conti definiti nel diritto nazionale come Istituzioni finanziarie non tenute alla comunicazione e Conti esclusi continuino a presentare un rischio ridotto di essere utilizzati a fini di evasione fiscale; e
 - 5. efficaci disposizioni di attuazione per affrontare i casi di non conformità.
 
-Notifica della Svizzera del 4 maggio 2017 conformemente alla Sezione 7 (1) (d)**[^2]**
+Notifica della Svizzera del 4 maggio 2017 conformemente alla Sezione 7 (1) (d)[^2]
 
 Con la presente l’Autorità competente della Svizzera notifica al Segretariato dell’Organo di coordinamento che, conformemente alla legislazione sulla protezione dei dati della Svizzera, essa deve trasmettere le informazioni menzionate nella sezione 2 del presete Accordo alle seguenti condizioni:
 
@@ -523,7 +523,7 @@ Conservazione dei datiL’Autorità competente che riceve le informazioni provve
 
 DefinizioniAi fini della presente notifica:a) l’espressione *«dati personali»*comprende tutte le informazioni relative a una persona fisica identificata o identificabile; si considera identificabile la persona che può essere identificata, direttamente o indirettamente, in particolare mediante riferimento a un numero di identificazione o a uno o più elementi caratteristici della sua identità fisica, fisiologica, psichica, economica, culturale o sociale;b) l’espressione *«Autorità competente»* ha il significato definito e adottato nella Convenzione sulla reciproca assistenza amministrativa in materia fiscale, nella sua versione emendata;c) le espressioni *«Giurisdizione»* e *«Accordo effettivo»* hanno il significato definito nell’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari; ed) le Giurisdizioni il cui regime di protezione dei dati è stato giudicato adeguato dalla Svizzera o dalla Commissione europea possono essere consultate ai seguenti indirizzi:www.edoeb.admin.ch/datenschutz/00626/00753/index.html?lang=ithttps://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/fr/pid/71#adequacy_decision
 
-Campo d’applicazione il 1° gennaio 2022
+Campo d’applicazione il 1° gennaio 2023
 
 La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari verso gli Stati e i territori seguenti conformemente al paragrafo 2.1 della sezione 7 del presente Accordo:
 
@@ -555,55 +555,59 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Costa Rica[^28] | 1° gennaio 2018 |
 | Curaçao[^29] | 1° gennaio 2018 |
 | Dominica[^30] | 1° gennaio 2020 |
-| Emirati Arabi Uniti[^31] | 1° gennaio 2019* |
-| Faeröer, Isole[^32] | 1° gennaio 2018 |
-| Ghana[^33] | 1° gennaio 2020 |
-| Giappone[^34] | 1° gennaio 2017 |
-| Grenada[^35] | 1° gennaio 2019 |
-| Groenlandia[^36] | 1° gennaio 2018 |
-| Guernesey[^37] | 1° gennaio 2017 |
-| India[^38] | 1° gennaio 2018 |
-| Indonesia[^39] | 1° gennaio 2018 |
-| Islanda[^40] | 1° gennaio 2017 |
-| Isola di Man[^41] | 1° gennaio 2017 |
-| Israele[^42] | 1° gennaio 2019 |
-| Jersey[^43] | 1° gennaio 2017 |
-| Kazakistan[^44] | 1° gennaio 2022 |
-| Kuwait[^45] | 1° gennaio 2019* |
-| Libano[^46] | 1° gennaio 2020 |
-| Liechtenstein[^47] | 1° gennaio 2018 |
-| Macao[^48] | 1° gennaio 2020 |
-| Maldive[^49] | 1° gennaio 2022 |
-| Malaysia[^50] | 1° gennaio 2018 |
-| Marshall, Isole[^51] | 1° gennaio 2019* |
-| Maurizio[^52] | 1° gennaio 2018 |
-| Messico[^53] | 1° gennaio 2018 |
-| Monaco[^54] | 1° gennaio 2018 |
-| Montserrat[^55] | 1° gennaio 2018 |
-| Nauru[^56] | 1° gennaio 2019* |
-| Nigeria[^57] | 1° gennaio 2021 |
-| Norvegia[^58] | 1° gennaio 2017 |
-| Nuova Zelanda[^59] | 1° gennaio 2018 |
-| Oman[^60] | 1° gennaio 2022 |
-| Paesi Bassi: Comuni d’oltremare Bonaire, Saint’Eustachio e Saba[^61] | 1° gennaio 2019 |
-| Pakistan[^62] | 1° gennaio 2020 |
-| Panama[^63] | 1° gennaio 2019 |
-| Perù[^64] | 1° gennaio 2021 |
-| Qatar[^65] | 1° gennaio 2019* |
-| Russia[^66] | 1° gennaio 2018 |
-| Saint Kitts e Nevis[^67] | 1° gennaio 2018 |
-| Saint Vincent e Grenadine[^68] | 1° gennaio 2018 |
-| Samoa[^69] | 1° gennaio 2020 |
-| San Marino[^70] | 1° gennaio 2018 |
-| Santa Lucia[^71] | 1° gennaio 2018 |
-| Seicelle[^72] | 1° gennaio 2018 |
-| Sudafrica[^73] | 1° gennaio 2018 |
-| Turchia[^74] | 1° gennaio 2021 |
-| Turks e Caicos, Isole[^75] | 1° gennaio 2018* |
-| Uruguay[^76] | 1° gennaio 2018 |
-| Vanuatu[^77] | 1° gennaio 2020* |
-| Vergini Britanniche, Isole[^78] | 1° gennaio 2018* |
-| * Questo Stato applica sistematicamente lo scambio automatico di informazioni in modo non reciproco, sulla base di una notifica secondo la sez. 7 punto 1 lett. b dell’Acc. multilaterale. Questo significa che non riceve dati relativi a conti finanziari da parte della Svizzera, ma le trasmette tali informazioni. |  |
+| Ecuador[^31] | 1° gennaio 2023 |
+| Emirati Arabi Uniti[^32] | 1° gennaio 2019* |
+| Faeröer, Isole[^33] | 1° gennaio 2018 |
+| Ghana[^34] | 1° gennaio 2020 |
+| Giamaica[^35] | 1° gennaio 2023 |
+| Giappone[^36] | 1° gennaio 2017 |
+| Grenada[^37] | 1° gennaio 2019 |
+| Groenlandia[^38] | 1° gennaio 2018 |
+| Guernesey[^39] | 1° gennaio 2017 |
+| India[^40] | 1° gennaio 2018 |
+| Indonesia[^41] | 1° gennaio 2018 |
+| Islanda[^42] | 1° gennaio 2017 |
+| Isola di Man[^43] | 1° gennaio 2017 |
+| Israele[^44] | 1° gennaio 2019 |
+| Jersey[^45] | 1° gennaio 2017 |
+| Kazakistan[^46] | 1° gennaio 2022 |
+| Kuwait[^47] | 1° gennaio 2019* |
+| Libano[^48] | 1° gennaio 2020 |
+| Liechtenstein[^49] | 1° gennaio 2018 |
+| Macao[^50] | 1° gennaio 2020 |
+| Malaysia[^51] | 1° gennaio 2018 |
+| Maldive[^52] | 1° gennaio 2022 |
+| Marshall, Isole[^53] | 1° gennaio 2019* |
+| Maurizio[^54] | 1° gennaio 2018 |
+| Messico[^55] | 1° gennaio 2018 |
+| Monaco[^56] | 1° gennaio 2018 |
+| Montserrat[^57] | 1° gennaio 2018 |
+| Nauru[^58] | 1° gennaio 2019* |
+| Nigeria[^59] | 1° gennaio 2021 |
+| Norvegia[^60] | 1° gennaio 2017 |
+| Nuova Zelanda[^61] | 1° gennaio 2018 |
+| Nuova-Caledonia[^62] | 1° gennaio 2023* |
+| Oman[^63] | 1° gennaio 2022 |
+| Paesi Bassi: Comuni d’oltremare Bonaire, Saint’Eustachio e Saba[^64] | 1° gennaio 2019 |
+| Pakistan[^65] | 1° gennaio 2020 |
+| Panama[^66] | 1° gennaio 2019 |
+| Perù[^67] | 1° gennaio 2021 |
+| Qatar[^68] | 1° gennaio 2019* |
+| Russia[^69] | 1° gennaio 2018 |
+| Saint Kitts e Nevis[^70] | 1° gennaio 2018 |
+| Saint Vincent e Grenadine[^71] | 1° gennaio 2018 |
+| Samoa[^72] | 1° gennaio 2020 |
+| San Marino[^73] | 1° gennaio 2018 |
+| Santa Lucia[^74] | 1° gennaio 2018 |
+| Seicelle[^75] | 1° gennaio 2018 |
+| Sint Maarten[^76] | 1° gennaio 2023 |
+| Sudafrica[^77] | 1° gennaio 2018 |
+| Turchia[^78] | 1° gennaio 2021 |
+| Turks e Caicos, Isole[^79] | 1° gennaio 2018* |
+| Uruguay[^80] | 1° gennaio 2018 |
+| Vanuatu[^81] | 1° gennaio 2020* |
+| Vergini Britanniche, Isole[^82] | 1° gennaio 2018* |
+| * Questo Stato partner applica sistematicamente lo scambio automatico di informazioni in modo non reciproco, sulla base di una notifica secondo la Sez. 7 punto 1 lett. b dell’Acc. multilaterale. Questo significa che non riceve dati relativi a conti finanziari da parte della Svizzera, ma le trasmette tali informazioni. |  |
 
 [^1]: RU 2016 4717
 [^2]: RU 2017 3533. La presente notifica sostituisce la notifica (non pubblicata nella RU) del 21 dic. 2016 ed ha validità finché al Segretariato dell’Organo di coordinamento non ne venga notificata la modifica.
@@ -635,51 +639,55 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 [^28]: DF del 5 dic. 2017 (RU 2017 7701).
 [^29]: DF del 7 dic. 2017 (RU 2017 7703).
 [^30]: DF del 10 dic. 2019 (RU 2020 233).
-[^31]: DF del 5 dic. 2017 (RU 2017 7755).
-[^32]: DF del 7 dic. 2017 (RU 2017 7705).
-[^33]: DF del 10 dic. 2019 (RU 2020 235).
-[^34]: DF del 12 dic. 2016 (RU 2016 5317).
-[^35]: DF del 5 dic. 2017 (RU 2017 7707).
-[^36]: DF del 7 dic. 2017 (RU 2017 7709).
-[^37]: DF del 12 dic. 2016 (RU 2016 5311).
-[^38]: DF del 7 dic. 2017 (RU 2017 7711).
-[^39]: DF del 7 dic. 2017 (RU 2017 7713).
-[^40]: DF del 12 dic. 2016 (RU 2016 5315).
-[^41]: DF del 12 dic. 2016 (RU 2016 5313).
-[^42]: DF del 5 dic. 2017 (RU 2017 7715, 2019 87).
-[^43]: DF del 12 dic. 2016 (RU 2016 5319).
-[^44]: DF del 10 dic. 2019 (RU 2022 33).
-[^45]: DF del 13 dic. 2018 (RU 2019 97).
-[^46]: DF del 10 dic. 2019 (RU 2020 237).
-[^47]: DF del 7 dic. 2017 (RU 2017 7719).
-[^48]: DF del 10 dic. 2019 (RU 2020 239).
-[^49]: DF del 10 dic. 2019 (RU 2022 34).
-[^50]: DF del 7 dic. 2017 (RU 2017 7721).
-[^51]: DF del 5 dic. 2017 (RU 2017 7723).
-[^52]: DF del 5 dic. 2017 (RU 2017 7725).
-[^53]: DF del 7 dic. 2017 (RU 2017 7727).
-[^54]: DF del 7 dic. 2017 (RU 2017 7729).
-[^55]: DF del 7 dic. 2017 (RU 2017 7731).
-[^56]: DF del 13 dic. 2018 (RU 2019 99).
-[^57]: DF del 10 dic. 2019 (RU 2021 766).
-[^58]: DF del 12 dic. 2016 (RU 2016 5321).
-[^59]: DF del 7 dic. 2017 (RU 2017 7733).
-[^60]: DF del 10 dic. 2019 (RU 2022 35).
-[^61]: DF del 13 dic. 2018 (RU 2019 101).
-[^62]: DF del 10 dic. 2019 (RU 2020 241).
-[^63]: DF del 13 dic. 2018 (RU 2019 103).
-[^64]: DF del 10 dic. 2019 (RU 2021 767).
-[^65]: DF del 13 dic. 2018 (RU 2019 95).
-[^66]: DF del 7 dic. 2017 (RU 2017 7735).
-[^67]: DF del 7 dic. 2017 (RU 2017 7737).
-[^68]: DF del 7 dic. 2017 (RU 2017 7741).
-[^69]: DF del 10 dic. 2019 (RU 2020 243).
-[^70]: DF del 7 dic. 2017 (RU 2017 7743).
-[^71]: DF del 7 dic. 2017 (RU 2017 7739).
-[^72]: DF del 7 dic. 2017 (RU 2017 7747).
-[^73]: DF del 7 dic. 2017 (RU 2017 7749).
-[^74]: DF del 3 mar. 2020 (RU 2021 768).
-[^75]: DF del 7 dic. 2017 (RU 2017 7751).
-[^76]: DF del 7 dic. 2017 (RU 2017 7753).
-[^77]: DF del 10 dic. 2019 (RU 2020 245).
-[^78]: DF del 7 dic. 2017 (RU 2017 7691).
+[^31]: DF dell’8 dic. 2022 (RU 2023 103).
+[^32]: DF del 5 dic. 2017 (RU 2017 7755).
+[^33]: DF del 7 dic. 2017 (RU 2017 7705).
+[^34]: DF del 10 dic. 2019 (RU 2020 235).
+[^35]: DF dell’8 dic. 2022 (RU 2023 104).
+[^36]: DF del 12 dic. 2016 (RU 2016 5317).
+[^37]: DF del 5 dic. 2017 (RU 2017 7707).
+[^38]: DF del 7 dic. 2017 (RU 2017 7709).
+[^39]: DF del 12 dic. 2016 (RU 2016 5311).
+[^40]: DF del 7 dic. 2017 (RU 2017 7711).
+[^41]: DF del 7 dic. 2017 (RU 2017 7713).
+[^42]: DF del 12 dic. 2016 (RU 2016 5315).
+[^43]: DF del 12 dic. 2016 (RU 2016 5313).
+[^44]: DF del 5 dic. 2017 (RU 2017 7715, 2019 87).
+[^45]: DF del 12 dic. 2016 (RU 2016 5319).
+[^46]: DF del 10 dic. 2019 (RU 2022 33).
+[^47]: DF del 13 dic. 2018 (RU 2019 97).
+[^48]: DF del 10 dic. 2019 (RU 2020 237).
+[^49]: DF del 7 dic. 2017 (RU 2017 7719).
+[^50]: DF del 10 dic. 2019 (RU 2020 239).
+[^51]: DF del 7 dic. 2017 (RU 2017 7721).
+[^52]: DF del 10 dic. 2019 (RU 2022 34).
+[^53]: DF del 5 dic. 2017 (RU 2017 7723).
+[^54]: DF del 5 dic. 2017 (RU 2017 7725).
+[^55]: DF del 7 dic. 2017 (RU 2017 7727).
+[^56]: DF del 7 dic. 2017 (RU 2017 7729).
+[^57]: DF del 7 dic. 2017 (RU 2017 7731).
+[^58]: DF del 13 dic. 2018 (RU 2019 99).
+[^59]: DF del 10 dic. 2019 (RU 2021 766).
+[^60]: DF del 12 dic. 2016 (RU 2016 5321).
+[^61]: DF del 7 dic. 2017 (RU 2017 7733).
+[^62]: DF dell’8 dic. 2022 (RU 2023 105).
+[^63]: DF del 10 dic. 2019 (RU 2022 35).
+[^64]: DF del 13 dic. 2018 (RU 2019 101).
+[^65]: DF del 10 dic. 2019 (RU 2020 241).
+[^66]: DF del 13 dic. 2018 (RU 2019 103).
+[^67]: DF del 10 dic. 2019 (RU 2021 767).
+[^68]: DF del 13 dic. 2018 (RU 2019 95).
+[^69]: DF del 7 dic. 2017 (RU 2017 7735).
+[^70]: DF del 7 dic. 2017 (RU 2017 7737).
+[^71]: DF del 7 dic. 2017 (RU 2017 7741).
+[^72]: DF del 10 dic. 2019 (RU 2020 243).
+[^73]: DF del 7 dic. 2017 (RU 2017 7743).
+[^74]: DF del 7 dic. 2017 (RU 2017 7739).
+[^75]: DF del 7 dic. 2017 (RU 2017 7747).
+[^76]: DF del 10 dic. 2019 (RU 2023 106).
+[^77]: DF del 7 dic. 2017 (RU 2017 7749).
+[^78]: DF del 3 mar. 2020 (RU 2021 768).
+[^79]: DF del 7 dic. 2017 (RU 2017 7751).
+[^80]: DF del 7 dic. 2017 (RU 2017 7753).
+[^81]: DF del 10 dic. 2019 (RU 2020 245).
+[^82]: DF del 7 dic. 2017 (RU 2017 7691).
