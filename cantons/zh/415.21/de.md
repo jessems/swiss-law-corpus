@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.21"
 title: "Personalverordnung der Universität Zürich"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/415.21-111.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/415.21-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22762"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -124,7 +124,7 @@ Der Universitätsrat beschliesst über:
 
 Arbeitsverhältnisse von Förderungsprofessorinnen und -professoren sind befristet. Die Dauer der Anstellung richtet sich nach dem Förderungsprojekt.
 
-###### § 14[^5] e. Gastprofessorinnen und-professoren
+###### § 14[^5] e. Gastprofessorinnen und -professoren
 
 <sup>1</sup> Arbeitsverhältnisse von Gastprofessorinnen und -professoren dauern mindestens einen Monat und höchstens ein Jahr. In begründeten Fällen sind Verlängerungen möglich.
 
@@ -142,7 +142,17 @@ Arbeitsverhältnisse von Förderungsprofessorinnen und -professoren sind befrist
 
 <sup>5</sup> Die Fakultäten regeln die Einzelheiten, insbesondere bezüglich des Beschäftigungsgrades, unter Berücksichtigung der besonderen Verhältnisse in ihrem Bereich.
 
-###### § 16 g. Hilfsassistierende
+###### § 15a[^8] g. Ärztinnen und Ärzte
+
+<sup>1</sup> Arbeitsverhältnisse von Assistenzärztinnen und Assistenzärzten sind in der Regel auf höchstens sechs Jahre befristet. Sie können bis zu einer Gesamtdauer von neun Jahren verlängert werden. Die berufliche Weiterbildung und die wissenschaftliche Qualifikation sind angemessen zu berücksichtigen.
+
+<sup>2</sup> Arbeitsverhältnisse von Oberärztinnen und Oberärzten sind in der Regel auf höchstens drei Jahre befristet. Sie können bis zu einer Gesamtdauer von neun Jahren verlängert werden. Die berufliche und wissenschaftliche Situation ist angemessen zu berücksichtigen. Bei einer vorgängigen Anstellung gemäss Abs. 1 dürfen insgesamt 15 Jahre nicht überschritten werden.
+
+<sup>3</sup> Arbeitsverhältnisse von Assistenzärztinnen und Assistenzärzten sowie von Oberärztinnen und Oberärzten können auf begründeten Antrag über die in Abs. 1 und 2 festgelegte Gesamtdauer hinaus angemessen verlängert werden. § 15 Abs. 4 gilt sinngemäss.
+
+<sup>4</sup> Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte können mit Zustimmung der Dekanin oder des Dekans unbefristet angestellt werden, sofern sie hauptsächlich Dienstleistungsaufgaben erfüllen. Den Interessen des akademischen Nachwuchses und dessen Förderung ist angemessen Rechnung zu tragen.
+
+###### § 16 h. Hilfsassistierende
 
 Studierende, die Hilfsarbeiten für Professorinnen und Professoren, Institute oder Fakultäten ausführen, werden befristet angestellt.
 
@@ -208,7 +218,7 @@ Die Rektorin oder der Rektor wird in die Lohnklasse 29 eingereiht. Der Universit
 - b. die Dekaninnen und Dekane sowie die Prodekaninnen und Prodekane,
 - c. die Vorsteherinnen und Vorsteher von Instituten, Kliniken und weiteren Organisationseinheiten.
 
-<sup>4</sup> Für die Medizinische Fakultät bleibt die Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^8] vorbehalten.
+<sup>4</sup> Für die Medizinische Fakultät bleibt die Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^9] vorbehalten.
 
 ###### § 24[^5] Externe Lehrpersonen
 
@@ -253,21 +263,21 @@ Hilfsassistierende werden in Lohnklasse 10 eingereiht. Verfügen sie über einen
 
 <sup>2</sup> Die Einreihung der Rektorin oder des Rektors sowie der Verwaltungsdirektorinnen und -direktoren erfolgt durch den Universitätsrat.[^5]
 
-###### § 32a[^9] Pikettdienst
+###### § 32a[^10] Pikettdienst
 
-<sup>1</sup> Der Universitätsrat regelt die Entschädigung für die Leistung von Pikettdienst. Die Ansätze können von den Vorgaben nach § 133 Abs. 3 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^10] abweichen.
+<sup>1</sup> Der Universitätsrat regelt die Entschädigung für die Leistung von Pikettdienst. Die Ansätze können von den Vorgaben nach § 133 Abs. 3 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^11] abweichen.
 
 <sup>2</sup> Die Universitätsleitung legt fest, wer innerhalb der Universität befugt ist, Pikettdienst im Sinne von § 133 Abs. 2 VVO anzuordnen.
 
 ## B. Übrige Rechte und Pflichten des Universitätspersonals
 
-###### § 32b[^11] Sorgfältige Mittelverwendung
+###### § 32b[^12] Sorgfältige Mittelverwendung
 
 Die Angestellten sind für die sorgfältige Verwendung der ihnen zugeteilten Mittel verantwortlich.
 
 ###### § 33[^5] Zeitbuchhaltung
 
-<sup>1</sup> Professorinnen und Professoren sowie Angehörige des Mittelbaus sind nicht zur Führung einer persönlichen Zeitbuchhaltung gemäss § 129 Abs. 1 VVO[^10] verpflichtet.
+<sup>1</sup> Professorinnen und Professoren sowie Angehörige des Mittelbaus sind nicht zur Führung einer persönlichen Zeitbuchhaltung gemäss § 129 Abs. 1 VVO[^11] verpflichtet.
 
 <sup>2</sup> Sie haben nur dann Anspruch auf nicht bezogene Ferienguthaben oder Kompensation eines positiven Arbeitszeitsaldos, wenn sie eine persönliche Zeitbuchhaltung führen.
 
@@ -279,7 +289,7 @@ Die Angestellten sind für die sorgfältige Verwendung der ihnen zugeteilten Mit
 
 <sup>3</sup> Die Fakultäten bestimmen das für die Koordination der Rahmenpflichtenhefte verantwortliche Organ.
 
-§§ 35 und 36.[^12]
+§§ 35 und 36.[^13]
 
 ###### § 37[^5] c. Vernehmlassungen
 
@@ -293,7 +303,7 @@ Den Standesorganisationen, der Personalkommission und den universitären Persona
 
 <sup>3</sup> Die Beurteilung der Professorinnen und Professoren richtet sich nach § 50.
 
-###### § 38a[^11] Privatrechtliche Wiederanstellung nach Erreichen der Altersgrenze
+###### § 38a[^12] Privatrechtliche Wiederanstellung nach Erreichen der Altersgrenze
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter können nach Erreichen der Altersgrenze gemäss § 24 c Abs. 1 PG in Ausnahmefällen befristet wiederangestellt werden. Es besteht kein Anspruch auf Wiederanstellung.
 
@@ -395,7 +405,7 @@ Lehrveranstaltungen im Rahmen von Weiterbildungsangeboten der Universität werde
 
 Der Altersrücktritt von Professorinnen und Professoren richtet sich nach § 24 c Abs. 1 PG.
 
-###### § 51a[^11] b. Privatrechtliche Wiederanstellung nach Erreichen der Altersgrenze
+###### § 51a[^12] b. Privatrechtliche Wiederanstellung nach Erreichen der Altersgrenze
 
 <sup>1</sup> Die Universitätsleitung kann Professorinnen und Professoren nach Erreichen der Altersgrenze gemäss § 24 c Abs. 1 PG in Ausnahmefällen befristet wiederanstellen. Die Wiederanstellung erfolgt durch privatrechtlichen Arbeitsvertrag. Sie begründet ein neues Arbeitsverhältnis.
 
@@ -517,7 +527,7 @@ Die Universitätsleitung kann die Bewilligung entziehen, wenn die Voraussetzunge
 
 <sup>2</sup> Leitenden Ärztinnen und Leitenden Ärzten, Oberärztinnen und Oberärzten, Oberassistentinnen und Oberassistenten kann die Bewilligung erteilt werden, wenn sie im Besitz eines schweizerisch anerkannten Zahnarztdiploms sind.
 
-<sup>3</sup> Im Übrigen gilt die Verordnung über das Zentrum für Zahnmedizin der Universität Zürich vom 28. Juni 2010[^13].
+<sup>3</sup> Im Übrigen gilt die Verordnung über das Zentrum für Zahnmedizin der Universität Zürich vom 28. Juni 2010[^14].
 
 ## D. Erfindungen
 
@@ -608,7 +618,7 @@ Die Personalkommission setzt sich zusammen aus:
 
 <sup>1</sup> Die Wahl der Vertretung der Professorinnen und Professoren gemäss § 73 lit. a erfolgt durch die Angehörigen der Professorenschaft im Senat.
 
-<sup>2</sup> Die Wahl der Vertretung der Stände gemäss § 73 lit. b richtet sich nach dem Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich (Wahlreglement) vom 3. Dezember 2019[^14].
+<sup>2</sup> Die Wahl der Vertretung der Stände gemäss § 73 lit. b richtet sich nach dem Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich (Wahlreglement) vom 3. Dezember 2019[^15].
 
 <sup>3</sup> Die Vertreterinnen und Vertreter gemäss § 73 lit. c und d werden durch die Leitung ihrer Einheiten ernannt.
 
@@ -616,11 +626,11 @@ Die Personalkommission setzt sich zusammen aus:
 
 <sup>5</sup> Die Amtsdauer beträgt zwei Jahre. Wiederwahl ist zulässig.
 
-###### § 74a[^11] d. Vorsitz
+###### § 74a[^12] d. Vorsitz
 
 Die Vertreterin oder der Vertreter der Professorenschaft hat den Vorsitz.
 
-###### § 74b[^11] e. Geschäftsordnung
+###### § 74b[^12] e. Geschäftsordnung
 
 Die Universitätsleitung erlässt eine Geschäftsordnung.
 
@@ -636,7 +646,7 @@ Die Universitätsleitung erlässt eine Geschäftsordnung.
 
 Die Beratungs- und Schlichtungsstelle wird von Fachpersonen aus den Bereichen Psychologie und Recht geführt.
 
-###### § 76a[^11] c. Aufgaben
+###### § 76a[^12] c. Aufgaben
 
 <sup>1</sup> Die Fachpersonen haben insbesondere folgende Aufgaben:
 
@@ -655,7 +665,7 @@ Die Beratungs- und Schlichtungsstelle wird von Fachpersonen aus den Bereichen Ps
 
 Die Fachpersonen unterliegen dem Amtsgeheimnis. Vorbehalten bleiben berufliche Schweigepflichten.
 
-###### § 77a[^11] e. Geschäftsordnung
+###### § 77a[^12] e. Geschäftsordnung
 
 Die Universitätsleitung erlässt eine Geschäftsordnung.
 
@@ -682,11 +692,13 @@ Hilfsassistierende, die im Zeitpunkt des Inkrafttretens dieser Verordnung in die
 [^5]: Fassung gemäss URB vom 24. August 2020 (OS 75, 581; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
 [^6]: Fassung gemäss URB vom 29. August 2016 (OS 72, 2; ABl 2016-09-16). In Kraft seit 1. August 2017.
 [^7]: LS 177.10.
-[^8]: LS 415.16.
-[^9]: Eingefügt durch URB vom 29. August 2016 (OS 72, 2; ABl 2016-09-16). In Kraft seit 1. August 2017.
-[^10]: LS 177.111.
-[^11]: Eingefügt durch URB vom 24. August 2020 (OS 75, 581; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
-[^12]: Aufgehoben durch URB vom 24. August 2020 (OS 75, 581; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
-[^13]: LS 415.437.
-[^14]: LS 415.111.2.
-[^15]: LS 415.211.
+[^8]: Eingefügt durch URB vom 9. Juni 2022 (OS 77, 523; ABl 2022-06-17). In Kraft seit 1. Januar 2023.
+[^9]: LS 415.16.
+[^10]: Eingefügt durch URB vom 29. August 2016 (OS 72, 2; ABl 2016-09-16). In Kraft seit 1. August 2017.
+[^11]: LS 177.111.
+[^12]: Eingefügt durch URB vom 24. August 2020 (OS 75, 581; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
+[^13]: Aufgehoben durch URB vom 24. August 2020 (OS 75, 581; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
+[^14]: LS 415.437.
+[^15]: LS 415.111.2.
+[^16]: LS 415.211.
+[^17]: Fassung gemäss URB vom 9. Juni 2022 (OS 77, 523; ABl 2022-06-17). In Kraft seit 1. Januar 2023.
