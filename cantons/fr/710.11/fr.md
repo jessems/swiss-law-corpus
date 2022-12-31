@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/7342/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/7694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur l'aménagement du territoire et les constr
 
 (ReLATeC)
 
-du 01.12.2009 (version entrée en vigueur le 01.02.2022)
+du 01.12.2009 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -243,7 +243,8 @@ Arrête:
 
 <sup>2</sup> Le concept de stationnement est un élément du plan directeur communal. Il doit obligatoirement faire partie de ce plan lorsque la commune:
 
-- a) est comprise dans le périmètre d'un plan régional des transports au sens de la loi sur les transports ou du plan de mesures au sens de la loi fédérale sur la protection de l'environnement, ou
+- a) fait partie d'une agglomération, ou
+- a)<sup>bis</sup> du plan de mesures au sens de la loi fédérale sur la protection de l'environnement, ou
 - b) a un minimum de 5000 habitants ou habitantes, ou
 - c) fait partie d'un pôle touristique d'importance cantonale.
 
@@ -641,7 +642,7 @@ Arrête:
 
 ###### Art. 59 Talus
 
-<sup>1</sup> Les talus ne peuvent pas dépasser une ligne correspondant à un rapport de 2: 3 (2 = hauteur, 3 = longueur) et tirée depuis la bordure de la propriété à partir soit du terrain naturel, soit du sommet du mur de soutènement pour les talus montants, ou du pied de ce mur pour les talus descendants (annexe 2, figures 1 à 3). Les dispositions de la législation sur les routes relatives aux fonds voisins sont réservées.
+<sup>1</sup> Les talus ne peuvent pas dépasser une ligne correspondant à un rapport de 2: 3 (2 = hauteur, 3 = longueur) et tirée depuis la bordure de la propriété à partir soit du terrain naturel, soit du sommet du mur de soutènement pour les talus montants, ou du pied de ce mur pour les talus descendants (annexe 2, figures 1 à 3). Les dispositions de la législation sur la mobilité relatives aux fonds voisins sont réservées.
 
 <sup>2</sup> Les particuliers peuvent convenir de déroger par écrit à cette prescription, moyennant la mise en œuvre de mesures constructives assurant la stabilité du talus.
 
@@ -649,7 +650,7 @@ Arrête:
 
 <sup>1</sup> La hauteur des murs de soutènement ou de clôture ne peut pas dépasser 1,20 m dans l'alignement des bornes (annexe 2, figures 2 et 3). Si un mur dépasse cette valeur, il doit être reculé d'autant. La hauteur du mur se calcule à partir du niveau du terrain naturel en limite de propriété.
 
-<sup>2</sup> Les dispositions de la loi sur les routes relatives aux fonds voisins sont réservées.
+<sup>2</sup> Les dispositions de la loi sur la mobilité relatives aux fonds voisins sont réservées.
 
 ###### Art. 61 Accès des véhicules
 
@@ -863,7 +864,7 @@ Arrête:
 - c) les changements d'affectation de locaux et les modifications d'installations susceptibles de porter atteinte à l'environnement, notamment les nouvelles installations au sens de l'article 2 al. 4 let. a de l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair), les installations notablement modifiées au sens de l'article 8 al. 2 et 3 de l'ordonnance fédérale du 15 décembre 1986 sur la protection contre le bruit (OPB), les installations modifiées au sens de l'article 9 de l'ordonnance fédérale du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI), les installations soumises à l'étude d'impact sur l'environnement au sens de l'article 10a de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE) ainsi que les installations susceptibles de porter atteinte aux eaux;
 - d) les installations de chauffage et/ou d'eau chaude sanitaire et les équipements qui leur sont liés, sous réserve de l'article 85 al. 1 let. d;
 - e) …
-- f) les ouvrages de génie civil tels que remblais, déblais, murs de soutènement d'une hauteur de plus de 1,20 m par rapport au terrain naturel, murs et parois paraphones, conduites, canalisations, captages d'eau, aménagements de cours d'eau, ainsi que les accès à une route publique, les aménagements sommaires de routes communales, les routes et les ponts qui ne sont pas régis par la loi sur les routes;
+- f) les ouvrages de génie civil tels que remblais, déblais, murs de soutènement d'une hauteur de plus de 1,20 m par rapport au terrain naturel, murs et parois paraphones, conduites, canalisations, captages d'eau, aménagements de cours d'eau, ainsi que les accès à une route publique;
 - g) l'exploitation de gravières, de décharges et de carrières ainsi que toutes les installations liées à ces exploitations;
 - g<sup>bis</sup>) l'extraction de matériaux du domaine public des eaux soumise à notice d'impact (art. 58 RCEaux);
 - h) les aménagements et installations destinés aux sports ou aux loisirs tels que places de sport, patinoires, ports, piscines publiques et plages, stands et installations de tir, pistes de motocross, karting, pistes de modèles réduits, installations de fabrication de neige artificielle, aménagements de camping-caravaning;
@@ -899,11 +900,11 @@ Arrête:
 - a) les réclames (loi du 6 novembre 1986 sur les réclames);
 - b) les installations de ventilation, de climatisation et de chauffage en plein air, et le chauffage des piscines (loi du 9 juin 2000 sur l'énergie);
 - c) les conduites servant au transport par conduites de combustibles ou carburants liquides ou gazeux non soumis à concession fédérale (arrêté du 5 juin 1979);
-- d) les téléphériques servant au transport de personnes sans concession fédérale et les téléskis (arrêté du 9 décembre 1980);
+- d) les téléphériques servant au transport de personnes sans concession fédérale et les téléskis (loi sur la mobilité du 5 novembre 2021);
 - e) les ascenseurs, les monte-charge et les escaliers mécaniques (règlement du 28 décembre 1965 sur la police du feu et la protection contre les éléments naturels);
 - f) les travaux d'améliorations foncières (loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles et son règlement d'exécution; loi du 30 mai 1990 sur les améliorations foncières).
 
-###### Art. 87 Dispense de permis (art. 135 al. 3 LATeC)
+###### Art. 87 Dispense de permis (art. 135 al. 3 LATeC) – En général
 
 <sup>1</sup> Ne sont pas soumis à permis de construire:
 
@@ -919,6 +920,16 @@ Arrête:
 <sup>3</sup> Les installations solaires dispensées de permis au sens du droit fédéral doivent être annoncées à la commune trente jours avant le début des travaux. Les plans et documents qui doivent être joints à l'annonce sont définis dans les directives édictées par la Direction (art. 89 al. 2).
 
 <sup>4</sup> Les changements d'utilisation au sens de la législation fédérale sur les résidences secondaires (art. 7 ORSec) doivent être annoncés au préfet, par écrit, dans un délai de trente jours dès l'emménagement. Le préfet avise d'office le Registre foncier des changements d'utilisation afin que celui-ci procède à l'adaptation nécessaire des mentions.
+
+###### Art. 87a Dispense de permis (art. 135 al. 3 LATeC) – Téléphonie mobile
+
+<sup>1</sup> Les modifications mineures sur les stations émettrices pour téléphonie mobile ne sont pas soumises à permis de construire.
+
+<sup>2</sup> Sont qualifiées de mineures les modifications qui n'aboutissent pas à une augmentation significative des immissions auprès des lieux à utilisation sensible au sens de la législation fédérale sur la protection contre le rayonnement non ionisant.
+
+<sup>3</sup> Les modifications mineures au sens des alinéas 1 et 2 doivent être annoncées au Service de l'environnement. La modification mineure ne peut être réalisée qu'après l'obtention de l'accord de ce Service, qui doit intervenir au maximum trente jours après le dépôt de l'annonce.
+
+<sup>4</sup> Les modifications mineures ainsi que les plans et les documents qui doivent être joints à l'annonce sont définis dans une directive édictée par la Direction.
 
 ### 3.2.2 Procédure de permis de construire (art. 137, 140, 144 et 147 à 149 LATeC)
 
@@ -1193,9 +1204,9 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Schémas relatifs à l&amp;#39;ordre contigu (art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/3999)
-- [Annexe 2: Schémas relatifs aux talus et aux murs (art. 59 et 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/4001)
-- [Annexe 3: Schémas relatifs aux distances réduites (art. 82 al. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/4003)
+- [Annexe 1: Schémas relatifs à l&amp;#39;ordre contigu (art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/5121)
+- [Annexe 2: Schémas relatifs aux talus et aux murs (art. 59 et 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/5123)
+- [Annexe 3: Schémas relatifs aux distances réduites (art. 82 al. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/5125)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -1254,6 +1265,14 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | 05.11.2019 | Art. 84 al. 1, d) | modifié | 01.01.2020 | 2019_095 |
 | 05.11.2019 | Art. 85 al. 1, d) | modifié | 01.01.2020 | 2019_095 |
 | 18.03.2022 | Art. 1 al. 3 | modifié | 01.02.2022 | 2022_032 |
+| 12.12.2022 | Art. 87 | titre modifié | 01.01.2023 | 2022_129 |
+| 12.12.2022 | Art. 87a | introduit | 01.01.2023 | 2022_129 |
+| 20.12.2022 | Art. 24 al. 2, a) | modifié | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 24 al. 2, a)<sup>bis</sup> | introduit | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 59 al. 1 | modifié | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 60 al. 2 | modifié | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 84 al. 1, f) | modifié | 01.01.2023 | 2022_147 |
+| 20.12.2022 | Art. 86 al. 1, d) | modifié | 01.01.2023 | 2022_147 |
 
 # Tableau des modifications – Par article
 
@@ -1265,6 +1284,8 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | Art. 3 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 6 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 14a | introduit | 04.12.2018 | 01.01.2019 | 2018_113 |
+| Art. 24 al. 2, a) | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
+| Art. 24 al. 2, a)<sup>bis</sup> | introduit | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 25 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 27a | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 36 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
@@ -1283,7 +1304,9 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | Art. 53 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 56 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 59 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 59 al. 1 | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 60 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 60 al. 2 | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 63 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 68 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 72 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
@@ -1299,13 +1322,17 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | Art. 84 | modifié | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 84 | modifié | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 84 al. 1, d) | modifié | 05.11.2019 | 01.01.2020 | 2019_095 |
+| Art. 84 al. 1, f) | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 85 | modifié | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 85 | modifié | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 85 | modifié | 27.06.2017 | 01.09.2017 | 2017_060 |
 | Art. 85 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 85 al. 1, d) | modifié | 05.11.2019 | 01.01.2020 | 2019_095 |
+| Art. 86 al. 1, d) | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 87 | modifié | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 87 | modifié | 27.06.2017 | 01.09.2017 | 2017_060 |
+| Art. 87 | titre modifié | 12.12.2022 | 01.01.2023 | 2022_129 |
+| Art. 87a | introduit | 12.12.2022 | 01.01.2023 | 2022_129 |
 | Art. 88 | modifié | 19.06.2017 | 01.07.2017 | 2017_054 |
 | Art. 89 | modifié | 19.06.2017 | 01.07.2017 | 2017_054 |
 | Art. 89a | introduit | 19.06.2017 | 01.07.2017 | 2017_054 |
