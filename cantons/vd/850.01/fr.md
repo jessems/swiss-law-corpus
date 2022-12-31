@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2022-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c535721f-368a-41e7-87bb-c00bc2e2b583/html"
+version: "2023-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4b851353-8d3c-4644-803c-f397781af836/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "portal-html"
 ---
@@ -246,6 +246,7 @@ décrète
   - 2. des diverses dépenses visées à l'article 15, alinéa 1, lettres g et h, dans sa teneur en vigueur jusqu'au 31 décembre 2020 ;
   - 3. en dérogation à l'article 15, alinéa 1, lettre e, de la totalité de la subvention à l'association Appartenances.
 - b. le financement complet par l'Etat des charges de fonctionnement des agences d'assurances sociales, dans la mesure où ces charges se rapportent à l'exécution des missions sociales cantonales (hors activités spécifiquement communales) ;
+- c. les effets pour les communes de la révision du mode de calcul des coûts pour l'exercice des missions générales de police, conformément à l'article 45, alinéa 1<sup>er</sup> de la loi sur l'organisation policière vaudoise.
 
 <sup>3</sup> Compte tenu de ces diverses mesures, la participation des communes à la cohésion sociale au sens des articles 17 et 17a de la présente loi sera réduite de manière à ce que le rééquilibrage global atteigne le montant mentionné à l'alinéa 1<sup>er</sup>.
 
@@ -292,14 +293,14 @@ décrète
 [^15]: Historique: Modif. 11 du 14.03.2017 (Modification Al. 2,4,5,6; entrée en vigueur au 01.07.2017; Introduction Al. 4bis, 4ter; entrée en vigueur au 01.07.2017)
 [^16]: Historique: Modif. 12 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
 [^17]: Historique: Modif. 11 du 14.03.2017 (Modification Al. 1,2; entrée en vigueur au 01.07.2017; Introduction Al. 1bis; entrée en vigueur au 01.07.2017)
-[^18]: Historique: Modif. 13 du 08.12.2020 (Modification Al. 1, b; entrée en vigueur au 01.01.2021; Introduction Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021) / Modif. 13 du 08.12.2020 (Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023)
-[^19]: Historique: Modif. 4 du 21.02.2006 (Modification Al. 1j; entrée en vigueur au 01.09.2006) / Modif. 6 du 02.06.2009 (Modification Al. 1 i; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Abrogation Al. 1 i,j; entrée en vigueur au 01.01.2011) / Modif. 13 du 08.12.2020 (Abrogation Al. 1, g,h,k; entrée en vigueur au 01.01.2022) / Modif. 13 du 08.12.2020 (Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023)
+[^18]: Historique: Modif. 13 du 08.12.2020 (Modification Al. 1, b; entrée en vigueur au 01.01.2021; Introduction Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021)
+[^19]: Historique: Modif. 4 du 21.02.2006 (Modification Al. 1j; entrée en vigueur au 01.09.2006) / Modif. 6 du 02.06.2009 (Modification Al. 1 i; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Abrogation Al. 1 i,j; entrée en vigueur au 01.01.2011) / Modif. 13 du 08.12.2020 (Abrogation Al. 1, g,h,k; entrée en vigueur au 01.01.2022)
 [^20]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
 [^21]: Historique: Modif. 6 du 02.06.2009 (Modification Al. 2 c; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Modification Al. 2 c; entrée en vigueur au 01.01.2011)
-[^22]: Historique: Modif. 13 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021) / Modif. 13 du 08.12.2020 (Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023)
-[^23]: Historique: Modif. 6 du 02.06.2009 (Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 10 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Al. 2-5; entrée en vigueur au 01.01.2014) / Modif. 13 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 2-5; entrée en vigueur au 01.01.2021) / Modif. 13 du 08.12.2020 (Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025)
-[^24]: Historique: Modif. 13 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021) / Modif. 13 du 08.12.2020 (Introduction Al. 2, c; entrée en vigueur au 01.01.2023) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Abrogation Al. 2, c; entrée en vigueur au 01.01.2025; Introduction Al. 2, d; entrée en vigueur au 01.01.2025)
+[^22]: Historique: Modif. 13 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
+[^23]: Historique: Modif. 6 du 02.06.2009 (Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 10 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Al. 2-5; entrée en vigueur au 01.01.2014) / Modif. 13 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 2-5; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025)
+[^24]: Historique: Modif. 13 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Abrogation Al. 2, c; entrée en vigueur au 01.01.2025; Introduction Al. 2, d; entrée en vigueur au 01.01.2025)
 [^25]: Historique: Modif. 2 du 28.06.2005 (Modification Art. 18; entrée en vigueur au 01.01.2006) / Modif. 7 du 15.06.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
 [^26]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
 [^27]: Historique: Modif. 1 du 24.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.01.2006)
-[^28]: Historique: Modif. 13 du 08.12.2020 (Introduction Art. 19a; entrée en vigueur au 01.01.2021) / Modif. 13 du 08.12.2020 (Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Abrogation tArt; entrée en vigueur au 01.01.2025; Abrogation Al. 1-4; entrée en vigueur au 01.01.2025)
+[^28]: Historique: Modif. 13 du 08.12.2020 (Introduction Art. 19a; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Abrogation tArt; entrée en vigueur au 01.01.2025; Abrogation Al. 1-4; entrée en vigueur au 01.01.2025)
