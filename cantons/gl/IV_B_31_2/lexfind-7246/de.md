@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/194041/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/243260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7246"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ IV B/31/2
 Verordnung über den Vollzug der Gesetzgebung zur
 Volksschule *
 (Volksschulvollzugsverordnung, VSVV)
-Vom 9. Februar 2010 (Stand 1. August 2017)
+Vom 9. Februar 2010 (Stand 1. Januar 2023)
 
 Der Regierungsrat,
 gestützt auf die Artikel 49 Absatz 2, 50 Absatz 2, 51 Absatz 2, 54 Absatz 4,
@@ -183,71 +183,12 @@ Der besondere Förderbedarf und die Zweckmässigkeit der angeordneten
 Massnahmen sind im Rahmen von Standortgesprächen periodisch zu überprüfen und der Schulleitung entsprechend Antrag zu stellen.
 1
 
-3. Tagesstrukturen und Betreuung vorschulpflichtiger Kinder *
-Art. 13
+3. … *
+Art. 13–15 *
 
-Trägerschaft
+…
 
-Die Gemeinden können Angebote für Tagesstrukturen selber führen oder
-Dritte damit beauftragen.
-1
-
-Art. 14 *
-
-……
 3
-
-IV B/31/2
-Art. 14a * Betriebsbewilligung, Zuständigkeit
-Die Ausrichtung von Beiträgen nach Artikel 22 der Volksschulverordnung
-an Einrichtungen, die tagsüber vorschul- und schulpflichtige Kinder betreuen, setzt die Erteilung einer Betriebsbewilligung voraus.
-2
-Die Voraussetzungen für die Erteilung einer Betriebsbewilligung richten
-sich nach den Bestimmungen der eidgenössischen Pflegekinderverordnung.
-3
-Gesuche sind bei der Fachstelle Familie einzureichen.
-4
-Das Departement Bildung und Kultur entscheidet auf Antrag der Fachstelle.
-1
-
-Art. 14b * Aufsicht
-Die Fachstelle übt die Aufsicht über die Einrichtungen aus.
-Stellt sie Mängel fest, beantragt sie beim Departement die notwendigen
-Massnahmen.
-1
-2
-
-Art. 14c * Bekanntmachung
-Die Fachstelle führt ein kantonales Verzeichnis über die Angebote im Familienbereich.
-2
-Das Verzeichnis enthält sämtliche Betriebsbewilligungen und ist öffentlich
-zugänglich.
-1
-
-Art. 14d * Sozialtarif
-Bemessungsbasis für die Abstufung des Sozialtarifes gemäss Artikel 22
-Absatz 3 der Volksschulverordnung bildet das anrechenbare Einkommen,
-welches der Summe des steuerbaren Einkommens zuzüglich zehn Prozent des steuerbaren Vermögens der Erziehungsberechtigten entspricht.
-2
-Bis zu einem anrechenbaren jährlichen Einkommen von 30'000 Franken
-wird eine volle Pauschale ausgerichtet.
-3
-Bei einem anrechenbaren jährlichen Einkommen von mehr als 30'000 Franken wird die Pauschale pro 10'000 Franken um jeweils zehn Prozent gekürzt.
-4
-Übertrifft das Einkommen 90'000 Franken, wird keine Pauschale mehr ausgerichtet.
-1
-
-Art. 15
-
-Benutzungsordnung
-
-Die Gemeinden erlassen für ihre Tagesstrukturen gemäss Artikel 54 Absatz
-2 des Bildungsgesetzes eine Benutzungsordnung. *
-2
-Die Benutzungsordnung regelt insbesondere den Umfang, die Betriebszeiten sowie den Benutzungstarif des Angebots. *
-1
-
-4
 
 IV B/31/2
 4. Absenzen, Dispensation und Urlaub der Lernenden
@@ -277,7 +218,7 @@ Art. 18
 
 Bewilligung von Dispensation und Urlaub
 
-Gesuche um Dispensation vom Unterricht und um Urlaub sind zu bewilli gen, wenn dafür achtenswerte Gründe vorliegen.
+Gesuche um Dispensation vom Unterricht und um Urlaub sind zu bewilligen, wenn dafür achtenswerte Gründe vorliegen.
 2
 Achtenswerte Gründe liegen namentlich vor bei wichtigen Familienereignissen, hohen religiösen Feiertagen, Berufswahlpraktika sowie bei kulturellen und sportlichen Tätigkeiten.
 1
@@ -306,7 +247,7 @@ Mitglieder der Schulleitungen der Volksschulen sollen über eine spezifische, an
 Eine Mehrheit der Mitglieder verfügt über eine Lehrbefähigung.
 1
 
-5
+4
 
 IV B/31/2
 Art. 21
@@ -364,7 +305,7 @@ Reglement vom 20. März 1990 über die Berechnung des beitragsberechtigten Schul
 von Ausgleichsbeiträgen.
 1
 
-6
+5
 
 IV B/31/2
 Art. 24
@@ -381,8 +322,7 @@ A-1 Anhang: Aufteilung des Halbklassenunterrichts (Art. 2 Abs. 2)
 Art. A1-1 Aufteilung des Halbklassenunterrichts (Art. 2 Abs. 2)
 1
 
-Lektionen gesamt ganze Klasse Halbklasse to- TTG1) * MGS2) * weitere
-tal
+Klasse Lektionen gesamt ganze Klasse Halbklasse total TTG3) * MGS4) * weitere
 1. Klasse 24 *
 14 *
 10 *
@@ -415,15 +355,14 @@ tal
 4
 2
 2
-Klasse
 
-1)
-2)
+3)
+4)
+
+6
 
 Textiles und Technisches Gestalten.
 Musikalische Grundschulung.
-
-7
 
 IV B/31/2
 
@@ -764,6 +703,119 @@ SBE 2015 50
 
 01.08.2017
 
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+umbenannt
+
+SBE 2015 50
+
+7
+
+IV B/31/2
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+umbenannt
+
+SBE 2015 50
+
+10.11.2015
+
+01.08.2017
+
 Art. A1-1 Abs. 1, Tabelle, "MGS"
 
 umbenannt
@@ -791,20 +843,6 @@ geändert
 SBE 2015 50
 
 samt"
-
-8
-
-IV B/31/2
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
 10.11.2015
 
 01.08.2017
@@ -830,113 +868,83 @@ tal"
 
 01.08.2017
 
-Art. A1-1 Abs. 1, Tabelle, "TTG"
-
-umbenannt
-
-SBE 2015 50
-
-10.11.2015
-
-01.08.2017
-
-Art. A1-1 Abs. 1, Tabelle, "MGS"
-
-umbenannt
-
-SBE 2015 50
-
-10.11.2015
-
-01.08.2017
-
 Art. A1-1 Abs. 1, Tabelle, "2. Klasse" / "weitere"
 
 geändert
 
 SBE 2015 50
 
-10.11.2015
+13.12.2022
 
-01.08.2017
+01.01.2023
 
-Art. A1-1 Abs. 1, Tabelle, "TTG"
+Titel 3.
 
-umbenannt
+aufgehoben
 
-SBE 2015 50
+SBE 2022 63
 
-10.11.2015
+13.12.2022
 
-01.08.2017
+01.01.2023
 
-Art. A1-1 Abs. 1, Tabelle, "MGS"
+Art. 13
 
-umbenannt
+aufgehoben
 
-SBE 2015 50
+SBE 2022 63
 
-10.11.2015
+13.12.2022
 
-01.08.2017
+01.01.2023
 
-Art. A1-1 Abs. 1, Tabelle, "TTG"
+Art. 14a
 
-umbenannt
+aufgehoben
 
-SBE 2015 50
+SBE 2022 63
 
-10.11.2015
+13.12.2022
 
-01.08.2017
+01.01.2023
 
-Art. A1-1 Abs. 1, Tabelle, "MGS"
+Art. 14b
 
-umbenannt
+aufgehoben
 
-SBE 2015 50
+SBE 2022 63
 
-10.11.2015
+13.12.2022
 
-01.08.2017
+01.01.2023
 
-Art. A1-1 Abs. 1, Tabelle, "TTG"
+Art. 14c
 
-umbenannt
+aufgehoben
 
-SBE 2015 50
+SBE 2022 63
 
-10.11.2015
+13.12.2022
 
-01.08.2017
+01.01.2023
 
-Art. A1-1 Abs. 1, Tabelle, "MGS"
+Art. 14d
 
-umbenannt
+aufgehoben
 
-SBE 2015 50
+SBE 2022 63
 
-10.11.2015
+13.12.2022
 
-01.08.2017
+01.01.2023
 
-Art. A1-1 Abs. 1, Tabelle, "TTG"
+Art. 15
 
-umbenannt
+aufgehoben
 
-SBE 2015 50
+SBE 2022 63
 
-10.11.2015
-
-01.08.2017
-
-Art. A1-1 Abs. 1, Tabelle, "MGS"
-
-umbenannt
-
-SBE 2015 50
-
-9
+8
 
 IV B/31/2
 
@@ -1161,6 +1169,26 @@ geändert
 
 SBE 2015 25
 
+Titel 3.
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 63
+
+Art. 13
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 63
+
 Art. 14
 
 02.07.2015
@@ -1181,6 +1209,16 @@ eingefügt
 
 SBE 2015 25
 
+Art. 14a
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 63
+
 Art. 14b
 
 02.07.2015
@@ -1190,6 +1228,16 @@ Art. 14b
 eingefügt
 
 SBE 2015 25
+
+Art. 14b
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 63
 
 Art. 14c
 
@@ -1201,6 +1249,16 @@ eingefügt
 
 SBE 2015 25
 
+Art. 14c
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 63
+
 Art. 14d
 
 02.07.2015
@@ -1210,6 +1268,26 @@ Art. 14d
 eingefügt
 
 SBE 2015 25
+
+Art. 14d
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 63
+
+Art. 15
+
+13.12.2022
+
+01.01.2023
+
+aufgehoben
+
+SBE 2022 63
 
 Art. 15 Abs. 1
 
@@ -1241,6 +1319,21 @@ geändert
 
 SBE 2015 50
 
+samt"
+
+9
+
+IV B/31/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A1-1 Abs. 1, Tabelle, "1. Klasse" / "ganze Klasse"
 
 10.11.2015
@@ -1262,6 +1355,106 @@ geändert
 SBE 2015 50
 
 Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "TTG"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
+
+10.11.2015
+
+01.08.2017
+
+umbenannt
+
+SBE 2015 50
+
+Art. A1-1 Abs. 1, Tabelle, "MGS"
 
 10.11.2015
 
@@ -1301,25 +1494,6 @@ geändert
 
 SBE 2015 50
 
-samt"
-
-tal"
-
-samt"
-
-10
-
-IV B/31/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. A1-1 Abs. 1, Tabelle, "2. Klasse" / "ganze Klasse"
 
 10.11.2015
@@ -1340,28 +1514,6 @@ geändert
 
 SBE 2015 50
 
-Art. A1-1 Abs. 1, Tabelle, "TTG"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "MGS"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "2. Klasse" / "weitere"
-
 10.11.2015
 
 01.08.2017
@@ -1370,86 +1522,11 @@ geändert
 
 SBE 2015 50
 
-Art. A1-1 Abs. 1, Tabelle, "TTG"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "MGS"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "TTG"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "MGS"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "TTG"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "MGS"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "TTG"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
-Art. A1-1 Abs. 1, Tabelle, "MGS"
-
-10.11.2015
-
-01.08.2017
-
-umbenannt
-
-SBE 2015 50
-
 tal"
 
-11
+samt"
+
+tal"
+Art. A1-1 Abs. 1, Tabelle, "2. Klasse" / "weitere"
+
+10
