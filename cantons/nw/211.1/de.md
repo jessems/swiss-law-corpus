@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2022-02-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1002/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1098/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Schweizerischen Zivilgesetzbuches \*
 
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
 
-vom 24.04.1988 (Stand 01.02.2022)
+vom 24.04.1988 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -186,6 +186,8 @@ beschliesst:
 ###### Art. 18 \* Aufsicht
 
 <sup>1</sup> Die zuständige Direktion ist die Aufsichtsbehörde im Sinne von Art. 45 ZGB.
+
+<sup>2</sup> Der Regierungsrat kann die Erfüllung der Aufgaben gemäss Art. 45 Abs. 2 ZGB einem anderen Kanton übertragen. \*
 
 ###### Art. 18a \* Trauungslokal, Trauungszeiten
 
@@ -1199,6 +1201,7 @@ A 1988, 875
 | 12.02.2020 | 01.02.2022 | Art. 76 Abs. 1, 2. | geändert | A 2020, 327, 2029 |
 | 12.02.2020 | 01.11.2020 | Art. 117 Abs. 1, 5. | geändert | A 2020, 327, 2029 |
 | 12.02.2020 | 01.11.2020 | Art. 117 Abs. 1, 6. | geändert | A 2020, 327, 2029 |
+| 26.10.2022 | 01.01.2023 | Art. 18 Abs. 2 | eingefügt | 2023-002 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1240,6 +1243,7 @@ A 1988, 875
 | Art. 15a | 20.10.1999 | 20.10.1999 | aufgehoben | A 1999, 1481, A 2000, 75 |
 | Art. 17 | 25.06.2003 | 01.10.2003 | totalrevidiert | A 2003, 825, 1221 |
 | Art. 18 | 25.06.2003 | 01.10.2003 | totalrevidiert | A 2003, 825, 1221 |
+| Art. 18 Abs. 2 | 26.10.2022 | 01.01.2023 | eingefügt | 2023-002 |
 | Art. 18a | 25.06.2003 | 01.10.2003 | eingefügt | A 2003, 825, 1221 |
 | Art. 18b | 25.06.2003 | 01.10.2003 | eingefügt | A 2003, 825, 1221 |
 | Art. 18c | 25.06.2003 | 01.10.2003 | eingefügt | A 2003, 825, 1221 |
