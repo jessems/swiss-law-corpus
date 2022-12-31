@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2204"
 title: "REGLEMENT über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/211233/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18170"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ REGLEMENT
 über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der
 obligatorischen Krankenpflegeversicherung
 (Zulassungsreglement)
-(vom 10. September 20131; Stand am 1. Juli 2021)
+(vom 10. September 20131; Stand am 1. Januar 2023)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf die Artikel 2 ff. der Verordnung vom 3. Juli 2013 über die
@@ -25,19 +25,8 @@ Artikel 1
 
 Zuständigkeit
 
-1 Die Gesundheits-, Sozial- und Umweltdirektion entscheidet über die Zulas-
-
-sung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen
-Krankenpflegeversicherung.
-
-2 Sie entscheidet über Ausnahmezulassungen im Sinne von Artikel 4 der
-
-Zulassungsverordnung und über Verlängerungen der Verfallsfrist nach
-Artikel 6 Absatz 2 der Zulassungsverordnung.
-
-3 Sie meldet die Sachverhalte nach Artikel 7 der Zulassungsverordnung und
-
-nimmt die Meldungen entgegen.
+Das Amt für Gesundheit ist zuständig für alle Entscheide über die Zulassung
+von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenversicherung.4
 Artikel 2
 
 Nicht unterstellte Personen
@@ -45,22 +34,28 @@ Nicht unterstellte Personen
 Der Zulassungsbeschränkung nicht unterstellt sind Ärztinnen und Ärzte:
 a) die mindestens drei Jahre an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben;
 b) die vor dem 1. Juli 2013 nach Artikel 36 Bundesgesetz über die
-Krankenversicherung4 zugelassen wurden und in einer eigenen Praxis
+Krankenversicherung5 zugelassen wurden und in einer eigenen Praxis
 zulasten der obligatorischen Krankenpflegeversicherung tätig waren;
+c) die ihre Tätigkeit im ambulanten Bereich von Spitälern nach Artikel 39
+Bundesgesetz über die Krankenversicherung6 ausüben.
+
 AB vom 20. September 2013
 SR 832.103
+3
 RB 1.1101
 4
+Fassung gemäss RRB vom 22. November 2022, in Kraft gesetzt auf den 1. Januar 2023
+(AB vom 2. Dezember 2022).
+5
+SR 832.10
+6
 SR 832.10
 1
 2
-3
 
 1
 
 20.2204
-c) die ihre Tätigkeit im ambulanten Bereich von Spitälern nach Artikel 39
-Bundesgesetz über die Krankenversicherung5 ausüben.
 Artikel 3
 
 Befreite Fachgebiete
@@ -81,16 +76,14 @@ Artikel 4
 Inkrafttreten
 
 1 Dieses Reglement tritt am 1. Oktober 2013 in Kraft.
-2 Es gilt bis zum 30. Juni 2023.6
+2 Es gilt bis zum 30. Juni 2023.7
 
 Im Namen des Regierungsrats
 Der Landammann: Josef Dittli
 Der Kanzleidirektor: Roman Balli
 
-SR 832.10
 Fassung gemäss RRB vom 21. Dezember 2021, in Kraft gesetzt auf den 1. Juli 2021 (AB
 vom 24. Dezember 2021).
-5
-6
+7
 
 2
