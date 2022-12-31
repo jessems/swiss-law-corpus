@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordonnance du 29 novembre 2013 relative à la loi fédérale sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI)"
 short: "O-LERI"
 lang: "fr"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-2013-814-20220201-fr-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,21 +16,21 @@ Ordonnance<br>relative à la loi fédérale sur l’encouragement de la recherch
 
 (Ordonnance sur l’encouragement de la recherche et de l’innovation, O-LERI)
 
-du 29 novembre 2013 (Etat le 1<sup>er</sup> février 2022)
+du 29 novembre 2013 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 10, al. 4, 2<sup>e</sup> phrase, 15, al. 6, 16, al. 6, 2<sup>e</sup> phrase, 19, al. 2, let. d, 23, al. 2, 29, al. 2, 47, al. 1, et 56 de la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation (LERI)[^1],<br>vu l’art. 1, al. 5, de la loi du 17 juin 2016 sur Innosuisse (LASEI)[^2],[^3]
+vu les art. 10, al. 4, 2<sup>e</sup> phrase et al. 6, 3<sup>e</sup> phrase, 15, al. 6, 16, al. 6, 2<sup>e</sup> phrase, 23, al. 2, 29, al. 2, 47, al. 1, et 56 de la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation (LERI)[^1], <br>vu l’art. 1, al. 5, de la loi du 17 juin 2016 sur Innosuisse (LASEI)[^2],[^3]
 
 arrête:
 
-# Chapitre 1 Programmes d’encouragement thématiques des institutions chargées d’encourager la recherche et de l’Agence suisse pour l’encouragement de l’innovation[^4]
+# Chapitre 1 Programmes spéciaux et programmes d’encouragement thématiques des institutions chargées d’encourager la recherche et de l’Agence suisse pour l’encouragement de l’innovation[^4]
 
 ## Section 1 Dispositions générales (art. 7, al. 3, LERI)
 
 ###### Art. 1 Principes
 
-<sup>1</sup> Les programmes d’encouragement thématiques doivent présenter un intérêt national.
+<sup>1</sup> Les programmes spéciaux et les programmes d’encouragement thématiques doivent présenter un intérêt national.[^5]
 
 <sup>2</sup>
 
@@ -39,18 +39,18 @@ Ils peuvent être exécutés:
 - a.
   à l’aide des instruments d’encouragement des organes d’encouragement (organes d’encouragement) suivants:
   - 1. des institutions chargées d’encourager la recherche au sens de l’art. 4, let. a, LERI,
-  - 2. de l’Agence suisse pour l’encouragement de l’innovation (Innosuisse[^5]);
+  - 2. de l’Agence suisse pour l’encouragement de l’innovation (Innosuisse[^6]);
 - b. à l’aide de mesures spéciales, qui doivent être prises dans le cadre des compétences des organes d’encouragement.
 
 <sup>3</sup> Ils sont limités dans le temps.
 
 <sup>4</sup> Au besoin, des mesures adaptées au cas par cas sont définies pour l’évaluation des programmes, en particulier pour l’évaluation de l’impact.
 
-###### Art. 2 Procédure
+###### Art. 2[^7] Procédure
 
-<sup>1</sup> L’octroi du mandat d’exécution d’un programme d’encouragement thématique repose sur l’arrêté financier y afférent pris par l’Assemblée fédérale dans le cadre des messages périodiques relatifs à l’encouragement de la formation, de la recherche et de l’innovation (messages FRI) au sens de l’art. 35, al. 1, let. a, LERI.
+<sup>1</sup> L’octroi du mandat d’exécution d’un programme spécial ou d’un programme d’encouragement thématique repose sur l’arrêté financier y afférent pris par l’Assemblée fédérale dans le cadre des messages périodiques relatifs à l’encouragement de la formation, de la recherche et de l’innovation (messages FRI) au sens de l’art. 35, al. 1, let. a, LERI.
 
-<sup>2</sup> Pour les mandats urgents, un arrêté financier peut également être proposé par le biais d’un message spécifique relatif à l’encouragement de la recherche et de l’innovation au sens de l’art. 35, al. 1, let. b, LERI.
+<sup>2</sup> Pour les mandats urgents, notamment pour les programmes spéciaux, un arrêté financier peut également être proposé par le biais d’un message spécifique relatif à l’encouragement de la recherche et de l’innovation au sens de l’art. 35, al. 1, let. b, LERI.
 
 ## Section 2 Programmes nationaux de recherche du Fonds national suisse de la recherche scientifique (art. 10, al. 2, let. c, LERI)
 
@@ -81,43 +81,33 @@ Il s’agit aussi de considérer, lors du choix des programmes, si:
 
 <sup>2</sup> Le SEFRI procède périodiquement au tri des propositions reçues. Il consulte les services fédéraux représentés dans le comité interdépartemental de coordination pour la recherche de l’administration et dresse une liste des priorités sur la base de cette consultation.
 
-<sup>3</sup> Pour les thèmes relevant d’une priorité élevée, il rédige une proposition de programme succincte qui précise les interrogations et qui expose le mandat de recherche et les conditions afférentes.
+<sup>3</sup> Pour les thèmes relevant d’une priorité élevée, il rédige une proposition de programme qui précise les interrogations et qui expose le mandat de recherche et les conditions afférentes.[^8]
 
-###### Art. 5 Étude de la faisabilité, élaboration des projets de programme[^6]
+###### Art. 5[^9] Étude de faisabilité, élaboration des projets de programme
 
-<sup>1</sup> Le SEFRI charge le FNS d’examiner la faisabilité des propositions de programme et de les concrétiser.
+<sup>1</sup> Le SEFRI charge le FNS d’examiner la faisabilité des propositions de programme et d’élaborer les projets de programme.
 
-<sup>2</sup>
+<sup>2</sup> Pour les thèmes de recherche touchant à l’activité économique, le FNS veille à ce qu’Innosuisse soit associée à l’élaboration des projets de programme.
 
-Sur la base des résultats des études de faisabilité, le FNS établit pour les propositions jugées réalisables un projet de programme dans lequel il définit le mandat de recherche en termes de questionnements et de problèmes adaptés à un traitement scientifique. Il tient compte des paramètres suivants:
+<sup>3</sup> Dans certains cas, notamment face à des thèmes sociétaux actuels d’importance nationale, le SEFRI peut, sur mandat du Conseil fédéral ou du Département fédéral de l’économie, de la formation et de la recherche (DEFR) et en dérogation à la procédure visée à l’art. 4, al. 2 et 3, charger directement le FNS d’examiner la faisabilité d’un programme et d’élaborer un projet de programme. À cet effet, il soumet au FNS des questions spécifiques et lui donne les instructions nécessaires.
 
-- a. objectifs et axes principaux du programme;
-- b. durée des travaux de recherche;
-- c. répartition approximative des moyens financiers entre les axes principaux;
-- d. environnement de recherche national et international;
-- e. destinataires et utilité pratique.[^7]
+###### Art. 6[^10] Étude et choix des programmes
 
-<sup>3</sup> Pour les thèmes de recherche touchant à l’activité économique, le FNS veille à ce qu’Innosuisse[^8] soit associée à l’élaboration des projets de programme.[^9]
+<sup>1</sup> Le SEFRI consulte les services fédéraux représentés dans le comité interdépartemental de coordination pour la recherche de l’administration quant à la pertinence et l’urgence des programmes pour les tâches de la Confédération. Il peut en outre demander l’avis du Conseil suisse de la science (CSS).
 
-<sup>4</sup> Dans certains cas, notamment face à des thèmes sociétaux actuels d’importance nationale, le SEFRI peut, sur mandat du Conseil fédéral ou du Département fédéral de l’économie, de la formation et de la recherche (DEFR) et en dérogation à la procédure visée à l’art. 4, al. 2 et 3, charger directement le FNS d’examiner la faisabilité d’un programme. À cet effet, il soumet au FNS des questions spécifiques et lui donne les instructions nécessaires.
+<sup>2</sup> Il remet périodiquement des propositions de nouveaux programmes au DEFR.
 
-###### Art. 6 Étude et choix des programmes
+<sup>3</sup> Le DEFR propose la réalisation de PNR au Conseil fédéral. Il tient compte de l’enveloppe financière prévue dans le message FRI et fixée dans la convention de prestations avec le FNS pour chaque période de financement concernée.
 
-<sup>1</sup> Le SEFRI demande aux services fédéraux représentés dans le comité interdépartemental de coordination pour la recherche de l’administration d’examiner les projets de programme quant à leur pertinence et leur urgence pour les tâches de la Confédération. Il peut en outre demander l’avis du Conseil suisse de la science (CSS)[^10].[^11]
-
-<sup>2</sup> Il remet périodiquement au DEFR une sélection de propositions de nouveaux programmes.
-
-<sup>3</sup> Le DEFR propose périodiquement au Conseil fédéral la réalisation de un à trois PNR. Il tient compte de l’enveloppe financière prévue dans le message FRI et fixée dans la convention de prestations avec le FNS pour chaque période de financement concernée.
-
-###### Art. 7[^12] Dossiers de mise au concours et exécution des programmes
+###### Art. 7[^11] Dossiers de mise au concours et exécution des programmes
 
 <sup>1</sup> Le FNS établit pour chaque programme un dossier de mise au concours conforme à la décision du Conseil fédéral.
 
 <sup>2</sup> Il crée pour chaque programme un comité de direction ou met en place une autre structure de direction appropriée.
 
-<sup>3</sup> Le SEFRI désigne pour chaque programme des représentants de l’administration fédérale (observateurs) qui seront chargés de la circulation de l’information et du transfert du savoir entre le programme et les offices concernés.
+<sup>3</sup> Le SEFRI désigne pour chaque programme un ou plusieurs représentants de l’administration fédérale. Les tâches de ces derniers sont réglées dans un cahier des charges.[^12]
 
-<sup>4</sup> Le DEFR approuve le dossier de mise au concours. Il peut déléguer cette compétence au SEFRI. Les services intéressés de l’administration fédérale sont consultés avant toute approbation.
+<sup>4</sup> Le DEFR approuve le dossier de mise au concours. Il peut déléguer cette compétence au SEFRI. Les services intéressés de l’administration fédérale sont consultés avant l’approbation.[^13]
 
 <sup>5</sup> Le FNS publie la mise au concours, évalue les propositions de projet déposées et décide des projets à exécuter dans le cadre des programmes.
 
@@ -182,7 +172,7 @@ Elle prend les décisions de manière autonome dans le cadre du contrat PRN (art
 
 ###### Art. 13 Procédure de sélection et de décision
 
-<sup>1</sup> À la demande du DEFR, le FNS procède à la mise au concours des PRN.
+<sup>1</sup> À la demande du DEFR, le FNS procède à la mise au concours de nouvelles séries de PRN.[^14]
 
 <sup>2</sup> La procédure de sélection et de décision se déroule en deux étapes; les chercheurs présentent d’abord une esquisse et ensuite une requête.
 
@@ -200,7 +190,7 @@ Le SEFRI opère l’évaluation des requêtes sous l’angle de la politique de 
 - d. il s’entend avec le FNS sur les conditions financières et structurelles;
 - e. il sollicite l’avis du CSS quant à l’évaluation globale du projet;
 
-<sup>6</sup> Il fait une proposition motivée au DEFR concernant l’établissement de PRN.
+<sup>6</sup> Il fait une proposition motivée au DEFR concernant l’établissement de nouveaux PRN.[^15]
 
 <sup>7</sup> Le DEFR décide de l’établissement des PRN et fixe pour chaque PRN les conditions et les enveloppes financières pour la première période de subventionnement.
 
@@ -212,13 +202,13 @@ Le SEFRI opère l’évaluation des requêtes sous l’angle de la politique de 
 
 ###### Art. 15 Contrat PRN
 
-<sup>1</sup> Le FNS, les institutions hôtes et la direction du pôle de recherche concluent un contrat PRN pour chaque période de subventionnement.
+<sup>1</sup> Le FNS, les institutions hôtes et la direction du pôle de recherche concluent un contrat pour chaque période de subventionnement.[^16]
 
 <sup>2</sup> Il soumet, avant signature, le contrat du PRN au SEFRI pour approbation. Celui-ci examine les dispositions prises concernant le respect de l’enveloppe financière allouée, les conditions et les droits et obligations afférents des parties concernées.
 
 ###### Art. 16 Réalisation des PRN
 
-<sup>1</sup> Le FNS assure le financement, le suivi et le contrôle des PRN.
+<sup>1</sup> Le FNS assure le financement et le suivi des PRN et contrôle le respect des conditions fixées dans les contrats.[^17]
 
 <sup>2</sup> Il décide de la prolongation du soutien après une période de financement écoulée sur la base d’une demande de poursuite du financement émanant de la direction du pôle de recherche. Une telle demande doit être accompagnée d’une lettre de soutien des institutions hôtes, dans laquelle ces dernières garantissent leur dotation financière du pôle de recherche et leurs mesures de développement structurelles. Le FNS prend sa décision en tenant également compte des résultats de son évaluation intermédiaire.
 
@@ -226,7 +216,7 @@ Le SEFRI opère l’évaluation des requêtes sous l’angle de la politique de 
 
 ###### Art. 17 Monitorage, présentation des rapports et évaluation
 
-<sup>1</sup> Le FNS veille à assurer un contrôle suivi des PRN. Il institue un comité d’accompagnement international pour le monitorage de chaque pôle de recherche.
+<sup>1</sup> Le FNS veille à assurer un monitorage des PRN. Il institue un comité d’accompagnement international pour le monitorage de chaque pôle de recherche.[^18]
 
 <sup>2</sup> Il établit pour chaque PRN arrivé à son terme un rapport final. Celui-ci comprend le bouclement financier ainsi qu’un rapport sur les résultats scientifiques et structurels. À cette fin, il prévoit une évaluation finale des objectifs principaux poursuivis par le PRN. Il s’appuie pour cela sur les rapports finaux correspondants de la direction du PRN et sur l’évaluation du comité d’accompagnement international.
 
@@ -245,6 +235,21 @@ Le SEFRI opère l’évaluation des requêtes sous l’angle de la politique de 
 ###### Art. 19 Procédure
 
 Le DEFR règle dans une ordonnance les détails de la procédure de mise au concours, de sélection et d’évaluation d’un PRN.
+
+## Section 4[^19] Réserves du FNS (art. 10, al. 6, LERI)
+
+###### Art. 19a Dépassement du taux maximal des réserves
+
+<sup>1</sup>
+
+Au cours d’une année civile (année comptable n), le FNS peut exceptionnellement dépasser le taux maximal de 15 % de la contribution fédérale approuvée par le Parlement en faveur du FNS si les conditions suivantes sont réunies:
+
+- a. le total des réserves ne dépasse pas 20 % de la somme des engagements non portés au bilan du FNS pour les deux années suivantes (années n+1 et n+2);
+- b. la contribution fédérale au FNS prévue pour la troisième année suivante (année n+3) respecte le taux maximal de 15 %.
+
+<sup>2</sup> Le FNS soumet au SEFRI une planification des réserves actualisée chaque année.
+
+<sup>3</sup> Le SEFRI prend connaissance de la planification des réserves et autorise une éventuelle exception au sens de l’al. 1, après consultation de l’Administration fédérale des finances.
 
 # Chapitre 2 Encouragement de la recherche de l’administration
 
@@ -274,7 +279,7 @@ La demande doit comprendre:
 
 <sup>3</sup> Seules les hautes écoles ont la possibilité de fournir une participation financière exclusivement sous forme de prestations en nature.
 
-<sup>4</sup> Les prestations en nature doivent en outre pouvoir être clairement identifiables comme recettes de l’infrastructure de recherche ou de l’institution de recherche.
+<sup>4</sup> Les éventuelles prestations en nature doivent être clairement identifiées et comptabilisées comme recettes de l’infrastructure de recherche ou de l’institution de recherche.[^20]
 
 ###### Art. 22 Calcul des contributions versées aux centres de compétences technologiques
 
@@ -284,7 +289,7 @@ La demande doit comprendre:
 
 <sup>3</sup> Seules les hautes écoles ont la possibilité de fournir une participation financière exclusivement sous forme de prestations en nature.
 
-<sup>4</sup> Les prestations en nature doivent en outre pouvoir être clairement identifiables comme recettes du centre de compétences technologiques.
+<sup>4</sup> Les éventuelles prestations en nature doivent être clairement identifiées et comptabilisées comme recettes du centre de compétences technologiques.[^21]
 
 <sup>5</sup> Les nouveaux domaines d’activité au sens de l’art. 15, al. 6, LERI doivent être d’importance nationale et se distinguer des PRN existants d’autres établissements de recherche du domaine des hautes écoles.
 
@@ -313,15 +318,15 @@ Pour l’octroi de contributions aux centres de compétences technologiques qui,
 
 <sup>2</sup> Dans les contrats ou décisions relatifs au domaine de la recherche de l’administration, les services de la Confédération règlent les droits sur les résultats de la recherche ainsi que leur utilisation.
 
-# Chapitre 3 Encouragement de l’innovation (art. 18 à 25 LERI; art. 23 LASEI)[^13]
+# Chapitre 3 Encouragement de l’innovation (art. 18 à 25 LERI; art. 23 LASEI)[^22]
 
 ###### Art. 26 Bases de l’encouragement de l’innovation (art. 18, al. 3, LERI)
 
 <sup>1</sup> Le SEFRI élabore les bases de l’encouragement de l’innovation, notamment la stratégie en matière de politique d’innovation, et les soumet au Conseil fédéral dans le cadre du message FRI.
 
-<sup>2</sup> Il coordonne cette activité avec Innosuisse et d’autres services fédéraux et veille à intégrer l’économie et les organes des hautes écoles de manière appropriée.[^14]
+<sup>2</sup> Il coordonne cette activité avec Innosuisse et d’autres services fédéraux et veille à intégrer l’économie et les organes des hautes écoles de manière appropriée.[^23]
 
-###### Art. 26a[^15] Siège d’Innosuisse (art. 1, al. 5, LASEI)
+###### Art. 26a[^24] Siège d’Innosuisse (art. 1, al. 5, LASEI)
 
 Innosuisse a son siège à Berne.
 
@@ -331,41 +336,15 @@ Innosuisse a son siège à Berne.
 
 <sup>2</sup> Il en présente les résultats au Conseil fédéral sous forme de rapport quadriennal dans le cadre du message FRI.
 
-###### Art. 28[^16]
+###### Art. 28[^25]
 
-###### Art. 29 Contributions d’Innosuisse en faveur de projets d’innovation (art. 19 LERI)[^17]
+###### Art. 29 et 30[^26]
 
-Innosuisse soutient des projets d’innovation par des contributions pour autant que les partenaires chargés de la mise en valeur attestent qu’une mise en valeur efficace des résultats de la recherche en faveur de l’économie ou de la société peut être escomptée. Elle tient compte:
-
-- a. des effets prévus du projet sur la compétitivité des partenaires chargés de la mise en valeur ou sur l’économie nationale;
-- b. de la création de valeur ajoutée escomptée en Suisse en rapport avec cette commercialisation;
-- c. des avantages socio-économiques prévus engendrés par les partenaires chargés de la mise en valeur.
-
-###### Art. 30 Participation du partenaire chargé de la mise en valeur (art. 19, al. 2, let. d, LERI)
-
-<sup>1</sup>
-
-Innosuisse peut, à titre exceptionnel, fixer la participation du partenaire chargé de la mise en valeur aux coûts du projet à moins de 50 %:[^18]
-
-- a. si la réalisation du projet est particulièrement risquée et que dans le même temps il présente le potentiel d’un succès économique d’exception ou d’une forte plus-value pour la société;
-- b. si les résultats attendus ne profitent pas uniquement au partenaire chargé de la mise en valeur, mais également à un large cercle d’utilisateurs qui ne participent pas au projet, ou
-- c. si la participation du partenaire chargé de la mise en valeur, complétée par un financement de tiers qui ne comprend aucun fond fédéral, correspond au moins à une participation pour moitié aux coûts du projet.
-
-<sup>2</sup>
-
-Elle peut également fixer la participation à moins de 50 % s’il s’agit d’un projet d’innovation auquel prennent uniquement part des entreprises dont le nombre d’emplois en équivalents plein temps n’excède pas 500. Dans ce cas, la participation du partenaire chargé de la mise en valeur est cependant fixée à:
-
-- a. au moins 30 %;
-- b.
-  au moins 20 % pour les projets qui:
-  - 1. contribuent à maîtriser le changement structurel, notamment par l’élaboration de nouveaux modèles d’affaires ou la mise en œuvre d’innovations disruptives ou radicales, et
-  - 2. nécessitent de recourir à des prestations spéciales fournies par des tiers.[^19]
-
-###### Art. 31[^20] Contribution fédérale aux charges d’exploitation de l’institution responsable de la mise en place du parc d’innovation
+###### Art. 31[^27] Contribution fédérale aux charges d’exploitation de l’institution responsable de la mise en place du parc d’innovation
 
 <sup>1</sup> Le SEFRI peut, sur demande, octroyer à l’institution responsable de la mise en place du parc d’innovation une contribution visant à couvrir les charges d’exploitation de son secrétariat.
 
-<sup>2</sup> La contribution sert à couvrir les coûts éligibles du secrétariat nécessaires pour accomplir les tâches définies à l’art. 4 du contrat de droit public du 21 décembre 2016 entre le Conseil fédéral et la fondation «Switzerland Innovation» concernant le parc d’innovation[^21].
+<sup>2</sup> La contribution sert à couvrir les coûts éligibles du secrétariat nécessaires pour accomplir les tâches définies à l’art. 4 du contrat de droit public du 21 décembre 2016 entre le Conseil fédéral et la fondation «Switzerland Innovation» concernant le parc d’innovation[^28].
 
 <sup>3</sup>
 
@@ -381,7 +360,7 @@ Sont réputés coûts éligibles:
 
 <sup>6</sup> Il ne prend en charge que les dépenses effectives et prouvées. Les moyens éventuellement non utilisés de la contribution fédérale annuelle sont déduits de la contribution fédérale de l’année suivante après présentation des comptes annuels de l’institution responsable.
 
-###### Art. 32[^22] Demande de contribution fédérale
+###### Art. 32[^29] Demande de contribution fédérale
 
 <sup>1</sup> L’institution responsable de la mise en place du parc d’innovation soumet au SEFRI une demande de contribution fédérale annuelle aux charges d’exploitation de son secrétariat au plus tard à la fin de l’année en cours pour l’année suivante.
 
@@ -396,9 +375,9 @@ La demande doit notamment contenir les éléments suivants:
 
 ## Section 1 Dispositions générales
 
-###### Art. 33 But des contributions aux coûts de recherche indirects
+###### Art. 33[^30] But des contributions aux coûts de recherche indirects
 
-Les contributions aux coûts de recherche indirects représentent une compensation partielle des coûts encourus par les institutions en relation avec les projets de recherche soutenus par le FNS, Innosuisse et l’administration fédérale au titre de l’encouragement de la recherche et de l’innovation.
+Les contributions aux coûts de recherche indirects représentent une contribution au financement des coûts encourus par les institutions en relation avec les projets de recherche soutenus par le FNS, Innosuisse et l’administration fédérale au titre de l’encouragement de la recherche et de l’innovation.
 
 ###### Art. 34 Rapport et contrôle
 
@@ -434,9 +413,9 @@ Le FNS édicte un règlement sur les contributions aux coûts de recherche indir
 
 <sup>2</sup> Le règlement est soumis à l’approbation du Conseil fédéral.
 
-## Section 3 Contributions d’Innosuisse aux coûts de recherche indirects (art. 23, al. 2, LERI)[^23]
+## Section 3 Contributions d’Innosuisse aux coûts de recherche indirects (art. 23, al. 2, LERI)[^31]
 
-###### Art. 37[^24] Calcul, allocation et versement
+###### Art. 37[^32] Calcul, allocation et versement
 
 <sup>1</sup>
 
@@ -449,7 +428,7 @@ Innosuisse calcule les contributions aux coûts de recherche indirects à partir
 
 <sup>3</sup> Les contributions sont versées en même temps que les contributions aux coûts de recherche directs.
 
-###### Art. 38[^25] Ordonnance sur les contributions
+###### Art. 38[^33] Ordonnance sur les contributions
 
 Innosuisse définit les modalités de l’allocation de contributions aux coûts de recherche indirects dans son ordonnance sur les contributions.
 
@@ -457,7 +436,7 @@ Innosuisse définit les modalités de l’allocation de contributions aux coûts
 
 ###### Art. 39
 
-<sup>1</sup> L’administration fédérale mentionne séparément les contributions pour les mesures au sens de l’art. 16, al. 2, let. b et c, LERI dans ses décisions.
+<sup>1</sup> L’administration fédérale mentionne séparément les contributions pour les mesures au sens de l’art. 16, al. 2, let. c et d, LERI dans ses décisions.[^34]
 
 <sup>2</sup> Les contributions sont calculées sur la base du taux de contribution maximum fixé par le Parlement pour les contributions aux coûts de recherche indirects du FNS.
 
@@ -475,7 +454,7 @@ Si les organes d’encouragement prennent un décision au sens de l’al. 1, les
 
 - a. les chercheurs qui, dans l’exercice de leurs activités financées par la Confédération, obtiennent des résultats productifs de droits de propriété intellectuelle, ont l’obligation d’en informer l’établissement de recherche du domaine des hautes écoles auquel ils sont rattachés;
 - b. les chercheurs et les établissements de recherche du domaine des hautes écoles auxquels ils sont rattachés veillent à ne pas compromettre la protection de la propriété intellectuelle sur les résultats de recherches par des publications prématurées ou de quelque autre façon que ce soit;
-- c. si l’établissement de recherche du domaine des hautes écoles exploite les droits sur les résultats de recherches, il verse aux chercheurs une rétribution équitable conformément à l’art. 332, al. 4, du code des obligations[^26]; les dispositions spéciales sont réservées;
+- c. si l’établissement de recherche du domaine des hautes écoles exploite les droits sur les résultats de recherches, il verse aux chercheurs une rétribution équitable conformément à l’art. 332, al. 4, du code des obligations[^35]; les dispositions spéciales sont réservées;
 - d. si l’établissement de recherche du domaine des hautes écoles ne prend pas de mesures pour la mise en valeur des droits de propriété intellectuelle dans le délai convenu suivant l’annonce faite par les chercheurs, ceux-ci peuvent exiger la rétrocession de ces droits;
 - e. si, dans l’exercice d’une activité cofinancée par la Confédération et par des tiers dans un établissement de recherche du domaine des hautes écoles, les chercheurs obtiennent des résultats productifs de droits de propriété intellectuelle, l’établissement de recherche du domaine des hautes écoles participe aux revenus générés par la mise en valeur des droits au moins dans la proportion où la Confédération a participé au coût total du projet de recherche concerné; l’art. 41 demeure réservé.
 
@@ -506,7 +485,7 @@ Lors de la fixation d’une indemnisation pour l’utilisation et la mise en val
 - a. la quote-part financière du partenaire chargé de la mise en valeur du projet d’innovation subventionné soit prise en compte;
 - b. l’indemnisation due ne compromette pas la réussite de la mise en valeur des résultats du projet; dans le cas contraire, le partenaire chargé de la mise en valeur est tenu de fournir des explications.
 
-# Chapitre 5a[^27] Communication des données par les institutions chargées d’encourager la recherche (art. 9 LERI)
+# Chapitre 5a[^36] Communication des données par les institutions chargées d’encourager la recherche (art. 9 LERI)
 
 ###### Art. 41a
 
@@ -520,7 +499,7 @@ Les institutions qui emploient des chercheurs ont uniquement accès aux données
 - b. la gestion des subsides;
 - c. l’évaluation de l’utilisation des fonds de tiers.
 
-<sup>3</sup> Les données sensibles et les profils de la personnalité au sens de l’art. 3, let. c et d, de la loi fédérale du 19 juin 1992 sur la protection des données[^28] ne sont pas rendus accessibles en ligne.
+<sup>3</sup> Les données sensibles et les profils de la personnalité au sens de l’art. 3, let. c et d, de la loi fédérale du 19 juin 1992 sur la protection des données[^37] ne sont pas rendus accessibles en ligne.
 
 # Chapitre 6 Coopération internationale
 
@@ -528,9 +507,9 @@ Les institutions qui emploient des chercheurs ont uniquement accès aux données
 
 ###### Art. 42 Accords et déclarations d’intention
 
-<sup>1</sup> Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale dans les domaines de la recherche et de l’innovation, des accords internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^29]. Des dispositions spéciales sont réservées.
+<sup>1</sup> Le DEFR est autorisé à conclure, dans le cadre de la coopération internationale dans les domaines de la recherche et de l’innovation, des accords internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^38]. Des dispositions spéciales sont réservées.
 
-<sup>2</sup> En vertu de la compétence visée à l’al. 1, le DEFR est autorisé à conclure des déclarations d’intention relatives à l’encouragement de la coopération internationale dans les domaines de la recherche et de l’innovation, notamment dans le cadre de la Coopération européenne dans le domaine de la recherche scientifique et technique (COST).
+<sup>2</sup> En vertu de la compétence visée à l’al. 1, le DEFR est autorisé à conclure des déclarations d’intention relatives à l’encouragement de la coopération internationale dans les domaines de la recherche et de l’innovation.[^39]
 
 <sup>3</sup> Il peut déléguer au SEFRI les compétences visées aux al. 1 et 2.
 
@@ -540,7 +519,7 @@ Les institutions qui emploient des chercheurs ont uniquement accès aux données
 
 <sup>2</sup> Il invite les autres services de la Confédération ou les organes de recherche qui, de par leur domaine d’activité, pourraient être intéressés à siéger dans des délégations, à proposer des membres de délégation et des experts.
 
-###### Art. 44[^30]
+###### Art. 44[^40]
 
 ## Section 2 Contributions visant à encourager la participation de la Suisse à des projets d’organisations et de programmes internationaux; information et conseil (art. 29, al. 1, let. a, b, f et g, LERI)
 
@@ -554,17 +533,15 @@ Les contributions permettent, dans le cadre d’une institution ou d’une organ
 - b. d’intégrer des projets présentant une grande importance pour l’avenir de la politique suisse en matière de recherche et d’innovation, pour le pôle scientifique suisse ou pour la présence scientifique suisse à l’étranger;
 - c. d’utiliser les infrastructures d’organisations scientifiques internationales.
 
-<sup>2</sup> Les accords internationaux et les dispositions spéciales, notamment ceux concernant la participation aux programmes-cadres de recherche de l’Union européenne et les activités nationales dans le domaine spatial sont réservés.[^31]
+<sup>2</sup> Les accords internationaux et les dispositions spéciales, notamment ceux concernant la participation aux programmes-cadres de recherche de l’Union européenne et les activités nationales dans le domaine spatial sont réservés.[^41]
 
 ###### Art. 46 Conditions et calculs des contributions
 
-<sup>1</sup>
+Les contributions peuvent être octroyées aux institutions et aux organisations aux conditions suivantes:
 
-Les contributions sont octroyées aux institutions et aux organisations si le projet:
-
-- a. est d’importance nationale;
-- b. ne peut être financé d’une autre manière et que la participation de la Suisse n’est possible qu’avec une aide financière de la Confédération;
-- c. est porté par une institution ou une organisation garantissant une utilisation efficace des contributions et une charge administrative réduite.
+- a. le projet est d’importance nationale;
+- b. la participation de la Suisse n’est possible qu’avec une aide financière de la Confédération;
+- c. le projet est porté par une institution ou une organisation garantissant une utilisation efficace des contributions et une charge administrative réduite.[^42]
 
 <sup>2</sup> Les contributions sont accordées pour cinq ans au maximum. Le soutien peut être prolongé une ou plusieurs fois, mais au maximum pour une nouvelle durée de cinq ans. Le droit aux contributions est réexaminé avant chaque prolongation.
 
@@ -583,25 +560,31 @@ Les demandes de contributions doivent être déposées auprès du SEFRI et doive
 
 Le SEFRI consulte les autres services de la Confédération et les organes de recherche qui peuvent être concernés ou intéressés par le projet.
 
-###### Art. 49 Décision
+###### Art. 49[^43] Décision
 
-<sup>1</sup> Le SEFRI décide des contributions jusqu’à hauteur d’un million de francs.
+<sup>1</sup> Le SEFRI décide des contributions jusqu’à hauteur de 3 millions de francs.
 
-<sup>2</sup> Le DEFR décide des contributions de plus d’un million de francs. Le SEFRI dépose une demande.
+<sup>2</sup> Le DEFR décide des contributions de plus de 3 millions de francs. Le SEFRI dépose une demande.
 
-<sup>3</sup> Pour les contributions dépassant deux millions de francs, l’approbation du Département fédéral des finances doit être obtenue au préalable. Si un accord ne peut être trouvé, le Conseil fédéral décide à la demande du DEFR.
+<sup>3</sup> Pour les contributions dépassant 5 millions de francs, l’approbation préalable du Département fédéral des finances doit être obtenue. Si un accord ne peut être trouvé, le Conseil fédéral statue, à la demande du DEFR.
 
 <sup>4</sup> Les contributions peuvent être octroyées par voie de décision ou dans le cadre d’accords.
 
-###### Art. 50[^32] Information et conseil
+###### Art. 50[^44] Information et conseil
 
-Le SEFRI peut informer les organes de recherche, les organisations et les entreprises domiciliées en Suisse sur les activités soutenues par la Confédération concernant les programmes et projets internationaux et les conseiller dans l’élaboration et le dépôt de demandes.
+<sup>1</sup> Le SEFRI peut informer les organes de recherche, les organisations et les entreprises domiciliées en Suisse sur les activités soutenues par la Confédération concernant les programmes et projets internationaux et les conseiller dans l’élaboration et le dépôt de demandes.
+
+<sup>2</sup> Il peut octroyer des contributions à des institutions et des organisations sans but lucratif pour les activités d’information et de conseil visées à l’art. 29, al. 1, let. f, LERI.
+
+<sup>3</sup> Pour les contributions visées à l’al. 2, il fixe dans les accords ou les décisions un montant maximal annuel dans les limites des moyens disponibles. Il tient compte des coûts de personnel, de location et de matériel liés à l’activité d’information et de conseil concernée, ainsi que d’autres apports financiers publics ou de tiers.
+
+<sup>4</sup> Les contributions sont accordées pour une durée maximale de quatre ans. Le soutien peut être prolongé une ou plusieurs fois, toujours pour une durée maximale de quatre ans. Le droit aux contributions est réexaminé avant chaque prolongation.
 
 ## Section 3 Contributions pour la coopération scientifique bilatérale en dehors des organisations et programmes internationaux (art. 29, al. 1. let. c, LERI)
 
 ###### Art. 51 Principes
 
-<sup>1</sup> Des contributions peuvent être allouées à des établissements de recherche du domaine des hautes écoles pour encourager la coopération et les échanges avec les pays et régions prioritaires de la politique de recherche et d’innovation de la Suisse.
+<sup>1</sup> Des contributions peuvent être allouées à des établissements de recherche du domaine des hautes écoles pour encourager la coopération et les échanges avec les pays et régions définis dans le cadre de la politique internationale de recherche et d’innovation de la Suisse.[^45]
 
 <sup>2</sup> La coopération entre les établissements de recherche du domaine des hautes écoles et celles des pays partenaires est mise en œuvre par des programmes de recherche communs, l’utilisation commune de laboratoires, l’attribution de titresconjoints et le financement de bourses pour l’échange d’étudiants et de chercheurs, par des projets isolés et des activités pilotes.
 
@@ -609,21 +592,21 @@ Le SEFRI peut informer les organes de recherche, les organisations et les entrep
 
 <sup>4</sup> Il peut être dérogé au principe de la réciprocité si l’intérêt d’un projet pour la politique scientifique nationale et son excellence scientifique le justifient, dans la mesure où les promoteurs des projets ou les institutions chargées d’encourager la recherche mettent des moyens appropriés à disposition.
 
-###### Art. 52 Procédure pour les mises au concours communes avec les pays et régions prioritaires
+###### Art. 52[^46] Procédure pour les mises au concours communes
 
-<sup>1</sup> Le SEFRI institue pour les pays ou régions prioritaires des comités nationaux de pilotage pour l’évaluation des projets. Ceux-ci décident, le cas échéant en accord avec la leading house compétente au sens de l’al. 2, de l’orientation du programme de coopération du point de vue national.
+<sup>1</sup> Le SEFRI institue un comité national de pilotage pour les pays ou régions définis dans le cadre de la politique internationale de recherche et d’innovation de la Suisse. Celui-ci décide de l’orientation du programme de coopération du point de vue national.
 
-<sup>2</sup> Le SEFRI peut nommer pour chaque pays ou région prioritaire un établissement de recherche du domaine des hautes écoles (leading house), mandaté pour le pilotage et la mise en œuvre du programme de coopération. À cette fin, il consulte au préalable la Conférence des recteurs des hautes écoles suisses.[^33] Si, pour un pays ou une région prioritaire, aucune leading house n’a été nommée, le SEFRI prend les mesures et les décisions nécessaires.
+<sup>2</sup> Le SEFRI peut nommer pour chaque pays ou région un établissement de recherche du domaine des hautes écoles (leading house), mandaté pour le pilotage et la mise en œuvre du programme de coopération. À cette fin, il consulte swissuniversities. Si aucune leading house n’a été nommée pour un pays ou une région, le SEFRI prend les mesures et les décisions nécessaires.
 
-<sup>3</sup> Le FNS est, sur mandat du SEFRI, responsable de la mise au concours des projets de coopération scientifique bilatérale et de leur évaluation, et décide sur la base des critères de son règlement des contributions de l’intégration des projets retenus à l’issue de la première phase de sélection.
+<sup>3</sup> Le FNS est, sur mandat du SEFRI, responsable de la mise au concours des projets de coopération scientifique bilatérale et de leur évaluation. La procédure est régie par les modalités de la mise au concours et par les règlements du FNS.
 
 <sup>4</sup> Les conventions bilatérales avec le pays partenaire règlent la formation de groupes de travail communs ainsi que leurs tâches. Les groupes de travail statuent notamment sur l’acceptation ou le rejet de la demande de projet soumise dans le cadre des programmes.
 
-<sup>5</sup> Le DEFR règle les modalités de la procédure dans une ordonnance.
+<sup>5</sup> Le DEFR règle dans une ordonnance la représentation au sein du comité national de pilotage et le fonctionnement de celui-ci.
 
 ###### Art. 53 Fixation des contributions, mandats de prestations
 
-<sup>1</sup> Le DEFR fixe, dans la limite des crédits ouverts, la contribution maximale allouée pour chaque programme de coopération avec le pays ou la région prioritaire pour la mise en œuvre du programme pour chaque période de subventionnement.
+<sup>1</sup> Le DEFR fixe, dans la limite des crédits ouverts, la contribution maximale allouée pour la mise en œuvre de chaque programme de coopération pendant chaque période de subventionnement.[^47]
 
 <sup>2</sup> Le SEFRI conclut avec chaque leading house un contrat de prestations qui précise les objectifs de la coopération bilatérale, les prestations que doit fournir la leading house et la manière de rendre compte de l’utilisation de la contribution (reporting et controlling). Dans le contrat de prestations, le SEFRI peut transférer à la leading house une compétence décisionnelle pour le choix de projets et d’activités pilotes.
 
@@ -643,26 +626,28 @@ Le SEFRI élabore périodiquement ou au besoin un rapport à l’intention du Co
 - b. des développements dans l’espace de recherche et d’innovation européen et non européen;
 - c. des mesures au sens de l’art. 29 LERI prises dans le cadre de la coopération internationale dans les domaines de la recherche et de l’innovation.
 
-<sup>2</sup> Il coordonne cette activité avec les services responsables de la politique extérieure du Département fédéral des affaires étrangères et les autres services de la Confédération intéressés; il consulte le FNS et Innosuisse, notamment en ce qui concerne les tâches qui leur sont déléguées respectivement aux art. 30 LERI et 3, al. 3, LASEI.[^34]
+<sup>2</sup> Il coordonne cette activité avec les services responsables de la politique extérieure du Département fédéral des affaires étrangères et les autres services de la Confédération intéressés; il consulte le FNS et Innosuisse, notamment en ce qui concerne les tâches qui leur sont déléguées respectivement aux art. 30 LERI et 3, al. 3, LASEI.[^48]
 
 <sup>3</sup> Le Conseil fédéral prend acte du rapport visé à l’al. 1 et décide des mesures de coordination nécessaires.
 
-###### Art. 55 Infrastructures de recherche
+###### Art. 55[^49] Infrastructures de recherche
 
 <sup>1</sup>
 
-Le SEFRI rédige périodiquement ou au besoin un rapport à l’intention du Conseil fédéral sur l’état et le développement des infrastructures de recherche, notamment des grandes infrastructures de recherche internationales ainsi que d’autres infrastructures de recherche coordonnées au niveau international auxquelles la Suisse participe. Il tient compte:
+Le SEFRI rédige périodiquement ou au besoin un rapport à l’intention du DEFR sur l’état et le développement des infrastructures de recherche, notamment des grandes infrastructures de recherche internationales ainsi que d’autres infrastructures de recherche coordonnées au niveau international auxquelles la Suisse participe. Il tient compte:
 
-- a. des obligations de la Suisse liés aux accords internationaux;
-- b. des développements dans l’espace de recherche et d’innovation européen notamment concernant la mise en place et l’exploitation d’infrastructures de recherche coordonnées au niveau international;
+- a. des obligations de la Suisse liées aux accords internationaux;
+- b. des développements dans l’espace de recherche et d’innovation européen, notamment en ce qui concerne la mise en place et l’exploitation d’infrastructures de recherche coordonnées au niveau international;
 - c. des priorités de développement des domaines de spécialisation et des disciplines en Suisse dans le domaine de la recherche et de l’innovation;
-- d. des priorités de développement correspondantes dans le domaine des EPF et les autres hautes écoles.
+- d. des priorités de développement correspondantes dans le domaine des EPF et dans les autres hautes écoles.
 
-<sup>2</sup> Il consulte à cet effet les organes d’encouragement, les services fédéraux concernés et au besoin le CSS et veille à la réalisation des expertises scientifiques nécessaires.
+<sup>2</sup> Il consulte à cet effet les organes de recherche, les services fédéraux concernés et, au besoin, le CSS et s’assure de disposer des compétences scientifiques nécessaires.
 
-<sup>3</sup> Il veille en outre à la cohérence entre la planification de la politique de recherche et d’innovation selon la LERI et la coordination de la politique des hautes écoles selon la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^35] dans les cas où un lien direct existe avec les domaines particulièrement onéreux au sens de la LEHE.[^36]
+<sup>3</sup> Il veille en outre à la cohérence entre la planification de la politique de recherche et d’innovation selon la LERI et la coordination de la politique des hautes écoles selon la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^50] dans les cas où un lien direct existe avec les domaines particulièrement onéreux au sens de la LEHE.
 
-<sup>4</sup> Le Conseil fédéral prend connaissance du rapport et décide des mesures de coordination nécessaires.
+<sup>4</sup> Le DEFR prend connaissance du rapport.
+
+<sup>5</sup> D’éventuelles propositions de financement d’infrastructures de recherche sont présentées dans le cadre des messages FRI périodiques.
 
 ###### Art. 56 Projets d’encouragement nationaux
 
@@ -706,19 +691,21 @@ Les organes de recherche renseignent, dans leurs programmes pluriannuels, sur le
 
 <sup>2</sup> Le plan d’encouragement indique la façon dont les fonds doivent être utilisés au cours de l’année à venir. Les montants sont exprimés en francs et en pour-cent des dépenses totales; les montants correspondants des deux années précédentes sont mentionnés à titre de comparaison. L’encouragement projeté doit être motivé.
 
+<sup>3</sup> Le plan d’encouragement annuel est approuvé par le SEFRI.[^51]
+
 ## Section 3 Développement durable (art. 6, al. 3, let. a, LERI)
 
 ###### Art. 60
 
 <sup>1</sup> Les organes d’encouragement exigent, dans le cadre de la procédure de demande, des informations sur la contribution des projets au développement durable.
 
-<sup>2</sup> Les institutions chargées d’encourager la recherche et l’administration fédérale rendent compte, dans leurs rapports au sens de l’art. 52 LERI, de l’intégration des objectifs de la Confédération en matière de développement durable de la société, de l’économie et de l’environnement dans leur activité d’encouragement; Innosuisse en fait de même dans son rapport de gestion selon l’art. 7, al. 1, let. o, LASEI.[^37]
+<sup>2</sup> Les institutions chargées d’encourager la recherche et l’administration fédérale rendent compte, dans leurs rapports au sens de l’art. 52 LERI, de l’intégration des objectifs de la Confédération en matière de développement durable de la société, de l’économie et de l’environnement dans leur activité d’encouragement; Innosuisse en fait de même dans son rapport de gestion selon l’art. 7, al. 1, let. o, LASEI.[^52]
 
 # Chapitre 8 Conseil suisse de la science (art. 54 et 55 LERI)
 
 ###### Art. 61
 
-<sup>1</sup> Le CSS est une commission consultative permanente au sens de l’art. 8*a*, al. 2 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^38]. Il est rattaché administrativement au DEFR.
+<sup>1</sup> Le Conseil suisse de la science (CSS)[^53] est une commission consultative permanente au sens de l’art. 8*a*, al. 2 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^54]. Il est rattaché administrativement au DEFR.
 
 <sup>2</sup> Il gère son propre secrétariat.
 
@@ -728,69 +715,85 @@ Les organes de recherche renseignent, dans leurs programmes pluriannuels, sur le
 
 ###### Art. 62 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 10 juin 1985 sur l’encouragement de la recherche et de l’innovation[^39] est abrogée.
+<sup>1</sup> L’ordonnance du 10 juin 1985 sur l’encouragement de la recherche et de l’innovation[^55] est abrogée.
 
 <sup>2</sup> Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...*[^40]*
+...[^56]
 
 ###### Art. 63 Dispositions transitoires
 
-<sup>1</sup> Pour l’octroi de contributions aux coûts de recherche indirects d’Innosuisse, ainsi que pour les détails concernant le calcul des contributions, sont valables, jusqu’à l’entrée en vigueur des dispositions concernant le financement et les contributions selon les chap. 7 et 8 LEHE[^41] et au plus tard jusqu’au 31 décembre 2016, le droit en vigueur au sens de l’art. 10*s*, al. 6 et 7, annexe comprise, et la disposition transitoire du 24 novembre 2010 de l’ordonnance du 10 juin 1985 sur l’encouragement de la recherche et de l’innovation s’y rapportant[^42].
+<sup>1</sup> Pour l’octroi de contributions aux coûts de recherche indirects d’Innosuisse, ainsi que pour les détails concernant le calcul des contributions, sont valables, jusqu’à l’entrée en vigueur des dispositions concernant le financement et les contributions selon les chap. 7 et 8 LEHE[^57] et au plus tard jusqu’au 31 décembre 2016, le droit en vigueur au sens de l’art. 10*s*, al. 6 et 7, annexe comprise, et la disposition transitoire du 24 novembre 2010 de l’ordonnance du 10 juin 1985 sur l’encouragement de la recherche et de l’innovation s’y rapportant[^58].
 
 <sup>2</sup> Jusqu’à l’entrée en vigueur des chap. 1 à 5 LEHE, l’art. 52, al. 2, 2<sup>e</sup> phrase, a la teneur suivante:
 
-...[^43]
+...[^59]
 
 ###### Art. 64 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014, sous réserve des al. 2 et 3.
 
-<sup>2</sup> L’art. 55, al. 3, entre en vigueur en même temps que les chap. 1 à 5 LEHE[^44].
+<sup>2</sup> L’art. 55, al. 3, entre en vigueur en même temps que les chap. 1 à 5 LEHE[^60].
 
 <sup>3</sup> Les art. 37 et 38 entrent en vigueur en même temps que les dispositions concernant le financement et les contributions fédérales selon les chap. 7 et 8 LEHE, mais au plus tard le 1<sup>er</sup> janvier 2017.
 
 [^1]: RS 420.1
 [^2]: RS 420.2
-[^3]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^4]: Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
-[^5]: Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3565).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3565).
-[^8]: Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
-[^9]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3565).
-[^10]: Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
+[^3]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^6]: Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3565).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3565).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^15]: Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^16]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^19]: Introduit par le ch. I de l’O du 3 juin 2016 (RO 2016 1843). Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020, en vigueur du 1er janv. 2021 au 31 déc. 2022 (RO 2020 5427).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2021, en vigueur depuis le 15 avr. 2021 (RO 2021 187).
-[^21]: FF 2021 705
-[^22]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2021, en vigueur depuis le 15 avr. 2021 (RO 2021 187).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^13]: Nouvelle teneur de la phrase selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^19]: Introduite par le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^24]: En vigueur depuis le 1er janv. 2017.
-[^25]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^26]: RS 220
-[^27]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1843).
-[^28]: RS 235.1
-[^29]: RS 172.010
-[^30]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
-[^31]: Nouvelle teneur selon l’art. 20 de l’O du 17 déc. 2021 sur l’encouragement des activités nationales dans le domaine spatial, en vigueur depuis le 1er fév. 2022 (RO 2021 929).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^33]: En vigueur depuis le 1er janv. 2015
-[^34]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^35]: RS 414.20
-[^36]: En vigueur depuis le 1er janv. 2015.
-[^37]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
-[^38]: RS 172.010.1
-[^39]: [RO 1985 775, 1996 1807, 2000 187 art. 21 ch. 3 1861, 2004 4263 4871, 2008 683 4617 5747 annexe ch. 8, 2010 5461, 2011 3151 4541, 2012 3631 ch. I 8, 2013 2641]
-[^40]: Les mod. peuvent être consultées au RO 2013 4593.
-[^41]: RS 414.20
-[^42]: RO 2010 5461
-[^43]: Phrase insérée dans ledit art. jusqu’au 31 déc. 2014.
-[^44]: RS 414.20;en vigueur depuis le 1er janv. 2015.
+[^24]: Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^25]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
+[^26]: Abrogés par le ch. I de l’O du 26 oct. 2022, avec effet au 1er janv. 2023 (RO 2022 699).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2021, en vigueur depuis le 15 avr. 2021 (RO 2021 187).
+[^28]: FF 2021 705
+[^29]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2021, en vigueur depuis le 15 avr. 2021 (RO 2021 187).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^32]: En vigueur depuis le 1er janv. 2017.
+[^33]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^35]: RS 220
+[^36]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1843).
+[^37]: RS 235.1
+[^38]: RS 172.010
+[^39]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^40]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6607).
+[^41]: Nouvelle teneur selon l’art. 20 de l’O du 17 déc. 2021 sur l’encouragement des activités nationales dans le domaine spatial, en vigueur depuis le 1er fév. 2022 (RO 2021 929).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^50]: RS 414.20
+[^51]: Introduit par le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 699).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^53]: Nouvelle expression selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
+[^54]: RS 172.010.1
+[^55]: [RO 1985 775; 1996 1807; 2000 187 art. 21 ch. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 annexe ch. 8; 2010 5461; 2011 3151, 4541; 2012 3631 ch. I 8; 2013 2641]
+[^56]: Les mod. peuvent être consultées au RO 2013 4593.
+[^57]: RS 414.20
+[^58]: RO 2010 5461
+[^59]: Phrase insérée dans ledit art. jusqu’au 31 déc. 2014.
+[^60]: RS 414.20;en vigueur depuis le 1er janv. 2015.
