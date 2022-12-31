@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202044/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.12
 
 Mittelschulgesetz (MiSG)
-vom 27.03.2007 (Stand 01.11.2020)
+vom 27.03.2007 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 43 der Kantonsverfassung1),
@@ -22,8 +22,7 @@ auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Wirkungsziele
+Art. 1 Wirkungsziele
 1
 Dieses Gesetz soll ein Bildungsangebot sicherstellen, das
 a
@@ -35,8 +34,7 @@ vermittelt,
 c
 ihnen so die Übernahme verantwortungsvoller Aufgaben in der Gesellschaft und der Arbeitswelt ermöglicht,
 d
-sich mit den Veränderungen in Wissenschaft, Arbeitswelt und Gesellschaft
-weiterentwickelt und die Wettbewerbsfähigkeit des Kantons erhöht.
+sich mit den Veränderungen in Wissenschaft, Arbeitswelt und Gesellschaft weiterentwickelt und die Wettbewerbsfähigkeit des Kantons erhöht.
 2
 Es soll
 a
@@ -55,9 +53,7 @@ die Kommunikationsfähigkeit, das ethische Handeln und das kulturelle
 Verständnis der Schülerinnen und Schüler fördern,
 gleichwertige Bildungsangebote für die französischsprachigen und die
 deutschsprachigen Schülerinnen und Schüler sicherstellen,
-zum Ausgleich der Bildungschancen in sozialer, soziokultureller und regionaler Hinsicht, zur tatsächlichen Gleichstellung von Frau und Mann sowie
-zur Beseitigung von Benachteiligungen von Menschen mit Behinderungen
-beitragen.
+zum Ausgleich der Bildungschancen in sozialer, soziokultureller und regionaler Hinsicht, zur tatsächlichen Gleichstellung von Frau und Mann sowie zur Beseitigung von Benachteiligungen von Menschen mit Behinderungen beitragen.
 
 BSG 101.1
 * Änderungstabellen am Schluss des Erlasses
@@ -67,13 +63,11 @@ BSG 101.1
 
 2
 
-Art. 2
-Massnahmen
+Art. 2 Massnahmen
 1
 Zum Erreichen der Wirkungsziele werden kantonale Bildungsangebote bereitgestellt, Ausbildungsabschlüsse privater Anbieter anerkannt und Beiträge
 gewährt.
-Art. 3
-Berücksichtigung der Regionen
+Art. 3 Berücksichtigung der Regionen
 1
 Bildungsgänge mit besonderen Aufgaben können unter Berücksichtigung der
 Sprachregionen zentral angeboten werden.
@@ -81,8 +75,7 @@ Sprachregionen zentral angeboten werden.
 
 Die übrigen Bildungsgänge werden in der Regel regional angeboten.
 
-Art. 4
-Begriffe
+Art. 4 Begriffe
 1
 Mittelschulen im Sinne dieses Gesetzes sind allgemein bildende Schulen der
 Sekundarstufe II und umfassen Gymnasien und Fachmittelschulen. *
@@ -93,16 +86,14 @@ Sekundarstufe II bezeichnet diejenige Ausbildungsstufe, die an die Volksschulbil
 
 Tertiärstufe bezeichnet diejenige Ausbildungsstufe, die an die Sekundarstufe
 II anschliesst. *
-Art. 5
-Zusammenarbeit
+Art. 5 Zusammenarbeit
 1
 Die Bildungs- und Kulturdirektion schafft die Voraussetzungen für die Zusammenarbeit zwischen den Mittelschulen einerseits und den kantonalen Universitäten, den Eidgenössischen Technischen Hochschulen, den Fachhochschulen
 und den pädagogischen Hochschulen andererseits. *
 
 2 Kantonale Bildungsangebote
 2.1 Allgemeines
-Art. 6
-Bildungsangebote
+Art. 6 Bildungsangebote
 1
 Der Kanton
 a*
@@ -124,8 +115,7 @@ Hochschulstudiengänge vorbereiten.
 433.12
 
 2.2 Gymnasiale Bildungsgänge
-Art. 7
-Aufgaben
+Art. 7 Aufgaben
 1
 Gymnasiale Bildungsgänge bereiten die Schülerinnen und Schüler auf Studien an universitären oder pädagogischen Hochschulen vor und vermitteln eine
 breit gefächerte Grundbildung für andere Bildungsgänge der Tertiärstufe.
@@ -154,8 +144,7 @@ die physischen Fähigkeiten.
 4
 Sie werden mit schweizerisch anerkannten gymnasialen Maturitätsausweisen
 abgeschlossen.
-Art. 8
-Besondere Aufgaben
+Art. 8 Besondere Aufgaben
 1
 Gymnasiale Bildungsgänge können zu einer zweisprachigen Maturität führen,
 besondere Begabungen unterstützen oder spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sein.
@@ -163,8 +152,7 @@ besondere Begabungen unterstützen oder spezifisch auf die Bedürfnisse Erwachse
 
 Sie können weitere besondere Bildungsbedürfnisse befriedigen.
 
-Art. 9
-Dauer
+Art. 9 Dauer
 1
 Die gymnasialen Bildungsgänge dauern vier Jahre bis zur Maturität.
 2
@@ -179,13 +167,11 @@ diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen
 
 4
 
-Art. 9a *
-Organisation im deutschsprachigen Kantonsteil
+Art. 9a * Organisation im deutschsprachigen Kantonsteil
 1
 Im deutschsprachigen Kantonsteil werden die gymnasialen Bildungsgänge an
 kantonalen Gymnasien angeboten.
-Art. 10
-Organisation im französischsprachigen Kantonsteil *
+Art. 10 Organisation im französischsprachigen Kantonsteil *
 1
 Im französischsprachigen Kantonsteil wird das erste Jahr des gymnasialen
 Bildungsgangs an der section préparant aux écoles de maturité an kommunalen Volksschulen angeboten. *
@@ -196,10 +182,8 @@ dass das erste Jahr des gymnasialen Bildungsgangs an kantonalen Gymnasien angebo
 3
 
 Ab dem zweiten Jahr wird der gymnasiale Bildungsgang an kantonalen Gymnasien angeboten. *
-Art. 11
-
-Erstes Jahr des gymnasialen Bildungsgangs: Aufsicht, Führung
-und Entscheidbefugnisse *
+Art. 11 Erstes Jahr des gymnasialen Bildungsgangs: Aufsicht, Führung und
+Entscheidbefugnisse *
 1
 Wird das erste Jahr des gymnasialen Bildungsgangs an einem kantonalen
 Gymnasium angeboten, obliegen Aufsicht, Führung und Entscheidbefugnisse
@@ -209,8 +193,7 @@ den zuständigen Behörden gemäss der Mittelschulgesetzgebung. *
 Wird das erste Jahr des gymnasialen Bildungsgangs an einer kommunalen
 Volksschule angeboten, obliegen Aufsicht, Führung und Entscheidbefugnisse
 den zuständigen Behörden gemäss der Volksschulgesetzgebung. *
-Art. 12
-Lehrpläne
+Art. 12 Lehrpläne
 1
 Der Regierungsrat erlässt unter Vorbehalt von Absatz 3 die Lehrpläne für die
 gymnasialen Bildungsgänge. *
@@ -221,9 +204,7 @@ Der Lehrplan für das erste Jahr des französischsprachigen gymnasialen Bildungs
 
 Der Regierungsrat kann die Befugnis zum Erlass der Lehrpläne ganz oder
 teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 13
-
-Obligatorische Lehrmittel im ersten Jahr des gymnasialen Bildungsgangs *
+Art. 13 Obligatorische Lehrmittel im ersten Jahr des gymnasialen Bildungsgangs *
 1
 Die Bildungs- und Kulturdirektion kann die Verwendung von bestimmten Lehrmitteln für das erste Jahr des gymnasialen Bildungsgangs obligatorisch erklären, wenn die Ziele des Lehrplans und die Koordination es erfordern. *
 
@@ -235,8 +216,7 @@ Die Bildungs- und Kulturdirektion kann die Verwendung von bestimmten Lehrmitteln
 
 Für das erste Jahr des französischsprachigen gymnasialen Bildungsgangs
 gelten zudem die Bestimmungen der Volksschulgesetzgebung. *
-Art. 14
-Aufnahme
+Art. 14 Aufnahme
 1
 In den gymnasialen Bildungsgang können Schülerinnen und Schüler aufgenommen werden, wenn sich begründet annehmen lässt, dass sie den erhöhten
 Anforderungen des Unterrichts im Hinblick auf ein späteres Studium an einer
@@ -244,9 +224,7 @@ universitären Hochschule genügen werden.
 2
 
 Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 15
-
-Zulassungsbeschränkungen
+Art. 15 Zulassungsbeschränkungen
 1 Anordnung
 1
 Der Regierungsrat kann für gymnasiale Bildungsgänge mit besonderen Aufgaben Zulassungsbeschränkungen anordnen.
@@ -261,8 +239,7 @@ die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit nic
 eine ordnungsgemässe Ausbildung nicht mehr sichergestellt werden
 kann.
 
-Art. 16
-2 Eignung
+Art. 16 2 Eignung
 1
 Bei Zulassungsbeschränkungen entscheidet die Eignung der Kandidatinnen
 und Kandidaten für den gymnasialen Bildungsgang mit besonderen Aufgaben.
@@ -274,9 +251,7 @@ entsprechenden Bildungsgang bezogen ist.
 
 Der Regierungsrat regelt die Eignungsabklärung durch Verordnung. Er kann
 diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 17
-
-Schulungsort
+Art. 17 Schulungsort
 1 Kommunale Volksschulen
 1
 Wird das erste Jahr des gymnasialen Bildungsgangs an kommunalen Volksschulen angeboten, richtet sich der Schulungsort nach der Volksschulgesetzgebung. *
@@ -285,8 +260,7 @@ Wird das erste Jahr des gymnasialen Bildungsgangs an kommunalen Volksschulen ang
 
 6
 
-Art. 18
-2 Kantonale Gymnasien
+Art. 18 2 Kantonale Gymnasien
 1
 Wird das erste Jahr des gymnasialen Bildungsgangs an kantonalen Gymnasien angeboten, ist die Wahl des Schulungsortes unter Vorbehalt von Absatz 3
 frei. *
@@ -298,13 +272,11 @@ Ab dem zweiten Jahr des gymnasialen Bildungsgangs ist die Wahl des Schulungsorte
 Die zuständige Stelle der Bildungs- und Kulturdirektion kann zum Ausgleich
 der Klassenbestände oder aus anderen wichtigen Gründen Schülerinnen und
 Schüler einem kantonalen Gymnasium zuweisen. *
-Art. 19
-Promotionen und Maturitätsprüfungen
+Art. 19 Promotionen und Maturitätsprüfungen
 1
 Der Regierungsrat regelt die Promotionen und die Maturitätsprüfungen durch
 Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 20
-Kantonale Maturitätskommission
+Art. 20 Kantonale Maturitätskommission
 1
 Die kantonale Maturitätskommission ist verantwortlich für die gymnasialen
 Maturitätsprüfungen.
@@ -324,14 +296,13 @@ Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer, die Aufgaben und di
 Die Bildungs- und Kulturdirektion ernennt die Mitglieder. *
 
 2.3 Fachmittelschulbildungsgänge
-Art. 21
-Aufgaben
+Art. 21 Aufgaben
 1
 Fachmittelschulbildungsgänge bereiten die Schülerinnen und Schüler auf Studien an Fachhochschulen, pädagogischen Hochschulen und höheren Fachschulen vor. *
 2
 
-Sie vermitteln eine vertiefte Allgemeinbildung, die sich an den Ansprüchen der
-weiterführenden Bildungsgänge der Tertiärstufe orientiert, und setzen anwendungsorientierte Schwerpunkte im Bereich der angebotenen Berufsfelder.
+Sie vermitteln eine vertiefte Allgemeinbildung, die sich an den Ansprüchen
+der weiterführenden Bildungsgänge der Tertiärstufe orientiert, und setzen anwendungsorientierte Schwerpunkte im Bereich der angebotenen Berufsfelder.
 3
 
 a
@@ -355,8 +326,7 @@ die physischen Fähigkeiten.
 4
 Sie werden mit schweizerisch anerkannten Fachmittelschulausweisen oder
 schweizerisch anerkannten Fachmaturitätsausweisen abgeschlossen.
-Art. 22
-Besondere Aufgaben
+Art. 22 Besondere Aufgaben
 1
 Fachmittelschulbildungsgänge können zu zweisprachigen Abschlüssen führen, besondere Begabungen unterstützen oder spezifisch auf die Bedürfnisse
 Erwachsener ausgerichtet sein.
@@ -364,28 +334,24 @@ Erwachsener ausgerichtet sein.
 
 Sie können weitere besondere Bildungsbedürfnisse befriedigen.
 
-Art. 23
-Dauer
+Art. 23 Dauer
 1
 Die Fachmittelschulbildungsgänge dauern mindestens drei Jahre.
 2
 
 Der Regierungsrat legt die Dauer durch Verordnung fest. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 24
-Organisation
+Art. 24 Organisation
 1
 Die Fachmittelschulbildungsgänge werden an kantonalen Fachmittelschulen
 oder Fachmittelschulabteilungen angeboten.
-Art. 25
-Lehrpläne
+Art. 25 Lehrpläne
 1
 Der Regierungsrat erlässt die Lehrpläne für die Fachmittelschulbildungsgänge.
 2
 
 Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion
 übertragen. *
-Art. 26
-Aufnahme
+Art. 26 Aufnahme
 1
 In die Fachmittelschulbildungsgänge können Schülerinnen und Schüler aufgenommen werden, wenn sich begründet annehmen lässt, dass sie die Berufsfeldeignung mitbringen und den Anforderungen des Unterrichts im Hinblick auf
 ein späteres Studium an einer Fachhochschule genügen werden.
@@ -397,9 +363,7 @@ Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung.
 
 8
 
-Art. 27
-
-Zulassungsbeschränkungen
+Art. 27 Zulassungsbeschränkungen
 1 Anordnung
 1
 Der Regierungsrat kann für einzelne Fachmittelschulbildungsgänge Zulassungsbeschränkungen anordnen.
@@ -413,8 +377,7 @@ nicht genügend Ausbildungsplätze im weiterführenden Bildungsgang der
 Tertiärstufe vorhanden sind und
 die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit nicht zulassen.
 
-Art. 28
-2 Eignung
+Art. 28 2 Eignung
 1
 Bei Zulassungsbeschränkungen entscheidet die Eignung der Kandidatinnen
 und Kandidaten für den Fachmittelschulbildungsgang.
@@ -426,8 +389,7 @@ entsprechenden Bildungsgang bezogen ist.
 
 Der Regierungsrat regelt die Eignungsabklärung durch Verordnung. Er kann
 diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 29
-Schulungsort
+Art. 29 Schulungsort
 1
 Die Wahl des Schulungsortes ist unter Vorbehalt von Absatz 2 frei.
 2
@@ -435,13 +397,11 @@ Die Wahl des Schulungsortes ist unter Vorbehalt von Absatz 2 frei.
 Die zuständige Stelle der Bildungs- und Kulturdirektion kann zum Ausgleich
 der Klassenbestände oder aus anderen wichtigen Gründen Schülerinnen und
 Schüler einer kantonalen Fachmittelschule oder Fachmittelschulabteilung zuweisen. *
-Art. 30
-Promotionen und Abschlussprüfungen
+Art. 30 Promotionen und Abschlussprüfungen
 1
 Der Regierungsrat regelt die Promotionen und die Fachmittelschulausweisund Fachmaturitätsprüfungen durch Verordnung. Er kann diese Befugnis ganz
 oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 31
-Kantonale Prüfungskommission Fachmittelschulen
+Art. 31 Kantonale Prüfungskommission Fachmittelschulen
 1
 Die kantonale Prüfungskommission Fachmittelschulen ist verantwortlich für
 die Fachmittelschulausweis- und Fachmaturitätsprüfungen.
@@ -485,8 +445,7 @@ Der Regierungsrat regelt diese Bildungsgänge und die Abschlussprüfungen
 durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungsund Kulturdirektion übertragen. *
 
 2.5 Kantonale Mittelschulen
-Art. 33
-Organisation
+Art. 33 Organisation
 1
 Der Kanton führt Gymnasien.
 2
@@ -501,8 +460,7 @@ Mittelschulen.
 4
 
 Die nähere Organisation der Mittelschulen sowie die Aufgaben und Befugnisse der Schulorgane werden in den Schulreglementen geregelt.
-Art. 34
-Führung
+Art. 34 Führung
 1
 Die Mittelschulen werden durch Schulleitungen geführt.
 
@@ -524,8 +482,7 @@ Mitglieder. *
 
 Der Regierungsrat regelt Aufgaben und Befugnisse der Schulleitungen durch
 Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 35
-Konferenz der Schulleitungen
+Art. 35 Konferenz der Schulleitungen
 1
 Die Konferenz der Schulleitungen der Gymnasien setzt sich zusammen aus je
 einem Schulleitungsmitglied der kantonalen Gymnasien. Sie kann durch weitere Vertretungen ergänzt werden.
@@ -542,8 +499,7 @@ Kulturdirektion in allgemeinen Fragen der Mittelschulen und der Bildungsgänge. 
 
 Der Regierungsrat regelt die Aufgaben und Organisation der Konferenzen
 durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungsund Kulturdirektion übertragen. *
-Art. 36
-Schulkommission
+Art. 36 Schulkommission
 1
 Die Bildungs- und Kulturdirektion setzt für jede Mittelschule eine Schulkommission ein und ernennt deren Mitglieder. Sie kann die gleiche Schulkommission für mehrere Mittelschulen einsetzen. *
 2
@@ -551,13 +507,11 @@ Die Bildungs- und Kulturdirektion setzt für jede Mittelschule eine Schulkommiss
 Die Schulkommission
 
 a
-b*
-c
-d
-
 unterstützt die regionale Verankerung der Schulen,
-erlässt unter Vorbehalt der Genehmigung durch die Bildungs- und Kulturdirektion die Schulreglemente,
+b * erlässt unter Vorbehalt der Genehmigung durch die Bildungs- und Kulturdirektion die Schulreglemente,
+c
 verfügt Wegweisungen gemäss Artikel 44 Absatz 4 und
+d
 berät die Schulleitung in strategischen Fragen.
 
 11
@@ -567,21 +521,18 @@ berät die Schulleitung in strategischen Fragen.
 3
 
 Der Regierungsrat regelt Zusammensetzung, Amtsdauer, Aufgaben und Befugnisse sowie die Organisation der Schulkommissionen durch Verordnung.
-Art. 37
-Lehrerkonferenzen
+Art. 37 Lehrerkonferenzen
 1
 Die Lehrerkonferenzen sind beratende Organe der Schulleitung.
 2
 
 Sie befassen sich insbesondere mit pädagogischen Fragen und mit Fragen
 der Schulentwicklung und der Schulorganisation.
-Art. 38
-Lehrkräfte
+Art. 38 Lehrkräfte
 1
 Die Lehrkräfte sind mit ihrem Unterricht massgeblich dafür verantwortlich,
 dass die Aufgaben der Bildungsgänge erfüllt werden.
-Art. 39
-Anstellungsverhältnis
+Art. 39 Anstellungsverhältnis
 1
 Das Anstellungsverhältnis der Lehrkräfte und der Personen, die eine Funktion
 in der Schulleitung, in der Schuladministration oder in schulbezogenen
@@ -590,18 +541,14 @@ Lehrkräften geregelt.
 2
 
 Mitarbeiterinnen und Mitarbeiter mit anderen Funktionen sind der Personalgesetzgebung unterstellt.
-Art. 40
-Mitwirkung der Lehrkräfte
+Art. 40 Mitwirkung der Lehrkräfte
 1
 Eine Vertretung der Lehrkräfte nimmt mit beratender Stimme und Antragsrecht an den Verhandlungen der Schulkommission teil.
-Art. 41
-Mitwirkung der Schülerinnen und Schüler
+Art. 41 Mitwirkung der Schülerinnen und Schüler
 1
 Der Regierungsrat regelt die Mitwirkung der Schülerinnen und Schüler durch
 Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 42
-
-Absenzen und Disziplin im ersten Jahr des gymnasialen Bildungsgangs *
+Art. 42 Absenzen und Disziplin im ersten Jahr des gymnasialen Bildungsgangs *
 1
 Die Absenzen, Dispensationen, disziplinarischen Massnahmen und die vorzeitige Entlassung aus der Schulpflicht richten sich im ersten Jahr des gymnasialen Bildungsgangs nach der Volksschulgesetzgebung. *
 2
@@ -612,10 +559,7 @@ Die Zuständigkeiten richten sich nach Artikel 11. *
 
 12
 
-Art. 43
-
-Regeln des Zusammenlebens und Unterrichtsbesuch ab dem
-zweiten Jahr des gymnasialen Bildungsgangs *
+Art. 43 Regeln des Zusammenlebens und Unterrichtsbesuch ab dem zweiten Jahr des gymnasialen Bildungsgangs *
 1
 Die Schülerinnen und Schüler haben die Regeln der Schule für das Zusammenleben einzuhalten und die Anordnungen der Lehrkräfte und der Schulleitung zu befolgen.
 2
@@ -624,12 +568,10 @@ Der Besuch des Unterrichts ist für die Schülerinnen und Schüler obligatorisch
 sofern die Schulleitung nichts anderes bestimmt.
 3
 
-Der Regierungsrat regelt Absenzen und Dispensationen durch Verordnung. Er
-kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion
+Der Regierungsrat regelt Absenzen und Dispensationen durch Verordnung.
+Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion
 übertragen. *
-Art. 44
-
-Disziplin und Massnahmen ab dem zweiten Jahr des gymnasialen
+Art. 44 Disziplin und Massnahmen ab dem zweiten Jahr des gymnasialen
 Bildungsgangs *
 1
 Die Schulleitung und die Lehrkräfte ergreifen in erster Linie pädagogische
@@ -652,13 +594,12 @@ vom Unterricht ausschliessen. Bleibt dies ohne Erfolg, kann sie die Wegweisung v
 
 Die Parteien sind vorgängig anzuhören. Allfällige Beschwerden haben keine
 aufschiebende Wirkung, ausser die instruierende Behörde ordnet sie an.
-Art. 45
-Befreiung von der Anzeigepflicht
+Art. 45 Befreiung von der Anzeigepflicht
 1
-Die Beratungs- und Gesundheitsdienste, die Lehrkräfte und die Aufsichtsbehörden sind von der Anzeigepflicht für von Amtes wegen zu verfolgende Verbrechen an die zuständige Strafverfolgungsbehörde gemäss Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 1) befreit, soweit
+Die Beratungs- und Gesundheitsdienste, die Lehrkräfte und die Aufsichtsbehörden sind von der Anzeigepflicht für von Amtes wegen zu verfolgende Verbrechen an die zuständige Strafverfolgungsbehörde gemäss Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)2) befreit, soweit
 das Wohl der Schülerinnen und Schüler dies erfordert. *
 
-1)
+2)
 
 BSG 271.1
 
@@ -666,15 +607,12 @@ BSG 271.1
 
 433.12
 
-Art. 46
-
-Eltern
+Art. 46 Eltern
 1 Im ersten Jahr des gymnasialen Bildungsgangs *
 1
 Die Rechte und Pflichten der Eltern von Schülerinnen und Schülern im ersten
 Jahr des gymnasialen Bildungsgangs richten sich nach der Volksschulgesetzgebung. *
-Art. 47
-2 Ab dem zweiten Jahr des gymnasialen Bildungsgangs *
+Art. 47 2 Ab dem zweiten Jahr des gymnasialen Bildungsgangs *
 1
 Die zuständigen Organe der Mittelschulen und die Eltern sind soweit nötig zur
 gegenseitigen Information über die schulischen Leistungen und das Verhalten
@@ -689,7 +627,7 @@ Eltern von minderjährigen Schülerinnen und Schülern sind zur Zusammenarbeit m
 4
 
 Die den Eltern übertragenen Rechte und Pflichten werden von den im
-Schweizerischen Zivilgesetzbuch2) bezeichneten Personen und nach dessen
+Schweizerischen Zivilgesetzbuch3) bezeichneten Personen und nach dessen
 Bestimmungen wahrgenommen.
 
 3 Anerkennen von Ausbildungsabschlüssen privater Anbieter
@@ -714,7 +652,7 @@ Die Anerkennung der gymnasialen Ausbildungsabschlüsse gilt hinsichtlich
 des ersten Jahrs des gymnasialen Bildungsgangs zugleich als Bewilligung zur
 Führung einer Privatschule im Sinne der Volksschulgesetzgebung. *
 
-2)
+3)
 
 SR 210
 
@@ -748,11 +686,14 @@ die schweizerischen oder interkantonalen Bestimmungen beachten und
 mit Abschlussprüfungen unter der Verantwortung einer kantonalen Kommission und nach den kantonalen Bestimmungen abgeschlossen werden.
 5
 Der Regierungsrat regelt die Anerkennung durch Verordnung.
+6
+
+Der Regierungsrat regelt die Verfügungsbefugnisse der privaten Anbieter im
+Bereich der Ausbildungsabschlüsse durch Verordnung. Er kann diese Befugnis
+ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 
 4 Gewähren von Beiträgen
-Art. 49
-
-Beiträge an Bildungsgänge mit anerkannten Abschlüssen privater
+Art. 49 Beiträge an Bildungsgänge mit anerkannten Abschlüssen privater
 Anbieter
 1
 Der Kanton kann Beiträge an Bildungsgänge und Ausbildungsabschlüsse privater Anbieter leisten, sofern die Ausbildungsabschlüsse kantonal anerkannt
@@ -778,8 +719,7 @@ Der Regierungsrat regelt das Nähere durch Verordnung.
 
 433.12
 
-Art. 50
-Weitere Beiträge
+Art. 50 Weitere Beiträge
 1
 Der Kanton kann Beiträge an spezielle Bildungsgänge privater Anbieter, die
 auf bestimmte Hochschulstudiengänge vorbereiten, leisten, sofern die kantonalen Vorgaben eingehalten werden.
@@ -790,15 +730,13 @@ Wirtschaftskraft des Kantons geführt werden und einen international anerkannten
 3
 
 Der Kanton kann weitere Bildungsbestrebungen wie Pilotprojekte, Massnahmen zur Bildungs- und Qualitätsentwicklung, besondere Veranstaltungen im
-Rahmen des Lehrplans, kulturelle Veranstaltungen von und für Schulen und die
-Information und Dokumentation mit Beiträgen unterstützen.
-Art. 51
-Ausgabenbefugnisse
+Rahmen des Lehrplans, kulturelle Veranstaltungen von und für Schulen und
+die Information und Dokumentation mit Beiträgen unterstützen.
+Art. 51 Ausgabenbefugnisse
 1
 Über Beiträge und Auflagen beschliesst das gemäss der Gesetzgebung über
 die Steuerung von Finanzen und Leistungen zuständige Organ.
-Art. 52
-Leistungsverträge
+Art. 52 Leistungsverträge
 1
 Die zuständige Stelle der Bildungs- und Kulturdirektion schliesst mit den privaten Anbietern Leistungsverträge ab. *
 2
@@ -806,8 +744,7 @@ Die zuständige Stelle der Bildungs- und Kulturdirektion schliesst mit den priva
 Die Leistungsverträge regeln die zu erbringenden Bildungsangebote, die damit verbundenen Qualitätsvorgaben sowie das Reporting und Controlling.
 
 5 Steuerung der Bildungsangebote
-Art. 53
-Bedarfserhebung und Planung
+Art. 53 Bedarfserhebung und Planung
 1
 Die Bildungs- und Kulturdirektion erhebt und analysiert regelmässig den Bedarf an Leistungen und legt die qualitativen Standards für das Angebot fest. *
 2
@@ -826,8 +763,7 @@ die Qualität des Angebots. *
 
 16
 
-Art. 54
-Bildungsangebote
+Art. 54 Bildungsangebote
 1
 Der Regierungsrat beschliesst, welche Bildungsangebote geführt werden. Er
 beschliesst dabei insbesondere,
@@ -840,15 +776,12 @@ mit welchen Berufsfeldern Fachmittelschulbildungsgänge im Kanton
 angeboten werden.
 2
 Er beschliesst über Errichtung und Aufhebung kantonaler Mittelschulen.
-Art. 55
-
-Leistungsvereinbarungen
+Art. 55 Leistungsvereinbarungen
 1 Abschluss
 1
 Die zuständige Stelle der Bildungs- und Kulturdirektion schliesst mit den
 kantonalen Mittelschulen Leistungsvereinbarungen ab. *
-Art. 56
-2 Inhalt
+Art. 56 2 Inhalt
 1
 Die Leistungsvereinbarungen regeln die zu erbringenden Bildungsangebote,
 die damit verbundenen Qualitätsvorgaben und finanziellen Mittel sowie die Verantwortlichkeiten.
@@ -856,27 +789,22 @@ die damit verbundenen Qualitätsvorgaben und finanziellen Mittel sowie die Veran
 
 Die Bildungsangebote können auch Weiterbildungsangebote im Sinne des
 Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die
-Berufsberatung (BerG)1) umfassen. *
+Berufsberatung (BerG)4) umfassen. *
 3
 
 Die zuständige Stelle der Bildungs- und Kulturdirektion sorgt für ein regelmässiges Reporting und Controlling. *
 
 6 Finanzierung der kantonalen Bildungsangebote
-Art. 57
-Finanzierung des ersten Jahrs des gymnasialen Bildungsgangs *
+Art. 57 Finanzierung des ersten Jahrs des gymnasialen Bildungsgangs *
 1
 Die Finanzierung des ersten Jahrs des gymnasialen Bildungsgangs richtet
 sich nach der Finanz- und Lastenausgleichsgesetzgebung. *
-Art. 58 *
-
-…
-
-Art. 59
-Finanzierung der übrigen kantonalen Bildungsangebote
+Art. 58 * …
+Art. 59 Finanzierung der übrigen kantonalen Bildungsangebote
 1
 Die Kosten für die übrigen kantonalen Bildungsangebote trägt der Kanton.
 
-1)
+4)
 
 BSG 435.11
 
@@ -884,8 +812,7 @@ BSG 435.11
 
 433.12
 
-Art. 60
-Mensen und Internate
+Art. 60 Mensen und Internate
 1
 Der Kanton kann sich an den jährlichen Kosten von Mensen und Internaten
 beteiligen, sofern solche Einrichtungen aus pädagogischen oder unterrichtsorganisatorischen Gründen notwendig sind und sie nicht kostendeckend geführt
@@ -894,14 +821,11 @@ werden können.
 
 Der Regierungsrat regelt die Finanzierung durch Verordnung. Er kann diese
 Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
-Art. 61
-
-Gebühren
+Art. 61 Gebühren
 1 Im ersten Jahr des gymnasialen Bildungsgangs *
 1
 Das erste Jahr des gymnasialen Bildungsgangs ist unentgeltlich. *
-Art. 62
-2 Ab dem zweiten Jahr des gymnasialen Bildungsgangs *
+Art. 62 2 Ab dem zweiten Jahr des gymnasialen Bildungsgangs *
 1
 Der Unterricht ab dem zweiten Jahr des gymnasialen Bildungsgangs ist unentgeltlich. Vorbehalten bleiben die nachfolgenden Absätze. *
 2
@@ -924,20 +848,17 @@ Die Schülerinnen und Schüler tragen die Kosten für die persönlichen Schulmat
 
 Der Regierungsrat regelt die Gebühren durch Verordnung.
 
-Art. 63
-Entschädigungen
+Art. 63 Entschädigungen
 1
 Der Regierungsrat regelt die Entschädigung der Mitglieder der kantonalen
 Maturitätskommission, der kantonalen Prüfungskommission Fachmittelschulen
-sowie der Prüfungsexpertinnen und -experten durch Verordnung. Er kann diese
-Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
+sowie der Prüfungsexpertinnen und -experten durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 
 433.12
 
 18
 
-Art. 64
-Ausgabenbefugnisse
+Art. 64 Ausgabenbefugnisse
 1
 Der Regierungsrat bewilligt die notwendigen Ausgaben zur Finanzierung der
 kantonalen Bildungsangebote. Die Ausgabenbefugnisse der Bildungs- und Kulturdirektion bleiben vorbehalten. *
@@ -946,8 +867,7 @@ kantonalen Bildungsangebote. Die Ausgabenbefugnisse der Bildungs- und Kulturdire
 Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
 
 7 Interkantonale Zusammenarbeit
-Art. 65
-Interkantonaler Schulbesuch
+Art. 65 Interkantonaler Schulbesuch
 1
 Die zuständige Stelle der Bildungs- und Kulturdirektion kann Schülerinnen
 und Schülern mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons im
@@ -957,7 +877,7 @@ Wohnsitzkanton, die Schülerin oder den Schüler oder durch einen Dritten sicher
 2
 
 Die Schulgebühren für Schülerinnen und Schüler mit stipendienrechtlichem
-Wohnsitz ausserhalb des Kantons richten sich nach den Tarifen des Regionalen Schulabkommens vom 23. November 2007 über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)1). *
+Wohnsitz ausserhalb des Kantons richten sich nach den Tarifen des Regionalen Schulabkommens vom 23. November 2007 über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)5). *
 3
 
 Der Kanton kann bei Schülerinnen und Schülern mit stipendienrechtlichem
@@ -971,13 +891,12 @@ die konkreten ausserkantonalen Bildungsgänge akzeptiert hat.
 5
 
 Der Regierungsrat regelt den ausserkantonalen Schulbesuch durch Verordnung.
-Art. 66
-Interkantonale Schulgeldvereinbarungen
+Art. 66 Interkantonale Schulgeldvereinbarungen
 1
 Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über
 Schulgeldbeiträge abzuschliessen.
 
-1)
+5)
 
 BSG 439.14-1
 
@@ -986,8 +905,7 @@ BSG 439.14-1
 433.12
 
 8 Datenschutz und Rechtspflege
-Art. 67
-Datenschutz
+Art. 67 Datenschutz
 1
 Die Bearbeitung und die Bekanntgabe von Personendaten von Schülerinnen
 und Schülern richten sich nach der Datenschutzgesetzgebung. *
@@ -996,7 +914,8 @@ und Schülern richten sich nach der Datenschutzgesetzgebung. *
 Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
 einander im Einzelfall Daten von Schülerinnen und Schülern, einschliesslich
 besonders schützenswerter Daten, bekannt geben, wenn diese zur Erfüllung
-der jeweiligen gesetzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben vorbehalten. *
+der jeweiligen gesetzlichen Aufgabe zwingend erforderlich sind. Besondere
+Geheimhaltungspflichten bleiben vorbehalten. *
 3
 
 Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
@@ -1009,8 +928,7 @@ Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbei
 
 Der Regierungsrat regelt die Bearbeitung nicht besonders schützenswerter
 Personendaten durch Verordnung. *
-Art. 68
-Rechtspflege
+Art. 68 Rechtspflege
 1
 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann
 Beschwerde bei der Bildungs- und Kulturdirektion geführt werden. Vorbehalten
@@ -1019,7 +937,7 @@ bleibt Absatz 4. *
 
 Verfügungen und Beschwerdeentscheide der Bildungs- und Kulturdirektion
 können nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG)1) angefochten werden. *
+Verwaltungsrechtspflege (VRPG)6) angefochten werden. *
 3
 
 Beschwerden gegen Zeugnisnoten und Prüfungsergebnisse werden nur auf
@@ -1029,7 +947,7 @@ Rechtsverletzungen hin überprüft.
 Gegen Verfügungen, die gestützt auf dieses Gesetz von kommunalen Behörden erlassen werden, kann Beschwerde gemäss den Bestimmungen der
 Volksschulgesetzgebung geführt werden. *
 
-1)
+6)
 
 BSG 155.21
 
@@ -1038,13 +956,11 @@ BSG 155.21
 20
 
 9 Vollzug
-Art. 69
-Regierungsrat
+Art. 69 Regierungsrat
 1
 Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes notwendigen
 Ausführungsbestimmungen durch Verordnung.
-Art. 70
-Bildungs- und Kulturdirektion *
+Art. 70 Bildungs- und Kulturdirektion *
 1
 Die Bildungs- und Kulturdirektion genehmigt die Schulreglemente. *
 2
@@ -1070,16 +986,13 @@ e
 Sie vollzieht die Gesetzgebung von Bund und Kanton, soweit die Gesetzgebung nicht andere Organisationseinheiten dafür zuständig erklärt.
 
 10 Übergangs- und Schlussbestimmungen
-Art. 71
-Bisherige Bildungsgänge
+Art. 71 Bisherige Bildungsgänge
 1
 Schülerinnen und Schüler, die Bildungsgänge nach bisherigem Recht begonnen haben, schliessen diese auch nach bisherigem Recht ab.
-Art. 72
-Hängige Verfahren
+Art. 72 Hängige Verfahren
 1
 Hängige Verfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt. Die Rechtsmittel richten sich nach bisherigem Recht.
-Art. 73
-Kommissionen
+Art. 73 Kommissionen
 1
 Die nach bisherigem Recht bestellten Kommissionen bleiben bis zum Ablauf
 der Amtsdauer im Amt und erfüllen ab Inkrafttreten dieses Gesetzes die neu
@@ -1089,8 +1002,7 @@ zugewiesenen Aufgaben.
 
 433.12
 
-Art. 74
-Änderung von Erlassen
+Art. 74 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -1115,8 +1027,7 @@ UniG; BSG 436.11)
 Gesetz vom 8. September 2004 über die deutschsprachige Pädagogische
 Hochschule (PHG; BSG 436.91)
 
-Art. 75
-Aufhebung von Erlassen
+Art. 75 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -1126,8 +1037,7 @@ Gesetz vom 12. September 1995 über die Maturitätsschulen (MaSG; BSG
 433.11),
 Diplommittelschulgesetz vom 17. Februar 1986 (BSG 433.51).
 
-Art. 76
-Inkrafttreten
+Art. 76 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -1642,6 +1552,7 @@ Beschluss
 16.09.2020
 16.09.2020
 16.09.2020
+08.03.2022
 
 433.12
 Inkrafttreten
@@ -1668,6 +1579,7 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2023
 
 Element
 Art. 36 Abs. 2, b
@@ -1693,6 +1605,7 @@ Art. 68 Abs. 2
 Art. 70
 Art. 70 Abs. 1
 Art. 70 Abs. 3
+Art. 48 Abs. 6
 
 Änderung
 geändert
@@ -1718,6 +1631,7 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 20-098
@@ -1743,6 +1657,7 @@ BAG-Fundstelle
 20-098
 20-098
 20-098
+22-078
 
 433.12
 
@@ -2002,6 +1917,7 @@ Art. 48 Abs. 2
 Art. 48 Abs. 3
 Art. 48 Abs. 4
 Art. 48 Abs. 4
+Art. 48 Abs. 6
 Art. 50 Abs. 2
 Art. 52 Abs. 1
 Art. 53 Abs. 1
@@ -2015,7 +1931,6 @@ Art. 57
 Art. 57 Abs. 1
 Art. 58
 Art. 60 Abs. 2
-Art. 61
 
 433.12
 Beschluss
@@ -2050,6 +1965,7 @@ Beschluss
 16.09.2020
 21.03.2012
 16.09.2020
+08.03.2022
 21.03.2012
 16.09.2020
 16.09.2020
@@ -2063,7 +1979,6 @@ Beschluss
 10.06.2014
 01.02.2011
 16.09.2020
-10.06.2014
 
 Inkrafttreten
 01.11.2020
@@ -2097,6 +2012,7 @@ Inkrafttreten
 01.11.2020
 01.08.2012
 01.11.2020
+01.01.2023
 01.08.2012
 01.11.2020
 01.11.2020
@@ -2110,7 +2026,6 @@ Inkrafttreten
 01.08.2017
 01.08.2012
 01.11.2020
-01.08.2017
 
 Änderung
 geändert
@@ -2144,6 +2059,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2157,7 +2073,6 @@ Titel geändert
 geändert
 aufgehoben
 geändert
-Titel geändert
 
 BAG-Fundstelle
 20-098
@@ -2191,6 +2106,7 @@ BAG-Fundstelle
 20-098
 12-61
 20-098
+22-078
 12-61
 20-098
 20-098
@@ -2204,10 +2120,10 @@ BAG-Fundstelle
 15-012
 11-105 | 12-11
 20-098
-15-012
 
 433.12
 Element
+Art. 61
 Art. 61 Abs. 1
 Art. 62
 Art. 62 Abs. 1
@@ -2237,6 +2153,7 @@ Beschluss
 10.06.2014
 10.06.2014
 10.06.2014
+10.06.2014
 16.09.2020
 16.09.2020
 16.09.2020
@@ -2262,6 +2179,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2017
 01.11.2020
 01.11.2020
 01.11.2020
@@ -2284,6 +2202,7 @@ Inkrafttreten
 01.08.2017
 
 Änderung
+Titel geändert
 geändert
 Titel geändert
 geändert
@@ -2309,6 +2228,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+15-012
 15-012
 15-012
 15-012
