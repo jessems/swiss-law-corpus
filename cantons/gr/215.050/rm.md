@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192723/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/242146/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart il pajament anticipà da contribuziuns al
 mantegniment per uffants cun dretg da mantegniment *
-dals 31-05-1986 (versiun dals 01-01-2021)
+dals 31-05-1986 (versiun dals 01-01-2023)
 
 sa basond sin l'art. 293 al. 2 dal cudesch civil svizzer (CCS)1) e sin l'art. 51b2) da la
 lescha introductiva chantunala tar il CCS3)
@@ -43,7 +43,7 @@ Limitaziun
 1. prestaziuns
 1
 Las contribuziuns al mantegniment vegnan anticipadas sin il pli fin a la summa
-da 730 francs per uffant e per mais. *
+da 764 francs per uffant e per mais. *
 1)
 2)
 3)
@@ -68,19 +68,19 @@ Il dretg sin il pajament anticipà da contribuziuns al mantegniment exista mo,
 uschenavant ch'ils suandants limits d'entrada na vegnan betg surpassads ensemen
 cun las contribuziuns al mantegniment anticipadas: *
 a) * tar il genitur senza obligaziun che viva sulet in'entrada annuala da
-43 823 francs plus 7304 francs per mintga uffant supplementar cun dretg da
+45 817 francs plus 7636 francs per mintga uffant supplementar cun dretg da
 mantegniment;
 b) * tar il genitur senza obligaziun ch'è maridà u che viva en ina relaziun
-sumeglianta a la lètg in'entrada annuala netta da 58 430 francs inclusiv
-l'entrada da la partenaria u dal partenari plus 7304 francs per mintga uffant
+sumeglianta a la lètg in'entrada annuala netta da 61 090 francs inclusiv
+l'entrada da la partenaria u dal partenari plus 7636 francs per mintga uffant
 supplementar cun dretg da mantegniment;
-c) * tar la mesa orfna u tar il mez orfen in'entrada annuala netta da 14 608 francs.
+c) * tar la mesa orfna u tar il mez orfen in'entrada annuala netta da 15 272 francs.
 2
 Sch'il genitur senza obligaziun ubain sche sia partenaria u sche ses partenari sto
 procurar per il mantegniment d'uffants che n'èn betg affidads a sia tgira, s'augmenta
 il limit d'entrada per l'import dals pajaments da mantegniment effectivs.
 3
-La part da tut la facultad netta che surpassa l'import liber da 73 038 francs vegn
+La part da tut la facultad netta che surpassa l'import liber da 76 362 francs vegn
 quintada per in 10avel tar l'entrada. *
 Art. 5 *
 3. basa da calculaziun
@@ -90,7 +90,7 @@ da la valur da locaziun da l'immobiglia abitada sez al domicil, sminuida per las
 expensas che stattan en in connex direct cun l'obtenziun da l'entrada (custs per
 realisar il gudogn, custs per la tgira d'uffants, expensas professiunalas a norma dal
 dretg da taglia e.u.v.) sco er sminuida per tut las prestaziuns ad assicuranzas socialas
-che pon vegnir deducidas tenor il dretg chantunal da taglia 1).
+che pon vegnir deducidas tenor il dretg chantunal da taglia6).
 2
 Sco facultad netta decisiva vala tut la facultad movibla ed immovibla suenter la
 deducziun dals debits.
@@ -112,7 +112,7 @@ I n'exista nagin dretg sin in pajament anticipà, sche:
 a)
 i po vegnir spetgà da l'uffant ch'el finanzieschia ses mantegniment or d'agen
 gudogn u or d'agens meds;
-1)
+6)
 
 2
 
@@ -198,9 +198,9 @@ Entrada en vigur
 Questa ordinaziun entra en vigur il 1. da schaner 1987.
 2
 Cun quest termin vegn abolida l'ordinaziun davart il pajament anticipà da
-contribuziuns al mantegniment per uffants minorens dals 27 da settember 19771).
+contribuziuns al mantegniment per uffants minorens dals 27 da settember 19777).
 
-1)
+7)
 
 4
 
@@ -238,6 +238,11 @@ Conclus
 15-12-2020
 15-12-2020
 15-12-2020
+20-12-2022
+20-12-2022
+20-12-2022
+20-12-2022
+20-12-2022
 
 Entrada en vigur
 01-01-1987
@@ -268,6 +273,11 @@ Entrada en vigur
 01-01-2021
 01-01-2021
 01-01-2021
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
 
 Element
 relasch
@@ -298,6 +308,11 @@ Art. 4 al. 1, a)
 Art. 4 al. 1, b)
 Art. 4 al. 1, c)
 Art. 4 al. 3
+Art. 3 al. 1
+Art. 4 al. 1, a)
+Art. 4 al. 1, b)
+Art. 4 al. 1, c)
+Art. 4 al. 3
 
 Modificaziun
 emprima versiun
@@ -309,6 +324,11 @@ revisiun totala
 midada
 midada
 revisiun totala
+midada
+midada
+midada
+midada
+midada
 midada
 midada
 midada
@@ -347,6 +367,11 @@ Publicaziun en la CUL
 2020-068
 2020-068
 2020-068
+2022-050
+2022-050
+2022-050
+2022-050
+2022-050
 
 5
 
@@ -361,11 +386,14 @@ Art. 3
 Art. 3 al. 1
 Art. 3 al. 1
 Art. 3 al. 1
+Art. 3 al. 1
 Art. 4 al. 1
 Art. 4 al. 1, a)
 Art. 4 al. 1, a)
 Art. 4 al. 1, a)
 Art. 4 al. 1, a)
+Art. 4 al. 1, a)
+Art. 4 al. 1, b)
 Art. 4 al. 1, b)
 Art. 4 al. 1, b)
 Art. 4 al. 1, b)
@@ -374,6 +402,8 @@ Art. 4 al. 1, c)
 Art. 4 al. 1, c)
 Art. 4 al. 1, c)
 Art. 4 al. 1, c)
+Art. 4 al. 1, c)
+Art. 4 al. 3
 Art. 4 al. 3
 Art. 4 al. 3
 Art. 4 al. 3
@@ -393,23 +423,28 @@ Conclus
 22-12-2016
 18-12-2018
 15-12-2020
+20-12-2022
 21-12-2010
 15-01-2013
 22-12-2016
 18-12-2018
 15-12-2020
+20-12-2022
 15-01-2013
 22-12-2016
 18-12-2018
 15-12-2020
+20-12-2022
 15-01-2013
 22-12-2016
 18-12-2018
 15-12-2020
+20-12-2022
 15-01-2013
 22-12-2016
 18-12-2018
 15-12-2020
+20-12-2022
 29-11-1995
 29-11-1995
 06-12-2006
@@ -423,23 +458,28 @@ Entrada en vigur
 01-01-2017
 01-01-2019
 01-01-2021
+01-01-2023
 01-01-2011
 01-01-2013
 01-01-2017
 01-01-2019
 01-01-2021
+01-01-2023
 01-01-2013
 01-01-2017
 01-01-2019
 01-01-2021
+01-01-2023
 01-01-2013
 01-01-2017
 01-01-2019
 01-01-2021
+01-01-2023
 01-01-2013
 01-01-2017
 01-01-2019
 01-01-2021
+01-01-2023
 01-01-1996
 01-01-1996
 01-04-2007
@@ -470,6 +510,11 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
 revisiun totala
 midada
 midada
@@ -479,17 +524,22 @@ Publicaziun en la CUL
 2016-035
 2018-021
 2020-068
+2022-050
 2016-035
 2018-021
 2020-068
+2022-050
 2016-035
 2018-021
 2020-068
+2022-050
 2016-035
 2018-021
 2020-068
+2022-050
 2016-035
 2018-021
 2020-068
+2022-050
 2007, 1028
 2006, 4266
