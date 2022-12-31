@@ -1,195 +1,141 @@
 ---
 jurisdiction: "TG"
 number: "923.421"
-title: "Verfügung des Departementes für Justiz und Sicherheit über die Verpachtung der Gemeindefischereirechte"
+title: "Reglement des Departementes für Justiz und Sicherheit über die Verpachtung der Gemeindefischereirechte"
 lang: "de"
-version: "2001-09-29"
-source: "https://www.lexfind.ch/tolv/219617/de"
+version: "2023-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/923.421/versions/2603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17764"
-format: "pdf"
+format: "lexwork"
 ---
 
 923.421
 
-Verfügung des Departementes für Justiz und Sicherheit
-über die Verpachtung der Gemeindefischereirechte
-vom 4. Juli 1995 (Stand 29. September 2001)
+Reglement des Departementes für Justiz und Sicherheit über die Verpachtung der Gemeindefischereirechte \*
 
-§ 1
-Zuständigkeit
-1 Zuständig zur Verpachtung der Gemeindefischereirechte ist der Gemeinderat.
-2 Liegt ein Pachtgewässer im Gebiet mehrerer Gemeinden, so verständigen sich die
-beteiligten Gemeinderäte darüber, welche Behörde die Verpachtung vornimmt. Sie
-können die Verpachtung auch einer aus den verschiedenen Gemeinden zusammengesetzten Kommission übertragen.
-3 Bei Streitigkeiten zwischen Gemeinden entscheidet das Departement für Justiz und
-Sicherheit.
-§ 2
-Aufteilung in Reviere
-1 Der Gemeinderat teilt im Einvernehmen mit dem zuständigen Fischereiaufseher die
-zu verpachtenden Gewässer seines Gebietes in Reviere auf.
-§ 3
-Pachtzins, Pächterzahl, Pflichteinsatz
-1 Vor jeder Verpachtung setzt der Gemeinderat für jedes Revier den ortsüblichen
-Pachtzins (Anschlag), die maximale Zahl von Pächtern und den allfälligen Pflichteinsatz fest.
-§ 4
-Ausschreibung
-1 Die Reviere werden vom Gemeinderat ab dem Jahr 2002 jeweils auf die Dauer von
-acht Jahren verpachtet. Der Beginn des Pachtjahres ist der 1. Januar.
-2 Die Reviere sind im Oktober des letzten Pachtjahres in der für amtliche Mitteilungen in der betreffenden Gemeinde üblichen Art unter Angabe des Anschlags, der zulässigen Pächterzahl und des allfälligen Pflichteinsatzes zur schriftlichen Bewerbung
-innert einer bestimmten Frist auszuschreiben. *
-3 Im Einzugsgebiet von See und Rhein ist ein Pflichteinsatz von See- beziehungsweise Rheinforellen festzulegen. *
-§ 5
-Bewerbung
-1 Bewerben kann sich nur, wer sich über den Besitz der kantonalen Fischerkarte im
-Zeitpunkt der Bewerbung ausweist.
+vom 04.07.1995 (Stand 01.01.2023)
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 1 Zuständigkeit
 
-1
+<sup>1</sup> Zuständig zur Verpachtung der Gemeindefischereirechte ist der Gemeinderat.
 
-923.421
+<sup>2</sup> Liegt ein Pachtgewässer im Gebiet mehrerer Gemeinden, so verständigen sich die beteiligten Gemeinderäte darüber, welche Behörde die Verpachtung vornimmt. Sie können die Verpachtung auch einer aus den verschiedenen Gemeinden zusammengesetzten Kommission übertragen.
 
-Verfügung DJS Gemeindefischereirechte
+<sup>3</sup> Bei Streitigkeiten zwischen Gemeinden entscheidet das Departement für Justiz und Sicherheit.
 
-Der Bewerber oder die Bewerbergruppe hat schriftlich zu erklären, dass der An schlag als Jahrespachtzins und Pflichteinsatz anerkannt werden. Höhere Angebote
-sind zu unterlassen und unverbindlich.
-2
+###### § 2 Aufteilung in Reviere
 
-§ 6
-Vergabe bei einer Bewerbung
-1 Sofern für das nämliche Revier nur eine Bewerbung vorliegt, ist das Vergebungsverfahren abgeschlossen.
-§ 7
-Vergabe bei mehreren Bewerbungen
-1 Bewerben sich mehrere Interessenten oder Interessentengruppen, so hat der
-Gemeinderat jene Bewerbung zu bevorzugen, die die grösste Zahl bisheriger Pächter
-aufweist, sofern diese die Pacht nach hegerischen Grundsätzen betrieben haben. Ergeben sich so nur noch gleichartige Bewerbungen, so ist diejenige Bewerbergruppe
-zu bevorzugen, die über die grössere Zahl von Gemeindeeinwohnern verfügt.
-2 Ist nach dieser Regelung keine Verpachtung möglich, erfolgt sie nach Ermessen
-des Gemeinderates oder durch das Los.
-§ 8
-Beratung
-1 Die Jagd- und Fischereiverwaltung stellt den Gemeinderäten zur Beratung in fischereilichen Fragen auf Wunsch die Dienste des zuständigen Fischereiaufsehers unentgeltlich zur Verfügung.
-2 Bei der Jagd- und Fischereiverwaltung können Normalpachtverträge bezogen werden.
-§ 9
-Eintrag in Fischerkarte
-1 Der Gemeinderat hat die von ihm verliehene Fischereiberechtigung in der kantonalen Fischerkarte des Bewerbers oder der Bewerber nach Umfang und Dauer einzutragen.
-§ 10
-Unterpacht
-1 Die Unterverpachtung ist den Pächtern von Gemeindefischereirechten verboten.
-Die Missachtung dieses Verbotes berechtigt die Gemeinde zur fristlosen Auflösung
-der Pacht ohne Rückerstattung bereits bezahlter laufender Pachtzinsen.
-2 Die Pächter sind im Pachtvertrag auf dieses Verbot hinzuweisen.
-§ 11
-Tages- und Ferienkarten
-1 Der Gemeinderat kann den Pächtern gestatten, Tages- oder Ferienkarten auszugeben. Die Pächter haben den Erlös aus diesen Karten vollumfänglich für Massnahmen
-zur Verbesserung des Gewässers oder für Fischeinsatz zu verwenden.
+<sup>1</sup> Der Gemeinderat teilt im Einvernehmen mit dem zuständigen Fischereiaufseher die zu verpachtenden Gewässer seines Gebietes in Reviere auf.
 
-2
+###### § 3 Pachtzins, Pächterzahl, Besatz \*
 
-Verfügung DJS Gemeindefischereirechte
+<sup>1</sup> Vor jeder Verpachtung setzt der Gemeinderat nach Rücksprache mit dem zuständigen Fischereiaufseher für jedes Revier den ortsüblichen Pachtzins (Anschlag), die maximale Zahl von Pächtern und den allfälligen Besatz fest. \*
 
-923.421
+###### § 4 Ausschreibung
 
-Der Gemeinderat ist berechtigt, jederzeit Auskunft über die Zahl der ausgegebenen
-Karten und die Verwendung des Erlöses zu verlangen.
-2
+<sup>1</sup> Die Reviere werden vom Gemeinderat ab dem Jahr 2002 jeweils auf die Dauer von acht Jahren verpachtet. Der Beginn des Pachtjahres ist der 1. Januar.
 
-§ 12
-Verwendung des Pachtzinses
-1 Die Einnahmen der Gemeinden aus den Pachtzinsen sind nach Ermessen des
-Gemeinderates für Massnahmen zur Erhaltung oder Verbesserung des Lebensraumes von Fischen oder Amphibien zu verwenden. Die Einnahmen mehrerer Jahre
-können zusammen verwendet werden.
-2 Gesuche um Finanzhilfen gemäss Art. 12 Abs. 1 lit. a des Bundesgesetzes über die
-Fischerei1) sind beim Departement für Justiz und Sicherheit einzureichen.
-§ 13
-Besatz- und Fangstatistik
-1 Die Gemeinden haben dafür zu sorgen, dass die Besatz- und Fangstatistiken jährlich bis zum 31. Dezember der Jagd- und Fischereiverwaltung zugehen.
-§ 14
-Fanggeräte
-1 In Gemeindefischereigewässern darf nur mit Angelgeräten gefischt werden. Insbesondere ist die Verwendung von Netzen, Reusen, Garnen und dergleichen untersagt.
-Vorbehalten bleibt die Verwendung der Köderflasche.
-2 Ausnahmebewilligungen kann ausschliesslich die Jagd- und Fischereiverwaltung
-erteilen.
-§ 15
-Betretungsverbot
-1 Für Gewässer, deren Ufer für die Tier- und Pflanzenwelt von besonderer Bedeutung sind, kann der Gemeinderat Uferpartien ausscheiden, die vom Fischer nicht
-betreten werden dürfen.
-§ 16
-Pachtvertrag
-1 Die Pachtverträge sind schriftlich abzuschliessen. Auf § 10, § 11, § 14, § 15 und
-§ 17 sind die Pächter im Pachtvertrag ausdrücklich hinzuweisen.
-2 Ein Exemplar des Pachtvertrages ist dem zuständigen Fischereiaufseher noch vor
-Beginn des Pachtverhältnisses zuzustellen.
-§ 17
+<sup>2</sup> Die Reviere sind im Oktober des letzten Pachtjahres in der für amtliche Mitteilungen in der betreffenden Gemeinde üblichen Art unter Angabe des Anschlags, der zulässigen Pächterzahl und des allfälligen Besatzes zur schriftlichen Bewerbung innert einer bestimmten Frist auszuschreiben. \*
 
-1)
+<sup>3</sup> Im Einzugsgebiet von See und Rhein ist ein Besatz von See- beziehungsweise Rheinforellen festzulegen. \*
 
-Massgebendes Recht
+###### § 5 Bewerbung
 
-SR 923.0
+<sup>1</sup> Bewerben kann sich nur, wer sich über den Besitz eines Sachkundenachweises für die Fischerei im Zeitpunkt der Bewerbung ausweist. \*
 
-3
+<sup>2</sup> Der Bewerber oder die Bewerbergruppe hat schriftlich zu erklären, dass der Anschlag als Jahrespachtzins und der Besatz anerkannt werden. Höhere Angebote sind zu unterlassen und unverbindlich. \*
 
-923.421
+###### § 6 Vergabe bei einer Bewerbung
 
-Verfügung DJS Gemeindefischereirechte
+<sup>1</sup> Sofern für das nämliche Revier nur eine Bewerbung vorliegt, ist das Vergebungsverfahren abgeschlossen.
 
-Im übrigen gelten die Bestimmungen des Bundesgesetzes über die Fischerei vom
-21. Juni 19911), der Verordnung zum Bundesgesetz über die Fischerei vom 24. November 19932), des kantonalen Gesetzes über die Fischerei vom 27. September 19763) und der Verordnung des Regierungsrates über die Fischerei vom 12. Dezember 19774).
-1
+###### § 7 Vergabe bei mehreren Bewerbungen
 
-§ 18
+<sup>1</sup> Bewerben sich mehrere Interessenten oder Interessentengruppen, so hat der Gemeinderat jene Bewerbung zu bevorzugen, die die grösste Zahl bisheriger Pächter aufweist, sofern diese die Pacht nach hegerischen Grundsätzen betrieben haben. Ergeben sich so nur noch gleichartige Bewerbungen, so ist diejenige Bewerbergruppe zu bevorzugen, die über die grössere Zahl von Gemeindeeinwohnern verfügt.
 
-...5)
+<sup>2</sup> Ist nach dieser Regelung keine Verpachtung möglich, erfolgt sie nach Ermessen des Gemeinderates oder durch das Los.
 
-§ 19
-Inkrafttreten
-1 Diese Verfügung tritt mit ihrer Publikation im Amtsblatt in Kraft 6).
+###### § 8 Beratung
 
-1)
-2)
-3)
-4)
-5)
-6)
+<sup>1</sup> Die Jagd- und Fischereiverwaltung stellt den Gemeinderäten zur Beratung in fischereilichen Fragen auf Wunsch die Dienste des zuständigen Fischereiaufsehers unentgeltlich zur Verfügung.
 
-4
+<sup>2</sup> Bei der Jagd- und Fischereiverwaltung können Normalpachtverträge bezogen werden.
 
-SR 923.0
-SR 923.01
-RB 923.1
-RB 923.11
-Aufhebung bisherigen Rechtes, ABl. 1995, Seite 1846.
-In Kraft getreten am 9. September 1995.
+###### § 9 Fischereibewilligung \*
 
-923.421
+<sup>1</sup> Der Gemeinderat hat für die von ihm verliehene Fischereiberechtigung dem Bewerber oder den Bewerbern eine Bewilligung nach Umfang und Dauer auszustellen. \*
 
-Verfügung DJS Gemeindefischereirechte
+###### § 10 Unterpacht
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 4 Abs. 2
-§ 4 Abs. 3
+<sup>1</sup> Die Unterverpachtung ist den Pächtern von Gemeindefischereirechten verboten. Die Missachtung dieses Verbotes berechtigt die Gemeinde zur fristlosen Auflösung der Pacht ohne Rückerstattung bereits bezahlter laufender Pachtzinsen.
 
-Beschluss
-04.07.1995
-19.09.2001
-19.09.2001
+<sup>2</sup> Die Pächter sind im Pachtvertrag auf dieses Verbot hinzuweisen.
 
-Inkrafttreten
-09.09.1995
-29.09.2001
-29.09.2001
+###### § 11 Gästekarten \*
 
-Änderung
-Erstfassung
-geändert
-eingefügt
+<sup>1</sup> Der Gemeinderat kann den Pächtern gestatten, Gästekarten für Personen auszugeben, die nicht Pächter des Reviers sind. Die Pächter haben den Erlös aus diesen Karten vollumfänglich für Massnahmen zur Verbesserung des Gewässers oder für Fischeinsatz zu verwenden. \*
 
-Amtsblatt
+<sup>2</sup> Der Gemeinderat ist berechtigt, jederzeit Auskunft über die Zahl der ausgegebenen Karten und die Verwendung des Erlöses zu verlangen.
+
+###### § 12 Verwendung des Pachtzinses
+
+<sup>1</sup> Die Einnahmen der Gemeinden aus den Pachtzinsen sind nach Ermessen des Gemeinderates für Massnahmen zur Erhaltung oder Verbesserung des Lebensraumes von Fischen, Amphibien, Krebsen oder Fischnährtieren zu verwenden. Die Einnahmen mehrerer Jahre können zusammen verwendet werden. \*
+
+<sup>2</sup> Gesuche um Finanzhilfen gemäss Art. 12 Abs. 1 lit. a des Bundesgesetzes über die Fischerei[^1] sind beim Departement für Justiz und Sicherheit einzureichen.
+
+###### § 13 Besatz- und Fangstatistik
+
+<sup>1</sup> Die Gemeinden haben dafür zu sorgen, dass die Besatz- und Fangstatistiken jährlich bis zum 31. Dezember der Jagd- und Fischereiverwaltung zugehen.
+
+###### § 14 Fanggeräte
+
+<sup>1</sup> In Gemeindefischereigewässern darf nur mit Angelgeräten gefischt werden. Insbesondere ist die Verwendung von Netzen, Reusen, Garnen und dergleichen untersagt. Vorbehalten bleibt die Verwendung der Köderflasche.
+
+<sup>2</sup> Ausnahmebewilligungen kann ausschliesslich die Jagd- und Fischereiverwaltung erteilen.
+
+###### § 15 Betretungsverbot
+
+<sup>1</sup> Für Gewässer, deren Ufer für die Tier- und Pflanzenwelt von besonderer Bedeutung sind, kann der Gemeinderat Uferpartien ausscheiden, die vom Fischer nicht betreten werden dürfen.
+
+###### § 16 Pachtvertrag
+
+<sup>1</sup> Die Pachtverträge sind schriftlich abzuschliessen. Auf § 10, § 11, § 14, § 15 und § 17 sind die Pächter im Pachtvertrag ausdrücklich hinzuweisen.
+
+<sup>2</sup> Ein Exemplar des Pachtvertrages ist dem zuständigen Fischereiaufseher noch vor Beginn des Pachtverhältnisses zuzustellen.
+
+###### § 17 Massgebendes Recht
+
+<sup>1</sup> Im übrigen gelten die Bestimmungen des Bundesgesetzes über die Fischerei (BGF)[^2], der Verordnung zum Bundesgesetz über die Fischerei (VBGF)[^3], des Fischereigesetzes (FiG)[^4] und der Fischereiverordnung (FiV) [^5]. \*
+
+###### § 18–19 \* …
+
 ABl. 36/1995
-39/2001
-39/2001
 
-5
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 04.07.1995 | 09.09.1995 | Erstfassung | ABl. 36/1995 |
+| Erlasstitel | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 3 | 20.12.2022 | 01.01.2023 | Titel geändert | 51/2022 |
+| § 3 Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 4 Abs. 2 | 19.09.2001 | 29.09.2001 | geändert | 39/2001 |
+| § 4 Abs. 2 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 4 Abs. 3 | 19.09.2001 | 29.09.2001 | eingefügt | 39/2001 |
+| § 4 Abs. 3 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 5 Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 5 Abs. 2 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 9 | 20.12.2022 | 01.01.2023 | Titel geändert | 51/2022 |
+| § 9 Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 11 | 20.12.2022 | 01.01.2023 | Titel geändert | 51/2022 |
+| § 11 Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 12 Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 17 Abs. 1 | 20.12.2022 | 01.01.2023 | geändert | 51/2022 |
+| § 18 | 20.12.2022 | 01.01.2023 | aufgehoben | 51/2022 |
+| § 19 | 20.12.2022 | 01.01.2023 | aufgehoben | 51/2022 |
+
+[^1]: SR 923.0
+[^2]: SR 923.0
+[^3]: SR 923.01
+[^4]: RB 923.1
+[^5]: RB 923.11
