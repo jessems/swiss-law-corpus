@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.02.1"
 title: "RÈGLEMENT d'application de la loi du 7 juin 2011 sur l'enseignement obligatoire"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/209255/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/231128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24291"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2021 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 01.01.2023 (Actuelle)
+Document généré le : 13.07.2023
 
 RÈGLEMENT
 400.02.1
@@ -1756,7 +1756,7 @@ obtenir un certificat de la voie générale et, le cas échéant, accéder à un
 
 2 Le conseil de direction apprécie les cas limites et les circonstances particulières.
 
-[J] Règlement des gymnases du 13.08.2008 (BLV 412.11.1)
+[J] Règlement du 06.07.2022 des gymnases (BLV 412.11.1)
 
 Art. 93
 
@@ -1912,17 +1912,24 @@ responsables des dégâts qu'ils causent intentionnellement ou par négligence e
 conformément aux dispositions légales et règlementaires.
 2 Les frais de réparation ou de remplacement peuvent être mis à la charge des parents.
 
-Art. 102
-
-Alcool, tabac, drogue (LEO art. 115) 1
-
-1 Les élèves ne consomment ni alcool, ni stupéfiants ; ils ne fument pas.
-
 1
 
 Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
 27
+
+Art. 102
+
+Alcool, tabac, drogue (LEO art. 115) 1, 8
+
+1 Les élèves ont l'interdiction de consommer de l'alcool, des stupéfiants, des produits du tabac, ainsi
+
+que tout produit nicotinique. Les cigarettes électroniques, les produits à fumer à base de plantes ou
+tout autre produit comparable aux cigarettes par son contenu, son mode de consommation ou ses
+effets sont également interdits.
+1bis Ils ne détiennent ou ne mettent à disposition d'autrui aucune substance ou objet propres à une
+
+consommation interdite au sens de l'alinéa premier.
 
 2 Le conseil de direction prend toute mesure utile pour que ces interdictions soient respectées par les
 
@@ -1950,11 +1957,15 @@ suit la confiscation. L'enseignant en prévient l'élève et, cas échéant, les
 
 Art. 104
 
-Comportements justifiant une sanction (LEO art. 118)
+Comportements justifiant une sanction (LEO art. 118) 8
 
 1 Des sanctions disciplinaires peuvent être infligées pour toute infraction aux règles en vigueur,
 
 notamment en cas de :
+
+1
+8
+
 a.
 
 oublis répétés ;
@@ -1985,7 +1996,8 @@ insolence ;
 
 h.
 
-consommation de tabac, alcool, stupéfiants ;
+consommation, détention et mise à disposition de tabac, alcool, stupéfiants et autres produits visés
+à l'article 102 ;
 
 i.
 
@@ -1994,6 +2006,10 @@ vandalisme ;
 j.
 
 actes de violence ;
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 21.12.2022 entré en vigueur le 01.01.2023
+
+28
 
 k.
 
@@ -2009,13 +2025,6 @@ Travaux supplémentaires (LEO art. 122)
 
 éducative. Ils sont en rapport avec les infractions commises et visent en principe leur réparation.
 2 Le conseil de direction décide les modalités de leur exécution.
-
-1
-
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-28
-
 3 Les décisions portant sur les travaux supplémentaires sont sans recours.
 
 Art. 106
@@ -2072,6 +2081,8 @@ parents au moins trois semaines à l'avance.
 
 [A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
+29
+
 Art. 110
 
 Associations de parents (LEO art. 129)
@@ -2084,9 +2095,6 @@ interlocuteurs privilégiés.
 
 conformément aux dispositions de l'article 129. alinéa 6 de la loi[A]. Elles sont informées régulièrement
 des grandes orientations de l'école.
-
-29
-
 3 Les établissements tiennent à la disposition des parents la liste des associations locales et
 
 cantonales qui les représentent.
@@ -2130,6 +2138,12 @@ art. 132 al. 1 lettre f) 6
 16 francs par jour en fonction de l'âge de l'élève. Une directive fixe les modalités de financement des
 courses d'école, camps et voyages d'études.
 
+6
+
+Modifié par le règlement du 20.03.2019 entré en vigueur le 01.08.2019
+
+30
+
 Art. 114
 
 Frais relatifs aux fournitures et moyens d'enseignement à la charge des parents
@@ -2145,14 +2159,6 @@ Cette liste est publiée par le département au moins quinze jours avant la rent
 ressources didactiques complémentaires ou de fournitures spéciales dont ils peuvent avoir besoin
 pour leur enseignement.
 4 ...
-
-6
-1
-
-Modifié par le règlement du 20.03.2019 entré en vigueur le 01.08.2019
-Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
-
-30
 
 [A] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
@@ -2196,6 +2202,17 @@ abrogées, sous réserve de celles citées aux alinéas suivants.
 121c, 121d, 123, 124, 125, 126, 127, 128, 129, 130, 131, 136, 137a, 137b, 137c, 137d et 137e du
 règlement du 25 juin 1997 d'application de la loi scolaire du 12 juin 1984 sont maintenus en vigueur en
 attendant qu'une loi spécifique au personnel enseignant soit promulguée.
+
+1
+6
+2
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 20.03.2019 entré en vigueur le 01.08.2019
+Modifié par le règlement du 21.08.2013 entré en vigueur le 01.08.2013
+
+31
+
 3 Les articles 64, 64a, 65, 66, 66a, 66b, 67, 67a, 67b, 68, 68a, 68b, 68c, 68d et 69 du règlement
 
 du 25 juin 1997 d'application de la loi scolaire du 12 juin 1984 sont maintenus en vigueur jusqu'à
@@ -2217,4 +2234,4 @@ vigueur de la loi cantonale relative à la pédagogie spécialisée.
 
 Modifié par le règlement du 21.08.2013 entré en vigueur le 01.08.2013
 
-31
+32
