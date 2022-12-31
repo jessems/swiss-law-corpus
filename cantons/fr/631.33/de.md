@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.33"
 title: "Beschluss über die Besteuerung der nichtlandwirtschaftlichen Liegenschaften"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220442/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/259221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4818"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 631.33
 Beschluss über die Besteuerung der
 nichtlandwirtschaftlichen Liegenschaften
-vom 09.04.1992 (Fassung in Kraft getreten am 01.01.2022)
+vom 09.04.1992 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 22 Abs. 2 und 53 Abs. 3 des Gesetzes vom 6. Juni
@@ -22,7 +22,10 @@ in Erwägung:
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
-1 Ermittlung des Mietwertes
+1
+
+Ermittlung des Mietwertes
+
 Art. 1
 1
 Der Mietwert einer nichtlandwirtschaftlichen Liegenschaft oder einer vom
@@ -219,6 +222,7 @@ g) Besonnung (Exposition):
 0 – 6 Punkte
 h) Immissionen: Lärm:
 0 – 12 Punkte
+
 3
 
 631.33
@@ -402,7 +406,8 @@ c) Fr. 100 für eine Doppelgarage (hintereinander);
 d) Fr. 130 für eine Doppelgarage (nebeneinander).
 Art. 10
 1
-Um den regionalen Unterschieden Rechnung zu tragen, wird jeder Gemeinde ein Quotient zugeteilt.
+Um den regionalen Unterschieden Rechnung zu tragen, wird jeder
+Gemeinde ein Quotient zugeteilt.
 2
 Die Tabelle in Anhang 1, welche integrierender Bestandteil dieses Beschlusses ist, enthält den Quotienten jeder Gemeinde.
 Art. 11
@@ -422,9 +427,12 @@ Lage bezahlt werden müsste.
 
 Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
 
+2
+
 631.33
 
-2 Ermittlung des Steuerwertes
+Ermittlung des Steuerwertes
+
 Art. 13
 1
 In der Regel wird der Steuerwert von nichtlandwirtschaftlichen Liegenschaften aufgrund des arithmetischen Mittels zwischen dem Verkehrswert
@@ -465,7 +473,10 @@ Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
 Der Verkehrswert einer nichtlandwirtschaftlichen Liegenschaft kann grundsätzlich nicht unter dem Ertragswert liegen.
 2
 
-3 Schlussbestimmungen
+3
+
+Schlussbestimmungen
+
 Art. 16
 1
 Die Ermittlung der Miet- und Steuerwerte von landwirtschaftlichen Liegenschaften und der Wälder ist Gegenstand eines anderen Beschlusses.
@@ -503,6 +514,7 @@ Beschluss
 28.03.2006
 11.11.2013
 14.12.2021
+10.01.2023
 
 Berührtes Element
 Erlass
@@ -514,6 +526,7 @@ Anhang 1
 Art. 2
 Art. 13
 Art. 11
+Anhang 1
 Anhang 1
 
 Änderungstyp
@@ -527,6 +540,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 
 Inkrafttreten
 01.01.1993
@@ -539,6 +553,7 @@ Inkrafttreten
 01.01.2005
 01.01.2014
 01.01.2022
+01.01.2023
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 164 / d 169
@@ -551,6 +566,7 @@ BL/AGS 2001 f 96 / d 97
 2006_027
 2013_114
 2021_179
+2023_003
 
 Inkrafttreten
 01.01.1993
@@ -563,6 +579,7 @@ Inkrafttreten
 01.01.1993
 01.01.2001
 01.01.2022
+01.01.2023
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 164 / d 169
@@ -575,6 +592,7 @@ BL/AGS 2001 f 96 / d 97
 BL/AGS 1993 f 181 / d 179
 BL/AGS 2001 f 96 / d 97
 2021_179
+2023_003
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -588,6 +606,7 @@ Art. 13
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -597,6 +616,7 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -612,6 +632,7 @@ Beschluss
 02.03.1993
 20.03.2001
 14.12.2021
+10.01.2023
 
 8
 
@@ -623,7 +644,7 @@ ANHANG 1
 Quotienten der Gemeinden (Art. 10)
 Klassifizierung der Gemeinden für die Anwendung der Normen über die
 Ermittlung der Mietwerte der nichtlandwirtschaftlichen Liegenschaften
-– Stand am 1. Januar 2001
+– Stand am 1. Januar 2023
 Bezirk
 Gemeinde
 
@@ -632,61 +653,57 @@ Quotient
 
 SAANE
 Basisquotient 100
-Arconciel
-Autafond
 Autigny
 Avry
 Avry-sur-Matran
 Corjolens
 Belfaux
-Bonnefontaine
+Autafond
+Belfaux
+Bois-d’Amont
+Arconciel
+Ependes
+Senèdes
 La Brillaz
 Chénens
-Chésopelloz
-La Corbaz
-Cormagens
 Corminbœuf
-Corpataux-Magnedens
-Corserey
+Chésopelloz
+Corminboeuf
 Cottens
-Ependes
-Essert
-Estavayer-le-Gibloux
-Farvagny
-Farvagny
-Grenilles
-Posat
 Ferpicloz
 Freiburg
 Givisiez
+Givisiez
 La Faye
+Gibloux
+Corpataux-Magnedens
+Estavayer-le-Gibloux
+Farvagny
+Grenilles
+Posat
 
-85
-80
 80
 90
-80
-95
-85
-85
-85
-80
 80
 80
 95
 85
 85
-90
+80
+85
 85
 80
-75
-85
-75
-75
+95
+90
 85
 100
 100
 95
+85
+75
+85
+75
+75
 1
 
 Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
@@ -697,86 +714,83 @@ Gemeinde
 Massgebender
 Quotient
 
+Rossens
+Rueyres-Saint-Laurent
+Villarlod
+Villarsel-le Gibloux
+Vuisternens-en-Ogoz
 Granges-Paccot
 Grolley
 Corsalettes
 Grolley
 Hauterive (FR)
-Lossy-Formangueires
 Marly
 Matran
+Le Mouret
+Bonnefontaine
+Essert
 Montévraz
-Neyruz
-Noréaz
 Oberried
+Praroman – Le Mouret
+Zénauva
+Neyruz
 Pierrafortscha
 Ponthaux
-Praroman–Le Mouret
+Prez
+Corserey
+Noréaz
 Prez-vers-Noréaz
-Rossens
-Rueyres-Saint-Laurent
-Senèdes
+La Sonnaz
+La Corbaz
+Cormagens
+Lossy-Formangueires
 Treyvaux
-Villarlod
 Villars-sur-Glâne
-Villarsel-le-Gibloux
 Villarsel-sur-Marly
-Vuisternens-en-Ogoz
-Zénauva
 
+90
+80
+80
+75
+80
 95
 70
 85
 85
-85
 100
 90
+85
+80
+75
 75
 90
-85
-75
-80
-85
-90
-85
-90
-80
-80
-80
-80
-100
-75
-80
-80
 70
+90
+80
+85
+85
+85
+85
+80
+80
+85
+80
+100
+80
 
 SENSE
 Basisquotient 100
-Alterswil
 Bösingen
 Brünisried
 Düdingen
 Giffers
 Heitenried
-Oberschrot
-Plaffeien–Schwarzsee
-Plasselb
-Rechthalten
-St. Antoni
-St. Silvester
 
-80
 85
 75
 95
 85
 80
-85
-85
-80
-80
-80
-75
 2
 
 Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
@@ -787,86 +801,81 @@ Gemeinde
 Massgebender
 Quotient
 
+Plaffeien
+Oberschrot
+Plaffeien
+Schwarzsee
+Zumholz
+Plasselb
+Rechthalten
+St. Silvester
 St. Ursen
 Schmitten
 Tafers
-Klein-Schönberg
+Alterswil
+Kleinschönberg
+St. Antoni
+Tafers
 Tentlingen
 Ueberstorf
 Wünnewil-Flamatt
-Zumholz
 
+85
+85
+85
+75
+80
+80
+75
 80
 90
-90
+80
 100
+80
+90
 85
 80
 90
-75
 
 GREYERZ
 Basisquotient 100
-Albeuve
-Les Sciernes
-Avry-devant-Pont
-Botterens
-Broc
-Le Bry
-Bulle
-Cerniat
-Charmey
-Châtel-sur-Montsalvens
-Corbières
-Crésuz
-Echarlens
+Bas-Intyamon
 Enney
 Estavannens
+Villars-sous-Mont
+Botterens
+Botterens
+Villarbeney
+Broc
+Bulle
+Châtel-sur-Montsalvens
+Corbières
+Corbières
+Villarvolard
+Crésuz
+Echarlens
 Grandvillard
-Gruyères–Moléson
-Gumefens
-Hauteville
-Jaun
-Lessoc
-Marsens
-Marsens
-Vuippens
-Montbovon
-Morlon
-Neirivue
-Le Pâquier
-Pont-la-Ville
-Riaz
+Gruyères
+Haut-Intyamon
+Albeuve
+Les Sciernes
 
 80
 75
+75
 80
-80
+75
 95
-80
 100
-75
-90
-80
-80
-80
 80
 80
 75
 80
+80
+80
 85
 80
-80
-70
-70
-85
-80
-70
-90
-80
-90
-80
-95
+75
 3
 
 Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
@@ -877,6 +886,19 @@ Gemeinde
 Massgebender
 Quotient
 
+Lessoc
+Montbovon
+Neirivue
+Hauteville
+Jaun
+Marsens
+Marsens
+Vuippens
+Morlon
+Le Pâquier
+Pont-en-Ogoz
+Pont-la-Ville
+Riaz
 La Roche
 Sâles
 Maules
@@ -884,78 +906,62 @@ Romanens
 Rueyres-Treyfayes
 Sâles
 Sorens
-La Tour-de-Trême
+Val-de-Charmey
+Cerniat
+Charmey
 Vaulruz
-Villarbeney
-Villars-sous-Mont
-Villarvolard
 Vuadens
 
-80
-70
 70
 70
 80
 80
-100
+70
 85
+80
+90
+90
+80
+80
+95
+80
+70
+70
+70
+80
+80
 75
-75
-75
+90
+85
 90
 
 SEE
 Basisquotient 100
-Agriswil
-Barberêche–Pensier
-Bas-Vully
-Büchslen
-Cordast
 Courgevaux
-Courlevon
+Courtepin
+Barberêche-Pensier
+Chandossel
 Courtaman
 Courtepin
+Villarepos
+Wallenried
 Cressier
 Fräschels
-Galmiz
-Gempenach
 Greng
 Gurmels
-Gurmels
-Kleingurmels
-Monterschu
-Guschelmuth
-Haut-Vully
-Jeuss
-Kerzers
-Kleinbösingen
-Liebistorf
-Lurtigen
+Cordast
 
-75
-80
-85
-80
-80
 90
-75
-85
-90
-85
 80
-85
-80
-95
-85
-80
-75
-75
-85
-75
-95
-75
-75
 70
+85
+90
+80
+80
+85
+80
+95
+80
 4
 
 Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
@@ -966,83 +972,82 @@ Gemeinde
 Massgebender
 Quotient
 
+Gurmels
+Guschelmuth
+Kleingurmels
+Liebistorf
+Monterschu
+Wallenbuch
+Kerzers
+Kleinbösingen
 Meyriez
 Misery-Courtion
 Cormérod
 Cournillens
 Courtion
 Misery
-Muntelier
+Mont-Vully
+Bas-Vully
+Haut-Vully
 Murten
 Altavilla
+Büchslen
 Clavaleyres
+Courlevon
+Galmiz
+Gempenach
+Jeuss
+Lurtigen
 Murten
-Ried bei Kerzers
 Salvenach
+Muntelier
+Ried bei Kerzers
+Agriswil
+Ried bei Kerzers
 Ulmiz
-Villarepos
-Chandossel
-Villarepos
-Wallenbuch
-Wallenried
 
+85
+75
+80
+75
+75
+70
+95
+75
 95
 75
 80
 80
 85
-95
+85
+85
+75
+80
+70
+75
+85
+80
 75
 70
 100
 80
+95
+75
 80
-80
-70
-80
-70
 80
 
 GLANE
 Basisquotient 100
 Auboranges
-Berlens
 Billens-Hennens
 Billens
 Hennens
 Chapelle
-Le Châtelard
-Châtonnaye
-Chavannes-les-Forts
-Les Ecasseys
-Ecublens
-Esmonts
-Estévenens
-Grangettes
-La Joux
-Lieffrens
-Lussy
-La Magne
-Massonnens
 
 75
-80
 90
 80
 75
-70
-80
-80
-70
-75
-75
-75
-75
-75
-70
-85
-75
-80
 5
 
 Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
@@ -1053,81 +1058,81 @@ Gemeinde
 Massgebender
 Quotient
 
+Le Châtelard
+Châtonnaye
+Ecublens
+Grangettes
+Massonnens
 Mézières
-Middes
+Berlens
+Mézières
 Montet
-La Neirigue
-Prez-vers-Siviriez
 Romont
 Les Glânes
+Romont
 Rue
 Blessens
 Gillarens
 Promasens
 Rue
 Siviriez
+Chavannes-les-Forts
+Prez-vers-Siviriez
 Le Saulgy
 Siviriez
+Villaraboud
 Villaranon
-Sommentier
-Torny-le-Grand
+Torny
 Ursy
 Bionnens
+Esmonts
+Morlens
 Mossel
 Ursy
 Vauderens
-Villaraboud
-Villariaz
+Vuarmarens
+Villaz
+Fuyens
+Lussy
 Villarimboud
 Villaz-Saint-Pierre
-Fuyens
-Villaz-Saint-Pierre
 Villorsonnens
-Vuarmarens
-Morlens
-Vuarmarens
 Vuisternens-devant-Romont
+Les Ecasseys
 
-90
+70
 80
 75
-70
 75
+80
+80
+90
+75
+80
 100
-80
 75
 75
 80
 80
+80
+75
 80
 90
 80
-75
+80
 80
 75
+75
+70
 70
 85
 85
+75
 80
-80
-80
+85
 80
 90
 80
-70
-75
-85
-
-BROYE
-Basisquotient 100
-Aumont
-Autavaux
-Bollion
-Bussy
-
-75
-70
-75
 70
 6
 
@@ -1139,85 +1144,82 @@ Gemeinde
 Massgebender
 Quotient
 
-Châbles
-Chapelle
-Châtillon
-Cheiry
-Cheyres
-Cugy
-Delley
+Estévenens
+La Joux
+Lieffrens
+La Magne
+La Neirigue
+Sommentier
+Villariaz
+Vuisternens-devant-Romont
+
+75
+75
+70
+75
+70
+75
+80
+85
+
+BROYE
+Basisquotient 100
+Belmont-Broye
+Chandon
 Domdidier
 Dompierre
+Léchelles
+Russy
+Châtillon
+Cheyres-Châbles
+Châbles
+Cheyres
+Cugy
+Cugy
+Vesin
+Delley-Portalban
+Estavayer
+Autavaux
+Bussy
 Estavayer-le-Lac
-Fétigny
 Font
 Forel
-Frasses
-Gletterens
-Granges-de-Vesin
-Léchelles
-Chandon
-Léchelles
-Lully
-Mannens-Grandsivaz
-Ménières
-Montagny
-Montagny-la-Ville
-Montagny-les-Monts
-Cousset
-Montbrelloz
-Montet
+Franey
 Morens
+Montbrelloz
 Murist
-Franex
-Murist
-Nuvilly
-Portalban
-Praratoud
-Prévondavaux
 Rueyres-les-Prés
-Russy
-Saint-Aubin
-Les Friques
-Saint-Aubin
+Vuissens
+Fétigny
+Gletterens
+Lully
+Bollion
 
-85
 70
-85
-70
-90
-90
-85
 95
 85
+85
+75
+85
+85
+90
+90
+80
+85
+70
+70
 100
-80
 90
 70
-80
-80
-75
 70
-85
-90
-80
-80
-85
-80
-85
-80
-80
 65
-70
-75
-75
-85
-70
-70
-70
-75
 80
-90
+75
+70
+70
+80
+80
+75
 7
 
 Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
@@ -1228,60 +1230,108 @@ Gemeinde
 Massgebender
 Quotient
 
+Lully
 Seiry
+Ménières
+Montagny
+Mannens-Grandsivaz
+Montagny-la-Ville
+Montagny-les-Monts
+Cousset
+Les Montets
+Aumont
+Frasses
+Granges-de-Vesin
+Montet
+Nuvilly
+Prévondavaux
+Saint-Aubin
+Les Friques
+Saint-Aubin
 Sévaz
 Surpierre
-Vallon
-Vesin
+Cheiry, Chapelle
+Praratoud
+Surpierre
 Villeneuve
-Vuissens
+Vallon
 
+90
 75
 80
 80
+85
 80
+85
+75
 80
+75
+80
+75
+70
+80
+90
 80
 70
+70
+80
+80
+80
 
-VIVISBACH
+VIVIVSBACH
 Basisquotient 100
+Attalens
 Attalens
 Tatroz
 Vuarat
-Besencens
 Bossonnens
-Bouloz
+Châtel-Saint-Denis
 Châtel-Saint-Denis
 Les Paccots/La Frasse
-Le Crêt
-Fiaugères
-Granges
-Grattavache
+Le Flon
+Bouloz
 Pont
 Porsel
-Progens
-Remaufens
-Saint-Martin
-Semsales
+Granges
 
 95
 85
 85
-70
 90
-70
 100
 90
 70
-70
+75
+75
 90
+8
+
+Besteuerung der nichtlandwirtschaftlichen Liegenschaften – B
+Bezirk
+Gemeinde
+
+631.33
+Massgebender
+Quotient
+
+Remaufens
+Saint-Martin
+Besencens
+Fiaugères
+Saint-Martin
+Semsales
+La Verrerie
+Le Crêt
+Grattavache
+Progens
+
+85
+70
 70
 75
-75
-75
 85
+70
+70
 75
-85
 
-8
+9
