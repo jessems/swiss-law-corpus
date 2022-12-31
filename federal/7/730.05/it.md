@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Ordinanza del 22 novembre 2006 sugli emolumenti e sulle tasse di vigilanza nel settore dell'energia (OE-En)"
 short: "OE-En"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20190601/it/xml/fedlex-data-admin-ch-eli-cc-2006-762-20190601-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-762-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
 730.05
 
-Ordinanza<br>sugli emolumenti e sulle tasse di vigilanza nel settore dell’energia (OE-En)**<sup>[^1]</sup>**
+Ordinanza<br>sugli emolumenti e sulle tasse di vigilanza nel settore dell’energia (OE-En)<sup>[^1]</sup>
 
-del 22 novembre 2006 (Stato 1° giugno 2019)
+del 22 novembre 2006 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 28 della legge federale del 1° ottobre 2010[^2] sugli impianti di accumulazione (LImA);<br>visto l’articolo 52*a* della legge del 22 dicembre 1916[^3] sulle forze idriche;<br>visto l’articolo 61 della legge federale del 30 settembre 2016[^4] sull’energia;<br>visto l’articolo 83 della legge federale del 21 marzo 2003[^5] sull’energia nucleare;<br>visti gli articoli 3*a* e 3*b* della legge del 24 giugno 1902[^6] sugli impianti elettrici;<br>visti gli articoli 21 capoverso 5 e 28 della legge del 23 marzo 2007[^7] sull’approvvigionamento elettrico;<br>visto l’articolo 52 capoverso 2 numero 4 della legge del 4 ottobre 1963[^8] sugli impianti di trasporto in condotta;<br>visto l’articolo 55 della legge federale del 24 gennaio 1991[^9] sulla protezione delle acque;<br>visto l’articolo 42 della legge del 22 marzo 1991[^10] sulla radioprotezione;<br>visto l’articolo 46*a* della legge del 21 marzo 1997[^11] sull’organizzazione del Governo e dell’Amministrazione,[^12]
+visto l’articolo 42 capoverso 2 della legge del 23 dicembre 2011[^2] sul CO<sub>2;</sub><br>visto l’articolo 28 della legge del 1° ottobre 2010[^3] sugli impianti di accumulazione (LImA);<br>visto l’articolo 52*a* della legge del 22 dicembre 1916[^4] sulle forze idriche;<br>visto l’articolo 61 della legge del 30 settembre 2016[^5] sull’energia (LEne); <br>visto l’articolo 83 della legge del 21 marzo 2003[^6] sull’energia nucleare; <br>visti gli articoli 3*a*e 3*b* della legge del 24 giugno 1902[^7] sugli impianti elettrici; <br>visti gli articoli 21 capoverso 5 e 28 della legge del 23 marzo 2007[^8] sull’approvvigionamento elettrico; <br>visto l’articolo 52 capoverso 2 numero 4 della legge del 4 ottobre 1963[^9] sugli impianti di trasporto in condotta; <br>visto l’articolo 55 della legge del 24 gennaio 1991[^10] sulla protezione delle acque; <br>visto l’articolo 42 della legge del 22 marzo 1991[^11] sulla radioprotezione; <br>visto l’articolo 46*a* della legge del 21 marzo 1997[^12] sull’organizzazione del Governo e dell’Amministrazione,[^13]
 
 ordina:
 
@@ -35,19 +35,25 @@ La presente ordinanza disciplina gli emolumenti per:
   - 1. dell’Ufficio federale dell’energia (UFE),
   - 2. delle organizzazioni e persone di diritto pubblico e privato incaricate dell’esecuzione nel settore dell’energia (altri organi d’esecuzione),
   - 3. dell’organo d’esecuzione;
-- b. l’indennizzo ai Cantoni per l’informazione dell’opinione pubblica secondo l’articolo 3*a* capoverso 2 della legge sugli impianti elettrici.[^13]
+- b. l’indennizzo ai Cantoni per l’informazione dell’opinione pubblica secondo l’articolo 3*a* capoverso 2 della legge sugli impianti elettrici.[^14]
 
-<sup>2</sup> Disciplina inoltre i compiti di vigilanza nel settore dell’energia nucleare e dell’approvvigionamento elettrico.[^14]
+<sup>2</sup> Disciplina inoltre i compiti di vigilanza nel settore dell’energia nucleare e dell’approvvigionamento elettrico.[^15]
 
-<sup>3</sup> L’ordinanza generale dell’8 settembre 2004[^15] sugli emolumenti si applica per quanto la presente ordinanza non contenga alcuna regolamentazione speciale.
+<sup>3</sup> L’ordinanza generale dell’8 settembre 2004[^16] sugli emolumenti si applica per quanto la presente ordinanza non contenga alcuna regolamentazione speciale.
 
-<sup>4</sup> ...[^16]
+<sup>4</sup> ...[^17]
 
-###### Art. 2[^17] Rinuncia agli emolumenti
+###### Art. 2[^18] Rinuncia agli emolumenti
 
 <sup>1</sup> Non vengono riscossi emolumenti per le procedure relative alla concessione di sussidi federali.
 
-<sup>2</sup> Il capoverso 1 non si applica alle procedure relative alla concessione di contributi per l’esplorazione geotermica e di garanzie per la geotermia.
+<sup>2</sup>
+
+Il capoverso 1 non si applica alle procedure relative alla concessione di:
+
+- a. contributi d’investimento per la prospezione e lo sfruttamento di un serbatoio geotermico;
+- b. contributi per l’impiego diretto della geotermia ai fini della produzione di calore;
+- c. garanzie per la geotermia.[^19]
 
 ###### Art. 3 Calcolo degli emolumenti
 
@@ -55,9 +61,9 @@ La presente ordinanza disciplina gli emolumenti per:
 
 <sup>2</sup> Qualora, per determinate prestazioni, non sia stata fissata nessuna aliquota, gli emolumenti sono calcolati in base al dispendio di tempo. Essi variano tra i 75 e i 250 franchi all’ora, a seconda della funzione del personale che esegue il lavoro.
 
-<sup>3</sup> Gli emolumenti ai Cantoni a titolo di indennizzo per l’informazione dell’opinione pubblica sono stabiliti sulla base degli accordi di prestazioni di cui all’articolo 9*e* capoverso 2 della legge sull’approvvigionamento elettrico. Non è riscosso alcun emolumento a titolo di indennizzo per l’informazione dell’opinione pubblica in adempimento di un mandato fondamentale della Confederazione.[^18]
+<sup>3</sup> Gli emolumenti ai Cantoni a titolo di indennizzo per l’informazione dell’opinione pubblica sono stabiliti sulla base degli accordi di prestazioni di cui all’articolo 9*e* capoverso 2 della legge sull’approvvigionamento elettrico. Non è riscosso alcun emolumento a titolo di indennizzo per l’informazione dell’opinione pubblica in adempimento di un mandato fondamentale della Confederazione.[^20]
 
-###### Art. 3a[^19] Esborsi
+###### Art. 3a[^21] Esborsi
 
 Fanno parte degli esborsi anche i costi di vitto e alloggio a carico dell’UFE nel quadro dell’espletamento dei suoi compiti.
 
@@ -65,12 +71,12 @@ Fanno parte degli esborsi anche i costi di vitto e alloggio a carico dell’UFE 
 
 <sup>1</sup>
 
-L’UFE[^20] e altri organi di esecuzione possono ridurre o condonare gli emolumenti per:[^21]
+L’UFE[^22] e altri organi di esecuzione possono ridurre o condonare gli emolumenti per:[^23]
 
 - a. la vigilanza su impianti di accumulazione se questi servono a limitare i rischi;
 - b. i progetti di ricerca;
 - c. la promozione della collaborazione internazionale o regionale attraverso lo scambio di informazioni.
-- [tab] <sup>2</sup> Possono ridurre o condonare gli emolumenti per altri motivi importanti.[^22]
+- [tab] <sup>2</sup> Possono ridurre o condonare gli emolumenti per altri motivi importanti.[^24]
 
 ###### Art. 5 Supplementi sugli emolumenti
 
@@ -85,11 +91,11 @@ Un supplemento pari al massimo al 100 per cento sull’emolumento di base può e
 
 <sup>3</sup> I supplenti sugli emolumenti devono essere motivati e indicati separatamente.
 
-###### Art. 5a[^23] Acconti
+###### Art. 5a[^25] Acconti
 
 Per le procedure la cui durata è superiore a un anno, l’UFE può fatturare acconti annui degli emolumenti, corrispondenti agli oneri sostenuti.
 
-###### Art. 6[^24] Riscossione di emolumenti da parte di un altro organo di esecuzione
+###### Art. 6[^26] Riscossione di emolumenti da parte di un altro organo di esecuzione
 
 <sup>1</sup> Se l’esecuzione è affidata ad organi di esecuzione diversi dall’UFE, questi fatturano autonomamente gli emolumenti, decidono in caso di controversie sulla fattura e provvedono all’incasso.
 
@@ -97,7 +103,7 @@ Per le procedure la cui durata è superiore a un anno, l’UFE può fatturare ac
 
 <sup>3</sup> Se l’UFE affida l’esecuzione ad altri organi di esecuzione, le due parti concordano quale parte degli emolumenti gli organi di esecuzione possono utilizzare per coprire i propri oneri.
 
-###### Art. 7[^25] Riscossione di emolumenti e tasse di vigilanza
+###### Art. 7[^27] Riscossione di emolumenti e tasse di vigilanza
 
 <sup>1</sup> L’UFE o un altro organo di esecuzione possono riscuotere trimestralmente dagli assoggettati gli emolumenti di vigilanza e le tasse di vigilanza.
 
@@ -117,7 +123,7 @@ L’UFE riscuote emolumenti in particolare per:
 
 - a. l’esame delle domande di rilascio, di modifica, di rinnovo o di proroga delle concessioni di diritti d’acqua o delle concessioni complementari per gli impianti idroelettrici di confine;
 - b. le decisioni relative al ritiro o alla decadenza di tali concessioni;
-- c.[^26] le autorizzazioni, decisioni e prestazioni fondate sulla legge sulle forze idriche e sulla legge sulla protezione delle acque;
+- c.[^28] le autorizzazioni, decisioni e prestazioni fondate sulla legge sulle forze idriche e sulla legge sulla protezione delle acque;
 - d. la perizia di progetti;
 - e. la vigilanza sugli impianti di accumulazione e per l’esame dei progetti di costruzione che gli sono obbligatoriamente sottoposti;
 
@@ -130,11 +136,11 @@ Per compiti di vigilanza si intendono in particolare le ispezioni sui siti e i c
 - c. dei rapporti sulle prove di funzionamento dei dispositivi di scarico muniti di paratoie;
 - d. dei rapporti tecnici sulle verifiche della sicurezza;
 - e. dei regolamenti d’esercizio e di vigilanza degli sbarramenti;
-- f.[^27] dei dossier relativi alla pianificazione in caso d’emergenza.
+- f.[^29] dei dossier relativi alla pianificazione in caso d’emergenza.
 
-<sup>3</sup> Nel caso di impianti internazionali sono fatti salvi gli accordi internazionali di diverso tenore.[^28]
+<sup>3</sup> Nel caso di impianti internazionali sono fatti salvi gli accordi internazionali di diverso tenore.[^30]
 
-###### Art. 9a[^29] Tassa di vigilanza nel settore degli impianti di accumulazione
+###### Art. 9a[^31] Tassa di vigilanza nel settore degli impianti di accumulazione
 
 <sup>1</sup>
 
@@ -161,7 +167,7 @@ Per la tassa di vigilanza prevista dall’articolo 28 LImA sono computabili i co
 
 <sup>6</sup> Nel caso di impianti internazionali il calcolo della tassa di vigilanza si basa solamente sul volume di ritenuta corrispondente alla quota svizzera delle forze idriche. Sono fatti salvi gli accordi internazionali di diverso tenore.
 
-###### Art. 10[^30] Emolumenti nel settore dell’energia in generale
+###### Art. 10[^32] Emolumenti nel settore dell’energia in generale
 
 <sup>1</sup>
 
@@ -171,9 +177,9 @@ L’UFE riscuote emolumenti in particolare per:
 - b. il riconoscimento degli organismi di prova;
 - c. le decisioni di misure relative al controllo a posteriori di impianti e apparecchi.
 
-<sup>2</sup> L’UFE e l’organo d’esecuzione possono riscuotere emolumenti per informazioni secondo l’articolo 99 capoverso 1 dell’ordinanza del 1° novembre 2017[^31] sulla promozione della produzione di elettricità generata a partire da energie rinnovabili che richiedono accertamenti onerosi.
+<sup>2</sup> L’UFE e l’organo d’esecuzione possono riscuotere emolumenti per informazioni secondo l’articolo 99 capoverso 1 dell’ordinanza del 1° novembre 2017[^33] sulla promozione della produzione di elettricità generata a partire da energie rinnovabili che richiedono accertamenti onerosi.
 
-###### Art. 11[^32] Emolumenti nel settore dell’energia nucleare
+###### Art. 11[^34] Emolumenti nel settore dell’energia nucleare
 
 L’UFE riscuote emolumenti in particolare per:
 
@@ -184,9 +190,9 @@ L’UFE riscuote emolumenti in particolare per:
 - e. le perizie di progetti;
 - f. l’attuazione, il controllo e la sorveglianza di lavori legati alla procedura di selezione dei depositi in strati geologici profondi e al programma di gestione delle scorie nucleari;
 - g. le attività legate al controllo dei materiali nucleari;
-- h.[^33] le attività di vigilanza riguardanti il Fondo di disattivazione e il Fondo di smaltimento.
+- h.[^35] le attività di vigilanza riguardanti il Fondo di disattivazione e il Fondo di smaltimento.
 
-###### Art. 12[^34] Tasse di vigilanza nel settore dell’energia nucleare
+###### Art. 12[^36] Tasse di vigilanza nel settore dell’energia nucleare
 
 <sup>1</sup> I costi dell’UFE non coperti dagli emolumenti di cui all’articolo 11 sono coperti da una tassa di vigilanza.
 
@@ -200,22 +206,22 @@ Questi costi comprendono in particolare:
   - 2. lo studio dell’evoluzione della scienza e della tecnica, la formazione e il perfezionamento relativi;
 - b. i costi sostenuti dalla Svizzera per i controlli effettuati dall’Agenzia internazionale dell’energia nucleare (IAEA).
 
-###### Art. 13[^35] Emolumenti nel settore dell’elettricità
+###### Art. 13[^37] Emolumenti nel settore dell’elettricità
 
 L’UFE riscuote emolumenti in particolare per:
 
 - a. il rilascio delle approvazioni dei piani;
 - b. il finanziamento degli indennizzi che l’UFE versa ai Cantoni per l’informazione dell’opinione pubblica conformemente agli accordi di prestazioni.
 
-###### Art. 13a[^36] Emolumenti nel settore dell’approvvigionamento elettrico e della produzione di energia
+###### Art. 13a[^38] Emolumenti nel settore dell’approvvigionamento elettrico e della produzione di energia
 
 L’UFE e la Commissione dell’energia elettrica (ElCom) riscuotono emolumenti segnatamente per le decisioni in merito:
 
 - a. all’approvvigionamento elettrico;
-- b. alle condizioni di raccordo per gli impianti di produzione di energia;
+- b.[^39] all’immissione di energia di rete e al consumo proprio;
 - c. ai supplementi sui costi di trasporto delle reti ad alta tensione.
 
-###### Art. 13b[^37] Tassa di vigilanza nel settore dell’approvvigionamento elettrico
+###### Art. 13b[^40] Tassa di vigilanza nel settore dell’approvvigionamento elettrico
 
 L’UFE e la ElCom riscuotono la tassa di vigilanza per la collaborazione con autorità estere. La tassa di vigilanza comprende in particolare i costi per:
 
@@ -223,9 +229,9 @@ L’UFE e la ElCom riscuotono la tassa di vigilanza per la collaborazione con au
 - b. la partecipazione a gruppi di lavoro su compiti internazionali come le procedure per far fronte alle congestioni;
 - c. i contatti con il gruppo dei regolatori europei per l’elettricità e il gas (ERGEG), singoli regolatori e la Commissione europea in merito a compiti internazionali come standard di sicurezza, procedure per far fronte alle congestioni e indennizzo dei costi di transito.
 
-###### Art. 13c[^38] Emolumenti nell’ambito delle convenzioni sugli obiettivi
+###### Art. 13c[^41] Emolumenti nell’ambito delle convenzioni sugli obiettivi
 
-I terzi incaricati dall’UFE secondo gli articoli 49 capoverso 1 lettere a e c e 51 capoverso 4 dell’ordinanza del 1° novembre 2017[^39] sull’energia riscuotono emolumenti per:
+I terzi incaricati dall’UFE secondo gli articoli 49 capoverso 1 lettere a e c e 51 capoverso 4 dell’ordinanza del 1° novembre 2017[^42] sull’energia riscuotono emolumenti per:
 
 - a. l’elaborazione della proposta per una convenzione sugli obiettivi con le imprese;
 - b. il sostegno alle imprese nell’elaborazione del rapporto annuale relativo all’attuazione della convenzione sugli obiettivi.
@@ -239,29 +245,29 @@ L’UFE riscuote emolumenti in particolare per:
 - a. le approvazioni dei piani;
 - b. i permessi d’esercizio;
 - c. le decisioni legate ai progetti di costruzione di terzi;
-- d.[^40] le decisioni in relazione all’obbligo di trasporto per terzi.
+- d.[^43] le decisioni in relazione all’obbligo di trasporto per terzi.
 
 <sup>2</sup>
 
 L’Ispettorato federale degli oleo e gasdotti riscuote emolumenti in particolare per:
 
-- a. la vigilanza tecnica sulla costruzione secondo l’articolo 18 dell’ordinanza del 2 febbraio 2000[^41] sugli impianti di trasporto in condotta (OITC);
+- a. la vigilanza tecnica sulla costruzione secondo l’articolo 18 dell’ordinanza del 2 febbraio 2000[^44] sugli impianti di trasporto in condotta (OITC);
 - b. la vigilanza tecnica sull’esercizio secondo l’articolo 24 OITC;
 - c. la partecipazione alla procedura di approvazione dei piani.
 
-###### Art. 14a[^42] Emolumenti nel settore della geotermia
+###### Art. 14a[^45] Emolumenti nel settore della geotermia
 
 <sup>1</sup>
 
 L’UFE può riscuotere un emolumento massimo di 25 000 franchi per il trattamento di una domanda di prestazione di:
 
-- a. un contributo per l’esplorazione geotermica per la prospezione (art. 33 cpv. 1 LEne);
-- b. un contributo per l’esplorazione geotermica per l’attività di perforazione (art. 33 cpv. 1 LEne);
-- c. un contributo per l’impiego diretto della geotermia (art. 34 cpv. 2 della L del 23 dic. 2011[^43] sul CO<sub>2</sub>).
+- a. un contributo d’investimento per la prospezione di un serbatoio geotermico (art. 27*b* cpv. 1 lett. a LEne);
+- b. un contributo d’investimento per lo sfruttamento di un serbatoio geotermico (art. 27*b* cpv. 1 lett. b LEne);
+- c. un contributo per l’impiego diretto della geotermia ai fini della produzione di calore (art. 34 cpv. 2 legge sul CO<sub>2</sub>).
 
-<sup>2</sup> L’UFE può riscuotere un emolumento massimo di 50 000 franchi per il trattamento di una domanda di prestazione di una garanzia per la geotermia (art. 33 cpv. 2 LEne).
+<sup>2</sup> L’UFE può riscuotere un emolumento massimo di 50 000 franchi per il trattamento di una domanda di prestazione di una garanzia per la geotermia (art. 33 cpv. 1 LEne).
 
-###### Art. 14b[^44] Riscossione di emolumenti da parte dell’organo d’esecuzione
+###### Art. 14b[^46] Riscossione di emolumenti da parte dell’organo d’esecuzione
 
 Per le spese di esecuzione nell’ambito delle garanzie di origine, l’organo d’esecuzione riscuote emolumenti in base al dispendio.
 
@@ -269,7 +275,7 @@ Per le spese di esecuzione nell’ambito delle garanzie di origine, l’organo d
 
 ###### Art. 15 Diritto vigente: abrogazione
 
-L’ordinanza del 30 settembre 1985[^45] sugli emolumenti nel campo dell’energia nucleare è abrogata.
+L’ordinanza del 30 settembre 1985[^47] sugli emolumenti nel campo dell’energia nucleare è abrogata.
 
 ###### Art. 16 Modifica del diritto vigente
 
@@ -318,7 +324,7 @@ Allegato 2
 
 # Modifica del diritto vigente
 
-…[^46]
+…[^48]
 
 Allegato 3
 
@@ -342,48 +348,50 @@ Allegato 3
 | Elaborazione di una conferma di annullamento | max. 100 | per operazione |
 
 [^1]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^2]: RS 721.101
-[^3]: RS 721.80
-[^4]: RS 730.0
-[^5]: RS 732.1
-[^6]: RS 734.0
-[^7]: RS 734.7
-[^8]: RS 746.1
-[^9]: RS 814.20
-[^10]: RS 814.50
-[^11]: RS 172.010
-[^12]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
-[^13]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
-[^14]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^15]: RS 172.041.1
-[^16]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223). Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7101).
-[^17]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^18]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
-[^19]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^20]: Nuova espressione giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101). Di detta mod. è tenuto conto in tutto il testo.
-[^21]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^22]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^23]: Introdotto dal n. I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
+[^2]: RS 641.71
+[^3]: RS 721.101
+[^4]: RS 721.80
+[^5]: RS 730.0
+[^6]: RS 732.1
+[^7]: RS 734.0
+[^8]: RS 734.7
+[^9]: RS 746.1
+[^10]: RS 814.20
+[^11]: RS 814.50
+[^12]: RS 172.010
+[^13]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
+[^14]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
+[^15]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
+[^16]: RS 172.041.1
+[^17]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223). Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7101).
+[^18]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^19]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
+[^20]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
+[^21]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^22]: Nuova espressione giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101). Di detta mod. è tenuto conto in tutto il testo.
+[^23]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
 [^24]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^25]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^26]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^27]: Introdotta dal n. I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
-[^28]: Nuovo testo giusta il n. I dell’O del 2 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
-[^29]: Introdotto dal n. II dell’all. all’O del 17 ott. 2012 sugli impianti di accumulazione, in vigore dal 1° gen. 2013 (RU 2012 5995).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^31]: RS 730.03
-[^32]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5737).
-[^33]: Introdotta dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1427).
+[^25]: Introdotto dal n. I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
+[^26]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
+[^27]: Nuovo testo giusta il n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
+[^28]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^29]: Introdotta dal n. I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
+[^30]: Nuovo testo giusta il n. I dell’O del 2 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
+[^31]: Introdotto dal n. II dell’all. all’O del 17 ott. 2012 sugli impianti di accumulazione, in vigore dal 1° gen. 2013 (RU 2012 5995).
+[^32]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^33]: RS 730.03
 [^34]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5737).
-[^35]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
-[^36]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223). Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5739).
-[^37]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
-[^38]: Introdotto dal n. III 1 dell’O del 7 mar. 2014 (RU 2014 611). Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^39]: RS 730.01
-[^40]: Introdotta dal n. I dell’O del 1° giu. 2015, in vigore dal 13 mag. 2015 (RU 2015 1427).
-[^41]: RS 746.11
-[^42]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^43]: RS 641.71
-[^44]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
-[^45]: [RU 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 II 43, 1999 15]
-[^46]: Le mod. possono essere consultate alla RU 2006 4889.
+[^35]: Introdotta dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1427).
+[^36]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5737).
+[^37]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1345).
+[^38]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223). Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5739).
+[^39]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
+[^40]: Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico, in vigore dal 1° apr. 2008 (RU 2008 1223).
+[^41]: Introdotto dal n. III 1 dell’O del 7 mar. 2014 (RU 2014 611). Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^42]: RS 730.01
+[^43]: Introdotta dal n. I dell’O del 1° giu. 2015, in vigore dal 13 mag. 2015 (RU 2015 1427).
+[^44]: [RU 2000 746; 2006 4889 all. 2 n. 4; 2008 2745 all. n. 4; 2013 749 III; 2015 4791 all. n. 1. RU 2019 2205 art. 35]. Vedi ora l'O del 26 giu. 2019 (RS 746.11).
+[^45]: Introdotto dal n. I dell’O del 1° nov. 2017 /RU 2017 7101). Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 787).
+[^46]: Introdotto dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7101).
+[^47]: [RU 1985 1477; 1993 2598; 1995 4959; 1997 2128, 2779 II 43; 1999 15]
+[^48]: Le mod. possono essere consultate alla RU 2006 4889.

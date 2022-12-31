@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Verordnung vom 22. November 2006 über Gebühren und Aufsichtsabgaben im Energiebereich (GebV-En)"
 short: "GebV-En"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20190601/de/xml/fedlex-data-admin-ch-eli-cc-2006-762-20190601-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-762-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Verordnung<br>über Gebühren und Aufsichtsabgaben im Energiebereich
 
-(GebV-En)**<sup>[^1]</sup>**
+(GebV-En)<sup>[^1]</sup>
 
-vom 22. November 2006 (Stand am 1. Juni 2019)
+vom 22. November 2006 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 28 des Stauanlagengesetzes vom 1. Oktober 2010[^2] (StAG), <br>auf Artikel 52*a* des Wasserrechtsgesetzes vom 22. Dezember 1916[^3], <br>auf Artikel 61 des Energiegesetzes vom 30. September 2016[^4], <br>auf Artikel 83 des Kernenergiegesetzes vom 21. März 2003[^5], <br>auf die Artikel 3*a* und 3*b* des Elektrizitätsgesetzes vom 24. Juni 1902[^6], <br>auf die Artikel 21 Absatz 5 und 28 des Stromversorgungsgesetzes <br>vom 23. März 2007[^7], <br>auf Artikel 52 Absatz 2 Ziffer 4 des Rohrleitungsgesetzes vom 4. Oktober 1963[^8], <br>auf Artikel 55 des Gewässerschutzgesetzes vom 24. Januar 1991[^9], <br>auf Artikel 42 des Strahlenschutzgesetzes vom 22. März 1991[^10] und <br>auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^11],[^12]
+gestützt auf Artikel 42 Absatz 2 des CO<sub>2</sub>-Gesetzes vom 23. Dezember 2011[^2], <br>auf Artikel 28 des Stauanlagengesetzes vom 1. Oktober 2010[^3] (StAG),<br>auf Artikel 52*a*des Wasserrechtsgesetzes vom 22. Dezember 1916[^4], <br>auf Artikel 61 des Energiegesetzes vom 30. September 2016[^5] (EnG), <br>auf Artikel 83 des Kernenergiegesetzes vom 21. März 2003[^6], <br>auf die Artikel 3*a* und 3*b* des Elektrizitätsgesetzes vom 24. Juni 1902[^7], <br>auf die Artikel 21 Absatz 5 und 28 des Stromversorgungsgesetzes vom 23. März 2007[^8], <br>auf Artikel 52 Absatz 2 Ziffer 4 des Rohrleitungsgesetzes vom 4. Oktober 1963[^9], <br>auf Artikel 55 des Gewässerschutzgesetzes vom 24. Januar 1991[^10], <br>auf Artikel 42 des Strahlenschutzgesetzes vom 22. März 1991[^11] und <br>auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^12],[^13]
 
 verordnet:
 
@@ -37,19 +37,25 @@ Diese Verordnung regelt die Gebühren:
   - 1. des Bundesamts für Energie (BFE),
   - 2. der im Bereich Energie mit dem Vollzug betrauten Organisationen und Personen des öffentlichen und privaten Rechts (andere Vollzugsorgane),
   - 3. der Vollzugsstelle;
-- b. nach Artikel 3*a* Absatz 2 des Elektrizitätsgesetzes zur Entschädigung der Öffentlichkeitsarbeit der Kantone.[^13]
+- b. nach Artikel 3*a* Absatz 2 des Elektrizitätsgesetzes zur Entschädigung der Öffentlichkeitsarbeit der Kantone.[^14]
 
-<sup>2</sup> Sie regelt ferner die Aufsichtsabgaben im Bereich Kernenergie und Stromversorgung.[^14]
+<sup>2</sup> Sie regelt ferner die Aufsichtsabgaben im Bereich Kernenergie und Stromversorgung.[^15]
 
-<sup>3</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^15].
+<sup>3</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^16].
 
-<sup>4</sup> …[^16]
+<sup>4</sup> …[^17]
 
-###### Art. 2[^17] Verzicht auf Gebühren
+###### Art. 2[^18] Verzicht auf Gebühren
 
 <sup>1</sup> Keine Gebühren werden erhoben für die Verfahren zur Gewährung von Bundesbeiträgen.
 
-<sup>2</sup> Von Absatz 1 ausgenommen sind die Verfahren für die Erteilung von Geothermie-Erkundungsbeiträgen und Geothermie-Garantien.
+<sup>2</sup>
+
+Von Absatz 1 ausgenommen sind die Verfahren für die Gewährung von:
+
+- a. Investitionsbeiträgen für die Prospektion und Erschliessung eines Geothermiereservoirs;
+- b. Beiträgen zur direkten Nutzung der Geothermie für die Wärmebereitstellung;
+- c. Geothermie-Garantien.[^19]
 
 ###### Art. 3 Gebührenbemessung
 
@@ -57,9 +63,9 @@ Diese Verordnung regelt die Gebühren:
 
 <sup>2</sup> Für Dienstleistungen und Verfügungen ohne Gebührenansatz werden die Gebühren nach Zeitaufwand berechnet. Die Gebühr beträgt je nach Funktionsstufe des ausführenden Personals 75–250 Franken pro Stunde.
 
-<sup>3</sup> Die Gebühr zur Entschädigung der Öffentlichkeitsarbeit der Kantone wird auf der Grundlage der Leistungsvereinbarung nach Artikel 9*e* Absatz 2 des Stromversorgungsgesetzes festgelegt. Für die Entschädigung der Öffentlichkeitsarbeit in Erfüllung eines Grundauftrags des Bundes darf keine Gebühr erhoben werden.[^18]
+<sup>3</sup> Die Gebühr zur Entschädigung der Öffentlichkeitsarbeit der Kantone wird auf der Grundlage der Leistungsvereinbarung nach Artikel 9*e* Absatz 2 des Stromversorgungsgesetzes festgelegt. Für die Entschädigung der Öffentlichkeitsarbeit in Erfüllung eines Grundauftrags des Bundes darf keine Gebühr erhoben werden.[^20]
 
-###### Art. 3a[^19] Auslagen
+###### Art. 3a[^21] Auslagen
 
 Zu den Auslagen gehören auch Übernachtungs- und Verpflegungskosten, die dem BFE in Ausübung seiner Aufgaben anfallen.
 
@@ -67,13 +73,13 @@ Zu den Auslagen gehören auch Übernachtungs- und Verpflegungskosten, die dem BF
 
 <sup>1</sup>
 
-Das BFE[^20] und andere Vollzugsorgane können die Gebühren herabsetzen oder erlassen für:[^21]
+Das BFE[^22] und andere Vollzugsorgane können die Gebühren herabsetzen oder erlassen für:[^23]
 
 - a. die Aufsicht über Stauanlagen, soweit diese der Gefahrenabwehr dienen;
 - b. Forschungsprojekte;
 - c. die Förderung der internationalen oder regionalen Zusammenarbeit beim Austausch von Informationen.
 
-<sup>2</sup> Sie können die Gebühren aus anderen wichtigen Gründen herabsetzen oder erlassen.[^22]
+<sup>2</sup> Sie können die Gebühren aus anderen wichtigen Gründen herabsetzen oder erlassen.[^24]
 
 ###### Art. 5 Gebührenzuschläge
 
@@ -88,11 +94,11 @@ Ein Zuschlag von höchstens 100 Prozent der ordentlichen Gebühr kann erhoben we
 
 <sup>3</sup> Gebührenzuschläge sind zu begründen und gesondert auszuweisen.
 
-###### Art. 5a[^23] Akontozahlungen
+###### Art. 5a[^25] Akontozahlungen
 
 Für Verfahren, die sich über mehr als ein Jahr erstrecken, kann das BFE entsprechend seinem Aufwand jährliche Akontozahlungen an die Gebühren in Rechnung stellen.
 
-###### Art. 6[^24] Gebührenerhebung durch ein anderes Vollzugsorgan
+###### Art. 6[^26] Gebührenerhebung durch ein anderes Vollzugsorgan
 
 <sup>1</sup> Sind andere Vollzugsorgane als das BFE mit dem Vollzug betraut, so stellen diese die Gebühren selbst in Rechnung, verfügen bei Streitigkeiten über die Rechnung und besorgen das Inkasso.
 
@@ -100,7 +106,7 @@ Für Verfahren, die sich über mehr als ein Jahr erstrecken, kann das BFE entspr
 
 <sup>3</sup> Betraut das BFE andere Vollzugsorgane mit dem Vollzug, vereinbaren diese zwei Parteien, welche Anteile der Gebührenerträge das andere Vollzugsorgan zur Deckung des eigenen Aufwands verwenden kann.
 
-###### Art. 7[^25] Erhebung von Aufsichtsgebühren und Aufsichtsabgaben
+###### Art. 7[^27] Erhebung von Aufsichtsgebühren und Aufsichtsabgaben
 
 <sup>1</sup> Das BFE oder ein anderes Vollzugsorgan können vom Gebührenpflichtigen die Aufsichtsgebühren und vom Abgabepflichtigen die Aufsichtsabgaben vierteljährlich erheben.
 
@@ -120,7 +126,7 @@ Das BFE erhebt Gebühren namentlich für:
 
 - a. die Prüfung von Gesuchen über die Erteilung, Änderung, Erneuerung oder Verlängerung von Wasserkraftnutzungskonzessionen oder -zusatzkonzessionen für Grenzkraftwerke;
 - b. Verfügungen über den Entzug oder die Verwirkung solcher Konzessionen;
-- c.[^26] Bewilligungen, Verfügungen sowie Dienstleistungen auf der Grundlage des Wasserrechtsgesetzes und des Gewässerschutzgesetzes;
+- c.[^28] Bewilligungen, Verfügungen sowie Dienstleistungen auf der Grundlage des Wasserrechtsgesetzes und des Gewässerschutzgesetzes;
 - d. das Begutachten von Projekten;
 - e. die Aufsicht über die Stauanlagen und die Prüfung von Bauprojekten, die ihm zwingend vorzulegen sind.
 
@@ -133,11 +139,11 @@ Die Aufsichtsaufgaben umfassen namentlich die Inspektionen der Stauanlagen und d
 - c. der Berichte über die Funktionsproben an den Grundablässen und den Hochwasserentlastungsorganen;
 - d. der technischen Berichte betreffend Sicherheitsüberprüfungen;
 - e. der Überwachungs- und Wehrreglemente;
-- f.[^27] der Dossiers zur Notfallplanung.
+- f.[^29] der Dossiers zur Notfallplanung.
 
-<sup>3</sup> Bei internationalen Werken bleiben anderslautende staatsvertragliche Vereinbarungen vorbehalten.[^28]
+<sup>3</sup> Bei internationalen Werken bleiben anderslautende staatsvertragliche Vereinbarungen vorbehalten.[^30]
 
-###### Art. 9a[^29] Aufsichtsabgabe im Bereich Stauanlagen
+###### Art. 9a[^31] Aufsichtsabgabe im Bereich Stauanlagen
 
 <sup>1</sup>
 
@@ -164,7 +170,7 @@ Für die Aufsichtsabgabe nach Artikel 28 StAG anrechenbar sind die Kosten für:
 
 <sup>6</sup> Bei internationalen Werken ist bei der Berechnung der Aufsichtsabgabe lediglich der dem schweizerischen Anteil an der Wasserkraft entsprechende Anteil des Stauvolumens zu berücksichtigen. Anderslautende staatsvertragliche Vereinbarungen bleiben vorbehalten.
 
-###### Art. 10[^30] Gebühren im Bereich allgemeine Energie
+###### Art. 10[^32] Gebühren im Bereich allgemeine Energie
 
 <sup>1</sup>
 
@@ -174,9 +180,9 @@ Das BFE erhebt Gebühren namentlich für:
 - b. Anerkennungen von Prüfstellen;
 - c. Verfügungen von Massnahmen im Zusammenhang mit der nachträglichen Kontrolle von Anlagen und Geräten.
 
-<sup>2</sup> Das BFE und die Vollzugsstelle können Gebühren erheben für Auskünfte nach Artikel 99 Absatz 1 der Energieförderungsverordnung vom 1. November 2017[^31], die umfangreiche Abklärungen erfordern.
+<sup>2</sup> Das BFE und die Vollzugsstelle können Gebühren erheben für Auskünfte nach Artikel 99 Absatz 1 der Energieförderungsverordnung vom 1. November 2017[^33], die umfangreiche Abklärungen erfordern.
 
-###### Art. 11[^32] Gebühren im Bereich Kernenergie
+###### Art. 11[^34] Gebühren im Bereich Kernenergie
 
 Das BFE erhebt Gebühren namentlich für:
 
@@ -187,9 +193,9 @@ Das BFE erhebt Gebühren namentlich für:
 - e. das Begutachten von Vorhaben;
 - f. die Umsetzung, Überprüfung und Überwachung von Arbeiten im Zusammenhang mit dem Auswahlverfahren für geologische Tiefenlager und dem Entsorgungsprogramm;
 - g. Tätigkeiten im Zusammenhang mit der Kernmaterialkontrolle;
-- h.[^33] Aufsichtstätigkeiten betreffend den Stilllegungs- und den Entsorgungsfonds.
+- h.[^35] Aufsichtstätigkeiten betreffend den Stilllegungs- und den Entsorgungsfonds.
 
-###### Art. 12[^34] Aufsichtsabgaben im Bereich Kernenergie
+###### Art. 12[^36] Aufsichtsabgaben im Bereich Kernenergie
 
 <sup>1</sup> Die durch Gebühren nach Artikel 11 nicht gedeckten Kosten des BFE werden durch eine Aufsichtsabgabe gedeckt.
 
@@ -203,22 +209,22 @@ Zu diesen Kosten gehören namentlich:
   - 2. das Verfolgen des Standes von Wissenschaft und Technik und die damit zusammenhängende Aus- und Weiterbildung;
 - b. die Kosten, die der Schweiz für die Durchführung von Kontrollen durch die Internationale Atomenergieagentur (IAEA) entstehen.
 
-###### Art. 13[^35] Gebühren im Bereich Elektrizität
+###### Art. 13[^37] Gebühren im Bereich Elektrizität
 
 Das BFE erhebt Gebühren namentlich für:
 
 - a. die Erteilung von Plangenehmigungen;
 - b. die Deckung der Entschädigungen, die das BFE gemäss den Leistungsvereinbarungen den Kantonen für ihre Öffentlichkeitsarbeit ausrichtet.
 
-###### Art. 13a[^36] Gebühren im Bereich Stromversorgung und Energieproduktion
+###### Art. 13a[^38] Gebühren im Bereich Stromversorgung und Energieproduktion
 
 Das BFE und die Elektrizitätskommission (ElCom) erheben Gebühren namentlich für Verfügungen und Entscheide im Zusammenhang mit:
 
 - a. der Stromversorgung;
-- b. den Anschlussbedingungen für Energieerzeugungsanlagen;
+- b.[^39] der Einspeisung netzgebundener Energie und dem Eigenverbrauch;
 - c. den Zuschlägen auf die Übertragungskosten der Hochspannungsnetze.
 
-###### Art. 13b[^37] Aufsichtsabgabe im Bereich Stromversorgung
+###### Art. 13b[^40] Aufsichtsabgabe im Bereich Stromversorgung
 
 Das BFE und die ElCom erheben die Aufsichtsabgabe für die Zusammenarbeit mit ausländischen Behörden. Die Aufsichtsabgabe umfasst namentlich die Kosten für die:
 
@@ -226,9 +232,9 @@ Das BFE und die ElCom erheben die Aufsichtsabgabe für die Zusammenarbeit mit au
 - b. Teilnahme an Arbeitsgruppen zu internationalen Aufgaben wie Engpassverfahren;
 - c. Kontakte mit der Gruppe der europäischen Elektrizitäts- und Gas-Regulatoren (ERGEG), einzelnen Regulatoren und der Europäischen Kommission betreffend internationalen Aufgaben wie Sicherheitsstandards, Engpassverfahren und Transitkostenabgeltung.
 
-###### Art. 13c[^38] Gebühren im Bereich Zielvereinbarungen
+###### Art. 13c[^41] Gebühren im Bereich Zielvereinbarungen
 
-Die vom BFE nach den Artikeln 49 Absatz 1 Buchstaben a und c und 51 Absatz 4 der Energieverordnung vom 1. November 2017[^39] beauftragten Dritten erheben Gebühren für:
+Die vom BFE nach den Artikeln 49 Absatz 1 Buchstaben a und c und 51 Absatz 4 der Energieverordnung vom 1. November 2017[^42] beauftragten Dritten erheben Gebühren für:
 
 - a. die Erarbeitung des Vorschlags für eine Zielvereinbarung mit den Unternehmen;
 - b. die Unterstützung der Unternehmen beim Erstellen der jährlichen Berichterstattung über die Umsetzung der Zielvereinbarung.
@@ -242,29 +248,29 @@ Das BFE erhebt Gebühren namentlich für:
 - a. Plangenehmigungen;
 - b. Betriebsbewilligungen;
 - c. Entscheide im Zusammenhang mit Bauvorhaben Dritter;
-- d.[^40] Entscheide im Zusammenhang mit der Transportpflicht für Dritte.
+- d.[^43] Entscheide im Zusammenhang mit der Transportpflicht für Dritte.
 
 <sup>2</sup>
 
 Das Eidgenössische Rohrleitungsinspektorat erhebt Gebühren namentlich für:
 
-- a. die technische Bauaufsicht gemäss Artikel 18 der Rohrleitungsverordnung vom 2. Februar 2000[^41] (RLV);
+- a. die technische Bauaufsicht gemäss Artikel 18 der Rohrleitungsverordnung vom 2. Februar 2000[^44] (RLV);
 - b. die technische Betriebsaufsicht gemäss Artikel 24 RLV;
 - c. die Mitwirkung an Plangenehmigungsverfahren.
 
-###### Art. 14a[^42] Gebühren im Bereich Geothermie
+###### Art. 14a[^45] Gebühren im Bereich Geothermie
 
 <sup>1</sup>
 
 Das BFE kann eine Gebühr von maximal 25 000 Franken erheben für die Bearbeitung eines Antrags auf Leistung:
 
-- a. eines Geothermie-Erkundungsbeitrags für die Prospektion (Art. 33 Abs. 1 EnG);
-- b. eines Geothermie-Erkundungsbeitrags für die Exploration (Art. 33 Abs. 1 EnG);
-- c. eines Beitrags für die direkte Nutzung der Geothermie (Art. 34 Abs. 2 CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^43]).
+- a. eines Investitionsbeitrags für die Prospektion eines Geothermiereservoirs (Art. 27b Abs. 1 Bst. a EnG);
+- b. eines Investitionsbeitrags für die Erschliessung eines Geothermiereservoirs (Art. 27b Abs. 1 Bst. b EnG);
+- c. eines Beitrags für die direkte Nutzung der Geothermie für die Wärmebereitstellung (Art. 34 Abs. 2 CO<sub>2</sub>-Gesetz).
 
-<sup>2</sup> Es kann eine Gebühr von maximal 50 000 Franken erheben für die Bearbeitung eines Antrags auf Leistung einer Geothermie-Garantie (Art. 33 Abs. 2 EnG).
+<sup>2</sup> Es kann eine Gebühr von maximal 50 000 Franken erheben für die Bearbeitung eines Antrags auf Leistung einer Geothermie-Garantie (Art. 33 Abs. 1 EnG).
 
-###### Art. 14b[^44] Gebührenerhebung durch die Vollzugsstelle
+###### Art. 14b[^46] Gebührenerhebung durch die Vollzugsstelle
 
 Die Vollzugsstelle erhebt für ihre Kosten im Vollzug des Herkunftsnachweiswesens Gebühren nach Aufwand.
 
@@ -272,7 +278,7 @@ Die Vollzugsstelle erhebt für ihre Kosten im Vollzug des Herkunftsnachweiswesen
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. September 1985[^45] über die Gebühren auf dem Gebiet der Kernenergie wird aufgehoben.
+Die Verordnung vom 30. September 1985[^47] über die Gebühren auf dem Gebiet der Kernenergie wird aufgehoben.
 
 ###### Art. 16 Änderung bisherigen Rechts
 
@@ -321,7 +327,7 @@ Anhang 2
 
 # Änderung bisherigen Rechts
 
-…[^46]
+…[^48]
 
 Anhang 3
 
@@ -345,48 +351,50 @@ Anhang 3
 | Erstellung einer Entwertungsbestätigung | max. 100 | pro Geschäftsfall |
 
 [^1]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008 (SR 734.71).
-[^2]: SR 721.101
-[^3]: SR 721.80
-[^4]: SR 730.0
-[^5]: SR 732.1
-[^6]: SR 734.0
-[^7]: SR 734.7
-[^8]: SR 746.1
-[^9]: SR 814.20
-[^10]: SR 814.50
-[^11]: SR 172.010
-[^12]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1345).
-[^13]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1345).
-[^14]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
-[^15]: SR 172.041.1
-[^16]: Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008 (AS 2008 1223). Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung ab 1. Jan. 2018 (AS 2017 7101).
-[^17]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
-[^18]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1345).
-[^19]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
-[^20]: Ausdruck gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^21]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
-[^22]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
-[^23]: Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
+[^2]: SR 641.71
+[^3]: SR 721.101
+[^4]: SR 721.80
+[^5]: SR 730.0
+[^6]: SR 732.1
+[^7]: SR 734.0
+[^8]: SR 734.7
+[^9]: SR 746.1
+[^10]: SR 814.20
+[^11]: SR 814.50
+[^12]: SR 172.010
+[^13]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 787).
+[^14]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1345).
+[^15]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
+[^16]: SR 172.041.1
+[^17]: Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008 (AS 2008 1223). Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung ab 1. Jan. 2018 (AS 2017 7101).
+[^18]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
+[^19]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 787).
+[^20]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1345).
+[^21]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
+[^22]: Ausdruck gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^23]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
 [^24]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
-[^25]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
-[^26]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
-[^27]: Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
-[^28]: Fassung gemäss Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
-[^29]: Eingefügt durch Anhang Ziff. II der Stauanlagenverordnung vom 17. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5995).
-[^30]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
-[^31]: SR 730.03
-[^32]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5737).
-[^33]: Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1427).
+[^25]: Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
+[^26]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
+[^27]: Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
+[^28]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
+[^29]: Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
+[^30]: Fassung gemäss Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
+[^31]: Eingefügt durch Anhang Ziff. II der Stauanlagenverordnung vom 17. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5995).
+[^32]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
+[^33]: SR 730.03
 [^34]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5737).
-[^35]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1345).
-[^36]: Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008 (AS 2008 1223). Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5739).
-[^37]: Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
-[^38]: Eingefügt durch Ziff. III 1 der V vom 7. März 2014 (AS 2014 611). Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
-[^39]: SR 730.01
-[^40]: Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1427).
-[^41]: SR 746.11
-[^42]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
-[^43]: SR 641.71
-[^44]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
-[^45]: [AS 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 Ziff. II 43, 1999 15]
-[^46]: Die Änderungen können unter AS 2006 4889 konsultiert werden.
+[^35]: Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1427).
+[^36]: Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5737).
+[^37]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1345).
+[^38]: Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008 (AS 2008 1223). Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5739).
+[^39]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 787).
+[^40]: Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in Kraft seit 1. April 2008 (AS 2008 1223).
+[^41]: Eingefügt durch Ziff. III 1 der V vom 7. März 2014 (AS 2014 611). Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
+[^42]: SR 730.01
+[^43]: Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1427).
+[^44]: [AS 2000 746; 2006 4889 Anhang 2 Ziff. 4; 2008 2745 Anhang Ziff. 4; 2013 749 Ziff. III; 2015 4791 Anhang Ziff. 1. AS 2019 2205 Art. 35]. Siehe heute: die Rohrleitungsverordnung vom 26. Juni 2019 (SR 746.11).
+[^45]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017 (AS 2017 7101). Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 787).
+[^46]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7101).
+[^47]: [AS 1985 1477; 1993 2598; 1995 4959; 1997 2128, 2779 Ziff. II 43; 1999 15]
+[^48]: Die Änderungen können unter AS 2006 4889 konsultiert werden.
