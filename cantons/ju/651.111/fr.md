@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2022"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2023"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213109/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2022
-du 7 décembre 2021
+financière pour l'année 2023
+du 29 novembre 2022
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière 1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-CHF 2'814.19/habitant
+CHF 2'834.76/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.30 (arrondi)
-2.30 (arrondi)
-1
+1.35 (arrondi)
+2.35 (arrondi)
 0.75
-2.30 (arrondi)
+1
+2.35 (arrondi)
 1
 
 651.111
@@ -328,8 +328,8 @@ e) Répartition
 pour le district
 de Porrentruy
 
-CHF 904'375
-CHF 431'571
+CHF 987’099
+CHF 443’835
 
 District de Porrentruy
  Communes de la couronne
@@ -341,10 +341,11 @@ District de Porrentruy
 :
 
 Alle, Bure, Coeuve, Courchavon,
-Courgenay, Courtedoux et
+Courgenay,
+Courtedoux
+et
 Fontenais.
-La Baroche, Cornol, Damphreux,
-Haute-Ajoie, Lugnez et Vendlincourt.
+La Baroche, Cornol, DamphreuxLugnez, Haute-Ajoie et Vendlincourt.
 
 3
 
@@ -379,18 +380,18 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 8 décembre 2020 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2021 est abrogé.
+Art. 7 L'arrêté du Gouvernement du 7 décembre 2021 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2022 est abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2022.
-Delémont, le 7 décembre 2021
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2023.
+Delémont, le 29 novembre 2022
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-La présidente : Nathalie Barthoulot
+Le président : David Eray
 Le chancelier : Jean-Baptiste Maître
 
 1)
@@ -400,6 +401,6 @@ Le chancelier : Jean-Baptiste Maître
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle se
-trouve dans le Journal officiel 2021, n° 45, p. 860-861
+trouve dans le Journal officiel 2022, n° 44, p. 924-925
 
 4
