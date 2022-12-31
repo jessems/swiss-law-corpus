@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordonnance du 24 novembre 2004 concernant l'appréciation médicale de l'aptitude au service militaire et de l'aptitude à faire du service militaire (OAMAS)"
 short: "OAMAS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-748-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-748-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>concernant l’appréciation médicale de l’aptitude au service militaire et de l’aptitude à faire du service militaire
 
-(OAMAS)**[^1]**
+(OAMAS)[^1]
 
-du 24 novembre 2004 (Etat le 1<sup>er</sup> janvier 2021)
+du 24 novembre 2004 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -194,8 +194,8 @@ Les décisions des CVS concernant l’aptitude au service militaire ont la teneu
 
 ## 4. Décision de la CVS spéciale
 
-- *«Apte au service militaire uniquement dans des fonctions particulières, sous réserve, inapte au tir»*
-- En principe, la personne examinée devrait être déclarée inapte au service militaire et au service de protection civile pour des raisons médicales. Si elle est assujettie à la taxe d’exemption et qu’elle a exprimé par écrit sa volonté d’effectuer du service, elle peut être incorporée comme soldat d’exploitation dans une formation de l’instruction et du support (détachement d’exploitation [dét exploit]) par une CVS constituée spécialement à cet effet. Les exigences du service doivent correspondre à l’activité civile ainsi qu’aux aptitudes physiques et intellectuelles de la personne concernée. Le médecin qui préside la CVS peut émettre des réserves contraignantes en vue de l’accomplissement du service. Il convient de vérifier systématiquement les points suivants en tant que contraintes: activités sportives et nécessité de loger chez soi. La personne concernée ne reçoit pas d’arme personnelle ou doit la restituer.
+- *«Apte au service militaire uniquement dans des fonctions particulières, sous réserve, inapte au tir»:*
+- En principe, la personne examinée devrait être déclarée inapte au service militaire et au service de protection civile pour des raisons médicales. Si elle est assujettie à la taxe d’exemption ou qu’elle veut se mettre volontairement à la disposition de l’armée en tant que personne attribuée ou affectée et qu’elle a exprimé par écrit sa volonté d’effectuer du service, elle peut être incorporée comme soldat d’exploitation dans une formation de l’instruction et du support (détachement d’exploitation) par une CVS constituée spécialement à cet effet. Les exigences du service doivent correspondre à l’activité civile ainsi qu’aux capacités physiques et intellectuelles de la personne concernée. Le médecin qui préside la CVS peut émettre des réserves contraignantes en vue de l’accomplissement du service. Il y a lieu d’examiner systématiquement les contraintes ci-après: activités sportives et nécessité de loger chez soi. La personne concernée ne reçoit pas d’arme personnelle ou doit la restituer.
 
 ## 5. Décisions combinées
 
