@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.515"
 title: "Besondere Studienordnung für den Master of Arts in Music Performance, den Master of Arts in Specialized Music Performance, den Master of Arts in Music Pedagogy und den Master of Arts in Composition and Theory der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/414.263.515-101.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.263.515-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23675"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -341,12 +341,12 @@ Studienurlaub und -unterbruch müssen rechtzeitig bei der Profilleitung beantrag
 
 <sup>5</sup> Die Diplomurkunde wird nach Ende des Abschlusssemesters erteilt.
 
-<sup>6</sup> Der Masterstudiengang wird je nach gewähltem Master mit folgendem Titel abgeschlossen:
+<sup>6</sup> Der Masterstudiengang wird je nach gewähltem Master mit folgendem Titel abgeschlossen:[^5]
 
-- a. «Master of Arts ZFH in Music Performance mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
-- b. «Master of Arts ZFH in Specialized Music Performance mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
-- c. «Master of Arts ZFH in Music Pedagogy mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
-- d. «Master of Arts ZFH in Composition and Theory mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])».
+- a. «Master of Arts ZHdK in Music Performance mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
+- b. «Master of Arts ZHdK in Specialized Music Performance mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
+- c. «Master of Arts ZHdK in Music Pedagogy mit Vertiefung in gewählte Vertiefung] ([gewählter Schwerpunkt])»,
+- d. «Master of Arts ZHdK in Composition and Theory mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])».
 
 # H. Schlussbestimmungen
 
@@ -364,5 +364,6 @@ Diese Studienordnung ersetzt die Besondere Studienordnung für die Masterstudien
 
 [^1]: OS 73, 266; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 [^2]: Inkrafttreten: 1. August 2018.
-[^3]: LS 414.262.
+[^3]: Obsolet.
 [^4]: LS 410.411.
+[^5]: Fassung gemäss B vom 24. August 2022 (OS 77, 581; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
