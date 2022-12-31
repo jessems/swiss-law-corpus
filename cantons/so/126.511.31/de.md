@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213661/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/251170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. Februar 2022)
+Vom 23. September 2002 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 45 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 19921)
@@ -99,7 +99,7 @@ Vereinbarungen ergibt.
 § 8*
 Reise- und andere Spesen
 1
-Die Reiseentschädigung und die Entschädigung für auswärtige Verpflegung richten sich nach dem Gesamtarbeitsvertrag vom 25. Oktober 2004 1).
+Die Reiseentschädigung und die Entschädigung für auswärtige Verpflegung richten sich nach dem Gesamtarbeitsvertrag vom 25. Oktober 20041).
 § 9
 Sitzungspauschalen
 1
@@ -139,7 +139,7 @@ Verordnung über die Entschädigung der Amtsrichter und der Ersatzrichter vom 12
 c)
 Verordnung über die Entschädigung der Mitglieder, der Ersatzrichter und des Stellvertreters des Sekretärs des Kantonalen Steuergerichts vom 12. April 19883);
 d)
-Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Finanzausgleichsrekurskommission vom 12. April 1988 4);
+Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Finanzausgleichsrekurskommission vom 12. April 19884);
 e)
 Verordnung über die Entschädigung der Ersatzrichter des Obergerichts, der Richter und Ersatzrichter des Kassationsgerichts, der Laienrichter des Kriminalgerichts und der Ersatzrichter des Kantonalen
 Versicherungsgerichts vom 12. April 19885);
@@ -147,7 +147,7 @@ f)
 Verordnung über die Entschädigung der Mitglieder, der Ersatzmitglieder und des Stellvertreters des Aktuars der Kantonalen Schätzungskommission vom 12. April 19886);
 g)
 Verordnung über die Entschädigung der Verwaltungskommission
-der Solothurnischen Gebäudeversicherung vom 12. April 1988 7);
+der Solothurnischen Gebäudeversicherung vom 12. April 19887);
 h)
 Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Rekurs-Schätzungskommission der Solothurnischen Gebäudeversicherung vom 12. April 19888);
 i)
@@ -203,8 +203,8 @@ Verordnung über die Entschädigung der Mitglieder und der Ersatzmitglieder der 
 19821);
 Verordnung über die Entschädigung für die Funktionäre der Steuerkommission vom 15. Januar 19912);
 Verordnung über die Entschädigung der Mitglieder der Organe der
-Kantonalen Pensionskasse Solothurn, RRB vom 9. November 1993 3);
-Verordnung über die Entschädigung des Präsidenten der Beschwerdekommission in Sachen der Berufsbildung vom 4. März 1997 4);
+Kantonalen Pensionskasse Solothurn, RRB vom 9. November 19933);
+Verordnung über die Entschädigung des Präsidenten der Beschwerdekommission in Sachen der Berufsbildung vom 4. März 19974);
 Verordnung über die Entschädigungen für Experten bzw. Expertinnen der kaufmännischen und der gewerblichen-industriellen Lehrabschlussprüfungen vom 21. Juni 19935);
 Verordnung über die Entschädigung der Mitglieder der Prüfungskommission für Verwaltungsbeamte der Amtschreibereien und der
 Amtsgerichte vom 10. März 19926).
@@ -359,10 +359,17 @@ Anhang 2
 
 Anhang 2
 
+23.08.2022
+
+01.01.2023
+
+Anhang 2
+
 Änderung
 geändert
 aufgehoben
 totalrevidiert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -401,6 +408,7 @@ GS 2021, 12
 GS 2021, 24
 GS 2021, 24
 GS 2021, 55
+GS 2022, 28
 
 5
 
@@ -526,12 +534,19 @@ Anhang 2
 
 01.02.2022
 
+Anhang 2
+
+23.08.2022
+
+01.01.2023
+
 6
 
 Änderung
 aufgehoben
 totalrevidiert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -570,6 +585,7 @@ GS 2020, 34
 GS 2021, 5
 GS 2021, 24
 GS 2021, 55
+GS 2022, 28
 
 126.511.31
 Anhang 11)
@@ -596,12 +612,11 @@ Kategorie 4: 140 Franken pro Sitzung:
 ...11)
 ...12)
 
-)
-)
+1
 
 Anhang 1 Fassung vom 5. Juli 2021.
-'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte' aufgehoben
-am 22. April 2008 JPV.
+'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte' aufgehoben am
+22. April 2008 JPV.
 3
 ) 'Kantonale Einbürgerungskommission' aufgehoben am 21. Oktober 2003.
 4
@@ -622,8 +637,10 @@ am 22. April 2008 JPV.
 ) Anwaltskammer aufgehoben am 28. September 2010.
 12
 ) Juristische Prüfungskommission aufgehoben am 28. September 2010.
-1
 2
+
+)
+)
 
 1
 
@@ -640,20 +657,22 @@ Kategorie 5: 160 Franken pro Sitzung:
 Departement für Bildung und Kultur
 Kategorie 1: 80 Franken pro Sitzung: 8)
 Kuratorium für Kulturförderung
-Kantonale Lehrmittelkommission
+…9)
 Kategorie 2: 100 Franken pro Sitzung:
-...9)
+...10)
 Maturitätskommission (inkl. Maturitätsprüfungsexperten oder –expertinnen, wenn
 sie an einer Sitzung der Maturitätsprüfungskommission teilnehmen müssen)
-Fachmittelschulkommission10)
+Fachmittelschulkommission11)
 Prüfungskommissionen
-Schulkommission des Berufsbildungszentrums Olten11)
-Schulkommission des Berufsbildungszentrums Solothurn-Grenchen12)
-Kommission des Zeitzentrums Grenchen13)
-Expertenkommission der Höheren Fachschule für Gesundheits- und Sozialberufe14)
-…15)
+Schulkommission des Berufsbildungszentrums Olten 12)
+Schulkommission des Berufsbildungszentrums Solothurn-Grenchen13)
+Kommission des Zeitzentrums Grenchen14)
+Expertenkommission der Höheren Fachschule für Gesundheits- und Sozialberufe15)
+…16)
 Kategorie 4: 140 Franken pro Sitzung:
 Beschwerdekommission der Berufsbildung
+
+1
 
 )
 )
@@ -666,28 +685,31 @@ Beschwerdekommission der Berufsbildung
 )
 7
 )
-1
 2
 3
-
-)
-)
 
 8
 9
 
 )
 )
+
+10
+11
+
 )
-13
+
+)
+)
 )
 14
 )
 15
 )
-10
-11
+16
+)
 12
+13
 
 2
 
@@ -700,6 +722,7 @@ Kantonales Verwaltungsgericht; Suppleanten aufgehoben am 27. Januar 2009.
 Schiedsgericht in der Kranken und Unfallversicherung aufgehoben am
 27. Januar 2009.
 Kategorie 1 eingefügt am 16. Mai 2017.
+Kantonale Lehrmittelkommission aufgehoben am 3. März 2021.
 'Koordinationskommission Bildung (inkl. deren Ausschüsse)' aufgehoben am
 12. Juli 2005.
 Eingefügt am 25. Februar 2013.
@@ -713,10 +736,10 @@ Eingefügt am 25. Februar 2013.
 126.511.31
 Kategorie 5: 160 Franken pro Sitzung:
 …1)
-Museumsrat des Museums Altes Zeughaus (MAZ)2)
-Stiftungsrat der St. Ursen-Vorsorgestiftung3)
+Museumsrat des Museums Altes Zeughaus (MAZ) 2)
+Stiftungsrat der St. Ursen-Vorsorgestiftung 3)
 Paritätische Verwaltungskommission der Pensionskasse für die christkatholischen
-und evangelisch-reformierten Pfarrer des Kantons Solothurn4)
+und evangelisch-reformierten Pfarrer des Kantons Solothurn 4)
 
 Finanzdepartement
 Kategorie 2: 100 Franken pro Sitzung:
@@ -737,6 +760,8 @@ Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
 …13)
 Fachkommission Alter
 
+1
+
 )
 )
 )
@@ -748,11 +773,8 @@ Fachkommission Alter
 )
 7
 )
-1
 2
 3
-
-)
 
 8
 
@@ -761,11 +783,11 @@ Fachkommission Alter
 9
 
 )
-)
 
 10
 11
 
+)
 )
 
 12
@@ -773,6 +795,8 @@ Fachkommission Alter
 )
 
 13
+
+)
 
 'Schulrat der Pädagogischen Fachhochschule' aufgehoben am 25. Februar 2013.
 Eingefügt am 16. Mai 2017.
@@ -797,7 +821,7 @@ Jugendkommission aufgehoben am 11. Januar 2011.
 …1)
 ...2)
 Fachkommission Straf- und Massnahmenvollzug3)
-Fachkommission Prävention4)
+Fachkommission Prävention 4)
 Fachkommission Familie und Jugend5)
 Fachkommission Integration6)
 Fachkommission Sozialleistungen7)
@@ -815,11 +839,13 @@ Kantonale Fischereikommission
 Kantonale Jagdkommission
 Schätzungskommissionen SGV
 Begleitkommission Mehrjahresprogramm Landwirtschaft
-Fachkommission Bürgerrecht10)
+Fachkommission Bürgerrecht 10)
 Kategorie 3: 120 Franken pro Sitzung:
 ...11)
 Begleitkommission Mehrjahresprogramm Landwirtschaft
 Finanzausgleichskommission12)
+
+1
 
 )
 )
@@ -852,7 +878,6 @@ Kategorie 4 angefügt am 3. September 2012.
 ) Zeile 1 aufgehoben am 20. April 2010.
 12
 ) Zeile 3 angefügt am 12. Juli 2005.
-1
 2
 3
 
@@ -887,21 +912,20 @@ Obergericht, Suppleanten
 Kantonales Verwaltungsgericht; Suppleanten
 Schiedsgericht in der Kranken- und Unfallversicherung
 
-)
-
 1
 
 )
+
+2
+
+)
 )
 )
 
-2
 3
 4
 
-Zeile 2 ‘Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
-Invalidenversicherungs-Stelle des Kantons Solothurn’ aufgehoben am 5. Juli
-2021.
+Zeile 2 ‘Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der Invalidenversicherungs-Stelle des Kantons Solothurn’ aufgehoben am 5. Juli 2021.
 Abschnitt Staatskanzlei eingefügt am 28. September 2010.
 Abschnitt Gerichte angefügt am 27. Januar 2009.
 Arbeitsgerichte aufgehoben am 9. November 2010.
@@ -963,7 +987,7 @@ Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Paus
 
 100
 
-Anhang 2 Fassung vom 5. Juli 2021.
+Anhang 2 Fassung vom 23. August 2022.
 Abschnitt Obergericht aufgehoben am 27. Januar 2009.
 Abschnitt Versicherungsgericht aufgehoben am 27. Januar 2009.
 Abschnitt Amtsgericht aufgehoben am 27. Januar 2009.
@@ -985,7 +1009,7 @@ Franken
 Departement für Bildung und Kultur
 Qualifikationsverfahren der beruflichen Grundbildung1)
 Chefexperten oder Chefexpertinnen: für Aufsicht, Korrektur, Bewertung der Prüfungen, Betreuung bei der Einsichtnahme in die Prüfungsakten, Ausarbeitung von Stellungnahmen; pro Stunde
-Maximum pro Tag (Taggeld)
+Maximum pro Tag: 12 Stunden2)
 Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
 kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
 pro Stunde
@@ -1009,32 +1033,8 @@ pro Kompetenznachweis aus einem überbetrieblichen Kurs
 Experten und Expertinnen: für Aufsicht, Korrektur, Bewertung der
 Prüfungen, Betreuung bei der Einsichtnahme in die Prüfungsakten,
 Ausarbeitung von Stellungnahmen; pro Stunde
-Maximum pro Tag (Taggeld)
+Maximum pro Tag: 12 Stunden3)
 
-452)
-3803)
-
-454)
-20
-
-500
-1000
-1250
-1500
-1750
-2000
-
-bis 5000
-3805)
-3806)
-5
-2.50
-
-457)
-3808)
-
-Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
-kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
 1)
 2)
 3)
@@ -1046,10 +1046,30 @@ kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
 
 2
 
+454)
+
+455)
+20
+
+500
+1’000
+1’250
+1’500
+1’750
+2’000
+
+bis 5’000
+3806)
+3807)
+5
+2.50
+
+458)
+
 Abschnitt Qualifikationsverfahren der beruflichen Grundbildung eingefügt am
 24. Februar 2015.
-Fassung vom 22. Juni 2020.
-Fassung vom 22. Juni 2020.
+Fassung vom 23. August 2022.
+Fassung vom 23. August 2022.
 Fassung vom 22. Juni 2020.
 Fassung vom 22. Juni 2020.
 Fassung vom 22. Juni 2020.
@@ -1057,13 +1077,16 @@ Fassung vom 22. Juni 2020.
 Fassung vom 22. Juni 2020.
 
 126.511.31
+Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
+kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
 pro Stunde
-Für die Vorbereitung der Prüfungen: höchstens
+Für die Vorbereitung der Prüfungen: pro Stunde
+Maximum pro Prüfungsrunde: 8 Stunden
 Für die Expertensitzung: Pauschale pro Prüfungsrunde (1/2 Taggeld)
 Für die Teilnahme am obligatorischen Expertenkurs (Taggeld)
 
 451)
-3802)
+452)
 1903)
 3804)
 
@@ -1123,7 +1146,7 @@ Franken
 )
 
 Fassung vom 22. Juni 2020.
-Fassung vom 22. Juni 2020.
+Fassung vom 23. August 2022.
 Fassung vom 22. Juni 2020.
 Fassung vom 22. Juni 2020.
 Fassung vom 30. November 2021.
