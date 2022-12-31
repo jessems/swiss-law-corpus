@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinance of 1 June 2012 on the Capital Adequacy and Risk Diversification of Banks and Securities Firms (Capital Adequacy Ordinance, CAO)"
 short: "CAO"
 lang: "en"
-version: "2022-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20220930/en/xml/fedlex-data-admin-ch-eli-cc-2012-629-20220930-en-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2012-629-20230101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance <br>on the Capital Adequacy and Risk Diversification <br>of Banks and Securities Firms**[^1]**
+Ordinance <br>on the Capital Adequacy and Risk Diversification <br>of Banks and Securities Firms[^1]
 
 (Capital Adequacy Ordinance, CAO)
 
-of 1 June 2012 (Status as of 30 September 2022)
+of 1 June 2012 (Status as of 1 January 2023)
 
 The Swiss Federal Council,
 
@@ -227,7 +227,7 @@ The banks may opt for simplified application of individual provisions of this Or
 
 <sup>2</sup> They shall ensure that these requirements are met and shall document the type of simplification.
 
-# Title 2 Eligible Capital
+# Title 2 Eligible Capital and Additional Loss-Absorbing Capital[^13]
 
 ## Chapter 1 General
 
@@ -266,7 +266,7 @@ At the time of issuance, it may not:
 
 Capital instruments that provide for conditional conversion or write-off not only for the point of non-viability (Art. 29) shall be recognised as capital components in the same way as corresponds to their characteristics prior to conversion or write-down. This shall be without prejudice to:
 
-- a.[^13] recognition to cover the capital buffer requirement under Article 43 paragraph 1 and Annex 8; as well as
+- a.[^14] recognition to cover the capital buffer requirement under Article 43 paragraph 1 and Annex 8; as well as
 - b. the provisions for the convertible capital of systemically important banks pursuant to Title 5.
 
 ## Chapter 2 Calculation
@@ -283,7 +283,7 @@ The following shall be eligible as CET1 capital:
 - b. disclosed reserves;
 - c. reserves for general banking risks after deduction of deferred taxes, where a corresponding provision has not been created;
 - d. retained earnings;
-- e.[^14] the profit for the current business year after deducting the estimated earnings distribution, subject to the existence of a full income statement in accordance with FINMA's implementing provisions based on Article 42 of the BankO[^15] that has been audited according to FINMA's guidelines or of a full income statement in accordance with an international standard recognised by FINMA that has been audited according to FINMA's guidelines.
+- e.[^15] the profit for the current business year after deducting the estimated earnings distribution, subject to the existence of a full income statement in accordance with FINMA's implementing provisions based on Article 42 of the BankO[^16] that has been audited according to FINMA's guidelines or of a full income statement in accordance with an international standard recognised by FINMA that has been audited according to FINMA's guidelines.
 
 <sup>2</sup> Minority interests in fully consolidated regulated entities shall be eligible to the extent that they are eligible in these entities themselves. Capital surpluses attributable to minorities, calculated on the basis of requirements that include capital buffers and additional capital, are not eligible.
 
@@ -307,7 +307,7 @@ Preferred stock and participation capital shall be eligible as CET1 if:
 
 - a. they meet the criteria under paragraph 1;
 - b. they can be used as collateral in the same way as share capital in the form of CET1 capital; and
-- c. the issuer (as a company limited by shares) has not listed its ordinary shares on a regulated stock exchange.[^16]
+- c. the issuer (as a company limited by shares) has not listed its ordinary shares on a regulated stock exchange.[^17]
 
 <sup>3</sup> FINMA shall take account of the bank's legal form and the characteristics of its share capital when assessing whether the criteria under paragraph 1 and paragraph 2 letter b are met.
 
@@ -359,7 +359,7 @@ A restriction on the claim to the liquidation proceeds must:
 A share in the liquidation proceeds may be foregone only in favour of:
 
 - a. a public or tax-exempt private institution; or
-- b.[^17] a central organisation within the meaning of Article 17 of the BankO[^18] if the bank to be liquidated belongs to this central organisation.
+- b.[^18] a central organisation within the meaning of Article 17 of the BankO[^19] if the bank to be liquidated belongs to this central organisation.
 
 <sup>4</sup> Articles of association may not guarantee distributions for holders of share certificates, even if they set a ceiling.
 
@@ -463,7 +463,7 @@ The carrying value shall be the relevant amount for an adjustment. Anticipated t
 
 <sup>3</sup> FINMA's technical implementing provisions may provide for adjustments for banks that prepare their financial statements in accordance with internationally recognised accounting standards.
 
-###### Art. 31a[^19] Changes in the fair value of own liabilities as a result of a change in the bank's credit risk
+###### Art. 31a[^20] Changes in the fair value of own liabilities as a result of a change in the bank's credit risk
 
 <sup>1</sup> When calculating CET1 capital, all unrealised gains and losses on own liabilities that are attributable to fair value changes caused by changes in the bank's credit risk must be neutralised.
 
@@ -479,19 +479,19 @@ The following must be deducted in full from CET1 capital:
 - b. any uncovered valuation adjustment and provisioning requirements for the current financial year;
 - c. goodwill, including any goodwill included in the valuation of significant interests in financial sector entities outside the scope of consolidation, and intangible assets other than mortgage servicing rights (MSR);
 - d. deferred tax assets (DTAs) that depend on future profitability, whereby offsetting against corresponding deferred tax liabilities within the same geographical and material tax jurisdiction is permitted, with the exception of DTAs due to temporary differences;
-- e. for banks using the IRB approach[^20] (Art. 77), the amount by which the expected losses calculated using this approach exceed the value adjustments according to the Basel minimum standards;
+- e. for banks using the IRB approach[^21] (Art. 77), the amount by which the expected losses calculated using this approach exceed the value adjustments according to the Basel minimum standards;
 - f. any gain on sale related to securitisation transactions;
 - g. defined benefit pension fund assets recognised on the balance sheet in accordance with the relevant requirements of the Basel minimum standards;
 - h. the net long positions under Article 52 in own equity securities that are part of CET1 capital, held directly or indirectly by the bank, both on and off the trading book, provided that they have not already been recognised in the income statement;
 - i. qualified financial interests in the capital of another financial sector entity, where such entity also has a stake in the capital of the bank (reciprocal cross-holdings);
-- j.[^21] in the context of the individual entity calculation, if FINMA does not permit risk weighting in accordance with sections 1.6 or 1.7 of Annex 4: the net long positions of the directly held financial interests in financial sector entities subject to consolidated reporting, calculated in accordance with Article 52;
+- j.[^22] in the context of the individual entity calculation, if FINMA does not permit risk weighting in accordance with sections 1.6 or 1.7 of Annex 4: the net long positions of the directly held financial interests in financial sector entities subject to consolidated reporting, calculated in accordance with Article 52;
 - k. deductions resulting from a deduction option chosen by the bank within the framework of the consolidation provisions under Article 7 paragraph 4, Article 8 paragraphs 2 and 3 and Article 9 paragraphs 1 and 3.
 
 ###### Art. 33 Corresponding deduction approach
 
 <sup>1</sup> If the bank holds equity instruments of a financial sector entity, the deductions shall be made using the corresponding deduction approach. The value of these instruments shall be deducted from the bank's capital component that corresponds to the component at the level of the third-party entity.
 
-<sup>1bis</sup> Bail-in bonds issued by internationally active systemically important banks in accordance with Article 126*a* paragraph 1 or corresponding regulations in foreign jurisdictions shall be treated as Tier 2 capital instruments for the requirements of this section.[^22]
+<sup>1bis</sup> Bail-in bonds issued by internationally active systemically important banks in accordance with Article 126*a* paragraph 1 or corresponding regulations in foreign jurisdictions shall be treated as Tier 2 capital instruments for the requirements of this section.[^23]
 
 <sup>2</sup> If the bank does not hold any capital for the deduction in the corresponding eligible capital component, or if such capital is insufficient, the deduction shall be made from the next higher capital component.
 
@@ -509,27 +509,27 @@ The following must be deducted in full from CET1 capital:
 
 <sup>3</sup> Threshold 2 shall amount to 10 per cent of CET1 capital after all adjustments under Article 31 paragraph 3 and Article 32, including any deductions from CET1 capital as a result of the threshold 1 calculation (in accordance with Art. 37 paras. 1 and 2).
 
-<sup>4</sup> Threshold 3 shall be determined such that, after the application of all regulatory adjustments, including any deductions at this threshold level in accordance with Article 40 paragraph 1, the amount of the three positions that remains recognised does not exceed 15 per cent of CET1 capital.[^23]
+<sup>4</sup> Threshold 3 shall be determined such that, after the application of all regulatory adjustments, including any deductions at this threshold level in accordance with Article 40 paragraph 1, the amount of the three positions that remains recognised does not exceed 15 per cent of CET1 capital.[^24]
 
 ###### Art. 36 Applicable deduction approach for equity instruments
 
-<sup>1</sup> Whether the deduction approach under Article 37 or that under Article 38 applies to a bank's equity holdings in a financial sector entity shall depend on the percentage of direct or indirect equity securities holdings in such an entity calculated in accordance with Article 52, as well as other forms of investment in such securities which synthetically embody the same risk (securities held).[^24]
+<sup>1</sup> Whether the deduction approach under Article 37 or that under Article 38 applies to a bank's equity holdings in a financial sector entity shall depend on the percentage of direct or indirect equity securities holdings in such an entity calculated in accordance with Article 52, as well as other forms of investment in such securities which synthetically embody the same risk (securities held).[^25]
 
 <sup>2</sup> Equity instruments which the bank holds in the form of AT1 capital or Tier 2 capital in companies whose equity securities must be deducted in full from CET1 capital in accordance with Article 32 letters i to k shall be subject to the procedure under Article 38 paragraph 1.
 
 ###### Art. 37 Equity securities in financial sector entities up to 10 per cent
 
-<sup>1</sup> A bank that holds no more than 10 per cent equity securities in a financial sector entity in the form of CET1 capital shall deduct from its own capital components the total carrying value of all equity instruments held in all such financial sector entities that exceeds threshold 1. This shall apply even if the bank only holds equity instruments in a financial sector entity that do not constitute CET1 capital.[^25]
+<sup>1</sup> A bank that holds no more than 10 per cent equity securities in a financial sector entity in the form of CET1 capital shall deduct from its own capital components the total carrying value of all equity instruments held in all such financial sector entities that exceeds threshold 1. This shall apply even if the bank only holds equity instruments in a financial sector entity that do not constitute CET1 capital.[^26]
 
 <sup>2</sup> When applying the corresponding deduction approach, the amount to be deducted under paragraph 1 shall be in proportion to the equity instruments held by the bank in the relevant financial sector entities before the deduction.
 
-<sup>2bis</sup> In addition to the threshold 1 limit under paragraph 1, a bank may hold bail-in bonds in accordance with Article 33 paragraph 1<sup>bis</sup> up to 5 per cent of CET1 capital without deducting them from its own capital components. FINMA may issue corresponding implementing provisions.[^26]
+<sup>2bis</sup> In addition to the threshold 1 limit under paragraph 1, a bank may hold bail-in bonds in accordance with Article 33 paragraph 1<sup>bis</sup> up to 5 per cent of CET1 capital without deducting them from its own capital components. FINMA may issue corresponding implementing provisions.[^27]
 
 <sup>3</sup> The portion of the aggregate carrying values under paragraph 1 that is below the threshold shall be risk-weighted. The risk weight for each capital component shall be based on its allocation to the banking and trading book before the deduction.
 
 ###### Art. 38 Equity securities in financial sector entities over 10 per cent
 
-<sup>1</sup> A bank that holds more than 10 per cent equity securities in a financial sector entity in the form of CET1 capital shall apply the corresponding deduction approach to all AT1 capital and Tier 2 capital instruments of such entities without a threshold. The corresponding deduction approach without thresholds shall also apply to bail-in bonds of internationally active systemically important banks under Article 33 paragraph 1<sup>bis</sup>.[^27]
+<sup>1</sup> A bank that holds more than 10 per cent equity securities in a financial sector entity in the form of CET1 capital shall apply the corresponding deduction approach to all AT1 capital and Tier 2 capital instruments of such entities without a threshold. The corresponding deduction approach without thresholds shall also apply to bail-in bonds of internationally active systemically important banks under Article 33 paragraph 1<sup>bis</sup>.[^28]
 
 <sup>2</sup> It must deduct from its CET1 capital the amount by which the total carrying value of all directly or indirectly held shares in the CET1 capital of such entities outside the scope of consolidation exceeds threshold 2, both at the level of the individual entity and on a consolidated basis.
 
@@ -552,6 +552,36 @@ The bank must separately deduct from its CET1 capital the following amounts that
 
 <sup>2</sup> The bank shall apply a risk weight of 250 per cent to each amount below threshold 3.
 
+## Chapter 3[^29] Additional Loss-Absorbing Funds for Cantonal Banks
+
+###### Art. 40a
+
+<sup>1</sup> Cantonal banks may issue bail-in bonds in accordance with Article 30*b* paragraph 6 of the BankA.
+
+<sup>2</sup>
+
+These bail-in bonds must meet the requirements of Article 126*a*, as well as make provision for the following issuance conditions:
+
+- a. The level of compensation is based on the amount by which the receivable is reduced. It should take account of interest accrued and written off, as well as the interest payable on the corresponding amount up to final maturity of the receivable.
+- b. The obligation to pay compensation shall apply for a limited period of time. The duration and mechanism for payment must take account of the resolution concept and the level of compensation; the duration shall be at least ten years.
+- c.
+  The cantonal bank:
+  - 1. may pay compensation only if it meets the regulatory requirements after making the payment,
+  - 2.
+    must pay compensation if it meets the criteria in paragraph 1 and:
+    - - has a defined capital buffer or
+    - - if it distributes funds to the canton in order to cover the latter's costs for refinancing the capital it has used in the resolution.
+
+<sup>3</sup>
+
+Before the issuance of debt instruments in accordance with this Article, the cantonal bank must submit the issuance conditions, as well as a resolution concept that has been drawn up jointly with the canton, to FINMA for approval. In particular, the resolution concept must provide details of:
+
+- a. the mechanism for paying out the subsequent compensation, including the form, terms and legal feasibility;
+- b. the extent to which a write-down of debt instruments as part of the resolution is feasible and complies with the legal requirements, in particular those of Article 30*c* paragraph 1 letter b of the BankA;
+- c. the parameters for any participation by the canton in the resolution of the cantonal bank.
+
+<sup>4</sup> Debt instruments in accordance with this Article may be issued only in minimum denominations of CHF 100,000.
+
 # Title 3 Required Capital
 
 ## Chapter 1 General
@@ -562,13 +592,13 @@ Required capital shall be composed of the following:
 
 - a. minimum capital;
 - b. the capital buffer;
-- c.[^28] the countercyclical buffer;
-- c<sup>bis</sup>.[^29] the countercyclical buffer add-on; and
+- c.[^30] the countercyclical buffer;
+- c<sup>bis</sup>.[^31] the countercyclical buffer add-on; and
 - d. additional capital.
 
 ###### Art. 42 Minimum capital
 
-<sup>1</sup> After the deductions in accordance with Articles 31 to 40, banks must hold total capital representing 8.0 per cent of the risk-weighted exposures as minimum capital. At least 4.5 per cent of the risk-weighted exposures must be backed by CET1 capital and at least 6.0 per cent by Tier 1 capital.[^30]
+<sup>1</sup> After the deductions in accordance with Articles 31 to 40, banks must hold total capital representing 8.0 per cent of the risk-weighted exposures as minimum capital. At least 4.5 per cent of the risk-weighted exposures must be backed by CET1 capital and at least 6.0 per cent by Tier 1 capital.[^32]
 
 <sup>2</sup>
 
@@ -587,7 +617,7 @@ The risk-weighted exposures shall be composed of:
 
 ###### Art. 43 Capital buffer
 
-<sup>1</sup> In addition to the minimum capital, banks shall permanently maintain a capital buffer representing the amount of the total capital ratio in accordance with the requirements of Annex 8. The more stringent special requirements for systemically important banks under Title 5 remain reserved.[^31]
+<sup>1</sup> In addition to the minimum capital, banks shall permanently maintain a capital buffer representing the amount of the total capital ratio in accordance with the requirements of Annex 8. The more stringent special requirements for systemically important banks under Title 5 remain reserved.[^33]
 
 <sup>2</sup> Banks whose capital buffer temporarily falls below the requirements due to exceptional, unforeseeable circumstances such as a crisis in the international or Swiss financial system shall not be deemed to be non-compliant with the capital adequacy requirements.
 
@@ -602,13 +632,13 @@ The Swiss National Bank may request the Federal Council to oblige banks to hold 
 - a. strengthen the banking sector's resilience to the risks of excessive credit growth; or
 - b. counteract excessive credit growth.
 
-<sup>2</sup> The Swiss National Bank shall consult FINMA before submitting the request and simultaneously inform the Federal Department of Finance. If the Federal Council approves the request, this Ordinance shall be supplemented with a corresponding Annex 7.[^32]
+<sup>2</sup> The Swiss National Bank shall consult FINMA before submitting the request and simultaneously inform the Federal Department of Finance. If the Federal Council approves the request, this Ordinance shall be supplemented with a corresponding Annex 7.[^34]
 
 <sup>3</sup> The countercyclical buffer may be restricted to certain credit exposures. It shall be removed or adjusted in line with the changed circumstances if the criteria for its imposition no longer apply. The procedure shall be based on paragraphs 1 and 2.
 
 <sup>4</sup> Article 43 paragraphs 2 and 3 shall apply by analogy to the countercyclical buffer.
 
-###### Art. 44a[^33] Countercyclical buffer add-on
+###### Art. 44a[^35] Countercyclical buffer add-on
 
 <sup>1</sup> Banks with total assets of at least CHF 250 billion including total foreign exposure of at least CHF 10 billion, or with a total foreign exposure of at least CHF 25 billion, shall be obliged to hold a countercyclical buffer add-on in the form of CET1 capital.
 
@@ -622,7 +652,7 @@ The Swiss National Bank may request the Federal Council to oblige banks to hold 
 
 <sup>6</sup> Article 43 paragraphs 2 and 3 apply by analogy.
 
-###### Art. 45[^34] Additional capital
+###### Art. 45[^36] Additional capital
 
 In special circumstances, FINMA may require certain banks to hold additional capital if the minimum capital under Article 42 and the capital buffer under Article 43 do not provide sufficient security, particularly in relation to:
 
@@ -632,7 +662,7 @@ In special circumstances, FINMA may require certain banks to hold additional cap
 - d. the quality of risk management; or
 - e. the state of the art of the techniques used.
 
-###### Art. 46[^35] Leverage ratio
+###### Art. 46[^37] Leverage ratio
 
 <sup>1</sup> After the deductions in accordance with Articles 31 to 40, banks must hold Tier 1 capital amounting to 3 per cent of the unweighted exposures (total exposure).
 
@@ -640,13 +670,13 @@ In special circumstances, FINMA may require certain banks to hold additional cap
 
 ###### Art. 47 Parallel calculations when using model-based approaches
 
-For banks that determine their required capital using model-based approaches that are subject to approval (IRB, EPE modelling method[^36], market risk model approach or AMA[^37]), FINMA may require a parallel calculation of the required capital using a standardised approach that it deems appropriate.
+For banks that determine their required capital using model-based approaches that are subject to approval (IRB, EPE modelling method[^38], market risk model approach or AMA[^39]), FINMA may require a parallel calculation of the required capital using a standardised approach that it deems appropriate.
 
-## Chapter 1a[^38] Simplifications for Particularly Liquid and Well-Capitalised Banks in Categories 4 and 5
+## Chapter 1a[^40] Simplifications for Particularly Liquid and Well-Capitalised Banks in Categories 4 and 5
 
 ###### Art. 47a Simplifications
 
-Banks in categories 4 and 5 under Annex 3 to the BankO[^39] may apply to FINMA to be exempted from compliance with the provisions on required capital under Articles 41 to 46.
+Banks in categories 4 and 5 under Annex 3 to the BankO[^41] may apply to FINMA to be exempted from compliance with the provisions on required capital under Articles 41 to 46.
 
 ###### Art. 47b Prerequisites
 
@@ -669,7 +699,7 @@ The simplified leverage ratio is the quotient of:
 
 The average liquidity ratio is the quotient of:
 
-- a. the average of the last twelve month-end holdings of high-quality liquid assets (HQLA) in accordance with Article 15 of the Liquidity Ordinance of 30 November 2012[^40] (LiqO); and
+- a. the average of the last twelve month-end holdings of high-quality liquid assets (HQLA) in accordance with Article 15 of the Liquidity Ordinance of 30 November 2012[^42] (LiqO); and
 - b. the average value for the last twelve months of the net cash outflow at month-end in accordance with Article 16 of the LiqO which can be expected over a 30-day horizon under the stress scenario for the liquidity coverage ratio (LCR).
 
 <sup>4</sup>
@@ -687,10 +717,10 @@ FINMA may reject the application for simplifications if:
 
 - a. the prerequisites under Articles 47*a* and 47*b* are not met;
 - b.
-  it has taken supervisory measures against the bank in question, proceedings have been initiated under Article 30 of the Financial Market Supervision Act of 22 June 2007[^41] (FINMASA) or the bank has not taken measures to restore compliance in accordance with Article 31 of the FINMASA in the following areas:
-  - 1. the code of conduct under the Financial Services Act of 15 June 2018[^42],
-  - 2. market rules of conduct under the Financial Market Infrastructure Act of 19 June 2015[^43],
-  - 3. anti-money laundering and terrorist financing under the Anti-Money Laundering Act of 10 October 1997[^44],
+  it has taken supervisory measures against the bank in question, proceedings have been initiated under Article 30 of the Financial Market Supervision Act of 22 June 2007[^43] (FINMASA) or the bank has not taken measures to restore compliance in accordance with Article 31 of the FINMASA in the following areas:
+  - 1. the code of conduct under the Financial Services Act of 15 June 2018[^44],
+  - 2. market rules of conduct under the Financial Market Infrastructure Act of 19 June 2015[^45],
+  - 3. anti-money laundering and terrorist financing under the Anti-Money Laundering Act of 10 October 1997[^46],
   - 4. cross-border transactions;
 - c. interest rate risk management is insufficient or the interest rate risk is disproportionately high in relation to Tier 1 capital, net interest income or risk-bearing capacity, taking all risks into account.
 
@@ -719,7 +749,7 @@ In the context of the calculation of required capital, credit risk refers to the
 - a. a counterparty's failure to meet its contractual obligations; or
 - b. a reduction in the value of financial instruments issued by a third party, namely equity securities, interest rate instruments or units of collective investment schemes.
 
-<sup>2</sup> In the case of derivatives, repo and repo-like transactions, counterparty credit risk means the credit risk *vis-à-vis* the counterparty, and not the credit risk of the financial instruments underlying the transactions.[^45]
+<sup>2</sup> In the case of derivatives, repo and repo-like transactions, counterparty credit risk means the credit risk *vis-à-vis* the counterparty, and not the credit risk of the financial instruments underlying the transactions.[^47]
 
 ###### Art. 49 Risk-weighted exposures
 
@@ -744,7 +774,7 @@ The following shall be deemed to be exposures:
 
 One of the following approaches shall be used to calculate the minimum capital requirement for credit risk in accordance with Article 42 paragraph 2 letter a:
 
-- a. the BIS SA[^46] (Arts. 63-75); or
+- a. the BIS SA[^48] (Arts. 63-75); or
 - b. the IRB (Art. 77).
 
 <sup>2</sup> The IRB and BIS SA may be combined.
@@ -791,7 +821,7 @@ The net exposures for equity instruments of companies active in the financial se
 
 <sup>2</sup>
 
-In the case of direct holdings of instruments that are equity instruments or through which equity instruments are held indirectly or synthetically, other than own equity instruments, long and short positions in equity instruments may be netted only if:[^47]
+In the case of direct holdings of instruments that are equity instruments or through which equity instruments are held indirectly or synthetically, other than own equity instruments, long and short positions in equity instruments may be netted only if:[^49]
 
 - a. the long and short positions relate to the same equity instrument; and
 - b. the maturity of the short position either matches the maturity of the long position or has a residual maturity of at least one year.
@@ -830,7 +860,7 @@ In the case of own equity instruments, the following net exposures must be deter
 Credit equivalents for derivatives may be calculated using the following methods:
 
 - a. the standardised approach;
-- b. the expected positive exposure modelling method (EPE modelling method).[^48]
+- b. the expected positive exposure modelling method (EPE modelling method).[^50]
 
 <sup>2</sup> Use of the EPE modelling method requires approval from FINMA, which shall define the approval criteria.
 
@@ -838,13 +868,13 @@ Credit equivalents for derivatives may be calculated using the following methods
 
 <sup>4</sup> These calculation methods shall apply to all derivatives, irrespective of whether they are traded on an exchange or concluded over the counter.
 
-###### Art. 57[^49] Standardised approach
+###### Art. 57[^51] Standardised approach
 
 <sup>1</sup> To calculate the credit equivalents of derivatives using the standardised approach, the sum of the regulatory replacement cost and the amount for potential future exposure shall be multiplied by a factor of 1.4.
 
 <sup>2</sup> FINMA shall issue technical implementing provisions in accordance with the Basel minimum standards.
 
-###### Art. 58[^50]
+###### Art. 58[^52]
 
 ###### Art. 59 EPE modelling method
 
@@ -892,7 +922,7 @@ A bank may choose one the following approaches to take account of collateral und
 
 <sup>4</sup> FINMA shall flesh out these approaches.
 
-<sup>5</sup> When calculating the credit equivalents in accordance with Articles 56 to 59, all eligible collateral provided by the bank and received by the bank to secure derivatives must be taken into account.[^51]
+<sup>5</sup> When calculating the credit equivalents in accordance with Articles 56 to 59, all eligible collateral provided by the bank and received by the bank to secure derivatives must be taken into account.[^53]
 
 ### Section 3 Exposure Classes and Their Weightings According to the BIS SA
 
@@ -921,8 +951,8 @@ External ratings may not be used for the following exposure classes:
 - c. direct and indirect mortgage-backed positions;
 - d. subordinated exposures;
 - e. past-due exposures;
-- f.[^52] equity securities;
-- f<sup>bis</sup>.[^53] units of managed collective investment schemes;
+- f.[^54] equity securities;
+- f<sup>bis</sup>.[^55] units of managed collective investment schemes;
 - g. other exposures.
 
 ###### Art. 64 Use of external ratings
@@ -949,7 +979,7 @@ The ratings used in the companies to be consolidated may be used at group level.
 
 <sup>3</sup> Exposures within the exposure class under Article 63 paragraph 3 letter f shall be risk-weighted in accordance with Annex 4.
 
-<sup>3bis</sup> Exposures within the exposure class under Article 63 paragraph 3 letter f<sup>bis</sup> shall be risk-weighted in accordance with FINMA's technical implementation provisions. FINMA shall use the Basel minimum standards as a basis.[^54]
+<sup>3bis</sup> Exposures within the exposure class under Article 63 paragraph 3 letter f<sup>bis</sup> shall be risk-weighted in accordance with FINMA's technical implementation provisions. FINMA shall use the Basel minimum standards as a basis.[^56]
 
 <sup>4</sup> Net exposures in interest rate instruments under Article 60 shall be allocated to the issuer's exposure class and risk-weighted accordingly.
 
@@ -965,7 +995,7 @@ Where the supervisory authority of a country other than Switzerland provides for
 
 <sup>2</sup> Netted exposures arising from off-balance sheet transactions shall be allocated to the time band of the shortest netted exposures.
 
-<sup>3</sup> With the exception of short-term self-liquidating trade letters of credit, exposures to banks without an external rating may not be assigned a risk weight that is lower than the risk weight for exposures to the banks' country of domicile.[^55]
+<sup>3</sup> With the exception of short-term self-liquidating trade letters of credit, exposures to banks without an external rating may not be assigned a risk weight that is lower than the risk weight for exposures to the banks' country of domicile.[^57]
 
 ###### Art. 69 Stock exchanges and clearing houses
 
@@ -1005,7 +1035,7 @@ If a bank uses ratings to risk-weight exposures to companies, unrated exposures 
 
 <sup>4</sup>
 
-Pledged pension assets and pledged pension benefit entitlements in accordance with Article 30*b* of the Federal Act of 25 June 1982[^56] on Occupational Old Age, Survivors' and Invalidity Pension Provision (OPA) and Article 4 of the Ordinance of 13 November 1985[^57] on Tax Relief on Contributions to Recognised Pension Schemes shall be included in the borrower's capital when calculating the relevant exposure for risk weighting in accordance with Annex 3, provided that:
+Pledged pension assets and pledged pension benefit entitlements in accordance with Article 30*b* of the Federal Act of 25 June 1982[^58] on Occupational Old Age, Survivors' and Invalidity Pension Provision (OPA) and Article 4 of the Ordinance of 13 November 1985[^59] on Tax Relief on Contributions to Recognised Pension Schemes shall be included in the borrower's capital when calculating the relevant exposure for risk weighting in accordance with Annex 3, provided that:
 
 - a. the pledge exists as additional security for a mortgage-backed claim;
 - b. the real estate in question is used by the borrower personally; and
@@ -1013,7 +1043,7 @@ Pledged pension assets and pledged pension benefit entitlements in accordance wi
 
 <sup>5</sup>
 
-The risk weight for mortgage-backed exposures in accordance with Annex 3 shall be 100 per cent if the credit transaction does not meet the requirements of one of the self-regulation standards recognised as a minimum standard by FINMA in accordance with Article 7 paragraph 3 of the Financial Market Supervision Act of 22 June 2007[^58]. The minimum requirements shall provide for:
+The risk weight for mortgage-backed exposures in accordance with Annex 3 shall be 100 per cent if the credit transaction does not meet the requirements of one of the self-regulation standards recognised as a minimum standard by FINMA in accordance with Article 7 paragraph 3 of the Financial Market Supervision Act of 22 June 2007[^60]. The minimum requirements shall provide for:
 
 - a. an appropriate minimum share of capital to be supplied by the borrower for the financing; such share must not originate from a pledge or an advance withdrawal pursuant to Articles 30*b* or 30*c* of the OPA;
 - b. appropriate repayment of the loan in terms of timeframe and amount.
@@ -1061,8 +1091,8 @@ For exposures arising from unsettled transactions that are settled in another ma
 
 Banks using the internal ratings-based approach (IRB) to calculate risk-weighted exposures and required capital for credit risk may choose between:
 
-- a. simplified, or foundation IRB (F-IRB[^59]); or
-- b. advanced IRB (A-IRB[^60]).
+- a. simplified, or foundation IRB (F-IRB[^61]); or
+- b. advanced IRB (A-IRB[^62]).
 
 <sup>2</sup> FINMA shall flesh out the calculation details, based on the Basel minimum standards.
 
@@ -1182,9 +1212,9 @@ Banks may choose between the following approaches when determining the minimum c
 
 Banks that determine their minimum capital requirement for operational risk according to either the basic indicator approach or the standardised approach must calculate an income indicator for each of the previous three years. This comprises the sum of the following items in the income statement:
 
-- a.[^61] gross income from interest business;
+- a.[^63] gross income from interest business;
 - b. income from commission business and services;
-- c.[^62] income from trading and the fair value option;
+- c.[^64] income from trading and the fair value option;
 - d. income from participating interests not subject to consolidated reporting; and
 - e. income from real estate.
 
@@ -1239,13 +1269,13 @@ Activities shall be assigned to the following business lines and multiplied by t
 
 ### Section 1 Subject Matter
 
-###### Art. 95[^63] Risk concentrations and other large credit risk exposures
+###### Art. 95[^65] Risk concentrations and other large credit risk exposures
 
 <sup>1</sup> A risk concentration exists when the total exposure to a counterparty or group of affiliated counterparties equals or exceeds 10 per cent of the bank's adjusted eligible Tier 1 capital under Articles 31 to 40.
 
 <sup>2</sup> Banks must identify and monitor risk concentrations and other large credit risk exposures to an individual counterparty or group of affiliated counterparties, and comply with associated reporting obligations.
 
-###### Art. 96[^64] Recordable exposures and total exposure
+###### Art. 96[^66] Recordable exposures and total exposure
 
 <sup>1</sup> For the purposes of identifying and monitoring risk concentrations, all on- and off-balance sheet items in the banking book and trading book that carry a credit risk exposure or counterparty credit risk exposure to an individual counterparty or group of affiliated counterparties must be recorded.
 
@@ -1264,7 +1294,7 @@ The following do not need to be included in the calculation of the total exposur
 
 ### Section 2 Upper Limits on Risk Concentrations
 
-###### Art. 97[^65] Upper limit on individual risk concentrations
+###### Art. 97[^67] Upper limit on individual risk concentrations
 
 <sup>1</sup> Risk concentrations may not exceed 25 per cent of adjusted eligible Tier 1 capital under Articles 31 to 40.
 
@@ -1279,11 +1309,11 @@ This limit does not apply to:
 
 <sup>3</sup> The exposures shall be calculated in accordance with Article 119 paragraph 3.
 
-###### Art. 98[^66] Upper limit on risk concentrations with banks and securities firms
+###### Art. 98[^68] Upper limit on risk concentrations with banks and securities firms
 
-In a departure from Article 97 paragraph 1, as regards banks in categories 4 and 5 under Annex 3 of the BankO[^67], the upper limit on individual risk concentrations with banks and securities firms, where these are not designated as systemically important banks or financial groups in accordance with Article 8 paragraph 3 of the BankA or Article 136 paragraph 2 letter b, shall be: 100 per cent of the adjusted eligible Tier 1 capital under Articles 31 to 40.
+In a departure from Article 97 paragraph 1, as regards banks in categories 4 and 5 under Annex 3 of the BankO[^69], the upper limit on individual risk concentrations with banks and securities firms, where these are not designated as systemically important banks or financial groups in accordance with Article 8 paragraph 3 of the BankA or Article 136 paragraph 2 letter b, shall be: 100 per cent of the adjusted eligible Tier 1 capital under Articles 31 to 40.
 
-###### Art. 99[^68] Upper limit breaches
+###### Art. 99[^70] Upper limit breaches
 
 <sup>1</sup> The upper limit on risk concentrations may not be breached, except in the cases specified in paragraphs 2 and 3.
 
@@ -1293,7 +1323,7 @@ In a departure from Article 97 paragraph 1, as regards banks in categories 4 and
 
 <sup>4</sup> The amount by which the limit may be breached owing to an affiliation under paragraph 3 may not be actively increased further. The breach must be rectified within two years of the affiliation acquiring legal force.
 
-### Section 3[^69] Reporting obligations relating to risk concentrations and other large credit risk exposures
+### Section 3[^71] Reporting obligations relating to risk concentrations and other large credit risk exposures
 
 ###### Art. 100 Reporting risk concentrations and other large credit exposures
 
@@ -1355,15 +1385,15 @@ The issuer-specific exposures for firm commitments to underwrite securities must
   - 5. 0.75 on the fifth business day after the issue's payment date,
   - 6. 1 as of the sixth business day after the issue's payment date.
 
-#### Arts. 104 and 105[^70]
+#### Arts. 104 and 105[^72]
 
 ###### Art. 106 Exposures arising from unsettled transactions
 
 Transactions that remain unsettled after five business days (Art. 76) must be included in the total exposure figure at their full exposure value.
 
-#### Arts. 107 and 108[^71]
+#### Arts. 107 and 108[^73]
 
-###### Art. 109[^72] Groups of affiliated counterparties
+###### Art. 109[^74] Groups of affiliated counterparties
 
 <sup>1</sup>
 
@@ -1396,7 +1426,7 @@ Legally independent public enterprises together with their controlling public se
 
 From the perspective of each bank in the financial group or financial conglomerate, group companies constitute a group of affiliated counterparties.
 
-###### Art. 111a[^73] Intra-group exposures
+###### Art. 111a[^75] Intra-group exposures
 
 <sup>1</sup>
 
@@ -1411,9 +1441,9 @@ If a bank is part of a financial group or financial conglomerate subject to appr
 
 ### Section 5 Easing and Tightening of Requirements
 
-###### Art. 112[^74]
+###### Art. 112[^76]
 
-<sup>1</sup> FINMA shall regulate the extent to which the risk diversification requirements may be relaxed for banks in categories 4 and 5 under Annex 3 of the BankO[^75].
+<sup>1</sup> FINMA shall regulate the extent to which the risk diversification requirements may be relaxed for banks in categories 4 and 5 under Annex 3 of the BankO[^77].
 
 <sup>2</sup>
 
@@ -1430,7 +1460,7 @@ In special cases, it may also relax or tighten the risk diversification requirem
 - i. in special circumstances for which the bank must provide justification, allow the parties concerned to not be considered as a group of affiliated counterparties, even if they meet the criteria under Article 109 paragraph 1;
 - j. allow counterparties to not be considered as a group of affiliated counterparties, provided the bank demonstrates that a counterparty can absorb the financial problems or the default of an economically closely interconnected counterparty and find other business partners or fund providers within a reasonable period.
 
-## Chapter 2[^76] Calculation of Total Exposure
+## Chapter 2[^78] Calculation of Total Exposure
 
 ### Section 1 Weighting
 
@@ -1443,7 +1473,7 @@ In special cases, it may also relax or tighten the risk diversification requirem
 The following exposures are to be weighted differently to paragraph 1:
 
 - a. exposures to cantons rated 1 or 2: 20 per cent;
-- b. exposures in domestic Pfandbrief bonds issued in accordance with the Mortgage Bond Act of 25 June 1930[^77]: 10 per cent;
+- b. exposures in domestic Pfandbrief bonds issued in accordance with the Mortgage Bond Act of 25 June 1930[^79]: 10 per cent;
 - c. exposures in covered bonds under Article 118 paragraph 1 letter c: at least 20 per cent.
 
 ### Section 2 Addition
@@ -1518,7 +1548,7 @@ Repealed
 
 ## Chapter 1 General Provisions
 
-###### Art. 124[^78] Principle
+###### Art. 124[^80] Principle
 
 <sup>1</sup> In addition to the requirements applicable to all banks concerning capital and risk diversification under Titles 2 to 4 of this Ordinance, the special requirements of this title shall apply to systemically important banks.
 
@@ -1526,16 +1556,16 @@ Repealed
 
 <sup>3</sup>
 
-The special requirements must be met by the entities listed below, at the level of the financial group, the level of each individual entity licensed under the BankA[^79] and the level of each securities firm licensed under the FinIA:
+The special requirements must be met by the entities listed below, at the level of the financial group, the level of each individual entity licensed under the BankA[^81] and the level of each securities firm licensed under the FinIA:
 
 - a. entities performing systemically important functions;
 - b. the highest entity in a financial group, where the consolidation scope includes an entity under letter a;
 - c. entities at the head of significant subordinate financial groups, where their consolidation scope includes an entity under letter a; and
-- d. entities which, owing to their core function or their relative size, are significant for the financial group.[^80]
+- d. entities which, owing to their core function or their relative size, are significant for the financial group.[^82]
 
-<sup>4</sup> In individual cases, FINMA may exempt entities which perform systemically important functions but whose direct share in the financial group's domestic systemically important functions does not exceed 5 per cent in total, or whose significance for the continued performance of the financial group's systemically important functions is otherwise minor.[^81]
+<sup>4</sup> In individual cases, FINMA may exempt entities which perform systemically important functions but whose direct share in the financial group's domestic systemically important functions does not exceed 5 per cent in total, or whose significance for the continued performance of the financial group's systemically important functions is otherwise minor.[^83]
 
-###### Art. 124a[^82] Internationally active and non-internationally active systemically important banks
+###### Art. 124a[^84] Internationally active and non-internationally active systemically important banks
 
 <sup>1</sup> Internationally active systemically important banks are those designated as global systemically important banks by the Financial Stability Board.
 
@@ -1543,13 +1573,13 @@ The special requirements must be met by the entities listed below, at the level 
 
 <sup>3</sup> Other systemically important banks shall not be deemed to be internationally active.
 
-###### Art. 125[^83]
+###### Art. 125[^85]
 
-###### Art. 125a[^84]
+###### Art. 125a[^86]
 
-## Chapter 2 Convertible Capital and Bail-In Bonds[^85]
+## Chapter 2 Convertible Capital and Bail-In Bonds[^87]
 
-###### Art. 126 Convertible capital[^86]
+###### Art. 126 Convertible capital[^88]
 
 <sup>1</sup> Convertible capital shall be deemed to be capital within the meaning of Article 11 paragraph 1 letter b in conjunction with Article 13 of the BankA and capital from write-down bonds in accordance with Article 11 paragraph 2 of the BankA that meets the criteria in this Chapter.
 
@@ -1561,11 +1591,11 @@ Convertible capital shall be issued to investors outside the financial group by:
 - b. a group company specially established for this purpose by financial groups and bank-dominated financial conglomerates; or
 - c. another group company licensed by FINMA.
 
-###### Art. 126a[^87] Bail-in bonds
+###### Art. 126a[^89] Bail-in bonds
 
 <sup>1</sup>
 
-Bail-in bonds may be recognised as additional loss-absorbing funds under Chapter 4 only if they:[^88]
+Bail-in bonds may be recognised as additional loss-absorbing funds under Chapter 4 only if they:[^90]
 
 - a. are fully paid up;
 - b. are issued by a Swiss entity;
@@ -1577,13 +1607,13 @@ Bail-in bonds may be recognised as additional loss-absorbing funds under Chapter
 - h. their terms and conditions contain a binding and irrevocable clause stating that creditors declare themselves in agreement with any potential conversion or write-off ordered by the supervisory authority during restructuring;
 - i. do not contain derivatives transactions and, with the exception of hedging transactions, are not linked to derivatives transactions;
 - j. were not purchased using either direct or indirect funding from the issuing bank or one of its group companies;
-- k.[^89] were issued with the approval of FINMA or are part of a FINMA-approved annual issuance programme and may be redeemed before maturity only with FINMA approval, provided this would not cause the level of additional loss-absorbing funds to fall below the quantitative requirements.
+- k.[^91] were issued with the approval of FINMA or are part of a FINMA-approved annual issuance programme and may be redeemed before maturity only with FINMA approval, provided this would not cause the level of additional loss-absorbing funds to fall below the quantitative requirements.
 
 <sup>2</sup> FINMA may deem loans that meet the criteria under paragraph 1 to be equivalent to bail-in bonds.
 
-<sup>3</sup> The redemption/repayment of bail-in bonds or loans under paragraphs 1 and 2 that were issued with FINMA approval and are to be redeemed/repaid before their maturity/due date without FINMA approval must be reported to FINMA.[^90]
+<sup>3</sup> The redemption/repayment of bail-in bonds or loans under paragraphs 1 and 2 that were issued with FINMA approval and are to be redeemed/repaid before their maturity/due date without FINMA approval must be reported to FINMA.[^92]
 
-###### Art. 126b[^91] Intra-group bail-in bonds
+###### Art. 126b[^93] Intra-group bail-in bonds
 
 <sup>1</sup>
 
@@ -1597,7 +1627,7 @@ Swiss entities of systemically important banks may recognise intra-group bail-in
 
 <sup>3</sup> The debt instruments under paragraph 1 may be recognised in the amount of the receivable, provided they have a residual maturity of at least one year.
 
-###### Art. 127 Eligibility of convertible capital[^92]
+###### Art. 127 Eligibility of convertible capital[^94]
 
 <sup>1</sup>
 
@@ -1610,11 +1640,13 @@ Convertible capital may be recognised in the amount of certain capital component
 
 <sup>3</sup> The convertible capital must meet at least the criteria for Tier 2 capital within the meaning of Article 30 of this Ordinance.
 
-###### Art. 127a[^93] Eligibility of bail-in bonds
+###### Art. 127a[^95] Eligibility of bail-in bonds
 
-<sup>1</sup> Bail-in bonds meeting the criteria under Article 126*a* may be recognised as additional loss-absorbing funds under Chapter 4 in the amount of the receivable, provided they have a residual maturity of at least one year.[^94]
+<sup>1</sup> Bail-in bonds meeting the criteria under Article 126*a* may be recognised as additional loss-absorbing funds under Chapter 4 in the amount of the receivable, provided they have a residual maturity of at least one year.[^96]
 
-<sup>2</sup> The maturities of the loss-absorbing funds shall be staggered so as to ensure that the requirements concerning the level of these funds can be met, even in the event of temporarily impaired borrowing conditions. A maximum of 25 per cent of the requirements concerning additional loss-absorbing funds may be met with assets with a residual maturity between one and two years.[^95]
+<sup>1bis</sup> Bail-in bonds that are issued by cantonal banks and which meet the criteria set out in Article 40*a* may also be recognised in accordance with paragraph 1.[^97]
+
+<sup>2</sup> The maturities of the loss-absorbing funds shall be staggered so as to ensure that the requirements concerning the level of these funds can be met, even in the event of temporarily impaired borrowing conditions. A maximum of 25 per cent of the requirements concerning additional loss-absorbing funds may be met with assets with a residual maturity between one and two years.[^98]
 
 <sup>3</sup> Where Tier 2 capital in accordance with Article 30 paragraph 2 is excluded as regulatory capital for a period of five years up to one year before final maturity, it can be recognised in the same way as bail-in bonds in accordance with international standards, provided it is ensured that these instruments will absorb losses ahead of bail-in bonds.
 
@@ -1623,9 +1655,9 @@ Convertible capital may be recognised in the amount of certain capital component
 Systemically important banks may not hold at their own risk convertible or debt-reducing capital instruments of other banks, nor bail-in bonds of other Swiss banks or foreign systemically important banks governed by Swiss law or corresponding regulations in foreign jurisdictions. The following are exempt:
 
 - a. exposures relating to the provision of bid and offer prices as a market maker, and short-term exposures relating to underwriting activities; and
-- b. the holding of bail-in bonds under Articles 37 and 38 in the bank's trading book, provided these bail-in bonds are resold within 30 business days of their purchase.[^96]
+- b. the holding of bail-in bonds under Articles 37 and 38 in the bank's trading book, provided these bail-in bonds are resold within 30 business days of their purchase.[^99]
 
-## Chapter 3[^97] Going-Concern Capital of the Bank
+## Chapter 3[^100] Going-Concern Capital of the Bank
 
 ###### Art. 128 Principle
 
@@ -1653,7 +1685,7 @@ The base requirement shall amount to:
 
 <sup>4</sup> Market share is determined using whichever is the higher of the average market share in domestic lending business and the market share in domestic deposit-taking business based on the Swiss National Bank's statistical surveys on the reporting date at the end of the previous calendar year.
 
-<sup>5</sup> The FDF shall regularly review the values and surcharges set down in Annex 9 against system stability and the competitiveness of the systemically important banks, and shall apply to the Federal Council for any adjustments.[^98]
+<sup>5</sup> The FDF shall regularly review the values and surcharges set down in Annex 9 against system stability and the competitiveness of the systemically important banks, and shall apply to the Federal Council for any adjustments.[^101]
 
 ###### Art. 130 Minimum capital and the capital buffer
 
@@ -1691,11 +1723,11 @@ In addition to the capital requirements as a measure of risk-weighted exposures 
 
 In special circumstances, FINMA may require individual banks to hold additional capital according to the criteria under Article 45, or may set higher quality requirements.
 
-## Chapter 4[^99] Additional Loss-Absorbing Funds
+## Chapter 4[^102] Additional Loss-Absorbing Funds
 
-###### Art. 132[^100] Principle
+###### Art. 132[^103] Principle
 
-<sup>1</sup> Systemically important banks must permanently hold additional funds to ensure resolution in accordance with Sections 11 and 12 of the BankA.
+<sup>1</sup> Systemically important banks must permanently hold additional funds to ensure liquidity in accordance with Sections 11 and 12 of the BankA[^104].[^105]
 
 <sup>2</sup>
 
@@ -1703,53 +1735,41 @@ The requirement concerning these additional funds is based on the total requirem
 
 - a.
   for an internationally active systemically important bank:
-  - 1 for entities performing systemically important functions (Art. 124 para. 3 lit. a): 62 per cent of the total requirement at the level of the financial group and the individual entity,
-  - 2 at the level of the highest entity in a financial group (Art. 124 para. 3 lit. b) and significant subordinate financial groups (Art. 124 para. 3 lit. c), unless the requirements under No. 1 apply: 100 per cent of the total requirement minus the rebate under Article 133,
-  - 3
+  - 1. for entities performing systemically important functions (Art. 124 para. 3 lit. a): 62 per cent of the total requirement at the level of the financial group and the individual entity,
+  - 2. at the level of the highest entity in a financial group (Art. 124 para. 3 lit. b) and significant subordinate financial groups (Art. 124 para. 3 lit. c), unless the requirements under No. 1 apply: 75 per cent of the total requirement,
+  - 3.
     at the level of the individual entity under Article 124 paragraph 3 letters c or d, the sum of:
-    - [tab] – the nominal amounts of additional loss-absorbing funds passed on to subsidiaries
-    - [tab] – 100 per cent of the total requirement minus the rebate under Article 133, except for financial interests subject to the consolidation requirement, including similarly recorded regulatory capital, and except for exposures from intra-group relationships, and
-    - [tab] – 30 per cent of the consolidated requirements applicable to that entity;
-- b. for a non-internationally active systemically important bank: 40 per cent of the total requirement.[^101]
+    - – the nominal amounts of additional loss-absorbing funds passed on to subsidiaries
+    - – 75 per cent of the total requirement, except for financial interests subject to the consolidation requirement, including similarly recorded regulatory capital, and except for exposures from intra-group relationships, and
+    - – 30 per cent of the consolidated requirements applicable to that entity;
+- b. for a non-internationally active systemically important bank: 40 per cent of the total requirement.[^106]
 
-<sup>3</sup> The additional funds must be held in the form of bail-in bonds meeting the criteria under Article 126*a*. This is without prejudice to paragraphs 4 to 7 and Article 132*a*.
+<sup>3</sup> The additional funds must be held in the form of bail-in bonds meeting the criteria under Article 126*a*. This is without prejudice to paragraphs 4 to 7 and Article 132*b*.[^107]
 
 <sup>4</sup> If a systemically important bank holds the additional funds in the form of CET1 capital or convertible capital that meets the requirements concerning AT1 capital, the requirements under paragraph 2 shall be reduced by a factor of 0.5 for the amount of additional funds thus held. The requirements may be reduced by a maximum of one third.
 
-<sup>5</sup> If an internationally active systemically important bank holds the additional funds in the form of capital under paragraph 4, these funds shall receive preferential treatment within the meaning of paragraph 4, up to a maximum of 2 per cent for the leverage ratio and up to a maximum of 5.8 per cent for the RWA ratio. The requirements concerning loss-absorbing capacity according to Financial Stability Board recommendations[^102] must be complied with.
+<sup>5</sup> …[^108]
 
 <sup>6</sup> Capital held by a bank to meet the requirements under this chapter must not simultaneously be used to meet the requirements under Articles 128 to 131*b*.
 
 <sup>7</sup> If a bank has previously held capital to meet the requirements in this chapter, it may use now use it to meet the requirements under Articles 128 to 131*b* only insofar as the requirements of this article continue to be met with the remaining funds.
 
-###### Art. 132a[^103] Banks with a state guarantee or similar mechanism
+###### Art. 132a[^109] Special provisions for internationally active systemically important banks
+
+<sup>1</sup> If an internationally active systemically important bank holds the additional funds in the form of CET1 capital or convertible capital which meets the requirements for additional Tier 1 capital, this capital shall receive preferential treatment within the meaning of Article 132 paragraph 4, up to a maximum of 2 per cent for the leverage ratio and up to a maximum of 5.8 per cent for the RWA ratio.
+
+<sup>2</sup> For entities under Article 124 paragraph 3 letters b to d, the level of the additional capital requirement taking account of the reduced requirements under paragraph 1 must not fall below 3.75 per cent for the leverage ratio and 10 per cent for the RWA ratio.
+
+###### Art. 132b[^110] Special requirements for banks with a state guarantee or similar mechanism
 
 If a non-internationally active systemically important bank benefits from an explicit state guarantee or similar mechanism, the requirement under Article 132 paragraph 2 letter b, in the amount of the guarantee:
 
 - a. shall be deemed to be met up to a maximum of half the required 40 per cent;
 - b. shall be deemed to be fully met if, in a crisis situation, the corresponding funds are available to FINMA irrevocably and rapidly; FINMA shall decide whether these criteria are met on a case-by-case basis.
 
-###### Art. 133 Rebates for internationally active systemically important banks[^104]
+###### Art. 133[^111] Tier 2 additional loss-absorbing funds for internationally active systemically important banks
 
-<sup>1</sup>
-
-FINMA shall determine the rebate for measures to improve the overall resolvability of the financial group under Articles 65 and 66 of the BankO[^105] after consultation with the Swiss National Bank:
-
-- a. based on the effectiveness of the measures to improve the overall resolvability of the financial group; and
-- b. taking into account the interactions between the various rebate groups.
-
-<sup>2</sup> For entities under Article 124 paragraph 3 letters b to d, the level of the additional capital requirement taking account of the rebates and the reduced requirements owing to the preferential treatment of convertible capital under Article 132 paragraph 4 must not fall below 3.75 per cent for the leverage ratio and 10 per cent for the RWA ratio.[^106]
-
-<sup>3</sup>
-
-The reduction may not result in:
-
-- a.[^107] a shortfall with regard to the international standards, after the inclusion of CET1 capital or convertible capital under Article 132 paragraph 4 has been taken into account;
-- b. the implementability of the contingency plan being jeopardised.
-
-<sup>4</sup> No rebates are granted for demonstrating that the contingency plan ensures the continued operation of systemically important functions in the event of impending insolvency under Article 9 paragraph 2 letter d of the BankA.
-
-<sup>5</sup> FINMA may consult foreign supervisory and insolvency authorities regarding the bank's proposed measures and may take their evaluation into account when assessing the improvement in the financial group's overall resolvability with respect to the rebates on additional funds.
+In accordance with Article 65*b* paragraph 1 of the Bank A<sup>[^112]</sup>, in the event of an impediment to the resolvability of entities under Article 124 paragraph 3 letters b to d, FINMA may require internationally active systemically important banks to hold Tier 2 additional loss-absorbing funds. Their amount is limited to 25 per cent of the total requirement. Article 132 paragraph 4 applies by analogy.
 
 ### Arts. 134 and 135
 
@@ -1757,7 +1777,7 @@ Repealed
 
 ## Chapter 5 Special Risk Diversification Requirements
 
-###### Art. 136[^108] Risk concentrations
+###### Art. 136[^113] Risk concentrations
 
 <sup>1</sup> A risk concentration may not exceed 25 per cent of the adjusted eligible Tier 1 capital under Articles 31 to 40 which is not used to meet the additional loss-absorbing capital requirements.
 
@@ -1781,9 +1801,9 @@ The upper limit under paragraph 2 must be complied with at the latest twelve mon
 
 ## Chapter 1 Transitional Provisions
 
-### Section 1 Transitional Provisions of 1 June 2012[^109]
+### Section 1 Transitional Provisions of 1 June 2012[^114]
 
-#### Arts. 137 and 138[^110]
+#### Arts. 137 and 138[^115]
 
 ###### Art. 139 Entry into force of the capital adequacy requirement for exchange-traded derivatives and credit risk exposures to central counterparties
 
@@ -1849,17 +1869,17 @@ For the portion of exposures under paragraph 3 that is not subject to a deductio
 
 <sup>5</sup> The additional deduction under paragraph 4 shall be eliminated completely from 1 January 2018.
 
-<sup>6</sup> Up to 31 December 2017, Threshold 3 (Art. 35 para.4) shall be 15 per cent of CET1 capital after taking account of all regulatory adjustments except the deduction from Threshold 3.[^111]
+<sup>6</sup> Up to 31 December 2017, Threshold 3 (Art. 35 para.4) shall be 15 per cent of CET1 capital after taking account of all regulatory adjustments except the deduction from Threshold 3.[^116]
 
 <sup>7</sup> New deductions from AT1 capital or from Tier 2 capital shall be made using the same phased procedure as in paragraphs 1 to 5.
 
-#### Arts. 143–147[^112]
+#### Arts. 143–147[^117]
 
-###### Art. 148[^113]
+###### Art. 148[^118]
 
-###### Art. 148a[^114]
+###### Art. 148a[^119]
 
-### Section 2[^115] Transitional Provisions to the Amendment of 11 May 2016
+### Section 2[^120] Transitional Provisions to the Amendment of 11 May 2016
 
 ###### Art. 148b Capital quality
 
@@ -1916,23 +1936,23 @@ Measured in terms of weighted exposures, the maximum extended countercyclical bu
 - b. in 2017: 1.25 per cent;
 - c. in 2018: 1.875 per cent.
 
-### Section 3[^116] Transitional Provision to the Amendment of 23 November 2016
+### Section 3[^121] Transitional Provision to the Amendment of 23 November 2016
 
-###### Art. 148g[^117]
+###### Art. 148g[^122]
 
 <sup>1</sup> For the purposes of determining the capital requirement, the credit equivalents of derivatives must be calculated in accordance with Articles 56 to 59 at the latest 36 months after the entry into force of the Amendment of 23 November 2016.
 
 <sup>2</sup> The exposures in the exposure class under Article 63 paragraph 3 letter f<sup>bis</sup> must be weighted in accordance with Article 66 paragraph 3<sup>bis</sup> at the latest 36 months after the entry into force of the Amendment of 23 November 2016.
 
-<sup>3</sup> Up to 31 December 2019, the conversion of derivatives into their credit equivalent within the scope of Title 4 may also be carried out using the market valuation method or the standardised method in accordance with Articles 56 to 58 in the version of 1 July 2016[^118]. FINMA may extend this deadline.
+<sup>3</sup> Up to 31 December 2019, the conversion of derivatives into their credit equivalent within the scope of Title 4 may also be carried out using the market valuation method or the standardised method in accordance with Articles 56 to 58 in the version of 1 July 2016[^123]. FINMA may extend this deadline.
 
-### Section 4[^119] Transitional Provision to the Amendment of 22 November 2017
+### Section 4[^124] Transitional Provision to the Amendment of 22 November 2017
 
 ###### Art. 148h
 
 Banks which expect or suspect that, from 1 January 2019, they will impermissibly breach the upper limit on risk concentrations (Arts. 97 to 99) shall report this to FINMA within three months after the entry into force of the Amendment of 22 November 2017.
 
-### Section 5[^120] Transitional Provision to the Amendment of 21 November 2018
+### Section 5[^125] Transitional Provision to the Amendment of 21 November 2018
 
 ###### Art. 148i Treatment of participations
 
@@ -1950,13 +1970,13 @@ The requirement under Article 132 paragraph 2 letter b shall amount to:
 - f. in 2024: 1.26 per cent for the leverage ratio and 3.84 per cent for the RWA ratio;
 - g. in 2025: 1.5 per cent for the leverage ratio and 4.5 per cent for the RWA ratio, plus half the surcharges for market share and total exposure.
 
-### Section 6[^121] Transitional Provisions to the Amendment of 27 November 2019
+### Section 6[^126] Transitional Provisions to the Amendment of 27 November 2019
 
 ###### Art. 148k Calculation methods for derivatives
 
-<sup>1</sup> Up to 31 December 2021, banks in categories 4 and 5 under Annex 3 of the BankO[^122] may also use the market valuation method in accordance with Article 57 in the version of 1 July 2016[^123] to convert derivatives into their credit equivalents within the scope of Titles 3 and 4.
+<sup>1</sup> Up to 31 December 2021, banks in categories 4 and 5 under Annex 3 of the BankO[^127] may also use the market valuation method in accordance with Article 57 in the version of 1 July 2016[^128] to convert derivatives into their credit equivalents within the scope of Titles 3 and 4.
 
-<sup>1bis</sup> The deadline in accordance with paragraph shall be extended to 31 December 2023.[^124]
+<sup>1bis</sup> The deadline in accordance with paragraph shall be extended to 31 December 2023.[^129]
 
 <sup>2</sup> This also applies to banks in category 3 under Annex 3 of the BankO which do not have significant derivatives exposures. FINMA shall issue technical implementing provisions.
 
@@ -1977,7 +1997,7 @@ In 2020 and 2021, the requirements under Article 133 paragraph 2 may not fall be
 
 ###### Art. 149 Repeal of existing legislation
 
-The Capital Adequacy Ordinance of 29 September 2006[^125] is repealed.
+The Capital Adequacy Ordinance of 29 September 2006[^130] is repealed.
 
 ###### Art. 150 Amendment of existing legislation
 
@@ -1989,7 +2009,7 @@ The amendment of existing legislation is regulated in Annex 6.
 
 <sup>2</sup> Article 43 enters into force on 1 January 2016.
 
-<sup>3</sup> The entry into force of the provisions of Title 5, with the exception of Articles 126 and 127, is conditional on approval by the Federal Assembly.[^126]
+<sup>3</sup> The entry into force of the provisions of Title 5, with the exception of Articles 126 and 127, is conditional on approval by the Federal Assembly.[^131]
 
 Annex 1
 
@@ -2054,6 +2074,8 @@ Annex 2
 | 5. | Community bodies |  |  |  |  |  |  |  |  |  |
 | 5.1 | Banks' community bodies recognised by FINMA | 20% | 20% | 50% | 100% | 100% | 150% | 150% | 100% | – |
 | 5.2 | Payment obligations to the agency of the deposit protection scheme | – | – | – | – | – | – | – | – | 20% |
+| 5.3 | Claims of banks in categories 4 and 5 under Annex 3 of the Banking Ordinance[^132] to repayment of loans granted to the deposit protection entity in accordance with Article 37*h* paragraph 3 letter c number 2 of the BankA |  |  |  |  |  |  |  |  | 20% |
+| 5.4 | Repayment claims vis-à-vis the deposit protection entity after deposit insurance has been triggered (Art. 37*i* of the BankA) |  |  |  |  |  |  |  |  | 100% |
 | 6. | Stock exchanges, clearing houses and central counterparties |  |  |  |  |  |  |  |  |  |
 | 6.1 | Stock exchanges, clearing houses and central counterparties | 20% | 20% | 50% | 100% | 100% | 150% | 150% | 100% | – |
 | 6.2 | Central counterparties, where credit risks are directly linked to the central counterparty's guarantee of payment performance for exchange-traded or over-the-counter contracts (especially derivatives, repos or repo-like transactions for which the central counterparty guarantees performance of the obligation over the entire maturity). | – | – | – | – | – | – | – | – | 2% |
@@ -2090,6 +2112,8 @@ Annex 3
 | 6.1 | Liquid assets, excluding exposures under Annex 2 No. 6.2 | 0% |
 | 6.2 | Credit equivalents from initial and variation margin obligations | 100% |
 | 6.3 | Other exposures (incl. accruals and deferrals) | 100% |
+
+<br>
 
 Annex 4
 
@@ -2142,7 +2166,7 @@ Annex 6
 
 # Amendment of existing legislation
 
-…[^127]
+…[^133]
 
 Annex 7
 
@@ -2162,7 +2186,7 @@ Annex 8
 
 (in % of risk-weighted exposures)
 
-| Category under Annex 3 of the BankO[^128] | 1 and 2 | 3 | 4 | 5 |
+| Category under Annex 3 of the BankO[^134] | 1 and 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
 | Minimum capital | 8.0% |  |  |  |
 | [tab]- of which CET1 | 4.5% |  |  |  |
@@ -2222,119 +2246,125 @@ For every additional CHF 215 billion of total exposure, the requirement increase
 [^10]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
 [^11]: SR 952.02
 [^12]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^13]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7625)
-[^14]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^15]: SR 952.02
-[^16]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^13]: Amended by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
+[^14]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7625)
+[^15]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^16]: SR 952.02
 [^17]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^18]: SR 952.02
-[^19]: Inserted by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^20]: Internal ratings-based approach.
-[^21]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
-[^22]: Inserted by No I of the O of 21 Nov. 2018 (AS 2018 5241). Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^23]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^18]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^19]: SR 952.02
+[^20]: Inserted by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^21]: Internal ratings-based approach.
+[^22]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
+[^23]: Inserted by No I of the O of 21 Nov. 2018 (AS 2018 5241). Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
 [^24]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
 [^25]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^26]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^27]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^28]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^29]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^26]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^27]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^28]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^29]: Inserted by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
 [^30]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^31]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^32]: Second sentence amended by No I of the O of 26 Jan. 2022, in force since 30 Sept. 2022 (AS 2022 53).
-[^33]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^34]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^35]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7625).
-[^36]: Expected positive exposure modelling method.
-[^37]: Advanced measurement approach.
-[^38]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^39]: SR 952.02
-[^40]: SR 952.06
-[^41]: SR 956.1
-[^42]: SR 950.1
-[^43]: SR 958.1
-[^44]: SR 955.0
-[^45]: Inserted by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^46]: International standardised approach.
-[^47]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^48]: Amended by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
-[^49]: Amended by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
-[^50]: Repealed by No I of the O of 23 Nov. 2016, with effect from 1 Jan. 2017 (AS 2016 4683).
-[^51]: Inserted by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
-[^52]: Amended by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
+[^31]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^32]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^33]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^34]: Second sentence amended by No I of the O of 26 Jan. 2022, in force since 30 Sept. 2022 (AS 2022 53).
+[^35]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^36]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^37]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7625).
+[^38]: Expected positive exposure modelling method.
+[^39]: Advanced measurement approach.
+[^40]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^41]: SR 952.02
+[^42]: SR 952.06
+[^43]: SR 956.1
+[^44]: SR 950.1
+[^45]: SR 958.1
+[^46]: SR 955.0
+[^47]: Inserted by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
+[^48]: International standardised approach.
+[^49]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^50]: Amended by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
+[^51]: Amended by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
+[^52]: Repealed by No I of the O of 23 Nov. 2016, with effect from 1 Jan. 2017 (AS 2016 4683).
 [^53]: Inserted by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
-[^54]: Inserted by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
-[^55]: Inserted by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^56]: SR 831.40
-[^57]: SR 831.461.3
-[^58]: SR 956.1
-[^59]: Footnote not relevant to English text.
-[^60]: Footnote not relevant to English text.
-[^61]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^62]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^63]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^64]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
+[^54]: Amended by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
+[^55]: Inserted by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
+[^56]: Inserted by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
+[^57]: Inserted by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^58]: SR 831.40
+[^59]: SR 831.461.3
+[^60]: SR 956.1
+[^61]: Footnote not relevant to English text.
+[^62]: Footnote not relevant to English text.
+[^63]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^64]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
 [^65]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
 [^66]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^67]: SR 952.02
+[^67]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
 [^68]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^69]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^70]: Repealed by No I of the O of 22 Nov. 2017, with effect from 1 Jan. 2019 (AS 2017 7625).
-[^71]: Repealed by No I of the O of 22 Nov. 2017, with effect from 1 Jan. 2019 (AS 2017 7625).
-[^72]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^73]: Inserted by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
+[^69]: SR 952.02
+[^70]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
+[^71]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
+[^72]: Repealed by No I of the O of 22 Nov. 2017, with effect from 1 Jan. 2019 (AS 2017 7625).
+[^73]: Repealed by No I of the O of 22 Nov. 2017, with effect from 1 Jan. 2019 (AS 2017 7625).
 [^74]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^75]: SR 952.02
+[^75]: Inserted by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
 [^76]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^77]: SR 211.423.4
-[^78]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
-[^79]: SR 952.0
-[^80]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^81]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^82]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^83]: Repealed by No I of the O of 21 Nov. 2018, with effect from 1 Jan. 2019 (AS 2018 5241).
-[^84]: Inserted by No I of the O of 11 May 2016 (AS 2016 1725). Repealed by No I of the O of 22 Nov. 2017, with effect from 1 Jan. 2018 (AS 2017 7625).
-[^85]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^86]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^87]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^88]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^89]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^90]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
-[^91]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^92]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^93]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^94]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^95]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^77]: SR 952.02
+[^78]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
+[^79]: SR 211.423.4
+[^80]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
+[^81]: SR 952.0
+[^82]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^83]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^84]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^85]: Repealed by No I of the O of 21 Nov. 2018, with effect from 1 Jan. 2019 (AS 2018 5241).
+[^86]: Inserted by No I of the O of 11 May 2016 (AS 2016 1725). Repealed by No I of the O of 22 Nov. 2017, with effect from 1 Jan. 2018 (AS 2017 7625).
+[^87]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^88]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^89]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^90]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^91]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^92]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
+[^93]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^94]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^95]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
 [^96]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^97]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^98]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^99]: Originally before Art. 133. Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^100]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
-[^101]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^102]: Total Loss-Absorbing Capacity Term Sheet of 9 November 2015.
-[^103]: Inserted by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
-[^104]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
-[^105]: SR 952.02
-[^106]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^107]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
-[^108]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
-[^109]: Inserted by Attachment No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^110]: Repealed by No I of the O of 22 Nov 2017, with effect from 1 Jan 2019 (AS 2017 7625).
-[^111]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
-[^112]: Repealed by No I of the O of 11 May 2016, with effect from 1 July 2016 (AS 2016 1725).
-[^113]: Repealed by No I of the O of 22 Nov. 2017, with effect from 1 Jan. 2019 (AS 2017 7625).
-[^114]: Inserted by Annex 2 No 4 of the Banking Ordinance of 30 April 2014 (AS 2014 1269). Repealed by No I of the O of 11 May 2016, with effect from 1 July 2016 (AS 2016 1725).
-[^115]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
-[^116]: Inserted by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
-[^117]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7625).
-[^118]: AS 2012 5441
-[^119]: Inserted by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7625).
-[^120]: Inserted by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
-[^121]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
-[^122]: SR 952.02
+[^97]: Inserted by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
+[^98]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^99]: Amended by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^100]: Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^101]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^102]: Originally before Art. 133. Amended by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^103]: Amended by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
+[^104]: SR 952.0
+[^105]: Amended by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
+[^106]: Amended by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
+[^107]: Amended by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
+[^108]: Repealed by Annex No 2 of the O of 23 Nov. 2022, with effect from 1 Jan. 2023 (AS 2022 804).
+[^109]: Inserted by No I of the O of 21 Nov. 2018 (AS 2018 5241). Amended by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
+[^110]: Inserted by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
+[^111]: Amended by Annex No 2 of the O of 23 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 804).
+[^112]: SR 952.02
+[^113]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2019 (AS 2017 7625).
+[^114]: Inserted by Attachment No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^115]: Repealed by No I of the O of 22 Nov 2017, with effect from 1 Jan 2019 (AS 2017 7625).
+[^116]: Amended by Annex 2 No 4 of the Banking Ordinance of 30 April 2014, in force since 1 Jan. 2015 (AS 2014 1269).
+[^117]: Repealed by No I of the O of 11 May 2016, with effect from 1 July 2016 (AS 2016 1725).
+[^118]: Repealed by No I of the O of 22 Nov. 2017, with effect from 1 Jan. 2019 (AS 2017 7625).
+[^119]: Inserted by Annex 2 No 4 of the Banking Ordinance of 30 April 2014 (AS 2014 1269). Repealed by No I of the O of 11 May 2016, with effect from 1 July 2016 (AS 2016 1725).
+[^120]: Inserted by No I of the O of 11 May 2016, in force since 1 July 2016 (AS 2016 1725).
+[^121]: Inserted by No I of the O of 23 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4683).
+[^122]: Amended by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7625).
 [^123]: AS 2012 5441
-[^124]: Inserted by No I 6 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
-[^125]: [AS 2006 4307, 2008 5363 Annex No 8, 2009 6101, 2010 5429, 2012 3539]
-[^126]: Approved by the FA on 18 Sept. 2012 (BBl 2012 8395).
-[^127]: The amendment may be consulted under AS 2012 5441.
-[^128]: SR 952.02
+[^124]: Inserted by No I of the O of 22 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 7625).
+[^125]: Inserted by No I of the O of 21 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5241).
+[^126]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
+[^127]: SR 952.02
+[^128]: AS 2012 5441
+[^129]: Inserted by No I 6 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
+[^130]: [AS 2006 4307, 2008 5363 Annex No 8, 2009 6101, 2010 5429, 2012 3539]
+[^131]: Approved by the FA on 18 Sept. 2012 (BBl 2012 8395).
+[^132]: SR 952.02
+[^133]: The amendment may be consulted under AS 2012 5441.
+[^134]: SR 952.02
