@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.1"
 title: "Gesetz über die amtliche Vermessung"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.1/versions/7157/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.1/versions/7580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4614"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la mensuration officielle
 
 (LMO)
 
-du 07.11.2003 (version entrée en vigueur le 01.07.2016)
+du 07.11.2003 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -514,7 +514,7 @@ Décrète:
 <sup>1</sup> Les géomètres établissent un plan-inventaire du domaine et des passages publics, qui comprend:
 
 - a) les lacs et les cours d'eau du domaine public;
-- b) les routes, chemins et autres voies, qui sont du domaine public cantonal ou communal, y compris les chemins publics de dévestiture et les sentiers publics;
+- b) les infrastructures de mobilité qui font partie du domaine public cantonal ou communal;
 - c) les passages établis sous forme de servitudes inscrites au registre foncier en faveur de l'Etat ou de la commune concernée;
 - d) …
 
@@ -1194,6 +1194,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 17.03.2015 | Art. 110 | abrogé | 01.01.2016 | 2015_029 |
 | 17.03.2015 | Art. 111 | modifié | 01.01.2016 | 2015_029 |
 | 17.03.2016 | Art. 34 | modifié | 01.07.2016 | 2016_051 |
+| 05.11.2021 | Art. 50 al. 1, b) | modifié | 01.01.2023 | 2021_147 |
 
 # Tableau des modifications – Par article
 
@@ -1255,6 +1256,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 47 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 48 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 50 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 50 al. 1, b) | modifié | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 52 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 55a | introduit | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 59 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |

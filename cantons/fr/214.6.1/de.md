@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.1"
 title: "Gesetz über die amtliche Vermessung"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.1/versions/7157/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.1/versions/7580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4614"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die amtliche Vermessung
 
 (AVG)
 
-vom 07.11.2003 (Fassung in Kraft getreten am 01.07.2016)
+vom 07.11.2003 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -512,7 +512,7 @@ beschliesst:
 <sup>1</sup> Die Geometerin oder der Geometer erstellt einen Inventarplan des öffentlichen Gebietes und der öffentlichen Durchgänge. Dieser enthält:
 
 - a) die öffentlichen Seen und Wasserläufe;
-- b) die Strassen, Wege und anderen Verkehrsverbindungen, die zu den öffentlichen Sachen des Staates und der Gemeinden gehören (inbegriffen die öffentlichen Flurwege und Fusswege);
+- b) Mobilitätsinfrastrukturen, die zu den öffentlichen Sachen des Staates und der Gemeinden gehören;
 - c) die Durchgangsrechte, die zugunsten des Staates oder der betreffenden Gemeinde als Dienstbarkeiten im Grundbuch eingetragen sind;
 - d) …
 
@@ -1192,6 +1192,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 17.03.2015 | Art. 110 | aufgehoben | 01.01.2016 | 2015_029 |
 | 17.03.2015 | Art. 111 | geändert | 01.01.2016 | 2015_029 |
 | 17.03.2016 | Art. 34 | geändert | 01.07.2016 | 2016_051 |
+| 05.11.2021 | Art. 50 Abs. 1, b) | geändert | 01.01.2023 | 2021_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1253,6 +1254,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 47 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 48 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 50 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 50 Abs. 1, b) | geändert | 05.11.2021 | 01.01.2023 | 2021_147 |
 | Art. 52 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 55a | eingefügt | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 59 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
