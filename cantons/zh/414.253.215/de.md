@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.215"
 title: "Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-10-01"
-source: "https://zh.odat.ch/cc/414.253.215-118.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.215-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23959"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -99,9 +99,9 @@ Das Studium gilt als bestanden, wenn
 - a. alle im Anhang vorgeschriebenen Module bestanden sind,
 - b. 90 Credits erreicht sind.
 
-###### § 14 Titel
+###### § 14[^8] Titel
 
-Der Europäische Masterstudiengang wird mit dem Titel «Europäischer Master of Science ZFH in Ergotherapie» abgeschlossen.
+Der Europäische Masterstudiengang wird mit dem Titel «Europäischer Master of Science ZHAW in Ergotherapie» abgeschlossen.
 
 ###### § 15 Abschlussprädikat
 
@@ -130,3 +130,4 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^5]: Fassung gemäss B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
 [^6]: Aufgehoben durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
 [^7]: Eingefügt durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
+[^8]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 428; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
