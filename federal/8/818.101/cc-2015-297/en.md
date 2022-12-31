@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Federal Act of 28 September 2012 on Controlling Communicable Human Diseases (Epidemics Act, EpidA)"
 short: "EpidA"
 lang: "en"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2015-297-20220701-en-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Controlling Communicable Human Diseases
 
 (Epidemics Act, EpidA)
 
-of 28 September 2012 (Status as of 1 July 2022)
+of 28 September 2012 (Status as of 1 January 2023)
 
 *The Federal Assembly of the Swiss Confederation,*
 
@@ -648,31 +648,36 @@ The information system shall be used to:
 
 <sup>9</sup> The right to receive information on the data in the information system and the right to have the data corrected are governed by Articles 5 and 8 of the Federal Act of 19 June 1992[^8] on Data Protection. Requests for information on personal data and for corrections to be made to the data must be sent to the FOPH.
 
-###### Art. 60a[^9] Proximity tracing system for the coronavirus
+###### Art. 60a[^9] Proximity and presence tracing system for the Sars‑CoV‑2 coronavirus
 
-<sup>1</sup> In addition to the information system under Article 60, the FOPH shall operate a proximity tracing system for the Sars-CoV-2 coronavirus (PT System). The PT System records encounters between mobile telephones of persons that participate in the system, and notifies them if they have potentially been exposed to the coronavirus.
+<sup>1</sup>
 
-<sup>2</sup> The PT System and the data that it processes serve to notify the persons under paragraph 1 and produce statistics on the PT System. The PT System and the data must not be used for other purposes, in particular by cantonal authorities to order or enforce measures under Articles 33–38 or by the police or the prosecution or intelligence services.
+The FOPH shall operate the following systems to notify persons who have potentially been exposed to the Sars-CoV-2 coronavirus (PT System):
 
-<sup>3</sup> Participation in the PT System is voluntary for everyone. Authorities, businesses and individuals may not give preference to or discriminate against any person based on their participation or non-participation in the PT System; any agreements to the contrary shall be invalid.
+- a. a system that records encounters between mobile telephones of persons that participate in the system (Proximity Tracing System);
+- b. a system that visitors to events and facilities may use to record their presence without disclosing any personal data (Presence Tracing System).
 
-<sup>4</sup> Any person who has been notified by the PT System that they have potentially been exposed to the coronavirus shall be entitled, on providing proof of notification, to be tested free of charge for infection with the coronavirus and for antibodies against the coronavirus.
+<sup>2</sup> The systems and the data processed may only be used to notify persons who have been exposed to the Sars-CoV-2 coronavirus and to produce related statistics. The systems must not be used for other purposes, in particular by cantonal authorities to order or enforce measures under Articles 33–38 or by the police or the prosecution or intelligence services.
+
+<sup>3</sup> Participation in the systems is voluntary for everyone. Authorities, businesses and individuals may not give preference to or discriminate against any person based on their participation or non-participation; any agreements to the contrary shall be invalid.
+
+<sup>4</sup> Any person who has been notified by either of the systems that they have potentially been exposed to the Sars-CoV-2 coronavirus shall be entitled, on providing proof of notification, to be tested free of charge for infection with the coronavirus.
 
 <sup>5</sup>
 
-The PT System shall be designed according to the following principles:
+The systems shall be designed according to the following principles:
 
-- a. In relation to data processing, all appropriate technical and organisational measures must be taken to make it impossible to identify the participants.
+- a. All appropriate technical and organisational measures shall be taken in relation to data processing to make it impossible to identify the participants.
 - b. The data shall as far as possible be processed on decentralised components installed by the participants on their mobile telephones. In particular, data recorded on a participant's mobile telephone relating to other persons shall be processed and stored exclusively on that mobile telephone.
-- c. The only data collected or processed in any other manner shall be data required to determine the distance and time of encounters and to issue the notifications; the data do not include location data.
+- c. The only data collected or processed by the Proximity Tracing System shall be data required to determine the distance and time of encounters and to issue the notifications; in particular, no location data shall be recorded.
 - d. The data shall be destroyed as soon as they are no longer required for the notification.
-- e. The source code and the technical specifications of all components of the PT System shall be made public. It must be evident that the machine-readable programmes were produced using this source code.
+- e. The source code and the technical specifications of all components of the systems shall be made public. It must be evident that the machine-readable programmes were produced using this source code.
 
 <sup>6</sup> The federal legislation on data protection applies.
 
-<sup>7</sup> The Federal Council shall regulate the details on organising and operating the PT System and on processing the data.
+<sup>7</sup> The Federal Council shall regulate the details on organising and operating the systems and on processing the data.
 
-<sup>8</sup> The Federal Council shall provide for the PT System to be terminated, and in particular for the deactivation or deinstallation of all components installed on mobile telephones, as soon as the PT System is no longer required to manage the epidemic caused by the coronavirus or if it proves to be insufficiently effective.
+<sup>8</sup> The Federal Council shall provide for the systems to be terminated, and in particular for the deactivation or deinstallation of all components installed on mobile telephones, as soon as the systems are no longer required to manage the epidemic caused by the Sars-CoV-2 coronavirus or if they prove to be insufficiently effective.
 
 ###### Art. 61 Statistical data
 
@@ -702,9 +707,9 @@ In the absence of legislation that guarantees appropriate protection, the data m
 - c. disclosure in the given case is essential in order to safeguard public health; or
 - d. disclosure in the given case is required to protect the life or physical integrity of the person concerned.
 
-###### Art. 62a[^10] Connecting the PT System to foreign systems
+###### Art. 62a[^10] Connecting the Proximity and Presence Tracing Systems to foreign systems
 
-The PT System under Article 60*a* may be connected to equivalent foreign systems if an appropriate level of protection for personal privacy is guaranteed in the state concerned by:
+The Proximity and Presence Tracing Systems under Article 60*a* may be connected to equivalent foreign systems if an appropriate level of protection for personal privacy is guaranteed in the state concerned by:
 
 - a. legislation; or
 - b. adequate guarantees, for example in a contract.
@@ -863,7 +868,7 @@ The Federal Council may enter into international agreements on:
 - c. immediate notification where there is an imminent risk of communicable diseases crossing the national border;
 - d. the harmonisation of measures for detecting, monitoring, preventing and controlling communicable diseases;
 - e. the transport of dead bodies beyond the national border;
-- f.[^15] the connection of the PT System under Article 60*a* to corresponding foreign systems.
+- f.[^15] the connection of the Proximity and Presence Tracing Systems under Article 60*a* to corresponding foreign systems.
 
 <sup>2</sup> The competent federal agencies shall work with foreign authorities and institutions and with international organisations.
 
@@ -907,7 +912,7 @@ Any person who wilfully commits any of the following acts shall be liable to a f
 - k. failing to comply with regulations relating to entering or leaving Switzerland (Art. 41);
 - l. failing to comply with obligations to cooperate (Arts 43, 47 para. 2 and 48 para. 2);
 - m. failing to comply with regulations on transport or on the import, export and transit of goods (Art. 45);
-- n.[^18] refusing to provide a person with a service that is offered to the public because that person does not participate in the PT System (Art. 60*a*para. 3).
+- n.[^18] refusing to provide a person with a service that is offered to the public because that person does not participate in the Proximity or the Presence Tracing System (Art. 60*a*para. 3).
 
 <sup>2</sup> A person acting through negligence shall be liable to a fine not exceeding 5,000 francs for contraventions under paragraph 1.
 
@@ -956,16 +961,16 @@ Commencement date: 1 January 2016[^24]
 [^6]: SR 0.818.103
 [^7]: SR 531
 [^8]: SR 235.1
-[^9]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 30 June 2022, extended to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
-[^10]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 30 June 2022, extended to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
+[^9]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
+[^10]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
 [^11]: SR 220
 [^12]: SR 832.10
 [^13]: SR 832.20
 [^14]: SR 833.1
-[^15]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 30 June 2022, extended to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
+[^15]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
 [^16]: SR 0.818.103
 [^17]: SR 311.0
-[^18]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 30 June 2022, extended to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
+[^18]: Inserted by No I of the FA of 19 June 2020 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515). Amended by Annex No 2 of the FA of 16 Dec. 2022, in force from 1 Jan. 2023 to 30 June 2024 (AS 2022 817; BBl 2022 1549).
 [^19]: SR 313.0
 [^20]: [AS 1974 1071; 1985 1992 No I 2; 1991 362 No II 405; 1997 1155 Annex No 5; 2000 1891 No III 2; 2001 2790 Annex No 6; 2003 4803 Annex No 7; 2004 4763 Annex No II 3; 2005 2293; 2006 2197 Annex No 95 4137; 2008 3437 No II 34; 2012 7281]
 [^21]: [BS 4 363; AS 1964 965 No IV let a; 1974 1071 Art. 37; 1985 1992 No I 3; 1991 362 No II 406; 2006 2197 Annex No 96]
