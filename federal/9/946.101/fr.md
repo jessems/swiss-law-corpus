@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordonnance du 25 octobre 2006 sur l'Assurance suisse contre les risques à l'exportation (OASRE)"
 short: "OASRE"
 lang: "fr"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20200901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-669-20200901-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-669-20230101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’Assurance suisse contre les risques à l’exportation
 
 (OASRE)
 
-du 25 octobre 2006 (Etat le 1<sup>er</sup> septembre 2020)
+du 25 octobre 2006 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -54,11 +54,11 @@ L’ASRE peut accorder l’assurance même si la part de valeur ajoutée suisse 
 
 <sup>1</sup> Le taux maximal de couverture s’élève à 95 % du montant assuré.
 
-<sup>2</sup> ...[^8]
+<sup>2</sup> Le taux de couverture s’élève à 80 % au maximum pour l’assurance du crédit de fabrication. Dans des cas exceptionnels, l’ASRE peut, sur requête motivée, porter le taux de couverture à 95 % au plus.
 
-<sup>3</sup> Le taux maximal de couverture s’élève à 100 % du montant garanti pour la garantie de *bonds*.[^9]
+<sup>3</sup> Le taux de couverture s’élève à 90 % au maximum pour la garantie de *bonds*. Dans des cas exceptionnels, l’ASRE peut, sur requête motivée, élever le taux de couverture jusqu’à concurrence du montant total.
 
-<sup>4</sup> Le preneur d’assurance ne peut pas racheter de pourcentage de couverture.[^10]
+<sup>4</sup> Pour le reste, le preneur d’assurance ne peut pas racheter de pourcentage de couverture.
 
 ###### Art. 5 Subsidiarité
 
@@ -90,9 +90,8 @@ L’ASRE peut accorder l’assurance même si la part de valeur ajoutée suisse 
 
 Le requérant s’engage:
 
-a.[^11] à fournir à l’ASRE toutes les informations importantes pour la conclusion du contrat d’assurance, notamment en ce qui concerne la corruption, l’environnement et les droits de l’homme;
-
-à exposer les faits de manière complète et correcte et à communiquer à l’ASRE toute modification de ceux-ci.
+- a.[^8] à fournir à l’ASRE toutes les informations importantes pour la conclusion du contrat d’assurance, notamment en ce qui concerne la corruption, l’environnement et les droits de l’homme;
+- b. à exposer les faits de manière complète et correcte et à communiquer à l’ASRE toute modification de ceux-ci.
 
 ###### Art. 9 Bases de décision
 
@@ -104,7 +103,7 @@ a.[^11] à fournir à l’ASRE toutes les informations importantes pour la concl
 
 # Section 3 Conclusion du contrat d’assurance
 
-###### Art. 10[^12] Formation du contrat d’assurance
+###### Art. 10[^9] Formation du contrat d’assurance
 
 <sup>1</sup> L’ASRE décide de la conclusion de l’assurance dès que la procédure de demande et d’examen est achevée et que le preneur d’assurance a communiqué par écrit la conclusion de l’opération d’exportation ou de l’opération de financement liée à une opération d’exportation (opération de base). Exceptionnellement, elle peut se prononcer sur la conclusion de l’assurance avant la conclusion de l’opération de base lorsque les circonstances le justifient.
 
@@ -123,13 +122,13 @@ Si l’ASRE conclut l’assurance par un contrat de droit public, la situation e
 
 <sup>2</sup> Le preneur d’assurance supporte les risques liés aux vices éventuels du contrat concernant l’opération de base (risque de documentation), au droit applicable et au for élu.
 
-###### Art. 12[^13] Monnaie
+###### Art. 12[^10] Monnaie
 
 <sup>1</sup> L’assurance est conclue en francs suisses.
 
 <sup>2</sup> Sur demande, elle peut être conclue dans une monnaie étrangère. L’ASRE détermine quelles sont les monnaies étrangères admises et à quelles conditions.
 
-###### Art. 13[^14] Teneur de l’assurance
+###### Art. 13[^11] Teneur de l’assurance
 
 <sup>1</sup> L’assurance se fonde sur les renseignements fournis par écrit pendant la procédure de demande par le preneur d’assurance. Ceux-ci font partie intégrante de l’assurance.
 
@@ -151,7 +150,7 @@ La décision ou le contrat de droit public contient en particulier les informati
 
 <sup>4</sup> L’ASRE peut obliger le preneur d’assurance à prendre des mesures de surveillance particulières pour l’opération assurée et à l’informer du déroulement de celle-ci.
 
-###### Art. 14[^15] Modification de la situation
+###### Art. 14[^12] Modification de la situation
 
 <sup>1</sup> Le preneur d’assurance doit communiquer sans tarder à l’ASRE toute modification importante des éléments sur lesquels se fonde l’assurance.
 
@@ -176,7 +175,7 @@ L’ASRE perçoit:
 
 <sup>2</sup> Il fixe en particulier les principes, les types, les montants, les suppléments, les rabais, la perception et le remboursement des primes.
 
-<sup>3</sup> Il est soumis à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^16], qui consulte préalablement le Département fédéral des finances (DFF).
+<sup>3</sup> Il est soumis à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^13], qui consulte préalablement le Département fédéral des finances (DFF).
 
 # Section 5 Sinistre
 
@@ -190,7 +189,7 @@ L’ASRE perçoit:
 
 <sup>4</sup>
 
-Pour le reste, les droits et les obligations de l’ASRE et du preneur d’assurance en cas de sinistre sont réglés dans la mesure du possible dans les conditions générales et, à titre complémentaire, dans les conditions individuelles d’assurance; sont notamment visés:[^17]
+Pour le reste, les droits et les obligations de l’ASRE et du preneur d’assurance en cas de sinistre sont réglés dans la mesure du possible dans les conditions générales et, à titre complémentaire, dans les conditions individuelles d’assurance; sont notamment visés:[^14]
 
 - a. les conditions de réalisation du sinistre;
 - b. la procédure d’indemnisation;
@@ -207,7 +206,7 @@ Pour le reste, les droits et les obligations de l’ASRE et du preneur d’assur
 
 <sup>2</sup> Lorsqu’il nomme les membres du conseil d’administration, le Conseil fédéral tient compte de ce profil et veille à la représentation appropriée des intérêts de la Confédération.
 
-<sup>3</sup> …[^18]
+<sup>3</sup> ...[^15]
 
 ###### Art. 19 Organe de révision
 
@@ -283,22 +282,22 @@ Le conseil d’administration remet au DEFR, à l’intention du Conseil fédér
 
 Sont abrogées:
 
-- 1. l’ordonnance du 15 juin 1998 sur la garantie contre les risques à l’exportation[^19];
-- 2. l’ordonnance du DFE du 18 novembre 2002 sur la part minimale de valeur ajoutée suisse dans le cadre des garanties contre les risques à l’exportation[^20];
-- 3. l’ordonnance du DFE du 1<sup>er</sup> décembre 1998 sur les monnaies susceptibles de donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère[^21];
-- 4. l’ordonnance du DFE du 19 août 2002 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l’exportation[^22];
-- 5. l’ordonnance du DFE du 8 mars 1999 sur la perception, par des organisations économiques, d’émoluments pour la garantie contre les risques à l’exportation[^23];
-- 6. l’ordonnance du DFE du 8 mars 1999 concernant la perception d’une prime minimale pour les garanties contre les risques à l’exportation[^24].
+- 1. l’ordonnance du 15 juin 1998 sur la garantie contre les risques à l’exportation[^16];
+- 2. l’ordonnance du DFE du 18 novembre 2002 sur la part minimale de valeur ajoutée suisse dans le cadre des garanties contre les risques à l’exportation[^17];
+- 3. l’ordonnance du DFE du 1<sup>er</sup> décembre 1998 sur les monnaies susceptibles de donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère[^18];
+- 4. l’ordonnance du DFE du 19 août 2002 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l’exportation[^19];
+- 5. l’ordonnance du DFE du 8 mars 1999 sur la perception, par des organisations économiques, d’émoluments pour la garantie contre les risques à l’exportation[^20];
+- 6. l’ordonnance du DFE du 8 mars 1999 concernant la perception d’une prime minimale pour les garanties contre les risques à l’exportation[^21].
 
 ###### Art. 30 Modification du droit en vigueur
 
-...[^25]
+...[^22]
 
 ###### Art. 31 Dispositions transitoires
 
 <sup>1</sup> Les droits et les devoirs issus de garanties antérieures à l’entrée en vigueur de la LASRE et les promesses de garantie au sens de l’art. 38 LASRE passent d’office à l’ASRE. L’ASRE peut appliquer l’ancien droit à des modifications de garanties existantes concernant entre autres l’augmentation du montant des opérations.
 
-<sup>2</sup> Sur la base des promesses de garantie données sans réserve sous le droit en vigueur et dont le terme n’est pas échu à l’entrée en vigueur de la LASRE, l’ASRE conclut, sur demande, un contrat d’assurance d’une portée égale à celle de la promesse de garantie donnée, dans la mesure où la situation n’a pas changé de manière notable. Elle traite ces contrats conformément à la loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’exportation[^26] si le preneur d’assurance ne demande pas que le contrat soit conclu selon le nouveau droit.
+<sup>2</sup> Sur la base des promesses de garantie données sans réserve sous le droit en vigueur et dont le terme n’est pas échu à l’entrée en vigueur de la LASRE, l’ASRE conclut, sur demande, un contrat d’assurance d’une portée égale à celle de la promesse de garantie donnée, dans la mesure où la situation n’a pas changé de manière notable. Elle traite ces contrats conformément à la loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’exportation[^23] si le preneur d’assurance ne demande pas que le contrat soit conclu selon le nouveau droit.
 
 ###### Art. 32 Institution de l’ASRE
 
@@ -314,25 +313,22 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2007.
 [^2]: Abrogé par le ch. I de l’O du 12 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2221).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
 [^4]: RS 946.31
-[^5]: Nouvelle teneur selon le ch. I de l’O du 12 août 2020, en vigueur du 1er sept. 2020 au 31 déc. 2022 (RO 2020 3599).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 12 août 2020, en vigueur du 1er sept. 2020 au 31 déc. 2022 (RO 2020 3599).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 550).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 550).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
-[^8]: Abrogé par le ch. I de l’O du 12 août 2020, avec effet du 1er sept. 2020 au 31 déc. 2022 (RO 2020 3599).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 12 août 2020, en vigueur du 1er sept. 2020 au 31 déc. 2022 (RO 2020 3599).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 12 août 2020, en vigueur du 1er sept. 2020 au 31 déc. 2022 (RO 2020 3599).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
+[^13]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^14]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
-[^16]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^17]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2221).
-[^18]: Abrogé par le ch. I de l’O du 12 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2221).
-[^19]: [RO 1998 1624, 2000 187 art. 21 ch.10]
-[^20]: [RO 2002 4347]
-[^21]: [RO 1999 617]
-[^22]: [RO 2002 2782, 2004 1269]
-[^23]: [RO 1999 1542]
-[^24]: [RO 1999 1543]
-[^25]: Les mod. peuvent être consultées au RO 2006 4403 et 4703.
-[^26]: [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444. RO 2006 1801 art. 37 al. 1]
+[^15]: Abrogé par le ch. I de l’O du 12 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2221).
+[^16]: [RO 1998 1624, 2000 187 art. 21 ch.10]
+[^17]: [RO 2002 4347]
+[^18]: [RO 1999 617]
+[^19]: [RO 2002 2782, 2004 1269]
+[^20]: [RO 1999 1542]
+[^21]: [RO 1999 1543]
+[^22]: Les mod. peuvent être consultées au RO 2006 4403 et 4703.
+[^23]: [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444. RO 2006 1801 art. 37 al. 1]

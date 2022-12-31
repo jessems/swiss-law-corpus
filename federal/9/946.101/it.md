@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordinanza del 25 ottobre 2006 concernente l'Assicurazione svizzera contro i rischi delle esportazioni (OARE)"
 short: "OARE"
 lang: "it"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20200901/it/xml/fedlex-data-admin-ch-eli-cc-2006-669-20200901-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-669-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>concernente l’Assicurazione svizzera<br>contro i rischi delle esportazioni
 
-(OARE)**[^1]**
+(OARE)[^1]
 
-del 25 ottobre 2006 (Stato 1° settembre 2020) (Stato 1° settembre 2020)
+del 25 ottobre 2006 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -54,23 +54,23 @@ L’ASRE può accordare l’assicurazione anche se la quota di valore aggiunto s
 
 <sup>1</sup> Il saggio di garanzia massimo è pari al 95 per cento dell’importo assicurato.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> Per l’assicurazione del credito di fabbricazione il saggio di garanzia è pari al massimo all’80 per cento. In casi eccezionali e dietro richiesta motivata, l’ASRE può aumentare il saggio di garanzia fino al 95 per cento.
 
-<sup>3</sup> Per la garanzia su bond il saggio di garanzia è pari al massimo al 100 per cento dell’importo garantito.[^10]
+<sup>3</sup> Per la garanzia su bond il saggio di garanzia è pari al massimo al 90 per cento. In casi eccezionali e dietro richiesta motivata, l’ASRE può aumentare il saggio di garanzia fino a coprire l’importo totale.
 
-<sup>4</sup> Lo stipulante non può acquistare percentuali di garanzia.[^11]
+<sup>4</sup> Per il resto, lo stipulante non può acquistare percentuali di garanzia.
 
 ###### Art. 5 Sussidiarietà
 
-<sup>1</sup> L’ASRE non assicura rischi assicurabili sul mercato.[^12]
+<sup>1</sup> L’ASRE non assicura rischi assicurabili sul mercato.[^9]
 
-<sup>2</sup> Può assicurare rischi assicurabili sul mercato se lo stipulante non dispone di sufficienti offerte assicurative.[^13]
+<sup>2</sup> Può assicurare rischi assicurabili sul mercato se lo stipulante non dispone di sufficienti offerte assicurative.[^10]
 
-<sup>3</sup> La distinzione tra rischi assicurabili sul mercato e rischi non assicurabili sul mercato si ispira alla prassi dell’Unione europea.[^14]
+<sup>3</sup> La distinzione tra rischi assicurabili sul mercato e rischi non assicurabili sul mercato si ispira alla prassi dell’Unione europea.[^11]
 
 <sup>4</sup> L’ASRE pubblica i criteri di distinzione.
 
-# Sezione 2: Procedura di proposta e di verifica[^15]
+# Sezione 2: Procedura di proposta e di verifica[^12]
 
 ###### Art. 6 Proposta di assicurazione
 
@@ -90,7 +90,7 @@ L’ASRE può accordare l’assicurazione anche se la quota di valore aggiunto s
 
 Il proponente è tenuto:
 
-- a.[^16] a fornire all’ASRE tutte le informazioni rilevanti per l’assicurazione, in particolare indicazioni riguardanti la corruzione, gli aspetti ambientali e i diritti umani;
+- a.[^13] a fornire all’ASRE tutte le informazioni rilevanti per l’assicurazione, in particolare indicazioni riguardanti la corruzione, gli aspetti ambientali e i diritti umani;
 - b. a esporre i fatti in modo completo ed esatto e a comunicare senza indugio all’ASRE eventuali cambiamenti della fattispecie.
 
 ###### Art. 9 Basi decisionali
@@ -103,7 +103,7 @@ Il proponente è tenuto:
 
 # Sezione 3: Stipulazione dell’assicurazione
 
-###### Art. 10[^17] Conclusione dell’assicurazione
+###### Art. 10[^14] Conclusione dell’assicurazione
 
 <sup>1</sup> L’ASRE decide in merito alla conclusione dell’assicurazione non appena è conclusa la procedura di proposta ed esame e il proponente ha comunicato per scritto di aver concluso l’esportazione oppure l’operazione di finanziamento ivi connessa (negozio di base). In fondati casi eccezionali l’ASRE può decidere in merito alla conclusione dell’assicurazione prima che sia stato concluso il negozio di base.
 
@@ -122,13 +122,13 @@ Se l’ASRE conclude l’assicurazione mediante contratto di diritto pubblico va
 
 <sup>2</sup> Lo stipulante sopporta i rischi legati a eventuali carenze del contratto relativo al negozio di base (rischio documentale), al diritto applicabile e al foro prorogato.
 
-###### Art. 12[^18] Valuta
+###### Art. 12[^15] Valuta
 
 <sup>1</sup> L’assicurazione è stipulata in franchi svizzeri.
 
 <sup>2</sup> Dietro richiesta può essere stipulata in una valuta estera. L’ASRE definisce le valute estere ammesse e i presupposti.
 
-###### Art. 13[^19] Contenuto dell’assicurazione
+###### Art. 13[^16] Contenuto dell’assicurazione
 
 <sup>1</sup> L’assicurazione si basa sulle indicazioni fornite per scritto dallo stipulante nell’ambito della procedura di proposta. Esse costituiscono parte integrante dell’assicurazione.
 
@@ -150,7 +150,7 @@ La decisione o il contratto di diritto pubblico contiene in particolare le indic
 
 <sup>4</sup> L’ASRE può obbligare lo stipulante a vigilare per mezzo di misure speciali sul negozio assicurato e a informare in merito al suo andamento.
 
-###### Art. 14[^20] Cambiamenti di circostanze
+###### Art. 14[^17] Cambiamenti di circostanze
 
 <sup>1</sup> Lo stipulante deve comunicare senza indugio all’ASRE i cambiamenti importanti delle basi su cui poggia l’assicurazione.
 
@@ -175,7 +175,7 @@ L’ASRE riscuote:
 
 <sup>2</sup> In particolare, la tariffa precisa principi applicabili, tipi di premio, ammontare, supplementi, sconti, incasso e rimborso dei premi.
 
-<sup>3</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^21] approva la tariffa dei premi dell’ASRE dopo aver sentito il parere del Dipartimento federale delle finanze (DFF).
+<sup>3</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^18] approva la tariffa dei premi dell’ASRE dopo aver sentito il parere del Dipartimento federale delle finanze (DFF).
 
 # Sezione 5: Evento assicurato
 
@@ -189,7 +189,7 @@ L’ASRE riscuote:
 
 <sup>4</sup>
 
-Per il resto, i diritti e gli obblighi dell’ASRE e dello stipulante sono definiti nei limiti del possibile nelle condizioni generali di contratto e, a titolo complementare, nelle condizioni particolari di contratto; sono definiti segnatamente gli elementi seguenti:[^22]
+Per il resto, i diritti e gli obblighi dell’ASRE e dello stipulante sono definiti nei limiti del possibile nelle condizioni generali di contratto e, a titolo complementare, nelle condizioni particolari di contratto; sono definiti segnatamente gli elementi seguenti:[^19]
 
 - a. i presupposti del verificarsi di un sinistro;
 - b. la procedura di indennizzo;
@@ -206,7 +206,7 @@ Per il resto, i diritti e gli obblighi dell’ASRE e dello stipulante sono defin
 
 <sup>2</sup> Nel nominare i membri del consiglio d’amministrazione, il Consiglio federale tiene conto del profilo dei requisiti e veglia affinché gli interessi della Confederazione siano adeguatamente rappresentati.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^20]
 
 ###### Art. 19 Ufficio di revisione
 
@@ -282,22 +282,22 @@ Il consiglio d’amministrazione presenta ogni anno un rapporto al DEFR, a desti
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 15 giugno 1998[^24] sulla garanzia dei rischi delle esportazioni;
-- 2. ordinanza del DFE del 18 novembre 2002[^25] sulla quota minima di valore aggiunto svizzero per le garanzie dei rischi delle esportazioni;
-- 3. ordinanza del DFE del 1° dicembre 1998[^26] sulla designazione di valute per una garanzia supplementare di operazioni in valuta estera;
-- 4. ordinanza del DFE del 19 agosto 2002[^27] concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni;
-- 5. ordinanza del DFE dell’8 marzo 1999[^28] concernente la riscossione di tasse per garanzie dei rischi delle esportazioni da parte delle organizzazioni economiche;
-- 6. ordinanza del DFE dell’8 marzo 1999[^29] concernente la riscossione di una tassa minima per le garanzie dei rischi delle esportazioni.
+- 1. ordinanza del 15 giugno 1998[^21] sulla garanzia dei rischi delle esportazioni;
+- 2. ordinanza del DFE del 18 novembre 2002[^22] sulla quota minima di valore aggiunto svizzero per le garanzie dei rischi delle esportazioni;
+- 3. ordinanza del DFE del 1° dicembre 1998[^23] sulla designazione di valute per una garanzia supplementare di operazioni in valuta estera;
+- 4. ordinanza del DFE del 19 agosto 2002[^24] concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni;
+- 5. ordinanza del DFE dell’8 marzo 1999[^25] concernente la riscossione di tasse per garanzie dei rischi delle esportazioni da parte delle organizzazioni economiche;
+- 6. ordinanza del DFE dell’8 marzo 1999[^26] concernente la riscossione di una tassa minima per le garanzie dei rischi delle esportazioni.
 
 ###### Art. 30 Modifica del diritto previgente
 
-...[^30]
+...[^27]
 
 ###### Art. 31 Disposizioni transitorie
 
 <sup>1</sup> I diritti e gli obblighi derivanti da garanzie e impegni accordati prima dell’entrata in vigore della LARE ai sensi dell’articolo 38 LARE passano per forza di legge all’ASRE. L’ASRE può accordare aumenti del valore della commessa e altre modifiche a garanzie esistenti sulla base del diritto previgente.
 
-<sup>2</sup> Dietro richiesta, l’ASRE stipula, sulla base di accordi accettati senza riserve sotto il regime del diritto previgente e la cui validità non è ancora scaduta al momento dell’entrata in vigore della LARE, contratti di assicurazione di portata corrispondente alle assicurazioni date, sempre che le circostanze non abbiano subito cambiamenti importanti. L’ASRE tratta tali contratti secondo la legge federale del 26 settembre 1958[^31] concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante chieda che sia concluso un contratto conformemente al nuovo diritto.
+<sup>2</sup> Dietro richiesta, l’ASRE stipula, sulla base di accordi accettati senza riserve sotto il regime del diritto previgente e la cui validità non è ancora scaduta al momento dell’entrata in vigore della LARE, contratti di assicurazione di portata corrispondente alle assicurazioni date, sempre che le circostanze non abbiano subito cambiamenti importanti. L’ASRE tratta tali contratti secondo la legge federale del 26 settembre 1958[^28] concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante chieda che sia concluso un contratto conformemente al nuovo diritto.
 
 ###### Art. 32 Istituzione dell’ASRE
 
@@ -314,29 +314,26 @@ La presente ordinanza entra in vigore il 1° gennaio 2007.
 [^3]: Abrogato dal n. I dell’O del 12 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2221).
 [^4]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
 [^5]: RS 946.31
-[^6]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° set. 2020 al 31 dic. 2022 (RU 2020 3599).
-[^7]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° set. 2020 al 31 dic. 2022 (RU 2020 3599).
+[^6]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 550).
+[^7]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 550).
 [^8]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
-[^9]: Abrogato dal n. I dell’O del 12 ago. 2020, con effetto dal 1° set. 2020 al 31 dic. 2022 (RU 2020 3599).
-[^10]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° set. 2020 al 31 dic. 2022 (RU 2020 3599).
-[^11]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° set. 2020 al 31 dic. 2022 (RU 2020 3599).
+[^9]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
+[^10]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
+[^11]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
 [^12]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
 [^13]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
 [^14]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
 [^15]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
 [^16]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
 [^17]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
-[^18]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
+[^18]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^19]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
-[^20]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
-[^21]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^22]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2221).
-[^23]: Abrogato dal n. I dell’O del 12 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2221).
-[^24]: [RU 1998 1624, 2000 187 art. 21 n. 10]
-[^25]: [RU 2002 4347]
-[^26]: [RU 1999 617]
-[^27]: [RU 2002 2782, 2004 1269]
-[^28]: [RU 1999 1542]
-[^29]: [RU 1999 1543]
-[^30]: Le mod. possono essere consultate alla RU 2006 4403 e 4703.
-[^31]: [RU 1959 385, 1973 1024,1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444. RU 2006 1801 art. 37 cpv. 1]. Vedi ora la LF del 16 dic. 2005 sull’assicurazione contro i rischi delle esportazioni (RS 946.10).
+[^20]: Abrogato dal n. I dell’O del 12 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2221).
+[^21]: [RU 1998 1624, 2000 187 art. 21 n. 10]
+[^22]: [RU 2002 4347]
+[^23]: [RU 1999 617]
+[^24]: [RU 2002 2782, 2004 1269]
+[^25]: [RU 1999 1542]
+[^26]: [RU 1999 1543]
+[^27]: Le mod. possono essere consultate alla RU 2006 4403 e 4703.
+[^28]: [RU 1959 385, 1973 1024,1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444. RU 2006 1801 art. 37 cpv. 1]. Vedi ora la LF del 16 dic. 2005 sull’assicurazione contro i rischi delle esportazioni (RS 946.10).

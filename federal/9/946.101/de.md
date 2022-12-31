@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Verordnung vom 25. Oktober 2006 über die Schweizerische Exportrisikoversicherung (SERV-V)"
 short: "SERV-V"
 lang: "de"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20200901/de/xml/fedlex-data-admin-ch-eli-cc-2006-669-20200901-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-669-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Schweizerische Exportrisikoversicherung
 
 (SERV-V)
 
-vom 25. Oktober 2006 (Stand am 1. September 2020)
+vom 25. Oktober 2006 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -54,11 +54,11 @@ Die SERV kann die Versicherung auch gewähren, wenn der schweizerische Wertschö
 
 <sup>1</sup> Der maximale Deckungssatz liegt bei 95 Prozent des versicherten Betrags.
 
-<sup>2</sup> ...[^8]
+<sup>2</sup> Für die Fabrikationskreditversicherung beträgt der Deckungssatz maximal 80 Prozent. In Ausnahmefällen kann die SERV den Deckungssatz auf begründeten Antrag hin auf bis zu 95 Prozent erhöhen.
 
-<sup>3</sup> Für die Bondgarantie beträgt der Deckungssatz maximal 100 Prozent des garantierten Betrags.[^9]
+<sup>3</sup> Für die Bondgarantie beträgt der Deckungssatz maximal 90 Prozent. In Ausnahmefällen kann die SERV den Deckungssatz auf begründeten Antrag hin bis zum vollen Garantiebetrag erhöhen.
 
-<sup>4</sup> Die Versicherungsnehmerin kann keine Deckungsprozente zukaufen.[^10]
+<sup>4</sup> Im Übrigen kann die Versicherungsnehmerin keine Deckungsprozente zukaufen.
 
 ###### Art. 5 Subsidiarität
 
@@ -90,7 +90,7 @@ Die SERV kann die Versicherung auch gewähren, wenn der schweizerische Wertschö
 
 Die Antragstellerin ist verpflichtet:
 
-- a.[^11] der SERV alle Informationen zu liefern, die für das Versicherungsgeschäft von Bedeutung sind, insbesondere Angaben zu Korruptions-, Umwelt- und Menschenrechtsaspekten;
+- a.[^8] der SERV alle Informationen zu liefern, die für das Versicherungsgeschäft von Bedeutung sind, insbesondere Angaben zu Korruptions-, Umwelt- und Menschenrechtsaspekten;
 - b. den Sachverhalt vollständig und richtig darzustellen und Sachverhaltsänderungen der SERV unverzüglich mitzuteilen.
 
 ###### Art. 9 Entscheidgrundlagen
@@ -103,7 +103,7 @@ Die Antragstellerin ist verpflichtet:
 
 # 3. Abschnitt: Abschluss der Versicherung
 
-###### Art. 10[^12] Zustandekommen der Versicherung
+###### Art. 10[^9] Zustandekommen der Versicherung
 
 <sup>1</sup> Die SERV entscheidet über den Abschluss der Versicherung, sobald das Antrags- und Prüfungsverfahren abgeschlossen ist und die Versicherungsnehmerin den Abschluss des Export- oder des gebundenen Finanzierungsgeschäfts (Grundgeschäft) schriftlich mitgeteilt hat. In begründeten Ausnahmefällen kann die SERV vor Abschluss des Grundgeschäfts über den Abschluss der Versicherung entscheiden.
 
@@ -122,13 +122,13 @@ Schliesst die SERV die Versicherung durch öffentlich-rechtlichen Vertrag ab, so
 
 <sup>2</sup> Die Versicherungsnehmerin trägt die Risiken für allfällige Mängel im Vertrag des Grundgeschäfts (Dokumentenrisiko) sowie des anwendbaren Rechts und des vereinbarten Gerichtsstands.
 
-###### Art. 12[^13] Währung
+###### Art. 12[^10] Währung
 
 <sup>1</sup> Die Versicherung wird in Schweizer Franken abgeschlossen.
 
 <sup>2</sup> Sie kann auf Antrag in einer Fremdwährung abgeschlossen werden. Die SERV bestimmt die zugelassenen Fremdwährungen und die Voraussetzungen.
 
-###### Art. 13[^14] Inhalt der Versicherung
+###### Art. 13[^11] Inhalt der Versicherung
 
 <sup>1</sup> Die Versicherung beruht auf den schriftlichen Angaben, welche die Versicherungsnehmerin im Antragsverfahren macht. Sie sind Bestandteile der Versicherung.
 
@@ -150,7 +150,7 @@ Die Verfügung oder der öffentlich-rechtliche Vertrag enthält insbesondere fol
 
 <sup>4</sup> Die SERV kann die Versicherungsnehmerin verpflichten, das versicherte Geschäft mit besonderen Massnahmen zu überwachen und über die Geschäftsabwicklung zu informieren.
 
-###### Art. 14[^15] Änderungen der Verhältnisse
+###### Art. 14[^12] Änderungen der Verhältnisse
 
 <sup>1</sup> Die Versicherungsnehmerin muss der SERV wesentliche Änderungen der Grundlagen, auf denen die Versicherung beruht, unverzüglich melden.
 
@@ -175,7 +175,7 @@ Die SERV erhebt:
 
 <sup>2</sup> Er regelt insbesondere Grundsätze, Arten, Höhe, Zuschläge, Rabatte, Erhebung sowie Rückerstattung der Prämien.
 
-<sup>3</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^16] genehmigt den Prämientarif der SERV nach Anhörung des Eidgenössischen Finanzdepartements (EFD).
+<sup>3</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^13] genehmigt den Prämientarif der SERV nach Anhörung des Eidgenössischen Finanzdepartements (EFD).
 
 # 5. Abschnitt: Versicherungsfall
 
@@ -189,7 +189,7 @@ Die SERV erhebt:
 
 <sup>4</sup>
 
-Im Übrigen werden die Rechte und Pflichten der SERV und der Versicherungsnehmerin im Versicherungsfall soweit möglich in den allgemeinen Geschäftsbedingungen und ergänzend in den individuellen Versicherungsbedingungen festgelegt; dies gilt namentlich für:[^17]
+Im Übrigen werden die Rechte und Pflichten der SERV und der Versicherungsnehmerin im Versicherungsfall soweit möglich in den allgemeinen Geschäftsbedingungen und ergänzend in den individuellen Versicherungsbedingungen festgelegt; dies gilt namentlich für:[^14]
 
 - a. die Voraussetzungen für den Eintritt des Versicherungsfalls;
 - b. das Entschädigungsverfahren;
@@ -206,7 +206,7 @@ Im Übrigen werden die Rechte und Pflichten der SERV und der Versicherungsnehmer
 
 <sup>2</sup> Bei der Wahl des Verwaltungsrates berücksichtigt der Bundesrat das Anforderungsprofil und sorgt für eine angemessene Vertretung der Bundesinteressen.
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> ...[^15]
 
 ###### Art. 19 Revisionsstelle
 
@@ -282,24 +282,24 @@ Der Verwaltungsrat erstattet dem WBF zuhanden des Bundesrates jährlich Bericht 
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 15. Juni 1998[^19] über die Exportrisikogarantie;
-- 2. Verordnung des EVD vom 18. November 2002[^20] über den Mindestanteil der schweizerischen Wertschöpfung für Exportrisikogarantien;
-- 3. Verordnung des EVD vom 1. Dezember 1998[^21] über die Bezeichnung von Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
-- 4. Verordnung des EVD vom 19. August 2002[^22] über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
-- 5. Verordnung des EVD vom 8. März 1999[^23] über die Erhebung von Gebühren für Exportrisikogarantien durch Organisationen der Wirtschaft;
-- 6. Verordnung des EVD vom 8. März 1999[^24] über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
+- 1. Verordnung vom 15. Juni 1998[^16] über die Exportrisikogarantie;
+- 2. Verordnung des EVD vom 18. November 2002[^17] über den Mindestanteil der schweizerischen Wertschöpfung für Exportrisikogarantien;
+- 3. Verordnung des EVD vom 1. Dezember 1998[^18] über die Bezeichnung von Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
+- 4. Verordnung des EVD vom 19. August 2002[^19] über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
+- 5. Verordnung des EVD vom 8. März 1999[^20] über die Erhebung von Gebühren für Exportrisikogarantien durch Organisationen der Wirtschaft;
+- 6. Verordnung des EVD vom 8. März 1999[^21] über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
 
 ###### Art. 30 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^25]
+...[^22]
 
 ###### Art. 31 Übergangsbestimmungen
 
 <sup>1</sup> Die Rechte und Pflichten aus vor dem Inkrafttreten des SERVG verfügten Garantien und Zusicherungen gemäss Artikel 38 SERVG gehen von Gesetzes wegen an die SERV über. Die SERV kann Auftragswerterhöhungen und weitere Änderungen zu bestehenden Garantien nach altem Recht gewähren.
 
-<sup>2</sup> Die SERV schliesst gestützt auf Zusagen, die unter dem bisherigen Recht vorbehaltlos abgegeben worden sind und deren Befristung im Zeitpunkt des Inkrafttretens des Gesetzes noch nicht abgelaufen ist, auf Antrag einen Versicherungsvertrag im Umfang der Zusicherungen ab, sofern die Verhältnisse sich nicht wesentlich geändert haben. Sie behandelt diese Verträge gemäss dem Bundesgesetz vom 26. September 1958[^26] über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den Abschluss des Vertrags nach neuem Recht beantragt.
+<sup>2</sup> Die SERV schliesst gestützt auf Zusagen, die unter dem bisherigen Recht vorbehaltlos abgegeben worden sind und deren Befristung im Zeitpunkt des Inkrafttretens des Gesetzes noch nicht abgelaufen ist, auf Antrag einen Versicherungsvertrag im Umfang der Zusicherungen ab, sofern die Verhältnisse sich nicht wesentlich geändert haben. Sie behandelt diese Verträge gemäss dem Bundesgesetz vom 26. September 1958[^23] über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den Abschluss des Vertrags nach neuem Recht beantragt.
 
 ###### Art. 32 Errichtung der SERV
 
@@ -315,25 +315,22 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 [^2]: Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2221).
 [^3]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
 [^4]: SR 946.31
-[^5]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
-[^6]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
+[^5]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 550).
+[^6]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 550).
 [^7]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
-[^8]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
-[^9]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
-[^10]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
+[^8]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^9]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^10]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
 [^11]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
 [^12]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
-[^13]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^13]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^14]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
-[^15]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
-[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^17]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
-[^18]: Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2221).
-[^19]: [AS 1998 1624, 2000 187 Art. 21 Ziff. 10]
-[^20]: [AS 2002 4347]
-[^21]: [AS 1999 617]
-[^22]: [AS 2002 2782, 2004 1269]
-[^23]: [AS 1999 1542]
-[^24]: [AS 1999 1543]
-[^25]: Die Änderungen können unter AS 2006 4403 konsultiert werden.
-[^26]: [AS 1959 391, 1973 1024,1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444. AS 2006 1801 Art. 37 Abs. 1]
+[^15]: Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2221).
+[^16]: [AS 1998 1624; 2000 187 Art. 21 Ziff. 10]
+[^17]: [AS 2002 4347]
+[^18]: [AS 1999 617]
+[^19]: [AS 2002 2782; 2004 1269]
+[^20]: [AS 1999 1542]
+[^21]: [AS 1999 1543]
+[^22]: Die Änderungen können unter AS 2006 4403 konsultiert werden.
+[^23]: [AS 1959 391; 1973 1024;1978 1985; 1981 56; 1992 288 Anhang Ziff. 63; 1996 2444. AS 2006 1801 Art. 37 Abs. 1]
