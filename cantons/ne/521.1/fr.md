@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.1"
 title: "Loi d'application de la législation fédérale sur la protection de la population et sur la protection civile"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/214826/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226125/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10743"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ d'application de la législation fédérale sur la protection de
 la population et sur la protection civile (LA-LPPCi)1)
 
 Etat au
-1er juillet 2013
+1er janvier 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la protection de la population et sur la protection civile, du
-4 octobre 20022);
-vu l'ordonnance fédérale sur la protection civile, du 5 décembre 20033);
+vu la loi fédérale sur la protection de la population et sur la protection civile
+(LPPCi), du 20 décembre 20192) ;
+vu l’Ordonnance fédérale sur la protection civile (OPCi), du 11 novembre 20203) ;
 sur la proposition du Conseil d'Etat, du 11 août 2004,
 décrète:
 
@@ -64,20 +64,23 @@ de la population et de la protection civile.
 
 Il réalise le système coordonné de protection de la population et désigne à cet
 effet l'organe de conduite cantonal.
-3
 
-En collaboration avec les communes, il crée des organisations de protection
-civile (OPC) dont il arrête le nombre, la composition et les missions.
 1)
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 FO 2004 No 80
-2) RS 520.1
-3) RS 520.11
+2) RS 520.1. Teneur selon L du 1 er novembre 2022 (FO 2022 N° 46) avec effet au 1er janvier
+2023
+3) RS 520.11. Teneur selon L du 1er novembre 2022 (FO 2022 N° 46) avec effet au 1er janvier
+2023
 
 1
 
 521.1
+3
+
+En collaboration avec les communes, il crée des organisations de protection
+civile (OPC) dont il arrête le nombre, la composition et les missions.
 4
 
 Il veille à ce que les communes soient équitablement représentées au sein
@@ -148,16 +151,17 @@ protection de la population et de la protection civile.
 
 Outre les compétences que lui confère la présente loi, son organisation, ses
 tâches et ses attributions sont fixées par le Conseil d'Etat.
-Organe de
-conduite
 
 4)
 
 2
 
-Introduit par L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1er juillet 2013
+Introduit par L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
 
 521.1
+Organe de
+conduite
+
 Art. 65) 1L'organe de conduite cantonal est l'instrument à la disposition du
 Conseil d'Etat pour la conduite et la maîtrise d'événements extraordinaires ou
 de situations urgentes.
@@ -310,8 +314,8 @@ d'intervention en fonction de l'accroissement du danger, en ce qui concerne l'é
 7)
 
 Introduit par L du 27 juin 2012 (RSN; 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
-Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1er juillet 2013
-9) Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1er juillet 2013
+Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
+9) Teneur selon L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
 10) Introduit par L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
 11) Introduit par L du 27 juin 2012 (RSN 861.10; FO 2012 N° 27) avec effet au 1 er juillet 2013
 8)
@@ -546,23 +550,25 @@ Contributions de
 remplacement
 a) utilisation
 
-Art. 33 1Les contributions de remplacement sont prioritairement destinées à
+Art. 3312) 1Les contributions de remplacement sont prioritairement destinées à
 financer la construction d'abris publics là où subsiste un déficit en places
 protégées.
+Elles peuvent servir à financer d’autres mesures relatives à la protection civile
+dans le cadre fixé par la législation fédérale.
 2
 
-Elles peuvent accessoirement servir à couvrir les frais d'entretien des abris
-publics et ceux des constructions protégées, les frais d'équipement des abris sis
-dans les bâtiments appartenant aux collectivités publiques et les frais de
-contrôle périodique des abris.
+Sur préavis du comité directeur au sens de l’article 2, alinéa 4, le Conseil d’Etat
+arrête les dispositions concernant l’utilisation des contributions de
+remplacement.
 3
 
-Lorsque les exigences mentionnées aux alinéas 1 et 2 sont satisfaites, les
-contributions peuvent être affectées à d'autres mesures de protection civile.
 4
 
-Le Conseil d'Etat arrête les dispositions concernant l'utilisation des
-contributions de remplacement.
+Abrogé.
+
+12)
+
+Teneur selon L du 1er novembre 2022 (FO 2022 N° 46) avec effet au 1er janvier 2023
 
 7
 
@@ -594,8 +600,8 @@ Section 5: Financement
 a) répartition des
 coûts
 
-Art. 36 1Les frais des OPC sont supportés par les communes selon une clé de
-répartition.
+Art. 3613) 1Les frais des OPC sont supportés par les communes selon une clé
+de répartition.
 2
 
 Pour garantir une répartition équitable des coûts pour chaque OPC, les comités
@@ -611,25 +617,22 @@ les OPC.
 5
 
 Ce fonds est alimenté par les contributions des communes fixées en fonction
-du coût défini proportionnellement à leur population et par la participation
-cantonale.
+du coût défini proportionnellement à leur population, ainsi que, le cas échéant,
+par une participation de la Confédération ou de l’Etat.
 b) instruction
 
 Art. 37 Les frais des cours d'instruction de base, de cadres, de spécialistes et
 de perfectionnement sont à la charge de l'Etat, ceux de répétition à la charge
 des OPC.
 
-c) charges
-salariales
+c) personnel
+d’instruction
 
-Art. 38 1Sur la base d'un tableau des fonctions établi pour chaque OPC par le
-département, l'Etat participe aux charges à raison de 20% de la masse salariale
-fixée par le Conseil d'Etat.
-2
+Art. 3814) Les OPC peuvent être sollicitées pour mettre à disposition le
+personnel d’instruction nécessaire à l’instruction de base, des spécialistes et des
+cadres. Les heures d’instruction sont à la charge de l’Etat qui les indemnise sur
+la base des salaires et des charges effectifs.
 
-En contrepartie, les OPC mettent à disposition le personnel d'instruction
-nécessaire à l'instruction de base, des spécialistes et des cadres, et assument
-les tâches dévolues aux chefs de section militaire.
 d) matériel et frais
 administratifs
 
@@ -642,10 +645,16 @@ Les frais administratifs liés au fonctionnement et à l'équipement des OPC
 incombent à ces dernières.
 e) abris publics
 
-8
-
 Art. 40 Les communes assument le financement de la construction et de
 l'entretien des abris publics non couverts par les contributions de remplacement.
+
+13)
+14)
+
+8
+
+Teneur selon L du 1er novembre 2022 (FO 2022 N° 46) avec effet au 1er janvier 2023
+Teneur selon L du 1er novembre 2022 (FO 2022 N° 46) avec effet au 1er janvier 2023
 
 521.1
 f) divers
@@ -654,11 +663,11 @@ Art. 41 L'Etat peut prendre à sa charge, totalement ou partiellement, des
 actions spéciales menées ponctuellement en vue d'uniformiser l'acquisition de
 matériel, de véhicules, de systèmes d'alarme ou de transmission.
 
-CHAPITRE 4A12)
+CHAPITRE 4A15)
 Approvisionnement économique du pays
 Conseil d'Etat
 
-Art. 41a13) 1Le Conseil d'Etat est chargé d'édicter les dispositions relatives à
+Art. 41a16) 1Le Conseil d'Etat est chargé d'édicter les dispositions relatives à
 l'exécution des mesures fédérales pour assurer l'approvisionnement
 économique du canton en biens et en services d'importance vitale lors de graves
 pénuries auxquelles l'économie n'est pas en mesure de remédier par ses
@@ -668,12 +677,12 @@ d'approvisionnement économique.
 2
 
 Section 6: Procédure et voies de droit
-CHAPITRE 4B14)
+CHAPITRE 4B17)
 Procédure, voies de droit et dispositions pénales
 Procédure
 
-Art. 4215) 1La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197916).
+Art. 4218) 1La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197919).
 2
 
 Abrogé
@@ -681,7 +690,7 @@ Abrogé
 Voies de droit
 a) en général
 
-Art. 42a17) Les décisions prises en application de la présente loi et de ses
+Art. 42a20) Les décisions prises en application de la présente loi et de ses
 dispositions d'exécution peuvent faire l'objet d'un recours au département puis
 au Tribunal cantonal, conformément à la LPJA.
 
@@ -690,7 +699,7 @@ d'approvisionne
 -ment
 économique
 
-Art. 42b18) 1Les décisions en matière d'approvisionnement économique
+Art. 42b21) 1Les décisions en matière d'approvisionnement économique
 peuvent faire l'objet d'une opposition écrite dans les dix jours auprès de l'autorité
 qui les a rendues.
 2
@@ -709,21 +718,21 @@ L'opposition et le recours n'ont pas d'effet suspensif.
 Prétentions
 pécuniaires
 
-Art. 4319) 1Le Tribunal cantonal est l'autorité compétente pour statuer en
-première instance dans le cadre de la législation fédérale sur les dommages12)
+Art. 4322) 1Le Tribunal cantonal est l'autorité compétente pour statuer en
+première instance dans le cadre de la législation fédérale sur les dommages15)
 
 Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
 Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
-14) Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
-15) Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
-16) RSN 152.130
-17) Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
+17) Introduit par L du 29 septembre 2009 (FO 2009 N° 41)
+18) Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
+19) RSN 152.130
+20) Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
 (FO 2010 N° 45) avec effet au 1er janvier 2011
-18) Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
+21) Introduit par L du 29 septembre 2009 (FO 2009 N° 41) et modifié par L du 2 novembre 2010
 (FO 2010 N° 45) avec effet au 1er janvier 2011
-19) Teneur selon L du 29 septembre 2009 (FO 2009 N° 41) et L du 2 novembre 2010 (FO 2010
+22) Teneur selon L du 29 septembre 2009 (FO 2009 N° 41) et L du 2 novembre 2010 (FO 2010
 N° 45) avec effet au 1er janvier 2011
-13)
+16)
 
 9
 
@@ -734,10 +743,10 @@ par la commune ou l'Etat.
 
 La LPJA est au surplus applicable.
 
-Section 720)
+Section 723)
 Avertissement
 
-Art. 4421)
+Art. 4424)
 dossier.
 
 1
@@ -758,7 +767,7 @@ Disposition
 abrogée
 
 Art. 45 La loi d'exécution de la législation fédérale sur la protection civile, du
-20 novembre 199622), est abrogée.
+20 novembre 199625), est abrogée.
 
 Référendum
 
@@ -776,11 +785,11 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 1er décembre 2004.L'entrée en vigueur
 est fixée avec effet au 1er janvier 2005.
 
-20)
+23)
 
 Abrogée par L du 29 septembre 2009 (FO 2009 N° 41)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-22) FO 1996 N° 90
-21)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+25) FO 1996 N° 90
+24)
 
 10
