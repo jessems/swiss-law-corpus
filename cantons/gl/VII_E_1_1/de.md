@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/1"
 title: "Energiegesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/1/versions/2326/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/1/versions/2386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6761"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz \*
 
 (EnG)
 
-Vom 07.05.2000 (Stand 01.07.2022)
+Vom 07.05.2000 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -38,11 +38,19 @@ Vom 07.05.2000 (Stand 01.07.2022)
 - a. die angestrebte Entwicklung von Energieversorgung und Energienutzung;
 - b. die notwendigen Massnahmen.
 
-<sup>3</sup> Das Verfahren richtet sich nach Artikel 6 Raumplanungs- und Baugesetz.
+<sup>3</sup> … \*
 
 ###### Art. 3 Energieplanung der Gemeinden
 
 <sup>1</sup> Die Gemeinden erarbeiten innert zehn Jahren eigene Energieplanungen, welche den Inhalt der kantonalen Energieplanung berücksichtigen und vom Regierungsrat genehmigt werden müssen.
+
+###### Art. 3a \* Öffentliche Bauten und Anlagen
+
+<sup>1</sup> Für Bauten und Anlagen der öffentlichen Hand:
+
+- a. legt der Regierungsrat erhöhte Anforderungen an die Energienutzung fest;
+- b. wird die Wärmeerzeugung bis zum Jahr 2040 zu mindestens 90 Prozent ohne fossile Brennstoffe sichergestellt. Der Regierungsrat legt Zwischenziele fest;
+- c. wird der Stromverbrauch bis zum Jahr 2030 massgeblich reduziert oder mit neu zugebauten erneuerbaren Energien oder einem zertifizierten Naturstromprodukt gedeckt.
 
 ###### Art. 4 Zusammenarbeit und Subsidiarität
 
@@ -56,17 +64,22 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 ###### Art. 5 Anlagen zur Energiegewinnung
 
-<sup>1</sup> Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von elektrischer Energie bedarf einer Bewilligung des Regierungsrates. Er kann die Bewilligungskompetenz für Anlagen bis zu einer bestimmten elektrischen Leistung an das zuständige Departement delegieren. \*
+<sup>1</sup> Einer energierechtlichen Bewilligung des Regierungsrates bedarf: \*
 
-<sup>1a</sup> Die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von Energie mit einer thermischen Leistung von mehr als 1000 kW bedarf einer Bewilligung des Regierungsrates. \*
+- a. \* die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von elektrischer Energie;
+- b. \* die Neuerstellung oder Erweiterung einer Anlage zur Gewinnung von Energie mit einer thermischen Leistung von mehr als 1000 Kilowatt.
 
-<sup>2</sup> Der Bewilligungspflicht sind alle Arten der Energiegewinnung unterstellt, insbesondere die Energiegewinnung aus der Tiefe, dem Boden, dem Grundwasser, den stehenden und fliessenden Gewässern, der Luft, aus Biomasse und der Sonne. Ausgenommen sind Photovoltaikanlagen bis 50 kW. \*
+<sup>1a</sup> … \*
+
+<sup>2</sup> Der Bewilligungspflicht sind alle Arten der Energiegewinnung unterstellt, insbesondere die Energiegewinnung aus der Tiefe, dem Boden, dem Grundwasser, den stehenden und fliessenden Gewässern, der Luft, aus Biomasse und der Sonne. Ausgenommen sind Fotovoltaikanlagen bis 1000 Kilowatt. \*
 
 <sup>3</sup> Vor der Bewilligungserteilung holt die Bewilligungsbehörde die Stellungnahme der Standortgemeinde ein; sie nimmt im öffentlichen Interesse liegende Auflagen in die Bewilligung auf. Die Bewilligung wird erteilt, wenn die Anlage den Zielsetzungen dieses Gesetzes entspricht und keine überwiegenden öffentlichen Interessen entgegenstehen.
 
 <sup>4</sup> Die Bewilligung wird für eine bestimmte Frist, die 80 Jahre nicht übersteigen darf, erteilt. Wenn die Bewilligung vor Ablauf der Bewilligungszeit nicht erneuert wird, ist der Bewilligungsnehmer verpflichtet, soweit möglich und sinnvoll, den ursprünglichen Zustand wieder herzustellen.
 
-<sup>5</sup> Die Gebühren werden in der landrätlichen Verordnung[^1] geregelt; sie betragen höchstens 50 Franken pro kW.
+<sup>4a</sup> Der Regierungsrat kann die Bewilligungskompetenz für Anlagen bis zu einer bestimmten Leistung an das zuständige Departement delegieren. \*
+
+<sup>5</sup> Der Landrat regelt die Gebühren. Sie betragen höchstens 50 Franken pro Kilowatt. \*
 
 ###### Art. 6 Abgabepflicht
 
@@ -80,17 +93,17 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 ###### Art. 7 Höhe der jährlichen Abgabe
 
-<sup>1</sup> Die jährliche Abgabe (Wasserwerksteuer) beträgt 55 Prozent des jeweiligen bundesrechtlichen Wasserzinsmaximums.
+<sup>1</sup> Die jährliche Abgabe (Wasserwerksteuer) beträgt 55 Prozent des jeweiligen bundesrechtlichen Wasserzinsmaximums. Sie wird nach der Bruttoleistung erhoben. \*
 
 <sup>2</sup> Den Anteil des Wasserzinses, der dem Bund zur Sicherstellung von Ausgleichsleistungen für Einbussen der Wasserkraftnutzung abzuliefern ist, tragen die Wasserrechtseigentümer und der Kanton nach Massgabe der Aufteilung gemäss Absatz 1.
 
 <sup>3</sup> Bei Einführung einer zusätzlichen Bemessung (z. B. Speicherzuschlag) gelten die vorstehenden Absätze sinngemäss.
 
-<sup>4</sup> Der Regierungsrat ist ermächtigt, die Höhe der jährlichen Abgabe im Rahmen der Bundesgesetzgebung zu reduzieren.
+<sup>4</sup> Der Regierungsrat ist ermächtigt, die Höhe der jährlichen Abgabe im Rahmen der Bundesgesetzgebung anzupassen. \*
 
-<sup>4a</sup> Der Landrat legt die jährliche Abgabe für die thermische Nutzung in der Verordnung fest. \*
+<sup>4a</sup> Der Landrat legt die jährliche Abgabe für die thermische Nutzung fest. \*
 
-<sup>5</sup> Die Einzelheiten der Besteuerung werden in der landrätlichen Verordnung geregelt.
+<sup>5</sup> Der Landrat regelt die Einzelheiten der Besteuerung und Erhebung. \*
 
 ###### Art. 8 Elektrizitätserzeugung mit fossilen Brennstoffen, Biomasse oder Biogas
 
@@ -115,15 +128,9 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 <sup>4</sup> Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren festen oder flüssigen Brennstoffen ist nur zulässig, wenn die im Betrieb entstehende Wärme fachgerecht und weitgehend genutzt wird.
 
-<sup>5</sup> Die Einzelheiten werden in der landrätlichen Verordnung geregelt.
+<sup>5</sup> Der Landrat regelt die Einzelheiten. \*
 
-###### Art. 10 Besondere Beschwerdeinstanz
-
-<sup>1</sup> Verfügungen nach Kapitel VI. unterliegen der Beschwerde an eine verwaltungsunabhängige Rekurskommission.
-
-<sup>2</sup> Die Rekurskommission besteht aus einem Vorsitzenden und zwei Mitgliedern, die auf Vorschlag des Regierungsrates vom Landrat auf eine ordentliche Amtsdauer gewählt werden. In gleicher Weise werden für den Vorsitzenden sowie die beiden Mitglieder Ersatzleute bezeichnet. Es können auch Personen gewählt werden, die im Kanton nicht stimmberechtigt sind.
-
-<sup>3</sup> Die Rekurskommission entscheidet endgültig. Für das Verfahren gilt das Gesetz über die Verwaltungsrechtspflege[^2]. Die Unangemessenheit des Entscheides kann in jedem Fall geltend gemacht werden.
+###### Art. 10 \* …
 
 ###### Art. 11 Anlagen zur Verteilung und Übertragung von Energie
 
@@ -149,21 +156,59 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 # 3. Grundanforderungen an Bauten und Anlagen
 
-###### Art. 14 Grundsatz
+###### Art. 14 Minimalanforderungen an die Energienutzung \*
 
-<sup>1</sup> Neue Bauten und Anlagen, die Energie verbrauchen, insbesondere geheizt oder gekühlt werden, sind so zu erstellen, dass der Energiebedarf entsprechend dem Stand der Technik möglichst gering ist.
+<sup>1</sup> Gebäude und gebäudetechnische Anlagen sind so zu planen, zu erstellen, zu betreiben und zu unterhalten, dass möglichst geringe Energieverluste eintreten und ein effizienter Betrieb möglich ist. \*
 
-<sup>2</sup> Werden bestehende Gebäude und Anlagen wesentlich geändert oder erneuert, so haben sie den Anforderungen in Absatz 1 zu entsprechen.
+<sup>2</sup> Der winterliche und der sommerliche Wärmeschutz, die gebäudetechnischen Anlagen und die Nutzung der Elektrizität haben dem Stand der Technik zu entsprechen. Abwärme und erneuerbare Energien sind zu nutzen. \*
 
-<sup>3</sup> Bei gewerblichen und industriellen Anlagen und Bauten kann von einzelnen Energiesparvorschriften abgewichen werden, sofern mit einem geeigneten Energiekonzept nachgewiesen wird, dass die Ziele dieses Gesetzes in gleicher Weise erreicht werden. Die Abweichungen sind in einer vertraglichen Vereinbarung zwischen Bauherrschaft und Baubewilligungsbehörde festzuhalten.
+<sup>3</sup> Die Minimalanforderungen an Gebäude und gebäudetechnische Anlagen gemäss Absatz 1 gelten soweit nachfolgend nichts anderes bestimmt wird für: \*
 
-###### Art. 15 Höchstanteil an nichterneuerbaren Energien
+- a. \* Neubauten;
+- b. \* bestehende Gebäude oder Teile davon, wenn sie so umgebaut oder umgenutzt werden, dass die Energienutzung beeinflusst wird;
+- c. \* gebäudetechnische Anlagen, wenn sie neu installiert, ersetzt, erneuert oder umgebaut werden, auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind.
 
-<sup>1</sup> Neubauten und wesentliche Umbauten müssen so ausgerüstet sein, dass höchstens 80 Prozent des zulässigen Energiebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt sind. Die restlichen
+###### Art. 14a \* Wärmebedarf von Neubauten
 
-<sup>20</sup> Prozent sind mit erneuerbaren Energien oder mit besserer Wärmedämmung zu erzielen.
+<sup>1</sup> Neubauten und Erweiterungen von bestehenden Gebäuden (Aufstockungen, Anbauten usw.) müssen so gebaut und ausgerüstet werden, dass ihr Bedarf für Heizung, Warmwasser, Lüftung und Klimatisierung dem Stand der Technik entspricht.
 
-<sup>2</sup> Ausnahmen werden in der Verordnung geregelt.
+<sup>2</sup> Für Wohnnutzungen muss:
+
+- a. ein Wärmeerzeuger ohne CO₂-Emissionen aus fossilen Brennstoffen eingebaut werden; oder
+- b. der Wärmebedarf durch den Anschluss an ein Fernwärmenetz gedeckt werden, bei welchem ein wesentlicher Anteil der Wärmeerzeugung aus erneuerbaren Energien, Abwärme oder Abfallverbrennung stammt.
+
+<sup>3</sup> Der Regierungsrat regelt Art und Umfang der Anforderungen an den Energieeinsatz. Er berücksichtigt dabei insbesondere die Wirtschaftlichkeit sowie besondere Verhältnisse wie Klima, Verschattung oder Quartiersituationen.
+
+###### Art. 14b \* Eigenstromerzeugung bei Neubauten
+
+<sup>1</sup> Neue Bauten erzeugen einen Teil der von ihnen benötigten Elektrizität selber.
+
+<sup>2</sup> Der Regierungsrat regelt die Art und den Umfang der Eigenstromerzeugung sowie die Voraussetzungen für eine Befreiung von dieser Vorgabe. Er berücksichtigt dabei die Energiebezugsfläche als Berechnungsgrundlage für die selber zu erzeugende Elektrizität.
+
+<sup>3</sup> Bei der Befreiung von der Pflicht zur Eigenstromerzeugung oder bei einer Abweichung von der Minimalvorgabe ist eine Ersatzabgabe oder eine Ersatzinvestition zu leisten. Der Regierungsrat legt die Höhe der Abgabe und der Investition sowie die weiteren Modalitäten fest.
+
+<sup>4</sup> Die Gemeinden erheben die Ersatzabgabe im Rahmen der Baubewilligung und verwenden sie zweckgebunden zur Förderung der nachhaltigen und effizienten Energienutzung und der erneuerbaren Energien.
+
+###### Art. 14c \* Elektrische Energie in Gebäuden
+
+<sup>1</sup> Gebäude und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen und auszuführen, dass die Elektrizität sparsam und rationell genutzt wird.
+
+<sup>2</sup> Der Regierungsrat legt die geltenden Normen und die Grenzwerte für den Elektrizitätsbedarf bei Neu- und Umbauten sowie Umnutzungen fest.
+
+###### Art. 14d \* Erneuerbare Wärme beim Wärmeerzeugerersatz
+
+<sup>1</sup> Beim Ersatz des Wärmeerzeugers in bestehenden Bauten mit Wohnnutzung muss, sofern dies technisch möglich ist:
+
+- a. ein Wärmeerzeuger ohne CO₂-Emissionen aus fossilen Brennstoffen eingebaut werden; oder
+- b. der Wärmebedarf durch den Anschluss an ein Fernwärmenetz gedeckt werden, bei welchem ein wesentlicher Anteil der Wärmeerzeugung aus erneuerbaren Energien, Abwärme oder Abfallverbrennung stammt.
+
+<sup>2</sup> Der Nachweis kann rechnerisch oder mittels einer Standardlösung erfolgen.
+
+<sup>3</sup> Der Ersatz eines Wärmeerzeugers ist bewilligungspflichtig.
+
+<sup>4</sup> Der Regierungsrat regelt den Anteil an nicht erneuerbaren Energien, die Berechnungsweise, die Standardlösungen sowie die Befreiungen.
+
+###### Art. 15 \* …
 
 ###### Art. 16 Ausnahmen
 
@@ -179,33 +224,56 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Bestimmungen und passt diese dem Stand der Technik an. Er kann Normen und Empfehlungen anerkannter Fachorganisationen verbindlich erklären.
 
-###### Art. 18 Ausrüstungspflicht bei Neubauten
+###### Art. 17a \* Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
-<sup>1</sup> Neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+<sup>1</sup> Neue Gebäude mit zentraler Wärmeversorgung für zwei oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
 
-<sup>2</sup> Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von maximal 0,7 W/m²K einzuhalten.
+<sup>2</sup> Neue Gebäude, welche die Wärme von einer zentralen Wärmeversorgung für eine Gebäudegruppe beziehen, sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude auszurüsten.
 
-###### Art. 19 Ausrüstungspflicht bei wesentlichen Erneuerungen
+<sup>3</sup> Bestehende Gebäude mit zentraler Wärmeversorgung für zwei oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- oder des Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs beim erneuerten System auszurüsten.
 
-<sup>1</sup> Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind bei einer Gesamterneuerung des Heizungs- und/oder des Warmwassersystems mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+<sup>4</sup> Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle zu einem prozentualen Anteil saniert wird.
 
-<sup>2</sup> Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle zu über 75 Prozent saniert wird.
+<sup>5</sup> Der Regierungsrat regelt den prozentualen Anteil und die Befreiungen.
 
-###### Art. 20 Ausrüstungspflicht in bestehenden Bauten
+###### Art. 18–20 \* …
 
-<sup>1</sup> Zentral beheizte Gebäude und Gebäudegruppen mit fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs für die Heizung auszurüsten und mit Einrichtungen zu versehen, die es ermöglichen, die Raumlufttemperatur individuell einzustellen und selbstständig zu regeln, soweit dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
+###### Art. 21 Elektroheizungen \*
 
-###### Art. 21 Ortsfeste elektrische Widerstandsheizungen
+<sup>1</sup> Ortsfeste elektrische Widerstandsheizungen (Elektroheizungen) sind unzulässig: \*
 
-<sup>1</sup> Die Neuinstallation und der Ersatz ortsfester elektrischer Widerstandsheizungen ab 2,5 kW pro Bezüger zur Gebäudebeheizung, falls der spezifische Heizleistungsbedarf mehr als 28 Watt/m² Energiebezugsfläche beträgt, sind nur mit einer Ausnahmebewilligung zulässig.
+- a. \* bei Neuinstallationen zur Gebäudebeheizung;
+- b. \* beim Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem (zentrale Elektroheizungen):
+  -  durch ortsfeste elektrische Widerstandsheizungen mit Wasserverteilsystem (zentrale Elektroheizungen); oder
+  -  durch ortsfeste elektrische Widerstandsheizungen ohne Wasserverteilsystem (dezentrale Elektroheizungen);
+- c. \* als Zusatzheizung.
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn keine Anschlussmöglichkeiten an Gas oder Fernwärme besteht, der Einsatz erneuerbarer Energie nicht möglich oder unverhältnismässig ist, der Wärmeschutz des Gebäudes dem Stand der Technik entspricht und das Elektrizitätsverteilwerk die erforderliche Energie liefern kann.
+<sup>2</sup> Notheizungen sind in begrenztem Umfang zulässig. \*
 
-<sup>3</sup> Das Elektrizitätsverteilwerk kann Vorgaben über die zeitliche Einschränkung der Energielieferungen festlegen.
+<sup>3</sup> Bestehende ortsfeste elektrische Widerstandsheizungen mit Wasserverteilsystem (zentrale Elektroheizungen) sind innerhalb einer Übergangsfrist durch Anlagen zu ersetzen, welche den Anforderungen dieses Gesetzes entsprechen. \*
 
-<sup>4</sup> Eine elektrische Zusatzheizung zur Hauptheizung bis 25 Prozent des Wärmebedarfs ist bei einem Ersatz zulässig.
+<sup>4</sup> Der Regierungsrat regelt: \*
 
-<sup>5</sup> Notheizungen bei handbeschickten Holzheizungen und bei Wärmepumpen sind bis zu einer Leistung von 50 Prozent des Leistungsbedarfs zulässig.
+- a. \* weitere Ausnahmen von Absatz 1;
+- b. \* die Übergangsfrist nach Absatz 3;
+- c. \* Befreiungen.
+
+<sup>5</sup> … \*
+
+###### Art. 21a \* Elektro-Wassererwärmer
+
+<sup>1</sup> Der Neueinbau oder Ersatz eines Elektro-Wassererwärmers ist in Wohnbauten nur erlaubt, wenn das Warmwasser:
+
+- a. während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird;
+- b. mindestens zur Hälfte durch erneuerbare Energie oder Abwärme erwärmt wird.
+
+<sup>2</sup> Für den Ersatz von einzelnen, dezentralen Elektro-Wassererwärmern sind die Voraussetzungen von Absatz 1 nicht zu erfüllen.
+
+<sup>3</sup> Bestehende zentrale Elektro-Wassererwärmer, die ausschliesslich direkt elektrisch beheizt werden, sind bei Wohnbauten innerhalb einer Frist nach Inkraftsetzung dieses Gesetzes durch Anlagen so zu ersetzen oder durch andere Anlagen so zu ergänzen, dass sie den Anforderungen dieses Gesetzes entsprechen.
+
+<sup>4</sup> Der Ersatz eines zentralen Elektro-Wassererwärmers ist bewilligungspflichtig.
+
+<sup>5</sup> Der Regierungsrat regelt die Frist und die Befreiungen.
 
 ###### Art. 22 Klima- und Lüftungsanlagen
 
@@ -216,25 +284,25 @@ Vom 07.05.2000 (Stand 01.07.2022)
 - a. das Gebäude, oder einzelne Teile davon, von deren Konzept, seinem Verwendungszweck oder seinem Standort her einer solchen Anlage bedarf (Bedarfsnachweis) und
 - b. die Anlage dem Stand der Technik entspricht und, sofern verhältnismässig, mit einer Wärmerückgewinnung versehen ist.
 
-###### Art. 23 Aussenheizungen, beheizte Freiluftbäder und Hallenbäder
+###### Art. 23 Heizungen im Freien, beheizte Freiluftbäder und Hallenbäder \*
 
-<sup>1</sup> Der Bau neuer sowie der Ersatz oder die Änderung bestehender Aussenheizungen und Freiluftbadheizungen bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Die Standortgemeinde ist zur Stellungnahme einzuladen.
+<sup>1</sup> Der Bau neuer sowie der Ersatz oder die Änderung bestehender Heizungen im Freien und Freiluftbadheizungen bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Die Standortgemeinde ist zur Stellungnahme einzuladen. \*
 
 ###### Art. 24 Heizungen im Freien
 
-<sup>1</sup> Der Bau neuer und der Ersatz oder die Änderung bestehender Aussenheizungen (Terrassen, Rampen, Rinnen, Sitzplätze usw.) bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
+<sup>1</sup> Der Bau neuer und der Ersatz oder die Änderung bestehender Heizungen im Freien (Terrassen, Rampen, Rinnen, Sitzplätze usw.) bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. \*
 
-<sup>2</sup> Aussenheizungen werden nur bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder mit nicht anders nutzbarer Abwärme betrieben werden.
+<sup>2</sup> Heizungen im Freien werden nur bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder mit nicht anders nutzbarer Abwärme betrieben werden. \*
 
-<sup>3</sup> Mit nicht erneuerbarer Energie betriebene Aussenheizungen werden bewilligt, wenn
+<sup>3</sup> Mit nicht erneuerbarer Energie betriebene Heizungen im Freien werden bewilligt, wenn: \*
 
-- a. die Sicherheit von Personen und Sachen oder der Schutz technischer Einrichtungen es erfordert;
+- a. \* die Sicherheit von Personen, Tieren und Sachen oder der Schutz technischer Einrichtungen es erfordert;
 - b. bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind;
 - c. sie mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet sind.
 
 ###### Art. 25 Beheizte Freiluftbäder
 
-<sup>1</sup> Der Bau neuer oder die Änderung und die Erneuerung bestehender beheizter Freiluftbäder mit einem Inhalt von über 8 m³ bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Sie werden nur bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
+<sup>1</sup> Der Bau neuer oder die Änderung und die Erneuerung bestehender beheizter Freiluftbäder mit einem Inhalt von über acht Kubikmeter bedürfen einer energierechtlichen Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Sie werden nur bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden. \*
 
 <sup>2</sup> Die Beheizung mit elektrischer Wärmepumpe ist zulässig, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
 
@@ -244,21 +312,40 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 <sup>2</sup> Kunsteisbahnen müssen mit Einrichtungen zur Nutzung der Abwärme ausgestattet sein.
 
-<sup>3</sup> Vor der Erteilung der Bewilligung ist die Stellungnahme der Standort gemeinde einzuholen.
+<sup>3</sup> Vor der Erteilung der Bewilligung ist die Stellungnahme der Standortgemeinde einzuholen. \*
 
 ###### Art. 27 Heizzentralen
 
 <sup>1</sup> Der Gemeinderat kann für Neuüberbauungen, insbesondere im Rahmen von Bebauungsplänen und Arealbebauungen, soweit wirtschaftlich zumutbar, gemeinsame Heizzentralen vorschreiben. Wenn sich die Grundeigentümer nicht einigen, kann er die Anschlusspflicht für die einzelnen Liegenschaften festlegen.
 
+###### Art. 27a \* Ferienhäuser und Ferienwohungen
+
+<sup>1</sup> Die Raumtemperatur muss auf mindestens zwei unterschiedliche Niveaus regulierbar sein:
+
+- a. bei neu erstellten Einfamilienhäusern, die nur zeitweise bewohnt sind;
+- b. bei neu erstellten Mehrfamilienhäusern, die nur zeitweise bewohnt sind, für jede Einheit;
+- c. beim Austausch des Wärmeerzeugers in Einfamilienhäusern, die nur zeitweise bewohnt sind;
+- d. bei der Sanierung des Heizverteilersystems in Mehrfamilienhäusern, die nur zeitweise bewohnt sind, für jede Einheit.
+
+<sup>2</sup> Die Regulierung muss durch Fernbedienung (z. B. Telefon, Internet, SMS) erfolgen.
+
+<sup>3</sup> Bestehende Ein- oder Mehrfamilienhäuser, die nur zeitweise bewohnt sind, sind innerhalb einer Übergangsfrist nachzurüsten.
+
+<sup>4</sup> Der Regierungsrat regelt die Übergangsfrist und die Befreiungen.
+
 ###### Art. 28 Nutzung von Abwärme
 
 <sup>1</sup> Abwärme ist, soweit zumutbar, nach dem Stande der Technik zu nutzen und allenfalls Dritten gegen angemessene Entschädigung zur Verfügung zu stellen.
 
+# 3a. Grossverbraucher und Gebäudeautomation \*
+
 ###### Art. 29 Grossverbraucher
 
-<sup>1</sup> Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5 GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0,5 GWh können durch die zuständige Behörde verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren.
+<sup>1</sup> Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als fünf Gigawattstunden oder einem jährlichen Elektrizitätsverbrauch von mehr als 0,5 Gigawattstunden können durch die zuständige Behörde verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren. \*
 
 <sup>2</sup> Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe von der zuständigen Behörde vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie die zuständige Behörde von der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbinden.
+
+<sup>3</sup> Der Landrat regelt die Einzelheiten zur Zumutbarkeit. \*
 
 ###### Art. 30 Ausführungsbestätigung
 
@@ -268,7 +355,15 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 ###### Art. 31 Gebäudeenergieausweis der Kantone
 
-<sup>1</sup> Der Kanton führt den «Gebäudeenergieausweis der Kantone» durch die Gebäudeeigentümer auf freiwilliger Basis ein.
+<sup>1</sup> Der Kanton führt den «Gebäudeenergieausweis der Kantone» (GEAK) ein. \*
+
+<sup>2</sup> Wer Finanzhilfen für Sanierungsmassnahmen an der Gebäudehülle beantragt, hat einen GEAK Plus zu erarbeiten. Der Regierungsrat regelt die Einzelheiten. \*
+
+###### Art. 31a \* Gebäudeautomation
+
+<sup>1</sup> Neubauten der Kategorien III bis XII (SIA 380/1) sind mit Einrichtungen zur Gebäudeautomation auszurüsten, soweit es technisch möglich und wirtschaftlich zumutbar ist.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten zur Gebäudeautomation.
 
 # 4. Förderungsmassnahmen
 
@@ -309,7 +404,8 @@ Vom 07.05.2000 (Stand 01.07.2022)
 - b. Energiegewinnung aus erneuerbaren Energiequellen;
 - c. Anwendung neuer, zukunftsgerichteter Technologien zur umweltschonenden Energiegewinnung oder -anwendung;
 - d. Forschung, energiebezogene Beratung, Ausbildung und Information;
-- e. Massnahmen im Rahmen des Klimaschutzes.
+- e. \* Massnahmen im Rahmen des Klimaschutzes;
+- f. \* Massnahmen zur Förderung der fossilfreien Mobilität.
 
 <sup>3</sup> Der Landrat bestimmt in den einzelnen Förderbereichen die zu fördernden Massnahmen.
 
@@ -317,7 +413,7 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 ###### Art. 36 Finanzierung
 
-<sup>1</sup> Der Energiefonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt [^3] geführt.
+<sup>1</sup> Der Energiefonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt [^1] geführt.
 
 <sup>2</sup> Der Energiefonds wird 2023 mit 12 Millionen Franken und in den Jahren 2024–2035 jährlich mit 1 Million Franken dotiert. \*
 
@@ -327,7 +423,7 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 <sup>4</sup> Sämtliche in diesem Zusammenhang stehenden Einnahmen und Ausgaben werden über die Erfolgsrechnung abgewickelt. Der Energiefonds gleicht den Nettoaufwand aus.
 
-<sup>5</sup> Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum Finanzhaushaltgesetz[^4] verzinst.
+<sup>5</sup> Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum Finanzhaushaltgesetz[^2] verzinst.
 
 ###### Art. 37 Fondsverwaltung
 
@@ -467,7 +563,7 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 <sup>4</sup> Bewilligungen gemäss Artikel 5 werden im Amtsblatt ausgeschrieben. \*
 
-<sup>5</sup> Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz[^5]. \*
+<sup>5</sup> Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz[^3]. \*
 
 <sup>6</sup> Gegen Entscheide über Förderungsmassnahmen ist die Beschwerde an das Verwaltungsgericht nicht zulässig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen des Regierungsrates mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Zuwendungen. \*
 
@@ -475,7 +571,7 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 ###### Art. 59 Auskunftspflicht
 
-<sup>1</sup> Der Kanton und die Gemeinden sind befugt, Erhebungen über den Energie verbrauch anzustellen.
+<sup>1</sup> Der Kanton und die Gemeinden sind befugt, Erhebungen über den Energieverbrauch anzustellen. \*
 
 <sup>2</sup> Jede Person ist verpflichtet, den Behörden die für den Vollzug der Energiegesetzgebung nötigen Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen. Den Behörden ist während der üblichen Arbeitszeit der Zutritt zu Bauten und Anlagen zu ermöglichen.
 
@@ -530,7 +626,7 @@ Vom 07.05.2000 (Stand 01.07.2022)
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 2001[^6]
+Datum des Inkrafttretens: 1. Januar 2001[^4]
 
 Dieser Erlass wurde per 1. Juli 2010 neu nummeriert. Die Änderungstabellen sind daher nicht vollständig. In der Gesetzessammlung stehen die alten Fassungen dieses Erlasses zur Verfügung.
 
@@ -554,6 +650,68 @@ SBE VII/5 161
 | 01.05.2016 | 01.07.2016 | Art. 6 Abs. 1a | eingefügt | SBE 2016 13 |
 | 01.05.2016 | 01.07.2016 | Art. 7 Abs. 4a | eingefügt | SBE 2016 13 |
 | 01.05.2016 | 01.07.2016 | Art. 62a | eingefügt | SBE 2016 13 |
+| 05.09.2021 | 01.01.2023 | Art. 2 Abs. 3 | aufgehoben | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 3a | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 1, a. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 1, b. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 1a | aufgehoben | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 2 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 4a | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 5 Abs. 5 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 7 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 7 Abs. 4 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 7 Abs. 4a | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 7 Abs. 5 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 9 Abs. 5 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 10 | aufgehoben | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14 | Sachüberschrift geänd. | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14 Abs. 2 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14 Abs. 3 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14 Abs. 3, a. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14 Abs. 3, b. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14 Abs. 3, c. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14a | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14b | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14c | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 14d | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 15 | aufgehoben | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 17a | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 18 | aufgehoben | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 19 | aufgehoben | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 20 | aufgehoben | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 | Sachüberschrift geänd. | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 1, a. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 1, b. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 1, c. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 2 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 3 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 4 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 4, a. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 4, b. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 4, c. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21 Abs. 5 | aufgehoben | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 21a | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 23 | Sachüberschrift geänd. | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 23 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 24 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 24 Abs. 2 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 24 Abs. 3 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 24 Abs. 3, a. | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 25 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 26 Abs. 3 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 27a | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Titel 3a. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 29 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 29 Abs. 3 | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 31 Abs. 1 | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 31 Abs. 2 | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 31a | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 35 Abs. 2, e. | geändert | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 35 Abs. 2, f. | eingefügt | SBE 2022 58 |
+| 05.09.2021 | 01.01.2023 | Art. 59 Abs. 1 | geändert | SBE 2022 58 |
 | 01.05.2022 | 01.07.2022 | Art. 36 Abs. 2 | geändert | SBE 2022 33 |
 | 01.05.2022 | 01.07.2022 | Art. 36 Abs. 2a | eingefügt | SBE 2022 33 |
 | 01.05.2022 | 01.07.2022 | Art. 36 Abs. 3 | aufgehoben | SBE 2022 33 |
@@ -564,12 +722,73 @@ SBE VII/5 161
 |---|---|---|---|---|
 | Erlass | 07.05.2000 | 01.01.2001 | Erstfassung | SBE VII/5 161 |
 | Erlasstitel | 01.05.2016 | 01.07.2016 | geändert | SBE 2016 13 |
+| Art. 2 Abs. 3 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 58 |
+| Art. 3a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
 | Art. 5 Abs. 1 | 05.05.2013 | 01.06.2013 | geändert | SBE 2013 18 |
+| Art. 5 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 5 Abs. 1, a. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 5 Abs. 1, b. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
 | Art. 5 Abs. 1a | 05.05.2013 | 01.06.2013 | eingefügt | SBE 2013 18 |
+| Art. 5 Abs. 1a | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 58 |
 | Art. 5 Abs. 2 | 05.05.2013 | 01.06.2013 | geändert | SBE 2013 18 |
+| Art. 5 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 5 Abs. 4a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 5 Abs. 5 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
 | Art. 6 Abs. 1 | 01.05.2016 | 01.07.2016 | geändert | SBE 2016 13 |
 | Art. 6 Abs. 1a | 01.05.2016 | 01.07.2016 | eingefügt | SBE 2016 13 |
+| Art. 7 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 7 Abs. 4 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
 | Art. 7 Abs. 4a | 01.05.2016 | 01.07.2016 | eingefügt | SBE 2016 13 |
+| Art. 7 Abs. 4a | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 7 Abs. 5 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 9 Abs. 5 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 10 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 58 |
+| Art. 14 | 05.09.2021 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 58 |
+| Art. 14 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 14 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 14 Abs. 3 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 14 Abs. 3, a. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 14 Abs. 3, b. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 14 Abs. 3, c. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 14a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 14b | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 14c | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 14d | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 15 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 58 |
+| Art. 17a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 18 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 58 |
+| Art. 19 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 58 |
+| Art. 20 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 58 |
+| Art. 21 | 05.09.2021 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 58 |
+| Art. 21 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 21 Abs. 1, a. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 21 Abs. 1, b. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 21 Abs. 1, c. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 21 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 21 Abs. 3 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 21 Abs. 4 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 21 Abs. 4, a. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 21 Abs. 4, b. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 21 Abs. 4, c. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 21 Abs. 5 | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 58 |
+| Art. 21a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 23 | 05.09.2021 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 58 |
+| Art. 23 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 24 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 24 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 24 Abs. 3 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 24 Abs. 3, a. | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 25 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 26 Abs. 3 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 27a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Titel 3a. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 29 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 29 Abs. 3 | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 31 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 31 Abs. 2 | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 31a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
+| Art. 35 Abs. 2, e. | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
+| Art. 35 Abs. 2, f. | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 58 |
 | Art. 36 Abs. 2 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 33 |
 | Art. 36 Abs. 2a | 01.05.2022 | 01.07.2022 | eingefügt | SBE 2022 33 |
 | Art. 36 Abs. 3 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 33 |
@@ -578,11 +797,10 @@ SBE VII/5 161
 | Art. 58 Abs. 4 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 380 |
 | Art. 58 Abs. 5 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 380 |
 | Art. 58 Abs. 6 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 380 |
+| Art. 59 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 58 |
 | Art. 62a | 01.05.2016 | 01.07.2016 | eingefügt | SBE 2016 13 |
 
-[^1]: GS VII E/1/2
-[^2]: GS III G/1
-[^3]: GS VI A/1/2
-[^4]: GS VI A/1/2/1
-[^5]: GS VII B/1/1
-[^6]: B des RR vom 21. November 2000
+[^1]: GS VI A/1/2
+[^2]: GS VI A/1/2/1
+[^3]: GS VII B/1/1
+[^4]: B des RR vom 21. November 2000
