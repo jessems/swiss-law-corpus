@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/220661/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2022 (Actuelle)
-Document généré le : 24.08.2022
+Entrée en vigueur dès le 01.01.2023 (Actuelle)
+Document généré le : 01.01.2023
 
 ARRÊTÉ
 172.215.1.1
@@ -161,6 +161,9 @@ hommes.
 2
 
 Art. 6
+
+1
+
 1 Le Département de la culture, des infrastructures et des ressources humaines comprend les services
 
 suivants :
@@ -186,7 +189,7 @@ Service des automobiles et de la navigation.
 
 f.
 
-Service du personnel de l'Etat de Vaud.
+Direction générale des ressources humaines.
 
 2 Ce département comprend les entités stratégiques suivantes : l'Office de l'accueil de jour des enfants
 
@@ -223,5 +226,9 @@ Art. 9
 1 La Chancellerie d'Etat est chargée de l'exécution du présent arrêté qui entre en vigueur le 1er juillet
 
 2022.
+
+1
+
+Modifié par le arrêté du 21.12.2022 entré en vigueur le 01.01.2023
 
 3
