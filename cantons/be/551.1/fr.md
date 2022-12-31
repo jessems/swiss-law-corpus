@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200882/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/236334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Loi
 sur la police (LPol)
-du 10.02.2019 (état au 01.04.2021)
+du 10.02.2019 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
-en application de l'article 37 de la Constitution cantonale 1),
+en application de l'article 37 de la Constitution cantonale1),
 sur proposition du Conseil-exécutif,
 arrête:
 
@@ -79,7 +79,7 @@ En accomplissant leur devoir de fonction et leur devoir professionnel comme
 la loi l'ordonne ou l'autorise, les collaborateurs et collaboratrices des autorités
 visées à l'article 2, alinéa 1 agissent de manière conforme au droit, même si
 l'acte est punissable en vertu du Code pénal suisse du 21 décembre 1937
-(CP)1) ou d'une autre loi.
+(CP)2) ou d'une autre loi.
 Art. 4
 Clause générale de police
 1
@@ -112,8 +112,8 @@ d'un tiers causant une menace ou un trouble de cette nature.
 
 Si un trouble ou une menace contre la sécurité et l'ordre public émane d'un
 animal ou d'une chose, l'action de la police est dirigée contre cet animal ou
-cette chose ou contre la personne qui en est propriétaire ou qui en a la respon sabilité et la maîtrise effective à un autre titre.
-1)
+cette chose ou contre la personne qui en est propriétaire ou qui en a la responsabilité et la maîtrise effective à un autre titre.
+2)
 
 RS 311.0
 
@@ -275,9 +275,9 @@ Art. 14
 Préfets et préfètes
 1
 Les préfets et préfètes peuvent requérir l'intervention de la Police cantonale et
-des communes et leur confier des missions particulières dans la mesure où
-cela est nécessaire pour l'accomplissement des tâches leur incombant en matière de police de sécurité conformément à l'article 11 de la loi du 28 mars 2006
-sur les préfets et les préfètes (LPr)1).
+des communes et leur confier des missions particulières dans la mesure où cela est nécessaire pour l'accomplissement des tâches leur incombant en matière
+de police de sécurité conformément à l'article 11 de la loi du 28 mars 2006 sur
+les préfets et les préfètes (LPr)1).
 2
 
 La Police cantonale et les communes sont tenues d'agir dans le cadre des
@@ -303,7 +303,7 @@ Art. 16
 Autorité cantonale de surveillance en matière de protection de
 l'Etat
 1
-Le directeur ou la directrice de la sécurité exerce, dans le cadre du droit fédé ral, la surveillance visée à l'article 9, alinéa 1, lettre g sur les activités de la Po lice cantonale. *
+Le directeur ou la directrice de la sécurité exerce, dans le cadre du droit fédéral, la surveillance visée à l'article 9, alinéa 1, lettre g sur les activités de la Police cantonale. *
 2
 
 La Direction de la sécurité est dotée d'un état-major interne qui soutient le directeur ou la directrice dans l'exercice de sa surveillance hiérarchique sur l'organe d'exécution cantonal de la protection de l'Etat, notamment pour contrôler
@@ -322,7 +322,7 @@ RSB 271.1
 3
 
 Le directeur ou la directrice de la sécurité informe le Conseil-exécutif au
-moins une fois par an des activités de l'organe d'exécution cantonal de la pro tection de l'Etat. *
+moins une fois par an des activités de l'organe d'exécution cantonal de la protection de l'Etat. *
 4
 
 Il ou elle rend compte par écrit à l'autorité de haute surveillance parlementaire
@@ -437,7 +437,7 @@ Acquisition de prestations auprès de la Police cantonale
 Les communes peuvent acquérir des prestations auprès de la Police cantonale.
 2
 
-Elles passent à cette fin avec le canton, agissant par la Direction de la sécuri té, un contrat sur les ressources ou un contrat sur des points sensibles. *
+Elles passent à cette fin avec le canton, agissant par la Direction de la sécurité, un contrat sur les ressources ou un contrat sur des points sensibles. *
 3
 
 Elles sont tenues d'indemniser la Police cantonale pour les prestations
@@ -647,7 +647,7 @@ Art. 42
 Réduction des prestations et litiges contractuels
 1
 Si la commune résilie le contrat d'acquisition de prestations, qu'elle diminue le
-volume de ces dernières ou décide de ne pas les augmenter alors que la situa tion l'exigerait du point de vue de la sécurité, la Police cantonale est fondée à
+volume de ces dernières ou décide de ne pas les augmenter alors que la situation l'exigerait du point de vue de la sécurité, la Police cantonale est fondée à
 diminuer les prestations qu'elle fournit dans la commune concernée, notamment en termes de présence préventive.
 2
 
@@ -668,8 +668,7 @@ rend une décision administrative. *
 
 Les décisions de la Direction de la sécurité selon les alinéas 3 et 4 peuvent
 faire l'objet d'un recours devant le Tribunal administratif. La procédure est régie
-par la loi du 23 mai 1989 sur la procédure et la juridiction administratives
-(LPJA)1). *
+par la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1). *
 1)
 
 RSB 155.21
@@ -1010,7 +1009,7 @@ Compétence de la Police cantonale
 1
 Sur requête, la Police cantonale prête assistance à l'exécution aux autorités
 administratives et aux autorités judiciaires, si la mise en œuvre de mesures de
-police ou l'usage de la contrainte directe sont prévus par la loi ou, selon les cir constances du cas d'espèce, paraissent nécessaires à l'accomplissement des
+police ou l'usage de la contrainte directe sont prévus par la loi ou, selon les circonstances du cas d'espèce, paraissent nécessaires à l'accomplissement des
 tâches incombant à l'autorité requérante et que cette dernière ne peut mettre
 ces mesures en œuvre autrement.
 2
@@ -1088,13 +1087,13 @@ les papiers d'identité et autorisations qu'elle a sur elle, montrer les choses 
 sa possession et ouvrir à cet effet véhicules et contenants.
 2
 
-Elle peut être conduite à un poste de police ou dans les locaux d'un autre ser vice approprié
+Elle peut être conduite à un poste de police ou dans les locaux d'un autre service approprié
 a
 b
 
 si son identité ne peut pas être établie sur place de manière sûre ou que
 le contrôle serait lié à des difficultés considérables ou
-s'il y a lieu de mettre en doute l'exactitude des indications fournies, l'au thenticité des papiers d'identité ou la légitimité de la détention d'animaux,
+s'il y a lieu de mettre en doute l'exactitude des indications fournies, l'authenticité des papiers d'identité ou la légitimité de la détention d'animaux,
 d'un véhicule ou d'autres choses.
 
 7.2.2 Contrôles de personnes et contrôles d'identité par la commune
@@ -1252,7 +1251,7 @@ Dans les cas visés à l'alinéa 1, lettre f, une interdiction de contact et de 
 Art. 84
 2. Forme
 1
-Les mesures prévues à l'article 83, alinéa 1 sont ordonnées sous commination de la peine prévue à l'article 292 CP en cas de non-respect. 2)
+Les mesures prévues à l'article 83, alinéa 1 sont ordonnées sous commination de la peine prévue à l'article 292 CP en cas de non-respect.2)
 2
 
 La décision visée à l'article 83, alinéa 1, lettre f est aussi communiquée à la
@@ -1878,10 +1877,6 @@ analogie.
 
 Les voies de droit sont régies par l'article 184.
 
-37
-
-551.1
-
 7.2.16 Observation
 Art. 118
 Conditions et contenu
@@ -1898,6 +1893,14 @@ si d'autres mesures de recherche d'informations n'ont aucune chance
 d'aboutir ou revêtent un degré de difficulté disproportionné.
 2
 Elle peut utiliser à cette fin des dispositifs techniques de surveillance pour localiser une personne ou une chose.1)
+1)
+
+Abrogé par l'ATF 1C_181/2019, cf. ROB 20-048
+
+37
+
+551.1
+
 Art. 119
 Autorisation
 1
@@ -1925,14 +1928,6 @@ Lors de manifestations publiques ou dans le contexte de telles manifestations, l
 groupes de personnes et enregistrer leurs propos au moyen d'appareils vidéo
 et audio de surveillance si des indices concrets justifient l'hypothèse que des
 actes punissables pourraient être commis au préjudice de personnes, d'animaux ou de biens.
-1)
-
-Abrogé par l'ATF 1C_181/2019, cf. ROB 20-048
-
-551.1
-
-38
-
 Art. 123
 
 Vidéosurveillance
@@ -1951,6 +1946,11 @@ Art. 124
 Après concertation avec la Police cantonale, les personnes responsables des
 locaux peuvent procéder à la vidéosurveillance interne et externe de bâtiments
 cantonaux s'il existe un besoin de protection accru et que cette mesure soit requise pour protéger les bâtiments et les personnes qui les utilisent.
+
+551.1
+
+38
+
 2
 
 Aux conditions décrites à l'alinéa 1, une commune peut protéger ses bâtiments librement accessibles au public. Elle définit les compétences en la matière.
@@ -1981,13 +1981,9 @@ ne sont pas traités et sont détruits après 100 jours.
 
 Les images sont analysées par la Police cantonale.
 
-39
-
-551.1
-
 3
 
-Si l'analyse fait apparaître des indices concrets de la commission d'autres infractions qui ne sont pas en rapport avec le fait à élucider, les données corres pondantes seront également analysées.
+Si l'analyse fait apparaître des indices concrets de la commission d'autres infractions qui ne sont pas en rapport avec le fait à élucider, les données correspondantes seront également analysées.
 4
 
 Après analyse, les images sont traitées conformément aux dispositions du
@@ -2003,7 +1999,6 @@ c
 d
 e
 f
-g
 
 la procédure d'approbation selon l'article 123,
 l'obligation de signalisation,
@@ -2012,6 +2007,13 @@ l'obligation d'informer incombant aux communes,
 la vérification technique des appareils de vidéosurveillance,
 les mesures techniques et organisationnelles requises pour assurer la
 protection des données et
+
+39
+
+551.1
+
+g
+
 la gestion d'un cadastre accessible au public des caméras de surveillance
 installées sur le territoire du canton.
 
@@ -2033,11 +2035,6 @@ Art. 130
 La Police cantonale peut collaborer avec des personnes privées pour écarter
 un danger menaçant la sécurité et l'ordre public et pour déceler et prévenir des
 infractions.
-
-551.1
-
-40
-
 2
 
 Avant le début de la collaboration, les personnes privées doivent être averties
@@ -2058,6 +2055,11 @@ en dehors de la procédure pénale.
 Elle peut en particulier doter des personnes d'une identité d'emprunt en vertu
 de l'article 288, alinéa 1 CPP et leur fournir les documents officiels nécessaires
 à cet égard. Cette mesure requiert l'approbation du tribunal cantonal des mesures de contrainte.
+
+551.1
+
+40
+
 3
 
 Si le besoin de protection n'existe plus ou que la personne menacée ne respecte pas les conditions fixées, la Police cantonale lève la mesure. Elle communique la levée de la mesure visée à l'alinéa 2 au tribunal cantonal des mesures de contrainte.
@@ -2073,10 +2075,6 @@ des moyens et instruments appropriés.
 
 Le recours à la contrainte directe doit être précédé d'une commination, si le
 but et les circonstances de l'action l'autorisent.
-
-41
-
-551.1
 
 7.3.2 Emploi de liens
 Art. 133
@@ -2107,6 +2105,10 @@ se soustraire à une mesure de saisie.
 2
 L'emploi de liens est admissible pendant les transports pour assurer la sécurité.
 
+41
+
+551.1
+
 7.3.3 Recours aux armes à feu
 Art. 134
 Conditions
@@ -2114,26 +2116,20 @@ Conditions
 Lorsque les autres moyens de contrainte disponibles ne suffisent pas, la Police cantonale peut recourir aux armes à feu d'une manière proportionnée aux
 circonstances, en particulier
 a
-b
-c
-d
 
 lorsque ses collaborateurs et collaboratrices ou d'autres personnes font
 l'objet d'une attaque dangereuse ou qu'une telle attaque est imminente;
+b
 lorsque des personnes ayant commis ou étant fortement soupçonnées
 d'avoir commis une infraction grave tentent de se soustraire par la fuite à
 une appréhension ou à une arrestation;
+c
 lorsque des personnes faisant courir à autrui un danger grave et imminent
 pour la vie et l'intégrité corporelle tentent de se soustraire par la fuite à
 une appréhension ou à une arrestation;
+d
 pour libérer un otage ou
-
-551.1
-
-42
-
 e
-
 pour empêcher une infraction grave et imminente, en particulier sur des
 installations servant la collectivité ou constituant un danger particulier
 pour la collectivité en raison de leur vulnérabilité ou du danger potentiel
@@ -2158,6 +2154,10 @@ Il est immédiatement porté assistance aux personnes qui ont été blessées
 lors du recours à la contrainte directe et un secours médical leur est dispensé,
 pour autant que cela soit nécessaire et que les circonstances le permettent.
 
+551.1
+
+42
+
 8 Facturation des prestations policières
 Art. 137
 A des tiers
@@ -2180,11 +2180,6 @@ dans les cas prévus par la présente ou une autre loi.
 2
 Elle peut répercuter les frais découlant de prestations fournies par des tiers
 mandatés dans l'accomplissement de prestations qui lui incombent.
-
-43
-
-551.1
-
 3
 
 Lorsque les prestations de la Police cantonale dans le cadre d'interventions
@@ -2193,9 +2188,8 @@ la commune prévue à la sous-section 4.3.3 est réduite.
 Art. 138
 A des unités administratives du canton
 1
-La Police cantonale peut facturer des prestations conformément à l'article 41
-de la loi du 26 mars 2002 sur le pilotage des finances et des prestations
-(LFP)1).
+La Police cantonale peut facturer des prestations conformément à l'article 14
+de la loi du 15 juin 2022 sur les finances (LFin)1). *
 2
 
 Le Conseil-exécutif désigne par voie d'ordonnance les prestations pouvant
@@ -2210,6 +2204,15 @@ le territoire cantonal, un montant approprié pour les prestations visées à l'
 2
 
 Le montant de la contribution financière est déterminé au pro rata de l'utilisation et peut être fixé de manière forfaitaire par contrat.
+
+1)
+
+RSB 620.0
+
+43
+
+551.1
+
 Art. 140
 Droit complémentaire
 1
@@ -2220,23 +2223,12 @@ Art. 141
 Traitement des données
 1
 Le traitement des données est régi par les dispositions de la loi du 19 février
-1986 sur la protection des données (LCPD) 2), pour autant que la présente loi
+1986 sur la protection des données (LCPD)2), pour autant que la présente loi
 n'en dispose pas autrement. Le droit fédéral et la législation spéciale sont réservés.
 2
 
-Les autorités visées à l'article 2, alinéa 1 sont autorisées à traiter des don nées personnelles, y compris des données particulièrement dignes de protection, dans la mesure où cela est nécessaire à l'accomplissement des tâches
+Les autorités visées à l'article 2, alinéa 1 sont autorisées à traiter des données personnelles, y compris des données particulièrement dignes de protection, dans la mesure où cela est nécessaire à l'accomplissement des tâches
 qui leur sont attribuées par la présente loi.
-
-1)
-2)
-
-RSB 620.0
-RSB 152.04
-
-551.1
-
-44
-
 3
 
 La Police cantonale peut procéder au profilage, s'il y a lieu de croire qu'une
@@ -2266,6 +2258,15 @@ l'information et la protection des données. Elle peut y déroger si ladite prot
 
 Si elle traite des données personnelles dans un système de traitement de
 données de la Confédération, les dispositions du droit fédéral sont applicables.
+
+2)
+
+RSB 152.04
+
+551.1
+
+44
+
 Art. 144
 
 Transmission de données personnelles
@@ -2277,21 +2278,12 @@ La Police cantonale peut, au cas par cas, communiquer des données personnelles,
 En matière internationale, les dispositions spéciales du droit fédéral, notamment celles du CPP relatives à l'entraide judiciaire et celles de la loi fédérale du
 20 mars 1981 sur l'entraide internationale en matière pénale (loi sur l'entraide
 pénale internationale, EIMP)1), sont réservées.
-
-1)
-
-RS 351.1
-
-45
-
-551.1
-
 3
 
 L'échange direct de données, sur demande ou spontané, avec des autorités
 étrangères de police ou de poursuite pénale liées à la Suisse par l'un des accords d'association à Schengen (Etats Schengen) est régi par la loi fédérale du
 12 juin 2009 sur l'échange d'informations entre les autorités de poursuite pénale de la Confédération et celles des autres Etats Schengen (loi sur l'échange
-d'informations Schengen, LEIS)1) et l'article 355c CP.
+d'informations Schengen, LEIS)2) et l'article 355c CP.
 Art. 145
 
 2. Par d'autres autorités cantonales et par des autorités communales
@@ -2303,6 +2295,17 @@ Art. 146
 3. Droits et obligations généraux de transmission
 1
 Les autorités cantonales et communales sont habilitées, sous réserve d'obligations particulières de garder le secret, à communiquer des données personnelles, y compris des données particulièrement dignes de protection, à la Police cantonale et aux organes de police des communes en vue de l'accomplissement de tâches au sens de la présente loi.
+
+1)
+2)
+
+RS 351.1
+RS 362.2
+
+45
+
+551.1
+
 2
 
 Lorsque des biens juridiques de première importance tels que la vie ou l'intégrité corporelle sont menacés ou qu'une telle menace est imminente, les autorités cantonales et communales sont tenues de le communiquer immédiatement
@@ -2319,17 +2322,8 @@ Elle peut, dans la mesure où cela est nécessaire à l'accomplissement de ses
 tâches,
 a
 
-1)
-
 créer des connexions techniques entre ses propres systèmes de traitement de données et ceux de la Confédération et d'autres cantons, et
-RS 362.2
-
-551.1
-
-46
-
 b
-
 exploiter des systèmes de traitement de données partagés avec les autorités de police de la Confédération et d'autres cantons.
 3
 Elle peut octroyer l'accès par une procédure d'appel à certains de ses systèmes de traitement de données à d'autres autorités de police, aux autorités de
@@ -2347,13 +2341,19 @@ Art. 148
 La Police cantonale peut, au cas par cas, communiquer des données personnelles à des personnes privées, y compris des données particulièrement
 dignes de protection, dans la mesure nécessaire et pour autant
 a
+b
 
 que la personne concernée ou son représentant légal ou sa représentante
 légale ait expressément consenti à une telle communication ou qu'elle soit
 dans son intérêt;
-b
 que cela soit nécessaire à la personne destinataire pour écarter un danger menaçant la sécurité et l'ordre public ou
+
+551.1
+
+46
+
 c
+
 que cela soit nécessaire à l'accomplissement des tâches légales de la Police cantonale.
 2
 L'alinéa 1 est applicable par analogie aux autorités visées à l'article 2, alinéa
@@ -2373,11 +2373,6 @@ de traitement des données.
 
 Les autorités visées à l'article 2, alinéa 1, lettre b veillent à la sécurité des
 données traitées par elles conformément aux alinéas 1 et 2.
-
-47
-
-551.1
-
 4
 
 La Police cantonale peut soumettre à un contrôle de sécurité relatif aux personnes les personnes privées qui, dans le cadre des tâches ou prestations qui
@@ -2403,8 +2398,14 @@ pour la personne concernée elle-même;
 pour les autorités, dans la mesure où la loi le prévoit ou que l'autorité
 prouve qu'une telle attestation est indispensable à l'accomplissement de
 ses tâches légales.
+
+47
 2
+
+551.1
+
 L'attestation de capacité civile contient les indications suivantes:
+
 a
 
 identité de la personne (nom, prénoms, sexe, date de naissance, état civil, adresse),
@@ -2424,11 +2425,6 @@ impérativement.
 
 La requête expose le but du rapport et la nature des informations demandées
 et fait état des bases légales.
-
-551.1
-
-48
-
 3
 
 En cas de doute, la Direction de la sécurité décide s'il convient d'établir le rapport demandé. *
@@ -2459,11 +2455,16 @@ Principes régissant la politique du personnel
 La Police cantonale
 a
 b
-c
-d
 
 s'engage à agir sans préjugés;
 s'engage activement dans la prévention des discriminations;
+
+551.1
+c
+d
+
+48
+
 encourage l'égalité des chances et la diversité au sein de ses services et
 veille à disposer à tout échelon d'un nombre approprié de collaborateurs
 et collaboratrices de langue française.
@@ -2490,11 +2491,6 @@ d'un diplôme au moins équivalent obtenu au terme d'un examen professionnel
 supérieur. Les assistants et assistantes de sécurité sont titulaires d'un brevet.
 Le commandant ou la commandante de la Police cantonale peut prévoir des
 exceptions.
-
-49
-
-551.1
-
 Art. 156
 Statut de policier et plan de la police
 1
@@ -2523,6 +2519,10 @@ Le commandant ou la commandante de la Police cantonale peut accorder
 des soutiens financiers à des associations réservées aux membres de la police
 ou à des activités servant les intérêts de la Police cantonale.
 
+49
+
+551.1
+
 10.2 Dispositions relatives à l'engagement du personnel
 10.2.1 Rapport au droit cantonal du personnel
 Art. 158
@@ -2540,11 +2540,6 @@ Les agents et agentes de police et assistants et assistantes de sécurité
 doivent, outre satisfaire à la condition visée à l'alinéa 1, avoir accompli avec
 succès leur formation à l'école de police ou le cursus d'assistant de sécurité
 (formation de base dans une école de police).
-
-551.1
-
-50
-
 3
 
 Les candidats et candidates à l'école de police ou au cursus d'assistant de
@@ -2566,7 +2561,13 @@ cadre de leurs activités,
 a
 
 ils ont accès à des données personnelles particulièrement dignes de protection, dont la révélation pourrait porter un grave préjudice aux droits individuels des personnes concernées ou
+
+551.1
+
+50
+
 b
+
 qu'ils ont une connaissance approfondie d'importants dossiers de la politique de sécurité sur lesquels ils peuvent exercer une influence.
 2
 La personne faisant l'objet du contrôle doit donner son consentement et apporter son concours à l'établissement des faits.
@@ -2579,25 +2580,18 @@ pertinentes pour la sécurité touchant au mode de vie de la personne concernée
 
 a
 b
+c
+d
 
 Les données peuvent être recueillies
 dans les systèmes de traitement de données prévus à l'article 143, exploités par la Police cantonale;
 dans les systèmes de traitement de données de la Confédération ou des
 cantons, dans la mesure où la Police cantonale s'est vu conférer un accès
 direct conformément à l'article 147;
-
-51
-
-551.1
-
-c
-
 dans les registres des autorités des poursuites et faillites des cantons et
 des bureaux du contrôle des habitants ou
 en interrogeant des tiers et la personne concernée, si cette dernière y
 consent.
-
-d
 
 Art. 162
 Protection juridique et conséquences
@@ -2620,6 +2614,10 @@ de se départir d'une promesse d'engagement orale ou écrite ou
 de prendre des mesures relevant du droit du personnel, si les rapports de
 travail sont déjà établis.
 
+51
+
+551.1
+
 10.2.4 Autorité d'engagement et assermentation
 Art. 163
 1
@@ -2636,10 +2634,6 @@ L'assermentation implique un serment ou une promesse solennelle, dont la
 teneur est la suivante: «Je jure / Je promets de respecter les droits et libertés
 de chacun, d'observer strictement la Constitution et les lois constitutionnelles,
 et de remplir fidèlement et consciencieusement les devoirs de ma charge.»
-
-551.1
-
-52
 
 10.2.5 Non-entrée en service
 Art. 164
@@ -2665,6 +2659,11 @@ Légitimation
 Les agents et les agentes de police ainsi que les assistants et assistantes de
 sécurité attestent de leur droit à accomplir des activités policières par le port de
 l'uniforme ou en présentant leur carte de légitimation.
+
+551.1
+
+52
+
 2
 
 Les collaborateurs et collaboratrices ne portant pas l'uniforme attestent de
@@ -2687,11 +2686,6 @@ leur lieu de domicile, sous réserve des alinéas 2 et 3.
 
 Dans des cas fondés par les besoins du service, le commandant ou la commandante peut contraindre des agents et agentes de la Police cantonale à élire
 domicile dans le canton de Berne ou dans ses alentours immédiats.
-
-53
-
-551.1
-
 3
 
 Il ou elle peut, pour des motifs importants inhérents au service, définir une
@@ -2717,6 +2711,8 @@ prestations particulières telles que le service de piquet, les frais, les alloc
 et le bonus-temps, lorsqu'elles dérogent au droit ordinaire du personnel; ce faisant, il tient compte de manière appropriée des exigences, des besoins et des
 contraintes propres au service de police. Il peut déléguer sa compétence à la
 Direction de la sécurité. *
+
+53
 5
 
 a
@@ -2728,6 +2724,8 @@ f
 g
 h
 i
+
+551.1
 
 Il édicte des dispositions dérogatoires en particulier pour
 l'exécution, pour une durée déterminée ou indéterminée, de tâches supplémentaires et d'activités et fonctions particulières,
@@ -2741,10 +2739,6 @@ la mise à disposition de véhicules privés et leur stationnement en vue d'inte
 la disponibilité en dehors des périodes de service et de piquet,
 l'entrée en service volontaire durant les périodes de vacances ou le temps
 libre lors d'événements extraordinaires non planifiables.
-
-551.1
-
-54
 
 Art. 170
 Intervention en dehors du service
@@ -2772,6 +2766,11 @@ ouverte pour un crime ou un délit sont tenus d'en informer l'autorité d'engage
 
 Ils informent leurs supérieurs si, pour d'autres raisons, ils sont empêchés
 d'exécuter leur service ou en sont entravés notablement.
+
+551.1
+
+54
+
 Art. 173
 Localisation
 1
@@ -2789,11 +2788,6 @@ veiller à la bonne image de la Police cantonale.
 Des mesures de droit du personnel et d'autres mesures prévues par la présente loi peuvent être prises à l'encontre des collaborateurs et collaboratrices
 de la Police cantonale qui enfreignent, intentionnellement ou par négligence,
 leurs devoirs de service.
-
-55
-
-551.1
-
 Art. 175
 Autres mesures
 1
@@ -2820,20 +2814,28 @@ de fonctions annoncé ou une promotion imminente.
 5
 
 La résiliation des rapports de travail au sens des articles 22 et 25 et suivant
-de la loi du 16 septembre 2004 sur le personnel (LPers) 1) est réservée.
+de la loi du 16 septembre 2004 sur le personnel (LPers)1) est réservée.
 
 10.2.8 Dispositions d'exécution
 Art. 176
 1
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires par voie
 d'ordonnance.
+1)
+
+RSB 153.01
+
+55
+
+551.1
+
 2
 
 Il règle en particulier les conditions d'engagement, et peut notamment prévoir
 des exceptions à l'obligation d'être titulaire de la nationalité suisse et d'avoir accompli avec succès une formation de base dans une école de police.
 3
 
-Il peut déléguer tout ou partie de ses compétences à la Direction de la sécuri té. *
+Il peut déléguer tout ou partie de ses compétences à la Direction de la sécurité. *
 
 11 Responsabilité
 Art. 177
@@ -2844,20 +2846,10 @@ LPers.
 2
 
 La responsabilité des communes et la procédure sont en principe régies par
-les dispositions de la loi du 16 mars 1998 sur les communes (LCo) 2).
+les dispositions de la loi du 16 mars 1998 sur les communes (LCo)2).
 3
 
-1)
-2)
-
 La responsabilité personnelle d'organes cantonaux et communaux est exclue.
-
-RSB 153.01
-RSB 170.11
-
-551.1
-
-56
 
 Art. 178
 
@@ -2879,6 +2871,15 @@ Les tiers qui prêtent assistance aux autorités de police dans l'accomplissemen
 
 Les prétentions opposables le cas échéant aux auteurs et auteures de dommages sont cédées de par la loi au canton ou à la commune pour le montant
 des dommages-intérêts versés.
+
+2)
+
+RSB 170.11
+
+551.1
+
+56
+
 Art. 180
 3. Interventions hors du canton
 1
@@ -2900,11 +2901,6 @@ sur demande de leur part, dans la mesure où le dommage subi n'est pas réparé 
 
 Le canton est subrogé à l'agent ou à l'agente dans ses prétentions envers les
 tiers répondant du dommage.
-
-57
-
-551.1
-
 Art. 182
 
 Protection juridique en faveur des collaborateurs et collaboratrices
@@ -2933,6 +2929,11 @@ Art. 183
 Dispositions d'exécution
 1
 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
+
+57
+
+551.1
+
 Art. 184
 Voies de droit
 1
@@ -2955,11 +2956,6 @@ militaires et une commune qui existent à la date d'entrée en vigueur de la pr�
 
 Le montant forfaitaire à payer prévu à l'article 48 est déduit du montant
 d'achat prévu dans le contrat sur les ressources.
-
-551.1
-
-58
-
 3
 
 Des adaptations ou des compléments aux contrats sur les ressources visés à
@@ -2982,10 +2978,21 @@ Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1.
 2.
+
+1)
+2)
+
+Loi du 9 avril 2009 sur le droit pénal cantonal (LDPén)1),
+Loi du 4 juin 2008 sur les routes (LR)2),
+
+RSB 311.1
+RSB 732.11
+
+551.1
 3.
 
-Loi du 9 avril 2009 sur le droit pénal cantonal (LDPén) 1),
-Loi du 4 juin 2008 sur les routes (LR)2),
+58
+
 Loi du 20 janvier 1994 sur la protection contre le feu et sur les sapeurspompiers (LPFSP)3).
 
 Art. 188
@@ -3009,25 +3016,15 @@ Les montants forfaitaires initiaux prévus par l'article 48 sont fixés comme su
 a
 b
 c
-1)
-2)
-3)
-
-pour les communes comptant jusqu'à 1000 habitants: 0,60 franc,
-pour les communes comptant entre 1001 et 2000 habitants: 1 franc,
-pour les communes comptant entre 2001 et 4000 habitants: 2,30 francs,
-RSB 311.1
-RSB 732.11
-RSB 871.11
-
-59
 d
 e
 f
 g
 h
 
-551.1
+pour les communes comptant jusqu'à 1000 habitants: 0,60 franc,
+pour les communes comptant entre 1001 et 2000 habitants: 1 franc,
+pour les communes comptant entre 2001 et 4000 habitants: 2,30 francs,
 pour les communes comptant entre 4001 et 10'000 habitants: 4 francs,
 pour les communes comptant plus de 10'000 habitants: 5 francs,
 pour la Ville de Thoune: 7,80 francs,
@@ -3036,9 +3033,17 @@ pour la Ville de Berne: 17,30 francs.
 
 Berne, le 27 mars 2018
 
+3)
+
+RSB 871.11
+
 Au nom du Grand Conseil,
 la présidente: Zybach
 le secrétaire général: Trees
+
+59
+
+551.1
 
 Extrait du procès-verbal du Conseil-exécutif du 6 mars 2019
 Le Conseil-exécutif, après récapitulation des procès-verbaux de la votation populaire du 10 février 2019, constate:
@@ -3047,10 +3052,9 @@ Certifié exact
 Le chancelier: Auer
 ACE n° 1272 du 20 novembre 2019:
 1. La loi du 10 février 2019 sur la police entre en vigueur le 1er janvier 2020.
-2. Les articles 54 à 57, 83, alinéa 1, lettre h, 84, alinéa 4 et 118 à 120 ne seront
-applicables qu'à partir d'une date ultérieure qui sera arrêtée par le Conseil-exécutif.1)
+2. Les articles 54 à 57, 83, alinéa 1, lettre h, 84, alinéa 4 et 118 à 120 ne seront applicables qu'à partir d'une date ultérieure qui sera arrêtée par le Conseilexécutif.1)
 3. L'article 35a de la loi du 8 juin 1997 sur la police reste applicable jusqu'à une
-date ultérieure qui sera arrêtée par le Conseil-exécutif. 2)
+date ultérieure qui sera arrêtée par le Conseil-exécutif.2)
 
 1)
 2)
@@ -3092,6 +3096,7 @@ Décision
 24.02.2021
 24.02.2021
 24.02.2021
+15.06.2022
 
 Entrée en vigueur
 01.01.2020
@@ -3122,6 +3127,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
 
 Elément
 
@@ -3157,8 +3163,10 @@ Art. 163 al. 1
 Art. 163 al. 2
 Art. 169 al. 4
 Art. 176 al. 3
+Art. 138 al. 1
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -3215,6 +3223,7 @@ modifié
 21-020
 21-020
 21-020
+22-098
 
 61
 
@@ -3248,6 +3257,7 @@ Art. 59 al. 2
 Art. 60 al. 2
 Art. 60 al. 3
 Art. 125 al. 2
+Art. 138 al. 1
 Art. 152 al. 3
 Art. 163 al. 1
 Art. 163 al. 2
@@ -3277,6 +3287,7 @@ Art. 176 al. 3
 24.02.2021
 24.02.2021
 24.02.2021
+15.06.2022
 24.02.2021
 24.02.2021
 24.02.2021
@@ -3307,6 +3318,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
 01.04.2021
 01.04.2021
 01.04.2021
@@ -3318,6 +3330,7 @@ Modification
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -3369,6 +3382,7 @@ modifié
 21-020
 21-020
 21-020
+22-098
 21-020
 21-020
 21-020
