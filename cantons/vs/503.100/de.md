@@ -3,25 +3,29 @@ jurisdiction: "VS"
 number: "503.100"
 title: "Verordnung über die Aufsicht des Schiesswesens, die Schiessanlagen und die zuständigen Behörden, die für die Anordnung der disziplinarischen Sanktionen zuständig sind"
 lang: "de"
-version: "1999-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/503.100/versions/2646/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/503.100/versions/3288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19056"
 format: "lexwork"
 ---
 
 503.100
 
-Verordnung<br>über die Aufsicht des Schiesswesens, die Schiessanlagen und die zuständigen Behörden, die für die Anordnung der disziplinarischen Sanktionen zuständig sind
+Verordnung<br>über die Aufsicht des Schiesswesens, die Schiessanlagen und die zuständigen Behörden, die für die Anordnung der disziplinarischen Sanktionen zuständig sind \*
 
-vom 25.11.1998 (Stand 01.01.1999)
+(VASDS)
+
+vom 25.11.1998 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
 
-eingesehen den Artikel 6 Absatz 2 des Ausführungsgesetzes zum Bundesgesetz über die Armee und die Militärverwaltung vom 11. Februar 1998 (AMG);
+eingesehen Artikel 23 der Verordnung über die Schiessanlagen für das Schiesswesen ausser Dienst (Schiessanlagen-Verordnung) vom 15. November 2004;
 
-auf Antrag des Departements für Sicherheit und Institutionen,
+eingesehen Artikel 6 Absatz 2 des Ausführungsgesetzes zum Bundesgesetz über die Armee und die Militärverwaltung vom 11. Februar 1998 (AGMG);
+
+auf Antrag des für die Sicherheit zuständigen Departements, \*
 
 verordnet:
 
@@ -33,16 +37,16 @@ verordnet:
 
 - a) die Bestimmungen des Bundesrechtes über das Schiesswesen und die Schiessanlagen zu verdeutlichen und zu ergänzen;
 - b) die Grundsätze und die Anforderungen betreffend die Aufsicht des Schiesswesens und die Sicherheitsmassnahmen festzulegen;
-- c) die für die Anordnung der disziplinarischen Sanktionen aufgrund des Militärstrafgesetzes und der Verordnung des Bundesrates über das militärische Kontrollwesen zuständigen Behörden zu bezeichnen.
+- c) \* die für die Anordnung der disziplinarischen Sanktionen aufgrund des Militärstrafgesetzes und der Bundesverordnung über die Militärdienstpflicht zuständigen Behörden zu bezeichnen.
 
 ###### Art. 2 Geltungsbereich
 
 <sup>1</sup> Die vorliegende Verordnung kommt zur Anwendung:
 
 - a) bei Bundesübungen, freiwilligen Schiessübungen, Schiesskursen und Combatschiessen, welche ausser Dienst mit Ordonnanzwaffen und Ordonnanzmunition durchgeführt werden;
-- b) bei Schiessen, bei denen keinerlei Ordonnanzmunition verschossen wird (namentlich Kleinkaliber, Druckluft, Vorderlader, Armbrust und Trapschiessen).
+- b) \* bei Schiessen, bei denen keinerlei Ordonnanzmunition verschossen wird namentlich Kleinkaliber-, Druckluft-, Vorderlader-, Bogen-, Armbrust-, Jagdschiessen, Dynamic-Shooting, Paintball, Airsoft und Trapschiessen (nachstehend: Sportschiessen).
 
-<sup>2</sup> Die Schiessen mit Jagdwaffen ausserhalb der Jagdsaison sowie die Jagdschiessanlagen fallen nicht unter diese Verordnung; sie unterliegen der spezifischen Gesetzgebung.
+<sup>2</sup> Das Schiessen mit Jagdwaffen für die Jagdpraxis fällt nicht unter diese Verordnung; es untersteht der Spezialgesetzgebung. \*
 
 <sup>3</sup> Sie ist auf Entscheide der kantonalen Militärbehörden im Bereich der disziplinarischen Sanktionen anwendbar.
 
@@ -50,7 +54,7 @@ verordnet:
 
 <sup>1</sup> Bei fehlenden anwendbaren gesetzlichen Bestimmungen handelt die Behörde im Sinne der Regeln, die sie als Gesetzgeber erlassen würde.
 
-<sup>2</sup> Sie orientiert sich an Lösungen der geltenden Rechtsprechung, an den Grundsätzen der vorliegenden Verordnung, an der Gesetzgebung und den Weisungen des Bundes sowie an den Vorschriften und Regeln des Schweizerischen Schützenvereins und den Vorschriften und Weisungen der Unfallversicherung Schweizerischer Schützenvereine.
+<sup>2</sup> Sie orientiert sich an Lösungen der geltenden Rechtsprechung, an den Grundsätzen der vorliegenden Verordnung, an der Gesetzgebung und den Weisungen des Bundes sowie an den Vorschriften und Regeln des Schweizerischen Schiesssportverbandes und den Vorschriften und Weisungen der Unfallversicherung Schweizerischer Schützenvereine. \*
 
 <sup>3</sup> Die behördlichen Interventionen müssen im öffentlichen Interesse und nach dem Grundsatz der Verhältnismässigkeit erfolgen.
 
@@ -72,9 +76,11 @@ verordnet:
 
 - a) die eidgenössischen Schiessoffiziere;
 - b) die Präsidenten und Mitglieder der kantonalen Schiesskommissionen;
-- c) die militärischen Sektionschefs;
+- c) \* das Kreiskommando;
 - d) die Kantonspolizei;
-- e) die Mitarbeit der Gemeindebehörden.
+- e) \* die Gemeindebehörden;
+- f) \* die für die Jagd zuständige kantonale Dienststelle;
+- g) \* kantonale Experten für Sportschiessanlagen.
 
 <sup>3</sup> Das Departement nimmt sämtliche Befugnisse wahr, welche ihm mit der vorliegenden Verordnung erteilt werden und die nicht ausdrücklich einer anderen Behörde übertragen sind.
 
@@ -102,9 +108,25 @@ verordnet:
 
 ###### Art. 9 Ernennung und Entschädigungen
 
-<sup>1</sup> Der Präsident und die Mitglieder der kantonalen Schiesskommissionen werden vom Departement für die Dauer von vier Jahren ernannt.
+<sup>1</sup> Der Präsident und die Mitglieder der kantonalen Schiesskommissionen werden vom Departement für die Dauer von 4 Jahren ernannt.
 
 <sup>2</sup> Der Präsident und die Mitglieder der kantonalen Kommissionen werden vom Bund entschädigt.
+
+## 2.3a Kantonaler Experte für Sportschiessanlagen \*
+
+###### Art. 9a \* Kantonaler Experte
+
+<sup>1</sup> Das Departement ernennt für jede Sprachregion einen kantonalen Experten für Sportschiessanlagen für die Dauer von 4 Jahren.
+
+<sup>2</sup> Der kantonale Experte für Sportschiessanlagen untersteht der Aufsicht des Departements.
+
+<sup>3</sup> Seine Aufgaben entsprechen den in der Bundesverordnung des VBS über die Eidgenössischen Schiessoffiziere und die kantonalen Schiesskommissionen festgelegten Aufgaben des eidgenössischen Schiessoffiziers, bezogen auf Sportschiessanlagen.
+
+###### Art. 9b \* Vergütung
+
+<sup>1</sup> Die für die eidgenössischen Schiessoffiziere geltenden Tarife gemäss Anhang 2 der Bundesverordnung des VBS über die eidgenössischen Schiessoffiziere und die kantonalen Schiesskommissionen gelten auch für die Vergütung der kantonalen Experten für Sportschiessanlagen.
+
+<sup>2</sup> Die kantonalen Experten für Sportschiessanlagen führen eine Buchhaltung mit den Belegen und Quittungen im Original und stellen sie dem Departement bis 31. Januar des folgenden Jahres zur Kenntnisnahme zu.
 
 ## 2.4 Schiessanlagen
 
@@ -120,17 +142,17 @@ verordnet:
 
 <sup>2</sup> Der Staatsrat ist zuständig für die Zuweisung von Schiessanlagen.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes über die Gemeindeordnung.
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes. \*
 
-###### Art. 12 Anlagen für sonstige Schiesstätigkeit
+###### Art. 12 Sportschiessanlagen \*
 
-<sup>1</sup> Die Genehmigung und die Kontrolle von Anlagen für sonstige Schiesstätigkeit liegt in der Zuständigkeit des Departements.
+<sup>1</sup> Die Genehmigung und Kontrolle von Sportschiessanlagen liegt in der Zuständigkeit des Departements. \*
 
-<sup>2</sup> Wenn immer möglich, müssen diese Anlagen denjenigen entsprechen, auf denen mit Ordonnanzmunition geschossen wird.
+<sup>2</sup> Wenn immer möglich, müssen diese Anlagen denjenigen entsprechen, auf denen mit Ordonnanzmunition geschossen wird. Vorbehalten bleiben die von den nationalen Verbänden und Dachverbänden herausgegebenen technischen Normen, die für jede Schiesstätigkeit gelten. \*
 
-<sup>3</sup> Das Departement kann die Meinung des eidgenössischen Schiessoffiziers, als Experte, einholen.
+<sup>3</sup> Das Departement kann die Meinung des kantonalen Experten für Sportschiessanlagen einholen. \*
 
-<sup>4</sup> Die vom eidgenössischen Schiessplatzexperten geprüften Vorschriften sowie die Weisungen der Unfallversicherung Schweizerischer Schützenvereine sind für die Begutachtung solcher Schiessanlagen anwendbar.
+<sup>4</sup> Der kantonale Experte für Sportschiessanlagen prüft die Schiessanlagen insbesondere gemäss der Bundesverordnung über die Schiessanlagen für das Schiesswesen ausser Dienst, den Vorschriften und Richtlinien der Unfallversicherung der Schweizerischen Schützenvereine und denjenigen der nationalen Verbände und Dachverbände. \*
 
 ###### Art. 13 Enteignungsrecht
 
@@ -152,9 +174,9 @@ verordnet:
 
 <sup>1</sup> Die Sperrung, teilweise Sperrung oder Aufhebung einer Schiessanlage wird vom Departement verfügt. Die Sperrung kann entweder auf Antrag der Eigentümer oder zwangsweise, wenn die gesetzlichen Bedingungen nicht mehr erfüllt werden, erfolgen.
 
-<sup>2</sup> Der eidgenössische Schiessoffizier kann aus sicherheitstechnischen Gründen die provisorische Sperrung einer Schiessanlage bis zum Entscheid des Departements anordnen.
+<sup>2</sup> Der eidgenössische Schiessoffizier oder der kantonale Experte für Sportschiessanlagen kann aus sicherheitstechnischen Gründen die provisorische Sperrung einer Schiessanlage bis zum Entscheid des Departements anordnen. \*
 
-<sup>3</sup> Schiessanlagen, die den gesetzlichen Anforderungen genügen oder bei denen der vorschriftsgemässe Zustand erstellt werden kann, dürfen erst aufgehoben werden, wenn betriebsbereite Ersatzanlagen vorhanden sind.
+<sup>3</sup> Schiessanlagen für Bundesübungen, die den gesetzlichen Anforderungen genügen oder bei denen der vorschriftsgemässe Zustand erstellt werden kann, dürfen erst aufgehoben werden, wenn betriebsbereite Ersatzanlagen vorhanden sind. \*
 
 ## 2.5 Schiessvereine
 
@@ -170,7 +192,7 @@ verordnet:
 - d) mit mindestens 15 Mitgliedern, Pistolensektionen mit mindestens acht Mitgliedern, an Bundesübungen teilnehmen; das Departement kann nur aus zwingenden Gründen Ausnahmen bezüglich Mindestanzahl von Mitgliedern bewilligen;
 - e) Schiesspflichtige an den Bundesübungen teilnehmen lassen;
 - f) einem Landesschützenverband angehören, der vom zuständigen eidgenössischen Departement anerkannt ist;
-- g) über eine Haftpflichtversicherung für Schäden aus Schiessübungen verfügen, deren Höhe in den allgemeinen Bedingungen der Unfallversicherung der Schweizerischen Schützenvereine festgelegt ist;
+- g) \* über eine Haftpflichtversicherung für Schäden aus Schiessübungen verfügen, deren Höhe in den allgemeinen Bedingungen der Unfallversicherung der Schweizerischen Schützenvereine festgelegt ist;
 - h) eine Schiessanlage zur Durchführung der ausserdienstlichen Schiessübungen zur Verfügung haben.
 
 <sup>3</sup> Sie unterstehen den Bestimmungen des Bundesrechts und der vorliegenden Verordnung sowie sämtlichen vom Departement erlassenen Weisungen, Vorschriften und dienstlichen Verfügungen.
@@ -179,7 +201,7 @@ verordnet:
 
 ###### Art. 17 Statuten
 
-<sup>1</sup> Die Muster-Statuten für Schiessvereine des Schweizerischen Schützenverbandes enthalten die wichtigsten Aufgaben der Schiessvereine und ihrer Mitglieder. Sie dienen als Wegleitung für die Aufstellung der Vereinsstatuten.
+<sup>1</sup> Die Muster-Statuten für Schiessvereine des Schweizerischen Schiesssportverbandes enthalten die wichtigsten Aufgaben der Schiessvereine und ihrer Mitglieder. Sie dienen als Wegleitung für die Aufstellung der Vereinsstatuten. \*
 
 <sup>2</sup> Die Statuten und deren Änderungen bedürfen der Genehmigung durch das Departement.
 
@@ -211,7 +233,7 @@ verordnet:
 
 <sup>1</sup> Die anerkannten Schiessvereine sind dafür verantwortlich, dass die Vorschriften über die Leitung und das Kommando der Schiessübungen strikte befolgt werden und dass sämtliche Massnahmen zur Unfallverhütung, zur Verringerung allfälliger Folgen und zur Sicherheit der Schützen, der Schreiber und des Publikums getroffen werden.
 
-<sup>2</sup> Die anerkannten Schiessvereine sind gehalten, die vom Schweizerischen Schützenverein erlassenen Regeln und die Vorschriften der Unfallversicherung der Schweizerischen Schützenvereine zu beachten.
+<sup>2</sup> Die anerkannten Schiessvereine sind gehalten, die vom Schweizerischen Schiesssportverband erlassenen Regeln, die Vorschriften der Unfallversicherung der Schweizerischen Schützenvereine sowie diejenigen ihrer jeweiligen Verbände und Dachverbände zu beachten. \*
 
 ###### Art. 22 Pflichten der Gemeinden
 
@@ -239,11 +261,11 @@ verordnet:
 
 <sup>1</sup> Die Vorschriften über die Aufsicht des Schiesswesens und die Sicherheitsmassnahmen gelten ebenfalls für die Schiesssportvereine.
 
-<sup>2</sup> Zur Deckung von Schäden, die bei Schiessübungen entstehen, schliessen die Schiesssportvereine eine Haftpflichtversicherung ab, deren Versicherungsbetrag dem in den allgemeinen Versicherungsbedingungen der Unfallversicherung Schweizerischer Schützenvereine vorgesehenen Betrag entsprechen muss.
+<sup>2</sup> Zur Deckung von Schäden, die bei Schiessübungen entstehen, schliessen die Schiesssportvereine eine Haftpflichtversicherung ab, deren Versicherungsbetrag dem in den allgemeinen Versicherungsbedingungen der Unfallversicherung Schweizerischer Schützenvereine vorgesehenen Betrag entsprechen muss. \*
 
 <sup>3</sup> Ein Exemplar der Versicherungspolice, mit folgender Klausel, muss beim Departement hinterlegt werden: "Der Versicherer unterrichtet das Departement über das Aussetzen oder das Aufhören der Versicherung frühestens am Tag, an dem die vertragsgemässe Versicherungsdeckung endet. Veranlasst der Versicherer das Aussetzen oder Aufhören der Versicherung, so hat er dem Versicherungsnehmer die bevorstehende Meldung und deren Folgen anzukündigen."
 
-<sup>4</sup> Schiessübungen auf allen Anlagen für sonstige Schiesstätigkeit können nur mit einer Bewilligung des Departements durchgeführt werden. Das Departement wird vorgängig auf Kosten des veranstaltenden Vereins die Meinung des eidgenössischen Schiessoffiziers über die Sicherheit einholen.
+<sup>4</sup> Schiessübungen auf allen Sportschiessanlagen können nur mit einer Bewilligung des Departements durchgeführt werden. Das Departement wird vorgängig auf Kosten des veranstaltenden Vereins die Meinung des kantonalen Experten für Sportschiessanlagen über die Sicherheit einholen. \*
 
 <sup>5</sup> Die Veranstaltung solcher Schiessübungen bei Volksfesten und öffentlichen Anlässen in Privatständen sind jedoch verboten, einzig Schiessübungen mit Druckluftgewehren sind gestattet.
 
@@ -261,25 +283,25 @@ verordnet:
 
 # 3 Zuständige Behörden, die für die Anordnung der disziplinarischen Sanktionen zuständig sind
 
-###### Art. 26 Zuständigkeit des Departements
+###### Art. 26 Zuständigkeit des Kreiskommandanten \*
 
-<sup>1</sup> Das Departement ist die kantonale Militärbehörde, welche für die Anordnung und den Vollzug von Disziplinarstrafen, die das Militärstrafgesetz im Falle von ausserdienstlichen Disziplinarfehlern vorsieht, zuständig ist.
+<sup>1</sup> Der Kreiskommandant ist die kantonale Militärbehörde, die für die Anordnung und den Vollzug von Disziplinarstrafen, die das Militärstrafgesetz und die Bundesverordnung über die Militärdienstpflicht im Falle von ausserdienstlichen Disziplinarfehlern vorsieht, zuständig ist. \*
 
-<sup>2</sup> Der Entscheid des Departements kann Gegenstand eines Rekurses an den Generalsekretär des zuständigen eidgenössischen Departements sein.
+<sup>2</sup> … \*
 
-<sup>3</sup> Gegen Entscheide über Disziplinarbeschwerden, die auf Arrest lauten, kann vom Bestraften schriftlich Disziplinargerichtsbeschwerde an den Ausschuss des zuständigen Militärappellationsgerichts erhoben werden.
+<sup>3</sup> … \*
 
-###### Art. 27 Zuständigkeit des Kreiskommandanten
+###### Art. 27 Zuständigkeit des Departements \*
 
-<sup>1</sup> Der Kreiskommandant ist die kantonale Militärbehörde, welche für die Anordnung und den Vollzug von Sanktionen im Falle von Übertretungen im Sinne der Verordnung des Bundesrates über das militärische Kontrollwesen zuständig ist.
+<sup>1</sup> Gegen Entscheide des Kreiskommandanten ist das Departement die zuständige Beschwerdeinstanz. \*
 
-<sup>2</sup> Der Entscheid des Kreiskommandanten kann Gegenstand eines Rekurses an das Departement sein.
+<sup>2</sup> Gegen Entscheide über Disziplinarbeschwerden, die auf Arrest oder Busse mit einem Betrag von 300 Franken oder mehr lauten, kann der Bestrafte Disziplinargerichtsbeschwerde an den Ausschuss des zuständigen Militärappellationsgerichts erheben. \*
 
-<sup>3</sup> Gegen Entscheide über Disziplinarbeschwerden, die auf Arrest lauten, kann vom Bestraften schriftlich Disziplinargerichtsbeschwerde an den Ausschuss des zuständigen Militärappellationsgerichts erhoben werden.
+<sup>3</sup> … \*
 
 ###### Art. 28 Verfahren
 
-<sup>1</sup> Das Verfahren und die Rechtsmittel sind durch das Militärstrafgesetz und die Verordnung des Bundesrates über das militärische Kontrollwesen geregelt.
+<sup>1</sup> Das Verfahren und die Rechtsmittel sind durch das Militärstrafgesetz geregelt. \*
 
 # 4 Schlussbestimmungen
 
@@ -306,9 +328,79 @@ CSW RO/AGS 1998 f 261 | d 287
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 25.11.1998 | 01.01.1999 | Erlass | Erstfassung | RO/AGS 1998 f 261 \| d 287 |
+| 25.01.2023 | 01.01.2023 | Erlasstitel | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Ingress | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 1 Abs. 1, c) | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 2 Abs. 2 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 3 Abs. 2 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 5 Abs. 2, c) | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 5 Abs. 2, e) | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 5 Abs. 2, f) | eingefügt | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 5 Abs. 2, g) | eingefügt | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Titel 2.3a | eingefügt | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 9a | eingefügt | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 9b | eingefügt | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 11 Abs. 3 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 | Titel geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 Abs. 1 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 Abs. 2 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 Abs. 3 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 12 Abs. 4 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 15 Abs. 2 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 15 Abs. 3 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 16 Abs. 2, g) | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 17 Abs. 1 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 21 Abs. 2 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 23 Abs. 2 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 23 Abs. 4 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 26 | Titel geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 26 Abs. 1 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 26 Abs. 2 | aufgehoben | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 26 Abs. 3 | aufgehoben | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 27 | Titel geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 27 Abs. 1 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 27 Abs. 2 | geändert | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 27 Abs. 3 | aufgehoben | RO/AGS 2023-009 |
+| 25.01.2023 | 01.01.2023 | Art. 28 Abs. 1 | geändert | RO/AGS 2023-009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 25.11.1998 | 01.01.1999 | Erstfassung | RO/AGS 1998 f 261 \| d 287 |
+| Erlasstitel | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Ingress | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 1 Abs. 1, c) | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 2 Abs. 1, b) | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 2 Abs. 2 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 3 Abs. 2 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 5 Abs. 2, c) | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 5 Abs. 2, e) | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 5 Abs. 2, f) | 25.01.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-009 |
+| Art. 5 Abs. 2, g) | 25.01.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-009 |
+| Titel 2.3a | 25.01.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-009 |
+| Art. 9a | 25.01.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-009 |
+| Art. 9b | 25.01.2023 | 01.01.2023 | eingefügt | RO/AGS 2023-009 |
+| Art. 11 Abs. 3 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 12 | 25.01.2023 | 01.01.2023 | Titel geändert | RO/AGS 2023-009 |
+| Art. 12 Abs. 1 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 12 Abs. 2 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 12 Abs. 3 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 12 Abs. 4 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 15 Abs. 2 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 15 Abs. 3 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 16 Abs. 2, g) | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 17 Abs. 1 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 21 Abs. 2 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 23 Abs. 2 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 23 Abs. 4 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 26 | 25.01.2023 | 01.01.2023 | Titel geändert | RO/AGS 2023-009 |
+| Art. 26 Abs. 1 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 26 Abs. 2 | 25.01.2023 | 01.01.2023 | aufgehoben | RO/AGS 2023-009 |
+| Art. 26 Abs. 3 | 25.01.2023 | 01.01.2023 | aufgehoben | RO/AGS 2023-009 |
+| Art. 27 | 25.01.2023 | 01.01.2023 | Titel geändert | RO/AGS 2023-009 |
+| Art. 27 Abs. 1 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 27 Abs. 2 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
+| Art. 27 Abs. 3 | 25.01.2023 | 01.01.2023 | aufgehoben | RO/AGS 2023-009 |
+| Art. 28 Abs. 1 | 25.01.2023 | 01.01.2023 | geändert | RO/AGS 2023-009 |
