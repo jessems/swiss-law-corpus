@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185746/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ zerischen und ausländischen Bildungs- und Forschungseinrichtungen.
 und Wissenschaftern sowie von Studierenden.
 3 Der Regierungsrat kann über die Zusammenarbeit im Hochschulbereich und über Hochschulbeiträge interkantonale Vereinbarungen
 abschliessen.
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 1
 
@@ -142,7 +142,7 @@ Personal.
 2 Der Universitätsrat kann weitere Kategorien von Angehörigen des
 Universitätspersonals bilden oder diese wieder aufheben.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 3
 
@@ -222,7 +222,7 @@ am Gewinn zu beteiligen.
 3 Erzielt das Universitätspersonal aus der Nutzung von urheberrechtlich geschützten Werken, die es in Ausübung seiner dienstlichen
 Tätigkeit geschaffen hat, einen erheblichen Gewinn, kann es verpflichtet werden, die Universität angemessen daran zu beteiligen.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 5
 
@@ -299,7 +299,7 @@ den gleichen Bedingungen zuzulassen wie zürcherische Studierende.
 § 15. 1 Der Universitätsrat legt die Normalstudiendauer fest und Studiendauer
 kann die Dauer des Studiums und der einzelnen Studienabschnitte beschränken. Für besondere Fälle sind Fristverlängerungen vorzusehen.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 7
 
@@ -380,7 +380,7 @@ selbst.
 3 Die Institutsordnung legt die Bereiche fest, in welchen das Institut
 in eigenem Namen Rechte und Pflichten gegenüber Dritten begründen kann.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 9
 
@@ -406,7 +406,9 @@ Kantonsrat
 Staatsleistungen,
 2.15 Genehmigung des Rechenschaftsberichts,
 3. Genehmigung der Vereinbarungen über Hochschulbeiträge und
-weiterer Konkordate.
+weiterer Konkordate,
+4.36 Genehmigung der Wahl der Präsidentin oder des Präsidenten und
+der einzelnen Mitglieder des Universitätsrates.
 
 Regierungsrat
 
@@ -416,12 +418,12 @@ die Universität.
 1. Verabschiedung des Globalbudgets sowie Antragstellung zu den
 weiteren Staatsleistungen,
 2.15 Verabschiedung des Rechenschaftsberichts,
-3. Abschluss der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
-3 Er ist in eigener Kompetenz zuständig für:23
+3. Abschluss der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate,
+4.36 Wahl der Präsidentin oder des Präsidenten und der weiteren Mitglieder des Universitätsrates sowie Festlegung der Entschädigung.
+3 Er ist in eigener Kompetenz zuständig für:37
 1. Erlass der Verordnung über die Zusammenarbeit im Gesundheitsbereich,
 2. Genehmigung der Personalverordnung und des Finanzreglements,
-3. Wahl des Universitätsrates,
-4. Anordnung von Zulassungsbeschränkungen.
+3. Anordnung von Zulassungsbeschränkungen.
 § 27.12
 
 10
@@ -464,7 +466,7 @@ Finanzreglements,
 3 Für die Antragstellung gilt das Organisationsrecht des Regierungsrates.
 4 Der Universitätsrat übt die unmittelbare Aufsicht über die Universität aus.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 11
 
@@ -538,7 +540,7 @@ die Präsidentin oder der Präsident der Gleichstellungskommission mit
 beratender Stimme teil. Die Erweiterte Universitätsleitung kann weitere Personen als ständige Teilnehmerinnen und Teilnehmer mit beratender Stimme zu ihren Sitzungen einladen.33
 3 Die Erweiterte Universitätsleitung ist das oberste Organ im akademischen Bereich.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 13
 
@@ -630,7 +632,7 @@ tutsordnung zuhanden der Universitätsleitung.
 2 Die Institutsordnung regelt die Organisation des Instituts, die Zusammensetzung der Institutsversammlung sowie die Vertretung der
 Stände.33
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 15
 
@@ -724,7 +726,7 @@ versität oder in ihrem Auftrag Dritte für Universitätsangehörige erbrin- kul
 sportliche
 gen, kann die Universitätsleitung angemessene Gebühren festsetzen. Einrichtungen
 2 Die Gebühren dürfen die anrechenbaren Nettokosten nicht übersteigen.
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 17
 
@@ -811,7 +813,7 @@ LS 170.4.
 7 LS 415.24.
 2
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 19
 
@@ -882,7 +884,11 @@ Kraft seit 1. April 2020.
 34 Aufgehoben durch G vom 2. September 2019 (OS 75, 122; ABl 2018-06-15).
 In Kraft seit 1. April 2020.
 35 Nummerierung gemäss G vom 2. September 2019 (OS 75, 122; ABl 2018-0615). In Kraft seit 1. April 2020.
+36 Eingefügt durch G vom 13. Juni 2022 (OS 77, 547; ABl 2021-09-24). In Kraft
+seit 1. Januar 2023.
+37 Fassung gemäss G vom 13. Juni 2022 (OS 77, 547; ABl 2021-09-24). In Kraft
+seit 1. Januar 2023.
 
-1. 4. 20 - 108
+1. 1. 23 - 119
 
 21
