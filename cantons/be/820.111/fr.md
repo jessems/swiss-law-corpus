@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200868/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -15,19 +15,17 @@ format: "pdf"
 
 Ordonnance
 relative à l'étude d'impact sur l'environnement (OCEIE)
-du 14.10.2009 (état au 01.04.2021)
+du 14.10.2009 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 36 de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (LPE)1) et l’ordonnance fédérale du 19 octobre 1988 relative à l’étude
 de l’impact sur l’environnement (OEIE)2),
 sur proposition de la Direction des travaux publics, des transports et de l’énergie,
 arrête:
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance règle la réalisation de l’étude d’impact sur l’environnement (EIE).
-Art. 2
-Requérants
+Art. 2 Requérants
 1
 Sont considérés comme requérants, au sens des articles 7 ss OEIE,
 a
@@ -38,8 +36,7 @@ le maître de l’ouvrage, s’il est procédé à une étude d’impact sur l�
 l’autorité qui le prépare, s’il s’agit d’un projet cantonal ou communal;
 les initiateurs, qui désignent une représentation commune tant que l’organisme responsable n’a pas été constitué, s’il s’agit d’améliorations foncières.
 
-Art. 3
-Services spécialisés compétents
+Art. 3 Services spécialisés compétents
 1
 L’Office de l’environnement et de l’énergie (OEE) est le service cantonal spécialisé de la protection de l’environnement au sens de l’article 12, alinéa1
 OEIE. Il est notamment compétent pour *
@@ -77,30 +74,22 @@ L’autorité directrice consulte l’OEE avant de fixer le déroulement de la p
 
 L’évaluation d’un domaine sectoriel devant être traité dans l’EIE est du ressort
 du service spécialisé chargé d’exécuter les prescriptions en matière de protection de l’environnement dans ce domaine.
-Art. 4
-Procédure décisive
+Art. 4 Procédure décisive
 1
 La procédure décisive pour la réalisation d’une étude d’impact sur l’environnement en cas de construction ou de modification d’installations soumises à
 EIE est fixée dans l’annexe 1. *
 2
 
 La procédure d’examen préalable et d’approbation du plan de quartier est réputée procédure décisive lorsqu’elle permet de réaliser une EIE exhaustive.
-Art. 5
-Consultation du rapport d’impact et de la décision
+Art. 5 Consultation du rapport d’impact et de la décision
 1
-La publication au sens de l’article 15, alinéa 3, et de l’article 20, alinéa1 OEIE
-est assurée dans la Feuille officielle cantonale et dans la feuille officielle
-d’avis. *
+La publication au sens de l’article 15, alinéa 3 et de l’article 20, alinéa 1 OEIE
+est assurée dans la Feuille officielle cantonale et dans l'organe de publication
+officiel de la commune. *
 2
 
 La publication au sens de l’article 15 OEIE est assurée dans les meilleurs délais, au plus tard lorsque le projet est publié dans le cadre de la procédure décisive.
-
-3
-
-820.111
-
-Art. 6
-Participation de l’OFEV dans la procédure cantonale
+Art. 6 Participation de l’OFEV dans la procédure cantonale
 1
 Lorsque l’OFEV doit être consulté en vertu de l’annexe à l’OEIE, l’OEE lui
 communique la prise de position relative à l’enquête préliminaire et au cahier
@@ -108,53 +97,51 @@ des charges, ainsi que l’évaluation globale. Il recueille l’avis de l’OFE
 tient compte dans la version finale des documents de l’étude. *
 2
 
-Lorsque l’OFEV doit être consulté en vertu de l’article 6, alinéa 2 de la loi fédérale du 4 octobre 1991 sur les forêts (loi sur les forêts, LFo) 1), l’Office des forêts et des dangers naturels (OFDN) organise la consultation et en transmet le
+Lorsque l’OFEV doit être consulté en vertu de l’article 6, alinéa 2 de la loi fédérale du 4 octobre 1991 sur les forêts (loi sur les forêts, LFo) 3), l’Office des forêts et des dangers naturels (OFDN) organise la consultation et en transmet le
 résultat à l’OEE. *
-Art. 7
-Coordination avec les décisions de subvention
+3)
+
+RS 921.0
+
+3
+
+820.111
+
+Art. 7 Coordination avec les décisions de subvention
 1
 L’autorité directrice recueille l’avis de l’autorité fédérale compétente en matière de subventions au sens de l’article 22, alinéa 1 OEIE, par l’intermédiaire
 de l’autorité cantonale compétente en matière de subventions.
 2
 
 L’OEE communique directement à l’OFEV les résultats de son évaluation globale. *
-Art. 8
-Délais de traitement
+Art. 8 Délais de traitement
 1
 Les délais de traitement sont fixés par l’article 2 de la loi de coordination du
-21 mars 1994 (LCoord)2).
-Art. 9
-Abrogation d’un acte législatif
+21 mars 1994 (LCoord)4).
+Art. 9 Abrogation d’un acte législatif
 1
 L’ordonnance du 16 mai 1990 relative à l’étude d’impact sur l’environnement
 (OCEIE, RSB 820.111) est abrogée.
-Art. 10
-Entrée en vigueur
+Art. 10 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
 Berne, le 14 octobre 2009
 
-1)
-2)
-
-RS 921.0
-RSB 724.1
-
 Au nom du Conseil-exécutif,
 le président: Käser
 le chancelier: Nuspliger
 
-820.111
-
-4
-
 Approuvée par le Département fédéral de l’environnement, des transports, de
 l’énergie et de la communication (DETEC) le 14 décembre 2009 (ROB 10–14).
 
-5
+4)
+
+RSB 724.1
 
 820.111
+
+4
 
 Tableau des modifications par date de décision
 Décision
@@ -171,6 +158,7 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+19.10.2022
 
 Entrée en vigueur
 01.01.2010
@@ -186,6 +174,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
 
 Elément
 
@@ -206,6 +195,7 @@ Art. 6 al. 1
 Art. 6 al. 2
 Art. 7 al. 2
 Annexe 1
+Art. 5 al. 1
 
 première version
 modifié
@@ -220,6 +210,7 @@ modifié
 modifié
 modifié
 Contenu modifié
+modifié
 
 09-117
 10-68
@@ -234,10 +225,11 @@ Contenu modifié
 21-016
 21-016
 21-016
+22-088
+
+5
 
 820.111
-
-6
 
 Tableau des modifications par disposition
 Elément
@@ -248,6 +240,7 @@ Texte législatif
 Art. 3 al. 1
 Art. 3 al. 2
 Art. 4 al. 1
+Art. 5 al. 1
 Art. 5 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
@@ -263,6 +256,7 @@ Annexe 1
 17.02.2021
 05.02.2020
 25.08.2010
+19.10.2022
 17.02.2021
 23.10.2019
 17.02.2021
@@ -278,6 +272,7 @@ Entrée en vigueur
 01.04.2021
 01.08.2020
 01.11.2010
+01.01.2023
 01.04.2021
 01.01.2020
 01.04.2021
@@ -300,6 +295,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -310,6 +306,7 @@ Contenu modifié
 21-016
 20-031
 10-68
+22-088
 21-016
 19-069
 21-016

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200868/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -15,19 +15,18 @@ format: "pdf"
 
 Verordnung
 über die Umweltverträglichkeitsprüfung (KUVPV)
-vom 14.10.2009 (Stand 01.04.2021)
+vom 14.10.2009 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)1) sowie die Verordnung des Bundesrates vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV) 2),
+gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den
+Umweltschutz (Umweltschutzgesetz, USG)1) sowie die Verordnung des Bundesrates vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)2),
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Verordnung regelt die Durchführung der Umweltverträglichkeitsprüfung
 (UVP).
-Art. 2
-Gesuchstellerinnen oder Gesuchsteller
+Art. 2 Gesuchstellerinnen oder Gesuchsteller
 1
 Als Gesuchstellerinnen oder Gesuchsteller im Sinn von Artikel 7 ff. UVPV gelten
 a
@@ -41,17 +40,15 @@ das Projekt vorbereitet,
 bei Meliorationen bis zur Konstituierung des Trägers die Initianten, die zu
 diesem Zweck eine gemeinsame Vertretung bezeichnen.
 
-Art. 3
-Zuständige Fachstellen
+Art. 3 Zuständige Fachstellen
 1
 Das Amt für Umwelt und Energie (AUE) ist die zuständige Umweltschutzfachstelle nach Artikel 12 Absatz 1 UVPV. Es ist insbesondere zuständig für *
 a
 b
-
 1)
 
-die Stellungnahme nach Artikel 8 Absatz 2 UVPV zu Voruntersuchung und
-Pflichtenheft,
+die Stellungnahme nach Artikel 8 Absatz 2 UVPV zu Voruntersuchung
+und Pflichtenheft,
 die Gesamtbeurteilung der Umweltverträglichkeit nach Artikel 13 Absatz 3
 und 4 UVPV,
 
@@ -80,8 +77,7 @@ Die Leitbehörde hört das AUE an, bevor sie das Verfahrensprogramm erlässt. *
 
 Zur Beurteilung der in der UVP zu behandelnden Teilbereiche sind die Fachstellen zuständig, welche die Vorschriften über den Umweltschutz in diesen
 Teilbereichen vollziehen.
-Art. 4
-Massgebliches Verfahren
+Art. 4 Massgebliches Verfahren
 1
 Das massgebliche Verfahren für die Durchführung der UVP bei der Errichtung
 oder Änderung von UVP-pflichtigen Anlagen wird im Anhang 1 bestimmt. *
@@ -89,28 +85,26 @@ oder Änderung von UVP-pflichtigen Anlagen wird im Anhang 1 bestimmt. *
 
 Die Vorprüfung und Genehmigung der Überbauungsordnung gilt als massgebliches Verfahren, wenn die Überbauungsordnung eine umfassende Prüfung
 der Umweltverträglichkeit ermöglicht.
-Art. 5
-Zugänglichkeit von Bericht und Entscheid
+Art. 5 Zugänglichkeit von Bericht und Entscheid
 1
 Die Publikation nach Artikel 15 Absatz 3 und Artikel 20 Absatz 1 UVPV erfolgt
-im kantonalen Amtsblatt und im amtlichen Anzeiger. *
+im Amtsblatt und im amtlichen Publikationsorgan der Gemeinde. *
 2
 
 Die Publikation nach Artikel 15 UVPV erfolgt so früh wie möglich, spätestens
 zusammen mit der Publikation des Projekts im massgeblichen Verfahren.
-Art. 6
-Mitwirkung des BAFU bei kantonalen Verfahren
+Art. 6 Mitwirkung des BAFU bei kantonalen Verfahren
 1
 Ist das BAFU gestützt auf den Anhang zur UVPV anzuhören, legt ihm das
 AUE die Stellungnahme zu Voruntersuchung und Pflichtenheft sowie die Gesamtbeurteilung vor und bezieht seine Stellungnahme in die Endfassungen
 ein. *
 2
 
-Ist das BAFU gestützt auf Artikel 6 Absatz 2 des Bundesgesetzes vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG) 1) anzuhören, führt das Amt für
+Ist das BAFU gestützt auf Artikel 6 Absatz 2 des Bundesgesetzes vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG) 3) anzuhören, führt das Amt für
 Wald und Naturgefahren (AWN) die Anhörung durch und leitet das Ergebnis an
 das AUE weiter. *
 
-1)
+3)
 
 SR 921.0
 
@@ -118,8 +112,7 @@ SR 921.0
 
 820.111
 
-Art. 7
-Koordination mit Subventionsentscheiden
+Art. 7 Koordination mit Subventionsentscheiden
 1
 Die Leitbehörde holt die Stellungnahme der Subventionsbehörde des Bundes
 nach Artikel 22 Absatz 1 UVPV über die kantonale Subventionsbehörde ein.
@@ -127,18 +120,15 @@ nach Artikel 22 Absatz 1 UVPV über die kantonale Subventionsbehörde ein.
 
 Das AUE gibt dem BAFU direkt Kenntnis von seiner Gesamtbeurteilung. *
 
-Art. 8
-Behandlungsfristen
+Art. 8 Behandlungsfristen
 1
 Für die Behandlungsfristen gilt Artikel 2 des Koordinationsgesetzes vom 21.
-März 1994 (KoG)1).
-Art. 9
-Aufhebung eines Erlasses
+März 1994 (KoG)4).
+Art. 9 Aufhebung eines Erlasses
 1
 Die Verordnung vom 16. Mai 1990 über die Umweltverträglichkeitsprüfung
 (KUVPV) wird aufgehoben (BSG 820.111).
-Art. 10
-Inkrafttreten
+Art. 10 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
@@ -150,7 +140,7 @@ Der Staatsschreiber: Nuspliger
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 14. Dezember 2009 (BAG 10-14).
 
-1)
+4)
 
 BSG 724.1
 
@@ -173,6 +163,7 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+19.10.2022
 
 Inkrafttreten
 01.01.2010
@@ -188,6 +179,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2023
 
 Element
 Erlass
@@ -203,6 +195,7 @@ Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 7 Abs. 2
 Anhang 1
+Art. 5 Abs. 1
 
 Änderung
 Erstfassung
@@ -218,6 +211,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
 
 BAG-Fundstelle
 09-117
@@ -233,6 +227,7 @@ BAG-Fundstelle
 21-016
 21-016
 21-016
+22-088
 
 5
 
@@ -244,6 +239,7 @@ Erlass
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 4 Abs. 1
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
@@ -260,6 +256,7 @@ Beschluss
 17.02.2021
 05.02.2020
 25.08.2010
+19.10.2022
 17.02.2021
 23.10.2019
 17.02.2021
@@ -275,6 +272,7 @@ Inkrafttreten
 01.04.2021
 01.08.2020
 01.11.2010
+01.01.2023
 01.04.2021
 01.01.2020
 01.04.2021
@@ -294,6 +292,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -305,6 +304,7 @@ BAG-Fundstelle
 21-016
 20-031
 10-68
+22-088
 21-016
 19-069
 21-016
