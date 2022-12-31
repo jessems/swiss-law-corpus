@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7117/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und 
 
 (ZDirV)
 
-vom 12.03.2002 (Fassung in Kraft getreten am 01.02.2022)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -197,7 +197,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 - f) den Wasserbau;
 - g) die öffentlichen Sachen des Kantons;
 - g<sup>bis</sup>) die Planung und Lenkung der Mobilität;
-- h) die Strassen;
+- h) die Mobilitätsinfrastrukturen;
 - i) die Strassensignalisation und die Reklamen;
 - j) die Gebäude und das Mobiliar des Staates;
 - k) die Ausführung der Bauprojekte des Staates;
@@ -309,6 +309,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | 31.01.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_009 |
 | 31.01.2022 | Art. 8 | Titel geändert | 01.02.2022 | 2022_009 |
 | 31.01.2022 | Art. 8 Abs. 1 | geändert | 01.02.2022 | 2022_009 |
+| 20.12.2022 | Art. 8 Abs. 1, h) | geändert | 01.01.2023 | 2022_147 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -361,6 +362,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 8 | Titel geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 8 Abs. 1 | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 8 Abs. 1, d) | aufgehoben | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 Abs. 1, h) | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 9 | geändert | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 9 | geändert | 14.12.2010 | 01.01.2011 | 2010_138 |
 | Art. 9 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |

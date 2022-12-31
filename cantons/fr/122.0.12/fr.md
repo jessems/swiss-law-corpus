@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7117/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Cha
 
 (OADir)
 
-du 12.03.2002 (version entrée en vigueur le 01.02.2022)
+du 12.03.2002 (version entrée en vigueur le 01.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -197,7 +197,7 @@ et les autres tâches placées dans sa compétence.
 - f) l'aménagement des cours d'eau;
 - g) le domaine public cantonal;
 - g<sup>bis</sup>) la gestion de la mobilité;
-- h) les routes;
+- h) les infrastructures de mobilité;
 - i) la signalisation routière et les réclames;
 - j) les bâtiments et le mobilier de l'Etat;
 - k) la réalisation des projets de construction de l'Etat;
@@ -309,6 +309,7 @@ et les autres tâches placées dans sa compétence.
 | 31.01.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_009 |
 | 31.01.2022 | Art. 8 | titre modifié | 01.02.2022 | 2022_009 |
 | 31.01.2022 | Art. 8 al. 1 | modifié | 01.02.2022 | 2022_009 |
+| 20.12.2022 | Art. 8 al. 1, h) | modifié | 01.01.2023 | 2022_147 |
 
 # Tableau des modifications – Par article
 
@@ -361,6 +362,7 @@ et les autres tâches placées dans sa compétence.
 | Art. 8 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 8 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 8 al. 1, d) | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 al. 1, h) | modifié | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 9 | modifié | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 9 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
 | Art. 9 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
