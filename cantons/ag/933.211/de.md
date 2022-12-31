@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2017-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/2449/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/3246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Jagdgesetz des Kantons Aargau
 
 (Jagdverordnung des Kantons Aargau, AJSV)
 
-Vom 23.09.2009 (Stand 01.09.2017)
+Vom 23.09.2009 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 4 Abs. 5, 8 Abs. 3, 10, 11 Abs. 3 und 4, 14 Abs. 2, 16 Abs. 2, 17 Abs. 2, 19 Abs. 2, 22, 25 Abs. 2, 28 Abs. 1 und 36 Abs. 4 des Einführungsgesetzes zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009[^1],
+gestützt auf die §§ 4 Abs. 5, 8 Abs. 3, 10, 11 Abs. 3 und 4, 14 Abs. 2, 16 Abs. 2, 17 Abs. 2, 19 Abs. 2, 22, 25 Abs. 2, 28 Abs. 1 und 36 Abs. 4 des Einführungsgesetzes zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009[^1] sowie § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
 
 beschliesst:
 
@@ -153,16 +153,16 @@ beschliesst:
 
 ###### § 13 Abschussplanungen (§§ 14, 15 AJSG)
 
-<sup>1</sup> Die Jagdgesellschaften vereinbaren gestützt auf Wildbestandserhebungen mit den betroffenen Gemeinden und Forstrevieren alle zwei Jahre eine Abschussplanung beim Rehwild und stellen der Fachstelle eine Kopie der Vereinbarung zu. Kommt keine Vereinbarung zustande oder widerspricht die Vereinbarung kantonalen Richtlinien, entscheidet die Fachstelle über die Abschussplanung.
+<sup>1</sup> Die Jagdgesellschaften vereinbaren gestützt auf Wildbestandserhebungen mit den betroffenen Forstrevieren alle zwei Jahre eine Abschussplanung beim Rehwild und stellen der Fachstelle eine Kopie der Vereinbarung zu. Kommt keine Vereinbarung zustande oder widerspricht die Vereinbarung kantonalen Richtlinien, entscheidet die Fachstelle über die Abschussplanung. \*
 
-<sup>2</sup> Die Fachstelle legt die kantonsweit abzustimmenden Massnahmen zur Beeinflussung der Bestandesentwicklung, insbesondere für Wildschwein, Rothirsch, Gämse und Kormoran fest.
+<sup>2</sup> Die Fachstelle legt die kantonsweit abzustimmenden Massnahmen zur Beeinflussung der Bestandsentwicklung, insbesondere für Wildschwein, Rothirsch, Gämse und Kormoran, in betreffenden Massnahmenplänen fest. \*
 
 ###### § 14 Jagdzeiten (14 AJSG)
 
 <sup>1</sup> Für das Rehwild gelten die folgenden Jagdzeiten:
 
-- a) Rehbock vom 1. Mai bis 31. Dezember,
-- b) Schmalreh und Galtgeiss vom 1. Mai bis 15. Juni sowie vom 1. September bis 31. Dezember,
+- a) \* Rehbock, Schmalreh und Galtgeiss vom 1. Mai bis 31. Dezember,
+- b) \* …
 - c) Rehgeiss und Rehkitz vom 1. September bis 31. Dezember.
 
 <sup>2</sup> Im Übrigen gelten die bundesrechtlich festgelegten Jagd- und Schonzeiten.
@@ -193,19 +193,23 @@ beschliesst:
 
 <sup>6</sup> Die Verwendung von Bleischrot für die Wasserjagd ist verboten.
 
+<sup>6<sup>bis</sup></sup> Die Fachstelle kann die Verwendung verbotener Hilfsmittel gemäss Artikel 3 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV) vom 29. Februar 1988[^3] ausnahmsweise bewilligen. \*
+
 <sup>7</sup> Im Übrigen gelten die bundesrechtlichen Bestimmungen bezüglich verbotener Hilfsmittel.
 
 ###### § 17 Verwendung von Jagdhunden (§ 14 AJSG)
 
-<sup>1</sup> Auf der Jagd sind zum Aufstöbern, zur Baujagd, zum Vorstehen, zur Nachsuche und zum Apportieren nur geeignete und eingeübte Hunde zu verwenden.
+<sup>1</sup> Auf der Jagd sind zum Aufstöbern, zur Baujagd, zum Vorstehen, zur Nachsuche und zum Apportieren nur geeignete Jagdhunde zu verwenden. \*
 
 <sup>2</sup> Als Stöberhunde sind ausser Deutschen Wachtelhunden, Spaniels, Laufhunden/Bracken nur Jagdhunde mit einer Risthöhe bis 42 cm zugelassen. Diese Einschränkung gilt nicht für die Wasserjagd.
 
-<sup>3</sup> Die Verwendung von spur- und fährtenlauten Stöberhunden ist vom 1. Oktober bis 31. Dezember erlaubt. Für die Wasserjagd können Jagdhunde vom 1. September bis Ende Februar eingesetzt werden. \*
+<sup>3</sup> Die Verwendung von spur- und fährtenlauten Stöberhunden ist vom 1. Oktober bis 31. Dezember erlaubt. Für die Wasserjagd und die Verlorensuche müssen geprüfte Apportierhunde eingesetzt werden. \*
 
-<sup>4</sup> Die Baujagd ist nur mit einem am Kunstbau eingeübten Bodenhund zulässig.
+<sup>4</sup> Die Baujagd ist nur mit einem am Kunstbau geprüften Bodenhund zulässig. \*
 
-<sup>5</sup> Jeder Jagdgesellschaft muss für die Nachsuche jederzeit ein nach schweizerischem Standard geprüfter Schweisshund zur Verfügung stehen.
+<sup>5</sup> Für jedes beschossene oder verunfallte Wildtier, das nicht auf Sichtdistanz verendet ist, muss eine fachgerechte Nachsuche mit einem geprüften Nachsuchehund durchgeführt werden. \*
+
+<sup>6</sup> Anerkannt sind Prüfungen und Nachweise gemäss schweizerischem Standard oder gemäss Reglementen mit vergleichbaren Anforderungen. \*
 
 ###### § 18 Jagdstatistik (§ 15 AJSG)
 
@@ -230,6 +234,10 @@ beschliesst:
 
 <sup>2</sup> Weibliche Wildschweine (Bachen) sind vom 1. April bis 30. September geschützt, solange sie laktierend sind. Leitbachen sind zu schonen. \*
 
+<sup>3</sup> Das Füttern von Wildtieren ist verboten, ausser in kleinen Mengen bei der Singvogelfütterung und der Lockjagd gemäss § 15 Abs. 3. \*
+
+<sup>4</sup> Die Bewilligung zur Haltung von einheimischen jagdbaren und geschützten Wildtieren wird durch die Fachstelle gemäss den Artikeln 6 und 6<sup>bis</sup> JSV erteilt. \*
+
 ###### § 21 Schutz vor Störungen (§ 19 AJSG) \*
 
 <sup>1</sup> Hunde sind im Wald und am Waldrand vom 1. April bis 31. Juli an der Leine zu führen. In der übrigen Zeit können Hunde auf Waldstrassen unter direkter Aufsicht ohne Leine geführt werden.
@@ -244,40 +252,40 @@ beschliesst:
 
 <sup>2</sup> Die Mitglieder der Jagdgesellschaft sowie Jagdaufseherinnen und Jagdaufseher können streunende Katzen, die verwildert im Wald angetroffen werden, einfangen oder abschiessen.
 
-# 4. Wildschaden[^2]
+# 4. Wildschaden[^4]
 
 ###### § 23 Verhütungsmassnahmen (§ 21 AJSG)
 
-<sup>1</sup> [^3]Massnahmen zur Verhütung von Wildschäden müssen zweckmässig und einer ordnungsgemässen Bewirtschaftung sowie Bejagung angepasst sein. Sie sollen dem Lebensraum, den Wechseln und den Fluchtwegen der Wildtiere Rechnung tragen.
+<sup>1</sup> [^5]Massnahmen zur Verhütung von Wildschäden müssen zweckmässig und einer ordnungsgemässen Bewirtschaftung sowie Bejagung angepasst sein. Sie sollen dem Lebensraum, den Wechseln und den Fluchtwegen der Wildtiere Rechnung tragen.
 
 ###### § 24 Selbsthilfemassnahmen (§ 22 AJSG)
 
-<sup>1</sup> [^4]Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt, Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
+<sup>1</sup> [^6]Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt, Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
 
-<sup>2</sup> [^5]Selbsthilfemassnahmen dürfen gegen folgende Wildtiere ergriffen werden:
+<sup>2</sup> [^7]Selbsthilfemassnahmen dürfen gegen folgende Wildtiere ergriffen werden:
 
 - a) Dachs, Fuchs, Steinmarder, Marderhund und Waschbär (Haarraubwild),
 - b) \* Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte Haustaube, Star und Amsel (Vögel).
 
-<sup>3</sup> [^6]In Wohn- und Ökonomiegebäuden und deren nächster Umgebung (50 m), nicht aber im Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig. \*
+<sup>3</sup> In Wohn- und Ökonomiegebäuden, mobilen Freilaufställen und deren nächster Umgebung (50 m), nicht aber im Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig. \*
 
-<sup>4</sup> [^7]In Friedhöfen, Baumschulen, Park- und Gartenanlagen, Anlagen des Wein-, Obst-, Gemüse- und Beerenbaus sowie Getreide- und Saatfeldern, nicht aber im Wald, sind Selbsthilfemassnahmen gegen Vögel zulässig.
+<sup>4</sup> [^8]In Friedhöfen, Baumschulen, Park- und Gartenanlagen, Anlagen des Wein-, Obst-, Gemüse- und Beerenbaus sowie Getreide- und Saatfeldern, nicht aber im Wald, sind Selbsthilfemassnahmen gegen Vögel zulässig.
 
-<sup>5</sup> [^8]Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss Absatz 4 sind mit der zuständigen Jagdgesellschaft abzusprechen. \*
+<sup>5</sup> [^9]Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss Absatz 4 sind mit der zuständigen Jagdgesellschaft abzusprechen. \*
 
-<sup>6</sup> [^9]Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und sonstigen Hilfsmittel zulässig.
+<sup>6</sup> Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und sonstigen Hilfsmittel zulässig. Die Schonzeiten der jeweiligen Tierarten gemäss Artikel 5 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG) vom 20. Juni 1986[^10], Artikel 3<sup>bis</sup> JSV und § 20 dieser Verordnung sind dabei einzuhalten. \*
 
 ###### § 25 Bagatellschaden (§ 23 AJSG)
 
-<sup>1</sup> [^10]Als Bagatellschaden gilt ein Schaden, der Fr. 150.– im Einzelfall nicht überschreitet. \*
+<sup>1</sup> [^11]Als Bagatellschaden gilt ein Schaden, der Fr. 150.– im Einzelfall nicht überschreitet. \*
 
 ###### § 26 Abgeltung und Beiträge (§ 25 AJSG)
 
-<sup>1</sup> [^11]Für Schäden, welche durch die gemäss Art. 13 Abs. 4 des Bundesgesetzes bestimmten, geschützten Wildtierarten verursacht werden, leistet der Kanton Abgeltungen.
+<sup>1</sup> [^12]Für Schäden, welche durch die gemäss Art. 13 Abs. 4 des Bundesgesetzes bestimmten, geschützten Wildtierarten verursacht werden, leistet der Kanton Abgeltungen.
 
-<sup>2</sup> [^12]Für die dauerhafte Einzäunung von Obstertrags- und Beerenanlagen leistet der Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des Zaunmaterials.
+<sup>2</sup> [^13]Für die dauerhafte Einzäunung von Obstertrags- und Beerenanlagen leistet der Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des Zaunmaterials.
 
-<sup>3</sup> [^13]Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
+<sup>3</sup> [^14]Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
 
 # 5. Jagdaufsicht
 
@@ -291,7 +299,7 @@ beschliesst:
 - d) Unterstützung der Jagdgesellschaften bei der Kontrolle der Jagdpässe und Jagdkarten,
 - e) Melde- und Koordinationsstelle bei Fragen und Problemen im Zusammenhang mit Wildtieren, insbesondere bei Unfällen mit Wildtieren.
 
-<sup>2</sup> Jagdaufseherinnen und Jagdaufseher nehmen an den Weiterbildungskursen gemäss § 33 Abs. 1 AJSG teil.
+<sup>2</sup> Jagdaufseherinnen und Jagdaufseher nehmen an den Aus- und Weiterbildungskursen gemäss § 33 Abs. 1 AJSG teil. \*
 
 # 6. Bildung und Information
 
@@ -303,15 +311,32 @@ beschliesst:
 
 <sup>1</sup> Die Jagdgesellschaften fördern Kandidierende für die Jagdprüfung und ermöglichen ihnen den Jagdlehrgang im Revier.
 
+# 6<sup>bis</sup> Gebühren \*
+
+###### § 29a \* Wildunfälle
+
+<sup>1</sup> Jagdaufseherinnen und Jagdaufseher erheben für ihre bei Wildunfällen im Strassenverkehr erbrachten Leistungen von den Verursachenden eine Gebühr von pauschal Fr. 200.–.
+
 # 7. Strafbestimmungen
 
 ###### § 30 Fehlabschüsse (§ 36 AJSG)
 
-<sup>1</sup> Ein Fehlabschuss gemäss § 36 Abs. 4 AJSG liegt nur vor, wenn im Rahmen der Wildschweinbejagung vom 1. April bis 30. September versehentlich eine laktierende Bache erlegt wird. \*
+<sup>1</sup> Ein Fehlabschuss gemäss § 36 Abs. 4 AJSG liegt nur vor, wenn \*
+
+- a) \* im Rahmen der Wildschweinbejagung vom 1. April bis 30. September versehentlich eine laktierende Bache erlegt wird,
+- b) \* im Rahmen der Rehwildbejagung vom 1. Mai bis 31. August versehentlich eine laktierende Rehgeiss erlegt wird,
+- c) \* im Rahmen der Gams- und Rotwildbejagung versehentlich ein gemäss Massnahmenplan nicht freigegebenes Tier erlegt wird.
 
 <sup>2</sup> Die betreffende Jägerin oder der betreffende Jäger meldet Fehlabschüsse der Fachstelle innert zwei Arbeitstagen schriftlich. Die betreffende Jagdgesellschaft bestätigt mit ihrem Visum, dass sie von der Meldung Kenntnis genommen hat.
 
-<sup>3</sup> Bei einem Fehlabschuss ist dem Kanton ein Betrag von Fr. 80.– abzuliefern.
+<sup>3</sup> Bei einem Fehlabschuss zahlt die fehlbare Person dem Kanton \*
+
+- a) \* für ein Wildschwein
+- b) \* für ein Reh
+- c) \* für eine Gämse
+- d) \* für einen Rothirsch
+
+<sup>3<sup>bis</sup></sup> Trophäen von Fehlabschüssen gehören dem Kanton und sind diesem abzuliefern. \*
 
 <sup>4</sup> Das Departement kann wiederholte oder von der betreffenden Jagdgesellschaft nicht bestätigte Fehlabschüsse den kantonalen Strafverfolgungsbehörden zur Anzeige bringen.
 
@@ -319,7 +344,7 @@ beschliesst:
 
 ###### § 31 Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt gleichzeitig mit dem Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009[^14] in Kraft.
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt gleichzeitig mit dem Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009[^15] in Kraft.
 
 Aarau, 23. September 2009
 
@@ -335,7 +360,7 @@ Dr. Grünenfelder
 
 *§§ 14, 15 Abs. 1, 20 und 24 vom Bund genehmigt am: 2. Dezember 2009*
 
-*Inkrafttreten: 1. Januar 2010*[^15]
+*Inkrafttreten: 1. Januar 2010*[^16]
 
 2009 S. 322
 
@@ -364,45 +389,102 @@ Dr. Grünenfelder
 | 14.06.2017 | 01.09.2017 | § 24 Abs. 2, lit. b) | geändert | 2017/6-02 |
 | 14.06.2017 | 01.09.2017 | § 24 Abs. 3 | geändert | 2017/6-02 |
 | 14.06.2017 | 01.09.2017 | § 30 Abs. 1 | geändert | 2017/6-02 |
+| 21.09.2022 | 01.01.2023 | Ingress | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 13 Abs. 1 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 13 Abs. 2 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 14 Abs. 1, lit. a) | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 14 Abs. 1, lit. b) | aufgehoben | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 16 Abs. 6<sup>bis</sup> | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 17 Abs. 1 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 17 Abs. 3 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 17 Abs. 4 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 17 Abs. 5 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 17 Abs. 6 | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 20 Abs. 3 | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 20 Abs. 4 | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 24 Abs. 3 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 24 Abs. 6 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 27 Abs. 2 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | Titel 6<sup>bis</sup> | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 29a | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 1 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 1, lit. a) | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 1, lit. b) | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 1, lit. c) | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 3 | geändert | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 3, lit. a) | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 3, lit. b) | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 3, lit. c) | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 3, lit. d) | eingefügt | 2022/15-10 |
+| 21.09.2022 | 01.01.2023 | § 30 Abs. 3<sup>bis</sup> | eingefügt | 2022/15-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.09.2009 | 01.01.2010 | Erstfassung | 2009 S. 322 |
+| Ingress | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
 | § 2 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 10 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 10 Abs. 3 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 12 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 12 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 12 Abs. 3 | 14.06.2017 | 01.09.2017 | aufgehoben | 2017/6-02 |
+| § 13 Abs. 1 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| § 13 Abs. 2 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| § 14 Abs. 1, lit. a) | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| § 14 Abs. 1, lit. b) | 21.09.2022 | 01.01.2023 | aufgehoben | 2022/15-10 |
 | § 15 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 16 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 16 Abs. 1, lit. a) | 23.09.2009 | 01.01.2011 | geändert | 2009 S. 337 |
 | § 16 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 16 Abs. 6<sup>bis</sup> | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 17 Abs. 1 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
 | § 17 Abs. 3 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 17 Abs. 3 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| § 17 Abs. 4 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| § 17 Abs. 5 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| § 17 Abs. 6 | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
 | § 19 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 20 Abs. 2 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 20 Abs. 3 | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 20 Abs. 4 | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
 | § 21 | 14.06.2017 | 01.09.2017 | Titel geändert | 2017/6-02 |
 | § 21 Abs. 3 | 14.06.2017 | 01.09.2017 | eingefügt | 2017/6-02 |
 | § 24 Abs. 2, lit. b) | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
 | § 24 Abs. 3 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 24 Abs. 3 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
 | § 24 Abs. 5 | 23.09.2009 | 01.01.2011 | geändert | 2009 S. 337 |
+| § 24 Abs. 6 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
 | § 25 Abs. 1 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
+| § 27 Abs. 2 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| Titel 6<sup>bis</sup> | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 29a | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
 | § 30 Abs. 1 | 14.06.2017 | 01.09.2017 | geändert | 2017/6-02 |
+| § 30 Abs. 1 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| § 30 Abs. 1, lit. a) | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 30 Abs. 1, lit. b) | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 30 Abs. 1, lit. c) | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 30 Abs. 3 | 21.09.2022 | 01.01.2023 | geändert | 2022/15-10 |
+| § 30 Abs. 3, lit. a) | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 30 Abs. 3, lit. b) | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 30 Abs. 3, lit. c) | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 30 Abs. 3, lit. d) | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
+| § 30 Abs. 3<sup>bis</sup> | 21.09.2022 | 01.01.2023 | eingefügt | 2022/15-10 |
 
 [^1]: SAR 933.200
-[^2]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-[^3]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+[^2]: SAR 661.110
+[^3]: SR 922.01
 [^4]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 [^5]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 [^6]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 [^7]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 [^8]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 [^9]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-[^10]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+[^10]: SR 922.0
 [^11]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 [^12]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 [^13]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-[^14]: SAR 933.200
-[^15]: RRB vom 11. November 2009
+[^14]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+[^15]: SAR 933.200
+[^16]: RRB vom 11. November 2009
