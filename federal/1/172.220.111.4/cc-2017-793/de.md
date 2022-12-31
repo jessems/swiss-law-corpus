@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Verordnung vom 22. November 2017 über den Schutz von Personendaten des Bundespersonals (BPDV)"
 short: "BPDV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-793-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-793-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über den Schutz von Personendaten des Bundespersonals
 
 (BPDV)
 
-vom 22. November 2017 (Stand am 1. Januar 2022)
+vom 22. November 2017 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 27, 27*d* Absatz 6 und 28 Absatz 1<sup>quater</sup> <br>des Bundespersonalgesetzes vom 24. März 2000[^1] (BPG) <br>und auf Artikel 6 des Bundesgesetzes vom 24. März 2000[^2] über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten,
+gestützt auf die Artikel 27 Absatz 5 und 27*d* Absatz 6 des Bundespersonalgesetzes vom 24. März 2000[^1] (BPG) <br>und auf Artikel 29 des Bundesgesetzes vom 18. Dezember 2020[^2] über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten,[^3]
 
 verordnet:
 
@@ -32,16 +32,16 @@ verordnet:
 
 <sup>1</sup>
 
-Diese Verordnung regelt die Bearbeitung der Personendaten von Bewerberinnen und Bewerbern sowie von Angestellten und ehemaligen Angestellten der Bundesverwaltung nach Artikel 1 Absatz 1 der Bundespersonalverordnung vom 3. Juli 2001[^3], mit Ausnahme des ETH-Bereichs, sowie von:
+Diese Verordnung regelt die Bearbeitung der Personendaten von Bewerberinnen und Bewerbern sowie von Angestellten und ehemaligen Angestellten der Bundesverwaltung nach Artikel 1 Absatz 1 der Bundespersonalverordnung vom 3. Juli 2001[^4], mit Ausnahme des ETH-Bereichs, sowie von:
 
-- a. dem Obligationenrecht[^4] unterstelltem Personal (Art. 6 Abs. 5 und 6 BPG);
+- a. dem Obligationenrecht[^5] unterstelltem Personal (Art. 6 Abs. 5 und 6 BPG);
 - b. im Ausland privatrechtlich angestelltem und nicht versetzbarem Personal des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA);
-- c. lernenden Personen, die dem Berufsbildungsgesetz vom 13. Dezember 2002[^5] unterstehen;
-- d. Personal nach der Verordnung vom 2. Dezember 2005[^6] über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe.
+- c. lernenden Personen, die dem Berufsbildungsgesetz vom 13. Dezember 2002[^6] unterstehen;
+- d. Personal nach der Verordnung vom 2. Dezember 2005[^7] über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe.
 
-<sup>2</sup> Das 4. Kapitel dieser Verordnung gilt zusätzlich für Personen, die mit der Bundesverwaltung in einem Auftragsverhältnis oder in einem Personalverleihverhältnis stehen, sowie für Honorarkonsulinnen und Honorarkonsule.
+<sup>2</sup> Das 4. und das 6. Kapitel dieser Verordnung gelten zusätzlich für Personen, die mit der Bundesverwaltung in einem Auftragsverhältnis oder in einem Personalverleihverhältnis stehen, sowie für Honorarkonsulinnen und Honorarkonsule.[^8]
 
-<sup>3</sup> Diese Verordnung gilt nicht, soweit das Bundesgesetz vom 3. Oktober 2008[^7] über die militärischen Informationssysteme und die Verordnung vom 16. Dezember 2009[^8] über die militärischen Informationssysteme Regelungen enthalten über die Bearbeitung der Personendaten von Bewerberinnen und Bewerbern oder von Angestellten und ehemaligen Angestellten des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS).
+<sup>3</sup> Diese Verordnung gilt nicht, soweit das Bundesgesetz vom 3. Oktober 2008[^9] über die militärischen Informationssysteme und die Verordnung vom 16. Dezember 2009[^10] über die militärischen Informationssysteme Regelungen enthalten über die Bearbeitung der Personendaten von Bewerberinnen und Bewerbern oder von Angestellten und ehemaligen Angestellten des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS).
 
 ###### Art. 2 Information der Angestellten
 
@@ -63,7 +63,7 @@ Die Angestellten können die Datenschutzberaterinnen und -berater ihrer Verwaltu
 
 ###### Art. 5 Auskunfts-, Berichtigungs- und Löschungsrecht
 
-<sup>1</sup> Die betroffenen Personen können ihr Auskunfts-, Berichtigungs- und Löschungsrecht beim jeweiligen Personaldienst, bei der Personal- und Sozialberatung der Bundesverwaltung (PSB) sowie beim ärztlichen Dienst geltend machen. Vorbehalten bleiben die Artikel 15, 27 und 60.
+<sup>1</sup> Die betroffenen Personen können ihr Auskunfts-, Berichtigungs- und Löschungsrecht beim jeweiligen Personaldienst, bei der Personal- und Sozialberatung der Bundesverwaltung (PSB) sowie bei den durch das Eidgenössische Finanzdepartement bezeichneten Ärztinnen und Ärzten geltend machen. Vorbehalten bleiben die Artikel 15 und 27.[^11]
 
 <sup>2</sup> Unrichtige Daten sind von Amtes wegen zu berichtigen.
 
@@ -85,7 +85,15 @@ Die Angestellten können die Datenschutzberaterinnen und -berater ihrer Verwaltu
 
 <sup>3</sup> Die Datenweitergabe beschränkt sich auf die für den Zweck der Anfrage notwendigen Informationen.
 
-<sup>4</sup> Die Bestimmungen dieses Artikels gelten auch für Angestellte, die innerhalb der Bundesverwaltung die Verwaltungseinheit wechseln. Artikel 35 bleibt vorbehalten.
+<sup>4</sup> Die Bestimmungen dieses Artikels gelten auch für Angestellte, die innerhalb der Bundesverwaltung die Verwaltungseinheit wechseln. Vorbehalten bleiben die Artikel 7*a*, 7*b*, 22 und 35.[^12]
+
+###### Art. 7a[^13] Datenweitergabe im Rahmen von Reorganisationen und organisatorischen Betriebsübernahmen
+
+Für die Vorbereitung und Umsetzung von Reorganisationen und organisatorischen Betriebsübernahmen können Daten an die neue Verwaltungseinheit weitergegeben werden, welche für die Überprüfung der Zumutbarkeit einer Stelle oder die Übernahme der Arbeitsverhältnisse notwendig sind. Die betroffene angestellte Person ist über die Datenweitergabe zu informieren.
+
+###### Art. 7b[^14] Datenweitergabe bei ungerechtfertigten finanziellen Leistungen
+
+Datenweitergaben zwischen Verwaltungseinheiten sind möglich, wenn zugunsten einer angestellten Person eine ungerechtfertigte finanzielle Leistung festgestellt wurde oder ein begründeter Verdacht auf eine solche besteht. Die betroffene angestellte Person ist über die Datenweitergabe zu informieren.
 
 # 2. Kapitel: Bewerbungsdossier
 
@@ -93,9 +101,11 @@ Die Angestellten können die Datenschutzberaterinnen und -berater ihrer Verwaltu
 
 ###### Art. 8 Bewerbung
 
-<sup>1</sup> Bewerberinnen und Bewerber können ihr Bewerbungsdossier in Papierform oder in elektronischer Form einreichen.
+<sup>1</sup> Bewerberinnen und Bewerber reichen ihr Bewerbungsdossier in elektronischer Form ein. Ausnahmsweise können sie das Bewerbungsdossier in Papierform einreichen.[^15]
 
 <sup>2</sup> Die Verwaltungseinheiten können in Papierform eingereichte Bewerbungsdossiers einlesen.
+
+<sup>3</sup> Die Verwaltungseinheiten können anstelle des Bewerbungsgespräches vor Ort eine Audio- oder Videokonferenz durchführen oder von der Bewerberin oder dem Bewerber erstellte Aufnahmen nutzen. Die Aufzeichnungen sind Teil des Bewerbungsdossiers.[^16]
 
 ###### Art. 9 Inhalt
 
@@ -107,9 +117,9 @@ Die Angestellten können die Datenschutzberaterinnen und -berater ihrer Verwaltu
 
 <sup>1</sup> Die Personaldienste, die Fachdienstleistungszentren Personal und die für die Auswahl verantwortlichen Personen bearbeiten die Daten der Bewerbungsdossiers in ihrem Bereich, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
 
-<sup>2</sup> Am Ende des Bewerbungsverfahrens werden die Daten der Bewerberinnen und Bewerber, die angestellt werden, in das Personaldossier (Art. 19–23) und in das Informationssystem für das Personaldatenmanagement (Art. 30–38) übertragen.
+<sup>2</sup> Am Ende des Bewerbungsverfahrens werden die Daten der Bewerberinnen und Bewerber, die angestellt werden, in das Personaldossier (Art. 19–23) und in das Informationssystem für das Personaldatenmanagement (Art. 30–38) übertragen. Ausgenommen davon sind die Aufzeichnungen nach Artikel 8 Absatz 3.[^17]
 
-<sup>3</sup> Den abgewiesenen Bewerberinnen und Bewerbern werden die in Papierform eingereichten Bewerbungsdossiers zurückgesendet. Die übrigen Daten werden, mit Ausnahme des Bewerbungsschreibens, spätestens drei Monate nach Abschluss des Bewerbungsverfahrens vernichtet. Besondere Vereinbarungen mit den Bewerberinnen und Bewerbern bleiben vorbehalten. Die Aufbewahrungsfrist eines Dossiers kann verlängert werden, wenn dieses für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Gleichstellungsgesetzes vom 24. März 1995[^9] benötigt wird.
+<sup>3</sup> Den abgewiesenen Bewerberinnen und Bewerbern werden die in Papierform eingereichten Bewerbungsdossiers zurückgesendet. Die übrigen Daten werden, mit Ausnahme des Bewerbungsschreibens, spätestens drei Monate nach Abschluss des Bewerbungsverfahrens vernichtet. Besondere Vereinbarungen mit den Bewerberinnen und Bewerbern bleiben vorbehalten. Die Aufbewahrungsfrist eines Dossiers kann verlängert werden, wenn dieses für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Gleichstellungsgesetzes vom 24. März 1995[^18] benötigt wird.
 
 ###### Art. 11 Persönlichkeitstests
 
@@ -183,7 +193,7 @@ Das Personaldossier kann folgende Kategorien besonders schützenswerter Personen
 
 - a. Angaben zur Person, ihrer Familie und ihren Angehörigen;
 - b. Informationen aus den Bewerbungsunterlagen;
-- c. Daten über die Gesundheit in Bezug auf das Arbeitsverhältnis, insbesondere Arztzeugnisse sowie Absenzen infolge von Krankheit und Unfall, Berichte des ärztlichen Dienstes, Eignungsbeurteilungen und Daten des Case Management;
+- c.[^19] Daten über die Gesundheit in Bezug auf das Arbeitsverhältnis, insbesondere Arztzeugnisse sowie Absenzen infolge von Krankheit und Unfall, medizinische Expertisen, Eignungsbeurteilungen und Daten des Case Management;
 - d. Angaben zu Leistungen, Kompetenzen und Potenzial;
 - e. Arbeitszeugnisse;
 - f. Verfahrensakten und Entscheide von Behörden, insbesondere Lohnpfändungen, Verfügungen der Fachstelle für Personensicherheitsprüfungen, Auszüge aus Gerichtsurteilen zwecks Festlegung der Anspruchsberechtigung für Familienzulagen, Akten betreffend Streitigkeiten aus dem Arbeitsverhältnis sowie Akten betreffend Disziplinaruntersuchungen;
@@ -192,17 +202,27 @@ Das Personaldossier kann folgende Kategorien besonders schützenswerter Personen
 
 <sup>2</sup> Die im Personaldossier enthaltenen Daten sind in Anhang 2 aufgeführt.
 
-###### Art. 20 Datenbearbeitung
+###### Art. 20[^20] Datenbearbeitung
 
-Die Personaldienste, die Fachdienstleistungszentren Personal und die verantwortlichen Vorgesetzten bearbeiten die Daten der Personaldossiers, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
+Die folgenden Stellen bearbeiten die Daten der Personaldossiers, soweit es für die Erfüllung ihrer Aufgaben notwendig ist:
+
+- a. die Personaldienste;
+- b. die Fachdienstleistungszentren Personal;
+- c. die Vorgesetzten;
+- d. die Fachbereiche EPA;
+- e. die Rechtsdienste.
 
 ###### Art. 21 Verantwortlichkeit
 
 Die Verwaltungseinheiten sind verantwortlich für den Schutz der Daten; vorbehalten ist die Verantwortung der Departemente, deren Fachdienstleistungszentren Personal Zugriff auf die Personaldossiers haben.
 
-###### Art. 22 Dossierübergabe bei internem Übertritt
+###### Art. 22[^21] Dossierübergabe bei internem Übertritt
 
-Tritt eine angestellte Person in eine andere Verwaltungseinheit über, so wird das Personaldossier nicht an die neue Verwaltungseinheit übergeben. Jede Abweichung wird mit der angestellten Person vereinbart.
+<sup>1</sup> Tritt eine angestellte Person in eine andere Verwaltungseinheit über, so wird das Personaldossier nicht an die neue Verwaltungseinheit übergeben. Jede Abweichung wird mit der angestellten Person vereinbart.
+
+<sup>2</sup> Tritt eine angestellte Person infolge einer organisatorischen Betriebsübernahme in eine andere Verwaltungseinheit über, so wird das Personaldossier an die neue Verwaltungseinheit übergeben.
+
+<sup>3</sup> Im Einvernehmen mit der angestellten Person kann die neue Verwaltungseinheit von der alten Verwaltungseinheit die Unterlagen anfordern, die die angestellte Person bei der alten Verwaltungseinheit bereits eingereicht hat.
 
 ###### Art. 23 Aufbewahrung, Archivierung und Vernichtung
 
@@ -226,7 +246,7 @@ Nicht besonders schützenswerte Daten können aus dem Informationssystem für da
 
 <sup>1</sup> Die im Departement verantwortlichen Personen erteilen auf Antrag der Verwaltungseinheiten deren Personaldiensten und den Fachdienstleistungszentren Personal die Zugriffsrechte.
 
-<sup>2</sup> Die Personaldienste und die Fachdienstleistungszentren Personal können den Vorgesetzten bei Bedarf ein Zugriffsrecht erteilen.
+<sup>2</sup> Die Personaldienste und die Fachdienstleistungszentren Personal können den Vorgesetzten, dem jeweiligen Rechtsdienst sowie den Fachbereichen EPA bei Bedarf ein Zugriffsrecht erteilen.[^22]
 
 ###### Art. 27 Auskunftsrecht
 
@@ -280,7 +300,10 @@ Das IPDM besteht aus folgenden Komponenten:
 - d. Personalzeitwirtschaft für die Verwaltung der Zeitdaten;
 - e. Personalkostenmanagement für die Planung und das Controlling der Personalkosten;
 - f. Personalentwicklung für die Laufbahnplanung und die Entwicklungsplanung der Angestellten;
-- g. Reisemanagement für die Erfassung und die Abrechnung von Reisen, einschliesslich Reisekosten und Spesen.
+- g. Reisemanagement für die Erfassung und die Abrechnung von Reisen, einschliesslich Reisekosten und Spesen;
+- h.[^23] Personaleinarbeitung für die Verwaltung der Personendaten von neuen Angestellten;
+- i.[^24] Grunddaten für die Erstellung von Arbeitszeugnissen;
+- j.[^25] Management der Absenzen infolge von Krankheit und Unfall.
 
 ###### Art. 33 Datenbearbeitung
 
@@ -299,11 +322,11 @@ Das IPDM besteht aus folgenden Komponenten:
 Daten, einschliesslich besonders schützenswerter Personendaten, aus dem IPDM können anderen Informationssystemen bekanntgegeben werden, sofern:
 
 - a. für das andere Informationssystem eine gesetzliche Grundlage für die Bekanntgabe der Daten und eine formell-gesetzliche Grundlage für die Bekanntgabe der besonders schützenswerten Personendaten besteht;
-- b. das Informationssystem beim Eidgenössischen Datenschutzbeauftragten angemeldet ist, mit Ausnahme der Datensammlungen nach Artikel 18 der Verordnung vom 14. Juni 1993[^10] zum Bundesgesetz über den Datenschutz;
+- b. das Informationssystem beim Eidgenössischen Datenschutzbeauftragten angemeldet ist, mit Ausnahme der Datensammlungen nach Artikel 18 der Verordnung vom 14. Juni 1993[^26] zum Bundesgesetz über den Datenschutz;
 - c. für das Informationssystem ein Bearbeitungsreglement besteht;
 - d. keine erhöhten Sicherheitsanforderungen an die Daten der Angestellten vorliegen.
 
-<sup>2</sup> Die Datenbekanntgabe erfolgt über den zentralen Identitätsspeicher nach Artikel 13 der Verordnung vom 19. Oktober 2016[^11] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV), soweit die Daten verfügbar sind.
+<sup>2</sup> Die Datenbekanntgabe erfolgt über den zentralen Identitätsspeicher nach Artikel 13 der Verordnung vom 19. Oktober 2016[^27] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV), soweit die Daten verfügbar sind.
 
 <sup>3</sup> Die Datenbekanntgabe kann über einen Verteiler erfolgen.
 
@@ -348,17 +371,17 @@ Das Informationssystem Personalcontrolling enthält folgende Kategorien besonder
 - a. Daten über die Gesundheit in Bezug auf das Arbeitsverhältnis, insbesondere Absenzen infolge von Krankheit und Unfall;
 - b. Angaben zu Leistungen und Kompetenzen.
 
-<sup>2</sup> Die Daten für das Informationssystem Personalcontrolling werden aus dem IPDM übernommen. Sie dürfen nicht geändert werden.
+<sup>2</sup> Die Daten für das Informationssystem Personalcontrolling werden aus dem IPDM übernommen.[^28]
 
 <sup>3</sup>
 
 Die Daten für die Personalzeitwirtschaft im Informationssystem Personalcontrolling werden zusätzlich übernommen aus:
 
-- a. den Informationssystemen für die Abwicklung der Supportprozesse Finanzen und Logistik nach den Artikeln 42–47 der Finanzhaushaltverordnung vom 5. April 2006[^12];
-- b. dem Informationssystem integrierte Ressourcenbewirtschaftung nach den Artikeln 179*a*–179*f* des Bundesgesetzes vom 3. Oktober 2008[^13] über die militärischen Informationssysteme;
-- c. dem Informationssystem über das Personal der Armeeapotheke nach den Artikeln 72*g*<sup>septies</sup>–72*g*<sup>undecies</sup> der Verordnung vom 16. Dezember 2009[^14] über die militärischen Informationssysteme (MIV);
+- a. den Informationssystemen für die Abwicklung der Supportprozesse Finanzen und Logistik nach den Artikeln 42–47 der Finanzhaushaltverordnung vom 5. April 2006[^29];
+- b. dem Informationssystem integrierte Ressourcenbewirtschaftung nach den Artikeln 179*a*–179*f* des Bundesgesetzes vom 3. Oktober 2008[^30] über die militärischen Informationssysteme;
+- c. dem Informationssystem über das Personal der Armeeapotheke nach den Artikeln 72*g*<sup>septies</sup>–72*g*<sup>undecies</sup> der Verordnung vom 16. Dezember 2009[^31] über die militärischen Informationssysteme (MIV);
 - d. dem Informationssystem über das Personal der Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung nach den Artikeln 72*j*–72*j*<sup>sexies</sup> MIV;
-- e. dem Informationssystem Perizoll nach Anhang 7 der Verordnung vom 23. August 2017[^15] über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit[^16].
+- e. dem Informationssystem Perizoll nach Anhang 7 der Verordnung vom 23. August 2017[^32] über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit[^33].
 
 <sup>4</sup> Die im Informationssystem Personalcontrolling enthaltenen Daten sind in Anhang 4 aufgeführt.
 
@@ -378,7 +401,20 @@ Das Informationssystem Personalcontrolling besteht aus folgenden Komponenten:
 
 <sup>1</sup> Die Personaldienste, die Fachdienstleistungszentren Personal, die Finanzdienste, die Fachbereiche EPA sowie die für den Support verantwortlichen Dienststellen bearbeiten die Daten, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.
 
+<sup>1bis</sup> Die Angestellten können ihre eigenen Daten, namentlich Zeitdaten, einsehen, soweit ihnen ein Zugriffsrecht zusteht.[^34]
+
+<sup>1ter</sup> Die Vorgesetzten können die Daten ihrer Mitarbeiterinnen und Mitarbeiter, namentlich Zeitdaten, einsehen, soweit ihnen ein Zugriffsrecht zusteht.[^35]
+
 <sup>2</sup> Der Umfang der Bearbeitungsrechte ist in Anhang 4 geregelt.
+
+###### Art. 42a[^36] Datenbekanntgabe
+
+Daten, einschliesslich besonders schützenswerter Personendaten, aus dem Informationssystem Personalcontrolling können anderen Informationssystemen bekanntgegeben werden, sofern:
+
+- a. für das andere Informationssystem eine gesetzliche Grundlage für die Bekanntgabe der Daten und eine formell-gesetzliche Grundlage für die Bekanntgabe der besonders schützenswerten Personendaten besteht;
+- b. das Informationssystem beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten angemeldet ist, mit Ausnahme der Datensammlungen nach Artikel 18 der Verordnung vom 14. Juni 1993[^37] zum Bundesgesetz über den Datenschutz;
+- c. für das Informationssystem ein Bearbeitungsreglement besteht; und
+- d. keine erhöhten Sicherheitsanforderungen an die Daten der Angestellten vorliegen.
 
 ###### Art. 43 Aufbewahrung, Archivierung und Vernichtung
 
@@ -428,7 +464,7 @@ Die Kursteilnehmerinnen und Kursteilnehmer, die für die Ausbildung und die Füh
 Die zuständigen Stellen beschaffen die Daten für das LMS Bund:
 
 - a. bei den Kursteilnehmerinnen und Kursteilnehmern;
-- b. aus dem zentralen Identitätsspeicher nach Artikel 13 IAMV[^17].
+- b.[^38] aus dem IPDM.
 
 ###### Art. 50 Aufbewahrung, Archivierung und Vernichtung
 
@@ -472,7 +508,7 @@ Die Aufbewahrungsfrist beträgt fünf Jahre:
 Sie beträgt zehn Jahre:
 
 - a. bei Beratungen und bei der Unterstützung im Bereich Einkommensverwaltung sowie bei Schuldenregulierungen;
-- b. bei Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 2002[^18] über den Unterstützungsfonds für das Bundespersonal;
+- b. bei Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 2002[^39] über den Unterstützungsfonds für das Bundespersonal;
 - c. bei Mittelzuteilungen für die berufliche Integration von Menschen mit Behinderungen in die Bundesverwaltung.
 
 <sup>4</sup> Die Anträge um Mittelzuteilung nach Absatz 3 Buchstabe c werden beim EPA nach Abschluss der Mittelzuteilung während zehn Jahren aufbewahrt.
@@ -501,63 +537,25 @@ Die PSB erteilt im Einzelfall den Personen und den Stellen nach Artikel 27*d* Ab
 
 Die PSB ist für das Informationssystem der PSB verantwortlich.
 
-# 8. Kapitel: Gesundheitsdaten
+# 8. Kapitel:[^40] Gesundheitsdaten
 
-## 1. Abschnitt: Allgemeine Bestimmungen
+###### Art. 59
 
-###### Art. 59 Inhalt der medizinischen Akten
+Ärztinnen und Ärzte, die mit medizinischen Expertisen beauftragt worden sind, dürfen Gesundheitsdaten nur an die Verwaltungseinheit oder Dritte weitergeben, wenn die Anforderungen nach Artikel 28 Absätze 2–4 BPG erfüllt sind.
 
-Die medizinischen Akten können insbesondere die in Anhang 7 aufgeführten Daten enthalten.
+###### Art. 60–66
 
-###### Art. 60 Auskunftsrecht
-
-Ist der ärztliche Dienst der Ansicht, die Angaben in den medizinischen Akten könnten der angestellten Person schaden, so kann er die darin enthaltenen Daten einer von ihr bezeichneten Vertrauensärztin oder einem von ihr bezeichneten Vertrauensarzt mitteilen.
-
-###### Art. 61 Weitergabe von Daten an Dritte
-
-<sup>1</sup> Dem Personaldienst wird nur die Schlussfolgerung aus ärztlichen Feststellungen des ärztlichen Dienstes weitergegeben. Der Inhalt der medizinischen Akten wird dem Personaldienst oder Dritten nur dann weitergegeben, wenn die betroffene Person ihre schriftliche Einwilligung erteilt hat.
-
-<sup>2</sup> Erteilt die betroffene Person keine Einwilligung, so ist der Rechtsdienst des EPA die nach Artikel 28 Absatz 3 BPG für die Ermächtigung zur Weitergabe von Gesundheitsdaten und medizinischen Akten zuständige Stelle.
-
-###### Art. 62 Aufbewahrung, Archivierung und Vernichtung
-
-<sup>1</sup> Die medizinischen Akten der Bewerberinnen und Bewerber sowie der Angestellten werden beim ärztlichen Dienst aufbewahrt.
-
-<sup>2</sup> Die medizinischen Akten der Angestellten werden nach Beendigung des Arbeitsverhältnisses während 40 Jahren aufbewahrt.
-
-<sup>3</sup> Die medizinischen Akten der Bewerberinnen und Bewerber, die nicht angestellt wurden, werden höchstens zehn Jahre aufbewahrt.
-
-<sup>4</sup> Die Verwaltungseinheiten informieren den ärztlichen Dienst über die Beendigung des Arbeitsverhältnisses der Angestellten und über die Nichtanstellung von Bewerberinnen und Bewerbern.
-
-<sup>5</sup> Nach Ablauf der Aufbewahrungsfrist werden die Daten dem Bundesarchiv zur Übernahme angeboten. Die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten werden vernichtet.
-
-## 2. Abschnitt: Informationssystem des ärztlichen Dienstes
-
-###### Art. 63 Zweck
-
-Das Informationssystem des ärztlichen Dienstes dient der elektronischen Verwaltung, Bewirtschaftung und Ablage von Akten der Angestellten sowie der Bewerberinnen und Bewerber.
-
-###### Art. 64 Zugriffsrechte
-
-Der ärztliche Dienst erteilt im Einzelfall seinen Mitarbeiterinnen und Mitarbeitern nach ihrer Funktion und Rolle in der Applikation ein zeitlich und inhaltlich beschränktes Zugriffsrecht.
-
-###### Art. 65 Protokollierung
-
-<sup>1</sup> Die Zugriffe und Änderungen im Informationssystem des ärztlichen Dienstes werden laufend protokolliert.
-
-<sup>2</sup> Die Protokolle werden während eines Jahres aufbewahrt.
-
-<sup>3</sup> Sie können zwecks Überprüfung, ob die Datenschutzvorschriften eingehalten werden, von der für die Überwachung dieser Vorschriften zuständigen Stelle ausgewertet werden.
-
-###### Art. 66 Verantwortlichkeit
-
-Der ärztliche Dienst ist für das Informationssystem des ärztlichen Dienstes verantwortlich.
+Aufgehoben
 
 # 9. Kapitel: Schlussbestimmungen
 
 ###### Art. 67 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 8 geregelt.
+
+###### Art. 67a[^41] Übergangsbestimmung zur Änderung vom 19. Oktober 2022
+
+Das EPA bewahrt die vor dem 1. Januar 2021 entstandenen medizinischen Akten der Bewerberinnen, Bewerber und Angestellten ab dem Zeitpunkt des Inkrafttretens der Änderung vom 19. Oktober 2022 noch zehn Jahre auf.
 
 ###### Art. 68 Inkrafttreten
 
@@ -605,7 +603,9 @@ Lebenslauf
 
 Zeugnisse, Diplome, Referenzen
 
-weitere Dokumente
+weitere Dokumente, die die Bewerberin oder der Bewerber dem Arbeitgeber zur Verfügung stellt
+
+Aufzeichnungen
 
 Anhang 2
 
@@ -648,11 +648,15 @@ Anhang 2
 
 ## 5 Gesundheit
 
-- 5.1 Tauglichkeitsbescheinigung bei Eintritt
-- 5.2 Beurteilung der medizinischen Tauglichkeit
+5.1 Eignungsbeurteilung für sicherheitsrelevante Funktionen bei Eintritt
+
+5.2 Eignungsbeurteilung für sicherheitsrelevante Funktionen während des Arbeitsverhältnisses
+
 - 5.3 Arztzeugnisse
 - 5.4 Ermächtigungen für Ärztinnen und Ärzte sowie Versicherungen
-- 5.5 Anfragen / Stellungnahmen des ärztlichen Dienstes
+
+5.5 Aufträge an Ärztinnen und Ärzte sowie medizinische Expertisen von Ärztinnen und Ärzten
+
 - 5.6 Dauer der Absenzen infolge Krankheit und Unfall
 
 ## 6 Versicherungen Allgemein
@@ -691,7 +695,7 @@ Anhang 3
 
 ### 1.1 Tabelle
 
-| Bezeichnung | EPA-CCHR (Support) | EPA-Fach | BIT-BWL (Support) | Fachdienstleistungszentren | Personaldienste | Finanzdienste | Mitarbeiter/innen | Vorgesetzte |
+| Bezeichnung | EPA-CCHR (Support) | EPA-Fach | BIT <br>(Support) | Fachdienstleistungszentren | Personaldienste | Finanzdienste | Mitarbeiter/innen | Vorgesetzte |
 |---|---|---|---|---|---|---|---|---|
 | Mutieren | M1) | S | M2) | M | M | S | S, M3) | S, G |
 | Zweck | 4 | 4 | 5 | 1 | 1 | 2 | 1 | 1, 3 |
@@ -702,7 +706,7 @@ Anhang 3
 #### 1.2.1 Bezeichnung
 
 - CCHR Competence Center Human Resources
-- BIT-BWL Bundesamt für Informatik und Technologie – Betriebswirtschaftliche Lösung
+- BIT Bundesamt für Informatik und Telekommunikation
 
 #### 1.2.2 Mutieren
 
@@ -923,33 +927,36 @@ Anhang 4
 
 ### 1.1 Tabelle
 
-| Bezeichnung | EPA-CCHR (Support) | EPA-Fach | BIT-BWL (Support) | Personaldienste / HR-Controller | Finanzdienste / FI‑Controller |
-|---|---|---|---|---|---|
-| Daten laden / Sichten | S | S | D/S | S | S |
-| Zweck | Controlling | Controlling | Controlling | Controlling | Controlling |
-| Umfang | A | A | A | B | C |
+| Bezeichnung | EPA-CCHR (Support) | EPA-Fach | BIT (Support) | Personaldienste / HR-Controller | Finanzdienste / FI‑Controller | Mitarbeiter/innen | Vorgesetzte |
+|---|---|---|---|---|---|---|---|
+| Daten laden / Sichten | S/SI | S / SI | L/S/SI | S / SI | S | S | S |
+| Zweck | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Umfang | A | A | A | B | C | D | E |
 
 ### 1.2 Erläuterungen zur Tabelle
 
 #### 1.2.1 Bezeichnung
 
 - CCHR Competence Center Human Resources
-- BIT-BWL Bundesamt für Informatik und Technologie – Betriebswirtschaftliche Lösung
+- BIT Bundesamt für Informatik und Telekommunikation
 
-#### 1.2.2 Daten laden / Sichten
+#### 1.2.2 Laden, Sichten und Simulation von Daten
 
-- D Daten laden
+- L Laden
 - S Sichten
+- SI Simulation
 
 #### 1.2.3 Zweck
 
-- Controlling
+- 1 Controlling
 
 #### 1.2.4 Umfang
 
 - A Ganze Bundesverwaltung
 - B Eigener Buchungskreis
-- C Nur Personalkostencontrolling im eigenen Buchungskreis
+- C Personalkostencontrolling im eigenen Buchungskreis
+- D Eigene Daten
+- E Daten von unterstellten Mitarbeiterinnen und Mitarbeitern
 
 ## 2 Erfasste Daten
 
@@ -1099,25 +1106,24 @@ Anhang 5
 
 ## Personendaten
 
-- 1. Personalnummer*
-- 2. Name*
-- 3. Vorname*
-- 4. Geschlecht*
+- 1. Personalnummer
+- 2. Name
+- 3. Vorname
+- 4. Geschlecht
 - 5. Geburtsdatum
-- 6. Korrespondenzsprache*
-- 7. Mailadresse geschäftlich*
-- 8. Organisationseinheit*
-- 9. Dienstadresse*
-- 10. Funktion*
-- 11. Lokale Personenidentifikatoren*
-- 12. Mobiltelefonnummer (freiwillig und durch die betreffende Person selbstständig erfasst)
+- 6. Korrespondenzsprache
+- 7. Mailadresse geschäftlich
+- 8. Organisationseinheit
+- 9. Dienstadresse / Privatadresse
+- 10. Funktion
+- 11. Lokale Personenidentifikatoren
+- 12. Mobiltelefonnummer <br> (freiwillig und durch die betreffende Person selbstständig erfasst)
 - 13. Lernerfolg bei Tests (erfüllt / nicht erfüllt)
 - 14. Lernfortschritt (nicht gestartet / gestartet / abgeschlossen)
 - 15. absolvierte Kurse
 - 16. Kursanmeldungen / Stornierungen / Kursteilnahmen
 - 17. erlangte Fähigkeiten und Kompetenzen aus absolvierten Kursen
 - 18. Rolle(n) im LMS (Kursteilnehmer/in, Kursleiter/in, Kursadministrator/in)
-- * aus dem zentralen Identitätsspeicher bezogene Daten
 
 Anhang 6
 
@@ -1145,27 +1151,6 @@ Anhang 6
 
 Anhang 7
 
-(Art. 59)
-
-# Daten der medizinischen Akten
-
-## 1 Stammdaten
-
-- 1.1 Personalien (Name, Vorname, Geburtsdatum, AHV-Nummer, Beruf, Qualifikation, Funktion, vorgesetzte Person usw.)
-- 1.2 Ärztinnen und Ärzte, Spitäler
-- 1.3 Berufskategorien
-- 1.4 Dienststellen und -orte
-- 1.5 Kostenträger
-
-## 2 Falldaten
-
-- 2.1 Korrespondenz (Dienststellen, Arztberichte, Mitarbeiterinnen und Mitarbeiter oder deren Vertretung, z. B. Anwältin oder Anwalt, Gewerkschaft usw.)
-- 2.2 Leistungserfassung
-- 2.3 Terminierungen
-- 2.4 Untersuchungsresultate
-- 2.5 Diagnosen
-- 2.6 Medizinische Eignung
-
 Anhang 8
 
 (Art. 67)
@@ -1174,31 +1159,54 @@ Anhang 8
 
 I
 
-Die Verordnung vom 26. Oktober 2011[^19] über den Schutz von Personendaten des Bundespersonals wird aufgehoben.
+Die Verordnung vom 26. Oktober 2011[^42] über den Schutz von Personendaten des Bundespersonals wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^20]
+…[^43]
 
 [^1]: SR 172.220.1
 [^2]: SR 235.2
-[^3]: SR 172.220.111.3
-[^4]: SR 220
-[^5]: SR 412.10
-[^6]: SR 172.220.111.9
-[^7]: SR 510.91
-[^8]: SR 510.911
-[^9]: SR 151.1
-[^10]: SR 235.11
-[^11]: SR 172.010.59
-[^12]: SR 611.01
-[^13]: SR 510.91
-[^14]: SR 510.911
-[^15]: SR 631.061
-[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^17]: SR 172.010.59
-[^18]: SR 172.222.023
-[^19]: [AS 2011 5589; 2013 1617, 2209 Ziff. III; 2015 4095]
-[^20]: Die Änderungen können unter AS 2017 7271 konsultiert werden.
+[^3]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^4]: SR 172.220.111.3
+[^5]: SR 220
+[^6]: SR 412.10
+[^7]: SR 172.220.111.9
+[^8]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^9]: SR 510.91
+[^10]: SR 510.911
+[^11]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^12]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^13]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^14]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^15]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^16]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^17]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^18]: SR 151.1
+[^19]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^20]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^21]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^22]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^23]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^24]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^25]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^26]: SR 235.11
+[^27]: SR 172.010.59
+[^28]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^29]: SR 611.01
+[^30]: SR 510.91
+[^31]: SR 510.911
+[^32]: SR 631.061
+[^33]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^34]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^35]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^36]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^37]: SR 235.11
+[^38]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^39]: SR 172.222.023
+[^40]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^41]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 617).
+[^42]: [AS 2011 5589; 2013 1617, 2209 Ziff. III; 2015 4095]
+[^43]: Die Änderungen können unter AS 2017 7271 konsultiert werden.
