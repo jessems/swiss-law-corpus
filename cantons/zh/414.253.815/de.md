@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.815"
 title: "Studienordnung für den Masterstudiengang Business Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public and Nonprofit Management sowie Unternehmungsentwicklung) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213616/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ c. Marketing,
 d. Public and Nonprofit Management,
 e. Unternehmungsentwicklung.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 1
 
@@ -139,7 +139,7 @@ eine Nachbesserung anbieten.
 2 Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.10
 3 Die Studienleitung entscheidet über Art, Umfang, Form und Zeitpunkt der Nachbesserung.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 3
 
@@ -160,8 +160,8 @@ Masterarbeit
 E. Studienabschluss und Masterdiplom
 Titel
 
-§ 17. Das Masterstudium wird mit dem Titel «Master of Science
-ZFH in Business Administration mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
+§ 17.17 Das Masterstudium wird mit dem Titel «Master of Science
+ZHAW in Business Administration mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
 Abschluss des
 Studiums
@@ -236,9 +236,11 @@ seit 1. April 2020.
 1. Februar 2022.
 16 Fassung gemäss B vom 23. September 2021 (OS 77, 17; ABl 2021-11-12. In
 Kraft seit 1. Februar 2022.
+17 Fassung gemäss B vom 2. Juni 2022 (OS 77, 517; ABl 2022-08-19). In Kraft seit
+1. Januar 2023.
 2
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 5
 
@@ -257,7 +259,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang Business
 Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public and Nonprofit Management sowie Unternehmungsentwicklung) an der Zürcher Hochschule
 für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
-Ressort Lehre
+Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
