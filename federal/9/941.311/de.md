@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/363_375_420"
 title: "Verordnung vom 8. Mai 1934 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollverordnung, EMKV)"
 short: "EMKV"
 lang: "de"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20210901/de/xml/fedlex-data-admin-ch-eli-cc-50-363_375_420-20210901-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20230101/de/xml/fedlex-data-admin-ch-eli-cc-50-363_375_420-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Kontrolle des Verkehrs mit Edelmetallen <br>und Edelmeta
 
 (Edelmetallkontrollverordnung, EMKV)<sup>[^1]</sup>
 
-vom 8. Mai 1934 (Stand am 1. September 2021)
+vom 8. Mai 1934 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -73,16 +73,17 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 - c.[^11] Registrierung der Verantwortlichkeitsmarken (Art. 69–75);
 - d.[^12] Überwachung der amtlichen Prüfung und Punzierung der Edelmetallwaren und der Mehrmetallwaren (Art. 81–123);
 - e.[^13] Anordnung und Überwachung der Diplomprüfung für beeidigte Edelmetallprüfer sowie Ausstellung und Entzug der Diplome (Art. 22 und 25);
-- f. Ausstellung und Entzug der Berufsausübungsbewilligungen für Handelsprüfer (Art. 29 und 34);
-- g.[^14] Erteilung und Entzug der Schmelzbewilligungen (Art. 165, 166*a* und 166*b*);
+- f.[^14] Ausstellung und Entzug der Berufsausübungsbewilligungen als Handelsprüfer (Berufsausübungsbewilligung) sowie der zusätzlichen Bewilligungen für den gewerbsmässigen Handel mit Bankedelmetallen nach Artikel 42<sup>bis</sup> des Gesetzes (zusätzliche Bewilligung) (Art. 29, 29*a*, 29*e* und 34);
+- g.[^15] Erteilung und Entzug der Schmelzbewilligungen (Art. 165, 166*a* und 166*b*);
 - h. Überwachung der Feingehaltsbestimmungen von Schmelzprodukten (Art. 173–178);
-- i.[^15] Registrierung und Aufbewahrung der durch die Kontrollämter, die beeidigten Handelsprüfer und die Inhaber der Schmelzbewilligung eingesandten Dokumente und des übrigen Schriftverkehrs;
-- k.[^16] Beschaffung der neuen und Vernichtung der unbrauchbar gewordenen amtlichen Stempel[^17] (Art. 113 und 114);
-- l.[^18] Überwachung des Inlandmarktes (Art. 15 Abs. 2);
-- [tab] m.[^19] Entscheid von Beschwerden gegen Verfügungen von Kontrollämtern und Handelsprüfern;
-- n.[^20] Rechnungsführung über die in die Bundeskasse fallenden Gebühren.
+- i.[^16] Registrierung und Aufbewahrung der durch die Kontrollämter, die beeidigten Handelsprüfer und die Inhaber der Schmelzbewilligung eingesandten Dokumente und des übrigen Schriftverkehrs;
+- k.[^17] Beschaffung der neuen und Vernichtung der unbrauchbar gewordenen amtlichen Stempel[^18] (Art. 113 und 114);
+- l.[^19] Überwachung des Inlandmarktes (Art. 15 Abs. 2);
+- [tab] m.[^20] Entscheid von Beschwerden gegen Verfügungen von Kontrollämtern und Handelsprüfern;
+- n.[^21] Rechnungsführung über die in die Bundeskasse fallenden Gebühren;
+- o.[^22] Erteilung und Entzug der Ankaufsbewilligungen für Schmelzgut (Art. 172*a* und 172*c*).
 
-###### Art. 5[^21]
+###### Art. 5[^23]
 
 ## IV. Kontrollämter
 
@@ -98,7 +99,7 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 <sup>2</sup> Vor der Errichtung ist die Meinungsäusserung der betreffenden Kantonsregierungen sowie der beteiligten Wirtschaftsverbände einzuholen, denen auch die finanziellen Anforderungen genau mitzuteilen sind, welche für den Fall der Errichtung an sie gestellt werden können. Das Departement kann für diese finanziellen Anforderungen Sicherheiten verlangen.
 
-<sup>3</sup> Das Departement bestimmt die Organisation der eidgenössischen Kontrollämter. Die Beamten und beeidigter Edelmetallprüfer[^22] sind Beamte der Zollverwaltung und unterstehen deren Dienstvorschriften.
+<sup>3</sup> Das Departement bestimmt die Organisation der eidgenössischen Kontrollämter. Die Beamten und beeidigter Edelmetallprüfer[^24] sind Beamte der Zollverwaltung und unterstehen deren Dienstvorschriften.
 
 ##### bb. Kantonale Kontrollämter
 
@@ -128,13 +129,13 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 #### c. Aufhebung von Kontrollämtern
 
-###### Art. 9[^23]
+###### Art. 9[^25]
 
 <sup>1</sup> Die zuständige Kantonsregierung bzw. die interessierten Wirtschaftsverbände sind von der Absicht, ein Kontrollamt aufzuheben, zu unterrichten. Handelt es sich um ein kantonales Kontrollamt, so ist eine angemessene Frist zur Liquidierung zu setzen.
 
 <sup>2</sup> Soll ein kantonales Kontrollamt aufgehoben werden, weil die Einrichtungen und die Geschäftsführung den bestehenden Vorschriften nicht mehr entsprechen, so ist dem Kanton bzw. den beteiligten Gemeinden oder Wirtschaftsverbänden vorher eine angemessene Frist zur Behebung der Mängel einzuräumen.
 
-###### Art. 10–13[^24]
+###### Art. 10–13[^26]
 
 ### 2. Obliegenheiten
 
@@ -152,7 +153,7 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 #### b. Bestimmung der Zuständigkeit
 
-###### Art. 15[^25]
+###### Art. 15[^27]
 
 <sup>1</sup> Das Zentralamt teilt den eidgenössischen und kantonalen Kontrollämtern einen bestimmten örtlichen Geschäftskreis zu. Bei kantonalen Kontrollämtern soll der Geschäftskreis in der Regel nicht über das Gebiet des betreffenden Kantons hinausreichen.
 
@@ -186,7 +187,7 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 <sup>1</sup> Das Kontrollamt führt eine Geschäftskontrolle, worin fortlaufend der Eingang der ihm zur Behandlung übergebenen Waren, die Behandlung und die Rücksendung der Waren einzutragen ist. Jedes Geschäft wird mit einer Kontrollnummer versehen.
 
-<sup>2</sup> …[^26]
+<sup>2</sup> …[^28]
 
 <sup>3</sup> Über seine Einnahmen und Ausgaben hat das Kontrollamt ein Kassabuch zu führen.
 
@@ -204,7 +205,7 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 ## V. Amtliche <br>beeidigte Edelmetallprüfer
 
-### 1. Diplom für Edelmetallprüfer<sup>[^27]</sup>
+### 1. Diplom für Edelmetallprüfer<sup>[^29]</sup>
 
 #### a. Inhalt
 
@@ -212,15 +213,15 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 <sup>1</sup> Als amtliche beeidigte Edelmetallprüfer dürfen bei einem Kontrollamt nur Inhaber des eidgenössischen Diplom für Edelmetallprüfer angestellt werden.
 
-<sup>2</sup> Das Diplom für Edelmetallprüfer wird beim Vorhandensein der persönlichen Voraussetzungen nach mit Erfolg abgelegter eidgenössischer Diplomprüfung für Edelmetallprüfer[^28] durch das Zentralamt ausgestellt.
+<sup>2</sup> Das Diplom für Edelmetallprüfer wird beim Vorhandensein der persönlichen Voraussetzungen nach mit Erfolg abgelegter eidgenössischer Diplomprüfung für Edelmetallprüfer[^30] durch das Zentralamt ausgestellt.
 
 #### b. Persönliche Voraussetzungen
 
-###### Art. 21[^29]
+###### Art. 21[^31]
 
-<sup>1</sup> Bewerber für das eidgenössische Edelmetallprüferdiplom müssen mindestens 20 Jahre alt sein und über einen guten Leumund verfügen. Der gute Leumund ist durch einen Auszug aus dem Schweizerischen Strafregister zu belegen.[^30]
+<sup>1</sup> Bewerber für das eidgenössische Edelmetallprüferdiplom müssen mindestens 20 Jahre alt sein und über einen guten Leumund verfügen. Der gute Leumund ist durch einen Auszug aus dem Schweizerischen Strafregister zu belegen.[^32]
 
-<sup>2</sup> Der Bewerber muss bei einem eidgenössischen oder kantonalen Kontrollamt oder einem Handelsprüfer eine entsprechende Ausbildung durchlaufen und zudem die zentralen Kurse beim Zentralamt besucht haben.[^31]
+<sup>2</sup> Der Bewerber muss bei einem eidgenössischen oder kantonalen Kontrollamt oder einem Handelsprüfer eine entsprechende Ausbildung durchlaufen und zudem die zentralen Kurse beim Zentralamt besucht haben.[^33]
 
 <sup>3</sup> Das Eidgenössische Finanzdepartement regelt die Zulassungsbedingungen zur Ausbildung und erlässt Vorschriften über den Inhalt und die Dauer der Ausbildung und der zentralen Kurse sowie über die Prüfungsanforderungen.
 
@@ -232,15 +233,15 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 ###### Art. 22
 
-<sup>1</sup> Die eidgenössische Diplomprüfung für Edelmetallprüfer wird durch eine Kommission von drei Mitgliedern abgenommen. Diese besteht aus einem leitenden Angestellten des Zentralamtes, aus einer sachverständigen Person und einem beeidigten Edelmetallprüfer.[^32] Die beiden letztgenannten Mitglieder werden vom Bundesrat auf eine Amtsdauer von drei Jahren[^33] ernannt.
+<sup>1</sup> Die eidgenössische Diplomprüfung für Edelmetallprüfer wird durch eine Kommission von drei Mitgliedern abgenommen. Diese besteht aus einem leitenden Angestellten des Zentralamtes, aus einer sachverständigen Person und einem beeidigten Edelmetallprüfer.[^34] Die beiden letztgenannten Mitglieder werden vom Bundesrat auf eine Amtsdauer von drei Jahren[^35] ernannt.
 
 <sup>2</sup> Die Prüfungskommission versammelt sich auf Einladung ihres Präsidenten.
 
-<sup>3</sup> …[^34]
+<sup>3</sup> …[^36]
 
 ##### bb. Durchführung der Prüfungen
 
-###### Art. 23[^35]
+###### Art. 23[^37]
 
 <sup>1</sup> Die eidgenössischen Diplomprüfungen für Edelmetallprüfer werden nach Bedarf auf Anordnung des Zentralamtes durchgeführt.
 
@@ -260,7 +261,7 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 <sup>1</sup> Gestützt auf die Empfehlung der Prüfungskommission stellt das Zentralamt das eidgenössische Diplom für Edelmetallprüfer aus und beeidigt den Kandidaten, welcher den Eid oder das Gelübde auf getreue Erfüllung seiner Amtspflichten ablegt.
 
-<sup>2</sup> …[^36]
+<sup>2</sup> …[^38]
 
 ### 2. Berufspflichten
 
@@ -274,31 +275,83 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 <sup>4</sup> Widerhandlungen gegen die Vorschriften des Gesetzes, die sie bei Ausübung ihrer Tätigkeit wahrnehmen, haben sie unverzüglich dem Leiter des Kontrollamtes anzuzeigen.
 
-###### Art. 27[^37]
+###### Art. 27[^39]
 
 ## VI. Handelsprüfer
 
-### 1. Umschreibung der Tätigkeit<sup>[^38]</sup>
+### 1. Umschreibung der Tätigkeit<sup>[^40]</sup>
 
 ###### Art. 28
 
-<sup>1</sup> Die Handelsprüfer sind befugt, im Auftrag Dritter Feingehaltsbestimmungen von Schmelzgut und Schmelzprodukten vorzunehmen.[^39]
+<sup>1</sup> Die Handelsprüfer sind befugt, im Auftrag Dritter Feingehaltsbestimmungen von Schmelzgut und Schmelzprodukten vorzunehmen.[^41]
 
-<sup>2</sup> Es ist ihnen untersagt, amtliche Prüfungen und Punzierungen von Edelmetallwaren vorzunehmen.[^40]
+<sup>2</sup> Es ist ihnen untersagt, amtliche Prüfungen und Punzierungen von Edelmetallwaren vorzunehmen.[^42]
 
-<sup>3</sup> Für den Erwerb einer Schmelzbewilligung sind die Vorschriften der Artikel 165–165*c* anwendbar.[^41]
+<sup>3</sup> Für den Erwerb einer Schmelzbewilligung sind die Vorschriften der Artikel 165–165*c* anwendbar.[^43]
 
-### 2. Berufsausübungsbewilligung
+### 2a. Berufsausübungsbewilligung
 
-###### Art. 29[^42]
+###### Art. 29[^44]
 
-<sup>1</sup> Zur Berufsausübung als Handelsprüfer bedarf es einer Berufsausübungsbewilligung des Zentralamtes. Einer Firma kann die Berufsausübungsbewilligung als Handelsprüfer erteilt werden, wenn sie mindestens einen beeidigten Edelmetallprüfer beschäftigt.
+<sup>1</sup> Zur Berufsausübung als Handelsprüfer bedarf es einer Berufsausübungsbewilligung des Zentralamtes. Einer Firma kann die Berufsausübungsbewilligung erteilt werden, wenn sie mindestens einen beeidigten Edelmetallprüfer beschäftigt.
 
-<sup>2</sup> Die Berufsausübungsbewilligung als Handelsprüfer ist schriftlich beim Zentralamt zu beantragen.
+<sup>2</sup> Die Berufsausübungsbewilligung ist schriftlich beim Zentralamt zu beantragen.
 
 <sup>3</sup> Sind die Voraussetzungen erfüllt, so erteilt das Zentralamt die Berufsausübungsbewilligung und macht dies im Schweizerischen Handelsamtsblatt bekannt.
 
-<sup>4</sup> Das Zentralamt führt ein Register der Bewilligungsinhaber und veröffentlicht dessen Inhalt periodisch.
+<sup>4</sup> Das Zentralamt führt ein Register der Inhaber einer Berufsausübungsbewilligung und veröffentlicht dessen Inhalt periodisch.
+
+### 2b. Zusätzliche Bewilligung für den Handel mit Bankedelmetallen
+
+###### Art. 29a[^45]
+
+<sup>1</sup> Die zusätzliche Bewilligung ist schriftlich beim Zentralamt zu beantragen.
+
+<sup>2</sup> Gesellschaften, die einer Gruppengesellschaft angehören und gewerbsmässig mit Bankedelmetallen handeln, bedürfen je einer eigenen zusätzlichen Bewilligung des Zentralamtes.
+
+<sup>3</sup> Als gewerbsmässig gilt der Handel mit Bankedelmetallen im Rahmen einer selbstständigen, auf dauernden Erwerb ausgerichteten wirtschaftlichen Tätigkeit.
+
+### 2c. Belege
+
+###### Art. 29b[^46]
+
+<sup>1</sup>
+
+Das Gesuch um eine zusätzliche Bewilligung muss folgende Angaben und Unterlagen enthalten:
+
+- a. einen Auszug aus dem Handelsregister der Gesellschaft, beziehungsweise eine Wohnsitzbescheinigung der natürlichen Person;
+- b. einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und, gegebenenfalls, der Gruppenstruktur;
+- c. Angaben über alle im In- und Ausland hängigen oder abgeschlossenen Zivil-, Straf-, Verwaltungs-, Aufsichts-, Betreibungs- oder Konkursverfahren gegen die mit der Verwaltung und Geschäftsführung betrauten Personen und gegen Personen, die an dem Handelsprüfer qualifiziert beteiligt sind, sofern sich diese Angaben auf den guten Ruf und die Gewähr für die Erfüllung der Pflichten nach dem Geldwäschereigesetz vom 10. Oktober 1997[^47] (GwG) auswirken könnten;
+- d. die internen Weisungen zur Betriebsorganisation, mit denen die Erfüllung der Sorgfaltspflichten für Finanzintermediäre nach den Artikeln 3–8 GwG sicherstellt wird;
+- e. Strafregisterauszüge der mit der Verwaltung und Geschäftsführung betrauten Personen sowie der Personen, die an dem Handelsprüfer qualifiziert beteiligt sind.
+
+<sup>2</sup> Das Zentralamt kann zusätzliche Nachweise verlangen, soweit dies zur Prüfung der Gewähr für die Erfüllung der Pflichten nach dem GwG erforderlich ist.
+
+### 2d. Bekanntmachung und Registerführung
+
+###### Art. 29c[^48]
+
+Für die Bekanntmachung, Führung und Veröffentlichung des Inhalts des Registers über die Inhaber einer zusätzlichen Bewilligung sind Artikel 29 Absätze 3 und 4 sinngemäss anwendbar.
+
+### 2e. Änderung von Tatsachen
+
+###### Art. 29d[^49]
+
+<sup>1</sup> Inhaber einer zusätzlichen Bewilligung melden dem Zentralamt unverzüglich jegliche Änderung von Tatsachen, die der Bewilligung zugrunde liegen.
+
+<sup>2</sup> Sind die Änderungen von wesentlicher Bedeutung, so ist vor der Weiterführung der Tätigkeit eine schriftliche Bewilligung des Zentralamtes einzuholen.
+
+### 2f. Entzug der zusätzlichen Bewilligung
+
+###### Art. 29e[^50]
+
+<sup>1</sup> Erfüllt der Inhaber einer zusätzlichen Bewilligung die in Artikel 42<sup>bis</sup> des Gesetzes genannten Voraussetzungen nicht mehr, namentlich weil er aufsichtsrechtliche Bestimmungen schwer verletzt hat, so entzieht ihm das Zentralamt die Bewilligung.
+
+<sup>2</sup> Das Zentralamt gibt dem Inhaber der zusätzlichen Bewilligung von den Entziehungsgründen schriftlich Kenntnis und setzt ihm eine angemessene Frist zur Einreichung einer schriftlichen Vernehmlassung.
+
+<sup>3</sup> Nach dem Eingang der Vernehmlassung ordnet es die erforderlichen Untersuchungsmassnahmen an und trifft hierauf seinen Entscheid. Es teilt dem Inhaber der zusätzlichen Bewilligung den Entscheid schriftlich mit.
+
+<sup>4</sup> Wird die zusätzliche Bewilligung entzogen, so macht das Zentralamt dies im Schweizerischen Handelsamtsblatt bekannt.
 
 ### 3. Stempelzeichen
 
@@ -306,9 +359,9 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 <sup>1</sup> Der Handelsprüfer hat ein Stempelzeichen zu führen, das er den von ihm geprüften Schmelzprodukten aufdrückt (Art. 173–176).
 
-<sup>2</sup> Das Stempelzeichen besteht aus dem umrahmten ausgeschriebenen oder abgekürzten Namen des Inhabers und dem Wort «Prüfer». Ist der Handelsprüfer gleichzeitig Inhaber einer Schmelzbewilligung (Art. 30 Abs. 1 des Gesetzes), so kann er ein kombiniertes Prüfer-Schmelzerzeichen hinterlegen.[^43]
+<sup>2</sup> Das Stempelzeichen besteht aus dem umrahmten ausgeschriebenen oder abgekürzten Namen des Inhabers und dem Wort «Prüfer». Ist der Handelsprüfer gleichzeitig Inhaber einer Schmelzbewilligung (Art. 30 Abs. 1 des Gesetzes), so kann er ein kombiniertes Prüfer-Schmelzerzeichen hinterlegen.[^51]
 
-<sup>3</sup> Für die Hinterlegung eines Prüfer- oder Prüfer-Schmelzerzeichens gelten sinngemäss die Vorschriften für die Hinterlegung einer Verantwortlichkeitsmarke nach dem 4. Abschnitt.[^44]
+<sup>3</sup> Für die Hinterlegung eines Prüfer- oder Prüfer-Schmelzerzeichens gelten sinngemäss die Vorschriften für die Hinterlegung einer Verantwortlichkeitsmarke nach dem 4. Abschnitt.[^52]
 
 <sup>4</sup> Das bewilligte Stempelzeichen wird zugleich mit der Publikation der Berufsausübungsbewilligung im Schweizerischen Handelsamtsblatt bekanntgemacht.
 
@@ -322,11 +375,11 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 ### 5. …
 
-###### Art. 32[^45]
+###### Art. 32[^53]
 
 ### 6. Registrierung
 
-###### Art. 33[^46]
+###### Art. 33[^54]
 
 <sup>1</sup> Die Handelsprüfer haben die Dokumente sowie die ihre Feingehaltsproben betreffenden Berechnungen, Resultate und Feststellungen zu registrieren.
 
@@ -338,11 +391,128 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 <sup>1</sup> Der Handelsprüfer haftet für jeden durch fehlerhafte oder unsorgfältige Ausübung seiner Tätigkeit entstandenen Schaden. Jede Haftung des Bundes ist ausgeschlossen. Der Schadenersatz ist durch Klage bei den zuständigen Zivilgerichten geltend zu machen.
 
-<sup>2</sup> Bei schweren Verstössen gegen die dem Handelsprüfer obliegenden Verpflichtungen sowie wegen nachgewiesener Unfähigkeit kann das Zentralamt eine von ihm gewährte Berufsausübungsbewilligung entziehen. Es hat hierbei zunächst dem betreffenden Handelsprüfer Gelegenheit zur Vernehmlassung zu geben; diese ist schriftlich und mit den nötigen Beweismitteln einzureichen. Die Entziehung ist schriftlich und unter Angabe der Gründe mitzuteilen. …[^47] Eine rechtskräftig gewordene Entziehung der Berufsausübungsbewilligung ist im Schweizerischen Handelsamtsblatt bekanntzumachen.
+<sup>2</sup> Bei schweren Verstössen gegen die dem Handelsprüfer obliegenden Verpflichtungen sowie wegen nachgewiesener Unfähigkeit kann das Zentralamt eine von ihm gewährte Berufsausübungsbewilligung entziehen. Es hat hierbei zunächst dem betreffenden Handelsprüfer Gelegenheit zur Vernehmlassung zu geben; diese ist schriftlich und mit den nötigen Beweismitteln einzureichen. Die Entziehung ist schriftlich und unter Angabe der Gründe mitzuteilen. …[^55] Eine rechtskräftig gewordene Entziehung der Berufsausübungsbewilligung ist im Schweizerischen Handelsamtsblatt bekanntzumachen.
 
-<sup>3</sup> Die Geschäftslokalitäten, die Berufsausübung, die Register- und Buchführung sowie die Warenlager der Handelsprüfer sind vom Zentralamt zu inspizieren.[^48]
+<sup>3</sup> Die Geschäftslokalitäten, die Berufsausübung, die Register- und Buchführung sowie die Warenlager der Handelsprüfer sind vom Zentralamt zu inspizieren.[^56]
 
-# Zweiter Abschnitt:[^49] Begriffe und Bestimmungen über die Warenkategorien <br>und den Feingehalt[^50]
+### 8. Bearbeitung von Daten bei der Aufsicht über den Handel mit Bankedelmetallen
+
+#### a. Grundsatz
+
+###### Art. 34a[^57]
+
+<sup>1</sup> Das Zentralamt bearbeitet im Rahmen der Aufsicht nach Artikel 12 Buchstabe b<sup>ter</sup> GwG[^58] und Artikel 42<sup>ter</sup> des Gesetzes Daten, einschliesslich Personendaten.
+
+<sup>2</sup>
+
+Diese Daten werden für folgende Zwecke bearbeitet:
+
+- a. die Prüfung der Beaufsichtigten;
+- b. die Aufsicht;
+- c. die Führung eines Verfahrens;
+- d. die Beurteilung der Gewähr für die Erfüllung der Pflichten nach dem GwG;
+- e. die nationale und internationale Amts- und Rechtshilfe.
+
+<sup>3</sup> Das Zentralamt führt ein Verzeichnis der Beaufsichtigten.
+
+#### b. Bearbeitete Daten
+
+###### Art. 34b[^59]
+
+<sup>1</sup> Die Daten dürfen nur für die Kontrolle der Einhaltung der Sorgfaltspflichten bearbeitet werden.
+
+<sup>2</sup>
+
+Das Zentralamt sammelt und bearbeitet dazu folgende Daten:
+
+- a.
+  Auszüge aus:
+  - 1. dem Handelsregister,
+  - 2. dem Betreibungsregister,
+  - 3. dem Konkursregister,
+  - 4. dem Strafregister;
+- b. interne Weisungen zur Betriebsorganisation, mit denen die Erfüllung der Sorgfaltspflichten nach den Artikeln 3–8 GwG[^60] sichergestellt werden;
+- c.
+  Identifikationsmerkmale und Belege zu den mit der Verwaltung und Geschäftsführung betrauten Personen:
+  - 1. für natürliche Personen: Name, Vorname, Geburtsdatum, Wohnsitzadresse, Staatsangehörigkeit sowie Art und Nummer der Identifikationsnachweise,
+  - 2. für juristische Personen: Firma und Domiziladresse;
+- d.
+  Identifikationsmerkmale und Belege zu den an Vermögenswerten berechtigten Personen:
+  - 1. für natürliche Personen: Name, Vorname, Geburtsdatum, Wohnsitzadresse, Staatsangehörigkeit sowie Art und Nummer der Identifikationsnachweise,
+  - 2. für juristische Personen: Firma und Domiziladresse;
+- e. Unterlagen über Geschäftsbeziehungen sowie Transaktionen mit erhöhten Risiken;
+- f. Unterlagen über die Feingehaltsbestimmungen und die dafür bezogenen Gebühren;
+- g.
+  Ausbildung und berufliche Tätigkeit:
+  - 1. Nachweise über Aus- und Weiterbildung,
+  - 2. berufliche Qualifikationen und Tätigkeiten,
+  - 3. Arbeitsort und Arbeitgeber;
+- h. Unterlagen über die Identifikation von Personen, von denen Schmelzgut- oder Schmelzprodukte angenommen wurden;
+- i. zusätzliche Aufzeichnungen über den Zeitpunkt der Warenannahme, Art und Menge der angenommenen Ware, Verarbeitung derselben und Erledigung des Geschäfts;
+- j. firmenspezifische Risikobeurteilung betreffend globale Rechts- und Reputationsrisiken;
+- k. Unterlagen zur sorgfältigen Auswahl des Personals und zu dessen regelmässiger Ausbildung.
+
+#### c. Datenbeschaffung
+
+###### Art. 34c[^61]
+
+<sup>1</sup>
+
+Das Zentralamt beschafft Daten bei:
+
+- a. Beaufsichtigten;
+- b. Arbeitgebern;
+- c. der betroffenen Person;
+- d. Gesuchstellern;
+- e. in- und ausländischen Behörden;
+- f. Verfahrensparteien.
+
+<sup>2</sup> Das Zentralamt kann auch Daten in die Sammlung aufnehmen, die ihm Dritte zur Kenntnis bringen, sofern es sich um Daten nach Artikel 34*b* handelt.
+
+#### d. Übermittlung der Daten an Prüfbeauftragte
+
+###### Art. 34d[^62]
+
+Das Zentralamt kann im Rahmen der Aufsicht Personendaten, die nicht öffentlich zugänglich sind, Prüfbeauftragten übermitteln und durch diese bearbeiten lassen, wenn:
+
+- a. die Datenbearbeitung zur Auftragserfüllung erforderlich ist; und
+- b. angemessene organisatorische und technische Vorkehrungen getroffen werden, um sicherzustellen, dass die Daten nur weisungsgemäss bearbeitet und vor unbefugtem Bearbeiten geschützt werden.
+
+#### e. Rechte der betroffenen Personen
+
+###### Art. 34e[^63]
+
+Die Rechte der betroffenen Personen, insbesondere das Recht auf Auskunft, auf Berichtigung und auf Vernichtung der Daten, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^64] über den Datenschutz.
+
+#### f. Datenberichtigung
+
+###### Art. 34f[^65]
+
+Das Zentralamt berichtigt oder vernichtet umgehend Daten, die unrichtig oder unvollständig sind oder nicht einem Zweck nach Artikel 34*a* Absatz 2 dienen.
+
+#### g. Datensicherheit
+
+###### Art. 34g[^66]
+
+<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^67] zum Bundesgesetz über den Datenschutz sowie die Cyberrisikenverordnung vom 27. Mai 2020[^68].
+
+<sup>2</sup> Daten, Programme und dazugehörige Dokumentationen sind gegen unbefugtes Bearbeiten sowie gegen Zerstörung und Entwendung zu schützen. Sie müssen wiederhergestellt werden können.
+
+#### h. Dauer der Aufbewahrung und Löschen der Daten
+
+###### Art. 34h[^69]
+
+<sup>1</sup> Die gespeicherten Daten werden ab dem Zeitpunkt der Beschaffung durch das Zentralamt während höchstens zehn Jahren aufbewahrt. Die Einträge werden einzeln gelöscht.
+
+<sup>2</sup> Ist eine Person unter mehreren Einträgen erfasst, löscht das Zentralamt lediglich diejenigen Daten, deren Aufbewahrungsfrist abgelaufen ist. Die Identifikationsmerkmale nach Artikel 34*b* Absatz 2 Buchstaben c und d werden gleichzeitig mit dem letzten die Person betreffenden Eintrag gelöscht.
+
+#### i. Übergabe der Daten und der Dokumente an das Bundesarchiv
+
+###### Art. 34i[^70]
+
+Die Ablieferung von Daten und Unterlagen des Zentralamtes an das Bundesarchiv richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^71] und nach seinen Ausführungsvorschriften.
+
+# Zweiter Abschnitt:[^72] Begriffe und Bestimmungen über die Warenkategorien <br>und den Feingehalt[^73]
 
 ## Legierung und Feingehalt
 
@@ -356,7 +526,7 @@ Das Zentralamt besorgt alle Geschäfte, welche die Überwachung des Verkehrs mit
 
 ## Abfälle
 
-###### Art. 35a[^51]
+###### Art. 35a[^74]
 
 Als Abfälle aus der Bearbeitung von Edelmetallen oder ihrer Legierungen im Sinne von Artikel 1 Absatz 3 Buchstabe b des Gesetzes gelten:
 
@@ -441,7 +611,7 @@ Das Zentralamt erlässt die nötigen Vorschriften über:
 - a. die zulässigen Oberflächenveredlungen für Edelmetallwaren, Mehrmetallwaren und Plaquéwaren;
 - b. die Farbkombinationen von Metalllegierungen bei zusammengesetzten Waren und Mehrmetallwaren.
 
-# Dritter Abschnitt:[^52] Angabe des Feingehalts, Bezeichnungen und Vermerke
+# Dritter Abschnitt:[^75] Angabe des Feingehalts, Bezeichnungen und Vermerke
 
 ## Ausnahmen
 
@@ -503,7 +673,7 @@ Bei Mehrmetallwaren müssen die Teile aus Edelmetall und die Teile aus Nichtedel
 
 ## Plaquéwaren
 
-###### Art. 49[^53]
+###### Art. 49[^76]
 
 <sup>1</sup>
 
@@ -555,7 +725,7 @@ Die Bezeichnung von Tafelgeräten und -bestecken mit der Angabe der abgeschieden
 
 ## Fournituren und <br>Halbfabrikate
 
-###### Art. 52[^54]
+###### Art. 52[^77]
 
 <sup>1</sup> Lose Bestandteile (Fournituren) sowie Halbfabrikate können mit der Feingehaltsangabe und einer Verantwortlichkeitsmarke versehen werden. Wer die Produkte zusammensetzt oder fertigstellt, ist dafür verantwortlich, dass Bezeichnung und Zusammensetzung der Waren übereinstimmen.
 
@@ -565,11 +735,11 @@ Die Bezeichnung von Tafelgeräten und -bestecken mit der Angabe der abgeschieden
 
 *Aufgehoben*
 
-# Vierter Abschnitt:[^55] Verantwortlichkeitsmarke
+# Vierter Abschnitt:[^78] Verantwortlichkeitsmarke
 
 ## Verantwortlichkeit
 
-###### Art. 58[^56]
+###### Art. 58[^79]
 
 <sup>1</sup> Mit dem Anbringen oder Anbringenlassen der Verantwortlichkeitsmarke wird der Markeninhaber verantwortlich für die Richtigkeit der auf den Gegenständen angebrachten Bezeichnungen.
 
@@ -798,7 +968,7 @@ Das Register enthält folgende Angaben:
 
 ###### Art. 81
 
-<sup>1</sup> Durch die amtliche Prüfung wird festgestellt, ob die Edelmetall- und die Mehrmetallwaren den gesetzlichen Feingehalt aufweisen und den anderen materiellen Erfordernissen entsprechen und ob sie die vorgeschriebenen Bezeichnungen und Vermerke tragen.[^57]
+<sup>1</sup> Durch die amtliche Prüfung wird festgestellt, ob die Edelmetall- und die Mehrmetallwaren den gesetzlichen Feingehalt aufweisen und den anderen materiellen Erfordernissen entsprechen und ob sie die vorgeschriebenen Bezeichnungen und Vermerke tragen.[^80]
 
 <sup>2</sup> Sind die gesetzlichen Vorschriften erfüllt, so wird dies durch Aufdruck des amtlichen Stempels beurkundet.
 
@@ -808,17 +978,17 @@ Das Register enthält folgende Angaben:
 
 ###### Art. 82
 
-<sup>1</sup> Uhrgehäuse aus Edelmetall dürfen nicht in Verkehr gebracht werden, bevor sie amtlich geprüft und gestempelt worden sind.[^58] Diese Vorschrift findet auch Anwendung auf Uhrgehäuse, die zur Ausfuhr bestimmt sind und einen von der Gesetzgebung des Bestimmungslandes geforderten Feingehalt aufweisen.
+<sup>1</sup> Uhrgehäuse aus Edelmetall dürfen nicht in Verkehr gebracht werden, bevor sie amtlich geprüft und gestempelt worden sind.[^81] Diese Vorschrift findet auch Anwendung auf Uhrgehäuse, die zur Ausfuhr bestimmt sind und einen von der Gesetzgebung des Bestimmungslandes geforderten Feingehalt aufweisen.
 
 <sup>2</sup> Uhrgehäuse gelten als in Verkehr gesetzt, sobald sie die Fabrik des Gehäusefabrikanten verlassen haben.
 
 <sup>3</sup> Die amtliche Prüfung ist vom Gehäusefabrikanten gemäss Artikel 13 Absatz 1 des Gesetzes beim Kontrollamt seines Geschäftskreises nachzusuchen.
 
-<sup>4</sup> Für Uhrgehäuse in rohem oder fertigem Zustand, die direkt nach Staaten versandt werden, welche die obligatorische Prüfung der Uhrgehäuse vorschreiben, kann von der amtlichen Stempelung Umgang genommen werden. Vorbehalten bleiben die Vorschriften des Artikels 138. Das Zentralamt stellt anhand der ausländischen gesetzlichen Bestimmungen die Fälle fest, in denen die genannte Voraussetzung zutrifft und bringt sie durch zweckdienliche Aufstellung von Wegleitungen mit periodischen Nachträgen den Interessenten zur Kenntnis. Diese Wegleitungen werden den zur Ausfuhrabfertigung zuständigen Zollstellen mitgeteilt.[^59]
+<sup>4</sup> Für Uhrgehäuse in rohem oder fertigem Zustand, die direkt nach Staaten versandt werden, welche die obligatorische Prüfung der Uhrgehäuse vorschreiben, kann von der amtlichen Stempelung Umgang genommen werden. Vorbehalten bleiben die Vorschriften des Artikels 138. Das Zentralamt stellt anhand der ausländischen gesetzlichen Bestimmungen die Fälle fest, in denen die genannte Voraussetzung zutrifft und bringt sie durch zweckdienliche Aufstellung von Wegleitungen mit periodischen Nachträgen den Interessenten zur Kenntnis. Diese Wegleitungen werden den zur Ausfuhrabfertigung zuständigen Zollstellen mitgeteilt.[^82]
 
 ### 2. Stempelung von Mehrmetallwaren
 
-###### Art. 83[^60]
+###### Art. 83[^83]
 
 Nur diejenigen Mehrmetallwaren, welche auf den Edelmetallteilen eine Feingehaltsangabe und eine Verantwortlichkeitsmarke tragen, können amtlich gestempelt werden.
 
@@ -828,7 +998,7 @@ Nur diejenigen Mehrmetallwaren, welche auf den Edelmetallteilen eine Feingehalts
 
 #### a. Gesuch
 
-###### Art. 84[^61]
+###### Art. 84[^84]
 
 Das Gesuch zur amtlichen Stempelung enthält ein genaues Verzeichnis der eingereichten Waren.
 
@@ -840,17 +1010,17 @@ Das Gesuch zur amtlichen Stempelung enthält ein genaues Verzeichnis der eingere
 
 <sup>2</sup> Umfasst die Sendung verschiedenartige Waren, so sind diese nach Arten und nach Feingehalten geordnet zur Kontrolle zu stellen.
 
-<sup>3</sup> Uhrgehäuse sind geöffnet zur amtlichen Stempelung vorzulegen.[^62]
+<sup>3</sup> Uhrgehäuse sind geöffnet zur amtlichen Stempelung vorzulegen.[^85]
 
-<sup>4</sup> Die Waren müssen vollständig zur amtlichen Stempelung vorgewiesen werden. Werden nur Teile einer Ware amtlich gestempelt, so übernimmt der Gesuchsteller mit seiner Unterschrift die Verantwortung dafür, dass die fertigen Gegenstände den gesetzlichen Vorschriften entsprechen.[^63]
+<sup>4</sup> Die Waren müssen vollständig zur amtlichen Stempelung vorgewiesen werden. Werden nur Teile einer Ware amtlich gestempelt, so übernimmt der Gesuchsteller mit seiner Unterschrift die Verantwortung dafür, dass die fertigen Gegenstände den gesetzlichen Vorschriften entsprechen.[^86]
 
-<sup>5</sup> Die Waren sind möglichst in einem Fabrikationsstadium vorzuweisen, in dem die Risiken einer Beschädigung auf ein Minimum beschränkt sind. Sie müssen in der Fertigung so weit fortgeschritten sein, dass beim Fertigstellen die aufgedrückten Stempel sowie die Ware selbst keine Veränderungen erfahren können.[^64]
+<sup>5</sup> Die Waren sind möglichst in einem Fabrikationsstadium vorzuweisen, in dem die Risiken einer Beschädigung auf ein Minimum beschränkt sind. Sie müssen in der Fertigung so weit fortgeschritten sein, dass beim Fertigstellen die aufgedrückten Stempel sowie die Ware selbst keine Veränderungen erfahren können.[^87]
 
-###### Art. 86[^65]
+###### Art. 86[^88]
 
 ### 2. Formelle <br>Prüfung
 
-###### Art. 87[^66]
+###### Art. 87[^89]
 
 <sup>1</sup> Das Kontrollamt prüft, ob die vorgelegten Waren mit den Angaben auf dem Gesuch übereinstimmen und ob ihre Bezeichnung den Vorschriften entspricht.
 
@@ -858,29 +1028,29 @@ Das Gesuch zur amtlichen Stempelung enthält ein genaues Verzeichnis der eingere
 
 <sup>3</sup> Stimmen die Waren nicht mit den Angaben im Gesuch überein oder sind sie nicht richtig bezeichnet, so verweigert das Kontrollamt die amtliche Stempelung.
 
-###### Art. 88–90[^67]
+###### Art. 88–90[^90]
 
 ### 3. Materielle Prüfung
 
 #### a. …
 
-###### Art. 91[^68]
+###### Art. 91[^91]
 
 <sup>1</sup> Die Prüfung des Feingehaltes erstreckt sich auf alle Teile der Ware.
 
 <sup>2</sup> Das Zentralamt legt fest, welche Probeverfahren anzuwenden sind.
 
-###### Art. 92[^69]
+###### Art. 92[^92]
 
 #### b. Art der <br>Probenahme
 
-###### Art. 93[^70]
+###### Art. 93[^93]
 
 Für die analytische Probe wird von den Waren die benötigte Materialmenge entweder durch Wegschaben oder durch Wegschneiden entnommen. Die Probe wird am gereinigten Material, ohne Oberflächenveredelung, Lote, Rückstände oder andere Substanzen, vorgenommen.
 
-###### Art. 94[^71]
+###### Art. 94[^94]
 
-#### c. Rückgabe des Probematerials<sup>[^72]</sup>
+#### c. Rückgabe des Probematerials<sup>[^95]</sup>
 
 ###### Art. 95
 
@@ -888,7 +1058,7 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 <sup>2</sup> Ein Ersatz für die Gewichtsverminderung wird bei ordnungsgemässer Vornahme der Proben nicht geschuldet.
 
-#### d. Strichproben<sup>[^73]</sup>
+#### d. Strichproben<sup>[^96]</sup>
 
 ###### Art. 96
 
@@ -898,11 +1068,11 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 #### e. Zertifiziertes Material
 
-###### Art. 97[^74]
+###### Art. 97[^97]
 
 <sup>1</sup> Mit dem Hersteller kann eine schriftliche Vereinbarung abgeschlossen werden über die Konformitätsbewertung von zertifiziertem Material.
 
-<sup>2</sup> Das Zentralamt erlässt Weisungen über die Rahmenbedingungen der Vereinbarungen.[^75]
+<sup>2</sup> Das Zentralamt erlässt Weisungen über die Rahmenbedingungen der Vereinbarungen.[^98]
 
 ## IV. Beanstandungsverfahren
 
@@ -918,7 +1088,7 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 ### 2. Einsendung an das Zentralamt
 
-###### Art. 99[^76]
+###### Art. 99[^99]
 
 <sup>1</sup> Das Kontrollamt sendet dem Zentralamt einen Bericht über den Grund und den Umfang der Beanstandung.
 
@@ -932,11 +1102,11 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 <sup>1</sup> Das Zentralamt ordnet die Überprüfung der ihm eingesandten Waren durch eine Oberexpertise an (Art. 17 Abs. 1 des Gesetzes).
 
-<sup>2</sup> Die Oberexpertise wird durch die Organe des Zentralamtes oder in Ausnahmefällen durch ein anderes Kontrollamt ausgeführt.[^77]
+<sup>2</sup> Die Oberexpertise wird durch die Organe des Zentralamtes oder in Ausnahmefällen durch ein anderes Kontrollamt ausgeführt.[^100]
 
 #### b. Art der Überprüfung
 
-###### Art. 101[^78]
+###### Art. 101[^101]
 
 <sup>1</sup> Für die Gegenexpertise sind die Artikel 93 und 95 anwendbar.
 
@@ -950,7 +1120,7 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 <sup>2</sup> Die Ware wird dem Kontrollamt zurückgesandt, das ohne weitere Überprüfung die Stempelung vorzunehmen hat.
 
-<sup>3</sup> …[^79]
+<sup>3</sup> …[^102]
 
 #### d. Feststellung eines Vergehens
 
@@ -976,7 +1146,7 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 <sup>1</sup> In der Regel sind die beanstandeten Waren unbrauchbar zu machen. Werden nur einzelne Teile beanstandet, so werden nur diese unbrauchbar gemacht.
 
-<sup>2</sup> Die unbrauchbar gemachten Gegenstände werden dem Gesuchsteller zurückgegeben.[^80]
+<sup>2</sup> Die unbrauchbar gemachten Gegenstände werden dem Gesuchsteller zurückgegeben.[^103]
 
 <sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Verantwortlichkeit der Beamten und beeidigten Edelmetallprüfer für den Fall einer ungerechtfertigten Zerstörung von Waren.
 
@@ -992,7 +1162,7 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 ### 5. Kosten
 
-###### Art. 107[^81]
+###### Art. 107[^104]
 
 <sup>1</sup> Bei begründeter Beanstandung hat der Gesuchsteller die Prüfungsgebühr und die Kosten zu bezahlen.
 
@@ -1014,19 +1184,19 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 #### a. Art
 
-###### Art. 109[^82]
+###### Art. 109[^105]
 
 <sup>1</sup> Aussehen und Grösse der amtlichen Stempel (Garantiepunzen) richten sich nach Ziffer 1 des Anhanges.
 
 <sup>2</sup> Die besonderen Kennzeichen der Kontrollämter richten sich nach Ziffer 3 des Anhanges.
 
-###### Art. 110–112[^83]
+###### Art. 110–112[^106]
 
-#### b. Abgabe der amtlichen <br>Punce<sup>[^84]</sup>
+#### b. Abgabe der amtlichen <br>Punce<sup>[^107]</sup>
 
 ###### Art. 113
 
-<sup>1</sup> Die amtlichen Stempel werden durch das Zentralamt beschafft und an die Kontrollämter abgegeben. Die kantonalen Kontrollämter bezahlen den Selbstkostenpreis.[^85]
+<sup>1</sup> Die amtlichen Stempel werden durch das Zentralamt beschafft und an die Kontrollämter abgegeben. Die kantonalen Kontrollämter bezahlen den Selbstkostenpreis.[^108]
 
 <sup>2</sup> Die zur Anfertigung der Stempel dienenden Originalstempel und Matrizen werden vom Zentralamt unter Verschluss aufbewahrt.
 
@@ -1034,7 +1204,7 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 #### c. Aufbewahrung der Stempel bei den Kontrollämtern und Ersatz
 
-###### Art. 114[^86]
+###### Art. 114[^109]
 
 <sup>1</sup> Die Kontrollämter bewahren die Stempel an einem sicheren Ort und unter Verschluss auf.
 
@@ -1046,13 +1216,13 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 <sup>1</sup> Das Zentralamt hat periodisch das Vorhandensein und die Beschaffenheit der Stempel bei den Kontrollämtern untersuchen zu lassen. <br>Hierbei ist auch die Art und Weise der Verwahrung und Benutzung der Stempel zu überprüfen.
 
-<sup>2</sup> …[^87]
+<sup>2</sup> …[^110]
 
-###### Art. 116[^88]
+###### Art. 116[^111]
 
 ### 3. Anbringung der Stempelzeichen auf den Gegenständen
 
-###### Art. 117[^89]
+###### Art. 117[^112]
 
 <sup>1</sup> Das Kontrollamt bringt den amtlichen Stempel möglichst nahe von Feingehaltsangabe und Verantwortlichkeitsmarke an.
 
@@ -1062,27 +1232,27 @@ Für die analytische Probe wird von den Waren die benötigte Materialmenge entwe
 
 ### 4. Vereinbarung
 
-###### Art. 117a[^90]
+###### Art. 117a[^113]
 
 <sup>1</sup> Mit dem Hersteller kann eine schriftliche Vereinbarung abgeschlossen werden, wonach dieser die Stempel in seinem Domizil mit eigener Infrastruktur selbst oder durch eigenes Personal anbringen kann.
 
 <sup>2</sup> Die Stempelung erfolgt unter Aufsicht des Kontrollamtes.
 
-<sup>3</sup> Das Zentralamt erlässt Weisungen über die Rahmenbedingungen der Vereinbarungen.[^91]
+<sup>3</sup> Das Zentralamt erlässt Weisungen über die Rahmenbedingungen der Vereinbarungen.[^114]
 
 ## VI. Rückerstattungsverfahren der Ware
 
-###### Art. 118[^92]
+###### Art. 118[^115]
 
 Nach der Stempelung gibt das Kontrollamt dem Gesuchsteller die Ware gegen Bezahlung der Gebühren und Kosten zurück.
 
-###### Art. 119–120[^93]
+###### Art. 119–120[^116]
 
 ## VII. Erneuerung der Stempelung
 
 ### 1. Bei Ersetzung einzelner Teile der gestempelten Ware
 
-###### Art. 121[^94]
+###### Art. 121[^117]
 
 <sup>1</sup> Werden einzelne Teile der Ware, auf denen Stempel des Kontrollamtes angebracht wurden, nachträglich ersetzt, so muss dafür um eine neue Prüfung und Stempelung nachgesucht werden.
 
@@ -1106,11 +1276,11 @@ Nach der Stempelung gibt das Kontrollamt dem Gesuchsteller die Ware gegen Bezahl
 
 ## VIII. Aufbewahrung der Unterlagen
 
-###### Art. 123[^95]
+###### Art. 123[^118]
 
 Das Kontrollamt bewahrt alle mit der amtlichen Prüfung und Stempelung zusammenhängenden Unterlagen während fünf Jahren auf. Sie werden mit der Kontrollnummer des betreffenden Geschäfts versehen.
 
-###### Art. 124-125[^96]
+###### Art. 124-125[^119]
 
 # Sechster Abschnitt: Einfuhr, Ausfuhr und Durchfuhr
 
@@ -1118,7 +1288,7 @@ Das Kontrollamt bewahrt alle mit der amtlichen Prüfung und Stempelung zusammenh
 
 ### 1. Zulässigkeit
 
-###### Art. 126[^97]
+###### Art. 126[^120]
 
 <sup>1</sup> Im Ausland hergestellte Edelmetallwaren, Mehrmetallwaren, Plaquéwaren und Ersatzwaren dürfen im Inland nur in Verkehr gebracht werden, wenn sie den Bestimmungen des Gesetzes entsprechen.
 
@@ -1128,18 +1298,18 @@ Das Kontrollamt bewahrt alle mit der amtlichen Prüfung und Stempelung zusammenh
 
 Vorbehalten bleiben folgende Staatsverträge:
 
-- a. Übereinkommen vom 15. November 1972[^98] betreffend die Prüfung und Bezeichnung von Edelmetallgegenständen;
-- b. Abkommen vom 14. Februar 1972[^99] zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die gegenseitige Anerkennung der amtlichen Punzen auf Uhrgehäusen aus Edelmetall;
-- c. Briefwechsel vom 30. Oktober 1935[^100] zwischen der Schweiz und Spanien betreffend die Punzierung der Edelmetalle;
-- d.[^101] Abkommen vom 19. Juni 2018[^102] zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die gegenseitige Anerkennung der amtlichen Stempel auf Edelmetall- und Mehrmetallwaren;
-- e. Abkommen vom 15. Januar 1970[^103] zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die gegenseitige Anerkennung der Stempel auf Edelmetallwaren;
-- f.[^104] Abkommen vom 14. Dezember 2011[^105] zwischen dem Schweizerischen Bundesrat und der Regierung der Russischen Föderation über die gegenseitige Anerkennung amtlicher Stempel auf Waren der Uhrenbranche aus Edelmetallen.
+- a. Übereinkommen vom 15. November 1972[^121] betreffend die Prüfung und Bezeichnung von Edelmetallgegenständen;
+- b. Abkommen vom 14. Februar 1972[^122] zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die gegenseitige Anerkennung der amtlichen Punzen auf Uhrgehäusen aus Edelmetall;
+- c. Briefwechsel vom 30. Oktober 1935[^123] zwischen der Schweiz und Spanien betreffend die Punzierung der Edelmetalle;
+- d.[^124] Abkommen vom 19. Juni 2018[^125] zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die gegenseitige Anerkennung der amtlichen Stempel auf Edelmetall- und Mehrmetallwaren;
+- e. Abkommen vom 15. Januar 1970[^126] zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die gegenseitige Anerkennung der Stempel auf Edelmetallwaren;
+- f.[^127] Abkommen vom 14. Dezember 2011[^128] zwischen dem Schweizerischen Bundesrat und der Regierung der Russischen Föderation über die gegenseitige Anerkennung amtlicher Stempel auf Waren der Uhrenbranche aus Edelmetallen.
 
-###### Art. 127[^106]
+###### Art. 127[^129]
 
 ### 2. Ausnahmen
 
-###### Art. 128[^107]
+###### Art. 128[^130]
 
 Selbst wenn sie nicht den Bestimmungen des Gesetzes entsprechen, sind folgende Waren zur Einfuhr zugelassen:
 
@@ -1147,7 +1317,7 @@ Selbst wenn sie nicht den Bestimmungen des Gesetzes entsprechen, sind folgende W
 - b. Übersiedlungs- und Erbschaftsgut;
 - c. Persönliche Effekten;
 - d. Geschenke, Andenken, usw., von Privaten an Private adressiert oder im Auftrag von Privaten versandt;
-- e.[^108] im Reiseverkehr eingeführte Waren, ausschliesslich für den persönlichen Bedarf des Einführenden oder für Geschenkzwecke bestimmt;
+- e.[^131] im Reiseverkehr eingeführte Waren, ausschliesslich für den persönlichen Bedarf des Einführenden oder für Geschenkzwecke bestimmt;
 - f. im Ausland erhaltene Auszeichnungen;
 - g. Treuegeschenke von Firmen an ihre Mitarbeiter.
 
@@ -1155,13 +1325,13 @@ Selbst wenn sie nicht den Bestimmungen des Gesetzes entsprechen, sind folgende W
 
 #### a. Abfertigungsstellen
 
-###### Art. 129[^109]
+###### Art. 129[^132]
 
 Die Oberzolldirektion bestimmt, über welche Zollstellen die dem Gesetz unterstellten Waren eingeführt werden dürfen.
 
 #### b. Einfuhrdeklaration
 
-###### Art. 130[^110]
+###### Art. 130[^133]
 
 <sup>1</sup> Die dem Gesetz unterstellten Waren müssen bei der Einfuhr deklariert und dem zuständigen Kontrollamt gemeldet werden.
 
@@ -1169,7 +1339,7 @@ Die Oberzolldirektion bestimmt, über welche Zollstellen die dem Gesetz unterste
 
 #### c. Abfertigung
 
-###### Art. 131[^111]
+###### Art. 131[^134]
 
 <sup>1</sup> Die Kontrollämter können bei der Kontrolle der Waren anlässlich der Einfuhr die erforderlichen analytischen Untersuchungen vornehmen. Die Artikel 43 Absatz 6 sowie 91–96 sind anwendbar.
 
@@ -1179,11 +1349,11 @@ Die Oberzolldirektion bestimmt, über welche Zollstellen die dem Gesetz unterste
 
 <sup>4</sup> Die den Vorschriften entsprechenden Waren werden unverzüglich und kostenlos zur Weiterleitung an den Empfänger freigegeben.
 
-###### Art. 132-133[^112]
+###### Art. 132-133[^135]
 
 ### 4. Vorübergehende Einfuhr
 
-###### Art. 134[^113]
+###### Art. 134[^136]
 
 Vorübergehend eingeführte Warenmuster im Sinne von Artikel 20 Absatz 5 des Gesetzes müssen den gesetzlichen Vorschriften nicht entsprechen. Um die Wiederausfuhr oder die Inordnungstellung sicherzustellen, kann die Hinterlegung einer Garantie verlangt werden.
 
@@ -1191,7 +1361,7 @@ Vorübergehend eingeführte Warenmuster im Sinne von Artikel 20 Absatz 5 des Ges
 
 ### 1. Bezeichnung der Ware
 
-###### Art. 135[^114]
+###### Art. 135[^137]
 
 <sup>1</sup> Zur Ausfuhr bestimmte Waren dürfen nur mit den im Bestimmungsland vorgeschriebenen oder üblichen Bezeichnungen versehen werden, wenn ihre Zusammensetzung diesen Bezeichnungen tatsächlich entspricht.
 
@@ -1201,19 +1371,19 @@ Vorübergehend eingeführte Warenmuster im Sinne von Artikel 20 Absatz 5 des Ges
 
 #### a. Zollstellen
 
-###### Art. 136[^115]
+###### Art. 136[^138]
 
 Die Oberzolldirektion bestimmt, über welche Zollstellen die dem Gesetz unterstellten Waren ausgeführt werden dürfen.
 
 #### b. Ausfuhrdeklaration
 
-###### Art. 137[^116]
+###### Art. 137[^139]
 
 Die dem Gesetz unterstellten Waren müssen bei der Ausfuhr deklariert und dem zuständigen Kontrollamt gemeldet werden.
 
 #### c. Ausfuhr <br>ungestempelter Uhrgehäuse
 
-###### Art. 138[^117]
+###### Art. 138[^140]
 
 <sup>1</sup> Uhrgehäuse, die nach Artikel 82 Absatz 4 vorübergehend zur Kontrolle und Stempelung nach dem Ausland versandt werden, sind mit Freipass abzufertigen.
 
@@ -1221,7 +1391,7 @@ Die dem Gesetz unterstellten Waren müssen bei der Ausfuhr deklariert und dem zu
 
 #### d. Abfertigung
 
-###### Art. 139[^118]
+###### Art. 139[^141]
 
 Für die Ausfuhrkontrolle der dem Gesetz unterstellten Waren gilt Artikel 131.
 
@@ -1231,9 +1401,9 @@ Für die Ausfuhrkontrolle der dem Gesetz unterstellten Waren gilt Artikel 131.
 
 ###### Art. 140
 
-<sup>1</sup> …[^119]
+<sup>1</sup> …[^142]
 
-<sup>2</sup> Aus dem Ausland eingeführte Waren, die nicht in den freien schweizerischen Verkehr gelangen und unter Zollüberwachung geblieben sind, jedoch mit schweizerischen Transportpapieren nicht veranlagt nach dem Ausland weitergesandt werden sollen, dürfen zur Ausfuhr nur freigegeben werden, sofern die für eine Einfuhr in die Schweiz geltenden Voraussetzungen (Art. 126–128) erfüllt sind (Art. 22 Abs. 2 des Gesetzes).[^120]
+<sup>2</sup> Aus dem Ausland eingeführte Waren, die nicht in den freien schweizerischen Verkehr gelangen und unter Zollüberwachung geblieben sind, jedoch mit schweizerischen Transportpapieren nicht veranlagt nach dem Ausland weitergesandt werden sollen, dürfen zur Ausfuhr nur freigegeben werden, sofern die für eine Einfuhr in die Schweiz geltenden Voraussetzungen (Art. 126–128) erfüllt sind (Art. 22 Abs. 2 des Gesetzes).[^143]
 
 <sup>3</sup> Für die Feststellung ihres Vorhandenseins ist das in den Artikeln 129–132 vorgesehene Verfahren entsprechend anzuwenden.
 
@@ -1241,55 +1411,59 @@ Für die Ausfuhrkontrolle der dem Gesetz unterstellten Waren gilt Artikel 131.
 
 ###### Art. 141
 
-<sup>1</sup> Werden vom Ausland eingeführte Waren in ein offenes Zolllager oder ein Zollfreilager eingelagert, so kann während der Einlagerung die Anbringung der für eine Ausfuhr erforderlichen Feingehaltsbezeichnungen, Verantwortlichkeitsmarken und Vermerke gemäss den Artikeln 6–9 des Gesetzes vorgenommen bzw. eine amtliche Überprüfung und Stempelung veranlasst werden.[^121]
+<sup>1</sup> Werden vom Ausland eingeführte Waren in ein offenes Zolllager oder ein Zollfreilager eingelagert, so kann während der Einlagerung die Anbringung der für eine Ausfuhr erforderlichen Feingehaltsbezeichnungen, Verantwortlichkeitsmarken und Vermerke gemäss den Artikeln 6–9 des Gesetzes vorgenommen bzw. eine amtliche Überprüfung und Stempelung veranlasst werden.[^144]
 
 <sup>2</sup> Die Vorschriften in den Artikeln 129–132 sind entsprechend anwendbar.
 
 # Siebenter Abschnitt: …
 
-###### Art. 142–144[^122]
+###### Art. 142–144[^145]
 
-###### Art. 144a und 144b[^123]
+###### Art. 144a und 144b[^146]
 
-###### Art. 145 und 146[^124]
+###### Art. 145 und 146[^147]
 
-###### Art. 147[^125]
+###### Art. 147[^148]
 
-###### Art. 148–152[^126]
+###### Art. 148–152[^149]
 
-###### Art. 153[^127]
+###### Art. 153[^150]
 
-###### Art. 154–161[^128]
+###### Art. 154–161[^151]
 
-###### Art. 162–163[^129]
+###### Art. 162–163[^152]
 
-# Achter Abschnitt: Herstellung von Schmelzprodukten
+# Achter Abschnitt: Verkehr mit Schmelzprodukten und Schmelzgut[^153]
 
 ## I. Umschreibung der Gewerbsmässigkeit
 
-###### Art. 164[^130]
+###### Art. 164[^154]
 
 <sup>1</sup> Als gewerbsmässig gilt die Herstellung von Schmelzprodukten zum Zweck des Wiederverkaufs oder im Auftrag Dritter gegen Entgelt.
 
 <sup>2</sup> Nicht gewerbsmässig ist die Herstellung zum Zweck der Verwendung im eigenen Betrieb.
 
+<sup>3</sup> Als gewerbsmässig gilt der Ankauf von Schmelzgut im Rahmen einer selbstständigen, auf dauernden Erwerb ausgerichteten wirtschaftlichen Tätigkeit. Dabei ist unerheblich, ob es sich um einen Haupt- oder Nebenerwerb handelt.[^155]
+
+<sup>4</sup> Nicht als gewerbsmässig gilt der Ankauf von Schmelzgut, wenn der durch diese Tätigkeit pro Kalenderjahr gesamthaft gehandelte Warenwert 50 000 Franken unterschreitet.[^156]
+
 ## II. Schmelzbewilligung
 
 ### 1. Antrag
 
-###### Art. 165[^131]
+###### Art. 165[^157]
 
 Die Schmelzbewilligung ist schriftlich beim Zentralamt zu beantragen.
 
 ### 2. Persönliche Voraussetzung
 
-###### Art. 165a[^132]
+###### Art. 165a[^158]
 
 Der gute Leumund nach Artikel 25 Absätze 2 und 3 des Gesetzes ist durch einen Auszug aus dem Schweizerischen Strafregister zu belegen.
 
 ### 3. Belege
 
-###### Art. 165b[^133]
+###### Art. 165b[^159]
 
 <sup>1</sup>
 
@@ -1297,56 +1471,58 @@ Einzelpersonen fügen ihrem Gesuch bei:
 
 - a. eine Wohnsitzbescheinigung, ausgestellt durch die kommunale Behörde;
 - b. einen Auszug der Eintragung im Schweizerischen Handelsregister;
-- c. einen Auszug aus dem Schweizerischen Strafregister; und
-- d. eine Bestätigung der zuständigen kommunalen oder kantonalen Behörden, aus der hervorgeht, dass die der Edelmetallschmelzung dienenden Einrichtungen und Lokalitäten den Umwelt- und Brandschutzauflagen entsprechen.
+- c. einen Auszug aus dem Schweizerischen Strafregister;
+- d.[^160] Angaben über alle im In- und Ausland hängigen oder abgeschlossenen Zivil, Straf-, Verwaltungs-, Aufsichts-, Betreibungs- oder Konkursverfahren, sofern sich diese Angaben auf den guten Ruf und die Gewähr für eine einwandfreie Geschäftstätigkeit auswirken könnten; und
+- e.[^161] eine Bestätigung der zuständigen kommunalen oder kantonalen Behörden, aus der hervorgeht, dass die der Edelmetallschmelzung dienenden Einrichtungen und Lokalitäten den Umwelt- und Brandschutzauflagen entsprechen.
 
 <sup>2</sup>
 
 Handelsgesellschaften und Genossenschaften sowie die schweizerischen Zweigniederlassungen ausländischer Gesellschaften fügen ihrem Gesuch bei:
 
 - a. einen Auszug der Eintragung im Schweizerischen Handelsregister;
-- b. einen Auszug aus dem Schweizerischen Strafregister für die leitenden Personen und die Personen, welche die Geschäfte mit dem Schmelzgut und den Schmelzprodukten besorgen; und
-- c. eine Bestätigung der zuständigen kommunalen oder kantonalen Behörden, aus der hervorgeht, dass die der Edelmetallschmelzung dienenden Einrichtungen und Lokalitäten den Umwelt- und Brandschutzauflagen entsprechen.
+- b. einen Auszug aus dem Schweizerischen Strafregister für die leitenden Personen und die Personen, welche die Geschäfte mit dem Schmelzgut und den Schmelzprodukten besorgen;
+- c.[^162] Angaben über alle im In- und Ausland hängigen oder abgeschlossenen Zivil, Straf-, Verwaltungs-, Aufsichts-, Betreibungs- oder Konkursverfahren gegen die mit der Geschäftsführung betrauten Personen und gegen Personen, welche die Geschäfte mit dem Schmelzgut und den Schmelzprodukten besorgen, sofern sich diese Angaben auf den guten Ruf und die Gewähr für eine einwandfreie Geschäftstätigkeit auswirken könnten; und
+- d.[^163] eine Bestätigung der zuständigen kommunalen oder kantonalen Behörden, aus der hervorgeht, dass die der Edelmetallschmelzung dienenden Einrichtungen und Lokalitäten den Umwelt- und Brandschutzauflagen entsprechen.
 
 ### 4. Entscheidung über das Gesuch
 
-###### Art. 165c[^134]
+###### Art. 165c[^164]
 
 <sup>1</sup> Das Zentralamt vergewissert sich, dass die Voraussetzungen für die Ausstellung einer Schmelzbewilligung erfüllt sind. Es kann Kontrollämter mit entsprechenden Erhebungen beauftragen.
 
 <sup>2</sup> Sind die Voraussetzungen erfüllt, so stellt das Zentralamt die Schmelzbewilligung aus.
 
-### 5. Erneuerung der Bewilligung
+### 5. Erneuerung
 
-###### Art. 166[^135]
+###### Art. 166[^165]
 
-Für die Erneuerung der Bewilligung kann das Zentralamt dieselben Nachweise und Belege verlangen wie für die Erteilung.
+Für die Erneuerung der Schmelzbewilligung kann das Zentralamt dieselben Nachweise und Belege verlangen wie für die Erteilung.
 
-### 6. Entzug der Bewilligung
+### 6. Entzug[^166]
 
-###### Art. 166a[^136]
+###### Art. 166a[^167]
 
 <sup>1</sup> Fällt eine der in Artikel 25 des Gesetzes genannten Voraussetzungen für die Erteilung einer Schmelzbewilligung dahin oder hat der Inhaber die ihm nach den Artikeln 168–168*c* obliegenden Verpflichtungen wiederholt verletzt, so entzieht ihm das Zentralamt die Schmelzbewilligung.
 
 <sup>2</sup> Die Kontrollämter sind verpflichtet, derartige Tatsachen unverzüglich dem Zentralamt mitzuteilen, unter Beilegung allfälliger Beweismittel wie Urkunden und Angaben von Zeugen.
 
-<sup>3</sup> Das Zentralamt gibt dem Inhaber der Bewilligung von den Entziehungsgründen schriftlich Kenntnis und setzt ihm eine angemessene Frist zur Einreichung einer schriftlichen Vernehmlassung.
+<sup>3</sup> Das Zentralamt gibt dem Inhaber der Schmelzbewilligung von den Entziehungsgründen schriftlich Kenntnis und setzt ihm eine angemessene Frist zur Einreichung einer schriftlichen Vernehmlassung.[^168]
 
-<sup>4</sup> Nach dem Eingang der Vernehmlassung ordnet es die erforderlichen Untersuchungsmassnahmen an und trifft hierauf seinen Entscheid. Es teilt dem Inhaber der Bewilligung den Entscheid schriftlich mit.
+<sup>4</sup> Nach dem Eingang der Vernehmlassung ordnet es die erforderlichen Untersuchungsmassnahmen an und trifft hierauf seinen Entscheid. Es teilt dem Inhaber der Schmelzbewilligung den Entscheid schriftlich mit.[^169]
 
 ### 7. Publikation
 
-###### Art. 166b[^137]
+###### Art. 166b[^170]
 
-Bei der Bekanntmachung der Erteilung und des Entzugs einer Schmelzbewilligung im Schweizerischen Handelsamtsblatt müssen die Person des Bewilligungsinhabers sowie bei Handelsgesellschaften und Genossenschaften die leitenden Organe und die Geschäftslokalitäten genau angegeben werden.
+Bei der Bekanntmachung der Erteilung und des Entzugs einer Schmelzbewilligung im Schweizerischen Handelsamtsblatt müssen die Person des Inhabers der Schmelzbewilligung sowie bei Handelsgesellschaften und Genossenschaften die leitenden Organe und die Geschäftslokalitäten genau angegeben werden.
 
-###### Art. 167[^138]
+###### Art. 167[^171]
 
-## III. Ausübung der Bewilligung
+## III. Ausübung der Schmelzbewilligung[^172]
 
 ### 1. Allgemeine Pflichten
 
-###### Art. 168[^139]
+###### Art. 168[^173]
 
 <sup>1</sup> Der Inhaber einer Schmelzbewilligung hat bei der Ausübung seiner geschäftlichen Tätigkeit die Vorschriften des Gesetzes, die zugehörigen Ausführungsbestimmungen sowie die speziellen Weisungen des Zentralamtes strengstens zu befolgen und alles zu vermeiden, was einer Widerhandlung durch Dritte Vorschub leisten könnte.
 
@@ -1354,7 +1530,7 @@ Bei der Bekanntmachung der Erteilung und des Entzugs einer Schmelzbewilligung im
 
 ### 2. Annahme von Schmelzgut
 
-###### Art. 168a[^140]
+###### Art. 168a[^174]
 
 <sup>1</sup> Der Inhaber einer Schmelzbewilligung darf Schmelzgut nur von Personen entgegennehmen, die sich über deren rechtmässigen Erwerb ausweisen können.
 
@@ -1362,23 +1538,23 @@ Bei der Bekanntmachung der Erteilung und des Entzugs einer Schmelzbewilligung im
 
 <sup>3</sup> Bestehen über die Herkunft der Ware Zweifel oder stammen die Angebote von Unbekannten, so ist der Inhaber der Schmelzbewilligung verpflichtet, die Herkunft des Schmelzgutes besonders sorgfältig abzuklären.
 
-<sup>4</sup> Hinsichtlich der Verpflichtung des Inhabers einer Schmelzbewilligung, von ihm wahrgenommene Widerhandlungen gegen kantonale Strafgesetze zur Anzeige zu bringen, gelten die kantonalen Vorschriften. Wahrgenommene Widerhandlungen gegen bundesrechtliche Bestimmungen sind dem Zentralamt, dem zuständigen Kontrollamt oder der nächstgelegenen Zollstelle anzuzeigen. Im Übrigen finden die Bestimmungen des Geldwäschereigesetzes vom 10. Oktober 1997[^141] Anwendung.
+<sup>4</sup> Hinsichtlich der Verpflichtung des Inhabers einer Schmelzbewilligung, von ihm wahrgenommene Widerhandlungen gegen kantonale Strafgesetze zur Anzeige zu bringen, gelten die kantonalen Vorschriften. Wahrgenommene Widerhandlungen gegen bundesrechtliche Bestimmungen sind dem Zentralamt, dem zuständigen Kontrollamt oder der nächstgelegenen Zollstelle anzuzeigen. Im Übrigen finden die Bestimmungen des Geldwäschereigesetzes vom 10. Oktober 1997[^175] Anwendung.
 
 <sup>5</sup> Liegt der Verdacht vor, dass die angebotenen Waren auf unrechtmässige Weise erworben wurden, so sind unverzüglich die zuständigen Polizeibehörden zu benachrichtigen und deren Weisungen einzuholen.
 
 ### 3. Organisatorische Massnahmen
 
-###### Art. 168b[^142]
+###### Art. 168b[^176]
 
-<sup>1</sup> Der Inhaber der Bewilligung trifft in seinem Betrieb die erforderlichen organisatorischen Massnahmen, um das Schmelzen von Schmelzgut unrechtmässiger Herkunft zu verhindern. Er wacht darüber, dass Kontrollen durchgeführt werden, und sorgt für eine angemessene interne Überwachung und eine zweckmässige Ausbildung des Personals.
+<sup>1</sup> Der Inhaber der Schmelzbewilligung trifft in seinem Betrieb die erforderlichen organisatorischen Massnahmen, um das Schmelzen von Schmelzgut unrechtmässiger Herkunft zu verhindern. Er wacht darüber, dass Kontrollen durchgeführt werden, und sorgt für eine angemessene interne Überwachung und eine zweckmässige Ausbildung des Personals.[^177]
 
-<sup>2</sup> Besteht in Anwendung von Artikel 168*a* Absatz 3 die Pflicht, die Herkunft der Ware näher abzuklären, so ist die Ware durch den Bewilligungsinhaber bis zur Klärung des Falles in unverändertem Zustand aufzubewahren.
+<sup>2</sup> Besteht in Anwendung von Artikel 168*a* Absatz 3 die Pflicht, die Herkunft der Ware näher abzuklären, so ist die Ware durch den Inhaber der Schmelzbewilligung bis zur Klärung des Falles in unverändertem Zustand aufzubewahren.[^178]
 
 <sup>3</sup> Die Dokumente über den Geschäftsverkehr mit Schmelzgut und Schmelzprodukten müssen während zehn Jahren aufbewahrt werden.
 
 ## IV. Buchführung
 
-###### Art. 168c[^143]
+###### Art. 168c[^179]
 
 <sup>1</sup> Der Inhaber einer Schmelzbewilligung muss über seine Ankäufe von Schmelzgut und Schmelzprodukten Buch führen.
 
@@ -1396,11 +1572,11 @@ Die Buchführung muss mindestens folgende Angaben enthalten:
 
 <sup>3</sup> Die Bestimmungen von Artikel 33 sind ebenfalls für Handelsprüfer anwendbar, die Inhaber der Schmelzbewilligung sind.
 
-<sup>4</sup> Die Verpflichtung zur kaufmännischen Buchführung nach den Vorschriften des Obligationenrechts[^144] wird durch die vorstehenden Bestimmungen nicht berührt.
+<sup>4</sup> Die Verpflichtung zur kaufmännischen Buchführung nach den Vorschriften des Obligationenrechts[^180] wird durch die vorstehenden Bestimmungen nicht berührt.
 
 ## V. Aufsicht
 
-###### Art. 168d[^145]
+###### Art. 168d[^181]
 
 <sup>1</sup> Das Zentralamt führt ein Register der Inhaber von Schmelzbewilligungen und veröffentlicht dessen Inhalt periodisch.
 
@@ -1408,31 +1584,31 @@ Die Buchführung muss mindestens folgende Angaben enthalten:
 
 <sup>3</sup> Den Kontrollorganen ist Einsicht in die Geschäftsdokumente, die Handelsbuchhaltung und die Warenlager zu gewähren.
 
-## VI. Schmelzerzeichen[^146]
+## VI. Schmelzerzeichen[^182]
 
-###### Art. 169[^147]
+###### Art. 169[^183]
 
-<sup>1</sup> Das Schmelzerzeichen besteht aus dem umrahmten ausgeschriebenen oder abgekürzten Namen des Inhabers und dem Wort «Schmelzer». Ist der Schmelzer gleichzeitig Inhaber der Handelsprüferbewilligung, so kann er ein kombiniertes Prüfer-Schmelzerzeichen beantragen.
+<sup>1</sup> Das Schmelzerzeichen besteht aus dem umrahmten ausgeschriebenen oder abgekürzten Namen des Inhabers und dem Wort «Schmelzer». Ist der Schmelzer gleichzeitig Inhaber der Berufsausübungsbewilligung, so kann er ein kombiniertes Prüfer-Schmelzerzeichen beantragen.[^184]
 
 <sup>2</sup> Für die Hinterlegung des Schmelzerzeichens gelten sinngemäss die Vorschriften für die Hinterlegung einer Verantwortlichkeitsmarke nach dem 4. Abschnitt. Das Schmelzerzeichen ist gleich lang gültig wie die Schmelzbewilligung.
 
 <sup>3</sup> Das Registrierungsgesuch für ein Schmelzerzeichen ist gleichzeitig mit dem Gesuch für die Schmelzbewilligung einzureichen. Der Gesuchsteller kann die Registrierung mehrerer Schmelzerzeichen beantragen.
 
-###### Art. 170[^148]
+###### Art. 170[^185]
 
 ## VII. Individuelle Schmelzbewilligung
 
-### 1. Bewilligung[^149]
+### 1. Bewilligung[^186]
 
-###### Art. 171[^150]
+###### Art. 171[^187]
 
 <sup>1</sup> Hersteller, welche ihre Fabrikationsabfälle für den Verkauf selber einschmelzen, müssen Inhaber einer individuellen Schmelzbewilligung sein. Sie dürfen keine Schmelzungen für Dritte ausführen.
 
 <sup>2</sup> Zur Prüfung oder zum Verkauf bestimmte Schmelzprodukte, die von Inhabern einer individuellen Schmelzbewilligung stammen, müssen mit dem individuellen Schmelzerzeichen gestempelt sein.
 
-### 2. Individuelles Schmelzerzeichen[^151]
+### 2. Individuelles Schmelzerzeichen[^188]
 
-###### Art. 172[^152]
+###### Art. 172[^189]
 
 <sup>1</sup> Das individuelle Schmelzerzeichen darf das Wort «Schmelzer» nicht enthalten.
 
@@ -1442,23 +1618,92 @@ Die Buchführung muss mindestens folgende Angaben enthalten:
 
 <sup>4</sup> Das individuelle Schmelzerzeichen ist 20 Jahre gültig; für die Inhaber einer Verantwortlichkeitsmarke ist seine Gültigkeit auf die Gültigkeitsdauer der entsprechenden Verantwortlichkeitsmarke beschränkt.
 
-## VIII. Feingehaltsbestimmung <br>von Schmelzprodukten[^153]
+## VIII. Ankaufsbewilligung
+
+### 1. Registrierung oder Bewilligung
+
+###### Art. 172a[^190]
+
+Das Gesuch um Registrierung oder Bewilligung für den gewerbsmässigen Ankauf von Schmelzgut ist beim Zentralamt schriftlich einzureichen.
+
+### 2. Belege
+
+###### Art. 172b[^191]
+
+<sup>1</sup> Die Gewähr für einwandfreie Geschäftstätigkeit nach Artikel 31*a* Absatz 3 des Gesetzes ist schriftlich zu belegen.
+
+<sup>2</sup>
+
+Einzelpersonen fügen ihrem Gesuch bei:
+
+- a. eine Wohnsitzbescheinigung, ausgestellt durch die kommunale Behörde im In- oder Ausland;
+- b. einen Beschrieb der Geschäftstätigkeit und der finanziellen Situation;
+- c. einen Strafregisterauszug, ausgestellt durch die nationale Behörde des Staates, in dem sich der Wohnsitz befindet;
+- d. Angaben über alle im In- und Ausland hängigen oder abgeschlossenen Zivil, Straf-, Verwaltungs-, Aufsichts-, Betreibungs- oder Konkursverfahren, sofern sich diese Angaben auf die Gewähr für eine einwandfreie Geschäftstätigkeit auswirken könnten.
+
+<sup>3</sup>
+
+Ausländische Gesellschaften fügen ihrem Gesuch bei:
+
+- a. eine Sitzbescheinigung;
+- b. einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und, gegebenenfalls, der Gruppenstruktur;
+- c. ein Strafregisterauszug für die mit der Geschäftsführung betrauten Personen und die Personen, welche die Geschäfte im Zusammenhang mit dem Ankauf von Schmelzgut besorgen, ausgestellt durch die nationale Behörde des Staates, in dem sich der Wohnsitz befindet;
+- d. Angaben über alle im In- und Ausland hängigen oder abgeschlossenen Zivil, Straf-, Verwaltungs-, Aufsichts-, Betreibungs- oder Konkursverfahren gegen die mit der Geschäftsführung betrauten Personen und die Personen, welche die Geschäfte im Zusammenhang mit dem Ankauf von Schmelzgut besorgen, sofern sich diese Angaben auf die Gewähr für eine einwandfreie Geschäftstätigkeit auswirken könnten.
+
+### 3. Erteilung, Erneuerung, Entzug und Publikation
+
+###### Art. 172c[^192]
+
+Für die Erteilung, die Erneuerung, den Entzug und die Publikation der Ankaufbewilligung gelten die Artikel 165*c*, 166, 166*a* und 166*b* sinngemäss.
+
+## IX. Pflichten beim gewerbsmässigen Ankauf von Schmelzgut
+
+### 1. Allgemeine Pflichten
+
+###### Art. 172d[^193]
+
+Für registrierte Ankäuferinnen und Ankäufer und Inhaber einer Ankaufsbewilligung gilt Artikel 168 sinngemäss.
+
+### 2. Sorgfalts- und Dokumentationspflichten
+
+###### Art. 172e[^194]
+
+<sup>1</sup> Für die Annahme von Schmelzgut, sowohl durch registrierte Ankäuferinnen und Ankäufer wie auch durch Inhaber einer Ankaufsbewilligung, gelten Artikel 168*a* und 168*b* sinngemäss.
+
+<sup>2</sup>
+
+Die Ankäufe sind in geeigneter Form zu dokumentieren. Dabei sind mindestens folgende Angaben zu erfassen:
+
+- a. Name und Adresse des Kunden;
+- b. das Datum der Warenannahme;
+- c. die genaue Beschreibung der Ware und, sofern bekannt, deren Zusammensetzung;
+- d. das Gewicht der Ware;
+- e. der Kaufpreis;
+- f. die Unterschrift des Kunden.
+
+## X. Aufsicht
+
+###### Art. 172f[^195]
+
+Für die Aufsicht durch das Zentralamt gilt Artikel 168*d*sinngemäss.
+
+## XI. Feingehaltsbestimmung von Schmelzprodukten[^196]
 
 ### 1. Erfordernis
 
 ###### Art. 173
 
-<sup>1</sup> Schmelzprodukte, die zur Weiterveräusserung bestimmt sind, müssen auf ihren Feingehalt geprüft sein und als Beweis hiefür den Stempel eines Kontrollamtes (Ziffer 4 des Anhanges) oder eines beeidigten Handelsprüfers tragen.[^154]
+<sup>1</sup> Schmelzprodukte, die zur Weiterveräusserung bestimmt sind, müssen auf ihren Feingehalt geprüft sein und als Beweis hiefür den Stempel eines Kontrollamtes (Ziffer 4 des Anhanges) oder eines beeidigten Handelsprüfers tragen.[^197]
 
-<sup>2</sup> Eine Anbringung der Feingehaltsbestimmung durch den Inhaber der Schmelzbewilligung selbst ist nur gestattet, wenn dieser zugleich eine Berufsausübungsbewilligung als Handelsprüfer hat.
+<sup>2</sup> Eine Anbringung der Feingehaltsbestimmung durch den Inhaber der Schmelzbewilligung selbst ist nur gestattet, wenn dieser zugleich eine Berufsausübungsbewilligung hat.[^198]
 
 ### 2. Art und Weise der Prüfung
 
 ###### Art. 174
 
-<sup>1</sup> Die Prüfung hat den wirklichen Feingehalt des Schmelzproduktes festzustellen (Art. 32 Abs. 2 des Gesetzes).[^155]
+<sup>1</sup> Die Prüfung hat den wirklichen Feingehalt des Schmelzproduktes festzustellen (Art. 32 Abs. 2 des Gesetzes).[^199]
 
-<sup>2</sup> Für die Art und Weise ihrer Vornahme gelten die Artikel 91, 93 und 95, die entsprechend anwendbar sind.[^156]
+<sup>2</sup> Für die Art und Weise ihrer Vornahme gelten die Artikel 91, 93 und 95, die entsprechend anwendbar sind.[^200]
 
 <sup>3</sup> Der festgestellte Feingehalt ist in Tausendsteln und Bruchteilen von Tausendsteln anzugeben.
 
@@ -1468,7 +1713,7 @@ Die Buchführung muss mindestens folgende Angaben enthalten:
 
 #### a. Untersuchung der Herkunft
 
-###### Art. 175[^157]
+###### Art. 175[^201]
 
 <sup>1</sup> Werden einem Kontrollamt oder Handelsprüfer Schmelzprodukte zur Prüfung eingereicht, so sind diese Waren sofort in der Geschäftskontrolle oder in der Buchführung einzutragen. Dem Übergeber wird eine Quittung ausgehändigt.
 
@@ -1484,11 +1729,11 @@ Die Buchführung muss mindestens folgende Angaben enthalten:
 
 <sup>2</sup> Die Prüfung und Stempelung geschieht nach Massgabe des Artikels 174.
 
-<sup>3</sup> …[^158]
+<sup>3</sup> …[^202]
 
 #### c. Oberexpertise
 
-###### Art. 177[^159]
+###### Art. 177[^203]
 
 <sup>1</sup> Ist der Inhaber des Schmelzproduktes mit der aufgeprägten Feingehaltsbestimmung nicht einverstanden, so kann er beim Zentralamt die Vornahme einer Oberexpertise verlangen.
 
@@ -1502,7 +1747,7 @@ Die Buchführung muss mindestens folgende Angaben enthalten:
 
 ### 4. Anerkennung ausländischer Feingehaltsbestimmungen
 
-###### Art. 178[^160]
+###### Art. 178[^204]
 
 <sup>1</sup> Im Ausland vorgenommene Feingehaltsbestimmungen von Schmelzprodukten werden in der Schweiz nur dann anerkannt, wenn sie von einem anerkannten Prüfer-Schmelzer stammen oder wenn die Schmelzprodukte als Bankedelmetalle gelten.
 
@@ -1524,25 +1769,25 @@ Als Bankedelmetalle gelten:
 
 ## I. Erstattung <br>von Anzeigen <br>bei Vergehen
 
-### 1. Durch Inhaber von Schmelzbewilligungen sowie Handelsprüfer[^161]
+### 1. Durch Inhaber von Schmelzbewilligungen sowie Handelsprüfer[^205]
 
 ###### Art. 179
 
-<sup>1</sup> Inhaber von Schmelzbewilligungen sowie beeidigte Handelsprüfer sind verpflichtet, jede von ihnen wahrgenommene Widerhandlung gegen Vorschriften des Gesetzes beim nächstgelegenen Kontrollamt zur Anzeige zu bringen.[^162]
+<sup>1</sup> Inhaber von Schmelzbewilligungen sowie beeidigte Handelsprüfer sind verpflichtet, jede von ihnen wahrgenommene Widerhandlung gegen Vorschriften des Gesetzes beim nächstgelegenen Kontrollamt zur Anzeige zu bringen.[^206]
 
 <sup>2</sup> Sie haben ihrer Anzeige eine möglichst genaue Angabe der Tatsachen beizufügen und auf allfällig vorhandene Beweismittel hinzuweisen. Zur Erstattung der Anzeige werden ihnen gedruckte Formulare eingehändigt.
 
 <sup>3</sup> Übertretungen der Strafgesetze sind den zuständigen kantonalen Polizei- und Gerichtsbehörden anzuzeigen.
 
-### 2. Durch Kontrollämter und <br>Zollstellen[^163]
+### 2. Durch Kontrollämter und <br>Zollstellen[^207]
 
 ###### Art. 180
 
 <sup>1</sup> Die Kontrollämter sind verpflichtet, jede von ihnen wahrgenommene Widerhandlung gegen Vorschriften des Gesetzes beim Zentralamt zur Anzeige zu bringen. Artikel 179 ist entsprechend anwendbar.
 
-<sup>2</sup> Die von Inhabern einer Schmelzbewilligung und von beeidigten Handelsprüfern eingereichten Anzeigen werden durch das Kontrollamt überprüft, tunlichst ergänzt und dem Zentralamt übermittelt.[^164]
+<sup>2</sup> Die von Inhabern einer Schmelzbewilligung und von beeidigten Handelsprüfern eingereichten Anzeigen werden durch das Kontrollamt überprüft, tunlichst ergänzt und dem Zentralamt übermittelt.[^208]
 
-<sup>3</sup> Die Verpflichtung, Widerhandlungen im Sinne von Absatz 1 anzuzeigen, gilt auch für die Zollstellen.[^165]
+<sup>3</sup> Die Verpflichtung, Widerhandlungen im Sinne von Absatz 1 anzuzeigen, gilt auch für die Zollstellen.[^209]
 
 ## II. Feststellung und Untersuchung von Vergehen
 
@@ -1552,7 +1797,7 @@ Als Bankedelmetalle gelten:
 
 <sup>2</sup> In gleicher Weise hat das Zentralamt vorzugehen, wenn ihm Übertretungen der Strafgesetze zur Kenntnis gelangen.
 
-###### Art. 182[^166]
+###### Art. 182[^210]
 
 # Zehnter Abschnitt: Beschwerden
 
@@ -1560,27 +1805,27 @@ Als Bankedelmetalle gelten:
 
 ###### Art. 183
 
-<sup>1</sup> …[^167]
+<sup>1</sup> …[^211]
 
-<sup>2</sup> Eine Beschwerde ist nicht zulässig gegen Kontrollämter und Handelsprüfer, die zugleich Schmelzbewilligungen besitzen, soweit Handlungen in Frage stehen, die sich auf die Vornahme von Schmelzungen auf fremde Rechnung beziehen, ebenso wenig gegen Handlungen von Inhabern einer Schmelzbewilligung. Streitigkeiten sind in diesen Fällen von den zuständigen Zivilgerichten im Wege des Zivilprozesses auszutragen.[^168]
+<sup>2</sup> Eine Beschwerde ist nicht zulässig gegen Kontrollämter und Handelsprüfer, die zugleich Schmelzbewilligungen besitzen, soweit Handlungen in Frage stehen, die sich auf die Vornahme von Schmelzungen auf fremde Rechnung beziehen, ebenso wenig gegen Handlungen von Inhabern einer Schmelzbewilligung. Streitigkeiten sind in diesen Fällen von den zuständigen Zivilgerichten im Wege des Zivilprozesses auszutragen.[^212]
 
-###### Art. 184–185[^169]
+###### Art. 184–185[^213]
 
-# Elfter Abschnitt: Gebühren[^170]
+# Elfter Abschnitt: Gebühren[^214]
 
 ## I. Gebühren
 
-###### Art. 186[^171]
+###### Art. 186[^215]
 
 <sup>1</sup> Das Zentralamt und die Kontrollämter erheben für ihre Dienstleistungen und Verfügungen Gebühren.
 
 <sup>2</sup> Die Handelsprüfer erheben für die Vornahme von Feingehaltsbestimmungen Gebühren.
 
-<sup>3</sup> Die Gebühren richten sich nach der Verordnung vom 17. August 2005[^172] über die Gebühren für die Edelmetallkontrolle.[^173]
+<sup>3</sup> Die Gebühren richten sich nach der Verordnung vom 17. August 2005[^216] über die Gebühren für die Edelmetallkontrolle.[^217]
 
 <sup>4</sup> Die kantonalen Kontrollämter und die Handelsprüfer vereinnahmen die durch sie bezogenen Gebühren in ihre Kasse.
 
-###### Art. 187–189[^174]
+###### Art. 187–189[^218]
 
 ## II. Inkrafttreten und Aufhebung früherer <br>Bestimmungen
 
@@ -1590,37 +1835,37 @@ Als Bankedelmetalle gelten:
 
 <sup>2</sup> Mit diesem Zeitpunkt sind alle mit ihr in Widerspruch stehenden Erlasse aufgehoben, namentlich die nachgenannten Beschlüsse und Reglemente:
 
-Vollziehungsverordnung vom 15. November 1892[^175] betreffend Kontrollierung und Garantie des Feingehaltes der Gold- und Silberwaren;
+Vollziehungsverordnung vom 15. November 1892[^219] betreffend Kontrollierung und Garantie des Feingehaltes der Gold- und Silberwaren;
 
-Bundesratsbeschluss vom 25. November 1892[^176] betreffend die Organisation und die Befugnisse des eidgenössischen Amtes für Gold- und Silberwaren;
+Bundesratsbeschluss vom 25. November 1892[^220] betreffend die Organisation und die Befugnisse des eidgenössischen Amtes für Gold- und Silberwaren;
 
-Bundesratsbeschluss vom 8. Juni 1896[^177] betreffend die Stempelung der nach Russland bestimmten Uhrgehäuse;
+Bundesratsbeschluss vom 8. Juni 1896[^221] betreffend die Stempelung der nach Russland bestimmten Uhrgehäuse;
 
-Bundesratsbeschluss vom 23. Oktober 1906[^178] betreffend Kontrollierung der nach Österreich-Ungarn bestimmten goldenen Uhrgehäuse im Feingehalte von 14 Karat;
+Bundesratsbeschluss vom 23. Oktober 1906[^222] betreffend Kontrollierung der nach Österreich-Ungarn bestimmten goldenen Uhrgehäuse im Feingehalte von 14 Karat;
 
-Bundesratsbeschluss vom 10. Februar 1914[^179] betreffend Kontrollierung der Platinwaren;
+Bundesratsbeschluss vom 10. Februar 1914[^223] betreffend Kontrollierung der Platinwaren;
 
-Bundesratsbeschluss vom 8. September 1916[^180] betreffend Ausführung von Artikel 1 des Bundesgesetzes über Kontrollierung und Garantie des Feingehalts der Gold- und Silberwaren;
+Bundesratsbeschluss vom 8. September 1916[^224] betreffend Ausführung von Artikel 1 des Bundesgesetzes über Kontrollierung und Garantie des Feingehalts der Gold- und Silberwaren;
 
-Bundesratsbeschluss vom 2. Februar 1917[^181] betreffend die obligatorische Kontrollierung der Platinwaren;
+Bundesratsbeschluss vom 2. Februar 1917[^225] betreffend die obligatorische Kontrollierung der Platinwaren;
 
-Bundesratsbeschluss vom 16. Juni 1917[^182] betreffend die Kontrollierung der zur Einfuhr gelangenden Gold-, Silber- und Platinwaren;
+Bundesratsbeschluss vom 16. Juni 1917[^226] betreffend die Kontrollierung der zur Einfuhr gelangenden Gold-, Silber- und Platinwaren;
 
-Bundesratsbeschluss vom 2. Juli 1918[^183] betreffend die Gebühren für Proben und Kontrollierung der Gold-, Silber- und Platinwaren;
+Bundesratsbeschluss vom 2. Juli 1918[^227] betreffend die Gebühren für Proben und Kontrollierung der Gold-, Silber- und Platinwaren;
 
-Bundesratsbeschluss vom 31. März 1924[^184] betreffend die fakultative amtliche Stempelung von Golduhrgehäusen unter den gesetzlichen Feingehalten;
+Bundesratsbeschluss vom 31. März 1924[^228] betreffend die fakultative amtliche Stempelung von Golduhrgehäusen unter den gesetzlichen Feingehalten;
 
-Bundesratsbeschluss vom 15. Februar 1929[^185] betreffend die Gebühren für die Stempelung der zur Einfuhr gelangenden Gold-, Silber- und Platinwaren ausländischer Fabrikation;
+Bundesratsbeschluss vom 15. Februar 1929[^229] betreffend die Gebühren für die Stempelung der zur Einfuhr gelangenden Gold-, Silber- und Platinwaren ausländischer Fabrikation;
 
-Bundesratsbeschluss vom 2. Juli 1929[^186] über die goldplattierten oder Doublé-Waren;
+Bundesratsbeschluss vom 2. Juli 1929[^230] über die goldplattierten oder Doublé-Waren;
 
-Bundesratsbeschluss vom 29. November 1932[^187] über die goldplattierten oder Doublé-Uhrgehäuse;
+Bundesratsbeschluss vom 29. November 1932[^231] über die goldplattierten oder Doublé-Uhrgehäuse;
 
-Vollziehungsverordnung vom 29. Oktober 1886[^188] zum Bundesgesetz vom 17. Juni 1886 betreffend den Handel mit Gold- und Silberabfällen;
+Vollziehungsverordnung vom 29. Oktober 1886[^232] zum Bundesgesetz vom 17. Juni 1886 betreffend den Handel mit Gold- und Silberabfällen;
 
-Bundesratsbeschluss vom 13. März 1916[^189] betreffend den Handel mit Gold-, Silber- und Platinabfällen.
+Bundesratsbeschluss vom 13. März 1916[^233] betreffend den Handel mit Gold-, Silber- und Platinabfällen.
 
-# Schlussbestimmung vom 19. Juni 1995[^190]
+# Schlussbestimmung vom 19. Juni 1995[^234]
 
 Edelmetallwaren, welche den neuen Vorschriften entsprechen, aber noch mit einem alten amtlichen Stempel versehen sind, dürfen weiterhin in Verkehr gebracht werden.
 
@@ -1643,7 +1888,7 @@ Ziffer 1
 
 | **Grosse Punze:** Dimensionen: Höhe: 1,6 mm Breite: 2 mm | [Bild] |
 |---|---|
-| **Kleine Punze:** Dimensionen: Höhe: 0,8 mm Breite: 1 mm | [Bild] |
+| **Kleine Punze:** Dimensionen: Höhe: 0,8 mm Breite: 1 mm Für durch Laserablation angebrachte kleine Punzen sind auch folgende Dimensionen zulässig: Höhe: 0,5 mm Breite: 0,625 mm | [Bild] |
 
 Anmerkung:
 
@@ -1710,180 +1955,224 @@ Kantonale Kontrollämter:
 [^11]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^12]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^13]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^14]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^14]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
 [^15]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^16]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^17]: Die Ausdrücke «Punze» und «Stempel» bedeuten dasselbe.
-[^18]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^16]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^17]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^18]: Die Ausdrücke «Punze» und «Stempel» bedeuten dasselbe.
 [^19]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^20]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^21]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^22]: Ausdruck gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^23]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^24]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^21]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^22]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^23]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^24]: Ausdruck gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^25]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^26]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^27]: Ausdruck gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^28]: Ausdruck gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^29]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^30]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^31]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019 über die Gebühren der Edelmetallkontrolle, in Kraft seit 1. Jan. 2020 (AS 2019 3771).
-[^32]: Fassung des zweiten Satzes gemäss Art. 17 der V vom 6. Nov. 2019 über die Gebühren der Edelmetallkontrolle, in Kraft seit 1. Jan. 2020 (AS 2019 3771).
-[^33]: Heute: Amtsdauer von vier Jahren (Art. 8g Abs. 1 der Regierungs- und Verwaltungs-organisationsverordnung vom 25. Nov. 1998 (SR 172.010.1).
-[^34]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^35]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^27]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^28]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^29]: Ausdruck gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^30]: Ausdruck gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^31]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^32]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^33]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019 über die Gebühren der Edelmetallkontrolle, in Kraft seit 1. Jan. 2020 (AS 2019 3771).
+[^34]: Fassung des zweiten Satzes gemäss Art. 17 der V vom 6. Nov. 2019 über die Gebühren der Edelmetallkontrolle, in Kraft seit 1. Jan. 2020 (AS 2019 3771).
+[^35]: Heute: Amtsdauer von vier Jahren (Art. 8g Abs. 1 der Regierungs- und Verwaltungs-organisationsverordnung vom 25. Nov. 1998 (SR 172.010.1).
 [^36]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^37]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^38]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^39]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^40]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^41]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^42]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^43]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^44]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^45]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^46]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^47]: Vierter Satz aufgehoben durch Ziff. IV 82 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^48]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^49]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^50]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^51]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^37]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^38]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^39]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^40]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^41]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^42]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^43]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^44]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^45]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^46]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^47]: SR 955.0
+[^48]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^49]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^50]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^51]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^52]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^53]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^54]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^55]: Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993 (AS 1993 984).
+[^53]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^54]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^55]: Vierter Satz aufgehoben durch Ziff. IV 82 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [^56]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^57]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^58]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^59]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^60]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^61]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^62]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^63]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^64]: Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^65]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^66]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^67]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^68]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^69]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^70]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^71]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^57]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^58]: SR 955.0
+[^59]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^60]: SR 955.0
+[^61]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^62]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^63]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^64]: SR 235.1
+[^65]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^66]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^67]: SR 235.11
+[^68]: SR 120.73
+[^69]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^70]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^71]: SR 152.1
 [^72]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^73]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^74]: Fassung gemäss Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die Edelmetallkontrolle, in Kraft seit 1. Sept. 2005 (AS 2005 4317).
-[^75]: Eingefügt durch Art. 17 der V vom 6. Nov. 2019 über die Gebühren der Edelmetallkontrolle, in Kraft seit 1. Jan. 2020 (AS 2019 3771).
-[^76]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^77]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^78]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^79]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^73]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^74]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^75]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^76]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^77]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^78]: Fassung gemäss Ziff. I der V vom 17. Febr. 1993, in Kraft seit 1. April 1993 (AS 1993 984).
+[^79]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^80]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^81]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^82]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^83]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^82]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^83]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^84]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^85]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^86]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^87]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^87]: Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^88]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
 [^89]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^90]: Eingefügt durch Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die Edelmetallkontrolle, in Kraft seit 1. Sept. 2005 (AS 2005 4317).
-[^91]: Eingefügt durch Art. 17 der V vom 6. Nov. 2019 über die Gebühren der Edelmetallkontrolle, in Kraft seit 1. Jan. 2020 (AS 2019 3771).
-[^92]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^93]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^94]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^90]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^91]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^92]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^93]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^94]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
 [^95]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^96]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^97]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^98]: SR 0.941.31
-[^99]: SR 0.941.316.3
-[^100]: SR 0.941.333.2
-[^101]: Fassung gemäss Ziff. I der V vom 18. April 2018, in Kraft seit 1. Sept. 2021 (AS 2021 472).
-[^102]: SR 0.941.334.91
-[^103]: SR 0.941.345.4
-[^104]: Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 2. Aug. 2013 (AS 2013 2345).
-[^105]: SR 0.941.366.5
+[^96]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^97]: Fassung gemäss Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die Edelmetallkontrolle, in Kraft seit 1. Sept. 2005 (AS 2005 4317).
+[^98]: Eingefügt durch Art. 17 der V vom 6. Nov. 2019 über die Gebühren der Edelmetallkontrolle, in Kraft seit 1. Jan. 2020 (AS 2019 3771).
+[^99]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^100]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^101]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^102]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^103]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^104]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^105]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^106]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
 [^107]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^108]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^108]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^109]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^110]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^111]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^112]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^113]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^114]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^115]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^116]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^110]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^111]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^112]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^113]: Eingefügt durch Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die Edelmetallkontrolle, in Kraft seit 1. Sept. 2005 (AS 2005 4317).
+[^114]: Eingefügt durch Art. 17 der V vom 6. Nov. 2019 über die Gebühren der Edelmetallkontrolle, in Kraft seit 1. Jan. 2020 (AS 2019 3771).
+[^115]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^116]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
 [^117]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
 [^118]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^119]: Aufgehoben durch Ziff. I der V vom 17. Febr. 1993, mit Wirkung seit 1. April 1993 (AS 1993 984).
-[^120]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^121]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^122]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
-[^123]: Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113). Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
-[^124]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
-[^125]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^126]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
-[^127]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^128]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
+[^119]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^120]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^121]: SR 0.941.31
+[^122]: SR 0.941.316.3
+[^123]: SR 0.941.333.2
+[^124]: Fassung gemäss Ziff. I der V vom 18. April 2018, in Kraft seit 1. Sept. 2021 (AS 2021 472).
+[^125]: SR 0.941.334.91
+[^126]: SR 0.941.345.4
+[^127]: Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 2. Aug. 2013 (AS 2013 2345).
+[^128]: SR 0.941.366.5
 [^129]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
 [^130]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^131]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^132]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^133]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^134]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^135]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^136]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^137]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^138]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
-[^139]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^140]: Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113). Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^141]: SR 955.0
-[^142]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^143]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^144]: SR 220
-[^145]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^146]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^147]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^131]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^132]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^133]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^134]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^135]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^136]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^137]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^138]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^139]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^140]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^141]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^142]: Aufgehoben durch Ziff. I der V vom 17. Febr. 1993, mit Wirkung seit 1. April 1993 (AS 1993 984).
+[^143]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^144]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^145]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
+[^146]: Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113). Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
+[^147]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
 [^148]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^149]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^150]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^151]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^152]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^153]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^149]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
+[^150]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^151]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
+[^152]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^153]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
 [^154]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^155]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^156]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^157]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^158]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^159]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^160]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^161]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^162]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^163]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^164]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^165]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^166]: Aufgehoben durch die V vom 25. Nov. 1974, mit Wirkung seit 1. Jan. 1975 (AS 1974 1984).
-[^167]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^168]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
-[^169]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^170]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^171]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
-[^172]: [AS 2005 4317, 2010 2219 Ziff. II. AS 2019 3771 Art. 16]. Siehe heute: die V vom 6. November 2019 (SR 941.319).
-[^173]: Fassung gemäss Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die Edelmetallkontrolle, in Kraft seit 1. Sept. 2005 (AS 2005 4317).
-[^174]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
-[^175]: [AS 13 146, 15 462, 24 11 184]
-[^176]: [AS 13 174]
-[^177]: [AS 15 462]
-[^178]: [AS 22 639]
-[^179]: [AS 30 56]
-[^180]: [AS 32 333]
-[^181]: [AS 33 35]
-[^182]: [AS 33 378]
-[^183]: [AS 34 713]
-[^184]: [AS 40 101]
-[^185]: [AS 45 38]
-[^186]: [AS 45 321]
-[^187]: [AS 48 712]
-[^188]: [AS 9 291, 37 19]
-[^189]: [AS 32 85]
-[^190]: AS 1995 3113
+[^155]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^156]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^157]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^158]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^159]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^160]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^161]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^162]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^163]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^164]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^165]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^166]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^167]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^168]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^169]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^170]: Eingefügt durch Ziff. I der V vom 26. Mai 2010 (AS 2010 2219). Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^171]: Aufgehoben durch Ziff. I der V vom 26. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2219).
+[^172]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^173]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^174]: Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 3113). Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^175]: SR 955.0
+[^176]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^177]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^178]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^179]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^180]: SR 220
+[^181]: Eingefügt durch Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^182]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^183]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^184]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^185]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^186]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^187]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^188]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^189]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^190]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^191]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^192]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^193]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^194]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^195]: Eingefügt durch Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^196]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^197]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^198]: Fassung gemäss Anhang Ziff. 4 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^199]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^200]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^201]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^202]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^203]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^204]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^205]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^206]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^207]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^208]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^209]: Fassung gemäss Anhang 4 Ziff. 62 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^210]: Aufgehoben durch die V vom 25. Nov. 1974, mit Wirkung seit 1. Jan. 1975 (AS 1974 1984).
+[^211]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^212]: Fassung gemäss Ziff. I der V vom 26. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2219).
+[^213]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^214]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^215]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Aug. 1995 (AS 1995 3113).
+[^216]: [AS 2005 4317, 2010 2219 Ziff. II. AS 2019 3771 Art. 16]. Siehe heute: die V vom 6. November 2019 (SR 941.319).
+[^217]: Fassung gemäss Art. 21 der V vom 17. Aug. 2005 über die Gebühren für die Edelmetallkontrolle, in Kraft seit 1. Sept. 2005 (AS 2005 4317).
+[^218]: Aufgehoben durch Ziff. I der V vom 19. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3113).
+[^219]: [AS 13 146, 15 462, 24 11 184]
+[^220]: [AS 13 174]
+[^221]: [AS 15 462]
+[^222]: [AS 22 639]
+[^223]: [AS 30 56]
+[^224]: [AS 32 333]
+[^225]: [AS 33 35]
+[^226]: [AS 33 378]
+[^227]: [AS 34 713]
+[^228]: [AS 40 101]
+[^229]: [AS 45 38]
+[^230]: [AS 45 321]
+[^231]: [AS 48 712]
+[^232]: [AS 9 291; 37 19]
+[^233]: [AS 32 85]
+[^234]: AS 1995 3113
