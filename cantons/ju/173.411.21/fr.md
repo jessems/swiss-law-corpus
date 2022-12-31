@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213231/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -401,11 +401,11 @@ Expert-e fiscal-e II
 
 16
 
-2.04.03
+2.04.0321)
 
 Expert-e fiscal-e III
 
-18
+19
 
 2.05.0117)
 
@@ -611,11 +611,11 @@ Jardinier-ère III
 
 14
 
-3.15.01
+3.15.0121)
 
 Garde-faune
 
-11
+13
 
 3.17.01
 
@@ -742,11 +742,17 @@ Médecin-dentiste
 
 19
 
-4.06.01
+4.06.0121)
 
-Responsable santé publique
+Responsable de santé publique I
 
 23
+
+4.06.0222)
+
+Responsable de santé publique II
+
+25
 
 4.07.01
 
@@ -820,17 +826,17 @@ Infirmier-ère II
 
 13
 
+12
+
+8
+
+173.411.21
 4.12.016)
 
 Thérapeute I
 
 13
 
-12
-
-8
-
-173.411.21
 4.12.026)
 
 Thérapeute II
@@ -951,15 +957,15 @@ Sous-officier-ère supérieur-e de gendarmerie
 
 17
 
+9
+
+173.411.21
 5.08.02
 
 Officier-ère de police
 
 19
 
-9
-
-173.411.21
 5.09.01
 
 Inspecteur-trice scientifique PJ
@@ -1084,15 +1090,15 @@ Encadrant-e
 
 9
 
+10
+
+173.411.21
 6.07.01
 
 Conseiller-ère pédagogique
 
 18
 
-10
-
-173.411.21
 6.08.01
 
 Conseiller-ère en orientation
@@ -1149,8 +1155,7 @@ d’intervention
 
 15
 
-Praticien-ne formateur-trice
-(fonction de base : éducateur-trice)
+Praticien-ne formateur-trice21)
 
 14
 
@@ -1225,6 +1230,9 @@ vigueur depuis le 1er septembre 2019
 19) Nouvelle teneur selon le ch. I de l'arrêté du 14 décembre 2021, en vigueur depuis le
 1er janvier 2022
 20) Introduit par le ch. I de l'arrêté du 14 décembre 2021, en vigueur depuis le 1 er janvier 2022
+21) Nouvelle teneur selon le ch. I de l'arrêté du 29 novembre 2022, en vigueur depuis le
+1er janvier 2023
+22) Introduit par le ch. I de l'arrêté du 29 novembre 2022, en vigueur depuis le 1 er janvier 2023
 2)
 
 13
