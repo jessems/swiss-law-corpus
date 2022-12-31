@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2022-06-21"
-source: "https://www.lexfind.ch/tolv/221954/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/248493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Finanzausgleichsverordnung (FAV)
-Vom 15. März 2016 (Stand 21. Juni 2022)
+Vom 15. März 2016 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841)
@@ -33,7 +33,7 @@ Regelungsbereich
 Diese Verordnung regelt den Vollzug des Finanzausgleichsgesetzes (FAG)
 vom 25. Juni 20093).
 2
-Sie wird vom Statistischen Amt (kurz: Amt) vollzogen.
+Sie wird vom Amt für Daten und Statistik (kurz: Amt) vollzogen.
 § 2
 1
 …*
@@ -83,6 +83,8 @@ Primarstufe und Musikschulen gemäss den §§ 11 bzw. 18a der Verordnung vom 13.
 j. * die Beiträge der Einwohnergemeinden gemäss den §§ 7e Abs. 3 und 4
 sowie § 30 Abs. 2 der Anmeldungs- und Registerverordnung vom
 13. Mai 20147).
+1bis
+Gleichzeitig verfügt der Regierungsrat das Ausgleichsniveau für das Folgejahr. *
 2
 Die Beiträge werden den Einwohnergemeinden Anfang August ausgerichtet
 bzw. belastet.
@@ -101,12 +103,7 @@ der kantonalen Bevölkerungsstatistik im Rechnungsjahr.
 Bemessungsgrundlagen
 1
 Die Steuererträge der Einwohnergemeinden richten sich nach den Gemeinderechnungen des Kalenderjahres, das dem Finanzausgleichsjahr vorangegangen ist (kurz: Rechnungsjahr).
-2
-Die Gemeinde übermittelt dem Amt bis zum 30. April den gemeinderätlichen
-Entwurf der Jahresrechnung in elektronischer Form. Zudem reicht sie diesen
-sowie eine Zusammenstellung der Daten für die Finanzausgleichsberechnung
-in Papierform ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Amt die
-Steuererträge ein.
+
 4)
 5)
 6)
@@ -127,6 +124,11 @@ GS 2016.007
 
 185.11
 
+Die Gemeinde übermittelt dem Amt bis zum 30. April den gemeinderätlichen
+Entwurf der Jahresrechnung in elektronischer Form via Webplattform. Zudem
+reicht sie den unterzeichneten Auszug mit den Steuerwerten im PDF-Format
+ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Amt die Steuererträge ein. *
+3
 Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der
 Gemeinderechnungsverordnung vom 14. Februar 20129) nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
 4
@@ -138,16 +140,48 @@ im Kalenderjahr berücksichtigt, das dem Finanzausgleichsjahr folgt.
 Die Einwohnerzahl richtet sich nach der mittleren Wohnbevölkerung gemäss
 der kantonalen Bevölkerungsstatistik im Rechnungsjahr.
 6
-Eine von der Gemeinde vorgenommene Anrechnung der Ertragssteuer an die
-Kapitalsteuer wird zurückgerechnet. Die Gemeinde reicht dem Amt die notwendigen Angaben unaufgefordert ein. Das Amt bestimmt das Mass der Zurückrechnung.
-3
+…*
+2
 
 § 7
-Ausgleichsniveau
+Festlegung Ausgleichsniveau *
 1
-Das Ausgleichsniveau für die Jahre 2022–2024 beträgt CHF 2‘660.–. *
+Das Ausgleichsniveau für das Folgejahr wird in der Regel so festgelegt, dass
+ausgehend von der aktuellen Steuerertragsprognose und einem Fondsbestand: *
+a. * von weniger als CHF -15 Mio. mit einer Fondseinlage von CHF 5 Mio.,
+b. * zwischen CHF -15 Mio. und CHF -5 Mio. mit einer Fondseinlage von
+CHF 2,5 Mio.,
+*
+c.
+zwischen CHF -5 Mio. und CHF 5 Mio. mit keiner Fondseinlage und keiner Fondsentnahme,
+*
+d.
+zwischen CHF 5 Mio. und CHF 15 Mio. mit einer Fondsentnahme von
+CHF 2,5 Mio.,
+*
+e.
+von mehr als CHF 15 Mio. mit einer Fondsentnahme von CHF 5 Mio.
+gerechnet werden kann.
 2
-Es kann während seiner Dauer bei erhöhter Steuerkraft rückwirkend angepasst werden. *
+Das Ausgleichsniveau soll dabei von Jahr zu Jahr nicht um mehr als CHF
+50.– zu- oder abnehmen. *
+§ 7b *
+Anpassung des Ausgleichsniveaus
+1
+Der Ausgleichsfonds darf einen Bestand von CHF -25 Mio. nicht unterschreiten und einen Bestand von CHF 25 Mio. nicht überschreiten.
+2
+Sollte Abs. 1 im Finanzausgleichsjahr aufgrund des im Vorjahr festgelegten
+Ausgleichsniveaus nicht erfüllt sein, wird das Ausgleichsniveau entsprechend
+angepasst.
+9) SGS 180.10
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.007
+
+4
+
+185.11
 
 3 Härtebeitrag
 § 8
@@ -176,21 +210,9 @@ b.
 Einhaltung der Gemeinderechnungsverordnung vom 14. Februar 201210),
 c.
 Ursachen eines allfälligen Haushaltsungleichgewichts,
-9) SGS 180.10
-10) SGS 180.10
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.007
-
-4
-
-185.11
-
 d.
-e.
-
 Art und Anteil der Eigenfinanzierung,
+e.
 interkommunaler Belastungsvergleich insbesondere hinsichtlich Steuern
 und Gebühren.
 2
@@ -209,12 +231,24 @@ festgelegt.
 2
 Die nicht-deutschsprachigen Schülerinnen und Schüler werden 1,5-fach
 gewichtet, die deutschsprachigen einfach.
-3
+
+10) SGS 180.10
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.007
+
+5
+
+185.11
+
 Berechnungsgrundlagen für die gewichtete Kindergarten- und Primarschülerzahl gemäss § 11 Abs. 2 Bst. a FAG11) sind die Lernendenstatistik des Kantons
 Basel-Landschaft sowie die Einwohnerzahl am Ende des Rechnungsjahres gemäss der kantonalen Bevölkerungsstatistik.
 4
 Die betroffenen Einwohnergemeinden erhalten pro gewichteter Schülerin
 oder gewichtetem Schüler über dem Durchschnitt den gleichen Betrag.
+3
+
 § 12
 Bildung, Bevölkerungsdichte und geographische Lage
 1
@@ -241,22 +275,9 @@ gemäss
 und den Sekundarschulstandorten der einzelnen Gemeinden. Die Distanz zur
 Sekundarschule wird ab dem kantonalen Durchschnitt berücksichtigt und zu
 20 % gewichtet.
-11) SGS 185
-12) SGS 185
-13) SGS 185
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.007
-
-5
-
-185.11
-
+4
 Die Lastabgeltung wird hälftig nach der Einwohnerzahl und hälftig nach der
 Gesamtfläche der betroffenen Einwohnergemeinden ausgerichtet.
-4
-
 § 13
 Sozialhilfe
 1
@@ -276,9 +297,22 @@ Anteil ausländischer Personen aus Herkunftsländern, welche gemessen
 am kantonalen Bevölkerungsanteil eine überdurchschnittliche Sozialhilfequote aufweisen, an der Einwohnerzahl; und
 d.
 Anteil sozialhilfebeziehender Personen an der Einwohnerzahl.
-4
+11) SGS 185
+12) SGS 185
+13) SGS 185
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.007
+
+6
+
+185.11
+
 Die Lastabgeltung richtet sich nach den Indexpunkten über dem Durchschnitt
 multipliziert mit der Einwohnerzahl.
+4
+
 § 14
 Nicht-Siedlungsfläche
 1
@@ -299,17 +333,7 @@ Als hochbetagt im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes14)
 gelten die Einwohner und Einwohnerinnen ab Alter 80.
 2
 Als wirtschaftliche Verhältnisse im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes15) gelten das steuerbare Einkommen zuzüglich 10 % des steuerbaren Vermögens.
-14) SGS 185
-15) SGS 185
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.007
-
-6
-
-185.11
-
+3
 Einwohnergemeinden mit einem überdurchschnittlichen Anteil hochbetagter
 Einwohner und Einwohnerinnen in wirtschaftlichen Verhältnissen unter
 CHF 50‘000.– wird die Anzahl hochbetagter Einwohner und Einwohnerinnen
@@ -324,7 +348,17 @@ gesenkt.
 5
 Die Einwohnergemeinden erhalten pro einkommensgewichtete hochbetagte
 Einwohnerin oder einkommensgewichteten hochbetagten Einwohner den gleichen Betrag.
-3
+
+14) SGS 185
+15) SGS 185
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.007
+
+7
+
+185.11
 
 5 Weitere Bestimmungen
 § 15
@@ -375,6 +409,32 @@ Bubendorf
 27 780
 12. Buus
 9 340
+13. Diegten
+212 481
+14. Diepflingen
+99 271
+15. Dittingen
+76 025
+16. Ettingen
+251 004
+17. Frenkendorf
+452 360
+18. Füllinsdorf
+234 716
+19. Gelterkinden
+508 025
+20. Giebenach
+22 349
+21. Grellingen
+161 869
+22. Häfelfingen
+43 673
+23. Hemmiken
+60 702
+24. Hölstein
+175 897
+25. Itingen
+79 607
 16) SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
@@ -383,20 +443,7 @@ GS 2016.007
 
 185.11
 
-7
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
+8
 26.
 27.
 28.
@@ -422,20 +469,15 @@ GS 2016.007
 48.
 49.
 50.
+51.
+52.
+53.
+54.
+55.
+56.
+57.
+58.
 
-Diegten
-Diepflingen
-Dittingen
-Ettingen
-Frenkendorf
-Füllinsdorf
-Gelterkinden
-Giebenach
-Grellingen
-Häfelfingen
-Hemmiken
-Hölstein
-Itingen
 Kilchberg
 Langenbruck
 Läufelfingen
@@ -461,22 +503,17 @@ Tecknau
 Tenniken
 Titterten
 Wahlen
+Waldenburg
+Wenslingen
+Wintersingen
+Wittinsburg
+Zeglingen
+Ziefen
+Zunzgen
+Zwingen
 
 * Änderungstabellen am Schluss des Erlasses
 
-212 481
-99 271
-76 025
-251 004
-452 360
-234 716
-508 025
-22 349
-161 869
-43 673
-60 702
-175 897
-79 607
 13 259
 64 864
 86 546
@@ -502,31 +539,6 @@ Wahlen
 7 940
 77 557
 225 650
-GS 2016.007
-
-185.11
-
-8
-51.
-52.
-53.
-54.
-55.
-56.
-57.
-58.
-
-Waldenburg
-Wenslingen
-Wintersingen
-Wittinsburg
-Zeglingen
-Ziefen
-Zunzgen
-Zwingen
-
-* Änderungstabellen am Schluss des Erlasses
-
 131 633
 96 064
 82 728
@@ -542,8 +554,8 @@ GS 2016.007
 
 9
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -677,7 +689,7 @@ GS 2019.029
 
 01.01.2019
 
-§ 4 Abs. 1, lit. b.
+§ 4 Abs. 1, Bst. b.
 
 geändert
 
@@ -687,7 +699,7 @@ GS 2019.029
 
 01.01.2019
 
-§ 4 Abs. 1, lit. e.
+§ 4 Abs. 1, Bst. e.
 
 geändert
 
@@ -697,7 +709,7 @@ GS 2019.029
 
 01.01.2019
 
-§ 4 Abs. 1, lit. f.
+§ 4 Abs. 1, Bst. f.
 
 eingefügt
 
@@ -707,7 +719,7 @@ GS 2019.029
 
 01.01.2019
 
-§ 4 Abs. 1, lit. g.
+§ 4 Abs. 1, Bst. g.
 
 eingefügt
 
@@ -717,7 +729,7 @@ GS 2019.029
 
 01.01.2019
 
-§ 4 Abs. 1, lit. h.
+§ 4 Abs. 1, Bst. h.
 
 eingefügt
 
@@ -737,7 +749,7 @@ GS 2019.029
 
 01.08.2019
 
-§ 4 Abs. 1, lit. h.
+§ 4 Abs. 1, Bst. h.
 
 geändert
 
@@ -747,7 +759,7 @@ GS 2020.012
 
 01.08.2019
 
-§ 4 Abs. 1, lit. i.
+§ 4 Abs. 1, Bst. i.
 
 eingefügt
 
@@ -757,7 +769,7 @@ GS 2020.012
 
 01.04.2020
 
-§ 4 Abs. 1, lit. i.
+§ 4 Abs. 1, Bst. i.
 
 geändert
 
@@ -767,7 +779,7 @@ GS 2020.030
 
 01.04.2020
 
-§ 4 Abs. 1, lit. j.
+§ 4 Abs. 1, Bst. j.
 
 eingefügt
 
@@ -783,6 +795,126 @@ geändert
 
 GS 2022.066
 
+27.09.2022
+
+01.01.2023
+
+§ 4 Abs. 1bis
+
+eingefügt
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 6 Abs. 6
+
+aufgehoben
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§7
+
+Titel geändert
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 7 Abs. 1, Bst. a.
+
+eingefügt
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 7 Abs. 1, Bst. b.
+
+eingefügt
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 7 Abs. 1, Bst. c.
+
+eingefügt
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 7 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 7 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 7 Abs. 2
+
+geändert
+
+GS 2022.076
+
+27.09.2022
+
+01.01.2023
+
+§ 7b
+
+eingefügt
+
+GS 2022.076
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.007
@@ -794,7 +926,7 @@ GS 2016.007
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -832,7 +964,7 @@ geändert
 
 GS 2019.029
 
-§ 4 Abs. 1, lit. b.
+§ 4 Abs. 1, Bst. b.
 
 18.06.2019
 
@@ -842,7 +974,7 @@ geändert
 
 GS 2019.029
 
-§ 4 Abs. 1, lit. e.
+§ 4 Abs. 1, Bst. e.
 
 18.06.2019
 
@@ -852,7 +984,7 @@ geändert
 
 GS 2019.029
 
-§ 4 Abs. 1, lit. f.
+§ 4 Abs. 1, Bst. f.
 
 18.06.2019
 
@@ -862,7 +994,7 @@ eingefügt
 
 GS 2019.029
 
-§ 4 Abs. 1, lit. g.
+§ 4 Abs. 1, Bst. g.
 
 18.06.2019
 
@@ -872,7 +1004,7 @@ eingefügt
 
 GS 2019.029
 
-§ 4 Abs. 1, lit. h.
+§ 4 Abs. 1, Bst. h.
 
 18.06.2019
 
@@ -882,7 +1014,7 @@ eingefügt
 
 GS 2019.029
 
-§ 4 Abs. 1, lit. h.
+§ 4 Abs. 1, Bst. h.
 
 28.01.2020
 
@@ -892,7 +1024,7 @@ geändert
 
 GS 2020.012
 
-§ 4 Abs. 1, lit. i.
+§ 4 Abs. 1, Bst. i.
 
 28.01.2020
 
@@ -902,7 +1034,7 @@ eingefügt
 
 GS 2020.012
 
-§ 4 Abs. 1, lit. i.
+§ 4 Abs. 1, Bst. i.
 
 31.03.2020
 
@@ -912,7 +1044,7 @@ geändert
 
 GS 2020.030
 
-§ 4 Abs. 1, lit. j.
+§ 4 Abs. 1, Bst. j.
 
 31.03.2020
 
@@ -921,6 +1053,46 @@ GS 2020.030
 eingefügt
 
 GS 2020.030
+
+§ 4 Abs. 1bis
+
+27.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.076
+
+§ 6 Abs. 2
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.076
+
+§ 6 Abs. 6
+
+27.09.2022
+
+01.01.2023
+
+aufgehoben
+
+GS 2022.076
+
+§7
+
+27.09.2022
+
+01.01.2023
+
+Titel geändert
+
+GS 2022.076
 
 § 7 Abs. 1
 
@@ -952,6 +1124,66 @@ geändert
 
 GS 2022.066
 
+§ 7 Abs. 1
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.076
+
+§ 7 Abs. 1, Bst. a.
+
+27.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.076
+
+§ 7 Abs. 1, Bst. b.
+
+27.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.076
+
+§ 7 Abs. 1, Bst. c.
+
+27.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.076
+
+§ 7 Abs. 1, Bst. d.
+
+27.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.076
+
+§ 7 Abs. 1, Bst. e.
+
+27.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.076
+
 § 7 Abs. 2
 
 24.10.2017
@@ -961,6 +1193,26 @@ GS 2022.066
 eingefügt
 
 GS 2017.054
+
+§ 7 Abs. 2
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.076
+
+§ 7b
+
+27.09.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.076
 
 Titel 4a
 
