@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215645/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Sicherheitsdirektion für die zentralen
 Personendatensammlungen (PDS DV SID)
-vom 07.02.2022 (Stand 01.05.2022)
+vom 07.02.2022 (Stand 01.01.2023)
 
 Die Sicherheitsdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -41,8 +41,6 @@ a
 b
 c
 
-1)
-
 Unterstellte Organisationseinheiten,
 Beaufsichtigte selbstständige Trägerinnen und Träger öffentlicher Aufgaben,
 Beauftragte, die im Auftrag der Behörde Personendaten bearbeiten (Art.
@@ -56,17 +54,18 @@ BSG 152.052
 BSG 152.04
 * Änderungstabellen am Schluss des Erlasses
 22-006
+1)
 2)
 
 152.053.3
 
 2
 
-2
-
 Die berechtigten Einheiten, Funktionen und Systeme sowie die Funktionen,
 die einen Antrag zur Errichtung eines Benutzerkontos stellen dürfen, werden
 pro zentrale Personendatensammlung in den nachfolgend genannten Anhängen aufgeführt:
+2
+
 a
 b
 
@@ -92,22 +91,27 @@ Der Sicherheitsdirektor: Müller
 Beschluss
 07.02.2022
 25.04.2022
+22.11.2022
 
 Inkrafttreten
 01.03.2022
 01.05.2022
+01.01.2023
 
 Element
 Erlass
+Anhang 1
 Anhang 1
 
 Änderung
 Erstfassung
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 22-006
 22-039
+22-112
 
 152.053.3
 
@@ -117,28 +121,33 @@ BAG-Fundstelle
 Element
 Erlass
 Anhang 1
+Anhang 1
 
 Beschluss
 07.02.2022
 25.04.2022
+22.11.2022
 
 Inkrafttreten
 01.03.2022
 01.05.2022
+01.01.2023
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
 22-006
 22-039
+22-112
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V1
 
 1.1.1 Alle Mitarbeiterinnen und Mitarbeiter mit Polizeistatus sowie die Mitarbeiterinnen und Mitarbeiter ohne
-Polizeistatus in den Regionalpolizeien, in der Kriminalabteilung, im Fachbereich Waffen, Sprengstoff und Gewerbe sowie im psychologischen Dienst.
+Polizeistatus in den Regionalpolizeien, in der Kriminalabteilung, im Fachbereich Waffen, Sprengstoff und Gewerbe sowie im psychologischen Dienst
 
 1
 
@@ -210,7 +219,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 152.053.3-A1
 
-(Stand 01.05.2022)
+(Stand 01.01.2023)
 
 Berechtigungsregeln der SID für die GERES-Plattform
 
@@ -228,8 +237,57 @@ X
 
 152.053.3-A1
 Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss PolG1 und StPO2.
-1.1.2 Zivile Mitarbeiterinnen und Mitarbeiter ohne Polizeistatus, die nicht unter Ziffer 1.1.1 fallen.
+1.1.2 Zivile Mitarbeiterinnen und Mitarbeiter des Finanzdienstes ohne Polizeistatus
+Zweck: Sicherstellen des Rechnungslaufs
+1.1.3 Zivile Mitarbeiterinnen und Mitarbeiter ohne Polizeistatus, die nicht unter Ziffer 1.1.1 und 1.1.2 fallen
 Zweck: Auch Zivilangestellte brauchen im Rahmen ihres Aufgabengebiets GERES-Zugang.
+1.1.4 Von Dritten entsendete Mitarbeiterinnen und Mitarbeiter in der kantonalen Alarm- und Einsatzzentrale
+der Kantonspolizei (Art. 66 PolG)
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss PolG, GesG3, SpVG4 und FFG5.
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
 
 X
 
@@ -251,7 +309,21 @@ Alle
 
 X
 
-Max
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+X
 
 Kt.
 
@@ -276,10 +348,16 @@ AG
 - Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss PolG und StPO.
 
 1
-2
 
 BSG 551.1
 SR 312.0
+3
+BSG 811.01
+4
+BSG 812.11
+5
+BSG 871.11
+2
 
 X
 
@@ -299,11 +377,7 @@ X
 
 X
 
-X
-
-X
-
-X
+Max
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
@@ -449,12 +523,12 @@ und bei Überstellungsgesuchen. Es werden Ausschreibungen im RIPOL veranlasst (Z
 Informationen werden benötigt zwecks Definition von
 flankierenden Massnahmen im Rahmen von Vollzugsöffnungen und bedingter Entlassungen (bspw. bei bestehenden Kindesschutzmassnahmen erhöhter Kontrollbedarf oder keine Rückkehr in Familienwohnung).
 2.1.5 FV Bewährungshilfe (BwH) BVD 1-3
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen.
 2.1.6 Lernende/r BVD 1-3
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen. Lernende werden während ihrer Ausbildungszeit in der VKK (Ziff. 2.1.1.) eingesetzt und benötigen die entsprechenden Zugriffsrechte
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen. Lernende werden während ihrer Ausbildungszeit in der VKK (Ziff. 2.1.1.) eingesetzt und benötigen die entsprechenden Zugriffsrechte.
 B. Justizvollzugsanstalten (JVA)
 
-2.1.8 JVA St. Johannsen: Bereichsleiter/in Ressourcen
+2.1.7 JVA St. Johannsen: Bereichsleiter/in Ressourcen
 
 X
 
@@ -589,17 +663,17 @@ Zweck: Kontrolle der aktuellen Datensätze im Gina. Eingabe und/oder Anpassung d
 (AHV-Nummer aus GERES) im Gina. Wohnsitzklärung
 (schweizerische und ausländische Staatsangehörige)
 zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
-2.1.9 JVA Thorberg: Stv. Direktor/in und Leiter/in Assessment-Center / Vollzugsleiter/in
+2.1.8 JVA Thorberg: Stv. Direktor/in und Leiter/in Assessment-Center / Vollzugsleiter/in
 Zweck: Kontrolle der aktuellen Datensätze im Gina. Eingabe und/oder Anpassung der aktuellen Datensätze
 (AHV-Nummer aus GERES) im Gina. Wohnsitzklärung
 (schweizerische und ausländische Staatsangehörige)
 zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
-2.1.10 JVA Thorberg: Psychologin/Psychologe Assessment-Center
+2.1.9 JVA Thorberg: Psychologin/Psychologe Assessment-Center
 Zweck: Kontrolle der aktuellen Datensätze im Gina. Eingabe und/-oder Anpassung der aktuellen Datensätze
 (AHV-Nummer aus GERES) im Gina. Wohnsitzklärung
 (schweizerische und ausländische Staatsangehörige)
 zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
-2.1.11 JVA Witzwil: Sachbearbeiter/in Zentrale Dienste
+2.1.10 JVA Witzwil: Sachbearbeiter/in Zentrale Dienste
 Zweck: Kontrolle der aktuellen Datensätze im Gina.
 Wohnsitzklärung (schweizerische und ausländische
 Staatsangehörige) zur Prüfung der Kostenübernahme
@@ -607,7 +681,7 @@ als subsidiäre Kostenträger für persönliche Auslagen
 gemäss Justizvollzugsgesetzgebung.
 Eingabe und/oder Anpassung der aktuellen Datensätze
 (AHV-Nummer aus GERES) im Gina.
-2.1.12 JVA Witzwil: Leiter/in Eintrittswohngruppe, Vollzugsverantwortliche/r
+2.1.11 JVA Witzwil: Leiter/in Eintrittswohngruppe, Vollzugsverantwortliche/r
 Zweck: Kontrolle der aktuellen Datensätze im Gina.
 Wohnsitzklärung (schweizerische und ausländische
 Staatsangehörige) zur Prüfung der Kostenübernahme
@@ -731,7 +805,7 @@ Alle
 6
 
 152.053.3-A1
-2.1.13 JVA Witzwil: Vollzugsverantwortliche/r Eintrittsabteilung (mit grossem Abklärungsbedarf)
+2.1.12 JVA Witzwil: Vollzugsverantwortliche/r Eintrittsabteilung (mit grossem Abklärungsbedarf)
 Zweck: Kontrolle der aktuellen Datensätze im Gina.
 Wohnsitzklärung (schweizerische und ausländische
 Staatsangehörige) zur Prüfung der Kostenübernahme
@@ -739,7 +813,7 @@ als subsidiäre Kostenträger für persönliche Auslagen
 gemäss Justizvollzugsgesetzgebung.
 Eingabe und/oder Anpassung der aktuellen Datensätze
 (AHV-Nummer aus GERES) im Gina.
-2.1.14 JVA Witzwil: Teamleiter/in Spezialvollzug
+2.1.13 JVA Witzwil: Teamleiter/in Spezialvollzug
 Zweck: Kontrolle der aktuellen Datensätze im Gina.
 Wohnsitzklärung (schweizerische und ausländische
 Staatsangehörige) zur Prüfung der Kostenübernahme
@@ -885,22 +959,22 @@ Alle
 Alle
 
 C. Geschäftsfeld Haft: Regionalgefängnisse (RG)
-2.1.15 RG Burgdorf: Bereichsleitung und Stellvertretung
+2.1.14 RG Burgdorf: Bereichsleitung und Stellvertretung
 Sicherheit, Loge
 Zweck: Kontrolle der aktuellen Datensätze im Gina. Bei
 Unklarheiten ist die Kontrolle über die aktuelle Wohnsitzsituation im GERES zu klären.
-2.1.16 RG Burgdorf: Sachbearbeiter/in Effektenbewirtschaftung
+2.1.15 RG Burgdorf: Sachbearbeiter/in Effektenbewirtschaftung
 Zweck: Eingabe und/-oder Anpassung der aktuellen
 Datensätze (AHV-Nummer aus GERES ) im Gina im
 Zusammenhang mit der Krankenkasse.
-2.1.17 RG Thun: Leiter/in Buchhaltung, Administration
+2.1.16 RG Thun: Leiter/in Buchhaltung, Administration
 und Führungsunterstützung
 Zweck: Kontrolle der aktuellen Datensätze im Gina. Bei
 Unklarheiten ist die Kontrolle über die aktuelle Wohnsitzsituation im GERES zu klären. Eingabe und/oder
 Anpassung der aktuellen Datensätze (AHV-Nummer
 aus GERES) im Gina im Zusammenhang mit der Krankenkasse.
 D. Fachbereich (FB) Finanzen im Stab des AJV
-2.1.18 Sachbearbeiter/in Vollzugskostenkontrolle AJV
+2.1.17 Sachbearbeiter/in Vollzugskostenkontrolle AJV
 Zweck: Wohnsitzklärung (schweizerische und ausländische Staatsangehörige) zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
 
 X
@@ -1279,7 +1353,7 @@ Ausländerbewilligungsstatus für die Zulassung von
 Fahrzeugen
 4.1.4 Schifffahrt
 Bereichs- und fachverantwortliche Personen
-Sachbearbeiterinnen und Sachbearbeiter in der Disposition sowie der Zulassung von Schiffen und Schiffsführern
+Sachbearbeiterinnen und Sachbearbeiter in der Disposition sowie der Zulassung von Schiffen sowie Schiffsführerinnen und Schiffsführern
 Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
 Adressabklärungen, Todesfallmutationen,
 Verifizierung Ausländerbewilligungsstatus für die Zulassung von Schiffsführerinnen und Schiffsführern sowie
@@ -1665,10 +1739,12 @@ Stellungnahmen der Datenschutzaufsichtsstelle:
 Datum Version
 01.03.2022
 01.05.2022
+01.01.2023
 
 Datum Stellungnahme
 06.02.2022
 07.04.2022
+22.11.2022
 
 1
 
