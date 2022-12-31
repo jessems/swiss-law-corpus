@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Legge federale del 20 giugno 1933 sul controllo del commercio in metalli preziosi e in lavori di metalli preziosi (Legge sul controllo dei metalli preziosi, LCMP)"
 short: "LCMP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20220101/it/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20230101/it/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale <br>sul controllo del commercio in metalli preziosi <br>e in lavori di metalli preziosi
 
-(Legge sul controllo dei metalli preziosi, LCMP)**[^1]**
+(Legge sul controllo dei metalli preziosi, LCMP)[^1]
 
-del 20 giugno 1933 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 20 giugno 1933 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -283,7 +283,7 @@ Se ha il sospetto che un marchio d’artefice o un marchio di fusione o verifica
 
 È vietato il commercio ambulante di lavori sottoposti alla presente legge. Lo stesso dicasi della ricerca d’ordinazioni da parte dei viaggiatori di commercio al minuto.
 
-# Capo quarto: Fabbricazione di prodotti della fusione[^35]
+# Capo quarto: Commercio di prodotti della fusione e di materie da fondere[^35]
 
 ## Fabbricazione di prodotti della fusione
 
@@ -337,6 +337,22 @@ Solo il titolare di una patente di fonditore può fabbricare industrialmente pro
 
 <sup>2</sup> Il Consiglio federale stabilirà gli obblighi da imporre al titolare della patente di fonditore.
 
+### Acquisto <br>a titolo professionale di materie <br>da fondere
+
+###### Art. 31a[^47]
+
+<sup>1</sup> Chiunque acquista a titolo professionale materie da fondere ai sensi dell’articolo 1 capoverso 3 lettera b o c deve accertare la provenienza della merce e documentarla.
+
+<sup>2</sup> Se è iscritto nel registro svizzero di commercio, deve registrarsi all’Ufficio centrale.
+
+<sup>3</sup> Se non è iscritto nel registro svizzero di commercio, necessita di una patente di acquirente dell’Ufficio centrale. La patente è rilasciata se vi è la garanzia di un’attività commerciale ineccepibile.
+
+<sup>4</sup> Per il rilascio, il rinnovamento e la revoca della patente di acquirente si applica per analogia l’articolo 26.
+
+<sup>5</sup> Il Consiglio federale definisce nel dettaglio l’acquisto a titolo professionale; a tal fine considera segnatamente i rischi associati al riciclaggio di denaro e al finanziamento del terrorismo rappresentati da tale attività. Disciplina nel dettaglio gli obblighi di diligenza e di documentazione.
+
+<sup>6</sup> I capoversi 1–5 non si applicano ai titolari di una patente di fonditore secondo l’articolo 24.
+
 ## Titolo <br>dei prodotti <br>della fusione
 
 ### a. Competenza <br>e oggetto
@@ -359,7 +375,7 @@ Solo il titolare di una patente di fonditore può fabbricare industrialmente pro
 
 ###### Art. 34
 
-<sup>1</sup> Il Consiglio federale stabilisce le norme più particolareggiate sulla procedura da seguire per il rilascio, il rinnovamento e la revoca delle patenti di fonditore, come pure per la determinazione del titolo. Esso può emanare norme per il riconoscimento delle determinazioni ufficiali di titoli compiute all’estero.[^47]
+<sup>1</sup> Il Consiglio federale stabilisce le norme più particolareggiate sulla procedura da seguire per il rilascio, il rinnovamento e la revoca delle patenti di fonditore e di acquirente, come pure per la determinazione del titolo.[^48] Esso può emanare norme per il riconoscimento delle determinazioni ufficiali di titoli compiute all’estero.[^49]
 
 <sup>2</sup> Il Consiglio federale fisserà l’ammontare delle tasse da riscuotere per le operazioni menzionate nel capoverso 1. L’articolo 18 capoverso 2 è applicabile per analogia.
 
@@ -371,17 +387,30 @@ Solo il titolare di una patente di fonditore può fabbricare industrialmente pro
 
 ###### Art. 35
 
-<sup>1</sup> Per l’esecuzione della presente legge è aggregato al Dipartimento federale delle finanze[^48] un Ufficio centrale. Esso potrà essere incorporato a una divisione già esistente del Dipartimento.
+<sup>1</sup> Per l’esecuzione della presente legge è aggregato al Dipartimento federale delle finanze[^50] un Ufficio centrale. Esso potrà essere incorporato a una divisione già esistente del Dipartimento.
 
 <sup>2</sup> Il Consiglio federale determinerà l’organizzazione dell’Ufficio centrale.
 
 ### b. Attribuzioni
 
-###### Art. 36
+###### Art. 36[^51]
 
-<sup>1</sup> L’Ufficio centrale sorveglia il commercio dei metalli preziosi e dei lavori di metalli preziosi.
+<sup>1</sup> L’Ufficio centrale sorveglia il commercio dei metalli preziosi e dei lavori di metalli preziosi secondo la presente legge e la legge del 10 ottobre 1997[^52] sul riciclaggio di denaro (LRD).
 
-<sup>2</sup> In particolare, esso registra i marchi d’artefice e vigila la verificazione e marchiatura ufficiale dei lavori di metalli preziosi. Spetta pure ad esso rilasciare le patenti di fonditore nonché vigilare sulla determinazione del titolo dei prodotti della fusione.[^49] Esso invigila la gestione degli uffici di controllo e dei saggiatori del commercio. Rilascia i diplomi pei saggiatori giurati e i certificati d’abilitazione professionale pei saggiatori del commercio.
+<sup>2</sup>
+
+Ha in particolare i seguenti compiti:
+
+- a. registrare i marchi d’artefice;
+- b. sorvegliare la verificazione e marchiatura ufficiale dei lavori di metalli preziosi;
+- c. rilasciare le patenti di fonditore e di acquirente;
+- d. tenere il registro delle persone che acquistano a titolo professionale materie da fondere;
+- e. sorvegliare l’acquisto a titolo professionale di materie da fondere;
+- f. sorvegliare la determinazione del titolo dei prodotti della fusione;
+- g. sorvegliare la gestione degli uffici di controllo e dei saggiatori del commercio;
+- h. rilasciare i diplomi per i saggiatori del controllo e le autorizzazioni di esercitare la professione per i saggiatori del commercio.
+
+<sup>3</sup> L’Ufficio centrale riscuote emolumenti per la sua attività di sorveglianza del commercio dei metalli preziosi e dei lavori di metalli preziosi e una tassa di vigilanza per i costi delle attività di cui al capoverso 2 lettera e nonché all’articolo 42<sup>ter</sup> non coperti dagli emolumenti. La tassa di vigilanza per le attività di cui al capoverso 2 lettera e è riscossa come importo forfettario per un periodo di quattro anni. Per il calcolo della tassa annua di vigilanza per le attività di cui all’articolo 42<sup>ter</sup> sono determinanti la somma di bilancio e il reddito lordo. Il Consiglio federale disciplina nel dettaglio gli emolumenti e la tassa di vigilanza.
 
 ## Uffici <br>di controllo
 
@@ -413,7 +442,7 @@ Solo il titolare di una patente di fonditore può fabbricare industrialmente pro
 
 ###### Art. 39
 
-<sup>1</sup> I funzionari degli uffici di controllo a cui spetta eseguire la verifica ufficiale dei lavori di metalli preziosi e dei lavori plurimetallici destinati alla marchiatura ufficiale e determinare il titolo dei prodotti della fusione, devono possedere un diploma federale di saggiatore giurato.[^50] Questo diploma è rilasciato dall’Ufficio centrale in seguito ad un esame. Il saggiatore diplomato giura o promette all’Ufficio centrale di adempiere fedelmente le sue funzioni.
+<sup>1</sup> I funzionari degli uffici di controllo a cui spetta eseguire la verifica ufficiale dei lavori di metalli preziosi e dei lavori plurimetallici destinati alla marchiatura ufficiale e determinare il titolo dei prodotti della fusione, devono possedere un diploma federale di saggiatore giurato.[^53] Questo diploma è rilasciato dall’Ufficio centrale in seguito ad un esame. Il saggiatore diplomato giura o promette all’Ufficio centrale di adempiere fedelmente le sue funzioni.
 
 <sup>2</sup> Le condizioni pel conseguimento del diploma federale sono stabilite dal Consiglio federale.
 
@@ -423,17 +452,17 @@ Solo il titolare di una patente di fonditore può fabbricare industrialmente pro
 
 <sup>1</sup> I saggiatori del controllo devono osservare le disposizioni della presente legge, le relative disposizioni d’esecuzione, come pure le istruzioni dell’Ufficio centrale, evitando ciò che potesse favorire le contravvenzioni da parte di terzi. Essi non devono, in particolare, determinare il titolo di prodotti della fusione se non sono adempite nel caso concreto le condizioni previste dalla legge; hanno l’obbligo di segnalare immediatamente tutti i reati e le semplici trasgressioni della presente legge che avessero a constatare. L’articolo 38 capoverso 3 è applicabile per analogia.
 
-<sup>2</sup> L’Ufficio centrale vigila l’attività dei saggiatori. Quando un saggiatore commetta gravi mancanze ai doveri della sua carica o si dimostri inetto, l’Ufficio centrale può ritirargli il diploma. …[^51]
+<sup>2</sup> L’Ufficio centrale vigila l’attività dei saggiatori. Quando un saggiatore commetta gravi mancanze ai doveri della sua carica o si dimostri inetto, l’Ufficio centrale può ritirargli il diploma. …[^54]
 
 <sup>3</sup> I saggiatori rispondono di ogni danno derivante da loro colpa o negligenza nell’esercizio della loro attività. Resta riservato l’articolo 38 capoverso 4.
 
 ## Saggiatori del commercio
 
-### a. Permesso di esercitarne la professione. Mansioni
+### a. Autorizzazione di esercitare la professione. Mansioni[^55]
 
 ###### Art. 41
 
-Per esercitare la professione di saggiatore del commercio occorre il permesso dell’Ufficio centrale. Questo permesso non sarà accordato se non a chi possieda il diploma federale di saggiatore, abbia domicilio in Isvizzera e goda di buona riputazione. Ai saggiatori del commercio è lecito ottenere in pari tempo la patente di fonditore.[^52] I saggiatori del commercio prestano giuramento o promessa all’Ufficio centrale di adempiere fedelmente i doveri della loro professione. Essi possono determinare il titolo dei prodotti della fusione riscotendo in compenso le tasse previste dal Consiglio federale. Non sono invece autorizzati a eseguire verificazioni e marchiature ufficiali di lavori di metalli preziosi.
+Per esercitare la professione di saggiatore del commercio occorre l’autorizzazione[^56] dell’Ufficio centrale. Questo permesso non sarà accordato se non a chi possieda il diploma federale di saggiatore, abbia domicilio in Isvizzera e goda di buona riputazione. Ai saggiatori del commercio è lecito ottenere in pari tempo la patente di fonditore o di acquirente.[^57] I saggiatori del commercio prestano giuramento o promessa all’Ufficio centrale di adempiere fedelmente i doveri della loro professione. Essi possono determinare il titolo dei prodotti della fusione riscotendo in compenso le tasse previste dal Consiglio federale. Non sono invece autorizzati a eseguire verificazioni e marchiature ufficiali di lavori di metalli preziosi.
 
 ### b. Obblighi. <br>Responsabilità
 
@@ -441,27 +470,47 @@ Per esercitare la professione di saggiatore del commercio occorre il permesso de
 
 <sup>1</sup> I saggiatori del commercio devono tenere un registro delle determinazioni di titolo eseguite e delle tasse per ciò riscosse. L’Ufficio centrale, come pure le autorità di polizia, possono consultare, a scopo d’inchieste ufficiali, i registri tenuti ed esigere schiarimenti circa le registrazioni fatte. Le disposizioni sul modo di tenere i registri saranno stabilite dal Consiglio federale.
 
-<sup>2</sup> È applicabile per analogia l’articolo 40. Insieme col diploma di saggiatore sarà ritirato anche il permesso di libero esercizio della professione.
+<sup>2</sup> È applicabile per analogia l’articolo 40. Insieme col diploma di saggiatore sarà ritirato anche l’autorizzazione di esercitare la professione[^58].
 
-## Autorizzazione complementare <br>per il commercio di metalli preziosi bancari
+## c. Autorizzazione complementare per il commercio di metalli preziosi bancari
 
-###### Art. 42<sup>bis</sup>[^53]
+###### Art. 42<sup>bis</sup>[^59]
 
-<sup>1</sup> I saggiatori del commercio che, a titolo professionale, commerciano direttamente o attraverso una società del gruppo metalli preziosi bancari necessitano dell’autorizzazione dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) e sottostanno alla vigilanza della stessa conformemente all’articolo 61 capoversi 1, 2 e 4 della legge del 15 giugno 2018[^54] sugli istituti finanziari (LIsFi).
+<sup>1</sup> I saggiatori del commercio che, a titolo professionale, commerciano direttamente o attraverso una società del gruppo metalli preziosi bancari necessitano dell’autorizzazione dell’Ufficio centrale.
 
-<sup>2</sup> La società che commercia metalli preziosi bancari di un saggiatore del commercio appartenente allo stesso gruppo necessita parimenti dell’autorizzazione di cui al capoverso 1.
+<sup>2</sup>
 
-<sup>3</sup> Sono applicabili per analogia le disposizioni sulle condizioni di autorizzazione per i gestori patrimoniali ai sensi dell’articolo 17 capoverso 1 LIsFi.
+L’autorizzazione è rilasciata al saggiatore del commercio se:
+
+- a. è iscritto come ditta commerciale nel registro di commercio;
+- b. dispone di prescrizioni interne e di un’organizzazione che garantiscono l’osservanza degli obblighi derivanti dalla LRD[^60];
+- c. gode di buona reputazione e offre la garanzia dell’osservanza degli obblighi derivanti dalla LRD;
+- d. le persone incaricate della sua amministrazione e gestione adempiono parimenti le condizioni di cui alla lettera c; e
+- e. le persone che vi detengono una partecipazione qualificata godono di buona reputazione e garantiscono che l’influenza da loro esercitata non pregiudichi un’attività prudente e solida.
+
+<sup>3</sup> La società che, a titolo professionale, commercia metalli preziosi bancari di un saggiatore del commercio appartenente allo stesso gruppo necessita parimenti di una tale autorizzazione. Le condizioni di cui al capoverso 2 devono essere soddisfatte.
+
+## d. Vigilanza sul commercio di metalli preziosi bancari
+
+###### Art. 42<sup>ter</sup>[^61]
+
+<sup>1</sup> I titolari dell’autorizzazione di cui all’articolo 42<sup>bis</sup> sottostanno alla vigilanza dell’Ufficio centrale secondo l’articolo 12 lettera b<sup>ter</sup> LRD[^62].
+
+<sup>2</sup> L’Ufficio centrale effettua esso stesso le verifiche dei titolari dell’autorizzazione o incarica a tale scopo uno specialista indipendente (incaricato della verifica).
+
+<sup>3</sup> Gli articoli 24*a*capoversi 2 e 3, 25 capoverso 1, 29–33, 34, 36–38, 39 capoverso 1, 40, 41, 42 e 42*a* della legge del 22 giugno 2007[^63] sulla vigilanza dei mercati finanziari (LFINMA) si applicano per analogia. Gli incaricati di verifiche e gli incaricati di inchieste sottostanno al segreto d’ufficio.
+
+<sup>4</sup> L’Ufficio federale della dogana e della sicurezza dei confini[^64] disciplina i dettagli della vigilanza e delle verifiche.
 
 # Capo sesto: Ricorsi
 
-###### Art. 43[^55]
+###### Art. 43[^65]
 
 <sup>1</sup> Le decisioni degli uffici di controllo e dei saggiatori del commercio possono essere impugnate con ricorso all’Ufficio centrale.
 
-<sup>2</sup> e <sup>3</sup> …[^56]
+<sup>2</sup> e <sup>3</sup> …[^66]
 
-# Capo settimo: Disposizioni penali[^57]
+# Capo settimo: Disposizioni penali[^67]
 
 ## 1. Reati
 
@@ -473,15 +522,15 @@ Per esercitare la professione di saggiatore del commercio occorre il permesso de
 
 chiunque appone su lavori di metalli preziosi o su lavori plurimetallici un marchio indicante un titolo superiore a quello reale,
 
-è punito, se ha agito intenzionalmente, con la detenzione o con la multa fino a 100 000 franchi.[^58]
+è punito, se ha agito intenzionalmente, con la detenzione o con la multa fino a 100 000 franchi.[^68]
 
 <sup>2</sup> Se fa mestiere della frode, l’autore è punito con la detenzione di durata non inferiore a un mese.
 
-<sup>3</sup> Se ha agito per negligenza, è punito con la multa fino a 50 000 franchi.[^59] Gli sbagli scusabili in cui si incorresse nel processo di fabbricazione non saranno attribuiti a negligenza.
+<sup>3</sup> Se ha agito per negligenza, è punito con la multa fino a 50 000 franchi.[^69] Gli sbagli scusabili in cui si incorresse nel processo di fabbricazione non saranno attribuiti a negligenza.
 
 ### b. Falsificazione e contraffazione di marchi
 
-###### Art. 45[^60]
+###### Art. 45[^70]
 
 <sup>1</sup> Chiunque falsifica o contraffà marchi ufficiali svizzeri, esteri o internazionali o le loro impronte,
 
@@ -493,11 +542,11 @@ chiunque fabbrica, si procura o cede a terzi strumenti per falsificare o contraf
 
 <sup>2</sup> Se ha agito per negligenza, è punito con la multa fino a 50 000 franchi.
 
-<sup>3</sup> Non è applicabile l’articolo 246 del Codice penale[^61].
+<sup>3</sup> Non è applicabile l’articolo 246 del Codice penale[^71].
 
 ### c. Uso illecito <br>di marchi
 
-###### Art. 46[^62]
+###### Art. 46[^72]
 
 <sup>1</sup> Chiunque fa uso illecito di marchi ufficiali svizzeri, esteri o internazionali è punito, se ha agito intenzionalmente, con la detenzione o con la multa fino a 100 000 franchi.
 
@@ -505,7 +554,7 @@ chiunque fabbrica, si procura o cede a terzi strumenti per falsificare o contraf
 
 ### d. Infrazione delle <br>disposizioni sui marchi; impiego abusivo di marchi e <br>impronte; modificazione di marchi
 
-###### Art. 47[^63]
+###### Art. 47[^73]
 
 <sup>1</sup> Chiunque mette in commercio lavori di metallo prezioso privi dell’indicazione del titolo e del marchio d’artefice prescritti, prodotti di fusione senza indicazione del titolo o non muniti del marchio di fonditore o di saggiatore o casse d’orologio senza marchiatura ufficiale,
 
@@ -519,11 +568,15 @@ chiunque mette in circolazione lavori di metalli preziosi o prodotti di fusione 
 
 <sup>2</sup> Se ha agito per negligenza, è punito con la multa fino a 50 000 franchi.
 
-### e. Commercio senza patente o permesso
+### e. Commercio senza patente o autorizzazione, inosservanza <br>degli obblighi di diligenza e di documentazione nonché dell’obbligo di registrazione
 
-###### Art. 48[^64]
+###### Art. 48[^74]
 
-Chiunque, senza possedere una patente di fonditore o un permesso d’esercitare la professione di saggiatore del commercio, compie operazioni per le quali è necessario uno dei detti documenti, è punito con la multa.
+Chiunque, senza possedere una patente di fonditore o di acquirente o un’autorizzazione di esercitare la professione di saggiatore del commercio, compie operazioni per le quali è necessario uno dei detti documenti,
+
+chiunque non rispetta gli obblighi di diligenza e di documentazione secondo l’articolo 31*a* capoverso 1 o l’obbligo di registrazione secondo l’articolo 31*a* capoverso 2,
+
+è punito con la multa.
 
 ### f. Reati contro <br>il divieto <br>del commercio ambulante e contro le norme sull’acquisto diretto
 
@@ -531,13 +584,13 @@ Chiunque, senza possedere una patente di fonditore o un permesso d’esercitare 
 
 Chiunque contravviene al divieto del commercio ambulante previsto negli articoli 23 e 28; <br>chiunque viola le disposizioni sull’acquisto diretto di materie da fondere,
 
-è punito con la multa …[^65].
+è punito con la multa …[^75].
 
 ### g. Riproduzione illecita di lavori
 
 ###### Art. 50
 
-<sup>1</sup> I funzionari dell’Ufficio centrale o di un ufficio di controllo che riproducono o fanno riprodurre un lavoro presentato all’Ufficio sono puniti con la multa …[^66].
+<sup>1</sup> I funzionari dell’Ufficio centrale o di un ufficio di controllo che riproducono o fanno riprodurre un lavoro presentato all’Ufficio sono puniti con la multa …[^76].
 
 <sup>2</sup> Resta riservato l’articolo 40 capoverso 2.
 
@@ -553,37 +606,110 @@ In caso di reati commessi nell’azienda di una persona giuridica, di una societ
 
 <sup>1</sup> Gli strumenti per la marchiatura che hanno servito a commettere un reato devono essere confiscati.
 
-<sup>2</sup> Nel caso di condanna per frode in applicazione dell’articolo 44, il giudice può ordinare la confisca dei lavori che hanno servito a commettere il reato. Questi saranno distrutti. L’eventuale ricavo della vendita del metallo è devoluto alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^67] sulla ripartizione dei valori patrimoniali confiscati.[^68]
+<sup>2</sup> Nel caso di condanna per frode in applicazione dell’articolo 44, il giudice può ordinare la confisca dei lavori che hanno servito a commettere il reato. Questi saranno distrutti. L’eventuale ricavo della vendita del metallo è devoluto alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^77] sulla ripartizione dei valori patrimoniali confiscati.[^78]
 
 ## 4. Applicazione del Codice <br>penale federale
 
 ###### Art. 53
 
-Salvo disposizione contraria della presente legge, sono applicabili le disposizioni generali del Codice penale federale del 4 febbraio 1853[^69].
+Salvo disposizione contraria della presente legge, sono applicabili le disposizioni generali del Codice penale federale del 4 febbraio 1853[^79].
 
 ## 5. Procedimento penale
 
 ###### Art. 54
 
-<sup>1</sup> e <sup>2</sup> …[^70]
+<sup>1</sup> e <sup>2</sup> …[^80]
 
-<sup>3</sup> L’Ufficio centrale e gli uffici di controllo devono denunziare i reati da loro accertati all’autorità competente a perseguirli. …[^71]
+<sup>3</sup> L’Ufficio centrale e gli uffici di controllo devono denunziare i reati da loro accertati all’autorità competente a perseguirli. …[^81]
 
 ## 6. Inosservanza di prescrizioni d’ordine
 
 ### a. Punibilità
 
-###### Art. 55[^72]
+###### Art. 55[^82]
 
 Chiunque, intenzionalmente o per negligenza, disattende una norma della presente legge o di un’ordinanza esecutiva, un’istruzione di carattere generale emanata in base a norme siffatte o una singola decisione notificatagli sotto comminatoria della pena contemplata nel presente articolo è punito con una multa disciplinare fino a 2000 franchi.
 
 ### b. Diritto applicabile e autorità incaricata del procedimento penale
 
-###### Art. 56[^73]
+###### Art. 56[^83]
 
-<sup>1</sup> Le disposizioni generali della legge federale del 22 marzo 1974[^74] sul diritto penale amministrativo (art. 2 a 13) sono applicabili.
+<sup>1</sup> Le disposizioni generali della legge federale del 22 marzo 1974[^84] sul diritto penale amministrativo (art. 2 a 13) sono applicabili.
 
 <sup>2</sup> Le infrazioni a tenore dell’articolo 55 sono perseguite e giudicate dall’Ufficio centrale, secondo le norme procedurali della legge federale sul diritto penale amministrativo. Gli uffici di controllo sono tenuti a denunciare all’Ufficio centrale qualsiasi inosservanza di prescrizioni d’ordine da loro accertata. Il medesimo obbligo incombe ai saggiatori del controllo e ai saggiatori del commercio.
+
+### a. Attività senza autorizzazione
+
+###### Art. 56a[^85]
+
+<sup>7.</sup> Infrazioni nel commercio di metalli preziosi bancari
+
+<sup>1</sup> Chiunque, intenzionalmente, esercita senza autorizzazione un’attività di cui all’articolo 42<sup>bis</sup> capoverso 1 o 3, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
+
+### b. Comunicazione di informazioni false
+
+###### Art. 56b[^86]
+
+<sup>1</sup> Chiunque, intenzionalmente, fornisce informazioni false all’Ufficio centrale, a un incaricato della verifica o a un incaricato dell’inchiesta, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
+
+### c. Violazione di obblighi da parte delle persone incaricate
+
+###### Art. 56c[^87]
+
+<sup>1</sup> Chiunque, intenzionalmente, in qualità di incaricato della verifica o incaricato dell’inchiesta viola gravemente i propri obblighi, fornendo informazioni false o sottacendo fatti essenziali nel rendiconto all’Ufficio centrale, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
+
+### d. Verifica <br>e inchiesta
+
+###### Art. 56d[^88]
+
+<sup>1</sup> Chiunque, intenzionalmente, omette di fare effettuare una verifica ordinata dall’Ufficio centrale o non adempie gli obblighi che gli incombono nei confronti dell’incaricato della verifica o dell’incaricato dell’inchiesta, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
+
+### e. Inosservanza di decisioni dell’Ufficio centrale
+
+###### Art. 56e[^89]
+
+Chiunque, intenzionalmente, non ottempera a una decisione passata in giudicato intimatagli dall’Ufficio centrale con la comminatoria della pena prevista dal presente articolo o a una decisione delle autorità di ricorso, è punito con la multa sino a 100 000 franchi.
+
+### f. Infrazioni commesse nell’azienda
+
+###### Art. 56f[^90]
+
+Si può prescindere dalla determinazione delle persone punibili e condannare in loro vece l’azienda al pagamento della multa (art. 7 della legge federale del 22 marzo 1974[^91] sul diritto penale amministrativo) se:
+
+- a. la determinazione delle persone punibili ai sensi dell’articolo 6 della legge federale sul diritto penale amministrativo esige provvedimenti d’inchiesta sproporzionati rispetto all’entità della pena; e
+- b. per le infrazioni alle disposizioni penali di cui agli articoli 56*a*–56*e* è prevista una multa massima di 50 000 franchi.
+
+### g. Competenza
+
+###### Art. 56g[^92]
+
+<sup>1</sup> La legge federale del 22 marzo 1974[^93] sul diritto penale amministrativo è applicabile alle infrazioni alle disposizioni penali di cui agli articoli 56*a*–56*e*. Il Dipartimento federale delle finanze è l’autorità di perseguimento e di giudizio.
+
+<sup>2</sup> Se è stato chiesto il giudizio di un tribunale o se il Dipartimento federale delle finanze ritiene adempiute le condizioni per una pena detentiva o una misura privativa della libertà, il giudizio del reato compete alla giurisdizione federale. In tal caso il Dipartimento federale delle finanze trasmette gli atti al Ministero pubblico della Confederazione all’attenzione del Tribunale penale federale. La trasmissione degli atti funge da accusa. Gli articoli 73–83 della legge federale sul diritto penale amministrativo sono applicabili per analogia.
+
+<sup>3</sup> Il rappresentante del Ministero pubblico della Confederazione e il rappresentante del Dipartimento federale delle finanze non sono tenuti a comparire personalmente al dibattimento.
+
+### h. Riunione del perseguimento penale
+
+###### Art. 56h[^94]
+
+<sup>1</sup> Se nell’ambito di una causa penale è data sia la competenza del Dipartimento federale delle finanze, sia quella della giurisdizione federale o cantonale, il Dipartimento federale delle finanze può ordinare la riunione del perseguimento penale dinanzi all’autorità di perseguimento che già se ne occupa, sempreché vi sia stretta connessione materiale, la causa non sia ancora pendente presso l’autorità giudicante e la riunione non ritardi in misura insostenibile la procedura in corso.
+
+<sup>2</sup> Le contestazioni tra il Dipartimento federale delle finanze e il Ministero pubblico della Confederazione o le autorità cantonali sono decise dalla Corte dei reclami penali del Tribunale penale federale.
+
+### i. Prescrizione
+
+###### Art. 56i[^95]
+
+Il perseguimento delle contravvenzioni di cui agli articoli 56*a*–56*e* si prescrive in sette anni.
 
 # Capo ottavo: Disposizioni finali e transitorie
 
@@ -593,7 +719,7 @@ Chiunque, intenzionalmente o per negligenza, disattende una norma della presente
 
 <sup>1</sup> I lavori fabbricati in Isvizzera prima dell’entrata in vigore della presente legge, che soddisfano alle prescrizioni fino allora vigenti, ma non alle disposizioni di questa legge, potranno essere presentati, entro un anno, all’ufficio di controllo per farvi apporre un marchio provvisorio. Quest’ultimo autorizza il detentore a mettere i lavori in commercio ancora durante tre anni. Le norme più precise a questo proposito saranno stabilite dal Consiglio federale.
 
-<sup>2</sup> …[^75]
+<sup>2</sup> …[^96]
 
 ## Abrogazione <br>di disposizioni <br>in vigore
 
@@ -601,7 +727,7 @@ Chiunque, intenzionalmente o per negligenza, disattende una norma della presente
 
 <sup>1</sup> Con l’entrata in vigore della presente legge sono abrogate tutte le disposizioni incompatibili con essa.
 
-<sup>2</sup> In particolare, sono abrogate la legge federale del 23 dicembre 1880[^76] per il controllo e la garanzia del titolo dei lavori d’oro e d’argento, con la legge federale del 21 dicembre 1886[^77] portante aggiunte alla legge federale del 23 dicembre 1880 per il controllo e la garanzia del titolo dei lavori d’oro e d’argento, come pure la legge federale del 17 giugno 1886[^78] sul commercio dei cascami d’oro e d’argento.
+<sup>2</sup> In particolare, sono abrogate la legge federale del 23 dicembre 1880[^97] per il controllo e la garanzia del titolo dei lavori d’oro e d’argento, con la legge federale del 21 dicembre 1886[^98] portante aggiunte alla legge federale del 23 dicembre 1880 per il controllo e la garanzia del titolo dei lavori d’oro e d’argento, come pure la legge federale del 17 giugno 1886[^99] sul commercio dei cascami d’oro e d’argento.
 
 ## Entrata in vigore ed esecuzione
 
@@ -611,17 +737,23 @@ Chiunque, intenzionalmente o per negligenza, disattende una norma della presente
 
 <sup>2</sup> Esso emana le disposizioni necessarie per l’esecuzione.
 
-Data dell’entrata in vigore: 1° luglio 1934[^79]
+Data dell’entrata in vigore: 1° luglio 1934[^100]
 
-# Disposizione finale della modifica del 17 giugno 1994[^80]
+# Disposizione finale della modifica del 17 giugno 1994[^101]
 
 Gli oggetti fabbricati prima dell’entrata in vigore della modificazione del 17 giugno 1994, conformi alle precedenti prescrizioni ma non alle nuove, possono essere messi in commercio a titolo professionale per un periodo massimo di un anno a decorrere dall’entrata in vigore della presente modificazione.
 
-# Disposizione finale della modifica del 15 giugno 2018[^81]
+# Disposizione finale della modifica del 15 giugno 2018[^102]
 
-<sup>1</sup> I saggiatori del commercio e le società del gruppo che all’entrata in vigore della modifica del 15 giugno 2018 dispongono di un’autorizzazione della FINMA secondo l’articolo 14 LRD[^82] nella versione del 1° gennaio 2009[^83] devono incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* della legge del 16 dicembre 2005[^84] sui revisori di effettuare una verifica conformemente all’articolo 24 LFINMA[^85].
+<sup>1</sup> I saggiatori del commercio e le società del gruppo che all’entrata in vigore della modifica del 15 giugno 2018 dispongono di un’autorizzazione della FINMA secondo l’articolo 14 LRD[^103] nella versione del 1° gennaio 2009[^104] devono incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* della legge del 16 dicembre 2005[^105] sui revisori di effettuare una verifica conformemente all’articolo 24 LFINMA[^106].
 
 <sup>2</sup> I saggiatori del commercio e le società del gruppo che all’entrata in vigore della modifica del 15 giugno 2018 sono affiliati a un organismo di autodisciplina riconosciuto conformemente all’articolo 24 LRD rimangono sottoposti alla sua vigilanza.
+
+# Disposizioni finali della modifica del 19 marzo 2021[^107]
+
+<sup>1</sup> Durante i primi dodici mesi dall’entrata in vigore della modifica del 19 marzo 2021 non occorre ancora essere in possesso di una patente di acquirente o essere registrati per acquistare a titolo professionale materie da fondere ai sensi dell’articolo 1 capoverso 3 lettera b o c.
+
+<sup>2</sup> I saggiatori del commercio e le società del gruppo che all’entrata in vigore della presente modifica sono sottoposti all’obbligo di autorizzazione secondo l’articolo 42<sup>bis</sup> devono, entro tre mesi dall’entrata in vigore della presente modifica, adempiere i requisiti previsti dalla presente legge e presentare una domanda di autorizzazione all’Ufficio centrale. Unitamente alla domanda, devono inoltrare in particolare i rapporti di verifica degli ultimi anni concernenti l’osservanza degli obblighi di cui al capitolo 2 LRD[^108]. Possono proseguire la loro attività fino alla decisione concernente l’autorizzazione.
 
 Allegato 1
 
@@ -692,13 +824,13 @@ Allegato 2
 [^26]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
 [^27]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
 [^28]: Nuovo testo giusta l’all. n. 19 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^29]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7, 1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0)
+[^29]: [CS 6 475; RU 1956 639;1959 1400 art. 11 n. III; 1973 644;1974 1857 all. n. 7; 1980 1793 n. I 1;1992 1670 n. III; 1994 1634 n. I 3; 1995 1816; 1996 3371 all. 2 n. 2; 1997 2465 all. n. 13; 2000 1300 art. 92, 1891 n. VI 6; 2002 248 n. I 1 art. 41; 2004 4763 all. n. II 1; 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0)
 [^30]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
 [^31]: Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
 [^32]: Nuovo testo giusta l’all. n. 19 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^33]: Introdotto dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle indicazioni di provenienza (RU 1993 274; FF 1991 I 1). Nuovo testo giusta l’all. n. 6 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551 2567; FF 2006 1).
 [^34]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
-[^35]: Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
+[^35]: Nuovo testo giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
 [^36]: Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
 [^37]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
 [^38]: RS 220
@@ -710,42 +842,65 @@ Allegato 2
 [^44]: Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
 [^45]: Abrogato dal n. I della LF del 17 giu. 1994, con effetto dal 1° ago. 1995 (RU 1995 3102; FF 1993 929).
 [^46]: Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
-[^47]: Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
-[^48]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
-[^49]: Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
-[^50]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
-[^51]: Per. abrogato dall’all. n. 135 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^52]: Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
-[^53]: Nuovo testo giusta l’all. n. II 11 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^54]: RS 954.1
-[^55]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
-[^56]: Abrogati dall’all. n. 135 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^57]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2‒6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
-[^58]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
-[^59]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
-[^60]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
-[^61]: RS 311.0
-[^62]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
-[^63]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
-[^64]: Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
-[^65]: Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle indicazioni di provenienza, con effetto dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
-[^66]: Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle indicazioni di provenienza, con effetto dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
-[^67]: RS 312.4
-[^68]: Nuovo testo giusta l’all. n. 5 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
-[^69]: [RU III 355, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2 n. 3, 4 777 art. 61, 7 698 art. 69 n. 4, 7 813 art. 48. RU 54 799 art. 398 cpv. 2 lett. a]. Ora: le disposizioni generali del CP (art. 334 CP – RS 311.0).
-[^70]: Abrogati (342 cpv. 1 PP – CS 3 286). Vedi ora il codice di procedura penale del 5 ott. 2007 (RS 312.0).
-[^71]: Per. abrogato dall’all. 1 n. II 32 del Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^72]: Nuovo testo giusta l’all. n. 20 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^73]: Nuovo testo giusta l’all. n. 20 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^74]: RS 313.0
-[^75]: Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
-[^76]: [RU 5 363, 10 45]
-[^77]: [RU 10 45]
-[^78]: [RU 9 266]
-[^79]: DCF dell’8 mag. 1934 (RU 50 419).
-[^80]: RU 1995 3102
-[^81]: RU 2018 5247, 2019 4631, ; FF 2015 7293. Nuovo testo giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
-[^82]: RS 955.0
-[^83]: RU 2008 5207
-[^84]: RS 221.302
-[^85]: RS 956.1
+[^47]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^48]: Nuovo testo giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^49]: Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
+[^50]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
+[^51]: Nuovo testo giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^52]: RS 955.0
+[^53]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
+[^54]: Per. abrogato dall’all. n. 135 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^55]: Nuovo testo del per. giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^56]: Nuova espr. giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^57]: Nuovo testo del per. giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^58]: Nuova espr. giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^59]: Introdotto dall’all. n. II 11 della LF del 15 giu. 2018 sugli istituti finanziari (RU 2018 5247, 2019 4631; FF 2015 7293). Nuovo testo giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^60]: RS 955.0
+[^61]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^62]: RS 955.0
+[^63]: RS 956.1
+[^64]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1).
+[^65]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
+[^66]: Abrogati dall’all. n. 135 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^67]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2‒6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
+[^68]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
+[^69]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
+[^70]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
+[^71]: RS 311.0
+[^72]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
+[^73]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995 (RU 1995 3102; FF 1993 II 929).
+[^74]: Nuovo testo giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^75]: Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle indicazioni di provenienza, con effetto dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
+[^76]: Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle indicazioni di provenienza, con effetto dal 1° apr. 1993 (RU 1993 274; FF 1991 I 1).
+[^77]: RS 312.4
+[^78]: Nuovo testo giusta l’all. n. 5 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^79]: [RU III 355, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2 n. 3, 4 777 art. 61, 7 698 art. 69 n. 4, 7 813 art. 48. RU 54 799 art. 398 cpv. 2 lett. a]. Ora: le disposizioni generali del CP (art. 334 CP – RS 311.0).
+[^80]: Abrogati (342 cpv. 1 PP – CS 3 286). Vedi ora il codice di procedura penale del 5 ott. 2007 (RS 312.0).
+[^81]: Per. abrogato dall’all. 1 n. II 32 del Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^82]: Nuovo testo giusta l’all. n. 20 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^83]: Nuovo testo giusta l’all. n. 20 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^84]: RS 313.0
+[^85]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^86]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^87]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^88]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^89]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^90]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^91]: RS 313.0
+[^92]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^93]: RS 313.0
+[^94]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^95]: Introdotto dall’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^96]: Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
+[^97]: [RU 5 363, 10 45]
+[^98]: [RU 10 45]
+[^99]: [RU 9 266]
+[^100]: DCF dell’8 mag. 1934 (RU 50 419).
+[^101]: RU 1995 3102
+[^102]: RU 2018 5247, 2019 4631; FF 2015 7293. Nuovo testo giusta l’all. 1 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
+[^103]: RS 955.0
+[^104]: RU 2008 5207
+[^105]: RS 221.302
+[^106]: RS 956.1
+[^107]: RU 2021 656; 2022 551; FF 2019 4539
+[^108]: RS 955.0
