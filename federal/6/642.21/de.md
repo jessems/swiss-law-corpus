@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG)"
 short: "VStG"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20220901/de/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20220901-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Verrechnungssteuer
 
 (Verrechnungssteuergesetz, VStG)[^1]
 
-vom 13. Oktober 1965 (Stand am 1. September 2022)
+vom 13. Oktober 1965 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -77,9 +77,9 @@ Gegenstand der Verrechnungssteuer auf dem Ertrag beweglichen Kapitalvermögens s
 
 ###### Art. 4a[^14]
 
-<sup>1</sup> Erwirbt eine Gesellschaft oder eine Genossenschaft gestützt auf einen Beschluss über die Herabsetzung des Kapitals oder im Hinblick auf eine Herabsetzung ihres Kapitals eigene Beteiligungsrechte (Aktien, Stammanteile von Gesellschaften mit beschränkter Haftung, Anteilscheine von Genossenschaften, Beteiligungsscheine von Genossenschaftsbanken, Partizipationsscheine oder Genussscheine), so unterliegt die Differenz zwischen dem Erwerbspreis und dem einbezahlten Nennwert dieser Beteiligungsrechte der Verrechnungssteuer.[^15] Dasselbe gilt, soweit der Erwerb eigener Beteiligungsrechte den Rahmen der Artikel 659 oder 783 des Obligationenrechts[^16] überschreitet.[^17]
+<sup>1</sup> Erwirbt eine Gesellschaft oder eine Genossenschaft gestützt auf einen Beschluss über die Herabsetzung des Kapitals oder im Hinblick auf eine Herabsetzung ihres Kapitals eigene Beteiligungsrechte (Aktien, Stammanteile von Gesellschaften mit beschränkter Haftung, Anteilscheine von Genossenschaften, Beteiligungsscheine von Genossenschaftsbanken, Partizipationsscheine oder Genussscheine), so unterliegt die Differenz zwischen dem Erwerbspreis und dem einbezahlten Nennwert dieser Beteiligungsrechte der Verrechnungssteuer.[^15] Dasselbe gilt, soweit der Erwerb eigener Beteiligungsrechte den Rahmen der Artikel 659 oder 783 des Obligationenrechts (OR)[^16] überschreitet.[^17]
 
-<sup>2</sup> Erwirbt eine Gesellschaft oder eine Genossenschaft im Rahmen der Artikel 659 oder 783 des Obligationenrechts eigene Beteiligungsrechte, ohne anschliessend ihr Kapital herabzusetzen, so gilt Absatz 1 sinngemäss, wenn die Gesellschaft oder die Genossenschaft diese Beteiligungsrechte nicht innerhalb von sechs Jahren wieder veräussert.[^18]
+<sup>2</sup> Erwirbt eine Gesellschaft oder eine Genossenschaft im Rahmen der Artikel 659 oder 783 OR eigene Beteiligungsrechte, ohne anschliessend ihr Kapital herabzusetzen, so gilt Absatz 1 sinngemäss, wenn die Gesellschaft oder die Genossenschaft diese Beteiligungsrechte nicht innerhalb von sechs Jahren wieder veräussert.[^18]
 
 <sup>3</sup> Hat eine Gesellschaft oder Genossenschaft eigene Beteiligungsrechte aus Anlass von Verpflichtungen erworben, die auf einer Wandelanleihe, einer Optionsanleihe oder einem Mitarbeiterbeteiligungsplan beruhen, so steht die Frist zur Wiederveräusserung nach Absatz 2 bis zum Erlöschen der betreffenden Verpflichtungen, im Falle des Mitarbeiterbeteiligungsplans jedoch längstens sechs Jahre, still.
 
@@ -99,23 +99,19 @@ Von der Steuer sind ausgenommen:
 - d. die Zinsen der Einlagen zur Bildung und Äufnung von auf den Erlebens- oder Todesfall gestellten Guthaben bei Anstalten, Kassen und sonstigen Einrichtungen, die der Alters‑, Invaliditäts- oder Hinterlassenenversicherung oder ‑fürsorge dienen;
 - e.[^25] …
 - f.[^26] die freiwilligen Leistungen einer Aktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder einer Genossenschaft, sofern diese Leistungen gestützt auf Artikel 59 Absatz 1 Buchstabe c DBG[^27] geschäftsmässig begründet sind;
-- g.[^28]
-  die Zinsen von Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach den Artikeln 11–13 des Bankengesetzes vom 8. November 1934[^29], sofern:
-  - 1. die Eidgenössische Finanzmarktaufsicht (FINMA), gestützt auf Artikel 11 Absatz 4 des Bankengesetzes, die Anrechnung der Anleihe an die erforderlichen Eigenmittel genehmigt hat, und
-  - 2.[^30] die Anleihe zwischen dem 1. Januar 2013 und dem 31. Dezember 2026 ausgegeben wird;
-- h.[^31] Zinszahlungen von Teilnehmern an eine zentrale Gegenpartei im Sinne des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^32] sowie von einer zentralen Gegenpartei an ihre Teilnehmer;
-- i.[^33]
-  die Zinsen von Anleihensobligationen von Banken oder Konzerngesellschaften von Finanzgruppen, für die Massnahmen nach den Artikeln 28–32 des Bankengesetzes angeordnet werden können, sofern:
-  - 1. die Anleihensobligation durch einen Sanierungsplan nach Artikel 31 Absatz 3 des Bankengesetzes reduziert oder in Eigenkapital umgewandelt werden kann,
-  - 2.
-    die FINMA die Anleihensobligation im Hinblick auf die Erfüllung regulatorischer Erfordernisse genehmigt hat:
+- g.[^28] die Zinsen von Banken oder Konzerngesellschaften von Finanzgruppen für von der Eidgenössischen Finanzmarktaufsicht (FINMA) im Hinblick auf die Erfüllung regulatorischer Erfordernisse genehmigte Fremdkapitalinstrumente nach den Artikeln 11 Absatz 4 und 30*b* Absatz 6 des Bankengesetzes vom 8. November 1934[^29] (BankG), sofern das betreffende Fremdkapitalinstrument zwischen dem 1. Januar 2013 und dem 31. Dezember 2026 ausgegeben wird;
+- h.[^30] Zinszahlungen von Teilnehmern an eine zentrale Gegenpartei im Sinne des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^31] sowie von einer zentralen Gegenpartei an ihre Teilnehmer;
+- i.[^32]
+  die Zinsen von Banken oder Konzerngesellschaften von Finanzgruppen für Fremdkapitalinstrumente nach Artikel 30*b* Absatz 7 Buchstabe b BankG, die:
+  - 1.
+    die FINMA im Hinblick auf die Erfüllung regulatorischer Erfordernisse genehmigt hat:
     - – bei nicht systemrelevanten Banken oder bei Konzerngesellschaften von Finanzgruppen: im Zeitpunkt der Emission
-    - – bei systemrelevanten Banken nach den Artikeln <br> 7–10*a* des Bankengesetzes: im Zeitpunkt der Emission oder bei einem Wechsel von einem ausländischen zu einem schweizerischen Emittenten, und
-  - 3.[^34] die Anleihensobligation zwischen dem 1. Januar 2017 und dem 31. Dezember 2026 ausgegeben wird oder während dieser Zeit ein Wechsel des Emittenten nach Ziffer 2 stattfindet.
+    - – bei systemrelevanten Banken nach den Artikeln 7 Absatz 1 BankG: im Zeitpunkt der Emission oder bei einem Wechsel von einem ausländischen zu einem schweizerischen Emittenten, und
+- 2. zwischen dem 1. Januar 2017 und dem 31. Dezember 2026 ausgegeben werden oder deren Emittent während dieser Zeit nach Ziffer 1 wechselt.
 
-<sup>1bis</sup> Die Rückzahlung von Reserven aus Kapitaleinlagen, die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital, wenn die Reserven aus Kapitaleinlagen von der Kapitalgesellschaft oder Genossenschaft in der Handelsbilanz auf einem gesonderten Konto ausgewiesen werden und die Gesellschaft oder Genossenschaft jede Veränderung auf diesem Konto der Eidgenössischen Steuerverwaltung (ESTV) meldet. Absatz 1<sup>ter</sup> bleibt vorbehalten.[^35]
+<sup>1bis</sup> Die Rückzahlung von Reserven aus Kapitaleinlagen, die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital, wenn die Reserven aus Kapitaleinlagen von der Kapitalgesellschaft oder Genossenschaft in der Handelsbilanz auf einem gesonderten Konto ausgewiesen werden und die Gesellschaft oder Genossenschaft jede Veränderung auf diesem Konto der Eidgenössischen Steuerverwaltung (ESTV) meldet. Absatz 1<sup>ter</sup> bleibt vorbehalten.[^33]
 
-<sup>1ter</sup> Kapitalgesellschaften und Genossenschaften, die an einer schweizerischen Börse kotiert sind, haben bei der Rückzahlung von Reserven aus Kapitaleinlagen nach Absatz 1<sup>bis</sup> mindestens im gleichen Umfang übrige Reserven auszuschütten. Ist diese Bedingung nicht erfüllt, so ist die Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven. Im gleichen Umfang sind handelsrechtlich ausschüttungsfähige übrige Reserven dem gesonderten Konto für Reserven aus Kapitaleinlagen zuzuweisen.[^36]
+<sup>1ter</sup> Kapitalgesellschaften und Genossenschaften, die an einer schweizerischen Börse kotiert sind, haben bei der Rückzahlung von Reserven aus Kapitaleinlagen nach Absatz 1<sup>bis</sup> mindestens im gleichen Umfang übrige Reserven auszuschütten. Ist diese Bedingung nicht erfüllt, so ist die Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven. Im gleichen Umfang sind handelsrechtlich ausschüttungsfähige übrige Reserven dem gesonderten Konto für Reserven aus Kapitaleinlagen zuzuweisen.[^34]
 
 <sup>1quater</sup>
 
@@ -124,11 +120,13 @@ Absatz 1<sup>ter</sup> ist nicht anwendbar auf Reserven aus Kapitaleinlagen:
 - a. die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Artikel 61 Absatz 1 Buchstabe c DBG oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach Artikel 61 Absatz 1 Buchstabe d DBG nach dem 24. Februar 2008 entstanden sind;
 - b. die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach Artikel 61 Absatz 1 Buchstabe b und Absatz 3 DBG oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren;
 - c. die an in- und ausländische juristische Personen zurückgezahlt werden, die zu mindestens 10 Prozent am Grund- oder Stammkapital der leistenden Gesellschaft beteiligt sind;
-- d. im Falle der Liquidation oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung der Kapitalgesellschaft oder Genossenschaft ins Ausland.[^37]
+- d. im Falle der Liquidation oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung der Kapitalgesellschaft oder Genossenschaft ins Ausland.[^35]
 
-<sup>1quinquies</sup> Die Gesellschaft hat die Reserven aus Kapitaleinlagen nach Absatz 1<sup>quater</sup> Buchstaben a und b auf einem gesonderten Konto auszuweisen und der ESTV jede Veränderung auf diesem Konto zu melden.[^38]
+<sup>1quinquies</sup> Die Gesellschaft hat die Reserven aus Kapitaleinlagen nach Absatz 1<sup>quater</sup> Buchstaben a und b auf einem gesonderten Konto auszuweisen und der ESTV jede Veränderung auf diesem Konto zu melden.[^36]
 
-<sup>1sexies</sup> Die Absätze 1<sup>ter</sup>–1<sup>quinquies</sup> gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden.[^39]
+<sup>1sexies</sup> Die Absätze 1<sup>ter</sup>–1<sup>quinquies</sup> gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden.[^37]
+
+<sup>1septies</sup> Absatz 1<sup>bis</sup> gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach den Artikeln 653*s*ff. des OR[^38] geleistet werden, nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbands übersteigen.[^39]
 
 <sup>2</sup> Die Verordnung kann vorschreiben, dass Zinsen verschiedener, von einem Gläubiger oder Verfügungsberechtigten bei der gleichen Bank oder Sparkasse unterhaltener Kundenguthaben zusammenzurechnen sind; bei offenbarem Missbrauch kann die ESTV eine solche Zusammenrechnung im Einzelfall anordnen.[^40]
 
@@ -995,8 +993,8 @@ Datum des Inkrafttretens: 1. Januar 1967[^139]
 [^14]: Eingefügt durch Ziff. I 4 des BG vom 10. Okt. 1997 über die Reform der Unternehmens‑ besteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 [^15]: Fassung gemäss Anhang Ziff. II 10 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^16]: SR 220
-[^17]: Fassung gemäss Anhang Ziff. 9 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^18]: Fassung gemäss Anhang Ziff. 9 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^17]: Fassung des zweiten Satzes gemäss Anhang Ziff. 9 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^18]: Fassung gemäss Anhang Ziff. 9 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^19]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
 [^20]: Fassung gemäss Anhang Ziff. 9 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 [^21]: SR 642.11
@@ -1006,18 +1004,18 @@ Datum des Inkrafttretens: 1. Januar 1967[^139]
 [^25]: Eingefügt durch Art. 25 des ABRG vom 20. Dez. 1985 (AS 1988 1420; BBl 1984 I 1129). Aufgehoben durch Ziff. I des BG vom 28. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
 [^26]: Eingefügt durch Anhang Ziff. 5 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 [^27]: Ausdruck gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
-[^28]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012 (AS 2012 5981; BBl 2011 6615). Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3451; BBl 2015 7083).
+[^28]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012 (AS 2012 5981; BBl 2011 6615). Fassung gemäss Anhang Ziff. 7 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
 [^29]: SR 952.0
-[^30]: Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Too-big-to-fail-Instrumente), in Kraft seit 1. Jan. 2022 (AS 2021 719; BBl 2020 8701).
-[^31]: Eingefügt durch Anhang Ziff. 7 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^32]: SR 958.1
-[^33]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3451; BBl 2015 7083).
-[^34]: Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Too-big-to-fail-Instrumente), in Kraft seit 1. Jan. 2022 (AS 2021 719; BBl 2020 8701).
-[^35]: Eingefügt durch Ziff. II 4 des Unternehmenssteuerreformgesetzes II vom 23. März 2007 (AS 2008 2893; BBl 2005 4733). Fassung gemäss Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^30]: Eingefügt durch Anhang Ziff. 7 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^31]: SR 958.1
+[^32]: Eingefügt durch Ziff. I des BG vom 18. März 2016 (AS 2016 3451; BBl 2015 7083). Fassung gemäss Anhang Ziff. 7 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^33]: Eingefügt durch Ziff. II 4 des Unternehmenssteuerreformgesetzes II vom 23. März 2007 (AS 2008 2893; BBl 2005 4733). Fassung gemäss Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^34]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^35]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
 [^36]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
 [^37]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
-[^38]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
-[^39]: Eingefügt durch Ziff. I 7 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBL 2018 2527).
+[^38]: SR 220
+[^39]: Eingefügt durch Anhang Ziff. 9 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109, 112; BBl 2017 399).
 [^40]: Fassung gemäss Ziff. II 4 des Unternehmenssteuerreformgesetzes II vom 23. März 2007, in Kraft seit 1. Jan. 2010 (AS 2008 2893; BBl 2005 4733).
 [^41]: Fassung gemäss Anhang Ziff. II 7 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
 [^42]: SR 642.11
