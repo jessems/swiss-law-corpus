@@ -4,8 +4,8 @@ sr: "672.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/6"
 title: "Ordinanza del 22 dicembre 2004 concernente lo sgravio fiscale dei dividendi svizzeri da partecipazioni determinanti di società straniere"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-6-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/6/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-6-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente lo sgravio fiscale dei dividendi svizzeri<br>da partecipazioni determinanti di società straniere
 
-del 22 dicembre 2004 (Stato 1° gennaio 2022)
+del 22 dicembre 2004 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -25,13 +25,13 @@ ordina:
 
 <sup>1</sup> La presente ordinanza disciplina la procedura di dichiarazione per il tramite della quale è effettuato alla fonte lo sgravio fiscale dei dividendi da partecipazioni determinanti previsto dalle convenzioni di doppia imposizione e da altri trattati internazionali.
 
-<sup>2</sup> Essa si applica alle società svizzere che devono riscuotere l’imposta alla fonte sui dividendi conformemente alla legge federale del 13 ottobre 1965[^3] su l’imposta preventiva e nelle quali detiene una partecipazione determinante una società di capitali residente di uno Stato con il quale la Svizzera ha concluso una convenzione di doppia imposizione o un altro trattato internazionale (società straniera).
+<sup>2</sup> Essa si applica alle società svizzere che devono riscuotere l’imposta alla fonte sui dividendi conformemente alla legge federale del 13 ottobre 1965[^3] sull’imposta preventiva e nelle quali detiene una partecipazione determinante una società ai sensi della convenzione di doppia imposizione applicabile o di un altro trattato internazionale, residente di uno Stato con il quale la Svizzera ha concluso una convenzione di doppia imposizione o un altro trattato internazionale (società straniera).[^4]
 
 ###### Art. 2 Partecipazione determinante
 
 <sup>1</sup> Una società straniera detiene una partecipazione determinante in una società svizzera se dispone almeno di una partecipazione che, conformemente alla pertinente convenzione di doppia imposizione o a un altro trattato internazionale, dà diritto a uno sgravio supplementare o totale dell’imposta preventiva.
 
-<sup>2</sup> La società straniera deve detenere direttamente almeno il 20 per cento del capitale della società svizzera se la pertinente convenzione di doppia imposizione o il trattato internazionale non contiene alcuna disposizione concernente lo sgravio supplementare o totale in caso di partecipazione determinante.
+<sup>2</sup> La società straniera deve detenere direttamente almeno il 10 per cento del capitale della società svizzera se la pertinente convenzione di doppia imposizione o l’altro trattato internazionale non contiene alcuna disposizione concernente lo sgravio supplementare o totale in caso di partecipazione determinante.[^5]
 
 ###### Art. 3 Autorizzazione della procedura di dichiarazione
 
@@ -41,7 +41,7 @@ ordina:
 
 <sup>3</sup> L’AFC verifica se la società straniera ha diritto allo sgravio conformemente alla pertinente convenzione di doppia imposizione o a un altro trattato internazionale.
 
-<sup>4</sup> L’autorizzazione è comunicata per scritto ed è valida tre anni.
+<sup>4</sup> L’autorizzazione è comunicata per scritto ed è valida cinque anni.[^6]
 
 <sup>5</sup> La società svizzera può esigere una decisione dell’AFC se la richiesta è respinta integralmente o parzialmente.
 
@@ -55,7 +55,7 @@ La società svizzera che versa i dividendi deve informare tempestivamente l’AF
 
 <sup>2</sup> Il capoverso 1 è parimenti applicabile se l’autorizzazione non è ancora stata concessa o se la richiesta non ha potuto essere presentata tempestivamente per motivi importanti. In quest’ultimo caso, il modulo 108 va inoltrato unitamente alla richiesta. L’imposta preventiva e un eventuale interesse di mora sono riscossi posticipatamente se dall’esame ai sensi dell’articolo 3 capoverso 3 risulta che vi è stato abuso della procedura di dichiarazione. L’AFC emana una decisione se la riscossione posticipata dell’imposta preventiva è contestata.
 
-###### Art. 6[^4] Rimedi giuridici
+###### Art. 6[^7] Rimedi giuridici
 
 <sup>1</sup> I ricorsi contro le decisioni dell’AFC sono retti dalle disposizioni generali concernenti l’organizzazione giudiziaria.
 
@@ -71,6 +71,12 @@ L’AFC può trasmettere un duplicato dei moduli 108 alle autorità fiscali stra
 
 <sup>2</sup> Gli Stati ai quali la procedura di dichiarazione non si applica sono enumerati in un allegato alla presente ordinanza. L’AFC aggiorna se del caso tale elenco.
 
+###### Art. 8a[^8] Disposizioni transitorie della modifica del 4 maggio 2022
+
+<sup>1</sup> Alle richieste pendenti al momento dell’entrata in vigore della modifica del 4 maggio 2022 è applicabile l’articolo 2 capoverso 2 del diritto anteriore.
+
+<sup>2</sup> Alle richieste di autorizzazione pendenti al momento dell’entrata in vigore della presente modifica sono applicabili gli articoli 1 capoverso 2 e 3 capoverso 4 del diritto anteriore.
+
 ###### Art. 9 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
@@ -78,4 +84,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 [^1]: RS 672.2
 [^2]: Nuovo testo giusta il n. II 2 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 704).
 [^3]: RS 642.21
-[^4]: Nuovo testo giusta il n. II 50 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^4]: Nuovo testo giusta il n. I 2 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^5]: Nuovo testo giusta il n. I 2 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^6]: Nuovo testo giusta il n. I 2 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^7]: Nuovo testo giusta il n. II 50 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^8]: Introdotto dal n. I 2 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
