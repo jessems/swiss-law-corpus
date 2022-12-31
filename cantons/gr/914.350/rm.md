@@ -1,225 +1,108 @@
 ---
 jurisdiction: "GR"
 number: "914.350"
-title: "Gebührentarif für Aufgaben im Bereich der Tiergesundheit"
+title: "Entschädigungstarif für Aufgaben im Bereich der Tiergesundheit"
 lang: "rm"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/40351/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/263457/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7806"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-914.350
+Tariffa d'indemnisaziun per incumbensas en il sectur da la sanadad dals animals
 
-Tariffa da taxas per incumbensas en il sectur da la sanadad
-dals animals
-dals 03-09-2013 (versiun dals 01-10-2013)
+dals 13-12-2022 (versiun dals 01-01-2023)
 
-sa basond sin l'art. 45 da la constituziun chantunala1)
-relaschada da la regenza ils 3 da settember 2013
-Art. 1
-Pajament da las indemnisaziuns
-1
-Las indemnisaziuns vegnan mo pajadas, sche las funcziuns vegnan ademplidas en
-concordanza cun las disposiziuns legalas e cun las disposiziuns da l'uffizi.
-Art. 2
-Inoltraziun dals quints
-1
-Las veterinarias ed ils veterinaris che han incumbensas spezialas, la cumissaria ed
-il cumissari d'avieuls sco er las inspecturas ed ils inspecturs d'avieuls ston inoltrar a
-l'uffizi ils quints per regla mintga 2 mais suenter la conclusiun da las lavurs.
-Art. 3
+Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala[^1]
 
-Veterinarias e veterinaris che han incumbensas spezialas
-1. indemnisaziun da basa
-1
-L'indemnisaziun da basa annuala importa:
-a)
-900 francs per titularas e titulars sulets d'ina pratica da veterinari;
-b)
-600 francs per titularas e titulars parzials, che possedan mintgamai la mesadad
-d'ina pratica da veterinari;
-c)
-400 francs per titularas e titulars d'ina pratica da veterinari che ha pli che 2
-titulars.
-Art. 4
-2. controllas dals effectivs
-1
-La tariffa da questa disposiziun vala, sch'i vegn dà l'incumbensa da far ina controlla
-totala u parziala dals effectivs ubain ina vaccinaziun generala en ina vischnanca u en
-ina fracziun.
+relaschada da la Regenza ils 13 da december 2022
 
-1)
+###### Art. 1 Champ d'applicaziun
 
-DG 110.100
+<sup>1</sup> Questa tariffa d'indemnisaziun vala per las spezialistas ed ils spezialists che vegnan incumbensads da l'uffizi per ademplir activitads uffizialas, particularmain per las veterinarias ed ils veterinaris cun incumbensas spezialas, per la cumissaria u il cumissari d'avieuls sco er per las inspecturas ed ils inspecturs d'avieuls.
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 2 Pajament da las indemnisaziuns
 
-1
+<sup>1</sup> Las indemnisaziuns vegnan pajadas mo, sche las funcziuns vegnan ademplidas en concordanza cun las disposiziuns legalas e cun las directivas da l'uffizi.
 
-914.350
-2
+<sup>2</sup> Ils quints ston vegnir inoltrads a l'uffizi per regla mintga 2 mais suenter avair terminà las lavurs.
 
-La taxa da basa inclusiv l'indemnisaziun da viadi per far provas da l'effectiv che
-servan a controllar epidemias u malsognas ch'èn suttamessas a l'obligaziun
-d'annunzia u per far ina vaccinaziun en cas da vaccinaziuns da l'effectiv en il rom da
-campagnas da vaccinaziun ordinadas, importa (en puncts da taxa):
-a)
-per effectiv: 26
-b)
-per animal controllà: 7
-c)
-per prova da sang: 7
-d)
-per prova da latg: 5
-e)
-per prova da latg collectiva da 2 fin 5 animals: 7
-f)
-per prova da punschar l'ureglia: 6
-g)
-per animal vaccinà: 4
-3
-En questas tariffas è inclusa l'indemnisaziun per la marcaziun dals animals, per la
-cumpilaziun e per la spediziun dals rapports d'analisa e da vaccinaziun sco er per la
-spediziun da las provas al labor d'analisa. Ils custs da porto pon vegnir mess a quint
-separadamain.
-Art. 5
-3. controlla singula en cas d'in suspect d'epidemia u da malsogna
-1
-La tariffa da questa disposiziun vala, sch'il privel u il cumbat d'ina epidemia u d'ina
-malsogna pretenda la visita immediata, betg suspendibla.
-2
-La taxa da basa per la visita importa 26 puncts da taxa. Las ulteriuras prestaziuns
-vegnan indemnisadas (en puncts da taxa) sco suonda:
-a)
-prova da sang: 7
-b)
-trametter en parts da mundadira: 18
-c)
-provas da latg: 5
-d)
-per prova da latg collectiva da 2 fin 5 animals: 7
-e)
-analisas clinicas: 15
-f)
-vaccinar cunter la tuberculosa, inclusiv la controlla da l'emprim animal e la
-controlla d'ulteriurs animals: 7
-g)
-vaccinaziun senza vaccin respectivamain injecziun: 4
-h)
-prova da material respectivamain provas a tampun: 10
-i)
-provas d'excrements: 7
-k)
-provas collectivas d'excrements, tampun per puglinas da giaglinom: 10
-3
-L'indemnisaziun da viadi importa 2 puncts da taxa per kilometer. Ils viadis sco
-veterinaria u veterinari da controlla ordaifer il territori assegnà na vegnan betg
-indemnisads.
-4
-Las ulteriuras lavurs per incumbensa da l'uffizi vegnan indemnisadas tenor
-l'artitgel 6 sin basa dal temp impundì.
-5
-Las prestaziuns menziunadas qua survart includan il fatg che l'instrumentari vegn
-mess a disposiziun, che la dumonda da controlla vegn fatga e che las provas da
-controlla vegnan spedidas per posta. Ils custs da porto pon vegnir mess a quint
-separadamain.
+###### Art. 3 Veterinarias e veterinaris cun incumbensas spezialas 1. indemnisaziun da basa
 
-2
+<sup>1</sup> L'indemnisaziun da basa annuala per las veterinarias ed ils veterinaris cun incumbensas spezialas importa 1300 puncts da taxa per pratica.
 
-914.350
-Art. 6
-4. indemnisaziun tenor il temp impundì
-1
-L'indemnisaziun importa (en puncts da taxa):
-a)
-per lavurs che na pon betg vegnir messas a quint tenor las disposiziuns qua
-survart, per ura: 120
-b)
-per acziuns a favur da mesiras che servan al cumbat cunter epidemias
-d'animals privlusas sin clamada da l'uffizi, per ura (cun in supplement da 50
-pertschient tar acziuns las dumengias ed ils firads): 140
-c)
-per la participaziun – ordinada da l'uffizi – a conferenzas, a dietas specificas u
-a curs, per mez di: 200
-2
-Las indemnisaziuns da viadi (viadis da servetsch) e l'indemnisaziun per
-pernottaziuns necessarias ordaifer sa drizzan tenor l'ordinaziun dal persunal 1).
-Art. 7
-Cumissariat ed inspecturat d'avieuls
-1
-La cumissaria u il cumissari d'avieuls vegn indemnisà cun in import da basa annual
-da 1000 francs sco er tenor il temp impundì cun 50 puncts da taxa per ura. Per la
-participaziun a curs da scolaziun e per las spesas da viadi e da porto valan ils
-alineas 2 e 3.
-2
-Las inspecturas ed ils inspecturs d'avieuls vegnan indemnisads (en puncts da taxa)
-sco suonda:
-a)
-funcziuns per cumbatter cunter malsognas d'avieuls ch'èn suttamessas a
-l'obligaziun d'annunzia, per ura: 27
-b)
-participaziun a curs da scolaziun, per mez di: 80
-3
-L'indemnisaziun da viadi (spesas da viadi) sa drizza tenor l'ordinaziun dal persunal.
-Ils custs da porto pon vegnir mess a quint separadamain.
-Art. 8
-Indexaziun
-1
-La valur dals puncts da taxa che vegnan menziunads en quest relasch sa basa sin
-l'index naziunal dals pretschs da consum (basa matg 1993 = 100 puncts, 1 punct da
-taxa correspunda ad 1 franc) e vegn fixada mintgamai da nov sin il 1. da schaner
-correspundentamain a l'index dals salaris da l'administraziun chantunala.
-Art. 9
-Aboliziun dal dretg vertent ed entrada en vigur
-1
-La tariffa da taxas per ils veterinaris uffizials ed ils inspecturs da muvel e d'avieuls
-dals 2 da fanadur 1996 vegn abolida.
-2
-Questa tariffa da taxas entra en vigur il 1. d'october 2013.
+###### Art. 4 2. examinaziuns totalas e parzialas
 
-1)
+<sup>1</sup> La tariffa da questa disposiziun vala, sch'i vegn surdà l'incarica da far in'examinaziun totala u parziala u ina vaccinaziun generala dals effectivs en ina vischnanca u en ina fracziun.
 
-DG 170.410
+<sup>2</sup> La visita d'in effectiv vegn indemnisada cun mintgamai 30 puncts da taxa. Quest import cumpiglia tranter auter l'indemnisaziun per il temp da viadi, per l'organisaziun da la lavur, per la tscherna e per l'identificaziun dals animals, per l'emissiun e per la consegna dals rapports d'examinaziun e da vaccinaziun sco er per la spediziun da las provas al labor d'analisa.
 
-3
+<sup>3</sup> Las prestaziuns d'examinaziun vegnan indemnisadas sco suonda (en puncts da taxa):
 
-914.350
+- a) per prelevaziun da sang: 10
+- b) per prova da latg: 7
+- c) per prova cun perfurar l'ureglia: 10
+- d) diagnosa da la tuberculosa, inclusiv controlla da l'emprim animal e controlla d'ulteriurs animals, per animal: 10
+- e) en cas da vaccinaziuns, per injecziun (senza custs dal vaccin): 5
+- f) per prender provas per l'examinaziun da la zoppina da nursas, per effectiv: 140
+
+###### Art. 5 3. examinaziuns individualas
+
+<sup>1</sup> La tariffa da questa disposiziun vala, sche l'incarica da surveglianza u da scleriment ubain il cumbat cunter in'epidemia u ina malsogna pretenda la visita sistematica da singuls manaschis.
+
+<sup>2</sup> La visita d'in effectiv vegn indemnisada cun mintgamai 30 puncts da taxa. Quest import cumpiglia tranter auter l'indemnisaziun per l'organisaziun da la lavur, per la tscherna e per l'identificaziun dals animals, per l'emissiun e per la consegna dals rapports d'examinaziun e da vaccinaziun sco er per la spediziun da las provas al labor d'analisa.
+
+<sup>3</sup> Las prestaziuns d'examinaziun vegnan indemnisadas sco suonda (en puncts da taxa):
+
+- a) per prelevaziun da sang: 10
+- b) per (mintga) part da la placenta: 20
+- c) per prova da latg: 7
+- d) per examinaziun clinica: 20
+- e) diagnosa da la tuberculosa, inclusiv controlla da l'emprim animal e controlla d'ulteriurs animals, per animal: 10
+- f) en cas da vaccinaziuns, per injecziun (senza custs dal vaccin): 5
+- g) ulteriuras prelevaziuns da provas (prova cun perfurar l'ureglia, provas a tampun, material dal tscharvè, provas d'excrements e.u.v.), per prelevaziun: 10
+
+<sup>4</sup> Il temp da viadi vegn indemnisà cun 1,3 puncts da taxa per kilometer. Per viadis sco veterinaria u veterinari da controlla ordaifer il territori attribuì vegn dentant resguardà il temp da viadi mo en il rom dal servetsch d'urgenza organisà.
+
+###### Art. 6 4. indemnisaziun tenor il temp impundì
+
+<sup>1</sup> Las prestaziuns che na vegnan betg messas a quint tenor las disposiziuns precedentas, vegnan indemnisadas cun 140 puncts da taxa per ura (temp da lavur e temp da viadi). Per las acziuns che vegnan ordinadas da l'uffizi e che han lieu las dumengias ed ils firads chantunals, vegn pajà in supplement da 50 pertschient.
+
+<sup>2</sup> Per la participaziun a curs da scolaziun ordinads da l'uffizi importa l'indemnisaziun 250 puncts da taxa per mez di.
+
+###### Art. 7 Cumissariat d'avieuls ed inspecturat d'avieuls
+
+<sup>1</sup> L'indemnisaziun da basa annuala per la cumissaria u il cumissari d'avieuls importa 1300 puncts da taxa. Las prestaziuns vegnan indemnisadas cun 50 puncts da taxa per ura (temp da lavur e temp da viadi).
+
+<sup>2</sup> Las inspecturas ed ils inspecturs d'avieuls vegnan indemnisads cun 35 puncts da taxa per ura (temp da lavur e temp da viadi) per il cumbat cunter malsognas d'avieuls ch'èn suttamessas a l'obligaziun d'annunzia.
+
+<sup>3</sup> Per la participaziun a curs da scolaziun ordinads da l'uffizi importa l'indemnisaziun 120 puncts da taxa per mez di.
+
+###### Art. 8 Ulteriuras spezialistas ed ulteriurs spezialists incumbensads
+
+<sup>1</sup> Ulteriuras spezialistas ed ulteriurs spezialists incumbensads vegnan indemnisadas tenor il temp impundì cun 50 puncts da taxa per ura (temp da lavur e temp da viadi).
+
+<sup>2</sup> Per la participaziun a curs da scolaziun ordinads da l'uffizi importa l'indemnisaziun 120 puncts da taxa per mez di.
+
+###### Art. 9 Spesas e custs da porto
+
+<sup>1</sup> L'indemnisaziun da las spesas da viadi sco er da las spesas d'alimentaziun e da pernottaziun en connex cun curs da scolaziun ordinads da l'uffizi sa drizza tenor l'Ordinaziun dal persunal[^2]. Ils custs da porto pon vegnir mess a quint separadamain.
+
+###### Art. 10 Indexaziun
+
+<sup>1</sup> La valur dals puncts da taxa che figureschan en quest relasch sa basa sin l'index naziunal dals pretschs da consum (basa matg 1993 = 100 puncts, 1 franc per punct da taxa) e vegn mintgamai fixada da nov sin il 1. da schaner confurm a l'index dals salaris da l'administraziun chantunala.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-03-09-2013
 
-4
-
-Entrada en vigur
-01-10-2013
-
-Element
-relasch
-
-Modificaziun
-emprima versiun
-
-Publicaziun en la CUL
--
-
-914.350
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 13-12-2022 | 01-01-2023 | relasch | emprima versiun | 2022-044 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
 
-Conclus
-03-09-2013
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 13-12-2022 | 01-01-2023 | emprima versiun | 2022-044 |
 
-Entrada en vigur
-01-10-2013
-
-Modificaziun
-emprima versiun
-
-Publicaziun en la CUL
--
-
-5
+[^1]: DG 110.100
+[^2]: DG 170.410
