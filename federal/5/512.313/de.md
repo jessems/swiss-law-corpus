@@ -4,8 +4,8 @@ sr: "512.313"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/3"
 title: "Verordnung des VBS vom 11. Dezember 2003 über die eidgenössischen Schiessoffiziere und die kantonalen Schiesskommissionen (Schiessoffiziersverordnung)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2004-3-20160101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2004-3-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 Verordnung des VBS<br>über die eidgenössischen Schiessoffiziere und<br>die kantonalen Schiesskommissionen
 
-(Schiessoffiziersverordnung)**[^1]**
+(Schiessoffiziersverordnung)[^1]
 
-vom 11. Dezember 2003 (Stand am 1. Januar 2016)
+vom 11. Dezember 2003 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,<br>im Einvernehmen mit dem Eidgenössischen Finanzdepartement,
 
-gestützt auf die Artikel 30, 32 Absatz 4, 40 Absatz 1 Buchstabe b und 55 <br>der Schiessverordnung vom 5. Dezember 2003[^2],
+gestützt auf die Artikel 30, 32 Absatz 2, 40 Absatz 1 Buchstabe b und 55 der Schiessverordnung vom 5. Dezember 2003[^2],[^3]
 
 verordnet:
 
@@ -29,18 +29,18 @@ verordnet:
 
 Diese Verordnung gilt für die:
 
-- a.[^3] eidgenössischen Schiessoffiziere (ESO);
+- a.[^4] eidgenössischen Schiessoffiziere (ESO);
 - b. kantonalen Schiesskommissionen.
 
 ###### Art. 2 Eidgenössische Schiesskreise
 
 Die eidgenössischen Schiesskreise sind im Anhang festgelegt.
 
-# 2. Kapitel: Eidgenössische Schiessoffiziere[^4]
+# 2. Kapitel: Eidgenössische Schiessoffiziere[^5]
 
-###### Art. 3[^5] Amtsdauer und Amtszeit
+###### Art. 3[^6] Amtsdauer und Amtszeit
 
-<sup>1</sup> Die Amtsdauer der ESO beträgt vier Jahre und die Amtszeit ist auf 12 Jahre beschränkt. Der Chef der Armee kann in begründeten Fällen die Amtszeit auf höchstens 16 Jahre verlängern.
+<sup>1</sup> Die Amtsdauer der ESO beträgt vier Jahre.[^7]
 
 <sup>2</sup> Die ESO können ihre Tätigkeit bis zum Ende des Jahres ausüben, in dem sie 70 Jahre alt werden.
 
@@ -52,15 +52,15 @@ Die eidgenössischen Schiesskreise sind im Anhang festgelegt.
 
 <sup>3</sup> Die Gruppe Verteidigung kann die ESO mit besonderen Aufgaben betrauen.
 
-###### Art. 5 Einsitznahmein staatlichen und zivilen Kommissionen
+###### Art. 5 Einsitznahme und Vertretungin Fachgremien[^8]
 
 <sup>1</sup>
 
 Auf Anfrage vertritt der ESO die Interessen des Bundes betreffend das Schiesswesen ausser Dienst insbesondere in den folgenden Fachgremien:
 
 - a. den kantonalen und kommunalen Kommissionen sowie Aufsichtsorganen;
-- b. der Delegiertenversammlung des SSV;
-- c. der Delegiertenversammlung der Unfallversicherung Schweizerischer Schützenvereine;
+- b.[^9] der Delegiertenversammlung des Schweizer Schiesssportverbandes (SSV);
+- c.[^10] der Delegiertenversammlung der USS-Versicherungen[^11];
 - d. der Delegiertenversammlung der in seinem Kreis tätigen Unterorganisationen des SSV.
 
 <sup>2</sup> Tätigkeiten nach Absatz 1 werden jährlich im Umfang von maximal zehn halben Tagen entschädigt.
@@ -69,7 +69,7 @@ Auf Anfrage vertritt der ESO die Interessen des Bundes betreffend das Schiesswes
 
 <sup>1</sup> Der ESO führt mit den ihm unterstellten Präsidentinnen und Präsidenten der kantonalen Schiesskommissionen jährlich vor Beginn der Schiessübungen einen Instruktionsrapport durch. Dabei legt er insbesondere die jährlichen Kontrollschwergewichte fest.
 
-<sup>2</sup> Der ESO kann mit allen ihm unterstellten Präsidentinnen und Präsidenten sowie mit den Mitgliedern der kantonalen Schiesskommissionen periodisch einen Instruktionsrapport durchführen. Die Rapporte nach Absatz 1 und Artikel 16 Absatz 1 werden in diesem Fall hinfällig.[^6]
+<sup>2</sup> Der ESO kann mit allen ihm unterstellten Präsidentinnen und Präsidenten sowie mit den Mitgliedern der kantonalen Schiesskommissionen periodisch einen Instruktionsrapport durchführen. Die Rapporte nach Absatz 1 und Artikel 16 Absatz 1 werden in diesem Fall hinfällig.[^12]
 
 <sup>3</sup> Der ESO bildet vorgängig an den Instruktionsrapporten die neu ernannten Präsidentinnen und Präsidenten der kantonalen Schiesskommissionen aus und übergibt diesen die Akten.
 
@@ -77,7 +77,7 @@ Auf Anfrage vertritt der ESO die Interessen des Bundes betreffend das Schiesswes
 
 ###### Art. 7 Schiesskurse
 
-Die Aufgaben der ESO betreffend die Schiesskurse des ausserdienstlichen Schiesswesens werden in der Verordnung des VBS vom 11. Dezember 2003[^7]<sup></sup>über die Schiesskurse geregelt.
+Die Aufgaben der ESO betreffend die Schiesskurse des ausserdienstlichen Schiesswesens werden in der Verordnung des VBS vom 11. Dezember 2003[^13]<sup></sup>über die Schiesskurse geregelt.
 
 ###### Art. 8 Kontrolle von Schiessübungen und des Feldschiessens
 
@@ -87,7 +87,7 @@ Die Aufgaben der ESO betreffend die Schiesskurse des ausserdienstlichen Schiessw
 
 ###### Art. 9 Kontrolle von Schiessanlagen
 
-<sup>1</sup> Der ESO überwacht nach Massgabe der Verordnung vom 27. März 1991[^8] über die Schiessanlagen für das Schiesswesen ausser Dienst die Schiessanlagen der Gemeinden sowie der anerkannten Schiessvereine in seinem Kreis. Er sorgt für die Einhaltung der Vorschriften.
+<sup>1</sup> Der ESO überwacht nach Massgabe der Verordnung vom 27. März 1991[^14] über die Schiessanlagen für das Schiesswesen ausser Dienst die Schiessanlagen der Gemeinden sowie der anerkannten Schiessvereine in seinem Kreis. Er sorgt für die Einhaltung der Vorschriften.
 
 <sup>2</sup> Er steht den Kantonen, Gemeinden und Schiessvereinen in Fragen betreffend Neu-, Aus- und Umbauten von Schiessanlagen zur Verfügung.
 
@@ -101,11 +101,11 @@ Die Aufgaben der ESO betreffend die Schiesskurse des ausserdienstlichen Schiessw
 
 <sup>3</sup> Die Gruppe Verteidigung legt die Berichtspunkte und die Termine fest.
 
-###### Art. 11[^9] Konferenzen der ESO
+###### Art. 11[^15] Eidgenössische Schiesskonferenz[^16]
 
-<sup>1</sup> Die ESO werden einmal jährlich vor Beginn der Schiessübungen zur eidgenössischen Schiesskonferenz einberufen. Der Kommandant Heer ernennt die Vorsitzende oder den Vorsitzenden. Über die Verhandlungen ist Protokoll zu führen. Dieses ist den ESO sowie den kantonalen Schiesskommissionen zuzustellen.
+<sup>1</sup> Die ESO werden einmal jährlich vor Beginn der Schiessübungen zur eidgenössischen Schiesskonferenz einberufen. Der Chef oder die Chefin Kommando Ausbildung ernennt die Vorsitzende oder den Vorsitzenden. Über die Verhandlungen ist Protokoll zu führen. Dieses ist den ESO sowie den kantonalen Schiesskommissionen elektronisch zur Verfügung zu stellen.[^17]
 
-<sup>2</sup> Zu den Konferenzen der ESO können bei Bedarf militärische oder zivile Fachleute sowie Vertreterinnen und Vertreter von Amtsstellen und des Schweizer Schiesssportverbandes (SSV) mit beratender Stimme beigezogen werden.
+<sup>2</sup> Zur eidgenössischen Schiesskonferenz können bei Bedarf militärische oder zivile Fachleute sowie Vertreterinnen und Vertreter von Amtsstellen, des SSV und der USS-Versicherungen mit beratender Stimme beigezogen werden.[^18]
 
 <sup>3</sup> Die Gruppe Verteidigung kann die ESO nach Abschluss der Schiessübungen jährlich zu einer Konferenz über die technischen Belange im Schiesswesen ausser Dienst aufbieten. Diese wird durch die eidgenössische Schiessanlagenexpertin oder den eidgenössischen Schiessanlagenexperten vorbereitet und durchgeführt.
 
@@ -121,11 +121,9 @@ Die Aufgaben der ESO betreffend die Schiesskurse des ausserdienstlichen Schiessw
 
 <sup>3</sup> Der zuständige ESO kann der kantonalen Militärbehörde die Abberufung von Präsidentinnen, Präsidenten und Mitglieder einer kantonalen Schiesskommission aufgrund von fachlichen, organisatorischen oder kommunikativen Mängeln beantragen. Die Gruppe Verteidigung ist unverzüglich darüber zu informieren.
 
-###### Art. 13 Amtsdauer, Amtszeit und Amtsbeschränkung
+###### Art. 13[^19] Amtsdauer, Amtszeit und Amtsbeschränkung
 
-<sup>1</sup> Die Amtsdauer der Präsidentinnen, der Präsidenten und der Mitglieder der kantonalen Schiesskommissionen beträgt mindestens drei Jahre.
-
-<sup>2</sup> Im Übrigen gelten bezüglich Amtszeit und Höchstalter die jeweiligen kantonalen Regelungen.
+Bezüglich Amtsdauer, Amtszeit und Amtsbeschränkung der Präsidentinnen, der Präsidenten und der Mitglieder der kantonalen Schiesskommissionen gelten die kantonalen Regelungen.
 
 ###### Art. 14 Wählbarkeit
 
@@ -161,11 +159,11 @@ Zu Mitgliedern von kantonalen Schiesskommissionen können Schweizerinnen und Sch
 
 Die Präsidentin oder der Präsident der kantonalen Schiesskommission kann vom ESO mit der Vorbereitung und Leitung von Schiesskursen betraut werden.
 
-###### Art. 19[^10] Kontrolle der Schiessberichte
+###### Art. 19[^20] Kontrolle der Schiessberichte
 
-<sup>1</sup> Die Kommissionspräsidentin oder der Kommissionspräsident überprüft die von seinen Kommissionsmitgliedern visierten Schiessberichte im System der Vereins- und Verbandsadministration (VVAdmin) und fordert allenfalls die Standblätter zu einer Nachkontrolle ein.
+<sup>1</sup> Die Kommissionspräsidentin oder der Kommissionspräsident überprüft die von seinen Kommissionsmitgliedern visierten Schiessberichte im Informationssystem Schiesswesen und Ausserdienstliche Tätigkeiten (SAT-Admin) und fordert allenfalls die Standblätter zu einer Nachkontrolle ein.
 
-<sup>2</sup> Die Schiessberichte, Munitionsbestellungen und Verbliebenenverzeichnisse sind von der Kommissionspräsidentin oder vom Kommissionspräsidenten im System der VVAdmin zuhanden der Gruppe Verteidigung und der zuständigen kantonalen Militärbehörde zu visieren.
+<sup>2</sup> Die Schiessberichte, Munitionsbestellungen und Verbliebenenverzeichnisse sind von der Kommissionspräsidentin oder vom Kommissionspräsidenten im SAT-Admin zuhanden der Gruppe Verteidigung und der zuständigen kantonalen Militärbehörde zu visieren.
 
 ###### Art. 20 Jahresbericht
 
@@ -185,13 +183,13 @@ Die Präsidentin oder der Präsident der kantonalen Schiesskommission kann jähr
 
 <sup>3</sup> Der ESO kann im Einvernehmen mit der Gruppe Verteidigung ein Kommissionsmitglied mit besonderen Aufgaben betrauen.
 
-###### Art. 23 Instruktionsrapport und Betreuung der Vereinsorgane
+###### Art. 23 Instruktionsrapport und Betreuung der Vereinsvertreterinnen und Vereinsvertreter[^21]
 
 <sup>1</sup> Das Kommissionsmitglied führt jährlich vor Beginn der Schiessübungen mit den ihm unterstellten Schiessvereinen einen Instruktionsrapport durch.
 
-<sup>2</sup> Dabei sind insbesondere die neu ernannten Vereinsorgane mit ihren Aufgaben vertraut zu machen. Das Kommissionsmitglied steht allen Schiessvereinen auch während des Jahres beratend zur Seite.
+<sup>2</sup> Dabei sind insbesondere die neu ernannten Vereinsvertreterinnen und Vereinsvertreter mit ihren Aufgaben vertraut zu machen. Das Kommissionsmitglied steht allen Schiessvereinen auch während des Jahres beratend zur Seite.[^22]
 
-<sup>3</sup> Nach Abschluss der Schiessübungen kann es die mit der Ausfertigung der Schiessberichte beauftragten Vereinsorgane zu einer besonderen Instruktionssitzung einberufen. Für diese Tätigkeit kann das Kommissionsmitglied höchstens ein halbes Taggeld in Rechnung stellen.
+<sup>3</sup> Nach Abschluss der Schiessübungen kann es die mit der Ausfertigung der Schiessberichte beauftragten Vereinsvertreterinnen und Vereinsvertreter zu einer besonderen Instruktionssitzung einberufen. Für diese Tätigkeit kann das Kommissionsmitglied höchstens ein halbes Taggeld in Rechnung stellen.[^23]
 
 ###### Art. 24 Schiesskurse
 
@@ -214,35 +212,35 @@ Das Kommissionsmitglied hat bei den ihm unterstellten Schiessvereinen jährlich 
 
 Für jede kontrollierte Schiessübung ist ein standardisierter Kontrollbericht zu erstellen. Die Gruppe Verteidigung stellt ein entsprechendes Formular zur Verfügung.
 
-###### Art. 27[^11] Prüfung der Schiessberichte
+###### Art. 27[^24] Prüfung der Standblätter und Schiessberichte
 
-Das Kommissionsmitglied prüft und korrigiert die Standblätter und Schiessberichte der ihm unterstellten Schiessvereine. Es visiert die Schiessberichte im System der VVAdmin zuhanden der Kommissionspräsidentin oder des Kommissionspräsidenten.
+Das Kommissionsmitglied prüft und korrigiert die Standblätter und Schiessberichte der ihm unterstellten Schiessvereine. Es visiert die Schiessberichte im SAT-Admin zuhanden der Kommissionspräsidentin oder Kommissionspräsidenten.
 
 # 4. Kapitel: Gemeinsame Bestimmungen
 
-###### Art. 28[^12] Funktionen in Verbänden
+###### Art. 28[^25] Funktionen in Verbänden
 
 Die ESO und die Angehörigen der kantonalen Schiesskommissionen haben vor Annahme der Wahl in ein Verbandsorgan des ausserdienstlichen Schiesswesens die Genehmigung der Gruppe Verteidigung einzuholen.
 
-###### Art. 29[^13] Termine
+###### Art. 29[^26] Termine
 
 Die von den ESO und den kantonalen Schiesskommissionen einzuhaltenden Termine werden von der Gruppe Verteidigung vor der jeweiligen Schiesssaison mittels einer amtlichen Terminliste festgelegt.
 
-###### Art. 30[^14] Ausbildung
+###### Art. 30[^27] Ausbildung
 
 Die Gruppe Verteidigung sorgt dafür, dass die ESO und die Angehörigen der kantonalen Schiesskommissionen ihrer Funktion entsprechend aus- und weitergebildet werden.
 
-###### Art. 31[^15] Veröffentlichung amtlicher Akten
+###### Art. 31[^28] Veröffentlichung amtlicher Akten
 
 Die ESO sowie die Angehörigen der kantonalen Schiesskommissionen dürfen Akten und Berichte aus ihrer Tätigkeit nur mit Bewilligung der Gruppe Verteidigung veröffentlichen.
 
-###### Art. 32[^16] Entschädigungen
+###### Art. 32[^29] Entschädigungen
 
-<sup>1</sup> Die Entschädigungen der ESO und der kantonalen Schiesskommissionen erfolgen nach den Ansätzen in Anhang 2. Sie sind mittels eines Entschädigungsausweises im System der VVAdmin geltend zu machen.
+<sup>1</sup> Die Entschädigungen der ESO und der kantonalen Schiesskommissionen erfolgen nach den Ansätzen in Anhang 2. Sie sind mittels eines Entschädigungsausweises im SAT-Admin geltend zu machen.
 
-<sup>2</sup> Belege und Quittungen sind im Original auf dem Dienstweg an die Gruppe Verteidigung zu richten.
+<sup>2</sup> Belege und Quittungen sind elektronisch mittels SAT-Admin auf dem Dienstweg an die Gruppe Verteidigung zu richten.
 
-###### Art. 33[^17] AHV- und Steuerpflicht
+###### Art. 33[^30] AHV- und Steuerpflicht
 
 <sup>1</sup> Die Steuermelde- und die AHV-Beitragspflicht richten sich nach den gesetzlichen Vorgaben. Die Eidgenössische Steuerverwaltung und die Eidgenössische Ausgleichskasse sind von der Gruppe Verteidigung über die Bezüge der einzelnen Rechnungsstellerinnen und Rechnungssteller zu orientieren.
 
@@ -250,7 +248,7 @@ Die ESO sowie die Angehörigen der kantonalen Schiesskommissionen dürfen Akten 
 
 <sup>3</sup> Neu ernannte ESO, Kommissionspräsidentinnen und Kommissionspräsidenten sowie Mitglieder der kantonalen Schiesskommissionen haben sich zur Eröffnung eines individuellen Beitragskontos der Eidgenössischen Ausgleichskasse umgehend bei der Gruppe Verteidigung zu melden.
 
-###### Art. 34[^18] Unterlagen und Materialien
+###### Art. 34[^31] Unterlagen und Materialien
 
 <sup>1</sup> Den ESO und den Angehörigen der kantonalen Schiesskommissionen werden die für die Ausbildung nötigen Unterlagen und Materialien vom Bund unentgeltlich zur Verfügung gestellt.
 
@@ -264,7 +262,7 @@ Die Gruppe Verteidigung vollzieht diese Verordnung.
 
 ###### Art. 36 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 2. Dezember 1974[^19] über die Obliegenheiten, Entschädigungen und Vergütungen der Schiesskommissionen wird aufgehoben.
+Die Verordnung des EMD vom 2. Dezember 1974[^32] über die Obliegenheiten, Entschädigungen und Vergütungen der Schiesskommissionen wird aufgehoben.
 
 ###### Art. 37 Inkrafttreten
 
@@ -283,9 +281,9 @@ Anhang 1
 | 3 | VS | Unterwallis |
 | 4 | VS | Oberwallis |
 | 5 | FR |  |
-| 6 | BE | Moutier, Courtelary und La Neuveville |
-| 7 | BE | Seeland und Mittelland |
-| 8 | BE | Oberaargau und Emmental |
+| 6 | BE | Berner Jura |
+| 7 | BE | Bern-Mittelland und Seeland |
+| 8 | BE | Emmental und Oberaargau |
 | 9 | BE | Oberland |
 | 10 | BS, BL |  |
 | 11 | SO |  |
@@ -296,7 +294,7 @@ Anhang 1
 | 16 | UR, SZ, OW, NW, ZG |  |
 | 17 | TI, GR | GR: Moesa |
 | 18 | TG, SG | SG: Alttoggenburg, Gossau, Untertoggenburg, Wil, Rorschach, St. Gallen, Unter- und Ober-Rheintal |
-| 19 | GL, AR, AI, SG | SG: Gaster, See, Sargans, Werdenberg, Neutoggenburg und Obertoggenburg |
+| 19 | GL, AR, <br>AI, SG | SG: Gaster, See, Sargans, Werdenberg, Neutoggenburg und Obertoggenburg |
 | 20 | GR | ohne Moesa |
 | 21 | NE |  |
 | 22 | JU |  |
@@ -314,17 +312,20 @@ Anhang 2
   - a. 200 Franken für ESO;
   - b. 170 Franken für das Präsidium der kantonalen Schiesskommission;
   - c. 140 Franken für Mitglieder der kantonalen Schiesskommissionen.
-- 1.2 Beschränkt sich die dienstliche Beanspruchung der Präsidentinnen und Präsidenten sowie der Mitglieder der kantonalen Schiesskommissionen auf einen Vormittag (bis 12.00 Uhr), einen Nachmittag (bis 18.00 Uhr) oder einen Abend, so besteht nur Anspruch auf ein halbes Taggeld. Findet eine Überschneidung der drei Tageszeiten mit einer dienstlichen Beanspruchung (inkl. Reisezeit) von über 6 Stunden statt, so kann ein ganzes Taggeld verrechnet werden.
-- 1.3 Beschränkt sich die dienstliche Beanspruchung (inkl. Reisezeit) der ESO auf weniger als 3 Stunden pro Tag, so besteht nur Anspruch auf ein halbes Taggeld.
+- 1.2 Beschränkt sich die dienstliche Beanspruchung der ESO, der Präsidentinnen und Präsidenten sowie der Mitglieder der kantonalen Schiesskommissionen auf 5 Stunden oder weniger (inkl. Reisezeit), so besteht nur Anspruch auf ein halbes Taggeld. Überschreitet die dienstliche Beanspruchung 5 Stunden (inkl. Reisezeit), so kann ein ganzes Taggeld verrechnet werden.
+- 1.3 …
 - 1.4 Die Zeit der dienstlichen Beanspruchung ist vom Verlassen des Arbeits- bzw. Wohnorts bis zur Rückkehr dorthin zu berechnen.
 - 1.5
   Für allgemeine Büroarbeiten, Aktenstudium, Ausfertigung von Berichten und Gutachten, Vorbereitungsarbeiten für Sitzungen, Überprüfen der Schiessberichte, Munitionskontrollen usw., inklusive der damit verbundenen Büro-, Telefon-, Fax- und Kopierkosten usw., können nach entsprechendem Nachweis maximal folgende Taggelder abgerechnet werden:
   - a. für ESO: 8 Taggelder;
   - b. für Präsidentinnen und Präsidenten der kantonalen Schiesskommissionen: 5 Taggelder;
   - c. für Mitglieder der kantonalen Schiesskommissionen: 2 Taggelder.
-- 1.6 Für Vorbereitungs- und Abschlussarbeiten für Schützenmeisterkurse und Schützenmeister- bzw. Jungschützenleiterwiederholungskurse kann pro Kurs maximal ein halbes Taggeld abgerechnet werden.
+- 1.6 Für den Kadervorkurs, die Vorbereitungs- und Abschlussarbeiten für Schützenmeisterkurse und Schützenmeister- bzw. Jungschützenleiterwiederholungskurse kann pro Kurs maximal ein Taggeld abgerechnet werden.
 - 1.7 Die Gruppe Verteidigung kann ESO mit Schiesskreisen, in denen zwei Landessprachen gesprochen werden, jährlich zusätzlich die Ausrichtung von höchstens einem Taggeld für den Beizug einer externen Übersetzung bewilligen.
 - 1.8 Bei mangelhafter Erledigung administrativer Arbeiten oder der Missachtung von Fristen können die Taggelder nach Ziffer 1.5 gekürzt oder gestrichen werden (Art. 53 Schiessverordnung vom 5. Dezember 2003).
+- 1.9 Für die Einsitznahme in Fachgremien nach Artikel 5 Absatz 1 können die ESO maximal 10 Halbtage pro Jahr geltend machen
+- 1.10 Bei Besprechungen mit Schiessvereinen oder Begehungen von Schiessanlagen können die ESO für die administrative Arbeit pro Fall maximal ein halbes Taggeld geltend machen.
+- 1.11 Für einen besonderen Instruktionsrapport nach Abschluss der Schiessübungen gemäss Artikel 23 Absatz 3 können die Mitglieder der kantonalen Schiesskommission pro Jahr maximal ein halbes Taggeld geltend machen.
 
 ## 2 Vergütung für Standblattkontrolle
 
@@ -338,22 +339,21 @@ Anhang 2
 ## 3 Entschädigung für Verpflegung, Übernachtung und Transport
 
 - 3.1
-  Die Entschädigung von Mehrauslagen für Mahlzeiten, die ausserhalb des Arbeits- oder Wohnorts eingenommen werden müssen, wird in Form einer Pauschalentschädigung ausgerichtet und beträgt:
+  Die Entschädigung für Mahlzeiten, die ausserhalb des Arbeits- oder Wohnorts eingenommen werden müssen, wird in Form einer Pauschalentschädigung ausgerichtet und beträgt:
   - a. für das Frühstück: 14 Franken bei Abreise vor 06.30 Uhr;
   - b. für das Mittagessen: 27.50 Franken;
   - c. für das Abendessen: 27.50 Franken.
-- Beschränkt sich die dienstliche Beanspruchung der ESO, der Präsidentinnen, Präsidenten und Mitglieder der Schiesskommissionen auf einen Vormittag (bis 12.00 Uhr), einen Nachmittag (bis 18.00 Uhr) oder einen Abend, so besteht kein Anspruch auf ein Mittag- oder ein Abendessen. Findet eine Überschneidung von zwei Tageszeiten mit einer dienstlichen Beanspruchung (inkl. Reisezeit) von über 6 Stunden statt, so kann ein Mittag- oder Abendessen verrechnet werden.
-- 3.2 Bei dienstlich bedingten Übernachtungen werden die effektiven ortsüblichen Kosten, höchstens aber 150 Franken (inkl. Frühstück), gegen Quittung vergütet. Als Richtnorm gelten Mittelklassehotels. Übernachtungen in einer Privatunterkunft werden zu höchstens 50 Franken (inkl. Frühstück) pro Nacht vergütet.
+- Beschränkt sich die dienstliche Beanspruchung der ESO, der Präsidentinnen, Präsidenten und Mitglieder der Schiesskommissionen auf 5 Stunden (inkl. Reisezeit), so besteht kein Anspruch auf ein Mittag- oder ein Abendessen. Überschreitet die dienstliche Beanspruchung 5 Stunden (inkl. Reisezeit), so kann ein Mittag- oder Abendessen verrechnet werden.
+- 3.2 Bei dienstlich bedingten Übernachtungen werden die effektiven ortsüblichen Kosten, höchstens aber 180 Franken (inkl. Frühstück), gegen Quittung vergütet. Übernachtungen in einer Privatunterkunft werden zu höchstens 50 Franken (inkl. Frühstück) pro Nacht vergütet.
 - 3.3
-  Für Dienstreisen sind grundsätzlich die öffentlichen Verkehrsmittel zu benützen. Es werden die Kosten für einen Fahrausweis der 1. Klasse vergütet. Werden erheblich Kosten oder Zeit gespart, so kann für die Dienstreise ein privates Motorfahrzeug benutzt werden. Die Entschädigung richtet sich in diesem Fall nach Artikel 46 der Verordnung des EFD vom 6. Dezember 2001[^20] zur Bundespersonalverordnung und beträgt für die jeweils schnellste Strecke zwischen Ausgangs- und Einsatzort:
+  Für Dienstreisen sind grundsätzlich die öffentlichen Verkehrsmittel zu benützen. Es werden die Kosten für einen Fahrausweis der 1. Klasse vergütet. Werden erheblich Kosten oder Zeit gespart, so kann für die Dienstreise ein privates Motorfahrzeug benutzt werden. Die Entschädigung richtet sich in diesem Fall nach Artikel 46 der Verordnung des EFD vom 6. Dezember 2001[^33] zur Bundespersonalverordnung und beträgt für die jeweils schnellste Strecke zwischen Ausgangs- und Einsatzort:
   - a. für ein Auto: 70 Rappen pro Kilometer;
   - b. für ein Motorrad oder einen Roller: 30 Rappen pro Kilometer.
 
-## 4 Entschädigung für Sekretariatsarbeiten und Hilfe bei der Instruktion aus den Schiessvereinen
+## 4 Entschädigung für Funktionärinnen und Funktionäre
 
-- 4.1 Sekretärinnen und Sekretäre sowie Instruktionsgehilfinnen und -gehilfen aus Schiessvereinen, die anstelle von ordentlichen Mitgliedern der kantonalen Schiesskommissionen beigezogen werden, erhalten bei einer täglichen Beanspruchung (inkl. Reisezeit) von mindestens 6 Stunden eine Entschädigung in der Höhe des Taggelds eines Mitglieds einer kantonalen Schiesskommission. Eine Beanspruchung (inkl. Reisezeit) von weniger als 6 Stunden gibt nur Anspruch auf ein halbes Taggeld.
+- 4.1 Funktionärinnen und Funktionäre, die anstelle von ordentlichen Mitgliedern der kantonalen Schiesskommissionen beigezogen werden, erhalten bei einer täglichen Beanspruchung von mindestens 5 Stunden (inkl. Reisezeit) eine Entschädigung in der Höhe des Taggelds eines Mitglieds einer kantonalen Schiesskommission. Eine Beanspruchung von weniger als 5 Stunden (inkl. Reisezeit) gibt nur Anspruch auf ein halbes Taggeld.
 - 4.2 Weitere Entschädigungen sind nach den Bestimmungen und Ansätzen für Mitglieder der kantonalen Schiesskommission auszurichten.
-- 4.3 Für Sekretariatsarbeiten wird auch bei mehrtägigen Kursen höchstens ein Taggeld ausgerichtet.
 
 ## 5 Im Militär bzw. Bundesdienst stehende Funktionärinnen und Funktionäre
 
@@ -362,21 +362,34 @@ Anhang 2
 
 [^1]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
 [^2]: SR 512.31
-[^3]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^3]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
 [^4]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
 [^5]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
 [^6]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^7]: SR 512.312
-[^8]: [AS 1991 1292, 1996 396. AS 2004 4881 Art. 30]. Siehe heute: die V vom 15. Nov. 2004 (SR 510.512).
-[^9]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^10]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^11]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^7]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^8]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^9]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^10]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^11]: Ursprünglich: Unfallversicherung Schweizerischer Schützenvereine.
 [^12]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^13]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^14]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^13]: SR 512.312
+[^14]: [AS 1991 1292, 1996 396. AS 2004 4881 Art. 30]. Siehe heute: die V vom 15. Nov. 2004 (SR 510.512).
 [^15]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^16]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^17]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^18]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
-[^19]: In der AS nicht veröffentlicht.
-[^20]: SR 172.220.111.31
+[^16]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^17]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^18]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^19]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^20]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^21]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^22]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^23]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^24]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^25]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^26]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^27]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^28]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^29]: Fassung gemäss Ziff. I der V des VBS vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 770).
+[^30]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^31]: Fassung gemäss Ziff. I der V des VBS vom 16. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6479).
+[^32]: In der AS nicht veröffentlicht.
+[^33]: SR 172.220.111.31
