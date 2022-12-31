@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/109_113_57"
 title: "Loi du 25 juin 1930 sur l'émission de lettres de gage (LLG)"
 short: "LLG"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-47-109_113_57-20150101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-47-109_113_57-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi <br>sur l’émission de lettres de gage
 
-(LLG)**[^1]**
+(LLG)[^1]
 
-du 25 juin 1930 (Etat le 1<sup>er</sup> janvier 2015)
+du 25 juin 1930 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -81,7 +81,7 @@ La sphère d’activité des centrales comprend:
 
 <sup>2</sup> Les prêts consentis par les centrales conformément aux art. 11 et 12, de même que les intérêts qu’ils produisent ne sont soumis à aucun impôt fédéral du timbre.
 
-# Chapitre 2 Emission de lettres de gage et octroi de prêts
+# Chapitre 2 Émission de lettres de gage et octroi de prêts
 
 ## I. Lettres de gage
 
@@ -127,7 +127,7 @@ Les centrales sont tenues de limiter l’émission des lettres de gage de façon
 
 <sup>2</sup> Elles peuvent également accorder à d’autres établissements de crédit des prêts dont la couverture est fixée à l’art. 26.
 
-### b. Echéance et remboursement anticipé
+### b. Échéance et remboursement anticipé
 
 ###### Art. 12
 
@@ -332,7 +332,7 @@ Le Conseil fédéral prescrit la forme sous laquelle les bilans annuels et les c
 
 <sup>1</sup> Les centrales d’émission de lettres de gage chargent une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^19] de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^20].
 
-<sup>2</sup> Les centrales d’émission de lettres de gage doivent faire réviser leurs comptes annuels et, le cas échéant, leurs comptes de groupe par une entreprise de révision soumise à la surveillance de l’Etat selon les principes du contrôle ordinaire du code des obligations[^21].
+<sup>2</sup> Les centrales d’émission de lettres de gage doivent faire réviser leurs comptes annuels et, le cas échéant, leurs comptes de groupe par une entreprise de révision soumise à la surveillance de l’État selon les principes du contrôle ordinaire du code des obligations[^21].
 
 ## IV. Contrôle<br>des membres
 
@@ -348,27 +348,39 @@ Le Conseil fédéral prescrit la forme sous laquelle les bilans annuels et les c
 
 Les art. 33 à 35 et 37 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^24] ne sont pas applicables.
 
-## VI. Remise des valeurs de couverture
+## VI. Contrôle et gestion de la couverture
 
 ###### Art. 40[^25]
 
-<sup>1</sup> La FINMA peut ordonner la remise des valeurs de couverture lorsqu’une centrale ou un membre qui en a obtenu un prêt viole les prescriptions de façon grave et répétée ou compromet sérieusement la confiance qui lui est faite.
+<sup>1</sup> Lorsqu’une centrale ou un membre qui en a obtenu un prêt viole les prescriptions légales, notamment celles qui concernent les fonds propres, ou compromet sérieusement la confiance qui lui est faite, la FINMA peut nommer un chargé d’enquête et ordonner la remise des valeurs de couverture.
 
-<sup>2</sup> La FINMA peut confier la gestion des valeurs de couverture à un chargé d’enquête, aux frais de la centrale ou du membre concernés, jusqu’à ce que la situation soit rétablie.
+<sup>2</sup> Elle peut confier le contrôle et la gestion de la couverture au chargé d’enquête, aux frais de la centrale ou du membre concernés.
 
-## VII. Retrait de <br>l’autorisation<sup>[^26]</sup>
+## VIa. Séparation des prêts et de la couverture
 
-###### Art. 41[^27]
+###### Art. 40a[^26]
 
-Si une centrale s’oppose de façon répétée aux mesures ordonnées par l’autorité de surveillance, la FINMA[^28] peut proposer au Conseil fédéral de lui retirer l’autorisation d’émettre des lettres de gage.
+<sup>1</sup> Si un membre est déclaré en faillite, la FINMA ordonne la séparation des prêts et de la couverture, dans laquelle les intérêts et remboursements encaissés sont inclus. L’ouverture de la faillite n’entraîne pas l’exigibilité des prêts.
+
+<sup>2</sup> La FINMA nomme une personne chargée de la gestion des prêts et de la couverture. Celle-ci prend toutes les mesures propres à garantir le respect des obligations découlant des prêts, y compris le paiement des intérêts et les remboursements, dans leur intégralité et dans les délais impartis.
+
+<sup>3</sup> La FINMA peut autoriser le transfert partiel ou total des prêts et de la couverture.
+
+<sup>4</sup> Après le remboursement ou le transfert des prêts, la personne chargée de la gestion des prêts et de la couverture établit un décompte de l’utilisation de la couverture.
+
+## VII. Retrait de <br>l’autorisation<sup>[^27]</sup>
+
+###### Art. 41[^28]
+
+Si une centrale s’oppose de façon répétée aux mesures ordonnées par l’autorité de surveillance, la FINMA[^29] peut proposer au Conseil fédéral de lui retirer l’autorisation d’émettre des lettres de gage.
 
 ## VIII. Application des dispositions<br>sur l’insolvabilité bancaire
 
-###### Art. 42[^29]
+###### Art. 42[^30]
 
-Les art. 25 à 37*g* de la loi du 8 novembre 1934 sur les banques[^30] sont applicables par analogie.
+Les art. 25 à 37*g* de la loi du 8 novembre 1934 sur les banques[^31] sont applicables par analogie.
 
-###### Art. 43[^31]
+###### Art. 43[^32]
 
 # Chapitre 7 Responsabilité et dispositions pénales
 
@@ -382,19 +394,19 @@ Celui qui contrevient à la présente loi ou à l’ordonnance d’exécution es
 
 ### a. Contraventions
 
-###### Art. 45[^32]
+###### Art. 45[^33]
 
 <sup>1.</sup> Celui qui, sans y être dûment autorisé, émet des obligations désignées sous le nom de lettres de gage,
 
 celui qui émet des lettres de gage ou reçoit des prêts dont il sait que la couverture est insuffisante ou fait défaut,
 
-est, si le code pénal[^33] ne prévoit pas une peine plus sévère, puni de l’amende jusqu’à concurrence de 50 000 francs.[^34]
+est, si le code pénal[^34] ne prévoit pas une peine plus sévère, puni de l’amende jusqu’à concurrence de 50 000 francs.[^35]
 
 <sup>2.</sup> Lorsque l’auteur aura agi par négligence, la peine sera l’amende jusqu’à concurrence de 30 000 francs.
 
 ### b. Inobservation <br>de prescriptions d’ordre
 
-###### Art. 46[^35]
+###### Art. 46[^36]
 
 <sup>1</sup> Celui qui, intentionnellement ou par négligence,
 
@@ -404,17 +416,17 @@ est, si le code pénal[^33] ne prévoit pas une peine plus sévère, puni de l�
 
 sera puni d’une amende d’ordre de 5000 francs au plus.
 
-<sup>2</sup> En cas d’infraction au sens de l’al. 1, let. c, la poursuite pénale conformément à l’art. 285 du code pénal suisse[^36] est réservée.
+<sup>2</sup> En cas d’infraction au sens de l’al. 1, let. c, la poursuite pénale conformément à l’art. 285 du code pénal suisse[^37] est réservée.
 
-###### Art. 47[^37]
+###### Art. 47[^38]
 
-###### Art. 48 et 49[^38]
+###### Art. 48 et 49[^39]
 
 # Chapitre 8 Dispositions transitoires et finales
 
 ## I. …
 
-###### Art. 50[^39]
+###### Art. 50[^40]
 
 ## II. Lettres de gage de droit cantonal
 
@@ -428,9 +440,9 @@ La présente loi n’a aucun effet sur les lettres de gage de droit cantonal ém
 
 <sup>1</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Dès l’entrée en vigueur de la loi sont abrogés les art. 916 à 918 du code civil suisse.[^40]…[^41]
+<sup>2</sup> Dès l’entrée en vigueur de la loi sont abrogés les art. 916 à 918 du code civil suisse.[^41]…[^42]
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 1931[^42]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 1931[^43]
 
 [^1]: Nouvelle teneur du titre selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1876; FF 1981 III 181).
 [^2]: [RS 1 3]
@@ -438,39 +450,40 @@ Date de l’entrée en vigueur: 1<sup>er</sup> février 1931[^42]
 [^4]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968 (RO 1968 225; FF 1967 I 649).
 [^5]: RS 952.0
 [^6]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968 (RO 1968 225; FF 1967 I 649).
-[^7]: Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^8]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-[^9]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-[^10]: Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^7]: Nouvelle teneur selon l’annexe ch. 6 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^8]: Nouvelle teneur selon l’annexe ch. 2 de la loi du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^9]: Nouvelle teneur selon l’annexe ch. 2 de la loi du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^10]: Nouvelle teneur selon l’annexe ch. 2 de la loi du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 [^11]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968 (RO 1968 225; FF 1967 I 649).
 [^12]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968 (RO 1968 225; FF 1967 I 649).
-[^13]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^13]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
 [^14]: RS 210
-[^15]: Abrogé par le ch. 5 de l’annexe à la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^16]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^17]: Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^18]: Introduit par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers (RO 2008 5207; FF 2006 2741). Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^15]: Abrogé par l’annexe ch. 5 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^16]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^17]: Nouvelle teneur selon l’annexe ch. 6 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^18]: Introduit par l’annexe ch. 6 de la loi du 22 juin 2007 sur la surveillance des marchés financiers (RO 2008 5207; FF 2006 2741). Nouvelle teneur selon l’annexe ch. 3 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^19]: RS 221.302
 [^20]: RS 956.1
 [^21]: RS 220
-[^22]: Introduit par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^23]: Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^22]: Introduit par l’annexe ch. 6 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^23]: Nouvelle teneur selon l’annexe ch. 6 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 [^24]: RS 956.1
-[^25]: Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^26]: Anciennement ch. V.
-[^27]: Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1876; FF 1981 III 181).
-[^28]: Nouvelle expression selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^29]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^30]: RS 952.0
-[^31]: Abrogé par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^32]: Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^33]: RS 311.0
-[^34]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^35]: Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^36]: RS 311.0
-[^37]: Abrogé par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^38]: Abrogés par le ch. 3 de l’annexe du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^39]: Abrogé par le ch. 5 de l’annexe à la LF du 16 déc. 1994, avec effet az 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^40]: RS 210
-[^41]: Phrase abrogée par le ch. I de la LF du 5 oct. 1967, avec effet az 15 fév. 1968 (RO 1968 225; FF 1967 I 649).
-[^42]: ACF du 23 janv. 1931
+[^25]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^26]: Introduit par l’annexe ch. 1 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^27]: Anciennement ch. V.
+[^28]: Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1876; FF 1981 III 181).
+[^29]: Nouvelle expression selon l’annexe ch. 6 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^30]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^31]: RS 952.0
+[^32]: Abrogé par l’annexe ch. 6 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^33]: Nouvelle teneur selon l’annexe ch. 3 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^34]: RS 311.0
+[^35]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^36]: Nouvelle teneur selon l’annexe ch. 3 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^37]: RS 311.0
+[^38]: Abrogé par l’annexe ch. 6 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^39]: Abrogés par l’annexe ch. 3 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^40]: Abrogé par l’annexe ch. 5 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^41]: RS 210
+[^42]: Phrase abrogée par le ch. I de la LF du 5 oct. 1967, avec effet au 15 fév. 1968 (RO 1968 225; FF 1967 I 649).
+[^43]: ACF du 23 janv. 1931

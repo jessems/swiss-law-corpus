@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/109_113_57"
 title: "Legge del 25 giugno 1930 sulle obbligazioni fondiarie (LOF)"
 short: "LOF"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20150101/it/xml/fedlex-data-admin-ch-eli-cc-47-109_113_57-20150101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20230101/it/xml/fedlex-data-admin-ch-eli-cc-47-109_113_57-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge <br>sulle obbligazioni fondiarie
 
-(LOF)**<sup>[^1]</sup>**
+(LOF)<sup>[^1]</sup>
 
-del 25 giugno 1930 (Stato 1° gennaio 2015)
+del 25 giugno 1930 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -347,27 +347,39 @@ Il Consiglio federale determina in quale forma debbano venir compilati e pubblic
 
 Gli articoli 33*–*35 e 37 della legge del 22 giugno 2007[^23] sulla vigilanza dei mercati finanziari non sono applicabili.
 
-## VI. Consegna <br>dei valori <br>di copertura
+## VI. Verifica e gestione della copertura
 
 ###### Art. 40[^24]
 
-<sup>1</sup> La FINMA può ordinare la consegna dei valori di copertura qualora una centrale o un membro, che ne sia mutuatario, violi reiteratamente e gravemente le prescrizioni o comprometta seriamente la fiducia in essa riposta.
+<sup>1</sup> Se una centrale o un membro, che ne sia mutuatario, viola le prescrizioni legali, segnatamente le prescrizioni relative ai fondi propri, o se la fiducia riposta nella centrale o nel membro è seriamente compromessa, la FINMA può designare un incaricato dell’inchiesta e ordinare la consegna dei valori di copertura.
 
-<sup>2</sup> La FINMA può affidare la gestione dei valori di copertura a un incaricato dell’inchiesta, a spese della centrale o del membro, fino al ripristino della situazione conforme.
+<sup>2</sup> La FINMA può affidare la verifica e la gestione della copertura all’incaricato dell’inchiesta, a spese della centrale o del membro.
 
-## VII. Revoca dell’autorizza-<br>zione<sup>[^25]</sup>
+## VIa. Separazione dei mutui e della copertura
 
-###### Art. 41[^26]
+###### Art. 40a[^25]
 
-Se la centrale rifiuta reiteratamente di sottoporsi ai provvedimenti ordinati dall’autorità di vigilanza, la FINMA[^27] può proporre al Consiglio federale di revocarle l’autorizzazione d’emettere obbligazioni fondiarie.
+<sup>1</sup> Se è dichiarato il fallimento di un membro, la FINMA ordina la separazione dei mutui e della copertura, ivi compresi gli interessi e i rimborsi incassati. Con la dichiarazione di fallimento i mutui non diventano esigibili.
+
+<sup>2</sup> La FINMA designa un incaricato per la gestione dei mutui e della copertura. Esso adotta tutti i provvedimenti necessari a garantire l’adempimento integrale e tempestivo degli obblighi derivanti dai mutui, ivi compresi il pagamento di interessi e i rimborsi.
+
+<sup>3</sup> La FINMA può autorizzare il trasferimento integrale o parziale dei mutui e della copertura.
+
+<sup>4</sup> Dopo il rimborso o il trasferimento dei mutui l’incaricato determina in che misura è stata utilizzata la copertura.
+
+## VII. Revoca dell’autorizza-<br>zione<sup>[^26]</sup>
+
+###### Art. 41[^27]
+
+Se la centrale rifiuta reiteratamente di sottoporsi ai provvedimenti ordinati dall’autorità di vigilanza, la FINMA[^28] può proporre al Consiglio federale di revocarle l’autorizzazione d’emettere obbligazioni fondiarie.
 
 ## VIII. Applica-<br>zione delle disposizioni sull’insolvenza bancaria
 
-###### Art. 42[^28]
+###### Art. 42[^29]
 
-Gli articoli 25–37*g* della legge dell’8 novembre 1934[^29] sulle banche si applicano per analogia.
+Gli articoli 25–37*g* della legge dell’8 novembre 1934[^30] sulle banche si applicano per analogia.
 
-###### Art. 43[^30]
+###### Art. 43[^31]
 
 # Capo VII: Responsabili e disposizioni penali
 
@@ -381,16 +393,16 @@ Chiunque trasgredisce la presente legge o l’ordinanza d’esecuzione è respon
 
 ### a. Contravvenzioni
 
-###### Art. 45[^31]
+###### Art. 45[^32]
 
 - 1. Chiunque, senza esserne autorizzato, emette obbligazioni designate col nome di obbligazioni fondiarie,
 - chiunque emette obbligazioni fondiare o riceve mutui per i quali sa che la copertura è insufficiente o manca,
-- è punito, in quanto non ricorrano gli estremi per una pena più severa in virtù del Codice penale svizzero[^32], con una multa sino a 50 000 franchi.[^33]
+- è punito, in quanto non ricorrano gli estremi per una pena più severa in virtù del Codice penale svizzero[^33], con una multa sino a 50 000 franchi.[^34]
 - 2. Se l’autore ha agito per negligenza, la pena è della multa fino a 30000 franchi.
 
 ### b. Inosservanza <br>di prescrizioni d’ordine
 
-###### Art. 46[^34]
+###### Art. 46[^35]
 
 <sup>1</sup> Chiunque, intenzionalmente o per negligenza,
 
@@ -399,17 +411,17 @@ Chiunque trasgredisce la presente legge o l’ordinanza d’esecuzione è respon
 - c. intralcia, impedisce o rende impossibile il regolare andamento di una verificazione contabile o di un altro controllo ufficiale,
 - è punito con una multa disciplinare fino a 5000 franchi.
 
-<sup>2</sup> In caso di infrazione a tenore del capoverso 1 lettera *c*, rimane riservata l’azione penale secondo l’articolo 285 del Codice penale svizzero[^35].
+<sup>2</sup> In caso di infrazione a tenore del capoverso 1 lettera *c*, rimane riservata l’azione penale secondo l’articolo 285 del Codice penale svizzero[^36].
 
-###### Art. 47[^36]
+###### Art. 47[^37]
 
-###### Art. 48 e 49[^37]
+###### Art. 48 e 49[^38]
 
 # Capo VIII: Disposizioni transitorie e finali
 
 ## I. …
 
-###### Art. 50[^38]
+###### Art. 50[^39]
 
 ## II. Obbligazioni fondiarie del <br>diritto cantonale
 
@@ -423,48 +435,49 @@ La presente legge non tocca le obbligazioni fondiarie di diritto cantonale emess
 
 <sup>1</sup> Il Consiglio federale fissa il giorno dell’attuazione della presente legge.
 
-<sup>2</sup> Con l’attuazione della presente legge sono abrogati gli articoli 916 a 918 del Codice civile svizzero[^39]. …[^40]
+<sup>2</sup> Con l’attuazione della presente legge sono abrogati gli articoli 916 a 918 del Codice civile svizzero[^40]. …[^41]
 
-Data dell’entrata in vigore: 1° febbraio 1931[^41]
+Data dell’entrata in vigore: 1° febbraio 1931[^42]
 
 [^1]: Nuovo tit. giusta il n. I della LF del 19 mar. 1982, in vigore dal 1° gen. 1983 (RU 1982 1876; FF 1981 III 165).
 [^2]: [CS 1 3]
 [^3]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
 [^4]: RS 952.0
 [^5]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
-[^6]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^7]: Nuovo testo giusta il n. 2 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-[^8]: Nuovo testo giusta il n. 2 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-[^9]: Nuovo testo giusta il n. 2 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^6]: Nuovo testo giusta l’all. n. 6 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^7]: Nuovo testo giusta l’all. n. 2 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^8]: Nuovo testo giusta l’all. n. 2 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^9]: Nuovo testo giusta l’all. n. 2 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 [^10]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
 [^11]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
-[^12]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^12]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
 [^13]: RS 210
-[^14]: Abrogato dal n. 5 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^15]: Nuovo testo giusta il n. 5 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^16]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^17]: Introdotto dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Nuovo testo giusta il n. 3 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^14]: Abrogato dall’all. n. 5 della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^15]: Nuovo testo giusta l’all. n. 5 della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^16]: Nuovo testo giusta l’all. n. 6 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^17]: Introdotto dall’all. n. 6 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Nuovo testo giusta l’all. n. 3 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 [^18]: RS 221.302
 [^19]: RS 956.1
 [^20]: RS 220
-[^21]: Introdotto dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^22]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^21]: Introdotto dall’all. n. 6 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^22]: Nuovo testo giusta l’all. n. 6 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^23]: RS 956.1
-[^24]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^25]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^26]: Nuovo testo giusta il n. I della LF del 19 mar. 1982, in vigore dal 1° gen. 1983 (RU 1982 1876; FF 1981 III 165).
-[^27]: Nuova espr. giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^28]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-[^29]: RS 952.0
-[^30]: Abrogato dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^31]: Nuovo testo giusta il n. 3 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^32]: RS 311.0
-[^33]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^34]: Nuovo testo giusta il n. 3 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^35]: RS 311.0
-[^36]: Abrogato dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^37]: Abrogati dal n. 3 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^38]: Abrogato dal n. 5 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-[^39]: RS 210
-[^40]: Per. abrogato dal n. I della LF del 5 ott. 1967, con effetto dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
-[^41]: DCF del 23 gen. 1931 (RU 47 69).
+[^24]: Nuovo testo giusta l’all. n. 1 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^25]: Introdotto dall’all. n. 1 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^26]: Nuovo testo giusta l’all. n. 6 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^27]: Nuovo testo giusta il n. I della LF del 19 mar. 1982, in vigore dal 1° gen. 1983 (RU 1982 1876; FF 1981 III 165).
+[^28]: Nuova espr. giusta l’all. n. 6 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^29]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^30]: RS 952.0
+[^31]: Abrogato dall’all. n. 2 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^32]: Nuovo testo giusta l’all. n. 3 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^33]: RS 311.0
+[^34]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^35]: Nuovo testo giusta l’all. n. 3 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^36]: RS 311.0
+[^37]: Abrogato dall’all. n. 6 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^38]: Abrogati dall’all. n. 3 della LF del 22 mar. 1974 sul diritto penale amministrativo, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^39]: Abrogato dall’all. n. 5 della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^40]: RS 210
+[^41]: Per. abrogato dal n. I della LF del 5 ott. 1967, con effetto dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
+[^42]: DCF del 23 gen. 1931 (RU 47 69).
