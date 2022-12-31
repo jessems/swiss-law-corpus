@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192730/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum Gesetz über die
 Familienzulagen (ABzKFZG)
-Vom 28. Oktober 2008 (Stand 1. Januar 2021)
+Vom 28. Oktober 2008 (Stand 1. Januar 2023)
 
 Von der Regierung erlassen am 28. Oktober 2008
 
@@ -22,10 +22,8 @@ Art. 1
 Zulagenansätze
 1
 Der Mindestansatz der Familienzulage beträgt je Monat:
-a)
-220 Franken für die Kinderzulage;
-b)
-270 Franken für die Ausbildungszulage.
+a) * 230 Franken für die Kinderzulage;
+b) * 280 Franken für die Ausbildungszulage.
 2
 Die Familienausgleichskasse des Kantons Graubünden richtet den Mindestansatz
 aus.
@@ -68,7 +66,8 @@ Anmeldung ungeachtet der Kassenzugehörigkeit der Familienausgleichskasse des
 Kantons Graubünden einzureichen und der Anmeldung die jüngste definitive Steuerveranlagung (Bundessteuer) beizulegen. *
 4
 Die Antragstellenden haben auf Verlangen der Familienausgleichskasse die Zulagenberechtigung mit amtlichen Dokumenten nachzuweisen. Sind diese nicht in einer
-schweizerischen Amtssprache abgefasst, kann die Familienausgleichskasse eine amtlich beglaubigte Übersetzung verlangen.
+schweizerischen Amtssprache abgefasst, kann die Familienausgleichskasse eine
+amtlich beglaubigte Übersetzung verlangen.
 Art. 5
 Meldepflicht
 1
@@ -118,8 +117,8 @@ mit Arbeitgebenden ohne Beitragspflicht sind in der Regel quartalsweise auszuzah
 Art. 9
 Von AHV-Ausgleichskassen geführte Familienausgleichskassen
 1
-Familienausgleichskassen nach Artikel 14 Litera c FamZG1) können ihre Geschäftstätigkeit im Kanton Graubünden jeweils auf Jahresbeginn aufnehmen. Die
-Meldung gemäss Artikel 14 Absatz 4 des kantonalen Gesetzes über die Familienzulagen (KFZG)2) ist der kantonalen Kasse bis zum 30. September des vorangehenden
+Familienausgleichskassen nach Artikel 14 Litera c FamZG2) können ihre Geschäftstätigkeit im Kanton Graubünden jeweils auf Jahresbeginn aufnehmen. Die
+Meldung gemäss Artikel 14 Absatz 4 des kantonalen Gesetzes über die Familienzulagen (KFZG)3) ist der kantonalen Kasse bis zum 30. September des vorangehenden
 Jahres einzureichen.
 2
 Familienausgleichskassen nach Artikel 14 Litera c FamZG haben der Meldung beizulegen:
@@ -141,8 +140,8 @@ Wenn sich eine Familienausgleichskasse nach Artikel 14 Litera c FamZG nicht an
 die kantonalen Vorschriften hält, und so eine dem FamZG und den kantonalen Bestimmungen konforme Durchführung nicht gewährleistet, kann ihr das Tätigsein
 vom Departement für Volkswirtschaft und Soziales verboten werden.
 
-1)
 2)
+3)
 
 SR 836.2
 BR 548.100
@@ -169,16 +168,18 @@ Art. 12
 Statistik
 1
 Die kantonale Kasse erhebt die statistischen Daten im Sinne von Artikel 20 der
-Verordnung über die Familienzulagen (FamZV)1) bei den Familienausgleichskassen.
+Verordnung über die Familienzulagen (FamZV)4) bei den Familienausgleichskassen.
 
 3. Finanzierung und Lastenausgleich
 Art. 13
 Beitragssätze
 1
-Die der Familienausgleichskasse des Kantons Graubünden angeschlossenen Arbeitgebenden leisten einen Beitrag von 1.65 Prozent des AHV-beitragspflichtigen Einkommens der Arbeitnehmenden. *
+Die der Familienausgleichskasse des Kantons Graubünden angeschlossenen
+Arbeitgebenden leisten einen Beitrag von 1.60 Prozent des AHV-beitragspflichtigen
+Einkommens der Arbeitnehmenden. *
 2
 Die ihr angeschlossenen Selbstständigerwerbenden und Arbeitnehmenden mit
-Arbeitgebenden ohne Beitragspflicht leisten einen Beitrag von 1.65 Prozent des
+Arbeitgebenden ohne Beitragspflicht leisten einen Beitrag von 1.60 Prozent des
 AHV-beitragspflichtigen Einkommens. *
 Art. 14 *
 Festsetzung der Beiträge
@@ -196,7 +197,7 @@ c)
 Abschreibungen von Verzugszinsen auf Beiträgen;
 d)
 Vergütungszinsen auf Beiträgen;
-1)
+4)
 
 4
 
@@ -223,24 +224,14 @@ respektive der gemäss Artikel 16 Absatz 4 FamZG plafonierten AHV-beitragspflich
 Art. 16
 Streitigkeiten über die Kassenzugehörigkeit
 1
-Die Befugnis zum Entscheid über Streitigkeiten betreffend die Kassenzugehörigkeit im Sinne von Artikel 23 Absatz 1 KFZG1) wird dem Departement für Volkswirtschaft und Soziales übertragen.
+Die Befugnis zum Entscheid über Streitigkeiten betreffend die Kassenzugehörigkeit im Sinne von Artikel 23 Absatz 1 KFZG5) wird dem Departement für Volkswirtschaft und Soziales übertragen.
 
 5. Schlussbestimmungen
 Art. 17
 Aufhebung bisherigen Rechts
 1
 Die Ausführungsbestimmungen zum Gesetz über die Familienzulagen vom 1. Juni
-20042) werden aufgehoben.
-
-1)
-2)
-
-BR 548.100
-AGS 2004, KA 4281; AGS 2006, KA 4409 und AGS 2006 KA 4410
-
-5
-
-548.120
+20046) werden aufgehoben.
 Art. 18 *
 Interkantonale Vereinbarungen
 1
@@ -249,13 +240,17 @@ oder ausserkantonalen Familienausgleichskassen für die Unterstellung von Zweign
 Art. 19
 In-Kraft-Treten
 1
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 1) dieser Ausführungsbestimmungen.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 7) dieser Ausführungsbestimmungen.
 
-1)
+5)
+6)
+7)
 
-6
-
+BR 548.100
+AGS 2004, KA 4281; AGS 2006, KA 4409 und AGS 2006 KA 4410
 Mit RB vom 28. Oktober 2008 auf den 1. Januar 2009 in Kraft gesetzt.
+
+5
 
 548.120
 
@@ -276,6 +271,12 @@ Beschluss
 24.10.2017
 12.11.2019
 27.10.2020
+11.10.2022
+11.10.2022
+11.10.2022
+11.10.2022
+
+6
 
 Inkrafttreten
 01.01.2009
@@ -293,6 +294,10 @@ Inkrafttreten
 01.01.2018
 01.01.2020
 01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -310,6 +315,10 @@ Art. 13 Abs. 2
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
+Art. 13 Abs. 1
+Art. 13 Abs. 2
 
 Änderung
 Erstfassung
@@ -327,19 +336,27 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2017-036
 2019-023
 2020-045
-
-7
+2022-033
+2022-033
+2022-033
+2022-033
 
 548.120
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
 Art. 2 Abs. 2
 Art. 4 Abs. 3
 Art. 5 Abs. 1
@@ -347,6 +364,8 @@ Art. 8
 Art. 9 Abs. 3
 Art. 11
 Art. 13 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 2
 Art. 13 Abs. 2
 Art. 14
 Art. 15 Abs. 3
@@ -355,10 +374,10 @@ Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 18
 
-8
-
 Beschluss
 28.10.2008
+11.10.2022
+11.10.2022
 18.12.2012
 18.12.2012
 18.12.2012
@@ -366,7 +385,9 @@ Beschluss
 18.12.2012
 18.12.2012
 22.04.2014
+11.10.2022
 22.04.2014
+11.10.2022
 18.12.2012
 18.12.2012
 24.10.2017
@@ -376,6 +397,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2009
+01.01.2023
+01.01.2023
 01.01.2013
 01.01.2013
 01.01.2013
@@ -383,7 +406,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2015
+01.01.2023
 01.01.2015
+01.01.2023
 01.01.2013
 01.01.2013
 01.01.2018
@@ -396,9 +421,13 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
 geändert
 totalrevidiert
+geändert
+geändert
 geändert
 geändert
 totalrevidiert
@@ -409,7 +438,13 @@ geändert
 totalrevidiert
 
 AGS Fundstelle
+2022-033
+2022-033
+2022-033
+2022-033
 2017-036
 2019-023
 2020-045
 -
+
+7
