@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/5996/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.27/versions/7724/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald und Natur
 
-vom 09.07.1991 (Fassung in Kraft getreten am 01.04.2019)
+vom 09.07.1991 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -149,7 +149,7 @@ beschliesst:
 
 <sup>4</sup> Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher, die im Rahmen ihrer Tätigkeit ihre persönliche Informatikausrüstung für dienstliche Zwecke (Büroarbeit) benützen, erhalten eine Entschädigung nach Artikel 10b dieses Reglements.
 
-<sup>5</sup> Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher, die ihr Privatfahrzeug im Rahmen ihrer Tätigkeit für notwendige Fahrten verwenden, erhalten eine Kilometerentschädigung gemäss der Tabelle im Anhang II des StPR, zuzüglich 10 Rappen. Für Schwertransporte (zum Beispiel: Elektrofischfanggeräte, Fischbehälter) oder für Fahrten mit einem Anhänger beträgt die Kilometerentschädigung 89 Rappen.
+<sup>5</sup> Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher, die ihr Privatfahrzeug zur Erfüllung ihrer Tätigkeit verwenden, erhalten eine Kilometerentschädigung von 1 Franken.
 
 ###### Art. 11b Hilfsaufseherinnen und Hilfsaufseher
 
@@ -224,6 +224,7 @@ BL/AGS 1991 f 332 / d 338
 | 02.04.2019 | Erlasstitel | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 1 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 10b Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 17.01.2023 | Art. 11a Abs. 5 | geändert | 01.01.2023 | 2023_006 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -282,5 +283,6 @@ BL/AGS 1991 f 332 / d 338
 | Art. 11a | eingefügt | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 11a | geändert | 08.07.2008 | 01.07.2008 | 2008_085 |
 | Art. 11a | geändert | 14.12.2010 | 01.01.2011 | 2010_142 |
+| Art. 11a Abs. 5 | geändert | 17.01.2023 | 01.01.2023 | 2023_006 |
 | Art. 11b | eingefügt | 17.02.2004 | 01.01.2004 | 2004_031 |
 | Art. 11b | geändert | 23.06.2014 | 01.07.2014 | 2014_056 |
