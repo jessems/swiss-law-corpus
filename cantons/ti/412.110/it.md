@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207790/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223606/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
 
 412.110
-
 Regolamento
 della scuola media
 (del 30 maggio 2018)
@@ -67,14 +66,13 @@ e) formula al Dipartimento le proposte di incarico, nomina e trasferimento dei d
 criteri derivanti dalle disposizioni vigenti o, subordinatamente, stabiliti dal collegio stesso;
 f) esamina le proposte inerenti alla formazione di base e continua dei docenti;
 g) esamina i problemi di coordinamento tra i vari ordini di scuola.
-
+3I gruppi regionali trattano i temi inerenti alle rispettive regioni, sviluppano iniziative d’interesse
+regionale, preparano i lavori del collegio ed elaborano d’intesa con la Sezione le proposte di
+assunzione, nomina e trasferimento dei docenti.
 1
 
 412.110
-3I gruppi regionali trattano i temi inerenti alle rispettive regioni, sviluppano iniziative d’interesse
 
-regionale, preparano i lavori del collegio ed elaborano d’intesa con la Sezione le proposte di
-assunzione, nomina e trasferimento dei docenti.
 Presidenza e segreteria
 1Il collegio è diretto dall’ufficio presidenziale, composto dal presidente, dal segretario e
 Art. 4
@@ -132,10 +130,12 @@ dell’insegnamento; le visite in classe sono seguite da un colloquio con il doc
 b) promuovono incontri con i gruppi disciplinari per lo scambio di informazioni e di esperienze e
 per il coordinamento dell’attività didattica;
 c) incontrano le direzioni di istituto per affrontare i problemi relativi alla disciplina nei diversi istituti;
+d) contribuiscono alla formazione continua dei docenti, in particolare promovendo corsi di cui
+assicurano la direzione scientifica;
+
 2
 
 412.110
-d)
 e)
 f)
 g)
@@ -144,8 +144,6 @@ i)
 j)
 k)
 
-contribuiscono alla formazione continua dei docenti, in particolare promovendo corsi di cui
-assicurano la direzione scientifica;
 partecipano a corsi e convegni che consentono di tenersi aggiornati sull’evoluzione scientifica
 e didattica della propria disciplina;
 redigono d’intesa con il direttore alla fine dell’anno scolastico un rapporto sui docenti incaricati;
@@ -204,10 +202,10 @@ direttamente le pratiche correnti, in particolare quelle sottoposte al collegio 
 5-7 sono applicabili per analogia.
 TITOLO II
 Delle sedi
+Istituti e comprensori
 3
 
 412.110
-Istituti e comprensori
 1L’istituzione di nuovi istituti e la soppressione o l’aggregazione di istituti esistenti
 Art. 15
 compete al Consiglio di Stato, previa consultazione dei Comuni e delle direzioni di istituto interessati.
@@ -219,6 +217,7 @@ riservata la frequenza di sezioni per sportivi/artisti o delle scuole medie priv
 inoltrare domanda scritta e motivata alla Sezione, la quale può concedere tale frequenza esterna
 solo nel caso in cui ciò non arrechi problemi all’insegnamento nei due istituti interessati e non generi
 costi addizionali. La Sezione può sentire il preavviso delle direzioni di istituto interessate.
+
 Commissione scolastica intercomunale
 1La commissione scolastica intercomunale è formata dai rappresentanti di tutti i Comuni
 Art. 16
@@ -267,6 +266,8 @@ svolge gli appropriati controlli e, nei casi di inadempienza dell’obbligo scol
 i disposti di legge.
 3Gli allievi provenienti da scuole medie private parificate possono iscriversi alle scuole pubbliche
 secondo l’esito dell’ultima classe frequentata.
+4Per gli allievi provenienti da scuole medie private non parificate, la classe d’iscrizione è subordinata
+all’esito di alcune prove di accertamento delle competenze organizzate dall’istituto pubblico d’arrivo.
 1
 
 4
@@ -274,9 +275,6 @@ secondo l’esito dell’ultima classe frequentata.
 Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
 
 412.110
-4Per gli allievi provenienti da scuole medie private non parificate, la classe d’iscrizione è subordinata
-
-all’esito di alcune prove di accertamento delle competenze organizzate dall’istituto pubblico d’arrivo.
 Le discipline coinvolte possono essere, oltre all’italiano e alla matematica, il francese nel primo
 biennio, il tedesco nel secondo biennio e l’inglese in IV classe; è ammessa una sola insufficienza. I
 criteri sono definiti dal collegio dei direttori.
@@ -335,11 +333,11 @@ scolastico è riammesso a scuola, salvo nel caso in cui sia disposta la collocaz
 4La Sezione, su proposta della direzione di istituto, può decretare l’esclusione dalla scuola di allievi
 già prosciolti dall’obbligo scolastico, quando il rendimento e il comportamento siano manifestamente
 negativi.
+5Le sanzioni disciplinari sono comunicate per iscritto all’allievo e ai rappresentanti legali. Esse sono
+annotate nel registro della scuola.
 5
 
 412.110
-5Le sanzioni disciplinari sono comunicate per iscritto all’allievo e ai rappresentanti legali. Esse sono
-annotate nel registro della scuola.
 6L’adozione di una sanzione disciplinare può implicare un abbassamento della nota di
 comportamento. Sono riservate le azioni civili per eventuali danni alle cose.
 
@@ -386,6 +384,7 @@ la metà delle ore siano di doposcuola scolastico.
 Compensi
 Art. 26b8 Gli animatori del doposcuola vengono remunerati in ragione di 50 franchi all’ora.
 Partecipazione finanziaria delle famiglie
+Art. 26c9 La partecipazione finanziaria delle famiglie è fissata a 3 franchi all’ora.
 Nota marginale modificata dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 280; precedente modifica:
 BU 2019, 150.
 3 Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
@@ -394,12 +393,12 @@ BU 2019, 150.
 6 Capitolo introdotto dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 280.
 7 Art. introdotto dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 280.
 8 Art. introdotto dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 280.
+9 Art. introdotto dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 280.
 2
 
 6
 
 412.110
-Art. 26c9 La partecipazione finanziaria delle famiglie è fissata a 3 franchi all’ora.
 TITOLO IV
 Funzionamento dell’istituto scolastico
 Capitolo primo
@@ -457,17 +456,13 @@ Assemblea degli allievi
 1Le modalità di costituzione dell’assemblea degli allievi sono definite dal regolamento
 Art. 33
 interno di istituto.
-9
+2La direzione di istituto, con la collaborazione dei docenti di classe interessati, assicura
+l’informazione agli allievi e li aiuta a costituire l’assemblea e a farla funzionare.
+3Un apposito albo è messo a disposizione dell’assemblea e dei singoli allievi.
 
-Art. introdotto dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 280.
 7
 
 412.110
-2La
-
-direzione di istituto, con la collaborazione dei docenti di classe interessati, assicura
-l’informazione agli allievi e li aiuta a costituire l’assemblea e a farla funzionare.
-3Un apposito albo è messo a disposizione dell’assemblea e dei singoli allievi.
 Riunione dei genitori per classe
 1I docenti di classe, d’intesa con la direzione di istituto, convocano i genitori di ogni classe
 Art. 34
@@ -524,28 +519,31 @@ Art. 37
 d’insegnamento di 22 allievi al massimo. I corsi di istruzione religiosa evangelica si svolgono per
 gruppi d’insegnamento pluriclasse; è autorizzata la creazione di un secondo gruppo d’insegnamento
 se vi sono almeno 7 allievi iscritti in tutte le sezioni o 15 allievi iscritti per ciclo biennale.14
-
+2L’insegnamento di educazione alle arti plastiche, dei laboratori di italiano, matematica, scienze
+naturali e tedesco ha luogo per mezze sezioni miste, ritenuto un numero minimo di 15 allievi per
+gruppo.15
+3L’insegnamento di educazione alimentare ha luogo per mezze sezioni miste, ritenuto un numero
+massimo di 12 allievi per gruppo.
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 12 Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
 13 Art. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
 14 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169; precedente modifica: BU 2018,
 265.
+15 Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
 10
 11
 
 8
 
 412.110
-2L’insegnamento di educazione alle arti plastiche, dei laboratori di italiano, matematica, scienze
-
-naturali e tedesco ha luogo per mezze sezioni miste, ritenuto un numero minimo di 15 allievi per
-gruppo.15
-3L’insegnamento di educazione alimentare ha luogo per mezze sezioni miste, ritenuto un numero
-massimo di 12 allievi per gruppo.
 4Nelle III e IV classi i gruppi d’insegnamento sono costituiti secondo i seguenti parametri:
-a) per l’insegnamento comune massimo 22 allievi per gruppo eterogeneo;16
-b) per i corsi di matematica e tedesco massimo 18 allievi nei corsi di base, 22 nei corsi attitudinali;
+
+a)
+b)
+
+per l’insegnamento comune massimo 22 allievi per gruppo eterogeneo;16
+per i corsi di matematica e tedesco massimo 18 allievi nei corsi di base, 22 nei corsi attitudinali;
 17
 
 c)
@@ -603,25 +601,23 @@ d) 1/3 ore-lezione per la conduzione di ogni corso di alfabetizzazione informati
 di cui alla lett. c) e per i docenti di educazione civica, alla cittadinanza e alla democrazia delle
 classi I e II;
 e) 2 ore-lezione per la presenza di sottosedi.
-Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+f) ¼ ore lezione per la gestione da parte di un docente delle attrezzature e del materiale per
+l’educazione fisica.22
+Capitolo terzo
+Attività didattica e valutazione
 Lett. modificata dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-17 Lett. modificata dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+Lett. modificata dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 18 Lett. modificata dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 19 Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
 20 Cpv. introdotto dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 21 Frase modificata dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
-15
+22 Lett. introdotta dal R 5.2.2020; in vigore dal 1.8.2020 - BU 2020, 30.
 16
+17
 
 9
 
 412.110
-f)
-
-¼ ore lezione per la gestione da parte di un docente delle attrezzature e del materiale per
-l’educazione fisica.22
-Capitolo terzo
-Attività didattica e valutazione
 
 Programmazione dell’insegnamento
 1Ogni docente programma il proprio insegnamento ed espone il proprio piano di lavoro
@@ -678,23 +674,20 @@ tempo utile perché gli allievi possano tenerne conto prima delle successive pro
 dell’elaborato scritto resta in consegna all’allievo.
 7Le prove di verifica sono annunciate agli allievi dal docente con sufficiente anticipo e
 adeguatamente programmate d’intesa con i colleghi del consiglio di classe.
-22
-
-10
-
-Lett. introdotta dal R 5.2.2020; in vigore dal 1.8.2020 - BU 2020, 30.
-
-412.110
-
 Valutazione certificativa
 1Alla fine del primo semestre il consiglio di classe invia alle famiglie un rapporto sulle
 Art. 44
 acquisizioni e sui progressi realizzati dagli allievi nei vari aspetti relativi all’apprendimento
 disciplinare, alle competenze trasversali e al comportamento; le modalità generali di stesura del
 rapporto sono definite dalla Sezione con la collaborazione degli organi cantonali.
+10
+
+412.110
 2Il rapporto di cui al cpv. 1 viene controfirmato dal detentore dell’autorità parentale. Duplicati sono
+
 rilasciati dalle rispettive sedi.
 3Alla fine dell’anno scolastico i docenti esprimono una sintesi del grado di raggiungimento dei
+
 traguardi di competenza previsti dal piano di studio da parte dell’allievo per ogni disciplina attraverso
 delle note da 2 a 6, dove 6 rappresenta il meglio e 4 la sufficienza; è concesso l’uso dei mezzi punti
 tra il 4 e il 6. La nota delle discipline in cui l’insegnamento è attribuito a due docenti è concordata tra
@@ -744,23 +737,22 @@ Attività scolastiche a domicilio
 1Le attività scolastiche a domicilio consistono in compiti scritti, studio personale e attività
 Art. 47
 di ricerca e raccolta di documenti.
-
-11
-
-412.110
 2Esse sono assegnate quale complemento alle attività di studio e di esercitazione svolte in classe
-
 e hanno lo scopo di abituare gli allievi alle verifiche e all’approfondimento personale e di favorire la
 conoscenza delle attività scolastiche da parte dei genitori.
 3Nell’attribuzione delle attività a domicilio occorre seguire criteri di moderazione, specialmente nelle
 prime classi, e di concertazione tra i docenti.
 4Le attività di studio personale sono adeguatamente preparate in classe sul piano metodologico.
 Ora di classe
+11
+
+412.110
 1L’ora di classe è attribuita al docente di classe, il quale ne pianifica le attività sulla base
 Art. 48
 delle indicazioni specifiche contenute nei piani di studio.
 2Nell’ora di classe sono trattati problemi particolari della sezione e dell’istituto, temi di interesse degli
 allievi, temi d’attualità e l’informazione scolastica e professionale.
+
 Corsi differenziati nel ciclo d’orientamento
 1Nelle classi III e IV gli allievi possono scegliere secondo le disposizioni degli art. 50-52
 Art. 49
@@ -805,6 +797,16 @@ profilo delle note alla fine della III non può ammettere più di una insufficie
 per una sola disciplina e che è escluso in caso di applicazione del cpv. 2, a condizione che la nota
 ottenuta nel corso base corrispondente alla fine della III non sia inferiore a 4,5.25
 Cambiamento di curricolo
+1Nelle classi III e IV è possibile modificare le scelte iniziali in tedesco e matematica entro
+Art. 52
+la fine di febbraio, per decisione concorde del consiglio di classe e della famiglia. In caso di
+disaccordo il passaggio non può aver luogo.
+2Salvo casi eccezionali, la scelta delle opzioni è vincolante per l’intero anno scolastico.
+Casi di adattamento del curricolo
+1Con il consenso della famiglia, la direzione di istituto, su proposta del Consiglio di classe
+Art. 53
+e in collaborazione con il servizio di sostegno pedagogico, può decidere adattamenti del curricolo
+scolastico per gli allievi:
 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 25 Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
@@ -814,19 +816,11 @@ Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 12
 
 412.110
-1Nelle classi III e IV è possibile modificare le scelte iniziali in tedesco e matematica entro
-Art. 52
-la fine di febbraio, per decisione concorde del consiglio di classe e della famiglia. In caso di
-disaccordo il passaggio non può aver luogo.
-2Salvo casi eccezionali, la scelta delle opzioni è vincolante per l’intero anno scolastico.
+a)
+b)
 
-Casi di adattamento del curricolo
-1Con il consenso della famiglia, la direzione di istituto, su proposta del Consiglio di classe
-Art. 53
-e in collaborazione con il servizio di sostegno pedagogico, può decidere adattamenti del curricolo
-scolastico per gli allievi:
-a) con problemi di salute o con difficoltà sensoriali o motorie, attestati da certificati medici;
-b) con una preparazione scolastica antecedente molto inferiore o diversa da quella prevista dalle
+con problemi di salute o con difficoltà sensoriali o motorie, attestati da certificati medici;
+con una preparazione scolastica antecedente molto inferiore o diversa da quella prevista dalle
 scuole ticinesi, senza possibilità ragionevoli di recupero;
 c) con elevate difficoltà d’apprendimento o di comportamento;
 d) con un alto potenziale cognitivo.
@@ -874,15 +868,7 @@ complessivamente delle seguenti risorse:
 a) 1 unità a tempo pieno, di cui almeno 0,5 per il sostegno pedagogico, negli istituti fino a 8 sezioni;
 b) 1,5 unità a tempo pieno, di cui almeno 1 per il sostegno pedagogico, negli istituti da 9 a 14
 sezioni;
-26
-
-Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-13
-
-412.110
-c)
-
-2 unità a tempo pieno, di cui almeno 1,5 per il sostegno pedagogico, negli istituti da 15 a 18
+c) 2 unità a tempo pieno, di cui almeno 1,5 per il sostegno pedagogico, negli istituti da 15 a 18
 sezioni;
 d) 2,5 unità a tempo pieno, di cui almeno 2 per il sostegno pedagogico, negli istituti da 19 a 23
 sezioni;
@@ -890,7 +876,14 @@ e) 3 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli i
 sezioni;
 f) 3,5 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti oltre 26
 sezioni.
+26
+
+Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+13
+
+412.110
 2In casi particolari la distribuzione dei tempi tra il sostegno pedagogico e la differenziazione
+
 curricolare è decisa di comune accordo tra la direzione di istituto e il capogruppo; in caso di
 disaccordo la decisione spetta alla Sezione.
 3Inoltre, per la differenziazione curricolare o importanti situazioni di disadattamento, si può far capo
@@ -939,7 +932,15 @@ docente di sostegno pedagogico;
 c) propone agli allievi attività tecnico-pratiche, creative o manuali, finalizzate al rafforzamento
 delle loro competenze scolastiche fondamentali e allo sviluppo delle competenze trasversali e
 delle loro potenzialità;28
-
+d) promuove la conoscenza del mondo del lavoro e della realtà esterna alla scuola tramite visite
+aziendali, informazioni sulle professioni, stages pre-professionali in collaborazione con
+l’orientatore scolastico e professionale;
+e) partecipa alle attività del servizio.
+2L’onere di lavoro del docente della differenziazione curricolare è analogo a quello del docente di
+sostegno pedagogico; l’onere di lavoro dell’operatore della differenziazione curricolare è quello
+previsto dall’art. 79b della legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15
+marzo 1995 e comprende tutte le attività dirette e indirette a favore degli allievi seguiti, nonché la
+partecipazione ai lavori del gruppo regionale a tutti i livelli.
 27
 28
 
@@ -949,17 +950,6 @@ Lett. modificata dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 Lett. modificata dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 
 412.110
-d)
-
-promuove la conoscenza del mondo del lavoro e della realtà esterna alla scuola tramite visite
-aziendali, informazioni sulle professioni, stages pre-professionali in collaborazione con
-l’orientatore scolastico e professionale;
-e) partecipa alle attività del servizio.
-2L’onere di lavoro del docente della differenziazione curricolare è analogo a quello del docente di
-sostegno pedagogico; l’onere di lavoro dell’operatore della differenziazione curricolare è quello
-previsto dall’art. 79b della legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15
-marzo 1995 e comprende tutte le attività dirette e indirette a favore degli allievi seguiti, nonché la
-partecipazione ai lavori del gruppo regionale a tutti i livelli.
 L’educatore regionale
 1L’educatore regionale:
 Art. 62
@@ -1008,12 +998,6 @@ cpv. 1 lett. c) e d), è riservata agli allievi con più di 13 anni ed è oggett
 scolastico.
 Capitolo quarto
 Passaggio di classe e licenza
-29
-
-Art. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-15
-
-412.110
 Passaggio da una classe all’altra
 1Di regola l’allievo è promosso alla classe successiva. In ogni modo è promosso l’allievo
 Art. 66
@@ -1024,7 +1008,17 @@ cumulativamente:30
 a) le insufficienze siano ritenute superabili attraverso la ripetizione, sulla base di un esame delle
 cause delle difficoltà e delle possibilità di sviluppo delle attitudini e del comportamento
 dell’allievo;
-b) la ripetizione risulti la soluzione più appropriata per permettere all’allievo di riprendere un corso
+29
+30
+
+Art. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+15
+
+412.110
+b)
+
+la ripetizione risulti la soluzione più appropriata per permettere all’allievo di riprendere un corso
 di studi regolare.
 2La decisione di cui al cpv. 1 può essere presa dal consiglio di classe una sola volta nel corso della
 scuola media, salvo il caso di assenze giustificate prolungate. Votano solo i docenti effettivi
@@ -1069,18 +1063,6 @@ genitori, intende frequentare i due corsi attitudinali dopo aver terminato l’a
 insufficienze, con corsi base e senza aver mai ripetuto una classe; in questo caso egli può essere
 tenuto, per evitare la formazione di nuove sezioni, a iscriversi in un altro istituto.34
 Proscioglimento dall’obbligo scolastico
-Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169; precedente modifica: BU 2018,
-265.
-32 Cpv. abrogato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-33 Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 169.
-34 Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-30
-31
-
-16
-
-412.110
 Art. 67a35 1L’allievo che ha ottenuto la licenza è prosciolto dall’obbligo scolastico; il certificato di
 proscioglimento è iscritto nella licenza.
 2Se entro la fine dell’anno scolastico (comprese le vacanze estive che lo seguono) in cui l’allievo
@@ -1089,6 +1071,17 @@ termine dell’anno scolastico.
 3In presenza di seri motivi, segnatamente in caso di impegno incostante, comportamento
 problematico e risultati scolastici non soddisfacenti, al compimento dei 15 anni la prosecuzione della
 frequenza scolastica dell’allievo può essere sospesa a favore di un progetto personalizzato; in questi
+Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169; precedente modifica: BU 2018,
+265.
+32 Cpv. abrogato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+33 Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 169.
+34 Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+35 Art. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+31
+
+16
+
+412.110
 casi il certificato di proscioglimento viene rilasciato contestualmente alla sospensione della
 frequenza.
 Capitolo quinto
@@ -1137,60 +1130,34 @@ contiene eventuali osservazioni complementari sul curricolo seguito e le decisio
 promozione; esso va controfirmato dal detentore dell’autorità parentale.37
 2Alla fine della IV classe l’allievo che soddisfa i requisiti di cui all’art. 67 riceve l’attestato di licenza
 di scuola media firmato dal direttore d’istituto e autenticato dal Dipartimento.
-Art. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-37 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
-35
-36
-
-17
-
-412.110
 3Duplicati degli attestati cartacei perduti sono rilasciati dalle rispettive sedi o, previa istanza scritta,
 dal Dipartimento e dietro pagamento di una tassa di 50 franchi.
-
 Attestato di licenza da privatista
 1I candidati che soddisfano le condizioni di cui all’art. 71 ricevono dal Dipartimento un
 Art. 73
 attestato di licenza di scuola media per privatisti.
 2Duplicati degli attestati cartacei perduti sono rilasciati previa istanza scritta al Dipartimento e dietro
 pagamento di una tassa di 50 franchi.
+36
+37
+
+Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
+17
+
+412.110
 TITOLO VI
 Passaggio alle scuole postobbligatorie
 Principio
 Art. 74
 Le condizioni per l’ammissione alle scuole postobbligatorie sono stabilite dalle norme dei
 rispettivi regolamenti.
-Iscrizione alle scuole medie superiori senza esame
-1Gli allievi licenziati dalla scuola media possono iscriversi alle scuole medie superiori
 Art. 75
-senza esame di ammissione se:
-a) la media delle note nelle discipline considerate per la licenza di scuola media (art. 67 cpv. 1) è
-di almeno 4,65, con al massimo un’insufficienza;
-b) hanno frequentato i corsi attitudinali di matematica e tedesco;
-c) hanno ottenuto almeno il 4,5 in italiano.
-2Nel caso in cui la media delle note di cui al cpv. 1 lett. a) sia inferiore a 4,65 ma almeno pari a 4,5,
-il consiglio di classe può concedere il diritto di iscrizione senza esame di ammissione alle scuole
-medie superiori tenendo conto del profilo delle note, delle potenzialità dell’allievo e di eventuali
-situazioni particolari.
-3Se l’allievo non ha seguito il corso attitudinale di tedesco ma ha conseguito almeno la nota 5 nel
-corso di base e rispetta le condizioni di cui al cpv. 1 lett. a) e c), ottiene il diritto all’iscrizione alle
-scuole medie superiori senza esame d’ammissione.
-4Nel caso in cui siano rispettate le condizioni di cui al cpv. 1 lett. a) e b) e la nota di italiano sia
-almeno 4, il consiglio di classe può concedere il diritto d’iscrizione senza esame di ammissione alle
-scuole medie superiori tenendo conto del profilo delle note, delle potenzialità dell’allievo e di
-eventuali situazioni particolari.
-5Le deroghe di cui ai cpv. 2 e 4 non sono cumulabili. La decisione del consiglio di classe viene
-iscritta nel registro della scuola e nell’attestato di fine anno scolastico dell’allievo; le singole note
-non vengono modificate.
-6Gli allievi che non ottengono il diritto di iscrizione alle scuole medie superiori senza esame di
-ammissione possono iscriversi a questo esame secondo le norme previste dal regolamento delle
-scuole medie superiori del 15 giugno 2016.
-7Le possibilità di iscrizione ai diversi curricoli delle scuole medie superiori secondo la frequenza dei
-corsi di latino e di francese e le note ottenute sono definite dal regolamento delle scuole medie
-superiori del 15 giugno 2016.
+
+…38
 TITOLO VII
 Disposizioni finali
+
 Ricerca e valutazione
 1La Divisione promuove, con la collaborazione degli istituti di ricerca riconosciuti e degli
 Art. 76
@@ -1207,25 +1174,20 @@ Entrata in vigore
 1Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale
 Art. 78
 delle leggi ed entra in vigore il 2 agosto 2018.
-
-18
-
-412.110
 2La separazione tra le discipline storia e educazione civica, alla cittadinanza e alla democrazia di
-
 cui al piano settimanale allegato entra in vigore nell’anno scolastico 2018/2019 per le classi I e III e
 per le rimanenti classi nell’anno scolastico successivo.
 3I laboratori di italiano e matematica in I classe di cui al piano settimanale allegato entrano in vigore
 nell’anno scolastico 2020/2021; i laboratori di matematica e tedesco in II classe entrano in vigore
-nell’anno scolastico successivo.38
+nell’anno scolastico successivo.39
 Pubblicato nel BU 2018, 222.
-Disposizioni transitorie della modifica del 26 maggio 202139
+Disposizioni transitorie della modifica del 26 maggio 202140
 1I limiti numerici dell’art. 36 cpv. 1 entrano in vigore per le classi I nell’anno scolastico 2021/2022 e
 per le classi II nell’anno scolastico 2022/2023.
 2Il limite di 22 allievi di cui all’art. 37 cpv. 4 lett. a), b) e d) entra in vigore per le classi III nell’anno
 scolastico 2021/2022 e per le classi IV nell’anno scolastico 2022/2023, a dipendenza della
 disponibilità di docenti e di situazioni logistiche particolari.
-Allegato40
+Allegato41
 Scuola media - Piano settimanale
 Discipline
 Italiano
@@ -1234,6 +1196,50 @@ Francese
 Tedesco
 Inglese
 StoriaB
+
+Classi
+I
+II
+6F
+5
+5F
+5F
+4
+3
+–
+3F
+–
+–
+2
+2
+
+III
+6
+5
+–
+3
+2,5
+2
+
+IV
+6F
+5
+–
+3
+3
+1,5
+
+Art. abrogato dal R 6.7.2022; in vigore dal 1.1.2023 - BU 2022, 188.
+Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+40 Disposizione transitoria introdotta dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+41 Allegato modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117; precedente modifica: BU
+2019, 249.
+38
+39
+
+18
+
+412.110
 Ed. civica, alla cittadinanza e alla democraziaB
 Geografia
 Scienze naturali
@@ -1253,21 +1259,11 @@ A.
 B.
 C.
 
-Classi
-I
-II
-6F
-5
-5F
-5F
-4
-3
-–
-3F
-–
-–
-2
-2
+D.
+E.
+
+F.
+
 C
 
 C
@@ -1288,13 +1284,6 @@ C
 3
 1
 
-III
-6
-5
-–
-3
-2,5
-2
 0,5D
 2
 4E
@@ -1325,13 +1314,6 @@ III
 2
 33
 
-IV
-6F
-5
-–
-3
-3
-1,5
 0,5D
 2
 3F
@@ -1353,25 +1335,6 @@ L’insegnamento della storia e dell’educazione civica, alla cittadinanza e al
 impartito dal medesimo docente.
 L’insegnamento di un’ora settimanale della durata di 10 settimane è incluso nelle ore di storia
 ed è completato da una giornata organizzata dal docente di educazione civica, alla cittadinanza
-
-Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
-Disposizione transitoria introdotta dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-40 Allegato modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117; precedente modifica: BU
-2019, 249.
-38
-39
-
-19
-
-412.110
-
-D.
-E.
-
-F.
-
-20
-
 e alla democrazia, per un onere complessivo di 18 ore annue. La giornata è inclusa nelle 4,5
 settimane di cui all’art. 46 cpv. 3.
 L’insegnamento si completa con 2.5 giornate organizzate dalla direzione di istituto, per un onere
@@ -1382,3 +1345,5 @@ mezze sezioni; le mezze sezioni che non seguono il corso sono impegnate nel labo
 scienze naturali. Il corso comprende anche 2 ore settimanali fuori orario per il consumo dei
 pasti e il rigoverno.
 Di cui 2 di laboratorio.
+
+19
