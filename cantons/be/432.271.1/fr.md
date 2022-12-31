@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213117/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -17,16 +17,15 @@ Ordonnance
 régissant les mesures de pédagogie spécialisée ordinaires et les
 mesures de soutien relevant de l'offre ordinaire de l'école obligatoire *
 (OMO)
-du 19.09.2007 (état au 01.01.2022)
+du 19.09.2007 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 17, alinéa 3 de la loi du 19 mars 1992 sur l’école obligatoire (LEO) 1),
+vu l’article 17, alinéa 3 de la loi du 19 mars 1992 sur l’école obligatoire (LEO)1),
 sur proposition de la Direction de l’instruction publique, *
 arrête:
 
 1 Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance régit *
 a * les mesures de pédagogie spécialisée ordinaires et les mesures de soutien relevant de l’offre ordinaire de l’école obligatoire,
@@ -34,9 +33,7 @@ b * l’admission à ces mesures et
 c * le financement.
 2
 …*
-Art. 2
-
-Mesures de pédagogie spécialisée ordinaires et mesures de soutien *
+Art. 2 Mesures de pédagogie spécialisée ordinaires et mesures de soutien *
 1
 Les mesures de pédagogie spécialisée ordinaires sont *
 a * les mesures compensatoires et les mesures destinées à favoriser le développement d’aptitudes,
@@ -76,16 +73,14 @@ différentes formes d’enseignement et d’apprentissage.
 
 …*
 
-Art. 3
-Intégration
+Art. 3 Intégration
 1
 En règle générale, les élèves qui nécessitent des mesures de pédagogie spécialisée ordinaires ou des mesures de soutien fréquentent les classes ordinaires. *
 2
 
 Les élèves qui ne sont pas scolarisés dans une classe ordinaire fréquentent
 de manière exclusive ou partielle une classe spéciale. *
-Art. 4
-Modèles, concept
+Art. 4 Modèles, concept
 1
 Les mesures de pédagogie spécialisée ordinaires et les mesures de soutien
 peuvent être mises en œuvre avec ou sans classes spéciales. *
@@ -127,8 +122,7 @@ d’ordonnance. *
 …*
 
 2.2 Mesures de soutien spécialisé *
-Art. 6
-Définition
+Art. 6 Définition
 1
 Les mesures de soutien spécialisé comprennent, outre le soutien et la scolarisation des élèves nécessitant un soutien particulier, la prévention de l’apparition de troubles de l’apprentissage, le conseil au corps enseignant, aux parents
 et aux autorités ainsi que les interventions de courte durée. *
@@ -155,8 +149,7 @@ la mise en place de séquences d’enseignement permettant d’observer et
 d’évaluer l’élève en vue de déterminer les formes de soutien ultérieures.
 5
 L’intervention de courte durée est unique et se déroule pendant douze semaines au maximum.
-Art. 7
-Mise en œuvre
+Art. 7 Mise en œuvre
 1
 En règle générale, les mesures de soutien spécialisé au sens de l’article 6,
 alinéa 3 sont dispensées pendant le temps scolaire au sein de la classe, au
@@ -166,8 +159,7 @@ sein d’un groupe ou, dans des cas exceptionnels justifiés, individuellement. 
 
 4
 
-Art. 7a *
-Prise en charge logopédique par un service extrascolaire
+Art. 7a * Prise en charge logopédique par un service extrascolaire
 1
 L’Office de l’école obligatoire et du conseil peut autoriser la prise en charge
 logopédique des élèves par un service extrascolaire.
@@ -185,8 +177,7 @@ stabilité et de continuité.
 Elle est délivrée au plus tard jusqu’à la fin de la première année du degré primaire.
 
 2.3 Classes spéciales
-Art. 8
-Formes, organisation et définition des classes spéciales
+Art. 8 Formes, organisation et définition des classes spéciales
 1
 On entend par classes spéciales
 a
@@ -206,14 +197,12 @@ de cette classe suivent au moins seize leçons hebdomadaires en moyenne.
 
 Les élèves qui suivent moins de huit leçons hebdomadaires ne sont pas pris
 en compte dans le calcul de la moyenne selon l’alinéa 3.
-Art. 9
-Classes de soutien
+Art. 9 Classes de soutien
 1
 Les classes de soutien assurent le soutien d’élèves présentant des troubles
 de l’apprentissage, des handicaps ou des troubles du comportement qui ne
 sont pas scolarisés dans une classe ordinaire. *
-Art. 10
-Classes d’introduction
+Art. 10 Classes d’introduction
 1
 Les élèves dont le développement est retardé à l’entrée au degré primaire
 peuvent être scolarisés dans des classes d’introduction. *
@@ -234,7 +223,8 @@ du degré primaire est réparti sur deux ans. *
 …*
 
 2.4 Co-enseignement *
-Art. 10a * Définition et conditions
+Art. 10a *
+Définition et conditions
 1
 Le co-enseignement est une mesure axée sur la classe par laquelle deux
 membres du corps enseignant préparent, dispensent et évaluent conjointement
@@ -244,7 +234,8 @@ l’enseignement.
 Il peut être mis sur pied dans des classes particulièrement hétérogènes qui
 comprennent un nombre élevé d’élèves présentant un profil d’apprentissage
 particulier, pour autant que les besoins de soutien et de prise en charge individuels des élèves puissent être satisfaits.
-Art. 10b * But
+Art. 10b *
+But
 1
 Le co-enseignement élargit les possibilités d’enseignement différencié au sein
 de la classe.
@@ -252,7 +243,8 @@ de la classe.
 
 Il prend en compte le profil d’apprentissage particulier des élèves et contribue
 ainsi à prévenir l’apparition de troubles ou difficultés d’apprentissage.
-Art. 10c * Réalisation
+Art. 10c *
+Réalisation
 1
 En règle générale, le co-enseignement est dispensé par un membre du corps
 enseignant régulier, en collaboration avec un enseignant ou une enseignante
@@ -274,8 +266,7 @@ La Direction de l’instruction publique et de la culture fixe les modalités de
 6
 
 3 Procédure d'admission
-Art. 11
-Compétence
+Art. 11 Compétence
 1
 En accord avec la représentation légale de l’élève, la direction d’école statue
 sur *
@@ -311,8 +302,7 @@ d’examen compétents. *
 
 …*
 
-Art. 12
-Refus de la représentation légale
+Art. 12 Refus de la représentation légale
 1
 En l’absence de l’accord de la représentation légale pour faire évaluer l’élève
 par le service psychologique pour enfants et adolescents ou un service d’examen compétent, la direction d’école peut ordonner des mesures de pédagogie
@@ -323,8 +313,7 @@ spécialisée ordinaires et des mesures de soutien. *
 432.271.1
 
 4 Financement
-Art. 13
-Répartition des moyens financiers *
+Art. 13 Répartition des moyens financiers *
 1
 Les moyens financiers inscrits au budget au titre des mesures de pédagogie
 spécialisée ordinaires et des mesures de soutien sont affectés aux communes.
@@ -333,8 +322,7 @@ particulier sont réservés. *
 2
 
 La Direction de l'instruction publique et de la culture fixe les modalités de détail par voie d'ordonnance. *
-Art. 14
-Pool de leçons
+Art. 14 Pool de leçons
 1
 L’Office de l’école obligatoire et du conseil assigne aux communes responsables de la scolarité obligatoire (art. 5, al. 3 LEO) les moyens financiers sous
 la forme d’un pool de leçons *
@@ -346,20 +334,17 @@ l’intégration des élèves allophones (art. 2, al. 1a, lit. a).
 Le pool de leçons (valeur de référence) est calculé conformément aux formules A et D indiquées à l’annexe 2. *
 3
 
-Les tâches définies aux articles 5 à 10a ainsi qu’à l’article 10d sont accom plies au moyen du pool de leçons. *
+Les tâches définies aux articles 5 à 10a ainsi qu’à l’article 10d sont accomplies au moyen du pool de leçons. *
 4
 
 L’Office de l’école obligatoire et du conseil procède à intervalles réguliers au
 réexamen des ressources attribuées ainsi qu’aux ajustements nécessaires. *
-Art. 15
-Pool de leçons attribué au soutien des élèves surdoués
+Art. 15 Pool de leçons attribué au soutien des élèves surdoués
 1
 Sont déterminants pour le calcul du pool de leçons attribué au soutien des
 élèves surdoués (art. 14, al. 1, lit. a)
-a
+a * les ressources inscrites au budget,
 b
-
-les ressources inscrites au budget,
 le nombre total d’enfants et d’élèves qui fréquentent une école enfantine
 publique ou un établissement public de la scolarité obligatoire.
 2
@@ -369,17 +354,13 @@ Le pool de leçons est calculé conformément à la formule B indiquée à l’a
 
 8
 
-Art. 16
-
-Pool de leçons attribué aux mesures de pédagogie spécialisée ordinaires et aux mesures favorisant l’intégration des élèves allophones *
+Art. 16 Pool de leçons attribué aux mesures de pédagogie spécialisée ordinaires et aux mesures favorisant l’intégration des élèves allophones *
 1
 Sont déterminants pour le calcul du pool de leçons attribué aux mesures de
 pédagogie spécialisée ordinaires et aux mesures favorisant l’intégration des
 élèves allophones (art. 14, al. 1, lit. b) *
-a
+a * les ressources inscrites au budget,
 b
-
-les ressources inscrites au budget,
 le nombre total d’enfants et d’élèves qui fréquentent une école enfantine
 publique ou un établissement public de la scolarité obligatoire,
 c * l’indice social scolaire reflétant la structure sociale,
@@ -403,17 +384,12 @@ si celles-ci sont inférieures de plus de cinq pour cent à la valeur de référ
 6
 
 Il peut dans des cas exceptionnels et fondés allouer des leçons supplémentaires. *
-Art. 17
-Utilisation des ressources attribuées
+Art. 17 Utilisation des ressources attribuées
 1
 La Direction de l’instruction publique et de la culture règle par voie d’ordonnance les détails relatifs à l’utilisation des leçons attribuées conformément aux
 articles 14 à 16. *
-Art. 18 *
-
-…
-
-Art. 19
-Statistiques
+Art. 18 * …
+Art. 19 Statistiques
 1
 L’Office de l’école obligatoire et du conseil recueille annuellement les données revêtant une importance pour le pilotage des mesures pédagogiques particulières. *
 
@@ -422,17 +398,14 @@ L’Office de l’école obligatoire et du conseil recueille annuellement les do
 432.271.1
 
 5 Dispositions transitoires et finales
-Art. 20
-
-Mise en œuvre dans les
+Art. 20 Mise en œuvre dans les
 communes
 1
 Les communes mettent en œuvre les dispositions de la présente ordonnance
 et proposent les prestations définies aux articles 5, 6 et 8 jusqu’au 1 er août
 2011 au plus tard.
-Art. 21
-
-Leçons disponibles jusqu’au 31 juillet 2009 pour les autres mesures pédagogiques particulières
+Art. 21 Leçons disponibles jusqu’au 31 juillet 2009 pour les autres mesures
+pédagogiques particulières
 1
 Le nombre maximal de leçons qui est à disposition des communes jusqu’au
 31 juillet 2009 pour les autres mesures pédagogiques particulières (art. 14, al.
@@ -443,24 +416,19 @@ L’Office de l’école obligatoire et du conseil peut, dès l’entrée en vig
 présente ordonnance, allouer aux communes qui mettent en place des formes
 de scolarisation à orientation intégrative lors de projets de développement scolaires ou pédagogiques une augmentation du pool de leçons attribué jusqu’à
 concurrence de la valeur de référence au sens de l’article 23, lettre a. *
-Art. 22
-
-Réduction du nombre de leçons disponibles jusqu’ici pour les
-autres mesures pédagogiques particulières
+Art. 22 Réduction du nombre de leçons disponibles jusqu’ici pour les autres
+mesures pédagogiques particulières
 1
 Les communes dont le pool de leçons attribué aux autres mesures pédagogiques particulières (art. 14, al. 1, lit. b) dépasse la valeur de référence au sens
 de l’article 16 doivent réduire celui-ci à 122 pour cent au maximum de la valeur
 de référence au sens de l’article 16 jusqu’au 1er août 2009. *
-Art. 23
-
-Augmentation du nombre de leçons disponibles jusqu’ici pour les
+Art. 23 Augmentation du nombre de leçons disponibles jusqu’ici pour les
 autres mesures pédagogiques particulières
 1
 Les communes dont le pool de leçons attribué aux autres mesures pédagogiques particulières (art. 14, al. 1, lit. b) est inférieur à la valeur de référence au
 sens de l’article 16 peuvent augmenter celui-ci à 92 pour cent au maximum de
 la valeur de référence au sens de l’article 16 jusqu’au 1er août 2009. *
-Art. 24
-Elèves des classes spéciales
+Art. 24 Elèves des classes spéciales
 1
 Les élèves peuvent suivre jusqu’au 31 juillet 2009 au plus tard
 a
@@ -481,18 +449,15 @@ scolarité obligatoire.
 2
 La commission scolaire statue en temps utile sur la scolarisation de ces
 élèves à partir du 1er août 2009.
-Art. 25
-Modification d'un acte législatif
+Art. 25 Modification d'un acte législatif
 1
-L’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) 1) est
+L’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) 2) est
 modifiée comme suit:
-Art. 26
-Abrogation d’un acte législatif
+Art. 26 Abrogation d’un acte législatif
 1
 L’ordonnance du 28 mars 1973 régissant les classes spéciales et l’enseignement spécialisé dans les classes de la scolarité obligatoire (RSB 432.271.1)
 est abrogée.
-Art. 27
-Entrée en vigueur
+Art. 27 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
@@ -511,7 +476,7 @@ services de logopédie des garanties de participation aux frais d’infrastructu
 
 Berne, le 19 septembre 2007
 
-1)
+2)
 
 RSB 430.251.0
 
@@ -979,6 +944,14 @@ modifié
 
 13
 Décision
+
+432.271.1
+Elément
+
+Modification
+
+Référence ROB
+
 10.11.2021
 10.11.2021
 10.11.2021
@@ -1007,7 +980,6 @@ Décision
 10.11.2021
 10.11.2021
 
-432.271.1
 Entrée en vigueur
 01.01.2022
 01.01.2022
@@ -1037,12 +1009,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 
-Elément
-
-Modification
-
-Référence ROB
-
 Titre 2a
 Art. 10d
 Art. 11 al. 1, b
@@ -1070,6 +1036,46 @@ Titre T2
 Art. T2-1
 Annexe 1
 Annexe 2
+
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+21-114
+
+16.11.2022
+16.11.2022
+16.11.2022
+
+01.01.2023
+01.01.2023
+01.01.2023
+
+Art. 13 al. 1
+Art. 15 al. 1, a
+Art. 16 al. 1, a
 
 introduit
 introduit
@@ -1099,34 +1105,13 @@ introduit
 abrogé
 Titre et contenu
 modifiés
+modifié
+modifié
+modifié
 
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
-21-114
+22-099
+22-099
+22-099
 
 432.271.1
 
@@ -1393,6 +1378,7 @@ Art. 12 al. 1
 Art. 12 al. 1
 Art. 13
 Art. 13 al. 1
+Art. 13 al. 1
 Art. 13 al. 2
 Art. 14 al. 1
 Art. 14 al. 1
@@ -1400,7 +1386,6 @@ Art. 14 al. 1, a
 Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 2
-Art. 14 al. 3
 Art. 14 al. 3
 
 10.11.2021
@@ -1438,6 +1423,7 @@ Art. 14 al. 3
 10.11.2021
 10.11.2021
 10.11.2021
+16.11.2022
 10.11.2021
 29.01.2020
 10.11.2021
@@ -1446,7 +1432,6 @@ Art. 14 al. 3
 10.11.2021
 18.01.2012
 30.05.2018
-10.11.2021
 
 Entrée en vigueur
 01.01.2022
@@ -1484,6 +1469,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2022
 01.03.2020
 01.01.2022
@@ -1492,7 +1478,6 @@ Entrée en vigueur
 01.01.2022
 01.04.2012
 01.08.2018
-01.01.2022
 
 Modification
 
@@ -1533,8 +1518,8 @@ modifié
 modifié
 titre modifié
 modifié
-introduit
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -1578,6 +1563,7 @@ modifié
 21-114
 21-114
 21-114
+22-099
 21-114
 20-015
 21-114
@@ -1586,7 +1572,6 @@ modifié
 21-114
 12-19
 18-044
-21-114
 
 432.271.1
 
@@ -1596,10 +1581,13 @@ Elément
 
 Décision
 
+Art. 14 al. 3
 Art. 14 al. 4
 Art. 14 al. 4
+Art. 15 al. 1, a
 Art. 16
 Art. 16 al. 1
+Art. 16 al. 1, a
 Art. 16 al. 1, c
 Art. 16 al. 2
 Art. 16 al. 3
@@ -1623,10 +1611,13 @@ Annexe 1
 Annexe 2
 Annexe 2
 
+10.11.2021
 18.01.2012
 29.01.2020
+16.11.2022
 10.11.2021
 10.11.2021
+16.11.2022
 26.10.2011
 26.10.2011
 10.11.2021
@@ -1651,10 +1642,13 @@ Annexe 2
 10.11.2021
 
 Entrée en vigueur
+01.01.2022
 01.04.2012
 01.03.2020
+01.01.2023
 01.01.2022
 01.01.2022
+01.01.2023
 01.08.2012
 01.08.2012
 01.01.2022
@@ -1690,7 +1684,10 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1717,10 +1714,13 @@ Titre et contenu
 modifiés
 Contenu modifié
 
+21-114
 12-19
 20-015
+22-099
 21-114
 21-114
+22-099
 11-123 | 12-12
 11-123 | 12-12
 21-114
