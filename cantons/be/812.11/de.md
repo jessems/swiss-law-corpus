@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211476/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -14,23 +14,21 @@ format: "pdf"
 812.11
 
 Spitalversorgungsgesetz (SpVG)
-vom 13.06.2013 (Stand 01.01.2022)
+vom 13.06.2013 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 41 der Kantonsverfassung 1) und gestützt auf das
-Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) 2),
+in Ausführung von Artikel 41 der Kantonsverfassung1) und gestützt auf das
+Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)2),
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Dieses Gesetz bezweckt, die Spitalversorgung und das Rettungswesen für
 die Bevölkerung des Kantons sowie den benötigten beruflichen Nachwuchs in
 den Gesundheitsberufen sicherzustellen.
-Art. 2
-Gegenstand
+Art. 2 Gegenstand
 1
 Dieses Gesetz regelt
 a
@@ -46,8 +44,7 @@ die Bereitstellung von Aus- und Weiterbildungsplätzen für das benötigte
 Fachpersonal sowie weitere Massnahmen zur Sicherung des beruflichen
 Nachwuchses.
 
-Art. 3
-Grundsätze der Versorgung
+Art. 3 Grundsätze der Versorgung
 1
 Die Spitalversorgung und das Rettungswesen sind allgemein zugänglich, bedarfsgerecht, von guter Qualität und wirtschaftlich.
 2
@@ -78,8 +75,7 @@ Er überprüft die Versorgungsqualität.
 Die Listenspitäler und Listengeburtshäuser verwenden die Amtssprachen des
 Verwaltungskreises, in dem sie liegen, und die Rettungsdienste jene des Verwaltungskreises, in dem der Rettungseinsatz erfolgt. Die Universitätsspitäler
 verwenden beide Amtssprachen.
-Art. 4
-Kommissionen
+Art. 4 Kommissionen
 1
 Der Regierungsrat kann durch Verordnung Kommissionen einsetzen, die ihn
 fachlich beraten.
@@ -90,15 +86,12 @@ Er regelt ihre Zusammensetzung, ihre Aufgaben und ernennt ihre Mitglieder.
 3
 
 Er kann durch Verordnung die Zuständigkeit zur Ernennung der Kommissionsmitglieder an die Gesundheits-, Sozial- und Integrationsdirektion übertragen. *
-Art. 5
-Ombudsstelle
+Art. 5 Ombudsstelle
 1
 Der Regierungsrat kann mit einer geeigneten Person oder Institution einen
 Leistungsvertrag zur Führung einer Ombudsstelle für die Patientinnen und Patienten der im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser
 und für diejenigen des Rettungswesens abschliessen.
-Art. 6
-
-Versorgungsplanung
+Art. 6 Versorgungsplanung
 1. Inhalt
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion plant die Versorgung der
@@ -127,8 +120,7 @@ nachgelagerten Bereiche.
 
 Sie koordiniert die Art und den Umfang der Leistungserbringung innerhalb
 des Kantonsgebiets und, soweit sachgerecht oder durch Bundesrecht vorgeschrieben, mit Leistungserbringern ausserhalb des Kantons.
-Art. 7
-2. Genehmigung und Überarbeitung
+Art. 7 2. Genehmigung und Überarbeitung
 1
 Der Regierungsrat genehmigt die Versorgungsplanung und bringt sie dem
 Grossen Rat zur Kenntnis.
@@ -144,15 +136,12 @@ Sie kann in Teilbereiche aufgeteilt und gestaffelt überarbeitet werden. *
 
 Der Regierungsrat kann die Periodizität und die Aufteilung in Teilbereiche
 durch Verordnung festlegen. *
-Art. 8
-
-Leistungsverträge
+Art. 8 Leistungsverträge
 1. Zweck
 1
 Zur Sicherstellung der Gesundheitsversorgung kann der Kanton Leistungsverträge mit Leistungserbringern abschliessen. Diese Leistungen werden in der
 Spitalversorgung zusätzlich zu denjenigen erbracht, die aufgrund der Leistungsaufträge in der Spitalliste nach Artikel 39 KVG zu erbringen sind.
-Art. 9
-2. Inhalt
+Art. 9 2. Inhalt
 1
 Die Leistungsverträge regeln zusätzlich zu den Vorgaben gemäss der Staatsbeitragsgesetzgebung die allfällige Pflicht zur Zusammenarbeit mit anderen
 Leistungserbringern. *
@@ -161,8 +150,7 @@ Leistungserbringern. *
 Werden Leistungsverträge mit Leistungserbringern abgeschlossen, für welche
 die Pflichten dieses Gesetzes nicht gelten, können diese vertraglich zu deren
 Erfüllung verpflichtet werden.
-Art. 10
-3. Verletzung der Leistungsverträge
+Art. 10 3. Verletzung der Leistungsverträge
 1
 Verletzt ein Leistungserbringer vertragliche Pflichten, kann die zuständige
 Stelle der Gesundheits-, Sozial- und Integrationsdirektion die Abgeltung nach
@@ -176,12 +164,10 @@ Bei schwerwiegenden Pflichtverletzungen können die Leistungsverträge fristlos 
 
 4
 
-Art. 11
-4. Betriebsveräusserung
+Art. 11 4. Betriebsveräusserung
 1
 Veräussert ein Leistungserbringer während der Laufzeit eines Leistungsvertrags seinen Betrieb, so kann die zuständige Stelle der Gesundheits-, Sozialund Integrationsdirektion den Vertrag fristlos kündigen. *
-Art. 12
-Sicherstellung der Versorgung
+Art. 12 Sicherstellung der Versorgung
 1
 Ist die Versorgungssicherheit nicht mehr gewährleistet, kann der Regierungsrat einen Leistungserbringer durch Verfügung zu Leistungen verpflichten. Im
 Rettungswesen kann er ein Regionales Spitalzentrum (RSZ) verpflichten.
@@ -198,8 +184,7 @@ sich die Abgeltung nach den entsprechenden Bestimmungen über weitere Beiträge.
 
 Der Regierungsrat kann weitere Auflagen oder Bedingungen festlegen, soweit
 dies für die Sicherstellung der Versorgung notwendig ist.
-Art. 13
-Beiträge an Organisationen
+Art. 13 Beiträge an Organisationen
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 kann im Rahmen der dafür bewilligten Ausgaben Beiträge an Organisationen
@@ -208,15 +193,13 @@ Organisationen gewährt, die Grundlagenarbeit leisten oder Koordinationsaufgaben
 
 2 Spitalversorgung
 2.1 Allgemeines
-Art. 14
-Leistungserbringer
+Art. 14 Leistungserbringer
 1
 Als Leistungserbringer gelten Institutionen, die Leistungen der Spitalversorgung nach Artikel 2 Buchstabe a anbieten.
 2
 
 Sie können von öffentlichen Gemeinwesen oder von Privaten getragen werden.
-Art. 15
-Versorgungsbereiche
+Art. 15 Versorgungsbereiche
 1
 Die regionale umfassende akutstationäre Grundversorgung wird durch die
 RSZ und andere Leistungserbringer sichergestellt.
@@ -233,8 +216,7 @@ Regionalen Psychiatrischen Dienste (RPD), die RSZ und andere Leistungserbringer 
 
 Die kantonsweite Versorgung mit hoch spezialisierten Spitalleistungen wird in
 der Regel durch die Universitätsspitäler sichergestellt.
-Art. 16
-Bezeichnung der RSZ und der RPD
+Art. 16 Bezeichnung der RSZ und der RPD
 1
 Der Regierungsrat bezeichnet kantonal letztinstanzlich die RSZ und die RPD.
 2
@@ -246,9 +228,7 @@ und als RPD bezeichnet werden.
 
 Wird die Inselspital-Stiftung als RSZ oder als RPD bezeichnet, sind die erforderlichen Regelungen im Inselvertrag nach Artikel 36 vorzunehmen. Die Bestimmungen zur Rechtsform, zur Organisation und zur Beteiligung finden keine
 Anwendung. *
-Art. 17
-
-Spital- und Geburtshausliste
+Art. 17 Spital- und Geburtshausliste
 1. Leistungsaufträge
 1
 Der Kanton gewährleistet die Versorgung, indem er den Leistungserbringern
@@ -257,10 +237,9 @@ Artikel 39 KVG erteilt. *
 2
 
 Der Regierungsrat beschliesst nach Artikel 8 des Gesetzes vom 6. Juni 2000
-betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfallund die Militärversicherung (EG KUMV)1) die Spital- und Geburtshausliste
+betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfallund die Militärversicherung (EG KUMV)3) die Spital- und Geburtshausliste
 durch Verfügung.
-Art. 18
-2. Kriterien
+Art. 18 2. Kriterien
 1
 Der Regierungsrat berücksichtigt bei der Beurteilung und der Auswahl der
 Listenspitäler und Listengeburtshäuser die Kriterien der Krankenversicherungsgesetzgebung.
@@ -275,7 +254,7 @@ Zudem berücksichtigt er insbesondere
 a * die angebotene Sozialberatung und das Patientenmanagement nach Artikel 52,
 b
 die angebotene Spitalseelsorge nach Artikel 53.
-1)
+3)
 
 BSG 842.11
 
@@ -285,22 +264,19 @@ BSG 842.11
 
 2.2 Kantonale Leistungserbringer
 2.2.1 Regionale Spitalzentren
-Art. 19
-Rechtsform
+Art. 19 Rechtsform
 1
-Die RSZ werden als Aktiengesellschaften nach Artikel 620 ff. des Obligationenrechts (OR)2) geführt. Sie verfolgen einen öffentlichen Zweck im Sinn der
+Die RSZ werden als Aktiengesellschaften nach Artikel 620 ff. des Obligationenrechts (OR)4) geführt. Sie verfolgen einen öffentlichen Zweck im Sinn der
 Steuergesetzgebung.
 2
 
 Der Regierungsrat ergreift im Namen des Kantons die zur Ausgestaltung der
 RSZ als Aktiengesellschaften und die zur kantonalen Beteiligung an ihnen erforderlichen Massnahmen. Er kann dazu insbesondere Aktiengesellschaften
 gründen, auflösen, spalten oder fusionieren und Beteiligungen an solchen Gesellschaften erwerben oder veräussern.
-Art. 20
-Organisation
+Art. 20 Organisation
 1
 Die Organisation der RSZ richtet sich nach dem OR und nach den Statuten.
-Art. 21
-Beteiligung
+Art. 21 Beteiligung
 1
 Der Kanton beteiligt sich an den RSZ.
 2
@@ -310,11 +286,8 @@ Er hält kapital- und stimmenmässig die Mehrheit an der jeweiligen Institution.
 3
 
 Der Regierungsrat kann eine Beteiligung des Kantons ausnahmsweise abweichend von Absatz 2 beschliessen, wenn er zusammen mit anderen öffentlichen
-Gemeinwesen oder von der öffentlichen Hand beherrschten Institutionen kapital- und stimmenmässig die Mehrheit an der Institution hält oder wenn es für
-eine zweckmässige Versorgung nötig ist.
-Art. 22
-
-Wahrnehmung der Beteiligungsrechte
+Gemeinwesen oder von der öffentlichen Hand beherrschten Institutionen kapital- und stimmenmässig die Mehrheit an der Institution hält oder wenn es für eine zweckmässige Versorgung nötig ist.
+Art. 22 Wahrnehmung der Beteiligungsrechte
 1. Allgemeines
 1
 Die dem Kanton als Aktionär gegenüber den RSZ zustehenden Rechte und
@@ -328,7 +301,7 @@ oder mehrere Direktionen delegieren.
 Er berücksichtigt bei der Wahl des Verwaltungsrats eines RSZ die regionalen
 Interessen im Rahmen der ihm zustehenden Aktionärsrechte angemessen. Die
 Mitglieder des Verwaltungsrats dürfen nicht der kantonalen Verwaltung angehören.
-2)
+4)
 
 SR 220
 
@@ -338,18 +311,15 @@ SR 220
 
 4
 
-Die Aufsicht der Finanzkontrolle richtet sich nach dem Gesetz vom 1. Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG) 1).
-Art. 23
-2. Eigentümerstrategie
+Die Aufsicht der Finanzkontrolle richtet sich nach dem Kantonalen Finanzkontrollgesetz vom 7. März 2022 (KFKG)5). *
+Art. 23 2. Eigentümerstrategie
 1
 Der Regierungsrat beschliesst Vorgaben zur Wahrnehmung der Beteiligungsrechte.
-Art. 24
-Zusammenschlüsse
+Art. 24 Zusammenschlüsse
 1
 Der Zusammenschluss eines RSZ mit einem oder mehreren anderen RSZ
 oder einem oder mehreren anderen Leistungserbringern bedarf der Zustimmung des Regierungsrates.
-Art. 25
-Unabhängigkeit der Betriebsführung
+Art. 25 Unabhängigkeit der Betriebsführung
 1
 Die RSZ führen ihre Betriebe eigenverantwortlich.
 2
@@ -359,8 +329,7 @@ Der Kanton ist bestrebt, den RSZ betriebliche Handlungsspielräume zu verschaffe
 
 Die RSZ nutzen diese Handlungsspielräume aus.
 
-Art. 26
-Weitere Aufgaben und Tätigkeiten
+Art. 26 Weitere Aufgaben und Tätigkeiten
 1
 Zusätzlich zu den Leistungsaufträgen kann die Gesundheits-, Sozial- und Integrationsdirektion den RSZ durch Leistungsverträge weitere Aufgaben übertragen. *
 2
@@ -369,9 +338,7 @@ Die RSZ können weitere Tätigkeiten ausüben, wenn diese in einem sachlich
 nahen Bezug zu ihren Leistungsaufträgen oder übertragenen Aufgaben stehen.
 Insbesondere können sie in Ergänzung zu den Universitätsspitälern Leistungen
 der Lehre und der Forschung erbringen.
-Art. 27
-
-Überregionale Holding
+Art. 27 Überregionale Holding
 1. Rechtsform und anwendbare Bestimmungen
 1
 Der Regierungsrat kann im Namen des Kantons zwei oder mehrere RSZ unter einer überregionalen Spitalholding zusammenfassen, wenn diese RSZ
@@ -384,7 +351,7 @@ und verfolgt einen öffentlichen Zweck im Sinn der Steuergesetzgebung.
 
 Die Artikel 19 Absatz 2 bis Artikel 25 finden auf die Spitalholding sinngemäss
 Anwendung.
-1)
+5)
 
 BSG 622.1
 
@@ -396,8 +363,7 @@ BSG 622.1
 
 Die Artikel 19 Absatz 1 sowie 20, 24 und 26 finden auf die RSZ auch in der
 Holdingstruktur Anwendung.
-Art. 28
-2. Beteiligung der Spitalholding an den RSZ
+Art. 28 2. Beteiligung der Spitalholding an den RSZ
 1
 Die Spitalholding beteiligt sich an den vom Regierungsrat bezeichneten RSZ.
 2
@@ -408,20 +374,17 @@ Sie hält kapital- und stimmenmässig die Mehrheit.
 
 Sie kann mit Zustimmung des Regierungsrates ausnahmsweise eine von Absatz 2 abweichende Beteiligung beschliessen, wenn sie zusammen mit anderen öffentlichen Gemeinwesen oder von der öffentlichen Hand beherrschten Institutionen kapital- und stimmenmässig die Mehrheit am jeweiligen RSZ hält
 oder wenn es für eine zweckmässige Versorgung nötig ist.
-Art. 29
-3. Beteiligung der Spitalholding an anderen Leistungserbringern
+Art. 29 3. Beteiligung der Spitalholding an anderen Leistungserbringern
 1
 Die Spitalholding kann sich an anderen Leistungserbringern beteiligen, wenn
 es für die zweckmässige Versorgung nötig ist.
-Art. 30
-4. Wahrnehmung der Beteiligungsrechte durch die Spitalholding
+Art. 30 4. Wahrnehmung der Beteiligungsrechte durch die Spitalholding
 1
 Die Spitalholding berücksichtigt bei der Wahl der Mitglieder der Verwaltungsräte der RSZ die regionalen Interessen im Rahmen der ihr zustehenden Aktionärsrechte angemessen.
 2
 
 Die Mitglieder der Verwaltungsräte der RSZ dürfen nicht der kantonalen Verwaltung angehören.
-Art. 31
-5. Unabhängigkeit der Betriebsführung der RSZ
+Art. 31 5. Unabhängigkeit der Betriebsführung der RSZ
 1
 Die RSZ führen ihren Betrieb im Rahmen der Holdingstruktur eigenverantwortlich.
 2
@@ -433,8 +396,7 @@ verschaffen, soweit dies rechtlich möglich und sachlich gerechtfertigt ist.
 Die RSZ nutzen diese Handlungsspielräume aus.
 
 2.2.2 Regionale Psychiatrische Dienste
-Art. 32
-Rechtsform
+Art. 32 Rechtsform
 1
 Die RPD werden als Aktiengesellschaften nach Artikel 620 ff. OR geführt. Sie
 verfolgen einen öffentlichen Zweck im Sinn der Steuergesetzgebung.
@@ -448,14 +410,12 @@ verfolgen einen öffentlichen Zweck im Sinn der Steuergesetzgebung.
 Der Regierungsrat ergreift im Namen des Kantons die zur Ausgestaltung der
 RPD als Aktiengesellschaften und die zur kantonalen Beteiligung an ihnen erforderlichen Massnahmen. Er kann dazu insbesondere Aktiengesellschaften
 gründen, auflösen, spalten oder fusionieren und Beteiligungen an solchen Gesellschaften erwerben oder veräussern.
-Art. 33
-Anwendbare Bestimmungen
+Art. 33 Anwendbare Bestimmungen
 1
 Die Artikel 20 bis 26 sind auf die RPD sinngemäss anwendbar.
 
 2.2.3 Universitätsspitäler
-Art. 34
-Aufgaben
+Art. 34 Aufgaben
 1
 Die Universitätsspitäler stellen die Versorgung des ganzen Kantonsgebiets
 mit hoch spezialisierten Spitalleistungen sicher.
@@ -476,12 +436,10 @@ Die Gesundheits-, Sozial- und Integrationsdirektion kann den Universitätsspitä
 Die Universitätsspitäler können Leistungen der Lehre und der Forschung zugunsten Dritter erbringen, soweit diese Leistungen mindestens kostendeckend
 abgegolten werden und die Erfüllung der Aufgaben nach Absatz 1 bis 4 nicht
 beeinträchtigt wird.
-Art. 35
-Universitätsspitäler
+Art. 35 Universitätsspitäler
 1
 Als Universitätsspitäler gelten das Inselspital und die Universitären Psychiatrischen Dienste in Bern (UPD).
-Art. 36
-Inselvertrag
+Art. 36 Inselvertrag
 1
 Der Regierungsrat und das zuständige Organ der Inselspital-Stiftung regeln
 vertraglich insbesondere die Führung, die Organisation und die Eigentumsverhältnisse des Inselspitals.
@@ -494,8 +452,7 @@ Genehmigung vor.
 
 10
 
-Art. 37
-Rechtsform der UPD
+Art. 37 Rechtsform der UPD
 1
 Die UPD werden als Aktiengesellschaft nach Artikel 620 ff. OR geführt. Sie
 verfolgen einen öffentlichen Zweck im Sinn der Steuergesetzgebung.
@@ -504,12 +461,10 @@ verfolgen einen öffentlichen Zweck im Sinn der Steuergesetzgebung.
 Der Regierungsrat ergreift im Namen des Kantons die zur Ausgestaltung der
 UPD als Aktiengesellschaft und die zur kantonalen Beteiligung an ihr erforderlichen Massnahmen. Er kann dazu insbesondere Aktiengesellschaften gründen,
 auflösen, spalten oder fusionieren und Beteiligungen an solchen Gesellschaften erwerben oder veräussern. *
-Art. 38
-Anwendbare Bestimmungen
+Art. 38 Anwendbare Bestimmungen
 1
 Die Artikel 20 bis 26 sind auf die UPD sinngemäss anwendbar.
-Art. 39
-Lehre und Forschung
+Art. 39 Lehre und Forschung
 1
 Die Leistungserbringung im Bereich von Lehre und Forschung wird gestützt
 auf die Universitätsgesetzgebung vereinbart.
@@ -531,8 +486,7 @@ a
 b
 
 in den bestehenden Baurechtsverträgen keinen Baurechtszins,
-in den zu erneuernden Mietverträgen einen Mietzins, der sich an der
-Höhe des Mietzinses orientiert, den die Parteien im Vertrag für die Jahre
+in den zu erneuernden Mietverträgen einen Mietzins, der sich an der Höhe des Mietzinses orientiert, den die Parteien im Vertrag für die Jahre
 2017 bis 2021 vereinbart hatten.
 2
 In allen anderen Fällen vereinbart der Kanton die Baurechts- oder Mietzinse
@@ -560,16 +514,13 @@ Zur Vermeidung eines medizinisch nicht gerechtfertigten Wachstums des
 Leistungsvolumens ergreifen die Leistungserbringer und die Versicherer geeignete Massnahmen.
 
 2.4.2 Subsidiäre Steuerung durch den Kanton
-Art. 42
-Beschluss des Grossen Rates
+Art. 42 Beschluss des Grossen Rates
 1
 Stellt die Gesundheits- und Fürsorgedirektion in einem Versorgungsbereich
 ein medizinisch nicht gerechtfertigtes Wachstum des Leistungsvolumens fest,
 kann der Grosse Rat auf Antrag des Regierungsrates beschliessen, dass die
 Gesundheits- und Fürsorgedirektion eine Lenkungsabgabe erhebt. *
-Art. 43
-
-Lenkungsabgabe in der Akutsomatik
+Art. 43 Lenkungsabgabe in der Akutsomatik
 1. Allgemeine Voraussetzungen
 1
 Eine Lenkungsabgabe wird erhoben, wenn
@@ -586,8 +537,7 @@ Durchschnitt aller schweizerischen Listenspitäler liegt.
 
 12
 
-Art. 44
-2. Gesamtsumme
+Art. 44 2. Gesamtsumme
 1
 Die Summe aller Lenkungsabgaben ergibt sich aus der Multiplikation folgender Faktoren:
 a
@@ -596,8 +546,7 @@ b
 20 Prozent des kantonalen Anteils der Referenz-Baserate der Nichtuniversitätsspitäler,
 Summe der überschrittenen Case-Mixe.
 
-Art. 45
-3. Individuelle Bemessung
+Art. 45 3. Individuelle Bemessung
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion erhebt gegenüber einem
 im Kanton Bern gelegenen Listenspital eine Lenkungsabgabe, wenn es seinen
@@ -608,9 +557,7 @@ nach Inkrafttreten des Gesetzes und um mehr als 2,5 Prozent in den Folgejahren �
 Die Höhe der Lenkungsabgabe für das Listenspital ergibt sich proportional zu
 seinem Anteil an allen individuell überschrittenen Case-Mixen an der Summe
 gemäss Artikel 44.
-Art. 46
-
-Lenkungsabgabe in der Psychiatrie und in der Rehabilitation
+Art. 46 Lenkungsabgabe in der Psychiatrie und in der Rehabilitation
 1. Allgemeine Voraussetzungen
 1
 Eine Lenkungsabgabe wird erhoben, wenn
@@ -625,8 +572,7 @@ der prozentuale Anstieg des Leistungsvolumens über dem entsprechenden Durchschn
 2
 Das Leistungsvolumen wird anhand der Bemessungsgrösse berechnet, die
 der Pauschale nach Artikel 49 Absatz 1 KVG zugrunde liegt.
-Art. 47
-2. Gesamtsumme
+Art. 47 2. Gesamtsumme
 1
 Die Summe aller Lenkungsabgaben ergibt sich aus der Multiplikation folgender Faktoren:
 a
@@ -639,8 +585,7 @@ Summe der überschrittenen Leistungsvolumen.
 
 812.11
 
-Art. 48
-3. Individuelle Bemessung
+Art. 48 3. Individuelle Bemessung
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion erhebt gegenüber einem
 im Kanton Bern gelegenen Listenspital eine Lenkungsabgabe, wenn es sein
@@ -654,8 +599,7 @@ seinem Anteil an allen individuell überschrittenen Leistungsvolumen an der
 Summe gemäss Artikel 47.
 
 2.5 Pflichten
-Art. 49
-Aufnahme, Behandlung und Nothilfe
+Art. 49 Aufnahme, Behandlung und Nothilfe
 1
 Listenspitäler und Listengeburtshäuser sind im Rahmen ihrer Leistungsaufträge nach Artikel 39 Absatz 1 Buchstabe e KVG verpflichtet, Personen mit
 Wohnsitz im Kanton Bern aufzunehmen und zu behandeln.
@@ -666,8 +610,7 @@ Im Kanton Bern gelegene Listenspitäler und Listengeburtshäuser sind verpflicht
 
 Diese Pflichten sind diskriminierungsfrei zu erfüllen. Sie bestehen insbesondere unabhängig von Alter, Geschlecht, Herkunft oder Versicherungsstatus der
 Patientinnen und Patienten.
-Art. 50
-Gesamtarbeitsvertrag
+Art. 50 Gesamtarbeitsvertrag
 1
 Die im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser verfügen über einen Gesamtarbeitsvertrag, haben sich dem Gesamtarbeitsvertrag
 der Branche angeschlossen oder bieten ihrem Personal Arbeitsbedingungen
@@ -677,8 +620,7 @@ dem Gesamtarbeitsvertrag der Branche entsprechen.
 
 Fehlt ein Gesamtarbeitsvertrag, legt der Regierungsrat insbesondere hinsichtlich Arbeitszeit, Entlöhnung und Sozialleistungen die Mindestanforderungen
 fest, denen die Anstellungs- und Arbeitsbedingungen zu genügen haben.
-Art. 51
-Vergütungsbericht
+Art. 51 Vergütungsbericht
 1
 Die im Kanton Bern gelegenen Listenspitäler geben in einem Vergütungsbericht die Summe aller Vergütungen an, die sie an folgende Personengruppen
 ausgerichtet haben:
@@ -699,7 +641,7 @@ der Geschäftsleitung an. *
 Listenspitäler einer interkantonal tätigen Spitalunternehmung erfassen im Vergütungsbericht sinngemäss die Personen nach Absatz 1. *
 3
 
-Als Vergütungen gelten sinngemäss diejenigen, die in Artikel 663b bis Absatz 2
+Als Vergütungen gelten sinngemäss diejenigen, die in Artikel 663bbis Absatz 2
 OR aufgeführt sind. *
 4
 
@@ -710,7 +652,8 @@ Ohne Nennung von Name und Funktion der Personen nach Absatz 1 und unter Vorbehal
 6
 
 Die Listenspitäler veröffentlichen den Vergütungsbericht als Anhang zur Bilanz und auf ihrer Website.
-Art. 51a * Löhne von Chefärztinnen und Chefärzten
+Art. 51a *
+Löhne von Chefärztinnen und Chefärzten
 1
 Die im Kanton Bern gelegenen Listenspitäler melden der zuständigen Stelle
 der Gesundheits-, Sozial- und Integrationsdirektion in anonymisierter Form die
@@ -746,8 +689,7 @@ die Lohnbandbreiten.
 
 812.11
 
-Art. 52
-Patientenmanagement und Sozialberatung *
+Art. 52 Patientenmanagement und Sozialberatung *
 1
 Die im Kanton Bern gelegenen Listenspitäler betreiben je ein Patientenmanagement und stellen für Patientinnen und Patienten sowie deren Angehörige die
 Sozialberatung sicher. *
@@ -755,13 +697,11 @@ Sozialberatung sicher. *
 
 Das Patientenmanagement und die Sozialberatung sorgen gemeinsam für die
 Vernetzung sozialer, pflegerischer und medizinischer Dienstleistungen innerhalb und ausserhalb des Spitals.
-Art. 53
-Spitalseelsorge
+Art. 53 Spitalseelsorge
 1
 Die im Kanton Bern gelegenen Listenspitäler stellen für die Patientinnen und
 Patienten sowie für deren Angehörige die Spitalseelsorge sicher.
-Art. 54
-Rechnungslegung
+Art. 54 Rechnungslegung
 1
 Die im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser erstellen ihre Jahresrechnung auf der Grundlage eines national oder international
 anerkannten Rechnungslegungsstandards.
@@ -773,8 +713,7 @@ genutzten Liegenschaften auch für diese Gesellschaft.
 3
 
 Der Regierungsrat bestimmt den anzuwendenden Rechnungslegungsstandard durch Verordnung.
-Art. 55
-Kostenrechnung
+Art. 55 Kostenrechnung
 1
 Die im Kanton Bern gelegenen Listenspitäler führen eine vollständige und
 zertifizierte Kostenrechnung.
@@ -782,7 +721,8 @@ zertifizierte Kostenrechnung.
 
 Der Regierungsrat bestimmt den anzuwendenden Kostenrechnungsstandard
 durch Verordnung.
-Art. 55a * Vertrauliche Geburt
+Art. 55a *
+Vertrauliche Geburt
 1
 Die im Kanton Bern gelegenen Listenspitäler mit einem Leistungsauftrag für
 Geburtshilfe ermöglichen den Patientinnen eine vertrauliche Geburt.
@@ -817,12 +757,8 @@ den Leistungsumfang der vertraulichen Geburt,
 die Höhe der Pauschale,
 die von der Pflicht zur vertraulichen Geburt ausgenommenen Listenspitäler.
 
-Art. 56 *
-
-…
-
-Art. 57
-Verwaltungssanktionen *
+Art. 56 * …
+Art. 57 Verwaltungssanktionen *
 1
 Verletzt ein Leistungserbringer teilweise oder vollständig eine Pflicht nach Artikel 49 bis 55a, verfügt die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ihm gegenüber für das betreffende Jahr eine Verwaltungssanktion in Form einer Busse bis zu 500’000 Franken. *
 2
@@ -853,9 +789,7 @@ Die pauschale Abgeltung der stationären Behandlung durch den Kanton richtet sic
 812.11
 
 2.6.2 Weitere Beiträge
-Art. 59
-
-Abgeltung ambulanter Spitalversorgungsleistungen
+Art. 59 Abgeltung ambulanter Spitalversorgungsleistungen
 1. Zweck
 1
 Zur Förderung der ambulanten Spitalversorgung kann die Gesundheits-,
@@ -864,24 +798,19 @@ ambulante Spitalversorgungsleistungen der im Kanton Bern gelegenen Listenspitäl
 2
 
 Die kantonale Abgeltung erfolgt zusätzlich zu derjenigen der Krankenversicherer.
-Art. 60
-2. Voraussetzungen
+Art. 60 2. Voraussetzungen
 1
 Die ambulanten Spitalversorgungsleistungen können zusätzlich abgegolten
 werden, wenn die Leistung auf der kantonalen Liste der ambulanten Spitalversorgungsleistungen nach Artikel 62 aufgeführt ist.
-Art. 61
-3. Pauschalen
+Art. 61 3. Pauschalen
 1
 Die ambulanten Spitalversorgungsleistungen werden aufgrund von Normwerten durch Pauschalen abgegolten.
-Art. 62
-4. Ausführungsbestimmungen
+Art. 62 4. Ausführungsbestimmungen
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion definiert gemeinsam mit
 den Listenspitälern und Geburtshäusern die Liste der ambulanten Spitalversorgungsleistungen. Der Regierungsrat erlässt die Bemessungsregeln für die
 Pauschalen durch Verordnung. *
-Art. 63
-
-Abgeltung der Leistungen der integrierten Versorgung
+Art. 63 Abgeltung der Leistungen der integrierten Versorgung
 1. Zweck
 1
 Zur Sicherstellung einer bedarfsgerechten und wirtschaftlichen Versorgung
@@ -889,8 +818,7 @@ kann die Gesundheits-, Sozial- und Integrationsdirektion im Rahmen der dafür
 bewilligten Ausgaben Leistungen der integrierten Versorgung der im Kanton
 Bern gelegenen Listenspitäler und Listengeburtshäuser über Leistungsverträge
 abgelten. *
-Art. 64
-2. Voraussetzungen
+Art. 64 2. Voraussetzungen
 1
 Leistungen der integrierten Versorgung können abgegolten werden, wenn sie
 der kantonalen Versorgungsplanung entsprechen und der Tarif nach KVG nicht
@@ -900,13 +828,11 @@ kostendeckend ist.
 
 18
 
-Art. 65
-3. Pauschalen
+Art. 65 3. Pauschalen
 1
 Die Leistungen der integrierten Versorgung werden aufgrund von Normwerten
 durch Pauschalen abgegolten.
-Art. 66
-Abgeltung zusätzlicher Leistungen
+Art. 66 Abgeltung zusätzlicher Leistungen
 1
 Zur Verbesserung der Versorgung kann die Gesundheits-, Sozial- und Integrationsdirektion im Rahmen der dafür bewilligten Ausgaben den im Kanton
 Bern gelegenen Listenspitälern und Listengeburtshäusern die Leistungen, die
@@ -915,14 +841,11 @@ nicht bereits nach Artikel 49 KVG finanziert sind, über Leistungsverträge abge
 
 Sie kann insbesondere die Leistungen der Schwangerschaftsberatungsstellen
 und der Informations- und Beratungsstellen für pränatale Untersuchungen abgelten.
-Art. 67
-
-Abgeltung von Vorhalteleistungen
+Art. 67 Abgeltung von Vorhalteleistungen
 1. Zweck
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion kann im Rahmen der dafür bewilligten Ausgaben versorgungsnotwendige Vorhalteleistungen von Listenspitälern und Listengeburtshäusern abgelten. *
-Art. 68
-2. Voraussetzungen
+Art. 68 2. Voraussetzungen
 1
 Vorhalteleistungen können abgegolten werden, wenn sie
 a
@@ -933,14 +856,11 @@ der Selbstzahler finanziert werden können und
 aufgrund der kantonalen Versorgungsplanung versorgungsnotwendig sind
 oder aufgrund von Verhältnissen, die sich seit der letzten Versorgungsplanung wesentlich verändert haben, versorgungsnotwendig geworden sind.
 
-Art. 69
-3. Pauschalen
+Art. 69 3. Pauschalen
 1
 Die Vorhalteleistungen werden aufgrund von Normwerten durch Pauschalen
 abgegolten.
-Art. 70
-
-Beiträge für Restrukturierungen
+Art. 70 Beiträge für Restrukturierungen
 1. Zweck
 1
 Zur Förderung von Restrukturierungen im Sinne der Versorgungsplanung
@@ -956,8 +876,7 @@ gelegenen Listenspitälern und Listengeburtshäusern im Rahmen der dafür bewill
 Beiträge können an den Umbau der Infrastruktur, an die Liquidationskosten,
 an Sozialplankosten, an Kosten von flankierenden Massnahmen zum Personalerhalt und an Kosten für den Anschub des umstrukturierten Betriebsteils
 gewährt werden.
-Art. 71
-2. Voraussetzungen
+Art. 71 2. Voraussetzungen
 1
 Beiträge können gewährt werden, wenn
 a
@@ -976,8 +895,7 @@ Beiträge Privater oder durch Eigenmittel gedeckt sind und
 die Finanzierung der Restrukturierung langfristig, mindestens aber für
 sechs Jahre, gesichert erscheint.
 
-Art. 72
-3. Beitragsart
+Art. 72 3. Beitragsart
 1
 Die Beiträge können gewährt werden als
 a
@@ -990,17 +908,14 @@ Abgeltungen.
 2
 Der Regierungsrat regelt die Verzinsung und die Rückerstattung der Darlehen
 durch Verordnung.
-Art. 73
-
-Bürgschaften und Darlehen zur Sicherstellung der Liquidität
+Art. 73 Bürgschaften und Darlehen zur Sicherstellung der Liquidität
 1. Zweck
 1
 Zur Sicherstellung der Liquidität der Listenspitäler und Listengeburtshäuser
 bei Investitionen kann die Gesundheits-, Sozial- und Integrationsdirektion im
 Rahmen der dafür bewilligten Ausgaben Bürgschaften nach Artikel 492 bis 512
 OR und verzinsliche Darlehen gewähren. *
-Art. 74
-2. Voraussetzungen
+Art. 74 2. Voraussetzungen
 1
 Bürgschaften und Darlehen können gewährt werden, wenn
 a
@@ -1019,21 +934,17 @@ d
 das Anlagevolumen mit den voraussichtlichen Erträgen finanziert werden
 kann.
 
-Art. 75
-3. Ergänzende Bestimmungen *
+Art. 75 3. Ergänzende Bestimmungen *
 1
 Der Regierungsrat regelt die Verzinsung und die Rückerstattung der Darlehen
 durch Verordnung.
-Art. 76
-
-Beiträge für Investitionen
+Art. 76 Beiträge für Investitionen
 1. Zweck
 1
 Zur Ermöglichung der für die Versorgung notwendigen Investitionen, deren
 Kosten durch die pauschale Abgeltung nach Artikel 49a KVG nicht gedeckt
 sind, kann die Gesundheits-, Sozial- und Integrationsdirektion den Listenspitälern und Listengeburtshäusern im Rahmen der dafür bewilligten Ausgaben Beiträge gewähren. *
-Art. 77
-2. Voraussetzungen
+Art. 77 2. Voraussetzungen
 1
 Beiträge können gewährt werden, wenn
 a
@@ -1048,9 +959,7 @@ das Konzept für die Investition vorliegt,
 die Investitionskosten nicht durch Versicherungsleistungen, durch Beiträge Privater oder durch Eigenmittel gedeckt sind und
 die Investition nicht mit Darlehen oder Bürgschaften nach Artikel 73 ermöglicht werden kann.
 
-Art. 78
-
-Rückerstattungspflicht
+Art. 78 Rückerstattungspflicht
 1. Voraussetzungen
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion fordert den Beitrag für Restrukturierungen nach Artikel 70 und den Beitrag für Investitionen nach Artikel 76 zurück, wenn die Beitragsempfängerin oder der Beitragsempfänger *
@@ -1067,14 +976,12 @@ f * von der Spital- oder Geburtshausliste gestrichen wird.
 
 812.11
 
-Art. 79
-2. Bemessung
+Art. 79 2. Bemessung
 1
 Bei Zweckentfremdung, Veräusserung oder Streichung von der Spital- oder
 Geburtshausliste bemisst sich die Rückforderung nach dem Lebenszyklus der
 Infrastruktur. *
-Art. 80
-3. Härtefälle
+Art. 80 3. Härtefälle
 1
 In Härtefällen kann ganz oder teilweise auf eine Rückerstattung verzichtet
 werden.
@@ -1093,8 +1000,7 @@ Dritten erfüllen.
 3 Rettungswesen
 3.1 Leistungserbringer
 3.1.1 Sanitätsnotrufzentrale
-Art. 82
-Aufgaben
+Art. 82 Aufgaben
 1
 Die Sanitätsnotrufzentrale leitet und koordiniert die sanitätsdienstlichen Rettungseinsätze im ganzen Kantonsgebiet.
 2
@@ -1106,8 +1012,7 @@ Sie ist im Rahmen der Einsatzplanung und -leitung gegenüber sämtlichen Erbring
 4
 
 Sie betreibt eine für den ganzen Kanton gültige einheitliche sanitätsdienstliche Telefonnotrufnummer.
-Art. 83
-Organisation
+Art. 83 Organisation
 1
 Der Kanton betreibt die Sanitätsnotrufzentrale.
 
@@ -1125,16 +1030,14 @@ Sie kann durch Leistungsverträge Dritte mit dem Betrieb der Sanitätsnotrufzent
 mit Rettungsleistungen verbessert.
 
 3.1.2 Regionale Rettungsdienste
-Art. 84
-Aufgaben
+Art. 84 Aufgaben
 1
 Die regionalen Rettungsdienste stellen die Versorgung der Bevölkerung mit
 Rettungsleistungen sicher.
 2
 
 Sie betreiben innerhalb ihres Einsatzgebiets einen Stützpunkt und nach Bedarf zusätzliche Ambulanzstandorte.
-Art. 85
-Organisation
+Art. 85 Organisation
 1
 Die Versorgung mit Rettungsleistungen kann sichergestellt werden durch
 a
@@ -1147,8 +1050,7 @@ andere Gemeinwesen.
 2
 Die regionalen Rettungsdienste sind betrieblich eigenständig und führen eine
 eigene Rechnung.
-Art. 86
-Beteiligung des Kantons
+Art. 86 Beteiligung des Kantons
 1
 Das für die Bewilligung der Ausgabe zuständige Organ des Kantons beschliesst über eine Beteiligung an regionalen Rettungsdiensten, soweit dies im
 Rahmen der Versorgungsplanung für eine ausreichende Versorgung mit Rettungsleistungen erforderlich ist. *
@@ -1173,9 +1075,7 @@ spezialisierten Rettungsdiensten für die Rettung zu Wasser und durch die
 Luft. *
 
 3.1.4 … *
-Art. 88 *
-
-…
+Art. 88 * …
 
 3.2 Mittelbewirtschaftung
 Art. 89
@@ -1188,17 +1088,14 @@ Er kann diese Befugnis durch Verordnung an die Gesundheits-, Sozial- und
 Integrationsdirektion übertragen. *
 
 3.3 Pflichten
-Art. 90
-Einsatzbereitschaft *
+Art. 90 Einsatzbereitschaft *
 1
 Die Leistungserbringer gewährleisten im Rahmen der bestellten Leistungen
 eine entsprechende Einsatzbereitschaft. *
-Art. 91
-Technischer Standard der Sanitätsnotrufzentrale
+Art. 91 Technischer Standard der Sanitätsnotrufzentrale
 1
 Die Sanitätsnotrufzentrale hält den von der Kantonspolizei festgelegten technischen Standard für den Betrieb der Zentrale ein.
-Art. 92
-Rettungspflicht *
+Art. 92 Rettungspflicht *
 1
 Die regionalen Rettungsdienste sowie die Leistungserbringer nach Artikel 87
 sind verpflichtet, Rettungsleistungen zu erbringen. Diese Pflicht ist diskriminierungsfrei zu erfüllen. Sie besteht insbesondere unabhängig von Alter, Geschlecht, Herkunft oder Versicherungsstatus der Patientinnen und Patienten. *
@@ -1207,22 +1104,18 @@ sind verpflichtet, Rettungsleistungen zu erbringen. Diese Pflicht ist diskrimini
 
 24
 
-Art. 93
-Weisungen der Sanitätsnotrufzentrale
+Art. 93 Weisungen der Sanitätsnotrufzentrale
 1
 Die regionalen Rettungsdienste und die weiteren Leistungserbringer nach Artikel 87 sind an die Weisungen der Sanitätsnotrufzentrale gebunden und stellen
 dieser alle für die Einsatzplanung und Einsatzführung erforderlichen Informationen zur Verfügung.
-Art. 94
-Koordination mit Spitälern
+Art. 94 Koordination mit Spitälern
 1
 Die regionalen Rettungsdienste koordinieren ihre Tätigkeit mit einem oder
 mehreren Erbringern von Leistungen der Akutversorgung, welche die Voraussetzungen zur notfallmässigen Aufnahme von Patientinnen und Patienten erfüllen. *
-Art. 95
-Weitere Pflichten
+Art. 95 Weitere Pflichten
 1
 Artikel 50 ist für sämtliche Leistungserbringer sinngemäss anwendbar. *
-Art. 96
-Verwaltungssanktionen *
+Art. 96 Verwaltungssanktionen *
 1
 Verletzt ein Leistungserbringer teilweise oder vollständig eine Pflicht nach Artikel 50 oder 92, verfügt die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ihm gegenüber für das betreffende Jahr eine Verwaltungssanktion in Form einer Busse bis zu 100’000 Franken. *
 2
@@ -1243,8 +1136,7 @@ der Sanktionsverfügung. *
 …*
 
 3.4 Leistungsverträge
-Art. 97
-Abschluss
+Art. 97 Abschluss
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 schliesst mit den Leistungserbringern des Rettungswesens Leistungsverträge
@@ -1254,12 +1146,10 @@ ab. *
 
 812.11
 
-Art. 98
-Inhalt
+Art. 98 Inhalt
 1
 Zusätzlich zu den Inhalten nach Artikel 9 Absatz 1 legen die Leistungsverträge die versorgungsnotwendigen Ambulanzstandorte fest, die der Leistungserbringer innerhalb seines Einsatzgebiets betreibt.
-Art. 99
-Verträge mit Dritten
+Art. 99 Verträge mit Dritten
 1
 Die regionalen Rettungsdienste können zur Erbringung der mit dem Kanton
 vereinbarten Leistungen Verträge mit folgenden Dritten abschliessen:
@@ -1274,8 +1164,7 @@ Die Verträge mit Dritten sind schriftlich abzuschliessen und der zuständigen
 Stelle der Gesundheits-, Sozial- und Integrationsdirektion zur Kenntnis zu bringen. *
 
 3.5 Finanzierung
-Art. 100
-Beiträge an die Leistungserbringer
+Art. 100 Beiträge an die Leistungserbringer
 1
 Der Kanton gewährt durch Leistungsverträge Beiträge an die Sanitätsnotrufzentrale und an die Rettungsdienste.
 2
@@ -1319,13 +1208,11 @@ a * regelt die Einzelheiten zum genormten Betriebsaufwand und zur Berechnung der
 b * kann die Gesundheits-, Sozial- und Integrationsdirektion ermächtigen, den
 Betrag des genormten Betriebsaufwands in Abhängigkeit von den Kosten
 der Rettungsdienste neu festzulegen.
-Art. 101
-Bauten und Einrichtungen des Kantons
+Art. 101 Bauten und Einrichtungen des Kantons
 1
 Der Kanton kann den Leistungserbringern in seinem Eigentum stehende Bauten und Einrichtungen zur Verfügung stellen, wenn dies aus wirtschaftlichen
 Gründen angezeigt ist.
-Art. 102
-Anwendbare Bestimmungen
+Art. 102 Anwendbare Bestimmungen
 1
 Die Artikel 70 bis 72 sowie 76 bis 80 sind auf die Erbringer von Rettungsleistungen sinngemäss anwendbar.
 
@@ -1345,32 +1232,86 @@ weiteren geeigneten Organisationen abschliessen.
 Der Regierungsrat bezeichnet die nichtuniversitären Gesundheitsberufe durch
 Verordnung.
 
+4.2 Ärztliche und pharmazeutische Weiterbildung
+Art. 104 Pflicht
+1
+Die in der Spitalversorgung tätigen Leistungserbringer beteiligen sich an der
+durch das Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)6) anerkannten ärztlichen und pharmazeutischen Weiterbildung, wenn sie solches Personal beschäftigen. *
+6)
+
+SR 811.11
+
 27
 
 812.11
 
-4.2 Ärztliche und pharmazeutische Weiterbildung
-Art. 104
-Pflicht
+Art. 105 Weiterbildungsleistung *
 1
-Die in der Spitalversorgung tätigen Leistungserbringer beteiligen sich an der
-durch das Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)1) anerkannten ärztlichen und pharmazeutischen Weiterbildung, wenn sie solches Personal beschäftigen und die
-nach MedBG zuständige Organisation sie als Weiterbildungsstätte anerkannt
-hat.
-Art. 105
-Abgeltung
-1
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
-kann Leistungsverträge mit Leistungserbringern abschliessen, die durch das
-MedBG anerkannte ärztliche oder pharmazeutische Weiterbildungen durchführen. *
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion legt
+gegenüber jedem Leistungserbringer die in einem Rechnungsjahr zu erbringende Weiterbildungsleistung in Form eines Weiterbildungsquotienten fest. *
 2
 
-Der Regierungsrat regelt die Einzelheiten zur Höhe der Abgeltung durch Verordnung. Er legt Pauschalen fest und berücksichtigt insbesondere die Arbeitsleistung, welche die in Weiterbildung stehenden Personen erbringen.
+Für die Versorgungsbereiche Akutsomatik, Psychiatrie und Rehabilitation sowie für das Universitätsspital werden je separate Weiterbildungsquotienten
+festgelegt. *
+3
+
+Der für einen Versorgungsbereich massgebende Weiterbildungsquotient bestimmt sich aus den Gesamteinnahmen aller Leistungserbringer aus der obligatorischen Krankenpflegeversicherung des Vorjahres geteilt durch die Summe
+der in diesem Jahr effektiv erbrachten Weiterbildungsleistung in Vollzeitäquivalenten. *
+4
+
+Die in einem Rechnungsjahr in Vollzeitäquivalenten zu erbringende Weiterbildungsleistung wird gestützt auf den Weiterbildungsquotienten des Vorvorjahres
+im jeweiligen Versorgungsbereich festgelegt. *
+Art. 105a *
+Abgeltung
+1
+Der Leistungserbringer meldet der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion am Ende des Rechnungsjahres die in diesem
+Jahr effektiv erbrachte Weiterbildungsleistung in Vollzeitäquivalenten.
+2
+
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entrichtet dem Leistungserbringer eine Abgeltung für die im Rechnungsjahr erbrachte Weiterbildungsleistung.
+3
+
+Die Abgeltung erfolgt in Form einer Pauschale pro Jahr und Vollzeitäquivalent, die vom Regierungsrat durch Verordnung festgelegt wird. Er berücksichtigt dabei insbesondere die ärztlichen Fachrichtungen, bei denen eine Unterversorgung besteht.
+Art. 105b *
+Ausgleichszahlung
+1
+Der Leistungserbringer hat eine Ausgleichszahlung zu leisten, sofern
+a
+b
+
+er die aufgrund des Weiterbildungsquotienten im Rechnungsjahr zu erbringende Weiterbildungsleistung nicht vorweisen kann und
+der vom Regierungsrat durch Verordnung festgelegte Toleranzwert überschritten wird.
+
+812.11
+
+28
+
+2
+
+Die Höhe der Ausgleichszahlung entspricht der Differenz zwischen der potenziellen Abgeltung für die aufgrund des Weiterbildungsquotienten zu erbringende Weiterbildungsleistung und der effektiven Abgeltung für die im Rechnungsjahr erbrachte Weiterbildungsleistung.
+3
+
+Spezifische Bildungsangebote eines Leistungserbringers können bei der
+Festsetzung der Ausgleichszahlung angerechnet werden.
+4
+
+a
+b
+
+Die Ausgleichszahlungen sind zweckgebunden zu verwenden für
+die Förderung ärztlicher Fachrichtungen, in denen eine Unterversorgung
+droht oder besteht,
+den Ausgleich regionaler Unterschiede.
+
+Art. 105c *
+Delegation
+1
+Der Regierungsrat kann seine Regelungskompetenzen im Bereich der ärztlichen und pharmazeutischen Weiterbildung durch Verordnung an die Gesundheits-, Sozial- und Integrationsdirektion übertragen.
 
 4.3 Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen
 4.3.1 Praktische Aus- und Weiterbildung durch die Leistungserbringer
-Art. 106
-Pflicht
+Art. 106 Pflicht
 1
 Die Leistungserbringer beteiligen sich an der praktischen Aus- und Weiterbildung in den vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen, indem sie ihre Aus- und Weiterbildungsplätze für im Kanton Bern gelegene schulische Bildungsanbieter bereitstellen. *
 2
@@ -1378,8 +1319,7 @@ Die Leistungserbringer beteiligen sich an der praktischen Aus- und Weiterbildung
 Wenn im Kanton Bern Anbieter für einzelne Berufe fehlen oder nicht in der
 entsprechenden Amtssprache vorhanden sind, können die Leistungserbringer
 Plätze für ausserhalb des Kantons Bern gelegene Anbieter bereitstellen. *
-Art. 107
-Ausbildungskonzept
+Art. 107 Ausbildungskonzept
 1
 Jeder Leistungserbringer erstellt ein Ausbildungskonzept.
 2
@@ -1387,16 +1327,12 @@ Jeder Leistungserbringer erstellt ein Ausbildungskonzept.
 Das Ausbildungskonzept beschreibt die betrieblichen Voraussetzungen sowie
 die Ziele und Schwerpunkte der praktischen Aus- und Weiterbildung in den
 vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen. *
-1)
 
-SR 811.11
+29
 
 812.11
 
-28
-
-Art. 108
-Aus- und Weiterbildungsleistung
+Art. 108 Aus- und Weiterbildungsleistung
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion legt
 gegenüber jedem Leistungserbringer die in einem Rechnungsjahr zu erbringende Aus- und Weiterbildungsleistung fest. Sie stützt sich dabei auf die kantonale Versorgungsplanung und die kantonalen Vorgaben über das Ausbildungspotenzial. *
@@ -1418,8 +1354,7 @@ Betrieb erbringen oder einen im Kanton Bern gelegenen Leistungserbringer damit b
 
 Der Regierungsrat regelt die Gewichtung für jede Aus- und Weiterbildung
 durch Verordnung und macht Vorgaben zum Ausbildungspotenzial der Leistungserbringer. *
-Art. 109
-Abgeltung
+Art. 109 Abgeltung
 1
 Der Leistungserbringer meldet der zuständigen Stelle der Gesundheits- und
 Fürsorgedirektion am Ende des Rechnungsjahres für jeden nichtuniversitären
@@ -1440,12 +1375,11 @@ ausrichten. *
 Der Regierungsrat regelt die Einzelheiten zur Entrichtung der Abgeltung
 durch Verordnung.
 
-29
-
 812.11
 
-Art. 110
-Ausgleichszahlung
+30
+
+Art. 110 Ausgleichszahlung
 1
 Liegt die erbrachte Aus- und Weiterbildungsleistung des Leistungserbringers
 unter der festgelegten Aus- und Weiterbildungsleistung, hat der Leistungserbringer eine Ausgleichszahlung zu leisten.
@@ -1465,15 +1399,13 @@ kein Verschulden trifft. *
 5
 
 Der Regierungsrat regelt die Einzelheiten zur Ausgleichszahlung und insbesondere die Höhe des Toleranzwerts durch Verordnung. *
-Art. 111
-Delegation
+Art. 111 Delegation
 1
 Der Regierungsrat kann seine Regelungskompetenzen im Bereich der nichtuniversitären Aus- und Weiterbildung durch Verordnung an die Gesundheitsund Fürsorgedirektion übertragen. *
 
 4.3.2 Theoretische Aus- und Weiterbildung des Personals der
 Leistungserbringer
-Art. 112
-Zweck
+Art. 112 Zweck
 1
 Zur Sicherung des beruflichen Nachwuchses in den nichtuniversitären Gesundheitsberufen kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion den im Kanton Bern gelegenen Leistungserbringern Beiträge für die theoretische Aus- und Weiterbildung ihres Personals gewähren. *
 2
@@ -1482,25 +1414,22 @@ Die Gesundheits- und Fürsorgedirektion erstattet dem Regierungsrat jährlich
 Bericht. Sie gibt darin insbesondere Auskunft über die Höhe der gewährten
 Beiträge. *
 
+31
+
 812.11
 
-30
-
-Art. 113
-Voraussetzungen
+Art. 113 Voraussetzungen
 1
 Beiträge können für eine Aus- oder Weiterbildung von Personal des Leistungserbringers gewährt werden, wenn es sich um einen vom Regierungsrat
 bezeichneten nichtuniversitären Gesundheitsberuf mit einem in der kantonalen
 Versorgungsplanung ausgewiesenen Bedarf handelt. *
-Art. 114
-Höhe der Beiträge
+Art. 114 Höhe der Beiträge
 1
 Die Beiträge decken die Kosten, welche die Institutionen, welche die Aus- und
 Weiterbildung durchführen, dem Leistungserbringer oder der beim Leistungserbringer angestellten Person in Rechnung stellen. *
 
 5. Modellversuche und medizinische Innovation
-Art. 115
-Modellversuche
+Art. 115 Modellversuche
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion kann Modellversuche
 durchführen oder im Rahmen der dafür bewilligten Ausgaben mit Beiträgen fördern, um neue oder veränderte Methoden, Konzepte, Regelungen, Formen
@@ -1510,9 +1439,9 @@ a
 in der Spitalversorgung, dem Rettungswesen oder in der Aus- und Weiterbildung sowie in deren Kooperationsfeldern,
 b * in den Kooperationsfeldern des Geltungsbereichs dieses Gesetzes sowie
 in den Geltungsbereichen des Gesundheitsgesetzes vom 2. Dezember
-1984 (GesG)1) und des Gesetzes vom 11. Juni 2001 über die öffentliche
-Sozialhilfe (Sozialhilfegesetz, SHG)2) sowie des Gesetzes vom 9. März
-2021 über die sozialen Leistungsangebote (SLG) 3), soweit diese Modellversuche vor- und nachgelagerte Versorgungsbereiche betreffen.
+1984 (GesG)7) und des Gesetzes vom 11. Juni 2001 über die öffentliche
+Sozialhilfe (Sozialhilfegesetz, SHG)8) sowie des Gesetzes vom 9. März
+2021 über die sozialen Leistungsangebote (SLG)9), soweit diese Modellversuche vor- und nachgelagerte Versorgungsbereiche betreffen.
 2
 Für die Modellversuche gelten folgende Grundsätze:
 a
@@ -1526,17 +1455,17 @@ Sie sind durch ein Controlling zu begleiten und müssen evaluiert werden.
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion regelt die Modellversuche in Leistungsverträgen mit den Leistungserbringern
 oder mit anderen geeigneten Organisationen. *
 
-1)
-2)
-3)
+7)
+8)
+9)
 
 BSG 811.01
 BSG 860.1
 BSG 860.2
 
-31
-
 812.11
+
+32
 
 4
 
@@ -1549,9 +1478,8 @@ Der Grosse Rat wird in der Versorgungsplanung oder im besonderen Bericht
 6
 
 Der Regierungsrat kann zur Durchführung von Modellversuchen Versuchsverordnungen erlassen, die von diesem Gesetz abweichen. Artikel 44 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
-Verwaltung (Organisationsgesetz, OrG)1) ist anwendbar.
-Art. 116
-Beiträge für medizinische Innovationen
+Verwaltung (Organisationsgesetz, OrG)10) ist anwendbar.
+Art. 116 Beiträge für medizinische Innovationen
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 kann den Universitätsspitälern und anderen Listenspitälern im Rahmen der dafür bewilligten Ausgaben Beiträge zur Förderung einzelner medizinischer Innovationen gewähren. *
@@ -1572,33 +1500,30 @@ Krankenpflegeversicherung mit einem öffentlich-rechtlichen Vertrag. *
 
 Ansprüche aus diesem öffentlich-rechtlichen Vertrag sind durch Klage beim
 Regionalgericht geltend zu machen. Das Verfahren richtet sich nach der
-Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)2). *
+Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)11). *
 
-1)
-2)
+10)
+11)
 
 BSG 152.01
 SR 272
 
+33
+
 812.11
 
-32
-
 7 Aufsicht und Betriebsbewilligung
-Art. 118
-Aufsicht
+Art. 118 Aufsicht
 1
 Wer Leistungen nach diesem Gesetz erbringt, ist der kantonalen Aufsicht unterstellt.
 2
 
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre Tätigkeit erfüllen. *
-Art. 119
-Betriebsbewilligung
+Art. 119 Betriebsbewilligung
 1
 Wer Leistungen nach diesem Gesetz erbringt, bedarf einer Betriebsbewilligung.
-Art. 120
-Spitäler und Geburtshäuser
+Art. 120 Spitäler und Geburtshäuser
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erteilt die Betriebsbewilligung für Spitäler und Geburtshäuser, wenn der Leistungserbringer *
 a
@@ -1618,8 +1543,7 @@ ein geeignetes Qualitätssicherungssystem betreibt,
 über ein sachgerechtes Notfallkonzept verfügt und
 den Nachweis einer genügenden Betriebshaftpflichtversicherung erbringt.
 
-Art. 121
-Rettungsdienste
+Art. 121 Rettungsdienste
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erteilt die Betriebsbewilligung für Rettungsdienste, wenn der Leistungserbringer *
 a
@@ -1637,24 +1561,23 @@ an der Sanitätsnotrufzentrale angeschlossen ist,
 sein Angebot in einem Betriebskonzept umschreibt,
 ein geeignetes Qualitätssicherungssystem betreibt und
 
-33
-
 812.11
+
+34
 
 g
 
 den Nachweis einer genügenden Betriebshaftpflichtversicherung erbringt.
 Ist der Leistungserbringer bereits Inhaber einer Betriebsbewilligung eines
 anderen Kantons, wird die Bewilligung nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz,
-BGBM)1) anerkannt.
+BGBM)12) anerkannt.
 2
 
-Art. 121a * Nähere Bestimmungen
+Art. 121a *
+Nähere Bestimmungen
 1
 Der Regierungsrat
 a
-b
-c
 
 regelt die Einzelheiten zu den Bewilligungsvoraussetzungen nach Artikel
 120 und 121 durch Verordnung,
@@ -1663,12 +1586,13 @@ kann die Gesundheits-, Sozial- und Integrationsdirektion ermächtigen, die
 nach Buchstabe b zu verwendenden Messsysteme oder -programme zu
 bestimmen.
 
-Art. 122
-Einschränkung der Betriebsbewilligung
+b
+c
+
+Art. 122 Einschränkung der Betriebsbewilligung
 1
 Die Betriebsbewilligung kann teilweise, befristet oder unter Bedingungen erteilt oder mit Auflagen verbunden werden.
-Art. 123
-Entzug und Erlöschen der Betriebsbewilligung
+Art. 123 Entzug und Erlöschen der Betriebsbewilligung
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entzieht eine Betriebsbewilligung, wenn ihre Voraussetzungen nicht mehr erfüllt
 sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie zu
@@ -1677,9 +1601,7 @@ verweigern gewesen wäre. *
 
 Die Betriebsbewilligung erlischt mit der Aufgabe der Tätigkeit.
 
-Art. 124
-
-Massnahmen gegen Inhaberinnen oder Inhaber einer Betriebsbewilligung
+Art. 124 Massnahmen gegen Inhaberinnen oder Inhaber einer Betriebsbewilligung
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 kann bei Verletzung betrieblicher Pflichten, Missachtung von Bedingungen
@@ -1687,15 +1609,15 @@ oder Auflagen oder Verstoss gegen die Vorschriften der Spitalversorgungsgesetzge
 anordnen: *
 a
 b
-1)
+12)
 
 eine Verwarnung,
 eine Busse bis zu 200'000 Franken,
 SR 943.02
 
-812.11
+35
 
-34
+812.11
 
 c
 
@@ -1703,14 +1625,12 @@ den Entzug der Bewilligung.
 Die Bewilligung kann ganz oder teilweise, auf bestimmte oder auf unbestimmte Zeit entzogen oder in eine befristete Bewilligung umgewandelt werden.
 2
 
-Art. 125
-Aufsicht durch Dritte
+Art. 125 Aufsicht durch Dritte
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
 kann Dritte beauftragen, bei den Leistungserbringern Kontrollen im Rahmen
 der Aufsicht durchzuführen und ihr Bericht zu erstatten. *
-Art. 126
-Verjährung
+Art. 126 Verjährung
 1
 Die administrative Verfolgung verjährt mit Ablauf von zwei Jahren, nachdem
 die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion vom
@@ -1725,9 +1645,7 @@ Die administrative Verfolgung verjährt in jedem Fall mit Ablauf von zehn
 Jahren nach dem zu beanstandenden Vorfall.
 
 8 Datenlieferung, Datenveröffentlichung und Datenschutz
-Art. 127
-
-Datenlieferung
+Art. 127 Datenlieferung
 1. Pflicht
 1
 Die Erbringer von Spital- und Rettungsleistungen liefern der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion innert angesetzter Frist
@@ -1747,14 +1665,14 @@ die Prüfung der Erreichung von Zielen und Wirkungen der Leistungsverträge nach
 f
 die Prüfung der Abgeltung in den Leistungsverträgen nach Artikel 8,
 g * die Prüfung des Vergütungsanteils des Kantons nach KVG und nach dem
-Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) 1),
-1)
+Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)13),
+13)
 
 SR 831.20
 
-35
-
 812.11
+
+36
 
 h
 
@@ -1766,8 +1684,7 @@ als die Leistungserbringer ausgeschlossen sind. *
 3
 
 Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann die Gesundheits-, Sozial- und Integrationsdirektion ermächtigen, die Art und den Umfang der Daten sowie den Zeitpunkt der Datenlieferung näher zu regeln. *
-Art. 128
-2. Verwaltungssanktionen *
+Art. 128 2. Verwaltungssanktionen *
 1
 Liefert ein Leistungserbringer die Daten nicht oder nicht nach den Vorgaben
 des Regierungsrates, verfügt die zuständige Stelle der Gesundheits-, Sozialund Integrationsdirektion ihm gegenüber für das betreffende Jahr eine Verwaltungssanktion in Form einer Busse bis zu 500’000 Franken. *
@@ -1794,8 +1711,7 @@ der Sanktionsverfügung. *
 Die allfällige Verwaltungssanktion gegenüber einem Leistungserbringer fasst
 alle innerhalb eines Jahres erfolgten Verletzungen in einer Verfügung pro Jahr
 zusammen. *
-Art. 129
-Datenveröffentlichung
+Art. 129 Datenveröffentlichung
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion ist berechtigt, die nach
 Bundesvorgaben bei den Leistungserbringern erhobenen betriebsbezogenen
@@ -1808,9 +1724,9 @@ a
 
 die Ergebnisse aus der vergleichenden Überprüfung der Qualität der Leistungserbringer,
 
-812.11
+37
 
-36
+812.11
 
 b
 
@@ -1820,18 +1736,16 @@ c
 den Zustand und die Refinanzierbarkeit der Infrastrukturen der Listenspitäler und Listengeburtshäuser.
 3
 Als allgemein zugängliches Medium gilt insbesondere das Internet.
-Art. 130
-Datenschutz
+Art. 130 Datenschutz
 1
 Die Bestimmungen des Datenschutzgesetzes vom 19. Februar 1986
-(KDSG)1) sind anwendbar auf *
+(KDSG)14) sind anwendbar auf *
 a * die Kommissionen nach Artikel 4,
 b * die Ombudsstelle nach Artikel 5,
 c * die Leistungserbringer, soweit ihnen kantonale Aufgaben übertragen sind.
 
 9 Mitwirkungs- und Meldepflichten
-Art. 131
-Mitwirkungspflichten
+Art. 131 Mitwirkungspflichten
 1
 Die Leistungserbringer erteilen der zuständigen Stelle der Gesundheits-,
 Sozial- und Integrationsdirektion oder der von ihr beauftragten Person unentgeltlich Auskünfte, gewähren ihr unentgeltlich Einsicht in Akten, verschaffen ihr
@@ -1842,15 +1756,14 @@ Kantons erforderlich ist. *
 Ihre Organe und Hilfspersonen können sich gegenüber der zuständigen Stelle
 der Gesundheits-, Sozial- und Integrationsdirektion oder der von ihr beauftragten Person nicht auf gesetzliche oder vertragliche Geheimhaltungspflichten
 berufen. *
-Art. 132
-Meldepflichten
+Art. 132 Meldepflichten
 1
 Die Inhaberinnen und Inhaber von Betriebsbewilligungen des Kantons Bern
 melden der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion *
 a
 b
 
-1)
+14)
 
 wesentliche Änderungen des Betriebskonzepts, des Notfallkonzepts oder
 der pharmazeutischen Versorgung, bevor sie die Änderungen umsetzen.
@@ -1859,9 +1772,9 @@ unverzüglich andere wesentliche Änderungen, welche die Erfüllung von
 
 BSG 152.04
 
-37
-
 812.11
+
+38
 
 2
 
@@ -1873,23 +1786,19 @@ Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
 Gesundheits-, Sozial- und Integrationsdirektion unverzüglich Vorfälle, bei denen betriebliche Pflichten verletzt worden sein könnten. *
 
 10 Strafbestimmungen
-Art. 133
-Unwahre Angaben
+Art. 133 Unwahre Angaben
 1
 Wer in der Absicht, eine Betriebsbewilligung zu erwirken oder ihre Einschränkung oder ihren Entzug zu verhindern, wissentlich unwahre Angaben über wesentliche Tatsachen macht oder solche Tatsachen verheimlicht, wird mit Busse
 bis 100'000 Franken bestraft.
-Art. 134
-Handeln als Leistungserbringer ohne Bewilligung
+Art. 134 Handeln als Leistungserbringer ohne Bewilligung
 1
 Handelt ein Leistungserbringer ohne Betriebsbewilligung der zuständigen Behörde, aufgrund einer unrechtmässig erwirkten Bewilligung oder in Überschreitung der ihm erteilten Bewilligung, werden die verantwortlichen Personen mit
 Busse bis 100'000 Franken bestraft.
-Art. 135
-Verletzung anderer Pflichten aus diesem Gesetz
+Art. 135 Verletzung anderer Pflichten aus diesem Gesetz
 1
 Verletzt ein Leistungserbringer andere ihm in diesem Gesetz auferlegte
 Pflichten, werden die verantwortlichen Personen mit Busse bis zu 60'000 Franken und im Wiederholungsfall mit Busse bis zu 100'000 Franken bestraft.
-Art. 136
-Widerhandlung in Betrieben
+Art. 136 Widerhandlung in Betrieben
 1
 Ist die strafbare Handlung im Betrieb einer juristischen Person oder einer
 Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch für Bussen, Gebühren und Kosten.
@@ -1902,14 +1811,14 @@ Art. 137
 1
 Gegen Verfügungen aufgrund dieses Gesetzes kann Beschwerde nach den
 Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG)1) geführt werden.
-1)
+(VRPG)15) geführt werden.
+15)
 
 BSG 155.21
 
-812.11
+39
 
-38
+812.11
 
 2
 
@@ -1959,27 +1868,24 @@ Die Befugnis zur Bewilligung anderer Ausgaben richtet sich nach der
 Kantonsverfassung und der Gesetzgebung über die Steuerung von Finanzen
 und Leistungen.
 
-39
-
 812.11
+
+40
 
 14 Übergangsbestimmungen
 14.1 Übergang der Bezirks- und Regionalspitäler in die neuen
 Trägerschaften
-Art. 140
-Verteilung der Pauschalabgeltung unter den Gemeinden
+Art. 140 Verteilung der Pauschalabgeltung unter den Gemeinden
 1
-Die auf eine Spitalträgerschaft nach Artikel 29 des Gesetzes vom 2. Dezember 1973 über Spitäler und Schulen für Spitalberufe (Spitalgesetz, SpG) 1) entfallende Pauschalabgeltung des Kantons wird unter den beteiligten Gemeinden
+Die auf eine Spitalträgerschaft nach Artikel 29 des Gesetzes vom 2. Dezember 1973 über Spitäler und Schulen für Spitalberufe (Spitalgesetz, SpG) 16) entfallende Pauschalabgeltung des Kantons wird unter den beteiligten Gemeinden
 entsprechend den Regelungen verteilt, die sie für die Bezahlung der Gemeindebeiträge getroffen haben.
 2
 
 Vorbehalten bleiben besondere Regelungen der Spitalträgerschaften.
 
-Art. 141
-Schiedskommission
+Art. 141 Schiedskommission
 1
-Für die Überführung der bisherigen Bezirks- und Regionalspitäler besteht
-eine fünfköpfige Schiedskommission.
+Für die Überführung der bisherigen Bezirks- und Regionalspitäler besteht eine fünfköpfige Schiedskommission.
 2
 
 Das Verwaltungsgericht bestimmt die Präsidentin oder den Präsidenten sowie
@@ -1993,23 +1899,21 @@ hin die Verteilung des auf eine Spitalträgerschaft nach Artikel 29 SpG entfalle
 Der Regierungsrat hebt die Schiedskommission auf, sobald alle Verjährungsfristen im Zusammenhang mit der Verteilung der Pauschalabgeltung des
 Kantons ungenutzt abgelaufen oder entsprechende Verfahren abgeschlossen
 sind.
-Art. 142
-Gewinnbeteiligung
+Art. 142 Gewinnbeteiligung
 1
 Veräussert ein RSZ bis am 31. Dezember 2015 Objekte, die von den Spitalträgerschaften nach Artikel 29 und 30a SpG übernommen worden sind, so sind
 die früheren Eigentümerinnen und Eigentümer oder an deren Stelle die an der
 entsprechenden früheren Spitalträgerschaft beteiligten Gemeinden anteilmässig an einem allfälligen Gewinn zu beteiligen.
 
-1)
+16)
 
 http://www.lexfind.ch/dtah/23464/2/
 
+41
+
 812.11
 
-40
-
-Art. 143
-Baurechte
+Art. 143 Baurechte
 1
 Baurechte, die einem RSZ im Rahmen des Übergangs der Bezirks- und Regionalspitäler an die neuen Trägerschaften eingeräumt worden sind, dauern
 100 Jahre und sind zinslos.
@@ -2019,9 +1923,7 @@ Der vorzeitige Heimfall findet statt, wenn der Boden nicht mehr für die Spitalv
 3
 
 Im Fall des vorzeitigen Heimfalls wird die Höhe der Abgeltung für Bauten, Anlagen und Einrichtungen durch die Gültschätzungskommission festgelegt.
-Art. 144
-
-Rückerwerbsrecht
+Art. 144 Rückerwerbsrecht
 1. Grundsatz
 1
 Wenn der Boden innerhalb von 50 Jahren seit der Übertragung an die neuen
@@ -2036,8 +1938,7 @@ Der Boden wird unentgeltlich zurückübertragen.
 
 Bauten, Anlagen und Einrichtungen sind der neuen Trägerschaft abzugelten.
 Die Höhe der Abgeltung wird von der Gültschätzungskommission festgelegt.
-Art. 145
-2. Art der Ausübung
+Art. 145 2. Art der Ausübung
 1
 Über die Ausübung des Rückerwerbsrechts entscheiden die ehemaligen
 Spitalträgerschaften nach Artikel 29 SpG und die Gemeinden, die dem Kanton
@@ -2052,23 +1953,21 @@ so entscheiden die ehemals an der Spitalträgerschaft beteiligten Gemeinden
 
 Unbenutzter Fristablauf gilt als Verzicht auf den Rückerwerb.
 
-Art. 146
-3. Folgen der Ausübung
+Art. 146 3. Folgen der Ausübung
 1
 Wird das Rückerwerbsrecht ausgeübt, so fallen die betroffenen Objekte an
 die Spitalträgerschaft oder die Gemeinde, die das Objekt seinerzeit dem
 Kanton übertragen hat.
 
-41
-
 812.11
+
+42
 
 2
 
 Besteht die Spitalträgerschaft nicht mehr oder nicht mehr in der ursprünglichen Zusammensetzung, so wird das Objekt den ursprünglich an der Spitalträgerschaft beteiligten Gemeinden im Verhältnis ihrer im Jahr 2005 geltenden
 Beitragspflicht gegenüber der Trägerschaft zu Miteigentum übertragen.
-Art. 147
-Haftung
+Art. 147 Haftung
 1
 Die Spitalträgerschaften nach Artikel 29 SpG oder, sofern diese nicht mehr
 bestehen, die ehemals beteiligten Gemeinden haften während zehn Jahren
@@ -2087,16 +1986,14 @@ Die Absätze 1 und 2 sind sinngemäss anwendbar auf Gemeinden, die an einer Spit
 
 14.2 Verselbstständigung der kantonalen psychiatrischen Kliniken und
 der UPD als Aktiengesellschaften
-Art. 148
-Modalitäten
+Art. 148 Modalitäten
 1
 Die Verselbstständigung der kantonalen psychiatrischen Kliniken und der
 UPD als Aktiengesellschaften erfolgt innert drei Jahren nach Inkrafttreten dieses Gesetzes.
 2
 
 Die Umwandlung ist von allen kantonalen und kommunalen Steuern und Gebühren befreit.
-Art. 149
-Privatärztliche Tätigkeit
+Art. 149 Privatärztliche Tätigkeit
 1
 Bis zu ihrer Verselbstständigung erheben die kantonalen psychiatrischen Kliniken und die UPD gegenüber den Personen nach Absatz 3 eine Abgabe von
 41 Prozent der Honorare aus privatärztlicher Tätigkeit.
@@ -2108,10 +2005,11 @@ Als privatärztliche Tätigkeit gilt eine Tätigkeit,
 die eine Ärztin oder ein Arzt persönlich an stationär oder ambulant behandelten Patientinnen und Patienten der kantonalen psychiatrischen Kliniken
 oder der UPD oder im Rahmen der privaten Sprechstunde erbringt,
 
-812.11
-b
+43
 
-42
+812.11
+
+b
 
 bei der die Infrastruktur der kantonalen psychiatrischen Kliniken oder der
 UPD in Anspruch genommen wird,
@@ -2132,10 +2030,6 @@ Chefärztinnen und Chefärzten,
 leitenden Ärztinnen und leitenden Ärzten,
 Belegärztinnen und Belegärzten mit spitalexterner Praxis.
 
-43
-
-812.11
-
 14.3 Ambulante Spitalversorgungsleistungen
 Art. 150
 1
@@ -2151,37 +2045,36 @@ Art. 151
 Bis zum Vorliegen der Definitionen zu den Kennzahlen, zur Periodizität sowie
 zur abzugebenden Form der Daten nach Artikel 56 Absatz 3 richtet sich das
 Lebenszyklusmanagement nach Artikel 11 und 12 der Einführungsverordnung
-vom 2. November 2011 zur Änderung vom 21. Dezember 2007 des Bundesgesetzes über die Krankenversicherung (EV KVG)1).
+vom 2. November 2011 zur Änderung vom 21. Dezember 2007 des Bundesgesetzes über die Krankenversicherung (EV KVG)17).
 
-14.5 Weitere Übergangsbestimmungen
-Art. 152
-Verwendung der Fondsmittel
-1
-Vor dem 1. Januar 2012 beschlossene Ausgaben für Investitionsbeiträge
-nach Artikel 31 des Spitalversorgungsgesetzes vom 5. Juni 2005 (SpVG
-2005)2) werden aus dem Fonds für Spitalinvestitionen finanziert.
-Art. 153
-Auflösung des Fonds
-1
-Der Regierungsrat löst den Fonds für Spitalinvestitionen auf, wenn sämtliche
-Ausgaben nach Artikel 152 abgerechnet worden sind.
-2
-
-Die bei der Auflösung allfällig noch vorhandenen Mittel werden der laufenden
-Rechnung des Kantons gutgeschrieben.
-
-1)
-2)
+17)
 
 BSG 842.111.2
-http://www.lexfind.ch/dtah/56513/2/
 
 812.11
 
 44
 
-Art. 154
-Rückerstattungspflicht
+14.5 Weitere Übergangsbestimmungen
+Art. 152 Verwendung der Fondsmittel
+1
+Vor dem 1. Januar 2012 beschlossene Ausgaben für Investitionsbeiträge
+nach Artikel 31 des Spitalversorgungsgesetzes vom 5. Juni 2005 (SpVG
+2005)18) werden aus dem Fonds für Spitalinvestitionen finanziert.
+Art. 153 Auflösung des Fonds
+1
+Der Fonds wird ab dem 1. Januar 2023 gestaffelt aufgelöst. *
+2
+
+Die Entnahme erfolgt jährlich im Umfang, der zur Finanzierung des zusätzlichen Investitionsbedarfs notwendig ist. Als zusätzlich gilt der Investitionsbedarf, der den ordentlichen Bedarf von 450 Millionen Franken jährlich übersteigt. *
+2a
+
+Die Entnahme löst keinen Abschreibungsbedarf im Sinne von Artikel 51 Absatz 3 des Finanzhaushaltsgesetzes vom 15. Juni 2022 (FHG)19) aus. *
+3
+
+Ist die Auflösung am 31. Dezember 2030 nicht vollständig erfolgt, werden die
+vorhandenen Mittel der Erfolgsrechnung 2031 gutgeschrieben. *
+Art. 154 Rückerstattungspflicht
 1
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion fordert den nach Artikel 31 SpVG 2005 oder nach Artikel 153 gewährten Beitrag
 an ein Investitionsprojekt zurück, wenn die Beitragsempfängerin oder der Beitragsempfänger *
@@ -2203,11 +2096,21 @@ Bei Zweckentfremdung, Veräusserung oder Streichung von der Spital- oder
 Geburtshausliste bemisst sich die Rückforderung anhand der folgenden durchschnittlichen Abschreibungssätze:
 a
 b
-c
-d
+18)
+19)
 
 6 Prozent für die RSZ,
 4,5 Prozent für die RPD,
+http://www.lexfind.ch/dtah/56513/2/
+BSG 620.0
+
+45
+
+812.11
+
+c
+d
+
 6,5 Prozent für die Universitätsspitäler,
 5 Prozent für die öffentlichen Rehabilitationskliniken.
 3
@@ -2215,40 +2118,24 @@ In Härtefällen kann ganz oder teilweise auf eine Rückerstattung verzichtet
 werden.
 
 15 Schlussbestimmungen
-Art. 155
-Ausführungsbestimmungen
+Art. 155 Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt die für den Vollzug erforderlichen Ausführungsbestimmungen.
-Art. 156
-Änderung von Erlassen
+Art. 156 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 2.
 3.
-
-1)
-2)
-3)
-
-Steuergesetz vom 21. Mai 2000 (StG)1)
-Gesundheitsgesetz vom 2. Dezember 1984 (GesG)2)
-Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze
-über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV) 3)
-BSG 661.11
-BSG 811.01
-BSG 842.11
-
-45
-
-812.11
-
 4.
 
-Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1)
+Steuergesetz vom 21. Mai 2000 (StG)20)
+Gesundheitsgesetz vom 2. Dezember 1984 (GesG)21)
+Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze
+über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV)22)
+Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)23)
 
-Art. 157
-Aufhebung von Erlassen
+Art. 157 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -2258,16 +2145,27 @@ Spitalversorgungsgesetz vom 5. Juni 2005 (SpVG, BSG 812.11),
 Grossratsbeschluss vom 8. November 1978 betreffend die Spitalplanung
 1978 (BSG 812.221).
 
-Art. 158
-Inkrafttreten
+Art. 158 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 2
 
 Er kann bei gestaffeltem Inkrafttreten die erforderlichen Übergangsbestimmungen erlassen.
 
+20)
+
+BSG 661.11
+BSG 811.01
+22)
+BSG 842.11
+23)
+BSG 860.1
+21)
+
+812.11
 Bern, 13. Juni 2013
 
+46
 Im Namen des Grossen Rates
 Der Präsident: Antener
 Die Vizestaatsschreiberin: Aeschmann
@@ -2275,13 +2173,9 @@ Die Vizestaatsschreiberin: Aeschmann
 RRB Nr. 1564 vom 20. November 2013:
 Inkraftsetzung auf den 1. Januar 2014
 
-1)
-
-BSG 860.1
+47
 
 812.11
-
-46
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2504,7 +2398,7 @@ BAG-Fundstelle
 21-106
 21-106
 
-47
+812.11
 Beschluss
 25.11.2020
 25.11.2020
@@ -2552,7 +2446,7 @@ Beschluss
 25.11.2020
 25.11.2020
 
-812.11
+48
 Inkrafttreten
 01.01.2022
 01.01.2022
@@ -2741,7 +2635,7 @@ BAG-Fundstelle
 21-106
 21-106
 
-812.11
+49
 Beschluss
 25.11.2020
 25.11.2020
@@ -2789,7 +2683,7 @@ Beschluss
 16.12.2020
 16.12.2020
 
-48
+812.11
 Inkrafttreten
 01.01.2022
 01.01.2022
@@ -2978,7 +2872,7 @@ BAG-Fundstelle
 21-001
 21-001
 
-49
+812.11
 Beschluss
 16.12.2020
 16.12.2020
@@ -3020,8 +2914,13 @@ Beschluss
 09.03.2021
 09.03.2021
 09.03.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 
-812.11
+50
 Inkrafttreten
 01.03.2021
 01.03.2021
@@ -3063,6 +2962,11 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Art. 115 Abs. 3
@@ -3105,6 +3009,11 @@ Art. 113 Abs. 1
 Art. 114 Abs. 1
 Art. 115 Abs. 1
 Art. 115 Abs. 1, b
+Art. 104 Abs. 1
+Art. 105
+Art. 105 Abs. 1
+Art. 105 Abs. 2
+Art. 105 Abs. 3
 
 Änderung
 geändert
@@ -3147,6 +3056,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 21-001
@@ -3189,10 +3103,72 @@ BAG-Fundstelle
 21-121
 21-121
 21-121
+22-073
+22-073
+22-073
+22-073
+22-073
+
+51
+Beschluss
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+07.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+11.09.2024
+
+812.11
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Element
+Art. 105 Abs. 4
+Art. 105a
+Art. 105b
+Art. 105c
+Art. 22 Abs. 4
+Art. 153 Abs. 1
+Art. 153 Abs. 2
+Art. 153 Abs. 3
+Art. 153 Abs. 2a
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+22-073
+22-073
+22-073
+22-073
+22-086
+22-072
+22-072
+22-072
+25-016
 
 812.11
 
-50
+52
 
 Änderungstabelle - nach Artikel
 Element
@@ -3214,6 +3190,7 @@ Art. 13 Abs. 1
 Art. 16 Abs. 3
 Art. 17 Abs. 1
 Art. 18 Abs. 3, a
+Art. 22 Abs. 4
 Art. 25 Abs. 2
 Art. 26 Abs. 1
 Art. 34 Abs. 4
@@ -3237,7 +3214,6 @@ Art. 52 Abs. 1
 Art. 55a
 Art. 56
 Art. 56 Abs. 2
-Art. 56 Abs. 3
 
 Beschluss
 13.06.2013
@@ -3258,6 +3234,7 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+07.03.2022
 25.11.2020
 16.12.2020
 16.12.2020
@@ -3280,7 +3257,6 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
-16.12.2020
 16.12.2020
 
 Inkrafttreten
@@ -3302,6 +3278,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2022
 01.03.2021
 01.03.2021
@@ -3324,7 +3301,6 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.03.2021
 01.03.2021
 
 Änderung
@@ -3340,6 +3316,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -3369,7 +3346,6 @@ geändert
 eingefügt
 aufgehoben
 geändert
-geändert
 
 BAG-Fundstelle
 13-89
@@ -3390,6 +3366,7 @@ BAG-Fundstelle
 21-106
 21-106
 21-106
+22-086
 21-106
 21-001
 21-001
@@ -3412,11 +3389,11 @@ BAG-Fundstelle
 21-106
 21-106
 21-106
-21-001
 21-001
 
-51
+53
 Element
+Art. 56 Abs. 3
 Art. 57
 Art. 57 Abs. 1
 Art. 57 Abs. 1
@@ -3461,42 +3438,9 @@ Art. 94 Abs. 1
 Art. 95 Abs. 1
 Art. 96
 Art. 96 Abs. 1
-Art. 96 Abs. 1
 
 812.11
 Beschluss
-25.11.2020
-25.11.2020
-16.12.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-25.11.2020
-16.12.2020
-16.12.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-16.12.2020
-16.12.2020
-25.11.2020
 16.12.2020
 25.11.2020
 25.11.2020
@@ -3509,41 +3453,41 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+25.11.2020
+25.11.2020
 16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+25.11.2020
+16.12.2020
+16.12.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+16.12.2020
+16.12.2020
+25.11.2020
+16.12.2020
+25.11.2020
+25.11.2020
+16.12.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 
 Inkrafttreten
-01.01.2022
-01.01.2022
-01.03.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2022
-01.03.2021
-01.03.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.03.2021
-01.03.2021
-01.01.2022
 01.03.2021
 01.01.2022
 01.01.2022
@@ -3556,9 +3500,42 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2022
+01.01.2022
 01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2022
+01.03.2021
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.03.2021
+01.03.2021
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
+geändert
 Titel geändert
 geändert
 geändert
@@ -3602,42 +3579,9 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
 geändert
 
 BAG-Fundstelle
-21-106
-21-106
-21-001
-21-106
-21-106
-21-106
-21-106
-21-106
-21-106
-21-106
-21-106
-21-106
-21-106
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-21-106
-21-001
-21-001
-21-106
-21-106
-21-106
-21-106
-21-106
-21-001
-21-001
-21-106
 21-001
 21-106
 21-106
@@ -3650,10 +3594,43 @@ BAG-Fundstelle
 21-106
 21-106
 21-106
+21-106
+21-106
 21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-106
+21-001
+21-001
+21-106
+21-106
+21-106
+21-106
+21-106
+21-001
+21-001
+21-106
+21-001
+21-106
+21-106
+21-001
+21-106
+21-106
+21-106
+21-106
+21-106
+21-106
+21-106
+21-106
 
 812.11
 Element
+Art. 96 Abs. 1
 Art. 96 Abs. 2
 Art. 96 Abs. 3
 Art. 96 Abs. 3, a
@@ -3667,7 +3644,16 @@ Art. 100 Abs. 6
 Art. 100 Abs. 6, a
 Art. 100 Abs. 6, b
 Art. 103 Abs. 1
+Art. 104 Abs. 1
+Art. 105
 Art. 105 Abs. 1
+Art. 105 Abs. 1
+Art. 105 Abs. 2
+Art. 105 Abs. 3
+Art. 105 Abs. 4
+Art. 105a
+Art. 105b
+Art. 105c
 Art. 106 Abs. 1
 Art. 106 Abs. 2
 Art. 107 Abs. 2
@@ -3689,33 +3675,33 @@ Art. 110 Abs. 5
 Art. 111 Abs. 1
 Art. 111 Abs. 1
 Art. 112 Abs. 1
-Art. 112 Abs. 2
-Art. 112 Abs. 2
-Art. 113 Abs. 1
-Art. 114 Abs. 1
-Art. 115 Abs. 1
-Art. 115 Abs. 1
-Art. 115 Abs. 1, b
-Art. 115 Abs. 3
-Art. 116 Abs. 1
-Art. 117 Abs. 1
 
-52
+54
 Beschluss
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
 16.12.2020
-16.12.2020
-16.12.2020
+25.11.2020
+25.11.2020
+25.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
 16.12.2020
 16.12.2020
+16.12.2020
+25.11.2020
+25.11.2020
+25.11.2020
+16.12.2020
+02.12.2021
+02.12.2021
+16.12.2020
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 09.03.2021
 09.03.2021
 25.11.2020
@@ -3737,18 +3723,9 @@ Beschluss
 25.11.2020
 16.12.2020
 16.12.2020
-16.12.2020
-09.03.2021
-09.03.2021
-09.03.2021
-16.12.2020
-09.03.2021
-09.03.2021
-16.12.2020
-16.12.2020
-13.06.2018
 
 Inkrafttreten
+01.03.2021
 01.01.2022
 01.01.2022
 01.01.2022
@@ -3762,29 +3739,17 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.03.2021
+01.01.2023
+01.01.2023
 01.03.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.03.2021
-01.01.2022
-01.01.2022
-01.03.2021
-01.01.2022
-01.03.2021
-01.01.2022
-01.03.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.03.2021
-01.03.2021
-01.03.2021
 01.01.2022
 01.01.2022
 01.01.2022
@@ -3792,10 +3757,22 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.03.2021
+01.01.2022
 01.03.2021
-01.02.2019
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.03.2021
+01.03.2021
 
 Änderung
+geändert
 geändert
 geändert
 eingefügt
@@ -3810,6 +3787,15 @@ eingefügt
 eingefügt
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -3828,35 +3814,35 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
-21-106
-21-106
-21-106
-21-106
-21-106
-21-106
 21-001
-21-001
-21-001
+21-106
+21-106
+21-106
 21-106
 21-106
 21-106
 21-001
 21-001
+21-001
+21-106
+21-106
+21-106
+21-001
+22-073
+22-073
+21-001
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
 21-121
 21-121
 21-106
@@ -3878,19 +3864,19 @@ BAG-Fundstelle
 21-106
 21-001
 21-001
-21-001
-21-121
-21-121
-21-121
-21-001
-21-121
-21-121
-21-001
-21-001
-19-003
 
-53
+55
 Element
+Art. 112 Abs. 2
+Art. 112 Abs. 2
+Art. 113 Abs. 1
+Art. 114 Abs. 1
+Art. 115 Abs. 1
+Art. 115 Abs. 1
+Art. 115 Abs. 1, b
+Art. 115 Abs. 3
+Art. 116 Abs. 1
+Art. 117 Abs. 1
 Art. 117 Abs. 2
 Art. 118 Abs. 2
 Art. 120 Abs. 1
@@ -3926,14 +3912,19 @@ Art. 131 Abs. 1
 Art. 131 Abs. 2
 Art. 132 Abs. 1
 Art. 132 Abs. 2
-Art. 132 Abs. 3
-Art. 137 Abs. 2
-Art. 139 Abs. 2
-Art. 150 Abs. 1
-Art. 154 Abs. 1
 
 812.11
 Beschluss
+16.12.2020
+09.03.2021
+09.03.2021
+09.03.2021
+16.12.2020
+09.03.2021
+09.03.2021
+16.12.2020
+16.12.2020
+13.06.2018
 13.06.2018
 16.12.2020
 16.12.2020
@@ -3966,16 +3957,21 @@ Beschluss
 25.11.2020
 25.11.2020
 16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-13.06.2018
 16.12.2020
 16.12.2020
 16.12.2020
 
 Inkrafttreten
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
+01.03.2021
+01.03.2021
+01.02.2019
 01.02.2019
 01.03.2021
 01.03.2021
@@ -4008,16 +4004,21 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.02.2019
 01.03.2021
 01.03.2021
 01.03.2021
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4053,50 +4054,107 @@ geändert
 geändert
 geändert
 geändert
+
+BAG-Fundstelle
+21-001
+21-121
+21-121
+21-121
+21-001
+21-121
+21-121
+21-001
+21-001
+19-003
+19-003
+21-001
+21-001
+21-001
+21-106
+21-001
+21-001
+21-001
+21-001
+21-001
+21-106
+21-001
+21-106
+21-106
+21-106
+21-106
+21-106
+21-001
+21-106
+21-106
+21-106
+21-106
+21-001
+21-106
+21-106
+21-106
+21-001
+21-106
+21-106
+21-106
+21-106
+21-001
+21-001
+21-001
+21-001
+
+812.11
+Element
+Art. 132 Abs. 3
+Art. 137 Abs. 2
+Art. 139 Abs. 2
+Art. 150 Abs. 1
+Art. 153 Abs. 1
+Art. 153 Abs. 2
+Art. 153 Abs. 2a
+Art. 153 Abs. 3
+Art. 154 Abs. 1
+
+56
+Beschluss
+16.12.2020
+13.06.2018
+16.12.2020
+16.12.2020
+08.03.2022
+08.03.2022
+11.09.2024
+08.03.2022
+16.12.2020
+
+Inkrafttreten
+01.03.2021
+01.02.2019
+01.03.2021
+01.03.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.03.2021
+
+Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
-19-003
-21-001
-21-001
-21-001
-21-106
-21-001
-21-001
-21-001
-21-001
-21-001
-21-106
-21-001
-21-106
-21-106
-21-106
-21-106
-21-106
-21-001
-21-106
-21-106
-21-106
-21-106
-21-001
-21-106
-21-106
-21-106
-21-001
-21-106
-21-106
-21-106
-21-106
-21-001
-21-001
-21-001
-21-001
 21-001
 19-003
 21-001
 21-001
+22-072
+22-072
+25-016
+22-072
 21-001

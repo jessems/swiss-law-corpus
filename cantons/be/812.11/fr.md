@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211476/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -15,23 +15,21 @@ format: "pdf"
 
 Loi
 sur les soins hospitaliers (LSH)
-du 13.06.2013 (état au 01.01.2022)
+du 13.06.2013 (état au 01.01.2023)
 
 Le Grand Conseil du canton de Berne,
-en application de l’article 41 de la Constitution cantonale 1), vu la loi fédérale du
+en application de l’article 41 de la Constitution cantonale1), vu la loi fédérale du
 18 mars 1994 sur l’assurance-maladie (LAMal)2),
 sur proposition du Conseil-exécutif,
 arrête:
 
 1 Dispositions générales
-Art. 1
-But
+Art. 1 But
 1
 La présente loi a pour but d’assurer la couverture de la population du canton
 en soins hospitaliers et en prestations de sauvetage, de même que la relève
 professionnelle nécessaire dans le domaine de la santé.
-Art. 2
-Objet
+Art. 2 Objet
 1
 La présente loi règle
 a
@@ -44,8 +42,7 @@ aux patientes jusqu’à leur admission dans un hôpital;
 la mise à disposition de places de formation et de perfectionnement pour
 le personnel qualifié nécessaire et les autres mesures requises pour garantir la relève professionnelle.
 
-Art. 3
-Principes
+Art. 3 Principes
 1
 Les soins hospitaliers et le sauvetage sont accessibles à tous, conformes aux
 besoins, de bonne qualité et économiques.
@@ -77,8 +74,7 @@ Il vérifie la qualité des soins et des prestations de sauvetage.
 
 Les hôpitaux et les maisons de naissance répertoriés utilisent la langue officielle de l’arrondissement administratif où ils sont situés, les services de sauvetage celle de l’arrondissement administratif où l’intervention a lieu, les hôpitaux
 universitaires les deux langues officielles du canton.
-Art. 4
-Commissions
+Art. 4 Commissions
 1
 Le Conseil-exécutif peut, par voie d’ordonnance, instituer des commissions
 chargées de le conseiller dans les questions techniques.
@@ -91,13 +87,10 @@ Il fixe leur composition, définit leurs tâches et nomme leurs membres.
 Il peut, par voie d’ordonnance, déléguer la compétence de nommer les
 membres des commissions à la Direction de la santé, des affaires sociales et
 de l’intégration. *
-Art. 5
-Organe de médiation
+Art. 5 Organe de médiation
 1
 Le Conseil-exécutif peut conclure avec une personne ou une institution appropriée un contrat de prestations concernant la gestion d’un organe de médiation pour les patients et les patientes des hôpitaux et des maisons de naissance répertoriés situés dans le canton de Berne et pour les patients et les patientes du secteur du sauvetage.
-Art. 6
-
-Planification des soins
+Art. 6 Planification des soins
 1. Contenu
 1
 La Direction de la santé, des affaires sociales et de l’intégration planifie les
@@ -125,8 +118,7 @@ amont et en aval dans la réalisation des tâches définies à l’alinéa 2.
 
 Elle coordonne le type et le volume des prestations assurées par les fournisseurs dans le canton et, si cela est adéquat ou que la législation fédérale
 l’exige, par des fournisseurs hors canton.
-Art. 7
-2. Approbation et révision
+Art. 7 2. Approbation et révision
 1
 Le Conseil-exécutif approuve la planification des soins et en donne connaissance au Grand Conseil.
 2
@@ -139,16 +131,13 @@ Elle peut être divisée en plusieurs domaines et être révisée de manière é
 4
 
 Le Conseil-exécutif peut définir par voie d’ordonnance la périodicité de la révision ainsi que la division de la planification en plusieurs domaines. *
-Art. 8
-
-Contrats de prestations
+Art. 8 Contrats de prestations
 1. But
 1
 Le canton peut conclure des contrats de prestations avec des fournisseurs
 pour assurer la couverture en soins de santé. Dans le domaine des soins hospitaliers, ces prestations sont fournies en plus des mandats inscrits dans la
 liste des hôpitaux selon l’article 39 LAMal.
-Art. 9
-2. Contenu
+Art. 9 2. Contenu
 1
 Les contrats de prestations règlent, en plus des consignes fixées dans la législation sur les subventions cantonales, l’éventuelle obligation de collaborer
 avec d’autres fournisseurs de prestations. *
@@ -157,11 +146,10 @@ avec d’autres fournisseurs de prestations. *
 Lorsque des contrats de prestations sont conclus avec des fournisseurs non
 soumis aux obligations de la présente loi, ces derniers peuvent être contraints
 par contrat à s’y conformer.
-Art. 10
-3. Violation du contrat
+Art. 10 3. Violation du contrat
 1
 En cas de violation des obligations convenues dans un contrat de prestations,
-le service compétent de la Direction de la santé, des affaires sociales et de l’in tégration peut, après une sommation infructueuse, réduire l’indemnisation, cesser son versement ou, si elle a déjà été versée, exiger son remboursement assorti d’intérêts. *
+le service compétent de la Direction de la santé, des affaires sociales et de l’intégration peut, après une sommation infructueuse, réduire l’indemnisation, cesser son versement ou, si elle a déjà été versée, exiger son remboursement assorti d’intérêts. *
 2
 
 En cas de violation grave, le contrat de prestations peut être résilié avec effet
@@ -171,14 +159,12 @@ immédiat.
 
 4
 
-Art. 11
-4. Aliénation de l’exploitation
+Art. 11 4. Aliénation de l’exploitation
 1
 En cas d’aliénation de l’exploitation pendant la durée de validité d’un contrat
 de prestations, le service compétent de la Direction de la santé, des affaires
 sociales et de l’intégration peut le résilier avec effet immédiat. *
-Art. 12
-Couverture des besoins
+Art. 12 Couverture des besoins
 1
 Le Conseil-exécutif peut obliger par voie de décision un fournisseur à assurer
 des prestations si la couverture en soins n’est plus garantie. Dans le secteur du
@@ -194,8 +180,7 @@ Les prestations qui ne sont pas rémunérées selon l’article 49 LAMal le sont
 4
 
 Le Conseil-exécutif peut imposer d’autres charges ou conditions si la couverture des besoins l’exige.
-Art. 13
-Contributions à des organisations
+Art. 13 Contributions à des organisations
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration peut, dans le cadre des dépenses autorisées, accorder des contributions à des organisations du secteur hospitalier et du sauvetage. De telles
@@ -204,8 +189,7 @@ travail de fond ou des tâches de coordination. *
 
 2 Soins hospitaliers
 2.1 Généralités
-Art. 14
-Fournisseurs de prestations
+Art. 14 Fournisseurs de prestations
 1
 Sont réputées fournisseurs de prestations les institutions de soins hospitaliers
 selon l’article 2, lettre a.
@@ -213,8 +197,7 @@ selon l’article 2, lettre a.
 
 Les organismes responsables des fournisseurs de prestations peuvent être
 publics ou privés.
-Art. 15
-Domaines de soins
+Art. 15 Domaines de soins
 1
 Les CHR ainsi que d’autres fournisseurs de prestations sont chargés d’assurer la couverture des besoins de la région en soins hospitaliers de base.
 
@@ -228,8 +211,7 @@ Les services psychiatriques régionaux (SPR), les CHR et d’autres fournisseurs
 3
 
 En règle générale, les hôpitaux universitaires sont chargés d’assurer la couverture des besoins du canton en prestations de la médecine de pointe.
-Art. 16
-Désignation des CHR et des SPR
+Art. 16 Désignation des CHR et des SPR
 1
 Le Conseil-exécutif désigne en qualité de dernière instance cantonale les
 CHR et les SPR.
@@ -242,9 +224,7 @@ SPR.
 Si la Fondation de l’Hôpital de l’Ile est désignée CHR ou SPR, il convient d’intégrer la réglementation requise dans le contrat avec l’Hôpital de l’Ile prévu à
 l’article 36. Les dispositions de la présente loi relatives à la forme juridique, à
 l’organisation et à la participation ne sont pas applicables. *
-Art. 17
-
-Liste des hôpitaux et des maisons de naissance
+Art. 17 Liste des hôpitaux et des maisons de naissance
 1. Mandats de prestations
 1
 Le canton garantit la couverture en soins en attribuant aux fournisseurs de
@@ -254,9 +234,8 @@ des hôpitaux conformément à l’article 39 LAMal. *
 
 Le Conseil-exécutif arrête la liste des hôpitaux et des maisons de naissance
 par voie de décision conformément à l’article 8 de la loi du 6 juin 2000 portant
-introduction des lois fédérales sur l’assurance-maladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)1).
-Art. 18
-2. Critères
+introduction des lois fédérales sur l’assurance-maladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)3).
+Art. 18 2. Critères
 1
 Le Conseil-exécutif tient compte des critères de la législation sur l’assurancemaladie pour évaluer et choisir les hôpitaux et les maisons de naissance à répertorier.
 2
@@ -269,7 +248,7 @@ Il considère également en particulier
 
 a * l’offre de consultation sociale et la gestion administrative de la patientèle
 selon l’article 52,
-1)
+3)
 
 RSB 842.11
 
@@ -282,11 +261,10 @@ la mise à disposition d’une aumônerie hospitalière selon l’article 53.
 
 2.2 Fournisseurs de prestations cantonaux
 2.2.1 Centres hospitaliers régionaux
-Art. 19
-Forme juridique
+Art. 19 Forme juridique
 1
 Les CHR sont gérés sous forme de sociétés anonymes selon les articles 620
-ss du Code des obligations (CO) 2). Ils poursuivent un but de service public au
+ss du Code des obligations (CO)4). Ils poursuivent un but de service public au
 sens de la législation sur les impôts.
 2
 
@@ -294,12 +272,10 @@ Le Conseil-exécutif prend, au nom du canton, les mesures nécessaires à
 l’aménagement des CHR en sociétés anonymes et à la participation du canton
 à ces dernières. Pour ce faire, il est autorisé en particulier à fonder, à dissoudre, à diviser ou à fusionner des sociétés anonymes ou à y prendre des
 participations ou à les vendre.
-Art. 20
-Organisation
+Art. 20 Organisation
 1
 L’organisation des CHR est régie par le CO et les statuts.
-Art. 21
-Participation
+Art. 21 Participation
 1
 Le canton participe aux CHR.
 2
@@ -312,9 +288,7 @@ Le Conseil-exécutif peut exceptionnellement arrêter des modalités de particip
 collectivités publiques ou des institutions aux mains des pouvoirs publics un
 groupe détenant la majorité du capital et des voix du CHR concerné ou pour
 garantir une couverture en soins appropriée.
-Art. 22
-
-Exercice des droits de participation
+Art. 22 Exercice des droits de participation
 1. Généralités
 1
 Le Conseil-exécutif exerce les droits et assume les obligations lui incombant
@@ -323,7 +297,7 @@ en sa qualité d’actionnaire des CHR.
 
 Il peut déléguer l’exercice des droits de participation à une ou plusieurs Directions.
 
-2)
+4)
 
 RS 220
 
@@ -339,18 +313,15 @@ l’administration cantonale.
 4
 
 La surveillance par le Contrôle des finances est régie par la loi cantonale du
-1er décembre 1999 sur le Contrôle des finances (LCCF)1).
-Art. 23
-2. Stratégie de propriétaire
+7 mars 2022 sur le Contrôle des finances (LCCF)5). *
+Art. 23 2. Stratégie de propriétaire
 1
 Le Conseil-exécutif arrête des consignes sur l’exercice des droits de participation.
-Art. 24
-Regroupement
+Art. 24 Regroupement
 1
 Le regroupement d’un CHR avec un ou plusieurs CHR ou avec un ou plusieurs autres fournisseurs de prestations est soumis à l’approbation du
 Conseil-exécutif.
-Art. 25
-Indépendance dans la gestion
+Art. 25 Indépendance dans la gestion
 1
 Les CHR sont responsables de leur gestion.
 2
@@ -361,8 +332,7 @@ dans les limites fixées par le droit. *
 
 Les CHR mettent à profit leur marge de manœuvre.
 
-Art. 26
-Autres tâches et activités
+Art. 26 Autres tâches et activités
 1
 Les CHR peuvent se voir attribuer, en plus des mandats de prestations,
 d’autres tâches par la Direction de la santé, des affaires sociales et de l’intégration par voie de contrat de prestations. *
@@ -370,15 +340,13 @@ d’autres tâches par la Direction de la santé, des affaires sociales et de l�
 
 Les CHR peuvent exercer d’autres activités lorsque celles-ci sont matériellement proches de leurs mandats de prestations ou de leurs tâches. Ils peuvent
 accomplir en particulier des tâches relevant de l’enseignement et de la recherche en complément de l’offre des hôpitaux universitaires.
-Art. 27
-
-Holding suprarégionale
+Art. 27 Holding suprarégionale
 1. Forme juridique et dispositions applicables
 1
 Le Conseil-exécutif peut, au nom du canton, regrouper deux ou plusieurs
 CHR en une holding hospitalière suprarégionale lorsque ceux-ci en font
 conjointement la demande.
-1)
+5)
 
 RSB 622.1
 
@@ -398,8 +366,7 @@ analogie.
 4
 
 L’article 19, alinéa 1 et les articles 20, 24 et 26 sont applicables aux CHR regroupés en holding.
-Art. 28
-2. Participation de la holding hospitalière aux CHR
+Art. 28 2. Participation de la holding hospitalière aux CHR
 1
 La holding hospitalière participe aux CHR désignés par le Conseil-exécutif.
 2
@@ -413,15 +380,12 @@ modalités de participation dérogeant à celles spécifiées à l’alinéa 2 l
 forme avec d’autres collectivités publiques ou des institutions aux mains des
 pouvoirs publics un groupe détenant la majorité du capital et des voix du CHR
 concerné ou pour garantir une couverture en soins appropriée.
-Art. 29
-
-3. Participation de la holding hospitalière à d’autres fournisseurs
-de prestations
+Art. 29 3. Participation de la holding hospitalière à d’autres fournisseurs de
+prestations
 1
 La holding hospitalière peut participer à d’autres fournisseurs de prestations
 si cela est nécessaire pour assurer une couverture en soins appropriée.
-Art. 30
-4. Exercice des droits de participation
+Art. 30 4. Exercice des droits de participation
 1
 Lors de la désignation des membres des conseils d’administration des CHR,
 la holding hospitalière tient compte de manière appropriée des intérêts régionaux en exerçant ses droits d’actionnaire.
@@ -429,8 +393,7 @@ la holding hospitalière tient compte de manière appropriée des intérêts ré
 
 Les membres des conseils d’administration ne peuvent pas faire partie de
 l’administration cantonale.
-Art. 31
-5. Indépendance dans la gestion
+Art. 31 5. Indépendance dans la gestion
 1
 Les CHR sont responsables de leur gestion au sein de la holding.
 2
@@ -445,8 +408,7 @@ Les CHR mettent à profit leur marge de manœuvre.
 812.11
 
 2.2.2 Services psychiatriques régionaux
-Art. 32
-Forme juridique
+Art. 32 Forme juridique
 1
 Les SPR sont gérés sous forme de sociétés anonymes selon les articles 620
 ss CO. Ils poursuivent un but de service public au sens de la législation sur les
@@ -457,14 +419,12 @@ Le Conseil-exécutif prend, au nom du canton, les mesures nécessaires à
 l’aménagement des SPR en sociétés anonymes et à la participation du canton
 à ces dernières. Pour ce faire, il est en particulier autorisé à fonder, à dissoudre, à diviser ou à fusionner des sociétés anonymes ou à y prendre des
 participations ou à les vendre.
-Art. 33
-Dispositions applicables
+Art. 33 Dispositions applicables
 1
 Les articles 20 à 26 sont applicables aux SPR par analogie.
 
 2.2.3 Hôpitaux universitaires
-Art. 34
-Tâches
+Art. 34 Tâches
 1
 Les hôpitaux universitaires sont chargés d’assurer la couverture des besoins
 du canton en prestations de la médecine de pointe.
@@ -488,8 +448,7 @@ voie de contrat de prestations. *
 Ils peuvent fournir des prestations relevant de l’enseignement et de la recherche en faveur de tiers, à condition que leurs coûts soient couverts et que
 cette activité ne les empêche pas de remplir leurs engagements conformément
 aux alinéas 1 à 4.
-Art. 35
-Hôpitaux universitaires
+Art. 35 Hôpitaux universitaires
 1
 Sont réputés hôpitaux universitaires l’Hôpital de l’Ile de Berne et les Services
 psychiatriques universitaires (SPU).
@@ -498,8 +457,7 @@ psychiatriques universitaires (SPU).
 
 10
 
-Art. 36
-Contrat avec l’Hôpital de l’Ile
+Art. 36 Contrat avec l’Hôpital de l’Ile
 1
 Le Conseil-exécutif et l’organe compétent de la Fondation de l’Hôpital de l’Ile
 règlent par contrat, en particulier, la gestion, l’organisation et les rapports de
@@ -508,8 +466,7 @@ propriété de l’Hôpital de l’Ile.
 
 Le Conseil-exécutif soumet les principes du contrat au Grand Conseil pour
 approbation.
-Art. 37
-Forme juridique des SPU
+Art. 37 Forme juridique des SPU
 1
 Les SPU sont gérés sous forme de sociétés anonymes selon les articles 620
 ss CO. Ils poursuivent un but de service public au sens de la législation sur les
@@ -519,15 +476,13 @@ impôts.
 Le Conseil-exécutif prend, au nom du canton, les mesures nécessaires à
 l’aménagement des SPU en société anonyme et à la participation du canton à
 cette dernière. Pour ce faire, il est en particulier autorisé à fonder, à dissoudre,
-à diviser ou à fusionner des sociétés anonymes ou à y prendre des participa tions ou à les vendre. *
-Art. 38
-Dispositions applicables
+à diviser ou à fusionner des sociétés anonymes ou à y prendre des participations ou à les vendre. *
+Art. 38 Dispositions applicables
 1
 Les articles 20 à 26 sont applicables aux SPU par analogie.
-Art. 39
-Enseignement et recherche
+Art. 39 Enseignement et recherche
 1
-La fourniture des prestations dans le domaine de l’enseignement et de la re cherche est réglée sur la base de la législation sur l’Université.
+La fourniture des prestations dans le domaine de l’enseignement et de la recherche est réglée sur la base de la législation sur l’Université.
 2
 
 Les hôpitaux universitaires et l’Université de Berne s’accordent des droits de
@@ -552,7 +507,7 @@ a
 ne prélève pas de rente du droit de superficie sur les contrats de droit de
 superficie existants;
 b
-perçoit sur les baux à renouveler un loyer fixé sur la base de celui conve nu par les parties dans le contrat portant sur les années 2017 à 2021.
+perçoit sur les baux à renouveler un loyer fixé sur la base de celui convenu par les parties dans le contrat portant sur les années 2017 à 2021.
 2
 Dans toute autre situation, le canton convient des rentes du droit de superficie
 et des loyers de cas en cas.
@@ -566,7 +521,7 @@ les soins hospitaliers, en particulier pour l’exploitation d’infrastructures
 fourniture de prestations en commun.
 2
 
-Il peut être renoncé à l’affectation à un but de service public au sens de la lé gislation sur les impôts.
+Il peut être renoncé à l’affectation à un but de service public au sens de la législation sur les impôts.
 
 2.4 Pilotage du volume des prestations
 2.4.1 Pilotage par les partenaires tarifaires
@@ -577,8 +532,7 @@ propres à éviter une augmentation du volume des prestations non justifiée du
 point de vue médical.
 
 2.4.2 Pilotage subsidiaire par le canton
-Art. 42
-Arrêté du Grand Conseil
+Art. 42 Arrêté du Grand Conseil
 1
 Si la Direction de la santé, des affaires sociales et de l'intégration constate
 une augmentation du volume des prestations non justifiée du point de vue médical dans un domaine de soins, le Grand Conseil peut, sur proposition du
@@ -588,9 +542,7 @@ Conseil-exécutif, la charger de prélever une taxe d’incitation. *
 
 12
 
-Art. 43
-
-Taxe d’incitation pour les soins aigus somatiques
+Art. 43 Taxe d’incitation pour les soins aigus somatiques
 1. Conditions générales
 1
 Une taxe d’incitation est prélevée lorsque
@@ -599,14 +551,13 @@ a
 b
 
 le casemix global des patients et des patientes bernois en soins aigus somatiques de tous les hôpitaux répertoriés situés dans le canton de Berne
-a augmenté de plus de 6,1 pour cent par rapport à celui de l’année précé dente pendant la première année suivant l’entrée en vigueur de la présente loi, et de plus de 2,5 pour cent pendant les années suivantes, et
+a augmenté de plus de 6,1 pour cent par rapport à celui de l’année précédente pendant la première année suivant l’entrée en vigueur de la présente loi, et de plus de 2,5 pour cent pendant les années suivantes, et
 que
 l’augmentation en pour cent du casemix est supérieure à l’augmentation
 enregistrée en moyenne par l’ensemble des hôpitaux répertoriés de
 Suisse.
 
-Art. 44
-2. Somme globale
+Art. 44 2. Somme globale
 1
 La somme des taxes d’incitation s’obtient en multipliant les facteurs suivants:
 a
@@ -615,8 +566,7 @@ b
 20 pour cent de la part cantonale au prix de base de référence des hôpitaux non universitaires,
 le total des casemix dépassés.
 
-Art. 45
-3. Calcul individuel
+Art. 45 3. Calcul individuel
 1
 La Direction de la santé, des affaires sociales et de l’intégration prélève une
 taxe d’incitation auprès de chaque hôpital répertorié situé dans le canton de
@@ -626,9 +576,7 @@ Berne qui a dépassé son casemix individuel de l’année précédente de plus 
 
 Le montant de la taxe d’incitation prélevée auprès d’un hôpital répertorié correspond proportionnellement à sa part des casemix individuels dépassés par
 rapport à la somme globale visée à l’article 44.
-Art. 46
-
-Taxe d’incitation pour la psychiatrie et la réadaptation
+Art. 46 Taxe d’incitation pour la psychiatrie et la réadaptation
 1. Conditions générales
 1
 Une taxe d’incitation est prélevée lorsque
@@ -651,8 +599,7 @@ l’augmentation en pour cent du volume des prestations est supérieure à
 l’augmentation enregistrée en moyenne par l’ensemble des hôpitaux répertoriés de Suisse.
 2
 Le volume des prestations est calculé en prenant comme référence les paramètres servant à fixer les forfaits visés à l’article 49, alinéa 1 LAMal.
-Art. 47
-2. Somme globale
+Art. 47 2. Somme globale
 1
 La somme des taxes d’incitation s’obtient en multipliant les facteurs suivants:
 a
@@ -661,12 +608,11 @@ b
 20 pour cent des forfaits visées à l’article 49, alinéa 1 LAMal,
 le total des volumes de prestations dépassés.
 
-Art. 48
-3. Calcul individuel
+Art. 48 3. Calcul individuel
 1
 La Direction de la santé, des affaires sociales et de l’intégration prélève une
 taxe d’incitation auprès de chaque hôpital répertorié situé dans le canton de
-Berne qui a dépassé son volume de prestations de plus de 6,1 pour cent pen dant la première année suivant l’entrée en vigueur de la présente loi, et de plus
+Berne qui a dépassé son volume de prestations de plus de 6,1 pour cent pendant la première année suivant l’entrée en vigueur de la présente loi, et de plus
 de 2,5 pour cent pendant les années suivantes. *
 2
 
@@ -674,8 +620,7 @@ Le montant de la taxe d’incitation prélevée auprès d’un hôpital réperto
 dépassés par rapport à la somme globale visée à l’article 47.
 
 2.5 Obligations
-Art. 49
-Admission, soins et premiers secours
+Art. 49 Admission, soins et premiers secours
 1
 Dans les limites des mandats de prestations qui leur sont attribués selon l’article 39, alinéa 1, lettre e LAMal, les hôpitaux et les maisons de naissance répertoriés sont tenus de prendre en charge et de soigner les personnes domiciliées dans le canton de Berne.
 2
@@ -691,8 +636,7 @@ en particulier quels que soient l’âge, le sexe, l’origine ou la couverture 
 
 14
 
-Art. 50
-Convention collective de travail
+Art. 50 Convention collective de travail
 1
 Les hôpitaux et les maisons de naissance répertoriés situés dans le canton
 de Berne concluent une convention collective de travail de la branche ou
@@ -705,8 +649,7 @@ En l’absence de convention collective de travail, le Conseil-exécutif fixe le
 exigences minimales à respecter en matière de conditions d’engagement et de
 travail, en particulier en ce qui concerne le temps de travail, la rémunération et
 les prestations sociales.
-Art. 51
-Rapport sur les indemnités
+Art. 51 Rapport sur les indemnités
 1
 Les hôpitaux répertoriés situés dans le canton de Berne publient un rapport
 sur le total des indemnités qu’ils ont versées aux groupes de personnes suivants:
@@ -742,7 +685,8 @@ leur bilan et sur leur site internet.
 
 812.11
 
-Art. 51a * Salaires des médecins-chefs et des médecins-cheffes
+Art. 51a *
+Salaires des médecins-chefs et des médecins-cheffes
 1
 Les hôpitaux répertoriés situés dans le canton de Berne communiquent au
 service compétent de la Direction de la santé, des affaires sociales et de l’intégration les salaires des médecins-chefs et des médecins-cheffes qu’ils emploient, après avoir rendu les données anonymes.
@@ -776,8 +720,7 @@ les éléments du salaire à communiquer,
 le cercle des personnes réputées médecin-chef ou médecin-cheffe,
 les fourchettes de salaires.
 
-Art. 52
-Gestion administrative de la patientèle et consultation sociale *
+Art. 52 Gestion administrative de la patientèle et consultation sociale *
 1
 Les hôpitaux répertoriés situés dans le canton de Berne exploitent chacun un
 service de gestion administrative de la patientèle ainsi qu’un service de consultation sociale ouvert aux patients et aux patientes et à leurs proches. *
@@ -785,8 +728,7 @@ service de gestion administrative de la patientèle ainsi qu’un service de con
 
 Ces deux services assurent ensemble la coordination interne et externe à
 l’hôpital des prestations sociales, infirmières et médicales.
-Art. 53
-Aumônerie
+Art. 53 Aumônerie
 1
 Les hôpitaux répertoriés situés dans le canton de Berne disposent d’une aumônerie ouverte aux patients et aux patientes et à leurs proches.
 
@@ -794,8 +736,7 @@ Les hôpitaux répertoriés situés dans le canton de Berne disposent d’une au
 
 16
 
-Art. 54
-Présentation des comptes
+Art. 54 Présentation des comptes
 1
 Les hôpitaux et les maisons de naissance répertoriés situés dans le canton
 de Berne établissent leurs comptes annuels sur la base d’un modèle de présentation des comptes reconnu à l’échelle nationale ou internationale.
@@ -807,15 +748,15 @@ applique ce modèle aux immeubles que l’hôpital ou la maison de naissance uti
 
 Le Conseil-exécutif définit par voie d’ordonnance le modèle de présentation
 des comptes à appliquer.
-Art. 55
-Comptabilité analytique
+Art. 55 Comptabilité analytique
 1
 Les hôpitaux répertoriés situés dans le canton de Berne tiennent une comptabilité analytique complète et certifiée.
 2
 
 Le Conseil-exécutif définit par voie d’ordonnance le modèle de comptabilité
 analytique à appliquer.
-Art. 55a * Accouchement confidentiel
+Art. 55a *
+Accouchement confidentiel
 1
 Les hôpitaux répertoriés situés dans le canton de Berne qui bénéficient d’un
 mandat de prestations en obstétrique donnent à leurs patientes la possibilité de
@@ -847,16 +788,13 @@ l'étendue des prestations à fournir en cas d’accouchement confidentiel;
 le montant du forfait;
 les hôpitaux répertoriés dispensés de l’obligation de proposer l’accouchement confidentiel.
 
-Art. 56 *
-
-…
+Art. 56 * …
 
 17
 
 812.11
 
-Art. 57
-Sanctions administratives *
+Art. 57 Sanctions administratives *
 1
 En cas de violation partielle ou totale des obligations énoncées aux articles
 49 à 55a par un fournisseur de prestations, le service compétent de la Direction de la santé, des affaires sociales et de l’intégration lui inflige par voie de
@@ -887,9 +825,7 @@ La rémunération forfaitaire des traitements hospitaliers par le canton est ré
 par la législation fédérale sur l’assurance-maladie et par la LiLAMAM.
 
 2.6.2 Autres contributions
-Art. 59
-
-Indemnisation des prestations ambulatoires en milieu hospitalier
+Art. 59 Indemnisation des prestations ambulatoires en milieu hospitalier
 1. But
 1
 Afin de promouvoir les traitements ambulatoires en milieu hospitalier, la Direction de la santé, des affaires sociales et de l’intégration peut, dans le cadre
@@ -904,45 +840,37 @@ L’indemnité octroyée par le canton s’ajoute à celle versée par les assur
 
 18
 
-Art. 60
-2. Conditions
+Art. 60 2. Conditions
 1
 Les traitements ambulatoires en milieu hospitalier peuvent faire l’objet d’une
 indemnisation supplémentaire à condition qu’ils figurent sur la liste cantonale
 des prestations ambulatoires en milieu hospitalier selon l’article 62.
-Art. 61
-3. Forfaits
+Art. 61 3. Forfaits
 1
 Les prestations ambulatoires en milieu hospitalier sont indemnisées sous
 forme de forfaits sur la base de valeurs normatives.
-Art. 62
-4. Dispositions d’exécution
+Art. 62 4. Dispositions d’exécution
 1
 La Direction de la santé, des affaires sociales et de l’intégration établit la liste
 des prestations ambulatoires en milieu hospitalier conjointement avec les hôpitaux et les maisons de naissance répertoriés. Le Conseil-exécutif édicte les
 règles de calcul des forfaits par voie d’ordonnance. *
-Art. 63
-
-Indemnisation des prestations de gestion intégrée des soins
+Art. 63 Indemnisation des prestations de gestion intégrée des soins
 1. But
 1
 Afin d’assurer des soins conformes aux besoins et économiques, la Direction
 de la santé, des affaires sociales et de l’intégration peut, dans le cadre des dépenses autorisées, indemniser des prestations de gestion intégrée des soins
 fournies par les hôpitaux et les maisons de naissance répertoriés situés dans
 le canton de Berne, sur la base de contrats de prestations. *
-Art. 64
-2. Conditions
+Art. 64 2. Conditions
 1
 Les prestations de gestion intégrée des soins peuvent être indemnisées à
 condition qu’elles soient conformes à la planification des soins du canton et
 que le tarif selon la LAMal ne couvre pas les coûts.
-Art. 65
-3. Forfaits
+Art. 65 3. Forfaits
 1
 Les prestations de gestion intégrée des soins sont indemnisées sous forme
 de forfaits sur la base de valeurs normatives.
-Art. 66
-Indemnisation de prestations supplémentaires
+Art. 66 Indemnisation de prestations supplémentaires
 1
 Afin de contribuer à optimiser les soins, la Direction de la santé, des affaires
 sociales et de l’intégration peut, dans le cadre des dépenses autorisées, indemniser des prestations fournies par les hôpitaux et les maisons de naissance répertoriés situés dans le canton de Berne sur la base de contrats de
@@ -958,15 +886,12 @@ prestations, lorsque ces prestations ne sont pas financées en vertu de l’arti
 Elle peut indemniser en particulier les prestations fournies par les centres de
 consultation en matière de grossesse et les services d’information et de conseil
 en matière d’analyse prénatale.
-Art. 67
-
-Indemnisation des prestations de base fixes
+Art. 67 Indemnisation des prestations de base fixes
 1. But
 1
 Dans le cadre des dépenses autorisées, la Direction de la santé, des affaires
 sociales et de l’intégration peut indemniser des prestations de base fixes fournies par les hôpitaux et les maisons de naissance répertoriés. *
-Art. 68
-2. Conditions
+Art. 68 2. Conditions
 1
 Les prestations de base fixes peuvent être indemnisées
 a
@@ -978,14 +903,11 @@ personnellement leur séjour et
 si elles sont nécessaires pour assurer la couverture en soins selon la planification du canton ou qu’elles le soient devenues parce que la situation
 a changé considérablement depuis la dernière planification.
 
-Art. 69
-3. Forfaits
+Art. 69 3. Forfaits
 1
 Les prestations de base fixes sont indemnisées sous forme de forfaits sur la
 base de valeurs normatives.
-Art. 70
-
-Contributions aux restructurations
+Art. 70 Contributions aux restructurations
 1. But
 1
 Afin de promouvoir les restructurations au sens de la planification des soins,
@@ -995,8 +917,7 @@ maisons de naissance répertoriés situés dans le canton de Berne. *
 2
 
 Ces contributions peuvent être octroyées à titre de participation à la reconversion de l’infrastructure, aux coûts de liquidation, aux plans sociaux, aux mesures d’accompagnement visant à fidéliser le personnel et à l’aide au démarrage de la partie restructurée de l’exploitation.
-Art. 71
-2. Conditions
+Art. 71 2. Conditions
 1
 Les contributions peuvent être octroyées à condition que la mesure de restructuration
 a
@@ -1019,8 +940,7 @@ par des fonds propres et
 paraisse viable à long terme avec un financement assuré sur six ans au
 moins.
 
-Art. 72
-3. Type de contributions
+Art. 72 3. Type de contributions
 1
 Les contributions peuvent être octroyées sous forme
 a
@@ -1033,16 +953,13 @@ d’indemnités.
 2
 Le Conseil-exécutif règle par voie d’ordonnance les intérêts perçus sur les
 prêts et les modalités de leur remboursement.
-Art. 73
-
-Cautionnements et prêts destinés à assurer les liquidités
+Art. 73 Cautionnements et prêts destinés à assurer les liquidités
 1. But
 1
 Afin d’assurer aux hôpitaux et aux maisons de naissance répertoriés des liquidités suffisantes en cas d’investissement, la Direction de la santé, des affaires sociales et de l’intégration peut, dans le cadre des dépenses autorisées,
 leur accorder des cautionnements conformément aux articles 492 à 512 CO et
 des prêts avec intérêts. *
-Art. 74
-2. Conditions
+Art. 74 2. Conditions
 1
 Les cautionnements et les prêts peuvent être octroyés à condition
 a
@@ -1056,8 +973,7 @@ qu’il fasse l’objet d’un projet détaillé et
 que le volume total des immobilisations puisse être entièrement financé
 par les recettes escomptées.
 
-Art. 75
-3. Dispositions complémentaires *
+Art. 75 3. Dispositions complémentaires *
 1
 Le Conseil-exécutif règle par voie d’ordonnance les intérêts perçus sur les
 prêts et les modalités de leur remboursement.
@@ -1066,15 +982,12 @@ prêts et les modalités de leur remboursement.
 
 812.11
 
-Art. 76
-
-Subventions aux investissements
+Art. 76 Subventions aux investissements
 1. But
 1
 La Direction de la santé, des affaires sociales et de l’intégration peut, dans le
-cadre des dépenses autorisées, octroyer aux hôpitaux et aux maisons de naissance répertoriés des subventions aux investissements nécessaires pour assurer la couverture en soins dont les coûts ne sont pas couverts par la rémunéra tion forfaitaire selon l’article 49a LAMal. *
-Art. 77
-2. Conditions
+cadre des dépenses autorisées, octroyer aux hôpitaux et aux maisons de naissance répertoriés des subventions aux investissements nécessaires pour assurer la couverture en soins dont les coûts ne sont pas couverts par la rémunération forfaitaire selon l’article 49a LAMal. *
+Art. 77 2. Conditions
 1
 Les contributions peuvent être octroyées à condition que l’investissement
 a
@@ -1090,9 +1003,7 @@ ne puisse être financé par des prestations d’assurances, par des contributio
 ne puisse être réalisé au moyen d’un prêt ou d’un cautionnement selon
 l’article 73.
 
-Art. 78
-
-Obligation de rembourser
+Art. 78 Obligation de rembourser
 1. Conditions
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
@@ -1108,8 +1019,7 @@ reçoit après coup des contributions aux investissements de tiers;
 e
 modifie l’affectation de l’objet ou l’aliène;
 f * est rayée de la liste des hôpitaux ou des maisons de naissance.
-Art. 79
-2. Calcul
+Art. 79 2. Calcul
 1
 En cas de changement d'affectation, d’aliénation ou de radiation de la liste
 des hôpitaux ou des maisons de naissance, le montant à rembourser est calculé en fonction du cycle de vie de l’infrastructure. *
@@ -1118,8 +1028,7 @@ des hôpitaux ou des maisons de naissance, le montant à rembourser est calculé
 
 22
 
-Art. 80
-3. Cas de rigueur
+Art. 80 3. Cas de rigueur
 1
 Il peut être renoncé partiellement ou entièrement au remboursement dans les
 cas de rigueur.
@@ -1137,8 +1046,7 @@ alinéa 1, lettre h.
 3 Sauvetage
 3.1 Fournisseurs de prestations
 3.1.1 Centrale d’appels sanitaires urgents
-Art. 82
-Tâches
+Art. 82 Tâches
 1
 La centrale d’appels sanitaires urgents conduit et coordonne les interventions
 de sauvetage dans l’ensemble du canton.
@@ -1155,8 +1063,7 @@ interventions.
 
 Elle exploite un numéro d’appel d’urgence unique pour l’ensemble du canton.
 
-Art. 83
-Organisation
+Art. 83 Organisation
 1
 La centrale d’appels sanitaires urgents est exploitée par le canton.
 2
@@ -1174,8 +1081,7 @@ confier l’exploitation de la centrale d’appels sanitaires urgents dans une o
 812.11
 
 3.1.2 Services de sauvetage régionaux
-Art. 84
-Tâches
+Art. 84 Tâches
 1
 Les services de sauvetage régionaux sont chargés de couvrir les besoins de
 la population en prestations de sauvetage.
@@ -1183,8 +1089,7 @@ la population en prestations de sauvetage.
 
 Ils exploitent un centre d’intervention et les centres d’ambulances nécessaires
 dans la zone qui leur a été attribuée.
-Art. 85
-Organisation
+Art. 85 Organisation
 1
 Les prestations de sauvetage peuvent être fournies
 a
@@ -1196,8 +1101,7 @@ par un CHR,
 par une autre collectivité publique.
 2
 Les services de sauvetage régionaux sont organisés sous forme de structures autonomes tenant leur propre comptabilité.
-Art. 86
-Participation du canton
+Art. 86 Participation du canton
 1
 L’organe cantonal compétent en matière d’autorisation de dépenses décide
 de la participation du canton aux services de sauvetage régionaux, si l'engagement de ce dernier est nécessaire pour assurer des prestations de sauvetage
@@ -1220,9 +1124,7 @@ intercantonaux, en particulier à des services spécialisés dans le sauvetage
 aquatique et aérien. *
 
 3.1.4 … *
-Art. 88 *
-
-…
+Art. 88 * …
 
 812.11
 
@@ -1237,35 +1139,29 @@ Le Conseil-exécutif peut régler par voie d’ordonnance l’acquisition et l�
 Il peut déléguer cette compétence à la Direction de la santé, des affaires sociales et de l’intégration par voie d’ordonnance. *
 
 3.3 Obligations
-Art. 90
-Disponibilité à intervenir *
+Art. 90 Disponibilité à intervenir *
 1
 Les fournisseurs de prestations garantissent leur disponibilité à intervenir
 dans la mesure des prestations convenues. *
-Art. 91
-Normes techniques de la centrale d’appels sanitaires urgents
+Art. 91 Normes techniques de la centrale d’appels sanitaires urgents
 1
 La centrale d’appels sanitaires urgents respecte les normes techniques d’exploitation fixées par la Police cantonale.
-Art. 92
-Obligation de sauvetage *
+Art. 92 Obligation de sauvetage *
 1
 Les services de sauvetage régionaux et les autres mandataires selon l'article
 87 sont tenus de fournir les prestations de sauvetage sans discrimination, en
 particulier quels que soient l’âge, le sexe, l’origine ou la couverture d’assurance
 des personnes qui en bénéficient. *
-Art. 93
-Directives de la centrale d’appels sanitaires urgents
+Art. 93 Directives de la centrale d’appels sanitaires urgents
 1
 Les services de sauvetage régionaux et les autres fournisseurs de prestations
 au sens de l’article 87 sont tenus de se conformer aux instructions de la centrale d’appels sanitaires urgents et de lui transmettre toutes les informations requises pour la planification et la conduite des interventions.
-Art. 94
-Coordination avec les hôpitaux
+Art. 94 Coordination avec les hôpitaux
 1
 Les services de sauvetage régionaux coordonnent leur activité avec un ou
 plusieurs fournisseurs de soins aigus qui remplissent les conditions de prise en
 charge des urgences. *
-Art. 95
-Autres obligations
+Art. 95 Autres obligations
 1
 L’article 50 est applicable par analogie à l'ensemble des fournisseurs de prestations. *
 
@@ -1273,8 +1169,7 @@ L’article 50 est applicable par analogie à l'ensemble des fournisseurs de pre
 
 812.11
 
-Art. 96
-Sanctions administratives *
+Art. 96 Sanctions administratives *
 1
 En cas de violation partielle ou totale des obligations énoncées aux articles
 50 ou 92 par un fournisseur de prestations, le service compétent de la Direction de la santé, des affaires sociales et de l’intégration lui inflige par voie de
@@ -1298,18 +1193,15 @@ cinq années précédant la décision de sanction. *
 …*
 
 3.4 Contrats de prestations
-Art. 97
-Conclusion
+Art. 97 Conclusion
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration conclut les contrats de prestations avec les fournisseurs de prestations de sauvetage. *
-Art. 98
-Contenu
+Art. 98 Contenu
 1
 Outre les éléments mentionnés à l’article 9, alinéa 1, le contrat de prestations
 précise les centres d’ambulances nécessaires que le fournisseur de prestations gère dans sa zone d’intervention.
-Art. 99
-Contrat avec un tiers
+Art. 99 Contrat avec un tiers
 1
 Pour fournir les prestations convenues, les services de sauvetage régionaux
 peuvent mandater
@@ -1328,8 +1220,7 @@ de la Direction de la santé, des affaires sociales et de l’intégration. *
 26
 
 3.5 Financement
-Art. 100
-Subventionnement des prestations
+Art. 100 Subventionnement des prestations
 1
 Le canton subventionne la centrale d’appels sanitaires urgents et les services
 de sauvetage par contrat de prestations.
@@ -1369,13 +1260,11 @@ a * règle par voie d’ordonnance les modalités de détail concernant les coû
 normatifs et le calcul des subventions aux fournisseurs de prestations;
 b * peut habiliter la Direction de la santé, des affaires sociales et de l’intégration à redéfinir le montant des coûts normatifs en fonction des charges
 des services de sauvetage.
-Art. 101
-Constructions et installations du canton
+Art. 101 Constructions et installations du canton
 1
 Le canton peut mettre les constructions et installations dont il est propriétaire
 à la disposition des fournisseurs de prestations si cela s’avère approprié économiquement.
-Art. 102
-Dispositions applicables
+Art. 102 Dispositions applicables
 1
 Les articles 70 à 72 ainsi que 76 à 80 sont applicables par analogie aux fournisseurs de prestations de sauvetage.
 
@@ -1398,34 +1287,95 @@ de prestations ou avec d’autres organisations appropriées.
 
 Le Conseil-exécutif désigne par voie d’ordonnance les professions de la santé non universitaires concernées.
 
+4.2 Formation postgrade en médecine et en pharmacie
+Art. 104 Obligation
+1
+Les fournisseurs de prestations du secteur hospitalier participent à la formation postgrade en médecine et en pharmacie reconnue par la loi fédérale du
+23 juin 2006 sur les professions médicales universitaires (loi sur les professions médicales, LPMéd)6) s’ils emploient du personnel médical et pharmaceutique. *
+Art. 105 Prestation de formation postgrade *
+1
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration fixe la prestation de formation postgrade à réaliser par chaque
+fournisseur de prestations durant l’exercice sous forme de ratio. *
+2
+
+Des ratios de formation postgrade distincts sont définis pour les domaines
+des soins aigus somatiques, de la psychiatrie et de la réadaptation ainsi que
+pour les soins hospitaliers universitaires. *
+3
+
+Le ratio déterminant pour chaque domaine de soins s’obtient en divisant le total des recettes provenant de l’assurance obligatoire des soins, enregistrées
+durant l'exercice précédent par l’ensemble des fournisseurs de prestations, par
+la somme des prestations de formation postgrade effectivement réalisées en
+équivalents plein temps durant ledit exercice. *
+6)
+
+RS 811.11
+
 812.11
 
 28
 
-4.2 Formation postgrade en médecine et en pharmacie
-Art. 104
-Obligation
-1
-Les fournisseurs de prestations du secteur hospitalier participent à la formation postgrade en médecine et en pharmacie reconnue par la loi fédérale du 23
-juin 2006 sur les professions médicales universitaires (loi sur les professions
-médicales, LPMéd)1) s’ils emploient du personnel médical et pharmaceutique et
-si l’organisation responsable en vertu de la LPMéd les a reconnus comme établissements de formation.
-Art. 105
+4
+
+La prestation de formation postgrade en équivalents plein temps à réaliser
+durant l’exercice dans chaque domaine de soins est définie sur la base des ratios de l'avant-dernière année. *
+Art. 105a *
 Indemnisation
 1
-Le service compétent de la Direction de la santé, des affaires sociales et de
-l’intégration peut conclure des contrats de prestations avec les fournisseurs qui
-dispensent des formations postgrades en médecine et en pharmacie reconnues par la LPMéd. *
+A la fin de l’exercice, le fournisseur de prestations communique au service
+compétent de la Direction de la santé, des affaires sociales et de l’intégration la
+prestation de formation postgrade effectivement réalisée en équivalents plein
+temps durant ledit exercice.
 2
 
-Le Conseil-exécutif règle les détails du montant de l’indemnité par voie d’ordonnance. Il fixe les forfaits et tient compte en particulier de la prestation de
-travail des personnes en formation.
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration indemnise le fournisseur de prestations pour la prestation de formation postgrade réalisée durant l’exercice.
+3
+
+L’indemnité est versée sous la forme d’un forfait annuel par équivalent plein
+temps, que le Conseil-exécutif fixe par voie d’ordonnance. Ce dernier tient
+compte en particulier des disciplines médicales dans lesquelles l’offre est insuffisante.
+Art. 105b *
+Versement compensatoire
+1
+Le fournisseur de prestations s’acquitte d’un versement compensatoire dès
+lors
+a
+
+qu’il ne peut pas attester la prestation de formation postgrade à réaliser
+durant l’exercice selon le ratio défini et
+b
+que la valeur de tolérance fixée par le Conseil-exécutif par voie d’ordonnance est dépassée.
+2
+Le montant du versement compensatoire correspond à la différence entre l’indemnité potentielle pour la prestation de formation postgrade à réaliser selon le
+ratio correspondant et celle due pour la prestation de formation postgrade effectivement réalisée durant l’exercice.
+3
+
+Les offres de formation spécifiques du fournisseur de prestations peuvent être
+prises en compte dans la détermination du versement compensatoire.
+4
+
+a
+b
+
+Les versements compensatoires doivent servir à
+promouvoir les disciplines médicales dans lesquelles l’offre est insuffisante ou risque de le devenir;
+atténuer les disparités régionales.
+
+29
+
+812.11
+
+Art. 105c *
+Délégation de compétences
+1
+Le Conseil-exécutif peut déléguer ses compétences concernant la réglementation de la formation postgrade en médecine et en pharmacie par voie d'ordonnance à la Direction de la santé, des affaires sociales et de l'intégration.
 
 4.3 Formation et perfectionnement dans les professions de la santé non
 universitaires
 4.3.1 Formation et perfectionnement pratiques
-Art. 106
-Obligation
+Art. 106 Obligation
 1
 Les fournisseurs de prestations participent à la formation et au perfectionnement pratiques dans les professions de la santé non universitaires désignées
 par le Conseil-exécutif en mettant des places à cet effet à la disposition d’instituts de formation situés dans le canton de Berne. *
@@ -1433,26 +1383,15 @@ par le Conseil-exécutif en mettant des places à cet effet à la disposition d�
 
 Ils peuvent mettre des places à la disposition d’instituts de formation situés
 dans un autre canton lorsque certaines filières ne sont pas proposées dans celui de Berne ou pas dans une langue officielle de ce dernier. *
-Art. 107
-Stratégie de formation
+Art. 107 Stratégie de formation
 1
 Chaque fournisseur établit une stratégie de formation.
-
-1)
-
-RS 811.11
-
-29
-
-812.11
-
 2
 
 La stratégie de formation décrit les conditions d’exploitation requises ainsi
 que les objectifs et les grands axes de la formation et du perfectionnement pratiques dans les professions de la santé non universitaires désignées par le
 Conseil-exécutif. *
-Art. 108
-Prestation de formation et de perfectionnement
+Art. 108 Prestation de formation et de perfectionnement
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration fixe la prestation de formation et de perfectionnement à réaliser par
@@ -1467,7 +1406,13 @@ a * l’effectif du personnel du fournisseur de prestations dans les différente
 professions de la santé non universitaires;
 b
 la structure de l’entreprise du fournisseur de prestations;
+
+812.11
+
+30
+
 c
+
 les prestations diagnostiques, thérapeutiques, infirmières et obstétriques
 du fournisseur de prestations dans les secteurs hospitalier et ambulatoire.
 3
@@ -1478,8 +1423,7 @@ canton de Berne.
 Le Conseil-exécutif fixe la pondération applicable à chaque type de formation
 et de perfectionnement par voie d’ordonnance et édicte les consignes relatives
 au calcul du potentiel de formation des fournisseurs de prestations. *
-Art. 109
-Indemnisation
+Art. 109 Indemnisation
 1
 A la fin de l’exercice, le fournisseur de prestations communique au service
 compétent de la Direction de la santé, des affaires sociales et de l’intégration,
@@ -1494,17 +1438,11 @@ sommes que le fournisseur de prestations touche pour la formation et le perfecti
 
 ll peut verser des avances périodiques au fournisseur de prestations durant
 l’exercice pour la formation et le perfectionnement convenus. *
-
-812.11
-
-30
-
 4
 
 Le Conseil-exécutif règle les détails du versement de l’indemnité par voie
 d’ordonnance.
-Art. 110
-Versement compensatoire
+Art. 110 Versement compensatoire
 1
 Si la prestation de formation et de perfectionnement est inférieure au volume
 convenu, le fournisseur de prestations s’acquitte d’un versement compensatoire.
@@ -1517,6 +1455,11 @@ b * trois fois la différence en pour cent entre la prestation de formation et d
 perfectionnement convenue et celle effectivement fournie durant l’exercice.
 3
 L’obligation du versement compensatoire naît uniquement en cas de dépassement d’une marge de tolérance. *
+
+31
+
+812.11
+
 4
 
 Aucun versement compensatoire n'est exigé si le fournisseur de prestations
@@ -1524,8 +1467,7 @@ peut prouver qu’il n’est pas responsable du dépassement de la marge de tol�
 5
 
 Le Conseil-exécutif règle par voie d’ordonnance les détails relatifs au versement compensatoire et en particulier le niveau de la marge de tolérance. *
-Art. 111
-Délégation de compétences
+Art. 111 Délégation de compétences
 1
 Le Conseil-exécutif peut déléguer par voie d'ordonnance à la Direction de la
 santé, des affaires sociales et de l'intégration ses compétences concernant la
@@ -1534,37 +1476,32 @@ la santé non universitaires. *
 
 4.3.2 Formation et perfectionnement théoriques du personnel des
 fournisseurs de prestations
-Art. 112
-But
+Art. 112 But
 1
 Afin de garantir la relève dans les professions de la santé non universitaires,
-le service compétent de la Direction de la santé, des affaires sociales et de l’in tégration peut octroyer aux fournisseurs de prestations établis dans le canton
+le service compétent de la Direction de la santé, des affaires sociales et de l’intégration peut octroyer aux fournisseurs de prestations établis dans le canton
 de Berne des subventions à la formation et au perfectionnement théoriques de
 leur personnel. *
-
-31
-
-812.11
-
 2
 
 La Direction de la santé, des affaires sociales et de l’intégration soumet au
 Conseil-exécutif un rapport annuel portant en particulier sur le montant des
 subventions octroyées. *
-Art. 113
-Conditions
+Art. 113 Conditions
 1
 Des subventions peuvent être octroyées pour la formation et le perfectionnement du personnel du fournisseur de prestations quand il s’agit d’une profession de la santé non universitaire désignée par le Conseil-exécutif dont le besoin est attesté dans la planification cantonale des soins. *
-Art. 114
-Montant des subventions
+Art. 114 Montant des subventions
 1
 Les subventions couvrent les coûts de formation et de perfectionnement que
 les instituts qui les organisent facturent aux fournisseurs de prestations ou aux
 personnes engagées par ceux-ci. *
 
+812.11
+
+32
+
 5. Essais pilotes et innovation médicale
-Art. 115
-Essais pilotes
+Art. 115 Essais pilotes
 1
 La Direction de la santé, des affaires sociales et de l’intégration peut réaliser
 ou, dans le cadre des dépenses autorisées, subventionner des essais pilotes
@@ -1574,8 +1511,8 @@ a
 dans les domaines des soins hospitaliers, du sauvetage, de la formation
 et du perfectionnement ainsi que dans leurs secteurs de coopération,
 b * dans les domaines à la jonction entre le champ d’application de la présente loi et ceux de la loi du 2 décembre 1984 sur la santé publique
-(LSP)1), de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 2),ainsi que de
-la loi du 9 mars 2021 sur les programmes d’action sociale (LPASoc) 3), dès
+(LSP)7), de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 8),ainsi que de
+la loi du 9 mars 2021 sur les programmes d’action sociale (LPASoc) 9), dès
 lors que les essais pilotes concernent la prise en charge en amont et en
 aval.
 2
@@ -1584,24 +1521,10 @@ a
 b
 c
 
-1)
-2)
-3)
-
 tenir compte des besoins des patients et des patientes;
 viser des améliorations au niveau médical, stratégique ou économique;
 s’accompagner d’un controlling et faire l’objet d’une évaluation.
-
-RSB 811.01
-RSB 860.1
-RSB 860.2
-
-812.11
-
-32
-
 3
-
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration règle la réalisation et le subventionnement des essais pilotes dans
 des contrats de prestations conclus avec les fournisseurs de prestations ou
@@ -1617,9 +1540,23 @@ Le Grand Conseil est informé du déroulement et des résultats des essais pilot
 
 Le Conseil-exécutif peut édicter des ordonnances exploratoires dérogeant à
 la présente loi pour la réalisation d’essais pilotes. L’article 44 de la loi du 20
-juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation, LOCA)1) est applicable.
-Art. 116
-Subventions à l’innovation médicale
+juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation, LOCA)10) est applicable.
+
+7)
+
+RSB 811.01
+RSB 860.1
+9)
+RSB 860.2
+10)
+RSB 152.01
+8)
+
+33
+
+812.11
+
+Art. 116 Subventions à l’innovation médicale
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration peut octroyer aux hôpitaux universitaires et aux autres hôpitaux répertoriés des subventions visant à promouvoir des innovations médicales spécifiques, dans le cadre des dépenses autorisées. *
@@ -1638,20 +1575,10 @@ canton de Berne d’une part, et les patients et les patientes d’autre part, s
 fonde sur un contrat de droit public. *
 2
 
-Les prétentions découlant d’un tel contrat de droit public font l’objet d’une action devant le tribunal régional. La procédure est régie par le code de procédure civile du 19 décembre 2008 (CPC)2). *
-1)
-2)
-
-RSB 152.01
-RS 272
-
-33
-
-812.11
+Les prétentions découlant d’un tel contrat de droit public font l’objet d’une action devant le tribunal régional. La procédure est régie par le code de procédure civile du 19 décembre 2008 (CPC)11). *
 
 7 Surveillance et autorisation d’exploiter
-Art. 118
-Surveillance
+Art. 118 Surveillance
 1
 Quiconque fournit des prestations dans le champ d’application de la présente
 loi est soumis à la surveillance du canton.
@@ -1659,13 +1586,20 @@ loi est soumis à la surveillance du canton.
 
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration vérifie périodiquement si les fournisseurs de prestations remplissent les conditions légales pour exercer leur activité. *
-Art. 119
-Autorisation d’exploiter
+Art. 119 Autorisation d’exploiter
 1
 Quiconque fournit des prestations dans le champ d’application de la présente
 loi doit être titulaire d’une autorisation d’exploiter.
-Art. 120
-Hôpitaux et maisons de naissance
+
+11)
+
+RS 272
+
+812.11
+
+34
+
+Art. 120 Hôpitaux et maisons de naissance
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration délivre l’autorisation d’exploiter l’hôpital ou la maison de naissance
@@ -1687,8 +1621,7 @@ possède une structure adéquate de prise en charge des urgences et
 atteste avoir conclu une assurance responsabilité civile professionnelle
 suffisante.
 
-Art. 121
-Services de sauvetage
+Art. 121 Services de sauvetage
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration délivre l’autorisation d’exploiter le service de sauvetage lorsque le
@@ -1696,49 +1629,52 @@ fournisseur de prestations dispose *
 a
 b
 c
-d
 
 d’une direction pour l’exploitation et d’une direction médicale,
 du personnel qualifié nécessaire,
 des moyens de sauvetage terrestres ou aériens, des installations et des
 équipements ainsi que des ressources matérielles nécessaires à l’exploitation,
+d
 d’un raccordement à la centrale d’appels sanitaires urgents,
-
-812.11
-
-34
-
 e
-f
-g
-
 d’un programme d’exploitation décrivant son offre,
+f
 d’un système approprié d’assurance de la qualité et
+g
 d’une assurance responsabilité civile professionnelle suffisante.
 2
 Si le fournisseur de prestations est titulaire d’une autorisation d’exploiter d’un
 autre canton, celle-ci est reconnue selon les dispositions de la loi fédérale du 6
-octobre 1995 sur le marché intérieur (LMI)1).
-Art. 121a * Dispositions détaillées
+octobre 1995 sur le marché intérieur (LMI)12).
+Art. 121a *
+Dispositions détaillées
 1
 Le Conseil-exécutif
 a
-b
-c
+
+12)
 
 règle par voie d’ordonnance les modalités de détail concernant les conditions d’autorisation énumérées aux articles 120 et 121;
+RS 943.02
+
+35
+
+812.11
+
+b
+
 peut imposer aux fournisseurs de prestations l’usage de programmes ou
 systèmes de mesure informatiques pour attester le respect des conditions
 d’autorisation;
 peut habiliter la Direction de la santé, des affaires sociales et de l’intégration à définir les programmes ou systèmes de mesure à utiliser selon la
 lettre b.
 
-Art. 122
-Restrictions à l’autorisation d’exploiter
+c
+
+Art. 122 Restrictions à l’autorisation d’exploiter
 1
 L’autorisation d’exploiter peut être délivrée partiellement, pour une durée limitée, ou être assortie de conditions ou de charges.
-Art. 123
-Retrait et extinction de l’autorisation d’exploiter
+Art. 123 Retrait et extinction de l’autorisation d’exploiter
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration retire l’autorisation d’exploiter lorsque les conditions d’octroi ne
@@ -1748,39 +1684,33 @@ sont plus remplies ou s’il constate ultérieurement que celle-ci n’aurait pa
 
 L’autorisation s’éteint avec la cessation de l’activité.
 
-Art. 124
-Mesures envers les titulaires d’une autorisation d’exploiter
+Art. 124 Mesures envers les titulaires d’une autorisation d’exploiter
 1
 En cas de violation du devoir de diligence lié à l’entreprise, de non-respect
 des conditions ou des charges dont l’autorisation est assortie ou d’infraction
 aux dispositions de la législation sur les soins hospitaliers, le service compétent de la Direction de la santé, des affaires sociales et de l’intégration peut ordonner envers le ou la titulaire d’une autorisation d’exploiter les mesures suivantes: *
 a
-1)
-
-un avertissement,
-RS 943.02
-
-35
-
-812.11
-
 b
 c
 
+un avertissement,
 une amende de 200'000 francs au plus,
 le retrait de l’autorisation.
 2
 L’autorisation peut être entièrement ou partiellement retirée pour une période
 déterminée ou indéterminée ou être convertie en une autorisation limitée dans
 le temps.
-Art. 125
-Surveillance par des tiers
+Art. 125 Surveillance par des tiers
 1
 Dans le cadre de sa mission de surveillance, le service compétent de la Direction de la santé, des affaires sociales et de l’intégration peut mandater des
 tiers pour effectuer des contrôles auprès des fournisseurs de prestations et
 pour lui rendre rapport. *
-Art. 126
-Prescription
+
+812.11
+
+36
+
+Art. 126 Prescription
 1
 La poursuite administrative se prescrit par deux ans à compter de la date à laquelle le service compétent de la Direction de la santé, des affaires sociales et
 de l’intégration a eu connaissance des faits déterminants. *
@@ -1794,37 +1724,29 @@ La poursuite administrative se prescrit en tout cas par dix ans à compter du
 jour où les faits incriminés se sont produits.
 
 8 Remise, publication et protection des données
-Art. 127
-
-Remise des données
+Art. 127 Remise des données
 1. Obligation
 1
 Les fournisseurs de prestations de soins hospitaliers et de sauvetage remettent dans le délai imparti au service compétent de la Direction de la santé,
 des affaires sociales et de l’intégration toutes les données nécessaires pour *
 a
-b
-c
-d
-e
 
 la planification des soins hospitaliers, la planification du sauvetage ainsi
 que les mesures requises pour garantir la relève professionnelle,
+b
 le contrôle comparatif de la qualité,
+c
 le contrôle comparatif des coûts des prestations,
+d
 la vérification du respect des obligations légales,
+e
 la vérification de la réalisation des objectifs et des effets inscrits dans les
 contrats de prestations selon l’article 8,
-
-812.11
-
-36
-
 f
-
 la vérification de l’indemnité inscrite dans les contrats de prestations selon
 l’article 8,
 g * la vérification de la part cantonale de la rémunération selon la LAMal et
-selon la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI) 1),
+selon la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)13),
 h
 l’exercice du droit de recours du canton selon l’article 79a LAMal.
 2
@@ -1835,8 +1757,15 @@ recoupement avec d’autres personnes que les fournisseurs de prestations. *
 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il
 peut habiliter la Direction de la santé, des affaires sociales et de l’intégration à
 préciser la nature et le volume des données ainsi que la date de remise. *
-Art. 128
-2. Sanctions administratives *
+13)
+
+RS 831.20
+
+37
+
+812.11
+
+Art. 128 2. Sanctions administratives *
 1
 Si un fournisseur de prestations ne remet pas les données requises ou ne
 respecte pas les consignes du Conseil-exécutif en la matière, le service compétent de la Direction de la santé, des affaires sociales et de l’intégration lui inflige par voie de décision une sanction administrative pour l’année concernée
@@ -1865,20 +1794,8 @@ Les éventuelles sanctions administratives prononcées contre un fournisseur
 de prestations concernant plusieurs violations de l’obligation de remettre des
 données commises durant une année font l’objet d’une seule et même décision
 annuelle. *
-Art. 129
-
-1)
-
-RS 831.20
-
-Publication des données
-
-37
-
-812.11
-
+Art. 129 Publication des données
 1
-
 La Direction de la santé, des affaires sociales et de l’intégration est habilitée à
 traiter les données relevées selon les consignes de la Confédération auprès
 des fournisseurs de prestations et à les publier sous une forme permettant
@@ -1897,39 +1814,32 @@ l’état et le refinancement de l’infrastructure des hôpitaux et des maisons
 de naissance répertoriés.
 3
 Internet est en particulier considéré comme média accessible à tous.
-Art. 130
-Protection des données
+
+812.11
+
+38
+
+Art. 130 Protection des données
 1
 Les dispositions de la loi cantonale du 19 février 1986 sur la protection des
-données (LCPD)1) s'appliquent *
+données (LCPD)14) s'appliquent *
 a * aux commissions au sens de l’article 4,
 b * à l’organe de médiation au sens de l’article 5,
 c * aux fournisseurs de prestations, dans la mesure où des tâches cantonales leur sont déléguées.
 
 9 Obligation de collaborer et d’informer
-Art. 131
-Obligation de collaborer
+Art. 131 Obligation de collaborer
 1
 Les fournisseurs de prestations renseignent gratuitement le service compétent de la Direction de la santé, des affaires sociales et de l’intégration ou la
 personne mandatée par ce dernier, leur permettent de consulter les dossiers
-sans frais, leur donnent accès aux terrains, exploitations, locaux et équipe ments et les soutiennent dans tous les domaines dans la mesure nécessaire à
+sans frais, leur donnent accès aux terrains, exploitations, locaux et équipements et les soutiennent dans tous les domaines dans la mesure nécessaire à
 l’accomplissement des tâches du canton. *
 2
 
 Leurs organes et leurs auxiliaires ne peuvent pas invoquer d’obligations légales ou contractuelles de garder le secret vis-à-vis du service compétent de la
 Direction de la santé, des affaires sociales et de l’intégration ou de la personne
 mandatée par ce dernier. *
-
-1)
-
-RSB 152.04
-
-812.11
-
-38
-
-Art. 132
-Obligation d’informer
+Art. 132 Obligation d’informer
 1
 Les titulaires d’une autorisation d’exploiter du canton de Berne informent le
 service compétent de la Direction de la santé, des affaires sociales et de l’intégration *
@@ -1941,6 +1851,15 @@ b
 immédiatement de toute autre modification majeure susceptible de compromettre l’accomplissement des tâches publiques qui leur sont déléguées.
 2
 Les titulaires d’une autorisation d’exploiter d’un autre canton informent le service compétent de la Direction de la santé, des affaires sociales et de l’intégration de leur activité sur le territoire bernois. *
+
+14)
+
+RSB 152.04
+
+39
+
+812.11
+
 3
 
 Les autorités judiciaires et administratives annoncent sans retard au service
@@ -1949,30 +1868,21 @@ les faits susceptibles de constituer une violation du devoir de diligence lié �
 l’entreprise. *
 
 10 Dispositions pénales
-Art. 133
-Indications fausses
+Art. 133 Indications fausses
 1
 Quiconque aura sciemment fourni des indications fausses sur des faits essentiels ou caché de tels faits dans l’intention d’obtenir une autorisation d’exploiter, d’empêcher qu’il lui soit apporté des restrictions ou d’éviter son retrait
 sera puni d’une amende de 100'000 francs au plus.
-Art. 134
-Exercice de l’activité sans autorisation
+Art. 134 Exercice de l’activité sans autorisation
 1
 Si un fournisseur de prestations agit sans l’autorisation d’exploiter de l’autorité
 compétente, en se fondant sur une autorisation obtenue illicitement ou en outrepassant l’autorisation délivrée, les personnes responsables seront punies
 d’une amende de 100'000 francs au plus.
-Art. 135
-Violation d’autres obligations
+Art. 135 Violation d’autres obligations
 1
 Si un fournisseur de prestations viole d’autres obligations qui lui incombent en
 vertu de la présente loi, les personnes responsables seront punies d’une
-amende de 60'000 francs au plus, ou de 100'000 francs au plus en cas de réci dive.
-
-39
-
-812.11
-
-Art. 136
-Infraction dans la gestion
+amende de 60'000 francs au plus, ou de 100'000 francs au plus en cas de récidive.
+Art. 136 Infraction dans la gestion
 1
 Si l’infraction a été commise dans la gestion d’une personne morale, d’une
 société en nom collectif ou d’une société en commandite, celle-ci est solidairement responsable de l’amende, des émoluments et des frais.
@@ -1984,7 +1894,15 @@ Elle peut exercer les droits de partie dans la procédure pénale.
 Art. 137
 1
 Les décisions rendues en vertu de la présente loi peuvent faire l’objet d’un recours conformément aux dispositions de la loi du 23 mai 1989 sur la procédure
-et la juridiction administratives (LPJA)1).
+et la juridiction administratives (LPJA)15).
+15)
+
+RSB 155.21
+
+812.11
+
+40
+
 2
 
 Le Tribunal administratif connaît en instance cantonale unique des actions
@@ -1996,7 +1914,7 @@ Art. 138
 1
 Le canton peut compenser ses créances envers un fournisseur de prestations
 avec les créances du fournisseur de prestations envers le canton dès lors que
-les unes et les autres sont exigibles et se fondent sur la législation sur l’assu rance-maladie ou sur les soins hospitaliers.
+les unes et les autres sont exigibles et se fondent sur la législation sur l’assurance-maladie ou sur les soins hospitaliers.
 
 13 Autorisation de dépenses
 Art. 139
@@ -2011,8 +1929,6 @@ e
 f
 g
 
-1)
-
 le subventionnement des essais pilotes,
 le subventionnement de l’innovation médicale,
 l’indemnisation des prestations ambulatoires en milieu hospitalier,
@@ -2020,48 +1936,41 @@ l’indemnisation des prestations de gestion intégrée des soins,
 l’indemnisation des prestations supplémentaires,
 l’indemnisation des prestations de base fixes,
 l’indemnisation de la formation postgrade en médecine et en pharmacie.
-
-RSB 155.21
-
-812.11
-
-40
-
 2
-
 La Direction de la santé, des affaires sociales et de l’intégration décide de
 l’utilisation du crédit-cadre. *
 3
 
-Elle est compétente pour autoriser les dépenses concernant
-
 a
 b
+
+Elle est compétente pour autoriser les dépenses concernant
 
 l’indemnisation des fournisseurs de prestations de sauvetage,
 la formation et le perfectionnement dans les professions de la santé non
 universitaires.
 4
-La compétence pour l’autorisation d’autres dépenses est régie par la Constitution cantonale et par la législation sur le pilotage des finances et des presta tions.
+La compétence pour l’autorisation d’autres dépenses est régie par la Constitution cantonale et par la législation sur le pilotage des finances et des prestations.
+
+41
+
+812.11
 
 14 Dispositions transitoires
 14.1 Transfert des hôpitaux de district et des hôpitaux régionaux aux
 nouveaux organismes responsables
-Art. 140
-
-Répartition de l’indemnité forfaitaire
+Art. 140 Répartition de l’indemnité forfaitaire
 entre les communes
 1
 L’indemnité forfaitaire versée par le canton à un organisme responsable au
 sens de l’article 29 de la loi du 2 décembre 1973 sur les hôpitaux et les écoles
-préparant aux professions hospitalières (loi sur les hôpitaux, LH) 1) est répartie
+préparant aux professions hospitalières (loi sur les hôpitaux, LH) 16) est répartie
 entre les communes concernées en fonction des règles convenues pour le versement des contributions communales.
 2
 
 Les réglementations spéciales des organismes responsables sont réservées.
 
-Art. 141
-Commission arbitrale
+Art. 141 Commission arbitrale
 1
 Une commission arbitrale de cinq membres est instituée pour régler la reprise
 des hôpitaux de district et des hôpitaux régionaux.
@@ -2074,30 +1983,28 @@ respectivement par l’Association des communes bernoises et par le Conseilexéc
 
 A la demande d’une commune concernée, la commission arbitrale contrôle la
 répartition de l’indemnité forfaitaire du canton reçue par un organisme responsable au sens de l’article 29 LH entre les communes affiliées.
-
-1)
-
-http://www.lexfind.ch/dtah/23464/fr/
-
-41
-
-812.11
-
 4
 
 Le Conseil-exécutif dissout la commission aussitôt que tous les délais de
 prescription assortissant la répartition de l’indemnité forfaitaire du canton sont
 échus sans dépôt de demande ou que les procédures correspondantes sont
 achevées.
-Art. 142
-Participation aux bénéfices
+Art. 142 Participation aux bénéfices
 1
 En cas de vente par un CHR jusqu’au 31 décembre 2015 d’objets repris par
 les organismes responsables au sens des articles 29 et 30a LH, les anciens
 propriétaires ou, à leur place, les communes qui participaient à l’organisme
 responsable reçoivent une part proportionnelle des éventuels bénéfices.
-Art. 143
-Droits de superficie
+
+16)
+
+http://www.lexfind.ch/dtah/23464/fr/
+
+812.11
+
+42
+
+Art. 143 Droits de superficie
 1
 Les droits de superficie accordés à un CHR lors du transfert des hôpitaux de
 district et des hôpitaux régionaux aux nouveaux organismes responsables sont
@@ -2109,9 +2016,7 @@ Les constructions font retour au propriétaire avant l’expiration du droit de 
 
 En cas de retour anticipé des constructions, le montant de l’indemnité pour
 les constructions, installations et équipements est fixé par la commission d’estimation des lettres de rente.
-Art. 144
-
-Droit au rachat de la propriété
+Art. 144 Droit au rachat de la propriété
 1. Principe
 1
 Lorsque les terrains ne sont plus utilisés comme infrastructure hospitalière
@@ -2126,16 +2031,10 @@ Les terrains sont rétrocédés gratuitement.
 
 Les constructions, installations et équipements font l’objet d’une indemnisation en faveur du nouvel organisme responsable. Le montant de l’indemnité est
 fixé par la commission d’estimation des lettres de rente.
-Art. 145
-2. Exercice
+Art. 145 2. Exercice
 1
 Les anciens organismes responsables au sens de l’article 29 LH et les communes qui ont cédé des objets au canton décident à la majorité de l’exercice
 du droit au rachat de la propriété dans les six mois suivant la fixation de l’indemnité conformément à l’article 144, alinéa 3.
-
-812.11
-
-42
-
 2
 
 Si à la date du changement d’affectation des objets, les anciens organismes
@@ -2144,8 +2043,12 @@ droit au rachat de la propriété.
 3
 
 L’écoulement du délai sans qu’il ait été utilisé vaut renonciation au droit au rachat.
-Art. 146
-3. Conséquences
+
+43
+
+812.11
+
+Art. 146 3. Conséquences
 1
 Si le droit au rachat de la propriété est exercé, les objets concernés reviennent à l’organisme responsable ou à la commune qui les avait cédés au
 canton.
@@ -2155,12 +2058,11 @@ Lorsque l’organisme responsable n’existe plus ou que sa composition a été
 modifiée, l’objet est transféré en copropriété aux communes qui participaient
 initialement à l’organisme responsable en proportion de leur obligation de
 contribuer telle qu’elle était fixée en 2005.
-Art. 147
-Responsabilité
+Art. 147 Responsabilité
 1
 Pendant dix ans à compter de la reprise des hôpitaux de district et des hôpitaux régionaux, les organismes responsables selon l’article 29 LH ou, s’ils
 n’existent plus, les communes qui y participaient, répondent des dettes nées
-sur la base d’un fait antérieur à la reprise et dont les coûts n’ont pas été cou verts ou n’auraient pu l’être par des contributions cantonales aux coûts d’exploitation des hôpitaux de district et des hôpitaux régionaux conformément aux
+sur la base d’un fait antérieur à la reprise et dont les coûts n’ont pas été couverts ou n’auraient pu l’être par des contributions cantonales aux coûts d’exploitation des hôpitaux de district et des hôpitaux régionaux conformément aux
 modalités de financement en vigueur avant la reprise.
 2
 
@@ -2173,26 +2075,23 @@ Les alinéas 1 et 2 sont applicables par analogie aux communes qui participaient
 
 14.2 Autonomisation des cliniques psychiatriques cantonales et des
 SPU sous forme de sociétés anonymes
-Art. 148
-Modalités
+Art. 148 Modalités
 1
 Les cliniques psychiatriques cantonales et les SPU sont autonomisés et
 transformés en sociétés anonymes dans les trois ans suivant l’entrée en vigueur de la présente loi.
-
-43
-
-812.11
-
 2
 
 Ce changement de statut est exonéré de tous les impôts et émoluments cantonaux et communaux.
-Art. 149
-Activité médicale privée
+Art. 149 Activité médicale privée
 1
 Jusqu’à leur autonomisation, les cliniques psychiatriques cantonales et les
 SPU prélèvent auprès des personnes visées à l’alinéa 3 une contribution de 41
 pour cent des honoraires provenant de leur activité médicale privée.
+
+812.11
 2
+
+44
 
 Est considérée comme activité médicale privée l’activité exercée
 
@@ -2228,10 +2127,6 @@ règles de calcul des forfaits visées à l’article 62 ne sont pas établies, 
 contrat de prestations, les hôpitaux et les maisons de naissance répertoriés situés dans le canton de Berne pour les soins ambulatoires fournis lorsque ceuxci ne peuvent être assurés autrement et que l’absence de tels soins aurait des
 conséquences insupportables pour la population. *
 
-812.11
-
-44
-
 14.4 Gestion du cycle de vie
 Art. 151
 1
@@ -2239,24 +2134,36 @@ Tant que les indicateurs et les modalités de présentation des données visés 
 l’article 56, alinéa 3 ne sont pas définis, la gestion du cycle de vie est régie par
 les articles 11 et 12 de l’ordonnance du 2 novembre 2011 portant introduction
 de la révision du 21 décembre 2007 de la loi fédérale sur l’assurance-maladie
-(OiLAMal)1).
+(OiLAMal)17).
+
+17)
+
+RSB 842.111.2
+
+45
+
+812.11
 
 14.5 Autres dispositions transitoires
-Art. 152
-Utilisation des ressources du fonds
+Art. 152 Utilisation des ressources du fonds
 1
-Les dépenses autorisées avant le 1 er janvier 2012 pour la rétribution des investissements selon l’article 31 de la loi du 5 juin 2005 sur les soins hospitaliers (LSH 2005)2) sont financées par le Fonds d’investissements hospitaliers.
-Art. 153
-Dissolution du fonds
+Les dépenses autorisées avant le 1er janvier 2012 pour la rétribution des investissements selon l’article 31 de la loi du 5 juin 2005 sur les soins hospitaliers (LSH 2005)18) sont financées par le Fonds d’investissements hospitaliers.
+Art. 153 Dissolution du fonds
 1
-Le Conseil-exécutif dissout le Fonds d’investissements hospitaliers lorsque
-toutes les dépenses au sens de l’article 152 ont été comptabilisées.
+Le Fonds est dissous par étapes à partir du 1er janvier 2023. *
 2
 
-Les éventuels montants restants lors de la dissolution sont attribués au
-compte de fonctionnement du canton.
-Art. 154
-Obligation de rembourser
+Le prélèvement est effectué chaque année à concurrence du montant nécessaire au financement des besoins supplémentaires en matière d'investissement. Est considéré comme supplémentaire tout investissement nécessaire
+dont le montant annuel est supérieur au montant ordinaire de 450 millions de
+francs. *
+2a
+
+Le prélèvement ne nécessite pas d’amortissement au sens de l’article 51, alinéa 3 de la loi du 15 juin 2022 sur les finances (LFin)19). *
+3
+
+Le 31 décembre 2030, les ressources restantes seront créditées au compte
+de résultats de 2031 si le Fonds n'a pas encore été intégralement dissous. *
+Art. 154 Obligation de rembourser
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration exige le remboursement de la contribution à un projet d’investissement accordée selon l’article 31 LSH 2005 lorsque le ou la bénéficiaire *
@@ -2277,35 +2184,33 @@ est rayée de la liste des hôpitaux ou des maisons de naissance.
 En cas de changement d’affectation, d’aliénation ou de radiation de la liste
 des hôpitaux ou des maisons de naissance, le montant à rembourser est calculé selon les taux d’amortissement moyens suivants:
 a
-1)
-2)
+b
+c
+18)
+19)
 
 6 pour cent pour les CHR,
-RSB 842.111.2
+4,5 pour cent pour les SPR,
+6,5 pour cent pour les hôpitaux universitaires,
 http:/www.lexfind.ch/dtah/56513/fr/
-
-45
+RSB 620.0
 
 812.11
 
-b
-c
+46
+
 d
 
-4,5 pour cent pour les SPR,
-6,5 pour cent pour les hôpitaux universitaires,
 5 pour cent pour les cliniques publiques de réadaptation.
-3
 Dans les cas de rigueur, il peut être renoncé à une partie ou à la totalité du
 remboursement.
+3
 
 15 Dispositions finales
-Art. 155
-Dispositions d’exécution
+Art. 155 Dispositions d’exécution
 1
 Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
-Art. 156
-Modification d’actes législatifs
+Art. 156 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
@@ -2313,13 +2218,12 @@ Les actes législatifs suivants sont modifiés:
 3.
 4.
 
-Loi du 21 mai 2000 sur les impôts (LI)1)
-Loi du 2 décembre 1984 sur la santé publique (LSP)2)
-Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)3)
-Loi du 11 juin 2001 sur l’aide sociale (LASoc)4)
+Loi du 21 mai 2000 sur les impôts (LI)20)
+Loi du 2 décembre 1984 sur la santé publique (LSP)21)
+Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)22)
+Loi du 11 juin 2001 sur l’aide sociale (LASoc)23)
 
-Art. 157
-Abrogation d’actes législatifs
+Art. 157 Abrogation d’actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
@@ -2329,38 +2233,38 @@ loi du 5 juin 2005 sur les soins hospitaliers (LSH) (RSB 812.11),
 arrêté du Grand Conseil du 8 novembre 1978 concernant la planification
 hospitalière 1978 (RSB 812.221).
 
-Art. 158
-Entrée en vigueur
+Art. 158 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date de l’entrée en vigueur de la présente loi.
 2
 
 Il peut édicter d’autres dispositions transitoires nécessaires à l’entrée en vigueur échelonnée.
 
-1)
-2)
-3)
-4)
+Berne, le 13 juin 2013
+
+20)
 
 RSB 661.11
 RSB 811.01
+22)
 RSB 842.11
+23)
 RSB 860.1
+21)
 
-812.11
-Berne, le 13 juin 2013
-
-46
 Au nom du Grand Conseil,
 le président: Antener
 la vice-chancelière: Aeschmann
 
+47
 ACE n° 1564 du 20 novembre 2013:
 entrée en vigueur le 1er janvier 2014
 
-47
+812.11
 
 812.11
+
+48
 
 Tableau des modifications par date de décision
 Décision
@@ -2581,7 +2485,7 @@ introduit
 21-106
 21-106
 
-812.11
+49
 Décision
 25.11.2020
 25.11.2020
@@ -2628,7 +2532,7 @@ Décision
 25.11.2020
 25.11.2020
 
-48
+812.11
 Entrée en vigueur
 01.01.2022
 01.01.2022
@@ -2816,7 +2720,7 @@ introduit
 21-106
 21-106
 
-49
+812.11
 Décision
 25.11.2020
 25.11.2020
@@ -2863,7 +2767,7 @@ Décision
 16.12.2020
 16.12.2020
 
-812.11
+50
 Entrée en vigueur
 01.01.2022
 01.01.2022
@@ -3051,7 +2955,7 @@ modifié
 21-001
 21-001
 
-812.11
+51
 Décision
 16.12.2020
 16.12.2020
@@ -3096,8 +3000,9 @@ Décision
 09.03.2021
 09.03.2021
 09.03.2021
+02.12.2021
 
-50
+812.11
 Entrée en vigueur
 01.03.2021
 01.03.2021
@@ -3142,6 +3047,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 
 Elément
 
@@ -3192,6 +3098,7 @@ Art. 113 al. 1
 Art. 114 al. 1
 Art. 115 al. 1
 Art. 115 al. 1, b
+Art. 104 al. 1
 
 modifié
 modifié
@@ -3236,6 +3143,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 21-001
 21-001
@@ -3280,8 +3188,89 @@ modifié
 21-121
 21-121
 21-121
+22-073
 
-51
+812.11
+Décision
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+07.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+11.09.2024
+
+52
+Entrée en vigueur
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 105
+Art. 105 al. 1
+Art. 105 al. 2
+Art. 105 al. 3
+Art. 105 al. 4
+Art. 105a
+Art. 105b
+Art. 105c
+Art. 22 al. 4
+Art. 153 al. 1
+Art. 153 al. 2
+Art. 153 al. 3
+Art. 153 al. 2a
+
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-086
+22-072
+22-072
+22-072
+25-016
+
+53
 
 812.11
 
@@ -3308,6 +3297,7 @@ Art. 13 al. 1
 Art. 16 al. 3
 Art. 17 al. 1
 Art. 18 al. 3, a
+Art. 22 al. 4
 Art. 25 al. 2
 Art. 26 al. 1
 Art. 34 al. 4
@@ -3330,7 +3320,6 @@ Art. 52
 Art. 52 al. 1
 Art. 55a
 Art. 56
-Art. 56 al. 2
 
 13.06.2013
 16.12.2020
@@ -3350,6 +3339,7 @@ Art. 56 al. 2
 25.11.2020
 25.11.2020
 25.11.2020
+07.03.2022
 25.11.2020
 16.12.2020
 16.12.2020
@@ -3372,7 +3362,6 @@ Art. 56 al. 2
 25.11.2020
 25.11.2020
 25.11.2020
-16.12.2020
 
 Entrée en vigueur
 01.01.2014
@@ -3393,6 +3382,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
 01.01.2022
 01.03.2021
 01.03.2021
@@ -3415,7 +3405,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-01.03.2021
 
 Modification
 
@@ -3433,6 +3422,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -3461,7 +3451,6 @@ titre modifié
 modifié
 introduit
 abrogé
-modifié
 
 13-89
 21-001
@@ -3481,6 +3470,7 @@ modifié
 21-106
 21-106
 21-106
+22-086
 21-106
 21-001
 21-001
@@ -3503,16 +3493,16 @@ modifié
 21-106
 21-106
 21-106
-21-001
 
 812.11
 
-52
+54
 
 Elément
 
 Décision
 
+Art. 56 al. 2
 Art. 56 al. 3
 Art. 57
 Art. 57 al. 1
@@ -3556,9 +3546,9 @@ Art. 92
 Art. 92 al. 1
 Art. 94 al. 1
 Art. 95 al. 1
-Art. 96
 
 16.12.2020
+16.12.2020
 25.11.2020
 25.11.2020
 16.12.2020
@@ -3567,22 +3557,6 @@ Art. 96
 25.11.2020
 25.11.2020
 25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-25.11.2020
-16.12.2020
-16.12.2020
 25.11.2020
 25.11.2020
 25.11.2020
@@ -3590,12 +3564,27 @@ Art. 96
 25.11.2020
 16.12.2020
 16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+25.11.2020
+16.12.2020
+16.12.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+16.12.2020
+16.12.2020
 25.11.2020
 16.12.2020
 25.11.2020
 25.11.2020
 16.12.2020
-25.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
@@ -3605,6 +3594,7 @@ Art. 96
 
 Entrée en vigueur
 01.03.2021
+01.03.2021
 01.01.2022
 01.01.2022
 01.03.2021
@@ -3613,22 +3603,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2022
-01.03.2021
-01.03.2021
 01.01.2022
 01.01.2022
 01.01.2022
@@ -3636,12 +3610,27 @@ Entrée en vigueur
 01.01.2022
 01.03.2021
 01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2022
+01.03.2021
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.03.2021
+01.03.2021
 01.01.2022
 01.03.2021
 01.01.2022
 01.01.2022
 01.03.2021
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -3654,6 +3643,7 @@ Modification
 Référence ROB
 
 modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -3696,9 +3686,9 @@ titre modifié
 modifié
 modifié
 modifié
-titre modifié
 
 21-001
+21-001
 21-106
 21-106
 21-001
@@ -3707,22 +3697,6 @@ titre modifié
 21-106
 21-106
 21-106
-21-106
-21-106
-21-106
-21-106
-21-106
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-21-106
-21-001
-21-001
 21-106
 21-106
 21-106
@@ -3730,12 +3704,27 @@ titre modifié
 21-106
 21-001
 21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-106
+21-001
+21-001
+21-106
+21-106
+21-106
+21-106
+21-106
+21-001
+21-001
 21-106
 21-001
 21-106
 21-106
 21-001
-21-106
 21-106
 21-106
 21-106
@@ -3743,7 +3732,7 @@ titre modifié
 21-106
 21-106
 
-53
+55
 
 812.11
 
@@ -3751,6 +3740,7 @@ Elément
 
 Décision
 
+Art. 96
 Art. 96 al. 1
 Art. 96 al. 1
 Art. 96 al. 2
@@ -3766,7 +3756,16 @@ Art. 100 al. 6
 Art. 100 al. 6, a
 Art. 100 al. 6, b
 Art. 103 al. 1
+Art. 104 al. 1
+Art. 105
 Art. 105 al. 1
+Art. 105 al. 1
+Art. 105 al. 2
+Art. 105 al. 3
+Art. 105 al. 4
+Art. 105a
+Art. 105b
+Art. 105c
 Art. 106 al. 1
 Art. 106 al. 2
 Art. 107 al. 2
@@ -3785,18 +3784,9 @@ Art. 110 al. 2, b
 Art. 110 al. 3
 Art. 110 al. 4
 Art. 110 al. 5
-Art. 111 al. 1
-Art. 111 al. 1
-Art. 112 al. 1
-Art. 112 al. 2
-Art. 112 al. 2
-Art. 113 al. 1
-Art. 114 al. 1
-Art. 115 al. 1
-Art. 115 al. 1
-Art. 115 al. 1, b
 
 25.11.2020
+25.11.2020
 16.12.2020
 25.11.2020
 25.11.2020
@@ -3811,7 +3801,16 @@ Art. 115 al. 1, b
 25.11.2020
 25.11.2020
 16.12.2020
+02.12.2021
+02.12.2021
 16.12.2020
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 09.03.2021
 09.03.2021
 25.11.2020
@@ -3828,49 +3827,13 @@ Art. 115 al. 1, b
 09.03.2021
 09.03.2021
 09.03.2021
-09.03.2021
-09.03.2021
-25.11.2020
-16.12.2020
-16.12.2020
-16.12.2020
-09.03.2021
-09.03.2021
-09.03.2021
-16.12.2020
 09.03.2021
 09.03.2021
 
 Entrée en vigueur
 01.01.2022
-01.03.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
 01.01.2022
 01.03.2021
-01.03.2021
-01.03.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.03.2021
-01.03.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.03.2021
-01.01.2022
-01.01.2022
-01.03.2021
-01.01.2022
-01.03.2021
-01.01.2022
-01.03.2021
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -3884,6 +3847,32 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.03.2021
+01.01.2023
+01.01.2023
+01.03.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2022
+01.03.2021
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2022
 01.01.2022
 
@@ -3891,6 +3880,7 @@ Modification
 
 Référence ROB
 
+titre modifié
 modifié
 modifié
 modifié
@@ -3907,6 +3897,15 @@ introduit
 introduit
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 introduit
 modifié
@@ -3925,18 +3924,9 @@ introduit
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 21-106
+21-106
 21-001
 21-106
 21-106
@@ -3951,7 +3941,16 @@ modifié
 21-106
 21-106
 21-001
+22-073
+22-073
 21-001
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
+22-073
 21-121
 21-121
 21-106
@@ -3968,27 +3967,27 @@ modifié
 21-121
 21-121
 21-121
-21-121
-21-121
-21-106
-21-001
-21-001
-21-001
-21-121
-21-121
-21-121
-21-001
 21-121
 21-121
 
 812.11
 
-54
+56
 
 Elément
 
 Décision
 
+Art. 111 al. 1
+Art. 111 al. 1
+Art. 112 al. 1
+Art. 112 al. 2
+Art. 112 al. 2
+Art. 113 al. 1
+Art. 114 al. 1
+Art. 115 al. 1
+Art. 115 al. 1
+Art. 115 al. 1, b
 Art. 115 al. 3
 Art. 116 al. 1
 Art. 117 al. 1
@@ -4023,16 +4022,17 @@ Art. 130 al. 1
 Art. 130 al. 1, a
 Art. 130 al. 1, b
 Art. 130 al. 1, c
-Art. 131 al. 1
-Art. 131 al. 2
-Art. 132 al. 1
-Art. 132 al. 2
-Art. 132 al. 3
-Art. 137 al. 2
-Art. 139 al. 2
-Art. 150 al. 1
-Art. 154 al. 1
 
+25.11.2020
+16.12.2020
+16.12.2020
+16.12.2020
+09.03.2021
+09.03.2021
+09.03.2021
+16.12.2020
+09.03.2021
+09.03.2021
 16.12.2020
 16.12.2020
 13.06.2018
@@ -4067,17 +4067,18 @@ Art. 154 al. 1
 25.11.2020
 25.11.2020
 25.11.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-13.06.2018
-16.12.2020
-16.12.2020
-16.12.2020
 
 Entrée en vigueur
+01.01.2022
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
 01.03.2021
 01.03.2021
 01.02.2019
@@ -4112,20 +4113,21 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.02.2019
-01.03.2021
-01.03.2021
-01.03.2021
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4160,6 +4162,107 @@ modifié
 introduit
 introduit
 introduit
+
+21-106
+21-001
+21-001
+21-001
+21-121
+21-121
+21-121
+21-001
+21-121
+21-121
+21-001
+21-001
+19-003
+19-003
+21-001
+21-001
+21-001
+21-106
+21-001
+21-001
+21-001
+21-001
+21-001
+21-106
+21-001
+21-106
+21-106
+21-106
+21-106
+21-106
+21-001
+21-106
+21-106
+21-106
+21-106
+21-001
+21-106
+21-106
+21-106
+21-001
+21-106
+21-106
+21-106
+21-106
+
+57
+
+812.11
+
+Elément
+
+Décision
+
+Art. 131 al. 1
+Art. 131 al. 2
+Art. 132 al. 1
+Art. 132 al. 2
+Art. 132 al. 3
+Art. 137 al. 2
+Art. 139 al. 2
+Art. 150 al. 1
+Art. 153 al. 1
+Art. 153 al. 2
+Art. 153 al. 2a
+Art. 153 al. 3
+Art. 154 al. 1
+
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+13.06.2018
+16.12.2020
+16.12.2020
+08.03.2022
+08.03.2022
+11.09.2024
+08.03.2022
+16.12.2020
+
+Entrée en vigueur
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.02.2019
+01.03.2021
+01.03.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.03.2021
+
+Modification
+
+Référence ROB
+
 modifié
 modifié
 modifié
@@ -4168,48 +4271,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
 modifié
 
 21-001
 21-001
-19-003
-19-003
-21-001
-21-001
-21-001
-21-106
-21-001
-21-001
-21-001
-21-001
-21-001
-21-106
-21-001
-21-106
-21-106
-21-106
-21-106
-21-106
-21-001
-21-106
-21-106
-21-106
-21-106
-21-001
-21-106
-21-106
-21-106
-21-001
-21-106
-21-106
-21-106
-21-106
-21-001
-21-001
 21-001
 21-001
 21-001
 19-003
 21-001
 21-001
+22-072
+22-072
+25-016
+22-072
 21-001
