@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/804"
 title: "Ordinanza del 22 novembre 2006 concernente l'alta vigilanza sulla esecuzione e sul fallimento (OAV-LEF)"
 short: "OAV-LEF"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/804/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2006-804-20120101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/804/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-804-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’alta vigilanza sulla esecuzione<br>e sul fallimento
 
 (OAV-LEF)
 
-del 22 novembre 2006 (Stato 1° gennaio 2012) (Stato 1° gennaio 2012)
+del 22 novembre 2006 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -26,15 +26,18 @@ ordina:
 
 ###### Art. 1 Autorità competente
 
-L’Ufficio federale di giustizia esercita l’alta vigilanza sull’esecuzione e sul fallimento. Il servizio incaricato dell'alta vigilanza in materia di LEF è autorizzato a sbrigare autonomamente le pratiche seguenti:
+L’Ufficio federale di giustizia esercita l’alta vigilanza sull’esecuzione e sul fallimento. A questo scopo gestisce il servizio incaricato dell’alta vigilanza in materia di LEF. Tale servizio è autorizzato ad adempiere autonomamente i compiti seguenti:[^2]
 
 - a. emanare istruzioni, circolari e raccomandazioni destinate alle autorità cantonali di vigilanza, agli uffici d’esecuzione e fallimenti nonché agli organi d’esecuzione esterni all’ufficio, per l’applicazione corretta e uniforme della LEF;
-- b. redigere modelli per i moduli da utilizzare nelle procedure d’esecuzione e di fallimento;
-- c. eseguire ispezioni delle autorità cantonali di vigilanza, degli uffici d’esecuzione e fallimenti nonché degli organi d’esecuzione esterni all’ufficio.
+- b.[^3] i compiti conferitigli dal regolamento del 5 giugno 1996[^4] sui formulari e registri da impiegare in tema d’esecuzione e di fallimento e sulla contabilità;
+- c. eseguire ispezioni delle autorità cantonali di vigilanza, degli uffici d’esecuzione e fallimenti nonché degli organi d’esecuzione esterni all’ufficio;
+- d.[^5] i compiti conferitigli dal Dipartimento federale di giustizia e polizia secondo l’articolo 14 capoverso 1 dell’ordinanza del 18 giugno 2010[^6] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
 
 ###### Art. 2 Rapporti
 
-Le autorità cantonali di vigilanza fanno rapporto almeno ogni due anni all’Ufficio federale di giustizia in merito:
+<sup>1</sup>
+
+L’autorità di vigilanza cantonale superiore o l’autorità di vigilanza cantonale unica fa rapporto ogni anno al servizio incaricato dell’alta vigilanza in materia di LEF presso l’Ufficio federale di giustizia in merito:[^7]
 
 - a. alle ispezioni effettuate presso gli uffici d’esecuzione e fallimenti;
 - b. all’attività delle autorità inferiori e superiori di vigilanza inclusa la panoramica statistica dei ricorsi e del tempo impiegato per la loro evasione;
@@ -42,11 +45,13 @@ Le autorità cantonali di vigilanza fanno rapporto almeno ogni due anni all’Uf
 - d. alle istruzioni destinate agli uffici;
 - e. alle difficoltà constatate nell’applicazione della legge.
 
+<sup>2</sup> Il servizio incaricato dell’alta vigilanza in materia di LEF presso l’Ufficio federale di giustizia può emanare istruzioni sulla forma dei rapporti.[^8]
+
 ###### Art. 3 Commissione federale in materia di esecuzione e fallimento
 
 <sup>1</sup> La Commissione federale in materia di esecuzione e fallimento consiglia l'Ufficio federale di giustizia nell’esercizio dell’alta vigilanza. La consulenza comprende in particolare questioni inerenti alla legislazione e all’applicazione del diritto.
 
-<sup>2</sup> Il Consiglio federale ne nomina i membri. La Commissione si compone al massimo di dieci membri.[^2]
+<sup>2</sup> Il Consiglio federale ne nomina i membri. La Commissione si compone al massimo di dieci membri.[^9]
 
 <sup>3</sup> La presidenza spetta al capo del servizio incaricato dell’alta vigilanza in materia di LEF. Il servizio assume la segreteria.
 
@@ -59,4 +64,11 @@ Le vigenti ordinanze, istruzioni e circolari del Tribunale federale continuano a
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
 [^1]: RS 281.1
-[^2]: Nuovo testo giusta il n. I 3.1 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^2]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 662).
+[^3]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 662).
+[^4]: RS 281.31
+[^5]: Introdotta dal n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 662).
+[^6]: RS 272.1
+[^7]: Nuovo testo giusta il n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 662).
+[^8]: Introdotto dal n. I dell’O del 26 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 662).
+[^9]: Nuovo testo giusta il n. I 3.1 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
