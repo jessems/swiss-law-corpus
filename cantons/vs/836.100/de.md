@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.100"
 title: "Kantonale Verordnung über die Familienzulagen"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.100/versions/2471/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.100/versions/3104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung über die Familienzulagen
 
 (kFamZV)
 
-vom 14.01.2009 (Stand 01.01.2019)
+vom 14.01.2009 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -178,6 +178,8 @@ beschliesst:
 ###### Art. 24 Beiträge
 
 <sup>1</sup> Die Familienzulagekassen setzen einen einzigen Beitragssatz für alle im Kanton angeschlossenen Arbeitgeber fest.
+
+<sup>2</sup> Der Staatsrat legt den Beitragssatz der Arbeitnehmenden fest, indem er insbesondere die Entwicklung des mittleren Finanzierungssatzes der Zulagen für die Arbeitnehmer berücksichtigt, um eine gerechte Verteilung der Finanzierung der Familienzulagen zwischen Arbeitgebern und Arbeitnehmern sicherzustellen. \*
 
 ###### Art. 25 Reservefonds
 
@@ -579,6 +581,7 @@ CSW BO/Abl. 5/2009
 | 31.10.2018 | 01.01.2019 | Art. 55 Abs. 5 | eingefügt | RO/AGS 2018-064 |
 | 31.10.2018 | 01.01.2019 | Art. 55 Abs. 6 | eingefügt | RO/AGS 2018-064 |
 | 31.10.2018 | 01.01.2019 | Art. 70 Abs. 7 | eingefügt | RO/AGS 2018-064 |
+| 07.12.2022 | 01.01.2023 | Art. 24 Abs. 2 | eingefügt | RO/AGS 2022-100 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -588,6 +591,7 @@ CSW BO/Abl. 5/2009
 | Art. 4 Abs. 2 | 10.01.2013 | 01.01.2013 | eingefügt | BO/Abl. 3/2013 |
 | Art. 20 | 23.06.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 27/2010 |
 | Art. 23 Abs. 1 | 10.01.2013 | 01.01.2013 | geändert | BO/Abl. 3/2013 |
+| Art. 24 Abs. 2 | 07.12.2022 | 01.01.2023 | eingefügt | RO/AGS 2022-100 |
 | Art. 28 Abs. 1 | 10.01.2013 | 01.01.2013 | geändert | BO/Abl. 3/2013 |
 | Art. 28 Abs. 2 | 10.01.2013 | 01.01.2013 | geändert | BO/Abl. 3/2013 |
 | Art. 28 Abs. 3 | 10.10.2013 | 01.01.2013 | aufgehoben | BO/Abl. 3/2013 |
