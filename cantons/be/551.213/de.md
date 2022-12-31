@@ -3,198 +3,112 @@ jurisdiction: "BE"
 number: "551.213"
 title: "Kantonale Verordnung über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188438/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32611"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Kantonale Verordnung über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen (SMSV)
 
-551.213
-
-Kantonale Verordnung über Massnahmen zur Unterstützung der
-Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen (SMSV)
-vom 22.04.2020 (Stand 01.06.2020)
+vom 22.04.2020 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 8 Absatz 1 und 2 Buchstabe a und d des Polizeigesetzes
-vom 10. Februar 2019 (PolG)1),
+
+gestützt auf Artikel 8 Absatz 1 und 2 Buchstabe a und d des Polizeigesetzes vom 10. Februar 2019 (PolG)[^1],
+
 auf Antrag der Sicherheitsdirektion,
+
 beschliesst:
-Art. 1
-Gegenstand
-1
-Diese Verordnung regelt die Gewährung von Finanzhilfen des Kantons an Organisationen, die Massnahmen in der Schweiz durchführen, um bestimmte
-Minderheiten vor Angriffen zu schützen, die im Zusammenhang mit terroristischen oder gewalttätig-extremistischen Aktivitäten im Sinne von Artikel 19 Absatz 2 Buchstabe a und e des Bundesgesetzes vom 25. September 2015 über
-den Nachrichtendienst (Nachrichtendienstgesetz, NDG) 2) stehen.
-2
 
-Die Bestimmungen des Staatsbeitragsrechts sind zu beachten.
+###### Art. 1 Gegenstand
 
-Art. 2
-Beitragsberechtigte Massnahmen
-1
-Der Kanton kann Finanzhilfen für Massnahmen mit folgenden Zwecken
-gewähren:
-a
-b
+<sup>1</sup> Diese Verordnung regelt die Gewährung von Finanzhilfen des Kantons an Organisationen, die Massnahmen in der Schweiz durchführen, um bestimmte Minderheiten vor Angriffen zu schützen, die im Zusammenhang mit terroristischen oder gewalttätig-extremistischen Aktivitäten im Sinne von Artikel 19 Absatz 2 Buchstabe a und e des Bundesgesetzes vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG)[^2] stehen.
 
-1)
+<sup>2</sup> Die Bestimmungen des Staatsbeitragsrechts sind zu beachten.
 
-Schutz baulicher, technischer oder organisatorischer Art zur Verhinderung
-von Straftaten,
-Ausbildung für Mitglieder von Minderheiten mit besonderen Schutzbedürfnissen in den Bereichen Risikoerkennung und Bedrohungsabwehr, wobei
-die Ausbildung an Waffen gemäss Artikel 4 Absatz 1 des Bundesgesetzes
-vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG)3) ausgeschlossen ist.
+###### Art. 2 Beitragsberechtigte Massnahmen
 
-BSG 551.1
-SR 121
-3)
-SR 514.54
-* Änderungstabellen am Schluss des Erlasses
-20-035
-2)
+<sup>1</sup> Der Kanton kann Finanzhilfen für Massnahmen mit folgenden Zwecken gewähren:
 
-551.213
+- a Schutz baulicher, technischer oder organisatorischer Art zur Verhinderung von Straftaten,
+- b Ausbildung für Mitglieder von Minderheiten mit besonderen Schutzbedürfnissen in den Bereichen Risikoerkennung und Bedrohungsabwehr, wobei die Ausbildung an Waffen gemäss Artikel 4 Absatz 1 des Bundesgesetzes vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG)[^3] ausgeschlossen ist.
 
-2
+###### Art. 3 Voraussetzung
 
-Art. 3
-Voraussetzung
-1
-Voraussetzung für die Gewährung von Finanzhilfen bildet die Gewährung von
-Finanzhilfen des Bundes im Sinne von Artikel 9 Absatz 2 der Verordnung vom
-9. Oktober 2019 über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen (VSMS)1).
-Art. 4
-Grundsätze
-1
-Es besteht kein Anspruch auf Finanzhilfen.
-2
+<sup>1</sup> Voraussetzung für die Gewährung von Finanzhilfen bildet die Gewährung von Finanzhilfen des Bundes im Sinne von Artikel 9 Absatz 2 der Verordnung vom 9. Oktober 2019 über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen (VSMS)[^4].
 
-Übersteigen die beantragten Finanzhilfen die gemäss Voranschlagskredit verfügbaren Mittel, so erstellt die Sicherheitsdirektion gestützt auf Artikel 16 Absatz 2 des Staatsbeitragsgesetzes vom 16. September 1992 (StBG) 2) eine Prioritätenordnung nach folgenden Kriterien:
-a
-b
-c
+###### Art. 4 Grundsätze
 
-Dringlichkeit der Massnahme,
-Qualität der Massnahme,
-Effizienz des Mitteleinsatzes.
+<sup>1</sup> Es besteht kein Anspruch auf Finanzhilfen.
 
-Art. 5
-Begrenzung der Finanzhilfen
-1
-Die Finanzhilfe beträgt im Verhältnis zur Finanzhilfe des Bundes
-a
-b
+<sup>2</sup> Übersteigen die beantragten Finanzhilfen die gemäss Budgetkredit verfügbaren Mittel, so erstellt die Sicherheitsdirektion gestützt auf Artikel 16 Absatz 2 des Staatsbeitragsgesetzes vom 16. September 1992 (StBG)[^5] eine Prioritätenordnung nach folgenden Kriterien: \*
 
-50 Prozent,
-bis zu 80 Prozent, wenn die Realisierung der Massnahme ansonsten nicht
-möglich oder zumutbar wäre.
-2
-Sie reduziert sich um die Beiträge der Gemeinden.
-Art. 6
-Verfahren
-1
-Gesuche um Finanzhilfen sind mit der folgenden Beilage an die Kantonspolizei zu richten:
-a
-b
+- a Dringlichkeit der Massnahme,
+- b Qualität der Massnahme,
+- c Effizienz des Mitteleinsatzes.
 
-Verfügung gemäss Artikel 9 Absatz 2 Buchstabe a VSMS oder
-öffentlich-rechtlicher Vertrag gemäss Artikel 9 Absatz 2 Buchstabe b
-VSMS.
-2
-Die Kantonspolizei nimmt lediglich eine formelle Prüfung vor und leitet das
-Gesuch samt Beilage an die Sicherheitsdirektion weiter.
-3
+###### Art. 5 Begrenzung der Finanzhilfen
 
-a
-b
-1)
-2)
+<sup>1</sup> Die Finanzhilfe beträgt im Verhältnis zur Finanzhilfe des Bundes
 
-Die Sicherheitsdirektion
-nimmt bei Bedarf weitere Sachverhaltsabklärungen vor und
-entscheidet über die Ablehnung von Gesuchen und im Rahmen ihrer Finanzkompetenz über die Gewährung von Finanzhilfen, oder
-SR 311.039.6
-BSG 641.1
+- a 50 Prozent,
+- b bis zu 80 Prozent, wenn die Realisierung der Massnahme ansonsten nicht möglich oder zumutbar wäre.
 
-3
-c
+<sup>2</sup> Sie reduziert sich um die Beiträge der Gemeinden.
 
-551.213
-leitet das Gesuch an das finanzkompetente Organ weiter.
+###### Art. 6 Verfahren
 
-Art. 7
-Mitwirkungs- und Auskunftspflicht
-1
-Die Beitragsempfängerinnen und -empfänger haben der Kantonspolizei jede
-Änderung der Verfügung oder des öffentlich-rechtlichen Vertrags gemäss Artikel 9 Absatz 2 VSMS umgehend zu melden.
-2
+<sup>1</sup> Gesuche um Finanzhilfen sind mit der folgenden Beilage an die Kantonspolizei zu richten:
 
-Sie haben der Kantonspolizei einen Schlussbericht und eine Schlussabrechnung einzureichen, die
-a
-b
+- a Verfügung gemäss Artikel 9 Absatz 2 Buchstabe a VSMS oder
+- b öffentlich-rechtlicher Vertrag gemäss Artikel 9 Absatz 2 Buchstabe b VSMS.
 
-den Verlauf und das Ergebnis der unterstützten Massnahme darlegen,
-Rechenschaft über die verfügungs- oder vertragskonforme Verwendung
-der Finanzhilfe ablegen.
-3
-Im Übrigen richten sich die Mitwirkungs- und Auskunftspflichten nach Artikel 8
-StBG.
-Art. 8
-Offenlegung der Unterstützung durch den Kanton
-1
-Die Beitragsempfängerinnen und -empfänger sind verpflichtet, in ihren
-Jahresberichten und in den öffentlichen Projektunterlagen auf die vom Kanton
-erhaltene Finanzhilfe hinzuweisen.
-Art. 9
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Juni 2020 in Kraft.
+<sup>2</sup> Die Kantonspolizei nimmt lediglich eine formelle Prüfung vor und leitet das Gesuch samt Beilage an die Sicherheitsdirektion weiter.
 
-Bern, 22. April 2020
+<sup>3</sup> Die Sicherheitsdirektion
 
-Im Namen des Regierungsrates
-Der Präsident: Ammann
-Der Staatsschreiber: Auer
+- a nimmt bei Bedarf weitere Sachverhaltsabklärungen vor und
+- b entscheidet über die Ablehnung von Gesuchen und im Rahmen ihrer Finanzkompetenz über die Gewährung von Finanzhilfen, oder
+- c leitet das Gesuch an das finanzkompetente Organ weiter.
 
-551.213
+###### Art. 7 Mitwirkungs- und Auskunftspflicht
 
-4
+<sup>1</sup> Die Beitragsempfängerinnen und -empfänger haben der Kantonspolizei jede Änderung der Verfügung oder des öffentlich-rechtlichen Vertrags gemäss Artikel 9 Absatz 2 VSMS umgehend zu melden.
+
+<sup>2</sup> Sie haben der Kantonspolizei einen Schlussbericht und eine Schlussabrechnung einzureichen, die
+
+- a den Verlauf und das Ergebnis der unterstützten Massnahme darlegen,
+- b Rechenschaft über die verfügungs- oder vertragskonforme Verwendung der Finanzhilfe ablegen.
+
+<sup>3</sup> Im Übrigen richten sich die Mitwirkungs- und Auskunftspflichten nach Artikel 8 StBG.
+
+###### Art. 8 Offenlegung der Unterstützung durch den Kanton
+
+<sup>1</sup> Die Beitragsempfängerinnen und -empfänger sind verpflichtet, in ihren Jahresberichten und in den öffentlichen Projektunterlagen auf die vom Kanton erhaltene Finanzhilfe hinzuweisen.
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2020 in Kraft.
+
+Bern, 22. April 2020 Im Namen des Regierungsrates Der Präsident: Ammann Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-22.04.2020
 
-Inkrafttreten
-01.06.2020
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-20-035
-
-5
-
-551.213
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 22.04.2020 | 01.06.2020 | Erlass | Erstfassung | 20-035 |
+| 16.11.2022 | 01.01.2023 | Art. 4 Abs. 2 | geändert | 22-099 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-22.04.2020
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.04.2020 | 01.06.2020 | Erstfassung | 20-035 |
+| Art. 4 Abs. 2 | 16.11.2022 | 01.01.2023 | geändert | 22-099 |
 
-Inkrafttreten
-01.06.2020
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-20-035
+[^1]: BSG 551.1
+[^2]: SR 121
+[^3]: SR 514.54
+[^4]: SR 311.039.6
+[^5]: BSG 641.1
