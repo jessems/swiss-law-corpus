@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.215"
 title: "Besondere Studienordnung für den Master of Arts in Design der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/133320/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23755"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ praxis, -forschung und -vermittlung. Es ist durch die gestaltungs- und
 forschungsmethodische Analyse, Anwendung und Entwicklung von
 Gestaltungswissen, -konzepten und -verfahren geprägt.
 
-1. 4. 19 - 104
+1. 1. 23 - 119
 
 1
 
@@ -130,7 +130,7 @@ ständig und bestimmt den Termin zur Eignungsabklärung.
 eine Person aus dem Mittelbau sein.
 3 Die Vertiefungsleiterin oder der Vertiefungsleiter stellt aufgrund
 der Ergebnisse der Prüfungskommission Antrag an die Studiengangsleitung. Diese entscheidet über die definitive Zulassung zum Studium.
-1. 4. 19 - 104
+1. 1. 23 - 119
 
 3
 
@@ -219,7 +219,7 @@ h. weitere vor der Bewertung zu nennende disziplinspezifische Kriterien.
 3 Zuständig für die Beurteilung der Leistungsnachweise sind die für
 die Module verantwortlichen Dozierenden. In Zweifelsfällen entscheidet die Studiengangsleitung.
 
-1. 4. 19 - 104
+1. 1. 23 - 119
 
 5
 
@@ -308,7 +308,7 @@ dem Fachgebiet zur Bewertung des gestalterisch-praktischen Teils.
 3 Die Prüfungskommission ist verantwortlich für die Durchführung
 und Bewertung der Diplomarbeit gemäss §§ 16 und 17.
 
-1. 4. 19 - 104
+1. 1. 23 - 119
 
 7
 
@@ -393,7 +393,7 @@ liche Unterlagen müssen die bisherigen nachgewiesenen Studienleistungen und bes
 2 Ein Wechsel erfolgt auf Semesterbeginn. Die Studiengangsleitung bestimmt den Termin zur fachlichen Eignungsabklärung. In der
 Regel wird dieser auf das Ende des vorangehenden Semesters angesetzt.
 
-1. 4. 19 - 104
+1. 1. 23 - 119
 
 9
 
@@ -458,8 +458,8 @@ Master of Arts in Design – ZHdK
 G. Diplom
 § 30. 1 Der Mastertitel wird verliehen, wenn 90 ECTS-Punkte Diplom
 erreicht und beide Teile der Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
-2 Der Masterstudiengang wird mit dem Titel «Master of Arts ZFH
-in Design mit Vertiefung in [gewählter Vertiefung]» abgeschlossen.
+2 Der Masterstudiengang wird mit dem Titel «Master of Arts ZHdK
+in Design mit Vertiefung in [gewählter Vertiefung]» abgeschlossen.4
 
 H. Schlussbestimmungen
 § 31. Diese Studienordnung ersetzt die Besondere Studienordnung Aufhebung bisfür den Master of Arts in Design der Zürcher Hochschule der Künste herigen Rechts
@@ -478,7 +478,9 @@ Masterschwerpunkt «Erkenntnis-Visualisierung» in der Vertiefung
 
 OS 73, 454; Begründung siehe ABl 2018-09-21. Vom Fachhochschulrat genehmigt am 4. September 2018.
 2 Inkrafttreten: 1. Februar 2019.
-3 LS 414.262.
-1. 4. 19 - 104
+3 Obsolet.
+4 Fassung gemäss B vom 24. August 2022 (OS 77, 578; ABl 2022-10-28). In Kraft
+seit 1. Januar 2023.
+1. 1. 23 - 119
 
 11
