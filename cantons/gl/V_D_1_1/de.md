@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V D/1/1"
 title: "Gesetz über die Kantonale Sachversicherung Glarus"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/1/1/versions/1653/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/1/1/versions/2358/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7587"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Kantonale Sachversicherung Glarus
 
 (Sachversicherungsgesetz, SachVG)
 
-Vom 02.05.2010 (Stand 01.09.2014)
+Vom 02.05.2010 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -119,11 +119,13 @@ beschliesst:
 
 <sup>4</sup> Der Verwandtenausschluss im Verwaltungsrat richtet sich nach Artikel 76 Absatz 1 der Kantonsverfassung[^3].
 
-## 2.4. Revision
+## 2.4. Rechnungslegung und Revision \*
 
 ###### Art. 11
 
 <sup>1</sup> Die Glarnersach stellt im Geschäftsbericht ihre Vermögens-, Finanz- und Ertragslage getrennt nach den Aufgabenbereichen gemäss Artikel 2 Absatz 1 dar.
+
+<sup>1a</sup> Die Rechnungslegung erfolgt nach anerkannten Standards und Regeln. Die Bestimmungen des Finanzhaushaltsrechts sind nicht anwendbar. \*
 
 <sup>2</sup> Der Regierungsrat beauftragt auf Vorschlag des Verwaltungsrats jeweils für ein Jahr eine befähigte externe Revisionsstelle mit der Prüfung, ob die Geschäftstätigkeit (Buchführung, Geschäftsbericht usw.) den gesetzlichen Vorgaben, den anerkannten Standards sowie den versicherungstechnischen Grundsätzen entspricht. Die Revisionsstelle erstattet Bericht an den Verwaltungsrat zuhanden des Regierungsrates.
 
@@ -172,6 +174,10 @@ beschliesst:
 <sup>1</sup> Die Auskunftspflicht der kantonalen Verwaltungsstellen und Behörden entspricht derjenigen der Gemeinden, insbesondere haben Kantonspolizei, Staatsanwaltschaft und Gerichte im Rahmen der prozessrechtlichen Bestimmungen die erforderlichen Auskünfte zu erteilen und der Glarnersach die entsprechenden Unterlagen zur Verfügung zu stellen, soweit das zur Erledigung von Schadenfällen nötig ist.
 
 <sup>2</sup> Die gegenseitige Abgeltung von Leistungen zwischen der Glarnersach und anderen Verwaltungsstellen bestimmt der Regierungsrat nach Rücksprache mit dem Verwaltungsrat.
+
+###### Art. 17a \* Datenbearbeitung
+
+<sup>1</sup> Die Glarnersach ist befugt, die zur Erfüllung ihrer Aufgaben geeigneten und erforderlichen Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten und Profiling zu betreiben. Sie darf Personendaten, einschliesslich besonders schützenswerter Personendaten, an Dritte bekanntgeben, sofern dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 
 # 6. Gebäudeversicherung im Monopol
 
@@ -618,6 +624,9 @@ SBE XI/7 441
 |---|---|---|---|---|
 | 02.05.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/7 441 |
 | 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, d. | geändert | SBE 2014 41 |
+| 05.09.2021 | 01.01.2023 | Art. 17a | eingefügt | SBE 2022 47 |
+| 01.05.2022 | 01.01.2023 | Titel 2.4. | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.01.2023 | Art. 11 Abs. 1a | eingefügt | SBE 2022 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -625,6 +634,9 @@ SBE XI/7 441
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/7 441 |
 | Art. 2 Abs. 1, d. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Titel 2.4. | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 30 |
+| Art. 11 Abs. 1a | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 30 |
+| Art. 17a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
 
 [^1]: GS I A/1/1
 [^2]: GS II A/6/1
