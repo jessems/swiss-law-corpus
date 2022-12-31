@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192730/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245013/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha davart ils supplements
 da famiglia (DERtLSF)
-dals 28-10-2008 (versiun dals 01-01-2021)
+dals 28-10-2008 (versiun dals 01-01-2023)
 
 relaschadas da la regenza ils 28 d'october 2008
 
@@ -22,10 +22,8 @@ Art. 1
 Tariffas dals supplements
 1
 La tariffa minimala dal supplement da famiglia importa mintga mais:
-a)
-220 francs per il supplement per uffants;
-b)
-270 francs per il supplement per scolaziun.
+a) * 230 francs per il supplement per uffants;
+b) * 280 francs per il supplement per scolaziun.
 2
 La cassa da cumpensaziun per famiglias dal chantun Grischun paja la tariffa
 minimala.
@@ -141,10 +139,10 @@ Art. 9
 Cassas da cumpensaziun per famiglias che vegnan manadas da
 cassas da cumpensaziun da la AVS
 1
-Cassas da cumpensaziun per famiglias tenor l'artitgel 14 litera c LSFam 1) pon
+Cassas da cumpensaziun per famiglias tenor l'artitgel 14 litera c LSFam 2) pon
 cumenzar cun lur activitad commerziala en il Grischun mintgamai il cumenzament
 da l'onn. L'annunzia tenor l'artitgel 14 alinea 4 da la lescha davart ils supplements da
-famiglia (LSF)2) sto vegnir inoltrada a la cassa chantunala fin ils 30 da settember da
+famiglia (LSF)3) sto vegnir inoltrada a la cassa chantunala fin ils 30 da settember da
 l'onn che preceda l'onn, il qual cumenza l'activitad commerziala.
 2
 Cassas da cumpensaziun per famiglias tenor l'artitgel 14 litera c LSFam ston
@@ -161,9 +159,14 @@ chantun;
 d)
 ina glista da las lavurantas e dals lavurants che vegnan occupads da lur
 commembras e da lur commembers sin territori chantunal.
-
-1)
+3
+Patrunas e patruns, persunas cun activitad da gudogn independenta sco er
+lavurantas e lavurants da patrunas e da patruns che n'han betg in'obligaziun da pajar
+contribuziuns e che appartegnan ad ina cassa da cumpensaziun da la AVS, che
+maina ina cassa da cumpensaziun per famiglias en il chantun Grischun, ston sa
+participar a questa cassa da cumpensaziun per famiglias. *
 2)
+3)
 
 CS 836.2
 DG 548.100
@@ -171,14 +174,8 @@ DG 548.100
 3
 
 548.120
-3
-
-Patrunas e patruns, persunas cun activitad da gudogn independenta sco er
-lavurantas e lavurants da patrunas e da patruns che n'han betg in'obligaziun da pajar
-contribuziuns e che appartegnan ad ina cassa da cumpensaziun da la AVS, che maina
-ina cassa da cumpensaziun per famiglias en il chantun Grischun, ston sa participar a
-questa cassa da cumpensaziun per famiglias. *
 4
+
 Ad ina cassa da cumpensaziun per famiglias tenor l'artitgel 14 litera c LSFam che
 n'observan betg las prescripziuns chantunalas e che na garantescha uschia betg
 in'execuziun confurma a la LSFam ed a las disposiziuns chantunalas poi vegnir
@@ -197,16 +194,16 @@ Art. 11 *
 Controlla da l'obligaziun d'associaziun
 1
 Las cassas da cumpensaziun per famiglias che vegnan manadas sin basa privata sco
-er da cassas da cumpensaziun da la AVS ston inoltrar a l'institut d'assicuranza sociala
-dal chantun Grischun (IAS) ina glista da tut las patrunas e da tut ils patruns sco er da
-tut las persunas cun activitad da gudogn independenta ch'èn associads ad ellas e
-communitgar permanentamain las midadas dal dumber da commembras e da
+er da cassas da cumpensaziun da la AVS ston inoltrar a l'institut d'assicuranza
+sociala dal chantun Grischun (IAS) ina glista da tut las patrunas e da tut ils patruns
+sco er da tut las persunas cun activitad da gudogn independenta ch'èn associads ad
+ellas e communitgar permanentamain las midadas dal dumber da commembras e da
 commembers.
 Art. 12
 Statistica
 1
 La cassa chantunala rimna las datas statisticas en il senn da l'artitgel 20 da
-l'ordinaziun davart ils supplements da famiglia (OSFam) 1)| tar las cassas da
+l'ordinaziun davart ils supplements da famiglia (OSFam)4)| tar las cassas da
 cumpensaziun per famiglias.
 
 3. Finanziaziun e gulivaziun da grevezzas
@@ -214,23 +211,22 @@ Art. 13
 Tariffas da contribuziun
 1
 Las patrunas ed ils patruns ch'èn associads a la cassa da cumpensaziun per
-famiglias dal chantun Grischun prestan ina contribuziun dad 1,65 pertschient da
+famiglias dal chantun Grischun prestan ina contribuziun dad 1,60 pertschient da
 l'entrada da las lavurantas e dals lavurants ch'è suttamessa a las contribuziuns da la
 AVS. *
+2
+Las persunas cun activitad da gudogn independenta e las lavurantas ed ils lavurants
+ch'èn associads ad ellas e che han patrunas e patruns che n'han betg in'obligaziun da
+pajar contribuziuns, prestan ina contribuziun dad 1,60 pertschient da l'entrada ch'è
+suttamessa a las contribuziuns da la AVS. *
 
-1)
+4)
 
 4
 
 CS 836.21
 
 548.120
-2
-
-Las persunas cun activitad da gudogn independenta e las lavurantas ed ils lavurants
-ch'èn associads ad ellas e che han patrunas e patruns che n'han betg in'obligaziun da
-pajar contribuziuns, prestan ina contribuziun dad 1,65 pertschient da l'entrada ch'è
-suttamessa a las contribuziuns da la AVS. *
 Art. 14 *
 Fixaziun da las contribuziuns
 1
@@ -275,41 +271,42 @@ Art. 16
 Dispitas pervia da l'appartegnientscha a la cassa
 1
 La cumpetenza da decider davart dispitas pervia da l'appartegnientscha a la cassa
-en il senn da l'artitgel 23 alinea 1 LSF 1) vegn surdada al departament d'economia
+en il senn da l'artitgel 23 alinea 1 LSF 5) vegn surdada al departament d'economia
 publica e fatgs socials.
 
-1)
-
-DG 548.100
-
-5
-
-548.120
 5. Disposiziuns finalas
 Art. 17
 Aboliziun dal dretg vertent
 1
 Las disposiziuns executivas tar la lescha davart ils supplements da famiglia dal 1.
-da zercladur 20042) vegnan abolidas.
+da zercladur 20046) vegnan abolidas.
+
+5)
+6)
+
+DG 548.100
+CUL 2004, FUC 4281; CUL 2006, FUC 4409 e CUL 2006, FUC 4410
+
+5
+
+548.120
 Art. 18 *
 Cunvegnas interchantunalas
 1
 Per la subordinaziun da filialas po la cassa da cumpensaziun per famiglias dal
 chantun Grischun fixar cun auters chantuns u cun cassas extrachantunalas da
-cumpensaziun per famiglias regulaziuns che divergeschan da la LSFam 3).
+cumpensaziun per famiglias regulaziuns che divergeschan da la LSFam7).
 Art. 19
 Entrada en vigur
 1
 La regenza fixescha il termin da l'entrada en vigur da questas disposiziuns
-executivas4).
+executivas8).
 
-2)
-3)
-4)
+7)
+8)
 
 6
 
-CUL 2004, FUC 4281; CUL 2006, FUC 4409 e CUL 2006, FUC 4410
 CS 836.2
 messas en vigur cun CR dals 28 d'october 2008 per il 1. da schaner 2009
 
@@ -332,6 +329,10 @@ Conclus
 24-10-2017
 12-11-2019
 27-10-2020
+11-10-2022
+11-10-2022
+11-10-2022
+11-10-2022
 
 Entrada en vigur
 01-01-2009
@@ -349,6 +350,10 @@ Entrada en vigur
 01-01-2018
 01-01-2020
 01-01-2021
+01-01-2023
+01-01-2023
+01-01-2023
+01-01-2023
 
 Element
 relasch
@@ -366,6 +371,10 @@ Art. 13 al. 2
 Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 3
+Art. 1 al. 1, a)
+Art. 1 al. 1, b)
+Art. 13 al. 1
+Art. 13 al. 2
 
 Modificaziun
 emprima versiun
@@ -383,11 +392,19 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2017-036
 2019-023
 2020-045
+2022-033
+2022-033
+2022-033
+2022-033
 
 7
 
@@ -396,6 +413,8 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1, a)
+Art. 1 al. 1, b)
 Art. 2 al. 2
 Art. 4 al. 3
 Art. 5 al. 1
@@ -403,6 +422,8 @@ Art. 8
 Art. 9 al. 3
 Art. 11
 Art. 13 al. 1
+Art. 13 al. 1
+Art. 13 al. 2
 Art. 13 al. 2
 Art. 14
 Art. 15 al. 3
@@ -415,6 +436,8 @@ Art. 18
 
 Conclus
 28-10-2008
+11-10-2022
+11-10-2022
 18-12-2012
 18-12-2012
 18-12-2012
@@ -422,7 +445,9 @@ Conclus
 18-12-2012
 18-12-2012
 22-04-2014
+11-10-2022
 22-04-2014
+11-10-2022
 18-12-2012
 18-12-2012
 24-10-2017
@@ -432,6 +457,8 @@ Conclus
 
 Entrada en vigur
 01-01-2009
+01-01-2023
+01-01-2023
 01-01-2013
 01-01-2013
 01-01-2013
@@ -439,7 +466,9 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2015
+01-01-2023
 01-01-2015
+01-01-2023
 01-01-2013
 01-01-2013
 01-01-2018
@@ -452,9 +481,13 @@ emprima versiun
 midada
 midada
 midada
+midada
+midada
 revisiun totala
 midada
 revisiun totala
+midada
+midada
 midada
 midada
 revisiun totala
@@ -465,6 +498,10 @@ midada
 revisiun totala
 
 Publicaziun en la CUL
+2022-033
+2022-033
+2022-033
+2022-033
 2017-036
 2019-023
 2020-045

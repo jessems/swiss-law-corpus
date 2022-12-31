@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192730/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245013/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge sugli assegni familiari (DE
 LAF)
-del 28 ottobre 2008 (stato 1 gennaio 2021)
+del 28 ottobre 2008 (stato 1 gennaio 2023)
 
 emanate dal Governo il 28 ottobre 2008
 
@@ -22,10 +22,8 @@ Art. 1
 Quote degli assegni
 1
 La quota minima dell'assegno familiare ammonta al mese a:
-a)
-220 franchi per l'assegno per i figli;
-b)
-270 franchi per l'assegno di formazione.
+a) * 230 franchi per l'assegno per i figli;
+b) * 280 franchi per l'assegno di formazione.
 2
 La Cassa di compensazione per gli assegni familiari del Cantone dei Grigioni versa
 la quota minima.
@@ -35,7 +33,7 @@ Reddito da attività lucrativa minimo
 Qualora non sia certo a priori che il reddito minimo secondo l'articolo 13 capoverso 3 della legge federale sugli assegni familiari (LAFam) 1) viene raggiunto, le casse
 di compensazione per assegni familiari sono autorizzate a decidere in merito al diritto ad assegni familiari solo al termine del rispettivo anno civile.
 2
-In caso di attività lucrative che non si estendono sull'intero anno civile, per deter minare se il reddito da attività lucrativa minimo è raggiunto, il reddito viene calcola to sulla base di mesi interi. *
+In caso di attività lucrative che non si estendono sull'intero anno civile, per determinare se il reddito da attività lucrativa minimo è raggiunto, il reddito viene calcola to sulla base di mesi interi. *
 Art. 3
 Assegni per figli incapaci al guadagno
 1
@@ -99,6 +97,7 @@ Il rimborso avviene di regola nei giorni determinanti per il versamento dei cont
 3
 Durante l'anno, le prestazioni vengono stabilite sulla base degli assegni decisi o
 sulla base di conteggi precedenti.
+
 2
 
 548.120
@@ -119,15 +118,13 @@ Art. 9
 Casse di compensazione per assegni familiari gestite da casse di
 compensazione AVS
 1
-Le casse di compensazione per assegni familiari secondo l'articolo 14 lettera c LAFam1) possono iniziare la loro attività nel Cantone dei Grigioni all'inizio di ogni
-anno. La notifica conformemente all'articolo 14 capoverso 4 della legge cantonale
-sugli assegni familiari (LAF)2) va inoltrata alla cassa entro il 30 settembre dell'anno
+Le casse di compensazione per assegni familiari secondo l'articolo 14 lettera c LAFam2) possono iniziare la loro attività nel Cantone dei Grigioni all'inizio di ogni anno. La notifica conformemente all'articolo 14 capoverso 4 della legge cantonale sugli assegni familiari (LAF)3) va inoltrata alla cassa entro il 30 settembre dell'anno
 precedente.
 2
-Le casse di compensazione per assegni familiari secondo l'articolo 14 lettera c LA Fam devono allegare alla notifica:
+Le casse di compensazione per assegni familiari secondo l'articolo 14 lettera c LAFam devono allegare alla notifica:
 a)
-la decisione dell'Ufficio federale delle assicurazioni sociali in merito alla domanda della cassa di compensazione AVS relativa alla gestione di una cassa di
-compensazione per assegni familiari;
+la decisione dell'Ufficio federale delle assicurazioni sociali in merito alla domanda della cassa di compensazione AVS relativa alla gestione di una cassa
+di compensazione per assegni familiari;
 b)
 i loro statuti e regolamenti;
 c)
@@ -142,8 +139,8 @@ familiari. *
 Se una cassa di compensazione per assegni familiari secondo l'articolo 14 lettera c
 LAFam non si attiene alle prescrizioni cantonali e non garantisce perciò un'attuazione conforme alle disposizioni della LAFam e del Cantone, il Dipartimento dell'economia pubblica e socialità può vietarle l'attività.
 
-1)
 2)
+3)
 
 RS 836.2
 CSC 548.100
@@ -168,32 +165,31 @@ Art. 12
 Statistica
 1
 La Cassa cantonale rileva presso le casse di compensazione per assegni familiari i
-dati statistici ai sensi dell'articolo 20 dell'ordinanza sugli assegni familiari (OAFami)1).
+dati statistici ai sensi dell'articolo 20 dell'ordinanza sugli assegni familiari (OAFami)4).
 
 3. Finanziamento e compensazione degli oneri
 Art. 13
 Aliquote contributive
 1
 I datori di lavoro affiliati alla Cassa di compensazione per gli assegni familiari del
-Cantone dei Grigioni versano un contributo dell'1,65 percento del reddito soggetto
+Cantone dei Grigioni versano un contributo dell'1,60 per cento del reddito soggetto
 all'AVS dei dipendenti. *
 2
 Le persone esercitanti un'attività lucrativa indipendente e i dipendenti con datori di
 lavoro non tenuti al pagamento dei contributi a essa affiliati versano un contributo
-dell'1,65 per cento del reddito soggetto all'AVS. *
+dell'1,60 per cento del reddito soggetto all'AVS. *
 Art. 14 *
 Determinazione dei contributi
 1
 I contributi delle persone esercitanti un'attività lucrativa indipendente e dei dipendenti con datori di lavoro non soggetti al pagamento dei contributi vengono di norma
-determinati sulla base della decisione di contribuzione AVS per l'anno di riferimento.
-Se la decisione di contribuzione AVS per l'anno di riferimento non è ancora definitiva, vale provvisoriamente la decisione di contribuzione in acconto più recente.
+determinati sulla base della decisione di contribuzione AVS per l'anno di riferimento. Se la decisione di contribuzione AVS per l'anno di riferimento non è ancora definitiva, vale provvisoriamente la decisione di contribuzione in acconto più recente.
 Art. 15
 Compensazione degli oneri
 1
 Sono considerati ulteriori utili e spese computabili:
 a)
 ammortamenti, riduzioni ed esenzioni da contributi;
-1)
+4)
 
 4
 
@@ -226,14 +222,14 @@ Art. 16
 Controversie relative all'affiliazione a una cassa
 1
 La competenza di decidere in merito a controversie relative all'affiliazione a una
-cassa ai sensi dell'articolo 23 capoverso 1 LAF1) viene trasmessa al Dipartimento
+cassa ai sensi dell'articolo 23 capoverso 1 LAF5) viene trasmessa al Dipartimento
 dell'economia pubblica e socialità.
 
 5. Disposizioni finali
 Art. 17
 Abrogazione del diritto previgente
 1
-Le disposizioni esecutive della legge sugli assegni familiari del 1° giugno 2004 2)
+Le disposizioni esecutive della legge sugli assegni familiari del 1° giugno 2004 6)
 sono abrogate.
 Art. 18 *
 Accordi intercantonali
@@ -242,11 +238,11 @@ La Cassa di compensazione per assegni familiari del Cantone dei Grigioni può pa
 Art. 19
 Entrata in vigore
 1
-Il Governo stabilisce la data dell'entrata in vigore 3) delle presenti disposizioni esecutive.
+Il Governo stabilisce la data dell'entrata in vigore 7) delle presenti disposizioni esecutive.
 
-1)
-2)
-3)
+5)
+6)
+7)
 
 CSC 548.100
 AGS 2004, FUC 4281; AGS 2006, FUC 4409 e AGS 2006 FUC 4410
@@ -273,6 +269,10 @@ Decisione
 24.10.2017
 12.11.2019
 27.10.2020
+11.10.2022
+11.10.2022
+11.10.2022
+11.10.2022
 
 6
 
@@ -292,6 +292,10 @@ Entrata in vigore
 01.01.2018
 01.01.2020
 01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elemento
 atto normativo
@@ -309,6 +313,10 @@ Art. 13 cpv. 2
 Art. 15 cpv. 3
 Art. 15 cpv. 3
 Art. 15 cpv. 3
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, b)
+Art. 13 cpv. 1
+Art. 13 cpv. 2
 
 Cambiamento
 prima versione
@@ -326,17 +334,27 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2017-036
 2019-023
 2020-045
+2022-033
+2022-033
+2022-033
+2022-033
 
 548.120
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, b)
 Art. 2 cpv. 2
 Art. 4 cpv. 3
 Art. 5 cpv. 1
@@ -344,6 +362,8 @@ Art. 8
 Art. 9 cpv. 3
 Art. 11
 Art. 13 cpv. 1
+Art. 13 cpv. 1
+Art. 13 cpv. 2
 Art. 13 cpv. 2
 Art. 14
 Art. 15 cpv. 3
@@ -354,6 +374,8 @@ Art. 18
 
 Decisione
 28.10.2008
+11.10.2022
+11.10.2022
 18.12.2012
 18.12.2012
 18.12.2012
@@ -361,7 +383,9 @@ Decisione
 18.12.2012
 18.12.2012
 22.04.2014
+11.10.2022
 22.04.2014
+11.10.2022
 18.12.2012
 18.12.2012
 24.10.2017
@@ -371,6 +395,8 @@ Decisione
 
 Entrata in vigore
 01.01.2009
+01.01.2023
+01.01.2023
 01.01.2013
 01.01.2013
 01.01.2013
@@ -378,7 +404,9 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2015
+01.01.2023
 01.01.2015
+01.01.2023
 01.01.2013
 01.01.2013
 01.01.2018
@@ -391,9 +419,13 @@ prima versione
 modifica
 modifica
 modifica
+modifica
+modifica
 revisione totale
 modifica
 revisione totale
+modifica
+modifica
 modifica
 modifica
 revisione totale
@@ -404,6 +436,10 @@ modifica
 revisione totale
 
 Rimando AGS
+2022-033
+2022-033
+2022-033
+2022-033
 2017-036
 2019-023
 2020-045
