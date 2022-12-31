@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215645/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de la sécurité (FDP OD DSE)
-du 07.02.2022 (état au 01.05.2022)
+du 07.02.2022 (état au 01.01.2023)
 
 La Direction de la sécurité du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -42,8 +42,6 @@ a
 b
 c
 
-1)
-
 unités administratives qui lui sont subordonnées;
 organisations indépendantes chargées de tâches publiques et placées
 sous sa surveillance;
@@ -58,15 +56,16 @@ RSB 152.052
 RSB 152.04
 * Tableaux des modifications à la fin du document
 22-006
+1)
 2)
 
 152.053.3
 
 2
 
+Les unités, fonctions et systèmes ayant un droit d'accès, ainsi que les fonctions autorisées à demander la création d'un compte d'utilisateur sont répertoriés, par fichier centralisé de données personnelles, dans les annexes ci-après:
 2
 
-Les unités, fonctions et systèmes ayant un droit d'accès, ainsi que les fonctions autorisées à demander la création d'un compte d'utilisateur sont répertoriés, par fichier centralisé de données personnelles, dans les annexes ci-après:
 a
 b
 
@@ -92,10 +91,12 @@ Tableau des modifications par date de décision
 Décision
 07.02.2022
 25.04.2022
+22.11.2022
 
 Entrée en vigueur
 01.03.2022
 01.05.2022
+01.01.2023
 
 Elément
 
@@ -105,12 +106,15 @@ Référence ROB
 
 Texte législatif
 Annexe 1
+Annexe 1
 
 première version
+Contenu modifié
 Contenu modifié
 
 22-006
 22-039
+22-112
 
 152.053.3
 
@@ -123,13 +127,16 @@ Décision
 
 Texte législatif
 Annexe 1
+Annexe 1
 
 07.02.2022
 25.04.2022
+22.11.2022
 
 Entrée en vigueur
 01.03.2022
 01.05.2022
+01.01.2023
 
 Modification
 
@@ -137,9 +144,11 @@ Référence ROB
 
 première version
 Contenu modifié
+Contenu modifié
 
 22-006
 22-039
+22-112
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2
@@ -223,7 +232,7 @@ Profil de base
 Annexe 1 à l'article 2, alinéa 2, lettre a
 152.053.3-A1
 
-(état au 01.05.2022)
+(état au 01.01.2023)
 
 Réglementation de la DSE des droits d'accès à la plateforme GERES
 
@@ -242,10 +251,64 @@ X
 152.053.3-A1
 But: accomplir les tâches prévues par la LPol1 et le
 CPP2
-1.1.2 Personnel civil non policier autre que celui visé au
-ch. 1.1.1
+1.1.2 Personnel civil non policier du Service des
+finances
+But: garantir la facturation
+1.1.3 Personnel civil non policier autre que celui visé
+aux ch. 1.1.1 et 1.1.2
 But: le personnel civil a également besoin d'accéder à
 la plateforme GERES pour accomplir ses tâches.
+1.1.4 Personnel dépêché par des tiers à la centrale
+cantonale d'alarme et d'engagement de la Police
+cantonale (art. 66 LPol)
+But: accomplir les tâches prévues par la LPol, la LSP3,
+la LSH4 et la LPFSP5
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Tous
+
+Tous
 
 X
 
@@ -267,7 +330,21 @@ Tous
 
 X
 
-Max.
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Tous
+
+Tous
+
+X
 
 Ct.
 
@@ -292,10 +369,16 @@ X
 CPP
 
 1
-2
 
 RSB 551.1
 RS 312.0
+3
+RSB 811.01
+4
+RSB 812.11
+5
+RSB 871.11
+2
 
 X
 
@@ -313,13 +396,7 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
+Max.
 
 Sexe
 
@@ -606,14 +683,14 @@ Tous
 
 152.053.3-A1
 B. Établissements pénitentiaires (EP)
-2.1.8 EP St-Jean, domaine Ressources: responsable
+2.1.7 EP St-Jean, domaine Ressources: responsable
 But: contrôler les jeux de données dans Gina; saisir ou
 modifier des jeux de données (numéro AVS issu de
 GERES) dans Gina; déterminer le domicile
 (ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
-2.1.9 EP Thorberg: directrice suppléante ou directeur
+2.1.8 EP Thorberg: directrice suppléante ou directeur
 suppléant, cheffe ou chef du Centre d'évaluation et
 cheffe ou chef de l'exécution des peines et mesures
 But: contrôler les jeux de données dans Gina; saisir ou
@@ -622,14 +699,14 @@ GERES) dans Gina; déterminer le domicile
 (ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
-2.1.10 EP Thorberg, Centre d'évaluation: psychologue
+2.1.9 EP Thorberg, Centre d'évaluation: psychologue
 But: contrôler les jeux de données dans Gina; saisir ou
 modifier des jeux de données (numéro AVS issu de
 GERES) dans Gina; déterminer le domicile
 (ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
-2.1.11 EP Witzwil, Services centraux: collaboratrice
+2.1.10 EP Witzwil, Services centraux: collaboratrice
 spécialisée ou collaborateur spécialisé
 But: contrôler les jeux de données dans Gina; saisir ou
 modifier des jeux de données (numéro AVS issu de
@@ -637,7 +714,7 @@ GERES) dans Gina; déterminer le domicile
 (ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
-2.1.12 EP Witzwil, Section d'entrée: cheffe ou chef,
+2.1.11 EP Witzwil, Section d'entrée: cheffe ou chef,
 responsable de l'exécution des peines
 But: contrôler les jeux de données dans Gina; saisir ou
 modifier des jeux de données (numéro AVS issu de
@@ -645,7 +722,7 @@ GERES) dans Gina; déterminer le domicile
 (ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
-2.1.13 EP Witzwil, Service d'entrée: responsable de
+2.1.12 EP Witzwil, Service d'entrée: responsable de
 l'exécution des peines (devant procéder à des examens
 approfondis)
 But: contrôler les jeux de données dans Gina; saisir ou
@@ -826,7 +903,7 @@ Tous
 (ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
-2.1.14 EP Witzwil, exécution des peines en régime
+2.1.13 EP Witzwil, exécution des peines en régime
 spécial: cheffe ou chef d'équipe
 But: contrôler les jeux de données dans Gina; saisir ou
 modifier des jeux de données (numéro AVS issu de
@@ -835,17 +912,17 @@ GERES) dans Gina; déterminer le domicile
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
 C. Détention: prisons régionales (PR)
-2.1.15 PR Berthoud, Sécurité et loge: responsable et
+2.1.14 PR Berthoud, Sécurité et loge: responsable et
 suppléance
 But: contrôler les jeux de données dans Gina; en cas
 d'incertitude, le domicile fait l'objet d'un contrôle sur la
 plateforme GERES.
-2.1.16 PR Berthoud, Gestion des effets personnels:
+2.1.15 PR Berthoud, Gestion des effets personnels:
 collaboratrice spécialisée ou collaborateur spécialisé
 But: saisir ou modifier des jeux de données (numéro
 AVS issu de GERES) dans Gina en lien avec
 l'assurance-maladie
-2.1.17 PR Thoune, comptabilité, administration et
+2.1.16 PR Thoune, comptabilité, administration et
 soutien à la direction: responsable
 But: contrôler les jeux de données dans Gina; en cas
 d'incertitude, le domicile fait l'objet d'un contrôle sur la
@@ -853,7 +930,7 @@ plateforme GERES; saisir ou modifier des jeux de
 données (numéro AVS issu de GERES) dans Gina en
 lien avec l'assurance-maladie
 D. État-major, Secteur des finances
-2.1.18 Contrôle des frais d'exécution: collaboratrice
+2.1.17 Contrôle des frais d'exécution: collaboratrice
 spécialisée ou collaborateur spécialisé
 But: déterminer le domicile (ressortissants suisses et
 étrangers) en vue de la prise en charge subsidiaire des
@@ -1251,7 +1328,7 @@ X
 
 X
 
-Art. 14 LCPD, accès aux données personnelless
+Art. 14 LCPD, accès aux données personnelles
 bloquées
 
 Nationalité
@@ -1766,10 +1843,12 @@ Avis du Bureau pour la surveillance de la protection des données:
 Date de la version
 01.03.2022
 01.05.2022
+01.01.2023
 
 Date de l'avis
 06.02.2022
 07.04.2022
+22.11.2022
 
 1
 
