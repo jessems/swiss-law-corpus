@@ -1,30 +1,26 @@
 ---
 jurisdiction: "ZH"
 number: "414.221"
-title: "Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule"
+title: "Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge"
 lang: "de"
-version: "2016-05-01"
-source: "https://zh.odat.ch/cc/414.221-093.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.221-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24018"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule
+Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge[^1]
 
-(vom 19. April 2016)[^1]
+(vom 19. April 2016)[^2]
 
-Der Fachhochschulrat,
-
-gestützt auf das Fachhochschulgesetz des Kantons Zürich vom 2. April 2007[^2] und das Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) vom 30. September 2011[^3],
-
-beschliesst:
+Der Fachhochschulrat beschliesst:[^1]
 
 # I. Geltung
 
 ###### § 1 Geltung
 
-<sup>1</sup> Diese Rahmenstudienordnung gilt für die eingeschriebenen Studierenden von Weiterbildungs-Masterstudiengängen an Hochschulen der Zürcher Fachhochschule (ZFH). Sie regelt die Zulassung, den Verlauf, die Überprüfung des Studienerfolgs sowie den Erwerb eines Diploms.
+<sup>1</sup> Diese Rahmenstudienordnung gilt für die eingeschriebenen Studierenden von Weiterbildungs-Masterstudiengängen an den staatlichen Hochschulen gemäss § 3 Abs. 1 des Fachhochschulgesetzes vom 2. April 2007 (FaHG)[^3]. Sie regelt die Zulassung, den Verlauf, die Überprüfung des Studienerfolgs sowie den Erwerb eines Diploms.[^1]
 
 <sup>2</sup> Die Hochschulen erlassen studienspezifische Regelungen.
 
@@ -201,7 +197,8 @@ Gegen die in § 26 genannten Entscheide kann bei der Rekurskommission der Zürch
 
 Diese Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule tritt am 1. Mai 2016 in Kraft.
 
-[^1]: OS 71, 226.
-[^2]: LS 414.10.
-[^3]: SR 414.20.
+[^1]: Fassung gemäss B vom 13. Dezember 2022 (OS 78, 72; ABl 2022-12-23). In Kraft seit 1. Januar 2023.
+[^2]: OS 71, 226.
+[^3]: LS 414.10.
 [^4]: LS 175.2.
+[^5]: SR 414.20.
