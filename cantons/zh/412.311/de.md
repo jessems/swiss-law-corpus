@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/222524/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/226530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 1
 
@@ -126,7 +126,7 @@ bewilligt hat,
 g. den zusätzlichen Mittelbedarf aufgrund des erhöhten Ferienanspruchs für Lehrpersonen vom Beginn des Schuljahres an, in
 dem sie das 50. Altersjahr vollenden.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 3
 
@@ -210,7 +210,7 @@ Schulleiter können nicht zur Erhöhung ihres Pensums verpflichtet werden.
 personen
 2 Der Beschäftigungsgrad einer Lehrperson bestimmt die zu leistende Arbeitszeit.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 5
 
@@ -314,7 +314,7 @@ auf das nächste
 b. die Lehrperson in Bezug auf die Tätigkeitsbereiche gemäss §§ 10 a Schuljahr
 und 10 b ausserordentliche, nicht vorgesehene Leistungen erbringen muss und darüber die Schulleitung innert zweier Wochen informiert hat.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 7
 
@@ -356,14 +356,15 @@ III. Lohn
 Einreihung
 und Lohnkategorien21
 
-§ 14.43 1 Die Lehrpersonen werden aufgrund ihrer Unterrichtstätigkeit in folgende Lohnkategorien gemäss Anhang eingereiht:
+§ 14.43 1 Die Lehrpersonen werden aufgrund ihrer Unterrichtstätigkeit in folgende Lohnkategorien gemäss Anhang eingereiht:58
 Kategorie I: . . .44
-Kategorie II: a. Lehrpersonen in Regelklassen auf der Kindergartenstufe;
+Kategorie II: . . .59
+Kategorie III: a. Lehrpersonen in Regelklassen auf der Kindergartenstufe,
 b. Förderlehrpersonen auf der Kindergartenstufe ohne
-Lehrdiplom in Schulischer Heilpädagogik;
-Kategorie III: a. Lehrpersonen in Regel- und Aufnahmeklassen auf
+Lehrdiplom in Schulischer Heilpädagogik,
+c. Lehrpersonen in Regel- und Aufnahmeklassen auf
 der Primarstufe,
-b. Fachlehrpersonen auf der Primarstufe,
+d. Fachlehrpersonen auf der Primarstufe,
 
 8
 
@@ -371,37 +372,33 @@ Lehrpersonalverordnung (LPVO)
 
 412.311
 
-c. Förderlehrpersonen und Lehrpersonen in Einschulungs- und Kleinklassen auf der Primarstufe ohne
-Lehrdiplom in Schulischer Heilpädagogik,
-d. Förderlehrpersonen auf der Kindergartenstufe mit
-Lehrdiplom in Schulischer Heilpädagogik;16
-Kategorie IV: a. Lehrpersonen an Regel- und Aufnahmeklassen der
-Sekundarstufe,
+e. Förderlehrpersonen und Lehrpersonen in Einschulungs- und Kleinklassen auf der Primarstufe ohne
+Lehrdiplom in Schulischer Heilpädagogik;
+Kategorie IV: a. Lehrpersonen in Regel- und Aufnahmeklassen auf
+der Sekundarstufe,
 b. Fachlehrpersonen auf der Sekundarstufe,
-c. Förderlehrpersonen und Lehrpersonen an Einschulungs- und Kleinklassen auf der Primarstufe mit
-Lehrdiplom in Schulischer Heilpädagogik,
-d. Förderlehrpersonen und Lehrpersonen an Kleinklassen auf der Sekundarstufe ohne Lehrdiplom in
-Schulischer Heilpädagogik;
+c. Förderlehrpersonen auf der Kindergartenstufe sowie
+Förderlehrpersonen und Lehrpersonen in Einschulungs- und Kleinklassen auf der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik,
+d. Förderlehrpersonen und Lehrpersonen in Kleinklassen auf der Sekundarstufe ohne Lehrdiplom in Schulischer Heilpädagogik;
 Kategorie V: Förderlehrpersonen und Lehrpersonen in Kleinklassen
-der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik.
+auf der Sekundarstufe mit Lehrdiplom in Schulischer
+Heilpädagogik.
 2 Mit dem Lohn wird die Erfüllung aller Berufspflichten abgegolten.
 3 Der Lohn wird entsprechend dem Beschäftigungsgrad ausgerichtet.
 4 Ein Wechsel in der Lohnkategorie erfolgt auf Beginn des Schuljahres oder des Monats nach Erhalt des Fähigkeitszeugnisses oder
 Diploms.
 § 15.26 1 Üben Lehrpersonen Unterrichtstätigkeiten verschiedener UnterrichtsLohnkategorien aus, erhalten sie den Lohn in der Regel anteilmässig. tätigkeit in
 verschiedenen
-2 Unterrichtet eine Förderlehrperson der Primarstufe gleichzeitig
+2 . . .59
 Kategorien
-auf der Kindergartenstufe, erhält sie den Lohn der Primarstufe, wenn
-das Pensum auf der Kindergartenstufe weniger als ein Drittel des gesamten Unterrichtspensums als Förderlehrperson beträgt.
 § 16.22 1 Neu in den Schuldienst eintretende Lehrpersonen wer- Einstufung
 den in Stufe 1 eingestuft, sofern nicht die Anrechnung von Unterrichts- und Berufstätigkeiten zu einer höheren Einstufung führt.
 2 Unterrichts-, Schulleitungs- und andere Berufstätigkeiten werden
-ab dem vollendeten 22. (Kindergartenstufe), dem vollendeten 23. (Primarstufe) oder dem vollendeten 24. Altersjahr (Sekundarstufe) gegen
-schriftlichen Nachweis wie folgt angerechnet:
+ab dem vollendeten 23. (Kindergarten- und Primarstufe) oder dem vollendeten 24. Altersjahr (Sekundarstufe) gegen schriftlichen Nachweis
+wie folgt angerechnet58:
 a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG5, an Sonderschulen oder in Sonderschulheimen,
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 9
 
@@ -428,13 +425,12 @@ Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen v
 Lehrpersonen werden tiefer eingestuft. Die Bildungsdirektion legt die
 Einstufungen in einer Tabelle fest.50
 Lohnanspruch
-bei Anstellungen gestützt auf
-§ 7 Abs. 4 LPG
+bei Anstellungen ohne Lehrdiplom für die
+Volksschule
 
 § 16 a.37 Lehrpersonen ohne Lehrdiplom für die Volksschule erhalten den monatlichen Lohn
 a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
-b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson oder in besonderen Ausbildungen gemäss § 18 des Gesetzes
-über die Pädagogische Hochschule vom 25. Oktober 19999,
+b.58 zu 90% nach erfolgreichem Abschluss des Basisstudiums als Volksschullehrperson und positiver Beurteilung der Eignung,
 c. zu 80% in den übrigen Fällen.
 
 Lohnzahlung
@@ -487,7 +483,7 @@ teilweise vergüten.31
 4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Gemeinde
 die Spesen vergüten.50
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 11
 
@@ -571,7 +567,7 @@ Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden
 Volksschulverordnung vom 28. Juni 20066 gewährleistet sind. In Ausnahmefällen kann die Gemeinde von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.50
 4 Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 13
 
@@ -648,17 +644,17 @@ Beibehaltung der bisherigen Einstufung.
 3 Tritt eine Schulleiterin oder ein Schulleiter neu in den Schuldienst
 ein, wird sie oder er gemäss Abs. 1 eingereiht und nach § 16 eingestuft.
 Verfügt sie oder er nicht über ein Lehrdiplom, wird die Berufstätigkeit
-ab dem vollendeten 22. Altersjahr angerechnet.
+ab dem vollendeten 23. Altersjahr angerechnet.58
 4 Ausserschulische Führungserfahrung wird bei der Einstufung gemäss Abs. 2 und 3 angerechnet.
 5 Die gemäss Abs. 2–4 festgelegte Einstufung wird erhöht, wenn die
 Schulleiterin oder der Schulleiter über
-a. ein Lehrdiplom für die Primarstufe verfügt: um eine Lohnstufe,
+a.58 ein Lehrdiplom für die Kindergarten- oder für die Primarstufe verfügt: um eine Lohnstufe,
 b. ein Lehrdiplom für die Sekundarstufe verfügt: um zwei Lohnstufen.
 § 29 e.13 1 Die Schulleiterinnen und Schulleiter beziehen ihre Ferien
 Ferien während der Schulferien.
 2 . . .51
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 15
 
@@ -713,14 +709,13 @@ Lehrpersonalverordnung (LPVO)
 
 412.311
 
-4 Wird ein Vikariat während insgesamt 16 Schulwochen an der gleichen Stelle geleistet, richtet das Volksschulamt auf Antrag der Vikarin
-oder des Vikars oder der Gemeinde den monatlichen Lohn gemäss
-§§ 14–19 aus. Der Antrag ist spätestens innert sechs Monaten nach Abschluss des Vikariats zu stellen. Das Volksschulamt kann den monatlichen Lohn für kürzere Einsätze bewilligen. Vikarinnen und Vikare
-ohne Lehrdiplom für die Volksschule erhalten den monatlichen Lohn31
+4 Wird ein Vikariat während insgesamt 16 Schulwochen ununterbrochen an der gleichen Stelle geleistet, richtet das Volksschulamt auf
+Antrag der Vikarin oder des Vikars oder der Gemeinde den monatlichen Lohn gemäss §§ 14–18 und 19 a aus. Der Antrag ist spätestens
+innert sechs Monaten nach Abschluss des Vikariats zu stellen. Das
+Volksschulamt kann den monatlichen Lohn für kürzere Einsätze bewilligen. Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule
+erhalten den monatlichen Lohn58
 a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
-b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson
-oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über
-die Pädagogische Hochschule9,
+b. zu 90% nach erfolgreichem Abschluss des Basisstudiums als Volksschullehrperson und positiver Beurteilung der Eignung,
 c. zu 80% in den übrigen Fällen.
 5 Steht vor der Abordnung fest, dass das Vikariat länger als 16 Schulwochen dauern wird, kann ab Beginn des Vikariats der Lohn einer
 Lehrperson ausbezahlt werden.
@@ -741,7 +736,7 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.17
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 17
 
@@ -812,7 +807,7 @@ Lohneinstufung übernommen. Die weitere Lohnentwicklung wird ausgesetzt, bis die
 3 Hat die Gemeinde eine Lehrperson gegenüber den kantonalen
 Vorgaben betragsmässig tiefer eingestuft, wird die Lehrperson gemäss
 den kantonalen Vorgaben eingestuft.
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 19
 
@@ -888,7 +883,7 @@ Kraft seit 31. Dezember 2007.
 seit 1. Januar 2008.
 2
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 21
 
@@ -987,8 +982,14 @@ Kraft seit 1. Januar 2022.
 seit 1. Oktober 2022.
 57 Fassung gemäss RRB vom 31. August 2022 (OS 77, 466; ABl 2022-09-09). In
 Kraft seit 1. Juli 2022.
+58 Fassung gemäss RRB vom 2. Februar 2022 (OS 77, 558; ABl 2022-03-04). In
+Kraft seit 1. Januar 2023.
+59 Aufgehoben durch RRB vom 2. Februar 2022 (OS 77, 558; ABl 2022-03-04). In
+Kraft seit 1. Januar 2023.
+60 Fassung gemäss RRB vom 21. September 2022 (OS 78, 21; ABl 2022-09-30).
+In Kraft seit 1. Januar 2023.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 23
 
@@ -996,7 +997,7 @@ Kraft seit 1. Juli 2022.
 
 Lehrpersonalverordnung (LPVO)
 
-Anhang zur Lehrpersonalverordnung55
+Anhang zur Lehrpersonalverordnung60
 A. Lohnskala (§§ 14–29 d)43
 
 2. Lohnmaximum
@@ -1008,9 +1009,6 @@ Anlaufstufen
 24
 
 Stufe
-
-Kategorie II
-in Franken
 
 Kategorie III
 in Franken
@@ -1049,117 +1047,89 @@ in Franken
 2
 1
 
-139 840
-138 461
-137 083
-135 703
-134 325
-132 944
-131 565
-130 184
-128 803
-127 424
-126 046
-124 663
-123 284
-121 905
-120 522
-119 144
-117 763
-115 359
-112 137
-108 919
-105 696
-102 476
-99 258
-96 850
-93 630
-90 408
-87 191
+154 639
+153 111
+151 585
+150 059
+148 532
+147 007
+145 483
+143 956
+142 427
+140 903
+139 375
+137 851
+136 322
+134 798
+133 273
+131 747
+130 221
+126 659
+123 098
+119 536
+116 820
+113 260
+109 698
+106 139
+102 578
+99 860
+96 298
 
-149 410
-147 933
-146 459
-144 985
-143 509
-142 035
-140 563
-139 087
-137 611
-136 139
-134 662
-133 189
-131 712
-130 242
-128 766
-127 292
-125 817
-122 376
-118 935
-115 494
-112 870
-109 430
-105 988
-102 550
-99 109
-96 483
-93 042
+165 403
+163 772
+162 141
+160 509
+158 878
+157 243
+155 611
+153 978
+152 345
+150 714
+149 081
+147 450
+145 817
+144 186
+142 554
+140 921
+139 288
+135 480
+131 670
+127 861
+124 054
+120 245
+117 280
+113 470
+109 664
+105 853
+102 043
 
-159 810
-158 234
-156 658
-155 081
-153 505
-151 925
-150 349
-148 772
-147 193
-145 616
-144 040
-142 464
-140 886
-139 309
-137 733
-136 156
-134 578
-130 899
-127 217
-123 537
-119 859
-116 179
-113 314
-109 633
-105 956
-102 273
-98 592
-
-171 098
-169 410
-167 720
-166 032
-164 344
-162 657
-160 968
-159 279
-157 590
-155 901
-154 214
-152 524
-150 836
-149 149
-147 460
-145 770
-144 081
-140 143
-136 201
-132 264
-128 325
-124 383
-120 443
-116 505
-113 377
-109 440
-105 499
+177 086
+175 339
+173 590
+171 843
+170 096
+168 348
+166 602
+164 854
+163 106
+161 359
+159 611
+157 862
+156 115
+154 368
+152 621
+150 872
+149 124
+145 048
+140 968
+136 893
+132 816
+128 736
+124 659
+120 583
+117 345
+113 270
+109 191
 
 412.311
 
@@ -1168,7 +1138,7 @@ Lehrpersonalverordnung (LPVO)
 B.36
 
 C. Vikariate, Lektionenansatz29
-1 Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:49, 55
+1 Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:49, 60
 
 Anstellung
 
@@ -1194,27 +1164,27 @@ k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogi
 l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom
 in Schulischer Heilpädagogik
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 Lohn pro Unterrichtslektion
 in Franken
 
-88.05
-86.01
-91.79
+97.24
+95.00
+100.67
 
-91.79
-91.79
+95.00
+95.00
 
-91.79
+95.00
 
-97.26
-97.26
-97.26
+100.67
+100.67
+100.67
 
-97.26
+100.67
 
-104.08
+107.72
 
 25
 
@@ -1224,9 +1194,7 @@ Lehrpersonalverordnung (LPVO)
 
 2 Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 126
 a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
-b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson
-oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über
-die Pädagogische Hochschule9,
+b.58 zu 90% nach erfolgreichem Abschluss des Basisstudiums als Volksschullehrperson und positiver Beurteilung der Eignung,
 c. zu 80% in den übrigen Fällen.
 3 Ein zusätzlicher Ferienanspruch gemäss § 13 Abs. 3 wird anteilmässig berücksichtigt.43
 
