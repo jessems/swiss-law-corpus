@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "849"
 title: "Verordnung über das Halten von Hunden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/58517/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11061"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 849
 Verordnung
 über das Halten von Hunden
-vom 10. Dezember 1973 (Stand 1. Januar 2020)
+vom 10. Dezember 1973 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf das Gesetz über das Halten von Hunden vom 23. Oktober 1973 1,
@@ -36,6 +36,11 @@ Das Mitführen oder Laufenlassen von Hunden in Friedhöfen, Badeanstalten, Spita
 Sportfeldern ist verboten. Für hundesportliche Veranstaltungen sind Ausnahmebewilligungen möglich.
 1
 
+Auf angebauten landwirtschaftlichen Kulturen, namentlich auf Anbauflächen für Getreide und Gemüse sowie auf Wiesen in fortgeschrittenem Wachstumsstadium, ist das
+Mitführen und Laufenlassen von Hunden nur mit Einverständnis der berechtigten Person
+erlaubt. *
+2
+
 1
 
 *
@@ -49,17 +54,20 @@ V XVIII 795
 
 Nr. 849
 
+Zu jagdlichen Zwecken ist das Mitführen und Laufenlassen von Jagdhunden auf angebauten landwirtschaftlichen Kulturen auch ohne Einverständnis der berechtigten Person
+erlaubt. Die Bestimmungen der Jagdgesetzgebung bleiben vorbehalten. *
+3
+
 § 3*
 
 Leinenzwang
-In öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden,
-in Naturschutzgebieten, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen sind Hunde an der Leine zu führen, soweit nicht nach eidgenössischen, kantonalen oder kommunalen Bestimmungen ein Betretverbot besteht. *
+In öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Naturschutzgebieten, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf
+verkehrsreichen Strassen sind Hunde an der Leine zu führen, soweit nicht nach eidgenössischen, kantonalen oder kommunalen Bestimmungen ein Betretverbot besteht. *
 1
 
+Läufige und bissige Hunde sowie Hunde mit ansteckenden Krankheiten sind im Freien
+sowie in Drittpersonen zugänglichen Räumen anzuleinen. *
 2
-
-Läufige, bissige und kranke Hunde sind im Freien sowie in Drittpersonen zugänglichen
-Räumen anzuleinen.
 
 § 4*
 
@@ -68,13 +76,38 @@ Die Halterinnen und Halter haben die Hunde mit aller nach den Umständen geboten
 Sorgfalt zu beaufsichtigen. *
 1
 
+In Wäldern und an Waldrändern, an Seeufern, entlang von Ufergehölzen und Hecken
+sowie zur Nachtzeit im Freien dürfen Hunde nicht unbeaufsichtigt gelassen werden. Davon ausgenommen sind für den Einsatz geeignete und in der Schweiz geprüfte Herdenschutzhunde sowie Diensthunde des Polizei- und Rettungswesens während des Einsatzes
+und bei der Ausbildung. *
 2
 
-In Wäldern und an Waldrändern, an Seeufern, entlang von Ufergehölzen und Hecken
-sowie zur Nachtzeit im Freien dürfen Hunde nicht unbeaufsichtigt gelassen werden.
 3
 
 Die Bestimmungen der Jagdgesetzgebung bleiben vorbehalten.
+
+§ 4a *
+
+Obligatorische Hundeausbildung
+Halterinnen und Halter, die einen Hund aus dem Ausland einführen, sowie Ersthundehalterinnen und -halter haben innert 18 Monaten nach Erwerb eines Hundes mit diesem
+das Nationale Hundehalter-Brevet (NHB) zu bestehen. Der Veterinärdienst kann eine
+andere Prüfung als gleichwertig anerkennen.
+1
+
+Davon ausgenommen sind
+a.
+Halterinnen und Halter von Hunden, die als Übersiedlungsgut in die Schweiz eingeführt werden,
+b.
+Halterinnen und Halter von Blindenführ- oder Diensthunden,
+c.
+Halterinnen und Halter von Hunden, die innert 18 Monaten nach Erwerb des Hundes eine anerkannte Prüfung der Technischen Kommission für das Gebrauchsund Sporthundewesen der Schweizerischen Kynologischen Gesellschaft bestehen.
+3
+Bei Nichtbestehen des NHB oder einer als gleichwertig anerkannten Prüfung innert 18
+Monaten nach Erwerb eines Hundes prüft der Veterinärdienst die Anordnung von Massnahmen nach § 7a Absatz 2 dieser Verordnung.
+2
+
+Nr. 849
+
+3
 
 § 5*
 
@@ -86,10 +119,9 @@ sowie die Auslagen, wie Telefon, Kilometerentschädigung und die Verpflegung des
 Hundes, zu bezahlen.
 1
 
-2
-
 Kann der Halter oder die Halterin nicht ermittelt werden, ist der Hund während sechs
 Tagen an einem geeigneten Platz zur Verfügung zu halten. Nachher kann über ihn verfügt werden. In diesem Fall hat die Gemeinde die Kosten zu tragen.
+2
 
 § 6
 1
@@ -97,14 +129,13 @@ Tagen an einem geeigneten Platz zur Verfügung zu halten. Nachher kann über ihn
 Angriffe
 Es ist verboten, Hunde auf Menschen oder Tiere zu hetzen.
 
-2
-
 Ein Hund, der einen Menschen oder ein Tier anfällt, ist von demjenigen, der über ihn
 die Aufsicht ausübt, mit allen zu Gebote stehenden Mitteln davon abzuhalten.
-3
+2
 
 Vorbehalten bleiben Fälle rechtmässiger Verteidigung, der pflichtgemässe Einsatz von
 Hunden im öffentlichen Dienst sowie die in andern Erlassen vorgesehenen Ausnahmen.
+3
 
 § 7*
 
@@ -114,21 +145,15 @@ sind, sind zu töten, wenn eine tierärztliche Behandlung oder sonstige Massnahm
 Massnahmen in Frage kommen.
 1
 
-Nr. 849
-
-3
-
 § 7a *
 
 Veterinärdienst2
+1
 Der Veterinärdienst ist die Anlaufstelle für alle Belange im Zusammenhang mit dem
 Halten von Hunden. Er informiert die Öffentlichkeit über den Umgang mit Hunden.
-1
-
-2
-
-Er trifft je nach Schwere des Einzelfalls die nach § 7 erforderlichen Massnahmen,
-wie *
+Sofern keine andere Stelle ausdrücklich dafür bezeichnet ist, ist der Veterinärdienst für
+den Vollzug der kantonalen Hundegesetzgebung zuständig. Er trifft je nach Schwere des
+Einzelfalls die nach § 7 erforderlichen Massnahmen, wie *
 a.
 Verpflichtung des Halters oder der Halterin zu einem Kursbesuch;
 b.
@@ -139,7 +164,20 @@ d.
 Verpflichtung des Halters oder der Halterin zum Abschluss einer Haftpflichtversicherung;
 e.
 Umplatzierung des Hundes;
+2
+
+2
+
+Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
+§ 7a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst»
+ersetzt.
+
+4
+
+Nr. 849
+
 f.
+
 Verbot des Haltens von Hunden, wenn eine Person unfähig ist, für die Sicherheit
 zu sorgen;
 g.
@@ -162,27 +200,21 @@ Massnahmen gemäss § 7a Absatz 2 können auch in Strafverfahren angeordnet werd
 § 7c *
 
 Registrierung der Hunde
-Die mit der Kennzeichnung erhobenen Daten werden durch die Identitas AG (Identitas)
-in einer zentralen Datenbank erfasst. Sie sind der Identitas von den kennzeichnenden
-Tierärztinnen und Tierärzten innert zehn Tagen zu melden und werden von dieser registriert. *
+Die kennzeichnenden Tierärztinnen und Tierärzte melden die erhobenen Daten innert
+zehn Tagen der Identitas AG. Diese registriert die Hunde mit diesen Daten in einer
+zentralen Datenbank (Hundedatenbank). *
 1
 
 § 7d *
 
 Meldepflicht
-Halterinnen und Halter, die einen Hund erwerben oder für länger als drei Monate übernehmen, haben der Identitas Adress- und Handänderungen innert zehn Tagen zu melden.
-Ebenso müssen sie den Tod eines Hundes melden. *
+Halterinnen und Halter, die einen Hund verkaufen, erwerben oder für länger als drei
+Monate abgeben oder übernehmen, haben dies in der Hundedatenbank innert zehn Tagen zu erfassen. Ebenso müssen sie den Tod eines Hundes erfassen. *
 1
 
+Halterinnen und Halter haben der Wohnsitzgemeinde Adress- und Namensänderungen
+innert zehn Tagen zu melden. *
 2
-
-Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
-§ 7a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst»
-ersetzt.
-
-4
-
-Nr. 849
 
 3 Abgaben
 § 8*
@@ -194,6 +226,10 @@ Die Gemeinden bezeichnen die für den Bezug der Abgabe zuständige Amtsstelle.
 § 9*
 
 …
+
+Nr. 849
+
+5
 
 § 10
 
@@ -216,28 +252,19 @@ f. * für die in § 8 Absatz 1f bis h des Gesetzes3 aufgezählten Hunde ein ents
 § 11 *
 
 Strafen
-Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren. *
+Widerhandlungen gegen die §§ 1, 2, 3, 4, 4a, 6, 7 und 7a Absatz 3 dieser Verordnung
+werden mit Busse bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren. *
 1
 
+Bei Widerhandlungen gegen § 2 Absatz 1 und § 3 Absatz 1 erhebt die Luzerner Polizei Ordnungsbussen. Bei Widerhandlungen gegen den § 3 Absatz 1 in Naturschutzgebieten, welche die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes 4 bei
+ihrer Tätigkeit feststellen, erheben diese wie die Luzerner Polizei Ordnungsbussen. *
 1bis
 
-Bei Widerhandlungen gegen die §§ 2 und 3 erhebt die Luzerner Polizei Ordnungsbussen. Bei Widerhandlungen gegen den § 3 in Naturschutzgebieten, welche die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes4 bei ihrer Tätigkeit feststellen,
-erheben diese wie die Luzerner Polizei Ordnungsbussen. *
 2
-
-3
-4
 
 Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
-SRL Nr. 848
-SRL Nr. 725
-
-Nr. 849
-
 § 12
-
-5
 
 Aufhebung bisherigen Rechts
 Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 18285 aufgehoben.
@@ -246,11 +273,15 @@ Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Ver
 § 13
 1
 
+3
+4
 5
 
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
 
+SRL Nr. 848
+SRL Nr. 725
 Nullband 249 und Z III 185
 
 6
@@ -262,87 +293,122 @@ Element
 Erlass
 § 1 Abs. 1
 § 1 Abs. 1, b.
+§ 2 Abs. 2
+§ 2 Abs. 3
 §3
 § 3 Abs. 1
+§ 3 Abs. 2
 §4
 § 4 Abs. 1
+§ 4 Abs. 2
+§ 4a
 §5
 §7
 § 7a
+§ 7a Abs. 2
 § 7a Abs. 2
 § 7a Abs. 3
 § 7b
 Titel 2
 § 7c
 § 7c Abs. 1
+§ 7c Abs. 1
 § 7d
 § 7d Abs. 1
+§ 7d Abs. 1
+§ 7d Abs. 2
 §8
 §9
 § 10 Abs. 1, e.
 § 10 Abs. 1, f.
 § 11
 § 11 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 1bis
 § 11 Abs. 1bis
 
 Beschlussdatum
 10.12.1973
 01.12.2006
 01.12.2006
+15.11.2022
+15.11.2022
 04.12.2001
 01.12.2006
+15.11.2022
 04.12.2001
 01.12.2006
+15.11.2022
+15.11.2022
 01.12.2006
 01.12.2006
 04.12.2001
 01.12.2006
+15.11.2022
 01.12.2006
 04.12.2001
 01.12.2006
 01.12.2006
 10.11.2015
+15.11.2022
 01.12.2006
 10.11.2015
+15.11.2022
+15.11.2022
 01.12.2006
 01.12.2006
 01.12.2006
 01.12.2006
 01.12.2006
 26.11.2019
+15.11.2022
 26.11.2019
+15.11.2022
 
 Inkrafttreten
 01.01.1974
 01.01.2007
 01.01.2007
+01.01.2023
+01.01.2023
 01.01.2002
 01.01.2007
+01.01.2023
 01.01.2002
 01.01.2007
+01.01.2023
+01.01.2023
 01.01.2007
 01.01.2007
 01.01.2002
 01.01.2007
+01.01.2023
 01.01.2007
 01.01.2002
 01.01.2007
 01.01.2007
 01.01.2016
+01.01.2023
 01.01.2007
 01.01.2016
+01.01.2023
+01.01.2023
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2020
+01.01.2023
 01.01.2020
+01.01.2023
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -351,47 +417,67 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
+geändert
+eingefügt
 geändert
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 
 Fundstelle G
 V XVIII 795
 G 2006 373
 G 2006 373
+G 2022-068
+G 2022-068
 G 2001 476
 G 2006 373
+G 2022-068
 G 2001 476
 G 2006 373
+G 2022-068
+G 2022-068
 G 2006 373
 G 2006 373
 G 2001 476
 G 2006 373
+G 2022-068
 G 2006 373
 G 2001 476
 G 2006 373
 G 2006 373
 G 2015 319
+G 2022-068
 G 2006 373
 G 2015 319
+G 2022-068
+G 2022-068
 G 2006 373
 G 2006 373
 G 2006 373
 G 2006 373
 G 2006 373
 G 2019-070
+G 2022-068
 G 2019-070
+G 2022-068
 
 Nr. 849
 
@@ -424,6 +510,17 @@ Beschlussdatum
 10.11.2015
 26.11.2019
 26.11.2019
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
 
 Inkrafttreten
 01.01.1974
@@ -451,6 +548,17 @@ Inkrafttreten
 01.01.2016
 01.01.2020
 01.01.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -476,6 +584,17 @@ Titel 2
 § 11
 § 7c Abs. 1
 § 7d Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 1bis
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 3 Abs. 2
+§ 4 Abs. 2
+§ 4a
+§ 7a Abs. 2
+§ 7c Abs. 1
+§ 7d Abs. 1
+§ 7d Abs. 2
 § 11 Abs. 1
 § 11 Abs. 1bis
 
@@ -505,6 +624,17 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 V XVIII 795
@@ -532,3 +662,14 @@ G 2015 319
 G 2015 319
 G 2019-070
 G 2019-070
+G 2022-068
+G 2022-068
+G 2022-068
+G 2022-068
+G 2022-068
+G 2022-068
+G 2022-068
+G 2022-068
+G 2022-068
+G 2022-068
+G 2022-068
