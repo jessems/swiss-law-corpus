@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211693/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und
 pflegebedürftigen Personen (Verordnung zum
 Krankenpflegegesetz, VOzKPG)
-Vom 19. Dezember 2017 (Stand 1. Januar 2022)
+Vom 19. Dezember 2017 (Stand 1. Januar 2023)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 19. Dezember 2017
@@ -53,8 +53,6 @@ SR 832.104
 1
 
 506.060
-2
-
 Der Vergütungsbericht ist als Anhang zur Bilanz und auf der Webseite der Spitäler
 zu veröffentlichen. In dem für die Veröffentlichung bestimmten Vergütungsbericht
 ist die Vergütung an die Geschäftsleitung in Abweichung von den Vorgaben von Artikel 663bbis Absatz 4 Ziffer 2 OR als Gesamtbetrag auszuweisen. *
@@ -65,6 +63,8 @@ Spitäler mit einer Pflegeabteilung haben für diese eine separate Rechnung zu f
 5
 Das Amt kann bei den Geburtshäusern die Anforderungen an die Rechnungslegung
 reduzieren oder diese von der Pflicht zur Führung einer Kostenrechnung befreien.
+2
+
 Art. 2
 Alters- und Pflegeheime sowie Pflegegruppen
 1
@@ -107,10 +107,10 @@ Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
 SR 220
 
 506.060
-6
-
 Das Amt kann bei den Diensten ohne kommunalen Leistungsauftrag die Anforderungen an die Rechnungslegung reduzieren oder diese von der Pflicht zur Führung
 einer Kostenrechnung befreien.
+6
+
 Art. 4
 Zugelassene Pflegefachpersonen
 1
@@ -457,14 +457,14 @@ BR 500.010
 9
 
 506.060
-3
-
 Auf eine Kürzung gemäss Artikel 37 Absatz 1 Litera f des Gesetzes kann verzichtet werden, wenn für nicht erbrachte Ausbildungsleistungen Abgeltungsbeiträge in
 den Ausbildungsfonds des Spital- und Heimverbands Graubünden entrichtet werden.
 4
 Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Abgeltungsbeiträge bedürfen der Genehmigung der Regierung.
 5
 Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 37 Absatz 1 Litera f und g des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regie rung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
+3
+
 Art. 19
 Betriebsbeiträge der Gemeinden
 1
@@ -620,11 +620,11 @@ BR 506.000
 BR 500.010
 
 506.060
-4
-
 Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Abgeltungsbeiträge bedürfen der Genehmigung des Amtes. *
 5
 Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 44 Absatz 1 Litera g und h des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regie rung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
+4
+
 Art. 29
 Anstellung pflegender Angehöriger
 1
@@ -670,8 +670,6 @@ BR 506.000
 13
 
 506.060
-2
-
 Die Grundbetreuung gemäss Artikel 48 Absatz 2 Litera c des Gesetzes2) umfasst
 mindestens folgende Leistungen:
 a) * die Betreuungsperson muss an mindestens drei Werktagen während mindestens einer Stunde vor Ort in der Einrichtung anwesend sein;
@@ -679,6 +677,8 @@ b) * die Betreuungsperson muss an Werktagen während mindestens fünf Stunden
 telefonisch erreichbar sein;
 c) * die Betreuungsperson koordiniert und organisiert bei Bedarf die Hilfsdienste
 sowie einen 24-Stunden-Notruf.
+2
+
 Art. 32
 2. Einzureichende Unterlagen
 1
@@ -715,12 +715,12 @@ der zentralen Koordinationsstelle mit den Rettungskräften und der Polizei.
 BR 506.000
 
 506.060
-2
-
 Als aufgebotsspezifische Personendaten gelten die Daten, welche für den notwendigen Einsatz der Rettungskräfte und die zweckmässige Durchführung des Rettungseinsatzes massgeblich sind.
 3
 Zugriffsberechtigt zu den Personendaten gemäss Absatz 2 sind das Amt zur Wahrnehmung der Aufsicht und die Leitung der Koordinationsstelle zur Qualitätssicherung. Die Disponentin beziehungsweise der Disponent der Koordinationsstelle ist
 bis 24 Stunden nach Abschluss der Disposition zugriffsberechtigt.
+2
+
 Art. 35
 Datenaufbewahrung und -löschung
 1
@@ -902,6 +902,8 @@ Beschluss
 14.12.2021
 14.12.2021
 14.12.2021
+31.01.2023
+31.01.2023
 
 18
 
@@ -955,6 +957,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -1004,6 +1008,8 @@ Art. 14
 Art. 15 Abs. 3
 Art. 19 Abs. 1
 Art. 28 Abs. 4
+Anhang 1
+Anhang 2
 Anhang 1
 Anhang 2
 
@@ -1057,6 +1063,8 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2017-051
@@ -1108,6 +1116,8 @@ AGS Fundstelle
 2021-044
 2021-044
 2021-044
+2023-003
+2023-003
 
 506.060
 
@@ -1157,6 +1167,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
@@ -1208,10 +1220,12 @@ Beschluss
 17.12.2019
 15.12.2020
 14.12.2021
+31.01.2023
 11.12.2018
 17.12.2019
 15.12.2020
 14.12.2021
+31.01.2023
 11.12.2018
 
 Inkrafttreten
@@ -1259,10 +1273,12 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2019
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2019
 
 Änderung
@@ -1306,6 +1322,8 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1361,10 +1379,12 @@ AGS Fundstelle
 2019-034
 2020-061
 2021-044
+2023-003
 2018-020
 2019-034
 2020-061
 2021-044
+2023-003
 2018-020
 
 19
@@ -1373,7 +1393,7 @@ AGS Fundstelle
 
 Anhang 1: Alters- und Pflegeheime und Pflegegruppen
 (Art. 16 Abs. 7)
-(Stand 1. Januar 2022)
+(Stand 1. Januar 2023)
 
 Pension
 
@@ -1420,70 +1440,71 @@ keine
 > 220
 
 Fr./Tag
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
 
 Fr./Tag
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
 
 Fr./Tag
 0.–
-12.70
-38.10
-63.50
-88.90
-114.30
-139.70
-165.10
-190.50
-215.90
-241.30
-266.70
-292.10
+13.50
+40.50
+67.50
+94.50
+121.50
+148.50
+175.50
+202.50
+229.50
+256.50
+283.50
+310.50
 
 Fr./Tag
-171.–
-183.70
-209.10
-234.50
-259.90
-285.30
-310.70
-336.10
-361.50
-386.90
-412.30
-437.70
-463.10
+181.–
+194.50
+221.50
+248.50
+275.50
+302.50
+329.50
+356.50
+383.50
+410.50
+437.50
+464.50
+491.50
 
 1
 
 506.060-A1
 
-Für die Pflege und Betreuung von ausserordentlich pflege- oder betreuungsaufwendigen Bewohnerinnen und Bewohnern können zusätzlich 76.20 Franken pro Stunde anerkannt werden.
+Für die Pflege und Betreuung von ausserordentlich pflege- oder betreuungsaufwendigen Bewohnerinnen und Bewohnern können zusätzlich 81 Franken
+pro Stunde anerkannt werden.
 Zusätzliche Kosten können bis zu einem Aufwand von 7,5 Stunden pro Tag
 abzüglich des Aufwands gemäss der festgelegten Pflegebedarfsstufe anerkannt
 werden.
@@ -1535,39 +1556,39 @@ keine
 > 220
 
 Fr./Tag
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
-131.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
+139.–
 
 Fr./Tag
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
-40.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
+42.–
 
 Fr./Tag
 0.–
-3.10
-18.90
+3.90
+21.30
 23.–
 23.–
 23.–
@@ -1580,19 +1601,19 @@ Fr./Tag
 23.–
 
 Fr./Tag
-171.–
-174.10
-189.90
-194.–
-194.–
-194.–
-194.–
-194.–
-194.–
-194.–
-194.–
-194.–
-194.–
+181.–
+184.90
+202.30
+204.–
+204.–
+204.–
+204.–
+204.–
+204.–
+204.–
+204.–
+204.–
+204.–
 
 506.060-A1
 3. Zu- und Abschläge auf den anerkannten Kosten
@@ -1613,7 +1634,7 @@ Auf die anerkannten Kosten müssen mindestens folgende Abschläge vorgenommen
 werden:
 a) für Zweier- und Dreierzimmer: 10 Franken pro Pflegetag;
 b) keine eigene Nasszelle: 10 Franken pro Pflegetag;
-c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 116.– pro Tag) in Rechnung gestellt werden.
+c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 124.– pro Tag) in Rechnung gestellt werden.
 
 4. Tages- und Nachtstrukturen der Alters- und Pflegeheime und
 Pflegegruppen
@@ -1638,7 +1659,7 @@ b) Betreuungskosten 100%.
 
 Anhang 2: Dienste der häuslichen Pflege und Betreuung
 (Art. 20 Abs. 3)
-(Stand 1. Januar 2022)
+(Stand 1. Januar 2023)
 
 KLVc-Leistungen3
 (Fr. pro Stunde)
@@ -1647,23 +1668,21 @@ Durchschnitt der
 Pflegeleistungen
 (Fr. pro Stunde)
 
-120.70
+124.10
 
-108.30
+112.10
 
-88.70
+93.80
 
-(98.50)
+(101.50)
 
-Dienste der häuslichen Pflege und
-Betreuung ohne
-kommunalen Leistungsauftrag
+Dienste der häuslichen Pflege und Betreuung ohne kommunalen Leistungsauftrag
 
-104.–
+105.40
 
-93.40
+95.10
 
-76.80
+79.60
 
 Anerkannte Pflegefachpersonen
 
@@ -1673,9 +1692,7 @@ Mahlzeitendienst
 KLVb-Leistungen2
 (Fr. pro Stunde)
 
-Dienste der häuslichen Pflege und
-Betreuung mit
-kommunalem Leistungsauftrag
+Dienste der häuslichen Pflege und Betreuung mit kommunalem Leistungsauftrag
 
 Hauswirtschaftliche und
 betreuerische Leistungen
@@ -1694,13 +1711,13 @@ Leistungen der Akut- und
 
 100.–
 
-76.50
+81.30
 
-21.60
+22.10
 
 85.–
 
-88.70
+91.40
 
 90.–
 
@@ -1742,7 +1759,7 @@ Dienste der häuslichen Pflege und Betreuung
 14.–
 
 3. Anerkannte Kosten des palliativen Brückendienstes Graubünden
-Die anerkannten Kosten für Pflegeleistungen betragen 350 Franken pro Stunde.
+Die anerkannten Kosten für Pflegeleistungen betragen 375 Franken pro Stunde.
 
 2
 
