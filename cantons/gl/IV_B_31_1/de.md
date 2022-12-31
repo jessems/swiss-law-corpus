@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/1/versions/1864/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/1/versions/2392/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6925"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Volksschule \*
 
 (Volksschulverordnung, VSV)
 
-Vom 23.12.2009 (Stand 01.08.2017)
+Vom 23.12.2009 (Stand 01.01.2023)
 
 Der Landrat,
 
@@ -200,17 +200,7 @@ verordnet:
 
 # 3. Finanzielle Bestimmungen
 
-###### Art. 22 Bemessung der Beiträge an die Tagesstrukturen für Schulpflichtige und an die Betreuung vorschulpflichtiger Kinder \*
-
-<sup>1</sup> Der Kanton richtet jährlich für jedes betreute Kind einen pauschalen Beitrag an die Betreuungskosten aus. \*
-
-<sup>2</sup> Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch genommenen Betreuung und nach der wirtschaftlichen Leistungsfähigkeit der Erziehungsberechtigten gemäss Sozialtarif. \*
-
-<sup>3</sup> Der Landrat bestimmt auf Antrag des Regierungsrates jährlich mit dem Budget den Höchstwert einer Beitragspauschale mit Wirkung auf Beginn des folgenden Schuljahres. \*
-
-<sup>4</sup> Der Regierungsrat legt die Abstufung der Sozialtarife fest. \*
-
-<sup>5</sup> Von den Gesamtkosten der Tagesstrukturen für Schulpflichtige trägt jede Gemeinde einen Anteil in der Höhe von mindestens 10 Prozent. \*
+###### Art. 22 \* … \*
 
 ###### Art. 23 Kosten der integrativen Sonderschulung
 
@@ -265,6 +255,7 @@ SBE XI/4 290
 | 24.02.2016 | 01.08.2017 | Art. 2 Abs. 1 | geändert | SBE 2016 06 |
 | 24.02.2016 | 01.08.2017 | Art. 2 Abs. 2 | aufgehoben | SBE 2016 06 |
 | 24.02.2016 | 01.08.2017 | Art. 10 Abs. 1 | geändert | SBE 2016 06 |
+| 07.12.2022 | 01.01.2023 | Art. 22 | aufgehoben | SBE 2022 62 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -280,6 +271,7 @@ SBE XI/4 290
 | Art. 10 Abs. 1 | 24.02.2016 | 01.08.2017 | geändert | SBE 2016 06 |
 | Art. 16 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | SBE XII/5 |
 | Art. 22 | 24.06.2015 | 01.08.2015 | Sachüberschrift geänd. | SBE 2015 24 |
+| Art. 22 | 07.12.2022 | 01.01.2023 | aufgehoben | SBE 2022 62 |
 | Art. 22 Abs. 1 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
 | Art. 22 Abs. 2 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
 | Art. 22 Abs. 3 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
