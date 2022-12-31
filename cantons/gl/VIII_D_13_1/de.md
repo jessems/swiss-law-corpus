@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/1"
 title: "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/1/versions/2006/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/1/versions/2375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6890"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII D/13/1
 
 Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
 
-Vom 06.05.2007 (Stand 01.01.2012)
+Vom 06.05.2007 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -29,7 +29,13 @@ Vom 06.05.2007 (Stand 01.01.2012)
 
 <sup>1</sup> Der Regierungsrat legt für die stationäre Altersbetreuung die maximal anrechenbaren Tagestaxen fest.
 
-<sup>2</sup> Er orientiert sich dabei an den Kosten, die in einem dem üblichen Standard entsprechenden, wirtschaftlich geführten Heim anfallen.
+<sup>2</sup> Er orientiert sich dabei an den transparent ausgewiesenen Kosten einer wirksamen, zweckmässigen und wirtschaftlichen Leistungserbringung. \*
+
+<sup>3</sup> Die Tagestaxen werden direkt dem Leistungserbringer ausgerichtet. \*
+
+###### Art. 2a \* Taxe für intermediäre Strukturen
+
+<sup>1</sup> Der Regierungsrat legt für die Betreuung in intermediären Strukturen die maximal anrechenbaren Tagestaxen fest. Artikel 2 Absätze 2 und 3 gelten dabei sinngemäss.
 
 ###### Art. 3 Heimtaxen gemäss IFEG
 
@@ -38,6 +44,10 @@ Vom 06.05.2007 (Stand 01.01.2012)
 ###### Art. 4 \* Persönliche Auslagen für Heimbewohner
 
 <sup>1</sup> Der Regierungsrat bestimmt die Höhe der anerkannten persönlichen Auslagen für Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben.
+
+###### Art. 4a \* Mietzinshöchstbeträge
+
+<sup>1</sup> Der Regierungsrat kann Änderungen der Mietzinshöchstbeträge beantragen.
 
 ###### Art. 5 Vermögensverzehr
 
@@ -101,6 +111,10 @@ SBE X/5 330
 | 01.05.2011 | 01.01.2011 | Art. 6 | Sachüberschrift geänd. | SBE XII/2 98 |
 | 01.05.2011 | 01.01.2011 | Art. 6 Abs. 3 | eingefügt | SBE XII/2 98 |
 | 01.05.2012 | 01.01.2012 | Titel 2. | geändert | SBE XII/2 116 |
+| 05.09.2021 | 01.01.2023 | Art. 2 Abs. 2 | geändert | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 2 Abs. 3 | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 2a | eingefügt | SBE 2022 53 |
+| 05.09.2021 | 01.01.2023 | Art. 4a | eingefügt | SBE 2022 53 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -108,7 +122,11 @@ SBE X/5 330
 |---|---|---|---|---|
 | Erlass | 06.05.2007 | 01.01.2008 | Erstfassung | SBE X/5 330 |
 | Erlasstitel | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 116 |
+| Art. 2 Abs. 2 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
+| Art. 2 Abs. 3 | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
+| Art. 2a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
 | Art. 4 | 01.05.2011 | 01.05.2011 | totalrevidiert | SBE XII/2 98 |
+| Art. 4a | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 53 |
 | Art. 6 | 01.05.2011 | 01.01.2011 | Sachüberschrift geänd. | SBE XII/2 98 |
 | Art. 6 Abs. 3 | 01.05.2011 | 01.01.2011 | eingefügt | SBE XII/2 98 |
 | Titel 2. | 01.05.2012 | 01.01.2012 | geändert | SBE XII/2 116 |
