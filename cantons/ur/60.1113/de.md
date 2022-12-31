@@ -1,938 +1,1599 @@
 ---
 jurisdiction: "UR"
 number: "60.1113"
-title: "KANTONALES LANDWIRTSCHAFTSREGLEMENT"
+title: "Kantonales Landwirtschaftsreglement"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/212392/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/256844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18163"
 format: "pdf"
 ---
 
 60.1113
-KANTONALES LANDWIRTSCHAFTSREGLEMENT
+
+Kanton Uri
+
+Kantonales Landwirtschaftsreglement
 (KLWR)
-(vom 22. Oktober 20021; Stand am 1. Januar 2022)
-
+Vom 22. Oktober 2002 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 34 der Kantonalen Landwirtschaftsverordnung 2,
+gestützt auf
+(RB 60.1111),
+
+Artikel 34
+
+der
+
+Kantonalen
+
+Landwirtschaftsverordnung
+
 beschliesst:
-1. Kapitel:
 
-GEGENSTAND
-
+1 Gegenstand
 Artikel 1
 Dieses Reglement vollzieht die Kantonale Landwirtschaftsverordnung und
 das Bundesrecht im Bereich der Landwirtschaft.
-2. Kapitel:
+1
 
-PRODUKTION, QUALITÄT UND ABSATZ
-
-1. Abschnitt:
-
-Beiträge an innovative Projekte
-
+2 Produktion, Qualität und Absatz
+2.1 Beiträge an innovative Projekte
 Artikel 2
 
 Voraussetzungen
 
-1 Der Kanton kann Beiträge an innovative Projekte leisten, wenn eine ange-
+Der Kanton kann Beiträge an innovative Projekte leisten, wenn eine angemessene Selbsthilfe gewährleistet ist und das Vorhaben:
+1
 
-messene Selbsthilfe gewährleistet ist und das Vorhaben:
-a) die Wettbewerbsfähigkeit fördert;
-b) zur Steigerung der Wertschöpfung beiträgt oder einen beispielhaften
-Beitrag zur Verbesserung der Umwelt, des Tierschutzes oder des Naturund Landschaftsschutzes leistet;
-c) auf Innovation oder Diversifikation ausgerichtet ist, die Impulse mit
-Vorbildcharakter für andere Betriebe geben können;
-d) den regionalwirtschaftlichen Interessen nicht zuwiderläuft.
-2 Die fachliche Begleitung (Coaching) bei der Erarbeitung von gemein-
+a)
+b)
+c)
+d)
 
-schaftlichen, wertschöpfungsorientierten Projekten mit einem klaren Bezug
-zur Landwirtschaft können mit einer kantonalen Starthilfe (Coachingbeitrag)
+die Wettbewerbsfähigkeit fördert
+zur Steigerung der Wertschöpfung beiträgt oder einen beispielhaften
+Beitrag zur Verbesserung der Umwelt, des Tierschutzes oder des
+Natur- und Landschaftsschutzes leistet
+auf Innovation oder Diversifikation ausgerichtet ist, die Impulse mit
+Vorbildcharakter für andere Betriebe geben können
+den regionalwirtschaftlichen Interessen nicht zuwiderläuft
 
 1
-2
-
-AB vom 1. November 2002
-RB 60.1111
-
-1
+* Änderungstabellen am Schluss des Erlasses
 
 60.1113
-unterstützt werden. Die Begleitung kann die Planung bis zur Umsetzung
-umfassen.3
-3 (Überbetriebliche) Projektierungskosten zur Entwicklung von Angeboten
 
-im landwirtschaftlichen Bereich zur Diversifikation, von der Planung bis zur
-Umsetzung, mit einem klaren Bezug zur Landwirtschaft, können finanziell
-unterstützt werden.4
-4 Beiträge an innovative Projekte werden erst geleistet, wenn die Möglich-
+Kanton Uri
 
-keiten zur Unterstützung des Vorhabens durch Investitionskredite nach dem
-Bundesgesetz über die Landwirtschaft5 und durch Finanzhilfen nach dem
-Bundesgesetz über Regionalpolitik6 ausgeschöpft sind.7
+Die fachliche Begleitung (Coaching) bei der Erarbeitung von gemeinschaftlichen, wertschöpfungsorientierten Projekten mit einem klaren Bezug zur
+Landwirtschaft können mit einer kantonalen Starthilfe (Coachingbeitrag) unterstützt werden. Die Begleitung kann die Planung bis zur Umsetzung umfassen. *
+2
+
+(Überbetriebliche) Projektierungskosten zur Entwicklung von Angeboten im
+landwirtschaftlichen Bereich zur Diversifikation, von der Planung bis zur Umsetzung, mit einem klaren Bezug zur Landwirtschaft, können finanziell unterstützt werden. *
+3
+
+Beiträge an innovative Projekte werden erst geleistet, wenn die Möglichkeiten zur Unterstützung des Vorhabens durch Investitionskredite nach dem
+Bundesgesetz über die Landwirtschaft (SR 910.1) und durch Finanzhilfen
+nach dem Bundesgesetz über Regionalpolitik (SR 901.0) ausgeschöpft
+sind. *
+4
+
 Artikel 3
 
 Beitragshöhe
 
-1 Die Beitragshöhe richtet sich nach den ungedeckten Kosten, der Breiten-
+Die Beitragshöhe richtet sich nach den ungedeckten Kosten, der Breitenwirkung und der regionalen Bedeutung des Vorhabens sowie nach der Übereinstimmung mit den Zielen der Kantonalen Landwirtschaftsverordnung.
+1
 
-wirkung und der regionalen Bedeutung des Vorhabens sowie nach der
-Übereinstimmung mit den Zielen der Kantonalen Landwirtschaftsverordnung.
-
-2 Für gemeinschaftliche Projekte werden höhere Beiträge ausgerichtet als
-
+Für gemeinschaftliche Projekte werden höhere Beiträge ausgerichtet als
 für einzelbetriebliche Vorhaben.
+2
 
-3 Die Bedingungen und die Höhe des Coachingbeitrags und des Beitrags an
+Die Bedingungen und die Höhe des Coachingbeitrags und des Beitrags an
+die Projektierungskosten zur Diversifikation werden durch die Volkswirtschaftsdirektion festgelegt. *
+3
 
-die Projektierungskosten zur Diversifikation werden durch die Volkswirtschaftsdirektion festgelegt.8
 Artikel 4
-
-Beitragsgesuch
+1
 
 Das Beitragsgesuch hat Auskunft zu geben über:
-a) die Trägerschaft;
-b) die Art und Zielsetzung des Vorhabens;
-c) den geplanten Kostenaufwand (Investitions- und Betriebskosten);
-d) die Finanzierung;
-e) den Zeitplan.
 
-Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-4
-Eingefügt durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-5
-SR 910.1
-6
-SR 901.0
-7
-Eingefügt durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-8
-Eingefügt durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-3
+a)
+b)
+c)
+d)
+e)
+
+die Trägerschaft
+die Art und Zielsetzung des Vorhabens
+den geplanten Kostenaufwand (Investitions- und Betriebskosten)
+die Finanzierung
+den Zeitplan
+
+Artikel 5
+1
 
 2
 
-60.1113
-Artikel 5
+Beitragsgesuch
 
 Entscheid und Verwirklichung des Vorhabens
 
-1 Der Entscheid kann mit Bedingungen und Auflagen verbunden werden.
-2 Vor dem Entscheid darf das Vorhaben weder ausgeführt noch dürfen
+Der Entscheid kann mit Bedingungen und Auflagen verbunden werden.
 
-darauf ausgerichtete Investitionen getätigt werden.
-2. Abschnitt:
+Kanton Uri
 
-Beiträge an besonders umwelt- und tiergerechte
+60.1113
+
+Vor dem Entscheid darf das Vorhaben weder ausgeführt noch dürfen darauf ausgerichtete Investitionen getätigt werden.
+2
+
+2.2 Beiträge an besonders umwelt- und tiergerechte
 Bewirtschaftungsmethoden
-
-Artikel 69
-
-Flächenbezogene Umstellungsbeiträge
-
-1 Der Kanton kann Bewirtschafterinnen und Bewirtschaftern, die bereit sind,
-
+Artikel 6 * Flächenbezogene Umstellungsbeiträge
+Der Kanton kann Bewirtschafterinnen und Bewirtschaftern, die bereit sind,
 ihren Betrieb ganz oder teilweise auf Biolandbau umzustellen, flächenbezogene Umstellungsbeiträge gewähren.
+1
 
-2 Für Umstellungsbeiträge wird vorausgesetzt, dass die Bewirtschafterinnen
+Für Umstellungsbeiträge wird vorausgesetzt, dass die Bewirtschafterinnen
+und Bewirtschafter Beiträge für die biologische Landwirtschaft nach der Direktzahlungsverordnung (SR 910.13) erhalten.
+2
 
-und Bewirtschafter Beiträge für die biologische Landwirtschaft nach der
-Direktzahlungsverordnung10 erhalten.
-
-3 Die Umstellungsbeiträge betragen 300 Franken pro Jahr und pro Hektare
-
+Die Umstellungsbeiträge betragen 300 Franken pro Jahr und pro Hektare
 landwirtschaftliche Nutzfläche. Sie werden für zwei aufeinanderfolgende
 Umstellungsjahre gewährt.
-Artikel 711
+3
 
-Beiträge für emissionsmindernde Ausbringung
+Artikel 7 * Beiträge für emissionsmindernde Ausbringung
+Der Kanton kann Bewirtschafterinnen und Bewirtschaftern, die auf ihrem
+Betrieb emissionsmindernde und klimaschonende Produktionsverfahren einsetzen, Beiträge gewähren.
+1
 
-1 Der Kanton kann Bewirtschafterinnen und Bewirtschaftern, die auf ihrem
+Die Beiträge werden ausgerichtet, wenn die Anforderungen des ökologischen Leistungsnachweises (ÖLN) gemäss der Direktzahlungsverordnung
+(SR 910.13) eingehalten werden.
+2
 
-Betrieb emissionsmindernde und klimaschonende Produktionsverfahren
-einsetzen, Beiträge gewähren.
+Beitragsberechtigt sind Güllegaben in einem geeigneten Verfahren gemäss
+Ziffer 552 des Anhangs 2 zur Luftreinhalteverordnung (SR 814.318.142.1).
+3
 
-2 Die Beiträge werden ausgerichtet, wenn die Anforderungen des ökologi-
-
-schen Leistungs-nachweises (ÖLN) gemäss der Direktzahlungsverordnung12 eingehalten werden.
-3 Beitragsberechtigt sind Güllegaben in einem geeigneten Verfahren
-
-gemäss Ziffer 552 des Anhangs 2 zur Luftreinhalte-Verordnung13.
-
-4 Pro Fläche berechtigen maximal vier Güllegaben pro Jahr zu Beiträgen.
-
+Pro Fläche berechtigen maximal vier Güllegaben pro Jahr zu Beiträgen.
 Berücksichtigt wird der Zeitraum vom 1. September des Vorjahrs bis zum
 31. August des Beitragsjahrs.
+4
 
-Fassung gemäss RRB vom 19. Oktober 2021, in Kraft gesetzt auf den 1. Januar 2022
-(AB vom 24. Dezember 2021).
-10
-SR 910.13
-11
-Fassung gemäss RRB vom 19. Oktober 2021, in Kraft gesetzt auf den 1. Januar 2022
-(AB vom 24. Dezember 2021).
-12
-SR 910.13
-13
-SR 814.318.142.1
-9
+Für Güllegaben zwischen dem 15. November und dem 15. Februar werden
+keine Beiträge gewährt.
+5
+
+6
+
+Der Beitrag beträgt 25 Franken pro Hektare und Güllegabe.
 
 3
 
 60.1113
-5 Für Güllegaben zwischen dem 15. November und dem 15. Februar
 
-werden keine Beiträge gewährt.
+Kanton Uri
 
-6 Der Beitrag beträgt 25 Franken pro Hektare und Güllegabe.
-
-3. Abschnitt:
-
-Tierzucht
-
+2.3 Tierzucht
 Artikel 8
 
 Kantonale Viehausstellungen
 
-1 Der Kanton kann Zuchtverbänden, die kantonale Viehausstellungen orga-
+Der Kanton kann Zuchtverbänden, die kantonale Viehausstellungen organisieren, einen Beitrag gewähren. Hiefür schliesst die Volkswirtschaftsdirektion mit den Zuchtverbänden eine Leistungsvereinbarung ab.
+1
 
-nisieren, einen Beitrag gewähren. Hiefür schliesst die Volkswirtschaftsdirektion mit den Zuchtverbänden eine Leistungsvereinbarung ab.
-2 Das Amt für Landwirtschaft kann Teilaufgaben im Zusammenhang mit den
-
+Das Amt für Landwirtschaft kann Teilaufgaben im Zusammenhang mit den
 kantonalen Viehausstellungen übernehmen.
+2
+
 Artikel 9
 
 Andere Viehschauen
 
-Der Kanton kann weitere Viehschauen, Leistungsschauen, Tierausstellungen, Ausstellungsmärkte und ähnliche Veranstaltungen mit einem
-Beitrag unterstützen.
-Artikel 1014
-Artikel 11
+Der Kanton kann weitere Viehschauen, Leistungsschauen, Tierausstellungen, Ausstellungsmärkte und ähnliche Veranstaltungen mit einem Beitrag
+unterstützen.
+1
 
-Andere Förderungsmassnahmen
+Artikel 10 *…
+Artikel 11 Andere Förderungsmassnahmen
+Der Kanton kann Projekte, die im Dienste der Zuchtförderung stehen, sowie Veranstaltungen und weitere Massnahmen, die der Belehrung und Orientierung über die Tierzucht dienen, mit einem Beitrag unterstützen, soweit
+diese nicht selbsttragend durchgeführt werden können.
+1
 
-Der Kanton kann Projekte, die im Dienste der Zuchtförderung stehen, sowie
-Veranstaltungen und weitere Massnahmen, die der Belehrung und Orientierung über die Tierzucht dienen, mit einem Beitrag unterstützen, soweit diese
-nicht selbsttragend durchgeführt werden können.
-4. Abschnitt:
+2.4 Qualitätsförderung
+Artikel 12 *Milchwirtschaftliche Beratung
+Der Kanton kann zur Förderung und Sicherung der Qualität der Verkehrsmilch und Milchprodukte die Beratungstätigkeit von Berufsverbänden finanziell unterstützen.
+1
 
-Qualitätsförderung
+Der Kanton kann weitere Qualitätssicherungsdienste finanziell unterstützen, wenn das sachlich begründet ist.
+2
 
-Artikel 1215
-
-Milchwirtschaftliche Beratung
-
-1 Der Kanton kann zur Förderung und Sicherung der Qualität der Verkehrs-
-
-milch und Milchprodukte die Beratungstätigkeit von Berufsverbänden
-finanziell unterstützen.
-
-Aufgehoben durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-15
-Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-14
+Artikel 13 Weitere Massnahmen
+Der Kanton kann Bestrebungen zum Schutz der Bezeichnungen von Urner
+Qualitätsprodukten, insbesondere Ursprungsbezeichnungen und regionale
+Herkunftsbezeichnungen, unterstützen.
+1
 
 4
 
 60.1113
-2 Der Kanton kann weitere Qualitätssicherungsdienste finanziell unter-
 
-stützen, wenn das sachlich begründet ist.
-Artikel 13
+Kanton Uri
+2.4a Biodiversität- und Landschaftsqualität *
+Artikel 13a *
 
-Weitere Massnahmen
+Biodiversitätsbeiträge: Grundsatz
 
-Der Kanton kann Bestrebungen zum Schutz der Bezeichnungen von Urner
-Qualitätsprodukten, insbesondere Ursprungsbezeichnungen und regionale
-Herkunftsbezeichnungen, unterstützen.
-4a. Abschnitt: Biodiversität- und Landschaftsqualität16
-Artikel 13a
+Die Voraussetzungen zur Ausrichtung von Biodiversitätsbeiträgen richten
+sich nach den Bestimmungen der Direktzahlungsverordnung (SR 910.13),
+soweit dieses Reglement nichts anderes bestimmt.
+1
 
-Biodiversitätsbeiträge
-a) Grundsatz
-
-1 Die Voraussetzungen zur Ausrichtung von Biodiversitätsbeiträgen richten
-
-sich nach den Bestimmungen der Direktzahlungsverordnung 17, soweit
-dieses Reglement nichts anderes bestimmt.
-
-2 Das Amt für Landwirtschaft kann im Einvernehmen mit der Fachstelle für
-
-Natur- und Landschaftsschutz unter der Voraussetzung von Artikel 59
-Absatz 3 der Direktzahlungsverordnung18 andere Grundlagen für die Bewertung der botanischen Qualität und der für die Biodiversität förderlichen
+Das Amt für Landwirtschaft kann im Einvernehmen mit der Fachstelle für
+Natur- und Landschaftsschutz unter der Voraussetzung von Artikel 59 Absatz 3 der Direktzahlungsverordnung (SR 910.13) andere Grundlagen für die
+Bewertung der botanischen Qualität und der für die Biodiversität förderlichen
 Strukturen festlegen.
-3 Das Amt für Landwirtschaft erlässt nach Anhörung der kantonalen Fach-
+2
 
-stelle für Natur- und Landschaftsschutz entsprechende Richtlinien.
+Das Amt für Landwirtschaft erlässt nach Anhörung der kantonalen Fachstelle für Natur- und Landschaftsschutz entsprechende Richtlinien.
+3
 
-4 Anforderungen an die Qualität, die über die Direktzahlungsverordnung 19
+Anforderungen an die Qualität, die über die Direktzahlungsverordnung
+(SR 910.13) hinausgehen, werden im Rahmen der Verordnung über Beiträge für den landwirtschaftlichen Naturschutz (RB 10.5105) abgegolten.
+4
 
-hinausgehen, werden im Rahmen der Verordnung über Beiträge für den
-landwirtschaftlichen Naturschutz20 abgegolten.
-Artikel 13b
+Artikel 13b *
 
-b) Vernetzungsbeiträge
+Biodiversitätsbeiträge: Vernetzungsbeiträge
 
-1 Vernetzungsbeiträge werden ausgerichtet, wenn die Voraussetzungen von
+Vernetzungsbeiträge werden ausgerichtet, wenn die Voraussetzungen von
+Artikel 61und 62 der Direktzahlungsverordnung (SR 910.13) erfüllt sind.
+1
 
-Artikel 61und 62 der Direktzahlungsverordnung21 erfüllt sind.
+Die Höhe der Beiträge bemisst sich nach den Ansätzen gemäss Anhang 7
+Ziffer 3.2.1 der Direktzahlungsverordnung (SR 910.13).
+2
 
-2 Die Höhe der Beiträge bemisst sich nach den Ansätzen gemäss Anhang 7
+Artikel 13c *
 
-Ziffer 3.2.1 der Direktzahlungsverordnung22.
+Landschaftsqualitätsbeiträge
 
-Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-17
-SR 910.13
-18
-SR 910.13
-19
-SR 910.13
-20
-RB 10.5105
-21
-SR 910.13
-22
-SR 910.13
-16
+Die Voraussetzungen zur Ausrichtung von Landschaftsqualitätsbeiträgen
+richten sich nach Artikel 63 und 64 der Direktzahlungsverordnung
+(SR 910.13) sowie der Richtlinie für Landschaftsqualitätsbeiträge des Bundesamts für Landwirtschaft.
+1
+
+Die Fachstelle für Natur- und Landschaftsschutz unterstützt das Amt für
+Landwirtschaft bei der Entwicklung und Umsetzung von kantonalen Landschaftsqualitätsprojekten.
+2
+
+Die Höhe der Beiträge bemisst sich nach den Ansätzen gemäss Anhang 7
+Ziffer 4.1 der Direktzahlungsverordnung (SR 910.13).
+3
+
+Übergangsbestimmung: Während der Dauer der Übergangsbestimmung
+von Artikel 115 Absatz 10 der Direktzahlungsverordnung (SR 910.13) gelten
+deren Ansätze.
+4
 
 5
 
 60.1113
-Artikel 13c
+Artikel 13d *
+1
 
-Landschaftsqualitätsbeiträge
-
-1 Die Voraussetzungen zur Ausrichtung von Landschaftsqualitätsbeiträgen
-
-richten sich nach Artikel 63 und 64 der Direktzahlungsverordnung23 sowie
-der Richtlinie für Landschaftsqualitätsbeiträge des Bundesamts für Landwirtschaft.
-2 Die Fachstelle für Natur- und Landschaftsschutz unterstützt das Amt für
-
-Landwirtschaft bei der Entwicklung und Umsetzung von kantonalen Landschaftsqualitätsprojekten.
-3 Die Höhe der Beiträge bemisst sich nach den Ansätzen gemäss Anhang 7
-
-Ziffer 4.1 der Direktzahlungsverordnung24.
-
-Übergangsbestimmung
-Während der Dauer der Übergangsbestimmung von Artikel 115 Absatz 10 der Direktzahlungsverordnung25 gelten deren Ansätze.
-
-Artikel 13d
-
+Kanton Uri
 Verfahren
 
-1 Die Gesuche sind beim Amt für Landwirtschaft einzureichen.
-2 Das Amt für Landwirtschaft bezeichnet die Unterlagen, die mit dem
+Die Gesuche sind beim Amt für Landwirtschaft einzureichen.
 
-Gesuch um Biodiversitäts- und Landschaftsqualitätsbeiträge einzureichen
-sind.
-3 Das Amt für Landwirtschaft prüft und beurteilt nach Anhörung der kanto-
+Das Amt für Landwirtschaft bezeichnet die Unterlagen, die mit dem Gesuch
+um Biodiversitäts- und Landschaftsqualitätsbeiträge einzureichen sind.
+2
 
-nalen Fachstelle für Natur- und Landschaftsschutz die eingereichten
-Projekte.
+Das Amt für Landwirtschaft prüft und beurteilt nach Anhörung der kantonalen Fachstelle für Natur- und Landschaftsschutz die eingereichten Projekte.
+3
 
-4 Das Amt für Landwirtschaft regelt die Einzelheiten in einer Vereinbarung
+Das Amt für Landwirtschaft regelt die Einzelheiten in einer Vereinbarung
+mit der Gesuchstellerin oder dem Gesuchsteller.
+4
 
-mit der Gesuchstellerin oder dem Gesuchsteller .
-Artikel 13e
+Artikel 13e *
 
 Kontrollen und Verwaltungssanktionen
 
 Die Kontrolle der Anforderungen der Biodiversitäts- und der Landschaftsqualitätsbeiträge sowie allfällige Sanktionen richten sich nach Artikel 101 bis
-107 der Direktzahlungsverordnung26 und nach den Vorgaben in den vom
-Bundesamt für Landwirtschaft bzw. vom Kanton genehmigten Vernetzungsprojekten und Landschaftsqualitätsprojekten.
+107 der Direktzahlungsverordnung (SR 910.13) und nach den Vorgaben in
+den vom Bundesamt für Landwirtschaft bzw. vom Kanton genehmigten Vernetzungsprojekten und Landschaftsqualitätsprojekten.
+1
 
-SR 910.13
-SR 910.13
-SR 910.13
-26
-SR 910.13
-23
-24
-25
+2.5 Absatzförderung
+Artikel 14 Absatzveranstaltungen
+Die Volkswirtschaftsdirektion kann im Rahmen der Schlachtviehverordnung
+(SR 916.341) für Schlachtvieh periodisch Schlachtviehmärkte durchführen.
+1
+
+Der Kanton kann weitere Absatzveranstaltungen, die der Förderung der
+Viehwirtschaft dienen, personell oder finanziell unterstützen.
+2
+
+Artikel 15 Weitere Massnahmen
+1
+
+Der Kanton kann:
+
+a)
+b)
 
 6
 
+Beiträge nach der Verordnung über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte (SR 916.010) gewähren
+weitere Projekte und Massnahmen für den Absatz regionaler Produkte unterstützen
+
+Kanton Uri
+
 60.1113
-5. Abschnitt:
 
-Absatzförderung
-
-Artikel 14
-
-Absatzveranstaltungen
-
-1 Die Volkswirtschaftsdirektion kann im Rahmen der Schlachtviehverord-
-
-nung27 für Schlachtvieh periodisch Schlachtviehmärkte durchführen.
-
-2 Der Kanton kann weitere Absatzveranstaltungen, die der Förderung der
-
-Viehwirtschaft dienen, personell oder finanziell unterstützen.
-Artikel 15
-
-Weitere Massnahmen
-
-Der Kanton kann:
-a) Beiträge nach der Verordnung über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte28 gewähren;
-b) weitere Projekte und Massnahmen für den Absatz regionaler Produkte
-unterstützen.
-6. Abschnitt:
-
-Tiergesundheitsdienste
-
+2.6 Tiergesundheitsdienste
 Artikel 16
-1 Der Kanton kann Beiträge gewähren an die vom Bund anerkannten Tier-
+Der Kanton kann Beiträge gewähren an die vom Bund anerkannten Tiergesundheitsdienste (SR 916.314.1, SR 916.405.4).
+1
 
-gesundheitsdienste29.
+Er kann Projekte von Organisationen unterstützen mit dem Ziel, die Tierbestände gesundheitlich zu sanieren bzw. zu verbessern.
+2
 
-2 Er kann Projekte von Organisationen unterstützen mit dem Ziel, die Tier-
+2.7 Pflanzenbau und -schutz
+Artikel 17 Fachstelle
+Der landwirtschaftliche Beratungsdienst ist die Fachstelle für Pflanzenschutz (SR 910.1, Art. 150).
+1
 
-bestände gesundheitlich zu sanieren bzw. zu verbessern.
-7. Abschnitt:
+Die Fachstelle erfüllt alle Aufgaben, die das Bundesrecht dem Pflanzenschutzdienst überträgt. Sie hat insbesondere:
+2
 
-Pflanzenbau und -schutz
+a)
+b)
+c)
 
-Artikel 17
+das Auftreten und die Verbreitung von gemeingefährlichen Krankheiten und Schädlinge zu überwachen und den zuständigen Bundesstellen zu melden
+die notwendigen Massnahmen anzuordnen und zu vollziehen
+die Anwendung von Erkenntnissen des umweltfreundlichen und biologischen Pflanzenschutzes zu fördern
 
-Fachstelle
+2.8 Bewirtschaftung und Pflege von Brachland
+Artikel 18 Duldungspflicht
+Wer Brachland im Sinne von Artikel 71 des Bundesgesetzes über die
+Landwirtschaft (SR 910.1) bewirtschaften oder pflegen will, hat das dem Amt
+für Landwirtschaft zu beantragen.
+1
 
-1 Der landwirtschaftliche Beratungsdienst ist die Fachstelle für Pflanzen-
-
-schutz30.
-
-2 Die Fachstelle erfüllt alle Aufgaben, die das Bundesrecht dem Pflanzen-
-
-schutzdienst überträgt. Sie hat insbesondere:
-a) das Auftreten und die Verbreitung von gemeingefährlichen Krankheiten
-und Schädlinge zu überwachen und den zuständigen Bundesstellen zu
-melden;
-SR 916.341
-SR 916.010
-SR 916.314.1916.405.4
-30
-SR 910.1 Art. 150
-27
-28
-29
+Das Amt für Landwirtschaft hört den Gemeinderat am Ort der gelegenen
+Sache und die Eigentümerin oder den Eigentümer der betroffenen Fläche an
+und entscheidet alsdann über das Gesuch.
+2
 
 7
 
 60.1113
-b) die notwendigen Massnahmen anzuordnen und zu vollziehen;
-c) die Anwendung von Erkenntnissen des umweltfreundlichen und biologischen Pflanzenschutzes zu fördern.
-8. Abschnitt:
 
-Bewirtschaftung und Pflege von Brachland
+Kanton Uri
 
-Artikel 18
-
-Duldungspflicht
-
-1 Wer Brachland im Sinne von Artikel 71 des Bundesgesetzes über die
-
-Landwirtschaft31 bewirtschaften oder pflegen will, hat das dem Amt für Landwirtschaft zu beantragen.
-2 Das Amt für Landwirtschaft hört den Gemeinderat am Ort der gelegenen
-
-Sache und die Eigentümerin oder den Eigentümer der betroffenen Fläche
-an und entscheidet alsdann über das Gesuch.
-9. Abschnitt:
-
-Beratung und Weiterbildung
-
-Artikel 19
-
-Landwirtschaftlicher Beratungsdienst
-
+2.9 Beratung und Weiterbildung
+Artikel 19 Landwirtschaftlicher Beratungsdienst
 Der Kanton unterhält einen landwirtschaftlichen Beratungsdienst (LBD). Er
 ist dem Amt für Landwirtschaft angegliedert.
-Artikel 20
+1
 
-Aufgaben
-
-1 Der landwirtschaftliche Beratungsdienst unterstützt die in der Landwirt-
-
-schaft und der bäuerlichen Hauswirtschaft Beschäftigten, damit sie ihre
+Artikel 20 Aufgaben
+Der landwirtschaftliche Beratungsdienst unterstützt die in der Landwirtschaft und der bäuerlichen Hauswirtschaft Beschäftigten, damit sie ihre
 berufsbezogenen Probleme lösen und sich den ändernden Verhältnissen
 anpassen können.
-2 Er ist in folgenden Bereichen tätig32:
+1
 
-a) Erhaltung der natürlichen Lebensgrundlagen;
-b) Entwicklung des ländlichen Raums;
-c) Begleitung des Strukturwandels;
-d) Nachhaltige Produktion;
-e) Betriebswirtschaft, Hauswirtschaft und Ausrichtung auf den Markt;
-f) Berufsbezogene Persönlichkeitsentwicklung und Unternehmensschulung.
+2
 
-SR 910.1
-Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-31
-32
+Er ist in folgenden Bereichen tätig: *
+
+a)
+b)
+c)
+d)
+e)
+f)
+3
+
+Erhaltung der natürlichen Lebensgrundlagen
+Entwicklung des ländlichen Raums
+Begleitung des Strukturwandels
+Nachhaltige Produktion
+Betriebswirtschaft, Hauswirtschaft und Ausrichtung auf den Markt
+Berufsbezogene Persönlichkeitsentwicklung und Unternehmensschulung
+
+Er arbeitet in folgenden Leistungskategorien: *
+
+a)
+b)
+c)
+d)
+e)
+
+Beschaffung von Grundlagen und Daten
+Information und Dokumentation
+Weiterbildungs- und Informationsveranstaltungen
+Einzelberatung und Kleingruppenmoderation
+Unterstützung bei der Durchführung von Projekten und Prozessen
+
+Artikel 21 Beratung durch Dritte
+Im Rahmen des Voranschlags kann das Amt für Landwirtschaft Dritten für
+besondere Fälle oder Bereiche im Einzelfall Beratungsaufträge erteilen.
+1
+
+Aufträge für eine Beratung durch Dritte, die über den Einzelfall hinausgehen, wie für Bio-Betriebe oder für Bauberatungen, erteilt die Volkswirtschaftsdirektion im Rahmen der bewilligten Kredite.
+2
+
+Artikel 22 Kantonsbeiträge an Buchstellen
+1
 
 8
 
+Der Kanton kann landwirtschaftliche Buchstellen unterstützen.
+
+Kanton Uri
+
 60.1113
-3 Er arbeitet in folgenden Leistungskategorien 33:
 
-a) Beschaffung von Grundlagen und Daten;
-b) Information und Dokumentation;
-c) Weiterbildungs- und Informationsveranstaltungen;
-d) Einzelberatung und Kleingruppenmoderation;
-e) Unterstützung bei der Durchführung von Projekten und Prozessen.
-Artikel 21
+Der Kantonsbeitrag setzt voraus, dass die Buchstellen für Landwirtschaftsbetriebe Buchhaltungsabschlüsse vornimmt und ihnen weitere buchhalterische Dienstleistungen anbietet.
+2
 
-Beratung durch Dritte
+Landwirtschaftliche Buchstellen, die Kantonsbeiträge erhalten, sind verpflichtet, jährlich einen Bericht über die Einkommenssituation in der Urner
+Landwirtschaft zu erstellen und diese Daten dem Kanton zur Verfügung zu
+stellen.
+3
 
-1 Im Rahmen des Voranschlags kann das Amt für Landwirtschaft Dritten für
+4
 
-besondere Fälle oder Bereiche im Einzelfall Beratungsaufträge erteilen.
+Die Volkswirtschaftsdirektion regelt die Einzelheiten in einer Vereinbarung.
 
-2 Aufträge für eine Beratung durch Dritte, die über den Einzelfall hinaus-
-
-gehen, wie für Bio-Betriebe oder für Bauberatungen, erteilt die Volkswirtschaftsdirektion im Rahmen der bewilligten Kredite.
-Artikel 22
-
-Kantonsbeiträge an Buchstellen
-
-1 Der Kanton kann landwirtschaftliche Buchstellen unterstützen.
-2 Der Kantonsbeitrag setzt voraus, dass die Buchstellen für Landwirtschafts-
-
-betriebe Buchhaltungsabschlüsse vornimmt und ihnen weitere buchhalterische Dienstleistungen anbietet.
-3 Landwirtschaftliche Buchstellen, die Kantonsbeiträge erhalten, sind
-
-verpflichtet, jährlich einen Bericht über die Einkommenssituation in der
-Urner Landwirtschaft zu erstellen und diese Daten dem Kanton zur Verfügung zu stellen.
-4 Die Volkswirtschaftsdirektion regelt die Einzelheiten in einer Vereinbarung.
-
-Artikel 23
-
-Kantonsbeiträge an weitere Beratungsinstitutionen
+Artikel 23 Kantonsbeiträge an weitere Beratungsinstitutionen
+1
 
 Der Kanton kann weitere Beratungsinstitutionen unterstützen.
 
-Eingefügt durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-33
+3 Strukturverbesserungsmassnahmen
+3.1 Investitionshilfen
+3.1.1 Strukturleitbild
+Artikel 24
+Das Strukturleitbild ist die Grundlage, um Investitionshilfen zur Verbesserung der landwirtschaftlichen Strukturen zu gewähren.
+1
+
+Der Einsatz der kantonalen Fördermittel erfolgt im Rahmen der bewilligten
+Kredite nach folgenden Prioritäten: *
+2
+
+a)
+b)
+c)
+
+In erster Priorität werden Projekte im Hoch- und Tiefbau gemäss
+Strukturverbesserungsverordnung des Bundes unterstützt
+In zweiter Priorität werden kantonale Baubeiträge für Hochbauprojekte ohne Bundesbeteiligung ausgerichtet
+In dritter Priorität werden, soweit Mittel verfügbar sind, übrige Massnahmen ohne Bundesbeteiligung gemäss Artikel 18 der kantonalen
+Landwirtschaftsverordnung unterstützt
 
 9
 
 60.1113
-3. Kapitel:
 
-STRUKTURVERBESSERUNGSMASSNAHMEN
+Kanton Uri
 
-1. Abschnitt:
+3.1.2 Allgemeine Bestimmungen
+Artikel 25 Kantonale Investitionshilfen mit Bundesbeteiligung
+Die Höhe der Investitionshilfe des Kantons bemisst sich nach den Grundsätzen des Bundesrechts.
+1
 
-Investitionshilfen
+Einzelbetriebliche Projekte und gemeinschaftliche Massnahmen mit Vorbildcharakter und zukunftsweisenden Neuerungen können mit einem Zuschlag von höchstens zehn Prozent zu den ordentlichen Ansätzen unterstützt werden.
+2
 
-1. Unterabschnitt:
+Artikel 26 *Kantonale Investitionshilfen ohne Bundesbeteiligung: Form
+Kantonale Investitionshilfen ohne Bundesbeteiligung werden im Hochbau
+als Baubeiträge oder als Darlehen gewährt.
+1
 
-Strukturleitbild
+Kantonale Investitionshilfen ohne Bundesbeteiligung werden im Tiefbau als
+Baubeiträge gewährt.
+2
 
-Artikel 24
-Das Strukturleitbild ist die Grundlage, um Investitionshilfen zur Verbesserung der landwirtschaftlichen Strukturen zu gewähren.
-2. Unterabschnitt:
-Artikel 25
+Für die Zusicherung von kantonalen Darlehen an Hochbauprojekte sind die
+Bestimmungen, die für Darlehen des Bundes gelten, sinngemäss anwendbar.
+3
 
-Allgemeine Bestimmungen
+Artikel 27 *Kantonale Investitionshilfen ohne Bundesbeteiligung: Baubeiträge im Hochbau
+Die Höhe der Baubeiträge des Kantons bemisst sich nach den Pauschalen
+gemäss Bundesrecht, höchstens aber 60'000 Franken im Einzelfall.
+1
 
-Kantonale Investitionshilfen mit Bundesbeteiligung
+Artikel 28 *Kantonale Investitionshilfen ohne Bundesbeteiligung: Baubeiträge im Tiefbau
+Der Kanton leistet Baubeiträge bis 25 Prozent der beitragsberechtigten
+Kosten, höchstens aber 50'000 Franken im Einzelfall.
+1
 
-1 Die Höhe der Investitionshilfe des Kantons bemisst sich nach den Grund-
+Wegbauten wie Viehtrieb- und Bewirtschaftungswege können nur im Sömmerungsgebiet unterstützt werden.
+2
 
-sätzen des Bundesrechts.
+3
 
-2 Einzelbetriebliche Projekte und gemeinschaftliche Massnahmen mit
+Als beitragsberechtigte Kosten werden anerkannt:
 
-Vorbildcharakter und zukunftsweisenden Neuerungen können mit einem
-Zuschlag von höchstens zehn Prozent zu den ordentlichen Ansätzen unterstützt werden.
-Artikel 26
+a)
+b)
+c)
 
-Kantonale Investitionshilfen ohne Bundesbeteiligung
-a) Form
-
-Kantonale Investitionshilfen ohne Bundesbeteiligung werden als Baubeiträge oder als Darlehen gewährt.
-Artikel 27
-
-b) Baubeiträge
-
-1 Als beitragsberechtigte Kosten werden anerkannt:
-
-a) die notwendigen Baumaterialien;
-b) die Transportkosten bei erschwerten Zufahrtsverhältnissen;
-c) die Löhne für notwendige Fremdarbeiten;
-d) weitere Kosten, die in der Regel beim Bauen in Selbsthilfe unvermeidbar
-sind.
-2 Der Kanton leistet Baubeiträge von 30 bis 60 Prozent der beitragsberech-
-
-tigten Kosten, höchstens aber 60 000 Franken im Einzelfall.
-
-3 Massgeblich sind die finanziellen Verhältnisse der Bauherrschaft. Allfällige
-
-Beiträge der Korporationen sind zu berücksichtigen. Die Landwirtschaftskommission kann für einzelne Massnahmenarten pauschale Ansätze festlegen.
 10
 
+die notwendigen Baumaterialien
+die Transportkosten bei erschwerten Zufahrtsverhältnissen
+die Löhne für notwendige Fremdarbeiten
+
+Kanton Uri
+d)
+
 60.1113
-Artikel 28
 
-c) Darlehen
+weitere Kosten, die in der Regel beim Bauen in Selbsthilfe unvermeidbar sind
 
-Für die Zusicherung von kantonalen Darlehen sind die Bestimmungen, die
-für Darlehen des Bundes gelten, sinngemäss anwendbar.
-Artikel 2934
+Massgeblich für den Finanzierungsanteil sind die finanziellen Verhältnisse
+der Bauherrschaft.
+4
 
-Eigenmittel und Mindesthöhe einer Investition
+An Projekte mit beitragsberechtigten Kosten über 200'000 Franken werden
+keine Baubeiträge gewährt.
+5
 
-1 Investitionshilfen werden gewährt, wenn die Gesuchstellerin oder der
+Artikel 29 *Eigenmittel und Mindesthöhe einer Investition
+Investitionshilfen werden gewährt, wenn die Gesuchstellerin oder der Gesuchsteller mindestens 15 Prozent der Investitionskosten aus eigenen Mitteln finanziert.
+1
 
-Gesuchsteller einen angemessenen Teil der Investitionskosten aus eigenen
-Mitteln finanziert.
-2 Ab einer Investitionssumme von 200 000 Franken sind mit eigenen Mitteln
+Es werden keine Investitionshilfen für Investitionen mit Kosten unter
+30'000 Franken gewährt.
+2
 
-zu finanzieren:
-a) einzelbetriebliche Massnahmen mit mindestens 30 000 Franken;
-b) gemeinschaftliche Massnahmen mit mindestens 10 Prozent der Investitionssumme.
-3 Es werden keine Investitionshilfen für Investitionen mit Kosten unter
-
-30 000 Franken gewährt.
-Artikel 3035
-
-Konzepte und Planungsgrundlagen
-
-1 Der Kanton kann zur Verbesserung der Land- und Alpwirtschaft ein Land-
-
-oder Alpwirtschaftskonzept einfordern und er kann sich an dessen Kosten
+Artikel 30 *Konzepte und Planungsgrundlagen
+Der Kanton kann zur Verbesserung der Land- und Alpwirtschaft ein Landoder Alpwirtschaftskonzept einfordern und er kann sich an dessen Kosten
 beteiligen.
+1
 
-2 Er kann zur Schliessung von Lücken in der Haupterschliessung der Heim-
+Er kann zur Schliessung von Lücken in der Haupterschliessung der Heimbetriebe projektbezogene oder regionale Landwirtschaftsplanungen einfordern und sich an deren Kosten beteiligen.
+2
 
-betriebe projektbezogene oder regionale Landwirtschaftsplanungen einfordern und sich an deren Kosten beteiligen.
-3. Unterabschnitt:
-Artikel 31
+Er kann zur Schliessung von Lücken in der innerbetrieblichen Erschliessung von Alpbetrieben projektbezogene oder regionale Alpkonzepte einfordern und sich an deren Kosten beteiligen. *
+3
 
-Verfahren
+Eine mehrmalige Unterstützung von Viehtrieb- und Bewirtschaftungswegen
+desselben Betriebs setzt ein Gesamtkonzept der innerbetrieblichen
+Erschliessung voraus. *
+4
 
-Gesuch
+3.1.3 Verfahren
+Artikel 31 Gesuch
+Wer Investitionshilfe nach diesem Kapitel beansprucht, hat dem Amt für
+Landwirtschaft ein Gesuch einzureichen. *
+1
 
-1 Wer Investitionshilfe nach diesem Kapitel beansprucht, hat dem Amt für
+2
 
-Landwirtschaft ein Gesuch einzureichen, bevor er oder sie die Arbeiten am
-Projekt beginnt.
-2 Mit dem Gesuch sind folgende Unterlagen einzureichen:
+Das Gesuch hat folgende Unterlagen zu enthalten: *
 
-a) vollständige Angaben auf dem offiziellen Gesuchsformular;
-b) Planstudien, Skizzen oder Vorprojekt;
-Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-35
-Fassung gemäss RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-34
+a)
 
+vollständige Angaben auf dem offiziellen Gesuchsformular
 11
 
 60.1113
-c) Projektbeschrieb;
-d) Kostenschätzung;
-e) Betriebsvoranschlag bei einer Investition ab 200 000 Franken sowie bei
-angespannten finanziellen Verhältnissen;
-f) weitere Unterlagen, die für die Beurteilung des Gesuchs von besonderer
-Bedeutung sind.
-3 Der Betriebsvoranschlag gemäss Absatz 2 Buchstabe e muss mit einer
+b)
+c)
+d)
+e)
+f)
 
+Kanton Uri
+
+Planstudien, Skizzen oder Vorprojekt
+Projektbeschrieb
+Kostenschätzung
+Betriebsvoranschlag bei einer Investition ab 200'000 Franken sowie
+bei angespannten finanziellen Verhältnissen
+weitere Unterlagen, die für die Beurteilung des Gesuchs von besonderer Bedeutung sind
+
+Der Betriebsvoranschlag gemäss Absatz 2 Buchstabe e muss mit einer
 betriebswirtschaftlich aussagekräftigen Buchhaltung der letzten drei Jahre
-berechnet sein.36
-4 Das Amt für Landwirtschaft leitet das Gesuch dem Bund, den Korpora-
+berechnet sein. *
+3
 
-tionen, den Gemeinden und Dritten weiter, sofern diese das Vorhaben
-ebenfalls finanziell unterstützen können. Es erstrebt dabei eine Koordination
-der Gesuchsbehandlung.
-Artikel 32
+Das Amt für Landwirtschaft leitet das Gesuch dem Bund, den Korporationen, den Gemeinden und Dritten weiter, sofern diese das Vorhaben ebenfalls finanziell unterstützen können. Es erstrebt dabei eine Koordination der
+Gesuchsbehandlung.
+4
 
-Grundsatz- und Zusicherungsentscheid
-
-1 Die Landwirtschaftskommission erlässt in der Regel vor der Projektierung
-
+Artikel 32 Grundsatz- und Zusicherungsentscheid
+Die Landwirtschaftskommission erlässt in der Regel vor der Projektierung
 einen Grundsatzentscheid über die Anerkennung des Gesuches, bevor sie
 die Investitionshilfe frankenmässig und mit den einzelnen Bedingungen und
 Auflagen in einem Zusicherungsentscheid festlegt.
-2 Mit dem Grundsatzentscheid kann die Landwirtschaftskommission projekt-
+1
 
-spezifische Rahmenbedingungen festlegen, die bei der weiteren Projektierung zu berücksichtigen sind.
-3 Im Rahmen des Grundsatzentscheides kann die Landwirtschaftskom-
+Mit dem Grundsatzentscheid kann die Landwirtschaftskommission projektspezifische Rahmenbedingungen festlegen, die bei der weiteren Projektierung zu berücksichtigen sind.
+2
 
-mission die Volkswirtschaftsdirektion ermächtigen, den Zusicherungsentscheid im Einzelfall oder generell für bestimmte Massnahmenarten zu
-treffen.
-4 Grundsatz- und Zusicherungsentscheide sind anfechtbare Verfügungen.
+Im Rahmen des Grundsatzentscheides kann die Landwirtschaftskommission die Volkswirtschaftsdirektion ermächtigen, den Zusicherungsentscheid im
+Einzelfall oder generell für bestimmte Massnahmenarten zu treffen.
+3
 
-Artikel 33
+4
 
-Baubeginn
+Grundsatz- und Zusicherungsentscheide sind anfechtbare Verfügungen.
 
-1 Die Bauherrschaft darf mit den Bauarbeiten erst beginnen, wenn
+Artikel 33 Baubeginn
+1
 
-a) das Projekt genehmigt ist;
-b) die Investitionshilfen rechtskräftig zugesichert sind;
-c) die Finanzierung und Tragbarkeit der Massnahme sichergestellt und
-d) die Baubewilligung rechtskräftig ist.
+Die Bauherrschaft darf mit den Bauarbeiten erst beginnen, wenn:
 
-Eingefügt durch RRB vom 28. Februar 2012, in Kraft gesetzt auf den 1. Juni 2012 (AB
-vom 9. März 2012).
-36
+a)
+b)
+c)
+d)
+
+das Projekt genehmigt ist
+die Investitionshilfen rechtskräftig zugesichert sind
+die Finanzierung und Tragbarkeit der Massnahme sichergestellt und
+die Baubewilligung rechtskräftig ist
+
+Das Amt für Landwirtschaft kann ausnahmsweise den vorzeitigen Baubeginn bewilligen, wenn besondere Gründe vorliegen.
+2
 
 12
 
+Kanton Uri
+
 60.1113
-2 Das Amt für Landwirtschaft kann ausnahmsweise den vorzeitigen Baube-
 
-ginn bewilligen, wenn besondere Gründe vorliegen.
-Artikel 34
-
-Projektänderungen
-
-Projektänderungen müssen vor der Ausführung vom Amt für Landwirtschaft
-bewilligt sein. Nicht bewilligte Projektänderungen führen zu einer Kürzung
-der Investitionshilfe, wenn nicht besondere Gründe vorliegen, die das
+Artikel 34 Projektänderungen
+Projektänderungen müssen vor der Ausführung vom Amt für Landwirtschaft bewilligt sein. Nicht bewilligte Projektänderungen führen zu einer Kürzung der Investitionshilfe, wenn nicht besondere Gründe vorliegen, die das
 Vorgehen der Bauherrschaft rechtfertigen.
-Artikel 35
+1
 
-Kontrolle und Abnahme des Werks
+Artikel 35 Kontrolle und Abnahme des Werks
+Das Amt für Landwirtschaft kontrolliert die projektgemässe Ausführung des
+Werks.
+1
 
-1 Das Amt für Landwirtschaft kontrolliert die projektgemässe Ausführung
+2
 
-des Werks.
+Es nimmt das Werk mit einem Schlussprotokoll ab.
 
-2 Es nimmt das Werk mit einem Schlussprotokoll ab.
+Artikel 36 Auszahlung
+Nachdem das Amt für Landwirtschaft das Werk abgenommen, als in Ordnung befunden und die Schlussabrechnung geprüft hat, veranlasst es die
+Auszahlung der Investitionshilfe.
+1
 
-Artikel 36
-
-Auszahlung
-
-1 Nachdem das Amt für Landwirtschaft das Werk abgenommen, als in
-
-Ordnung befunden und die Schlussabrechnung geprüft hat, veranlasst es
-die Auszahlung der Investitionshilfe.
-2 Im Rahmen der bewilligten Kredite kann die Volkswirtschaftsdirektion, je
-
+Im Rahmen der bewilligten Kredite kann die Volkswirtschaftsdirektion, je
 nach Baufortschritt, Teilzahlungen bis höchstens 80 Prozent der zugesicherten Investitionshilfe auszahlen.
-Artikel 37
+2
 
-Anmerkung im Grundbuch und Aufsicht
+Artikel 37 Anmerkung im Grundbuch und Aufsicht
+Das Amt für Landwirtschaft lässt die mit der Investitionshilfe verbundene
+Unterhalts-, Bewirtschaftungs- und Rückerstattungspflicht sowie das Zweckentfremdungs- und Zerstückelungsverbot im Grundbuch anmerken. Bei umfassenden Bodenverbesserungen kann eine Erklärung des Werkeigentümers die Anmerkung im Grundbuch ersetzen.
+1
 
-1 Das Amt für Landwirtschaft lässt die mit der Investitionshilfe verbundene
-
-Unterhalts-, Bewirtschaftungs- und Rückerstattungspflicht sowie das Zweckentfremdungs- und Zerstückelungsverbot im Grundbuch anmerken. Bei
-umfassenden Bodenverbesserungen kann eine Erklärung des Werkeigentümers die Anmerkung im Grundbuch ersetzen.
-2 Es übt die Aufsicht aus über die zweckgebundene Verwendung des Werks
-
+Es übt die Aufsicht aus über die zweckgebundene Verwendung des Werks
 sowie über die Unterhalts- und die Bewirtschaftungspflicht.
-2. Abschnitt:
+2
 
-Betriebshilfe
-
+3.2 Betriebshilfe
 Artikel 38
-1 Für Betriebshilfedarlehen sind die Bestimmungen des Bundes massge-
-
-bend. Die Betriebshilfe kann für längerfristig existenzfähige Betriebe zur
+Für Betriebshilfedarlehen sind die Bestimmungen des Bundes massgebend. Die Betriebshilfe kann für längerfristig existenzfähige Betriebe zur
 Schuldablösung eingesetzt werden. Die Umschuldung muss tragbar sein.
+1
+
 13
 
 60.1113
-2 Die Gewährung der Betriebshilfe setzt eine betriebswirtschaftliche Buch-
 
-haltung voraus.
-3. Abschnitt:
+Kanton Uri
 
-Landwirtschaftliche Kreditkasse
+Die Gewährung der Betriebshilfe setzt eine betriebswirtschaftliche Buchhaltung voraus.
+2
 
+3.3 Landwirtschaftliche Kreditkasse
 Artikel 39
 Unter dem Namen «Landwirtschaftliche Kreditkasse Uri (LKU)» führt der
 Kanton eine eigene Rechnung. Deren Zweck ist es, die gewährten Darlehen
-und ihre Rückzahlung buchhalterisch auszuweisen. Der Geldfluss von
-Investitionskrediten und Betriebshilfedarlehen des Bundes und von solchen
-des Kantons ist getrennt auszuweisen.
-4. Kapitel:
+und ihre Rückzahlung buchhalterisch auszuweisen. Der Geldfluss von Investitionskrediten und Betriebshilfedarlehen des Bundes und von solchen des
+Kantons ist getrennt auszuweisen.
+1
 
-BODENRECHT
-
-Artikel 40
-
-Rechtsgrundlage
-
+4 Bodenrecht
+Artikel 40 Rechtsgrundlage
 Die Bestimmungen dieses Kapitels vollziehen das Bundesgesetz über das
-bäuerliche Bodenrecht (BGBB)37.
-Artikel 41
+bäuerliche Bodenrecht (BGBB, SR 211.412.11).
+1
 
-Zuständigkeiten
+Artikel 41 Zuständigkeiten
+Das Amt für Landwirtschaft ist die kantonale Fachstelle für das bäuerliche
+Bodenrecht. Gesuche nach dem BGBB (SR 211.412.11) sind dieser Amtsstelle zu unterbreiten.
+1
 
-1 Das Amt für Landwirtschaft ist die kantonale Fachstelle für das bäuerliche
+Die Volkswirtschaftsdirektion ist die Bewilligungsbehörde im Sinne des
+BGBB (SR 211.412.11). Sie hat insbesondere:
+2
 
-Bodenrecht. Gesuche nach dem BGBB38 sind dieser Amtsstelle zu unterbreiten.
-2 Die Volkswirtschaftsdirektion ist die Bewilligungsbehörde im Sinne des
+a)
+b)
+c)
+d)
 
-BGBB39. Sie hat insbesondere:
-a) Ausnahmen vom Realteilungs- und Zerstückelungsverbot zu erteilen
-(Art. 60 BGBB);
-b) Erwerbsbewilligungen zu erteilen (Art. 61 bis 65 BGBB);
-c) Überschreitung der Belastungsgrenze zu bewilligen (Art. 76 BGBB);
-d) Anmerkungen im Grundbuch anzuordnen und anzumelden (Art. 86
-BGBB).
+Ausnahmen vom Realteilungs- und Zerstückelungsverbot zu erteilen
+(Art. 60 BGBB)
+Erwerbsbewilligungen zu erteilen (Art. 61 bis 65 BGBB)
+Überschreitung der Belastungsgrenze zu bewilligen (Art. 76 BGBB)
+Anmerkungen im Grundbuch anzuordnen und anzumelden (Art. 86
+BGBB)
 
-3 Die Justizdirektion ist die Aufsichtsbehörde, die Entscheide der Bewilli-
+Die Justizdirektion ist die Aufsichtsbehörde, die Entscheide der Bewilligungsbehörde anfechten kann (Art. 83 Abs. 3 BGBB).
+3
 
-gungsbehörde anfechten kann (Art. 83 Abs. 3 BGBB).
-
-SR 211.412.11
-SR 211.412.11
-39
-SR 211.412.11
-37
-38
+Die Zivilschätzungskommission im Sinne von Artikel 104 EG/ZGB
+(RB 9.2111) führt die Schätzungen des Ertragswertes durch und genehmigt
+sie (Art. 87 BGBB).
+4
 
 14
 
+Kanton Uri
+
 60.1113
-4 Die Zivilschätzungskommission im Sinne von Artikel 104 EG/ZGB40 führt
 
-die Schätzungen des Ertragswertes durch und genehmigt sie (Art. 87
-BGBB).
-
-5 Die Abteilung Liegenschaftsschätzungen nimmt im Auftrag des Amtes für
-
+Die Abteilung Liegenschaftsschätzungen nimmt im Auftrag des Amtes für
 Landwirtschaft vorläufige Schätzungen im Sinne von Artikel 87 Absatz 2
-BGBB41 vor.
-6 Das Obergericht ist die kantonale Beschwerdebehörde (Art. 88 Abs. 1
+BGBB (SR 211.412.11) vor.
+5
 
-BGBB42).
+Das Obergericht ist die kantonale Beschwerdebehörde (Art. 88 Abs. 1
+BGBB, SR 211.412.11).
+6
 
-5. Kapitel:
-
-FINANZIELLE BESTIMMUNGEN, GEBÜHREN
-UND VERFAHREN
-
-Artikel 42
-
-Verfassungsmässige Finanzkompetenz
-
+5 Finanzielle Bestimmungen, Gebühren und Verfahren
+Artikel 42 Verfassungsmässige Finanzkompetenz
 Sämtliche Beiträge und Darlehen nach diesem Reglement unterliegen den
 verfassungsmässigen Finanzkompetenzen. Sie werden nur im Rahmen der
 bewilligten Kredite zugesichert und ausbezahlt.
-Artikel 43
+1
 
-Beitragshöhe
-
+Artikel 43 Beitragshöhe
 Soweit das übergeordnete Recht oder dieses Reglement die Beitragshöhe
 nicht näher bestimmt, richtet sie sich nach der Bedeutung, die die einzelne
 Massnahme für die urnerische Landwirtschaft hat.
-Artikel 44
+1
 
-Zuständigkeit
-
+Artikel 44 Zuständigkeit
 Im Rahmen der Kantonalen Landwirtschaftsverordnung und soweit dieses
 Reglement nichts anderes bestimmt, sind zuständig, Beiträge zuzusichern
 und auszuzahlen:
-a) das Amt für Landwirtschaft: für Beiträge, die nach dem Bundesrecht
-zwingend vorgesehen sind oder die 5 000 Franken nicht übersteigen;
-b) die Volkswirtschaftsdirektion: für wiederkehrende Beiträge bis 10 000
-Franken im Jahr oder für Beiträge im Einzelfall bis 20 000 Franken;
-c) der Regierungsrat: für alle übrigen Beiträge.
-Artikel 45
+1
 
-Rechtsanspruch
+a)
+b)
+c)
 
+das Amt für Landwirtschaft: für Beiträge, die nach dem Bundesrecht
+zwingend vorgesehen sind oder die 5'000 Franken nicht übersteigen
+die Volkswirtschaftsdirektion: für wiederkehrende Beiträge bis
+10'000 Franken im Jahr oder für Beiträge im Einzelfall bis
+20'000 Franken
+der Regierungsrat: für alle übrigen Beiträge
+
+Artikel 45 Rechtsanspruch
 Soweit das übergeordnete Recht nichts anderes bestimmt, hat niemand
 einen Rechtsanspruch auf Beiträge oder Darlehen nach diesem Reglement.
-RB 9.2111
-SR 211.412.11
-42
-SR 211.412.11
-40
-41
+1
 
 15
 
 60.1113
-Artikel 46
 
-Gebühren
+Kanton Uri
 
+Artikel 46 Gebühren
 Die Gebühren für Amtshandlungen nach diesem Reglement richten sich
-nach der Gebührenverordnung43 und dem Gebührenreglement44.
-Artikel 47
+nach der Gebührenverordnung (RB 3.2512) und dem Gebührenreglement
+(RB 3.2521).
+1
 
-Verfahren
+Artikel 47 Verfahren
+Gesuche um Beiträge oder Darlehen nach diesem Reglement sind dem
+Amt für Landwirtschaft einzureichen, bevor wesentliche Entscheide zur Verwirklichung der Massnahme getroffen werden.
+1
 
-1 Gesuche um Beiträge oder Darlehen nach diesem Reglement sind dem
-
-Amt für Landwirtschaft einzureichen, bevor wesentliche Entscheide zur
-Verwirklichung der Massnahme getroffen werden.
-
-2 Im Übrigen und soweit das übergeordnete Recht oder dieses Reglement
-
+Im Übrigen und soweit das übergeordnete Recht oder dieses Reglement
 nichts anderes bestimmt, richtet sich das Verfahren nach der Verordnung
-über die Verwaltungsrechtspflege45.
-6. Kapitel:
+über die Verwaltungsrechtspflege (RB 2.2345).
+2
 
-SCHLUSSBESTIMMUNGEN
-
-Artikel 48
-
-Aufhebung bisherigen Rechts
+6 Schlussbestimmungen
+Artikel 48 Aufhebung bisherigen Rechts
+1
 
 Es werden aufgehoben:
-a) das Reglement vom 23. Dezember 1991 über das landwirtschaftliche
-Beitragswesen46;
-b) das Reglement vom 18. August 1969 über die landwirtschaftliche
-Betriebsberatung47;
-c) das Reglement vom 24. Oktober 1983 über die Förderung der Viehwirtschaft48;
-d) das Reglement vom 31. Januar 1983 über die Beitragsleistungen des
-Kantons an Alp- und Bodenverbesserungen49;
-e) das Reglement vom 30. August 1993 zum Bundesgesetz über das
-bäuerliche Bodenrecht50.
-Artikel 49
 
-Änderung bisherigen Rechts
+a)
+b)
+c)
+d)
+e)
 
-...51
+das Reglement vom 23. Dezember 1991 über das landwirtschaftliche
+Beitragswesen
+das Reglement vom 18. August 1969 über die landwirtschaftliche
+Betriebsberatung
+das Reglement vom 24. Oktober 1983 über die Förderung der Viehwirtschaft
+das Reglement vom 31. Januar 1983 über die Beitragsleistungen des
+Kantons an Alp- und Bodenverbesserungen
+das Reglement vom 30. August 1993 zum Bundesgesetz über das
+bäuerliche Bodenrecht
 
-RB 3.2512
-RB 3.2521
-RB 2.2345
-46
-RB 60.1321
-47
-RB 60.1231
-48
-RB 60.2315
-49
-RB 40.1315
-50
-RB 9.5101
-51
+Artikel 49 Änderung bisherigen Rechts1)
+Artikel 50 Inkrafttreten
+1
+
+Dieses Reglement tritt am 1. November 2002 in Kraft.
+
+1)
+
 Die Änderung wurde in den entsprechenden Erlass eingefügt.
-43
-44
-45
 
 16
 
 60.1113
-Artikel 50
+
+Kanton Uri
+
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. November 2002 in Kraft.
-Im Namen des Regierungsrates
-Frau Landammann: Dr. Gabi Huber
-Der Kanzleidirektor: Dr. Peter Huber
+Element
+
+Änderung
+
+CRS Fundstelle
+
+22.10.2002
+
+01.11.2002
+
+Erlass
+
+Erstfassung
+
+AB 01.11.2002
+
+29.04.2003
+
+01.05.2003
+
+Titel 2.4a
+
+eingefügt
+
+AB 16.05.2003
+
+29.04.2003
+
+01.05.2003
+
+Artikel 13a
+
+eingefügt
+
+AB 16.05.2003
+
+29.04.2003
+
+01.05.2003
+
+Artikel 13b
+
+eingefügt
+
+AB 16.05.2003
+
+29.04.2003
+
+01.05.2003
+
+Artikel 13c
+
+eingefügt
+
+AB 16.05.2003
+
+29.04.2003
+
+01.05.2003
+
+Artikel 13d
+
+eingefügt
+
+AB 16.05.2003
+
+29.04.2003
+
+01.05.2003
+
+Artikel 13e
+
+eingefügt
+
+AB 16.05.2003
+
+28.02.2012
+
+01.06.2012
+
+Artikel 2 Abs. 2
+
+geändert
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 2 Abs. 3
+
+eingefügt
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 2 Abs. 4
+
+eingefügt
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 3 Abs. 3
+
+eingefügt
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 10
+
+aufgehoben
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 12
+
+totalrevidiert
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 20 Abs. 2
+
+geändert
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 20 Abs. 3
+
+eingefügt
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 30
+
+totalrevidiert
+
+AB 09.03.2012
+
+28.02.2012
+
+01.06.2012
+
+Artikel 31 Abs. 3
+
+eingefügt
+
+AB 09.03.2012
+
+16.12.2014
+
+01.01.2015
+
+Titel 2.4a
+
+geändert
+
+AB 09.01.2015
+
+16.12.2014
+
+01.01.2015
+
+Artikel 13a
+
+totalrevidiert
+
+AB 09.01.2015
+
+16.12.2014
+
+01.01.2015
+
+Artikel 13b
+
+totalrevidiert
+
+AB 09.01.2015
+
+16.12.2014
+
+01.01.2015
+
+Artikel 13c
+
+totalrevidiert
+
+AB 09.01.2015
+
+16.12.2014
+
+01.01.2015
+
+Artikel 13d
+
+totalrevidiert
+
+AB 09.01.2015
+
+16.12.2014
+
+01.01.2015
+
+Artikel 13e
+
+totalrevidiert
+
+AB 09.01.2015
+
+19.10.2021
+
+01.01.2022
+
+Artikel 6
+
+totalrevidiert
+
+AB 24.12.2021
+
+19.10.2021
+
+01.01.2022
+
+Artikel 7
+
+totalrevidiert
+
+AB 24.12.2021
+
+06.09.2022
+
+01.01.2023
+
+Artikel 24 Abs. 2
+
+eingefügt
+
+AB 16.09.2022
+
+06.09.2022
+
+01.01.2023
+
+Artikel 26
+
+totalrevidiert
+
+AB 16.09.2022
+
+06.09.2022
+
+01.01.2023
+
+Artikel 27
+
+totalrevidiert
+
+AB 16.09.2022
+
+06.09.2022
+
+01.01.2023
+
+Artikel 28
+
+totalrevidiert
+
+AB 16.09.2022
+
+06.09.2022
+
+01.01.2023
+
+Artikel 29
+
+totalrevidiert
+
+AB 16.09.2022
+
+06.09.2022
+
+01.01.2023
+
+Artikel 30 Abs. 3
+
+eingefügt
+
+AB 16.09.2022
+
+06.09.2022
+
+01.01.2023
+
+Artikel 30 Abs. 4
+
+eingefügt
+
+AB 16.09.2022
 
 17
+
+60.1113
+
+Kanton Uri
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+CRS Fundstelle
+
+06.09.2022
+
+01.01.2023
+
+Artikel 31 Abs. 1
+
+geändert
+
+AB 16.09.2022
+
+06.09.2022
+
+01.01.2023
+
+Artikel 31 Abs. 2
+
+geändert
+
+AB 16.09.2022
+
+18
+
+60.1113
+
+Kanton Uri
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+CRS Fundstelle
+
+Erlass
+
+22.10.2002
+
+01.11.2002
+
+Erstfassung
+
+AB 01.11.2002
+
+Artikel 2 Abs. 2
+
+28.02.2012
+
+01.06.2012
+
+geändert
+
+AB 09.03.2012
+
+Artikel 2 Abs. 3
+
+28.02.2012
+
+01.06.2012
+
+eingefügt
+
+AB 09.03.2012
+
+Artikel 2 Abs. 4
+
+28.02.2012
+
+01.06.2012
+
+eingefügt
+
+AB 09.03.2012
+
+Artikel 3 Abs. 3
+
+28.02.2012
+
+01.06.2012
+
+eingefügt
+
+AB 09.03.2012
+
+Artikel 6
+
+19.10.2021
+
+01.01.2022
+
+totalrevidiert
+
+AB 24.12.2021
+
+Artikel 7
+
+19.10.2021
+
+01.01.2022
+
+totalrevidiert
+
+AB 24.12.2021
+
+Artikel 10
+
+28.02.2012
+
+01.06.2012
+
+aufgehoben
+
+AB 09.03.2012
+
+Artikel 12
+
+28.02.2012
+
+01.06.2012
+
+totalrevidiert
+
+AB 09.03.2012
+
+Titel 2.4a
+
+29.04.2003
+
+01.05.2003
+
+eingefügt
+
+AB 16.05.2003
+
+Titel 2.4a
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+AB 09.01.2015
+
+Artikel 13a
+
+29.04.2003
+
+01.05.2003
+
+eingefügt
+
+AB 16.05.2003
+
+Artikel 13a
+
+16.12.2014
+
+01.01.2015
+
+totalrevidiert
+
+AB 09.01.2015
+
+Artikel 13b
+
+29.04.2003
+
+01.05.2003
+
+eingefügt
+
+AB 16.05.2003
+
+Artikel 13b
+
+16.12.2014
+
+01.01.2015
+
+totalrevidiert
+
+AB 09.01.2015
+
+Artikel 13c
+
+29.04.2003
+
+01.05.2003
+
+eingefügt
+
+AB 16.05.2003
+
+Artikel 13c
+
+16.12.2014
+
+01.01.2015
+
+totalrevidiert
+
+AB 09.01.2015
+
+Artikel 13d
+
+29.04.2003
+
+01.05.2003
+
+eingefügt
+
+AB 16.05.2003
+
+Artikel 13d
+
+16.12.2014
+
+01.01.2015
+
+totalrevidiert
+
+AB 09.01.2015
+
+Artikel 13e
+
+29.04.2003
+
+01.05.2003
+
+eingefügt
+
+AB 16.05.2003
+
+Artikel 13e
+
+16.12.2014
+
+01.01.2015
+
+totalrevidiert
+
+AB 09.01.2015
+
+Artikel 20 Abs. 2
+
+28.02.2012
+
+01.06.2012
+
+geändert
+
+AB 09.03.2012
+
+Artikel 20 Abs. 3
+
+28.02.2012
+
+01.06.2012
+
+eingefügt
+
+AB 09.03.2012
+
+Artikel 24 Abs. 2
+
+06.09.2022
+
+01.01.2023
+
+eingefügt
+
+AB 16.09.2022
+
+Artikel 26
+
+06.09.2022
+
+01.01.2023
+
+totalrevidiert
+
+AB 16.09.2022
+
+Artikel 27
+
+06.09.2022
+
+01.01.2023
+
+totalrevidiert
+
+AB 16.09.2022
+
+Artikel 28
+
+06.09.2022
+
+01.01.2023
+
+totalrevidiert
+
+AB 16.09.2022
+
+Artikel 29
+
+06.09.2022
+
+01.01.2023
+
+totalrevidiert
+
+AB 16.09.2022
+
+Artikel 30
+
+28.02.2012
+
+01.06.2012
+
+totalrevidiert
+
+AB 09.03.2012
+
+Artikel 30 Abs. 3
+
+06.09.2022
+
+01.01.2023
+
+eingefügt
+
+AB 16.09.2022
+
+Artikel 30 Abs. 4
+
+06.09.2022
+
+01.01.2023
+
+eingefügt
+
+AB 16.09.2022
+
+Artikel 31 Abs. 1
+
+06.09.2022
+
+01.01.2023
+
+geändert
+
+AB 16.09.2022
+
+19
+
+60.1113
+
+Kanton Uri
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+CRS Fundstelle
+
+Artikel 31 Abs. 2
+
+06.09.2022
+
+01.01.2023
+
+geändert
+
+AB 16.09.2022
+
+Artikel 31 Abs. 3
+
+28.02.2012
+
+01.06.2012
+
+eingefügt
+
+AB 09.03.2012
+
+20
