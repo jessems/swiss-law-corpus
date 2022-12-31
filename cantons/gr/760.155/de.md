@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.155"
 title: "Verordnung über den Fischereibetrieb"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/210309/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9930"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Verordnung über den Fischereibetrieb
 (Fischereibetriebsvorschriften, FBV)
-Vom 10. Dezember 2019 (Stand 1. Januar 2021)
+Vom 10. Dezember 2019 (Stand 1. Januar 2023)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 5, Art. 12, Art. 14, Art.
-15a, Art. 29, Art. 30 Abs. 1 und Art. 36 ff. des kantonalen Fischereigesetzes 2)
+15a, Art. 29, Art. 30 Abs. 1 und Art. 36 ff. des kantonalen Fischereigesetzes2)
 von der Regierung erlassen am 10. Dezember 2019
 
 1. Allgemeine Bestimmungen
@@ -187,7 +187,7 @@ Fang von Köderfischen und Fischnährtieren verboten.
 Art. 17
 4. Gewässer auf Golfanlagen
 1
-Das Fischen in Gewässern auf Golfanlagen ist von 8.00 Uhr bis 20.00 Uhr unter sagt. Ausgenommen ist der Fang von Köderfischen und Fischnährtieren.
+Das Fischen in Gewässern auf Golfanlagen ist von 8.00 Uhr bis 20.00 Uhr untersagt. Ausgenommen ist der Fang von Köderfischen und Fischnährtieren.
 
 3.2. FANGMASSE
 Art. 18
@@ -226,13 +226,12 @@ Als Edelfische im Sinn dieser Verordnung gelten Bach- und Seeforellen (alle gene
 Art. 22
 2. Gewässer mit Fangzahlbeschränkung
 1
-Das Tagesfanglimit beträgt für Fliessgewässer sechs und für stehende Gewässer
-zehn Edelfische.
+Das Tagesfanglimit beträgt für Fliessgewässer vier und für stehende Gewässer
+sechs Edelfische. *
 2
-Insgesamt dürfen am gleichen Tag nicht mehr als zehn Edelfische gefangen werden.
+Insgesamt dürfen am gleichen Tag nicht mehr als sechs Edelfische gefangen werden. *
 3
-Im gesamten Einzugsgebiet des Inns gemäss Anhang 1 Ziffer II (Region D1 und
-D2, ohne Seen) beträgt das Tagesfanglimit an Fliessgewässern vier Edelfische.
+…*
 4
 Der Anteil an Äschen am Tagesfang darf in Fliessgewässern höchstens zwei Stück
 betragen.
@@ -251,12 +250,14 @@ Seesaibling: Lai da Tuma (1001), Lai Blau (1008), Blausee (1012), Flüesee
 oben (2012), Foppasee (2013), Lai da Ravais-ch suot (2033);
 c)
 Amerikanischer Seesaibling (Namaycush): Lai dil Hirli (2024), Lai Negr oben
-und unten (2031 und 2032), Lej da Segl/Silsersee (4001), Lej da Silvaplauna/
-Silvaplanersee (4002), Lej da Champfér/Champfèrersee (4003), Lej da S. Murezzan/St. Moritzersee (4004);
+und unten (2031 und 2032), Lej da Segl/Silsersee (4001), Lej da
+Silvaplauna/Silvaplanersee (4002), Lej da Champfér/Champfèrersee (4003),
+Lej da S. Murezzan/St. Moritzersee (4004);
 d)
 Bachsaibling: alle Seen.
 2
 Edelfische, die in Gewässern ohne Fangzahlbeschränkung gefangen werden, zählen nicht zum Tages- und Saisonkontingent.
+
 5
 
 760.155
@@ -327,7 +328,7 @@ Art. 29
 Fliegenfischerei
 1
 Auf dem Gewässerabschnitt des Inns oberhalb der Einmündung Brancla bis Punt
-da la Resgia (Teilstrecke von 412F) ist ausschliesslich die Ausübung der Fliegenfischerei erlaubt (Anhang 3 Lit. D Ziff. 10). Die Markierungstafeln sind zu beachten. *
+da la Resgia (Teilstrecke von 412F) ist ausschliesslich die Ausübung der Fliegenfischerei erlaubt (Anhang 3 Lit. D Ziff. 10). Die Markierungstafeln sind zu beach ten. *
 2
 Die Fliegenfischerei ist nur mit einer Fliegenrute, entsprechender Rolle und Fliegenschnur erlaubt. Es dürfen nur Kunstfliegen verwendet werden. Das Beschweren
 der Angelschnur ist nicht erlaubt. *
@@ -359,10 +360,11 @@ Gefangene, zum Fang freigegebene Fische sind mit nasser Hand anzulanden, mit
 einem Schlag auf den Kopf zu betäuben, anschliessend mit einem Kiemenschnitt zu
 töten oder auszunehmen und erst dann von der Angel zu lösen.
 3
-Gefangene, zum Fang nicht freigegebene Fische, die von der Fischerin oder dem
-Fischer als nicht mehr lebensfähig beurteilt werden, müssen sofort getötet und ins
-Wasser zurückversetzt werden. Werden solche Fische als lebensfähig beurteilt, dürfen sie nicht getötet werden und müssen ebenfalls sofort ins Wasser zurückversetzt
-werden.
+Gefangene, zum Fang nicht freigegebene Fische sind mit nasser Hand anzulanden
+und falls lebensfähig sofort ins Wasser zurückzuversetzen. Fische, die den Angelhaken tief geschluckt haben, sind durch Abschneiden des Vorfachs ins Wasser zurückzuversetzen. *
+4
+Werden Fische gemäss Absatz 3 von der Fischerin oder dem Fischer als nicht mehr
+lebensfähig beurteilt, müssen sie sofort getötet und ins Wasser zurückversetzt werden. *
 
 7
 
@@ -371,15 +373,14 @@ Art. 32
 Hälterung
 1
 Die kurzfristige Lebendhälterung von gefangenen Fischen (inkl. Köderfischen) in
-Trinketten, Lägeln, Fischkörben, Reusen und ähnlichen Hälterungsgefässen ist nur
-Inhaberinnen und Inhabern eines Sachkundeausweises gestattet. Durch regelmässigen Wasserwechsel ist dafür zu sorgen, dass die Wasserqualität derjenigen des Herkunftsgewässers entspricht.
+Trinketten, Setzkeschern und ähnlichen Hälterungsgefässen ist nur Inhaberinnen und
+Inhabern eines Sachkundeausweises gestattet. Durch regelmässigen Wasserwechsel
+ist dafür zu sorgen, dass die Wasserqualität derjenigen des Herkunftsgewässers entspricht. *
 2
 Bereits gehälterte Fische dürfen nicht im Austausch wieder ins Wasser zurückversetzt werden.
 3
-Gehege, in denen Fische gehalten oder in die Fische vorübergehend eingesetzt wer den, müssen eine Wasserqualität aufweisen, die den Ansprüchen der jeweiligen
-Fischarten genügt. Diese Gehege müssen mit einer gut sichtbaren Eigentumsmarke
-versehen sein und sind bis spätestens am 31. Oktober zu entleeren und danach offen
-zu halten.
+Mit Ausnahme der Elritze sind gehälterte Fische beim Verlassen des Gewässers
+tierschutzkonform zu betäuben und zu töten. *
 
 3.6. VERWENDUNG UND FANG VON NATURKÖDERN
 Art. 33
@@ -389,15 +390,15 @@ Als Köderfisch dürfen nur tote Elritzen verwendet werden.
 Art. 34
 Fang von Köderfischen und Fischnährtieren
 1
-Köderfische und Fischnährtiere dürfen nur für den Eigenbedarf von Inhaberinnen
-und Inhabern eines Fischereipatents vom 24. Januar bis 31. Oktober gefangen werden.
+Köderfische und Fischnährtiere dürfen von Inhaberinnen und Inhabern eines Fischereipatents sowie eines Sachkundenachweises vom 24. Januar bis 31. Oktober
+nur für den Eigenbedarf gefangen werden. *
 2
 Für den Fang von Köderfischen sind handelsübliche Reusen oder Köderfischflaschen zu verwenden. Diese müssen mit dem Namen der Eigentümerin oder des
 Eigentümers versehen sein.
 3
-Die Fischerin oder der Fischer darf gleichzeitig nur ein Fanggerät (Reuse oder Kö derflasche) verwenden.
+Die Fischerin oder der Fischer darf gleichzeitig nur ein Fanggerät (Reuse oder Köderflasche) verwenden.
 4
-Gefangene Köderfische dürfen nicht ins Gewässer zurückversetzt werden.
+Gefangene Köderfische dürfen nur ins Herkunftsgewässer zurückversetzt werden. *
 Art. 35
 Heben von Reusen und Köderfischflaschen
 1
@@ -416,6 +417,9 @@ Naturköderverbot
 1
 In den folgenden Gewässern ist die Verwendung von Naturködern verboten: Baggersee Oldis (3008), Caluoriweiher (3010), Doggilochsee (3019), Plävigginsee
 (3025).
+2
+Im Doggilochsee (3019) und im Plävigginsee (3025) dürfen zudem nur Kunstfliegen, wie Trocken- und Nassfliegen, Nymphen, Streamer und dergleichen, als Köder
+verwendet werden. *
 
 4. Fangstatistik
 Art. 38
@@ -445,9 +449,9 @@ Bei der handschriftlichen Führung der Fangstatistik sind die Einträge in die a
 Vor der Rückgabe der Statistikkarte beziehungsweise des Statistikbüchleins hat die
 Fischerin oder der Fischer die Richtigkeit der gemachten Angaben mit ihrer beziehungsweise seiner Unterschrift zu bestätigen.
 6
-Die Anleitungen für die Führung der elektronischen beziehungsweise handschriftlichen Fangstatistik sind auf der Internetseite des Amts für Jagd und Fischerei 1) veröffentlicht.
+Die Anleitungen für die Führung der elektronischen beziehungsweise handschriftlichen Fangstatistik sind auf der Internetseite des Amts für Jagd und Fischerei 3) veröffentlicht.
 
-1)
+3)
 
 http://www.ajf.gr.ch
 
@@ -489,12 +493,12 @@ sich die Kontrolle der kantonalen Fischereiaufsicht auf die Einhaltung der Besti
 Art. 43
 Strafbestimmungen
 1
-Widerhandlungen gegen Bestimmungen dieser Verordnung werden gemäss Artikel 36 ff. des kantonalen Fischereigesetzes1) geahndet.
+Widerhandlungen gegen Bestimmungen dieser Verordnung werden gemäss Artikel 36 ff. des kantonalen Fischereigesetzes4) geahndet.
 2
 Übertretungen werden mit Ordnungsbussen gemäss Anhang 4 geahndet. Das Verfahren richtet sich nach den massgebenden Bestimmungen der Verordnung über die
-Erhebung von Ordnungsbussen bei Fischereirechtsübertretungen2).
-1)
-2)
+Erhebung von Ordnungsbussen bei Fischereirechtsübertretungen5).
+4)
+5)
 
 10
 
@@ -513,6 +517,20 @@ Beschluss
 24.11.2020
 24.11.2020
 24.11.2020
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
 
 Inkrafttreten
 01.01.2020
@@ -523,12 +541,40 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
 Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 39 Abs. 2
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 32 Abs. 1
+Art. 32 Abs. 3
+Art. 34 Abs. 1
+Art. 34 Abs. 4
+Art. 37 Abs. 2
 Anhang 1
 Anhang 2
 Anhang 3
@@ -543,6 +589,20 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2019-031
@@ -553,6 +613,20 @@ AGS Fundstelle
 2020-056
 2020-056
 2020-056
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
 
 11
 
@@ -561,38 +635,90 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
 Art. 29 Abs. 1
 Art. 29 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 32 Abs. 1
+Art. 32 Abs. 3
+Art. 34 Abs. 1
+Art. 34 Abs. 4
+Art. 37 Abs. 2
 Art. 39 Abs. 2
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 3
+Anhang 3
+Anhang 4
 Anhang 4
 
 12
 
 Beschluss
 10.12.2019
+05.12.2022
+05.12.2022
+05.12.2022
 24.11.2020
 24.11.2020
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
+05.12.2022
 24.11.2020
 24.11.2020
+05.12.2022
 24.11.2020
+05.12.2022
 24.11.2020
+05.12.2022
 24.11.2020
+05.12.2022
 
 Inkrafttreten
 01.01.2020
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2021
 01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2021
 01.01.2021
+01.01.2023
 01.01.2021
+01.01.2023
 01.01.2021
+01.01.2023
 01.01.2021
+01.01.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -600,22 +726,40 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2019-031
+2022-041
+2022-041
+2022-041
 2020-056
 2020-056
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
+2022-041
 2020-056
 2020-056
+2022-041
 2020-056
+2022-041
 2020-056
+2022-041
 2020-056
+2022-041
 
 760.155-A1
 
 Anhang 1: Nummerierung der Gewässer und Fangmasse
 (Art. 2, Art. 19 und Art. 20)
-(Stand 1. Januar 2021)
+(Stand 1. Januar 2023)
 
 I. Einleitende Bemerkungen
 
@@ -995,7 +1139,7 @@ privat
 24
 privat
 24
-24
+kein Fangmass
 kein Fangmass
 
 EINZUGSGEBIET HINTERRHEIN
@@ -1461,6 +1605,7 @@ privat
 24
 24
 26 – 34
+24
 24
 24
 24
@@ -2269,15 +2414,12 @@ Fangmass (cm)
 
 760.155-A1
 502
-503
 599
 
 Rom: Brücke nach Chaunt, Valchava – Landesgrenze
-Aua da Vau
 übrige Gewässer in der Region E
 
 28
-24
 24
 
 Seen im Einzugsgebiet Rom
@@ -2666,7 +2808,8 @@ Lai da Sontga Maria (1007), Lai Blau
 oben (2017), Schwarzsee unten (2018), Lai
 da Palpuogna (2030), Lago di Poschiavo
 (6011), Laghetto Moesola (8001), Lago Isola
-(8002), Lagh de Stabi (8010), Lagh de Trescolmen (8012)
+(8002), Lagh de Stabi (8010), Lagh de
+Trescolmen (8012)
 Lai dil Hirli (2024), Lai Negr oben (2031)
 und Lai Negr unten (2032), Lej da
 Segl/Silsersee (4001), Lej da Silvaplauna/Silvaplanersee (4002), Lej da
@@ -2714,7 +2857,7 @@ alle Gewässer
 
 Anhang 2: Gewässer mit abweichenden jährlichen
 Fangzeiten (Art. 12)
-(Stand 1. Januar 2021)
+(Stand 1. Januar 2023)
 
 In den nachfolgenden Gewässern wird die Fischerei am 1. Februar eröffnet:
 -
@@ -2752,10 +2895,11 @@ Seen: Oldis (3008), Caluoriweiher (3010), Zizerser Weiher (3011)
 In den nachfolgenden Gewässern wird die Fischerei am 1. Juni eröffnet:
 -
 
-Inn: zwischen den Oberengadiner Talseen (402 und 403, ohne Lej Giazöl), bei der
-Brücke Surlej (zwischen den Markierungstafeln) und vom Auslauf des Lej da
-S. Murezzan/St. Moritzersees bis zur Einmündung der Ova Chamuera (405 und
-406), inkl. Lej da Spuondas und Lej Gravatscha/Gravatschasee.
+Inn: Höhe Hotel Palace, Maloja, bis Einmündung in den Silsersee (401), zwischen
+den Oberengadiner Talseen (402 und 403, ohne Lej Giazöl), bei der Brücke Surlej
+(zwischen den Markierungstafeln) und vom Auslauf des Lej da S. Murezzan/St.
+Moritzersees bis zur Einmündung der Ova Chamuera (405 und 406), inkl. Lej da
+Spuondas und Lej Gravatscha/Gravatschasee.
 
 -
 
@@ -2783,7 +2927,7 @@ Kartenausschnitt Rhäzünser Auen (Signalisierung vor Ort beachten):
 760.155-A3
 
 Anhang 3: Schongebiete (Art. 13)
-(Stand 1. Januar 2021)
+(Stand 1. Januar 2023)
 
 Die kartografische Darstellung des Perimeters der Schongebiete ist in elektronischer
 Form auf der Internetseite des Amts für Jagd und Fischerei (AJF) veröffentlicht
@@ -2800,6 +2944,8 @@ A. EINZUGSGEBIET VORDERRHEIN
 8.
 9.
 10.
+11.
+12.
 
 Vorderrhein von Disla, Disentis, bis zur Einmündung des Russeinerbachs;
 Vorderrhein von der Wasserfassung des Rheins bei Tavanasa, Brigels, bis zur
@@ -2808,6 +2954,8 @@ Val Mulinaunbach, Sumvitg, von der Strasse nach Surrein bis zum
 Vorderrhein;
 Ferrerabach, Trun, von der Schreinerei Maissen bis zum Vorderrhein;
 Dardinerbach, Brigels;
+Flem: Lag da Breil bis zur Einmündung in den Schmuèr;
+Schmuèr: Zufluss des Flems bis zur Einmündung in den Vorderrhein;
 Valaterbach, Rueun, vom Bahngeleise der RhB bis zum Vorderrhein;
 Val Tiarmbach, Degen, Vignogn;
 Valserrhein, Vals, von der Einmündung des südlichen Hansjolatobels bis zur
@@ -2843,6 +2991,7 @@ Albula von der Brücke Bellaluna bis zur Brücke Frevgias, Filisur;
 Landwasser (Schmelzboden) von der Barriere alte Zügenstrasse flussabwärts
 bis zur Brücke der alten Kantonsstrasse;
 Landwasser vom RhB-Viadukt in Filisur bis zur Einmündung in die Albula;
+Madrischer Rhein: Hohenhaus bis Ramsa;
 Folgende Kleingewässer:
  Marschinbach/Häfelibach, Hinterrhein;
  Trösbach/Grossmattbächli, Hinterrhein;
@@ -2863,7 +3012,6 @@ Folgende Kleingewässer:
  Laiets da Rona, Rona;
  Bach La Sané mit Teich Islas, Alvaneu;
  Bach Tgesa Lunga, Alvaneu;
- Traxlerbächli, Alvaneu;
  Teichanlage Surava mit Bächli, Surava;
  Schiessstandbächli, Surava;
  Weisskreuzbächli, Surava;
@@ -2875,6 +3023,7 @@ Folgende Kleingewässer:
 3.
 4.
 5.
+6.
 
 C.
 
@@ -2883,11 +3032,12 @@ EINZUGSGEBIET ALPENRHEIN
 1.
 
 Alpenrhein von der Oleodotto-Brücke bei Domat/Ems bis zu den Verbotstafeln unterhalb der KW-Zentrale Reichenau Domat/Ems sowie Oberwasserkanal der AXPO Hydro Surselva AG;
+Quellbach Friewies, Untervaz;
 
+2.
 2
 
 760.155-A3
-2.
 3.
 4.
 5.
@@ -2896,7 +3046,6 @@ Alpenrhein von der Oleodotto-Brücke bei Domat/Ems bis zu den Verbotstafeln unte
 8.
 9.
 
-Quellbach Friewies, Untervaz;
 Alpenrhein beidseits im Bereich Friewies (siehe Kartenausschnitt 1);
 Baggersee Herti, Untervaz;
 Schwarzsee bei Arosa;
@@ -2943,18 +3092,22 @@ Inn beim Einlauf in den St. Moritzersee;
 Inn von der Charnadüraschlucht bis neben der Zentrale Islas;
 Ova da Chasellas von der Via Somplaz, ganzes Gebiet "Pros da God", bis zum
 Zusammenfluss der Ova da Suvretta;
-die Weiher in den Islas bei Samedan;
+Weiher bei der kantonalen Fischzucht St. Moritz;
+Ova Cristansains/Ovel illas Islas: Teichanlage des Fischereivereins
+Oberengadin bis zur Einmündung in den Inn;
 Wiesenbach Palüds Süd bis zum Lej da Saletschas;
-Inn in Zernez von der Punt Nova bis zur Einmündung des Spöls;
 
 3
 
 760.155-A3
 10.
 
-15.
-16.
+17.
+18.
 
+Inn von der Wasserfassung S-chanf bis zur Einmündung des Vallembers
+(Teilstrecke Fangstatistiknummer "408");
+Inn in Zernez von der Punt Nova bis zur Einmündung des Spöls;
 Innbogen oberhalb der Einmündung der Brancla bis Punt da la Resgia
 (Gewässernummer 412F, siehe Kartenausschnitt 2), Fliegenfischerei erlaubt;
 Spöl von der Einmündung der Ova da Cluozza abwärts;
@@ -3000,6 +3153,8 @@ Folgende Kleingewässer:
 12.
 13.
 14.
+15.
+16.
 
 2.
 3.
@@ -3032,6 +3187,7 @@ Aue Pascol Grand, San Vittore
 Folgende Kleingewässer:
  künstlicher Kanal von Seda und Teich, Pian San Giacomo;
  Cappella, Lostallo;
+ Rià di Mondan, Cabbiolo;
  Fiumegia, inklusive Weiher, Cama;
  Acquina, Augio;
  Biotop Rodè, Cauco;
@@ -3053,7 +3209,7 @@ Kartenausschnitt 2: Fliegenfischereistrecke am Inn D10, Gewässernummer 412F
 760.155-A4
 
 Anhang 4: Ordnungsbussen (Art. 43 Abs. 2)
-(Stand 1. Januar 2021)
+(Stand 1. Januar 2023)
 
 I.
 
@@ -3170,7 +3326,8 @@ III.
 
 Fischen im Einflussbereich von Fischwanderhilfen
 (Art. 5 FBV)
-Fang von Fischen und Köderfischen in Schongebieten (Art. 13 FBV)
+Ausübung der Fischerei und Fang von Köderfischen
+in Schongebieten (Art. 13 FBV)
 
 Fr.
 
