@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3377/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3378/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'utilisation des forces hydrauliques
 
 (LcFH)
 
-du 28.03.1990 (état 01.01.2018)
+du 28.03.1990 (état 01.01.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -672,6 +672,10 @@ Ces montants peuvent être augmentés de façon appropriée, si les opérations 
 
 <sup>3</sup> Pour les forces requises par la Confédération, la redevance maximum est celle fixée par la loi fédérale sur l'utilisation des forces hydrauliques.
 
+<sup>4</sup> Si une entreprise de la Confédération au sens de l’article 12 LFH est assujettie à l’impôt spécial sur les forces hydrauliques, la redevance communale correspond à 40 pour cent du montant maximum prévu par l’article 49 alinéa 1 LFH afin de permettre au canton de percevoir l’impôt spécial. \*
+
+<sup>5</sup> Si ladite entreprise est exonérée de l’impôt spécial sur les forces hydrauliques, la commune qui dispose de la force verse au canton le 60 pour cent de la redevance maximale. \*
+
 ###### Art. 66 Calcul de la puissance théorique
 
 <sup>1</sup> Fait règle pour le calcul de la redevance hydraulique la puissance théorique moyenne, calculée d'après la hauteur de chute et le débit utilisables.
@@ -756,7 +760,7 @@ Ces montants peuvent être augmentés de façon appropriée, si les opérations 
 
 ###### Art. 72 Répartition de l'indemnité versée par la Confédération pour perte d'impôts
 
-<sup>1</sup> L'indemnité que la Confédération paie au canton pour la réquisition de forces hydrauliques, à titre de compensation pour la perte d'impôts cantonaux et communaux, revient pour la moitié au canton, l'autre moitié étant répartie entre les communes sur le territoire desquelles se trouvent les installations, au prorata de l'impôt qu'elles percevraient de l'entreprise si celle-ci n'était pas exonérée.
+<sup>1</sup> L'indemnité que la Confédération paie au canton à titre de compensation pour la perte d'impôts cantonaux et communaux (art. 14 LFH), revient pour 40 pour cent au canton, le 60 pour cent restant étant réparti entre les communes sur le territoire desquelles la Confédération requiert des forces hydrauliques. La part de chacune est fixée proportionnellement aux forces utilisables. \*
 
 ###### Art. 73 Calcul de l'impôt spécial en cas de modernisation des installations
 
@@ -1070,6 +1074,9 @@ RCV RO/AGS 1990 f 11, 172 | d 11, 180
 | 10.11.2016 | 15.03.2017 | Art. 102 al. 4 | modifié | BO/Abl. 49/2016, 12/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 70 al. 1<sup>bis</sup> | introduit | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 71 al. 2<sup>bis</sup> | introduit | BO/Abl. 49/2016, 34/2017 |
+| 13.03.2024 | 01.01.2023 | Art. 65 al. 4 | introduit | RO/AGS 2024-043 |
+| 13.03.2024 | 01.01.2023 | Art. 65 al. 5 | introduit | RO/AGS 2024-043 |
+| 13.03.2024 | 01.01.2023 | Art. 72 al. 1 | modifié | RO/AGS 2024-043 |
 
 # Tableau des modifications par disposition
 
@@ -1132,6 +1139,8 @@ RCV RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 60 | 10.11.2016 | 15.03.2017 | révisé totalement | BO/Abl. 49/2016, 12/2017 |
 | Art. 61 al. 2 | 10.11.2016 | 15.03.2017 | modifié | BO/Abl. 49/2016, 12/2017 |
 | Art. 61 al. 3 | 10.11.2016 | 15.03.2017 | modifié | BO/Abl. 49/2016, 12/2017 |
+| Art. 65 al. 4 | 13.03.2024 | 01.01.2023 | introduit | RO/AGS 2024-043 |
+| Art. 65 al. 5 | 13.03.2024 | 01.01.2023 | introduit | RO/AGS 2024-043 |
 | Art. 69 | 15.09.2011 | 01.01.2012 | révisé totalement | BO/Abl. 38/2011 |
 | Art. 70 | 10.11.2016 | 15.03.2017 | révisé totalement | BO/Abl. 49/2016, 12/2017 |
 | Art. 70 al. 1 | 12.03.2014 | 01.01.2015 | abrogé | BO/Abl. 15/2014 |
@@ -1142,6 +1151,7 @@ RCV RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 71 al. 2 | 12.03.2014 | 01.01.2015 | abrogé | BO/Abl. 15/2014 |
 | Art. 71 al. 2<sup>bis</sup> | 10.11.2016 | 01.01.2018 | introduit | BO/Abl. 49/2016, 34/2017 |
 | Art. 71 al. 4 | 15.12.2004 | 01.06.2005 | modifié | BO/Abl. 2/2005 |
+| Art. 72 al. 1 | 13.03.2024 | 01.01.2023 | modifié | RO/AGS 2024-043 |
 | Art. 87 | 15.12.2004 | 01.06.2005 | abrogé | BO/Abl. 2/2005 |
 | Art. 88 | 15.12.2004 | 01.06.2005 | abrogé | BO/Abl. 2/2005 |
 | Art. 89 | 15.12.2004 | 01.06.2005 | abrogé | BO/Abl. 2/2005 |

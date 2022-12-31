@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3377/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.8/versions/3378/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Nutzbarmachung der Wasserkräfte
 
 (kWRG)
 
-vom 28.03.1990 (Stand 01.01.2018)
+vom 28.03.1990 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -672,6 +672,10 @@ Diese Beträge können entsprechend erhöht werden, wenn die verlangten Prüfung
 
 <sup>3</sup> Für die vom Bund beanspruchten Wasserkräfte ist der Maximalwasserzins derjenige, welcher im Bundesgesetz über die Nutzbarmachung der Wasserkräfte festgelegt ist.
 
+<sup>4</sup> Wenn ein Betrieb des Bundes im Sinne von Artikel 12 WRG der besonderen Wasserkraftsteuer unterworfen ist, entspricht der kommunale Wasserzins 40 Prozent des in Artikel 49 Absatz 1 WRG vorgesehenen maximalen Wasserzinses, um dem Kanton die Erhebung der besonderen Steuer zu ermöglichen. \*
+
+<sup>5</sup> Falls besagter Betrieb von der besonderen Wasserkraftsteuer befreit ist, bezahlt die verfügungsberechtigte Gemeinde dem Kanton 60 Prozent des maximalen Wasserzinses. \*
+
 ###### Art. 66 Berechnung der Bruttoleistung
 
 <sup>1</sup> Massgebend für die Berechnung des Wasserzinses ist die mittlere Bruttoleistung, welche sich aus dem jeweiligen nutzbaren Gefälle und der Wassermenge ergibt.
@@ -756,7 +760,7 @@ Diese Beträge können entsprechend erhöht werden, wenn die verlangten Prüfung
 
 ###### Art. 72 Verteilung der Bundesentschädigung infolge Steuerausfalls
 
-<sup>1</sup> Die Entschädigung, die der Bund dem Kanton für die Beanspruchung von Wasserkräften als Ausgleich des Ausfalles an kantonalen und kommunalen Steuern zu entrichten hat, fällt zur Hälfte dem Kanton zu. Die andere Hälfte wird unter den Gemeinden, auf deren Gebiet sich die Anlagen befinden, in einem Verhältnis verteilt, nach welchem sie vom Werk Steuern erheben würden, wenn dieses davon nicht befreit wäre.
+<sup>1</sup> Die Entschädigung, die der Bund dem Kanton als Ausgleich für den Ausfall an kantonalen und kommunalen Steuern (Art. 14 WRG) bezahlt, fällt zu 40 Prozent an den Kanton; die verbleibenden 60 Prozent werden aufgeteilt unter den Gemeinden, auf deren Gebiet der Bund Wasserkräfte in Anspruch nimmt. Der Anteil jeder Gemeinde wird im Verhältnis zur nutzbaren Wasserkraft bestimmt. \*
 
 ###### Art. 73 Berechnung der Wasserkraftsteuer bei Modernisierung bestehender Anlagen
 
@@ -1070,6 +1074,9 @@ CSW RO/AGS 1990 f 11, 172 | d 11, 180
 | 10.11.2016 | 15.03.2017 | Art. 102 Abs. 4 | geändert | BO/Abl. 49/2016, 12/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 70 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 71 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 49/2016, 34/2017 |
+| 13.03.2024 | 01.01.2023 | Art. 65 Abs. 4 | eingefügt | RO/AGS 2024-043 |
+| 13.03.2024 | 01.01.2023 | Art. 65 Abs. 5 | eingefügt | RO/AGS 2024-043 |
+| 13.03.2024 | 01.01.2023 | Art. 72 Abs. 1 | geändert | RO/AGS 2024-043 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1132,6 +1139,8 @@ CSW RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 60 | 10.11.2016 | 15.03.2017 | totalrevidiert | BO/Abl. 49/2016, 12/2017 |
 | Art. 61 Abs. 2 | 10.11.2016 | 15.03.2017 | geändert | BO/Abl. 49/2016, 12/2017 |
 | Art. 61 Abs. 3 | 10.11.2016 | 15.03.2017 | geändert | BO/Abl. 49/2016, 12/2017 |
+| Art. 65 Abs. 4 | 13.03.2024 | 01.01.2023 | eingefügt | RO/AGS 2024-043 |
+| Art. 65 Abs. 5 | 13.03.2024 | 01.01.2023 | eingefügt | RO/AGS 2024-043 |
 | Art. 69 | 15.09.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 38/2011 |
 | Art. 70 | 10.11.2016 | 15.03.2017 | totalrevidiert | BO/Abl. 49/2016, 12/2017 |
 | Art. 70 Abs. 1 | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
@@ -1142,6 +1151,7 @@ CSW RO/AGS 1990 f 11, 172 | d 11, 180
 | Art. 71 Abs. 2 | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
 | Art. 71 Abs. 2<sup>bis</sup> | 10.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 34/2017 |
 | Art. 71 Abs. 4 | 15.12.2004 | 01.06.2005 | geändert | BO/Abl. 2/2005 |
+| Art. 72 Abs. 1 | 13.03.2024 | 01.01.2023 | geändert | RO/AGS 2024-043 |
 | Art. 87 | 15.12.2004 | 01.06.2005 | aufgehoben | BO/Abl. 2/2005 |
 | Art. 88 | 15.12.2004 | 01.06.2005 | aufgehoben | BO/Abl. 2/2005 |
 | Art. 89 | 15.12.2004 | 01.06.2005 | aufgehoben | BO/Abl. 2/2005 |
