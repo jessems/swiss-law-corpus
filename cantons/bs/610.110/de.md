@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/222945/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 
 Verordnung zum Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltverordnung)
-Vom 22. Mai 2012 (Stand 1. Januar 2022)
+Vom 22. Mai 2012 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März
 2012 1),
@@ -1046,8 +1046,12 @@ Anhang 610.110
 
 Finanzhaushaltverordnung
 
-Liste der massgeblichen Standards und Abweichungen 1)
+Liste der massgeblichen Standards und Abweichungen1
 Standard
+
+1)
+2)
+3)
 
 Bezeichnung 2)
 
@@ -1116,16 +1120,10 @@ IPSAS 6 wurde ersetzt durch IPSAS 34,
 IPSAS 35 und IPSAS 38. IPSAS 6 ist nicht mehr
 anwendbar und wurde entfernt.
 
-1)
-
-Fassung vom 1. Februar 2022, in Kraft seit 1. Januar 2022 (KB 05.02.2022)
-
-2)
+Fassung vom 24. Januar 2023, rückwirkend in Kraft seit 1. Januar 2023 (KB 28.01.2023)
 
 Die Bezeichnungen werden in der englischen Originalsprache geführt, da keine offizielle deutsche Übersetzung besteht. Die Standards können unter www.ipsasb.org eingesehen werden.
 Die in der Spalte aufgeführten Jahreszahlen entsprechen dem gegenwärtigen Stand der Umsetzung der einzelnen IPSAS im Kanton Basel-Stadt. Sie entsprechen zum Zeitpunkt der Überarbeitung dem letzten Publikationsdatum („Effective Date“).
-
-3)
 
 1
 
@@ -1612,11 +1610,26 @@ Abweichung
 Erklärung
 IPSAS 41 hat IPSAS 29 ersetzt.
 
+Die unter IPSAS 41 fallenden Bilanzpositionen
+des Finanzvermögens werden zum VerkehrsAbweichung zu IPSAS 41: Die Bewer- wert, diejenigen des Verwaltungsvermögens
+tungsgrundsätze richten sich nach dem Fi- zum Anschaffungswert abzüglich Abschreibunnanzhaushaltgesetz.
+gen oder – wenn tiefer liegend – zum Verkehrswert bewertet. Bei einigen Bilanzpositionen gibt
+IPSAS 41 eine andere Bewertungsmethode vor,
+was zu Abweichungen zum Finanzhaushaltgesetz führen würde.
+
 IPSAS 41
 
 Financial Instruments (Finanzinstrumente)
 
 2021
+
+IPSAS 42
+
+Social Benefits (Sozialleistungen)
+
+2022
+
+keine
 
 Swiss
 GAAP FER
@@ -1626,12 +1639,6 @@ Vorsorgeverpflichtungen
 
 2010
 
-Die unter IPSAS 41 fallenden Bilanzpositionen
-des Finanzvermögens werden zum VerkehrsAbweichung zu IPSAS 41: Die Bewer- wert, diejenigen des Verwaltungsvermögens
-tungsgrundsätze richten sich nach dem Fi- zum Anschaffungswert abzüglich Abschreibunnanzhaushaltgesetz.
-gen oder – wenn tiefer liegend – zum Verkehrswert bewertet. Bei einigen Bilanzpositionen gibt
-IPSAS 41 eine andere Bewertungsmethode vor,
-was zu Abweichungen zum Finanzhaushaltgesetz führen würde.
 keine
 
 7
