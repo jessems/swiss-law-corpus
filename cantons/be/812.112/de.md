@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214401/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 812.112
 
 Spitalversorgungsverordnung (SpVV)
-vom 23.10.2013 (Stand 01.03.2022)
+vom 23.10.2013 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4, Artikel 5, Artikel 39 Absatz 2, Artikel 51a Absatz 4, Artikel
-54 Absatz 3, Artikel 55 Absatz 2, Artikel 55a Absatz 4, Artikel 72 Absatz 2, Arti kel 75, Artikel 89, Artikel 100 Absatz 6, Artikel 103 Absatz 3, Artikel 105 Absatz
+54 Absatz 3, Artikel 55 Absatz 2, Artikel 55a Absatz 4, Artikel 72 Absatz 2, Artikel 75, Artikel 89, Artikel 100 Absatz 6, Artikel 103 Absatz 3, Artikel 105 Absatz
 2, Artikel 108 Absatz 4, Artikel 109 Absatz 4, Artikel 110 Absatz 3, Artikel 111,
 Artikel 121a, Artikel 127 Absatz 3, Artikel 155 und Artikel 158 Absatz 2 des
 Spitalversorgungsgesetzes vom 13. Juni 2013 (SpVG)1),
@@ -27,8 +27,7 @@ beschliesst:
 
 1 Kommissionen
 1.1 Allgemeine Bestimmungen
-Art. 1
-Wahl
+Art. 1 Wahl
 1
 Der Regierungsrat wählt auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion die Präsidentinnen und Präsidenten der Kommissionen. Die Direktorin oder der Direktor der Gesundheits-, Sozial- und Integrationsdirektion wählt
 die weiteren Mitglieder. *
@@ -44,8 +43,7 @@ Die Amtsdauer beträgt vier Jahre. Die Mitglieder sind wiederwählbar.
 
 Beide Geschlechter sind angemessen vertreten.
 
-Art. 2
-Organisation
+Art. 2 Organisation
 1
 Das Gesundheitsamt führt das Sekretariat der Kommissionen. *
 2
@@ -68,17 +66,15 @@ BSG 812.11
 Jede Kommission gibt sich ein Geschäftsreglement und regelt insbesondere
 die Sitzungshäufigkeit, die Stellvertretung der Präsidentin oder des Präsidenten, das Abstimmungsverfahren, den Ausstand von Mitgliedern und den Beizug
 von Sachverständigen.
-Art. 3
-Entschädigung
+Art. 3 Entschädigung
 1
 Die Entschädigung richtet sich nach der Verordnung vom 2. Juli 1980 über
-die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
+die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen2).
 2
 
 Die Entschädigung für beigezogene Sachverständige wird von der Gesundheits-, Sozial- und Integrationsdirektion auf Antrag der Kommission festgesetzt
 und getragen. *
-Art. 4
-Fachausschüsse *
+Art. 4 Fachausschüsse *
 1
 Die Kommissionen können Fachausschüsse zur Beratung bestimmter Fragestellungen aus ihrem Fachbereich einsetzen.
 
@@ -103,7 +99,7 @@ Spitalversorgung, insbesondere betreffend gesamtschweizerischen und internationa
 Art. 6
 1
 Die Kommission Psychiatrie besteht aus 15 bis 20 stimmberechtigten Mitgliedern.
-1)
+2)
 
 BSG 152.256
 
@@ -121,18 +117,14 @@ Die Kommission Psychiatrie nimmt Stellung zu Fragen der Psychiatrieversorgung, i
 Entwicklungen, Versorgungsplanung sowie Modellversuche.
 
 1.4 … *
-Art. 7 *
-
-…
+Art. 7 * …
 
 2 Ombudsstelle
-Art. 8
-Leistungsvertrag
+Art. 8 Leistungsvertrag
 1
 Der Regierungsrat schliesst mit einer geeigneten Person oder Institution
 einen Leistungsvertrag zur Führung einer Ombudsstelle ab.
-Art. 9
-Aufgaben
+Art. 9 Aufgaben
 1
 Die Ombudsstelle vermittelt zwischen den Beteiligten, schlägt einvernehmliche Lösungen vor, kann Empfehlungen aussprechen und informiert die Gesundheits-, Sozial- und Integrationsdirektion, wenn sie behördliche Massnahmen als angezeigt erachtet. *
 2
@@ -140,8 +132,7 @@ Die Ombudsstelle vermittelt zwischen den Beteiligten, schlägt einvernehmliche L
 Sie kann mit dem Einverständnis der Patientin oder des Patienten Einblick in
 die Behandlungsdokumentation nehmen und Stellungnahmen des beteiligten
 Personals einholen, soweit dies zur Klärung des Sachverhalts erforderlich ist.
-Art. 10
-Kontaktaufnahme
+Art. 10 Kontaktaufnahme
 1
 Patientinnen und Patienten von Listenspitälern, Listengeburtshäusern oder
 Leistungserbringern des Rettungswesens können sich im Fall einer Beanstandung schriftlich oder mündlich an die Ombudsstelle wenden.
@@ -159,16 +150,17 @@ gesetzlichen Vertretung betrauten Person zu.
 3.1 Finanzkontrolle
 Art. 11
 1
-Die Finanzkontrolle ist befugt, Einsicht in die Geschäftsunterlagen der Listenspitäler und Listengeburtshäuser zu nehmen, soweit es zur Ausübung der Aufsicht nach Artikel 14 Buchstabe d des Gesetzes vom 1. Dezember 1999 über
-die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG) 1) sowie zur Überprüfung der Verwendung von Staatsbeiträgen nach Artikel 16 Buchstabe a
-KFKG erforderlich ist.
+Die Finanzkontrolle ist befugt, Einsicht in die Geschäftsunterlagen der Listenspitäler und Listengeburtshäuser zu nehmen, soweit es zur Ausübung der Finanzaufsicht durch die Finanzkontrolle nach Artikel 10 Absatz 1 Buchstaben d
+bis f des Kantonalen Finanzkontrollgesetzes vom 7. März 2022 (KFKG 3)) erforderlich ist. *
 
 3.1a Kriterien für die Erteilung von Leistungsaufträgen an Spitäler *
-Art. 11a * Bedarfsgerechte Versorgung
+Art. 11a *
+Bedarfsgerechte Versorgung
 1
 Der Regierungsrat erteilt gestützt auf eine bedarfsgerechte Planung die Leistungsaufträge jenen Spitälern, die die Leistungen nach den in Artikel 11b bis
 11d genannten Kriterien am besten erbringen.
-Art. 11b * Qualität
+Art. 11b *
+Qualität
 1
 Die Qualität der Leistungserbringung hängt von der Struktur-, Prozess- und
 Ergebnisqualität ab.
@@ -191,12 +183,13 @@ geeigneter Qualitätsindikatoren in den Bereichen Akutsomatik, Psychiatrie
 und Rehabilitation.
 4
 Für die Ergebnisqualität gilt Absatz 3 Buchstabe b sinngemäss.
-Art. 11c * Wirtschaftlichkeit
+Art. 11c *
+Wirtschaftlichkeit
 1
 Die Wirtschaftlichkeit der Leistungserbringung beurteilt sich insbesondere anhand von
 a
 b
-1)
+3)
 
 schweregradbereinigten Fallkostenvergleichen im Bereich Akutsomatik,
 Kostenvergleichen in den Bereichen Psychiatrie und Rehabilitation.
@@ -206,7 +199,8 @@ BSG 622.1
 
 812.112
 
-Art. 11d * Zugang
+Art. 11d *
+Zugang
 1
 Das nächstgelegene Spital für Patientinnen und Patienten, die Zugang zu den
 Spitalversorgungsleistungen in der Inneren Medizin, der Chirurgie und der
@@ -221,13 +215,11 @@ Für den Zugang zu den Spitalversorgungsleistungen der psychiatrischen
 Grund- und Notfallversorgung gilt Absatz 1 Buchstabe a sinngemäss.
 
 3.2 Eigentümerstrategie
-Art. 12
-Vorbereitung der Beschlüsse
+Art. 12 Vorbereitung der Beschlüsse
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion bereitet unter Einbezug
 der Finanzdirektion die im Rahmen der Eigentümerstrategie erforderlichen Beschlüsse des Regierungsrates vor. *
-Art. 13
-Inhalt
+Art. 13 Inhalt
 1
 Die Eigentümerstrategie richtet sich nach dem Grundsatz, dass der Kanton
 die Versorgung der Bevölkerung mit Spital- und Rettungsleistungen vorrangig
@@ -239,7 +231,7 @@ c*
 die Versorgungsplanung,
 die Spital- und Geburtshausliste,
 die Genehmigung und Festsetzung von Tarifen nach dem Bundesgesetz
-vom 18. März 1994 über die Krankenversicherung (KVG)1),
+vom 18. März 1994 über die Krankenversicherung (KVG)4),
 d
 die Beiträge nach SpVG.
 2
@@ -249,7 +241,7 @@ a
 b
 c
 
-1)
+4)
 
 die Anforderungen an die versorgungs-, finanz- und personalpolitischen
 Ziele der Aktiengesellschaft,
@@ -323,7 +315,6 @@ an diesen Sitzungen teil. *
 
 3.5 Pflichten der Listenspitäler und Listengeburtshäuser
 Art. 15a *
-
 Spitalseelsorge
 1. Konzept und Tätigkeitsbericht *
 1
@@ -344,7 +335,8 @@ e * den Rückzugsort für Patientinnen und Patienten sowie deren Angehörige,
 f * die Bekanntmachung des seelsorgerischen Angebots,
 g * die Schulung des Spitalpersonals über die Angebote und Prozesse der
 Spitalseelsorge.
-Art. 15b * 2. Spitalseelsorgerische Ansprechperson *
+Art. 15b *
+2. Spitalseelsorgerische Ansprechperson *
 1
 Die spitalseelsorgerische Ansprechperson des Listenspitals verfügt über
 einen Masterabschluss in Theologie oder über eine gleichwertige Ausbildung
@@ -358,7 +350,6 @@ und hat eine Spezialausbildung abgeschlossen, die zur begleitenden und beratende
 
 Das Listenspital stellt ihr einen geeigneten Arbeitsplatz im Betrieb zur Verfügung. *
 Art. 15c *
-
 Löhne von Chefärztinnen und Chefärzten
 1. Chefärztinnen und Chefärzte
 1
@@ -378,7 +369,8 @@ sind.
 
 Nicht als Chefärztinnen und Chefärzte gelten Ärztinnen und Ärzte, die als
 Stellvertretungen derselben tätig sind.
-Art. 15d * 2. Löhne
+Art. 15d *
+2. Löhne
 1
 Als Lohn gelten insbesondere
 a
@@ -391,7 +383,8 @@ die Beiträge des Listenspitals nach Artikel 51a Absatz 2 Buchstabe c
 SpVG an die berufliche Vorsorge und an Einkäufe in die berufliche Vorsorgeeinrichtung des Listenspitals.
 2
 Die Beträge nach Absatz 1 Buchstaben a und b enthalten die Sozialversicherungsbeiträge, die der Chefärztin oder dem Chefarzt belastet werden.
-Art. 15e * 3. Meldung, Berechnung und Veröffentlichung
+Art. 15e *
+3. Meldung, Berechnung und Veröffentlichung
 1
 Das im Kanton Bern gelegene Listenspital meldet dem Gesundheitsamt in anonymisierter Form jeweils bis am 30. April pro angestellte Chefärztin oder
 angestellten Chefarzt
@@ -429,8 +422,7 @@ den Durchschnittsbetrag aus der Summe der Beträge nach Artikel 15d
 Absatz 1 Buchstaben a und b,
 den Durchschnittsbeitrag nach Artikel 15d Absatz 1 Buchstabe c.
 
-Art. 16
-Rechnungslegungsstandard
+Art. 16 Rechnungslegungsstandard
 1
 Die im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser wenden einen der folgenden Rechnungslegungsstandards an:
 a
@@ -441,14 +433,11 @@ General Accepted Accounting Principles (GAAP FER) der Stiftung für Fachempfehlu
 International Financial Reporting Standards (IFRS) des International Accounting Standards Board (IASB),
 International Public Sector Accounting Standards (IPSAS) des International Public Sector Accounting Standards Board (IPSASB).
 
-Art. 17
-Kostenrechnungsstandard
+Art. 17 Kostenrechnungsstandard
 1
 Die im Kanton Bern gelegenen Listenspitäler erstellen ihre Kostenrechnung
 auf der Grundlage des Handbuchs zur Revision der Kosten- und Leistungsrechnung des Verbands H+ die Spitäler der Schweiz.
-Art. 18
-
-Vertrauliche Geburt
+Art. 18 Vertrauliche Geburt
 1. Sicherstellung der Vertraulichkeit *
 1
 Die Administration des Listenspitals * *
@@ -466,9 +455,9 @@ d * sorgt dafür, dass die schwangere Frau über den Ablauf der vertraulichen
 Geburt und die Beratungsangebote des Spitals, insbesondere den Sozialdienst und die Spitalseelsorge sowie das Angebot der Familienplanungsund Beratungsstellen, informiert wird,
 e * informiert das Zivilstandsamt über die Geburt des Kindes,
 f * sorgt dafür, dass die Mutter die Kindes- und Erwachsenenschutzbehörde
-(KESB) über die Geburt informiert, oder informiert die KESB nach Vorliegen der Einverständniserklärung der Mutter oder geht bei fehlendem Einverständnis der Mutter nach den Artikeln 314c, 443 und 453 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)1) vor.
+(KESB) über die Geburt informiert, oder informiert die KESB nach Vorliegen der Einverständniserklärung der Mutter oder geht bei fehlendem Einverständnis der Mutter nach den Artikeln 314c, 443 und 453 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)5) vor.
 g * sorgt dafür, dass die Mutter über die Möglichkeit informiert wird, ihr nach
-dem Bundesgesetz vom 19. Juni 2015 über das elektronische Patientendossier (EPDG)2) allenfalls bestehendes Dossier zu schliessen oder einzelne Dokumente daraus zu löschen,
+dem Bundesgesetz vom 19. Juni 2015 über das elektronische Patientendossier (EPDG)6) allenfalls bestehendes Dossier zu schliessen oder einzelne Dokumente daraus zu löschen,
 h * sorgt dafür, dass der Mutter ein Zimmer für sich allein zur Verfügung
 steht,
 i * sorgt dafür, dass die Mutter beim Austritt aus dem Spital über die Möglichkeit zur nachgeburtlichen medizinischen Betreuung informiert wird,
@@ -485,7 +474,8 @@ der Administration für die Aufgaben nach Absatz 1 zuständig sind. *
 
 …*
 
-Art. 18a * 2. Leistungsumfang *
+Art. 18a *
+2. Leistungsumfang *
 1
 Die vertrauliche Geburt umfasst *
 a * die Leistungen zur Sicherstellung der vertraulichen Geburt nach Artikel 18
@@ -493,8 +483,8 @@ Absatz 1,
 b * die Leistungen einer stationären Geburt im Rahmen der obligatorischen
 Krankenpflegeversicherung,
 
-1)
-2)
+5)
+6)
 
 SR 210
 SR 816.1
@@ -510,8 +500,7 @@ Fremdunterbringung, sofern die Mutter bereits aus dem Spital ausgetreten
 ist.
 2–5
 …*
-Art. 19
-3. Pauschale zur Sicherstellung der Vertraulichkeit *
+Art. 19 3. Pauschale zur Sicherstellung der Vertraulichkeit *
 1
 Das Gesundheitsamt entrichtet dem Listenspital pro durchgeführte vertrauliche Geburt eine Pauschale von 1500 Franken, die den Mehraufwand zur Sicherstellung der Vertraulichkeit abdeckt. *
 2
@@ -524,14 +513,14 @@ mit dem Vermerk «Vertrauliche Geburt». *
 
 3.6 Finanzierung
 3.6.1 Pauschale Abgeltung *
-Art. 20
-*
+Art. 20 *
 1
 Das Gesundheitsamt rechnet die pauschale Abgeltung nach Artikel 58 SpVG
 durch Verfügung ab, sofern sich eine Streitigkeit aus dem Leistungsvertrag ergibt. *
 
 3.6.2 Ambulante psychiatrische Spitalversorgungsleistungen *
-Art. 20a * Leistungskategorien und einzelne Leistungen
+Art. 20a *
+Leistungskategorien und einzelne Leistungen
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion kann den Listenspitälern
 Pauschalen für die folgenden Leistungskategorien entrichten: *
@@ -547,7 +536,8 @@ Vorhalteleistungen.
 2
 Der Leistungsvertrag legt die einzelnen psychiatrischen Leistungen einer
 Leistungskategorie fest.
-Art. 20b * Pauschalen *
+Art. 20b *
+Pauschalen *
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion kann den Listenspitälern
 für jede einzelne Leistung nach Artikel 20a Absatz 2 eine Pauschale entrichten. *
@@ -583,9 +573,7 @@ dem Ort der Leistungserbringung,
 der Zeit der Leistungserbringung,
 dem behandlungsmässigen Schweregrad der Patientin oder des Patienten.
 
-Art. 20c–20g *
-
-…
+Art. 20c–20g * …
 
 3.6.3 … *
 Art. 20h *
@@ -593,8 +581,7 @@ Art. 20h *
 …
 
 3.6.4 Darlehen *
-Art. 21
-Zinssatz *
+Art. 21 Zinssatz *
 1
 Der Basiszinssatz von Darlehen entspricht der Höhe des Referenzzinssatzes
 des Bundesamtes für Wohnungswesen zum Zeitpunkt der Darlehensgewährung.
@@ -611,8 +598,7 @@ der übrigen Risikobeurteilung in der Regel um 0,25 Prozent pro Jahr der verfüg
 
 Er ist insbesondere angemessen zu reduzieren, wenn das Darlehen durch
 Hypotheken gesichert wird.
-Art. 22
-Laufzeit *
+Art. 22 Laufzeit *
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion gewährt die Darlehen in
 der Regel für maximal zehn Jahre. *
@@ -620,8 +606,7 @@ der Regel für maximal zehn Jahre. *
 
 Sie kann insbesondere bei Bauvorhaben längere Laufzeiten festlegen.
 
-Art. 23
-Berichterstattung *
+Art. 23 Berichterstattung *
 1
 Die Listenspitäler und Listengeburtshäuser erstatten der Gesundheits-,
 Sozial- und Integrationsdirektion mindestens jährlich Bericht über den Stand
@@ -629,8 +614,7 @@ der Restrukturierungen oder der Investitionsvorhaben, die mit den Darlehen finan
 2
 
 Die Gesundheits-, Sozial- und Integrationsdirektion bestimmt in der Verfügung, mit der das Darlehen gewährt wird, den Zeitpunkt und den näheren Inhalt der Berichterstattung. *
-Art. 24
-Rückerstattung *
+Art. 24 Rückerstattung *
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion legt die jährliche Rückerstattungsrate des Darlehens für die ganze Dauer der Darlehensgewährung im
 Voraus fest. *
@@ -641,13 +625,13 @@ Listengeburtshauses sowie die Art des finanzierten Vorhabens.
 3
 
 Vorzeitige Rückzahlungen des gesamten Darlehens oder der jährlichen Rückerstattungsrate sind zulässig.
-Art. 24a * Endabrechnung aus Leistungsverträgen
+Art. 24a *
+Endabrechnung aus Leistungsverträgen
 1
 Das Gesundheitsamt verfügt die Endabrechnungen aus den Leistungsverträgen spätestens ein Jahr nach Vertragsende. *
 
 4 Rettungswesen
-Art. 25
-Sanitätsnotrufzentrale
+Art. 25 Sanitätsnotrufzentrale
 1
 Die Sanitätsnotrufzentrale
 a
@@ -666,20 +650,16 @@ c * unterstützt nach den Vorgaben des Gesundheitsamts die bei Grossereignissen 
 d * unterstützt das Gesundheitsamt in allen Lagen als Einsatz- und Datenzentrale,
 e
 betreibt das Informations- und Einsatzsystem Sanität (IES).
-Art. 26
-Mittelbewirtschaftung
+Art. 26 Mittelbewirtschaftung
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion kann die einheitliche Beschaffung und den einheitlichen Einsatz der Infrastruktur von Leistungserbringern durch Verordnung regeln. *
-Art. 26a * Anwendbare Bestimmungen
+Art. 26a *
+Anwendbare Bestimmungen
 1
 Artikel 18 bis 19 und 24a sind für Leistungserbringer nach Artikel 84, 87 und
 88 SpVG sinngemäss anwendbar. *
-Art. 27 *
-
-…
-
+Art. 27 * …
 Art. 27a *
-
 Finanzierung
 1. Abgeltung für die Aufrechterhaltung der Einsatzbereitschaft
 1
@@ -702,7 +682,8 @@ wird die Abgeltung um diese Erträge gekürzt.
 
 812.112
 
-Art. 27b * 2. Änderung des genormten Betriebsaufwands
+Art. 27b *
+2. Änderung des genormten Betriebsaufwands
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion legt den genormten
 Betriebsaufwand alle drei Jahre zwischen den Kosten des zweit- und drittgünstigsten Rettungsdienstes, mit denen sie in den vergangenen drei Jahren Leistungsverträge abgeschlossen hat, neu fest. *
@@ -710,58 +691,163 @@ Betriebsaufwand alle drei Jahre zwischen den Kosten des zweit- und drittgünstig
 
 Der genormte Betriebsaufwand kann im Leistungsvertrag erhöht werden,
 wenn die regionale Versorgung mit Rettungsleistungen gefährdet ist. *
-Art. 28
-3. Leistungsverträge *
+Art. 28 3. Leistungsverträge *
 1
 Die Leistungsverträge regeln die Anzahl der Disponentenarbeitsplätze oder
 Rettungsteams, die der Kanton zur Erfüllung einer bestimmten Aufgabe finanziert. *
-Art. 29
-4. Bauten und Einrichtungen des Kantons *
+Art. 29 4. Bauten und Einrichtungen des Kantons *
 1
 Der Kanton schliesst mit den Leistungserbringern einen Mietvertrag ab, wenn
 sie im Eigentum des Kantons stehende Bauten und Einrichtungen nutzen.
-Art. 30
-5. Verzinsung und Rückerstattung von Darlehen *
+Art. 30 5. Verzinsung und Rückerstattung von Darlehen *
 1
 Die Modalitäten von Darlehen an die Erbringer von Rettungsleistungen richten sich nach Artikel 21 bis 24.
 
 5 Aus- und Weiterbildung
 5.1 Ärztliche und pharmazeutische Weiterbildung
-Art. 31
+Art. 31 Weiterbildungsquotient *
 1
-Die Gesundheits-, Sozial- und Integrationsdirektion entrichtet den Leistungserbringern für die ärztliche und pharmazeutische Weiterbildung eine Pauschale
-von 15'000 Franken pro Jahr und Vollzeitäquivalent. *
+Das Gesundheitsamt teilt dem Leistungserbringer zwei Monate vor Beginn
+des Rechnungsjahres für jeden Versorgungsbereich die zu erbringende Weiterbildungsleistung in Form eines Weiterbildungsquotienten mit. *
 2
 
-Die Pauschale wird gewährt für
+Der Weiterbildungsquotient nach Absatz 1 berechnet sich nach Artikel 105
+SpVG. *
+3
 
-a
-die Weiterbildung bis zur Erlangung des ersten Facharzttitels,
-b * die Weiterbildung bis zur Erlangung eines weiteren Facharzttitels, sofern
-der bereits erlangte Facharzttitel in einem engen curricularen Bezug zum
-zusätzlich angestrebten Facharzttitel steht,
-c
-die Weiterbildung bis zur Erlangung des Titels Spitalapothekerin FPH
-oder Spitalapotheker FPH.
+…*
+
+Art. 31a *
+Erbrachte Weiterbildungsleistung
+1
+Der Leistungserbringer meldet dem Gesundheitsamt bis fünf Monate nach
+dem Ende des Rechnungsjahres die Weiterbildungsleistung, die er im Rechnungsjahr erbracht hat.
 
 812.112
+2
+
+a
+
+b
+c
+d
+e
 
 16
 
+Er liefert im Rahmen dieser Meldung zu jeder Weiterbildungsstelle
+den Weiterbildungsvertrag mit Angaben darüber,
+1. welcher Facharzttitel die in Weiterbildung stehende Person anstrebt
+und welche Facharzttitel sie allenfalls bereits vorher erlangt hat,
+2. wann die Weiterbildung begann und wann sie endete,
+3. wie hoch der Beschäftigungsgrad war.
+Angaben darüber, ob die Weiterbildung in einer ambulanten oder stationären Einrichtung erfolgt ist,
+die Ferien sowie den bezahlten oder unbezahlten Urlaub in Tagen,
+weitere Abwesenheiten in Wochen, sofern die Person mehr als zwei Wochen abwesend gewesen ist,
+die Global Location Number der Person, die die Weiterbildungsstelle besetzt hat.
+
+Art. 31b *
+Weiterbildungsleistung in Form von Vollzeitäquivalenten
+1
+Das Gesundheitsamt teilt dem Leistungserbringer acht Monate nach dem Ende des Rechnungsjahres für jeden Versorgungsbereich in Form von Vollzeitäquivalenten die Weiterbildungsleistung mit, die er im betreffenden Rechnungsjahr zu erbringen gehabt hat.
+2
+
+Die Weiterbildungsleistung nach Absatz 1 berechnet sich aus den Einnahmen
+des Leistungserbringers, die er im Rechnungsjahr aus der obligatorischen
+Krankenpflegeversicherung erzielt hat, geteilt durch den Weiterbildungsquotienten nach Artikel 31 Absatz 2.
 3
 
-Die Leistungserbringer unterstützen die bei ihnen in Weiterbildung stehenden
-Ärztinnen und Ärzte beim Absolvieren einer Praxisassistenz in einer Hausarztpraxis.
+Als Vollzeitäquivalent gilt eine Weiterbildungsstelle, die im Rechnungsjahr
+mindestens 45 Wochen bei einem Beschäftigungsgrad von 100 Prozent besetzt gewesen ist.
+4
+
+Eine kürzere Dauer oder ein kleinerer Beschäftigungsgrad führen zu einer anteilsmässigen Anrechnung an ein Vollzeitäquivalent.
+Art. 31c *
+Abgeltung der Weiterbildungsleistung
+1
+Das Gesundheitsamt entrichtet dem Leistungserbringer die Abgeltung für die
+erbrachte Weiterbildungsleistung in Form einer Pauschale nach Artikel 105a
+SpVG für jede Weiterbildung, die
+a
+b
+
+das Schweizerische Institut für ärztliche Weiter- und Fortbildung (SIWF)
+anerkennt und
+dazu dient, den ersten oder zweiten Facharzttitel anzustreben.
+
+17
+2
+
+812.112
+
+Die Abgeltung nach Absatz 1 beträgt pro Jahr und Vollzeitäquivalent
+
+a
+
+15'000 Franken für Weiterbildungen in nicht unterversorgten ärztlichen
+Fachrichtungen,
+b
+50'000 Franken für Weiterbildungen in unterversorgten ärztlichen Fachrichtungen,
+c
+15'000 Franken für pharmazeutische Weiterbildungen.
+3
+Die Gesundheits-, Sozial- und Integrationsdirektion legt die unterversorgten
+ärztlichen Fachrichtungen durch Verordnung fest.
+Art. 31d *
+Ausgleichszahlung
+1
+Der Leistungserbringer hat eine Ausgleichszahlung an die Gesundheits-,
+Sozial- und Integrationsdirektion zu leisten, wenn die erbrachte Weiterbildungsleistung nach Artikel 31a mehr als fünf Prozent unter der Weiterbildungsleistung liegt, die er nach Artikel 31b zu erbringen gehabt hat.
+2
+
+Die Höhe der Ausgleichzahlung entspricht der Differenz nach Artikel 105b Absatz 2 SpVG. Das Gesundheitsamt rechnet spezifische Bildungsangebote nach
+Artikel 105b Absatz 3 SpVG an.
+3
+
+Als spezifische Bildungsangebote nach Artikel 105b Absatz 3 SpVG gelten
+von der Titelkommission des SIWF anerkannte Weiterbildungskurse mit festem
+Kursprogramm.
+Art. 31e *
+Verwendung der Ausgleichszahlungen
+1
+Das Gesundheitsamt entrichtet dem Leistungserbringer einen Förderbeitrag
+a
+
+b
+
+von 50'000 Franken pro Vollzeitäquivalent für eine Weiterbildungsstelle,
+die
+1. eine unterversorgte ärztliche Fachrichtung betrifft,
+2. das SIWF als eine Weiterbildungsperiode in einer ambulanten Einrichtung anerkennt,
+3. in einer unterversorgten Region besteht,
+4. nicht über das Praxisassistenzprogramm des Berner Instituts für
+Hausarztmedizin finanziert ist,
+5. nicht nach Artikel 31c Absatz 2 Buchstabe b abgegolten worden ist.
+von 90 Prozent der Kosten eines Programms, welches
+1. das Gesundheitsamt vorgängig bewilligt hat,
+2. nachhaltig die Anzahl Weiterbildungsstellen nach Buchstabe a erhöht.
+
+812.112
+
+18
+
+2
+
+Die Gesundheits-, Sozial und Integrationsdirektion legt die unterversorgten
+ärztlichen Fachrichtungen und die unterversorgten Regionen durch Verordnung
+fest.
+3
+
+Das Gesundheitsamt kann zur Beurteilung der Programme Expertinnen und
+Experten beiziehen.
 
 5.2 Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen *
-Art. 32
-Nichtuniversitäre Gesundheitsberufe *
+Art. 32 Nichtuniversitäre Gesundheitsberufe *
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion regelt durch Verordnung,
 bei welchen nichtuniversitären Gesundheitsberufen sich die Leistungserbringer
 an der Aus- und Weiterbildung beteiligen. *
-Art. 33
-Ausbildungspotenzial
+Art. 33 Ausbildungspotenzial
 1
 Das Ausbildungspotenzial wird für jede Aus- oder Weiterbildung einzeln als
 Standard festgelegt.
@@ -772,8 +858,7 @@ Der Standard legt fest, wie viele Aus- oder Weiterbildungswochen ein Leistungser
 
 Die Gesundheits-, Sozial- und Integrationsdirektion regelt die Standards für
 die einzelnen Gesundheitsberufe durch Verordnung. *
-Art. 34
-Gewichtung der Aus- und Weiterbildungen
+Art. 34 Gewichtung der Aus- und Weiterbildungen
 1
 Die Gewichtung der Aus- und Weiterbildungen beachtet insbesondere den in
 der Versorgungsplanung erhobenen Bedarf an Aus- und Weiterbildungen.
@@ -781,8 +866,7 @@ der Versorgungsplanung erhobenen Bedarf an Aus- und Weiterbildungen.
 
 Die Gesundheits-, Sozial- und Integrationsdirektion regelt die Gewichtung der
 Aus- und Weiterbildungen durch Verordnung. *
-Art. 35
-Abgeltung der einzelnen Aus- und Weiterbildungen
+Art. 35 Abgeltung der einzelnen Aus- und Weiterbildungen
 1
 Die Abgeltung an die Leistungserbringer für die einzelnen Aus- und Weiterbildungsplätze erfolgt in Form von Pauschalen.
 2
@@ -794,19 +878,16 @@ Weiterbildung stehende Person verursacht.
 Die Gesundheits-, Sozial- und Integrationsdirektion regelt die Abgeltungen für
 die einzelnen Aus- und Weiterbildungen durch Verordnung. *
 
-17
+19
 
 812.112
 
-Art. 36
-
-Aus- und Weiterbildungsleistung
+Art. 36 Aus- und Weiterbildungsleistung
 1. Grundsatz
 1
 Das Gesundheitsamt legt die vom Leistungserbringer geforderte Aus- und
 Weiterbildungsleistung in Form von Ausbildungspunkten und die entsprechende Abgeltung in Form des Frankenbetrags fest. *
-Art. 37
-2. In Form von Aus- und Weiterbildungspunkten
+Art. 37 2. In Form von Aus- und Weiterbildungspunkten
 1
 Die Aus- und Weiterbildungsleistung in Form von Aus- und Weiterbildungspunkten ergibt sich aus der Summe der Aus- und Weiterbildungspunkte gemäss Absatz 2.
 2
@@ -821,8 +902,7 @@ Anzahl Vollzeitstellen des Leistungserbringers im betreffenden Gesundheitsberuf,
 Gewichtung gemäss Artikel 34 Absatz 2,
 Standard gemäss Artikel 33 Absatz 3.
 
-Art. 38
-3. In Form des Frankenbetrags
+Art. 38 3. In Form des Frankenbetrags
 1
 Die Aus- und Weiterbildungsleistung in Form des Frankenbetrags ergibt sich
 aus der Summe der Frankenbeträge gemäss Absatz 2.
@@ -837,8 +917,7 @@ Anzahl Vollzeitstellen des Leistungserbringers im betreffenden Gesundheitsberuf,
 Abgeltung gemäss Artikel 35 Absatz 3,
 Standard gemäss Artikel 33 Absatz 3.
 
-Art. 39
-Abgeltung der Aus- und Weiterbildungsleistung *
+Art. 39 Abgeltung der Aus- und Weiterbildungsleistung *
 1
 Das Gesundheitsamt entrichtet für die durch den Leistungserbringer erbrachte Aus- und Weiterbildungsleistung die von der Gesundheits-, Sozial- und Integrationsdirektion festgelegte Abgeltung, abzüglich der Vergütungen für die
 Aus- und Weiterbildungsleistung, die der Leistungserbringer gemäss KVG erhält. *
@@ -849,14 +928,13 @@ Weiterbildungsleistung unter der Summe, die der Leistungserbringer nach Artikel 
 
 812.112
 
-18
+20
 
 3
 
 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
 Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel 38 Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt das Gesundheitsamt die Differenz an den Leistungserbringer. *
-Art. 40
-Ausgleichszahlung
+Art. 40 Ausgleichszahlung
 1
 Der Leistungserbringer hat eine Ausgleichszahlung an die Gesundheits-,
 Sozial- und Integrationsdirektion zu leisten, wenn die erbrachte Aus- und Weiterbildungsleistung mehr als zehn Prozent unter der geforderten Aus- und Weiterbildungsleistung nach Artikel 37 Absatz 1 liegt. *
@@ -873,7 +951,8 @@ dem dreifachen Betrag, der sich aus der Multiplikation der prozentualen Abweichu
 Das Gesundheitsamt legt die Ausgleichszahlung durch Verfügung fest. *
 
 5a Beirat für medizinische Innovationen *
-Art. 40a * Zusammensetzung
+Art. 40a *
+Zusammensetzung
 1
 Zur Gewährung von Beiträgen für medizinische Innovationen unterstützt ein
 Beirat das Gesundheitsamt. Dieser besteht aus folgenden acht stimmberechtigten Mitgliedern: *
@@ -889,16 +968,18 @@ Antrag der Universitätsspitäler und Verbände. *
 
 Die Amtsdauer beträgt vier Jahre. Die Mitglieder sind wiederwählbar.
 
-Art. 40b * Beschlussfähigkeit
+Art. 40b *
+Beschlussfähigkeit
 1
 Der Beirat ist beschlussfähig, wenn mindestens sechs Mitglieder anwesend
 sind.
 
-19
+21
 
 812.112
 
-Art. 40c * Aufgaben
+Art. 40c *
+Aufgaben
 1
 Der Beirat prüft, ob die Beitragsgesuche die Voraussetzungen für Beiträge
 nach Artikel 116 SpVG erfüllen.
@@ -910,10 +991,12 @@ ab, in welcher Weise das Gesundheitsamt über die Beitragsgesuche entscheiden so
 
 Er legt dem Gesundheitsamt allfällige Minderheitsempfehlungen offen. *
 
-Art. 40d * Entschädigung
+Art. 40d *
+Entschädigung
 1
 Die Entschädigung der Mitglieder richtet sich sinngemäss nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen.
-Art. 40e * Vorsitz und Sekretariat
+Art. 40e *
+Vorsitz und Sekretariat
 1
 Die Vorsteherin oder der Vorsteher des Gesundheitsamts führt von Amtes
 wegen den Vorsitz des Beirats und hat kein Stimmrecht. *
@@ -928,24 +1011,23 @@ Beirat zur Prüfung zu unterbreiten. *
 
 6 Aufsicht und Betriebsbewilligung
 6.1 Allgemeine Bestimmungen *
-Art. 41
-Mehrere Standorte *
+Art. 41 Mehrere Standorte *
 1
 Sofern das Spital, das Geburtshaus oder der Rettungsdienst mehrere
 Standorte hat, müssen die Bewilligungsvoraussetzungen an allen Standorten
 erfüllt sein.
-Art. 41a * Nachweis der Bewilligungsvoraussetzungen
+Art. 41a *
+Nachweis der Bewilligungsvoraussetzungen
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion kann elektronische Messsysteme oder –programme bestimmen, welche die Spitäler, Geburtshäuser
 und Rettungsdienste zum Nachweis der Bewilligungsvoraussetzungen zu verwenden haben.
 
 812.112
 
-20
+22
 
 6.2 Bewilligungsvoraussetzungen für Spitäler und Geburtshäuser
-Art. 42
-Fachgerechte Behandlung und Pflege
+Art. 42 Fachgerechte Behandlung und Pflege
 1
 Ein Spital verfügt
 a
@@ -960,8 +1042,7 @@ a * über eine Leitung durch Hebammen oder Entbindungspfleger,
 b
 über genügend und angemessen qualifiziertes Personal entsprechend
 dem Behandlungs- und Pflegebedarf der Patientinnen.
-Art. 43
-Betriebskonzept
+Art. 43 Betriebskonzept
 1
 Das Betriebskonzept beinhaltet
 a
@@ -976,16 +1057,31 @@ betriebliche Verantwortung,
 das Therapieangebot und die dafür verantwortliche Fachperson,
 das Konzept zur Gewährleistung der erforderlichen Hygiene.
 
-Art. 44
-Notfallkonzept
+Art. 44 Notfallkonzept *
 1
 Das Notfallkonzept des Leistungserbringers gewährleistet in der Regel eine
-ärztliche Interventionsmöglichkeit innerhalb von höchstens 15 Minuten.
-Art. 45
-Pharmazeutische Versorgung
+ärztliche Interventionsmöglichkeit innerhalb von höchstens 15 Minuten. Die Anforderungen an das Notfallkonzept von Geburtshäusern richten sich nach Absatz 2. *
+2
+
+a
+b
+c
+
+Das Notfallkonzept der Geburtshäuser *
+regelt das Notfallmanagement vom Eintritt in das Geburtshaus für die Geburt bis zum Eintritt in ein Spital,
+beinhaltet die Verlegungsprozesse für Notfälle von Mutter und Kind,
+bedingt eine Kooperation mit einem nahegelegenen Listenspital, die eine
+rasche Verlegung im Notfall gewährleistet.
+
+Art. 45 Pharmazeutische Versorgung
 1
 Die pharmazeutische Versorgung in einem Spital wird durch eine betriebsinterne Spitalapotheke und in einem Geburtshaus oder einem Leistungserbringer
 der übrigen institutionellen akutmedizinischen Versorgung durch eine betriebsinterne Privatapotheke gewährleistet.
+
+23
+
+812.112
+
 2
 
 Wenn das Führen einer eigenen Spital- oder Privatapotheke aus betrieblichen
@@ -994,19 +1090,13 @@ Gründen nicht zweckmässig ist, kann ausnahmsweise darauf verzichtet werden.
 
 Das Verfahren betreffend die Bewilligung zur Führung einer Spital- oder Privatapotheke ist in das Verfahren betreffend die Bewilligung zur Führung des
 Spitals oder des Leistungserbringers der übrigen institutionellen akutmedizinischen Versorgung einzubeziehen.
-
-21
-
-812.112
-
 4
 
 Die Zuständigkeit für die Bewilligungs- und Ausnahmeerteilung sowie der
 Vollzug richten sich nach den Bestimmungen der Gesundheitsgesetzgebung.
 
 6.3 Bewilligungsvoraussetzungen für Rettungsdienste
-Art. 46
-Ärztliche Leitung und pharmazeutische Betreuung
+Art. 46 Ärztliche Leitung und pharmazeutische Betreuung
 1
 Der Rettungsdienst verfügt im medizinischen Bereich über eine ärztliche Leitung.
 2
@@ -1018,8 +1108,7 @@ Facharzt für Anästhesiologie oder Intensivmedizin sein.
 
 Die pharmazeutische Betreuung erfolgt durch eine Apotheke oder durch die
 ärztliche Leitung des Rettungsdienstes.
-Art. 47
-Betriebskonzept
+Art. 47 Betriebskonzept
 1
 Das Betriebskonzept beinhaltet
 a
@@ -1042,6 +1131,10 @@ Umfang der Daten sowie den Zeitpunkt ihrer Lieferung durch Verordnung. *
 
 …*
 
+812.112
+
+24
+
 3
 
 Das Gesundheitsamt kann weitere Daten erheben, die für die Aufsichtstätigkeit erforderlich sind. Die Daten sind so weit zu anonymisieren, dass Rückschlüsse auf andere Personen als die Leistungserbringer ausgeschlossen
@@ -1051,21 +1144,14 @@ sind. *
 …*
 
 8 Übergangsbestimmungen
-Art. 49 *
-
-…
-
-812.112
-
-22
-
-Art. 50
-Kostenrechnungsstandard
+Art. 49 * …
+Art. 50 Kostenrechnungsstandard
 1
 Die im Kanton Bern gelegenen Listenspitäler weisen bis am 31. Dezember
 2015 gegenüber dem Spitalamt nach, dass ihre nach Artikel 17 erstellte
 Kostenrechnung zertifiziert ist.
-Art. 50a * Ambulante psychiatrische Spitalversorgungsleistungen
+Art. 50a *
+Ambulante psychiatrische Spitalversorgungsleistungen
 1
 Die Abgeltung, die der Kanton einem Listenspital für die Erbringung von ambulanten psychiatrischen Spitalversorgungsleistungen entrichtet, darf von der
 Abgeltung für vergleichbare Leistungen im Jahr 2015 folgendermassen abweichen:
@@ -1075,13 +1161,11 @@ b
 für das Jahr 2017 um fünf Prozent,
 für das Jahr 2018 um zehn Prozent.
 
-Art. 51
-Amortisation von Rettungsfahrzeugen
+Art. 51 Amortisation von Rettungsfahrzeugen
 1
 Bis zum Vorliegen von Erfahrungsdaten aus den Jahresabschlüssen wird in
-Abweichung von Artikel 27 Absatz 3 Buchstabe c für die Amortisation der Ret tungsfahrzeuge pro Jahr ein Siebtel des Anschaffungswertes eingesetzt.
-Art. 52
-Reduktion der Ausgleichszahlung
+Abweichung von Artikel 27 Absatz 3 Buchstabe c für die Amortisation der Rettungsfahrzeuge pro Jahr ein Siebtel des Anschaffungswertes eingesetzt.
+Art. 52 Reduktion der Ausgleichszahlung
 1
 Abweichend von Artikel 40 hat der Leistungserbringer eine Ausgleichszahlung
 an den Kanton zu leisten, wenn die erbrachte Aus- und Weiterbildungsleistung
@@ -1091,38 +1175,62 @@ b
 im Jahr 2013 mehr als 40 Prozent unter der Aus- und Weiterbildungsleistung nach Artikel 37 Absatz 1 liegt,
 im Jahr 2014 mehr als 25 Prozent unter der Aus- und Weiterbildungsleistung nach Artikel 37 Absatz 1 liegt.
 
-Art. 53 *
+Art. 53 * …
 
-…
+25
+
+812.112
 
 9 Schlussbestimmungen
-Art. 54
-Änderung eines Erlasses
+Art. 54 Änderung eines Erlasses
 1
-Die Verordnung vom 24. Oktober 2001 über die Sozialhilfe (Sozialhilfeverordnung, SHV)1) wird wie folgt geändert:
-Art. 55
-Änderung eines Erlasses
+Die Verordnung vom 24. Oktober 2001 über die Sozialhilfe (Sozialhilfeverordnung, SHV)7) wird wie folgt geändert:
+Art. 55 Änderung eines Erlasses
 1
-Die Einführungsverordnung zur Änderung vom 21. Dezember 2007 des Bundesgesetzes über die Krankenversicherung (EV KVG) 2) wird wie folgt geändert:
-1)
-2)
+Die Einführungsverordnung zur Änderung vom 21. Dezember 2007 des Bundesgesetzes über die Krankenversicherung (EV KVG)8) wird wie folgt geändert:
+Art. 56 Aufhebung eines Erlasses
+1
+Die Spitalversorgungsverordnung vom 30. November 2005 (SpVV) (BSG
+812.112) wird aufgehoben.
+Art. 57 Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+
+T1 Übergangsbestimmungen der Änderung vom 23.11.2022 *
+Art. T1-1 *
+Weiterbildungsquotient für alle Versorgungsbereiche
+1
+Abweichend von Artikel 31 Absatz 1 teilt das Gesundheitsamt dem Leistungserbringer für die Rechnungsjahre 2023 und 2024 zwei Monate vor Beginn des
+Rechnungsjahres 2023 bzw. 2024 die zu erbringende Weiterbildungsleistung in
+Form des Weiterbildungsquotienten mit, der für alle Versorgungsbereiche gilt.
+Art. T1-2 *
+Reduktion der Ausgleichszahlung bei ärztlicher Weiterbildung
+1
+Abweichend von Artikel 31d Absatz 1 hat der Leistungserbringer eine Ausgleichszahlung zu leisten, wenn die erbrachte Weiterbildungsleistung nach Artikel 31a
+a
+b
+
+für das Rechnungsjahr 2023 mehr als 30 Prozent unter der Weiterbildungsleistung liegt, die er nach Artikel 31b zu erbringen gehabt hat,
+für das Rechnungsjahr 2024 mehr als 20 Prozent unter der Weiterbildungsleistung liegt, die er nach Artikel 31b zu erbringen gehabt hat.
+
+Art. T1-3 *
+Geburtshaus
+1
+Die Voraussetzungen nach Artikel 44 Absatz 2 sind spätestens ab dem 1. Juni 2023 zu erfüllen.
+7)
+8)
 
 BSG 860.111
 BSG 842.111.2
 
-23
-
 812.112
 
-Art. 56
-Aufhebung eines Erlasses
-1
-Die Spitalversorgungsverordnung vom 30. November 2005 (SpVV) (BSG
-812.112) wird aufgehoben.
-Art. 57
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+26
+
+2
+
+Solange ein Geburtshaus die Voraussetzungen nach Artikel 44 Absatz 2 noch
+nicht vollständig erfüllt, hat es eine Vereinbarung mit einem Listenspital nachzuweisen, welche die unverzügliche Aufnahme von Notfällen gewährleistet.
 
 Bern, 23. Oktober 2013
 
@@ -1130,9 +1238,9 @@ Im Namen des Regierungsrates
 Der Präsident: Neuhaus
 Der Staatsschreiber: Auer
 
-812.112
+27
 
-24
+812.112
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1351,9 +1459,9 @@ BAG-Fundstelle
 16-070
 16-070
 
-25
-
 812.112
+
+28
 
 Beschluss
 26.10.2016
@@ -1589,7 +1697,7 @@ BAG-Fundstelle
 20-126
 20-126
 
-812.112
+29
 Beschluss
 18.11.2020
 18.11.2020
@@ -1637,7 +1745,7 @@ Beschluss
 18.11.2020
 18.11.2020
 
-26
+812.112
 Inkrafttreten
 01.01.2021
 01.01.2021
@@ -1826,7 +1934,7 @@ BAG-Fundstelle
 20-126
 20-126
 
-27
+812.112
 Beschluss
 30.06.2021
 30.06.2021
@@ -1874,7 +1982,7 @@ Beschluss
 17.11.2021
 17.11.2021
 
-812.112
+30
 Inkrafttreten
 01.08.2021
 01.08.2021
@@ -2063,7 +2171,7 @@ BAG-Fundstelle
 21-107
 21-107
 
-812.112
+31
 Beschluss
 17.11.2021
 17.11.2021
@@ -2111,7 +2219,7 @@ Beschluss
 17.11.2021
 17.11.2021
 
-28
+812.112
 Inkrafttreten
 01.01.2022
 01.01.2022
@@ -2300,7 +2408,7 @@ BAG-Fundstelle
 21-107
 21-107
 
-29
+812.112
 Beschluss
 17.11.2021
 17.11.2021
@@ -2320,8 +2428,28 @@ Beschluss
 17.11.2021
 02.02.2022
 02.02.2022
+16.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 
-812.112
+32
 Inkrafttreten
 01.01.2022
 01.01.2022
@@ -2341,6 +2469,26 @@ Inkrafttreten
 01.01.2022
 01.03.2022
 01.03.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Art. 35 Abs. 3
@@ -2361,6 +2509,26 @@ Anhang 5
 Anhang 6
 Art. 1 Abs. 1
 Art. 1 Abs. 1a
+Art. 11 Abs. 1
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31 Abs. 2, a
+Art. 31 Abs. 2, b
+Art. 31 Abs. 2, c
+Art. 31 Abs. 3
+Art. 31a
+Art. 31b
+Art. 31c
+Art. 31d
+Art. 31e
+Art. 44
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
 
 Änderung
 geändert
@@ -2381,6 +2549,26 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-107
@@ -2401,10 +2589,30 @@ BAG-Fundstelle
 21-107
 22-010
 22-010
+22-099
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+
+33
 
 812.112
-
-30
 
 Änderungstabelle - nach Artikel
 Element
@@ -2427,6 +2635,7 @@ Titel 1.4
 Art. 7
 Art. 7 Abs. 2
 Art. 9 Abs. 1
+Art. 11 Abs. 1
 Titel 3.1a
 Art. 11a
 Art. 11b
@@ -2449,7 +2658,6 @@ Art. 15 Abs. 9
 Art. 15a
 Art. 15a
 Art. 15a Abs. 1
-Art. 15a Abs. 1, a
 
 Beschluss
 23.10.2013
@@ -2471,6 +2679,7 @@ Beschluss
 17.11.2021
 18.11.2020
 18.11.2020
+16.11.2022
 16.09.2015
 16.09.2015
 16.09.2015
@@ -2491,7 +2700,6 @@ Beschluss
 26.10.2016
 26.10.2016
 16.09.2015
-18.11.2020
 18.11.2020
 18.11.2020
 
@@ -2515,6 +2723,7 @@ Inkrafttreten
 01.01.2022
 01.01.2021
 01.01.2021
+01.01.2023
 01.12.2015
 01.12.2015
 01.12.2015
@@ -2535,7 +2744,6 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.12.2015
-01.01.2021
 01.01.2021
 01.01.2021
 
@@ -2559,6 +2767,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2581,7 +2790,6 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 13-91
@@ -2603,6 +2811,7 @@ BAG-Fundstelle
 21-107
 20-126
 20-126
+22-099
 15-69
 15-69
 15-69
@@ -2623,12 +2832,12 @@ BAG-Fundstelle
 16-070
 16-070
 15-69
-20-126
 20-126
 20-126
 
-31
+812.112
 Element
+Art. 15a Abs. 1, a
 Art. 15a Abs. 1, a
 Art. 15a Abs. 1, b
 Art. 15a Abs. 1, b
@@ -2673,14 +2882,14 @@ Art. 18a Abs. 1
 Art. 18a Abs. 1, a
 Art. 18a Abs. 1, b
 Art. 18a Abs. 1, c
-Art. 18a Abs. 2
 
-812.112
+34
 Beschluss
-30.06.2021
 18.11.2020
 30.06.2021
 18.11.2020
+30.06.2021
+18.11.2020
 18.11.2020
 18.11.2020
 18.11.2020
@@ -2716,7 +2925,6 @@ Beschluss
 16.09.2015
 16.09.2015
 16.09.2015
-17.11.2021
 17.11.2021
 17.11.2021
 17.11.2021
@@ -2724,10 +2932,11 @@ Beschluss
 17.11.2021
 
 Inkrafttreten
-01.08.2021
 01.01.2021
 01.08.2021
 01.01.2021
+01.08.2021
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2763,7 +2972,6 @@ Inkrafttreten
 01.12.2015
 01.12.2015
 01.12.2015
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2771,6 +2979,7 @@ Inkrafttreten
 01.01.2022
 
 Änderung
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2815,13 +3024,13 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 
 BAG-Fundstelle
-21-057
 20-126
 21-057
 20-126
+21-057
+20-126
 20-126
 20-126
 20-126
@@ -2857,15 +3066,15 @@ BAG-Fundstelle
 15-69
 15-69
 15-69
-21-107
 21-107
 21-107
 21-107
 21-107
 21-107
 
-812.112
+35
 Element
+Art. 18a Abs. 2
 Art. 18a Abs. 3
 Art. 18a Abs. 4
 Art. 18a Abs. 4
@@ -2910,10 +3119,10 @@ Art. 20e
 Art. 20e
 Art. 20f
 Art. 20f
-Art. 20g
 
-32
+812.112
 Beschluss
+17.11.2021
 17.11.2021
 18.11.2020
 17.11.2021
@@ -2958,9 +3167,9 @@ Beschluss
 17.11.2021
 09.11.2016
 17.11.2021
-09.11.2016
 
 Inkrafttreten
+01.01.2022
 01.01.2022
 01.01.2021
 01.01.2022
@@ -3005,10 +3214,10 @@ Inkrafttreten
 01.01.2022
 01.01.2017
 01.01.2022
-01.01.2017
 
 Änderung
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -3052,9 +3261,9 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
 
 BAG-Fundstelle
+21-107
 21-107
 20-126
 21-107
@@ -3099,10 +3308,10 @@ BAG-Fundstelle
 21-107
 16-077
 21-107
-16-077
 
-33
+812.112
 Element
+Art. 20g
 Art. 20g
 Titel 3.6.3
 Titel 3.6.3
@@ -3139,18 +3348,18 @@ Art. 28
 Art. 28 Abs. 1
 Art. 29
 Art. 30
+Art. 31
 Art. 31 Abs. 1
 Art. 31 Abs. 1
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31 Abs. 2, a
 Art. 31 Abs. 2, b
-Titel 5.2
-Art. 32
-Art. 32 Abs. 1
-Art. 33 Abs. 3
-Art. 34 Abs. 2
-Art. 35 Abs. 3
+Art. 31 Abs. 2, b
 
-812.112
+36
 Beschluss
+09.11.2016
 17.11.2021
 09.11.2016
 17.11.2021
@@ -3187,17 +3396,17 @@ Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
+23.11.2022
 16.09.2015
 18.11.2020
+23.11.2022
+23.11.2022
+23.11.2022
 16.09.2015
-17.11.2021
-17.11.2021
-17.11.2021
-17.11.2021
-17.11.2021
-17.11.2021
+23.11.2022
 
 Inkrafttreten
+01.01.2017
 01.01.2022
 01.01.2017
 01.01.2022
@@ -3234,22 +3443,22 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2023
 01.12.2015
 01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
 01.12.2015
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
+01.01.2023
 
 Änderung
-aufgehoben
 eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
+aufgehoben
 geändert
 eingefügt
 Titel geändert
@@ -3281,17 +3490,17 @@ Titel geändert
 geändert
 Titel geändert
 Titel geändert
-geändert
-geändert
-geändert
-geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
 
 BAG-Fundstelle
+16-077
 21-107
 16-077
 21-107
@@ -3328,21 +3537,30 @@ BAG-Fundstelle
 16-077
 16-077
 16-077
+22-105
 15-69
 20-126
+22-105
+22-105
+22-105
 15-69
-21-107
-21-107
-21-107
-21-107
-21-107
-21-107
+22-105
 
-812.112
-
-34
-
+37
 Element
+Art. 31 Abs. 2, c
+Art. 31 Abs. 3
+Art. 31a
+Art. 31b
+Art. 31c
+Art. 31d
+Art. 31e
+Titel 5.2
+Art. 32
+Art. 32 Abs. 1
+Art. 33 Abs. 3
+Art. 34 Abs. 2
+Art. 35 Abs. 3
 Art. 36 Abs. 1
 Art. 39
 Art. 39 Abs. 1
@@ -3369,9 +3587,207 @@ Titel 6.1
 Art. 41
 Art. 41a
 Art. 42 Abs. 2, a
+Art. 44
+Art. 44 Abs. 1
+Art. 44 Abs. 2
 Titel 7
 Art. 48 Abs. 1
 Art. 48 Abs. 1
+
+812.112
+Beschluss
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
+30.06.2021
+17.11.2021
+18.11.2020
+30.06.2021
+17.11.2021
+30.06.2021
+30.06.2021
+18.11.2020
+30.06.2021
+16.09.2015
+16.09.2015
+30.06.2021
+18.11.2020
+16.09.2015
+16.09.2015
+30.06.2021
+30.06.2021
+16.09.2015
+16.09.2015
+30.06.2021
+30.06.2021
+30.06.2021
+17.11.2021
+17.11.2021
+17.11.2021
+18.11.2020
+23.11.2022
+23.11.2022
+23.11.2022
+17.11.2021
+18.11.2020
+17.11.2021
+
+Inkrafttreten
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2021
+01.01.2022
+01.01.2021
+01.08.2021
+01.01.2022
+01.08.2021
+01.08.2021
+01.01.2021
+01.08.2021
+01.12.2015
+01.12.2015
+01.08.2021
+01.01.2021
+01.12.2015
+01.12.2015
+01.08.2021
+01.08.2021
+01.12.2015
+01.12.2015
+01.08.2021
+01.08.2021
+01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2022
+01.01.2021
+01.01.2022
+
+Änderung
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+22-105
+21-107
+21-107
+21-107
+21-107
+21-107
+21-107
+21-057
+21-107
+20-126
+21-057
+21-107
+21-057
+21-057
+20-126
+21-057
+15-69
+15-69
+21-057
+20-126
+15-69
+15-69
+21-057
+21-057
+15-69
+15-69
+21-057
+21-057
+21-057
+21-107
+21-107
+21-107
+20-126
+22-105
+22-105
+22-105
+21-107
+20-126
+21-107
+
+812.112
+
+38
+
+Element
 Art. 48 Abs. 2
 Art. 48 Abs. 2
 Art. 48 Abs. 3
@@ -3381,41 +3797,16 @@ Art. 48 Abs. 4
 Art. 49
 Art. 50a
 Art. 53
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
 Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
 
 Beschluss
-30.06.2021
-17.11.2021
-18.11.2020
-30.06.2021
-17.11.2021
-30.06.2021
-30.06.2021
-18.11.2020
-30.06.2021
-16.09.2015
-16.09.2015
-30.06.2021
-18.11.2020
-16.09.2015
-16.09.2015
-30.06.2021
-30.06.2021
-16.09.2015
-16.09.2015
-30.06.2021
-30.06.2021
-30.06.2021
-17.11.2021
-17.11.2021
-17.11.2021
-18.11.2020
-17.11.2021
-18.11.2020
-17.11.2021
 18.11.2020
 17.11.2021
 30.06.2021
@@ -3425,41 +3816,16 @@ Beschluss
 26.10.2016
 09.11.2016
 26.10.2016
+23.11.2022
+23.11.2022
+23.11.2022
+23.11.2022
 16.09.2015
 09.11.2016
 17.11.2021
 16.09.2015
 
 Inkrafttreten
-01.08.2021
-01.01.2022
-01.01.2021
-01.08.2021
-01.01.2022
-01.08.2021
-01.08.2021
-01.01.2021
-01.08.2021
-01.12.2015
-01.12.2015
-01.08.2021
-01.01.2021
-01.12.2015
-01.12.2015
-01.08.2021
-01.08.2021
-01.12.2015
-01.12.2015
-01.08.2021
-01.08.2021
-01.08.2021
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2021
-01.01.2022
-01.01.2021
-01.01.2022
 01.01.2021
 01.01.2022
 01.08.2021
@@ -3469,6 +3835,10 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.12.2015
 01.01.2017
 01.01.2022
@@ -3476,117 +3846,14 @@ Inkrafttreten
 
 Anhang 2
 Anhang 2
-
-09.11.2016
-17.11.2021
-
-01.01.2017
-01.01.2022
-
-Änderung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-Name und Inhalt
-geändert
-Inhalt geändert
-aufgehoben
-
-BAG-Fundstelle
-21-057
-21-107
-20-126
-21-057
-21-107
-21-057
-21-057
-20-126
-21-057
-15-69
-15-69
-21-057
-20-126
-15-69
-15-69
-21-057
-21-057
-15-69
-15-69
-21-057
-21-057
-21-057
-21-107
-21-107
-21-107
-20-126
-21-107
-20-126
-21-107
-20-126
-21-107
-21-057
-20-126
-21-057
-21-107
-16-070
-16-077
-16-070
-15-69
-16-077
-21-107
-15-69
-16-077
-21-107
-
-35
-
-812.112
-
-Element
 Anhang 3
 
-Beschluss
+09.11.2016
+17.11.2021
 16.09.2015
 
-Inkrafttreten
+01.01.2017
+01.01.2022
 01.12.2015
 
 Anhang 3
@@ -3641,6 +3908,26 @@ Anhang 6
 01.01.2022
 
 Änderung
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+Name und Inhalt
+geändert
+Inhalt geändert
+aufgehoben
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -3661,6 +3948,25 @@ Inhalt geändert
 aufgehoben
 
 BAG-Fundstelle
+20-126
+21-107
+21-057
+20-126
+21-057
+21-107
+16-070
+16-077
+16-070
+22-105
+22-105
+22-105
+22-105
+15-69
+16-077
+21-107
+15-69
+16-077
+21-107
 15-69
 16-077
 21-107
