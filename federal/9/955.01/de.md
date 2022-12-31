@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/791"
 title: "Verordnung vom 11. November 2015 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereiverordnung, GwV)"
 short: "GwV"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2015-791-20210801-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-791-20230101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Bekämpfung der Geldwäscherei <br>und der Terrorismusf
 
 (Geldwäschereiverordnung, GwV)
 
-vom 11. November 2015 (Stand am 1. August 2021)
+vom 11. November 2015 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -30,9 +30,10 @@ verordnet:
 
 Diese Verordnung regelt:
 
-- a. die Anforderungen an die berufsmässige Ausübung der Tätigkeit als Finanzintermediär;
+- a.[^2] die Anforderungen an die berufsmässige Ausübung der Tätigkeit als Finanzintermediär nach Artikel 2 Absatz 3 GwG;
+- a<sup>bis</sup>.[^3] die Pflichten bei Geldwäschereiverdacht (Art. 9–11 GwG), welche die Finanzintermediäre nach Artikel 2 Absätze 2 und 3 erfüllen müssen;
 - b. die Sorgfalts- und Meldepflichten, die Händlerinnen und Händler nach den Artikeln 8*a* und 9 Absatz 1<sup>bis</sup> GwG erfüllen müssen;
-- c.[^2] die Aufsicht über Finanzintermediäre nach Artikel 2 Absatz 3 GwG durch anerkannte Selbstregulierungsorganisationen.
+- c.[^4] die Aufsicht über Finanzintermediäre nach Artikel 2 Absatz 3 GwG durch anerkannte Selbstregulierungsorganisationen.
 
 ###### Art. 2 Geltungsbereich
 
@@ -40,7 +41,7 @@ Diese Verordnung regelt:
 
 Diese Verordnung gilt für:
 
-- a. Finanzintermediäre nach Artikel 2 Absatz 3 GwG, die in der Schweiz oder von der Schweiz aus tätig sind;
+- a.[^5] Finanzintermediäre nach Artikel 2 Absätze 2 und 3 GwG, die in der Schweiz oder von der Schweiz aus tätig sind;
 - b. Händlerinnen und Händler nach Artikel 2 Absatz 1 Buchstabe b GwG, die in der Schweiz oder von der Schweiz aus tätig sind.
 
 <sup>2</sup>
@@ -90,7 +91,7 @@ Eine Dienstleistung für den Zahlungsverkehr nach Artikel 2 Absatz 3 Buchstabe b
 - a. im Auftrag seiner Vertragspartei liquide Finanzwerte an eine Drittperson überweist und dabei diese Werte physisch in Besitz nimmt, sie sich auf einem eigenen Konto gutschreiben lässt oder die Überweisung der Werte im Namen und Auftrag der Vertragspartei anordnet;
 - b. hilft, virtuelle Währungen an eine Drittperson zu übertragen, sofern er mit der Vertragspartei eine dauernde Geschäftsbeziehung unterhält oder sofern er für die Vertragspartei Verfügungsmacht über virtuelle Währungen ausübt, und er die Dienstleistung nicht ausschliesslich gegenüber angemessen beaufsichtigten Finanzintermediären erbringt;
 - c. nicht in Bargeld bestehende Zahlungsmittel ausgibt oder verwaltet und seine Vertragspartei damit an Dritte Zahlungen leistet;
-- d. das Geld- oder Wertübertragungsgeschäft durchführt.[^3]
+- d. das Geld- oder Wertübertragungsgeschäft durchführt.[^6]
 
 <sup>1bis</sup>
 
@@ -98,13 +99,14 @@ Als nicht in Bargeld bestehende Zahlungsmittel gelten insbesondere:
 
 - a. Kreditkarten;
 - b. Reisechecks;
-- c. virtuelle Währungen, die tatsächlich oder nach der Absicht des Organisators oder Herausgebers als Zahlungsmittel für den Erwerb von Waren oder Dienstleistungen eingesetzt werden oder der Geld- und Wertübertragung dienen.[^4]
+- c. virtuelle Währungen, die tatsächlich oder nach der Absicht des Organisators oder Herausgebers als Zahlungsmittel für den Erwerb von Waren oder Dienstleistungen eingesetzt werden oder der Geld- und Wertübertragung dienen.[^7]
 
-<sup>2</sup> Als Geld- oder Wertübertragungsgeschäft gilt der Transfer von Vermögenswerten durch Entgegennahme von Bargeld, Edelmetallen, virtuellen Währungen, Schecks oder sonstigen Zahlungsmitteln und:
+<sup>2</sup>
 
-a. Auszahlung einer entsprechenden Summe in Bargeld, Edelmetallen oder virtuellen Währungen; oder
+Als Geld- oder Wertübertragungsgeschäft gilt der Transfer von Vermögenswerten durch Entgegennahme von Bargeld, Edelmetallen, virtuellen Währungen, Schecks oder sonstigen Zahlungsmitteln und:
 
-b. bargeldlose Übertragung oder Überweisung über ein Zahlungs- oder Abrechnungssystem.
+- a. Auszahlung einer entsprechenden Summe in Bargeld, Edelmetallen oder virtuellen Währungen; oder
+- b. bargeldlose Übertragung oder Überweisung über ein Zahlungs- oder Abrechnungssystem.
 
 ###### Art. 5 Handelstätigkeit
 
@@ -118,7 +120,7 @@ Als Handelstätigkeit im Sinne von Artikel 2 Absatz 3 Buchstabe c GwG gilt:
 - d. der ausserbörsliche Handel mit Rohwaren auf fremde Rechnung, sofern die Rohwaren einen derart hohen Standardisierungsgrad aufweisen, dass sie jederzeit liquidiert werden können;
 - e. der Handel auf eigene Rechnung mit Bankedelmetallen.
 
-<sup>2</sup> Der Handel mit Effekten gilt nur als Handelstätigkeit, wenn es dafür nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^5] (FINIG) eine Bewilligung braucht.[^6]
+<sup>2</sup> Der Handel mit Effekten gilt nur als Handelstätigkeit, wenn es dafür nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^8] (FINIG) eine Bewilligung braucht.[^9]
 
 <sup>3</sup> Der akzessorische Geldwechsel gilt nicht als Handelstätigkeit.
 
@@ -126,7 +128,7 @@ Als Handelstätigkeit im Sinne von Artikel 2 Absatz 3 Buchstabe c GwG gilt:
 
 <sup>1</sup>
 
-Als Tätigkeiten im Sinne von Artikel 2 Absatz 3 Buchstaben f und g GwG gelten folgende Tätigkeiten, sofern sie auf fremde Rechnung ausgeübt werden:[^7]
+Als Tätigkeiten im Sinne von Artikel 2 Absatz 3 Buchstaben f und g GwG gelten folgende Tätigkeiten, sofern sie auf fremde Rechnung ausgeübt werden:[^10]
 
 - a. die Verwaltung von Effekten und Finanzinstrumenten;
 - b. die Ausführung von Anlageaufträgen;
@@ -135,11 +137,12 @@ Als Tätigkeiten im Sinne von Artikel 2 Absatz 3 Buchstaben f und g GwG gelten f
 
 <sup>2</sup> Als Sitzgesellschaften im Sinne dieser Verordnung gelten juristische Personen, Gesellschaften, Anstalten, Stiftungen, Trusts, Treuhandunternehmungen und ähnliche Verbindungen, die kein Handels-, Fabrikations- oder anderes nach kaufmännischer Art geführtes Gewerbe betreiben.
 
-<sup>3</sup> Nicht als Sitzgesellschaften gelten Gesellschaften, die:
+<sup>3</sup>
 
-a. die Wahrung der Interessen ihrer Mitglieder oder ihrer Begünstigten in gemeinsamer Selbsthilfe bezwecken oder politische, religiöse, wissenschaftliche, künstlerische, gemeinnützige, gesellige oder ähnliche Zwecke verfolgen;
+Nicht als Sitzgesellschaften gelten Gesellschaften, die:
 
-b. eine oder mehrere operativ tätige Gesellschaften mehrheitlich halten und deren Zweck nicht hauptsächlich in der Verwaltung von Vermögen Dritter besteht (Holdinggesellschaften).
+- a. die Wahrung der Interessen ihrer Mitglieder oder ihrer Begünstigten in gemeinsamer Selbsthilfe bezwecken oder politische, religiöse, wissenschaftliche, künstlerische, gemeinnützige, gesellige oder ähnliche Zwecke verfolgen;
+- b. eine oder mehrere operativ tätige Gesellschaften mehrheitlich halten und deren Zweck nicht hauptsächlich in der Verwaltung von Vermögen Dritter besteht (Holdinggesellschaften).
 
 ## 2. Abschnitt: Berufsmässigkeit
 
@@ -168,7 +171,7 @@ Als nahestehende Personen gelten:
 - b. Verwandte bis zum dritten Grad der Seitenlinie;
 - c. Ehegatten und eingetragene Partnerinnen und Partner;
 - d. Miterbinnen und -erben bis zum Abschluss der Erbteilung;
-- e. Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches[^8];
+- e. Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer nach Artikel 488 des Zivilgesetzbuches[^11];
 - f. Personen, die mit einem Finanzintermediär in einer auf Dauer angelegten Lebensgemeinschaft leben.
 
 ###### Art. 8 Kreditgeschäft
@@ -192,24 +195,55 @@ Das Geld- oder Wertübertragungsgeschäft gilt immer als berufsmässig, es sei d
 
 Für die Handelstätigkeit wird zur Beurteilung des Kriteriums nach Artikel 7 Absatz 1 Buchstabe a statt auf den Bruttoerlös auf den Bruttogewinn abgestellt.
 
-###### Art. 11 Wechsel zur berufsmässigen Tätigkeit
+###### Art. 11[^12] Wechsel zur berufsmässigen Tätigkeit
 
 <sup>1</sup>
 
-Wer von einer nichtberufsmässigen zu einer berufsmässigen Tätigkeit als Finanzintermediär wechselt, muss:
+Wer von einer nichtberufsmässigen Tätigkeit als Finanzintermediär zu einer berufsmässigen Tätigkeit als Finanzintermediär nach Artikel 2 Absatz 3 wechselt, muss:
 
 - a. unverzüglich die Pflichten nach den Artikeln 3–11 GwG einhalten; und
-- b. innerhalb von zwei Monaten nach dem Wechsel bei einer SRO ein Gesuch um Anschluss oder bei der Eidgenössischen Finanzmarktaufsicht (FINMA) ein Gesuch um Bewilligung für die berufsmässige Ausübung der Tätigkeit einreichen.
+- b. innerhalb von zwei Monaten nach dem Wechsel bei einer SRO ein Gesuch um Anschluss einreichen.
 
-<sup>2</sup> Bis zum Anschluss an eine SRO oder bis zur Erteilung einer Bewilligung durch die FINMA ist es diesen Finanzintermediären untersagt, als Finanzintermediär Handlungen vorzunehmen, die weiter gehen als diejenigen, die zwingend zur Erhaltung der Vermögenswerte erforderlich sind.
+<sup>2</sup> Bis zum Anschluss an eine SRO ist es einem solchen Finanzintermediär untersagt, als Finanzintermediär Handlungen vorzunehmen, die weiter gehen als diejenigen, die zwingend zur Erhaltung der Vermögenswerte erforderlich sind.
 
 ###### Art. 12 Austritt und Ausschluss aus einer SRO
 
-<sup>1</sup> Tritt ein Finanzintermediär, der weiterhin berufsmässig als Finanzintermediär tätig sein will, aus einer SRO aus oder wird er aus einer solchen ausgeschlossen, so muss er innerhalb von zwei Monaten nach dem Austritt oder nach dem rechtskräftigen Ausschlussentscheid bei einer anderen SRO ein Gesuch um Anschluss oder bei der FINMA ein Gesuch um Bewilligung für die berufsmässige Ausübung der Tätigkeit einreichen.
+<sup>1</sup> Tritt ein Finanzintermediär, der weiterhin berufsmässig als Finanzintermediär tätig sein will, aus einer SRO aus oder wird er aus einer solchen ausgeschlossen, so muss er innerhalb von zwei Monaten nach dem Austritt oder nach dem rechtskräftigen Ausschlussentscheid bei einer anderen SRO ein Gesuch um Anschluss einreichen.[^13]
 
 <sup>2</sup> Er darf seine Tätigkeit bis zum Erhalt des Entscheids über das Gesuch nur im Rahmen der bestehenden Geschäftsbeziehungen weiterhin ausüben.
 
-<sup>3</sup> Hat er innert der Zwei-Monatsfrist weder bei einer SRO noch bei der FINMA ein Gesuch eingereicht oder wird ihm der Anschluss oder die Bewilligung verweigert, so ist es ihm untersagt, weiterhin als Finanzintermediär tätig zu sein.
+<sup>3</sup> Hat er innert der vorgeschriebenen Frist kein Gesuch bei einer SRO eingereicht oder wird ihm der Anschluss verweigert, so ist es ihm untersagt, weiterhin als Finanzintermediär tätig zu sein.[^14]
+
+## 3. Abschnitt:[^15] Pflichten bei Geldwäschereiverdacht
+
+###### Art. 12a Verbot des Abbruchs der Geschäftsbeziehung
+
+<sup>1</sup> Ein Finanzintermediär darf eine Geschäftsbeziehung nicht von sich aus abbrechen, wenn die Voraussetzungen für eine Meldung nach Artikel 9 GwG erfüllt sind oder wenn er das Melderecht nach Artikel 305<sup>ter</sup> Absatz 2 des Strafgesetzbuches[^16] (StGB) in Anspruch nimmt.
+
+<sup>2</sup>
+
+Wenn konkrete Anzeichen bestehen, dass behördliche Sicherstellungsmassnahmen unmittelbar bevorstehen, ist dem Finanzintermediär untersagt:
+
+- a. eine Geschäftsbeziehung abzubrechen, für welche er entscheidet, das Melderecht nach Artikel 305<sup>ter</sup> Absatz 2 StGB nicht in Anspruch zu nehmen, obwohl die Voraussetzungen erfüllt sind;
+- b. den Rückzug bedeutender Vermögenswerte zu gestatten.
+
+###### Art. 12b Abbruch der Geschäftsbeziehung
+
+<sup>1</sup>
+
+Ausser in dem in Artikel 9*b*Absatz 1 GwG vorgesehenen Fall kann der Finanzintermediär die Geschäftsbeziehung abbrechen, wenn:
+
+- a. die Meldestelle für Geldwäscherei (Meldestelle) ihm nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe a GwG oder Artikel 305<sup>ter</sup> Absatz 2 StGB[^17] innert 40 Arbeitstagen mitteilt, dass sie die gemeldeten Informationen einer Strafverfolgungsbehörde übermittelt, und er nach dieser Mitteilung innert fünf Arbeitstagen keine Verfügung der Strafverfolgungsbehörde erhält;
+- b. er nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe c GwG nicht innert fünf Arbeitstagen eine Verfügung von der Strafverfolgungsbehörde erhält;
+- c. er nach einer Sperre, die durch die Strafverfolgungsbehörde gestützt auf eine Meldung nach Artikel 9 Absatz 1 GwG oder Artikel 305<sup>ter</sup> Absatz 2 StGB angeordnet wurde, über deren Aufhebung informiert wird, es sei denn, eine Strafverfolgungsbehörde teilt ihm etwas anderes mit.
+
+<sup>2</sup> Bricht der Finanzintermediär eine Geschäftsbeziehung ab, für welche er entscheidet, das Melderecht nach Artikel 305<sup>ter</sup> Absatz 2 StGB nicht in Anspruch zu nehmen, obwohl die Voraussetzungen erfüllt sind, so darf er den Rückzug bedeutender Vermögenswerte nur in einer Form gestatten, die es den Strafverfolgungsbehörden erlaubt, deren Spur weiterzuverfolgen.
+
+<sup>3</sup> In den Fällen nach Absatz 1 müssen der Abbruch der Geschäftsbeziehung und das Datum des Abbruchs der Meldestelle nicht mitgeteilt werden.
+
+###### Art. 12c Information an einen Finanzintermediär
+
+Informiert ein Finanzintermediär einen anderen Finanzintermediär darüber, dass er eine Meldung nach Artikel 9 GwG oder Artikel 305<sup>ter</sup> Absatz 2 StGB[^18] erstattet hat, so hält er diese Tatsache in geeigneter Form fest.
 
 # 3. Kapitel: Händlerinnen und Händler
 
@@ -227,7 +261,7 @@ Als Händlerinnen und Händler nach Artikel 2 Absatz 1 Buchstabe b GwG gelten au
 
 ###### Art. 15 Güter
 
-Als Güter gelten bewegliche körperliche Sachen, die Gegenstand eines Fahrniskaufs nach Artikel 187 des Obligationenrechts[^9] sein können, oder Grundstücke, die Gegenstand eines Grundstückkaufs nach Artikel 216 des Obligationenrechts sein können.
+Als Güter gelten bewegliche körperliche Sachen, die Gegenstand eines Fahrniskaufs nach Artikel 187 des Obligationenrechts[^19] sein können, oder Grundstücke, die Gegenstand eines Grundstückkaufs nach Artikel 216 des Obligationenrechts sein können.
 
 ###### Art. 16 Beizug Dritter
 
@@ -277,7 +311,8 @@ Ist die Vertragspartei nicht die wirtschaftlich berechtigte Person, so verlangt 
   bei einem Erwerb auf Rechnung einer nichtkotierten, operativ tätigen juristischen Person oder Personengesellschaft:
   - 1. die natürlichen Personen, die über Stimmen oder Kapital im Umfang von mindestens 25 Prozent direkt oder indirekt, allein oder in gemeinsamer Absprache mit Dritten verfügen, oder
   - 2. die natürlichen Personen, die auf andere Weise die Kontrolle ausüben.
-  - [tab] <sup>3</sup> Können keine wirtschaftlich berechtigten Personen nach Absatz 2 Buchstabe b festgestellt werden, so ist die Identität des obersten Mitglieds des leitenden Organs festzustellen.
+
+<sup>3</sup> Können keine wirtschaftlich berechtigten Personen nach Absatz 2 Buchstabe b festgestellt werden, so ist die Identität des obersten Mitglieds des leitenden Organs festzustellen.
 
 <sup>4</sup>
 
@@ -316,7 +351,7 @@ Anhaltspunkte für Geldwäscherei liegen namentlich vor, wenn:
 
 <sup>2</sup> Die Meldung ist auch zu erstatten, wenn die Händlerin oder der Händler die strafbare Handlung, aus der die Barzahlungsmittel stammen, keinem bestimmten Straftatbestand zuordnen kann.
 
-<sup>3</sup> Die Übermittlung der Meldungen richtet sich nach Artikel 3*a* Absätze 1, 2 und 3 der Verordnung vom 25. August 2004[^10] über die Meldestelle für Geldwäscherei.[^11]
+<sup>3</sup> Die Übermittlung der Meldungen richtet sich nach Artikel 3*a* Absätze 1, 2 und 3 der Verordnung vom 25. August 2004[^20] über die Meldestelle für Geldwäscherei.[^21]
 
 ###### Art. 21 Dokumentation
 
@@ -340,9 +375,9 @@ In das Formular oder Dokument eingetragen werden:
 
 <sup>1</sup> Die Pflicht der Händlerin oder des Händlers nach Artikel 15 GwG, eine Revisionsstelle zu beauftragen, besteht unabhängig von der Pflicht, die Jahres- und gegebenenfalls die Konzernrechnung prüfen zu lassen.
 
-<sup>2</sup> Verfügt die Händlerin oder der Händler über keine Revisionsstelle, so beauftragt das oberste Leitungs- oder Verwaltungsorgan Revisorinnen oder Revisoren nach Artikel 5 oder ein Revisionsunternehmen nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^12] (RAG) mit der Prüfung.
+<sup>2</sup> Verfügt die Händlerin oder der Händler über keine Revisionsstelle, so beauftragt das oberste Leitungs- oder Verwaltungsorgan Revisorinnen oder Revisoren nach Artikel 5 oder ein Revisionsunternehmen nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^22] (RAG) mit der Prüfung.
 
-# 3a. Kapitel:[^13] Selbstregulierungsorganisationen
+# 3a. Kapitel:[^23] Selbstregulierungsorganisationen
 
 ###### Art. 22a Zulassung von Prüfgesellschaften
 
@@ -352,11 +387,11 @@ Eine Prüfgesellschaft ist ausreichend organisiert, wenn sie:
 
 - a. über mindestens zwei leitende Prüferinnen oder leitende Prüfer verfügt, die für den Bereich des GwG zugelassen sind;
 - b. spätestens drei Jahre nach Zulassungserteilung über mindestens zwei Prüfmandate im Bereich des GwG verfügt;
-- c. die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730*c* des Obligationenrechts (OR)[^14] unabhängig von ihrer Rechtsform einhält.
+- c. die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen nach Artikel 730*c* des Obligationenrechts (OR)[^24] unabhängig von ihrer Rechtsform einhält.
 
 <sup>2</sup>
 
-Nicht vereinbar mit der Zulassung als Prüfgesellschaft für Prüfungen nach Artikel 24*a* GwG ist die Ausübung einer Tätigkeit, für die es nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^15] eine Bewilligung braucht, durch folgende Personen:
+Nicht vereinbar mit der Zulassung als Prüfgesellschaft für Prüfungen nach Artikel 24*a* GwG ist die Ausübung einer Tätigkeit, für die es nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^25] eine Bewilligung braucht, durch folgende Personen:
 
 - a. Gesellschaften, die mit der Prüfgesellschaft unter einheitlicher Leitung stehen;
 - b. natürliche Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen an einer Gesellschaft nach Buchstabe a beteiligt sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
@@ -381,15 +416,15 @@ Eine leitende Prüferin oder ein leitender Prüfer verfügt nach der Zulassung w
 - a. 100 Prüfstunden im Bereich des GwG in den jeweils letzten vier Jahren;
 - b. vier Stunden Weiterbildung pro Jahr im Bereich des GwG.
 
-<sup>3</sup> Die für die Prüfung in einem Aufsichtsbereich nach Artikel 11*a*Absatz 1 Buchstaben a–c der Revisionsaufsichtsverordnung vom 22. August 2007[^16] oder nach Artikel 62 FINIG[^17] erteilte Zulassung ermächtigt auch zur Prüfung im Bereich des GwG.
+<sup>3</sup> Die für die Prüfung in einem Aufsichtsbereich nach Artikel 11*a*Absatz 1 Buchstaben a–c der Revisionsaufsichtsverordnung vom 22. August 2007[^26] oder nach Artikel 62 FINIG[^27] erteilte Zulassung ermächtigt auch zur Prüfung im Bereich des GwG.
 
 ###### Art. 22c Zulassung zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren im GwG-Bereich
 
 <sup>1</sup> Eine leitende Prüferin oder ein leitender Prüfer verfügt über die einschlägigen GwG-Kenntnisse, die entsprechende Praxis und die erforderliche Weiterbildung (Art. 18 Abs. 4 Bst. c GwG), wenn sie oder er die Voraussetzungen nach Artikel 22*b* erfüllt.
 
-<sup>2</sup> Eine zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren nach dem GwG zugelassene natürliche Person darf selbstständig prüfen, ohne als zugelassenes Einzelunternehmen im Handelsregister eingetragen zu sein und ohne als Revisorin oder Revisor nach Artikel 5 RAG[^18] zugelassen zu sein.
+<sup>2</sup> Eine zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren nach dem GwG zugelassene natürliche Person darf selbstständig prüfen, ohne als zugelassenes Einzelunternehmen im Handelsregister eingetragen zu sein und ohne als Revisorin oder Revisor nach Artikel 5 RAG[^28] zugelassen zu sein.
 
-<sup>3</sup> Eine zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren nach dem GwG zugelassene Person ist vom zu prüfenden Mitglied unabhängig, wenn sie die Vorgaben nach Artikel 11 RAG und Artikel 728 OR[^19] einhält.
+<sup>3</sup> Eine zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und Notaren nach dem GwG zugelassene Person ist vom zu prüfenden Mitglied unabhängig, wenn sie die Vorgaben nach Artikel 11 RAG und Artikel 728 OR[^29] einhält.
 
 ###### Art. 22d Weiterbildung
 
@@ -405,7 +440,7 @@ Weiterbildungen nach den Artikeln 22*b* und 22*c*, einschliesslich solcher unter
 
 <sup>3</sup> Selbststudium gilt nicht als Weiterbildung.
 
-# 4. Kapitel: Übergangs- und Schlussbestimmungen[^20]
+# 4. Kapitel: Übergangs- und Schlussbestimmungen[^30]
 
 ###### Art. 23 Aufhebung und Änderung bisherigen Rechts
 
@@ -415,7 +450,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 6. November 2019[^21]
+# Übergangsbestimmung zur Änderung vom 6. November 2019[^31]
 
 Schliesst sich ein Finanzintermediär, der bis zum Inkrafttreten des Gesetzes der FINMA direkt unterstellt ist, einer Selbstregulierungsorganisation nach Artikel 24 GwG an, so erstattet er der Selbstregulierungsorganisation einen Bericht über die Konformität seiner Geschäftstätigkeit mit den Vorschriften des GwG.
 
@@ -484,34 +519,44 @@ Anhang 2
 
 I
 
-Die Verordnung vom 18. November 2009[^22] über die berufsmässige Ausübung der Finanzintermediation wird aufgehoben.
+Die Verordnung vom 18. November 2009[^32] über die berufsmässige Ausübung der Finanzintermediation wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^23]
+…[^33]
 
 [^1]: SR 955.0
-[^2]: Eingefügt durch Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^3]: Fassung gemäss Ziff. I 8 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^4]: Eingefügt durch Ziff. I 8 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^5]: SR 954.1
-[^6]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^7]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^8]: SR 210
-[^9]: SR 220
-[^10]: SR 955.23
-[^11]: Fassung gemäss Ziff. III der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^12]: SR 221.302
-[^13]: Eingefügt durch Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^14]: SR 220
-[^15]: SR 956.1
-[^16]: SR 221.302.3
-[^17]: SR 954.1
-[^18]: SR 221.302
+[^2]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^3]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^4]: Eingefügt durch Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^5]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^6]: Fassung gemäss Ziff. I 8 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^7]: Eingefügt durch Ziff. I 8 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^8]: SR 954.1
+[^9]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^10]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^11]: SR 210
+[^12]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^13]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^14]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^15]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^16]: SR 311.0
+[^17]: SR 311.0
+[^18]: SR 311.0
 [^19]: SR 220
-[^20]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^21]: AS 2019 4633
-[^22]: [AS 2009 6403]
-[^23]: Die Änderungen können unter AS 2015 4819 konsultiert werden.
+[^20]: SR 955.23
+[^21]: Fassung gemäss Ziff. III der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^22]: SR 221.302
+[^23]: Eingefügt durch Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^24]: SR 220
+[^25]: SR 956.1
+[^26]: SR 221.302.3
+[^27]: SR 954.1
+[^28]: SR 221.302
+[^29]: SR 220
+[^30]: Fassung gemäss Anhang 1 Ziff. II 12 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^31]: AS 2019 4633
+[^32]: [AS 2009 6403]
+[^33]: Die Änderungen können unter AS 2015 4819 konsultiert werden.
