@@ -3,123 +3,298 @@ jurisdiction: "AG"
 number: "957.111"
 title: "Verordnung zur Bundesgesetzgebung über das Messwesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/957.111/versions/1916/show_as_json"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/244070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1699"
-format: "lexwork"
+format: "pdf"
 ---
 
 957.111
 
-Verordnung<br>zur Bundesgesetzgebung über das Messwesen
-
-Vom 30.10.2013 (Stand 01.01.2014)
+Verordnung
+zur Bundesgesetzgebung über das Messwesen
+Vom 30. Oktober 2013 (Stand 1. Januar 2023)
 
 Der Regierungsrat des Kantons Aargau,
-
-gestützt auf die Art. 16 Abs. 1 und 17 des Bundesgesetzes über das Messwesen (Messgesetz, MessG) vom 17. Juni 2011[^1], Art. 34 Abs. 1 der Verordnung über die Mengenangabe im Offenverkauf und auf Fertigpackungen (Mengenangabeverordnung, MeAV) vom 5. September 2012[^2], Art. 4 Abs. 3 der Verordnung über die Zuständigkeiten im Messwesen (ZMessV) vom 7. Dezember 2012[^3] und § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4],
-
+gestützt auf die Art. 16 Abs. 1 und 17 des Bundesgesetzes über das Messwesen
+(Messgesetz, MessG) vom 17. Juni 2011 1), Art. 34 Abs. 1 der Verordnung über die
+Mengenangabe im Offenverkauf und auf Fertigpackungen (Mengenangabeverordnung, MeAV) vom 5. September 2012 2), Art. 4 Abs. 3 der Verordnung über die Zuständigkeiten im Messwesen (ZMessV) vom 7. Dezember 2012 3) und § 50 Abs. 2
+des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
+VRPG) vom 4. Dezember 2007 4),
 beschliesst:
+§ 1
+Zweck
+1
+Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Messwesen.
+§ 2
+Organisation
+1
+Das Departement Gesundheit und Soziales (DGS) teilt das Kantonsgebiet in Eichkreise ein.
+2
+Für jeden Eichkreis ist eine Fachstelle zuständig.
+3
+Das Amt für Verbraucherschutz (AVS) ernennt für jede Fachstelle eine Eichmeisterin oder einen Eichmeister und schliesst mit dieser oder diesem einen Leistungsvertrag ab.
 
-###### § 1 Zweck
+1)
+2)
+3)
+4)
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Messwesen.
+SR 941.20
+SR 941.204
+SR 941.206
+SAR 271.200
 
-###### § 2 Organisation
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>1</sup> Das Departement Gesundheit und Soziales (DGS) teilt das Kantonsgebiet in Eichkreise ein.
+1
 
-<sup>2</sup> Für jeden Eichkreis ist eine Fachstelle zuständig.
+957.111
+§ 3
+Zuständigkeiten
+1
+Vollzugsorgane sind Fachstellen unter der Leitung einer Eichmeisterin oder eines
+Eichmeisters.
+2
+Aufsichtsbehörde ist das AVS.
+3
+…*
+§ 4
+Aufgaben der Eichmeisterinnen und Eichmeister
+1
+Die Eichmeisterinnen und Eichmeister sorgen für den korrekten Vollzug der Bundesgesetzgebung über das Messwesen.
+2
+Sie erstatten dem AVS gemäss dessen Vorgaben einen jährlichen Bericht über das
+vergangene Kalenderjahr.
+3
+Das gemäss Art. 4 Abs. 3 der ZMessV zu führende Verzeichnis wird dem AVS unentgeltlich in elektronischer Form zur Verfügung gestellt.
+4
+Die Eichmeisterinnen und Eichmeister vertreten sich gegenseitig.
+5
+Sie haben dem AVS vor Aufnahme der Eichmeistertätigkeit den Nachweis über eine ausreichende Haftpflichtversicherung zu erbringen.
+§ 5
+Ausrüstung und Eichlokal
+1
+Der Kanton stellt die zur Durchführung der Eicharbeiten notwendige messtechnische Ausrüstung zur Verfügung.
+2
+Die Eichmeisterinnen und Eichmeister richten in ihrem Eichkreis auf eigene
+Kosten ein Eichlokal ein. Zudem tragen sie die übrigen Kosten für den Betrieb der
+Fachstelle.
+§ 6
+Gebühren und Auslagenersatz
+1
+Den Eichmeisterinnen und Eichmeistern steht der Ertrag der in der eidgenössischen
+Verordnung über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV) vom 23. November 2005 5) festgelegten Gebühren und Auslagen zu.
+2
+Die Auslagen richten sich nach den Ansätzen der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001 6).
+3
+Abweichend von Absatz 2 gelten die Ansätze gemäss Anhang 1. *
+§ 7
+Entschädigungen durch den Kanton
+1
+Die vom AVS angeordneten Aus- und Weiterbildungen werden vom Kanton finanziert. Die zudem vom Kanton getragenen Auslagen für Aus- und Weiterbildungen
+richten sich nach den Ansätzen der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen.
+5)
+6)
 
-<sup>3</sup> Das Amt für Verbraucherschutz (AVS) ernennt für jede Fachstelle eine Eichmeisterin oder einen Eichmeister und schliesst mit dieser oder diesem einen Leistungsvertrag ab.
+2
 
-###### § 3 Zuständigkeiten
+SR 941.298.1
+SAR 165.171
 
-<sup>1</sup> Vollzugsorgane sind Fachstellen unter der Leitung einer Eichmeisterin oder eines Eichmeisters.
+957.111
+2
 
-<sup>2</sup> Aufsichtsbehörde ist das AVS.
-
-<sup>3</sup> Für die Kontrolle der Einhaltung der Mengenangabeverordnung ist das AVS zuständig.
-
-###### § 4 Aufgaben der Eichmeisterinnen und Eichmeister
-
-<sup>1</sup> Die Eichmeisterinnen und Eichmeister sorgen für den korrekten Vollzug der Bundesgesetzgebung über das Messwesen.
-
-<sup>2</sup> Sie erstatten dem AVS gemäss dessen Vorgaben einen jährlichen Bericht über das vergangene Kalenderjahr.
-
-<sup>3</sup> Das gemäss Art. 4 Abs. 3 der ZMessV zu führende Verzeichnis wird dem AVS unentgeltlich in elektronischer Form zur Verfügung gestellt.
-
-<sup>4</sup> Die Eichmeisterinnen und Eichmeister vertreten sich gegenseitig.
-
-<sup>5</sup> Sie haben dem AVS vor Aufnahme der Eichmeistertätigkeit den Nachweis über eine ausreichende Haftpflichtversicherung zu erbringen.
-
-###### § 5 Ausrüstung und Eichlokal
-
-<sup>1</sup> Der Kanton stellt die zur Durchführung der Eicharbeiten notwendige messtechnische Ausrüstung zur Verfügung.
-
-<sup>2</sup> Die Eichmeisterinnen und Eichmeister richten in ihrem Eichkreis auf eigene Kosten ein Eichlokal ein. Zudem tragen sie die übrigen Kosten für den Betrieb der Fachstelle.
-
-###### § 6 Gebühren und Auslagenersatz
-
-<sup>1</sup> Den Eichmeisterinnen und Eichmeistern steht der Ertrag der in der eidgenössischen Verordnung über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV) vom 23. November 2005[^5] festgelegten Gebühren und Auslagen zu.
-
-<sup>2</sup> Die Auslagen richten sich nach den Ansätzen der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001[^6].
-
-###### § 7 Entschädigungen durch den Kanton
-
-<sup>1</sup> Die vom AVS angeordneten Aus- und Weiterbildungen werden vom Kanton finanziert. Die zudem vom Kanton getragenen Auslagen für Aus- und Weiterbildungen richten sich nach den Ansätzen der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen.
-
-<sup>2</sup> Für Prüfungen betreffend Nachschau und Marktüberwachung, für die keine Gebühren erhoben werden können, haben die Eichmeisterinnen und Eichmeister Anspruch auf eine jährliche pauschale Entschädigung des Kantons.
-
-<sup>3</sup> Die Einzelheiten dieser Entschädigung werden in den zwischen dem AVS und den Eichmeisterinnen und Eichmeistern getroffenen Leistungsverträgen geregelt.
-
-###### § 8 Strafverfahren
-
-<sup>1</sup> Eichmeisterinnen und Eichmeister melden Widerhandlungen gemäss den Artikeln 20–23 MessG dem AVS, das über das weitere Vorgehen entscheidet und allenfalls die Einreichung einer entsprechenden Strafanzeige vornimmt. Vorbehalten bleiben das Anzeigerecht gemäss Art. 301 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^7] sowie die Anzeigepflicht gemäss § 34 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^8].
-
-###### § 9 Rechtsschutz
-
-<sup>1</sup> Auf Antrag der Eichmeisterin oder des Eichmeisters erlässt das AVS eine Verfügung. Gegen diese kann innert zehn Tagen Einsprache geführt werden.
-
-<sup>2</sup> Der Entscheid des AVS kann mit Beschwerde beim DGS angefochten werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
-
-<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege.
-
-###### § 10 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+Für Prüfungen betreffend Nachschau und Marktüberwachung, für die keine Gebühren erhoben werden können, haben die Eichmeisterinnen und Eichmeister Anspruch
+auf eine jährliche pauschale Entschädigung des Kantons.
+2bis
+Für Prüfungen gemäss der Mengenangabeverordnung werden die Eichmeisterinnen und Eichmeister vom AVS nach Zeitaufwand entschädigt. Die Höhe der Entschädigung richtet sich nach den Vorgaben der EichGebV. *
+3
+Die Einzelheiten dieser Entschädigungen werden in den zwischen dem AVS und
+den Eichmeisterinnen und Eichmeistern getroffenen Leistungsverträgen geregelt. *
+§ 8
+Strafverfahren
+1
+Eichmeisterinnen und Eichmeister melden Widerhandlungen gemäss den Artikeln
+20–23 MessG dem AVS, das über das weitere Vorgehen entscheidet und allenfalls
+die Einreichung einer entsprechenden Strafanzeige vornimmt. Vorbehalten bleiben
+das Anzeigerecht gemäss Art. 301 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 7) sowie die Anzeigepflicht gemäss
+§ 34 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO)
+vom 16. März 2010 8).
+§ 9
+Rechtsschutz
+1
+Auf Antrag der Eichmeisterin oder des Eichmeisters erlässt das AVS eine Verfügung. Gegen diese kann innert zehn Tagen Einsprache geführt werden.
+2
+Der Entscheid des AVS kann mit Beschwerde beim DGS angefochten werden.
+Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
+3
+Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege.
+§ 10
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 Aarau, 30. Oktober 2013
 
 Regierungsrat Aargau
-
 Landammann
-
-Hürzeler
-
+HÜRZELER
 Staatsschreiber
+GRÜNENFELDER
 
-Grünenfelder
+7)
+8)
 
+SR 312.0
+SAR 251.200
+
+3
+
+957.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.10.2013
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+
+4
+
+Inkrafttreten
+01.01.2014
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+
+Element
+Erlass
+§ 3 Abs. 3
+§ 6 Abs. 3
+§ 7 Abs. 2bis
+§ 7 Abs. 3
+Anhang 01
+
+Änderung
+Erstfassung
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
 2013/7-20
+2022/18-14
+2022/18-14
+2022/18-14
+2022/18-14
+2022/18-14
 
-# Änderungstabelle - Nach Beschluss
+957.111
 
-| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
-|---|---|---|---|---|
-| 30.10.2013 | 01.01.2014 | Erlass | Erstfassung | 2013/7-20 |
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 3 Abs. 3
+§ 6 Abs. 3
+§ 7 Abs. 2bis
+§ 7 Abs. 3
+Anhang 01
 
-# Änderungstabelle - Nach Paragraph
+Beschluss
+30.10.2013
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
+26.10.2022
 
-| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 30.10.2013 | 01.01.2014 | Erstfassung | 2013/7-20 |
+Inkrafttreten
+01.01.2014
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
-[^1]: SR 941.20
-[^2]: SR 941.204
-[^3]: SR 941.206
-[^4]: SAR 271.200
-[^5]: SR 941.298.1
-[^6]: SAR 165.171
-[^7]: SR 312.0
-[^8]: SAR 251.200
+Änderung
+Erstfassung
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+2013/7-20
+2022/18-14
+2022/18-14
+2022/18-14
+2022/18-14
+2022/18-14
+
+5
+
+957.111
+Anhang 1 1 (Stand 1. Januar 2023)
+
+Ansätze gemäss § 6 Abs. 2 und 3
+Die Verwenderin oder der Verwender des Messmittels entschädigt die Eichmeisterin
+oder den Eichmeister gemäss Art. 6 Abs. 2 EichGebV mit den folgenden Auslagen:
+Wiegegeräte mit einer maximalen Wiegefähigkeit von
+< 20 kg
+1 bis 5 Waagen
+6 bis 10 Waagen
+11 und mehr Waagen
+20-50 kg
+50-100 kg
+100-200 kg
+200-500 kg
+500-1'000 kg
+
+Fr. 22.–
+Fr. 44.–
+Fr. 66.–
+Fr. 37.–
+Fr. 51.–
+Fr. 78.–
+Fr. 90.–
+Fr. 116.–
+
+Abgasmessmittel
+Filtermessgerät
+Referenzgas
+Transport
+
+Fr. 44.–
+Fr. 55.–
+Fr. 56.–
+
+Messmittel für Tanksäulen
+1 bis 2 Zapfpistolen
+3 bis 6 Zapfpistolen
+7 und mehr Zapfpistolen
+
+Fr. 56.–
+Fr. 67.–
+Fr. 91.–
+
+Andere Messmittel und Eichung nach Absprache
+Reisekosten gemäss EichGebV
+Transport und Miete benötigter Mess- und Hilfsmittel
+
+1
+
+Fr. 110.70/Stunde
+nach Aufwand
+
+Anhang 1 zur Verordnung zur Bundesgesetzgebung über das Messwesen vom 30. Oktober
+2013 (SAR 957.111)
+
+1
