@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "163.400"
 title: "Verordnung betreffend Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/222886/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3544"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verpflegung: Verordnung
 
 Verordnung betreffend Verpflegung von Mitarbeiterinnen und
 Mitarbeitern des Kantons Basel-Stadt
-Vom 13. Januar 2009 (Stand 1. Januar 2022)
+Vom 13. Januar 2009 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 19 Abs. 1 des Gesetzes über die Einreihung und Entlöhnung der Mitarbeiterinnen
 und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom 18. Januar 1995 1),
@@ -25,8 +25,8 @@ I. Verpflegung
 § 1
 Mitarbeiterinnen und Mitarbeiter, die aufgrund ihrer Aufgaben von ihrem Arbeitgeber verpflegt werden, haben dafür einen Pauschalbeitrag zu leisten, der mit dem Lohn verrechnet wird.
 2
-Der Pauschalbeitrag pro Person beträgt grundsätzlich pro Tag Fr. 21.30 (je Fr. 8.25 für Mittagessen
-und Nachtessen, Fr. 4.80 für Morgenessen). Anstelle einer Einzelerfassung der individuell bezogenen
+Der Pauschalbeitrag pro Person beträgt grundsätzlich pro Tag Fr. 21.90 (je Fr. 8.50 für Mittagessen
+und Nachtessen, Fr. 4.90 für Morgenessen). Anstelle einer Einzelerfassung der individuell bezogenen
 Verpflegung kann eine pauschalisierende Berechnungsbasis eingeführt werden, die sich auf mehrmonatige Erfahrungswerte der betroffenen Mitarbeiterinnen und Mitarbeiter und die geltenden Pauschalbeiträge stützt. Der zuständige dezentrale Personaldienst kann eine entsprechende Weisung erlassen. 2)
 3
 Für Angehörige von Mitarbeiterinnen und Mitarbeitern, die verpflegt werden und das 20. Altersjahr
@@ -37,25 +37,25 @@ Kinder bis zum 7. Altersjahr
 
 30 % 3)
 
-Fr. 6.40 4)
+Fr. 6.55 4)
 
 Kinder zwischen 7 und 13 Jahren
 
 50 %
 
-Fr. 10.65 5)
+Fr. 10.95 5)
 
 Kinder zwischen 14 und 16 Jahren
 
 70 % 6)
 
-Fr. 14.95 7)
+Fr. 15.35 7)
 
 Kinder zwischen 17 und 20 Jahren 8)
 
 90 % 9)
 
-Fr. 19.25 10)
+Fr. 19.70 10)
 
 Für Familien mit mehr als einem minderjährigen oder sich in Ausbildung befindenden Kind wird auf
 den Gesamtbetrag der Kostabzüge folgende Reduktion gewährt:
@@ -83,15 +83,15 @@ In diesen Fällen wird eine Reduktion von 50% auf den zu entrichtenden Pauschalb
 10)
 
 SG 164.100.
+Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
 Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
+Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
+Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
 Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
-Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
-Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
-Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
-Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
+Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
 Fassung vom 18. Dezember 2018, in Kraft seit 1. Januar 2019 (KB 22.12.2018)
 Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
-Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
+Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
 
 1
 
