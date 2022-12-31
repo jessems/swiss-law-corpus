@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/207"
 title: "Ordinanza del 30 marzo 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/207/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2022-207-20220401-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/207/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-207-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS‑CoV-2 durante una manifestazione
 
-del 30 marzo 2022 (Stato 1° aprile 2022)
+del 30 marzo 2022 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -74,6 +74,8 @@ Sono abrogate:
 
 <sup>2</sup> Gli articoli 5 e 6 restano in vigore a tempo indeterminato.
 
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 30 giugno 2024.[^10]
+
 [^1]: RS 818.101
 [^2]: RS 818.102
 [^3]: . RU 2020 2553,4733;2021 144
@@ -83,3 +85,4 @@ Sono abrogate:
 [^7]: [RU 2020 2553,4733;2021 144]
 [^8]: [RU 2021 411]
 [^9]: La mod. può essere consultata alla RU 2022 207.
+[^10]: Introdotto dal n. I dell’O del 21 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 839).

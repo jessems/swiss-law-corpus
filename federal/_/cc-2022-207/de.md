@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/207"
 title: "Verordnung vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/207/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2022-207-20220401-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/207/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2022-207-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen
 
-vom 30. März 2022 (Stand am 1. April 2022)
+vom 30. März 2022 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -74,6 +74,8 @@ Die folgenden Erlasse werden aufgehoben:
 
 <sup>2</sup> Die Artikel 5 und 6 gelten unbefristet.
 
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2024 verlängert.[^10]
+
 [^1]: SR 818.101
 [^2]: SR 818.102
 [^3]: AS 2020 2553,4733;2021 144
@@ -83,3 +85,4 @@ Die folgenden Erlasse werden aufgehoben:
 [^7]: [AS 2020 2553,4733;2021 144]
 [^8]: [AS 2021 411]
 [^9]: Die Änderung kann unter AS 2022 207 konsultiert werden.
+[^10]: Eingefügt durch Ziff. I der V vom 21. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 839).
