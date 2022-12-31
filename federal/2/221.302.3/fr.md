@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordonnance du 22 août 2007 sur l'agrément et la surveillance des réviseurs (Ordonnance sur la surveillance de la révision, OSRev)"
 short: "OSRev"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-534-20210801-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-534-20230101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’agrément et la surveillance des réviseurs
 
 (Ordonnance sur la surveillance de la révision, OSRev)
 
-du 22 août 2007 (Etat le 1<sup>er</sup> août 2021)
+du 22 août 2007 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral,
 
@@ -74,9 +74,20 @@ On entend par diplôme délivré par une université ou une haute école spécia
 
 Le requérant prouve qu’il a les connaissances requises du droit suisse en produisant l’attestation de réussite d’un examen dont l’autorité de surveillance a reconnu le règlement (art. 34).
 
-###### Art. 7 Supervision de la pratique professionnelle[^13]
+###### Art. 7[^13] Pratique professionnelle
 
-La pratique professionnelle est considérée comme ayant été acquise sous supervision si le requérant a travaillé de manière formellement subordonnée, sous les ordres d’un spécialiste satisfaisant aux conditions légales.
+<sup>1</sup> La pratique professionnelle est considérée comme ayant été acquise principalement dans les domaines de la comptabilité et de la révision comptable (art. 4, al. 4, et art. 5, al. 2, LSR) lorsqu’au moins les trois quarts de la pratique professionnelle ont été acquis dans ces deux domaines.
+
+<sup>2</sup> Pour l’agrément en tant qu’expert-réviseur, la part de la pratique professionnelle dans le domaine de la révision comptable doit représenter au moins un tiers de la pratique professionnelle selon l’al. 1. Un tiers au moins de cette part doit avoir été accompli dans le domaine de la révision ordinaire.
+
+<sup>3</sup> Pour l’agrément en tant que réviseur, la part de la pratique professionnelle dans le domaine de la révision comptable doit représenter au moins la moitié de la pratique professionnelle selon l’al. 1.
+
+<sup>4</sup>
+
+La pratique professionnelle est considérée comme ayant été acquise sous supervision (art. 4, al. 4, et art. 5, al. 2, LSR) si:
+
+- a. le requérant a travaillé de manière formellement subordonnée, sous les ordres d’un spécialiste satisfaisant aux conditions légales;
+- b. la supervision a été exercée à hauteur d’au moins 50 % d’un emploi à temps plein et pendant au moins trois mois sans interruption majeure; si la surveillance a été exercée par la même personne pendant plus de deux ans, un taux d’occupation de 20 % suffit.
 
 ###### Art. 8 Inscription au registre du commerce
 
@@ -98,7 +109,7 @@ Une entreprise de révision a une structure de direction garantissant une superv
 - a. elle dispose d’un système d’assurance-qualité interne; et que
 - b. l’adéquation et l’efficacité des principes et des mesures d’assurance-qualité font l’objet d’une supervision.
 
-<sup>2</sup> ....[^16]
+<sup>2</sup> …[^16]
 
 ###### Art. 9a[^17] Agrément pour les entreprises de révision ayant un siège à l’étranger
 
@@ -111,9 +122,9 @@ Les entreprises de révision ayant leur siège à l’étranger sont agréées e
 
 <sup>2</sup> Les entreprises de révision étrangères qui fournissent des prestations en matière de révision au sens du droit suisse à des sociétés suisses d’intérêt public sont soumises à la surveillance des autorités suisses.
 
-<sup>3</sup> Les entreprises de révision étrangères qui sont soumises, dans l'État où elles ont leur siège, à la surveillance d’une autorité étrangère reconnue par le Conseil Fédéral ou qui peuvent volontairement s’y soumettre ne sont pas agréées en Suisse en tant qu’entreprises de révision soumise à la surveillance de l’État.[^18]
+<sup>3</sup> Les entreprises de révision étrangères qui sont soumises, dans l’État où elles ont leur siège, à la surveillance d’une autorité étrangère reconnue par le Conseil Fédéral ou qui peuvent volontairement s’y soumettre ne sont pas agréées en Suisse en tant qu’entreprises de révision soumise à la surveillance de l’État.[^18]
 
-<sup>4</sup> Lorsque l’agrément dans l'État où elle a son siège devient possible après l’obtention d’un agrément en Suisse, l’entreprise de révision concernée l’annonce à l’autorité de surveillance suisse. L’autorité de surveillance suisse fixe à l’entreprise de révision un délai raisonnable pour l’obtention de l’agrément dans l’État de siège.[^19]
+<sup>4</sup> Lorsque l’agrément dans l’État où elle a son siège devient possible après l’obtention d’un agrément en Suisse, l’entreprise de révision concernée l’annonce à l’autorité de surveillance suisse. L’autorité de surveillance suisse fixe à l’entreprise de révision un délai raisonnable pour l’obtention de l’agrément dans l’État de siège.[^19]
 
 ###### Art. 10[^20] Reconnaissance des autorités de surveillance étrangères
 
@@ -157,9 +168,9 @@ L’autorité de surveillance octroie des agréments aux entreprises de révisio
 - a<sup>bis</sup>.[^28] des personnes visées à l’art. 1*b* LB;
 - b. des entreprises d’assurance selon la loi du 17 décembre 2004 sur la surveillance des assurances[^29];
 - c.[^30] des directions de fonds et des gestionnaires de fortune collective au sens de la LEFin, des fonds de placement, des SICAV, des sociétés en commandite de placements collectifs, des SICAF, des banques dépositaires et des représentants de placements collectifs étrangers au sens de la loi du 23 juin 2006 sur les placements collectifs[^31];
-- d.[^32] ...
+- d.[^32] …
 
-<sup>2</sup> ...[^33]
+<sup>2</sup> …[^33]
 
 ###### Art. 11b[^34] Organisation suffisante
 
@@ -289,9 +300,9 @@ Les dispositions relatives à l’indépendance (art. 11 LSR et 728 CO) s’appl
 
 ###### Art. 13
 
-<sup>1</sup> ...[^65]
+<sup>1</sup> …[^65]
 
-<sup>2</sup> ...[^66]
+<sup>2</sup> …[^66]
 
 ###### Art. 14 Devoir de coopération
 
@@ -361,7 +372,7 @@ L’inscription d’une entreprise de révision comprend les indications suivant
 - g<sup>bis</sup>.[^76] le cas échéant, les références assurant la traçabilité des inscriptions, notamment lors de restructurations;
 - h. le cas échéant, la mention de l’appartenance à une association professionnelle;
 - i. le cas échéant, les agréments découlant de lois spéciales suisses et permettant de fournir des prestations en matière de révision, y compris le nom et l’adresse de l’autorité d’agrément;
-- j.[^77] ...
+- j.[^77] …
 
 ###### Art. 21[^78] Agrément découlant de lois spéciales
 
@@ -513,7 +524,7 @@ L’autorité de surveillance reconnaît un règlement d’examen lorsque celui-
 
 <sup>1</sup> Le directeur et le personnel de l’autorité de surveillance doivent être indépendants du secteur de la révision.
 
-<sup>2</sup> ...[^90]
+<sup>2</sup> …[^90]
 
 ###### Art. 36 Organe paritaire de la caisse de prévoyance
 
@@ -549,7 +560,7 @@ L’émolument se monte, par agrément, à:[^93]
 - a. 800 francs pour les personnes physiques;
 - b. 1500 francs pour les entreprises de révision.
 
-<sup>3</sup> ...[^94]
+<sup>3</sup> …[^94]
 
 <sup>4</sup> Un double émolument est perçu pour les prestations d’une ampleur extraordinaire. Les débours sont alors facturés séparément.
 
@@ -557,7 +568,7 @@ L’émolument se monte, par agrément, à:[^93]
 
 <sup>6</sup> Lorsqu’une entreprise de révision soumise à la surveillance de l’État dépose simultanément plusieurs demandes d’agrément, les émoluments sont calculés en fonction du temps consacré.[^95]
 
-<sup>7</sup> ...[^96]
+<sup>7</sup> …[^96]
 
 <sup>8</sup> Lorsqu’une entreprise de révision soumise à la surveillance de l’État n’effectue que l’audit des personnes visées à l’art. 1*b* LB[^97] (art. 11*a*, al. 1, let. *a*<sup>bis</sup>), les émoluments dus se montent à 1500 francs.[^98]
 
@@ -571,7 +582,7 @@ L’émolument se monte, par agrément, à:[^93]
 
 <sup>1</sup> Un émolument calculé en fonction du temps consacré est perçu pour les autres décisions et prestations. Le tarif horaire est de 250 francs.
 
-<sup>2</sup> ...[^99]
+<sup>2</sup> …[^99]
 
 ###### Art. 41 Adaptation au renchérissement
 
@@ -583,7 +594,7 @@ Le Département fédéral de justice et police peut adapter le tarif des émolum
 
 <sup>2</sup> La redevance de surveillance d’une entreprise de révision soumise à la surveillance de l’État est calculée en fonction des honoraires de révision qu’elle a perçus par rapport à la totalité des honoraires de révision perçus par l’ensemble des entreprises de révision soumises à la surveillance de l’État. Cette redevance est toutefois de 10 000 francs au minimum.
 
-<sup>2bis</sup> ...[^100]
+<sup>2bis</sup> …[^100]
 
 <sup>2ter</sup> La redevance est de 2500 francs au minimum pour les entreprises de révision soumises à la surveillance de l’État qui n’auditent que les personnes visées à l’art. 1*b*LB[^101] (art. 11*a*, al. 1, let. *a*<sup>bis</sup>).[^102]
 
@@ -613,7 +624,7 @@ Est puni d’une amende de 100 000 francs au plus quiconque intentionnellement:[
 
 - a. donne de fausses indications dans la demande d’agrément;
 - b.[^104] se prévaut d’une appellation telle que «réviseur agréé», «expert-réviseur agréé», «auditeur responsable agréé», «entreprise de révision agréée», «entreprise de révision soumise à la surveillance de l’État» ou «société d’audit agréée» (art. 12, al. 3);
-- c.[^105] contrevient, malgré un avertissement préalable, au devoir de coopération prévu à l'art. 14.
+- c.[^105] contrevient, malgré un avertissement préalable, au devoir de coopération prévu à l’art. 14.
 
 <sup>2</sup> Si l’auteur agit par négligence, l’amende est de 50 000 francs au plus.[^106]
 
@@ -682,11 +693,17 @@ Les entreprises de révision qui fournissent des prestations en matière de rév
 
 Au cours des deux premières années suivant l’entrée en vigueur de la présente ordonnance et en dérogation à l’art. 11*d*<sup>bis</sup>, al. 3, les auditeurs responsables chargés de l’audit des personnes visées à l’al. 1*b* LB peuvent demander à ce que l’expérience professionnelle et les heures d’audit qu’ils ont respectivement acquise et accomplies dans les domaines de surveillance de l’art. 11*a*, al. 1, let. a et c soient intégralement prises en compte lorsqu’il s’agit d’évaluer s’ils remplissent les exigences visées à l’art. 11*a*<sup>bis</sup>, al. 1 et 2.
 
+###### Art. 51d[^115] Dispositions transitoires relatives à la modification du 23 novembre 2022
+
+<sup>1</sup> Les personnes au bénéfice d’une formation au sens de l’art. 4, al. 2, let. b, LSR doivent satisfaire aux exigences de l’art. 7, al. 2, au plus tard trois ans après l’entrée en vigueur de la modification du 23 novembre 2022 et les personnes au bénéfice d’une formation au sens de l’art. 4, al. 2, let. c, LSR, au plus tard cinq ans après l’entrée en vigueur de la modification du 23 novembre 2022.
+
+<sup>2</sup> Les exigences visées à l’art. 7, al. 3 et 4, let. b, doivent être remplies au plus tard une année après l’entrée en vigueur de la modification du 23 novembre 2022.
+
 ###### Art. 52 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2007 sous réserve des al. 2 à 4.
 
-<sup>2</sup> L’art. 10, al. 1, entre en vigueur le 1<sup>er</sup> octobre 2015. Les art. 13, al. 2, et 20, let. j, dans la teneur du 22 août 2007[^115] n’entrent pas en vigueur.[^116]
+<sup>2</sup> L’art. 10, al. 1, entre en vigueur le 1<sup>er</sup> octobre 2015. Les art. 13, al. 2, et 20, let. j, dans la teneur du 22 août 2007[^116] n’entrent pas en vigueur.[^117]
 
 <sup>3</sup> L’art. 21 entre en vigueur le 1<sup>er</sup> septembre 2009.
 
@@ -700,13 +717,13 @@ Annexe 1
 
 I
 
-- [tab] L’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés[^117] est abrogée.
+- [tab] L’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés[^118] est abrogée.
 
 II
 
 Sont modifiés comme suit:
 
-...[^118]
+…[^119]
 
 Annexe 2
 
@@ -714,58 +731,56 @@ Annexe 2
 
 # Liste des autorités étrangères de surveillance <br>de la révision reconnues
 
-- Afrique du Sud Independent Regulatory Board for Auditors (IRBA)
-- Allemagne Abschlussprüferaufsichtstelle (APAS)
-- Australie Australian Securities and Investments Commission (ASIC)
-- Autriche Abschlussprüferaufsichtsbehörde (APAB)
-- Belgique College van Toezicht op de Bedrijfsrevisoren / <br> Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
-- Bermudes Bermuda Public Accountability Board (BPAB)
-- Brésil Comissão de Valores Mobiliários (CVM)
-- Bulgarie Commission for Public Oversight of Statutory Auditors (CPOSA)
-- Canada Canadian Public Accountability Board (CPAB)
-- Chine China Securities Regulatory Commission (CSRC)
-- Corée du Sud Financial Services Commission (FSC), Securities and Futures Commission (SFC) et Financial Supervisory Service (FSS)
-- Croatie Croatian Audit Public Oversight Committee (APOC)
-- Danemark Danish Business Authority (DBA)
-- Espagne Accounting and Auditing Institute
-- États-Unis Public Company Accounting Oversight Board (PCAOB)
-- Finlande Finnish Patent and Registration Office, Auditor Oversight Unit (PRH)
-- France Haut Conseil du commissariat aux comptes (H3C)
-- Grèce Hellenic Accounting and Auditing Standards Oversight Board (ELTE)
-- Guernsey Guernsey Registry
-- Hongrie Auditors’ Public Oversight Authority (Ministry for National <br> Economy)
-- Île de Man Isle of Man Financial Services Authority (IoMFSA)
-- Indonésie Pusat Pembinaan Profesi Keuangan (PPPK), Secretariat General, Ministry of Finance
-- Irlande Irish Auditing & Accounting Supervisory Authority (IAASA)
-- Islande Public Auditors Oversight Board (PAOB)
-- Italie Commissione Nazionale per le Società e la Borsa (CONSOB)
-- Japon Certified Public Accountants and Auditing Oversight Board (CPAAOB)
-- Jersey Jersey Financial Services Commission (JFSC)
-- Lettonie Ministry of Finance, Department of Taxes Administration and<br> Accounting Policy, Audit Oversight Commission
-- Liechtenstein Finanzmarktaufsicht (FMA)
-- Lituanie Authority of Audit, Accounting, Property Valuation and <br> Insolvency Management (AAAPVIM)
-- Luxembourg Commission de Surveillance du Secteur Financier (CSSF)
-- Malte Ministry of Finance, The Economy & Investment
-- Maurice Financial Reporting Council (FRC)
-- Norvège Finanstilsynet
-- Nouvelle- Zélande Financial Markets Authority (FMA)
-- Pays-Bas Authority for the Financial Markets (AFM)
-- Pologne Audit Oversight Commission (AOC)
-- Portugal Securities Market Commission
-- Qatar Qatar Financial Centre Authority (QFC)
-- Roumanie Consiliul Pentru Supravegherea În Interes Public A Profesiei Contabile (CSIPPC)
-- Royaume-Uni Financial Reporting Council (FRC)
-- Singapour Accounting and Corporate Regulatory Authority (ACRA)
-- Slovaquie Auditing Oversight Authority
-- Slovénie Agency for Public Oversight of Auditing (APOA)
-- Suède Swedish Inspectorate of Auditors
-- Taïwan Financial Supervisory Commission (FSC)
-
-(Taipei chinois)
-
-- Tchéquie Public Audit Oversight Board (RVDA)
-- Thaïlande Securities and Exchange Commission (SEC)
-- Turquie Public Oversight Accounting and Auditing Standards Authority (POA) et Capital Markets Board of Turkey (CMB)
+| [tab]Afrique du Sud | [tab]Independent Regulatory Board for Auditors (IRBA) |
+|---|---|
+| [tab]Allemagne | [tab]Abschlussprüferaufsichtstelle (APAS) |
+| [tab]Australie | [tab]Australian Securities and Investments Commission (ASIC) |
+| [tab]Autriche | [tab]Abschlussprüferaufsichtsbehörde (APAB) |
+| [tab]Belgique | [tab]College van Toezicht op de Bedrijfsrevisoren / <br>Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE) |
+| [tab]Brésil | [tab]Comissão de Valores Mobiliários (CVM) |
+| [tab]Bulgarie | [tab]Commission for Public Oversight of Statutory Auditors (CPOSA) |
+| [tab]Canada | [tab]Canadian Public Accountability Board (CPAB) |
+| [tab]Chili | [tab]Comisión para el Mercado Financiero (CMF) |
+| [tab]Chine | [tab]China Securities Regulatory Commission (CSRC) et Ministry of Finance (MoF) |
+| [tab]Corée du Sud | [tab]Financial Services Commission (FSC), Securities and Futures Commission (SFC) et Financial Supervisory Service (FSS) |
+| [tab]Croatie | [tab]Ministry of Finance (MFin) |
+| [tab]Danemark | [tab]Danish Business Authority (DBA) |
+| [tab]Espagne | [tab]Accounting and Auditing Institute |
+| [tab]États-Unis | [tab]Public Company Accounting Oversight Board (PCAOB) |
+| [tab]Finlande | [tab]Finnish Patent and Registration Office, Auditor Oversight Unit (PRH) |
+| [tab]France | [tab]Haut Conseil du commissariat aux comptes (H3C) |
+| [tab]Grande-Bretagne | [tab]Financial Reporting Council (FRC) |
+| [tab]Grèce | [tab]Hellenic Accounting and Auditing Standards Oversight Board (ELTE) |
+| [tab]Guernsey | [tab]Guernsey Registry |
+| [tab]Hongrie | [tab]Auditors’ Public Oversight Authority (Ministry of Finance) |
+| [tab]Île de Man | [tab]Isle of Man Financial Services Authority (IoMFSA) |
+| [tab]Indonésie | [tab]Pusat Pembinaan Profesi Keuangan (PPPK), Secretariat General, Ministry of Finance |
+| [tab]Irlande | [tab]Irish Auditing & Accounting Supervisory Authority (IAASA) |
+| [tab]Islande | [tab]Public Auditors Oversight Board (PAOB) |
+| [tab]Italie | [tab]Commissione Nazionale per le Società e la Borsa (CONSOB) |
+| [tab]Japon | [tab]Certified Public Accountants and Auditing Oversight Board (CPAAOB) |
+| [tab]Jersey | [tab]Jersey Financial Services Commission (JFSC) |
+| [tab]Lettonie | [tab]Ministry of Finance, Department of Taxes Administration and Accounting Policy, Audit Oversight Commission |
+| [tab]Liechtenstein | [tab]Finanzmarktaufsicht (FMA) |
+| [tab]Lituanie | [tab]Authority of Audit, Accounting, Property Valuation and Insolvency Management (AAAPVIM) |
+| [tab]Luxembourg | [tab]Commission de Surveillance du Secteur Financier (CSSF) |
+| [tab]Malte | [tab]Ministry of Finance, The Economy & Investment |
+| [tab]Maurice | [tab]Financial Reporting Council (FRC) |
+| [tab]Norvège | [tab]Finanstilsynet |
+| [tab]Nouvelle-Zélande | [tab]Financial Markets Authority (FMA) |
+| [tab]Pays-Bas | [tab]Authority for the Financial Markets (AFM) |
+| [tab]Pologne | [tab]Polish Agency for Audit Oversight (PANA) |
+| [tab]Portugal | [tab]Securities Market Commission |
+| [tab]Qatar | [tab]Qatar Financial Centre Authority (QFC) |
+| [tab]Roumanie | [tab]Authority for Public Oversight of the Statutory Audit Activity (ASPAAS) |
+| [tab]Singapour | [tab]Accounting and Corporate Regulatory Authority (ACRA) |
+| [tab]Slovaquie | [tab]Auditing Oversight Authority |
+| [tab]Slovénie | [tab]Agency for Public Oversight of Auditing (APOA) |
+| [tab]Suède | [tab]Swedish Inspectorate of Auditors |
+| [tab]Taïwan<br>(Taipei chinois) | [tab]Financial Supervisory Commission (FSC) |
+| [tab]Tchéquie | [tab]Public Audit Oversight Board (RVDA) |
+| [tab]Thaïlande | [tab]Securities and Exchange Commission (SEC) |
+| [tab]Turquie | [tab]Public Oversight Accounting and Auditing Standards Authority (POA) et Capital Markets Board of Turkey (CMB) |
 
 [^1]: RS 221.302
 [^2]: RS 220. Cet art. a une nouvelle teneur. Voir actuellement l’art. 943 CO.
@@ -779,7 +794,7 @@ Annexe 2
 [^10]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6071).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 18 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1777).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5171).
-[^13]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 768).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6071).
 [^15]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 [^16]: Abrogé par le ch. I de l’O du 23 août 2017, avec effet au 1er oct. 2017 (RO 2017 4863).
@@ -881,7 +896,8 @@ Annexe 2
 [^112]: RS 955.0
 [^113]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2439).
 [^114]: Introduit par le ch. II 1 de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5229).
-[^115]: RO 2007 3989
-[^116]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2439).
-[^117]: [RO 1992 1210]
-[^118]: Les mod. peuvent être consultées au RO 2007 3989.
+[^115]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 768).
+[^116]: RO 2007 3989
+[^117]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2439).
+[^118]: [RO 1992 1210]
+[^119]: Les mod. peuvent être consultées au RO 2007 3989.

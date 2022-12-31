@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2007-534-20210801-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-534-20230101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Zulassung und Beaufsichtigung <br>der Revisorinnen und R
 
 (Revisionsaufsichtsverordnung, RAV)
 
-vom 22. August 2007 (Stand am 1. August 2021)
+vom 22. August 2007 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -74,9 +74,20 @@ Als Abschlüsse eines Universitäts- oder Fachhochschulstudiums (Art. 4 Abs. 2 B
 
 Der Nachweis der notwendigen Kenntnisse des schweizerischen Rechts ist erbracht, wenn die Gesuchstellerin oder der Gesuchsteller die Prüfung nach einem von der Aufsichtsbehörde anerkannten Reglement (Art. 34) erfolgreich bestanden hat.
 
-###### Art. 7 Beaufsichtigung der Fachpraxis[^13]
+###### Art. 7[^13] Fachpraxis
 
-Die Fachpraxis gilt als unter Beaufsichtigung erworben, wenn die Gesuchstellerin oder der Gesuchsteller einer Fachperson, welche die gesetzlichen Anforderungen erfüllt, formell unterstellt war und die Tätigkeit weisungsgebunden ausgeübt hat.
+<sup>1</sup> Die Fachpraxis gilt als vorwiegend auf den Gebieten des Rechnungswesens und der Rechnungsrevision erworben (Art. 4 Abs. 4 und Art. 5 Abs. 2 RAG), wenn mindestens drei Viertel der Fachpraxis auf diesen beiden Fachgebieten erworben worden sind.
+
+<sup>2</sup> Für die Zulassung als Revisionsexpertin oder Revisionsexperte muss der Anteil der Fachpraxis auf dem Gebiet der Rechnungsrevision mindestens einen Drittel der Fachpraxis nach Absatz 1 betragen. Davon muss mindestens ein Drittel im Bereich der ordentlichen Revision absolviert worden sein.
+
+<sup>3</sup> Für die Zulassung als Revisorin oder Revisor muss der Anteil der Fachpraxis auf dem Gebiet der Rechnungsrevision mindestens die Hälfte der Fachpraxis nach Absatz 1 betragen.
+
+<sup>4</sup>
+
+Die Fachpraxis gilt als unter Beaufsichtigung erworben (Art. 4 Abs. 4 und Art. 5 Abs. 2 RAG), wenn:
+
+- a. die Gesuchstellerin oder der Gesuchsteller einer Fachperson, welche die gesetzlichen Anforderungen erfüllt, formell unterstellt war und die Tätigkeit weisungsgebunden ausgeübt hat;
+- b. die Beaufsichtigung mindestens im Umfang von 50 Prozent einer Vollzeitstelle und während mindestens dreier Monate ohne wesentliche Unterbrüche erfolgt ist; bei einer Beaufsichtigung während mehr als zwei Jahren durch dieselbe Person genügt ein Beschäftigungsgrad von 20 Prozent.
 
 ###### Art. 8 Eintragung ins Handelsregister
 
@@ -98,7 +109,7 @@ Ein Revisionsunternehmen verfügt über eine genügende Führungsstruktur zur Ü
 - a. ein internes Qualitätssicherungssystem aufweist;
 - b. die Angemessenheit und die Wirksamkeit der Grundsätze und Massnahmen der Qualitätssicherung überwacht.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> …[^15]
 
 ###### Art. 9a[^16] Zulassung von Revisionsunternehmen mit Sitz im Ausland
 
@@ -157,9 +168,9 @@ Die Aufsichtsbehörde erteilt Zulassungen an staatlich beaufsichtigte Revisionsu
 - a<sup>bis</sup>.[^27] Personen nach Artikel 1*b* BankG;
 - b. Versicherungsunternehmen gemäss Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^28];
 - c.[^29] Fondsleitungen und Verwalter von Kollektivvermögen gemäss FINIG, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Depotbanken sowie Vertreterinnen und Vertreter ausländischer kollektiver Kapitalanlagen gemäss Kollektivanlagengesetz vom 23. Juni 2006[^30];
-- d.[^31] ...
+- d.[^31] …
 
-<sup>2</sup> ...[^32]
+<sup>2</sup> …[^32]
 
 ###### Art. 11b[^33] Ausreichende Organisation
 
@@ -291,9 +302,9 @@ Die Vorschriften zur Unabhängigkeit (Art. 11 RAG und 728 OR) sind bei der Prüf
 
 ###### Art. 13
 
-<sup>1</sup> ...[^64]
+<sup>1</sup> …[^64]
 
-<sup>2</sup> ...[^65]
+<sup>2</sup> …[^65]
 
 ###### Art. 14 Mitwirkungspflicht
 
@@ -363,7 +374,7 @@ Der Eintrag von Revisionsunternehmen enthält folgende Angaben:
 - g<sup>bis</sup>.[^75] gegebenenfalls Hinweise zur Gewährleistung der Nachvollziehbarkeit der Einträge, insbesondere bei Umstrukturierungen;
 - h. gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
 - i. gegebenenfalls spezialgesetzliche Zulassungen im Schweizer Prüfwesen, einschliesslich des Namens und der Adresse der Zulassungsbehörde;
-- j.[^76] ...
+- j.[^76] …
 
 ###### Art. 21[^77] Spezialgesetzliche Zulassungen
 
@@ -515,7 +526,7 @@ Die Aufsichtsbehörde anerkennt ein Prüfungsreglement, wenn:
 
 <sup>1</sup> Die Direktorin oder der Direktor sowie das Personal der Aufsichtsbehörde müssen von der Revisionsbranche unabhängig sein.
 
-<sup>2</sup> ...[^89]
+<sup>2</sup> …[^89]
 
 ###### Art. 36 Paritätisches Organ des Vorsorgewerkes
 
@@ -551,7 +562,7 @@ Die Gebühr pro Zulassung beträgt für:[^92]
 - a. natürliche Personen: 800 Franken;
 - b. Revisionsunternehmen: 1500 Franken.
 
-<sup>3</sup> ...[^93]
+<sup>3</sup> …[^93]
 
 <sup>4</sup> Bei aussergewöhnlichem Aufwand wird die doppelte Gebühr erhoben. Auslagen werden gesondert in Rechnung gestellt.
 
@@ -559,7 +570,7 @@ Die Gebühr pro Zulassung beträgt für:[^92]
 
 <sup>6</sup> Stellt ein staatlich beaufsichtigtes Revisionsunternehmen mehrere Zulassungsgesuche gleichzeitig, so werden die Zulassungsgebühren nach Aufwand erhoben.[^94]
 
-<sup>7</sup> ...[^95]
+<sup>7</sup> …[^95]
 
 <sup>8</sup> Prüft ein staatlich beaufsichtigtes Revisionsunternehmen nur Personen nach Artikel 1*b* BankG[^96] (Art. 11*a* Abs. 1 Bst. a<sup>bis</sup>), so beträgt die Gebühr 1500 Franken.[^97]
 
@@ -573,7 +584,7 @@ Die Gebühr pro Zulassung beträgt für:[^92]
 
 <sup>1</sup> Für übrige Verfügungen und Dienstleistungen wird eine Gebühr nach Zeitaufwand erhoben. Der Stundenansatz beträgt 250 Franken.
 
-<sup>2</sup> ...[^98]
+<sup>2</sup> …[^98]
 
 ###### Art. 41 Anpassung an die Teuerung
 
@@ -585,7 +596,7 @@ Das Eidgenössische Justiz- und Polizeidepartement kann die Gebührenansätze an
 
 <sup>2</sup> Die Aufsichtsabgabe ergibt sich aus dem Verhältnis der Prüfhonorare des einzelnen Revisionsunternehmens zur Summe aller Prüfhonorare, welche die staatlich beaufsichtigten Revisionsunternehmen verbuchen. Sie beträgt mindestens 10 000 Franken.
 
-<sup>2bis</sup> ...[^99]
+<sup>2bis</sup> …[^99]
 
 <sup>2ter</sup> Die Aufsichtsabgabe für staatlich beaufsichtigte Revisionsunternehmen, die nur Personen nach Artikel 1*b* BankG[^100] prüfen, beträgt mindestens 2500 Franken.[^101]
 
@@ -684,11 +695,17 @@ Revisionsunternehmen, die Revisionsdienstleistungen für Gesellschaften nach Art
 
 In den ersten beiden Jahren nach Inkrafttreten dieser Verordnung können sich leitende Prüferinnen und Prüfer, die Personen nach Artikel 1*b* BankG prüfen, in Abweichung von Artikel 11*d*<sup>bis</sup> Absatz 3 die Berufserfahrung und Prüfstunden in den Aufsichtsbereichen nach Artikel 11*a* Absatz 1 Buchstaben a und c voll an die Anforderungen nach Artikel 11*d*<sup>bis</sup> Absätze 1 und 2 anrechnen lassen.
 
+###### Art. 51d[^114] Übergangsbestimmungen zur Änderung vom 23. November 2022
+
+<sup>1</sup> Personen mit einer Ausbildung nach Artikel 4 Absatz 2 Buchstabe b RAG müssen die Anforderungen nach Artikel 7 Absatz 2 spätestens drei Jahre nach Inkrafttreten der Änderung vom 23. November 2022 und Personen mit einer Ausbildung nach Artikel 4 Absatz 2 Buchstabe c RAG spätestens fünf Jahre nach Inkrafttreten der Änderung vom 23. November 2022 erfüllen.
+
+<sup>2</sup> Die Anforderungen nach Artikel 7 Absätze 3 und 4 Buchstabe b müssen spätestens ein Jahr nach Inkrafttreten der Änderung vom 23. November 2022 erfüllt werden.
+
 ###### Art. 52 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 1. September 2007 in Kraft.
 
-<sup>2</sup> Artikel 10 Absatz 1 tritt am 1. Oktober 2015 in Kraft. Die Artikel 13 Absatz 2 und 20 Buchstabe j der Fassung vom 22. August 2007[^114] treten nicht in Kraft.[^115]
+<sup>2</sup> Artikel 10 Absatz 1 tritt am 1. Oktober 2015 in Kraft. Die Artikel 13 Absatz 2 und 20 Buchstabe j der Fassung vom 22. August 2007[^115] treten nicht in Kraft.[^116]
 
 <sup>3</sup> Artikel 21 tritt am 1. September 2009 in Kraft.
 
@@ -702,72 +719,70 @@ Anhang 1
 
 I
 
-- [tab] Die Verordnung vom 15. Juni 1992[^116] über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
+- [tab] Die Verordnung vom 15. Juni 1992[^117] über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
 
 II
 
 Die nachfolgenden Verordnungen werden wie folgt geändert:
 
-...[^117]
+…[^118]
 
 Anhang 2
 
 (Art. 10 Abs. 2)
 
-# Liste der anerkannten ausländischen<br>Revisionsaufsichtsbehörden
+# Liste der anerkannten ausländischen Revisionsaufsichtsbehörden
 
-- Australien Australian Securities and Investments Commission (ASIC)
-- Belgien College van Toezicht op de Bedrijfsrevisoren / <br> Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
-- Bermuda Bermuda Public Accountability Board
-- Brasilien Comissão de Valores Mobiliários (CVM)
-- Bulgarien Commission for Public Oversight of Statutory Auditors (CPOSA)
-- China China Securities Regulatory Commission (CSRC)
-- Dänemark Danish Business Authority (DBA)
-- Deutschland Abschlussprüferaufsichtsstelle (APAS)
-- Finnland Finnish Patent and Registration Office, Auditor Oversight Unit (PRH)
-- Frankreich Haut Conseil du commissariat aux comptes (H3C)
-- Griechenland Hellenic Accounting and Auditing Standards Oversight Board (ELTE)
-- Grossbritannien Financial Reporting Council (FRC)
-- Guernsey Guernsey Registry
-- Indonesien Pusat Pembinaan Profesi Keuangan (PPPK), Secretariat General, Ministry of Finance
-- Insel Man Isle of Man Financial Services Authority (IoMFSA)
-- Irland Irish Auditing & Accounting Supervisory Authority (IAASA)
-- Island Public Auditors Oversight Board (PAOB)
-- Italien Commissione Nazionale per le Società e la Borsa (CONSOB)
-- Japan Certified Public Accountants and Auditing Oversight Board (CPAAOB)
-- Jersey Jersey Financial Services Commission (JFSC)
-- Kanada Canadian Public Accountability Board (CPAB)
-- Katar Qatar Financial Centre Authority (QFC)
-- Kroatien Croatian Audit Public Oversight Committee (APOC)
-- Lettland Ministry of Finance, Department of Taxes Administration and<br> Accounting Policy, Audit Oversight Commission
-- Liechtenstein Finanzmarktaufsicht (FMA)
-- Litauen Authority of Audit, Accounting, Property Valuation and <br> Insolvency Management (AAAPVIM)
-- Luxemburg Commission de Surveillance du Secteur Financier (CSSF)
-- Malta Ministry of Finance, The Economy & Investment
-- Mauritius Financial Reporting Council (FRC)
-- Neuseeland Financial Markets Authority (FMA)
-- Niederlande Authority for the Financial Markets (AFM)
-- Norwegen Finanstilsynet
-- Österreich Abschlussprüferaufsichtsbehörde (APAB)
-- Polen Audit Oversight Commission (AOC)
-- Portugal Securities Market Commission
-- Rumänien Consiliul Pentru Supravegherea În Interes Public A Profesiei Contabile (CSIPPC)
-- Schweden Swedish Inspectorate of Auditors
-- Singapur Accounting and Corporate Regulatory Authority (ACRA)
-- Slowakei Auditing Oversight Authority
-- Slowenien Agency for Public Oversight of Auditing (APOA)
-- Spanien Accounting and Auditing Institute
-- Südafrika Independent Regulatory Board for Auditors (IRBA)
-- Südkorea Financial Services Commission (FSC), Securities and Futures Commission (SFC) und Financial Supervisory Service (FSS)
-- Taiwan Financial Supervisory Commission (FSC)
-
-(Chinesisches Taipei)
-
-- Thailand Securities and Exchange Commission (SEC)
-- Tschechien Public Audit Oversight Board (RVDA)
-- Türkei Public Oversight Accounting and Auditing Standards Authority (POA) und Capital Markets Board of Turkey (CMB)
-- Ungarn Auditors’ Public Oversight Authority (Ministry for National Economy)
-- Vereinigte Staaten Public Company Accounting Oversight Board (PCAOB)
+| [tab]Australien | [tab]Australian Securities and Investments Commission (ASIC) |
+|---|---|
+| [tab]Belgien | [tab]College van Toezicht op de Bedrijfsrevisoren / <br>Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE) |
+| [tab]Brasilien | [tab]Comissão de Valores Mobiliários (CVM) |
+| [tab]Bulgarien | [tab]Commission for Public Oversight of Statutory Auditors (CPOSA) |
+| [tab]Chile | [tab]Comisión para el Mercado Financiero (CMF) |
+| [tab]China | [tab]China Securities Regulatory Commission (CSRC) und Ministry of Finance (MoF) |
+| [tab]Dänemark | [tab]Danish Business Authority (DBA) |
+| [tab]Deutschland | [tab]Abschlussprüferaufsichtsstelle (APAS) |
+| [tab]Finnland | [tab]Finnish Patent and Registration Office, Auditor Oversight Unit (PRH) |
+| [tab]Frankreich | [tab]Haut Conseil du commissariat aux comptes (H3C) |
+| [tab]Griechenland | [tab]Hellenic Accounting and Auditing Standards Oversight Board (ELTE) |
+| [tab]Grossbritannien | [tab]Financial Reporting Council (FRC) |
+| [tab]Guernsey | [tab]Guernsey Registry |
+| [tab]Indonesien | [tab]Pusat Pembinaan Profesi Keuangan (PPPK), Secretariat General, Ministry of Finance |
+| [tab]Insel Man | [tab]Isle of Man Financial Services Authority <br>(IoMFSA) |
+| [tab]Irland | [tab]Irish Auditing & Accounting Supervisory Authority (IAASA) |
+| [tab]Island | [tab]Public Auditors Oversight Board (PAOB) |
+| [tab]Italien | [tab]Commissione Nazionale per le Società e la Borsa (CONSOB) |
+| [tab]Japan | [tab]Certified Public Accountants and Auditing Oversight Board (CPAAOB) |
+| [tab]Jersey | [tab]Jersey Financial Services Commission (JFSC) |
+| [tab]Kanada | [tab]Canadian Public Accountability Board (CPAB) |
+| [tab]Katar | [tab]Qatar Financial Centre Authority (QFC) |
+| [tab]Kroatien | [tab]Ministry of Finance (MFin) |
+| [tab]Lettland | [tab]Ministry of Finance, Department of Taxes Administration and Accounting Policy, Audit Oversight Commission |
+| [tab]Liechtenstein | [tab]Finanzmarktaufsicht (FMA) |
+| [tab]Litauen | [tab]Authority of Audit, Accounting, Property Valuation and Insolvency Management (AAAPVIM) |
+| [tab]Luxemburg | [tab]Commission de Surveillance du Secteur Financier (CSSF) |
+| [tab]Malta | [tab]Ministry of Finance, The Economy & Investment |
+| [tab]Mauritius | [tab]Financial Reporting Council (FRC) |
+| [tab]Neuseeland | [tab]Financial Markets Authority (FMA) |
+| [tab]Niederlande | [tab]Authority for the Financial Markets (AFM) |
+| [tab]Norwegen | [tab]Finanstilsynet |
+| [tab]Österreich | [tab]Abschlussprüferaufsichtsbehörde (APAB) |
+| [tab]Polen | [tab]Polish Agency for Audit Oversight (PANA) |
+| [tab]Portugal | [tab]Securities Market Commission |
+| [tab]Rumänien | [tab]Authority for Public Oversight of the Statutory Audit Activity (ASPAAS) |
+| [tab]Schweden | [tab]Swedish Inspectorate of Auditors |
+| [tab]Singapur | [tab]Accounting and Corporate Regulatory Authority (ACRA) |
+| [tab]Slowakei | [tab]Auditing Oversight Authority |
+| [tab]Slowenien | [tab]Agency for Public Oversight of Auditing (APOA) |
+| [tab]Spanien | [tab]Accounting and Auditing Institute |
+| [tab]Südafrika | [tab]Independent Regulatory Board for Auditors (IRBA) |
+| [tab]Südkorea | [tab]Financial Services Commission (FSC), Securities and Futures Commission (SFC) und Financial Supervisory Service (FSS) |
+| [tab]Taiwan<br>(Chinesisches Taipei) | [tab]Financial Supervisory Commission (FSC) |
+| [tab]Thailand | [tab]Securities and Exchange Commission (SEC) |
+| [tab]Tschechien | [tab]Public Audit Oversight Board (RVDA) |
+| [tab]Türkei | [tab]Public Oversight Accounting and Auditing Standards Authority (POA) und Capital Markets Board of Turkey (CMB) |
+| [tab]Ungarn | [tab]Auditors’ Public Oversight Authority (Ministry of Finance) |
+| [tab]Vereinigte Staaten | [tab]Public Company Accounting Oversight Board (PCAOB) |
 
 [^1]: SR 221.302
 [^2]: SR 220. Dieser Art. hat eine neue Fassung. Siehe heute: Art. 943 OR.
@@ -781,7 +796,7 @@ Anhang 2
 [^10]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
 [^11]: Fassung gemäss Ziff. I der V vom 18. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1777).
 [^12]: Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5171).
-[^13]: Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^13]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 768).
 [^14]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6071).
 [^15]: Aufgehoben durch Ziff. I der V vom 23. Aug. 2017, mit Wirkung seit 1. Okt. 2017 (AS 2017 4863).
 [^16]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
@@ -882,7 +897,8 @@ Anhang 2
 [^111]: SR 955.0
 [^112]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
 [^113]: Eingefügt durch Ziff. II 1 der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5229).
-[^114]: AS 2007 3989
-[^115]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
-[^116]: [AS 1992 1210]
-[^117]: Änderungen können unter AS 2007 3989 konsultiert werden.
+[^114]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 768).
+[^115]: AS 2007 3989
+[^116]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
+[^117]: [AS 1992 1210]
+[^118]: Änderungen können unter AS 2007 3989 konsultiert werden.
