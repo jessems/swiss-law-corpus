@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordinanza del 14 novembre 1973 sulla navigazione aerea (ONA)"
 short: "ONA"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20221001/it/xml/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20221001-it-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla navigazione aerea
 
 (ONA)
 
-del 14 novembre 1973 (Stato 1° ottobre 2022)
+del 14 novembre 1973 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -735,8 +735,8 @@ L’autorizzazione è rilasciata soltanto se il richiedente:
 - a.
   dispone delle seguenti garanzie:
   - 1. a titolo di responsabilità civile di una copertura minima di 250 000 diritti speciali di prelievo per passeggero, definiti dal Fondo monetario internazionale in caso di morte o di lesioni personali,
-  - 2.[^144] a titolo di responsabilità civile di una copertura minima di 1131 diritti speciali di prelievo per passeggero in caso di danni ai bagagli,
-  - 3.[^145] a titolo di responsabilità civile di una copertura minima di 19 diritti speciali di prelievo per chilogrammo in caso di danni alle merci; e
+  - 2.[^144] a titolo di responsabilità civile di una copertura minima di 1288 diritti speciali di prelievo per passeggero in caso di danni ai bagagli,
+  - 3.[^145] a titolo di responsabilità civile di una copertura minima di 22 diritti speciali di prelievo per chilogrammo in caso di danni alle merci; e
 - b. prova che è assicurato contro i rischi legati alla sua responsabilità civile fino a concorrenza degli importi di cui alla lettera a. [^146]
 
 <sup>2</sup> Il contratto d’assicurazione deve contenere la disposizione seguente: se il contratto scade prima del momento indicato nel certificato di garanzia, la compagnia di assicurazione si impegna a coprire le pretese di risarcimento alle condizioni definite nel contratto, fino al momento della revoca dell’autorizzazione, ma al massimo durante 15 giorni dopo che l’UFAC è stato informato della scadenza del contratto; è considerato momento della revoca il giorno in cui la decisione di revoca passa in giudicato.
@@ -1224,7 +1224,7 @@ Il certificato di garanzia indica l’importo della garanzia, la durata della st
 
 ###### Art. 132a Copertura minima a titolo di responsabilità civile verso i passeggeri[^187]
 
-<sup>1</sup> La copertura minima a titolo di responsabilità civile verso i passeggeri ammonta a 250 000 diritti speciali di prelievo per passeggero. Per l’esercizio non commerciale di un aeromobile con un peso al decollo inferiore o uguale a 2700 kg, la copertura minima può essere inferiore a questa somma ma deve ammontare almeno a 113 100 diritti speciali di prelievo per passeggero.[^188]
+<sup>1</sup> La copertura minima a titolo di responsabilità civile verso i passeggeri ammonta a 250 000 diritti speciali di prelievo per passeggero. Per l’esercizio non commerciale di un aeromobile con un peso al decollo inferiore o uguale a 2700 chilogrammi, la copertura minima può essere inferiore a questa somma ma deve ammontare almeno a 128 821 diritti speciali di prelievo per passeggero.[^188]
 
 <sup>2</sup> In caso di esercizio non commerciale di un aeromobile senza passeggeri si può rinunciare alla copertura a titolo di responsabilità civile verso i passeggeri.
 
@@ -1511,8 +1511,8 @@ Allegato
 [^141]: Nuovo testo giusta il n. I 1 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
 [^142]: I documenti possono inoltre essere ordinati o abbonati in libreria o sul sito Internet dell’OACI (www.icao.int).
 [^143]: Nuovo testo giusta il n. I 1 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^144]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 739).
-[^145]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 739).
+[^144]: Nuovo testo giusta il n. II dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
+[^145]: Nuovo testo giusta il n. II dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
 [^146]: Nuovo testo giusta il n. I 1 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
 [^147]: Abrogato dal n. I dell’O del 17 feb. 2016, con effetto dal 1° apr. 2016 (RU 2016 739).
 [^148]: Nuovo testo giusta l’all. n. II dell’O del 17 ago. 2005 sul trasporto aereo, in vigore dal 5 set. 2005 (RU 2005 4243).
@@ -1555,7 +1555,7 @@ Allegato
 [^185]: Abrogato dall’all. n. II dell’O del 17 ago. 2005 sul trasporto aereo, con effetto dal 5 set. 2005 (RU 2005 4243).
 [^186]: Introdotto dall’all. n. II dell’O del 17 ago. 2005 sul trasporto aereo, in vigore dal 5 set. 2005 (RU 2005 4243).
 [^187]: Introdotta dal n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 739).
-[^188]: Nuovo testo giusta il n. I dell’O del 17 feb. 2016, in vigore dal 1° apr. 2016 (RU 2016 739).
+[^188]: Nuovo testo giusta il n. II dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
 [^189]: Introdotto dal n. I dell’O del 17 feb. 2016, in vigore dal 1° gen. 2017 (RU 2016 739).
 [^190]: Introdotto dal n. I dell’O del 17 feb. 2016, in vigore dal 1° gen. 2017 (RU 2016 739).
 [^191]: RS 220

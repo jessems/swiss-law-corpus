@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordonnance du 14 novembre 1973 sur l'aviation (OSAv)"
 short: "OSAv"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20221001-fr-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’aviation
 
 (OSAv)[^1]
 
-du 14 novembre 1973 (État le 1<sup>er</sup> octobre 2022)
+du 14 novembre 1973 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -734,8 +734,8 @@ L’autorisation d’exploitation n’est délivrée à un requérant que:
 - a.
   s’il dispose des sûretés suivantes:
   - 1. au titre de sa responsabilité civile en cas de mort ou de lésion corporelle: d’une couverture minimale de 250 000 droits de tirage spéciaux tels qu’ils sont définis par le Fonds monétaire international par passager,
-  - 2.[^145] au titre de sa responsabilité civile en cas de dommage causé à des bagages: d’une couverture minimale de 1131 droits de tirage spéciaux par passager,
-  - 3.[^146] au titre de sa responsabilité civile en cas de dommage causé à des marchandises: d’une couverture minimale de 19 droits de tirage spéciaux par kilogramme, et
+  - 2.[^145] au titre de sa responsabilité civile en cas de dommage causé à des bagages: d’une couverture minimale de 1288 droits de tirage spéciaux par passager,
+  - 3.[^146] au titre de sa responsabilité civile en cas de dommage causé à des marchandises: d’une couverture minimale de 22 droits de tirage spéciaux par kilogramme, et
 - b. s’il prouve qu’il est couvert, au titre de sa responsabilité civile, jusqu’à concurrence des montants visés à la let. a. [^147]
 
 <sup>2</sup> Le contrat d’assurance doit contenir la disposition suivante: Si le contrat prend fin avant l’échéance indiquée dans l’attestation d’assurance, la compagnie d’assurance s’engage à couvrir les prétentions en dommages intérêts dans les conditions définies par le contrat jusqu’au moment du retrait de l’autorisation, mais au plus pendant quinze jours après que l’OFAC a été informé de l’expiration du contrat; est réputé moment du retrait le jour où la décision de retrait entre en vigueur.
@@ -1227,7 +1227,7 @@ L’attestation de la couverture indique le montant de la couverture, la durée 
 
 ###### Art. 132a Couverture minimale de responsabilité civile envers les passagers[^188]
 
-- [tab] <sup>1</sup> La couverture minimale au titre de la responsabilité civile de l’exploitant d’un aéronef envers les passagers est de 250 000 droits de tirage spéciaux par passager. Dans le cadre de l’exploitation non commerciale d’un aéronef dont le poids au décollage est inférieur ou égal à 2700 kg, la couverture minimale peut être inférieure à cette somme, mais elle doit être au minimum de 113 100 droits de tirage spéciaux par passager.[^189]
+- [tab] <sup>1</sup> La couverture minimale au titre de la responsabilité civile de l’exploitant d’un aéronef envers les passagers est de 250 000 droits de tirage spéciaux par passager. Dans le cadre de l’exploitation non commerciale d’un aéronef dont le poids au décollage est inférieur ou égal à 2700 kg, la couverture minimale peut être inférieure à cette somme, mais elle doit être au minimum de 128 821 droits de tirage spéciaux par passager.[^189]
 
 <sup>2</sup> En cas d’exploitation non commerciale d’un aéronef sans passager, on peut renoncer à la couverture au titre de la responsabilité civile envers les passagers.
 
@@ -1515,8 +1515,8 @@ Annexe
 [^142]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
 [^143]: Ces documents peuvent en outre être commandés ou acquis par abonnement dans le commerce ou sur le site Internet de l’OACI (www.icao.int).
 [^144]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^145]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 739).
-[^146]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 739).
+[^145]: Nouvelle teneur selon le ch. II de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
+[^146]: Nouvelle teneur selon le ch. II de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
 [^147]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
 [^148]: Abrogé par le ch. I de l’O du 17 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 739).
 [^149]: Nouvelle teneur selon l’annexe ch. II de l’O du 17 août 2005 sur le transport aérien , en vigueur depuis le 5 sept. 2005 (RO 2005 4243).
@@ -1559,7 +1559,7 @@ Annexe
 [^186]: Abrogé par l’annexe ch. II de l’O du 17 août 2005 sur le transport aérien, avec effet au 5 sept. 2005 (RO 2005 4243).
 [^187]: Introduit par l’annexe ch. II de l’O du 17 août 2005 sur le transport aérien, en vigueur depuis le 5 sept. 2005 (RO 2005 4243).
 [^188]: Introduit par le ch. I de l’O du 17 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 739).
-[^189]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 739).
+[^189]: Nouvelle teneur selon le ch. II de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
 [^190]: Introduit par le ch. I de l’O du 17 fév. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 739).
 [^191]: Introduit par le ch. I de l’O du 17 fév. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 739).
 [^192]: RS 220
