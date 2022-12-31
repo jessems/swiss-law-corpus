@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "RiB 121.150"
 title: "Reglement über die Erhebung von Gebühren im Einbürgerungsverfahren"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211533/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/240887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4865"
 format: "pdf"
 ---
 
-Einbürgerungsverfahren: Gebührenreglement
-
 RiB 121.150
 
+Bürgerrecht
+
 Reglement über die Erhebung von Gebühren im Einbürgerungsverfahren
-Vom 23. November 2018 (Stand 1. Januar 2022)
+Vom 23. November 2018 (Stand 1. Januar 2023)
 Der Bürgerrat Riehen,
 gestützt auf § 26 Abs. 2 des Bürgerrechtsgesetzes (BüRG) vom 19. Oktober 2017 1),
 erlässt folgendes Reglement:
@@ -27,21 +27,20 @@ Im Einbürgerungsverfahren erhebt die Bürgerratskanzlei folgende Kanzleigebühr
 
 I. Kanzleigebühren
 1. Für die Behandlung von Bürgerrechtsbegehren:
-a)
+a) *
 Von ausländischen Bewerberinnen und Bewerbern über 25 Jahren
-CHF 1'950
-b)
+CHF 1'700
+b) *
 Von jungen ausländischen Bewerberinnen und Bewerbern unter 25 Jahren
-CHF 1'250
-2)
-c)
+CHF 1'000
+c) *
 Von Schweizer Bürgerinnen und Bürgern
-CHF 950
+CHF 700
 d)
 Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen
 Gesuchseinreichung von den Gebühren befreit. Die Kosten werden vom Kanton getragen.
 Müssen die Bewerberinnen und Bewerber mehr als einmal vorgeladen werden, so erhöht sich die
-vorgenannte Gebühr für jede weitere Vorladung um CHF 550.
+vorgenannte Gebühr für jede weitere Vorladung um CHF 350. 2)
 2
 
 2. Für die Behandlung von Gesuchen
@@ -68,6 +67,120 @@ Dieses Reglement ersetzt das Reglement über die Erhebung von Gebühren im Einb�
 2)
 
 SG 121.100
-Die Bürgerratskanzlei erhebt für die Behandlung von Bürgerrechtsbegehren von Schweizer Bürgerinnen und Bürgern temporär folgende reduzierte Kanzleigebühr: CHF 500. Die temporäre Gebührenreduktion tritt am 1. Januar 2022 in Kraft und gilt bis zum 31. Dezember 2022; Bürger ratsbeschluss vom 12. Mai 2021 (KB 25.08.2021).
+Fassung vom 6. Mai 2022, in Kraft seit 1. Januar 2023 (KB 24.08.2021)
 
 1
+
+RiB 121.150
+
+Bürgerrecht
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+23.11.2018
+
+21.02.2019
+
+Erlass
+
+Erstfassung
+
+KB 16.02.2019
+
+06.05.2022
+
+01.01.2023
+
+§ 1 Abs. 1, lit. a)
+
+geändert
+
+KB 24.08.2021
+
+06.05.2022
+
+01.01.2023
+
+§ 1 Abs. 1, lit. b)
+
+geändert
+
+KB 24.08.2021
+
+06.05.2022
+
+01.01.2023
+
+§ 1 Abs. 1, lit. c)
+
+geändert
+
+KB 24.08.2021
+
+2
+
+RiB 121.150
+
+Bürgerrecht
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+23.11.2018
+
+21.02.2019
+
+Erstfassung
+
+KB 16.02.2019
+
+§ 1 Abs. 1, lit. a)
+
+06.05.2022
+
+01.01.2023
+
+geändert
+
+KB 24.08.2021
+
+§ 1 Abs. 1, lit. b)
+
+06.05.2022
+
+01.01.2023
+
+geändert
+
+KB 24.08.2021
+
+§ 1 Abs. 1, lit. c)
+
+06.05.2022
+
+01.01.2023
+
+geändert
+
+KB 24.08.2021
+
+3
