@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2021-03-16"
-source: "https://www.lexfind.ch/tolv/207586/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14123"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 853.11
 
 Jagdverordnung
-vom 19. Mai 2015 (Stand 16. März 2021)
+vom 19. Mai 2015 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -197,7 +197,6 @@ III. Jagdgesellschaft und Hegegemeinschaft
 Art. 12
 
 (3.)
-
 (3.1.)
 
 Aufgaben
@@ -228,14 +227,15 @@ Pächter sowie die Jagdgäste mit Fähigkeitsausweis, bei denen die Jagdgesellsc
 2
 
 Art. 13
-1
 
 Organisation
 a) Vertretung
 
-Die Jagdgesellschaft ernennt eine Pächterin oder einen Pächter zum Obmann.
+Die Jagdgesellschaft ernennt eine Pächterin oder einen Pächter zur Obfrau
+oder zum Obmann.*
+1
 
-Der Obmann vertritt die Jagdgesellschaft in öffentlich-rechtlichen Jagdangelegenheiten, soweit die Jagdgesellschaft nichts anderes bestimmt.
+Die Obfrau oder der Obmann vertritt die Jagdgesellschaft in öffentlich-rechtlichen Jagdangelegenheiten, soweit die Jagdgesellschaft nichts anderes bestimmt.*
 2
 
 4
@@ -243,7 +243,7 @@ Der Obmann vertritt die Jagdgesellschaft in öffentlich-rechtlichen Jagdangelege
 853.11
 Die Jagdgesellschaft teilt die Ernennung dem Amt für Natur, Jagd und Fischerei
 mit. Solange dies nicht erfolgt ist, gilt die Vertreterin oder der Vertreter aus der
-Bewerbung als Obmann.
+Bewerbung als Obfrau oder Obmann.*
 3
 
 Art. 14
@@ -320,13 +320,14 @@ Die Hegegemeinschaft kann die Beschlussfassung und die Stimmkraft anders regeln.
 3
 
 Art. 20
-1
 
 c) Vertretung
 
-Die Hegegemeinschaft ernennt eine Pächterin oder einen Pächter zum Obmann.
+Die Hegegemeinschaft ernennt eine Pächterin oder einen Pächter zur Obfrau
+oder zum Obmann.*
+1
 
-Der Obmann vertritt die Hegegemeinschaft in öffentlich-rechtlichen Jagdangelegenheiten, soweit die Hegegemeinschaft nichts anderes bestimmt.
+Die Obfrau oder der Obmann vertritt die Hegegemeinschaft in öffentlich-rechtlichen Jagdangelegenheiten, soweit die Hegegemeinschaft nichts anderes bestimmt.*
 2
 
 3. Sanktionen
@@ -495,7 +496,6 @@ V. Lebensraum und Lebensgemeinschaft
 Art. 34
 
 (5.)
-
 (5.1.)
 
 Vorhaben im Lebensraum von Wild
@@ -553,12 +553,11 @@ Der Beitrag beträgt höchstens 80 Prozent der anrechenbaren Kosten.
 9
 
 853.11
-Anrechenbar sind Kosten und Eigenleistungen des Projektträgers, abzüglich von
-Beiträgen Dritter.
+Anrechenbar sind Kosten und Eigenleistungen der Projektträgerin oder des
+Projektträgers, abzüglich von Beiträgen Dritter.*
 2
 
-Nicht anrechenbar sind Ertragsausfälle des Projektträgers oder Dritter, die durch
-eine Massnahme ausgelöst werden.
+Nicht anrechenbar sind Ertragsausfälle der Projektträgerin oder des Projektträgers oder Dritter, die durch eine Massnahme ausgelöst werden.*
 3
 
 Art. 39
@@ -576,7 +575,7 @@ Beiträge werden nicht oder nur teilweise ausbezahlt oder zurückgefordert, wenn
 a) sie zweckwidrig verwendet werden;
 b) die Massnahme nicht fristgerecht oder mangelhaft umgesetzt wird;
 c) Bedingungen für den gewährten Beitrag nicht eingehalten werden;
-d) die Massnahme durch Verschulden des Projektträgers unwirksam wird.
+d)* die Massnahme durch Verschulden der Projektträgerin oder des Projektträgers unwirksam wird.
 1
 
 3. Beeinträchtigung
@@ -628,7 +627,6 @@ VI. Jagdplanung und Jagdbetrieb
 Art. 43
 
 (6.)
-
 (6.1.)
 
 Inhalt und Bedeutung
@@ -1095,12 +1093,21 @@ Der Vollzugsbeginn wird nicht aufgeführt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 13, Abs. 1
+Art. 13, Abs. 2
+Art. 13, Abs. 3
+Art. 20, Abs. 1
+Art. 20, Abs. 2
 Art. 24, Abs. 2
 Art. 24, Abs. 2
 Art. 24, Abs. 3
 Art. 24, Abs. 3
 Art. 26, Abs. 1
 Art. 26, Abs. 1
+Art. 38, Abs. 2
+Art. 38, Abs. 3
+Art. 40, Abs. 1, d)
+Anhang 2
 
 Änderungstyp
 Grunderlass
@@ -1110,31 +1117,66 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2015-064
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
 2020-015
---2020-015
---2020-015
----
+----2020-015
+2020-015
+--2022-061
+2022-061
+2022-061
+2022-061
 
 Erlassdatum
 19.05.2015
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 31.03.2020
 31.03.2020
 31.03.2020
 31.03.2020
 31.03.2020
 31.03.2020
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Vollzugsbeginn
 01.04.2016
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 16.03.2020
 16.03.2021
-16.03.2020
 16.03.2021
 16.03.2020
+16.03.2020
 16.03.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderungstyp
 Grunderlass
@@ -1144,13 +1186,30 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2015-064
 2020-015
+----2020-015
 --2020-015
---2020-015
----
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
+2022-061
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1161,15 +1220,33 @@ Erlassdatum
 31.03.2020
 31.03.2020
 31.03.2020
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Vollzugsbeginn
 01.04.2016
 16.03.2020
 16.03.2021
-16.03.2020
 16.03.2021
 16.03.2020
 16.03.2021
+16.03.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Bestimmung
 Erlass
@@ -1179,6 +1256,15 @@ Art. 24, Abs. 3
 Art. 24, Abs. 3
 Art. 26, Abs. 1
 Art. 26, Abs. 1
+Art. 13, Abs. 1
+Art. 13, Abs. 2
+Art. 13, Abs. 3
+Art. 20, Abs. 1
+Art. 20, Abs. 2
+Art. 38, Abs. 2
+Art. 38, Abs. 3
+Art. 40, Abs. 1, d)
+Anhang 2
 
 19
 
@@ -1369,9 +1455,9 @@ Gemeinde
 113 Wattwil-Schattenhalb
 114 Wattwil-Sonnenhalb
 115 Lichtensteig
-116 Oberhelfenschwil
-117 Hemberg-Ost
-118 Hemberg-West
+116 Oberhelfenschwil2
+117 Hemberg-Ost2
+118 Hemberg-West2
 119 St. Peterzell
 120 Krinau
 121 Bütschwil
@@ -1382,14 +1468,14 @@ Gemeinde
 126 Müselbach
 127 Gähwil
 128 Dietschwil
-129 Wilket-Reitenberg
-130 Bildberg
-131 Nassen-Ruer
+129 Wilket-Reitenberg 2
+130 Bildberg 2
+131 Nassen-Ruer 2
 132 Ganterschwil
 137 Degersheim
 150 Wattwil-Schönenberg
 151 Wattwil-Tweralp
-202 Kantonales Wildasyl Tössstock
+202 Kantonales Wildasyl Tössstock2
 
 Amden
 Amden
@@ -1408,9 +1494,9 @@ Ebnat-Kappel
 Wattwil
 Wattwil
 Lichtensteig
-Oberhelfenschwil
-Hemberg
-Hemberg
+Neckertal
+Neckertal
+Neckertal
 Neckertal
 Wattwil
 Bütschwil-Ganterschwil
@@ -1421,14 +1507,16 @@ Mosnang
 Kirchberg
 Kirchberg
 Kirchberg
-Mogelsberg
-Mogelsberg
-Mogelsberg
+Neckertal
+Neckertal
+Neckertal
 Bütschwil-Ganterschwil
 Degersheim
 Wattwil
 Wattwil
-Goldingen, Mosnang
+Eschenbach, Mosnang
+
+2	Geändert durch Abschnitt II Ziff. 5 des V. Nachtrags zur Strafprozessverordnung vom 6. Dezember 2022, nGS 2022-061 (sGS 962.11).
 
 853.11
 Anhang 3
