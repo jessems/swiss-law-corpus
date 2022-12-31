@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221681/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/237616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 für die Berufsbildung
-Vom 17. März 2009 (Stand 1. Januar 2022)
+Vom 17. März 2009 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) und § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni 20022),
+17. Mai 19841) und das Bildungsgesetz vom 6. Juni 20022),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -141,7 +141,7 @@ Berufsleute.
 Zudem können weitere berufsintegrierende Programme zur Deckung eines
 spezifischen Bedarfs angeboten werden.
 § 3c *
-Datenschutz (§ 4b Bildungsgesetz vom 6. Juni 2002 6))
+Datenschutz (§ 4b Bildungsgesetz vom 6. Juni 20026))
 1
 Im Rahmen der Berufsintegration werden ausschliesslich Daten erhoben, die
 zur Sicherung des Ausbildungserfolges notwendig sind. Namentlich werden
@@ -184,7 +184,7 @@ Hauptabteilung Berufsbildung der Dienststelle BMH die dafür notwendige Bildungs
 2
 Mehrere Betriebe können sich zu einem Lehrbetriebsverbund zusammenschliessen.
 3
-Plant ein Betrieb, mehr Ausbildungsverhältnisse anzubieten als in den Verordnungen über die berufliche Grundbildung vorgesehen sind, so ist dafür vor gängig eine Ausnahmebewilligung der Hauptabteilung Berufsbildung der
+Plant ein Betrieb, mehr Ausbildungsverhältnisse anzubieten als in den Verordnungen über die berufliche Grundbildung vorgesehen sind, so ist dafür vorgängig eine Ausnahmebewilligung der Hauptabteilung Berufsbildung der
 Dienststelle BMH einzuholen. *
 4
 Die Bildungsbewilligung kann entzogen, sistiert oder mit Auflagen verbunden
@@ -228,7 +228,7 @@ GS 36.1022
 § 6
 Beginn der beruflichen Grundbildung
 1
-Ein Ausbildungsverhältnis beginnt in der Regel mit dem Beginn des Schuljah res.
+Ein Ausbildungsverhältnis beginnt in der Regel mit dem Beginn des Schuljahres.
 § 7
 Änderungen der Probe- und Lehrzeit
 1
@@ -236,7 +236,7 @@ Die Verlängerung der Probezeit zu Beginn der beruflichen Grundbildung über
 3 Monate hinaus sowie die Verlängerung oder Verkürzung der Lehrzeit bedürfen der Genehmigung der Hauptabteilung Berufsbildung der Dienststelle
 BMH. *
 § 8
-Auflösung des Lehrvertrages
+Auflösung des Lehrvertrags
 1
 Beabsichtigt eine Vertragspartei, den Lehrvertrag einseitig aufzulösen, versucht die Hauptabteilung Berufsbildung der Dienststelle BMH zu vermitteln. *
 2
@@ -535,7 +535,7 @@ Berufsattest anderer Richtung: 14;
 c.
 Stützkurse und Freikurse: 12;
 d. * Brückenangebote:
-1. * schulisches Profil: 18;
+1. * schulisches Profil: 14;
 2. * kombiniertes Profil: 14;
 3. * integratives Profil: 14.
 3
@@ -736,7 +736,7 @@ GS 36.1022
 
 681.11
 
-Die mit der fachkundigen individuellen Begleitung beauftragte Lehrperson begleitet die Lernenden an allen Lernorten und ist Koordinations- und Triagestel le.
+Die mit der fachkundigen individuellen Begleitung beauftragte Lehrperson begleitet die Lernenden an allen Lernorten und ist Koordinations- und Triagestelle.
 6
 Der Besuch der Stützkurse und die fachkundige individuelle Begleitung sind
 kostenlos.
@@ -797,12 +797,12 @@ Die Lernenden sind verpflichtet, die zuständige Lehrperson frühzeitig über be
 § 40
 Unterrichtsbesuche
 1
-Erziehungsberechtigte können - in der Regel nach vorheriger Absprache mit
-der Lehrerin oder dem Lehrer - den Schulunterricht besuchen.
+Erziehungsberechtigte können – in der Regel nach vorheriger Absprache mit
+der Lehrerin oder dem Lehrer – den Schulunterricht besuchen.
 § 41
 Informationspflicht
 1
-Die Erziehungsberechtigten sind verpflichtet, die zuständige Lehrperson frühzeitig über besondere Umstände zu informieren, die ihre nicht volljährigen Kin der in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
+Die Erziehungsberechtigten sind verpflichtet, die zuständige Lehrperson frühzeitig über besondere Umstände zu informieren, die ihre nicht volljährigen Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
 § 41a * Kostenbeiträge
 1
 Die Erziehungsberechtigten tragen mit ihren Beiträgen die Kosten für Unterrichtsmittel und Schulveranstaltungen, sofern diese gemäss Lehrvertrag nicht
@@ -930,7 +930,7 @@ zu.
 b.
 Sie genehmigt die Stundenpläne.
 c.
-Sie besucht die Lehrerinnen und Lehrer im Unterricht und beurteilt die sen.
+Sie besucht die Lehrerinnen und Lehrer im Unterricht und beurteilt diesen.
 d.
 Sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
 die Personalakten.
@@ -1085,7 +1085,7 @@ für eine Amtszeit von 2 Jahren gewählt wird. Eine Wiederwahl ist möglich.
 § 56
 Unterrichtsbesuche
 1
-Die Mitglieder des Schulrats können an ihrer Schule – in der Regel nach vor heriger Absprache -–Unterrichtsbesuche durchführen.
+Die Mitglieder des Schulrats können an ihrer Schule – in der Regel nach vorheriger Absprache -–Unterrichtsbesuche durchführen.
 § 57
 Jährliche Finanzkompetenz
 1
@@ -1185,7 +1185,7 @@ Antrag an die Schulleitung auf Versetzung einer oder eines Lernenden.
 Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der oder dem Lernenden zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der
 Schulleitung.
 3
-Macht das Verhalten einer oder eines Lernenden eine Weiterführung des Un terrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung
+Macht das Verhalten einer oder eines Lernenden eine Weiterführung des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung
 die sofortige Versetzung der oder des fehlbaren Lernenden in eine andere
 Klasse oder die Freistellung zur Arbeit im Lehrbetrieb für die Dauer des Verfahrens beantragen.
 § 63
@@ -1322,8 +1322,8 @@ GS 36.1022
 
 26
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1720,7 +1720,7 @@ GS 36.1022
 681.11
 
 27
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2147,7 +2147,7 @@ GS 36.1022
 681.11
 
 28
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2307,6 +2307,16 @@ geändert
 
 GS 2021.118
 
+15.11.2022
+
+01.01.2023
+
+§ 25 Abs. 2, lit. d., 1.
+
+geändert
+
+GS 2022.087
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -2318,7 +2328,7 @@ GS 36.1022
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2715,7 +2725,7 @@ GS 36.1022
 30
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2792,6 +2802,16 @@ GS 2019.035
 geändert
 
 GS 2019.035
+
+§ 25 Abs. 2, lit. d., 1.
+
+15.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.087
 
 § 25 Abs. 2, lit. d., 2.
 
@@ -3123,16 +3143,6 @@ geändert
 
 GS 2021.118
 
-§ 59 Abs. 1, lit. e.
-
-14.12.2021
-
-01.01.2022
-
-geändert
-
-GS 2021.118
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -3142,13 +3152,23 @@ GS 36.1022
 31
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 59 Abs. 1, lit. e.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 59 Abs. 1, lit. f.
 
