@@ -1,336 +1,192 @@
 ---
 jurisdiction: "UR"
 number: "40.1402"
-title: "GESETZ über die obligatorische Gebäudeversicherung"
+title: "Gesetz über die obligatorische Gebäudeversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/90039/de"
+version: "2023-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.1402/versions/470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18149"
-format: "pdf"
+format: "lexwork"
 ---
 
 40.1402
-GESETZ
-über die obligatorische Gebäudeversicherung
-(Gebäudeversicherungsgesetz)
-(vom 7. März 19931; Stand am 1. Januar 2008)
+
+Gesetz<br>über die obligatorische Gebäudeversicherung
+
+(Gebäudeversicherungsgesetz, GVG)
+
+Vom 25.09.2022 (Stand 01.01.2023)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 90 Absatz 1 der Kantonsverfassung2,
+
+gestützt auf Artikel 90 Absatz 1 der Verfassung des Kantons Uri (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Zweck
 
-Zweck, Geltungsbereich
+<sup>1</sup> Dieses Gesetz bezweckt, die im Kanton Uri gelegenen Gebäude wertrichtig gegen Feuer- und Elementarschäden zu versichern.
 
-1 Dieses Gesetz will sicherstellen, dass die im Kanton Uri gelegenen
+###### Artikel 2 Definitionen
 
-Gebäude wertrichtig gegen Feuer- und Elementarschäden versichert sind.
-2 Wo dieses Gesetz für Personen die männliche Form wählt, gilt es auch für
+<sup>1</sup> Gebäude ist jedes nicht bewegliche Erzeugnis der Bautätigkeit samt seinen Bestandteilen, das überdacht ist, nutzbaren Raum birgt und als Dauereinrichtung erstellt wurde. Auch der Rohbau für ein Gebäude im oben erwähnten Sinn fällt unter diesen Begriff.
 
-weibliche Personen.
-Artikel 2
+<sup>2</sup> Feuerschäden sind Schäden, die entstehen durch Brand, Rauch, Blitzschlag oder Explosion.
 
-Definitionen
+<sup>3</sup> Elementarschäden sind die in der Aufsichtsverordnung (SR 961.011) aufgezählten versicherten Elementarschäden.
 
-1 Gebäude ist jedes nicht bewegliche Bauwerk, samt seinen Bestandteilen,
+<sup>4</sup> Der Neuwert entspricht den Kosten für die Erstellung des Gebäudes als einzeln erstelltes Objekt in der gleichen Art und Grösse, bei gleichem Ausbaustandard und zu ortsüblichen Preisen am Tag der Schätzung.
 
-das überdacht ist, benutzbaren Raum birgt und als Dauereinrichtung erstellt
-wurde.
-2 Feuerschäden sind Schäden, die entstehen durch Brand, Rauch, Blitz-
+<sup>5</sup> Der Zeitwert entspricht dem Wert, den das Gebäude zum Zeitpunkt eines Schadens noch besitzt. Dabei wird vom Neuwert des Gebäudes der Wertverlust auf Grundlage von Alter und Abnutzung abgezogen.
 
-schlag und Explosion.
+# 2 Versicherungspflicht
 
-3 Elementarschäden sind Schäden, die entstehen durch Hochwasser, Über-
+###### Artikel 3 Grundsatz
 
-schwemmung, Sturm, Hagel, Lawine, Schneedruck, Felssturz, Steinschlag
-und Erdrutsch.
-4 Als Neuwert der Gebäude gilt der ortsübliche Bauwert.
-5 Als Zeitwert der Gebäude gilt der Neuwert abzüglich Wertverminderung
+<sup>1</sup> Die Eigentümerinnen und Eigentümer sind verpflichtet, Gebäude gegen Feuer- und Elementarschäden bei einem Versicherungsunternehmen geäss dem Versicherungsaufsichtsgesetz (SR 961.01) zu versichern.
 
-durch Alter oder Abnützung.
+###### Artikel 4 Ausnahmen
 
-1
-2
+<sup>1</sup> Von der Versicherungspflicht sind ausgenommen:
 
-AB vom 29. Januar 1993
-RB 1.1101
+- a) Gebäude des Bundes und seiner Anstalten
+- b) Kirchen und Kapellen
+- c) Gebäude, deren Neuwert unter 50'000 Franken liegt
 
-1
+<sup>2</sup> Auf Gesuch hin von der Versicherungspflicht ausgenommen sind:
 
-40.1402
-2. Abschnitt:
+- a) Alpgebäude und Ställe, die für die Landwirtschaft nicht mehr betriebsnotwendig und keinem anderen Zweck nutzbar gemacht worden sind
+- b) Objekte, die leer stehen, nicht mehr benutzt werden und zum Abbruch bestimmt sind
 
-Versicherungspflicht
+<sup>3</sup> Auf Antrag der kantonalen Gebäudeversicherungskommission kann der Regierungsrat weitere Gebäude oder Gebäudearten von der Versicherungspflicht ausnehmen, wenn wichtige Gründe dafür vorliegen.
 
-Artikel 3
+# 3 Beginn und Ende der Versicherungspflicht und Versicherungswert
 
-Grundsatz
+###### Artikel 5 Beginn und Ende der Versicherungspflicht
 
-Die Eigentümer sind verpflichtet, Gebäude gegen Feuer- und Elementarschäden entsprechend den Bestimmungen dieses Gesetzes zu versichern.
-Artikel 4
+<sup>1</sup> Neubauten sowie wertvermehrende Um- und Erneuerungsbauten sind mit dem Beginn der Bauarbeiten zu versichern.
 
-Ausnahmen
+<sup>2</sup> Die Versicherungspflicht endet mit dem Abbruch oder Totalschaden eines Gebäudes oder mit Gewährung einer Ausnahme nach Artikel 4.
 
-1 Von der Versicherungspflicht sind ausgenommen:
+###### Artikel 6 Neuwert, Zeitwert
 
-a) Gebäude des Bundes und seiner Anstalten;
-b) Kirchen und Kapellen;
-c) Gebäude, deren Neuwert unter 50 000 Franken liegt;3
-d) Alpgebäude und Ställe, die für die Landwirtschaft nicht mehr betriebsnotwendig und keinem anderen Zweck nutzbar gemacht worden sind; 4
-e) Objekte, die leer stehen, nicht mehr benutzt werden und zum Abbruch
-bestimmt sind.5
-2 Der Regierungsrat kann den Grenzbetrag gemäss Absatz 1 Buchstabe c
+<sup>1</sup> Die Gebäude sind zum Neuwert zu versichern.
 
-aufgrund der Teuerung alle fünf Jahre neu festsetzen und weitere Gebäudearten von der Versicherungspflicht ausnehmen, sofern sich dies als angezeigt erweist.
-3. Abschnitt:
+<sup>2</sup> Beträgt der Zeitwert beim Versicherungsabschluss weniger als 50 Prozent des Neuwerts, kann die Versicherung zum Zeitwert abgeschlossen werden.
 
-Versicherungsbeginn und Versicherungswert
+###### Artikel 7 Jährliche Summenanpassung
 
-Artikel 5
+<sup>1</sup> Die Versicherung zum Neuwert ist so abzuschliessen, dass die Versicherungssumme jährlich der Entwicklung des Zürcher Indexes der Wohnbaupreise angepasst wird.
 
-Beginn der Versicherungspflicht
+# 4 Durchführung der Versicherung
 
-Neubauten sowie wertvermehrende Um- und Erneuerungsbauten sind mit
-dem Beginn der Bauarbeiten zu versichern.
-Artikel 6
+###### Artikel 8 Vereinbarung mit privaten Versicherungsunternehmungen
 
-Neuwert, Zeitwert
+<sup>1</sup> Der Regierungsrat schliesst mit den Versicherungsunternehmen, die im Kanton Uri eine Feuer- und Elementarversicherung anbieten und im Schweizerischen Versicherungsverband (SVV) zusammengeschlossen sind, eine Vereinbarung ab. Weitere Versicherungsunternehmen, die im Kanton Uri eine Feuer- und Elementarversicherung anbieten möchten, sind verpflichtet, sich dieser Vereinbarung anzuschliessen.
 
-1 Die Gebäude sind zum Neuwert zu versichern.
-2 Beträgt der Zeitwert beim Versicherungsabschluss weniger als 50 Prozent
+<sup>2</sup> In der Vereinbarung ist zu regeln, dass die Versicherungsunternehmen:
 
-des Neuwertes, kann die Versicherung zum Zeitwert abgeschlossen
-werden.
+- a) alle bei ihnen beantragten Gebäudeversicherungen einzeln oder gemeinsam gestützt auf die Prämienverfügung der Eidgenössischen Finanzaufsicht (FINMA) für alle Versicherungsunternehmen einheitlich und verbindlich sowie nach den Bedingungen dieses Gesetzes abschliessen
+- b) gemeinsam und auf ihre Kosten eine Fachstelle einsetzen, der sie alle bei ihnen versicherten oder zur Versicherung beantragten Gebäude zur Ermittlung des Versicherungswerts im Sinne des Artikels 6 zur fachkundigen Schätzung melden
+- c) Fälle, in denen die Gebäudeeigentümerin oder der Gebäudeeigentümer den von der Fachstelle ermittelten Versicherungswert nicht akzeptiert, der kantonalen Gebäudeversicherungskommission melden
+- d) der kantonalen Gebäudeversicherungskommission jährlich einen Bericht über die Durchführung dieses Gesetzes erstatten und
+- e) Risiken, die von keinem Versicherungsunternehmen einzeln übernommen werden, gemeinsam tragen
 
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-4
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-5
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-3
+<sup>3</sup> Mit der Vereinbarung garantiert der Kanton den beteiligten Versicherungsunternehmen ausstehende Prämien der obligatorischen Feuer- und Elementarversicherung zu übernehmen. Hat das Versicherungsunternehmen die Prämienleistung der Feuer- und Elementarversicherung fruchtlos gepfändet oder erscheint eine Betreibung aussichtlos, so bezahlt der Kanton dem Versicherungsunternehmen die ausstehende Prämie, wenn dieses mit einer schriftlichen Abtretungserklärung den Kanton ermächtigt, die Prämienleistung für sich einzufordern.
 
-2
+<sup>4</sup> Mit der Übernahme der Prämienleistung durch den Kanton gemäss Absatz 3 verpflichten sich die Versicherungsunternehmen, die Versicherungsleistung für die obligatorischen Feuer- und Elementarversicherung für die Versicherungsnehmerin oder den Versicherungsnehmer weder aufzuheben noch zu suspendieren.
 
-40.1402
-Artikel 7
+<sup>5</sup> Für die Prämienbeträge gemäss Absatz 3, die der Kanton bezahlt hat, steht ihm ein gesetzliches Pfandrecht am versicherten Gebäude zu. Dieses Pfandrecht ist innerhalb eines Jahrs nach Bezahlung der Prämie durch den Kanton im Grundbuch einzutragen.
 
-Automatische Summenanpassung
+###### Artikel 9 Auskunftspflicht
 
-Die Versicherung zum Neuwert ist so abzuschliessen, dass die Versicherungssumme automatisch der Entwicklung des Zürcher Gesamt-Baukostenindexes angepasst wird.
-4. Abschnitt:
+<sup>1</sup> Die Gebäudeeigentümerinnen und Gebäudeeigentümer sind verpflichtet, den kantonalen Vollzugsorganen und der Fachstelle Auskunft zu erteilen. Sie haben den Mitarbeitenden der Fachstelle zur Ermittlung des Versicherungswerts Zutritt ins Gebäude zu gewähren.
 
-Durchführung der Versicherung
+###### Artikel 10 Ersatzlösung
 
-Artikel 8
+<sup>1</sup> Kommt die Vereinbarung nach Artikel 8 nicht zustande oder wird sie aufgehoben, trifft der Landrat auf dem Verordnungsweg eine Ersatzlösung.
 
-Vereinbarung mit privaten Versicherern
+# 5 Vollzug
 
-1 Der Regierungsrat schliesst mit den Versicherern, die im Schweizerischen
+###### Artikel 11 Regierungsrat
 
-Versicherungsverband (SVV) zusammengeschlossen und im Kanton Uri
-tätig sind, eine Vereinbarung ab. Weitere im Kanton Uri tätige Versicherer
-können sich dieser Vereinbarung anschliessen. 6
-2 In der Vereinbarung ist zu regeln, dass die Versicherer:
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug dieses Gesetzes aus.
 
-a) alle bei ihnen beantragten Gebäudeversicherungen einzeln oder
-gemeinsam aufgrund der vom Bundesamt für Privatversicherungswesen
-genehmigten allgemeinen Versicherungsbedingungen und Prämientarife
-sowie nach den Bedingungen dieses Gesetzes abschliessen;
-b) gemeinsam eine mit Schätzern besetzte Fachstelle einsetzen, der sie
-alle bei ihnen versicherten oder zur Versicherung beantragten Gebäude
-zur Ermittlung des Versicherungswertes im Sinne des Artikels 6 des
-Gesetzes melden;
-c) Fälle, in denen der Gebäudeeigentümer den von der Fachstelle ermittelten Versicherungswert nicht akzeptiert, der kantonalen Gebäudeversicherungskommission melden;
-d) der kantonalen Gebäudeversicherungskommission jährlich einen Bericht
-über die Durchführung dieses Gesetzes erstatten;
-e) Risiken, die von keinem Versicherer einzeln übernommen werden,
-gemeinsam tragen, und
-f) die Folgekosten gemäss Buchstabe b übernehmen.
-3 Mit der Vereinbarung garantiert der Kanton den beteiligten Versicherern
+<sup>2</sup> Überdies hat er:
 
-die Prämienleistung der Versicherungsnehmer. Hat der Versicherer den
-Versicherungsnehmer für die Prämienleistung fruchtlos gepfändet, so
-bezahlt der Kanton dem Versicherer die ausstehende Prämie, wenn dieser
-mit einer schriftlichen Abtretungserklärung den Kanton ermächtigt, die
-Prämienleistung vom Versicherten für sich einzufordern.
-4 Für die Prämienbeträge gemäss Absatz 3, die der Kanton bezahlt hat,
+- a) die kantonale Gebäudeversicherungskommission zu wählen und
+- b) die Vereinbarung mit den privaten Versicherungsunternehmen abzuschliessen
 
-steht ihm ein gesetzliches Pfandrecht am versicherten Gebäude zu. Dieses
+<sup>3</sup> Der Regierungsrat kann zum Vollzug dieses Gesetzes ein Reglement erlassen.
 
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-6
+###### Artikel 12 Kantonale Gebäudeversicherungskommission
 
-3
+<sup>1</sup> Die kantonale Gebäudeversicherungskommission besteht aus dem Präsidium und zwei bis vier Mitgliedern.
 
-40.1402
-Pfandrecht ist innerhalb eines Jahres nach Bezahlung der Prämie durch den
-Kanton im Grundbuch einzutragen.7
-Artikel 9
+<sup>2</sup> Sie vollzieht dieses Gesetz und ist für alle Aufgaben zuständig, soweit nicht ausdrücklich ein anderes Organ zuständig ist.
 
-Auskunftspflicht
+<sup>3</sup> Die kantonale Gebäudeversicherungskommission hat insbesondere folgende Aufgaben:
 
-Die Gebäudeeigentümer sind verpflichtet, der Fachstelle Auskunft zu
-erteilen. Sie haben den Schätzern zur Ermittlung des Versicherungswertes
-Zutritt ins Gebäude zu gewähren.
-Artikel 10
+- a) sie kann Stichprobenkontrollen durchführen, eine amtliche Versicherungskontrolle wird nicht geführt
+- b) sie bewilligt Ausnahmen von der Versicherungspflicht gemäss Artikel 4 Absatz 2
+- c) sie erhebt bei Widerhandlung gegen den Artikel 16 gegen die Gebäudeeigentümerin oder den Gebäudeeigentümer Strafanzeige oder
+- d) sie kann für Tätigkeiten Gebühren gemäss Gebührenverordnung (RB 3.2512) erheben
 
-Ersatzlösung
+<sup>4</sup> Die Vorsteherin oder der Vorsteher der zuständigen Direktion[^1] führt den Vorsitz der Kommission. Das zuständige Amt[^2] führt das Sekretariat.
 
-Kommt die Vereinbarung im Sinne des Artikels 8 nicht zustande oder wird
-sie aufgehoben, trifft der Landrat auf dem Verordnungsweg eine Ersatzlösung.
-5. Abschnitt:
+###### Artikel 13 Zuständiges Amt
 
-Vollzug
+<sup>1</sup> Das zuständige Amt[^3] klärt bei jedem Liegenschaftsschätzungsfall ab, ob eine Feuer- und Elementarversicherung besteht. Es meldet der kantonalen Gebäudeversicherungskommission alle Gebäudeeigentümerinnen und Gebäudeeigentümer, die keine Feuer- und Elementarversicherung für Gebäude nachweisen können.
 
-Artikel 11
-
-Regierungsrat
+###### Artikel 14 Datenaustausch
 
-1 Der Regierungsrat übt die Oberaufsicht über den Vollzug dieses Gesetzes
-
-aus.
+<sup>1</sup> Die Fachstelle und das zuständige Amt[^4] geben einander im Einzelfall oder im Abrufverfahren die Daten weiter, die sie für die Erfüllung ihrer Aufgabe benötigen.
 
-2 Überdies hat er:
+###### Artikel 15 Rechtspflege
 
-a) die kantonale Gebäudeversicherungskommission zu wählen, und
-b) die Vereinbarung mit den privaten Versicherern abzuschliessen.
-3 Der Regierungsrat kann zum Vollzug dieses Gesetzes ein Reglement
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-erlassen.
+# 6 Strafbestimmungen
 
-Artikel 12
+###### Artikel 16
 
-Kantonale Gebäudeversicherungskommission
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-1 Die kantonale Gebäudeversicherungskommission besteht aus dem Präsi-
+- a) die Versicherungspflicht verletzt (Art. 3 und 4)
+- b) die Regelung über den Beginn und das Ende der Versicherungspflicht missachtet (Art. 5)
+- c) die Versicherung nicht zum vorgeschriebenen Wert abschliesst (Art. 6) sowie
+- d) die Versicherung zum Neuwert nicht mit einer jährlichen Summenanpassung abschliesst (Art. 7)
+- e) die Auskunftspflicht verletzt oder den Zutritt verweigert (Art. 9)
 
-denten und zwei bis vier Mitgliedern.
-2 Sie:
+<sup>2</sup> Die Strafverfolgung richtet sich nach den Bestimmungen über die ordentliche Strafrechtspflege.
 
-a) übt die unmittelbare Aufsicht über den Vollzug dieses Gesetzes aus;
-b) kann Stichprobenkontrollen durchführen;
-c) nimmt von den Versicherern die Meldungen und Berichte nach Artikel 8
-Absatz 2 Buchstabe c und d entgegen, und
+# 7 Schlussbestimmungen
 
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-7
+###### Artikel 17 Aufhebung bisherigen Rechts
 
-4
+<sup>1</sup> Das Gesetz vom 7. März 1993 über die obligatorische Gebäudeversicherung wird aufgehoben.
 
-40.1402
-d) bewilligt Ausnahmen von der Versicherungspflicht gemäss Artikel 4
-Absatz 1 Buchstabe d und e, und8
-e) erhebt bei Widerhandlung gegen den Artikel 14 gegen den Gebäudeeigentümer Strafanzeige.9
-3 Der Vorsteher der zuständigen Direktion 10 führt den Vorsitz der
+###### Artikel 18 Inkrafttreten
 
-Kommission. Das zuständige Amt11 führt das Sekretariat.
-4 …12
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Es tritt am 1. Januar 2023 in Kraft.
 
-Artikel 13
+AB 08.04.2022
 
-Kantonale Liegenschaftsschätzungskommission
+# Änderungstabelle - Nach Beschluss
 
-Die kantonale Liegenschaftsschätzungskommission hat bei jedem Schätzungsfall das Bestehen der Gebäudeversicherung abzuklären. Sie meldet
-der Gebäudeversicherungskommission alle Gebäudeeigentümer, die bei der
-Liegenschaftsschätzung keine Gebäudeversicherung nachweisen können.
-Artikel 13a13 Bekanntgabe von Daten an das Amt für Steuern
-Die Daten der versicherungstechnischen Schätzung werden von der Fachstelle gemäss Artikel 8 dem zuständigen Amt14 für das Schätzungsverfahren
-im Einzelfall oder im Abrufverfahren bekannt gegeben.
-Artikel 13b15 Verfahren
-Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren
-nach der Verordnung über die Verwaltungsrechtspflege 16.
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 25.09.2022 | 01.01.2023 | Erlass | Erstfassung | AB 08.04.2022 |
 
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-9
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-10
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-11
-Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
-12
-Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-13
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-14
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-15
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-16
-RB 2.2345
-8
+# Änderungstabelle - Nach Artikel
 
-5
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.09.2022 | 01.01.2023 | Erstfassung | AB 08.04.2022 |
 
-40.1402
-6. Abschnitt:
-
-Strafbestimmung
-
-Artikel 14
-1 Mit Busse wird bestraft, wer17:
-
-a) die Versicherungspflicht verletzt (Artikel 3 und 4);
-b) die Regelung über den Beginn der Versicherungspflicht missachtet
-(Artikel 5);
-c) die Versicherung nicht zum vorgeschriebenen Wert abschliesst
-(Artikel 6), sowie ;
-d) die Versicherung zum Neuwert nicht mit einer automatischen
-Summenanpassung abschliesst (Artikel 7);
-e) die Auskunftspflicht verletzt oder den Zutritt verweigert (Artikel 9).18
-2 Die Strafverfolgung richtet sich nach den Bestimmungen über die ordent-
-
-liche Strafrechtspflege19.
-7. Abschnitt:
-
-Schlussbestimmungen20
-
-Artikel 15
-
-Änderung bisherigen Rechts
-
-…
-
-21
-
-Artikel 16
-
-Inkrafttreten
-
-1 Dieses Gesetz unterliegt der Volksabstimmung.
-2 Der Regierungsrat beschliesst, wann es in Kraft tritt 22.
-
-Im Namen des Volkes
-Der Landammann: Dr. Hansruedi Stadler
-Der Kanzleidirektor: Dr. Peter Huber
-
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-18
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-19
-RB 2.3221; 3.9222
-20
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-21
-Die Änderung wurde in den entsprechenden Erlass eingefügt.
-22
-Vom Regierungsrat in Kraft gesetzt auf den 1. Oktober 1993 (AB vom 17. September 1993).
-17
-
-6
+[^1]: Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Direktionssekretariat Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+[^4]: Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
