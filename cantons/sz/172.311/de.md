@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206631/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/230406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf-layout"
 ---
@@ -103,7 +103,7 @@ Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpf
 
 <sup>1</sup> Die quellensteuerpflichtige Person kann bei der kantonalen Steuerverwaltung bis zum 31. März des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag um Durchführung einer nachträglichen ordentlichen Veranlagung einreichen.
 
-<sup>2</sup> Bei Fristversäumnis gilt das Antragrecht als verwirkt. Ein gestellter Antrag kann nicht zurückgezogen werden.
+<sup>2</sup> Bei Fristversäumnis gilt das Antragsrecht als verwirkt. Ein gestellter Antrag kann nicht zurückgezogen werden.
 
 <sup>3</sup> Bei Scheidung sowie tatsächlicher oder rechtlicher Trennung werden Ehepaare, die auf Antrag nachträglich ordentlich veranlagt wurden, bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
 
@@ -148,9 +148,9 @@ Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpf
 
 <sup>2</sup> Für die Einleitung einer nachträglichen ordentlichen Veranlagung von Amtes wegen gilt § 139 StG über die Veranlagungsverjährung.
 
-###### § 16 Künstler, Sportler und Referenten
+###### § 16[^8] Künstler, Sportler und Referenten
 
-<sup>1</sup> Als Tageseinkünfte von im Ausland wohnhaften Künstlern, Sportlern und Referenten gelten die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte sowie Naturalleistungen und alle vom Veranstalter übernommenen Spesen, Kosten und Quellensteuern, geteilt durch die Anzahl der Auftritts- und Probetage.
+<sup>1</sup> Als Tageseinkünfte von im Ausland wohnhaften Künstlern, Sportlern und Referenten gelten die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte sowie Naturalleistungen und alle vom Veranstalter übernommenen Spesen, Kosten und Quellensteuern nach Abzug der Gewinnungskosten, geteilt durch die Anzahl Auftritts- und Probetage.
 
 <sup>2</sup> Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu ermitteln, wird für dessen Bestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
 
@@ -191,7 +191,7 @@ Der Schuldner der steuerbaren Leistung ist verpflichtet, sämtliche zur richtige
 
 <sup>3</sup> Der Arbeitnehmer meldet dem Arbeitgeber unverzüglich Änderungen von Sachverhalten, die für die Erhebung der Quellensteuer massgebend sind. Der Arbeitgeber leitet die Änderungen innerhalb der Fristen nach Abs. 1 und 2 der kantonalen Steuerverwaltung weiter.
 
-###### § 23 c) Quellensteuerabzug bei Vorsorgeleistungen
+###### § 23[^9] c) Quellensteuerabzug bei Doppelbesteuerungsabkommen
 
 <sup>1</sup> Kapitalleistungen an Empfänger mit Wohnsitz im Ausland gemäss § 98 StG sind auch dann um die Quellensteuer zu kürzen, wenn sie aufgrund eines Doppelbesteuerungsabkommens im Wohnsitzstaat steuerbar sind.
 
@@ -241,7 +241,7 @@ Die Quellensteuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder
 
 ###### § 29 Vollstreckung und Steuersicherung
 
-Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000[^8] über das Vollstreckungsverfahren und die Steuersicherung gelten sinngemäss.
+Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000[^10] über das Vollstreckungsverfahren und die Steuersicherung gelten sinngemäss.
 
 ###### § 30 Bezugsprovision
 
@@ -269,21 +269,23 @@ Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem 31. D
 
 ###### § 33 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Quellensteuerverordnung vom 13. Februar 2001[^9] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Quellensteuerverordnung vom 13. Februar 2001[^11] aufgehoben.
 
 ###### § 34 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft.[^10]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft.[^12]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 26-33.
+[^1]: GS 26-33 mit Änderungen vom 20. Dezember 2022 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 26-100f).
 [^2]: SRSZ 172.200.
 [^3]: SR 642.11.
 [^4]: SR 822.41.
 [^5]: SR 642.118.3.
 [^6]: SR 0.672.913.62.
 [^7]: SR 823.11.
-[^8]: SRSZ 172.212.
-[^9]: GS 20-56.
-[^10]: Abl 2020 3005.
+[^8]: Abs. 1 in der Fassung vom 20. Dezember 2022.
+[^9]: Überschrift in der Fassung vom 20. Dezember 2022.
+[^10]: SRSZ 172.212.
+[^11]: GS 20-56.
+[^12]: Abl 2020 3005; Änderungen vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168) in Kraft getreten.
