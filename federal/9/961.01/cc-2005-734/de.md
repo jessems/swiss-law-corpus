@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Bundesgesetz vom 17. Dezember 2004 betreffend die Aufsicht über Versicherungsunternehmen (Versicherungsaufsichtsgesetz, VAG)"
 short: "VAG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2005-734-20200101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2005-734-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>betreffend die Aufsicht über Versicherungsunternehmen
 
 (Versicherungsaufsichtsgesetz, VAG)
 
-vom 17. Dezember 2004 (Stand am 1. Januar 2020)
+vom 17. Dezember 2004 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -554,25 +554,25 @@ Entzieht die FINMA einem Versicherungsunternehmen die Bewilligung zur Geschäfts
 
 <sup>1</sup> Besteht begründete Besorgnis, dass ein Versicherungsunternehmen überschuldet ist oder ernsthafte Liquiditätsprobleme hat, und besteht keine Aussicht auf Sanierung oder ist diese gescheitert, so entzieht die FINMA dem Versicherungsunternehmen die Bewilligung, eröffnet den Konkurs und macht diesen öffentlich bekannt.
 
-<sup>2</sup> Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des BG vom 11. April 1889 über Schuldbetreibung und Konkurs, SchKG[^41]), über das aktienrechtliche Moratorium (Art. 725 und 725*a* des Obligationenrechts[^42]) und über die Benachrichtigung des Gerichts (Art. 728*c* Abs. 3 des Obligationenrechts) sind auf Versicherungsunternehmen nicht anwendbar.
+<sup>2</sup> Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des BG vom 11. April 1889[^41] über Schuldbetreibung und Konkurs, SchKG) und über die Benachrichtigung des Gerichts (Art. 716*a* Abs. 1 Ziff. 8, 725*a* Abs. 3, 725*b* Abs. 3 und 728*c* Abs. 3 des Obligationenrechts[^42]) sind auf Versicherungsunternehmen nicht anwendbar.[^43]
 
 <sup>3</sup> Die FINMA ernennt einen oder mehrere Konkursliquidatoren. Diese unterstehen der Aufsicht der FINMA und erstatten ihr auf Verlangen Bericht.
 
-###### Art. 54[^43] Durchführung des Konkurses
+###### Art. 54[^44] Durchführung des Konkurses
 
-<sup>1</sup> Die Anordnung des Konkurses hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197–220 SchKG[^44].
+<sup>1</sup> Die Anordnung des Konkurses hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197–220 SchKG[^45].
 
 <sup>2</sup> Der Konkurs ist unter Vorbehalt der nachfolgenden Bestimmungen nach den Artikeln 221–270 SchKG durchzuführen.
 
 <sup>3</sup> Die FINMA kann abweichende Verfügungen und Anordnungen treffen.
 
-###### Art. 54a[^45] Forderungen aus Versicherungsverträgen
+###### Art. 54a[^46] Forderungen aus Versicherungsverträgen
 
 <sup>1</sup> Forderungen von Versicherten, die sich mittels der Bücher des Versicherungsunternehmens feststellen lassen, gelten als angemeldet.
 
 <sup>2</sup> Aus dem Erlös des gebundenen Vermögens werden vorweg Forderungen aus den Versicherungsverträgen, für die nach Artikel 17 Sicherstellung geleistet wird, gedeckt. Ein Überschuss fällt in die Konkursmasse.
 
-###### Art. 54b[^46] Gläubigerversammlung und Gläubigerausschuss
+###### Art. 54b[^47] Gläubigerversammlung und Gläubigerausschuss
 
 <sup>1</sup>
 
@@ -583,31 +583,31 @@ Der Konkursliquidator kann der FINMA beantragen:
 
 <sup>2</sup> Die FINMA ist nicht an die Anträge des Konkursliquidators gebunden.
 
-###### Art. 54c[^47] Verteilung und Schluss des Verfahrens
+###### Art. 54c[^48] Verteilung und Schluss des Verfahrens
 
-<sup>1</sup> Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passivmasse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten diese der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG[^48] bleiben unberücksichtigt.[^49]
+<sup>1</sup> Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passivmasse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten diese der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG[^49] bleiben unberücksichtigt.[^50]
 
-<sup>2</sup> Die Genehmigungsverfügung wird mit der Verteilungsliste und der Schlussrechnung während 30 Tagen zur Einsicht aufgelegt. Die Auflegung wird im Schweizerischen Handelsamtsblatt und auf der Internetseite der FINMA publiziert und jedem Gläubiger unter Mitteilung seines Anteils sowie den Eignern vorgängig angezeigt.[^50]
+<sup>2</sup> Die Genehmigungsverfügung wird mit der Verteilungsliste und der Schlussrechnung während 30 Tagen zur Einsicht aufgelegt. Die Auflegung wird im Schweizerischen Handelsamtsblatt und auf der Internetseite der FINMA publiziert und jedem Gläubiger unter Mitteilung seines Anteils sowie den Eignern vorgängig angezeigt.[^51]
 
 <sup>3</sup> Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt.
 
-###### Art. 54d[^51] Ausländische Insolvenzverfahren
+###### Art. 54d[^52] Ausländische Insolvenzverfahren
 
-Für die Anerkennung ausländischer Konkursdekrete und Insolvenzmassnahmen sowie die Koordination mit ausländischen Insolvenzverfahren gelten die Artikel 37*f*und 37*g* des Bankengesetzes vom 8. November 1934[^52] sinngemäss.
+Für die Anerkennung ausländischer Konkursdekrete und Insolvenzmassnahmen sowie die Koordination mit ausländischen Insolvenzverfahren gelten die Artikel 37*f*und 37*g* des Bankengesetzes vom 8. November 1934[^53] sinngemäss.
 
-###### Art. 54e[^53] Beschwerde
+###### Art. 54e[^54] Beschwerde
 
-<sup>1</sup> Im Konkursverfahren können die Gläubiger und Eigner einer Versicherung oder einer wesentlichen Gruppen- oder Konglomeratsgesellschaft lediglich gegen Verwertungshandlungen sowie gegen die Genehmigung der Verteilungsliste und der Schlussrechnung Beschwerde führen. Die Beschwerde nach Artikel 17 SchKG[^54] ist ausgeschlossen.
+<sup>1</sup> Im Konkursverfahren können die Gläubiger und Eigner einer Versicherung oder einer wesentlichen Gruppen- oder Konglomeratsgesellschaft lediglich gegen Verwertungshandlungen sowie gegen die Genehmigung der Verteilungsliste und der Schlussrechnung Beschwerde führen. Die Beschwerde nach Artikel 17 SchKG[^55] ist ausgeschlossen.
 
 <sup>2</sup> Die Frist für eine Beschwerde gegen die Genehmigung der Verteilungsliste und der Schlussrechnung beginnt am Tag nach deren Auflegung zur Einsicht.
 
 <sup>3</sup> Beschwerden im Konkursverfahren haben keine aufschiebende Wirkung. Die Instruktionsrichterin oder der Instruktionsrichter kann die aufschiebende Wirkung auf Gesuch hin erteilen.
 
-## 3. Abschnitt: Zusätzliche Bestimmungen im Konkurs von Lebensversicherungen[^55]
+## 3. Abschnitt: Zusätzliche Bestimmungen im Konkurs von Lebensversicherungen[^56]
 
 ###### Art. 55 Konkurs des Versicherungsunternehmens
 
-<sup>1</sup> Entgegen der Vorschrift des Artikels 37 Absatz 1 des Bundesgesetzes vom 2. April 1908[^56] über den Versicherungsvertrag werden die durch das gebundene Vermögen sichergestellten Lebensversicherungen durch die Konkurseröffnung nicht aufgelöst.
+<sup>1</sup> Entgegen der Vorschrift des Artikels 37 Absatz 1 des Bundesgesetzes vom 2. April 1908[^57] über den Versicherungsvertrag werden die durch das gebundene Vermögen sichergestellten Lebensversicherungen durch die Konkurseröffnung nicht aufgelöst.
 
 <sup>2</sup>
 
@@ -618,11 +618,11 @@ Die FINMA kann für die Versicherungen nach Absatz 1:
 
 <sup>3</sup> Während der Stundung der Prämienzahlung können Versicherungsverträge nur auf schriftliches Begehren des Versicherungsnehmers oder der Versicherungsnehmerin hin aufgehoben oder in eine beitragsfreie Versicherung umgewandelt werden.
 
-###### Art. 56[^57] Konkursmässige Verwertung des gebundenen Vermögens
+###### Art. 56[^58] Konkursmässige Verwertung des gebundenen Vermögens
 
 <sup>1</sup> Trifft die FINMA keine besonderen Massnahmen, ist insbesondere keine Übertragung des Versicherungsbestandes nach Artikel 51 Absatz 2 Buchstabe d möglich, so ordnet sie die Verwertung des gebundenen Vermögens an.
 
-<sup>2</sup> Mit der Anordnung der Verwertung erlöschen die Versicherungsverträge. Die Versicherungsnehmerinnen und Versicherungsnehmer und die Anspruchsberechtigten können in der Folge die Ansprüche aus Artikel 36 Absatz 3 des Versicherungsvertragsgesetzes vom 2. April 1908[^58] sowie die Ansprüche auf fällige Versicherungen und gutgeschriebene Überschussanteile geltend machen.
+<sup>2</sup> Mit der Anordnung der Verwertung erlöschen die Versicherungsverträge. Die Versicherungsnehmerinnen und Versicherungsnehmer und die Anspruchsberechtigten können in der Folge die Ansprüche aus Artikel 36 Absatz 3 des Versicherungsvertragsgesetzes vom 2. April 1908[^59] sowie die Ansprüche auf fällige Versicherungen und gutgeschriebene Überschussanteile geltend machen.
 
 ## 4. Abschnitt: Zusätzliche sichernde Massnahmen für ausländische Versicherungsunternehmen
 
@@ -632,7 +632,7 @@ Für ausländische Unternehmen gelten die Werte des gebundenen Vermögens sowie 
 
 ###### Art. 58 Betreibungsort und Zwangsverwertung
 
-<sup>1</sup> Ein ausländisches Versicherungsunternehmen ist für Forderungen aus Versicherungsverträgen des auf Grund dieses Gesetzes sicherzustellenden Versicherungsbestandes am Ort der schweizerischen Niederlassung auf Pfandverwertung zu betreiben (Art. 151 ff. SchKG[^59]). Gibt die FINMA ein Grundstück zur Verwertung frei, so ist die Betreibung dort fortzusetzen, wo das Grundstück liegt.
+<sup>1</sup> Ein ausländisches Versicherungsunternehmen ist für Forderungen aus Versicherungsverträgen des auf Grund dieses Gesetzes sicherzustellenden Versicherungsbestandes am Ort der schweizerischen Niederlassung auf Pfandverwertung zu betreiben (Art. 151 ff. SchKG[^60]). Gibt die FINMA ein Grundstück zur Verwertung frei, so ist die Betreibung dort fortzusetzen, wo das Grundstück liegt.
 
 <sup>2</sup> Wird ein Pfandverwertungsbegehren gestellt, so teilt das Betreibungsamt dies der FINMA innerhalb von drei Tagen mit.
 
@@ -662,11 +662,11 @@ Der Abwicklungsplan muss Angaben enthalten über:
 
 <sup>5</sup> Das Versicherungsunternehmen, das die Pflichten aus dem Aufsichtsrecht erfüllt hat, wird aus der Aufsicht entlassen und erhält die Kautionen zurück.
 
-###### Art. 61[^60] Entzug der Bewilligung
+###### Art. 61[^61] Entzug der Bewilligung
 
 <sup>1</sup> Die FINMA kann einem Versicherungsunternehmen die Bewilligung zur Versicherungstätigkeit für einzelne oder alle Versicherungszweige entziehen, wenn es seit mehr als sechs Monaten seine Geschäftstätigkeit eingestellt hat.
 
-<sup>2</sup> Sie trifft beim Entzug der Bewilligung nach diesem Gesetz oder nach Artikel 37 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^61] alle Massnahmen, namentlich diejenigen nach Artikel 51, die erforderlich sind, um die Interessen der Versicherten zu wahren.
+<sup>2</sup> Sie trifft beim Entzug der Bewilligung nach diesem Gesetz oder nach Artikel 37 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^62] alle Massnahmen, namentlich diejenigen nach Artikel 51, die erforderlich sind, um die Interessen der Versicherten zu wahren.
 
 <sup>3</sup> Nach Entzug der Bewilligung darf ein Versicherungsunternehmen keine neuen Versicherungsverträge abschliessen; bestehende Versicherungsverträge dürfen weder verlängert noch in Bezug auf den Deckungsumfang erweitert werden.
 
@@ -713,7 +713,7 @@ Die FINMA kann eine Versicherungsgruppe, der eine Unternehmung in der Schweiz an
 
 Die Gruppenaufsicht gemäss diesem Abschnitt erfolgt in Ergänzung zur Einzelaufsicht über ein Versicherungsunternehmen.
 
-###### Art. 67[^62] Gewähr für eine einwandfreie Geschäftstätigkeit
+###### Art. 67[^63] Gewähr für eine einwandfreie Geschäftstätigkeit
 
 Für die Versicherungsgruppe und Personen, die für die Oberleitung, die Aufsicht, die Kontrolle und die Geschäftsführung der Versicherungsgruppe verantwortlich sind, sowie für das Risikomanagement der Versicherungsgruppe gelten die Artikel 14 und 22 sinngemäss.
 
@@ -727,17 +727,17 @@ Die FINMA kann Vorschriften zur Überwachung gruppeninterner Vorgänge und grupp
 
 <sup>2</sup> Die FINMA legt die erforderlichen Eigenmittel fest. Sie stützt sich dabei auf die im Versicherungsbereich bestehenden international anerkannten Grundsätze und berücksichtigt die Bedeutung der übrigen Geschäftsbereiche sowie die damit verbundenen Risiken.
 
-###### Art. 70[^63] Prüfgesellschaft
+###### Art. 70[^64] Prüfgesellschaft
 
-Versicherungsgruppen haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^64] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^65] zu beauftragen. Artikel 28 gilt sinngemäss.
+Versicherungsgruppen haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^65] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^66] zu beauftragen. Artikel 28 gilt sinngemäss.
 
 ###### Art. 71 Auskunftspflicht
 
 Gehören Versicherungsunternehmen Versicherungsgruppen an, so gilt die Auskunftspflicht nach Artikel 47 für alle Unternehmen der Gruppe.
 
-###### Art. 71<sup>bis</sup>[^66] Konkurs
+###### Art. 71<sup>bis</sup>[^67] Konkurs
 
-<sup>1</sup> Für eine Gruppengesellschaft mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllt und nicht im Rahmen der Aufsicht über das Einzelinstitut nach den Finanzmarktgesetzen nach Artikel 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^67] (Finanzmarktgesetze) der Konkurszuständigkeit der FINMA unterliegt (wesentliche Gruppengesellschaft), gelten die Artikel 53–54*e* dieses Gesetzes sinngemäss.
+<sup>1</sup> Für eine Gruppengesellschaft mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllt und nicht im Rahmen der Aufsicht über das Einzelinstitut nach den Finanzmarktgesetzen nach Artikel 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^68] (Finanzmarktgesetze) der Konkurszuständigkeit der FINMA unterliegt (wesentliche Gruppengesellschaft), gelten die Artikel 53–54*e* dieses Gesetzes sinngemäss.
 
 <sup>2</sup> Der Bundesrat regelt die Kriterien zur Beurteilung der Wesentlichkeit.
 
@@ -750,7 +750,7 @@ Gehören Versicherungsunternehmen Versicherungsgruppen an, so gilt die Auskunfts
 Zwei oder mehrere Unternehmen bilden ein Versicherungskonglomerat, wenn:
 
 - a. mindestens eines ein Versicherungsunternehmen ist;
-- b.[^68] mindestens eines eine Bank oder ein Wertpapierhaus von erheblicher wirtschaftlicher Bedeutung ist;
+- b.[^69] mindestens eines eine Bank oder ein Wertpapierhaus von erheblicher wirtschaftlicher Bedeutung ist;
 - c. sie in ihrer Gesamtheit hauptsächlich im Versicherungsbereich tätig sind; und
 - d. sie eine wirtschaftliche Einheit bilden oder auf andere Weise durch Einfluss oder Kontrolle miteinander verbunden sind.
 
@@ -763,13 +763,13 @@ Die FINMA kann ein Versicherungskonglomerat, dem ein Unternehmen in der Schweiz 
 - a. tatsächlich von der Schweiz aus geleitet wird;
 - b. tatsächlich vom Ausland aus geleitet wird, dort aber keiner gleichwertigen Konglomeratsaufsicht unterstellt ist.
 
-<sup>2</sup> Beanspruchen gleichzeitig andere ausländische Behörden die vollständige oder teilweise Aufsicht über das Versicherungskonglomerat, so verständigt sich die FINMA, unter Wahrung ihrer Kompetenzen und in Berücksichtigung einer allfälligen Gruppenaufsicht, mit diesen über Zuständigkeiten, Modalitäten und Gegenstand der Aufsicht. Sie konsultiert vor ihrem Entscheid diejenigen Unternehmen des Versicherungskonglomerats, die ihren Sitz in der Schweiz haben.[^69]
+<sup>2</sup> Beanspruchen gleichzeitig andere ausländische Behörden die vollständige oder teilweise Aufsicht über das Versicherungskonglomerat, so verständigt sich die FINMA, unter Wahrung ihrer Kompetenzen und in Berücksichtigung einer allfälligen Gruppenaufsicht, mit diesen über Zuständigkeiten, Modalitäten und Gegenstand der Aufsicht. Sie konsultiert vor ihrem Entscheid diejenigen Unternehmen des Versicherungskonglomerats, die ihren Sitz in der Schweiz haben.[^70]
 
 ###### Art. 74 Verhältnis zur Einzel- und Gruppenaufsicht
 
 Die Konglomeratsaufsicht gemäss diesem Abschnitt erfolgt in Ergänzung zur Einzelaufsicht und zur Aufsicht über eine Versicherungs- oder Finanzgruppe durch die jeweils zuständigen Aufsichtsbehörden.
 
-###### Art. 75[^70] Gewähr für eine einwandfreie Geschäftstätigkeit
+###### Art. 75[^71] Gewähr für eine einwandfreie Geschäftstätigkeit
 
 Für das Versicherungskonglomerat und Personen, die für die Oberleitung, die Aufsicht, die Kontrolle und die Geschäftsführung des Versicherungskonglomerats verantwortlich sind, sowie für das Risikomanagement des Versicherungskonglomerats gelten die Artikel 14 und 22 sinngemäss.
 
@@ -783,15 +783,15 @@ Die FINMA kann Vorschriften zur Überwachung konglomeratsinterner Vorgänge und 
 
 <sup>2</sup> Die FINMA legt die erforderlichen Eigenmittel fest. Sie stützt sich dabei auf die im Versicherungs- und Finanzbereich bestehenden international anerkannten Grundsätze und berücksichtigt die Bedeutung dieser Geschäftsbereiche sowie die damit verbundenen Risiken.
 
-###### Art. 78[^71] Prüfgesellschaft
+###### Art. 78[^72] Prüfgesellschaft
 
-Versicherungskonglomerate haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^72] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^73] zu beauftragen. Artikel 28 gilt sinngemäss.
+Versicherungskonglomerate haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^73] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^74] zu beauftragen. Artikel 28 gilt sinngemäss.
 
 ###### Art. 79 Auskunftspflicht
 
 Gehören Versicherungsunternehmen Versicherungskonglomeraten an, so gilt die Auskunftspflicht nach Artikel 47 für alle Unternehmen des Konglomerats.
 
-###### Art. 79<sup>bis</sup>[^74] Konkurs
+###### Art. 79<sup>bis</sup>[^75] Konkurs
 
 <sup>1</sup> Für eine Konglomeratsgesellschaft mit Sitz in der Schweiz, die für die bewilligungspflichtigen Tätigkeiten wesentliche Funktionen erfüllt und nicht im Rahmen der Aufsicht über das Einzelinstitut nach den Finanzmarktgesetzen der Konkurszuständigkeit der FINMA unterliegt (wesentliche Konglomeratsgesellschaft), gelten die Artikel 53–54*e* sinngemäss.
 
@@ -801,13 +801,13 @@ Gehören Versicherungsunternehmen Versicherungskonglomeraten an, so gilt die Aus
 
 # 7. Kapitel: Zusammenarbeit und Verfahren
 
-###### Art. 80[^75]
+###### Art. 80[^76]
 
-###### Art. 81–83[^76]
+###### Art. 81–83[^77]
 
 ###### Art. 84 Verfahren
 
-<sup>1</sup> Im Bundesblatt wird mitgeteilt, wenn eine Tarifverfügung ergeht, die laufende Versicherungsverträge berührt. Die Mitteilung enthält eine summarische Darstellung des Gegenstandes und des Inhalts der Verfügung und gilt für die Versicherten als Eröffnung der Verfügung nach Artikel 36 des Bundesgesetzes vom 20. Dezember 1968[^77] über das Verwaltungsverfahren.
+<sup>1</sup> Im Bundesblatt wird mitgeteilt, wenn eine Tarifverfügung ergeht, die laufende Versicherungsverträge berührt. Die Mitteilung enthält eine summarische Darstellung des Gegenstandes und des Inhalts der Verfügung und gilt für die Versicherten als Eröffnung der Verfügung nach Artikel 36 des Bundesgesetzes vom 20. Dezember 1968[^78] über das Verwaltungsverfahren.
 
 <sup>2</sup> Eine Beschwerde ist innert 30 Tagen nach Mitteilung der Verfügung einzureichen.
 
@@ -817,11 +817,11 @@ Gehören Versicherungsunternehmen Versicherungskonglomeraten an, so gilt die Aus
 
 <sup>1</sup> Privatrechtliche Streitigkeiten zwischen Versicherungsunternehmen oder zwischen Versicherungsunternehmen und Versicherten entscheidet das Gericht.
 
-<sup>2</sup> und <sup>3</sup> …[^78]
+<sup>2</sup> und <sup>3</sup> …[^79]
 
 # 8. Kapitel: Strafbestimmungen
 
-###### Art. 86[^79] Übertretungen
+###### Art. 86[^80] Übertretungen
 
 <sup>1</sup>
 
@@ -832,13 +832,13 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 - c. den Geschäftsbericht und den Aufsichtsbericht nach Artikel 25 nicht innerhalb der gesetzlichen Frist einreicht;
 - d. die aufsichtsrechtlich vorgeschriebenen oder im Einzelfall genehmigten technischen Rückstellungen nicht bildet;
 - e. eine der Informationspflichten nach Artikel 45 verletzt;
-- f. gegen den ordnungsgemässen Vollzug der Schadenregulierung in der Motorfahrzeughaftpflichtversicherung nach Artikel 79*c* Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^80] verstösst.
+- f. gegen den ordnungsgemässen Vollzug der Schadenregulierung in der Motorfahrzeughaftpflichtversicherung nach Artikel 79*c* Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^81] verstösst.
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
 
-<sup>3</sup> …[^81]
+<sup>3</sup> …[^82]
 
-###### Art. 87[^82] Vergehen
+###### Art. 87[^83] Vergehen
 
 <sup>1</sup>
 
@@ -851,13 +851,13 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-<sup>3</sup> …[^83]
+<sup>3</sup> …[^84]
 
 # 9. Kapitel: Schlussbestimmungen
 
 ###### Art. 88 Vollzug
 
-<sup>1</sup> Der Bundesrat wird mit dem Vollzug des vorliegenden Gesetzes beauftragt.[^84]
+<sup>1</sup> Der Bundesrat wird mit dem Vollzug des vorliegenden Gesetzes beauftragt.[^85]
 
 <sup>2</sup> Vor dem Erlass von Vorschriften hört der Bundesrat die interessierten Organisationen an.
 
@@ -891,7 +891,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^85] 1. Januar 2006
+Datum des Inkrafttretens:[^86] 1. Januar 2006
 
 Anhang
 
@@ -903,17 +903,17 @@ I
 
 Folgende Bundesgesetze werden aufgehoben:
 
-- 1. Bundesgesetz vom 4. Februar 1919[^86] über die Kautionen der ausländischen Versicherungsgesellschaften;
-- 2. Sicherstellungsgesetz vom 25. Juni 1930[^87];
-- 3. Versicherungsaufsichtsgesetz vom 23. Juni 1978[^88];
-- 4. Schadenversicherungsgesetz vom 20. März 1992[^89];
-- 5. Lebensversicherungsgesetz vom 18. Juni 1993[^90]
+- 1. Bundesgesetz vom 4. Februar 1919[^87] über die Kautionen der ausländischen Versicherungsgesellschaften;
+- 2. Sicherstellungsgesetz vom 25. Juni 1930[^88];
+- 3. Versicherungsaufsichtsgesetz vom 23. Juni 1978[^89];
+- 4. Schadenversicherungsgesetz vom 20. März 1992[^90];
+- 5. Lebensversicherungsgesetz vom 18. Juni 1993[^91]
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^91]
+…[^92]
 
 [^1]: SR 101
 [^2]: BBl 2003 3789
@@ -957,52 +957,53 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^40]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
 [^41]: SR 281.1
 [^42]: SR 220
-[^43]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^44]: SR 281.1
-[^45]: Eingefügt durch Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^43]: Fassung gemäss Anhang Ziff. 13 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^44]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^45]: SR 281.1
 [^46]: Eingefügt durch Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
 [^47]: Eingefügt durch Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^48]: SR 281.1
-[^49]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^48]: Eingefügt durch Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^49]: SR 281.1
 [^50]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^51]: Eingefügt durch Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^52]: SR 952.0
-[^53]: Eingefügt durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (AS 2015 5339; BBl 2014 7483). Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^54]: SR 281.1
-[^55]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^56]: SR 221.229.1
-[^57]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^58]: SR 221.229.1
-[^59]: SR 281.1
-[^60]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^61]: SR 956.1
-[^62]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^63]: Fassung gemäss Anhang Ziff. 9 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^64]: SR 221.302
-[^65]: SR 956.1
-[^66]: Eingefügt durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^67]: SR 956.1
-[^68]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^69]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^70]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^71]: Fassung gemäss Anhang Ziff. 9 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^72]: SR 221.302
-[^73]: SR 956.1
-[^74]: Eingefügt durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^75]: Aufgehoben durch Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^76]: Aufgehoben durch Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^77]: SR 172.021
-[^78]: Aufgehoben gemäss Anhang 1 Ziff. II 31 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^79]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^80]: SR 741.01
-[^81]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^82]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^83]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^84]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^85]: BRB vom 9. Nov. 2005
-[^86]: [BS 10 296; AS 1978 1836 Art. 51 und Anhang Ziff. 1, 1992 2363 Anhang Ziff. 3, 1993 3209, 1995 1227 Anhang Ziff. 18]
-[^87]: [BS 10 303; AS 1978 1836 Anhang Ziff. 2, 1992 288 Anhang Ziff. 67 2363 Anhang Ziff. 4, 1993 3211, 1995 1227 Anhang Ziff. 19]
-[^88]: [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355 Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12]
-[^89]: [AS 1992 2363, 1993 3247]
-[^90]: [AS 1993 3221, 2004 1677 Anhang Ziff. 6]
-[^91]: Die Änderungen können unter AS 2005 5269 konsultiert werden.
+[^51]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^52]: Eingefügt durch Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^53]: SR 952.0
+[^54]: Eingefügt durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (AS 2015 5339; BBl 2014 7483). Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^55]: SR 281.1
+[^56]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^57]: SR 221.229.1
+[^58]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^59]: SR 221.229.1
+[^60]: SR 281.1
+[^61]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^62]: SR 956.1
+[^63]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^64]: Fassung gemäss Anhang Ziff. 9 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^65]: SR 221.302
+[^66]: SR 956.1
+[^67]: Eingefügt durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^68]: SR 956.1
+[^69]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^70]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^71]: Fassung gemäss Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^72]: Fassung gemäss Anhang Ziff. 9 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^73]: SR 221.302
+[^74]: SR 956.1
+[^75]: Eingefügt durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^76]: Aufgehoben durch Anhang Ziff. II 19 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^77]: Aufgehoben durch Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^78]: SR 172.021
+[^79]: Aufgehoben gemäss Anhang 1 Ziff. II 31 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^80]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^81]: SR 741.01
+[^82]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^83]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^84]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^85]: Fassung gemäss Anhang Ziff. 18 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^86]: BRB vom 9. Nov. 2005
+[^87]: [BS 10 296; AS 1978 1836 Art. 51 und Anhang Ziff. 1; 1992 2363 Anhang Ziff. 3; 1993 3209; 1995 1227 Anhang Ziff. 18]
+[^88]: [BS 10 303; AS 1978 1836 Anhang Ziff. 2; 1992 288 Anhang Ziff. 67, 2363 Anhang Ziff. 4; 1993 3211; 1995 1227 Anhang Ziff. 19]
+[^89]: [AS 1978 1836; 1988 414; 1992 288 Anhang Ziff. 66, 733 SchlB Art. 7 Ziff. 3, 2363 Anhang Ziff. 2; 1993 3204; 1995 1328 Anhang Ziff. 2, 3517 Ziff. I 12, 5679; 2000 2355 Anhang Ziff. 28; 2003 232; 2004 1677 Anhang Ziff. 4, 2617 Anhang Ziff. 12]
+[^90]: [AS 1992 2363; 1993 3247]
+[^91]: [AS 1993 3221; 2004 1677 Anhang Ziff. 6]
+[^92]: Die Änderungen können unter AS 2005 5269 konsultiert werden.
