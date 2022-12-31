@@ -3,22 +3,22 @@ jurisdiction: "BS"
 number: "440.110"
 title: "Statut der Universität Basel"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/223123/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/240678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4034"
 format: "pdf"
 ---
 
-440.110
+Universität und Universitätsgut / Wissenschaftliche Institute
 
-Universitätsstatut
+440.110
 
 Statut der Universität Basel
 (Universitätsstatut)
-Vom 3. Mai 2012 (Stand 1. August 2021)
+Vom 3. Mai 2012 (Stand 1. Januar 2023)
 Der Universitätsrat der Universität Basel,
 gestützt auf § 25 lit. c des Vertrags zwischen den Kantonen Basel-Landschaft und Basel-Stadt über
-die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006 1), 2)
+die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006 1), *
 beschliesst:
 
 1. Teil: Allgemeine Bestimmungen
@@ -53,10 +53,9 @@ einer Affiliation an mehrere Fakultäten oder Institutionen eingerichtet werden.
 1
 
 § 3
+1
 
 Fakultäten
-
-1
 
 Es bestehen folgende Fakultäten:
 a)
@@ -74,49 +73,46 @@ Wirtschaftswissenschaftliche Fakultät,
 g)
 Fakultät für Psychologie.
 
-1)
-
-SG 442.400.
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-
-2)
-
+§ 4
 1
 
-440.110
-
-Universitätsstatut
-
-§ 4
+1)
 
 Mitbestimmung und Information
 
 Angehörige der Universität sind Studierende und Mitarbeitende der Universität Basel.
+SG 442.400.
+
+1
+
+Universität und Universitätsgut / Wissenschaftliche Institute
+
+440.110
+
 Die Angehörigen der Universität haben Anspruch auf angemessene Information und Mitbestimmung.
-3
 Sie sind in der Regenz sowie in den Versammlungen der Fakultäten und Departemente nach Massgabe der Bestimmungen dieses Statuts vertreten. Wahlorgane sind die Gruppierungen.
 4
 Die Universitätsangehörigen nehmen ihre Mitbestimmung in Gruppierungen wahr.
 5
 Die Universitätsangehörigen können folgenden Gruppierungen angehören:
-1
 2
+3
 
 Gruppierung I:
 
 Inhaberinnen und Inhaber von Professuren, Assistenzprofessorinnen und Assistenzprofessoren mit Tenure
-Track, Förderungsprofessorinnen und Förderungsprofessoren des Schweizerischen Nationalfonds; 3)
+Track, Förderungsprofessorinnen und Förderungsprofessoren des Schweizerischen Nationalfonds; *
 
 Gruppierung II:
 
 Assistenzprofessorinnen und Assistenzprofessoren ohne Tenure Track, Universitätsdozierende, Titularprofessorinnen und Titularprofessoren, Privatdozentinnen und Privatdozenten sowie wissenschaftliche Mitarbeiterinnen
 und Mitarbeiter mit Lehrverpflichtung;
 
-Gruppierung III: Doktorierende und Postdoktorierende der Universität Basel; 4)
+Gruppierung III: Doktorierende und Postdoktorierende der Universität Basel; *
 Gruppierung IV: Wissenschaftliche, technische und administrative Mitarbeiterinnen und Mitarbeiter ohne Lehrverpflichtung;
 Gruppierung V:
 
-Studierende in BA und MA-Studiengängen. 5)
+Studierende in BA und MA-Studiengängen. *
 
 Universitätsangehörige können nur einer Gruppierung angehören.
 Die zuständigen Organe sorgen dafür, dass die Personalverbände zu Personalfragen von grundsätzlicher Bedeutung frühzeitig in den Entscheidungsprozess miteinbezogen werden.
@@ -167,24 +163,15 @@ Organisation der Medizinischen Fakultät
 Trägerin der medizinischen Lehre und Forschung ist die Universität. Die Leistungen werden sowohl
 in universitären Departementen und Instituten als auch in den Universitätsspitälern und Spitälern mit
 universitären Kliniken erbracht.
+2
+Zuständig für die strategische Steuerung der Lehre, Forschung und Dienstleistung ist der Steuerungsausschuss Medizin (SAM), dessen Zusammensetzung, Aufgaben und Kompetenzen in einer Vereinbarung zwischen den Regierungen der Vertragskantone und dem Universitätsrat geregelt wird.
 1
 
-3)
-4)
-5)
-
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-§ 4 Abs. 5 Gruppierung III in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 4 Abs. 5 Gruppierung V in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-
 2
+
+Universität und Universitätsgut / Wissenschaftliche Institute
 
 440.110
-
-Universitätsstatut
-
-Zuständig für die strategische Steuerung der Lehre, Forschung und Dienstleistung ist der Steuerungsausschuss Medizin (SAM), dessen Zusammensetzung, Aufgaben und Kompetenzen in einer Vereinbarung zwischen den Regierungen der Vertragskantone und dem Universitätsrat geregelt wird.
-2
 
 2. Teil: Organisation der Universität
 I. Aufgaben und Kompetenzen der Organe
@@ -221,7 +208,7 @@ g)
 ist Wahlbehörde für
 ga)
 Inhaberinnen und Inhaber von strukturellen Professuren;
-gb) 6)
+gb) *
 die Direktorin bzw. den Direktor Finanzen sowie die Direktorin bzw. den Direktor Infrastruktur und Betrieb auf Antrag des Rektorats;
 gc)
 die Sekretärin oder den Sekretär des Universitätsrates;
@@ -252,38 +239,36 @@ eine Visums- und Unterschriftsregelung;
 j)
 verfügt im Rahmen des Leistungsauftrags mittels der Budgetierung über die Mittel der
 Universität;
+k)
+beschliesst über das Budget, den Jahresabschluss, den Geschäftsbericht und die Berichterstattung zum Leistungsauftrag und bringt diese den Regierungen der Vertragskantone zur
+Kenntnis;
+l) *
+…
 1
-
-6)
-
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
 
 3
 
-440.110
+Universität und Universitätsgut / Wissenschaftliche Institute
 
-Universitätsstatut
-
-k)
-l)
-m)
+m) *
+mbis) *
+mter) *
 n)
 o)
-
-p)
-q)
-r)
-
 oa)
 ob)
 oc)
 od)
 oe)
+p)
+q)
+r)
 
-beschliesst über das Budget, den Jahresabschluss, den Geschäftsbericht und die Berichterstattung zum Leistungsauftrag und bringt diese den Regierungen der Vertragskantone zur
-Kenntnis;
-entscheidet im Rahmen der strategischen Ausrichtung der Universität und der Zweckbestimmung des Immobilienfonds über die Verwendung des Fonds;
-bestellt eine Fachkommission für den Immobilienfonds;
+440.110
+
+…
+definiert in Absprache mit dem Immobiliengremium die Immobilienstrategie der Universität;
+ist verantwortlich für die Bauherrenrolle bei Bauprojekten der Universität;
 nimmt den Bericht der Finanzkontrollen der Vertragskantone zur Kenntnis;
 genehmigt
 das Wahlverfahren und die Wahl des Rektors bzw. der Rektorin und der Vizerektoren
@@ -305,7 +290,7 @@ Personals der Universität im Einverständnis mit dem Universitätspersonal oder
 Rektorat
 
 Das Rektorat setzt sich zusammen aus der Rektorin bzw. dem Rektor, den zwei oder drei Vizerektorinnen bzw. Vizerektoren sowie der Direktorin bzw. dem Direktor Finanzen sowie der Direktorin bzw.
-dem Direktor Infrastruktur und Betrieb. 7)
+dem Direktor Infrastruktur und Betrieb. *
 2
 Als Rektorin bzw. Rektor und als Vizerektorinnen bzw. Vizerektoren wählbar sind in der Regel Professorinnen und Professoren von Universitäten des In- und Auslandes. Diese Stellen werden jeweils in
 Verbindung mit einer Professur an der Universität Basel vergeben. Die Amtszeit beträgt vier Jahre.
@@ -323,8 +308,6 @@ Die Generalsekretärin bzw. der Generalsekretär der Universität koordiniert di
 § 11
 1
 
-7)
-
 Aufgaben des Rektorats
 
 Das Rektorat führt die gesamtuniversitären Geschäfte. Es ist insbesondere zuständig für
@@ -340,16 +323,16 @@ die Genehmigung der Organisationsreglemente der Gliederungseinheiten der Univers
 e)
 die Berufungsverhandlungen unter Beizug der Dekanin resp. des Dekans der betroffenen
 Fakultät;
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-
+f) *
+die Ernennung von Professorinnen und Professoren mit befristeter Anstellung, von
+Assistenzprofessorinnen und Assistenzprofessoren sowie von Universitätsdozierenden
+auf Antrag der Fakultäten;
 4
 
-440.110
+Universität und Universitätsgut / Wissenschaftliche Institute
 
-Universitätsstatut
-
-f)
 g)
+gbis) *
 h)
 i)
 j)
@@ -358,13 +341,16 @@ l)
 m)
 n)
 o)
-p) 8)
-q) 9)
+p) *
+q) *
 2
 
-die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren sowie von Universitätsdozierenden auf Antrag der Fakultäten;
+440.110
+
 die Genehmigung von Forschungs- und Weiterbildungssemestern sowie von Urlauben auf
 Antrag der Fakultäten; es erlässt zu diesem Zweck ein Reglement;
+die Genehmigung temporärer Änderungen von Anstellungsmodalitäten von Angehörigen
+der Gruppierung I auf Antrag der Fakultäten;
 die Regelung der Zulassung zum Studium in Zusammenarbeit mit den Fakultäten, das
 Lehrprogramm sowie die Grundlagen zum Erwerb bzw. Entzug von Graden und Titeln;
 den Erlass von speziellen Regelungen für die Zulassung zu Weiterbildungsveranstaltungen;
@@ -381,11 +367,9 @@ die Genehmigung der Studienpläne.
 Das Rektorat
 a)
 hat ein Mitspracherecht bei der Zusammensetzung der Kommissionen für Entwicklungsund Strukturpläne sowie für Berufungen und kann ein stimmberechtigtes Mitglied in diese Kommissionen delegieren;
-10)
-b)
+b) *
 kann universitäre Einheiten ausserhalb der Fakultät ermächtigen, akademische Grade zu
 verleihen;
-11)
 c)
 verfügt über das Hausrecht in sämtlichen Räumlichkeiten der Universität.
 
@@ -415,41 +399,28 @@ Rektoratskonferenz
 
 Die Rektoratskonferenz setzt sich zusammen aus den Mitgliedern des Rektorats, den Dekaninnen und
 Dekanen sowie der oder dem Vorsitzenden der Regenz.
-1
-
-8)
-9)
-10)
-11)
-
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Eingefügt am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-§ 11 Abs. 2 lit. b eingefügt durch Universitätsratsbeschluss vom 19. 12. 2013 (wirksam seit 20. 2. 2014); dadurch wurde die bisherige lit. b zu lit.
-c).
-§ 11 Abs. 2 lit. c: Durch Einfügen von lit. b wurde die bisherige lit. b zu lit. c.
-
-5
-
-440.110
-
-Universitätsstatut
-
+2
 Die Rektoratskonferenz dient der gemeinsamen Meinungsbildung und Entscheidvorbereitung in gesamtuniversitären Angelegenheiten sowie dem Informationsaustausch zwischen Rektorat und den Fakultäten.
 3
 Die Rektoratskonferenz tritt unter dem Vorsitz der Rektorin oder des Rektors während den Vorlesungszeiten in der Regel einmal im Monat zusammen.
-2
+1
+
+5
+
+Universität und Universitätsgut / Wissenschaftliche Institute
 
 § 13
+
+440.110
 
 Regenz
 
 Die Regenz setzt sich aus 79 Mitgliedern zusammen, nämlich aus den Mitgliedern des Rektorats (ex
-officio), den 7 Dekaninnen und Dekanen (ex officio) sowie aus den folgenden Vertreterinnen und Vertretern der Gruppierungen: 12)
+officio), den 7 Dekaninnen und Dekanen (ex officio) sowie aus den folgenden Vertreterinnen und Vertretern der Gruppierungen: *
 a)
 30 Inhaberinnen und Inhabern von Professuren (2 theol., 3 iur., 6 med., 7 phil.-hist., 7
 phil.-nat., 3 oek., 2 psych.);
-13)
-b)
+b) *
 je 1 Mitglied der Gruppierung II pro Fakultät;
 c)
 je 1 Assistentin oder Assistenten pro Fakultät;
@@ -469,7 +440,7 @@ für eine Amtszeit von vier Jahren gewählt. Wiederwahl ist möglich.
 Die Sitzungen der Regenz werden von einem Ausschuss vorbereitet.
 5
 Die Stv. Generalsekretärin bzw. der Stv. Generalsekretär der Universität nimmt die Funktion der
-Schreiberin bzw. des Schreibers der Regenz wahr. 14)
+Schreiberin bzw. des Schreibers der Regenz wahr. *
 2
 
 § 14
@@ -487,8 +458,7 @@ c)
 sie wird angehört bei Änderungen des Universitätsstatuts;
 d)
 sie erteilt die Venia docendi;
-15)
-e)
+e) *
 sie beantragt dem Universitätsrat für Titularprofessorinnen bzw. Titularprofessoren die
 Verleihung des Titels Professorin bzw. Professor;
 f)
@@ -506,34 +476,24 @@ sie wählt die Vertretungen der Universität in die ihr zugeordneten externen Gr
 k)
 sie gibt sich ein Geschäftsreglement, welches die weiteren Organe, die Verfahrensabläufe
 und das Wahlprozedere regelt;
-
-12)
-13)
-14)
-15)
-
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-
-6
-
-440.110
-
-Universitätsstatut
-
 l)
-
 sie erlässt eine Ordnung für die Studierenden unter Vorbehalt der Genehmigung durch
 den Universitätsrat.
 
 II. Aufgaben und Kompetenzen der universitären Gliederungseinheiten
 § 15
+1
 
 Universitäre Gliederungseinheiten
 
 Universitäre Gliederungseinheiten sind die Fakultäten, die Departemente und die Institute.
+
+6
+
+Universität und Universitätsgut / Wissenschaftliche Institute
+
+440.110
+
 Departemente sind Budget- und Verwaltungseinheiten der Fakultäten. Sie umfassen die durch die Fakultät zugewiesenen Träger von Lehre, Forschung und Dienstleistung. Sie planen, organisieren und
 koordinieren die Tätigkeit ihrer Mitglieder. Fakultäten und Departemente können sich zur inhaltlichen
 Koordination von Lehre, Forschung und Dienstleistung in einem engen disziplinären Zusammenhang
@@ -549,25 +509,25 @@ in Leistungsvereinbarungen geregelt.
 Universitäre Gliederungseinheiten können mit Genehmigung durch den Universitätsrat ihre Arbeit
 unter strategischen Zielsetzungen interdisziplinär und in der Regel fakultätsübergreifend in Kompetenzzentren koordinieren.
 6
-Die Organisationsreglemente der Fakultäten, Departemente und Institute sehen als Organe die Vorsteherin bzw. den Vorsteher (im Falle der Fakultäten die Dekanin bzw. den Dekan) sowie die Ver sammlung und gegebenenfalls weitere Organe vor. 16)
+Die Organisationsreglemente der Fakultäten, Departemente und Institute sehen als Organe die Vorsteherin bzw. den Vorsteher (im Falle der Fakultäten die Dekanin bzw. den Dekan) sowie die Ver sammlung und gegebenenfalls weitere Organe vor. *
 7
 Die Versammlungen repräsentieren die Gesamtheit der Universitätsangehörigen der Gliederungseinheiten. Die Gruppierungen sind in den Versammlungen nach den in diesem Statut für die konstituierenden Versammlungen festgelegten Schlüsseln vertreten. Änderungen in der prozentualen Verteilung
 können mit der Zustimmung aller Gruppierungen beschlossen werden.
 8
 Die Fakultäts-, Departements- und Institutsversammlungen erlassen unter Vorbehalt der Genehmigung durch das Rektorat Organisationsreglemente. Diese regeln die Zuweisung der in den §§ 16 - 18
-erwähnten Kompetenzen und Aufgaben an die Organe im Einzelnen. Sie setzen die prozentualen An teile der Gruppierungen in den Organen fest und ordnen das Verfahren für die Wahl der Gruppie rungsvertretungen. Ausserdem definieren sie Stellung, Amtszeit, Kompetenzen und Aufgaben der
+erwähnten Kompetenzen und Aufgaben an die Organe im Einzelnen. Sie setzen die prozentualen An teile der Gruppierungen in den Organen fest und ordnen das Verfahren für die Wahl der Gruppierungsvertretungen. Ausserdem definieren sie Stellung, Amtszeit, Kompetenzen und Aufgaben der
 Vorsteherinnen und Vorsteher bzw. Dekaninnen und Dekane, die aus dem Kreis der Inhaberinnen und
-Inhaber hauptamtlicher Professuren gewählt werden. 17)
+Inhaber hauptamtlicher Professuren gewählt werden. *
 9
 Die Verantwortung für den Inhalt von Lehre und Forschung liegt bei den einzelnen Professorinnen
 und Professoren.
-1
 2
 
 § 16
-1
 
 Fakultät
+
+1
 
 Die Fakultät
 a)
@@ -578,41 +538,36 @@ des Titels Professorin bzw. Professor aufgrund spezifischer Qualifikationsverfah
 c)
 erteilt Lehraufträge;
 d)
-erlässt Studienordnungen, die vom Universitätsrat genehmigt werden; 18)
+erlässt Studienordnungen, die vom Universitätsrat genehmigt werden; 2)
 e)
 wird angehört bei der Schaffung und Aufhebung von Studienangeboten sowie von strukturellen Professuren in ihrem Bereich;
+f)
+erarbeitet unter Beizug ihrer Gliederungseinheiten einen fakultären Entwicklungs- und
+Strukturplan. Sie formuliert zuhanden des Rektorates den Ausschreibungstext für die
+Berufung auf eine Professur aufgrund der vom Universitätsrat bewilligten Stellenfreigabe;
+g)
+evaluiert die Bewerbungen und erstellt unter Berücksichtigung der Vorgaben des Rektorats bezüglich der akademischen Ausrichtung und des finanziellen Rahmens eine Liste
+ausgewählter Bewerberinnen und Bewerber zuhanden des Rektorats;
+h)
+wählt die Dekanin bzw. den Dekan und die Vize-Dekaninnen und Vize-Dekane im Einvernehmen mit dem Rektorat für eine Amtszeit von mindestens zwei Jahren;
 
-16)
-17)
-18)
+2)
 
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
 § 16 lit. d: Sämtliche Studien- und Prüfungsordnungen können beim Rechtsdienst der Universität Basel oder unter www.unibas.ch eingesehen
 werden.
 
 7
 
-440.110
+Universität und Universitätsgut / Wissenschaftliche Institute
 
-Universitätsstatut
-
-f)
-
-g)
-h)
 i)
 j)
 k)
 
 § 17
 
-erarbeitet unter Beizug ihrer Gliederungseinheiten einen fakultären Entwicklungs- und
-Strukturplan. Sie formuliert zuhanden des Rektorates den Ausschreibungstext für die
-Berufung auf eine Professur aufgrund der vom Universitätsrat bewilligten Stellenfreigabe;
-evaluiert die Bewerbungen und erstellt unter Berücksichtigung der Vorgaben des Rektorats bezüglich der akademischen Ausrichtung und des finanziellen Rahmens eine Liste
-ausgewählter Bewerberinnen und Bewerber zuhanden des Rektorats;
-wählt die Dekanin bzw. den Dekan und die Vize-Dekaninnen und Vize-Dekane im Einvernehmen mit dem Rektorat für eine Amtszeit von mindestens zwei Jahren;
+440.110
+
 beantragt die Gewährung von Forschungs- und Weiterbildungssemestern sowie von Urlauben von Lehrverantwortlichen;
 stellt in ihrem Bereich die Qualität von Lehre, Forschung und Dienstleistung sicher,
 genehmigt im Rahmen ihrer Verantwortung zu Handen des Rektorats das Fakultätsbudget
@@ -653,38 +608,19 @@ b)
 erteilt Lehraufträge;
 c)
 erarbeitet das Institutsbudget zu Handen des Rektorats und beantragt beim Rektorat Investitionsmittel;
-19)
-d)
+d) *
 stimmt sich im Rahmen von Leistungsvereinbarungen in Lehre, Forschung und Dienstleistungen mit den involvierten Fakultäten ab;
 e)
 verwaltet die technische, räumliche und administrative Infrastruktur des Instituts;
-20)
-f)
+f) *
 beantragt dem Rektorat die Gewährung von Forschungs- und Weiterbildungssemestern
 sowie von Urlauben;
-21)
-g)
+g) *
 erlässt Studienordnungen, die vom Universitätsrat genehmigt werden;
-h) 22)
+h) *
 wird angehört bei der Schaffung und Aufhebung von Studiengangangeboten sowie von
 strukturellen Professuren in seinem Bereich.
 1
-
-19)
-20)
-21)
-22)
-
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Eingefügt am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Eingefügt am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-
-8
-
-440.110
-
-Universitätsstatut
 
 Die Institutsleitung wird unter angemessenem Einbezug der involvierten Fakultäten vom Rektorat
 bestimmt.
@@ -694,20 +630,25 @@ bestimmt.
 
 Gesamtuniversitäre akademische und administrative Dienste
 
-Die gesamtuniversitären akademischen und administrativen Dienste werden im Rahmen der Gesamt verantwortung des Rektorats von der Rektorin bzw. vom Rektor, den Vizerektorinnen bzw. Vizerektoren oder der Direktorin bzw. dem Direktor Finanzen sowie der Direktorin bzw. dem Direktor Infrastruktur und Betrieb geleitet. Das Rektorat entscheidet über die Zuordnung der einzelnen Rektoratsbereiche. 23)
+Die gesamtuniversitären akademischen und administrativen Dienste werden im Rahmen der Gesamtverantwortung des Rektorats von der Rektorin bzw. vom Rektor, den Vizerektorinnen bzw. Vizerektoren oder der Direktorin bzw. dem Direktor Finanzen sowie der Direktorin bzw. dem Direktor Infrastruktur und Betrieb geleitet. Das Rektorat entscheidet über die Zuordnung der einzelnen Rektoratsbereiche. *
 2
-… 24)
+…*
 1
 
-§ 20 25)
+§ 20 *
 
 …
+8
+
+Universität und Universitätsgut / Wissenschaftliche Institute
+
+440.110
 
 III. Die studentische Körperschaft, die Assistierendenvereinigung, die Dozierendenvereinigung und
-die Rekurskommission 26)
+die Rekurskommission *
 § 21
 
-Studentische Körperschaft (skuba) 27)
+Studentische Körperschaft (skuba) *
 
 Unter dem Namen Studentische Körperschaft Universität Basel («skuba») besteht eine studentische
 Körperschaft. Sie organisiert sich nach dem Vereinsrecht (Art. 60 ZGB).
@@ -732,52 +673,25 @@ aus den Beiträgen ihrer Mitglieder sowie aus sonstigen Einnahmen.
 
 Assistierendenvereinigung (avuba)
 
-Unter dem Namen Assistierendenvereinigung der Universität Basel («avuba») besteht eine Körper schaft der Doktorierenden und Postdoktorierenden der Universität Basel. Sie organisiert sich nach dem
-Vereinsrecht gemäss ZGB. 28)
+Unter dem Namen Assistierendenvereinigung der Universität Basel («avuba») besteht eine Körperschaft der Doktorierenden und Postdoktorierenden der Universität Basel. Sie organisiert sich nach dem
+Vereinsrecht gemäss ZGB. *
 2
-Mit ihrer Anstellung bzw. Immatrikulation werden Doktorierende und Postdoktorierende der Universität Basel automatisch Mitglied der «avuba». 29)
+Mit ihrer Anstellung bzw. Immatrikulation werden Doktorierende und Postdoktorierende der Universität Basel automatisch Mitglied der «avuba». *
 3
-Doktorierende und Postdoktorierende, die der «avuba» nicht angehören wollen, teilen dies dem Rek torat schriftlich mit. Sie verzichten damit auf ihre Mitwirkungsrechte. 30)
+Doktorierende und Postdoktorierende, die der «avuba» nicht angehören wollen, teilen dies dem Rektorat schriftlich mit. Sie verzichten damit auf ihre Mitwirkungsrechte. *
 4
 Die «avuba» vertritt die Interessen Ihrer Mitglieder und des wissenschaftlichen Nachwuchses in der
 Regenz und, in Übereinstimmung mit deren Reglementen, den Fakultäts- und Departementsgremien
 und den universitären Kommissionen sowie gegenüber den Behörden und der Öffentlichkeit. Weitere
 Aufgaben werden in einer Leistungsvereinbarung mit dem Rektorat festgelegt.
 5
-Die «avuba» bietet Dienstleistungen für Doktorierende und Postdoktorierende an. 31)
-1
-
-23)
-24)
-25)
-26)
-27)
-28)
-29)
-30)
-31)
-
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Aufgehoben am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Aufgehoben am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-§ 22 Abs. 1 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 22 Abs. 2 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 22 Abs. 3 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 22 Abs. 5 in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-
-9
-
-440.110
-
-Universitätsstatut
-
+Die «avuba» bietet Dienstleistungen für Doktorierende und Postdoktorierende an. *
+6
 Die «avuba» verfügt zur Erfüllung ihrer Aufgaben über Mittel aus dem Globalbudget der Universität,
 aus den Beiträgen ihrer Mitglieder sowie aus sonstigen Einnahmen.
-6
+1
 
-§ 22a 32)
+§ 22a *
 
 Dozierendenvereinigung (dozuba)
 
@@ -790,12 +704,18 @@ Gruppierung II der Universität Basel wird, ist automatisch Mitglied der «dozub
 Angehörige der Gruppierung II, die der «dozuba» nicht angehören wollen, teilen dies dem Rektorat
 schriftlich mit. Sie verzichten damit auf ihre Mitwirkungsrechte.
 4
-Die «dozuba» vertritt die Interessen ihrer Mitglieder in der Regenz und, in Übereinstimmung mit deren Reglementen, den Fakultäts- und Departementsgremien und den universitären Kommissionen so wie gegenüber den Behörden und der Öffentlichkeit. Weitere Aufgaben werden in einer Leistungsvereinbarung mit dem Rektorat festgelegt.
+Die «dozuba» vertritt die Interessen ihrer Mitglieder in der Regenz und, in Übereinstimmung mit deren Reglementen, den Fakultäts- und Departementsgremien und den universitären Kommissionen sowie gegenüber den Behörden und der Öffentlichkeit. Weitere Aufgaben werden in einer Leistungsvereinbarung mit dem Rektorat festgelegt.
 5
 Die «dozuba» bietet Dienstleistungen für Angehörige der Gruppierung II an.
 1
 
-§ 23 33)
+9
+
+Universität und Universitätsgut / Wissenschaftliche Institute
+
+§ 23 *
+
+440.110
 
 Rekurskommission
 
@@ -803,14 +723,14 @@ Die Rekurskommission ist eine weisungsungebundene Gerichtsinstanz, welche für B
 2
 Sie setzt sich aus 6 Mitgliedern zusammen, von denen 5 stimmberechtigt sind und eines beratend
 mitwirkt. Die stimmberechtigten Mitglieder werden vom Universitätsrat auf eine Amtsdauer von je 4
-Jahren gewählt und dürfen nicht der Universität angehören. Die juristische Sekretärin bzw. der juristische Sekretär ist Mitglied mit beratender Stimme. Die Rekurskommission bestimmt das juristische Sekretariat. 34)
+Jahren gewählt und dürfen nicht der Universität angehören. Die juristische Sekretärin bzw. der juristische Sekretär ist Mitglied mit beratender Stimme. Die Rekurskommission bestimmt das juristische Se kretariat. *
 3
 Die Leitung der Rekurskommission obliegt einer Gerichtspräsidentin bzw. einem Gerichtspräsidenten.
 4
 Die Rekurskommission ist beschlussfähig mit mindestens 3 stimmberechtigten Mitgliedern.
 1
 
-§ 24 35)
+§ 24 *
 
 …
 
@@ -820,30 +740,13 @@ universitären Gliederungseinheiten
 
 Berufungsverfahren
 
-Die Verfahren zur Berufung von Professorinnen und Professoren werden von der Fakultät in Abspra che mit dem Rektorat und auf der Basis von Freigabebeschlüsse des Universitätsrates aus der Behandlung der Entwicklungs- und Strukturplänen ausgelöst. Verantwortlich für die Durchführung der Berufungsverfahren sind die Fakultäten. Die Wahl der Inhaberinnen bzw. Inhaber von strukturellen Professuren erfolgt durch den Universitätsrat.
+Die Verfahren zur Berufung von Professorinnen und Professoren werden von der Fakultät in Absprache mit dem Rektorat und auf der Basis von Freigabebeschlüsse des Universitätsrates aus der Behand lung der Entwicklungs- und Strukturplänen ausgelöst. Verantwortlich für die Durchführung der Berufungsverfahren sind die Fakultäten. Die Wahl der Inhaberinnen bzw. Inhaber von strukturellen Professuren erfolgt durch den Universitätsrat.
 2
-Der Ablauf des Berufungsverfahrens ist in einer Ordnung 36) geregelt, die vom Universitätsrat erlassen wird.
+Der Ablauf des Berufungsverfahrens ist in einer Ordnung 3) geregelt, die vom Universitätsrat erlassen
+wird.
 3
 Für die klinischen Professuren in der Medizinischen Fakultät werden Berufungsabläufe mit den an stellenden Spitälern koordiniert.
 1
-
-32)
-33)
-34)
-35)
-36)
-
-Eingefügt am 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-§ 23 samt Titel in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-Fassung vom 17. Dezember 2020, in Kraft seit 1. August 2021 (KB 05.06.2021)
-§ 24 aufgehoben durch Universitätsratsbeschluss vom 25. 4. 2013 (wirksam seit 16. 5. 2013)
-§ 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
-
-10
-
-440.110
-
-Universitätsstatut
 
 § 26
 
@@ -874,25 +777,36 @@ aa)
 entspricht die Gesamtzahl der Professuren 55% der Sitze;
 ab)
 entfallen 25% der Sitze auf die Gruppierung II und
-37)
-ac)
+ac) *
 je 10% der Sitze auf die Doktorierenden/Postdoktorierenden und die Studierenden.
 b)
 In der konstituierenden Versammlung des Departements
 ba)
 entspricht die Gesamtzahl der Professuren 60% der Sitze;
-bb) 38)
-entfallen je 10% der Sitze auf die Gruppierung II, die Doktorierenden und Postdoktorierenden, die administrativen und technischen Mitarbeiterinnen und Mitarbeiter sowie
-die Studierenden.
 1
 
-Jede Gruppierung ist durch mindestens eine Person vertreten. Besteht in einer Gliederungseinheit
-eine Gruppierung nicht, wird deren Prozentanteil im gleichen Verhältnis auf die übrigen Gruppierungen aufgeteilt.
+3)
+
+§ 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
+
+10
+
+Universität und Universitätsgut / Wissenschaftliche Institute
+
+bb) *
+
+440.110
+
+entfallen je 10% der Sitze auf die Gruppierung II, die Doktorierenden und Postdoktorierenden, die administrativen und technischen Mitarbeiterinnen und Mitarbeiter sowie
+die Studierenden.
+
+Jede Gruppierung ist durch mindestens eine Person vertreten. Besteht in einer Gliederungseinheit eine Gruppierung nicht, wird deren Prozentanteil im gleichen Verhältnis auf die übrigen Gruppierungen
+aufgeteilt.
 4
 Die konstituierende Versammlung wird von einer Inhaberin oder einem Inhaber einer vollamtlichen
 Professur geleitet (mit Stichentscheid). Sie entscheidet mit absolutem Mehr der Anwesenden.
 5
-Bei Gliederungseinheiten mit weniger als 5 Inhaberinnen und Inhabern von Professuren können die se, soweit sie sich einig sind, nicht überstimmt werden.
+Bei Gliederungseinheiten mit weniger als 5 Inhaberinnen und Inhabern von Professuren können diese, soweit sie sich einig sind, nicht überstimmt werden.
 3
 
 § 28
@@ -919,18 +833,6 @@ nicht unterschritten werden.
 Der Universitätsrat unterbreitet Änderungen zum vorliegenden Statut der Regenz zur Stellungnahme.
 1
 
-37)
-38)
-
-§ 27 Abs. 2 lit. ac in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-§ 27 Abs. 2 lit. bb in der Fassung des Universitätsratsbeschlusses vom 25. 4. 2013 (wirksam seit 16. 5. 2013).
-
-11
-
-440.110
-
-Universitätsstatut
-
 § 30
 
 Übergangsbestimmung
@@ -944,4 +846,864 @@ Schlussbestimmung
 Dieses Statut ist zu publizieren; es wird auf den 1. August 2012 wirksam. Auf den gleichen Zeitpunkt
 wird das Statut der Universität Basel vom 12. Dezember 2007 aufgehoben.
 
+11
+
+440.110
+
+Universität und Universitätsgut / Wissenschaftliche Institute
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.05.2012
+
+01.08.2012
+
+Erlass
+
+Erstfassung
+
+KB 20.06.2012
+
+25.04.2013
+
+16.05.2013
+
+§ 4 Abs. 5, Tabelle, "Gruppierung III:" / ""
+
+geändert
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 4 Abs. 5, Tabelle, "Gruppierung V:" / ""
+
+geändert
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 22 Abs. 1
+
+geändert
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 22 Abs. 2
+
+geändert
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 22 Abs. 3
+
+geändert
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 22 Abs. 5
+
+geändert
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 23
+
+totalrevidiert
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 24
+
+aufgehoben
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 27 Abs. 2, lit. a), ac)
+
+geändert
+
+-
+
+25.04.2013
+
+16.05.2013
+
+§ 27 Abs. 2, lit. b), bb)
+
+geändert
+
+-
+
+19.12.2013
+
+20.02.2014
+
+§ 11 Abs. 2, lit. b)
+
+eingefügt
+
+-
+
+17.12.2020
+
+01.08.2021
+
+Ingress
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 4 Abs. 5, Tabelle, "Gruppierung I:" / ""
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 9 Abs. 2, lit. g), gb)
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 10 Abs. 1
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 11 Abs. 1, lit. p)
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 11 Abs. 1, lit. q)
+
+eingefügt
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 13 Abs. 1
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 13 Abs. 1, lit. b)
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 13 Abs. 5
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 14 Abs. 1, lit. e)
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 15 Abs. 6
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 15 Abs. 8
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 18 Abs. 1, lit. d)
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 18 Abs. 1, lit. f)
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 18 Abs. 1, lit. g)
+
+eingefügt
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 18 Abs. 1, lit. h)
+
+eingefügt
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 19 Abs. 1
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 19 Abs. 2
+
+aufgehoben
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 20
+
+aufgehoben
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+Titel III.
+
+geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 21
+
+Titel geändert
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 22a
+
+eingefügt
+
+KB 05.06.2021
+
+17.12.2020
+
+01.08.2021
+
+§ 23 Abs. 2
+
+geändert
+
+KB 05.06.2021
+
+19.12.2022
+
+01.01.2023
+
+§ 9 Abs. 2, lit. l)
+
+aufgehoben
+
+KB 18.02.2023
+
+19.12.2022
+
+01.01.2023
+
+§ 9 Abs. 2, lit. m)
+
+aufgehoben
+
+KB 18.02.2023
+
+19.12.2022
+
+01.01.2023
+
+bis
+
+§ 9 Abs. 2, lit. m )
+
+eingefügt
+
+KB 18.02.2023
+
+19.12.2022
+
+01.01.2023
+
+§ 9 Abs. 2, lit. mter)
+
+eingefügt
+
+KB 18.02.2023
+
+19.12.2022
+
+01.01.2023
+
+§ 11 Abs. 1, lit. f)
+
+geändert
+
+KB 18.02.2023
+
+19.12.2022
+
+01.01.2023
+
+§ 11 Abs. 1, lit. gbis)
+
+eingefügt
+
+KB 18.02.2023
+
 12
+
+440.110
+
+Universität und Universitätsgut / Wissenschaftliche Institute
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+03.05.2012
+
+01.08.2012
+
+Erstfassung
+
+KB 20.06.2012
+
+Ingress
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 4 Abs. 5, Tabelle, "Gruppierung I:" / ""
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 4 Abs. 5, Tabelle, "Gruppierung III:" / ""
+
+25.04.2013
+
+16.05.2013
+
+geändert
+
+-
+
+§ 4 Abs. 5, Tabelle, "Gruppierung V:" / ""
+
+25.04.2013
+
+16.05.2013
+
+geändert
+
+-
+
+§ 9 Abs. 2, lit. g), gb)
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 9 Abs. 2, lit. l)
+
+19.12.2022
+
+01.01.2023
+
+aufgehoben
+
+KB 18.02.2023
+
+§ 9 Abs. 2, lit. m)
+
+19.12.2022
+
+01.01.2023
+
+aufgehoben
+
+KB 18.02.2023
+
+bis
+
+§ 9 Abs. 2, lit. m )
+
+19.12.2022
+
+01.01.2023
+
+eingefügt
+
+KB 18.02.2023
+
+§ 9 Abs. 2, lit. mter)
+
+19.12.2022
+
+01.01.2023
+
+eingefügt
+
+KB 18.02.2023
+
+§ 10 Abs. 1
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 11 Abs. 1, lit. f)
+
+19.12.2022
+
+01.01.2023
+
+geändert
+
+KB 18.02.2023
+
+bis
+
+§ 11 Abs. 1, lit. g )
+
+19.12.2022
+
+01.01.2023
+
+eingefügt
+
+KB 18.02.2023
+
+§ 11 Abs. 1, lit. p)
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 11 Abs. 1, lit. q)
+
+17.12.2020
+
+01.08.2021
+
+eingefügt
+
+KB 05.06.2021
+
+§ 11 Abs. 2, lit. b)
+
+19.12.2013
+
+20.02.2014
+
+eingefügt
+
+-
+
+§ 13 Abs. 1
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 13 Abs. 1, lit. b)
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 13 Abs. 5
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 14 Abs. 1, lit. e)
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 15 Abs. 6
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 15 Abs. 8
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 18 Abs. 1, lit. d)
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 18 Abs. 1, lit. f)
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 18 Abs. 1, lit. g)
+
+17.12.2020
+
+01.08.2021
+
+eingefügt
+
+KB 05.06.2021
+
+§ 18 Abs. 1, lit. h)
+
+17.12.2020
+
+01.08.2021
+
+eingefügt
+
+KB 05.06.2021
+
+§ 19 Abs. 1
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 19 Abs. 2
+
+17.12.2020
+
+01.08.2021
+
+aufgehoben
+
+KB 05.06.2021
+
+§ 20
+
+17.12.2020
+
+01.08.2021
+
+aufgehoben
+
+KB 05.06.2021
+
+Titel III.
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 21
+
+17.12.2020
+
+01.08.2021
+
+Titel geändert
+
+KB 05.06.2021
+
+§ 22 Abs. 1
+
+25.04.2013
+
+16.05.2013
+
+geändert
+
+-
+
+§ 22 Abs. 2
+
+25.04.2013
+
+16.05.2013
+
+geändert
+
+-
+
+§ 22 Abs. 3
+
+25.04.2013
+
+16.05.2013
+
+geändert
+
+-
+
+§ 22 Abs. 5
+
+25.04.2013
+
+16.05.2013
+
+geändert
+
+-
+
+§ 22a
+
+17.12.2020
+
+01.08.2021
+
+eingefügt
+
+KB 05.06.2021
+
+§ 23
+
+25.04.2013
+
+16.05.2013
+
+totalrevidiert
+
+-
+
+§ 23 Abs. 2
+
+17.12.2020
+
+01.08.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 24
+
+25.04.2013
+
+16.05.2013
+
+aufgehoben
+
+-
+
+§ 27 Abs. 2, lit. a), ac)
+
+25.04.2013
+
+16.05.2013
+
+geändert
+
+-
+
+§ 27 Abs. 2, lit. b), bb)
+
+25.04.2013
+
+16.05.2013
+
+geändert
+
+-
+
+13
