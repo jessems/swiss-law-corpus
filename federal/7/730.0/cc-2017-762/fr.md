@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Loi du 30 septembre 2016 sur l'énergie (LEne)"
 short: "LEne"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-762-20221001-fr-xml-4.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230101-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’énergie[^1]*
 
 (LEne)
 
-du 30 septembre 2016 (État le 1<sup>er</sup> octobre 2022)
+du 30 septembre 2016 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -185,19 +185,19 @@ Si le gestionnaire de réseau et le producteur ne peuvent pas convenir d’une r
 - b. pour l’électricité provenant d’installations de couplage chaleur-force alimentées totalement ou partiellement aux énergies fossiles, la rétribution est fonction du prix du marché au moment de l’injection;
 - c. pour le biogaz, la rétribution s’aligne sur le prix que le gestionnaire de réseau devrait payer s’il l’achetait auprès d’un tiers.
 
-<sup>4</sup> Le présent article s’applique également lorsque le producteur bénéficie d’une rétribution unique (art. 25) ou d’une contribution d’investissement au sens des art. 26 ou 27. Il ne s’applique pas tant que le producteur participe au système de rétribution de l’injection (art. 19).
+<sup>4</sup> Les al. 1 à 3 ne s’appliquent pas tant que le producteur participe au système de rétribution de l’injection (art. 19).[^8]
 
 ###### Art. 16 Consommation propre
 
 <sup>1</sup> Tout exploitant d’installation peut consommer, sur le lieu de production, tout ou partie de l’énergie qu’il a lui-même produite. Il peut aussi vendre tout ou partie de cette énergie pour qu’elle soit consommée sur le lieu de production. Ces deux types d’affectation de l’énergie sont considérés comme consommation propre. Le Conseil fédéral édicte les dispositions visant à définir et à délimiter le lieu de production.
 
-<sup>2</sup> L’al. 1 s’applique aussi aux exploitants d’installation qui participent au système de rétribution de l’injection (art. 19) et à ceux qui bénéficient d’une rétribution unique (art. 25) ou d’une contribution d’investissement au sens de l’art. 26 ou de l’art. 27.
+<sup>2</sup> L’al. 1 s’applique aussi aux exploitants d’installations qui participent au système de rétribution de l’injection (art. 19) et à ceux qui bénéficient d’une contribution d’investissement au sens du chapitre 5 ou d’une contribution aux coûts d’exploitation (art. 33*a*).[^9]
 
 ###### Art. 17 Regroupement dans le cadre de la consommation propre
 
 <sup>1</sup> Si plusieurs propriétaires fonciers ayant qualité de consommateur final se partagent un même lieu de production, ils peuvent se regrouper dans la perspective d’une consommation propre commune, pour autant que la puissance totale de production soit considérable par rapport à la puissance de raccordement au point de mesure (art. 18, al. 1). Pour ce faire, ils concluent une convention entre eux ainsi qu’avec l’exploitant de l’installation.
 
-<sup>2</sup> Les propriétaires fonciers peuvent prévoir que la consommation propre commune sur le lieu de production s’étende aux utilisateurs finaux avec qui ils ont conclu un bail à loyer ou à ferme. Ils sont responsables de l’approvisionnement des locataires et fermiers participant au regroupement. Les art. 6 et 7 de la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)[^8] s’appliquent par analogie. Le Conseil fédéral peut prévoir des exceptions aux droits et obligations énoncés aux art. 6 et 7 LApEl.
+<sup>2</sup> Les propriétaires fonciers peuvent prévoir que la consommation propre commune sur le lieu de production s’étende aux utilisateurs finaux avec qui ils ont conclu un bail à loyer ou à ferme. Ils sont responsables de l’approvisionnement des locataires et fermiers participant au regroupement. Les art. 6 et 7 de la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)[^10] s’appliquent par analogie. Le Conseil fédéral peut prévoir des exceptions aux droits et obligations énoncés aux art. 6 et 7 LApEl.
 
 <sup>3</sup> Lorsque le propriétaire foncier met en place une consommation propre commune, les locataires ou les fermiers ont la possibilité de demander que l’approvisionnement de base soit assuré par le gestionnaire de réseau, comme le prévoient les art. 6 et 7 LApEl. Ils peuvent faire valoir ce droit à un stade ultérieur uniquement si le propriétaire foncier n’honore pas les obligations qui lui sont faites à l’al. 2. Les locataires et les fermiers conservent en principe leur droit à l’accès au réseau en vertu de l’art. 13 LApEl.
 
@@ -205,7 +205,7 @@ Si le gestionnaire de réseau et le producteur ne peuvent pas convenir d’une r
 
 ###### Art. 18 Relation avec le gestionnaire de réseau et autres précisions
 
-<sup>1</sup> Après leur regroupement, les consommateurs finaux disposent ensemble, par rapport au gestionnaire de réseau, d’un point de mesure unique, au même titre qu’un consommateur final. Ils doivent être traités comme un consommateur final unique, également pour ce qui est de l’installation de mesure, de la mesure ou du droit d’accès au réseau visé aux art. 6 et 13 LApEl[^9].
+<sup>1</sup> Après leur regroupement, les consommateurs finaux disposent ensemble, par rapport au gestionnaire de réseau, d’un point de mesure unique, au même titre qu’un consommateur final. Ils doivent être traités comme un consommateur final unique, également pour ce qui est de l’installation de mesure, de la mesure ou du droit d’accès au réseau visé aux art. 6 et 13 LApEl[^11].
 
 <sup>2</sup>
 
@@ -250,7 +250,7 @@ Les exploitants d’installations hydroélectriques liées aux installations d�
 - a. qu’elles soient implantées sur des cours d’eau déjà exploités, ou
 - b. qu’il n’en résulte aucune atteinte supplémentaire aux cours d’eau naturels.
 
-<sup>6</sup> Le Conseil fédéral peut augmenter la limite de puissance prévue à l’al. 4, let. b, en même temps que la limite de puissance pour la rétribution unique (art. 24, al. 1, let. a). En cas de chevauchement, l’exploitant peut choisir entre la rétribution de l’injection et la rétribution unique.
+<sup>6</sup> Le Conseil fédéral peut augmenter la limite de puissance prévue à l’al. 4, let. b. En cas de chevauchement avec la rétribution unique, l’exploitant peut choisir entre la rétribution de l’injection et la rétribution unique.[^12]
 
 <sup>7</sup>
 
@@ -304,58 +304,103 @@ Le Conseil fédéral édicte des dispositions d’exécution, en particulier con
 
 <sup>2</sup> Le Conseil fédéral fixe les modalités de détermination du prix de marché de référence pour les différents types d’installation. La période de calcul de la moyenne doit être d’autant plus longue que la production est mieux contrôlable dans le temps.
 
-# Chapitre 5 Contribution d’investissement pour les installations photovoltaïques, les installations hydroélectriques et les installations de biomasse
+# Chapitre 5 Contribution d’investissement pour les installations photovoltaïques, hydroélectriques, de biomasse, éoliennes et géothermiques[^13]
 
-###### Art. 24 Conditions générales et modalités de paiement
+###### Art. 24[^14] Principes
+
+Une contribution d’investissement peut être sollicitée pour les installations de production d’électricité issue d’énergies renouvelables sur la base des dispositions du présent chapitre, pour autant que les moyens financiers suffisent (art. 35 et 36).
+
+###### Art. 25[^15] Contribution d’investissement allouée pour les installations photovoltaïques
+
+<sup>1</sup> Une contribution d’investissement (rétribution unique) peut être sollicitée pour la réalisation de nouvelles installations photovoltaïques ou pour l’agrandissement notable d’installations photovoltaïques.
+
+<sup>2</sup> La rétribution unique se monte à 30 % au plus des coûts d’investissement des installations de référence au moment de leur mise en exploitation.
+
+<sup>3</sup> Pour les installations qui injectent toute l’électricité produite, la rétribution unique peut, en dérogation à l’al. 2, atteindre 60 % des coûts d’investissement des installations de référence au moment de leur mise en exploitation.
+
+###### Art. 25a[^16] Mises aux enchères pour la rétribution unique
+
+<sup>1</sup> Pour la réalisation de nouvelles installations photovoltaïques sans consommation propre à partir d’une puissance de 150 kW, le Conseil fédéral peut prévoir que le montant de la rétribution unique est fixé par mise aux enchères. Ce montant ne peut dépasser les contributions d’investissement selon l’art. 25.
+
+<sup>2</sup> Le taux de rétribution par kilowatt de puissance est le principal critère d’adjudication. Le Conseil fédéral peut prévoir d’autres critères.
+
+<sup>3</sup> Le Conseil fédéral peut prévoir le dépôt d’une sûreté allant jusqu’à 10 % du montant de la rétribution unique prévu pour la puissance totale offerte et en régler l’utilisation.
+
+<sup>4</sup>
+
+Il peut prévoir des sanctions allant jusqu’à 10 % du montant de la rétribution unique prévu pour la puissance totale offerte, en particulier pour les cas où le projet:
+
+- a. n’est pas réalisé dans le délai imparti;
+- b. n’atteint pas ou n’atteint que partiellement les objectifs garantis dans l’offre pour laquelle le participant aux enchères a remporté le marché;
+- c. ne présente pas ou ne présente que partiellement les qualités garanties dans l’offre pour laquelle le participant aux enchères a remporté le marché.
+
+###### Art. 26[^17] Contribution d’investissement allouée pour les installations hydroélectriques
 
 <sup>1</sup>
 
-Les exploitants des installations suivantes peuvent bénéficier d’une contribution d’investissement pour autant que les moyens financiers suffisent (art. 35 et 36):
+Une contribution d’investissement peut être sollicitée:
 
-- a. les installations photovoltaïques: pour les nouvelles installations d’une puissance inférieure à 30 kW et pour les agrandissements ou les rénovations notables de telles installations; le Conseil fédéral peut fixer une limite supérieure de puissance plus élevée;
-- b.
-  les installations hydroélectriques, à l’exception des centrales à pompage-turbinage:
-  - 1. pour les nouvelles installations d’une puissance supérieure à 10 MW,
-  - 2. pour les agrandissements ou les rénovations notables d’installations existantes d’une puissance d’au moins 300 kW;
-- c. les installations de biomasse: pour les nouvelles usines d’incinération des ordures ménagères, les nouvelles installations au gaz d’épuration ou les nouvelles centrales électriques à bois d’importance régionale et pour les agrandissements ou les rénovations notables de telles installations.
+- a. pour la réalisation de nouvelles installations hydroélectriques d’une puissance d’au moins 1 MW;
+- b. pour les agrandissements notables d’installations qui présentent une puissance d’au moins 300 kW après l’agrandissement;
+- c. pour les rénovations notables d’installations qui présentent une puissance d’au moins 300 kW après la rénovation.
 
-<sup>2</sup> Les dérogations visées à l’art. 19, al. 5, concernant les installations hydroélectriques s’appliquent également dans le cadre du présent chapitre.
+<sup>2</sup> La part de pompage-turbinage d’une installation ne donne pas droit à une contribution d’investissement. Le Conseil fédéral peut prévoir des exceptions, en cas de besoin avéré de capacités de stockage supplémentaires afin d’intégrer des énergies renouvelables.
 
-<sup>3</sup> Les exploitants peuvent bénéficier d’une contribution d’investissement seulement lorsque la mise en service d’une nouvelle installation ou d’une installation notablement agrandie ou rénovée est postérieure au 1<sup>er</sup> janvier 2013.
+<sup>3</sup>
 
-<sup>4</sup> Les exploitants d’installations photovoltaïques reçoivent la contribution d’investissement sous forme de paiement unique (rétribution unique). Pour les exploitants d’installations hydroélectriques ou de biomasse, le Conseil fédéral peut prévoir un paiement échelonné.
+La contribution d’investissement se monte à:
 
-###### Art. 25 Rétribution unique allouée pour les installations photovoltaïques
+- a. 60 % au plus des coûts d’investissement imputables pour les installations visées à l’al. 1, let. a et b;
+- b. 40 % au plus des coûts d’investissement imputables pour les installations visées à l’al. 1, let. c.
 
-<sup>1</sup> La rétribution unique allouée pour les installations photovoltaïques visée à l’art. 24, al. 1, let. a, se monte à 30 % au plus des coûts d’investissement des installations de référence au moment de leur mise en exploitation.
+<sup>4</sup> Les limites de puissance inférieures visées à l’al. 1 ne s’appliquent pas aux installations d’exploitation accessoire.
 
-<sup>2</sup> Le Conseil fédéral fixe les taux et peut constituer des catégories.
+<sup>5</sup>
 
-###### Art. 26 Contribution d’investissement allouée pour les installations hydroélectriques
+Le Conseil fédéral peut exempter d’autres installations hydroélectriques des limites de puissance inférieures visées à l’al. 1, pour autant qu’elles remplissent une des conditions suivantes:
 
-<sup>1</sup> La contribution d’investissement allouée pour les installations hydroélectriques visées à l’art. 24, al. 1, let. b, est déterminée au cas par cas. Elle se monte à 60 % au plus des coûts d’investissement imputables pour les installations d’une puissance allant jusqu’à 10 MW et à 40 % au plus des coûts d’investissement imputables pour les installations d’une puissance supérieure à 10 MW.
+- a. elles soient implantées sur des cours d’eau déjà exploités;
+- b. elles n’engendrent aucune atteinte supplémentaire aux cours d’eau naturels ou présentant un intérêt écologique.
 
-<sup>2</sup> Le Conseil fédéral fixe les critères de mesure et les taux. Pour les agrandissements ou rénovations notables inférieurs à un certain seuil, il peut fixer les taux selon le principe des installations de référence.
+###### Art. 27[^18] Contribution d’investissement allouée pour les installations de biomasse
 
-###### Art. 27 Contribution d’investissement allouée pour les installations de biomasse
+<sup>1</sup> Une contribution d’investissement peut être sollicitée pour la réalisation de nouvelles installations de biomasse ou pour l’agrandissement ou la rénovation notable d’installations de biomasse.
 
-<sup>1</sup> La contribution d’investissement allouée pour les installations de biomasse visées à l’art. 24, al. 1, let. c, est fixée au cas par cas. Elle se monte à 20 % au plus des coûts d’investissement imputables.
+<sup>2</sup> Cette contribution se monte à 60 % au plus des coûts d’investissement imputables.
 
-<sup>2</sup> Le Conseil fédéral fixe les critères de mesure et les taux. Pour les investissements dans des installations au gaz d’épuration inférieurs à un certain seuil, il peut fixer les taux selon le principe des installations de référence.
+<sup>3</sup> Aucune contribution d’investissement ne peut être sollicitée pour les installations alimentées partiellement aux combustibles ou aux carburants fossiles.
+
+###### Art. 27a[^19] Contribution d’investissement allouée pour les installations éoliennes
+
+<sup>1</sup> Une contribution d’investissement peut être sollicitée pour la réalisation de nouvelles installations éoliennes d’une puissance d’au moins 2 MW.
+
+<sup>2</sup> Cette contribution se monte à 60 % au plus des coûts d’investissement imputables.
+
+###### Art. 27b[^20] Contributions d’investissement allouées pour les installations géothermiques
+
+<sup>1</sup>
+
+Une contribution d’investissement peut être sollicitée:
+
+- a. pour la prospection de ressources géothermiques;
+- b. pour la mise en valeur de ressources géothermiques;
+- c. pour la réalisation de nouvelles installations géothermiques.
+
+<sup>2</sup> Chaque contribution se monte à 60 % au plus des coûts d’investissement imputables.
 
 ###### Art. 28 Début des travaux
 
-<sup>1</sup> Quiconque veut solliciter une contribution d’investissement au sens de l’art. 26 ou de l’art. 27 n’est autorisé à commencer les travaux de construction, d’agrandissement ou de rénovation qu’après que l’OFEN en a garanti l’octroi. L’OFEN peut autoriser le début anticipé des travaux.
+<sup>1</sup> Quiconque envisage de solliciter une contribution d’investissement au sens des art. 26 à 27*b* n’est autorisé à commencer les travaux de construction, d’agrandissement ou de rénovation qu’après que l’OFEN en a garanti l’octroi. L’OFEN peut autoriser le début anticipé des travaux.[^21]
 
-<sup>2</sup> Quiconque commence des travaux de construction, d’agrandissement ou de rénovation d’une installation hydroélectrique ou d’une installation de biomasse sans garantie ou sans qu’un début anticipé des travaux ait été autorisé, ne reçoit aucune contribution d’investissement au sens de l’art. 26 ou de l’art. 27.
+<sup>2</sup> Quiconque commence des travaux de construction, d’agrandissement ou de rénovation d’une installation sans garantie ou sans qu’un début anticipé des travaux ait été autorisé ne peut pas bénéficier d’une telle contribution d’investissement.[^22]
 
 <sup>3</sup> Le Conseil fédéral peut étendre ces règles à la rétribution unique allouée pour les installations photovoltaïques à partir d’une certaine puissance.
 
-###### Art. 29 Conditions et modalités
+###### Art. 29 Modalités[^23]
 
 <sup>1</sup>
 
-Le Conseil fédéral fixe les modalités de la rétribution unique et des contributions d’investissement au sens des art. 26 et 27, en particulier:
+Le Conseil fédéral fixe les modalités des contributions d’investissement au sens du présent chapitre, en particulier:[^24]
 
 - a. la procédure de demande;
 - b. les taux pour la rétribution unique et les contributions d’investissement, y compris les coûts imputables, le Conseil fédéral pouvant prévoir des méthodes de calcul différentes pour les diverses technologies;
@@ -363,25 +408,29 @@ Le Conseil fédéral fixe les modalités de la rétribution unique et des contri
 - d. les critères permettant de déterminer si l’agrandissement ou la rénovation d’une installation est notable;
 - e. les critères permettant de distinguer les nouvelles installations des agrandissements et des rénovations notables.
 
-<sup>2</sup> Lors de la fixation des taux et de leur adaptation éventuelle, il y a lieu de veiller à ce que la rétribution unique et les contributions d’investissement ne dépassent pas les coûts supplémentaires non amortissables. Les coûts supplémentaires correspondent à la différence entre les coûts de revient capitalisés pour la production électrique et le prix de marché capitalisé.
+<sup>2</sup> Il en fixe le taux en fonction des coûts non couverts découlant soit de la réalisation d’une nouvelle installation, soit de l’agrandissement ou de la rénovation d’une installation existante.[^25]
 
 <sup>3</sup>
 
-Le Conseil fédéral peut en outre prévoir:
+Le Conseil fédéral peut en outre prévoir, en particulier:[^26]
 
 - a. les exigences minimales en termes d’énergie, d’écologie et autres;
 - b. les exigences applicables à l’exploitation et au fonctionnement des installations;
+- b<sup>bis</sup>.[^27] l’examen concret et l’évaluation d’une demande, si des indices donnent à penser qu’il n’y a pas de coûts non couverts pour l’installation concernée;
 - c. la restitution de la rétribution unique ou des contributions d’investissement, notamment lorsque les conditions du marché énergétique entraînent une rentabilité excessive;
 - d. la taille minimale requise d’une installation pour qu’une rétribution unique puisse être allouée;
 - e. le plafonnement des contributions;
 - f. l’exclusion ou la réduction de la rétribution unique ou des contributions d’investissement, lorsqu’une autre aide financière a été accordée;
-- g. le délai minimal pendant lequel l’exploitant qui a déjà bénéficié d’une rétribution unique ou d’une contribution d’investissement allouée pour une installation donnée ne pourra pas à nouveau demander une telle rétribution ou contribution pour cette installation.
+- g. le délai minimal pendant lequel l’exploitant qui a déjà bénéficié d’une rétribution unique ou d’une contribution d’investissement allouée pour une installation donnée ne pourra pas à nouveau demander une telle rétribution ou contribution pour cette installation;
+- h.[^28] des catégories différentes dans le cadre de chaque technologie;
+- i.[^29] des taux selon le principe des installations de référence pour les contributions d’investissement visées aux art. 26 à 27*b* pour certaines classes de puissance;
+- j.[^30] l’obligation pour les responsables de projet qui obtiennent une contribution d’investissement au sens du présent chapitre de mettre les données et les informations d’intérêt public à la disposition de la Confédération.
 
 # Chapitre 6 Mesures de soutien particulières
 
 ###### Art. 30 Prime de marché rétribuant l’électricité produite par de grandes installations hydroélectriques
 
-<sup>1</sup> Les exploitants de grandes installations hydroélectriques dont la puissance est supérieure à 10 MW peuvent bénéficier d’une prime de marché rétribuant l’électricité produite par ces installations qu’ils doivent vendre sur le marché en dessous du prix de revient pour autant que les moyens financiers suffisent (art. 35 et 36). La prime de marché doit compenser les coûts de revient non couverts, mais ne doit pas excéder 1,0 ct./kWh.[^10]
+<sup>1</sup> Les exploitants de grandes installations hydroélectriques dont la puissance est supérieure à 10 MW peuvent bénéficier d’une prime de marché rétribuant l’électricité produite par ces installations qu’ils doivent vendre sur le marché en dessous du prix de revient pour autant que les moyens financiers suffisent (art. 35 et 36). La prime de marché doit compenser les coûts de revient non couverts, mais ne doit pas excéder 1,0 ct./kWh.[^31]
 
 <sup>2</sup> Lorsque les exploitants ne sont pas tenus d’assumer eux-mêmes le risque de coûts de revient non couverts, mais que ce risque incombe à leurs propriétaires, la prime de marché revient à ces derniers et non aux exploitants, pour autant que ceux-ci confirment cette prise en charge du risque. Lorsque le risque de coûts de revient non couverts n’incombe pas aux propriétaires, mais aux entreprises d’approvisionnement en électricité, parce qu’elles sont tenues par contrat d’acquérir l’électricité au prix de revient ou à des conditions semblables, la prime de marché revient à ces entreprises et non aux propriétaires, pour autant que ceux-ci confirment cette prise en charge du risque.
 
@@ -395,16 +444,16 @@ Le Conseil fédéral règle les modalités, en particulier:
 - b. une éventuelle prise en compte d’autres recettes pertinentes;
 - c. les coûts imputables et leur calcul;
 - d. une éventuelle délégation à l’OFEN visant à préciser l’ensemble des recettes et des coûts, y compris les coûts du capital;
-- e. la délimitation par rapport à la contribution d’investissement pour les agrandissements ou les rénovations notables (art. 24, al. 1, let. b, ch. 2);
+- e.[^32] la délimitation par rapport à la contribution d’investissement pour les agrandissements notables (art. 26, al. 1, let. b);
 - f. la procédure, y compris les documents à produire, les modalités de paiement et la coopération entre l’OFEN et la Commission fédérale de l’électricité (ElCom);
 - g. l’obligation de renseigner incombant aux exploitants et aux propriétaires s’ils ne sont pas des ayants droit;
 - h. la restitution ultérieure, partielle ou totale, de la prime de marché, notamment en raison de renseignements erronés ou incomplets.
 
-<sup>5</sup> D’ici à 2019, le Conseil fédéral soumet à l’Assemblée fédérale un projet d’acte visant à introduire, au plus tard au moment de l’expiration des mesures de soutien du système de rétribution de l’injection, un modèle proche de la réalité du marché.
+<sup>5</sup> …[^33]
 
 ###### Art. 31 Prime de marché et approvisionnement de base
 
-<sup>1</sup> Si les ayants droit sont chargés de l’approvisionnement de base au sens de l’art. 6 LApEl[^11], ils doivent, pour déterminer la quantité d’électricité donnant droit à la prime de marché, déduire arithmétiquement la quantité maximale d’électricité qu’ils pourraient vendre au titre de l’approvisionnement de base.
+<sup>1</sup> Si les ayants droit sont chargés de l’approvisionnement de base au sens de l’art. 6 LApEl[^34], ils doivent, pour déterminer la quantité d’électricité donnant droit à la prime de marché, déduire arithmétiquement la quantité maximale d’électricité qu’ils pourraient vendre au titre de l’approvisionnement de base.
 
 <sup>2</sup> La quantité à déduire se réduit du volume d’électricité de l’approvisionnement de base provenant d’énergies renouvelables.
 
@@ -420,19 +469,41 @@ Le Conseil fédéral prévoit des appels d’offres publics pour les mesures d�
 - b. réduire les pertes de transformation dans les installations électriques destinées à la production et à la distribution d’électricité;
 - c. utiliser à des fins de production d’électricité les rejets de chaleur qui ne peuvent être utilisés autrement.
 
-###### Art. 33 Contributions à la recherche de ressources géothermiques[^12] et garanties pour la géothermie
+###### Art. 33[^35] Garanties pour la géothermie
 
-<sup>1</sup> Des contributions peuvent être fournies pour couvrir les coûts relatifs à la recherche[^13] de ressources géothermiques destinées à la production électrique. Le montant de ces contributions ne peut excéder 60 % des coûts d’investissement imputables.
+<sup>1</sup> Des garanties peuvent être fournies pour couvrir les risques liés aux investissements consentis dans le cadre de la prospection et de la mise en valeur de ressources géothermiques ainsi que de la réalisation d’installations géothermiques destinées à la production électrique. Le montant de ces garanties ne peut excéder 60 % des coûts d’investissement imputables.
 
-<sup>2</sup> Des garanties peuvent être fournies pour couvrir les investissements consentis dans le cadre de la recherche[^14] de ressources géothermiques et de la réalisation d’installations géothermiques destinées à la production électrique. Le montant de ces garanties ne peut excéder 60 % des coûts d’investissement imputables.
+<sup>2</sup> Un projet géothermique ne peut pas bénéficier à la fois de la garantie visée à l’al. 1 et de la contribution visée à l’art. 27*b,* al. 1.
 
-<sup>3</sup> Un projet de recherche[^15] de ressources géothermiques ne peut pas donner lieu à la fois à une contribution et à une garantie.
+<sup>3</sup> Le Conseil fédéral règle les modalités, en particulier les coûts d’investissement imputables, ainsi que la procédure.
 
-<sup>4</sup> Le Conseil fédéral règle les modalités, en particulier les coûts d’investissement imputables, ainsi que la procédure.
+###### Art. 33a[^36] Contribution aux coûts d’exploitation allouée pour les installations de biomasse
+
+<sup>1</sup> Une contribution aux coûts d’exploitation peut être sollicitée pour une installation de biomasse, pour autant que les moyens financiers suffisent (art. 35 et 36).
+
+<sup>2</sup> La contribution aux coûts d’exploitation est fixée en fonction du taux de contribution, déduction faite du prix de marché de référence; elle est versée par kilowattheure d’électricité injectée.
+
+<sup>3</sup> Le Conseil fédéral fixe le taux de contribution par catégorie et par classe de puissance en fonction des coûts d’exploitation des installations de référence et en tenant compte d’éventuelles recettes. Le taux de contribution peut être adapté aux circonstances.
+
+<sup>4</sup>
+
+En outre, le Conseil fédéral peut prévoir en particulier:
+
+- a. des exigences minimales en termes d’énergie, d’écologie ou autres;
+- b. le plafonnement des contributions;
+- c. l’exclusion d’installations dont les coûts d’exploitation peuvent être couverts d’une autre manière.
+
+<sup>5</sup>
+
+Aucune contribution aux coûts d’exploitation ne peut être sollicitée pour:
+
+- a. les installations de combustion des déchets urbains (usines d’incinération des ordures ménagères);
+- b. les installations d’incinération des boues, les installations au gaz d’épuration et les installations au gaz de décharge;
+- c. les installations alimentées partiellement aux combustibles ou aux carburants fossiles.
 
 ###### Art. 34 Indemnisation au sens des législations sur la protection des eaux et sur la pêche
 
-Le coût total des mesures prises en vertu de l’art. 83*a* de la loi fédérale du 24 janvier 1991 sur la protection des eaux[^16] ou de l’art. 10 de la loi fédérale du 21 juin 1991 sur la pêche[^17] doit être remboursé au détenteur d’une installation hydroélectrique (centrale hydroélectrique au sens de la législation sur la protection des eaux).
+Le coût total des mesures prises en vertu de l’art. 83*a* de la loi fédérale du 24 janvier 1991 sur la protection des eaux[^37] ou de l’art. 10 de la loi fédérale du 21 juin 1991 sur la pêche[^38] doit être remboursé au détenteur d’une installation hydroélectrique (centrale hydroélectrique au sens de la législation sur la protection des eaux).
 
 # Chapitre 7 Supplément perçu sur le réseau
 
@@ -448,19 +519,20 @@ Le supplément permet de financer:
 
 - a. la prime d’injection visée à l’art. 21, dans le système de rétribution de l’injection, et les coûts de règlement qui y sont liés;
 - b. les coûts de rétribution de l’injection non couverts par les prix du marché, selon l’ancien droit;
-- c. les frais[^18] supplémentaires visés à l’art. 73, al. 4, non couverts par les prix du marché;
-- d. la rétribution unique visée à l’art. 25 et les contributions d’investissement visées aux art. 26 et 27;
-- d<sup>bis</sup>.[^19] la rétribution unique au sens de l’art. 71*a*, al. 4;
+- c. les frais[^39] supplémentaires visés à l’art. 73, al. 4, non couverts par les prix du marché;
+- d.[^40] les contributions d’investissement visées au chapitre 5;
+- d<sup>bis</sup>.[^41] la rétribution unique au sens de l’art. 71*a*, al. 4;
 - e. la prime de marché rétribuant l’électricité produite par de grandes installations hydroélectriques au sens de l’art. 30;
 - f. les coûts des appels d’offres publics visés à l’art. 32;
-- g. les contributions à la recherche de ressources géothermiques[^20] et les pertes liées aux garanties pour la géothermie visées à l’art. 33;
+- g.[^42] les pertes liées aux garanties pour la géothermie visées à l’art. 33;
 - h. l’indemnisation des coûts au sens de l’art. 34;
+- h<sup>bis</sup>.[^43] les contributions aux coûts d’exploitation visées à l’art. 33*a*;
 - i. les divers coûts d’exécution, en particulier les coûts indispensables de l’organe d’exécution;
 - j. les coûts incombant à l’OFEN en raison de ses tâches relatives à l’organe d’exécution.
 
 <sup>3</sup> Le montant du supplément est de 2,3 ct./kWh au maximum. Le Conseil fédéral le détermine en fonction des besoins.
 
-###### Art. 36 Limitation du soutien selon les affectations et liste d’attente
+###### Art. 36[^44] Limitation du soutien selon les affectations et liste d’attente
 
 <sup>1</sup>
 
@@ -469,20 +541,20 @@ L’allocation des ressources entre les diverses affectations est soumise à:
 - a.
   un maximum de 0,1 ct./kWh:
   - 1. pour les appels d’offres publics,
-  - 2. pour les contributions à la recherche de ressources géothermiques[^21] et les garanties pour la géothermie,
+  - 2. pour les contributions d’investissement et les garanties pour la géothermie,
   - 3. pour les indemnisations visées à l’art. 34;
-- b. un maximum de 0,1 ct./kWh, calculé en moyenne sur les cinq ans précédents, pour les contributions d’investissement au sens de l’art. 26 destinées aux installations hydroélectriques d’une puissance supérieure à 10 MW;
+- b. un maximum de 0,2 ct./kWh pour les contributions d’investissement au sens de l’art. 26, al. 1, destinées aux installations hydroélectriques d’une puissance supérieure à 10 MW;
 - c. un maximum de 0,2 ct./kWh pour les primes de marché rétribuant l’électricité produite par de grandes installations hydroélectriques.
 
-<sup>2</sup> L’OFEN définit chaque année les ressources allouées aux exploitants d’installations photovoltaïques qui participent au système de rétribution de l’injection (contingent du photovoltaïque). Il vise un développement continu et tient compte de l’évolution des coûts dans le domaine du photovoltaïque, d’une part, et dans les autres technologies, d’autre part. Il tient compte en outre de la sollicitation des réseaux électriques et des possibilités de stockage.
+<sup>2</sup> L’OFEN définit chaque année les ressources allouées aux installations photovoltaïques (contingent du photovoltaïque). Il peut aussi définir des contingents pour les autres technologies. Il vise un développement continu et tient compte de l’évolution des coûts.
 
-<sup>3</sup> Il peut aussi définir les ressources mises à disposition pour la rétribution unique allouée pour les installations photovoltaïques à partir d’une certaine puissance, pour les contributions d’investissement destinées aux agrandissements et aux rénovations notables d’installations hydroélectriques d’une puissance allant jusqu’à 10 MW et pour toutes les contributions d’investissement destinées à des installations de biomasse (contingents), lorsque cela permet d’éviter une disparité entre ces coûts et ceux du système de rétribution de l’injection.
+<sup>3</sup> Le Conseil fédéral règle les conséquences des limitations prévues au présent article. Il peut prévoir des listes d’attente pour les contributions d’investissement visées au chapitre 5. Pour les réduire, il peut retenir d’autres critères que la date de la demande.
 
-<sup>4</sup> Le Conseil fédéral règle les conséquences des limitations prévues au présent article. Il peut prévoir des listes d’attente pour le système de rétribution de l’injection, pour la rétribution unique allouée pour les installations photovoltaïques à partir d’une certaine puissance et pour les contributions d’investissement visées aux art. 26 et 27. Pour les réduire, il peut retenir d’autres critères que la date de la demande.
+<sup>4</sup> Les ressources visées à l’al. 1, let. c, qui ne sont pas utilisées sont engagées dans l’année qui suit, compte tenu des maximums prévus à l’al. 1, pour d’autres affectations selon l’art. 26, al. 1, let. b et c, ou l’art. 34.
 
 ###### Art. 37 Fonds alimenté par le supplément
 
-<sup>1</sup> Le Conseil fédéral crée un fonds spécial alimenté par le supplément (Fonds) au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances[^22].
+<sup>1</sup> Le Conseil fédéral crée un fonds spécial alimenté par le supplément (Fonds) au sens de l’art. 52 de la loi du 7 octobre 2005 sur les finances[^45].
 
 <sup>2</sup> Le Fonds est administré au sein du DETEC. Les offices fédéraux compétents et l’organe d’exécution doivent recevoir les moyens requis pour pouvoir effectuer les paiements nécessaires dans le cadre de leurs compétences en matière d’exécution (art. 62).
 
@@ -503,12 +575,14 @@ Aucun nouvel engagement n’est pris à partir du 1<sup>er</sup> janvier:
 - a. de la sixième année suivant l’entrée en vigueur de la présente loi: dans le système de rétribution de l’injection;
 - b.
   de 2031 pour:
-  - 1. la rétribution unique visée à l’art. 25,
-  - 2. les contributions d’investissement visées aux art. 26 et 27,
+  - 1.[^46] les rétributions uniques visées aux art. 25 et 25*a*,
+  - 2.[^47] les contributions d’investissement visées aux art. 26 à 27*b*,
   - 3. les appels d’offres publics visés à l’art. 32,
-  - 4. les contributions à la recherche de ressources géothermiques[^23] et les garanties pour la géothermie visées à l’art. 33.
+  - 4.[^48] les garanties pour la géothermie visées à l’art. 33.
 
-<sup>2</sup> À partir du 1<sup>er</sup> janvier de la sixième année suivant l’entrée en vigueur de la présente loi, aucune prime de marché au sens de l’art. 30 ne peut plus être allouée.
+<sup>2</sup> La prime de marché au sens de l’art. 30 est versée la dernière fois pour l’année 2030.[^49]
+
+<sup>3</sup> Les contributions aux coûts d’exploitation visées à l’art. 33*a* sont accordées jusqu’au 31 décembre 2030.[^50]
 
 ## Section 2 Remboursement
 
@@ -575,7 +649,7 @@ Afin de réduire la consommation énergétique, le Conseil fédéral édicte pou
 
 <sup>5</sup> Le Conseil fédéral peut déclarer que les dispositions relatives aux exigences en matière de mise en circulation s’appliquent aussi à l’utilisation propre.
 
-<sup>6</sup> Si des installations et appareils fabriqués en série ou leurs pièces également fabriquées en série sont couverts par une norme harmonisée visée par la loi fédérale du 21 mars 2014 sur les produits de construction (LPCo)[^24] ou si une évaluation technique européenne a été délivrée pour ces produits conformément à la LPCo, les al. 1 à 5 sont remplacés par les dispositions relatives à l’utilisation, la mise en service, l’application ou l’installation.
+<sup>6</sup> Si des installations et appareils fabriqués en série ou leurs pièces également fabriquées en série sont couverts par une norme harmonisée visée par la loi fédérale du 21 mars 2014 sur les produits de construction (LPCo)[^51] ou si une évaluation technique européenne a été délivrée pour ces produits conformément à la LPCo, les al. 1 à 5 sont remplacés par les dispositions relatives à l’utilisation, la mise en service, l’application ou l’installation.
 
 ###### Art. 45 Bâtiments
 
@@ -596,7 +670,7 @@ Ils édictent notamment des dispositions sur:
 
 <sup>5</sup> Ils édictent des prescriptions uniformes sur l’indication de la consommation énergétique des bâtiments (certificat énergétique des bâtiments). Ils peuvent décider que le certificat est obligatoire sur leur territoire et, le cas échéant, dans quelles conditions.
 
-###### Art. 45a[^25] Obligation d’utiliser l’énergie solaire pour les bâtiments
+###### Art. 45a[^52] Obligation d’utiliser l’énergie solaire pour les bâtiments
 
 <sup>1</sup> Lors de la construction de nouveaux bâtiments d’une surface déterminante de construction supérieure à 300 m<sup>2</sup>, une installation solaire, par exemple photovoltaïque ou thermique, doit être mise en place sur les toits ou les façades. Les cantons peuvent étendre cette obligation aux bâtiments d’une surface égale ou inférieure à 300 m<sup>2</sup>.
 
@@ -612,7 +686,7 @@ Les cantons règlent les exceptions, notamment pour les cas où la mise en place
 
 <sup>4</sup> Les cantons qui, au 1<sup>er</sup> janvier 2023 au plus tard, ont introduit des exigences relatives à la production propre de courant dans les nouvelles constructions selon la section E du modèle de prescriptions énergétiques des cantons (édition 2014), ou des exigences qui vont encore plus loin, sont exemptés de la mise en œuvre des al. 1 à 3.
 
-###### Art. 45b[^26] Utilisation de l’énergie solaire pour les infrastructures de la Confédération
+###### Art. 45b[^53] Utilisation de l’énergie solaire pour les infrastructures de la Confédération
 
 <sup>1</sup> L’énergie solaire doit être utilisée au mieux sur les surfaces d’infrastructures de la Confédération qui s’y prêtent. Ces surfaces doivent être équipées pour produire de l’énergie solaire d’ici à 2030.
 
@@ -676,9 +750,9 @@ La Confédération peut encourager les mesures visées aux art. 47, 48 et 50 soi
 - a. le projet individuel revêt un caractère exemplaire;
 - b. le projet individuel fait partie d’un programme de la Confédération qui vise à soutenir l’introduction sur le marché de technologies nouvelles.
 
-<sup>2</sup> Les mesures visées aux art. 47, 48 et 50 peuvent être financées dans le cadre des contributions globales visées à l’art. 34 de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^27], pour autant que les conditions qui y sont prévues soient remplies.
+<sup>2</sup> Les mesures visées aux art. 47, 48 et 50 peuvent être financées dans le cadre des contributions globales visées à l’art. 34 de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^54], pour autant que les conditions qui y sont prévues soient remplies.
 
-<sup>3</sup> L’encouragement visé à l’art. 49, al. 1, est régi par la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation[^28], y compris en ce qui concerne les projets individuels.
+<sup>3</sup> L’encouragement visé à l’art. 49, al. 1, est régi par la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation[^55], y compris en ce qui concerne les projets individuels.
 
 <sup>4</sup> Le soutien visé à l’art. 49, al. 2, est apporté sous forme d’aides financières au sens de l’art. 53.
 
@@ -744,7 +818,7 @@ Les informations et données personnelles nécessaires aux analyses et au suivi 
 - d. l’Office fédéral du développement territorial;
 - e. l’Office fédéral de l’aviation civile;
 - f. l’ElCom;
-- g. la société nationale du réseau de transport (art. 18 LApEl[^29]);
+- g. la société nationale du réseau de transport (art. 18 LApEl[^56]);
 - h. l’organe d’exécution;
 - i. les entreprises d’approvisionnement en énergie;
 - j. les cantons et les communes.
@@ -796,7 +870,7 @@ Les autorités fédérales compétentes peuvent publier ces données personnelle
 
 ###### Art. 61 Émoluments
 
-<sup>1</sup> La perception des émoluments est régie par l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^30]. Le Conseil fédéral prévoit notamment que des émoluments sont perçus pour les prestations qui sont liées au remboursement du supplément visé aux art. 39 à 43 de la présente loi.
+<sup>1</sup> La perception des émoluments est régie par l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^57]. Le Conseil fédéral prévoit notamment que des émoluments sont perçus pour les prestations qui sont liées au remboursement du supplément visé aux art. 39 à 43 de la présente loi.
 
 <sup>2</sup> Il peut en outre prévoir des émoluments pour les enquêtes et les contrôles.
 
@@ -806,7 +880,7 @@ Les autorités fédérales compétentes peuvent publier ces données personnelle
 
 <sup>1</sup> L’OFEN prend les mesures et rend les décisions prévues par la présente loi, pour autant que la Confédération soit compétente en la matière et que la présente loi n’en attribue pas la compétence à une autre autorité.
 
-<sup>2</sup> D’entente avec le canton concerné, l’OFEV statue sur l’indemnisation des coûts visée à l’art. 34.
+<sup>2</sup> D’entente avec le canton concerné, l’OFEV statue sur l’indemnisation des coûts visée à l’art. 34, en règle générale dans les six mois suivant le dépôt de la demande.[^58]
 
 <sup>3</sup> Sous réserve de l’al. 4, l’ElCom tranche en cas de litige lié à l’application des art. 15, 16 à 18 et 73, al. 4 et 5.
 
@@ -827,7 +901,7 @@ L’organe d’exécution visé à l’art. 64 est compétent pour l’exécutio
 - b. système de rétribution de l’injection (art. 19);
 - c. rétribution de l’injection en vertu de l’ancien droit;
 - d. rétribution unique allouée pour les installations photovoltaïques (art. 25);
-- e. remboursement des frais[^31] supplémentaires découlant des contrats visés à l’art. 73, al. 4;
+- e. remboursement des frais[^59] supplémentaires découlant des contrats visés à l’art. 73, al. 4;
 - f. autres tâches déléguées par le Conseil fédéral qui portent sur l’utilisation des moyens issus du supplément ou qui sont liées aux garanties d’origine.
 
 <sup>2</sup> L’organe d’exécution prend les mesures et rend les décisions nécessaires.
@@ -898,7 +972,7 @@ Toute personne chargée de la mise en œuvre de la présente loi est soumise au 
 
 <sup>1</sup> Pour mettre en place des installations d’intérêt public destinées à l’utilisation de la géothermie ou d’hydrocarbures, au stockage de l’énergie ou à l’utilisation et à la distribution des rejets de chaleur, les cantons peuvent procéder à des expropriations ou confier ce droit à des tiers.
 
-<sup>2</sup> Les cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^32]. ...[^33]
+<sup>2</sup> Les cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^60]. …[^61]
 
 <sup>3</sup> Lorsque les installations visées à l’al. 1 s’étendent sur le territoire de plusieurs cantons, il est possible de demander l’application de la loi fédérale du 20 juin 1930 sur l’expropriation.
 
@@ -911,7 +985,7 @@ Toute personne chargée de la mise en œuvre de la présente loi est soumise au 
 Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 - a. enfreint les dispositions relatives à la garantie d’origine, à la comptabilité électrique et au marquage (art. 9);
-- b. fournit des renseignements erronés ou incomplets dans le cadre du système de rétribution de l’injection (art. 19) ou de la rétribution unique (art. 25) ou des contributions d’investissement (art. 26 et 27);
+- b.[^62] fournit des renseignements erronés ou incomplets dans le cadre du système de rétribution de l’injection (art. 19) ou des contributions d’investissement (art. 25 à 27*b*);
 - c. fournit des renseignements erronés ou incomplets en lien avec la prime de marché rétribuant l’électricité produite par de grandes installations hydroélectriques (art. 30 et 31);
 - d. fournit des renseignements erronés ou incomplets dans le cadre de la perception du supplément (art. 35), de son remboursement (art. 39 à 43) ou en relation avec la convention d’objectifs conclue en vue du remboursement du supplément (art. 40, let. a, et 41);
 - e. enfreint des dispositions relatives aux installations, véhicules et appareils fabriqués en série (art. 44);
@@ -922,27 +996,27 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 71 Poursuite et jugement
 
-<sup>1</sup> Les infractions commises contre la présente loi sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^34]. L’autorité compétente est l’OFEN.
+<sup>1</sup> Les infractions commises contre la présente loi sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^63]. L’autorité compétente est l’OFEN.
 
 <sup>2</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 20 000 francs et que l’enquête rendrait nécessaires à l’égard des personnes punissables conformément à l’art. 6 DPA des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner à leur place l’entreprise au paiement de l’amende (art. 7 DPA).
 
 # Chapitre 14 Dispositions finales
 
-###### Art. 71a[^35] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production supplémentaire d’électricité provenant de grandes installations photovoltaïques)
+###### Art. 71a[^64] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production supplémentaire d’électricité provenant de grandes installations photovoltaïques)
 
 <sup>1</sup>
 
 Jusqu’à ce que la construction en Suisse de grandes installations photovoltaïques au sens de l’al. 2 permette une production annuelle totale de 2 TWh, les conditions suivantes s’appliquent à ces installations ainsi qu’à leurs lignes de raccordement:
 
 - a. leur nécessité est démontrée;
-- b. elles sont considérées comme des constructions relevant d’un intérêt national et dont l’implantation est imposée par leur destination; pour les installations situées dans les objets visés à l’art. 5 LPN[^36], l’obligation de ménager l’objet le plus possible, y compris au moyen de mesures de reconstitution ou de remplacement, demeure s’il est dérogé au principe de conservation intacte;
+- b. elles sont considérées comme des constructions relevant d’un intérêt national et dont l’implantation est imposée par leur destination; pour les installations situées dans les objets visés à l’art. 5 LPN[^65], l’obligation de ménager l’objet le plus possible, y compris au moyen de mesures de reconstitution ou de remplacement, demeure s’il est dérogé au principe de conservation intacte;
 - c. elles ne sont pas soumises à l’obligation d’aménager le territoire;
 - d. l’intérêt de les réaliser prime en principe d’autres intérêts nationaux, régionaux et locaux;
 - e.
   leur mise en place est exclue dans:
   - 1. les marais et les sites marécageux visés à l’art. 78, al. 5, de la Constitution,
   - 2. les biotopes d’importance nationale visés à l’art. 18*a*, LPN, et
-  - 3. les réserves de sauvagine et d’oiseaux migrateurs visées à l’art. 11 de la loi du 20 juin 1986 sur la chasse[^37].
+  - 3. les réserves de sauvagine et d’oiseaux migrateurs visées à l’art. 11 de la loi du 20 juin 1986 sur la chasse[^66].
 
 <sup>2</sup>
 
@@ -959,7 +1033,7 @@ Les grandes installations photovoltaïques sont celles qui remplissent les exige
 
 <sup>6</sup> Le présente article reste applicable aux demandes mises à l’enquête publique avant le 31 décembre 2025 ainsi qu’aux éventuelles procédures de recours.
 
-###### Art. 71b[^38] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production d’électricité supplémentaire à l’aide de centrales hydroélectriques à accumulation)
+###### Art. 71b[^67] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production d’électricité supplémentaire à l’aide de centrales hydroélectriques à accumulation)
 
 <sup>1</sup>
 
@@ -975,7 +1049,7 @@ Les conditions suivantes s’appliquent à l’extension de la centrale hydroél
 
 ###### Art. 72 Dispositions transitoires relatives au système de rétribution de l’injection et au supplément
 
-<sup>1</sup> Les exploitants d’installation qui, à l’entrée en vigueur de la présente loi, reçoivent une rétribution en vertu de l’ancien droit (art. 7*a* de la loi du 26 juin 1998 sur l’énergie[^39]), continueront d’en bénéficier. L’exploitation courante est régie par le nouveau droit; le Conseil fédéral peut prévoir des dérogations dans la mesure où les intérêts d’un exploitant d’installation dignes de protection le requièrent.
+<sup>1</sup> Les exploitants d’installation qui, à l’entrée en vigueur de la présente loi, reçoivent une rétribution en vertu de l’ancien droit (art. 7*a* de la loi du 26 juin 1998 sur l’énergie[^68]), continueront d’en bénéficier. L’exploitation courante est régie par le nouveau droit; le Conseil fédéral peut prévoir des dérogations dans la mesure où les intérêts d’un exploitant d’installation dignes de protection le requièrent.
 
 <sup>2</sup>
 
@@ -999,15 +1073,13 @@ Lorsqu’un exploitant a reçu une décision positive garantissant l’octroi d�
 
 ###### Art. 73 Dispositions transitoires relatives aux autres affectations du supplément
 
-<sup>1</sup> Si l’installation est déjà construite, la disposition de l’art. 28 relative aux débuts des travaux ne s’applique pas aux ayants droit visés aux art. 26 et 27 qui ont reçu un avis de mise en liste d’attente antérieur à l’entrée en vigueur de la présente loi.
-
-<sup>2</sup> L’art. 24, al. 3, ne s’applique pas aux ayants droit visés aux art. 25, 26 ou 27, qui ont reçu un avis de mise en liste d’attente le 31 juillet 2013 au plus tard.
+<sup>1</sup> et <sup>2</sup> …[^69]
 
 <sup>3</sup> Quiconque a reçu, entre le 1<sup>er</sup> août 2013 et l’entrée en vigueur de la présente loi, une décision de principe contraignante quant à l’octroi d’une caution couvrant à hauteur de 50 % des coûts d’investissement les risques des installations géothermiques, peut demander auprès de l’OFEN, pendant une période de six mois au plus à compter de l’entrée en vigueur de la présente loi, un réexamen de ladite décision de principe fondé sur le nouveau droit. Nul ne peut prétendre à une augmentation de la garantie.
 
 <sup>4</sup>
 
-En ce qui concerne les contrats existants liant les gestionnaires de réseau à des producteurs indépendants pour la reprise d’électricité produite par des installations utilisant des énergies renouvelables (financement des frais[^40] supplémentaires), les conditions de raccordement prévues à l’art. 7 de l’ancien droit, dans la teneur du 26 juin 1998[^41], sont applicables:
+En ce qui concerne les contrats existants liant les gestionnaires de réseau à des producteurs indépendants pour la reprise d’électricité produite par des installations utilisant des énergies renouvelables (financement des frais[^70] supplémentaires), les conditions de raccordement prévues à l’art. 7 de l’ancien droit, dans la teneur du 26 juin 1998[^71], sont applicables:
 
 - a. jusqu’au 31 décembre 2035 pour les installations hydroélectriques;
 - b. jusqu’au 31 décembre 2025 pour toutes les autres installations.
@@ -1030,7 +1102,15 @@ En ce qui concerne les contrats existants liant les gestionnaires de réseau à 
 
 Pour les consommateurs finaux qui ont conclu une convention d’objectifs selon l’ancien droit, l’obligation de consacrer au moins 20 % du montant remboursé à des mesures visant à accroître leur efficacité énergétique est supprimée pour les périodes de remboursement ultérieures à l’entrée en vigueur de la présente loi.
 
-###### Art. 75a[^42] Disposition transitoire relative à la modification du 30 septembre 2022 (obligation d’utiliser l’énergie solaire pour les bâtiments)
+###### Art. 75a[^72] Dispositions transitoires relatives aux contributions d’investissement ainsi qu’aux contributions à la recherche de ressources géothermiques et aux garanties pour la géothermie
+
+<sup>1</sup> Lorsque l’exploitant d’une installation a reçu, avant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021, une décision de garantie de principe lui confirmant l’octroi d’une rétribution unique, pour les installations photovoltaïques, ou d’une contribution d’investissement, pour les installations hydroélectriques ou les installations de biomasse, il continue d’y avoir droit. Les dispositions du chapitre 5 de l’ancien droit sont applicables dans la version du 30 septembre 2016[^73].
+
+<sup>2</sup> Les demandes complètes de contribution d’investissement pour les installations hydroélectriques d’une puissance supérieure à 10 MW qui ont été déposées au plus tard le dernier jour de référence précédant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021 sont évaluées selon les dispositions du chapitre 5 de l’ancien droit dans la version du 30 septembre 2016.
+
+<sup>3</sup> Quiconque a déposé, avant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021, une demande de contribution à la recherche de ressources géothermiques ou une demande de garantie pour la géothermie en vertu de l’art. 33 de l’ancien droit dans la version du 30 septembre 2016 ou a déjà conclu un contrat correspondant, peut demander à l’OFEN, dans les six mois qui suivent l’entrée en vigueur de cette modification, une contribution d’investissement au sens de l’art. 27*b*, al. 1, let. b, en remplacement de la contribution à la recherche de ressources géothermiques ou de la garantie pour la géothermie.
+
+###### Art. 75b[^74] Disposition transitoire relative à la modification du 30 septembre 2022 (obligation d’utiliser l’énergie solaire pour les bâtiments)
 
 Les cantons édictent les exceptions visées à l’art. 45*a*, al. 2, d’ici au 1<sup>er</sup> janvier 2023. Les demandes déposées avant cette date ne sont pas soumises à l’obligation prévue à l’art. 45*a*, al. 1.
 
@@ -1044,7 +1124,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2018[^43]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2018[^75]
 
 Annexe
 
@@ -1054,13 +1134,13 @@ Annexe
 
 I
 
-La loi du 26 juin 1998 sur l’énergie[^44] est abrogée.
+La loi du 26 juin 1998 sur l’énergie[^76] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^45]
+…[^77]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1069,41 +1149,73 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^5]: RS 451
 [^6]: RS 922.0
 [^7]: RS 451
-[^8]: RS 734.7
-[^9]: RS 734.7
-[^10]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^10]: RS 734.7
 [^11]: RS 734.7
-[^12]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^13]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^14]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^15]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^16]: RS 814.20
-[^17]: RS 923.0
-[^18]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^19]: Introduite par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^20]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^21]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^22]: RS 611.0
-[^23]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^24]: RS 933.0
-[^25]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^26]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^27]: RS 641.71
-[^28]: RS 420.1
-[^29]: RS 734.7
-[^30]: RS 172.010
+[^12]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^16]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^19]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^20]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^27]: Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^28]: Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^29]: Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^30]: Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
 [^31]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^32]: RS 711
-[^33]: Abrogée par l’annexe ch. 10 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^34]: RS 313.0
-[^35]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^36]: RS 451
-[^37]: RS 922.0
-[^38]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^39]: RO 2007 3425
-[^40]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^41]: RO 1999 197
-[^42]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^43]: ACF du 1er nov. 2017.
-[^44]: [RO 1999 197, 2004 4719 annexe ch. II 6, 2006 2197 annexe ch. 69, 2007 3425 annexe ch. 2, 2010 4285 II 2 5061 I 2 5065, 2012 3231, 2013 4505, 2014 899 ch. II, 2016 689 annexe ch. 26]
-[^45]: Les mod. peuvent être consultées au RO 2017 6839.
+[^32]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^33]: Abrogé par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^34]: RS 734.7
+[^35]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^36]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^37]: RS 814.20
+[^38]: RS 923.0
+[^39]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^40]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^41]: Introduite par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^43]: Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^44]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^45]: RS 611.0
+[^46]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^48]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^49]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^50]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^51]: RS 933.0
+[^52]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^53]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^54]: RS 641.71
+[^55]: RS 420.1
+[^56]: RS 734.7
+[^57]: RS 172.010
+[^58]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^59]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^60]: RS 711
+[^61]: Abrogée par l’annexe ch. 10 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^63]: RS 313.0
+[^64]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^65]: RS 451
+[^66]: RS 922.0
+[^67]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^68]: RO 2007 3425
+[^69]: Abrogés par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^70]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^71]: RO 1999 197
+[^72]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^73]: RO 2017 6839
+[^74]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543, ici art. 75a; FF 2022 1536, 1540).
+[^75]: ACF du 1er nov. 2017.
+[^76]: [RO 1999 197, 2004 4719 annexe ch. II 6, 2006 2197 annexe ch. 69, 2007 3425 annexe ch. 2, 2010 4285 II 2 5061 I 2 5065, 2012 3231, 2013 4505, 2014 899 ch. II, 2016 689 annexe ch. 26]
+[^77]: Les mod. peuvent être consultées au RO 2017 6839.

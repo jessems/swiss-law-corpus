@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Lescha dals 30 da settember 2016 d'energia (LEn)"
 short: "LEn"
 lang: "rm"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20221001/rm/xml/fedlex-data-admin-ch-eli-cc-2017-762-20221001-rm-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha d’energia
 
 (LEn)
 
-dals 30 da settember 2016 (versiun dal 1. d’october 2022)
+dals 30 da settember 2016 (versiun dal 1. da schaner 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -189,19 +189,19 @@ Sch’il gestiunari da la rait ed il producent na pon betg sa cunvegnir, valan l
 - b. per l’electricitad d’implants che cumbineschan chalur e forza e che vegnan alimentads dal tuttafatg u per part cun carburants fossils sa drizza l’indemnisaziun tenor il pretsch da martgà il mument da la furniziun;
 - c. per il biogas s’orientescha l’indemnisaziun al pretsch ch’il gestiunari da la rait stuess pajar, sch’el cumprass l’energia d’ina terza vart.
 
-<sup>4</sup> Quest artitgel vala er, sch’ils producents pretendan ina indemnisaziun unica (art. 25) u ina contribuziun d’investiziun tenor ils artitgels 26 u 27. El na vala betg, uschè ditg ch’ils producents fan part dal sistem d’indemnisaziun per la furniziun d’electricitad (art. 19).
+<sup>4</sup> Ils alineas 1–3 na valan betg, uschè ditg ch’ils producents fan part dal sistem d’indemnisaziun per la furniziun d’electricitad (art. 19).[^7]
 
 ###### Art. 16 Agen consum
 
 <sup>1</sup> Ils gestiunaris da stabiliments dastgan consumar dal tuttafatg u per part l’energia ch’els sezs han producì al lieu da la producziun. Els dastgan er vender dal tuttafatg u per part l’energia ch’els sezs han producì per il consum al lieu da producziun. Tuttas duas chaussas valan sco agen consum. Il Cussegl federal decretescha disposiziuns per definir e per limitar il lieu da producziun.
 
-<sup>2</sup> L’alinea 1 vala er per gestiunaris da stabiliments che fan part dal sistem d’indemnisaziun per la furniziun d’electricitad (art. 19) u che pretendan ina indemnisaziun unica (art. 25) u ina contribuziun d’investiziun tenor ils artitgels 26 u 27.
+<sup>2</sup> L’alinea 1 vala er per gestiunaris da stabiliments che fan part dal sistem d’indemnisaziun per la furniziun d’electricitad (art. 19) u che pretendan ina contribuziun d’investiziun tenor il chapitel 5 u ina contribuziun als custs da manaschi (art. 33*a*).[^8]
 
 ###### Art. 17 Regruppament per l’agen consum
 
 <sup>1</sup> Sche plirs proprietaris da bains immobigliars èn consuments finals al lieu da producziun, pon els sa regruppar per obtegnair in agen consum cuminaivel, sche l’entira prestaziun da producziun è considerabla en relaziun cun la prestaziun da colliaziun al punct da mesiraziun (art. 18 al. 1). Per quest intent fan els ina cunvegna tranter pèr sco er cun il gestiunari dal stabiliment.
 
-<sup>2</sup> Ils proprietaris da bains immobigliars pon prevair in agen consum cuminaivel al lieu da la producziun er per consuments finals ch’èn locataris u fittadins dad els. Els èn responsabels per il provediment da las parts participadas al regruppament. L’artitgel 6 u 7 da la Lescha federala dals 23 da mars 2007[^7] davart il provediment d’electricitad (LPrEl) vala tenor il senn. Il Cussegl federal po prevair excepziuns areguard ils dretgs e las obligaziuns tenor ils artitgels 6 e 7 LPrEl.
+<sup>2</sup> Ils proprietaris da bains immobigliars pon prevair in agen consum cuminaivel al lieu da la producziun er per consuments finals ch’èn locataris u fittadins dad els. Els èn responsabels per il provediment da las parts participadas al regruppament. L’artitgel 6 u 7 da la Lescha federala dals 23 da mars 2007[^9] davart il provediment d’electricitad (LPrEl) vala tenor il senn. Il Cussegl federal po prevair excepziuns areguard ils dretgs e las obligaziuns tenor ils artitgels 6 e 7 LPrEl.
 
 <sup>3</sup> Ils locataris u ils fittadins han la pussaivladad – cur ch’il proprietari da bains immobigliars introducescha l’agen consum cuminaivel – da sa decider per in provediment da basa tras il gestiunari da la rait tenor l’artitgel 6 u 7 LPrEl. Pli tard pon els far valair quest dretg mo pli, sch’il proprietari da bains immobigliars n’ademplescha betg las obligaziuns tenor l’alinea 2. Els mantegnan da princip lur dretg d’in access a la rait tenor l’artitgel 13 LPrEl.
 
@@ -209,7 +209,7 @@ Sch’il gestiunari da la rait ed il producent na pon betg sa cunvegnir, valan l
 
 ###### Art. 18 Relaziun cun il gestiunari da la rait ed ulteriurs detagls
 
-<sup>1</sup> Suenter il regruppament disponan ils consuments finals, envers il gestiunari da la rait, d’in unic punct da mesiraziun tuttina sco in consument final. Els ston vegnir tractads cuminaivlamain sco in unic consument final, er areguard l’indriz da mesiraziun, la mesiraziun u il dretg d’access a la rait tenor ils artitgels 6 e 13 LPrEl[^8].
+<sup>1</sup> Suenter il regruppament disponan ils consuments finals, envers il gestiunari da la rait, d’in unic punct da mesiraziun tuttina sco in consument final. Els ston vegnir tractads cuminaivlamain sco in unic consument final, er areguard l’indriz da mesiraziun, la mesiraziun u il dretg d’access a la rait tenor ils artitgels 6 e 13 LPrEl[^10].
 
 <sup>2</sup>
 
@@ -249,12 +249,12 @@ Betg sa participar al sistem d’indemnisaziun per la furniziun d’electricitad
 
 <sup>5</sup>
 
-Ils gestiunaris d’ovras idraulicas ch’èn colliadas cun stabiliments dal provediment d’aua da baiver u cun stabiliments d’aua persa pon er sa participar al sistem d’indemnisaziun per la furniziun d’electricitad[^9], sche la prestaziun dal stabiliment è pli pitschna che 1 MW. Il Cussegl federal po prevair excepziuns da questa limita minimala per ulteriuras ovras idraulicas, sche quellas:
+Ils gestiunaris d’ovras idraulicas ch’èn colliadas cun stabiliments dal provediment d’aua da baiver u cun stabiliments d’aua persa pon er sa participar al sistem d’indemnisaziun per la furniziun d’electricitad[^11], sche la prestaziun dal stabiliment è pli pitschna che 1 MW. Il Cussegl federal po prevair excepziuns da questa limita minimala per ulteriuras ovras idraulicas, sche quellas:
 
 - a. sa chattan entaifer trajects d’auas gia explotads; u
 - b. n’èn betg cumbinadas cun novas intervenziuns en auas natiralas.
 
-<sup>6</sup> Il Cussegl federal po augmentar la limita da prestaziun tenor l’alinea 4 litera b ensemen cun quella per l’indemnisaziun unica (art. 24 al. 1 lit. a). Sch’i dat ina interferenza, pon ils gestiunaris dal stabiliment tscherner tranter il sistem d’indemnisaziun per la furniziun d’electricitad e l’indemnisaziun unica.
+<sup>6</sup> Il Cussegl federal po augmentar la limita da prestaziun tenor l’alinea 4 litera b. Sch’i dat ina interferenza cun l’indemnisaziun unica, pon ils gestiunaris dal stabiliment tscherner tranter l’indemnisaziun per la furniziun d’electricitad e l’indemnisaziun unica.[^12]
 
 <sup>7</sup>
 
@@ -308,58 +308,103 @@ Il Cussegl federal decretescha disposiziuns executivas, en spezial davart:
 
 <sup>2</sup> Il Cussegl federal regla la fixaziun dal pretsch da martgà da referenza per ils singuls tips da stabiliment. La perioda da calculaziun dal pretsch da martgà mesaun duai esser tant pli lunga che la producziun po vegnir controllada meglier temporarmain.
 
-# 5. chapitel Contribuziun d’investiziun per implants da fotovoltaica, da forza idraulica e da biomassa
+# 5. chapitel Contribuziun d’investiziun per implants da fotovoltaica, da forza idraulica, da biomassa, d’energia dal vent e da geotermia[^13]
 
-###### Art. 24 Premissas generalas e modalitads da pajament
+###### Art. 24[^14] Princips
+
+Sin basa da las disposiziuns da quest chapitel èsi pussaivel da pretender ina contribuziun d’investiziun per implants che produceschan electricitad or d’energias regenerablas, quai uschenavant ch’ils meds finanzials bastan (art. 35 e 36).
+
+###### Art. 25[^15] Contribuziun d’investiziun per implants da fotovoltaica
+
+<sup>1</sup> Per installar novs implants da fotovoltaica e per engrondir considerablamain implants da fotovoltaica èsi pussaivel da pretender ina contribuziun d’investiziun (indemnisaziun unica).
+
+<sup>2</sup> L’indemnisaziun unica importa maximalmain 30 pertschient dals custs d’investiziun d’implants da referenza ch’eran decisivs, cura che quels èn vegnids mess en funcziun.
+
+<sup>3</sup> L’indemnisaziun unica per implants, che furneschan tut l’electricitad ch’els produceschan, po importar – en divergenza da l’alinea 2 – fin 60 pertschient dals custs d’investiziun d’implants da referenza ch’eran decisivs, cura che quels èn vegnids mess en funcziun.
+
+###### Art. 25a[^16] Aucziuns per l’indemnisaziun unica
+
+<sup>1</sup> Per installar novs implants da fotovoltaica senza agen consum cun ina prestaziun a partir da 150 kW po il Cussegl federal prevair, che l’import da l’indemnisaziun unica vegnia fixà tras aucziuns. Quest import na dastga betg surpassar las contribuziuns d’investiziun tenor l’artitgel 25.
+
+<sup>2</sup> La tariffa d’indemnisaziun per la prestaziun d’in kilowatt è il criteri principal per l’agiudicaziun. Il Cussegl federal po prevair ulteriurs criteris.
+
+<sup>3</sup> Il Cussegl federal po prevair, ch’i stoppia vegnir depositada ina prestaziun da garanzia da fin 10 pertschient da l’indemnisaziun unica ch’è previsa per la prestaziun totala offrida, e reglar sia utilisaziun.
+
+<sup>4</sup>
+
+El po prevair sancziuns da fin 10 pertschient da l’indemnisaziun unica ch’è previsa per la prestaziun totala offrida, spezialmain sch’in project:
+
+- a. na vegn betg realisà entaifer il termin fixà;
+- b. na cuntanscha betg u cuntanscha mo parzialmain las finamiras garantidas en l’offerta, per la quala il participant da l’aucziun ha survegnì l’agiudicaziun;
+- c. n’ha betg u ha mo parzialmain las qualitads garantidas en l’offerta, per la quala il participant da l’aucziun ha survegnì l’agiudicaziun.
+
+###### Art. 26[^17] Contribuziun d’investiziun per ovras idraulicas
 
 <sup>1</sup>
 
-Ils gestiunaris dals suandants stabiliments pon pretender ina contribuziun d’investiziun, uschenavant ch’ils meds finanzials bastan (art. 35 e 36):
+Ina contribuziun d’investiziun po vegnir pretendida per:
 
-- a. implants da fotovoltaica: per novs stabiliments cun ina prestaziun da main che 30 kW e per engrondiments u per renovaziuns considerabels da tals implants; il Cussegl federal po fixar ina limita superiura da prestaziuns pli auta;
-- b.
-  ovras idraulicas, exceptà ovras d’accumulaziun a pumpa:
-  - 1. per novs stabiliments cun ina prestaziun da pli che 10 MW,
-  - 2. per engrondiments u renovaziuns considerabels da stabiliments existents cun ina prestaziun d’almain 300 kW;
-- c. implants da biomassa: per novs stabiliments per arder ruments e per novs stabiliments da gas da serenera sco er per novas ovras da laina d’impurtanza regiunala e per amplificaziuns u renovaziuns considerablas da tals stabiliments.
+- a. installar novas ovras idraulicas cun ina prestaziun d’almain 1 MW;
+- b. engrondir considerablamain ovras che han ina prestaziun d’almain 300 kW suenter l’engrondiment;
+- c. renovar considerablamain ovras che han ina prestaziun d’almain 300 kW suenter la renovaziun.
 
-<sup>2</sup> Las excepziuns tenor l’artitgel 19 alinea 5 che concernan las ovras idraulicas valan er en il rom da quest chapitel.
+<sup>2</sup> Per quella part da l’ovra, che serva a la circulaziun da la pumpa e turbina, n’èsi betg pussaivel da pretender ina contribuziun d’investiziun. Il Cussegl federal po prevair excepziuns, sch’i vegn cumprovà in basegn da capacitads d’accumulaziun supplementaras per pudair integrar energias regenerablas.
 
-<sup>3</sup> Ils gestiunaris pon pretender ina contribuziun d’investiziun mo, sch’il nov stabiliment u sch’il stabiliment engrondì u renovà considerablamain è vegnì mess en funcziun suenter il 1. da schaner 2013.
+<sup>3</sup>
 
-<sup>4</sup> Ils gestiunaris d’implants da fotovoltaica survegnan la contribuziun d’investiziun sco pajament unic (indemnisaziun unica). Per ils gestiunaris d’ovras idraulicas e d’implants da biomassa po il Cussegl federal prevair in pajament graduà.
+La contribuziun d’investiziun importa:
 
-###### Art. 25 Indemnisaziun unica per implants da fotovoltaica
+- a. maximalmain 60 pertschient dals custs d’investiziun imputabels: per ovras tenor l’alinea 1 literas a e b;
+- b. maximalmain 40 pertschient dals custs d’investiziun imputabels: per ovras tenor l’alinea 1 litera c.
 
-<sup>1</sup> L’indemnisaziun unica per implants da fotovoltaica tenor l’artitgel 24 alinea 1 litera a importa maximalmain 30 pertschient dals custs d’investiziun ch’eran decisivs cur ch’ils implants da referenza èn vegnids mess en funcziun.
+<sup>4</sup> Las limitas da prestaziun inferiuras tenor l’alinea 1 na valan betg per implants accessorics.
 
-<sup>2</sup> Il Cussegl federal fixescha las tariffas; el po furmar categorias.
+<sup>5</sup>
 
-###### Art. 26 Contribuziun d’investiziun per ovras idraulicas
+Il Cussegl federal po excluder ulteriuras ovras idraulicas da las limitas da prestaziun inferiuras tenor l’alinea 1, sch’ellas:
 
-<sup>1</sup> La contribuziun d’investiziun per ovras idraulicas tenor l’artitgel 24 alinea 1 litera b vegn fixada da cas a cas. Per ovras idraulicas cun ina prestaziun da fin 10 MW importa ella maximalmain 60 pertschient dals custs d’investiziun imputabels, per ovras idraulicas cun ina prestaziun da pli che 10 MW maximalmain 40 pertschient.
+- a. sa chattan entaifer trajects d’auas gia explotads; u
+- b. n’èn betg cumbinadas cun novas intervenziuns en auas natiralas u ecologicamain impurtantas.
 
-<sup>2</sup> Il Cussegl federal fixescha ils criteris da calculaziun e las tariffas. Per engrondiments u renovaziuns considerabels sut ina tscherta limita po el fixar las tariffas tenor il princip da stabiliments da referenza.
+###### Art. 27[^18] Contribuziun d’investiziun per implants da biomassa
 
-###### Art. 27 Contribuziun d’investiziun per implants da biomassa
+<sup>1</sup> Per installar novs implants da biomassa e per engrondir u renovar considerablamain implants da biomassa èsi pussaivel da pretender ina contribuziun d’investiziun.
 
-<sup>1</sup> La contribuziun d’investiziun per implants da biomassa tenor l’artitgel 24 alinea 1 litera c vegn fixada da cas a cas. Ella importa maximalmain 20 pertschient dals custs d’investiziun imputabels.
+<sup>2</sup> Quella importa maximalmain 60 pertschient dals custs d’investiziun imputabels.
 
-<sup>2</sup> Il Cussegl federal fixescha ils criteris da calculaziun e las tariffas. Per investiziuns en stabiliments da gas da serra sut ina tscherta limita po el fixar las tariffas tenor il princip da stabiliments da referenza.
+<sup>3</sup> Per implants che utiliseschan per part combustibels u carburants fossils, n’èsi betg pussaivel da pretender ina contribuziun d’investiziun.
+
+###### Art. 27a[^19] Contribuziun d’investiziun per implants d’energia dal vent
+
+<sup>1</sup> Per installar novs implants d’energia dal vent cun ina prestaziun d’almain 2 MW èsi pussaivel da pretender ina contribuziun d’investiziun.
+
+<sup>2</sup> Quella importa maximalmain 60 pertschient dals custs d’investiziun imputabels.
+
+###### Art. 27b[^20] Contribuziuns d’investiziun per implants da geotermia
+
+<sup>1</sup>
+
+Ina contribuziun d’investiziun po vegnir pretendida per:
+
+- a. explorar resursas geotermicas;
+- b. render accessiblas resursas geotermicas;
+- c. installar novs implants da geotermia.
+
+<sup>2</sup> Mintga contribuziun importa maximalmain 60 pertschient dals custs d’investiziun imputabels.
 
 ###### Art. 28 Cumenzament da las lavurs da construcziun
 
-<sup>1</sup> Tgi che vul pretender ina contribuziun d’investiziun tenor l’artitgel 26 u 27, po cumenzar cun las lavurs da construcziun, d’engrondiment u da renovaziun pir suenter ch’il UFE ha dà ina garanzia. Il UFE po permetter da cumenzar anticipadamain cun las lavurs da construcziun.
+<sup>1</sup> Tgi che ha l’intenziun da pretender ina contribuziun d’investiziun tenor ils artitgels 26–27*b*, dastga cumenzar cun las lavurs da construcziun, d’engrondiment u da renovaziun pir, suenter ch’il UFE ha dà ina garanzia. Il UFE po permetter da cumenzar anticipadamain cun las lavurs da construcziun.[^21]
 
-<sup>2</sup> Tgi che cumenza – senza garanzia u senza permissiun – anticipadamain cun las lavurs da construcziun, d’engrondiment u da renovaziun d’ina ovra idraulica u d’in implant da biomassa, na survegn betg ina contribuziun d’investiziun tenor l’artitgel 26 u 27.
+<sup>2</sup> Tgi che cumenza – senza garanzia e senza permissiun – anticipadamain cun las lavurs da construcziun, d’engrondiment u da renovaziun d’in implant, na survegn betg ina tala contribuziun d’investiziun.[^22]
 
 <sup>3</sup> Il Cussegl federal po extender questas reglas sin ina indemnisaziun unica per implants da fotovoltaica sur ina tscherta prestaziun.
 
-###### Art. 29 Cundiziuns e detagls
+###### Art. 29 Detagls[^23]
 
 <sup>1</sup>
 
-Il Cussegl federal regla ils detagls per l’indemnisaziun unica e per las contribuziuns d’investiziun tenor ils artitgels 26 e 27, en spezial:
+Il Cussegl federal regla ils detagls per las contribuziuns d’investiziun tenor quest chapitel, particularmain:[^24]
 
 - a. la procedura da dumonda;
 - b. las tariffas per l’indemnisaziun unica e per las contribuziuns d’investiziun, inclusiv dals custs imputabels; el po prevair differentas metodas da calculaziun per las differentas tecnologias;
@@ -367,19 +412,23 @@ Il Cussegl federal regla ils detagls per l’indemnisaziun unica e per las contr
 - d. ils criteris che permettan da giuditgar, sch’in engrondiment u ina renovaziun d’in stabiliment è considerabel;
 - e. ils criteris che permettan da distinguer novs stabiliments d’engrondiments u da renovaziuns considerabels.
 
-<sup>2</sup> Cun fixar ed eventualmain cun adattar las tariffas stoi vegnir garantì che l’indemnisaziun unica e las contribuziuns d’investiziun na surpassian betg ils custs supplementars betg amortisabels. Ils custs supplementars betg amortisabels resultan da la differenza tranter ils custs da la producziun da l’electricitad chapitalisads ed il pretsch da martgà chapitalisà che sa lascha cuntanscher.
+<sup>2</sup> Per fixar las tariffas s’orientescha il Cussegl federal als custs betg cuvrids per installar novs implants u per engrondir u renovar implants existents.[^25]
 
 <sup>3</sup>
 
-Il Cussegl federal po prevair ultra da quai:
+Ultra da quai po il Cussegl federal prevair particularmain:[^26]
 
 - a. las pretensiuns minimalas energeticas, ecologicas ed autras;
 - b. las pretensiuns a la gestiun ed a la funcziunalitad dals stabiliments;
+- b<sup>bis</sup>.[^27] l’examinaziun concreta ed il giudicament concret da singulas dumondas, sch’i dat indizis, ch’i n’existian nagins custs betg cuvrids tar in implant;
 - c. ina restituziun da l’indemnisaziun unica u da las contribuziuns d’investiziun, particularmain sche las cundiziuns dal martgà d’energia chaschunan ina rentabilitad excessiva;
 - d. la grondezza minimala d’in stabiliment, ch’è necessaria per l’indemnisaziun unica;
 - e. las contribuziuns maximalas;
 - f. in’exclusiun u ina reducziun da l’indemnisaziun unica u da las contribuziuns d’investiziun, sch’igl è vegnì pajà in auter agid finanzial;
-- g. ina durada minimala, durant la quala in gestiunari che ha gia survegnì ina indemnisaziun unica u ina contribuziun d’investiziun, na dastga betg pretender puspè ina tala indemnisaziun u ina tala contribuziun per in stabiliment.
+- g. ina durada minimala, durant la quala in gestiunari che ha gia survegnì ina indemnisaziun unica u ina contribuziun d’investiziun, na dastga betg pretender puspè ina tala indemnisaziun u ina tala contribuziun per in stabiliment;
+- h.[^28] differentas categorias entaifer las singulas tecnologias;
+- i.[^29] tariffas tenor il princip d’implants da referenza per contribuziuns d’investiziun tenor ils artitgels 26–27*b* per tschertas classas da prestaziun;
+- j.[^30] l’obligaziun per projectaders che survegnan ina contribuziun d’investiziun tenor quest chapitel, da metter a disposiziun datas ed infurmaziuns d’interess public a la Confederaziun.
 
 # 6. chapitel Mesiras da sustegn particularas
 
@@ -399,16 +448,16 @@ Il Cussegl federal regla ils detagls, en spezial:
 - b. in’eventuala consideraziun d’ulteriurs retgavs relevants;
 - c. ils custs imputabels e lur determinaziun;
 - d. in’eventuala delegaziun al UFE per precisar ils retgavs ed ils custs totals, inclusiv ils custs da chapital;
-- e. la cunfinaziun envers la contribuziun d’investiziun per engrondiments u renovaziuns considerablas (art. 24 al. 1 lit. b cifra 2);
+- e.[^31] la cunfinaziun envers la contribuziun d’investiziun per engrondiments considerabels (art. 26 al. 1 lit. b);
 - f. la procedura, inclusiv ils documents che ston vegnir inoltrads, las modalitads da pajament e la collavuraziun tranter il UFE e la Cumissiun federala per l’electricitad (ElCom);
 - g. las obligaziuns da transparenza dals gestiunaris e proprietaris che n’han betg sezs il dretg;
 - h. la restituziun totala u parziala posteriura da la premia da martgà, en spezial pervia d’indicaziuns incorrectas u incumplettas.
 
-<sup>5</sup> Fin l’onn 2019 suttametta il Cussegl federal a l’Assamblea federala in sboz d’in decret per introducir in model datiers dal martgà fin il pli tard il mument che las mesiras da sustegn dal sistem d’indemnisaziun per la furniziun d’electricitad scadan.
+<sup>5</sup> …[^32]
 
 ###### Art. 31 Premia da martgà e provediment da basa
 
-<sup>1</sup> Sche las varts che han il dretg èn incumbensadas cun il provediment da basa tenor l’artitgel 6 LPrEl[^10], ston ellas deducir – per determinar la quantitad d’electricitad che dat il dretg sin la premia da martgà – quella quantitad d’electricitad ch’ellas pudessan vender maximalmain sut il titel dal provediment da basa.
+<sup>1</sup> Sche las varts che han il dretg èn incumbensadas cun il provediment da basa tenor l’artitgel 6 LPrEl[^33], ston ellas deducir – per determinar la quantitad d’electricitad che dat il dretg sin la premia da martgà – quella quantitad d’electricitad ch’ellas pudessan vender maximalmain sut il titel dal provediment da basa.
 
 <sup>2</sup> La quantitad che sto vegnir deducida sa reducescha en la dimensiun d’autra electricitad dal provediment da basa che deriva d’energias regenerablas.
 
@@ -424,19 +473,41 @@ Il Cussegl federal prevesa publicaziuns da concurrenza uffizialas per mesiras d�
 - b. per reducir perditas da transfurmaziun en stabiliments electrics destinads a la producziun ed a la distribuziun d’electricitad;
 - c. per utilisar chalur persa, che na po betg vegnir utilisada autramain, per la producziun d’electricitad.
 
-###### Art. 33 Contribuziuns d’exploraziun e garanzias per la geotermia
+###### Art. 33[^34] Garanzias per la geotermia
 
-<sup>1</sup> Als custs per l’exploraziun da resursas geotermicas per producir electricitad pon vegnir pajadas contribuziuns. Las contribuziuns maximalas importan 60 pertschient dals custs d’investiziun imputabels.
+<sup>1</sup> Per segirar las ristgas d’investiziuns en il rom da l’exploraziun e da l’avertura da resursas geotermicas sco er da la construcziun da stabiliments geotermics per producir electricitad pon vegnir prestadas garanzias. Las garanzias importan maximalmain 60 pertschient dals custs d’investiziun imputabels.
 
-<sup>2</sup> Per segirar las ristgas d’investiziuns en il rom da l’exploraziun da resursas geotermicas e da la construcziun da stabiliments geotermics per producir electricitad pon vegnir prestadas garanzias. Las contribuziuns maximalas importan 60 pertschient dals custs d’investiziun imputabels.
+<sup>2</sup> Per in project da geotermia n’èsi betg pussaivel da pretender a medem temp ina garanzia tenor l’alinea 1 ed ina contribuziun tenor l’artitgel 27*b* alinea 1.
 
-<sup>3</sup> Per l’exploraziun da resursas geotermicas po vegnir concedida ubain la contribuziun ubain la garanzia.
+<sup>3</sup> Il Cussegl federal regla ils detagls, en spezial ils custs d’investiziun imputabels e la procedura.
 
-<sup>4</sup> Il Cussegl federal regla ils detagls, en spezial ils custs d’investiziun imputabels e la procedura.
+###### Art. 33a[^35] Contribuziun als custs da manaschi per implants da biomassa
+
+<sup>1</sup> Per implants da biomassa èsi pussaivel da pretender ina contribuziun als custs da manaschi, uschenavant ch’ils meds finanzials bastan (art. 35 e 36).
+
+<sup>2</sup> La contribuziun als custs da manaschi vegn fixada tenor la tariffa da contribuziun minus il pretsch da referenza dal martgà e vegn pajada per ura kilowatt electricitad furnida.
+
+<sup>3</sup> Il Cussegl federal fixescha l’import da la tariffa da contribuziun per mintga categoria e classa da prestaziun, quai sa basond sin ils custs da manaschi d’implants da referenza e resguardond eventuals retgavs. La tariffa da contribuziun po vegnir adattada a las relaziuns.
+
+<sup>4</sup>
+
+Ultra da quai po il Cussegl federal prevair particularmain:
+
+- a. pretensiuns minimalas energeticas, ecologicas ed autras;
+- b. las contribuziuns maximalas;
+- c. l’exclusiun d’implants cun custs da manaschi che pon vegnir cuvrids en in’autra moda.
+
+<sup>5</sup>
+
+I n’è betg pussaivel da pretender ina contribuziun als custs da manaschi per:
+
+- a. stabiliments per arder ruments d’abitadi (stabiliments per arder ruments);
+- b. stabiliments per arder glitta, stabiliments da gas da serenera e da gas da deponias;
+- c. stabiliments che utiliseschan per part combustibels u carburants fossils.
 
 ###### Art. 34 Indemnisaziun tenor la legislaziun davart la protecziun da las auas e davart la pestga
 
-Al possessur d’ina ovra idraulica (ovra idraulica en il senn da la legislaziun davart la protecziun da las auas) vegnan pajads tut ils custs per las mesiras tenor l’artitgel 83*a* da la Lescha federala dals 24 da schaner 1991[^11] davart la protecziun da las auas u tenor l’artitgel 10 da la Lescha federala dals 21 da zercladur 1991[^12] davart la pestga.
+Al possessur d’ina ovra idraulica (ovra idraulica en il senn da la legislaziun davart la protecziun da las auas) vegnan pajads tut ils custs per las mesiras tenor l’artitgel 83*a* da la Lescha federala dals 24 da schaner 1991[^36] davart la protecziun da las auas u tenor l’artitgel 10 da la Lescha federala dals 21 da zercladur 1991[^37] davart la pestga.
 
 # 7. chapitel Supplement da rait
 
@@ -453,18 +524,19 @@ Cun il supplement da rait vegnan finanziads:
 - a. la premia per la furniziun d’electricitad tenor l’artitgel 21 en il sistem d’indemnisaziun per la furniziun d’electricitad ed ils custs da transacziun ch’èn colliads cun quai;
 - b. ils custs per indemnisaziuns per la furniziun d’electricitad che n’èn betg cuvrids tras ils pretschs da martgà tenor il dretg vegl;
 - c. ils custs per las indemnisaziuns dals custs supplementars tenor l’artitgel 73 alinea 4 che n’èn betg cuvrids tras ils pretschs da martgà;
-- d. l’indemnisaziun unica tenor l’artitgel 25 e las contribuziuns d’investiziun tenor ils artitgels 26 e 27;
-- d<sup>bis</sup>.[^13] l’indemnisaziun unica tenor l’artitgel 71*a* alinea 4;
+- d.[^38] las contribuziuns d’investiziun tenor il chapitel 5;
+- d<sup>bis</sup>.[^39] l’indemnisaziun unica tenor l’artitgel 71*a* alinea 4;
 - e. la premia da martgà per l’electricitad producida en ovras idraulicas grondas tenor l’artitgel 30;
 - f. ils custs da las publicaziuns da concurrenza uffizialas tenor l’artitgel 32;
-- g. las contribuziuns d’exploraziun per la geotermia e las perditas da garanzias per la geotermia tenor l’artitgel 33;
+- g.[^40] las perditas da las garanzias per la geotermia tenor l’artitgel 33;
 - h. l’indemnisaziun tenor l’artitgel 34;
+- h<sup>bis</sup>.[^41] las contribuziuns als custs da manaschi tenor l’artitgel 33*a*;
 - i. ils custs d’execuziun respectivs, en spezial ils custs necessaris da l’organ executiv;
 - j. ils custs dal UFE che resultan per el da sias incumbensas envers l’organ executiv.
 
 <sup>3</sup> Il supplement da rait importa maximalmain 2,3 raps/kWh. Il Cussegl federal fixescha quel tenor ils basegns.
 
-###### Art. 36 Limitaziun per singulas utilisaziuns e glista da spetga
+###### Art. 36[^42] Limitaziun per singulas utilisaziuns e glista da spetga
 
 <sup>1</sup>
 
@@ -473,20 +545,20 @@ Per impunder ils meds finanzials per las singulas utilisaziuns ston vegnir resgu
 - a.
   ina quota maximala da mintgamai 0,1 raps/kWh per:
   - 1. las publicaziuns da concurrenza uffizialas,
-  - 2. las contribuziuns d’exploraziun e las garanzias per la geotermia,
+  - 2. las contribuziuns d’investiziun e las garanzias per la geotermia,
   - 3. l’indemnisaziun tenor l’artitgel 34;
-- b. ina quota maximala media fixada per ils ultims 5 onns da mintgamai 0,1 raps/kWh per las contribuziuns d’investiziun tenor l’artitgel 26 per ovras idraulicas cun ina prestaziun da passa 10 MW;
+- b. ina quota maximala da 0,2 raps/kWh per las contribuziuns d’investiziun tenor l’artitgel 26 alinea 1 per ovras idraulicas cun ina prestaziun da passa 10 MW;
 - c. ina quota maximala da 0,2 raps/kWh per la premia da martgà per l’electricitad producida en ovras idraulicas grondas.
 
-<sup>2</sup> Il UFE fixescha mintga onn ils meds finanzials che vegnan utilisads per ils gestiunaris d’implants da fotovoltaica che sa participeschan al sistem d’indemnisaziun per la furniziun d’electricitad (contingent per la fotovoltaica). El prenda en mira in augment cuntinuà e tegna quint dal svilup dals custs en connex cun la fotovoltaica d’ina vart e da las ulteriuras tecnologias da l’autra vart. Ultra da quai resguarda el la chargia da las raits d’electricitad sco er las pussaivladads d’accumulaziun.
+<sup>2</sup> Il UFE fixescha mintga onn ils meds finanzials che vegnan utilisads per ils implants da fotovoltaica (contingent per la fotovoltaica). El po er fixar contingents per las ulteriuras tecnologias. El prenda en mira in augment cuntinuà e tegna quint dal svilup dals custs.
 
-<sup>3</sup> El po er fixar ils meds finanzials (contingents) che stattan a disposiziun per l’indemnisaziun unica per implants da fotovoltaica a partir d’ina tscherta prestaziun, per las contribuziuns d’investiziun per engrondiments considerabels u per renovaziuns d’ovras idraulicas cun ina prestaziun da fin a 10 MW e per las contribuziuns d’investiziun per tut ils implants da biomassa, sche quai è necessari per evitar ina disproporziun tranter quests custs e quels per il sistem d’indemnisaziun per la furniziun d’electricitad.
+<sup>3</sup> Il Cussegl federal regla las consequenzas da las limitaziuns tenor quest artitgel. El po prevair glistas da spetga per las contribuziuns d’investiziun tenor il chapitel 5. Per reducir quellas po el er prevair auters criteris che la data d’annunzia.
 
-<sup>4</sup> Il Cussegl federal regla las consequenzas da las limitaziuns tenor quest artitgel. El po prevair glistas da spetga per il sistem d’indemnisaziun per la furniziun d’electricitad, per l’indemnisaziun unica per implants da fotovoltaica a partir d’ina tscherta prestaziun e per las contribuziuns d’investiziun tenor ils artitgels 26 e 27. Per reducir quella po el er prevair auters criteris che la data d’annunzia.
+<sup>4</sup> Ils meds finanzials tenor l’alinea 1 litera c, che n’èn betg vegnids duvrads, vegnan impundids l’onn suandant per autras utilisaziuns tenor l’artitgel 26 alinea 1 literas b e c u tenor l’artitgel 34, quai resguardond las quotas maximalas en l’alinea 1.
 
 ###### Art. 37 Fond per il supplement da rait
 
-<sup>1</sup> Il Cussegl federal endrizza per il supplement da rait in fond spezial tenor l’artitgel 52 da la Lescha da finanzas dals 7 d’october 2005[^14] (Fond per il supplement da rait).
+<sup>1</sup> Il Cussegl federal endrizza per il supplement da rait in fond spezial tenor l’artitgel 52 da la Lescha da finanzas dals 7 d’october 2005[^43] (Fond per il supplement da rait).
 
 <sup>2</sup> Il Fond per il supplement da rait vegn administrà dal DATEC. Ils uffizis federals cumpetents e l’organ executiv ston vegnir provedids cun meds finanzials, uschia ch’els pon far ils pajaments ch’èn necessaris en lur champ da cumpetenza executiva (art. 62).
 
@@ -507,12 +579,14 @@ Novas obligaziuns na vegnan betg pli surpigliadas il pli tard a partir dal 1. da
 - a. dal sisavel onn suenter l’entrada en vigur da questa lescha: en il sistem d’indemnisaziun per la furniziun d’electricitad;
 - b.
   da l’onn 2031 per:
-  - 1. l’indemnisaziun unica tenor l’artitgel 25,
-  - 2. las contribuziuns d’investiziun tenor ils artitgels 26 e 27,
+  - 1.[^44] las indemnisaziuns unicas tenor ils artitgels 25 e 25*a*,
+  - 2.[^45] las contribuziuns d’investiziun tenor ils artitgels 26–27*b*,
   - 3. las publicaziuns da concurrenza uffizialas tenor l’artitgel 32,
-  - 4. las contribuziuns d’exploraziun e las garanzias per la geotermia tenor l’artitgel 33.
+  - 4.[^46] las garanzias per la geotermia tenor l’artitgel 33.
 
-<sup>2</sup> A partir dal 1. da schaner dal sisavel onn suenter l’entrada en vigur da questa lescha na pon betg pli vegnir pajadas premias da martgà tenor l’artitgel 30 per ovras idraulicas grondas.
+<sup>2</sup> La premia da martgà tenor l’artitgel 30 vegn pajada l’ultima giada per l’onn 2030.[^47]
+
+<sup>3</sup> Las contribuziuns als custs da manaschi tenor l’artitgel 33*a* vegnan concedidas fin ils 31 da december 2030.[^48]
 
 ## 2. secziun Restituziun
 
@@ -579,7 +653,7 @@ Per reducir il consum d’energia decretescha il Cussegl federal per indrizs, ve
 
 <sup>5</sup> Il Cussegl federal po declerar che las prescripziuns davart las pretensiuns envers il metter en circulaziun sajan applitgablas er per l’agen diever.
 
-<sup>6</sup> Sche indrizs, apparats u lur cumponentas che vegnan producidas en seria èn pertutgads d’ina norma armonisada tenor la Lescha federala dals 21 da mars 2014[^15] davart ils products da construcziun (LProdC) u sch’igl è vegnida emessa per quels ina valitaziun tecnica europeica tenor la LProdC, vegnan ils alineas 1–5 remplazzads tras las prescripziuns davart l’utilisaziun, il metter en funcziun, l’applicaziun u l’installaziun.
+<sup>6</sup> Sche indrizs, apparats u lur cumponentas che vegnan producidas en seria èn pertutgads d’ina norma armonisada tenor la Lescha federala dals 21 da mars 2014[^49] davart ils products da construcziun (LProdC) u sch’igl è vegnida emessa per quels ina valitaziun tecnica europeica tenor la LProdC, vegnan ils alineas 1–5 remplazzads tras las prescripziuns davart l’utilisaziun, il metter en funcziun, l’applicaziun u l’installaziun.
 
 ###### Art. 45 Edifizis
 
@@ -600,7 +674,7 @@ Ils chantuns decreteschan en spezial prescripziuns concernent:
 
 <sup>5</sup> Els decreteschan prescripziuns unitaras concernent l’indicaziun dal consum d’energia d’edifizis (certificat energetic dals edifizis). Els pon fixar ch’il certificat energetic è obligatoric per lur territori chantunal; sch’els prevesan in obligatori, fixeschan els, en tge cas ch’il certificat energetic è obligatoric.
 
-###### Art. 45a[^16] Obligaziun da trair a niz l’energia solara tar edifizis
+###### Art. 45a[^50] Obligaziun da trair a niz l’energia solara tar edifizis
 
 <sup>1</sup> Sin ils tetgs u vi da las fatschadas d’edifizis novs cun ina surfatscha imputabla da passa 300 m<sup>2</sup> sto vegnir installà in implant solar, per exempel in implant fotovoltaic u in implant termic. Ils chantuns pon prevair questa obligaziun er per edifizis cun ina surfatscha imputabla da 300 m<sup>2</sup> u damain.
 
@@ -616,7 +690,7 @@ Ils chantuns reglan las excepziuns, en spezial sche l’installaziun d’in impl
 
 <sup>4</sup> Ils chantuns che han introducì fin il 1. da schaner 2023 las directivas concernent la producziun d’atgna electricitad tar edifizis novs tenor la part E dal Model da prescripziuns energeticas dals chantuns MoPEC 2014 u prescripziuns pli severas, na ston betg exequir ils alineas 1–3.
 
-###### Art. 45b[^17] Trair a niz l’energia solara tar infrastructuras da la Confederaziun
+###### Art. 45b[^51] Trair a niz l’energia solara tar infrastructuras da la Confederaziun
 
 <sup>1</sup> Sin las surfatschas da las infrastructuras da la Confederaziun, ch’èn adattadas per quest intent, sto l’energia solara vegnir nizzegiada il meglier pussaivel. Questas surfatschas ston vegnir equipadas cun implants solars fin l’onn 2030.
 
@@ -680,9 +754,9 @@ La Confederaziun po promover las mesiras tenor ils artitgels 47, 48 e 50 ubain e
 - a. il project singul è d’impurtanza exemplarica; u
 - b. il project singul fa part d’in program da la Confederaziun, cun il qual duai vegnir promovida l’introducziun da novas tecnologias en il martgà.
 
-<sup>2</sup> Mesiras tenor ils artitgels 47, 48 e 50 pon vegnir finanziadas en il rom da contribuziuns globalas tenor l’artitgel 34 da la Lescha dals 23 da december 2011[^18] davart il CO<sub>2</sub>, sche las premissas ch’èn menziunadas là èn ademplidas.
+<sup>2</sup> Mesiras tenor ils artitgels 47, 48 e 50 pon vegnir finanziadas en il rom da contribuziuns globalas tenor l’artitgel 34 da la Lescha dals 23 da december 2011[^52] davart il CO<sub>2</sub>, sche las premissas ch’èn menziunadas là èn ademplidas.
 
-<sup>3</sup> La promoziun tenor l’artitgel 49 alinea 1 sa drizza er per projects singuls tenor la Lescha federala dals 14 da december 2012[^19] davart la promoziun da la perscrutaziun e da l’innovaziun.
+<sup>3</sup> La promoziun tenor l’artitgel 49 alinea 1 sa drizza er per projects singuls tenor la Lescha federala dals 14 da december 2012[^53] davart la promoziun da la perscrutaziun e da l’innovaziun.
 
 <sup>4</sup> Il sustegn tenor l’artitgel 49 alinea 2 ha lieu en furma d’agids finanzials tenor l’artitgel 53.
 
@@ -748,7 +822,7 @@ Las infurmaziuns e las datas persunalas che vegnan duvradas per las retschertgas
 - d. l’Uffizi federal da svilup dal territori;
 - e. l’Uffizi federal d’aviatica civila;
 - f. la ElCom;
-- g. la societad naziunala da raits d’electricitad (art. 18 LPrEl[^20]);
+- g. la societad naziunala da raits d’electricitad (art. 18 LPrEl[^54]);
 - h. l’organ executiv;
 - i. las interpresas dal provediment d’energia;
 - j. ils chantuns e las vischnancas.
@@ -800,7 +874,7 @@ Las autoritads federalas cumpetentas pon publitgar questas datas persunalas anon
 
 ###### Art. 61 Taxas
 
-<sup>1</sup> L’incassament da taxas sa drizza tenor l’artitgel 46*a* da la Lescha dals 21 da mars 1997[^21] davart l’organisaziun da la regenza e da l’administraziun. Il Cussegl federal prevesa en spezial taxas per servetschs che stattan en connex cun la restituziun dal supplement da rait tenor ils artitgels 39–43 da questa lescha.
+<sup>1</sup> L’incassament da taxas sa drizza tenor l’artitgel 46*a* da la Lescha dals 21 da mars 1997[^55] davart l’organisaziun da la regenza e da l’administraziun. Il Cussegl federal prevesa en spezial taxas per servetschs che stattan en connex cun la restituziun dal supplement da rait tenor ils artitgels 39–43 da questa lescha.
 
 <sup>2</sup> Plinavant po el prevair taxas per retschertgas e per controllas.
 
@@ -810,7 +884,7 @@ Las autoritads federalas cumpetentas pon publitgar questas datas persunalas anon
 
 <sup>1</sup> Il UFE prenda las mesiras e pronunzia las disposiziuns tenor questa lescha, uschenavant che la Confederaziun è cumpetenta ed uschenavant che questa lescha n’attribuescha betg la cumpetenza ad in’autra autoritad.
 
-<sup>2</sup> En enclegientscha cun il chantun pertutgà decida il UFAM davart l’indemnisaziun tenor l’artitgel 34.
+<sup>2</sup> En enclegientscha cun il chantun pertutgà decida il UFAM davart l’indemnisaziun tenor l’artitgel 34, e quai per regla entaifer 6 mais suenter l’entrada da la dumonda.[^56]
 
 <sup>3</sup> Cun resalva da l’alinea 4 decida la ElCom en cas da dispitas sin basa dals artitgels 15, 16–18 e 73 alineas 4 e 5.
 
@@ -902,7 +976,7 @@ Tut las persunas ch’èn incaricadas cun l’execuziun da questa lescha èn sut
 
 <sup>1</sup> Per construir stabiliments d’interess public che servan ad explotar geotermia u idrocarbons, ad accumular energia u ad utilisar ed a distribuir chalur persa, pon ils chantuns far expropriaziuns u delegar quest dretg a terzas persunas.
 
-<sup>2</sup> En lur prescripziuns pon ils chantuns declerar che la Lescha federala dals 20 da zercladur 1930[^22] davart l’expropriaziun saja applitgabla. ...[^23]
+<sup>2</sup> En lur prescripziuns pon ils chantuns declerar che la Lescha federala dals 20 da zercladur 1930[^57] davart l’expropriaziun saja applitgabla. ...[^58]
 
 <sup>3</sup> Per stabiliments tenor l’alinea 1 che sa chattan sin il territori da plirs chantuns, po il dretg d’expropriaziun vegnir dumandà tenor la Lescha federala dals 20 da zercladur 1930 davart l’expropriaziun.
 
@@ -915,7 +989,7 @@ Tut las persunas ch’èn incaricadas cun l’execuziun da questa lescha èn sut
 Cun ina multa fin a 100 000 francs vegn chastià, tgi che fa intenziunadamain il suandant:
 
 - a. violescha prescripziuns davart la garanzia d’origin, davart la contabilitad d’electricitad e davart la designaziun d’electricitad (art. 9);
-- b. fa indicaziuns faussas u incumplettas en il rom dal sistem d’indemnisaziun per la furniziun d’electricitad (art. 19), da l’indemnisaziun unica (art. 25) u da las contribuziuns d’investiziun (art. 26 e 27);
+- b.[^59] fa indicaziuns faussas u incumplettas en il rom dal sistem d’indemnisaziun per la furniziun d’electricitad (art. 19) u da las contribuziuns d’investiziun (art. 25–27*b*);
 - c. fa indicaziuns faussas u incumplettas en connex cun la premia da martgà per l’electricitad producida en ovras idraulicas grondas (art. 30 e 31);
 - d. fa indicaziuns faussas u incumplettas en il rom da l’incassament dal supplement da rait (art. 35), da la restituziun dal supplement da rait (art. 39–43) u en connex cun la cunvegna da finamiras concludida per la restituziun dal supplement da rait (art. 40 lit. a e 41);
 - e. violescha prescripziuns davart stabiliments, vehichels ed apparats producids en seria (art. 44);
@@ -926,27 +1000,27 @@ Cun ina multa fin a 100 000 francs vegn chastià, tgi che fa intenziunadamain il
 
 ###### Art. 71 Persecuziun e giudicament
 
-<sup>1</sup> La persecuziun ed il giudicament da cuntravenziuns cunter questa lescha sa drizzan tenor la Lescha federala dals 22 da mars 1974[^24] davart il dretg penal administrativ (DPA). L’autoritad cumpetenta è il UFE.
+<sup>1</sup> La persecuziun ed il giudicament da cuntravenziuns cunter questa lescha sa drizzan tenor la Lescha federala dals 22 da mars 1974[^60] davart il dretg penal administrativ (DPA). L’autoritad cumpetenta è il UFE.
 
 <sup>2</sup> Sch’ina multa da maximalmain 20 000 francs vegn en consideraziun e sche la retschertga da las persunas chastiablas tenor l’artitgel 6 DPA pretendess mesiras d’inquisiziun che fissan sproporziunadas en vista al chasti scadì, po l’autoritad desister da persequitar questas persunas e sentenziar – empè dad ellas – l’interpresa (art. 7 DPA) da pajar la multa.
 
 # 14. chapitel Disposiziuns finalas
 
-###### Art. 71a[^25] Disposiziun transitorica da la midada dals 30 da settember 2022 (producziun d’electricitad supplementara tras implants fotovoltaics gronds)
+###### Art. 71a[^61] Disposiziun transitorica da la midada dals 30 da settember 2022 (producziun d’electricitad supplementara tras implants fotovoltaics gronds)
 
 <sup>1</sup>
 
 Fin che l’installaziun d’implants fotovoltaics gronds tenor l’alinea 2 permetta da producir en Svizra tut en tut 2 TWh per onn, valan las suandantas cundiziuns per tals implants sco er per lur conducts d’attatg:
 
 - a. lur basegn è cumprovà;
-- b. els èn d’in interess naziunal ed èn liads al lieu; en cas d’implants en objects tenor l’artitgel 5 LPNP[^26] resta en vigur l’obligaziun da schanegiar uschè bain sco pussaivel l’object, e quai cun prender mesiras da restabiliment u da cumpensaziun, sch’i vegn divergià dal princip d’in mantegniment intact;
+- b. els èn d’in interess naziunal ed èn liads al lieu; en cas d’implants en objects tenor l’artitgel 5 LPNP[^62] resta en vigur l’obligaziun da schanegiar uschè bain sco pussaivel l’object, e quai cun prender mesiras da restabiliment u da cumpensaziun, sch’i vegn divergià dal princip d’in mantegniment intact;
 - c. els n’èn betg suttamess a l’obligaziun da planisaziun;
 - d. l’interess d’als realisar ha da princip la precedenza envers auters interess naziunals, regiunals e locals;
 - e.
   els èn exclus en:
   - 1. palids e cuntradas da palì tenor l’artitgel 78 alinea 5 da la Constituziun federala,
   - 2. biotops d’impurtanza naziunala tenor l’artitgel 18*a* LPNP, e
-  - 3. en reservats d’utschels da l’aua e d’utschels migrants tenor l’artitgel 11 da la Lescha da chatscha dals 20 da zercladur 1986[^27].
+  - 3. en reservats d’utschels da l’aua e d’utschels migrants tenor l’artitgel 11 da la Lescha da chatscha dals 20 da zercladur 1986[^63].
 
 <sup>2</sup>
 
@@ -963,7 +1037,7 @@ Ils implants fotovoltaics gronds ston ademplir las suandantas premissas:
 
 <sup>6</sup> Quest artitgel resta applitgabel per dumondas che vegnan exponidas publicamain fin ils 31 da december 2025 sco er per eventualas proceduras da recurs.
 
-###### Art. 71b[^28] Disposiziun transitorica da la midada dals 30 da settember 2022 (producziun d’electricitad supplementara tras ovras idroelectricas d’accumulaziun)
+###### Art. 71b[^64] Disposiziun transitorica da la midada dals 30 da settember 2022 (producziun d’electricitad supplementara tras ovras idroelectricas d’accumulaziun)
 
 <sup>1</sup>
 
@@ -979,7 +1053,7 @@ Per amplifitgar l’ovra idroelectrica d’accumulaziun tenor l’alinea 2 valan
 
 ###### Art. 72 Disposiziuns transitoricas tar il sistem d’indemnisaziun per la furniziun d’electricitad e tar il supplement da rait
 
-<sup>1</sup> Ils gestiunaris da stabiliments che survegnan, il mument da l’entrada en vigur da questa lescha, gia ina indemnisaziun tenor il dretg vertent (art. 7*a* da la Lescha d’energia dals 26 da zercladur 1998[^29]), han vinavant il dretg da tala. Per il manaschi current vala il dretg nov; il Cussegl federal po prevair regulaziuns divergentas, sche quai è inditgà sin basa d’interess degns da vegnir protegids dals gestiunaris.
+<sup>1</sup> Ils gestiunaris da stabiliments che survegnan, il mument da l’entrada en vigur da questa lescha, gia ina indemnisaziun tenor il dretg vertent (art. 7*a* da la Lescha d’energia dals 26 da zercladur 1998[^65]), han vinavant il dretg da tala. Per il manaschi current vala il dretg nov; il Cussegl federal po prevair regulaziuns divergentas, sche quai è inditgà sin basa d’interess degns da vegnir protegids dals gestiunaris.
 
 <sup>2</sup>
 
@@ -1003,15 +1077,13 @@ Per gestiunaris, als quals l’indemnisaziun è vegnida garantida avant l’entr
 
 ###### Art. 73 Disposiziuns transitoricas tar autras utilisaziuns dal supplement da rait
 
-<sup>1</sup> Per tgi che ha in dretg tenor ils artitgels 26 e 27 ed ha survegnì in avis d’inscripziun sin la glista da spetga avant l’entrada en vigur da questa lescha, na vala la prescripziun davart il cumenzament da las lavurs da construcziun tenor l’artitgel 28 betg, sch’il stabiliment è gia construì.
-
-<sup>2</sup> Per tgi che ha in dretg tenor ils artitgels 25, 26 e 27 ed ha survegnì in avis d’inscripziun sin la glista da spetga fin ils 31 da fanadur 2013, na vala l’artitgel 24 alinea 3 betg.
+<sup>1</sup> e <sup>2</sup> …[^66]
 
 <sup>3</sup> Tgi che ha survegnì, tranter il 1. d’avust 2013 e l’entrada en vigur da questa lescha, ina decisiun da princip lianta concernent la concessiun d’ina garanzia en l’autezza da 50 pertschient dals custs d’investiziun per segirar las ristgas da stabiliments da geotermia, po dumandar il UFE, entaifer 6 mais suenter l’entrada en vigur da questa lescha, che la decisiun da princip vegnia giuditgada da nov tenor il dretg nov. I n’exista nagin dretg sin in augment da la garanzia.
 
 <sup>4</sup>
 
-Per contracts existents tranter ils gestiunaris da raits ed ils producents independents per la retratga d’electricitad da stabiliments che utiliseschan energias regenerablas (finanziaziun dals custs supplementars), valan las cundiziuns da colliaziun tenor l’artitgel 7 dal dretg vertent en la versiun dals 26 da zercladur 1998[^30]:
+Per contracts existents tranter ils gestiunaris da raits ed ils producents independents per la retratga d’electricitad da stabiliments che utiliseschan energias regenerablas (finanziaziun dals custs supplementars), valan las cundiziuns da colliaziun tenor l’artitgel 7 dal dretg vertent en la versiun dals 26 da zercladur 1998[^67]:
 
 - a. per ovras idraulicas fin ils 31 da december 2035;
 - b. per tut ils ulteriurs stabiliments fin ils 31 da december 2025.
@@ -1034,7 +1106,15 @@ Per contracts existents tranter ils gestiunaris da raits ed ils producents indep
 
 Per consuments finals che han fatg ina cunvegna da finamiras tenor il dretg vertent scada, per las periodas da restituziun suenter l’entrada en vigur da questa lescha, l’obligaziun d’investir almain 20 pertschient da la summa da restituziun per mesiras da l’effizienza energetica.
 
-###### Art. 75a[^31] Disposiziun transitorica da la midada dals 30 da settember 2022 (obligaziun da trair a niz l’energia solara tar edifizis)
+###### Art. 75a[^68] Disposiziuns transitoricas tar las contribuziuns d’investiziun sco er tar las contribuziuns per l’exploraziun da resursas geotermicas e las garanzias per la geotermia
+
+<sup>1</sup> Sch’igl è vegnì garantì da princip ad in gestiunari d’in implant – avant l’entrada en vigur da la midada dal 1. d’october 2021 – ch’el survegnia ina indemnisaziun unica per in implant da fotovoltaica u ina contribuziun d’investiziun per in’ovra idraulica u per in implant da biomassa, ha el er vinavant quest dretg. Valair valan las disposiziuns dal chapitel 5 dal dretg anteriur en la versiun dals 30 da settember 2016[^69].
+
+<sup>2</sup> Las dumondas cumplettas per contribuziuns d’investiziun a favur d’ovras idraulicas cun ina prestaziun da passa 10 MW, ch’èn vegnidas inoltradas il pli tard l’ultim di da referenza avant l’entrada en vigur da la midada dal 1. d’october 2021, vegnan giuditgadas tenor las disposiziuns dal chapitel 5 dal dretg anteriur en la versiun dals 30 da settember 2016.
+
+<sup>3</sup> Tgi che ha inoltrà ina dumonda da survegnir ina contribuziun per l’exploraziun da resursas geotermicas u ina garanzia per la geotermia tenor l’artitgel 33 dal dretg anteriur en la versiun dals 30 da settember 2016 u che ha gia concludì in contract correspundent avant l’entrada en vigur da la midada dal 1. d’october 2021, po dumandar il UFE, il pli tard 6 mais suenter l’entrada en vigur da questa midada, da survegnir ina contribuziun d’investiziun tenor l’artitgel 27*b* alinea 1 litera b empè da la contribuziun d’exploraziun u da la garanzia per la geotermia.
+
+###### Art. 75b[^70] Disposiziun transitorica da la midada dals 30 da settember 2022 (obligaziun da trair a niz l’energia solara tar edifizis)
 
 Ils chantuns decreteschan las disposiziuns davart las excepziuns tenor l’artitgel 45*a* alinea 2 fin il 1. da schaner 2023. Las dumondas che vegnan inoltradas avant questa data, n’èn betg suttamessas a l’obligaziun tenor l’artitgel 45*a* alinea 1.
 
@@ -1048,7 +1128,7 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2018[^32]
+Data da l’entrada en vigur: 1. da schaner 2018[^71]
 
 Agiunta
 
@@ -1058,13 +1138,13 @@ Agiunta
 
 I
 
-La Lescha d’energia dals 26 da zercladur 1998[^33] vegn abolida.
+La Lescha d’energia dals 26 da zercladur 1998[^72] vegn abolida.
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-...[^34]
+...[^73]
 
 [^1]: SR 101
 [^2]: BBl 2013 7561
@@ -1072,31 +1152,70 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^4]: SR 451
 [^5]: SR 922.0
 [^6]: SR 451
-[^7]: SR 734.7
-[^8]: SR 734.7
-[^9]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^7]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^8]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^9]: SR 734.7
 [^10]: SR 734.7
-[^11]: SR 814.20
-[^12]: SR 923.0
-[^13]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^14]: SR 611.0
-[^15]: SR 933.0
-[^16]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^17]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^18]: SR 641.71
-[^19]: SR 420.1
-[^20]: SR 734.7
-[^21]: SR 172.010
-[^22]: SR 711
-[^23]: Abolì tras la cifra 10 da l’agiunta da la LF dals 19 da zer. 2020, cun effect dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^24]: SR 313.0
-[^25]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^26]: SR 451
-[^27]: SR 922.0
-[^28]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^29]: AS 2007 3425
-[^30]: AS 1999 197
-[^31]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^32]: COCF dal 1 da nov. 2017.
-[^33]: [AS 1999 197; 2004 4719 agiunta cifra II 6; 2006 2197 agiunta cifra 69; 2007 3425 agiunta cifra 2; 2010 4285 cifra II 2, 5061 cifra I 2, 5065; 2012 3231; 2013 4505; 2014 899 cifra II]
-[^34]: Las midadas pon vegnir consultadas en la AS 2017 6839.
+[^11]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^12]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^13]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^14]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^15]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^16]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^17]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^18]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^19]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^20]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^21]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^22]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^23]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^24]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^25]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^26]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^27]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^28]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^29]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^30]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^31]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^32]: Abolì tras la cifra I da la LF dal 1. d’oct. 2021, cun effect dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^33]: SR 734.7
+[^34]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^35]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^36]: SR 814.20
+[^37]: SR 923.0
+[^38]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^39]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^40]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^41]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^42]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^43]: SR 611.0
+[^44]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^45]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^46]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^47]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^48]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^49]: SR 933.0
+[^50]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^51]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^52]: SR 641.71
+[^53]: SR 420.1
+[^54]: SR 734.7
+[^55]: SR 172.010
+[^56]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^57]: SR 711
+[^58]: Abolì tras la cifra 10 da l’agiunta da la LF dals 19 da zer. 2020, cun effect dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^59]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^60]: SR 313.0
+[^61]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^62]: SR 451
+[^63]: SR 922.0
+[^64]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^65]: AS 2007 3425
+[^66]: Abolì tras la cifra I da la LF dal 1. d’oct. 2021, cun effect dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^67]: AS 1999 197
+[^68]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^69]: AS 2017 6839
+[^70]: Oriundamain art. 75a. Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^71]: COCF dal 1 da nov. 2017.
+[^72]: [AS 1999 197; 2004 4719 agiunta cifra II 6; 2006 2197 agiunta cifra 69; 2007 3425 agiunta cifra 2; 2010 4285 cifra II 2, 5061 cifra I 2, 5065; 2012 3231; 2013 4505; 2014 899 cifra II]
+[^73]: Las midadas pon vegnir consultadas en la AS 2017 6839.
