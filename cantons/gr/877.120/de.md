@@ -1,335 +1,153 @@
 ---
 jurisdiction: "GR"
 number: "877.120"
-title: "Verordnung über die Erhebung von Gebühren und Kosten für die Schiffahrt im Kanton Graubünden"
+title: "Verordnung über die Gebühren für die Binnenschifffahrt"
 lang: "de"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/40613/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/263446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7831"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-877.120
+Verordnung über die Gebühren für die Binnenschifffahrt (Binnenschifffahrtsgebührenverordnung, BSGebV)
 
-Verordnung über die Erhebung von Gebühren und Kosten
-für die Schiffahrt im Kanton Graubünden
-Vom 20. August 1984 (Stand 1. April 2003)
+Vom 22. November 2022 (Stand 1. Januar 2023)
 
-Gestützt auf Art. 20 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt (EG zum BSG)1) *
-von der Regierung erlassen am 20. August 1984
-Art. 1 *
-Ausweise
-1
-Für Ausweise oder deren Änderungen werden pro Führer oder Schiff, soweit nachstehend nicht etwas anderes bestimmt wird, folgende Gebühren erhoben:
-a)
-Neuer Ausweis oder Duplikat: 60.–
-b)
-Ersatz unleserlicher Ausweise, Kantonswechsel, Änderungen irgendwelcher
-Art etc.: 20.–
-c)
-Internationaler Führerausweis: 60.–
-d)
-Bewilligung für Schiffe mit ausländischem Standort: 30.–
-Art. 2 *
-Führerprüfungen
-1
-Für die Abnahme der Führerprüfungen werden folgende Gebühren erhoben: *
-a)
-Theorieprüfungen: 35.–
-b)
-Fahrprüfung Kategorien A, B und D: 140.–
-2
-Bei unbegründetem oder zu spät entschuldigtem Nichterscheinen zur Theorie- oder
-Fahrprüfung wird die volle Gebühr verrechnet.
-3
-Ärztliche, psychologische, psychotechnische und andere Untersuchungen gehen zu
-Lasten des Ausweisbewerbers bzw. -inhabers.
-Art. 3 *
-Schiffsprüfungen
-1
-Für die Abnahme von Schiffsprüfungen werden folgende Gebühren erhoben:
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1] und Art. 20 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^2]
 
-1)
+von der Regierung erlassen am 22. November 2022
 
-SR 742.201
+# 1. Allgemeine Bestimmungen
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 1 Gegenstand
 
-1
+<sup>1</sup> Diese Verordnung regelt die Gebühren für die Amtshandlungen und Dienstleistungen des Strassenverkehrsamts im Bereich der Zulassung von Personen und Schiffen für die Binnenschifffahrt.
 
-877.120
-Bootsart
+###### Art. 2 Gebührenbemessung
 
-nicht typengeprüft
+<sup>1</sup> Die Gebühren werden pauschal, nach Zeitaufwand oder nach Massgabe der zur Verfügung gestellten Infrastruktur sowie des zur Verfügung gestellten Materials erhoben.
 
-typengeprüft
+<sup>2</sup> Sind die Gebühren nach Zeitaufwand zu bemessen, beträgt der Stundenansatz 140 Franken. Für jede angebrochene Viertelstunde werden der gebührenpflichtigen Person 35 Franken belastet.
 
-Nachprüfung
+<sup>3</sup> Für dringende Amtshandlungen oder Dienstleistungen wird ein Zuschlag erhoben. Dieser beträgt mindestens 20 Franken, maximal die Gebühr für die entsprechende Amtshandlung oder Dienstleistung.
 
-Ruderboote
+<sup>4</sup> Die Kosten für ärztliche, psychologische und andere Untersuchungen hat die gesuchstellende Person zu tragen. Sie sind zusätzlich zu den festgelegten Gebühren geschuldet.
 
-140.–
+###### Art. 3 Gebühren ohne Gebührenposition
 
-70.–
+<sup>1</sup> Sieht diese Verordnung für Kosten, für die unentgeltliche Rechtspflege und für die Parteientschädigung in Verwaltungsverfahren keine Gebühr vor, richtet sich die Gebühr nach der Verordnung über die Kosten in Verwaltungsverfahren[^3].
 
-40.–
+<sup>2</sup> Sieht diese Verordnung für andere Amtshandlungen oder Dienstleistungen keine Gebühr vor, bemisst sich die Gebühr nach den verursachten Kosten sowie der Bedeutung der Leistung und dem Interesse an deren Ausführung.
 
-Segelschiffe
+<sup>3</sup> Die Bemessungsgrundsätze gemäss Absatz 2 sind auch zu beachten, wenn diese Verordnung einen Gebührenrahmen vorsieht.
 
-280.–
+###### Art. 4 Verzicht auf Gebührenerhebung
 
-140.–
+<sup>1</sup> Für die Schiffe des Kantons werden keine Gebühren erhoben.
 
-70.–
+<sup>2</sup> Im Einzelfall kann eine Gebühr ganz oder teilweise erlassen werden, wenn die Bezahlung für die Schuldnerin oder den Schuldner eine unangemessene Härte darstellt oder wenn ein Gesuch abgewiesen wird.
 
-Motorschiffe bis 6
-KW
+###### Art. 5 Zuständigkeit
 
-210.–
+<sup>1</sup> Das Strassenverkehrsamt legt die Gebühren für die Amtshandlungen und Dienstleistungen im Bereich der Zulassung von Personen und Schiffen zur Binnenschifffahrt fest.
 
-140.–
+<sup>2</sup> Es entscheidet über den ganzen oder teilweisen Erlass einer Gebühr.
 
-70.–
+# 2. Zulassungsgebühren
 
-Motorschiffe über
-6 KW
+###### Art. 6 Führerausweis
 
-320.–
+<sup>1</sup> Die Gebühr für die Ausstellung eines neuen Führerausweises oder eines Duplikats beträgt 40 Franken.
 
-210.–
+<sup>2</sup> Die Gebühr für die Änderung des Führerausweises beträgt 20 Franken. Für Adressänderungen werden keine Gebühren erhoben.
 
-140.–
+###### Art. 7 Schiffsausweis
 
-2
+<sup>1</sup> Die Gebühr für die Änderung des Schiffsausweises beträgt 20 Franken. Für Adressänderungen werden keine Gebühren erhoben.
 
-Ausserordentlicher Zeitaufwand wird mit einem Zuschlag von 70 Franken je ange brochene halbe Stunde verrechnet.
-3
-Bei unbegründetem oder zu spät entschuldigtem Fernbleiben von einer Schiffsprüfung wird die volle Gebühr verrechnet. *
-Art. 4
-Besondere Amtshandlungen und Bewilligungen
-1
-Für besondere Amtshandlungen und Bewilligungen werden folgende Gebühren erhoben:
-a) * Polizeilicher Einzug von Kontrollschildern: 200.–
-b)
-Bescheinigungen aller Art: 10.– bis 100.–
-c) * Wiederinverkehrsetzung, inkl. Lagergebühr: 40.–
-d)
-Umbuchungsgebühr für nichteingelöste Nachnahmen: 5.–
-e) * Inspektion der Fahrschule: 330.–
-f) * Mehrkosten für ausserordentliche Arbeitseinsätze ausserhalb der üblichen Prüfungsorte werden nach den regierungsrätlichen Grundsätzen für die Selbstkostenverrechnung belastet.
-g) * Sonderbewilligungen für nautische Veranstaltungen: 120.–
-h) * Sonderbewilligungen für gewerbsmässig organisierte Fahrten auf Fliessgewässern: 120.–
-i) * Bewilligung zum Ablegen der Führerprüfung in einem anderen Kanton: 30.–
-k) * Bewilligung für Surf- und Segelschulen: 120.–
-l) * Für weitere besondere Amtshandlungen, wie z.B. Augenscheine, zeitlicher
-Aufwand für Expertisen usw. werden Franken 70.– pro angebrochene halbe
-Stunde belastet.
-m) * Dringlichkeitszuschlag für Amtshandlungen ausserhalb der üblichen Bearbeitungsfristen oder Terminvereinbarungen: 20.– bis zur vollen Grundgebühr
-n) * …
-Art. 5 *
-Kennzeichen und Schablonen
-1
-Für Kennzeichen oder Schablonen werden folgende Gebühren erhoben:
-a)
-Kennzeichen (je Paar): 50.–
-b)
-Einzelschild: 25.–
-2
+<sup>2</sup> Die Gebühr für die Ausstellung eines neuen Schiffsausweises oder eines Duplikats beträgt 40 Franken.
 
-877.120
-Art. 6
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 1985 in Kraft. Auf diesen Zeitpunkt wird die
-Verordnung über die Erhebung von Gebühren und Kosten für die Schiffahrt im
-Kanton Graubünden vom 29. November 19801) aufgehoben.
+<sup>3</sup> Für den Einzug von Schiffsausweisen ist eine Gebühr von 200 Franken geschuldet.
 
-1)
+###### Art. 8 Gebühren für Kennzeichen
 
-AGS 1980, 737
+<sup>1</sup> Die Gebühren für die Ausgabe von Kennzeichen betragen:
 
-3
+- a) pro Paar: Fr. 40.–
+- b) einzeln: Fr. 20.–
 
-877.120
+# 3. Prüfungsgebühren
+
+###### Art. 9 Führerprüfung
+
+<sup>1</sup> Die Gebühr für die Theorieprüfung beträgt 35 Franken.
+
+<sup>2</sup> Die Gebühr für die praktische Führerprüfung für die Kategorien A, B und D beträgt 140 Franken.
+
+<sup>3</sup> Für die Bearbeitung des Gesuchs, die Führerprüfung in einem anderen Kanton ablegen zu dürfen, ist eine Gebühr von 30 Franken geschuldet.
+
+###### Art. 10 Schiffsprüfung
+
+<sup>1</sup> Die Gebühren für die Abnahme von Ruderbooten betragen:
+
+- a) für Nachprüfungen: Fr. 35.–
+- b) für typengeprüfte Zulassungen: Fr. 70.–
+- c) für nicht typengeprüfte Zulassungen: Fr. 140.–
+
+<sup>2</sup> Die Gebühren für die Abnahme von Segelschiffen betragen:
+
+- a) für Nachprüfungen: Fr. 70.–
+- b) für typengeprüfte Zulassungen: Fr. 140.–
+- c) für nicht typengeprüfte Zulassungen: Fr. 280.–
+
+<sup>3</sup> Die Gebühren für die Abnahme von Motorschiffen bis 6 Kilowatt betragen:
+
+- a) für Nachprüfungen: Fr. 70.–
+- b) für typengeprüfte Zulassungen: Fr. 140.–
+- c) für nicht typengeprüfte Zulassungen: Fr. 280.–
+
+<sup>4</sup> Die Gebühren für die Abnahme von Motorschiffen über 6 Kilowatt betragen:
+
+- a) für Nachprüfungen: Fr. 140.–
+- b) für typengeprüfte Zulassungen: Fr. 210.–
+- c) für nicht typengeprüfte Zulassungen: Fr. 320.–
+
+<sup>5</sup> Für einen ausserordentlichen Prüfungsaufwand wird ein Zuschlag nach Zeitaufwand erhoben.
+
+###### Art. 11 Ausfall einer Prüfung
+
+<sup>1</sup> Wer einer Prüfung ohne triftigen Grund fernbleibt, sich ohne triftigen Grund verspätet abmeldet oder die Prüfung aus einem anderen Grund, der ihm anzulasten ist, nicht absolviert, hat die volle Prüfungsgebühr zu entrichten.
+
+<sup>2</sup> Eine Abmeldung gilt als verspätet, wenn sie nicht mindestens fünf Arbeitstage vor dem Prüfungstermin beim Strassenverkehrsamt eintrifft.
+
+# 4. Weitere Gebühren
+
+###### Art. 12 Gebühren für Bewilligungen
+
+<sup>1</sup> Für die Bearbeitung des Gesuchs, eine Segel- oder Windsurfingschule zu führen, ist eine Gebühr von 140 Franken geschuldet.
+
+<sup>2</sup> Für die Bearbeitung eines Gesuchs, eine nautische Veranstaltung durchführen zu dürfen, ist eine Gebühr von 140 Franken geschuldet.
+
+<sup>3</sup> Für die Bearbeitung eines Gesuchs, gewerbsmässige Fahrten auf Fliessgewässern durchführen zu dürfen, ist eine Gebühr von 140 Franken geschuldet.
+
+###### Art. 13 Übrige Gebühren
+
+<sup>1</sup> Für Bescheinigungen ist eine Gebühr von 10 bis 100 Franken geschuldet, soweit keine spezielle Gebührenregelung existiert.
+
+<sup>2</sup> Für die Inspektion von Schifffahrts-, Segel- und Windsurfingschulen ist eine Gebühr von 330 Franken geschuldet.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-20.08.1984
-09.11.1993
-09.11.1993
-09.11.1993
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
 
-4
-
-Inkrafttreten
-01.01.1985
-01.01.1994
-01.01.1994
-01.01.1994
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-
-Element
-Erlass
-Art. 2
-Art. 3 Abs. 3
-Art. 4 Abs. 1, a)
-Ingress
-Art. 1
-Art. 2 Abs. 1
-Art. 3
-Art. 4 Abs. 1, c)
-Art. 4 Abs. 1, e)
-Art. 4 Abs. 1, f)
-Art. 4 Abs. 1, g)
-Art. 4 Abs. 1, h)
-Art. 4 Abs. 1, i)
-Art. 4 Abs. 1, k)
-Art. 4 Abs. 1, l)
-Art. 4 Abs. 1, m)
-Art. 4 Abs. 1, n)
-Art. 5
-
-Änderung
-Erstfassung
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-
-AGS Fundstelle
--
-
-877.120
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 22.11.2022 | 01.01.2023 | Erlass | Erstfassung | 2022-037 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-Art. 1
-Art. 2
-Art. 2 Abs. 1
-Art. 3
-Art. 3 Abs. 3
-Art. 4 Abs. 1, a)
-Art. 4 Abs. 1, c)
-Art. 4 Abs. 1, e)
-Art. 4 Abs. 1, f)
-Art. 4 Abs. 1, g)
-Art. 4 Abs. 1, h)
-Art. 4 Abs. 1, i)
-Art. 4 Abs. 1, k)
-Art. 4 Abs. 1, l)
-Art. 4 Abs. 1, m)
-Art. 4 Abs. 1, n)
-Art. 5
 
-Beschluss
-20.08.1984
-25.02.2003
-25.02.2003
-09.11.1993
-25.02.2003
-25.02.2003
-09.11.1993
-09.11.1993
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
-25.02.2003
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.11.2022 | 01.01.2023 | Erstfassung | 2022-037 |
 
-Inkrafttreten
-01.01.1985
-01.04.2003
-01.04.2003
-01.01.1994
-01.04.2003
-01.04.2003
-01.01.1994
-01.01.1994
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-01.04.2003
-
-Änderung
-Erstfassung
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-
-AGS Fundstelle
--
-
-5
+[^1]: BR 110.100
+[^2]: BR 877.100
+[^3]: BR 370.120
