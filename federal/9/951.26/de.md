@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Bundesgesetz vom 18. Dezember 2020 über Kredite mit Solidarbürgschaft infolge des Coronavirus (Covid-19-Solidarbürgschaftsgesetz, Covid-19-SBüG)"
 short: "Covid-19-SBüG"
 lang: "de"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20201219/de/xml/fedlex-data-admin-ch-eli-cc-2020-982-20201219-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Kredite mit Solidarbürgschaft infolge<br>des Coronavirus
 
 (Covid-19-Solidarbürgschaftsgesetz, Covid-19-SBüG)
 
-vom 18. Dezember 2020 (Stand am 19. Dezember 2020)
+vom 18. Dezember 2020 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -287,15 +287,15 @@ Die Mitglieder des obersten Verwaltungs- oder Leitungsorgans sowie alle mit der 
 
 <sup>3</sup> Die oder der Beauftragte berichtet der Bürgschaftsorganisation und der Kreditnehmerin oder dem Kreditnehmer über das Ergebnis der Überprüfung.
 
-###### Art. 24 Kapitalverlust und Überschuldung
+###### Art. 24[^20] Kapitalverlust und Überschuldung
 
-<sup>1</sup> Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz 1 OR[^20] und für die Berechnung einer Überschuldung nach Artikel 725 Absatz 2 OR werden Kredite, die gestützt auf Artikel 3 Covid-19-SBüV[^21] verbürgt wurden, nicht als Fremdkapital berücksichtigt.
+<sup>1</sup> Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725*a* Absatz 1 OR[^21] und für die Berechnung einer Überschuldung nach Artikel 725*b*Absatz 1 OR werden Kredite, die gestützt auf Artikel 3 Covid-19-SBüV[^22] verbürgt wurden, nicht als Fremdkapital berücksichtigt.
 
-<sup>2</sup> Absatz 1 gilt sinngemäss für alle Rechtsformen, die einer gesetzlichen Anzeigepflicht bei Kapitalverlust und bei Überschuldung nach Artikel 725 OR unterstehen.
+<sup>2</sup> Absatz 1 gilt sinngemäss für alle Rechtsformen, die einer gesetzlichen Anzeigepflicht bei Kapitalverlust und bei Überschuldung nach Artikel 725*a* und 725*b* OR unterstehen.
 
 ###### Art. 25 Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich mit falschen Angaben einen Kredit nach der Covid-19-SBüV[^22] erwirkt hat oder eine oder mehrere Vorgaben von Artikel 2 Absätze 2-4 verletzt, wird mit Busse bis zu 100 000 Franken bestraft. Vorbehalten bleibt das Vorliegen einer schwereren strafbaren Handlung nach dem Strafgesetzbuch[^23].
+<sup>1</sup> Wer vorsätzlich mit falschen Angaben einen Kredit nach der Covid-19-SBüV[^23] erwirkt hat oder eine oder mehrere Vorgaben von Artikel 2 Absätze 2-4 verletzt, wird mit Busse bis zu 100 000 Franken bestraft. Vorbehalten bleibt das Vorliegen einer schwereren strafbaren Handlung nach dem Strafgesetzbuch[^24].
 
 <sup>2</sup> Die Strafverfolgung für Übertretungen nach diesem Gesetz verjährt nach sieben Jahren. Diese Verjährungsfrist gilt auch für Widerhandlungen gegen die Covid-19-SBüV, sofern die Verfolgungsverjährung vor dem Inkrafttreten dieses Gesetzes noch nicht eingetreten ist.
 
@@ -313,7 +313,7 @@ Der Bundesrat sieht vor, dass Solidarbürgschaften auf Gesuch hin zugunsten von 
 
 - a. von den anhaltenden Folgen der Covid-19-Epidemie besonders betroffen sind;
 - b.
-  einen mittels Solidarbürgschaft gesicherten Bankkredit nach der Covid-19-SBüV[^24]:
+  einen mittels Solidarbürgschaft gesicherten Bankkredit nach der Covid-19-SBüV[^25]:
   - 1. nicht erhalten haben,
   - 2. nicht im vollen möglichen Umfang nach Artikel 7 Covid-19-SBüV bezogen haben, oder
   - 3. bereits vollständig zurückbezahlt haben;
@@ -342,11 +342,11 @@ Der Bundesrat regelt die Einzelheiten, insbesondere:
 
 <sup>5</sup>
 
-Er kann dabei vom OR[^25] und vom Postorganisationsgesetz vom 17. Dezember 2010[^26]2 abweichende Bestimmungen erlassen über:
+Er kann dabei vom OR[^26] und vom Postorganisationsgesetz vom 17. Dezember 2010[^27]2 abweichende Bestimmungen erlassen über:
 
 - a. die Gewährung von Bürgschaften (Art. 492 ff. OR);
 - b. die Aufgaben der Revisionsstelle (Art. 728*a*ff. OR);
-- c. den Kapitalverlust und die Überschuldung (Art. 725 und 725*a*OR);
+- c.[^28] den Kapitalverlust und die Überschuldung (Art. 725 ff OR);
 - d. die vereinfachte Übertragung von Kreditforderungen sowie deren Vorzugs- und Nebenrechte zum Zweck der Refinanzierung durch die SNB (Art. 164 ff. OR);
 - e. die Gewährung von mit Solidarbürgschaften besicherten Krediten durch die PostFinance AG an ihre vor dem 26. März 2020 bestehenden Kundinnen und Kunden sowie die Weiterführung solcher Kredite bis zur vollständigen Amortisation.
 
@@ -354,7 +354,7 @@ Er kann dabei vom OR[^25] und vom Postorganisationsgesetz vom 17. Dezember 2010[
 
 ###### Art. 27 Fortbestand der Bürgschaften und der Rahmenbedingungen
 
-<sup>1</sup> Das Ausserkrafttreten der Covid-19-SBüV[^27] und das Inkrafttreten dieses Gesetzes berühren weder die Gültigkeit der nach der Covid-19-SBüV gewährten Bürgschaften noch die Rahmenbedingungen für die Covid-19-Kredite bis 500 000 Franken gemäss Anhang 1 der Covid-19-SBüV.
+<sup>1</sup> Das Ausserkrafttreten der Covid-19-SBüV[^29] und das Inkrafttreten dieses Gesetzes berühren weder die Gültigkeit der nach der Covid-19-SBüV gewährten Bürgschaften noch die Rahmenbedingungen für die Covid-19-Kredite bis 500 000 Franken gemäss Anhang 1 der Covid-19-SBüV.
 
 <sup>2</sup> Werden nach Inkrafttreten dieses Gesetzes Mittel für bisher nach der Covid-19-SBüV unzulässige Neuinvestitionen verwendet, die nach diesem Gesetz jedoch zulässig sind, so stellt diese Verwendung keine Vertragsverletzung der Kreditnehmerin oder des Kreditnehmers dar.
 
@@ -362,11 +362,11 @@ Er kann dabei vom OR[^25] und vom Postorganisationsgesetz vom 17. Dezember 2010[
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^28]
+…[^30]
 
 ###### Art. 29 Koordination mit dem Datenschutzgesetz vom 25. September 2020
 
-Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020[^29] lauten der Gliederungstitel vor Artikel 49 und Artikel 49*a* des Nationalbankgesetzes vom 3. Oktober 2003[^30] (Art. 28 Ziff. 3) wie folgt:
+Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020[^31] lauten der Gliederungstitel vor Artikel 49 und Artikel 49*a* des Nationalbankgesetzes vom 3. Oktober 2003[^32] (Art. 28 Ziff. 3) wie folgt:
 
 Gliederungstitel vor Art. 49
 
@@ -378,21 +378,9 @@ Zur Erfüllung ihrer gesetzlichen Aufgaben kann die Nationalbank Personendaten, 
 
 ###### Art. 30 Koordination mit dem Obligationenrecht
 
-Mit Inkrafttreten der Änderung vom 19. Juni 2020[^31] des OR[^32] lauten die nachstehenden Bestimmungen des vorliegenden Gesetzes wie folgt:
+Mit Inkrafttreten der Änderung vom 19. Juni 2020[^33] des OR[^34] lauten die nachstehenden Bestimmungen des vorliegenden Gesetzes wie folgt:
 
-###### Art. 24 Kapitalverlust und Überschuldung
-
-<sup>1</sup> Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725*a* Absatz 1 OR[^33] und für die Berechnung einer Überschuldung nach Artikel 725*b*Absatz 1 OR werden Kredite, die gestützt auf Artikel 3 Covid-19-SBüV[^34] verbürgt wurden, nicht als Fremdkapital berücksichtigt.
-
-<sup>2</sup> Absatz 1 gilt sinngemäss für alle Rechtsformen, die einer gesetzlichen Anzeigepflicht bei Kapitalverlust und bei Überschuldung nach Artikel 725*a* und 725*b* OR unterstehen.
-
-###### Art. 26 Abs. 5 Bst. c
-
-<sup>5</sup>
-
-Er kann dabei vom OR[^35] und vom Postorganisationsgesetz vom 17. Dezember 2010[^36] abweichende Bestimmungen erlassen über:
-
-- c. den Kapitalverlust und die Überschuldung (Art. 725 ff OR);
+…[^35]
 
 ###### Art. 31 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -405,36 +393,35 @@ Er kann dabei vom OR[^35] und vom Postorganisationsgesetz vom 17. Dezember 2010[
 [^1]: SR 101
 [^2]: BBl 2020 8477
 [^3]: BBl 2020 8819
-[^4]: [AS 2020 1077 1207 1233 Art. 21 3799]
+[^4]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
 [^5]: SR 951.25
-[^6]: [AS 2020 1077 1207 1233 Art. 21 3799]
+[^6]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
 [^7]: SR 221.301
 [^8]: SR 220
-[^9]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^10]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^11]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^12]: [AS 2020 1077 1207 1233 Art. 21 3799]
+[^9]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^10]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^11]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^12]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
 [^13]: SR 281.1
-[^14]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^15]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^16]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^17]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^18]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^19]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^20]: SR 220
-[^21]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^22]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^23]: SR 311.0
-[^24]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^25]: SR 220
-[^26]: SR 783.1
-[^27]: [AS 2020 1077 1207 1233 Art. 21 3799]
-[^28]: Die Änderungen können unter AS 2020 5831 konsultiert werden.
-[^29]: SR 235.1; BBl 2020 7639
-[^30]: SR 951.11
-[^31]: AS 2020 4005
-[^32]: SR 220
-[^33]: SR 220
-[^34]: AS 2020 1077 1207 1233 3799
-[^35]: SR 220
-[^36]: SR 783.1
+[^14]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^15]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^16]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^17]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^18]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^19]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^20]: Fassung gemäss Art. 30 hiernach, in Kraft seit 1. Jan. 2023.
+[^21]: SR 220
+[^22]: AS 2020 1077 1207 1233 3799
+[^23]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^24]: SR 311.0
+[^25]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^26]: SR 220
+[^27]: SR 783.1
+[^28]: Fassung gemäss Art. 30 hiernach, in Kraft seit 1. Jan. 2023.
+[^29]: [AS 2020 1077, 1207, 1233 Art. 21, 3799]
+[^30]: Die Änderungen können unter AS 2020 5831 konsultiert werden.
+[^31]: SR 235.1; BBl 2020 7639
+[^32]: SR 951.11
+[^33]: AS 2020 4005
+[^34]: SR 220
+[^35]: Die Koordinationsbestimmung kann unter AS 2020 5831 konsultiert werden.

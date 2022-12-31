@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Legge federale del 18 dicembre 2020 concernente i crediti garantiti da una fideiussione solidale in seguito al coronavirus (Legge sulle fideiussioni solidali COVID-19, LFiS-COVID-19)"
 short: "LFiS-COVID-19"
 lang: "it"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20201219/it/xml/fedlex-data-admin-ch-eli-cc-2020-982-20201219-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente i crediti garantiti da una fideiussione <br>solida
 
 (Legge sulle fideiussioni solidali COVID-19, LFiS-COVID-19)
 
-del 18 dicembre 2020 (Stato 19 dicembre 2020)
+del 18 dicembre 2020 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -287,15 +287,15 @@ I membri dell’organo superiore di amministrazione o di direzione nonché tutte
 
 <sup>3</sup> Il revisore abilitato o l’ufficio di revisione comunica l’esito della sua verifica all’organizzazione che concede fideiussioni e al mutuatario.
 
-###### Art. 24 Perdita di capitale ed eccedenza di debiti
+###### Art. 24[^20] Perdita di capitale ed eccedenza di debiti
 
-<sup>1</sup> Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725 capoverso 1 CO[^20] e del calcolo dell’eccedenza di debiti secondo l’articolo 725 capoverso 2 CO, i crediti garantiti secondo l’articolo 3 OFis-COVID-19[^21] non sono considerati capitale di terzi.
+<sup>1</sup> Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725*a* capoverso 1 CO<sup>[^21]</sup> e del calcolo dell’eccedenza di debiti secondo l’articolo 725*b* capoverso 1 CO, i crediti garantiti secondo l’articolo 3 OFis-COVID-19<sup>[^22]</sup> non sono considerati capitale di terzi.
 
-<sup>2</sup> Il capoverso 1 si applica per analogia a tutte le forme giuridiche soggette per legge all’avviso obbligatorio in caso di perdita di capitale e di eccedenza di debiti secondo l’articolo 725 CO.
+<sup>2</sup> Il capoverso 1 si applica per analogia a tutte le forme giuridiche soggette per legge all’avviso obbligatorio in caso di perdita di capitale e di eccedenza di debiti secondo gli articoli 725*a* e 725*b* CO.
 
 ###### Art. 25 Disposizione penale
 
-<sup>1</sup> È punito con la multa fino a 100 000 franchi chiunque intenzionalmente ottenga un credito secondo l’OFis-COVID-19[^22] fornendo informazioni false oppure violi una o più disposizioni dell’articolo 2 capoverso 2–4. È fatta salva la sussistenza di un reato più grave secondo il Codice penale[^23].
+<sup>1</sup> È punito con la multa fino a 100 000 franchi chiunque intenzionalmente ottenga un credito secondo l’OFis-COVID-19[^23] fornendo informazioni false oppure violi una o più disposizioni dell’articolo 2 capoverso 2–4. È fatta salva la sussistenza di un reato più grave secondo il Codice penale[^24].
 
 <sup>2</sup> L’azione penale per le contravvenzioni secondo la presente legge si prescrive in sette anni. Questo termine di prescrizione si applica anche alle infrazioni all’OFis-COVID-19, a condizione che il termine di prescrizione dell’azione penale non sia ancora scaduto all’entrata in vigore della presente legge.
 
@@ -313,7 +313,7 @@ Il Consiglio federale prevede che le fideiussioni solidali possano essere conces
 
 - a. che sono particolarmente colpite dalle conseguenze persistenti dell’epidemia di COVID-19;
 - b.
-  che, con riguardo a un credito bancario garantito mediante fideiussione solidale secondo l’OFis-COVID-19[^24]:
+  che, con riguardo a un credito bancario garantito mediante fideiussione solidale secondo l’OFis-COVID-19[^25]:
   - 1. non hanno ricevuto tale credito,
   - 2. non hanno beneficiato integralmente dell’importo totale secondo l’articolo 7 OFis-COVID-19, o
   - 3. hanno già rimborsato integralmente il credito;
@@ -342,11 +342,11 @@ Il Consiglio federale disciplina i dettagli, in particolare:
 
 <sup>5</sup>
 
-A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<sup>[^25]</sup> e alla legge del 17 dicembre 2010<sup>[^26]</sup> sull’organizzazione della Posta con riguardo a:
+A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<sup>[^26]</sup> e alla legge del 17 dicembre 2010<sup>[^27]</sup> sull’organizzazione della Posta con riguardo a:
 
 - a. la concessione di fideiussioni (art. 492 segg. CO);
 - b. le attribuzioni dell’ufficio di revisione (art. 728*a* segg. CO);
-- c. la perdita di capitale e l’eccedenza di debiti (art. 725 e 725*a* CO);
+- c.[^28] la perdita di capitale e l’eccedenza di debiti (art. 725 segg. CO);
 - d. il trasferimento agevolato di crediti, nonché dei relativi privilegi e diritti accessori per il rifinanziamento da parte della BNS (art. 164 segg. CO);
 - e. la concessione di crediti garantiti da fideiussioni solidali da parte di PostFinance SA a chi era cliente prima del 26 marzo 2020, nonché il mantenimento in essere di tali crediti fino al loro ammortamento integrale.
 
@@ -354,7 +354,7 @@ A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<
 
 ###### Art. 27 Mantenimento delle fideiussioni e delle condizioni quadro
 
-<sup>1</sup> L’abrogazione dell’OFis-COVID-19[^27] e l’entrata in vigore della presente legge non pregiudicano né la validità delle fideiussioni concesse secondo l’OFis-<br>COVID-19 né le condizioni quadro per i crediti COVID-19 fino a 500 000 franchi secondo l’allegato 1 della medesima ordinanza.
+<sup>1</sup> L’abrogazione dell’OFis-COVID-19[^29] e l’entrata in vigore della presente legge non pregiudicano né la validità delle fideiussioni concesse secondo l’OFis-<br>COVID-19 né le condizioni quadro per i crediti COVID-19 fino a 500 000 franchi secondo l’allegato 1 della medesima ordinanza.
 
 <sup>2</sup> Se, dopo l’entrata in vigore della presente legge, i fondi sono impiegati per nuovi investimenti non consentiti secondo l’OFis-COVID-19 ma permessi dalla presente legge, ciò non costituisce una violazione del contratto da parte del mutuatario.
 
@@ -362,11 +362,11 @@ A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^28]
+...[^30]
 
 ###### Art. 29 Coordinamento con la legge federale del 25 settembre 2020 <br>sulla protezione dei dati
 
-All’entrata in vigore della legge federale del 25 settembre 2020<sup>[^29]</sup> sulla protezione dei dati, il titolo prima dell’articolo 49 e l’articolo 49*a* della legge del 3 ottobre 2003[^30] sulla Banca nazionale (art. 28 n. 3) avranno il tenore seguente:
+All’entrata in vigore della legge federale del 25 settembre 2020<sup>[^31]</sup> sulla protezione dei dati, il titolo prima dell’articolo 49 e l’articolo 49*a* della legge del 3 ottobre 2003[^32] sulla Banca nazionale (art. 28 n. 3) avranno il tenore seguente:
 
 Titolo prima dell’art. 49
 
@@ -378,21 +378,9 @@ Per adempiere i propri compiti legali, la Banca nazionale può trattare dati per
 
 ###### Art. 30 Coordinamento con il Codice delle obbligazioni
 
-All’entrata in vigore della modifica del 19 giugno 2020<sup>[^31]</sup> del Codice delle obbligazioni[^32], le disposizioni qui appresso della presente legge avranno il seguente tenore:
+All’entrata in vigore della modifica del 19 giugno 2020<sup>[^33]</sup> del Codice delle obbligazioni[^34], le disposizioni qui appresso della presente legge avranno il seguente tenore:
 
-###### Art. 24 Perdita di capitale ed eccedenza di debiti
-
-<sup>1</sup> Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725*a* capoverso 1 CO<sup>[^33]</sup> e del calcolo dell’eccedenza di debiti secondo l’articolo 725*b* capoverso 1 CO, i crediti garantiti secondo l’articolo 3 OFis-COVID-19<sup>[^34]</sup> non sono considerati capitale di terzi.
-
-<sup>2</sup> Il capoverso 1 si applica per analogia a tutte le forme giuridiche soggette per legge all’avviso obbligatorio in caso di perdita di capitale e di eccedenza di debiti secondo gli articoli 725*a* e 725*b* CO.
-
-Art. 26 cpv. 5 lett. c
-
-<sup>5</sup>
-
-A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<sup>[^35]</sup> e alla legge del 17 dicembre 2010<sup>[^36]</sup> sull’organizzazione della Posta con riguardo a:
-
-- c. la perdita di capitale e l’eccedenza di debiti (art. 725 segg. CO);
+...[^35]
 
 ###### Art. 31 Referendum, entrata in vigore e durata di validità
 
@@ -405,36 +393,35 @@ A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<
 [^1]: RS 101
 [^2]: FF 2020 7427
 [^3]: FF 2020 7713
-[^4]: [RU 2020 1077 1207 1233 art. 21 3799]
+[^4]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^5]: RS 951.25
-[^6]: [RU 2020 1077 1207 1233 art. 21 3799]
+[^6]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^7]: RS 221.301
 [^8]: RS 220
-[^9]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^10]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^11]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^12]: [RU 2020 1077 1207 1233 art. 21 3799]
+[^9]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^10]: [RU 2020 1077, 1207, 1233 art. 21, 3799]]
+[^11]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^12]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^13]: RS 281.1
-[^14]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^15]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^16]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^17]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^18]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^19]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^20]: RS 220
-[^21]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^22]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^23]: RS 311.0
-[^24]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^25]: RS 220
-[^26]: RS 783.1
-[^27]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^28]: Le mod. possono essere consultate alla RU 2020 5831.
-[^29]: RS 235.1; FF 2020 6695
-[^30]: RS 951.11
-[^31]: RU 2020 4005
-[^32]: RS 220
-[^33]: RS 220
-[^34]: [RU 2020 1077 1207 1233 art. 21 3799]
-[^35]: RS 220
-[^36]: RS 783.1
+[^14]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^15]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^16]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^17]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^18]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^19]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^20]: Testo giusta l’art. 30 qui avanti.
+[^21]: RS 220
+[^22]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^23]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^24]: RS 311.0
+[^25]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^26]: RS 220
+[^27]: RS 783.1
+[^28]: Testo giusta l’art. 30 qui avanti.
+[^29]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^30]: Le mod. possono essere consultate alla RU 2020 5831.
+[^31]: RS 235.1
+[^32]: RS 951.11
+[^33]: RU 2020 4005
+[^34]: RS 220
+[^35]: Le mod. possono essere consultate alla RU 2020 5831.
