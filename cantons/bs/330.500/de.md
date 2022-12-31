@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "330.500"
 title: "Beschluss des Regierungsrates betreffend die Spitalliste 2021 des Kantons Basel-Stadt (Akutsomatik, Rehabilitation und Psychiatrie)"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213473/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/240430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2920"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Spitalliste: RRB
 
 Beschluss des Regierungsrates betreffend die Spitalliste 2021 des Kantons
 Basel-Stadt (Akutsomatik, Rehabilitation und Psychiatrie)
-Vom 25. Mai 2021 (Stand 1. Januar 2022)
+Vom 25. Mai 2021 (Stand 1. Januar 2023)
 Gleichlautende Spitallisten 2021 für die Kantone Basel-Stadt und Basel-Landschaft in den Berei chen Akutsomatik, Psychiatrie und Rehabilitation
 1. Der Regierungsrat des Kantons Basel-Stadt erlässt, gestützt auf Art. 39 des Bundesgesetzes über
 die Krankenversicherung (KVG) vom 18. März 1994 1), § 7 des Gesundheitsgesetzes (GesG) vom
@@ -43,6 +43,120 @@ http://www.gesundheitsversorgung.bs.ch/spitaeler/spitalplanung/spitalliste.html
 
 1
 
+330.500
+
+Spitalliste: RRB
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+25.05.2021
+
+01.07.2021
+
+Erlass
+
+Erstfassung
+
+KB 29.05.2021
+
+18.01.2022
+
+01.01.2022
+
+Anhang 01
+
+Inhalt geändert
+
+KB 22.01.2022
+
+06.12.2022
+
+01.01.2023
+
+Anhang 01
+
+Inhalt geändert
+
+KB 10.12.2022
+
+30.05.2023
+
+01.01.2023
+
+Anhang 01
+
+Inhalt geändert
+
+KB 03.06.2023
+
+2
+
+330.500
+
+Spitalliste: RRB
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+25.05.2021
+
+01.07.2021
+
+Erstfassung
+
+KB 29.05.2021
+
+Anhang 01
+
+18.01.2022
+
+01.01.2022
+
+Inhalt geändert
+
+KB 22.01.2022
+
+Anhang 01
+
+06.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+KB 10.12.2022
+
+Anhang 01
+
+30.05.2023
+
+01.01.2023
+
+Inhalt geändert
+
+KB 03.06.2023
+
+3
+
 Spitalliste: RRB
 
 Anhang 1 330.500
@@ -50,8 +164,8 @@ Anhang 1 330.500
 Anhang 1
 
 Spitalliste des Kantons Basel-Stadt (Akutsomatik, Rehabilitation und
-Psychiatrie) per 1. Juli 2021
-Vom 25. Mai 2021 1)
+Psychiatrie) per 1. Juli 20211)
+Vom 25. Mai 2021
 
 Vorbemerkungen: Leistungsaufträge an die einzelnen Spitäler
 Die Vorbemerkungen sind Teil des Beschlusses des Regierungsrates über die gleichlautende Spitalliste
@@ -74,7 +188,7 @@ dessen Bedingungen und Auflagen ändern, neu festsetzen oder den Leistungsauftra
 
 1)
 
-In der Fassung vom 18. Januar 2022, in Kraft seit 1. Januar 2022 (KB 22.01.2022).
+Fassung vom 30. Mai 2023, in Kraft seit 1. Januar 2023 (KB 03.06.2023)
 
 2) Die Ziffern 17 - 35 erhöhen sich durch die Aufnahme eines neuen Leistungserbringers um Eins.
 3)
@@ -621,14 +735,14 @@ Rheumatologie
 
 mengengesteuert
 
-7. Palliativzentrum Hildegard
-Spital Stiftung
 8
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
+7. Palliativzentrum Hildegard
+Spital Stiftung
 4020 Basel
 Kürzel
 
@@ -686,14 +800,14 @@ Rehabilitation und Behandlung Querschnittgelähmter (Paraplegiologische Rehabili
 Frührehabilitation
 Spezialabteilung Vegetative State – Minimally Conscious State (Wachkoma)
 
-10. Schmerzklinik Basel
-4010 Basel
 9
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
+10. Schmerzklinik Basel
+4010 Basel
 Kürzel
 
 Leistungsgruppe
@@ -778,12 +892,7 @@ GAE1
 
 Gastroenterologie
 
-GAE1.1
-
-Spezialisierte Gastroenterologie
-
 mengengesteuert
-
 10
 
 Anhang 1 330.500
@@ -793,6 +902,10 @@ Spitalliste: RRB
 Kürzel
 
 Leistungsgruppe
+
+GAE1.1
+
+Spezialisierte Gastroenterologie
 
 Bemerkungen
 
@@ -860,6 +973,12 @@ RAD1
 Interventionelle Radiologie (bei Gefässen
 nur Diagnostik)
 
+RAD2
+
+Komplexe Interventionelle Radiologie
+
+GEFA
+
 Interventionen und Gefässchirurgie intraabdominale Gefässe
 
 Ohne Eingriffe an der
@@ -867,37 +986,26 @@ Aorta, ohne Gefässmissbildungen; inklusive die
 Anlage und Revision eines TIPSS (Transjugulärer intrahepatischer portosystemischer StentShunt) bei palliativer,
 onkologischer Indikation
 
-KAR1
-
-Kardiologie (inkl. Schrittmacher)
-
-mengengesteuert
-
-KAR1.1
-
-Interventionelle Kardiologie (Koronareingriffe)
-
-mengengesteuert
-
-GEFA
-
-Herz
-
 11
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
-Kürzel
+Herz
+KAR1
 
-Leistungsgruppe
+Kardiologie (inkl. Schrittmacher)
 
-KAR1.3
+KAR2
 
-Implantierbarer Cardioverter Defibrillator/Biventrikuläre Schrittmacher (CRT)
+Elektrophysiologie und CRT
 
-Bemerkungen
+KAR3
+
+Interventionelle Kardiologie (Koronareingriffe)
+
+mengengesteuert
 
 Nephrologie
 Nephrologie
@@ -985,24 +1093,17 @@ Maligne Neoplasien der Mamma
 ONK1
 
 Onkologie
-
-RAO1
-
-Radio-Onkologie
-
-Schwere Verletzungen
 12
 
 Anhang 1 330.500
 
 Spitalliste: RRB
 
-Kürzel
+RAO1
 
-Leistungsgruppe
+Radio-Onkologie
 
-Bemerkungen
-
+Schwere Verletzungen
 UNF1
 
 Unfallchirurgie (Polytrauma)
@@ -1087,9 +1188,6 @@ KIE1
 Kieferchirurgie
 
 Neurochirurgie
-NCH1
-
-Kraniale Neurochirurgie
 13
 
 Anhang 1 330.500
@@ -1101,6 +1199,10 @@ Kürzel
 Leistungsgruppe
 
 Bemerkungen
+
+NCH1
+
+Kraniale Neurochirurgie
 
 NCH1.1
 
@@ -1208,9 +1310,6 @@ AUG1.5
 Glaskörper/Netzhautprobleme
 
 Endokrinologie
-END1
-
-Endokrinologie
 14
 
 Anhang 1 330.500
@@ -1220,6 +1319,10 @@ Spitalliste: RRB
 Kürzel
 
 Leistungsgruppe
+
+END1
+
+Endokrinologie
 
 Bemerkungen
 
@@ -1312,10 +1415,6 @@ GEF3
 
 Gefässchirurgie Carotis
 
-ANG3
-
-Interventionen Carotis und extrakranielle
-Gefässe
 15
 
 Anhang 1 330.500
@@ -1326,10 +1425,19 @@ Kürzel
 
 Leistungsgruppe
 
+ANG3
+
+Interventionen Carotis und extrakranielle
+Gefässe
+
 RAD1
 
 Interventionelle Radiologie
 (bei Gefässen nur Diagnostik)
+
+RAD2
+
+Komplexe Interventionelle Radiologie
 
 Bemerkungen
 
@@ -1338,18 +1446,23 @@ KAR1
 
 Kardiologie (inkl. Schrittmacher)
 
-KAR1.1.1
+KAR2
 
-Interventionelle Kardiologie
-(Spezialeingriffe)
+Elektrophysiologie und CRT
 
-KAR1.2
+KAR3.1
 
-Elektrophysiologie (Ablationen)
+Interventionelle Kardiologie (strukturelle
+Eingriffe)
 
-KAR1.3
+Eingeschränkt auf die
+Vor- und Nachsorge,
+ohne Eingriffe
 
-Implantierbarer Cardioverter Defibrillator/Biventrikuläre Schrittmacher (CRT)
+KAR3.1.1
+
+Komplexe interventionelle Kardiologie
+(strukturelle Eingriffe)
 
 Eingeschränkt auf die
 Vor- und Nachsorge,
@@ -1404,19 +1517,6 @@ Pneumologie mit spez. Beatmungstherapie
 PNE1.2
 
 Abklärung zur oder Status nach Lungentransplantation
-
-PNE1.3
-
-Cystische Fibrose
-
-PNE2
-
-Polysomnographie
-
-Thoraxchirurgie
-THO1
-
-Thoraxchirurgie
 16
 
 Anhang 1 330.500
@@ -1427,6 +1527,21 @@ Kürzel
 
 Leistungsgruppe
 
+PNE1.3
+
+Cystische Fibrose
+
+PNE2
+
+Polysomnographie
+
+Bemerkungen
+
+Thoraxchirurgie
+THO1
+
+Thoraxchirurgie
+
 THO1.1
 
 Maligne Neoplasien des Atmungssystems
@@ -1435,8 +1550,6 @@ Maligne Neoplasien des Atmungssystems
 THO1.2
 
 Mediastinaleingriffe
-
-Bemerkungen
 
 Bewegungsapparat chirurgisch
 BEW1
@@ -1491,6 +1604,10 @@ BEW8.1
 
 Spezialisierte Wirbelsäulenchirurgie
 
+BEW8.1.1
+
+Komplexe Wirbelsäulenchirurgie
+
 BEW9
 
 Knochentumore
@@ -1520,20 +1637,6 @@ Gynäkologie
 GYNT
 
 Gynäkologische Tumoren
-
-GYN2
-
-Maligne Neoplasien der Mamma
-
-PLC1
-
-Eingriffe im Zusammenhang mit Transsexualität
-
-Neugeborene
-NEO1
-
-Grundversorgung Neugeborene
-(ab GA 34 0/7 SSW und GG 2000g)
 17
 
 Anhang 1 330.500
@@ -1543,6 +1646,22 @@ Spitalliste: RRB
 Kürzel
 
 Leistungsgruppe
+
+GYN2
+
+Maligne Neoplasien der Mamma
+
+PLC1
+
+Eingriffe im Zusammenhang mit Transsexualität
+
+Bemerkungen
+
+Neugeborene
+NEO1
+
+Grundversorgung Neugeborene
+(ab GA 34 0/7 SSW und GG 2000g)
 
 NEO1.1
 
@@ -1558,8 +1677,6 @@ NEO1.1.1.1
 
 Hochspezialisierte Neonatologie
 (GA < 28 0/7 SSW und GG < 1000g)
-
-Bemerkungen
 
 IVHSM
 
@@ -1623,6 +1740,15 @@ Allgemeine
 Kinderpsychiatrie
 
 Grundversorgung
+18
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
 
 Allgemeine
 Jugendpsychiatrie
@@ -1633,7 +1759,9 @@ Spezialangebote
 
 Schwere Essstörungen
 
-18
+Bemerkungen
+
+19
 
 Anhang 1 330.500
 
@@ -1711,7 +1839,7 @@ Persönlichkeitsstörungen
 Inkl. Multisystemische
 Therapie bei Störungen
 im Sozialverhalten und
-19
+20
 
 Anhang 1 330.500
 
@@ -1803,7 +1931,7 @@ Erweiterte Nasenchirurgie, Nebenhöhlen mit Duraeröffnung (interdisziplinäre S
 
 mengengesteuert
 
-20
+21
 
 Anhang 1 330.500
 
@@ -1897,7 +2025,7 @@ IVHSM
 Provisorischer Leistungsauftrag bis zum Entscheid
 des IVHSM-Beschlussorgans
 
-21
+22
 
 Anhang 1 330.500
 
@@ -2014,7 +2142,7 @@ VIS1.1
 Grosse Pankreaseingriffe (IVHSM)
 
 IVHSM
-22
+23
 
 Anhang 1 330.500
 
@@ -2113,11 +2241,12 @@ RAD1
 Interventionelle Radiologie
 (bei Gefässen nur Diagnostik)
 
-Herz
-HER1
+RAD2
 
-Einfache Herzchirurgie
-23
+Komplexe Interventionelle Radiologie
+
+Herz
+24
 
 Anhang 1 330.500
 
@@ -2127,7 +2256,9 @@ Kürzel
 
 Leistungsgruppe
 
-Bemerkungen
+HER1
+
+Einfache Herzchirurgie
 
 HER1.1
 
@@ -2156,28 +2287,26 @@ KAR1
 
 Kardiologie (inkl. Schrittmacher)
 
+KAR2
+
+Elektrophysiologie und CRT
+
+KAR3
+
+Interventionelle Kardiologie (Koronareingriffe)
+
+KAR3.1
+
+Interventionelle Kardiologie (strukturelle Eingriffe)
+
+KAR3.1.1
+
+Komplexe interventionelle Kardiologie
+(strukturelle Eingriffe)
+
+Bemerkungen
+
 mengengesteuert
-
-KAR1.1
-
-Interventionelle Kardiologie
-(Koronareingriffe)
-
-mengengesteuert
-
-KAR1.1.1
-
-Interventionelle Kardiologie
-(Spezialeingriffe)
-
-KAR1.2
-
-Elektrophysiologie (Ablationen)
-
-KAR1.3
-
-Implantierbarer Cardioverter Defibrillator / Biventrikuläre Schrittmacher
-(CRT)
 
 Nephrologie
 NEP1
@@ -2223,7 +2352,7 @@ Perkutane Nephrostomie mit Desintegration von Steinmaterial
 
 mengengesteuert
 
-24
+25
 
 Anhang 1 330.500
 
@@ -2304,7 +2433,7 @@ von ≥ 3
 
 Bewegungsapparat chirurgisch
 
-25
+26
 
 Anhang 1 330.500
 
@@ -2376,7 +2505,7 @@ Patientinnen und Patienten
 mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
-26
+27
 
 Anhang 1 330.500
 
@@ -2429,6 +2558,10 @@ BEW8.1
 
 Spezialisierte Wirbelsäulenchirurgie
 
+BEW8.1.1
+
+Komplexe Wirbelsäulenchirurgie
+
 BEW9
 
 Knochentumore
@@ -2464,12 +2597,7 @@ Gynäkologische Tumoren
 GYN2
 
 Maligne Neoplasien der Mamma
-
-PLC1
-
-Eingriffe im Zusammenhang mit
-Transsexualität
-27
+28
 
 Anhang 1 330.500
 
@@ -2478,6 +2606,11 @@ Spitalliste: RRB
 Kürzel
 
 Leistungsgruppe
+
+PLC1
+
+Eingriffe im Zusammenhang mit
+Transsexualität
 
 Bemerkungen
 
@@ -2564,15 +2697,7 @@ Strabologie
 AUG1.2
 
 Orbita, Lider, Tränenwege
-
-AUG1.3
-
-Spezialisierte Vordersegmentchirurgie
-
-AUG1.4
-
-Katarakt
-28
+29
 
 Anhang 1 330.500
 
@@ -2581,6 +2706,14 @@ Spitalliste: RRB
 Kürzel
 
 Leistungsgruppe
+
+AUG1.3
+
+Spezialisierte Vordersegmentchirurgie
+
+AUG1.4
+
+Katarakt
 
 AUG1.5
 
@@ -2667,7 +2800,7 @@ Bemerkungen
 
 Internistisch-onkologische Rehabilitation
 
-29
+30
 
 Anhang 1 330.500
 
@@ -2744,7 +2877,7 @@ Verhaltenssüchte
 
 Bemerkungen
 
-30
+31
 
 Anhang 1 330.500
 
@@ -2832,7 +2965,7 @@ BEW5
 Arthroskopie des Knies
 
 mengengesteuert
-31
+32
 
 Anhang 1 330.500
 
@@ -2946,7 +3079,7 @@ Erweiterte Nasenchirurgie mit Nebenhöhlen
 
 mengengesteuert
 
-32
+33
 
 Anhang 1 330.500
 
@@ -3064,7 +3197,7 @@ VIS1.4
 
 Bariatrische Chirurgie
 
-33
+34
 
 Anhang 1 330.500
 
@@ -3136,30 +3269,32 @@ RAD1
 Interventionelle Radiologie
 (bei Gefässen nur Diagnostik)
 
+RAD2
+
+Komplexe Interventionelle Radiologie
+
 Herz
 KAR1
 
 Kardiologie (inkl. Schrittmacher)
 
-mengengesteuert
+KAR2
 
-KAR1.1
+Elektrophysiologie und CRT
+
+KAR3
 
 Interventionelle Kardiologie (Koronareingriffe)
 
+KAR3.1
+
+Interventionelle Kardiologie (Strukturelle Eingriffe)
+
 mengengesteuert
 
-KAR1.3
-
-Implantierbarer Cardioverter Defibrillator/Biventrikuläre Schrittmacher
-(CRT)
-
 Nephrologie
-NEP1
 
-Nephrologie (akute Nierenversagen wie
-auch chronisch terminales Nierenversagen)
-34
+35
 
 Anhang 1 330.500
 
@@ -3169,14 +3304,18 @@ Kürzel
 
 Leistungsgruppe
 
+NEP1
+
+Nephrologie (akute Nierenversagen wie
+auch chronisch terminales Nierenversagen)
+
 Bemerkungen
 
+Urologie
 URO1
 
 Urologie ohne Schwerpunktstitel
 'Operative Urologie'
-
-mengengesteuert
 
 URO1.1
 
@@ -3204,7 +3343,7 @@ URO1.1.8
 
 Perkutane Nephrostomie mit Desintegration von Steinmaterial
 
-Urologie
+mengengesteuert
 
 Befristet bis 31.12.22
 
@@ -3248,14 +3387,11 @@ BEW1
 
 Chirurgie Bewegungsapparat
 
-Befristet und mengengesteuert bis 31.12.22
-Ab 1.1.23 Einschränkung
+Befristet und mengengesteuert bis 31.12.23
+Ab 1.1.24 Einschränkung
 auf Traumatologie und/oder Infektorthopädie
 und/oder Tumororthopädie
-und/oder Patientinnen und
-Patienten mit einer ASA
-
-35
+36
 
 Anhang 1 330.500
 
@@ -3266,14 +3402,16 @@ Kürzel
 Leistungsgruppe
 
 Bemerkungen
+und/oder Patientinnen und
+Patienten mit einer ASA
 (American Society of Anesthesiologists)-Risikoklassifikation von ≥ 3
 
 BEW2
 
 Orthopädie
 
-Befristet und mengengesteuert bis 31.12.22
-Ab 1.1.23 Einschränkung
+Befristet und mengengesteuert bis 31.12.23
+Ab 1.1.24 Einschränkung
 auf Traumatologie und/oder Infektorthopädie
 und/oder Tumororthopädie
 und/oder Patientinnen und
@@ -3318,9 +3456,7 @@ BEW6
 Rekonstruktion obere Extremität
 
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
-Tumororthopädie und/oder
-Patientinnen und Patienten
-36
+37
 
 Anhang 1 330.500
 
@@ -3331,6 +3467,8 @@ Kürzel
 Leistungsgruppe
 
 Bemerkungen
+Tumororthopädie und/oder
+Patientinnen und Patienten
 mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
@@ -3339,8 +3477,8 @@ BEW7
 
 Rekonstruktion untere Extremität
 
-Befristet und mengengesteuert bis 31.12.22
-Ab 1.1.23 Einschränkung
+Befristet und mengengesteuert bis 31.12.23
+Ab 1.1.24 Einschränkung
 auf Traumatologie und/oder Infektorthopädie
 und/oder Tumororthopädie
 und/oder Patientinnen und
@@ -3380,13 +3518,7 @@ mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
 
-BEW7.2.1
-
-Wechseloperationen Knieprothese
-
-Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
-Tumororthopädie und/oder
-37
+38
 
 Anhang 1 330.500
 
@@ -3397,6 +3529,13 @@ Kürzel
 Leistungsgruppe
 
 Bemerkungen
+
+BEW7.2.1
+
+Wechseloperationen Knieprothese
+
+Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
+Tumororthopädie und/oder
 Patientinnen und Patienten
 mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation
@@ -3462,6 +3601,16 @@ Grundversorgung Neugeborene
 (ab GA 34 0/7 SSW und GG 2000g)
 
 (Radio-) Onkologie
+39
+
+Anhang 1 330.500
+
+Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
 ONK1
 
 Onkologie
@@ -3473,24 +3622,16 @@ Radio-Onkologie
 NUK1
 
 Nuklearmedizin
-38
-
-Anhang 1 330.500
-
-Spitalliste: RRB
-
-Kürzel
-
-Leistungsgruppe
 
 Bemerkungen
+
+Schwere Verletzungen
+UNF1
 
 Unfallchirurgie (Polytrauma)
 
 IVHSM
 
-Schwere Verletzungen
-UNF1
 Querschnittsbereiche
 KINB
 
@@ -3504,7 +3645,7 @@ PAL
 
 Palliative Care Kompetenzzentrum
 
-39
+40
 
 Anhang 1 330.500
 
@@ -3612,7 +3753,7 @@ HAE3
 Myeloproliferative Erkrankungen und
 Myelodysplastische Syndrome
 
-40
+41
 
 Anhang 1 330.500
 
@@ -3634,6 +3775,10 @@ RAD1
 
 Interventionelle Radiologie
 (bei Gefässen nur Diagnostik)
+
+RAD2
+
+Komplexe Interventionelle Radiologie
 
 Herz
 KAR1
@@ -3731,6 +3876,10 @@ BEW8.1
 
 Spezialisierte Wirbelsäulenchirurgie
 
+BEW8.1.1
+
+Komplexe Wirbelsäulenchirurgie
+
 Bewegungsapparat chirurgisch
 
 mengengesteuert
@@ -3740,17 +3889,22 @@ RHE1
 
 Rheumatologie
 
-RHE2
-
-Interdisziplinäre Rheumatologie
-
 mengengesteuert
-
-41
+42
 
 Anhang 1 330.500
 
 Spitalliste: RRB
+
+Kürzel
+
+Leistungsgruppe
+
+RHE2
+
+Interdisziplinäre Rheumatologie
+
+Bemerkungen
 
 (Radio-) Onkologie
 Kürzel
@@ -3822,15 +3976,15 @@ Indolente Lymphome und chronische
 Leukämien
 
 Pneumologie
-PNE1
-
-Pneumologie
-
-42
+43
 
 Anhang 1 330.500
 
 Spitalliste: RRB
+
+PNE1
+
+Pneumologie
 
 (Radio-) Onkologie
 Kürzel
@@ -3928,7 +4082,7 @@ Erstprothese Knie
 
 mengengesteuert
 
-43
+44
 
 Anhang 1 330.500
 
@@ -4002,7 +4156,7 @@ Spezialangebote
 Behandlung psychiatrischer Störungen
 bei kognitiver oder körperlicher Behinderung
 
-44
+45
 
 Anhang 1 330.500
 
@@ -4077,7 +4231,7 @@ Epileptologie: Komplex-Behandlung
 
 Bemerkungen
 
-45
+46
 
 Anhang 1 330.500
 
@@ -4153,7 +4307,7 @@ Hals-Nasen-Ohren
 Bewegungsapparat chirurgisch
 BEW1
 
-46
+47
 
 Anhang 1 330.500
 
@@ -4219,7733 +4373,17 @@ Wechseloperationen Knieprothese
 
 mengengesteuert
 
-47
-
-Anhang 1a 330.500
-
-Spitalliste: RRB
-
-Anhang 1a
-Gleichlautende Spitallisten Akutsomatik der Kantone Basel-Stadt und Basel-Landschaft per 1. Juli 2021
-
-Hospiz im Park
-
-Geburtshaus Matthea
-
-Geburtshaus ambra
-
-Geburtshaus Tagmond
-
-Klinik Lengg
-
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
 48
-49
 
-Palliativzentrum Hildegard
+Spitalliste Basel-Stadt: RRB
 
-33
+Anhang 1a – 1c
 
-UKBB
+Anhang 1a - 1c zum Regierungsratsbeschluss betreffend die Spitalliste des
+Kantons Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie)
+Anhang 1a-1c zur Spitalliste des Kantons Basel-Stadt per 1. Januar 2023 wird hier nicht publiziert.
+Der detaillierte Leistungskatalog mit allen Behandlungscodes kann beim Gesundheitsdepartement,
+Bereich Gesundheitsversorgung oder unter
+(https://www.gesundheitsversorgung.bs.ch/spitaeler/spitalplanung/spitalliste.html)
 
-31
-32
-
-soH Spital Dornach
-
-30
-
-Klinik Arlesheim
-
-29
-
-Vista Klinik
-
-28
-
-Ergolz Klinik
-
-27
-
-Rennbahn Klinik
-
-25
-26
-
-Hirslanden Klinik Birshof
-
-24
-
-KSBL Bruderholz
-
-21
-22
-23
-
-KSBL Liestal
-
-20
-
-Adullam Riehen
-
-19
-
-Adullam, Standort Basel
-
-14
-15
-16
-17
-18
-
-Felix Platter Spital
-
-13
-
-Schmerzklinik
-
-12
-
-Bethesda Spital
-
-11
-
-Merian Iselin Klinik
-
-10
-
-Basispaket Chirurgie und Innere Medizin
-Basispaket für elektive Leistungserbringer
-Dermatologie (inkl. Geschlechtskrankheiten)
-Dermatologische Onkologie
-Schwere Hauterkrankungen
-Wundpatienten
-Hals-Nasen-Ohren (HNO-Chirurgie)
-Hals- und Gesichtschirurgie
-Komplexe Halseingriffe (Interdisziplinäre
-HNO1.1.1
-Tumorchirurgie)
-HNO1.2
-Erweiterte Nasenchirurgie mit Nebenhöhlen
-Erweiterte Nasenchirurgie Nebenhöhlen mit
-HNO1.2.1 Duraeröffnung (interdisziplinäre
-Schädelbasischirurgie)
-Mittelohrchirurgie (Tympanoplastik Mastoidchirurgie
-HNO1.3
-Osikuloplastik inkl. Stapesoperationen)
-Erweiterte Ohrchirurgie mit Innenohr und/oder
-HNO1.3.1
-Duraeröffnung
-HNO1.3.2 Cochlea Implantate (IVHSM)
-HNO2
-Schild- und Nebenschilddrüsenchirurgie
-KIE1
-Kieferchirurgie
-NCH1
-Kraniale Neurochirurgie
-NCH1.1
-Spezialisierte Neurochirurgie
-Behandlungen von vaskulären Erkrankungen des
-NCH1.1.1
-ZNS (IVHSM)
-Behandlungen von komplexen vaskulären
-NCH1.1.1.1
-Anomalien ZNS (IVHSM)
-NCH1.1.2 Stereotaktische funktionelle Neurochirurgie (IVHSM)
-NCH1.1.3 Epilepsiechirurgie (IVHSM)
-NCH2
-Spinale Neurochirurgie
-Primäre und sekundäre intramedulläre
-NCH2.1
-Raumforderungen (IVHSM)
-NCH3
-Periphere Neurochirurgie
-NEU1
-Neurologie
-Sekundäre Bösartige Neubildung des
-NEU2
-Nervensystems
-Primäre Neubildung des Zentralnervensystems
-NEU2.1
-(ohne Palliativpatienten)
-NEU3
-Zerebrovaskuläre Störungen
-Zerebrovaskuläre Störungen im Stroke Center
-NEU3.1
-(IVHSM)
-NEU4
-Epileptologie: Komplex-Diagnostik
-NEU4.1
-Epileptologie: Komplex-Behandlung
-Epileptologie: Prächirurgische Epilepsiediagnostik
-NEU4.2
-(IVHSM)
-AUG1
-Ophthalmologie
-AUG1.1
-Strabologie
-AUG1.2
-Orbita, Lider, Tränenwege
-AUG1.3
-Spezialisierte Vordersegmentchirurgie
-AUG1.4
-Katarakt
-AUG1.5
-Glaskörper/Netzhautprobleme)
-END1
-Endokrinologie
-GAE1
-Gastroenterologie
-GAE1.1
-Spezialisierte Gastroenterologie
-VIS1
-Viszeralchirurgie
-VIS1.1
-Grosse Pankreaseingriffe (IVHSM)
-VIS1.2
-Grosse Lebereingriffe (IVHSM)
-VIS1.3
-Oesophaguschirurgie (IVHSM)
-VIS1.4
-Bariatrische Chirurgie
-VIS1.4.1
-Spezialisierte Bariatrische Chirurgie (IVHSM)
-VIS1.5
-Tiefe Rektumeingriffe (IVHSM)
-
-St. Claraspital
-
-9
-
-BP
-BPE
-DER1
-DER1.1
-DER1.2
-DER2
-HNO1
-HNO1.1
-
-MSt.
-
-USB Augenspital
-
-1
-2
-3
-4
-5
-6
-7
-8
-
-Bezeichnung
-
-USB Gellertstrasse
-
-Nr. SPLG
-
-USB Hauptcampus
-
-Leistungauftrag uneingeschränkt
-LA mit Bemerkung/Einschränkung und/oder Befristung
-IVHSM
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-0
-
-0
-
-1
-
-1
-
-1
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-10
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-IVHSM
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-IVHSM
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-IVHSM
-IVHSM
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-3
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-IVHSM
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-10
-10
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-IVHSM
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-MFZ/
-IVHSM
-
-MSt.
-MSt.
-10
-
-MSt.
-MSt.
-
-MSt.
-
-IVHSM
-10
-
-IVHSM
-
-MSt.
-
-IVHSM
-IVHSM
-IVHSM
-IVHSM
-IVHSM
-
-1
-
-Anhang 1a 330.500
-
-82 URO1.1.8
-83 PNE1
-84 PNE1.1
-85 PNE1.2
-86 PNE1.3
-87 PNE2
-88 THO1
-89 THO1.1
-90 THO1.2
-91 TPL1
-92 TPL2
-93 TPL3
-94 TPL4
-95 TPL5
-96 TPL6
-97 TPL7
-98 BEW1
-99 BEW2
-100 BEW3
-101 BEW4
-102 BEW5
-103 BEW6
-104 BEW7
-105 BEW7.1
-106 BEW7.1.1
-107 BEW7.2
-108 BEW7.2.1
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-20
-
-1
-
-0
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-10
-10
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-1
-
-3
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-1
-
-3
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-10
-10
-
-1
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-10
-
-1
-
-0
-
-0
-
-1
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-3
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-MFZ/
-IVHSM
-10
-
-10
-IVHSM
-10
-
-100
-10
-
-MSt.
-MSt.
-10
-
-MSt.
-
-30
-
-Pankreastransplantation (IVHSM)
-Nierentransplantation (IVHSM)
-
-Chirurgie Bewegungsapparat
-Orthopädie
-Handchirurgie
-Arthroskopie der Schulter und des Ellbogens
-Arthroskopie des Knies
-Rekonstruktion obere Extremität
-Rekonstruktion untere Extremität
-Erstprothese Hüfte
-Wechseloperation Hüftprothesen
-Erstprothese Knie
-Wechseloperation Knieprothesen
-
-Klinik Lengg
-
-81 URO1.1.7
-
-Geburtshaus Tagmond
-
-80 URO1.1.4
-
-Geburtshaus ambra
-
-79 URO1.1.3
-
-Geburtshaus Matthea
-
-URO1
-URO1.1
-URO1.1.1
-URO1.1.2
-
-Hospiz im Park
-
-75
-76
-77
-78
-
-Palliativzentrum Hildegard
-
-74 NEP1
-
-UKBB
-
-73 KAR1.3
-
-soH Spital Dornach
-
-HER1.1.4
-HER1.1.5
-KAR1
-KAR1.1
-KAR1.1.1
-KAR1.2
-
-Klinik Arlesheim
-
-67
-68
-69
-70
-71
-72
-
-Vista Klinik
-
-66 HER1.1.3
-
-Ergolz Klinik
-
-64 HER1.1.1
-65 HER1.1.2
-
-Rennbahn Klinik
-
-63 HER1.1
-
-Hirslanden Klinik Birshof
-
-62 HER1
-
-KSBL Bruderholz
-
-61 RAD1
-
-KSBL Liestal
-
-59 GEF3
-60 ANG3
-
-Adullam Riehen
-
-58 GEFA
-
-Adullam, Standort Basel
-
-HAE4
-HAE5
-GEF1
-ANG1
-
-Felix Platter Spital
-
-54
-55
-56
-57
-
-Schmerzklinik
-
-53 HAE3
-
-Bethesda Spital
-
-52 HAE2
-
-Merian Iselin Klinik
-
-Aggressive Lymphome und akute Leukämien
-Hoch-aggressive Lymphome und akute Leukämien
-mit kurativer Chemotherapie
-Indolente Lymphome und chronische Leukämien
-Myeloproliferative Erkrankungen und
-Myelodysplastische Syndrome
-Autologe Blutstammzelltransplantation
-Allogene Blutstammzelltransplantation (IVHSM)
-Gefässchirurgie periphere Gefässe (arteriell)
-Interventionen periphere Gefässe (arteriell)
-Interventionen und Gefässchirurgie intraabdominale
-Gefässe
-Gefässchirurgie Carotis
-Interventionen Carotis und extrakranielle Gefässe
-Interventionelle Radiologie (bei Gefässen nur
-Diagnostik)
-Einfache Herzchirurgie
-Herzchirurgie und Gefässeingriffe mit
-Herzlungen-maschine (ohne Koronarchirurgie)
-Koronarchirurgie (CABG)
-Komplexe kongenitale Herzchirurgie
-Chirurgie und Interventionen an der thorakalen
-Aorta
-Offene Eingriffe an der Aortenklappe
-Offene Eingriffe an der Mitralklappe
-Kardiologie (inkl. Schrittmacher)
-Interventionelle Kardiologie (Koronareingriffe)
-Interventionelle Kardiologie (Spezialeingriffe)
-Elektrophysiologie (Ablationen)
-Implantierbarer Cardioverter Defibrillator /
-Biventrikuläre Schrittmacher (CRT)
-Nephrologie (akute Nierenversagen wie auch
-chronisch terminales Nierenversagen)
-Urologie ohne Schwerpunktstitel Operative Urologie
-Urologie mit Schwerpunktstitel Operative Urologie
-Radikale Prostatektomie
-Radikale Zystektomie
-Komplexe Chirurgie der Niere (Tumornephrektomie
-und Nierenteilsektion)
-Isolierte Adrenalektomie
-Implantation eines künstlichen
-Harnblasensphinkters
-Perkutane Nephrostomie mit Desintegration von
-Steinmaterial
-Pneumologie
-Pneumologie mit spez. Beatmungstherapie
-Abklärung zur oder Status nach
-Lungentransplantation
-Cystische Fibrose
-Polysomnographie
-Thoraxchirurgie
-Maligne Neoplasien des Atmungssystems (kurative
-Resektion durch Lobektomie / Pneumonektomie)
-Mediastinaleingriffe
-
-51 HAE1.1
-
-St. Claraspital
-
-50 HAE1
-
-MSt.
-
-USB Augenspital
-
-Bezeichnung
-
-USB Gellertstrasse
-
-Nr. SPLG
-
-USB Hauptcampus
-
-Spitalliste: RRB
-
-IVHSM
-IVHSM
-
-MSt.
-MSt.
-MSt.
-MSt.
-MSt.
-MSt.
-MSt. 50
-MSt. 50
-
-2
-
-Anhang 1a 330.500
-
-St. Claraspital
-
-Merian Iselin Klinik
-
-Bethesda Spital
-
-Schmerzklinik
-
-Felix Platter Spital
-
-Adullam, Standort Basel
-
-Adullam Riehen
-
-KSBL Liestal
-
-KSBL Bruderholz
-
-Hirslanden Klinik Birshof
-
-Rennbahn Klinik
-
-Ergolz Klinik
-
-Vista Klinik
-
-Klinik Arlesheim
-
-soH Spital Dornach
-
-UKBB
-
-Palliativzentrum Hildegard
-
-Hospiz im Park
-
-Geburtshaus Matthea
-
-Geburtshaus ambra
-
-Geburtshaus Tagmond
-
-Klinik Lengg
-
-Wirbelsäulenchirurgie
-Spezialisierte Wirbelsäulenchirurgie
-Knochentumore
-Plexuschirurgie
-Replantationen
-Rheumatologie
-Interdisziplinäre Rheumatologie
-Gynäkologie
-Gynäkologische Tumore
-Maligne Neoplasien der Mamma
-Eingriffe im Zusammenhang mit Transsexualität
-Geburtshäuser (ab 37. SSW)
-Grundversorgung Geburtshilfe (ab 34. SSW und >=
-121 GEB1
-2000g)
-122 GEB1.1
-Geburtshilfe (ab 32. SSW und >= 1250g)
-Gynäkologie und Geburtshilfe inkl. Schwerpunkte 123 GEB1.1.1
-Geburtshilfe und feto-maternale Medizin
-Grundversorgung Neugeborene Geburtshaus (ab GA 37
-124 NEOG
-0/7 SSW und GG 2000g)
-Grundversorgung Neugeborene (ab GA 34 0/7 SSW
-125 NEO1
-und GG 2000g)
-126 NEO1.1
-Neonatologie (ab GA 32 0/7 SSW und GG 1250g)
-Spezialisierte Neonatologie (ab GA 28 0/7 SSW und
-127 NEO1.1.1
-GG 1000g)
-Hochspezialisierte Neonatologie (GA < 28 0/7 SSW
-128 NEO1.1.1.1
-und GG < 1000g)
-129 ONK1
-Onkologie
-130 RAO1
-Radio-Onkologie
-131 NUK1
-Nuklearmedizin
-132 UNF1
-Unfallchirurgie/-medizin
-133 UNF1.1
-Spezialisierte Unfallchirurgie (Schädel-Hirn-Trauma)
-134 UNF2
-Ausgedehnte Verbrennungen (IVHSM)
-135 KINM
-Kindermedizin
-136 KINC
-Kinderchirurgie
-137 KINB
-Basis-Kinderchirurgie
-138 GER
-Akutgeriatrie Kompetenzzentrum
-139 PAL
-Palliative Care Kompetenzzentrum
-140 AVA
-Akutsomatische Versorgung Abhängigkeitskranker
-
-MSt.
-
-USB Augenspital
-
-109 BEW8
-110 BEW8.1
-111 BEW9
-112 BEW10
-113 BEW11
-114 RHE1
-115 RHE2
-116 GYN1
-117 GYNT
-118 GYN2
-119 PLC1
-120 GEBH
-
-Bezeichnung
-
-USB Gellertstrasse
-
-Nr. SPLG
-
-USB Hauptcampus
-
-Spitalliste: RRB
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-3
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-3
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-2
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-3
-
-3
-
-3
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-1
-
-0
-
-1
-
-1
-
-1
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-0
-
-MFZ/
-IVHSM
-10
-10
-10
-
-MSt.
-
-20
-100
-
-IVHSM
-
-IVHSM
-IVHSM
-IVHSM
-
-3
-
-Spitalliste: RRB
-
-Anhang 1b 330.500
-
-Anhang 1b 1)
-
-1)
-
-In der Fassung vom 18. Januar 2022, in Kraft seit 1. Januar 2022 (KB 22.01.2022)
-
-1
-
-Spitalliste: RRB
-
-Anhang 1c 330.500
-
-Anhang 1c 1)
-
-1)
-
-In der Fassung vom 18. Januar 2022, in Kraft seit 1. Januar 2022 (KB 22.01.2022)
-
-1
+eingesehen werden. Er ist nicht integrierter Bestandteil der Spitalliste.
