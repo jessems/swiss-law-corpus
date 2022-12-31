@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convenzione internazionale del 1978 sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi, del 7 luglio 1978 (con allegato)"
 lang: "it"
-version: "2020-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20200818/it/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20200818-it-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20230101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificata dalla Svizzera con strumento depositato il 15 dicembre 1987
 
 Entrata in vigore per la Svizzera il 15 marzo 1988
 
-(Stato 18 agosto 2020)
+(Stato 1° gennaio 2023)
 
 I Contraenti di questa Convenzione,
 
@@ -37,7 +37,7 @@ hanno convenuto quanto segue:
 
 ###### Art. I Obbligazioni generali ai sensi della Convenzione
 
-<sup>1.</sup> I Contraenti si impegnano a mettere in atto le disposizioni della Convenzione e del relativo Allegato[^2] che costituirà parte integrante della Convenzione. Ogni riferimento alla Convenzione costituisce allo stesso tempo un riferimento all’Allegato.
+<sup>1.</sup> I Contraenti si impegnano a mettere in atto le disposizioni della Convenzione e del relativo Allegato che costituirà parte integrante della Convenzione. Ogni riferimento alla Convenzione costituisce allo stesso tempo un riferimento all’Allegato.
 
 <sup>2.</sup> I Contraenti si impegnano a promulgare tutte le leggi, i decreti, le ordinanze e le regolamentazioni e ad intraprendere tutti gli altri passi che possano essere necessari per dare pieno e completo vigore alla Convenzione in modo da assicurare che, dal punto di vista della sicurezza della vita e della proprietà in mare e della protezione dell’ambiente marino, i marittimi imbarcati siano qualificati e siano idonei per i loro compiti.
 
@@ -49,7 +49,7 @@ Ai fini della Convenzione, salvo altrimenti espressamente stabilito:
 - b) per «Amministrazione» si intende il Governo del Contraente di cui la nave è autorizzata a battere bandiera;
 - c) per «Certificato» si intende un documento valido, qualunque sia il nome con cui è conosciuto, emesso da o con l’autorizzazione dell’Amministrazione o riconosciuto dall’Amministrazione che autorizza il possessore a prestare servizio come indicato in questo documento o come autorizzato dai regolamenti nazionali;
 - d) per «Abilitato» si intende chi detiene un certificato regolarmente rilasciato;
-- e) per «Organizzazione» si intende l’Inter‑Governmental Maritime Consultative Organization[^3] (IMCO);
+- e) per «Organizzazione» si intende l’Inter‑Governmental Maritime Consultative Organization[^2] (IMCO);
 - f) per «Segretario Generale» si intende il Segretario generale dell’Organizzazione;
 - g) per «Nave atta a tenere il mare» si intende una nave diversa da quelle che navigano esclusivamente in acque interne od in acque entro o strettamente adiacenti ad acque chiuse o ad aree dove si applicano i regolamenti portuali;
 - h) per «Peschereccio» si intende una nave impiegata per prendere pesce, balene, foche, trichechi o altre risorse viventi del mare;
@@ -224,7 +224,7 @@ La Convenzione resterà aperta per la firma nella Sede dell’Organizzazione del
 
 <sup>1.</sup> La Convenzione sarà depositata presso il Segretario Generale che ne trasmetterà copie conformi autenticate a tutti gli Stati che hanno firmato la Convenzione o che vi hanno aderito.
 
-<sup>2.</sup> Non appena la Convenzione entrerà in vigore, il Segretario Generale ne trasmetterà il testo al Segretario Generale delle Nazioni Unite per la registrazione e la pubblicazione, come da Articolo 102 dello Statuto delle Nazioni Unite[^4].
+<sup>2.</sup> Non appena la Convenzione entrerà in vigore, il Segretario Generale ne trasmetterà il testo al Segretario Generale delle Nazioni Unite per la registrazione e la pubblicazione, come da Articolo 102 dello Statuto delle Nazioni Unite[^3].
 
 ###### Art. XVII Lingue
 
@@ -427,6 +427,5 @@ Campo d’applicazione il 18 agosto 2020
 - [tab]
 
 [^1]: Art. 1 cpv. 1 lett. b del DF del 9 marzo 1987 (RU 1988 1240)
-[^2]: Il testo di tale Allegato ed i suoi emendamenti non è pubblicato nella Raccolta ufficiale delle leggi federali. Estratti possono essere ottenuti presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna (RU 1993 2512, 2008 187).
-[^3]: Dopo il 22 maggio 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima Internazionale».
-[^4]: RS 0.120
+[^2]: Dopo il 22 maggio 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima Internazionale».
+[^3]: RS 0.120
