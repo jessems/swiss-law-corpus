@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend Tagesbetreuung von Kindern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/5345/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/6064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend Tagesbetreuung von Kindern
 
 (Tagesbetreuungsgesetz, TBG)
 
-Vom 8. Mai 2019 (Stand 1. Januar 2022)
+Vom 8. Mai 2019 (Stand 1. Januar 2023)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -148,8 +148,9 @@ beschliesst:
 - e) im Rahmen ihrer Möglichkeiten Ausbildungsplätze anbieten;
 - f) ein angemessenes Verhältnis zwischen Praktikums- und Ausbildungsplätzen aufweisen;
 - g) die branchenüblichen Anstellungsbedingungen einhalten;
-- h) Kinder mindestens während der Hälfte der anwesenden Zeit in deutscher Sprache betreuen und
-- i) ihren Betrieb langfristig finanzieren können.
+- h) \* Kinder mindestens während der Hälfte der anwesenden Zeit in deutscher Sprache betreuen;
+- i) \* ihren Betrieb langfristig finanzieren können und
+- j) \* einen nach § 18a gewährten Teuerungsausgleich ihren Mitarbeitenden weitergeben.
 
 <sup>2</sup> Sie hat im Rahmen der Bewilligung in geeigneter Form nachzuweisen, dass sie diese Anforderungen erfüllt.
 
@@ -184,6 +185,10 @@ beschliesst:
 <sup>1</sup> Der Kanton oder die Gemeinden können Kindertagesstätten, die Plätze mit Betreuungsbeiträgen anbieten wollen, oder Kindertagesstätten mit Betreuungsbeiträgen Investitionsbeiträge und Beiträge zur Anschubfinanzierung gewähren.
 
 <sup>2</sup> Der Kanton oder die Gemeinden können Kindertagesstätten, deren Liegenschaftskosten nachgewiesen und begründet überdurchschnittlich hoch sind, Beiträge an die Liegenschaftskosten gewähren.
+
+###### § 18a \* Teuerung
+
+<sup>1</sup> Kindertagesstätten mit Betreuungsbeiträgen wird jährlich ein Teuerungsausgleich auf den Lohnkosten gewährt, der sich nach der Entwicklung der Personalteuerung beim Kanton richtet.
 
 ## 3. Tagesfamilien mit Betreuungsbeiträgen
 
@@ -273,12 +278,20 @@ KB 11.05.2019
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 08.05.2019 | 01.01.2022 | Erlass | Erstfassung | KB 11.05.2019 |
+| 20.09.2023 | 01.01.2023 | § 13 Abs. 1, lit. h) | geändert | KB 23.09.2023 |
+| 20.09.2023 | 01.01.2023 | § 13 Abs. 1, lit. i) | geändert | KB 23.09.2023 |
+| 20.09.2023 | 01.01.2023 | § 13 Abs. 1, lit. j) | eingefügt | KB 23.09.2023 |
+| 20.09.2023 | 01.01.2023 | § 18a | eingefügt | KB 23.09.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.05.2019 | 01.01.2022 | Erstfassung | KB 11.05.2019 |
+| § 13 Abs. 1, lit. h) | 20.09.2023 | 01.01.2023 | geändert | KB 23.09.2023 |
+| § 13 Abs. 1, lit. i) | 20.09.2023 | 01.01.2023 | geändert | KB 23.09.2023 |
+| § 13 Abs. 1, lit. j) | 20.09.2023 | 01.01.2023 | eingefügt | KB 23.09.2023 |
+| § 18a | 20.09.2023 | 01.01.2023 | eingefügt | KB 23.09.2023 |
 
 [^1]: SG 111.100
 [^2]: In Kraft seit 1. Januar 2022
