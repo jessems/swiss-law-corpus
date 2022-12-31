@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordinanza dell'UFT del 14 maggio 2012 concernente l'accesso alla rete ferroviaria (OARF-UFT)"
 short: "OARF-UFT"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2012-371-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2012-371-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
 742.122.4
 
-Ordinanza dell’UFT<br>concernente l’accesso alla rete ferroviaria**[^1]**
+Ordinanza dell’UFT<br>concernente l’accesso alla rete ferroviaria[^1]
 
 (OARF-UFT)
 
-del 14 maggio 2012 (Stato 1° gennaio 2021)
+del 14 maggio 2012 (Stato 1° gennaio 2023)
 
 L’Ufficio federale dei trasporti (UFT),
 
@@ -72,7 +72,7 @@ Per corse effettuate su tratte a scartamento normale il prezzo di base in funzio
 
 ###### Art. 3[^10] Prezzo dell’energia elettrica (art. 20a OARF)
 
-<sup>1</sup> Il prezzo per la captazione di energia elettrica dalla linea di contatto (prezzo dell’energia elettrica) è di 11 ct./kWh. È ridotto del 40 per cento tutti i giorni dalle 22.00 alle 6.00 e aumentato del 20 per cento dal lunedì al venerdì dalle 6.00 alle 9.00 e dalle 16.00 alle 19.00.[^11]
+<sup>1</sup> Il prezzo per la captazione di energia elettrica dalla linea di contatto (prezzo dell’energia elettrica) è di 14 ct./kWh. È ridotto del 40 per cento tutti i giorni dalle 22.00 alle 6.00 e aumentato del 20 per cento dal lunedì al venerdì dalle 6.00 alle 9.00 e dalle 16.00 alle 19.00.[^11]
 
 <sup>2</sup> L’UFT approva un prezzo diverso dell’energia elettrica per le ferrovie a corrente continua qualora esse attestino una differenza di costi.
 
@@ -241,7 +241,11 @@ Per i treni del traffico regionale viaggiatori beneficiario di indennità second
 
 Per veicoli per i quali all’entrata in vigore della modifica del 14 novembre 2019 è ordinato un veicolo sostitutivo, il supplemento di cui all’articolo 20*a* capoverso 3 OARF non è applicato fino al 31 dicembre 2022.
 
-###### Art. 13[^27] Entrata in vigore
+###### Art. 12b[^27] Disposizione transitoria concernente la modifica del 15 dicembre 2022
+
+Per i treni del traffico regionale viaggiatori beneficiario di indennità secondo l’articolo 28 della legge del 20 marzo 2009<sup>[^28]</sup> sul trasporto di viaggiatori, del carico di autoveicoli e del traffico merci, compresi i relativi treni di locomotive e corse a vuoto, fino al 31 dicembre 2023 il prezzo dell’energia elettrica secondo l’articolo 3 capoverso 1 è di 12 ct./kWh.
+
+###### Art. 13[^29] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
@@ -494,7 +498,7 @@ Allegato 1a
 
 # Prezzo di base in funzione dell’usura: formula
 
-Il prezzo di base in funzione dell’usura corrisponde ai costi calcolati secondo la seguente formula[^28]:
+Il prezzo di base in funzione dell’usura corrisponde ai costi calcolati secondo la seguente formula[^30]:
 
 C(V,R)<sub>i</sub> = [k<sub>1</sub>xF<sub>RQ</sub>xQ<sub>f</sub><sup>3</sup>+k<sub>2</sub>xQ<sub>f</sub><sup>1.2</sup>+ α(k<sub>3</sub>xT<sub>pv</sub>)+k4xF<sub>RWb</sub>xW<sub>bf</sub>+k<sub>5</sub>x√(f5<sub>1</sub>xQ<sub>W185</sub><sup>2</sup>+f5<sub>2</sub>xY<sub>W185</sub><sup>2</sup>)]xS
 
@@ -544,13 +548,13 @@ Allegato 1c
 
 (art. 1 cpv. 4 lett. b)
 
-# Prezzo di base in funzione dell’usura: prezzi dei tipi di veicoli per intervalli di velocità e intervalli di raggi secondo l’allegato 1b<sup>[^29]</sup>
+# Prezzo di base in funzione dell’usura: prezzi dei tipi di veicoli per intervalli di velocità e intervalli di raggi secondo l’allegato 1b<sup>[^31]</sup>
 
 Allegato 1d
 
 (art. 1 cpv. 4 lett. c)
 
-# Prezzo di base in funzione dell’usura: veicoli d’epoca[^30]
+# Prezzo di base in funzione dell’usura: veicoli d’epoca[^32]
 
 Allegato 2
 
@@ -764,7 +768,7 @@ Allegato 5
 [^8]: Introdotto dal n. I dell’O dell’UFT del 14 nov. 2019, in vigore dal 1° gen. 2021 (RU 2019 4229).
 [^9]: Nuovo testo giusta il n. I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
 [^10]: Nuovo testo giusta il n. I dell’O dell’UFT del 21 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3469).
-[^11]: Nuovo testo giusta il n. I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
+[^11]: Nuovo testo giusta il n. I dell’O dell’UFT del 15 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 829).
 [^12]: Nuovo testo giusta il n. I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
 [^13]: Nuovo testo giusta il n. I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
 [^14]: Introdotto dal n. I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
@@ -780,7 +784,9 @@ Allegato 5
 [^24]: Originario art. 8a. Introdotto dal n. I dell’O dell’UFT del 21 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3469).
 [^25]: RS 745.1
 [^26]: Introdotto dal n. I dell’O dell’UFT del 14 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4229).
-[^27]: Originario art. 9.
-[^28]: Le istruzioni per calcolare il prezzo di base in funzione dell’usura, compresi i valori parametrici, sono consultabili gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
-[^29]: Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
-[^30]: Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
+[^27]: Introdotto dal n. I dell’O dell’UFT del 15 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 829).
+[^28]: RS 745.1
+[^29]: Originario art. 9.
+[^30]: Le istruzioni per calcolare il prezzo di base in funzione dell’usura, compresi i valori parametrici, sono consultabili gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
+[^31]: Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
+[^32]: Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
