@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordinanza del 25 novembre 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza sull'infrastruttura finanziaria, OInFi)"
 short: "OInFi"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2015-854-20221001-it-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-854-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle infrastrutture del mercato finanziario<br>e il comportamento 
 
 (Ordinanza sull’infrastruttura finanziaria, OInFi)
 
-del 25 novembre 2015 (Stato 1° ottobre 2022)
+del 25 novembre 2015 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1845,7 +1845,7 @@ L’obbligo di comunicazione a un repertorio di dati sulle negoziazioni di cui a
 
 - a. dopo 6 mesi, a partire dalla prima autorizzazione o dal primo riconoscimento di un repertorio di dati da parte della FINMA, se la persona tenuta a effettuare la comunicazione non è una piccola controparte finanziaria o è una controparte centrale;
 - b. dopo 9 mesi, a partire dalla prima autorizzazione o dal primo riconoscimento di un repertorio di dati da parte della FINMA, se la persona tenuta a effettuare la comunicazione è una piccola controparte finanziaria o una controparte non finanziaria che non è piccola;
-- c. dal 1° gennaio 2024, per le operazioni in derivati in corso a tale data in tutti gli altri casi.[^56]
+- c.[^56] dal 1° gennaio 2028, per le operazioni in derivati in corso a tale data in tutti gli altri casi.[^57]
 
 <sup>2</sup> Per la comunicazione di operazioni in derivati negoziate per il tramite di sedi di negoziazione o del gestore di un sistema organizzato di negoziazione ciascun termine di cui al capoverso 1 si prolunga di sei mesi.
 
@@ -1862,7 +1862,7 @@ Gli obblighi relativi alla conferma tempestiva, alla riconciliazione reciproca d
 
 <sup>2</sup> L’obbligo di valutare le operazioni in derivati in corso secondo l’articolo 109 LInFi si applica, a partire dall’entrata in vigore della presente ordinanza, dopo 12 mesi alle operazioni in derivati in corso a tale data.
 
-<sup>3</sup> L’obbligo di scambiare garanzie di cui all’articolo 110 LInFi si applica soltanto alle operazioni in derivati concluse dopo l’insorgere degli obblighi di cui ai capoversi 4–5<sup>bis</sup>.[^57]
+<sup>3</sup> L’obbligo di scambiare garanzie di cui all’articolo 110 LInFi si applica soltanto alle operazioni in derivati concluse dopo l’insorgere degli obblighi di cui ai capoversi 4–5<sup>bis</sup>.[^58]
 
 <sup>4</sup>
 
@@ -1879,10 +1879,10 @@ L’obbligo di scambiare un margine iniziale si applica alle controparti la cui 
 - b. in ciascuno dei mesi di marzo, aprile e maggio 2017 supera di volta in volta i 2250 miliardi di franchi, dal 1° settembre 2017;
 - c. in ciascuno dei mesi di marzo, aprile e maggio 2018 supera di volta in volta i 1500 miliardi di franchi, dal 1° settembre 2018;
 - d. in ciascuno dei mesi di marzo, aprile e maggio 2019 supera di volta in volta i 750 miliardi di franchi, dal 1° settembre 2019;
-- d<sup>bis</sup>.[^58] in ciascuno dei mesi di marzo, aprile e maggio 2020 supera di volta in volta i 50 miliardi di franchi, dal 1° settembre 2020;
-- e.[^59] in ciascuno dei mesi di marzo, aprile e maggio 2021 supera di volta in volta gli 8 miliardi di franchi, dal 1° settembre 2021.[^60]
+- d<sup>bis</sup>.[^59] in ciascuno dei mesi di marzo, aprile e maggio 2020 supera di volta in volta i 50 miliardi di franchi, dal 1° settembre 2020;
+- e.[^60] in ciascuno dei mesi di marzo, aprile e maggio 2021 supera di volta in volta gli 8 miliardi di franchi, dal 1° settembre 2021.[^61]
 
-<sup>5bis</sup> Per le operazioni in derivati OTC non compensate centralmente che sono opzioni su singole azioni, opzioni su indici o altri derivati su azioni analoghi, come i derivati su panieri di azioni, l’obbligo di scambiare garanzie si applica dal 1° gennaio 2024.[^61]
+<sup>5bis</sup> Per le operazioni in derivati OTC non compensate centralmente che sono opzioni su singole azioni, opzioni su indici o altri derivati su azioni analoghi, come i derivati su panieri di azioni, l’obbligo di scambiare garanzie si applica dal 1° gennaio 2024.[^62]
 
 <sup>6</sup> La FINMA può prorogare i termini di cui al presente articolo per tenere conto degli standard internazionali riconosciuti e dell’evoluzione del diritto estero.
 
@@ -1890,13 +1890,13 @@ L’obbligo di scambiare un margine iniziale si applica alle controparti la cui 
 
 L’obbligo di verifica da parte degli uffici di revisione di cui all’articolo 114 si applica 12 mesi dopo l’entrata in vigore della presente ordinanza.
 
-###### Art. 133[^62] Istituti di previdenza e fondazioni d’investimento
+###### Art. 133[^63] Istituti di previdenza e fondazioni d’investimento
 
-<sup>1</sup> Per gli istituti di previdenza e le fondazioni d’investimento secondo gli articoli 48–60*a* della legge federale del 25 giugno 1982[^63] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 30 settembre 2021 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.[^64]
+<sup>1</sup> Per gli istituti di previdenza e le fondazioni d’investimento secondo gli articoli 48–60*a* della legge federale del 25 giugno 1982[^64] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 30 settembre 2021 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.[^65]
 
-<sup>1bis</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2022.[^65]
+<sup>1bis</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2022.[^66]
 
-<sup>1ter</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2023.[^66]
+<sup>1ter</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2023.[^67]
 
 <sup>2</sup> Il Dipartimento federale dell’interno può prorogare il termine di cui al capoverso 1 per tenere conto degli standard internazionali riconosciuti e dell’evoluzione del diritto estero.
 
@@ -1916,7 +1916,7 @@ Allegato 1
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## …[^67]
+## …[^68]
 
 Allegato 2
 
@@ -1926,9 +1926,9 @@ Allegato 2
 
 Legenda relativa alla colonna «Convalida per T / P / V»:
 
-T: Comunicazione di una transazione singola[^68] O: Obbligatoria
+T: Comunicazione di una transazione singola[^69] O: Obbligatoria
 
-P: Comunicazione di una posizione[^69] R: Con riserva
+P: Comunicazione di una posizione[^70] R: Con riserva
 
 V: Comunicazione di una valutazione F: Facoltativa
 
@@ -1941,7 +1941,7 @@ N: Non applicabile
 | 2 Identificativo della controparte non soggetta all’obbligo di comunicazione | Codice unico identificativo della controparte non soggetta all’obbligo di comunicazione | O | O | F | «Legal Entity Identifier» (LEI) composto di 20 caratteri, anche già scaduto Se non fosse disponibile un codice LEI: «Business Identifier Code» (BIC) conforme alla norma ISO 9362:2014, composto di 11 caratteri Se non fossero disponibili né un codice LEI né un codice BIC: codice interno composto di 50 caratteri al massimo |  |
 | 3 Nome della controparte soggetta all’obbligo di comunicazione | Ditta o nome della controparte soggetta all’obbligo di comunicazione | O | O | N | Testo composto da 100 caratteri al massimo |  |
 | 4 Sede della controparte soggetta all’obbligo di comunicazione | Dati relativi alla sede sociale, inclusi recapito completo, località e Paese della controparte soggetta all’obbligo di comunicazione | O | O | N | Testo composto di 500 caratteri al massimo |  |
-| 5 Settore di attività della controparte soggetta all’obbligo di comunicazione | Tipologia delle attività aziendali della controparte soggetta all’obbligo di comunicazione | O | O | N | Per controparti finanziarie:– A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre 1934[^70] sulle banche– B = società di intermediazione mobiliare secondo l’articolo 41 della legge del 15 giugno 2018[^71] sugli istituti finanziari (LIsFI)– C = imprese di assicurazione e di riassicurazione secondo l’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 2004[^72] sulla sorveglianza degli assicuratori– D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo– E = gestori di patrimoni collettivi e direzioni dei fondi secondo l’articolo 24 e 32 LIsFi– F = investimenti collettivi di capitale secondo la LICol– G = istituti di previdenza e fondazioni d’investimento secondo gli articoli 48 segg. della legge federale del 25 giugno 1982[^73] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità Per controparti non finanziarie:– H = petrolio e gas naturale– I = sostanze di base (chimica, materie prime)– J = aziende industriali (edilizia, elettronica, tecnica di produzione, trasporti ecc.)– K = beni di consumo (generi alimentari, elettrodomestici ecc.)– L = sanità– M = servizio alla clientela (viaggi, media ecc.)– N = telecomunicazioni– O = approvvigionamento (elettricità, acqua ecc.)– P = tecnologia (software e hardware) Per controparti centrali:– Q = controparte centrale |  |
+| 5 Settore di attività della controparte soggetta all’obbligo di comunicazione | Tipologia delle attività aziendali della controparte soggetta all’obbligo di comunicazione | O | O | N | Per controparti finanziarie:– A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre 1934[^71] sulle banche– B = società di intermediazione mobiliare secondo l’articolo 41 della legge del 15 giugno 2018[^72] sugli istituti finanziari (LIsFI)– C = imprese di assicurazione e di riassicurazione secondo l’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 2004[^73] sulla sorveglianza degli assicuratori– D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo– E = gestori di patrimoni collettivi e direzioni dei fondi secondo l’articolo 24 e 32 LIsFi– F = investimenti collettivi di capitale secondo la LICol– G = istituti di previdenza e fondazioni d’investimento secondo gli articoli 48 segg. della legge federale del 25 giugno 1982[^74] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità Per controparti non finanziarie:– H = petrolio e gas naturale– I = sostanze di base (chimica, materie prime)– J = aziende industriali (edilizia, elettronica, tecnica di produzione, trasporti ecc.)– K = beni di consumo (generi alimentari, elettrodomestici ecc.)– L = sanità– M = servizio alla clientela (viaggi, media ecc.)– N = telecomunicazioni– O = approvvigionamento (elettricità, acqua ecc.)– P = tecnologia (software e hardware) Per controparti centrali:– Q = controparte centrale |  |
 | 6 Statuto della controparte soggetta all’obbligo di comunicazione | Indicare se la controparte soggetta all’obbligo di comunicazione è una controparte finanziaria o non finanziaria e se la controparte è considerata piccola secondo gli articoli 98 e 99 LInFi | O | O | N | FP = controparte finanziaria, che secondo l’articolo 99 LInFi non è considerata piccola controparte finanziaria FM = piccola controparte finanziaria secondo l’articolo 99 LInFi NP = controparte non finanziaria secondo l’articolo 93 capoverso 3 LInFi, che non è considerata piccola controparte non finanziaria secondo l’articolo 98 LInFi NM = controparte non finanziaria secondo l’articolo 93 capoverso 3 LInFi Q = controparte centrale |  |
 | 7 Identificativo del soggetto che effettua la comunicazione | Codice unico identificativo dell’impresa che effettua la comunicazione | O | O | O | «Legal Entity Identifier» (LEI) valido, composto di 20 caratteri |  |
 | 8 Identificativo del partecipante diretto della controparte soggetta all’obbligo di comunicazione | Codice unico identificativo del partecipante diretto della controparte soggetta all’obbligo di comunicazione | R | R | N | «Legal Entity Identifier» (LEI) composto di 20 caratteri, anche già scaduto Se non fosse disponibile un codice LEI: «Business Identifier Code» (BIC) conforme alla norma ISO 9362:2014 composto di 11 caratteri | Deve essere indicato obbligatoriamente se la controparte soggetta all’obbligo di comunicazione non è un partecipante diretto e se si tratta di una transazione compensata centralmente. |
@@ -2057,7 +2057,7 @@ Allegato 4
 
 # Riduzioni di valore applicabili alle garanzie
 
-| Classe di rating secondo gli allegati 2–4 OFoP[^74] | Durata residua | Riduzione di valore in % applicabile a garanzie sotto forma di versamenti in contanti | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. b | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. c e d | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. e ed f | Riduzioni di valore per i fondi in valori mobiliari |
+| Classe di rating secondo gli allegati 2–4 OFoP[^75] | Durata residua | Riduzione di valore in % applicabile a garanzie sotto forma di versamenti in contanti | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. b | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. c e d | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. e ed f | Riduzioni di valore per i fondi in valori mobiliari |
 |---|---|---|---|---|---|---|
 | n. a. | n. a. | 0 | n. a. | n. a. | 15 | Riduzione di valore applicabile ai valori patrimoniali investiti (media ponderata) |
 | 1 o 2 oppure 1 per titoli di credito a breve termine | ≤ 1 anno | n. a. | 0,5 | 1 | n. a. |  |
@@ -2163,22 +2163,23 @@ Allegato 5
 [^53]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 [^54]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 [^55]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^56]: Nuovo testo giusta il n. I dell’O del 14 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3377).
-[^57]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^58]: Introdotta dall’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^59]: Nuovo testo giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^60]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^61]: Introdotto dal n. I dell’O del 5 lug. 2017 (RU 2017 3715). Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^62]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^63]: RS 831.40
-[^64]: Nuovo testo giusta il n. I dell’O del DFI del 4 set. 2020, in vigore dal 1° ott. 2020 (RU 2020 3801).
-[^65]: Introdotto dal n. I dell’O del DFI del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 539).
-[^66]: Introdotto dal n. I dell’O del DFI del 17 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 489).
-[^67]: Le mod. possono essere consultate alla RU 2015 5413.
-[^68]: Il campo «Livello della comunicazione» riporta il valore «T».
-[^69]: Il campo «Livello della comunicazione» riporta il valore «P».
-[^70]: RS 952.0
-[^71]: RS 954.1
-[^72]: RS 961.01
-[^73]: RS 831.40
-[^74]: RS 952.03
+[^56]: Nuovo testo giusta il n. I dell’O del 30 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 576).
+[^57]: Nuovo testo giusta il n. I dell’O del 14 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3377).
+[^58]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^59]: Introdotta dall’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^60]: Nuovo testo giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^61]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^62]: Introdotto dal n. I dell’O del 5 lug. 2017 (RU 2017 3715). Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^63]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^64]: RS 831.40
+[^65]: Nuovo testo giusta il n. I dell’O del DFI del 4 set. 2020, in vigore dal 1° ott. 2020 (RU 2020 3801).
+[^66]: Introdotto dal n. I dell’O del DFI del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 539).
+[^67]: Introdotto dal n. I dell’O del DFI del 17 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 489).
+[^68]: Le mod. possono essere consultate alla RU 2015 5413.
+[^69]: Il campo «Livello della comunicazione» riporta il valore «T».
+[^70]: Il campo «Livello della comunicazione» riporta il valore «P».
+[^71]: RS 952.0
+[^72]: RS 954.1
+[^73]: RS 961.01
+[^74]: RS 831.40
+[^75]: RS 952.03

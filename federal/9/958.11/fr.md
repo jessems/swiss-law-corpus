@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-854-20221001-fr-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-854-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les infrastructures des marchés financiers et le comportement
 
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
 
-du 25 novembre 2015 (État le 1<sup>er</sup> octobre 2022)
+du 25 novembre 2015 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1845,7 +1845,7 @@ L’obligation de déclarer à un référentiel central au sens de l’art. 104 
 
 - a. après six mois à compter de la première autorisation ou reconnaissance d’un référentiel central par la FINMA: pour les opérations sur dérivés en cours à ce moment-là, lorsque la personne tenue à l’obligation de déclarer n’est ni une petite contrepartie financière, ni une contrepartie centrale;
 - b. après neuf mois à compter de la première autorisation ou reconnaissance d’un référentiel central par la FINMA: pour les opérations sur dérivés en cours à ce moment-là, lorsque la personne tenue à l’obligation de déclarer est une petite contrepartie financière ou une contrepartie non financière qui n’est pas petite;
-- c. le 1<sup>er</sup> janvier 2024: pour les opérations sur dérivés en cours à ce moment-là, dans tous les autres cas.[^56]
+- c.[^56] le 1<sup>er</sup> janvier 2028: pour les opérations sur dérivés en cours à ce moment-là, dans tous les autres cas.[^57]
 
 <sup>2</sup> Les délais énoncés à l’al. 1 sont prolongés de six mois pour la déclaration d’opérations sur dérivés négociées sur des plates-formes de négociation ou par l’intermédiaire des exploitants d’un système organisé de négociation.
 
@@ -1862,7 +1862,7 @@ L’obligation de déclarer à un référentiel central au sens de l’art. 104 
 
 <sup>2</sup> À compter de l’entrée en vigueur de la présente ordonnance, l’obligation d’évaluer les opérations sur dérivés en cours énoncée à l’art. 109 LIMF est applicable après douze mois pour les opérations sur dérivés en cours à ce moment-là.
 
-<sup>3</sup> L’obligation d’échanger des garanties énoncée à l’art. 110 LIMF s’applique uniquement aux opérations sur dérivés conclues après la naissance des obligations au sens des al. 4 à 5<sup>bis</sup>.[^57]
+<sup>3</sup> L’obligation d’échanger des garanties énoncée à l’art. 110 LIMF s’applique uniquement aux opérations sur dérivés conclues après la naissance des obligations au sens des al. 4 à 5<sup>bis</sup>.[^58]
 
 <sup>4</sup>
 
@@ -1879,10 +1879,10 @@ L’obligation d’échanger la marge initiale s’applique aux contreparties do
 - b. est supérieure à 2250 milliards de francs pour les mois de mars, avril et mai 2017, à partir du 1<sup>er</sup> septembre 2017;
 - c. est supérieure à 1500 milliards de francs pour les mois de mars, avril et mai 2018, à partir du 1<sup>er</sup> septembre 2018;
 - d. est supérieure à 750 milliards de francs pour les mois de mars, avril et mai 2019, à partir du 1<sup>er</sup> septembre 2019;
-- d<sup>bis</sup>.[^58] est supérieure à 50 milliards de francs pour les mois de mars, avril et mai 2020, à partir du 1<sup>er</sup> septembre 2020;
-- e.[^59] est supérieure à 8 milliards de francs pour les mois de mars, avril et mai 2021, à partir du 1<sup>er</sup> septembre 2021.[^60]
+- d<sup>bis</sup>.[^59] est supérieure à 50 milliards de francs pour les mois de mars, avril et mai 2020, à partir du 1<sup>er</sup> septembre 2020;
+- e.[^60] est supérieure à 8 milliards de francs pour les mois de mars, avril et mai 2021, à partir du 1<sup>er</sup> septembre 2021.[^61]
 
-<sup>5bis</sup> L’obligation d’échanger des garanties s’applique à partir du 1<sup>er</sup> janvier 2024 pour les opérations sur dérivés de gré à gré qui ne sont pas compensées par une contrepartie centrale et qui correspondent à des options sur actions, à des options sur indices ou à d’autres dérivés sur actions similaires, tels les dérivés sur paniers d’actions.[^61]
+<sup>5bis</sup> L’obligation d’échanger des garanties s’applique à partir du 1<sup>er</sup> janvier 2024 pour les opérations sur dérivés de gré à gré qui ne sont pas compensées par une contrepartie centrale et qui correspondent à des options sur actions, à des options sur indices ou à d’autres dérivés sur actions similaires, tels les dérivés sur paniers d’actions.[^62]
 
 <sup>6</sup> La FINMA peut prolonger les délais fixés dans le présent article pour tenir compte des normes internationales reconnues et du développement du droit étranger.
 
@@ -1890,13 +1890,13 @@ L’obligation d’échanger la marge initiale s’applique aux contreparties do
 
 L’obligation de faire effectuer un audit par l’organe de révision au sens de l’art. 114 s’applique douze mois après l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 133[^62] Institutions de prévoyance et fondations de placement
+###### Art. 133[^63] Institutions de prévoyance et fondations de placement
 
-<sup>1</sup> En ce qui concerne les institutions de prévoyance et les fondations de placement au sens des art. 48 à 60*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^63], l’obligation de compenser énoncée à l’art. 97 LIMF n’est pas applicable, jusqu’au 30 septembre 2021, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.[^64]
+<sup>1</sup> En ce qui concerne les institutions de prévoyance et les fondations de placement au sens des art. 48 à 60*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^64], l’obligation de compenser énoncée à l’art. 97 LIMF n’est pas applicable, jusqu’au 30 septembre 2021, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.[^65]
 
-<sup>1bis</sup> Le délai transitoire visé à l’al. 1 est prolongé jusqu’au 30 septembre 2022.[^65]
+<sup>1bis</sup> Le délai transitoire visé à l’al. 1 est prolongé jusqu’au 30 septembre 2022.[^66]
 
-<sup>1ter</sup> Le délai transitoire visé à l’al. 1 est prolongé jusqu’au 30 septembre 2023.[^66]
+<sup>1ter</sup> Le délai transitoire visé à l’al. 1 est prolongé jusqu’au 30 septembre 2023.[^67]
 
 <sup>2</sup> Le Département fédéral de l’intérieur peut prolonger le délai fixé à l’al. 1 pour tenir compte des normes internationales reconnues et de l’évolution du droit étranger.
 
@@ -1916,7 +1916,7 @@ Annexe 1
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^67]
+...[^68]
 
 Annexe 2
 
@@ -1926,9 +1926,9 @@ Annexe 2
 
 Légende de la colonne «validation pour T / P / E»:
 
-T: déclaration d’une transaction unique[^68] O: obligatoirement
+T: déclaration d’une transaction unique[^69] O: obligatoirement
 
-P: déclaration d’une position[^69] R: sous réserve
+P: déclaration d’une position[^70] R: sous réserve
 
 E: déclaration d’une évaluation F: facultatif
 
@@ -1941,7 +1941,7 @@ N: non applicable
 | 2 ID de la contrepartie non tenue de déclarer | Identifiant de la contrepartie non tenue de déclarer | O | O | F | Legal Entity Identifier (LEI) composé de 20 caractères, peut être déjà arrivé à expiration Si le LEI n’est pas disponible: Business Identifier Code (BIC) selon la norme ISO 9362:2014, composé de 11 caractères Si le LEI et le BIC ne sont pas disponibles: identifiant interne composé au maximum de 50 caractères |  |
 | 3 Nom de la contrepartie tenue de déclarer | Raison sociale ou nom de la contrepartie tenue de déclarer | O | O | N | Texte de 100 caractères au maximum |  |
 | 4 Siège de la contrepartie tenue de déclarer | Indications relatives au siège social enregistré, y compris adresse complète, localité et pays de la contrepartie tenue de déclarer | O | O | N | Texte de 500 caractères au maximum |  |
-| 5 Secteur opérationnel de la contrepartie tenue de déclarer | Nature des activités de l’entreprise de la contrepartie tenue de déclarer | O | O | N | Pour les contreparties financières:– A = banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques[^70]– B = maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^71]– C = entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances[^72]– D = sociétés mères d’un groupe financier ou d’assurance ou d’un conglomérat financier ou d’assurances– E = gestionnaires de fortune collective et directions de fonds au sens des art. 24 et 32 LEFin– F = placements collectifs de capitaux au sens de la loi sur les placements collectifs– G = institutions de prévoyance et fondations de placement au sens des art. 48 ss de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^73] Pour les contreparties non financières:– H = pétrole et gaz naturel– I = substances de base (chimie, matières premières)– J = entreprises industrielles (construction, électronique, technique de production, transport, etc.)– K = biens de consommation (denrées alimentaires, appareils ménagers, etc.)– L = santé– M = services aux consommateurs (voyages, médias, etc.)– N = télécommunications– O = services publics (électricité, eau, etc.)– P = technologie (logiciels et matériels) Pour les contreparties centrales:– Q = contrepartie centrale |  |
+| 5 Secteur opérationnel de la contrepartie tenue de déclarer | Nature des activités de l’entreprise de la contrepartie tenue de déclarer | O | O | N | Pour les contreparties financières:– A = banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques[^71]– B = maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^72]– C = entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances[^73]– D = sociétés mères d’un groupe financier ou d’assurance ou d’un conglomérat financier ou d’assurances– E = gestionnaires de fortune collective et directions de fonds au sens des art. 24 et 32 LEFin– F = placements collectifs de capitaux au sens de la loi sur les placements collectifs– G = institutions de prévoyance et fondations de placement au sens des art. 48 ss de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^74] Pour les contreparties non financières:– H = pétrole et gaz naturel– I = substances de base (chimie, matières premières)– J = entreprises industrielles (construction, électronique, technique de production, transport, etc.)– K = biens de consommation (denrées alimentaires, appareils ménagers, etc.)– L = santé– M = services aux consommateurs (voyages, médias, etc.)– N = télécommunications– O = services publics (électricité, eau, etc.)– P = technologie (logiciels et matériels) Pour les contreparties centrales:– Q = contrepartie centrale |  |
 | 6 Statut de la contrepartie tenue de déclarer | Indication précisant si la contrepartie tenue de déclarer agit en tant que contrepartie financière ou non financière et si la contrepartie est considérée comme petite au sens des art. 98 et 99 LIMF | O | O | N | FP = contrepartie financière qui n’est pas considérée comme petite contrepartie financière au sens de l’art. 99 LIMF FM = petite contrepartie financière au sens de l’art. 99 LIMF NP = contrepartie non financière au sens de l’art. 93, al. 3, LIMF, qui n’est pas considérée comme une petite contrepartie non financière au sens de l’art. 98 LIMF NM = contrepartie non financière au sens de l’art. 93, al. 3, LIMF Q = contrepartie centrale |  |
 | 7 ID de l’organe procédant à la déclaration | Identifiant de l’entreprise déclarante | O | O | O | Legal Entity Identifier (LEI) valable composé de 20 caractères |  |
 | 8 ID du membre compensateur de la contrepartie tenue de déclarer | Identifiant du membre compensateur de la contrepartie tenue de déclarer | R | R | N | Legal Entity Identifier (LEI) composé de 20 caractères, peut être déjà arrivé à expiration Si le LEI n’est pas disponible: Business Identifier Code (BIC) selon la norme ISO 9362:2014, composé de 11 caractères | Doit être obligatoirement indiqué si la contrepartie tenue de déclarer n’est pas membre compensateur et s’il s’agit d’une transaction compensée de manière centralisée |
@@ -2056,7 +2056,7 @@ Annexe 4
 
 # Décotes sur les garanties
 
-| Classe de notation selon les annexes 2 à 4 OFR[^74] | Échéance résiduelle | Décote en % sur les garanties en dépôts en numéraire | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. b | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. c et d | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. e et f | Décotes pour les fonds en valeurs mobilières |
+| Classe de notation selon les annexes 2 à 4 OFR[^75] | Échéance résiduelle | Décote en % sur les garanties en dépôts en numéraire | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. b | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. c et d | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. e et f | Décotes pour les fonds en valeurs mobilières |
 |---|---|---|---|---|---|---|
 | n.i. | n.i. | 0 | n.i. | n.i. | 15 | Décote applicable sur les actifs investis (moyenne pondérée) |
 | 1 ou 2, et 1 pour les obligations à court terme | ≤ 1 an | n.i. | 0.5 | 1 | n.i. |  |
@@ -2162,22 +2162,23 @@ Annexe 5
 [^53]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
 [^54]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
 [^55]: Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 14 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3377).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^58]: Introduite par l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^59]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^61]: Introduit par le ch. I de l’O du 5 juil. 2017 (RO 2017 3715). Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
-[^63]: RS 831.40
-[^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 4 sept. 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3801).
-[^65]: Introduit par le ch. I de l’O du DFI du 25 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 539).
-[^66]: Introduit par le ch. I de l’O du DFI du 17 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 489).
-[^67]: Les mod. peuvent être consultées au RO 2015 5413.
-[^68]: Le champ «niveau de la déclaration» présente la valeur «T»
-[^69]: Le champ «niveau de la déclaration» présente la valeur «P»
-[^70]: RS 952.0
-[^71]: RS 954.1
-[^72]: RS 961.01
-[^73]: RS 831.10
-[^74]: RS 952.03
+[^56]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 576).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 14 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3377).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^59]: Introduite par l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^60]: Nouvelle teneur selon l’annexe 1 ch. II 14 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^62]: Introduit par le ch. I de l’O du 5 juil. 2017 (RO 2017 3715). Nouvelle teneur selon le ch. I 10 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
+[^64]: RS 831.40
+[^65]: Nouvelle teneur selon le ch. I de l’O du DFI du 4 sept. 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3801).
+[^66]: Introduit par le ch. I de l’O du DFI du 25 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 539).
+[^67]: Introduit par le ch. I de l’O du DFI du 17 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 489).
+[^68]: Les mod. peuvent être consultées au RO 2015 5413.
+[^69]: Le champ «niveau de la déclaration» présente la valeur «T»
+[^70]: Le champ «niveau de la déclaration» présente la valeur «P»
+[^71]: RS 952.0
+[^72]: RS 954.1
+[^73]: RS 961.01
+[^74]: RS 831.10
+[^75]: RS 952.03
