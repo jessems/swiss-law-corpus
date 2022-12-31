@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/6935/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/7663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Verordnung FIND über den Bezug der Steuerforderungen
 
-vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2022)
+vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2023)
 
 Die Finanzdirektion
 
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG);
 
-gestützt auf die Artikel 50 Abs. 2 und 58 Abs. 3 des Gesetzes vom 14. September 2007 über die Erbschafts- und Schenkungssteuer (ESchG);
+gestützt auf die Artikel 50 Abs. 2 und 58 Abs. 3 des Gesetzes vom 14. September 2007 über die Erbschafts‑ und Schenkungssteuer (ESchG);
 
-gestützt auf die Artikel 42 Abs. 2 und 48 Abs. 3 des Gesetzes von 1. Mai 1996 über die Handänderungs- und Grundpfandrechtssteuern (HGStG);
+gestützt auf die Artikel 42 Abs. 2 und 48 Abs. 3 des Gesetzes vom 1. Mai 1996 über die Handänderungs- und Grundpfandrechtssteuern (HGStG);
 
 gestützt auf die Artikel 41 ff. des Gesetzes vom 10. Mai 1963 über die Gemeindesteuern (GStG);
 
@@ -29,9 +29,9 @@ gestützt auf die Artikel 12 ff. des Gesetzes vom 26. September 1990 über die B
 
 in Erwägung:
 
-Die Finanzdirektion legt die Zinssätze der Verzugs-, Vergütungs- und Ausgleichszinsen fest für periodische und nicht periodische Steuern, für die Quellensteuer sowie für die Bussen. Zudem erlässt sie die Bedingungen, unter denen auf die Berechnung eines Zinses aus Billigkeitsgründen oder zur Vermeidung unnötiger Umtriebe verzichtet wird.
+Die Finanzdirektion legt die Zinssätze der Vergütungs- und der Verzugszinsen für periodische und nicht periodische Steuern, für die Quellensteuer sowie für die Bussen fest. Zudem erlässt sie die Bedingungen, unter denen aus Billigkeitsgründen oder zur Vermeidung unnötiger Umtriebe auf die Berechnung eines Zinses verzichtet wird.
 
-verordnet:
+Verordnet:
 
 ###### Art. 1 Verzugszins
 
@@ -49,9 +49,7 @@ verordnet:
 
 <sup>1</sup> Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge gutgeschrieben wird, beträgt 3,0 %.
 
-###### Art. 4 Ausgleichszins
-
-<sup>1</sup> Der Zinssatz des Ausgleichszinses beträgt 0 %.
+###### Art. 4 …
 
 ###### Art. 5 Zeitliche Begrenzung
 
@@ -69,7 +67,7 @@ verordnet:
 
 <sup>3</sup> Mit Ausnahme der Vergütungszinsen, die in Anwendung von Absatz 2 verbucht wurden, werden alle Zinsen auf den Steuern des Steuerjahres zusammengezogen. Übersteigt der kumulierte Betrag den Wert von 10 Franken, so werden diese Zinsen auf das Eröffnungsdatum der Abrechnung verbucht.
 
-<sup>4</sup> Beträgt nach Anrechnung eines möglichen Verzugs-, Vergütungs- oder Ausgleichszinses der Saldo zugunsten des Kantons oder der steuerpflichtigen Person nicht mehr als 10 Franken, so erfolgt weder ein Bezug noch eine Rückerstattung dieses Betrags.
+<sup>4</sup> Beträgt nach Anrechnung eines möglichen Verzugs- oder Vergütungszinses der Saldo zugunsten des Kantons oder der steuerpflichtigen Person nicht mehr als 10 Franken, so erfolgt weder ein Bezug noch eine Rückerstattung dieses Betrags.
 
 ###### Art. 7 Schlussbestimmung
 
@@ -86,13 +84,19 @@ verordnet:
 | 15.12.2017 | Art. 2 | geändert | 01.01.2018 | 2017_115 |
 | 12.12.2018 | Art. 2 Abs. 1 | geändert | 01.01.2019 | 2018_120 |
 | 20.10.2021 | Art. 4 Abs. 1 | geändert | 01.01.2022 | 2021_130 |
+| 06.12.2022 | Ingress | geändert | 01.01.2023 | 2022_127 |
+| 06.12.2022 | Art. 4 | aufgehoben | 01.01.2023 | 2022_127 |
+| 06.12.2022 | Art. 6 Abs. 4 | geändert | 01.01.2023 | 2022_127 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.11.2014 | 01.01.2015 | 2014_082 |
+| Ingress | geändert | 06.12.2022 | 01.01.2023 | 2022_127 |
 | Art. 2 | geändert | 14.12.2016 | 01.01.2017 | 2016_168 |
 | Art. 2 | geändert | 15.12.2017 | 01.01.2018 | 2017_115 |
 | Art. 2 Abs. 1 | geändert | 12.12.2018 | 01.01.2019 | 2018_120 |
+| Art. 4 | aufgehoben | 06.12.2022 | 01.01.2023 | 2022_127 |
 | Art. 4 Abs. 1 | geändert | 20.10.2021 | 01.01.2022 | 2021_130 |
+| Art. 6 Abs. 4 | geändert | 06.12.2022 | 01.01.2023 | 2022_127 |
