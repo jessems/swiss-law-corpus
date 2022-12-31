@@ -3,175 +3,131 @@ jurisdiction: "ZH"
 number: "414.253.215"
 title: "Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221445/de"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.215-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23959"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Masterstudiengang in Ergotherapie an der ZHAW
+Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.253.215
+(vom 26. September 2013)[^1][^2]
 
-Studienordnung
-für den Europäischen Masterstudiengang
-in Ergotherapie an der Zürcher Hochschule
-für Angewandte Wissenschaften
-(vom 26. September 2013)1, 2
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
-der ZHAW vom 29. Januar 2008 (RPO)3 den Europäischen Masterstudiengang in Ergotherapie des Departements Gesundheit.
-2 Der Masterstudiengang wird in Kooperation mit nachfolgenden
-Partnerhochschulen durchgeführt:7
-– Hogeschool van Amsterdam, Amsterdam University of Applied
-Sciences, School of Occupational Therapy, Niederlande,
-– Karolinska Institutet, Division of Occupational Therapy, Schweden,
-– University of Brighton, School of Sport and Health Sciences, Vereinigtes Königreich,
-– Universidade da Coruña, Faculty of Health Sciences, Spanien.
-§ 2.5 Einzelheiten zum Studiengang, insbesondere zum Zulassungs- Anhang und
-verfahren, zu den Modulen, zu den zu erreichenden Credits sowie zur «Teaching and
-Masterarbeit, werden in einem Anhang und in «Teaching and Examina- Examination
-Regulations»
-tion Regulations» inklusive deren Ausführungsbestimmungen geregelt.
-Die «Teaching and Examination Regulations» und deren Ausführungsbestimmungen werden von den Kooperationspartnern gemeinsam erlassen und gelten für sämtliche Studierenden im Europäischen Masterstudiengang in Ergotherapie.
+# A. Allgemeine Bestimmungen
 
-1. 10. 22 - 118
+###### § 1 Gegenstand
 
-1
+<sup>1</sup> Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] den Europäischen Masterstudiengang in Ergotherapie des Departements Gesundheit.
 
-414.253.215
+<sup>2</sup> Der Masterstudiengang wird in Kooperation mit nachfolgenden Partnerhochschulen durchgeführt:[^4]
 
-Masterstudiengang in Ergotherapie an der ZHAW
+- Hogeschool van Amsterdam, Amsterdam University of Applied Sciences, School of Occupational Therapy, Niederlande,
+- Karolinska Institutet, Division of Occupational Therapy, Schweden,
+- University of Brighton, School of Sport and Health Sciences, Vereinigtes Königreich,
+- Universidade da Coruña, Faculty of Health Sciences, Spanien.
 
-Studienform
-und
-Studiendauer
+###### § 2[^5] Anhang und «Teaching and Examination Regulations»
 
-§ 3. 1 Der Europäische Masterstudiengang in Ergotherapie wird
-als Teilzeitstudium angeboten.
-2 Der Studiengang umfasst Studienleistungen von 90 Credits. Die
-Regelstudiendauer beträgt vier Semester.
+Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren, zu den Modulen, zu den zu erreichenden Credits sowie zur Masterarbeit, werden in einem Anhang und in «Teaching and Examination Regulations» inklusive deren Ausführungsbestimmungen geregelt. Die «Teaching and Examination Regulations» und deren Ausführungsbestimmungen werden von den Kooperationspartnern gemeinsam erlassen und gelten für sämtliche Studierenden im Europäischen Masterstudiengang in Ergotherapie.
 
-Anrechnung
-von Credits
+###### § 3 Studienform und Studiendauer
 
-§ 4. An der ZHAW oder andernorts erworbene Credits werden
-während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
+<sup>1</sup> Der Europäische Masterstudiengang in Ergotherapie wird als Teilzeitstudium angeboten.
 
-B. Zulassung zum Studium
-Allgemeine
-Voraussetzungen
+<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 Credits. Die Regelstudiendauer beträgt vier Semester.
 
-§ 5.5 1 Zum Masterstudium wird zugelassen, wer
-a. über einen Bachelor-of-Science-Abschluss in Ergotherapie oder
-b. über einen Bachelor-of-Science-Abschluss in einem verwandten
-Fachgebiet gemäss «Teaching and Examination Regulations» und
-deren Ausführungsbestimmungen verfügt.
-2 Bewerberinnen und Bewerber gemäss Abs. 1 lit. b und solche,
-die einen Abschluss in Ergotherapie besitzen, der die Voraussetzungen
-gemäss Abs. 1 lit. a nicht erfüllt, werden anhand schriftlich eingereichter Dokumente nach den Kriterien und dem Verfahren gemäss den
-«Teaching and Examination Regulations» und deren Ausführungsbestimmungen geprüft. Die Studiengangleitung entscheidet über die
-Zulassung.
-§ 6.6
+###### § 4 Anrechnung von Credits
 
-Ausländische
-Bewerberinnen
-und Bewerber
+An der ZHAW oder andernorts erworbene Credits werden während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
 
-§ 7.5 Die Zulassung von Personen mit einem ausländischen Abschluss, der die Anforderungen gemäss § 5 erfüllt, wird einzeln durch
-die Studiengangleitung geprüft. Die Kriterien und das Verfahren für die
-Prüfung schriftlich eingereichter Dokumente werden in den «Teaching
-and Examination Regulations» und deren Ausführungsbestimmungen
-geregelt. Die Studiengangleitung entscheidet über die Zulassung.
+# B. Zulassung zum Studium
 
-Sprachkenntnisse
+###### § 5[^5] Allgemeine Voraussetzungen
 
-§ 8.5 Bewerberinnen und Bewerber müssen Englischkenntnisse
-gemäss den Anforderungen in den «Teaching and Examination Regulations» und deren Ausführungsbestimmungen erfüllen oder einen der
-dort genannten Englischtests bestehen.
-§ 9.6
+<sup>1</sup> Zum Masterstudium wird zugelassen, wer
 
-2
+- a. über einen Bachelor-of-Science-Abschluss in Ergotherapie oder
+- b. über einen Bachelor-of-Science-Abschluss in einem verwandten Fachgebiet gemäss «Teaching and Examination Regulations» und deren Ausführungsbestimmungen verfügt.
 
-Masterstudiengang in Ergotherapie an der ZHAW
+<sup>2</sup> Bewerberinnen und Bewerber gemäss Abs. 1 lit. b und solche, die einen Abschluss in Ergotherapie besitzen, der die Voraussetzungen gemäss Abs. 1 lit. a nicht erfüllt, werden anhand schriftlich eingereichter Dokumente nach den Kriterien und dem Verfahren gemäss den «Teaching and Examination Regulations» und deren Ausführungsbestimmungen geprüft. Die Studiengangleitung entscheidet über die Zulassung.
 
-414.253.215
+###### § 6[^6]
 
-C. Prüfungen und andere Leistungsnachweise
-§ 10. Die zu besuchenden Module für den Masterstudiengang Module und
-werden im Anhang geregelt. Jedes Modul wird mit einem Leistungs- Leistungsnachweise
-nachweis abgeschlossen.
-§ 10 a.4 1 Für Leistungsnachweise in Form einer schriftlichen Ar- Nachbesserung
-beit kann eine Nachbesserung erbracht werden, wenn die «Teaching
-and Examination Regulations» und deren Ausführungsbestimmungen
-und die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsehen.
-2 Eine erfolgreiche Nachbesserung wird mit «bestanden» bewertet.
-§ 11. Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
-Leistungsnachweise des Moduls wiederholen.
-§ 12. Der Beizug von Expertinnen und Experten bei Nachprüfun- Expertinnen
-gen wird in den «Teaching and Examination Regulations» festgelegt. und Experten
+###### § 7[^5] Ausländische Bewerberinnen und Bewerber
 
-D. Studienabschluss und Masterdiplom
-§ 13. Das Studium gilt als bestanden, wenn
-a. alle im Anhang vorgeschriebenen Module bestanden sind,
-b. 90 Credits erreicht sind.
+Die Zulassung von Personen mit einem ausländischen Abschluss, der die Anforderungen gemäss § 5 erfüllt, wird einzeln durch die Studiengangleitung geprüft. Die Kriterien und das Verfahren für die Prüfung schriftlich eingereichter Dokumente werden in den «Teaching and Examination Regulations» und deren Ausführungsbestimmungen geregelt. Die Studiengangleitung entscheidet über die Zulassung.
 
-Abschluss
+###### § 8[^5] Sprachkenntnisse
 
-§ 14. Der Europäische Masterstudiengang wird mit dem Titel Titel
-«Europäischer Master of Science ZFH in Ergotherapie» abgeschlossen.
-§ 15. Beim Abschluss des Studiums wird keine Abschlussnote Abschlussbestimmt. Eine ECTS-Einstufungstabelle gemäss § 57 RPO3 wird nicht prädikat
-erstellt. Als Abschlussbewertung wird im Diplomzeugnis das Prädikat
-«bestanden» ausgewiesen.
+Bewerberinnen und Bewerber müssen Englischkenntnisse gemäss den Anforderungen in den «Teaching and Examination Regulations» und deren Ausführungsbestimmungen erfüllen oder einen der dort genannten Englischtests bestehen.
 
-1
+###### § 9[^6]
 
-OS 68, 440; Begründung siehe ABl 2013-10-11. Vom Fachhochschulrat genehmigt am 1. Oktober 2013.
-2 Inkrafttreten: 1. Januar 2014.
-3 LS 414.252.3.
-1. 10. 22 - 118
+# C. Prüfungen und andere Leistungsnachweise
 
-3
+###### § 10 Module und Leistungsnachweise
 
-414.253.215
+Die zu besuchenden Module für den Masterstudiengang werden im Anhang geregelt. Jedes Modul wird mit einem Leistungsnachweis abgeschlossen.
 
-4
+###### § 10a[^7] Nachbesserung
 
-Masterstudiengang in Ergotherapie an der ZHAW
+<sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit kann eine Nachbesserung erbracht werden, wenn die «Teaching and Examination Regulations» und deren Ausführungsbestimmungen und die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsehen.
 
-Eingefügt durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft
-seit 1. Januar 2018.
-5 Fassung gemäss B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft
-seit 1. Januar 2018.
-6 Aufgehoben durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In
-Kraft seit 1. Januar 2018.
-7 Fassung gemäss B vom 2. Juni 2022 (OS 77, 428; ABl 2022-08-19). In Kraft seit
-1. Oktober 2022.
+<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit «bestanden» bewertet.
 
-4
+###### § 11 Wiederholung
 
-Masterstudiengang in Ergotherapie an der ZHAW
+Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen.
 
-414.253.215
+###### § 12 Expertinnen und Experten
 
-Anhang7
-zur Studienordnung für den Europäischen
-Masterstudiengang in Ergotherapie an der Zürcher
-Hochschule für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
-die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Der Beizug von Expertinnen und Experten bei Nachprüfungen wird in den «Teaching and Examination Regulations» festgelegt.
+
+# D. Studienabschluss und Masterdiplom
+
+###### § 13 Abschluss
+
+Das Studium gilt als bestanden, wenn
+
+- a. alle im Anhang vorgeschriebenen Module bestanden sind,
+- b. 90 Credits erreicht sind.
+
+###### § 14[^8] Titel
+
+Der Europäische Masterstudiengang wird mit dem Titel «Europäischer Master of Science ZHAW in Ergotherapie» abgeschlossen.
+
+###### § 15 Abschlussprädikat
+
+Beim Abschluss des Studiums wird keine Abschlussnote bestimmt. Eine ECTS-Einstufungstabelle gemäss § 57 RPO[^3] wird nicht erstellt. Als Abschlussbewertung wird im Diplomzeugnis das Prädikat «bestanden» ausgewiesen.
+
+# Anhang[^4] zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
 Zürcher Hochschule für Angewandte Wissenschaften
+
 Ressort Bildung
+
 Gertrudstrasse 15
+
 Postfach
+
 8400 Winterthur
+
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 10. 22 - 118
-
-5
+[^1]: OS 68, 440; Begründung siehe ABl 2013-10-11. Vom Fachhochschulrat genehmigt am 1. Oktober 2013.
+[^2]: Inkrafttreten: 1. Januar 2014.
+[^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 428; ABl 2022-08-19). In Kraft seit 1. Oktober 2022.
+[^5]: Fassung gemäss B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
+[^6]: Aufgehoben durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
+[^7]: Eingefügt durch B vom 24. August 2017 (OS 72, 618; ABl 2017-10-27). In Kraft seit 1. Januar 2018.
+[^8]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 428; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
