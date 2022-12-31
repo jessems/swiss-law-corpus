@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/214991/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zur
 Personalverordnung *
 (StKB PeV)
-vom 13. April 1999 (Stand 1. April 2022)
+vom 13. April 1999 (Stand 1. Januar 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November
 1998, *
@@ -52,8 +52,9 @@ entscheidet die Standeskommission.
 Die Standeskommission ist über vorgenommene Anstellungen zu informieren.
 4
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 172.311
 Art. 2 *
@@ -1183,13 +1184,31 @@ Art. 52 *
 
 Zeiterfassung
 
+Für die geleistete Arbeitszeit ist eine elektronische Zeiterfassung zu führen.
+Der Departementsvorsteher kann eine projekt- oder aufgabenbezogene
+Zeiterfassung anordnen. *
 1
-
-Für die geleistete Arbeitszeit ist eine Zeiterfassung zu führen.
 
 2
 
 Die Zeiterfassung ist vom Vorgesetzten zu kontrollieren.
+
+Folgende Zeiterfassungsarten unterliegen der Visierung durch den Vorgesetzten: *
+3
+
+a)
+b)
+c)
+d)
+
+Absenzen, namentlich wegen Ferien, Urlaub, Weiterbildung, Krankheit oder Unfall,
+Anordnung und Bezug von Überstunden,
+Arbeitszeiten im Stundenlohn und
+angeordnete Zeiterfassung für Projekte oder bestimmte Arbeiten.
+
+Das Finanzdepartement legt das Zeiterfassungssystem, die Modalitäten
+der Erfassung, das Verfahren und die Visumsregelung für die obersten Kader im Rahmen einer Weisung fest. *
+4
 
 Art. 53
 
@@ -1214,6 +1233,12 @@ Die wöchentliche Arbeitszeit kann mit Zustimmung des Departementsvorstehers um 
 um fünf Tage.
 1
 
+21
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
 Die wöchentliche Sollarbeitszeit kann in besonderen Fällen, namentlich bei
 saisonalen Schwankungen und zum Ausgleich von Zeitguthaben, in einzelnen Departementen oder Amtsstellen angepasst werden, wobei die Büroöffnungszeiten, die Blockzeiten sowie allfällige Schalteröffnungszeiten zu berücksichtigen sind. Zuständig dafür ist der Departementsvorsteher. *
 2
@@ -1225,12 +1250,6 @@ zu melden.
 4
 
 …*
-
-21
-
-172.311
-
-Kanton Appenzell Innerrhoden
 
 Art. 54a * Bandbreitenmodell
 Die Mitarbeitenden der Funktionsstufen 1 bis 14 können als Sollarbeitszeit
@@ -1248,8 +1267,9 @@ Es besteht kein Anspruch auf eine Bewilligung.
 3
 
 Art. 54b * Vertrauensarbeitszeit
-Mitarbeitende mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit befreit. Sie können Überstunden und Gleitzeit weder generieren noch
-kompensieren.
+Mitarbeitende mit Vertrauensarbeitszeit können Überstunden und Gleitzeit
+weder generieren noch kompensieren. Sie sind von der Erfassung der
+Arbeitszeit befreit, ausser für Absenzen und angeordnete projekt- oder aufgabenbezogene Zeiterfassungen. *
 1
 
 Mitarbeitende der Funktionsstufen 15 und 16 haben Vertrauensarbeitszeit. *
@@ -1260,6 +1280,12 @@ Vertrauensarbeitszeit ist während eines Kalenderjahres beizubehalten. Wird
 das Modell der Vertrauensarbeit gewählt, steht das Bandbreitenmodell nicht
 zur Verfügung.
 3
+
+22
+
+Kanton Appenzell Innerrhoden
+
+172.311
 
 Anstelle der Kompensationsmöglichkeit für Überstunden und Gleitzeit kann
 Mitarbeitenden mit Vertrauensarbeitszeit, ausser solchen der Funktionsstufen 15 und 16, eine Entschädigung in Form einer jährlichen Barvergütung
@@ -1276,12 +1302,6 @@ Die Mitarbeitenden können in Absprache mit dem Vorgesetzten ihre täglichen Arb
 Der Departementsvorsteher kann für bestimmte Funktionen, Amts- und
 Dienststellen einheitliche Arbeitszeiten anordnen.
 2
-
-22
-
-Kanton Appenzell Innerrhoden
-
-172.311
 
 Bei der Kantonspolizei ist der Polizeikommandant für die Festlegung der
 Arbeitszeitregelung zuständig.
@@ -1315,6 +1335,12 @@ Art. 55b * Geschäftszeiten und Blockzeiten
 Als Geschäftszeit wird die Zeit zwischen dem frühestmöglichen Arbeitsbeginn und dem spätestmöglichen Arbeitsschluss bezeichnet. Sie gilt für Werktage und umfasst die Zeit von 06.00 Uhr bis 20.00 Uhr.
 1
 
+23
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
 Während der Blockzeit müssen grundsätzlich alle Mitarbeitenden anwesend sein. Sie gilt für Werktage und umfasst die Zeit von 08.30 Uhr bis
 11.30 Uhr und von 14.00 Uhr bis 16.30 Uhr.
 2
@@ -1327,12 +1353,6 @@ In Ausnahmefällen kann mit Bewilligung des Vorgesetzten von den Geschäfts- und
 Abweichungen, die sich auf ganze Ämter und Dienststellen beziehen, die
 Standeskommission.
 4
-
-23
-
-172.311
-
-Kanton Appenzell Innerrhoden
 
 Art. 55c * Arbeitszeitsaldo
 Die Differenz zwischen der Sollarbeitszeit und der geleisteten Arbeitszeit
@@ -1370,6 +1390,12 @@ Büroöffnungszeiten
 Während der Büroöffnungszeiten sind die Büros der kantonalen Verwaltung telefonisch erreichbar und stehen für Besuche offen, für individuelle Beratungen auf Voranmeldung.
 1
 
+24
+
+Kanton Appenzell Innerrhoden
+
+172.311
+
 Die Bürozeiten umfassen an Werktagen die Zeiten von 08.00 Uhr bis 12.00
 Uhr und von 13.30 Uhr bis 17.00 Uhr. Ausgenommen sind Werktage, an denen die Verwaltung als geschlossen gilt.
 2
@@ -1383,12 +1409,7 @@ Für die Polizei, das Spital und die Heime gelten die dortigen Regelungen
 über die Erreichbarkeit und die Öffnungszeiten.
 4
 
-24
-
-Kanton Appenzell Innerrhoden
 Art. 58 *
-
-172.311
 
 Arbeitsverhinderung
 
@@ -1416,6 +1437,12 @@ Art. 58a * Änderung geplanter Arbeitszeiten
 Wird die Arbeitskraft für geplante Zeiten nicht benötigt, kann der Vorgesetzte Änderungen im Arbeitsplan anordnen, wenn erforderlich auch kurzfristig.
 1
 
+25
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
 VIII.B. Überstunden und Zeitguthaben
 Art. 59 *
 
@@ -1431,12 +1458,6 @@ Anordnung
 
 Arbeitsstunden ausserhalb der Geschäftszeit werden als Überstunden bezeichnet und sind vom Vorgesetzten ausdrücklich im Voraus anzuordnen.
 1
-
-25
-
-172.311
-
-Kanton Appenzell Innerrhoden
 
 Der Departementsvorsteher visiert die angeordneten und tatsächlich geleisteten Überstunden.
 2
@@ -1478,6 +1499,12 @@ Die Departementsvorsteher können für Ämter oder Dienststellen mit saisonalen 
 Zeitpunkt als den Anfang eines Kalenderjahres festlegen.
 2
 
+26
+
+Kanton Appenzell Innerrhoden
+
+172.311
+
 Art. 62a * Abbau Überstunden und Zeitguthaben
 Der Abbau eines Überhangs bei den Überstunden oder von Zeitguthaben
 ist im Voraus mit dem Vorgesetzten abzusprechen.
@@ -1494,12 +1521,7 @@ Folgejahres ausgeglichen werden, andernfalls kann ein entsprechender
 Lohnabzug erfolgen.
 1
 
-26
-
-Kanton Appenzell Innerrhoden
 2
-
-172.311
 
 Ein Zeitdefizit wird mit Überstunden verrechnet.
 
@@ -1526,8 +1548,12 @@ Sitzungen ausserhalb der beruflichen Funktion sind ausserhalb der Arbeitszeit ab
 Nebenerwerb. *
 4
 
+27
+
+172.311
 Art. 64
 
+Kanton Appenzell Innerrhoden
 Grundsatz
 
 Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Entschädigung der
@@ -1548,13 +1574,6 @@ Art. 65 *
 …
 
 Art. 65a * …
-
-27
-
-172.311
-
-Kanton Appenzell Innerrhoden
-
 Art. 65b *
 Art. 66 *
 
@@ -1576,9 +1595,14 @@ das Dienstreglement der Kantonspolizei gehen diesem Beschluss vor.
 
 2
 
+28
+
 …*
 
+Kanton Appenzell Innerrhoden
 3
+
+172.311
 
 …*
 
@@ -1596,12 +1620,6 @@ Im Rahmen der Besoldungsrevision vom 3. November 2020 werden die
 Stellen unter Beibehaltung der bisherigen Löhne in die Struktur mit 16 Funktionsstufen überführt. Vorbehalten bleiben allfällige Lohnerhöhungen für das
 Jahr 2021.
 1
-
-28
-
-Kanton Appenzell Innerrhoden
-
-172.311
 
 Mitarbeitende, die mit der Zuweisung ihrer Stelle nicht einverstanden sind,
 können beim Departementsvorsteher ein begründetes Wiedererwägungsgesuch stellen. Der Departementsvorsteher holt eine schriftliche Stellungnahme des Personalamts ein und bespricht die Sache im Bedarfsfall mit dem
@@ -4494,6 +4512,56 @@ aufgehoben
 
 2022-9
 
+06.12.2022
+
+01.01.2023
+
+Art. 52 Abs. 1
+
+geändert
+
+2022-46
+
+06.12.2022
+
+01.01.2023
+
+Art. 52 Abs. 3
+
+eingefügt
+
+2022-46
+
+06.12.2022
+
+01.01.2023
+
+Art. 52 Abs. 4
+
+eingefügt
+
+2022-46
+
+06.12.2022
+
+01.01.2023
+
+Art. 54b Abs. 1
+
+geändert
+
+2022-46
+
+03.01.2023
+
+01.01.2023
+
+Anhang 2
+
+Inhalt geändert
+
+2023-1
+
 38
 
 172.311
@@ -6479,6 +6547,36 @@ geändert
 
 -
 
+Art. 52 Abs. 1
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+2022-46
+
+Art. 52 Abs. 3
+
+06.12.2022
+
+01.01.2023
+
+eingefügt
+
+2022-46
+
+Art. 52 Abs. 4
+
+06.12.2022
+
+01.01.2023
+
+eingefügt
+
+2022-46
+
 Art. 53 Abs. 3
 
 21.11.2017
@@ -6559,6 +6657,31 @@ eingefügt
 
 -
 
+Art. 54b Abs. 1
+
+06.12.2022
+
+01.01.2023
+
+geändert
+
+2022-46
+
+44
+
+172.311
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 54b Abs. 2
 
 03.11.2020
@@ -6598,21 +6721,6 @@ Art. 55
 geändert
 
 -
-
-44
-
-172.311
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 55
 
@@ -6914,6 +7022,22 @@ eingefügt
 
 -
 
+45
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Titel IX.
 
 21.11.2017
@@ -6953,22 +7077,6 @@ Art. 63 Abs. 2
 geändert
 
 -
-
-45
-
-172.311
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 63 Abs. 3
 
@@ -7270,6 +7378,21 @@ aufgehoben
 
 -
 
+46
+
+172.311
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 73
 
 01.07.2003
@@ -7309,21 +7432,6 @@ Art. 73a
 eingefügt
 
 2020-56
-
-46
-
-172.311
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 74
 
@@ -7365,6 +7473,16 @@ Inhalt geändert
 
 2021-54
 
+Anhang 2
+
+03.01.2023
+
+01.01.2023
+
+Inhalt geändert
+
+2023-1
+
 47
 
 172.311-A2
@@ -7372,7 +7490,7 @@ Inhalt geändert
 Kanton Appenzell Innerrhoden
 
 Anhang: Funktionsstufen
-(Stand 1. Januar 2022)
+(Stand 1. Januar 2023)
 
 Lohnbänder der Funktionsstufen
 
@@ -7386,160 +7504,160 @@ Lohnmaximum
 
 Fr.
 
-48'204.--
+49'156.--
 
 Fr.
 
-67'470.--
+68’818.--
 
 2
 
 Fr.
 
-50'492.--
+51’491.--
 
 Fr.
 
-73'203.--
+74’662.--
 
 3
 
 Fr.
 
-53'261.--
+54’322.--
 
 Fr.
 
-79'898.--
+81’484.--
 
 4
 
 Fr.
 
-56'589.--
+57’718.--
 
 Fr.
 
-87'711.--
+89’463.--
 
 5
 
 Fr.
 
-60'554.--
+61’758.--
 
 Fr.
 
-96'876.--
+98’813.--
 
 6
 
 Fr.
 
-65'247.--
+66’545.--
 
 Fr.
 
-104'390.--
+106’472.--
 
 7
 
 Fr.
 
-70'798.--
+72’201.--
 
 Fr.
 
-113'269.--
+115’521.--
 
 8
 
 Fr.
 
-77'337.--
+78’879.--
 
 Fr.
 
-123'734.--
+126’207.--
 
 9
 
 Fr.
 
-83'915.--
+85’584.--
 
 Fr.
 
-134'251.--
+136’935.--
 
 10
 
 Fr.
 
-90'415.--
+92’216.--
 
 Fr.
 
-144'664.--
+147’546.--
 
 11
 
 Fr.
 
-96'746.--
+98’672.--
 
 Fr.
 
-154'791.--
+157’875.--
 
 12
 
 Fr.
 
-102'791.--
+104’839.--
 
 Fr.
 
-164'463.--
+167’742.--
 
 13
 
 Fr.
 
-108'446.--
+110’605.--
 
 Fr.
 
-173’511.--
+176’968.--
 
 14
 
 Fr.
 
-113'594.--
+115’859.--
 
 Fr.
 
-181'740.--
+185’374.--
 
 15
 
 Fr.
 
-118'989.--
+121’362.--
 
 Fr.
 
-190'372.--
+194’179.--
 
 16
 
 Fr.
 
-124'644.--
+127’127.--
 
 Fr.
 
-199'420.--
+203’403.--
 
 1
