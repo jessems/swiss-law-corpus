@@ -1,21 +1,21 @@
 ---
 jurisdiction: "BL"
 number: "786.211"
-title: "Verordnung über die Öl- und Gasfeuerungskontrolle der Gemeinden"
+title: "Verordnung über die Feuerungskontrolle der Gemeinden"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/223563/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/259033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3552"
 format: "pdf"
 ---
 
-1
-
 786.211
 
+1
+
 Verordnung
-über die Öl- und Gasfeuerungskontrolle der Gemeinden
-Vom 8. September 1992 (Stand 1. September 2019)
+über die Feuerungskontrolle der Gemeinden * (VFkG)
+Vom 8. September 1992 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -24,32 +24,36 @@ beschliesst:
 Geltungsbereich
 1
 Diese Verordnung regelt die Kontrolle der Öl- und Gasfeuerungsanlagen
-nach Anhang 3 der Luftreinhalte-Verordnung vom 16. Dezember 19852) mit einer Feuerungswärmeleistung (FWL) bis 1000 kW.
+nach Anhang 3 der Luftreinhalte-Verordnung vom 16. Dezember 19852) mit einer Feuerungswärmeleistung (FWL) bis 1000 kW sowie die Kontrolle von Holzfeuerungsanlagen mit einer FWL bis 70 kW gemäss Art. 13 Abs. 3 Bst. a und
+solche gemäss Anhang 3 Ziff. 22 Bst. f der Luftreinhalte-Verordnung. *
 § 2*
 Durchführung der Kontrollen
 1
-Die Gemeinden sorgen dafür, dass die Öl- und Gasfeuerungsanlagen periodisch nach den Vorgaben der Luftreinhalte-Verordnung kontrolliert werden.
-Die Kontrollmessungen können durch Beauftragte der Gemeinde oder im Rahmen von Servicearbeiten durchgeführt werden. *
+Die Gemeinden sorgen dafür, dass die Öl-, Gas- und Holzfeuerungsanlagen
+nach den Vorgaben der Luftreinhalte-Verordnung gemessen und kontrolliert
+oder nur kontrolliert werden. Die Messungen und Kontrollen können durch Beauftragte der Gemeinden oder im Rahmen von Service- bzw. Reinigungsarbeiten durchgeführt werden. *
+1bis
+Zur Durchführung der administrativen Arbeiten bei der Umsetzung der Holzfeuerungskontrolle können die Gemeinden: *
+a.
+einen Zweckverband oder eine Anstalt gründen, der bzw. die allen
+Gemeinden offen steht;
+b.
+eine fachlich kompetente Geschäftsstelle3) beauftragen.
+1ter
+Bei Bedarf können die Gemeinden auch zur Durchführung der Öl- und Gasfeuerungskontrollen Strukturen im Sinne von Abs. 1bis vorsehen. *
 2
-Die Messungen müssen nach den Empfehlungen des BAFU und allfälligen
-ergänzenden Weisungen des Lufthygieneamtes beider Basel durchgeführt
-werden.
-3
-Die Personen-, Adress-, Anlagen-, und Messdaten müssen in der zentralen
-Feuerungsdatenbank gemäss § 10 Abs.3 nach den Weisungen des Lufthygieneamtes beider Basel erfasst und laufend aktualisiert werden. Die Bewirtschaftung dieser Daten liegt in der Verantwortung der Gemeinde.
-4
-Zugriffsberechtigungen auf die zentrale Datenbank haben die Gemeinde und
-die von der Gemeinde für die Feuerungskontrolle beauftragte Person.
-5
-In Gemeinden mit liberalisierter Feuerungskontrolle kann die Gemeinde auch
-vom Lufthygieneamt beider Basel qualifizierte Unternehmen und Personen zur
-Dateneingabe berechtigen.
-§ 3
-Grenzwerte
-1
-Die Grenzwerte richten sich nach der Luftreinhalte-Verordnung.
-1) GS 29.276, SGS 100
-2) SR 814.318.142.1
+Die Messungen und Kontrollen müssen nach den Empfehlungen des BAFU4) und allfälligen ergänzenden Weisungen des Lufthygieneamts beider Basel
+durchgeführt werden. *
+
+1)
+2)
+3)
+4)
+
+GS 29.276, SGS 100
+SR 814.318.142.1
+Geschäftsstelle Feuerungskontrolle.
+Bundesamt für Umwelt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -59,15 +63,34 @@ GS 31.118
 
 2
 
+Das Lufthygieneamt beider Basel: *
+a.
+legt den Umfang der Kontrollen bei Holzfeuerungsanlagen gemäss Anhang 3 Ziff. 22 Bst. f der Luftreinhalte-Verordnung5) fest;
+b.
+kann die Gemeinden beim Aufbau einer Geschäftsstelle zur Kontrolle der
+Feuerungsanlagen fachlich unterstützen.
+3
+Wer Kontrollen oder Messungen gemäss Abs. 1 durchführt, ist verpflichtet,
+die Personen-, Adress-, Anlagen- sowie Kontroll- und Messdaten in der zentralen Feuerungsdatenbank gemäss § 10 Abs. 3 nach den Weisungen des Lufthygieneamts beider Basel zu erfassen und laufend zu aktualisieren. Die Bewirtschaftung dieser Daten liegt unter Beachtung der Informations- und Datenschutzgesetzgebung6) in der Verantwortung der Gemeinden oder der durch sie
+Beauftragten. *
+4
+Zugriffsberechtigungen auf die zentrale Datenbank haben die Gemeinden
+und die von der Gemeinden für die Feuerungskontrolle Beauftragten. *
+5
+In Gemeinden mit liberalisierter Feuerungskontrolle können auch vom Lufthygieneamt beider Basel qualifizierte Unternehmen und Personen zur Dateneingabe berechtigt werden. *
+2bis
+
+§ 3
+Grenzwerte
+1
+Die Grenzwerte richten sich nach der Luftreinhalte-Verordnung7). *
+2
 ... *
+3
 Bei Heizkesseln mit einer Absicherungstemperatur wärmeträgerseitig von
-über 110 °C, bei denen die Anforderungen an die Abgasverluste nach Anhang
-3 Ziffern 414 Abs. 1 oder 63 Abs. 1 der Luftreinhalte-Verordnung technisch
+über 110 °C, bei denen die Anforderungen an die Abgasverluste nach Anhang 3 Ziff. 414 Abs. 1 oder 63 Abs. 1 der Luftreinhalte-Verordnung8) technisch
 oder betrieblich nicht möglich oder wirtschaftlich nicht tragbar sind, kann die
 Bau- und Umweltschutzdirektion mildere Grenzwerte festlegen. *
-2
-3
-
 § 4*
 Massnahmen und Fristen bei Überschreitung der Grenzwerte
 1
@@ -78,7 +101,25 @@ so verfügt die Gemeinde oder die von ihr beauftragte Person die Einregulierung 
 Einregulierung führt eine Servicefirma eine Kontrollmessung durch und meldet
 die Messergebnisse der Gemeinde oder der von der Gemeinde für die
 Feuerungskontrolle beauftragten Person. *
+
+5)
+6)
+7)
+8)
+
+SR 814.318.142.1
+SGS 162
+SR 814.318.142.1
+SR 814.318.142.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.118
+
+786.211
+
 3
+
 Führt eine Servicefirma die Kontrollmessung durch, so kann sie die Einregulierung mit dem Einverständnis der Anlagebesitzerin oder des Anlagebesitzers
 im Anschluss daran vornehmen. Die Servicefirma führt eine Kontrollmessung
 durch und meldet die Messergebnisse der Gemeinde oder der von der
@@ -90,6 +131,9 @@ Anlage. Sie setzt dafür in der Regel eine Frist von 2 Jahren. Bei erheblichen
 Grenzwertüberschreitungen wird die Sanierungsfrist verkürzt. *
 5
 Verursacht die Anlage in der Umgebung übermässige Immissionen, so verkürzt die Gemeinde oder die von ihr beauftragte Person die Sanierungsfrist.
+5bis
+Führt der Betrieb einer Feuerungsanlage zu Klagen wegen Immissionen, ist
+die Gemeinde berechtigt, eine Kontrolle der Anlage ausserhalb der periodischen Kontrollen durchzuführen oder durchführen zu lassen. *
 6
 Die Gemeinde kann die Sanierungsfrist in begründeten Fällen auf höchstens
 5 Jahre verlängern. Im Rahmen der periodischen Kontrollen und Nachregulierungen muss sichergestellt werden, dass die Emissionen und Abgasverluste so
@@ -98,37 +142,68 @@ gering wie möglich bleiben. *
 Die Sanierungsfrist kann auf höchstens 10 Jahre verlängert werden, wenn bei
 Öl- oder Gasfeuerungen ausschliesslich der Grenzwert für den Abgasverlust
 überschritten wird. *
+3
+
 § 5*
 
 …
 
 § 6*
-Gebühren
+Gebühren und Kosten *
 1
-Die Gemeinden legen für ihre Leistungen kostendeckende Gebühren fest.
+Die Gemeinden legen für die in ihrem Auftrag durchgeführten Feuerungskontrollen kostendeckende Gebühren fest, die insbesondere sämtliche
+administrativen Arbeiten inklusive der Datenpflege in der kantonalen
+Feuerungsdatenbank sowie die eigentliche Kontrolltätigkeit berücksichtigen. *
 2
 Die Gemeinden können den Servicefirmen für die von ihnen gemessenen Anlagen eine Gebühr zur Deckung ihres administrativen Aufwandes in Rechnung
 stellen.
+3
+Die Kontrollkosten für ausserordentliche Kontrollen von Feuerungsanlagen
+gemäss § 4 Abs. 5bis trägt: *
+a.
+die Gemeinde, wenn die Kontrolle zu keinen Beanstandungen Anlass
+gibt;
+b.
+die Anlagenbetreiberin oder der Anlagenbetreiber der Feuerungsanlage,
+wenn bei der Kontrolle Mängel an der Anlage festgestellt oder unzulässige Brennstoffe verfeuert werden.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.118
 
 786.211
 
-3
+4
+
+Die Gemeinden können in ihren kommunalen Feuerungsreglementen regeln,
+dass die Gebühren für die Feuerungskontrollen und diejenigen für diesbezüglich ausserordentliche Kontrollen von der Geschäftsstelle Feuerungskontrolle in
+Rechnung gestellt werden. *
+5
+Führt die Geschäftsstelle Feuerungskontrolle im Auftrag der Gemeinde
+Feuerungskontrollen und ausserordentliche Kontrollen durch, kann sie für eine
+Kontrolle administrative Kosten in Rechnung stellen. *
+4
+
 § 7*
 
 …
 
 § 8*
-Qualifikation der zu Messungen berechtigten Personen
+
+Qualifikation der zu Kontrollen und Messungen berechtigten
+Personen *
 1
-Personen, welche Kontrollmessungen durchführen, müssen die Berufsprüfung als Feuerungskontrolleurin oder Feuerungskontrolleur bzw. als
-Feuerungsfachfrau oder Feuerungsfachmann bestanden haben. Die zugelassenen Personen werden vom Lufthygieneamt beider Basel in der zentralen Datenbank erfasst.
+Personen, welche amtliche Feuerungskontrollen durchführen, müssen für die
+spezifischen Messungen oder Kontrollen dafür anerkannte Ausbildungen absolviert haben und diese mit Fachausweisen oder Zertifikatsabschlüssen belegen. Die für die amtlichen Feuerungskontrollen qualifizierten Personen werden
+auf ihren Antrag vom Lufthygieneamt beider Basel in der zentralen Datenbank
+erfasst. *
+2
+Personen, bei welchen wiederholt Mängel bei der Feuerungskontrolle festgestellt werden, können aus der zentralen Datenbank gestrichen werden. *
 § 9*
 Messgeräte
 1
-Für die Kontrollen dürfen nur die vom Bundesamt für Metrologie METAS typengeprüften Messgeräte verwendet werden.
+Für die Kontrollmessungen dürfen nur die vom Eidgenössischen Institut für
+Metrologie (METAS) typengeprüften Messgeräte verwendet werden. *
 2
 Die Messgeräte müssen jährlich revidiert und von den von METAS zugelassenen Labors kontrolliert werden.
 § 10 *
@@ -138,25 +213,52 @@ Die Bau- und Umweltschutzdirektion hat die Aufsicht über die Feuerungskontrolle
 2
 Das Lufthygieneamt beider Basel und die Gemeinden können zur Qualitätssicherung stichprobenweise Nachkontrollen durchführen oder durchführen lassen.
 3
-Das Lufthygieneamt beider Basel führt eine zentrale Feuerungsdatenbank, in
-welcher die zur Durchführung von Feuerungskontrollen notwendigen Personen-, Adress-, Anlagen-, und Messdaten erfasst sind. Es regelt die Berechti gung auf diese Daten so, dass die Gemeinden jeweils nur Zugriff auf ihr
-Gemeindegebiet haben.
+Das Lufthygieneamt beider Basel führt unter Beachtung der Informations- und
+Datenschutzgesetzgebung9) eine zentrale Feuerungsdatenbank, in welcher die
+zur Durchführung von Feuerungskontrollen notwendigen Personen-, Adress-,
+Anlagen- und Messdaten erfasst sind. Es regelt die Zugriffsberechtigung auf
+die Feuerungsdatenbank so, dass die Gemeinden sowie die von ihr Beauftragten oder von ihr gemäss § 2 Abs. 5 Berechtigten jeweils nur Zugriff auf die Daten der von ihnen kontrollierten Anlagen haben. *
+9) SGS 162
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.118
+
+5
+
+786.211
+
+Holzfeuerungen sind dem Lufthygieneamt beider Basel durch die Erstbetreiberinnen und Erstbetreiber oder diejenigen Personen zu melden, welche die
+Holzfeuerungen installieren, in Betrieb nehmen, warten, sanieren, reinigen
+oder kontrollieren. *
 4
 Die zur Durchführung von Feuerungskontrollen notwendigen Personendaten
 können aus anderen kantonalen Datenbanken bezogen werden.
 5
-Die periodisch aktualisierten Personendaten umfassen ausschliesslich Angaben über Eigentümer, Betreiber oder Ansprechperson einer Feuerungsanlage
-zwecks Erleichterung der Kontaktaufnahme.
+Die Daten gemäss Abs. 4 umfassen ausschliesslich Angaben über Eigentümer, Betreiber oder Ansprechperson einer Feuerungsanlage zwecks Erleichterung der Kontaktaufnahme. *
+3bis
+
+§ 10bis * Übergangsbestimmungen
+1
+Die Gemeinden:
+a.
+passen ihre Öl- und Gasfeuerungsreglemente spätestens bis am 30. Juni 2024 an;
+b.
+stellen die Holzfeuerungskontrolle ab der Heizperiode 2024/2025 sicher.
+2
+Gelingt es den Gemeinden nicht, die Holzfeuerungskontrolle bis zur Heizperiode 2024/2025 sicherzustellen, wird der Kanton zulasten dieser Gemeinden
+die Holzfeuerungskontrollen veranlassen.
 § 11
 Aufhebung bisherigen Rechts
 1
-Das Reglement vom 7. Mai 19863) der Volkswirtschafts- und Sanitätsdirektion
-und der Bau- und Landwirtschaftsdirektion über die Kontrolle der Öl- und Gasfeuerungen in den Gemeinden wird aufgehoben.
+Das Reglement vom 7. Mai 198610) der Volkswirtschafts- und Sanitätsdirektion und der Bau- und Landwirtschaftsdirektion über die Kontrolle der Öl- und
+Gasfeuerungen in den Gemeinden wird aufgehoben.
 § 12
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Oktober 1992 in Kraft.
-3) GS 29.244, SGS 786.211
+
+10) GS 29.244, SGS 786.211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -164,7 +266,7 @@ GS 31.118
 
 786.211
 
-4
+6
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -201,46 +303,6 @@ GS 33.666
 
 01.06.1999
 
-§4
-
-totalrevidiert
-
-GS 33.666
-
-18.05.1999
-
-01.06.1999
-
-§4
-
-totalrevidiert
-
-GS 33.666
-
-18.05.1999
-
-01.06.1999
-
-§5
-
-aufgehoben
-
-GS 33.666
-
-18.05.1999
-
-01.06.1999
-
-§5
-
-aufgehoben
-
-GS 33.666
-
-18.05.1999
-
-01.06.1999
-
 §5
 
 aufgehoben
@@ -254,46 +316,6 @@ GS 33.666
 §6
 
 totalrevidiert
-
-GS 33.666
-
-18.05.1999
-
-01.06.1999
-
-§6
-
-totalrevidiert
-
-GS 33.666
-
-18.05.1999
-
-01.06.1999
-
-§6
-
-totalrevidiert
-
-GS 33.666
-
-18.05.1999
-
-01.06.1999
-
-§7
-
-aufgehoben
-
-GS 33.666
-
-18.05.1999
-
-01.06.1999
-
-§7
-
-aufgehoben
 
 GS 33.666
 
@@ -321,46 +343,6 @@ GS 37.576
 
 01.09.2011
 
-§2
-
-totalrevidiert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§2
-
-totalrevidiert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 3 Abs. 2
-
-aufgehoben
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 3 Abs. 2
-
-aufgehoben
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
 § 3 Abs. 2
 
 aufgehoben
@@ -372,46 +354,6 @@ GS 37.576
 01.09.2011
 
 § 3 Abs. 3
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 3 Abs. 3
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 3 Abs. 3
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 4 Abs. 2
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 4 Abs. 2
 
 geändert
 
@@ -441,67 +383,7 @@ GS 37.576
 
 01.09.2011
 
-§ 4 Abs. 3
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 4 Abs. 3
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
 § 4 Abs. 4
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 4 Abs. 4
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 4 Abs. 4
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 4 Abs. 6
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 4 Abs. 6
 
 geändert
 
@@ -531,63 +413,6 @@ GS 37.576
 
 01.09.2011
 
-§ 4 Abs. 7
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 4 Abs. 7
-
-geändert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§8
-
-totalrevidiert
-
-GS 37.576
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 31.118
-
-786.211
-
-5
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-21.06.2011
-
-01.09.2011
-
-§8
-
-totalrevidiert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
 §8
 
 totalrevidiert
@@ -599,46 +424,6 @@ GS 37.576
 01.09.2011
 
 §9
-
-totalrevidiert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§9
-
-totalrevidiert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§9
-
-totalrevidiert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 10
-
-totalrevidiert
-
-GS 37.576
-
-21.06.2011
-
-01.09.2011
-
-§ 10
 
 totalrevidiert
 
@@ -664,15 +449,292 @@ geändert
 
 GS 2019.024
 
+13.12.2022
+
+01.01.2023
+
+Erlasstitel
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 2 Abs. 1bis
+
+eingefügt
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 2 Abs. 1ter
+
+eingefügt
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 2 Abs. 2bis
+
+eingefügt
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 2 Abs. 4
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 2 Abs. 5
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 4 Abs. 5bis
+
+eingefügt
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§6
+
+Titel geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 6 Abs. 3
+
+eingefügt
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 6 Abs. 4
+
+eingefügt
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 6 Abs. 5
+
+eingefügt
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§8
+
+Titel geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 8 Abs. 2
+
+eingefügt
+
+GS 2022.105
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.118
 
 786.211
 
-6
+7
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+13.12.2022
+
+01.01.2023
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 10 Abs. 3bis
+
+eingefügt
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 10 Abs. 5
+
+geändert
+
+GS 2022.105
+
+13.12.2022
+
+01.01.2023
+
+§ 10bis
+
+eingefügt
+
+GS 2022.105
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 31.118
+
+786.211
+
+8
+
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -693,25 +755,25 @@ Erstfassung
 
 GS 31.118
 
-§2
+Erlasstitel
 
-21.06.2011
+13.12.2022
 
-01.09.2011
+01.01.2023
 
-totalrevidiert
+geändert
 
-GS 37.576
+GS 2022.105
 
-§2
+§ 1 Abs. 1
 
-21.06.2011
+13.12.2022
 
-01.09.2011
+01.01.2023
 
-totalrevidiert
+geändert
 
-GS 37.576
+GS 2022.105
 
 §2
 
@@ -733,25 +795,95 @@ geändert
 
 GS 2019.024
 
-§ 3 Abs. 2
+§ 2 Abs. 1
 
-21.06.2011
+13.12.2022
 
-01.09.2011
+01.01.2023
 
-aufgehoben
+geändert
 
-GS 37.576
+GS 2022.105
 
-§ 3 Abs. 2
+§ 2 Abs. 1bis
 
-21.06.2011
+13.12.2022
 
-01.09.2011
+01.01.2023
 
-aufgehoben
+eingefügt
 
-GS 37.576
+GS 2022.105
+
+§ 2 Abs. 1ter
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.105
+
+§ 2 Abs. 2
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.105
+
+§ 2 Abs. 2bis
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.105
+
+§ 2 Abs. 3
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.105
+
+§ 2 Abs. 4
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.105
+
+§ 2 Abs. 5
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.105
+
+§ 3 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.105
 
 § 3 Abs. 2
 
@@ -775,43 +907,13 @@ GS 37.576
 
 § 3 Abs. 3
 
-21.06.2011
+13.12.2022
 
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 3 Abs. 3
-
-21.06.2011
-
-01.09.2011
+01.01.2023
 
 geändert
 
-GS 37.576
-
-§4
-
-18.05.1999
-
-01.06.1999
-
-totalrevidiert
-
-GS 33.666
-
-§4
-
-18.05.1999
-
-01.06.1999
-
-totalrevidiert
-
-GS 33.666
+GS 2022.105
 
 §4
 
@@ -824,46 +926,6 @@ totalrevidiert
 GS 33.666
 
 § 4 Abs. 2
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 4 Abs. 2
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 4 Abs. 2
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 4 Abs. 3
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 4 Abs. 3
 
 21.06.2011
 
@@ -893,67 +955,17 @@ geändert
 
 GS 37.576
 
-§ 4 Abs. 4
+§ 4 Abs. 5bis
 
-21.06.2011
+13.12.2022
 
-01.09.2011
+01.01.2023
 
-geändert
+eingefügt
 
-GS 37.576
-
-§ 4 Abs. 4
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
+GS 2022.105
 
 § 4 Abs. 6
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 4 Abs. 6
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 4 Abs. 6
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 4 Abs. 7
-
-21.06.2011
-
-01.09.2011
-
-geändert
-
-GS 37.576
-
-§ 4 Abs. 7
 
 21.06.2011
 
@@ -983,26 +995,6 @@ aufgehoben
 
 GS 33.666
 
-§5
-
-18.05.1999
-
-01.06.1999
-
-aufgehoben
-
-GS 33.666
-
-§5
-
-18.05.1999
-
-01.06.1999
-
-aufgehoben
-
-GS 33.666
-
 §6
 
 18.05.1999
@@ -1015,53 +1007,123 @@ GS 33.666
 
 §6
 
+13.12.2022
+
+01.01.2023
+
+Titel geändert
+
+GS 2022.105
+
+§ 6 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.105
+
+§ 6 Abs. 3
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.105
+
+§ 6 Abs. 4
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.105
+
+§ 6 Abs. 5
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.105
+
+§7
+
 18.05.1999
 
 01.06.1999
+
+aufgehoben
+
+GS 33.666
+
+§8
+
+21.06.2011
+
+01.09.2011
 
 totalrevidiert
 
-GS 33.666
+GS 37.576
 
-§6
+§8
 
-18.05.1999
+13.12.2022
 
-01.06.1999
+01.01.2023
+
+Titel geändert
+
+GS 2022.105
+
+§ 8 Abs. 1
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.105
+
+§ 8 Abs. 2
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.105
+
+§9
+
+21.06.2011
+
+01.09.2011
 
 totalrevidiert
 
-GS 33.666
+GS 37.576
 
-§7
+§ 9 Abs. 1
 
-18.05.1999
+13.12.2022
 
-01.06.1999
+01.01.2023
 
-aufgehoben
+geändert
 
-GS 33.666
-
-§7
-
-18.05.1999
-
-01.06.1999
-
-aufgehoben
-
-GS 33.666
-
-§7
-
-18.05.1999
-
-01.06.1999
-
-aufgehoben
-
-GS 33.666
+GS 2022.105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1069,7 +1131,7 @@ GS 31.118
 
 786.211
 
-7
+9
 Element
 
 Beschlussdatum
@@ -1080,66 +1142,6 @@ Wirkung
 
 Publiziert mit
 
-§8
-
-21.06.2011
-
-01.09.2011
-
-totalrevidiert
-
-GS 37.576
-
-§8
-
-21.06.2011
-
-01.09.2011
-
-totalrevidiert
-
-GS 37.576
-
-§8
-
-21.06.2011
-
-01.09.2011
-
-totalrevidiert
-
-GS 37.576
-
-§9
-
-21.06.2011
-
-01.09.2011
-
-totalrevidiert
-
-GS 37.576
-
-§9
-
-21.06.2011
-
-01.09.2011
-
-totalrevidiert
-
-GS 37.576
-
-§9
-
-21.06.2011
-
-01.09.2011
-
-totalrevidiert
-
-GS 37.576
-
 § 10
 
 21.06.2011
@@ -1150,25 +1152,45 @@ totalrevidiert
 
 GS 37.576
 
-§ 10
+§ 10 Abs. 3
 
-21.06.2011
+13.12.2022
 
-01.09.2011
+01.01.2023
 
-totalrevidiert
+geändert
 
-GS 37.576
+GS 2022.105
 
-§ 10
+§ 10 Abs. 3bis
 
-21.06.2011
+13.12.2022
 
-01.09.2011
+01.01.2023
 
-totalrevidiert
+eingefügt
 
-GS 37.576
+GS 2022.105
+
+§ 10 Abs. 5
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.105
+
+§ 10bis
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.105
 
 * Änderungstabellen am Schluss des Erlasses
 
