@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.16"
 title: "Tarif für die Benützung der Kanalisationen der Kantonsstrassen für die Abwasserableitung"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.16/versions/7428/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.16/versions/7697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5663"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Tarif für die Benützung der Kanalisationen der Kantonsstrassen für die Abwasserableitung
 
-vom 07.12.1992 (Fassung in Kraft getreten am 01.01.2016)
+vom 07.12.1992 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf den Artikel 110 des Strassengesetzes vom 15. Dezember 1967;
+gestützt auf Artikel 133 des Mobilitätsgesetzes vom 5. November 2021;
 
-gestützt auf den Artikel 72 des Ausführungsreglementes vom 7. Dezember 1992 zum Strassengesetz;
+gestützt auf das Mobilitätsreglement;
 
 auf Antrag der Baudirektion,
 
@@ -85,12 +85,14 @@ BL/AGS 1992 f 542 / d 542
 | 07.12.2015 | Art. 1 | geändert | 01.01.2016 | 2015_132 |
 | 07.12.2015 | Art. 5 | geändert | 01.01.2016 | 2015_132 |
 | 07.12.2015 | Art. 5a | eingefügt | 01.01.2016 | 2015_132 |
+| 20.12.2022 | Ingress | geändert | 01.01.2023 | 2022_147 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.12.1992 | 01.01.1993 | BL/AGS 1992 f 542 / d 542 |
+| Ingress | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
 | Art. 1 | geändert | 07.12.2015 | 01.01.2016 | 2015_132 |
 | Art. 5 | geändert | 07.12.2015 | 01.01.2016 | 2015_132 |
 | Art. 5a | eingefügt | 07.12.2015 | 01.01.2016 | 2015_132 |
