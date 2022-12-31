@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.7"
 title: "Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2017-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.7/versions/1366/show_as_json"
+version: "2023-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.7/versions/1555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12852"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die amtliche Schätzung der Grundstücke und das Grundpfandrecht
 
 (Schätzungs- und Grundpfandgesetz)
 
-vom 26.10.2006 (Stand 01.06.2017)
+vom 26.10.2006 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -194,15 +194,19 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen über die Ermittlung und Festsetzung der Vermögenssteuerwerte und Eigenmietwerte, insbesondere die Pflichten der Grundeigentümer und der Grundeigentümerinnen sowie die Aufgaben der kantonalen Steuerverwaltung gemäss den Bestimmungen des Gesetzes über die Neuregelung der Grundstückschätzung werden ein Jahr vor dessen Inkrafttreten angewendet. \*
 
-###### Art. 24 Änderung bisherigen Rechts[^15]
+###### Art. 23a \* Übergangsrecht zum Nachtrag vom 28. Oktober 2021[^15]
+
+<sup>1</sup> Die zur Festsetzung der Steuerwerte notwendigen Informationen sind Bestandteil der Steuererklärung und sind durch die Steuerpflichtigen erstmals mit der Steuererklärung 2022 zu deklarieren.
+
+###### Art. 24 Änderung bisherigen Rechts[^16]
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Schätzungs- und Grundpfandgesetz vom 8. Juni 1986[^16] wird aufgehoben.
+<sup>1</sup> Das Schätzungs- und Grundpfandgesetz vom 8. Juni 1986[^17] wird aufgehoben.
 
 ###### Art. 26 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^17] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^18] Es unterliegt dem fakultativen Referendum.
 
 **Informationen zum Erlass**
 
@@ -215,7 +219,8 @@ Ursprüngliche Fundstelle: OGS 2006, 69
 geändert durch:
 
 - Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36),
-- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26).
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26),
+- Nachtrag vom 28. Oktober 2021 (OGS 2021, 36), Botschaft und Vorlage des Regierungsrats vom 31. Mai 2021, Kantonsratssitzungen vom 9. September und 28. Oktober 2021 (22.21.02), in Kraft seit 1. Januar 2023 (Art. 23a) und 1. Januar 2025 (OGS 2021, 43)
 
 Änderung der Zuständigkeiten
 
@@ -249,6 +254,7 @@ OGS 2006, 69
 | 01.12.2016 | 01.06.2017 | Art. 20 Abs. 2 | eingefügt | OGS 2016, 79 |
 | 01.12.2016 | 01.06.2017 | Art. 20 Abs. 3 | eingefügt | OGS 2016, 79 |
 | 01.12.2016 | 01.06.2017 | Art. 20 Abs. 4 | eingefügt | OGS 2016, 79 |
+| 28.10.2021 | 01.01.2023 | Art. 23a | eingefügt | OGS 2021, 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -276,6 +282,7 @@ OGS 2006, 69
 | Art. 20 Abs. 3 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
 | Art. 20 Abs. 4 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
 | Art. 23 Abs. 2 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
+| Art. 23a | 28.10.2021 | 01.01.2023 | eingefügt | OGS 2021, 36 |
 
 [^1]: SR 210
 [^2]: GDB 101.0
@@ -291,6 +298,7 @@ OGS 2006, 69
 [^12]: SR 210
 [^13]: SR 210
 [^14]: GDB 641.4
-[^15]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2006, 69 konsultiert werden
-[^16]: OGS 1986, 117; OGS 2001, 83
-[^17]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt (OGS 2006, 79)
+[^15]: OGS 2021, 36; der Nachtrag vom 28. Oktober 2021 tritt - unter Vorbehalt von Art. 23a - am 1. Januar 2025 in Kraft (OGS 2021, 43)
+[^16]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2006, 69 konsultiert werden
+[^17]: OGS 1986, 117; OGS 2001, 83
+[^18]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt (OGS 2006, 79)
