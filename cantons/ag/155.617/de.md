@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.617"
 title: "Reglement der Justizleitung über Akteneinsicht und Archivierung"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.617/versions/3218/show_as_json"
+version: "2023-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.617/versions/3278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1795"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Justizleitung über Akteneinsicht und Archivierung
 
-Vom 28.04.2017 (Stand 01.07.2022)
+Vom 28.04.2017 (Stand 01.01.2023)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -143,9 +143,7 @@ beschliesst:
 
 ## 3.2. Archivierung der Gerichtsakten
 
-###### § 17 Justizgericht
-
-<sup>1</sup> Die Akten des Justizgerichts werden im Archiv des Generalsekretariats aufbewahrt.
+###### § 17 \* …
 
 ###### § 18 Obergericht
 
@@ -253,7 +251,7 @@ beschliesst:
 - b) Prozessakten der summarischen Verfahren, ausgenommen im Kindes- und Erwachsenenschutzrecht,
 - c) Rechtsöffnungs- und Konkurseröffnungsakten,
 - d) Akten aus dem Betreibungswesen,
-- e) Prozessakten der ordentlichen oder der vereinfachten Zivilverfahren, mit Ausnahme der Verfahren mit Auswirkungen auf den Personenstand wie Ehescheidungen und -trennungen, Vaterschaftsklagen und -anfechtungen,
+- e) \* Prozessakten der ordentlichen oder der vereinfachten Zivilverfahren einschliesslich arbeitsgerichtlicher Schlichtungsverfahren und Schlichtungsverfahren betreffend Kinderbelange, mit Ausnahme der Verfahren mit Auswirkungen auf den Personenstand wie Ehescheidungen und -trennungen, Vaterschaftsklagen und -anfechtungen,
 - f) Prozessakten von Strafverfahren, sofern keine Geldstrafe, keine Freiheitsstrafe oder keine sichernde Massnahme ausgefällt wurde,
 - g) Rechtshilfeverfahren,
 - h) Akten aus Aufsichtsverfahren, mit Ausnahme der Disziplinarverfahren,
@@ -264,7 +262,7 @@ beschliesst:
 - n) vor Einführung der Informatik geführte Kassabücher, Gebührenkontrollen und Rechnungen,
 - o) nach Einführung der Informatik vorhandene geschäfts- und verwaltungsrelevante Belege,
 - p) Akten der Anwaltskommission; nach Ablauf der Aufbewahrungsdauer werden die Prüfungsarbeiten vernichtet (es erfolgt keine Aushändigung an die Absolventinnen und Absolventen),
-- q) Akten der Schlichtungsbehörden für Miete und Pacht,
+- q) \* Akten der Schlichtungsbehörden für Miete und Pacht und der Friedenrichterinnen und Friedensrichter,
 - r) Akten der Abteilung Steuern des Spezialverwaltungsgerichts,
 - s) Akten der Abteilung Kausalabgaben und Enteignung des Spezialverwaltungsgerichts,
 - t) Akten der Schlichtungsstelle für Gleichstellungsfragen,
@@ -334,14 +332,20 @@ Urs Hodel
 | 28.04.2017 | 01.07.2017 | Erlass | Erstfassung | 2017/5-19 |
 | 12.03.2018 | 01.05.2018 | § 33 Abs. 6 | geändert | 2018/3-04 |
 | 12.03.2018 | 01.05.2018 | § 33 Abs. 7 | eingefügt | 2018/3-04 |
+| 14.03.2022 | 01.01.2023 | § 17 | aufgehoben | 2022/18-23 |
 | 18.05.2022 | 01.07.2022 | § 26 Abs. 1, lit. c) | aufgehoben | 2022/12-07 |
+| 12.12.2022 | 01.01.2023 | § 33 Abs. 3, lit. e) | geändert | 2022/18-24 |
+| 12.12.2022 | 01.01.2023 | § 33 Abs. 3, lit. q) | geändert | 2022/18-24 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.04.2017 | 01.07.2017 | Erstfassung | 2017/5-19 |
+| § 17 | 14.03.2022 | 01.01.2023 | aufgehoben | 2022/18-23 |
 | § 26 Abs. 1, lit. c) | 18.05.2022 | 01.07.2022 | aufgehoben | 2022/12-07 |
+| § 33 Abs. 3, lit. e) | 12.12.2022 | 01.01.2023 | geändert | 2022/18-24 |
+| § 33 Abs. 3, lit. q) | 12.12.2022 | 01.01.2023 | geändert | 2022/18-24 |
 | § 33 Abs. 6 | 12.03.2018 | 01.05.2018 | geändert | 2018/3-04 |
 | § 33 Abs. 7 | 12.03.2018 | 01.05.2018 | eingefügt | 2018/3-04 |
 
