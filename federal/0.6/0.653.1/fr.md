@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accord multilatéral du 29 octobre 2014 entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers (avec annexe)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-759-20220101-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-759-20230101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 18 décembre 2015[^1]
 
 Entré en vigueur le 1<sup>er</sup> janvier 2017
 
-(Etat le 1<sup>er</sup> janvier 2022)
+(État le 1<sup>er</sup> janvier 2023)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à la Convention concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le Protocole d’amendement à la Convention concernant l’assistance administrative mutuelle en matière fiscale (la «Convention»)[^2], ou des territoires couverts par cette Convention, ou ont signé ou exprimé leur intention de signer la Convention et reconnu que la Convention doit être en vigueur et avoir pris effet à leur égard avant que n’ait lieu le premier échange de renseignements relatifs aux comptes financiers,
 
@@ -559,7 +559,7 @@ Champ d’application le 1
 
 er
 
-janvier 2021
+janvier 2023
 
 La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers à l’égard des États et territoires suivants en vertu de la section 7, par. 2.1, de cet accord:
 
@@ -591,54 +591,58 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Curaçao[^30] | 1<sup>er</sup> janvier 2018 |
 | Dominique[^31] | 1<sup>er</sup> janvier 2020 |
 | Émirats arabes unis[^32] | 1<sup>er</sup> janvier 2019* |
-| Ghana[^33] | 1<sup>er</sup> janvier 2020 |
-| Grenade[^34] | 1<sup>er</sup> janvier 2019 |
-| Groenland[^35] | 1<sup>er</sup> janvier 2018 |
-| Guernesey[^36] | 1<sup>er</sup> janvier 2017 |
-| Îles Caïman[^37] | 1<sup>er</sup> janvier 2018* |
-| Îles Cook[^38] | 1<sup>er</sup> janvier 2018 |
-| Îles Féroé[^39] | 1<sup>er</sup> janvier 2018 |
-| Île de Man[^40] | 1<sup>er</sup> janvier 2017 |
-| Îles Marshall[^41] | 1<sup>er</sup> janvier 2019* |
-| Îles Turques-et-Caïques[^42] | 1<sup>er</sup> janvier 2018* |
-| Îles Vierges britanniques[^43] | 1<sup>er</sup> janvier 2018* |
-| Inde[^44] | 1<sup>er</sup> janvier 2018 |
-| Indonésie[^45] | 1<sup>er</sup> janvier 2018 |
-| Islande[^46] | 1<sup>er</sup> janvier 2017 |
-| Israël[^47] | 1<sup>er</sup> janvier 2019 |
-| Japon[^48] | 1<sup>er</sup> janvier 2017 |
-| Jersey[^49] | 1<sup>er</sup> janvier 2017 |
-| Kazakhstan[^50] | 1<sup>er</sup> janvier 2022 |
-| Koweït[^51] | 1<sup>er</sup> janvier 2019* |
-| Liban[^52] | 1<sup>er</sup> janvier 2020 |
-| Liechtenstein[^53] | 1<sup>er</sup> janvier 2018 |
-| Macao[^54] | 1<sup>er</sup> janvier 2020 |
-| Malaisie[^55] | 1<sup>er</sup> janvier 2018 |
-| Maldives[^56] | 1<sup>er</sup> janvier 2022 |
-| Maurice[^57] | 1<sup>er</sup> janvier 2018 |
-| Mexique[^58] | 1<sup>er</sup> janvier 2018 |
-| Monaco[^59] | 1<sup>er</sup> janvier 2018 |
-| Montserrat[^60] | 1<sup>er</sup> janvier 2018 |
-| Nauru[^61] | 1<sup>er</sup> janvier 2019* |
-| Nigéria[^62] | 1<sup>er</sup> janvier 2021 |
-| Norvège[^63] | 1<sup>er</sup> janvier 2017 |
-| Nouvelle-Zélande[^64] | 1<sup>er</sup> janvier 2018 |
-| Oman[^65] | 1<sup>er</sup> janvier 2022 |
-| Pakistan[^66] | 1<sup>er</sup> janvier 2020 |
-| Panama[^67] | 1<sup>er</sup> janvier 2019 |
-| Pays-Bas: communes d’outre-mer Bonaire, Saint Eustache, Saba[^68] | 1<sup>er</sup> janvier 2019 |
-| Pérou[^69] | 1<sup>er</sup> janvier 2021 |
-| Qatar[^70] | 1<sup>er</sup> janvier 2019 |
-| Russie[^71] | 1<sup>er</sup> janvier 2018 |
-| Saint-Kitts-et-Nevis[^72] | 1<sup>er</sup> janvier 2018 |
-| Sainte-Lucie[^73] | 1<sup>er</sup> janvier 2018 |
-| Saint-Vincent-et-les-Grenadines[^74] | 1<sup>er</sup> janvier 2018 |
-| Saint-Marin[^75] | 1<sup>er</sup> janvier 2018 |
-| Samoa[^76] | 1<sup>er</sup> janvier 2020 |
-| Seychelles[^77] | 1<sup>er</sup> janvier 2018 |
-| Turquie[^78] | 1<sup>er</sup> janvier 2021 |
-| Uruguay[^79] | 1<sup>er</sup> janvier 2018 |
-| Vanuatu[^80] | 1<sup>er</sup> janvier 2020* |
+| Équateur[^33] | 1<sup>er</sup> janvier 2023 |
+| Ghana[^34] | 1<sup>er</sup> janvier 2020 |
+| Grenade[^35] | 1<sup>er</sup> janvier 2019 |
+| Groenland[^36] | 1<sup>er</sup> janvier 2018 |
+| Guernesey[^37] | 1<sup>er</sup> janvier 2017 |
+| Îles Caïman[^38] | 1<sup>er</sup> janvier 2018* |
+| Îles Cook[^39] | 1<sup>er</sup> janvier 2018 |
+| Îles Féroé[^40] | 1<sup>er</sup> janvier 2018 |
+| Île de Man[^41] | 1<sup>er</sup> janvier 2017 |
+| Îles Marshall[^42] | 1<sup>er</sup> janvier 2019* |
+| Îles Turques-et-Caïques[^43] | 1<sup>er</sup> janvier 2018* |
+| Îles Vierges britanniques[^44] | 1<sup>er</sup> janvier 2018* |
+| Inde[^45] | 1<sup>er</sup> janvier 2018 |
+| Indonésie[^46] | 1<sup>er</sup> janvier 2018 |
+| Islande[^47] | 1<sup>er</sup> janvier 2017 |
+| Israël[^48] | 1<sup>er</sup> janvier 2019 |
+| Jamaïque[^49] | 1<sup>er</sup> janvier 2023 |
+| Japon[^50] | 1<sup>er</sup> janvier 2017 |
+| Jersey[^51] | 1<sup>er</sup> janvier 2017 |
+| Kazakhstan[^52] | 1<sup>er</sup> janvier 2022 |
+| Koweït[^53] | 1<sup>er</sup> janvier 2019* |
+| Liban[^54] | 1<sup>er</sup> janvier 2020 |
+| Liechtenstein[^55] | 1<sup>er</sup> janvier 2018 |
+| Macao[^56] | 1<sup>er</sup> janvier 2020 |
+| Malaisie[^57] | 1<sup>er</sup> janvier 2018 |
+| Maldives[^58] | 1<sup>er</sup> janvier 2022 |
+| Maurice[^59] | 1<sup>er</sup> janvier 2018 |
+| Mexique[^60] | 1<sup>er</sup> janvier 2018 |
+| Monaco[^61] | 1<sup>er</sup> janvier 2018 |
+| Montserrat[^62] | 1<sup>er</sup> janvier 2018 |
+| Nauru[^63] | 1<sup>er</sup> janvier 2019* |
+| Nigéria[^64] | 1<sup>er</sup> janvier 2021 |
+| Norvège[^65] | 1<sup>er</sup> janvier 2017 |
+| Nouvelle-Zélande[^66] | 1<sup>er</sup> janvier 2018 |
+| Nouvelle-Calédonie[^67] | 1<sup>er</sup> janvier 2023* |
+| Oman[^68] | 1<sup>er</sup> janvier 2022 |
+| Pakistan[^69] | 1<sup>er</sup> janvier 2020 |
+| Panama[^70] | 1<sup>er</sup> janvier 2019 |
+| Pays-Bas: communes d’outre-mer Bonaire, Saint Eustache, Saba[^71] | 1<sup>er</sup> janvier 2019 |
+| Pérou[^72] | 1<sup>er</sup> janvier 2021 |
+| Qatar[^73] | 1<sup>er</sup> janvier 2019 |
+| Russie[^74] | 1<sup>er</sup> janvier 2018 |
+| Saint-Kitts-et-Nevis[^75] | 1<sup>er</sup> janvier 2018 |
+| Sainte-Lucie[^76] | 1<sup>er</sup> janvier 2018 |
+| Saint-Vincent-et-les-Grenadines[^77] | 1<sup>er</sup> janvier 2018 |
+| Saint-Marin[^78] | 1<sup>er</sup> janvier 2018 |
+| Samoa[^79] | 1<sup>er</sup> janvier 2020 |
+| Seychelles[^80] | 1<sup>er</sup> janvier 2018 |
+| Sint Maarten[^81] | 1<sup>er</sup> janvier 2023 |
+| Turquie[^82] | 1<sup>er</sup> janvier 2021 |
+| Uruguay[^83] | 1<sup>er</sup> janvier 2018 |
+| Vanuatu[^84] | 1<sup>er</sup> janvier 2020* |
 | * Ces États et territoires appliquent l’échange automatique de renseignements de manière non-réciproque permanente sur la base d’une notification selon la section 7(1)(b) de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de données relatives aux comptes financiers de la part de la Suisse, mais lui transfèrent de tels renseignements. |  |
 
 [^1]: RO 2016 4717
@@ -673,51 +677,55 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 [^30]: AF du 5 déc. 2017 (RO 2017 7703).
 [^31]: AF du 10 déc. 2019 (RO 2020 233).
 [^32]: AF du 5 déc. 2017 (RO 2017 7755).
-[^33]: AF du 10 déc. 2019 (RO 2020 235).
-[^34]: AF du 5 déc. 2017 (RO 2017 7707).
-[^35]: AF du 5 déc. 2017 (RO 2017 7709).
-[^36]: AF du 12 déc. 2016 (RO 2016 5311).
-[^37]: AF du 5 déc. 2017 (RO 2017 7693).
-[^38]: AF du 5 déc. 2017 (RO 2017 7699).
-[^39]: AF du 5 déc. 2017 (RO 2017 7705).
-[^40]: AF du 12 déc. 2016 (RO 2016 5313).
-[^41]: AF du 5 déc. 2017 (RO 2017 7723).
-[^42]: AF du 5 déc. 2017 (RO 2017 7751).
-[^43]: AF du 5 déc. 2017 (RO 2017 7691).
-[^44]: AF du 5 déc. 2017 (RO 2017 7711).
-[^45]: AF du 5 déc. 2017 (RO 2017 7713).
-[^46]: AF du 12 déc. 2016 (RO 2016 5315).
-[^47]: AF du 5 déc. 2017 (RO 2017 7715, 2019 87).
-[^48]: AF du 12 déc. 2016 (RO 2016 5317).
-[^49]: AF du 12 déc. 2016 (RO 2016 5319).
-[^50]: AF du 10 déc. 2019 (RO 2022 33).
-[^51]: AF du 13 déc. 2018 (RO 2019 97).
-[^52]: AF du 10 déc. 2019 (RO 2020 237).
-[^53]: AF du 5 déc. 2017 (RO 2017 7719).
-[^54]: AF du 10 déc. 2019 (RO 2020 239).
-[^55]: AF du 5 déc. 2017 (RO 2017 7721).
-[^56]: AF du 10 déc. 2019 (RO 2022 34).
-[^57]: AF du 5 déc. 2017 (RO 2017 7725).
-[^58]: AF du 5 déc. 2017 (RO 2017 7727).
-[^59]: AF du 5 déc. 2017 (RO 2017 7729).
-[^60]: AF du 5 déc. 2017 (RO 2017 7731).
-[^61]: AF du 13 déc. 2018 (RO 2019 99).
-[^62]: AF du 10 déc. 2019 (RO 2021 766).
-[^63]: AF du 12 déc. 2016 (RO 2016 5321).
-[^64]: AF du 12 déc. 2017 (RO 2017 7733).
-[^65]: AF du 10 déc. 2019 (RO 2022 35).
-[^66]: AF du 10 déc. 2019 (RO 2020 241).
-[^67]: AF du 13 déc. 2018 (RO 2019 103).
-[^68]: AF du 13 déc. 2018 (RO 2019 101).
-[^69]: AF du 10 déc. 2019 (RO 2021 767).
-[^70]: AF du 13 déc. 2018 (RO 2019 95).
-[^71]: AF du 5 déc. 2017 (RO 2017 7735).
-[^72]: AF du 5 déc. 2017 (RO 2017 7737).
-[^73]: AF du 5 déc. 2017 (RO 2017 7739).
-[^74]: AF du 5 déc. 2017 (RO 2017 7741).
-[^75]: AF du 5 déc. 2017 (RO 2017 7743).
-[^76]: AF du 10 déc. 2019 (RO 2020 243).
-[^77]: AF du 5 déc. 2017 (RO 2017 7747).
-[^78]: AF du 3 mars 2020 (RO 2021 768).
-[^79]: AF du 5 déc. 2017 (RO 2017 7753).
-[^80]: AF du 10 déc. 2019 (RO 2020 245).
+[^33]: AF du 8 déc. 2022 (RO 2023 103).
+[^34]: AF du 10 déc. 2019 (RO 2020 235).
+[^35]: AF du 5 déc. 2017 (RO 2017 7707).
+[^36]: AF du 5 déc. 2017 (RO 2017 7709).
+[^37]: AF du 12 déc. 2016 (RO 2016 5311).
+[^38]: AF du 5 déc. 2017 (RO 2017 7693).
+[^39]: AF du 5 déc. 2017 (RO 2017 7699).
+[^40]: AF du 5 déc. 2017 (RO 2017 7705).
+[^41]: AF du 12 déc. 2016 (RO 2016 5313).
+[^42]: AF du 5 déc. 2017 (RO 2017 7723).
+[^43]: AF du 5 déc. 2017 (RO 2017 7751).
+[^44]: AF du 5 déc. 2017 (RO 2017 7691).
+[^45]: AF du 5 déc. 2017 (RO 2017 7711).
+[^46]: AF du 5 déc. 2017 (RO 2017 7713).
+[^47]: AF du 12 déc. 2016 (RO 2016 5315).
+[^48]: AF du 5 déc. 2017 (RO 2017 7715, 2019 87).
+[^49]: AF du 8 déc. 2022 (RO 2023 104).
+[^50]: AF du 12 déc. 2016 (RO 2016 5317).
+[^51]: AF du 12 déc. 2016 (RO 2016 5319).
+[^52]: AF du 10 déc. 2019 (RO 2022 33).
+[^53]: AF du 13 déc. 2018 (RO 2019 97).
+[^54]: AF du 10 déc. 2019 (RO 2020 237).
+[^55]: AF du 5 déc. 2017 (RO 2017 7719).
+[^56]: AF du 10 déc. 2019 (RO 2020 239).
+[^57]: AF du 5 déc. 2017 (RO 2017 7721).
+[^58]: AF du 10 déc. 2019 (RO 2022 34).
+[^59]: AF du 5 déc. 2017 (RO 2017 7725).
+[^60]: AF du 5 déc. 2017 (RO 2017 7727).
+[^61]: AF du 5 déc. 2017 (RO 2017 7729).
+[^62]: AF du 5 déc. 2017 (RO 2017 7731).
+[^63]: AF du 13 déc. 2018 (RO 2019 99).
+[^64]: AF du 10 déc. 2019 (RO 2021 766).
+[^65]: AF du 12 déc. 2016 (RO 2016 5321).
+[^66]: AF du 12 déc. 2017 (RO 2017 7733).
+[^67]: AF du 8 déc. 2022 (RO 2023 105).
+[^68]: AF du 10 déc. 2019 (RO 2022 35).
+[^69]: AF du 10 déc. 2019 (RO 2020 241).
+[^70]: AF du 13 déc. 2018 (RO 2019 103).
+[^71]: AF du 13 déc. 2018 (RO 2019 101).
+[^72]: AF du 10 déc. 2019 (RO 2021 767).
+[^73]: AF du 13 déc. 2018 (RO 2019 95).
+[^74]: AF du 5 déc. 2017 (RO 2017 7735).
+[^75]: AF du 5 déc. 2017 (RO 2017 7737).
+[^76]: AF du 5 déc. 2017 (RO 2017 7739).
+[^77]: AF du 5 déc. 2017 (RO 2017 7741).
+[^78]: AF du 5 déc. 2017 (RO 2017 7743).
+[^79]: AF du 10 déc. 2019 (RO 2020 243).
+[^80]: AF du 5 déc. 2017 (RO 2017 7747).
+[^81]: AF du 10 déc. 2019 (RO 2023 106).
+[^82]: AF du 3 mars 2020 (RO 2021 768).
+[^83]: AF du 5 déc. 2017 (RO 2017 7753).
+[^84]: AF du 10 déc. 2019 (RO 2020 245).
