@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.111.1"
 title: "Strassenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/132090/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23517"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 732.111.1
 
 Strassenverordnung (SV)
-vom 29.10.2008 (Stand 01.01.2020)
+vom 29.10.2008 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 30 Absatz 4 und 86 des Strassengesetzes vom 4. Juni 2008
@@ -53,12 +53,11 @@ Gemeindestrassen
 Gemeindestrassen sind öffentliche Strassen der Einwohnergemeinden und
 der Gemischten Gemeinden sowie deren Unterabteilungen.
 
-1)
-
 BSG 732.11
 BSG 761.11
 * Änderungstabellen am Schluss des Erlasses
 08-124
+1)
 2)
 
 732.111.1
@@ -77,9 +76,9 @@ Hausnummern.
 2
 
 Sie arbeiten bei der Hausnummerierung mit der Gebäudeversicherung zusammen.
+Sie sorgen dafür, dass die Nachführungsgeometerin oder der Nachführungsgeometer die für die Aufgabenerfüllung nötigen Daten erhält.
 3
 
-Sie sorgen dafür, dass die Nachführungsgeometerin oder der Nachführungsgeometer die für die Aufgabenerfüllung nötigen Daten erhält.
 Art. 5
 Vermarkung
 1
@@ -88,9 +87,9 @@ vermarken und in das Grundbuch aufnehmen zu lassen.
 2
 
 Bestandteile ausserhalb der Strassenparzelle können mit Dienstbarkeiten gesichert werden.
+Bei Kreuzungen unter Strassen wird die höher eingereihte Strasse, bei Kreuzungen mit Eisenbahnen die Bahnanlage durchgehend vermarkt.
 3
 
-Bei Kreuzungen unter Strassen wird die höher eingereihte Strasse, bei Kreuzungen mit Eisenbahnen die Bahnanlage durchgehend vermarkt.
 Art. 6
 Änderung von Hoheit und Eigentum
 1
@@ -102,10 +101,10 @@ eine Kantonsstrasse nicht mehr überwiegend Kantonsstrassenfunktion hat.
 2
 
 Der Regierungsrat verfügt gleichzeitig mit dem Beschluss des Strassennetzplans die Änderungen in der Strasseneinreihung.
-3
-
 Nach dem Eintritt der Rechtskraft dieser Verfügung sorgt das Tiefbauamt für
 den grundbuchlichen Nachtrag der Eigentumsänderungen.
+3
+
 4
 
 Die als Folge der Änderung der Strasseneinreihung entstehenden Handänderungskosten werden von den beteiligten Gemeinwesen je zur Hälfte getragen.
@@ -137,10 +136,10 @@ Verkehrsmanagement
 1
 Bei der Ausgestaltung des Verkehrsmanagements auf Kantonsstrassen werden die Standortgemeinden und Planungsregionen oder Regionalkonferenzen
 einbezogen.
-2
-
 Die Unterstellung von Gemeindestrassen, von Privatstrassen im Gemeingebrauch sowie von Zugängen und Zufahrten unter kantonales Verkehrsmanagement bedarf der Zustimmung der Standortgemeinden und der Planungsregionen oder Regionalkonferenzen. Von der Zustimmung darf nur abgesehen werden, wenn ohne die Unterstellung übergeordnete Aufgaben, insbesondere das
 Funktionieren des übergeordneten Strassennetzes, vereitelt würden.
+2
+
 Art. 10
 
 Versorgungsrouten
@@ -232,11 +231,11 @@ Typ IV reduziert
 3
 
 Der Begriff des Gesamtgewichts in Absatz 2 versteht sich ohne Zugfahrzeuge.
-4
-
 Die Aufnahme einer Strasse in den Anhang 1 oder die Zuordnung einer
 Strasse zu einem anderen Routentyp erfordert die Zustimmung der
 Standortgemeinde. Vorbehalten sind Fälle, in denen der Schutz erheblicher öffentlicher Interessen, insbesondere die Sicherstellung des erforderlichen Versorgungsnetzes, eine einseitige Anordnung durch den Kanton zwingend erfordert. *
+4
+
 Art. 11
 2 Offenhaltung
 1
@@ -244,10 +243,10 @@ Versorgungsrouten sind dauernd offen zu halten.
 2
 
 Der Strassennetzplan zeigt den Stand der Umsetzung des Versorgungsroutenplans gemäss Anhang 1 zu dieser Verordnung. *
-3
-
 Bauten an Versorgungsrouten, welche das vorgeschriebene Lichtraumprofil,
 die Linienführung, das Längenprofil oder die Tragfähigkeit von Versorgungsrouten beeinträchtigen könnten, bedürfen der Zustimmung des Tiefbauamts.
+3
+
 4
 
 Das Tiefbauamt führt die Aufsicht über das Netz der Versorgungsrouten. Es
@@ -333,8 +332,8 @@ die Anpassung benachbarter Grundstücke, insbesondere ihrer Zu- und
 Ausfahrten, an die Erfordernisse aller Strassenbenützer,
 die Anpassung rückwärtiger Sammelstrassen und die Beschränkung der
 Einmündungen auf bestimmte Anschlussstellen,
-die zum Strassenbau und -unterhalt erforderlichen Entwässerungsanlagen, Materialentnahmestellen, Arbeits-, Einrichtungs- und Lagerplätze und
-die Zufahrten,
+die zum Strassenbau und -unterhalt erforderlichen Entwässerungsanlagen, Materialentnahmestellen, Arbeits-, Einrichtungs- und Lagerplätze
+und die Zufahrten,
 Infrastrukturanlagen des strassengebundenen öffentlichen Verkehrs, soweit diese nicht Gegenstand eines bundesrechtlichen Plangenehmigungsverfahrens sind,
 die Enteignung von Flächen und Rechten, die zur Leistung von Realersatz benötigt werden,
 Baulinien.
@@ -363,7 +362,8 @@ d
 Kantonsstrassen Kategorien A und B: zwei Fahrspuren, bei Knoten Qualitätsstufe «ausreichend» im Sinne der Normen des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute (VSS-Normen),
 Kantonsstrassen Kategorie C: eine bis zwei Fahrspuren,
 Öffentlicher Verkehr: Einhaltung der Fahrplanzeiten,
-leichter Zweiradverkehr längs: in Abhängigkeit von durchschnittlichem täglichem Verkehr (DTV), Begegnungsfall und Schulwegen,
+leichter Zweiradverkehr längs: in Abhängigkeit von durchschnittlichem
+täglichem Verkehr (DTV), Begegnungsfall und Schulwegen,
 
 7
 
@@ -373,8 +373,8 @@ e
 f
 
 leichter Zweiradverkehr quer: in Abhängigkeit von DTV, Schulwegen,
-Fussgänger längs: in Abhängigkeit von DTV, Anzahl Fussgängerinnen und
-Fussgänger, von Schulwegen,
+Fussgänger längs: in Abhängigkeit von DTV, Anzahl Fussgängerinnen
+und Fussgänger, von Schulwegen,
 g
 Fussgänger quer: in Abhängigkeit von DTV, Anzahl Fussgängerinnen und
 Fussgänger, von Schulwegen,
@@ -456,8 +456,9 @@ Art. 24
 
 Änderung einer Kantonsstrasse mit einer kommunalen Überbauungsordnung
 1
-Untergeordnete Anpassungen an einer Kantonsstrasse können mit einer kommunalen Überbauungsordnung erfolgen, sofern die kommunale Planung diese
-Anpassungen erfordert.
+Untergeordnete Anpassungen an einer Kantonsstrasse können mit einer
+kommunalen Überbauungsordnung erfolgen, sofern die kommunale Planung
+diese Anpassungen erfordert.
 
 4.2 Fuss- und Wanderwege
 Art. 25
@@ -503,7 +504,7 @@ sind.
 Art. 26
 2 Zuständigkeit und Verfahren
 1
-Das Tiefbauamt erarbeitet den Entwurf des Sachplans und führt die Mitwirkung durch.
+Das Tiefbauamt erarbeitet den Entwurf des Sachplans und führt die Mitwir kung durch.
 2
 
 Verfahren und Wirkung richten sich nach der Baugesetzgebung.
@@ -542,10 +543,10 @@ Die Gemeinden sorgen dafür, dass die Fuss- und Wanderwege frei und möglichst g
 
 10
 
-2
-
 Soweit nötig, erwerben sie die Rechte für die Benutzung von Wegen, die über
 privaten Grund führen.
+2
+
 Art. 31
 Kantonale Fachstelle
 1
@@ -610,13 +611,14 @@ Eine Kapazitätssteigerung im Sinne von Artikel 55 SG 1) gilt als wesentlich,
 wenn die Verkehrsfläche für den motorisierten Individualverkehr vergrössert
 wird, insbesondere durch Anbringen einer weiteren Fahrspur.
 Art. 36
-Voranschlagskredit für den betrieblichen Unterhalt
+Budgetkredit für den betrieblichen Unterhalt *
 1
-Der betriebliche Unterhalt der Kantonsstrassen wird aus einem Voranschlagskredit finanziert und in der laufenden Rechnung abgerechnet.
-2
-
+Der betriebliche Unterhalt der Kantonsstrassen wird aus einem Budgetkredit
+finanziert und in der Laufenden Rechnung abgerechnet. *
 Er umfasst insbesondere die Reinigung einer Strasse, die Grünpflege und
 den Winterdienst, die Instandhaltung sowie Kleinreparaturen.
+2
+
 Art. 37
 Projektierungskredit, Delegation der Aufgabenbefugnis
 1
@@ -674,8 +676,8 @@ Die Gemeinden können Vorschriften erlassen über das Parkieren auf öffentliche
 Art. 41
 1
 Die Bestimmungen dieses Abschnittes gelten für die öffentlichen Strassen im
-Sinne von Artikel 1 Absatz 2 der Verkehrsregelverordnung des Bundes vom 13.
-November 1962 (VRV)1) .
+Sinne von Artikel 1 Absatz 2 der Verkehrsregelverordnung des Bundes vom
+13. November 1962 (VRV)1) .
 
 7.2 Anordnung
 Art. 42
@@ -685,10 +687,10 @@ Anordnung von Verkehrsmassnahmen
 1
 Verkehrsmassnahmen im Sinne des Strassenverkehrsgesetzes des Bundes
 vom 19. Dezember 1958 (SVG)2) werden durch die zuständige Behörde gemäss Artikel 43 bis 45 verfügt, angeordnet, geändert oder aufgehoben.
-2
-
 Vorbehalten bleiben die Befugnisse der Polizeiorgane von Kanton und
 Gemeinden sowie der Strassenbaubehörden bezüglich vorübergehender Verkehrsanordnungen und -umleitungen sowie der erforderlichen Signalisation.
+2
+
 3
 
 Verkehrsmassnahmen, die länger als acht Tage beibehalten werden sollen,
@@ -697,8 +699,8 @@ angeordnet werden.
 Art. 43
 2 Kantonsstrassen
 1
-Verkehrsmassnahmen auf Kantonsstrassen und auf deren Verzweigungen mit
-anderen öffentlichen Strassen verfügt das Tiefbauamt.
+Verkehrsmassnahmen auf Kantonsstrassen und auf deren Verzweigungen
+mit anderen öffentlichen Strassen verfügt das Tiefbauamt.
 1)
 2)
 
@@ -709,10 +711,10 @@ SR 741.01
 
 732.111.1
 
-2
-
 Berührt eine Verkehrsmassnahme Aufgabenbereiche anderer Direktionen, so
 ist deren Stellungnahme einzuholen.
+2
+
 Art. 44
 3 Gemeinde- und Privatstrassen
 1
@@ -722,7 +724,8 @@ a
 Verkehrsmassnahmen auf Gemeindestrassen sowie auf Einmündungen
 von Privatstrassen in Gemeindestrassen,
 b
-die Verkehrssicherheit gewährleistende Verkehrsmassnahmen auf öffentlichen Verkehrsflächen privater Eigentümerinnen und Eigentümer, nach deren vorgängiger Anhörung.
+die Verkehrssicherheit gewährleistende Verkehrsmassnahmen auf öffentlichen Verkehrsflächen privater Eigentümerinnen und Eigentümer, nach
+deren vorgängiger Anhörung.
 2
 Folgende Verkehrsmassnahmen bedürfen der Zustimmung des Tiefbauamts,
 sofern sie länger als 60 Tage beibehalten werden:
@@ -743,22 +746,22 @@ Wegweisung
 1
 Die für den Erlass von Verkehrsmassnahmen zuständige Behörde ist auch
 zuständig für die Wegweisung. Die Absätze 2 bis 5 bleiben vorbehalten.
-2
-
 Die Wegweisung, die notwendigerweise nach einem lokalen oder regionalen
 Gesamtplan erfolgt wie insbesondere die touristische Signalisation, bedarf auf
 allen Strassen der Zustimmung des Tiefbauamts.
+2
+
 3
 
 Wird die Wegweisung gemäss Artikel 115 der Signalisationsverordnung des
 Bundes vom 5. September 1979 (SSV)1) privaten Organisationen übertragen,
 so erteilt das Tiefbauamt die erforderlichen Weisungen.
-4
-
 Die zuständigen Behörden der Gemeinden sind in ihrem Gebiet innerhalb der
 Ortschaftstafeln auf allen Strassen zuständig für die Wegweisung zu wichtigen
 örtlichen Verkehrspunkten, Parkplätzen und Betrieben. Für die Wegweisung
 auf Kantonsstrassen ist die Zustimmung des Tiefbauamts erforderlich.
+4
+
 5
 
 Die zuständigen Behörden der Gemeinden berücksichtigen bei Betriebswegweisern folgende Grundsätze:
@@ -784,19 +787,19 @@ Bewilligung für motorfahrzeugfreie Tage
 Berühren befristete Verkehrsmassnahmen im Zusammenhang mit örtlichen
 oder regionalen motorfahrzeugfreien Tagen das Kantons- oder Durchgangsstrassennetz, so ist eine Bewilligung des Tiefbauamts erforderlich. Dieses zieht
 für die Beurteilung die Kantonspolizei bei.
-2
-
 Die Bewilligung wird nur erteilt, sofern die öffentlichen Interessen an einem
 ungehinderten Verkehrsfluss nicht wesentlich beeinträchtigt werden. Zu berücksichtigen sind namentlich der Aufwand für die Durchführung der Verkehrsmassnahmen, die Dauer und der Zeitpunkt der Sperren, die Zumutbarkeit der
 Umwegfahrten sowie die damit verbundenen Auswirkungen auf die Umwelt.
+2
+
 3
 
 Das begründete Gesuch ist mindestens drei Monate im Voraus einzureichen.
 Das Tiefbauamt erlässt Weisungen für die einzureichenden Gesuchsunterlagen.
-4
-
 Die Gesuchstellerinnen und Gesuchsteller tragen die durch das Vorhaben
 entstehenden Kosten insbesondere für die erforderlichen Abklärungen, die Umsetzung der Verkehrsmassnahmen und den Ordnungsdienst.
+4
+
 Art. 47
 Ausnahmebewilligungen
 1
@@ -830,12 +833,12 @@ Signale werden durch die für den Erlass der entsprechenden Verkehrsmassnahme zu
 Die vorübergehende Wegweisung für Veranstaltungen und private Anlässe aller Art ist auf allen Strassen mit Ausnahme der Nationalstrassen sowie der
 kantonalen Autobahnen und Autostrassen der zuständigen Behörde der
 Gemeinden vorbehalten. Für die vorübergehende Wegweisung auf Kantonsstrassen ist die Zustimmung des Tiefbauamts erforderlich.
-3
-
 Wo Private ermächtigt sind, Signale auf öffentlichen Strassen anzubringen,
 können die für Verkehrsanordnung zuständigen Behörden Weisungen über die
 Art und Weise der Anbringung erlassen. Werden Signale von Verbänden planmässig für mehrere Strassen angebracht, so bedarf der Plan der Zustimmung
 des Tiefbauamts.
+3
+
 4
 
 Die zuständigen Behörden der Gemeinden erlassen Weisungen für die Signalisation auf Privatstrassen.
@@ -845,10 +848,10 @@ Baustellen
 Baustellen werden vom zuständigen Bauunternehmen nach den Vorschriften
 und Weisungen des Bundes sowie den Anordnungen der nach Artikel 49 Absatz 1 zuständigen Behörden signalisiert. Vorbehalten bleibt die Bewilligung
 der zuständigen Behörde für die Benutzung des öffentlichen Grundes für Baustelleneinrichtungen.
-2
-
 Die Signalisation der Baustellen steht unter der Aufsicht der Polizeiorgane
 von Kanton und Gemeinden.
+2
+
 Art. 51
 Kosten
 1
@@ -869,9 +872,9 @@ tragen die Gemeinden die Kosten der Signalisation insoweit, als sie diese verfü
 
 16
 
+Die Regeln über die Kostentragung erstrecken sich auf die Kosten für die Anbringung und den Unterhalt sowie die Entfernung der Signale.
 3
 
-Die Regeln über die Kostentragung erstrecken sich auf die Kosten für die Anbringung und den Unterhalt sowie die Entfernung der Signale.
 Art. 52
 Entfernung
 1
@@ -881,9 +884,9 @@ zuständigen Behörden zu entfernen, nicht zweckmässig unterhaltene zu ersetzen
 2
 
 Einzelne Betriebswegweiser sind bei der Anordnung einer zonen- oder quartierbezogenen Sammelwegweisung zu entfernen.
+Müssen Signale aus den in den Absätzen 1 und 2 genannten Gründen entfernt werden, so haben die an der Signalisierung Interessierten keinen Anspruch auf Entschädigung.
 3
 
-Müssen Signale aus den in den Absätzen 1 und 2 genannten Gründen entfernt werden, so haben die an der Signalisierung Interessierten keinen Anspruch auf Entschädigung.
 Art. 53
 Ersatzvornahme
 1
@@ -925,10 +928,10 @@ Höhere Einfriedungen und Zäune sind um ihre Mehrhöhe zurückzuversetzen.
 
 An unübersichtlichen Strassenstellen dürfen Einfriedungen und Zäune die
 Fahrbahn um höchstens 0,6 Meter überragen.
-4
-
 Für gefährliche Einfriedungen und Zäune wie nicht genügend geschützte Stacheldrahtzäune gilt ein Strassenabstand von 2 Metern ab Fahrbahnrand bzw.
 0,5 Metern ab Gehweghinterkante.
+4
+
 Art. 57
 2 Pflanzen
 1
@@ -948,10 +951,10 @@ bei selbstständigen Radwegen ausserorts 3 Meter ab Wegrand.
 Für die übrigen Bäume, Hecken, Sträucher, landwirtschaftlichen Kulturen und
 dergleichen gelten die Vorschriften über Einfriedungen. Artikel 56 Absatz 3 gilt
 auch für bestehende solche Pflanzen.
-3
-
 Keine Abstandsvorschriften gelten für Pflanzen, die Bestandteile einer
 Strasse sind (Hecken, Bäume, Alleen und dergleichen).
+3
+
 Art. 58
 3 Strassenreklamen
 1
@@ -983,8 +986,9 @@ Die Bau- und Verkehrsdirektion ist zuständig für den Abschluss von Leistungsve
 Art. 61
 Vorläufige Bezeichnung des Fuss- und Wanderwegnetzes
 1
-Als Bestandteile des Fuss- und Wanderwegnetzes im Sinne von Artikel 16 Absatz 1 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985
-(FWG)1) gelten bis zum Inkrafttreten der Pläne gemäss Artikel 25 und 27
+Als Bestandteile des Fuss- und Wanderwegnetzes im Sinne von Artikel 16
+Absatz 1 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober
+1985 (FWG)1) gelten bis zum Inkrafttreten der Pläne gemäss Artikel 25 und 27
 a
 b
 
@@ -1042,8 +1046,8 @@ Folgende Erlasse werden aufgehoben:
 4.
 
 Verordnung vom 27. April 1988 zur vorläufigen Regelung der Einführung
-des Bundesgesetzes über Fuss- und Wanderwege im Kanton Bern
-(EV/FWG) (BSG 705.111),
+des Bundesgesetzes über Fuss- und Wanderwege im Kanton Bern (EV/
+FWG) (BSG 705.111),
 Verordnung vom 18. Oktober 1995 über die Delegation der Ausgabenbefugnis für die Projektierung von Strassenbauten (BSG 732.120.1),
 Verordnung vom 19. Dezember 1979 über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte (BSG 732.123.31),
 Verordnung vom 20. Oktober 2004 über die Strassensignalisation (KSSV)
@@ -1116,28 +1120,38 @@ Erlass
 Anhang 1
 Art. 7 Abs. 1
 Art. 10 Abs. 1
-Art. 10 Abs. 2, Tabelle, "Typ I" /
+Art. 10 Abs. 2,
+Tabelle, "Typ I" /
 "Durchfahrtsbreite
 (B) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ I" /
+Art. 10 Abs. 2,
+Tabelle, "Typ I" /
 "Lichte Höhe (H)
 in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ I reduziert" / "Durchfahrtsbreite (B) in
+Art. 10 Abs. 2,
+Tabelle, "Typ I reduziert" / "Durchfahrtsbreite (B) in
 Metern"
-Art. 10 Abs. 2, Tabelle, "Typ I reduziert" / "Lichte
+Art. 10 Abs. 2,
+Tabelle, "Typ I reduziert" / "Lichte
 Höhe (H) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ II" /
+Art. 10 Abs. 2,
+Tabelle, "Typ II" /
 "Durchfahrtsbreite
 (B) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ II" /
+Art. 10 Abs. 2,
+Tabelle, "Typ II" /
 "Lichte Höhe (H)
 in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ II plus"
-/ "Durchfahrtsbreite (B) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ II plus"
-/ "Lichte Höhe (H)
-in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ III" /
+Art. 10 Abs. 2,
+Tabelle, "Typ II
+plus" / "Durchfahrtsbreite (B) in
+Metern"
+Art. 10 Abs. 2,
+Tabelle, "Typ II
+plus" / "Lichte
+Höhe (H) in Metern"
+Art. 10 Abs. 2,
+Tabelle, "Typ III" /
 "Durchfahrtsbreite
 (B) in Metern"
 
@@ -1218,32 +1232,46 @@ Inkrafttreten
 13.11.2019
 13.11.2019
 13.11.2019
+16.11.2022
+16.11.2022
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2023
+01.01.2023
 
 Element
-Art. 10 Abs. 2, Tabelle, "Typ III" /
+Art. 10 Abs. 2,
+Tabelle, "Typ III" /
 "Lichte Höhe (H)
 in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ IV" /
+Art. 10 Abs. 2,
+Tabelle, "Typ IV" /
 "Durchfahrtsbreite
 (B) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ IV" /
+Art. 10 Abs. 2,
+Tabelle, "Typ IV" /
 "Lichte Höhe (H)
 in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ IV reduziert" / "Durchfahrtsbreite (B) in
+Art. 10 Abs. 2,
+Tabelle, "Typ IV
+reduziert" /
+"Durchfahrtsbreite
+(B) in Metern"
+Art. 10 Abs. 2,
+Tabelle, "Typ IV
+reduziert" / "Lichte Höhe (H) in
 Metern"
-Art. 10 Abs. 2, Tabelle, "Typ IV reduziert" / "Lichte
-Höhe (H) in Metern"
 Art. 10 Abs. 4
 Art. 11 Abs. 2
 Art. 37 Abs. 1
 Art. 60 Abs. 1
 Anhang 1
+Art. 36
+Art. 36 Abs. 1
 
 Änderung
 geändert
@@ -1272,12 +1300,16 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Titel geändert
+geändert
 
 19-070
 19-070
 19-070
 19-070
 19-070
+22-099
+22-099
 
 732.111.1
 
@@ -1288,28 +1320,38 @@ Element
 Erlass
 Art. 7 Abs. 1
 Art. 10 Abs. 1
-Art. 10 Abs. 2, Tabelle, "Typ I" /
+Art. 10 Abs. 2,
+Tabelle, "Typ I" /
 "Durchfahrtsbreite
 (B) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ I" /
+Art. 10 Abs. 2,
+Tabelle, "Typ I" /
 "Lichte Höhe (H)
 in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ I reduziert" / "Durchfahrtsbreite (B) in
+Art. 10 Abs. 2,
+Tabelle, "Typ I reduziert" / "Durchfahrtsbreite (B) in
 Metern"
-Art. 10 Abs. 2, Tabelle, "Typ I reduziert" / "Lichte
+Art. 10 Abs. 2,
+Tabelle, "Typ I reduziert" / "Lichte
 Höhe (H) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ II" /
+Art. 10 Abs. 2,
+Tabelle, "Typ II" /
 "Durchfahrtsbreite
 (B) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ II" /
+Art. 10 Abs. 2,
+Tabelle, "Typ II" /
 "Lichte Höhe (H)
 in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ II plus"
-/ "Durchfahrtsbreite (B) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ II plus"
-/ "Lichte Höhe (H)
-in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ III" /
+Art. 10 Abs. 2,
+Tabelle, "Typ II
+plus" / "Durchfahrtsbreite (B) in
+Metern"
+Art. 10 Abs. 2,
+Tabelle, "Typ II
+plus" / "Lichte
+Höhe (H) in Metern"
+Art. 10 Abs. 2,
+Tabelle, "Typ III" /
 "Durchfahrtsbreite
 (B) in Metern"
 
@@ -1403,21 +1445,31 @@ geändert
 
 23
 Element
-Art. 10 Abs. 2, Tabelle, "Typ III" /
+Art. 10 Abs. 2,
+Tabelle, "Typ III" /
 "Lichte Höhe (H)
 in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ IV" /
+Art. 10 Abs. 2,
+Tabelle, "Typ IV" /
 "Durchfahrtsbreite
 (B) in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ IV" /
+Art. 10 Abs. 2,
+Tabelle, "Typ IV" /
 "Lichte Höhe (H)
 in Metern"
-Art. 10 Abs. 2, Tabelle, "Typ IV reduziert" / "Durchfahrtsbreite (B) in
+Art. 10 Abs. 2,
+Tabelle, "Typ IV
+reduziert" /
+"Durchfahrtsbreite
+(B) in Metern"
+Art. 10 Abs. 2,
+Tabelle, "Typ IV
+reduziert" / "Lichte Höhe (H) in
 Metern"
-Art. 10 Abs. 2, Tabelle, "Typ IV reduziert" / "Lichte
-Höhe (H) in Metern"
 Art. 10 Abs. 4
 Art. 11 Abs. 2
+Art. 36
+Art. 36 Abs. 1
 Art. 37 Abs. 1
 Art. 60 Abs. 1
 Anhang 1
@@ -1470,6 +1522,8 @@ geändert
 
 13.11.2019
 13.11.2019
+16.11.2022
+16.11.2022
 13.11.2019
 13.11.2019
 27.10.2010
@@ -1477,6 +1531,8 @@ geändert
 
 01.01.2020
 01.01.2020
+01.01.2023
+01.01.2023
 01.01.2020
 01.01.2020
 01.01.2011
@@ -1484,6 +1540,8 @@ geändert
 
 geändert
 geändert
+Titel geändert
+geändert
 geändert
 geändert
 Inhalt geändert
@@ -1491,6 +1549,8 @@ Inhalt geändert
 
 19-070
 19-070
+22-099
+22-099
 19-070
 19-070
 10-95
