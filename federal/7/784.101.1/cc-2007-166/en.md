@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinance of 9 March 2007 on Telecommunications Services (OTS)"
 short: "OTS"
 lang: "en"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220701-en-xml-5.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2007-166-20230101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Telecommunications Services
 
 (OTS)
 
-of 9 March 2007 (Status as of 1 July 2022)
+of 9 March 2007 (Status as of 1 January 2023)
 
 The Swiss Federal Council,
 
@@ -527,7 +527,7 @@ Public telephony service providers must guarantee the communication capability o
 - b. publication of the technical and commercial conditions in respect of the providers requesting interconnection (Art. 61);
 - c.[^59] interfaces (Art. 55).
 
-<sup>2</sup> The procedure in the event of disputes concerning interoperability is based, *mut**a**tis mutandis*, on Articles 70–74.
+<sup>2</sup> The procedure in the event of disputes concerning interoperability is based, *mutatis mutandis*, on Articles 70–74.
 
 <sup>3</sup> ComCom shall decide on the conditions of interconnection according to the principles which are customary in the market and in the sector.
 
@@ -1202,7 +1202,7 @@ Where a customer credibly shows in writing that he or she is the victim of nuisa
 
 <sup>4</sup> If a provider is aware that one of its customers is sending or forwarding unfair advertising via its telecommunication network, it must immediately block the sending of these messages and prevent the establishment of the corresponding connections. It may disconnect customers which send or forward unfair advertising from the telecommunication network.
 
-<sup>5</sup> Each provider must operate a notification service for unfair advertising which originates from its telecommunication network or which is forwarded via its telecommunication network.
+<sup>5</sup> Each provider must operate a contact point for unfair advertising which originates from its telecommunication network or which is forwarded via its telecommunication network.
 
 <sup>6</sup> Each provider must provide a contact point for customers who are blocked or who are affected by the use of the mechanism referred to in paragraph 2. They must on request explain why the customer was blocked or why the mechanism was used. In order to comply with this obligation, all the providers involved in the communication process must supply the required information.
 
@@ -1313,13 +1313,60 @@ Telecommunications service providers may enlisted to support the bodies referred
 
 <sup>2</sup> The Confederation shall bear the costs of the preparatory measures, unless the restrictions in accordance with Article 94 prove to be commercially beneficial to providers.
 
-## Section 3 Security[^144]
+## Section 3[^144] Reporting Faults
 
 ###### Art. 96
 
-<sup>1</sup> Telecommunications service providers must immediately inform OFCOM of faults in the operation of their networks that affect a significant number of customers.
+<sup>1</sup> Telecommunications service providers must immediately report faults in telecommunications installations and services that could affect at least 10,000 customers to the National Emergency Operations Centre, and provide information on the faults on a publicly accessible website.
 
-<sup>2</sup> OFCOM may issue the technical and administrative security regulations and declare internationally harmonised standards concerning security and availability of telecommunications infrastructures and services to be binding.[^145]
+<sup>2</sup> The National Emergency Operations Centre shall inform OFCOM of the faults reported.
+
+## Section 4[^145] Unauthorised Manipulation of Telecommunications Installations
+
+###### Art. 96a Security measures
+
+<sup>1</sup> Internet access providers shall be entitled to block or restrict the use of internet accesses or addressing resources that threaten to disrupt the proper operation of telecommunications installations. Provided it is technically feasible, they shall exempt access to emergency call services from these measures. They shall immediately inform their customers that have been or could be victims of unauthorised manipulation that such blocking or restriction measures have been taken. They may maintain these measures for as long as the threat persists.
+
+<sup>2</sup> They shall take appropriate technical measures to prevent outgoing calls from being made with falsified addressing resources, in order to counter attacks on the availability of services caused by a large number of targeted requests from a large number of sources (distributed denial-of-service attacks).
+
+<sup>3</sup>
+
+If they provide their customers with telecommunications installations, they shall configure their security features according to the recognised technical regulations. If they have technical control over these installations, they also have the following obligations:
+
+- a. They shall update the security features of the telecommunications installations as soon as required.
+- b. They shall replace the telecommunications installations if updates are no longer possible and there is a security risk as a result.
+
+###### Art. 96b Contact point
+
+The internet access providers shall operate a contact point to receive reports of unauthorised manipulation of telecommunications installations by means of telecommunications transmissions. They shall take appropriate measures to counter the manipulation within a reasonable time.
+
+###### Art. 96c Enforcement
+
+OFCOM shall enforce the provisions of this Section in cooperation with the National Cyber Security Centre.
+
+## Section 5[^146] Security of Mobile Telephony Licensees’ Networks and Services
+
+###### Art. 96d Applicability
+
+Articles 96*e*–96*g* apply to mobile telephony networks that meet the international technical specifications for networks from the fifth generation onwards.
+
+###### Art. 96e Security management system
+
+<sup>1</sup> The mobile telephony licensees must develop, implement and continually review a management system for information security based on a risk analysis and the security targets resulting therefrom.
+
+<sup>2</sup> As part of this security management system, they shall implement a plan for operational continuity management and a plan for managing security incidents.
+
+###### Art. 96f Operation of security-critical telecommunications installations
+
+<sup>1</sup> The mobile telephony licensees must ensure that the security-critical telecommunications installations that they operate correspond to the state of the art. OFCOM may determine the installations concerned.
+
+<sup>2</sup> The mobile telephony licensees shall operate their network operation centres exclusively in Switzerland or in states whose legislation guarantees an adequate level of data protection.
+
+###### Art. 96g Applicable regulations, standards and supervision
+
+<sup>1</sup> OFCOM may issue technical and administrative regulations in order to provide more specifics on the provisions of this Section, and declare generally recognised technical standards to be binding.
+
+<sup>2</sup> If there is justified suspicion of an infringement of the law and if it proves necessary to establish the circumstances, OFCOM may request the mobile telephony licensees to undergo an audit by a suitably qualified body at their expense or to have their telecommunications installations investigated.
 
 # Chapter 11 Official Telecommunications Statistics
 
@@ -1329,7 +1376,7 @@ Telecommunications service providers may enlisted to support the bodies referred
 
 <sup>2</sup> It shall ensure the collection and processing of the data as well as all statistical work within the framework of paragraph 1.
 
-<sup>3</sup> Pursuant to the Ordinance of 30 June 1993[^146] on the Conduct of Statistical Surveys by the Confederation, it shall co-ordinate its statistical work with the Federal Statistical Office and co-operate with that office.
+<sup>3</sup> Pursuant to the Ordinance of 30 June 1993[^147] on the Conduct of Statistical Surveys by the Confederation, it shall co-ordinate its statistical work with the Federal Statistical Office and co-operate with that office.
 
 ###### Art. 98 Data collected by OFCOM
 
@@ -1392,9 +1439,9 @@ The persons entrusted with carrying out statistical work are subject to professi
 
 ###### Art. 104
 
-<sup>1</sup> Providers of international telecommunications services or providers whose services might cause damaging interference shall have the status of «Recognised Operating Agencies» as defined in Article 19 of the International Telecommunication Union Convention of 22 December 1992[^147] (ITU Convention).
+<sup>1</sup> Providers of international telecommunications services or providers whose services might cause damaging interference shall have the status of «Recognised Operating Agencies» as defined in Article 19 of the International Telecommunication Union Convention of 22 December 1992[^148] (ITU Convention).
 
-<sup>2</sup> The Secretary-General of the International Telecommunication Union (ITU) may recognise as «Sector Members» (Article 19, ITU Convention) other telecommunications service providers and other organisations or institutions with a registered office or commercial activities in Switzerland if they guarantee that they fulfil the ITU’s requirements.[^148]
+<sup>2</sup> The Secretary-General of the International Telecommunication Union (ITU) may recognise as «Sector Members» (Article 19, ITU Convention) other telecommunications service providers and other organisations or institutions with a registered office or commercial activities in Switzerland if they guarantee that they fulfil the ITU’s requirements.[^149]
 
 # Chapter 13 Final Provisions
 
@@ -1410,27 +1457,31 @@ The persons entrusted with carrying out statistical work are subject to professi
 
 ###### Art. 106 Repeal of current legislation
 
-The Ordinance on Telecommunications Services of 31 October 2001[^149] is repealed.
+The Ordinance on Telecommunications Services of 31 October 2001[^150] is repealed.
 
-###### Art. 106a[^150] Repeal of a further enactment
+###### Art. 106a[^151] Repeal of a further enactment
 
-The DETEC Ordinance of 15 December 1997[^151] on Telecommunications Services outside Residential Areas is repealed.
+The DETEC Ordinance of 15 December 1997[^152] on Telecommunications Services outside Residential Areas is repealed.
 
 ###### Art. 107 Amendment of current legislation
 
-...[^152]
+...[^153]
 
 ## Section 3 Transitional Provisions
 
-###### Art. 108[^153]
+###### Art. 108[^154]
 
-###### Art. 108a[^154] Transitional provision to the Amendment of 2 December 2016
+###### Art. 108a[^155] Transitional provision to the Amendment of 2 December 2016
 
 If requested by the customers, the universal service licensee must by 31 December 2021 provide analogue and ISDN interfaces (ISDN: Integrated Services Digital Network) at the network termination point. It may not impose any charge for doing so.
 
-###### Art. 108b[^155] Transitional provision to the Amendment of 18 November 2020
+###### Art. 108b[^156] Transitional provision to the Amendment of 18 November 2020
 
 Providers of value-added services that do not have a registered office or a permanent settlement in Switzerland on the date that this Ordinance comes into force must designate a registered office or a permanent settlement in Switzerland within six months.
+
+###### Art. 108c[^157] Transitional provision to the Amendment of 16 November 2022
+
+Article 96*a* paragraphs 2 and 3 must be implemented by 1 January 2024 at the latest.
 
 ## Section 4 Commencement
 
@@ -1585,15 +1636,17 @@ Providers of value-added services that do not have a registered office or a perm
 [^141]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^142]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^143]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^144]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^145]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^146]: SR 431.011
-[^147]: SR 0.784.02
-[^148]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^149]: [AS 2001 2759; 2002 158, 271, 2003 544, 4767, 2005 669, 3555, 2006 3939]
-[^150]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
-[^151]: [AS 1998 483, 2006 4393, 2009 477, 2013 4077]
-[^152]: The amendments may be consulted under AS 2007 945.
-[^153]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
-[^154]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
-[^155]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^144]: Amended by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^145]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^146]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^147]: SR 431.011
+[^148]: SR 0.784.02
+[^149]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^150]: [AS 2001 2759; 2002 158, 271, 2003 544, 4767, 2005 669, 3555, 2006 3939]
+[^151]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+[^152]: [AS 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^153]: The amendments may be consulted under AS 2007 945.
+[^154]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
+[^155]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+[^156]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^157]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
