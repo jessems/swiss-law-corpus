@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Bundesgesetz vom 20. Juni 1933 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollgesetz, EMKG)"
 short: "EMKG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20220101/de/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20230101/de/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz<br>über die Kontrolle des Verkehrs mit Edelmetallen <br>und Edelmetallwaren
 
-(Edelmetallkontrollgesetz, EMKG)**[^1]**
+(Edelmetallkontrollgesetz, EMKG)[^1]
 
-vom 20. Juni 1933 (Stand am 1. Januar 2022)
+vom 20. Juni 1933 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -283,7 +283,7 @@ Hat das Zentralamt den Verdacht, dass auf ein-, aus- oder durchgeführten Waren 
 
 Das Hausieren mit Waren, welche diesem Gesetz unterstellt sind, ist untersagt. Dies gilt auch für die Bestellungsaufnahme durch Kleinreisende.
 
-# Vierter Abschnitt: Herstellung von Schmelzprodukten[^37]
+# Vierter Abschnitt: Verkehr mit Schmelzprodukten und Schmelzgut[^37]
 
 ## Herstellung von Schmelzprodukten
 
@@ -337,6 +337,22 @@ Zur gewerbsmässigen Herstellung von Schmelzprodukten bedarf es einer Schmelzbew
 
 <sup>2</sup> Der Bundesrat setzt die Verpflichtungen des Inhabers der Schmelzbewilligung fest.
 
+## Gewerbsmässiger Ankauf von Schmelzgut
+
+###### Art. 31a[^49]
+
+<sup>1</sup> Wer gewerbsmässig Schmelzgut im Sinne von Artikel 1 Absatz 3 Buchstabe b oder c ankauft, hat sich über die Herkunft der Ware zu vergewissern und diese zu dokumentieren.
+
+<sup>2</sup> Ist diese Person im schweizerischen Handelsregister eingetragen, so hat sie sich beim Zentralamt registrieren zu lassen.
+
+<sup>3</sup> Ist sie nicht im schweizerischen Handelsregister eingetragen, so benötigt sie eine Ankaufsbewilligung des Zentralamtes. Diese wird erteilt, wenn Gewähr für eine einwandfreie Geschäftstätigkeit besteht.
+
+<sup>4</sup> Für die Erteilung, die Erneuerung und den Entzug der Ankaufsbewilligung gilt Artikel 26 sinngemäss.
+
+<sup>5</sup> Der Bundesrat umschreibt den gewerbsmässigen Ankauf näher; er berücksichtigt dabei namentlich die Risiken, die der Ankauf für Geldwäscherei und Terrorismusfinanzierung darstellt. Er regelt die Einzelheiten der Sorgfalts- und Dokumentationspflichten.
+
+<sup>6</sup> Die Absätze 1–5 gelten nicht für Inhaber einer Schmelzbewilligung nach Artikel 24.
+
 ## Feingehaltsbestimmung <br>von Schmelzprodukten
 
 ### a. Zuständigkeit. Gegenstand
@@ -359,7 +375,7 @@ Zur gewerbsmässigen Herstellung von Schmelzprodukten bedarf es einer Schmelzbew
 
 ###### Art. 34
 
-<sup>1</sup> Der Bundesrat regelt im Einzelnen das Verfahren bei Erteilung, Erneuerung und Entzug von Schmelzbewilligungen sowie bei Vornahme von Feingehaltsbestimmungen. Er kann auch Vorschriften über die Anerkennung ausländischer amtlicher Feingehaltsbestimmungen aufstellen.[^49]
+<sup>1</sup> Der Bundesrat regelt im Einzelnen das Verfahren bei Erteilung, Erneuerung und Entzug von Schmelz- und Ankaufsbewilligungen sowie bei Vornahme von Feingehaltsbestimmungen.[^50] Er kann auch Vorschriften über die Anerkennung ausländischer amtlicher Feingehaltsbestimmungen aufstellen.[^51]
 
 <sup>2</sup> Der Bundesrat regelt die Gebühren für die in Absatz 1 genannten Amtshandlungen. Der Artikel 18 Absatz 2 findet sinngemäss Anwendung.
 
@@ -371,17 +387,30 @@ Zur gewerbsmässigen Herstellung von Schmelzprodukten bedarf es einer Schmelzbew
 
 ###### Art. 35
 
-<sup>1</sup> Zur Durchführung dieses Gesetzes wird dem Eidgenössischen Finanzdepartement[^50] das Zentralamt beigegeben. Es kann einer bereits bestehenden Verwaltungsabteilung des Departements angegliedert werden.
+<sup>1</sup> Zur Durchführung dieses Gesetzes wird dem Eidgenössischen Finanzdepartement[^52] das Zentralamt beigegeben. Es kann einer bereits bestehenden Verwaltungsabteilung des Departements angegliedert werden.
 
 <sup>2</sup> Der Bundesrat regelt die Organisation des Zentralamtes.
 
 ### b. Obliegenheiten
 
-###### Art. 36
+###### Art. 36[^53]
 
-<sup>1</sup> Das Zentralamt überwacht den Verkehr mit Edelmetallen und Edelmetallwaren.
+<sup>1</sup> Das Zentralamt überwacht den Verkehr mit Edelmetallen und Edelmetallwaren nach diesem Gesetz und nach dem Geldwäschereigesetz vom 10. Oktober 1997[^54] (GwG).
 
-<sup>2</sup> Insbesondere besorgt es die Eintragung der Verantwortlichkeitsmarken und überwacht die amtliche Prüfung und Punzierung der Edelmetallwaren. Ihm obliegt die Erteilung der Schmelzbewilligungen sowie die Überwachung der Feingehaltsbestimmungen von Schmelzprodukten.[^51] Es überwacht die Geschäftsführung der Kontrollämter und der Handelsprüfer. Es stellt die Diplome für die beeidigten Edelmetallprüfer[^52] und die Berufsausübungsbewilligungen für die Handelsprüfer aus.
+<sup>2</sup>
+
+Ihm obliegen insbesondere:
+
+- a. die Eintragung der Verantwortlichkeitsmarken;
+- b. die Überwachung der amtlichen Prüfung und der Punzierung der Edelmetallwaren;
+- c. die Erteilung der Schmelz- und der Ankaufsbewilligungen;
+- d. die Führung des Registers über die Personen, die gewerbsmässig Schmelzgut ankaufen;
+- e. die Überwachung des gewerbsmässigen Ankaufs von Schmelzgut;
+- f. die Überwachung der Feingehaltsbestimmungen von Schmelzprodukten;
+- g. die Überwachung der Geschäftsführung der Kontrollämter und der Handelsprüfer;
+- h. die Ausstellung der Diplome für die beeidigten Edelmetallprüfer und der Berufsausübungsbewilligungen für die Handelsprüfer.
+
+<sup>3</sup> Es erhebt Gebühren für seine Überwachungstätigkeit über den Verkehr mit Edelmetallen und Edelmetallwaren sowie eine Aufsichtsabgabe für die Kosten der Tätigkeiten nach Absatz 2 Buchstabe e sowie nach Artikel 42<sup>ter</sup>, die durch die Gebühren nicht gedeckt sind. Die Aufsichtsabgabe für die Tätigkeiten nach Absatz 2 Buchstabe e wird als Pauschalbetrag für einen Zeitraum von vier Jahren erhoben. Für die Bemessung der jährlichen Aufsichtsabgabe für Tätigkeiten nach Artikel 42<sup>ter</sup> sind die Bilanzsumme und der Bruttoertrag massgebend. Der Bundesrat regelt die Gebühren und die Aufsichtsabgabe im Einzelnen.
 
 ## Kontrollämter
 
@@ -407,13 +436,13 @@ Zur gewerbsmässigen Herstellung von Schmelzprodukten bedarf es einer Schmelzbew
 
 <sup>4</sup> Für den Schaden aus fehlerhafter Ausführung der dem Kontrollamt übertragenen Amtshandlungen sind bei eidgenössischen Kontrollämtern der Bund, bei den andern der Kanton haftbar, soweit die fehlbaren Organe dafür nicht aufzukommen vermögen.
 
-## Amtliche <br>beeidigte Edelmetallprüfer
+## Amtliche <br>beeidigte Edelmetallprüfer[^55]
 
 ### a. Diplom
 
 ###### Art. 39
 
-<sup>1</sup> Die Beamten der Kontrollämter, denen die Prüfung der zur amtlichen Stempelung bestimmten Edelmetallwaren und Mehrmetallwaren und die Feingehaltsbestimmung von Schmelzprodukten obliegt, müssen ein eidgenössisches Diplom als beeidigter Edelmetallprüfer besitzen.[^53] Es wird nach erfolgreich bestandener Diplomprüfung durch das Zentralamt ausgestellt. Der diplomierte beeidigte Edelmetallprüfer leistet vor dem Zentralamte den Eid oder das Gelübde auf getreue Erfüllung seiner Amtspflichten.
+<sup>1</sup> Die Beamten der Kontrollämter, denen die Prüfung der zur amtlichen Stempelung bestimmten Edelmetallwaren und Mehrmetallwaren und die Feingehaltsbestimmung von Schmelzprodukten obliegt, müssen ein eidgenössisches Diplom als beeidigter Edelmetallprüfer besitzen.[^56] Es wird nach erfolgreich bestandener Diplomprüfung durch das Zentralamt ausgestellt. Der diplomierte beeidigte Edelmetallprüfer leistet vor dem Zentralamte den Eid oder das Gelübde auf getreue Erfüllung seiner Amtspflichten.
 
 <sup>2</sup> Die Voraussetzungen zur Erwerbung des eidgenössischen Diploms werden durch den Bundesrat bestimmt.
 
@@ -423,17 +452,17 @@ Zur gewerbsmässigen Herstellung von Schmelzprodukten bedarf es einer Schmelzbew
 
 <sup>1</sup> Die beeidigten Edelmetallprüfer haben die Vorschriften dieses Gesetzes, die Ausführungsbestimmungen sowie die Weisungen des Zentralamtes zu befolgen und alles zu vermeiden, was einer Widerhandlung durch dritte Personen Vorschub leisten könnte. Sie dürfen namentlich Feingehaltsbestimmungen von Schmelzprodukten nur vornehmen, wenn im Einzelfalle die gesetzlichen Voraussetzungen hierfür erfüllt sind, und haben alle von ihnen wahrgenommenen Vergehen und Ordnungsverletzungen gegen dieses Gesetz unverzüglich anzuzeigen. Der Artikel 38 Absatz 3 findet sinngemäss Anwendung.
 
-<sup>2</sup> Das Zentralamt beaufsichtigt die Tätigkeit der beeidigten Edelmetallprüfer. Bei schweren Verstössen gegen die dem Inhaber eines Probiererdiploms obliegenden Verpflichtungen sowie wegen nachgewiesener Unfähigkeit kann es das Diplom entziehen. …[^54]
+<sup>2</sup> Das Zentralamt beaufsichtigt die Tätigkeit der beeidigten Edelmetallprüfer. Bei schweren Verstössen gegen die dem Inhaber eines Probiererdiploms obliegenden Verpflichtungen sowie wegen nachgewiesener Unfähigkeit kann es das Diplom entziehen. …[^57]
 
 <sup>3</sup> Die beeidigten Edelmetallprüfer sind für jeden durch fehlerhafte oder unsorgfältige Ausübung ihrer Tätigkeit entstandenen Schaden haftbar. Im Übrigen gilt Artikel 38 Absatz 4.
 
 ## Handelsprüfer
 
-### a. Berufsbewilligung. Obliegenheiten
+### a. Berufsausübungsbewilligung[^58]. Obliegenheiten
 
 ###### Art. 41
 
-Der Handelsprüfer bedarf einer Berufsbewilligung des Zentralamtes. Voraussetzung ihrer Erteilung ist der Besitz eines eidgenössischen Probiererdiploms, Wohnsitz in der Schweiz und guter Leumund. Die Erwerbung einer Schmelzbewilligung ist den Handelsprüfern gestattet.[^55] Die Handelsprüfer leisten vor dem Zentralamt den Eid oder das Gelübde auf getreue Erfüllung ihrer Berufspflichten. Sie sind befugt, die Feingehaltsbestimmung von Schmelzprodukten vorzunehmen und beziehen dafür als Entgelt die in der Vollziehungsverordnung vorgesehenen Gebühren. Die amtliche Prüfung und Punzierung von Edelmetallwaren ist ihnen untersagt.
+Der Handelsprüfer bedarf einer Berufsausübungsbewilligung des Zentralamtes. Voraussetzung ihrer Erteilung ist der Besitz eines eidgenössischen Probiererdiploms, Wohnsitz in der Schweiz und guter Leumund. Die Erwerbung einer Schmelz- oder Ankaufsbewilligung ist den Handelsprüfern gestattet.[^59] Die Handelsprüfer leisten vor dem Zentralamt den Eid oder das Gelübde auf getreue Erfüllung ihrer Berufspflichten. Sie sind befugt, die Feingehaltsbestimmung von Schmelzprodukten vorzunehmen und beziehen dafür als Entgelt die in der Vollziehungsverordnung vorgesehenen Gebühren. Die amtliche Prüfung und Punzierung von Edelmetallwaren ist ihnen untersagt.
 
 ### b. Verpflichtungen. Verantwortlichkeit.
 
@@ -441,31 +470,51 @@ Der Handelsprüfer bedarf einer Berufsbewilligung des Zentralamtes. Voraussetzun
 
 <sup>1</sup> Die Handelsprüfer haben über die Feingehaltsbestimmungen und über die dafür bezogenen Gebühren Buch zu führen. Das Zentralamt sowie die Polizeibehörden können zum Zwecke amtlicher Erhebungen in die Bücher Einsicht nehmen und über die Eintragungen Auskunft verlangen. Die Vorschriften über die Buchführung werden durch den Bundesrat aufgestellt.
 
-<sup>2</sup> Der Artikel 40 findet sinngemäss Anwendung. Mit dem Entzug des Probiererdiploms ist der Entzug der Berufsbewilligung verbunden.
+<sup>2</sup> Der Artikel 40 findet sinngemäss Anwendung. Mit dem Entzug des Probiererdiploms ist der Entzug der Berufsausübungsbewilligung verbunden.
 
-## Zusätzliche Bewilligung für den Handel mit Bankedelmetallen
+### c. Zusätzliche Bewilligung für den Handel mit Bankedelmetallen
 
-###### Art. 42<sup>bis</sup>[^56]
+###### Art. 42<sup>bis</sup>[^60]
 
-<sup>1</sup> Handelsprüfer, die selber oder durch eine Gruppengesellschaft gewerbsmässig Bankedelmetalle handeln, bedürfen einer Bewilligung der Eidgenössischen Finanzmarktaufsicht (FINMA) nach Artikel 61 Absätze 1, 2 und 4 des Finanzinstitutsgesetzes vom 15. Juni 2018[^57] (FINIG) und unterstehen deren Aufsicht.
+<sup>1</sup> Handelsprüfer, die selber oder durch eine Gruppengesellschaft gewerbsmässig mit Bankedelmetallen handeln, bedürfen einer Bewilligung des Zentralamts.
 
-<sup>2</sup> Handelt eine Gesellschaft Bankedelmetalle eines Handelsprüfers, zu dessen Gesellschaftsgruppe sie gehört, bedarf sie ebenfalls einer Bewilligung nach Absatz 1.
+<sup>2</sup>
 
-<sup>3</sup> Die Bestimmungen über die Bewilligungsvoraussetzungen für Vermögensverwalter nach Artikel 17 Absatz 1 FINIG finden sinngemäss Anwendung.
+Die Bewilligung wird dem Handelsprüfer erteilt, wenn:
+
+- a. er als kaufmännische Firma im Handelsregister eingetragen ist;
+- b. er durch seine internen Vorschriften und seine Betriebsorganisation die Erfüllung der Pflichten nach dem GwG[^61] sicherstellt;
+- c. er einen guten Ruf geniesst und Gewähr für die Erfüllung der Pflichten nach dem GwG bietet;
+- d. die mit seiner Verwaltung und Geschäftsführung betrauten Personen die Voraussetzungen nach Buchstabe c auch erfüllen; und
+- e. die an ihm qualifiziert Beteiligten einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt.
+
+<sup>3</sup> Handelt eine Gesellschaft gewerbsmässig mit Bankedelmetallen eines Handelsprüfers, zu dessen Gesellschaftsgruppe sie gehört, so bedarf sie ebenfalls einer solchen Bewilligung. Die Voraussetzungen nach Absatz 2 müssen erfüllt werden.
+
+### d. Aufsicht über den Handel mit Bankedelmetallen
+
+###### Art. 42<sup>ter</sup>[^62]
+
+<sup>1</sup> Bewilligungsinhaber nach Artikel 42<sup>bis</sup> unterstehen der Aufsicht des Zentralamts nach Artikel 12 Buchstabe b<sup>ter</sup> GwG[^63].
+
+<sup>2</sup> Das Zentralamt führt die Prüfungen der Bewilligungsinhaber selbst durch oder lässt sie durch eine unabhängige und fachkundige Person durchführen (Prüfbeauftragte oder Prüfbeauftragter).
+
+<sup>3</sup> Die Artikel 24*a*Absätze 2 und 3, 25 Absatz 1, 29–33, 34, 36–38, 39 Absatz 1, 40, 41, 42 und 42*a* des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^64] (FINMAG) sind sinngemäss anwendbar. Die Prüfbeauftragten und die Untersuchungsbeauftragten unterstehen dem Amtsgeheimnis.
+
+<sup>4</sup> Das Bundesamt für Zoll und Grenzsicherheit[^65] regelt die Einzelheiten der Aufsicht und der Prüfungen.
 
 # Sechster Abschnitt: Beschwerden
 
-###### Art. 43[^58]
+###### Art. 43[^66]
 
 <sup>1</sup> Verfügungen der Kontrollämter und der Handelsprüfer können mit Beschwerde an das Zentralamt angefochten werden.
 
-<sup>2</sup> und <sup>3</sup> …[^59]
+<sup>2</sup> und <sup>3</sup> …[^67]
 
-# Siebenter Abschnitt: Strafbestimmungen[^60]
+# Siebenter Abschnitt: Strafbestimmungen[^68]
 
-## 1. Widerhandlungen<sup>[^61]</sup>
+## 1. Widerhandlungen<sup>[^69]</sup>
 
-### a. Täuschung<sup>[^62]</sup>
+### a. Täuschung<sup>[^70]</sup>
 
 ###### Art. 44
 
@@ -473,15 +522,15 @@ Der Handelsprüfer bedarf einer Berufsbewilligung des Zentralamtes. Voraussetzun
 
 wer Edelmetallwaren oder Mehrmetallwaren mit einer Stempelung versieht, die auf einen höheren Feingehalt als den wirklich vorhandenen schliessen lässt,
 
-wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000 Franken bestraft.[^63]
+wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000 Franken bestraft.[^71]
 
 <sup>2</sup> Handelt der Täter gewerbsmässig, so ist auf Gefängnis nicht unter einem Monat zu erkennen.
 
-<sup>3</sup> Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.[^64] Entschuldbare Irrtümer, die im Herstellungsprozess unterlaufen, gelten nicht als Fahrlässigkeit.
+<sup>3</sup> Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.[^72] Entschuldbare Irrtümer, die im Herstellungsprozess unterlaufen, gelten nicht als Fahrlässigkeit.
 
 ### b. Fälschung und Verfälschung von Stempeln
 
-###### Art. 45[^65]
+###### Art. 45[^73]
 
 <sup>1</sup> Wer amtliche schweizerische, ausländische oder internationale Stempel (Punzen oder Stempelzeichen fälscht oder verfälscht, <br>wer solche Zeichen verwendet, <br>wer Geräte zum Fälschen oder Verfälschen solcher Zeichen anfertigt, sich verschafft oder an Dritte abgibt,
 
@@ -489,11 +538,11 @@ wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000
 
 <sup>2</sup> Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.
 
-<sup>3</sup> Artikel 246 des Strafgesetzbuches[^66] ist nicht anwendbar.
+<sup>3</sup> Artikel 246 des Strafgesetzbuches[^74] ist nicht anwendbar.
 
 ### c. Missbrauch von Stempeln
 
-###### Art. 46[^67]
+###### Art. 46[^75]
 
 <sup>1</sup> Wer vorsätzlich amtliche schweizerische, ausländische oder internationale Stempel unrechtmässig gebraucht, wird mit Gefängnis oder mit Busse bis zu 100 000 Franken bestraft.
 
@@ -501,7 +550,7 @@ wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000
 
 ### d. Stempelvorschriften, Verletzung; Missbrauch <br>von Marken <br>und Zeichen; Veränderung von Punzen
 
-###### Art. 47[^68]
+###### Art. 47[^76]
 
 <sup>1</sup> Wer Edelmetallwaren ohne Angabe des Feingehaltes oder ohne Verantwortlichkeitsmarke, Schmelzprodukte ohne Angabe des Feingehaltes oder ohne Schmelzer- oder Prüferzeichen oder Uhrgehäuse ohne Punzierung in Verkehr bringt,
 
@@ -515,13 +564,17 @@ wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000
 
 <sup>2</sup> Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.
 
-### e. Handlungen ohne <br>Bewilligung
+### e. Handlungen ohne Bewilligung, Nichteinhaltung der Sorgfalts- und Dokumentationspflichten sowie <br>der Registrierungspflicht
 
-###### Art. 48[^69]
+###### Art. 48[^77]
 
-Wer, ohne im Besitz einer Schmelzbewilligung oder einer Berufsausübungsbewilligung als Handelsprüfer zu sein, Handlungen vornimmt, zu deren Vornahme einer der genannten Ausweise vorgeschrieben ist, wird mit Busse bestraft.
+Wer ohne Schmelzbewilligung, Ankaufsbewilligung oder Berufsausübungsbewilligung als Handelsprüfer Handlungen vornimmt, für die eine der genannten Bewilligungen vorgeschrieben ist,
 
-### f. Widerhandlungen<sup>[^70]</sup> beim Hausieren und beim Erwerb von Schmelzgut
+wer die Sorgfalts- und Dokumentationspflichten nach Artikel 31*a* Absatz 1 oder die Registrierungspflicht nach Artikel 31*a* Absatz 2 nicht einhält,
+
+wird mit Busse bestraft.
+
+### f. Widerhandlungen<sup>[^78]</sup> beim Hausieren und beim Erwerb von Schmelzgut
 
 ###### Art. 49
 
@@ -529,13 +582,13 @@ Wer dem Hausierverbot der Artikel 23 und 28 zuwiderhandelt,
 
 wer gegen die Vorschriften über den Erwerb von Schmelzgut zur eigenen Verwendung verstösst,
 
-wird mit Busse …[^71] bestraft.
+wird mit Busse …[^79] bestraft.
 
 ### g. Unerlaubte Wiedergabe <br>von Waren
 
 ###### Art. 50
 
-<sup>1</sup> Beamte des Zentralamtes oder eines Kontrollamtes, die von einer beim Amte eingehenden Ware eine Wiedergabe anfertigen oder anfertigen lassen, werden mit einer Busse …[^72] bestraft.
+<sup>1</sup> Beamte des Zentralamtes oder eines Kontrollamtes, die von einer beim Amte eingehenden Ware eine Wiedergabe anfertigen oder anfertigen lassen, werden mit einer Busse …[^80] bestraft.
 
 <sup>2</sup> Vorbehalten bleibt der Artikel 40 Absatz 2.
 
@@ -551,37 +604,110 @@ Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person, einer Kol
 
 <sup>1</sup> Stempelgeräte, die zu Widerhandlungen dienten, sind einzuziehen.
 
-<sup>2</sup> Im Falle der Verurteilung wegen Täuschung nach Artikel 44 kann das Gericht die Einziehung der Waren verfügen, welche zur Begehung der Widerhandlung dienten. Die Waren sind zu zerstören. Der Erlös aus dem Verkauf des Metalls verfällt unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^73] über die Teilung eingezogener Vermögenswerte dem Bund.[^74]
+<sup>2</sup> Im Falle der Verurteilung wegen Täuschung nach Artikel 44 kann das Gericht die Einziehung der Waren verfügen, welche zur Begehung der Widerhandlung dienten. Die Waren sind zu zerstören. Der Erlös aus dem Verkauf des Metalls verfällt unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^81] über die Teilung eingezogener Vermögenswerte dem Bund.[^82]
 
 ## 4. Bundesstrafrecht, Anwendung
 
 ###### Art. 53
 
-Soweit das vorliegende Gesetz keine abweichenden Vorschriften aufstellt, finden die allgemeinen Bestimmungen des Bundesgesetzes vom 4. Februar 1853[^75] über das Bundesstrafrecht Anwendung.
+Soweit das vorliegende Gesetz keine abweichenden Vorschriften aufstellt, finden die allgemeinen Bestimmungen des Bundesgesetzes vom 4. Februar 1853[^83] über das Bundesstrafrecht Anwendung.
 
 ## 5. Strafverfahren
 
 ###### Art. 54
 
-<sup>1</sup> und <sup>2</sup> …[^76]
+<sup>1</sup> und <sup>2</sup> …[^84]
 
-<sup>3</sup> Das Zentralamt und die Kontrollämter haben die von ihnen wahrgenommenen Widerhandlungen der zuständigen Strafverfolgungsbehörde anzuzeigen. …[^77]
+<sup>3</sup> Das Zentralamt und die Kontrollämter haben die von ihnen wahrgenommenen Widerhandlungen der zuständigen Strafverfolgungsbehörde anzuzeigen. …[^85]
 
 ## 6. Ordnungswidrigkeiten
 
 ### a. Strafbarkeit
 
-###### Art. 55[^78]
+###### Art. 55[^86]
 
 Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Ausführungsverordnung oder einer auf Grund solcher Vorschriften erlassenen allgemeinen Weisung oder unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt, wird mit Ordnungsbusse bis zu 2000 Franken bestraft.
 
 ### b. Anwendbares Recht und Strafverfolgungsbehörde
 
-###### Art. 56[^79]
+###### Art. 56[^87]
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^80] (Art. 2–13) sind anwendbar.
+<sup>1</sup> Die allgemeinen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^88] (Art. 2–13) sind anwendbar.
 
 <sup>2</sup> Die Widerhandlungen im Sinne von Artikel 55 werden nach den Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974 vom Zentralamt verfolgt und beurteilt. Die Kontrollämter sind verpflichtet, die von ihnen wahrgenommenen Ordnungswidrigkeiten dem Zentralamt anzuzeigen. Die nämliche Verpflichtung obliegt den beeidigten Edelmetallprüfern und Handelsprüfern.
+
+## 7. Widerhandlungen im Handel mit Bankedelmetallen
+
+### a. Tätigkeit ohne Bewilligung
+
+###### Art. 56a[^89]
+
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich ohne Bewilligung eine Tätigkeit nach Artikel 42<sup>bis</sup> Absatz 1 oder 3 ausübt.
+
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
+
+### b. Erteilen <br>falscher <br>Auskünfte
+
+###### Art. 56b[^90]
+
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich dem Zentralamt, einer oder einem Prüf- oder Untersuchungsbeauftragten falsche Auskünfte erteilt.
+
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
+
+### c. Pflichtverletzungen der Beauftragten
+
+###### Art. 56c[^91]
+
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich als Prüf- oder Untersuchungsbeauftragte oder Prüf- oder Untersuchungsbeauftragter ihre oder seine Pflichten grob verletzt, indem sie oder er in der Berichterstattung an das Zentralamt wesentliche falsche Angaben macht oder wesentliche Tatsachen verschweigt.
+
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
+
+### d. Prüfung und Untersuchung
+
+###### Art. 56d[^92]
+
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich eine vom Zentralamt angeordnete Prüfung nicht vornehmen lässt oder die Pflichten, die ihr oder ihm gegenüber der oder dem Prüf- oder Untersuchungsbeauftragten obliegen, nicht erfüllt.
+
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
+
+### e. Missachten von Verfügungen des Zentralamtes
+
+###### Art. 56e[^93]
+
+Mit Busse bis zu 100 000 Franken wird bestraft, wer einer vom Zentralamt unter Hinweis auf die Strafdrohung dieses Artikels ergangenen rechtskräftigen Verfügung oder einem Entscheid der Rechtsmittelinstanzen vorsätzlich nicht Folge leistet.
+
+### f. Widerhandlungen in Geschäftsbetrieben
+
+###### Art. 56f[^94]
+
+Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden (Art. 7 des BG vom 22. März 1974[^95] über das Verwaltungsstrafrecht), wenn:
+
+- a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, welche im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
+- b. für die Widerhandlungen gegen die Strafbestimmungen nach den Artikeln 56*a*–56*e* eine Busse von höchstens 50 000 Franken in Betracht fällt.
+
+### g. Zuständigkeit
+
+###### Art. 56g[^96]
+
+<sup>1</sup> Für die Widerhandlungen gegen die Strafbestimmungen nach den Artikeln 56*a*–56*e* ist das Bundesgesetz vom 22. März 1974[^97] über das Verwaltungsstrafrecht anwendbar. Verfolgende und urteilende Behörde ist das Eidgenössische Finanzdepartement.
+
+<sup>2</sup> Ist die gerichtliche Beurteilung verlangt worden oder hält das Eidgenössische Finanzdepartement die Voraussetzungen für eine Freiheitsstrafe oder eine freiheitsentziehende Massnahme für gegeben, so untersteht die strafbare Handlung der Bundesgerichtsbarkeit. In diesem Fall überweist das Eidgenössische Finanzdepartement die Akten der Bundesanwaltschaft zuhanden des Bundesstrafgerichts. Die Überweisung gilt als Anklage. Die Artikel 73–83 des Bundesgesetzes über das Verwaltungsstrafrecht gelten sinngemäss.
+
+<sup>3</sup> Die Vertreterin oder der Vertreter der Bundesanwaltschaft und des Eidgenössischen Finanzdepartements müssen zur Hauptverhandlung nicht persönlich erscheinen.
+
+### h. Vereinigung der Strafverfolgung
+
+###### Art. 56h[^98]
+
+<sup>1</sup> Sind in einer Strafsache sowohl die Zuständigkeit des Eidgenössischen Finanzdepartements als auch der Bundesgerichtsbarkeit oder der kantonalen Gerichtsbarkeit gegeben, so kann das Eidgenössische Finanzdepartement die Vereinigung der Strafverfolgung in der Hand der bereits mit der Sache befassten Strafverfolgungsbehörde anordnen, sofern ein enger Sachzusammenhang besteht, die Sache noch nicht beim urteilenden Gericht hängig ist und die Vereinigung das laufende Verfahren nicht in unvertretbarem Masse verzögert.
+
+<sup>2</sup> Über Anstände zwischen dem Eidgenössischen Finanzdepartement und der Bundesanwaltschaft oder den kantonalen Behörden entscheidet die Beschwerdekammer des Bundesstrafgerichts.
+
+### i. Verjährung
+
+###### Art. 56i[^99]
+
+Die Verfolgung von Übertretungen nach Artikeln 56*a*–56*e* verjährt nach sieben Jahren.
 
 # Achter Abschnitt: Übergangs- und Schlussbestimmungen
 
@@ -591,7 +717,7 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 <sup>1</sup> Im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits hergestellte inländische Waren, die zwar den bisher geltenden Bestimmungen, jedoch nicht den Vorschriften dieses Gesetzes genügen, können binnen einem Jahr einem Kontrollamte zur Anbringung eines Übergangsstempels vorgewiesen werden. Dieser ermächtigt den Inhaber der Ware, diese noch während drei Jahren in Verkehr zu bringen. Die nähern Bestimmungen hierüber werden durch den Bundesrat aufgestellt.
 
-<sup>2</sup> … [^81]
+<sup>2</sup> … [^100]
 
 ## Aufhebung <br>bestehender Erlasse
 
@@ -599,7 +725,7 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 <sup>1</sup> Mit dem Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle damit in Widerspruch stehenden frühern Erlasse aufgehoben.
 
-<sup>2</sup> Aufgehoben sind insbesondere das Bundesgesetz vom 23. Dezember 1880[^82] betreffend Kontrollierung und Garantie des Feingehaltes der Gold- und Silberwaren mit Zusatzgesetz vom 21. Dezember 1886[^83] sowie das Bundesgesetz vom 17. Juni 1886[^84] betreffend den Handel mit Gold- und Silberabfällen.
+<sup>2</sup> Aufgehoben sind insbesondere das Bundesgesetz vom 23. Dezember 1880[^101] betreffend Kontrollierung und Garantie des Feingehaltes der Gold- und Silberwaren mit Zusatzgesetz vom 21. Dezember 1886[^102] sowie das Bundesgesetz vom 17. Juni 1886[^103] betreffend den Handel mit Gold- und Silberabfällen.
 
 ## Inkrafttreten und Vollzug
 
@@ -609,17 +735,23 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 <sup>2</sup> Er erlässt die zum Vollzug nötigen Vorschriften.
 
-Datum des Inkrafttretens: 1. Juli 1934[^85]
+Datum des Inkrafttretens: 1. Juli 1934[^104]
 
-# Schlussbestimmung der Änderung vom 17. Juni 1994[^86]
+# Schlussbestimmung der Änderung vom 17. Juni 1994[^105]
 
 Waren, die vor Inkrafttreten der Änderung vom 17. Juni 1994 hergestellt wurden und den bisherigen, nicht aber den neuen Vorschriften entsprechen, dürfen gewerbsmässig längstens bis zu einem Jahr nach Inkrafttreten dieser Änderung in Verkehr gebracht werden.
 
-# Schlussbestimmung zur Änderung vom 15. Juni 2018[^87]
+# Schlussbestimmung zur Änderung vom 15. Juni 2018[^106]
 
-<sup>1</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten der Änderung vom 15. Juni 2018 über eine Bewilligung der FINMA nach Artikel 14 GwG[^88] in der Fassung vom 1. Januar 2009[^89] verfügen, müssen eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^90] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG[^91] beauftragen.
+<sup>1</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten der Änderung vom 15. Juni 2018 über eine Bewilligung der FINMA nach Artikel 14 GwG[^107] in der Fassung vom 1. Januar 2009[^108] verfügen, müssen eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^109] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG[^110] beauftragen.
 
 <sup>2</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten der Änderung vom 15. Juni 2018 einer anerkannten Selbstregulierungsorganisation gemäss Artikel 24 GwG angeschlossen sind, bleiben deren Aufsicht unterstellt.
+
+# Schlussbestimmungen zur Änderung vom 19. März 2021[^111]
+
+<sup>1</sup> Zum gewerbsmässigen Ankauf von Schmelzgut im Sinne von Artikel 1 Absatz 3 Buchstabe b oder c bedarf es während der ersten zwölf Monate nach Inkrafttreten der Änderung vom 19. März 2021 noch keiner Ankaufsbewilligung oder Registrierung.
+
+<sup>2</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten dieser Änderung neu einer Bewilligungspflicht nach Artikel 42<sup>bis</sup> unterstehen, müssen innerhalb von drei Monaten ab Inkrafttreten dieser Änderung den Anforderungen dieses Gesetzes genügen und ein Bewilligungsgesuch beim Zentralamt stellen. Mit ihrem Gesuch müssen sie insbesondere die Prüfberichte der letzten Jahre über die Einhaltung der Pflichten nach dem 2. Kapitel des GwG[^112] einreichen. Sie können ihre Tätigkeit bis zum Entscheid über die Bewilligung fortführen.
 
 Anhang 1
 
@@ -700,7 +832,7 @@ Anhang 2
 [^34]: Fassung gemäss Anhang Ziff. 19 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 [^35]: Eingefügt durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1). Fassung gemäss Anhang Ziff. 6 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^36]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^37]: Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
+[^37]: Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^38]: Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
 [^39]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^40]: SR 220
@@ -712,46 +844,67 @@ Anhang 2
 [^46]: Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
 [^47]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994, mit Wirkung seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^48]: Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
-[^49]: Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
-[^50]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^51]: Fassung des zweiten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
-[^52]: Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^53]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^54]: Satz aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^55]: Fassung des dritten Satzes gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
-[^56]: Eingefügt durch Anhang Ziff. II 11 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^57]: SR 954.1
-[^58]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^59]: Aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^60]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-[^61]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^62]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^63]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^64]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^65]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^66]: SR 311.0
-[^67]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^68]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^69]: Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
-[^70]: Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^71]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
-[^72]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
-[^73]: SR 312.4
-[^74]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^75]: [AS III 404; VI 312 Art. 5; 19 253; 28 129 Art. 227 Abs. 1 Ziff. 6; BS 3 303 Art. 342 Abs. 2 Ziff. 3; 4 766 Art. 61; 7 754 Art. 69 Ziff. 4, 867 Art. 48. SR 3 203 Art. 398 Abs. 2 Bst. a]. Heute: die allgemeinen Bestimmungen des StGB (Art. 334 StGB – SR 311.0).
-[^76]: Aufgehoben (Art. 342 Abs. 1 BStP – BS 3 303; BBl 1929 II 575). Siehe heute : die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
-[^77]: Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 32 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^78]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^79]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^80]: SR 313.0
-[^81]: Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
-[^82]: [AS 5 363, 10 45]
-[^83]: [AS 10 45]
-[^84]: [AS 9 266]
-[^85]: BRB vom 8. Mai 1934 (AS 50 345)
-[^86]: AS 1995 3102
-[^87]: AS 2018 5247, 2019 4631; BBl 2015 8901. Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^88]: SR 955.0
-[^89]: AS 2008 5207
-[^90]: SR 221.302
-[^91]: SR 956.1
+[^49]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^50]: Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^51]: Fassung gemäss Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
+[^52]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^53]: Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^54]: SR 955.0
+[^55]: Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^56]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^57]: Satz aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^58]: Ausdruck gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451). Diese Änd. wurde in den in der AS genannten Bestimmungen berücksichtigt.
+[^59]: Fassung des dritten Satzes gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^60]: Eingefügt durch Anhang Ziff. II 11 des Finanzinstitutsgesetzes vom 15. Juni 2018 (AS 2018 5247, 2019 4631; BBl 2015 8901). Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^61]: SR 955.0
+[^62]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^63]: SR 955.0
+[^64]: SR 956.1
+[^65]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) angepasst.
+[^66]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^67]: Aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^68]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+[^69]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^70]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^71]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^72]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^73]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^74]: SR 311.0
+[^75]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^76]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^77]: Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^78]: Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^79]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
+[^80]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
+[^81]: SR 312.4
+[^82]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^83]: [AS III 404; VI 312 Art. 5; 19 253; 28 129 Art. 227 Abs. 1 Ziff. 6; BS 3 303 Art. 342 Abs. 2 Ziff. 3; 4 766 Art. 61; 7 754 Art. 69 Ziff. 4, 867 Art. 48. SR 3 203 Art. 398 Abs. 2 Bst. a]. Heute: die allgemeinen Bestimmungen des StGB (Art. 334 StGB – SR 311.0).
+[^84]: Aufgehoben (Art. 342 Abs. 1 BStP – BS 3 303; BBl 1929 II 575). Siehe heute : die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
+[^85]: Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 32 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^86]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^87]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^88]: SR 313.0
+[^89]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^90]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^91]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^92]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^93]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^94]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^95]: SR 313.0
+[^96]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^97]: SR 313.0
+[^98]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^99]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^100]: Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
+[^101]: [AS 5 363, 10 45]
+[^102]: [AS 10 45]
+[^103]: [AS 9 266]
+[^104]: BRB vom 8. Mai 1934 (AS 50 345)
+[^105]: AS 1995 3102
+[^106]: AS 2018 5247, 2019 4631; BBl 2015 8901. Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^107]: SR 955.0
+[^108]: AS 2008 5207
+[^109]: SR 221.302
+[^110]: SR 956.1
+[^111]: AS 2021 656; 2022 551; BBl 2019 5451
+[^112]: SR 955.0
