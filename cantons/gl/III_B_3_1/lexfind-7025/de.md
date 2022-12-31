@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/3/1"
 title: "Gesetz über Beurkundung und Beglaubigung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/3/1/versions/1630/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/3/1/versions/2353/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7025"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Beurkundung und Beglaubigung
 
 (Beurkundungsgesetz)
 
-Vom 06.05.2007 (Stand 01.09.2014)
+Vom 06.05.2007 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -91,7 +91,7 @@ Vom 06.05.2007 (Stand 01.09.2014)
 
 ###### Art. 9 Pflicht zur Verschwiegenheit
 
-<sup>1</sup> Die Urkundspersonen sowie ihre Mitarbeitenden und Hilfspersonen sind zur Verschwiegenheit über jene Tatsachen verpflichtet, die sie im Zusammenhang mit der Vorbereitung und Vornahme von Beurkundungen erfahren.
+<sup>1</sup> Die Urkundspersonen sowie ihre Mitarbeitenden und Hilfspersonen sind zur Verschwiegenheit über jene Tatsachen verpflichtet, die sie im Zusammenhang mit der Vorbereitung und Vornahme von Beurkundungen erfahren. Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^1] finden keine Anwendung. \*
 
 <sup>2</sup> Von der Urkundsperson erstellte Urkunden sowie Wiedergaben aller Art dürfen nur den dazu Berechtigten herausgegeben werden.
 
@@ -309,7 +309,7 @@ Vom 06.05.2007 (Stand 01.09.2014)
 
 ###### Art. 36 Aufhebung geltenden Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die Artikel 19–25 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB)[^1] und die Artikel 11 und 12 des Gesetzes vom 6. Mai 1923 über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus (EG OR)[^2] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die Artikel 19–25 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB)[^2] und die Artikel 11 und 12 des Gesetzes vom 6. Mai 1923 über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus (EG OR)[^3] aufgehoben.
 
 ###### Art. 37 Inkrafttreten
 
@@ -331,6 +331,7 @@ SBE X/5 264
 |---|---|---|---|---|
 | 06.05.2007 | 01.01.2008 | Erlass | Erstfassung | SBE X/5 264 |
 | 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3 | geändert | SBE 2014 40 |
+| 05.09.2021 | 01.01.2023 | Art. 9 Abs. 1 | geändert | SBE 2022 47 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -338,6 +339,8 @@ SBE X/5 264
 |---|---|---|---|---|
 | Erlass | 06.05.2007 | 01.01.2008 | Erstfassung | SBE X/5 264 |
 | Art. 5 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
+| Art. 9 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
 
-[^1]: GS III B/1/1
-[^2]: GS III B/2/1
+[^1]: GS I F/1
+[^2]: GS III B/1/1
+[^3]: GS III B/2/1
