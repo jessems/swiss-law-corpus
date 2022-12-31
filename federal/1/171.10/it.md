@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl)"
 short: "LParl"
 lang: "it"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20211218/it/xml/fedlex-data-admin-ch-eli-cc-2003-510-20211218-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2003-510-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’Assemblea federale
 
 (Legge sul Parlamento, LParl)
 
-del 13 dicembre 2002 (Stato 18 dicembre 2021)
+del 13 dicembre 2002 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2027,7 +2027,7 @@ Le leggi qui appresso sono modificate come segue:
 [^6]: Introdotto dal n. I della LF del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3687; FF 2011 6049 6085).
 [^7]: Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Precisazione dei diritti d’informazione delle commissioni di vigilanza), in vigore dal 1° nov. 2011 (RU 2011 4537; FF 2011 1683 1705).
 [^8]: RS 171.21
-[^9]: Introdotto dal n. I della LF del 10 dic. 2020 (COVID-19: partecipazione a votazioni nel Consiglio nazionale; interruzione o differimento della sessione) (RU 2020 5375; FF 2020 8113 8125). Nuovo testo giusta il n. III 1 della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 787; FF 2021 2515).
+[^9]: Introdotto dal n. I della LF del 10 dic. 2020 (COVID-19: partecipazione a votazioni nel Consiglio nazionale; interruzione o differimento della sessione) (RU 2020 5375; FF 2020 8113 8125). Nuovo testo giusta il n. III 1 della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515) e prorogato fino al 30 giu. 2024 dall’all. n. 1 della LF del 16 dic. 2022 (RU 2022 817; FF 2022 1549).
 [^10]: Introdotto dal n. I della LF del 10 dic. 2020 (COVID-19: partecipazione a votazioni nel Consiglio nazionale; interruzione o differimento della sessione), in vigore dall’11 dic. 2020 al 1° ott. 2021 al più tardi (RU 2020 5375; FF 2020 8113 8125).
 [^11]: Nuovo testo giusta il n. I della LF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3461; FF 2017 5807 5873).
 [^12]: Nuovo testo giusta il n. I della LF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3461; FF 2017 5807 5873).
@@ -2199,7 +2199,7 @@ Le leggi qui appresso sono modificate come segue:
 [^178]: RU 2008 2113; FF 2007 1359
 [^179]: RU 2011 4627; FF 2010 6497 6537
 [^180]: RU 2013 3687; FF 2011 6049 6085
-[^181]: [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I 414 , 2003 2133 all. n.3].
+[^181]: [CS 1 148; RU 1962 831 art. 60 cpv. 2; 1977 2249 n. I 121; 1987 226; 2000 273 all. n. I, 414; 2003 2133 all. n.3].
 [^182]: [CS 1 431]
-[^183]: [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1, 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4, 1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3].
+[^183]: [RU 1962 831; 1966 1363, 1753; 1970 1249, 1972 245, 1686; 1974 1051 II n. 1; 1978 570, 688 art. 88 n. 2; 1979 114 art. 66, 679, 1318; 1984 768; 1985 452; 1986 1712; 1987 600 art. 16 n. 3; 1989 257, 260; 1990 1530, 1642; 1991 857 all. n. 1; 1992 641, 2344; 1994 360, 2147; 1995 4840; 1996 1725 all. n. 1, 2868; 1997 753, 760 art. 1, 2022 all. n. 4; 1998 646, 1418, 2847 all. n. 8; 1999 468; 2000 273, 2093; 2001 114 n. I 1; 2002 3371 all. n. 1; 2003 2119. RU 2003 3543 all. n. I 3].
 [^184]: Le mod. possono essere consultate alla RU 2003 3543.

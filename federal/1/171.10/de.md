@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20211218-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2003-510-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bundesversammlung
 
 (Parlamentsgesetz, ParlG)
 
-vom 13. Dezember 2002 (Stand am 18. Dezember 2021)
+vom 13. Dezember 2002 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -781,15 +781,7 @@ Die Dienststellen der Parlamentsdienste verfügen über dieselben Informationsre
 
 <sup>2</sup> Jedes Ratsmitglied kann für je zwei Personen, die für eine bestimmte Dauer Zutritt zu den nichtöffentlichen Teilen des Parlamentsgebäudes wünschen, eine Zutrittskarte ausstellen lassen. Diese Personen und ihre Funktionen sind in ein öffentlich einsehbares Register einzutragen.
 
-###### Art. 69a[^66] Covid-19-Zertifikatspflicht im Parlamentsgebäude
-
-<sup>1</sup> Personen ab 16 Jahren erhalten nur mit einem gültigen Covid-19-Zertifikat gemäss Artikel 6*a* des Covid-19-Gesetzes vom 25. September 2020[^67] Zutritt zum Parlamentsgebäude. Lässt es die epidemiologische Lage zu, kann die Verwaltungsdelegation diese Massnahme aussetzen.
-
-<sup>2</sup> Personen, die zwingend Zutritt zum Parlamentsgebäude benötigen, werden die Kosten für die allenfalls notwendigen Tests für die Ausstellung des Zertifikats vergütet. Die Verwaltungsdelegation legt fest, welche Personengruppen Anspruch auf eine Vergütung der Tests haben.
-
-<sup>3</sup> Die Verwaltungsdelegation regelt die Einzelheiten der Kontrolle der Zertifikate.
-
-<sup>4</sup> Ratsmitglieder, die kein Zertifikat vorweisen, erhalten Zutritt, wenn sie im Parlamentsgebäude eine Maske tragen. Die Parlamentsdienste führen zuhanden der für die Ausübung des Hausrechts zuständigen Personen eine Liste dieser Ratsmitglieder.
+###### Art. 69a[^66]
 
 ###### Art. 70 Ausführungsbestimmungen
 
@@ -838,13 +830,13 @@ Beratungsgegenstände der Bundesversammlung sind namentlich:
 
 <sup>2</sup> Hat er Eintreten beschlossen, so berät er anschliessend den Erlassentwurf artikelweise (Detailberatung).
 
-<sup>3</sup> Eintreten ist obligatorisch bei Volksinitiativen, Voranschlägen, Geschäftsberichten, Rechnungen, Einsprachen gegen Verträge der Kantone unter sich oder mit dem Ausland, bei der Gewährleistung kantonaler Verfassungen, bei der Legislaturplanung sowie beim Finanzplan.[^68]
+<sup>3</sup> Eintreten ist obligatorisch bei Volksinitiativen, Voranschlägen, Geschäftsberichten, Rechnungen, Einsprachen gegen Verträge der Kantone unter sich oder mit dem Ausland, bei der Gewährleistung kantonaler Verfassungen, bei der Legislaturplanung sowie beim Finanzplan.[^67]
 
 <sup>4</sup> Nach Schluss der ersten Detailberatung findet im Rat eine Gesamtabstimmung statt. Ist Eintreten obligatorisch, so wird ausser bei Voranschlägen und Rechnungen keine Gesamtabstimmung durchgeführt.
 
 <sup>5</sup> Verwirft der Rat einen Erlassentwurf in der Gesamtabstimmung, so kommt dies einem Nichteintreten gleich. Verwirft der Rat Voranschläge oder Rechnungen in der Gesamtabstimmung, so beschliesst er Rückweisung an den Bundesrat.
 
-<sup>6</sup> Ist Eintreten auf einen Erlassentwurf beschlossen, so kann dieser auf Antrag der vorberatenden Kommission oder des Bundesrates abgeschrieben werden, wenn er gegenstandslos geworden ist.[^69]
+<sup>6</sup> Ist Eintreten auf einen Erlassentwurf beschlossen, so kann dieser auf Antrag der vorberatenden Kommission oder des Bundesrates abgeschrieben werden, wenn er gegenstandslos geworden ist.[^68]
 
 ###### Art. 75 Rückweisung
 
@@ -863,15 +855,15 @@ Beratungsgegenstände der Bundesversammlung sind namentlich:
 Ein Erlassentwurf kann mit einem Antrag nur dann eingereicht werden, wenn damit:
 
 - a. ein hängiger Erlassentwurf aufgeteilt werden soll;
-- b. einer Volksinitiative ein Gegenentwurf zur gleichen Verfassungsmaterie gegenübergestellt werden soll (Art. 101).[^70]
+- b. einer Volksinitiative ein Gegenentwurf zur gleichen Verfassungsmaterie gegenübergestellt werden soll (Art. 101).[^69]
 
 <sup>2</sup> Anträge, die das Verfahren betreffen (Ordnungsanträge), müssen in der Regel sofort behandelt werden.
 
-<sup>3</sup> Mit einem Ordnungsantrag kann Rückkommen auf einen Beschluss verlangt werden, bis ein Rat seine Beratung eines Beratungsgegenstandes abgeschlossen hat.[^71]
+<sup>3</sup> Mit einem Ordnungsantrag kann Rückkommen auf einen Beschluss verlangt werden, bis ein Rat seine Beratung eines Beratungsgegenstandes abgeschlossen hat.[^70]
 
-<sup>3bis</sup> Ein Ordnungsantrag, mit dem Rückkommen auf den Eintretensbeschluss verlangt wird, ist nicht zulässig.[^72]
+<sup>3bis</sup> Ein Ordnungsantrag, mit dem Rückkommen auf den Eintretensbeschluss verlangt wird, ist nicht zulässig.[^71]
 
-<sup>3ter</sup> Ein Ordnungsantrag auf Wiederholung einer Abstimmung, mit welcher der Rat seine Beratung eines Beratungsgegenstandes abschliesst, kann nur im unmittelbaren Anschluss an die Abstimmung gestellt werden.[^73]
+<sup>3ter</sup> Ein Ordnungsantrag auf Wiederholung einer Abstimmung, mit welcher der Rat seine Beratung eines Beratungsgegenstandes abschliesst, kann nur im unmittelbaren Anschluss an die Abstimmung gestellt werden.[^72]
 
 <sup>4</sup> Anträge, die von der Kommissionsmehrheit abgelehnt worden sind, können als Minderheitsanträge eingereicht werden.
 
@@ -881,7 +873,7 @@ Ein Erlassentwurf kann mit einem Antrag nur dann eingereicht werden, wenn damit:
 
 <sup>2</sup> Über die Dringlichkeitsklausel wird erst nach erfolgter Differenzbereinigung beschlossen.
 
-<sup>3</sup> Wird die Dringlichkeitsklausel verworfen, so bereinigt die Redaktionskommission nach Konsultation der Präsidentinnen oder Präsidenten der vorberatenden Kommissionen den Wortlaut der Bestimmungen über das Referendum und das Inkrafttreten.[^74]
+<sup>3</sup> Wird die Dringlichkeitsklausel verworfen, so bereinigt die Redaktionskommission nach Konsultation der Präsidentinnen oder Präsidenten der vorberatenden Kommissionen den Wortlaut der Bestimmungen über das Referendum und das Inkrafttreten.[^73]
 
 ###### Art. 78 Abstimmungsverfahren
 
@@ -900,7 +892,7 @@ Die Stimmenzahlen sind immer zu ermitteln bei:
 - a. Gesamtabstimmungen;
 - b. Abstimmungen über einen Einigungsantrag;
 - c. Abstimmungen über Bestimmungen, die der Zustimmung der Mehrheit der Mitglieder jedes der beiden Räte bedürfen (Art. 159 Abs. 3 BV);
-- d. Schlussabstimmungen.[^75]
+- d. Schlussabstimmungen.[^74]
 
 ###### Art. 79 Eventualabstimmung
 
@@ -910,7 +902,7 @@ Die Stimmenzahlen sind immer zu ermitteln bei:
 
 <sup>3</sup> Kann nach den Kriterien nach Absatz 2 keine klare Reihenfolge bestimmt werden, so werden mittels Eventualabstimmung nacheinander die Anträge der Ratsmitglieder, dann die Anträge der Kommissionsminderheiten und schliesslich der Antrag des Bundesrates gegeneinander ausgemehrt. Das Resultat aus der letzten Abstimmung wird dem Antrag der Kommissionsmehrheit gegenübergestellt.
 
-<sup>4</sup> Die Abstimmungsreihenfolge kann mit einem Eventualantrag nicht geändert werden.[^76]
+<sup>4</sup> Die Abstimmungsreihenfolge kann mit einem Eventualantrag nicht geändert werden.[^75]
 
 ###### Art. 80 Stimmabgabe der Präsidentin oder des Präsidenten
 
@@ -926,9 +918,9 @@ Eine Schlussabstimmung wird durchgeführt über:
 
 - a. ein Bundesgesetz;
 - b. eine Verordnung der Bundesversammlung;
-- c. einen Bundesbeschluss, der dem obligatorischen oder dem fakultativen Referendum untersteht.[^77]
+- c. einen Bundesbeschluss, der dem obligatorischen oder dem fakultativen Referendum untersteht.[^76]
 
-<sup>1bis</sup> Die Schlussabstimmung wird durchgeführt, sobald die Räte über den Erlassentwurf übereinstimmende Beschlüsse gefasst und den von der Redaktionskommission bereinigten Wortlaut gutgeheissen haben. Die beiden Räte führen die Schlussabstimmung am selben Tag durch.[^78]
+<sup>1bis</sup> Die Schlussabstimmung wird durchgeführt, sobald die Räte über den Erlassentwurf übereinstimmende Beschlüsse gefasst und den von der Redaktionskommission bereinigten Wortlaut gutgeheissen haben. Die beiden Räte führen die Schlussabstimmung am selben Tag durch.[^77]
 
 <sup>2</sup> Stimmen beide Räte dem Erlassentwurf zu, so ist der Erlass der Bundesversammlung gültig zu Stande gekommen.
 
@@ -968,7 +960,7 @@ Die Ratsreglemente regeln, in welchen Fällen das Abstimmungsergebnis in Form ei
 
 <sup>3</sup> Werden der Bundesversammlung mit einer Botschaft oder einem Bericht Entwürfe zu mehreren Erlassen unterbreitet, so können diese einzeln nach der jeweiligen Gesamtabstimmung dem andern Rat zugeleitet werden.
 
-<sup>4</sup> Ein Bundesbeschluss über den Gegenentwurf zu einer Volksinitiative muss dem anderen Rat zusammen mit dem Bundesbeschluss über die entsprechende Volksinitiative zugeleitet werden.[^79]
+<sup>4</sup> Ein Bundesbeschluss über den Gegenentwurf zu einer Volksinitiative muss dem anderen Rat zusammen mit dem Bundesbeschluss über die entsprechende Volksinitiative zugeleitet werden.[^78]
 
 ###### Art. 87 Rückweisung und Aussetzung des Verfahrens
 
@@ -996,7 +988,7 @@ Die Ratsreglemente regeln, in welchen Fällen das Abstimmungsergebnis in Form ei
 
 <sup>3</sup> Ein Rat kann nur dann auf andere Fragen zurückkommen, wenn dies als Folge von neuen Beschlüssen nötig wird oder wenn die vorberatenden Kommissionen beider Räte einen gemeinsamen Rückkommensantrag stellen.
 
-###### Art. 90[^80] Abschreibung eines Erlassentwurfs
+###### Art. 90[^79] Abschreibung eines Erlassentwurfs
 
 Die Räte können auf gleich lautenden Antrag ihrer vorberatenden Kommissionen einen Erlassentwurf während der Differenzbereinigung oder nach deren Abschluss abschreiben.
 
@@ -1006,7 +998,7 @@ Die Räte können auf gleich lautenden Antrag ihrer vorberatenden Kommissionen e
 
 <sup>2</sup> Die vorberatenden Kommissionen entsenden je 13 Mitglieder in die Einigungskonferenz. Zählt die vorberatende Kommission eines Rates weniger als 13 Mitglieder, so ist sie auf diese Zahl zu ergänzen. Die Zusammensetzung der Delegationen jeder Kommission richtet sich nach Artikel 43 Absatz 3.
 
-<sup>3</sup> Die Kommissionspräsidentin oder der Kommissionspräsident des Erstrates führt den Vorsitz. Die Stellvertretung der Präsidentin oder des Präsidenten und der Mitglieder der Einigungskonferenz richtet sich nach den entsprechenden Bestimmungen in den Geschäftsreglementen.[^81]
+<sup>3</sup> Die Kommissionspräsidentin oder der Kommissionspräsident des Erstrates führt den Vorsitz. Die Stellvertretung der Präsidentin oder des Präsidenten und der Mitglieder der Einigungskonferenz richtet sich nach den entsprechenden Bestimmungen in den Geschäftsreglementen.[^80]
 
 ###### Art. 92 Beschlussfassung in der Einigungskonferenz
 
@@ -1026,11 +1018,11 @@ Die Räte können auf gleich lautenden Antrag ihrer vorberatenden Kommissionen e
 
 Wird ein Einigungsantrag zum Bundesbeschluss über den Voranschlag des Bundes oder über einen Nachtrag verworfen, so gilt der Beschluss der dritten Beratung, der den tieferen Betrag vorsieht, als angenommen.
 
-###### Art. 94a[^82] Differenzregelung bei der Legislaturplanung und beim Finanzplan[^83]
+###### Art. 94a[^81] Differenzregelung bei der Legislaturplanung und beim Finanzplan[^82]
 
 <sup>1</sup> Beim Bundesbeschluss über die Legislaturplanung wird die Einigungskonferenz eingesetzt, wenn nach der ersten Beratung in jedem Rat Differenzen bestehen.
 
-<sup>2</sup> Bei den Bundesbeschlüssen über die Legislaturplanung und über den Finanzplan stellt die Einigungskonferenz zu jeder Differenz einen Einigungsantrag. Über jeden Antrag wird gesondert abgestimmt.[^84]
+<sup>2</sup> Bei den Bundesbeschlüssen über die Legislaturplanung und über den Finanzplan stellt die Einigungskonferenz zu jeder Differenz einen Einigungsantrag. Über jeden Antrag wird gesondert abgestimmt.[^83]
 
 <sup>3</sup> Wird ein Antrag abgelehnt, so wird die betreffende Bestimmung gestrichen.
 
@@ -1044,9 +1036,9 @@ Wenn sich die abweichenden Beschlüsse der beiden Räte auf einen Beratungsgegen
 - d. die Gewährleistung einer kantonalen Verfassung;
 - e. die Stellungnahme zu einer Volksinitiative in Form der allgemeinen Anregung;
 - f. die Dringlichkeitsklausel;
-- g.[^85] den Entscheid, ob einer Standesinitiative Folge gegeben werden soll;
+- g.[^84] den Entscheid, ob einer Standesinitiative Folge gegeben werden soll;
 - h. die Genehmigung von Verordnungen des Bundesrates;
-- i.[^86] …
+- i.[^85] …
 - j. die Aufrechterhaltung eines zur Abschreibung beantragten Beratungsgegenstandes.
 
 ## 3. Kapitel: Verfahren bei Volksinitiativen
@@ -1070,9 +1062,9 @@ Der Bundesrat unterbreitet der Bundesversammlung:
 - a. spätestens ein Jahr nach Einreichen einer zu Stande gekommenen Volks-initiative eine Botschaft und den Entwurf eines Bundesbeschlusses für eine Stellungnahme der Bundesversammlung;
 - b. spätestens ein Jahr nach Zustimmung des Volkes oder der Bundesversammlung zu einer Initiative in Form der allgemeinen Anregung eine Botschaft und den Entwurf eines Bundesbeschlusses für eine Teilrevision der Bundesverfassung.
 
-<sup>2</sup> Beschliesst der Bundesrat, den Entwurf eines Bundesbeschlusses über einen Gegenentwurf oder den Entwurf zu einem mit der Volksinitiative eng zusammenhängenden Erlassentwurf auszuarbeiten, so verlängert sich diese Frist auf 18 Monate.[^87]
+<sup>2</sup> Beschliesst der Bundesrat, den Entwurf eines Bundesbeschlusses über einen Gegenentwurf oder den Entwurf zu einem mit der Volksinitiative eng zusammenhängenden Erlassentwurf auszuarbeiten, so verlängert sich diese Frist auf 18 Monate.[^86]
 
-<sup>3</sup> Unterbreitet der Bundesrat der Bundesversammlung seine Botschaft und den Entwurf eines Bundesbeschlusses nicht fristgerecht, so kann eine zuständige Kommission den nötigen Erlassentwurf ausarbeiten.[^88]
+<sup>3</sup> Unterbreitet der Bundesrat der Bundesversammlung seine Botschaft und den Entwurf eines Bundesbeschlusses nicht fristgerecht, so kann eine zuständige Kommission den nötigen Erlassentwurf ausarbeiten.[^87]
 
 ###### Art. 98 Gültigkeit von Volksinitiativen
 
@@ -1080,13 +1072,13 @@ Der Bundesrat unterbreitet der Bundesversammlung:
 
 <sup>2</sup> Weichen die Beschlüsse der beiden Räte in Bezug auf die Gültigkeit der Volksinitiative oder von Teilen derselben voneinander ab und bestätigt der Rat, der die Gültigkeit bejaht hat, seinen Beschluss, so ist die Volksinitiative beziehungsweise ihr strittiger Teil gültig.
 
-<sup>3</sup> Wird der Einigungsantrag zur Abstimmungsempfehlung abgelehnt, so wird in Abweichung von Artikel 93 Absatz 2 nur die betreffende Bestimmung gestrichen.[^89]
+<sup>3</sup> Wird der Einigungsantrag zur Abstimmungsempfehlung abgelehnt, so wird in Abweichung von Artikel 93 Absatz 2 nur die betreffende Bestimmung gestrichen.[^88]
 
 ###### Art. 99 Unabänderbarkeit von Volksinitiativen
 
 <sup>1</sup> Eine Volksinitiative ist in allen gültigen Teilen, so wie sie lautet, der Volksabstimmung zu unterbreiten.
 
-<sup>2</sup> Vorbehalten bleibt die Zuständigkeit der Redaktionskommission, offensichtliche Übersetzungsfehler zu berichtigen und die nötigen formellen Anpassungen vorzunehmen, um die vorgeschlagene Verfassungsänderung in die Verfassung einzuordnen. Die Kommission gibt dem Initiativkomitee Gelegenheit zur Stellungnahme.[^90]
+<sup>2</sup> Vorbehalten bleibt die Zuständigkeit der Redaktionskommission, offensichtliche Übersetzungsfehler zu berichtigen und die nötigen formellen Anpassungen vorzunehmen, um die vorgeschlagene Verfassungsänderung in die Verfassung einzuordnen. Die Kommission gibt dem Initiativkomitee Gelegenheit zur Stellungnahme.[^89]
 
 #### b. Volksinitiative in der Form des ausgearbeiteten Entwurfs
 
@@ -1094,7 +1086,7 @@ Der Bundesrat unterbreitet der Bundesversammlung:
 
 Die Bundesversammlung beschliesst innert 30 Monaten nach Einreichung einer Volksinitiative in der Form des ausgearbeiteten Entwurfs darüber, ob sie die Initiative Volk und Ständen zur Annahme oder Ablehnung empfiehlt.
 
-###### Art. 101[^91] Gegenentwurf
+###### Art. 101[^90] Gegenentwurf
 
 <sup>1</sup> Die Bundesversammlung kann Volk und Ständen gleichzeitig mit der Volksinitiative einen Gegenentwurf zur gleichen Verfassungsmaterie zur Abstimmung unterbreiten.
 
@@ -1102,7 +1094,7 @@ Die Bundesversammlung beschliesst innert 30 Monaten nach Einreichung einer Volks
 
 <sup>3</sup> Die Schlussabstimmung über den Bundesbeschluss über den Gegenentwurf findet spätestens acht Tage vor dem Abschluss der Session vor Ablauf der Behandlungsfrist der Volksinitiative statt. Wird der Bundesbeschluss in der Schlussabstimmung von einem Rat verworfen, so stellt die Einigungskonferenz Antrag zur Abstimmungsempfehlung im Bundesbeschluss über die Volksinitiative. Ein Antrag auf einen Gegenentwurf ist nicht mehr zulässig.
 
-###### Art. 102[^92] Beschlussfassung über Abstimmungsempfehlung und Gegenentwurf
+###### Art. 102[^91] Beschlussfassung über Abstimmungsempfehlung und Gegenentwurf
 
 <sup>1</sup>
 
@@ -1135,7 +1127,7 @@ Unterbreitet die Bundesversammlung Volk und Ständen neben der Volksinitiative e
 
 <sup>1</sup> Fasst ein Rat über einen Gegenentwurf oder über einen mit der Volksinitiative eng zusammenhängenden Erlassentwurf Beschluss, so kann die Bundesversammlung die Behandlungsfrist um ein Jahr verlängern.
 
-<sup>1bis</sup> …[^93]
+<sup>1bis</sup> …[^92]
 
 <sup>2</sup> Stimmen die Beschlüsse der Räte betreffend Fristverlängerung nicht überein, so ist die Verlängerung nicht zu Stande gekommen.
 
@@ -1145,7 +1137,7 @@ Kommt innert der gesetzlichen Frist kein übereinstimmender Beschluss der Räte 
 
 ## 4. Kapitel: Verfahren bei parlamentarischen Initiativen
 
-###### Art. 107[^94] Gegenstand und Form
+###### Art. 107[^93] Gegenstand und Form
 
 <sup>1</sup> Mit einer parlamentarischen Initiative kann vorgeschlagen werden, dass eine Kommission einen Entwurf für einen Erlass der Bundesversammlung ausarbeitet.
 
@@ -1161,15 +1153,15 @@ Die parlamentarische Initiative eines Ratsmitglieds oder einer Fraktion ist unzu
 
 <sup>1</sup> Parlamentarische Initiativen eines Ratsmitglieds oder einer Fraktion sowie in einer Kommission eingereichte Anträge für die Ausarbeitung einer Initiative der Kommission unterliegen einer Vorprüfung.
 
-<sup>2</sup> Die zuständige Kommission des Rates, in dem die Initiative eingereicht wurde, beschliesst spätestens ein Jahr nach der Zuweisung der Initiative, ob sie der Initiative Folge gibt oder ob sie ihrem Rat beantragt, der Initiative sei keine Folge zu geben. Folgt der Rat dem Antrag der Kommission, so ist die Initiative erledigt.[^95]
+<sup>2</sup> Die zuständige Kommission des Rates, in dem die Initiative eingereicht wurde, beschliesst spätestens ein Jahr nach der Zuweisung der Initiative, ob sie der Initiative Folge gibt oder ob sie ihrem Rat beantragt, der Initiative sei keine Folge zu geben. Folgt der Rat dem Antrag der Kommission, so ist die Initiative erledigt.[^94]
 
-<sup>3</sup> Der Beschluss, einer Initiative Folge zu geben oder eine Initiative der Kommission auszuarbeiten, bedarf der Zustimmung der zuständigen Kommission des anderen Rates. Diese Kommission lädt die erstberatende Kommission ein, ihren Beschluss durch eine Abordnung zu vertreten. Stimmt sie nicht zu, so wird der Initiative nur Folge gegeben, wenn beide Räte zustimmen. Stimmt der Zweitrat nicht zu, so ist die Initiative endgültig abgelehnt.[^96]
+<sup>3</sup> Der Beschluss, einer Initiative Folge zu geben oder eine Initiative der Kommission auszuarbeiten, bedarf der Zustimmung der zuständigen Kommission des anderen Rates. Diese Kommission lädt die erstberatende Kommission ein, ihren Beschluss durch eine Abordnung zu vertreten. Stimmt sie nicht zu, so wird der Initiative nur Folge gegeben, wenn beide Räte zustimmen. Stimmt der Zweitrat nicht zu, so ist die Initiative endgültig abgelehnt.[^95]
 
-<sup>3bis</sup> Die Kommission des anderen Rates sowie im Falle einer Nichtübereinstimmung die zuständigen Kommissionen der Räte fällen ihren Beschluss nach Absatz 3 oder stellen ihren Antrag an ihren Rat jeweils spätestens ein Jahr nach dem vorangehenden Kommissions- oder Ratsbeschluss über die Initiative.[^97]
+<sup>3bis</sup> Die Kommission des anderen Rates sowie im Falle einer Nichtübereinstimmung die zuständigen Kommissionen der Räte fällen ihren Beschluss nach Absatz 3 oder stellen ihren Antrag an ihren Rat jeweils spätestens ein Jahr nach dem vorangehenden Kommissions- oder Ratsbeschluss über die Initiative.[^96]
 
-<sup>4</sup> Wer eine Initiative oder den Antrag für die Ausarbeitung einer Initiative eingereicht hat, kann, wenn sie oder er nicht Kommissionsmitglied ist, während der Vorprüfung mit beratender Stimme an den Sitzungen der Kommission des eigenen Rates teilnehmen.[^98]
+<sup>4</sup> Wer eine Initiative oder den Antrag für die Ausarbeitung einer Initiative eingereicht hat, kann, wenn sie oder er nicht Kommissionsmitglied ist, während der Vorprüfung mit beratender Stimme an den Sitzungen der Kommission des eigenen Rates teilnehmen.[^97]
 
-<sup>5</sup> Scheidet die Urheberin oder der Urheber einer Initiative aus dem Rat aus und nimmt kein anderes Ratsmitglied die Initiative während der ersten Woche der folgenden Session auf, so wird die Initiative ohne Ratsbeschluss abgeschrieben, ausser wenn die Kommission der Initiative bereits Folge gegeben hat.[^99]
+<sup>5</sup> Scheidet die Urheberin oder der Urheber einer Initiative aus dem Rat aus und nimmt kein anderes Ratsmitglied die Initiative während der ersten Woche der folgenden Session auf, so wird die Initiative ohne Ratsbeschluss abgeschrieben, ausser wenn die Kommission der Initiative bereits Folge gegeben hat.[^98]
 
 ###### Art. 110 Gegenstand der Vorprüfung
 
@@ -1181,7 +1173,7 @@ Als zweckmässig ist der Weg der parlamentarischen Initiative insbesondere dann 
 
 - a. die Initiative einen Erlassentwurf im Bereich des Parlamentsrechts vorschlägt;
 - b. die von überwiesenen Motionen verlangte Ausarbeitung eines Erlassentwurfs nicht rechtzeitig erfolgt ist; oder
-- c.[^100] die Ausarbeitung eines Erlassentwurfs auf diesem Wege voraussichtlich zeitgerechter erreicht werden kann als auf dem Weg über die Motion.
+- c.[^99] die Ausarbeitung eines Erlassentwurfs auf diesem Wege voraussichtlich zeitgerechter erreicht werden kann als auf dem Weg über die Motion.
 
 <sup>3</sup> Die Kommission prüft, wie die Ausarbeitung eines Erlassentwurfs durch eine Kommission mit den zur Verfügung stehenden Mitteln zeit- und sachgerecht ausgeführt werden kann.
 
@@ -1189,7 +1181,7 @@ Als zweckmässig ist der Weg der parlamentarischen Initiative insbesondere dann 
 
 <sup>1</sup> Wird einer Initiative Folge gegeben, so arbeitet die zuständige Kommission des Rates, in dem die Initiative eingereicht wurde, innert zwei Jahren eine Vorlage aus.
 
-<sup>2</sup> Wer eine Initiative oder den Antrag für die Ausarbeitung einer Initiative eingereicht hat, kann, wenn sie oder er nicht Kommissionsmitglied ist, während der Ausarbeitung des Entwurfs mit beratender Stimme an den Sitzungen der Kommission des eigenen Rates teilnehmen.[^101]
+<sup>2</sup> Wer eine Initiative oder den Antrag für die Ausarbeitung einer Initiative eingereicht hat, kann, wenn sie oder er nicht Kommissionsmitglied ist, während der Ausarbeitung des Entwurfs mit beratender Stimme an den Sitzungen der Kommission des eigenen Rates teilnehmen.[^100]
 
 <sup>3</sup> Der Bericht, der den Kommissionsentwurf für einen Erlass der Bundesversammlung erläutert, entspricht den Anforderungen an eine Botschaft des Bundesrates (Art. 141).
 
@@ -1197,9 +1189,9 @@ Als zweckmässig ist der Weg der parlamentarischen Initiative insbesondere dann 
 
 <sup>1</sup> Die Kommission kann das zuständige Departement beiziehen, um alle für die Ausarbeitung eines Erlassentwurfs notwendigen Rechts- und Sachauskünfte zu erhalten.
 
-<sup>2</sup> Sie gibt den Vorentwurf samt erläuterndem Bericht nach den Bestimmungen des Vernehmlassungsgesetzes vom 18. März 2005[^102] in die Vernehmlassung.[^103]
+<sup>2</sup> Sie gibt den Vorentwurf samt erläuterndem Bericht nach den Bestimmungen des Vernehmlassungsgesetzes vom 18. März 2005[^101] in die Vernehmlassung.[^102]
 
-<sup>3</sup> Sie überweist ihren dem Rat unterbreiteten Bericht und Erlassentwurf gleichzeitig dem Bundesrat zur Stellungnahme und setzt ihm eine angemessene Frist; ausgenommen sind Bestimmungen über die Organisation oder das Verfahren der Bundesversammlung, die nicht im Gesetz festgelegt sind und die den Bundesrat nicht unmittelbar betreffen.[^104]
+<sup>3</sup> Sie überweist ihren dem Rat unterbreiteten Bericht und Erlassentwurf gleichzeitig dem Bundesrat zur Stellungnahme und setzt ihm eine angemessene Frist; ausgenommen sind Bestimmungen über die Organisation oder das Verfahren der Bundesversammlung, die nicht im Gesetz festgelegt sind und die den Bundesrat nicht unmittelbar betreffen.[^103]
 
 <sup>4</sup> Beantragt der Bundesrat eine Änderung, so berät die Kommission die Stellungnahme des Bundesrates vor der Beratung des Erlassentwurfes im Erstrat.
 
@@ -1216,15 +1208,15 @@ Die Kommission kann dem Rat die Abschreibung der Initiative beantragen, wenn:
 
 ###### Art. 114 Behandlung des Erlassentwurfes in den Räten
 
-<sup>1</sup> Nimmt der Rat den Erlassentwurf seiner Kommission in der Gesamtabstimmung an, so geht die Initiative an den anderen Rat und wird nach dem ordentlichen Verfahren für Erlassentwürfe weiterbehandelt.[^105]
+<sup>1</sup> Nimmt der Rat den Erlassentwurf seiner Kommission in der Gesamtabstimmung an, so geht die Initiative an den anderen Rat und wird nach dem ordentlichen Verfahren für Erlassentwürfe weiterbehandelt.[^104]
 
-<sup>1bis</sup> Tritt der Rat auf den Erlassentwurf seiner Kommission nicht ein oder lehnt er ihn in der Gesamtabstimmung ab, so ist die Initiative erledigt.[^106]
+<sup>1bis</sup> Tritt der Rat auf den Erlassentwurf seiner Kommission nicht ein oder lehnt er ihn in der Gesamtabstimmung ab, so ist die Initiative erledigt.[^105]
 
 <sup>2</sup> In der Kommission des Zweitrates wird der Entwurf des Erstrates durch ein Mitglied der Kommission vertreten, welche ihn ausgearbeitet hat.
 
 ## 5. Kapitel: Verfahren bei Standesinitiativen
 
-###### Art. 115[^107] Gegenstand und Form
+###### Art. 115[^106] Gegenstand und Form
 
 <sup>1</sup> Jeder Kanton kann mit einer Standesinitiative vorschlagen, dass eine Kommission einen Entwurf für einen Erlass der Bundesversammlung ausarbeitet.
 
@@ -1238,7 +1230,7 @@ Die Kommission kann dem Rat die Abschreibung der Initiative beantragen, wenn:
 
 <sup>3</sup> Der Beschluss, einer Initiative Folge zu geben, bedarf der Zustimmung der zuständigen Kommissionen beider Räte. Stimmt eine Kommission nicht zu, so entscheidet der Rat. Stimmt der Rat nicht zu, so geht die Initiative an den anderen Rat. Die zweite Ablehnung durch einen Rat ist endgültig.
 
-<sup>3bis</sup> Für die Kommissionen gelten die Fristen nach Artikel 109 Absätze 2 und 3<sup>bis</sup>.[^108]
+<sup>3bis</sup> Für die Kommissionen gelten die Fristen nach Artikel 109 Absätze 2 und 3<sup>bis</sup>.[^107]
 
 <sup>4</sup> Die Kommission des Erstrates hört bei der Vorprüfung eine Vertretung des Kantons an.
 
@@ -1269,9 +1261,9 @@ Parlamentarische Vorstösse sind:
 
 <sup>4</sup> Sie richten sich an die eidgenössischen Gerichte, wenn sie sich auf deren Geschäftsführung oder deren Finanzhaushalt beziehen; Motionen sind ausgeschlossen.
 
-<sup>4bis</sup> Sie richten sich an die Aufsichtsbehörde über die Bundesanwaltschaft, wenn sie sich auf die Geschäftsführung oder den Finanzhaushalt der Bundesanwaltschaft oder ihrer Aufsichtsbehörde beziehen; Motionen sind ausgeschlossen.[^109]
+<sup>4bis</sup> Sie richten sich an die Aufsichtsbehörde über die Bundesanwaltschaft, wenn sie sich auf die Geschäftsführung oder den Finanzhaushalt der Bundesanwaltschaft oder ihrer Aufsichtsbehörde beziehen; Motionen sind ausgeschlossen.[^108]
 
-<sup>5</sup> Bei Vorstössen an die Ratsbüros und an die eidgenössischen Gerichte gelten die Artikel 120–125 sinngemäss.[^110]
+<sup>5</sup> Bei Vorstössen an die Ratsbüros und an die eidgenössischen Gerichte gelten die Artikel 120–125 sinngemäss.[^109]
 
 ###### Art. 119 Allgemeine Verfahrensbestimmungen für Vorstösse
 
@@ -1279,18 +1271,18 @@ Parlamentarische Vorstösse sind:
 
 <sup>2</sup> Ist ein Vorstoss inhaltlich teilbar, kann über die einzelnen Punkte getrennt beraten und abgestimmt werden.
 
-<sup>3</sup> Der Wortlaut eines Vorstosses kann nach der Einreichung nicht geändert werden; vorbehalten bleibt Artikel 121 Absatz 3 Buchstabe b.[^111]
+<sup>3</sup> Der Wortlaut eines Vorstosses kann nach der Einreichung nicht geändert werden; vorbehalten bleibt Artikel 121 Absatz 3 Buchstabe b.[^110]
 
-<sup>4</sup> …[^112]
+<sup>4</sup> …[^111]
 
 <sup>5</sup>
 
 Ein Vorstoss eines Ratsmitglieds oder einer Fraktion wird ohne Ratsbeschluss abgeschrieben, wenn:
 
 - a. der Rat den Vorstoss nicht innert zwei Jahren nach seiner Einreichung abschliessend behandelt hat; oder
-- b. die Urheberin oder der Urheber aus dem Rat ausscheidet und nicht ein anderes Ratsmitglied während der ersten Woche der folgenden Session den Vorstoss aufnimmt.[^113]
+- b. die Urheberin oder der Urheber aus dem Rat ausscheidet und nicht ein anderes Ratsmitglied während der ersten Woche der folgenden Session den Vorstoss aufnimmt.[^112]
 
-<sup>6</sup> …[^114]
+<sup>6</sup> …[^113]
 
 ### 2. Abschnitt: Motion
 
@@ -1302,7 +1294,7 @@ Ein Vorstoss eines Ratsmitglieds oder einer Fraktion wird ohne Ratsbeschluss abg
 
 <sup>3</sup> Unzulässig ist eine Motion, die auf eine in gesetzlich geordnetem Verfahren zu treffende Verwaltungsverfügung oder einen Beschwerdeentscheid einwirken will.
 
-###### Art. 121[^115] Behandlung in den Räten
+###### Art. 121[^114] Behandlung in den Räten
 
 <sup>1</sup> Der Bundesrat stellt in der Regel bis zum Beginn der nächsten ordentlichen Session nach der Einreichung einer Motion Antrag auf deren Annahme oder Ablehnung. Zu einer Kommissionsmotion, welche weniger als einen Monat vor Beginn der nächsten ordentlichen Session eingereicht wird, stellt er seinen Antrag spätestens bis zum Beginn der übernächsten Session.
 
@@ -1321,9 +1313,9 @@ Nimmt der Zweitrat eine Änderung vor, so kann der Erstrat in der zweiten Beratu
 
 - a. der Änderung zustimmen;
 - b. an seinem Beschluss, die Motion in ihrer ursprünglichen Fassung anzunehmen, festhalten; oder
-- c. die Motion definitiv ablehnen.[^116]
+- c. die Motion definitiv ablehnen.[^115]
 
-<sup>4bis</sup> Hält der Erstrat in der zweiten Beratung an seinem Beschluss, die Motion in ihrer ursprünglichen Fassung anzunehmen, fest, so kann der Zweitrat diesem Beschluss zustimmen oder die Motion definitiv ablehnen.[^117]
+<sup>4bis</sup> Hält der Erstrat in der zweiten Beratung an seinem Beschluss, die Motion in ihrer ursprünglichen Fassung anzunehmen, fest, so kann der Zweitrat diesem Beschluss zustimmen oder die Motion definitiv ablehnen.[^116]
 
 <sup>5</sup>
 
@@ -1332,7 +1324,7 @@ Eine vom Erstrat angenommene Motion ist ohne Zustimmung des Zweitrates definitiv
 - a. sie sich auf Fragen der Organisation und des Verfahrens des Rates bezieht, in dem sie eingereicht wurde; oder
 - b. es sich um eine Kommissionsmotion handelt und eine gleich lautende Kommissionsmotion im anderen Rat angenommen wird.
 
-###### Art. 122[^118] Behandlung angenommener Motionen
+###### Art. 122[^117] Behandlung angenommener Motionen
 
 <sup>1</sup> Ist eine Motion nach zwei Jahren noch nicht erfüllt, so berichtet der Bundesrat der Bundesversammlung jährlich darüber, was er zur Erfüllung des Auftrages bisher unternommen hat und wie er den Auftrag zu erfüllen beabsichtigt. Dieser Bericht geht an die zuständigen Kommissionen.
 
@@ -1359,7 +1351,7 @@ Ein Postulat beauftragt den Bundesrat zu prüfen und Bericht zu erstatten, ob ei
 
 ###### Art. 124 Verfahren
 
-<sup>1</sup> Der Bundesrat stellt in der Regel bis zum Beginn der nächsten ordentlichen Session nach der Einreichung eines Postulates Antrag auf dessen Annahme oder Ablehnung. Zu einem Kommissionspostulat, welches weniger als einen Monat vor Beginn der nächsten ordentlichen Session eingereicht wird, stellt er seinen Antrag spätestens bis zum Beginn der übernächsten Session.[^119]
+<sup>1</sup> Der Bundesrat stellt in der Regel bis zum Beginn der nächsten ordentlichen Session nach der Einreichung eines Postulates Antrag auf dessen Annahme oder Ablehnung. Zu einem Kommissionspostulat, welches weniger als einen Monat vor Beginn der nächsten ordentlichen Session eingereicht wird, stellt er seinen Antrag spätestens bis zum Beginn der übernächsten Session.[^118]
 
 <sup>2</sup> Das Postulat ist angenommen, wenn ihm ein Rat zustimmt.
 
@@ -1385,9 +1377,9 @@ Ein Postulat beauftragt den Bundesrat zu prüfen und Bericht zu erstatten, ob ei
 
 ## 7. Kapitel: Verfahren bei Petitionen und Eingaben
 
-### 1. Abschnitt: Petitionen[^120]
+### 1. Abschnitt: Petitionen[^119]
 
-###### Art. 126[^121] Allgemeine Bestimmungen
+###### Art. 126[^120] Allgemeine Bestimmungen
 
 <sup>1</sup> Die zuständige Kommission jedes Rates beschliesst, ob sie einer Petition Folge gibt oder ob sie ihrem Rat beantragt, der Petition keine Folge zu geben.
 
@@ -1402,11 +1394,11 @@ Die Präsidentinnen oder Präsidenten der vorberatenden Kommissionen beider Rät
 - a. deren Ziel mit einer parlamentarischen Initiative, mit einem Vorstoss oder mit einem Antrag nicht erreicht werden kann;
 - b. deren Inhalt offensichtlich abwegig, querulatorisch oder beleidigend ist.
 
-###### Art. 127[^122] Beschluss der Kommission, einer Petition Folge zu geben
+###### Art. 127[^121] Beschluss der Kommission, einer Petition Folge zu geben
 
 Gibt die Kommission einer Petition Folge, so nimmt sie das Anliegen der Petition auf, indem sie eine parlamentarische Initiative oder einen Vorstoss ausarbeitet.
 
-###### Art. 128[^123] Antrag der Kommission, einer Petition keine Folge zu geben
+###### Art. 128[^122] Antrag der Kommission, einer Petition keine Folge zu geben
 
 <sup>1</sup>
 
@@ -1418,13 +1410,13 @@ Die Kommission beantragt ihrem Rat, der Petition sei keine Folge zu geben, wenn 
 
 <sup>2</sup> Gibt der Rat entgegen dem Antrag der Kommission der Petition Folge, so weist er die Petition mit dem Auftrag an die Kommission zurück, ihr Anliegen mit einer parlamentarischen Initiative oder einem Vorstoss aufzunehmen.
 
-### 2. Abschnitt: Eingaben[^124]
+### 2. Abschnitt: Eingaben[^123]
 
 ###### Art. 129
 
 Eine Eingabe zur Geschäftsführung und zum Finanzgebaren des Bundesrates, der Bundesverwaltung, der eidgenössischen Gerichte und anderer Träger von Aufgaben des Bundes wird den Geschäftsprüfungs- oder Finanzkommissionen zur direkten Beantwortung zugewiesen.
 
-## 8. Kapitel:[^125] Verfahren bei Einsprachen gegen Verträge der Kantone unter sich oder mit dem Ausland
+## 8. Kapitel:[^124] Verfahren bei Einsprachen gegen Verträge der Kantone unter sich oder mit dem Ausland
 
 ###### Art. 129a
 
@@ -1432,7 +1424,7 @@ Eine Eingabe zur Geschäftsführung und zum Finanzgebaren des Bundesrates, der B
 
 <sup>2</sup> Erhebt ein Kanton Einsprache, so unterbreitet die zuständige Kommission des Erstrates ihrem Rat den Entwurf eines einfachen Bundesbeschlusses über die Genehmigung.
 
-# 6. Titel: Wahlen, Bestätigung von Wahlen und Feststellung der Amtsunfähigkeit[^126]
+# 6. Titel: Wahlen, Bestätigung von Wahlen und Feststellung der Amtsunfähigkeit[^125]
 
 ## 1. Kapitel: Allgemeine Bestimmungen für Wahlen
 
@@ -1477,7 +1469,7 @@ Aus der Wahl scheidet aus:
 
 ###### Art. 133 Besetzung von Vakanzen
 
-<sup>1</sup> Die Besetzung von Vakanzen erfolgt in der Regel in der Session nach dem Erhalt des Rücktrittsschreibens, dem unvorhergesehenen Ausscheiden oder der Feststellung der Amtsunfähigkeit.[^127]
+<sup>1</sup> Die Besetzung von Vakanzen erfolgt in der Regel in der Session nach dem Erhalt des Rücktrittsschreibens, dem unvorhergesehenen Ausscheiden oder der Feststellung der Amtsunfähigkeit.[^126]
 
 <sup>2</sup> Das neugewählte Mitglied tritt sein Amt spätestens zwei Monate nach seiner Wahl an.
 
@@ -1538,7 +1530,7 @@ Die Bundesversammlung nimmt weitere durch Verfassung oder Gesetz vorgesehene Wah
 
 <sup>3</sup> Die Vereinigte Bundesversammlung entscheidet in geheimer Abstimmung mit der Mehrheit der stimmenden Mitglieder über Bestätigung oder Nichtbestätigung der Wahl. Lehnt sie ab, so muss das Wahlorgan eine neue Wahl vornehmen.
 
-## 6. Kapitel:[^128] Feststellung der Amtsunfähigkeit von Mitgliedern des Bundesrates sowie der Bundeskanzlerin oder des Bundeskanzlers
+## 6. Kapitel:[^127] Feststellung der Amtsunfähigkeit von Mitgliedern des Bundesrates sowie der Bundeskanzlerin oder des Bundeskanzlers
 
 ###### Art. 140a
 
@@ -1571,20 +1563,20 @@ Eine Amtsunfähigkeit ist anzunehmen, wenn die folgenden Voraussetzungen erfüll
 In der Botschaft begründet er den Erlassentwurf und kommentiert soweit nötig die einzelnen Bestimmungen. Darüber hinaus erläutert er insbesondere folgende Punkte, soweit substanzielle Angaben dazu möglich sind:
 
 - a. die Rechtsgrundlage, die Auswirkungen auf die Grundrechte, die Vereinbarkeit mit übergeordnetem Recht und das Verhältnis zum europäischen Recht;
-- a<sup>bis</sup>.[^129] die Nutzung des Handlungsspielraumes der Schweiz bei der Übernahme von internationalem Recht;
-- a<sup>ter</sup>.[^130] die Beachtung des Grundsatzes der Subsidiarität bei der Zuweisung und Erfüllung staatlicher Aufgaben und die Auswirkungen des Erlassentwurfs auf Gemeinden, Städte, städtische Agglomerationen und Berggebiete;
-- [tab] a<sup>quater</sup>.[^131] die Prüfung einer Befristung des Erlassentwurfs;
+- a<sup>bis</sup>.[^128] die Nutzung des Handlungsspielraumes der Schweiz bei der Übernahme von internationalem Recht;
+- a<sup>ter</sup>.[^129] die Beachtung des Grundsatzes der Subsidiarität bei der Zuweisung und Erfüllung staatlicher Aufgaben und die Auswirkungen des Erlassentwurfs auf Gemeinden, Städte, städtische Agglomerationen und Berggebiete;
+- [tab] a<sup>quater</sup>.[^130] die Prüfung einer Befristung des Erlassentwurfs;
 - b. die in einem Gesetzesentwurf vorgesehenen Kompetenzdelegationen;
 - c. im vorparlamentarischen Verfahren diskutierte Standpunkte und Alternativen und die diesbezügliche Stellungnahme des Bundesrates;
 - d. die geplante Umsetzung des Erlasses, die geplante Auswertung dieser Umsetzung und die Prüfung der Vollzugstauglichkeit im vorparlamentarischen Verfahren;
 - e. das Abstimmen von Aufgaben und Finanzen;
-- f.[^132] die personellen und finanziellen Auswirkungen des Erlassentwurfs und seines Vollzugs auf Bund, Kantone und Gemeinden sowie die Art und Weise der Kostendeckung und das Verhältnis von Kosten und Nutzen;
-- g.[^133] die Auswirkungen auf Wirtschaft, Gesellschaft, Umwelt und künftige Generationen;
-- g<sup>bis</sup>.[^134] die Wahrung der Selbstverantwortung und des Handlungsspielraums der von einer Regelung betroffenen Privaten;
-- g<sup>ter</sup>.[^135] die Auswirkungen auf den Bedarf an Informations- und Kommunikationstechnologien und die damit verbundenen Aufwendungen;
-- h.[^136] das Verhältnis des Erlassentwurfs zur Legislaturplanung und zum Finanzplan;
+- f.[^131] die personellen und finanziellen Auswirkungen des Erlassentwurfs und seines Vollzugs auf Bund, Kantone und Gemeinden sowie die Art und Weise der Kostendeckung und das Verhältnis von Kosten und Nutzen;
+- g.[^132] die Auswirkungen auf Wirtschaft, Gesellschaft, Umwelt und künftige Generationen;
+- g<sup>bis</sup>.[^133] die Wahrung der Selbstverantwortung und des Handlungsspielraums der von einer Regelung betroffenen Privaten;
+- g<sup>ter</sup>.[^134] die Auswirkungen auf den Bedarf an Informations- und Kommunikationstechnologien und die damit verbundenen Aufwendungen;
+- h.[^135] das Verhältnis des Erlassentwurfs zur Legislaturplanung und zum Finanzplan;
 - i. die Auswirkungen auf die Gleichstellung von Frau und Mann;
-- j.[^137] die Auswirkungen des Erlassentwurfs auf die Auslandschweizerinnen und ‑schweizer.
+- j.[^136] die Auswirkungen des Erlassentwurfs auf die Auslandschweizerinnen und ‑schweizer.
 
 ###### Art. 142 Voranschlag, Nachträge und Staatsrechnung
 
@@ -1592,17 +1584,17 @@ In der Botschaft begründet er den Erlassentwurf und kommentiert soweit nötig d
 
 Der Bundesrat unterbreitet der Bundesversammlung:
 
-- a.[^138] den Entwurf für den Voranschlag des Bundes;
+- a.[^137] den Entwurf für den Voranschlag des Bundes;
 - b. die Entwürfe für die ordentlichen Nachträge und Zusatzkredite: zwei Monate vor Beginn der Session, in der sie behandelt werden sollen;
 - c. die Staatsrechnung: jährlich zwei Monate vor Beginn der Session, in der sie behandelt werden soll.
 
-<sup>2</sup> Er nimmt die Entwürfe für den Voranschlag sowie die Rechnungen der Bundesversammlung, der eidgenössischen Gerichte, der Eidgenössischen Finanzkontrolle, der Bundesanwaltschaft und der Aufsichtsbehörde über die Bundesanwaltschaft unverändert in seinen Entwurf für den Voranschlag und in die Rechnung des Bundes auf.[^139]
+<sup>2</sup> Er nimmt die Entwürfe für den Voranschlag sowie die Rechnungen der Bundesversammlung, der eidgenössischen Gerichte, der Eidgenössischen Finanzkontrolle, der Bundesanwaltschaft und der Aufsichtsbehörde über die Bundesanwaltschaft unverändert in seinen Entwurf für den Voranschlag und in die Rechnung des Bundes auf.[^138]
 
-<sup>3</sup> Das Bundesgericht vertritt die Entwürfe für die Voranschläge und die Rechnungen der eidgenössischen Gerichte vor der Bundesversammlung. Für die Bundesversammlung übernimmt diese Aufgabe die Verwaltungsdelegation der Bundesversammlung, für die Eidgenössische Finanzkontrolle die Finanzdelegation, für die Aufsichtsbehörde über die Bundesanwaltschaft und die Bundesanwaltschaft die Aufsichtsbehörde über die Bundesanwaltschaft.[^140]
+<sup>3</sup> Das Bundesgericht vertritt die Entwürfe für die Voranschläge und die Rechnungen der eidgenössischen Gerichte vor der Bundesversammlung. Für die Bundesversammlung übernimmt diese Aufgabe die Verwaltungsdelegation der Bundesversammlung, für die Eidgenössische Finanzkontrolle die Finanzdelegation, für die Aufsichtsbehörde über die Bundesanwaltschaft und die Bundesanwaltschaft die Aufsichtsbehörde über die Bundesanwaltschaft.[^139]
 
-<sup>4</sup> Der Bundesrat lässt jeweils per 30. Juni und 30. September Hochrechnungen über das voraussichtliche Jahresergebnis erstellen. Er setzt die Finanzkommissionen davon in Kenntnis.[^141]
+<sup>4</sup> Der Bundesrat lässt jeweils per 30. Juni und 30. September Hochrechnungen über das voraussichtliche Jahresergebnis erstellen. Er setzt die Finanzkommissionen davon in Kenntnis.[^140]
 
-###### Art. 143[^142] Finanzplan
+###### Art. 143[^141] Finanzplan
 
 <sup>1</sup> Der Finanzplan umfasst die drei dem Voranschlagsjahr folgenden Jahre.
 
@@ -1620,15 +1612,15 @@ Der Bundesrat unterbreitet der Bundesversammlung:
 
 <sup>2</sup> Der Bundesrat unterbreitet der Bundesversammlung die Berichte über seine Geschäftsführung im vorhergehenden Jahr zwei Monate vor Beginn der Session, in der sie behandelt werden sollen.
 
-<sup>3</sup> Der Geschäftsbericht des Bundesrates orientiert über die Schwerpunkte seiner Tätigkeit im Geschäftsjahr. Er informiert über die Erreichung der für das Geschäftsjahr massgeblichen Jahresziele, über die Umsetzung der Legislaturplanung und des Gesetzgebungsprogramms sowie über den Stand der für die generelle Lagebeurteilung und die Überprüfung der Zielerreichung relevanten Indikatoren. Abweichungen sowie ungeplante Vorhaben sind zu begründen.[^143]
+<sup>3</sup> Der Geschäftsbericht des Bundesrates orientiert über die Schwerpunkte seiner Tätigkeit im Geschäftsjahr. Er informiert über die Erreichung der für das Geschäftsjahr massgeblichen Jahresziele, über die Umsetzung der Legislaturplanung und des Gesetzgebungsprogramms sowie über den Stand der für die generelle Lagebeurteilung und die Überprüfung der Zielerreichung relevanten Indikatoren. Abweichungen sowie ungeplante Vorhaben sind zu begründen.[^142]
 
 ###### Art. 145 Behandlung des Geschäftsberichts
 
-<sup>1</sup> Die Bundespräsidentin oder der Bundespräsident vertritt den Geschäftsbericht des Bundesrates in den Räten, sofern die Ratsreglemente nichts anderes vorsehen.[^144]
+<sup>1</sup> Die Bundespräsidentin oder der Bundespräsident vertritt den Geschäftsbericht des Bundesrates in den Räten, sofern die Ratsreglemente nichts anderes vorsehen.[^143]
 
 <sup>2</sup> Die Bundesversammlung genehmigt diesen Bericht in der Form eines einfachen Bundesbeschlusses.
 
-###### Art. 146[^145] Legislaturplanung
+###### Art. 146[^144] Legislaturplanung
 
 <sup>1</sup> Zu Beginn der Legislaturperiode unterbreitet der Bundesrat der Bundesversammlung eine Botschaft über die Legislaturplanung und den Entwurf zu einem einfachen Bundesbeschluss über die Legislaturplanung.
 
@@ -1638,7 +1630,7 @@ Der Bundesrat unterbreitet der Bundesversammlung:
 
 <sup>4</sup> In der Botschaft wird der Legislaturfinanzplan dargelegt. Dieser setzt den Finanzbedarf für die Legislaturperiode fest und zeigt auf, wie dieser gedeckt werden soll. Die Ziele und Massnahmen der Legislaturplanung und der Legislaturfinanzplan werden sachlich und zeitlich miteinander verknüpft.
 
-###### Art. 147[^146] Behandlung der Legislaturplanung
+###### Art. 147[^145] Behandlung der Legislaturplanung
 
 <sup>1</sup> Die beiden Räte beraten die Legislaturplanung in zwei aufeinander folgenden Sessionen.
 
@@ -1657,7 +1649,7 @@ Die Ratsreglemente können vorsehen, dass:
 
 <sup>3</sup> Der Bundesrat unterbreitet der Bundesversammlung periodisch einen Bericht zur Aussenpolitik der Schweiz.
 
-<sup>3bis</sup> Er berichtet der Bundesversammlung periodisch über die Erreichung der strategischen Ziele, die für die verselbstständigten Einheiten nach Artikel 8 Absatz 5 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^147] festgelegt worden sind.[^148]
+<sup>3bis</sup> Er berichtet der Bundesversammlung periodisch über die Erreichung der strategischen Ziele, die für die verselbstständigten Einheiten nach Artikel 8 Absatz 5 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^146] festgelegt worden sind.[^147]
 
 <sup>4</sup> Die Bundesversammlung kann zu weiteren wichtigen Planungen und Berichten Grundsatz- und Planungsbeschlüsse in der Form des einfachen Bundesbeschlusses oder des Bundesbeschlusses fassen.
 
@@ -1684,7 +1676,7 @@ Die Kommissionen und die von ihnen eingesetzten Subkommissionen sind zur Erfüll
 Sie haben keinen Anspruch auf Informationen:
 
 - a. aus den Mitberichtsverfahren und den Verhandlungen der Bundesratssitzungen;
-- b. die im Interesse des Staatsschutzes oder der Nachrichtendienste als geheim klassifiziert sind oder deren Kenntnisnahme durch Unberechtigte den Landesinteressen einen schweren Schaden zufügen kann.[^149]
+- b. die im Interesse des Staatsschutzes oder der Nachrichtendienste als geheim klassifiziert sind oder deren Kenntnisnahme durch Unberechtigte den Landesinteressen einen schweren Schaden zufügen kann.[^148]
 
 <sup>3</sup> Sie treffen geeignete Vorkehren für den Geheimnisschutz. Sie können insbesondere vorsehen, dass Informationen, die dem Amtsgeheimnis gemäss Artikel 8 unterstehen, nur einer Subkommission zukommen.
 
@@ -1710,28 +1702,28 @@ Sie haben keinen Anspruch auf Informationen:
 
 <sup>2</sup> Der Bundesrat informiert die Ratspräsidien und die für die Aussenpolitik zuständigen Kommissionen regelmässig, frühzeitig und umfassend über wichtige aussenpolitische Entwicklungen. Die für die Aussenpolitik zuständigen Kommissionen leiten diese Informationen an andere zuständige Kommissionen weiter.
 
-<sup>3</sup> Der Bundesrat konsultiert die für die Aussenpolitik zuständigen Kommissionen zu wesentlichen Vorhaben, zu geplanten Änderungen im Bestand der diplomatischen und konsularischen Vertretungen der Schweiz im Ausland sowie zu den Richt- und Leitlinien zum Mandat für bedeutende internationale Verhandlungen, bevor er dieses festlegt oder abändert. Er informiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben und über den Fortgang der Verhandlungen.[^150]
+<sup>3</sup> Der Bundesrat konsultiert die für die Aussenpolitik zuständigen Kommissionen zu wesentlichen Vorhaben, zu geplanten Änderungen im Bestand der diplomatischen und konsularischen Vertretungen der Schweiz im Ausland sowie zu den Richt- und Leitlinien zum Mandat für bedeutende internationale Verhandlungen, bevor er dieses festlegt oder abändert. Er informiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben und über den Fortgang der Verhandlungen.[^149]
 
 <sup>3bis</sup>
 
 Der Bundesrat konsultiert die zuständigen Kommissionen, bevor er:
 
 - a. einen völkerrechtlichen Vertrag vorläufig anwendet, dessen Abschluss oder Änderung durch die Bundesversammlung genehmigt werden muss; oder
-- b. einen völkerrechtlichen Vertrag dringlich kündigt, wenn die Kündigung durch die Bundesversammlung genehmigt werden müsste.[^151]
+- b. einen völkerrechtlichen Vertrag dringlich kündigt, wenn die Kündigung durch die Bundesversammlung genehmigt werden müsste.[^150]
 
-<sup>3ter</sup> Sprechen sich die zuständigen Kommissionen beider Räte gegen die vorläufige Anwendung oder die dringliche Kündigung aus, so verzichtet der Bundesrat darauf.[^152]
+<sup>3ter</sup> Sprechen sich die zuständigen Kommissionen beider Räte gegen die vorläufige Anwendung oder die dringliche Kündigung aus, so verzichtet der Bundesrat darauf.[^151]
 
 <sup>4</sup> Der Bundesrat konsultiert in dringlichen Fällen die Präsidentinnen oder die Präsidenten der für die Aussenpolitik zuständigen Kommissionen. Diese informieren umgehend ihre Kommissionen.
 
 <sup>5</sup> Die für die Aussenpolitik zuständigen Kommissionen oder andere zuständige Kommissionen können vom Bundesrat verlangen, dass er sie informiert oder konsultiert.
 
-###### Art. 153[^153] Informationsrechte der Aufsichtskommissionen
+###### Art. 153[^152] Informationsrechte der Aufsichtskommissionen
 
 <sup>1</sup> Die Aufsichtskommissionen haben neben den Informationsrechten nach Artikel 150 das Recht, mit allen Behörden, Amtsstellen und übrigen Trägern von Aufgaben des Bundes direkt zu verkehren und von ihnen in Anwendung von Artikel 156 zweckdienliche Auskünfte und Unterlagen zu erhalten. Sie können einzelne Sachverhaltsabklärungen ihrem Sekretariat übertragen.
 
-<sup>2</sup> Sie können von Personen und Amtsstellen ausserhalb der Bundesverwaltung Auskünfte einholen und Unterlagen erhalten, sofern es für die Wahrnehmung der Oberaufsicht notwendig ist. Soweit Personen ausserhalb der Bundesverwaltung früher im Dienste des Bundes gestanden sind, bleibt Artikel 156 für sie anwendbar. Das Recht zur Zeugnisverweigerung nach Artikel 42 des Bundesgesetzes vom 4. Dezember 1947[^154] über den Bundeszivilprozess ist sinngemäss anwendbar.
+<sup>2</sup> Sie können von Personen und Amtsstellen ausserhalb der Bundesverwaltung Auskünfte einholen und Unterlagen erhalten, sofern es für die Wahrnehmung der Oberaufsicht notwendig ist. Soweit Personen ausserhalb der Bundesverwaltung früher im Dienste des Bundes gestanden sind, bleibt Artikel 156 für sie anwendbar. Das Recht zur Zeugnisverweigerung nach Artikel 42 des Bundesgesetzes vom 4. Dezember 1947[^153] über den Bundeszivilprozess ist sinngemäss anwendbar.
 
-<sup>3</sup> Sie können auskunftspflichtige Personen durch Verfügung der Kommissionspräsidentin oder des Kommissionspräsidenten in sinngemässer Anwendung der Artikel 49, 50 und 201–209 der Strafprozessordnung[^155] vorladen und im Fall eines unbegründeten Fernbleibens durch Polizeiorgane des Bundes und der Kantone vorführen lassen.
+<sup>3</sup> Sie können auskunftspflichtige Personen durch Verfügung der Kommissionspräsidentin oder des Kommissionspräsidenten in sinngemässer Anwendung der Artikel 49, 50 und 201–209 der Strafprozessordnung[^154] vorladen und im Fall eines unbegründeten Fernbleibens durch Polizeiorgane des Bundes und der Kantone vorführen lassen.
 
 <sup>4</sup> Gegen die Verfügungen über Vorladungen und Vorführungen kann innert zehn Tagen bei der Präsidentin oder beim Präsidenten desjenigen Rates Einsprache erhoben werden, dem die verfügende Kommissionspräsidentin beziehungsweise der verfügende Kommissionspräsident angehört. Die Einsprache hat keine aufschiebende Wirkung. Stellt die Ratspräsidentin oder der Ratspräsident fest, dass die Verfügung rechtswidrig oder unverhältnismässig ist, kann sie oder er der Einsprecherin oder dem Einsprecher eine Genugtuung zusprechen. Der Einspracheentscheid ist endgültig.
 
@@ -1758,11 +1750,11 @@ Die Delegationen der Aufsichtskommissionen haben zur Erfüllung ihrer Aufgaben n
   auf Herausgabe von:
   - 1. Protokollen der Bundesratssitzungen,
   - 2. Unterlagen, die im Interesse des Staatsschutzes oder der Nachrichtendienste als geheim klassifiziert sind oder deren Kenntnisnahme durch Unberechtigte den Landesinteressen einen schweren Schaden zufügen kann;
-- b. Personen als Zeuginnen oder Zeugen einzuvernehmen; für die Vorladung und die Vorführung gilt Artikel 153 Absätze 3 und 4 sinngemäss.[^156]
+- b. Personen als Zeuginnen oder Zeugen einzuvernehmen; für die Vorladung und die Vorführung gilt Artikel 153 Absätze 3 und 4 sinngemäss.[^155]
 
-<sup>3</sup> Die Finanzdelegation und die Geschäftsprüfungsdelegation erhalten laufend sämtliche Beschlüsse des Bundesrates einschliesslich der Anträge und der Mitberichte. Sie legen gemeinsam die Einzelheiten der Zustellung, der Einsichtnahme und der Aufbewahrung fest.[^157]
+<sup>3</sup> Die Finanzdelegation und die Geschäftsprüfungsdelegation erhalten laufend sämtliche Beschlüsse des Bundesrates einschliesslich der Anträge und der Mitberichte. Sie legen gemeinsam die Einzelheiten der Zustellung, der Einsichtnahme und der Aufbewahrung fest.[^156]
 
-###### Art. 154a[^158] Wirkungen von Untersuchungen der Geschäftsprüfungsdelegation auf andere Verfahren und Abklärungen
+###### Art. 154a[^157] Wirkungen von Untersuchungen der Geschäftsprüfungsdelegation auf andere Verfahren und Abklärungen
 
 <sup>1</sup> Disziplinaruntersuchungen oder Administrativuntersuchungen des Bundes, die Sachverhalte oder Personen betreffen, welche Gegenstand einer Untersuchung durch die Geschäftsprüfungsdelegation sind, dürfen nur mit Ermächtigung der Geschäftsprüfungsdelegation angehoben oder weitergeführt werden.
 
@@ -1780,7 +1772,7 @@ Die Delegationen der Aufsichtskommissionen haben zur Erfüllung ihrer Aufgaben n
 
 <sup>3</sup> Eine Person, gegen die sich eine Untersuchung ganz oder vorwiegend richtet, darf nur als Auskunftsperson befragt werden.
 
-<sup>4</sup> Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunftspersonen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947<sup>[^159]</sup> über den Bundeszivilprozess.
+<sup>4</sup> Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunftspersonen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947<sup>[^158]</sup> über den Bundeszivilprozess.
 
 <sup>5</sup> Für die Protokollierung wird die Befragung von Personen auf einem Tonträger aufgenommen. Die Protokolle werden den befragten Personen zur Unterzeichnung vorgelegt.
 
@@ -1790,7 +1782,7 @@ Die Delegationen der Aufsichtskommissionen haben zur Erfüllung ihrer Aufgaben n
 
 <sup>1</sup> Personen im Dienst des Bundes sind verpflichtet, vollständig und wahrheitsgemäss Auskunft zu erteilen sowie alle zweckdienlichen Unterlagen zu nennen.
 
-<sup>2</sup> Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947[^160] über den Bundeszivilprozess ist sinngemäss anwendbar.
+<sup>2</sup> Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947[^159] über den Bundeszivilprozess ist sinngemäss anwendbar.
 
 <sup>3</sup> Personen im Dienst des Bundes darf auf Grund ihrer wahrheitsgemässen Äusserungen gegenüber einer Kommission keinerlei Nachteil erwachsen. Infolge von Aussagen gegenüber einer Kommission darf gegen sie nur nach Anhörung der betreffenden Kommission ein Verfahren eröffnet werden.
 
@@ -1828,7 +1820,7 @@ Die betroffene Behörde erhält Gelegenheit zur Stellungnahme, bevor eine Aufsic
 
 Die Bundeskanzlerin oder der Bundeskanzler vertritt die Geschäfte der Bundeskanzlei in den Räten und in den Kommissionen.
 
-# 8. Titel: Verkehr zwischen der Bundesversammlung und den eidgenössischen Gerichten sowie der Aufsichtsbehörde über die Bundesanwaltschaft[^161]
+# 8. Titel: Verkehr zwischen der Bundesversammlung und den eidgenössischen Gerichten sowie der Aufsichtsbehörde über die Bundesanwaltschaft[^160]
 
 ###### Art. 162
 
@@ -1847,7 +1839,7 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 <sup>4</sup> Die Kommissionen geben den eidgenössischen Gerichten Gelegenheit zur Stellungnahme, wenn von ihnen vorberatene Erlassentwürfe die Zuständigkeiten, die Organisation oder die Verwaltung der eidgenössischen Gerichte betreffen.
 
-<sup>5</sup> Die Absätze 1–4 gelten für die Aufsichtsbehörde über die Bundesanwaltschaft sinngemäss.[^162]
+<sup>5</sup> Die Absätze 1–4 gelten für die Aufsichtsbehörde über die Bundesanwaltschaft sinngemäss.[^161]
 
 # 9. Titel: Parlamentarische Untersuchungskommission
 
@@ -1883,7 +1875,7 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 <sup>4</sup> Die durch Untersuchungsbeauftragte befragten Personen haben das Recht, die Aussage sowie die Übergabe von Unterlagen zu verweigern. In diesem Fall werden die Personen von der Untersuchungskommission befragt.
 
-<sup>5</sup> Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgesetzes vom 4. Dezember 1947[^163] über den Bundeszivilprozess sinngemäss Anwendung, soweit dieses Gesetz nichts anderes regelt.
+<sup>5</sup> Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgesetzes vom 4. Dezember 1947[^162] über den Bundeszivilprozess sinngemäss Anwendung, soweit dieses Gesetz nichts anderes regelt.
 
 ###### Art. 167 Stellung des Bundesrates
 
@@ -1913,11 +1905,11 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 <sup>2</sup> Nach der Berichterstattung gelten die allgemeinen Bestimmungen über die Vertraulichkeit der Kommissionssitzungen.
 
-<sup>3</sup> Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des Archivierungsgesetzes vom 26. Juni 1998[^164] entscheiden die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungskommission oder nach deren Ausscheiden aus dem Rat die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
+<sup>3</sup> Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des Archivierungsgesetzes vom 26. Juni 1998[^163] entscheiden die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungskommission oder nach deren Ausscheiden aus dem Rat die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
 
 ###### Art. 170 Falsches Zeugnis, falsches Gutachten
 
-<sup>1</sup> Wer im Verfahren vor der Untersuchungskommission als Zeugin oder Zeuge zur Sache falsch aussagt oder als Sachverständige oder Sachverständiger einen falschen Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches[^165] bestraft.
+<sup>1</sup> Wer im Verfahren vor der Untersuchungskommission als Zeugin oder Zeuge zur Sache falsch aussagt oder als Sachverständige oder Sachverständiger einen falschen Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches[^164] bestraft.
 
 <sup>2</sup> Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von Unterlagen verweigert, wird nach Artikel 292 des Strafgesetzbuches bestraft.
 
@@ -1929,7 +1921,7 @@ Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenössische
 
 <sup>2</sup> Die Einsetzung einer Untersuchungskommission hindert die Durchführung von zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und Gerichtsverfahren in Strafsachen nicht.
 
-<sup>3</sup> Disziplinaruntersuchungen[^166] oder Administrativuntersuchungen des Bundes, die Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen, bis die Untersuchungskommission die Fortsetzung bewilligt.
+<sup>3</sup> Disziplinaruntersuchungen[^165] oder Administrativuntersuchungen des Bundes, die Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen, bis die Untersuchungskommission die Fortsetzung bewilligt.
 
 <sup>4</sup> Ist streitig, ob die Ermächtigung erforderlich ist, so entscheidet darüber die Untersuchungskommission. Ist die Untersuchungskommission aufgelöst, so entscheiden die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
 
@@ -1959,17 +1951,17 @@ Für Beratungsgegenstände, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 
 Die Artikel 163–171 werden auf die parlamentarischen Untersuchungskommissionen angewendet, die nach Inkrafttreten des Gesetzes eingesetzt werden.
 
-### 5.[^167] Übergangsbestimmung zu Art. 40a (Gerichtskommission)
+### 5.[^166] Übergangsbestimmung zu Art. 40a (Gerichtskommission)
 
 <sup>1</sup> Die Gerichtskommission ist zuständig für die erstmalige Bestellung der Abteilungen des Bundesverwaltungsgerichts.
 
 <sup>2</sup> Bei der Bestellung sind die fachlichen Kenntnisse der Richter und Richterinnen sowie die Amtssprachen angemessen zu berücksichtigen.
 
-### 6.[^168] Übergangsbestimmung zu Art. 86 Abs. 4, 97 Abs. 2 und 101 Abs. 2 und 3 <br>(Volksinitiativen)
+### 6.[^167] Übergangsbestimmung zu Art. 86 Abs. 4, 97 Abs. 2 und 101 Abs. 2 und 3 <br>(Volksinitiativen)
 
 Die Änderungen der Artikel 86 Absatz 4, 97 Absatz 2 und 101 Absätze 2 und 3 gelten für Volksinitiativen, zu welchen der Bundesrat zum Zeitpunkt des Inkrafttretens der Änderung vom 3. Oktober 2008 dieses Gesetzes der Bundesversammlung noch keinen Entwurf eines Bundesbeschlusses über die Volksinitiative unterbreitet hat.
 
-### 7.[^169] Übergangsbestimmung zu Art. 105 Abs. 1<sup>bis</sup> gemäss Änderung vom <br>25. September 2009 (Verlängerung der Behandlungsfrist für eine Volksinitiative)
+### 7.[^168] Übergangsbestimmung zu Art. 105 Abs. 1<sup>bis</sup> gemäss Änderung vom <br>25. September 2009 (Verlängerung der Behandlungsfrist für eine Volksinitiative)
 
 Für eidgenössische Volksinitiativen, die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2009 dieses Gesetzes hängig sind, gilt das neue Recht.
 
@@ -1979,19 +1971,19 @@ Für eidgenössische Volksinitiativen, die im Zeitpunkt des Inkrafttretens der �
 
 <sup>2</sup> Die Koordinationskonferenz bestimmt das Inkrafttreten.
 
-<sup>3</sup> Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in Kraft.[^170] Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom 17. Dezember 1976[^171] über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
+<sup>3</sup> Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in Kraft.[^169] Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom 17. Dezember 1976[^170] über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
 
-Datum des Inkrafttretens: 1. Dezember 2003[^172]
+Datum des Inkrafttretens: 1. Dezember 2003[^171]
 
-# Übergangsbestimmung der Änderung vom 5. Oktober 2007[^173]
+# Übergangsbestimmung der Änderung vom 5. Oktober 2007[^172]
 
 Artikel 122 gilt in der neuen Fassung vom 5. Oktober 2007 für Motionen, welche zum Zeitpunkt des Inkrafttretens dieser Änderung noch nicht von beiden Räten angenommen worden sind.
 
-# Übergangsbestimmung zur Änderung vom 17. Juni 2011[^174]
+# Übergangsbestimmung zur Änderung vom 17. Juni 2011[^173]
 
 Für die Behandlung von Gesuchen um die Aufhebung der Immunität und von ähnlichen Gesuchen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 17. Juni 2011 dieses Gesetzes hängig sind, gilt das bisherige Recht.
 
-# Übergangsbestimmung zu den Artikeln 109 Absätze 2 und 3<sup>bis</sup> und 116 Absatz 3<sup>bis</sup> gemäss der Änderung vom 21. Juni 2013[^175]
+# Übergangsbestimmung zu den Artikeln 109 Absätze 2 und 3<sup>bis</sup> und 116 Absatz 3<sup>bis</sup> gemäss der Änderung vom 21. Juni 2013[^174]
 
 Für parlamentarische Initiativen und Standesinitiativen, die zum Zeitpunkt des Inkrafttretens dieser Änderung bereits einer Kommission zur Vorberatung zugewiesen worden sind, gilt das bisherige Recht.
 
@@ -2005,15 +1997,15 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Garantiegesetz vom 26. März 1934[^176]
-- 2. Dekret der Bundesversammlung vom 15. November 1848[^177] betreffend den von den obersten Bundesbehörden zu leistenden Amtseid
-- 3. Geschäftsverkehrsgesetz vom 23. März 1962[^178]. Artikel 8<sup>septies</sup> bleibt in Kraft, bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174 Abs. 3).
+- 1. Garantiegesetz vom 26. März 1934[^175]
+- 2. Dekret der Bundesversammlung vom 15. November 1848[^176] betreffend den von den obersten Bundesbehörden zu leistenden Amtseid
+- 3. Geschäftsverkehrsgesetz vom 23. März 1962[^177]. Artikel 8<sup>septies</sup> bleibt in Kraft, bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174 Abs. 3).
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^179]
+…[^178]
 
 [^1]: SR 101
 [^2]: BBl 2001 3467
@@ -2023,7 +2015,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^6]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
 [^7]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
 [^8]: SR 171.21
-[^9]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session) (AS 2020 5375; BBl 2020 9271 9283). Fassung gemäss Ziff. III 1 des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515).
+[^9]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session) (AS 2020 5375; BBl 2020 9271 9283). Fassung gemäss Ziff. III 1 des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515), verlängert bis zum 30. Juni 2024 durch Anhang Ziff. 1 des BG vom 16. Dez. 2022 (AS 2022 817; BBl 2022 1549).
 [^10]: Eingefügt durch Ziff. I des BG vom 10. Dez. 2020 (Covid-19: Teilnahme an Abstimmungen im Nationalrat; Unterbruch oder Verschiebung der Session), in Kraft vom 11. Dez. 2020 bis längstens zum 1. Okt. 2021 (AS 2020 5375; BBl 2020 9271 9283).
 [^11]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797 6865).
 [^12]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3461; BBl 2017 6797 6865).
@@ -2081,116 +2073,115 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^64]: SR 171.21
 [^65]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Zeitgemässe Informations- und Dokumentationsangebote des Parlamentes), in Kraft seit 26. Nov. 2018 (AS 2018 3547; BBl 2017 6877 6889).
 [^66]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft vom 2. Okt. 2021 bis zum 31. Dez. 2022 (AS 2021 588; BBl 2021 2181 2183).
-[^67]: SR 818.102
-[^68]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^67]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^68]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
 [^69]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^70]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^71]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^70]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^71]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
 [^72]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^73]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^74]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^75]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^76]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^77]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^78]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^79]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^80]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^81]: Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^82]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^73]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^74]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^75]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^76]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^77]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^78]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^79]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^80]: Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^81]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^82]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
 [^83]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^84]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^85]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^86]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^84]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^85]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^86]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
 [^87]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^88]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^88]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
 [^89]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^90]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^90]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
 [^91]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^92]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^93]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative) (AS 2010 271; BBl 2009 3591 3609). Aufgehoben durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^94]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^95]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^96]: Vierter Satz eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^97]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^98]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^99]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^100]: Die Berichtigung der RedK der BVers vom 17. Febr. 2016, veröffentlicht am 1. März 2016, betrifft nur den italienischen Text (AS 2016 657).
-[^101]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^102]: SR 172.061
-[^103]: Fassung gemäss Art. 12 Ziff. 1 des Vernehmlassungsgesetzes vom 18. März 2005, in Kraft seit 1. Sept. 2005 (AS 2005 4099; BBl 2004 533).
+[^92]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative) (AS 2010 271; BBl 2009 3591 3609). Aufgehoben durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^93]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^94]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^95]: Vierter Satz eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^96]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^97]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^98]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^99]: Die Berichtigung der RedK der BVers vom 17. Febr. 2016, veröffentlicht am 1. März 2016, betrifft nur den italienischen Text (AS 2016 657).
+[^100]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^101]: SR 172.061
+[^102]: Fassung gemäss Art. 12 Ziff. 1 des Vernehmlassungsgesetzes vom 18. März 2005, in Kraft seit 1. Sept. 2005 (AS 2005 4099; BBl 2004 533).
+[^103]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
 [^104]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^105]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^106]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^107]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^108]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^109]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
-[^110]: Die Berichtigung der RedK der BVers vom 15. Febr. 2018, veröffentlicht am 27. Febr. 2018, betrifft nur den französischen Text (AS 2018 935).
-[^111]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^112]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^113]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^114]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^115]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^116]: Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Differenzbereinigungsverfahren bei Motionen), in Kraft seit 1. Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
-[^117]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Differenzbereinigungsverfahren bei Motionen), in Kraft seit 1. Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
-[^118]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 (Verbindliche Wirkung der Motion), in Kraft seit 26. Mai 2008 (AS 2008 2113; BBl 2007 1457 2149). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^119]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^120]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^105]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^106]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^107]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^108]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3687; BBl 2011 6793 6829).
+[^109]: Die Berichtigung der RedK der BVers vom 15. Febr. 2018, veröffentlicht am 27. Febr. 2018, betrifft nur den französischen Text (AS 2018 935).
+[^110]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^111]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^112]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^113]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^114]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^115]: Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Differenzbereinigungsverfahren bei Motionen), in Kraft seit 1. Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
+[^116]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Differenzbereinigungsverfahren bei Motionen), in Kraft seit 1. Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
+[^117]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 (Verbindliche Wirkung der Motion), in Kraft seit 26. Mai 2008 (AS 2008 2113; BBl 2007 1457 2149). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^118]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^119]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^120]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
 [^121]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
 [^122]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^123]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^124]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^125]: Eingefügt durch Ziff. II des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^123]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^124]: Eingefügt durch Ziff. II des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+[^125]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
 [^126]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^127]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^128]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^127]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^128]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
 [^129]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
 [^130]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^131]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^132]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^133]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^131]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^132]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^133]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
 [^134]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^135]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^136]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^137]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
-[^138]: Fassung gemäss Art. 65 Ziff. 1 des Finanzhaushaltsgesetzes vom 7. Okt. 2005, in Kraft seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
+[^135]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^136]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3461; BBl 2017 6797 6865).
+[^137]: Fassung gemäss Art. 65 Ziff. 1 des Finanzhaushaltsgesetzes vom 7. Okt. 2005, in Kraft seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
+[^138]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^139]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^140]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^141]: Eingefügt durch Art. 65 Ziff. 1 des Finanzhaushaltsgesetzes vom 7. Okt. 2005, in Kraft seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
-[^142]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^143]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^144]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Geschäftsbericht des Bundesrates), in Kraft seit 1. März 2009 (AS 2009 697; BBl 2008 1095 1105).
+[^140]: Eingefügt durch Art. 65 Ziff. 1 des Finanzhaushaltsgesetzes vom 7. Okt. 2005, in Kraft seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
+[^141]: Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014 (Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^142]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
+[^143]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Geschäftsbericht des Bundesrates), in Kraft seit 1. März 2009 (AS 2009 697; BBl 2008 1095 1105).
+[^144]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
 [^145]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^146]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit 1. Dez. 2007 (AS 2007 5231; BBl 2006 1837 1857).
-[^147]: SR 172.010
-[^148]: Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Mitwirkung der Bundesversammlung bei der Steuerung der verselbstständigten Einheiten, in Kraft seit 1. Jan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
-[^149]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^150]: Fassung gemäss Anhang Ziff. III 1 des Auslandschweizergesetzes vom 26. Sept. 2014, in Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
-[^151]: Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 2004 über die vorläufige Anwendung von völkerrechtlichen Verträgen (AS 2005 1245; BBl 2004 761 1017). Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^152]: Eingefügt Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
-[^153]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^154]: SR 273
-[^155]: SR 312.0
+[^146]: SR 172.010
+[^147]: Eingefügt durch Ziff. I 1 des BG vom 17. Dez. 2010 über die Mitwirkung der Bundesversammlung bei der Steuerung der verselbstständigten Einheiten, in Kraft seit 1. Jan. 2012 (AS 2011 5859; BBl 2010 3377 3413).
+[^148]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
+[^149]: Fassung gemäss Anhang Ziff. III 1 des Auslandschweizergesetzes vom 26. Sept. 2014, in Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+[^150]: Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 2004 über die vorläufige Anwendung von völkerrechtlichen Verträgen (AS 2005 1245; BBl 2004 761 1017). Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^151]: Eingefügt Ziff. I 1 des BG vom 21. Juni 2019 über die Zuständigkeiten für den Abschluss, die Änderung und die Kündigung völkerrechtlicher Verträge, in Kraft seit 2. Dez. 2019 (AS 2019 3119; BBl 2018 3471 5315).
+[^152]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
+[^153]: SR 273
+[^154]: SR 312.0
+[^155]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
 [^156]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^157]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817 1839).
-[^158]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005 (AS 2005 4793; BBl 2004 14691477).
+[^157]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005 (AS 2005 4793; BBl 2004 14691477).
+[^158]: SR 273
 [^159]: SR 273
-[^160]: SR 273
-[^161]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^162]: Eingefügt durch Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^163]: SR 273
-[^164]: SR 152.1
-[^165]: SR 311.0
-[^166]: Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005 (AS 2005 4793; BBl 2004 1469 1477).
-[^167]: Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des Bundesverwaltungsgerichts, in Kraft vom 1. Okt. 2005 bis zum 31. Dez. 2006 (AS 2005 4603; BBl 2004 4787).
-[^168]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-[^169]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
-[^170]: 1. Tag der Wintersession 2007 (3. Dez. 2007)
-[^171]: SR 161.1
-[^172]: Verfügt durch die Koordinationskonferenz der BVers vom 16. Sept. 2002
-[^173]: AS 2008 2113; BBl 2007 1457 2149
-[^174]: AS 2011 4627; BBl 2010 7345 7385
-[^175]: AS 2013 3687; BBl 2011 6793 6829
-[^176]: [BS 1 152; AS 1962 773 Art. 60 Abs. 2; 1977 2249 Ziff. I 121; 1987 226; 2000 273 Anhang Ziff. I 414; 2003 2133 Anhang Ziff. 3]
-[^177]: [BS 1 461]
-[^178]: [AS 1962 811; 1984 768; 1985 452; 1987 600 Art. 16 Ziff. 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
-[^179]: Die Änderungen können unter AS 2003 3543 konsultiert werden.
+[^160]: Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^161]: Eingefügt durch Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^162]: SR 273
+[^163]: SR 152.1
+[^164]: SR 311.0
+[^165]: Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005 (AS 2005 4793; BBl 2004 1469 1477).
+[^166]: Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des Bundesverwaltungsgerichts, in Kraft vom 1. Okt. 2005 bis zum 31. Dez. 2006 (AS 2005 4603; BBl 2004 4787).
+[^167]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
+[^168]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^169]: 1. Tag der Wintersession 2007 (3. Dez. 2007)
+[^170]: SR 161.1
+[^171]: Verfügt durch die Koordinationskonferenz der BVers vom 16. Sept. 2002
+[^172]: AS 2008 2113; BBl 2007 1457 2149
+[^173]: AS 2011 4627; BBl 2010 7345 7385
+[^174]: AS 2013 3687; BBl 2011 6793 6829
+[^175]: [BS 1 152; AS 1962 773 Art. 60 Abs. 2; 1977 2249 Ziff. I 121; 1987 226; 2000 273 Anhang Ziff. I 414; 2003 2133 Anhang Ziff. 3]
+[^176]: [BS 1 461]
+[^177]: [AS 1962 811; 1984 768; 1985 452; 1987 600 Art. 16 Ziff. 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
+[^178]: Die Änderungen können unter AS 2003 3543 konsultiert werden.
