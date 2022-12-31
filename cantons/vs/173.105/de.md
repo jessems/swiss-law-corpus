@@ -3,263 +3,139 @@ jurisdiction: "VS"
 number: "173.105"
 title: "Reglement betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/96311/de"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.105/versions/3075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18996"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.105
 
-Reglement
-betreffend den Beitrag der Gemeinden für die
-Einrichtungs- und Betriebskosten der
-Gerichte und der Ämter der
-Staatsanwaltschaft
-vom 21.12.2011 (Stand 01.01.2012)
+Reglement<br>betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft \*
+
+(ReBG)
+
+vom 21.12.2011 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen den Artikel 27 Absatz 5 der Kantonsverfassung;
-eingesehen den Artikel 40 des Gesetzes über die Rechtspflege vom 11. Februar 2009;
-eingesehen den Artikel 88 des Gesetzes über die Organisation der Räte
-und die Beziehungen zwischen den Gewalten vom 28. März 1996;
-auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
+
+eingesehen den Artikel 40 des Gesetzes über die Rechtspflege vom 11. Februar 2009 (RPflG);
+
+eingesehen den Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
+
+auf Antrag des für die Sicherheit zuständigen Departements, \*
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Das vorliegende Reglement regelt die Aufteilung der Einrichtungs- und
-Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft zwischen Staat und Gemeinden.
-1
+<sup>1</sup> Das vorliegende Reglement regelt die Aufteilung der Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft zwischen Staat und Gemeinden.
 
-2
+<sup>2</sup> Es gilt nicht für die Einrichtungs- und Betriebskosten:
 
-Es gilt nicht für die Einrichtungs- und Betriebskosten:
+- a) der Schlichtungskommission für Mietverhältnisse, des Arbeitsgerichtes und der Schlichtungskommission für Streitfälle im Zusammenhang mit dem Bundesgesetz über die Gleichstellung, welche zu Lasten des Kantons gehen;
+- b) \* des Gemeinderichters und des Polizeigerichtes, welche zu Lasten der Gemeinde gehen.
 
-a)
+###### Art. 2 Notwendige Lokale - Einrichtungskosten
 
-b)
+<sup>1</sup> Die Gemeinde am Sitz der Bezirksgerichte und der regionalen Ämter der Staatsanwaltschaft (Sitzgemeinde) stellt den Gerichtsbehörden und der Staatsanwaltschaft die für eine rationelle und wirksame Rechtspflege notwendigen Lokale zur Verfügung.
 
-der Schlichtungskommission für Mietverhältnisse, des Arbeitsgerichtes und der Schlichtungskommission für Streitfälle im Zusammenhang
-mit dem Bundesgesetz über die Gleichstellung, welche zu Lasten des
-Kantons gehen;
-des Gemeinderichters, des Polizeigerichtes und der Kindes- und Erwachsenenschutzbehörde, welche zu Lasten der Gemeinde gehen.
+<sup>2</sup> Unter Vorbehalt des Artikels 5 Absätze 2 und 3 gehen die sich aus der Bereitstellung der notwendigen Lokale ergebenden Einrichtungskosten (Investitions- oder Mietkosten) zu Lasten:
 
-* Änderungstabellen am Schluss des Erlasses
+- a) der Sitzgemeinde;
+- b) des Hauptortes der Bezirke Hérens und Conthey, für das Gericht Hérens und Conthey, entsprechend der Wohnbevölkerung.
 
-1
+<sup>3</sup> Der Kanton stattet das Kantonsgericht, das zentrale Amt der Staatsanwaltschaft und die zentralisierten Gerichte der ersten Instanz mit den für eine rationelle und wirksame Rechtspflege notwendigen Lokalen aus und übernimmt die daraus entstehenden Einrichtungskosten.
 
-173.105
-Art. 2
+###### Art. 3 Betriebskosten - Aufteilung
 
-Notwendige Lokale - Einrichtungskosten
+<sup>1</sup> Zu Lasten des Kantons gehen die mit der Tätigkeit der Gerichtsbehörden und der Staatsanwaltschaft zusammenhängenden Betriebskosten, insbesondere:
 
-Die Gemeinde am Sitz der Bezirksgerichte und der regionalen Ämter der
-Staatsanwaltschaft (Sitzgemeinde) stellt den Gerichtsbehörden und der
-Staatsanwaltschaft die für eine rationelle und wirksame Rechtspflege notwendigen Lokale zur Verfügung.
-1
+- a) Telefon und Portogebühr;
+- b) Einrichtung, Ausstattung und Informatiksicherheit;
+- c) Mobiliar;
+- d) Büromaterial;
+- e) Unterhalt des Mobiliars, der Maschinen und der Ausstattung;
+- f) juristische Dokumentation.
 
-Unter Vorbehalt des Artikels 5 Absätze 2 und 3 gehen die sich aus der Bereitstellung der notwendigen Lokale ergebenden Einrichtungskosten (Investitions- oder Mietkosten) zu Lasten:
-2
+<sup>2</sup> Sofern es in den Artikel 5 und 6 vorgesehen ist, fallen die anderen mit der Benützung der Lokale zusammenhängenden Betriebskosten zu Lasten der Gemeinden, insbesondere:
 
-a)
-b)
+- a) Hauswart und übliche Unterhaltsarbeiten des Gebäudes;
+- b) Wasser und Strom;
+- c) Versicherung;
+- d) Steuern und Abgaben.
 
-der Sitzgemeinde;
-des Hauptortes der Bezirke Hérens und Conthey, für das Gericht
-Hérens und Conthey, entsprechend der Wohnbevölkerung.
+###### Art. 4 Verwaltungshilfe
 
-Der Kanton stattet das Kantonsgericht, das zentrale Amt der Staatsanwaltschaft und die zentralisierten Gerichte der ersten Instanz mit den für
-eine rationelle und wirksame Rechtspflege notwendigen Lokalen aus und
-übernimmt die daraus entstehenden Einrichtungskosten.
-3
+<sup>1</sup> Die richterliche Gewalt, die Staatsanwaltschaft und die Sitzgemeinden bezeichnen einen Verantwortlichen für die Lokale; diese vereinbaren eine gegenseitige Verwaltungshilfe.
 
-Art. 3
+<sup>2</sup> Im Bedarfsfall werden die notwendigen Lokale und der Mietwert durch die für die Gebäude zuständige Dienststelle der kantonalen Verwaltung beschlossen.
 
-Betriebskosten - Aufteilung
+# 2 Beitragszahlende Gemeinden
 
-Zu Lasten des Kantons gehen die mit der Tätigkeit der Gerichtsbehörden
-und der Staatsanwaltschaft zusammenhängenden Betriebskosten, insbesondere:
-1
+###### Art. 5 Bezirksgerichte - Regionale Ämter der Staatsanwaltschaft
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>1</sup> Die zu Lasten der Gemeinden (Art. 3 Abs. 2) fallenden Betriebskosten werden bezahlt von:
 
-Telefon und Portogebühr;
-Einrichtung, Ausstattung und Informatiksicherheit;
-Mobiliar;
-Büromaterial;
-Unterhalt des Mobiliars, der Maschinen und der Ausstattung;
-juristische Dokumentation.
+- a) der Gemeinde am Sitz des Bezirksgerichtes oder des regionalen Amtes der Staatsanwaltschaft;
+- b) vom Hauptort der Bezirke Hérens und Conthey, für das Gericht Hérens und Conthey, entsprechend der Wohnbevölkerung.
 
-Sofern es in den Artikel 5 und 6 vorgesehen ist, fallen die anderen mit der
-Benützung der Lokale zusammenhängenden Betriebskosten zu Lasten der
-Gemeinden, insbesondere:
-2
+<sup>2</sup> Die Schuldnergemeinde der Einrichtungs- (Art. 2 Abs. 2) und Betriebskosten (Art. 5 Abs. 1) kann die anderen Gemeinden des Bezirkes oder des Kreises zur Beitragszahlung hinzuziehen.
 
-a)
-b)
-c)
-d)
+<sup>3</sup> Bei fehlender Einigung unter den betroffenen Gemeinden verlangt die Schuldnergemeinde von dem für die Justiz zuständigen Departement einen Entscheid über die Aufteilung der Kosten. Der von jeder Gemeinde geschuldete Betrag wird wie folgt aufgeteilt:
 
-2
+- a) 30 Prozent zu Lasten der Sitzgemeinde;
+- b) 70 Prozent aufgeteilt auf alle Gemeinden entsprechend der Wohnbevölkerung.
 
-Hauswart und übliche Unterhaltsarbeiten des Gebäudes;
-Wasser und Strom;
-Versicherung;
-Steuern und Abgaben.
+###### Art. 6 Kantonsgericht - Zentrale Staatsanwaltschaft - Zentralisierte erstinstanzliche Gerichte
 
-173.105
-Art. 4
+<sup>1</sup> Die Betriebskosten des Kantonsgerichtes, der zentralen Staatsanwaltschaft und der zentralisierten erstinstanzlichen Gerichte im Sinne des Artikels 3 Absatz 2 gehen zu Lasten der Sitzgemeinde.
 
-Verwaltungshilfe
+# 3 Schlussbestimmungen
 
-Die richterliche Gewalt, die Staatsanwaltschaft und die Sitzgemeinden bezeichnen einen Verantwortlichen für die Lokale; diese vereinbaren eine gegenseitige Verwaltungshilfe.
-1
+###### Art. 7 Notwendige Lokale - Ersatzvornahme
 
-Im Bedarfsfall werden die notwendigen Lokale und der Mietwert durch die
-für die Gebäude zuständige Dienststelle der kantonalen Verwaltung beschlossen.
-2
+<sup>1</sup> Sofern der Staat anstelle der Sitzgemeinde, auf Anfrage dieser Gemeinde oder von Amtes wegen die notwendigen Lokale den Gerichtsbehörden und der Staatsanwaltschaft (Art. 2 Abs. 1) zur Verfügung stellt, werden die mit der Benützung dieser Lokale verbundenen Einrichtungs- und Betriebskosten (Art. 3 Abs. 2) durch einen Staatsratsentscheid beschlossen und in Rechnung gestellt:
 
-2 Beitragszahlende Gemeinden
-Art. 5
+- a) der Sitzgemeinde;
+- b) dem Hauptort der Bezirke Hérens und Conthey, für das Gericht Hérens und Conthey, entsprechend der Wohnbevölkerung.
 
-Bezirksgerichte - Regionale Ämter der Staatsanwaltschaft
+<sup>2</sup> Im Weiteren findet der Artikel 5 Absätze 2 und 3 Anwendung.
 
-Die zu Lasten der Gemeinden (Art. 3 Abs. 2) fallenden Betriebskosten
-werden bezahlt von:
-1
+###### Art. 8 Vereinbarung
 
-a)
-b)
+<sup>1</sup> Der im vorliegenden Reglement vorgesehene Beitrag der Sitzgemeinde kann durch eine Vereinbarung zwischen dem Staatsrat und dem Gemeinderat pauschal festgelegt werden.
 
-der Gemeinde am Sitz des Bezirksgerichtes oder des regionalen
-Amtes der Staatsanwaltschaft;
-vom Hauptort der Bezirke Hérens und Conthey, für das Gericht
-Hérens und Conthey, entsprechend der Wohnbevölkerung.
+###### Art. 9 Verfahren
 
-Die Schuldnergemeinde der Einrichtungs- (Art. 2 Abs. 2) und Betriebskosten (Art. 5 Abs. 1) kann die anderen Gemeinden des Bezirkes oder des
-Kreises zur Beitragszahlung hinzuziehen.
-2
+<sup>1</sup> Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege findet auf die mit dem Vollzug des vorliegenden Gesetzes getroffenen Entscheide Anwendung.
 
-Bei fehlender Einigung unter den betroffenen Gemeinden verlangt die
-Schuldnergemeinde von dem für die Justiz zuständigen Departement einen
-Entscheid über die Aufteilung der Kosten. Der von jeder Gemeinde geschuldete Betrag wird wie folgt aufgeteilt:
-3
+###### Art. 10 Aufhebung - Inkrafttreten
 
-a)
-b)
+<sup>1</sup> Das vorliegende Reglement hebt alle widersprechenden Bestimmungen auf, insbesondere den Beschluss betreffend Aufteilung der Kosten von Beschaffung und Ausstattung der Lokale und des notwendigen Büromaterials für Gerichtsbehörden und Staatsanwälte zwischen Staat und Gemeinden vom 30. Oktober 1963.
 
-30 Prozent zu Lasten der Sitzgemeinde;
-70 Prozent aufgeteilt auf alle Gemeinden entsprechend der Wohnbevölkerung.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2012 in Kraft.
 
-Art. 6
+CSW BO/Abl. 52/2011
 
-Kantonsgericht - Zentrale Staatsanwaltschaft - Zentralisierte
-erstinstanzliche Gerichte
+# Änderungstabelle - Nach Beschluss
 
-Die Betriebskosten des Kantonsgerichtes, der zentralen Staatsanwaltschaft und der zentralisierten erstinstanzlichen Gerichte im Sinne des Artikels 3 Absatz 2 gehen zu Lasten der Sitzgemeinde.
-1
-
-3
-
-173.105
-3 Schlussbestimmungen
-Art. 7
-
-Notwendige Lokale - Ersatzvornahme
-
-Sofern der Staat anstelle der Sitzgemeinde, auf Anfrage dieser Gemeinde
-oder von Amtes wegen die notwendigen Lokale den Gerichtsbehörden und
-der Staatsanwaltschaft (Art. 2 Abs. 1) zur Verfügung stellt, werden die mit
-der Benützung dieser Lokale verbundenen Einrichtungs- und Betriebskosten (Art. 3 Abs. 2) durch einen Staatsratsentscheid beschlossen und in
-Rechnung gestellt:
-1
-
-a)
-b)
-2
-
-der Sitzgemeinde;
-dem Hauptort der Bezirke Hérens und Conthey, für das Gericht
-Hérens und Conthey, entsprechend der Wohnbevölkerung.
-
-Im Weiteren findet der Artikel 5 Absätze 2 und 3 Anwendung.
-
-Art. 8
-
-Vereinbarung
-
-Der im vorliegenden Reglement vorgesehene Beitrag der Sitzgemeinde
-kann durch eine Vereinbarung zwischen dem Staatsrat und dem Gemeinderat pauschal festgelegt werden.
-1
-
-Art. 9
-
-Verfahren
-
-Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege findet auf die mit dem Vollzug des vorliegenden Gesetzes getroffenen Entscheide Anwendung.
-1
-
-Art. 10
-
-Aufhebung - Inkrafttreten
-
-Das vorliegende Reglement hebt alle widersprechenden Bestimmungen
-auf, insbesondere den Beschluss betreffend Aufteilung der Kosten von Beschaffung und Ausstattung der Lokale und des notwendigen Büromaterials
-für Gerichtsbehörden und Staatsanwälte zwischen Staat und Gemeinden
-vom 30. Oktober 1963.
-1
-
-2
-
-4
-
-Es wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2012 in Kraft.
-
-173.105
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-21.12.2011
-
-Inkrafttreten
-01.01.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 52/2011
-
-5
-
-173.105
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-6
-
-Beschluss
-21.12.2011
-
-Inkrafttreten
-01.01.2012
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 52/2011
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 21.12.2011 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 52/2011 |
+| 28.09.2022 | 01.01.2023 | Erlasstitel | geändert | RO/AGS 2022-073 |
+| 28.09.2022 | 01.01.2023 | Ingress | geändert | RO/AGS 2022-073 |
+| 28.09.2022 | 01.01.2023 | Art. 1 Abs. 2, b) | geändert | RO/AGS 2022-073 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 21.12.2011 | 01.01.2012 | Erstfassung | BO/Abl. 52/2011 |
+| Erlasstitel | 28.09.2022 | 01.01.2023 | geändert | RO/AGS 2022-073 |
+| Ingress | 28.09.2022 | 01.01.2023 | geändert | RO/AGS 2022-073 |
+| Art. 1 Abs. 2, b) | 28.09.2022 | 01.01.2023 | geändert | RO/AGS 2022-073 |

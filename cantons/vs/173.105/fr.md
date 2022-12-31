@@ -3,270 +3,139 @@ jurisdiction: "VS"
 number: "173.105"
 title: "Reglement betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/96311/fr"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.105/versions/3075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18996"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.105
 
-Règlement
-fixant la contribution des communes aux frais
-d'installation et de fonctionnement des
-tribunaux et des offices du ministère public
-du 21.12.2011 (état 01.01.2012)
+Règlement<br>fixant la contribution des communes aux frais d'installation et de fonctionnement des tribunaux et des offices du ministère public \*
+
+(ReCC)
+
+du 21.12.2011 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 27 alinéa 5 de la Constitution cantonale;
-vu l'article 40 de la loi sur l'organisation de la Justice du 11 février 2009;
-vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre
-les pouvoirs du 28 mars 1996;
-sur la proposition du Département de la sécurité, des affaires sociales et de
-l'intégration,
+
+vu l'article 40 de la loi sur l'organisation de la Justice du 11 février 2009 (LOJ);
+
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
+
+sur proposition du département en charge de la sécurité, \*
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-Objet
+###### Art. 1 Objet
 
-Le présent règlement fixe la répartition entre l'Etat et les communes des
-frais d'installation et de fonctionnement des tribunaux et des offices du ministère public.
-1
+<sup>1</sup> Le présent règlement fixe la répartition entre l'Etat et les communes des frais d'installation et de fonctionnement des tribunaux et des offices du ministère public.
 
-2
+<sup>2</sup> Il ne s'applique pas aux frais d'installation et de fonctionnement:
 
-Il ne s'applique pas aux frais d'installation et de fonctionnement:
+- a) de la commission de conciliation en matière de baux, du tribunal du travail et de la commission de conciliation pour les litiges relevant de la loi fédérale sur l'égalité, qui sont à la charge du canton;
+- b) \* du juge de commune et du tribunal de police, qui sont à la charge de la commune.
 
-a)
+###### Art. 2 Locaux nécessaires - Frais d'installation
 
-b)
+<sup>1</sup> La commune de siège des tribunaux de district et des offices régionaux du ministère public (commune de siège) met à disposition des autorités judiciaires et du ministère public les locaux nécessaires à une administration rationnelle et efficace de la Justice.
 
-de la commission de conciliation en matière de baux, du tribunal du
-travail et de la commission de conciliation pour les litiges relevant de
-la loi fédérale sur l'égalité, qui sont à la charge du canton;
-du juge de commune, du tribunal de police et de l'autorité de protec tion de l'enfant et de l'adulte, qui sont à la charge de la commune.
+<sup>2</sup> Sous réserve de l'article 5 alinéas 2 et 3, les frais d'installation (frais d'investissement ou de location) résultant de la mise à disposition des locaux nécessaires sont à la charge:
 
-* Tableaux des modifications à la fin du document
+- a) de la commune de siège;
+- b) du chef-lieu des districts d'Hérens et de Conthey, pour le tribunal d'Hérens-Conthey, en fonction de la population résidante.
 
-1
+<sup>3</sup> Le canton dote le Tribunal cantonal, l'office central du ministère public et les tribunaux centralisés de première instance des locaux nécessaires à une administration rationnelle et efficace de la Justice; il supporte les frais d'installation y afférents.
 
-173.105
-Art. 2
+###### Art. 3 Frais de fonctionnement - Répartition
 
-Locaux nécessaires - Frais d'installation
+<sup>1</sup> Sont à la charge du canton les frais de fonctionnement propres à l'activité des autorités judiciaires et du ministère public, notamment:
 
-La commune de siège des tribunaux de district et des offices régionaux
-du ministère public (commune de siège) met à disposition des autorités judiciaires et du ministère public les locaux nécessaires à une administration
-rationnelle et efficace de la Justice.
-1
+- a) téléphone et port;
+- b) installation, équipement et sécurité informatiques;
+- c) ameublement;
+- d) matériel de bureau;
+- e) entretien du mobilier, des machines et des équipements;
+- f) documentation juridique.
 
-Sous réserve de l'article 5 alinéas 2 et 3, les frais d'installation (frais d'investissement ou de location) résultant de la mise à disposition des locaux
-nécessaires sont à la charge:
-2
+<sup>2</sup> Sont à la charge des communes, dans la mesure prévue aux articles 5 et 6, les autres frais de fonctionnement liés à l'utilisation des locaux, notamment:
 
-a)
-b)
+- a) conciergerie et travaux courants d'entretien de l'immeuble;
+- b) eau et énergie;
+- c) assurances;
+- d) impôts et taxes.
 
-de la commune de siège;
-du chef-lieu des districts d'Hérens et de Conthey, pour le tribunal
-d'Hérens-Conthey, en fonction de la population résidante.
+###### Art. 4 Entraide administrative
 
-Le canton dote le Tribunal cantonal, l'office central du ministère public et
-les tribunaux centralisés de première instance des locaux nécessaires à
-une administration rationnelle et efficace de la Justice; il supporte les frais
-d'installation y afférents.
-3
+<sup>1</sup> Le Pouvoir judiciaire, le ministère public et les communes de siège désignent des responsables en matière de locaux; ceux-ci s'accordent une entraide administrative réciproque.
 
-Art. 3
+<sup>2</sup> Au besoin, les locaux nécessaires et la valeur locative sont décidés par le service de l'administration cantonale en charge des bâtiments.
 
-Frais de fonctionnement - Répartition
+# 2 Communes appelées à contribution
 
-Sont à la charge du canton les frais de fonctionnement propres à l'activité
-des autorités judiciaires et du ministère public, notamment:
-1
+###### Art. 5 Tribunaux de district - Offices régionaux du ministère public
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>1</sup> Les frais de fonctionnement à la charge des communes (art. 3 al. 2) sont acquittés par:
 
-téléphone et port;
-installation, équipement et sécurité informatiques;
-ameublement;
-matériel de bureau;
-entretien du mobilier, des machines et des équipements;
-documentation juridique.
+- a) la commune de siège du tribunal de district ou de l'office régional du ministère public;
+- b) le chef-lieu des districts d'Hérens et de Conthey, pour le tribunal d'Hérens-Conthey, en fonction de la population résidante.
 
-Sont à la charge des communes, dans la mesure prévue aux articles 5 et
-6, les autres frais de fonctionnement liés à l'utilisation des locaux, notamment:
-2
+<sup>2</sup> La commune débitrice des frais d'installation (art. 2 al. 2) et de fonctionnement (art. 5 al. 1) peut appeler à contribution les autres communes du district ou de l'arrondissement.
 
-a)
-b)
-c)
-d)
+<sup>3</sup> A défaut d'entente entre les communes intéressées, la commune débitrice requiert du Département dont relève la Justice qu'il statue, par voie de décision, sur la répartition des frais. La part due par chaque commune est répartie comme il suit:
 
-2
+- a) 30 pour cent à la charge de la commune de siège;
+- b) 70 pour cent réparti sur l'ensemble des communes en fonction de la population résidante.
 
-conciergerie et travaux courants d'entretien de l'immeuble;
-eau et énergie;
-assurances;
-impôts et taxes.
+###### Art. 6 Tribunal cantonal - Office central du ministère public - Tribunaux de première instance centralisés
 
-173.105
-Art. 4
+<sup>1</sup> Les frais de fonctionnement au sens de l'article 3 alinéa 2 du Tribunal cantonal, de l'office central du ministère public et des tribunaux de première instance centralisés sont à la charge de la commune de siège.
 
-Entraide administrative
+# 3 Dispositions finales
 
-Le Pouvoir judiciaire, le ministère public et les communes de siège désignent des responsables en matière de locaux; ceux-ci s'accordent une entraide administrative réciproque.
-1
+###### Art. 7 Locaux nécessaires - Exécution par substitution
 
-Au besoin, les locaux nécessaires et la valeur locative sont décidés par le
-service de l'administration cantonale en charge des bâtiments.
-2
+<sup>1</sup> Dans la mesure où l'Etat met à disposition, en lieu et place de la commune de siège, à la demande de celle-ci ou encore d'office, les locaux nécessaires aux autorités judiciaires et au ministère public (art. 2 al. 1), les coûts d'installation et les coûts de fonctionnement liés à l'utilisation des locaux (art. 3 al. 2) sont arrêtés par décision du Conseil d'Etat et facturés:
 
-2 Communes appelées à contribution
-Art. 5
+- a) à la commune de siège;
+- b) au chef-lieu des districts d'Hérens et de Conthey, pour le tribunal d'Hérens-Conthey, en fonction de la population résidante.
 
-Tribunaux de district - Offices régionaux du ministère public
+<sup>2</sup> L'article 5 alinéas 2 et 3 s'applique pour le surplus.
 
-Les frais de fonctionnement à la charge des communes (art. 3 al. 2) sont
-acquittés par:
-1
+###### Art. 8 Convention
 
-a)
-b)
+<sup>1</sup> La contribution de la commune de siège, prévue par le présent règlement, peut être arrêtée forfaitairement par convention entre le Conseil d'Etat et le conseil municipal.
 
-la commune de siège du tribunal de district ou de l'office régional du
-ministère public;
-le chef-lieu des districts d'Hérens et de Conthey, pour le tribunal d'Hérens-Conthey, en fonction de la population résidante.
+###### Art. 9 Procédure
 
-La commune débitrice des frais d'installation (art. 2 al. 2) et de fonctionnement (art. 5 al. 1) peut appeler à contribution les autres communes du district ou de l'arrondissement.
-2
+<sup>1</sup> La loi sur la procédure et la juridiction administratives s'applique aux décisions prises en exécution du présent règlement.
 
-A défaut d'entente entre les communes intéressées, la commune débitrice
-requiert du Département dont relève la Justice qu'il statue, par voie de décision, sur la répartition des frais. La part due par chaque commune est répartie comme il suit:
-3
+###### Art. 10 Abrogation - Entrée en vigueur
 
-a)
-b)
+<sup>1</sup> Le présent règlement abroge toutes les dispositions contraires, en particulier l'arrêté fixant la répartition entre l'Etat et les communes des frais relatifs à la fourniture et à l'aménagement des locaux, ainsi que du matériel de bureau nécessaire aux autorités judiciaires et aux représentants du ministère public du 30 octobre 1963.
 
-30 pour cent à la charge de la commune de siège;
-70 pour cent réparti sur l'ensemble des communes en fonction de la
-population résidante.
+<sup>2</sup> Il sera publié au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> janvier 2012.
 
-Art. 6
+RCV BO/Abl. 52/2011
 
-Tribunal cantonal - Office central du ministère public - Tribunaux de première instance centralisés
+# Tableau des modifications par date de décision
 
-Les frais de fonctionnement au sens de l'article 3 alinéa 2 du Tribunal cantonal, de l'office central du ministère public et des tribunaux de première
-instance centralisés sont à la charge de la commune de siège.
-1
-
-3
-
-173.105
-3 Dispositions finales
-Art. 7
-
-Locaux nécessaires - Exécution par substitution
-
-Dans la mesure où l'Etat met à disposition, en lieu et place de la commune de siège, à la demande de celle-ci ou encore d'office, les locaux nécessaires aux autorités judiciaires et au ministère public (art. 2 al. 1), les
-coûts d'installation et les coûts de fonctionnement liés à l'utilisation des locaux (art. 3 al. 2) sont arrêtés par décision du Conseil d'Etat et facturés:
-1
-
-a)
-b)
-2
-
-à la commune de siège;
-au chef-lieu des districts d'Hérens et de Conthey, pour le tribunal
-d'Hérens-Conthey, en fonction de la population résidante.
-
-L'article 5 alinéas 2 et 3 s'applique pour le surplus.
-
-Art. 8
-
-Convention
-
-La contribution de la commune de siège, prévue par le présent règlement,
-peut être arrêtée forfaitairement par convention entre le Conseil d'Etat et le
-conseil municipal.
-1
-
-Art. 9
-
-Procédure
-
-La loi sur la procédure et la juridiction administratives s'applique aux décisions prises en exécution du présent règlement.
-1
-
-Art. 10
-
-Abrogation - Entrée en vigueur
-
-Le présent règlement abroge toutes les dispositions contraires, en particulier l'arrêté fixant la répartition entre l'Etat et les communes des frais relatifs
-à la fourniture et à l'aménagement des locaux, ainsi que du matériel de bureau nécessaire aux autorités judiciaires et aux représentants du ministère
-public du 30 octobre 1963.
-1
-
-2
-
-4
-
-Il sera publié au Bulletin officiel pour entrer en vigueur le 1er janvier 2012.
-
-173.105
-
-Tableau des modifications par date de décision
-Décision
-21.12.2011
-
-Entrée en
-vigueur
-01.01.2012
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 52/2011
-
-5
-
-173.105
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-21.12.2011
-
-6
-
-Entrée en
-vigueur
-01.01.2012
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 52/2011
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 21.12.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 52/2011 |
+| 28.09.2022 | 01.01.2023 | Titre de l'acte législatif | modifié | RO/AGS 2022-073 |
+| 28.09.2022 | 01.01.2023 | Préambule | modifié | RO/AGS 2022-073 |
+| 28.09.2022 | 01.01.2023 | Art. 1 al. 2, b) | modifié | RO/AGS 2022-073 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 21.12.2011 | 01.01.2012 | première version | BO/Abl. 52/2011 |
+| Titre de l'acte législatif | 28.09.2022 | 01.01.2023 | modifié | RO/AGS 2022-073 |
+| Préambule | 28.09.2022 | 01.01.2023 | modifié | RO/AGS 2022-073 |
+| Art. 1 al. 2, b) | 28.09.2022 | 01.01.2023 | modifié | RO/AGS 2022-073 |
