@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506"
 title: "Legge federale del 4 ottobre 1985 sui percorsi pedonali e i sentieri (LPS)"
 short: "LPS"
 lang: "it"
-version: "1996-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506/19960201/it/xml/fedlex-data-admin-ch-eli-cc-1986-2506_2506_2506-19960201-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1986-2506_2506_2506-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,25 +16,29 @@ Legge federale <br>sui percorsi pedonali ed i sentieri
 
 (LPS)
 
-del 4 ottobre 1985 (Stato 1° febbraio 1996)
+del 4 ottobre 1985 (Stato 1° gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 37<sup>quater</sup> della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 26 settembre 1983[^2],
+visti gli articoli 75*a* capoverso 3 e 88 della Costituzione federale[^1],[^2]<br>visto il messaggio del Consiglio federale del 26 settembre 1983[^3],
 
 decreta:
 
 # Sezione 1: Scopo e definizioni
 
-###### Art. 1 Scopo
+###### Art. 1[^4] Oggetto
 
-Scopo della presente legge è la pianificazione, la sistemazione e il mantenimento di reti comunicanti di percorsi pedonali e sentieri.
+La presente legge:
+
+- a. stabilisce i principi che i Cantoni e i Comuni devono rispettare nella pianificazione, sistemazione e manutenzione delle reti di percorsi pedonali e sentieri;
+- b. disciplina il sostegno della Confederazione ai Cantoni e ai Comuni nella pianificazione, sistemazione e manutenzione delle reti di percorsi pedonali e sentieri e nell’informazione del pubblico su queste reti;
+- c. disciplina i compiti della Confederazione in materia di reti di percorsi pedonali e sentieri.
 
 ###### Art. 2 Reti di percorsi pedonali
 
 <sup>1</sup> Le reti di percorsi pedonali sono generalmente situate all’interno delle località.
 
-<sup>2</sup> Queste reti comprendono percorsi pedonali, zone pedonali, vie residenziali e simili, tra loro opportunamente collegati. Marciapiedi e strisce pedonali possono servire da raccordo.
+<sup>2</sup> Queste reti comprendono percorsi pedonali, zone pedonali, zone d’incontro e infrastrutture simili, tra loro opportunamente collegati. Marciapiedi e strisce pedonali possono servire da raccordo.[^5]
 
 <sup>3</sup> I percorsi pedonali allacciano e collegano in particolare i quartieri residenziali, i luoghi di lavoro, le scuole materne e le scuole, le fermate dei trasporti pubblici, gli edifici pubblici, i luoghi di ricreazione e d’acquisto.
 
@@ -102,6 +106,12 @@ Percorsi pedonali e sentieri vengono sostituiti in particolare se:
 
 Confederazione e Cantoni tengono conto anche degli interessi dell’agricoltura, dell’economia forestale, della protezione della natura e del paesaggio, nonché della difesa nazionale.
 
+###### Art. 9a[^6] Messa a disposizione di geodati di base
+
+<sup>1</sup> I Cantoni mettono a disposizione della Confederazione i geodati di base aggiornati relativi alle proprie reti di percorsi pedonali e sentieri.
+
+<sup>2</sup> Il servizio tecnico della Confederazione preposto ai percorsi pedonali e ai sentieri può emanare prescrizioni sui requisiti qualitativi e tecnici dei geodati di base.
+
 # Sezione 3: Compiti speciali della Confederazione
 
 ###### Art. 10 Nell’ambito delle proprie competenze
@@ -120,9 +130,39 @@ Nell’adempimento dei loro compiti, i servizi federali tengono conto delle reti
 
 Per la pianificazione, la sistemazione, la preservazione e la sostituzione di reti di percorsi pedonali e sentieri la Confederazione può assistere i Cantoni fornendo loro consulenza tecnica e documentazione.
 
-###### Art. 12 Aiuto alle organizzazioni private specializzate
+###### Art. 11a[^7] Informazione del pubblico
 
-La Confederazione può sussidiare le attività, giusta l’articolo 8, di organizzazioni private specializzate d’importanza nazionale.
+<sup>1</sup>
+
+La Confederazione informa il pubblico in merito:
+
+- a. all’importanza delle reti di percorsi pedonali e sentieri per il trasporto di persone nonché per il tempo libero e il turismo;
+- b. alle conoscenze di base relative alla pianificazione, alla sistemazione e alla manutenzione di reti di percorsi pedonali e sentieri.
+
+<sup>2</sup> Può sostenere i Cantoni e terzi nell’informare il pubblico in merito alle tematiche di cui al capoverso 1.
+
+<sup>3</sup> Pubblica geodati di base armonizzati sulla qualità e fruibilità delle reti di percorsi pedonali e di sentieri.
+
+<sup>4</sup> L’Ufficio federale di topografia rappresenta le reti di percorsi pedonali e sentieri nei modelli del paesaggio e nelle carte nazionali mediante i geodati di base della misurazione nazionale topografica e cartografica.
+
+###### Art. 12[^8] Collaborazione con organizzazioni private specializzate
+
+<sup>1</sup>
+
+La Confederazione può ricorrere a organizzazioni private specializzate attive nel settore dei percorsi pedonali e dei sentieri a livello nazionale per i seguenti compiti:
+
+- a. consulenza ai Cantoni, ai Comuni e a terzi;
+- b. messa a disposizione di documentazione per i Cantoni, i Comuni e terzi;
+- c. informazione del pubblico.
+
+<sup>2</sup> Essa può concedere aiuti finanziari a organizzazioni private specializzate per le attività di cui al capoverso 1. A tale scopo stipula con loro contratti di diritto pubblico.
+
+<sup>3</sup>
+
+Hanno diritto ad aiuti finanziari le organizzazioni private specializzate che:
+
+- a. operano nel settore dei percorsi pedonali e dei sentieri a livello nazionale; e
+- b. secondo i loro statuti perseguono da almeno tre anni scopi ideali in materia di percorsi pedonali e sentieri; eventuali attività economiche devono servire a raggiungere tali scopi ideali.
 
 # Sezione 4: Organizzazione e protezione giuridica
 
@@ -137,15 +177,15 @@ I Cantoni designano i propri servizi tecnici preposti ai percorsi pedonali ed ai
 Nelle procedure federali e cantonali, indipendentemente da altre disposizioni in materia, sono pure legittimati a ricorrere:
 
 - a. i Comuni, se la decisione interessa il loro territorio;
-- b. le organizzazioni specializzate d’importanza nazionale[^3], riconosciute dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^4].
+- b. le organizzazioni specializzate d’importanza nazionale[^9], riconosciute dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^10].
 
 <sup>2</sup> Contro le decisioni dell’autorità federale hanno facoltà di ricorso anche i Cantoni.
 
-<sup>3</sup> Qualora la procedura comporti un diritto di ricorso ai sensi del capoverso 1, l’autorità comunica la propria decisione ai Comuni e alle organizzazioni specializzate tramite notifica scritta o pubblicazione nel Foglio federale o nell’organo ufficiale del Cantone. I Comuni e le organizzazioni che non hanno interposto ricorso possono intervenire nell’ulteriore fase procedurale soltanto se la decisione è modificata a favore di un’altra parte ed esse ne risultano lese.[^5]
+<sup>3</sup> Qualora la procedura comporti un diritto di ricorso ai sensi del capoverso 1, l’autorità comunica la propria decisione ai Comuni e alle organizzazioni specializzate tramite notifica scritta o pubblicazione nel Foglio federale o nell’organo ufficiale del Cantone. I Comuni e le organizzazioni che non hanno interposto ricorso possono intervenire nell’ulteriore fase procedurale soltanto se la decisione è modificata a favore di un’altra parte ed esse ne risultano lese.[^11]
 
-<sup>4</sup> Se il diritto federale o cantonale prevede l’attuazione di una procedura d’opposizione prima dell’emanazione della decisione, Comuni e organizzazioni sono legittimati al ricorso soltanto se hanno partecipato a questa procedura d’opposizione in qualità di parti. In tal caso la domanda va pubblicata secondo quanto disposto dal capoverso 3.[^6]
+<sup>4</sup> Se il diritto federale o cantonale prevede l’attuazione di una procedura d’opposizione prima dell’emanazione della decisione, Comuni e organizzazioni sono legittimati al ricorso soltanto se hanno partecipato a questa procedura d’opposizione in qualità di parti. In tal caso la domanda va pubblicata secondo quanto disposto dal capoverso 3.[^12]
 
-<sup>5</sup> Il capoverso 3 non è applicabile se sul progetto si decide nell’ambito della procedura prevista dalla legge federale del 20 giugno 1930[^7] sull’espropriazione.[^8]
+<sup>5</sup> Il capoverso 3 non è applicabile se sul progetto si decide nell’ambito della procedura prevista dalla legge federale del 20 giugno 1930[^13] sull’espropriazione.[^14]
 
 # Sezione 5: Disposizioni finali
 
@@ -167,14 +207,20 @@ Nelle procedure federali e cantonali, indipendentemente da altre disposizioni in
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: il 1° gennaio 1987[^9]
+Data dell’entrata in vigore: il 1° gennaio 1987[^15]
 
-[^1]: [RU 1979 678]
-[^2]: FF 1983 IV l
-[^3]: Vedi l’art. 1 dell’O del DATEC del 16 apr. 1993 (RS 704.5).
-[^4]: La designazione dell’unità amministrativa è stata adattata dall’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
-[^5]: Introdotto dal n. II 2 della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897).
-[^6]: Introdotto dal n. II 2 della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897).
-[^7]: RS 711
-[^8]: Introdotto dal n. II 2 della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897).
-[^9]: DCF del 26 nov. 1986 (RU 1986 2510).
+[^1]: RS 101
+[^2]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2022 sulle vie ciclabili, in vigore dal 1° gen. 2023 (RU 2022 790; FF 2021 1260).
+[^3]: FF 1983 IV l
+[^4]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2022 sulle vie ciclabili, in vigore dal 1° gen. 2023 (RU 2022 790; FF 2021 1260).
+[^5]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2022 sulle vie ciclabili, in vigore dal 1° gen. 2023 (RU 2022 790; FF 2021 1260).
+[^6]: Introdotto dall’all. n. 1 della LF del 18 mar. 2022 sulle vie ciclabili, in vigore dal 1° gen. 2023 (RU 2022 790; FF 2021 1260).
+[^7]: Introdotto dall’all. n. 1 della LF del 18 mar. 2022 sulle vie ciclabili, in vigore dal 1° gen. 2023 (RU 2022 790; FF 2021 1260).
+[^8]: Nuovo testo giusta l’all. n. 1 della LF del 18 mar. 2022 sulle vie ciclabili, in vigore dal 1° gen. 2023 (RU 2022 790; FF 2021 1260).
+[^9]: Vedi l’art. 1 dell’O del DATEC del 16 apr. 1993 (RS 704.5).
+[^10]: La designazione dell’unità amministrativa è stata adattata dall’art. 4a dell’O del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+[^11]: Introdotto dal n. II 2 della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897).
+[^12]: Introdotto dal n. II 2 della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897).
+[^13]: RS 711
+[^14]: Introdotto dal n. II 2 della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897).
+[^15]: DCF del 26 nov. 1986.

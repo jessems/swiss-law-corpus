@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506"
 title: "Bundesgesetz vom 4. Oktober 1985 über Fuss- und Wanderwege (FWG)"
 short: "FWG"
 lang: "de"
-version: "1996-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506/19960201/de/xml/fedlex-data-admin-ch-eli-cc-1986-2506_2506_2506-19960201-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2506_2506_2506/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1986-2506_2506_2506-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,25 +16,29 @@ Bundesgesetz <br>über Fuss- und Wanderwege
 
 (FWG)
 
-vom 4. Oktober 1985 (Stand am 1. Februar 1996)
+vom 4. Oktober 1985 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 37<sup>quater</sup> der Bundesverfassung[^1],<br>nach Einsicht in eine Botschaft des Bundesrates vom 26. September 1983[^2],
+gestützt auf die Artikel 75*a* Absatz 3 und 88 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 26. September 1983[^3],
 
 beschliesst:
 
 # 1. Abschnitt: Zweck und Begriffe
 
-###### Art. 1 Zweck
+###### Art. 1[^4] Gegenstand
 
-Dieses Gesetz bezweckt die Planung, die Anlage und die Erhaltung zusammenhängender Fuss- und Wanderwegnetze.
+Dieses Gesetz:
+
+- a. legt die Grundsätze fest, die die Kantone und Gemeinden bei der Planung, Anlage und Erhaltung von Fuss- und Wanderwegnetzen beachten müssen;
+- b. regelt die Unterstützung der Kantone und Gemeinden durch den Bund bei der Planung, Anlage und Erhaltung von Fuss- und Wanderwegnetzen und bei der Information der Öffentlichkeit über diese Netze;
+- c. regelt die Aufgaben des Bundes im Bereich Fuss- und Wanderwegnetze.
 
 ###### Art. 2 Fusswegnetze
 
 <sup>1</sup> Fusswegnetze sind Verkehrsverbindungen für die Fussgänger und liegen in der Regel im Siedlungsgebiet.
 
-<sup>2</sup> Sie umfassen untereinander zweckmässig verbundene Fusswege, Fussgängerzonen, Wohnstrassen und ähnliche Anlagen. Trottoirs und Fussgängerstreifen können als Verbindungsstücke dienen.
+<sup>2</sup> Sie umfassen untereinander zweckmässig verbundene Fusswege, Fussgängerzonen, Begegnungszonen und ähnliche Infrastrukturen. Trottoirs und Fussgängerstreifen können als Verbindungsstücke dienen.[^5]
 
 <sup>3</sup> Fusswegnetze erschliessen und verbinden insbesondere Wohngebiete, Arbeitsplätze, Kindergärten und Schulen, Haltestellen des öffentlichen Verkehrs, öffentliche Einrichtungen, Erholungsanlagen sowie Einkaufsläden.
 
@@ -102,6 +106,12 @@ Fuss- und Wanderwege sind insbesondere zu ersetzen, wenn sie:
 
 Bund und Kantone berücksichtigen auch die Anliegen der Land- und Forstwirtschaft, des Natur- und Heimatschutzes sowie der Landesverteidigung.
 
+###### Art. 9a[^6] Zurverfügungstellung von Geobasisdaten
+
+<sup>1</sup> Die Kantone stellen dem Bund die aktuellen Geobasisdaten zu ihren Fuss- und Wanderwegnetzen zur Verfügung.
+
+<sup>2</sup> Die Fachstelle des Bundes für Fuss- und Wanderwege kann Vorschriften über die qualitativen und technischen Anforderungen an diese Geobasisdaten erlassen.
+
 # 3. Abschnitt: Besondere Aufgaben des Bundes
 
 ###### Art. 10 Im eigenen Bereich
@@ -120,9 +130,39 @@ Die Bundesstellen berücksichtigen bei der Erfüllung ihrer Aufgaben die in den 
 
 Der Bund kann die Tätigkeiten der Kantone bei der Planung, der Anlage und der Erhaltung sowie beim Ersatz von Fuss- und Wanderwegnetzen durch fachliche Beratung und Beschaffung von Grundlagen unterstützen.
 
-###### Art. 12 Unterstützung der privaten Fachorganisationen
+###### Art. 11a[^7] Information der Öffentlichkeit
 
-Der Bund kann privaten Fachorganisationen von gesamtschweizerischer Bedeutung für ihre Tätigkeiten nach Artikel 8 Beiträge ausrichten.
+<sup>1</sup>
+
+Der Bund informiert die Öffentlichkeit über:
+
+- a. die Bedeutung von Fuss- und Wanderwegnetzen für die Bewältigung des Personenverkehrs sowie für Freizeit und Tourismus;
+- b. Grundlagenwissen in Bezug auf die Planung, Anlage und Erhaltung von Fuss- und Wanderwegnetzen.
+
+<sup>2</sup> Er kann die Kantone und Dritte unterstützen, wenn sie die Öffentlichkeit über Themen nach Absatz 1 informieren.
+
+<sup>3</sup> Er publiziert harmonisierte Geobasisdaten über die Qualität und die Benutzbarkeit der Fuss- und Wanderwegnetze.
+
+<sup>4</sup> Das Bundesamt für Landestopografie bildet die Fuss- und Wanderwegnetze anhand der Geobasisdaten der topografischen und kartografischen Landesvermessung in den Landschaftsmodellen und Landeskarten ab.
+
+###### Art. 12[^8] Zusammenarbeit mit privaten Fachorganisationen
+
+<sup>1</sup>
+
+Der Bund kann für folgende Aufgaben private Fachorganisationen beiziehen, die im Bereich der Fuss- und Wanderwege gesamtschweizerisch tätig sind:
+
+- a. Beratung der Kantone, der Gemeinden und Dritter;
+- b. Beschaffung von Grundlagen für Kantone, Gemeinden und Dritte;
+- c. Information der Öffentlichkeit.
+
+<sup>2</sup> Er kann privaten Fachorganisationen für ihre Tätigkeiten nach Absatz 1 Finanzhilfen ausrichten. Er schliesst dazu öffentlich-rechtliche Verträge mit ihnen ab.
+
+<sup>3</sup>
+
+Beitragsberechtigt sind private Fachorganisationen, die:
+
+- a. im Bereich der Fuss- und Wanderwege gesamtschweizerisch tätig sind; und
+- b. gemäss ihren Statuten seit mindestens drei Jahren ideelle Zwecke im Bereich der Fuss- und Wanderwege verfolgen; allfällige wirtschaftliche Tätigkeiten müssen der Erreichung der ideellen Zwecke dienen.
 
 # 4. Abschnitt: Organisation und Rechtsschutz
 
@@ -137,15 +177,15 @@ Die Kantone bezeichnen ihre Fachstellen für Fuss- und Wanderwege.
 In eidgenössischen und kantonalen Verfahren sind unabhängig von den übrigen verfahrensrechtlichen Bestimmungen zur Beschwerde auch berechtigt:
 
 - a. die Gemeinden, wenn ihr Gebiet betroffen ist;
-- b. die vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation[^3] anerkannten Fachorganisationen von gesamtschweizerischer Bedeutung[^4].
+- b. die vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation[^9] anerkannten Fachorganisationen von gesamtschweizerischer Bedeutung[^10].
 
 <sup>2</sup> Zur Beschwerde gegen Verfügungen von Bundesbehörden sind auch die Kantone berechtigt.
 
-<sup>3</sup> Besteht in einem Verfahren ein Beschwerderecht nach Absatz 1, so eröffnet die Behörde ihre Verfügung den Gemeinden und Fachorganisationen durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan. Gemeinden und Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn die Verfügung zugunsten einer anderen Partei geändert wird und sie dadurch beschwert werden.[^5]
+<sup>3</sup> Besteht in einem Verfahren ein Beschwerderecht nach Absatz 1, so eröffnet die Behörde ihre Verfügung den Gemeinden und Fachorganisationen durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan. Gemeinden und Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn die Verfügung zugunsten einer anderen Partei geändert wird und sie dadurch beschwert werden.[^11]
 
-<sup>4</sup> Sieht das Bundesrecht oder das kantonale Recht vor, dass vor dem Erlass der Verfügung ein Einspracheverfahren durchgeführt wird, so sind Gemeinden und Organisationen nur beschwerdebefugt, wenn sie sich an diesem Einspracheverfahren als Partei beteiligt haben. In diesem Fall ist das Gesuch nach den Vorschriften von Absatz 3 zu veröffentlichen.[^6]
+<sup>4</sup> Sieht das Bundesrecht oder das kantonale Recht vor, dass vor dem Erlass der Verfügung ein Einspracheverfahren durchgeführt wird, so sind Gemeinden und Organisationen nur beschwerdebefugt, wenn sie sich an diesem Einspracheverfahren als Partei beteiligt haben. In diesem Fall ist das Gesuch nach den Vorschriften von Absatz 3 zu veröffentlichen.[^12]
 
-<sup>5</sup> Wird über das Vorhaben im Verfahren nach dem Bundesgesetz vom 20. Juni 1930[^7] über die Enteignung entschieden, so ist Absatz 3 nicht anwendbar.[^8]
+<sup>5</sup> Wird über das Vorhaben im Verfahren nach dem Bundesgesetz vom 20. Juni 1930[^13] über die Enteignung entschieden, so ist Absatz 3 nicht anwendbar.[^14]
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -167,14 +207,20 @@ In eidgenössischen und kantonalen Verfahren sind unabhängig von den übrigen v
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1987[^9]
+Datum des Inkrafttretens: 1. Januar 1987[^15]
 
-[^1]: [AS 1979 678]
-[^2]: BBl 1983 IV 1
-[^3]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-[^4]: Siehe Art. 1 der V des UVEK vom 16. April 1993 (SR 704.5).
-[^5]: Eingefügt durch Ziff. II 2 des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
-[^6]: Eingefügt durch Ziff. II 2 des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
-[^7]: SR 711
-[^8]: Eingefügt durch Ziff. II 2 des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
-[^9]: BRB vom 26. Nov. 1986 (AS 1986 2510)
+[^1]: SR 101
+[^2]: Fassung gemäss Anhang Ziff. 1 des Veloweggesetzes vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 790; BBl 2021 1260).
+[^3]: BBl 1983 IV 1
+[^4]: Fassung gemäss Anhang Ziff. 1 des Veloweggesetzes vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 790; BBl 2021 1260).
+[^5]: Fassung gemäss Anhang Ziff. 1 des Veloweggesetzes vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 790; BBl 2021 1260).
+[^6]: Eingefügt durch Anhang Ziff. 1 des Veloweggesetzes vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 790; BBl 2021 1260).
+[^7]: Eingefügt durch Anhang Ziff. 1 des Veloweggesetzes vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 790; BBl 2021 1260).
+[^8]: Fassung gemäss Anhang Ziff. 1 des Veloweggesetzes vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 790; BBl 2021 1260).
+[^9]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+[^10]: Siehe Art. 1 der V des UVEK vom 16. April 1993 (SR 704.5).
+[^11]: Eingefügt durch Ziff. II 2 des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
+[^12]: Eingefügt durch Ziff. II 2 des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
+[^13]: SR 711
+[^14]: Eingefügt durch Ziff. II 2 des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121).
+[^15]: BRB vom 26. Nov. 1986
