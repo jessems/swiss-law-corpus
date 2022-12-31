@@ -1,73 +1,68 @@
 ---
 jurisdiction: "TG"
 number: "812.4"
-title: "Gesetz über das Verbot der Plakatwerbung für Tabak und Alkohol sowie über den Jugendschutz beim Verkauf von Tabakwaren"
+title: "Gesetz über Plakatwerbung und Jugendschutz für Tabak und Alkohol"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/214267/de"
+version: "2023-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/812.4/versions/2586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18473"
-format: "pdf"
+format: "lexwork"
 ---
 
 812.4
 
-Gesetz über das Verbot der Plakatwerbung für Tabak und
-Alkohol sowie über den Jugendschutz beim Verkauf von
-Tabakwaren
-vom 21. Juni 2006 (Stand 1. Januar 2007)
+Gesetz über Plakatwerbung und Jugendschutz für Tabak und Alkohol \*
 
-§ 1
-Verbot der Plakatwerbung
-1 Werbung auf Plakaten und in plakatähnlicher Form ist verboten auf öffentlichem
-sowie öffentlich einsehbarem privaten Grund für:
-1.
-Tabakwaren;
-2.
-alkoholische Getränke mit mehr als 15 Volumenprozenten sowie Mischgetränke, welche gebrannte Wasser (Äthylalkohol) enthalten.
-§ 2
-Jugendschutz
-1 Abgabe und Verkauf von Tabakwaren an Jugendliche unter 16 Jahren sind verboten.
-2 Der Verkauf von Tabakwaren über Automaten ist nur Betreiberinnen und Betreibern erlaubt, welche den Bezug durch Jugendliche unter 16 Jahren verhindern.
-§ 3
-Umrüstungsfrist für Automaten
-1 Für die technische Umrüstung bestehender Automaten zur Umsetzung des Verbotes gemäss § 2 Abs. 2 gilt eine Übergangsfrist bis 31. Dezember 2009.
-§ 4
-Strafbestimmung
-1 Wer gegen dieses Gesetz verstösst, wird mit Busse bis Fr. 20'000 bestraft.
-§ 5
-Zuständigkeit
-1 Der Vollzug dieses Gesetzes ist Sache der Gemeinde. Diese kann die Polizeiorgane
-des Kantons beiziehen.
-§ 6
-Inkrafttreten
-1 Dieses Gesetz tritt auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in
-Kraft1).
-1)
+(GTA)
 
-In Kraft gesetzt auf den 1. Januar 2007.
+vom 21.06.2006 (Stand 01.01.2023)
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 1 Verbot der Plakatwerbung
 
-1
+<sup>1</sup> Werbung auf Plakaten und in plakatähnlicher Form ist verboten auf öffentlichem sowie öffentlich einsehbarem privaten Grund für:
 
-812.4
+- 1. \* Tabakprodukte
+- 1<sup>bis</sup>. \* Elektronische Zigaretten (E-Zigaretten)
+- 2. \* Getränke mit mehr als 15 Volumenprozenten Ethanol und Mischgetränke, die gebrannte Wasser enthalten
 
-Verbot der Plakatwerbung für Tabak und Alkohol - G
+###### § 2 Jugendschutz
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+<sup>1</sup> Die Abgabe von Tabakprodukten und elektronischen Zigaretten an Minderjährige ist verboten. \*
 
-2
+<sup>2</sup> Tabakprodukte und elektronische Zigaretten dürfen in Automaten verkauft werden, wenn diese für Minderjährige nicht zugänglich sind. \*
 
-Beschluss
-21.06.2006
+###### § 3 \* …
 
-Inkrafttreten
-01.01.2007
+###### § 4 Strafbestimmung
 
-Änderung
-Erstfassung
+<sup>1</sup> Mit Busse bis zu Fr. 20'000 wird bestraft, wer \*
 
-Amtsblatt
+- 1. \* Werbung im Sinne von § 1 Abs. 1 macht,
+- 2. \* Produkte im Sinne von § 2 Abs. 1 an Minderjährige abgibt oder
+- 3. \* Produkte im Sinne von § 2 Abs. 2 an Automaten verkauft, die für Minderjährige zugänglich sind.
+
+###### § 5 Zuständigkeit
+
+<sup>1</sup> Der Vollzug dieses Gesetzes ist Sache der Gemeinde. Diese kann die Polizeiorgane des Kantons beiziehen.
+
+###### § 6 \* …
+
 ABl. 27/2006
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 21.06.2006 | 01.01.2007 | Erstfassung | ABl. 27/2006 |
+| Erlasstitel | 18.05.2022 | 01.01.2023 | geändert | 21/2022 |
+| § 1 Abs. 1, 1. | 18.05.2022 | 01.01.2023 | geändert | 21/2022 |
+| § 1 Abs. 1, 1<sup>bis</sup>. | 18.05.2022 | 01.01.2023 | eingefügt | 21/2022 |
+| § 1 Abs. 1, 2. | 18.05.2022 | 01.01.2023 | geändert | 21/2022 |
+| § 2 Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | 21/2022 |
+| § 2 Abs. 2 | 18.05.2022 | 01.01.2023 | geändert | 21/2022 |
+| § 3 | 18.05.2022 | 01.01.2023 | aufgehoben | 21/2022 |
+| § 4 Abs. 1 | 18.05.2022 | 01.01.2023 | geändert | 21/2022 |
+| § 4 Abs. 1, 1. | 18.05.2022 | 01.01.2023 | eingefügt | 21/2022 |
+| § 4 Abs. 1, 2. | 18.05.2022 | 01.01.2023 | eingefügt | 21/2022 |
+| § 4 Abs. 1, 3. | 18.05.2022 | 01.01.2023 | eingefügt | 21/2022 |
+| § 6 | 18.05.2022 | 01.01.2023 | aufgehoben | 21/2022 |
