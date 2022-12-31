@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.203"
 title: "Kantonsratsbeschluss über die Gewährung von Beiträgen für die Notfallversorgung"
 lang: "de"
-version: "2021-07-15"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.203/versions/3186/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.203/versions/3401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33539"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Gewährung von Beiträgen für die Notfallversorgung
 
-vom 13.06.2021 (Stand 15.07.2021)
+vom 13.06.2021 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -27,11 +27,12 @@ als Beschluss:[^3]
 
 ###### Ziff. 1
 
-<sup>1</sup> Der Kanton St.Gallen kann folgende jährlich wiederkehrende Beiträge für die Aufrechterhaltung der Notfallversorgung an den kantonalen Spitalstandorten gewähren:
+<sup>1</sup> Der Kanton St.Gallen kann folgende jährlich wiederkehrende Beiträge für die Aufrechterhaltung der Notfallversorgung an den folgenden Spitalstandorten gewähren:\*
 
-- a) Spitalregion Rheintal Werdenberg Sarganserland bis zu Fr. 2'000'000.–;
+- a)\* Spitalregion Rheintal Werdenberg Sarganserland bis zu Fr. 1'000'000.–;
 - b) Spital Linth bis zu Fr. 1'000'000.–;
-- c) Spitalregion Fürstenland Toggenburg bis zu Fr. 1'000'000.–.
+- c)\* Spitalregion Fürstenland Toggenburg bis zu Fr. 1'000'000.–;
+- d)\* Spital Walenstadt bis zu Fr. 1'000'000.–.
 
 ###### Ziff. 2
 
@@ -52,12 +53,20 @@ nGS 2021-061
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2021-061 | 13.06.2021 | 15.07.2021 |
+| Ziff. 1, Abs. 1 | geändert | 2022-046 | 09.08.2022 | 01.01.2023 |
+| Ziff. 1, Abs. 1, a) | geändert | 2022-046 | 09.08.2022 | 01.01.2023 |
+| Ziff. 1, Abs. 1, c) | geändert | 2022-046 | 09.08.2022 | 01.01.2023 |
+| Ziff. 1, Abs. 1, d) | eingefügt | 2022-046 | 09.08.2022 | 01.01.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 13.06.2021 | 15.07.2021 | Erlass | Grunderlass | 2021-061 |
+| 09.08.2022 | 01.01.2023 | Ziff. 1, Abs. 1 | geändert | 2022-046 |
+| 09.08.2022 | 01.01.2023 | Ziff. 1, Abs. 1, a) | geändert | 2022-046 |
+| 09.08.2022 | 01.01.2023 | Ziff. 1, Abs. 1, c) | geändert | 2022-046 |
+| 09.08.2022 | 01.01.2023 | Ziff. 1, Abs. 1, d) | eingefügt | 2022-046 |
 
 [^1]: ABl 2020-00.016.254.
 [^2]: sGS 320.1.
