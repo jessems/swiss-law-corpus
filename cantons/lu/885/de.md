@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "885"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/885/versions/3339/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/885/versions/4129/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10996"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Familienzulagen
 
 (Kantonales Familienzulagengesetz, FZG)
 
-vom 08.09.2008 (Stand 01.01.2019)
+vom 08.09.2008 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -52,7 +52,13 @@ beschliesst:
 
 ###### § 4 Kinderzulage und Ausbildungszulage
 
-<sup>1</sup> Die Höhe der Kinderzulage und die Höhe der Ausbildungszulage entsprechen den Mindestansätzen gemäss den Bestimmungen des Familienzulagengesetzes.
+<sup>1</sup> Die Höhe der Kinderzulage und die Höhe der Ausbildungszulage entsprechen den Mindestansätzen gemäss den Bestimmungen des Familienzulagengesetzes. Vorbehalten bleibt Absatz 1<sup>bis</sup>. \*
+
+<sup>1<sup>bis</sup></sup> Die nachfolgenden Beiträge werden so lange ausgerichtet, als im Familienzulagengesetz diese Werte nicht erreicht werden: \*
+
+- a. bis zum vollendeten 12. Altersjahr: eine Kinderzulage von 210 Franken,
+- b. vom vollendeten 12. bis zum vollendeten 16. Altersjahr: eine Kinderzulage von 260 Franken,
+- c. ab dem vollendeten 16. Altersjahr: eine Ausbildungszulage von 260 Franken.
 
 <sup>2</sup> ... \*
 
@@ -201,7 +207,7 @@ beschliesst:
 
 <sup>3</sup> Der Risikosatz der einzelnen Familienausgleichskassen ergibt sich aus dem Verhältnis zwischen den von ihr im gesetzlichen Umfang ausbezahlten Familienzulagen und den AHV-pflichtigen jährlichen Lohnsummen zuzüglich der für die Beiträge massgebenden AHV-pflichtigen jährlichen Einkommen aus selbständiger Erwerbstätigkeit ihrer Mitglieder. \*
 
-<sup>4</sup> Die Familienausgleichskassen haben der Geschäftsstelle der kantonalen Aufsichts-kommission bis spätestens am 31. März des folgenden Jahres zu melden: \*
+<sup>4</sup> Die Familienausgleichskassen haben der Geschäftsstelle der kantonalen Aufsichtskommission bis spätestens am 31. März des folgenden Jahres zu melden: \*
 
 - a. die ausbezahlten Familienzulagen,
 - b. die AHV-pflichtigen jährlichen Lohnsummen,
@@ -237,7 +243,7 @@ beschliesst:
 
 <sup>2</sup> Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet sind, werden nach bisherigem Recht eingefordert.
 
-<sup>3</sup> Die monatliche Kinderzulage von 210 Franken vom 12. bis zum vollendeten 16. Altersjahr wird so lange ausgerichtet, bis die Kinderzulage gemäss dem Familienzulagengesetz diesen Wert erreicht.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Familienausgleichskasse für Selbständigerwerbende wird aufgelöst. Ihre Reserven sind zur Finanzierung der Familienzulagen für Selbständigerwerbende zu verwenden.
 
@@ -267,6 +273,8 @@ K 2008 2400 | G 2008 386
 | § 2 | 10.09.2012 | 01.01.2013 | Titel geändert | G 2012 243 |
 | § 2 Abs. 1 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 3 | 10.09.2012 | 01.01.2013 | aufgehoben | G 2012 243 |
+| § 4 Abs. 1 | 21.03.2022 | 01.01.2023 | geändert | G 2022-032 |
+| § 4 Abs. 1<sup>bis</sup> | 21.03.2022 | 01.01.2023 | eingefügt | G 2022-032 |
 | § 4 Abs. 2 | 10.09.2012 | 01.01.2013 | aufgehoben | G 2012 243 |
 | § 6 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 8 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
@@ -284,6 +292,7 @@ K 2008 2400 | G 2008 386
 | § 20 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 20 Abs. 3 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 20 Abs. 4 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
+| § 25 Abs. 3 | 21.03.2022 | 01.01.2023 | aufgehoben | G 2022-032 |
 | § 25a | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 243 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -313,6 +322,9 @@ K 2008 2400 | G 2008 386
 | 10.09.2018 | 01.01.2019 | § 13 Abs. 2 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 13 Abs. 3 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 13 Abs. 4 | geändert | G 2018-066 |
+| 21.03.2022 | 01.01.2023 | § 4 Abs. 1 | geändert | G 2022-032 |
+| 21.03.2022 | 01.01.2023 | § 4 Abs. 1<sup>bis</sup> | eingefügt | G 2022-032 |
+| 21.03.2022 | 01.01.2023 | § 25 Abs. 3 | aufgehoben | G 2022-032 |
 
 [^1]: KR 2008 994
 [^2]: SR 836.2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
