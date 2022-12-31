@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.602"
 title: "Beschluss betreffend den Erlass eines Normalarbeitsvertrags für hauswirtschaftliche Arbeitnehmer"
 lang: "fr"
-version: "2021-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/221.602/versions/2878/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.602/versions/3193/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33460"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>édictant un contrat-type de travail pour le personnel au service de l'économie domestique
 
-du 14.04.2021 (état 01.05.2021)
+du 14.04.2021 (état 01.01.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -177,10 +177,10 @@ arrête:
 
 <sup>4</sup> Les salaires horaires minimum bruts, sans suppléments, sont fixés comme suit:
 
-- a) employé non qualifié
-- b) employé non qualifié avec au moins 4 années d'expérience professionnelle dans l'économie domestique
-- c) employé qualifié avec AFP
-- d) employé qualifié avec CFC
+- a) \* employé non qualifié
+- b) \* employé non qualifié avec au moins 4 années d'expérience professionnelle dans l'économie domestique
+- c) \* employé qualifié avec AFP
+- d) \* employé qualifié avec CFC
 
 <sup>5</sup> Sont considérés comme employés qualifiés les travailleurs:
 
@@ -234,9 +234,17 @@ RCV RO/AGS 2021-041
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 14.04.2021 | 01.05.2021 | Acte législatif | première version | RO/AGS 2021-041 |
+| 08.03.2023 | 01.01.2023 | Art. 16 al. 4, a) | modifié | RO/AGS 2023-031 |
+| 08.03.2023 | 01.01.2023 | Art. 16 al. 4, b) | modifié | RO/AGS 2023-031 |
+| 08.03.2023 | 01.01.2023 | Art. 16 al. 4, c) | modifié | RO/AGS 2023-031 |
+| 08.03.2023 | 01.01.2023 | Art. 16 al. 4, d) | modifié | RO/AGS 2023-031 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 14.04.2021 | 01.05.2021 | première version | RO/AGS 2021-041 |
+| Art. 16 al. 4, a) | 08.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-031 |
+| Art. 16 al. 4, b) | 08.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-031 |
+| Art. 16 al. 4, c) | 08.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-031 |
+| Art. 16 al. 4, d) | 08.03.2023 | 01.01.2023 | modifié | RO/AGS 2023-031 |

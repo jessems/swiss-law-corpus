@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.602"
 title: "Beschluss betreffend den Erlass eines Normalarbeitsvertrags für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "2021-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/221.602/versions/2878/show_as_json"
+version: "2023-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.602/versions/3193/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33460"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend den Erlass eines Normalarbeitsvertrags für hauswirtschaftliche Arbeitnehmer
 
-vom 14.04.2021 (Stand 01.05.2021)
+vom 14.04.2021 (Stand 01.01.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -177,10 +177,10 @@ beschliesst:
 
 <sup>4</sup> Die minimalen brutto Stundenlöhne, ohne Zuschläge, sind folgendermassen festgelegt:
 
-- a) unqualifizierter Arbeitnehmer
-- b) unqualifizierter Arbeitnehmer mit mindestens 4 Jahren Berufserfahrung in der Hauswirtschaft
-- c) qualifizierter Arbeitnehmer mit EBA
-- d) qualifizierter Arbeitnehmer mit EFZ
+- a) \* unqualifizierter Arbeitnehmer
+- b) \* unqualifizierter Arbeitnehmer mit mindestens 4 Jahren Berufserfahrung in der Hauswirtschaft
+- c) \* qualifizierter Arbeitnehmer mit EBA
+- d) \* qualifizierter Arbeitnehmer mit EFZ
 
 <sup>5</sup> Als gelernte gelten Arbeitnehmer:
 
@@ -234,9 +234,17 @@ CSW RO/AGS 2021-041
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 14.04.2021 | 01.05.2021 | Erlass | Erstfassung | RO/AGS 2021-041 |
+| 08.03.2023 | 01.01.2023 | Art. 16 Abs. 4, a) | geändert | RO/AGS 2023-031 |
+| 08.03.2023 | 01.01.2023 | Art. 16 Abs. 4, b) | geändert | RO/AGS 2023-031 |
+| 08.03.2023 | 01.01.2023 | Art. 16 Abs. 4, c) | geändert | RO/AGS 2023-031 |
+| 08.03.2023 | 01.01.2023 | Art. 16 Abs. 4, d) | geändert | RO/AGS 2023-031 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.04.2021 | 01.05.2021 | Erstfassung | RO/AGS 2021-041 |
+| Art. 16 Abs. 4, a) | 08.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-031 |
+| Art. 16 Abs. 4, b) | 08.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-031 |
+| Art. 16 Abs. 4, c) | 08.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-031 |
+| Art. 16 Abs. 4, d) | 08.03.2023 | 01.01.2023 | geändert | RO/AGS 2023-031 |
