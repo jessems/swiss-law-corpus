@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220601/de/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220601-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20230101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Lenkungsabgabe auf flüchtigen <br>organischen Verbindun
 
 (VOCV)
 
-vom 12. November 1997 (Stand am 1. Juni 2022)
+vom 12. November 1997 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -52,39 +52,40 @@ Die Zollgesetzgebung findet sinngemäss Anwendung auf die Erhebung und Rückerst
 Das BAFU:
 
 - a. vollzieht die Bestimmungen über die Verteilung des Abgabeertrages (Art. 23–23*b*);
-- b. unterstützt die Oberzolldirektion beim Vollzug der Bestimmungen über die Abgabebefreiung bei Massnahmen zur Verminderung der Emissionen (Art. 9–9*h*);
+- b.[^3] …
 - c. untersucht die Wirkung der Abgabe und der Abgabebefreiung bei Massnahmen zur Verminderung der Emissionen auf die Luftqualität und veröffentlicht die Ergebnisse regelmässig.
 
-<sup>3</sup> Das Bundesamt für Zoll und Grenzsicherheit[^3] stellt dem BAFU die benötigten Unterlagen zur Verfügung.
+<sup>3</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) stellt dem BAFU die benötigten Unterlagen zur Verfügung.[^4]
 
 <sup>4</sup>
 
-Die Kantone unterstützen die Vollzugsbehörden, soweit nicht der Bund abgabepflichtig ist. Sie überprüfen insbesondere:
+Die Kantone unterstützen die Vollzugsbehörden des Bundes, soweit nicht der Bund abgabepflichtig ist. Sie nehmen insbesondere folgende Aufgaben wahr:
 
-- a. die Massnahmenpläne nach Artikel 9*d* sowie ihre Anpassung (Art. 9*f* und 9*g*);
-- b. die Nachweise nach Artikel 9*h*;
-- c. die VOC-Bilanzen nach Artikel 10;
-- d.[^4] das Gesuch um Fristerstreckung nach Artikel 9*i.*
+- a. *Aufgehoben*
+- b. die Überprüfung der Nachweise nach Artikel 9*h*;
+- c. die Überprüfung der VOC-Bilanzen nach Artikel 10;
+- d. *Aufgehoben*
+- e. die Bestätigung der Verminderung diffuser Emissionen nach Artikel 9*k.*[^5]
 
-<sup>5</sup> Die Vollzugsbehörden erhalten zusammen 1,5 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für ihren Aufwand.
+<sup>5</sup> Die Aufwände der Vollzugsbehörden des Bundes werden jährlich mit 4,9 Prozent der Einnahmen (Bruttoeinnahmen abzüglich Rückerstattungen) entschädigt. Die Höhe der Vollzugsentschädigung wird bei Bedarf überprüft und angepasst.[^6]
 
 <sup>6</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erlässt im Einvernehmen mit dem Eidgenössischen Finanzdepartement Vorschriften über die Abgeltung der Kantone für die Unterstützung des Vollzugs.
 
-###### Art. 5[^5] Fachkommission für die VOC-Lenkungsabgabe
+###### Art. 5[^7] Fachkommission für die VOC-Lenkungsabgabe
 
-<sup>1</sup> Der Bundesrat bestellt eine Fachkommission, in welcher der Bund, die Kantone und die interessierten Kreise vertreten sind, und bestimmt als Präsidenten oder Präsidentin jeweils einen Vertreter oder eine Vertreterin des BAFU[^6]. Die Fachkommission besteht aus höchstens zwölf Mitgliedern.
+<sup>1</sup> Der Bundesrat bestellt eine Fachkommission, in welcher der Bund, die Kantone und die interessierten Kreise vertreten sind, und bestimmt als Präsidenten oder Präsidentin jeweils einen Vertreter oder eine Vertreterin des BAFU[^8]. Die Fachkommission besteht aus höchstens zwölf Mitgliedern.
 
-<sup>2</sup> Die Fachkommission berät den Bund und die Kantone in Fragen der Lenkungsabgabe auf VOC, insbesondere zu Änderungen der Anhänge und zum Vollzug der Abgabebefreiung bei Massnahmen zur Verminderung der Emissionen.[^7]
+<sup>2</sup> Die Fachkommission berät den Bund und die Kantone in Fragen der Lenkungsabgabe auf VOC, insbesondere zu Änderungen der Anhänge und zum Vollzug der Abgabebefreiung bei Massnahmen zur Verminderung der Emissionen.[^9]
 
 ###### Art. 6 Kontrollen
 
-<sup>1</sup> Die Vollzugsbehörden können unangemeldet Kontrollen durchführen, insbesondere bei Abgabepflichtigen sowie bei Personen, die eine VOC-Bilanz erstellen müssen oder die einen Rückerstattungsantrag stellen.
+<sup>1</sup> Die Vollzugsbehörden können unangemeldet Kontrollen durchführen, insbesondere bei Abgabepflichtigen sowie bei Personen, die eine VOC-Bilanz erstellen müssen oder die ein Gesuch um Rückerstattung[^10] stellen.
 
 <sup>2</sup> Den Vollzugsbehörden sind auf Verlangen alle Auskünfte zu erteilen und Unterlagen vorzulegen, die für den Vollzug dieser Verordnung erforderlich sind.
 
 # 3. Abschnitt: Abgabesatz
 
-###### Art. 7[^8]
+###### Art. 7[^11]
 
 Der Abgabesatz beträgt 3 Franken je Kilogramm VOC.
 
@@ -97,42 +98,44 @@ Der Abgabesatz beträgt 3 Franken je Kilogramm VOC.
 VOC in folgenden Gemischen und Gegenständen sind von der Abgabe befreit:
 
 - a. Gemische und Gegenstände, in denen der VOC-Anteil höchstens 3 Prozent (% Masse) beträgt;
-- b. Im Inland hergestellte Gemische und Gegenstände, die nicht auf der Produkte-Positivliste aufgeführt sind.
+- b.[^12] Gemische und Gegenstände, die nicht auf der Produkte-Positivliste aufgeführt sind.
 
-<sup>2</sup> Werden Gemische und Gegenstände nach Absatz 1 Buchstabe a eingeführt, so wird die Abgabe nicht erhoben.
+<sup>2</sup> …[^13]
 
-<sup>3</sup> Werden Gemische und Gegenstände nach Absatz 1 Buchstaben a und b im Inland hergestellt, so werden die darin enthaltenen VOC auf Antrag der Hersteller und Herstellerinnen von der Abgabe befreit.
+<sup>3</sup> Werden Gemische und Gegenstände nach Absatz 1 Buchstaben a und b im Inland hergestellt, so werden die darin enthaltenen VOC auf Gesuch[^14] der Hersteller und Herstellerinnen von der Abgabe befreit.
 
-###### Art. 9[^9] Abgabebefreiung bei Massnahmen zur Verminderung <br>der Emissionen
+###### Art. 9[^15] Abgabebefreiung bei Massnahmen zur Verminderung <br>der Emissionen
 
-VOC, die in einer stationären Anlage nach Artikel 2 Absatz 1 und Anhang 1 Ziffer 32 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^10] (LRV) verwendet werden, sind von der Abgabepflicht befreit, wenn:
+VOC, die in einer stationären Anlage nach Artikel 2 Absatz 1 und Anhang 1 Ziffer 32 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^16] (LRV) verwendet werden, sind von der Abgabepflicht befreit, wenn:
 
 - a. die Menge der jährlichen VOC-Emissionen dieser Anlage durch Massnahmen um mindestens 50 Prozent unter die Menge VOC gesenkt wurde, die bei Einhaltung der vorsorglichen Emissionsbegrenzung nach den Artikeln 3 und 4 LRV und bei gleicher Produktion jährlich maximal emittiert werden dürfte;
 - b. die dafür eingesetzte Abluftreinigungsanlage (ALURA) in gutem technischen Zustand und während 95 Prozent der Betriebszeit verfügbar ist; und
 - c. die VOC-Emissionen der stationären Anlage, die nicht über die ALURA geführt werden (diffuse VOC-Emissionen), nach Anhang 3 vermindert werden.
 
-###### Art. 9a[^11] Anlagengruppen
+###### Art. 9a[^17] Anlagengruppen
 
 <sup>1</sup>
 
 Mehrere stationäre Anlagen können auf Gesuch zu einer Anlagengruppe zusammengefasst werden, wenn:
 
 - a. sie von derselben Person betrieben werden; und
-- b. jede Anlage den Anforderungen der LRV genügt.[^12]
+- b. jede Anlage den Anforderungen der LRV genügt.[^18]
 
 <sup>2</sup> Eine Anlagengruppe wird im Hinblick auf die Erfüllung der Befreiungsvoraussetzungen nach Artikel 9 wie eine einzelne stationäre Anlage behandelt.
 
 <sup>3</sup>
 
-Die Zusammensetzung einer Anlagengruppe kann während der Laufzeit nach Artikel 9*c* Absatz 1 Buchstabe b nicht geändert werden. Ausgenommen sind:
+Die Zusammensetzung einer Anlagengruppe kann in den folgenden Fällen geändert werden:
 
-- a. der Ausschluss stillgelegter stationärer Anlagen;
-- b. der nachträgliche Einbezug neu in Betrieb genommener stationärer Anlagen;
-- c. der nachträgliche Einbezug stationärer Anlagen, die bereits den Anforderungen nach Anhang 3 genügen.[^13]
+- a. Ausschluss stillgelegter stationärer Anlagen;
+- b. *Aufgehoben*
+- c. Einbezug stationärer Anlagen, die den Anforderungen nach Anhang 3 genügen;
+- d. Verkauf stationärer Anlagen;
+- e. Änderung von Anhang 3; nur auf den Zeitpunkt des Inkrafttretens der Änderung.[^19]
 
-<sup>4</sup> Werden Laboratorien, deren VOC-Emissionen nicht über eine ALURA geführt werden, in eine Anlagengruppe einbezogen, so müssen diese bereits zum Zeitpunkt ihres Einbezugs den Anforderungen nach Anhang 3 genügen.[^14]
+<sup>4</sup> …[^20]
 
-###### Art. 9b[^15] Ausserordentliche Ereignisse und Ersatz der ALURA
+###### Art. 9b[^21] Ausserordentliche Ereignisse und Ersatz der ALURA
 
 <sup>1</sup>
 
@@ -150,93 +153,43 @@ Wurde die nach Artikel 9 Absatz 1 Buchstabe b verlangte Verfügbarkeit der ALURA
 - b. die kantonale Behörde vorgängig über den geplanten Stillstand der ALURA informiert wurde; und
 - c. die Ersatzarbeiten während den Betriebsferien oder in Zeiten mit geringer Produktion durchgeführt wurden.
 
-###### Art. 9c[^16] Verminderung der diffusen VOC-Emissionen
+###### Art. 9c[^22] Anpassungen an den Stand der Technik
 
-<sup>1</sup>
+<sup>1</sup> Das UVEK passt Anhang 3 der technischen Entwicklung an. Es hört vorgängig die betroffenen Wirtschaftszweige und die Kantone an.
 
-Artikel 9 Absatz 1 Buchstabe c ist erfüllt, wenn:
+<sup>2</sup> Die VOC-Emissionen aus stationären Anlagen, die aufgrund einer Anpassung nach Absatz 1 nicht mehr nach den Anforderungen nach Anhang 3 vermindert werden, bleiben von der Abgabe befreit, wenn die Anlage spätestens innerhalb von drei Jahren ab dem Zeitpunkt des Inkrafttretens der Anpassung die Anforderungen von Anhang 3 wieder erfüllt.
 
-- a. die stationäre Anlage den Anforderungen nach Anhang 3 bereits genügt; oder
-- b.[^17] die diffusen VOC-Emissionen nach Massgabe eines von der Oberzolldirektion genehmigten Massnahmenplans so vermindert werden, dass die stationäre Anlage spätestens am 31. Dezember 2022 (Laufzeit) den Anforderungen nach Anhang 3 genügt.
+###### Art. 9d–9f [^23]
 
-<sup>2</sup> Das UVEK passt Anhang 3 sowie die Laufzeit nach Absatz 1 Buchstabe b alle fünf Jahre nach Anhörung der betroffenen Wirtschaftszweige und der Kantone an. Es berücksichtigt dabei die technische Entwicklung.
-
-###### Art. 9d[^18] Massnahmenplan
-
-<sup>1</sup>
-
-Der Massnahmenplan nach Artikel 9*c* Absatz 1 Buchstabe b enthält:
-
-- a. Angaben über den Stand der Erfüllung der Anforderungen nach Anhang 3 (Soll-Ist Analyse);
-- b. die geplanten Massnahmen;
-- c. den geplanten Zeitrahmen der Umsetzung der Massnahmen;
-- d. das Emissionsreduktionspotenzial jeder Massnahme.
-
-<sup>2</sup> Er muss vorsehen, dass mindestens die Hälfte der geplanten Emissionsreduktion in den ersten drei Jahren seiner Dauer erbracht wird.
-
-###### Art. 9e[^19] Gesuch um Genehmigung des Massnahmenplans
-
-<sup>1</sup> Für eine bestehende stationäre Anlage ist das Gesuch um Genehmigung des Massnahmenplans der kantonalen Behörde spätestens am 30. April des Jahres vor Beginn der Abgabebefreiung einzureichen.
-
-<sup>2</sup> Für eine neue stationäre Anlage kann das Gesuch um Genehmigung des Massnahmenplans der kantonalen Behörde jederzeit eingereicht werden.
-
-<sup>3</sup> Das Gesuch muss den Massnahmenplan enthalten.
-
-<sup>4</sup> Betreiber von bestehenden stationären Anlagen, die eine VOC-Bilanz nach Artikel 10 einzureichen haben, müssen diese dem Massnahmenplan beilegen.
-
-###### Art. 9f[^20] Anpassung des Massnahmenplans bei Massnahmen <br>mit gleicher Wirkung
-
-<sup>1</sup> Der genehmigte Massnahmenplan kann auf Gesuch angepasst werden, wenn eine oder mehrere Massnahmen durch andere Massnahmen mit mindestens gleicher Wirkung ersetzt werden können.
-
-<sup>2</sup> Das Gesuch um Anpassung ist der kantonalen Behörde spätestens sechs Monate vor Beginn des Geschäftsjahres einzureichen, in dem der angepasste Massnahmenplan umgesetzt werden soll.
-
-###### Art. 9g[^21] Anpassung des Massnahmenplans bei Änderungen <br>an der stationären Anlage
+###### Art. 9g[^24] Änderung an der stationären Anlage[^25]
 
 <sup>1</sup> Änderungen an der stationären Anlage, die Auswirkungen auf die diffusen VOC-Emissionen haben, sind der kantonalen Behörde unverzüglich zu melden.
 
-<sup>2</sup> Soweit notwendig wird der Massnahmenplan angepasst.
+<sup>2</sup> …[^26]
 
-###### Art. 9h[^22] Nachweis für die Abgabebefreiung bei Massnahmen <br>zur Verminderung der Emissionen
+###### Art. 9h[^27] Nachweis für die Abgabebefreiung[^28]
 
-<sup>1</sup>
-
-Wer eine Abgabebefreiung im Sinne von Artikel 35*a* Absatz 4 USG beansprucht, muss jährlich nachweisen, dass die Befreiungsvoraussetzungen nach Artikel 9 erfüllt sind. Insbesondere ist nachzuweisen, dass:
-
-- a. die stationäre Anlage den Anforderungen nach Anhang 3 genügt; oder
-- b.[^23] die im genehmigten Massnahmenplan für das betreffende Geschäftsjahr vorgesehenen Massnahmen fristgerecht umgesetzt wurden und die stationäre Anlage den übrigen Anforderungen nach Anhang 3 genügt.
+<sup>1</sup> Wer eine Abgabebefreiung im Sinne von Artikel 35*a* Absatz 4 USG beansprucht, muss jährlich nachweisen, dass die Befreiungsvoraussetzungen nach Artikel 9 erfüllt sind.[^29]
 
 <sup>2</sup> Der Nachweis ist gleichzeitig mit der VOC-Bilanz einzureichen.
 
 <sup>3</sup> Kann der Nachweis nicht erbracht werden, so entfällt die Abgabebefreiung für die in der stationären Anlage verwendeten VOC während dem betreffenden Geschäftsjahr.
 
-###### Art. 9i[^24] Fristerstreckung bei Härtefällen
+###### Art. 9i[^30]
 
-<sup>1</sup> Die Oberzolldirektion kann auf Gesuch hin die Fristen zur Umsetzung der Massnahmen im Massnahmenplan nach Artikel 9*d* bis höchstens zum Ende der Laufzeit verlängern, wenn das Unternehmen, in dem die Anlage betrieben wird, durch die fristgerechte Umsetzung der Massnahmen unverschuldet in seiner Existenz gefährdet werden könnte.
+###### Art. 9j[^31] Zeitpunkt der Befreiung
 
-<sup>2</sup>
+Stationäre Anlagen sind ab dem Zeitpunkt von der Abgabe befreit, ab dem sie die Befreiungsvoraussetzungen nach Artikel 9 erfüllen.
 
-Das Gesuch um Fristerstreckung muss insbesondere folgende Angaben enthalten:
+###### Art. 9k[^32] Bestätigung der Verminderung diffuser Emissionen
 
-- a. die grundlegende Veränderung seit Genehmigung des Massnahmenplans, die bei dessen fristgerechter Umsetzung zur Existenzgefährdung führt, und deren Auswirkungen auf das Unternehmen;
-- b. den Nachweis, dass die grundlegende Veränderung nach Buchstabe a unverschuldet erfolgt ist;
-- c. sämtliche bereits umgesetzten Massnahmen zur Verminderung diffuser VOC-Emissionen in der betroffenen stationären Anlage;
-- d. die zu erwartenden Kosten jeder Massnahme, die zu verschieben ist;
-- e. den Zeitplan für die Umsetzung der Massnahmen, die zu verschieben sind.
+<sup>1</sup> Die Kantone bestätigen bei stationären Anlagen auf Anfrage des Betreibers die Einhaltung der Anforderungen nach Anhang 3.
 
-<sup>3</sup> Die Oberzolldirektion kann weitere Angaben verlangen.
-
-<sup>4</sup> Das Gesuch ist der kantonalen Behörde bis vier Monate vor Ablauf des betreffenden Geschäftsjahres einzureichen.
-
-###### Art. 9j[^25] Zeitpunkt der Befreiung bei neuen stationären Anlagen
-
-Neue stationäre Anlagen, welche die Befreiungsvoraussetzungen nach Artikel 9 erfüllen, sind ab folgendem Zeitpunkt von der Abgabe befreit:
-
-- a. wenn die stationäre Anlage den Anforderungen nach Anhang 3 bereits genügt: ab der Betriebsaufnahme;
-- b. wenn die stationäre Anlage den Anforderungen nach Anhang 3 noch nicht genügt: ab dem Geschäftsjahr, das auf die Einreichung des Gesuchs um Genehmigung des Massnahmenplans folgt.
+<sup>2</sup> Sie überprüfen die Bestätigungen mindestens alle fünf Jahre und führen dazu Begehungen durch.
 
 ###### Art. 10 VOC-Bilanz
 
-<sup>1</sup> Wer eine Abgabebefreiung im Sinne von Artikel 35*a* Absatz 3 Buchstabe c oder Absatz 4 USG oder eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC (Art. 21) beansprucht, muss eine VOC-Buchhaltung führen und eine VOC-Bilanz erstellen.[^26]
+<sup>1</sup> Wer eine Abgabebefreiung im Sinne von Artikel 35*a* Absatz 3 Buchstabe c oder Absatz 4 USG oder eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC (Art. 21) beansprucht, muss eine VOC-Buchhaltung führen und eine VOC-Bilanz erstellen.[^33]
 
 <sup>2</sup>
 
@@ -248,7 +201,7 @@ Die VOC-Bilanz enthält:
 - d. im eigenen oder externen Betrieb eliminierte Mengen oder umgewandelte Mengen;
 - e. Restemissionen.
 
-<sup>3</sup> Die Oberzolldirektion kann weitere Angaben verlangen.
+<sup>3</sup> Die Vollzugsbehörden können weitere Angaben verlangen.[^34]
 
 <sup>4</sup> Die VOC-Bilanz ist auf einem amtlichen Formular zu erstellen. Die Oberzolldirektion kann andere Formen zulassen.
 
@@ -269,7 +222,7 @@ Die Abgabeforderung entsteht:
 
 ###### Art. 13 Abgabedeklaration
 
-<sup>1</sup> Hersteller und Herstellerinnen, die VOC in Verkehr bringen oder selbst verwenden, sowie Personen, die Grosshandel mit VOC betreiben und eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC haben (Art. 21 Abs. 2), müssen der Oberzolldirektion eine Abgabedeklaration bis zum 25. Tag des Monats einreichen, der auf die Entstehung der Abgabeforderung folgt.[^27]
+<sup>1</sup> Hersteller und Herstellerinnen, die VOC in Verkehr bringen oder selbst verwenden, sowie Personen, die Grosshandel mit VOC betreiben und eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC haben (Art. 21 Abs. 2), müssen der Oberzolldirektion eine Abgabedeklaration bis zum 25. Tag des Monats einreichen, der auf die Entstehung der Abgabeforderung folgt.[^35]
 
 <sup>2</sup> Personen, die nach Artikel 22 Absatz 2 verpflichtet sind, die Abgabe nachzubezahlen, müssen der kantonalen Behörde eine Abgabedeklaration innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres einreichen.
 
@@ -277,7 +230,7 @@ Die Abgabeforderung entsteht:
 
 <sup>4</sup> Die Deklaration dient als Grundlage für die Festsetzung der Abgabe. Eine amtliche Prüfung bleibt vorbehalten.
 
-<sup>5</sup> Wer die Abgabedeklaration nicht vollständig oder fristgerecht einreicht, muss auf der geschuldeten Abgabe einen Verzugszins bezahlen.[^28]
+<sup>5</sup> Wer die Abgabedeklaration nicht vollständig oder fristgerecht einreicht, muss auf der geschuldeten Abgabe einen Verzugszins bezahlen.[^36]
 
 ###### Art. 14 Abgabeberechnung
 
@@ -314,67 +267,69 @@ Die Verjährung wird unterbrochen:
 
 ###### Art. 18 Voraussetzungen der Rückerstattung
 
-<sup>1</sup> Abgaben werden nur zurückerstattet, wenn die Berechtigten nachweisen, dass die VOC so verwendet wurden, dass diese von der Abgabe befreit sind.[^29]
+<sup>1</sup> Abgaben werden nur zurückerstattet, wenn die Berechtigten nachweisen, dass die VOC so verwendet wurden, dass diese von der Abgabe befreit sind.[^37]
 
-<sup>2</sup> Die Berechtigten müssen alle für die Begründung der Rückerstattung wesentlichen Unterlagen während fünf Jahren seit Einreichung des Rückerstattungsantrages aufbewahren.
+<sup>2</sup> Die Berechtigten müssen alle für die Begründung der Rückerstattung wesentlichen Unterlagen während fünf Jahren seit Einreichung des Gesuchs um Rückerstattung aufbewahren.
 
 <sup>3</sup> Beträgt der Rückerstattungsanspruch weniger als 3000 Franken, so wird er nicht ausbezahlt. Ausgenommen sind Rückerstattungsbeträge von mindestens 300 Franken für die Ausfuhr von VOC.
 
-<sup>3bis</sup> Mehrere Berechtigte können sich zu einer Gruppe zusammenschliessen und gemeinsam einen Rückerstattungsantrag stellen. Die Auszahlung des Rückerstattungsbetrags erfolgt an den von der Gruppe bezeichneten Vertreter.[^30]
+<sup>3bis</sup> Mehrere Berechtigte können sich zu einer Gruppe zusammenschliessen und gemeinsam ein Gesuch um Rückerstattung stellen. Die Auszahlung des Rückerstattungsbetrags erfolgt an den von der Gruppe bezeichneten Vertreter.[^38]
 
-<sup>4</sup> Die Berechtigten müssen nachweisen, dass die Abgabe entrichtet wurde.[^31]
+<sup>4</sup> Die Berechtigten müssen nachweisen, dass die Abgabe entrichtet wurde.[^39]
 
 <sup>5</sup> Rückerstattungsanträge können, soweit sie nicht die Ausfuhr betreffen, nur nach Abschluss des Geschäftsjahres gestellt werden.
 
 ###### Art. 19 Verwirkung von Rückerstattungsansprüchen
 
-<sup>1</sup> Rückerstattungsansprüche, soweit sie nicht die Ausfuhr betreffen, verwirken, wenn die entsprechenden Anträge nicht innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres gestellt werden.
+<sup>1</sup> Rückerstattungsansprüche, soweit sie nicht die Ausfuhr betreffen, sind innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres zu stellen. Das BAZG kann diese Frist in begründeten Fällen auf Gesuch hin um 30 Tage erstrecken.[^40]
 
 <sup>2</sup> Rückerstattungsansprüche erlöschen in jedem Fall zwei Jahre nach Eintritt des Rückerstattungsgrundes.
 
-###### Art. 20 Antrag auf Rückerstattung
+###### Art. 20 Gesuch auf Rückerstattung
 
 <sup>1</sup>
 
-Für die Rückerstattung der Abgabe ist ein Antrag auf amtlichem Formular zu stellen und einzureichen bei:
+Für die Rückerstattung der Abgabe ist ein Gesuch auf amtlichem Formular zu stellen und einzureichen bei:
 
 - a. den kantonalen Behörden;
 - b. der Oberzolldirektion für ausgeführte VOC.
 
 <sup>2</sup>
 
-Der Antrag für ausgeführte VOC muss enthalten:
+Das Gesuch für ausgeführte VOC muss enthalten:
 
 - a. die auf den Ausfuhrdokumenten deklarierte Menge VOC, die während höchstens zwölf Monaten ausgeführt worden ist;
 - b. Fabrikationsrapporte, Muster in Originalverpackungen oder andere Unterlagen, die für die Feststellung der ausgeführten Menge VOC nötig sind;
 - c. weitere für die Berechnung der Rückerstattung erforderliche Angaben, welche die Oberzolldirektion verlangt.
 
-# 7. Abschnitt: Bezug von vorläufig abgabebefreiten VOC (Verpflichtungsverfahren)[^32]
+# 7. Abschnitt: Bezug von vorläufig abgabebefreiten VOC (Verpflichtungsverfahren)[^41]
 
-###### Art. 21[^33] Bewilligung
+###### Art. 21[^42] Bewilligung
 
 <sup>1</sup>
 
-Die Oberzolldirektion kann Personen eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC erteilen, wenn sie sich verpflichten, insgesamt jährlich mindestens 50 t VOC:
+Das BAZG kann Personen eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC erteilen, wenn sie sich verpflichten, insgesamt jährlich mindestens 25 t VOC:[^43]
 
-- a. so zu verwenden oder so zu behandeln, dass sie nicht in die Umwelt gelangen können; oder
-- b. zu exportieren.[^34]
+- a. so zu verwenden oder so zu behandeln, dass sie nicht in die Umwelt gelangen können;
+- b. zu exportieren;
+- c.[^44] zu Gemischen und Gegenständen zu verarbeiten, in denen der VOC-Anteil höchstens 3 Prozent (% Masse) beträgt; oder
+- d.[^45] zu Gemischen und Gegenständen zu verarbeiten, die nicht auf der Produkte-Positivliste aufgeführt sind.[^46]
 
-<sup>1</sup> *<sup>a</sup>*…[^35]
+<sup>1</sup> *<sup>a</sup>*…[^47]
 
 <sup>1bis</sup>
 
-Sie kann diese Bewilligung auch Personen erteilen, die einen Stoff nach Anhang 1 dieser Verordnung verwenden, wenn sie nachweisen, dass:
+Es kann diese Bewilligung auch Personen erteilen, die einen Stoff nach Anhang 1 dieser Verordnung verwenden, wenn sie nachweisen, dass:
 
 - a. der Anteil dieses Stoffes an ihrem Gesamtverbrauch von VOC mindestens 55 Prozent beträgt;
 - b. sie jährlich mindestens 1 Tonne dieses Stoffes verwenden; und
-- c. durch verfahrensbedingte chemische Umwandlung bei Verwendung dieses Stoffes im Durchschnitt höchstens 2 Prozent in die Umwelt gelangen können.[^36]
+- c. durch verfahrensbedingte chemische Umwandlung bei Verwendung dieses Stoffes im Durchschnitt höchstens 2 Prozent in die Umwelt gelangen können.[^48]
 
-<sup>2</sup> Die Bewilligung kann auch Personen erteilt werden, die Grosshandel mit VOC betreiben und einen durchschnittlichen Lagerbestand von mindestens 25 t VOC oder einen jährlichen Mindestumsatz von 50 t VOC nachweisen.[^37]
+<sup>2</sup> Die Bewilligung kann auch Personen erteilt werden, die Grosshandel mit VOC betreiben und einen durchschnittlichen Lagerbestand von mindestens 10 t VOC oder einen jährlichen Mindestumsatz von 25 t VOC nachweisen.[^49]
 
 <sup>3</sup> Die Verpflichtung oder der Nachweis ist bei der Oberzolldirektion zu hinterlegen.
 
-<sup>4</sup> Die Oberzolldirektion führt ein öffentliches Register der Personen, die eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC haben.[^38]
+<sup>4</sup> Die Oberzolldirektion führt ein öffentliches Register der Personen, die eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC haben.[^50]
 
 ###### Art. 22 Abrechnung
 
@@ -382,29 +337,46 @@ Sie kann diese Bewilligung auch Personen erteilen, die einen Stoff nach Anhang 1
 
 <sup>2</sup> Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind, muss die Abgabe nachbezahlt werden.
 
-<sup>3</sup> …[^39]
+<sup>3</sup> …[^51]
 
-<sup>4</sup> Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.[^40]
+<sup>4</sup> Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.[^52]
 
-###### Art. 22a[^41] Berichtigung der Zollanmeldung
+###### Art. 22a[^53] Berichtigung der Zollanmeldung
 
-Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absatz 3 des Zollgesetzes vom 18. März 2005[^42] beantragt, muss nachweisen, dass zum Zeitpunkt der ursprünglichen Zollanmeldung eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC vorhanden war.
+Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absatz 3 des Zollgesetzes vom 18. März 2005[^54] beantragt, muss nachweisen, dass zum Zeitpunkt der ursprünglichen Zollanmeldung eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC vorhanden war.
 
-###### Art. 22b[^43] Mangelhafte Einreichung der VOC-Bilanz
+###### Art. 22b[^55] Mangelhafte Einreichung der VOC-Bilanz
 
-<sup>1</sup> Wird die VOC-Bilanz nicht vollständig oder nicht fristgerecht eingereicht, so wird die Bewilligung nach Artikel 21 ab Beginn des kommenden Geschäftsjahres für drei Jahre sistiert.
+<sup>1</sup> …[^56]
 
-<sup>2</sup> Die Oberzolldirektion setzt eine Nachfrist an zur Nachreichung einer vollständigen VOC-Bilanz.
+<sup>2</sup> Wird die VOC-Bilanz nicht vollständig oder nicht fristgerecht eingereicht, so setzt das BAZG eine Nachfrist zur Einreichung einer ordnungsgemässen Bilanz.[^57]
 
 <sup>3</sup> Für die Abgaben, die nach Artikel 22 Absatz 2 aufgrund der nachgereichten Bilanz nachzubezahlen sind, ist ein Verzugszins geschuldet. Dieser ist ab dem Ablauf der Einreichungsfrist nach Artikel 22 Absatz 1 geschuldet.
 
 <sup>4</sup> Verstreicht die Nachfrist nach Absatz 2 unbenützt, so setzt die Oberzolldirektion die nachzubezahlende Abgabe nach pflichtgemässem Ermessen und unter Berücksichtigung der belasteten Ausgänge der Vorjahre fest.
 
+###### Art. 22c[^58] Sistierung
+
+<sup>1</sup>
+
+Das BAZG sistiert die Bewilligung für das Verpflichtungsverfahren, wenn:
+
+- a. Mitwirkungspflichten verletzt werden, insbesondere wenn die VOC-Bilanz innerhalb der Nachfrist nicht vollständig eingereicht wird; oder
+- b. die nachträgliche Zahlung der Abgabe für die vorläufig abgabebefreiten VOC gefährdet erscheint.
+
+<sup>2</sup>
+
+Die Zahlung erscheint als gefährdet, wenn insbesondere:
+
+- a. die Zahlungsfähigkeit der Bewilligungsinhaberin oder des Bewilligungsinhabers aufgrund einer Bonitätsprüfung als fraglich erscheint;
+- b. die Bewilligungsinhaberin oder der Bewilligungsinhaber mit der Zahlung in Verzug ist; oder
+- c. die Bewilligungsinhaberin oder der Bewilligungsinhaber keinen Wohnsitz in der Schweiz hat oder Anstalten trifft, den Wohn- oder Geschäftssitz oder die Betriebsstätte in der Schweiz aufzugeben oder sich im schweizerischen Handelsregister löschen zu lassen.
+
 # 8. Abschnitt: Verteilung des Abgabeertrages
 
-###### Art. 23[^44] Grundsatz
+###### Art. 23[^59] Grundsatz
 
-<sup>1</sup> Die Versicherer verteilen im Auftrag und unter Aufsicht des BAFU den Abgabeertrag an die Bevölkerung.
+<sup>1</sup> Die Versicherer verteilen im Auftrag und unter Aufsicht des BAFU den Abgabeertrag nach Abzug der Vollzugskosten an die Bevölkerung.[^60]
 
 <sup>2</sup> Die Verteilung erfolgt jeweils im übernächsten Jahr (Verteilungsjahr) gestützt auf den Jahresertrag des Erhebungsjahrs.
 
@@ -414,8 +386,8 @@ Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absa
 
 Als Versicherer gelten:
 
-- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^45] über die Krankenversicherung (KVG);
-- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^46] über die Militärversicherung (MVG).
+- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^61] über die Krankenversicherung (KVG);
+- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^62] über die Militärversicherung (MVG).
 
 <sup>5</sup>
 
@@ -424,11 +396,11 @@ Die Versicherer verteilen den Jahresertrag in gleichmässigen Beträgen auf alle
 - a. der Versicherungspflicht nach KVG oder nach Artikel 2 Absatz 1 oder 2 MVG unterstehen; und
 - b. ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 
-<sup>6</sup> An Personen, die während dem Verteilungsjahr nur zeitweise bei einem Versicherer versichert sind, werden die Beträge entsprechend dieser Zeitdauer verteilt.[^47]
+<sup>6</sup> An Personen, die während dem Verteilungsjahr nur zeitweise bei einem Versicherer versichert sind, werden die Beträge entsprechend dieser Zeitdauer verteilt.[^63]
 
-<sup>7</sup> Die Versicherer verrechnen die Beträge mit den im Verteilungsjahr fälligen Prämienrechnungen.[^48]
+<sup>7</sup> Die Versicherer verrechnen die Beträge mit den im Verteilungsjahr fälligen Prämienrechnungen.[^64]
 
-###### Art. 23a[^49] Ausrichtung an die Versicherer
+###### Art. 23a[^65] Ausrichtung an die Versicherer
 
 <sup>1</sup> Der Jahresertrag wird den Versicherern jeweils bis zum 30. Juni des Verteilungsjahres anteilsmässig ausgerichtet.
 
@@ -436,7 +408,7 @@ Die Versicherer verteilen den Jahresertrag in gleichmässigen Beträgen auf alle
 
 <sup>3</sup> Die Differenz zwischen dem ausgerichteten Anteil und der Summe der tatsächlich verteilten Beträge wird jeweils im nächsten Jahr ausgeglichen.
 
-###### Art. 23b[^50] Organisation
+###### Art. 23b[^66] Organisation
 
 <sup>1</sup>
 
@@ -445,11 +417,11 @@ Jeder Versicherer meldet dem Bundesamt für Gesundheit bis zum 20. März des Ver
 - a. die Anzahl der bei ihm versicherten Personen, die per 1. Januar des Verteilungsjahres die Voraussetzungen nach Artikel 23 Absatz 5 erfüllen;
 - b. die Summe der im Vorjahr tatsächlich verteilten Beträge.
 
-<sup>2</sup> Die Versicherer informieren die versicherten Personen anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr über die Höhe des zu verteilenden Betrages. Zusätzlich müssen sie den versicherten Personen ein vom BAFU verfasstes Merkblatt über den Ablauf der Rückverteilung zukommen lassen.[^51]
+<sup>2</sup> Die Versicherer informieren die versicherten Personen anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr über die Höhe des zu verteilenden Betrages. Zusätzlich müssen sie den versicherten Personen ein vom BAFU verfasstes Merkblatt über den Ablauf der Rückverteilung zukommen lassen.[^67]
 
-###### Art. 23c[^52] Entschädigung der Versicherer
+###### Art. 23c[^68] Entschädigung der Versicherer
 
-Für die Entschädigung der Versicherer gilt Artikel 123 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^53].
+Für die Entschädigung der Versicherer gilt Artikel 123 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^69].
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -461,9 +433,9 @@ Personen, die VOC herstellen, müssen sich innerhalb von drei Monaten seit Inkra
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-<sup>2</sup> Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.[^54]
+<sup>2</sup> Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.[^70]
 
-# Übergangsbestimmung der Änderung vom 27. Juni 2012[^55]
+# Übergangsbestimmung der Änderung vom 27. Juni 2012[^71]
 
 Das Gesuch um Genehmigung des Massnahmenplans im Hinblick auf eine Abgabebefreiung im Jahr 2013 ist spätestens am 30. April 2013 einzureichen.
 
@@ -475,11 +447,11 @@ Anhang 1
 
 ## 1 Stoffe
 
-| Zolltarif-Nr.<sup>[^56]</sup> | Stoff(e) | CAS-Nummer |
+| Zolltarif-Nr.<sup>[^72]</sup> | Stoff(e) | CAS-Nummer |
 |---|---|---|
 | 2914.1100 | Aceton | 67-64-1 |
 | 2707.1090 + 2902.2090 | Benzol | 71-43-2 |
-| ex[^57] 2915.3980 | Benzylacetat | 140-11-4 |
+| ex[^73] 2915.3980 | Benzylacetat | 140-11-4 |
 | 2906.2100 | Benzylalkohol (Phenylmethanol) | 100-51-6 |
 | ex 2909.1999 | **Bis(2-ethoxyethyl)ether**(Diethylenglykoldiethylether, Diethyldiglykol) | 112-36-7 |
 | ex 2909.1999 | **Bis(2-methoxyethyl)ether** (Diethylenglykoldimethylether, Dimethyldiglykol) | 111-96-6 |
@@ -561,7 +533,7 @@ Anhang 1
 
 ## 2 Stoffgruppen
 
-| Zolltarif-Nr.<sup>[^58]</sup> | Stoffgruppe(n) | CAS-Nummer |
+| Zolltarif-Nr.<sup>[^74]</sup> | Stoffgruppe(n) | CAS-Nummer |
 |---|---|---|
 | 2707.5090 | **Aromatische KW-Gemische**(u.a. Solvent Naphtha)* | diverse |
 | ex 2909.4999 | Butoxypropanole (Isomerengemische) | diverse |
@@ -580,7 +552,7 @@ Anhang 2
 
 # Produkte-Positivliste (der Abgabe unterstellte flüchtige <br>organische Verbindungen, VOC)
 
-| Zolltarif-Nr.<sup>[^59]</sup> |  | Produkt(e)/Produktegruppe(n) |
+| Zolltarif-Nr.<sup>[^75]</sup> |  | Produkt(e)/Produktegruppe(n) |
 |---|---|---|
 | ex | 2207. | Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt; zu anderen als zu Trink- oder Genusszwecken |
 |  | 1000 | [tab]– Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol<br>oder mehr |
@@ -1053,10 +1025,7 @@ Gebinde, die VOC enthalten, sind mit einer passenden Abdeckung auszurüsten.
 
 #### 115 Dokumentation
 
-<sup>1</sup> Es muss eine aktuelle Bestandsaufnahme der Quellen diffuser VOC-Emissionen sowie der Zu- und Abluftströme vorhanden sein. Diese beinhaltet insbesondere:
-
-- a. einen Lüftungsplan;
-- b. eine quantitative Abschätzung der Emissionen je Quelle.
+<sup>1</sup> Es muss eine aktuelle Bestandesaufnahme der Quellen diffuser VOC-Emissionen sowie der Zu- und Abluftströme vorhanden sein. Diese beinhaltet insbesondere eine quantitative Abschätzung der Emissionen je Quelle.
 
 <sup>2</sup> Diffuse VOC-Emissionen sind zu begründen.
 
@@ -1080,66 +1049,82 @@ Anforderungen nach diesem Anhang können auf Gesuch durch andere Anforderungen e
 
 <sup>1</sup> Das BAFU erlässt zur Konkretisierung der Anforderungen nach diesem Anhang branchenspezifische Richtlinien. Diese können branchenspezifisch zusätzliche Anforderungen vorsehen.
 
-<sup>2</sup> Es passt die Richtlinien alle fünf Jahre an.
+<sup>2</sup> Es passt die Richtlinien der technischen Entwicklung an.
 
-<sup>3</sup> Beim Erlass und bei der Anpassung der Richtlinien hört es die betroffenen Wirtschaftszweige und die Kantone an und berücksichtigt die technische Entwicklung.
+<sup>3</sup> Beim Erlass und bei der Anpassung der Richtlinien hört es vorgängig die betroffenen Wirtschaftszweige und die Kantone an.
 
 [^1]: SR 814.01
 [^2]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst.
-[^4]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^5]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
-[^6]: Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785). Diese Änd. wurde im ganzen Text vorgenommen.
-[^7]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^8]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^3]: Aufgehoben durch Ziff. I der V vom 23. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 160).
+[^4]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^5]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^6]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^7]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
+[^8]: Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785). Diese Änd. wurde im ganzen Text vorgenommen.
 [^9]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^10]: SR 814.318.142.1
-[^11]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^12]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 573).
-[^13]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 573).
-[^14]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 573).
-[^15]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^16]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^17]: Fassung gemäss Ziff. I der V des UVEK vom 28. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4923).
-[^18]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^19]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3785). Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^20]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^10]: Ausdruck gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^11]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^12]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^13]: Aufgehoben durch Ziff. I der V vom 23. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 160).
+[^14]: Ausdruck gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^15]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^16]: SR 814.318.142.1
+[^17]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^18]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 573).
+[^19]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160). Die Berichtigung vom 25. Nov. 2022 von Bst. e betrifft nur den französischen Text (AS 2022 714).
+[^20]: Aufgehoben durch Ziff. I der V vom 23. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 160).
 [^21]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^22]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^23]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^24]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^25]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^26]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^27]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^28]: Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^29]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
-[^30]: Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
-[^31]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
-[^32]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^22]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3785). Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^23]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3785). Aufgehoben durch Ziff. I der V vom 23. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 160).
+[^24]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^25]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^26]: Aufgehoben durch Ziff. I der V vom 23. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 160).
+[^27]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^28]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^29]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^30]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017 (AS 2017 5953). Aufgehoben durch Ziff. I der V vom 23. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 160).
+[^31]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017 (AS 2017 5953). Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^32]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
 [^33]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^34]: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3117).
-[^35]: Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3049). Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 3785).
-[^36]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^37]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^38]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^39]: Aufgehoben durch Ziff. I der V vom 2. April 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 1765).
-[^40]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^41]: Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^42]: SR 631.0
-[^43]: Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Juni 2008 (AS 2008 1765)
-[^44]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012, mit Ausnahme von Abs. 7 erster Satz, in Kraft seit 1. Jan. 2011 (AS 2011 1951).
-[^45]: SR 832.10
-[^46]: SR 833.1
-[^47]: Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
-[^48]: Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
-[^49]: Eingefügt durch Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
-[^50]: Ursprünglich Art. 23a. Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
-[^51]: Fassung gemäss Ziff. III 2 der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^52]: Ursprünglich Art. 23b. Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 1951). Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
-[^53]: SR 641.711
-[^54]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^55]: AS 2012 3785
-[^56]: SR 632.10 Anhang
-[^57]: «ex» bedeutet «daraus», d.h. nur die explizit genannten Stoffe dieser Zolltarif-Nummer unterliegen der VOC-Abgabe.
-[^58]: SR 632.10 Anhang
-[^59]: SR 632.10 Anhang
+[^34]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^35]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^36]: Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^37]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^38]: Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^39]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^40]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^41]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^42]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^43]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^44]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^45]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^46]: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3117).
+[^47]: Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3049). Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 3785).
+[^48]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^49]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^50]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^51]: Aufgehoben durch Ziff. I der V vom 2. April 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 1765).
+[^52]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^53]: Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^54]: SR 631.0
+[^55]: Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Juni 2008 (AS 2008 1765)
+[^56]: Aufgehoben durch Ziff. I der V vom 23. Febr. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 160).
+[^57]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^58]: Eingefügt durch Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^59]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012, mit Ausnahme von Abs. 7 erster Satz, in Kraft seit 1. Jan. 2011 (AS 2011 1951).
+[^60]: Fassung gemäss Ziff. I der V vom 23. Febr. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 160).
+[^61]: SR 832.10
+[^62]: SR 833.1
+[^63]: Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^64]: Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^65]: Eingefügt durch Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^66]: Ursprünglich Art. 23a. Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
+[^67]: Fassung gemäss Ziff. III 2 der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^68]: Ursprünglich Art. 23b. Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 1951). Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^69]: SR 641.711
+[^70]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^71]: AS 2012 3785
+[^72]: SR 632.10 Anhang
+[^73]: «ex» bedeutet «daraus», d.h. nur die explizit genannten Stoffe dieser Zolltarif-Nummer unterliegen der VOC-Abgabe.
+[^74]: SR 632.10 Anhang
+[^75]: SR 632.10 Anhang
