@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "651.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215439/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14024"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung
-vom 7. Dezember 1999 (Stand 1. Mai 2022)
+vom 7. Dezember 1999 (Stand 1. Januar 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -101,7 +101,7 @@ b) Waldregion 2: politische Gemeinden Thal, Rheineck, St.Margrethen, Au, Berneck
 Oberriet, Rüthi, Sennwald, Gams, Grabs, Buchs, Sevelen und Wartau;
 c) Waldregion 3: politische Gemeinden Sargans, Vilters-Wangs, Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt und Quarten;
 d)* Waldregion 4: politische Gemeinden Amden, Weesen, Schänis, Benken, Kaltbrunn, Gommiswald, Uznach, Schmerikon, Rapperswil-Jona und Eschenbach;
-e)* Waldregion 5: politische Gemeinden Wildhaus-Alt St.Johann, Nesslau, EbnatKappel, Wattwil, Lichtensteig, Oberhelfenschwil, Neckertal, Hemberg, Mosnang und Bütschwil-Ganterschwil.
+e)* Waldregion 5: politische Gemeinden Wildhaus-Alt St.Johann, Nesslau, EbnatKappel, Wattwil, Lichtensteig, Neckertal, Mosnang und Bütschwil-Ganterschwil.
 1
 
 4
@@ -886,6 +886,7 @@ Art. 5
 Art. 5, Abs. 1, a)
 Art. 5, Abs. 1, d)
 Art. 5, Abs. 1, e)
+Art. 5, Abs. 1, e)
 Art. 6
 Art. 7
 Art. 8
@@ -920,7 +921,6 @@ Art. 21, Abs. 1, g)
 Art. 21, Abs. 1, h)
 Art. 21, Abs. 2
 Art. 22
-Art. 22, Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -932,35 +932,35 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
 geändert
 aufgehoben
 aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
 geändert
 aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
 geändert
 aufgehoben
 eingefügt
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 
@@ -970,6 +970,7 @@ nGS-Fundstelle
 2022-004
 2022-004
 2022-004
+2022-061
 41–81
 41–81
 41–81
@@ -1004,7 +1005,6 @@ nGS-Fundstelle
 2022-004
 2022-004
 41–81
-2022-004
 
 Erlassdatum
 07.12.1999
@@ -1012,6 +1012,7 @@ Erlassdatum
 11.01.2022
 11.01.2022
 11.01.2022
+06.12.2022
 07.11.2006
 07.11.2006
 07.11.2006
@@ -1046,7 +1047,6 @@ Erlassdatum
 11.01.2022
 11.01.2022
 07.11.2006
-11.01.2022
 
 Vollzugsbeginn
 01.01.2000
@@ -1054,6 +1054,7 @@ keine Angabe
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2023
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1088,12 +1089,12 @@ keine Angabe
 01.05.2022
 01.05.2022
 keine Angabe
-01.05.2022
 
 15
 
 651.11
 Bestimmung
+Art. 22, Abs. 2
 Art. 22, Abs. 3
 Art. 23, Abs. 1
 Art. 23, Abs. 3
@@ -1122,6 +1123,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1134,6 +1136,7 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+2022-004
 2022-004
 2022-004
 2022-004
@@ -1157,6 +1160,7 @@ Erlassdatum
 11.01.2022
 11.01.2022
 11.01.2022
+11.01.2022
 07.11.2006
 07.11.2006
 07.11.2006
@@ -1174,6 +1178,7 @@ Erlassdatum
 07.11.2006
 
 Vollzugsbeginn
+01.05.2022
 01.05.2022
 01.05.2022
 01.05.2022
@@ -1214,7 +1219,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 nGS-Fundstelle
 35-10
@@ -1236,7 +1240,6 @@ nGS-Fundstelle
 41–81
 41–81
 41–81
-43–24
 43–24
 
 * Änderungstabelle - Nach Erlassdatum
@@ -1260,7 +1263,6 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
-11.12.2007
 11.12.2007
 
 16
@@ -1286,7 +1288,6 @@ keine Angabe
 01.01.2009
 01.01.2009
 keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
@@ -1309,10 +1310,10 @@ Art. 36ter
 Art. 36quater
 Art. 36quinquies
 Art. 35bis
-Art. 35ter
 
 651.11
 Erlassdatum
+11.12.2007
 11.12.2007
 19.05.2015
 19.05.2015
@@ -1350,8 +1351,10 @@ Erlassdatum
 11.01.2022
 11.01.2022
 11.01.2022
+06.12.2022
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 01.04.2016
 01.04.2016
@@ -1389,8 +1392,10 @@ keine Angabe
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2023
 
 Bestimmung
+Art. 35ter
 Art. 35quater
 Art. 35ter, Abs. 1, c)
 Art. 35ter, Abs. 1, d)
@@ -1428,9 +1433,11 @@ Art. 22, Abs. 2
 Art. 22, Abs. 3
 Art. 23, Abs. 1
 Art. 23, Abs. 3
+Art. 5, Abs. 1, e)
 
 Änderungstyp
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1462,6 +1469,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1469,6 +1477,7 @@ geändert
 geändert
 
 nGS-Fundstelle
+43–24
 43–24
 2015-064
 2015-064
@@ -1506,6 +1515,7 @@ nGS-Fundstelle
 2022-004
 2022-004
 2022-004
+2022-061
 
 17
 
