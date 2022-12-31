@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp)"
 short: "OEp"
 lang: "fr"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220901-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la lutte contre les maladies transmissibles de l’homme
 
 (Ordonnance sur les épidémies, OEp)
 
-du 29 avril 2015 (État le 1<sup>er</sup> septembre 2022)
+du 29 avril 2015 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -680,8 +680,7 @@ La Confédération prend en charge les coûts des vaccinations contre le COVID-1
 - c.
   les personnes qui ne sont assurées contre les maladies ni conformément à l’art. 3 LAMal, ni conformément à la LAM, mais qui font partie de l’une des catégories de personnes suivantes:
   - 1. les personnes qui ont leur domicile ou leur résidence habituelle en Suisse,
-  - 2. les personnes qui exercent une activité lucrative en tant que frontaliers en Suisse,
-  - 3. les Suisses de l’étranger et les membres de leur famille proche n’ayant pas la nationalité suisse avec lesquels ils font ménage commun.
+  - 2. les personnes qui exercent une activité lucrative en tant que frontaliers en Suisse.
 
 <sup>2</sup>
 
@@ -732,8 +731,7 @@ Pour la fin des mois de mars, juin, septembre et décembre, les pharmaciens tran
 La Confédération prend en charge les coûts des vaccinations contre le COVID-19 qui sont effectuées pour les personnes suivantes:
 
 - a. les personnes qui ont leur domicile ou leur résidence habituelle en Suisse;
-- b. les personnes qui exercent une activité lucrative en tant que frontaliers en Suisse;
-- c. les Suisses de l’étranger et les membres de leur famille proche n’ayant pas la nationalité suisse avec lesquels ils font ménage commun.
+- b. les personnes qui exercent une activité lucrative en tant que frontaliers en Suisse.
 
 <sup>2</sup> Elle ne prend en charge les coûts visés à l’al. 1 que pour les personnes qui ne sont assurées contre les maladies ni conformément à l’art. 3 LAMal[^18], ni conformément à la LAM[^19].
 
@@ -741,7 +739,7 @@ La Confédération prend en charge les coûts des vaccinations contre le COVID-1
 
 Elle prend en charge les coûts uniquement si les fournisseurs de prestations:
 
-- a. sont mandatés par le canton pour effectuer les vaccinations contre le <br> COVID-19, et
+- a. sont mandatés par le canton pour effectuer les vaccinations contre le COVID-19, et
 - b. remplissent les exigences du canton concernant l’utilisation du logiciel indiqué pour la prise de rendez-vous, la saisie des données, la documentation et l’élaboration du rapport en vue du monitorage de la vaccination.
 
 <sup>4</sup>
@@ -774,17 +772,17 @@ Le montant visé à l’al. 4 couvre l’ensemble des prestations liées à la v
 
 ###### Art. 64d<sup>bis</sup>[^21] Système d’auto-prise en charge des coûts des vaccinations contre le COVID-19
 
-<sup>1</sup> Si la remise des vaccins destinés à la vaccination contre le COVID-19 acquis conformément à l’art. 44, al. 1, LEp, y compris les doses de rappel, est effectuée hors recommandation des autorités et que l’objectif n’est pas de lutter contre les maladies transmissibles, la Confédération peut, contre paiement, les mettre à la disposition de la population.
+<sup>1</sup> La Confédération peut mettre à disposition, contre paiement, des vaccins destinés à la vaccination contre le COVID-19 acquis conformément à l’art. 44, al. 1, LEp, y compris les doses de rappel, pour la vaccination des personnes visées à l’art. 64*a*, al. 1, effectuée hors recommandation des autorités et sans objectif de lutte contre les maladies transmissibles. Elle peut aussi mettre lesdits vaccins à disposition pour la vaccination d’autres personnes, contre paiement, sous réserve de disponibilité suffisante pour les personnes visées à l’art. 64*a*, al. 1.
 
-<sup>2</sup> Les centres de vaccination versent un montant forfaitaire à la Confédération pour le vaccin, la logistique, le matériel de vaccination et les coûts administratifs supplémentaires. Le montant forfaitaire s’élève à 26 francs par vaccination.
+<sup>2</sup> Les centres de vaccination versent un montant forfaitaire à la Confédération pour le vaccin, la logistique, le matériel de vaccination et les coûts administratifs supplémentaires. Le montant forfaitaire s’élève à 30 francs par vaccination.
 
-<sup>3</sup> Pour la fin des mois de juin, septembre et décembre, les centres de vaccination transmettent à l’autorité cantonale compétente la liste des vaccinations au sens de l’al. 1 qui ont été effectuées.
+<sup>3</sup> Pour la fin des mois de mars, juin, septembre et décembre, les centres de vaccination transmettent à l’autorité cantonale compétente la liste des vaccinations au sens de l’al. 1 qui ont été effectuées.
 
-<sup>4</sup> L’autorité cantonale compétente contrôle la plausibilité de la liste en fonction des doses de vaccin livrées au centre de vaccination, vérifie qu’elle est complète et l’envoie par voie électronique à l’institution commune dans les 10 premiers jours ouvrables du mois suivant la période de décompte.
+<sup>4</sup> L’autorité cantonale compétente contrôle la plausibilité de la liste en fonction des doses de vaccin distribuées dans le centre de vaccination, vérifie qu’elle est complète et l’envoie par voie électronique à l’institution commune dans les 10 premiers jours ouvrables du mois suivant la période de décompte.
 
 <sup>5</sup> Au plus tard le 20<sup>e</sup> jour ouvrable du mois qui suit la période de décompte, l’institution commune adresse aux centres de vaccination une facture pour le montant forfaitaire prévu à l’al. 2.
 
-- [tab] <sup>6</sup> Après réception du paiement des centres de vaccination, elle verse chaque trimestre le montant total à l’OFSP.
+<sup>6</sup> Après réception du paiement des centres de vaccination, elle verse chaque trimestre le montant total à la Confédération.
 
 <sup>7</sup> L’OFSP rembourse à l’institution commune ses frais d’administration conformément à l’art. 64*b*, al. 6.
 
@@ -1205,7 +1203,7 @@ Les personnes suivantes ont accès au module «gestion des contacts» lorsque ce
 
 - a. collaborateurs de la division Maladies transmissibles de l’OFSP;
 - b. accès en ligne: médecins cantonaux et collaborateurs des services des médecins cantonaux;
-- c. accès en ligne: délégué du Conseil fédéral pour le Service sanitaire coordonné (SSC) et collaborateurs du bureau du SSC et du Service médico-militaire.
+- c.[^42] accès en ligne: collaborateurs du bureau du Service sanitaire coordonné et du Service médico-militaire.
 
 <sup>2</sup> Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et effacer des données dans le module «gestion des contacts».
 
@@ -1219,7 +1217,7 @@ Les personnes suivantes ont accès au module «gestion des contacts» lorsque ce
 
 ###### Art. 96 Sécurité des données
 
-La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^42].
+La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^43].
 
 ###### Art. 97 Journalisation
 
@@ -1291,7 +1289,7 @@ Les cantons veillent au respect des dispositions suivantes:
 
 <sup>1</sup> Les autorités d’exécution cantonales et fédérales collaborent dans la mesure de leurs compétences respectives, en particulier dans les domaines suivants: la préparation, l’information, le dépistage et la surveillance des maladies, les mesures visant le transport international de personnes et la coopération internationale.
 
-<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^43].
+<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^44].
 
 ###### Art. 104 Rapports
 
@@ -1330,15 +1328,15 @@ L’OFSP collabore avec les autorités fédérales et cantonales compétentes po
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^44];
-- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^45];
-- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^46];
-- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^47];
-- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^48];
-- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^49];
-- 7. ordonnance du 13 janvier 1999 sur la déclaration[^50];
-- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^51];
-- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^52].
+- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^45];
+- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^46];
+- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^47];
+- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^48];
+- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^49];
+- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^50];
+- 7. ordonnance du 13 janvier 1999 sur la déclaration[^51];
+- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^52];
+- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^53].
 
 ###### Art. 108 Dispositions transitoires
 
@@ -1346,7 +1344,7 @@ Les ordonnances suivantes sont abrogées:
 
 <sup>2</sup> Les autorisations de vaccination contre la fièvre jaune restent valables jusqu’à leur échéance, mais elles expirent au plus tard deux ans après l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 108a[^53] Disposition transitoire relative à la modification du 24 août 2022
+###### Art. 108a[^54] Disposition transitoire relative à la modification du 24 août 2022
 
 Les factures groupées visées aux art. 64*h*, al. 1, et 64*j*, al. 1, doivent être transmises à l’autorité cantonale compétente pour la première fois à la fin décembre 2022.
 
@@ -1377,7 +1375,7 @@ Annexe 1
 - 3.
   Elle prend en charge les coûts uniquement dans les cas suivants:
   - a.
-    si les médicaments sont ordonnés par les fournisseurs de prestations au sens de la LAMal[^54] suivants:
+    si les médicaments sont ordonnés par les fournisseurs de prestations au sens de la LAMal[^55] suivants:
     - 1. médecins,
     - 2. hôpitaux;
   - b.
@@ -1405,7 +1403,6 @@ Annexe 2
     qui sont traitées:
     - 1. dans le cadre de l’indication autorisée, ou
     - 2. avant l’autorisation, mais selon les recommandations des sociétés médicales responsables et compte tenu des données épidémiologiques.
-    - [tab]
 
 [^1]: RS 818.101
 [^2]: Nouvelle teneur selon le ch. III 2 de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
@@ -1417,17 +1414,17 @@ Annexe 2
 [^8]: RS 0.818.103
 [^9]: RS 0.818.103
 [^10]: RS 0.818.103
-[^11]: Introduit par le ch. I de l’O du 27 janv. 2021 (RO 2021 53). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 825).
+[^11]: Introduit par le ch. I de l’O du 27 janv. 2021 (RO 2021 53). Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur du 1er janv. au 31 déc. 2023 (RO 2022 835).
 [^12]: RS 832.10
 [^13]: RS 833.1
-[^14]: Consultable sous www.fphch.org/fr/web/fph/vaccination-et-prélèvements-sanguins.
-[^15]: Introduit par le ch. I de l’O du 27 janv. 2021 (RO 2021 53). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 825).
+[^14]: Consultable sous www.fphch.org/fr/web/fph/vaccination-et-prélèvements-sanguins
+[^15]: Introduit par le ch. I de l’O du 27 janv. 2021 (RO 2021 53). Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur du 1er janv. au 31 déc. 2023 (RO 2022 835).
 [^16]: RS 832.10
-[^17]: Introduit par le ch. I de l’O du 3 fév. 2021 (RO 2021 66). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 825).
+[^17]: Introduit par le ch. I de l’O du 3 fév. 2021 (RO 2021 66). Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur du 1er janv. au 31 déc. 2023 (RO 2022 835).
 [^18]: RS 832.10
 [^19]: RS 833.1
-[^20]: Introduit par le ch. I de l’O du 3 nov. 2021 (RO 2021 648). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 825).
-[^21]: Introduit par le ch. I de l’O du 10 juin 2022, en vigueur du 11 juin au 31 déc. 2022 (RO 2022 345).
+[^20]: Introduit par le ch. I de l’O du 3 nov. 2021 (RO 2021 648). Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur du 1er janv. au 31 déc. 2023 (RO 2022 835).
+[^21]: Introduit par le ch. I de l’O du 10 juin 2022 (RO 2022 345). Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur du 1er janv. au 31 déc. 2023 (RO 2022 835).
 [^22]: Introduit par le ch. I de l’O du 16 fév. 2022 (Prise en charge des coûts des médicaments utilisés pour le traitement du COVID-19), en vigueur depuis le 17 fév. 2022 (RO 2022 95).
 [^23]: RS 832.10
 [^24]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2022, en vigueur depuis le 20 mai 2022 (RO 2022 345).
@@ -1448,16 +1445,17 @@ Annexe 2
 [^39]: RS 811.11
 [^40]: RS 510.911
 [^41]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur jusqu’au 30 juin 2022 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
-[^42]: RS 235.11
-[^43]: RS 0.818.103
-[^44]: [RO 2002 3902]
-[^45]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
-[^46]: [RO 1974 1103; 2003 4837]
-[^47]: [RO 2005 6643]
-[^48]: [RO 2003 4839; 2009 2805]
-[^49]: [RO 1976 2820]
-[^50]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
-[^51]: [RO 1985 1997; 2006 4705 ch. II 83]
-[^52]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
-[^53]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
-[^54]: RS 832.10
+[^42]: Nouvelle teneur selon le ch. II 3 de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 570).
+[^43]: RS 235.11
+[^44]: RS 0.818.103
+[^45]: [RO 2002 3902]
+[^46]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
+[^47]: [RO 1974 1103; 2003 4837]
+[^48]: [RO 2005 6643]
+[^49]: [RO 2003 4839; 2009 2805]
+[^50]: [RO 1976 2820]
+[^51]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
+[^52]: [RO 1985 1997; 2006 4705 ch. II 83]
+[^53]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
+[^54]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
+[^55]: RS 832.10
