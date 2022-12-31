@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.111"
 title: "Verordnung über die Arbeitsverhältnisse des Staatspersonals"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/220604/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14497"
 format: "pdf"
 ---
@@ -739,7 +739,7 @@ Jahresgrundlohn über Fr. 130'000.-- haben grundsätzlich keinen
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 15
 
@@ -782,7 +782,7 @@ Ferien anteilmässig berechnet.
 2 Ordnungsgemäss durch ärztliches Zeugnis gemeldete Krankheit
 oder Unfall unterbricht die Ferien, wenn der Erholungszweck vereitelt wird.
 3 Übersteigt die Abwesenheit infolge von Militärdienst oder anderen
-Dienstleistungen, bezahltem Urlaub (ausgenommen Schwangerschafts- bzw. Mutterschaftsurlaub sowie Vaterschaftsurlaub, Betreuungsurlaub für gesundheitlich schwer beeinträchtigte Kinder),
+Dienstleistungen, bezahltem Urlaub (ausgenommen Schwangerschafts- bzw. Mutterschafts-, Vaterschafts-, Adoptions- oder Betreuungsurlaub für gesundheitlich schwer beeinträchtigte Kinder),
 
 Schaffhauser Rechtsbuch 1997
 
@@ -791,7 +791,7 @@ Personalverordnung
 180.111
 
 Krankheit, Unfall oder Schwangerschaft im Kalenderjahr drei Monate oder dauert sie zusammenhängend mehr als drei Monate, so reduziert sich der Ferienanspruch für jeden weiteren ganzen Monat
-Abwesenheit um je einen Zwölftel. 19)
+Abwesenheit um je einen Zwölftel. 21)
 § 37
 Eine finanzielle Abgeltung der Ferien ist nur möglich, wenn die Finanzielle
 für
@@ -836,7 +836,7 @@ c) die Krankenanstalten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 17
 
@@ -1005,7 +1005,7 @@ mehr bzw. nur im Ausmass der erbrachten Arbeit. Wird das Arbeitsverhältnis bei 
 2 für das neue Pensum.
 
 § 43
-Für die Berechnung der Lohnzahlung bei Krankheit und Unfall ist Berechnung,
+1 Für die Berechnung der Lohnzahlung bei Krankheit und Unfall ist Berechnung,
 von
 die tägliche Soll-Arbeitszeit, bei Mitarbeiterinnen und Mitarbeitern Anrechnung
 Leistungen,
@@ -1026,7 +1026,7 @@ b) die Mitarbeiterin oder der Mitarbeiter den Unfall oder die Krankheit, welche 
 5
 Ist ein Dritter für die Krankheit oder den Unfall der Mitarbeiterin
 oder dem Mitarbeiter gegenüber schadenersatzpflichtig, so geht
-der Anspruch der geschädigten Person bis zur Höhe der erbrach1
+der Anspruch der geschädigten Person bis zur Höhe der erbrach-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1114,31 +1114,42 @@ Sie können eine abweichende Aufteilung des Urlaubs wählen.
 6 Taggeldleistungen der EO fallen dem Arbeitgeber zu.
 1
 
+§ 44c 22)
+1 Wer eine Adoptionsentschädigung gemäss Art. 16t - 16x EOG Adoptionsurlaub
+bekommt, hat analog zum EOG Anspruch auf einen bezahlten Urlaub von höchstens zwei Wochen (zehn Arbeitstagen).
+2 Dieser Urlaub ist binnen eines Jahres nach der Aufnahme des
+Kindes wochen- oder tageweise zu beziehen.
+3
+Bei einer gemeinsamen Adoption entsteht nur ein Anspruch. Teilen die Eltern den Adoptionsurlaub auf, so hat jeder Elternteil Anspruch auf Lohnzahlung während seines Urlaubes.
+4
+Taggeldleistungen der EO fallen dem Arbeitgeber zu.
+
 § 45
-Während des obligatorischen Militärdienstes wird der volle Lohn Lohnzahlung
+1 Während des obligatorischen Militärdienstes wird der volle Lohn Lohnzahlung
 während Militärausgerichtet. Vorbehalten bleibt § 46.
 und anderen
 2 Als obligatorischer Militärdienst gilt jede Dienstleistung, zu wel- Dienstpflichten
 cher der Mitarbeiter auf Grund des Bundesrechtes verpflichtet werden kann, einschliesslich Kaderschulen und Beförderungsdienste.
 Dem Militärdienst gleichstellt sind der Zivildienst, der Zivilschutzdienst und der Feuerwehrdienst.
-3 Mitarbeiterinnen, die in der Armee, im Rotkreuzdienst oder im Zivilschutz Dienst leisten, haben ebenfalls Anspruch auf den vollen
-Lohn.
-4 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungs- oder Hilfsdiensten (Bevölkerungsschutz),
-auch im Ausland, können die vorstehenden Bestimmungen sinngemäss angewendet werden.
-5
-Die Erwerbsausfallentschädigung fällt bis zur Höhe der Lohnzahlung an den Arbeitgeber.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 23
 
 180.111
 
 Personalverordnung
+3 Mitarbeiterinnen, die in der Armee, im Rotkreuzdienst oder im Zivilschutz Dienst leisten, haben ebenfalls Anspruch auf den vollen
+Lohn.
+4
+Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungs- oder Hilfsdiensten (Bevölkerungsschutz),
+auch im Ausland, können die vorstehenden Bestimmungen sinngemäss angewendet werden.
+5
+Die Erwerbsausfallentschädigung fällt bis zur Höhe der Lohnzahlung an den Arbeitgeber.
 
+§ 46
 Voraussetzung
 für Lohnzahlung
 
@@ -1147,31 +1158,27 @@ der Beförderungsdienste vorgesehenen Lohnanteile werden nur
 gewährt, wenn sich die Mitarbeiterin oder der Mitarbeiter unterschriftlich verpflichtet, mindestens während der doppelten Zeit des
 geleisteten Militärdienstes im bisherigen Arbeitsverhältnis zu bleiben. Erfolgt der Austritt aus dem Staatsdienst vorzeitig, so ist der
 Lohn anteilmässig zurückzuerstatten. Der Arbeitgeber ist berechtigt, den noch geschuldeten Bezug mit dem Lohnguthaben zu verrechnen.
-2
-Für freiwillige Dienstleistungen (Militärdienst, Zivilschutz, J+SKurse, ausserschulische Jugendarbeit, Eidg. JungschützenleiterKurse usw.) können das zuständige Departement bzw. die Staatskanzlei im Einvernehmen mit dem Personalamt, die Gerichte sowie
+2 Für freiwillige Dienstleistungen (Militärdienst, Zivilschutz, J+SKurse, ausserschulische Jugendarbeit, Eidg. JungschützenleiterKurse usw.) können das zuständige Departement bzw. die Staatskanzlei im Einvernehmen mit dem Personalamt, die Gerichte sowie
 die Anstalten bis zu zehn Tagen bezahlten und darüber hinaus unbezahlten Urlaub pro Jahr gewähren. Bei unbezahltem Urlaub erhält die beurlaubte Person die volle Erwerbsausfallentschädigung.
-3
-Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, Dauer und
+3 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, Dauer und
 Art des bevorstehenden Militär-, Zivil- oder Zivilschutzdienstes der
 vorgesetzten Stelle frühzeitig zu melden. Diese ist dafür verantwortlich, dass die Meldekarte für den Erwerbsersatz an die zuständige Abrechnungsstelle weitergeleitet wird.
 
-§ 46
-1
-
-§ 47
 Unfallversicherung
-
-24
 
 Das Finanzdepartement schliesst zur Durchführung der obligatorischen Unfallversicherung der Mitarbeiterinnen und Mitarbeiter einen Vertrag mit einem anerkannten Versicherer ab, soweit die Versicherung nicht der Schweizerischen Unfallversicherungsanstalt
 unterliegt.
-2
-Es kann Zusatzversicherungen abschliessen oder anbieten.
+2 Es kann Zusatzversicherungen abschliessen oder anbieten.
 3 Die Mitarbeiterinnen und Mitarbeiter tragen die Hälfte der Prämien
 für die Nichtberufsunfallversicherung gemäss dem jeweils tiefsten
 Ansatz der eingesetzten Versicherer. 12)
-4
-Vorbehalten bleiben besondere Regelungen in den Krankenanstalten mit Zustimmung des Regierungsrates.
+
+1
+
+§ 47
+
+24
+
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -1179,6 +1186,9 @@ Schaffhauser Rechtsbuch 1997
 180.111
 
 Personalverordnung
+Vorbehalten bleiben besondere Regelungen in den Krankenanstalten mit Zustimmung des Regierungsrates.
+
+4
 
 6. Abschnitt:
 
@@ -1215,37 +1225,38 @@ Kosten für Unterkunft und
 Verpflegung
 Lohnzahlung
 
+Schaffhauser Rechtsbuch 1997
+
 Interessengrad:
 1
 2
 bis zu
 bis zu
-
-unbezahlter
-Urlaub
-2 Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle
-im Einvernehmen mit dem Personaldienst.
-3 Soweit eine Rückzahlung in Frage kommt und nichts anderes geregelt ist, dürfen Zahlungen erst erfolgen, wenn die DienststellenleiSchaffhauser Rechtsbuch 1997
-
 100 %
 100 %
-
-3
 
 50 %
 100 %
 
-1/2022
+3
+
+unbezahlter
+Urlaub
+1/2023
 
 25
 
 180.111
 
 Personalverordnung
-terin oder der Dienststellenleiter mit der Mitarbeiterin oder dem Mitarbeiter und im Einvernehmen mit dem Personaldienst eine schriftliche Vereinbarung geschlossen hat. Diese enthält die Einzelheiten
+Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle
+im Einvernehmen mit dem Personaldienst.
+3
+Soweit eine Rückzahlung in Frage kommt und nichts anderes geregelt ist, dürfen Zahlungen erst erfolgen, wenn die Dienststellenleiterin oder der Dienststellenleiter mit der Mitarbeiterin oder dem Mitarbeiter und im Einvernehmen mit dem Personaldienst eine schriftliche Vereinbarung geschlossen hat. Diese enthält die Einzelheiten
 der Weiterbildung oder des Urlaubs sowie einer allfälligen Rückzahlung.
-§ 50
+2
 
+§ 50
 Rückzahlungspflicht
 
 26
@@ -1265,7 +1276,8 @@ nicht bestanden wurde. Vorbehalten bleibt Abs. 3.
 nicht zu Prüfungen antritt oder wenn eine Weiterbildung mit einem
 formellen Abschluss nicht bestanden wird, weil die zumutbaren Anstrengungen nicht unternommen wurden.
 4 Die Zweijahresfrist gemäss Abs. 2 kann ausnahmsweise verlängert werden. Die Fristverlängerung muss in der schriftlichen Vereinbarung enthalten sein.
-5 Vorbehalten bleiben besondere Regelungen des Regierungsrates
+5
+Vorbehalten bleiben besondere Regelungen des Regierungsrates
 sowie der Krankenanstalten mit Zustimmung der Departementsvorsteherin oder des Departementsvorstehers.
 1
 
@@ -1322,7 +1334,7 @@ am 1. November 2005 (Amtsblatt 2005, S. 1259).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 27
 
@@ -1353,6 +1365,10 @@ ersten Jahr nach Inkrafttreten kann nicht garantiert werden.
 1. Juli 2021 (Amtsblatt 2021, S. 1214).
 20) Eingefügt durch RRB vom 22. Juni 2021, in Kraft getreten am 1. Juli
 2021 (Amtsblatt 2021, S. 1214).
+21) Fassung gemäss RRB vom 6. Dezember 2022, in Kraft getreten am
+1. Januar 2023 (Amtsblatt 2022, S. 2224).
+22) Eingefügt durch RRB vom 6. Dezember 2022, in Kraft getreten am
+1. Januar 2023 (Amtsblatt 2022, S. 2224).
 
 28
 
