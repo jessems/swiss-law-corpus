@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "134.11"
 title: "Verordnung über die Mediation in Zivil-, Straf- und Jugendstrafsachen"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/134.11/versions/7247/show_as_json"
+version: "2023-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/134.11/versions/8404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6410"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Mediation in Zivil-, Straf- und Jugendstrafsachen
 
 (MedV)
 
-vom 06.12.2010 (Fassung in Kraft getreten am 01.02.2022)
+vom 06.12.2010 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung setzt die Modalitäten für die Schaffung der im Justizgesetz vorgesehenen Mediation in Zivil-, Straf- und Jugendstrafsachen im Rahmen eines Gerichtsverfahrens fest.
+<sup>1</sup> Diese Verordnung setzt die Modalitäten für die Schaffung der im Justizgesetz[^1] vorgesehenen Mediation in Zivil-, Straf- und Jugendstrafsachen im Rahmen eines Gerichtsverfahrens fest.
 
 ###### Art. 2 Definition
 
@@ -37,9 +37,9 @@ beschliesst:
 
 <sup>2</sup> Die Mediation kann auf Initiative einer richterlichen Behörde oder einer oder mehrerer Parteien stattfinden.
 
-# 2 Aufsicht und Disziplinarordnung
+# 2 Kommission für Mediation in Zivil‑, Straf‑ und Jugendstrafsachen
 
-###### Art. 3 Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen – Organisation und Arbeitsweise
+###### Art. 3 Organisation und Arbeitsweise
 
 <sup>1</sup> Es wird eine Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen (die Kommission) durch den Staatsrat eingesetzt. Ihr gehören an:
 
@@ -52,43 +52,49 @@ beschliesst:
 
 <sup>3</sup> Sie ist der Sicherheits-, Justiz- und Sportdirektion administrativ zugewiesen. Das Amt für Justiz führt ihr Sekretariat.
 
-<sup>4</sup> Im Übrigen richten sich Organisation und Arbeitsweise nach dem Reglement vom 31. Oktober 2005 über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+<sup>4</sup> Im Übrigen richten sich Organisation und Arbeitsweise nach dem Reglement vom 31. Oktober 2005 über die Organisation und die Arbeitsweise der Kommissionen des Staates[^2].
 
-###### Art. 4 Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen – Auftrag
+###### Art. 4 Auftrag
 
-<sup>1</sup> Die Kommission übt die Oberaufsicht über die dieser Verordnung unterstellten Personen aus.
+<sup>1</sup> Die Kommission übt die Oberaufsicht über die dieser Verordnung unterstellten vereidigten Personen aus.
 
 <sup>2</sup> Sie hat ferner die folgenden Aufgaben und Befugnisse:
 
-- a) Sie entscheidet über Eintragungen, Nachführungen und Streichungen im Register der Mediatorinnen und Mediatoren.
-- b) Sie wacht darüber, ob die Mediatorinnen und Mediatoren ihre Tätigkeit gemäss ihrem Eid oder ihrem feierlichen Versprechen ausüben.
+- a) Sie entscheidet über Eintragungen, Nachführungen und Streichungen im Register der vereidigten Mediatorinnen und Mediatoren.
+- b) Sie wacht darüber, dass die Mediatorinnen und Mediatoren ihre Tätigkeit gemäss ihrem Eid oder ihrem feierlichen Versprechen ausüben.
 - c) Sie übt die Disziplinargewalt aus.
 - d) Sie erlässt die notwendigen Weisungen.
 
-###### Art. 5 Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen – Tätigkeit
+###### Art. 5 Tätigkeit
 
 <sup>1</sup> Die Kommission kann die Instruktion und die Vorbereitung der Entscheide an eines ihrer Mitglieder oder an das Amt für Justiz delegieren.
 
-<sup>2</sup> Sofern sich kein Mitglied dem widersetzt, kann die Kommission über Eintragungen, Nachführungen und Streichungen im Register der Mediatorinnen und Mediatoren auf dem Zirkularweg entscheiden.
+<sup>2</sup> Sofern sich kein Mitglied dem widersetzt, kann die Kommission über Eintragungen, Nachführungen und Streichungen im Register der vereidigten Mediatorinnen und Mediatoren auf dem Zirkularweg entscheiden.
 
-###### Art. 6 Bewilligung
+## 2a Vereidigte Mediatorinnen und Mediatoren
 
-<sup>1</sup> Für die Ausübung des Amtes einer Mediatorin oder eines Mediators bedarf es einer Bewilligung der Kommission.
+###### Art. 6 Persönlicher Geltungsbereich
+
+<sup>1</sup> Das Amt einer vereidigten Mediatorin oder eines vereidigten Mediators dürfen nur Personen ausüben, die im Register der vereidigten Mediatorinnen und Mediatoren eingetragen sind.
+
+<sup>2</sup> Nur vereidigte Mediatorinnen und Mediatoren sind berechtigt, Mediationen durchzuführen, die von zivilgerichtlichen Instanzen angeordnet werden und deren Kosten gemäss Artikel 218 Abs. 2 und 3 der Zivilprozessordnung[^3] vom Staat übernommen werden.
+
+<sup>3</sup> In Strafsachen darf eine Mediation nur von einer vereidigten Mediatorin oder einem vereidigten Mediator durchgeführt werden.
 
 ###### Art. 7 Voraussetzungen für die Amtsausübung – Allgemeines
 
-<sup>1</sup> Das Amt einer Mediatorin oder eines Mediators dürfen nur Personen ausüben, die folgende Voraussetzungen erfüllen:
+<sup>1</sup> Das Amt einer vereidigten Mediatorin oder eines vereidigten Mediators dürfen nur Personen ausüben, die folgende Voraussetzungen erfüllen:
 
 - a) Sie sind mindestens 30 Jahre alt.
 - b) Sie sind im Besitz eines Hochschulabschlusses oder einer als gleichwertig erachteten Ausbildung.
 - c) Sie verfügen über eine gute Berufserfahrung.
-- d) Sie verfügen über eine fachliche Ausbildung, die von einer in der Schweiz auf dem Gebiet der Mediation anerkannten Vereinigung (namentlich Schweizerische Kammer für Wirtschaftsmediation, Schweizerischer Dachverband Mediation, Schweizerischer Anwaltsverband oder Schweizerischer Verein für Mediation) anerkannt wird, und können sich über Fähigkeiten im Mediationsbereich ausweisen.
+- d) Sie verfügen über eine Fachausbildung (Grundausbildung und Weiterbildung), die von einer in der Schweiz auf dem Gebiet der Mediation anerkannten Vereinigung (namentlich Schweizerische Kammer für Wirtschaftsmediation, Schweizerischer Dachverband Mediation, Schweizerischer Anwaltsverband oder Schweizerischer Verein für Familienmediation) anerkannt wird, und können sich über Fähigkeiten im Mediationsbereich ausweisen.
 - e) Sie verfügen über genügend Erfahrung und Kenntnisse im betroffenen Fachgebiet, die die Aufnahme ins Register mit den Tätigkeitsgebieten oder besonderen Qualifikationen rechtfertigen.
 - f) Sie sind nicht im Strafregister eingetragen für eine vorsätzlich begangene Widerhandlung gegen Redlichkeit und Ehre.
 
 ###### Art. 8 Voraussetzungen für die Amtsausübung – Familienmediation
 
-<sup>1</sup> Die Familienmediatorin oder der Familienmediator muss zusätzlich zu den Voraussetzungen nach Artikel 7 im Besitz des Titels Familienmediatorin oder Familienmediator des Schweizerischen Vereins für Mediation sein und die Voraussetzungen von Artikel 126 Abs. 3 JG erfüllen, das heisst über vertiefte Kenntnisse in Kinderpsychologie, Kindererziehung oder Sozialarbeit verfügen.
+<sup>1</sup> Die Familienmediatorin oder der Familienmediator muss zusätzlich zu den Voraussetzungen nach Artikel 7 im Besitz des Titels Mediatorin oder Mediator SDM mit Spezialisierung in Familienmediation des Schweizerischen Dachverbands Mediation sein und die Voraussetzungen von Artikel 126 Abs. 3 JG[^4] erfüllen, das heisst über vertiefte Kenntnisse in Kinderpsychologie, Kindererziehung oder Sozialarbeit verfügen.
 
 ###### Art. 9 Vereidigung
 
@@ -110,9 +116,13 @@ beschliesst:
 
 <sup>2</sup> Wird ein Eintragungsgesuch eingereicht, so prüft die Kommission, ob die Kandidatin oder der Kandidat die Voraussetzungen nach Artikel 7 und gegebenenfalls nach Artikel 8 erfüllt. Wenn nötig, hört sie die betroffene Person an.
 
-<sup>3</sup> Das Amt für Justiz nimmt die Eintragungen, Nachführungen und Streichungen vor.
+<sup>3</sup> Das Amt für Justiz nimmt die Eintragungen, Nachführungen, Streichungen und die Publikation des Registers im Internet vor.
 
-<sup>4</sup> Im Register werden die besonderen Qualifikationen oder die Fachgebiete der Mediatorin oder des Mediators und gegebenenfalls das Mediationsbüro, dem sie oder er angehört, aufgeführt.
+<sup>4</sup> Im Register werden die besonderen Qualifikationen oder die Fachgebiete der vereidigten Mediatorin oder des vereidigten Mediators und gegebenenfalls das Mediationsbüro, dem sie oder er angehört, aufgeführt.
+
+<sup>5</sup> Die vereidigten Mediatorinnen und Mediatoren werden mindestens einmal pro Legislaturperiode gebeten zu bestätigen, dass sie weiterhin im Register aufgeführt werden möchten.
+
+<sup>6</sup> Bei dieser Gelegenheit prüft die Kommission, ob die vereidigten Mediatorinnen und Mediatoren die Bedingungen nach Artikel 7 und gegebenenfalls Artikel 8 noch erfüllen.
 
 ###### Art. 11 Disziplinarmassnahmen
 
@@ -123,8 +133,8 @@ beschliesst:
 - a) in einer Verwarnung;
 - b) in einem Verweis;
 - c) in einer Busse bis zu 10 000 Franken;
-- d) in der Einstellung für längstens zwei Jahre;
-- e) im Entzug der Berufsausübungsbewilligung.
+- d) in einem Berufsverbot für höchstens zwei Jahre;
+- e) in der Streichung aus dem Register.
 
 <sup>3</sup> Zusammen mit der Verwarnung und dem Verweis kann die Streichung aus dem Register angedroht werden.
 
@@ -144,20 +154,20 @@ beschliesst:
 
 ###### Art. 14 Massnahmen
 
-<sup>1</sup> Abgesehen von der Einstellung oder dem Entzug der Berufsausübungsbewilligung aus disziplinarischen Gründen entzieht die Kommission einer Mediatorin oder einem Mediator die Bewilligung zur Ausübung des Amtes, wenn sie oder er:
+<sup>1</sup> Abgesehen vom Berufsverbot oder von der Streichung aus dem Register aus disziplinarischen Gründen entzieht die Kommission einer vereidigten Mediatorin oder einem vereidigten Mediator die Bewilligung zur Ausübung des Amtes, wenn sie oder er:
 
 - a) die Voraussetzungen nach Artikel 7 nicht mehr erfüllt;
 - b) namentlich aufgrund des Gesundheitszustandes nicht in der Lage ist, das Amt auszuüben.
 
 ###### Art. 15 Rechtsmittel
 
-<sup>1</sup> Die in Anwendung dieser Verordnung getroffenen Entscheide können gemäss dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde angefochten werden.
+<sup>1</sup> Die in Anwendung dieser Verordnung getroffenen Entscheide können gemäss dem Gesetz über die Verwaltungsrechtspflege[^5] mit Beschwerde angefochten werden.
 
 # 3 Rechte und Pflichten der Mediatorinnen und Mediatoren
 
 ###### Art. 16 Freie Wahl
 
-<sup>1</sup> Die Parteien wählen die Mediatorin oder den Mediator frei unter den zugelassenen Personen. Die Artikel 8 und 30 dieser Verordnung und die Bestimmungen über die unentgeltliche Rechtspflege bleiben vorbehalten.
+<sup>1</sup> Die Parteien wählen die Mediatorin oder den Mediator frei. Die Artikel 6–8 und 30 dieser Verordnung und die Bestimmungen über die unentgeltliche Rechtspflege bleiben vorbehalten.
 
 <sup>2</sup> Die Mediatorin oder der Mediator verpflichtet sich, die freie Wahl der Mediatorin oder des Mediators durch die Parteien zu gewährleisten.
 
@@ -229,11 +239,13 @@ beschliesst:
 
 ###### Art. 29 Kosten des Verfahrens
 
-<sup>1</sup> Die Kosten des Mediationsverfahrens sind im Justizgesetz und im anwendbaren Verfahrensgesetz geregelt.
+<sup>1</sup> Die Kosten des Mediationsverfahrens sind im Justizgesetz[^6] und im anwendbaren Verfahrensgesetz geregelt.
 
-<sup>2</sup> Der Betrag der Kosten für die Mediation und der Betrag der Entschädigung der Mediatorinnen und Mediatoren bei unentgeltlicher Rechtspflege richten sich nach dem Justizreglement.
+<sup>2</sup> Bei unentgeltlicher Rechtspflege beträgt die Entschädigung der vereidigten Mediatorin oder des vereidigten Mediators 130 Franken pro Stunde.
 
-<sup>3</sup> Bei unentgeltlicher Rechtspflege und in den Fällen von Artikel 127 Abs. 2, 1. Satz, JG kann das Amt für Justiz gemäss den Prozessordnungen innert zehn Jahren die Rückerstattung der Kosten verlangen.
+<sup>2a</sup> Die Auslagen werden zusätzlich in Rechnung gestellt.
+
+<sup>3</sup> Bei unentgeltlicher Rechtspflege und in den Fällen von Artikel 127 Abs. 2, 1. Satz, JG[^7] kann das Amt für Justiz gemäss den Prozessordnungen innert zehn Jahren die Rückerstattung der Kosten verlangen.
 
 # 5 Mediation im Jugendstrafverfahren
 
@@ -261,7 +273,7 @@ beschliesst:
 - b) Die wesentlichen strafrechtlichen Tatbestände sind ermittelt worden.
 - c) Die Täterin oder der Täter hat die wesentlichen Tatbestände anerkannt.
 
-<sup>2</sup> Wenn sich die Täterin oder der Täter einer Straftat schuldig gemacht zu haben scheint, für die das Strafgesetzbuch eine Freiheitsstrafe von mindestens einem Jahr vorsieht, bedarf die Mediation der vorgängigen Genehmigung durch die Staatsanwaltschaft. Die Genehmigung ist in der Übermittlungsverfügung zuhanden der Mediatorin oder des Mediators festzuhalten. Ohne Genehmigung kann das Mediationsverfahren nicht durchgeführt werden.
+<sup>2</sup> Wenn sich die Täterin oder der Täter einer Straftat schuldig gemacht zu haben scheint, für die das Strafgesetzbuch[^8] eine Freiheitsstrafe von mindestens einem Jahr vorsieht, bedarf die Mediation der vorgängigen Genehmigung durch die Staatsanwaltschaft. Die Genehmigung ist in der Übermittlungsverfügung zuhanden der Mediatorin oder des Mediators festzuhalten. Ohne Genehmigung kann das Mediationsverfahren nicht durchgeführt werden.
 
 <sup>3</sup> In bestimmten Fällen kann die Richterin oder der Richter die Stellungnahme der Mediatorin oder des Mediators einholen, bevor sie oder er die Mediation anordnet.
 
@@ -289,7 +301,7 @@ beschliesst:
 
 ###### Art. 37 Folgen für das Strafverfahren
 
-<sup>1</sup> Ist die Mediation erfolgreich, so stellt die Strafbehörde das Verfahren in Anwendung von Artikel 17 Abs. 2 der Schweizerischen Jugendstrafprozessordnung ein.
+<sup>1</sup> Ist die Mediation erfolgreich, so stellt die Strafbehörde das Verfahren in Anwendung von Artikel 17 Abs. 2 der Schweizerischen Jugendstrafprozessordnung[^9] ein.
 
 ###### Art. 38 Unentgeltlichkeit des Verfahrens
 
@@ -299,7 +311,7 @@ beschliesst:
 
 ###### Art. 39 Verfahren
 
-<sup>1</sup> Die Mediation im Zivilverfahren richtet sich nach der Schweizerischen Zivilprozessordnung und dem Justizgesetz.
+<sup>1</sup> Die Mediation im Zivilverfahren richtet sich nach der Schweizerischen Zivilprozessordnung[^10] und dem Justizgesetz[^11].
 
 ###### Art. 40 Kosten
 
@@ -307,7 +319,9 @@ beschliesst:
 
 <sup>2</sup> Die Mediation ist jedoch unentgeltlich, wenn die Voraussetzungen der unentgeltlichen Rechtspflege erfüllt sind und die Gerichtsbehörde die Durchführung einer Mediation empfiehlt.
 
-<sup>3</sup> In kindes- und familienrechtlichen Angelegenheiten nichtvermögensrechtlicher Natur ist die Mediation unentgeltlich, wenn den Parteien die erforderlichen Mittel fehlen und das Gericht die Durchführung einer Mediation empfiehlt.
+<sup>3</sup> In kindes‑ und familienrechtlichen Angelegenheiten ist die Mediation unentgeltlich, wenn den Parteien die erforderlichen Mittel fehlen und das Gericht die Durchführung einer Mediation empfiehlt.
+
+<sup>3a</sup> In den Fällen nach Absatz 3 ist die Entschädigung der Mediatorin oder des Mediators gleich hoch wie bei der unentgeltlichen Rechtspflege.
 
 <sup>4</sup> In den Fällen nach den Absätzen 2 und 3 kann das Amt für Justiz innert zehn Jahren gemäss den Prozessordnungen die Rückerstattung der Kosten verlangen.
 
@@ -315,13 +329,17 @@ beschliesst:
 
 ###### Art. 41 Verfahren
 
-<sup>1</sup> Bei Antragsdelikten kann die strafrechtliche Mediation im Rahmen des Vergleichsverfahrens nach Artikel 316 der Schweizerischen Strafprozessordnung durchgeführt werden.
+<sup>1</sup> Bei Antragsdelikten kann die strafrechtliche Mediation im Rahmen des Vergleichsverfahrens nach Artikel 316 der Schweizerischen Strafprozessordnung[^12] durchgeführt werden.
 
-<sup>2</sup> In strafrechtlichen Angelegenheiten, die von Amtes wegen verfolgt werden, können die Parteien in Bezug auf den zivilrechtlichen Aspekt oder die Wiedergutmachung nach Artikel 53 des Schweizerischen Strafgesetzbuches die Durchführung einer Mediation beanspruchen, soweit die mit der Angelegenheit befasste gerichtliche Behörde der Mediation zustimmt.
+<sup>2</sup> In strafrechtlichen Angelegenheiten, die von Amtes wegen verfolgt werden, können die Parteien in Bezug auf den zivilrechtlichen Aspekt oder die Wiedergutmachung nach Artikel 53 des Schweizerischen Strafgesetzbuches[^13] die Durchführung einer Mediation beanspruchen, soweit die mit der Angelegenheit befasste gerichtliche Behörde der Mediation zustimmt.
 
 ###### Art. 42 Kosten
 
-<sup>1</sup> In Anwendung von Artikel 427 Abs. 3 der Schweizerischen Strafprozessordnung ist die Mediation unentgeltlich, wenn sie zu einem Rückzug des Strafantrags führt. In den übrigen Fällen werden die Kosten der Mediation gemäss den Artikeln 422 ff. der Schweizerischen Strafprozessordnung festgesetzt.
+<sup>1</sup> In Anwendung von Artikel 427 Abs. 3 der Schweizerischen Strafprozessordnung[^14] ist die Mediation unentgeltlich, wenn sie zu einem Rückzug des Strafantrags führt. In den übrigen Fällen werden die Kosten der Mediation gemäss den Artikeln 422 ff. der Schweizerischen Strafprozessordnung[^15] festgesetzt.
+
+<sup>2</sup> Das Honorar der Mediatorin oder des Mediators im Rahmen eines gerichtlichen Strafverfahrens wird von der in der Sache zuständigen Behörde aufgrund eines Stundentarifs von 150 Franken festgesetzt.
+
+<sup>3</sup> Die Auslagen werden zusätzlich in Rechnung gestellt.
 
 # 8 Schlussbestimmung
 
@@ -339,12 +357,94 @@ beschliesst:
 | 07.12.2015 | Art. 3 | geändert | 01.01.2016 | 2015_133 |
 | 18.02.2022 | Art. 3 Abs. 1, a) | geändert | 01.02.2022 | 2022_018 |
 | 18.02.2022 | Art. 3 Abs. 3 | geändert | 01.02.2022 | 2022_018 |
+| 06.12.2022 | Abschnitt 2 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 3 | Titel geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 3 Abs. 1, d) | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 4 | Titel geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 4 Abs. 1 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 4 Abs. 2, a) | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 4 Abs. 2, b) | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 5 | Titel geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 5 Abs. 2 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Abschnitt 2a | eingefügt | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 6 | Titel geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 6 Abs. 1 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 6 Abs. 2 | eingefügt | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 6 Abs. 3 | eingefügt | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 7 Abs. 1 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 7 Abs. 1, d) | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 8 Abs. 1 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 10 Abs. 3 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 10 Abs. 4 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 10 Abs. 5 | eingefügt | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 10 Abs. 6 | eingefügt | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 11 Abs. 2, d) | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 11 Abs. 2, e) | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 14 Abs. 1 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 16 Abs. 1 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 22 Abs. 1 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 24 Abs. 3 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 29 Abs. 2 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 29 Abs. 2a | eingefügt | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 40 Abs. 3 | geändert | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 40 Abs. 3a | eingefügt | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 42 Abs. 2 | eingefügt | 01.01.2023 | 2022_125 |
+| 06.12.2022 | Art. 42 Abs. 3 | eingefügt | 01.01.2023 | 2022_125 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.12.2010 | 01.01.2011 | 2010_154 |
+| Abschnitt 2 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
 | Art. 3 | geändert | 07.12.2015 | 01.01.2016 | 2015_133 |
+| Art. 3 | Titel geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
 | Art. 3 Abs. 1, a) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 3 Abs. 1, d) | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
 | Art. 3 Abs. 3 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 4 | Titel geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 4 Abs. 1 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 4 Abs. 2, a) | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 4 Abs. 2, b) | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 5 | Titel geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 5 Abs. 2 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Abschnitt 2a | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 6 | Titel geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 6 Abs. 1 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 6 Abs. 2 | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 6 Abs. 3 | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 7 Abs. 1 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 7 Abs. 1, d) | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 8 Abs. 1 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 10 Abs. 3 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 10 Abs. 4 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 10 Abs. 5 | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 10 Abs. 6 | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 11 Abs. 2, d) | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 11 Abs. 2, e) | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 14 Abs. 1 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 16 Abs. 1 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 22 Abs. 1 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 24 Abs. 3 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 29 Abs. 2 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 29 Abs. 2a | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 40 Abs. 3 | geändert | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 40 Abs. 3a | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 42 Abs. 2 | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+| Art. 42 Abs. 3 | eingefügt | 06.12.2022 | 01.01.2023 | 2022_125 |
+
+[^1]: SGF 130.1
+[^2]: SGF 122.0.61
+[^3]: SR 272
+[^4]: SGF 130.1
+[^5]: SGF 150.1
+[^6]: SGF 130.1
+[^7]: SGF 130.1
+[^8]: SR 311.0
+[^9]: SR 312.1
+[^10]: SR 272
+[^11]: SGF 130.1
+[^12]: SR 312.0
+[^13]: SR 311.0
+[^14]: SR 312.0
+[^15]: SR 312.0
