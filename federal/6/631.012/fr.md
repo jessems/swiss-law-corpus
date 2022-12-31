@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20221201-fr-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> décembre 2022)
+du 4 avril 2007 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral des finances (DFF),
 
@@ -364,7 +364,7 @@ Annexe 1
 | 1001. 19 29 | Froment (blé) dur Remarque: L’allégement douanier est octroyé si, en moyenne, au cours d’un trimestre civil, au moins 64 % de produits de la mouture sont extraits du blé dur et utilisés conformément à l’engagement d’emploi. | pour la fabrication de boulgour | 6.37 |
 | 1001. 19 29 | Froment (blé) dur Remarque: L’allégement douanier est octroyé si, en moyenne, au cours d’un trimestre civil, au moins 64 % de produits de la mouture sont extraits du blé dur et utilisés conformément à l’engagement d’emploi. | pour la fabrication de blé dur précuit | 5.28 |
 | 1001. 19 39 | Froment (blé) dur Remarque: L’allégement douanier est octroyé si, en moyenne, au cours d’un trimestre civil, au moins 64 % de produits de la mouture sont extraits du blé dur et utilisés conformément à l’engagement d’emploi. | pour la fabrication d’enzymes pour les fourrages | exempt |
-| 1001. 99 29 | Froment (blé) tendre Remarque: Le régime de faveur est accordé si 55 % de farine est extraite du froment et transformée en amidon. | pour la fabrication <br>d’amidon | ––.10 |
+| 1001. 99 29 | Froment (blé) tendre Remarque: Le régime de faveur est accordé <br>si au moins 75 % de farine est extraite du froment et transformée en amidon. | pour la fabrication <br>d’amidon | ––.10 |
 | 1001. 99 29 | Froment (blé) tendre | pour la fabrication de succédanés de café | 2.— |
 | 1001. 99 29 | Froment (blé) tendre | pour la fabrication de farine de gonflement | 2.— |
 | 1001. 99 29 | Froment (blé) tendre | pour la fabrication, par extrusion, de succédanés de chapelure soufflés ou de liant/farce du numéro du tarif 1904.1090 | 2.— |
@@ -381,7 +381,7 @@ Annexe 1
 | 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
-| 1008. 60 39 | Triticale | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
+| 1008. 60 39 | Triticale | pour la fabrication de denrées alimentaires avec résidus pour <br>l’affouragement | 0.50 |
 | 1008. 90 27 | Autres céréales | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1102. 20 10 | Farine de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 51 | Farine de riz | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
@@ -410,7 +410,7 @@ Annexe 1
 | 1104. 29 18 | Autres grains travaillés de froment (blé), de seigle, de méteil ou de triticale, mondés ou perlés | pour usages techniques | 40.— |
 | 1104. 29 22 | Autres grains travaillés de millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | ––.50 |
 | 1104. 29 22 | Autres grains travaillés de millet | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 3.60 |
+| 1104. 29 32 | Autres grains travaillés d'orge | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 4.20 |
 | 1104. 29 32 | Autres grains travaillés d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 29 99 | Autres grains travaillés d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 30 89 | Germes de froment (blé) | pour dégraissage partiel pour l’alimentation humaine | 28.80 |
@@ -475,7 +475,7 @@ Annexe 1
 | 1514. 11 9019 9119 9991 9099 9199 99 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
 | 1514. 11 9019 9119 9991 9099 9199 99 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
 | 1514. 19 9199 91 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 133.15 |
-| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9960 9160 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Autres graisses et huiles végétales <br>ou d’origine microbienne (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non <br>chimiquement modifiées | pour usages techniques | 1.–– |
+| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9960 9160 9990 13 90 1890 1990 2890 2990 3890 3990 9890 99 | Autres graisses et huiles végétales <br>ou d’origine microbienne (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non <br>chimiquement modifiées | pour usages techniques | 1.–– |
 | 1515. 29 9129 9950 9150 9990 9890 99 | Graisses et huiles de maïs, sésame et autres huiles végétales et leurs fractions, même raffinées, mais non chimiquement modifiées | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
 | 1515. 19 9129 9130 9150 9190 1890 2890 3890 98 | Autres graisses et huiles végétales (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non chimiquement modifiées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 133.15 |
 | 1516. 10 9110 9920 9220 9320 9720 9830 9330 99 | Graisses et huiles animales, végétales ou d’origine microbienne et leurs <br>fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées | pour usages techniques | 1.–– |
@@ -497,7 +497,7 @@ Annexe 1
 | 2001. 90 91 | Oignons perlés, en récipients excédant 50 kg | pour la mise en œuvre industrielle | 3.— |
 | 2001. 90 98 | Peperoncini *(capsicum annuum L.)*, en récipients de plus de 50 kg | pour la mise en œuvre industrielle | 3.— |
 | 2005. 40 1051 1099 11 | Légumes à cosse, écossés, précuits ou étuvés, séchés, en récipients de plus de 5 kg | pour la fabrication de soupes et de sauces prêtes à la cuisson ou à la consommation | 4.50 |
-| 2008. 19 1020 0030 1030 9070 1070 9080 0099 1199 96 | Pulpes | pour la mise en œuvre industrielle | —.10 |
+| 2008. 19 1020 0030 1030 90 70 1070 9080 0099 1199 96 | Pulpes | pour la mise en œuvre industrielle | —.10 |
 | 2008. 40 1050 1050 9093 1093 9099 1999 97 | Pulpes | pour la fabrication de produits du numéro du tarif 2007 | —.10 |
 | 2008. 99 99 | Aloe vera | pour la fabrication de substances de base pour la mise en œuvre ultérieure | 10.— |
 | 2009. 61 11 | Jus de raisin, non concentré, non fermenté, sans addition d’alcool, en récipients d’une contenance excédant 3 l | pour la préparation de jus de raisins sans alcool ou mélanges de jus de raisins avec d’autres jus de fruits sans alcool | 15.— |

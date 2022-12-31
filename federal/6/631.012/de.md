@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20221201-de-xml-2.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. Dezember 2022)
+vom 4. April 2007 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -364,7 +364,7 @@ Anhang 1
 | 1001. 19 29 | Hartweizen Bemerkung: Die Zollbegünstigung wird gewährt, wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen und gemäss Verwendungsverpflichtung verwendet werden. | zur Herstellung von Bulgur | 6.37 |
 | 1001. 19 29 | Hartweizen Bemerkung: Die Zollbegünstigung wird gewährt, wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen und gemäss Verwendungsverpflichtung verwendet werden. | zur Herstellung von vorgekochtem Hartweizen | 5.28 |
 | 1001. 19 39 | Hartweizen *Bemerkung:* Die Zollbegünstigung wird gewährt, wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen und gemäss Verwendungsverpflichtung verwendet werden. | zur Herstellung von Futtermittelenzymen | frei |
-| 1001. 99 29 | Weichweizen Bemerkung: Die Zollbegünstigung wird gewährt, wenn aus dem Weizen mindestens 55 % Mehl gewonnen und zu Stärke verarbeitet wird. | zur Herstellung von Stärke | ––.10 |
+| 1001. 99 29 | Weichweizen Bemerkung: Die Zollbegünstigung wird gewährt, wenn aus dem Weizen mindestens <br>75 % Mehl gewonnen und zu Stärke verarbeitet wird. | zur Herstellung von Stärke | ––.10 |
 | 1001. 99 29 | Weichweizen | zur Herstellung von Kaffeesurrogaten | 2.— |
 | 1001. 99 29 | Weichweizen | zur Herstellung von Quellmehl | 2.— |
 | 1001. 99 29 | Weichweizen | zur Herstellung, durch Extrusion, von aufgeblähten Paniermehlersatz oder Binde-/ Füllmaterial der Tarifnummer 1904.1090 | 2.— |
@@ -381,7 +381,7 @@ Anhang 1
 | 1008. 30 20 | Kanariensaat | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 40 29 | Fonio (*Digitaria spp.*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
-| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
+| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 0.50 |
 | 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1102. 20 10 | Mehl von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
 | 1102. 90 51 | Mehl von Reis | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
@@ -410,7 +410,7 @@ Anhang 1
 | 1104. 29 18 | Anders bearbeitete Körner von Weizen, Roggen, Mengkorn oder Triticale, geschält oder gerollt | zu technischen Zwecken | 40.— |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | —.50 |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
-| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 3.60 |
+| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 4.20 |
 | 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 29 99 | Anders bearbeitete Körner von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 30 89 | Weizenkeime | zur Teilentfettung für die menschliche Ernährung | 28.80 |
