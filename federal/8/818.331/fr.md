@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Ordonnance du 11 avril 2018 sur l'enregistrement des maladies oncologiques (OEMO)"
 short: "OEMO"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-290-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-290-20230101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’enregistrement des maladies oncologiques
 
 (OEMO)
 
-du 11 avril 2018 (Etat le 1<sup>er</sup> janvier 2022)
+du 11 avril 2018 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -476,7 +476,7 @@ La demande d’aides financières doit contenir:
 - f. la preuve que les données traitées ont été collectées conformément aux dispositions légales déterminantes;
 - g. la preuve que les données traitées permettent des analyses ou des extrapolations à l’échelle nationale et qu’elles peuvent revêtir une certaine importance pour les rapports sanitaires.
 
-<sup>2</sup> S’il est prévu que le registre recense des données relatives à maladies rares particulièrement dangereuses, la demande doit contenir au surplus la preuve que les données concernées sont comparables au niveau international.
+<sup>2</sup> S’il est prévu que le registre recense des données relatives aux maladies rares particulièrement dangereuses, la demande doit contenir au surplus la preuve que les données concernées sont comparables au niveau international.
 
 <sup>3</sup> L’OFSP peut demander des informations supplémentaires.
 
@@ -602,14 +602,14 @@ Les maladies ci-après, citées dans la version 2010 de la Classification intern
 |---|---|---|---|---|---|
 |  |  | Patients adultes | Enfants et adolescents | Patients adultes | Enfants et adolescents |
 | CODES C |  |  |  |  |  |
-| C00 à C97 | Tumeurs malignes | oui, sauf basaliomes | oui | oui, pour: intestin (C18 à C20) sein (C50) prostate (C61) | oui |
+| C00 à C97 | Tumeurs malignes | oui, sauf basaliomes (C44: 8090-8098) | oui, sauf basaliomes (C44: 8090-8098) | oui, pour: <br>intestin (C18 à C20) sein (C50) <br>prostate (C61) | oui, sauf basaliomes <br>(C44: <br>8090-8098) |
 | CODES D |  |  |  |  |  |
 | D00 à D09 | Tumeurs in situ |  |  |  |  |
 | D00 | Carcinome in situ de la cavité buccale, de l’œsophage et de l’estomac | oui | oui | non | oui |
 | D01 | Carcinome in situ des organes digestifs, autres et non précisés | oui | oui | non | oui |
 | D02 | Carcinome in situ de l’oreille moyenne et de l’appareil respiratoire | oui | oui | non | oui |
 | D03 | Mélanome in situ | oui | oui | non | oui |
-| D04 | ... |  |  |  |  |
+| D04 | … |  |  |  |  |
 | D05 | Carcinome in situ du sein | oui | oui | non | oui |
 | D06 | Carcinome in situ du col de l’utérus | oui | oui | non | oui |
 | D07 | Carcinome in situ d’organes génitaux, autres et non précisés | oui | oui | non | oui |
@@ -618,7 +618,7 @@ Les maladies ci-après, citées dans la version 2010 de la Classification intern
 | D32 | Tumeur bénigne des méninges | oui | oui | non | oui |
 | D33 | Tumeur bénigne de l’encéphale et d’autres parties du système nerveux central | oui | oui | non | oui |
 | D35 | Tumeur bénigne des glandes endocrines, autres et non précisées | non | oui | non | oui |
-| D35.2 | Tumeur bénigne de l’hypophyse | oui | oui | non | oui |
+| D35.2 | Tumeur bénigne de l’hypophyse | oui, sauf <br>microadénomes <br>hypophysaires <br>non sécrétants <br>(< 10 mm) | oui, sauf <br>microadénomes <br>hypophysaires <br>non sécrétants <br>(< 10 mm) | non | oui, sauf <br>microadénomes hypophysaires non sécrétants <br>(< 10 mm) |
 | D37 à D48 | Tumeurs à évolution imprévisible ou inconnue |  |  |  |  |
 | D37 | Tumeur de la cavité buccale et des organes digestifs à évolution imprévisible ou inconnue | oui | oui | non | oui |
 | D38 | Tumeur de l’oreille moyenne et des organes respiratoires et intrathoraciques à évolution imprévisible ou inconnue | oui | oui | non | oui |

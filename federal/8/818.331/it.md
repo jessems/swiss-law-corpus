@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Ordinanza dell'11 aprile 2018 sulla registrazione delle malattie tumorali (ORMT)"
 short: "ORMT"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-290-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-290-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla registrazione delle malattie tumorali
 
 (ORMT)
 
-dell’11 aprile 2018 (Stato 1° gennaio 2022)
+dell’11 aprile 2018 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -602,7 +602,7 @@ Le seguenti malattie in conformità alla Classificazione internazionale delle ma
 |---|---|---|---|---|---|
 |  |  | Adulti | Bambini e adolescenti | Adulti | Bambini e adolescenti |
 | CODICI C |  |  |  |  |  |
-| C00-C97 | Tumori maligni | Sì, eccetto basaliomi | Sì | Sì, per: intestino (C18–C20) seno (C50) prostata (C61) | Sì |
+| C00–C97 | Tumori maligni | Sì, eccetto basaliomi (C44: 8090–8098) | Sì, eccetto basaliomi <br>(C44: 8090–8098) | Sì, per:<br>intestino (C18–C20)<br>seno (C50)<br>prostata (C61) | Sì, eccetto basaliomi (C44: 8090–8098) |
 | CODICI D |  |  |  |  |  |
 | D00–D09 | Tumori in situ |  |  |  |  |
 | D00 | Carcinoma in situ della cavità orale, dell’esofago e dello stomaco | Sì | Sì | No | Sì |
@@ -618,7 +618,7 @@ Le seguenti malattie in conformità alla Classificazione internazionale delle ma
 | D32 | Tumori benigni delle meningi | Sì | Sì | No | Sì |
 | D33 | Tumori benigni dell’encefalo e di altre parti del sistema nervoso centrale | Sì | Sì | No | Sì |
 | D35 | Tumori benigni di altre e non specificate ghiandole endocrine | No | Sì | No | Sì |
-| D35.2 | Tumori benigni dell’ipofisi | Sì | Sì | No | Sì |
+| D35.2 | Tumori benigni dell’ipofisi | Sì, eccetto microadenomi ipofisari non secernenti (< 10 mm) | Sì, eccetto microadenomi ipofisari non secernenti <br>(< 10 mm) | no | Sì, eccetto microadenomi ipofisari non secernenti (< 10 mm) |
 | D37-D48 | Tumori di comportamento incerto o sconosciuto |  |  |  |  |
 | D37 | Tumori di comportamento incerto o sconosciuto della cavità orale e degli organi dell’apparato digerente | Sì | Sì | No | Sì |
 | D38 | Tumori di comportamento incerto o sconosciuto dell’orecchio medio, degli organi dell’apparato respiratorio e degli organi intratoracici | Sì | Sì | No | Sì |
