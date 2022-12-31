@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211780/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 151.2
 
 Gemeindegesetz
-vom 21. April 2009 (Stand 1. Januar 2022)
+vom 21. April 2009 (Stand 1. Januar 2023)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 11. März 2008 1 Kenntnis genommen
@@ -3789,6 +3789,7 @@ Art. 177
 Art. 178
 Art. 179
 Anhang 1
+Anhang 1
 
 Änderungstyp
 aufgehoben
@@ -3811,6 +3812,7 @@ eingefügt
 eingefügt
 eingefügt
 Name und Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-099
@@ -3878,35 +3880,11 @@ keine Angabe
 01.09.2017
 01.01.2014
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Name und Inhalt geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
+2022-029
 
-nGS-Fundstelle
-44-102
-45–81
-47–31
-47–31
-46–68
-47–149
-48-75
-2014-037
-2014-037
+12.04.2022
+
+01.01.2023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -3949,12 +3927,10 @@ Anhang 1
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
 
 18.11.2014
 18.11.2014
 18.11.2014
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3967,14 +3943,40 @@ Art. 11, Abs. 1
 Art. 22, Abs. 3, c)
 Art. 26, Abs. 4
 Art. 28, Abs. 1
-Art. 28, Abs. 2
 
 54
 
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Name und Inhalt geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+44-102
+45–81
+47–31
+47–31
+46–68
+47–149
+48-75
+2014-037
+2014-037
 2015-003
 2015-003
 2015-003
-2018-099
 2018-099
 2018-099
 2018-099
@@ -3986,14 +3988,17 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
 
 Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
 
 Bestimmung
+Art. 28, Abs. 2
 Art. 30, Abs. 1, b)
 Art. 43, Abs. 3
 Art. 43, Abs. 4
@@ -4092,9 +4097,7 @@ Art. 107
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
 
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4120,10 +4123,10 @@ Art. 110
 Art. 110a
 Art. 110b
 Art. 110c
-Art. 110d
 
 Änderungstyp
 geändert
+geändert
 aufgehoben
 aufgehoben
 Artikeltitel geändert
@@ -4159,7 +4162,6 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4229,6 +4231,7 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
 
 Vollzugsbeginn
 01.01.2019
@@ -4250,8 +4253,10 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
 
 Bestimmung
+Art. 110d
 Art. 110e
 Art. 110f
 Art. 110g
@@ -4295,9 +4300,7 @@ Art. 113
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
 
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4345,11 +4348,11 @@ Art. 131, Abs. 3
 Art. 144, Abs. 3
 Art. 145, Abs. 3
 Art. 159, Abs. 2, d)
-Art. 160
 
 56
 
 Änderungstyp
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4392,7 +4395,6 @@ geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
 
 nGS-Fundstelle
 2018-099
@@ -4452,6 +4454,7 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
 14.08.2018
 14.08.2018
 14.08.2018
@@ -4460,6 +4463,7 @@ Erlassdatum
 05.12.2018
 
 Vollzugsbeginn
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4479,6 +4483,7 @@ Vollzugsbeginn
 01.01.2019
 
 Bestimmung
+Art. 160
 Art. 168
 Art. 169
 Art. 170
@@ -4580,6 +4585,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -4629,6 +4635,7 @@ nGS-Fundstelle
 2018-099
 2018-099
 2018-099
+2018-099
 2018-062
 2019-028
 2019-028
@@ -4662,12 +4669,19 @@ nGS-Fundstelle
 57
 
 151.2
+Erlassdatum Vollzugsbeginn Bestimmung
+12.04.2022
+01.01.2023
+Anhang 1
 
 58
 
+Änderungstyp nGS-Fundstelle
+Inhalt geändert 2022-029
+
 151.2
 Anhang1
-Einteilung des Kantons St.Gallen in 77 politische Gemeinden
+Einteilung des Kantons St.Gallen in 75 politische Gemeinden
 (Art. 10 dieses Erlasses)
 Wahlkreise
 St.Gallen
@@ -4729,6 +4743,8 @@ See-Gaster
 
 Toggenburg
 
+1	Geändert durch III. Nachtrag vom 12. April 2022, nGS 2022-029.
+
 Politische Gemeinden
 Niederbüren
 Niederhelfenschwil
@@ -4761,13 +4777,8 @@ Nesslau
 Ebnat-Kappel
 Wattwil
 Lichtensteig
-Oberhelfenschwil
 Neckertal
-Hemberg
 Bütschwil-Ganterschwil
 Lütisburg
 Mosnang
 Kirchberg
-
-1	Geändert durch Abschnitt II Ziff. 1 des II. Nachtrags zum FAG vom 28. Januar 2014, nGS 2014-037
-(sGS 813.1).
