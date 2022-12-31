@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/221707/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/227339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 850.19
 
 Kantonale Asylverordnung (kAV)
-Vom 16. Oktober 2007 (Stand 1. Juli 2022)
+Vom 16. Oktober 2007 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) sowie auf die §§ 6 Abs. 3 und 32 Abs. 3 des Gesetzes über die
@@ -83,14 +83,15 @@ Bei einer Privatunterkunft handelt es sich um eine Unterkunft bei Privatpersonen
 § 4*
 Eingliederung
 1
-Die Gemeinden vollziehen die Eingliederungsmassnahmen gemäss den
-§§ 16–19 des Sozialhilfegesetzes wie folgt:
-a.
-die Förderungsprogramme und die Anreizbeiträge gegenüber den Personen gemäss § 1 Bst. b und c,
-b.
-die Beschäftigungen gegenüber allen Personen gemäss § 1.
+Die Gemeinden vollziehen gegenüber den Personen gemäss § 1 Bst. b und c
+die Integrationsmassnahmen gemäss § 16 des Sozialhilfegesetzes. *
+a. * …
+b. * …
 2
-Die Entschädigungen des Kantons an die Gemeinden richten sich in Abweichung von § 34 des Sozialhilfegesetzes nach § 18 Abs. 3 Bst. a und abis.
+Die Gemeinden vollziehen gegenüber den Personen gemäss § 1 Bst. a, d
+und e die Beschäftigungsprogramme gemäss § 16 Abs. 2 Bst. d des Sozialhilfegesetzes. *
+3
+Die Entschädigungen des Kantons an die Gemeinden richten sich in Abweichung von § 34 SHG nach § 18 Abs. 3 Bst. a und abis. *
 § 4a *
 Assessmentcenter
 1
@@ -102,7 +103,6 @@ Die Gemeinden sind verpflichtet, die Personen gemäss Abs. 1 den Assessmentcente
 Zuständigkeiten
 1
 Die Sozialhilfebehörden vollziehen die Gemeindeaufgaben dieser Verordnung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0303
@@ -144,28 +144,17 @@ Mass des Grundbedarfs in einer Individualunterkunft *
 1
 Die Unterstützungen an bedürftige Personen gemäss § 1 Bst. a, b und c in
 Individualunterkünften betragen pro Haushalt und Monat bei: *
-a.
-1 Person CHF 589.–;
-b.
-2 Personen CHF 961.–;
-c.
-3 Personen CHF 1'364.–;
-d.
-4 Personen CHF 1'733.–;
-e.
-5 Personen CHF 2'060.–;
-f.
-6 Personen CHF 2'322.–;
-g.
-7 Personen CHF 2'512.–;
-h.
-8 Personen CHF 2'676.–;
-i.
-9 Personen CHF 2'846.–;
-k.
-10 Personen CHF 2'949.–;
-l.
-11 Personen CHF 3'144.–;
+a. * 1 Person CHF 609.–;
+b. * 2 Personen CHF 993.–;
+c. * 3 Personen CHF 1'410.–;
+d. * 4 Personen CHF 1'791.–;
+e. * 5 Personen CHF 2'129.–;
+f. * 6 Personen CHF 2'400.–;
+g. * 7 Personen CHF 2'596.–;
+h. * 8 Personen CHF 2'766.–;
+i. * 9 Personen CHF 2'942.–;
+k. * 10 Personen CHF 3'048.–;
+l. * 11 Personen CHF 3'250.–;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0303
@@ -174,7 +163,7 @@ GS 36.0303
 
 850.19
 
-m. 12 Personen CHF 3'357.–.
+m. * 12 Personen CHF 3'470.–.
 2
 Sie decken pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
 Kleidung, persönliche Auslagen, Haushaltsverbrauchsmaterial, Post, Telefon,
@@ -183,7 +172,7 @@ Radio- und Fernsehgebühren, Elektrizität, Gas, Kehrichtgebühren, Transportkos
 Mass des Grundbedarfs in einer Kollektivunterkunft *
 1
 Die Unterstützung an bedürftige Personen gemäss § 1 Bst. a, b und c in
-Kollektivunterkünften beträgt pro Person und Monat CHF 412.–, jedoch höchstens die Beträge gemäss § 8 Abs. 1. *
+Kollektivunterkünften beträgt pro Person und Monat CHF 426.–, jedoch höchstens die Beträge gemäss § 8 Abs. 1. *
 2
 Sie deckt pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
 Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
@@ -197,7 +186,7 @@ den Privatunterbringenden verwandt oder verschwägert sind, wird die Unterstütz
 Mass des Grundbedarfs für Personen gemäss § 1 Bst. d und e *
 1
 Die Unterstützung an bedürftige Personen gemäss § 1 Bst. d und e beträgt
-pro Person und Tag CHF 8.–.
+pro Person und Tag CHF 8.30. *
 2
 Sie deckt pauschal alle Aufwendungen für den Lebensunterhalt ab und ist
 nach Möglichkeit in Form von Sachleistungen abzugeben.
@@ -207,7 +196,7 @@ Sie wird nur auf Verlangen hin abgegeben.
 1
 Bei Personen in einer Pflegefamilie, in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützung an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen.
 2
-Das Mass der Unterstützung beträgt monatlich höchstens CHF 200.– für Personen gemäss § 1 Bst. a, b und c und monatlich höchstens CHF 80.– für Personen gemäss § 1 Bst. d und e.
+Das Mass der Unterstützung beträgt monatlich höchstens CHF 207.– für Personen gemäss § 1 Bst. a, b und c und monatlich höchstens CHF 83.– für Personen gemäss § 1 Bst. d und e. *
 3
 Das Mass der Unterstützung deckt pauschal alle Aufwendungen ab, so insbesondere für Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
 § 10b * Wohnungskosten in einer Privatunterkunft
@@ -324,15 +313,16 @@ GS 36.0303
 
 Er entschädigt die Gemeinden für die Kosten der obligatorischen Krankenund Unfallversicherung der bedürftigen Personen gemäss § 1 *
 a. * für die Prämien pauschal in der Höhe von 90 % der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder pro Person und Tag gemäss dem Eidgenössischen Departement des Innern;
+*
 b.
 für die Franchisen und Selbstbehalte pauschal nach Massgabe von
-Art. 103 Abs. 1 bzw. 2 der Verordnung vom 27. Juni 19956) über die Krankenversicherung (KVV) für die Altersguppe pro Person und Tag.
+Art. 103 Abs. 1 bzw. 2 der Verordnung vom 27. Juni 19956) über die Krankenversicherung (KVV) für die Altersgruppe pro Person und Tag.
 2
 Von den Beträgen gemäss Abs. 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
 3
 Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen entstanden sind:
-a. * durch die Förderungsprogramme und Beschäftigungen, in der doppelten
-Höhe gemäss § 25b Abs. 2 Bst. a bzw. b der Sozialhilfeverordnung;
+a. * durch die Integrationsmassnahmen gemäss § 21 Abs. 1septies SHV sowie
+für die Zuschüsse gemäss § 15a SHV;
 abis. * durch die Anreizbeiträge;
 b.
 durch die Unterstützungen an die Aufwendungen für Zahnbehandlungen
@@ -349,7 +339,7 @@ die Verfügungen und die Rechnungsbelege der Leistungserbringenden. Zu
 vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende
 Quartal fällt. Bei nicht fristgemässer Einreichung verwirkt der Anspruch. *
 5
-Die Entschädiung gemäss Abs. 3 Bst. a und abis erfolgt unter Vorbehalt einer
+Die Entschädigung gemäss Abs. 3 Bst. a und abis erfolgt unter Vorbehalt einer
 möglichen Rückerstattungspflicht gegenüber dem Bund. *
 1 bis
 
@@ -451,8 +441,8 @@ GS 36.0303
 
 10
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -849,7 +839,7 @@ GS 36.0303
 850.19
 
 11
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -919,6 +909,236 @@ eingefügt
 
 GS 2022.060
 
+25.10.2022
+
+01.01.2023
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2022.080
+
+25.10.2022
+
+01.01.2023
+
+§ 4 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2022.080
+
+25.10.2022
+
+01.01.2023
+
+§ 4 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2022.080
+
+25.10.2022
+
+01.01.2023
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2022.080
+
+25.10.2022
+
+01.01.2023
+
+§ 4 Abs. 3
+
+eingefügt
+
+GS 2022.080
+
+25.10.2022
+
+01.01.2023
+
+§ 18 Abs. 1 bis, lit. b.
+
+geändert
+
+GS 2022.080
+
+25.10.2022
+
+01.01.2023
+
+§ 18 Abs. 3, lit. a.
+
+geändert
+
+GS 2022.080
+
+25.10.2022
+
+01.01.2023
+
+§ 18 Abs. 5
+
+geändert
+
+GS 2022.080
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. a.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. c.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. d.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. e.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. f.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. g.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. h.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. i.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. k.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. l.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 8 Abs. 1, lit. m.
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.01.2023
+
+§ 10a Abs. 2
+
+geändert
+
+GS 2022.093
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0303
@@ -930,7 +1150,7 @@ GS 36.0303
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1038,6 +1258,56 @@ totalrevidiert
 
 GS 38.290
 
+§ 4 Abs. 1
+
+25.10.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.080
+
+§ 4 Abs. 1, lit. a.
+
+25.10.2022
+
+01.01.2023
+
+aufgehoben
+
+GS 2022.080
+
+§ 4 Abs. 1, lit. b.
+
+25.10.2022
+
+01.01.2023
+
+aufgehoben
+
+GS 2022.080
+
+§ 4 Abs. 2
+
+25.10.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.080
+
+§ 4 Abs. 3
+
+25.10.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.080
+
 § 4a
 
 11.12.2018
@@ -1078,6 +1348,126 @@ geändert
 
 GS 37.605
 
+§ 8 Abs. 1, lit. a.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. b.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. c.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. d.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. e.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. f.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. g.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. h.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. i.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. k.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. l.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
+§ 8 Abs. 1, lit. m.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
 §9
 
 11.12.2018
@@ -1097,6 +1487,16 @@ GS 2018.080
 geändert
 
 GS 37.605
+
+§ 9 Abs. 1
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
 
 § 9a
 
@@ -1118,6 +1518,16 @@ Titel geändert
 
 GS 2018.080
 
+§ 10 Abs. 1
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
+
 § 10a
 
 11.12.2018
@@ -1127,6 +1537,33 @@ GS 2018.080
 eingefügt
 
 GS 2018.080
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0303
+
+850.19
+
+13
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 10a Abs. 2
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.093
 
 § 10b
 
@@ -1278,6 +1715,16 @@ geändert
 
 GS 2018.080
 
+§ 18 Abs. 1 bis, lit. b.
+
+25.10.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.080
+
 § 18 Abs. 3, lit. a.
 
 29.10.2013
@@ -1287,6 +1734,16 @@ GS 2018.080
 geändert
 
 GS 38.290
+
+§ 18 Abs. 3, lit. a.
+
+25.10.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.080
 
 § 18 Abs. 3, lit. abis.
 
@@ -1318,23 +1775,6 @@ geändert
 
 GS 2020.090
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0303
-
-850.19
-
-13
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 18 Abs. 5
 
 11.12.2018
@@ -1344,6 +1784,16 @@ Publiziert mit
 eingefügt
 
 GS 2018.080
+
+§ 18 Abs. 5
+
+25.10.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.080
 
 § 19 Abs. 1, lit. b.
 
