@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "216.330"
 title: "Tariffa per la tenuta a giorno della misurazione ufficiale nel Cantone Ticino"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200688/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/223639/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22003"
 format: "pdf"
 ---
 
 216.330
-
 Tariffa
 per la tenuta a giorno della misurazione ufficiale nel Cantone Ticino1
 (del 17 dicembre 2002)
@@ -24,7 +23,7 @@ Conferenza dei servizi cantonali del catasto e gli Ingegneri geometri svizzeri (
 vista l’adesione da parte degli Ingegneri geometri svizzeri, sezione Ticino (IGS-TI);
 su proposta del Dipartimento delle finanze e dell’economia,2
 decreta:
-I. Introduzione
+I Introduzione
 a.
 b.
 c.
@@ -45,7 +44,7 @@ svizzeri (IGS) e della Direzione federale delle misurazioni catastali. È stata 
 dall’Ufficio federale della sorveglianza dei prezzi ed è entrata in vigore il 1° gennaio 1995.3
 Nella tariffa sono riunite anche altre prestazioni di tenuta a giorno attualmente regolate in tariffe
 speciali.
-II. Principi
+II Principi
 
 a.
 b.
@@ -76,6 +75,8 @@ Per la diffusione dei dati, i prezzi unitari coprono le relative prestazioni con
 standard di misurazione.
 Per la sicurezza dei dati, l’indennità copre i costi per la messa in atto di tutte le misure tecniche
 e organizzative, previste dalle apposite norme, necessarie a garantire in modo durevole
+l’integrità e la qualità dei dati. Misure di sicurezza legate a un incarico di mutazione sono invece
+comprese nei prezzi unitari.
 
 Titolo modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 428.
 Ingresso modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 428.
@@ -87,18 +88,15 @@ Ingresso modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 428.
 1
 
 216.330
-
 i.
 j.
 
-l’integrità e la qualità dei dati. Misure di sicurezza legate a un incarico di mutazione sono invece
-comprese nei prezzi unitari.
 Per la conservazione dei dati, l’indennità copre i costi per l’acquisto di mobili e l’affitto dei locali
 necessari al deposito e all’archiviazione degli atti della misurazione.
 Per il rilascio d’informazioni, l’indennità copre i costi legati al rilascio d’informazioni agli utenti
 della misurazione ufficiale non computabili nell’ambito di un mandato e la corrispondenza con
 l’Autorità di vigilanza o altri servizi pubblici.
-III. Campo d’applicazione
+III Campo d’applicazione
 
 a.
 
@@ -111,7 +109,7 @@ La tariffa è applicabile alla tenuta a giorno delle misurazioni con i seguenti 
 – Misurazione Ufficiale, standard 1993 (MU93)5
 Dal punto di vista dei costi di tenuta a giorno, le misurazioni con standard «Digitalizzazione
 provvisoria» sono equiparate alle misurazioni con standard MU93.
-IV Elenco prestazioni e prezzi unitari6 7 8 9
+IV Elenco prestazioni e prezzi unitari6
 
 Descrizione
 
@@ -335,6 +333,11 @@ protocollo di assicurazione
 2.1.8. PFP in vigore (ripr): determinazione
 quota con livello
 2.1.9. PFP in vigore (ripr): determinazione
+quota con tacheometro o GNSS
+2.1.10. PFP nuovo: ricognizione,
+stazionamento e misure
+2.1.11. PFP nuovo: stazionamento su PFP
+di raccordo e misure
 
 PFP
 PFP
@@ -359,26 +362,36 @@ PFP
 
 *
 
+PFP
+
+*
+
+143.–
+
+143.–
+
+143.–
+
+PFP
+
+*
+
+80.–
+
+80.–
+
+80.–
+
 Lett. modificata dalla tariffa 8.4.2020; in vigore dal 1.1.2021 - BU 2020, 128.
-Elenco modificato dalla tariffa 21.11.2006; in vigore dal 1.1.2007 - BU 2006, 482.
-7 Elenco modificato dalla tariffa 21.11.2007; in vigore dal 1.7.2007 - BU 2007, 691.
-8 Elenco modificato dalla tariffa 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 617.
-9 Elenco modificato dalla tariffa 8.4.2020; in vigore dal 1.1.2021 - BU 2020, 128 e BU 2021, 98.
+Elenco modificato dalla tariffa 15.6.2022; in vigore dal 1.1.2023 - BU 2022, 170; precedenti modifiche:
+BU 2006, 482; BU 2007, 691; BU 2011, 617; BU 2020, 128 e BU 2021, 98.
+
 5
 6
 
 2
 
 216.330
-quota con tacheometro o GNSS
-2.1.10. PFP nuovo: ricognizione,
-PFP
-*
-stazionamento e misure
-2.1.11. PFP nuovo: stazionamento su PFP
-PFP
-*
-di raccordo e misure
 2.1.12. PFP nuovo: misure di assicurazione PFP
 *
 eccentrica
@@ -498,220 +511,223 @@ PZ
 3.2.5. Posa cippo o termine in profondità
 PZ
 (min. 15 cm)
-
-143.–
-
-143.–
-
-143.–
-
-80.–
-
-80.–
-
-80.–
-
-60.–
-
-60.–
-
-60.–
-
-12.–
-24.–
-
-12.–
-24.–
-
-12.–
-24.–
-
-38.–
-16.–
-20.–
-48.–
-
-38.–
-16.–
-20.–
-48.–
-
-38.–
-16.–
-20.–
-48.–
-
-38.–
-
-38.–
-
-38.–
-
-80.–
-
-80.–
-
-80.–
-
-20.–
-
-20.–
-
-20.–
-
-8.–
-
-8.–
-
-8.–
-
-3.–
-12.–
-
-3.–
-12.–
-
-3.–
-12.–
-
-84.–
-40.–
-
-84.–
-40.–
-
-84.–
-40.–
-
-105.–
-
-105.–
-
-105.–
-
-105.–
-
-105.–
-
-105.–
-
-19.–
-32.–
-60.–
-
-19.–
-32.–
-60.–
-
-19.–
-32.–
-60.–
-
-60.–
-
-60.–
-
-60.–
-
-24.–
-
-24.–
-
-24.–
-
-32.–
-
-32.–
-
-32.–
-
-32.–
-
-32.–
-
-32.–
-
-46.–
-
-46.–
-
-46.–
-
-19.–
-
-19.–
-
-19.–
-
-19.–
-30.–
-37.–
-56.–
-25.–
-
-19.–
-30.–
-37.–
-56.–
-25.–
-
-19.–
-30.–
-37.–
-56.–
-25.–
-
-19.–
-
-19.–
-
-19.–
-
-19.–
-
-19.–
-
-19.–
-
-62.–
-52.–
-
-62.–
-52.–
-
-62.–
-52.–
-
-109.–
-
-109.–
-
-109.–
-
-62.–
-42.–
-
-62.–
-42.–
-
-62.–
-42.–
-
-3
-
-216.330
-3.2.6.
-3.2.7.
-
-Posa centrata lastra sotterranea
+3.2.6. Posa centrata lastra sotterranea
 PZ
-Posa bollone di assicurazione
+3.2.7. Posa bollone di assicurazione
 PZ
 eccentr. incluso misure
 3.2.8. Liberazione lastra sotterranea
 PZ
 3.2.9. Rimozione chiusino (ghisa o
 PZ
+
+60.–
+
+60.–
+
+60.–
+
+12.–
+24.–
+
+12.–
+24.–
+
+12.–
+24.–
+
+38.–
+16.–
+20.–
+48.–
+
+38.–
+16.–
+20.–
+48.–
+
+38.–
+16.–
+20.–
+48.–
+
+38.–
+
+38.–
+
+38.–
+
+80.–
+
+80.–
+
+80.–
+
+20.–
+
+20.–
+
+20.–
+
+8.–
+
+8.–
+
+8.–
+
+3.–
+12.–
+
+3.–
+12.–
+
+3.–
+12.–
+
+84.–
+40.–
+
+84.–
+40.–
+
+84.–
+40.–
+
+105.–
+
+105.–
+
+105.–
+
+105.–
+
+105.–
+
+105.–
+
+19.–
+32.–
+60.–
+
+19.–
+32.–
+60.–
+
+19.–
+32.–
+60.–
+
+60.–
+
+60.–
+
+60.–
+
+24.–
+
+24.–
+
+24.–
+
+32.–
+
+32.–
+
+32.–
+
+32.–
+
+32.–
+
+32.–
+
+46.–
+
+46.–
+
+46.–
+
+19.–
+
+19.–
+
+19.–
+
+19.–
+30.–
+37.–
+56.–
+25.–
+
+19.–
+30.–
+37.–
+56.–
+25.–
+
+19.–
+30.–
+37.–
+56.–
+25.–
+
+19.–
+
+19.–
+
+19.–
+
+19.–
+
+19.–
+
+19.–
+
+62.–
+52.–
+
+62.–
+52.–
+
+62.–
+52.–
+
+109.–
+
+109.–
+
+109.–
+
+62.–
+42.–
+
+62.–
+42.–
+
+62.–
+42.–
+
+69.–
+52.–
+
+69.–
+52.–
+
+69.–
+52.–
+
+55.–
+42.–
+
+55.–
+42.–
+
+55.–
+42.–
+
+3
+
+216.330
 cemento)
 3.2.10. Sostituzione rivestimento stradale o
 PZ
@@ -832,26 +848,14 @@ del cerchio
 4.2.12. PCAusiliario: calcolo coordinate
 PCA
 punto ausiliario
+4.2.13. PC nuovo: piano di mutazione
+e aggiornamento piani
+4.2.13.1.PC: 01 – 05 (per i primi PC, fino a 5) PC TI
+4.2.13.2.PC: 06 – 10 (per ulteriori PC, fino a
+PC TI
+10)
 
 4
-
-69.–
-52.–
-
-69.–
-52.–
-
-69.–
-52.–
-
-55.–
-42.–
-
-55.–
-42.–
-
-55.–
-42.–
 
 109.–
 
@@ -1041,13 +1045,16 @@ punto ausiliario
 
 6.–
 
+60.–
+60.–
+
+60.–
+60.–
+
+33.–
+9.–
+
 216.330
-4.2.13. PC nuovo: piano di mutazione
-e aggiornamento piani
-4.2.13.1.PC: 01 – 05 (per i primi PC, fino a 5) PC TI
-4.2.13.2.PC: 06 – 10 (per ulteriori PC, fino a
-PC TI
-10)
 4.2.13.3.PC: 11 – 20 (per ulteriori PC, fino a
 PC TI
 20)
@@ -1158,15 +1165,13 @@ OS TI *
 con superficie
 5.
 ALTRE PRESTAZIONI
-
-60.–
-60.–
-
-60.–
-60.–
-
-33.–
-9.–
+5.1.
+Mutazioni
+5.1.1. Spese di viaggio (a contare da sede KM
+contrattuale)
+5.1.3. Fornitura copie piano di mutazione
+5.1.3.1. A4
+COPIA TI
 
 60.–
 
@@ -1321,24 +1326,21 @@ ALTRE PRESTAZIONI
 
 3.–
 
+4.30
+
+4.30
+
+4.30
+
+1.65
+
+1.65
+
+1.65
+
 5
 
 216.330
-5.1.
-5.1.1.
-
-Mutazioni
-Spese di viaggio (a contare da sede KM
-4.30
-4.30
-4.30
-contrattuale)
-5.1.3. Fornitura copie piano di mutazione
-5.1.3.1. A4
-COPIA TI
-1.65
-1.65
-1.65
 5.1.3.2. 2A4
 COPIA TI
 3.30
@@ -1491,8 +1493,8 @@ Tab. TI *
 rinnovati
 Mut.
 5.3.
-Diffusione estratti della misurazione
-e trasformazione dati
+Estratti speciali della misurazione
+ufficiale e autenticazione
 5.3.1. Estratti in forma cartacea o digitale
 (stampa .pdf)
 5.3.1.1. Rilascio estratto non autenticato
@@ -1509,187 +1511,93 @@ A1
 art. 73a ordinanza tecnica del DDPS sulla misurazione
 ufficiale
 (OTEMU)
-5.3.2. Estratti in forma digitale dei geodati
-di base, autenticati, incluso stampa
-di controllo
-5.3.2.1. Prezzo iniziale
-INC TI
-Vedi R
-sugli emolumenti del 13 marzo 2007
-5.3.2.2. Primo estratto A4
-A4 TI
-Vedi R
-sugli emolumenti del 13 marzo 2007
-5.3.2.3. Altri estratti A4 (stesso Comune)
-A4 TI
-5.3.2.4. Primo estratto A3
-A3 TI
-5.3.2.5. Altri estratti A3 (stesso Comune)
-A3 TI
-Vedi R
-5.3.2.6. Piani interi (importo massimo fr.
-sugli emolumenti del 13 marzo 2007
-350.–)
-5.3.2.6.1.
-Primo piano unità gestione PIANO TI
-(Comune, Sezione)
-5.3.2.6.2.
-Piani successivi (fino ad
-PIANO TI
--
-
-6
-
-216.330
-un massimo
-di 24.7 piani)
 5.3.3. Estratti speciali in forma digitale
+ORA TI
+Secondo tempo impiegato
 o cartacea
 5.3.4. Estratti censuari
 5.3.4.1. Nuovo estratto censuario
 5.3.4.1.1.
 Prezzo iniziale
+INC TI
+25.–
+25.–
+25.–
 5.3.4.1.2.
 Supplemento per estratto
+EC TI
+10.–
+10.–
+10.–
 5.3.4.1.3.
 Supplemento per fondo o
+F/S TI
+1.–
+1.–
+1.–
 subalterno
 5.3.4.2. Aggiornamento estratto censuario
 5.3.4.2.1.
 Prezzo iniziale
+INC TI
+12.50
+12.50
+12.50
 5.3.4.2.2.
 Supplemento per estratto
+EC TI
+5.–
+5.–
+5.–
 5.3.4.2.3.
 Supplemento per fondo o
+F/S TI
+0.50
+0.50
+0.50
 subalterno
 5.3.5. Liste e documenti tecnici (catasto
 geometrico)
 5.3.5.1. Prezzo iniziale
-5.3.5.2. Supplemento per fotocopia formato
+INC TI
+25.–
+25.–
+25.–
+5.3.5.2. Supplemento per fotocopia formato A4/A3 TI
+1.–
+1.–
+1.–
 A4/A3
 5.3.5.3. Supplemento per estrazione
 dalla banca dati
+
+6
+
+216.330
 5.3.5.3.1.
-Per elemento, se numero
+Per elemento, se numero ELEM TI
 max =100
 5.3.5.3.2.
 A regia, se numero
+ORA TI
 elementi > 100
 5.3.6. Dati del catasto amministrativo
 (registri)
 5.3.6.1. Prezzo iniziale
-5.3.6.2. Supplemento per fotocopia formato
+INC TI
+5.3.6.2. Supplemento per fotocopia formato A4/A3 TI
 A4/A3
 5.3.6.3. Supplemento per estrazione dalla
 banca dati
 5.3.6.3.1.
-Per elemento, se numero
+Per elemento, se numero ELEM TI
 max = 100
 5.3.6.3.2.
 A regia, se numero
+ORA TI
 elementi > 100
 5.3.9. Autenticazione estratti a posteriori
-
-ORA TI
-
-Secondo tempo impiegato
-
-INC
-EC
-F/S
-
-TI
-TI
-TI
-
-25.–
-10.–
-1.–
-
-25.–
-10.–
-1.–
-
-25.–
-10.–
-1.–
-
-INC
-EC
-F/S
-
-TI
-TI
-TI
-
-12.50
-5.–
-0.50
-
-12.50
-5.–
-0.50
-
-12.50
-5.–
-0.50
-
-INC TI
-A4/A3 TI
-
-25.–
-1.–
-
-25.–
-1.–
-
-25.–
-1.–
-
-ELEM TI
-
-1.50
-
-1.50
-
-1.50
-
-ORA TI
-
-Secondo tempo impiegato
-
-INC TI
-A4/A3 TI
-
-25.–
-1.–
-
-25.–
-1.–
-
-25.–
-1.–
-
-ELEM TI
-
-1.50
-
-1.50
-
-1.50
-
-ORA TI
 ORA
-
-5.3.10. Trasformazione riferimento
-planimetrico ufficiale (vedi art. 4
-Ordinanza sulla geoinformazione)
-5.3.10.1.Trasformazione dati MN95  MN03 Unità TI
-(unità MU: 01 – 05)
-MU
-5.3.10.2.Trasformazione dati MN95  MN03 Unità TI
-(unità MU: 06 – …)
-MU
 5.4.
 Sicurezza dati
 5.4.1. Indennità per la sicurezza dei dati
@@ -1713,7 +1621,8 @@ AFFARI
 con
 autorità non connesse con mandati
 5.7.
-Estratti per il Registro fondiario
+Aggiornamento banca dati
+cantonale registro fondiario
 5.7.1. Invio elettronico dati catasto
 amministrativo tramite strutture
 IMURFTI o IMURF (caricamento
@@ -1722,6 +1631,15 @@ iniziale)
 C/S/L TI
 5.7.1.2. Per fondo inviato
 FONDO TI
+5.8
+Aggiornamento infrastruttura dei
+geodati dell’Amministrazione
+cantonale (IGD-AC)
+5.8.1
+Invio elettronico dei dati della
+MUTAZ TI
+misurazione ufficiale
+IONE
 5.9.
 Estratti per Ufficio cantonale di stima
 5.9.1. Estrazione e fornitura su supporto
@@ -1732,24 +1650,70 @@ amministrativo (materiale incluso)
 (art. 17 RLStima)
 5.9.2.1. Copia documenti di mutazione in
 A4 TI
+formato A4 per UStima
+5.9.2.2. Copia documenti di mutazione in
+A3 TI
+formato A3 per UStima
+5.9.2.3. Spese postali per invio documenti
+TI
+di mutazione a UStima
+5.10.
+Rifacimento e ristampa registri
+5.10.1. Rifacimento registri (sommarione,
+catastrino federale, catastrino
+fiscale) su supporto informatico
+5.10.1.1.Prezzo iniziale
+INC TI *
+5.10.1.2.Prestazioni tecniche (stampa
+FONDO TI *
+esclusa)
+5.10.1.3.Epurazione eventuali discordanze
+ORA TI
+con UR
+5.10.2. Stampa registri su schede ufficiali
+(materiale incluso)
+5.10.2.1.Sommarione (originale + copia)
+FONDO TI *
+5.10.2.2.Catastrino federale (originale +
+FONDO TI *
+copia)
+5.10.2.3.Catastrino fiscale completo
+FONDO TI *
+(originale)
+5.10.2.4.Catastrino fiscale riassuntivo
+COM TI *
+(originale)
+5.10.3. Consegna prodotti al Comune
+COM TI
+e istruzioni
+5.11.
+Aggiornamento valori ufficiali di
+
+1.50
+
+1.50
+
+1.50
+
+Secondo tempo impiegato
+
+25.–
+1.–
+
+25.–
+1.–
+
+25.–
+1.–
+
+1.50
+
+1.50
+
+1.50
 
 Secondo tempo impiegato
 Secondo tempo impiegato
-(vedi art. 38 ordinanza concernente la misurazione ufficiale
-- OMU)
-
--
-
--
-
-100.–
-
--
-
--
-
-10.–
-
 -
 
 -
@@ -1782,6 +1746,12 @@ Secondo tempo impiegato
 438.60
 0.35
 
+-
+
+-
+
+40.–
+
 0.55
 
 0.55
@@ -1793,39 +1763,54 @@ Secondo tempo impiegato
 0.41
 
 0.41
+
+0.83
+
+0.83
+
+0.83
+Spese effettive
+
+600.–
+11.–
+
+600.–
+11.–
+
+600.–
+11.–
+A regia
+
+0.50
+0.10
+
+0.50
+0.10
+
+0.50
+0.10
+
+0.40
+
+0.40
+
+0.40
+
+200.–
+
+200.–
+
+200.–
+
+500.–
+
+500.–
+
+500.–
 
 7
 
 216.330
-formato A4 per UStima
-5.9.2.2. Copia documenti di mutazione in
-formato A3 per UStima
-5.9.2.3. Spese postali per invio documenti
-di mutazione a UStima
-5.10.
-Rifacimento e ristampa registri
-5.10.1. Rifacimento registri (sommarione,
-catastrino federale, catastrino
-fiscale)
-su supporto informatico
-5.10.1.1.Prezzo iniziale
-5.10.1.2.Prestazioni tecniche (stampa
-esclusa)
-5.10.1.3.Epurazione eventuali discordanze
-con UR
-5.10.2. Stampa registri su schede ufficiali
-(materiale incluso)
-5.10.2.1.Sommarione (originale + copia)
-5.10.2.2.Catastrino federale (originale +
-copia)
-5.10.2.3.Catastrino fiscale completo
-(originale)
-5.10.2.4.Catastrino fiscale riassuntivo
-(originale)
-5.10.3. Consegna prodotti al Comune
-e istruzioni
-5.11.
-Aggiornamento valori ufficiali di
 stima
 5.11.1. Trasporto stime
 5.11.1.1.Eventuali lavori preparatori speciali
@@ -1846,77 +1831,10 @@ contrattuale)
 Prestazioni a regia
 5.12.1. Categoria A
 
-A3
-
-0.83
-
-0.83
-
-0.83
-
-TI
-
-INC TI *
-FONDO TI *
-
-Spese effettive
-
-600.–
-11.–
-
-600.–
-11.–
-
-ORA TI
-
-600.–
-11.–
-A regia
-
-FONDO TI *
-FONDO TI *
-
-0.50
-0.10
-
-0.50
-0.10
-
-0.50
-0.10
-
-FONDO TI *
-
-0.40
-
-0.40
-
-0.40
-
-COM TI *
-
-200.–
-
-200.–
-
-200.–
-
-COM TI
-
-500.–
-
-500.–
-
-500.–
-
--
-
-1.–
-
 ORA TI
 VALORE TI *
 
-A regia
+1.–
 
 ORA TI *
 -
@@ -1974,7 +1892,8 @@ Diversi
 5.13.1. Prestazioni non coperte dalle
 precedenti posizioni
 
-TI
+A regia
+-
 
 1.–
 Vedi posizione 5.10
@@ -1996,8 +1915,8 @@ vedi tariffa speciale
 A regia / Secondo eventuali tariffe speciali / In base a prezzi
 concordati preventivamente
 
-1E: TI = Esigenza cantonale (nuova posizione o adattamento prezzi TO33 concordati tra SBC e
-IGS-TI)
+1E: TI = Esigenza cantonale (nuova posizione o adattamento prezzi TO33 concordati tra Ufficio del
+catasto e dei riordini fondiari e Ingegneri geometri svizzeri, sezione Ticino)7
 2MU93: Vale anche per misurazione standard «Digitalizzazione provvisoria»
 *Sussidiabile dal Cantone e dal Comune
 
@@ -2005,10 +1924,6 @@ V. Norme transitorie
 I primi due anni dall’entrata in vigore sono considerati come periodo di prova. In questa fase, i
 geometri revisori sono tenuti a presentare i calcoli comparativi tra i costi calcolati con la TO33.01-TI
 e quelli calcolati con la tariffa a regia secondo le direttive emanate dalla Sezione bonifiche e catasto.
-
-8
-
-216.330
 VI. Disposizioni finali
 1.
 2.
@@ -2022,7 +1937,7 @@ La tariffa per le operazioni geometriche di tenuta a giorno delle misurazioni
 aerofotogrammetriche del vecchio particellare del 26 aprile 1963,
 La tariffa del 28 gennaio 1970 relativa al rifacimento dei registri della misurazione e
 aggiornamento stima.
-…10
+…8
 I prezzi della presente tariffa sono intese IVA esclusa e sono riferiti al 1° gennaio 1992 (indice
 100); sugli stessi sono applicabili gli aumenti ufficiali riconosciuti dalla Confederazione.
 La presente tariffa entra in vigore il 1° gennaio 2003 e sarà pubblicata nel Bollettino Ufficiale
@@ -2030,7 +1945,10 @@ delle leggi e degli atti esecutivi.
 
 Pubblicata nel BU 2002, 471.
 
-10
+7
+8
 
+8
+
+Nota modificata dalla tariffa 15.6.2022; in vigore dal 1.1.2023 - BU 2022, 170.
 Cifra abrogata dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 428.
-9
