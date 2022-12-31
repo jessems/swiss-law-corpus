@@ -1,26 +1,26 @@
 ---
 jurisdiction: "NE"
 number: "916.421.350"
-title: "Arrêté fixant les émoluments pour l’année 2022 en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
+title: "Arrêté fixant les émoluments pour l’année 2023 en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/222656/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/232785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12338"
 format: "pdf"
 ---
 
 916.421.350
-14
+20
 septembre
-2022
+2023
 
 Arrêté
-fixant les émoluments pour l’année 2022 en matière de
+fixant les émoluments pour l’année 2023 en matière de
 lutte contre les épizooties et d’élimination des cadavres
 d’animaux
 
 État au
-1er janvier 2022
+1er janvier 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661) ;
@@ -37,20 +37,20 @@ Frais externes
 
 Article premier 1Les frais externes de la lutte contre les épizooties, au sens
 de l’article 10 du règlement relatif aux émoluments en matière de lutte contre les
-épizooties et d’élimination des cadavres d’animaux, du 14 juin 2006, ci-après :
-le règlement, déterminants pour le calcul des émoluments, se montent à 153’759
+épizooties et d’élimination des cadavres d’animaux, du 14 juin 2006, ci-après le
+règlement, déterminants pour le calcul des émoluments se montent à 153’029
 francs.
 Les frais externes d’élimination des cadavres, au sens de l’article 11 du
-règlement, déterminants pour le calcul des émoluments, se montent à 129’171
+règlement, déterminants pour le calcul des émoluments se montent à 118’203
 francs.
 2
 
 Nombre d’UGB
 
 Art. 2 1Le nombre d’UGB retenu pour le calcul des émoluments en matière de
-lutte contre les épizooties est de 30.291 (art. 13, let. c du règlement).
+lutte contre les épizooties est de 30.662 (art. 13, let. c du règlement).
 Le nombre d’UGB retenu pour le calcul des émoluments en matière
-d’élimination de cadavres est de 30.044 (art. 13, let. c du règlement).
+d’élimination de cadavres est de 30.419 (art. 13, let. c du règlement).
 2
 
 Taxe de base
@@ -63,12 +63,12 @@ La taxe de base réduite au sens de l’article 14, alinéa 2, du règlement est
 
 Montant des
 émoluments
-1. Par UGB
+1. par UGB
 
 Art. 4 1Le montant annuel de l’émolument par UGB perçu en matière de lutte
-contre les épizooties est de 5 frs 02.
+contre les épizooties est de 4 fr. 92.
 
-FO 2022 No 37
+FO 2023 No 38
 1) RS 916.40
 2) RS 916.441.22
 3) RSN 916.510
@@ -76,12 +76,11 @@ FO 2022 No 37
 
 1
 
-916.421.350
 Le montant annuel de l’émolument perçu par UGB en matière d’élimination des
-cadavres est de 4 frs 26.
+cadavres est de 3 fr. 85.
 2
 
-2. Cas particuliers
+2. cas particuliers
 
 Art. 5 1L’émolument pour les poissons d’élevage s’élève à 3 francs par 100 kg
 de poissons.
@@ -89,19 +88,19 @@ L’émolument spécial, y compris la taxe de base, prélevé conformément à
 l’article 15 du règlement est de :
 2
 
-a) 125 francs pour les chevaux, les mulets et les bardots ;
-b) 62 francs pour les poulains, les ânes et les poneys.
+a) 104 francs pour les chevaux, les mulets et les bardots ;
+b) 54 francs pour les poulains, les ânes et les poneys.
 Abrogation
 
-Art. 6 L’arrêté fixant les émoluments pour l’année 2021 en matière de lutte
-contre les épizooties et d’élimination des cadavres d’animaux, du 8 septembre
-20215), est abrogé.
+Art. 6 L’arrêté fixant les émoluments pour l’année 2022 en matière de lutte
+contre les épizooties et d’élimination des cadavres d’animaux, du 14 septembre
+20225), est abrogé.
 
 Entrée en vigueur
 et publication
 
 Art. 7
-2022.
+2023.
 
 1
 
@@ -116,4 +115,4 @@ neuchâteloise.
 
 2
 
-FO 2021 N° 36
+FO 2022 N° 37
