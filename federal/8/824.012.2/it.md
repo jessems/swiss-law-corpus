@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Ordinanza del DEFR del 15 novembre 2017 sul servizio civile (OSCi-DEFR)"
 short: "OSCi-DEFR"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-745-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DEFR<br>sul servizio civile
 
 (OSCi-DEFR)
 
-del 15 novembre 2017 (Stato 1° gennaio 2021)
+del 15 novembre 2017 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -40,7 +40,7 @@ Per lavori di sistemazione e manutenzione di superfici per la promozione della b
 - d. 14 giorni di servizio per ettaro di pascoli boschivi;
 - e. 14 giorni di servizio per ettaro di terreni da strame;
 - f. 42 giorni di servizio per ettaro di siepi, boschetti campestri e rivieraschi;
-- g. 14 giorni di servizio per ettaro di prati rivieraschi lungo i corsi d’acqua;
+- g.[^3] 14 giorni di servizio per ettaro di prati rivieraschi;
 - h. 7 giorni di servizio per ettaro di maggesi fioriti;
 - i. 5 giorni di servizio per ettaro di maggesi da rotazione;
 - j. 5 giorni di servizio per ettaro di fasce di colture estensive in campicoltura;
@@ -58,7 +58,7 @@ Per lavori di sistemazione e manutenzione di superfici per la promozione della b
 
 ###### Art. 2 Superfici in zone declive e in forte pendenza (art. 6 cpv. 1 lett. a n. 2 OSCi)
 
-Per lavori di gestione di superfici in zone declive e in forte pendenza di cui agli articoli 43 e 44 OPD[^3], gli istituti d’impiego hanno diritto ai seguenti giorni di servizio:
+Per lavori di gestione di superfici in zone declive e in forte pendenza di cui agli articoli 43 e 44 OPD[^4], gli istituti d’impiego hanno diritto ai seguenti giorni di servizio:
 
 - a. 3,5 giorni di servizio per ettaro di superficie con una declività del 18–35 per cento;
 - b. 7 giorni di servizio per ettaro di superficie con una declività del 35–50 per cento;
@@ -66,7 +66,7 @@ Per lavori di gestione di superfici in zone declive e in forte pendenza di cui a
 
 ###### Art. 3 Lavori legati a progetti per il mantenimento, la promozione e lo sviluppo di paesaggi rurali variati (art. 6 cpv. 1 lett. a n. 5 OSCi)
 
-Il numero di giorni di servizio a cui gli istituti d’impiego hanno diritto per lavori legati a progetti per il mantenimento, la promozione e lo sviluppo di paesaggi rurali variati di cui all’articolo 63 OPD[^4] si calcola dividendo per 1200 il contributo annuale per la qualità del paesaggio e moltiplicando il risultato per 7.
+Il numero di giorni di servizio a cui gli istituti d’impiego hanno diritto per lavori legati a progetti per il mantenimento, la promozione e lo sviluppo di paesaggi rurali variati di cui all’articolo 63 OPD[^5] si calcola dividendo per 1200 il contributo annuale per la qualità del paesaggio e moltiplicando il risultato per 7.
 
 ###### Art. 4 Lavori nell’ambito d’attività «protezione dell’ambiente e della natura, salvaguardia del paesaggio e foreste» (art. 6 cpv. 1 lett. b OSCi)
 
@@ -78,7 +78,7 @@ Per lavori nell’ambito d’attività «protezione dell’ambiente e della natu
 
 ###### Art. 5 Miglioramenti strutturali (art. 6 cpv. 1 lett. c OSCi)
 
-<sup>1</sup> Le aziende agricole che ricevono aiuti agli investimenti per miglioramenti strutturali nel quadro di progetti di cui agli articoli 14 e 18 dell’ordinanza del 7 dicembre 1998[^5] sui miglioramenti strutturali (OMSt) hanno diritto a 7 giorni di servizio ogni 20 000 franchi di costi di progetto, indipendentemente dal fatto che ricevano o no crediti d’investimento secondo l’OMSt.[^6]
+<sup>1</sup> Le aziende agricole che ricevono aiuti finanziari per miglioramenti strutturali nel quadro di progetti di cui all’articolo 1 capoverso 1 lettere a e b dell’ordinanza del 2 novembre 2022[^6] sui miglioramenti strutturali (OMSt) hanno diritto a 7 giorni di servizio ogni 20 000 franchi di costi di progetto.[^7]
 
 <sup>2</sup> I giorni di servizio sono assegnati una sola volta per la durata del progetto.
 
@@ -92,7 +92,7 @@ Il numero di giorni di servizio a cui le aziende con pascoli comunitari e le azi
 
 ###### Art. 7 Miglioramenti strutturali (art. 6 cpv. 1 lett. c e 3 OSCi)
 
-<sup>1</sup> Le aziende con pascoli comunitari e le aziende d’estivazione che ricevono aiuti agli investimenti per miglioramenti strutturali nel quadro di progetti di cui agli articoli 14 e 18 OMSt[^7] o crediti d’investimento di cui all’articolo 51 capoverso 7 OMSt hanno diritto a 7 giorni di servizio ogni 20 000 franchi di costi di progetto.
+<sup>1</sup> Le aziende con pascoli comunitari e le aziende d’estivazione che ricevono aiuti finanziari per miglioramenti strutturali nel quadro di progetti di cui all’articolo 1 capoverso 1 lettere a e b OMSt[^8] hanno diritto a 7 giorni di servizio ogni 20 000 franchi di costi di progetto.[^9]
 
 <sup>2</sup> I giorni di servizio sono assegnati una sola volta per la durata del progetto.
 
@@ -100,7 +100,7 @@ Il numero di giorni di servizio a cui le aziende con pascoli comunitari e le azi
 
 # Capitolo 2: Prestazioni in denaro a favore delle persone che prestano servizio civile
 
-###### Art. 8 Importo per le piccole spese personali (art. 29 cpv. 1 lett. a della legge del 6 ottobre 1995[^8] sul servizio civile, LSC)
+###### Art. 8 Importo per le piccole spese personali (art. 29 cpv. 1 lett. a della legge del 6 ottobre 1995[^10] sul servizio civile, LSC)
 
 L’istituto d’impiego versa per ogni giorno di servizio computabile un importo di 5 franchi per le piccole spese personali alla persona che presta servizio civile.
 
@@ -136,7 +136,7 @@ Se la persona che presta servizio civile deve assolutamente utilizzare il propri
 
 ###### Art. 13 Abrogazione di un altro atto normativo
 
-L’ordinanza del DEFR del 15 aprile 2004[^9] sulle prestazioni in denaro a favore delle persone che prestano servizio civile è abrogata.
+L’ordinanza del DEFR del 15 aprile 2004[^11] sulle prestazioni in denaro a favore delle persone che prestano servizio civile è abrogata.
 
 ###### Art. 14 Disposizioni transitorie
 
@@ -147,7 +147,7 @@ Per gli impieghi concordati prima del 1° luglio 2016, per le prestazioni in den
 - a. l’istituto d’impiego versa per ogni giorno di servizio computabile un importo di 5 franchi per l’utilizzazione dell’alloggio privato alla persona che presta servizio civile;
 - b. se la persona che presta servizio civile utilizza un abbonamento privato per i mezzi pubblici, l’istituto d’impiego le rifonde i relativi costi pro rata (costo giornaliero dell’abbonamento moltiplicato per il numero di giorni di servizio computabili).
 
-<sup>2</sup> L’Ufficio federale del servizio civile[^10] si assume i costi del pranzo della persona soggetta al servizio civile che segue il suo corso d’introduzione secondo l’articolo 83*c* LSC[^11]. Non le versa altre indennità di vitto per queste giornate.
+<sup>2</sup> L’Ufficio federale del servizio civile[^12] si assume i costi del pranzo della persona soggetta al servizio civile che segue il suo corso d’introduzione secondo l’articolo 83*c* LSC[^13]. Non le versa altre indennità di vitto per queste giornate.
 
 ###### Art. 15 Entrata in vigore
 
@@ -155,12 +155,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 
 [^1]: RS 824.01
 [^2]: RS 910.13
-[^3]: RS 910.13
+[^3]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 741).
 [^4]: RS 910.13
-[^5]: RS 913.1
-[^6]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5435).
-[^7]: RS 913.1
-[^8]: RS 824.0
-[^9]: [RU 2004 2083, 2007 3783, 2009 1127, 2011 159, 2016 1941]
-[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
-[^11]: RS 824.0
+[^5]: RS 910.13
+[^6]: RS 913.1
+[^7]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 741).
+[^8]: RS 913.1
+[^9]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 741).
+[^10]: RS 824.0
+[^11]: [RU 2004 2083, 2007 3783, 2009 1127, 2011 159, 2016 1941]
+[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
+[^13]: RS 824.0

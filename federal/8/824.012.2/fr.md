@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Ordonnance du DEFR du 15 novembre 2017 sur le service civil de remplacement (OSCi-DEFR)"
 short: "OSCi-DEFR"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-745-20210101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DEFR <br>sur le service civil de remplacement
 
 (OSCi-DEFR)
 
-du 15 novembre 2017 (Etat le 1<sup>er</sup> janvier 2021)
+du 15 novembre 2017 (État le 1<sup>er</sup> janvier 2023)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -40,7 +40,7 @@ Les établissements d’affectation ont droit au nombre de jours de service suiv
 - d. 14 jours de service par hectare de pâturage boisé;
 - e. 14 jours de service par hectare de surface à litière;
 - f. 42 jours de service par hectare de haie, bosquet champêtre et berge boisée;
-- g. 14 jours de service par hectare de prairie riveraine d’un cours d’eau;
+- g.[^3] 14 jours de service par hectare de prairie riveraine;
 - h. 7 jours de service par hectare de jachère florale;
 - i. 5 jours de service par hectare de jachère tournante;
 - j. 5 jours de service par hectare de bande culturale extensive;
@@ -58,7 +58,7 @@ Ils ont droit au même titre à 0,21 jour de service par arbre pour les arbres s
 
 ###### Art. 2 Surfaces en pente et en forte pente (art. 6, al. 1, let. a, ch. 2, OSCi)
 
-Les établissements d’affectation ont droit au nombre de jours de service suivant pour l’exploitation de surfaces en pente et en forte pente au sens des art. 43 et 44 OPD[^3]:
+Les établissements d’affectation ont droit au nombre de jours de service suivant pour l’exploitation de surfaces en pente et en forte pente au sens des art. 43 et 44 OPD[^4]:
 
 - a. 3,5 jours de service par hectare de surface en pente présentant une déclivité de 18 à 35 %;
 - b. 7 jours de service par hectare de surface en pente présentant une déclivité de 35 à 50 %;
@@ -66,7 +66,7 @@ Les établissements d’affectation ont droit au nombre de jours de service suiv
 
 ###### Art. 3 Projets de préservation, de promotion et de développement de paysages cultivés diversifiés (art. 6, al. 1, let. a, ch. 5, OSCi)
 
-Le nombre de jours de service auquel un établissement d’affectation a droit pour l’exécution de projets de préservation, de promotion et de développement de paysages cultivés diversifiés au sens de l’art. 63 OPD[^4] se calcule comme suit: contribution annuelle à la qualité du paysage divisée par 1200, puis multipliée par 7.
+Le nombre de jours de service auquel un établissement d’affectation a droit pour l’exécution de projets de préservation, de promotion et de développement de paysages cultivés diversifiés au sens de l’art. 63 OPD[^5] se calcule comme suit: contribution annuelle à la qualité du paysage divisée par 1200, puis multipliée par 7.
 
 ###### Art. 4 Travaux dans le domaine d’activité «protection de la nature et de l’environnement, entretien du paysage et forêt» (art. 6, al. 1, let. b, OSCi)
 
@@ -78,7 +78,7 @@ Les exploitations agricoles qui mènent à bien des projets ou programmes visés
 
 ###### Art. 5 Améliorations structurelles (art. 6, al. 1, let. c, OSCi)
 
-<sup>1</sup> Les exploitations agricoles qui reçoivent des aides à l’investissement pour des améliorations structurelles dans le cadre de projets au sens des art. 14 et 18 de l’ordonnance du 7 décembre 1998 sur les améliorations structurelles (OAS)[^5] ont droit à 7 jours de service par tranche de 20 000 francs de coûts de projet, que l’exploitation reçoive ou non les crédits d’investissements visés dans l’OAS.[^6]
+<sup>1</sup> Les exploitations agricoles qui reçoivent des aides financières pour des améliorations structurelles dans le cadre de projets au sens de l’art. 1, al. 1, let. a et b, de l’ordonnance du 2 novembre 2022 sur les améliorations structurelles (OAS)[^6] ont droit à 7 jours de service par tranche de 20 000 francs de coûts de projet.[^7]
 
 <sup>2</sup> Les jours sont attribués en une fois pour la durée du projet.
 
@@ -92,7 +92,7 @@ Le nombre de jours de service auquel les exploitations de pâturages communautai
 
 ###### Art. 7 Améliorations structurelles (art. 6, al. 1, let. c, et 3, OSCi)
 
-<sup>1</sup> Les exploitations de pâturages communautaires et d’estivage qui reçoivent des aides à l’investissement pour des améliorations structurelles dans le cadre de projets au sens des art. 14 et 18 OAS[^7] ou des crédits d’investissements au sens de l’art. 51, al. 7, de ladite ordonnance ont droit à 7 jours de service par tranche de 20 000 francs de coûts de projet.
+<sup>1</sup> Les exploitations de pâturages communautaires et d’estivage qui reçoivent des aides financières pour des améliorations structurelles dans le cadre de projets au sens de l’art. 1, al. 1, let. a et b, OAS[^8] ont droit à 7 jours de service par tranche de 20 000 francs de coûts de projet.[^9]
 
 <sup>2</sup> Les jours de service sont attribués en une fois pour la durée du projet.
 
@@ -100,7 +100,7 @@ Le nombre de jours de service auquel les exploitations de pâturages communautai
 
 # Chapitre 2 Prestations en espèces versées aux personnes en service
 
-###### Art. 8 Argent de poche (art. 29, al. 1, let. a, de la loi du 6 octobre 1995 sur le service civil [LSC][^8])
+###### Art. 8 Argent de poche (art. 29, al. 1, let. a, de la loi du 6 octobre 1995 sur le service civil [LSC][^10])
 
 L’établissement d’affectation verse à la personne en service un montant de 5 francs par jour de service pris en compte.
 
@@ -136,7 +136,7 @@ Si la personne en service doit utiliser son véhicule à moteur pour se rendre a
 
 ###### Art. 13 Abrogation d’un autre acte
 
-L’ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil[^9] est abrogée.
+L’ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil[^11] est abrogée.
 
 ###### Art. 14 Dispositions transitoires
 
@@ -147,7 +147,7 @@ Lorsque la convention d’affectation a été signée avant le 1<sup>er</sup> ju
 - a. pour chaque jour de service pris en compte, l’établissement d’affectation verse 5 francs à la personne en service qui utilise son logement privé;
 - b. si la personne en service utilise un abonnement privé, l’établissement d’affectation lui rembourse les frais de ses déplacements quotidiens au pro rata du coût de l’abonnement (prix de revient de l’abonnement par jour, multiplié par le nombre de jours de service pris en compte).
 
-<sup>2</sup> L’Office fédéral du service civil[^10] prend en charge les frais du repas de midi de la personne astreinte au service civil qui suit son cours d’introduction en vertu de l’art. 83*c* LSC[^11]. Il ne lui verse pas d’autre indemnité de repas pour ce jour-là.
+<sup>2</sup> L’Office fédéral du service civil[^12] prend en charge les frais du repas de midi de la personne astreinte au service civil qui suit son cours d’introduction en vertu de l’art. 83*c* LSC[^13]. Il ne lui verse pas d’autre indemnité de repas pour ce jour-là.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -155,12 +155,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
 [^1]: RS 824.01
 [^2]: RS 910.13
-[^3]: RS 910.13
+[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 741).
 [^4]: RS 910.13
-[^5]: RS 913.1
-[^6]: Nouvelle teneur selon le ch. I de l’O du DEFR du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5435).
-[^7]: RS 913.1
-[^8]: RS 824.0
-[^9]: [RO 2004 2083, 2007 3783, 2009 1127, 2011 159, 2016 1941]
-[^10]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^11]: RS 824.0
+[^5]: RS 910.13
+[^6]: RS 913.1
+[^7]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 741).
+[^8]: RS 913.1
+[^9]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 741).
+[^10]: RS 824.0
+[^11]: [RO 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
+[^12]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^13]: RS 824.0

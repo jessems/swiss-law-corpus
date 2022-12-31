@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Verordnung des WBF vom 15. November 2017 über den zivilen Ersatzdienst (ZDV-WBF)"
 short: "ZDV-WBF"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-745-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des WBF<br>über den zivilen Ersatzdienst
 
 (ZDV-WBF)
 
-vom 15. November 2017 (Stand am 1. Januar 2021)
+vom 15. November 2017 (Stand am 1. Januar 2023)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -40,7 +40,7 @@ Zur Anlage und Pflege von Biodiversitätsförderflächen nach Artikel 55 der Dir
 - d. 14 Diensttage pro Hektare Waldweiden;
 - e. 14 Diensttage pro Hektare Streueflächen;
 - f. 42 Diensttage pro Hektare Hecken, Feld- und Ufergehölze;
-- g. 14 Diensttage pro Hektare Uferwiesen entlang von Fliessgewässern;
+- g.[^3] 14 Diensttage pro Hektare Uferwiesen;
 - h. 7 Diensttage pro Hektare Buntbrachen;
 - i. 5 Diensttage pro Hektare Rotationsbrachen;
 - j. 5 Diensttage pro Hektare Ackerschonstreifen;
@@ -58,7 +58,7 @@ Zur Anlage und zur Pflege von Biodiversitätsförderflächen nach Artikel 55 DZV
 
 ###### Art. 2 Flächen in Hang- und Steillagen (Art. 6 Abs. 1 Bst. a Ziff. 2 ZDV)
 
-Zur Bewirtschaftung von Flächen in Hang- und Steillagen nach den Artikeln 43 und 44 DZV[^3] steht den Einsatzbetrieben folgende Anzahl Diensttage zu:
+Zur Bewirtschaftung von Flächen in Hang- und Steillagen nach den Artikeln 43 und 44 DZV[^4] steht den Einsatzbetrieben folgende Anzahl Diensttage zu:
 
 - a. 3,5 Diensttage pro Hektar Hangfläche mit einer Neigung von 18–35 Prozent;
 - b. 7 Diensttage pro Hektar Hangfläche mit einer Neigung von 35–50 Prozent;
@@ -66,7 +66,7 @@ Zur Bewirtschaftung von Flächen in Hang- und Steillagen nach den Artikeln 43 un
 
 ###### Art. 3 Projektarbeiten zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften (Art. 6 Abs. 1 Bst. a Ziff. 5 ZDV)
 
-Die den Einsatzbetrieben zustehende Anzahl Diensttage für Projektarbeiten zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften nach Artikel 63 DZV[^4] errechnet sich, indem der jährliche Landschaftsqualitätsbeitrag durch 1200 geteilt und das Resultat anschliessend mit 7 multipliziert wird.
+Die den Einsatzbetrieben zustehende Anzahl Diensttage für Projektarbeiten zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften nach Artikel 63 DZV[^5] errechnet sich, indem der jährliche Landschaftsqualitätsbeitrag durch 1200 geteilt und das Resultat anschliessend mit 7 multipliziert wird.
 
 ###### Art. 4 Arbeiten im Tätigkeitsbereich «Umwelt- und Naturschutz, Landschaftspflege und Wald» (Art. 6 Abs. 1 Bst. b ZDV)
 
@@ -78,7 +78,7 @@ Landwirtschaftlichen Betrieben, die Projekte oder Programme nach Artikel 6 Absat
 
 ###### Art. 5 Strukturverbesserung (Art. 6 Abs. 1 Bst. c ZDV)
 
-<sup>1</sup> Landwirtschaftlichen Betrieben, die Investitionshilfen zur Strukturverbesserung im Rahmen von Projekten nach den Artikeln 14 und 18 der Strukturverbesserungsverordnung vom 7. Dezember 1998[^5] (SVV) erhalten, stehen pro 20 000 Franken Projektkosten 7 Diensttage zu, unabhängig davon, ob der Betrieb Investitionskredite nach der SVV erhält oder nicht.[^6]
+<sup>1</sup> Landwirtschaftlichen Betrieben, die Finanzhilfen zur Strukturverbesserung im Rahmen von Projekten nach Artikel 1 Absatz 1 Buchstaben a und b der Strukturverbesserungsverordnung vom 2. November 2022[^6] (SVV) erhalten, stehen pro 20 000 Franken Projektkosten 7 Diensttage zu.[^7]
 
 <sup>2</sup> Die Diensttage werden einmalig für die Dauer des jeweiligen Projekts gesprochen.
 
@@ -92,7 +92,7 @@ Die den Gemeinschaftsweide- und Sömmerungsbetrieben zustehende Anzahl Diensttag
 
 ###### Art. 7 Strukturverbesserung (Art. 6 Abs. 1 Bst. c und 3 ZDV)
 
-<sup>1</sup> Gemeinschaftsweide- und Sömmerungsbetrieben, die Investitionshilfen zur Strukturverbesserung im Rahmen von Projekten nach den Artikeln 14 und 18 SVV[^7] oder Investitionskredite nach Artikel 51 Absatz 7 SVV erhalten, stehen pro 20 000 Franken Projektkosten 7 Diensttage zu.
+<sup>1</sup> Gemeinschaftsweide- und Sömmerungsbetrieben, die Finanzhilfen zur Strukturverbesserung im Rahmen von Projekten nach dem Artikel 1 Absatz 1 Buchstaben a und b SVV[^8] erhalten, stehen pro 20 000 Franken Projektkosten 7 Diensttage zu.[^9]
 
 <sup>2</sup> Die Diensttage werden einmalig für die Dauer des jeweiligen Projekts gesprochen.
 
@@ -100,7 +100,7 @@ Die den Gemeinschaftsweide- und Sömmerungsbetrieben zustehende Anzahl Diensttag
 
 # 2. Kapitel: Geldleistungen zugunsten zivildienstleistender Personen
 
-###### Art. 8 Taschengeld (Art. 29 Abs. 1 Bst. a Zivildienstgesetz vom 6. Okt. 1995[^8] [ZDG])
+###### Art. 8 Taschengeld (Art. 29 Abs. 1 Bst. a Zivildienstgesetz vom 6. Okt. 1995[^10] [ZDG])
 
 Der Einsatzbetrieb bezahlt der zivildienstleistenden Person pro anrechenbaren Tag ein Taschengeld von 5 Franken.
 
@@ -136,7 +136,7 @@ Für eine unumgängliche Benützung des privaten Motorfahrzeugs zur Bewältigung
 
 ###### Art. 13 Aufhebung eines anderen Erlasses
 
-Die Verordnung des WBF vom 15. April 2004[^9] über Geldleistungen zugunsten zivildienstleistender Personen wird aufgehoben.
+Die Verordnung des WBF vom 15. April 2004[^11] über Geldleistungen zugunsten zivildienstleistender Personen wird aufgehoben.
 
 ###### Art. 14 Übergangsbestimmungen
 
@@ -147,7 +147,7 @@ Für Einsätze, die vor dem 1. Juli 2016 vereinbart wurden, gelten bezüglich de
 - a. Der Einsatzbetrieb bezahlt der zivildienstleistenden Person pro anrechenbaren Tag 5 Franken für die Benützung der Privatunterkunft.
 - b. Benützt die zivildienstleistende Person ein privates Abonnement für den öffentlichen Verkehr, so vergütet der Einsatzbetrieb dessen Kosten anteilmässig (Kosten des Abonnements pro Tag mal Anzahl anrechenbare Tage des Zivildiensteinsatzes).
 
-<sup>2</sup> Für zivildienstpflichtige Personen, die den Einführungskurs des Bundesamts für Zivildienst (ZIVI)[^10] nach Artikel 83*c* ZDG[^11] besuchen, trägt das ZIVI die Kosten des Mittagessens. Die weitere Verpflegung an diesen Tagen wird der zivildienstleistenden Person nicht bezahlt.
+<sup>2</sup> Für zivildienstpflichtige Personen, die den Einführungskurs des Bundesamts für Zivildienst (ZIVI)[^12] nach Artikel 83*c* ZDG[^13] besuchen, trägt das ZIVI die Kosten des Mittagessens. Die weitere Verpflegung an diesen Tagen wird der zivildienstleistenden Person nicht bezahlt.
 
 ###### Art. 15 Inkrafttreten
 
@@ -155,12 +155,14 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 [^1]: SR 824.01
 [^2]: SR 910.13
-[^3]: SR 910.13
+[^3]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 741).
 [^4]: SR 910.13
-[^5]: SR 913.1
-[^6]: Fassung gemäss Ziff. I der V des WBF vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5435).
-[^7]: SR 913.1
-[^8]: SR 824.0
-[^9]: [AS 2004 2083, 2007 3783, 2009 1127, 2011 159, 2016 1941]
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^11]: SR 824.0
+[^5]: SR 910.13
+[^6]: SR 913.1
+[^7]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 741).
+[^8]: SR 913.1
+[^9]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 741).
+[^10]: SR 824.0
+[^11]: [AS 2004 2083, 2007 3783, 2009 1127, 2011 159, 2016 1941]
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^13]: SR 824.0
