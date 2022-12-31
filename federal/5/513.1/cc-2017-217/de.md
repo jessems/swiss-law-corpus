@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/217"
 title: "Verordnung der Bundesversammlung vom 18. März 2016 über die Organisation der Armee (Armeeorganisation, AO)"
 short: "AO"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/217/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-217-20180101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/217/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-217-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung der Bundesversammlung<br>über die Organisation der Armee
 
 (Armeeorganisation, AO)
 
-vom 18. März 2016 (Stand am 1. Januar 2018)
+vom 18. März 2016 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 93 Absatz 2 des Militärgesetzes vom 3. Februar 1995[^1]<br>nach Einsicht in die Botschaft des Bundesrates vom 3. September 2014[^2],
+gestützt auf Artikel 93 Absatz 2 des Militärgesetzes vom 3. Februar 1995[^1] <br>nach Einsicht in die Botschaft des Bundesrates vom 3. September 2014[^2],
 
 beschliesst:
 
@@ -46,15 +46,14 @@ Die Armee gliedert sich in:
 - b.
   das Kommando Operationen, einschliesslich:
   - 1. des militärischen Nachrichtendienstes,
-  - 2. des Heeres, einschliesslich dreier mechanisierter Brigaden und des Kommandos Spezialkräfte,
-  - 3. vier Territorialdivisionen,
+  - 2.[^3] des Heeres, einschliesslich der drei mechanisierten Brigaden,
+  - 3.[^4] der vier Territorialdivisionen,
   - 4. des Kommandos Militärpolizei,
-  - 5. der Luftwaffe, einschliesslich des Kommandos Einsatz Luftwaffe sowie einer Luftwaffenausbildungs- und –trainingsbrigade,
-  - 6. Kompetenzzentrum SWISSINT;
-- c.
-  das Unterstützungskommando, einschliesslich:
-  - 1. der Logistikbasis der Armee, einschliesslich einer Logistikbrigade und des Bereichs Sanität,
-  - 2. der Führungsunterstützungsbasis, einschliesslich der Führungsunterstützungsbrigade;
+  - 5.[^5] der Luftwaffe, einschliesslich der Fliegerbrigade und der Bodluv-Brigade,
+  - 6.[^6] des Kompetenzzentrums SWISSINT,
+  - 7.[^7] des Kommandos Spezialkräfte;
+- c.[^8] die Logistikbasis der Armee, einschliesslich der Logistikbrigade und des Bereichs Sanität;
+- c<sup>bis</sup>.[^9] das Kommando Cyber, einschliesslich der Führungsunterstützungsbrigade;
 - d.
   das Kommando Ausbildung, einschliesslich:
   - 1. der höheren Kaderausbildung,
@@ -91,15 +90,27 @@ Der Bundesrat führt nach Inkrafttreten dieser Verordnung die Neuordnung der Arm
 - b. die im Zusammenhang mit der Überführung notwendigen Umteilungen und Neueinteilungen;
 - c. die Gliederung der Armee.
 
+###### Art. 6a[^10] Übergangsbestimmung zur Änderung vom 18. März 2022
+
+Der Bundesrat führt nach Inkrafttreten der Änderung vom 18. März 2022 das Kommando Cyber innerhalb von zwei Jahren ein.
+
 ###### Art. 7 Aufhebung eines anderen Erlasses
 
-Die Armeeorganisation vom 4. Oktober 2002[^3] wird aufgehoben.
+Die Armeeorganisation vom 4. Oktober 2002[^11] wird aufgehoben.
 
 ###### Art. 8 Inkrafttreten
 
-Diese Verordnung tritt gleichzeitig mit der Änderung vom 18. März 2016[^4] des Militärgesetzes vom 3. Februar 1995 in Kraft.
+Diese Verordnung tritt gleichzeitig mit der Änderung vom 18. März 2016[^12] des Militärgesetzes vom 3. Februar 1995 in Kraft.
 
 [^1]: SR 510.10
 [^2]: BBl 2014 6955
-[^3]: [AS 2003 4027,2004 5047 Ziff. III, 2007 2971, 2009 3131 Ziff. III 6921 Ziff. I 6]
-[^4]: AS 2017 2297.Tritt am 1. Januar 2018 in Kraft.
+[^3]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 718; BBl 2021 2198).
+[^4]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 718; BBl 2021 2198).
+[^5]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 718; BBl 2021 2198).
+[^6]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 718; BBl 2021 2198).
+[^7]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 718; BBl 2021 2198).
+[^8]: Fassung gemäss Ziff. I der V der BVers vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 718; BBl 2021 2198).
+[^9]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 718; BBl 2021 2198).
+[^10]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 718; BBl 2021 2198).
+[^11]: [AS 2003 4027;2004 5047 Ziff. III; 2007 2971; 2009 3131 Ziff. III, 6921 Ziff. I 6]
+[^12]: AS 2017 2297. Tritt am 1. Januar 2018 in Kraft.
