@@ -4,12 +4,10 @@ sr: "512.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/2"
 title: "Ordinanza del DDPS dell' 11 dicembre 2003 sui corsi di tiro (Ordinanza sui corsi di tiro)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/2/20040101/it/xml/fedlex-data-admin-ch-eli-cc-2004-2-20040101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/2/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2004-2-20230101-it-xml-4.xml"
 format: "akn"
 ---
-
-512.312 (Stato 1° gennaio 2004)
 
 512.312
 
@@ -17,7 +15,7 @@ Ordinanza del DDPS<br>sui corsi di tiro
 
 (Ordinanza sui corsi di tiro)
 
-dell’11 dicembre 2003 (Stato 1° gennaio 2004) (Stato 1° gennaio 2004)
+dell’11 dicembre 2003 (Stato 1° gennaio 2023)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport,<br>d’intesa con il Dipartimento federale delle finanze,
 
@@ -36,8 +34,8 @@ ordina:
 Sono corsi di tiro fuori del servizio:
 
 - a. i corsi per monitori di tiro;
-- b. i corsi per monitori dei giovani tiratori;
-- c. i corsi di ripetizione per monitori di tiro e monitori dei giovani tiratori;
+- b. i corsi per capi dei giovani tiratori[^2];
+- c. i corsi di ripetizione per monitori di tiro e capi dei giovani tiratori;
 - d. i corsi per giovani tiratori;
 - e. i corsi di tiro per ritardatari;
 - f. i corsi di tiro per «rimasti».
@@ -50,15 +48,17 @@ I corsi di tiro sono subordinati all’Aggruppamento Difesa.
 
 La direzione del corso registra l’assolvimento dei corsi di tiro nel libretto delle prestazioni militari o nel libretto di tiro; l’assolvimento del corso di tiro per «rimasti» è registrato anche nel libretto di servizio.
 
-###### Art. 4 Indennità per l’uso degli impianti di tiro
+###### Art. 4[^3] Indennità per l’uso degli impianti di tiro
 
-<sup>1</sup> Qualora siano utilizzati impianti di tiro civili, i Comuni o le società di tiro ricevono le indennità giusta l’articolo 12 dell’ordinanza del DDPS del 12 dicembre 1995[^2] concernente l’amministrazione dell’esercito.
+<sup>1</sup> Qualora siano utilizzati impianti di tiro civili, i Comuni, i responsabili di impianti di tiro collettivo o le società di tiro ricevono le indennità giusta l’articolo 80 dell’ordinanza del 21 febbraio 2018[^4] concernente l’amministrazione dell’esercito.
 
-<sup>2</sup> Per l’organizzazione di corsi per giovani tiratori non è corrisposta alcuna di tali indennità.
+<sup>2</sup> Per l’organizzazione di corsi per giovani tiratori non è corrisposta alcuna indennità.
 
-###### Art. 5 Indennità
+<sup>3</sup> Il responsabile del corso comunica le munizioni messe a disposizione dalle società di tiro per i corsi di tiro tramite il modulo «Accredito munizioni» dell’Aggruppamento Difesa. Le munizioni sono rimborsate dal DDPS.
 
-Le indennità per i partecipanti ai corsi e i funzionari sono disciplinate nell’allegato.
+###### Art. 5[^5] Indennità
+
+Le indennità per i costi di esercizio versate ai partecipanti ai corsi e ai funzionari sono disciplinate nell’allegato.
 
 # Sezione 2: Corsi per monitori di tiro
 
@@ -74,35 +74,35 @@ Le indennità per i partecipanti ai corsi e i funzionari sono disciplinate nell�
 
 I corsi per monitori di tiro sono organizzati nei circondari di tiro federali. Tali corsi sono sotto la responsabilità dell’ufficiale federale di tiro competente, che provvede affinché essi si svolgano secondo le regole.
 
-###### Art. 8 Epoca e durata dei corsi
+###### Art. 8[^6] Periodo e durata dei corsi
 
-I corsi per monitori di tiro hanno luogo ogni anno tra gennaio e aprile e durano due giorni.
+I corsi per monitori di tiro hanno luogo ogni anno da inizio gennaio a fine novembre e durano due giorni.
 
-# Sezione 3: Corsi per monitori dei giovani tiratori
+# Sezione 3: Corsi per capi dei giovani tiratori
 
 ###### Art. 9 Scopo dell’istruzione
 
-<sup>1</sup> I corsi per monitori dei giovani tiratori servono a istruire i monitori dei giovani tiratori nel tiro a 300 m.
+<sup>1</sup> I corsi per capi dei giovani tiratori servono a istruire i capi dei giovani tiratori nel tiro a 300 m.
 
-<sup>2</sup> L’istruzione è finalizzata ad abilitare i futuri monitori dei giovani tiratori a dirigere autonomamente i corsi per giovani tiratori e a operare in qualità di monitori di tiro a 300 m.
+<sup>2</sup> L’istruzione è finalizzata ad abilitare i futuri capi dei giovani tiratori a dirigere autonomamente i corsi per giovani tiratori.[^7]
 
 ###### Art. 10 Organizzazione
 
-I corsi per monitori dei giovani tiratori sono pianificati, organizzati e svolti dall’Aggruppamento Difesa.
+I corsi per capi dei giovani tiratori sono pianificati, organizzati e svolti dall’Aggruppamento Difesa.
 
-###### Art. 11 Epoca e durata dei corsi
+###### Art. 11 Periodo[^8] e durata dei corsi
 
-I corsi per monitori dei giovani tiratori sono organizzati ogni anno e durano tre giorni feriali.
+I corsi per capi dei giovani tiratori sono organizzati ogni anno e durano tre giorni feriali.
 
-###### Art. 12 Alloggio e vitto
+###### Art. 12[^9] Alloggio e vitto
 
-I costi dell’alloggio e del vitto sono a carico dell’Aggruppamento Difesa.
+I costi dell’alloggio e del vitto sono a carico dell’Aggruppamento Difesa. Le spese rimanenti sono a carico dei partecipanti.
 
-# Sezione 4: Corsi di ripetizione per monitori di tiro e monitori dei giovani tiratori
+# Sezione 4: Corsi di ripetizione per monitori di tiro e capi dei giovani tiratori
 
 ###### Art. 13 Scopo
 
-Per il perfezionamento dei monitori di tiro e dei monitori dei giovani tiratori sono organizzati corsi di ripetizione di una giornata.
+Per il perfezionamento dei monitori di tiro e dei capi dei giovani tiratori sono organizzati corsi di ripetizione di una giornata.
 
 ###### Art. 14 Organizzazione
 
@@ -114,19 +114,25 @@ I corsi di ripetizione sono organizzati nei circondari di tiro federali. Tali co
 
 <sup>1</sup> Il corso per giovani tiratori a 300 m è un settore specifico dell’istruzione premilitare.
 
-<sup>2</sup> L’istruzione è segnatamente finalizzata a fare in modo che i giovani tiratori siano in grado di maneggiare con sicurezza il fucile d’assalto e acquisiscano destrezza nel tiro in stand.
+<sup>2</sup> L’istruzione è segnatamente finalizzata a fare in modo che i giovani tiratori siano in grado di maneggiare con sicurezza il fucile d’assalto 90 e acquisiscano destrezza nel tiro in stand.[^10]
 
 ###### Art. 16 Organizzazione
 
-<sup>1</sup> I corsi per giovani tiratori sono organizzati dalle società di tiro riconosciute sotto la direzione dei monitori dei giovani tiratori e sono sottoposti alla vigilanza delle commissioni cantonali di tiro.
+<sup>1</sup> I corsi per giovani tiratori sono organizzati dalle società di tiro riconosciute sotto la direzione dei capi dei giovani tiratori e sono sottoposti alla vigilanza delle commissioni cantonali di tiro.
 
 <sup>2</sup> Essi possono essere svolti soltanto se vi partecipano almeno cinque giovani tiratori. L’ufficiale federale di tiro competente decide in merito alle eccezioni.
 
-###### Art. 17 Epoca
+###### Art. 16<sup>bis</sup>[^11] Indennità
+
+<sup>1</sup> Per dare diritto a delle indennità, il corso deve essere superato da almeno tre giovani tiratori.
+
+<sup>2</sup> Le munizioni sparate dai giovani tiratori che interrompono il corso sono rimborsate alla società di tiro.
+
+###### Art. 17 Periodo
 
 <sup>1</sup> I corsi per giovani tiratori hanno luogo tra la metà di marzo e la fine di agosto.
 
-<sup>2</sup> È consentito iniziare gli esercizi di tiro soltanto dopo il rapporto d’istruzione della commissione di tiro.
+<sup>2</sup> È consentito iniziare gli esercizi di tiro soltanto dopo il rapporto d’istruzione della commissione di tiro. Il presidente della commissione cantonale di tiro decide in merito alle deroghe.[^12]
 
 ###### Art. 18 Tiro di gara
 
@@ -136,78 +142,64 @@ I corsi di ripetizione sono organizzati nei circondari di tiro federali. Tali co
 
 <sup>3</sup> La FST emana il regolamento per il tiro di gara dei giovani tiratori; tale regolamento sottostà all’approvazione dell’Aggruppamento Difesa.
 
-# Sezione 6: Corsi di tiro per ritardatari
+# Sezione 6: Corsi di tiro per ritardatari 300 m[^13]
 
 ###### Art. 19 Partecipanti
 
 Gli obbligati al tiro che non hanno eseguito, o hanno eseguito ma non conformemente alle prescrizioni, il programma obbligatorio in una società di tiro riconosciuta, devono compiere il corso di tiro per ritardatari alla distanza di 300 m.
 
-###### Art. 20 Organizzazione
+###### Art. 20[^14] Organizzazione
 
-I corsi di tiro per ritardatari sono pianificati e organizzati dall’Aggruppamento Difesa, che li svolge in collaborazione con la FST.
+I corsi di tiro per ritardatari 300 m sono pianificati e organizzati dall’Aggruppamento Difesa con il coinvolgimento dei Cantoni e svolti in collaborazione con la FST.
 
-###### Art. 21 Epoca
+###### Art. 21[^15] Periodo
 
-I corsi di tiro per ritardatari hanno luogo ogni anno nel mese di novembre.
+I corsi di tiro per ritardatari 300 m hanno luogo ogni anno nel mese di novembre. Le date sono di volta in volta pubblicate in Internet dall’Aggruppamento Difesa a partire dal mese di settembre.
 
 ###### Art. 22 Chiamata dei partecipanti ai corsi
 
 Le autorità militari cantonali chiamano gli obbligati al corso di tiro per ritardatari mediante pubblicazione ufficiale.
 
-###### Art. 23 Dispense
-
-Le autorità militari cantonali sono competenti per le dispense.
-
-###### Art. 24 Diritto penale militare
-
-<sup>1</sup> Gli obbligati al corso di tiro per ritardatari soggiacciono al diritto penale militare.
-
-<sup>2</sup> Il comandante del corso dispone del potere disciplinare conformemente alla legislazione penale militare.
+###### Art. 23 e 24[^16]
 
 ###### Art. 25 Annuncio in caso di insufficiente destrezza al tiro
 
 <sup>1</sup>
 
-La direzione dei corsi di tiro per ritardatari annuncia all’Aggruppamento Difesa gli obbligati al tiro la cui insufficiente destrezza al tiro è dovuta, in modo evidente o probabile, a motivi di salute. Devono essere allegati:
+La direzione dei corsi di tiro per ritardatari 300 m annuncia all’Aggruppamento Difesa gli obbligati al tiro la cui insufficiente destrezza al tiro è dovuta, in modo evidente o probabile, a motivi di salute. Devono essere allegati:[^17]
 
 - a. il foglio di stand;
 - b. il libretto di servizio;
-- c. il libretto delle prestazioni militari o il libretto di tiro;
+- c.[^18] il libretto delle prestazioni militari;
 - d. se del caso, un certificato medico.
 
 <sup>2</sup> Nel rapporto vanno menzionate le cause dell’insufficiente destrezza al tiro e formulate eventuali proposte.
 
-# Sezione 7: Corsi di tiro per «rimasti»
+# Sezione 7: Corsi di tiro per «rimasti» 300 m[^19]
 
 ###### Art. 26 Partecipanti
 
 Gli obbligati al tiro che non hanno ottenuto i risultati minimi richiesti nel programma obbligatorio devono compiere un corso di tiro per «rimasti» alla distanza di 300 m.
 
-###### Art. 27 Organizzazione
+###### Art. 27[^20] Organizzazione
 
-I corsi di tiro per «rimasti» sono organizzati nei circondari di tiro federali. Tali corsi sono sotto la responsabilità dell’ufficiale federale di tiro competente, che provvede affinché essi si svolgano secondo le regole.
+I corsi di tiro per «rimasti» 300 m sono organizzati nei circondari di tiro federali. Tali corsi sono sotto la responsabilità dell’ufficiale federale di tiro competente, che provvede affinché essi si svolgano secondo le regole.
 
-###### Art. 28 Epoca e luogo dei corsi
+###### Art. 28[^21] Periodo e luogo dei corsi
 
-I corsi di tiro per «rimasti» sono organizzati al più tardi entro il 31 marzo dell’anno successivo in impianti di tiro ubicati in posizione centrale nei circondari di tiro federali. L’ufficiale federale di tiro competente stabilisce il luogo e le date dei corsi.
+I corsi di tiro per «rimasti» 300 m sono organizzati al più tardi entro il 31 maggio dell’anno successivo di norma in impianti di tiro nei circondari di tiro federali. L’ufficiale federale di tiro competente stabilisce il luogo e le date dei corsi.
 
-###### Art. 29 Chiamata dei partecipanti ai corsi
+###### Art. 29[^22]
 
-Le autorità militari cantonali chiamano i tiratori «rimasti» mediante ordine di marcia.
+###### Art. 30[^23] Soldo e computo sul totale obbligatorio dei giorni di servizio d’istruzione
 
-###### Art. 30 Soldo e computo sul totale obbligatorio dei giorni di servizio d’istruzione
-
-Il corso di tiro per «rimasti» dà diritto al soldo conformemente all’articolo 38 capoverso 1 dell’ordinanza del 29 novembre 1995[^3] concernente l’amministrazione dell’esercito ed è computato sul totale obbligatorio di giorni di servizio d’istruzione.
+I corsi di tiro per «rimasti» non sono computati sul totale obbligatorio di giorni di servizio d’istruzione*.*
 
 ###### Art. 31 Mancata entrata in servizio
 
 I tiratori «rimasti» non entrati in servizio vanno annunciati dal comandante del corso all’autorità militare del Cantone di domicilio.
 
-###### Art. 32 Diritto penale militare
-
-<sup>1</sup> I tiratori «rimasti» soggiacciono al diritto penale militare.
-
-<sup>2</sup> Il comandante del corso dispone del potere disciplinare conformemente alla legislazione penale militare.
+###### Art. 32[^24]
 
 ###### Art. 33 Annuncio in caso di insufficiente destrezza al tiro
 
@@ -223,8 +215,8 @@ L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanz
 
 Sono abrogate:
 
-- a. l’ordinanza del DMF del 18 dicembre 1962[^4] concernente i corsi per monitori di tiro;
-- b. l’ordinanza del DMF del 2 novembre 1970[^5] concernente i corsi facoltativi per giovani tiratori.
+- a. l’ordinanza del DMF del 18 dicembre 1962[^25] concernente i corsi per monitori di tiro;
+- b. l’ordinanza del DMF del 2 novembre 1970[^26] concernente i corsi facoltativi per giovani tiratori.
 
 ###### Art. 36 Entrata in vigore
 
@@ -240,31 +232,64 @@ Allegato
 
 -
   Sono corrisposte le indennità giornaliere seguenti:
-  - a. 20 franchi per la partecipazione ai corsi per monitori dei giovani tiratori;
-  - b. 50 franchi per la partecipazione ai corsi per monitori di tiro e ai corsi di ripetizione.
+  - a. 20 franchi per la partecipazione ai corsi per capi dei giovani tiratori;
+  - b. 70 franchi, comprese le spese di viaggio, per la partecipazione ai corsi per monitori di tiro e ai corsi di ripetizione.
 
 ## 2 Spese di viaggio
 
 - 2.1
-  Una tessera di legittimazione per l’acquisto di un biglietto di 2a classe a metà prezzo (tessera di legittimazione) per il viaggio in civile dal domicilio al luogo del corso e ritorno è consegnata:
+  Una tessera di legittimazione per l’acquisto di un biglietto di 2<sup>a</sup> classe a metà prezzo (tessera di legittimazione) per il viaggio in civile dal domicilio al luogo del corso e ritorno è consegnata:
   - a. ai partecipanti ai corsi per monitori di tiro;
-  - b. ai partecipanti ai corsi per monitori dei giovani tiratori;
+  - b. ai partecipanti ai corsi per capi dei giovani tiratori;
   - c. ai partecipanti ai corsi di ripetizione.
-- Per il viaggio dal domicilio al luogo del corso e ritorno, suddette persone ricevono un’indennità pari al costo del biglietto di 2a classe a metà prezzo.
-- 2.2 I partecipanti ai corsi per monitori di tiro ricevono una seconda tessera di legittimazione e una seconda indennità, se pernottano nel luogo di domicilio.
+- I partecipanti ai corsi per capi dei giovani tiratori ricevono per il viaggio dal domicilio al luogo del corso e ritorno un’indennità pari al costo del biglietto di 2<sup>a</sup> classe a metà prezzo.
+- 2.2 ...
 - 2.3 I partecipanti ai corsi per giovani tiratori e lo stato maggiore dei corsi per giovani tiratori possono ottenere tessere di legittimazione per recarsi a manifestazioni esterne conformemente al programma del corso.
 
 ## 3 Funzionari
 
-- I funzionari esterni all’Amministrazione federale hanno diritto alle indennità conformemente all’allegato 2 dell’ordinanza del DDPS dell’11 dicembre 2003[^6] sull’organizzazione e sui compiti delle commissioni di tiro.
+- I funzionari esterni all’Amministrazione federale hanno diritto alle indennità conformemente all’allegato 2 dell’ordinanza del DDPS dell’11 dicembre 2003[^27] sull’organizzazione e sui compiti delle commissioni di tiro.
 
 ## 4 Indennità per perdita di guadagno
 
-- I partecipanti ai corsi per monitori dei giovani tiratori e ai corsi di tiro per «rimasti» ricevono un’indennità per perdita di guadagno conformemente alle disposizioni dell’ordinanza sulle indennità per perdita di guadagno.
+- I partecipanti ai corsi per capi dei giovani tiratori ricevono un’indennità per perdita di guadagno conformemente alle disposizioni dell’ordinanza sulle indennità per perdita di guadagno.
+
+## 5 Altri costi d’esercizio per i corsi per monitori di tiro e i corsi di ripetizione per monitori di tiro e capi dei giovani tiratori
+
+- 5.1 Locazione di spazi
+  - a. Come prima priorità vanno utilizzate le infrastrutture della Confederazione. Per l’utilizzo gratuito, occorre presentare una richiesta all’unità organizzativa Tiro e attività fuori del servizio sei settimane prima della prenotazione.
+  - b. Se non è possibile utilizzare un’infrastruttura di proprietà della Confederazione, l’organizzatore del corso può locare un’infrastruttura a prezzi di mercato. Nel conteggio del corso è allegata una ricevuta.
+- 5.2
+  La direzione del corso può far valere contro ricevuta i seguenti costi:
+  - a. costi per il fabbisogno di materiale d’ufficio (ad es. timbri, fabbisogno di materiale per scrivere e stampare) per utilizzi esclusivo durante il corso;
+  - b. commissioni di gestione del conto bancario o del conto postale;
+  - c. costi di spedizione.
+- 5.3 Tutti gli altri costi devono essere richiesti per scritto all’Aggruppamento Difesa al più tardi sei settimane prima del corso.
 
 [^1]: RS 512.31
-[^2]: RS 510.301.1
-[^3]: RS 510.301
-[^4]: Non pubblicata nella RU.
-[^5]: Non pubblicata nella RU.
-[^6]: RS 512.313
+[^2]: Nuova espr. giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827). Di detta mod. é tenuto conto in tutto il presente testo.
+[^3]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^4]: RS 510.301
+[^5]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^6]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^7]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^8]: Nuova espr. giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827). Di detta mod. é tenuto conto in tutto il presente testo.
+[^9]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^10]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^11]: Introdotto dal n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^12]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^13]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^14]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^15]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^16]: Abrogati dal n. I dell’O del DDPS del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 827).
+[^17]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^18]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^19]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^20]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^21]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^22]: Abrogato dal n. I dell’O del DDPS del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 827).
+[^23]: Nuovo testo giusta il n. I dell’O del DDPS del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 827).
+[^24]: Abrogato dal n. I dell’O del DDPS del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 827).
+[^25]: Non pubblicata nella RU.
+[^26]: Non pubblicata nella RU.
+[^27]: RS 512.313
