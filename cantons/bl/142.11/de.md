@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/221870/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Finanz- und Kirchendirektion (Do FKD)
-Vom 10. Mai 2022 (Stand 1. Juni 2022)
+Vom 10. Mai 2022 (Stand 1. Januar 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und auf das Gesetz über die Organisation des Regierungsrats
@@ -372,9 +372,9 @@ Der Leitung des Personalamts sind die Stabstellen Controlling sowie Kommunikatio
 
 GS 2022.051
 
-7
-
 142.11
+
+7
 
 § 17
 Aufgaben
@@ -406,8 +406,8 @@ b.
 Statistik;
 c.
 Aufsicht über die Gemeindefinanzen und Finanzausgleich;
-d.
-Fachstelle Register.
+d. * Fachstelle Register;
+e. * Fach- und Koordinationsstelle Open Government Data (OGD).
 § 19
 Aufgaben
 1
@@ -423,9 +423,10 @@ d.
 Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden;
 e.
 Vollzug des Ausgleichsfonds;
-f.
-Aufgaben der Fachstelle Register gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 20087) sowie dazugehörigen Verordnungen.
-
+f. * Aufgaben der Fachstelle Register gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 20087) sowie dazugehörigen Verordnungen;
+g. * fachliche Beratung der kantonalen Dienststellen und Behörden bei der
+Aufbereitung und Publikation ihrer Behördendaten als Open Government
+Data (OGD).
 7) SGS 111
 
 * Änderungstabellen am Schluss des Erlasses
@@ -516,6 +517,46 @@ Erstfassung
 
 GS 2022.051
 
+13.12.2022
+
+01.01.2023
+
+§ 18 Abs. 1, lit. d.
+
+geändert
+
+GS 2022.102
+
+13.12.2022
+
+01.01.2023
+
+§ 18 Abs. 1, lit. e.
+
+eingefügt
+
+GS 2022.102
+
+13.12.2022
+
+01.01.2023
+
+§ 19 Abs. 1, lit. f.
+
+geändert
+
+GS 2022.102
+
+13.12.2022
+
+01.01.2023
+
+§ 19 Abs. 1, lit. g.
+
+eingefügt
+
+GS 2022.102
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
@@ -544,6 +585,46 @@ Erlass
 Erstfassung
 
 GS 2022.051
+
+§ 18 Abs. 1, lit. d.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.102
+
+§ 18 Abs. 1, lit. e.
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.102
+
+§ 19 Abs. 1, lit. f.
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.102
+
+§ 19 Abs. 1, lit. g.
+
+13.12.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.102
 
 * Änderungstabellen am Schluss des Erlasses
 
