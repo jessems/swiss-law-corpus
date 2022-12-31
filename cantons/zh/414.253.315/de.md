@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.315"
 title: "Studienordnung für den Masterstudiengang in Life Sciences des Departements Life Sciences und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-03-01"
-source: "https://zh.odat.ch/cc/414.253.315-100.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.253.315-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23678"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -142,9 +142,9 @@ Wer ein Modul nicht besteht, muss alle Kompetenznachweise des Moduls wiederholen
 
 # D. Studienabschluss und Masterdiplom
 
-###### § 17 Titel
+###### § 17[^4] Titel
 
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Life Sciences mit Vertiefung in
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Life Sciences mit Vertiefung in
 
 - a. Food and Beverage Innovation,
 - b. Pharmaceutical Biotechnology,
@@ -191,7 +191,7 @@ Der Anhang zur Studienordnung für den Masterstudiengang in Life Sciences des De
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -206,3 +206,4 @@ www.zhaw.ch ) eingesehen werden.
 [^1]: OS 73, 81; Begründung siehe ABl 2017-12-22. Vom Fachhochschulrat genehmigt am 12. Dezember 2017.
 [^2]: Inkrafttreten: 1. März 2018.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 499; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
