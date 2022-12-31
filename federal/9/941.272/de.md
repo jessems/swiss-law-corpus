@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Verordnung vom 21. November 2012 über das Eidgenössische Institut für Metrologie (EIMV)"
 short: "EIMV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-832-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2012-832-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Eidgenössische Institut für Metrologie
 
 (EIMV)
 
-vom 21. November 2012 (Stand am 1. Januar 2022)
+vom 21. November 2012 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -51,7 +51,10 @@ Das METAS erfüllt folgende gegen Abgeltung übertragenen Aufgaben:
 
 - a. Es unterhält für das Bundesamt für Umwelt das hydrologische Messnetz der Schweiz.
 - b. Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Zoll und Grenzsicherheit[^5]; insbesondere führt es chemische Analysen durch.
-- c.[^6] Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Lebensmittelsicherheit und Veterinärwesen; insbesondere ist es unter Vorbehalt von Artikel 60 der Verordnung vom 27. Mai 2020[^7] über den Vollzug der Lebensmittelgesetzgebung als nationales Referenzlaboratorium nach Artikel 43 des Lebensmittelgesetzes vom 20. Juni 2014[^8] tätig.
+- c.[^6]
+  Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Lebensmittelsicherheit und Veterinärwesen, indem es insbesondere:
+  - 1. als nationales Referenzlaboratorium nach Artikel 43 des Lebensmittelgesetzes vom 20. Juni 2014<sup>[^7]</sup> und Artikel 60 der Verordnung vom 27. Mai 2020[^8] über den Vollzug der Lebensmittelgesetzgebung (LMVV) tätig ist, unter Vorbehalt von Artikel 59 Absatz 2 LMVV,
+  - 2. biologische und chemische Analysen durchführt in den Bereichen der Lebensmittelsicherheit und der Ernährung, namentlich im Rahmen von nationalen Monitoringstudien.
 - d. Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Gesundheit; insbesondere führt es chemische Analysen durch.
 - e.[^9] Es stellt für die Schweizerische Akkreditierungsstelle des Staatssekretariats für Wirtschaft Fachexpertinnen und Fachexperten.
 - f.[^10] Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Strassen; insbesondere führt es Untersuchungen und Entwicklungsarbeiten für praktisch anwendbare Messmethoden im Strassenverkehr durch.
@@ -140,9 +143,9 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^3]: SR 0.941.290
 [^4]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5877).
 [^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^6]: Fassung gemäss Art. 117 Ziff. 1 der V vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung, in Kraft seit 1. Juli 2020 (AS 2020 2465).
-[^7]: SR 817.042
-[^8]: SR 817.0
+[^6]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 696).
+[^7]: SR 817.0
+[^8]: SR 817.042
 [^9]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6347).
 [^10]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6347).
 [^11]: Der Text des Arrangements kann auf Französisch und Englisch eingesehen werden beim Eidgenössischen Institut für Metrologie, Lindenweg 50, 3003 Bern-Wabern oder unter www.bipm.org/fr/cipm-mra/.

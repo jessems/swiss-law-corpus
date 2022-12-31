@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Ordonnance du 21 novembre 2012 sur l'Institut fédéral de métrologie (OIFM)"
 short: "OIFM"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-832-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-832-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’Institut fédéral de métrologie
 
 (OIFM)
 
-du 21 novembre 2012 (Etat le 1<sup>er</sup> janvier 2022)
+du 21 novembre 2012 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -51,7 +51,10 @@ METAS exerce les tâches suivantes, qui lui sont confiées contre indemnité:
 
 - a. il entretient le réseau d’observation hydrologique de la Suisse pour l’Office fédéral de l’environnement;
 - b. il fournit des prestations scientifiques et techniques à l’Office fédéral de la douane et de la sécurité des frontières[^5]; il réalise en particulier des analyses chimiques;
-- c.[^6] il fournit des prestations scientifiques et techniques à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires; il fait office en particulier, sous réserve de l’art. 60 de l’ordonnance du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires[^7], de laboratoire national de référence au sens de l’art. 43 de la loi du 20 juin 2014 sur les denrées alimentaires[^8];
+- c.[^6]
+  il fournit des prestations scientifiques et techniques à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires; il assume en particulier les tâches suivantes:
+  - 1. il fait office de laboratoire national de référence au sens de l’art. 43 de la loi du 20 juin 2014 sur les denrées alimentaires<sup>[^7]</sup> et de l’art. 60 de l’ordonnance du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires (OELDAl)<sup>[^8]</sup>, sous réserve de l’art. 59, al. 2, OELDAl,
+  - 2. il réalise des analyses biologiques et chimiques dans les domaines de la sécurité alimentaire et de la nutrition, notamment dans le cadre d’études de monitorage nationales;
 - d. il fournit des prestations scientifiques et techniques à l’Office fédéral de la santé publique; il réalise en particulier des analyses chimiques;
 - e.[^9] il met à disposition du Service d’accréditation suisse du Secrétariat d’État à l’économie des experts techniques;
 - f.[^10] il fournit des prestations scientifiques et techniques à l’Office fédéral des routes; il mène en particulier des études et élabore des méthodes de mesures ayant une application pratique dans le domaine de la circulation routière.
@@ -138,9 +141,9 @@ Annexe
 [^3]: RS 0.941.290
 [^4]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5877).
 [^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^6]: Nouvelle teneur selon l’art. 117 ch. 1 de l’O du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires, en vigueur depuis le 1er juil. 2020 (RO 2020 2465).
-[^7]: RS 817.042
-[^8]: RS 817.0
+[^6]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 696).
+[^7]: RS 817.0
+[^8]: RS 817.042
 [^9]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6347).
 [^10]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6347).
 [^11]: Le texte de l’Ac. peut être consulté en français et en anglais auprès de l’Institut fédéral de métrologie, Lindenweg 50, 3003 Berne-Wabern ou sur le site www.bipm.org/fr/cipm-mra.
