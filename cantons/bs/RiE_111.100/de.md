@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 111.100"
 title: "Gemeindeordnung der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20111.100/versions/5374/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20111.100/versions/5712/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4907"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 111.100
 
 Gemeindeordnung der Einwohnergemeinde Riehen[^1]
 
-Vom 27. Februar 2002 (Stand 1. Januar 2022)
+Vom 27. Februar 2002 (Stand 1. Januar 2023)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -51,6 +51,8 @@ folgende Gemeindeordnung:
 
 <sup>3</sup> Sie berücksichtigen die regionalen und kantonalen Zusammenhänge.
 
+<sup>4</sup> Das staatliche Handeln ist auf eine ökologisch, wirtschaftlich und sozial nachhaltige Entwicklung der Gemeinde auszurichten. \*
+
 ###### § 3 Erlass von Verfügungen
 
 <sup>1</sup> Die Befugnis zum Erlass von Verfügungen bedarf der Grundlage in einer Ordnung oder in einem Reglement.
@@ -67,11 +69,11 @@ folgende Gemeindeordnung:
 
 ###### § 4 Ausstand
 
-<sup>1</sup> Mitglieder des Gemeinderats, Mitglieder von Kommissionen des Einwohnerrats oder des Gemeinderats sowie Angestellte der Gemeindeverwaltung treten bei Geschäften, an denen sie ein unmittelbares persönliches Interesse haben, bei deren Vorbereitung, Beratung und Beschlussfassung in Ausstand.
+<sup>1</sup> Mitglieder des Gemeinderats, Mitglieder von Kommissionen des Gemeinderats sowie Angestellte der Gemeindeverwaltung treten bei Geschäften, an denen sie ein unmittelbares persönliches Interesse haben, bei deren Vorbereitung, Beratung und Beschlussfassung in den Ausstand. \*
 
 <sup>2</sup> Sie treten auch dann in Ausstand, wenn das Geschäft die unmittelbaren persönlichen Interessen von natürlichen oder juristischen Personen betrifft, deren gesetzliche, statutarische oder vertragliche Vertreterinnen oder Vertreter sie sind.
 
-<sup>3</sup> Mitglieder des Einwohnerrats legen im Ratsplenum bei der Behandlung von Geschäften, an denen sie ein unmittelbares persönliches Interesse haben, ihre Interessenbindungen zu Beginn der Beratung offen. Die Pflicht zur Offenlegung besteht auch bei Interessenbindungen gemäss Abs. 2. Sie treten bei der Beschlussfassung in Ausstand.
+<sup>3</sup> Die Ausstandspflicht der Mitglieder des Einwohnerrats und dessen Kommissionen regelt die Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen vom 24. Oktober 2002. \*
 
 ###### § 5 Übertragung von Aufgaben an Dritte
 
@@ -143,7 +145,7 @@ folgende Gemeindeordnung:
 
 - a) Beschlüsse formeller Natur wie Kenntnisnahme und Eintreten, Verfahrensbeschlüsse oder Validierungsbeschlüsse,
 - b) Wahlen,
-- c) Genehmigung von Budget, Rechnung, Produktrahmen, Geschäftsbericht und Leistungsberichten,
+- c) \* Beschluss der Budgetkredite und Genehmigung des Jahresberichts,
 - d) sich aus der Oberaufsicht über die Verwaltung ergebende Geschäfte.
 
 ###### § 13 Volksinitiative
@@ -219,15 +221,15 @@ folgende Gemeindeordnung:
 <sup>3</sup> In die Zuständigkeit des Einwohnerrats fallen folgende Geschäfte:
 
 - a) Erlass der Gemeindeordnung,
-- b) \* Erlass weiterer Ordnungen, insbesondere der eigenen Geschäftsordnung, der Personal- und der Lohnordnung sowie der Ordnungen über die Erhebung Steuern und anderen Abgaben,
+- b) \* Erlass weiterer Ordnungen, insbesondere der Finanzhaushaltordnung, der eigenen Geschäftsordnung, der Personal- und der Lohnordnung sowie der Ordnungen über die Erhebung von Steuern und anderen Abgaben,
 - c) Wahlen gemäss den erlassenen Ordnungen,
-- d) Erlass in der Regel eines Leistungsauftrags pro Politikbereich (Produktgruppe) und Bewilligung der zugehörigen Globalkredite,
-- e) Bewilligung weiterer Kredite nach Massgabe dieser Ordnung,
-- f) Festsetzung des Steuerfusses, vorbehältlich der ausserordentlichen Zuständigkeit des Gemeinderats gemäss § 38 Abs. 3,
-- g) Genehmigung des Produktrahmens im Sinne eines Verzeichnisses der Politikbereiche,
-- h) Genehmigung des Jahresbudgets, der Rechnung und des Geschäftsberichts des Gemeinderats sowie der periodischen Leistungsberichte in den einzelnen Politikbereichen,
+- d) \* Bewilligung der Budgetkredite sowie der Nachtragskredite zu den Budgetkrediten,
+- e) \* Ausgabenbewilligungen und deren Erhöhungen nach Massgabe dieser Ordnung und der Finanzhaushaltordnung,
+- f) \* Festsetzung des Steuerfusses,
+- g) \* …
+- h) \* Genehmigung des Jahresberichts,
 - i) Genehmigung der vom Gemeinderat abgeschlossenen wichtigen Verträge oder Ermächtigung zu solchem Vertragsschluss,
-- j) Genehmigung von Rechtsgeschäften über Grundstücke im Finanzvermögen, deren Wert 1 Million Franken übersteigt,
+- j) \* Genehmigung von Rechtsgeschäften über Grundstücke im Finanzvermögen, deren Wert 12 Millionen Franken übersteigt,
 - k) Wahl der Revisionsstelle,
 - l) Beschlussfassung in allen übrigen Angelegenheiten, die nach übergeordnetem Recht in seine Zuständigkeit fallen, namentlich im Bereich der Raumordnung,
 - m) \* Beschlussfassung über die Einreichung eines Begehrens auf Erlass, Änderung oder Aufhebung von Verfassungs- und Gesetzesbestimmungen im Kanton gemäss § 66 Abs. 1 der Kantonsverfassung,
@@ -264,12 +266,12 @@ folgende Gemeindeordnung:
 <sup>3</sup> Insbesondere
 
 - a) bereitet er die Geschäfte des Einwohnerrats vor und ist verantwortlich für den Vollzug der Beschlüsse,
-- b) erarbeitet er periodisch Leitlinien für die langfristige Entwicklung der Gemeinde und sorgt für eine vorausschauende Planung,
-- c) definiert er die von der Gemeinde erbrachten oder vermittelten Leistungen (Produkte) und fasst diese im Verzeichnis der Politikbereiche (Produktrahmen) zusammen,
-- d) erstellt er den Politikplan und legt diesen dem Einwohnerrat zur Kenntnisnahme vor,
+- b) \* beschliesst er das Gemeindeleitbild, die strategische Planung sowie die Legislaturziele und legt diese dem Einwohnerrat zur Kenntnisnahme vor,
+- c) \* …
+- d) \* erstellt er den Aufgaben- und Finanzplan und legt diesen dem Einwohnerrat zur Kenntnisnahme vor,
 - e) erlässt er die erforderlichen Reglemente,
 - f) gewährleistet er bevölkerungsnahe, ziel- und wirkungsorientierte Dienstleistungen der Gemeinde,
-- g) ist er zuständig für die Verwaltungsorganisation und schliesst mit der Gemeindeverwaltung oder mit Dritten Leistungsvereinbarungen zur Umsetzung der Leistungsaufträge ab,
+- g) \* ist er zuständig für die Verwaltungsorganisation,
 - h) vertritt er die Gemeinde nach aussen und sorgt für die Information der Bevölkerung,
 - i) \* kann er für Übertretungen seiner Reglemente Bussen bis zum Betrag von CHF 500 vorsehen,
 - j) \* beschliesst er über die Aufnahme von Darlehen und Gemeindeanleihen.
@@ -282,10 +284,10 @@ folgende Gemeindeordnung:
 
 - a) Ratsbüro,
 - b) Geschäftsprüfungskommission,
-- c) Sachkommissionen für die verschiedenen Politikbereiche,
+- c) \* Sachkommissionen,
 - d) Wahlprüfungskommission,
 - e) Kommission für Volksanregungen und Petitionen,
-- f) \* Finanzkoordinationskommission.
+- f) \* Finanzkommission.
 
 <sup>2</sup> Der Einwohnerrat kann gemäss den Bestimmungen seiner Geschäftsordnung weitere ständige Kommissionen bilden oder themenbezogen Spezialkommissionen mit befristetem Auftrag einsetzen.
 
@@ -323,33 +325,36 @@ folgende Gemeindeordnung:
 
 # V. Führungsinstrumente und Gemeindehaushalt
 
-###### § 30 Aufgaben- und Finanzplanung (Politikplan)
+###### § 30 \* …
 
-<sup>1</sup> Der Politikplan beschreibt die vorgesehene Entwicklung der Gemeindeaufgaben und stellt für jeden Politikbereich (Produktgruppe) die Ziele und erwarteten Entwicklungen sowie die benötigten Mittel dar.
+###### § 31 \* …
 
-<sup>2</sup> Der Politikplan wird für mindestens vier Jahre erstellt.
-
-<sup>3</sup> Er wird im Sinne einer fortlaufenden Planung jährlich den veränderten Verhältnissen und neuen Erkenntnissen angepasst.
-
-###### § 31 Leistungsaufträge und Leistungsvereinbarungen
-
-<sup>1</sup> Der Einwohnerrat beschliesst für die einzelnen Politikbereiche (Produktgruppen) ein- oder mehrjährige Leistungsaufträge mit zugehörigen Globalkrediten.
-
-<sup>2</sup> Die Leistungsaufträge definieren für jeden Politikbereich in den Grundzügen die Menge und Qualität der zu erbringenden Leistungen sowie die beabsichtigte Wirkung in Kenntnis der damit verbundenen Kosten.
-
-<sup>3</sup> Rechtserlasse, welche den entsprechenden Politikbereich betreffen, werden nach Möglichkeit zusammen mit dem jeweiligen Leistungsauftrag beschlossen.
-
-<sup>4</sup> Die Leistungsaufträge werden in Leistungsvereinbarungen zwischen Gemeinderat und Verwaltung oder mit Dritten entsprechend den beschlossenen Vorgaben konkretisiert und umgesetzt.
-
-###### § 32 Leistungs- und Kostenerfassung, Berichtswesen
-
-<sup>1</sup> Ein standardisiertes Verfahren sorgt durch Erfassen der wesentlichen Daten über Leistung, Qualität und Kosten für Auskunft über Abweichungen zwischen Zielvorgaben und Zielerreichung.
-
-<sup>2</sup> Im Rahmen des Berichtswesens legen Verwaltung und Gemeinderat stufengerecht über Aufgabenerfüllung, Kosten und Art der Finanzierung Rechenschaft ab.
+###### § 32 \* …
 
 ###### § 33 Grundsätze der Haushaltführung
 
-<sup>1</sup> Der Gemeindehaushalt ist nach den Grundsätzen der Gesetzmässigkeit, der Wirksamkeit, des Haushaltgleichgewichts, der Nachhaltigkeit, der Wirtschaftlichkeit und der Dringlichkeit der Aufgaben zu führen.
+<sup>1</sup> Der Gemeindehaushalt ist nach den Grundsätzen der Gesetzmässigkeit, der Wirksamkeit, des Haushaltgleichgewichts, der Wirtschaftlichkeit und der Dringlichkeit der Aufgaben zu führen. \*
+
+###### § 33a \* Strategische Planung
+
+<sup>1</sup> Der Gemeinderat ist für die strategische Planung der Aufgaben und Finanzen zuständig.
+
+<sup>2</sup> Er beschliesst:
+
+- a) die Finanzstrategie und andere übergeordnete Strategien,
+- b) die Sachstrategien als Strategien der Bereiche der Verwaltung.
+
+###### § 33b \* Legislaturziele
+
+<sup>1</sup> Der Gemeinderat legt die politischen Schwerpunkte für eine Legislaturperiode in der Form von Legislaturzielen fest.
+
+<sup>2</sup> Der Stand der Umsetzung wird im Aufgaben- und Finanzplan sowie im Jahresbericht erläutert.
+
+###### § 33c \* Aufgaben- und Finanzplan
+
+<sup>1</sup> Der Aufgaben- und Finanzplan dient der mittelfristigen Steuerung von Aufgaben und Finanzen. Er enthält das Budgetjahr und die folgenden drei Kalenderjahre.
+
+<sup>2</sup> Er wird im Sinne einer fortlaufenden Planung jährlich den veränderten Verhältnissen und neuen Erkenntnissen angepasst.
 
 ###### § 34 Erhebung von Abgaben
 
@@ -359,61 +364,33 @@ folgende Gemeindeordnung:
 
 <sup>3</sup> Sie verlangt zudem Beiträge zur angemessenen Abgeltung von Sondervorteilen.
 
-###### § 35 Ausgaben
+###### § 35 \* …
 
-<sup>1</sup> Ausgaben werden beschlossen als
+###### § 36 Bewilligung von Ausgaben \*
 
-- a) Globalkredite zu Leistungsaufträgen,
-- b) \* Verpflichtungskredite,
-- c) Nachkredite.
+<sup>1</sup> Die Ausgabenbewilligung erfolgt \*
 
-<sup>2</sup> Globalkredite enthalten alle Aufwendungen, die zur Erfüllung eines Leistungsauftrags nötig sind. Investitionen können mit dem Globalkredit beschlossen werden, wenn sie im Einzelfall 100'000 Franken nicht übersteigen. Weitergehende Investitionen werden als Verpflichtungskredit beschlossen und fliessen mit den Abschreibungs- und Zinskosten in den Globalkredit ein.
+- a) \* bei Vorhaben mit neuen Ausgaben über CHF 300'000 durch einen Beschluss des Einwohnerrats über den gesamten Betrag des Vorhabens,
+- b) \* bei neuen Ausgaben bis CHF 300'000 und bei gebundenen Ausgaben durch Beschluss des Gemeinderats.
+- c) \* …
 
-<sup>3</sup> Verpflichtungskredite sind insbesondere Ausgabenbeschlüsse zur Schaffung von Vermögenswerten mit mehrjähriger Nutzungsdauer. \*
+###### § 37 \* …
 
-<sup>4</sup> Reicht der beschlossene Kredit zur Erfüllung der Aufgabe nicht aus, bedarf es eines Nachkredits, bevor weitere Verpflichtungen eingegangen werden.
+###### § 38 \* …
 
-###### § 36 Zuständigkeit des Einwohnerrats
-
-<sup>1</sup> Der Einwohnerrat beschliesst
-
-- a) Globalkredite zu den Leistungsaufträgen,
-- b) Verpflichtungskredite, wenn die Ausgabe im Einzelfall 200'000 Franken übersteigt,
-- c) Nachkredite, wenn der Gemeinderat nicht zuständig ist.
-
-###### § 37 Zuständigkeit des Gemeinderats
-
-<sup>1</sup> Der Gemeinderat beschliesst
-
-- a) Verpflichtungskredite, wenn die Ausgabe im Einzelfall 200'000 Franken nicht übersteigt,
-- b) Nachkredite zu Verpflichtungskrediten, wenn der ursprüngliche Kredit und der Nachkredit zusammen 200 000 Franken nicht übersteigen,
-- c) Nachkredite zu Global- oder Verpflichtungskrediten bis zu 10 Prozent des vom Einwohnerrat beschlossenen Kredits, höchstens jedoch 200'000 Franken,
-- d) gebundene Ausgaben,
-- e) \* Rechtsgeschäfte über Grundstücke im Finanzvermögen, deren Wert 2 Millionen Franken nicht übersteigt.
-
-<sup>2</sup> Er legt fest, wer über bewilligte Ausgaben verfügen kann.
-
-###### § 38 Budget und Steuerfuss
-
-<sup>1</sup> Der Gemeinderat erstellt das jährliche Budget im Sinne eines Zusammenzugs der im nächsten Jahr anfallenden Nettokosten zur Erfüllung der Leistungsaufträge.
-
-<sup>2</sup> Der Einwohnerrat legt in Kenntnis des Budgets den Steuerfuss für das nächste Jahr fest. Der Steuerfuss muss so festgesetzt werden, dass kein Bilanzfehlbetrag resultiert.
-
-<sup>3</sup> Ergibt sich in der Jahresrechnung dennoch ein Bilanzfehlbetrag, legt der Gemeinderat für das nächste Jahr den Steuerfuss so fest, dass der Bilanzfehlbetrag abgeschrieben werden kann.
-
-###### § 39 Rechnungslegung
-
-<sup>1</sup> Die Gemeinde führt eine Finanzbuchhaltung und eine Kostenrechnung.
-
-<sup>2</sup> Der Gemeinderat erstellt die Jahresrechnung nach den Grundsätzen des Harmonisierten Rechnungsmodells und in Anlehnung an die internationalen Standards der Rechnungslegung. Eine externe Revisionsstelle prüft die Rechnung. \*
-
-<sup>3</sup> Der Gemeinderat unterbreitet dem Einwohnerrat die Bilanz und die Rechnung des vorangegangenen Jahres zur Genehmigung. Art der Rechnungslegung und Detaillierungsgrad richten sich nach dem Budget.
+###### § 39 \* …
 
 ###### § 40 Weitere Bestimmungen zum Finanzhaushalt
 
-<sup>1</sup> Der Einwohnerrat regelt das Nähere in einer Ordnung.
+<sup>1</sup> Der Einwohnerrat regelt das Nähere in der Finanzhaushaltordnung. \*
 
 # VI. Übergangs- und Schlussbestimmungen
+
+###### § 40a \* Übergangsbestimmungen zur Änderung vom 15. Dezember 2021
+
+<sup>1</sup> Die bisherigen Regelungen gelten für den Vollzug des Finanzhaushalts und für die Bewilligung von Verpflichtungskrediten bis Ende 2023 und für den Geschäftsbericht 2023 bis zu dessen Genehmigung durch den Einwohnerrat im 2024.
+
+<sup>2</sup> Altrechtliche Verpflichtungskredite gelten hinsichtlich aller Aspekte als Ausgabenbewilligungen.
 
 ###### § 41 Aufhebung bisherigen Rechts
 
@@ -457,32 +434,102 @@ KB 04.04.2002
 | 28.04.2010 | 19.07.2010 | § 39 Abs. 2 | geändert | - |
 | 28.04.2021 | 01.01.2022 | § 16 Abs. 2 | geändert | KB 05.05.2021 |
 | 28.04.2021 | 01.01.2022 | § 43 | eingefügt | KB 05.05.2021 |
+| 15.12.2021 | 01.01.2023 | § 2 Abs. 4 | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 4 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 4 Abs. 3 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 12 Abs. 2, lit. c) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 21 Abs. 3, lit. b) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 21 Abs. 3, lit. d) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 21 Abs. 3, lit. e) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 21 Abs. 3, lit. f) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 21 Abs. 3, lit. g) | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 21 Abs. 3, lit. h) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 21 Abs. 3, lit. j) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 24 Abs. 3, lit. b) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 24 Abs. 3, lit. c) | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 24 Abs. 3, lit. d) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 24 Abs. 3, lit. g) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 25 Abs. 1, lit. c) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 25 Abs. 1, lit. f) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 30 | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 31 | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 32 | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 33 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 33a | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 33b | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 33c | eingefügt | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 35 | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 36 | Titel geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 36 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 36 Abs. 1, lit. a) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 36 Abs. 1, lit. b) | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 36 Abs. 1, lit. c) | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 37 | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 38 | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 39 | aufgehoben | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 40 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 40a | eingefügt | KB 18.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.02.2002 | 01.01.2003 | Erstfassung | KB 04.04.2002 |
+| § 2 Abs. 4 | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 3a | 28.04.2010 | 19.07.2010 | eingefügt | - |
+| § 4 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 4 Abs. 3 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 6 | 28.04.2010 | 19.07.2010 | totalrevidiert | - |
 | § 7 | 28.04.2010 | 19.07.2010 | totalrevidiert | - |
 | § 12 Abs. 1 | 28.04.2010 | 19.07.2010 | geändert | - |
+| § 12 Abs. 2, lit. c) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 14 Abs. 3 | 28.04.2010 | 19.07.2010 | eingefügt | - |
 | § 14 Abs. 4 | 28.04.2010 | 19.07.2010 | geändert | - |
 | § 16 Abs. 2 | 28.04.2021 | 01.01.2022 | geändert | KB 05.05.2021 |
 | § 18 Abs. 4 | 28.04.2010 | 19.07.2010 | eingefügt | - |
 | § 21 Abs. 3, lit. b) | 28.04.2010 | 19.07.2010 | geändert | - |
+| § 21 Abs. 3, lit. b) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 21 Abs. 3, lit. d) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 21 Abs. 3, lit. e) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 21 Abs. 3, lit. f) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 21 Abs. 3, lit. g) | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
+| § 21 Abs. 3, lit. h) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 21 Abs. 3, lit. j) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 21 Abs. 3, lit. m) | 28.04.2010 | 19.07.2010 | eingefügt | - |
 | § 21 Abs. 3, lit. n) | 28.04.2010 | 19.07.2010 | eingefügt | - |
 | § 21 Abs. 3, lit. o) | 28.04.2010 | 19.07.2010 | eingefügt | - |
 | § 21 Abs. 3, lit. p) | 28.04.2010 | 19.07.2010 | eingefügt | - |
+| § 24 Abs. 3, lit. b) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 24 Abs. 3, lit. c) | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
+| § 24 Abs. 3, lit. d) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 24 Abs. 3, lit. g) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 24 Abs. 3, lit. i) | 28.04.2010 | 19.07.2010 | geändert | - |
 | § 24 Abs. 3, lit. j) | 28.04.2010 | 19.07.2010 | eingefügt | - |
+| § 25 Abs. 1, lit. c) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 25 Abs. 1, lit. f) | 28.04.2010 | 19.07.2010 | eingefügt | - |
+| § 25 Abs. 1, lit. f) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 30 | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
+| § 31 | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
+| § 32 | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
+| § 33 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 33a | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 33b | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 33c | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 35 | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
 | § 35 Abs. 1, lit. b) | 28.04.2010 | 19.07.2010 | geändert | - |
 | § 35 Abs. 3 | 28.04.2010 | 19.07.2010 | geändert | - |
+| § 36 | 15.12.2021 | 01.01.2023 | Titel geändert | KB 18.12.2021 |
+| § 36 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 36 Abs. 1, lit. a) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 36 Abs. 1, lit. b) | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 36 Abs. 1, lit. c) | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
+| § 37 | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
 | § 37 Abs. 1, lit. e) | 28.04.2010 | 19.07.2010 | geändert | - |
+| § 38 | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
+| § 39 | 15.12.2021 | 01.01.2023 | aufgehoben | KB 18.12.2021 |
 | § 39 Abs. 2 | 28.04.2010 | 19.07.2010 | geändert | - |
+| § 40 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 40a | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 43 | 28.04.2021 | 01.01.2022 | eingefügt | KB 05.05.2021 |
 
 [^1]: Vom Regierungsrat genehmigt am 26. 3. 2002.
