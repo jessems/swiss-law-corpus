@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/390"
 title: "Ordinanza del 3 giugno 2015 dell'Autorità federale di vigilanza sui mercati finanziari sulla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo nel settore finanziario (Ordinanza FINMA sul riciclaggio di denaro, ORD-FINMA)"
 short: "ORD-FINMA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-390-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-390-20230101-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Autorità federale di vigilanza sui mercati finanziari sulla
 
 (Ordinanza FINMA sul riciclaggio di denaro, ORD-FINMA)
 
-del 3 giugno 2015 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 3 giugno 2015 (Stato 1° gennaio 2023)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
@@ -56,7 +56,7 @@ Ai sensi della presente ordinanza si intende per:
 
 ###### Art. 3 Campo d’applicazione
 
-<sup>1</sup> La presente ordinanza si applica agli intermediari finanziari secondo l’articolo 2 capoverso 2 lettere a–d LRD.[^7]
+<sup>1</sup> La presente ordinanza si applica agli intermediari finanziari secondo l’articolo 2 capoverso 2 lettere a–d e d<sup>quater</sup> LRD.[^7]
 
 <sup>2</sup> Nell’applicare la presente ordinanza, la FINMA può tenere conto delle specificità dell’attività esercitata dagli intermediari finanziari e in particolare autorizzare agevolazioni oppure ordinare inasprimenti in virtù del rischio di riciclaggio di denaro legato a un’attività o delle dimensioni di un’impresa. Può anche considerare lo sviluppo di nuove tecnologie che offrono una sicurezza equivalente per l’attuazione degli obblighi di diligenza.
 
@@ -333,27 +333,33 @@ La direzione generale o almeno uno dei suoi membri decide in merito:
 
 <sup>4</sup> Le banche e le società di intermediazione mobiliare con un numero ristretto di controparti e di aventi economicamente diritto o con un numero limitato di transazioni possono rinunciare a un sistema informatico di sorveglianza delle transazioni.[^28]
 
-<sup>5</sup> La FINMA può esigere da un istituto d’assicurazione, da una direzione del fondo, da una società di investimento ai sensi della LICol, da un gestore di patrimoni collettivi, da una persona ai sensi dell’articolo 1*b* LBCR[^29] o da un intermediario finanziario ai sensi dell’articolo 2 capoverso 2 lettera a<sup>bis</sup> LRD l’introduzione di un sistema informatico di sorveglianza delle transazioni, se questo è necessario ai fini di una sorveglianza efficace.[^30]
+<sup>5</sup> La FINMA può esigere da un istituto d’assicurazione, da una direzione del fondo, da una società di investimento ai sensi della LICol, da un gestore di patrimoni collettivi, da una persona secondo l’articolo 1*b* della legge dell’8 novembre 1934[^29] sulle banche (LBCR) o da un intermediario finanziario ai sensi dell’articolo 2 capoverso 2 lettere a<sup>bis</sup> o d<sup>quater</sup> LRD l’introduzione di un sistema informatico di sorveglianza delle transazioni, se questo è necessario ai fini di una sorveglianza efficace.[^30]
 
 ###### Art. 21 Delitto fiscale qualificato
 
 Per mettere a punto criteri al fine di rilevare le nuove relazioni d’affari e le relazioni d’affari esistenti con rischi superiori in relazione a delitti fiscali qualificati e per determinare tali relazioni d’affari, gli intermediari finanziari possono adottare l’aliquota fiscale massima del Paese del domicilio fiscale del cliente per stimare se l’imposta sottratta raggiunge la soglia di 300 000 franchi fissata nell’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> del Codice penale (CP)[^31]. Non sono tenuti a determinare gli elementi imponibili individuali per la relazione d’affari.
 
-## Capitolo 6: Obbligo di allestire e conservare documenti
+## Capitolo 6: Obbligo di allestire e conservare documenti e di informare le autorità[^32]
 
-###### Art. 22
+###### Art. 22 Obbligo di allestire e conservare documenti[^33]
 
 <sup>1</sup>
 
 L’intermediario finanziario allestisce, organizza e conserva i suoi documenti in modo da consentire a una delle seguenti autorità o persone di formarsi, entro un congruo termine, un giudizio attendibile sull’ottemperanza degli obblighi in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo:
 
 - a. la FINMA;
-- b. un incaricato dell’audit ai sensi dell’articolo 25 LFINMA[^32] da essa designato;
+- b. un incaricato dell’audit ai sensi dell’articolo 25 LFINMA[^34] da essa designato;
 - c. un incaricato dell’inchiesta ai sensi dell’articolo 36 LFINMA da essa nominato;
 - d. una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori;
-- e.[^33] l’organismo di vigilanza.
+- e.[^35] l’organismo di vigilanza.
 
 <sup>2</sup> Egli allestisce, organizza e conserva i suoi documenti in modo tale da essere in grado di soddisfare, entro un congruo termine, le richieste di informazioni e di sequestro da parte delle autorità di perseguimento penale o di altre autorità autorizzate, allegando i documenti necessari.
+
+###### Art. 22a[^36] Informazione delle autorità e documentazione
+
+<sup>1</sup> L’intermediario finanziario informa la FINMA o l’organismo di vigilanza delle comunicazioni inoltrate all’Ufficio di comunicazione in materia di riciclaggio di denaro riguardanti relazioni d’affari che concernono importanti valori patrimoniali. In particolare informa quando risulta verosimile, considerate le circostanze, che la vicenda che porta alla comunicazione possa ripercuotersi sulla reputazione dell’intermediario finanziario o su quella della piazza finanziaria.
+
+<sup>2</sup> Se l’intermediario finanziario non effettua alcuna comunicazione perché è riuscito a dissipare ogni sospetto mediante chiarimenti complementari secondo l’articolo 6 LRD, ne documenta i motivi.
 
 ## Capitolo 7: Provvedimenti organizzativi
 
@@ -390,9 +396,9 @@ L’intermediario finanziario può anche, sotto la propria responsabilità, desi
 - a. in ragione della sua dimensione o della sua organizzazione, non è in grado di istituire un proprio servizio specializzato; o
 - b. l’istituzione di un tale servizio sarebbe sproporzionata.
 
-###### Art. 25a[^34] Competenza decisionale in caso di comunicazioni
+###### Art. 25a[^37] Competenza decisionale in caso di comunicazioni
 
-La direzione generale decide in merito alle comunicazioni secondo l’articolo 9 LRD o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^35]. Può delegare questo compito a uno o più membri non direttamente responsabili della relazione d’affari, al servizio di lotta contro il riciclaggio di denaro o a un altro servizio a maggioranza indipendente.
+La direzione generale decide in merito alle comunicazioni secondo l’articolo 9 LRD o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^38]. Può delegare questo compito a uno o più membri non direttamente responsabili della relazione d’affari, al servizio di lotta contro il riciclaggio di denaro o a un altro servizio a maggioranza indipendente.
 
 ###### Art. 26 Direttive interne
 
@@ -412,7 +418,8 @@ Nelle direttive interne sono disciplinati in particolare:
 - h. le modalità con le quali l’intermediario finanziario determina, limita e controlla i rischi superiori;
 - i. gli importi massimi secondo gli articoli 13 capoverso 2 lettere e ed f, e 14 capoverso 2 lettera a;
 - j. i criteri secondo i quali si può ricorrere a terzi ai sensi dell’articolo 28;
-- k. la ripartizione in seno all’impresa dei restanti compiti e competenze tra il servizio di lotta contro il riciclaggio di denaro e le altre unità incaricate dell’applicazione degli obblighi di diligenza.
+- k. la ripartizione in seno all’impresa dei restanti compiti e competenze tra il servizio di lotta contro il riciclaggio di denaro e le altre unità incaricate dell’applicazione degli obblighi di diligenza;
+- l.[^39] l’aggiornamento dei documenti dei clienti.
 
 ###### Art. 27 Integrità e formazione
 
@@ -451,52 +458,15 @@ L’intermediario finanziario può affidare senza accordo scritto i compiti rela
 
 <sup>3</sup> Esso verifica personalmente la plausibilità dei risultati dei chiarimenti complementari.
 
-## Capitolo 9: Proseguimento della relazione d’affari e comunicazione
+## Capitolo 9: ...
 
-###### Art. 30 Comportamento dopo la comunicazione
-
-<sup>1</sup>
-
-L’intermediario finanziario può decidere a sua discrezione in merito al proseguimento della relazione d’affari, se:
-
-- a.
-  entro il termine di 20 giorni lavorativi da una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera a LRD l’Ufficio di comunicazione in materia di riciclaggio di denaro:
-  - 1. non lo informa,
-  - 2. lo informa che la comunicazione non verrà inoltrata alle autorità di perseguimento penale,
-  - 3. lo informa che la comunicazione è stata inoltrata a un’autorità di perseguimento penale ed esso da questo momento non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni lavorativi;
-- b. dopo una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera c LRD non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni lavorativi;
-- c. dopo una comunicazione ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 CP[^36], l’Ufficio di comunicazione in materia di riciclaggio di denaro lo informa che la sua comunicazione non sarà inoltrata all’autorità di perseguimento penale; oppure
-- d. dopo il blocco disposto dall’autorità di perseguimento penale in base a una comunicazione ai sensi dell’articolo 9 LRD o l’articolo 305<sup>ter</sup> capoverso 2 CP viene informato della sua revoca, con riserva di altre comunicazioni delle autorità di perseguimento penale.
-
-<sup>2</sup> L’intermediario finanziario che non vuole proseguire la relazione d’affari può permettere il prelievo di importanti valori patrimoniali soltanto in una forma tale da consentire alle autorità di perseguimento penale di seguire la traccia della transazione (*paper trail*).
-
-###### Art. 31[^37] Relazioni d’affari dubbiose e diritto di comunicazione
-
-Se, in caso di relazioni d’affari dubbiose che concernono importanti valori patrimoniali, non esercita il suo diritto di comunicazione secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^38], l’intermediario finanziario ne documenta i motivi.
-
-###### Art. 32 Interruzione della relazione d’affari
-
-<sup>1</sup> Se pone termine a una relazione d’affari dubbiosa senza effettuare una comunicazione per mancanza di un sospetto fondato di riciclaggio di denaro o finanziamento del terrorismo, l’intermediario finanziario può permettere il prelievo di importanti valori patrimoniali soltanto in una forma tale da consentire alle autorità di perseguimento penale di seguire la traccia della transazione (*paper trail*).
-
-<sup>2</sup> L’intermediario finanziario non può interrompere una relazione d’affari dubbiosa né permettere il prelievo di importanti valori patrimoniali se sussistono indizi concreti di imminenti misure di sicurezza da parte di un’autorità.
-
-<sup>3</sup> Se le condizioni per la comunicazione secondo l’articolo 9 LRD all’Ufficio di comunicazione in materia di riciclaggio di denaro sono adempiute o l’intermediario finanziario si avvale del diritto di comunicazione secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^39], questi non può interrompere di sua iniziativa la relazione d’affari con la controparte.[^40]
-
-###### Art. 33 Esecuzione di ordini dei clienti
-
-L’intermediario finanziario esegue gli ordini dei clienti che riguardano importanti valori patrimoniali ai sensi dell’articolo 9*a* LRD soltanto in una forma tale da consentire di seguire la traccia della transazione (*paper trail*).
-
-###### Art. 34 Informazione
-
-<sup>1</sup> L’intermediario finanziario informa la FINMA o l’organismo di vigilanza delle comunicazioni inoltrate all’Ufficio di comunicazione in materia di riciclaggio di denaro riguardanti relazioni d’affari che concernono importanti valori patrimoniali. In particolare informa quando risulta verosimile, considerate le circostanze, che la vicenda che porta alla comunicazione possa ripercuotersi sulla reputazione dell’intermediario finanziario o su quella della piazza finanziaria.[^41]
-
-<sup>2</sup> Se informa un altro intermediario finanziario secondo l’articolo 10*a* LRD, lo documenta in forma adeguata.
+###### Art. 30 a 34[^40]
 
 # Titolo 2: Disposizioni particolari per banche e società di intermediazione mobiliare
 
-###### Art. 35[^42] Obbligo dell’identificazione della controparte, dell’accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali
+###### Art. 35[^41] Obbligo dell’identificazione della controparte, dell’accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali
 
-Le disposizioni in materia di identificazione della controparte e di accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali della Convenzione del 13 giugno 2018[^43] relativa all’obbligo di diligenza delle banche (CDB 20) sono applicabili a banche e società di intermediazione mobiliare.
+Le disposizioni in materia di identificazione della controparte e di accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali della Convenzione del 13 giugno 2018[^42] relativa all’obbligo di diligenza delle banche (CDB 20) sono applicabili a banche e società di intermediazione mobiliare.
 
 ###### Art. 36 Negozio professionale di biglietti di banca
 
@@ -516,7 +486,7 @@ Le disposizioni in materia di identificazione della controparte e di accertament
 
 <sup>3</sup> Oltre ai chiarimenti ai sensi dell’articolo 15, a seconda delle circostanze l’intermediario finanziario accerta quali controlli effettua la controparte per lottare contro il riciclaggio di denaro e il finanziamento del terrorismo. Per determinare la portata dei chiarimenti considera se la controparte è sottoposta a una vigilanza e a una regolamentazione adeguate in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
 
-<sup>4</sup> L’intermediario finanziario assicura la completezza e la trasmissione di tutte le informazioni ottenute necessarie all’esecuzione di ordini di pagamento. Esso regola la procedura da seguire nel caso in cui riceva ripetutamente ordini di bonifico contenenti informazioni manifestamente incomplete. In tal caso, procede secondo un approccio basato sul rischio.[^44]
+<sup>4</sup> L’intermediario finanziario assicura la completezza e la trasmissione di tutte le informazioni ottenute necessarie all’esecuzione di ordini di pagamento. Esso regola la procedura da seguire nel caso in cui riceva ripetutamente ordini di bonifico contenenti informazioni manifestamente incomplete. In tal caso, procede secondo un approccio basato sul rischio.[^43]
 
 ###### Art. 38 Criteri per transazioni che comportano un rischio superiore
 
@@ -526,25 +496,25 @@ Sono considerate transazioni che comportano un rischio superiore, oltre alle tra
 
 <sup>1</sup>
 
-In applicazione dell’articolo 22, l’intermediario finanziario organizza la propria documentazione in modo da essere segnatamente in grado di fornire, entro un congruo termine, le informazioni necessarie a stabilire chi è l’ordinante di un ordine di pagamento in uscita e se un’impresa o una persona:[^45]
+In applicazione dell’articolo 22, l’intermediario finanziario organizza la propria documentazione in modo da essere segnatamente in grado di fornire, entro un congruo termine, le informazioni necessarie a stabilire chi è l’ordinante di un ordine di pagamento in uscita e se un’impresa o una persona:[^44]
 
 - a. è controparte, detentore del controllo o avente economicamente diritto dei valori patrimoniali;
 - b. ha eseguito un’operazione di cassa che esige l’identificazione delle persone coinvolte;
 - c. dispone di una procura permanente su un conto o un deposito, sempre che questa non risulti già da un registro pubblico.
 
-<sup>2</sup> La controparte è da ritenere come comunemente nota in particolare quando è una società aperta al pubblico oppure risulta legata in modo diretto o indiretto a una società di questo tipo.[^46]
+<sup>2</sup> La controparte è da ritenere come comunemente nota in particolare quando è una società aperta al pubblico oppure risulta legata in modo diretto o indiretto a una società di questo tipo.[^45]
 
-# Titolo 3: Disposizioni particolari per direzioni dei fondi, società d’investimento ai sensi della LICol e gestore di patrimoni collettivi[^47]
+# Titolo 3: Disposizioni particolari per direzioni dei fondi, società d’investimento ai sensi della LICol e gestore di patrimoni collettivi[^46]
 
 ###### Art. 40 Direzioni dei fondi e società d’investimento ai sensi della LICol
 
-<sup>1</sup> Le direzioni dei fondi secondo l’articolo 2 capoverso 2 lettera b LRD e le società d’investimento ai sensi della LICol identificano il sottoscrivente al momento della sottoscrizione di investimenti collettivi di capitale svizzeri non quotati in borsa e procedono all’accertamento del detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali quando il valore della sottoscrizione supera 15 000 franchi.[^48]
+<sup>1</sup> Le direzioni dei fondi secondo l’articolo 2 capoverso 2 lettera b LRD e le società d’investimento ai sensi della LICol identificano il sottoscrivente al momento della sottoscrizione di investimenti collettivi di capitale svizzeri non quotati in borsa e procedono all’accertamento del detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali quando il valore della sottoscrizione supera 15 000 franchi.[^47]
 
 <sup>2</sup> Non sono tenute a richiedere dichiarazioni dal detentore del controllo o dall’avente economicamente diritto dei valori patrimoniali al momento della sottoscrizione se il sottoscrivente è un intermediario finanziario ai sensi dell’articolo 2 capoverso 2 lettere a–d LRD o un intermediario finanziario estero sottoposto a una vigilanza prudenziale adeguata e a una regolamentazione adeguata in relazione alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
 
-<sup>3</sup> Se una direzione del fondo, una SICAV o una SICAF affida i compiti relativi all’adempimento degli obblighi di diligenza e di allestire documenti alla banca depositaria o se la SACol[^49] li affida a una banca autorizzata in Svizzera, le condizioni di cui all’articolo 28 capoverso 3 e le modalità di cui all’articolo 29 capoverso 2 non sono adempiute. La banca depositaria o la banca può avvalersi di sub-delegatari unicamente se questi ultimi soddisfano le condizioni di cui all’articolo 28 capoverso 1 o 2 e le modalità di cui all’articolo 29 capoversi 2 e 3. La direzione del fondo e le società d’investimento ai sensi della LICol restano responsabili dell’adempimento di tali obblighi ai sensi del diritto in materia di vigilanza.
+<sup>3</sup> Se una direzione del fondo, una SICAV o una SICAF affida i compiti relativi all’adempimento degli obblighi di diligenza e di allestire documenti alla banca depositaria o se la SACol[^48] li affida a una banca autorizzata in Svizzera, le condizioni di cui all’articolo 28 capoverso 3 e le modalità di cui all’articolo 29 capoverso 2 non sono adempiute. La banca depositaria o la banca può avvalersi di sub-delegatari unicamente se questi ultimi soddisfano le condizioni di cui all’articolo 28 capoverso 1 o 2 e le modalità di cui all’articolo 29 capoversi 2 e 3. La direzione del fondo e le società d’investimento ai sensi della LICol restano responsabili dell’adempimento di tali obblighi ai sensi del diritto in materia di vigilanza.
 
-<sup>4</sup> Per i metodi di identificazione della controparte e per l’accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali, come pure per eventuali altre attività della direzione del fondo rilevanti ai fini della LRD fa stato la CDB 20[^50].[^51]
+<sup>4</sup> Per i metodi di identificazione della controparte e per l’accertamento del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali, come pure per eventuali altre attività della direzione del fondo rilevanti ai fini della LRD fa stato la CDB 20[^49].[^50]
 
 ###### Art. 41 Gestori di patrimoni collettivi di investimenti collettivi di capitali esteri
 
@@ -554,17 +524,17 @@ I gestori di patrimoni collettivi di investimenti collettivi di capitali esteri 
 
 - a. né l’investimento collettivo di capitale estero né la sua società di gestione patrimoniale sottostanno a una vigilanza prudenziale e a una regolamentazione adeguate in relazione alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo;
 - b. non possono dimostrare l’applicazione di una regolamentazione adeguata in relazione alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo da parte di un altro intermediario finanziario che sottostà a una sorveglianza prudenziale adeguata; e
-- c.[^52] l’importo investito supera 15 000 franchi.
+- c.[^51] l’importo investito supera 15 000 franchi.
 
 <sup>2</sup> Non sono tenuti a richiedere dichiarazioni sul detentore del controllo o l’avente economicamente diritto dei valori patrimoniali, se il sottoscrivente è un intermediario finanziario secondo l’articolo 2 capoverso 2 lettere a–d LRD o un intermediario finanziario estero sottoposto a una vigilanza prudenziale e a una regolamentazione adeguate in relazione alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
 
-<sup>3</sup> Per i metodi di identificazione della controparte e di accertamento del detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali, come pure per eventuali altre attività rilevanti ai fini della LRD fa stato la CDB 20[^53].[^54]
+<sup>3</sup> Per i metodi di identificazione della controparte e di accertamento del detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali, come pure per eventuali altre attività rilevanti ai fini della LRD fa stato la CDB 20[^52].[^53]
 
 # Titolo 4: Disposizioni particolari per gli istituti d’assicurazione
 
-###### Art. 42 Regolamento dell’Associazione Svizzera di Assicurazioni per la lotta contro il riciclaggio di denaro
+###### Art. 42 Regolamento dell’Organismo di autodisciplina dell’Associazione Svizzera d’Assicurazioni per la lotta contro il riciclaggio di denaro e il finanziamento del terrorismo[^54]
 
-<sup>1</sup> Gli obblighi di diligenza degli istituti d’assicurazione sono disciplinati dal Regolamento del 22 giugno 2018[^55] dell’Organismo di autodisciplina dell’Associazione Svizzera di Assicurazioni per la lotta contro il riciclaggio di denaro.[^56]
+<sup>1</sup> Gli obblighi di diligenza degli istituti d’assicurazione sono disciplinati, negli ambiti dell’assicurazione diretta sulla vita e della concessione dei crediti ipotecari, dalle disposizioni del Regolamento del 25 ottobre 2022[^55] dell’Organismo di autodisciplina dell’Associazione Svizzera d’Assicurazioni per la lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.[^56]
 
 <sup>2</sup> Sono fatti salvi gli articoli 6 e 20 capoverso 5.
 
@@ -572,24 +542,21 @@ I gestori di patrimoni collettivi di investimenti collettivi di capitali esteri 
 
 Non sono assoggettati agli obblighi di diligenza secondo la LRD i contratti assicurativi dei pilastri 2 e 3a e le assicurazioni di rischio puro.
 
-# Titolo 5: Disposizioni particolari per gli intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettera a<sup>bis</sup> LRD e le persone ai sensi dell’articolo 1b LBCR[^57]
+# Titolo 5: Disposizioni particolari per le persone secondo l’articolo 1b LBCR[^57] e gli intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettere a<sup>bis</sup> e d<sup>quater</sup> LRD[^58]
 
-## Capitolo 1: Campo d’applicazione[^58]
+## Capitolo 1: Campo d’applicazione[^59]
 
-###### Art. 43a[^59]
+###### Art. 43a[^60]
 
-Il presente titolo si applica ai seguenti intermediari finanziari:
+Il presente titolo si applica alle persone secondo l’articolo 1*b* LBCR[^61] e agli intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettere a<sup>bis</sup> e d<sup>quater</sup> LRD.
 
-- a. intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettera a<sup>bis</sup>;
-- b. persone ai sensi dell’articolo 1*b* LBCR.
-
-## Capitolo 1a: Identificazione della controparte (art. 3 LRD)[^60]
+## Capitolo 1a: Identificazione della controparte (art. 3 LRD)[^62]
 
 ###### Art. 44 Informazioni necessarie
 
 <sup>1</sup>
 
-Al momento dell’avvio di una relazione d’affari, l’intermediario finanziario[^61] richiede alla controparte le seguenti informazioni:
+Al momento dell’avvio di una relazione d’affari, l’intermediario finanziario[^63] richiede alla controparte le seguenti informazioni:
 
 - a. per le persone fisiche e i titolari di imprese individuali: il cognome, il nome, la data di nascita, l’indirizzo del domicilio e la cittadinanza;
 - b. per le persone giuridiche e le società di persone: la ragione sociale e l’indirizzo della sede.
@@ -598,9 +565,9 @@ Al momento dell’avvio di una relazione d’affari, l’intermediario finanziar
 
 <sup>3</sup> Se la controparte è una persona giuridica o una società di persone, l’intermediario finanziario prende atto delle disposizioni della controparte concernenti il conferimento dei poteri di rappresentanza in relazione a questa persona, le documenta e verifica l’identità delle persone che avviano la relazione d’affari in nome della persona giuridica o della società di persone.
 
-<sup>4</sup> In caso di relazioni d’affari con trust, il trustee deve essere identificato. Inoltre, il trustee deve confermare per scritto di essere autorizzato ad avviare per conto del trust una relazione d’affari con l’intermediario finanziario.[^62]
+<sup>4</sup> In caso di relazioni d’affari con trust, il trustee deve essere identificato. Inoltre, il trustee deve confermare per scritto di essere autorizzato ad avviare per conto del trust una relazione d’affari con l’intermediario finanziario.[^64]
 
-<sup>5</sup> Il soggetto terzo maggiorenne che avvia una relazione d’affari a nome di un soggetto minorenne deve essere identificato. Se un soggetto minorenne capace di discernimento avvia di propria iniziativa una relazione d’affari, deve essere identificato.[^63]
+<sup>5</sup> Il soggetto terzo maggiorenne che avvia una relazione d’affari a nome di un soggetto minorenne deve essere identificato. Se un soggetto minorenne capace di discernimento avvia di propria iniziativa una relazione d’affari, deve essere identificato.[^65]
 
 ###### Art. 45 Persone fisiche e titolari di imprese individuali
 
@@ -661,7 +628,7 @@ L’attestazione di autenticità della copia del documento d’identificazione p
 - c. un avvocato abilitato a esercitare la professione in Svizzera;
 - d. un intermediario finanziario che esercita un’attività secondo l’articolo 2 capoverso 2 o 3 LRD e il cui domicilio o la cui sede è all’estero, sempre che sia sottoposto a una vigilanza e a una regolamentazione equivalenti in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
 
-<sup>2</sup> È considerata attestazione di autenticità valida anche la copia del documento d’identità presente nella banca dati di un prestatore di servizi di certificazione riconosciuto secondo la legge federale del 19 dicembre 2003[^64] sulla firma elettronica in combinazione con un’autentificazione elettronica effettuata dalla controparte in questo ambito. Questa copia del documento d’identità è richiesta nel quadro dell’emissione di un certificato qualificato.
+<sup>2</sup> È considerata attestazione di autenticità valida anche la copia del documento d’identità presente nella banca dati di un prestatore di servizi di certificazione riconosciuto secondo la legge federale del 19 dicembre 2003[^66] sulla firma elettronica in combinazione con un’autentificazione elettronica effettuata dalla controparte in questo ambito. Questa copia del documento d’identità è richiesta nel quadro dell’emissione di un certificato qualificato.
 
 ###### Art. 50 Rinuncia all’attestazione di autenticità e mancanza di documenti d’identità
 
@@ -676,15 +643,17 @@ L’attestazione di autenticità della copia del documento d’identificazione p
 L’intermediario finanziario verifica l’identità della controparte se una o più transazioni che sembrano legate tra di loro raggiungono o superano:
 
 - a. 5000 franchi per le operazioni di cambio;
-- b.[^65] 15 000 franchi per tutte le altre operazioni di cassa.
+- b.[^67] 15 000 franchi per tutte le altre operazioni di cassa.
 
 <sup>2</sup> Se effettua altre operazioni secondo il capoverso 1 e l’articolo 52 con una stessa controporte, l’intermediario finanziario può rinunciare a verificarne l’identità dopo essersi assicurato che la controparte sia la persona la cui identità è stata verificata nella prima operazione.
 
 <sup>3</sup> Se sussistono indizi di riciclaggio di denaro o finanziamento del terrorismo, l’intermediario finanziario verifica in ogni caso l’identità della controparte.
 
-###### Art. 51a[^66] Operazioni con valute virtuali
+###### Art. 51a[^68] Operazioni con valute virtuali
 
 <sup>1</sup> L’intermediario finanziario verifica l’identità della controparte se una o più transazioni con una valuta virtuale che sembrano legate tra di loro raggiungono o superano l’importo di 1000 franchi, sempre che tali transazioni non costituiscano trasferimenti di denaro e di valori e tali operazioni non siano legate a una relazione d’affari continua.
+
+<sup>1bis</sup> In caso di pagamenti in contanti o di accettazione di altri mezzi di pagamento anonimi per la vendita o l’acquisto di valute virtuali adotta misure tecniche per impedire che il valore soglia di cui al capoverso 1 venga oltrepassato entro 30 giorni mediante transazioni collegate tra loro.[^69]
 
 <sup>2</sup> Se effettua altre operazioni secondo il capoverso 1 e l’articolo 52 con la stessa controparte, può rinunciare a verificarne l’identità dopo essersi assicurato che la controparte sia la persona la cui identità è stata verificata nella prima operazione.
 
@@ -702,13 +671,13 @@ L’intermediario finanziario verifica l’identità della controparte se una o 
 
 <sup>2</sup> Se l’intermediario finanziario rinuncia a identificare la controparte, ne annota i motivi negli atti.
 
-###### Art. 54[^67]
+###### Art. 54[^70]
 
 ###### Art. 55 Insuccesso dell’identificazione della controparte
 
 <sup>1</sup> I documenti e le informazioni necessarie per verificare l’identità della controparte sono acquisiti interamente prima di effettuare qualsiasi transazione nell’ambito di una relazione d’affari.
 
-<sup>2</sup> Se l’identità della controparte non può essere verificata, l’intermediario finanziario rifiuta di entrare in una relazione d’affari o interrompe la relazione d’affari in virtù delle disposizioni del capitolo 9 del titolo 1.
+<sup>2</sup> Se l’identità della controparte non può essere verificata, l’intermediario finanziario rifiuta di entrare in una relazione d’affari o interrompe la relazione d’affari nel rispetto dell’articolo 9*b* LRD e degli articoli 12*a* e 12*b* dell’ordinanza dell’11 novembre 2015[^71] sul riciclaggio di denaro (ORD).[^72]
 
 ## Capitolo 2: Accertamento relativo all’avente economicamente diritto di un’impresa e dei valori patrimoniali (art. 4 LRD)
 
@@ -724,7 +693,7 @@ L’intermediario finanziario verifica l’identità della controparte se una o 
 
 <sup>4</sup> I capoversi 1–3 si applicano per l’avvio di relazioni d’affari continue e in tutti i casi ai trasferimenti di denaro e di valori dalla Svizzera all’estero.
 
-<sup>5</sup> Alle operazioni di cassa in Svizzera si applicano i capoversi 1–3 se una o più transazioni che sembrano legate tra di loro superano 15 000 franchi. L’intermediario finanziario richiede la dichiarazione al più tardi immediatamente dopo aver effettuato la transazione.[^68]
+<sup>5</sup> Alle operazioni di cassa in Svizzera si applicano i capoversi 1–3 se una o più transazioni che sembrano legate tra di loro superano 15 000 franchi. L’intermediario finanziario richiede la dichiarazione al più tardi immediatamente dopo aver effettuato la transazione.[^73]
 
 ###### Art. 57 Informazioni richieste
 
@@ -734,11 +703,11 @@ L’intermediario finanziario verifica l’identità della controparte se una o 
 
 ###### Art. 58 Eccezioni all’obbligo di accertamento
 
-L’intermediario finanziario non richiede una dichiarazione scritta concernente il detentore del controllo se le controparti sono:[^69]
+L’intermediario finanziario non richiede una dichiarazione scritta concernente il detentore del controllo se le controparti sono:[^74]
 
 - a. società quotate in borsa o una filiale controllata a maggioranza da siffatte società;
 - b. autorità;
-- c.[^70] intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettere a–d<sup>ter</sup> LRD nonché istituzioni della previdenza professionale esonerate dall’obbligo fiscale con sede in Svizzera;
+- c.[^75] intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettere a–d<sup>ter</sup> LRD nonché istituzioni della previdenza professionale esonerate dall’obbligo fiscale con sede in Svizzera;
 - d. banche, società di intermediazione mobiliare, direzioni dei fondi, società di investimento ai sensi della LICol, gestori di patrimoni collettivi, società di assicurazioni sulla vita con sede o domicilio all’estero a condizione che siano sottoposte a una sorveglianza equivalente al diritto svizzero;
 - e. altri intermediari finanziari con sede o domicilio all’estero, a condizione che siano sottoposti a una vigilanza prudenziale e a una regolamentazione adeguate in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo;
 - f. società semplici.
@@ -772,7 +741,7 @@ L’intermediario finanziario richiede alla controparte una dichiarazione scritt
 
 ###### Art. 61 Operazioni di cassa
 
-<sup>1</sup> L’intermediario finanziario richiede alla controparte una dichiarazione scritta che indichi l’identità dell’avente economicamente diritto dei valori patrimoniali, se una o più transazioni che sembrano legate tra di loro raggiungono o superano 15 000 franchi.[^71]
+<sup>1</sup> L’intermediario finanziario richiede alla controparte una dichiarazione scritta che indichi l’identità dell’avente economicamente diritto dei valori patrimoniali, se una o più transazioni che sembrano legate tra di loro raggiungono o superano 15 000 franchi.[^76]
 
 <sup>2</sup>
 
@@ -783,7 +752,7 @@ L’intermediario finanziario richiede in ogni caso una siffatta dichiarazione:
 
 ###### Art. 62 Trasferimento di denaro e di valori
 
-<sup>In caso di trasferimento di denaro e di valori dalla Svizzera all’estero, la dichiarazione conce</sup> <sup>r</sup><sup>nente l’avente economicamente diritto dei valori p</sup><sup>a</sup><sup>trimoniali è sempre richiesta.</sup>
+<sup>In caso di trasferimento di denaro e di valori dalla Svizzera all’estero, la dichiarazione concernente l’avente economicamente diritto dei valori patrimoniali è sempre richiesta.</sup>
 
 ###### Art. 63 Società di sede
 
@@ -827,8 +796,8 @@ Non è necessario richiedere una dichiarazione relativa all’avente economicame
 - a. un intermediario finanziario ai sensi dell’articolo 2 capoverso 2 lettere a o b–c LRD il cui domicilio o la cui sede è in Svizzera;
 - b. una società di intermediazione mobiliare ai sensi dell’articolo 2 capoverso 2 lettera d LRD la cui sede è in Svizzera che tiene personalmente conti secondo l’articolo 44 capoverso 1 lettera a LIsFi;
 - c. un intermediario finanziario che esercita un’attività secondo l’articolo 2 capoverso 2 lettere a o b–c LRD il cui domicilio o la cui sede è all’estero, a condizione che sia sottoposto a una vigilanza e a una regolamentazione equivalenti;
-- d. un intermediario finanziario che esercita un’attività secondo l’articolo 2 capoverso 2 lettera d LRD la cui sede è all’estero e tiene personalmente conti;
-- e.[^72] un istituto di previdenza professionale esonerato dall’obbligo fiscale ai sensi dell’articolo 2 capoverso 4 lettera b LRD.[^73]
+- d.[^77] un intermediario finanziario con sede all’estero che esercita un’attività secondo l’articolo 2 capoverso 2 lettera d LRD, gestisce conti ed è sottoposto a una vigilanza e a una regolamentazione equivalenti;
+- e.[^78] un istituto di previdenza professionale esonerato dall’obbligo fiscale ai sensi dell’articolo 2 capoverso 4 lettera b LRD.[^79]
 
 <sup>2</sup>
 
@@ -838,7 +807,7 @@ Una dichiarazione relativa all’avente economicamente diritto è sempre richies
 - b. la FINMA ha messo in guardia contro abusi in generale o contro una determinata controparte;
 - c. la FINMA ha messo in guardia in generale contro gli istituti finanziari del Paese in cui la controparte ha la sede o il domicilio.
 
-###### Art. 65a[^74] Assicurazione sulla vita con tenuta di conto o di deposito separata (insurance wrapper)
+###### Art. 65a[^80] Assicurazione sulla vita con tenuta di conto o di deposito separata (insurance wrapper)
 
 <sup>1</sup>
 
@@ -876,7 +845,7 @@ Se in una relazione d’affari con i soci di una società semplice, i soci stess
 
 <sup>1</sup> I documenti e le informazioni necessarie per verificare l’identità del detentore del controllo o dell’avente economicamente diritto dei valori patrimoniali sono acquisiti interamente prima di effettuare qualsiasi transazione nell’ambito di una relazione d’affari.
 
-<sup>2</sup> Se in merito all’esattezza della dichiarazione della controparte sussistono dubbi che non possono essere dissolti con ulteriori chiarimenti, l’intermediario finanziario rifiuta di entrare in relazione d’affari o interrompe la relazione d’affari in virtù delle disposizioni del capitolo 9 del titolo 1.
+<sup>2</sup> Se in merito all’esattezza della dichiarazione della controparte sussistono dubbi che non possono essere dissolti con ulteriori chiarimenti, l’intermediario finanziario rifiuta di entrare in relazione d’affari o interrompe la relazione d’affari nel rispetto dell’articolo 9*b* LRD e degli articoli 12*a* e 12*b* ORD[^81].[^82]
 
 ## Capitolo 3: Rinnovo dell’identificazione della controparte o accertamento dell’avente economicamente diritto dei valori patrimoniali (art. 5 LRD)
 
@@ -890,7 +859,7 @@ Nel corso della relazione d’affari occorre procedere nuovamente all’identifi
 
 ###### Art. 70 Interruzione della relazione d’affari
 
-L’intermediario finanziario interrompe la relazione d’affari secondo le disposizioni del capitolo 9 del titolo 1 il più rapidamente possibile:
+L’intermediario finanziario interrompe la relazione d’affari nel rispetto dell’articolo 9*b* LRD e degli articoli 12*a* e 12*b* ORD[^83]:[^84]
 
 - a. se sussistono dubbi in merito a informazioni fornite dalla controparte o dal detentore del controllo anche dopo la conclusione della procedura secondo l’articolo 69;
 - b. se nutre il sospetto che gli siano state scientemente fornite informazioni false sull’identità della controparte, del detentore del controllo e dell’avente economicamente diritto dei valori patrimoniali.
@@ -907,7 +876,7 @@ L’intermediario finanziario interrompe la relazione d’affari secondo le disp
 
 <sup>1</sup> L’intermediario finanziario che mantiene al massimo 20 relazioni d’affari continue non deve stabilire criteri ai sensi dell’articolo 13 per il riconoscimento di relazioni d’affari che comportano rischi superiori.
 
-<sup>2</sup> Le persone ai sensi dell’articolo 1b LBCR stabiliscono in ogni caso criteri conformemente all’articolo 13.[^75]
+<sup>2</sup> Le persone secondo l’articolo 1*b* LBCR[^85] e gli intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettera d<sup>quater</sup> LRD stabiliscono in ogni caso criteri conformemente all’articolo 13.[^86]
 
 ###### Art. 73 Trasferimento di denaro e di valori
 
@@ -934,18 +903,18 @@ L’intermediario finanziario conserva in particolare:
 - c. una nota scritta relativa ai risultati dell’applicazione dei criteri secondo l’articolo 13;
 - d. una nota scritta o i documenti relativi ai risultati dei chiarimenti secondo l’articolo 15;
 - e. i documenti relativi alle transazioni effettuate;
-- f. una copia delle comunicazioni secondo l’articolo 9 capoverso 1 LRD e l’articolo 305<sup>ter</sup> capoverso 2 CP[^76];
+- f. una copia delle comunicazioni secondo l’articolo 9 capoverso 1 LRD e l’articolo 305<sup>ter</sup> capoverso 2 CP[^87];
 - g. un elenco delle sue relazioni d’affari sottoposte alla LRD.
 
 <sup>2</sup> I documenti devono permettere di ricostruire ogni singola transazione.
 
 <sup>3</sup> I documenti e i giustificativi devono essere conservati in Svizzera, in un luogo sicuro e accessibile in ogni momento.
 
-<sup>4</sup> La conservazione dei documenti in forma elettronica deve essere conforme agli articoli 9 e 10 dell’ordinanza del 24 aprile 2002[^77] sui libri di commercio. Se il server utilizzato non è situato in Svizzera, l’intermediario finanziario dispone in Svizzera di una copia aggiornata, in forma cartacea o elettronica, dei documenti pertinenti.
+<sup>4</sup> La conservazione dei documenti in forma elettronica deve essere conforme agli articoli 9 e 10 dell’ordinanza del 24 aprile 2002[^88] sui libri di commercio. Se il server utilizzato non è situato in Svizzera, l’intermediario finanziario dispone in Svizzera di una copia aggiornata, in forma cartacea o elettronica, dei documenti pertinenti.
 
 ## Capitolo 6: Provvedimenti organizzativi
 
-###### Art. 75[^78] Servizio di lotta contro il riciclaggio di denaro per intermediari finanziari
+###### Art. 75[^89] Servizio di lotta contro il riciclaggio di denaro per intermediari finanziari
 
 <sup>1</sup>
 
@@ -958,19 +927,19 @@ Il servizio di lotta contro il riciclaggio di denaro di un intermediario finanzi
 
 <sup>3</sup> I valori soglia di cui al capoverso 1 lettera a devono essere raggiunti in due di tre esercizi precedenti oppure previsti nella pianificazione dell’attività.
 
-###### Art. 75a[^79] Servizio di lotta contro il riciclaggio di denaro per le persone ai sensi dell’articolo 1b LBCR
+###### Art. 75a[^90] Servizio di lotta contro il riciclaggio di denaro per le persone ai sensi dell’articolo 1b LBCR
 
-<sup>1</sup> Nel caso di persone secondo l’articolo 1*b* LBCR[^80] che soddisfano i requisiti per le agevolazioni concernenti la gestione del rischio e la *compliance* conformemente all’articolo 14*e* capoverso 5 dell’ordinanza sulle banche del 30 aprile 2014[^81], il servizio di lotta contro il riciclaggio di denaro deve adempiere esclusivamente i compiti di cui all’articolo 24. Tali compiti possono essere svolti anche dalla direzione o da un membro della direzione. Le attività da controllare non possono essere controllate da una persona direttamente responsabile per tale relazione d’affari.
+<sup>1</sup> Nel caso di persone secondo l’articolo 1*b* LBCR[^91] che soddisfano i requisiti per le agevolazioni concernenti la gestione del rischio e la compliance conformemente all’articolo 14*e* capoverso 5 dell’ordinanza del 30 aprile 2014[^92] sulle banche, il servizio di lotta contro il riciclaggio di denaro deve adempiere esclusivamente i compiti di cui all’articolo 24. In questo caso, tali compiti possono essere svolti anche dalla direzione o da un membro della direzione. Le attività da controllare non possono essere controllate da una persona direttamente responsabile per tale relazione d’affari.[^93]
 
 <sup>2</sup> La FINMA può in ogni caso richiedere l’adempimento dei compiti secondo l’articolo 25, se ciò è necessario ai fini della lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
 
-###### Art. 76[^82]
+###### Art. 76[^94]
 
 # Titolo 6: Disposizioni finali e transitorie
 
 ###### Art. 77 Abrogazione di un altro atto normativo
 
-L’ordinanza della FINMA dell’8 dicembre 2010[^83] sul riciclaggio di denaro è abrogata.
+L’ordinanza della FINMA dell’8 dicembre 2010[^95] sul riciclaggio di denaro è abrogata.
 
 ###### Art. 78 Disposizioni transitorie
 
@@ -980,11 +949,15 @@ L’ordinanza della FINMA dell’8 dicembre 2010[^83] sul riciclaggio di denaro 
 
 <sup>3</sup> Le disposizioni concernenti l’accertamento del detentore del controllo sono applicabili alle relazioni d’affari avviate dal 1° gennaio 2016. Per quanto riguarda le relazioni d’affari già in essere al 1° gennaio 2016, tali disposizioni sono applicabili se nel corso della relazione d’affari è necessario rinnovare l’identificazione della controparte o l’accertamento dell’avente economicamente diritto dei valori patrimoniali.
 
-###### Art. 78a[^84] Disposizioni transitorie della modifica del 4 novembre 2020
+###### Art. 78a[^96] Disposizioni transitorie della modifica del 4 novembre 2020
 
-<sup>1</sup> Per gli intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettera a<sup>bis</sup> LRD la presente ordinanza si applica dal rilascio dell’autorizzazione ai sensi dell’articolo 74 capoverso 2 LIsFi[^85].
+<sup>1</sup> Per gli intermediari finanziari ai sensi dell’articolo 2 capoverso 2 lettera a<sup>bis</sup> LRD la presente ordinanza si applica dal rilascio dell’autorizzazione ai sensi dell’articolo 74 capoverso 2 LIsFi[^97].
 
 <sup>2</sup> L’articolo 65*a* si applica alle relazioni d’affari che sono state nuovamente avviate dopo il rilascio dell’autorizzazione secondo l’articolo 74 capoverso 2 LIsFi.
+
+###### Art. 78b[^98] Disposizione transitoria della modifica del 27 ottobre 2022
+
+L’intermediario finanziario deve adottare le misure tecniche di cui all’articolo 51*a* capoverso 1<sup>bis</sup> entro sei mesi dall’entrata in vigore della presente ordinanza.
 
 ###### Art. 79 Entrata in vigore
 
@@ -1068,82 +1041,95 @@ Allegato
 [^4]: Dal 1° lug. 2016: SAcCol.
 [^5]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
 [^6]: RS 954.1
-[^7]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^7]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
 [^8]: Abrogato dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, con effetto dal 1° gen. 2021 (RU 2020 5327).
-[^9]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^10]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^11]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^9]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^10]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^11]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
 [^12]: RS 956.1
-[^13]: Introdotto dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^14]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^13]: Introdotto dalla cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^14]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
 [^15]: Abrogata dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, con effetto dal 1° gen. 2021 (RU 2020 5327).
 [^16]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
 [^17]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^18]: Introdotto dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^18]: Introdotto dalla cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
 [^19]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^20]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^21]: Introdotto dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^22]: Introdotta dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^23]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^24]: Introdotta dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^25]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^26]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^20]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^21]: Introdotto dalla cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^22]: Introdotta dalla cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^23]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^24]: Introdotta dalla cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^25]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^26]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
 [^27]: Nuova espr. giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327). Di detta mod. è tenuto conto in tutto il presente testo.
-[^28]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^28]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
 [^29]: RS 952.0
-[^30]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^30]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
 [^31]: RS 311.0
-[^32]: RS 956.1
-[^33]: Introdotta dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^34]: Introdotto dal n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^35]: RS 311.0
-[^36]: RS 311.0
-[^37]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^32]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^33]: Introdotto dalla cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^34]: RS 956.1
+[^35]: Introdotta dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^36]: Introdotto dalla cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^37]: Introdotto dalla cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
 [^38]: RS 311.0
-[^39]: RS 311.0
-[^40]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^41]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^42]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^43]: La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera dei Banchieri www.swissbanking.org
-[^44]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^45]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^46]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^47]: Nuova espr. giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327). Di detta mod. è tenuto conto in tutto il presente testo.
-[^48]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^49]: Dal 1° lug. 2016: SAcCol.
-[^50]: La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera dei Banchieri www.swissbanking.org
-[^51]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^52]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^53]: La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera dei Banchieri www.swissbanking.org
-[^54]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^55]: Il Regolamento può essere consultato gratuitamente nel sito dell’Associazione Svizzera di Assicurazioni per la lotta contro il riciclaggio di denaro www.sro-svv.ch
-[^56]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^57]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^58]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^59]: Introdotto dal n. I dell’O della FINMA del 5 dic. 2018 (RU 2018 5333). Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^60]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^61]: Nuova espr. giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327). Di detta mod. è tenuto conto in tutto il presente testo.
+[^39]: Introdotta dalla cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^40]: Abrogati dalla cifra I dell’O della FINMA del 27 ott. 2022, con effetto dal 1° gen. 2023 (RU 2022 703).
+[^41]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^42]: La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera dei Banchieri www.swissbanking.org
+[^43]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^44]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^45]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^46]: Nuova espr. giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327). Di detta mod. è tenuto conto in tutto il presente testo.
+[^47]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^48]: Dal 1° lug. 2016: SAcCol.
+[^49]: La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera dei Banchieri www.swissbanking.org
+[^50]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^51]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^52]: La convenzione può essere consultata gratuitamente nel sito dell’Associazione Svizzera dei Banchieri www.swissbanking.org
+[^53]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^54]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^55]: Il regolamento può essere consultato gratuitamente sul sito dell’Organismo di autodisciplina dell’Associazione Svizzera d’Assicurazioni www.sro-svv.ch.
+[^56]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^57]: RS 952.0
+[^58]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^59]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^60]: Introdotto dalla cifra I dell’O della FINMA del 5 dic. 2018 (RU 2018 5333). Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^61]: RS 952.0
 [^62]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^63]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^64]: [RU 2004 5085, 2008 3437 n. II 55. RU 2016 4651 all. n. I]. Vedi ora la LF del 18 marzo 2016 (RS 943.03).
-[^65]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^66]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^67]: Abrogato dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, con effetto dal 1° gen. 2021 (RU 2020 5327).
-[^68]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^69]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^70]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^71]: Nuovo testo giusta il n. I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
-[^72]: Introdotta dal n. I dell’O della FINMA del 10 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6355).
-[^73]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^74]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^75]: Introdotto dal n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019 (RU 2018 5333).
-[^76]: RS 311.0
-[^77]: RS 221.431
-[^78]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^79]: Introdotto dal n. I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019 (RU 2018 5333).
-[^80]: RS 952.0
-[^81]: RS 952.02
-[^82]: Abrogato dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, con effetto dal 1° gen. 2021 (RU 2020 5327).
-[^83]: [RU 2010 6295]
-[^84]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^85]: RS 954.1
+[^63]: Nuova espr. giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327). Di detta mod. è tenuto conto in tutto il presente testo.
+[^64]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^65]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^66]: [RU 2004 5085, 2008 3437 cifra II n. 55. RU 2016 4651 all. cifra I]. Vedi ora la LF del 18 marzo 2016 (RS 943.03).
+[^67]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^68]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^69]: Introdotto dalla cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^70]: Abrogato dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, con effetto dal 1° gen. 2021 (RU 2020 5327).
+[^71]: RS 955.01
+[^72]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^73]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^74]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^75]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^76]: Nuovo testo giusta la cifra I dell’O della FINMA del 20 giu. 2018, in vigore dal 1° gen. 2020 (RU 2018 2691).
+[^77]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^78]: Introdotta dalla cifra I dell’O della FINMA del 10 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6355).
+[^79]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^80]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^81]: RS 955.01
+[^82]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^83]: RS 955.01
+[^84]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^85]: RS 952.0
+[^86]: Introdotto dalla cifra I dell’O della FINMA del 5 dic. 2018 (RU 2018 5333). Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^87]: RS 311.0
+[^88]: RS 221.431
+[^89]: Nuovo testo giusta l’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^90]: Introdotto dalla cifra I dell’O della FINMA del 5 dic. 2018, in vigore dal 1° gen. 2019 (RU 2018 5333).
+[^91]: RS 952.0
+[^92]: RS 952.02
+[^93]: Nuovo testo giusta la cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).
+[^94]: Abrogato dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, con effetto dal 1° gen. 2021 (RU 2020 5327).
+[^95]: [RU 2010 6295]
+[^96]: Introdotto dall’all. n. 4 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^97]: RS 954.1
+[^98]: Introdotto dalla cifra I dell’O della FINMA del 27 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 703).

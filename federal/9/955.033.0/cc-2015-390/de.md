@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/390"
 title: "Verordnung vom 3. Juni 2015 der Eidgenössischen Finanzmarktaufsicht über die Bekämpfung von Geldwäscherei und Terrorismusfinanzierung im Finanzsektor (Geldwäschereiverordnung-FINMA, GwV-FINMA)"
 short: "GwV-FINMA"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-390-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-390-20230101-de-xml-11.xml"
 format: "akn"
 ---
 
 955.033.0
 
-Verordnung<br>der Eidgenössischen Finanzmarktaufsicht <br>über die Bekämpfung von Geldwäscherei und <br>Terrorismusfinanzierung im Finanzsektor
+Verordnung <br>der Eidgenössischen Finanzmarktaufsicht <br>über die Bekämpfung von Geldwäscherei und <br>Terrorismusfinanzierung im Finanzsektor
 
 (Geldwäschereiverordnung-FINMA, GwV-FINMA)
 
-vom 3. Juni 2015 (Stand am 1. Januar 2021) (Stand am 1. Januar 2021)
+vom 3. Juni 2015 (Stand am 1. Januar 2023)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 
@@ -49,14 +49,14 @@ In dieser Verordnung gelten als:
 - d. *dauernde Geschäftsbeziehung:* Kundenbeziehung, die bei einem schweizerischen Finanzintermediär gebucht oder überwiegend von der Schweiz aus betreut wird und die sich nicht in der Vornahme einmaliger unterstellungspflichtiger Tätigkeiten erschöpft;
 - e. *professioneller Notenhändler:* Nichtbanken, die Noten kaufen und verkaufen und damit einen wesentlichen Umsatz oder Ertrag erzielen;
 - f. *Kontrollinhaberin oder -inhaber:* natürliche Personen, die über Stimmen oder Kapital mit mindestens 25 Prozent direkt oder indirekt, allein oder in gemeinsamer Absprache mit Dritten oder auf andere Weise die Kontrolle über eine operativ tätige juristische Person oder Personengesellschaft ausüben und als wirtschaftlich Berechtigte an diesen von ihnen kontrollierten operativ tätigen Unternehmen gelten, oder ersatzweise die geschäftsführende Person eines solchen Unternehmens;
-- g. *KAG-Investmentgesellschaften:* Investmentgesellschaften nach dem Kollektivanlagengesetz vom 23. Juni 2006[^3] (KAG), d. h. Investesmentgesellschaften mit variablem Kapital (SICAV), Kommanditgesellschaften für kollektive Kapitalanlagen (KGK)[^4] sowie Investmentgesellschaften mit festem Kapitel (SICAF) im Sinne von Artikel 2 Absatz 2 Buchstabe b<sup>bis</sup> GwG.
+- g. *KAG-Investmentgesellschaften:* Investmentgesellschaften nach dem Kollektivanlagengesetz vom 23. Juni 2006[^3] (KAG), d. h. Investmentgesellschaften mit variablem Kapital (SICAV), Kommanditgesellschaften für kollektive Kapitalanlagen (KGK)[^4] sowie Investmentgesellschaften mit festem Kapitel (SICAF) im Sinne von Artikel 2 Absatz 2 Buchstabe b<sup>bis</sup> GwG.
 - h.[^5] *Verwalter von Kollektivvermögen:* Verwalter von Kollektivvermögen nach Artikel 2 Absatz 1 Buchstabe c des Finanzinstitutsgesetzes vom 15. Juni 2018[^6] (FINIG) in Verbindung mit Artikel 2 Absatz 2 Buchstabe b<sup>bis</sup> GwG.
 
 ## 2. Kapitel: Geltungsbereich
 
 ###### Art. 3 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a–d GwG.[^7]
+<sup>1</sup> Diese Verordnung gilt für Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a–d und d<sup>quater</sup> GwG.[^7]
 
 <sup>2</sup> Die FINMA kann bei der Anwendung dieser Verordnung den Besonderheiten der Geschäftstätigkeit der Finanzintermediäre Rechnung tragen und insbesondere aufgrund des Geldwäschereirisikos einer Tätigkeit oder der Grösse des Unternehmens Erleichterungen zulassen oder Verschärfungen anordnen. Sie kann auch die Entwicklung von neuen Technologien, die eine gleichwertige Sicherheit für die Umsetzung der Sorgfaltspflichten bietet, berücksichtigen.
 
@@ -150,9 +150,9 @@ Der Finanzintermediär klärt die Gründe für die Verwendung von Sitzgesellscha
 Der Finanzintermediär kann in dauernden Geschäftsbeziehungen mit Vertragsparteien im Bereich von Zahlungsmitteln für den bargeldlosen Zahlungsverkehr, die ausschliesslich dem bargeldlosen Bezahlen von Waren und Dienstleistungen dienen, auf die Einhaltung der Sorgfaltspflichten verzichten, wenn eine der folgenden Situationen vorliegt:
 
 - a. Es können nicht mehr als 1000 Franken pro Transaktion und 5000 Franken pro Kalenderjahr und Vertragspartei bezahlt werden, allfällige Rückzahlungen des Zahlungsmittels finden nur zugunsten von Konten bei in der Schweiz bewilligten oder im Ausland gleichwertig beaufsichtigten Banken und lautend auf den Namen der Vertragspartei statt und dürfen pro Rückzahlung nicht mehr als 1000 Franken betragen.
-- b. Es können nicht mehr als 5000 Franken pro Monat und 25 000 Franken pro Kalenderjahr und Vertragspartei an Händler in der Schweiz bezahlt werden wobei Ladungen ausschliesslich zulasten und allfällige Rückzahlungen des Zahlungsmittels ausschliesslich zugunsten eines auf den Namen der Vertragspartei lautenden Kontos bei einer in der Schweiz bewilligten Bank erfolgen.
+- b. Es können nicht mehr als 5000 Franken pro Monat und 25 000 Franken pro Kalenderjahr und Vertragspartei an Händler in der Schweiz bezahlt werden, wobei Ladungen ausschliesslich zulasten und allfällige Rückzahlungen des Zahlungsmittels ausschliesslich zugunsten eines auf den Namen der Vertragspartei lautenden Kontos bei einer in der Schweiz bewilligten Bank erfolgen.
 - c. Die Zahlungsmittel können nur innerhalb eines bestimmten Netzes von Dienstleistern oder Warenanbietern verwendet werden und der Umsatz beträgt nicht mehr als 5000 Franken pro Monat und 25 000 Franken pro Kalenderjahr und Vertragspartei.
-- d.[^15] ...
+- d.[^15] …
 
 <sup>2</sup> Der Finanzintermediär kann in dauernden Geschäftsbeziehungen mit Vertragsparteien im Bereich von Zahlungsmitteln für den bargeldlosen Zahlungsverkehr, die nicht ausschliesslich dem bargeldlosen Bezahlen von Waren und Dienstleistungen dienen, auf die Einhaltung der Sorgfaltspflichten verzichten, wenn pro Zahlungsmittel nicht mehr als 200 Franken pro Monat verfügbar gemacht werden können und Zahlungen ausschliesslich zulasten und allfällige Rückzahlungen des Zahlungsmittels ausschliesslich zugunsten eines auf den Namen der Vertragspartei lautenden Kontos bei einer in der Schweiz bewilligten Bank erfolgen.
 
@@ -333,27 +333,33 @@ Das oberste Geschäftsführungsorgan oder mindestens eines seiner Mitglieder ent
 
 <sup>4</sup> Banken und Wertpapierhäuser mit einer geringen Anzahl Vertragsparteien und wirtschaftlich berechtigter Personen oder Transaktionen können auf ein informatikgestütztes Transaktionsüberwachungssystem verzichten.[^27]
 
-<sup>5</sup> Die FINMA kann von einer Versicherungseinrichtung, einer Fondsleitung, einer KAG-Investmentgesellschaft, einem Verwalter von Kollektivvermögen, einer Person nach Artikel 1*b* BankG[^28] oder einem Finanzintermediär nach Artikel 2 Absatz 2 Buchstabe a<sup>bis</sup> GwG die Einführung eines informatikgestützten Transaktionsüberwachungssystems verlangen, wenn dies zur wirksamen Überwachung notwendig ist.[^29]
+<sup>5</sup> Die FINMA kann von einer Versicherungseinrichtung, einer Fondsleitung, einer KAG-Investmentgesellschaft, einem Verwalter von Kollektivvermögen, einer Person nach Artikel 1*b* des Bankengesetzes vom 8. November 1934[^28] (BankG) oder einem Finanzintermediär nach Artikel 2 Absatz 2 Buchstaben a<sup>bis</sup> oder d<sup>quater</sup> GwG die Einführung eines informatikgestützten Transaktionsüberwachungssystems verlangen, wenn dies zur wirksamen Überwachung notwendig ist.[^29]
 
 ###### Art. 21 Qualifiziertes Steuervergehen
 
 Bei der Entwicklung von Kriterien, die in Zusammenhang mit dem qualifizierten Steuervergehen auf neue und bestehende Geschäftsbeziehungen mit erhöhten Risiken hinweisen, sowie bei der Ermittlung und der Kennzeichnung solcher Geschäftsbeziehungen dürfen Finanzintermediäre auf den Maximalsteuersatz des Landes des Steuerdomizils der Kundin oder des Kunden abstellen, um abzuschätzen, ob die hinterzogenen Steuern die in Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> des Strafgesetzbuches[^30] (StGB) festgelegte Schwelle von 300 000 Franken erreichen. Sie müssen die individuellen Steuerfaktoren für die Geschäftsbeziehung nicht ermitteln.
 
-## 6. Kapitel: Dokumentationspflicht und Aufbewahrung der Belege
+## 6. Kapitel: Dokumentationspflicht, Aufbewahrung der Belege und Information von Behörden[^31]
 
-###### Art. 22
+###### Art. 22 Dokumentationspflicht und Aufbewahrung der Belege[^32]
 
 <sup>1</sup>
 
 Der Finanzintermediär erstellt, organisiert und bewahrt seine Dokumentation so auf, dass sich eine der folgenden Behörden oder Personen innert angemessener Frist ein zuverlässiges Urteil über die Einhaltung der Pflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung bilden kann:
 
 - a. die FINMA;
-- b. eine von ihr beigezogene Prüfbeauftragte oder ein von ihr beigezogener Prüfbeauftragter nach Artikel 25 FINMAG[^31];
+- b. eine von ihr beigezogene Prüfbeauftragte oder ein von ihr beigezogener Prüfbeauftragter nach Artikel 25 FINMAG[^33];
 - c. eine von ihr beauftragte Untersuchungsbeauftragte oder ein Untersuchungsbeauftragter nach Artikel 36 FINMAG;
 - d. eine von der Revisionsaufsichtsbehörde zugelassene Prüfgesellschaft;
-- e.[^32] die Aufsichtsorganisation.
+- e.[^34] die Aufsichtsorganisation.
 
 <sup>2</sup> Er erstellt, organisiert und bewahrt seine Dokumentation so auf, dass er Auskunfts- und Beschlagnahmebegehren der Strafverfolgungsbehörden oder anderer berechtigter Stellen innert angemessener Frist unter Beilage der nötigen Dokumente nachkommen kann.
+
+###### Art. 22a[^35] Information von Behörden und Dokumentation
+
+<sup>1</sup> Der Finanzintermediär informiert die FINMA oder die Aufsichtsorganisation über Meldungen an die Meldestelle für Geldwäscherei, die Geschäftsbeziehungen mit bedeutenden Vermögenswerten betreffen. Insbesondere informiert er, wenn aufgrund der Umstände anzunehmen ist, dass der Fall, der zur Meldung führt, Auswirkungen auf den Ruf des Finanzintermediärs oder des Finanzplatzes haben könnte.
+
+<sup>2</sup> Erstattet der Finanzintermediär keine Verdachtsmeldung, weil er den Verdacht aufgrund zusätzlicher Abklärungen gemäss Artikel 6 GwG ausräumen konnte, so dokumentiert er die zugrundeliegenden Gründe.
 
 ## 7. Kapitel: Organisatorische Massnahmen
 
@@ -390,9 +396,9 @@ Der Finanzintermediär kann unter seiner Verantwortung auch fachkundige externe 
 - a. er von seiner Grösse oder Organisation her nicht in der Lage ist, eine eigene Fachstelle einzurichten; oder
 - b. die Einrichtung einer solchen unverhältnismässig wäre.
 
-###### Art. 25a[^33] Entscheidungskompetenz bei Meldungen
+###### Art. 25a[^36] Entscheidungskompetenz bei Meldungen
 
-Das oberste Geschäftsführungsorgan entscheidet über die Erstattung von Meldungen nach Artikel 9 GwG beziehungsweise nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^34]. Es kann diese Aufgabe an eines oder mehrere seiner Mitglieder, die für die Geschäftsbeziehung nicht direkt geschäftsverantwortlich sind, an die Geldwäschereifachstelle oder an eine mehrheitlich unabhängige Stelle übertragen.
+Das oberste Geschäftsführungsorgan entscheidet über die Erstattung von Meldungen nach Artikel 9 GwG beziehungsweise nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^37]. Es kann diese Aufgabe an eines oder mehrere seiner Mitglieder, die für die Geschäftsbeziehung nicht direkt geschäftsverantwortlich sind, an die Geldwäschereifachstelle oder an eine mehrheitlich unabhängige Stelle übertragen.
 
 ###### Art. 26 Interne Weisungen
 
@@ -412,11 +418,12 @@ Darin sind insbesondere zu regeln:
 - h. die Modalitäten, nach denen der Finanzintermediär die erhöhten Risiken erfasst, begrenzt und überwacht;
 - i. die Betragsgrenzen nach Artikel 13 Absatz 2 Buchstaben e und f sowie 14 Absatz 2 Buchstabe a;
 - j. die Kriterien, nach denen Dritte nach Artikel 28 beigezogen werden können;
-- k. die übrige betriebsinterne Aufgaben- und Kompetenzverteilung zwischen der Geldwäschereifachstelle und den anderen mit der Wahrnehmung der Sorgfaltspflichten beauftragten Geschäftseinheiten.
+- k. die übrige betriebsinterne Aufgaben- und Kompetenzverteilung zwischen der Geldwäschereifachstelle und den anderen mit der Wahrnehmung der Sorgfaltspflichten beauftragten Geschäftseinheiten;
+- l.[^38] die Aktualisierung von Kundenbelegen.
 
 ###### Art. 27 Integrität und Ausbildung
 
-<sup>1</sup> Die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung erfordert ein integeres und angemessen ausgebildetes Personal.
+<sup>1</sup> Die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung erfordert ein integres und angemessen ausgebildetes Personal.
 
 <sup>2</sup> Der Finanzintermediär sorgt für die sorgfältige Auswahl des Personals und die regelmässige Ausbildung aller betroffenen Mitarbeiterinnen und Mitarbeiter hinsichtlich der für sie wesentlichen Aspekte der Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung.
 
@@ -451,52 +458,15 @@ Er kann die Erfüllung dieser Sorgfaltspflichten ohne schriftliche Vereinbarung 
 
 <sup>3</sup> Er überprüft die Ergebnisse der zusätzlichen Abklärungen selber auf ihre Plausibilität.
 
-## 9. Kapitel: Weiterführung der Geschäftsbeziehung und Meldewesen
+## 9. Kapitel: …
 
-###### Art. 30 Verhalten nach erstatteter Meldung
-
-<sup>1</sup>
-
-Der Finanzintermediär kann über die Weiterführung der Geschäftsbeziehung nach eigenem Ermessen entscheiden, wenn:
-
-- a.
-  die Meldestelle für Geldwäscherei ihm nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe a GwG innert zwanzig Arbeitstagen:
-  - 1. keine Mitteilung macht,
-  - 2. mitteilt, dass die Meldung nicht an die Strafverfolgungsbehörden weitergeleitet wird,
-  - 3. mitteilt, dass die Meldung an eine Strafverfolgungsbehörde weitergeleitet wird, und er ab dem Zeitpunkt dieser Mitteilung innert Frist von fünf Arbeitstagen keine Verfügung der Strafverfolgungsbehörde erhält;
-- b. er nach erfolgter Meldung nach Artikel 9 Absatz 1 Buchstabe c GwG nicht innert fünf Arbeitstagen eine Verfügung von der Strafverfolgungsbehörde erhält;
-- c. er nach erfolgter Meldung nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^35] eine Mitteilung der Meldestelle für Geldwäscherei erhält, wonach die Meldung nicht an die Strafverfolgungsbehörden weitergeleitet wird; oder
-- d. er nach einer durch die Strafverfolgungsbehörde gestützt auf eine Meldung nach Artikel 9 GwG beziehungsweise nach Artikel 305<sup>ter</sup> Absatz 2 StGB angeordneten Sperre über deren Aufhebung informiert wird, vorbehalten anderer Mitteilungen der Strafverfolgungsbehörden.
-
-<sup>2</sup> Der Finanzintermediär, der die Geschäftsbeziehung nicht weiterführen will, darf den Rückzug bedeutender Vermögenswerte nur in einer Form gestatten, die es den Strafverfolgungsbehörden erlaubt, deren Spur weiter zu verfolgen (Paper Trail).
-
-###### Art. 31[^36] Zweifelhafte Geschäftsbeziehungen und Melderecht
-
-Übt der Finanzintermediär bei zweifelhaften Geschäftsbeziehungen mit bedeutenden Vermögenswerten sein Melderecht nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^37] nicht aus, so dokumentiert er die Gründe.
-
-###### Art. 32 Abbruch der Geschäftsbeziehung
-
-<sup>1</sup> Bricht der Finanzintermediär eine zweifelhafte Geschäftsbeziehung ohne einen begründeten Verdacht auf Geldwäscherei oder auf Terrorismusfinanzierung und ohne Meldung ab, so darf er den Rückzug bedeutender Vermögenswerte nur in einer Form gestatten, die es den Strafverfolgungsbehörden erlaubt, die Spur der Transaktion gegebenenfalls weiterzuverfolgen (*P**a**per Trail*).
-
-<sup>2</sup> Der Finanzintermediär darf weder eine zweifelhafte Geschäftsbeziehung abbrechen noch den Abzug bedeutender Vermögenswerte zulassen, wenn konkrete Anzeichen bestehen, dass behördliche Sicherstellungsmassnahmen unmittelbar bevorstehen.
-
-<sup>3</sup> Sind die Voraussetzungen für eine Meldung im Sinne von Artikel 9 GwG an die Meldestelle für Geldwäscherei erfüllt oder nimmt der Finanzintermediär das Melderecht im Sinne von Artikel 305<sup>ter</sup> Absatz 2 StGB[^38] in Anspruch, so darf er die Geschäftsbeziehung mit der Vertragspartei nicht von sich aus abbrechen.[^39]
-
-###### Art. 33 Ausführung von Kundenaufträgen
-
-Der Finanzintermediär führt Kundenaufträge, die bedeutende Vermögenswerte betreffen, nach Artikel 9*a* GwG nur in einer Form aus, die es erlaubt, die Spur der Transaktion weiterzuverfolgen (*P**a**per Trail*).
-
-###### Art. 34 Information
-
-<sup>1</sup> Der Finanzintermediär informiert die FINMA oder die Aufsichtsorganisation über Meldungen an die Meldestelle, die Geschäftsbeziehungen mit bedeutenden Vermögenswerten betreffen. Insbesondere informiert er, wenn aufgrund der Umstände anzunehmen ist, dass der Fall, der zur Meldung führt, Auswirkungen auf den Ruf des Finanzintermediärs oder des Finanzplatzes haben könnte.[^40]
-
-<sup>2</sup> Informiert er nach Artikel 10*a* GwG einen anderen Finanzintermediär, so hält er diese Tatsache in geeigneter Form fest.
+###### Art. 30–34[^39]
 
 # 2. Titel: Besondere Bestimmungen für Banken und Wertpapierhäuser
 
-###### Art. 35[^41] Pflicht zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person
+###### Art. 35[^40] Pflicht zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person
 
-Für die Identifizierung der Vertragsparteien und die Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person gelten für Banken und Wertpapierhäuser die Bestimmungen der Vereinbarung vom 13. Juni 2018[^42] über die Standesregeln zur Sorgfaltspflicht der Banken (VSB 20).
+Für die Identifizierung der Vertragsparteien und die Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person gelten für Banken und Wertpapierhäuser die Bestimmungen der Vereinbarung vom 13. Juni 2018[^41] über die Standesregeln zur Sorgfaltspflicht der Banken (VSB 20).
 
 ###### Art. 36 Professioneller Notenhandel
 
@@ -516,7 +486,7 @@ Für die Identifizierung der Vertragsparteien und die Feststellung der Kontrolli
 
 <sup>3</sup> Zusätzlich zu den Abklärungen nach Artikel 15 muss er je nach Umständen auch abklären, welche Kontrollen zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung die Vertragspartei vornimmt. Beim Umfang der Abklärungen hat er zu berücksichtigen, ob die Vertragspartei einer angemessenen Aufsicht und Regelung in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung untersteht.
 
-<sup>4</sup> Er stellt sicher, dass die erhaltenen Angaben, die für Zahlungsaufträge erforderlich sind, vollständig sind und weitergeleitet werden. Er regelt das Vorgehen für den Fall, dass er wiederholt Zahlungsaufträge erhält, die offensichtlich unvollständige Angaben enthalten. Er geht dabei risikoorientiert vor.[^43]
+<sup>4</sup> Er stellt sicher, dass die erhaltenen Angaben, die für Zahlungsaufträge erforderlich sind, vollständig sind und weitergeleitet werden. Er regelt das Vorgehen für den Fall, dass er wiederholt Zahlungsaufträge erhält, die offensichtlich unvollständige Angaben enthalten. Er geht dabei risikoorientiert vor.[^42]
 
 ###### Art. 38 Kriterien für Transaktionen mit erhöhten Risiken
 
@@ -530,21 +500,21 @@ In Anwendung von Artikel 22 organisiert der Finanzintermediär seine Dokumentati
 
 - a. Vertragspartei, Kontrollinhaberin oder Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person ist;
 - b. ein Kassageschäft getätigt hat, das die Identifizierung der betroffenen Personen verlangt;
-- c.[^44] eine dauernde Vollmacht über ein Konto oder Depot besitzt, soweit der Vertragspartner nicht eine allgemein bekannte juristische Person oder Personengesellschaft, eine Bank, ein Wertpapierhaus oder eine Behörde ist.
+- c.[^43] eine dauernde Vollmacht über ein Konto oder Depot besitzt, soweit der Vertragspartner nicht eine allgemein bekannte juristische Person oder Personengesellschaft, eine Bank, ein Wertpapierhaus oder eine Behörde ist.
 
-<sup>2</sup> Der Vertragspartner gilt insbesondere als allgemein bekannt, wenn er eine Publikumsgesellschaft oder mit einer solchen direkt oder indirekt verbunden ist.[^45]
+<sup>2</sup> Der Vertragspartner gilt insbesondere als allgemein bekannt, wenn er eine Publikumsgesellschaft oder mit einer solchen direkt oder indirekt verbunden ist.[^44]
 
-# 3. Titel: Besondere Bestimmungen für Fondsleitungen, KAG-Investmentgesellschaften und Verwalter von Kollektivvermögen[^46]
+# 3. Titel: Besondere Bestimmungen für Fondsleitungen, KAG-Investmentgesellschaften und Verwalter von Kollektivvermögen[^45]
 
 ###### Art. 40 Fondsleitungen und KAG-Investmentgesellschaften
 
-<sup>1</sup> Fondsleitungen nach Artikel 2 Absatz 2 Buchstabe b GwG und KAG-Investmentgesellschaften müssen den Zeichner bei der Zeichnung von nicht börsenkotierten schweizerischen kollektiven Kapitalanlagen identifizieren sowie die Kontrollinhaberin, den Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person feststellen, sofern die Zeichnung den Betrag von 15 000 Franken übersteigt.[^47]
+<sup>1</sup> Fondsleitungen nach Artikel 2 Absatz 2 Buchstabe b GwG und KAG-Investmentgesellschaften müssen den Zeichner bei der Zeichnung von nicht börsenkotierten schweizerischen kollektiven Kapitalanlagen identifizieren sowie die Kontrollinhaberin, den Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person feststellen, sofern die Zeichnung den Betrag von 15 000 Franken übersteigt.[^46]
 
 <sup>2</sup> Sie müssen keine Erklärung über die Kontrollinhaberin, den Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person bei der Zeichnung einholen, wenn der Zeichner ein Finanzintermediär nach Artikel 2 Absatz 2 Buchstabe a–d GwG oder ein ausländischer Finanzintermediär ist, der einer angemessenen prudenziellen Aufsicht und einer in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung angemessenen Regelung untersteht.
 
-<sup>3</sup> Betrauen Fondsleitungen, SICAV oder SICAF die Depotbank oder betraut die KGK[^48] eine in der Schweiz bewilligte Bank mit der Erfüllung der Sorgfalts- und Dokumentationspflichten, so müssen sie die Voraussetzungen nach Artikel 28 Absatz 3 und die Modalitäten nach Artikel 29 Absatz 2 nicht einhalten. Die Depotbank beziehungsweise die Bank darf Subdelegatare nur dann beiziehen, wenn sie die Voraussetzungen nach Artikel 28 Absatz 1 oder 2 und die Modalitäten nach Artikel 29 Absätze 2 und 3 einhalten. Die Fondsleitung und die KAG-Investmentgesellschaften bleiben aufsichtsrechtlich für die Einhaltung dieser Pflichten verantwortlich.
+<sup>3</sup> Betrauen Fondsleitungen, SICAV oder SICAF die Depotbank oder betraut die KGK[^47] eine in der Schweiz bewilligte Bank mit der Erfüllung der Sorgfalts- und Dokumentationspflichten, so müssen sie die Voraussetzungen nach Artikel 28 Absatz 3 und die Modalitäten nach Artikel 29 Absatz 2 nicht einhalten. Die Depotbank beziehungsweise die Bank darf Subdelegatare nur dann beiziehen, wenn sie die Voraussetzungen nach Artikel 28 Absatz 1 oder 2 und die Modalitäten nach Artikel 29 Absätze 2 und 3 einhalten. Die Fondsleitung und die KAG-Investmentgesellschaften bleiben aufsichtsrechtlich für die Einhaltung dieser Pflichten verantwortlich.
 
-<sup>4</sup> Für die Methoden zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person sowie für allfällige andere GwG-relevante Tätigkeiten der Fondsleitung gilt die VSB 20[^49].[^50]
+<sup>4</sup> Für die Methoden zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person sowie für allfällige andere GwG-relevante Tätigkeiten der Fondsleitung gilt die VSB 20[^48].[^49]
 
 ###### Art. 41 Verwalter von Kollektivvermögen von ausländischen kollektiven<br>Kapitalanlagen
 
@@ -554,17 +524,17 @@ Verwalter von Kollektivvermögen von nicht börsenkotierten ausländischen kolle
 
 - a. weder die ausländische kollektive Kapitalanlagen noch deren Verwaltungsgesellschaft einer angemessenen prudenziellen Aufsicht und einer angemessenen Regelung in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung unterstehen;
 - b. sie die Anwendung einer angemessenen Regelung in Bezug auf die Geldwäscherei und die Terrorismusfinanzierung durch einen anderen Finanzintermediär, der einer angemessenen prudenziellen Aufsicht untersteht, nicht nachweisen; und
-- c.[^51] der investierte Betrag 15 000 Franken übersteigt.
+- c.[^50] der investierte Betrag 15 000 Franken übersteigt.
 
 <sup>2</sup> Sie müssen keine Erklärung über die Kontrollinhaberin, den Kontrollinhaber oder die an Vermögenswerten wirtschaftlich berechtigte Person einholen, wenn der Zeichner ein Finanzintermediär nach Artikel 2 Absatz 2 Buchstabe a–d GwG oder ein ausländischer Finanzintermediär ist, der einer angemessenen prudenziellen Aufsicht und einer angemessenen Regelung in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung untersteht.
 
-<sup>3</sup> Für die Methoden zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person sowie für allfällige andere GwG-relevante Tätigkeiten des Vermögensverwalters gilt die VSB 20[^52].[^53]
+<sup>3</sup> Für die Methoden zur Identifizierung der Vertragspartei und zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers und der an Vermögenswerten wirtschaftlich berechtigten Person sowie für allfällige andere GwG-relevante Tätigkeiten des Vermögensverwalters gilt die VSB 20[^51].[^52]
 
 # 4. Titel: Besondere Bestimmungen für Versicherungseinrichtungen
 
-###### Art. 42 Reglement der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei
+###### Art. 42 Reglement der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei und Terrorismusfinanzierung[^53]
 
-<sup>1</sup> Für die Sorgfaltspflichten von Versicherungseinrichtungen gelten die Bestimmungen des Reglements vom 22. Juni 2018[^54] der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei.[^55]
+<sup>1</sup> Für die Sorgfaltspflichten von Versicherungseinrichtungen gelten in den Bereichen der direkten Lebensversicherung und der Vergabe von Hypothekarkrediten die Bestimmungen des Reglements vom 25. Oktober 2022[^54] der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung.[^55]
 
 <sup>2</sup> Vorbehalten sind die Artikel 6 und 20 Absatz 5.
 
@@ -572,24 +542,21 @@ Verwalter von Kollektivvermögen von nicht börsenkotierten ausländischen kolle
 
 Nicht den Sorgfaltspflichten nach GwG unterliegen die Versicherungsverträge der Säulen 2 und 3a sowie die reinen Risikoversicherungen.
 
-# 5. Titel: Besondere Bestimmungen für Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe a<sup>bis</sup> GwG und Personen nach Artikel 1b BankG[^56]
+# 5. Titel: Besondere Bestimmungen für Personen nach Artikel 1b BankG[^56] und Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a<sup>bis</sup> und d<sup>quater</sup> GwG[^57]
 
-## 1. Kapitel: Geltungsbereich[^57]
+## 1. Kapitel: Geltungsbereich[^58]
 
-###### Art. 43a[^58]
+###### Art. 43a[^59]
 
-Dieser Titel gilt für folgende Finanzintermediäre:
+Dieser Titel gilt für Personen nach Artikel 1*b* BankG[^60] und Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a<sup>bis</sup> und d<sup>quater</sup> GwG.
 
-- a. Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe a<sup>bis</sup>;
-- b. Personen nach Artikel 1*b* BankG.
-
-## 1a. Kapitel: Identifizierung der Vertragspartei (Art. 3 GwG)[^59]
+## 1a. Kapitel: Identifizierung der Vertragspartei (Art. 3 GwG)[^61]
 
 ###### Art. 44 Erforderliche Angaben
 
 <sup>1</sup>
 
-Bei Aufnahme einer Geschäftsbeziehung erhebt der Finanzintermediär[^60] von der Vertragspartei folgende Angaben:
+Bei Aufnahme einer Geschäftsbeziehung erhebt der Finanzintermediär[^62] von der Vertragspartei folgende Angaben:
 
 - a. für natürliche Personen sowie Inhaberinnen und Inhaber von Einzelunternehmen: Name, Vorname, Geburtsdatum, Wohnsitzadresse und Staatsangehörigkeit;
 - b. für juristische Personen und Personengesellschaften: Firma und Domiziladresse.
@@ -598,9 +565,9 @@ Bei Aufnahme einer Geschäftsbeziehung erhebt der Finanzintermediär[^60] von de
 
 <sup>3</sup> Handelt es sich bei der Vertragspartei um eine juristische Person oder Personengesellschaft, so muss der Finanzintermediär die Bevollmächtigungsbestimmungen der Vertragspartei bezüglich dieser Person zur Kenntnis nehmen und dokumentieren sowie die Identität der Personen überprüfen, die im Namen der juristischen Person oder Personengesellschaft die Geschäftsbeziehung aufnehmen.
 
-<sup>4</sup> Bei Geschäftsbeziehungen mit Trusts ist der Trustee zu identifizieren. Zudem hat der Trustee schriftlich zu bestätigen, dass er berechtigt ist, für den Trust eine Geschäftsbeziehung zum Finanzintermediär zu eröffnen.[^61]
+<sup>4</sup> Bei Geschäftsbeziehungen mit Trusts ist der Trustee zu identifizieren. Zudem hat der Trustee schriftlich zu bestätigen, dass er berechtigt ist, für den Trust eine Geschäftsbeziehung zum Finanzintermediär zu eröffnen.[^63]
 
-<sup>5</sup> Eröffnet eine mündige Drittperson eine Geschäftsbeziehung auf den Namen einer minderjährigen Person, so ist die eröffnende mündige Person zu identifizieren. Eröffnet eine urteilsfähige minderjährige Person selbst eine Geschäftsbeziehung, so ist diese zu identifizieren.[^62]
+<sup>5</sup> Eröffnet eine mündige Drittperson eine Geschäftsbeziehung auf den Namen einer minderjährigen Person, so ist die eröffnende mündige Person zu identifizieren. Eröffnet eine urteilsfähige minderjährige Person selbst eine Geschäftsbeziehung, so ist diese zu identifizieren.[^64]
 
 ###### Art. 45 Natürliche Personen sowie Inhaberinnen und Inhaber <br>von Einzelunternehmen
 
@@ -661,7 +628,7 @@ Die Bestätigung der Echtheit der Kopie des Identifizierungsdokuments kann ausge
 - c. eine in der Schweiz zugelassene Rechtsanwältin oder einen in der Schweiz zugelassenen Rechtsanwalt;
 - d. einen Finanzintermediär mit Wohnsitz oder Sitz im Ausland, der eine Tätigkeit nach Artikel 2 Absatz 2 oder 3 GwG ausübt, sofern er einer gleichwertigen Aufsicht und Regelung in Bezug auf die Bekämpfung von Geldwäscherei und Terrorismusfinanzierung untersteht.
 
-<sup>2</sup> Als gültige Echtheitsbestätigung gilt ebenfalls das Einholen einer Ausweiskopie von der Datenbank eines anerkannten Anbieters von Zertifizierungsdienstleistungen nach dem Bundesgesetz vom 19. Dezember 2003<sup>[^63]</sup> über die elektronische Signatur in Kombination mit einer elektronischen Authentifizierung durch die Vertragspartei in diesem Zusammenhang. Diese Ausweiskopie muss im Rahmen der Ausstellung eines qualifizierten Zertifikats eingeholt worden sein.
+<sup>2</sup> Als gültige Echtheitsbestätigung gilt ebenfalls das Einholen einer Ausweiskopie von der Datenbank eines anerkannten Anbieters von Zertifizierungsdienstleistungen nach dem Bundesgesetz vom 19. Dezember 2003<sup>[^65]</sup> über die elektronische Signatur in Kombination mit einer elektronischen Authentifizierung durch die Vertragspartei in diesem Zusammenhang. Diese Ausweiskopie muss im Rahmen der Ausstellung eines qualifizierten Zertifikats eingeholt worden sein.
 
 ###### Art. 50 Verzicht auf die Echtheitsbestätigung und Fehlen <br>der Identifizierungsdokumente
 
@@ -676,15 +643,17 @@ Die Bestätigung der Echtheit der Kopie des Identifizierungsdokuments kann ausge
 Der Finanzintermediär muss die Vertragspartei identifizieren, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, folgenden Betrag erreichen oder übersteigen:
 
 - a. 5000 Franken bei Geldwechselgeschäften;
-- b.[^64] 15 000 Franken bei allen anderen Kassageschäften.
+- b.[^66] 15 000 Franken bei allen anderen Kassageschäften.
 
 <sup>2</sup> Er kann auf die Identifizierung der Vertragspartei verzichten, wenn er für dieselbe Vertragspartei weitere Geschäfte im Sinne des Absatzes 1 und nach Artikel 52 ausgeführt und sich versichert hat, dass die Vertragspartei diejenige Person ist, die bereits bei der ersten Transaktion identifiziert wurde.
 
 <sup>3</sup> Er hat die Vertragspartei in jedem Fall zu identifizieren, wenn Verdachtsmomente für mögliche Geldwäscherei oder Terrorismusfinanzierung vorliegen.
 
-###### Art. 51a[^65] Geschäfte mit virtuellen Währungen
+###### Art. 51a[^67] Geschäfte mit virtuellen Währungen
 
 <sup>1</sup> Der Finanzintermediär muss die Vertragspartei identifizieren, wenn eine Transaktion mit einer virtuellen Währung oder mehrere solche Transaktionen, die miteinander verbunden erscheinen, den Betrag von 1000 Franken erreichen oder übersteigen, sofern diese Transaktionen keine Geld- und Wertübertragungen darstellen und mit diesen Geschäften keine dauernde Geschäftsbeziehung verbunden ist.
+
+<sup>1bis</sup> Bei Barzahlungen oder der Entgegennahme von anderen anonymen Zahlungsmitteln für den Verkauf oder Kauf von virtuellen Währungen trifft er technische Vorkehrungen, um zu vermeiden, dass der Schwellenwert nach Absatz 1 durch miteinander verbundene Transaktionen innerhalb von 30 Tagen überschritten wird.[^68]
 
 <sup>2</sup> Er kann auf die Identifizierung der Vertragspartei verzichten, wenn er für dieselbe Vertragspartei weitere Geschäfte im Sinne des Absatzes 1 und nach Artikel 52 ausgeführt und sich versichert hat, dass die Vertragspartei diejenige Person ist, die bereits bei der ersten Transaktion identifiziert wurde.
 
@@ -702,13 +671,13 @@ Der Finanzintermediär muss die Vertragspartei identifizieren, wenn eine oder me
 
 <sup>2</sup> Verzichtet der Finanzintermediär auf eine Identifizierung, so gibt er die Gründe im Dossier an.
 
-###### Art. 54[^66]
+###### Art. 54[^69]
 
 ###### Art. 55 Scheitern der Identifizierung der Vertragspartei
 
 <sup>1</sup> Alle zur Identifizierung der Vertragspartei erforderlichen Dokumente und Angaben müssen vollständig vorliegen, bevor im Rahmen einer Geschäftsbeziehung Transaktionen ausgeführt werden.
 
-<sup>2</sup> Kann die Vertragspartei nicht identifiziert werden, so lehnt der Finanzintermediär die Aufnahme der Geschäftsbeziehung ab oder bricht sie nach den Bestimmungen des 9. Kapitels des 1. Titels ab.
+<sup>2</sup> Kann die Vertragspartei nicht identifiziert werden, so lehnt der Finanzintermediär die Aufnahme der Geschäftsbeziehung ab oder bricht sie unter Einhaltung von Artikel 9*b*GwG sowie Artikel 12*a* und 12*b* der Geldwäschereiverordnung vom 11. November 2015[^70] (GwV) ab.[^71]
 
 ## 2. Kapitel: Feststellung der an Unternehmen und Vermögenswerten wirtschaftlich berechtigten Personen (Art. 4 GwG)
 
@@ -724,7 +693,7 @@ Der Finanzintermediär muss die Vertragspartei identifizieren, wenn eine oder me
 
 <sup>4</sup> Die Absätze 1–3 gelten für die Aufnahme von dauernden Geschäftsbeziehungen sowie in jedem Fall bei Geld- und Wertübertragungen von der Schweiz ins Ausland.
 
-<sup>5</sup> Bei Kassageschäften gelten die Absätze 1–3, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, den Betrag von 15 000 Franken übersteigen. Der Finanzintermediär holt die Erklärung spätestens unverzüglich nach Durchführung der Transaktion ein.[^67]
+<sup>5</sup> Bei Kassageschäften gelten die Absätze 1–3, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, den Betrag von 15 000 Franken übersteigen. Der Finanzintermediär holt die Erklärung spätestens unverzüglich nach Durchführung der Transaktion ein.[^72]
 
 ###### Art. 57 Erforderliche Angaben
 
@@ -734,11 +703,11 @@ Der Finanzintermediär muss die Vertragspartei identifizieren, wenn eine oder me
 
 ###### Art. 58 Ausnahmen von der Feststellungspflicht
 
-Der Finanzintermediär muss keine schriftliche Erklärung über die Kontrollinhaberin oder den Kontrollinhaber einholen, sofern es sich um Vertragsparteien wie folgt handelt:[^68]
+Der Finanzintermediär muss keine schriftliche Erklärung über die Kontrollinhaberin oder den Kontrollinhaber einholen, sofern es sich um Vertragsparteien wie folgt handelt:[^73]
 
 - a. Gesellschaften, die an einer Börse kotiert sind, oder eine von einer solchen Gesellschaft mehrheitlich kontrollierte Tochtergesellschaft;
 - b. Behörden;
-- c.[^69] Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a–d<sup>ter</sup> GwG sowie steuerbefreite Einrichtungen der beruflichen Vorsorge mit Sitz in der Schweiz;
+- c.[^74] Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a–d<sup>ter</sup> GwG sowie steuerbefreite Einrichtungen der beruflichen Vorsorge mit Sitz in der Schweiz;
 - d. Banken, Wertpapierhäuser, Fondsleitungen, KAG-Investmentgesellschaften, Verwalter von Kollektivvermögen, Lebensversicherungsgesellschaften mit Sitz oder Wohnsitz im Ausland, sofern sie einer dem schweizerischen Recht gleichwertigen Aufsicht unterstehen;
 - e. weitere Finanzintermediäre mit Sitz oder Wohnsitz im Ausland, wenn sie einer angemessenen prudenziellen Aufsicht und Regelung in Bezug auf die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung unterstehen;
 - f. einfache Gesellschaften.
@@ -772,7 +741,7 @@ Der Finanzintermediär muss von der Vertragspartei eine schriftliche Erklärung 
 
 ###### Art. 61 Kassageschäfte
 
-<sup>1</sup> Der Finanzintermediär muss von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die an Vermögenswerten wirtschaftlich berechtigte Person ist, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, den Betrag von 15 000 Franken erreichen oder übersteigen.[^70]
+<sup>1</sup> Der Finanzintermediär muss von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die an Vermögenswerten wirtschaftlich berechtigte Person ist, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, den Betrag von 15 000 Franken erreichen oder übersteigen.[^75]
 
 <sup>2</sup>
 
@@ -827,8 +796,8 @@ Keine Erklärung über die wirtschaftlich berechtigte Person muss eingeholt werd
 - a. ein Finanzintermediär im Sinne von Artikel 2 Absatz 2 Buchstabe a oder b–c GwG mit Wohnsitz oder Sitz in der Schweiz ist;
 - b. ein Wertpapierhaus nach Artikel 2 Absatz 2 Buchstabe d GwG mit Sitz in der Schweiz ist, das selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führt;
 - c. ein Finanzintermediär mit Wohnsitz oder Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstaben a oder b–c GwG ausübt und einer gleichwertigen Aufsicht und Regelung untersteht;
-- d. ein Finanzintermediär mit Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstabe d GwG ausübt und selbst Konten führt;
-- e.[^71] eine steuerbefreite Einrichtung der beruflichen Vorsorge nach Artikel 2 Absatz 4 Buchstabe b GwG ist.[^72]
+- d.[^76] ein Finanzintermediär mit Sitz im Ausland ist, der eine Tätigkeit nach Artikel 2 Absatz 2 Buchstabe d GwG ausübt, selbst Konten führt und einer gleichwertigen Aufsicht und Regelung untersteht;
+- e.[^77] eine steuerbefreite Einrichtung der beruflichen Vorsorge nach Artikel 2 Absatz 4 Buchstabe b GwG ist.[^78]
 
 <sup>2</sup>
 
@@ -838,7 +807,7 @@ Eine Erklärung der Vertragspartei über die wirtschaftlich berechtigte Person m
 - b. die FINMA vor generellen Missbräuchen oder vor einer bestimmten Vertragspartei warnt;
 - c. die Vertragspartei ihren Wohnsitz oder Sitz in einem Land hat, vor dessen Instituten die FINMA generell warnt.
 
-###### Art. 65a[^73] Lebensversicherung mit separater Konto- oder Depotführung (Insurance Wrapper)
+###### Art. 65a[^79] Lebensversicherung mit separater Konto- oder Depotführung (Insurance Wrapper)
 
 <sup>1</sup>
 
@@ -876,7 +845,7 @@ Sind bei einer Geschäftsbeziehung mit Gesellschafterinnen und Gesellschaftern e
 
 <sup>1</sup> Alle zur Feststellung der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenwerten wirtschaftlich berechtigten Person erforderlichen Dokumente und Angaben müssen vollständig vorliegen, bevor im Rahmen einer Geschäftsbeziehung Transaktionen ausgeführt werden.
 
-<sup>2</sup> Bleiben Zweifel an der Richtigkeit der Erklärung der Vertragspartei bestehen und können diese nicht durch weitere Abklärungen beseitigt werden, so lehnt der Finanzintermediär die Aufnahme der Geschäftsbeziehung ab oder bricht sie nach den Bestimmungen des 9. Kapitels des 1. Titels ab.
+<sup>2</sup> Bleiben Zweifel an der Richtigkeit der Erklärung der Vertragspartei bestehen und können diese nicht durch weitere Abklärungen beseitigt werden, so lehnt der Finanzintermediär die Aufnahme der Geschäftsbeziehung ab oder bricht sie unter Einhaltung von Artikel 9*b*GwG sowie Artikel 12*a* und 12*b* GwV[^80] ab.[^81]
 
 ## 3. Kapitel: Erneute Identifizierung der Vertragspartei oder Feststellung<br>der wirtschaftlich berechtigten Person (Art. 5 GwG)
 
@@ -890,7 +859,7 @@ Die Identifizierung der Vertragspartei oder die Feststellung der Kontrollinhaber
 
 ###### Art. 70 Abbruch der Geschäftsbeziehung
 
-Der Finanzintermediär bricht die Geschäftsbeziehung nach den Bestimmungen des 9. Kapitels des 1. Titels so rasch als möglich ab, wenn:
+Der Finanzintermediär bricht die Geschäftsbeziehung unter Einhaltung von Artikel 9*b*GwG sowie den Artikeln 12*a* und 12*b* GwV[^82] ab, wenn:[^83]
 
 - a. die Zweifel an den Angaben der Vertragspartei, der Kontrollinhaberin oder des Kontrollinhabers auch nach der Durchführung des Verfahrens nach Artikel 69 bestehen bleiben;
 - b. sich ihm der Verdacht aufdrängt, dass ihm wissentlich falsche Angaben über die Identität der Vertragspartei, der Kontrollinhaberin, des Kontrollinhabers oder der an Vermögenswerten wirtschaftlich berechtigten Person gemacht wurden.
@@ -907,7 +876,7 @@ Der Finanzintermediär bricht die Geschäftsbeziehung nach den Bestimmungen des 
 
 <sup>1</sup> Der Finanzintermediär, der bis zu 20 dauernde Geschäftsbeziehungen unterhält, muss keine Kriterien nach Artikel 13 festlegen, die auf Geschäftsbeziehungen mit erhöhtem Risiko hinweisen.
 
-<sup>2</sup> Personen nach Artikel 1*b* BankG[^74] legen in jedem Fall Kriterien nach Artikel 13 fest.[^75]
+<sup>2</sup> Personen nach Artikel 1*b* BankG[^84] und Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe d<sup>quater</sup> GwG legen in jedem Fall Kriterien nach Artikel 13 fest.[^85]
 
 ###### Art. 73 Geld- und Wertübertragung
 
@@ -934,18 +903,18 @@ Der Finanzintermediär muss insbesondere folgende Dokumente aufbewahren:
 - c. eine schriftliche Notiz über die Ergebnisse der Anwendung der Kriterien nach Artikel 13;
 - d. eine schriftliche Notiz oder die Unterlagen zu den Ergebnissen der Abklärungen nach Artikel 15;
 - e. die Unterlagen zu den getätigten Transaktionen;
-- f. eine Kopie der Meldungen nach Artikel 9 Absatz 1 GwG und nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^76];
+- f. eine Kopie der Meldungen nach Artikel 9 Absatz 1 GwG und nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^86];
 - g. eine Liste der von ihm unterhaltenen GwG-relevanten Geschäftsbeziehungen.
 
 <sup>2</sup> Die Unterlagen müssen es erlauben, jede einzelne Transaktion nachzuvollziehen.
 
 <sup>3</sup> Die Unterlagen und Belege müssen an einem sicheren, jederzeit zugänglichen Ort in der Schweiz aufbewahrt werden.
 
-<sup>4</sup> Die elektronische Aufbewahrung von Dokumenten muss die Voraussetzungen nach den Artikeln 9 und 10 der Geschäftsbücherverordnung vom 24. April 2002[^77] erfüllen. Befindet sich der verwendete Server nicht in der Schweiz, so muss der Finanzintermediär über aktuelle physische oder elektronische Kopien der massgeblichen Dokumente in der Schweiz verfügen.
+<sup>4</sup> Die elektronische Aufbewahrung von Dokumenten muss die Voraussetzungen nach den Artikeln 9 und 10 der Geschäftsbücherverordnung vom 24. April 2002[^87] erfüllen. Befindet sich der verwendete Server nicht in der Schweiz, so muss der Finanzintermediär über aktuelle physische oder elektronische Kopien der massgeblichen Dokumente in der Schweiz verfügen.
 
 ## 6. Kapitel: Organisatorische Massnahmen
 
-###### Art. 75[^78] Geldwäschereifachstelle für Finanzintermediäre
+###### Art. 75[^88] Geldwäschereifachstelle für Finanzintermediäre
 
 <sup>1</sup>
 
@@ -958,19 +927,19 @@ Die Geldwäschereifachstelle eines Finanzintermediärs muss nur die Aufgaben nac
 
 <sup>3</sup> Die Schwellenwerte nach Absatz 1 Buchstabe a müssen in zwei von drei vergangenen Geschäftsjahren erreicht oder in der Geschäftsplanung vorgesehen sein.
 
-###### Art. 75a[^79] Geldwäschereifachstelle für Personen nach Artikel 1b BankG
+###### Art. 75a[^89] Geldwäschereifachstelle für Personen nach Artikel 1b BankG
 
-<sup>1</sup> Bei Personen nach Artikel 1*b* BankG[^80], welche die Voraussetzungen für Erleichterungen hinsichtlich Risikomanagement und Compliance nach Artikel 14*e* Absatz 5 der Bankenverordnung vom 30. April 2014[^81] erfüllen, muss die Geldwäschereifachstelle nur die Aufgaben nach Artikel 24 erfüllen. Diese Aufgaben können dann auch durch die Geschäftsleitung oder durch ein Geschäftsleitungsmitglied erfüllt werden. Die zu kontrollierenden Tätigkeiten können nicht von einer Person kontrolliert werden, die für diese Geschäftsbeziehung direkt verantwortlich ist.
+<sup>1</sup> Bei Personen nach Artikel 1*b* BankG[^90], welche die Voraussetzungen für Erleichterungen hinsichtlich Risikomanagement und Compliance nach Artikel 14*e* Absatz 5 der Bankenverordnung vom 30. April 2014[^91] erfüllen, muss die Geldwäschereifachstelle nur die Aufgaben nach Artikel 24 erfüllen. In diesem Fall können die Aufgaben auch durch die Geschäftsleitung oder durch ein Geschäftsleitungsmitglied erfüllt werden. Die zu kontrollierenden Tätigkeiten können nicht von einer Person kontrolliert werden, die für diese Geschäftsbeziehung direkt verantwortlich ist.[^92]
 
 <sup>2</sup> Die FINMA kann in jedem Fall die Erfüllung der Aufgaben nach Artikel 25 verlangen, wenn dies zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung notwendig ist.
 
-###### Art. 76[^82]
+###### Art. 76[^93]
 
 # 6. Titel: Schluss- und Übergangsbestimmungen
 
 ###### Art. 77 Aufhebung eines anderen Erlasses
 
-Die Geldwäschereiverordnung-FINMA vom 8. Dezember 2010[^83] wird aufgehoben.
+Die Geldwäschereiverordnung-FINMA vom 8. Dezember 2010[^94] wird aufgehoben.
 
 ###### Art. 78 Übergangsbestimmungen
 
@@ -980,11 +949,15 @@ Die Geldwäschereiverordnung-FINMA vom 8. Dezember 2010[^83] wird aufgehoben.
 
 <sup>3</sup> Die Bestimmungen zur Feststellung der Kontrollinhaberin oder des Kontrollinhabers sind auf Geschäftsbeziehungen anwendbar, die ab dem 1. Januar 2016 neu eingegangen werden. Auf Geschäftsbeziehungen, die vor dem 1. Januar 2016 schon bestanden, sind sie anwendbar, wenn im Lauf der Geschäftsbeziehung eine erneute Identifizierung der Vertragspartei oder Feststellung der an Vermögenswerten wirtschaftlich berechtigten Person erforderlich ist.
 
-###### Art. 78a[^84] Übergangsbestimmungen zur Änderung vom 4. November 2020
+###### Art. 78a[^95] Übergangsbestimmungen zur Änderung vom 4. November 2020
 
-<sup>1</sup> Für Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe a<sup>bis</sup> GwG gilt diese Verordnung ab Erteilung der Bewilligung nach Artikel 74 Absatz 2 FINIG[^85].
+<sup>1</sup> Für Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe a<sup>bis</sup> GwG gilt diese Verordnung ab Erteilung der Bewilligung nach Artikel 74 Absatz 2 FINIG[^96].
 
 <sup>2</sup> Artikel 65*a* gilt für Geschäftsbeziehungen, die ab Erteilung der Bewilligung nach Artikel 74 Absatz 2 FINIG neu aufgenommen werden.
+
+###### Art. 78b[^97] Übergangsbestimmung zur Änderung vom 27. Oktober 2022
+
+Der Finanzintermediär muss die technischen Vorkehrungen nach Artikel 51*a*Absatz 1<sup>bis</sup> innerhalb von sechs Monaten nach Inkrafttreten dieser Verordnung umsetzen.
 
 ###### Art. 79 Inkrafttreten
 
@@ -1068,7 +1041,7 @@ Anhang
 [^4]: Seit dem 1. Juli 2016: KmGK.
 [^5]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
 [^6]: SR 954.1
-[^7]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^7]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
 [^8]: Aufgehoben durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, mit Wirkung seit 1. Jan. 2021 (AS 2020 5327).
 [^9]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
 [^10]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
@@ -1090,60 +1063,72 @@ Anhang
 [^26]: Ausdruck gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^27]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
 [^28]: SR 952.0
-[^29]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^29]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
 [^30]: SR 311.0
-[^31]: SR 956.1
-[^32]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^33]: Eingefügt durch Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^34]: SR 311.0
-[^35]: SR 311.0
-[^36]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^31]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^32]: Eingefügt durch Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^33]: SR 956.1
+[^34]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^35]: Eingefügt durch Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^36]: Eingefügt durch Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
 [^37]: SR 311.0
-[^38]: SR 311.0
-[^39]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^40]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^41]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^42]: Die Vereinbarung kann bei der Schweizerischen Bankiervereinigung kostenlos abgerufen werden unter www.swissbanking.org.
-[^43]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^44]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^45]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^46]: Ausdruck gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^47]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^48]: Seit dem 1. Juli 2016: KmGK.
-[^49]: Die Vereinbarung kann bei der Schweizerischen Bankiervereinigung kostenlos abgerufen werden unter www.swissbanking.org.
+[^38]: Eingefügt durch Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^39]: Aufgehoben durch Ziff. I der V der FINMA vom 27. Okt. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 703).
+[^40]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^41]: Die Vereinbarung kann bei der Schweizerischen Bankiervereinigung kostenlos abgerufen werden unter www.swissbanking.org.
+[^42]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^43]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^44]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^45]: Ausdruck gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^46]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^47]: Seit dem 1. Juli 2016: KmGK.
+[^48]: Die Vereinbarung kann bei der Schweizerischen Bankiervereinigung kostenlos abgerufen werden unter www.swissbanking.org.
+[^49]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
 [^50]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^51]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^52]: Die Vereinbarung kann bei der Schweizerischen Bankiervereinigung kostenlos abgerufen werden unter www.swissbanking.org.
-[^53]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^51]: Die Vereinbarung kann bei der Schweizerischen Bankiervereinigung kostenlos abgerufen werden unter www.swissbanking.org.
+[^52]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^53]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
 [^54]: Das Reglement kann bei der Selbstregulierungsorganisation des Schweizerischen Versicherungsverbandes kostenlos abgerufen werden unter www.sro-svv.ch.
-[^55]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^56]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^57]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^58]: Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018 (AS 2018 5333). Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^59]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^60]: Ausdruck gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^55]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^56]: SR 952.0
+[^57]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^58]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^59]: Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018 (AS 2018 5333). Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^60]: SR 952.0
 [^61]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^62]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^63]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
-[^64]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^65]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^66]: Aufgehoben durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, mit Wirkung seit 1. Jan. 2021 (AS 2020 5327).
-[^67]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^68]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^69]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^70]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
-[^71]: Eingefügt durch Ziff. I der V der FINMA vom 10. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6355).
-[^72]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^73]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^74]: SR 952.0
-[^75]: Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5333).
-[^76]: SR 311.0
-[^77]: SR 221.431
+[^62]: Ausdruck gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^63]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^64]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^65]: [AS 2004 5085; 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
+[^66]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^67]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^68]: Eingefügt durch Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^69]: Aufgehoben durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, mit Wirkung seit 1. Jan. 2021 (AS 2020 5327).
+[^70]: SR 955.01
+[^71]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^72]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^73]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^74]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^75]: Fassung gemäss Ziff. I der V der FINMA vom 20. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2691).
+[^76]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^77]: Eingefügt durch Ziff. I der V der FINMA vom 10. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6355).
 [^78]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^79]: Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5333).
-[^80]: SR 952.0
-[^81]: SR 952.02
-[^82]: Aufgehoben durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, mit Wirkung seit 1. Jan. 2021 (AS 2020 5327).
-[^83]: [AS 2010 6295]
-[^84]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^85]: SR 954.1
+[^79]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^80]: SR 955.01
+[^81]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^82]: SR 955.01
+[^83]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^84]: SR 952.0
+[^85]: Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018 (AS 2018 5333). Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^86]: SR 311.0
+[^87]: SR 221.431
+[^88]: Fassung gemäss Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^89]: Eingefügt durch Ziff. I der V der FINMA vom 5. Dez. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5333).
+[^90]: SR 952.0
+[^91]: SR 952.02
+[^92]: Fassung gemäss Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
+[^93]: Aufgehoben durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, mit Wirkung seit 1. Jan. 2021 (AS 2020 5327).
+[^94]: [AS 2010 6295]
+[^95]: Eingefügt durch Anhang Ziff. 4 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^96]: SR 954.1
+[^97]: Eingefügt durch Ziff. I der V der FINMA vom 27. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 703).
