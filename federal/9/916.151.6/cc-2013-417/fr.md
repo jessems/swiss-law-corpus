@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Ordonnance de l'OFAG du 12 juin 2013 sur les catalogues et les listes de variétés végétales utilisées à des fins agricoles (Ordonnance sur les variétés)"
 lang: "fr"
-version: "2022-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20220115/fr/xml/fedlex-data-admin-ch-eli-cc-2013-417-20220115-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-417-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG <br>sur les catalogues et les listes de variétés végé
 
 (Ordonnance sur les variétés)
 
-du 12 juin 2013 (Etat le 15 janvier 2022)
+du 12 juin 2013 (État le 1<sup>er</sup> janvier 2023)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -81,7 +81,6 @@ Annexe 1
 | Arpille | 2021 | Forme de printemps | 41 |
 | Ataro | 2004 | Forme d’automne | 56 |
 | Axen | 2020 | Forme d’automne | 41 |
-| Bardan | 2014 | Forme d’automne | 41 |
 | Baretta | 2016 | Forme d’automne | 41 |
 | Bimis | 2021 | Forme d’automne | 41 |
 | Bishorn | 2021 | Forme d’automne | 41 |
@@ -89,9 +88,9 @@ Annexe 1
 | Bonavau | 2020 | Forme d’automne | 41 |
 | Cadlimo | 2018 | Forme d’automne | 41 |
 | Cambrena | 2009 | Forme d’automne | 41 |
+| Caminada | 2022 | Forme d’automne | 41 |
 | Campello | 2016 | Forme d’automne | 41 |
 | Campanile | 2019 | Forme d’automne | 41 |
-| Caral | 2014 | Forme de printemps | 41 |
 | Carasso | 2005 | Forme de printemps | 41 |
 | Caroti | 2010 | Forme d’automne | 266 |
 | Cassagno | 2019 | Forme de printemps | 41 |
@@ -101,15 +100,15 @@ Annexe 1
 | CH Combin | 2007 | Forme d’automne | 41 |
 | CH Nara | 2007 | Forme d’automne | 41 |
 | CH Rubli | 2007 | Forme de printemps | 41 |
-| Chaumont | 2012 | Forme d’automne | 41 |
 | Chilly | 2018 | Forme d’automne | 131 |
-| Ciavena | 2013 | Forme de printemps | 41 |
+| Cian | 2022 | Forme d’automne | 56 |
 | Colinta | 2021 | Forme d’automne | 41 |
-| Colmetta | 2015 | Forme d’automne | 41 |
 | Diavel | 2018 | Forme de printemps et d’automne | 41 |
 | Digana | 2011 | Forme de printemps | 41 |
 | Dilago | 2017 | Forme d’automne | 41 |
+| Diribia | 2022 | Forme d’automne | 41 |
 | Falotta | 2020 | Forme d’automne | 41 |
+| Federis | 2022 | Forme d’automne | 41 |
 | Fiorina | 2001 | Forme de printemps | 41 |
 | Forel | 2007 | Forme d’automne | 41 |
 | Forteresse | 2020 | Forme d’automne | 41 |
@@ -118,9 +117,8 @@ Annexe 1
 | Gibloux | 2021 | Forme de printemps | 41 |
 | Glaruna | 2017 | Forme de printemps | 41 |
 | Hanswin | 2013 | Forme d’automne | 41 |
-| Harry | 2014 | Forme d’automne | 61 |
+| Haruki | 2022 | Forme de printemps | 56 |
 | Lagalp | 2016 | Forme d’automne | 41 |
-| Lambro | 2013 | Forme de printemps | 41 |
 | Lamotta | 2016 | Forme de printemps | 41 |
 | Levis | 1997 | Forme d’automne | 41 |
 | Linard | 2017 | Forme d’automne | 41 |
@@ -128,16 +126,14 @@ Annexe 1
 | Lorenzo | 2011 | Forme d’automne | 41 |
 | Luteus | 2010 | Forme d’automne | 266 |
 | Mayen | 2007 | Forme d’automne | 41 |
-| Moiry | 2013 | Forme d’automne | 41 |
 | Molinera | 2010 | Forme d’automne | 41 |
 | Montalbano | 2016 | Forme d’automne | 41 |
 | Montalto | 2014 | Forme d’automne | 41 |
 | Montdor | 2015 | Forme d’automne | 41 |
 | Mossette | 2020 | Forme d’automne | 41 |
-| Muveran | 2004 | Forme d’automne | 41 |
-| Nendaz | 2014 | Forme d’automne | 41 |
 | Nufenen | 2018 | Forme de printemps | 41 |
 | Paradisin | 2016 | Forme d’automne | 41 |
+| Pilatus | 2022 | Forme d’automne | 41 |
 | Piznair | 2018 | Forme d’automne | 41 |
 | Pizza | 2013 | Forme d’automne | 56 |
 | Poesie | 2015 | Forme d’automne | 56 |
@@ -161,6 +157,7 @@ Annexe 1
 | Spigolo | 2017 | Forme d’automne | 41 |
 | Spluga | 2017 | Forme d’automne | 41 |
 | Stanga | 2011 | Forme de printemps | 41 |
+| SU Hymonta | 2022 | Forme d’automne, hybride | 987 |
 | Suretta | 2009 | Forme d’automne | 41 |
 | Tamborello | 2020 | Forme d’automne | 41 |
 | Tenca | 2017 | Forme de printemps | 41 |
@@ -173,7 +170,6 @@ Annexe 1
 | Varappe | 2018 | Forme d’automne | 41 |
 | Wital | 2018 | Forme d’automne | 56 |
 | Wiwa | 2005 | Forme d’automne | 56 |
-| Zinal | 2003 | Forme d’automne | 41 |
 | 5. Épeautre/*Triticum aestivum*L. subsp.*spelta*(L.) Thell. |  |  |  |
 | Alkor | 2002 |  | 56 |
 | Copper | 2018 |  | 56 |
@@ -193,7 +189,6 @@ Annexe 1
 | Zürcher Oberländer Rotkorn | 2012 |  | 56 |
 | 6. Triticale/*X Triticosecale*Wittm. |  |  |  |
 | Balino | 2018 | Forme d’automne | 41 |
-| Bedretto | 2003 | Forme d’automne | 41 |
 | Larossa | 2014 | Forme d’automne | 41 |
 | Lerma | 2021 | Forme d’automne | 41 |
 | Prader | 1997 | Forme d’automne | 41 |
@@ -206,8 +201,6 @@ Annexe 1
 |---|---|---|---|---|---|
 | 7. Maïs/*Zea mays* L. |  |  |  |  |  |
 | Delcampo | 2011 | M.G. | N | mi-tardive | 41 |
-| Farmgold | 2012 | M.G. | N | précoce | 255 |
-| Fox | 2013 | M.E. | N | précoce | 41 |
 | Gottardo KWS | 2014 | M.G./M.E. | N | précoce | 78 |
 | Poya | 2010 | M.E. | N | précoce | 41 |
 | Pralinia | 2008 | M.E. | N | précoce | 41 |
@@ -311,7 +304,6 @@ Annexe 3
 | Calibra | 2001 | tardive | 192 |
 | Koala | 2018 | tardive, diploïde | 162 |
 | Lacerta | 1996 | précoce | 162 |
-| Premium | 2001 | tardive | 21 |
 | Salamandra | 2001 | précoce | 162 |
 | Salmo | 2013 | précoce | 162 |
 | Soraya | 2012 | tardive | 162 |
@@ -323,6 +315,7 @@ Annexe 3
 | Bobak | 2016 |  | 162 |
 | Daboya | 2010 |  | 162 |
 | Dorcas | 1995 |  | 162 |
+| Galaxias | 2022 |  | 162 |
 | Ibex | 2000 |  | 162 |
 | Leonis | 2005 |  | 162 |
 | Marmota | 2001 |  | 162 |
@@ -331,6 +324,7 @@ Annexe 3
 | Palmata | 2011 |  | 162 |
 | Pereneia | 2017 |  | 162 |
 | Rusa | 2000 |  | 162 |
+| Salaria | 2022 |  | 162 |
 | Sorex | 2011 |  | 162 |
 | Fléole des prés/*Phleum pratense* L. |  |  |  |
 | Anjo | 2005 |  | 263 |
@@ -407,7 +401,6 @@ Annexe 4
 | Bagera | 2007 | 41 |
 | Cataline | 2007 | 41 |
 | Coraline | 2014 | 41 |
-| Falbala | 2013 | 41 |
 | Galice | 2015 | 41 |
 | Gallec | 2000 | 41 |
 | Kalinka | 2017 | 41 |
@@ -418,7 +411,7 @@ Annexe 4
 | Paprika | 2020 | 41 |
 | Pollux | 2012 | 41 |
 | Protéix | 2009 | 41 |
-| Protibus | 2013 | 41 |
+| Tamarix | 2022 | 41 |
 | Tequila | 2014 | 41 |
 | Tourmaline | 2013 | 41 |
 | Toutatis | 2015 | 41 |
@@ -439,13 +432,18 @@ Annexe 5
 |---|---|---|
 | Agueda KWS | 2020 | 78 |
 | BTS 2725 | 2020 | 992 |
+| BTS Smart 4825 | 2022 | 992 |
 | Caroll | 2020 | 990 |
 | Chevrolet | 2021 | 990 |
 | Dunant | 2021 | 990 |
 | Escadia KWS | 2021 | 78 |
+| Interessa KWS | 2022 | 78 |
 | Novalina KWS | 2020 | 78 |
+| Smart Arosa KWS | 2022 | 78 |
 | Smart Belamia KWS | 2020 | 78 |
+| Smart Dilarta KWS | 2022 | 78 |
 | Smart Manja KWS | 2020 | 78 |
+| Smart Sunnita KWS | 2022 | 78 |
 | Tesla | 2020 | 990 |
 
 Annexe 6
@@ -789,6 +787,7 @@ Annexe 8
 |---|---|---|
 | Amigne B |  |  |
 |  | RAC 32 |  |
+|  | RAC 91 |  |
 | Arvine B |  | Petite Arvine |
 |  | RAC 22 |  |
 |  | RAC 42 |  |
@@ -889,6 +888,8 @@ Annexe 8
 | Pinot blanc B |  | Weissburgunder/Weisser Burgunder/ Pinot bianco |
 |  | FR 70 |  |
 |  | RAC 28 |  |
+|  | RAC 87 |  |
+|  | RAC 88 |  |
 | Pinot gris G |  | Grauburgunder/Pinot grigio/Malvoisie/Ruländer |
 |  | RAC 18 |  |
 |  | RAC 56 |  |
@@ -920,6 +921,8 @@ Annexe 8
 |  | RAC 85 |  |
 | Savagnin blanc B |  | Heida/Païen/Weisser Traminer |
 |  | RAC 34 |  |
+|  | RAC 89 |  |
+|  | RAC 90 |  |
 | Solaris B |  |  |
 |  | FR 240-75 |  |
 | Sylvaner B |  | Gros Rhin/Grüner Sylvaner/ Johannisberg/Rhin/Silvaner |
@@ -1052,21 +1055,18 @@ Annexe 9
 
 | Dénomination de la variété | Commercialisable jusqu’au |
 |---|---|
+| Blé tendre (blé)/*Triticum aestivum* L. |  |
+| Chaumont | 31 décembre 2024 |
 | Luzerne/*Medicago sativa* L. |  |
 | Filla | 30 juin 2023 |
 | Fraver | 30 juin 2023 |
+| Maïs/*Zea mays* L. |  |
+| Farmgold | 31 décembre 2024 |
 | Ray-grass anglais/*Lolium perenne* L. |  |
 | Lipresso | 30 juin 2023 |
-| Ray-grass d’Italie/Ray-Grass Westerwold/*Lolium multiflorum*Lam*.* |  |
-| Gemini | 30 juin 2022 |
-| Lipurus | 30 juin 2022 |
-| Ray-grass hybride/*Lolium x hybridum* Hausskn. |  |
-| Delicial | 30 juin 2022 |
+| Premium | 31 décembre 2024 |
 | Trèfle d’Alexandrie/*Trifolium alexandrinum* L. |  |
 | Tabor | 30 juin 2023 |
-| Trèfle blanc/*Trifolium repens*L*.* |  |
-| Hebe | 30 juin 2022 |
-| Vysocan | 30 juin 2022 |
 
 Annexe 10
 
@@ -1079,7 +1079,6 @@ Annexe 10
 | 21 | DLF B.V., Kapelle, NL |
 | 41 | Delley Samen und Pflanzen AG, Delley, CH |
 | 56 | Getreidezüchtung Peter Kunz, Feldbach, CH |
-| 61 | Saatzucht Schmidt, Landau, DE |
 | 78 | KWS SAAT SE & Co. KGaA, Einbeck, DE |
 | 93 | Nordsaat Saatzuchtgesellschaft mbH, Böhnshausen, DE |
 | 116 | RAGT 2n, Rodez Cedex 09, FR |
@@ -1095,6 +1094,7 @@ Annexe 10
 | 262 | Barenbrug Research, Wolfheze, NL |
 | 263 | Institute for Agricultural and Fisheries Research (ILVO), Melle, BE |
 | 266 | Saaten-Zentrum Schöndorf, Weimar/Thür., DE |
+| 987 | ASUR Plant Breeding s.a.s., Estrées-Saint-Denis, FR |
 | 990 | Strube D&S GmbH, Söllingen, DE |
 | 992 | Betaseed GmbH, Frankfurt/Main, DE |
 
