@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "373"
 title: "Verordnung über den Gebührenbezug im Zivilschutz"
 lang: "de"
-version: "2017-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/373/versions/3071/show_as_json"
+version: "2023-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/373/versions/3988/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10202"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Gebührenbezug im Zivilschutz
 
-vom 24.06.1988 (Stand 01.07.2017)
+vom 24.06.1988 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -64,7 +64,7 @@ beschliesst:
 
 ###### § 7 \* Nachkontrolle bei periodischer Schutzraumkontrolle
 
-<sup>1</sup> Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle durch die Organe des Zivilschutzes der Gemeinden nötig wird, beträgt die Gebühr mindestens 200 Franken. \*
+<sup>1</sup> Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle nötig wird, beträgt die Gebühr mindestens 200 Franken. \*
 
 # 3 … \*
 
@@ -105,6 +105,7 @@ G 1988 113
 | § 6 Abs. 2 | 30.05.2017 | 01.07.2017 | geändert | G 2017-060 |
 | § 7 | 16.12.2003 | 01.01.2004 | geändert | G 2003 411 |
 | § 7 Abs. 1 | 30.05.2017 | 01.07.2017 | geändert | G 2017-060 |
+| § 7 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | G 2022-064 |
 | Titel 3 | 16.06.1995 | 01.07.1995 | aufgehoben | G 1995 250 |
 | § 8 | 16.06.1995 | 01.07.1995 | aufgehoben | G 1995 250 |
 | § 9 | 16.06.1995 | 01.07.1995 | aufgehoben | G 1995 250 |
@@ -133,6 +134,7 @@ G 1988 113
 | 30.05.2017 | 01.07.2017 | § 6 Abs. 1, f. | aufgehoben | G 2017-060 |
 | 30.05.2017 | 01.07.2017 | § 6 Abs. 2 | geändert | G 2017-060 |
 | 30.05.2017 | 01.07.2017 | § 7 Abs. 1 | geändert | G 2017-060 |
+| 08.11.2022 | 01.01.2023 | § 7 Abs. 1 | geändert | G 2022-064 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 40
