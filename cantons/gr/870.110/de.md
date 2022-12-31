@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211715/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zum Bundesgesetz
 über den Strassenverkehr (RVzEGzSVG)
-Vom 8. Dezember 2008 (Stand 1. Januar 2022)
+Vom 8. Dezember 2008 (Stand 1. Januar 2023)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 8. Dezember 2008
@@ -69,7 +69,7 @@ Kantonspolizei
 1
 Die Kantonspolizei ist kantonale Behörde für die:
 a)
-Regelung des Verkehrs im Sinne von Artikel 6 Absatz 1 EGzSVG2) sowie Signalisation der Kantonsstrassen im Sinne von Artikel 7 Absatz 3 EGzSVG,
+Regelung des Verkehrs im Sinne von Artikel 6 Absatz 1 EGzSVG4) sowie Signalisation der Kantonsstrassen im Sinne von Artikel 7 Absatz 3 EGzSVG,
 soweit nicht eine andere Behörde zuständig ist;
 b)
 Zustimmung zu weiteren Signalen und Markierungen im Sinne von Artikel 7 Absatz 1 EGzSVG;
@@ -78,23 +78,23 @@ Genehmigung von Signalen und Markierungen an kommunalen Strassen im
 Sinne von Artikel 7 Absatz 2 EGzSVG;
 d) * Bewilligung von Werkverkehrsdiensten und privaten Diensten im Sinne von
 Artikel 9 EGzSVG;
-e) * Anordnung von sämtlichen Geschwindigkeitsbeschränkungen gemäss Artikel 32 Strassenverkehrsgesetz3) auf allen Strassen des Kantonsgebiets, welche
+e) * Anordnung von sämtlichen Geschwindigkeitsbeschränkungen gemäss Artikel 32 Strassenverkehrsgesetz5) auf allen Strassen des Kantonsgebiets, welche
 nicht in die Zuständigkeit der Regierung fallen.
 2
 Sie ist im Weiteren zuständig für die:
 a)
 Bewilligung von radsportlichen Veranstaltungen regionaler Bedeutung;
 b)
-Aufsicht über die Strassensignalisation im Sinne von Artikel 105 der Signalisationsverordnung4) sowie der Markierungen;
+Aufsicht über die Strassensignalisation im Sinne von Artikel 105 der Signalisationsverordnung6) sowie der Markierungen;
 c)
 Anordnung von besonderen Markierungen mit Vorschriftscharakter, namentlich Sicherheitslinien, Fussgängerstreifen, Parkfelder, Barrieren und
 Abschrankungen auf allen Inner- und Ausserortsstrecken im Sinne von Artikel 101 Absatz 2 SSV;
 d)
 Zustimmung zu Lichtsignalanlagen inner- oder ausserorts.
 
-2)
-3)
 4)
+5)
+6)
 
 2
 
@@ -120,7 +120,7 @@ Art. 6
 3. Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer
 1
 Die Kantonspolizei vollzieht die Verordnungen über die Arbeits- und Ruhezeit der
-berufsmässigen Motorfahrzeugführer und Motorfahrzeugführerinnen (Chauffeurverordnung, ARV 12)) und der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 23)).
+berufsmässigen Motorfahrzeugführer und Motorfahrzeugführerinnen (Chauffeurverordnung, ARV 17)) und der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 28)).
 2
 Das Strassenverkehrsamt gibt die Arbeitsbücher und die weiteren Formulare ab
 und stellt der Kantonspolizei die notwendigen Daten zur Verfügung.
@@ -128,21 +128,26 @@ Art. 7
 4. Beförderung gefährlicher Güter auf der Strasse
 1
 Die Kantonspolizei vollzieht die Verordnung über die Beförderung gefährlicher
-Güter auf der Strasse (SDR)4).
+Güter auf der Strasse (SDR)9).
 Art. 8
 5. Massnahmen
 1
 Die Kantonspolizei und die dazu ermächtigten Polizeiorgane sind zuständig für die
 sofortige Abnahme der Fahrzeug- und Führerausweise im Sinne der Bundesgesetzgebung.
+Art. 8a *
+Tiefbauamt
+1
+Das Tiefbauamt kann Auskünfte gegenüber Personen erteilen, die eine Sonderbewilligung für Ausnahmefahrzeuge oder für Fahrzeuge, die von den gesetzlichen oder
+signalisierten Vorgaben zu Masse, Gewicht, Abmessung oder Kreisbedingungen abweichen, erhalten möchten, wenn hierfür voraussichtlich eine statische Nachprüfung
+von Kunstbauten erforderlich ist.
 Art. 9
 Departement für Finanzen und Gemeinden
 1
-Das Departement für Finanzen und Gemeinden schliesst eine Kollektivhaftpflichtversicherung für die mit Tagesausweisen versehenen Fahrzeuge sowie für Fahrräder
-und Motorfahrräder ab.
-
-2)
-3)
-4)
+Das Departement für Finanzen und Gemeinden schliesst eine Kollektivhaftpflichtversicherung für die mit Tagesausweisen versehenen Fahrzeuge und Motorfahrräder
+ab. *
+7)
+8)
+9)
 
 SR 822.221
 SR 822.222
@@ -212,11 +217,10 @@ Art. 15
 Ermässigung von Amtes wegen
 1
 Die Verkehrssteuer wird ermässigt:
-a) * um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 105 g/km (nach NEFZ1)) beziehungsweise 125 g/km (nach WLTP2));
-b) * um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 90 g/km (nach NEFZ) beziehungsweise 110 g/km (nach WLTP);
-c)
-um 80 Prozent für schwere Motorfahrzeuge der jeweils strengsten auf dem
-Schweizer Markt erhältlichen EURO-Klasse.
+a) * um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 95 g/km (nach NEFZ10)) beziehungsweise 110 g/km (nach WLTP11));
+b) * um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 80 g/km (nach NEFZ) beziehungsweise 100 g/km (nach WLTP);
+c) * um 80 Prozent für schwere Motorfahrzeuge des jeweils aktuellsten auf dem
+Schweizer Markt erhältlichen Emissionscodes der strengsten EURO-Klasse.
 2
 Leichte Motorfahrzeuge gemäss Absatz 1 mit Dieselmotoren dürfen überdies einen
 Feinstaubausstoss von 0.01 g/km nicht überschreiten.
@@ -241,8 +245,8 @@ b) * um 50 Prozent für Fahrzeuge, die gemäss Fahrzeugausweis im öffentlichen
 Linienverkehr eingesetzt werden.
 2
 Erlass und Ermässigung gelten ab Gesuchseingang. Bereits bezahlte Verkehrssteuern werden nur für das laufende Jahr und in sinngemässer Anwendung von Artikel 13 Absatz 3 erstattet.
-1)
-2)
+10)
+11)
 
 Neuer Europäischer Fahrzyklus
 Worldwide harmonized Light vehicles Test Procedure
@@ -256,18 +260,54 @@ Kontrollschilderübertragung
 1
 Kontrollschilder sind auf Dritte übertragbar.
 
-5. Fahrräder und Motorfahrräder
+5. Kontrollschilder für Motorfahrräder *
 Art. 18
-Ausgabestellen für Vignetten und Kontrollschilder
+Ausgabestelle für Kontrollschilder *
 1
-Ausgabestelle für Fahrradvignetten zur kantonalen Kollektiv-Haftpflichtversicherung ist das Strassenverkehrsamt. Es kann diese Aufgabe an Dritte übertragen.
+…*
 2
-Ausgabestellen für Motorfahrrad-Kontrollschilder sind die Gemeinden. Das
-Strassenverkehrsamt stellt ihnen die Kontrollschilder zur Verfügung.
+Ausgabestelle für Motorfahrrad-Kontrollschilder ist das Strassenverkehrsamt. *
 3
-Die Gemeinden haben über die eingezogenen Gebühren und Prämien jeweils bis
-15. November abzurechnen. Sie führen über die abgegebenen Kontrollschilder und
-Mutationen Verzeichnisse und halten diese dem Strassenverkehrsamt zur Verfügung.
+…*
+
+5a. Vertraglicher Erwerb von Kontrollschildern *
+Art. 18a *
+Allgemeine Bestimmungen
+1
+Fahrzeughalterinnen und Fahrzeughalter können durch öffentlich-rechtlichen Vertrag das Bezugs- und Nutzungsrecht an bestimmten Kontrollschildern zum vereinbarten Preis erwerben.
+2
+Das Strassenverkehrsamt bezeichnet die Kontrollschilder, die durch öffentlichrechtlichen Vertrag erworben werden können.
+3
+Es regelt die Rechte und Pflichten der Vertragsparteien in allgemeinen Geschäftsbedingungen.
+Art. 18b *
+Öffentliche Versteigerung
+1
+Das Strassenverkehrsamt kann Kontrollschilder über eine allgemein zugängliche
+Online-Plattform zum Erwerb anbieten.
+2
+An dieser öffentlichen Versteigerung kann teilnehmen, wer die strassenverkehrsrechtlichen Voraussetzungen für eine ordentliche Inverkehrsetzung eines
+Motorfahrzeugs im Kanton Graubünden erfüllt.
+3
+Den Zuschlag erhält, wer innert der Versteigerungsdauer das höchste Angebot abgibt.
+Art. 18c *
+Direkterwerb
+1
+In Verkehr gebrachte Kontrollschilder, die zurückgegeben wurden und nicht für die
+öffentliche Versteigerung bestimmt sind, kann das Strassenverkehrsamt öffentlich zu
+einem festen Preis zum Erwerb anbieten.
+
+6
+
+870.110
+Art. 18d *
+Wunschkontrollschilder
+1
+Eine Fahrzeughalterin oder ein Fahrzeughalter kann beim Strassenverkehrsamt den
+Antrag stellen, das Bezugs- und Nutzungsrecht an einem noch nie in Verkehr gesetzten Kontrollschild zu erwerben.
+2
+Das Strassenverkehrsamt nimmt diesen Antrag an, wenn das gewünschte Kontrollschild nicht für die öffentliche Versteigerung bestimmt ist und die antragsstellende
+Fahrzeughalterin oder der antragsstellende Fahrzeughalter bereit ist, den vom
+Strassenverkehrsamt geforderten Preis zu bezahlen.
 
 6. Verfahrens- und Organisationsbestimmungen
 Art. 19
@@ -278,10 +318,10 @@ kantonalen Vorschriften über den Strassenverkehr ist Sache der Kantonspolizei u
 der dazu ermächtigten Gemeinden.
 2
 Sie melden diese unter Vorbehalt der Sonderbestimmungen in Artikel 19
-EGzSVG1) der Staatsanwaltschaft.
+EGzSVG12) der Staatsanwaltschaft.
 3
 Anzeigen wegen Übertretungen der örtlichen Verkehrsregelung sind der Gemeinde
-einzureichen, soweit diese gemäss kantonaler Einführungsgesetzgebung zur Schweizerischen Strafprozessordnung2) für die Verfolgung und Beurteilung zuständig ist. *
+einzureichen, soweit diese gemäss kantonaler Einführungsgesetzgebung zur Schweizerischen Strafprozessordnung13) für die Verfolgung und Beurteilung zuständig ist. *
 Art. 20 *
 Ordnungsbussenverfahren nach Bundesrecht *
 1
@@ -292,18 +332,7 @@ den bundesrechtlichen Vorgaben ab.
 3
 Mit der Ermächtigung legt das Department insbesondere die Regelung hinsichtlich
 Inkasso und administrativem Ablauf fest.
-
-1)
-2)
-
-6
-
-BR 870.100
-BR 350.100
-
-870.110
 4
-
 Sind die Voraussetzungen für eine Ordnungsbusse nicht erfüllt, hat die Gemeinde
 die Widerhandlung der Staatsanwaltschaft über die Kantonspolizei anzuzeigen. Die
 Erhebung von Sicherheitsleistungen richtet sich nach dem Bundesrecht.
@@ -312,11 +341,14 @@ Erhebung von Sicherheitsleistungen richtet sich nach dem Bundesrecht.
 Art. 21
 Inkraftsetzung
 1
-Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die regierungsrätliche Vollziehungsverordnung vom 24. Oktober 19773).
+Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die regierungsrätliche Vollziehungsverordnung vom 24. Oktober 197714).
+12)
 
-3)
-
+BR 870.100
+BR 350.100
+14)
 AGS 1977, 209 und Änderungen gemäss Register Amtliche Gesetzessammlung
+13)
 
 7
 
@@ -346,6 +378,21 @@ Beschluss
 21.12.2021
 21.12.2021
 21.12.2021
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+17.10.2022
+17.10.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
 
 8
 
@@ -372,6 +419,21 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Erlass
@@ -396,6 +458,21 @@ Art. 2 Abs. 1, a)
 Art. 2 Abs. 1, b)
 Art. 4 Abs. 1, d)
 Art. 4 Abs. 1, e)
+Art. 15 Abs. 1, c)
+Titel 5.
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, b)
+Art. 8a
+Art. 9 Abs. 1
+Titel 5a.
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
 
 Änderung
 Erstfassung
@@ -420,6 +497,21 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2010, 4817
@@ -439,6 +531,21 @@ AGS Fundstelle
 2021-047
 2021-047
 2021-047
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-035
+2022-035
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
 
 870.110
 
@@ -454,14 +561,29 @@ Art. 2 Abs. 1, b)
 Art. 3 Abs. 1, d)
 Art. 4 Abs. 1, d)
 Art. 4 Abs. 1, e)
+Art. 8a
+Art. 9 Abs. 1
 Art. 14 Abs. 1
 Art. 15 Abs. 1, a)
 Art. 15 Abs. 1, a)
 Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, a)
 Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, b)
+Art. 15 Abs. 1, b)
+Art. 15 Abs. 1, c)
 Art. 16 Abs. 1, b)
+Titel 5.
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Titel 5a.
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
 Art. 19 Abs. 3
 Art. 20
 Art. 20
@@ -478,14 +600,29 @@ Beschluss
 21.12.2010
 21.12.2021
 21.12.2021
+22.11.2022
+22.11.2022
 09.09.2014
 09.09.2014
 27.09.2016
 10.11.2020
+17.10.2022
 09.09.2014
 27.09.2016
 10.11.2020
+17.10.2022
+01.03.2022
 09.09.2014
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
 21.12.2010
 21.12.2010
 10.12.2019
@@ -502,14 +639,29 @@ Inkrafttreten
 01.01.2011
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
 01.01.2015
 01.01.2015
 01.01.2017
 01.01.2021
+01.01.2023
 01.01.2015
 01.01.2017
 01.01.2021
+01.01.2023
+01.01.2023
 01.10.2014
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2011
 01.01.2011
 01.01.2020
@@ -526,6 +678,7 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -534,6 +687,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 totalrevidiert
 Titel geändert
@@ -549,10 +716,25 @@ AGS Fundstelle
 2010, 4817
 2021-047
 2021-047
+2022-036
+2022-036
 2016-022
 2020-051
+2022-035
 2016-022
 2020-051
+2022-035
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
 2010, 4817
 2010, 4817
 2019-030

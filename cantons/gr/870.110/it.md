@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211715/it"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/245071/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione della legge federale
 sulla circolazione stradale (OLALCStr)
-del 8 dicembre 2008 (stato 1 gennaio 2022)
+del 8 dicembre 2008 (stato 1 gennaio 2023)
 
 emanata dal Governo l'8 dicembre 2008
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -27,14 +27,14 @@ veicoli a motore ammissibili sulle stesse dal punto di vista della circolazione 
 circolare solo temporaneamente su certi tratti stradali.
 2
 In relazione a progetti cantonali che esso stesso approva, in particolare in caso di
-progetti cantonali di risanamento fonico, dispone limitazioni di velocità conformemente all'articolo 32 della legge federale sulla circolazione stradale 2) su tutte le strade del territorio cantonale. *
+progetti cantonali di risanamento fonico, dispone limitazioni di velocità conformemente all'articolo 32 della legge federale sulla circolazione stradale2) su tutte le strade del territorio cantonale. *
 Art. 2
 Dipartimento
 1
 Il Dipartimento di giustizia, sicurezza e sanità è l'autorità competente per: *
 a) * l'autorizzazione di tutte le manifestazioni sportive con veicoli a motore e di
 quelle ciclistiche di importanza sovraregionale ai sensi dell'articolo 52 della
-legge federale sulla circolazione stradale 3).
+legge federale sulla circolazione stradale3).
 b) * …
 
 1)
@@ -71,7 +71,7 @@ Polizia cantonale
 1
 La Polizia cantonale è l'autorità cantonale per:
 a)
-la regolazione del traffico ai sensi dell'articolo 6 capoverso 1 LALCStr2), nonché per la segnaletica delle strade cantonali ai sensi dell'articolo 7 capoverso 3
+la regolazione del traffico ai sensi dell'articolo 6 capoverso 1 LALCStr4), nonché per la segnaletica delle strade cantonali ai sensi dell'articolo 7 capoverso 3
 LALCStr, se non è responsabile un'altra autorità;
 b)
 l'approvazione di altri segnali e demarcazioni ai sensi dell'articolo 7 capoverso 1 LALCStr;
@@ -80,7 +80,7 @@ l'autorizzazione di segnali e demarcazioni lungo strade comunali ai sensi
 dell'articolo 7 capoverso 2 LALCStr;
 d) * l'autorizzazione di personale di cantiere e di servizi privati ai sensi dell'articolo 9 LALCStr;
 e) * la disposizione di tutte le limitazioni di velocità conformemente all'articolo 32
-della legge federale sulla circolazione stradale 3) su tutte le strade del territorio
+della legge federale sulla circolazione stradale 5) su tutte le strade del territorio
 cantonale che non rientrano nel settore di competenza del Governo.
 2
 È inoltre responsabile per:
@@ -88,7 +88,7 @@ a)
 l'autorizzazione di manifestazioni ciclistiche di importanza regionale;
 b)
 la sorveglianza in materia di segnaletica stradale ai sensi dell'articolo 105
-dell'ordinanza sulla segnaletica stradale4), nonché in materia di demarcazioni;
+dell'ordinanza sulla segnaletica stradale6), nonché in materia di demarcazioni;
 c)
 la disposizione di demarcazioni speciali con carattere di prescrizione, segnatamente linee di sicurezza, strisce pedonali, parcheggi, barriere e sbarramenti su
 tutti i tratti all'interno e fuori delle località ai sensi dell'articolo 101 capoverso
@@ -96,9 +96,9 @@ tutti i tratti all'interno e fuori delle località ai sensi dell'articolo 101 ca
 d)
 l'approvazione di semafori all'interno e fuori delle località.
 
-2)
-3)
 4)
+5)
+6)
 
 2
 
@@ -126,9 +126,9 @@ Art. 6
 
 3. Durata del lavoro e del riposo dei conducenti professionali di veicoli a motore
 1
-La Polizia cantonale attua le ordinanze sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore (Ordinanza per gli autisti; OLR1 2) e dei
+La Polizia cantonale attua le ordinanze sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore (Ordinanza per gli autisti; OLR1 7) e dei
 conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili
-pesanti (ORL23)).
+pesanti (ORL28)).
 2
 L'Ufficio della circolazione consegna i libretti di lavoro e gli altri moduli e mette a
 disposizione della Polizia cantonale i dati necessari.
@@ -136,21 +136,22 @@ Art. 7
 4. Trasporto di merci pericolose su strada
 1
 La Polizia cantonale attua l'ordinanza concernente il trasporto di merci pericolose
-su strada (SDR)4).
+su strada (SDR)9).
 Art. 8
 5. Provvedimenti
 1
 La Polizia cantonale e gli organi di polizia autorizzati sono competenti per il ritiro
 immediato di licenze di circolazione e di condurre ai sensi della legislazione federale.
-Art. 9
-Dipartimento delle finanze e dei comuni
+Art. 8a *
+Ufficio tecnico
 1
-Il Dipartimento delle finanze e dei comuni stipula un'assicurazione collettiva di responsabilità civile per i veicoli per i quali sono state rilasciate licenze temporanee,
-nonché per biciclette e ciclomotori.
+L'Ufficio tecnico può fornire informazioni a persone che desiderano ricevere un
+permesso speciale per veicoli speciali o per veicoli le cui dimensioni, il cui peso, le
+cui misure o le cui condizioni del percorso circolare divergono da quelli previsti dalla legge o segnalati, se a questo scopo è presumibilmente necessaria una verifica statica di manufatti.
 
-2)
-3)
-4)
+7)
+8)
+9)
 
 RS 822.221
 RS 822.222
@@ -159,6 +160,12 @@ RS 741.621
 3
 
 870.110
+Art. 9
+Dipartimento delle finanze e dei comuni
+1
+Il Dipartimento delle finanze e dei comuni stipula un'assicurazione collettiva di responsabilità civile per i veicoli e i ciclomotori per i quali sono state rilasciate licenze
+temporanee. *
+
 2. Viaggi di servizio
 Art. 10
 Adempimento di compiti pubblici
@@ -197,15 +204,15 @@ Per il calcolo dell'imposta di circolazione è determinante l'anno civile.
 2
 Essa viene riscossa a partire dalla data di validità dell'attestato di assicurazione o
 dalla data di rilascio, rispettivamente di consegna delle targhe di controllo e calcolata fino alla fine dell'anno civile.
-3
-Essa ammonta al 100 percento per 365 giorni e si riduce di un trecentosessantacin quesimo al giorno in caso di una durata inferiore di immatricolazione del veicolo.
-4
-In caso di sostituzione del veicolo, il giorno della trascrizione viene attribuito al
-nuovo veicolo.
-
 4
 
 870.110
+3
+
+Essa ammonta al 100 percento per 365 giorni e si riduce di un trecentosessantacinquesimo al giorno in caso di una durata inferiore di immatricolazione del veicolo.
+4
+In caso di sostituzione del veicolo, il giorno della trascrizione viene attribuito al
+nuovo veicolo.
 Art. 14
 Rimborso
 1
@@ -224,12 +231,11 @@ Riduzione d'ufficio
 1
 L'imposta di circolazione viene ridotta:
 a) * del 60 per cento per veicoli a motore leggeri con emissioni massime di CO2 di
-105 g/km (secondo il NEDC1)) o di 125 g/km (secondo la WLTP2));
+95 g/km (secondo il NEDC10)) o di 110 g/km (secondo la WLTP11));
 b) * dell'80 per cento per veicoli a motore leggeri con emissioni massime di CO2
-di 90 g/km (secondo il NEDC) o di 110 g/km (secondo la WLTP);
-c)
-dell'80 percento per veicoli a motore pesanti della classe EURO con i limiti
-più severi ottenibile sul mercato svizzero.
+di 80 g/km (secondo il NEDC) o di 100 g/km (secondo la WLTP);
+c) * dell'80 per cento per veicoli a motore pesanti del codice emissioni più recente
+della classe EURO con i limiti più severi ottenibile sul mercato svizzero.
 2
 Veicoli a motore leggeri conformemente al capoverso 1 con motori diesel non possono inoltre superare emissioni di polveri fini di 0,01 g/km.
 3
@@ -240,6 +246,16 @@ Il Governo riduce i valori limite per le emissioni di CO2 ogni due anni, la prim
 volta il 1° gennaio 2011.
 5
 Il diritto alla riduzione dell'imposta di circolazione inizia e termina per analogia secondo le regole dell'articolo 13.
+
+10)
+11)
+
+Nuovo ciclo di guida europeo
+Worldwide harmonized Light vehicles Test Procedure
+
+5
+
+870.110
 Art. 16
 Riduzione su domanda
 1
@@ -252,32 +268,65 @@ vengono utilizzati nel servizio pubblico di linea.
 Esenzione e riduzione valgono a partire dalla ricezione della domanda. Imposte di
 circolazione già pagate vengono rimborsate solo per l'anno corrente e applicando per
 analogia l'articolo 13 capoverso 3.
-1)
-2)
 
-Nuovo ciclo di guida europeo
-Worldwide harmonized Light vehicles Test Procedure
-
-5
-
-870.110
 4. Targhe di controllo per veicoli a motore e rimorchi
 Art. 17
 Trasferimento delle targhe di controllo
 1
 Le targhe di controllo sono trasferibili a terzi.
 
-5. Biciclette e ciclomotori
+5. Targhe di controllo per ciclomotori *
 Art. 18
-Servizi emittenti per vignette e targhe di controllo
+Servizio emittente per targhe di controllo *
 1
-L'Ufficio della circolazione è il servizio emittente per le vignette delle biciclette
-per l'assicurazione collettiva cantonale di responsabilità civile. Esso può delegare
-questo compito a terzi.
+…*
 2
-I comuni sono i servizi emittenti per le targhe di controllo dei ciclomotori. L'Ufficio della circolazione mette loro a disposizione le targhe di controllo.
+L'Ufficio della circolazione è il servizio emittente per le targhe di controllo dei ciclomotori. *
 3
-I comuni devono fatturare entro il 15 novembre le tasse e i premi riscossi. Essi tengono degli elenchi delle targhe di controllo distribuite e dei cambiamenti e li tengono a disposizione dell'Ufficio della circolazione.
+…*
+
+5a. Acquisto mediante contratto di targhe di controllo *
+Art. 18a *
+Disposizioni generali
+1
+I detentori di veicoli possono acquistare il diritto d'opzione e il diritto di utilizzare
+determinate targhe di controllo a un prezzo convenuto mediante un contratto di diritto pubblico.
+2
+L'Ufficio della circolazione stabilisce quali targhe di controllo possono essere acquistate mediante un contratto di diritto pubblico.
+3
+Esso disciplina i diritti e i doveri delle parti contrattuali in condizioni generali di
+contratto.
+Art. 18b *
+Incanto pubblico
+1
+L'Ufficio della circolazione può mettere in vendita targhe di controllo tramite una
+piattaforma online accessibile al pubblico.
+
+6
+
+870.110
+2
+
+A tale incanto pubblico può prendere parte chi soddisfa i presupposti di diritto in
+materia di circolazione stradale per una messa in circolazione ordinaria di un veicolo
+a motore nel Cantone dei Grigioni.
+3
+L'aggiudicazione va a chi offre la somma più alta entro il termine dell'incanto.
+Art. 18c *
+Acquisto diretto
+1
+L'Ufficio della circolazione può mettere in vendita a un prezzo fisso le targhe di
+controllo messe in circolazione le quali sono state restituite e non sono destinate
+all'incanto pubblico.
+Art. 18d *
+Targhe di controllo desiderate
+1
+Un detentore di veicolo può chiedere all'Ufficio della circolazione di acquistare il
+diritto d'opzione e il diritto di utilizzare una targa di controllo non ancora messa in
+circolazione.
+2
+L'Ufficio della circolazione accoglie tale richiesta se la targa di controllo desiderata
+non è destinata all'incanto pubblico e se il detentore di veicolo che presenta la domanda è disposto a pagare il prezzo richiesto dall'Ufficio della circolazione.
 
 6. Disposizioni di procedura e organizzative
 Art. 19
@@ -286,10 +335,10 @@ Accertamento dei fatti e denuncia penale
 L'accertamento dei fatti in caso di infrazione alle prescrizioni federali e cantonali
 sulla circolazione stradale è compito della Polizia cantonale e dei comuni autorizzati.
 2
-Essi comunicano i casi di infrazione alla Procura pubblica, su riserva delle disposizioni particolari dell'articolo 19 LALCStr1).
+Essi comunicano i casi di infrazione alla Procura pubblica, su riserva delle disposizioni particolari dell'articolo 19 LALCStr12).
 3
 Denunce per contravvenzioni a regolazioni locali del traffico vanno inoltrate al comune, nella misura in cui esso sia competente per il perseguimento e il giudizio,
-conformemente alla legislazione d'applicazione del Codice di diritto processuale penale svizzero2). *
+conformemente alla legislazione d'applicazione del Codice di diritto processuale penale svizzero13). *
 Art. 20 *
 Procedura di multa disciplinare secondo il diritto federale *
 1
@@ -299,13 +348,13 @@ Per la riscossione di multe sul posto la Polizia cantonale rilascia ai comuni au
 3
 Nell'autorizzazione il Dipartimento stabilisce in particolare la regolamentazione
 per quanto riguarda l'incasso e la procedura amministrativa.
-1)
-2)
-
-6
+12)
+13)
 
 CSC 870.100
 CSC 350.100
+
+7
 
 870.110
 4
@@ -317,13 +366,13 @@ denunciare l'infrazione alla procura pubblica tramite la Polizia cantonale. La r
 Art. 21
 Entrata in vigore
 1
-La presente ordinanza entra in vigore il 1° gennaio 2009. Essa sostituisce l'ordinanza d'esecuzione del Governo del 24 ottobre 19772).
+La presente ordinanza entra in vigore il 1° gennaio 2009. Essa sostituisce l'ordinanza d'esecuzione del Governo del 24 ottobre 197714).
 
-2)
+14)
+
+8
 
 AGS 1977, 209 e modifiche secondo indice della Collezione ufficiale delle leggi cantonali
-
-7
 
 870.110
 
@@ -351,8 +400,21 @@ Decisione
 21.12.2021
 21.12.2021
 21.12.2021
-
-8
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+17.10.2022
+17.10.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
 
 Entrata in vigore
 01.01.2009
@@ -377,6 +439,21 @@ Entrata in vigore
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elemento
 atto normativo
@@ -401,6 +478,21 @@ Art. 2 cpv. 1, a)
 Art. 2 cpv. 1, b)
 Art. 4 cpv. 1, d)
 Art. 4 cpv. 1, e)
+Art. 15 cpv. 1, c)
+Titolo 5.
+Art. 18
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 18 cpv. 3
+Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, b)
+Art. 8a
+Art. 9 cpv. 1
+Titolo 5a.
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
 
 Cambiamento
 prima versione
@@ -425,6 +517,21 @@ modifica
 abrogazione
 modifica
 introduzione
+modifica
+modifica
+modifica titolo
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2010, 4817
@@ -444,6 +551,23 @@ Rimando AGS
 2021-047
 2021-047
 2021-047
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-035
+2022-035
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
+
+9
 
 870.110
 
@@ -459,18 +583,35 @@ Art. 2 cpv. 1, b)
 Art. 3 cpv. 1, d)
 Art. 4 cpv. 1, d)
 Art. 4 cpv. 1, e)
+Art. 8a
+Art. 9 cpv. 1
 Art. 14 cpv. 1
 Art. 15 cpv. 1, a)
 Art. 15 cpv. 1, a)
 Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, a)
 Art. 15 cpv. 1, b)
 Art. 15 cpv. 1, b)
 Art. 15 cpv. 1, b)
+Art. 15 cpv. 1, b)
+Art. 15 cpv. 1, c)
 Art. 16 cpv. 1, b)
+Titolo 5.
+Art. 18
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 18 cpv. 3
+Titolo 5a.
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
 Art. 19 cpv. 3
 Art. 20
 Art. 20
 Art. 20 cpv. 1
+
+10
 
 Decisione
 08.12.2008
@@ -483,14 +624,29 @@ Decisione
 21.12.2010
 21.12.2021
 21.12.2021
+22.11.2022
+22.11.2022
 09.09.2014
 09.09.2014
 27.09.2016
 10.11.2020
+17.10.2022
 09.09.2014
 27.09.2016
 10.11.2020
+17.10.2022
+01.03.2022
 09.09.2014
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
+22.11.2022
 21.12.2010
 21.12.2010
 10.12.2019
@@ -507,14 +663,29 @@ Entrata in vigore
 01.01.2011
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
 01.01.2015
 01.01.2015
 01.01.2017
 01.01.2021
+01.01.2023
 01.01.2015
 01.01.2017
 01.01.2021
+01.01.2023
+01.01.2023
 01.10.2014
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 01.01.2011
 01.01.2011
 01.01.2020
@@ -531,6 +702,7 @@ abrogazione
 abrogazione
 modifica
 introduzione
+introduzione
 modifica
 modifica
 modifica
@@ -539,6 +711,20 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+abrogazione
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 modifica
 revisione totale
 modifica titolo
@@ -554,13 +740,26 @@ Rimando AGS
 2010, 4817
 2021-047
 2021-047
+2022-036
+2022-036
 2016-022
 2020-051
+2022-035
 2016-022
 2020-051
+2022-035
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-036
+2022-036
+2022-036
+2022-036
+2022-036
 2010, 4817
 2010, 4817
 2019-030
 2019-030
-
-9
