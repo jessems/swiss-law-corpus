@@ -1,27 +1,27 @@
 ---
 jurisdiction: "BS"
 number: "RiE 772.150"
-title: "Ordnung zur Spezialfinanzierung von Energiesparmassnahmen an Gemeindeliegenschaften"
+title: "Ordnung zum Energiesparfonds für Gemeindeliegenschaften"
 lang: "de"
-version: "2014-04-04"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20772.150/versions/2921/show_as_json"
+version: "2023-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20772.150/versions/6030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5185"
 format: "lexwork"
 ---
 
 RiE 772.150
 
-Ordnung zur Spezialfinanzierung von Energiesparmassnahmen an Gemeindeliegenschaften
+Ordnung zum Energiesparfonds für Gemeindeliegenschaften \*
 
-Vom 26. Februar 2014 (Stand 4. April 2014)
+Vom 26. Februar 2014 (Stand 1. Januar 2023)
 
 Der Einwohnerrat Riehen
 
-erlässt auf Antrag des Gemeinderats und der Sachkommission Publikumsdienste, Behörden und Finanzen (SPBF), gestützt auf § 21 der Finanzhaushaltordnung der Einwohnergemeinde Riehen vom 28. November 2002[^1], folgende Ordnung:
+erlässt auf Antrag des Gemeinderats und der Sachkommission Publikumsdienste, Behörden und Finanzen (SPBF), gestützt auf § 21 der Finanzhaushaltordnung der Einwohnergemeinde Riehen vom 28. November 2002[^1], folgende Ordnung: \*
 
 ###### § 1 Bestand
 
-<sup>1</sup> Für die Spezialfinanzierung von Energiesparmassnahmen an Gemeindeliegenschaften wird ein zweckgebundener Energiesparfonds gebildet.
+<sup>1</sup> Für die Finanzierung von Energiesparmassnahmen an Gemeindeliegenschaften wird ein zweckgebundener Energiesparfonds gebildet. \*
 
 ###### § 2 Zweck
 
@@ -43,7 +43,7 @@ erlässt auf Antrag des Gemeinderats und der Sachkommission Publikumsdienste, Be
 
 ###### § 5 Rechenschaft
 
-<sup>1</sup> Der Fonds wird in der laufenden Rechnung ausgewiesen. Der Gemeinderat legt mit der Rechnung Rechenschaft ab über Stand und Verwendung der Fondskapitalien.
+<sup>1</sup> Der Fonds wird im Eigenkapital ausgewiesen. Der Gemeinderat legt mit der Rechnung Rechenschaft ab über Stand und Verwendung der Fondskapitalien. \*
 
 Schlussbestimmung:
 
@@ -56,12 +56,20 @@ KB 05.03.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.02.2014 | 04.04.2014 | Erlass | Erstfassung | KB 05.03.2014 |
+| 15.12.2021 | 01.01.2023 | Erlasstitel | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | Ingress | geändert | 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 1 Abs. 1 | geändert | KB 18.12.2021 |
+| 15.12.2021 | 01.01.2023 | § 5 Abs. 1 | geändert | KB 18.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.02.2014 | 04.04.2014 | Erstfassung | KB 05.03.2014 |
+| Erlasstitel | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| Ingress | 15.12.2021 | 01.01.2023 | geändert | 18.12.2021 |
+| § 1 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 5 Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 
-[^1]: RiE 610.100.
+[^1]: RiE 610.100; heute: § 42 Abs. 1 der Finanzhaushaltordnung der Einwohnergemeinde Riehen (Finanzhaushaltordnung; FhO) vom 15. Dezember 2021, in Kraft seit 1. Januar 2023 (KB 18.12.2021).
 [^2]: Wirksam seit 4. 4. 2014.
