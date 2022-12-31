@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Verordnung vom 11. April 2018 über die Registrierung von Krebserkrankungen (Krebsregistrierungsverordnung, KRV)"
 short: "KRV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Registrierung von Krebserkrankungen
 
 (Krebsregistrierungsverordnung, KRV)
 
-vom 11. April 2018 (Stand am 1. Januar 2022)
+vom 11. April 2018 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -602,7 +602,7 @@ Folgende Erkrankungen gemäss der *International Classification of diseases*der 
 |---|---|---|---|---|---|
 |  |  | Erwachsene | Kinder und Jugendliche | Erwachsene | Kinder und Jugendliche |
 | C-CODES |  |  |  |  |  |
-| C00–C97 | Bösartige Neubildungen | ja, ausser Basaliome | ja | ja, für: Darm (C18–C20) Brust (C50) Prostata (C61) | ja |
+| C00–C97 | Bösartige Neubildungen | ja, ausser <br>Basaliome <br>(C44: 8090-8098) | ja, ausser <br>Basaliome <br>(C44: 8090-8098) | ja, für: <br>Darm (C18–C20)<br>Brust (C50)<br>Prostata (C61) | ja, ausser Basaliome <br>(C44: 8090-8098) |
 | D-CODES |  |  |  |  |  |
 | D00–D09 | Carcinoma in situ |  |  |  |  |
 | D00 | Carcinoma in situ der Mundhöhle, des Ösophagus und des Magens | ja | ja | nein | ja |
@@ -618,7 +618,7 @@ Folgende Erkrankungen gemäss der *International Classification of diseases*der 
 | D32 | Gutartige Neubildungen der Meningen | ja | ja | nein | ja |
 | D33 | Gutartige Neubildung des Gehirns und anderer Teile des Zentralnervensystems | ja | ja | nein | ja |
 | D35 | Gutartige Neubildung sonstiger und nicht näher bezeichneter endokriner Drüsen | nein | ja | nein | ja |
-| D35.2 | Gutartige Neubildung der Hypophyse | ja | ja | nein | ja |
+| D35.2 | Gutartige Neubildung der Hypophyse | ja, ausser <br>hormoninaktive Hypophysenmikroadenome <br>(< 10 mm) | ja, ausser <br>hormoninaktive Hypophysenmikroadenome <br>(< 10 mm) | nein | ja, ausser hormoninaktive Hypophysenmikroadenome <br>(< 10 mm) |
 | D37–D48 | **Neubildungen unsicheren oder unbekannten Verhaltens** |  |  |  |  |
 | D37 | Neubildung unsicheren oder unbekannten Verhaltens der Mundhöhle und der Verdauungsorgane | ja | ja | nein | ja |
 | D38 | Neubildung unsicheren oder unbekannten Verhaltens des Mittelohrs, der Atmungsorgane und der intrathorakalen Organe | ja | ja | nein | ja |
