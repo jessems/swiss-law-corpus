@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211342/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Aargau
-Vom 25. Juni 1980 (Stand 1. Januar 2022)
+Vom 25. Juni 1980 (Stand 1. Januar 2023)
 
 Das Aargauer Volk,
 in der Absicht,
@@ -78,7 +78,8 @@ dürfen die Grundrechte zusätzlich nur so weit eingeschränkt werden, als es da
 4. Die einzelnen Grundrechte
 a) Rechtsgleichheit
 1 Alle Menschen sind vor dem Gesetze gleich.
-2 Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Herkunft, seiner Sprache, seiner Rasse, seiner sozialen Stellung, seiner Bekenntniszugehörigkeit
+2
+Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Herkunft, seiner Sprache, seiner Rasse, seiner sozialen Stellung, seiner Bekenntniszugehörigkeit
 oder seiner religiösen oder politischen Anschauungen benachteiligt oder bevorzugt
 werden.
 § 11
@@ -96,8 +97,7 @@ c) Freiheit der Religionsgemeinschaften
 2 Die Religionsgemeinschaften dürfen den öffentlichen Frieden unter den Angehörigen verschiedener Religionsgemeinschaften und die Rechte der Bürger nicht beeinträchtigen. 1)
 § 13
 d) Meinungs- und Informationsfreiheit
-1
-Jedermann hat das Recht, sich seine Meinung frei zu bilden und sie in Wort, Schrift,
+1 Jedermann hat das Recht, sich seine Meinung frei zu bilden und sie in Wort, Schrift,
 Bild oder in anderer Weise ungehindert zu äussern und zu verbreiten sowie die Meinungsäusserung anderer frei zu empfangen.
 2 Jedermann hat das Recht, Informationen, die für die Allgemeinheit bestimmt sind,
 zu erhalten und ihm bekannte Tatsachen weiterzuverbreiten.
@@ -264,7 +264,8 @@ Grundordnung und an die staatlichen Lehrziele gebunden.
 § 36
 2. Kulturpflege
 1 Der Kanton fördert kulturelles Schaffen und Gemeinschaftsleben.
-2 Er sorgt für die Erhaltung der Kulturgüter. Er schützt insbesondere erhaltenswerte
+2
+Er sorgt für die Erhaltung der Kulturgüter. Er schützt insbesondere erhaltenswerte
 Ortsbilder sowie historische Stätten und Baudenkmäler.
 3 Er unterhält Einrichtungen für die Pflege der Wissenschaften, der Künste und des
 Volkstums.
@@ -314,7 +315,8 @@ aller ihrer Zuständigkeiten für den grösstmöglichen Schutz des Menschen und 
 natürlichen Umwelt gegen schädliche und lästige Einwirkungen.
 2 Namentlich sind Luft und Wasser rein zu halten, die Schönheit und Eigenart der
 Landschaft und die Fruchtbarkeit des Bodens zu bewahren und der Lärm einzudämmen.
-3 Kanton und Gemeinden erlassen die nötigen Bestimmungen zur Erhaltung und zum
+3
+Kanton und Gemeinden erlassen die nötigen Bestimmungen zur Erhaltung und zum
 Schutz von Tier- und Pflanzenwelt, eigenartigen Bodenformen, Gesteinen und Gewässern. Bei der Ausbeutung von Rohstoffen ist auf das Landschaftsbild besonders
 Rücksicht zu nehmen.
 4 Sie schaffen und unterhalten Schutzgebiete.
@@ -372,8 +374,7 @@ kehrsordnung.
 a) Ziele kantonaler Wirtschaftspolitik
 1 Der Kanton strebt in Zusammenarbeit mit den Sozialpartnern die Wahrung des sozialen Friedens und die ausgeglichene Entwicklung der Wirtschaft an.
 2 Dabei soll die Wirtschaft leistungsfähig sein, den höchstmöglichen Beschäftigungsgrad halten, regionale Ausgleiche herstellen, sich vielgestaltig und umweltgerecht entfalten sowie eine breite Eigentumsstreuung ermöglichen.
-2bis
-Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative
+2bis Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative
 Belastung für die Wirtschaft so gering wie möglich zu halten. Er berücksichtigt dabei
 insbesondere die Anliegen der kleinen und mittelgrossen Unternehmen. *
 3 Der Kanton richtet seine eigenen wirtschaftlich bedeutsamen Tätigkeiten auf die
@@ -631,16 +632,16 @@ missbraucht wird.
 
 5.2. Der Grosse Rat
 § 76
-1. Stellung und Zusammensetzung
+1. Stellung, Zusammensetzung und Vertretung *
 1 Der Grosse Rat ist die gesetzgebende und die oberste Aufsicht führende Behörde des
 Kantons.
 2 Er besteht aus hundertvierzig Mitgliedern. *
+3 Das Gesetz regelt die Vertretung längerfristig verhinderter Mitglieder. *
 § 77
 2. Wahl
 1 Das Volk bestellt den Grossen Rat nach dem Verhältniswahlverfahren.
 2 Wahlkreise sind die Bezirke. Die Zuteilung der Sitze an die politischen Gruppierungen erfolgt entsprechend deren Wählerstärke im Kanton. *
-3
-Die Mandate werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise verteilt. *
+3 Die Mandate werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise verteilt. *
 
 16
 
@@ -744,7 +745,8 @@ Geschäftsordnung.
 5.3. Der Regierungsrat
 § 87
 1. Stellung und Zusammensetzung
-1 Der Regierungsrat ist die leitende und oberste vollziehende Behörde des Kantons.
+1
+Der Regierungsrat ist die leitende und oberste vollziehende Behörde des Kantons.
 2 Er besteht aus fünf Mitgliedern.
 § 88
 2. Wahl
@@ -809,8 +811,7 @@ Stabsstelle dient.
 § 93
 5. Kantonale Verwaltung
 1 Die kantonale Verwaltung wird in Departemente gegliedert. Es können dezentralisierte Verwaltungseinheiten gebildet werden.
-2
-Die Departemente werden durch Mitglieder des Regierungsrates geleitet.
+2 Die Departemente werden durch Mitglieder des Regierungsrates geleitet.
 3 Verwaltungsobliegenheiten des Kantons können selbstständigen Anstalten, Gemeinden, interkantonalen und interkommunalen Organisationen oder gemischtwirtschaftlichen Unternehmen übertragen werden. Ausnahmsweise können auch privatrechtliche Organisationen mit der Erfüllung solcher Aufgaben betraut werden, sofern der
 Rechtsschutz der Bürger und die Aufsicht durch den Regierungsrat sichergestellt sind.
 
@@ -834,7 +835,8 @@ ihnen zukommenden Gebühren fest.
 2. Justizverwaltung *
 1 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit anderer Behörden plant die Justizleitung die Tätigkeiten der Gerichte, setzt deren Budgets fest und übt die Aufsicht aus. Sie vertritt die Gerichte im Verkehr mit anderen
 Behörden. *
-2 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversammlung
+2
+Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversammlung
 angehören.
 § 97
 
@@ -864,8 +866,7 @@ das Obergericht.
 Streitigkeiten können besonderen Gerichten zugewiesen werden. *
 § 99
 c) Strafgerichte
-1
-Die Strafgerichtsbarkeit wird ausgeübt durch:
+1 Die Strafgerichtsbarkeit wird ausgeübt durch:
 a) * das Zwangsmassnahmengericht,
 abis) * die Bezirksgerichtspräsidenten,
 b)
@@ -898,8 +899,7 @@ entscheidet die Abteilung Verwaltungsgericht des Obergerichtes. *
 1 Die Bezirke sind dezentralisierte Gebietsorganisationen des Kantons für Aufgaben
 der kantonalen Verwaltung, der Rechtspflege und für Wahlen. Es bestehen Bezirksgerichte. *
 § 103 Bestand
-1
-Der Kanton wird in die Bezirke Aarau, Baden, Bremgarten, Brugg, Kulm, Laufenburg, Lenzburg, Muri, Rheinfelden, Zofingen und Zurzach eingeteilt.
+1 Der Kanton wird in die Bezirke Aarau, Baden, Bremgarten, Brugg, Kulm, Laufenburg, Lenzburg, Muri, Rheinfelden, Zofingen und Zurzach eingeteilt.
 2 Die Zuteilung der Gemeinden zu den Bezirken sowie Grenzänderungen erfolgen
 nach Anhörung der betroffenen Gemeinden durch Dekret. Lehnt eine Gemeinde die
 Zuteilung ab, unterliegt der Beschluss des Grossen Rates der fakultativen Volksabstimmung. *
@@ -1124,8 +1124,9 @@ f)
 Die Stimmrechtsbescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben, datiert sein, die eigenhändige Unterschrift
 des Gemeindeschreibers sowie den Stempel des Bescheinigenden aufweisen.
 g)
-Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera c
-und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind. Der Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der Stimmberechtigte mehrfach unterschrieben, so wird nur eine Unterschrift bescheinigt.
+Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera
+c und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind. Der
+Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der Stimmberechtigte mehrfach unterschrieben, so wird nur eine Unterschrift bescheinigt.
 29
 
 110.000
@@ -1173,8 +1174,8 @@ Inkrafttreten: 1. Januar 1982
 30
 
 110.000
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 26.03.1991
 06.06.1993
 21.03.1995
@@ -1507,7 +1508,7 @@ Bd. 14 S. 647
 31
 
 110.000
-Beschluss
+Beschlussdatum
 03.05.2011
 03.05.2011
 03.05.2011
@@ -1552,6 +1553,8 @@ Beschluss
 28.08.2018
 10.12.2019
 30.06.2020
+18.01.2022
+18.01.2022
 
 32
 
@@ -1600,6 +1603,8 @@ Inkrafttreten
 01.07.2019
 01.01.2022
 01.01.2021
+01.01.2023
+01.01.2023
 
 Element
 § 132 Abs. 1
@@ -1646,6 +1651,8 @@ Element
 § 59 Abs. 3
 § 31 Abs. 1, lit. b)
 § 55bis Abs. 1
+§ 76
+§ 76 Abs. 3
 
 Änderung
 aufgehoben
@@ -1692,6 +1699,8 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
+Titel geändert
+eingefügt
 
 AGS Fundstelle
 2011/6-03
@@ -1738,6 +1747,8 @@ AGS Fundstelle
 2019/3-02
 2021/12-02
 2020/15-04
+2022/18-02
+2022/18-02
 
 110.000
 Änderungstabelle - Nach Paragraph
@@ -1794,7 +1805,9 @@ Element
 § 75 Abs. 1
 § 75 Abs. 2
 § 75 Abs. 3
+§ 76
 § 76 Abs. 2
+§ 76 Abs. 3
 § 77 Abs. 2
 § 77 Abs. 3
 § 78 Abs. 1
@@ -1804,10 +1817,8 @@ Element
 § 81
 § 81 Abs. 1
 § 82 Abs. 1, lit. h)
-§ 82 Abs. 1, lit. h), 1.
-§ 82 Abs. 1, lit. h), 2.
 
-Beschluss
+Beschlussdatum
 04.02.2007
 22.02.2005
 08.11.2011
@@ -1860,7 +1871,9 @@ Beschluss
 24.03.2009
 24.03.2009
 24.03.2009
+18.01.2022
 18.05.2003
+18.01.2022
 18.09.2007
 18.09.2007
 18.12.2001
@@ -1869,8 +1882,6 @@ Beschluss
 11.01.2005
 11.01.2005
 11.01.2005
-06.12.2011
-06.12.2011
 06.12.2011
 
 Inkrafttreten
@@ -1926,7 +1937,9 @@ Inkrafttreten
 01.03.2010
 01.03.2010
 01.03.2010
+01.01.2023
 01.09.2004
+01.01.2023
 01.07.2008
 01.07.2008
 01.01.2003
@@ -1935,8 +1948,6 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.08.2005
-01.01.2013
-01.01.2013
 01.01.2013
 
 Änderung
@@ -1992,7 +2003,9 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2002,8 +2015,6 @@ totalrevidiert
 Titel geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 AGS Fundstelle
 2011/1-02
@@ -2058,7 +2069,9 @@ Bd. 13 S. 621
 2010 S. 9
 2010 S. 9
 2010 S. 9
+2022/18-02
 2004 S. 107
+2022/18-02
 2008 S. 69
 2008 S. 69
 2002 S. 335
@@ -2067,14 +2080,14 @@ Bd. 13 S. 621
 2005 S. 195
 2005 S. 195
 2005 S. 195
-2012/6-01
-2012/6-01
 2012/6-01
 
 33
 
 110.000
 Element
+§ 82 Abs. 1, lit. h), 1.
+§ 82 Abs. 1, lit. h), 2.
 § 82 Abs. 1, lit. h), 3.
 § 82 Abs. 1, lit. l)
 § 83
@@ -2122,7 +2135,9 @@ Element
 
 34
 
-Beschluss
+Beschlussdatum
+06.12.2011
+06.12.2011
 06.12.2011
 11.01.2005
 11.01.2005
@@ -2169,6 +2184,8 @@ Beschluss
 06.12.2011
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2013
 01.08.2005
 01.08.2005
@@ -2217,6 +2234,8 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 totalrevidiert
 totalrevidiert
 geändert
@@ -2261,6 +2280,8 @@ eingefügt
 geändert
 
 AGS Fundstelle
+2012/6-01
+2012/6-01
 2012/6-01
 2005 S. 195
 2005 S. 195
