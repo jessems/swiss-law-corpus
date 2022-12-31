@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/1/versions/2281/show_as_json"
+version: "2023-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/1/versions/2447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6952"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Gla
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.07.2022)
+Vom 07.05.1911 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -245,6 +245,8 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>1</sup> Soweit nicht Spezialgesetze oder die Statuten einer Korporation etwas anderes vorschreiben, wird angenommen, dass für Forderungen an die Korporation bloss ihr Vermögen, nicht aber dasjenige der einzelnen Mitglieder hafte und dass diese nicht berechtigt seien, Teilung des Korporationsgutes und Ausscheidung ihres Anteils zu verlangen.
 
+<sup>2</sup> Die Rechnungslegung für Korporationen richtet sich nach Artikel 957 Absätze 2 und 3 Obligationenrecht[^9]. \*
+
 ###### Art. 38
 
 <sup>1</sup> Beschlüsse einer Korporation, welche über den Bereich ihres Zweckes hinausgehen oder in statutenwidriger Form geschehen oder in wohlerworbene Rechte einzelner Mitglieder eingreifen, können von der Minderheit bestritten werden.
@@ -277,7 +279,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>1</sup> Den Sozialhilfestellen bleiben die ihnen durch das Gesetz über die öffentliche Sozialhilfe eingeräumten Befugnisse der Sozialhilfe für Kinder, die selbst unterstützt werden, oder deren Eltern Unterstützungen beziehen, auch in den Fällen vorbehalten, in denen Eltern die elterliche Gewalt nicht entzogen worden ist. \*
 
-<sup>2</sup> Dies gilt auch dann, wenn die Eltern auf die Unterstützung der Kinder verzichten wollen, bevor deren Erziehung und richtige Ausbildung zum selbst ständigen Lebenserwerb beendigt ist.
+<sup>2</sup> Dies gilt auch dann, wenn die Eltern auf die Unterstützung der Kinder verzichten wollen, bevor deren Erziehung und richtige Ausbildung zum selbstständigen Lebenserwerb beendigt ist.
 
 <sup>3</sup> Den Eltern bleibt das Beschwerderecht an das zuständige Departement und gegen dessen Entscheid an das Verwaltungsgericht gewahrt. \*
 
@@ -484,6 +486,8 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>1</sup> Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde richtet sich unter Vorbehalt der folgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz soweit es nicht durch das Bundesrecht geregelt wird. Subsidiär gelangt die ZPO zur Anwendung.
 
+<sup>2</sup> Die Bestimmungen über den informationsrechtlichen Zugang zu amtlichen Dokumenten nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^10] finden im Bereich des Kindes- und Erwachsenenschutzes keine Anwendung. \*
+
 ###### Art. 69 \*
 
 <sup>1</sup> Die Meldepflicht gemäss Artikel 443 Absatz 2 ZGB obliegt auch den Verwandten in gerader Linie wie auch in Seitenlinie ersten und zweiten Grades.
@@ -532,7 +536,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde erhebt für ihre Amtshandlungen Gebühren. \*
 
-<sup>2</sup> Der Landrat erlässt einen Gebührentarif[^9]. Die Höhe der Gebühren richtet sich nach dem Umfang und dem Schwierigkeitsgrad der Verrichtung.
+<sup>2</sup> Der Landrat erlässt einen Gebührentarif[^11]. Die Höhe der Gebühren richtet sich nach dem Umfang und dem Schwierigkeitsgrad der Verrichtung.
 
 ###### Art. 93–94 \* …
 
@@ -614,7 +618,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>1</sup> Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem Kantonsgericht den Nachweis darüber zu leisten, dass sie erbberechtigt ist. \*
 
-<sup>2</sup> Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.[^10]
+<sup>2</sup> Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.[^12]
 
 <sup>3</sup> … \*
 
@@ -674,7 +678,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 ## 2.5. Sachenrecht
 
-### 2.5.1. Bestandteile und Zugehör, herrenlose Sachen[^11] (Vgl. Art. 642–645 und 664 ZGB)
+### 2.5.1. Bestandteile und Zugehör, herrenlose Sachen[^13] (Vgl. Art. 642–645 und 664 ZGB)
 
 ###### Art. 120
 
@@ -745,7 +749,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 ###### Art. 132
 
-<sup>1</sup> In Bezug auf die Kantonsstrassen bleiben die Bestimmungen der Artikel 79 und 80 des Strassengesetzes[^12] vorbehalten[^13].
+<sup>1</sup> In Bezug auf die Kantonsstrassen bleiben die Bestimmungen der Artikel 79 und 80 des Strassengesetzes[^14] vorbehalten[^15].
 
 ###### Art. 133
 
@@ -765,7 +769,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>3</sup> Einzig wenn ein Fruchtbaum auf eine Strasse, ein Gewässer, eine Allmeind oder ein Saatengut einer Gemeinde hinüberragt, so gehören alle Früchte dem Eigentümer des Grundstückes, auf welchem der Baum steht.
 
-#### 2.5.2.3. Wegrechte (Art. 694–696 ZGB)[^14]
+#### 2.5.2.3. Wegrechte (Art. 694–696 ZGB)[^16]
 
 ###### Art. 136
 
@@ -854,7 +858,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>1</sup> Das Betreten fremden Wies- und Weidelandes sowie des Waldes ist zur Ausübung der Jagd gestattet, soweit dies ohne nennenswerte Schädigung des Grundeigentümers geschehen kann. Für entstandenen Schaden ist Ersatz zu leisten.
 
-### 2.5.4. Enteignung[^15]
+### 2.5.4. Enteignung[^17]
 
 ###### Art. 148
 
@@ -869,7 +873,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 - g. zur Sicherung gegen Feuer- und Wasserschaden;
 - h. \* zur Anlage neuer oder zur Erweiterung bestehender Turnplätze für den Schulbetrieb;
 - i. \* zur Erstellung und zum Betrieb von Luftseilbahnen und Skiliften sowie zur Sicherung von Skipisten, Skiabfahrten und Ski-Übungsgelände vor Überbauung;
-- k. \* für Massnahmen im Interesse des Natur- und Heimatschutzes.[^16]
+- k. \* für Massnahmen im Interesse des Natur- und Heimatschutzes.[^18]
 
 ###### Art. 149
 
@@ -883,7 +887,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>2</sup> Für die Enteignung im Sinne der Artikel 163 und 180 sowie anderweitiger Spezialbestimmungen dieses Gesetzes regeln sich die Befugnisse nach den dort enthaltenen nähern Vorschriften.
 
-<sup>3</sup> Vorbehalten bleibt das Enteignungsrecht des Bundes.[^17]
+<sup>3</sup> Vorbehalten bleibt das Enteignungsrecht des Bundes.[^19]
 
 ###### Art. 151
 
@@ -963,7 +967,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>1</sup> Alle Streitigkeiten, die sich aus dem Unternehmen unter den Beteiligten ergeben, werden auf dem Verwaltungswege in erster Instanz durch das für den betreffenden Fachbereich zuständige Departement entschieden. Der Rechtsschutz gegen die Departementsentscheide richtet sich nach dem Verwaltungsrechtspflegegesetz.
 
-<sup>2</sup> Über die Verpflichtungen aus dem Unternehmen der Mitglieder von Korporationen gemäss Artikel 163 entscheidet das zuständige Korporationsorgan durch Verfügung. Diese Verfügungen können nach Massgabe des Verwaltungsrechtspflegegesetzes beim für den betreffenden Fachbereich zuständigen Departement angefochten werden. Die Beschwerdenentscheide des Departements unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
+<sup>2</sup> Über die Verpflichtungen aus dem Unternehmen der Mitglieder von Korporationen gemäss Artikel 163 entscheidet das zuständige Korporationsorgan durch Verfügung. Diese Verfügungen können nach Massgabe des Verwaltungsrechtspflegegesetzes beim für den betreffenden Fachbereich zuständigen Departement angefochten werden. Die Beschwerdeentscheide des Departements unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
 
 ###### Art. 165
 
@@ -984,7 +988,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 - c. wenn der Wasserstand oder Wasserlauf eines Baches oder Flusses in erheblicher Weise nachteilig beeinflusst würde;
 - d. wenn die Ableitung über die Kantonsgrenze erfolgen soll.
 
-<sup>2</sup> Die Bewilligung kann an sichernde Bedingungen geknüpft werden; die Energie- und Gewässerschutzgesetzgebung[^18] bleiben vorbehalten. \*
+<sup>2</sup> Die Bewilligung kann an sichernde Bedingungen geknüpft werden; die Energie- und Gewässerschutzgesetzgebung[^20] bleiben vorbehalten. \*
 
 ###### Art. 168
 
@@ -1040,7 +1044,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 ###### Art. 178
 
-<sup>1</sup> Die Befugnis, die in Artikel 177 Buchstabe bezeichnete Enteignung zu verlangen, die dadurch erworbenen Rechte zu benützen oder weiter zu begeben, steht zunächst dem Kanton zu.
+<sup>1</sup> Die Befugnis, die in Artikel 177 Buchstabe a bezeichnete Enteignung zu verlangen, die dadurch erworbenen Rechte zu benützen oder weiter zu begeben, steht zunächst dem Kanton zu.
 
 <sup>2</sup> Will der Kanton von seinem Vorrecht keinen Gebrauch machen, so können die Gemeinden, und wenn auch die Gemeinden darauf verzichten, Gesellschaften und Private die Enteignung nachsuchen.
 
@@ -1048,7 +1052,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 ###### Art. 179
 
-<sup>1</sup> Die Entscheidung, ob der Kanton von der Enteignung (Art. 177 Bst. a) für sich Gebrauch machen will oder nicht, fällt in die Kompetenz der Landsgemeinde.[^19]
+<sup>1</sup> Die Entscheidung, ob der Kanton von der Enteignung (Art. 177 Bst. a) für sich Gebrauch machen will oder nicht, fällt in die Kompetenz der Landsgemeinde.[^21]
 
 ###### Art. 180 \*
 
@@ -1146,7 +1150,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 <sup>2</sup> An der Linth sind die Wuhrungen bei Neubauten und Umbauten nach dem genehmigten Linthplan zu erstellen.
 
-<sup>3</sup> [^20]
+<sup>3</sup> [^22]
 
 <sup>4–5</sup> … \*
 
@@ -1211,7 +1215,7 @@ Vom 07.05.1911 (Stand 01.07.2022)
 
 ###### Art. 203 \*
 
-<sup>1</sup> An die Kosten der in den Artikeln 189, 196 und 197 dieses Gesetzes geforderten Sicherungsarbeiten, sofern sie das Mass des gewöhnlichen Unterhaltes erheblich übersteigen, kann die gemäss dem Finanzhaushaltgesetz[^21] zuständige Behörde einen den Verhältnissen entsprechenden Beitrag leisten.
+<sup>1</sup> An die Kosten der in den Artikeln 189, 196 und 197 dieses Gesetzes geforderten Sicherungsarbeiten, sofern sie das Mass des gewöhnlichen Unterhaltes erheblich übersteigen, kann der Regierungsrat einen den Verhältnissen entsprechenden Beitrag leisten. \*
 
 ###### Art. 204 \*
 
@@ -1567,7 +1571,7 @@ I. Insbesondere werden vollständig aufgehoben:
 - 1. Gesetz über die obligatorische Bildung von Korporationen zum Schutze gegen Flinsen, Erdrutschungen, Runsen, Wild- und Waldbäche vom 4. Mai 1890;
 - 2. Gesetz betreffend die polizeiliche Aufsicht über die öffentlichen Gewässer und den Uferschutz vom 4. Mai 1890;
 - 3. Verordnung betreffend die Wegnahme von Sand am Walensee vom 9. August 1859;
-- 4. vom Gesetz über Forderungen und Verträge die §§ 7 und 8[^22];
+- 4. vom Gesetz über Forderungen und Verträge die §§ 7 und 8[^23];
 - 5. Kantonales Einführungsgesetz zum Bundesgesetz betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe vom 29. September 1875;
 - 6. Bürgerliches Gesetzbuch des Kantons Glarus mit allen Änderungen, vorbehältlich des Artikels 245 des Einführungsgesetzes;
 - 7. Gesetz über Handänderung von Liegenschaften durch Kauf oder Tausch vom 3. Mai 1885;
@@ -1587,7 +1591,7 @@ I. Insbesondere werden vollständig aufgehoben:
 
 - 1. Artikel 19 Absatz 2 der Kantonsverfassung, gemäss den Artikeln 328-330 ZGB;
 - 2. Artikel 21 der Verordnung über die Organisation und Geschäftsführung des Regierungsrates und seiner Direktionen vom 15. Juni 1887 (Art. 15 Ziff. 15 dieses Gesetzes);
-- 3. Artikel 29 des Strassengesetzes vom 6. Mai 1883; er wird ersetzt durch Artikel 122 dieses Gesetzes[^23];
+- 3. Artikel 29 des Strassengesetzes vom 6. Mai 1883; er wird ersetzt durch Artikel 122 dieses Gesetzes[^24];
 - 4. einzelne Bestimmungen der Zivilprozessordnung vom 5. Mai 1895. Solange eine Revision der Zivilprozessordnung nicht stattfindet und soweit dieses Gesetz keine Regelung enthält, finden für das in Artikel 6 dieses Gesetzes vorgesehene Verfahren bei Partei-Verhandlungen vor dem Zivilgerichtspräsidenten die Artikel 265-269 der Zivilprozessordnung entsprechende Anwendung.
 - 5. Artikel 3 des Gesetzes betreffend das Armenwesen vom 3. Mai 1903, gemäss Artikel 328-330 ZGB und die Artikel 4 des genannten Armengesetzes nach Artikel 12 Ziffer 4 dieses Gesetzes.
 
@@ -2417,7 +2421,10 @@ LB 4 1
 | 05.09.2021 | 01.07.2022 | Art. 116 Abs. 1 | geändert | SBE 2022 10 |
 | 05.09.2021 | 01.07.2022 | Art. 146 Abs. 3 | geändert | SBE 2022 10 |
 | 05.09.2021 | 01.07.2022 | Art. 218 Abs. 3 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.01.2023 | Art. 68 Abs. 2 | eingefügt | SBE 2022 47 |
 | 26.01.2022 | 01.01.2022 | Art. 15d | eingefügt | SBE 2022 03 |
+| 01.05.2022 | 01.01.2023 | Art. 37 Abs. 2 | eingefügt | SBE 2022 30 |
+| 01.05.2022 | 01.01.2023 | Art. 203 Abs. 1 | geändert | SBE 2022 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2629,6 +2636,7 @@ LB 4 1
 | Art. 34 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
 | Art. 35 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
 | Art. 36 | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
+| Art. 37 Abs. 2 | 01.05.2022 | 01.01.2023 | eingefügt | SBE 2022 30 |
 | Art. 38 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2017 16 |
 | Art. 38 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 42 | 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
@@ -2839,6 +2847,7 @@ LB 4 1
 | Art. 68 | 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
 | Art. 68 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
 | Art. 68 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
+| Art. 68 Abs. 2 | 05.09.2021 | 01.01.2023 | eingefügt | SBE 2022 47 |
 | Art. 69 | 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
 | Art. 69 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
 | Art. 69 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
@@ -3105,6 +3114,7 @@ LB 4 1
 | Art. 202 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
 | Art. 202 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
 | Art. 203 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
+| Art. 203 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 30 |
 | Art. 204 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
 | Art. 205 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
 | Art. 206 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
@@ -3209,18 +3219,19 @@ LB 4 1
 [^6]: GS III B/4/2/1
 [^7]: GS III G/1
 [^8]: GS III D/1
-[^9]: GS III B/7/1
-[^10]: Bereinigt durch LBK
-[^11]: Überschrift bereinigt durch LBK
-[^12]: GS VII C/11/1
-[^13]: Bereinigt durch LBK
-[^14]: Bereinigt durch LBK
-[^15]: Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung» stand, wurde als unzutreffend von der LBK weggelassen.
-[^16]: Die Aufzählung ist nicht abschliessend. Weitere Enteignungsbestimmungen befinden sich z.B. im Baugesetz und im Strassenverkehrsgesetz sowie in weiteren Gesetzen.
-[^17]: Bereinigt durch die LBK
-[^18]: GS VII E; VIII B/2
-[^19]: Vgl. dazu LG vom 5. Mai 1918 über Verwertung von Wasserkräften im Kanton Glarus (GS VII B/531/1).
-[^20]: Abs. 3 von der LBK weggelassen (vgl. Memorial 1951 S. 61 Kommentar zu §§ 194<sup>bis</sup>,199, 212 und dazu den Text von Art. 194<sup>bis</sup>).
-[^21]: GS VI A/1/2
-[^22]: Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
-[^23]: Art. 122 aufgehoben (LG 3. Mai 1925)
+[^9]: SR 220
+[^10]: GS I F/1
+[^11]: GS III B/7/1
+[^12]: Bereinigt durch LBK
+[^13]: Überschrift bereinigt durch LBK
+[^14]: GS VII C/11/1
+[^15]: Bereinigt durch LBK
+[^16]: Bereinigt durch LBK
+[^17]: Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung» stand, wurde als unzutreffend von der LBK weggelassen.
+[^18]: Die Aufzählung ist nicht abschliessend. Weitere Enteignungsbestimmungen befinden sich z.B. im Baugesetz und im Strassenverkehrsgesetz sowie in weiteren Gesetzen.
+[^19]: Bereinigt durch die LBK
+[^20]: GS VII E; VIII B/2
+[^21]: Vgl. dazu LG vom 5. Mai 1918 über Verwertung von Wasserkräften im Kanton Glarus (GS VII B/531/1).
+[^22]: Abs. 3 von der LBK weggelassen (vgl. Memorial 1951 S. 61 Kommentar zu §§ 194<sup>bis</sup>,199, 212 und dazu den Text von Art. 194<sup>bis</sup>).
+[^23]: Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
+[^24]: Art. 122 aufgehoben (LG 3. Mai 1925)
