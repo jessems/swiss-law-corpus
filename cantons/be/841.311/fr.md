@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211492/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2022)
+du 16.09.2009 (état au 01.01.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -35,8 +35,6 @@ sur les programmes d'action sociale (OPASoc) 3) ou de l’ordonnance du 23 juin
 
 Si l’octroi de l’autorisation d’exploiter a été délégué à une autorité communale, l’autorisation d’exploiter ainsi octroyée par l’autorité communale est assimilée à une autorisation d’exploiter cantonale.
 
-1)
-
 RS 831.30
 RSB 841.31
 3)
@@ -45,6 +43,7 @@ RSB 860.21
 RSB 213.319.2
 * Tableaux des modifications à la fin du document
 09-108
+1)
 2)
 
 841.311
@@ -73,6 +72,7 @@ de la santé publique et de la prévoyance sociale une convention au
 sujet de leur remboursement (art. 33a);
 
 b
+
 1.
 
 c*
@@ -109,31 +109,27 @@ place de la liste des hôpitaux et établissements médico-sociaux du canton de
 Berne (art. 2, al. 1, lit. a), les montants journaliers maximaux reconnus au titre
 de dépenses sont les suivants: *
 a * Degré de soins 0:
-CHF 163.80
+CHF 168.20
 b * Degré de soins 1:
-CHF 165.25
+CHF 169.80
 c * Degré de soins 2:
-CHF 177.75
+CHF 182.60
 d * Degrés de soins 3 à 12:
-CHF 186.80
+CHF 191.20
 2
-Les soins requis sont attribués au moyen du système d’évaluation BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem [Système de classification
-en degrés de soins et de décompte des prestations concernant les résidants])
-ou RAI/RUG (Resident Assessment Instrument/ Resource Utilization Group).
-3
-
+Les soins requis sont évalués au moyen du système BESA (BewohnerinnenEinstufungs- und Abrechnungssystem [système de classification en degrés de
+soins et de décompte des prestations concernant les pensionnaires]) ou RAINH (Resident Assessment Instrument-Nursing Home). *
 Pour les personnes occupant en permanence ou pour une longue durée une
 place de la liste des hôpitaux et établissements médico-sociaux du canton de
-Berne, le degré de soins dans le cadre du système BESA est attribué au
-moyen du catalogue des prestations de 2010. La version du logiciel doit être au
-moins la version 4.0. Le degré de soins dans le cadre du système RAI/RUG est
-attribué au moyen de la version RAI/RUG 2.0 (indice suisse, Berne 2015). *
+Berne, le degré de soins dans le cadre du système BESA est déterminé au
+moyen du catalogue des prestations de 2010. Le degré de soins dans le cadre
+du système RAI-NH est défini selon l'indice suisse, Berne 2015. *
+3
+
 4
 
 Le résultat de l’examen des soins requis permet, au moyen du tableau de
 l’annexe 1, de fixer le degré de soins selon le système central. Celui-ci est déterminant pour le calcul des prestations complémentaires.
-5
-
 Les informations nécessaires au calcul des prestations complémentaires pour
 les personnes occupant en permanence ou pour une longue durée une place
 de la liste des hôpitaux et établissements médico-sociaux du canton de Berne
@@ -141,6 +137,8 @@ doivent être transcrites sur une attestation de tarif reconnue par la Caisse de
 compensation du canton de Berne (CCB). Elles doivent être confirmées sur
 l’attestation de tarif par un membre du corps médical ainsi que par la direction
 du foyer ou de l’hôpital. *
+5
+
 Art. 3a *
 
 3. Foyers et hôpitaux figurant sur la liste des hôpitaux et établissements médico-sociaux d’un autre canton
@@ -154,11 +152,11 @@ par l’article 3, alinéa 1. *
 
 4
 
-2
-
 Pour les personnes occupant en permanence ou pour une longue durée une
 place de la liste des hôpitaux et établissements médico-sociaux d’un autre canton, les soins requis et le degré de soins sont attribués en vertu de l’article 3,
 alinéas 2 et 4. *
+2
+
 3
 
 Les informations nécessaires au calcul des prestations complémentaires pour
@@ -175,10 +173,10 @@ place de la liste des hôpitaux et établissements médico-sociaux dans un foyer
 ou un hôpital, au sens de l’article 2, alinéa 1 lettre b, chiffre 1 ou séjournent
 dans un foyer ou un hôpital au sens de l’article 2, alinéa 1 lettre b, chiffre 2 se
 voient accorder un montant maximal journalier de 135 francs. *
-2
-
 Les informations nécessaires au calcul des prestations complémentaires
 doivent être transcrites sur l’attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être confirmées par la direction du foyer ou de l’hôpital.
+2
+
 Art. 5 *
 5. Foyers au sens de l’article 2, lettre c *
 1
@@ -229,12 +227,12 @@ En cas d’augmentation du montant remboursable au sens de l’article 14, alin�
 de l’assurance-accidents et la contribution d’assistance de l’AVS ou de l’AI sont
 déduites des frais, dûment établis, au sens des articles 15, 16 et 18. Le rem boursement ne peut toutefois pas être inférieur au montant selon l’article 14,
 alinéa 3, lettre a LPC. *
-2
-
 Dans la mesure où l’assurance-maladie a pris en compte l’allocation pour impotent de l’AI ou de l’assurance-accidents ou la contribution d’assistance de
 l’AVS ou de l’AI pour fixer le montant des frais de soins à domicile qu’elle est
 tenue de rembourser, l’allocation pour impotent n’est pas déduite des frais
 considérés. *
+2
+
 1)
 
 RS 831.301
@@ -243,10 +241,10 @@ RS 831.301
 
 6
 
-3
-
 Dans le cas visé à l’article 14, alinéa 5 LPC, les alinéas1 et 2 sont applicables
 par analogie.
+3
+
 Art. 11
 Lieu de l’origine des frais
 1
@@ -278,10 +276,10 @@ Soins dentaires *
 Seuls sont remboursés les frais des médecins-dentistes qui détiennent une
 autorisation cantonale de pratiquer à titre indépendant délivrée par le canton
 dans lequel ils exercent leur profession.
-2
-
 Le tarif de l’assurance-accidents, de l’assurance militaire et de l’assuranceinvalidité (tarif AA/AM/AI)1) pour le remboursement des honoraires des prestations dentaires et le tarif AA/AM/AI pour le remboursement des travaux de
 technique dentaire sont déterminants.
+2
+
 3
 
 Si le coût du traitement dentaire (frais de laboratoire inclus) risque, selon
@@ -360,24 +358,24 @@ plus, qu’elles remplissent les conditions énumérées à l’alinéa 1.
 3
 Le rapport médical succinct de dix lignes au plus (al. 2, lit. b) est présenté
 lorsqu’un nouveau besoin se manifeste ou que le besoin se modifie. *
-4
-
 Ont également droit à la prestation prévue à l’alinéa 1, lettre d les personnes
 qui ne bénéficient pas d’une allocation pour impotent, lorsqu’elles souffrent
 d’une maladie progressive, à un stade très avancé et qui, au moment où la maladie ne réagit plus à un traitement curatif, n’ont plus qu’une espérance de vie
 limitée. Il convient de prouver la nécessité de recourir à cette prestation au
 moyen d’un rapport médical succinct de dix lignes au plus qui précise dans
 quelle mesure les conditions prévues à l’alinéa 1, lettre d sont remplies. 1) *
+4
+
 5
 
 Lorsque l’attestation du besoin est démontrée par un rapport médical succinct
 de dix lignes au plus, au sens de l’alinéa 2, lettre b, les frais pour les presta tions au sens de l’alinéa 1 sont remboursés à un tarif horaire de 46 francs au
 maximum, avec un forfait de déplacement journalier de 5 francs. *
-6
-
 Si la personne assurée vit dans un appartement protégé rattaché à un foyer
 qui fournit les prestations, aucun forfait de déplacement au sens de l'alinéa 5
 n'est remboursé. *
+6
+
 7
 
 Les frais d’aide ainsi que les frais découlant des tâches d’assistance dispensées par des membres de la famille sont remboursés au tarif horaire de 25
@@ -418,32 +416,32 @@ succinct de dix lignes au plus démontrent que ces prestations sont nécessaires
 pour la personne assurée, les frais pour les prestations au sens de l’alinéa 1
 sont remboursés à un tarif horaire de 46 francs au maximum, avec un forfait de
 déplacement journalier de 5 francs. *
-3
-
 Le besoin est établi au moyen du formulaire d’évaluation des besoins (aide au
 ménage) de l’Association cantonale bernoise d’aide et de soins à domicile ou
 du Resident Assessment Instrument-Home-Care (RAI-HC, Formulaire Module
 Ménage). Le formulaire d’évaluation, accompagné du rapport médical succinct
 de dix lignes au plus (al. 2), est présenté lorsqu’un nouveau besoin se manifeste ou que le besoin se modifie. *
+3
+
 4
 
 Si la personne assurée vit dans un appartement protégé rattaché à un foyer
 qui fournit les prestations, aucun forfait de déplacement au sens de l'alinéa 2
 n'est remboursé. *
-5
-
 Si une organisation fournit lors de la même intervention des prestations d’assistance et des prestations d’aide ménagère, un seul forfait de déplacement est
 remboursé.
+5
+
 6
 
 Si la personne assurée ne touche pas d’allocation pour impotent, un montant
 annuel maximum de 9600 francs sera versé pour des prestations d’aide ménagère (al. 2 à 5). *
-7
-
 Les frais inhérents à l’aide fournie par les membres de la famille ou par des
 tiers ne sont remboursés que si le membre de la famille ou le tiers ne vit pas
 dans le même ménage que la personne assurée. Ces frais sont pris en compte
 jusqu’à concurrence de 25 francs l’heure et de 4800 francs par année.
+7
+
 8
 
 La personne assurée a droit au remboursement des frais au sens de l'alinéa
@@ -527,9 +525,9 @@ dans un foyer ou dans un hôpital et les séjours de la personne assurée dans
 un foyer ou dans un hôpital afin de décharger les proches sont remboursés,
 après déduction d’un montant approprié pour les frais d’entretien, s’ils sont
 prescrits par un médecin.
+Les montants maximaux prévus aux articles 3, 4 ou 5 s’appliquent par analogie.
 3
 
-Les montants maximaux prévus aux articles 3, 4 ou 5 s’appliquent par analogie.
 4
 
 Il n’est pas remboursé de frais, en dérogation à l’article 11, alinéa 2, pour les
@@ -570,9 +568,9 @@ appareils de soins au sens de l’annexe 2 sont remboursés.
 
 12
 
+Les frais d’achat, et non les taxes de remise ou les frais de location sont remboursés lorsque
 2
 
-Les frais d’achat, et non les taxes de remise ou les frais de location sont remboursés lorsque
 a
 b
 
@@ -589,10 +587,10 @@ Art. 24
 Lorsqu’il apparaît douteux qu’un moyen auxiliaire ou un appareil de soins soit
 nécessaire, économique ou adéquat, la personne assurée doit produire une attestation délivrée par un médecin, un service social de l’aide aux invalides ou
 un service d’ergothérapie.
-2
-
 Pour ce qui est des appareils acoustiques, l’attestation au sens de l’alinéa 1
 doit être délivrée par un expert reconnu ou une experte reconnue par l’assurance-invalidité pour effectuer des expertises de tels appareils.
+2
+
 3
 
 Les frais des examens sont remboursés.
@@ -624,10 +622,10 @@ RS 831.135.1
 
 841.311
 
-2
-
 La reprise, l’entreposage et la réutilisation de moyens auxiliaires et d’appareils de soins remis en prêt sont régis par les prescriptions de l’ordonnance du
 29 novembre 1976 du DFI concernant la remise de moyens auxiliaires par l’assurance-invalidité (OMAI)2).
+2
+
 Art. 28
 
 6. Frais de réparation, d’adaptation, de renouvellement et dépenses résultant d’un entraînement particulier
@@ -644,10 +642,9 @@ est remboursée.
 2
 
 Si une personne assurée a opté pour une assurance-maladie avec une franchise plus élevée que le montant prévu par l’article 103, alinéa1 OAMal, la participation aux coûts remboursée s’élève à 1000 francs par année au plus.
-3
-
 La contribution journalière aux frais de séjour en cas d’hospitalisation prévue
 à l’article 64, alinéa 5 LAMal n’est pas remboursée.
+3
 
 3 Organisation et procédure
 Art. 30
@@ -658,10 +655,10 @@ fixer et verser les prestations complémentaires.
 2
 
 Toute personne requérante doit faire valoir son droit aux prestations complémentaires par écrit auprès de l’agence AVS de son lieu de domicile.
-3
-
 La personne requérante est en droit de se faire représenter si elle ne peut
 faire valoir elle-même ses intérêts.
+3
+
 Art. 31
 Vérification des données
 1
@@ -709,9 +706,9 @@ versées pour des cas particuliers tels que le respect du standard Minergie
 
 Les foyers et les hôpitaux qui veulent rembourser les subventions d’investissement doivent conclure une convention de remboursement avec la Direction
 de la santé publique et de la prévoyance sociale. Cette convention entre en vigueur le 1er janvier 2011.
+Lors de la conclusion de la convention de remboursement, les conditions suivantes s’appliquent en particulier:
 3
 
-Lors de la conclusion de la convention de remboursement, les conditions suivantes s’appliquent en particulier:
 a
 b
 c
@@ -729,12 +726,12 @@ RSB 842.111.1
 
 841.311
 
-4
-
 Le montant de l’intérêt moratoire est fixé pour 2011 en fonction du taux hypothécaire de référence fourni par l’Office fédéral du logement. Pour les années
 suivantes, le montant de l’intérêt moratoire est fixé selon le taux hypothécaire
 de référence du mois de mars de l’année précédente, augmenté d’un supplément. En 2012, le supplément s’élève à 0,25 pour cent puis s’accroît pour chacune des années suivantes de 0,25 pour cent. A partir de 2017, le supplément
 n’augmente plus.
+4
+
 Art. 33b * Caducité de l’obligation de rembourser sous condition
 1
 L’obligation de rembourser imposée lors de l’octroi d’une subvention d’investissement pour les cas où le foyer ou l'hôpital ferait l’objet d’une aliénation totale ou partielle, changerait d’affectation ou verrait son exploitation suspendue
@@ -774,9 +771,9 @@ comme rattaché à un foyer reconnu. *
 
 16
 
+Le montant de 115 francs est reconnu au maximum comme dépense imputable.1)
 3
 
-Le montant de 115 francs est reconnu au maximum comme dépense imputable.1)
 Art. 35
 Modification d’actes législatifs
 1
@@ -1308,6 +1305,12 @@ Décision
 24.11.2021
 24.11.2021
 24.11.2021
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
+19.10.2022
 
 20
 Entrée en vigueur
@@ -1324,6 +1327,12 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Elément
 
@@ -1344,7 +1353,19 @@ Art. 3 al. 1, d
 Art. 1 al. 1
 Art. 15 al. 2, a
 Art. 34 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+Art. 3 al. 2
+Art. 3 al. 3
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1372,6 +1393,12 @@ modifié
 21-122
 21-122
 21-122
+22-087
+22-087
+22-087
+22-087
+22-087
+22-087
 
 21
 
@@ -1399,6 +1426,8 @@ Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
@@ -1415,9 +1444,7 @@ Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
-Art. 3 al. 1, d
-Art. 3 al. 1, d
-Art. 3 al. 1, d
+Art. 3 al. 1, c
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
@@ -1441,6 +1468,7 @@ Art. 3 al. 1, d
 28.10.2020
 09.12.2020
 17.11.2021
+19.10.2022
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1449,6 +1477,7 @@ Art. 3 al. 1, d
 28.10.2020
 09.12.2020
 17.11.2021
+19.10.2022
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1457,14 +1486,12 @@ Art. 3 al. 1, d
 28.10.2020
 09.12.2020
 17.11.2021
+19.10.2022
 16.09.2015
 19.10.2016
 13.12.2017
 14.11.2018
 30.10.2019
-28.10.2020
-09.12.2020
-17.11.2021
 
 Entrée en vigueur
 01.01.2010
@@ -1484,6 +1511,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1492,6 +1520,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1500,14 +1529,12 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2022
+01.01.2023
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
-01.01.2021
-01.01.2021
-01.01.2022
 
 Modification
 
@@ -1572,6 +1599,7 @@ modifié
 20-111
 20-135
 21-104
+22-087
 15-78
 16-064
 17-067
@@ -1580,6 +1608,7 @@ modifié
 20-111
 20-135
 21-104
+22-087
 15-78
 16-064
 17-067
@@ -1588,14 +1617,12 @@ modifié
 20-111
 20-135
 21-104
+22-087
 15-78
 16-064
 17-067
 18-084
 19-064
-20-111
-20-135
-21-104
 
 841.311
 
@@ -1605,6 +1632,12 @@ Elément
 
 Décision
 
+Art. 3 al. 1, d
+Art. 3 al. 1, d
+Art. 3 al. 1, d
+Art. 3 al. 1, d
+Art. 3 al. 2
+Art. 3 al. 3
 Art. 3 al. 3
 Art. 3 al. 3
 Art. 3 al. 5
@@ -1643,15 +1676,15 @@ Art. 16 al. 8
 Art. 16 al. 8
 Art. 17
 Art. 17 al. 2
-Art. 17 al. 2
-Art. 17 al. 3
-Art. 17 al. 3
-Art. 17 al. 4
-Art. 17 al. 6
-Art. 17 al. 8
 
+28.10.2020
+09.12.2020
+17.11.2021
+19.10.2022
+19.10.2022
 17.09.2014
 08.11.2017
+19.10.2022
 08.11.2017
 26.10.2011
 08.11.2017
@@ -1688,16 +1721,16 @@ Art. 17 al. 8
 19.10.2016
 12.03.2014
 16.09.2015
-19.10.2016
-16.09.2015
-19.10.2016
-26.03.2014
-16.09.2015
-19.10.2016
 
 Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2023
 01.01.2015
 01.01.2018
+01.01.2023
 01.01.2018
 01.01.2012
 01.01.2018
@@ -1734,12 +1767,6 @@ Entrée en vigueur
 01.01.2017
 01.04.2014
 01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
-28.04.2014
-01.01.2016
-01.01.2017
 
 Modification
 
@@ -1748,6 +1775,12 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1782,16 +1815,16 @@ modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 
+20-111
+20-135
+21-104
+22-087
+22-087
 14-84
 17-055
+22-087
 17-055
 11-127
 17-055
@@ -1828,12 +1861,6 @@ modifié
 16-064
 14-35
 15-78
-16-064
-15-78
-16-064
-14-36
-15-78
-16-064
 
 23
 
@@ -1843,6 +1870,12 @@ Elément
 
 Décision
 
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 17 al. 6
+Art. 17 al. 8
 Art. 32 al. 2, a
 Art. 32 al. 3
 Titre 3a
@@ -1857,6 +1890,12 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+19.10.2016
+16.09.2015
+19.10.2016
+26.03.2014
+16.09.2015
+19.10.2016
 08.11.2017
 08.11.2017
 11.08.2010
@@ -1872,6 +1911,12 @@ Annexe 1
 17.09.2014
 
 Entrée en vigueur
+01.01.2017
+01.01.2016
+01.01.2017
+28.04.2014
+01.01.2016
+01.01.2017
 01.01.2018
 01.01.2018
 01.01.2011
@@ -1891,6 +1936,12 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 abrogé
 introduit
 introduit
@@ -1904,6 +1955,12 @@ introduit
 introduit
 Contenu modifié
 
+16-064
+15-78
+16-064
+14-36
+15-78
+16-064
 17-055
 17-055
 10-63
