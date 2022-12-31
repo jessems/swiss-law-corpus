@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Bundesgesetz vom 19. Juni 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturgesetz, FinfraG)"
 short: "FinfraG"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2015-853-20210801-de-xml-3.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-853-20230101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Finanzmarktinfrastrukturen und <br>das Marktverhalten 
 
 (Finanzmarktinfrastrukturgesetz, FinfraG)
 
-vom 19. Juni 2015 (Stand am 1. August 2021)
+vom 19. Juni 2015 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -379,12 +379,22 @@ Inländische Handelsüberwachungsstellen können den gegenseitigen Informationsa
 
 <sup>2</sup>
 
-Als Teilnehmer einer Börse oder eines multilateralen Handelssystems können zugelassen werden:
+Als Teilnehmer eines Handelsplatzes können zugelassen werden:[^16]
 
-- a.[^16] Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^17] (FINIG);
-- b. weitere von der FINMA nach Artikel 3 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^18] (FINMAG) Beaufsichtigte, sofern der Handelsplatz sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen erfüllen wie Wertpapierhäuser[^19];
+- a.[^17] Wertpapierhäuser nach Artikel 41 des Finanzinstitutsgesetzes vom 15. Juni 2018[^18] (FINIG);
+- b. weitere von der FINMA nach Artikel 3 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^19] (FINMAG) Beaufsichtigte, sofern der Handelsplatz sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen erfüllen wie Wertpapierhäuser[^20];
 - c. von der FINMA nach Artikel 40 bewilligte ausländische Teilnehmer;
-- d. die SNB.
+- d. die SNB;
+- e.[^21] der Bund;
+- f.[^22] die Schweizerische Unfallversicherungsanstalt (Suva);
+- g.[^23] die Ausgleichsfonds AHV/IV/EO (compenswiss).
+
+<sup>3</sup>
+
+Der Handelsplatz kann weitere Einrichtungen als Teilnehmer zulassen, wenn er sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen erfüllen wie Wertpapierhäuser, und diese Einrichtungen:
+
+- a. öffentliche Aufgaben wahrnehmen und für die Wahrnehmung dieser Aufgaben auf eine Teilnahme angewiesen sind; und
+- b. über eine professionelle Tresorerie verfügen.[^24]
 
 ###### Art. 35 Zulassung von Effekten durch eine Börse
 
@@ -394,22 +404,22 @@ Als Teilnehmer einer Börse oder eines multilateralen Handelssystems können zug
 
 Dieses trägt anerkannten internationalen Standards Rechnung und enthält insbesondere Vorschriften:
 
-- a.[^20] über die Anforderungen an die Effekten und die Emittenten sowie die Pflichten des Emittenten, der von ihm Beauftragten und von Dritten im Zusammenhang mit der Kotierung oder der Zulassung der Effekten zum Handel;
+- a.[^25] über die Anforderungen an die Effekten und die Emittenten sowie die Pflichten des Emittenten, der von ihm Beauftragten und von Dritten im Zusammenhang mit der Kotierung oder der Zulassung der Effekten zum Handel;
 - b. über die Offenlegung von Informationen, auf welche die Anlegerinnen und Anleger für die Beurteilung der Eigenschaften der Effekten und die Qualität des Emittenten angewiesen sind;
 - c. über die Pflichten des Emittenten, der von ihm Beauftragten und von Dritten während der Dauer der Kotierung oder der Zulassung der Effekten zum Handel;
-- d. nach denen zur Zulassung von Beteiligungspapieren und Anleihensobligationen die Artikel 7 und 8[^21] des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^22] (RAG) einzuhalten sind.
+- d. nach denen zur Zulassung von Beteiligungspapieren und Anleihensobligationen die Artikel 7 und 8[^26] des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^27] (RAG) einzuhalten sind.
 
-<sup>2bis</sup> Die Prospektpflicht richtet sich ausschliesslich nach den Artikeln 35–57 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^23].[^24]
+<sup>2bis</sup> Die Prospektpflicht richtet sich ausschliesslich nach den Artikeln 35–57 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^28].[^29]
 
 <sup>3</sup> Die Börse überwacht die Einhaltung des Reglements und ergreift bei Verstössen die vertraglich vorgesehenen Sanktionen.
 
 ###### Art. 36 Zulassung von Effekten durch ein multilaterales Handelssystem
 
-<sup>1</sup> Das multilaterale Handelssystem erlässt ein Reglement über die Zulassung von Effekten zum Handel. Es legt darin insbesondere fest, welches die Anforderungen an die Effekten und die Emittenten oder Dritte im Zusammenhang mit der Zulassung zum Handel sind.[^25]
+<sup>1</sup> Das multilaterale Handelssystem erlässt ein Reglement über die Zulassung von Effekten zum Handel. Es legt darin insbesondere fest, welches die Anforderungen an die Effekten und die Emittenten oder Dritte im Zusammenhang mit der Zulassung zum Handel sind.[^30]
 
 <sup>2</sup> Es überwacht die Einhaltung des Reglements und ergreift bei Verstössen die vertraglich vorgesehenen Sanktionen.
 
-<sup>3</sup> Die Prospektpflicht richtet sich ausschliesslich nach den Artikeln 35–57 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^26].[^27]
+<sup>3</sup> Die Prospektpflicht richtet sich ausschliesslich nach den Artikeln 35–57 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^31].[^32]
 
 ###### Art. 37 Beschwerdeinstanz
 
@@ -496,7 +506,7 @@ Als organisiertes Handelssystem gilt eine Einrichtung zum:
 
 ###### Art. 43 Bewilligungs- oder Anerkennungspflicht
 
-<sup>1</sup> Wer ein organisiertes Handelssystem betreibt, bedarf einer Bewilligung als Bank, Wertpapierhaus oder DLT-Handelssystem oder einer Bewilligung oder Anerkennung als Handelsplatz.[^28]
+<sup>1</sup> Wer ein organisiertes Handelssystem betreibt, bedarf einer Bewilligung als Bank, Wertpapierhaus oder DLT-Handelssystem oder einer Bewilligung oder Anerkennung als Handelsplatz.[^33]
 
 <sup>2</sup>
 
@@ -827,7 +837,7 @@ Die Errichtung von Zugangsverbindungen, bei denen ein Zentralverwahrer für den 
 
 <sup>4</sup> Ein Teilnehmer eines Zentralverwahrers macht die Kosten und die Einzelheiten zum Umfang des durch die Kontenführung nach Absatz 2 gewährten Schutzes öffentlich bekannt.
 
-## 4a. Kapitel:[^29] DLT-Handelssysteme
+## 4a. Kapitel:[^34] DLT-Handelssysteme
 
 ###### Art. 73a Begriffe
 
@@ -860,8 +870,8 @@ Für DLT-Handelssysteme gelten die Anforderungen an Handelsplätze betreffend:
 
 Als Teilnehmer eines DLT-Handelssystems können zugelassen werden:
 
-- a. Wertpapierhäuser nach Artikel 41 FINIG[^30];
-- b. weitere von der FINMA nach Artikel 3 des FINMAG[^31] Beaufsichtigte sowie von einer ausländischen Behörde Beaufsichtigte, sofern das DLT-Handelssystem sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen erfüllen wie Wertpapierhäuser;
+- a. Wertpapierhäuser nach Artikel 41 FINIG[^35];
+- b. weitere von der FINMA nach Artikel 3 des FINMAG[^36] Beaufsichtigte sowie von einer ausländischen Behörde Beaufsichtigte, sofern das DLT-Handelssystem sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen erfüllen wie Wertpapierhäuser;
 - c. die SNB;
 - d. die Bank für Internationalen Zahlungsausgleich;
 - e. weitere natürliche und juristische Personen, sofern diese erklären, in eigenem Namen und auf eigene Rechnung teilzunehmen.
@@ -878,7 +888,7 @@ Als Teilnehmer eines DLT-Handelssystems können zugelassen werden:
 
 ###### Art. 73d Zulassung von DLT-Effekten und weiteren Vermögenswerten
 
-<sup>1</sup> Das DLT-Handelssystem erlässt ein Reglement über die Zulassung von DLT-Effekten zum Handel und zu seinen weiteren Dienstleistungen. Es legt darin insbesondere fest, welche Anforderungen die DLT-Effekten und die Emittenten oder Dritte im Zusammenhang mit der Zulassung erfüllen müssen. Die Prospektpflicht richtet sich ausschliesslich nach den Artikeln 35–57 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^32].
+<sup>1</sup> Das DLT-Handelssystem erlässt ein Reglement über die Zulassung von DLT-Effekten zum Handel und zu seinen weiteren Dienstleistungen. Es legt darin insbesondere fest, welche Anforderungen die DLT-Effekten und die Emittenten oder Dritte im Zusammenhang mit der Zulassung erfüllen müssen. Die Prospektpflicht richtet sich ausschliesslich nach den Artikeln 35–57 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^37].
 
 <sup>2</sup> Ein DLT-Handelssystem, das neben DLT-Effekten weitere Vermögenswerte zum Handel oder zu seinen weiteren Dienstleistungen zulässt, regelt die Zulassung solcher Vermögenswerte in einem Reglement.
 
@@ -966,7 +976,7 @@ Das Transaktionsregister gewährt folgenden Behörden kostenlos Zugang zu den Da
 Das Transaktionsregister gewährt einer ausländischen Finanzmarktaufsichtsbehörde kostenlos Zugang zu den Daten, die diese für die Erfüllung ihrer Aufgaben benötigt, wenn in einer Vereinbarung über die Zusammenarbeit zwischen den zuständigen schweizerischen und ausländischen Aufsichtsbehörden bestätigt worden ist, dass folgende Voraussetzungen erfüllt sind:
 
 - a. Die ausländische Finanzmarktaufsichtsbehörde unterliegt einer gesetzlichen Geheimhaltungspflicht.
-- b. Die Weiterleitung der Daten durch die ausländische Finanzmarktaufsichtsbehörde an andere ausländische Behörden ist nur dann zulässig, wenn bei einer Übermittlung an eine Strafbehörde die Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^33] über internationale Rechtshilfe in Strafsachen möglich ist.
+- b. Die Weiterleitung der Daten durch die ausländische Finanzmarktaufsichtsbehörde an andere ausländische Behörden ist nur dann zulässig, wenn bei einer Übermittlung an eine Strafbehörde die Rechtshilfe nach dem Bundesgesetz vom 20. März 1981[^38] über internationale Rechtshilfe in Strafsachen möglich ist.
 - c. Die inländischen Behörden gemäss Artikel 77 Absatz 1 erhalten unmittelbaren Zugang zu Transaktionsregistern im Staat der ausländischen Finanzmarktaufsichtsbehörde.
 
 <sup>2</sup> Der Bundesrat regelt unter Berücksichtigung anerkannter internationaler Standards den Zugang zu Daten, die Transaktionen von Zentralbanken betreffen.
@@ -1025,9 +1035,9 @@ Der Bundesrat kann spezifische Pflichten für Zahlungssysteme festlegen, namentl
 
 ###### Art. 84 Prüfung
 
-<sup>1</sup> Die Finanzmarktinfrastrukturen und Finanzgruppen haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 RAG[^34] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG[^35] zu beauftragen.
+<sup>1</sup> Die Finanzmarktinfrastrukturen und Finanzgruppen haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 RAG[^39] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG[^40] zu beauftragen.
 
-<sup>2</sup> Sie müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR)[^36] prüfen lassen.
+<sup>2</sup> Sie müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts (OR)[^41] prüfen lassen.
 
 <sup>3</sup> Die FINMA kann direkte Prüfungen bei den Finanzmarktinfrastrukturen durchführen.
 
@@ -1053,7 +1063,7 @@ Der Auflösungsplan muss Angaben enthalten über:
 
 <sup>1</sup>
 
-In Ergänzung zu Artikel 37 FINMAG[^37] kann die FINMA einer Finanzmarktinfrastruktur die Bewilligung oder die Anerkennung entziehen, wenn diese:
+In Ergänzung zu Artikel 37 FINMAG[^42] kann die FINMA einer Finanzmarktinfrastruktur die Bewilligung oder die Anerkennung entziehen, wenn diese:
 
 - a. nicht binnen zwölf Monaten von der Bewilligung Gebrauch macht;
 - b. in den sechs vorhergehenden Monaten keine nur mit der Bewilligung zulässige Dienstleistung ausgeübt hat;
@@ -1065,17 +1075,17 @@ In Ergänzung zu Artikel 37 FINMAG[^37] kann die FINMA einer Finanzmarktinfrastr
 
 ###### Art. 88 Insolvenzmassnahmen
 
-<sup>1</sup> Für Finanzmarktinfrastrukturen gelten die Artikel 24–37 und 37*d*–37*g* mit Ausnahme von Artikel 37*g* Absatz 4<sup>bis</sup> des Bankengesetzes vom 8. November 1934[^38] sinngemäss, sofern das vorliegende Gesetz keine abweichenden Bestimmungen enthält.[^39]
+<sup>1</sup> Für Finanzmarktinfrastrukturen gelten die Artikel 25–37 und 37*d*–37*g*<sup>quinquies</sup> mit Ausnahme von Artikel 37*g* Absatz 4<sup>bis</sup> des Bankengesetzes vom 8. November 1934[^43] sinngemäss, sofern das vorliegende Gesetz keine abweichenden Bestimmungen enthält.[^44]
 
 <sup>2</sup> Im Falle von systemisch bedeutsamen Finanzmarktinfrastrukturen hört die FINMA die SNB an, bevor sie Insolvenzmassnahmen ergreift.
 
 ###### Art. 89 Systemschutz
 
-<sup>1</sup> Die FINMA informiert die zentralen Gegenparteien, die Zentralverwahrer, die Zahlungssysteme und die DLT-Handelssysteme, die vergleichbare Dienstleistungen im Bereich der zentralen Verwahrung, Abrechnung oder Abwicklung erbringen, im In- und Ausland, soweit möglich und soweit sie betroffen sind, über Insolvenzmassnahmen, die sie gegen einen Teilnehmer ergreifen will und die dessen Verfügungsmacht beschränken, und über den genauen Zeitpunkt des Inkrafttretens.[^40]
+<sup>1</sup> Die FINMA informiert die zentralen Gegenparteien, die Zentralverwahrer, die Zahlungssysteme und die DLT-Handelssysteme, die vergleichbare Dienstleistungen im Bereich der zentralen Verwahrung, Abrechnung oder Abwicklung erbringen, im In- und Ausland, soweit möglich und soweit sie betroffen sind, über Insolvenzmassnahmen, die sie gegen einen Teilnehmer ergreifen will und die dessen Verfügungsmacht beschränken, und über den genauen Zeitpunkt des Inkrafttretens.[^45]
 
 <sup>2</sup>
 
-Die Weisung eines Teilnehmers, gegen den eine solche Insolvenzmassnahme angeordnet wurde, an eine zentrale Gegenpartei, einen Zentralverwahrer, ein Zahlungssystem oder ein DLT-Handelssystem, das vergleichbare Dienstleistungen im Bereich der zentralen Verwahrung, Abrechnung oder Abwicklung erbringt, ist rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:[^41]
+Die Weisung eines Teilnehmers, gegen den eine solche Insolvenzmassnahme angeordnet wurde, an eine zentrale Gegenpartei, einen Zentralverwahrer, ein Zahlungssystem oder ein DLT-Handelssystem, das vergleichbare Dienstleistungen im Bereich der zentralen Verwahrung, Abrechnung oder Abwicklung erbringt, ist rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:[^46]
 
 - a. vor Anordnung der Massnahme eingebracht und nach den Regeln der Finanzmarktinfrastruktur unabänderlich wurde; oder
 - b. an dem nach den Regeln der Finanzmarktinfrastruktur definierten Geschäftstag ausgeführt wurde, in dessen Verlauf die Massnahme angeordnet wurde, und die Finanzmarktinfrastruktur nachweist, dass sie von der Anordnung der Massnahme keine Kenntnis hatte oder haben musste.
@@ -1102,8 +1112,8 @@ Absatz 2 gilt sinngemäss für:
 Von Insolvenzmassnahmen, die gegen einen Teilnehmer einer zentralen Gegenpartei angeordnet werden, unberührt bleiben im Voraus geschlossene Vereinbarungen zwischen der zentralen Gegenpartei und dem Teilnehmer über:
 
 - a. die Aufrechnung von Forderungen, einschliesslich der vereinbarten Methode und der Wertbestimmung;
-- b. die freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, deren Wert objektiv bestimmbar ist;
-- c. die Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, deren Wert objektiv bestimmbar ist.
+- b.[^47] die freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist;
+- c.[^48] die Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist.
 
 <sup>2</sup> Nach Aufrechnung oder Verwertung durch die zentrale Gegenpartei nach Absatz 1 Buchstaben a und b verbleibende Ansprüche des Teilnehmers werden zu Gunsten seiner Kunden und indirekten Teilnehmer abgesondert.
 
@@ -1137,13 +1147,13 @@ Schiebt die FINMA die Beendigung von Verträgen und die Ausübung von Rechten zu
 
 Als Finanzielle Gegenparteien gelten:
 
-- a. Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^42];
-- b.[^43] Wertpapierhäuser nach Artikel 41 FINIG[^44];
-- c. Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^45];
+- a. Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November 1934[^49];
+- b.[^50] Wertpapierhäuser nach Artikel 41 FINIG[^51];
+- c. Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^52];
 - d. Konzernobergesellschaften einer Finanz- oder Versicherungsgruppe oder eines Finanz- oder Versicherungskonglomerats;
-- e.[^46] Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 2 Absatz 1 Buchstaben c und d FINIG;
+- e.[^53] Verwalter von Kollektivvermögen und Fondsleitungen nach Artikel 2 Absatz 1 Buchstaben c und d FINIG;
 - f. kollektive Kapitalanlagen nach dem Kollektivanlagengesetz vom 23. Juni 2006;
-- g. Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48‒53*k* des Bundesgesetzes vom 25. Juni 1982[^47] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+- g. Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48‒53*k* des Bundesgesetzes vom 25. Juni 1982[^54] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 
 <sup>3</sup> Als Nichtfinanzielle Gegenparteien gelten Unternehmen, die nicht Finanzielle Gegenparteien sind.
 
@@ -1317,7 +1327,7 @@ Für jedes Geschäft sind mindestens zu melden:
 
 ###### Art. 106 Aufbewahrung der Belege
 
-Gegenparteien müssen die Belege über ihre Derivatgeschäfte nach den Vorschriften von Artikel 958*f* OR[^48] aufbewahren.
+Gegenparteien müssen die Belege über ihre Derivatgeschäfte nach den Vorschriften von Artikel 958*f* OR[^55] aufbewahren.
 
 ### 4. Abschnitt: Risikominderung
 
@@ -1330,7 +1340,7 @@ Gegenparteien müssen die Belege über ihre Derivatgeschäfte nach den Vorschrif
 Diese Pflichten gelten nicht bei:
 
 - a. Derivatgeschäften mit Gegenparteien nach den Artikeln 93 Absatz 4 und 94 Absatz 1;
-- b.[^49] Währungsswaps und -termingeschäften, soweit sie Zug um Zug (*payment versus payment*) abgewickelt werden;
+- b.[^56] Währungsswaps und -termingeschäften, soweit sie Zug um Zug (*payment versus payment*) abgewickelt werden;
 - c. freiwillig über eine durch die FINMA bewilligte oder anerkannte zentrale Gegenpartei abgerechneten Derivatgeschäften.
 
 <sup>3</sup> Der Bundesrat kann aus Gründen der Verhältnismässigkeit und unter Berücksichtigung anerkannter internationaler Standards weitere vollumfängliche oder teilweise Ausnahmen vorsehen.
@@ -1423,7 +1433,7 @@ Die Pflicht, nach Artikel 112 zu handeln, gilt nicht, wenn:
 
 ###### Art. 116 Zuständigkeiten
 
-<sup>1</sup> Die Revisionsstellen nach den Artikeln 727 und 727*a* OR[^50] prüfen im Rahmen ihrer Revision, ob die Gegenparteien die Bestimmungen dieses Kapitels einhalten.
+<sup>1</sup> Die Revisionsstellen nach den Artikeln 727 und 727*a* OR[^57] prüfen im Rahmen ihrer Revision, ob die Gegenparteien die Bestimmungen dieses Kapitels einhalten.
 
 <sup>2</sup> Bei den Beaufsichtigten richtet sich die Prüfung nach den Finanzmarktgesetzen.
 
@@ -1433,7 +1443,7 @@ Die Pflicht, nach Artikel 112 zu handeln, gilt nicht, wenn:
 
 <sup>1</sup> Die Prüfgesellschaften erstatten der FINMA Bericht.
 
-<sup>2</sup> Für die Revisionsstellen gelten bei Verstössen gegen Pflichten dieses Kapitels die Anzeigepflichten nach Artikel 728*c* Absätze 1 und 2 OR[^51].
+<sup>2</sup> Für die Revisionsstellen gelten bei Verstössen gegen Pflichten dieses Kapitels die Anzeigepflichten nach Artikel 728*c* Absätze 1 und 2 OR[^58].
 
 <sup>3</sup> Trifft das Unternehmen trotz erfolgter Anzeige durch die Revisionsstelle keine angemessenen Massnahmen, so meldet die Revisionsstelle die Verstösse dem Eidgenössischen Finanzdepartement.
 
@@ -1545,7 +1555,7 @@ Ist im Zusammenhang mit einem öffentlichen Kaufangebot gleichzeitig schweizeris
 
 <sup>3</sup> Die Gesellschaften können vor der Kotierung ihrer Beteiligungspapiere gemäss Absatz 1 in ihren Statuten festlegen, dass ein Übernehmer nicht zu einem öffentlichen Kaufangebot nach den Artikeln 135 und 163 verpflichtet ist.
 
-<sup>4</sup> Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 3 in ihre Statuten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionärinnen und Aktionäre im Sinne von Artikel 706 OR[^52] bewirkt.
+<sup>4</sup> Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 3 in ihre Statuten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionärinnen und Aktionäre im Sinne von Artikel 706 OR[^59] bewirkt.
 
 ###### Art. 126 Übernahmekommission
 
@@ -1571,7 +1581,7 @@ Ist im Zusammenhang mit einem öffentlichen Kaufangebot gleichzeitig schweizeris
 
 ###### Art. 128 Prüfung des Angebots
 
-<sup>1</sup> Der Anbieter muss das Angebot vor der Veröffentlichung einer von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a*Absatz 1 RAG[^53] zugelassenen Prüfgesellschaft oder einem Wertpapierhaus zur Prüfung unterbreiten.
+<sup>1</sup> Der Anbieter muss das Angebot vor der Veröffentlichung einer von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a*Absatz 1 RAG[^60] zugelassenen Prüfgesellschaft oder einem Wertpapierhaus zur Prüfung unterbreiten.
 
 <sup>2</sup> Die Prüfstelle prüft, ob das Angebot dem Gesetz und den Ausführungsbestimmungen entspricht.
 
@@ -1592,7 +1602,7 @@ Die Übernahmekommission erlässt zusätzliche Bestimmungen über:
 - a. die Voranmeldung eines Angebots vor seiner Veröffentlichung;
 - b. den Inhalt und die Veröffentlichung des Angebotsprospekts sowie über die Bedingungen, denen ein Angebot unterworfen werden kann;
 - c. die Regeln der Lauterkeit für öffentliche Kaufangebote;
-- d. die Prüfung des Angebots durch eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 RAG[^54] zugelassene Prüfgesellschaft oder einen Wertpapierhaus;
+- d. die Prüfung des Angebots durch eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 RAG[^61] zugelassene Prüfgesellschaft oder einen Wertpapierhaus;
 - e. die Angebotsfrist und deren Verlängerung, die Bedingungen des Widerrufs und der Änderungen des Angebots sowie die Rücktrittsfrist für den Verkäufer;
 - f. das Handeln in gemeinsamer Absprache mit Dritten;
 - g. ihr Verfahren.
@@ -1682,7 +1692,7 @@ Die Übernahmekommission kann in berechtigten Fällen Ausnahmen von der Angebots
 
 ###### Art. 139 Verfahren vor der Übernahmekommission
 
-<sup>1</sup> Für das Verfahren der Übernahmekommission gelten unter Vorbehalt der nachfolgenden Ausnahmen die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^55].
+<sup>1</sup> Für das Verfahren der Übernahmekommission gelten unter Vorbehalt der nachfolgenden Ausnahmen die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^62].
 
 <sup>2</sup>
 
@@ -1708,7 +1718,7 @@ Im Verfahren in Übernahmesachen haben Parteistellung:
 
 ###### Art. 141 Beschwerdeverfahren vor dem Bundesverwaltungsgericht
 
-<sup>1</sup> Gegen Entscheide der FINMA in Übernahmesachen kann nach Massgabe des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^56] beim Bundesverwaltungsgericht Beschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide der FINMA in Übernahmesachen kann nach Massgabe des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^63] beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerde ist innerhalb von zehn Tagen nach Eröffnung des Entscheids einzureichen. Sie hat keine aufschiebende Wirkung.
 
@@ -1722,9 +1732,9 @@ Im Verfahren in Übernahmesachen haben Parteistellung:
 
 Unzulässig handelt, wer eine Insiderinformation, von der er weiss oder wissen muss, dass es eine Insiderinformation ist, oder eine Empfehlung, von der er weiss oder wissen muss, dass sie auf einer Insiderinformation beruht:
 
-- a.[^57] dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen;
+- a.[^64] dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen;
 - b. einem anderen mitteilt;
-- c.[^58] dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten abzugeben.
+- c.[^65] dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten abzugeben.
 
 <sup>2</sup>
 
@@ -1740,7 +1750,7 @@ Der Bundesrat erlässt Vorschriften über die zulässige Verwendung von Insideri
 Unzulässig handelt, wer:
 
 - a. Informationen öffentlich verbreitet, von denen er weiss oder wissen muss, dass sie falsche oder irreführende Signale für das Angebot, die Nachfrage oder den Kurs von Effekten geben, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind;
-- b. Geschäfte oder Kauf- oder Verkaufsaufträge tätigt, von denen er weiss oder wissen muss, dass sie falsche oder irreführende Signale für das Angebot, die Nachfrage oder den Kurs von Effekten geben, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind.[^59]
+- b. Geschäfte oder Kauf- oder Verkaufsaufträge tätigt, von denen er weiss oder wissen muss, dass sie falsche oder irreführende Signale für das Angebot, die Nachfrage oder den Kurs von Effekten geben, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind.[^66]
 
 <sup>2</sup>
 
@@ -1760,7 +1770,7 @@ Bestehen hinreichende Anhaltspunkte dafür, dass eine Person ihren Meldepflichte
 
 ###### Art. 145 Aufsichtsinstrumente gemäss FINMAG
 
-Die Aufsichtsinstrumente nach den Artikeln 29 Absatz 1, 30, 32, 34 und 35 FINMAG[^60] sind auf sämtliche Personen anwendbar, welche die Artikel 120, 121, 124, 142 oder 143 dieses Gesetzes verletzen.
+Die Aufsichtsinstrumente nach den Artikeln 29 Absatz 1, 30, 32, 34 und 35 FINMAG[^67] sind auf sämtliche Personen anwendbar, welche die Artikel 120, 121, 124, 142 oder 143 dieses Gesetzes verletzen.
 
 ###### Art. 146 Auskunftspflicht
 
@@ -1782,7 +1792,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 <sup>2</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.
 
-<sup>3</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.[^61]
+<sup>3</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.[^68]
 
 <sup>4</sup> Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
 
@@ -1843,21 +1853,21 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als Organ oder Mitglied eines Leitungs- oder Aufsichtsorgans eines Emittenten oder einer den Emittenten beherrschenden oder von ihm beherrschten Gesellschaft oder als eine Person, die aufgrund ihrer Beteiligung oder aufgrund ihrer Tätigkeit bestimmungsgemäss Zugang zu Insiderinformationen hat, sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation:
 
-- a.[^62] dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen;
+- a.[^69] dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen;
 - b. einem anderen mitteilt;
-- c.[^63] dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten abzugeben.
+- c.[^70] dazu ausnützt, einem anderen eine Empfehlung zum Erwerb oder zur Veräusserung von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, oder zum Einsatz von daraus abgeleiteten Derivaten abzugeben.
 
 <sup>2</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer durch eine Handlung nach Absatz 1 einen Vermögensvorteil von mehr als einer Million Franken erzielt.
 
-<sup>3</sup> Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung, die ihm von einer Person nach Absatz 1 mitgeteilt oder abgegeben wurde oder die er sich durch ein Verbrechen oder Vergehen verschafft hat, dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben oder zu veräussern oder daraus abgeleitete Derivate einzusetzen.[^64]
+<sup>3</sup> Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung, die ihm von einer Person nach Absatz 1 mitgeteilt oder abgegeben wurde oder die er sich durch ein Verbrechen oder Vergehen verschafft hat, dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben oder zu veräussern oder daraus abgeleitete Derivate einzusetzen.[^71]
 
-<sup>4</sup> Mit Busse wird bestraft, wer nicht zu den Personen nach den Absätzen 1–3 gehört und sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen.[^65]
+<sup>4</sup> Mit Busse wird bestraft, wer nicht zu den Personen nach den Absätzen 1–3 gehört und sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine Insiderinformation oder eine darauf beruhende Empfehlung dazu ausnützt, Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen.[^72]
 
 ###### Art. 155 Kursmanipulation
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer in der Absicht, den Kurs von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, erheblich zu beeinflussen, um daraus für sich oder für einen anderen einen Vermögensvorteil zu erzielen:[^66]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer in der Absicht, den Kurs von Effekten, die an einem Handelsplatz oder DLT-Handelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, erheblich zu beeinflussen, um daraus für sich oder für einen anderen einen Vermögensvorteil zu erzielen:[^73]
 
 - a. wider besseren Wissens falsche oder irreführende Informationen verbreitet;
 - b. Käufe und Verkäufe von solchen Effekten tätigt, die beidseitig direkt oder indirekt auf Rechnung derselben Person oder zu diesem Zweck verbundener Personen erfolgen.
@@ -1924,7 +1934,7 @@ Der Bundesrat bestimmt, welche Derivatgeschäfte, die bei Inkrafttreten dieses G
 
 <sup>3</sup> Die Artikel 112–115 (Pflicht, über einen Handelsplatz oder ein organisiertes Handelssystem zu handeln), setzt er erst in Kraft, wenn dies nach der internationalen Entwicklung angezeigt ist.
 
-Inkrafttreten: 1. Januar 2016[^67] <br>Art. 112–115: 1. August 2017[^68]
+Inkrafttreten: 1. Januar 2016[^74] <br>Art. 112–115: 1. August 2017[^75]
 
 Anhang
 
@@ -1934,7 +1944,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^69]
+…[^76]
 
 [^1]: SR 101
 [^2]: BBl 2014 7483
@@ -1951,57 +1961,64 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^13]: SR 951.11
 [^14]: Heute: nach Art. 21 Bst. b NBG.
 [^15]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^16]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^17]: SR 954.1
-[^18]: SR 956.1
-[^19]: Ausdruck gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^20]: Fassung gemäss Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^21]: Artikel 8 Abs. 1 Bst. c und d sind nie in Kraft getreten.
-[^22]: SR 221.302
-[^23]: SR 950.1
-[^24]: Eingefügt durch Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^16]: Fassung gemäss Anhang Ziff. 9 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^17]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^18]: SR 954.1
+[^19]: SR 956.1
+[^20]: Ausdruck gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^21]: Eingefügt durch Anhang Ziff. 9 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^22]: Eingefügt durch Anhang Ziff. 9 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^23]: Eingefügt durch Anhang Ziff. 9 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^24]: Eingefügt durch Anhang Ziff. 9 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
 [^25]: Fassung gemäss Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^26]: SR 950.1
-[^27]: Eingefügt durch Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^28]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^29]: Eingefügt durch Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^30]: SR 954.1
-[^31]: SR 956.1
-[^32]: SR 950.1
-[^33]: SR 351.1
-[^34]: SR 221.302
-[^35]: SR 956.1
-[^36]: SR 220
-[^37]: SR 956.1
-[^38]: SR 952.0
-[^39]: Fassung gemäss Anhang Ziff. 3 des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^40]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^41]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^42]: SR 952.0
-[^43]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^44]: SR 954.1
-[^45]: SR 961.01
-[^46]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^47]: SR 831.40
-[^48]: SR 220
-[^49]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^50]: SR 220
-[^51]: SR 220
-[^52]: SR 220
-[^53]: SR 221.302
-[^54]: SR 221.302
-[^55]: SR 172.021
-[^56]: SR 173.32
-[^57]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^58]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^59]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^60]: SR 956.1
-[^61]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^62]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^63]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^26]: Artikel 8 Abs. 1 Bst. c und d sind nie in Kraft getreten.
+[^27]: SR 221.302
+[^28]: SR 950.1
+[^29]: Eingefügt durch Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^30]: Fassung gemäss Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^31]: SR 950.1
+[^32]: Eingefügt durch Anhang Ziff. 5 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^33]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^34]: Eingefügt durch Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^35]: SR 954.1
+[^36]: SR 956.1
+[^37]: SR 950.1
+[^38]: SR 351.1
+[^39]: SR 221.302
+[^40]: SR 956.1
+[^41]: SR 220
+[^42]: SR 956.1
+[^43]: SR 952.0
+[^44]: Fassung gemäss Anhang Ziff. 9 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^45]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^46]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^47]: Fassung gemäss Anhang Ziff. 9 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^48]: Fassung gemäss Anhang Ziff. 9 des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^49]: SR 952.0
+[^50]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^51]: SR 954.1
+[^52]: SR 961.01
+[^53]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^54]: SR 831.40
+[^55]: SR 220
+[^56]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^57]: SR 220
+[^58]: SR 220
+[^59]: SR 220
+[^60]: SR 221.302
+[^61]: SR 221.302
+[^62]: SR 172.021
+[^63]: SR 173.32
 [^64]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^65]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
 [^66]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^67]: BRB vom 25. Nov. 2015
-[^68]: V vom 5. Juli 2017 (AS 2017 3713).
-[^69]: Die Änderungen können unter AS 2015 5339 konsultiert werden.
+[^67]: SR 956.1
+[^68]: Fassung gemäss Anhang Ziff. II 18 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^69]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^70]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^71]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^72]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^73]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^74]: BRB vom 25. Nov. 2015
+[^75]: V vom 5. Juli 2017 (AS 2017 3713).
+[^76]: Die Änderungen können unter AS 2015 5339 konsultiert werden.
