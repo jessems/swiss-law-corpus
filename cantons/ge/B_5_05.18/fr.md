@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 5 05.18"
 title: "Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/218239/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31182"
 format: "pdf"
 ---
 
-rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant des ...
+rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant des fonctions ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er mai 2018
+Dernières modifications au 1er janvier 2023
 
 Règlement fixant le statut des
 membres du personnel exerçant
@@ -39,7 +39,7 @@ Champ d’application
 1 Les membres du personnel soumis aux dispositions de la loi générale relative au personnel de l’administration
 cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et exerçant des
 fonctions manuelles (groupe VI du catalogue des définitions de fonctions) :
-a) à la direction de l’entretien des routes(12) de la direction générale du génie civil;
+a)(16)
 b) au service de l’écologie de l’eau et au service du lac, de la renaturation des cours d'eau et de la pêche de
 la direction générale de l’eau;(15)
 c) au service du paysage et des forêts et au service de la biodiversité de la direction générale de l'agriculture
@@ -80,7 +80,7 @@ responsabilités supplémentaires exigés pendant les heures de travail donnant 
 
 Source SILGENEVE PUBLIC, 1
 
-rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant des ...
+rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant des fonctions ...
 2 Le forfait est maintenu en cas d’absence pour cause de maladie, accident, service militaire et vacances,
 
 conformément à l’article 49 du règlement fixant le statut des membres du personnel de l’administration
@@ -186,7 +186,7 @@ aux membres de son personnel et fixe la périodicité des renouvellements.
 compétent.
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant des ...
+rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant des fonctions ...
 Art. 8
 Vestiaires
 1 Les membres du personnel disposent de vestiaires et de locaux aménagés de façon à leur permettre la
@@ -212,7 +212,7 @@ Art. 11(9) Composition
 Conseil d’Etat et 6 représentants des membres du personnel.
 2 Chaque membre titulaire a un suppléant qui ne peut siéger qu’en l’absence du titulaire.
 3 La commission paritaire est présidée par un fonctionnaire rattaché à un autre département que le département
-de l’environnement, des transports et de l’agriculture (12) ou que le département de l’aménagement, du logement
+de l’environnement, des transports et de l’agriculture(12) ou que le département de l’aménagement, du logement
 et de l’énergie(12); le président et son suppléant sont désignés par le Conseil d’Etat. (11)
 4 Les membres de la commission paritaire sont choisis au sein de l’administration.
 5 Le secrétariat de la commission est assuré par l’office du personnel.
@@ -247,7 +247,7 @@ Art. 16
 
 Dispositions transitoires
 Personnel du département de l’environnement, des transports et de l’agriculture(12)
-1 Pour les membres du personnel en fonction avant le 1er juillet 1976, la limite d’âge est fixée à 62 ans révolus.
+1 Pour les membres du personnel en fonction avant le 1 er juillet 1976, la limite d’âge est fixée à 62 ans révolus.
 Toutefois, par décision prise par le département concerné dans chaque cas particulier, cette limite d’âge peut
 être abaissée à 60 ans révolus pour les membres du personnel pouvant bénéficier d’une pension de retraite. (9)
 2 Les membres du personnel dont la limite d’âge est fixée à 62 ans révolus peuvent être autorisés, sur préavis
@@ -257,7 +257,7 @@ du département concerné, à poursuivre leur activité au-delà de l’âge de 
 
 Source SILGENEVE PUBLIC, 3
 
-rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant des ...
+rsGE B 5 05.18: Règlement fixant le statut des membres du personnel exerçant des fonctions ...
 Commission paritaire
 4 La commission paritaire est désignée pour la première fois pour la période du 1 er juillet 1976 au 31 mars 1978.
 
@@ -290,6 +290,7 @@ n.t. : intitulé du règlement, 1/1, 11/3,
 13. n.t. : 1/1c
 14. n.t. : 13/1
 15. n.t. : 1/1b
+16. a. : 1/1a
 
 Date
 d'adoption
@@ -336,9 +337,11 @@ vigueur
 25.11.2015
 16.12.2015
 25.04.2018
+14.12.2022
 
 17.05.2016
 19.12.2015
 01.05.2018
+01.01.2023
 
 Source SILGENEVE PUBLIC, 4
