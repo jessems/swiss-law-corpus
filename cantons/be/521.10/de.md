@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.10"
 title: "Kantonale Bevölkerungsschutzverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/213305/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/253786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 521.10
 
 Kantonale Bevölkerungsschutzverordnung * (KBSV)
-vom 22.10.2014 (Stand 01.08.2021)
+vom 22.10.2014 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 90 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG)1),
@@ -77,8 +77,7 @@ der Dienstpflichtigen,
 der Freiwilligen.
 
 2 Begriffe
-Art. 2
-Vorsorge
+Art. 2 Vorsorge
 1
 Die Vorsorge umfasst alle Massnahmen, welche im Hinblick auf Katastrophen, Notlagen, Grossereignisse und Grossanlässe von Behörden und Führungsorganen auf allen Stufen sowie von Interventionsdiensten getroffen werden. Sie umfasst insbesondere
 a
@@ -97,13 +96,11 @@ die vorsorglichen Massnahmen, sofern eine unmittelbare Gefahr besteht
 und die normalen Verfahren und Prozesse nicht zeitgerecht ausreichen,
 die Bereithaltung von Material und Infrastruktur.
 
-Art. 3
-Einsatz
+Art. 3 Einsatz
 1
 Der Einsatz umfasst die Alarmierung, sämtliche Massnahmen zur Bewältigung von Katastrophen, Notlagen und Grossereignissen sowie unmittelbare
 Räumungsarbeiten, insbesondere Massnahmen zur Verhinderung von weiteren grösseren Schäden und zur behelfsmässigen Sicherstellung von überlebenswichtigen Infrastrukturen.
-Art. 4
-Instandstellung
+Art. 4 Instandstellung
 1
 Die Instandstellung nach einer Katastrophe oder einem Grossereignis umfasst alle übrigen Räumungsarbeiten sowie alle Massnahmen zur Wiederherstellung geordneter Verhältnisse.
 
@@ -207,8 +204,7 @@ die Führungsunterstützung zur Verfügung. *
 Die VKFO sind auf der kantonalen Alarmierungsplattform aufgeschaltet.
 
 3.4 Gemeinden
-Art. 8
-Gemeindeführungsorgane
+Art. 8 Gemeindeführungsorgane
 1
 Dem Gemeinderat steht das Gemeindeführungsorgan (GFO) oder das Regionale Führungsorgan (RFO) unter der Leitung einer Chefin oder eines Chefs zur
 Verfügung. Zur Unterstützung verfügt die Chefin oder der Chef über eine Stellvertreterin oder einen Stellvertreter sowie über eine Stabschefin oder einen
@@ -218,13 +214,11 @@ Stabschef.
 
 521.10
 
-Art. 9
-RFO
+Art. 9 RFO
 1
 Die Gemeinden bilden nach Möglichkeit und nach Auswertung der Gefahrenanalyse RFO. Dabei nehmen sie Rücksicht auf den Grenzverlauf der Verwaltungskreise. Die Gemeinden regeln die Ernennungen, die Zuständigkeiten, die
 Kompetenzen und die finanziellen Belange gemäss den Vorgaben des BSM.
-Art. 10
-Organisation GFO und RFO
+Art. 10 Organisation GFO und RFO
 1
 In den GFO und RFO zwingend vertreten sind die Leiterinnen und Leiter folgender Fachbereiche: *
 a * Führungsunterstützung,
@@ -261,19 +255,16 @@ Die GFO und RFO sind auf der kantonalen Alarmierungsplattform aufgeschaltet.
 
 4 Vorsorge
 4.1 Aufgaben und Zuständigkeiten
-Art. 11
-Gefahrenanalyse
+Art. 11 Gefahrenanalyse
 1
 Die Gemeinden erstellen und überarbeiten die Gefahrenanalyse periodisch
 aufgrund des sich verändernden Gefahrenpotenzials und nach den Vorgaben
 des BSM. Die zuständige Regierungsstatthalterin oder der zuständige Regierungsstatthalter und das BSM sind über alle Anpassungen der Gefahrenanalyse in Kenntnis zu setzen. *
-Art. 12
-Notfallplanungen
+Art. 12 Notfallplanungen
 1
 Gemeinden mit einem nachgewiesenen Gefahrenpotenzial erstellen insbesondere im Bereich der Naturgefahren Notfallplanungen nach den Vorgaben
 des BSM und aktualisieren diese laufend.
-Art. 13
-Einsatzbereitschaft der Führungsorgane
+Art. 13 Einsatzbereitschaft der Führungsorgane
 1
 Die Einsatzbereitschaft umfasst ein funktionierendes Alarmierungssystem, die
 Weiterbildung der Führungsorgane und die notwendige Infrastruktur.
@@ -281,8 +272,7 @@ Weiterbildung der Führungsorgane und die notwendige Infrastruktur.
 
 Die Chefinnen und Chefs der Führungsorgane sind verantwortlich für die
 Schulung der Angehörigen ihres Führungsorgans, stellen deren Einsatzbereitschaft sicher und prüfen diese periodisch.
-Art. 14
-Direktionen und Staatskanzlei
+Art. 14 Direktionen und Staatskanzlei
 1
 Die Direktionen und die Staatskanzlei sind verantwortlich für die angemessene Bereitschaft ihrer Verwaltungszweige und Fachpersonen.
 2
@@ -293,8 +283,7 @@ zur Aufbereitung von Entscheidungsgrundlagen zuhanden des Regierungsrates.
 
 Sie richten Bedürfnisse und Anträge bei Katastrophen und Notlagen, die nicht
 in den Zuständigkeitsbereich der Sicherheitsdirektion (SID) fallen und einer generellen Koordination bedürfen, an das KFO. *
-Art. 15
-Koordination der Vorbereitungsmassnahmen
+Art. 15 Koordination der Vorbereitungsmassnahmen
 1
 Die SID erhebt in Zusammenarbeit mit dem KFO, den Direktionen und der
 Staatskanzlei den Bedarf an Vorbereitungsmassnahmen in der kantonalen Verwaltung und unterbreitet dem Regierungsrat entsprechende Vorschläge zum
@@ -309,8 +298,7 @@ Beschluss. *
 Sie erstattet der Kantonsregierung über den Stand der Vorbereitungsmassnahmen regelmässig Bericht. *
 
 4.2 Alarmierung und Kommunikation
-Art. 16
-Kommunikationsmittel
+Art. 16 Kommunikationsmittel
 1
 Die Alarmierungs- und Übermittlungseinrichtungen im Sinne von Artikel 45
 KBZG setzen sich zusammen aus
@@ -334,8 +322,7 @@ den zusätzlichen Informationsmitteln.
 2
 Für die Mittel der Alarmierung gelten die Vorschriften des Bundes, der
 Kantonspolizei (KAPO) und des BSM. *
-Art. 17
-Kommunikationsnetze
+Art. 17 Kommunikationsnetze
 1
 Bei Katastrophen und in Notlagen sowie bei Grossereignissen sind so lange
 wie möglich die ordentlichen Kommunikationsnetze einzusetzen.
@@ -367,9 +354,7 @@ Art. 18–19 *
 
 8
 
-Art. 20
-
-Zuständigkeit
+Art. 20 Zuständigkeit
 1 SID *
 1
 Die zuständigen Stellen der SID sind in Zusammenarbeit mit den betroffenen
@@ -389,8 +374,7 @@ das Zulassungsverfahren,
 den Anschluss und den Betrieb,
 die Kostentragung.
 
-Art. 21
-2 BSM
+Art. 21 2 BSM
 1
 Das BSM ist die kantonale Koordinationsstelle für die Sirenenalarmierungssysteme des Bundes.
 2
@@ -400,20 +384,14 @@ Es erlässt zusammen mit der KAPO die Vorgaben für die Auslösung der Sirenen u
 
 …*
 
-Art. 22
-3 KAPO *
+Art. 22 3 KAPO *
 1
 Die KAPO erlässt in Absprache mit den für die Einsatzorganisationen zuständigen kantonalen Stellen die notwendigen technischen Vorgaben für das Aufgebot sowie die Alarmierung von Einsatzkräften und Führungsorganen, die gesicherte Übermittlung und den Sicherheitsfunk. *
-Art. 23 *
-
-…
-
-Art. 24
-Anschluss an die Alarmierungs- und Übermittlungseinrichtungen
+Art. 23 * …
+Art. 24 Anschluss an die Alarmierungs- und Übermittlungseinrichtungen
 1
 Amtsstellen, Führungsorgane, die Partnerorganisationen des Bevölkerungsschutzes sowie weitere mit Leistungsvereinbarung eingebundene Organisationen sind im Rahmen ihrer gesetzlichen Aufgaben und auf ihre Kosten zum Anschluss an die Alarmierungs- und die Übermittlungseinrichtungen verpflichtet.
-Art. 25
-Alarmierung der Bevölkerung
+Art. 25 Alarmierung der Bevölkerung
 1
 Unter Vorbehalt der Vorschriften des Bundes sind folgende Stellen berechtigt,
 die Alarmierung der Bevölkerung in ihrem Zuständigkeitsgebiet auszulösen:
@@ -439,26 +417,22 @@ ICARO-Meldung zu bedienen. *
 
 In Ausnahmefällen kann die Auslösung auch lokal erfolgen. In diesem Fall ist
 die Einsatzzentrale der KAPO unverzüglich zu informieren und mit den benötigten Angaben zur Erstellung einer ICARO-Meldung zu bedienen. *
-Art. 26
-Besondere Verbindungen
+Art. 26 Besondere Verbindungen
 1
 Die KAPO unterhält für Meldungen der Nationalen Alarmzentrale, der anderen Kantone und der Werke mit grossem Gefahrenpotenzial besondere Verbindungen. *
 
 4.3 Ausbildung, Einsatzbereitschaft und Zusammenarbeit
-Art. 27
-Standards
+Art. 27 Standards
 1
 Die Partnerorganisationen des Bevölkerungsschutzes legen gemeinsame
 Standards zur Zusammenarbeit (Führungssprache, Material usw.) fest.
 2
 
 Dabei sind die Vorgaben bzw. Standards der Regierungskonferenz Militär, Zivilschutz und Feuerwehr, der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren und der Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren angemessen zu berücksichtigen.
-Art. 28
-Führungsausbildung
+Art. 28 Führungsausbildung
 1
 Das KFO koordiniert zusammen mit den Partnerorganisationen des Bevölkerungsschutzes und mit den zuständigen Organen des Bundes die Führungsausbildungen im Rahmen dieser Verordnung.
-Art. 29
-KFO und VKFO
+Art. 29 KFO und VKFO
 1
 Das BSM stellt die Ausbildung des KFO sicher und koordiniert die Ausbildung
 des Personals gemäss Artikel 1 Absatz 4 im Bereich des Bevölkerungsschutzes. *
@@ -474,8 +448,7 @@ Es bietet kostenlose Ausbildungen und Übungen für VKFO an. *
 
 10
 
-Art. 30
-GFO und RFO *
+Art. 30 GFO und RFO *
 1
 Das BSM bietet Ausbildungsangebote für GFO und RFO an. *
 2
@@ -486,8 +459,7 @@ RFO und formuliert dazu die notwendigen fachlichen Vorgaben. *
 
 Es teilt den Gemeinden und den Regierungsstatthalterinnen und Regierungsstatthaltern die Ergebnisse der Überprüfungen mit und schlägt Massnahmen
 zur allfälligen Mängelbehebung vor. *
-Art. 31
-Dienstleistungen zu Gunsten Dritter
+Art. 31 Dienstleistungen zu Gunsten Dritter
 1
 Das BSM kann zu Gunsten Dritter Dienstleistungen im Bereich der Ausbildung anbieten.
 2
@@ -495,8 +467,7 @@ Das BSM kann zu Gunsten Dritter Dienstleistungen im Bereich der Ausbildung anbie
 Der Aufwand ist kostendeckend zu verrechnen.
 
 5 Einsatz
-Art. 32
-KFO
+Art. 32 KFO
 1
 Bei Gefährdungen oder Ereignissen gemäss Artikel 9 KBZG oder subsidiär
 auf Ersuchen von Verwaltungskreisen setzt der Regierungsrat das KFO ein.
@@ -514,8 +485,7 @@ vollzogen werden, kann auf den Einsatz des KFO verzichtet werden.
 Sind für lokale oder regionale Ereignisse kantonale Mittel oder Bundesmittel
 zur Bewältigung notwendig, koordiniert das KFO selbständig und informiert den
 Regierungsrat bei der nächsten sich bietenden Gelegenheit.
-Art. 33
-Zuständigkeiten vor dem Einsatz des KFO
+Art. 33 Zuständigkeiten vor dem Einsatz des KFO
 1
 Solange das KFO nicht im Einsatz steht, koordiniert
 a
@@ -539,8 +509,7 @@ es koordiniert die überörtliche Hilfe der Mittel des Zivilschutzes.
 
 c
 
-Art. 34
-Katastrophen und Grossereignisse
+Art. 34 Katastrophen und Grossereignisse
 1
 Bei Katastrophen und Grossereignissen übernimmt die KAPO die Gesamteinsatzleitung bzw. die Einsatzkoordination «Front», bis die Verantwortung nach
 vorgängiger Absprache an das zuständige Führungsorgan übergeben werden
@@ -560,8 +529,7 @@ Koordination der Ereignisbewältigung an das zuständige Führungsorgan.
 
 Sie kann Führungsorgane zur Unterstützung beiziehen.
 
-Art. 35
-Grossanlässe
+Art. 35 Grossanlässe
 1
 Sind bei Grossanlässen Bereitschaft und Einsätze der Partnerorganisationen
 des Bevölkerungsschutzes über die örtlichen/regionalen Einsatzkräfte hinaus
@@ -573,8 +541,7 @@ kantonsseitige Führungsorganisation fest. Sie oder er bringt diese dem Regierun
 
 Bei Katastrophen und Grossereignissen während einem Grossanlass wird in
 der gemäss Absatz 1 festgelegten Führungsorganisation gearbeitet. Die Einsatzleitung richtet sich nach Artikel 34.
-Art. 36
-Lage
+Art. 36 Lage
 1
 Die im Einsatz stehenden Führungsorgane aller Stufen informieren die unterund übergeordneten Stellen sowie die benachbarten Regionen laufend über
 die Entwicklung der Lage.
@@ -587,13 +554,11 @@ Entwicklung der Lage in ihrem Verwaltungskreis.
 
 12
 
-Art. 37
-Information
+Art. 37 Information
 1
 Der Regierungsrat bestimmt bei Katastrophen, in Notlagen und bei Grossereignissen im Aufgabenbereich mehrerer Direktionen die Zuständigkeiten und
 regelt die Kommunikation.
-Art. 38
-Delegierte oder Delegierter des Regierungsrates
+Art. 38 Delegierte oder Delegierter des Regierungsrates
 1
 Die Delegierte oder der Delegierte des Regierungsrates für Katastrophen und
 Notlagen stellt die Verbindung des KFO zum Regierungsrat sowie zu den Direktionen sicher und sorgt für die Bearbeitung von dringlichen Regierungsbeschlüssen und direktionsübergreifenden Geschäften.
@@ -603,10 +568,9 @@ Im Einsatz gehört sie oder er dem Führungsstab des KFO sowie den Sonderstäben
 
 6 Partnerorganisationen und Fachbereiche
 6.1 Gesundheitswesen
-Art. 39
-Grundsätze
+Art. 39 Grundsätze
 1
-Die gemäss Spitalversorgungsgesetz vom 13. Juni 2013 (SPVG) 1) zuständigen Institutionen schaffen Voraussetzungen, dass Patientinnen und Patienten
+Die gemäss Spitalversorgungsgesetz vom 13. Juni 2013 (SPVG) 2) zuständigen Institutionen schaffen Voraussetzungen, dass Patientinnen und Patienten
 auch bei Katastrophen und in Notlagen nach Möglichkeit
 a
 b
@@ -617,14 +581,12 @@ betreut werden können,
 spätestens nach sechs Stunden in ein Spital eingewiesen werden,
 innert 24 Stunden in einem Spital behandelt werden.
 
-Art. 40
-Medizinisches Laienpersonal
+Art. 40 Medizinisches Laienpersonal
 1
 Bei Katastrophen und in Notlagen können neben dem ordentlichen medizinischen und paramedizinischen Berufspersonal Personen eingesetzt werden,
 welche sanitätsdienstlich ausgebildet sind und für Betreuungs- sowie
 Assistenzaufgaben eingesetzt werden können.
-Art. 41
-Koordinierter Sanitätsdienst
+Art. 41 Koordinierter Sanitätsdienst
 1
 Das Gesundheitsamt plant und leitet den Koordinierten Sanitätsdienst. *
 2
@@ -632,7 +594,7 @@ Das Gesundheitsamt plant und leitet den Koordinierten Sanitätsdienst. *
 Es koordiniert unter Mithilfe der Sanitätsnotrufzentrale (SNZ) die Belegung
 von Spitalbetten und Behandlungsplätzen bei Katastrophen, in Notlagen und
 bei Grossereignissen. *
-1)
+2)
 
 BSG 812.11
 
@@ -643,8 +605,7 @@ BSG 812.11
 3
 
 Es plant und koordiniert die sanitätsdienstliche Einsatzführung in Zusammenarbeit mit den Rettungsdiensten. *
-Art. 42
-Vertretung Gesundheitswesen im KFO
+Art. 42 Vertretung Gesundheitswesen im KFO
 1
 Die Vertretung des Gesundheitswesens im Führungsstab des KFO ist verantwortlich für die personelle und materielle Sicherstellung der für die Aktionsräume notwendigen Mittel und Infrastrukturen analog zum Normalfall.
 2
@@ -655,8 +616,7 @@ freien Arzt- und Spitalwahl.
 
 Ihr steht zur Erfüllung ihrer Aufgaben Personal der Gesundheits-, Sozial- und
 Integrationsdirektion (GSI) und die SNZ zur Verfügung. *
-Art. 43
-Schulung
+Art. 43 Schulung
 1
 Das Gesundheitsamt sorgt für die Aus- und Weiterbildung des Personals für
 Katastrophen, Notlagen und Grossereignisse. *
@@ -664,8 +624,7 @@ Katastrophen, Notlagen und Grossereignisse. *
 
 Es verpflichtet die Rettungsdienste, die Spitäler, die Kliniken und die Heime
 zur Zusammenarbeit.
-Art. 44
-GSI *
+Art. 44 GSI *
 1
 Die GSI sorgt im Interesse der Versorgungssicherheit für die Bereitstellung
 der erforderlichen personellen Mittel sowie für die ärztliche Notfallorganisation
@@ -681,8 +640,7 @@ Sie bestimmt die Art und Menge der Medikamente und Verbrauchsmaterialien.
 Sie plant und koordiniert die rettungsdienstlichen Vorhalteleistungen für die
 Bewältigung von Katastrophen, Notlagen und Grossereignissen. Sie schliesst
 mit den Regionalen Rettungsdiensten entsprechende Leistungsverträge ab. *
-Art. 45
-Spitäler, Kliniken und Rettungsdienste
+Art. 45 Spitäler, Kliniken und Rettungsdienste
 1
 Die Spitäler, Kliniken und Rettungsdienste erstellen einen Notfall- und Katastrophenplan für die Bewältigung von Katastrophen, Notlagen und Grossereignissen und stellen die dazu erforderlichen Mittel und Infrastrukturen bereit.
 2
@@ -704,8 +662,7 @@ Gemeinden und des Kantons geleistet.
 Die GVB regelt zusammen mit dem BSM die Schnittstellen und die Ablösung.
 
 6.3 Psychologische und seelsorgerliche Nothilfe und Betreuung (CareTeam)
-Art. 47
-Aufgabe und Einsatz
+Art. 47 Aufgabe und Einsatz
 1
 Die psychologische und seelsorgerliche erste Hilfe oder Nothilfe bei traumatisierenden Alltagsereignissen, Grossereignissen, Katastrophen und in Notlagen
 umfasst
@@ -718,8 +675,7 @@ die psychische Gesunderhaltung von Einsatzkräften,
 die Unterstützung bei der Vermittlung einer allfälligen Nachbetreuung.
 2
 Eine allfällige Nachbetreuung der Betroffenen erfolgt im Rahmen des ordentlichen Gesundheitswesens und der seelsorgerlichen Strukturen durch entsprechende Fachpersonen und -institutionen.
-Art. 48
-Zuständigkeit und Organisation
+Art. 48 Zuständigkeit und Organisation
 1
 Das BSM betreibt eine Geschäftsstelle für die nötigen Vorbereitungs- und Koordinationsmassnahmen zur Sicherstellung der psychologischen und seelsorgerlichen ersten Hilfe.
 2
@@ -727,8 +683,7 @@ Das BSM betreibt eine Geschäftsstelle für die nötigen Vorbereitungs- und Koor
 Dieser obliegen die Führung, Rekrutierung sowie die Aus- und Weiterbildung
 des für die Nothilfe und Betreuung eingesetzten Care-Teams des Kantons
 Bern.
-Art. 49
-Dienstleistung im Care-Team
+Art. 49 Dienstleistung im Care-Team
 1
 Die Mitglieder des Care-Teams leisten ihren Dienst in der Regel im Rahmen
 von Militär- oder Schutzdienstleistungen.
@@ -741,28 +696,24 @@ von Militär- oder Schutzdienstleistungen.
 
 Nicht dienstpflichtige Mitglieder des Care-Teams werden unter Vorbehalt von
 Artikel 33 des Bundesgesetzes vom 20. Dezember 2019 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz,
-BZG)1) und Artikel 3 der Kantonalen Zivilschutzverordnung vom 3. Dezember
-2014 (KZSV)2) als Freiwillige in den Zivilschutz eingeteilt. *
+BZG)3) und Artikel 3 der Kantonalen Zivilschutzverordnung vom 3. Dezember
+2014 (KZSV)4) als Freiwillige in den Zivilschutz eingeteilt. *
 
 6.4 Betreuung Schutz suchender Personen
-Art. 50
-Schutz suchende Personen
+Art. 50 Schutz suchende Personen
 1
 Schutz suchende Personen sind Zivilpersonen, die infolge einer Katastrophe,
 Notlage oder eines Grossereignisses obdachlos sind und betreut werden müssen.
-Art. 51
-Auftrag
+Art. 51 Auftrag
 1
 Die Betreuung umfasst die Zuweisung einer Unterkunft, die Verpflegung, die
 Bekleidung, sanitätsdienstliche Massnahmen sowie die Sorge für das Wohlergehen der beherbergten Personen.
-Art. 52
-Gemeinden
+Art. 52 Gemeinden
 1
 Die Gemeinden sind bei Katastrophen, Notlagen und Grossereignissen für die
 Unterbringung und Betreuung von Schutz suchenden Zivilpersonen zuständig
 und stellen dafür ihre geeignete Infrastruktur zur Verfügung.
-Art. 53
-Beteiligte Stellen
+Art. 53 Beteiligte Stellen
 1
 Bei der Betreuung Schutz suchender Personen arbeiten zusammen
 a
@@ -781,8 +732,8 @@ Die SID ist zuständig für die Erarbeitung und den Vollzug der Betreuungskonzep
 Sie berät die Vollzugsorgane und unterstützt die Schulung der Kader und der
 Fachpersonen.
 
-1)
-2)
+3)
+4)
 
 SR 520.1
 BSG 521.11
@@ -791,8 +742,7 @@ BSG 521.11
 
 16
 
-Art. 54
-Vorbereitung
+Art. 54 Vorbereitung
 1
 Die Aufnahme und Unterbringung von Schutz suchenden Personen basieren
 grundsätzlich auf bestehenden Strukturen und Einrichtungen und sind auf allen
@@ -847,23 +797,22 @@ Landesversorgung (RDWL).
 
 7.2 Organisation, Aufgaben und Zuständigkeiten der Organe auf Stufe
 Kanton
-Art. 57
-Organisation WL *
+Art. 57 Organisation WL *
 1
 Die WL ist Teil des Aufgabengebiets des KFO. *
 2
 
 Sie fasst situationsgerecht und nach dem Baukastenprinzip einzelne oder alle
 Verantwortlichen der Bereiche in einer Organisationseinheit des KFO zusammen. *
-Art. 57a * KDWL
+Art. 57a *
+KDWL
 1
 Die SID bezeichnet eine oder einen KDWL.
 2
 
 Diese oder dieser ist Mitglied im KFO.
 
-Art. 58
-Aufgaben der oder des KDWL *
+Art. 58 Aufgaben der oder des KDWL *
 1
 Der oder dem KDWL obliegen *
 a * die Planung, Vorbereitung, Anordnung und Durchführung sämtlicher Aufgaben und Massnahmen in allen Bereichen der WL in kantonaler Zuständigkeit oder im Auftrag des Bundes, unter Vorbehalt der nachstehenden
@@ -872,15 +821,12 @@ b * die Koordination der Tätigkeiten der Organe der WL mit Weisungsrecht,
 unter Vorbehalt der sachlichen Zuständigkeit der Direktionen,
 c * die Ausbildung und Information der RDWL, allenfalls unter Beizug von
 aussenstehenden Ausbildnerinnen und Ausbildnern.
-Art. 59
-Direktionen, Staatskanzlei
+Art. 59 Direktionen, Staatskanzlei
 1
 Die Direktionen und die Staatskanzlei bezeichnen für jeden Teilbereich der
 WL die Verantwortlichen, die für die Umsetzung der Massnahmen der WL nach
 den Vorgaben des oder der KDWL sorgen. *
-Art. 60 *
-
-…
+Art. 60 * …
 
 521.10
 
@@ -888,8 +834,7 @@ Art. 60 *
 
 7.3 Organisation, Aufgaben und Zuständigkeiten der Organe auf Stufe
 Gemeinden
-Art. 61
-Organisation WL auf regionaler Ebene *
+Art. 61 Organisation WL auf regionaler Ebene *
 1
 Die RFO bezeichnen RDWL und legen deren Aufgaben nach Vorgaben der
 oder des KDWL fest. *
@@ -897,8 +842,7 @@ oder des KDWL fest. *
 
 …*
 
-Art. 62
-Aufgaben der RDWL *
+Art. 62 Aufgaben der RDWL *
 1
 Die RDWL vollziehen in ihren Zuständigkeitsbereichen die von der oder vom
 KDWL angeordneten Massnahmen. *
@@ -907,8 +851,7 @@ KDWL angeordneten Massnahmen. *
 …*
 
 7.4 Ausbildung
-Art. 63
-KDWL *
+Art. 63 KDWL *
 1
 Die oder der KDWL sowie ihre bzw. seine Stellvertretungen besuchen die
 fachspezifischen Aus- und Weiterbildungsveranstaltungen des Bundes. *
@@ -916,8 +859,7 @@ fachspezifischen Aus- und Weiterbildungsveranstaltungen des Bundes. *
 
 …*
 
-Art. 64
-RDWL *
+Art. 64 RDWL *
 1
 Das BSM bildet die RDWL sowohl in der Vorbereitungsphase als auch im
 Vorfeld einer Interventionsphase aus. *
@@ -928,8 +870,7 @@ für zivile Führungsorgane und in spezifischen Veranstaltungen für ihren Fachb
 
 8 Schutzbauten, Ersatzbeiträge und Ersatzbeitragsfonds
 8.1 Schutzraumbau, -anpassung und -aufhebung
-Art. 65
-Gesuche zum Schutzraumbau
+Art. 65 Gesuche zum Schutzraumbau
 1
 Die Bauherrschaft reicht im Rahmen des Baubewilligungsverfahrens die
 Schutzraumbaugesuche oder Schutzraumbefreiungsgesuche nach den Vorgaben des BSM ein.
@@ -949,7 +890,8 @@ b
 die Eigentümerin oder den Eigentümer der Neubaute zum Zeitpunkt der
 Schnurgerüstabnahme.
 
-Art. 65a * Steuerung des Schutzraumbaus und Zuweisung der Bevölkerung
+Art. 65a *
+Steuerung des Schutzraumbaus und Zuweisung der Bevölkerung
 1
 Für die Steuerung des Schutzraumbaus werden Beurteilungsgebiete festgelegt. In der Regel bildet jede Gemeinde ein Beurteilungsgebiet.
 2
@@ -960,8 +902,7 @@ das BSM auf die Vorgaben des Bundes.
 
 Ein Beurteilungsgebiet verfügt über ein Schutzplatzüberangebot, wenn die
 Schutzplatzbilanz 120 Prozent oder mehr beträgt.
-Art. 66
-Beurteilung der Schutzraumbaupflicht
+Art. 66 Beurteilung der Schutzraumbaupflicht
 1
 Massgebend für die Festlegung der Schutzraumbaupflicht sind die Anzahl
 Zimmer gemäss Baugesuch sowie die Schutzplatzbilanz der Beurteilungsgebiete. *
@@ -970,19 +911,16 @@ Zimmer gemäss Baugesuch sowie die Schutzplatzbilanz der Beurteilungsgebiete. *
 In Gemeinden mit weniger als 1000 Einwohnerinnen und Einwohnern sind
 auch bei Wohnhäusern mit weniger als 38 Zimmern Schutzräume zu erstellen,
 sofern die Schutzplatzbilanz des Beurteilungsgebiets unter 120 Prozent liegt. *
-Art. 67
-Kulturgüterschutz
+Art. 67 Kulturgüterschutz
 1
 Bei Bauvorhaben sind die Eigentümerinnen und Eigentümer sowie Besitzerinnen und die Besitzer von beweglichen Kulturgütern im Rahmen der technischen Möglichkeiten verpflichtet, Kulturgüterschutzräume zu erstellen oder zu
 dulden.
-Art. 68
-Anpassung von Schutzräumen
+Art. 68 Anpassung von Schutzräumen
 1
 Die Gesuche um Anpassung von privaten und öffentlichen Schutzräumen
 sind über die Gemeinde beim BSM einzureichen. Das BSM entscheidet nach
 Vorgaben des Bundes und auf Antrag der Gemeinden über die Gesuche.
-Art. 69
-Aufhebung von Schutzräumen
+Art. 69 Aufhebung von Schutzräumen
 1
 Die Gesuche um Aufhebung von privaten und öffentlichen Schutzräumen sind
 über die Gemeinde beim BSM einzureichen.
@@ -999,8 +937,7 @@ Gemeinde über die Gesuche.
 20
 
 8.2 Schlusskontrolle und periodische Schutzraumkontrolle (PSK)
-Art. 70
-Schlusskontrollen bei neuen und erneuerten Schutzräumen *
+Art. 70 Schlusskontrollen bei neuen und erneuerten Schutzräumen *
 1
 Die Schlusskontrolle der neu erstellten oder erneuerten privaten Schutzräume
 und die Durchsetzung der Mängelbehebung erfolgt durch die Gemeinde. *
@@ -1011,9 +948,7 @@ Die Gemeinde meldet den Vollzug an das BSM.
 3
 
 Die Schlusskontrolle der öffentlichen Schutzräume und der Kulturgüterschutzräume sowie die Durchsetzung der Mängelbehebung erfolgen durch das BSM.
-Art. 71
-
-Regelung der Einsatzbereitschaft und des Vollzugs der Steuerung
+Art. 71 Regelung der Einsatzbereitschaft und des Vollzugs der Steuerung
 des Schutzraumbaus
 1
 Die Gemeinden sind verantwortlich, dass unter Berücksichtigung der Vorgaben von Bund und Kanton die Einsatzbereitschaft der baulichen und technischen Infrastruktur sowie der personellen und materiellen Mittel im Bereich der
@@ -1022,8 +957,7 @@ Schutzbauten geregelt werden.
 
 Sie regeln den Vollzug der Massnahmen zur Steuerung des Schutzraumbaus
 und zur Werterhaltung und Betriebsbereitschaft von Schutzräumen und -anlagen.
-Art. 72
-Periodische Schutzraumkontrolle (PSK)
+Art. 72 Periodische Schutzraumkontrolle (PSK)
 1
 Die Gemeinden bereiten die PSK vor, führen sie nach den Vorgaben des
 Bundes und des BSM durch und reichen deren Ergebnis beim BSM ein. *
@@ -1036,8 +970,7 @@ Vorgehen fest.
 Es darf nur durch das BSM geschultes Kontrollpersonal eingesetzt werden.
 
 8.3 Zuweisungsplanung
-Art. 73
-Grundsatz
+Art. 73 Grundsatz
 1
 Die Gemeinden aktualisieren die Grundlagen für die Zuweisungsplanung laufend und stellen sicher, dass die Zuweisungsplanung dem BSM innert einer
 Frist von drei Monaten zur Verfügung gestellt werden kann. *
@@ -1053,22 +986,20 @@ Sie kann nur in vollwertige und erneuerbare Schutzräume erfolgen. *
 
 521.10
 
-Art. 74
-Industrie- und Gewerbegebäude
+Art. 74 Industrie- und Gewerbegebäude
 1
 Die für den Arbeitsbereich (z.B. Industrie- und Gewerbegebäude) erstellten
 Schutzräume können durch die Gemeinde berücksichtigt werden, sofern eine
 Zuweisung der Bevölkerung möglich und zumutbar ist und die Bedingungen
 des Betriebes dies zulassen.
-Art. 75
-Ferienhäuser und Ferienwohnungen
+Art. 75 Ferienhäuser und Ferienwohnungen
 1
 Ferienhäuser und Gebäude mit Ferienwohnungen unterliegen wie normale
 Wohnhäuser der Schutzraumbau- oder Ersatzbeitragspflicht gemäss Artikel 61
 Absatz 2 BZG. *
 2
 
-Verfügt der Schutzraum eines Ferienhauses oder eines Gebäudes mit Ferienwohnungen über mehr als fünf Schutzplätze, so kann er unter Abzug von min destens zwei Schutzplätzen für die Eigentümerinnen und Eigentümer des Ferienhauses oder jeder Ferienwohnung an die Schutzplatzbilanz der Gemeinde
+Verfügt der Schutzraum eines Ferienhauses oder eines Gebäudes mit Ferienwohnungen über mehr als fünf Schutzplätze, so kann er unter Abzug von mindestens zwei Schutzplätzen für die Eigentümerinnen und Eigentümer des Ferienhauses oder jeder Ferienwohnung an die Schutzplatzbilanz der Gemeinde
 angerechnet und für die Zuweisung der ständigen Wohnbevölkerung verwendet werden. *
 3
 
@@ -1092,30 +1023,27 @@ Das Inkasso der Ersatzbeiträge erfolgt durch das BSM. Dieses äufnet damit
 einen Ersatzbeitragsfonds.
 
 8.4.2 Verwaltung des Ersatzbeitragsfonds
-Art. 77 *
-
-…
+Art. 77 * …
 
 521.10
 
 22
 
-Art. 78
-Grundsatz *
+Art. 78 Grundsatz *
 1
-Beim Ersatzbeitragsfonds handelt es sich um eine Spezialfinanzierung gemäss Artikel 14 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)1). Die Verwaltung obliegt dem BSM. *
+Beim Ersatzbeitragsfonds handelt es sich um einen Fonds gemäss Artikel 53
+des Finanzhaushaltsgesetzes vom 15. Juni 2022 (FHG)5). Die Verwaltung obliegt dem BSM. *
 2
 
 Die Budgetierung erfolgt im Rahmen des Aufgaben- und Finanzplans sowie
-des Voranschlags. Die Rechnungslegung erfolgt gemäss Artikel 5 FLG. Die
-Spezialfinanzierung wird im Geschäftsbericht thematisiert. *
+des Budgets. Die Rechnungslegung erfolgt gemäss Artikel 40 bis 42 FHG. Der
+Fonds wird im Geschäftsbericht thematisiert. *
 3
 
 Die dem Kanton durch die Verwaltung des Ersatzbeitragsfonds entstehenden
 Kosten gehen zulasten des Fonds. Der Regierungsrat legt eine entsprechende
-Pauschalentschädigung gemäss Artikel 14 Absatz 5 FLG durch Beschluss fest.
-Art. 79
-Direktionsverordnung *
+Pauschalentschädigung gemäss Artikel 73 Absatz 2 der Finanzhaushaltsverordnung vom 16. November 2022 (FHaV)6) durch Beschluss fest. *
+Art. 79 Direktionsverordnung *
 1
 Die SID regelt die Einzelheiten des Ersatzbeitragsfonds in einer Direktionsverordnung. Diese enthält namentlich ergänzende Bestimmungen zu *
 a
@@ -1127,27 +1055,24 @@ den Entnahmen aus dem Ersatzbeitragsfonds,
 der Verwendung der Ersatzbeiträge.
 
 8.4.3 Entnahmen aus dem Ersatzbeitragsfonds
-Art. 80
-Genehmigung der Entnahmen
+Art. 80 Genehmigung der Entnahmen
 1
 Entnahmen aus dem Ersatzbeitragsfonds zugunsten von Gemeinden, Zivilschutzorganisationen und Privaten sind vorgängig durch das BSM durch Verfügung zu genehmigen und durch die ausgabenbefugte Stelle zu bewilligen. *
 2
 
 Entnahmen des BSM aus dem Ersatzbeitragsfonds sind durch die SID durch
 Verfügung zu bewilligen. *
-Art. 81
-Ausgabenbefugnisse
+Art. 81 Ausgabenbefugnisse
 1
 Die Ausgabenbefugnisse für Entnahmen aus dem Ersatzbeitragsfonds richten
-sich nach Artikel 81 KBZG und Artikel 152 der Verordnung vom 3. Dezember
-2003 über die Steuerung von Finanzen und Leistungen (FLV) 2). Die Ausgabenbefugnisse des Regierungsrates werden an die SID übertragen. Diese kann
-ihre Ausgabenbefugnisse gemäss Artikel 153 FLV an das BSM delegieren. *
+sich nach Artikel 81 KBZG und Artikel 36 FHaV. Die Ausgabenbefugnisse des
+Regierungsrates werden an die SID übertragen. Diese kann ihre Ausgabenbefugnisse gemäss Artikel 37 FHaV an das BSM delegieren. *
 2
 
 Entnahmen aus dem Ersatzbeitragsfonds können nur solange erfolgen, als
 dass dieser über die entsprechenden Mittel verfügt. Vorschüsse aus der Laufenden Rechnung sind nicht zulässig. *
-1)
-2)
+5)
+6)
 
 BSG 620.0
 BSG 621.1
@@ -1159,8 +1084,7 @@ BSG 621.1
 
 …*
 
-Art. 82
-Gesuchsberechtigte und Gesuchsform
+Art. 82 Gesuchsberechtigte und Gesuchsform
 1
 Gesuche für eine Entnahme aus dem Ersatzbeitragsfonds können eingereicht
 werden durch
@@ -1188,12 +1112,8 @@ Nach Abschluss baulicher Massnahmen ist dem BSM eine Abrechnung einzureichen.
 
 Entnahmen müssen innerhalb eines Jahres seit Rechnungsstellung bzw. bei
 Bauvorhaben ab Kreditabrechnung beim BSM beantragt werden. *
-Art. 83 *
-
-…
-
-Art. 84
-Zivilschutzorganisation
+Art. 83 * …
+Art. 84 Zivilschutzorganisation
 1
 Für die Beschaffung von Material des Zivilschutzes gemäss Artikel 75 Absatz
 5 KBZG steht einer Zivilschutzorganisation auf Gesuch ein vom BSM jährlich
@@ -1210,20 +1130,17 @@ beim BSM schriftlich einzureichen.
 
 24
 
-Art. 85
-Private
+Art. 85 Private
 1
 Private reichen Gesuche für Entnahmen aus dem Ersatzbeitragsfonds für die
 Erneuerung privater Schutzräume gemäss den Vorgaben des Bundes und des
 BSM über die Standortgemeinde der Liegenschaft ein. Die Gemeinde nimmt zu
 den Gesuchen Stellung und leitet diese ans BSM weiter. *
-Art. 86
-BSM
+Art. 86 BSM
 1
 Das BSM reicht Gesuche für Entnahmen aus dem Ersatzbeitragsfonds bei
 der SID ein. *
-Art. 87
-Anrechenbare Kosten
+Art. 87 Anrechenbare Kosten
 1
 Bei einer Finanzierung aus dem Ersatzbeitragsfonds genehmigt das BSM die
 anrechenbaren Kosten. In der Regel werden die tatsächlichen Kosten gemäss
@@ -1234,8 +1151,7 @@ Im öffentlichen Schutzraumbau kann das BSM an Stelle einer Kostenabrechnung ein
 Franken genehmigen.
 
 8.4.4 Verwendung der Ersatzbeiträge
-Art. 88
-Grundsätze
+Art. 88 Grundsätze
 1
 Die Verwendung der Ersatzbeiträge richtet sich nach den Vorgaben des Bundes.
 2
@@ -1246,8 +1162,7 @@ Betrieb, den Unterhalt und die Erneuerung von öffentlichen Schutzräumen sowie 
 
 …*
 
-Art. 89
-Weitere Verwendungsmöglichkeiten
+Art. 89 Weitere Verwendungsmöglichkeiten
 1
 Die verbliebenen Fondsmittel können für weitere Verwendungsmöglichkeiten
 gemäss Artikel 62 Absatz 3 Buchstaben a bis f BZG verwendet werden, sofern *
@@ -1272,15 +1187,13 @@ Nicht mit Ersatzbeiträgen finanziert werden dürfen Massnahmen in Zusammenhang 
 Ausbildung möglich. *
 
 9 Finanzen und Versicherung
-Art. 90
-Finanzkompetenzen
+Art. 90 Finanzkompetenzen
 1
 Die Chefin oder der Chef des KFO, die Regierungsstatthalterinnen und Regierungsstatthalter sowie die Chefin oder der Chef Führungsstab des KFO verfügen für die Erfüllung unaufschiebbarer Führungs- und Koordinationsaufgaben
 bei Katastrophen, Notlagen und Grossereignissen über eine Finanzkompetenz
 von 100'000 Franken auf Kantonsebene und von 25'000 Franken auf Ebene
 des Verwaltungskreises. *
-Art. 91
-Ausbildungskosten
+Art. 91 Ausbildungskosten
 1
 Die Partnerorganisationen des Bevölkerungsschutzes sowie der Gemeinden
 und die gemäss Artikel 5 Absatz 2 KBZG Verpflichteten übernehmen die eigenen Kosten für Schulungen und Einsatzübungen, soweit sie nicht Dritten übertragen werden können.
@@ -1288,8 +1201,7 @@ und die gemäss Artikel 5 Absatz 2 KBZG Verpflichteten übernehmen die eigenen K
 
 Die Ausbildungskosten des KFO trägt die SID, jene der VKFO unter Vorbehalt
 von Artikel 29 Absatz 2 die Direktion für Inneres und Justiz (DIJ). *
-Art. 92
-Einsatzkosten
+Art. 92 Einsatzkosten
 1
 Die Entschädigung der Feuerwehr bei Nachbarschaftshilfe und beim Beizug
 von Sonderstützpunkten richtet sich nach der Feuerwehrgesetzgebung.
@@ -1311,9 +1223,8 @@ Die Übernahme der Einsatzkosten der Institutionen des öffentlichen und des
 privaten Gesundheitswesens, einschliesslich des sanitätsdienstlichen Rettungsdienstes, richten sich nach den Vorgaben der GSI. *
 5
 
-Die Kostentragung bei Tierseuchen richtet sich nach dem Kantonalen Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG)1).
-Art. 93
-Infrastrukturkosten
+Die Kostentragung bei Tierseuchen richtet sich nach dem Kantonalen Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG)7).
+Art. 93 Infrastrukturkosten
 1
 Die Partnerorganisationen des Bevölkerungsschutzes sowie der Gemeinden
 übernehmen die eigenen Kosten für ihre notwendige Infrastruktur, soweit sie
@@ -1330,8 +1241,7 @@ sind durch die Regierungsstatthalterämter zu tragen.
 
 Im Rahmen des ordentlichen Budgetprozesses können die Regierungsstatthalterinnen und Regierungsstatthalter beim BSM um die Übernahme weiterer
 Infrastrukturkosten ersuchen.
-Art. 94
-Entschädigungen und Spesen
+Art. 94 Entschädigungen und Spesen
 1
 Entschädigungsansprüche von Mitarbeiterinnen und Mitarbeitern der
 Kantonsverwaltung für Dienstleistungen in Führungsorganen richten sich nach
@@ -1346,12 +1256,11 @@ Beauftragte des Kantons haben Anspruch auf ein sozialversicherungspflichtiges Ta
 
 Die Entschädigung für den Einsatz des Personals und der Beauftragten der
 Gemeinden bestimmt sich nach deren Vorschriften.
-Art. 95
-Krankentaggeld
+Art. 95 Krankentaggeld
 1
 Das BSM stellt für Bezügerinnen und Bezüger von Taggeldern die Leistung
 für Krankentaggelder sicher.
-1)
+7)
 
 BSG 910.1
 
@@ -1359,24 +1268,20 @@ BSG 910.1
 
 521.10
 
-Art. 96
-Unfallversicherung
+Art. 96 Unfallversicherung
 1
-Den Bezügerinnen und Bezügern von Taggeldern werden die Versicherungsleistungen gemäss Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)1) gewährt.
+Den Bezügerinnen und Bezügern von Taggeldern werden die Versicherungsleistungen gemäss Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)8) gewährt.
 2
 
 Für die Mitarbeiterinnen und Mitarbeiter der Kantonsverwaltung gelten die Bestimmungen der Personalgesetzgebung.
 3
 
 Den Gemeinden obliegt die Versicherung ihres Personals und ihrer Beauftragten.
-Art. 97
-Koordinierter Sanitätsdienst
+Art. 97 Koordinierter Sanitätsdienst
 1
 Die GSI kann Beiträge an die Kosten für die Anschaffung und den Unterhalt
 des sanitätsdienstlichen Schutzmaterials und der -infrastrukturen leisten. *
-Art. 98 *
-
-…
+Art. 98 * …
 
 10 Vollzug und Rechtspflege
 Art. 99
@@ -1384,22 +1289,19 @@ Art. 99
 Das BSM kann Weisungen in seinem Zuständigkeitsbereich erlassen.
 
 11 Schlussbestimmungen
-Art. 100
-Änderung eines Erlasses
+Art. 100 Änderung eines Erlasses
 1
 Die Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Polizei- und Militärdirektion (Organisationsverordnung POM, OrV
-POM)2) wird wie folgt geändert:
-Art. 101
-Aufhebung eines Erlasses
+POM)9) wird wie folgt geändert:
+Art. 101 Aufhebung eines Erlasses
 1
 Die Verordnung vom 27. Oktober 2004 über den Bevölkerungsschutz (Kantonale Bevölkerungsschutzverordnung, BeV) (BSG 521.10) wird aufgehoben.
-Art. 102
-Inkrafttreten
+Art. 102 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
-1)
-2)
+8)
+9)
 
 SR 832.20
 BSG 152.221.141
@@ -2125,6 +2027,10 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
 
 32
 Inkrafttreten
@@ -2140,6 +2046,10 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Element
 Art. 89 Abs. 1, b
@@ -2154,8 +2064,16 @@ Art. 97 Abs. 1
 Art. 33 Abs. 1, b
 Art. 41 Abs. 1
 Art. 43 Abs. 1
+Art. 78 Abs. 1
+Art. 78 Abs. 2
+Art. 78 Abs. 3
+Art. 81 Abs. 1
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2182,6 +2100,10 @@ BAG-Fundstelle
 21-057
 21-057
 21-057
+22-099
+22-099
+22-099
+22-099
 
 33
 
@@ -2672,11 +2594,15 @@ Art. 75 Abs. 2
 Art. 77
 Art. 78
 Art. 78 Abs. 1
+Art. 78 Abs. 1
 Art. 78 Abs. 2
+Art. 78 Abs. 2
+Art. 78 Abs. 3
 Art. 79
 Art. 79 Abs. 1
 Art. 80 Abs. 1
 Art. 80 Abs. 2
+Art. 81 Abs. 1
 Art. 81 Abs. 1
 Art. 81 Abs. 2
 Art. 81 Abs. 3
@@ -2688,10 +2614,6 @@ Art. 82 Abs. 1, e
 Art. 82 Abs. 4
 Art. 83
 Art. 84 Abs. 3
-Art. 85 Abs. 1
-Art. 86 Abs. 1
-Art. 88 Abs. 2
-Art. 88 Abs. 3
 
 521.10
 Beschluss
@@ -2720,16 +2642,16 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+16.11.2022
+25.11.2020
+16.11.2022
+16.11.2022
 25.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
+16.11.2022
 25.11.2020
 25.11.2020
 25.11.2020
@@ -2767,16 +2689,16 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2023
+01.01.2021
+01.01.2023
+01.01.2023
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+01.01.2023
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2815,12 +2737,16 @@ aufgehoben
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2829,10 +2755,6 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 aufgehoben
 
 BAG-Fundstelle
@@ -2861,16 +2783,16 @@ BAG-Fundstelle
 20-129
 20-129
 20-129
+22-099
+20-129
+22-099
+22-099
 20-129
 20-129
 20-129
 20-129
 20-129
-20-129
-20-129
-20-129
-20-129
-20-129
+22-099
 20-129
 20-129
 20-129
@@ -2884,6 +2806,10 @@ BAG-Fundstelle
 
 521.10
 Element
+Art. 85 Abs. 1
+Art. 86 Abs. 1
+Art. 88 Abs. 2
+Art. 88 Abs. 3
 Art. 89 Abs. 1
 Art. 89 Abs. 1, a
 Art. 89 Abs. 1, b
@@ -2910,9 +2836,17 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 12.09.2018
 
 Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -2930,6 +2864,10 @@ Inkrafttreten
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2941,6 +2879,10 @@ geändert
 aufgehoben
 
 BAG-Fundstelle
+20-129
+20-129
+20-129
+20-129
 20-129
 20-129
 20-129
