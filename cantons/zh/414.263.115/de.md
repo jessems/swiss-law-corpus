@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.115"
 title: "Besondere Studienordnung für den Master of Arts in Film der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/414.263.115-101.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/414.263.115-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23620"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -390,7 +390,7 @@ Studienorte sind die ZHdK und die Partnerinstitutionen gemäss Ausbildungskonzep
 
 <sup>2</sup> Zuständig für die Erteilung des Diploms ist die Departementsleitung auf Antrag der Studienleitung.
 
-<sup>3</sup> Der Masterstudiengang wird mit dem Titel «Master of Arts ZFH in Film, Praxisfeld [gewähltes Praxisfeld]» abgeschlossen.
+<sup>3</sup> Der Masterstudiengang wird mit dem Titel «Master of Arts ZHdK in Film, Praxisfeld [gewähltes Praxisfeld]» abgeschlossen.[^4]
 
 # H. Produktion
 
@@ -430,4 +430,5 @@ Diese Studienordnung ersetzt die Besondere Studienordnung für den Master of Art
 
 [^1]: OS 73, 216; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
 [^2]: Inkrafttreten: 1. August 2018.
-[^3]: LS 414.262.
+[^3]: Obsolet.
+[^4]: Fassung gemäss B vom 24. August 2022 (OS 77, 574; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
