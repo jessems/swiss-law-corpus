@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Verordnung vom 23. August 2017 über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit (Datenbearbeitungsverordnung für das BAZG, DBZV)"
 short: "DBZV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-535-20220101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung <br>über die Bearbeitung von Personendaten <br>im Bundesamt für Zoll und Grenzsicherheit
 
-(Datenbearbeitungsverordnung für das BAZG, DBZV)**[^1]**
+(Datenbearbeitungsverordnung für das BAZG, DBZV)[^1]
 
-vom 23. August 2017 (Stand am 1. Januar 2022)
+vom 23. August 2017 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -140,7 +140,7 @@ Die Datenbearbeitungsverordnung für die EZV vom 4. April 2007[^14] wird aufgeho
 
 ###### Art. 16 Änderung eines anderen Erlasses
 
-...[^15]
+…[^15]
 
 ###### Art. 17 Übergangsbestimmungen
 
@@ -1192,22 +1192,22 @@ Die Mitarbeiterinnen und Mitarbeiter des Zentralamts für Edelmetallkontrolle un
 
 Anhang 43
 
-# Informationssystem für Verantwortlichkeitsmarken, Schmelzbewilligungen, Handelsprüferbewilligungen und Schmelzerzeichen
+# Informationssystem für Verantwortlichkeitsmarken, Schmelzbewilligungen, Ankaufsbewilligungen, Berufsausübungsbewilligungen als Handelsprüfer, zusätzliche Bewilligungen für den Handel mit Bankedelmetallen und Schmelzerzeichen
 
 ## 1. Zweck
 
 Das Informationssystem dient den folgenden Zwecken:
 
-- 1.1 Registrierung der Schmelzbewilligungen und Handelsprüferbewilligungen, die vom Zentralamt für Edelmetallkontrolle erteilt werden;
+- 1.1 Registrierung der Schmelzbewilligungen, Ankaufsbewilligungen, Berufsausübungsbewilligungen als Handelsprüfer und zusätzlichen Bewilligungen für den Handel mit Bankedelmetallen, die vom Zentralamt für Edelmetallkontrolle erteilt werden;
 - 1.2 Registrierung der Verantwortlichkeitsmarken und Schmelzerzeichen, die vom Zentralamt für Edelmetallkontrolle erteilt werden.
 
 ## 2. Inhalt
 
 Das Informationssystem kann folgende Daten enthalten:
 
-- 2.1 Personalien der natürlichen und juristischen Personen, die über Verantwortlichkeitsmarken, Schmelzbewilligungen, Handelsprüferbewilligungen und Schmelzerzeichen verfügen;
+- 2.1 Personalien der natürlichen und juristischen Personen, die über Verantwortlichkeitsmarken, Schmelzbewilligungen, Ankaufsbewilligungen, Berufsausübungsbewilligungen als Handelsprüfer, zusätzliche Bewilligungen für den Handel mit Bankedelmetallen und Schmelzerzeichen verfügen;
 - 2.2 Verantwortlichkeitsmarken und Schmelzerzeichen;
-- 2.3 Nummer der Schmelzbewilligung und der Handelsprüferbewilligung;
+- 2.3 Nummer der Schmelzbewilligung, der Ankaufsbewilligung, der Berufsausübungsbewilligung als Handelsprüfer und der zusätzlichen Bewilligung für den Handel mit Bankedelmetallen;
 - 2.4 Datum der Eintragung, Änderung und Löschung.
 
 ## 3. Berechtigungen und Veröffentlichung
@@ -1222,8 +1222,8 @@ Das Informationssystem kann folgende Daten enthalten:
   - b. Art des Geschäftsbetriebs;
   - c. Kontrollnummer;
   - d. Wiedergabe der Marke;
-  - e. Datum, an dem das Gesuch um eine Schmelzbewilligung, Handelsbewilligung, eine Verantwortlichkeitsmarke oder ein Schmelzerzeichen eingereicht wurde;
-  - f. Datum, an dem die Schmelzbewilligung, Handelsbewilligung, Verantwortlichkeitsmarke oder das Schmelzerzeichen erteilt wurde;
+  - e. Datum, an dem das Gesuch um eine Schmelzbewilligung, Berufsausübungsbewilligung als Handelsprüfer, zusätzliche Bewilligung für den Handel mit Bankedelmetallen, eine Verantwortlichkeitsmarke oder ein Schmelzerzeichen eingereicht wurde;
+  - f. Datum, an dem die Schmelzbewilligung, Berufsausübungsbewilligung als Handelsprüfer, zusätzliche Bewilligung für den Handel mit Bankedelmetallen, Verantwortlichkeitsmarke oder das Schmelzerzeichen erteilt wurde;
   - g. Änderungen und Löschungen.
 
 Anhang 44

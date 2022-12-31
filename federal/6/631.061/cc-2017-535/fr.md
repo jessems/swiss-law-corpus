@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordonnance du 23 août 2017 sur le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières (Ordonnance sur le traitement des données dans l’OFDF, OTDD)"
 short: "OTDD"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-535-20220101-fr-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>sur le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières
 
-(Ordonnance sur le traitement des données dans l’OFDF, OTD-OFDF)**[^1]**
+(Ordonnance sur le traitement des données dans l’OFDF, OTD-OFDF)[^1]
 
-du 23 août 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 23 août 2017 (État le 1<sup>er</sup> janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -140,7 +140,7 @@ L’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^14] 
 
 ###### Art. 16 Modification d’un autre acte
 
-...*[^15]*
+...[^15]
 
 ###### Art. 17 Dispositions transitoires
 
@@ -1190,21 +1190,21 @@ Les collaborateurs du Bureau central du contrôle des métaux précieux et des b
 
 Annexe 43
 
-# Système d’information concernant les poinçons de maître, les patentes de fondeur, les autorisations d’exercer la profession d’essayeur du commerce et les poinçons de fondeur
+# Système d’information concernant les poinçons de maître, les patentes de fondeur, les patentes d’acheteur, les autorisations d’exercer la profession d’essayeur du commerce, les autorisations supplémentaires en matière de négoce de métaux précieux bancaires et les poinçons de fondeur
 
 ## 1. But
 
 - [tab] Le système d’information est utilisé pour:
-- 1.1 l’enregistrement des patentes de fondeur et des autorisations d’exercer la profession d’essayeur du commerce octroyées par le Bureau central du contrôle des métaux précieux;
+- 1.1 l’enregistrement des patentes de fondeur, des patentes d’acheteur, des autorisations d’exercer la profession d’essayeur du commerce et des autorisations supplémentaires en matière de négoce de métaux précieux bancaires octroyées par le Bureau central du contrôle des métaux précieux;
 - 1.2 l’enregistrement des poinçons de maître et des poinçons de fondeur octroyés par le Bureau central du contrôle des métaux précieux.
 
 ## 2. Contenu
 
 Le système d’information peut contenir les données suivantes:
 
-- 2.1 l’identité des personnes physiques ou morales disposant d’un poinçon de maître, d’une patente de fondeur, d’une autorisation d’exercer la profession d’essayeur du commerce ou d’un poinçon de fondeur;
+- 2.1 l’identité des personnes physiques ou morales disposant d’un poinçon de maître, d’une patente de fondeur, d’une patente d’acheteur, d’une autorisation d’exercer la profession d’essayeur du commerce, d’une autorisation supplémentaire en matière de négoce de métaux précieux bancaires ou d’un poinçon de fondeur;
 - 2.2 les poinçons de maître et les poinçons de fondeur;
-- 2.3 le numéro de la patente de fondeur et le numéro de l’autorisation d’exercer la profession d’essayeur du commerce;
+- 2.3 le numéro de la patente de fondeur, le numéro de la patente d’acheteur, le numéro de l’autorisation d’exercer la profession d’essayeur du commerce et le numéro de l’autorisation supplémentaire en matière de négoce de métaux précieux bancaires;
 - 2.4 la date de saisie, de modification ou de suppression.
 
 ## 3. Autorisations et publication
@@ -1219,8 +1219,8 @@ Le système d’information peut contenir les données suivantes:
   - b. le genre d’entreprise;
   - c. le numéro de contrôle;
   - d. la restitution du poinçon;
-  - e. la date à laquelle la demande de patente de fondeur, d’autorisation d’exercer la profession d’essayeur du commerce, de poinçon de maître ou de poinçon de fondeur a été présentée;
-  - f. la date à laquelle la patente de fondeur, l’autorisation d’exercer la profession d’essayeur du commerce, le poinçon de maître ou le poinçon de fondeur a été octroyé;
+  - e. la date à laquelle la demande de patente de fondeur, d’autorisation d’exercer la profession d’essayeur du commerce, d’autorisation supplémentaire en matière de négoce de métaux précieux bancaires, de poinçon de maître ou de poinçon de fondeur a été présentée;
+  - f. la date à laquelle la patente de fondeur, l’autorisation d’exercer la profession d’essayeur du commerce, l’autorisation supplémentaire en matière de négoce de métaux précieux bancaires, le poinçon de maître ou le poinçon de fondeur a été octroyé;
   - g. les modifications et les suppressions.
 
 Annexe 44
