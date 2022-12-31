@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Ordinanza del 10 settembre 2008 sull'utilizzazione di organismi nell'ambiente (Ordinanza sull'emissione deliberata nell'ambiente, OEDA)"
 short: "OEDA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-614-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-614-20230101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’utilizzazione di organismi nell’ambiente
 
 (Ordinanza sull’emissione deliberata nell’ambiente, OEDA)
 
-del 10 settembre 2008 (Stato 1° gennaio 2022)
+del 10 settembre 2008 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -526,18 +526,18 @@ A seconda del prodotto, l’autorizzazione di cui all’articolo 25 è rilasciat
 | e.[^39] Prodotti fitosanitari | USAV | ordinanza del 12 maggio 2010[^40] sui prodotti fitosanitari |
 | f. Concimi | UFAG | ordinanza del 10 gennaio 2001[^41] sui concimi |
 | g. Alimenti per animali | UFAG | ordinanza del 26 maggio 1999[^42] sugli alimenti per animali |
-| h. Medicamenti immunologici per uso veterinario | USAV | ordinanza del 21 settembre 2018 sui medicamenti |
-| i.[^43]... |  |  |
-| j. Biocidi | UFSP | ordinanza del 18 maggio 2005[^44] sui biocidi |
+| h.[^43] ... |  |  |
+| i.[^44]... |  |  |
+| j. Biocidi | UFSP | ordinanza del 18 maggio 2005[^45] sui biocidi |
 | k.Tutti gli altri prodotti | UFAM | ordinanza del 10 settembre 2008 sull’emissione deliberata nell’ambiente |
 
 ###### Art. 27 Deroghe all’obbligo di autorizzazione
 
 Non necessita di un’autorizzazione la messa in commercio di:
 
-- a. materiale vegetale di moltiplicazione secondo l’articolo 14*a* dell’ordinanza del 7 dicembre 1998[^45] sulle sementi;
-- b. alimenti per animali secondo l’articolo 21*b* dell’ordinanza del 26 maggio 1999[^46] sugli alimenti per animali;
-- c. derrate alimentari, sempre che siano soddisfatte le condizioni di cui all’articolo 23 dell’ordinanza del 23 novembre 2005[^47] sulle derrate alimentari e gli oggetti d’uso.
+- a. materiale vegetale di moltiplicazione secondo l’articolo 14*a* dell’ordinanza del 7 dicembre 1998[^46] sulle sementi;
+- b. alimenti per animali secondo l’articolo 21*b* dell’ordinanza del 26 maggio 1999[^47] sugli alimenti per animali;
+- c. derrate alimentari, sempre che siano soddisfatte le condizioni di cui all’articolo 23 dell’ordinanza del 23 novembre 2005[^48] sulle derrate alimentari e gli oggetti d’uso.
 
 ###### Art. 28 Domanda di autorizzazione per la messa in commercio di organismi geneticamente modificati
 
@@ -547,7 +547,7 @@ Non necessita di un’autorizzazione la messa in commercio di:
 
 La domanda deve comprendere in particolare i seguenti dati:
 
-- a. un dossier tecnico con i dati di cui all’allegato IIIA o IIIB e IV della direttiva 2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 2001[^48] sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio;
+- a. un dossier tecnico con i dati di cui all’allegato IIIA o IIIB e IV della direttiva 2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 2001[^49] sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio;
 - b. i risultati di ricerche precedenti con gli stessi organismi relative ai pericoli e ai pregiudizi per l’uomo o l’ambiente, in particolare le ricerche in sistemi chiusi ed eventualmente in pieno campo;
 - c. eventuali autorizzazioni e valutazioni di autorità svizzere o estere relative a emissioni sperimentali e alla messa in commercio degli stessi organismi;
 - d. un’analisi e una valutazione del rischio secondo l’allegato 4;
@@ -558,7 +558,7 @@ La domanda deve comprendere in particolare i seguenti dati:
 - f. una ponderazione degli interessi secondo l’articolo 8 LIG che mostri che la modificazione del materiale genetico di animali e piante mediante tecniche d’ingegneria genetica non ha leso la dignità della creatura;
 - g. una proposta per l’etichettatura (art. 10), l’informazione degli acquirenti (art. 5) e l’eventuale imballaggio degli organismi;
 - h. la prova che l’obbligo di fornire garanzie è adempiuto;
-- i.[^49] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^50].
+- i.[^50] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^51].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di ricerche precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -580,7 +580,7 @@ La domanda deve in particolare comprendere i seguenti dati:
   - 2. durata e frequenza della sorveglianza;
 - f. una proposta per l’informazione degli acquirenti (art. 5) e per l’eventuale imballaggio degli organismi;
 - g. la prova che l’obbligo di fornire garanzie è adempiuto;
-- h.[^51] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^52].
+- h.[^52] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^53].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di esperimenti precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -601,7 +601,7 @@ La domanda deve in particolare comprendere i seguenti dati:
   - 1. tipo, specificità, sensibilità e attendibilità dei metodi;
   - 2. durata e frequenza della sorveglianza;
 - f. una proposta per l’informazione degli acquirenti (art. 5) e per l’eventuale imballaggio degli organismi;
-- g.[^53] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^54].
+- g.[^54] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^55].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di ricerche precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -620,7 +620,7 @@ La domanda deve in particolare comprendere i seguenti dati:
 Chi emette direttamente nell’ambiente organismi geneticamente modificati la cui messa in commercio è autorizzata deve comunicare all’UFAM al più tardi due settimane dopo l’emissione:
 
 - a. il nome e l’indirizzo;
-- b. l’identificatore unico ai sensi dell’allegato del regolamento (CE) n. 65/2004 della Commissione, del 14 gennaio 2004[^55], che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati o, in mancanza dell’identificatore, l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali;
+- b. l’identificatore unico ai sensi dell’allegato del regolamento (CE) n. 65/2004 della Commissione, del 14 gennaio 2004[^56], che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati o, in mancanza dell’identificatore, l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali;
 - c. i terreni su cui avviene l’emissione degli organismi;
 - d. il periodo in cui è prevista l’emissione degli organismi, in particolare l’inizio e la fine;
 - e. il tipo di utilizzazione e di emissione degli organismi.
@@ -662,7 +662,7 @@ L’UFAM pubblica sul Foglio federale il deposito della domanda appena questa è
 - a. presso la sede dell’UFAM;
 - b. nel Comune in cui è prevista l’emissione sperimentale.
 
-<sup>3</sup> Chi, secondo le prescrizioni della legge federale del 20 dicembre 1968[^56] sulla procedura amministrativa, fa valere i propri diritti di parte deve presentare ricorso per scritto durante il termine di esposizione pubblica indicando la qualità di parte.
+<sup>3</sup> Chi, secondo le prescrizioni della legge federale del 20 dicembre 1968[^57] sulla procedura amministrativa, fa valere i propri diritti di parte deve presentare ricorso per scritto durante il termine di esposizione pubblica indicando la qualità di parte.
 
 <sup>4</sup> Durante il termine di esposizione pubblica, inoltre, qualsiasi altra persona può esprimersi per scritto in merito agli atti.
 
@@ -795,7 +795,7 @@ L’autorità competente per il rilascio dell’autorizzazione autorizza la mess
   - 1. non vengono pregiudicate né la produzione senza organismi geneticamente modificati (art. 9) né la libertà di scelta dei consumatori,
   - 2. dalla valutazione della domanda, e in particolare in base alla ponderazione degli interessi secondo l’articolo 8 LIG, risulta che negli animali o nelle piante impiegati la modificazione genetica non ha leso la dignità della creatura;
 - d. la messa in commercio è ammissibile secondo le leggi per la cui esecuzione sono competenti l’UFSP, l’UFAM, nonché eventualmente l’USAV e l’UFAG, e tali Uffici acconsentono pertanto alla messa in commercio;
-- e.[^57] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, è stato adempiuto l’obbligo di notifica di cui all’articolo 4 o 8 capoverso 3 dell’ordinanza di Nagoya dell’11 dicembre 2015[^58].
+- e.[^58] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, è stato adempiuto l’obbligo di notifica di cui all’articolo 4 o 8 capoverso 3 dell’ordinanza di Nagoya dell’11 dicembre 2015[^59].
 
 <sup>2</sup>
 
@@ -842,16 +842,16 @@ L’UFAM può:
 
 Il controllo successivo (sorveglianza del mercato) è effettuato:
 
-- a. per i medicamenti, secondo la legge del 15 dicembre 2000[^59] sugli agenti terapeutici;
-- b. per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre 1992[^60] sulle derrate alimentari;
-- c. per il materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale, secondo l’ordinanza del 30 novembre 1992[^61] sulle foreste;
-- d. per il materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi, secondo l’ordinanza del 7 dicembre 1998[^62] sulle sementi;
-- e. per i prodotti fitosanitari che contengono organismi geneticamente modificati, secondo l’ordinanza del 18 maggio 2005[^63] sui prodotti fitosanitari;
-- f. per i concimi, secondo l’ordinanza del 10 gennaio 2001[^64] sui concimi;
-- g. per gli alimenti per animali, secondo l’ordinanza del 26 maggio 1999[^65] sugli alimenti per animali;
-- h. per i medicamenti immunologici per uso veterinario, secondo la legge del 15 dicembre 2000[^66] sugli agenti terapeutici;
-- i.[^67] ...
-- j. per i biocidi, secondo l’ordinanza del 18 maggio 2005[^68] sui biocidi.
+- a. per i medicamenti, secondo la legge del 15 dicembre 2000[^60] sugli agenti terapeutici;
+- b. per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre 1992[^61] sulle derrate alimentari;
+- c. per il materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale, secondo l’ordinanza del 30 novembre 1992[^62] sulle foreste;
+- d. per il materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi, secondo l’ordinanza del 7 dicembre 1998[^63] sulle sementi;
+- e. per i prodotti fitosanitari che contengono organismi geneticamente modificati, secondo l’ordinanza del 18 maggio 2005[^64] sui prodotti fitosanitari;
+- f. per i concimi, secondo l’ordinanza del 10 gennaio 2001[^65] sui concimi;
+- g. per gli alimenti per animali, secondo l’ordinanza del 26 maggio 1999[^66] sugli alimenti per animali;
+- h. per i medicamenti immunologici per uso veterinario, secondo la legge del 15 dicembre 2000[^67] sugli agenti terapeutici;
+- i.[^68] ...
+- j. per i biocidi, secondo l’ordinanza del 18 maggio 2005[^69] sui biocidi.
 
 <sup>2</sup> L’autorità competente informa l’UFAM e l’UFSP riguardo alle decisioni da essa emanate, se si rifanno a disposizioni della presente ordinanza.
 
@@ -911,7 +911,7 @@ A tale scopo provvede se necessario affinché:
 
 <sup>3</sup> Ai fini del monitoraggio impiega, nella misura del possibile, i dati di sistemi di monitoraggio già esistenti nei settori dell’ambiente e dell’agricoltura ed esamina inoltre osservazioni particolari effettuate da terzi.
 
-<sup>4</sup> I servizi federali e cantonali competenti per l’esecuzione della presente ordinanza comunicano all’UFAM, su richiesta, i dati necessari; in particolare l’UFAG comunica i dati secondo l’ordinanza del 23 ottobre 2013[^69] sui sistemi d’informazione nel campo dell’agricoltura, l’ordinanza del 23 ottobre 2013[^70] sui pagamenti diretti, l’ordinanza del 22 settembre 1997[^71] sull’agricoltura biologica e l’ordinanza del 7 dicembre 1998[^72] concernente l’analisi della sostenibilità nell’agricoltura.[^73]
+<sup>4</sup> I servizi federali e cantonali competenti per l’esecuzione della presente ordinanza comunicano all’UFAM, su richiesta, i dati necessari; in particolare l’UFAG comunica i dati secondo l’ordinanza del 23 ottobre 2013[^70] sui sistemi d’informazione nel campo dell’agricoltura, l’ordinanza del 23 ottobre 2013[^71] sui pagamenti diretti, l’ordinanza del 22 settembre 1997[^72] sull’agricoltura biologica e l’ordinanza del 7 dicembre 1998[^73] concernente l’analisi della sostenibilità nell’agricoltura.[^74]
 
 <sup>5</sup>
 
@@ -991,9 +991,9 @@ Chi inoltra alle autorità documenti relativi alla domanda deve:
 
 ###### Art. 57
 
-<sup>1</sup> Per le decisioni e le prestazioni dell’UFAM sono riscossi emolumenti secondo l’ordinanza del 3 giugno 2005[^74] sugli emolumenti dell’UFAM.
+<sup>1</sup> Per le decisioni e le prestazioni dell’UFAM sono riscossi emolumenti secondo l’ordinanza del 3 giugno 2005[^75] sugli emolumenti dell’UFAM.
 
-<sup>2</sup> Per i pareri presentati da Uffici federali nell’ambito di decisioni o prestazioni da parte dell’UFAM è riscosso un emolumento secondo l’articolo 8 dell’ordinanza generale dell’8 settembre 2004[^75] sugli emolumenti.
+<sup>2</sup> Per i pareri presentati da Uffici federali nell’ambito di decisioni o prestazioni da parte dell’UFAM è riscosso un emolumento secondo l’articolo 8 dell’ordinanza generale dell’8 settembre 2004[^76] sugli emolumenti.
 
 ## Sezione 7: Altri compiti dell’UFAM e del DATEC
 
@@ -1011,7 +1011,7 @@ Dopo aver consultato i servizi federali e gli ambienti interessati, il DATEC agg
 
 ###### Art. 60 Diritto previgente: abrogazione
 
-L’ordinanza del 25 agosto 1999[^76] sull’emissione deliberata nell’ambiente è abrogata.
+L’ordinanza del 25 agosto 1999[^77] sull’emissione deliberata nell’ambiente è abrogata.
 
 ###### Art. 61 Modifica del diritto vigente
 
@@ -1454,7 +1454,7 @@ Allegato 5
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^77]
+...[^78]
 
 [^1]: RS 814.01
 [^2]: RS 814.91
@@ -1498,38 +1498,39 @@ Le ordinanze qui appresso sono modificate come segue:
 [^40]: RS 916.161
 [^41]: RS 916.171
 [^42]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^43]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
-[^44]: RS 813.12
-[^45]: RS 916.151
-[^46]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^47]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
-[^48]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
-[^49]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^50]: RS 451.61
-[^51]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^52]: RS 451.61
-[^53]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^54]: RS 451.61
-[^55]: GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
-[^56]: RS 172.021
-[^57]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^58]: RS 451.61
-[^59]: RS 812.21
-[^60]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
-[^61]: RS 921.01
-[^62]: RS 916.151
-[^63]: [RU 2005 3035 4097 5211, 2006 4851, 2007 821 n. III 1469 all. 4 n. 54 1843 4541 6291, 2008 2155 4377 all. 5 n. 11 5271, 2009 401 all. n. 3 2845, 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
-[^64]: RS 916.171
-[^65]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^66]: RS 812.21
-[^67]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
-[^68]: RS 813.12
-[^69]: RS 919.117.71
-[^70]: RS 910.13
-[^71]: RS 910.18
-[^72]: RS 919.118
-[^73]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^74]: RS 814.014
-[^75]: RS 172.041.1
-[^76]: [RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2, 2004 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 n. II 14 3035 art. 69 n. 2, 2006 4705 n. II 81]
-[^77]: Le mod. possono essere consultate alla RU 2008 4377
+[^43]: Abrogata dall’all. n. 3 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
+[^44]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
+[^45]: RS 813.12
+[^46]: RS 916.151
+[^47]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^48]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
+[^49]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
+[^50]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^51]: RS 451.61
+[^52]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^53]: RS 451.61
+[^54]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^55]: RS 451.61
+[^56]: GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
+[^57]: RS 172.021
+[^58]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^59]: RS 451.61
+[^60]: RS 812.21
+[^61]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^62]: RS 921.01
+[^63]: RS 916.151
+[^64]: [RU 2005 3035 4097 5211, 2006 4851, 2007 821 n. III 1469 all. 4 n. 54 1843 4541 6291, 2008 2155 4377 all. 5 n. 11 5271, 2009 401 all. n. 3 2845, 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
+[^65]: RS 916.171
+[^66]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^67]: RS 812.21
+[^68]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
+[^69]: RS 813.12
+[^70]: RS 919.117.71
+[^71]: RS 910.13
+[^72]: RS 910.18
+[^73]: RS 919.118
+[^74]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
+[^75]: RS 814.014
+[^76]: RS 172.041.1
+[^77]: [RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2, 2004 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 n. II 14 3035 art. 69 n. 2, 2006 4705 n. II 81]
+[^78]: Le mod. possono essere consultate alla RU 2008 4377
