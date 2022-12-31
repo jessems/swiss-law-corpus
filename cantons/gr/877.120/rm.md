@@ -1,350 +1,153 @@
 ---
 jurisdiction: "GR"
 number: "877.120"
-title: "Verordnung über die Erhebung von Gebühren und Kosten für die Schiffahrt im Kanton Graubünden"
+title: "Verordnung über die Gebühren für die Binnenschifffahrt"
 lang: "rm"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/40613/rm"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/263446/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7831"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-877.120
+Ordinaziun davart las taxas per la navigaziun interna (OTNI)
 
-Ordinaziun per incassar taxas e custs per la navigaziun en
-il chantun Grischun
-dals 20-08-1984 (versiun dals 01-04-2003)
+dals 22-11-2022 (versiun dals 01-01-2023)
 
-sa basond sin l'art. 20 da la lescha introductiva tar la lescha federala davart la
-navigaziun interna (LI tar LNI) 1) *
-relaschada da la regenza ils 20 d'avust 1984
-Art. 1 *
-Permiss
-1
-Per permiss u midaments da quels vegnan incassadas per manischunza u per
-manischunz ubain per bartga las suandantas taxas, sch'i na vegn betg fixà insatge
-auter qua sutvart.
-a)
-permiss nov u duplicat: 60.–
-b)
-remplazzament da permiss illegibels, midada en in auter chantun, midaments
-d'insaquala maniera e.u.v.: 20.–
-c)
-permiss da manischar internaziunal: 60.–
-d)
-permissiuns per bartgas cun staziun a l'exteriur: 30.–
-Art. 2 *
-Examinaziun da la manischunza u dal manischunz
-1
-Per examinar la manischunza u il manischunz vegnan incassadas las suandantas
-taxas: *
-a)
-examen da teoria: 35.–
-b)
-examen da manischar categorias A, B e D: 140.–
-2
-Tar absenzas da l'examen da teoria u da manischar nunmotivadas e stgisadas
-memia tard vegn messa a quint la taxa cumplaina.
-3
-Controllas medicalas, psicologicas, psicotecnicas ed er autras van a cust da la
-candidata u dal candidat ubain da la possessura u dal possessur dal permiss.
-Art. 3 *
-Examinaziun da bartgas
-1
-Per examinar las bartgas vegnan incassadas las suandants taxas:
-1)
+Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala[^1] e sin l'art. 20 da la Lescha introductiva tar la Lescha federala davart la navigaziun interna[^2]
 
-CS 742.201
+relaschada da la Regenza ils 22 da november 2022
 
-* tabellas da las modificaziuns a la fin dal relasch
+# 1. Disposiziuns generalas
 
-1
+###### Art. 1 Object
 
-877.120
-Tips da bartgas
+<sup>1</sup> Questa ordinaziun regla las taxas per ils acts uffizials e per las prestaziuns da l'Uffizi per il traffic sin via en il sectur da l'admissiun da persunas e da bartgas per la navigaziun interna.
 
-senza
-examinaziun
-dal tip
+###### Art. 2 Calculaziun da las taxas
 
-cun examinaziun
-dal tip
+<sup>1</sup> Las taxas vegnan incassadas pauschalmain, tenor il temp impundì u a norma da l'infrastructura messa a disposiziun sco er dal material mess a disposiziun.
 
-examen
-supplementar
+<sup>2</sup> Sche las taxas vegnan calculadas tenor il temp impundì, importa la tariffa per ura 140 francs. Per mintga quart d'ura cumenzà vegnan mess a quint 35 francs a la persuna ch'è obligada da pajar la taxa.
 
-bartgas cun
-rembels
+<sup>3</sup> Per acts uffizials urgents u per prestaziuns urgentas vegn incassà in supplement. Quest supplement importa almain 20 francs, maximalmain la taxa per l'act uffizial correspundent u per la prestaziun correspundenta.
 
-140.–
+<sup>4</sup> Ils custs per controllas medicalas e psicologicas sco er per controllas d'auter gener vegnan surpigliads da la persuna petenta. Els ston vegnir pajads supplementarmain a las taxas fixadas.
 
-70.–
+###### Art. 3 Taxas senza posiziun da taxas
 
-40.–
+<sup>1</sup> Sche questa ordinaziun na prevesa nagina taxa per la giurisdicziun gratuita e per l'indemnisaziun da la partida en proceduras administrativas, sa drizza la taxa tenor l'Ordinaziun davart ils custs en proceduras administrativas[^3].
 
-bartgas a tenda
+<sup>2</sup> Sche questa ordinaziun na prevesa nagina taxa per auters acts uffizials u per autras prestaziuns, vegn la taxa calculada tenor ils custs chaschunads sco er tenor l'impurtanza da la prestaziun e tenor l'interess vi da sia realisaziun.
 
-280.–
+<sup>3</sup> Ils princips da calculaziun tenor l'alinea 2 ston er vegnir observads, sche questa ordinaziun prevesa in rom da taxas.
 
-140.–
+###### Art. 4 Renunzia a l'incassament da taxas
 
-70.–
+<sup>1</sup> Per las bartgas dal chantun na vegnan incassadas naginas taxas.
 
-bartgas a motor
-enfin 6 KW
+<sup>2</sup> En il cas singul po ina taxa vegnir relaschada cumplainamain u parzialmain, sch'il pajament è ina direzza incommensurada per la debitura u il debitur u sch'ina dumonda vegn refusada.
 
-210.–
+###### Art. 5 Cumpetenza
 
-140.–
+<sup>1</sup> L'Uffizi per il traffic sin via fixescha las taxas per ils acts uffizials e per las prestaziuns en il sectur da l'admissiun da persunas e da bartgas per la navigaziun interna.
 
-70.–
+<sup>2</sup> El decida, sch'ina taxa duai vegnir relaschada cumplainamain u parzialmain.
 
-bartgas a motor sur 320.–
-6 KW
+# 2. Taxas d'admissiun
 
-210.–
+###### Art. 6 Permiss da manischar
 
-140.–
+<sup>1</sup> La taxa per emetter in nov permiss da manischar u in duplicat importa 40 francs.
 
-2
+<sup>2</sup> La taxa per midar il permiss da manischar importa 20 francs. Per midadas d'adressa na vegnan incassadas naginas taxas.
 
-Temp extraordinari vegn mess a quint cun in supplement da 70 francs per mintga
-mes'ura cumenzada.
-3
-Tar mancanzas d'ina examinaziun da bartgas nunmotivadas u stgisadas memia tard
-vegn messa a quint la taxa cumplaina. *
-Art. 4
-Funcziuns uffizialas e permissiuns spezialas
-1
-Per funcziuns uffizialas e permissiuns spezialas vegnan incassadas las suandantas
-taxas:
-a) * incassament da la polizia da numers d'immatriculaziun: 200.–
-b)
-certificats da tutta spezia: 10.– fin 100.–
-c) * metter puspè en circulaziun, incl. taxa da deposit: 40.–
-d)
-taxa da transcripziun per rembursaments betg retratgs: 5.–
-e) * inspecziun da la scola da manischar: 330.–
-f) * custs supplementars per engaschaments da lavur ordaifer ils lieus
-d'examinaziun usitads vegnan mess a quint tenor ils princips da la regenza per
-la scuntrada dals custs da producziun;
-g) * permissiuns spezialas per occurrenzas nauticas: 120.–
-h) * permissiuns spezialas per viadis sin auas currentas organisads en moda
-professiunala: 120.–
-i) * permissiun per far l'examen da manischar en in auter chantun: 30.–
-k) * permissiun per scolas da surf e da tenda: 120.–
-l) * per ulteriuras funcziuns uffizialas spezialas, sco p.ex. inspecziuns ocularas,
-temp impundì per expertisas e.u.v. vegnan mess a quint 70 francs per mintga
-mes'ura cumenzada;
-m) * supplement d'urgenza per funcziuns uffizialas ordaifer ils termins
-d'elavuraziun usitads u las cunvegnas da termins usitadas.: 20.– fin a la taxa
-fundamentala cumplaina;
-n) * …
+###### Art. 7 Document da la bartga
 
-2
+<sup>1</sup> La taxa per midar il document da la bartga importa 20 francs. Per midadas d'adressa na vegnan incassadas naginas taxas.
 
-877.120
-Art. 5 *
-Marcas e schablonas
-1
-Per marcas u schablonas vegnan incassadas las suandantas taxas:
-a)
-marcas (mintga pèr): 50.–
-b)
-numer singul: 25.–
-Art. 6
-Entrada en vigur
-1
-Quest'ordinaziun entra en vigur il 1. da schaner 1985. Per quest termin vegn
-abolida l'ordinaziun per incassar taxas e custs per la navigaziun en il chantun
-Grischun dals 29 da november 19801).
+<sup>2</sup> La taxa per emetter in nov document da la bartga u in duplicat importa 40 francs.
 
-1)
+<sup>3</sup> Per la retratga dal document da la bartga sto vegnir pajada ina taxa da 200 francs.
 
-CUL 1980, 737
+###### Art. 8 Taxas per ils numers
 
-3
+<sup>1</sup> Las taxas per emetter numers d'immatriculaziun importan:
 
-877.120
+- a) per mintga pèr: fr. 40.–
+- b) per in singul numer: fr. 20.–
+
+# 3. Taxas d'examen
+
+###### Art. 9 Examen da manischar
+
+<sup>1</sup> La taxa per l'examen da teoria importa 35 francs.
+
+<sup>2</sup> La taxa per l'examen da manischar pratic per las categorias A, B e D importa 140 francs.
+
+<sup>3</sup> Per elavurar la dumonda da pudair far l'examen da manischar en in auter chantun sto vegnir pajada ina taxa da 30 francs.
+
+###### Art. 10 Examen da las bartgas
+
+<sup>1</sup> Las taxas per examinar bartgas da remblar importan:
+
+- a) per controllas posteriuras: fr. 35.–
+- b) per admissiuns omologadas: fr. 70.–
+- c) per admissiuns betg omologadas: fr. 140.–
+
+<sup>2</sup> Las taxas per examinar bartgas a vela importan:
+
+- a) per controllas posteriuras: fr. 70.–
+- b) per admissiuns omologadas: fr. 140.–
+- c) per admissiuns betg omologadas: fr. 280.–
+
+<sup>3</sup> Las taxas per examinar bartgas a motor fin 6 kilowatts importan:
+
+- a) per controllas posteriuras: fr. 70.–
+- b) per admissiuns omologadas: fr. 140.–
+- c) per admissiuns betg omologadas: fr. 280.–
+
+<sup>4</sup> Las taxas per examinar bartgas a motor da passa 6 kilowatts importan:
+
+- a) per controllas posteriuras: fr. 140.–
+- b) per admissiuns omologadas: fr. 210.–
+- c) per admissiuns betg omologadas: fr. 320.–
+
+<sup>5</sup> Per lavurs d'examen extraordinarias vegn incassà in supplement tenor il temp impundì.
+
+###### Art. 11 Examen betg absolvì
+
+<sup>1</sup> Tgi che na vegn betg ad in examen u tgi che sa perstgisa memia tard per in examen, e quai senza buns motivs u per atgna culpa, sto pajar la taxa d'examen cumplaina.
+
+<sup>2</sup> Ina perstgisa vala sco retardada, sch'ella n'è betg arrivada il pli tard 5 dis da lavur avant il termin d'examen tar l'Uffizi per il traffic sin via.
+
+# 4. Ulteriuras taxas
+
+###### Art. 12 Taxas per permissiuns
+
+<sup>1</sup> Per elavurar la dumonda da pudair manar ina scola da navigar a vela u ina scola da windsurfing sto vegnir pajada ina taxa da 140 francs.
+
+<sup>2</sup> Per elavurar ina dumonda da pudair realisar in'occurrenza nautica sto vegnir pajada ina taxa da 140 francs.
+
+<sup>3</sup> Per elavurar ina dumonda da pudair far viadis a titel professiunal sin auas currentas sto vegnir pajada ina taxa da 140 francs.
+
+###### Art. 13 Ulteriuras taxas
+
+<sup>1</sup> Per attestaziuns sto vegnir pajada ina taxa da 10 fin 100 francs, nun ch'igl existia ina regulaziun da taxas speziala.
+
+<sup>2</sup> Per l'inspecziun da scolas da navigaziun, da scolas da navigar a vela e da scolas da windsurfing sto vegnir pajada ina taxa da 330 francs.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-20-08-1984
-09-11-1993
-09-11-1993
-09-11-1993
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
 
-4
-
-Entrada en vigur
-01-01-1985
-01-01-1994
-01-01-1994
-01-01-1994
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-
-Element
-relasch
-Art. 2
-Art. 3 al. 3
-Art. 4 al. 1, a)
-ingress
-Art. 1
-Art. 2 al. 1
-Art. 3
-Art. 4 al. 1, c)
-Art. 4 al. 1, e)
-Art. 4 al. 1, f)
-Art. 4 al. 1, g)
-Art. 4 al. 1, h)
-Art. 4 al. 1, i)
-Art. 4 al. 1, k)
-Art. 4 al. 1, l)
-Art. 4 al. 1, m)
-Art. 4 al. 1, n)
-Art. 5
-
-Modificaziun
-emprima versiun
-revisiun totala
-midada
-midada
-midada
-revisiun totala
-midada
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
-revisiun totala
-
-Publicaziun en la CUL
--
-
-877.120
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 22-11-2022 | 01-01-2023 | relasch | emprima versiun | 2022-037 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-ingress
-Art. 1
-Art. 2
-Art. 2 al. 1
-Art. 3
-Art. 3 al. 3
-Art. 4 al. 1, a)
-Art. 4 al. 1, c)
-Art. 4 al. 1, e)
-Art. 4 al. 1, f)
-Art. 4 al. 1, g)
-Art. 4 al. 1, h)
-Art. 4 al. 1, i)
-Art. 4 al. 1, k)
-Art. 4 al. 1, l)
-Art. 4 al. 1, m)
-Art. 4 al. 1, n)
-Art. 5
 
-Conclus
-20-08-1984
-25-02-2003
-25-02-2003
-09-11-1993
-25-02-2003
-25-02-2003
-09-11-1993
-09-11-1993
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
-25-02-2003
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 22-11-2022 | 01-01-2023 | emprima versiun | 2022-037 |
 
-Entrada en vigur
-01-01-1985
-01-04-2003
-01-04-2003
-01-01-1994
-01-04-2003
-01-04-2003
-01-01-1994
-01-01-1994
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-01-04-2003
-
-Modificaziun
-emprima versiun
-midada
-revisiun totala
-revisiun totala
-midada
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
-revisiun totala
-
-Publicaziun en la CUL
--
-
-5
+[^1]: DG 110.100
+[^2]: DG 877.100
+[^3]: DG 370.120
