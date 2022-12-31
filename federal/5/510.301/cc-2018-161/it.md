@@ -5,26 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/161"
 title: "Ordinanza del 21 febbraio 2018 concernente l'amministrazione dell'esercito (OAE)"
 short: "OAE"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-161-20210101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-161-20230101-it-xml-6.xml"
 format: "akn"
 ---
 
 510.301
 
-Nicht löschen bitte "[^1] " !!
-
-Schweizerische Bundeskanzlei / Kompetenzzentrum Amtliche Veröffentlichungen (KAV)
-
 Ordinanza<br>concernente l’amministrazione dell’esercito
 
 (OAE)
 
-del 21 febbraio 2018 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 21 febbraio 2018 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 142 capoverso 3 e 150 capoverso 1 della legge militare del 3 febbraio 1995[^2] (LM);<br>visto l’articolo 167 capoverso 3 dell’ordinanza dell’Assemblea federale del 30 marzo 1949[^3] sull’amministrazione dell’esercito,
+visti gli articoli 142 capoverso 3 e 150 capoverso 1 della legge militare del 3 febbraio 1995[^1] (LM);<br>visto l’articolo 167 capoverso 3 dell’ordinanza dell’Assemblea federale del 30 marzo 1949[^2] sull’amministrazione dell’esercito,
 
 ordina:
 
@@ -258,29 +254,29 @@ In caso di trapasso del comando fuori del servizio vi è diritto:
 
 | Grado | franchi |
 |---|---|
-| comandante di corpo | 30.— |
-| divisionario | 27.— |
-| brigadiere | 25.— |
-| colonnello | 23.— |
-| tenente colonnello | 20.— |
-| maggiore | 18.— |
-| capitano | 16.— |
-| primotenente | 13.— |
-| tenente | 12.— |
-| aiutante capo | 11.50 |
-| aiutante maggiore | 11.50 |
-| aiutante di stato maggiore | 11.— |
-| aiutante sottufficiale | 10.— |
-| sergente maggiore capo | 9.50 |
-| furiere | 9.50 |
-| sergente maggiore | 9.— |
-| sergente capo | 8.50 |
-| sergente | 8.— |
-| caporale | 7.— |
-| appuntato capo | 6.50 |
-| appuntato | 6.— |
-| soldato | 5.— |
-| recluta | 4.— |
+| comandante di corpo | 43.50 |
+| divisionario | 39.— |
+| brigadiere | 36.50 |
+| colonnello | 33.50 |
+| tenente colonnello | 29.— |
+| maggiore | 26.— |
+| capitano | 23.50 |
+| primotenente | 19.— |
+| tenente | 17.50 |
+| aiutante capo | 16.50 |
+| aiutante maggiore | 16.50 |
+| aiutante di stato maggiore | 16.— |
+| aiutante sottufficiale | 14.50 |
+| sergente maggiore capo | 14.— |
+| furiere | 14.— |
+| sergente maggiore | 13.— |
+| sergente capo | 12.50 |
+| sergente | 11.50 |
+| caporale | 10.— |
+| appuntato capo | 9.50 |
+| appuntato | 8.50 |
+| soldato | 7.50 |
+| recluta | 6.— .[^3] |
 
 <sup>2</sup> I servizi in una funzione superiore a quella del proprio grado non danno diritto a un soldo più elevato.
 
@@ -1044,19 +1040,19 @@ Allegato
 | 1.8.1 Se viene prelevata una tassa comunale per l’eliminazione dei rifiuti (tassa sul contenitore, sul sacco, a peso ecc.), le spese effettive per l’eliminazione dei rifiuti possono essere pagate secondo la tariffa locale usuale e addebitate alla cassa di servizio. |  |  |  |
 | 1.8.2 Se le spese effettive per l’eliminazione dei rifiuti non possono essere determinate, possono essere pagati, per persona e giorno, 10 centesimi per i rifiuti domestici e 10 centesimi per i rifiuti di cucina, a carico della cassa di servizio. |  |  |  |
 
-|  | Per persona e notte | Per persona e notte |  |
+|  | Per persona e notte | Camere in |  |
 |---|---|---|---|
 |  |  | hotel e trattorie<br><br> fr. | edifici pubblici e privati fr. |
 | **2.****Camere** | Prezzi delle camere (riscaldamento compreso) secondo le tariffe locali in uso, ma al massimo fr.: |  |  |
-| Manutenzione delle camere e dell’equipaggiamento personale da parte della truppa (vedi art. 68–81) |  |  |  |
-| 2.1 Singoli militari donne, quadri superiori se alloggiano in camere |  | 70.— |  |
-| 2.2 Sottufficiali e militari di truppa, se le condizioni di servizio permettono l’utilizzo di camere. |  | 30.– |  |
+| Manutenzione delle camere e dell’equipaggiamento personale da parte della truppa (vedi art. 68 e 81) |  |  |  |
+| 2.1 Singoli militari donne, quadri superiori se alloggiano in camere |  | 100.— |  |
+| 2.2 Sottufficiali e militari di truppa, se le condizioni di servizio permettono l’utilizzo di camere. |  | 50.– |  |
 |  | Le indennità summenzionate sono aumentate del 25 % quando la camera è occupata sino a quattro notti |  |  |
 
 |  | Per | Locali in |  | Riscaldamento soltanto per i giorni di riscaldamento effettivi |
 |---|---|---|---|---|
 |  |  | hotel e trattorie<br> fr. | edifici pubblici e privati fr. | <br><br> fr. |
-| **3.****Uffici, locali postali, sale di consultazione e infermerie,****locali****di lavoro, sale di teoria**compresi l’illuminazione e l’arredamento | [tab] | [tab] | [tab] | [tab] |
+| **3.****Uffici, locali postali, sale di consultazione e infermerie,****locali****di lavoro, sale di teoria**compresi l’illuminazione e l’arredamento |  |  |  |  |
 | 3.1 Locale fino a 30 m<sup>2</sup> | giorno | 15.— | 11.— | 2.50 |
 | 3.2 Supplemento per locali più grandi | ogni 10 m<sup>2</sup> o frazione in più / giorno | 3.— | 3.— | –.50 |
 | 3.3 Arredamenti speciali per le sale di consultazione e le infermerie: |  |  |  |  |
@@ -1099,10 +1095,10 @@ Allegato
 | – fino a 1500 m<sup>2</sup> | Fr. 50.– |  |  |  |
 | – da 1501 m<sup>2</sup> | Fr. 80.– |  |  |  |
 
-[^1]: RU 2018 1059
-[^2]: RS 510.10
-[^3]: RS 510.30
+[^1]: RS 510.10
+[^2]: RS 510.30
+[^3]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 769).
 [^4]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6009).
 [^5]: Nuovo testo giusta il n. III dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^6]: [RU 1996 340 2752, 1997 2622 2779 n. II 26, 1999 878 3532, 2000 2976, 2001 2706, 2002 4201, 2003 4007 5097, 2004 3197 1795, 2006 4269, 2008 4871, 2009 4291 appendice n. 2 6667 all. 36 n. 2, 2011 5227 n. I 4.3, 2014 771 art. 11]
-[^7]: [RU 1996 388, 1997 2623, 1999 882, 2000 67 2978, 2001 2708, 2002 4203, 2003 4059, 2004 3515 5295, 2009 5557, 2010 4923, 2011 5015, 2014 775 art. 47]
+[^6]: [RU 1996 340, 2752; 1997 2622, 2779 n. II 26; 1999 878, 3532; 2000 2976; 2001 2706; 2002 4201; 2003 4007, 5097; 2004 3197, 1795; 2006 4269; 2008 4871; 2009 4291 appendice n. 2, 6667 all. 36 n. 2; 2011 5227 n. I 4.3; 2014 771 art. 11]
+[^7]: [RU 1996 388; 1997 2623; 1999 882; 2000 67, 2978; 2001 2708; 2002 4203; 2003 4059; 2004 3515, 5295; 2009 5557; 2010 4923; 2011 5015; 2014 775 art. 47]

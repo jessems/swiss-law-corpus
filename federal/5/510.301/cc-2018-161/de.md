@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/161"
 title: "Verordnung vom 21. Februar 2018 über die Verwaltung der Armee (VVA)"
 short: "VVA"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-161-20210101-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-161-20230101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verwaltung der Armee
 
 (VVA)
 
-vom 21. Februar 2018 (Stand am 1. Januar 2021)
+vom 21. Februar 2018 (Stand am 1. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -254,29 +254,29 @@ Bei einer ausserdienstlichen Kommandoübergabe besteht Anspruch auf:
 
 | Grad | Fr. |
 |---|---|
-| Korpskommandant | 30.— |
-| Divisionär | 27.— |
-| Brigadier | 25.— |
-| Oberst | 23.— |
-| Oberstleutnant | 20.— |
-| Major | 18.— |
-| Hauptmann | 16.— |
-| Oberleutnant | 13.— |
-| Leutnant | 12.— |
-| Chefadjutant | 11.50 |
-| Hauptadjutant | 11.50 |
-| Stabsadjutant | 11.— |
-| Adjutantunteroffizier | 10.— |
-| Hauptfeldweibel | 9.50 |
-| Fourier | 9.50 |
-| Feldweibel | 9.— |
-| Oberwachtmeister | 8.50 |
-| Wachtmeister | 8.— |
-| Korporal | 7.— |
-| Obergefreiter | 6.50 |
-| Gefreiter | 6.— |
-| Soldat | 5.— |
-| Rekrut | 4.— |
+| Korpskommandant | 43.50 |
+| Divisionär | 39.— |
+| Brigadier | 36.50 |
+| Oberst | 33.50 |
+| Oberstleutnant | 29.— |
+| Major | 26.— |
+| Hauptmann | 23.50 |
+| Oberleutnant | 19.— |
+| Leutnant | 17.50 |
+| Chefadjutant | 16.50 |
+| Hauptadjutant | 16.50 |
+| Stabsadjutant | 16.— |
+| Adjutantunteroffizier | 14.50 |
+| Hauptfeldweibel | 14.— |
+| Fourier | 14.— |
+| Feldweibel | 13.— |
+| Oberwachtmeister | 12.50 |
+| Wachtmeister | 11.50 |
+| Korporal | 10.— |
+| Obergefreiter | 9.50 |
+| Gefreiter | 8.50 |
+| Soldat | 7.50 |
+| Rekrut | 6.—.[^3] |
 
 <sup>2</sup> Dienstleistungen, die der Stellung in einem höheren Grad entsprechen, berechtigen nicht zu einem höheren Sold.
 
@@ -549,7 +549,7 @@ Entstehen aussergewöhnlich hohe Kosten für Kantonnementseinrichtungen, für Ma
 
 <sup>5</sup> Die Angehörigen der Armee haben die Zimmerkosten mit der Logisgeberin oder dem Logisgeber selber abzurechnen.
 
-###### Art. 69[^3] Entschädigungen
+###### Art. 69[^4] Entschädigungen
 
 Die Entschädigungen für Räumlichkeiten und Plätze richten sich nach den Ansätzen im Anhang.
 
@@ -656,7 +656,7 @@ Die Beförderung mit anderen Transportmitteln (Seilbahnen, Skiliften, Bahnverlad
 
 Die LBA legt im Einvernehmen mit den Transportunternehmen des öffentlichen Verkehrs das Vertragswerk für die Reisen und Transporte der Truppe, Stellungspflichtigen und Militärbehörden fest.
 
-###### Art. 85[^4] Anrecht
+###### Art. 85[^5] Anrecht
 
 Bei Reisen zulasten des Bundes haben Offiziere, Offiziersanwärterinnen und -anwärter, höhere Unteroffiziere sowie höhere Unteroffiziersanwärterinnen und -anwärter Anrecht auf die Benützung der 1. Klasse, alle übrigen Angehörigen der Armee sowie Stellungspflichtige auf die Benützung der 2. Klasse.
 
@@ -994,8 +994,8 @@ Soweit die Entschädigungen nicht durch diese Verordnung bestimmt sind, werden s
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung vom 29. November 1995[^5] über die Verwaltung der Armee;
-- 2. die Verordnung des VBS vom 12. Dezember 1995[^6] über die Verwaltung der Armee.
+- 1. die Verordnung vom 29. November 1995[^6] über die Verwaltung der Armee;
+- 2. die Verordnung des VBS vom 12. Dezember 1995[^7] über die Verwaltung der Armee.
 
 ###### Art. 123 Inkrafttreten
 
@@ -1045,14 +1045,14 @@ Anhang
 |  |  | Hotels und Gasthäusern<br> Fr. | öffentlichen und privaten Gebäuden Fr. |
 | **2.****Zimmer** | Die ortsüblichen Zimmerpreise (inkl. Heizung), jedoch höchstens Fr.: |  |  |
 | Unterhalt der Zimmer und der persönlichen Ausrüstung durch die Truppe <br>(siehe Art. 68 und 81) |  |  |  |
-| 2.1 Einzelne weibliche Angehörige der Armee, höheres Kader wenn in Zimmer untergebracht |  | 70.— |  |
-| 2.2 Unteroffizierinnen und Unteroffiziere und Angehörige der Mannschaft, sofern die dienstlichen Verhältnisse eine Benützung von Zimmern zulassen. |  | 30.– |  |
+| 2.1 Einzelne weibliche Angehörige der Armee, höheres Kader wenn in Zimmer untergebracht |  | 100.— |  |
+| 2.2 Unteroffizierinnen und Unteroffiziere und Angehörige der Mannschaft, sofern die dienstlichen Verhältnisse eine Benützung von Zimmern zulassen. |  | 50.— |  |
 |  | Die Zimmerentschädigungen erhöhen sich bei Einquartierung bis zu vier Nächten um 25 Prozent |  |  |
 
 |  | Je | Räume in |  | Heizung nur für effektive Heizungstage |
 |---|---|---|---|---|
 |  |  | Hotels und Gastwirtschaften Fr. | öffentlichen und privaten Gebäuden Fr. | <br><br> Fr. |
-| **3.****Büros, Postlokale, Unters****u****chungs- und Kranken****zimmer, Arbeitsräume, Th****e****orie****säle**inkl. Beleuchtung und Einrichtungen | [tab] | [tab] | [tab] | [tab] |
+| **3.****Büros, Postlokale, Untersuchungs- und Kranken****zimmer, Arbeitsräume, Theorie****säle**inkl. Beleuchtung und Einrichtungen |  |  |  |  |
 | 3.1 Raum bis zu 30 m<sup>2</sup> | Tag | 15.— | 11.— | 2.50 |
 | 3.2 Zuschlag für grössere Räume | je weitere 10 m<sup>2</sup> oder Teile davon/ Tag | 3.— | 3.— | –.50 |
 | 3.3 Spezialeinrichtungen für Untersuchungs- und Krankenzimmer: |  |  |  |  |
@@ -1091,7 +1091,8 @@ Anhang
 
 [^1]: SR 510.10
 [^2]: SR 510.30
-[^3]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6009).
-[^4]: Fassung gemäss Ziff. III der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^5]: [AS 1996 340 2752, 1997 2622 2779 Ziff. II 26, 1999 878 3532, 2000 2976, 2001 2706, 2002 4201, 2003 4007, 2004 3197, 2006 4269, 2008 4871, 2009 4291 Beilage Ziff. 2 6667 Anhang 36 Ziff. 2, 2011 5227 Ziff. I 4.3, 2014 771 Art. 11]
-[^6]: [AS 1996 388, 1997 2623, 1999 882, 2000 67 2978, 2001 2708, 2002 4203, 2003 4059, 2004 3515 5295, 2009 5557, 2010 4923, 2011 5015, 2014 775 Art. 47]
+[^3]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 769).
+[^4]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6009).
+[^5]: Fassung gemäss Ziff. III der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^6]: [AS 1996 340, 2752; 1997 2622, 2779 Ziff. II 26; 1999 878, 3532; 2000 2976; 2001 2706; 2002 4201; 2003 4007; 2004 3197; 2006 4269; 2008 4871; 2009 4291 Beilage Ziff. 2, 6667 Anhang 36 Ziff. 2; 2011 5227 Ziff. I 4.3; 2014 771 Art. 11]
+[^7]: [AS 1996 388; 1997 2623; 1999 882; 2000 67, 2978; 2001 2708; 2002 4203; 2003 4059; 2004 3515, 5295; 2009 5557; 2010 4923; 2011 5015; 2014 775 Art. 47]
