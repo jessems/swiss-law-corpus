@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/388"
 title: "Bundesgesetz vom 5. Oktober 2007 über Geoinformation (Geoinformationsgesetz, GeoIG)"
 short: "GeoIG"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20091001/de/xml/fedlex-data-admin-ch-eli-cc-2008-388-20091001-de-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/388/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-388-20230101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Geoinformation
 
 (Geoinformationsgesetz, GeoIG)
 
-vom 5. Oktober 2007 (Stand am 1. Oktober 2009)
+vom 5. Oktober 2007 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -427,13 +427,29 @@ Die Finanzierung der Aufgaben nach Artikel 34 Absatz 1 erfolgt durch den Bund.
 
 ###### Art. 38 Amtliche Vermessung
 
-<sup>1</sup> Bund und Kantone finanzieren die amtliche Vermessung gemeinsam. Die Bundesversammlung regelt die Einzelheiten in einer Verordnung. Diese bildet die Grundlage für die in Programmvereinbarungen festgelegten Globalbeiträge des Bundes.
+<sup>1</sup>
+
+Bund und Kantone finanzieren die amtliche Vermessung gemeinsam. Der Bund gewährt den Kantonen auf der Grundlage von Programmvereinbarungen Beiträge an folgende Massnahmen und Projekte:
+
+- a. Erst- und Neuerhebungen;
+- b. Erneuerungen;
+- c. Vermarkungen;
+- d. Massnahmen infolge von Naturereignissen;
+- e. periodische Nachführungen;
+- f. besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse;
+- g. innovative Projekte zur Weiterentwicklung der amtlichen Vermessung und zur Erprobung neuer Technologien.[^6]
+
+<sup>1bis</sup> Die Beiträge bemessen sich nach der Bedeutung der Massnahmen und Projekte für die Flächendeckung, Homogenität und Harmonisierung der Daten der amtlichen Vermessung der Schweiz.[^7]
+
+<sup>1ter</sup> Bei einem aussergewöhnlich hohen nationalen Interesse an der Umsetzung einer Massnahme oder eines Projekts kann der Beitrag maximal 80 Prozent der Gesamtkosten decken. Für die Finanzierung eines innovativen Projekts zur Weiterentwicklung der amtlichen Vermessung oder zur Erprobung neuer Technologien kann der Beitrag höher sein.[^8]
+
+<sup>1quater</sup> Der Bundesrat erlässt Vorschriften über die Bemessung der Beiträge.[^9]
 
 <sup>2</sup> Die Kosten der Nachführung der amtlichen Vermessung trägt die natürliche oder juristische Person, die sie verursacht, sofern sie bestimmbar ist.
 
-<sup>3</sup> Die Kantone tragen die Kosten, die weder durch Globalbeiträge des Bundes noch durch Gebühren gedeckt sind. Sie können bestimmen, wer sich an diesen restlichen Kosten zu beteiligen hat.
+<sup>3</sup> Die Kantone tragen die Kosten, die weder durch Beiträge des Bundes noch durch Gebühren gedeckt sind. Sie können bestimmen, wer sich an diesen restlichen Kosten zu beteiligen hat.[^10]
 
-<sup>4</sup> Der Bund finanziert die Ersatzvornahme (Art. 34 Abs. 3). Er fordert beim säumigen Kanton die Kosten ein, die nach Abzug der vereinbarten Globalbeiträge verbleiben.
+<sup>4</sup> Der Bund finanziert die Ersatzvornahme (Art. 34 Abs. 3). Er fordert beim säumigen Kanton die Kosten ein, die nach Abzug der vereinbarten Beiträge verbleiben.[^11]
 
 ###### Art. 39 Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 
@@ -494,7 +510,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 ###### Art. 45 Koordination mit der NFA
 
-Tritt das Bundesgesetz vom 6. Oktober 2006[^6] über die Schaffung und Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) gleichzeitig oder nach dem vorliegenden Gesetz in Kraft, so wird Ziffer II/1 der NFA-Vorlage (Art. 39 SchlT ZGB[^7]) gegenstandslos.
+Tritt das Bundesgesetz vom 6. Oktober 2006[^12] über die Schaffung und Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) gleichzeitig oder nach dem vorliegenden Gesetz in Kraft, so wird Ziffer II/1 der NFA-Vorlage (Art. 39 SchlT ZGB[^13]) gegenstandslos.
 
 ###### Art. 46 Übergangsbestimmungen
 
@@ -517,9 +533,9 @@ Die Kantone passen ihre Gesetzgebung über die Geoinformation innert drei Jahren
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Die Artikel 16−18, 34 Absatz 1 Buchstaben e und f sowie 39 werden vom Bundesrat mit der Verordnung vom 2. September 2009[^8] über die öffentlich-rechtlichen Eigentumsbeschränkungen in Kraft gesetzt. Der Bundesrat bestimmt das Inkrafttreten der übrigen Bestimmungen.
+<sup>2</sup> Die Artikel 16−18, 34 Absatz 1 Buchstaben e und f sowie 39 werden vom Bundesrat mit der Verordnung vom 2. September 2009[^14] über die öffentlich-rechtlichen Eigentumsbeschränkungen in Kraft gesetzt. Der Bundesrat bestimmt das Inkrafttreten der übrigen Bestimmungen.
 
-Datum des Inkrafttretens: 1. Juli 2008[^9]<br><br>Artikel 16–18, 34 Absatz 1 Buchstaben e und f sowie 39: 1. Oktober 2009[^10]
+Datum des Inkrafttretens: 1. Juli 2008[^15]<br><br>Artikel 16–18, 34 Absatz 1 Buchstaben e und f sowie 39: 1. Oktober 2009[^16]
 
 Anhang
 
@@ -529,21 +545,27 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 21. Juni 1935[^11] über die Erstellung neuer Landeskarten wird aufgehoben.
+Das Bundesgesetz vom 21. Juni 1935[^17] über die Erstellung neuer Landeskarten wird aufgehoben.
 
 II
 
-...[^12]
+…[^18]
 
 [^1]: SR 101
 [^2]: BBl 2006 7817
 [^3]: SR 235.1
 [^4]: SR 210
 [^5]: SR 210
-[^6]: AS 2007 5779. Die NFA-Vorlage trat am 1. Jan. 2008 in Kraft.
-[^7]: SR 210
-[^8]: SR 510.622.4
-[^9]: BRB vom 21. Mai 2008
-[^10]: V vom 2. Sept. 2009 (AS 2009 4721).
-[^11]: [BS 5 665; AS 1977 2249 Ziff. I 131]
-[^12]: Die Änderung kann unter AS 2008 2793 konsultiert werden.
+[^6]: Fassung gemäss Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^7]: Eingefügt durch Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^8]: Eingefügt durch Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^9]: Eingefügt durch Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^10]: Fassung gemäss Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^11]: Fassung gemäss Ziff. I 3 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2023 (AS 2021 654; BBl 2020 6985).
+[^12]: AS 2007 5779. Die NFA-Vorlage trat am 1. Jan. 2008 in Kraft.
+[^13]: SR 210
+[^14]: SR 510.622.4
+[^15]: BRB vom 21. Mai 2008
+[^16]: V vom 2. Sept. 2009 (AS 2009 4721).
+[^17]: [BS 5 665; AS 1977 2249 Ziff. I 131]
+[^18]: Die Änderung kann unter AS 2008 2793 konsultiert werden.
