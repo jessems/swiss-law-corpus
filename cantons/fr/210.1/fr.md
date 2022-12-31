@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220337/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
 
 210.1
 Loi d'application du code civil suisse (LACC)
-du 10.02.2012 (version entrée en vigueur le 01.01.2022)
+du 10.02.2012 (version entrée en vigueur le 01.01.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu le code civil suisse du 10 décembre 1907 (CCS);
@@ -516,14 +516,13 @@ Art. 34
 Immeubles sans maître (CCS 658, 664)
 1
 Les immeubles immatriculés comme biens sans maître et ceux qui ont fait
-l'objet d'une déréliction deviennent la propriété de l'Etat.
-Art. 35
-Fouilles (CCS 686)
-1
-Il est interdit de réaliser une fouille ou une autre excavation, de retirer la
-terre qui soutient un fonds voisin, d'entreposer des choses ou d'exercer une
-autre activité analogue si cela risque de nuire à un mur ou une autre construction sis sur le fonds voisin, à moins de construire un ouvrage de protection ou
-de respecter une distance suffisante pour prévenir tout dommage.
+l'objet d'une déréliction deviennent la propriété de la commune sur le territoire de laquelle ils se trouvent.
+2
+Une fois avisée, la commune décide d'affecter l'immeuble à son patrimoine
+administratif ou financier.
+3
+Le dernier ou la dernière propriétaire de l'immeuble avant la déréliction demeure responsable d'un dommage résultant d'un vice de construction ou d'un
+défaut d'entretien antérieur à son abandon.
 
 11
 
@@ -531,6 +530,13 @@ de respecter une distance suffisante pour prévenir tout dommage.
 
 Code civil - Loi d'application
 
+Art. 35
+Fouilles (CCS 686)
+1
+Il est interdit de réaliser une fouille ou une autre excavation, de retirer la
+terre qui soutient un fonds voisin, d'entreposer des choses ou d'exercer une
+autre activité analogue si cela risque de nuire à un mur ou une autre construction sis sur le fonds voisin, à moins de construire un ouvrage de protection ou
+de respecter une distance suffisante pour prévenir tout dommage.
 Art. 36
 Mur mitoyen (CCS 686) – Dans l'alignement des bornes
 1
@@ -562,6 +568,13 @@ poutres ou solives jusqu'à la moitié de l'épaisseur, mais il ou elle ne peut 
 appliquer ou appuyer aucun ouvrage dont l'effet serait d'affaiblir ou de dégrader le mur.
 2
 Aucun des copropriétaires ne peut pratiquer de cavité dans le mur mitoyen.
+
+12
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 40
 Mur mitoyen (CCS 686) – Remplacement
 1
@@ -575,16 +588,8 @@ travaux de reconstruction.
 Toutefois, le voisin ou la voisine devra contribuer, pour une part équitable,
 aux frais de restauration du mur séparatif, si ce dernier était en mauvais état
 ou ne correspondait plus aux exigences légales.
-
-12
-
-210.1
-
-Code civil - Loi d'application
-
-Lorsqu'on reconstruit un mur mitoyen ou une maison tout entière, les servitudes se continuent, sans aggravation, à l'égard du nouveau mur ou de la nouvelle maison.
 3
-
+Lorsqu'on reconstruit un mur mitoyen ou une maison tout entière, les servitudes se continuent, sans aggravation, à l'égard du nouveau mur ou de la nouvelle maison.
 Art. 41
 Mur mitoyen (CCS 686) – Surélévation
 1
@@ -615,6 +620,13 @@ divers propriétaires, aucun d'eux ne peut y apporter des modifications de natur
 2
 Les parties mitoyennes et tout ce qui intéresse également l'ensemble des
 propriétaires doivent être entretenus en bon état, à frais communs et proportionnellement au droit de chacun.
+
+13
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 44
 
 Restrictions dans les plantations (CCS 687, 688) – Champ d'application
@@ -625,13 +637,6 @@ ainsi qu'à celles qui ont crû spontanément.
 Elles ne s'appliquent pas aux plantations situées au bord des forêts, des ravins et sur la limite de deux pâturages alpestres. Les dispositions sur les clôtures sont en outre réservées.
 3
 Les dispositions du droit public sont réservées.
-
-13
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 45
 
 Restrictions dans les plantations (CCS 687, 688) – Distance et
@@ -664,6 +669,13 @@ Les arbres ou branches coupés, arrachés ou brisés par le vent et projetés su
 le fonds voisin doivent, sur demande, être enlevés incessamment par le ou la
 propriétaire des arbres, à défaut de quoi le ou la propriétaire du fonds voisin
 peut évacuer les branches et exiger le paiement du travail.
+
+14
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 48
 
 Restrictions dans les plantations (CCS 687, 688) – Arbres mitoyens
@@ -676,13 +688,6 @@ sont réservées.
 3
 L'arbre abattu est partagé entre les copropriétaires, dans la proportion de
 leur droit.
-
-14
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 49
 
 Restrictions dans les plantations (CCS 687, 688) – Dégagement
@@ -718,6 +723,13 @@ ou à la propriétaire des fonds utilisés.
 Le glissage et le dévalage des bois, à travers le fonds d'autrui, ne peuvent
 avoir lieu que moyennant réparation du dommage et lorsque l'utilisation
 d'autres moyens de transport serait disproportionnée.
+
+15
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 52
 Droits de passage (CCS 695) – A char (CCS 695, 740)
 1
@@ -730,13 +742,6 @@ les largeurs valables lors de la constitution de la servitude restent applicable
 sauf convention, décision judiciaire ou usage contraires.
 3
 L'octroi d'un passage nécessaire demeure réservé.
-
-15
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 53
 
 Droits de passage (CCS 695) – Construction et entretien d'une
@@ -753,10 +758,9 @@ Les chemins ruraux sont ceux qui ne servent qu'à l'exploitation de fonds déter
 L'usage en appartient aux propriétaires de ces fonds ou à leurs ayants droit.
 Toutefois, le ou la propriétaire d'un fonds qui ne peut être commodément exploité que par un chemin rural dont il ou elle n'a pas l'usage est admis-e à utiliser ce chemin, moyennant le paiement d'une indemnité aux ayants droit.
 Art. 55
-Chemins et sentiers publics (CCS 695, 740)
+Passages publics (CCS 695, 740)
 1
-Les chemins publics de dévestiture et les sentiers publics sont régis par la
-législation sur les routes.
+Les passages publics sont régis par la législation sur la mobilité.
 Art. 56
 Sentier privé (CCS 695, 740)
 1
@@ -770,9 +774,17 @@ Clôtures (CCS 697) – Principe
 1
 Le ou la propriétaire d'un fonds est libre de le clore, sous réserve du passage
 nécessaire, des droits acquis et des restrictions prescrites par la loi.
-2
+
+16
+
+210.1
+
+Code civil - Loi d'application
+
 Le ou la propriétaire d'un pâturage est tenu-e de le clore de telle manière
 que le bétail ne puisse pénétrer sur un fonds voisin. Est considéré comme pâturage tout fonds servant principalement à faire brouter le bétail laissé en liberté.
+2
+
 Art. 58
 Clôtures (CCS 697) – Haies vives
 1
@@ -781,19 +793,12 @@ qu'à 60 centimètres de la ligne séparative des fonds. Si elle doit servir de 
 2
 La haie vive ne peut excéder 120 centimètres de hauteur après la tonte, qui
 doit s'effectuer au moins tous les deux ans ou, si la haie sépare deux pâturages, tous les quatre ans.
-16
-
-210.1
-
-Code civil - Loi d'application
-
+3
 Le voisin ou la voisine a toujours le droit d'élaguer les branches de la haie
 qui avancent sur son fonds.
 4
-La législation sur les routes demeure réservée pour les haies vives qui
+La législation sur la mobilité demeure réservée pour les haies vives qui
 bordent les routes publiques.
-3
-
 Art. 59
 Clôtures (CCS 697) – En limites
 1
@@ -821,9 +826,16 @@ Art. 61
 Clôtures (CCS 697) – Entretien
 1
 Toute clôture mitoyenne doit être entretenue à frais communs.
-2
+17
+
+210.1
+
+Code civil - Loi d'application
+
 Le ou la propriétaire du fossé mitoyen ne peut pas se soustraire à cette obligation en renonçant à la mitoyenneté quand le fossé sert à l'assainissement de
 son fonds.
+2
+
 Art. 62
 Clôtures (CCS 697) – Suppression
 1
@@ -835,16 +847,9 @@ la haie, sans cependant pouvoir exiger qu'elle soit supprimée.
 Si la haie mitoyenne est une haie vive, ils peuvent couper les branches qui
 avancent sur leur fonds, sans que le ou la propriétaire du fonds voisin puisse
 être astreint-e à enlever la haie ou à la remplacer par une autre clôture.
-17
-
-210.1
-
-Code civil - Loi d'application
-
+3
 Si la haie entre deux fonds de même nature est supprimée du consentement
 des deux propriétaires, ils en font le partage, à moins de droits acquis.
-3
-
 Art. 63
 Clôtures (CCS 697) – Abandon
 1
@@ -876,6 +881,12 @@ La haie entre deux fonds de différente nature, à l'exception du pâturage, est
 présumée appartenir au ou à la propriétaire du fonds le plus précieux.
 5
 La haie entre un pâturage et un fonds d'une autre nature est présumée appartenir au ou à la propriétaire du pâturage.
+18
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 65
 Mise à ban (CCS 699; CPC 248 let. c, 258ss)
 1
@@ -887,13 +898,6 @@ Le président ou la présidente du tribunal d'arrondissement statue sur l'action
 en validation de la mise à ban consécutive à une opposition.
 3
 L'amende est prononcée par le préfet conformément à la loi sur la justice.
-
-18
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 66
 Eaux de ruissellement (CCS 664, 689 al. 3, 704)
 1
@@ -921,6 +925,13 @@ Les frais d'entretien du collecteur commun sont répartis dans la même proporti
 Si le collecteur commun devient insuffisant par suite de nouveaux travaux
 effectués par l'un ou l'autre des propriétaires, il est transformé aux frais de la
 personne qui a fait exécuter les travaux.
+
+19
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 69
 Choses trouvées (CCS 720 à 722)
 1
@@ -933,17 +944,9 @@ Le Conseil d'Etat adopte les dispositions réglementaires nécessaires. Cellesci
 vente d'une chose trouvée et les organes chargés de procéder à la vente des
 choses non réclamées. Elles peuvent autoriser la remise gratuite à des tiers ou
 la destruction de choses non réclamées, lorsqu'elles n'ont pas ou peu de valeur marchande.
-
-19
-
-210.1
-
-Code civil - Loi d'application
-
+3
 L'autorité compétente pour recevoir les annonces d'animaux trouvés est le
 service chargé des affaires vétérinaires 5).
-3
-
 5.2
 
 Autres droits réels
@@ -969,12 +972,6 @@ somme offerte. Il ou elle le transmet avec un extrait de l'acte d'aliénation de
 l'immeuble aux créanciers et créancières, les somme de déclarer dans le mois
 s'ils exigent la vente aux enchères publiques et fixe le montant des frais qu'ils
 doivent éventuellement avancer.
-3
-Si la vente a été requise et l'avance de frais effectuée, le conservateur ou la
-conservatrice avise le ou la juge de paix, qui pourvoit aux publications nécessaires, fait procéder aux enchères et transmet au conservateur ou à la conservatrice le procès-verbal avec les sommes encaissées, défalcation faite des
-frais, s'il y a lieu.
-4
-Aussitôt que les fonds ont été remis aux créanciers et créancières, le conservateur ou la conservatrice radie les hypothèques.
 
 5)
 
@@ -985,6 +982,13 @@ Actuellement: Service de la sécurité alimentaire et des affaires vétérinaire
 210.1
 
 Code civil - Loi d'application
+
+Si la vente a été requise et l'avance de frais effectuée, le conservateur ou la
+conservatrice avise le ou la juge de paix, qui pourvoit aux publications nécessaires, fait procéder aux enchères et transmet au conservateur ou à la conservatrice le procès-verbal avec les sommes encaissées, défalcation faite des
+frais, s'il y a lieu.
+4
+Aussitôt que les fonds ont été remis aux créanciers et créancières, le conservateur ou la conservatrice radie les hypothèques.
+3
 
 Art. 72
 Répartition de la garantie hypothécaire (CCS 832 à 834)
@@ -1016,12 +1020,6 @@ Gages sur le bétail (CCS 885)
 1
 La Direction chargée des affaires agricoles 6) est l'autorité cantonale de surveillance en matière de crédits garantis par des gages sur le bétail. Elle est
 compétente pour octroyer l'autorisation d'accorder de tels crédits.
-2
-Elle désigne les personnes chargées d'exercer en ce domaine les tâches attribuées par le droit fédéral à l'inspecteur ou l'inspectrice du bétail.
-3
-Le registre des inscriptions est tenu par le ou la préposé-e de l'office des
-poursuites.
-
 6)
 
 Actuellement: Direction des institutions, de l'agriculture et des forêts.
@@ -1031,6 +1029,12 @@ Actuellement: Direction des institutions, de l'agriculture et des forêts.
 210.1
 
 Code civil - Loi d'application
+
+Elle désigne les personnes chargées d'exercer en ce domaine les tâches attribuées par le droit fédéral à l'inspecteur ou l'inspectrice du bétail.
+3
+Le registre des inscriptions est tenu par le ou la préposé-e de l'office des
+poursuites.
+2
 
 Art. 75
 Prêts sur gages (CCS 907)
@@ -1070,10 +1074,6 @@ Enchères publiques volontaires (CO 229ss) – Autorité compétente
 Les enchères publiques volontaires se déroulent sous l'autorité ou d'un huissier ou d'une huissière de justice ou d'un ou d'une notaire ou d'une personne
 autorisée par la Direction chargée de la police du commerce, rémunéré-e au
 tarif officiel.
-2
-Cette personne veille à la régularité des opérations, établit ou contrôle les
-conditions de vente et le procès-verbal. Elle assure ou délègue la direction
-des enchères, à moins que le vendeur ou la vendeuse n'assume personnellement cette fonction ou ne mandate une tierce personne pour le faire.
 
 7)
 
@@ -1084,6 +1084,11 @@ Actuellement: Direction de la sécurité, de la justice et du sport.
 210.1
 
 Code civil - Loi d'application
+
+Cette personne veille à la régularité des opérations, établit ou contrôle les
+conditions de vente et le procès-verbal. Elle assure ou délègue la direction
+des enchères, à moins que le vendeur ou la vendeuse n'assume personnellement cette fonction ou ne mandate une tierce personne pour le faire.
+2
 
 Art. 79
 Enchères publiques volontaires (CO 229ss) – Publication
@@ -1126,15 +1131,16 @@ doivent demeurer à la disposition de chacun et chacune.
 2
 L'adjudication ne peut avoir lieu qu'après la troisième proclamation de la
 dernière offre.
-3
-Les biens qui n'ont pas trouvé preneur peuvent être mis de nouveau aux enchères en lots ou en bloc ou être immédiatement vendus de gré à gré avec
-l'accord de leur propriétaire.
 
 23
 
 210.1
 
 Code civil - Loi d'application
+
+Les biens qui n'ont pas trouvé preneur peuvent être mis de nouveau aux enchères en lots ou en bloc ou être immédiatement vendus de gré à gré avec
+l'accord de leur propriétaire.
+3
 
 Art. 83
 Enchères publiques volontaires (CO 229ss) – Immeubles
@@ -1166,16 +1172,6 @@ d'un partenariat (CO 406c)
 L'activité à titre professionnel de mandataire chargé-e de la conclusion d'un
 mariage ou de l'établissement d'un partenariat est soumise à l'autorisation et à
 la surveillance du service chargé de la police du commerce 8) lorsque cette activité concerne des personnes venant de l'étranger.
-7
-
-Dispositions finales
-
-Art. 86
-
-Droit transitoire – Ancien régime matrimonial (CCS Titre final
-9e, 10a, 10e)
-1
-Le ou la préposé-e au registre du commerce garantit la consultation de l'ancien registre des régimes matrimoniaux et de la liste officielle des déclarations de maintien du régime de l'union des biens.
 
 8)
 
@@ -1187,6 +1183,16 @@ Actuellement: Service de la police du commerce.
 
 Code civil - Loi d'application
 
+7
+
+Dispositions finales
+
+Art. 86
+
+Droit transitoire – Ancien régime matrimonial (CCS Titre final
+9e, 10a, 10e)
+1
+Le ou la préposé-e au registre du commerce garantit la consultation de l'ancien registre des régimes matrimoniaux et de la liste officielle des déclarations de maintien du régime de l'union des biens.
 Art. 87
 Droit transitoire – Juridiction gracieuse en matière successorale
 1
@@ -1223,19 +1229,18 @@ Modifications – Justice
 1
 La loi du 31 mai 2010 sur la justice (LJ) (RSF 130.1) est modifiée comme il
 suit:
-...
-Art. 92
-Modifications – Etat civil
-1
-La loi du 14 septembre 2004 sur l'état civil (LEC) (RSF 211.2.1) est modifiée comme il suit:
-...
-
 25
 
 210.1
 
 Code civil - Loi d'application
 
+...
+Art. 92
+Modifications – Etat civil
+1
+La loi du 14 septembre 2004 sur l'état civil (LEC) (RSF 211.2.1) est modifiée comme il suit:
+...
 Art. 93
 Modifications – Registre foncier
 1
@@ -1272,13 +1277,6 @@ Modifications – Impôts communaux
 La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est modifiée
 comme il suit:
 ...
-Art. 99
-
-Modifications – Droits de mutation et droits sur les gages immobiliers
-1
-La loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages
-immobiliers (RSF 635.1.1) est modifiée comme il suit:
-...
 
 26
 
@@ -1286,6 +1284,13 @@ immobiliers (RSF 635.1.1) est modifiée comme il suit:
 
 Code civil - Loi d'application
 
+Art. 99
+
+Modifications – Droits de mutation et droits sur les gages immobiliers
+1
+La loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages
+immobiliers (RSF 635.1.1) est modifiée comme il suit:
+...
 Art. 100 Modifications – Impôt sur les successions et les donations
 1
 La loi du 14 septembre 2007 sur l'impôt sur les successions et les donations
@@ -1324,18 +1329,17 @@ Art. 105 Modifications – Routes
 La loi du 15 décembre 1967 sur les routes (RSF 741.1) est modifiée comme
 il suit:
 ...
-Art. 106 Modifications – Sites pollués
-1
-La loi du 7 septembre 2011 sur les sites pollués (LSites) (RSF 810.3) est
-modifiée comme il suit:
-...
-
 27
 
 210.1
 
 Code civil - Loi d'application
 
+Art. 106 Modifications – Sites pollués
+1
+La loi du 7 septembre 2011 sur les sites pollués (LSites) (RSF 810.3) est
+modifiée comme il suit:
+...
 Art. 107 Modifications – Eaux
 1
 La loi du 18 décembre 2009 sur les eaux (LCEaux) (RSF 812.1) est modifiée comme il suit:
@@ -1393,6 +1397,12 @@ Elément touché
 24.06.2020
 24.06.2020
 24.06.2020
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Acte
 Art. 9
@@ -1404,6 +1414,12 @@ Art. 6 al. 5
 Art. 6 al. 6
 Art. 6a
 Art. 6b
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 55
+Art. 55 al. 1
+Art. 58 al. 4
 
 Type de
 modification
@@ -1417,6 +1433,12 @@ modifié
 introduit
 introduit
 introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -1430,6 +1452,12 @@ vigueur
 01.07.2020
 01.01.2022
 01.07.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -1445,6 +1473,12 @@ vigueur
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Source (ROF depuis 2002)
 
@@ -1458,6 +1492,12 @@ Source (ROF depuis 2002)
 2020_085
 2020_085
 2020_085
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 
 Tableau des modifications – Par article
 Elément touché
@@ -1471,6 +1511,12 @@ Art. 9
 Art. 9a
 Art. 14
 Art. 28
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 55
+Art. 55 al. 1
+Art. 58 al. 4
 
 Type de
 modification
@@ -1482,6 +1528,12 @@ introduit
 introduit
 modifié
 introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
 modifié
 modifié
 
@@ -1496,6 +1548,12 @@ Adoption
 19.12.2014
 19.12.2014
 19.12.2014
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 29
 
@@ -1509,3 +1567,9 @@ Adoption
 2014_103
 2014_103
 2014_103
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147

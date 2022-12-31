@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220337/de"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.1
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 (EGZGB)
-vom 10.02.2012 (Fassung in Kraft getreten am 01.01.2022)
+vom 10.02.2012 (Fassung in Kraft getreten am 01.01.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Schweizerische Zivilgesetzbuch vom 10. Dezember 1907
@@ -516,7 +516,15 @@ Art. 34
 Herrenlose Sachen (ZGB 658, 664)
 1
 Die als herrenlos im Grundbuch eingetragenen Sachen und diejenigen, an
-denen das Eigentum aufgegeben wurde, werden Eigentum des Staates.
+denen das Eigentum aufgegeben wurde, werden Eigentum der Gemeinde, auf
+deren Gebiet sie sich befinden.
+2
+Nach der Mitteilung entscheidet die Gemeinde, ob sie das Grundstück ihrem
+Verwaltungs- oder Finanzvermögen zuordnet.
+3
+Die letzte Eigentümerin oder der letzte Eigentümer des Grundstücks vor der
+Aufgabe des Eigentums bleibt für Schäden haftbar, die durch einen Baumangel oder mangelnde Wartung vor der Aufgabe des Eigentums entstanden
+sind.
 Art. 35
 Grabungen – ZGB 686
 1
@@ -541,6 +549,13 @@ Jede Mauer, die zwei Gebäude voneinander trennt, gilt bis zur Höhe des
 niedrigeren Gebäudes als gemeinschaftlich, sofern nicht das Gegenteil erwiesen ist oder ein Anhaltspunkt dafür besteht.
 2
 Anhaltspunkte für eine nicht gemeinschaftliche Mauer sind, dass sie Öffnungen wie Türen und Fenster oder eine Dachtraufe, die nur einem der beiden Grundstücke dienen, aufweist oder dass nur auf einer Seite eine Mauerabdeckung, Leisten oder Balkenträger oder Aussparungen für Balken vorhanden sind.
+
+12
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Art. 38
 Gemeinsame Trennmauer (ZGB 686) – Unterhalt
 1
@@ -549,13 +564,6 @@ Den Unterhalt und den Wiederaufbau einer gemeinsamen Trennmauer tragen die Mitei
 Wird eines der Gebäude nicht durch die gemeinsame Trennmauer gestützt,
 so kann sich dessen Miteigentümerin oder Miteigentümer von diesen Kosten
 befreien, indem sie auf ihren beziehungsweise er auf seinen Anteil verzichtet.
-
-12
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
 Art. 39
 Gemeinsame Trennmauer (ZGB 686) – Auflager
 1
@@ -590,24 +598,25 @@ Ist die gemeinsame Trennmauer nicht stark genug, um die Erhöhung zu ertragen, s
 tun und für die Verbreiterung ihren eigenen Grund in Anspruch nehmen.
 Ausserdem muss sie für einen allfälligen Schaden am Nachbargrundstück
 aufkommen.
-3
-Die Nachbarin oder der Nachbar, die oder der sich nicht an der Erhöhung
-der gemeinsamen Trennmauer beteiligt hat, kann sich in den erhöhten Teil
-einkaufen, indem sie oder er die Hälfte der Errichtungskosten sowie gegebenenfalls die Hälfte des Wertes des für die Verbreiterung beanspruchten Bodens bezahlt.
-Art. 42
 
-Gemeinsame Trennmauer (ZGB 686) – Tieferlegung des Fundaments
-1
-Jede miteigentumsberechtigte Person kann die Trennmauer tiefer fundamentieren lassen, muss aber allein für die Kosten aufkommen.
 13
 
 210.1
 
 Zivilgesetzbuch - Einführungsgesetz
 
-Die Nachbarin oder der Nachbar, die oder der sich nicht an dieser Arbeit beteiligt hat, kann sich durch Bezahlung der Hälfte der Kosten einkaufen.
-2
+Die Nachbarin oder der Nachbar, die oder der sich nicht an der Erhöhung
+der gemeinsamen Trennmauer beteiligt hat, kann sich in den erhöhten Teil
+einkaufen, indem sie oder er die Hälfte der Errichtungskosten sowie gegebenenfalls die Hälfte des Wertes des für die Verbreiterung beanspruchten Bodens bezahlt.
+3
 
+Art. 42
+
+Gemeinsame Trennmauer (ZGB 686) – Tieferlegung des Fundaments
+1
+Jede miteigentumsberechtigte Person kann die Trennmauer tiefer fundamentieren lassen, muss aber allein für die Kosten aufkommen.
+2
+Die Nachbarin oder der Nachbar, die oder der sich nicht an dieser Arbeit beteiligt hat, kann sich durch Bezahlung der Hälfte der Kosten einkaufen.
 Art. 43
 
 Gemeinsame Trennmauer (ZGB 686) – Aneinanderstossende
@@ -641,11 +650,19 @@ zwischen der Grenzlinie und dem Standort der Pflanzen.
 2
 Ist das anstossende Grundstück Rebland, so müssen die Pflanzen niedriger
 sein als der Abstand zwischen diesem Grundstück und ihrem Standort.
-3
+
+14
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Der Abstand entspricht der kleinsten horizontalen Entfernung zwischen der
 Mitte des Pflanzenfusses und der Grenzlinie. Bei Pflanzen auf abfallendem
 Gelände wird die zulässige Höhe von der Geländehöhe bei der Grenzlinie aus
 gemessen.
+3
+
 Art. 46
 
 Beschränkungen in der Bepflanzung (ZGB 687, 688) – Kappung
@@ -654,13 +671,6 @@ und Beseitigung von Pflanzen
 Die Eigentümerin oder der Eigentümer des anstossenden Grundstücks kann
 verlangen, dass Pflanzen, die den Vorschriften von Artikel 45 nicht entsprechen, gekappt oder, wenn die Umstände es erfordern, beseitigt werden, sofern
 sie nicht vor mehr als zwanzig Jahren gepflanzt worden sind.
-
-14
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
 Art. 47
 Beschränkungen in der Bepflanzung (ZGB 687, 688) – Äste
 1
@@ -692,8 +702,16 @@ Beschränkungen in der Bepflanzung (ZGB 687, 688) – Freihaltung der Marksteine
 Alle Gehölze, die weniger als 50 cm von der Grenzlinie zwischen zwei
 Waldgrundstücken entfernt stehen, müssen gefällt werden, um die Sicht von
 einem Markstein zum nächsten freizuhalten.
-2
+
+15
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Wird dieser Pflicht auch nach Ablauf einer angemessenen Frist nicht nachgekommen, so kann die Eigentümerin oder der Eigentümer des Nachbargrundstücks die Bäume gegen Vergütung der Arbeit selber fällen. Das geschlagene Holz gehört der Eigentümerin oder dem Eigentümer der Bäume.
+2
+
 Art. 50
 Durchleitungen (ZGB 691)
 1
@@ -701,12 +719,6 @@ Abgesehen von dringlichen Fällen müssen die für die Durchleitung erforderlich
 2
 Ist die Leitung in schlechtem Zustand, so können die Eigentümer der belasteten Grundstücke verlangen, dass ein Unterhalt der Leitung durchgeführt
 wird, um die Nutzung und die Sicherheit ihrer Liegenschaft zu gewährleisten.
-15
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
 Art. 51
 Wegrechte (ZGB 695) – Zur Bewirtschaftung
 1
@@ -732,6 +744,13 @@ andere Art abgegrenzt, so muss der Weg in den Kurven 4 m und sonst überall
 Breiten gelten aber weiterhin, sofern keine abweichende Vereinbarung, gerichtliche Entscheidung oder Gewohnheit besteht.
 3
 Die Einräumung eines Notwegs bleibt vorbehalten.
+
+16
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Art. 53
 
 Wegrechte (ZGB 695) – Bau und Unterhalt einer Einfriedung
@@ -745,24 +764,15 @@ Feldwege (ZGB 695, 740)
 1
 Feldwege sind Wege, die nur zur Bewirtschaftung bestimmter Grundstücke
 dienen.
-
-16
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
+2
 Ihre Benutzung steht den Eigentümerinnen und Eigentümern dieser Grundstücke oder durch sie berechtigten Personen zu. Kann ein Grundstück nur
 über einen Feldweg bequem bewirtschaftet werden, dessen Benutzung der
 Eigentümerin oder dem Eigentümer dieses Grundstücks nicht zusteht, so
 kann auch sie oder er gegen Entschädigung an die Berechtigten den Weg benutzen.
-2
-
 Art. 55
-Öffentliche Wege (ZGB 695, 740)
+Öffentliche Durchgänge (ZGB 695, 740)
 1
-Die öffentlichen Flurwege und Fusswege werden in der Gesetzgebung über
-die Strassen geregelt.
+Die öffentlichen Durchgänge werden in der Gesetzgebung über die Mobilität geregelt.
 Art. 56
 Privatfussweg (ZGB 695, 740)
 1
@@ -783,21 +793,21 @@ Einfriedungen (ZGB 697) – Lebhäge
 Ein Lebhag darf nicht näher als 60 cm von der Grenzlinie gepflanzt werden,
 es sei denn, es bestehe eine abweichende Vereinbarung. Er darf auf der
 Grenzlinie stehen, wenn er Weidelandparzellen voneinander abgrenzt.
-2
+17
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Lebhäge dürfen nach dem Zurückschneiden nicht höher als 120 cm sein; sie
 müssen mindestens alle zwei Jahre oder, wenn sie Weidegrundstücke abgrenzen, alle vier Jahre zurückgeschnitten werden.
 3
 Die Nachbarin oder der Nachbar hat stets das Recht, die Äste des Lebhags,
 die auf ihr oder sein Grundstück herüberhängen, zu kappen.
 4
-Für Lebhäge entlang öffentlicher Strassen bleibt die Strassengesetzgebung
+Für Hecken entlang öffentlicher Strassen bleibt die Mobilitätsgesetzgebung
 vorbehalten.
-
-17
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
+2
 
 Art. 59
 Einfriedungen (ZGB 697) – Auf der Grenzlinie
@@ -832,6 +842,13 @@ unterhalten werden.
 Dient ein gemeinschaftlicher Graben zur Entwässerung von Grundstücken,
 so kann eine begünstigte Person sich nicht dadurch von der Unterhaltspflicht
 befreien, dass sie auf ihr Miteigentum verzichtet.
+
+18
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Art. 62
 Einfriedungen (ZGB 697) – Beseitigung
 1
@@ -843,17 +860,9 @@ Ist die gemeinsame Hecke ein Lebhag, so können diese Personen zudem die
 Äste, die auf ihr Grundstück herüberhängen, kappen, können aber von der
 Eigentümerin oder vom Eigentümer des Nachbargrundstücks nicht verlangen,
 den Hag zu beseitigen oder ihn durch eine andere Einfriedung zu ersetzen.
-
-18
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
+3
 Wird eine Hecke zwischen zwei Grundstücken verschiedener Natur im gegenseitigen Einverständnis der beiden Eigentumsberechtigten beseitigt, so
 teilen sie sie unter sich auf, sofern nicht wohlerworbene Rechte entgegenstehen.
-3
-
 Art. 63
 Einfriedungen (ZGB 697) – Überlassung
 1
@@ -880,18 +889,19 @@ dieses Grundstücks.
 3
 Ein Grenzgraben gilt als ausschliessliches Eigentum der Person, auf deren
 Grundstück der Aushub liegt.
-4
-Eine Hecke zwischen zwei Grundstücken verschiedener Natur mit Ausnahme von Weideland gilt als Eigentum der Eigentümerin oder des Eigentümers
-des wertvolleren Grundstücks.
-5
-Eine Hecke zwischen Weideland und einem Grundstück anderer Natur gilt
-als Eigentum der Eigentümerin oder des Eigentümers des Weidelandes.
 
 19
 
 210.1
 
 Zivilgesetzbuch - Einführungsgesetz
+
+Eine Hecke zwischen zwei Grundstücken verschiedener Natur mit Ausnahme von Weideland gilt als Eigentum der Eigentümerin oder des Eigentümers
+des wertvolleren Grundstücks.
+5
+Eine Hecke zwischen Weideland und einem Grundstück anderer Natur gilt
+als Eigentum der Eigentümerin oder des Eigentümers des Weidelandes.
+4
 
 Art. 65
 Gerichtliches Verbot (ZGB 699; ZPO 248 Bst. c, 258 ff.)
@@ -926,6 +936,13 @@ Die Eigentümerin oder der Eigentümer des unteren Grundstücks darf zu
 dessen Entwässerung den von der Eigentümerin oder vom Eigentümer des
 oberen Grundstücks erstellten Sammelkanal verwenden, falls sie oder er den
 Kanal wenn nötig auf eigene Kosten vergrössert.
+
+20
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Art. 68
 
 Sammelkanal (ZGB 691, 692 Abs. 1, 702) – Unterhalt und Ausbau
@@ -933,12 +950,6 @@ Sammelkanal (ZGB 691, 692 Abs. 1, 702) – Unterhalt und Ausbau
 Die Kosten für den Unterhalt des Sammelkanals werden im selben Verhältnis getragen wie die Erstellungskosten.
 2
 Erweist sich der gemeinschaftliche Sammelkanal infolge neuer Arbeiten einer der beiden eigentumsberechtigten Personen als ungenügend, so muss diese die Kosten des Ausbaus allein tragen.
-20
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
 Art. 69
 Fundsachen (ZGB 720–722)
 1
@@ -964,12 +975,6 @@ Einseitige Ablösung von Pfandrechten (ZGB 828, 829)
 Das Ablösungsangebot erfolgt über die Grundbuchverwalterin oder den
 Grundbuchverwalter. Ist das Angebot einmal der Grundbuchverwalterin oder
 dem Grundbuchverwalter zugekommen, so kann es nur noch im Einverständnis sämtlicher Gläubiger zurückgezogen werden.
-2
-Die Grundbuchverwalterin oder der Grundbuchverwalter setzt den Verteilungsplan für die angebotene Summe fest und unterbreitet ihn den Gläubigern
-zugleich mit einem Auszug des Veräusserungsakts der Liegenschaft und der
-Aufforderung, innert Monatsfrist zu erklären, ob sie die Versteigerung der
-Liegenschaft verlangen. Für diesen Fall bestimmt sie oder er die Höhe des
-Vorschusses, den die Gläubiger zur Deckung der allfälligen Kosten zu hinterlegen haben.
 5)
 
 Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
@@ -980,6 +985,12 @@ Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Die Grundbuchverwalterin oder der Grundbuchverwalter setzt den Verteilungsplan für die angebotene Summe fest und unterbreitet ihn den Gläubigern
+zugleich mit einem Auszug des Veräusserungsakts der Liegenschaft und der
+Aufforderung, innert Monatsfrist zu erklären, ob sie die Versteigerung der
+Liegenschaft verlangen. Für diesen Fall bestimmt sie oder er die Höhe des
+Vorschusses, den die Gläubiger zur Deckung der allfälligen Kosten zu hinterlegen haben.
+3
 Wird innert der gesetzten Frist unter Hinterlegung der mutmasslichen
 Kosten die Versteigerung verlangt, so gibt die Grundbuchverwalterin oder
 der Grundbuchverwalter der Friedensrichterin oder dem Friedensrichter des
@@ -987,7 +998,7 @@ Ortes, wo sich die Liegenschaft befindet, davon Kenntnis. Die Friedensrichterin 
 oder dem Grundbuchverwalter das Protokoll darüber samt dem Erlös, abzüglich allfälliger Kosten.
 4
 Nach Bezahlung der Beträge an die Gläubiger löscht die Grundbuchverwalterin oder der Grundbuchverwalter die Pfandrechte.
-3
+2
 
 Art. 72
 Verteilung der Pfandhaft (ZGB 832–834)
@@ -1014,17 +1025,17 @@ Pfandrecht beruht auf den Spezialgesetzen.
 Die gesetzlichen Pfandrechte bestehen ohne Eintragung ins Grundbuch. Der
 Gläubiger kann jedoch die Eintragung verlangen. Das Eintragungsbegehren
 wird vom Gläubiger oder vom für das Inkasso zuständigen Amt gestellt.
-3
-Die gesetzlichen Pfandrechte sind unter sich im selben Rang und geniessen
-Vorrang gegenüber allen vertraglichen Pfandrechten.
-4
-Die anderslautenden Gesetzesbestimmungen bleiben vorbehalten.
-
 22
 
 210.1
 
 Zivilgesetzbuch - Einführungsgesetz
+
+Die gesetzlichen Pfandrechte sind unter sich im selben Rang und geniessen
+Vorrang gegenüber allen vertraglichen Pfandrechten.
+4
+Die anderslautenden Gesetzesbestimmungen bleiben vorbehalten.
+3
 
 Art. 74
 Viehverpfändung (ZGB 885)
@@ -1057,10 +1068,6 @@ Art. 76
 Alkoholverkauf auf Kredit (OR 186)
 1
 Forderungen aus dem Verkauf alkoholischer Getränke, die in einer Gaststätte auf Kredit verkauft werden, sind nicht klagbar. Diese Bestimmung gilt jedoch nicht für Forderungen der Betriebsführerin oder des Betriebsführers einer Gaststätte, in der die Schuldnerin oder der Schuldner untergebracht ist.
-Art. 77
-Viehhandel (OR 202)
-1
-Die Präsidentin oder der Präsident des Bezirksgerichts leitet das Vorverfahren bei der Gewährleistung für Mängel beim Viehhandel.
 
 6)
 7)
@@ -1074,6 +1081,10 @@ Heute: Sicherheits-, Justiz- und Sportdirektion.
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Art. 77
+Viehhandel (OR 202)
+1
+Die Präsidentin oder der Präsident des Bezirksgerichts leitet das Vorverfahren bei der Gewährleistung für Mängel beim Viehhandel.
 Art. 78
 
 Freiwillige öffentliche Versteigerungen (OR 229 ff.) – Zuständige Behörde
@@ -1107,17 +1118,18 @@ Ist der Zuschlag genehmigungsbedürftig, so nennen die Versteigerungsbedingungen
 ist. Die Person, die die Sache ersteigert hat, bleibt an ihr Angebot gebunden,
 bis ihr der Entscheid mit eingeschriebenem Brief mitgeteilt wird oder bis die
 Frist abgelaufen ist.
-2
-Hat sich bei Fahrnisversteigerungen die Veräusserin oder der Veräusserer
-das Recht vorbehalten, unter den Bietenden zu wählen, so müssen die Versteigerungsbedingungen die Frist nennen, innert der das Wahlrecht auszuüben ist. Die Bietenden bleiben in diesem Fall an ihr Angebot gebunden, bis
-ihnen die Wahl mit eingeschriebenem Brief mitgeteilt wird oder bis die Frist
-abgelaufen ist.
 
 24
 
 210.1
 
 Zivilgesetzbuch - Einführungsgesetz
+
+Hat sich bei Fahrnisversteigerungen die Veräusserin oder der Veräusserer
+das Recht vorbehalten, unter den Bietenden zu wählen, so müssen die Versteigerungsbedingungen die Frist nennen, innert der das Wahlrecht auszuüben ist. Die Bietenden bleiben in diesem Fall an ihr Angebot gebunden, bis
+ihnen die Wahl mit eingeschriebenem Brief mitgeteilt wird oder bis die Frist
+abgelaufen ist.
+2
 
 Art. 81
 
@@ -1146,6 +1158,13 @@ b) Die Bekanntmachung enthält einen Grundbuchauszug, der zu Beginn
 der Versteigerung verlesen wird.
 c) Das Protokoll enthält alle Angaben, die für die Eintragung ins Grundbuch benötigt werden; es wird von den Parteien (Eigentümer/-in und
 Ersteigerer/Ersteigerin) oder von ihrer Vertretung sowie von der Notarin oder vom Notar unterzeichnet.
+
+25
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Art. 84
 Öffentliche Zwangsversteigerungen
 1
@@ -1155,17 +1174,9 @@ Konkurssachen sowie Spezialbestimmungen bleiben vorbehalten.
 2
 In den Fällen, in denen das Gesetz nicht ausdrücklich die vorgängige Schätzung der Gegenstände verlangt, kann die Person, unter deren Verantwortung
 die Versteigerung stattfindet, sie anordnen, wenn sie sie für nützlich erachtet.
-
-25
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
+3
 Die verantwortliche Person unterbreitet der Behörde, die die Versteigerung
 angeordnet hat, die Versteigerungsbedingungen und den Entwurf der Bekanntmachung. Sie informiert diese Behörde unverzüglich über die Ergebnisse der Versteigerung.
-3
-
 Art. 85
 Auftrag zur Ehe- oder Partnerschaftsvermittlung (OR 406c)
 1
@@ -1190,14 +1201,6 @@ Art. 88
 1
 Für Bepflanzungen, die unter Einhaltung von Artikel 232 des Einführungsgesetzes vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für
 den Kanton Freiburg angelegt wurden, gilt das bisherige Recht weiter.
-2
-Für Bepflanzungen, die unter Verletzung des genannten Artikels 232 angelegt wurden, gilt dieses Gesetz. Die Beseitigung oder Kappung von Bäumen
-oder anderen Pflanzen kann jedoch nicht verlangt werden, wenn die Bepflanzungen mindestens zehn Jahre vor Inkrafttreten dieses Gesetzes angelegt
-wurden.
-Art. 89
-Aufhebung bisherigen Rechts
-1
-Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird aufgehoben.
 
 8)
 
@@ -1209,12 +1212,20 @@ Heute: Amt für Gewerbepolizei.
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Für Bepflanzungen, die unter Verletzung des genannten Artikels 232 angelegt wurden, gilt dieses Gesetz. Die Beseitigung oder Kappung von Bäumen
+oder anderen Pflanzen kann jedoch nicht verlangt werden, wenn die Bepflanzungen mindestens zehn Jahre vor Inkrafttreten dieses Gesetzes angelegt
+wurden.
+2
+
+Art. 89
+Aufhebung bisherigen Rechts
+1
+Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird aufgehoben.
+2
 Folgende Bestimmungen dieses Gesetzes gelten jedoch weiterhin:
 a) Artikel 81, bis zum Inkrafttreten des kantonalen Gesetzes über Eintreibung und Bevorschussung von Unterhaltsbeiträgen;
 b) Artikel 313, bis zum Inkrafttreten des kantonalen Gesetzes über den
 Natur- und Landschaftsschutz.
-2
-
 Art. 90
 Änderung bisherigen Rechts – Freiburgisches Bürgerrecht
 1
@@ -1243,6 +1254,12 @@ Art. 94
 1
 Das Gesetz vom 7. November 2003 über die amtliche Vermessung (AVG)
 (SGF 214.6.1) wird wie folgt geändert:
+27
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 ...
 Art. 95
 Änderung bisherigen Rechts – Notariat
@@ -1250,13 +1267,6 @@ Art. 95
 Das Gesetz vom 20. September 1967 über das Notariat (SGF 261.1) wird
 wie folgt geändert:
 ...
-
-27
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
 Art. 96
 Änderung bisherigen Rechts – Schutz der Kulturgüter
 1
@@ -1292,18 +1302,17 @@ Art. 101
 Das Gesetz vom 28. September 1993 über die Steuer zum Ausgleich der
 Verminderung des Kulturlandes (SGF 635.6.1) wird wie folgt geändert:
 ...
-Art. 102 Änderung bisherigen Rechts – Raumplanung und Bau
-1
-Das Raumplanungs- und Baugesetz (RPBG) vom 2. Dezember 2008 (SGF
-710.1) wird wie folgt geändert:
-...
-
 28
 
 210.1
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Art. 102 Änderung bisherigen Rechts – Raumplanung und Bau
+1
+Das Raumplanungs- und Baugesetz (RPBG) vom 2. Dezember 2008 (SGF
+710.1) wird wie folgt geändert:
+...
 Art. 103
 
 Änderung bisherigen Rechts – Feuerpolizei und Schutz gegen
@@ -1339,11 +1348,6 @@ Art. 108 Änderung bisherigen Rechts – Trinkwasser
 Das Gesetz vom 6. Oktober 2011 über das Trinkwasser (SGF 821.32.1)
 wird wie folgt geändert:
 ...
-Art. 109 Änderung bisherigen Rechts – Sozialhilfe
-1
-Das Sozialhilfegesetz vom 14. November 1991 (SGF 831.0.1) wird wie
-folgt geändert:
-...
 
 29
 
@@ -1351,6 +1355,11 @@ folgt geändert:
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Art. 109 Änderung bisherigen Rechts – Sozialhilfe
+1
+Das Sozialhilfegesetz vom 14. November 1991 (SGF 831.0.1) wird wie
+folgt geändert:
+...
 Art. 110 Änderung bisherigen Rechts – Bodenverbesserungen
 1
 Das Gesetz vom 30. Mai 1990 über die Bodenverbesserungen (SGF 917.1)
@@ -1390,6 +1399,12 @@ Beschluss
 24.06.2020
 24.06.2020
 24.06.2020
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Berührtes Element
 Erlass
@@ -1402,6 +1417,12 @@ Art. 6 Abs. 5
 Art. 6 Abs. 6
 Art. 6a
 Art. 6b
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 55
+Art. 55 Abs. 1
+Art. 58 Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -1414,6 +1435,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2013
@@ -1426,6 +1453,12 @@ Inkrafttreten
 01.07.2020
 01.01.2022
 01.07.2020
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2012_016
@@ -1438,6 +1471,12 @@ Quelle (ASF seit 2002)
 2020_085
 2020_085
 2020_085
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 
 Inkrafttreten
 01.01.2013
@@ -1450,6 +1489,12 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Quelle (ASF seit 2002)
 2012_016
@@ -1462,6 +1507,12 @@ Quelle (ASF seit 2002)
 2014_103
 2014_103
 2014_103
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
+2021_147
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1475,6 +1526,12 @@ Art. 9
 Art. 9a
 Art. 14
 Art. 28
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 55
+Art. 55 Abs. 1
+Art. 58 Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -1485,6 +1542,12 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
 
@@ -1499,5 +1562,11 @@ Beschluss
 19.12.2014
 19.12.2014
 19.12.2014
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 31
