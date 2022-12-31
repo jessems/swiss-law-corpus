@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-350-20220101-it-xml-1.xml"
+version: "2023-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2010-350-20230101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione in commercio di prodotti fabbricati conf
 
 (Ordinanza sull’immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)
 
-del 19 maggio 2010 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 19 maggio 2010 (Stato 1° gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -70,34 +70,37 @@ Costituiscono deroghe al principio di cui all’articolo 16*a* capoverso 1 LOTC:
   - 1.[^23] ...
   - 2.
     infrastrutture ferroviarie e veicoli ferroviari non conformi alle prescrizioni tecniche svizzere rilevanti in materia di sicurezza previste dai seguenti atti normativi:
-    - – legge federale del 20 dicembre 1957[^24] sulle ferrovie,
-    - – ordinanza del 23 novembre 1983[^25] sulle ferrovie,
-    - – disposizioni d’esecuzione del 22 maggio 2006[^26] dell’ordinanza sulle ferrovie, 6<sup>a</sup> revisione,
-    - – legge del 24 giugno 1902[^27] sugli impianti elettrici,
-    - – ordinanza del 5 dicembre 1994[^28] sulle installazioni elettriche delle ferrovie,
+    - – legge federale del 20 dicembre 1957[^24] sulle ferrovie
+    - – ordinanza del 23 novembre 1983[^25] sulle ferrovie
+    - – disposizioni d’esecuzione del 22 maggio 2006[^26] dell’ordinanza sulle ferrovie, 6<sup>a</sup> revisione
+    - – legge del 24 giugno 1902[^27] sugli impianti elettrici
+    - – ordinanza del 5 dicembre 1994[^28] sulle installazioni elettriche delle ferrovie
     - – disposizioni d’esecuzione degli atti normativi menzionati nel presente numero,
-  - 3. ... [^29]
+  - 3.[^29] ...
   - 4. i lavori soggetti alla legge del 20 giugno 1933[^30] sul controllo dei metalli preziosi che non soddisfano le prescrizioni in materia di titoli e di designazione, caratterizzazione e composizione materiale di cui agli articoli 1–3 e 5–21 della suddetta legge,
   - 5.[^31]
-    i seguenti apparecchi che non rispettano le prescrizioni tecniche di cui agli articoli 3–8 e agli allegati 1.1, 1.3, 1.6, 1.15, 2.4 e 3.2 dell’ordinanza del 1° novembre 2017[^32] sull’efficienza energetica:
-    - – frigoriferi e congelatori con raccordo alla rete e relative combinazioni,
+    i seguenti apparecchi che non rispettano le prescrizioni tecniche di cui agli articoli 3–8 e agli allegati 1.1, 1.3, 1.15-1.16, 1.18, 1.21, 2.4, 2.14 e 3.2 dell’ordinanza del 1° novembre 2017[^32] sull’efficienza energetica:
+    - – frigoriferi con raccordo alla rete,
     - – asciugabiancheria domestiche con raccordo alla rete,
-    - – forni con raccordo alla rete,
-    - – serbatoi di accumulo dell’acqua calda con un volume utile ≤ 500 litri,
-    - – set top box complessi con raccordo alla rete,
-    - – macchine da caffè per uso domestico con raccordo alla rete,
+    - – nel caso di scaldacqua e serbatoi di accumulo dell’acqua calda: scaldacqua elettrici convenzionali aventi un volume utile di ≥ 150 litri e serbatoi di accumulo dell’acqua calda aventi un volume utile di ≤ 500 litri,
+    - – nel caso di apparecchi per il riscaldamento d’ambiente e apparecchi di riscaldamento misti: apparecchi elettrici per il riscaldamento d’ambiente e apparecchi elettrici di riscaldamento misti,
+    - – nel caso di apparecchi per il riscaldamento d’ambiente locale: apparecchi elettrici per il riscaldamento d’ambiente locale,
+    - – nel caso di refrigeratori aventi funzione di vendita diretta con raccordo alla rete: refrigeratori per bevande con funzione di vendita diretta, armadi frigorifero da supermercato verticali e combinati e armadi congelatori da supermercato verticali e combinati con raccordo alla rete,
+    - – nel caso di set top box con raccordo alla rete: set top box complessi,
+    - – piani cottura, forni aperti per gratinare o mantenere calde le vivande con forte calore superiore (salamandre) e friggitrici professionali con raccordo alla rete,
+    - – macchine da caffè per uso domestico con raccordo alla rete.
   - 6.[^33] legno e prodotti del legno soggetti all’ordinanza del 4 giugno 2010[^34] sulla dichiarazione concernente il legno e i prodotti del legno, che non soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza,
-  - 7.[^35] macchine di cantiere secondo l’articolo 19*a* dell’ordinanza del 16 dicembre 1985[^36] contro l’inquinamento atmosferico (OIAt) se non soddisfano i requisiti di cui all’allegato 4 numero 3 OIAt,
-  - 8.[^37] pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre 2012[^38] sulla dichiarazione delle pellicce, non conformi alle prescrizioni di cui agli articoli 2*a*–7 dell’ordinanza suddetta, relative alla dichiarazione,
-  - 9.[^39] i contatori d’elettricità diversi dai contatori di energia attiva per i quali il Dipartimento federale di giustizia e polizia ha emanato disposizioni in virtù dell’articolo 33 dell’ordinanza del 15 febbraio 2006[^40] sugli strumenti di misurazione, segnatamente i contatori d’elettricità per la misurazione dell’energia reattiva, la misurazione della potenza e la creazione del profilo di carico,
-  - 10.[^41] pellet e mattonelle in legno allo stato naturale, nella misura in cui non soddisfano le esigenze di cui all’allegato 5 cifra 32 OIAt.
+  - 7.[^35] ...
+  - 8.[^36] pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre 2012[^37] sulla dichiarazione delle pellicce, non conformi alle prescrizioni di cui agli articoli 2*a*–7 dell’ordinanza suddetta, relative alla dichiarazione,
+  - 9.[^38] i contatori d’elettricità diversi dai contatori di energia attiva per i quali il Dipartimento federale di giustizia e polizia ha emanato disposizioni in virtù dell’articolo 33 dell’ordinanza del 15 febbraio 2006[^39] sugli strumenti di misurazione, segnatamente i contatori d’elettricità per la misurazione dell’energia reattiva, la misurazione della potenza e la creazione del profilo di carico,
+  - 10.[^40] pellet e mattonelle in legno allo stato naturale, nella misura in cui non soddisfano le esigenze di cui all’allegato 5 cifra 32 OIAt.
 
 ###### Art. 3 Controllo delle deroghe di cui all’articolo 2
 
 Le deroghe di cui all’articolo 2 sono controllate:
 
 - a. dal Dipartimento competente per la corrispondente prescrizione tecnica svizzera se l’Unione europea (UE) emana nuove prescrizioni armonizzate nei settori menzionati all’articolo 2 o modifica quelle esistenti;
-- b. dal Consiglio federale su richiesta del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^42], ogni cinque anni.
+- b. dal Consiglio federale su richiesta del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^41], ogni cinque anni.
 
 # Sezione 3: Derrate alimentari
 
@@ -125,7 +128,7 @@ La domanda include:
 
 <sup>3</sup> È considerata prova ai sensi del capoverso 2 lettera e una dichiarazione del richiedente secondo cui la derrata alimentare è conforme alle prescrizioni tecniche determinanti di cui all’articolo 16*a* capoverso 1 lettera a LOTC; gli atti normativi corrispondenti e la relativa fonte ufficiale sono indicati.
 
-<sup>4</sup> La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la documentazione possono essere redatti in inglese ed essere presentati su supporto elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^43] può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
+<sup>4</sup> La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la documentazione possono essere redatti in inglese ed essere presentati su supporto elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^42] può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
 
 ###### Art. 5 Verifica della completezza
 
@@ -145,10 +148,10 @@ La domanda include:
 
 Sono fatte salve:
 
-- a. le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del 28 agosto 1992[^44] sulla protezione dei marchi;
-- b. le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati secondo l’ordinanza DOP/IGP del 28 maggio 1997[^45].
+- a. le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del 28 agosto 1992[^43] sulla protezione dei marchi;
+- b. le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati secondo l’ordinanza DOP/IGP del 28 maggio 1997[^44].
 
-###### Art. 6a[^46] Informazione sul prodotto per le derrate alimentari fabbricate in Svizzera conformemente a prescrizioni tecniche estere e immesse in commercio in Svizzera
+###### Art. 6a[^45] Informazione sul prodotto per le derrate alimentari fabbricate in Svizzera conformemente a prescrizioni tecniche estere e immesse in commercio in Svizzera
 
 Se una derrata alimentare è fabbricata in Svizzera conformemente a prescrizioni tecniche estere e immessa in commercio in Svizzera, l’informazione di cui all’articolo 16*e* capoverso 1 lettera b LOTC deve essere completata come segue:
 
@@ -165,7 +168,7 @@ Se una derrata alimentare è fabbricata in Svizzera conformemente a prescrizioni
 
 <sup>4</sup> La reiezione di una domanda avviene sotto forma di decisione individuale; la SECO viene informata in merito.
 
-<sup>5</sup> Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del 20 dicembre 1968[^47] sulla procedura amministrativa.
+<sup>5</sup> Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del 20 dicembre 1968[^46] sulla procedura amministrativa.
 
 ###### Art. 8 Contenuto delle decisioni di portata generale
 
@@ -201,13 +204,13 @@ La decisione di portata generale è valida per le derrate alimentari dello stess
 
 <sup>2</sup> Se le prescrizioni tecniche su cui si basa una decisione di portata generale concernente derrate alimentari sono modificate in modo tale da minacciare un interesse pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’USAV revoca tale decisione.
 
-###### Art. 10a[^48] Esclusione dell’autorizzazione per determinati prodotti agricoli
+###### Art. 10a[^47] Esclusione dell’autorizzazione per determinati prodotti agricoli
 
 Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’articolo 16*c* LOTC per i seguenti prodotti agricoli:
 
-- a. prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 2011[^49] sulle designazioni «montagna» e «alpe»;
-- b.[^50] vini sottostanti all’ordinanza del DFI del 16 dicembre 2016[^51] sulle bevande;
-- c. prodotti e derrate alimentari, recanti una designazione conformemente all’ordinanza del 22 settembre 1997[^52] sull’agricoltura biologica.
+- a. prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 2011[^48] sulle designazioni «montagna» e «alpe»;
+- b.[^49] vini sottostanti all’ordinanza del DFI del 16 dicembre 2016[^50] sulle bevande;
+- c. prodotti e derrate alimentari, recanti una designazione conformemente all’ordinanza del 22 settembre 1997[^51] sull’agricoltura biologica.
 
 ###### Art. 11 Emolumenti
 
@@ -285,19 +288,19 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>1</sup> Le indicazioni sulla salute per le derrate alimentari immesse in commercio conformemente all’articolo 16*a* capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
 
-<sup>1bis</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.[^53]
+<sup>1bis</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.[^52]
 
-<sup>1ter</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.[^54]
+<sup>1ter</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.[^53]
 
-<sup>1quater</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.[^55]
+<sup>1quater</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.[^54]
 
-<sup>1quinquies</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2015.[^56]
+<sup>1quinquies</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2015.[^55]
 
-<sup>1sexies</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2017.[^57]
+<sup>1sexies</sup> La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2017.[^56]
 
-<sup>2</sup> Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e 375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 1998[^58] sull’energia.
+<sup>2</sup> Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e 375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 1998[^57] sull’energia.
 
-<sup>3</sup> Dopo l’entrata in vigore dell’articolo 6*a*, le derrate alimentari caratterizzate secondo il diritto anteriore, possono ancora essere distribuite alle consumatrici e ai consumatori fino a esaurimento delle scorte.[^59]
+<sup>3</sup> Dopo l’entrata in vigore dell’articolo 6*a*, le derrate alimentari caratterizzate secondo il diritto anteriore, possono ancora essere distribuite alle consumatrici e ai consumatori fino a esaurimento delle scorte.[^58]
 
 ###### Art. 20 Entrata in vigore
 
@@ -313,7 +316,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^60]
+…[^59]
 
 [^1]: RS 946.51
 [^2]: RS 814.81
@@ -342,36 +345,35 @@ Le ordinanze qui appresso sono modificate come segue:
 [^25]: RS 742.141.1
 [^26]: RS 742.141.11
 [^27]: RS 734.0
-[^28]: [RU 1995 1024, 1997 1008 all. n. 5 1016 all. 5, 1998 54 all. n. 6, 2000 741 art. 10 n. 1 762 n. II 5, 2009 6243 all. 3 n. 6. RU 2011 6233 all. 2 n. I]
+[^28]: [RU 1995 1024; 1997 1008 all. n. 5, 1016 all. 5; 1998 54 all. n. 6; 2000 741 art. 10 n. 1, 762 n. II 5; 2009 6243 all. 3 n. 6. RU 2011 6233 all. 2 n. I]
 [^29]: Abrogato dal n. III dell’O dell’11 apr. 2018, con effetto dal 1° gen. 2022 (RU 2018 1687).
 [^30]: RS 941.31
-[^31]: Nuovo testo giusta l’all. 5 n. 1 dell’O del 1° nov. 2017 sull’efficienza energetica, in vigore dal 1° gen. 2018 (RU 2017 6951).
+[^31]: Nuovo testo giusta il n. III dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 776).
 [^32]: RS 730.02
 [^33]: Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
 [^34]: RS 944.021
-[^35]: Introdotto dal n. I 4 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
-[^36]: RS 814.318.142.1
-[^37]: Introdotto dall’art. 13 dell’O del 7 dic. 2012 sulla dichiarazione delle pellicce (RU 2013 579). Nuovo testo giusta il n. II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
-[^38]: RS 944.022
-[^39]: Introdotto dal n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3121).
-[^40]: RS 941.210
-[^41]: Introdotto dal n. III dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
-[^42]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^43]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^44]: RS 232.11
-[^45]: RS 910.12
-[^46]: Introdotto dal n. I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2701).
-[^47]: RS 172.021
-[^48]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-[^49]: RS 910.19
-[^50]: Nuovo testo giusta il n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2631).
-[^51]: RS 817.022.12
-[^52]: RS 910.18
-[^53]: Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
-[^54]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-[^55]: Introdotto dal n. II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
-[^56]: Introdotto dal n. III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
-[^57]: Introdotto dal n. I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2016 (RU 2016 2701).
-[^58]: RS 730.01
-[^59]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4421).
-[^60]: Le mod. possono essere consultate alla RU 2010 2631.
+[^35]: Introdotto dal n. I 4 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze nel settore ambientale (RU 2011 3379). Abrogato dal n. III dell’O dell’11 apr. 2018, con effetto dal 1° gen. 2023 (RU 2018 1687).
+[^36]: Introdotto dall’art. 13 dell’O del 7 dic. 2012 sulla dichiarazione delle pellicce (RU 2013 579). Nuovo testo giusta il n. II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 611).
+[^37]: RS 944.022
+[^38]: Introdotto dal n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3121).
+[^39]: RS 941.210
+[^40]: Introdotto dal n. III dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
+[^41]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^42]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^43]: RS 232.11
+[^44]: RS 910.12
+[^45]: Introdotto dal n. I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2701).
+[^46]: RS 172.021
+[^47]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+[^48]: RS 910.19
+[^49]: Nuovo testo giusta il n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2631).
+[^50]: RS 817.022.12
+[^51]: RS 910.18
+[^52]: Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
+[^53]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+[^54]: Introdotto dal n. II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
+[^55]: Introdotto dal n. III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
+[^56]: Introdotto dal n. I dell’O del 29 giu. 2016, in vigore dal 1° gen. 2016 (RU 2016 2701).
+[^57]: RS 730.01
+[^58]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4421).
+[^59]: Le mod. possono essere consultate alla RU 2010 2631.
