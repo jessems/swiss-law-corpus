@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2021-12-08"
-source: "https://www.lexfind.ch/tolv/218351/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/224682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
 
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 décembre 2021
+Dernières modifications au 1er janvier 2023
 
 Règlement sur la planification
 financière et le contrôle
@@ -78,7 +78,7 @@ Processus de planification financière
 a) le processus d’élaboration du plan financier quadriennal;
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 b) le processus d’élaboration du projet de budget.
 2 Le calendrier administratif des processus, les rôles des intervenants ainsi que les principales étapes sont
 
@@ -142,10 +142,9 @@ Art. 12
 Pilotage de l’action publique et contrôle de gestion
 
 Arborescence de l’action publique
-
 Source SILGENEVE PUBLIC, 2
 
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 1 L’arborescence des politiques publiques et des programmes est publiée en annexe du présent règlement. Elle
 
 est arrêtée par le Conseil d’Etat dans les 6 mois qui suivent sa prestation de serment et n’est pas modifiée
@@ -214,7 +213,7 @@ Section 1
 Budget de fonctionnement
 Source SILGENEVE PUBLIC, 3
 
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 
 Art. 17
 Préparation du projet de budget
@@ -266,31 +265,36 @@ budgétaire et d’une base légale.
 2 Les crédits budgétaires sont présentés par programme et nature à 2 positions, à l’exception des subventions
 qui sont présentées selon la liste publiée dans les annexes au budget et au rapport sur les comptes.
 Art. 21
-Crédits supplémentaires
+Crédits supplémentaires au budget de fonctionnement (12)
 1 Lorsqu’un engagement financier (charge de fonctionnement) n’a pas de couverture budgétaire, il doit être
 autorisé par un crédit supplémentaire.
 2 La charge doit être spécifiée, justifiée et quantifiée par un département ou une autre entité concernée au sens
-de l’article 3, afin de déterminer l’autorité compétente pour octroyer le crédit supplémentaire, à savoir :
-a) le Conseil d’Etat, pour :
-1° les types de charges mentionnées à l’article 33, alinéa 3, de la loi, quel que soit leur montant,
-2° les autres charges, lorsqu’elles sont inférieures au seuil de matérialité fixé par l’article 34, alinéa 2, de
-la loi;
-b) le département des finances et des ressources humaines (6), pour les charges inférieures à 20 000 francs.
-En cas de désaccord, le Conseil d'Etat tranche;(4)
+de l’article 3, afin de déterminer l’autorité compétente pour octroyer le crédit supplémentaire, au sens des
+alinéas 3 à 5.(12)
+3 Le département concerné est compétent pour les crédits supplémentaires portant sur des charges inférieures
+à 100 000 francs, sauf si le crédit supplémentaire concerne la création d'un ou plusieurs postes de travail au
+sein de l'Etat. La direction générale des finances de l'Etat est préalablement consultée. En cas de désaccord
+de cette dernière, le Conseil d'Etat tranche.(12)
+4 Le Conseil d'Etat est compétent pour :
 Source SILGENEVE PUBLIC, 4
 
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
-c) la commission des finances, pour tous les autres crédits supplémentaires relatifs au budget de
-fonctionnement.(4)
-3 Les demandes de crédits supplémentaires doivent être présentées par programme et par nature à 2 positions,
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
+a) les types de charges mentionnées à l’article 33, alinéa 3, de la loi, quel que soit leur montant;
+b) les autres charges, lorsqu’elles sont inférieures au seuil de matérialité fixé par l’article 34, alinéa 2, de la
+loi;
+c) les crédits supplémentaires portant sur des charges inférieures à 100 000 francs :
+1° qui concernent la création d'un ou de plusieurs postes de travail au sein de l'Etat, ou
+2° qui ont fait l'objet d'un désaccord du département des finances et des ressources humaines. (12)
+5 La commission des finances est compétente pour tous les autres crédits supplémentaires. (12)
+6 Les demandes de crédits supplémentaires doivent être présentées par programme et par nature à 2 positions,
 à l’exception des demandes concernant des subventions, qui sont présentées selon la liste publiée dans les
-annexes au budget.
-4 Dans les états financiers, les crédits supplémentaires sont identifiés dans des natures à 2 positions ou plus,
-en fonction du type de charges qu’ils concernent et de l’autorité qui les a octroyés.
-5 Les reclassements entre natures de charge ne peuvent concerner qu’un même objet.
-6 Les charges supplémentaires qui n’ont pas fait l’objet d’une demande de crédit supplémentaire sont autorisées
+annexes au budget.(12)
+7 Dans les états financiers, les crédits supplémentaires sont identifiés dans des natures à 2 positions ou plus,
+en fonction du type de charges qu’ils concernent et de l’autorité qui les a octroyés. (12)
+8 Les reclassements entre natures de charge ne peuvent concerner qu’un même objet. (12)
+9 Les charges supplémentaires qui n’ont pas fait l’objet d’une demande de crédit supplémentaire sont autorisées
 a posteriori par le Grand Conseil dans le cadre de la loi approuvant les états financiers de l’Etat de Genève.
-Elles sont identifiées dans une liste spécifique.
+Elles sont identifiées dans une liste spécifique.(12)
 Art. 22
 Reports de crédits en matière de dépenses générales
 1 En dérogation au principe de la spécialité temporelle, qui prévoit qu’un crédit est échu au terme de l’année
@@ -335,16 +339,18 @@ de la qualité et de l’exactitude de l’information financière sur leurs pre
 à fin de validation, toutes les informations nécessaires sur la quantité de prestations de moyens consommées
 par les entités qui leur sont rattachées ou qui sont sous leur surveillance. La direction générale des finances de
 l’Etat est responsable de l’élaboration et de la présentation du calcul du coût complet des programmes.
+Source SILGENEVE PUBLIC, 5
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 5 Les mises à disposition de moyens de l’Etat à des tiers, également nommées subventions non monétaires,
+
 figurent dans le coût complet des programmes bénéficiaires. Les départements, ainsi que les directions
 générales et les offices cantonaux(7) transversaux, sont responsables de leur inventaire.
 
 Chapitre IV
 
 Procédures en cas d’absence de vote de la loi budgétaire annuelle
-Source SILGENEVE PUBLIC, 5
 
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 Art. 25
 Principes et calcul des douzièmes provisoires
 1 Le montant des crédits budgétaires par programme figurant au dernier budget voté est mensualisé, chaque
@@ -358,11 +364,11 @@ b) les subventions aux personnes physiques faisant l’objet d’une loi de port
 c) les accords internationaux ou intercantonaux;
 d) les provisions, les dépréciations d’actifs et les amortissements;
 e) les intérêts financiers;
-f) les autres charges découlant de l’application des normes comptables.(11)
+f) les autres charges découlant de l’application des normes comptables. (11)
 4 Les crédits supplémentaires accordés depuis le dernier budget voté, à l'exception des reports de crédits
 accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les natures du périmètre d'application,
 sauf s'ils concernent des charges extraordinaires découlant d’une crise sanitaire de nature exceptionnelle. (11)
-5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat. (11)
+5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat.(11)
 Art. 26
 Exécution budgétaire sous le régime des douzièmes provisoires
 1 Le Conseil d’Etat peut engager les montants relevant de l’accomplissement de son activité ordinaire en
@@ -400,23 +406,23 @@ budgétaire. Les affectations et les attributions totales sont présentées dans
 l’Etat.
 
 Chapitre VI
+Art. 29
 
 Conséquences financières des projets de loi et des règlements
 
-Art. 29
 Conséquences financières
+
+Source SILGENEVE PUBLIC, 6
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 1 Le Conseil d’Etat doit mesurer les conséquences financières des projets de loi qu’il soumet au Grand Conseil
+
 ainsi que des règlements qu’il adopte.
 2 On entend par conséquence financière tout effet que peut avoir un projet de loi ou de règlement sur le budget,
 sur le bilan ou sur les comptes d’investissement et de fonctionnement.
 Art. 30
-
 Préavis financiers
-Source SILGENEVE PUBLIC, 6
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 1 Tout projet de loi susceptible de générer des conséquences financières fait l’objet d’un préavis financier établi
-
 par le département concerné conformément aux modèles édictés par la direction générale des finances de
 l’Etat.
 2 Le préavis est de nature technique et vise à :
@@ -477,17 +483,18 @@ MCH2, mais intègrent au surplus les mouvements de provisions et les réévaluat
 3 Les indicateurs financiers sont calculés par la direction générale des finances de l’Etat.
 Indicateurs financiers présentés dans le rapport sur les comptes
 4 L’ensemble de ces indicateurs sont présentés en annexe du rapport annuel sur les comptes.
+Source SILGENEVE PUBLIC, 7
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 Indicateurs financiers présentés dans les publications du budget
-5 Seuls les indicateurs portant sur l’état de la performance financière sont calculés pour les données
+les indicateurs portant sur l’état de la performance financière sont calculés pour les données
 budgétaires.
 6 Ces indicateurs sont présentés en annexe du projet de budget et du budget voté.
+5 Seuls
 
 Chapitre IX
 
 Compétences
-Source SILGENEVE PUBLIC, 7
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 
 Art. 36
 Conseil d’Etat
@@ -505,7 +512,7 @@ Art. 37
 
 Directions générales et offices cantonaux(7) disposant de compétences à caractère
 transversal
-1 Les directions générales et les offices cantonaux(7) suivants exercent des compétences à caractère transversal
+1 Les directions générales et les offices cantonaux (7) suivants exercent des compétences à caractère transversal
 dans le cadre de l’application de la loi ainsi que du présent règlement :
 a) la direction générale des finances de l’Etat, dépendant du département des finances et des ressources
 humaines(6);
@@ -514,7 +521,7 @@ ressources humaines(6);
 c) l’office cantonal des bâtiments(7), dépendant du département des infrastructures(6);
 d) l’office cantonal des systèmes d’information et du numérique (7), dépendant du département des
 infrastructures(6).
-2 Les directions générales et les offices cantonaux (7) mentionnés à l’alinéa 1 doivent communiquer aux
+2 Les directions générales et les offices cantonaux(7) mentionnés à l’alinéa 1 doivent communiquer aux
 départements et autres entités les décisions relatives aux mécanismes financiers transversaux.
 Art. 38
 Direction générale des finances de l’Etat
@@ -545,6 +552,9 @@ finances de l’Etat;
 d) du calcul et de l’évaluation financière relative aux mécanismes salariaux en vue de la planification
 financière;
 e) de la mise à disposition des tableaux consolidés nécessaires à la publication du bilan social de l’Etat.
+Source SILGENEVE PUBLIC, 8
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 Art. 40
 Office cantonal des bâtiments(7)
 1 L’office cantonal des bâtiments(7) est notamment responsable :
@@ -552,9 +562,6 @@ a) du contrôle de gestion transversal en matière de bâtiments et de terrains;
 b) du système de contrôle interne transversal en matière de bâtiments et de terrains;
 c) de l’évaluation financière des bâtiments et terrains pour les comptes et la planification financière ainsi que
 pour les besoins internes de l’administration; dans ce cadre, il peut recourir à des experts externes;
-Source SILGENEVE PUBLIC, 8
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 d) de la communication à la direction générale des finances de l’Etat et aux autres départements concernés
 des opérations liées aux bâtiments et aux terrains susceptibles d’avoir des conséquences financières sur
 les comptes et la planification financière;
@@ -578,7 +585,7 @@ e) de l’inventaire des actifs corporels et incorporels des systèmes d’infor
 f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées
 à la lettre d.
-2 Pour le surplus, l’office cantonal des systèmes d’information et du numérique (7) exerce les compétences qui lui
+2 Pour le surplus, l’office cantonal des systèmes d’information et du numérique(7) exerce les compétences qui lui
 sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes d’information et de
 communication, du 26 juin 2013.
 Art. 42
@@ -611,6 +618,10 @@ Communication aux entités tierces
 décisions et hypothèses retenues à leur sujet :
 a) par le plan financier quadriennal de l’Etat;
 b) par le projet de budget et le budget.
+Source SILGENEVE PUBLIC, 9
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
+
 Art. 43
 
 Autres compétences
@@ -618,9 +629,6 @@ Département du territoire(6)
 1 Le département du territoire(6), soit pour lui l’office de l’urbanisme, est notamment responsable :
 – de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et
 aux autres départements concernés des opérations en matière de modifications de limites de zones et des
-Source SILGENEVE PUBLIC, 9
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 étapes ultérieures d’aménagement et de développement susceptibles d’avoir des conséquences
 financières pour les comptes et la planification financière.
 2 Le département du territoire(6), soit pour lui l’office cantonal du logement et de la planification foncière, est
@@ -637,7 +645,7 @@ de logements d’utilité publique, du 24 mai 2007;
 d) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées
 à la lettre b.
 Département des infrastructures(6)
-3 Le département des infrastructures(6), soit pour lui l’office cantonal du génie civil(7), est notamment responsable :
+3 Le département des infrastructures (6), soit pour lui l’office cantonal du génie civil(7), est notamment responsable :
 a) de l’évaluation financière des ouvrages et infrastructures de génie civil pour les comptes et la planification
 financière. Dans ce cadre, il peut recourir à des experts externes;
 b) de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et
@@ -676,14 +684,17 @@ B01 Etats-majors départementaux
 B02 Gestion transversale et départementale des ressources humaines
 B03 Gestion financière transversale et départementale et achats
 B04 Gestion des locaux et logistique
-B05 Systèmes d'information et de communication numérique
+Source SILGENEVE PUBLIC, 10
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
+B05
+
+Systèmes d'information et de communication numérique
+
 C Cohésion sociale
 C01 Mesures et soutien financier individuel en matière d'action sociale
 C02 Soutien financier individuel en faveur des personnes âgées
 C03 Actions et soutien financier individuel en faveur des personnes handicapées
-Source SILGENEVE PUBLIC, 10
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 C04 Soutien à la famille et à l'intégration
 C05 Actions en matière d’asile et de migration
 C06 Protection des personnes adultes sous curatelle
@@ -726,14 +737,17 @@ K03 Sécurité sanitaire, promotion de la santé et prévention
 L Economie et emploi(10)
 L01 Réinsertion des demandeurs d'emploi
 L02 Surveillance du marché du travail et régulation du commerce
-L04 Promotion économique et tourisme
+Source SILGENEVE PUBLIC, 11
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
+L04
+
+Promotion économique et tourisme
+
 M Mobilité
 M01 Transport et mobilité
 M02 Infrastructures routières et de transports publics
 M03 Admission à la circulation routière et à la navigation
-Source SILGENEVE PUBLIC, 11
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 
 RSG
 
@@ -761,6 +775,9 @@ Modifications :
 10. n.t. : annexe (sous-titre, lettres A, I, L)
 11. n. : (d. : 25/2-4 >> 25/3-5) 25/2;
 n.t. : 25/4
+12. n. : (d. : 21/3-6 >> 21/6-9) 21/3, 21/4,
+21/5;
+n.t. : 21 (note), 21/2
 
 Date
 d'adoption
@@ -799,5 +816,9 @@ vigueur
 26.08.2020
 05.05.2021
 08.12.2021
+
+14.12.2022
+
+01.01.2023
 
 Source SILGENEVE PUBLIC, 12
