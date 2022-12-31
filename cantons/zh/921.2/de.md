@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "921.2"
 title: "Einteilung des Kantons in Forstkreise"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/921.2-103.html"
+version: "2023-01-01"
+source: "https://zh.odat.ch/cc/921.2-119.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23002"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,8 +24,7 @@ Die Volkswirtschaftsdirektion verfügt:
 | Zürich | Schwerzenbach, Stäfa, Uetikon a. S., Volketswil, Wallisellen, Wangen-Brüttisellen, Zollikon, Zumikon, Zürich |
 | Forstkreis 3:<sup>[^4]</sup> Oberland | Bäretswil, Bauma, Bubikon, Dürnten, Fehraltorf, Fischenthal, Gossau, Greifensee, Grüningen, Hinwil, Hittnau, Mönchaltorf, Pfäffikon, Russikon, Rüti, Seegräben, Uster, Wald, Wetzikon, Wila, Wildberg |
 | Forstkreis 4:<sup>[^5]</sup><sup>[^6]</sup><sup>[^7]</sup> Winterthur und Umgebung | Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Thur, Elsau, Hagenbuch, Hettlingen, Illnau-Effretikon, Lindau, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Weisslingen, Wiesendangen, Winterthur, Zell |
-| Forstkreis 5:<sup>[^8]</sup> | Adlikon, Altikon, Andelfingen, Benken, Berg a. I., |
-| Weinland | Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim, Thalheim, Trüllikon, Truttikon, Volken |
+| Forstkreis 5:<sup>[^8]</sup><sup>[^9]</sup> Weinland | Altikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim, Thalheim, Trüllikon, Truttikon, Volken |
 
 | Forstkreis 6: Unterland, Flughafen | Bachenbülach, Bülach, Eglisau, Embrach, Freienstein-Teufen, Glattfelden, Hochfelden, Höri, Hüntwangen, Kloten, Lufingen, Niederglatt, Oberembrach, Oberglatt, Opfikon, Rafz, Rorbas, Rümlang, Wasterkingen, Wil, Winkel |
 |---|---|
@@ -41,3 +40,4 @@ Die Volkswirtschaftsdirektion verfügt:
 [^6]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
 [^7]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 [^8]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+[^9]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
