@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/223511/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/232966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2022 (Actuelle)
-Document généré le : 13.12.2022
+Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 29.11.2023
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -152,41 +152,16 @@ al. 2 LI) est calculé au taux de 0%.
 3 L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou
 
 de la collectivité créancière est calculé aux taux de :
--
+- 1,5 % l'an dès le 1er janvier 2001 ;
+- 2 % l'an dès le 1er mars 2001 ;
+- 1,5 % l'an dès le 1er mars 2002 ;
+- 1 % l'an dès le 1er janvier 2004 ;
+- 1,5 % l'an dès le 1er janvier 2008 ;
+- 1 % l'an dès le 1er janvier 2010 ;
+- 0,5 % l'an dès le 1er janvier 2013 ;
+- 0,25 % l'an dès le 1er janvier 2016,
+- 0,125 % l'an dès le 1er janvier 2017.
 
-1,5 % l'an dès le 1er janvier 2001 ;
-
--
-
-2 % l'an dès le 1er mars 2001 ;
-
--
-
-1,5 % l'an dès le 1er mars 2002 ;
-
--
-
-1 % l'an dès le 1er janvier 2004 ;
-
--
-
-1,5 % l'an dès le 1er janvier 2008 ;
-
--
-
-1 % l'an dès le 1er janvier 2010 ;
-
--
-
-0,5 % l'an dès le 1er janvier 2013 ;
-
--
-
-0,25 % l'an dès le 1er janvier 2016,
-
--
-
-0,125 % l'an dès le 1er janvier 2017.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 3
@@ -369,7 +344,7 @@ rémunératoire versé sur les avances remboursées. Il est au minimum de 20 fra
 
 Art. 10
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19
 
 1 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8
 
@@ -413,9 +388,6 @@ l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l
 
 l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
-12 Pour le calcul des tranches 2014, l'indexation se rapportant à la période fiscale2014 est de 2% pour
-
-l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
 Modifié par le règlement du 22.11.2006 entré en vigueur le 01.01.2007
 3
@@ -440,10 +412,15 @@ Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
 15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 17 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
 18 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
+19 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 1
 2
 
 6
+
+12 Pour le calcul des tranches 2014, l'indexation se rapportant à la période fiscale2014 est de 2% pour
+
+l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
 13 Pour le calcul des tranches 2015, l'indexation se rapportant à la période fiscale 2015 est de 2% pour
 
@@ -477,6 +454,9 @@ l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physi
 
 sur la fortune des personnes physiques.
 
+21 Pour le calcul des tranches 2023, l'indexation se rapportant à la période fiscale 2023 est de 1% pour
+
+l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 11
@@ -499,6 +479,10 @@ Art. 14
 
 1
 
+Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
+
+7
+
 a.
 
 par versement auprès d'un notaire vaudois qui détiendra la somme pour le compte du canton de
@@ -508,10 +492,6 @@ b.
 
 soit par versement à l'Administration cantonale des impôts ou à un office d'impôt de district qui la
 portera au crédit du contribuable.
-
-Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
-
-7
 
 2 L'obligation de consigner des parties peut également être remplie par la remise à l'autorité fiscale
 
@@ -556,9 +536,11 @@ la décision attaquée.
 Art. 18
 1 Le règlement du 28 janvier 2004 concernant la perception des contributions est abrogé.
 
+8
+
 Art. 19
 1 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le
 
 1er janvier 2005.
 
-8
+9
