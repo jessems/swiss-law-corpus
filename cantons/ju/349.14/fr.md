@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "349.14"
 title: "Arrêté approuvant le règlement du 30 mars 2017 sur l’exécution des peines sous la forme de la semi-détention (Règlement sur la semi-détention)"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/51268/fr"
+version: "2023-01-01"
+source: "https://www.lexfind.ch/tolv/225603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9723"
 format: "pdf"
 ---
@@ -81,6 +81,51 @@ La chancelière : Gladys Winkler Docourt
 
 349.14
 
+Arrêté
+approuvant la modification du règlement du 30 mars 2017 sur
+l’exécution des peines privatives de liberté sous la forme de
+la semi-détention (Règlement sur la semi-détention)
+du 10 janvier 2023
+Le Gouvernement de la République et Canton du Jura,
+vu l'arrêté du Parlement du 25 octobre 2006 portant adhésion de la
+République et Canton du Jura au concordat sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins1),
+vu l'article 4 du concordat du 10 avril 2006 sur l'exécution des peines
+privatives de liberté et des mesures concernant les adultes et les jeunes
+adultes dans les cantons latins,
+vu l'article 45 de la loi du 2 octobre 2013 sur l’exécution des peines et
+mesures2),
+arrête :
+
+Article premier 1 La modification du 3 novembre 2022 du règlement du
+30 mars 2017 sur l’exécution des peines sous la forme de la semi-détention
+(Règlement sur la semi-détention), adoptée par la Conférence latine des
+autorités cantonales compétentes en matière d'exécution des peines et des
+mesures, est approuvée.
+2 L’article 6, lettres d et e, du règlement est modifié comme il suit :
+
+…7)
+3 L’article 13, alinéa 1, du règlement est modifié comme il suit :
+
+…7)
+
+3
+
+349.14
+
+Art. 2 Le présent arrêté prend effet le 1er janvier 2023.
+Delémont, le 10 janvier 2023
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Jacques Gerber
+Le chancelier : Jean-Baptiste Maître
+
+4
+
+349.14
+
 Annexe
 Règlement sur l’exécution des peines sous la forme de la
 semi-détention (Règlement sur la semi-détention)
@@ -118,7 +163,7 @@ continue son activité ou son travail à l’extérieur de l’établissement au
 conditions fixées par l’établissement.
 2 Elle passe ses heures de loisirs et de repos dans l’établissement.
 
-3
+5
 
 349.14
 
@@ -164,7 +209,7 @@ d’occupation ou toute autre occupation structurée sont réputés
 g) des garanties quant au respect des conditions-cadre de la semi-détention
 et du règlement de l’établissement d’exécution.
 
-4
+6
 
 349.14
 
@@ -172,7 +217,7 @@ III. Procédure
 Tâches de
 l’autorité
 
-Art. 6 L’autorité d’exécution :
+Art. 69) L’autorité d’exécution :
 
 Documents à
 remettre
@@ -185,7 +230,11 @@ en particulier des contrôles prévus à l'article 11 du présent règlement;
 b) impartit à la personne condamnée un délai pour le dépôt d’une demande
 relative à cette forme particulière d’exécution;
 c) examine la demande de la personne condamnée et les pièces jointes;
-d) statue sur la demande et, en cas d’acceptation, fixe le lieu et le début de
+d) contacte, si nécessaire, toutes les autorités compétentes, notamment en
+matière de droit des étrangers, en vue de s'assurer de la compatibilité de
+cette forme d'exécution avec la situation personnelle de la personne
+condamnée;
+e) statue sur la demande et, en cas d’acceptation, fixe le lieu et le début de
 l’exécution, ainsi que les conditions auxquelles elle est soumise.
 
 a) Travailleur salarié (employé) :
@@ -217,7 +266,7 @@ coopérer et de communiquer, de non-observation des délais, de remise de
 documents incomplets, ainsi qu’en présence de circonstances qui excluent
 d’emblée une forme d’exécution alternative.
 
-5
+7
 
 349.14
 
@@ -268,7 +317,7 @@ b) se rendre sur le lieu d'activité ou de formation du condamné.
 
 une autre autorité.
 
-6
+8
 
 349.14
 
@@ -292,7 +341,7 @@ octroi
 de
 
 Art. 13 1 Si la personne condamnée ne remplit plus les conditions fixées aux
-articles 3 et 4, il est mis fin à la semi-détention.
+articles 3, 4 et 5, il est mis fin à la semi-détention.10)
 2 La personne condamnée continue de purger sa peine dans un établissement
 
 pénitentiaire ouvert ou fermé.
@@ -331,7 +380,7 @@ son comportement, l'autorité dont il dépend peut révoquer le régime de la
 semi-détention et ordonner, avec effet immédiat, l'exécution du solde de peine
 en régime ordinaire.
 
-7
+9
 
 349.14
 2 Dans les cas graves, la révocation peut être ordonnée sans avertissement
@@ -382,13 +431,13 @@ Principe
 Art. 20 1 La personne qui bénéficie de ce régime doit payer une participation
 aux frais d'exécution de la peine.
 
-8
+10
 
 349.14
 2 Le montant de cette participation est fixé par la Conférence.
-3 La
+3
 
-personne détenue verse des avances dont le montant est fixé par la
+La personne détenue verse des avances dont le montant est fixé par la
 direction de l'établissement.
 L’autorité compétente peut accorder une exonération partielle de la
 participation aux frais si la personne condamnée le demande et atteste de sa
@@ -435,7 +484,7 @@ Art. 23 La personne détenue peut demander à renoncer à poursuivre le
 régime de la semi-détention. Dans ce cas, le solde de la peine est exécuté, en
 principe immédiatement, dans un établissement ouvert ou fermé.
 
-9
+11
 
 349.14
 
@@ -470,42 +519,39 @@ relative à l'exécution des peines sous la forme de la semi-détention.
 latine à adapter par la suite leurs réglementations cantonales relatives à la
 semi-détention.
 3 Le présent règlement entre en vigueur le 1 er janvier 2018.
-4 Il est également applicable aux peines qui ont été prononcées avant son
+4 Il est également applicable aux peines qui ont été
 
+prononcées avant son
 entrée en vigueur, mais dont l'exécution n'a pas encore débuté.
 5 Il est publié sur le site internet de la Conférence et par chaque canton selon
 
 la procédure qui lui est propre.
 Suivent les signatures
 
-10
+12
 
 349.14
 
 1)
-2)
-3)
-4)
-5)
-
-6)
-
-7)
-8)
 
 RSJU 349.1
 RSJU 341.1
-RS 311.0
-RS 311.01
-Le principe brut signifie que l’examen des conditions temporelles se fonde sur la durée de
+3) RS 311.0
+4) RS 311.01
+5) Le principe brut signifie que l’examen des conditions temporelles se fonde sur la durée de
 la peine prononcée, sans imputation de la détention déjà effectuée.
-Le principe net signifie que l’examen des conditions temporelles se fonde sur la durée de
+6) Le principe net signifie que l’examen des conditions temporelles se fonde sur la durée de
 la peine prononcée, avec imputation de la détention déjà effectuée.
-Texte inséré dans le règlement en annexe
-Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 3 septembre 2019
+7) Texte inséré dans le règlement en annexe
+8) Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 3 septembre 2019
+9) Nouvelle teneur selon l'article premier, alinéa 2, de l'arrêté du 10 janvier 2023, en vigueur
+depuis le 1er janvier 2023
+10) Nouvelle teneur selon l'article premier, alinéa 3, de l'arrêté du 10 janvier 2023, en vigueur
+depuis le 1er janvier 2023
+2)
 
-11
+13
 
 349.14
 
-12
+14
