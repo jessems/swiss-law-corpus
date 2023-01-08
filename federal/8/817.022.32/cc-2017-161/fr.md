@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'adjonction de vitamines, de sels minéraux et de certaines autres substances aux denrées alimentaires (OASM)"
 short: "OASM"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-161-20220701-fr-xml-2.xml"
+version: "2023-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20230109/fr/xml/fedlex-data-admin-ch-eli-cc-2017-161-20230109-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur l’adjonction de vitamines, de sels minéraux et de ce
 
 (OASM)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2022)
+du 16 décembre 2016 (État le 9 janvier 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -99,7 +99,7 @@ L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
 
 <sup>1</sup> L’adjonction de fluorure, d’iodure ou d’iodate au sel comestible est admise pour autant qu’elle se justifie sur le plan de la santé publique.
 
-<sup>2</sup> Le sel comestible additionné de fluorure doit contenir, par kilogramme, au maximum 250 mg de fluorure, calculé en fluor.
+<sup>2</sup> Le sel comestible additionné de fluorure doit contenir, par kilogramme, 250 mg de fluorure, calculé en fluor.[^18]
 
 <sup>3</sup> Le sel comestible additionné d’iodure ou d’iodate doit contenir, par kilogramme, 20 à 40 mg d’iodure ou d’iodate, calculé en iode.
 
@@ -109,10 +109,10 @@ L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
 
 L’ajout de cultures bactériennes vivantes à une denrée alimentaire doit être mentionné dans la liste des ingrédients et dans la dénomination spécifique comme suit:
 
-- a. par leur nom scientifique spécifique selon les règles du Comité international de la systématique des procaryotes[^18], ou
-- b. avec la mention «avec des ferments lactiques».[^19]
+- a. par leur nom scientifique spécifique selon les règles du Comité international de la systématique des procaryotes[^19], ou
+- b. avec la mention «avec des ferments lactiques».[^20]
 
-<sup>2</sup> La déclaration nutritionnelle au sens de l’art. 22 OIDAl[^20] ne s’applique pas au sel comestible, au sel de cuisine ou au sel iodé ou fluoré remis comme tel.
+<sup>2</sup> La déclaration nutritionnelle au sens de l’art. 22 OIDAl[^21] ne s’applique pas au sel comestible, au sel de cuisine ou au sel iodé ou fluoré remis comme tel.
 
 <sup>3</sup> Le sel comestible, le sel de cuisine ou le sel iodé doit être désigné par la mention «sel comestible iodé», «sel de cuisine iodé» ou «sel iodé».
 
@@ -127,15 +127,15 @@ Pour le sel comestible, les mentions suivantes sont admises:
 
 ###### Art. 7 Actualisation des annexes
 
-<sup>1</sup> L’OSAV adapte régulièrement les annexes selon l’évolution des connaissances scientifiques et techniques ainsi que des législations des principaux partenaires commerciaux de la Suisse. Ce faisant, il tient compte notamment des avis de l’Autorité européenne de sécurité des aliments (EFSA[^21]).
+<sup>1</sup> L’OSAV adapte régulièrement les annexes selon l’évolution des connaissances scientifiques et techniques ainsi que des législations des principaux partenaires commerciaux de la Suisse. Ce faisant, il tient compte notamment des avis de l’Autorité européenne de sécurité des aliments (EFSA[^22]).
 
 <sup>2</sup> Il peut édicter des dispositions transitoires.
 
 ###### Art. 8 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 23 novembre 2005 sur l’addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires[^22] est abrogée.
+L’ordonnance du DFI du 23 novembre 2005 sur l’addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires[^23] est abrogée.
 
-###### Art. 8a[^23] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 8a[^24] Disposition transitoire de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2022 et remises au consommateur jusqu’à épuisement des stocks.
 
@@ -151,8 +151,8 @@ Annexe 1
 
 | Substance | Quantité maximale par ration journalière | Conditions d’utilisation |
 |---|---|---|
-| **1 Vitamines** |  |  |
-| Vitamine A | 450 µg[^24] (correspond à 2,7 mg de bêta-carotène) | Uniquement sous forme de bêta-carotène |
+| 1 Vitamines |  |  |
+| Vitamine A | 450 µg[^25] (correspond à 2,7 mg de bêta-carotène) | Uniquement sous forme de bêta-carotène |
 | Vitamine D | 23 µg |  |
 | Vitamine E | 68 mg |  |
 | Vitamine C | 250 mg |  |
@@ -165,7 +165,7 @@ Annexe 1
 | Vitamine B12 | Aucune |  |
 | Biotine | Aucune |  |
 | Acide pantothénique | Aucune |  |
-| **2 Sels minéraux** |  |  |
+| 2 Sels minéraux |  |  |
 | Calcium | 250 mg |  |
 |  | 700 mg | Uniquement dans les succédanés du lait ou de produits laitiers |
 | Phosphore | Uniquement sous forme d’ions d’accompagnement |  |
@@ -227,17 +227,17 @@ Annexe 5
 
 ## 1 Vitamines
 
-**1.1 Vitamine A**
+**1.1****Vitamine A**
 
 Bêta-carotène
 
-**1.2 Vitamine D**
+**1.2****Vitamine D**
 
 Vitamine D3 ou cholécalciférol
 
 Vitamine D2 ou ergocalciférol
 
-**1.3 Vitamine E**
+**1.3****Vitamine E**
 
 D-alpha-tocophérol
 
@@ -249,7 +249,7 @@ Acétate de DL-alpha-tocophéryl
 
 succinate acide de D-alpha-tocophéryl
 
-**1.4 Vitamine C**
+**1.4****Vitamine C**
 
 Acide L-ascorbique
 
@@ -261,29 +261,29 @@ L-Ascorbate de potassium
 
 L-Ascorbyl-6-palmitate
 
-**1.5 Vitamine K**
+**1.5****Vitamine K**
 
 Phylloquinone ou phytoménadione
 
-Ménaquinone[^25]
+Ménaquinone[^26]
 
-**1.6 Vitamine B****<sub>1</sub>**
+**1.6****Vitamine B****<sub>1</sub>**
 
 Chlorhydrate de thiamine
 
 Nitrate de thiamine
 
-**1.7 Vitamine B****<sub>2</sub>**
+**1.7****Vitamine B****<sub>2</sub>**
 
 Riboflavine
 
 Riboflavine-5’-phosphate de sodium
 
-**1.8 Niacine**
+**1.8****Niacine**
 
 Nicotinamide
 
-**1.9 Vitamine B****<sub>6</sub>**
+**1.9****Vitamine B****<sub>6</sub>**
 
 Chlorhydrate de pyridoxine
 
@@ -291,23 +291,23 @@ Pyridoxine-5’-phosphate
 
 Dipalmitate de pyridoxine
 
-**1.10 Acide folique**
+**1.10****Acide folique**
 
 Acide ptéroylglutamique
 
 Calcium-L-méthylfolate
 
-**1.11 Vitamine B****<sub>12</sub>**
+**1.11****Vitamine B****<sub>12</sub>**
 
 Cyanocobalamine
 
 Hydroxocobalamine
 
-**1.12 Biotine**
+**1.12****Biotine**
 
 D-Biotine
 
-**1.13 Acide pantothénique**
+**1.13****Acide pantothénique**
 
 Sodium-D-pantothénate
 
@@ -317,7 +317,7 @@ D-Panthénol
 
 ## 2 Sels minéraux
 
-**2.1 Calcium**
+**2.1****Calcium**
 
 Carbonate de calcium
 
@@ -345,9 +345,9 @@ Sulfate de calcium
 
 Oligosaccharides phosphorylés de calcium
 
-Algues rouges calcaires ou maërl[^26]
+Algues rouges calcaires ou maërl[^27]
 
-**2.2 Fer**
+**2.2****Fer**
 
 Bisglycinate ferreux
 
@@ -377,7 +377,7 @@ Saccharate ferrique
 
 Fer élémentaire (somme du fer carbonylique, du fer électrolytique <br>et du fer réduit à l’hydrogène)
 
-**2.3 Magnésium**
+**2.3****Magnésium**
 
 Acétate de magnésium
 
@@ -403,7 +403,7 @@ Citrate magnésium-potassium
 
 Sulfate de magnésium
 
-**2.4 Zinc**
+**2.4****Zinc**
 
 Acétate de zinc
 
@@ -423,7 +423,7 @@ Oxyde de zinc
 
 Sulfate de zinc
 
-**2.5 Iode**
+**2.5****Iode**
 
 Iodure de potassium
 
@@ -433,9 +433,9 @@ Iodure de sodium
 
 Iodate de sodium
 
-**2.6 Sélénium**
+**2.6****Sélénium**
 
-Levure enrichie au sélénium[^27]
+Levure enrichie au sélénium[^28]
 
 Sélénate de sodium
 
@@ -443,7 +443,7 @@ Hydrogénosélénite de sodium
 
 Sélénite de sodium
 
-**2.7 Cuivre**
+**2.7****Cuivre**
 
 Carbonate de cuivre
 
@@ -455,7 +455,7 @@ Sulfate de cuivre
 
 Complexe cuivre-lysine
 
-**2.8 Manganèse**
+**2.8****Manganèse**
 
 Carbonate de manganèse
 
@@ -469,7 +469,7 @@ Glycéro-phosphate de manganèse
 
 Sulfate de manganèse
 
-**2.9 Chrome**
+**2.9****Chrome**
 
 Chlorure de chrome (III) et sa forme hexahydratée
 
@@ -479,13 +479,13 @@ Picolinate de chrome
 
 Lactate de chrome (III) trihydraté
 
-**2.10 Molybdène**
+**2.10****Molybdène**
 
 Molybdate d’ammonium (molybdène [VI])
 
 Molybdate de sodium (molybdène [VI])
 
-**2.11 Potassium**
+**2.11****Potassium**
 
 Bicarbonate de potassium
 
@@ -527,7 +527,7 @@ Annexe 7
 
 # Rations quotidiennes
 
-| Denrées alimentaires | Ration quotidienne en g<sup>[^28]</sup> |
+| Denrées alimentaires | Ration quotidienne en g<sup>[^29]</sup> |
 |---|---|
 | Lait et boissons laitières de toutes les catégories de teneur <br>en matière grasse | 500 |
 | Laits acidulés, toutes catégories | 250 |
@@ -573,14 +573,15 @@ Annexe 8
 [^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 31 mai 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 337).
 [^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 31 mai 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 337).
 [^17]: UFC = unités formant colonie
-[^18]: ICSP; www.the-icsp.org
-[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
-[^20]: RS 817.022.16
-[^21]: EFSA = European Food Safety Authority
-[^22]: [RO 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
-[^23]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
-[^24]: Équivalents de rétinol, facteur de conversion: bêta-carotène = 6 × équivalents de rétinol
-[^25]: On trouve la ménaquinone principalement sous forme de ménaquinone-7 et dans une moindre mesure sous forme de ménaquinone-6.
-[^26]: Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou leurs mélanges
-[^27]: Espèces de levures obtenues par culture en présence de sélénite de sodium comme source de sélénium et qui ne contient pas plus de 2,5 mg Se/g sous la forme séchée vendue dans le commerce. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en d’autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique ne peuvent généralement dépasser 1 % du total du sélénium extrait.
-[^28]: Des écarts sont possibles si le fabricant peut les justifier sous l’angle nutritionnel et physiologique.
+[^18]: Erratum du 9 janv. 2023 (RO 2023 7).
+[^19]: ICSP; www.the-icsp.org
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^21]: RS 817.022.16
+[^22]: EFSA = European Food Safety Authority
+[^23]: [RO 2005 6345; 2008 1049; 2009 2305; 2010 4659; 2013 5285]
+[^24]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^25]: Équivalents de rétinol, facteur de conversion: bêta-carotène = 6 × équivalents de rétinol
+[^26]: On trouve la ménaquinone principalement sous forme de ménaquinone-7 et dans une moindre mesure sous forme de ménaquinone-6.
+[^27]: Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou leurs mélanges
+[^28]: Espèces de levures obtenues par culture en présence de sélénite de sodium comme source de sélénium et qui ne contient pas plus de 2,5 mg Se/g sous la forme séchée vendue dans le commerce. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en d’autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique ne peuvent généralement dépasser 1 % du total du sélénium extrait.
+[^29]: Des écarts sont possibles si le fabricant peut les justifier sous l’angle nutritionnel et physiologique.
