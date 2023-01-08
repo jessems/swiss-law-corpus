@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Verordnung des EDI vom 16. Dezember 2016 über den Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen in Lebensmitteln (VZVM)"
 short: "VZVM"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2017-161-20220701-de-xml-2.xml"
+version: "2023-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20230109/de/xml/fedlex-data-admin-ch-eli-cc-2017-161-20230109-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über den Zusatz von Vitaminen, Mineralstoffen und sonstig
 
 (VZVM)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2022)
+vom 16. Dezember 2016 (Stand am 9. Januar 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -99,7 +99,7 @@ Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) kann auf beg
 
 <sup>1</sup> Speisesalz dürfen Fluoride, Iodide oder Iodate zugesetzt werden, soweit dies aus Gründen der Volksgesundheit angezeigt ist.
 
-<sup>2</sup> Speisesalz, dem Fluoride zugesetzt worden sind, muss pro Kilogramm Salz 250 mg Fluorid, berechnet als Fluor, enthalten.
+<sup>2</sup> Speisesalz, dem Fluoride zugesetzt worden sind, muss pro Kilogramm Salz 250 mg Fluorid, berechnet als Fluor, enthalten.[^18]
 
 <sup>3</sup> Speisesalz, dem Iodide oder Iodate zugesetzt worden sind, muss pro Kilogramm Salz 20–40 mg Iodid oder Iodat, berechnet als Iod, enthalten.
 
@@ -109,10 +109,10 @@ Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) kann auf beg
 
 Werden einem Lebensmittel lebende Bakterienkulturen zugesetzt, so muss im Verzeichnis der Zutaten und in der Sachbezeichnung wie folgt darauf hingewiesen werden:
 
-- a. spezifische wissenschaftliche Nomenklatur nach den Vorgaben des International Committee on Systematics of Prokaryotes[^18]; oder
-- b. Angabe «mit Milchsäurebakterien».[^19]
+- a. spezifische wissenschaftliche Nomenklatur nach den Vorgaben des International Committee on Systematics of Prokaryotes[^19]; oder
+- b. Angabe «mit Milchsäurebakterien».[^20]
 
-<sup>2</sup> Wird Speisesalz, Kochsalz oder Salz, das als solches abgegeben wird, iodiert oder fluoridiert, kann auf die Nährwertdeklaration nach Artikel 22 LIV[^20] verzichtet werden.
+<sup>2</sup> Wird Speisesalz, Kochsalz oder Salz, das als solches abgegeben wird, iodiert oder fluoridiert, kann auf die Nährwertdeklaration nach Artikel 22 LIV[^21] verzichtet werden.
 
 <sup>3</sup> Iodiertes Speisesalz, Kochsalz oder Salz muss als «iodiertes Speisesalz», «iodiertes Kochsalz», «iodiertes Salz» oder als «Speisesalz iodiert», «Kochsalz iodiert», «Salz iodiert» bezeichnet werden.
 
@@ -127,15 +127,15 @@ Bei Speisesalz sind folgende Hinweise zulässig:
 
 ###### Art. 7 Nachführung der Anhänge
 
-<sup>1</sup> Das BLV passt die Anhänge dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an. Es berücksichtigt dabei insbesondere die Beurteilungen der Europäischen Behörde für Lebensmittelsicherheit (EFSA[^21]).
+<sup>1</sup> Das BLV passt die Anhänge dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an. Es berücksichtigt dabei insbesondere die Beurteilungen der Europäischen Behörde für Lebensmittelsicherheit (EFSA[^22]).
 
 <sup>2</sup> Es kann Übergangsbestimmungen festlegen.
 
 ###### Art. 8 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 2005[^22] über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln wird aufgehoben.
+Die Verordnung des EDI vom 23. November 2005[^23] über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln wird aufgehoben.
 
-###### Art. 8a[^23] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 8a[^24] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2022 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -151,8 +151,8 @@ Anhang 1
 
 | Stoff | Höchstmenge pro Tagesration | Verwendungsbedingungen |
 |---|---|---|
-| **1 Vitamine** |  |  |
-| Vitamin A | 450 µg[^24] (entspricht 2.7 mg Beta-Carotin) | Nur als Beta-Carotin |
+| 1 Vitamine |  |  |
+| Vitamin A | 450 µg[^25] (entspricht 2.7 mg Beta-Carotin) | Nur als Beta-Carotin |
 | Vitamin D | 23 µg |  |
 | Vitamin E | 68 mg |  |
 | Vitamin C | 250 mg |  |
@@ -165,7 +165,7 @@ Anhang 1
 | Vitamin B<sub>12</sub> | keine |  |
 | Biotin | keine |  |
 | Pantothensäure | keine |  |
-| **2 Mineralstoffe** |  |  |
+| 2 Mineralstoffe |  |  |
 | Calcium | 250 mg |  |
 |  | 700 mg | Nur Ersatzprodukte für Milch und Milchprodukte |
 | Phosphor | Nur als Begleition |  |
@@ -227,17 +227,17 @@ Anhang 5
 
 ## 1 Vitamine
 
-**1.1 Vitamin A**
+**1.1****Vitamin A**
 
 Beta-Carotin
 
-**1.2 Vitamin D**
+**1.2****Vitamin D**
 
 Vitamin D3 oder Cholecalciferol
 
 Vitamin D2 oder Ergocalciferol
 
-**1.3 Vitamin E**
+**1.3****Vitamin E**
 
 D-alpha-Tocopherol
 
@@ -249,7 +249,7 @@ DL-alpha-Tocopherylacetat
 
 D-alpha-Tocopherylsäuresuccinat
 
-**1.4 Vitamin C**
+**1.4****Vitamin C**
 
 L-Ascorbinsäure
 
@@ -261,29 +261,29 @@ Kalium-L-ascorbat
 
 L-Ascorbyl-6-palmitat
 
-**1.5 Vitamin K**
+**1.5****Vitamin K**
 
 Phylloquinon oder Phytomenadion
 
-Menachinon[^25]
+Menachinon[^26]
 
-**1.6 Vitamin B****<sub>1</sub>**
+**1.6****Vitamin B****<sub>1</sub>**
 
 Thiaminhydrochlorid
 
 Thiaminmononitrat
 
-**1.7 Vitamin B****<sub>2</sub>**
+**1.7****Vitamin B****<sub>2</sub>**
 
 Riboflavin
 
 Riboflavin-5’-phosphat-Natrium
 
-**1.8 Niacin**
+**1.8****Niacin**
 
 Nicotinamid
 
-**1.9 Vitamin B****<sub>6</sub>**
+**1.9****Vitamin B****<sub>6</sub>**
 
 Pyridoxinhydrochlorid
 
@@ -291,23 +291,23 @@ Pyridoxin-5’-phosphat
 
 Pyridoxindipalmitat
 
-**1.10 Folsäure**
+**1.10****Folsäure**
 
 Pteroylglutaminsäure
 
 Calcium-L-methylfolat
 
-**1.11 Vitamin B****<sub>12</sub>**
+**1.11****Vitamin B****<sub>12</sub>**
 
 Cyanocobalamin
 
 Hydroxocobalamin
 
-**1.12 Biotin**
+**1.12****Biotin**
 
 D-Biotin
 
-**1.13 Pantothensäure**
+**1.13****Pantothensäure**
 
 Calcium-D-pantothenat
 
@@ -317,7 +317,7 @@ D-Panthenol2
 
 ## 2. Mineralstoffe
 
-**2.1 Calcium**
+**2.1****Calcium**
 
 Calciumcarbonat
 
@@ -345,9 +345,9 @@ Calciumsulfat
 
 Calcium-Phosphoryl-Oligosaccharide
 
-Calciumhaltige Rotalgen oder Maerl[^26]
+Calciumhaltige Rotalgen oder Maerl[^27]
 
-**2.2 Eisen**
+**2.2****Eisen**
 
 Eisenbisglycinat
 
@@ -377,7 +377,7 @@ Eisensaccharat
 
 elementares Eisen (elektrolytisch, carbonyl- oder wasserstoffreduziert)
 
-**2.3 Magnesium**
+**2.3****Magnesium**
 
 Magnesiumacetat
 
@@ -403,7 +403,7 @@ Magnesiumkaliumcitrat
 
 Magnesiumsulfat
 
-**2.4 Zink**
+**2.4****Zink**
 
 Zinkacetat
 
@@ -423,7 +423,7 @@ Zinkoxid
 
 Zinksulfat
 
-**2.5 Iod**
+**2.5****Iod**
 
 Kaliumiodid
 
@@ -433,9 +433,9 @@ Natriumiodid
 
 Natriumiodat
 
-**2.6 Selen**
+**2.6****Selen**
 
-Selen-angereicherte Hefe[^27]
+Selen-angereicherte Hefe[^28]
 
 Natriumselenat
 
@@ -443,7 +443,7 @@ Natriumhydrogenselenit
 
 Natriumselenit
 
-**2.7 Kupfer**
+**2.7****Kupfer**
 
 Kupfercarbonat
 
@@ -455,7 +455,7 @@ Kupfersulfat
 
 Kupfer-Lysinkomplex
 
-**2.8 Mangan**
+**2.8****Mangan**
 
 Mangancarbonat
 
@@ -469,7 +469,7 @@ Manganglycerophosphat
 
 Mangansulfat
 
-**2.9 Chrom**
+**2.9****Chrom**
 
 Chrom(III)-chlorid und sein Hexahydrat
 
@@ -479,13 +479,13 @@ Chrompicolinat
 
 Chrom(III)-lactattrihydrat
 
-**2.10 Molybdän**
+**2.10****Molybdän**
 
 Ammoniummolybdat (Molybdän [VI])
 
-Natriummolybdat (Molybdän [VI])
+Natriummolybdat (Molybdän [VI]
 
-**2.11 Kalium**
+**2.11****Kalium**
 
 Kaliumbicarbonat
 
@@ -527,7 +527,7 @@ Anhang 7
 
 # Tagesrationen
 
-| Lebensmittel | Tagesration in g<sup>[^28]</sup> |
+| Lebensmittel | Tagesration in g<sup>[^29]</sup> |
 |---|---|
 | Milch und Milchgetränke aller Fettgehaltsstufen | 500 |
 | Sauermilcharten | 250 |
@@ -573,14 +573,15 @@ Anhang 8
 [^15]: Fassung gemäss Ziff. I der V des EDI vom 31. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 337).
 [^16]: Fassung gemäss Ziff. I der V des EDI vom 31. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 337).
 [^17]: KBE = koloniebildende Einheiten
-[^18]: ICSP; www.the-icsp.org
-[^19]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
-[^20]: SR 817.022.16
-[^21]: EFSA = European Food Safety Authority
-[^22]: [AS 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
-[^23]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
-[^24]: Retinol-Äquivalente, Umrechnungsfaktor: Beta-Carotin = 6 × Retinol-Äquivalente
-[^25]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
-[^26]: Die verkalkten Algen der Gattungen Lithothamnium corallioides und Phymatolithon calcareum oder Mischungen davon.
-[^27]: Arten von Selenhefe, die in Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnen werden und in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 % des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen, einschliesslich Selencystein, darf 10 % des gesamten Selen-extraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten Selenextrakts nicht überschreiten.
-[^28]: Abweichungen sind möglich, wenn der Hersteller diese ernährungsphysiologisch begründen kann.
+[^18]: Die Berichtigung vom 9. Jan. 2023 betrifft nur den französiischen Text (AS 2023 7).
+[^19]: ICSP; www.the-icsp.org
+[^20]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
+[^21]: SR 817.022.16
+[^22]: EFSA = European Food Safety Authority
+[^23]: [AS 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
+[^24]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
+[^25]: Retinol-Äquivalente, Umrechnungsfaktor: Beta-Carotin = 6 × Retinol-Äquivalente
+[^26]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
+[^27]: Die verkalkten Algen der Gattungen Lithothamnium corallioides und Phymatolithon calcareum oder Mischungen davon.
+[^28]: Arten von Selenhefe, die in Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnen werden und in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 % des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen, einschliesslich Selencystein, darf 10 % des gesamten Selen-extraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten Selenextrakts nicht überschreiten.
+[^29]: Abweichungen sind möglich, wenn der Hersteller diese ernährungsphysiologisch begründen kann.
