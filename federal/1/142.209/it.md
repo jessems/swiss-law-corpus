@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2021-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20211105/it/xml/fedlex-data-admin-ch-eli-cc-2007-763-20211105-it-xml-1.xml"
+version: "2023-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20230111/it/xml/fedlex-data-admin-ch-eli-cc-2007-763-20230111-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti della legge federale <br>sugli stranieri e la loro
 
 (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)
 
-del 24 ottobre 2007 (Stato 5 novembre 2021)
+del 24 ottobre 2007 (Stato 11 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -163,7 +163,7 @@ Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può, in
 - a. al fine di promuovere interessi culturali o sportivi oppure interessi in materia di politica estera, di politica di sviluppo o altri importanti interessi pubblici della Svizzera; o
 - b. per motivi umanitari o per ossequiare obblighi internazionali.[^19]
 
-<sup>3</sup> …[^20]
+<sup>3</sup> Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può aumentare gli emolumenti per i cittadini di determinati Stati qualora un accordo internazionale lo preveda.[^20]
 
 <sup>4</sup> Sono fatti salvi gli emolumenti previsti da accordi internazionali.
 
@@ -249,14 +249,14 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^17]: RS 142.204
 [^18]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
 [^19]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
-[^20]: Abrogato dal n. II dell’O del 12 mar. 2010, con effetto dal 5 apr. 2010 (RU 2010 1205).
+[^20]: Nuovo testo giusta il n. I dell’O dell’11 gen. 2023, in vigore dall’11 gen. 2023 alle ore 18.00 (RU 2023 10).
 [^21]: RS 192.12
 [^22]: Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a facilitare il rilascio, da parte degli Stati membri, di visti uniformi di soggiorno di breve durata per i ricercatori di paesi terzi che si spostano nella Comunità a fini di ricerca scientifica (GU L 289 del 3.11.2005, pag. 23).
 [^23]: Introdotta dal n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010 (RU 2010 1205).
 [^24]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
 [^25]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 5 nov. 2021 (RU 2021 637).
 [^26]: Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^27]: [RU 1987 784, 1995 5266, 1998 194 art. 30 847, 2002 3985, 2003 1380 art. 18 n. 2 4331, 2004 1569 n. II 4, 2006 1945 all. 3 n. 3 3363 4869 n. I 1]
+[^27]: [RU 1987 784; 1995 5266; 1998 194 art. 30, 847; 2002 3985; 2003 1380 art. 18 n. 2, 4331; 2004 1569 n. II 4; 2006 1945 all. 3 n. 3, 3363, 4869 n. I 1]
 [^28]: RS 0.362.31
 [^29]: RS 0.362.1
 [^30]: RS 0.362.11

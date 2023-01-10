@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Verordnung vom 24. Oktober 2007 über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG)"
 short: "GebV-AIG"
 lang: "de"
-version: "2021-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20211105/de/xml/fedlex-data-admin-ch-eli-cc-2007-763-20211105-de-xml-1.xml"
+version: "2023-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20230111/de/xml/fedlex-data-admin-ch-eli-cc-2007-763-20230111-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren<br>zum Ausländer- und Integrationsgesetz
 
 (Gebührenverordnung AIG, GebV-AIG)
 
-vom 24. Oktober 2007 (Stand am 5. November 2021)
+vom 24. Oktober 2007 (Stand am 11. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -163,7 +163,7 @@ Das SEM oder das EDA, im Rahmen seiner Zuständigkeit im Bereich Visa, kann in E
 - a. dies der Förderung kultureller oder sportlicher Interessen oder aussenpolitischer, entwicklungspolitischer und sonstiger erheblicher öffentlicher Interessen der Schweiz dient; oder
 - b. humanitäre Gründe oder internationale Verpflichtungen bestehen.[^19]
 
-<sup>3</sup> …[^20]
+<sup>3</sup> Das SEM oder das EDA, im Rahmen seiner Zuständigkeit im Bereich Visa, kann gegenüber von Staatsangehörigen bestimmter Staaten die Visumgebühr erhöhen, wenn ein internationales Abkommen dies vorsieht.[^20]
 
 <sup>4</sup> Vorbehalten bleiben Visumgebühren, die in internationalen Abkommen festgelegt sind.
 
@@ -249,7 +249,7 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^17]: SR 142.204
 [^18]: Fassung gemäss Anhang Ziff. 1 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
 [^19]: Fassung gemäss Anhang Ziff. 1 der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
-[^20]: Aufgehoben durch Ziff. II der V vom 12. März 2010, mit Wirkung seit 5. April 2010 (AS 2010 1205).
+[^20]: Fassung gemäss Ziff. I der V vom 11. Jan. 2023, in Kraft seit 11. Jan. 2023 um 18.00 Uhr (AS 2023 10).
 [^21]: SR 192.12
 [^22]: Empfehlung des Europäischen Parlaments und des Rates vom 28. Sept. 2005 zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen (ABl. L 289 vom 3.11.2005, S. 23).
 [^23]: Eingefügt durch Ziff. II der V vom 12. März 2010, in Kraft seit 5. April 2010 (AS 2010 1205).
