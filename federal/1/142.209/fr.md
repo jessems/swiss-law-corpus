@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI)"
 short: "Oem-LEI"
 lang: "fr"
-version: "2021-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20211105/fr/xml/fedlex-data-admin-ch-eli-cc-2007-763-20211105-fr-xml-1.xml"
+version: "2023-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20230111/fr/xml/fedlex-data-admin-ch-eli-cc-2007-763-20230111-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments perçus en application <br>de la loi sur les �
 
 (Tarif des émoluments LEI, Oem-LEI)
 
-du 24 octobre 2007 (Etat le 5 novembre 2021)
+du 24 octobre 2007 (État le 11 janvier 2023)
 
 Le Conseil fédéral,
 
@@ -163,7 +163,7 @@ Le SEM ou le DFAE, dans le cadre de sa compétence en matière de visas, peuvent
 - a. afin de protéger des intérêts culturels ou sportifs, des intérêts en matière de politique extérieure, des intérêts en matière de politique de développement ou d’autres domaines d’intérêt public essentiels pour la Suisse, ou
 - b. pour des raisons humanitaires ou en raison d’obligations internationales.[^18]
 
-<sup>3</sup> …[^19]
+<sup>3</sup> Le SEM ou le DFAE, dans le cadre de sa compétence en matière de visas, peut augmenter les émoluments à l’égard de ressortissants de certains États, si un accord international le prévoit.[^19]
 
 <sup>4</sup> Sont réservés les émoluments prévus dans les accords internationaux.
 
@@ -248,14 +248,14 @@ Les accords d’association à Schengen comprennent les accords suivants:
 [^16]: RS 142.204
 [^17]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020 (RO 2019 2633).
 [^18]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 août 2019, en vigueur depuis le 2 fév. 2020 (RO 2019 2633).
-[^19]: Abrogé par le ch. II de l’O du 12 mars 2010, avec effet au 5 avr. 2010 (RO 2010 1205).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 11 janv. 2023, en vigueur depuis le 11 janv. 2023 à 18 heures (RO 2023 10).
 [^20]: RS 192.12
 [^21]: Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter la délivrance par les États membres de visas uniformes de court séjour pour les chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans la Communauté (JO L 289 du 3.11.2005, p. 23).
 [^22]: Introduite par le ch. II de l’O du 12 mars 2010, en vigueur depuis le 5 avr. 2010 (RO 2010 1205).
 [^23]: Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
 [^24]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 5 nov. 2021 (RO 2021 637).
 [^25]: Introduit par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^26]: [RO 1987 784, 1995 5266, 1998 847, 2002 3985, 2003 1380 art. 18 ch. 2, 2004 1569 ch. II 4, 2006 1945 annexe 3 ch. 3 3363 4869 ch. I 1]
+[^26]: [RO 1987 784; 1995 5266; 1998 847; 2002 3985; 2003 1380 art. 18 ch. 2; 2004 1569 ch. II 4; 2006 1945 annexe 3 ch. 3, 3363, 4869 ch. I 1]
 [^27]: RS 0.362.31
 [^28]: RS 0.362.1
 [^29]: RS 0.362.11
