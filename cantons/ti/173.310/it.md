@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2022-10-21"
-source: "https://www.lexfind.ch/tolv/222501/it"
+version: "2023-01-13"
+source: "https://www.lexfind.ch/tolv/225080/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-(dell’11 luglio 2017)
+dell’11 luglio 2017 (stato 13 gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
@@ -1102,6 +1102,7 @@ Segretario/a II
 Sezione del sostegno sociale
 Ufficio del sostegno sociale e dell’inserimento
 Ufficio dei richiedenti l’asilo e dei rifugiati
+Ufficio rette, anticipi e incassi
 Capo sezione II
 Capo ufficio III
 Responsabile di settore
@@ -1138,7 +1139,6 @@ Capo servizio I
 Consulente per l’accertamento professionale
 Controllore/a di gestione
 Operatore/trice sociale I
-Operatore/trice sociale II
 
 8
 
@@ -1219,9 +1219,9 @@ FD
 7
 6
 6
-5
 
 173.310
+Operatore/trice sociale II
 Segretario/a II
 Governante
 Vegliatore/trice
@@ -1229,6 +1229,7 @@ Custode
 Cuoco/a
 Personale ai servizi alberghieri
 
+5
 4
 3
 3
@@ -1340,7 +1341,6 @@ Webmaster
 Coordinatore/trice delle biblioteche scolastiche
 Analista programmatore/trice
 Bibliotecario/a responsabile di sede
-Consulente informatico/a III
 
 FD * 18
 FD
@@ -1368,11 +1368,11 @@ FD
 8
 7
 7
-7
 
 9
 
 173.310
+Consulente informatico/a III
 Capo servizio II
 Bibliotecario/a I
 Capo servizio III
@@ -1445,10 +1445,10 @@ Segretario/a I
 Bibliotecario/a II
 Segretario/a II
 Custode
-Sezione della pedagogia speciale
 
 10
 
+7
 7
 6
 6
@@ -1531,6 +1531,7 @@ FD
 3
 
 173.310
+Sezione della pedagogia speciale
 Scuole speciali
 Servizio di educazione precoce speciale
 Capo sezione II
@@ -1605,7 +1606,6 @@ Docente SSS con titolo accademico (BA o MA)
 Capo laboratorio SAM
 Collaboratore/trice scientifico/a I
 Vicedirettore/trice di centro professionale
-Capo settore I
 
 FD
 FD
@@ -1677,11 +1677,11 @@ FD
 10
 10
 10
-10
 
 11
 
 173.310
+Capo settore I
 Docente SP con titolo accademico (BA o MA)
 Docente SSS con titolo terziario B
 Collaboratore/trice scientifico/a II
@@ -1755,10 +1755,10 @@ Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Capo servizio II
 Segretario/a I
-Segretario/a II
 
 12
 
+10
 9
 9
 9
@@ -1827,10 +1827,9 @@ FD
 9
 7
 5
-4
 
 173.310
-
+Segretario/a II
 Pinacoteca Züst
 Direttore/trice Pinacoteca Züst
 Collaboratore/trice scientifico/a I
@@ -1871,6 +1870,7 @@ Custode
 Operaio/a
 Gestore/trice dell’informazione e della documentazione
 
+4
 FD
 
 12
@@ -1955,7 +1955,6 @@ Capo servizio I
 Collaboratore/trice tecnico-amministrativo/a
 Contabile revisore
 Tecnico/a assistente
-Segretario/a I
 
 FD * 17
 FD
@@ -1979,11 +1978,11 @@ FD
 7
 6
 5
-5
 
 13
 
 173.310
+Segretario/a I
 Tecnico/a disegnatore/trice
 Segretario/a II
 Operaio/a specialista
@@ -2056,10 +2055,10 @@ Aggiunto/a al capo sezione I
 Capo ufficio III
 Capo ufficio V
 Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
 
 14
 
+5
 5
 4
 3
@@ -2134,9 +2133,9 @@ FD
 12
 10
 10
-9
 
 173.310
+Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
@@ -2208,8 +2207,8 @@ Ufficio degli automezzi e delle macchine dello Stato
 Piano dei trasporti del Luganese (PTL)
 Ufficio della direzione lavori del PTL
 Direttore/trice Divisione delle costruzioni
-Capo progetto Piano Trasporti Luganese
 
+9
 9
 7
 7
@@ -2275,12 +2274,11 @@ FD
 4
 
 FD * 18
-FD
-14
 
 15
 
 173.310
+Capo progetto Piano Trasporti Luganese
 Aggiunto/a al/alla direttore/trice II
 Capo ufficio III
 Aggiunto/a capo progetto Piano Trasporti Luganese
@@ -2354,14 +2352,15 @@ Collaboratore/trice scientifico/a II
 Direttore/trice dei lavori Divisione delle costruzioni
 Assistente di progetto
 Collaboratore/trice tecnico-amministrativo/a
-Capo assistente
 
 16
 
 FD
 FD
 FD
+FD
 
+14
 12
 12
 11
@@ -2436,9 +2435,9 @@ FD
 8
 8
 7
-6
 
 173.310
+Capo assistente
 Tecnico/a assistente
 Tecnico/a disegnatore/trice
 Segretario/a II
@@ -2473,6 +2472,7 @@ Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
 
+6
 5
 5
 4
@@ -2567,7 +2567,6 @@ Ufficio della tesoreria e delle fatturazioni
 Ufficio registrazioni e sistemi
 Capo sezione I
 Capo ufficio III
-Capo progetto IA
 
 FD
 
@@ -2591,11 +2590,11 @@ FD
 
 15
 12
-11
 
 17
 
 173.310
+Capo progetto IA
 Consulente informatico/a I
 Economista I
 Consulente informatico/a II
@@ -2670,10 +2669,10 @@ Collaboratore/trice scientifico/a I
 Psicologo/a I
 Consulente informatico/a I
 Perito/a organizzatore/trice I
-Giurista II
 
 18
 
+11
 10
 10
 9
@@ -2744,13 +2743,13 @@ FD
 10
 10
 10
-9
 
 FD
 FD
 FD
 
 173.310
+Giurista II
 Collaboratore/trice scientifico/a II
 Psicologo/a II
 Consulente informatico/a II
@@ -2825,8 +2824,8 @@ Capo esattori
 Relationship manager I
 Relationship manager II
 Giurista II
-Ispettore/trice fiscale I
 
+9
 9
 9
 9
@@ -2895,11 +2894,11 @@ FD
 10
 9
 9
-9
 
 19
 
 173.310
+Ispettore/trice fiscale I
 Ispettore/trice fiscale II
 Relationship manager III
 Controllore/a di gestione
@@ -2970,10 +2969,10 @@ Segretario/a I
 Tecnico/a agricolo/a
 Segretario/a II
 Operaio/a specialista
-Operaio/a
 
 20
 
+9
 7
 7
 6
@@ -3050,10 +3049,9 @@ FD
 4
 4
 3
-2
 
 173.310
-
+Operaio/a
 Ufficio del catasto e dei riordini fondiari
 Capo ufficio III
 Collaboratore/trice scientifico/a I
@@ -3113,6 +3111,7 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
+2
 FD
 
 12
@@ -3178,7 +3177,6 @@ Vice-cancelliere/a I
 Ispettore/trice giurista II
 Vice-cancelliere/a II
 Relationship manager III
-Bibliotecario/a I
 
 17
 15
@@ -3203,11 +3201,11 @@ FD
 10
 10
 7
-6
 
 21
 
 173.310
+Bibliotecario/a I
 Segretario/a delle camere
 Capo servizio III
 Segretario/a II
@@ -3222,6 +3220,7 @@ Segretario/a giudiziario/a III
 Capo servizio II
 Segretario/a II
 
+6
 6
 6
 4
@@ -3328,7 +3327,6 @@ Art. 3
 Riservata la norma dell’art. 2, il regolamento concernente le funzioni e le classificazioni dei
 dipendenti dello Stato del 24 febbraio 2016 è abrogato.
 Entrata in vigore
-
 22
 
 173.310
@@ -3338,6 +3336,6 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 Pubblicato nel BU 2017, 253.
 Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66, 142, 317,
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
-305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231 e 246.
+305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231 e 246; BU 2023, 3.
 
 23
