@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/2388/show_as_json"
+version: "2023-01-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/2404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz; VRG)
 
-Vom 1. April 1976 (Stand 1. Januar 2023)
+Vom 1. April 1976 (Stand 13. Januar 2023)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -235,11 +235,21 @@ beschliesst:
 
 ## 2.6. Kosten und Parteientschädigung
 
-###### § 22 Kosten – Tarif
+###### § 22 Kosten vor den Verwaltungsbehörden \*
 
-<sup>1</sup> Die Verwaltungsbehörde erhebt für ihre Amtshandlungen Gebühren nach Tarif.
+<sup>1</sup> Die Verwaltungsbehörden erheben für ihre Amtshandlungen Gebühren nach Tarif. \*
 
-<sup>2</sup> Das Verwaltungsgericht erlässt eine Verordnung über die Gebühren des Verwaltungsgerichts. \*
+<sup>2</sup> … \*
+
+###### § 22a \* Kosten vor dem Verwaltungsgericht
+
+<sup>1</sup> Das Verwaltungsgericht erhebt eine Spruchgebühr für die Kosten und Bar- auslagen des Gerichtsverfahrens sowie eine Gebühr für Kosten von Dienstleistungen ausserhalb des Gerichtsverfahrens, sofern die Gesetzgebung nicht ausdrücklich Kostenfreiheit festlegt.
+
+<sup>2</sup> Die Verfahrenskosten richten sich nach dem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem Streitwert oder nach dem tatsächlichen Streitinteresse. Die Spruchgebühr beträgt in der Regel 400 bis 15'000 Franken. In ausserordentlichen Fällen besteht keine Bindung an die untere oder obere Bemessungsgrenze.
+
+<sup>3</sup> Die Gebühren für Dienstleistungen ausserhalb des Gerichtsverfahrens werden grundsätzlich nach dem Zeitaufwand berechnet, zu einem Satz von 90 Franken pro Stunde. Bei besonders geringem Aufwand sowie bei Gesuchen für wissenschaftliche Zwecke und von Amtsstellen kann die Gebühr angemessen herabgesetzt oder erlassen werden.
+
+<sup>4</sup> Das Verwaltungsgericht erlässt Ausführungsbestimmungen zu den Kosten. Es kann insbesondere die Erhebung pauschaler Gebühren für bestimmte Dienstleistungen vorsehen.
 
 ###### § 23 Kosten – Kostenauflage
 
@@ -934,6 +944,10 @@ GS 20, 693
 | 25.08.2022 | 01.01.2023 | § 53 Abs. 3 | eingefügt | GS 2022/058 |
 | 25.08.2022 | 01.01.2023 | § 53 Abs. 4 | eingefügt | GS 2022/058 |
 | 25.08.2022 | 01.01.2023 | § 53 Abs. 5 | eingefügt | GS 2022/058 |
+| 27.10.2022 | 13.01.2023 | § 22 | Titel geändert | GS 2023/001 |
+| 27.10.2022 | 13.01.2023 | § 22 Abs. 1 | geändert | GS 2023/001 |
+| 27.10.2022 | 13.01.2023 | § 22 Abs. 2 | aufgehoben | GS 2023/001 |
+| 27.10.2022 | 13.01.2023 | § 22a | eingefügt | GS 2023/001 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -960,7 +974,11 @@ GS 20, 693
 | § 21 Abs. 1a | 30.10.2014 | 01.01.2016 | eingefügt | GS 2015/046 |
 | § 21 Abs. 2 | 29.01.1998 | 01.07.1998 | geändert | GS 26, 45 |
 | § 21a | 28.08.2008 | 01.01.2009 | eingefügt | GS 29, 933 |
+| § 22 | 27.10.2022 | 13.01.2023 | Titel geändert | GS 2023/001 |
+| § 22 Abs. 1 | 27.10.2022 | 13.01.2023 | geändert | GS 2023/001 |
 | § 22 Abs. 2 | 28.06.1990 | 01.01.1991 | geändert | GS 23, 621 |
+| § 22 Abs. 2 | 27.10.2022 | 13.01.2023 | aufgehoben | GS 2023/001 |
+| § 22a | 27.10.2022 | 13.01.2023 | eingefügt | GS 2023/001 |
 | § 24 Abs. 3 | 26.11.1998 | 01.01.2000 | eingefügt | GS 26, 423 |
 | § 25 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
 | § 27 Abs. 2 | 28.08.2008 | 01.01.2009 | eingefügt | GS 29, 933 |
