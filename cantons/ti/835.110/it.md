@@ -3,18 +3,17 @@ jurisdiction: "TI"
 number: "835.110"
 title: "Regolamento sull’organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni della natura"
 lang: "it"
-version: "2021-03-23"
-source: "https://www.lexfind.ch/tolv/200687/it"
+version: "2023-01-13"
+source: "https://www.lexfind.ch/tolv/225095/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19857"
 format: "pdf"
 ---
 
 835.110
-
 Regolamento
-sull’organizzazione della lotta contro gli incendi,
-gli inquinamenti ed i danni della natura
-(del 7 aprile 1998)
+sull’organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni
+della natura
+del 7 aprile 1998 (stato 13 gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sull’organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura
@@ -81,10 +80,10 @@ Art. 6
 L’organizzazione, l’organico e i quadri attribuiti ai corpi pompieri sono differenziati nelle
 categorie seguenti:
 A: Centro di soccorso cantonali (FSP Categorie 5-6)
-B. Centro di soccorso regionali (FSP Categoria 4)
+B: Centro di soccorso regionali (FSP Categoria 4)
 C: Corpi di supporto locale
 (FSP Categoria 1-2-3) e Corpi Pompieri di montagna
-D: Corpi aziendali
+D: Corpi aziendali.
 b) Definizione
 Art. 7
 Ritenuto il principio della massima complementarietà e della differenziazione degli
@@ -271,29 +270,22 @@ Contro la decisione di destituzione è data facoltà di ricorso al Consiglio di 
 appuntati non può essere superiore a quello dei sottufficiali.
 Limiti di età
 Art. 1011 1Possono far parte dei corpi pompieri uomini e donne a partire dai 18 anni fino ai 60 anni
-di età (salvo le eccezioni previste al capoverso 3), idonei al servizio secondo le disposizioni mediche
-e le prescrizioni vigenti in materia.
+di età, idonei al servizio secondo le disposizioni mediche e le prescrizioni vigenti in materia.
+
 Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
 Art. introdotto dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 386.
 9 Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
 10 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
-11 Art. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97; precedente modifica: BU 2017,
-136.
+11 Art. modificato dal R 11.1.2023; in vigore dal 13.1.2023 - BU 2023, 1; precedenti modifiche: BU 2017,
+136; BU 2021, 97.
 7
 8
 
 4
 
 835.110
-2Nei corpi pompieri possono entrare persone che abbiano un’età dai 18 ai 40 anni, idonei al servizio
+2Il Comune, sentito il parere del Comandante, può mantenere in servizio oltre i 60 anni di età e fino
 
-secondo le disposizioni mediche e le prescrizioni vigenti in materia.
-3Il Municipio sede del singolo corpo, su richiesta del Comandante che sottopone preventivamente
-
-la candidatura alla Federazione Pompieri Ticino, può proporre per ratifica alla Divisione delle risorse
-l’incorporazione di persone di età superiore a 40 anni alla condizione che le persone siano assunte
-dai Municipi per compiti comunali, potendo quindi essere impiegate anche in qualità di pompieri.
-4Il Comune, sentito il parere del Comandante, può mantenere in servizio oltre i 60 anni di età e fino
 all’età di pensionamento, militi con funzioni particolari (ufficiali, istruttori, autisti, specialisti) e militi
 portatori di apparecchi per la protezione della respirazione, dopo una valutazione medica
 individualizzata nel rispetto delle disposizioni e delle prescrizioni vigenti in materia.
@@ -332,7 +324,7 @@ Art. 15
 il programma annuale di formazione elaborato sulla base del concetto di istruzione della
 Federazione Pompieri Ticino13;
 il programma annuale delle esercitazioni dei singoli corpi pompieri, allestito dai singoli
-comandanti tenuto conto delle direttive emanate dall’Ufficio della difesa contro gli incendi;
+comandanti tenuto conto delle direttive emanate dall’Ufficio della difesa contro gli incendi.
 2I Dipartimenti competenti organizzano, con il concorso degli ufficiali dei centri di soccorso e di
 specialisti, i corsi di formazione e di istruzione.
 3I pompieri sono istruiti conformemente ai regolamenti ed alle prescrizioni della Federazione
@@ -341,6 +333,12 @@ in materia di idrocarburi, sostanze chimiche e tossiche.
 4Al milite riconosciuto quale istruttore federale dalla Federazione Svizzera dei Pompieri può essere
 attribuito il grado di ufficiale quando esplica la funzione di istruttore in corsi regionali e cantonali e
 quale partecipante ai corsi federali.
+5I pompieri attivi in corpi di supporto locale con specializzazione aziendale sono istruiti con il
+concorso dei Centri di soccorso cantonali, delle Associazioni professionali e degli Enti interessati.
+b) Esercitazioni
+1I Comandanti organizzano le esercitazioni teoriche e pratiche necessarie a mantenere
+Art. 16
+efficiente il corpo.
 
 Art. modificato dal R 17.5.2017; in vigore dal 19.5.2017 - BU 2017, 136.
 Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
@@ -351,15 +349,9 @@ Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
 5
 
 835.110
-5I pompieri attivi in corpi di supporto locale con specializzazione aziendale sono istruiti con il
-
-concorso dei Centri di soccorso cantonali, delle Associazioni professionali e degli Enti interessati.
-b) Esercitazioni
-1I Comandanti organizzano le esercitazioni teoriche e pratiche necessarie a mantenere
-Art. 16
-efficiente il corpo.
 2I Comandanti dei centri di soccorso cantonali prevedono e organizzano esercitazioni combinate
 con gli altri corpi pompieri e con le altre organizzazioni di soccorso attive nel rispettivo comprensorio.
+
 Capitolo V
 Equipaggiamento e infrastrutture
 Equipaggiamento e materiale
@@ -407,6 +399,11 @@ Art. 2115 1Il Comune, con l’accordo dei Dipartimenti competenti e sentita la F
 Ticino16, può dotare il corpo pompieri di equipaggiamento, materiale e veicoli supplementari. La
 proprietà resta del Comune che si assume ogni onere e responsabilità derivanti dalla manutenzione
 e dall’uso.
+2I corpi pompieri non possono derogare alle competenze e ai compiti definiti per la rispettiva
+categoria tramite l’acquisizione in forma privata, comunale o regionale di materiale,
+equipaggiamento e di mezzi non contemplati nella propria dotazione standard per l’esecuzione dei
+compiti di legge.
+f) Elicotteri
 
 15
 16
@@ -417,12 +414,6 @@ Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 145.
 Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
 
 835.110
-2I corpi pompieri non possono derogare alle competenze e ai compiti definiti per la rispettiva
-categoria tramite l’acquisizione in forma privata, comunale o regionale di materiale,
-equipaggiamento e di mezzi non contemplati nella propria dotazione standard per l’esecuzione dei
-compiti di legge.
-
-f) Elicotteri
 Art. 22
 Il Dipartimento del territorio stipula le convenzioni necessarie con l’esercito e con le
 compagnie private di elicotteri ed emana le necessarie direttive tecniche per disciplinare l’uso di
@@ -473,6 +464,13 @@ sono fissate con speciale decreto esecutivo.
 approvata dai Dipartimenti competenti sono a carico dello Stato. Le altre indennità sono a carico dei
 Comuni.
 Copertura assicurativa
+1Il Dipartimento delle finanze e dell’economia stipula adeguate coperture assicurative
+Art. 30
+contro gli infortuni e le malattie contratte in servizio, di protezione e di assistenza giuridica per gli
+autisti, di responsabilità civile per i corpi e per i veicoli. Resta riservato ai Dipartimenti competenti
+ogni diritto di regresso in caso di colpa grave.
+2I premi sono a carico dei Dipartimenti competenti.
+
 17
 18
 
@@ -481,13 +479,6 @@ Art. modificato dal R 5.8.1998; in vigore dal 11.8.1998 - BU 1998, 268.
 7
 
 835.110
-1Il Dipartimento delle finanze e dell’economia stipula adeguate coperture assicurative
-Art. 30
-contro gli infortuni e le malattie contratte in servizio, di protezione e di assistenza giuridica per gli
-autisti, di responsabilità civile per i corpi e per i veicoli. Resta riservato ai Dipartimenti competenti
-ogni diritto di regresso in caso di colpa grave.
-2I premi sono a carico dei Dipartimenti competenti.
-
 Capitolo VII
 Norme finali
 Norma abrogativa
@@ -505,7 +496,7 @@ in vigore del presente regolamento.
 Entrata in vigore
 Art. 33
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi
-del Cantone Ticino ed entra in vigore retroattivamente al 1 gennaio 1998.
+del Cantone Ticino ed entra in vigore retroattivamente al 1° gennaio 1998.
 Pubblicato nel BU 1998, 103.
 
 19
