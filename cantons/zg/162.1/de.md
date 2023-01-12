@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224041/de"
+version: "2023-01-13"
+source: "https://www.lexfind.ch/tolv/243208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über den Rechtsschutz in Verwaltungssachen
 (Verwaltungsrechtspflegegesetz; VRG)
-Vom 1. April 1976 (Stand 1. Januar 2023)
+Vom 1. April 1976 (Stand 13. Januar 2023)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1), *
@@ -81,13 +81,13 @@ Entscheid angefochten wird.
 2. Allgemeine Bestimmungen
 2.1. Zuständigkeit
 § 6
-Grundsatz1) *
+Grundsatz2) *
 1
 Die örtliche und die sachliche Zuständigkeit der Behörden werden durch
 die Gesetzgebung bestimmt.
 2
 Die Behörden prüfen ihre Zuständigkeit von Amtes wegen.
-1)
+2)
 
 2
 
@@ -109,7 +109,7 @@ unzuständigen Behörde massgebend.
 Verwaltungsbehörden
 1
 Für die gemeindlichen Behörden gelten die Ausstandsbestimmungen des
-Gemeindegesetzes2), für die kantonalen Behörden jene der Geschäftsordnung des Regierungsrates3).
+Gemeindegesetzes3), für die kantonalen Behörden jene der Geschäftsordnung des Regierungsrates4).
 § 9*
 Verwaltungsgericht
 1
@@ -134,8 +134,8 @@ dem Vorsitzenden der Kammer mitzuteilen.
 Eine Partei hat ein Ausstandsbegehren schriftlich einzureichen, sobald sie
 vom Ausstandsgrund Kenntnis erhalten hat. Die den Ausstand begründenden Tatsachen sind glaubhaft zu machen.
 
-2)
 3)
+4)
 
 BGS 171.1
 BGS 151.1
@@ -154,8 +154,8 @@ Modalitäten der elektronischen Eingabe
 1
 Elektronische Eingaben können online oder mit der elektronischen Identifikationslösung des Kantons Zug eingereicht werden. Eingaben, für welche die schriftliche Form gesetzlich vorgeschrieben ist, sind mit der elektronischen Identifikationslösung des Kantons Zug unter Verwendung von
 Transaktionscodes oder einer elektronischen Signatur gemäss Vorgaben des
-Bundesrechts1) zu übermitteln. Rechtsmittel und Rechtsbehelfe können über
-eine nach Bundesrecht2) anerkannte Zustellplattform eingereicht werden.
+Bundesrechts5) zu übermitteln. Rechtsmittel und Rechtsbehelfe können über
+eine nach Bundesrecht6) anerkannte Zustellplattform eingereicht werden.
 2
 Die Behörde kann in begründeten Ausnahmefällen verlangen, dass die auf
 elektronischem Weg eingereichte Eingabe und die zugehörigen Dokumente
@@ -177,8 +177,8 @@ Zugriff auf eigene Geschäftsfälle und Daten
 Die Behörde kann den elektronischen Zugriff auf eigene Geschäftsfälle
 und Daten anbieten. Der Zugriff erfolgt mittels der elektronischen Identifikationslösung des Kantons Zug.
 
-1)
-2)
+5)
+6)
 
 4
 
@@ -245,7 +245,7 @@ Recht zur förmlichen Partei- und Zeugenbefragung zu. *
 Untersuchungsprinzip – Ergänzende Bestimmungen
 1
 Für das Beweisverfahren, insbesondere die Zeugnispflicht, das Zeugnisverweigerungsrecht, die Urkundenedition, den Augenschein, die Sachverständigen und die Sanktionen bei Nichtbefolgung von Pflichten im Beweisverfahren, gelten sinngemäss die entsprechenden Bestimmungen der
-Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 20081).
+Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 20087).
 2
 Die Beweisvorschriften der Steuergesetzgebung bleiben vorbehalten.
 § 14a *
@@ -264,13 +264,15 @@ Bei Dringlichkeit können vor der Anhörung einstweilige Verfügungen getroffen 
 Akteneinsicht
 1
 Die Parteien haben Anspruch auf Einsicht in die Akten, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
-1)
+7)
 
 6
 
 SR 272
 
 162.1
+1a
+
 Die Behörde kann Akten auf elektronischem Weg zur Einsichtnahme freigeben oder zustellen, wenn die Partei ausdrücklich damit einverstanden
 ist. *
 2
@@ -278,8 +280,6 @@ Die Verweigerung der Einsichtnahme ist in den Akten zu vermerken. Der
 wesentliche Inhalt eines Aktenstückes, in das die Einsicht verweigert wird,
 muss soweit mitgeteilt werden, als es ohne Verletzung der zu schützenden
 Interessen möglich ist.
-1a
-
 § 17
 Vorsorgliche Massnahmen
 1
@@ -324,7 +324,7 @@ Mitteilung
 Der Entscheid ist den Parteien durch die Post zuzustellen.
 1a
 Die Eröffnung kann auf elektronischem Weg erfolgen, wenn die Partei
-ausdrücklich damit einverstanden ist. Entscheide sind mit einer elektronischen Signatur gemäss Vorgaben des Bundesrechts1) zu versehen. Der Regierungsrat regelt die Anforderungen an die elektronische Eröffnung. *
+ausdrücklich damit einverstanden ist. Entscheide sind mit einer elektronischen Signatur gemäss Vorgaben des Bundesrechts 8) zu versehen. Der Regierungsrat regelt die Anforderungen an die elektronische Eröffnung. *
 2
 Teilentscheide sind möglichst gemeinsam zu eröffnen. Die Koordinationspflicht obliegt in der Regel der für das Leitverfahren zuständigen Behörde,
 namentlich der Baubewilligungsbehörde. *
@@ -350,21 +350,38 @@ Ihre Anordnungen und Feststellungen sind Entscheide.
 
 2.6. Kosten und Parteientschädigung
 § 22
-Kosten – Tarif
+Kosten vor den Verwaltungsbehörden *
 1
-Die Verwaltungsbehörde erhebt für ihre Amtshandlungen Gebühren nach
-Tarif.
+Die Verwaltungsbehörden erheben für ihre Amtshandlungen Gebühren
+nach Tarif. *
 2
-Das Verwaltungsgericht erlässt eine Verordnung über die Gebühren des
-Verwaltungsgerichts. *
+…*
 
-1)
+8)
 
 8
 
 SR 943.03
 
 162.1
+§ 22a *
+Kosten vor dem Verwaltungsgericht
+1
+Das Verwaltungsgericht erhebt eine Spruchgebühr für die Kosten und Barauslagen des Gerichtsverfahrens sowie eine Gebühr für Kosten von Dienstleistungen ausserhalb des Gerichtsverfahrens, sofern die Gesetzgebung
+nicht ausdrücklich Kostenfreiheit festlegt.
+2
+Die Verfahrenskosten richten sich nach dem Zeitaufwand, nach der
+Schwierigkeit des Falls und nach dem Streitwert oder nach dem tatsächlichen Streitinteresse. Die Spruchgebühr beträgt in der Regel 400 bis 15'000
+Franken. In ausserordentlichen Fällen besteht keine Bindung an die untere
+oder obere Bemessungsgrenze.
+3
+Die Gebühren für Dienstleistungen ausserhalb des Gerichtsverfahrens werden grundsätzlich nach dem Zeitaufwand berechnet, zu einem Satz von 90
+Franken pro Stunde. Bei besonders geringem Aufwand sowie bei Gesuchen
+für wissenschaftliche Zwecke und von Amtsstellen kann die Gebühr angemessen herabgesetzt oder erlassen werden.
+4
+Das Verwaltungsgericht erlässt Ausführungsbestimmungen zu den Kosten.
+Es kann insbesondere die Erhebung pauschaler Gebühren für bestimmte
+Dienstleistungen vorsehen.
 § 23
 Kosten – Kostenauflage
 1
@@ -385,6 +402,10 @@ welchem die Parteien unterlegen sind.
 Von einer Partei unnötigerweise verursachte Kosten sind ihr ohne Rücksicht auf den Ausgang des Verfahrens allein aufzuerlegen.
 4
 Vorbehalten bleibt die Kostenbefreiung gemäss § 24 und 25.
+
+9
+
+162.1
 § 24
 Kosten – Kostenpflicht der Gemeinwesen und Behörden
 1
@@ -407,10 +428,6 @@ oder
 b) ein Verfahren durch Rückzug oder Vergleich erledigt wird, oder
 c) das öffentliche Interesse an der Abklärung einer Streitfrage es rechtfertigt,
 können die Kosten herabgesetzt oder ganz erlassen werden.
-
-9
-
-162.1
 § 26
 Kosten – Kostenvorschuss
 1
@@ -427,7 +444,12 @@ unentgeltliche Rechtspflege bewilligen.
 Auf begründetes Gesuch kann mit der Bewilligung der unentgeltlichen
 Rechtspflege die Bestellung eines Rechtsbeistandes verbunden werden,
 wenn es zur Wahrung der Rechte der Partei notwendig ist. *
+
+10
+
+162.1
 3
+
 Der Rechtsbeistand hat gegenüber der ihn bestellenden Behörde Anspruch
 auf eine angemessene Entschädigung, soweit der Aufwand für die Vertretung nicht aus einer zugesprochenen Parteientschädigung gedeckt werden
 kann. *
@@ -444,22 +466,20 @@ ihres Obsiegens zuzusprechen. *
 2a
 Bund, Kantonen und den Gemeinden sowie mit öffentlich-rechtlichen
 Aufgaben betrauten Organisationen wird in der Regel keine Parteientschädigung zugesprochen, wenn sie in ihrem amtlichen Wirkungskreis obsiegen. *
-
-10
-
-162.1
+3
 Im Prozess über verwaltungsgerichtliche Klagen ist die unterliegende Partei in der Regel zum Ersatz aller dem Gegner verursachten notwendigen
 Kosten und Umtriebe zu verpflichten. Wenn der Entscheid nicht ausschliesslich zugunsten einer Partei ausfällt oder wenn sie die Kosten durch
-unnötige Weitläufigkeit oder Obstruktion vermehrt hat, tritt in der Regel
-eine verhältnismässige Kostenteilung ein. Wenn eine Partei durch den Entscheid nicht wesentlich mehr erhält als ihr von der Gegenpartei für den Fall
+unnötige Weitläufigkeit oder Obstruktion vermehrt hat, tritt in der Regel eine verhältnismässige Kostenteilung ein. Wenn eine Partei durch den Entscheid nicht wesentlich mehr erhält als ihr von der Gegenpartei für den Fall
 gütlicher Beilegung des Streites angeboten wurde, so kann sie zu allen
 Kosten verurteilt werden.
 4
 Der Enteigner hat für die notwendigen aussergerichtlichen Kosten der Enteigneten im Einsprache-, im Einigungs- und im Schätzungsverfahren eine
 angemessene Entschädigung zu bezahlen. Werden die Begehren der Enteigneten ganz oder zum grösseren Teil abgewiesen, so kann von der Zusprechung einer Parteientschädigung ganz oder teilweise abgesehen werden. Bei
 offensichtlich missbräuchlichen Begehren oder bei offensichtlich übersetzten Forderungen können die Enteigneten zur Bezahlung einer Parteientschädigung an den Enteigner verhalten werden. *
-3
 
+11
+
+162.1
 2.7. Änderung oder Aufhebung von Verwaltungsentscheiden
 § 29
 Durch die entscheidende Behörde
@@ -474,10 +494,6 @@ Durch die vorgesetzte Verwaltungsbehörde
 Unter den gleichen Voraussetzungen kann die vorgesetzte Verwaltungsbehörde ausserhalb eines Rechtsmittelverfahrens die unterstellte Behörde von
 Amtes wegen oder auf Gesuch hin verhalten, einen Entscheid aufzuheben
 oder zu ändern. Im Weigerungsfall trifft die vorgesetzte Behörde die nötigen Anordnungen.
-
-11
-
-162.1
 § 31
 Entschädigung
 1
@@ -499,6 +515,9 @@ Ordnungsbussen
 Ungehöriges oder trölerhaftes Verhalten kann mit Ordnungsbussen bis zu
 Fr. 5000.– geahndet werden. *
 
+12
+
+162.1
 3. Das Rechtsmittelverfahren vor Verwaltungsbehörden
 3.1. Die Einsprache
 § 34
@@ -512,10 +531,6 @@ Die Prüfungsbefugnis der Einspracheinstanz ist unbeschränkt.
 Zulässigkeit
 1
 Die Einsprache ist in den von der Rechtsordnung vorgesehenen Fällen zulässig.
-
-12
-
-162.1
 § 36
 Einsprachefrist
 1
@@ -543,6 +558,9 @@ kann den angefochtenen Entscheid zugunsten oder zu Ungunsten einer Partei änder
 Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind die
 tatsächlichen und rechtlichen Verhältnisse im Zeitpunkt des Einspracheentscheides massgebend.
 
+13
+
+162.1
 3.2. Die Verwaltungsbeschwerde im Allgemeinen
 § 39
 Begriff
@@ -557,16 +575,11 @@ Weiterziehbare Entscheide
 Entscheide einzelner Mitglieder des Gemeinderats bzw. von Ratsausschüssen sowie von Kommissionen und Dienststellen können beim Gemeinderat
 angefochten werden; Beschwerden gegen Entscheide des Gemeinderats, des
 Grossen Gemeinderats und der Gemeindeversammlung sind an den Regierungsrat zu richten. *
-
-13
-
-162.1
+2
 Alle Entscheide unterer kantonaler Verwaltungsbehörden, die sich auf
 kantonales Recht stützen, können unter Vorbehalt abweichender gesetzlicher Bestimmungen beim Regierungsrat angefochten werden.
 3
 Entscheide unterer kantonaler Verwaltungsbehörden, die sich auf Bundesrecht stützen, können beim Regierungsrat oder bei der zuständigen Direktion angefochten werden, soweit dies die Gesetzgebung ausdrücklich vorsieht.
-2
-
 § 41 *
 Beschwerdeberechtigung
 1
@@ -580,6 +593,10 @@ hat.
 Zur Wahrung öffentlicher Interessen steht das Beschwerderecht den zuständigen Gemeinderäten und den Vertretern selbstständiger öffentlichrechtlicher Anstalten und Stiftungen zu.
 3
 Beschwerdeberechtigt ist auch, wer durch besondere Vorschrift dazu ermächtigt ist.
+
+14
+
+162.1
 § 42
 Beschwerdegründe
 1
@@ -599,15 +616,11 @@ Form der Beschwerdeschrift
 1
 Die Beschwerdeschrift muss einen Antrag und eine Begründung enthalten.
 Der angefochtene Entscheid ist beizufügen oder genau zu bezeichnen.
-14
-
-162.1
+2
 Die Beweismittel, auf die sich der Beschwerdeführer beruft, sind zu bezeichnen und soweit möglich beizufügen.
 3
 Genügt die Beschwerdeschrift diesen Anforderungen nicht, so wird dem
 Beschwerdeführer eine kurze Frist zur Behebung des Mangels angesetzt unter der Androhung, dass sonst auf die Beschwerde nicht eingetreten werde.
-2
-
 § 45
 Aufschiebende Wirkung
 1
@@ -617,18 +630,27 @@ des anfechtbaren Entscheides angeordnet hat.
 Der Präsident der Beschwerdeinstanz kann die aufschiebende Wirkung
 von Amtes wegen oder auf Gesuch hin wiederherstellen.
 § 46
-Beschwerdeverfahren1) *
+Beschwerdeverfahren9) *
 1
 Ist auf eine Verwaltungsbeschwerde einzutreten und erweist sie sich nicht
 als offensichtlich unbegründet, werden die Akten der Vorinstanz beigezogen.
 2
 Die Vorinstanz und weitere am Verfahren Beteiligte erhalten Gelegenheit
 zur schriftlichen Vernehmlassung.
+9)
+
+Delegation an die zuständige Direktion für genau bezeichnete Entscheide bei Verwaltungsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November
+2017, BGS 153.3).
+
+15
+
+162.1
 3
+
 Die Beschwerdeinstanz kann einen weiteren Schriftenwechsel anordnen.
 Sie kann ferner die Beteiligten zu einer mündlichen Verhandlung vorladen.
 § 47
-Überprüfungsbefugnis2) *
+Überprüfungsbefugnis10) *
 1
 Die Beschwerdeinstanz prüft die Beschwerde, ohne an die Anträge der
 Parteien gebunden zu sein. Sie kann den angefochtenen Entscheid zugunsten oder zu Ungunsten einer Partei ändern.
@@ -640,18 +662,7 @@ Entscheid
 1
 Der Beschwerdeentscheid ist zu begründen und den Parteien schriftlich
 mitzuteilen.
-1)
 
-2)
-
-Delegation an die zuständige Direktion für genau bezeichnete Entscheide bei Verwaltungsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November
-2017, BGS 153.3).
-Delegation an die zuständige Direktion für genau bezeichnete Entscheide bei Verwaltungsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November
-2017, BGS 153.3).
-
-15
-
-162.1
 3.3. Besondere Beschwerden
 § 49 *
 
@@ -666,17 +677,28 @@ Rechtsverweigerungsbeschwerde
 1
 Jeder Betroffene kann bei der vorgesetzten Behörde wegen Rechtsverweigerung oder Rechtsverzögerung Beschwerde führen.
 2
-Die Vorschriften über die Verwaltungsbeschwerde sind sinngemäss anzuwenden.1) *
+Die Vorschriften über die Verwaltungsbeschwerde sind sinngemäss anzuwenden.11) *
 § 52
 Aufsichtsbeschwerde
 1
 Mit der Aufsichtbeschwerde kann jedermann die Aufsichtsbehörde über
-Tatsachen in Kenntnis setzen, die ein Einschreiten der Aufsichtsbehörde gegen eine untere Verwaltungsbehörde von Amtes wegen erfordern. 2) *
+Tatsachen in Kenntnis setzen, die ein Einschreiten der Aufsichtsbehörde gegen eine untere Verwaltungsbehörde von Amtes wegen erfordern.12) *
 2
 Der Anzeiger hat nicht die Rechte einer Partei.
+10)
+
+Delegation an die zuständige Direktion für genau bezeichnete Entscheide bei Verwaltungsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November
+2017, BGS 153.3).
+11)
+Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Rechtsverweigerungsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+
+16
+
+162.1
 3
-Die Art der Erledigung ist ihm mitzuteilen.
 4
+
+Die Art der Erledigung ist ihm mitzuteilen.
 Eine Pflicht zur Begründung besteht nicht.
 
 4. Die Verwaltungsgerichtsbarkeit
@@ -685,18 +707,7 @@ Eine Pflicht zur Begründung besteht nicht.
 Bestand
 1
 Das Verwaltungsgericht besteht aus sieben Mitgliedern, bei teilweiser Besetzung mit Teilämtern aus höchstens acht Mitgliedern, und sechs Ersatzmitgliedern. *
-
-1)
-
-2)
-
-16
-
-Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Rechtsverweigerungsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Aufsichtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November
-2017, BGS 153.3).
-
-162.1
+2
 Der Kantonsrat legt die Zahl der Haupt-, Teil- und Nebenämter sowie die
 Beschäftigungsgrade der Teilämter fest. Der Beschäftigungsgrad für das
 Präsidium beträgt mindestens 80 Prozent, für ein Teilamt mindestens 50
@@ -706,13 +717,11 @@ Der Kantonsrat beschliesst die Festlegungen nach Abs. 2 jeweils vor der
 Wahl auf Antrag des Verwaltungsgerichts. *
 4
 Bei Ergänzungswahlen während laufender Amtsperiode kann die erweiterte Justizprüfungskommission des Kantonsrats auf Antrag des Verwaltungsgerichts vollamtliche Richterstellen mit Teilämtern zu je 50 Prozent zur
-Wahl ausschreiben lassen. Sie teilt dies dem Regierungsrat zwecks Festsetzung der Ergänzungswahl gemäss § 57 Abs. 1 WAG1) mit. Die Ausschreibung erfolgt gemäss § 29 Abs. 1 WAG durch die Staatskanzlei. *
+Wahl ausschreiben lassen. Sie teilt dies dem Regierungsrat zwecks Festsetzung der Ergänzungswahl gemäss § 57 Abs. 1 WAG 13) mit. Die Ausschreibung erfolgt gemäss § 29 Abs. 1 WAG durch die Staatskanzlei. *
 5
 Das Verwaltungsgericht kann während der laufenden Amtsperiode im
 Rahmen der für das Gericht gesamthaft festgelegten Stellenprozente
 und mit Zustimmung der betroffenen Richterinnen und Richter deren Beschäftigungsgrade bis zu höchstens 50 Stellenprozenten verändern. *
-2
-
 § 54
 Wahl
 1
@@ -721,6 +730,16 @@ Jahren gewählt. *
 2
 Der Kantonsrat bezeichnet den Präsidenten, der im Hauptamt tätig ist. Er
 kann weitere hauptamtliche Richter bezeichnen
+12)
+
+Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Aufsichtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November
+2017, BGS 153.3).
+13)
+BGS 131.1
+
+17
+
+162.1
 § 54a *
 Ausserordentliche Ersatzmitglieder
 1
@@ -731,18 +750,9 @@ Für einzelne Verfahren, wenn sämtliche Ersatzmitglieder zu einer ordnungsgemä
 für die Dauer der Verhinderung, wenn ein hauptamtlicher Richter infolge Krankheit oder aus anderen Gründen voraussichtlich für mehrere
 Monate an der Ausübung seines Amtes verhindert sein wird;
 3.
-für die Dauer von höchstens zwei Jahren, wenn ein Gericht wegen einer ausserordentlichen Zunahme der Arbeitslast nicht mehr in der
-Lage ist, seine Aufgaben innert angemessener Frist zu erfüllen.
+für die Dauer von höchstens zwei Jahren, wenn ein Gericht wegen einer ausserordentlichen Zunahme der Arbeitslast nicht mehr in der Lage ist, seine Aufgaben innert angemessener Frist zu erfüllen.
 2
 Gerichtsschreiber sind in diesen Fällen als Ersatzmitglieder wählbar.
-
-1)
-
-BGS 131.1
-
-17
-
-162.1
 § 55
 Unvereinbarkeit
 1
@@ -768,7 +778,12 @@ c) die Mitwirkung in Kommissionen und anderen Organen internationaler Organisati
 d) die Mitgliedschaft in einer politischen Partei.
 2
 Änderungen sind zu Beginn jedes Kalenderjahres anzugeben. Das Berufsgeheimnis bleibt vorbehalten.
+
+18
+
+162.1
 3
+
 Das Verwaltungsgericht erstellt ein Register über die Angaben gemäss
 Abs. 1 und sorgt dafür, dass die entsprechenden Informationen in elektronischer Form öffentlich zugänglich gemacht werden. Es wacht über die Einhaltung der Offenlegungspflichten.
 § 56
@@ -781,9 +796,6 @@ Das Verwaltungsgericht kann im Rahmen seiner Geschäftsordnung Kammern bilden, d
 3
 Die Geschäftsordnung legt fest, welche Entscheide oder Verfügungen der
 Vorsitzende oder ein anderes Mitglied des Verwaltungsgerichtes in Einzelkompetenz treffen kann. *
-18
-
-162.1
 § 57
 Beratung und Stimmpflicht
 1
@@ -808,6 +820,9 @@ Das Verwaltungsgericht steht unter der Oberaufsicht des Kantonsrates.
 Über seine Amtsführung erstattet das Verwaltungsgericht dem Kantonsrat
 alle zwei Jahre Bericht.
 
+19
+
+162.1
 4.2. Die Verwaltungsgerichtsbeschwerde im Allgemeinen
 § 61
 Generalklausel
@@ -820,10 +835,6 @@ sowie der Ombudsperson.
 2
 Bei Zustimmung des Beschwerdeführers kann der Regierungsrat eine Verwaltungsstreitsache unter Verzicht auf einen Entscheid an das Verwaltungsgericht zur direkten Beurteilung überweisen; der Regierungsrat kann zur
 Beschwerde Stellung nehmen und Anträge einreichen.
-
-19
-
-162.1
 § 62 *
 Beschwerdeberechtigung
 1
@@ -847,6 +858,9 @@ die Nichtanwendung und die unrichtige Anwendung eines Rechtssatzes;
 die unrichtige rechtliche Beurteilung einer Tatsache;
 3.
 der Missbrauch oder die Überschreitung des Ermessens;
+20
+
+162.1
 4.
 die Verletzung einer wesentlichen Form- oder Verfahrensvorschrift;
 5.
@@ -864,10 +878,6 @@ Beschwerdefrist
 1
 Soweit das kantonale oder eidgenössische Recht keine andere Frist vorschreibt, ist die Verwaltungsgerichtsbeschwerde innert 30 Tagen nach der
 Mitteilung des weiterziehbaren Entscheides beim Verwaltungsgericht einzureichen.
-
-20
-
-162.1
 § 65
 Beschwerdeschrift
 1
@@ -892,14 +902,19 @@ Beschwerdeverfahren – Vorprüfung
 1
 Der Präsident des Verwaltungsgerichtes prüft die eingehenden Beschwerden und setzt dem Beschwerdeführer zur Verbesserung allfälliger Mängel
 eine Nachfrist an.
+
+21
+
+162.1
 2
+
 Kann auf eine Beschwerde nicht eingetreten werden oder erweist sie sich
 als offensichtlich unbegründet, so entscheidet das Gericht ohne Weiterungen.
 § 68
 Beschwerdeverfahren – Schriftenwechsel
 1
 Die Parteien erhalten Gelegenheit zur schriftlichen Vernehmlassung. Das
-Verwaltungsgericht kann einen weiteren Schriftenwechsel oder eine mündliche Verhandlung anordnen.1) *
+Verwaltungsgericht kann einen weiteren Schriftenwechsel oder eine mündliche Verhandlung anordnen.14) *
 § 69
 Beschwerdeverfahren – Beweiserhebungen
 1
@@ -907,19 +922,9 @@ Das Verwaltungsgericht kann die zur Abklärung des Sachverhaltes erforderlichen 
 2
 Alle kantonalen und gemeindlichen Verwaltungsstellen sind gegenüber
 dem Verwaltungsgericht auskunftspflichtig.
-1)
-
-Delegation an die instruierende Direktion für die Erstellung der Vernehmlassung und die
-Vertretung des Regierungsrats als Vorinstanz (§ 3 Abs. 6 der Delegationsverordnung
-(DelV) vom 28. November 2017, BGS 153.3).
-
-21
-
-162.1
+3
 Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer
 Abordnung oder einem Mitglied des Gerichtes übertragen werden.
-3
-
 § 70
 Beschwerdeverfahren – Schlussverhandlung
 1
@@ -934,6 +939,16 @@ Gründen die Öffentlichkeit ausschliesst.
 1
 Das Verwaltunsgericht überprüft die Beschwerde im Rahmen der gestellten Rechtsbegehren. Es darf den vorinstanzlichen Entscheid nicht zum
 Nachteil des Beschwerdeführers abändern, hat jedoch den Fall an die Vorinstanz zur Neubeurteilung zurückzuweisen, wenn es findet, dass der Entscheid zu Ungunsten des Beschwerdeführers abgeändert werden muss.
+
+14)
+
+22
+
+Delegation an die instruierende Direktion für die Erstellung der Vernehmlassung und die
+Vertretung des Regierungsrats als Vorinstanz (§ 3 Abs. 6 der Delegationsverordnung
+(DelV) vom 28. November 2017, BGS 153.3).
+
+162.1
 § 72
 Urteil
 1
@@ -951,9 +966,6 @@ Vollstreckung
 Urteile des Verwaltungsgerichtes sind mit ihrer Mitteilung vollziehbar;
 vorbehalten bleiben abweichende Vorschriften des Bundesrechts.
 
-22
-
-162.1
 4.3. Besondere Verfahren
 4.3.1. Steuerstreitigkeiten
 § 74
@@ -962,7 +974,7 @@ Nach kantonalem und gemeindlichem Recht
 Das Verwaltungsgericht ist die kantonale Rekursbehörde in kantonalen
 und gemeindlichen Steuersachen.
 2
-Für den Steuerrekurs gelten die besondern Bestimmungen des Steuergesetzes1).
+Für den Steuerrekurs gelten die besondern Bestimmungen des Steuergesetzes15).
 § 75
 Nach Bundesrecht
 1
@@ -972,6 +984,14 @@ Bundesrecht eine kantonale Rechtsmittelinstanz vorsieht.
 Die Beschwerden werden, unter Vorbehalt abweichender und ergänzender
 Vorschriften des Bundesrechtes, wie kantonale Steuerstreitigkeiten behandelt.
 
+15)
+
+Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons- und Gemeindesteuern (BGS
+632.1).
+
+23
+
+162.1
 4.3.2. Streitigkeiten vorwiegend vermögensrechtlicher Art nach
 kantonalem und eidgenössischem Recht
 § 76
@@ -980,26 +1000,12 @@ Kantonales Recht
 Das Verwaltungsgericht beurteilt letztinstanzlich Streitigkeiten vorwiegend vermögensrechtlicher Art nach kantonalem Recht, insbesondere:
 1.
 Beschwerden gegen Verfügungen der Familienausgleichskassen nach
-dem Gesetz über die Kinderzulagen2);
+dem Gesetz über die Kinderzulagen16);
 2. * Beschwerden gegen Entscheide der Schätzungskommission nach dem
-Planungs- und Baugesetz3).
+Planungs- und Baugesetz17).
 3. * …
 4. * …
 5. * …
-
-1)
-
-2)
-3)
-
-Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons- und Gemeindesteuern (BGS
-632.1).
-BGS 844.4
-BGS 721.11
-
-23
-
-162.1
 § 77
 Bundesrecht
 1
@@ -1018,9 +1024,6 @@ Vorbehalten bleiben abweichende und ergänzende Vorschriften des Bundesrechtes.
 …
 
 4.3.4. … *
-
-24
-
 § 79a *
 
 …
@@ -1033,6 +1036,15 @@ Vorbehalten bleiben abweichende und ergänzende Vorschriften des Bundesrechtes.
 
 …
 
+16)
+17)
+
+24
+
+BGS 844.4
+BGS 721.11
+
+162.1
 § 79d *
 
 …
@@ -1053,7 +1065,6 @@ Vorbehalten bleiben abweichende und ergänzende Vorschriften des Bundesrechtes.
 
 …
 
-162.1
 4.4. Die verwaltungsgerichtliche Klage
 § 80
 
@@ -1080,7 +1091,15 @@ vermögensrechtliche Ansprüche Privater gegen Kanton oder Gemeinden, soweit sie
 Streitigkeiten aus Konzessionen zwischen einer Körperschaft des öffentlichen Rechts und dem Konzessionär oder zwischen Konzessionären unter sich;
 4.
 Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach dem Bundesgesetz über die
-Nutzbarmachung der Wasserkräfte.1)
+Nutzbarmachung der Wasserkräfte.18)
+
+18)
+
+BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+
+25
+
+162.1
 § 82
 Zuständigkeit – Versicherungsstreitigkeiten
 1
@@ -1096,17 +1115,9 @@ einen Antrag und eine Begründung enthalten.
 Genügt die Klageschrift diesen Erfordernissen nicht, so wird dem Kläger
 eine kurze Frist zur Behebung des Mangels angesetzt unter der Androhung,
 dass sonst auf die Klage nicht eingetreten wird.
-1)
-
-BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
-
-25
-
-162.1
+3
 Die Beweismittel, auf die sich der Kläger beruft, sind zu bezeichnen und
 soweit möglich der Klageschrift beizufügen.
-3
-
 § 84
 Verfahren – Schriftenwechsel
 1
@@ -1132,6 +1143,9 @@ Verfahren – Ergänzende Vorschriften
 1
 Die Vorschriften über die Verwaltungsgerichtsbeschwerde sind sinngemäss anzuwenden.
 
+26
+
+162.1
 4.5. Die Revision
 § 87
 Voraussetzungen
@@ -1144,9 +1158,6 @@ den Entscheid eingewirkt wurde. Die Verurteilung durch den Strafrichter ist nich
 kann der Beweis auf andere Weise erbracht werden;
 2.
 wenn der Gesuchsteller nachträglich neue erhebliche Tatsachen erfährt oder entscheidende Beweismittel auffindet, die er trotz zumutbarer Sorgfalt im früheren Verfahren nicht rechtzeitig beibringen konnte.
-26
-
-162.1
 § 88
 Frist
 1
@@ -1165,6 +1176,9 @@ Entscheid
 Wenn die Voraussetzungen für eine Revision erfüllt sind, hebt das Verwaltungsgericht das angefochtene Urteil auf und entscheidet neu über die
 Sache.
 
+27
+
+162.1
 5. Vollstreckung
 § 92
 Grundsatz
@@ -1179,15 +1193,7 @@ befugt, die Vollstreckung einer ihr unterstellten Behörde zu übertragen.
 Geld- und Sicherheitsleistungen
 1
 Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide von Verwaltungsbehörden stehen vollstreckbaren gerichtlichen Urteilen im Sinne
-von Art. 80 des Schuldbetreibungs- und Konkursgesetzes1) gleich.
-
-1)
-
-BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
-
-27
-
-162.1
+von Art. 80 des Schuldbetreibungs- und Konkursgesetzes19) gleich.
 § 95
 Sonstige Leistungen
 1
@@ -1206,33 +1212,32 @@ Strafen
 Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
 2
 Enthält der angewendete Erlass keine Strafbestimmungen, so kann die in
-Art. 292 des Schweizerischen Strafgesetzbuches 1) vorgesehene Strafe angedroht werden. *
+Art. 292 des Schweizerischen Strafgesetzbuches20) vorgesehene Strafe angedroht werden. *
 
+19)
+20)
+
+28
+
+BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
+SR 311.0
+
+162.1
 6. Schluss- und Übergangsbestimmungen
 6.1. Änderung bisherigen Rechts
 § 97
 1
-Folgende Erlasse werden geändert:2)
+Folgende Erlasse werden geändert:21)
 § 98
 Generalklausel
 1
-Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat 3) gelten als Hinweise auf das
+Hinweise in der geltenden Gesetzgebung auf das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat22) gelten als Hinweise auf das
 vorliegende Gesetz.
 2
 Wo in der geltenden Gesetzgebung die kantonale Rekurskommission oder
 die Steuerrekurskommission genannt werden, sind diese Ausdrücke durch
 «Verwaltungsgericht» zu ersetzen.
-1)
-2)
-3)
 
-28
-
-SR 311.0
-Die Änderungen wurden in die einzelnen Erlasse publiziert.
-G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
-
-162.1
 6.2. Aufgehobene Erlasse
 § 99
 1
@@ -1240,19 +1245,34 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in
 Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 1.
 das Gesetz über das Beschwerdeverfahren vor dem Regierungsrat vom
-25. April 19491);
+25. April 194923);
 2.
-die Verordnung über das Verfahren vor der kantonalen Rekurskommission vom 30. Januar 19622);
+die Verordnung über das Verfahren vor der kantonalen Rekurskommission vom 30. Januar 196224);
 3.
 die Verordnung über die Organisation und das Verfahren des kantonalen Versicherungsgerichtes in Militärversicherungssachen vom
-23. Dezember 19493).
+23. Dezember 194925).
 
 6.3. Übergangsbestimmungen
 § 100
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 1977 in Kraft.
-2 4)
+21)
+
+Die Änderungen wurden in die einzelnen Erlasse publiziert.
+G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
+23)
+G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
+24)
+GS 18, 247
+25)
+GS 16, 359
+22)
+
+29
+
+162.1
+2 26)
 
 § 101
 Anhängige Verfahren
@@ -1266,20 +1286,6 @@ Für den Weiterzug solcher Entscheide gelten die Vorschriften dieses Gesetzes.
 Auflösung der Rekurskommission
 1
 Auf den 1. Januar 1977 gehen alle vor der kantonalen Steuer-Rekurskommission beziehungsweise Rekurskommission pendenten Fälle auf das Verwaltungsgericht über, womit die beiden Kommissionen aufgelöst sind.
-
-1)
-2)
-3)
-4)
-
-G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
-GS 18, 247
-GS 16, 359
-Gegenstandslose UeB.
-
-29
-
-162.1
 § 103
 Rechtsmittelfristen
 1
@@ -1288,20 +1294,22 @@ abgelaufen sind, richten sich nach dem für den Rechtsuchenden günstigeren
 Recht.
 § 104
 
-Volksabstimmung2)
+Volksabstimmung27)
 
 Angenommen in der Volksabstimmung vom 13. Juni 1976 (GS 20, 726).
 
-2)
+26)
+27)
 
 30
 
 Gegenstandslose UeB.
+Gegenstandslose UeB.
 
 162.1
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 01.04.1976
 28.06.1982
 28.06.1982
@@ -1494,7 +1502,7 @@ GS 29, 933
 31
 
 162.1
-Beschlussdatum
+Beschluss
 28.08.2008
 28.08.2008
 28.08.2008
@@ -1702,7 +1710,7 @@ GS 2017/075
 GS 2017/075
 
 162.1
-Beschlussdatum
+Beschluss
 28.11.2017
 28.11.2017
 28.11.2017
@@ -1716,6 +1724,10 @@ Beschlussdatum
 25.08.2022
 25.08.2022
 25.08.2022
+27.10.2022
+27.10.2022
+27.10.2022
+27.10.2022
 
 Inkrafttreten
 01.01.2018
@@ -1731,6 +1743,10 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+13.01.2023
+13.01.2023
+13.01.2023
+13.01.2023
 
 Element
 § 51 Abs. 2
@@ -1746,6 +1762,10 @@ Element
 § 53 Abs. 3
 § 53 Abs. 4
 § 53 Abs. 5
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22a
 
 Änderung
 geändert
@@ -1760,6 +1780,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
 eingefügt
 
 GS Fundstelle
@@ -1776,6 +1800,10 @@ GS 2022/058
 GS 2022/058
 GS 2022/058
 GS 2022/058
+GS 2023/001
+GS 2023/001
+GS 2023/001
+GS 2023/001
 
 33
 
@@ -1804,7 +1832,11 @@ Titel 2.2a.
 § 21 Abs. 1a
 § 21 Abs. 2
 § 21a
+§ 22
+§ 22 Abs. 1
 § 22 Abs. 2
+§ 22 Abs. 2
+§ 22a
 § 24 Abs. 3
 § 25
 § 27 Abs. 2
@@ -1815,14 +1847,10 @@ Titel 2.2a.
 § 28 Abs. 2a
 § 28 Abs. 4
 § 33 Abs. 1
-§ 40
-§ 40 Abs. 1
-§ 41
-§ 46
 
 34
 
-Beschlussdatum
+Beschluss
 01.04.1976
 30.10.2014
 30.10.2014
@@ -1844,7 +1872,11 @@ Beschlussdatum
 30.10.2014
 29.01.1998
 28.08.2008
+27.10.2022
+27.10.2022
 28.06.1990
+27.10.2022
+27.10.2022
 26.11.1998
 28.08.2008
 28.08.2008
@@ -1855,10 +1887,6 @@ Beschlussdatum
 31.01.2019
 26.11.1998
 26.11.1998
-28.08.2008
-23.05.2013
-28.08.2008
-28.11.2017
 
 Inkrafttreten
 01.01.1977
@@ -1882,7 +1910,11 @@ Inkrafttreten
 01.01.2016
 01.07.1998
 01.01.2009
+13.01.2023
+13.01.2023
 01.01.1991
+13.01.2023
+13.01.2023
 01.01.2000
 01.01.2009
 01.01.2009
@@ -1893,10 +1925,6 @@ Inkrafttreten
 13.04.2019
 01.01.2000
 01.01.2000
-01.01.2009
-03.08.2013
-01.01.2009
-01.01.2018
 
 Änderung
 Erstfassung
@@ -1920,21 +1948,21 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-totalrevidiert
 Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
 
 GS Fundstelle
 GS 20, 693
@@ -1958,7 +1986,11 @@ GS 29, 933
 GS 2015/046
 GS 26, 45
 GS 29, 933
+GS 2023/001
+GS 2023/001
 GS 23, 621
+GS 2023/001
+GS 2023/001
 GS 26, 423
 GS 29, 933
 GS 29, 933
@@ -1969,13 +2001,13 @@ GS 2019/023
 GS 2019/023
 GS 26, 423
 GS 26, 423
-GS 29, 933
-GS 2013/042
-GS 29, 933
-GS 2017/075
 
 162.1
 Element
+§ 40
+§ 40 Abs. 1
+§ 41
+§ 46
 § 47
 § 49
 § 50
@@ -2011,12 +2043,12 @@ Titel 4.3.4.
 Titel 4.3.4.
 § 79a
 § 79a
-§ 79b
-§ 79b
-§ 79c
-§ 79c
 
-Beschlussdatum
+Beschluss
+28.08.2008
+23.05.2013
+28.08.2008
+28.11.2017
 28.11.2017
 28.09.2006
 28.09.2006
@@ -2052,12 +2084,12 @@ Beschlussdatum
 26.01.2012
 28.06.1982
 26.01.2012
-28.06.1982
-26.01.2012
-28.06.1982
-26.01.2012
 
 Inkrafttreten
+01.01.2009
+03.08.2013
+01.01.2009
+01.01.2018
 01.01.2018
 16.12.2006
 16.12.2006
@@ -2093,12 +2125,12 @@ Inkrafttreten
 01.01.2013
 01.07.1982
 01.01.2013
-01.07.1982
-01.01.2013
-01.07.1982
-01.01.2013
 
 Änderung
+totalrevidiert
+geändert
+totalrevidiert
+Titel geändert
 Titel geändert
 aufgehoben
 aufgehoben
@@ -2134,12 +2166,12 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
 
 GS Fundstelle
+GS 29, 933
+GS 2013/042
+GS 29, 933
+GS 2017/075
 GS 2017/075
 GS 28, 883
 GS 28, 883
@@ -2175,15 +2207,15 @@ GS 22, 211
 GS 31, 441
 GS 22, 211
 GS 31, 441
-GS 22, 211
-GS 31, 441
-GS 22, 211
-GS 31, 441
 
 35
 
 162.1
 Element
+§ 79b
+§ 79b
+§ 79c
+§ 79c
 § 79d
 § 79d
 § 79e
@@ -2200,7 +2232,11 @@ Element
 
 36
 
-Beschlussdatum
+Beschluss
+28.06.1982
+26.01.2012
+28.06.1982
+26.01.2012
 28.06.1982
 26.01.2012
 28.06.1982
@@ -2220,6 +2256,10 @@ Inkrafttreten
 01.01.2013
 01.07.1982
 01.01.2013
+01.07.1982
+01.01.2013
+01.07.1982
+01.01.2013
 01.01.2009
 01.07.1982
 01.01.2013
@@ -2235,6 +2275,10 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -2246,6 +2290,10 @@ aufgehoben
 geändert
 
 GS Fundstelle
+GS 22, 211
+GS 31, 441
+GS 22, 211
+GS 31, 441
 GS 22, 211
 GS 31, 441
 GS 22, 211
