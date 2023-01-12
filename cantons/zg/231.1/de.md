@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "231.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2013-07-13"
-source: "https://bgs.zg.ch/api/de/texts_of_law/231.1/versions/1179/show_as_json"
+version: "2023-01-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/231.1/versions/2405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20353"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-Vom 30. Januar 1997 (Stand 13. Juli 2013)
+Vom 30. Januar 1997 (Stand 13. Januar 2023)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -55,13 +55,13 @@ beschliesst:
 
 ###### § 5 Fähigkeitszeugnis
 
-<sup>1</sup> Das Fähigkeitszeugnis wird in der Regel auf Grund einer von der Bewerberin oder vom Bewerber abgelegten Prüfung ausgestellt.
+<sup>1</sup> Das Fähigkeitszeugnis wird in der Regel aufgrund der von der Bewerberin oder vom Bewerber bestandenen eidgenössischen Berufsprüfung Fachfrau/Fachmann Betreibung und Konkurs, Fachrichtung Betreibung, ausgestellt. \*
 
-<sup>2</sup> Die Aufsichtsbehörde kann Personen, die über gleichwertige Prüfungsausweise verfügen oder sich in anderer Weise über ihre fachliche Befähigung ausgewiesen haben, die Prüfung ganz oder teilweise erlassen.
+<sup>2</sup> Die Aufsichtsbehörde kann das Fähigkeitszeugnis auch Personen ausstellen, die über vergleichbare Prüfungsausweise verfügen oder sich in anderer Weise über ihre fachliche Befähigung ausgewiesen haben. \*
 
-<sup>3</sup> Die Aufsichtsbehörde erlässt eine Prüfungsverordnung, setzt die Prüfungsgebühr fest und wählt eine Prüfungskommission, in der die Betreibungsbeamtinnen bzw. -beamten angemessen vertreten sind.
+<sup>3</sup> … \*
 
-<sup>4</sup> Gegen Entscheide der Prüfungskommission kann innert 10 Tagen Beschwerde bei der Aufsichtsbehörde erhoben werden. Entscheide über Prüfungsergebnisse werden von der Aufsichtsbehörde nur auf Ermessensmissbrauch und die Verletzung wesentlicher Form- oder Verfahrensvorschriften überprüft. \*
+<sup>4</sup> … \*
 
 ###### § 6 Anstellungsverhältnis und Entschädigung
 
@@ -83,9 +83,9 @@ beschliesst:
 
 ###### § 8 Ernennung
 
-<sup>1</sup> Der Regierungsrat ernennt die Konkursbeamtin oder den Konkursbeamten und die Stellvertreterin oder den Stellvertreter.
+<sup>1</sup> Der Regierungsrat ernennt die Amtsleitung des Konkursamts. \*
 
-<sup>2</sup> Der Regierungsrat orientiert die Aufsichtsbehörde über diese Ernennungen.
+<sup>2</sup> Der Regierungsrat orientiert die Aufsichtsbehörde über diese Ernennung. \*
 
 ###### § 9 Anstellungsverhältnis
 
@@ -212,6 +212,12 @@ GS 25, 553
 | 02.05.2013 | 13.07.2013 | § 10 | Titel geändert | GS 2013/035 |
 | 02.05.2013 | 13.07.2013 | § 10 Abs. 1 | geändert | GS 2013/035 |
 | 02.05.2013 | 13.07.2013 | § 10 Abs. 2 | eingefügt | GS 2013/035 |
+| 27.10.2022 | 13.01.2023 | § 5 Abs. 1 | geändert | GS 2023/002 |
+| 27.10.2022 | 13.01.2023 | § 5 Abs. 2 | geändert | GS 2023/002 |
+| 27.10.2022 | 13.01.2023 | § 5 Abs. 3 | aufgehoben | GS 2023/002 |
+| 27.10.2022 | 13.01.2023 | § 5 Abs. 4 | aufgehoben | GS 2023/002 |
+| 27.10.2022 | 13.01.2023 | § 8 Abs. 1 | geändert | GS 2023/002 |
+| 27.10.2022 | 13.01.2023 | § 8 Abs. 2 | geändert | GS 2023/002 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -219,7 +225,13 @@ GS 25, 553
 |---|---|---|---|---|
 | Erlass | 30.01.1997 | 01.01.1997 | Erstfassung | GS 25, 553 |
 | Ingress | 02.05.2013 | 13.07.2013 | geändert | GS 2013/035 |
+| § 5 Abs. 1 | 27.10.2022 | 13.01.2023 | geändert | GS 2023/002 |
+| § 5 Abs. 2 | 27.10.2022 | 13.01.2023 | geändert | GS 2023/002 |
+| § 5 Abs. 3 | 27.10.2022 | 13.01.2023 | aufgehoben | GS 2023/002 |
 | § 5 Abs. 4 | 26.08.2010 | 01.01.2011 | eingefügt | GS 30, 619 |
+| § 5 Abs. 4 | 27.10.2022 | 13.01.2023 | aufgehoben | GS 2023/002 |
+| § 8 Abs. 1 | 27.10.2022 | 13.01.2023 | geändert | GS 2023/002 |
+| § 8 Abs. 2 | 27.10.2022 | 13.01.2023 | geändert | GS 2023/002 |
 | § 10 | 02.05.2013 | 13.07.2013 | Titel geändert | GS 2013/035 |
 | § 10 Abs. 1 | 02.05.2013 | 13.07.2013 | geändert | GS 2013/035 |
 | § 10 Abs. 2 | 02.05.2013 | 13.07.2013 | eingefügt | GS 2013/035 |
