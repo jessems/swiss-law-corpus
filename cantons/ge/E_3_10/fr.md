@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/218461/fr"
+version: "2023-01-14"
+source: "https://www.lexfind.ch/tolv/225102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31369"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2018
+Dernières modifications au 14 janvier 2023
 
 Loi sur le Tribunal des
 prud’hommes
@@ -72,14 +72,17 @@ L’élection des juges prud’hommes, des juges conciliateurs et des juges conc
 la loi sur l’exercice des droits politiques, du 15 octobre 1982.
 
 Chapitre II
+Art. 3
 
 Organisation interne
+
+Groupes professionnels
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
-Art. 3
-Groupes professionnels
-1 Les juges prud’hommes forment 5 groupes professionnels correspondant aux domaines d’activité (de
+1 Les
+
+juges prud’hommes forment 5 groupes professionnels correspondant aux domaines d’activité (de
 l’employeur) suivants :
 a) groupe 1 : agriculture et paysagisme; conciergerie et nettoyage; bâtiment et matériaux de construction
 (gros œuvre, second œuvre, travaux publics, métallurgie du bâtiment, toute autre profession touchant au
@@ -124,9 +127,6 @@ il est procédé à l’élection à bulletin secret.
 4 Le président et le vice-président du groupe, de même que les autres présidents de tribunal, doivent être
 titulaires d'un brevet d'avocat ou au bénéfice d’une formation spécifique attestée par un brevet dont les
 modalités sont fixées par le règlement.
-5 Sont ensuite élus selon le même mode de scrutin, pour la durée de la législature, les juges prud’hommes
-rattachés à la chambre des prud’hommes de la Cour de justice. En cas de vacance en cours de législature, il
-est pourvu aux remplacements nécessaires selon la même procédure. (4)
 Art. 6A(5)
 
 Réunion constitutive des juges conciliateurs et des juges conciliateurs-assesseurs et
@@ -134,18 +134,17 @@ Réunion constitutive des juges conciliateurs et des juges conciliateurs-assesse
 1 Après la prestation de serment et au plus tard dans la quinzaine qui suit, les juges conciliateurs et les juges
 conciliateurs-assesseurs tiennent une séance constitutive. Ils élisent un président, ainsi qu’un suppléant, choisis
 parmi les juges conciliateurs.
-2 Le président est élu pour une période d’un an, renouvelable.
-3 A l’expiration de son mandat annuel, le président convoque les juges conciliateurs et les juges conciliateursassesseurs. Il est procédé à l’élection du président.
+2 Le président et son suppléant sont élus pour une période d’un an, renouvelable. (6)
+3 A l’expiration de son mandat annuel, le président convoque les juges conciliateurs et les juges conciliateursassesseurs. Il est procédé à l’élection du président et de son suppléant. (6)
 Art. 7(5)
-
 Collège des présidents et vice-présidents de groupe
+1 Le collège des présidents et vice-présidents de groupe réunit les présidents et vice-présidents de groupe et
+le président des juges conciliateurs et des juges conciliateurs-assesseurs.
+2 Le collège constitue la séance plénière du tribunal au sens de l’article 30 de la loi sur l’organisation judiciaire.
+
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
-1 Le collège des présidents et vice-présidents de groupe réunit les présidents et vice-présidents de groupe et
-
-le président des juges conciliateurs et des juges conciliateurs-assesseurs.
-2 Le collège constitue la séance plénière du tribunal au sens de l’article 30 de la loi sur l’organisation judiciaire.
 Art. 8
 
 Election annuelle du président de groupe, du vice-président de groupe et des présidents de
@@ -205,15 +204,15 @@ autre groupe que le sien.
 le tribunal comprend au moins une personne de chaque sexe.
 5 Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé d’un
 président ou vice-président de groupe, d’un juge prud’homme employeur et d’un juge prud’homme salarié. Les
-Source SILGENEVE PUBLIC, 3
-
-rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
 juges prud’hommes employeurs et salariés sont pris parmi les assesseurs et suppléants de la Chambre des
 relations collectives de travail, au sens de l’article 5.(4)
 
 Titre II
 
 Procédure
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
 
 Art. 13
 Dispositions applicables
@@ -273,10 +272,6 @@ Formation continue des présidents de tribunal
 2 Cette dernière inclut les spécificités liées à la loi fédérale sur l’égalité entre femmes et hommes, du
 24 mars 1995.
 
-Source SILGENEVE PUBLIC, 4
-
-rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
-
 Chapitre II
 
 Greffe
@@ -285,6 +280,10 @@ Art. 21
 Greffe
 1 Le tribunal dispose d’un greffe chargé de l’autorité de conciliation et du tribunal.
 2 Les articles 35 à 37 de la loi sur l’organisation judiciaire sont applicables. (2)
+Source SILGENEVE PUBLIC, 4
+
+rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
+
 Art. 22
 Tâches du greffe
 1 Le greffe assume les tâches qui lui sont confiées par la loi et par le règlement du tribunal.
@@ -337,26 +336,49 @@ Modification du 25 novembre 2016
 5 La fonction des conciliateurs et conciliateurs-assesseurs en activité lors de l’entrée en vigueur de la loi 11958,
 du 25 novembre 2016, prend fin le 31 décembre 2017.(5)
 6 Les modifications découlant de cette loi ne sont pas applicables aux conciliateurs et aux conciliateursassesseurs en activité lors de son entrée en vigueur.(5)
+Modification du 3 novembre 2022
+7 L’élection générale des juges prud'hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du
+Tribunal des prud'hommes organisées en 2023 pour le mandat débutant le 1er janvier 2024 ainsi que l'ensemble
+des opérations préalables nécessaires à leur organisation se feront sur la base de 4 groupes professionnels
+correspondant aux domaines d’activité suivants :
+a) groupe 1 : agriculture et paysagisme; conciergerie et nettoyage; bâtiment et matériaux de construction
+(gros œuvre, second œuvre, travaux publics, métallurgie du bâtiment, toute autre profession touchant au
+bâtiment, y compris le ramonage et la machinerie du bâtiment); architecture et ingénierie; industrie et
+artisanat non alimentaire (horlogerie, bijouterie, joaillerie et orfèvrerie); industrie métallurgique; mécanique,
+mécanique de précision, garages et carrosseries à l'exception de la vente; électronique; instruments
+d’optique; habillement et cuir; imprimerie et édition;
+Source SILGENEVE PUBLIC, 5
+
+rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
+b) groupe 2 : hôtellerie, cafés et restaurants; artisanat et industrie alimentaire; commerce et distribution;
+négoce; transports et voyages; coiffure et soins esthétiques;
+c) groupe 3 : banques, assurances et sociétés de services; sociétés financières et de sécurité; gestion
+immobilière et courtage immobilier; employés d’administrations publiques, d’établissements ou de
+fondations de droit public, dans la mesure où leur activité ne ressortit pas à un autre groupe;
+d) groupe 4 : professions diverses non comprises dans les autres groupes, notamment : établissements et
+professions médicales et paramédicales; droguerie et industrie pharmaceutique; professions juridiques;
+agents intermédiaires; professions artistiques; enseignement et formation; presse et autres médias;
+informatique; publicité; relations publiques; économie domestique et aides à domicile.
+Les juges prud’hommes appartiennent au groupe professionnel correspondant à leur activité, à leur formation
+ou à leur expérience professionnelle.(6)
 Art. 28
 Clause abrogatoire
 La loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999, est abrogée.
 Art. 29
 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-Source SILGENEVE PUBLIC, 5
-
-rsGE E 3 10: Loi sur le Tribunal des prud’hommes (LTPH)
 
 RSG
+E 3 10
 
 Intitulé
 
-E 3 10
-L sur le Tribunal des prud’hommes
+L sur le Tribunal des
+prud’hommes
 Modifications :
 1. n.t. : 7, 11/1, 11/3, 21/2
-2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4,
-12/5, 27/4;
+2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f,
+11/4, 12/5, 27/4;
 n.t. : 5, 16;
 a. : 21/2 (d. : 21/3 >> 21/2)
 3. n.t. : 13/2, 24/2
@@ -365,6 +387,7 @@ n.t. : 5, 6/1, 6/5, 11/4, 12/5
 5. n. : 6A, 10/4, 27/5, 27/6;
 n.t. : 2, 4, 6 (note), 7, 8/1, 9/1, 18/a, 18/d;
 n.t. : 11/1, 11/2, 11/3, 14
+6. n. : 27/7; n.t. : 6A/2, 6A/3; a. : 6/5
 
 Date
 d'adoption
@@ -391,6 +414,10 @@ vigueur
 25.11.2016
 
 28.01.2017
+
+03.11.2022
+
 01.01.2018
+14.01.2023
 
 Source SILGENEVE PUBLIC, 6
