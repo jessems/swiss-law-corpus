@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/1"
 title: "Verordnung des EJPD vom 4. Dezember 2018 über den Betrieb von Zentren des Bundes und Unterkünften an den Flughäfen"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20190301/de/xml/fedlex-data-admin-ch-eli-cc-2019-1-20190301-de-xml-1.xml"
+version: "2023-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230115/de/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230115-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EJPD<br>über den Betrieb von Zentren des Bundes und Unterkünften an den Flughäfen
 
-vom 4. Dezember 2018 (Stand am 1. März 2019)
+vom 4. Dezember 2018 (Stand am 15. Januar 2023)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -51,23 +51,25 @@ Folgenden Personen wird der Zutritt zu den Zentren des Bundes und den Unterkünf
 
 <sup>3</sup> Das SEM kann auf Anfrage weiteren Personen, insbesondere Vertreterinnen und Vertretern von Hilfswerken, Zutritt zu den Zentren des Bundes gewähren. In den Unterkünften an den Flughäfen entscheidet das SEM in Absprache mit den Flughafenbehörden. Es berücksichtigt dabei die Interessen und die Privatsphäre der Asylsuchenden und Schutzbedürftigen sowie das öffentliche Interesse an einem geordneten Betrieb.
 
-###### Art. 4 Durchsuchung und Abnahme von Gegenständen
+###### Art. 4[^4] Durchsuchung und Abnahme von Gegenständen
 
-<sup>1</sup>
+<sup>1</sup> Das Sicherheitspersonal des vom SEM beauftragten Leistungserbringers kann Asylsuchende und Schutzbedürftige sowie deren mitgeführte Sachen mit deren Einverständnis zur Gewährleistung oder Wiederherstellung der Sicherheit und Ordnung, zum Schutz der Privatsphäre anderer Personen sowie zur Durchführung des Verfahrens nach AsylG in den Zentren des Bundes und den Unterkünften an den Flughäfen durchsuchen.
 
-Das Sicherheitspersonal kann Asylsuchende und Schutzbedürftige sowie deren mitgeführte Sachen zur Gewährleistung oder Wiederherstellung der Sicherheit und Ordnung, zum Schutz der Privatsphäre anderer Personen sowie zur Durchführung der Asylverfahren in den Zentren des Bundes und den Unterkünften an den Flughäfen auf die folgenden Gegenstände und Unterlagen hin durchsuchen:
+<sup>1bis</sup>
+
+Die Durchsuchung bezweckt, folgende Gegenstände und Unterlagen sicherzustellen:
 
 - a. Reise- und Identitätspapiere;
 - b. verfahrensrelevante Unterlagen und Beweismittel;
-- c. Waffen, waffenähnliche und weitere gefährliche Gegenstände;
+- c. Waffen, Waffenzubehör und weitere gefährliche Gegenstände;
 - d. alkoholische Getränke und Betäubungsmittel;
-- e. Vermögenswerte im Sinne von Artikel 16 Absatz 1 der Asylverordnung 2 vom 11. August 1999[^4] über Finanzierungsfragen.
+- e. Vermögenswerte im Sinne von Artikel 16 Absatz 1 der Asylverordnung 2 vom 11. August 1999[^5].
 
-<sup>2</sup> Das Sicherheitspersonal kann die Gegenstände nach Absatz 1 sicherstellen oder vorübergehend einziehen; es stellt der betroffenen Person einen Beleg aus. Betäubungsmittel und verbotene Waffen werden umgehend der Polizei gemeldet und übergeben.
+<sup>2</sup> Das Sicherheitspersonal kann die Gegenstände nach Absatz 1<sup>bis</sup> sicherstellen; es stellt der betroffenen Person einen Beleg aus. Betäubungsmittel und Gegenstände nach Absatz 1<sup>bis</sup> Buchstabe c werden umgehend der Polizei gemeldet und übergeben.
 
-<sup>3</sup> Das SEM nimmt die eingezogenen Dokumente nach Absatz 1 Buchstaben a und b zu den Akten.
+<sup>3</sup> Das SEM nimmt die eingezogenen Dokumente nach Absatz 1<sup>bis</sup> Buchstaben a und b zu den Akten.
 
-<sup>4</sup> Vermögenswerte nach Absatz 1 Buchstabe e, die den Wert von 1000 Franken übersteigen, werden gegen Ausstellung eines Belegs abgenommen.
+<sup>4</sup> Vermögenswerte nach Absatz 1<sup>bis</sup> Buchstabe e, die den Wert von 1000 Franken übersteigen, werden gegen Ausstellung eines Belegs abgenommen.
 
 <sup>5</sup> Beim Austritt aus den Zentren des Bundes oder den Unterkünften an den Flughäfen werden die vorübergehend eingezogenen Gegenstände und Unterlagen zurückgegeben.
 
@@ -156,7 +158,9 @@ Die Zentren des Bundes, in welchen Asylverfahren durchgeführt werden, sind mit 
 
 <sup>2</sup> Die Besuchszeiten dauern täglich von 14.00 bis 20.00 Uhr. Das SEM kann die Besuchszeiten aus organisatorischen Gründen anpassen.
 
-<sup>3</sup> Besucherinnen und Besucher melden sich bei der Loge an und ab und weisen sich aus. Das Sicherheitspersonal kann sie auf gefährliche Gegenstände und Alkohol hin durchsuchen und diese bis zum Verlassen der Zentren des Bundes sicherstellen. Betäubungsmittel und verbotene Waffen werden umgehend der Polizei gemeldet und übergeben. Besucherinnen und Besucher dürfen nur von Personen gleichen Geschlechts durchsucht werden.
+<sup>3</sup> Besucherinnen und Besucher melden sich bei der Loge an und ab und weisen sich aus. Das Sicherheitspersonal des vom SEM beauftragten Leistungserbringers kann sie sowie deren mitgeführten Sachen mit deren Einverständnis auf gefährliche Gegenstände und Alkohol hin durchsuchen und diese bis zum Verlassen der Zentren des Bundes sicherstellen. Wird die Zustimmung zu einer Durchsuchung verweigert und kann eine Gefährdung der Sicherheit und Ordnung nicht ausgeschlossen werden, so wird der Zutritt in das Gebäude verwehrt.[^6]
+
+<sup>3bis</sup> Betäubungsmittel und Gegenstände nach Artikel 4 Absatz 1<sup>bis</sup> Buchstabe c werden umgehend der Polizei gemeldet und übergeben. Besucherinnen und Besucher dürfen nur von Personen gleichen Geschlechts durchsucht werden.[^7]
 
 <sup>4</sup> Die Besucherinnen und Besucher dürfen sich nur in den von der Hausordnung dafür bezeichneten Räumen aufhalten.
 
@@ -269,13 +273,31 @@ Die Disziplinarbehörde kann gegenüber Asylsuchenden und Schutzbedürftigen die
 
 <sup>2</sup> Die Disziplinarbeschwerde hat keine aufschiebende Wirkung. Die angefochtene Disziplinarmassnahme bleibt bis zum Entscheid der Leitung des Stabs Asyl des SEM wirksam. Dieser kann die Wirkung der angefochtenen Disziplinarmassnahme aufschieben, wenn die Disziplinarbeschwerde offensichtlich begründet ist.
 
-<sup>3</sup> Die Leitung des Stabs Asyl des SEM entscheidet unverzüglich. Der Entscheid wird kurz begründet und der betroffenen Person schriftlich mitgeteilt. Er kann nicht angefochten werden. Vorbehalten bleibt Artikel 25*a* des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^5].
+<sup>3</sup> Die Leitung des Stabs Asyl des SEM entscheidet unverzüglich. Der Entscheid wird kurz begründet und der betroffenen Person schriftlich mitgeteilt. Er kann nicht angefochten werden. Vorbehalten bleibt Artikel 25*a* des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^8].
+
+# 5a. Abschnitt:[^9] Vorübergehende Festhaltung zur Abwendung unmittelbarer Gefahr
+
+###### Art. 29a
+
+<sup>1</sup>
+
+Asylsuchende und Schutzbedürftige können zur Abwehr einer ernsten, unmittelbaren und nicht anders abwendbaren Gefahr auf Anordnung der Leitung des Zentrums des Bundes oder der Unterkunft am Flughafen nötigenfalls in einem dafür besonders ausgestatteten, überwachten und geschlossenen Raum innerhalb der Unterkunft vorübergehend festgehalten werden, wenn sie:
+
+- a. andere Personen erheblich gefährden;
+- b. sich selbst erheblich gefährden; oder
+- c. einen grösseren Sachschaden zu verursachen drohen.
+
+<sup>2</sup> Vor der vorübergehenden Festhaltung sind die zuständigen Polizeibehörden und bei Bedarf weitere zuständige Stellen zu informieren. Nach erfolgter Meldung kann die betroffene Person bis zum Eintreffen der zuständigen Polizeibehörden oder anderer zuständiger Stellen festgehalten werden. Treffen diese nicht innerhalb von zwei Stunden nach erfolgter Meldung ein, ist die vorübergehende Festhaltung zu beenden.
+
+<sup>3</sup> Zu Beginn der vorübergehenden Festhaltung ist die betroffene Person zu durchsuchen, und sämtliche gefährlichen oder nicht benötigten Gegenstände sind ihr abzunehmen. Während der vorübergehenden Festhaltung ist das persönliche Wohlbefinden der betroffenen Person zu überwachen.
+
+<sup>4</sup> Die Anordnung einer vorübergehenden Festhaltung ist bei Kindern und Jugendlichen, die das 15. Altersjahr noch nicht zurückgelegt haben, ausgeschlossen.
 
 # 6. Abschnitt: Schlussbestimmungen
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-Die Verordnung des EJPD vom 24. November 2007[^6] über den Betrieb von Unterkünften des Bundes im Asylbereich wird aufgehoben.
+Die Verordnung des EJPD vom 24. November 2007[^10] über den Betrieb von Unterkünften des Bundes im Asylbereich wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -284,6 +306,10 @@ Diese Verordnung tritt am 1. März 2019 in Kraft.
 [^1]: SR 142.31
 [^2]: SR 142.311
 [^3]: Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
-[^4]: SR 142.312
-[^5]: SR 172.021
-[^6]: [AS 2007 6621; 2013 3071; 2015 2051;2017 5887]
+[^4]: Fassung gemäss Ziff. I der V des EJPD vom 6. Dez. 2022, in Kraft seit 15. Jan. 2023 (AS 2022 852).
+[^5]: SR 142.312
+[^6]: Fassung gemäss Ziff. I der V des EJPD vom 6. Dez. 2022, in Kraft seit 15. Jan. 2023 (AS 2022 852).
+[^7]: Eingefügt durch Ziff. I der V des EJPD vom 6. Dez. 2022, in Kraft seit 15. Jan. 2023 (AS 2022 852).
+[^8]: SR 172.021
+[^9]: Eingefügt durch Ziff. I der V des EJPD vom 6. Dez. 2022, in Kraft seit 15. Jan. 2023 (AS 2022 852).
+[^10]: [AS 2007 6621; 2013 3071; 2015 2051;2017 5887]
