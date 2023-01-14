@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/1"
 title: "Ordonnance du DFJP du 4 décembre 2018 relative à l'exploitation des centres de la Confédération et des logements dans les aéroports"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20190301/fr/xml/fedlex-data-admin-ch-eli-cc-2019-1-20190301-fr-xml-1.xml"
+version: "2023-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230115/fr/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230115-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFJP<br>relative à l’exploitation des centres de la Confédération et des logements dans les aéroports
 
-du 4 décembre 2018 (Etat le 1<sup>er</sup> mars 2019)
+du 4 décembre 2018 (État le 15 janvier 2023)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -51,23 +51,25 @@ Les personnes suivantes sont autorisées à accéder aux centres de la Confédé
 
 <sup>3</sup> Le SEM peut, sur demande, autoriser d’autres personnes, notamment les représentants d’œuvres d’entraide, à accéder aux centres de la Confédération. S’agissant des logements dans les aéroports, le SEM rend sa décision en concertation avec les autorités aéroportuaires. À cet égard, il tient compte des intérêts et de la sphère privée des requérants d’asile et des personnes à protéger ainsi que de l’intérêt public au bon fonctionnement des lieux.
 
-###### Art. 4 Fouille et saisie d’objets
+###### Art. 4[^4] Fouille et saisie d’objets
 
-<sup>1</sup>
+<sup>1</sup> Pour garantir ou rétablir la sécurité et l’ordre, protéger la sphère privée d’autres personnes ou encore mener les procédures selon la LAsi dans les centres de la Confédération et les logements dans les aéroports, le personnel de sécurité du prestataire mandaté par le SEM est habilité à fouiller, moyennant leur accord, les requérants d’asile et les personnes à protéger, de même que leurs effets personnels.
 
-Pour maintenir ou rétablir la sécurité et l’ordre, protéger la sphère privée d’autres personnes ou encore mener les procédures d’asile dans les centres de la Confédération et les logements dans les aéroports, le personnel chargé de la sécurité est habilité à fouiller les requérants d’asile et les personnes à protéger, de même que leurs effets personnels, pour rechercher les objets et documents suivants:
+<sup>1bis</sup>
 
-- a. documents de voyage et pièces d'identité;
+La fouille vise à saisir les objets et documents suivants:
+
+- a. documents de voyage et pièces d’identité;
 - b. documents et moyens de preuve déterminants pour la procédure;
-- c. armes, instruments assimilables à des armes et autres objets dangereux;
+- c. armes, accessoires d’armes et autres objets dangereux;
 - d. boissons alcoolisées et stupéfiants;
-- e. valeurs patrimoniales au sens de l’art. 16, al. 1, de l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement[^4].
+- e. valeurs patrimoniales au sens de l’art. 16, al. 1, de l’ordonnance 2 du 11 août 1999 sur l’asile[^5].
 
-<sup>2</sup> Le personnel chargé de la sécurité peut saisir ou confisquer provisoirement les objets visés à l’al. 1; il délivre un accusé de réception à la personne concernée. Les stupéfiants et les armes prohibées sont annoncés et remis immédiatement à la police.
+<sup>2</sup> Le personnel de sécurité peut saisir les objets visés à l’al. 1<sup>bis</sup>; il délivre un accusé de réception à la personne concernée. Les stupéfiants et les objets visés à l’al. 1<sup>bis</sup>, let. c, sont immédiatement annoncés et remis à la police.
 
-<sup>3</sup> Le SEM verse au dossier de l’intéressé les documents saisis qui sont mentionnés à l’al. 1, let. a et b.
+<sup>3</sup> Le SEM verse au dossier de la personne concernée les documents saisis qui sont mentionnés à l’al. 1<sup>bis</sup>, let. a et b.
 
-<sup>4</sup> Les valeurs patrimoniales au sens de l’al. 1, let. e, supérieures à 1000 francs sont saisies contre la remise d’un accusé de réception.
+<sup>4</sup> Les valeurs patrimoniales visées à l’al. 1<sup>bis</sup>, let. e, supérieures à 1000 francs sont saisies contre la remise d’un accusé de réception.
 
 <sup>5</sup> Les objets et documents provisoirement saisis sont restitués à leur propriétaire à sa sortie du centre ou du logement dans l’aéroport.
 
@@ -156,7 +158,9 @@ Les personnes hébergées dans les centres de la Confédération et les logement
 
 <sup>2</sup> Les visites sont autorisées tous les jours de 14 heures à 20 heures. Le SEM peut modifier les horaires pour des raisons d’organisation.
 
-<sup>3</sup> Les visiteurs se présentent à la loge à leur arrivée et à leur départ et déclinent leur identité. Le personnel chargé de la sécurité est habilité à les fouiller et à saisir les objets dangereux et les boissons alcoolisées pour la durée de leur visite. Les stupéfiants et les armes prohibées sont immédiatement annoncés et remis à la police. Les visiteurs ne peuvent être fouillés que par des personnes du même sexe.
+<sup>3</sup> Les visiteurs se présentent à la loge à leur arrivée et à leur départ et déclinent leur identité. Moyennant leur accord, le personnel de sécurité du prestataire mandaté par le SEM est habilité à les fouiller, de même que leurs effets personnels, et à saisir les objets dangereux et les boissons alcoolisées pour la durée de la visite. Si les visiteurs ne donnent pas leur accord à cette fouille et qu’une menace pour la sécurité et l’ordre ne peut être exclue, l’accès au bâtiment leur est refusé.[^6]
+
+<sup>3bis</sup> Les stupéfiants et les objets visés à l’art. 4, al. 1<sup>bis</sup>, let. c, sont immédiatement annoncés et remis à la police. Les visiteurs ne peuvent être fouillés que par des personnes du même sexe.[^7]
 
 <sup>4</sup> Les visiteurs n’ont le droit de se tenir que dans les pièces prévues à cet effet par le règlement intérieur.
 
@@ -269,21 +273,43 @@ L’autorité disciplinaire peut prononcer les mesures disciplinaires suivantes 
 
 <sup>2</sup> Le recours disciplinaire n’a pas d’effet suspensif. La mesure disciplinaire contestée conserve son effet jusqu’à ce que la direction de l’État-major Asile du SEM rende sa décision. Celui-ci peut suspendre l’effet de la mesure si le recours est manifestement fondé.
 
-<sup>3</sup> La direction de l’État-major Asile du SEM rend sa décision sans délai. La décision est brièvement motivée et communiquée par écrit à la personne concernée. Elle est sans appel. L’art. 25*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^5] est réservé.
+<sup>3</sup> La direction de l’État-major Asile du SEM rend sa décision sans délai. La décision est brièvement motivée et communiquée par écrit à la personne concernée. Elle est sans appel. L’art. 25*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^8] est réservé.
+
+# Section 5a[^9] Rétention provisoire pour parer à un danger imminent
+
+###### Art. 29a
+
+<sup>1</sup>
+
+Si cela s’avère nécessaire pour parer à un danger sérieux, direct et imminent, un requérant d’asile ou une personne à protéger peut, sur ordre de la direction du centre de la Confédération ou du logement dans l’aéroport, être retenu provisoirement dans un local fermé, spécialement aménagé et surveillé à l’intérieur du logement, s’il:
+
+- a. met gravement en danger d’autres personnes;
+- b. met gravement en danger sa propre personne, ou
+- c. menace de causer d’importants dommages matériels.
+
+<sup>2</sup> Les autorités de police compétentes et, si nécessaire, d’autres services compétents sont informés au préalable de la mise en rétention provisoire. Une fois qu’ils sont informés, la personne concernée peut être retenue jusqu’à leur arrivée. S’ils n’arrivent pas dans les deux heures après avoir été informés, la rétention provisoire prend fin.
+
+<sup>3</sup> La personne concernée est fouillée au début de la rétention provisoire et tous les objets dangereux ou dont elle n’a pas besoin sont saisis. Pendant la rétention provisoire, son bien-être personnel est surveillé.
+
+<sup>4</sup> La rétention provisoire ne peut être ordonnée pour les enfants et les adolescents de moins de 15 ans.
 
 # Section 6 Dispositions finales
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance du DFJP du 24 novembre 2007 relative à l’exploitation des logements de la Confédération dans le domaine de l’asile[^6] est abrogée.
+L’ordonnance du DFJP du 24 novembre 2007 relative à l’exploitation des logements de la Confédération dans le domaine de l’asile[^10] est abrogée.
 
 ###### Art. 31 Entrée en vigueur
 
-- [tab] La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2019.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2019.
 
 [^1]: RS 142.31
 [^2]: RS 142.311
 [^3]: Règlement (UE) no 604/2013 du Parlement européen et du Conseil du 26.6.2013 établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des États membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31
-[^4]: RS 142.312
-[^5]: RS 172.021
-[^6]: [RO 2007 6621, 2013 3071, 2015 2051, 2017 5887]
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFJP du 6 déc. 2022, en vigueur depuis le 15 janv. 2023 (RO 2022 852).
+[^5]: RS 142.312
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFJP du 6 déc. 2022, en vigueur depuis le 15 janv. 2023 (RO 2022 852).
+[^7]: Introduit par le ch. I de l’O du DFJP du 6 déc. 2022, en vigueur depuis le 15 janv. 2023 (RO 2022 852).
+[^8]: RS 172.021
+[^9]: Introduite par le ch. I de l’O du DFJP du 6 déc. 2022, en vigueur depuis le 15 janv. 2023 (RO 2022 852).
+[^10]: [RO 2007 6621; 2013 3071; 2015 2051; 2017 5887]

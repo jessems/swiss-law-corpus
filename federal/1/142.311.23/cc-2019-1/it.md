@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/1"
 title: "Ordinanza del DFGP del 4 dicembre 2018 sull'esercizio dei centri della Confederazione e degli alloggi presso gli aeroporti"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20190301/it/xml/fedlex-data-admin-ch-eli-cc-2019-1-20190301-it-xml-1.xml"
+version: "2023-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230115/it/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230115-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFGP<br>sull’esercizio dei centri della Confederazione<br>e degli alloggi presso gli aeroporti
 
-del 4 dicembre 2018 (Stato 1° marzo 2019)
+del 4 dicembre 2018 (Stato 15 gennaio 2023)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -51,23 +51,25 @@ Hanno accesso ai centri della Confederazione e agli alloggi presso gli aeroporti
 
 <sup>3</sup> Su richiesta la SEM può autorizzare ad altre persone l’accesso ai centri della Confederazione, in particolare a rappresentanti di istituzioni di soccorso. Negli alloggi presso gli aeroporti la SEM decide d’intesa con le autorità aeroportuali. Tiene conto degli interessi e della sfera privata dei richiedenti l’asilo e delle persone bisognose di protezione nonché dell’interesse pubblico a un esercizio ordinato.
 
-###### Art. 4 Perquisizione e ritiro di oggetti
+###### Art. 4[^4] Perquisizione e ritiro di oggetti
 
-<sup>1</sup>
+<sup>1</sup> Allo scopo di garantire o ristabilire la sicurezza e l’ordine, tutelare la sfera privata di altre persone o espletare le procedure secondo la legge sull’asilo nei centri della Confederazione o negli alloggi presso gli aeroporti, il personale del fornitore di prestazioni incaricato dalla SEM addetto alla sicurezza è autorizzato, con il loro consenso, a perquisire i richiedenti l’asilo e le persone bisognose di protezione nonché i loro bagagli.
 
-Allo scopo di garantire o ristabilire la sicurezza e l’ordine, tutelare la sfera privata di altre persone o espletare le procedure d’asilo nei centri della Confederazione o negli alloggi presso gli aeroporti, il personale addetto alla sicurezza è autorizzato a perquisire i richiedenti l’asilo, le persone bisognose di protezione e i loro bagagli alla ricerca dei seguenti oggetti e documenti:
+<sup>1bis</sup>
+
+La perquisizione è finalizzata a mettere al sicuro i seguenti oggetti e documenti:
 
 - a. documenti di viaggio e di legittimazione;
 - b. documenti e mezzi di prova rilevanti per la procedura;
-- c. armi, oggetti simili ad armi e altri oggetti pericolosi;
+- c. armi, accessori di armi e altri oggetti pericolosi;
 - d. bevande alcoliche e stupefacenti;
-- e. valori patrimoniali ai sensi dell’articolo 16 capoverso 1 dell’ordinanza 2 dell’11 agosto 1999[^4] sull’asilo relativa alle questioni finanziarie.
+- e. valori patrimoniali ai sensi dell’articolo 16 capoverso 1 dell’ordinanza 2 dell’11 agosto 1999[^5] sull’asilo.
 
-<sup>2</sup> Il personale di sicurezza può mettere al sicuro o ritirare temporaneamente gli oggetti di cui al capoverso 1; rilascia una ricevuta all’interessato. Gli stupefacenti e le armi vietate sono immediatamente notificati e consegnati alla polizia.
+<sup>2</sup> Il personale di sicurezza può mettere al sicuro gli oggetti di cui al capoverso 1<sup>bis</sup>; rilascia una ricevuta all’interessato. Gli stupefacenti e gli oggetti di cui al capoverso 1<sup>bis</sup> lettera c sono immediatamente notificati e consegnati alla polizia.
 
-<sup>3</sup> La SEM mette agli atti i documenti ritirati di cui al capoverso 1 lettere a e b.
+<sup>3</sup> La SEM mette agli atti i documenti ritirati di cui al capoverso 1<sup>bis</sup> lettere a e b.
 
-<sup>4</sup> I valori patrimoniali di cui al capoverso 1 lettera e, il cui valore è superiore ai 1000 franchi, sono confiscati contro ricevuta.
+<sup>4</sup> I valori patrimoniali di cui al capoverso 1<sup>bis</sup> lettera e, il cui valore è superiore ai 1000 franchi, sono confiscati contro ricevuta.
 
 <sup>5</sup> All’uscita dai centri della Confederazione o degli alloggi presso gli aeroporti gli oggetti e i documenti ritirati temporaneamente sono restituiti.
 
@@ -156,7 +158,9 @@ I centri della Confederazione nei quali sono espletate le procedure d’asilo, e
 
 <sup>2</sup> L’orario delle visite è dalle 14.00 alle 20.00 di ogni giorno. La SEM può modificare per ragioni organizzative l’orario delle visite.
 
-<sup>3</sup> I visitatori devono annunciarsi in portineria al momento dell’entrata e dell’uscita e presentare un documento di legittimazione. Il personale addetto alla sicurezza può perquisire i visitatori alla ricerca di oggetti pericolosi e di alcool e metterli al sicuro fino alla loro partenza. Gli stupefacenti e le armi vietate sono immediatamente notificati e consegnati alla polizia. La perquisizione dei visitatori può essere effettuata soltanto da una persona dello stesso sesso.
+<sup>3</sup> I visitatori devono annunciarsi in portineria al momento dell’entrata e dell’uscita e presentare un documento di legittimazione. Il personale del fornitore di prestazioni incaricato dalla SEM addetto alla sicurezza può, con il loro consenso, perquisire i visitatori nonché gli oggetti che recano con sé alla ricerca di oggetti pericolosi e di alcool e mettere al sicuro questi ultimi fino alla partenza dei visitatori. In caso di diniego del consenso alla perquisizione, se non è possibile escludere una minaccia per la sicurezza e l’ordine viene vietato l’accesso all’edificio.[^6]
+
+<sup>3bis</sup> Gli stupefacenti e gli oggetti di cui all’articolo 4 capoverso 1<sup>bis</sup> lettera c sono immediatamente notificati e consegnati alla polizia. La perquisizione dei visitatori può essere effettuata soltanto da una persona dello stesso sesso.[^7]
 
 <sup>4</sup> I visitatori possono trattenersi unicamente nei locali previsti a tale scopo dal regolamento interno.
 
@@ -269,13 +273,31 @@ L’autorità disciplinare può ordinare nei confronti di richiedenti l’asilo 
 
 <sup>2</sup> Il ricorso disciplinare non ha effetto sospensivo. La misura disciplinare contestata produce effetto fino alla decisione della direzione dello Stato maggiore Asilo della SEM. Se il ricorso disciplinare è manifestamente fondato, lo Stato maggiore Asilo può sospendere l’effetto della misura disciplinare contestata.
 
-<sup>3</sup> La direzione dello Stato maggiore Asilo della SEM decide senza indugio. La decisione, corredata di una breve motivazione, è comunicata per scritto alla persona interessata. Non è impugnabile. È fatto salvo l’articolo 25*a* della legge federale del 20 dicembre 1968[^5] sulla procedura amministrativa.
+<sup>3</sup> La direzione dello Stato maggiore Asilo della SEM decide senza indugio. La decisione, corredata di una breve motivazione, è comunicata per scritto alla persona interessata. Non è impugnabile. È fatto salvo l’articolo 25*a* della legge federale del 20 dicembre 1968[^8] sulla procedura amministrativa.
+
+# Sezione 5a:[^9] Fermo di breve durata per scongiurare un pericolo immediato
+
+###### Art. 29a
+
+<sup>1</sup>
+
+Per scongiurare un pericolo grave, immediato e non altrimenti evitabile, su ordine della direzione del centro della Confederazione o dell’alloggio presso l’aeroporto i richiedenti l’asilo e le persone bisognose di protezione possono essere temporaneamente trattenuti, se necessario, in un locale appositamente attrezzato, sorvegliato e chiuso all’interno dell’alloggio, se:
+
+- a. mettono in serio pericolo altre persone;
+- b. mettono in serio pericolo sé stessi; oppure
+- c. minacciano di causare gravi danni materiali.
+
+<sup>2</sup> Prima di procedere al fermo di breve durata occorre informare le autorità di polizia competenti e, se del caso, gli altri organi responsabili. Dopo l’avvenuta comunicazione, la persona interessata può essere trattenuta fino all’arrivo dell’autorità di polizia competente o di un altro organo responsabile. Se entro due ore l’autorità di polizia competente o un altro organo responsabile non si presenta, il fermo di breve durata va interrotto.
+
+<sup>3</sup> All’inizio del fermo di breve durata occorre perquisire la persona interessata e ritirarle tutti gli oggetti pericolosi o non indispensabili. Per tutta la durata del fermo di breve durata occorre monitorare il benessere della persona interessata.
+
+<sup>4</sup> È escluso l’ordine di fermo di breve durata nei confronti di bambini e minori che non hanno ancora compiuto 15 anni.
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 30 Abrogazione del diritto vigente
 
-L’ordinanza del DFGP del 24 novembre 2007[^6] sulla gestione degli alloggi della Confederazione nel settore dell’asilo è abrogata.
+L’ordinanza del DFGP del 24 novembre 2007[^10] sulla gestione degli alloggi della Confederazione nel settore dell’asilo è abrogata.
 
 ###### Art. 31 Entrata in vigore
 
@@ -284,6 +306,10 @@ La presente ordinanza entra in vigore il 1° marzo 2019.
 [^1]: RS 142.31
 [^2]: RS 142.311
 [^3]: Regolamento (UE) n. 604/2013 del Parlamento europeo e del Consiglio, del 26 giugno 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide (rifusione), versione della GU L 180 del 29.6.2013, pag. 31.
-[^4]: RS 142.312
-[^5]: RS 172.021
-[^6]: [RU 2007 6621, 2013 3071, 2015 2051, 2017 5887]
+[^4]: Nuovo testo giusta il n. I dell’O del DFGP del 6 dic. 2022, in vigore dal 15 gen. 2023 (RU 2022 852).
+[^5]: RS 142.312
+[^6]: Nuovo testo giusta il n. I dell’O del DFGP del 6 dic. 2022, in vigore dal 15 gen. 2023 (RU 2022 852).
+[^7]: Introdotto dal n. I dell’O del DFGP del 6 dic. 2022, in vigore dal 15 gen. 2023 (RU 2022 852).
+[^8]: RS 172.021
+[^9]: Introdotta dal n. I dell’O del DFGP del 6 dic. 2022, in vigore dal 15 gen. 2023 (RU 2022 852).
+[^10]: [RU 2007 6621, 2013 3071, 2015 2051, 2017 5887]
