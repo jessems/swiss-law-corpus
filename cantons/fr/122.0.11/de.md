@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/7116/show_as_json"
+version: "2023-01-17"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/7723/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen
 
-vom 31.01.2022 (Fassung in Kraft getreten am 01.02.2022)
+vom 31.01.2022 (Fassung in Kraft getreten am 17.01.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 - b) Delegation für das Personalwesen: Jean-Pierre Siggen (FIND), Philippe Demierre (GSD), Sylvie Bonvin-Sansonnens (BKAD);
 - c) Delegation für das Gesundheitswesen: Philippe Demierre (GSD), Jean-François Steiert (RIMU), Didier Castella (ILFD);
 - d) Delegation für die Agglomerationen und die territorialen Strukturen: Didier Castella (ILFD), Jean-Pierre Siggen (FIND), Jean-François Steiert (RIMU);
-- e) Delegation für die Digitalisierung und die Informationssysteme: Jean-Pierre Siggen (FIND), Didier Castella (ILFD), Sylvie Bonvin-Sansonnens (BKAD).
+- e) Delegation für die Digitalisierung und die Informationssysteme: Jean-Pierre Siggen (FIND), Romain Collaud (SJSD), Sylvie Bonvin-Sansonnens (BKAD).
 
 <sup>2</sup> Ausserdem werden drei befristete Delegationen gebildet, die sich wie folgt zusammensetzen:
 
@@ -70,9 +70,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 31.01.2022 | Erlass | Grunderlass | 01.02.2022 | 2022_008 |
+| 17.01.2023 | Art. 2 Abs. 1, e) | geändert | 17.01.2023 | 2023_005 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 31.01.2022 | 01.02.2022 | 2022_008 |
+| Art. 2 Abs. 1, e) | geändert | 17.01.2023 | 17.01.2023 | 2023_005 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/7116/show_as_json"
+version: "2023-01-17"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/7723/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté répartissant les Directions du Conseil d'Etat et formant ses délégations
 
-du 31.01.2022 (version entrée en vigueur le 01.02.2022)
+du 31.01.2022 (version entrée en vigueur le 17.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,7 +47,7 @@ Arrête:
 - b) Délégation pour les questions du personnel: Jean-Pierre Siggen (DFIN), Philippe Demierre (DSAS), Sylvie Bonvin-Sansonnens (DFAC).
 - c) Délégation de la santé: Philippe Demierre (DSAS), Jean-François Steiert (DIME), Didier Castella (DIAF).
 - d) Délégation pour les agglomérations et les structures territoriales: Didier Castella (DIAF), Jean-Pierre Siggen (DFIN), Jean-François Steiert (DIME).
-- e) Délégation en matière de digitalisation et de systèmes d'information: Jean-Pierre Siggen (DFIN), Didier Castella (DIAF), Sylvie Bonvin-Sansonnens (DFAC).
+- e) Délégation en matière de digitalisation et de systèmes d'information: Jean-Pierre Siggen (DFIN), Romain Collaud (DSJS), Sylvie Bonvin-Sansonnens (DFAC).
 
 <sup>2</sup> Trois délégations temporaires sont en outre formées, dont la composition est la suivante:
 
@@ -70,9 +70,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 31.01.2022 | Acte | acte de base | 01.02.2022 | 2022_008 |
+| 17.01.2023 | Art. 2 al. 1, e) | modifié | 17.01.2023 | 2023_005 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 31.01.2022 | 01.02.2022 | 2022_008 |
+| Art. 2 al. 1, e) | modifié | 17.01.2023 | 17.01.2023 | 2023_005 |
