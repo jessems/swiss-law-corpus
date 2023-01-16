@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213774/fr"
+version: "2023-01-17"
+source: "https://www.lexfind.ch/tolv/230191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.11
 Arrêté répartissant les Directions du Conseil d'Etat et
 formant ses délégations
-du 31.01.2022 (version entrée en vigueur le 01.02.2022)
+du 31.01.2022 (version entrée en vigueur le 17.01.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 47 et 47a de la loi du 16 octobre 2001 sur l'organisation du
@@ -51,7 +51,7 @@ Vice-chancelière et vice-chancelier d'Etat: Sophie Perrier et Marc Valloton.
 
 Art. 2
 1
-Cinq délégations permanentes sont formées, dont la liste et la composition
+Sept délégations permanentes sont formées, dont la liste et la composition
 sont les suivantes:
 a) Délégation des affaires économiques et financières: Olivier Curty
 (DEEF), Jean-Pierre Siggen (DFIN), Jean-François Steiert (DIME).
@@ -63,7 +63,12 @@ d) Délégation pour les agglomérations et les structures territoriales: Didier
 Castella (DIAF), Jean-Pierre Siggen (DFIN), Jean-François Steiert
 (DIME).
 e) Délégation en matière de digitalisation et de systèmes d'information:
-Jean-Pierre Siggen (DFIN), Didier Castella (DIAF), Sylvie BonvinSansonnens (DFAC).
+Jean-Pierre Siggen (DFIN), Romain Collaud (DSJS), Sylvie BonvinSansonnens (DFAC);
+f)
+Délégation pour les affaires environnementales: Jean-François Steiert
+(DIME), Olivier Curty (DEEF), Didier Castella (DIAF);
+g) Délégation pour la durabilité: Jean-François Steiert (DIME), Philippe
+Demierre (DSAS), Olivier Curty (DEEF).
 2
 Trois délégations temporaires sont en outre formées, dont la composition est
 la suivante:
@@ -79,10 +84,17 @@ Art. 3
 1
 Le présent arrêté est publié dans le Recueil officiel fribourgeois et dans la
 Feuille officielle.
-2
-La répartition des Directions est communiquée au Conseil fédéral, au Tribunal fédéral et aux gouvernements cantonaux.
 
 2
+
+Directions administratives du Conseil d’Etat et délégations – A
+
+122.0.11
+
+La répartition des Directions est communiquée au Conseil fédéral, au Tribunal fédéral et aux gouvernements cantonaux.
+2
+
+3
 
 122.0.11
 
@@ -93,38 +105,48 @@ Adoption
 Elément touché
 
 31.01.2022
+17.01.2023
 
 Acte
+Art. 2 al. 1, e)
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.02.2022
+17.01.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.02.2022
+17.01.2023
 
 Source (ROF depuis 2002)
 
 2022_008
+2023_005
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1, e)
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 31.01.2022
+17.01.2023
 
-3
+4
 
 2022_008
+2023_005
