@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.130"
 title: "Verordnung zum Bundesgesetz über die gebrannten Wasser"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.130/versions/2427/show_as_json"
+version: "2023-01-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.130/versions/5792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2945"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Bundesgesetz über die gebrannten Wasser
 
-Vom 12. Juli 2005 (Stand 1. Januar 2009)
+Vom 12. Juli 2005 (Stand 19. Januar 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -37,13 +37,13 @@ beschliesst:
 
 <sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung zur Führung eines dem Gastgewerbegesetz unterstellten Betriebs mit Alkoholausschank benötigen für die Abgabe gebrannter Wasser keine zusätzliche Bewilligung.
 
-<sup>4</sup> In Selbstbedienungsläden ist im Sinn von Art. 37a Abs. 1 der Lebensmittelverordnung auf eine flächenmässige Trennung der Angebotsbereiche für gebrannte Wasser von den übrigen Waren zu achten. Eine gemeinsame Verkaufsfläche für gebrannte Wasser und andere alkoholische Getränke ist zulässig.
+<sup>4</sup> In Selbstbedienungsläden ist im Sinn von Art. 42 der Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom 16. Dezember 2016 auf eine flächenmässige Trennung der Angebotsbereiche für gebrannte Wasser von den übrigen Waren zu achten. Eine gemeinsame Verkaufsfläche für gebrannte Wasser und andere alkoholische Getränke ist zulässig. \*
 
 <sup>5</sup> Die Erteilung der Bewilligung kann an weitere Bedingungen und Auflagen geknüpft werden.
 
 ###### § 4 \* Bewilligungsbehörde
 
-<sup>1</sup> Die Bewilligung zum Kleinhandel mit gebrannten Wassern innerhalb des Kantons wird durch das Bauinspektorat[^3] des Bau- und Verkehrsdepartements erteilt.
+<sup>1</sup> Die Bewilligung zum Kleinhandel mit gebrannten Wassern innerhalb des Kantons wird durch das Bau- und Gastgewerbeinspektorat des Bau- und Verkehrsdepartements erteilt. \*
 
 ###### § 5 Aufsicht und Kontrolle
 
@@ -59,13 +59,13 @@ beschliesst:
 
 <sup>2</sup> Führen die Inhaberinnen und Inhaber der Bewilligung mehrere Abgabestellen für gebrannte Wasser, so haben sie für jede Abgabestelle die Gebühr zu entrichten.
 
-<sup>3</sup> Bei Entzug der Bewilligung fällt eine Jahresgebühr an.
+<sup>3</sup> Bei Entzug der Bewilligung fällt eine Gebühr von CHF 250 an. \*
 
-<sup>4</sup> Die Gebührenverordnung zum Gastgewerbegesetz vom 10. Mai 2005 findet ergänzend sinngemässe Anwendung.
+<sup>4</sup> Die Gebührenverordnung zum Gastgewerbegesetz findet ergänzend sinngemässe Anwendung. \*
 
 ###### § 8 Wirksamkeit
 
-<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4]
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^3]
 
 KB 16.07.2005
 
@@ -75,15 +75,22 @@ KB 16.07.2005
 |---|---|---|---|---|
 | 12.07.2005 | 17.07.2005 | Erlass | Erstfassung | KB 16.07.2005 |
 | 09.12.2008 | 01.01.2009 | § 4 | totalrevidiert | - |
+| 10.01.2023 | 19.01.2023 | § 3 Abs. 4 | geändert | KB 14.01.2023 |
+| 10.01.2023 | 19.01.2023 | § 4 Abs. 1 | geändert | KB 14.01.2023 |
+| 10.01.2023 | 19.01.2023 | § 7 Abs. 3 | geändert | KB 14.01.2023 |
+| 10.01.2023 | 19.01.2023 | § 7 Abs. 4 | geändert | KB 14.01.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.07.2005 | 17.07.2005 | Erstfassung | KB 16.07.2005 |
+| § 3 Abs. 4 | 10.01.2023 | 19.01.2023 | geändert | KB 14.01.2023 |
 | § 4 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 4 Abs. 1 | 10.01.2023 | 19.01.2023 | geändert | KB 14.01.2023 |
+| § 7 Abs. 3 | 10.01.2023 | 19.01.2023 | geändert | KB 14.01.2023 |
+| § 7 Abs. 4 | 10.01.2023 | 19.01.2023 | geändert | KB 14.01.2023 |
 
 [^1]: SR 680.
 [^2]: SG 563.100.
-[^3]: § 4: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^4]: Wirksam seit 17. 7. 2005.
+[^3]: Wirksam seit 17. 7. 2005.
