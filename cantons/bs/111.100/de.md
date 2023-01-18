@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2018-07-05"
-source: "https://www.lexfind.ch/tolv/222803/de"
+version: "2023-01-19"
+source: "https://www.lexfind.ch/tolv/245761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verfassung des Kantons Basel-Stadt
 
 1)
 
-Vom 23. März 2005 (Stand 5. Juli 2018)
+Vom 23. März 2005 (Stand 19. Januar 2023)
 In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschlicher Macht,
 gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -94,7 +94,7 @@ Grundpflichten und Verantwortung
 
 Jede Person ist verpflichtet, die Rechtsordnung zu befolgen.
 Jede Person trägt Verantwortung für sich selbst sowie gegenüber den Mitmenschen und der Umwelt.
-Angenommen in der Volksabstimmung vom 30. 10. 2005 mit 28 484 Ja gegen 8742 Nein; eidg. Gewährleistung erteilt durch Beschlüsse des Na tionalrats vom 27. 9. 2006 und des Ständerats vom 28. 9. 2006.
+Angenommen in der Volksabstimmung vom 30.10.2005 mit 28 484 Ja gegen 8742 Nein; eidg. Gewährleistung erteilt durch Beschlüsse des Nationalrats vom 27.9.2006 und des Ständerats vom 28.9.2006
 
 1
 
@@ -211,12 +211,11 @@ das Recht auf freie Wahlen und Abstimmungen.
 
 Diese Verfassung gewährleistet überdies:
 a)
-das Recht, dass Eltern innert angemessener Frist zu finanziell tragbaren Bedingungen
-eine staatliche oder private familienergänzende Tagesbetreuungsmöglichkeit für ihre Kinder angeboten wird, die den Bedürfnissen der Kinder entspricht,
+das Recht, dass Eltern innert angemessener Frist zu finanziell tragbaren Bedingungen eine staatliche oder private familienergänzende Tagesbetreuungsmöglichkeit für ihre Kinder angeboten wird, die den Bedürfnissen der Kinder entspricht,
 b)
 das Petitionsrecht unter Einschluss eines Anspruchs auf Beantwortung innerhalb einer
 angemessenen Frist,
-c) 2)
+c) *
 dass der Kanton das Recht auf Wohnen anerkennt. Er trifft die zu seiner Sicherung notwendigen Massnahmen, damit Personen, die in Basel-Stadt wohnhaft und angemeldet
 sind, sich einen ihrem Bedarf entsprechenden Wohnraum beschaffen können, dessen
 Mietzins oder Kosten ihre finanzielle Leistungsfähigkeit nicht übersteigt. - Umsetzungsfrist: Diese Verfassungsänderung ist spätestens zwei Jahre nach ihrer Annahme durch die
@@ -259,11 +258,6 @@ Der Kerngehalt der Grundrechte und die zum zwingenden Völkerrecht gehörenden M
 sind unantastbar.
 1
 
-2)
-
-§ 11 Abs 2 lit. c eingefügt durch Volksabstimmung vom 10. 6. 2018 (in Kraft seit 5. 7. 2018); eidg. Gewährleistung erteilt durch Beschlüsse des
-Ständerats vom 12. 3. 2019 und des Nationalrats vom 22. 3. 2019.
-
 3
 
 111.100
@@ -297,7 +291,7 @@ des einzelnen Menschen.
 2
 Er wirkt auf die Erhaltung der natürlichen Lebensgrundlagen und auf eine nachhaltige Entwicklung
 hin, die den Bedürfnissen der gegenwärtigen Generation entspricht, aber zugleich die ökologischen,
-wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen und ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu wählen.
+wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen und ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu wählen. Er trägt nach seinen Möglichkeiten dazu bei, dass die globale Erwärmung gegenüber dem vorindustriellen Niveau 1,5°C nicht übersteigt. *
 3
 Er sorgt für Chancengleichheit und fördert die kulturelle Vielfalt, die Integration und die Gleichberechtigung in der Bevölkerung sowie die wirtschaftliche Entfaltung.
 1
@@ -311,6 +305,23 @@ auf ihre Notwendigkeit, Wirksamkeit und Effizienz sowie ihre finanziellen Auswir
 Tragbarkeit.
 1
 
+§ 16a *
+
+Klimagerechtigkeit
+
+In Anerkennung der Klimakrise als Bedrohung für Mensch, Ökosysteme, Wirtschaft und ein friedvolles Zusammenleben sowie als Chance für gesellschaftliche Innovation trifft der Staat effektive
+Massnahmen zu Klimaschutz und zum Schutz vor den Folgen der Klimaerhitzung.
+2
+Er sorgt im Rahmen seiner Kompetenzen dafür, dass der Ausstoss an Treibhausgasemissionen im
+Kanton Basel-Stadt in allen Sektoren bis 2037 auf Netto-Null sinkt.
+3
+Dazu legt er verbindliche 5-Jahresziele und Absenkpfade für Treibhausgase fest und handelt im Sinne von Verursacherprinzip und umfassender Klimagerechtigkeit.
+4
+Er setzt sich im Rahmen seiner Beteiligungen an Anstalten und Unternehmen des Finanz- und Verwaltungsvermögens dafür ein, dass diese in ihren gesamten Tätigkeiten den vorgenannten Zielen entsprechen.
+5
+Er setzt sich beim Bund für die notwendigen Rahmenbedingungen ein.
+1
+
 § 17
 
 Grundsätze der Bildung und Erziehung
@@ -319,6 +330,12 @@ Der Staat sorgt für ein umfassendes Bildungsangebot. Das Bildungswesen hat zum 
 und körperlichen, schöpferischen, emotionalen und sozialen Fähigkeiten zu fördern, das Verantwortungsbewusstsein gegenüber den Mitmenschen und der Mitwelt zu stärken sowie das Hineinwachsen
 in die Gesellschaft vorzubereiten und zu begleiten.
 1
+
+4
+
+111.100
+
+Verfassung
 
 § 18
 
@@ -343,12 +360,6 @@ Der Besuch staatlicher Kindergärten und Schulen ist unentgeltlich. Die Lehrmitt
 der obligatorischen Schulzeit unentgeltlich abgegeben.
 1
 2
-
-4
-
-111.100
-
-Verfassung
 
 § 20
 
@@ -417,6 +428,12 @@ Er achtet auf die Wahrung der Patientenrechte.
 1
 2
 
+5
+
+111.100
+
+Verfassung
+
 § 27
 
 Spitäler
@@ -444,22 +461,15 @@ Der Staat sorgt mit günstigen Rahmenbedingungen für die Entwicklung einer leis
 strukturell ausgewogenen Wirtschaft.
 2
 Er trifft in Ergänzung zum Bundesrecht Vorkehrungen zur Vermeidung von Arbeitslosigkeit. Er betreibt eine aktive Beschäftigungspolitik.
-1
-
-5
-
-111.100
-
-Verfassung
 3
-
 Er fördert die Vereinbarkeit von Erwerbstätigkeit und Betreuungsaufgaben.
+1
 
 § 30
 
 Verkehrspolitik
 
-Der Staat ermöglicht und koordiniert eine sichere, wirtschaftliche, umweltgerechte und energiespa rende Mobilität. Der öffentliche Verkehr geniesst Vorrang.
+Der Staat ermöglicht und koordiniert eine sichere, wirtschaftliche, umweltgerechte und energiesparende Mobilität. Der öffentliche Verkehr geniesst Vorrang.
 2
 Der Staat setzt sich für einen attraktiven Agglomerationsverkehr, für rasche Verbindungen zu den
 schweizerischen Zentren und für den Anschluss an die internationalen Verkehrsachsen auf Schiene,
@@ -472,7 +482,7 @@ Energie
 
 Der Staat sorgt für eine sichere, der Volkswirtschaft förderliche und umweltgerechte Energieversorgung.
 2
-Er fördert die Nutzung von erneuerbaren Energien, die Nutzung neuer Technologien und die dezen trale Energieversorgung sowie den sparsamen und rationellen Energieverbrauch.
+Er fördert die Nutzung von erneuerbaren Energien, die Nutzung neuer Technologien und die dezentrale Energieversorgung sowie den sparsamen und rationellen Energieverbrauch.
 3
 Er wendet sich gegen die Nutzung von Kernenergie und hält keine Beteiligungen an Kernkraftwerken.
 1
@@ -496,39 +506,9 @@ Er ist für die Erhaltung der Vielfalt von Tieren und Pflanzen besorgt.
 3
 Er fördert die Wiederverwertung von Abfällen und Altstoffen und sichert die umweltgerechte Entsorgung nicht wieder verwendbarer Abfälle und die Reinigung der Abwässer.
 4
-Er schützt den Menschen und seine Umwelt vor Lärm und sonstigen lästigen und schädlichen Einflüssen und trifft Massnahmen zur Vermeidung und Minderung von Risiken.
+Er schützt den Menschen und seine Umwelt vor Lärm und sonstigen lästigen und schädlichen Ein flüssen und trifft Massnahmen zur Vermeidung und Minderung von Risiken.
 1
 2
-
-§ 34
-
-Raumplanung, Wohnschutz und Wohnumfeld 3)
-
-Der Staat sorgt für die zweckmässige und umweltschonende Nutzung des Bodens im Rahmen einer
-auf die grenzüberschreitende Agglomeration abgestimmten Siedlungsentwicklung. Er wahrt und fördert die Wohnlichkeit wie auch die städtebauliche Qualität.
-2
-Er fördert im Interesse eines ausgeglichenen Wohnungsmarktes den Wohnungsbau. Er achtet dabei
-auf ein angemessenes Angebot vor allem an familiengerechten Wohnungen. In gleicher Weise fördert
-er den Erhalt bestehenden bezahlbaren Wohnraums in allen Quartieren. 4)
-3
-In Zeiten von Wohnungsnot sorgt er, entsprechend den überwiegenden Bedürfnissen der Wohnbevölkerung, dafür, dass diese vor Verdrängung durch Kündigungen und Mietzinserhöhungen wirksam geschützt wird. Dies gilt insbesondere für die älteren und langjährigen Mietparteien. 5)
-4
-Um bestehenden bezahlbaren Wohnraum zu erhalten, ergreift er, ergänzend zum bundesrechtlichen
-Mieterschutz, alle notwendigen wohnpolitischen Massnahmen, die den Charakter der Quartiere, den
-aktuellen Wohnbestand sowie die bestehenden Wohn- und Lebensverhältnisse bewahren. 6)
-1
-
-3)
-4)
-5)
-6)
-
-Titel geändert durch Volksabstimmung vom 10. 6. 2018 (in Kraft seit 5. 7. 2018).
-§ 34 Abs. 2 geändert durch Volksabstimmung vom 10. 6. 2018 (in Kraft seit 5. 7. 2018); eidg. Gewährleistung erteilt durch Beschlüsse des Stän derats vom 12. 3. 2019 und des Nationalrats vom 22. 3. 2019.
-§ 34 Abs. 3 eingefügt durch Volksabstimmung vom 10. 6. 2018 (in Kraft seit 5. 7. 2018); eidg. Gewährleistung erteilt durch Beschlüsse des
-Ständerats vom 12. 3. 2019 und des Nationalrats vom 22. 3. 2019.
-§ 34 Abs. 4 eingefügt durch Volksabstimmung vom 10. 6. 2018 (in Kraft seit 5. 7. 2018); eidg. Gewährleistung erteilt durch Beschlüsse des
-Ständerats vom 12. 3. 2019 und des Nationalrats vom 22. 3. 2019.
 
 6
 
@@ -536,11 +516,28 @@ Ständerats vom 12. 3. 2019 und des Nationalrats vom 22. 3. 2019.
 
 Verfassung
 
-Diese Massnahmen umfassen auch die befristete Einführung einer Bewilligungspflicht verbunden mit
-Mietzinskontrolle bei Renovation und Umbau sowie Abbruch von bezahlbaren Mietwohnungen. 7)
-6
-Wohnungsnot besteht bei einem Leerwohnungsbestand von 1,5 Prozent oder weniger. 8)
+§ 34
+
+Raumplanung, Wohnschutz und Wohnumfeld *
+
+Der Staat sorgt für die zweckmässige und umweltschonende Nutzung des Bodens im Rahmen einer
+auf die grenzüberschreitende Agglomeration abgestimmten Siedlungsentwicklung. Er wahrt und fördert die Wohnlichkeit wie auch die städtebauliche Qualität.
+2
+Er fördert im Interesse eines ausgeglichenen Wohnungsmarktes den Wohnungsbau. Er achtet dabei
+auf ein angemessenes Angebot vor allem an familiengerechten Wohnungen. In gleicher Weise fördert
+er den Erhalt bestehenden bezahlbaren Wohnraums in allen Quartieren. *
+3
+In Zeiten von Wohnungsnot sorgt er, entsprechend den überwiegenden Bedürfnissen der Wohnbevölkerung, dafür, dass diese vor Verdrängung durch Kündigungen und Mietzinserhöhungen wirksam geschützt wird. Dies gilt insbesondere für die älteren und langjährigen Mietparteien. *
+4
+Um bestehenden bezahlbaren Wohnraum zu erhalten, ergreift er, ergänzend zum bundesrechtlichen
+Mieterschutz, alle notwendigen wohnpolitischen Massnahmen, die den Charakter der Quartiere, den
+aktuellen Wohnbestand sowie die bestehenden Wohn- und Lebensverhältnisse bewahren. *
 5
+Diese Massnahmen umfassen auch die befristete Einführung einer Bewilligungspflicht verbunden mit
+Mietzinskontrolle bei Renovation und Umbau sowie Abbruch von bezahlbaren Mietwohnungen. *
+6
+Wohnungsnot besteht bei einem Leerwohnungsbestand von 1,5 Prozent oder weniger. *
+1
 
 § 35
 
@@ -585,7 +582,7 @@ Der Kanton kann durch Gesetz im Rahmen der Wirtschaftsfreiheit weitere Monopole 
 1
 
 IV. Bürgerrecht und Volksrechte
-IV.1. Bürgerrecht 9)
+IV.1. Bürgerrecht 2)
 § 39
 
 Einbürgerung
@@ -594,34 +591,26 @@ Der Kanton und die Gemeinden fördern die Aufnahme neuer Bürger und Bürgerinne
 und die Bürgergemeinden regeln die Einzelheiten in ihrer Gesetzgebung.
 1
 
-IV.2. Stimmrecht
-§ 40
+2)
 
-Voraussetzungen
-
-Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im
-Kanton Basel-Stadt politischen Wohnsitz hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird. 10)
-2
-Die Einwohnergemeinden können das Stimm- und Wahlrecht in Gemeindeangelegenheiten auf weitere Einwohner und Einwohnerinnen ausdehnen.
-1
-
-7)
-8)
-9)
-10)
-
-§ 34 Abs. 5 eingefügt durch Volksabstimmung vom 10. 6. 2018 (in Kraft seit 5. 7. 2018); eidg. Gewährleistung erteilt durch Beschlüsse des
-Ständerats vom 12. 3. 2019 und des Nationalrats vom 22. 3. 2019.
-§ 34 Abs. 6 eingefügt durch Volksabstimmung vom 10. 6. 2018 (in Kraft seit 5. 7. 2018); eidg. Gewährleistung erteilt durch Beschlüsse des
-Ständerats vom 12. 3. 2019 und des Nationalrats vom 22. 3. 2019.
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-§ 40 Abs. 1 in der Fassung des GRB vom 13. 11. 2013, angenommen in der Volksabstimmung vom 9. 2. 2014 (wirksam seit 22. 6. 2014; Ge schäftsnr. 13.0303); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 5. 3. 2015 und des Nationalrats vom 11. 3. 2015.
 
 7
 
 111.100
 
 Verfassung
+
+IV.2. Stimmrecht
+§ 40
+
+Voraussetzungen
+
+Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im
+Kanton Basel-Stadt politischen Wohnsitz hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird. *
+2
+Die Einwohnergemeinden können das Stimm- und Wahlrecht in Gemeindeangelegenheiten auf weitere Einwohner und Einwohnerinnen ausdehnen.
+1
 
 § 41
 1
@@ -673,16 +662,15 @@ c)
 aus den Mitgliedern des Regierungsrates den Regierungspräsidenten oder die Regierungspräsidentin,
 d)
 die Gerichtspräsidenten und Gerichtspräsidentinnen,
-e) 11)
+e) *
 …
-12)
-f)
+f) *
 …
 g)
 die baselstädtischen Mitglieder des National- und Ständerates.
 
 Die Mitglieder der beiden eidgenössischen Räte werden für die gleiche Amtsdauer gewählt.
-An der Wahl des Mitglieds des Ständerates können sich auch Schweizerinnen und Schweizer beteili gen, die im Ausland wohnen und in eidgenössischen Angelegenheiten im Kanton Basel-Stadt stimmberechtigt sind. 13)
+An der Wahl des Mitglieds des Ständerates können sich auch Schweizerinnen und Schweizer beteiligen, die im Ausland wohnen und in eidgenössischen Angelegenheiten im Kanton Basel-Stadt stimmberechtigt sind. *
 2
 3
 
@@ -691,9 +679,16 @@ An der Wahl des Mitglieds des Ständerates können sich auch Schweizerinnen und 
 Wahlkreise
 
 Für die Wahl des Grossen Rates ist die Stadt Basel in drei Wahlkreise eingeteilt; die Einwohnergemeinden Bettingen und Riehen bilden je einen Wahlkreis.
-2
-Das Gesetz regelt die Ausgestaltung der Wahlkreise.
 1
+
+8
+
+111.100
+
+Verfassung
+2
+
+Das Gesetz regelt die Ausgestaltung der Wahlkreise.
 
 § 46
 
@@ -701,29 +696,12 @@ Wahlverfahren
 
 Der Grosse Rat wird nach dem Proporzwahlverfahren gewählt. Die Einwohnergemeinden Bettingen
 und Riehen haben Anspruch auf mindestens je einen Sitz.
-1
-
-11)
-12)
-13)
-
-§ 44 Abs. 1 lit. e aufgehoben durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015;
-Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
-§ 44 Abs. 1 lit. f aufgehoben durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015;
-Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
-§ 44 Abs. 3 beigefügt durch GRB vom 13. 11. 2013, angenommen in der Volksabstimmung vom 9. 2. 2014 (wirksam seit 15. 3. 2015; Geschäftsnr. 13.0303); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 5. 3. 2013 und des Nationalrats vom 11. 3. 2015.
-
-8
-
-111.100
-
-Verfassung
-
-… 14)
+2
+…*
 3
 Für die Wahl des Regierungsrates, des Regierungspräsidenten oder der Regierungspräsidentin, der
-Gerichtspräsidenten und Gerichtspräsidentinnen gilt das Majorzwahlverfahren. 15)
-2
+Gerichtspräsidenten und Gerichtspräsidentinnen gilt das Majorzwahlverfahren. *
+1
 
 IV.4. Volksinitiative
 § 47
@@ -784,6 +762,12 @@ Die Stimmberechtigten können beiden Vorlagen zustimmen und angeben, welcher sie
 Annahme beider Vorlagen den Vorzug geben.
 1
 
+9
+
+111.100
+
+Verfassung
+
 IV.5. Referendum
 § 51
 1
@@ -795,28 +779,13 @@ a)
 Verfassungsrevisionen,
 b)
 formulierte Initiativen,
-
-14)
-15)
-
-Aufgehoben am 13. April 2016, in Kraft seit 1. Juli 2017 (KB 16.04.2016); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 12.
-3. 2019 und des Nationalrats vom 22. 3. 2019.
-§ 46 Abs. 3 geändert durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
-
-9
-
-111.100
-
-Verfassung
-
 c)
-d)
-e)
-f)
-
 unformulierte Initiativen, denen der Grosse Rat nicht zustimmt oder denen er einen Gegenvorschlag gegenüberstellt,
+d)
 Vorlagen, die der Grosse Rat aufgrund einer unformulierten Initiative ausgearbeitet hat,
+e)
 Staatsverträge mit verfassungsänderndem Inhalt,
+f)
 Änderungen des Kantonsgebiets, ausgenommen Grenzbereinigungen.
 
 Der Grosse Rat kann durch Beschluss weitere Vorlagen den Stimmberechtigten zur Abstimmung unterbreiten.
@@ -875,8 +844,14 @@ der Öffentlichkeit davon Kenntnis und allen interessierten Personen Gelegenheit
 
 Parteien
 
-Die politischen Parteien und Organisationen wirken bei der Meinungs- und Willensbildung des Vol kes mit.
+Die politischen Parteien und Organisationen wirken bei der Meinungs- und Willensbildung des Volkes mit.
 1
+
+10
+
+111.100
+
+Verfassung
 
 § 55
 
@@ -885,12 +860,6 @@ Quartiere
 Der Staat bezieht die Quartierbevölkerung in seine Meinungs- und Willensbildung ein, sofern ihre
 Belange besonders betroffen sind.
 1
-
-10
-
-111.100
-
-Verfassung
 
 V. Kanton und Gemeinden
 V.1. Gemeinden im Allgemeinen
@@ -967,20 +936,19 @@ Die Gemeinden verwalten ihre Vermögen selbstständig.
 2
 3
 
-§ 62
-
-Finanzierung der Aufgaben
-
-Der Kanton und die Einwohnergemeinden decken den Aufwand für die Erfüllung ihrer Aufgaben je
-mit ihren eigenen Steuereinnahmen und weiteren Einkünften.
-1
-
 11
 
 111.100
 
 Verfassung
 
+§ 62
+
+Finanzierung der Aufgaben
+
+Der Kanton und die Einwohnergemeinden decken den Aufwand für die Erfüllung ihrer Aufgaben je
+mit ihren eigenen Steuereinnahmen und weiteren Einkünften.
+2
 Der Kanton berücksichtigt bei der Regelung der Finanzierungsverantwortung zwischen Kanton und
 Einwohnergemeinden den Grundsatz, wonach Aufgaben von denjenigen Gemeinwesen zu finanzieren
 sind, die sie anordnen und denen sie nützen.
@@ -989,7 +957,7 @@ Er regelt die Finanzierung so, dass Anreize zu Eigeninitiative und wirtschaftlic
 Kanton.
 4
 Er gilt den Gemeinden die Erfüllung übertragener Aufgaben angemessen ab.
-2
+1
 
 § 63
 
@@ -1037,7 +1005,7 @@ Zusammenarbeit
 
 Der Kanton fördert die Zusammenarbeit der Gemeinden.
 Die Gemeinden können zur Erfüllung bestimmter Aufgaben im öffentlichen Interesse Zweckverbände oder gemeinsame Anstalten errichten, Verträge mit Gemeinden innerhalb und ausserhalb des
-Kantons sowie mit Gebietskörperschaften des benachbarten Auslandes abschliessen und sich an öf fentlichen, gemischtwirtschaftlichen und privaten Unternehmungen beteiligen.
+Kantons sowie mit Gebietskörperschaften des benachbarten Auslandes abschliessen und sich an öffentlichen, gemischtwirtschaftlichen und privaten Unternehmungen beteiligen.
 1
 2
 
@@ -1087,12 +1055,12 @@ Das Gesetz regelt die Wählbarkeit der übrigen Behördenmitglieder.
 
 Unvereinbarkeit
 
-Die Mitglieder des Grossen Rates und des Regierungsrates, der Staatsschreiber oder die Staatschreiberin, der Beauftragte oder die Beauftragte für das Beschwerdewesen, die Richter und Richterinnen al ler richterlichen Behörden, die Vorsitzenden und die Mitglieder aller Schlichtungsbehörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und
-Staatsanwältinnen können nur einer dieser Behörden angehören. 16)
+Die Mitglieder des Grossen Rates und des Regierungsrates, der Staatsschreiber oder die Staatschreiberin, der Beauftragte oder die Beauftragte für das Beschwerdewesen, die Richter und Richterinnen aller richterlichen Behörden, die Vorsitzenden und die Mitglieder aller Schlichtungsbehörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und
+Staatsanwältinnen können nur einer dieser Behörden angehören. *
 2
 Personen, die in leitender Stellung in der Verwaltung oder als persönliche Mitarbeiter und Mitarbei terinnen des Regierungsrates oder von Mitgliedern des Regierungsrates regelmässig und massgeblich
 den Regierungsrat bei seinen Beschlüssen und Entscheiden beraten und bei deren Vorbereitung mit wirken, können dem Grossen Rat nicht angehören. Das gilt auch für die Verwaltungschefin oder den
-Verwaltungschef des Appellationsgerichtes. 17)
+Verwaltungschef des Appellationsgerichtes. *
 3
 Das Gesetz bestimmt das Nähere. Es kann weitere Unvereinbarkeiten für andere Behörden festlegen.
 1
@@ -1126,29 +1094,22 @@ Die Ausstandspflicht gilt für die Vorbereitung, die Beratung und die Beschlussf
 1
 
 § 75
-1
 
 Information und Akteneinsicht
 
 Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit.
-
-16)
-17)
-
-§ 71 Abs. 1 in der Fassung des GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Ge schäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
-§ 71 Abs. 2 in der Fassung des GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Ge schäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
+Das Recht auf Einsicht in amtliche Akten besteht, soweit nicht überwiegende öffentliche oder private
+Interessen entgegenstehen.
+3
+Das Gesetz bestimmt das Nähere, wobei die Vertraulichkeit von Steuerdaten gewährleistet bleibt.
+1
+2
 
 13
 
 111.100
 
 Verfassung
-
-Das Recht auf Einsicht in amtliche Akten besteht, soweit nicht überwiegende öffentliche oder private
-Interessen entgegenstehen.
-3
-Das Gesetz bestimmt das Nähere, wobei die Vertraulichkeit von Steuerdaten gewährleistet bleibt.
-2
 
 § 76
 1
@@ -1233,6 +1194,8 @@ den Gegenstand der Abgaben, den Kreis der Abgabepflichtigen und die Bemessung de
 Abgaben mit Ausnahme der Gebühren von geringer Höhe,
 c)
 Zweck, Art und Rahmen von kantonalen Leistungen,
+d)
+die Grundzüge der Organisation und der Aufgaben der Behörden.
 1
 2
 
@@ -1242,10 +1205,8 @@ Zweck, Art und Rahmen von kantonalen Leistungen,
 
 Verfassung
 
-d)
 § 84
 
-die Grundzüge der Organisation und der Aufgaben der Behörden.
 Dringlichkeit
 
 Gesetze und Beschlüsse, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft gesetzt
@@ -1300,7 +1261,7 @@ c)
 d)
 den Rahmen der Aufnahme von Fremdmitteln.
 
-Bewilligt der Grosse Rat Mittel als gesamthafte Ausgabe oder in Form eines Globalbudgets, verbindet er diesen Beschluss mit einem Leistungsauftrag.
+Bewilligt der Grosse Rat Mittel als gesamthafte Ausgabe oder in Form eines Globalbudgets, verbin det er diesen Beschluss mit einem Leistungsauftrag.
 2
 
 § 89
@@ -1308,7 +1269,7 @@ Bewilligt der Grosse Rat Mittel als gesamthafte Ausgabe oder in Form eines Globa
 Wahlen
 
 Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftragten oder die Beauftragte für das
-Beschwerdewesen sowie die Richter und Richterinnen, sofern das Gesetz nichts anderes vorsieht. 18)
+Beschwerdewesen sowie die Richter und Richterinnen, sofern das Gesetz nichts anderes vorsieht. *
 2
 Das Gesetz kann dem Grossen Rat weitere Wahlbefugnisse übertragen.
 1
@@ -1323,49 +1284,44 @@ und die anderen Träger öffentlicher Aufgaben aus, soweit sie dem Kanton oblieg
 Er genehmigt die jährlichen Rechenschaftsberichte des Regierungsrates, der Gerichte, der Ombudsstelle und der selbstständigen Verwaltungsbetriebe.
 1
 
-18)
+§ 91
+1
 
-§ 89 Abs. 1 geändert durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
+Weitere Aufgaben
 
+Der Grosse Rat
+a)
+übt die von der Bundesverfassung den Kantonen eingeräumten Mitwirkungsrechte aus.
+Ausgenommen davon sind Vernehmlassungen an Bundesbehörden,
 15
 
 111.100
 
 Verfassung
 
-§ 91
-
-Weitere Aufgaben
-
-1
-
-Der Grosse Rat
-a)
-übt die von der Bundesverfassung den Kantonen eingeräumten Mitwirkungsrechte aus.
-Ausgenommen davon sind Vernehmlassungen an Bundesbehörden,
 b)
-entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen Behörden,
 c)
-erwahrt die kantonalen Wahlen,
 d)
-beschliesst über Amnestie und Begnadigungen,
 e)
-entscheidet über Grenzbereinigungen des Kantons- und Stadtgebietes,
-f) 19)
-…
+f) *
 g)
-entscheidet über die Zulässigkeit von Volksinitiativen oder legt diese Frage direkt dem
-Appellationsgericht zum Entscheid vor,
 h)
-beschliesst über die kantonale Anerkennung und den Entzug der kantonalen Anerkennung
-von privatrechtlichen Kirchen und Religionsgemeinschaften.
-
 2
 
 Das Gesetz kann dem Grossen Rat weitere Befugnisse übertragen.
 
 § 92
 1
+
+entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen Behörden,
+erwahrt die kantonalen Wahlen,
+beschliesst über Amnestie und Begnadigungen,
+entscheidet über Grenzbereinigungen des Kantons- und Stadtgebietes,
+…
+entscheidet über die Zulässigkeit von Volksinitiativen oder legt diese Frage direkt dem
+Appellationsgericht zum Entscheid vor,
+beschliesst über die kantonale Anerkennung und den Entzug der kantonalen Anerkennung
+von privatrechtlichen Kirchen und Religionsgemeinschaften.
 
 Vorberatung
 
@@ -1379,7 +1335,7 @@ Keiner Vorberatung bedürfen verfahrensleitende Beschlüsse des Grossen Rates un
 über die Ergreifung des Kantonsreferendums.
 2
 
-§ 93 20)
+§ 93 *
 
 Aufträge an den Regierungsrat
 
@@ -1405,36 +1361,17 @@ Die Kommissionen verfügen zur Erfüllung ihrer Aufgaben über die vom Gesetz be
 § 96
 1
 
+Öffentlichkeit
+
 Die Verhandlungen des Grossen Rates sind öffentlich.
 
 § 97
-1
-2
-
-Öffentlichkeit
 
 Einberufung
 
 Der Grosse Rat wird von seinem Präsidenten oder seiner Präsidentin einberufen.
 Er tagt, so oft es die Geschäfte erfordern.
-
-19)
-
-20)
-
-§ 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131); eidgenössische Gewährleistung erteilt durch die Beschlüsse des Ständerats vom 29. 2. 2016 und des Nationalrats vom 3.
-3. 2016 (publiziert am 23. 4. 2016).
-§ 93 in der Fassung des GRB vom 9. 9. 2015, angenommen in der Volksabstimmung vom 28. 2. 2016 (wirksam seit 29. 2. 2016; Geschäftsnr.
-15.5240).
-
-16
-
-111.100
-
-Verfassung
 3
-
 Ausserordentlich wird er einberufen,
 a)
 wenn ein Viertel der Mitglieder des Grossen Rates, der Regierungsrat oder beide
@@ -1443,6 +1380,8 @@ Grossen Rat zu behandelnden in seine Zuständigkeit fallenden Geschäfts verlang
 b)
 auf eigenen Beschluss, um das Gemeinwesen betreffende Fragen zu beraten oder sich
 über solche unterrichten zu lassen.
+1
+2
 
 § 98
 
@@ -1452,12 +1391,18 @@ Das Plenum des Grossen Rates und seine Kommissionen sind beschlussfähig, wenn d
 Mitglieder anwesend ist.
 1
 
+16
+
+111.100
+
+Verfassung
+
 § 99
 
 Organisation und Geschäftsordnung
 
 Das Gesetz regelt die Organisation und die Geschäftsordnung des Grossen Rates sowie den Verkehr
-mit dem Regierungsrat, den Gerichten und der Ombudsstelle. 21)
+mit dem Regierungsrat, den Gerichten und der Ombudsstelle. *
 2
 Ausführende Bestimmungen zu seiner Organisation und Geschäftsordnung kann der Grosse Rat
 durch Grossratsbeschluss erlassen.
@@ -1514,21 +1459,9 @@ die Entwicklung in Staat und Gesellschaft verfolgt und aufgrund seiner Beurteilu
 Lage die Ziele, das Vorgehen und die Umsetzung des kantonalen und kommunalen Handelns bestimmt,
 b)
 die kantonalen und kommunalen Tätigkeiten plant und koordiniert,
-
-21)
-
-§ 99 Abs. 1 in der Fassung des GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Ge schäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
-
-17
-
-111.100
-
-Verfassung
-
 c)
-d)
-
 regelmässig die künftige Regierungstätigkeit festlegt und über die Verwirklichung der damit verfolgten Ziele berichtet,
+d)
 den Kanton und die Stadt Basel nach innen und aussen vertritt.
 
 Der Regierungsrat lässt sich in Fragen der nachhaltigen Entwicklung von unabhängigen Fachleuten
@@ -1547,11 +1480,18 @@ Verfassung oder Gesetz dazu ermächtigt ist.
 3
 Das Gesetz kann vorsehen, dass der Regierungsrat weitere Bestimmungen erlässt, soweit sich das
 Gesetzgebungsverfahren dafür nicht eignet. Das Gesetz hat die Delegation auf einen bestimmten Bereich zu beschränken und ihren Rahmen festzulegen.
-4
+1
+
+17
+
+111.100
+
+Verfassung
+
 Zur Einführung übergeordneten Rechts kann der Regierungsrat in Fällen zeitlicher Dringlichkeit und
 sofern der Grosse Rat nicht selbst im ordentlichen oder dringlichen Gesetzgebungsverfahren beschliessen kann, Bestimmungen als Verordnung erlassen. Diese sind ohne Verzug durch ordentliches
 Recht abzulösen.
-1
+4
 
 § 106
 
@@ -1601,12 +1541,6 @@ unmittelbar drohenden Störungen der öffentlichen Sicherheit und Ordnung zu beg
 Notstandsmassnahmen sind unverzüglich vom Grossen Rat genehmigen zu lassen. Sie treten spätes tens nach einem Jahr ausser Kraft.
 1
 
-18
-
-111.100
-
-Verfassung
-
 § 110
 
 Weitere Aufgaben
@@ -1620,8 +1554,7 @@ b)
 die Mitwirkung im Bund, soweit sie nicht dem Grossen Rat vorbehalten ist,
 c)
 die Wahlen, soweit sie nicht anderen Organen übertragen sind,
-22)
-d)
+d) *
 die Verleihung des Kantonsbürgerrechts,
 e)
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden
@@ -1642,14 +1575,21 @@ Der Regierungspräsident oder die Regierungspräsidentin steht dem Präsidialdep
 sind zusätzlich Verwaltungsaufgaben zugewiesen.
 3
 Die übrigen Regierungsräte und Regierungsrätinnen stehen je einem Departement vor.
-4
+1
+2
+
+18
+
+111.100
+
+Verfassung
+
 Der Regierungsrat regelt die Stellvertretung des Präsidiums und der Departementsleitungen.
-5
 Durch Gesetz können selbstständige Verwaltungsbetriebe geschaffen werden.
 6
 Das Gesetz regelt die Anstellung des Personals der kantonalen Verwaltung.
-1
-2
+4
+5
 
 VI.4. Richterliche Behörden
 § 112
@@ -1681,27 +1621,12 @@ und der Gemeinden übertragen werden. Die richterliche Überprüfung bleibt vorb
 1
 2
 
-§ 115 23)
+§ 115 *
 
 Verwaltungsgerichtsbarkeit
 
 Die Verwaltungsgerichtsbarkeit obliegt dem Sozialversicherungsgericht, den vom Gesetz vorgesehenen Rekurskommissionen, dem Gericht für fürsorgerische Unterbringung und dem Appellationsgericht.
 1
-
-22)
-
-23)
-
-§ 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012;
-Geschäftsnr. 08.2131); eidgenössische Gewährleistung erteilt durch die Beschlüsse des Ständerats vom 29. 2. 2016 und des Nationalrats vom 3.
-3. 2016 (publiziert am 23. 4. 2016).
-§ 115 in der Fassung des GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Geschäfts nr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
-
-19
-
-111.100
-
-Verfassung
 
 § 116
 
@@ -1741,17 +1666,24 @@ Beschlüsse, mit denen der Grosse Rat die kantonale Anerkennung von privatrechtl
 Organisation, Verfahren und Aufsicht
 
 Das Appellationsgericht wirkt als oberste kantonale Instanz in zivilrechtlichen, strafrechtlichen, ver waltungsrechtlichen und verfassungsrechtlichen Streitsachen.
-2
+1
+
+19
+
+111.100
+
+Verfassung
+
 Das Gesetz regelt Organisation, Zuständigkeiten und Verfahren der Gerichte. Die zuverlässige und
 speditive Abwicklung der Verfahren und die organisatorische Selbstständigkeit der Gerichte müssen
 gewährleistet sein.
 3
 Das Gesetz kann im Rahmen regionaler Vereinbarungen bestimmte Zuständigkeiten in Rechtsstreitigkeiten auf regionale Gerichte übertragen.
 4
-Das Appellationsgericht übt die Aufsicht über die unteren Gerichte aus. 24)
+Das Appellationsgericht übt die Aufsicht über die unteren Gerichte aus. *
 5
 Die Gerichte erstatten dem Grossen Rat jährlich Bericht.
-1
+2
 
 VI.5. Ombudsstelle
 § 118
@@ -1772,20 +1704,9 @@ Der Finanzhaushalt des Kantons und der Gemeinden ist sparsam, wirtschaftlich sow
 Der Kanton und die Gemeinden sorgen für eine umfassende Finanzplanung.
 3
 Das Budget und die Staatsrechnung berücksichtigen die Grundsätze von Transparenz und Öffentlichkeit.
-1
-
-24)
-
-§ 117 Abs. 4 in der Fassung des GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Ge schäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
-
-20
-
-111.100
-
-Verfassung
-
-Vor der Übernahme einer neuen Aufgabe sind ihre wirtschaftlichen und finanziellen Folgen zu ermitteln.
 4
+Vor der Übernahme einer neuen Aufgabe sind ihre wirtschaftlichen und finanziellen Folgen zu ermitteln.
+1
 
 § 120
 
@@ -1828,10 +1749,17 @@ Grundsätze der Besteuerung
 
 Bei der Ausgestaltung der Steuern sind die Grundsätze der Allgemeinheit, der Gleichheit und der
 wirtschaftlichen Leistungsfähigkeit zu beachten.
-2
+1
+
+20
+
+111.100
+
+Verfassung
+
 Die direkten Steuern sind so zu bemessen, dass die wirtschaftlich Schwachen geschont werden, die
 Selbstvorsorge gefördert wird sowie Leistungswille und Wettbewerbsfähigkeit erhalten bleiben.
-1
+2
 
 § 124
 
@@ -1863,12 +1791,6 @@ Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit
 3
 Andere Kirchen und Religionsgemeinschaften können auf dem Weg der Verfassungsänderung öffentlichrechtlich anerkannt werden.
 1
-
-21
-
-111.100
-
-Verfassung
 
 § 127
 
@@ -1910,6 +1832,12 @@ Die Verfassungen der öffentlichrechtlich anerkannten Kirchen und Religionsgemei
 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können für ihre Bedürfnisse öffentlichrechtliche Anstalten mit eigener Rechtspersönlichkeit errichten.
 1
 
+21
+
+111.100
+
+Verfassung
+
 § 130
 
 Rechte und Auflagen
@@ -1935,14 +1863,8 @@ Beurteilung strittiger Rechtsverhältnisse.
 Erlasse und letztinstanzliche Entscheide der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können durch ihre Mitglieder und ihre eigenen Körperschaften und Anstalten beim
 Appellationsgericht angefochten werden.
 3
-Das Gericht überprüft die Übereinstimmung des angefochtenen Akts mit Bundesrecht und mit kantonalem Recht. Es überprüft ferner die Übereinstimmung mit dem Recht der öffentlichrechtlich aner kannten Kirchen und Religionsgemeinschaft, sofern es deren eigenes Recht vorsieht.
+Das Gericht überprüft die Übereinstimmung des angefochtenen Akts mit Bundesrecht und mit kantonalem Recht. Es überprüft ferner die Übereinstimmung mit dem Recht der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaft, sofern es deren eigenes Recht vorsieht.
 1
-
-22
-
-111.100
-
-Verfassung
 
 VIII.2. Andere Kirchen und Religionsgemeinschaften
 § 132
@@ -1994,6 +1916,12 @@ Alle Kirchen und Religionsgemeinschaften kommen grundsätzlich selbst für die K
 auf.
 1
 
+22
+
+111.100
+
+Verfassung
+
 § 136
 
 Staatliche Leistungen an Kirchen und Religionsgemeinschaften
@@ -2027,19 +1955,12 @@ Verfahren fest.
 Teilrevision
 
 Die Teilrevision kann einzelne Bestimmungen oder mehrere sachlich zusammenhängende Bestimmungen umfassen.
-1
-
-23
-
-111.100
-
-Verfassung
-
+2
 Die Teilrevision erfolgt im Gesetzgebungsverfahren.
+3
 Beschliesst der Grosse Rat eine Teilrevision oder lässt er sich auf eine unformulierte Initiative auf
 Teilrevision ein, so kann er diesen Beschluss den Stimmberechtigten zum Entscheid vorlegen.
-2
-3
+1
 
 § 140
 
@@ -2065,8 +1986,7 @@ unmittelbar anwendbarem Recht dieser Verfassung nicht vereinbaren lassen.
 
 Erlass neuen Rechts
 
-Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes Recht zu ändern, so hat dies
-ohne Verzug zu geschehen.
+Ist nach dieser Verfassung neues Recht zu erlassen oder bestehendes Recht zu ändern, so hat dies ohne Verzug zu geschehen.
 1
 
 § 143
@@ -2082,6 +2002,12 @@ neuen Verfassung an.
 Für Initiativen, die gemäss § 6 IRG vor dem Inkrafttreten der neuen Verfassung eingereicht worden
 sind, gelten die Bestimmungen des IRG gemäss der Verfassung vom 2. Dezember 1889.
 1
+
+23
+
+111.100
+
+Verfassung
 
 § 144
 
@@ -2111,12 +2037,6 @@ dem Beginn des Wahlverfahrens in Kraft treten können. Solche Verordnungen sind 
 ohne Verzug durch ordentliches Recht abzulösen.
 1
 
-24
-
-111.100
-
-Verfassung
-
 § 147
 
 Einzelrichter und Einzelrichterinnen in Bettingen und Riehen
@@ -2130,7 +2050,7 @@ zu übergeben.
 
 Dringliche Grossratsbeschlüsse
 
-Nach bisherigem Recht vom Grossen Rat dringlich erklärte Beschlüsse bleiben in Kraft und unterlie gen den Bestimmungen von § 84 dieser Verfassung nicht.
+Nach bisherigem Recht vom Grossen Rat dringlich erklärte Beschlüsse bleiben in Kraft und unterliegen den Bestimmungen von § 84 dieser Verfassung nicht.
 1
 
 § 149
@@ -2141,7 +2061,7 @@ Ausgabenbeschlüsse, die nach bisherigem Recht ohne Leistungsauftrag gefasst wur
 Kraft, auch wenn das neue Recht solche Ausgaben an einen Leistungsauftrag bindet.
 1
 
-§ 150 25)
+§ 150 *
 
 Änderung der Kantonsverfassung vom 3. Juni 2015
 
@@ -2153,9 +2073,609 @@ Die laufende Amtsdauer der nach bisherigem Recht gewählten Ersatzrichterinnen u
 des Sozialversicherungsgerichts wird bis zum Beginn der Amtsdauer der nach neuem Recht zu wäh lenden Richterinnen und Richter des Sozialversicherungsgerichts verlängert.
 1
 
-25)
+Erlassgeschichte
+- § 11 Abs 2 lit. c eingefügt durch Volksabstimmung vom 10.6.2018 (in Kraft seit 5.7.2018); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 12.3.2019 und des Nationalrats
+vom 22.3.2019
+- § 15 Abs. 2 geändert am 14. September 2022, angenommen in der Volksabstimmung vom
+27.11.2022, in Kraft seit 19.1.2023 (KB 17.09.2022); eidg. Gewährleistung erteilt durch Beschlüsse
+des Ständerats vom 28.02.2024 und des Nationalrats vom 14.03.2024 (KB 12.06.2024)
 
-§ 150 beigefügt durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Geschäftsnr.
-14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22. 9. 2016 und des Nationalrats vom 27. 9. 2016.
+24
+
+Verfassung
+
+111.100
+
+- § 16a eingefügt am 14. September 2022, angenommen in der Volksabstimmung vom 27.11.2022, in
+Kraft seit 19.1.2023 (KB 17.09.2022); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats
+vom 28.02.2024 und des Nationalrats vom 14.03.2024 (KB 12.06.2024)
+- § 34 Titel und § 34 Abs. 2 geändert durch Volksabstimmung vom 10.6.2018 (in Kraft seit 5.7.2018);
+eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 12.3.2019 und des Nationalrats vom
+22.3.2019
+- § 34 Abs. 3 – 6 eingefügt durch Volksabstimmung vom 10.6.2018 (in Kraft seit 5.7.2018); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 12.3.2019 und des Nationalrats vom
+22.3.2019
+- § 40 Abs. 1 geändert durch GRB vom 13.11.2013, angenommen in der Volksabstimmung
+vom 9.2.2014 (wirksam seit 22.6.2014; Geschäftsnr. 13.0303); eidg. Gewährleistung erteilt durch Beschlüsse des Sänderats vom 5.3.2015 und des Nationalrats vom 11.3.2015.
+- § 44 Abs. 1 lit. e und f aufgehoben durch GRB vom 3.6.2015, angenommen in der Volksabstimmung
+vom 15.11.2015 (wirksam seit 30.12.2015; Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch
+Beschlüsse des Ständerats vom 22.9.2016 und des Nationalrats vom 27.9.2016
+- § 44 Abs. 3 beigefügt durch GRB vom 13.11.2013, angenommen in der Volksabstimmung vom
+9.2.2014 (wirksam seit 15.3.2015; Geschäftsnr. 13.0303); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 5.3.2013 und des Nationalrats vom 11.3.2015
+- § 46 Abs. 2 aufgehoben am 13.4.2016, in Kraft seit 1.7.2017 (KB 16.04.2016); eidg. Gewährleistung
+erteilt durch Beschlüsse des Ständerats vom 12.3.2019 und des Nationalrats vom 22.3.2019
+- § 46 Abs. 3, § 71 Abs. 1 und 2, § 89 Abs. 1 geändert durch GRB vom 3.6.2015, angenommen in der
+Volksabstimmung vom 15.11.2015 (wirksam seit 30.12.2015; Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22.9.2016 und des Nationalrats vom 27.9.2016
+- § 91 Abs. 1 lit. f aufgehoben durch GRB vom 21.9.2011, angenommen in der Volksabstimmung vom
+27.11.2011 (wirksam seit 1.7.2012; Geschäftsnr. 08.2131); eidgenössische Gewährleistung erteilt
+durch die Beschlüsse des Ständerats vom 29.2.2016 und des Nationalrats vom 3.3.2016 (publiziert am
+23.4.2016).
+- § 93 geändert durch GRB vom 9.9.2015, angenommen in der Volksabstimmung vom 28.2.2016
+(wirksam seit 29.2.2016; Geschäftsnr. 15.5240).
+- § 99 Abs. 1 geändert durch GRB vom 3.6.2015, angenommen in der Volksabstimmung vom
+15.11.2015 (wirksam seit 30.12.2015; Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom 22.9.2016 und des Nationalrats vom 27.9.2016.
+- § 110 Abs. 1 lit. d geändert durch GRB vom 21.9.2011, angenommen in der Volksabstimmung vom
+27.11.2011 (wirksam seit 1.7.2012; Geschäftsnr. 08.2131); eidgenössische Gewährleistung erteilt
+durch die Beschlüsse des Ständerats vom 29.2.2016 und des Nationalrats vom 3.3.2016 (publiziert am
+23.4.2016).
+- § 115 und § 117 Abs. 4 geändert durch GRB vom 3.6.2015, angenommen in der Volksabstimmung
+vom 15.11.2015 (wirksam seit 30.12.2015; Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch
+Beschlüsse des Ständerats vom 22.9.2016 und des Nationalrats vom 27.9.2016
+- § 150 beigefügt durch GRB vom 3.6.2015, angenommen in der Volksabstimmung vom 15.11.2015
+(wirksam seit 30.12.2015; Geschäftsnr. 14.0147); eidg. Gewährleistung erteilt durch Beschlüsse des
+Ständerats vom 22.9.2016 und des Nationalrats vom 27.9.2016.
 
 25
+
+111.100
+
+Verfassung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+23.03.2005
+
+13.07.2006
+
+Erlass
+
+Erstfassung
+
+KB 02.04.2005
+
+21.09.2011
+
+01.07.2012
+
+§ 91 Abs. 1, lit. f)
+
+aufgehoben
+
+-
+
+21.09.2011
+
+01.07.2012
+
+§ 110 Abs. 1, lit. d)
+
+geändert
+
+-
+
+13.11.2013
+
+22.06.2014
+
+§ 40 Abs. 1
+
+geändert
+
+-
+
+09.02.2014
+
+15.03.2015
+
+§ 44 Abs. 3
+
+eingefügt
+
+-
+
+03.06.2015
+
+30.12.2015
+
+§ 44 Abs. 1, lit. e)
+
+aufgehoben
+
+-
+
+03.06.2015
+
+30.12.2015
+
+§ 44 Abs. 1, lit. f)
+
+aufgehoben
+
+-
+
+03.06.2015
+
+30.12.2015
+
+§ 46 Abs. 3
+
+geändert
+
+-
+
+03.06.2015
+
+01.02.2017
+
+§ 71 Abs. 1
+
+geändert
+
+-
+
+03.06.2015
+
+01.02.2017
+
+§ 71 Abs. 2
+
+geändert
+
+-
+
+03.06.2015
+
+30.12.2015
+
+§ 89 Abs. 1
+
+geändert
+
+-
+
+03.06.2015
+
+01.07.2016
+
+§ 99 Abs. 1
+
+geändert
+
+-
+
+03.06.2015
+
+01.07.2016
+
+§ 115
+
+totalrevidiert
+
+-
+
+03.06.2015
+
+01.07.2016
+
+§ 117 Abs. 4
+
+geändert
+
+-
+
+03.06.2015
+
+30.12.2015
+
+§ 150
+
+eingefügt
+
+-
+
+09.09.2015
+
+29.02.2016
+
+§ 93
+
+totalrevidiert
+
+-
+
+13.04.2016
+
+01.07.2017
+
+§ 46 Abs. 2
+
+aufgehoben
+
+-
+
+10.06.2018
+
+05.07.2018
+
+§ 11 Abs. 2, lit. c)
+
+eingefügt
+
+-
+
+10.06.2018
+
+05.07.2018
+
+§ 34
+
+Titel geändert
+
+-
+
+10.06.2018
+
+05.07.2018
+
+§ 34 Abs. 2
+
+geändert
+
+-
+
+10.06.2018
+
+05.07.2018
+
+§ 34 Abs. 3
+
+eingefügt
+
+-
+
+10.06.2018
+
+05.07.2018
+
+§ 34 Abs. 4
+
+eingefügt
+
+-
+
+10.06.2018
+
+05.07.2018
+
+§ 34 Abs. 5
+
+eingefügt
+
+-
+
+10.06.2018
+
+05.07.2018
+
+§ 34 Abs. 6
+
+eingefügt
+
+-
+
+14.09.2022
+
+19.01.2023
+
+§ 15 Abs. 2
+
+geändert
+
+KB 17.09.2022
+
+14.09.2022
+
+19.01.2023
+
+§ 16a
+
+eingefügt
+
+KB 17.09.2022
+
+26
+
+111.100
+
+Verfassung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+23.03.2005
+
+13.07.2006
+
+Erstfassung
+
+KB 02.04.2005
+
+§ 11 Abs. 2, lit. c)
+
+10.06.2018
+
+05.07.2018
+
+eingefügt
+
+-
+
+§ 15 Abs. 2
+
+14.09.2022
+
+19.01.2023
+
+geändert
+
+KB 17.09.2022
+
+§ 16a
+
+14.09.2022
+
+19.01.2023
+
+eingefügt
+
+KB 17.09.2022
+
+§ 34
+
+10.06.2018
+
+05.07.2018
+
+Titel geändert
+
+-
+
+§ 34 Abs. 2
+
+10.06.2018
+
+05.07.2018
+
+geändert
+
+-
+
+§ 34 Abs. 3
+
+10.06.2018
+
+05.07.2018
+
+eingefügt
+
+-
+
+§ 34 Abs. 4
+
+10.06.2018
+
+05.07.2018
+
+eingefügt
+
+-
+
+§ 34 Abs. 5
+
+10.06.2018
+
+05.07.2018
+
+eingefügt
+
+-
+
+§ 34 Abs. 6
+
+10.06.2018
+
+05.07.2018
+
+eingefügt
+
+-
+
+§ 40 Abs. 1
+
+13.11.2013
+
+22.06.2014
+
+geändert
+
+-
+
+§ 44 Abs. 1, lit. e)
+
+03.06.2015
+
+30.12.2015
+
+aufgehoben
+
+-
+
+§ 44 Abs. 1, lit. f)
+
+03.06.2015
+
+30.12.2015
+
+aufgehoben
+
+-
+
+§ 44 Abs. 3
+
+09.02.2014
+
+15.03.2015
+
+eingefügt
+
+-
+
+§ 46 Abs. 2
+
+13.04.2016
+
+01.07.2017
+
+aufgehoben
+
+-
+
+§ 46 Abs. 3
+
+03.06.2015
+
+30.12.2015
+
+geändert
+
+-
+
+§ 71 Abs. 1
+
+03.06.2015
+
+01.02.2017
+
+geändert
+
+-
+
+§ 71 Abs. 2
+
+03.06.2015
+
+01.02.2017
+
+geändert
+
+-
+
+§ 89 Abs. 1
+
+03.06.2015
+
+30.12.2015
+
+geändert
+
+-
+
+§ 91 Abs. 1, lit. f)
+
+21.09.2011
+
+01.07.2012
+
+aufgehoben
+
+-
+
+§ 93
+
+09.09.2015
+
+29.02.2016
+
+totalrevidiert
+
+-
+
+§ 99 Abs. 1
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+-
+
+§ 110 Abs. 1, lit. d)
+
+21.09.2011
+
+01.07.2012
+
+geändert
+
+-
+
+§ 115
+
+03.06.2015
+
+01.07.2016
+
+totalrevidiert
+
+-
+
+§ 117 Abs. 4
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+-
+
+§ 150
+
+03.06.2015
+
+30.12.2015
+
+eingefügt
+
+-
+
+27
