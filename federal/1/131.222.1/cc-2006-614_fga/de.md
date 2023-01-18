@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Verfassung des Kantons Basel-Stadt, vom 23. März 2005"
 lang: "de"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20190322/de/xml/fedlex-data-admin-ch-eli-cc-2006-614_fga-20190322-de-xml-5.xml"
+version: "2023-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20230119/de/xml/fedlex-data-admin-ch-eli-cc-2006-614_fga-20230119-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung<br>des Kantons Basel-Stadt
 
-vom 23. März 2005 (Stand am 22. März 2019)[^1]
+vom 23. März 2005 (Stand am 19. Januar 2023)[^1]
 
 In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -152,7 +152,7 @@ Diese Verfassung gewährleistet überdies:
 
 - a. das Recht, dass Eltern innert angemessener Frist zu finanziell tragbaren Bedingungen eine staatliche oder private familienergänzende Tagesbetreuungsmöglichkeit für ihre Kinder angeboten wird, die den Bedürfnissen der Kinder entspricht;
 - b. das Petitionsrecht unter Einschluss eines Anspruchs auf Beantwortung innerhalb einer angemessenen Frist;
-- c.[^3] dass der Kanton das Recht auf Wohnen anerkennt. Er trifft die zu seiner Sicherung notwendigen Massnahmen, damit Personen, die in Basel-Stadt wohnhaft und angemeldet sind, sich einen ihrem Bedarf entsprechenden Wohnraum beschaffen können, dessen Mietzins oder Kosten ihre finanzielle Leistungsfähigkeit nicht übersteigt.
+- c.[^3] dass der Kanton das Recht auf Wohnen anerkennt. Er trifft die zu seiner Sicherung notwendigen Massnahmen, damit Personen, die in Basel-Stadt wohnhaft und angemeldet sind, sich <br> einen ihrem Bedarf entsprechenden Wohnraum beschaffen können, dessen Mietzins oder Kosten ihre finanzielle Leistungsfähigkeit nicht übersteigt.
 
 ## Verfahrensgarantien
 
@@ -197,7 +197,7 @@ Kanton und Gemeinden setzen sich über die einklagbaren Grundrechte hinaus zum Z
 
 <sup>1</sup> Der Staat orientiert sich bei der Erfüllung seiner Aufgaben an den Bedürfnissen und am Wohlergehen der Bevölkerung. Er berücksichtigt dabei die Würde, die Persönlichkeit und die Eigenverantwortung des einzelnen Menschen.
 
-<sup>2</sup> Er wirkt auf die Erhaltung der natürlichen Lebensgrundlagen und auf eine nachhaltige Entwicklung hin, die den Bedürfnissen der gegenwärtigen Generation entspricht, aber zugleich die ökologischen, wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen und ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu wählen.
+<sup>2</sup> Er wirkt auf die Erhaltung der natürlichen Lebensgrundlagen und auf eine nachhaltige Entwicklung hin, die den Bedürfnissen der gegenwärtigen Generation entspricht, aber zugleich die ökologischen, wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen und ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu wählen. Er trägt nach seinen Möglichkeiten dazu bei, dass die globale Erwärmung gegenüber dem vorindustriellen Niveau 1,5° C nicht übersteigt.[^5]
 
 <sup>3</sup> Er sorgt für Chancengleichheit und fördert die kulturelle Vielfalt, die Integration und die Gleichberechtigung in der Bevölkerung sowie die wirtschaftliche Entfaltung.
 
@@ -206,6 +206,20 @@ Kanton und Gemeinden setzen sich über die einklagbaren Grundrechte hinaus zum Z
 ###### § 16
 
 Die zuständigen Behörden des Staates überprüfen die Erfüllung der öffentlichen Aufgaben periodisch auf ihre Notwendigkeit, Wirksamkeit und Effizienz sowie ihre finanziellen Auswirkungen und deren Tragbarkeit.
+
+## Klimagerechtigkeit
+
+###### § 16a[^6]
+
+<sup>1</sup> In Anerkennung der Klimakrise als Bedrohung für Mensch, Ökosysteme, Wirtschaft und ein friedvolles Zusammenleben sowie als Chance für gesellschaftliche Innovation trifft der Staat effektive Massnahmen zu Klimaschutz und zum Schutz vor den Folgen der Klimaerhitzung.
+
+<sup>2</sup> Er sorgt im Rahmen seiner Kompetenzen dafür, dass der Ausstoss an Treibhausgasemissionen im Kanton Basel-Stadt in allen Sektoren bis 2037 auf Netto-Null sinkt.
+
+<sup>3</sup> Dazu legt er verbindliche 5-Jahresziele und Absenkpfade für Treibhausgase fest und handelt im Sinne von Verursacherprinzip und umfassender Klimagerechtigkeit.
+
+<sup>4</sup> Er setzt sich im Rahmen seiner Beteiligungen an Anstalten und Unternehmen des Finanz- und Verwaltungsvermögens dafür ein, dass diese in ihren gesamten Tätigkeiten den vorgenannten Zielen entsprechen.
+
+<sup>5</sup> Er setzt sich beim Bund für die notwendigen Rahmenbedingungen ein.
 
 ## Grundsätze <br>der Bildung <br>und Erziehung
 
@@ -347,21 +361,21 @@ Das Gesundheitswesen und die Ausübung der Gesundheitsberufe unterstehen der Auf
 
 <sup>4</sup> Er schützt den Menschen und seine Umwelt vor Lärm und sonstigen lästigen und schädlichen Einflüssen und trifft Massnahmen zur Vermeidung und Minderung von Risiken.
 
-## Raumplanung, Wohnschutz und Wohnumfeld[^5]
+## Raumplanung, Wohnschutz und Wohnumfeld[^7]
 
 ###### § 34
 
 <sup>1</sup> Der Staat sorgt für die zweckmässige und umweltschonende Nutzung des Bodens im Rahmen einer auf die grenzüberschreitende Agglomeration abgestimmten Siedlungsentwicklung. Er wahrt und fördert die Wohnlichkeit wie auch die städtebauliche Qualität.
 
-<sup>2</sup> Er fördert im Interesse eines ausgeglichenen Wohnungsmarktes den Wohnungsbau. Er achtet dabei auf ein angemessenes Angebot vor allem an familiengerechten Wohnungen. In gleicher Weise fördert er den Erhalt bestehenden bezahlbaren Wohnraums in allen Quartieren.[^6]
+<sup>2</sup> Er fördert im Interesse eines ausgeglichenen Wohnungsmarktes den Wohnungsbau. Er achtet dabei auf ein angemessenes Angebot vor allem an familiengerechten Wohnungen. In gleicher Weise fördert er den Erhalt bestehenden bezahlbaren Wohnraums in allen Quartieren.[^8]
 
-<sup>3</sup> In Zeiten von Wohnungsnot sorgt er, entsprechend den überwiegenden Bedürfnissen der Wohnbevölkerung, dafür, dass diese vor Verdrängung durch Kündigungen und Mietzinserhöhungen wirksam geschützt wird. Dies gilt insbesondere für die älteren und langjährigen Mietparteien.[^7]
+<sup>3</sup> In Zeiten von Wohnungsnot sorgt er, entsprechend den überwiegenden Bedürfnissen der Wohnbevölkerung, dafür, dass diese vor Verdrängung durch Kündigungen und Mietzinserhöhungen wirksam geschützt wird. Dies gilt insbesondere für die älteren und langjährigen Mietparteien.[^9]
 
-<sup>4</sup> Um bestehenden bezahlbaren Wohnraum zu erhalten, ergreift er, <br>ergänzend zum bundesrechtlichen Mieterschutz, alle notwendigen wohnpolitischen Massnahmen, die den Charakter der Quartiere, den aktuellen Wohnbestand sowie die bestehenden Wohn- und Lebensverhältnisse bewahren.[^8]
+<sup>4</sup> Um bestehenden bezahlbaren Wohnraum zu erhalten, ergreift er, <br>ergänzend zum bundesrechtlichen Mieterschutz, alle notwendigen wohnpolitischen Massnahmen, die den Charakter der Quartiere, den aktuellen Wohnbestand sowie die bestehenden Wohn- und Lebensverhältnisse bewahren.[^10]
 
-<sup>5</sup> Diese Massnahmen umfassen auch die befristete Einführung einer Bewilligungspflicht verbunden mit Mietzinskontrolle bei Renovation und Umbau sowie Abbruch von bezahlbaren Mietwohnungen.[^9]
+<sup>5</sup> Diese Massnahmen umfassen auch die befristete Einführung einer Bewilligungspflicht verbunden mit Mietzinskontrolle bei Renovation und Umbau sowie Abbruch von bezahlbaren Mietwohnungen.[^11]
 
-<sup>6</sup> Wohnungsnot besteht bei einem Leerwohnungsbestand von 1,5 Prozent oder weniger.[^10]
+<sup>6</sup> Wohnungsnot besteht bei einem Leerwohnungsbestand von 1,5 Prozent oder weniger.[^12]
 
 ## Kultur
 
@@ -415,7 +429,7 @@ Der Kanton und die Gemeinden fördern die Aufnahme neuer Bürger und Bürgerinne
 
 ###### § 40
 
-<sup>1</sup> Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im Kanton Basel-Stadt politischen Wohnsitz hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftrage Person vertreten wird.[^11]
+<sup>1</sup> Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im Kanton Basel-Stadt politischen Wohnsitz hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftrage Person vertreten wird.[^13]
 
 <sup>2</sup> Die Einwohnergemeinden können das Stimm- und Wahlrecht in Gemeindeangelegenheiten auf weitere Einwohner und Einwohnerinnen ausdehnen.
 
@@ -461,12 +475,12 @@ Die Stimmberechtigten wählen:
 - b. die Mitglieder des Regierungsrates;
 - c. aus den Mitgliedern des Regierungsrates den Regierungspräsidenten oder die Regierungspräsidentin;
 - d. die Gerichtspräsidenten und Gerichtspräsidentinnen;
-- [tab] e. und f.[^12] …
+- [tab] e. und f.[^14] …
 - g. die baselstädtischen Mitglieder des National- und Ständerates.
 
 <sup>2</sup> Die Mitglieder der beiden eidgenössischen Räte werden für die gleiche Amtsdauer gewählt.
 
-<sup>3</sup> An der Wahl des Mitglieds des Ständerates können sich auch Schweizerinnen und Schweizer beteiligen, die im Ausland wohnen und in eidgenössischen Angelegenheiten im Kanton Basel-Stadt stimmberechtigt sind.[^13]
+<sup>3</sup> An der Wahl des Mitglieds des Ständerates können sich auch Schweizerinnen und Schweizer beteiligen, die im Ausland wohnen und in eidgenössischen Angelegenheiten im Kanton Basel-Stadt stimmberechtigt sind.[^15]
 
 ### Wahlkreise
 
@@ -482,9 +496,9 @@ Die Stimmberechtigten wählen:
 
 <sup>1</sup> Der Grosse Rat wird nach dem Proporzwahlverfahren gewählt. Die Einwohnergemeinden Bettingen und Riehen haben Anspruch auf mindestens je einen Sitz.
 
-<sup>2</sup> …[^14]
+<sup>2</sup> …[^16]
 
-<sup>3</sup> Für die Wahl des Regierungsrates, des Regierungspräsidenten oder der Regierungspräsidentin, der Gerichtspräsidenten und Gerichtspräsidentinnen gilt das Majorzwahlverfahren.[^15]
+<sup>3</sup> Für die Wahl des Regierungsrates, des Regierungspräsidenten oder der Regierungspräsidentin, der Gerichtspräsidenten und Gerichtspräsidentinnen gilt das Majorzwahlverfahren.[^17]
 
 ## 4. Volksinitiative
 
@@ -755,9 +769,9 @@ Die Bürgergemeinden verleihen das Gemeindebürgerrecht. Sie führen ihre Betrie
 
 ###### § 71
 
-<sup>1</sup> Die Mitglieder des Grossen Rates und des Regierungsrates, der Staatsschreiber oder die Staatsschreiberin, der Beauftragte oder die Beauftragte für das Beschwerdewesen, die Richter und Richterinnen aller richterlichen Behörden, die Vorsitzenden und die Mitglieder aller Schlichtungsbehörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und Staatsanwältinnen können nur einer diese Behörden angehören.[^16]
+<sup>1</sup> Die Mitglieder des Grossen Rates und des Regierungsrates, der Staatsschreiber oder die Staatsschreiberin, der Beauftragte oder die Beauftragte für das Beschwerdewesen, die Richter und Richterinnen aller richterlichen Behörden, die Vorsitzenden und die Mitglieder aller Schlichtungsbehörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und Staatsanwältinnen können nur einer diese Behörden angehören.[^18]
 
-<sup>2</sup> Personen, die in leitender Stellung in der Verwaltung oder als persönliche Mitarbeiter und Mitarbeiterinnen des Regierungsrates oder von Mitgliedern des Regierungsrates regelmässig massgeblich den Regierungsrat bei seinen Beschlüssen und Entscheiden beraten und bei der Vorbereitung mitwirken, können dem Grossen Rat nicht angehören. Das gilt auch für die Verwaltungschefin oder den Verwaltungschef des Appellationsgerichtes.[^17]
+<sup>2</sup> Personen, die in leitender Stellung in der Verwaltung oder als persönliche Mitarbeiter und Mitarbeiterinnen des Regierungsrates oder von Mitgliedern des Regierungsrates regelmässig massgeblich den Regierungsrat bei seinen Beschlüssen und Entscheiden beraten und bei der Vorbereitung mitwirken, können dem Grossen Rat nicht angehören. Das gilt auch für die Verwaltungschefin oder den Verwaltungschef des Appellationsgerichtes.[^19]
 
 <sup>3</sup> Das Gesetz bestimmt das Nähere. Es kann weitere Unvereinbarkeiten für andere Behörden festlegen.
 
@@ -920,7 +934,7 @@ Der Grosse Rat beschliesst:
 
 ###### § 89
 
-<sup>1</sup> Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftragten oder die Be-auftragte für das Beschwerdewesen sowie die Richter und Richterinnen, sofern das Gesetz nichts anderes vorsieht.[^18]
+<sup>1</sup> Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftragten oder die Be-auftragte für das Beschwerdewesen sowie die Richter und Richterinnen, sofern das Gesetz nichts anderes vorsieht.[^20]
 
 <sup>2</sup> Das Gesetz kann dem Grossen Rat weitere Wahlbefugnisse übertragen.
 
@@ -940,12 +954,12 @@ Der Grosse Rat beschliesst:
 
 Der Grosse Rat:
 
-- a. übt die von der Bundesverfassung[^19] den Kantonen eingeräumten Mitwirkungsrechte aus. Ausgenommen davon sind Vernehmlassungen an Bundesbehörden;
+- a. übt die von der Bundesverfassung[^21] den Kantonen eingeräumten Mitwirkungsrechte aus. Ausgenommen davon sind Vernehmlassungen an Bundesbehörden;
 - b. entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen Behörden;
 - c. erwahrt die kantonalen Wahlen;
 - d. beschliesst über Amnestie und Begnadigungen;
 - e. entscheidet über Grenzbereinigungen des Kantons- und Stadtgebietes;
-- f.[^20] …
+- f.[^22] …
 - g. entscheidet über die Zulässigkeit von Volksinitiativen oder legt diese Frage direkt dem Appellationsgericht zum Entscheid vor;
 - h. beschliesst über die kantonale Anerkennung und den Entzug der kantonalen Anerkennung von privatrechtlichen Kirchen und Religionsgemeinschaften.
 
@@ -968,7 +982,7 @@ Der Grosse Rat beschliesst über Anträge und Entwürfe zu Gesetzen und Beschlü
 
 ###### § 93
 
-Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Das Gesetz regelt die Einzelheiten, insbesondere die Instrumente, mit welchen der Grosse Rat auf den Zuständigkeitsbereich des Regierungsrates einwirken kann.[^21]
+Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Das Gesetz regelt die Einzelheiten, insbesondere die Instrumente, mit welchen der Grosse Rat auf den Zuständigkeitsbereich des Regierungsrates einwirken kann.[^23]
 
 ### Präsidium
 
@@ -1015,7 +1029,7 @@ Das Plenum des Grossen Rates und seine Kommissionen sind beschlussfähig, wenn d
 
 ###### § 99
 
-<sup>1</sup> Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftragten oder die Beauftragte für das Beschwerdewesen sowie die Richter und Richterinnen, sofern das Gesetz nichts anderes vorsieht.[^22]
+<sup>1</sup> Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftragten oder die Beauftragte für das Beschwerdewesen sowie die Richter und Richterinnen, sofern das Gesetz nichts anderes vorsieht.[^24]
 
 <sup>2</sup> Ausführende Bestimmungen zu seiner Organisation und Geschäftsordnung kann der Grosse Rat durch Grossratsbeschluss erlassen.
 
@@ -1131,7 +1145,7 @@ Der Regierungsrat hat die folgenden Aufgaben:
 - a. die Wahrung der öffentlichen Sicherheit und Ordnung;
 - b. die Mitwirkung im Bund, soweit sie nicht dem Grossen Rat vorbehalten ist;
 - c. die Wahlen, soweit sie nicht anderen Organen übertragen sind;
-- d.[^23] die Verleihung des Kantonsbürgerrechts
+- d.[^25] die Verleihung des Kantonsbürgerrechts
 - e. die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates;
 - f. die Erwahrung der kantonalen Volksabstimmungen.
 
@@ -1181,7 +1195,7 @@ Die Zivilgerichtsbarkeit obliegt dem Zivilgericht und dem Appellationsgericht.
 
 ### Verwaltungsgerichtsbarkeit
 
-###### § 115[^24]
+###### § 115[^26]
 
 Die Verwaltungsgerichtsbarkeit obliegt dem Sozialversicherungsgericht, den vom Gesetz vorgesehenen Rekurskommissionen, dem Gericht für fürsorgerische Unterbringungen und dem Appellationsgericht.
 
@@ -1193,7 +1207,7 @@ Die Verwaltungsgerichtsbarkeit obliegt dem Sozialversicherungsgericht, den vom G
 
 Das Appellationsgericht beurteilt als Verfassungsgericht:
 
-- a. Beschwerden wegen Verletzung von verfassungsmässigen Rechten der Bundesverfassung[^25] und der Kantonsverfassung, soweit diese Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden kann;
+- a. Beschwerden wegen Verletzung von verfassungsmässigen Rechten der Bundesverfassung[^27] und der Kantonsverfassung, soweit diese Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden kann;
 - b. auf Beschwerde oder auf Vorlage des Grossen Rates die Zulässigkeit von Volksinitiativen;
 - c. Beschwerden wegen Missachtung von Inhalt und Zweck einer unformulierten Initiative durch den Grossen Rat;
 - d. Streitigkeiten betreffend den Schutz der Autonomie der Gemeinden.
@@ -1218,7 +1232,7 @@ Beim Verfassungsgericht können durch Beschwerde nicht angefochten werden:
 
 <sup>3</sup> Das Gesetz kann im Rahmen regionaler Vereinbarungen bestimmte Zuständigkeiten in Rechtsstreitigkeiten auf regionale Gerichte übertragen.
 
-<sup>4</sup> Das Appellationsgericht übt die Aufsicht über die unteren Gerichte aus.[^26]
+<sup>4</sup> Das Appellationsgericht übt die Aufsicht über die unteren Gerichte aus.[^28]
 
 <sup>5</sup> Die Gerichte erstatten dem Grossen Rat jährlich Bericht.
 
@@ -1480,7 +1494,7 @@ Mitglieder von Behörden bleiben im Amt bis zum Ablauf ihrer nach bisherigem Rec
 
 Die neuen Bestimmungen dieser Verfassung über die Mitgliederzahl und die Beschlussfähigkeit des Grossen Rates werden auf die nächste Amtszeit wirksam.
 
-## Unvereinbarkeit, Ausschluss, Regierungspräsidium
+## Unvereinbarkeit, Ausschluss, <br>Regierungspräsidium
 
 ###### § 146
 
@@ -1500,15 +1514,15 @@ Das Amt der Einzelrichter und Einzelrichterinnen in den Gemeinden Bettingen und 
 
 Nach bisherigem Recht vom Grossen Rat dringlich erklärte Beschlüsse bleiben in Kraft und unterliegen den Bestimmungen von § 84 dieser Verfassung nicht.
 
-## Ausgabenbeschlüsse<br>(§ 88 Abs. 2)
+## Ausgabenbeschlüsse <br>(§ 88 Abs. 2)
 
 ###### § 149
 
 Ausgabenbeschlüsse, die nach bisherigem Recht ohne Leistungsauftrag gefasst wurden, bleiben in Kraft, auch wenn das neue Recht solche Ausgaben an einen Leistungsauftrag bindet.
 
-## Änderung der Kantonsverfassung vom 3. Juni 2015
+## Änderung der Kantonsverfassung vom <br>3. Juni 2015
 
-###### § 150[^27]
+###### § 150[^29]
 
 <sup>1</sup> Die laufende Amtsdauer der nach bisherigem Recht gewählten Gerichtspräsidentinnen und Gerichtspräsidenten, der Statthalterinnen und Statthalter sowie Richterinnen und Richter wird bis zum Beginn der Amtsdauer der nach neuem Recht zu wählenden Gerichtspräsidentinnen und Gerichtspäsidenten sowie Richterinnen und Richter verlängert.
 
@@ -1520,7 +1534,7 @@ Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
 
 **Abgaben** (s. Steuern)
 
-**Abstimmungen** 41<sup>a</sup>, 47-52, 66, 84<sup>2</sup>
+**Abstimmungen** 41<sup>a</sup>, 47–52, 66, 84<sup>2</sup>
 
 - [tab] – Recht auf freie 11<sup>1v</sup>
 
@@ -1538,7 +1552,7 @@ Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
 
 **Anstalten** 67
 
-**Aufgaben** des Kantons 15-38
+**Aufgaben** des Kantons 15–38
 
 **Aufgaben,** öffentliche
 
@@ -1828,6 +1842,8 @@ Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
 
 **Kirchen** (s. Religionsgemeinschaften)
 
+**Klimaschutz** 15<sup>2</sup>, 16*a*
+
 **Kommunikation** 11<sup>1g</sup>
 
 **Kultur** 35
@@ -2030,7 +2046,7 @@ Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
 - [tab] – Staatsgewalt 1
 - [tab] – Grundsätze staatlichen Handelns 5
 
-- [tab] – Staatsaufgaben und -ziele 15-38
+- [tab] – Staatsaufgaben und -ziele 15–38
 
 **Staatsgewalt** 1<sup>2</sup>
 
@@ -2050,7 +2066,7 @@ Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
 - [tab] – kommunale 61
 - [tab] – kantonale 121<sup>a</sup>, 122
 
-**Stimmrecht** 40-43
+**Stimmrecht** 40–43
 
 **Strafgerichtsbarkeit** 114
 
@@ -2154,30 +2170,32 @@ Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
 
 **Zweckverbände** der Gemeinden 67<sup>2</sup>
 
-[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
 [^2]: SR 101
 [^3]: Angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741). Diese Verfassungsänderung ist spätestens zwei Jahre nach ihrer Annahme durch die Stimmberechtigten umzusetzen.
 [^4]: SR 101
-[^5]: Angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
-[^6]: Dritter Satz angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
+[^5]: Zweiter Satz angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 19. Jan. 2023. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 3; 2023 2671).
+[^6]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 19. Jan. 2023. Gewährleistungsbeschluss vom 14. März 2024 (BBl 2024 665 Art. 3; 2023 2671).
 [^7]: Angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
-[^8]: Angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
+[^8]: Dritter Satz angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
 [^9]: Angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
 [^10]: Angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
-[^11]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 22. Juni 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014 9091).
-[^12]: Aufgehoben in der Volksabstimmung vom 15. Nov. 2015, mit Wirkung seit 30. Dez. 2015. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-[^13]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 15. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014 9091).
-[^14]: Aufgehoben in der Volksabstimmung vom 12. Febr. 2017, mit Wirkung seit 1. Juli 2017. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 1, 2018 7741).
-[^15]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-[^16]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Febr. 2017. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-[^17]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Febr. 2017. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-[^18]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-[^19]: SR 101
-[^20]: Aufgehoben in der Volksabstimmung vom 27. Nov. 2011, mit Wirkung seit 8. März 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
-[^21]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 29. Febr. 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 1 1499).
-[^22]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-[^23]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 8. März 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
+[^11]: Angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
+[^12]: Angenommen in der Volksabstimmung vom 10. Juni 2018, in Kraft seit 5. Juli 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 2, 2018 7741).
+[^13]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 22. Juni 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014 9091).
+[^14]: Aufgehoben in der Volksabstimmung vom 15. Nov. 2015, mit Wirkung seit 30. Dez. 2015. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+[^15]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 15. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014 9091).
+[^16]: Aufgehoben in der Volksabstimmung vom 12. Febr. 2017, mit Wirkung seit 1. Juli 2017. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 4 Abs. 1, 2018 7741).
+[^17]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+[^18]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Febr. 2017. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+[^19]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Febr. 2017. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+[^20]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+[^21]: SR 101
+[^22]: Aufgehoben in der Volksabstimmung vom 27. Nov. 2011, mit Wirkung seit 8. März 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
+[^23]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 29. Febr. 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 1 1499).
 [^24]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-[^25]: SR 101
+[^25]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 8. März 2015. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
 [^26]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-[^27]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+[^27]: SR 101
+[^28]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+[^29]: Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
