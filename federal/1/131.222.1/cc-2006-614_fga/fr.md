@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Constitution du canton de Bâle-Ville, du 23 mars 2005"
 lang: "fr"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20190322/fr/xml/fedlex-data-admin-ch-eli-cc-2006-614_fga-20190322-fr-xml-5.xml"
+version: "2023-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20230119/fr/xml/fedlex-data-admin-ch-eli-cc-2006-614_fga-20230119-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution<br>du canton de Bâle-Ville
 
-du 23 mars 2005 (État le 22 mars 2019)[^2]
+du 23 mars 2005 (État le 19 janvier 2023)[^2]
 
 Conscient de sa responsabilité envers la Création et des limites du pouvoir de l’être humain,
 
@@ -203,15 +203,29 @@ En plus des droits fondamentaux justiciables qui sont garantis par la présente 
 
 <sup>1</sup> L’État remplit ses tâches en fonction des besoins de la population et en ayant pour objectif sa prospérité. Il agit dans le respect de la dignité, de la personnalité et de la responsabilité de chacun.
 
-<sup>2</sup> Il s’efforce de préserver les ressources naturelles et d’oeuvrer à un développement durable qui réponde aux besoins des générations présentes sans toutefois mettre en péril l’héritage écologique, économique et social des générations futures et sans risquer de les priver du choix de leur propre mode de vie.
+<sup>2</sup> Il s’efforce de préserver les ressources naturelles et d’oeuvrer à un développement durable qui réponde aux besoins des générations présentes sans toutefois mettre en péril l’héritage écologique, économique et social des générations futures et sans risquer de les priver du choix de leur propre mode de vie. Il contribue, dans la mesure de ses possibilités, à ce que le réchauffement climatique ne dépasse pas 1,5° C par rapport au niveau préindustriel.[^6]
 
 <sup>3</sup> Il veille à garantir l’égalité des chances et favorise la pluralité culturelle, l’intégration et l’égalité de droit au sein de la population et la prospérité économique.
 
-## Contrôle de l’accomplisse-ment des tâches
+## Contrôle de l’accomplissement des tâches
 
 ###### § 16
 
 Les autorités compétentes de l’État s’assurent périodiquement que les tâches assumées par les pouvoirs publics sont bien nécessaires, efficaces et remplies de manière économiquement optimale, qu’elles sont supportables et que leur conséquences financières sont maîtrisées.
+
+## Justice climatique
+
+###### § 16a[^7]
+
+<sup>1</sup> Reconnaissant la crise climatique comme une menace pour les êtres humains, les écosystèmes, l’économie et la coexistence pacifique et comme une opportunité pour l’innovation sociale, l’État prend des mesures efficaces pour la protection du climat et face aux conséquences du réchauffement climatique.
+
+<sup>2</sup> Il veille, dans le cadre de ses compétences, à ce que les émissions de gaz à effet de serre dans le canton de Bâle-Ville soient réduites à zéro net dans tous les secteurs d’ici à 2037.
+
+<sup>3</sup> Dans ce but, il fixe, de manière contraignante, des objectifs pour des périodes de cinq ans et des trajectoires de réduction des gaz à effet de serre et agit selon le principe du pollueur-payeur et d’une justice climatique globale.
+
+<sup>4</sup> Il s’engage, dans le cadre de ses participations à des établissements et entreprises du patrimoine financier et administratif, à ce que ceux-ci satisfassent dans toutes leurs activités aux objectifs susmentionnés.
+
+<sup>5</sup> Il s’engage auprès de la Confédération pour créer les conditions cadres nécessaires.
 
 ## Principes régissant la formation et l’éducation
 
@@ -353,21 +367,21 @@ L’État exerce sa surveillance sur le secteur de la santé et sur l’exercice
 
 <sup>4</sup> Il protège la population et l’environnement contre le bruit et les autres immissions désagréables ou nuisibles et prend des mesures d’élimination ou de réduction des risques.
 
-## Aménagement du territoire, <br>protection du logement et habitat[^6]
+## Aménagement du territoire, protection du logement et habitat[^8]
 
 ###### § 34
 
 <sup>1</sup> L’État veille à ce que le sol soit utilisé de manière judicieuse et respectueuse de l’environnement dans le contexte d’un développement urbain adapté aux besoins de l’agglomération de part et d’autre de la frontière. Il préserve et encourage la qualité de l’habitat et la qualité urbanistique.
 
-<sup>2</sup> Il encourage la construction de logements dans l’intérêt de l’équilibre du marché du logement. Il veille à ce qu’il n’y ait pas pénurie de logements, notamment de logements adaptés aux familles. Il encourage également le maintien de logements abordables dans tous les quartiers.[^7]
+<sup>2</sup> Il encourage la construction de logements dans l’intérêt de l’équilibre du marché du logement. Il veille à ce qu’il n’y ait pas pénurie de logements, notamment de logements adaptés aux familles. Il encourage également le maintien de logements abordables dans tous les quartiers.[^9]
 
-<sup>3</sup> En période de pénurie de logements, il veille, conformément aux besoins généraux de la population résidante, à ce que celle-ci soit protégée efficacement contre les résiliations de bail et les hausses de loyer. Il se concentre en particulier sur les locataires âgés ou anciens.[^8]
+<sup>3</sup> En période de pénurie de logements, il veille, conformément aux besoins généraux de la population résidante, à ce que celle-ci soit protégée efficacement contre les résiliations de bail et les hausses de loyer. Il se concentre en particulier sur les locataires âgés ou anciens.[^10]
 
-<sup>4</sup> Pour maintenir les logements abordables existants, il prend toutes les mesures politiques nécessaires, en complément de la protection des locataires inscrite dans le droit fédéral, pour préserver le caractère des quartiers, le nombre de logements existants et les conditions de logement et de vie existantes.[^9]
+<sup>4</sup> Pour maintenir les logements abordables existants, il prend toutes les mesures politiques nécessaires, en complément de la protection des locataires inscrite dans le droit fédéral, pour préserver le caractère des quartiers, le nombre de logements existants et les conditions de logement et de vie existantes.[^11]
 
-<sup>5</sup> Ces mesures englobent l’introduction, pour une durée limitée, d’une autorisation obligatoire assortie d’un contrôle des loyers lors de rénovations et de transformations ainsi que de démolitions de logements abordables.[^10]
+<sup>5</sup> Ces mesures englobent l’introduction, pour une durée limitée, d’une autorisation obligatoire assortie d’un contrôle des loyers lors de rénovations et de transformations ainsi que de démolitions de logements abordables.[^12]
 
-<sup>6</sup> Il y a pénurie de logements quand le pourcentage de logements vacants est inférieur ou égal à 1,5 %.[^11]
+<sup>6</sup> Il y a pénurie de logements quand le pourcentage de logements vacants est inférieur ou égal à 1,5 %.[^13]
 
 ## Culture
 
@@ -421,7 +435,7 @@ L’État et les communes encouragent l’octroi du droit de cité à de nouveau
 
 ###### § 40
 
-<sup>1</sup> Tous les Suisses et toutes les Suissesses qui ont 18 ans révolus, qui ont leur domicile politique dans le canton de Bâle-Ville et qui ne sont pas sous curatelle de portée générale en raison d’une incapacité de discernement durable ni représentés par un mandataire pour cause d’inaptitude ont le droit de vote.[^12]
+<sup>1</sup> Tous les Suisses et toutes les Suissesses qui ont 18 ans révolus, qui ont leur domicile politique dans le canton de Bâle-Ville et qui ne sont pas sous curatelle de portée générale en raison d’une incapacité de discernement durable ni représentés par un mandataire pour cause d’inaptitude ont le droit de vote.[^14]
 
 <sup>2</sup> Les communes municipales peuvent étendre le droit de vote en matière communale à d’autres catégories d’habitants.
 
@@ -467,12 +481,12 @@ Les citoyens ayant le droit de vote élisent:
 - b. les membres du Conseil d’État;
 - c. le membre du Conseil d’État qui exercera la fonction de président du Gouvernement;
 - d. les présidents des tribunaux;
-- e. et f. [^13] …
+- e. et f. [^15] …
 - g. les représentants du canton de Bâle-Ville au Conseil national et au Conseil des États.
 
 <sup>2</sup> La durée de fonction des membres du Conseil national et des membres du Conseil des États est la même.
 
-<sup>3</sup> Les Suisses et les Suissesses qui résident à l’étranger et qui ont le droit de vote en matière fédérale dans le canton de Bâle-Ville peuvent participer à l’élection des membres du Conseil des États.[^14]
+<sup>3</sup> Les Suisses et les Suissesses qui résident à l’étranger et qui ont le droit de vote en matière fédérale dans le canton de Bâle-Ville peuvent participer à l’élection des membres du Conseil des États.[^16]
 
 ### Circonscriptions électorales
 
@@ -488,9 +502,9 @@ Les citoyens ayant le droit de vote élisent:
 
 <sup>1</sup> Le Grand Conseil est élu au scrutin proportionnel. Les communes de Bettingen et de Riehen ont droit à au moins un siège chacune.
 
-<sup>2</sup> …[^15]
+<sup>2</sup> …[^17]
 
-<sup>3</sup> Les membres du Conseil d’État, le président du Gouvernement et les présidents des tribunaux sont élus au scrutin majoritaire.[^16]
+<sup>3</sup> Les membres du Conseil d’État, le président du Gouvernement et les présidents des tribunaux sont élus au scrutin majoritaire.[^18]
 
 ## 4. Initiative populaire
 
@@ -634,7 +648,7 @@ Les communes (communes municipales et communes bourgeoises) sont des collectivit
 
 <sup>1</sup> L’existence et l’intégrité territoriale et patrimoniale des communes sont garanties.
 
-<sup>2</sup> La fusion, la division et la réorganisation de communes sont soumis à l’approbation des citoyens ayant le droit de vote des communes touchées et de l’État.
+<sup>2</sup> La fusion, la division et la réorganisation de communes sont soumises à l’approbation des citoyens ayant le droit de vote des communes touchées et de l’État.
 
 <sup>3</sup> Toute rectification de frontière entre les communes municipales de Bettingen et de Riehen est soumise à l’approbation du Conseil d’État.
 
@@ -761,9 +775,9 @@ Les communes bourgeoises confèrent le droit de cité de la commune. Elles dirig
 
 ###### § 71
 
-<sup>1</sup> Les fonctions de membre du Grand Conseil et du Conseil d’État, de chancelier d’État, de médiateur, de juge de toutes les autorités judiciaires, de président et de membre de toutes les autorités de conciliation, de greffier à la Cour d’appel et de procureur sont incompatibles.[^17]
+<sup>1</sup> Les fonctions de membre du Grand Conseil et du Conseil d’État, de chancelier d’État, de médiateur, de juge de toutes les autorités judiciaires, de président et de membre de toutes les autorités de conciliation, de greffier à la Cour d’appel et de procureur sont incompatibles.[^19]
 
-<sup>2</sup> Les cadres supérieurs de l’administration et les collaborateurs personnels des conseillers d’État ou du Conseil d’État dans son ensemble qui participent de manière régulière et déterminante à la préparation et à la prise des décisions du Conseil d’État ne peuvent pas être membres du Grand Conseil. L’interdiction s’applique aussi au responsable administratif de la Cour d’appel.[^18]
+<sup>2</sup> Les cadres supérieurs de l’administration et les collaborateurs personnels des conseillers d’État ou du Conseil d’État dans son ensemble qui participent de manière régulière et déterminante à la préparation et à la prise des décisions du Conseil d’État ne peuvent pas être membres du Grand Conseil. L’interdiction s’applique aussi au responsable administratif de la Cour d’appel.[^20]
 
 <sup>3</sup> La loi règle les détails. Elle peut prévoir d’autres incompatibilités.
 
@@ -928,7 +942,7 @@ Le Grand Conseil décide:
 
 ###### § 89
 
-<sup>1</sup> Sur proposition de sa commission, le Grand Conseil élit le médiateur et les juges, pour autant que la loi n’en dispose pas autrement.[^19]
+<sup>1</sup> Sur proposition de sa commission, le Grand Conseil élit le médiateur et les juges, pour autant que la loi n’en dispose pas autrement.[^21]
 
 <sup>2</sup> La loi peut conférer au Grand Conseil d’autres compétences électorales.
 
@@ -948,12 +962,12 @@ Le Grand Conseil décide:
 
 Le Grand Conseil:
 
-- a. exerce les droits de participation conférés aux cantons par la Constitution fédérale[^20]; sont exceptées les réponses aux procédures de consultation organisées par des autorités fédérales;
+- a. exerce les droits de participation conférés aux cantons par la Constitution fédérale[^22]; sont exceptées les réponses aux procédures de consultation organisées par des autorités fédérales;
 - b. tranche en cas de conflit de compétence opposant des autorités suprêmes de l’État;
 - c. constate le résultat des élections cantonales;
 - d. décide des demandes d’amnistie et des recours en grâce;
 - e. décide des rectifications de frontières cantonales ou municipales;
-- f.[^21] …
+- f.[^23] …
 - g. décide de la recevabilité des initiatives populaires ou soumet la question directement à la Cour d’appel en lui demandant de trancher;
 - h. décide de la reconnaissance par l’État des Églises et communautés religieuses de droit privé et du retrait de cette reconnaissance.
 
@@ -976,7 +990,7 @@ Le Grand Conseil décide des propositions et des projets de lois et d’arrêté
 
 ###### § 93
 
-Le Grand Conseil peut confier des mandats au Conseil d’État. La loi règle les modalités et définit notamment les instruments à l’aide desquels le Grand Conseil peut exercer une influence sur les domaines relevant de la compétence du Conseil d’État.[^22]
+Le Grand Conseil peut confier des mandats au Conseil d’État. La loi règle les modalités et définit notamment les instruments à l’aide desquels le Grand Conseil peut exercer une influence sur les domaines relevant de la compétence du Conseil d’État.[^24]
 
 ### Présidence
 
@@ -1021,7 +1035,7 @@ Le plénum du Grand Conseil et ses commissions délibèrent valablement lorsque 
 
 ###### § 99
 
-<sup>1</sup> L’organisation et le règlement du Grand Conseil, ainsi que ses rapports avec le Conseil d’État, les tribunaux et le médiateur, sont régis par la loi.[^23]
+<sup>1</sup> L’organisation et le règlement du Grand Conseil, ainsi que ses rapports avec le Conseil d’État, les tribunaux et le médiateur, sont régis par la loi.[^25]
 
 <sup>2</sup> Le Grand Conseil peut édicter des dispositions d’exécution concernant son organisation et son règlement par voie d’arrêté.
 
@@ -1137,7 +1151,7 @@ Le Conseil d’État assume les tâches suivantes:
 - a. le maintien de la sécurité et de l’ordre publics;
 - b. la participation au niveau fédéral, à moins que la compétence n’en revienne au Grand Conseil;
 - c. les élections, à moins que d’autres organes n’en soient chargés;
-- d.[^24] l’octroi du droit de cité cantonal;
+- d.[^26] l’octroi du droit de cité cantonal;
 - e. la présentation au Grand Conseil d’un rapport annuel portant sur toutes les unités de l’administration cantonale;
 - f. la constatation des résultats des votations cantonales.
 
@@ -1187,7 +1201,7 @@ La juridiction civile relève du Tribunal civil et de la Cour d’appel.
 
 ### Juridiction administrative
 
-###### § 115[^25]
+###### § 115[^27]
 
 La juridiction administrative relève du Tribunal des assurances sociales, des commissions de recours prévues par la loi, du Tribunal de placement à des fins d’assistance et de la Cour d’appel.
 
@@ -1199,7 +1213,7 @@ La juridiction administrative relève du Tribunal des assurances sociales, des c
 
 La Cour d’appel connaît, en tant que cour constitutionnelle:
 
-- a. des recours formés pour violation de droits constitutionnels garantis par la Constitution fédérale[^26] ou par la Constitution cantonale, lorsqu’il n’existe pas d’autres voies de droit pour les faire valoir;
+- a. des recours formés pour violation de droits constitutionnels garantis par la Constitution fédérale[^28] ou par la Constitution cantonale, lorsqu’il n’existe pas d’autres voies de droit pour les faire valoir;
 - b. des recours ou des interventions du Grand Conseil ayant pour objet la recevabilité d’une initiative populaire;
 - c. des recours formés pour cause de non-prise en compte par le Grand Conseil du contenu et de l’objectif d’une initiative conçue en termes généraux;
 - d. des litiges portant sur la protection de l’autonomie des communes.
@@ -1224,7 +1238,7 @@ Ne peuvent pas faire l’objet d’un recours à la Cour constitutionnelle:
 
 <sup>3</sup> Dans le cadre de conventions d’ordre régional, la loi peut confier certaines compétences juridictionnelles à des tribunaux régionaux.
 
-<sup>4</sup> La Cour d’appel exerce sa surveillance sur les tribunaux inférieurs.[^27]
+<sup>4</sup> La Cour d’appel exerce sa surveillance sur les tribunaux inférieurs.[^29]
 
 <sup>5</sup> Les tribunaux présentent au Grand Conseil un rapport annuel.
 
@@ -1514,7 +1528,7 @@ Les arrêtés financiers qui ont été décidés selon l’ancien droit sans man
 
 ## Modification de la constitution cantonale du 3 juin 2015
 
-###### § 150[^28]
+###### § 150[^30]
 
 Les arrêtés financiers qui ont été décidés selon l’ancien droit sans mandat de prestations restent en vigueur même si ces dépenses doivent être assorties d’un mandat de prestations en vertu du nouveau droit.
 
@@ -1904,6 +1918,8 @@ Juge
 
 - – cf. Tribunaux
 
+Justice climatique 16*a*
+
 **Langues** 76
 
 **Législature**92, 102<sup>1</sup>, 145
@@ -2020,6 +2036,8 @@ Protection
 Publicité 119<sup>3</sup>
 
 - – séances du Grand Conseil 96
+
+Réchauffement climatique 15<sup>2</sup>
 
 Référendum 51
 
@@ -2144,30 +2162,32 @@ Vote, droit de 40–43
 - [tab] cf. aussi Élections
 
 [^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
-[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
 [^3]: RS 101
 [^4]: Accepté en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719). Cette modification constitutionnelle doit être mise en œuvre dans les deux ans suivant son acceptation par les citoyens.
 [^5]: RS 101
-[^6]: Accepté en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
-[^7]: Phrase acceptée en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
+[^6]: Phrase acceptée en votation populaire du 27 nov. 2022, en vigueur depuis le 19 janv. 2023. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 3; 2023 2671).
+[^7]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 19 janv. 2023. Garantie de l’Ass. féd. du 14 mars 2024 (FF 2024 665 art. 3; 2023 2671).
 [^8]: Accepté en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
-[^9]: Accepté en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
+[^9]: Phrase acceptée en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
 [^10]: Accepté en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
 [^11]: Accepté en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
-[^12]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 22 juin 2014. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 4, 2014 8899).
-[^13]: Abrogées en votation populaire du 15 nov. 2015, avec effet au 30 déc. 2015. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-[^14]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 15 mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 4, 2014 8899).
-[^15]: Abrogé en votation populaire du 12 fév. 2017, avec effet au 1er juil. 2017. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 1, 2018 7719).
-[^16]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 30 déc. 2015. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-[^17]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er fév. 2017. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-[^18]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er fév. 2017. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-[^19]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 30 déc. 2015. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-[^20]: RS 101
-[^21]: Abrogée en votation populaire du 27 nov. 2011, avec effet au 1er juil. 2012. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
-[^22]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 29 fév. 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art 1, 1383).
-[^23]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-[^24]: Acceptée en votation populaire du 27 nov. 2011, en vigueur depuis le 1er juil. 2012. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
+[^12]: Accepté en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
+[^13]: Accepté en votation populaire du 10 juin 2018, en vigueur depuis le 5 juil. 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 2, 2018 7719).
+[^14]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 22 juin 2014. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 4, 2014 8899).
+[^15]: Abrogées en votation populaire du 15 nov. 2015, avec effet au 30 déc. 2015. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+[^16]: Accepté en votation populaire du 9 fév. 2014, en vigueur depuis le 15 mars 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 4, 2014 8899).
+[^17]: Abrogé en votation populaire du 12 fév. 2017, avec effet au 1er juil. 2017. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 4 al. 1, 2018 7719).
+[^18]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 30 déc. 2015. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+[^19]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er fév. 2017. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+[^20]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er fév. 2017. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+[^21]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 30 déc. 2015. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+[^22]: RS 101
+[^23]: Abrogée en votation populaire du 27 nov. 2011, avec effet au 1er juil. 2012. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
+[^24]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 29 fév. 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art 1, 1383).
 [^25]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-[^26]: RS 101
+[^26]: Acceptée en votation populaire du 27 nov. 2011, en vigueur depuis le 1er juil. 2012. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
 [^27]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-[^28]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 30 déc. 2015. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+[^28]: RS 101
+[^29]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+[^30]: Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 30 déc. 2015. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
