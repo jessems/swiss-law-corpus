@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Costituzione del Cantone di Basilea Città, del 23 marzo 2005"
 lang: "it"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20190322/it/xml/fedlex-data-admin-ch-eli-cc-2006-614_fga-20190322-it-xml-5.xml"
+version: "2023-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20230119/it/xml/fedlex-data-admin-ch-eli-cc-2006-614_fga-20230119-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione <br>del Cantone di Basilea Città
 
-del 23 marzo 2005 (Stato 22 marzo 2019)[^2]
+del 23 marzo 2005 (Stato 19 gennaio 2023)[^2]
 
 Conscio della sua responsabilità verso il creato e consapevole dei limiti del potere dell’essere umano, il Popolo del Cantone di Basilea Città si è dato la presente Costituzione:
 
@@ -199,7 +199,7 @@ Oltre ai diritti fondamentali che possono essere fatti valere in giudizio, il Ca
 
 <sup>1</sup> Lo Stato adempie i suoi compiti improntandosi ai bisogni e al benessere della popolazione. Lo fa tenendo conto della dignità, della personalità e della responsabilità personale del singolo.
 
-<sup>2</sup> Lo Stato si adopera per preservare le basi naturali della vita e per uno sviluppo sostenibile che corrisponda ai bisogni della generazione attuale, senza tuttavia pregiudicare le esigenze ecologiche, economiche e sociali delle generazioni future e le loro possibilità di scegliere il proprio modo di vita.
+<sup>2</sup> Lo Stato si adopera per preservare le basi naturali della vita e per uno sviluppo sostenibile che corrisponda ai bisogni della generazione attuale, senza tuttavia pregiudicare le esigenze ecologiche, economiche e sociali delle generazioni future e le loro possibilità di scegliere il proprio modo di vita. Contribuisce, nei limiti delle sue possibilità, a contenere il riscaldamento climatico a 1,5 gradi centigradi rispetto al periodo preindustriale.[^6]
 
 <sup>3</sup> Lo Stato provvede a garantire pari opportunità e promuove la multiculturalità, l’integrazione e la parità di trattamento in seno alla popolazione, nonché la prosperità economica.
 
@@ -208,6 +208,20 @@ Oltre ai diritti fondamentali che possono essere fatti valere in giudizio, il Ca
 ###### § 16
 
 Le autorità competenti dello Stato si assicurano periodicamente che i compiti pubblici siano effettivamente necessari e adempiti in modo efficace ed efficiente; ne verificano inoltre le conseguenze finanziarie assicurandosi ch’esse risultino sopportabili.
+
+## Giustizia climatica
+
+###### § 16a[^7]
+
+<sup>1</sup> Riconoscendo che la crisi climatica rappresenta una minaccia per gli esseri umani, gli ecosistemi, l’economia e la coesistenza pacifica così come un’opportunità per l’innovazione sociale, lo Stato adotta misure efficaci per la protezione del clima e per la protezione dalle conseguenze del riscaldamento climatico.
+
+<sup>2</sup> Lo Stato provvede, nel quadro delle sue competenze, affinché nel Cantone di Basilea Città le emissioni di gas serra siano ridotte a un saldo netto pari a zero in tutti i settori entro il 2037.
+
+<sup>3</sup> A tal fine, lo Stato stabilisce in modo vincolante obiettivi quinquennali e schemi di riduzione dei gas serra e agisce secondo il principio di causalità nonché a favore di una giustizia climatica globale.
+
+<sup>4</sup> Lo Stato s’impegna, nel quadro delle sue partecipazioni a istituti e imprese del patrimonio finanziario e amministrativo, affinché questi ultimi si conformino agli obiettivi summenzionati in tutte le loro attività.
+
+<sup>5</sup> Lo Stato s’impegna in seno alla Confederazione per creare le condizioni quadro necessarie.
 
 ## Principi in materia di formazione ed educazione
 
@@ -349,21 +363,21 @@ Il settore sanitario e l’esercizio delle professioni sanitarie sottostanno all
 
 <sup>4</sup> Protegge l’essere umano e l’ambiente dal rumore e dalle altre immissioni moleste o nocive e prende misure di prevenzione e riduzione dei rischi.
 
-## Assetto del territorio, protezione dell’alloggio e contesto abitativo[^6]
+## Assetto del territorio, protezione dell’alloggio e contesto abitativo[^8]
 
 ###### § 34
 
 <sup>1</sup> Lo Stato provvede affinché il suolo sia utilizzato in modo appropriato e rispettoso dell’ambiente nel contesto di uno sviluppo insediativo adeguato all’agglomerato al di qua e al di là del confine. Preserva e promuove l’abitabilità, nonché la qualità urbanistica.
 
-<sup>2</sup> Lo Stato promuove la costruzione di abitazioni nell’interesse di un mercato dell’alloggio equilibrato. Bada affinché vi sia un’offerta adeguata di abitazioni, segnatamente di abitazioni adatte alle famiglie. Allo stesso modo lo Stato promuove in tutti i quartieri il mantenimento degli spazi abitativi a prezzi accessibili esistenti.[^7]
+<sup>2</sup> Lo Stato promuove la costruzione di abitazioni nell’interesse di un mercato dell’alloggio equilibrato. Bada affinché vi sia un’offerta adeguata di abitazioni, segnatamente di abitazioni adatte alle famiglie. Allo stesso modo lo Stato promuove in tutti i quartieri il mantenimento degli spazi abitativi a prezzi accessibili esistenti.[^9]
 
-<sup>3</sup> In tempi di penuria di alloggi, lo Stato provvede affinché, conformemente alle esigenze prevalenti della popolazione residente, quest’ultima sia efficacemente protetta dalle disdette e dagli aumenti di pigione. Ciò vale in particolare per i locatari più anziani e di lunga durata.[^8]
+<sup>3</sup> In tempi di penuria di alloggi, lo Stato provvede affinché, conformemente alle esigenze prevalenti della popolazione residente, quest’ultima sia efficacemente protetta dalle disdette e dagli aumenti di pigione. Ciò vale in particolare per i locatari più anziani e di lunga durata.[^10]
 
-<sup>4</sup> Al fine di conservare gli spazi abitativi a prezzi accessibili esistenti, oltre alla protezione degli inquilini prevista dal diritto federale lo Stato adotta tutte le misure di politica abitativa necessarie per preservare il carattere dei quartieri, per mantenere la disponibilità di alloggi nonché le condizioni di alloggio e di vita esistenti.[^9]
+<sup>4</sup> Al fine di conservare gli spazi abitativi a prezzi accessibili esistenti, oltre alla protezione degli inquilini prevista dal diritto federale lo Stato adotta tutte le misure di politica abitativa necessarie per preservare il carattere dei quartieri, per mantenere la disponibilità di alloggi nonché le condizioni di alloggio e di vita esistenti.[^11]
 
-<sup>5</sup> Queste misure comprendono anche l’introduzione temporanea di un obbligo di autorizzazione connesso al controllo delle pigioni in caso di risanamento e trasformazione nonché di demolizione di abitazioni in affitto a prezzi accessibili.[^10]
+<sup>5</sup> Queste misure comprendono anche l’introduzione temporanea di un obbligo di autorizzazione connesso al controllo delle pigioni in caso di risanamento e trasformazione nonché di demolizione di abitazioni in affitto a prezzi accessibili.[^12]
 
-<sup>6</sup> La penuria di alloggi sussiste nel caso in cui la quota di abitazioni vuote sia pari o inferiore all’1,5 per cento.[^11]
+<sup>6</sup> La penuria di alloggi sussiste nel caso in cui la quota di abitazioni vuote sia pari o inferiore all’1,5 per cento.[^13]
 
 ## Cultura
 
@@ -417,7 +431,7 @@ Il Cantone e i Comuni promuovono il conferimento della cittadinanza ai residenti
 
 ###### § 40
 
-<sup>1</sup> Hanno diritto di voto gli Svizzeri d’ambo i sessi che hanno compiuto i 18 anni, hanno il domicilio politico nel Cantone di Basilea Città e che non sono sottoposti a curatela generale o non sono rappresentati da una persona che hanno designato con mandato precauzionale, a causa di durevole incapacità di discernimento.[^12]
+<sup>1</sup> Hanno diritto di voto gli Svizzeri d’ambo i sessi che hanno compiuto i 18 anni, hanno il domicilio politico nel Cantone di Basilea Città e che non sono sottoposti a curatela generale o non sono rappresentati da una persona che hanno designato con mandato precauzionale, a causa di durevole incapacità di discernimento.[^14]
 
 <sup>2</sup> I Comuni politici possono estendere il diritto di voto in materia comunale ad altri residenti.
 
@@ -463,12 +477,12 @@ Gli aventi diritto di voto eleggono:
 - b. i membri del Consiglio di Stato;
 - c. fra i membri del Consiglio di Stato, il presidente del Governo;
 - d. i presidenti dei tribunali;
-- [tab] e. ed f.[^13] ...
+- [tab] e. ed f.[^15] ...
 - g. i deputati del Cantone di Basilea Città al Consiglio nazionale e al Consiglio degli Stati.
 
 <sup>2</sup> La durata del mandato dei deputati al Consiglio nazionale e al Consiglio degli Stati è la stessa.
 
-<sup>3</sup> All’elezione del membro del Consiglio degli Stati possono partecipare anche gli Svizzeri all’estero che, nel Cantone di Basilea Città, hanno diritto di voto in materia federale.[^14]
+<sup>3</sup> All’elezione del membro del Consiglio degli Stati possono partecipare anche gli Svizzeri all’estero che, nel Cantone di Basilea Città, hanno diritto di voto in materia federale.[^16]
 
 ### Circondari elettorali
 
@@ -484,9 +498,9 @@ Gli aventi diritto di voto eleggono:
 
 <sup>1</sup> Il Gran Consiglio è eletto secondo il sistema proporzionale. I Comuni politici di Bettingen e di Riehen hanno diritto ad almeno un seggio ciascuno.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> ...[^17]
 
-<sup>3</sup> I membri del Consiglio di Stato, il presidente del Governo e i presidenti dei tribunali sono eletti secondo il sistema maggioritario.[^16]
+<sup>3</sup> I membri del Consiglio di Stato, il presidente del Governo e i presidenti dei tribunali sono eletti secondo il sistema maggioritario.[^18]
 
 ## 4. Iniziativa popolare
 
@@ -757,9 +771,9 @@ I Comuni patriziali conferiscono la cittadinanza comunale. Gestiscono le proprie
 
 ###### § 71
 
-<sup>1</sup> I membri del Gran Consiglio e del Consiglio di Stato, il cancelliere dello Stato, il difensore civico, i giudici in qualsivoglia autorità giudiziaria, i presidenti e i membri di qualsivoglia autorità di conciliazione, il cancelliere del Tribunale d’appello e il procuratore pubblico non possono far parte di un’altra di queste autorità.[^17]
+<sup>1</sup> I membri del Gran Consiglio e del Consiglio di Stato, il cancelliere dello Stato, il difensore civico, i giudici in qualsivoglia autorità giudiziaria, i presidenti e i membri di qualsivoglia autorità di conciliazione, il cancelliere del Tribunale d’appello e il procuratore pubblico non possono far parte di un’altra di queste autorità.[^19]
 
-<sup>2</sup> I quadri superiori dell’amministrazione e i collaboratori personali del Consiglio di Stato o dei consiglieri di Stato, se partecipano regolarmente in modo determinante alla preparazione dei decreti e delle decisioni del Consiglio di Stato, non possono far parte del Gran Consiglio. La disposizione vale anche per il capo dell’amministrazione del Tribunale d’appello.[^18]
+<sup>2</sup> I quadri superiori dell’amministrazione e i collaboratori personali del Consiglio di Stato o dei consiglieri di Stato, se partecipano regolarmente in modo determinante alla preparazione dei decreti e delle decisioni del Consiglio di Stato, non possono far parte del Gran Consiglio. La disposizione vale anche per il capo dell’amministrazione del Tribunale d’appello.[^20]
 
 <sup>3</sup> La legge disciplina i particolari. Per altre autorità, può stabilire ulteriori incompatibilità.
 
@@ -924,7 +938,7 @@ Il Gran Consiglio decide su:
 
 ###### § 89
 
-<sup>1</sup> Su proposta della sua commissione, il Gran Consiglio elegge il difensore civico e i giudici, sempre che la legge non preveda altrimenti.[^19]
+<sup>1</sup> Su proposta della sua commissione, il Gran Consiglio elegge il difensore civico e i giudici, sempre che la legge non preveda altrimenti.[^21]
 
 <sup>2</sup> La legge può affidare al Gran Consiglio ulteriori competenze elettorali.
 
@@ -944,12 +958,12 @@ Il Gran Consiglio decide su:
 
 Il Gran Consiglio:
 
-- a. esercita i diritti di partecipazione conferiti ai Cantoni dalla Costituzione federale[^20]; sono eccettuate le risposte alle procedure di consultazione indette dalle autorità federali;
+- a. esercita i diritti di partecipazione conferiti ai Cantoni dalla Costituzione federale[^22]; sono eccettuate le risposte alle procedure di consultazione indette dalle autorità federali;
 - b. decide i conflitti di competenza tra le autorità cantonali supreme;
 - c. accerta il risultato delle elezioni cantonali;
 - d. decide sulle domande di amnistia e di grazia;
 - e. decide circa le rettifiche dei confini del territorio cantonale e urbano;
-- f.[^21] ...
+- f.[^23] ...
 - g. decide circa la validità delle iniziative popolari o deferisce direttamente la questione al Tribunale d’appello;
 - h. decide circa il riconoscimento cantonale di Chiese e comunità religiose di diritto privato e circa la revoca di tale riconoscimento.
 
@@ -972,7 +986,7 @@ Il Gran Consiglio decide sulle proposte e sui disegni di legge e di decreto in b
 
 ###### § 93
 
-Il Gran Consiglio può conferire mandati al Consiglio di Stato. La legge disciplina i dettagli e in particolare disciplina gli strumenti con i quali il Gran Consiglio può esercitare il suo influsso negli ambiti di competenza del Consiglio di Stato.[^22]
+Il Gran Consiglio può conferire mandati al Consiglio di Stato. La legge disciplina i dettagli e in particolare disciplina gli strumenti con i quali il Gran Consiglio può esercitare il suo influsso negli ambiti di competenza del Consiglio di Stato.[^24]
 
 ### Presidenza
 
@@ -1019,7 +1033,7 @@ Il plenum e le commissioni del Gran Consiglio deliberano validamente se è prese
 
 ###### § 99
 
-<sup>1</sup> L’organizzazione e la procedura interna del Gran Consiglio, nonché i suoi rapporti con il Consiglio di Stato, con i tribunali e con il difensore civico sono disciplinati dalla legge.[^23]
+<sup>1</sup> L’organizzazione e la procedura interna del Gran Consiglio, nonché i suoi rapporti con il Consiglio di Stato, con i tribunali e con il difensore civico sono disciplinati dalla legge.[^25]
 
 <sup>2</sup> Il Gran Consiglio può emanare mediante decreto disposizioni di esecuzione concernenti la propria organizzazione e la propria procedura.
 
@@ -1114,7 +1128,7 @@ Il Consiglio di Stato ha la facoltà di concludere convenzioni, fatto salvo il d
 
 <sup>4</sup> Esso pronuncia sui ricorsi amministrativi nella misura prevista dalla legge.
 
-<sup>5</sup> Non dà attuazione a disposizioni che contraddicano al diritto federale, al diritto costituzionale cantonale o alle leggi cantonali.
+<sup>5</sup> Non dà attuazione a disposizioni che contraddicano al diritto federale, al diritto costituzionale cantonale o alle leggi cantonali.**<br>**
 
 ### Stato di emergenza
 
@@ -1135,7 +1149,7 @@ Il Consiglio di Stato ha i compiti seguenti:
 - a. provvede alla tutela della sicurezza e dell’ordine pubblici;
 - b. assicura la partecipazione del Cantone a livello federale, eccetto che non ne sia competente il Gran Consiglio;
 - c. procede alle nomine che non siano di competenza di altri organi;
-- d.[^24] conferisce la cittadinanza;
+- d.[^26] conferisce la cittadinanza;
 - e. presenta al Gran Consiglio un rendiconto annuale su tutti i settori dell’amministrazione cantonale;
 - f. accerta i risultati delle votazioni popolari cantonali.
 
@@ -1185,7 +1199,7 @@ La giurisdizione civile è esercitata dal Tribunale civile e dal Tribunale d’a
 
 ### Giurisdizione amministrativa
 
-###### § 115[^25]
+###### § 115[^27]
 
 La giurisdizione amministrativa è esercitata dal Tribunale delle assicurazioni sociali, dalle commissioni di ricorso previste dalla legge, dal tribunale per il ricovero a scopo di assistenza e dal Tribunale d’appello.
 
@@ -1197,7 +1211,7 @@ La giurisdizione amministrativa è esercitata dal Tribunale delle assicurazioni 
 
 Come Corte costituzionale, il Tribunale d’appello pronuncia su:
 
-- a. i ricorsi per violazione dei diritti costituzionali garantiti dalla Costituzione federale[^26] o dalla Costituzione cantonale, quando non vi siano altri rimedi giuridici per farli valere;
+- a. i ricorsi per violazione dei diritti costituzionali garantiti dalla Costituzione federale[^28] o dalla Costituzione cantonale, quando non vi siano altri rimedi giuridici per farli valere;
 - b. i ricorsi concernenti l’ammissibilità di un’iniziativa popolare o le questioni sottopostegli in merito dal Gran Consiglio;
 - c. i ricorsi per inosservanza del contenuto e dello scopo di un’iniziativa generica da parte del Gran Consiglio;
 - d. le controversie vertenti sulla protezione dell’autonomia dei Comuni.
@@ -1222,7 +1236,7 @@ Non sono impugnabili con ricorso alla Corte costituzionale:
 
 <sup>3</sup> Nell’ambito di convenzioni regionali, la legge può affidare determinate competenze giurisdizionali a tribunali regionali.
 
-<sup>4</sup> Il Tribunale d’appello esercita la vigilanza su tutti i tribunali di istanza inferiore.[^27]
+<sup>4</sup> Il Tribunale d’appello esercita la vigilanza su tutti i tribunali di istanza inferiore.[^29]
 
 <sup>5</sup> I tribunali fanno annualmente rapporto al Gran Consiglio.
 
@@ -1496,7 +1510,7 @@ Le nuove disposizioni della presente Costituzione relative al numero dei membri 
 
 ###### § 147
 
-La funzione di giudice unico nei Comuni di Bettingen e di Riehen cessa con l’entrata in vigore della presente Costituzione. I procedimenti pendenti a tale data sono rimessi al Tribunale civile.
+La funzione di giudice unico nei Comuni di Bettingen e di Riehen cessa con l’entrata in vigore della presente Costituzione. I procedimenti pendenti a tale data sono rimessi al Tribunale civile.**<br>**
 
 ## Decreti urgenti del Gran Consiglio
 
@@ -1512,7 +1526,7 @@ Le decisioni in materia di spese, prese secondo il diritto anteriore, rimangono 
 
 ## Modifica della Costituzione cantonale del <br>3 giugno 2015
 
-###### § 150[^28]
+###### § 150[^30]
 
 <sup>1</sup> La durata del mandato in corso dei presidenti dei tribunali, dei loro supplenti e dei giudici nominati secondo il diritto vigente è prorogata fino all’inizio del mandato dei presidenti dei tribunali e dei giudici da nominare secondo il nuovo diritto.
 
@@ -1727,6 +1741,11 @@ Cittadinanza 39 ss
   - [tab] – comunale 64
 - [tab] – esercizio del diritto di voto 42
 - [tab] – promozione del conferimento della 39
+
+**Clima**
+
+- [tab] – riscaldamento climatico 15,16*a*
+- [tab] – giustizia climatica 16*a*
 
 Collaboratori personali 71
 
@@ -2044,6 +2063,10 @@ Garanzia/e
 - [tab] – dei diritti fondamentali 11
 - [tab] – dell’autonomia comunale 59
 - [tab] – procedurali 12
+
+**Giustizia**131
+
+- [tab] – climatica 16*a*
 
 **Gran Consiglio**80 ss
 
@@ -2570,30 +2593,32 @@ Votazioni
 - [tab]
 
 [^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
 [^3]: RS 101
 [^4]: Accettato nella votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535). La presente modifica costituzionale deve essere attuata entro due anni dalla sua accettazione da parte degli aventi diritto di voto.
 [^5]: RS 101
-[^6]: Accettato nella votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
-[^7]: Per. accettato votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
+[^6]: Secondo per. accettato nella votazione popolare del 27 nov. 2022, in vigore dal 19 gen. 2023. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 3; 2023 2671).
+[^7]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 19 gen. 2023. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 3; 2023 2671).
 [^8]: Accettato nella votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
-[^9]: Accettato nella votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
+[^9]: Per. accettato votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
 [^10]: Accettato nella votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
 [^11]: Accettato nella votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
-[^12]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 22 giu. 2014. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 4, 2014 7845).
-[^13]: Abrogata nella votazione popolare del 15 nov. 2015, con effetto dal 30 dic. 2015. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
-[^14]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 15 mar. 2015. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 4, 2014 7845).
-[^15]: Abrogato nella votazione popolare del 12 feb. 2017, con effetto dal 1° lug. 2017. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 1, 2018 6535).
-[^16]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
-[^17]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° feb. 2017. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
-[^18]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° feb. 2017. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
-[^19]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
-[^20]: RS 101
-[^21]: Abrogata in votazione popolare il 27 nov. 2011, con effetto dal 1° lug. 2012. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
-[^22]: Accettata in votazione popolare il 28 feb. 2016, in vigore dal 29 feb. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 1 1307).
-[^23]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° lug. 2016. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
-[^24]: Accettata in votazione popolare il 27 nov. 2011, in vigore dal 1° lug. 2012. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
+[^12]: Accettato nella votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
+[^13]: Accettato nella votazione popolare del 10 giu. 2018, con effetto dal 5 lug. 2018. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 2, 2018 6535).
+[^14]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 22 giu. 2014. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 4, 2014 7845).
+[^15]: Abrogata nella votazione popolare del 15 nov. 2015, con effetto dal 30 dic. 2015. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+[^16]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 15 mar. 2015. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 4, 2014 7845).
+[^17]: Abrogato nella votazione popolare del 12 feb. 2017, con effetto dal 1° lug. 2017. Garanzia dell’AF del 22 mar. 2019 (FF 2019 2487 art. 4 cpv. 1, 2018 6535).
+[^18]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+[^19]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° feb. 2017. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+[^20]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° feb. 2017. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+[^21]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+[^22]: RS 101
+[^23]: Abrogata in votazione popolare il 27 nov. 2011, con effetto dal 1° lug. 2012. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
+[^24]: Accettata in votazione popolare il 28 feb. 2016, in vigore dal 29 feb. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 1 1307).
 [^25]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° lug. 2016. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
-[^26]: RS 101
+[^26]: Accettata in votazione popolare il 27 nov. 2011, in vigore dal 1° lug. 2012. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
 [^27]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° lug. 2016. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
-[^28]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+[^28]: RS 101
+[^29]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° lug. 2016. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+[^30]: Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 30 dic. 2015. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
