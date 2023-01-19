@@ -3,21 +3,20 @@ jurisdiction: "TI"
 number: "406.160"
 title: "Regolamento sulle supplenze dei docenti"
 lang: "it"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189657/it"
+version: "2023-01-20"
+source: "https://www.lexfind.ch/tolv/225220/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20794"
 format: "pdf"
 ---
 
 406.160
-
 Regolamento
 sulle supplenze dei docenti
-(del 13 febbraio 1996)
+del 13 febbraio 1996 (stato 20 gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l’art. 82 della legge sull’ordinamento degli impiegati dello Stato e dei docenti, del 15 marzo
-1995;
+1995,
 decreta:
 Campo d’applicazione
 1Il presente regolamento si applica alle supplenze dei docenti nelle scuole cantonali e
@@ -50,14 +49,14 @@ Retribuzione
 1I supplenti sono retribuiti per le ore di lezione effettivamente impartite, sulla base del
 Art. 5
 seguente compenso settimanale corrispondente all’orario completo del docente supplito:
-a) 1’298 franchi nelle scuole dell’infanzia senza refezione;
-b) 1’498 franchi nelle scuole dell’infanzia con refezione e nelle scuole elementari. La stessa
+a) 1'330 franchi nelle scuole dell’infanzia senza refezione;
+b) 1'535 franchi nelle scuole dell’infanzia con refezione e nelle scuole elementari. La stessa
 tariffa si applica agli operatori della differenziazione curricolare (scuola media) e agli
 educatori (scuola media);
-c) 1’612 franchi nelle scuole professionali di base senza titolo specifico o con terziario B. La
+c) 1’652 franchi nelle scuole professionali di base senza titolo specifico o con terziario B. La
 stessa tariffa si applica agli operatori pedagogici per l’integrazione (scuole speciali) e agli
 ergoterapisti (scuole speciali);
-d) 1’668 franchi nelle scuole medie, nelle scuole speciali, nelle scuole professionali di base con
+d) 1'710 franchi nelle scuole medie, nelle scuole speciali, nelle scuole professionali di base con
 bachelor o master, nelle scuole specializzate superiori senza titolo specifico o con terziario
 B. La stessa tariffa si applica ai docenti di sostegno pedagogico (scuole comunali), agli
 psicopedagogisti, logopedisti, psicomotricisti e docenti di musica strumentale (scuole medie
@@ -74,7 +73,7 @@ Cpv. introdotto dal R 30.3.2004; in vigore dal 1.7.2004 - BU 2004, 162.
 406.160
 e)
 
-1’818 franchi nelle scuole medie superiori e nelle scuole specializzate superiori con bachelor
+1'863 franchi nelle scuole medie superiori e nelle scuole specializzate superiori con bachelor
 o master.4
 2La retribuzione come sopra comprende le indennità per vacanze; non è riconosciuta indennità
 per ore di lezione non effettivamente impartite a motivo di calendario scolastico, di impedimento
@@ -95,11 +94,10 @@ Art. 7
 ordine e grado, del 3 febbraio 1981 e modifiche successive.
 2Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
 Cantone Ticino ed entra in vigore dal 1° agosto 1996.
-
 Pubblicato nel BU 1996, 59.
 
-4 Cpv. modificato dal R 8.4.2020; in vigore dal 1.8.2020 - BU 2020, 127; precedenti modifiche: BU 2005.
-273; BU 2009, 371; BU 2015, 82 e BU 2020, 22.
+4 Cpv. modificato dal R 18.1.2023; in vigore dal 1.1.2023 - BU 2023, 14; precedenti modifiche: BU 2005,
+273; BU 2009, 371; BU 2015, 82; BU 2020, 22 e 127.
 5 Art. modificato dal R 29.1.2008; in vigore dal 1.9.2008 - BU 2008, 98.
 6 Cpv. modificato dal R 11.3.2015; in vigore dal 1.8.2015 - BU 2015, 82.
 
