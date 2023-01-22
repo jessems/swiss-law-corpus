@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/739"
 title: "Verordnung der Eidgenössischen Revisionsaufsichtsbehörde vom 14. November 2008 über den elektronischen Zugriff auf die nicht öffentlich zugänglichen Daten (Datenverordnung RAB, DV-RAB)"
 short: "DV-RAB"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2008-739-20160101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-739-20230123-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>der Eidgenössischen Revisionsaufsichtsbehörde <br>über den ele
 
 (Datenverordnung RAB, DV-RAB)
 
-vom 14. November 2008 (Stand am 1. Januar 2016)
+vom 14. November 2008 (Stand am 23. Januar 2023)
 
 Die Eidgenössische Revisionsaufsichtsbehörde,
 
@@ -119,9 +119,9 @@ A: Einsichtnahme
 | Diplom oder gleichwertige Bestätigung des Abschlusses eines Ausbildungsganges im Sinne von Artikel 4 Absatz 2 RAG[^10] | A |
 | Gegebenenfalls die schriftlichen Bestätigungen der Arbeitgeber zur <br>beaufsichtigten Fachpraxis | A |
 | Gegebenenfalls Nachweis der notwendigen Kenntnisse des schweizerischen Rechts durch eine Bestätigung des erfolgreichen Abschlusses eines anerkannten Lehrgangs | A |
-| Aktueller Auszug aus dem Zentralstrafregister (nicht älter als drei Monate zum Zeitpunkt der Gesuchseinreichung) und gegebenenfalls die zugrunde liegenden Urteile; Personen mit mehr als zwei Jahren Wohnsitz im Ausland haben einen entsprechenden Auszug oder Nachweis ihres Wohnsitzstaates beizubringen | A |
+| Aktueller Auszug aus dem Strafregister-Informationssystem VOSTRA nach <br>dem Strafregistergesetz vom 17. Juni 2016[^11] (nicht älter als drei Monate zum <br>Zeitpunkt der Gesuchseinreichung) und gegebenenfalls die zugrunde liegenden Urteile; Personen mit mehr als zwei Jahren Wohnsitz im Ausland haben einen entsprechenden Auszug oder Nachweis ihres Wohnsitzstaates beizubringen | A |
 | Gegebenenfalls verfahrensabschliessende und im Zusammenhang mit gesetzlich vorgeschriebenen Revisionsdienstleistungen stehende Entscheide oder Urteile bei Verfahren der zivil- oder verwaltungsrechtlichen Verantwortlichkeit und <br>Verfahren vor spezialgesetzlichen Aufsichtsbehörden, börsenrechtlichen <br>Sanktionsorganen oder berufsrechtlichen Standesorganen | A |
-| Aktueller Auszug aus dem Betreibungs- und Konkursregister (nicht älter als <br>drei Monate zum Zeitpunkt der Gesuchseinreichung); Personen mit Wohnsitz im Ausland haben einen entsprechenden Auszug oder Nachweis ihres Wohnsitzstaates beizubringen. (Im Falle von Wohnsitzwechseln behält sich die Aufsichtsbehörde vor, weiter zurückliegende Auszüge oder Nachweise zu verlangen.) | A |
+| Aktueller Auszug aus dem Betreibungs- und Konkursregister (nicht älter als <br>drei Monate zum Zeitpunkt der Gesuchseinreichung); Personen mit Wohnsitz im Ausland haben einen entsprechenden Auszug oder Nachweis ihres Wohnsitzstaates beizubringen. (Im Falle von Wohnsitzwechseln behält sich die Aufsichtsbehörde vor, weiter zurückliegende Auszüge oder Nachweise zu verlangen) | A |
 | Gegebenenfalls Unterlagen zum Nachweis der unbeaufsichtigten Fachpraxis | A |
 | 2. Daten von Revisionsunternehmen |  |
 | 2.1 Daten, die im Zulassungsgesuch aller Revisionsunternehmen enthalten sind |  |
@@ -141,7 +141,7 @@ A: Einsichtnahme
 | Auflistung der hängigen oder innerhalb der letzten zehn Jahre vor der Gesuchstellung abgeschlossenen Gerichts- und Verwaltungsstrafverfahren gegen das Revisionsunternehmen oder gegen dessen Mitarbeitende, die im Zusammenhang mit Revisionsdienstleistungen stehen | A |
 | Gegebenenfalls Liste der Publikumsgesellschaften, deren Jahres- oder Konzernrechnungen geprüft werden, unter Angabe folgender Informationen: | A |
 | – Firma oder Name, Sitz und Handelsregisternummer der Publikumsgesellschaft |  |
-| – Art der Publikumsgesellschaft (Art. 727 Abs. 1 Obligationenrecht[^11]) |  |
+| – Art der Publikumsgesellschaft (Art. 727 Abs. 1 Obligationenrecht[^12]) |  |
 | – gegebenenfalls Name und Sitz der Börse, an der die Beteiligungspapiere oder Anleihen der Publikumsgesellschaft kotiert sind |  |
 | – Rechnungslegungsstandard, nach dem die Publikumsgesellschaft ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung erstellt |  |
 | – Name, Vorname und Registernummer der leitenden Revisorin oder des <br>leitenden Revisors |  |
@@ -157,7 +157,7 @@ A: Einsichtnahme
 | 2.4 Daten, die in den eingereichten Unterlagen von Revisionsunternehmen enthalten sind, <br>die eine Zulassung als staatlich beaufsichtigte Revisionsunternehmen beantragen |  |
 | Aktuelle Statuten oder aktueller Gesellschaftsvertrag sowie Organisations- und Geschäftsreglemente oder gleichwertige Unterlagen | A |
 | Beschreibung und grafische Darstellung der Eigentumsverhältnisse, inklusive Absprachen unter den Eigentümern und andere Möglichkeiten einer <br>Beherrschung oder eines anderen massgeblichen Einflusses | A |
-| Liste der Mitglieder des obersten Leitungs- oder Verwaltungsorgans sowie des Geschäftsführungsorgans, unter Nennung von Name, Vorname, Wohnsitz, <br>Heimatort, Geburtsdatum, gegebenenfalls Registernummer sowie Beruf, unter Beilage eines aktuellen Auszugs aus dem Zentralstrafregister und dem <br>Betreibungs- und Konkursregister (jeweils nicht älter als drei Monate zum Zeitpunkt der Gesuchseinreichung) für diejenigen Mitglieder, die über keine Zulassung als Revisorin, Revisor, Revisionsexpertin oder Revisionsexperte verfügen | A |
+| Liste der Mitglieder des obersten Leitungs- oder Verwaltungsorgans sowie des Geschäftsführungsorgans, unter Nennung von Name, Vorname, Wohnsitz, Heimatort, Geburtsdatum, gegebenenfalls Registernummer sowie Beruf, unter Beilage eines aktuellen Auszugs aus dem Strafregister-Informationssystem VOSTRA nach dem Strafregistergesetz vom 17. Juni 2016 und dem Betreibungs- und Konkursregister (jeweils nicht älter als drei Monate zum Zeitpunkt der Gesuchseinreichung) für diejenigen Mitglieder, die über keine Zulassung als Revisorin oder Revisor oder als Revisionsexpertin oder Revisionsexperte verfügen | A |
 | Beschreibung und grafische Darstellung der äusseren Unternehmensstruktur (Konzern- und Beteiligungsstruktur), unter Einschluss der in- und ausländischen Tochtergesellschaften, Zweigniederlassungen und aller direkten und bedeutenden indirekten Beteiligungen und der Angabe der Aktivitäten sowie der jeweiligen Jahresrechnungen | A |
 | Beschreibung und grafische Darstellung (Organigramm) der inneren Unternehmens- und Leitungsstruktur, unter Nennung der Namen der für einzelne Bereiche verantwortlichen Personen | A |
 | Sofern vorhanden, Geschäftsberichte der letzten drei Geschäftsjahre, inklusive allfälliger Konzernrechnungen und entsprechender Revisionsberichte | A |
@@ -179,4 +179,5 @@ A: Einsichtnahme
 [^8]: Fassung gemäss Anhang Ziff. 2 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
 [^9]: Fassung gemäss Anhang Ziff. 2 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
 [^10]: SR 221.302
-[^11]: SR 220
+[^11]: SR 330
+[^12]: SR 220
