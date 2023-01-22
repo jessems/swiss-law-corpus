@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/362"
 title: "Ordinanza del 25 maggio 2011 sul controllo degli stupefacenti (OCStup)"
 short: "OCStup"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2011-362-20220801-it-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2011-362-20230123-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo degli stupefacenti
 
 (OCStup)
 
-del 25 maggio 2011 (Stato 1° agosto 2022)
+del 25 maggio 2011 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -218,16 +218,16 @@ La domanda relativa all’autorizzazione d’esercizio per l’impiego di sostan
 La domanda di autorizzazione deve essere corredata dei seguenti documenti:
 
 - a. un estratto recente e completo del registro di commercio;
-- b. un estratto del casellario giudiziale del responsabile risalente al massimo a sei mesi fa;
+- b.[^17] un estratto per privati del casellario giudiziale informatizzato VOSTRA del responsabile risalente al massimo a sei mesi prima; l’autorità competente può anche richiedere a una persona domiciliata all’estero un estratto del casellario giudiziale estero;
 - c. i diplomi professionali e l’iter professionale del responsabile.
 
 ## Sezione 3: Effetto e durata di validità
 
-###### Art. 16 Effetto delle autorizzazioni d’esercizio[^17]
+###### Art. 16 Effetto delle autorizzazioni d’esercizio[^18]
 
 <sup>1</sup>
 
-L’autorizzazione d’esercizio per l’impiego di sostanze controllate autorizza il relativo titolare a dispensare e mediare sostanze controllate destinate:[^18]
+L’autorizzazione d’esercizio per l’impiego di sostanze controllate autorizza il relativo titolare a dispensare e mediare sostanze controllate destinate:[^19]
 
 - a. a persone e imprese titolari di un’autorizzazione ai sensi dell’articolo 4 capoverso 1 LStup o di un’autorizzazione eccezionale ai sensi dell’articolo 8 capoversi 5–8 LStup;
 - b. a direttori responsabili di una farmacia o di una farmacia d’ospedale;
@@ -242,9 +242,9 @@ L’autorizzazione d’esercizio per l’impiego di sostanze controllate autoriz
 L’autorizzazione d’esercizio per la coltivazione di piante o funghi contenenti sostanze controllate autorizza il relativo titolare:
 
 - a. all’acquisizione di sementi e piante necessari alla coltivazione;
-- b. alla dispensazione di piante o funghi contenenti sostanze controllate al mandante nominato nel contratto di fornitura.[^19]
+- b. alla dispensazione di piante o funghi contenenti sostanze controllate al mandante nominato nel contratto di fornitura.[^20]
 
-###### Art. 17[^20] Portata
+###### Art. 17[^21] Portata
 
 <sup>1</sup> L’autorizzazione d’esercizio per l’impiego di sostanze controllate o per la coltivazione di piante o funghi contenenti sostanze controllate è intestata al richiedente e al responsabile.
 
@@ -252,29 +252,29 @@ L’autorizzazione d’esercizio per la coltivazione di piante o funghi contenen
 
 ###### Art. 18 Durata di validità
 
-<sup>1</sup> Un’autorizzazione d’esercizio per l’impiego di sostanze controllate o per la coltivazione di piante o funghi contenenti sostanze controllate è valida al massimo cinque anni.[^21]
+<sup>1</sup> Un’autorizzazione d’esercizio per l’impiego di sostanze controllate o per la coltivazione di piante o funghi contenenti sostanze controllate è valida al massimo cinque anni.[^22]
 
 <sup>2</sup> Su richiesta, può essere rinnovata ogni volta per altri cinque anni. La domanda di rinnovo deve essere presentata al più tardi sei mesi prima della data di scadenza dell’autorizzazione.
 
-<sup>3</sup> Prima del rilascio o prima del rinnovo di un’autorizzazione d’esercizio per l’impiego di sostanze controllate o per la coltivazione di piante o funghi contenenti sostanze controllate può essere effettuata un’ispezione.[^22]
+<sup>3</sup> Prima del rilascio o prima del rinnovo di un’autorizzazione d’esercizio per l’impiego di sostanze controllate o per la coltivazione di piante o funghi contenenti sostanze controllate può essere effettuata un’ispezione.[^23]
 
 <sup>4</sup> Le autorità dei Cantoni possono prevedere un’altra durata di validità nella loro sfera di competenza.
 
 ## Sezione 4: Modifiche, estinzione e revoca
 
-###### Art. 19[^23] Comunicazione di modifiche
+###### Art. 19[^24] Comunicazione di modifiche
 
 <sup>1</sup> Il titolare di un’autorizzazione d’esercizio per l’impiego di sostanze controllate o per la coltivazione di piante o funghi contenenti sostanze controllate comunica immediatamente all’autorità competente qualsiasi modifica delle condizioni d’autorizzazione.
 
 <sup>2</sup> Se l’impresa cessa l’attività commerciale o se ne presume la cessazione, il responsabile deve comunicarlo senza indugio a Swissmedic.
 
-###### Art. 20[^24] Revoca
+###### Art. 20[^25] Revoca
 
 <sup>1</sup>
 
 L’autorità competente revoca l’autorizzazione:
 
-- a. se il titolare dell’autorizzazione o il responsabile contravviene intenzionalmente o per ripetuta negligenza a disposizioni della LStup o della legge del 15 dicembre 2000[^25] sugli agenti terapeutici (LATer);
+- a. se il titolare dell’autorizzazione o il responsabile contravviene intenzionalmente o per ripetuta negligenza a disposizioni della LStup o della legge del 15 dicembre 2000[^26] sugli agenti terapeutici (LATer);
 - b. su richiesta del titolare dell’autorizzazione.
 
 <sup>2</sup>
@@ -290,13 +290,13 @@ Può revocare l’autorizzazione:
 
 <sup>2</sup> È fatta salva qualsiasi decisione giudiziaria concernente la confisca degli stupefacenti.
 
-###### Art. 22[^26] Sospensione
+###### Art. 22[^27] Sospensione
 
-<sup>1</sup> In caso di inchieste in corso contro un richiedente a causa di infrazioni alla LStup o alla LATer[^27], Swissmedic o l’autorità competente può sospendere la procedura d’autorizzazione o le autorizzazioni esistenti fino alla decisione conclusiva.
+<sup>1</sup> In caso di inchieste in corso contro un richiedente a causa di infrazioni alla LStup o alla LATer[^28], Swissmedic o l’autorità competente può sospendere la procedura d’autorizzazione o le autorizzazioni esistenti fino alla decisione conclusiva.
 
 <sup>2</sup> Se contro un responsabile è in corso un procedimento penale per infrazioni alla LStup o alla LATer, Swissmedic o l’autorità competente può sospendere la procedura d’autorizzazione o le autorizzazioni esistenti.
 
-# Capitolo 2a:[^28] Autorizzazione per una singola coltivazione
+# Capitolo 2a:[^29] Autorizzazione per una singola coltivazione
 
 ###### Art. 22a Obbligo d’autorizzazione
 
@@ -376,15 +376,15 @@ Non è richiesta un’autorizzazione d’importazione o d’esportazione per:
 
 <sup>1</sup>
 
-Swissmedic rilascia un’autorizzazione d’importazione o d’esportazione unicamente a un richiedente che dispone di una delle seguenti autorizzazioni:[^29]
+Swissmedic rilascia un’autorizzazione d’importazione o d’esportazione unicamente a un richiedente che dispone di una delle seguenti autorizzazioni:[^30]
 
 - a. un’autorizzazione rilasciata dal Consiglio federale ai sensi dell’articolo 14*a*capoverso 1 LStup;
 - b. un’autorizzazione rilasciata dal DFI ai sensi dell’articolo 7 capoverso 1 LStup;
 - c. un’autorizzazione eccezionale rilasciata dall’UFSP ai sensi dell’articolo 8 capoversi 5, 6 e 8 LStup;
-- d.[^30] un’autorizzazione rilasciata da Swissmedic ai sensi dell’articolo 4 LStup e dell’articolo 5 capoverso 1 lettera a della presente ordinanza;
+- d.[^31] un’autorizzazione rilasciata da Swissmedic ai sensi dell’articolo 4 LStup e dell’articolo 5 capoverso 1 lettera a della presente ordinanza;
 - e. un’autorizzazione rilasciata dal Cantone ai sensi degli articoli 14 e 14*a* capoverso 1<sup>bis</sup>LStup.
 
-<sup>1bis</sup> L’importazione di sementi e piante per la coltivazione di piante o funghi contenenti sostanze controllate è autorizzata, se il richiedente dispone di un’autorizzazione d’esercizio per la loro coltivazione.[^31]
+<sup>1bis</sup> L’importazione di sementi e piante per la coltivazione di piante o funghi contenenti sostanze controllate è autorizzata, se il richiedente dispone di un’autorizzazione d’esercizio per la loro coltivazione.[^32]
 
 <sup>2</sup>
 
@@ -424,7 +424,7 @@ La sospensione di altre autorizzazioni è disciplinata dall’articolo 22.
 
 ## Sezione 2: Importazione
 
-###### Art. 29[^32] Durata di validità dell’autorizzazione d’importazione
+###### Art. 29[^33] Durata di validità dell’autorizzazione d’importazione
 
 L’autorizzazione d’importazione unica è valida al massimo quattro mesi, mentre l’autorizzazione generale d’importazione al massimo sino alla fine dell’anno civile in corso.
 
@@ -484,7 +484,7 @@ L’autorizzazione d’importazione unica è valida al massimo quattro mesi, men
 
 ###### Art. 37 Luogo di passaggio per l’importazione, l’esportazione e il transito
 
-L’importazione, l’esportazione e il transito di sostanze controllate devono essere effettuati per il tramite degli uffici doganali designati dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^33].
+L’importazione, l’esportazione e il transito di sostanze controllate devono essere effettuati per il tramite degli uffici doganali designati dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^34].
 
 ###### Art. 38 Imposizione doganale
 
@@ -516,7 +516,7 @@ L’importazione, l’esportazione e il transito di sostanze controllate devono 
 
 <sup>1</sup> I viaggiatori malati possono importare in Svizzera senza autorizzazione d’importazione i medicamenti contenenti sostanze controllate, escluse le sostanze dell’elenco d, necessari al massimo per 30 giorni di cura.
 
-<sup>1bis</sup> I viaggiatori malati provenienti da Stati vincolati da uno degli Accordi di associazione a Schengen possono importare in Svizzera senza autorizzazione d’importazione i medicamenti contenenti sostanze controllate necessari al massimo per 30 giorni di cura, a condizione che dispongano di un’attestazione secondo l’allegato 2. Gli Accordi di associazione a Schengen sono riportati nell’allegato 1.[^34]
+<sup>1bis</sup> I viaggiatori malati provenienti da Stati vincolati da uno degli Accordi di associazione a Schengen possono importare in Svizzera senza autorizzazione d’importazione i medicamenti contenenti sostanze controllate necessari al massimo per 30 giorni di cura, a condizione che dispongano di un’attestazione secondo l’allegato 2. Gli Accordi di associazione a Schengen sono riportati nell’allegato 1.[^35]
 
 <sup>2</sup> Se il loro soggiorno dura più di 30 giorni, devono rivolgersi a un medico abilitato all’esercizio della professione in Svizzera per farsi prescrivere i medicamenti necessari per la cura.
 
@@ -548,7 +548,7 @@ L’importazione, l’esportazione e il transito di sostanze controllate devono 
 
 ###### Art. 44 Acquisto di medicamenti contenenti sostanze controllate
 
-<sup>1</sup> I medici, i dentisti e i veterinari che esercitano la professione sotto la propria responsabilità specialistica possono procurarsi medicamenti contenenti sostanze controllate presso una farmacia oppure presso persone e imprese titolari di un’autorizzazione d’esercizio per l’impiego di sostanze controllate. L’articolo 11 capoverso 4 si applica all’intermediazione occasionale di medicamenti contenenti sostanze controllate.[^35]
+<sup>1</sup> I medici, i dentisti e i veterinari che esercitano la professione sotto la propria responsabilità specialistica possono procurarsi medicamenti contenenti sostanze controllate presso una farmacia oppure presso persone e imprese titolari di un’autorizzazione d’esercizio per l’impiego di sostanze controllate. L’articolo 11 capoverso 4 si applica all’intermediazione occasionale di medicamenti contenenti sostanze controllate.[^36]
 
 <sup>2</sup> Sulla loro ordinazione devono apporre il «Global Location Number» (GLN) e il loro timbro.
 
@@ -587,7 +587,7 @@ Negli studi di medici associati e nei servizi di salvataggio soltanto gli operat
 La ricetta per stupefacenti deve contenere:
 
 - a. il nome, l’indirizzo, la firma e il timbro del medico che ha prescritto lo stupefacente;
-- a. il cognome, il nome, la data di nascita e l’indirizzo del paziente;
+- b. il cognome, il nome, la data di nascita e l’indirizzo del paziente;
 - c. la data di compilazione della ricetta;
 - d. la designazione del medicamento contenente sostanze controllate, la sua forma farmaceutica e il dosaggio;
 - e. il quantitativo;
@@ -616,7 +616,7 @@ La notifica ai sensi dell’articolo 11 capoverso 1<sup>bis</sup>LStup deve cont
 - c. il dosaggio;
 - d. l’indicazione.
 
-<sup>2</sup> Le prescrizioni e gli usi nell’ambito di sperimentazioni cliniche autorizzate ai sensi della legge del 15 dicembre 2000[^36] sugli agenti terapeutici (LATer) non sottostanno all’obbligo di notifica.
+<sup>2</sup> Le prescrizioni e gli usi nell’ambito di sperimentazioni cliniche autorizzate ai sensi della legge del 15 dicembre 2000[^37] sugli agenti terapeutici (LATer) non sottostanno all’obbligo di notifica.
 
 ###### Art. 50 Prescrizione e dispensazione per animali
 
@@ -640,7 +640,7 @@ La notifica ai sensi dell’articolo 11 capoverso 1<sup>bis</sup>LStup deve cont
 
 ###### Art. 51 Acquisizione e dispensazione
 
-<sup>1</sup> I farmacisti responsabili di una farmacia o di una farmacia di ospedale possono procurarsi sostanze controllate unicamente presso persone o imprese titolari di un’autorizzazione d’esercizio per l’impiego di sostanze controllate e unicamente mediante un’ordinazione scritta.[^37]
+<sup>1</sup> I farmacisti responsabili di una farmacia o di una farmacia di ospedale possono procurarsi sostanze controllate unicamente presso persone o imprese titolari di un’autorizzazione d’esercizio per l’impiego di sostanze controllate e unicamente mediante un’ordinazione scritta.[^38]
 
 <sup>2</sup>
 
@@ -711,7 +711,7 @@ Essi designano un responsabile per le sostanze controllate e gli affidano i segu
 
 La contabilità ai sensi dell’articolo 17 LStup deve contenere le seguenti informazioni per ogni sostanza controllata:
 
-- a.[^38]
+- a.[^39]
   coltivazione di sostanze controllate:
   - 1. genere della coltivazione,
   - 2. varietà coltivata,
@@ -763,7 +763,7 @@ La contabilità ai sensi dell’articolo 17 LStup deve contenere le seguenti inf
 
 ###### Art. 58 Bilancio annuale
 
-<sup>1</sup> La contabilità dev’essere chiusa a fine anno e presentata a Swissmedic entro un mese mediante il sistema di notifica messo a disposizione da quest’ultimo.[^39]
+<sup>1</sup> La contabilità dev’essere chiusa a fine anno e presentata a Swissmedic entro un mese mediante il sistema di notifica messo a disposizione da quest’ultimo.[^40]
 
 <sup>2</sup> Su richiesta, devono essere fornite a Swissmedic informazioni dettagliate sui dati di cui al capoverso 1.
 
@@ -785,7 +785,7 @@ Le persone e le imprese titolari di un’autorizzazione rilasciata da un’autor
 
 <sup>2</sup> La notifica deve avvenire entro il quindici del mese che segue la fornitura o l’invio.
 
-<sup>3</sup> Le rispedizioni di sostanze controllate da parte di operatori sanitari, farmacie, ospedali, istituti scientifici e autorità cantonali e comunali a una persona o a un’impresa conformemente all’articolo 4 LStup devono essere notificate a Swissmedic dal destinatario delle sostanze controllate.[^40]
+<sup>3</sup> Le rispedizioni di sostanze controllate da parte di operatori sanitari, farmacie, ospedali, istituti scientifici e autorità cantonali e comunali a una persona o a un’impresa conformemente all’articolo 4 LStup devono essere notificate a Swissmedic dal destinatario delle sostanze controllate.[^41]
 
 <sup>4</sup> Per ogni sostanza controllata e per ogni medicamento contenente sostanze controllate (forma farmaceutica, dosaggio e grandezza della confezione) è allestita una notifica separata.
 
@@ -841,7 +841,7 @@ La notifica contiene le seguenti indicazioni:
 
 <sup>2</sup> Il responsabile di un istituto scientifico, di un’organizzazione nazionale o internazionale, di un’autorità della Confederazione, del Cantone o del Comune dev’essere in grado di documentare in ogni momento l’acquisizione e l’uso di sostanze controllate.
 
-## Sezione 3:[^41] Sistema di informazioni sui trattamenti medici con stupefacenti con effetti del tipo della canapa
+## Sezione 3:[^42] Sistema di informazioni sui trattamenti medici con stupefacenti con effetti del tipo della canapa
 
 ###### Art. 65a Pseudonimizzazione
 
@@ -935,11 +935,17 @@ Pubblica elenchi dei seguenti aventi diritto all’impiego di sostanze controlla
 - g. servizi transfrontalieri di salvataggio;
 - h. autorità cantonali e comunali.
 
-<sup>3</sup> In materia di controllo degli stupefacenti, per la canapa utilizzata per scopi medici esso assume nei confronti dell’Organizzazione delle Nazioni Unite la funzione di agenzia nazionale di controllo della canapa conformemente all’articolo 28 della Convenzione unica del 30 marzo 1961[^42] sugli stupefacenti, nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972.[^43]
+<sup>3</sup> In materia di controllo degli stupefacenti, per la canapa utilizzata per scopi medici esso assume nei confronti dell’Organizzazione delle Nazioni Unite la funzione di agenzia nazionale di controllo della canapa conformemente all’articolo 28 della Convenzione unica del 30 marzo 1961[^43] sugli stupefacenti, nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972.[^44]
 
 ###### Art. 67 Controllo
 
-<sup>1</sup> Swissmedic può incaricare le autorità cantonali competenti di eseguire speciali controlli in caso di sospetto di irregolarità oppure può controllare direttamente il titolare dell’autorizzazione al posto delle competenti autorità cantonali, se queste ultime non possono farlo.
+<sup>1</sup> L’Istituto può incaricare le autorità cantonali competenti di eseguire speciali controlli in caso di sospetto di irregolarità oppure può controllare direttamente il titolare dell’autorizzazione al posto delle competenti autorità cantonali, se queste ultime non possono farlo.
+
+<sup>2</sup> Controlla, in collaborazione con l’Amministrazione delle dogane, il rispetto delle disposizioni sull’importazione, sull’esportazione e sul transito di sostanze controllate.
+
+<sup>3</sup> A scopi analitici può prelevare gratuitamente campioni di sostanze che potrebbero essere soggette al controllo. Rilascia una ricevuta al proprietario.
+
+<sup>4</sup> È autorizzato a controllare in qualsiasi momento le sostanze controllate poste sotto vigilanza doganale, in particolare quelle conservate in un deposito doganale aperto, in un deposito di merci di gran consumo o in un deposito franco doganale e a prendere provvedimenti in caso di irregolarità. Può incaricare del controllo le autorità cantonali competenti.
 
 ###### Art. 68 Valutazioni
 
@@ -977,7 +983,7 @@ Swissmedic allestisce annualmente le valutazioni del fabbisogno di sostanze cont
 
 <sup>1</sup> L’UFSP esegue la presente ordinanza per quanto riguarda le sostanze controllate dell’elenco d, purché esse non siano utilizzate come principi attivi in un medicamento omologato.
 
-<sup>2</sup> In materia di controllo degli stupefacenti, per la canapa utilizzata per scopi non medici esso assume nei confronti dell’Organizzazione delle Nazioni Unite la funzione di agenzia nazionale di controllo della canapa conformemente all’articolo 28 della Convenzione unica del 30 marzo 1961[^44] sugli stupefacenti, nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972.[^45]
+<sup>2</sup> In materia di controllo degli stupefacenti, per la canapa utilizzata per scopi non medici esso assume nei confronti dell’Organizzazione delle Nazioni Unite la funzione di agenzia nazionale di controllo della canapa conformemente all’articolo 28 della Convenzione unica del 30 marzo 1961[^45] sugli stupefacenti, nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972.[^46]
 
 ## Sezione 4: Collaborazione e trasmissione dei dati
 
@@ -991,7 +997,7 @@ Swissmedic dispone di un sistema interno di gestione degli affari e di conservaz
 
 ###### Art. 75 Trattamento dei dati
 
-<sup>1</sup> L’autorità cantonale competente trasmette a Swissmedic i dati completi di tutti gli operatori sanitari, ospedali e istituti scientifici autorizzati a procurarsi, depositare, prescrivere, usare o dispensare sostanze controllate. I medici autorizzati a dispensare direttamente medicamenti sono designati in modo speciale.[^46]
+<sup>1</sup> L’autorità cantonale competente trasmette a Swissmedic i dati completi di tutti gli operatori sanitari, ospedali e istituti scientifici autorizzati a procurarsi, depositare, prescrivere, usare o dispensare sostanze controllate. I medici autorizzati a dispensare direttamente medicamenti sono designati in modo speciale.[^47]
 
 <sup>2</sup> Swissmedic stabilisce la forma e i termini per la trasmissione dei dati di cui al capoverso 1.
 
@@ -1023,12 +1029,12 @@ Swissmedic dispone di un sistema interno di gestione degli affari e di conservaz
 
 D’intesa con gli organi e le autorità seguenti, può trattare documenti elettronicamente per quanto la protezione e la sicurezza dei dati siano garantite:
 
-- a. il Comitato internazionale per il controllo dei narcotici (INCB) ai sensi dell’articolo 1 capoverso 1 lettera a della della Convenzione unica sugli stupefacenti del 30 marzo 1961[^47] nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972;
-- b. l’Ufficio delle Nazioni Unite contro la droga e il crimine (UNODC) ai sensi dell’articolo 29 dello Statuto delle Nazioni Unite del 10 settembre 2002[^48];
+- a. il Comitato internazionale per il controllo dei narcotici (INCB) ai sensi dell’articolo 1 capoverso 1 lettera a della della Convenzione unica sugli stupefacenti del 30 marzo 1961[^48] nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972;
+- b. l’Ufficio delle Nazioni Unite contro la droga e il crimine (UNODC) ai sensi dell’articolo 29 dello Statuto delle Nazioni Unite del 10 settembre 2002[^49];
 - c. le autorità competenti dei Paesi interessati;
 - d. la Direzione generale delle dogane.
 
-## Sezione 4a:[^49] Trattamento dei dati
+## Sezione 4a:[^50] Trattamento dei dati
 
 ###### Art. 79a Trattamento dei dati
 
@@ -1068,11 +1074,11 @@ Ai fini del rilascio di autorizzazioni eccezionali di cui all’articolo 8 capov
 
 ###### Art. 80
 
-<sup>1</sup> Gli emolumenti riscossi da Swissmedic sono disciplinati nell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 14 settembre 2018[^50] sui suoi emolumenti.[^51]
+<sup>1</sup> Gli emolumenti riscossi da Swissmedic sono disciplinati nell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 14 settembre 2018[^51] sui suoi emolumenti.[^52]
 
 <sup>2</sup> Swissmedic può esonerare organizzazioni a carattere umanitario, organizzazioni internazionali e autorità dall’obbligo di pagare emolumenti, per quanto tale obbligo non sia stato disciplinato nell’autorizzazione del Consiglio federale.
 
-<sup>3</sup> Gli emolumenti riscossi dal DFI e dall’UFSP sono disciplinati dagli articoli 38–40 ODStup[^52].
+<sup>3</sup> Gli emolumenti riscossi dal DFI e dall’UFSP sono disciplinati dagli articoli 38–40 ODStup[^53].
 
 # Capitolo 8: Organizzazioni nazionali e internazionali
 
@@ -1117,7 +1123,7 @@ Conformemente all’articolo 22 capoverso 1 lettera d LStup, è punito chi inten
 
 <sup>1</sup> Se l’ufficio doganale trattiene sostanze controllate (art. 40 cpv. 1) e se gli accertamenti di Swissmedic (art. 40 cpv. 2) rivelano che il sospetto di violazione di disposizioni della presente ordinanza è fondato oppure se, al momento dell’entrata delle sostanze controllate nel territorio doganale svizzero, non può essere provato che la spedizione è stata effettuata in modo conforme alle prescrizioni del Paese di destinazione, Swissmedic trasmette il fascicolo all’autorità cantonale competente per il perseguimento penale delle infrazioni (art. 28 LStup).
 
-<sup>2</sup> Le sostanze controllate confiscate nell’ambito del perseguimento penale di infrazioni (art. 69 del Codice penale[^53]) possono essere riutilizzate in modo legale oppure essere eliminate conformemente alle disposizioni dell’articolo 70.
+<sup>2</sup> Le sostanze controllate confiscate nell’ambito del perseguimento penale di infrazioni (art. 69 del Codice penale[^54]) possono essere riutilizzate in modo legale oppure essere eliminate conformemente alle disposizioni dell’articolo 70.
 
 <sup>3</sup> Il ricavo di un’eventuale vendita di sostanze controllate confiscate è versato all’autorità competente per il controllo, sempre che non sia attribuito al precedente proprietario in seguito a decisione giudiziaria.
 
@@ -1127,19 +1133,19 @@ Conformemente all’articolo 22 capoverso 1 lettera d LStup, è punito chi inten
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. l’ordinanza del 29 maggio 1996[^54] sugli stupefacenti;
-- 2. l’ordinanza di Swissmedic del 12 dicembre 1996[^55] sugli stupefacenti;
-- 3. l’ordinanza del 29 maggio 1996[^56] sui precursori;
-- 4. l’ordinanza di Swissmedic dell’8 novembre 1996[^57] sui precursori;
-- 5. l’ordinanza del 13 settembre 1930[^58] concernente la polizia degli stupefacenti nell’armata;
-- 6. il decreto del Consiglio federale del 5 luglio 1963[^59] concernente i prodotti stupefacenti per la Croce Rossa svizzera;
-- 7. il decreto del Consiglio federale del 30 dicembre 1953[^60] concernente i prodotti stupefacenti per il Comitato internazionale della Croce Rossa.
+- 1. l’ordinanza del 29 maggio 1996[^55] sugli stupefacenti;
+- 2. l’ordinanza di Swissmedic del 12 dicembre 1996[^56] sugli stupefacenti;
+- 3. l’ordinanza del 29 maggio 1996[^57] sui precursori;
+- 4. l’ordinanza di Swissmedic dell’8 novembre 1996[^58] sui precursori;
+- 5. l’ordinanza del 13 settembre 1930[^59] concernente la polizia degli stupefacenti nell’armata;
+- 6. il decreto del Consiglio federale del 5 luglio 1963[^60] concernente i prodotti stupefacenti per la Croce Rossa svizzera;
+- 7. il decreto del Consiglio federale del 30 dicembre 1953[^61] concernente i prodotti stupefacenti per il Comitato internazionale della Croce Rossa.
 
 ###### Art. 87 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^61]
+...[^62]
 
 ###### Art. 88 Disposizioni transitorie
 
@@ -1147,7 +1153,7 @@ Le ordinanze qui appresso sono modificate come segue:
 
 <sup>2</sup> Le autorizzazioni rilasciate prima dell’entrata in vigore della presente ordinanza rimangono valide.
 
-###### Art. 88a[^62] Disposizione transitoria della modifica del 22 giugno 2022
+###### Art. 88a[^63] Disposizione transitoria della modifica del 22 giugno 2022
 
 Le autorizzazioni eccezionali dell’UFSP per la coltivazione, l’importazione, la fabbricazione e la messa in commercio di stupefacenti con effetti del tipo della canapa per scopi medici secondo la versione vigente dell’articolo 8 capoverso 5 LStup rimangono valide fino alla loro scadenza, tuttavia al massimo per 12 mesi dall’entrata in vigore della modifica del 22 giugno 2022.
 
@@ -1165,11 +1171,11 @@ Allegato 1
 
 Gli Accordi di associazione alla normativa di Schengen comprendono:
 
-- a. l’Accordo del 26 ottobre 2004[^63] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. l’Accordo del 26 ottobre 2004[^64] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. l’Accordo del 17 dicembre 2004[^65] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. l’Accordo del 28 aprile 2005[^66] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. il Protocollo del 28 febbraio 2008[^67] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. l’Accordo del 26 ottobre 2004[^64] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. l’Accordo del 26 ottobre 2004[^65] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. l’Accordo del 17 dicembre 2004[^66] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. l’Accordo del 28 aprile 2005[^67] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. il Protocollo del 28 febbraio 2008[^68] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 2
 
@@ -1182,69 +1188,70 @@ Verso dell’attestato
 [Bild]
 
 [^1]: RS 812.121
-[^2]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^2]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
 [^3]: RS 0.812.121.03
 [^4]: RU 2011 3715
-[^5]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^6]: Nuova espr. giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^7]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^8]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^9]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^10]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^11]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^12]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^5]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^6]: Nuova espr. giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^7]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^8]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^9]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^10]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^11]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^12]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
 [^13]: RS 812.121.6
-[^14]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^15]: Abrogato dal n. I dell’O del 22 giu. 2022, con effetto dal 1° ago. 2022 (RU 2022 386).
-[^16]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^18]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^19]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^20]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^21]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^22]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^23]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^24]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^25]: RS 812.21
-[^26]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^27]: RS 812.21
-[^28]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^29]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^30]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^31]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^32]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^33]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^34]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^35]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^36]: RS 812.21
-[^37]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^38]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^39]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^40]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^41]: Introdotta dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^42]: RS 0.812.121
-[^43]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^44]: RS 0.812.121
-[^45]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^46]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^47]: RS 0.812.121
-[^48]: RS 0.120
-[^49]: Introdotta dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^50]: RS 812.214.5
-[^51]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^52]: RS 812.121.6
-[^53]: RS 311.0
-[^54]: [RU 1996 1679; 2001 3133; 2004 4037 n. I 1; 2007 1469 all. 4 n. 38; 2008 5577, 5583]
-[^55]: [RU 1997 273; 2001 3146; 2005 4961; 2010 4099]
-[^56]: [RU 1996 1705; 2001 3152; 2007 1469 all. 4 n. 39]
-[^57]: [RU 1997 211; 2001 3159, 3160; 2005 4839; 2010 1293]
-[^58]: [CS 5 310]
-[^59]: [RU 1963 619]
-[^60]: [RU 1953 1382]
-[^61]: Le mod. possono essere consultate alla RU 2011 2561.
-[^62]: Introdotto dal n. I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
-[^63]: RS 0.362.31
-[^64]: RS 0.362.1
-[^65]: RS 0.362.32
-[^66]: RS 0.362.33
-[^67]: RS 0.362.311
+[^14]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^15]: Abrogato dalla cifra I dell’O del 22 giu. 2022, con effetto dal 1° ago. 2022 (RU 2022 386).
+[^16]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^17]: Nuovo testo giusta l’all. 10 cifra II n. 23 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^18]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^19]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^20]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^21]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^22]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^23]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^24]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^25]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^26]: RS 812.21
+[^27]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^28]: RS 812.21
+[^29]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^30]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^31]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^32]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^33]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^34]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^35]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^36]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^37]: RS 812.21
+[^38]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^39]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^40]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^41]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^42]: Introdotta dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^43]: RS 0.812.121
+[^44]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^45]: RS 0.812.121
+[^46]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^47]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^48]: RS 0.812.121
+[^49]: RS 0.120
+[^50]: Introdotta dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^51]: RS 812.214.5
+[^52]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^53]: RS 812.121.6
+[^54]: RS 311.0
+[^55]: [RU 1996 1679; 2001 3133; 2004 4037 cifra I n. 1; 2007 1469 all. 4 n. 38; 2008 5577, 5583]
+[^56]: [RU 1997 273; 2001 3146; 2005 4961; 2010 4099]
+[^57]: [RU 1996 1705; 2001 3152; 2007 1469 all. 4 n. 39]
+[^58]: [RU 1997 211; 2001 3159, 3160; 2005 4839; 2010 1293]
+[^59]: [CS 5 310]
+[^60]: [RU 1963 619]
+[^61]: [RU 1953 1382]
+[^62]: Le mod. possono essere consultate alla RU 2011 2561.
+[^63]: Introdotto dalla cifra I dell’O del 22 giu. 2022, in vigore dal 1° ago. 2022 (RU 2022 386).
+[^64]: RS 0.362.31
+[^65]: RS 0.362.1
+[^66]: RS 0.362.32
+[^67]: RS 0.362.33
+[^68]: RS 0.362.311
