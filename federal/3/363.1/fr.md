@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Ordonnance du 3 décembre 2004 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Ordonnance sur les profils d'ADN)"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2004-812-20210401-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’utilisation de profils d’ADN dans les <br>procédures p�
 
 (Ordonnance sur les profils d’ADN)
 
-du 3 décembre 2004 (Etat le 1<sup>er</sup> avril 2021)
+du 3 décembre 2004 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -56,7 +56,7 @@ Les documents suivants doivent être joints à la demande de reconnaissance:
 - a. l’accréditation selon l’art. 2, al. 2, let. a;
 - b. le certificat de participation réussie à au moins quatre contrôles de qualité externes selon l’art. 2, al. 2, let. c;
 - c. la preuve de la qualification selon l’art. 2, al. 2, let. d;
-- d. l’extrait du casier judiciaire ainsi que du registre des poursuites pour dettes et faillites des membres de la direction;
+- d.[^8] l’extrait destiné aux particuliers du casier judiciaire et l’extrait du registre des poursuites pour dettes et faillites de chaque membre de la direction;
 - e. la liste complète des enquêtes pénales ainsi que des procédures pénales et civiles des dix dernières années des membres de la direction;
 - f. l’extrait du registre du commerce;
 - g. le rapport d’activité ou le rapport de gestion de l’année précédente;
@@ -65,9 +65,9 @@ Les documents suivants doivent être joints à la demande de reconnaissance:
 - j. les indications concernant les ressources techniques disponibles en permanence pour l’analyse des échantillons forensiques d’ADN;
 - k. la garantie de la sécurité des données.
 
-###### Art. 3[^8] Contrôle
+###### Art. 3[^9] Contrôle
 
-<sup>1</sup> L’Office fédéral de la police (fedpol) vérifie si les laboratoires respectent les prescriptions relatives aux analyses forensiques d’ADN et les dispositions concernant la protection des données et la sécurité des données.[^9] À cet effet, il peut procéder à des contrôles et à des inspections annoncées à l’avance ou inopinées sur place.
+<sup>1</sup> L’Office fédéral de la police (fedpol) vérifie si les laboratoires respectent les prescriptions relatives aux analyses forensiques d’ADN et les dispositions concernant la protection des données et la sécurité des données.[^10] À cet effet, il peut procéder à des contrôles et à des inspections annoncées à l’avance ou inopinées sur place.
 
 <sup>2</sup> Il peut demander au laboratoire de lui fournir gratuitement les renseignements ou les documents dont il a besoin et réclamer tout autre soutien du laboratoire pour accomplir sa tâche de contrôle. Il peut notamment exiger les éventuelles charges dont l’accréditation et les contrôles ultérieurs sont assortis, ainsi que les motifs de retrait de l’accréditation.
 
@@ -75,19 +75,19 @@ Les documents suivants doivent être joints à la demande de reconnaissance:
 
 <sup>4</sup> Il vérifie, tous les trois ans au moins, si les exigences de prestation et de qualité sont respectées, et livre un rapport au DFJP.
 
-###### Art. 3a[^10] Collaboration avec le Service d’accréditation suisse
+###### Art. 3a[^11] Collaboration avec le Service d’accréditation suisse
 
 Fedpol peut demander la collaboration du Service d’accréditation suisse (SAS) pour exécuter ses tâches.
 
-###### Art. 4[^11] Retrait de la reconnaissance
+###### Art. 4[^12] Retrait de la reconnaissance
 
 Le DFJP peut en tout temps retirer la reconnaissance si le laboratoire ne répond plus aux exigences.
 
-###### Art. 4a[^12] Émoluments
+###### Art. 4a[^13] Émoluments
 
-<sup>1</sup> La perception d’émoluments pour la reconnaissance et le contrôle (art. 2 à 4) est régie par l’ordonnance du 8 septembre 2004 sur les émoluments[^13].
+<sup>1</sup> La perception d’émoluments pour la reconnaissance et le contrôle (art. 2 à 4) est régie par l’ordonnance du 8 septembre 2004 sur les émoluments[^14].
 
-<sup>2</sup> La perception d’émoluments pour l’activité du SAS exercée dans le cadre de la présente ordonnance est régie par l’ordonnance du 10 mars 2006 sur les émoluments du Secrétariat d’État à l’économie dans le domaine de l’accréditation[^14].
+<sup>2</sup> La perception d’émoluments pour l’activité du SAS exercée dans le cadre de la présente ordonnance est régie par l’ordonnance du 10 mars 2006 sur les émoluments du Secrétariat d’État à l’économie dans le domaine de l’accréditation[^15].
 
 ###### Art. 5 Obligation de communication
 
@@ -97,9 +97,9 @@ Les laboratoires communiquent au DFJP dans les 30 jours toute modification des d
 
 <sup>1</sup> Outre l’échantillon selon l’art. 9, al. 2, de la loi sur les profils d’ADN, les laboratoires détruisent l’ADN extrait de l’échantillon et les produits dérivés du profil établi.
 
-<sup>2</sup> Ils renvoient immédiatement à l’autorité requérante le support de traces indiciaires dont ils n’ont pas eu besoin pour établir le profil d’ADN. Ils conservent comme preuve l’ADN extrait de la trace qui n’a pas été utilisé lors de l’analyse d’ADN et le détruisent quinze ans après la réception de l’échantillon au laboratoire, sauf dans les cas d’infractions imprescriptibles. Le délai de conservation de quinze ans peut être prolongé par la police ou par le ministère public au plus tard jusqu’à l’expiration de la prescription de l’action pénale.[^15]
+<sup>2</sup> Ils renvoient immédiatement à l’autorité requérante le support de traces indiciaires dont ils n’ont pas eu besoin pour établir le profil d’ADN. Ils conservent comme preuve l’ADN extrait de la trace qui n’a pas été utilisé lors de l’analyse d’ADN et le détruisent quinze ans après la réception de l’échantillon au laboratoire, sauf dans les cas d’infractions imprescriptibles. Le délai de conservation de quinze ans peut être prolongé par la police ou par le ministère public au plus tard jusqu’à l’expiration de la prescription de l’action pénale.[^16]
 
-###### Art. 6a[^16] Utilisation des profils de traces n’ayant pas été saisis dans le système d’information
+###### Art. 6a[^17] Utilisation des profils de traces n’ayant pas été saisis dans le système d’information
 
 <sup>1</sup> Le laboratoire peut, sur mandat spécifique, effectuer une comparaison des profils de traces contenus dans les données d’analyse de laboratoire qui n’ont pas été saisis dans le système d’information fondé sur les profils d’ADN (système d’information), avec d’autres profils d’ADN de personnes ou de traces (comparaison locale).
 
@@ -114,13 +114,13 @@ La comparaison locale peut être effectuée afin:
 
 <sup>3</sup> Avant d’effectuer la comparaison locale, le laboratoire vérifie si le profil d’ADN de la personne qui doit être comparé au profil de traces existant au niveau local dispose d’un statut actif dans le système d’information.
 
-###### Art. 7[^17]
+###### Art. 7[^18]
 
 # Section 2 Système d’information fondé sur les profils d’ADN
 
-###### Art. 8[^18] Principe
+###### Art. 8[^19] Principe
 
-<sup>1</sup> Fedpol est le maître du système d’information au sens de la loi fédérale du 19 juin 1992 sur la protection des données[^19] et est responsable de son exploitation globale.
+<sup>1</sup> Fedpol est le maître du système d’information au sens de la loi fédérale du 19 juin 1992 sur la protection des données[^20] et est responsable de son exploitation globale.
 
 <sup>2</sup> Il édicte un règlement sur le traitement des données.
 
@@ -140,9 +140,9 @@ Les catégories de données suivantes sont traitées dans le système d’inform
 - h. type d’échantillon;
 - i. indications concernant le traitement.
 
-<sup>2</sup> Seuls les profils remplissant les critères définis par fedpol sont saisis dans le système d’information.[^20]
+<sup>2</sup> Seuls les profils remplissant les critères définis par fedpol sont saisis dans le système d’information.[^21]
 
-###### Art. 9a[^21] Service de coordination
+###### Art. 9a[^22] Service de coordination
 
 <sup>1</sup> Le DFJP désigne le Service de coordination parmi l’un des laboratoires reconnus.
 
@@ -171,11 +171,11 @@ Il perçoit les émoluments suivants:
 
 <sup>1</sup> L’autorité requérante envoie aux Services AFIS ADN le numéro de contrôle de processus accompagné des données d’identité connues ou des données relatives aux lieux de l’infraction. Elle transmet l’échantillon avec le numéro de contrôle de processus pour analyse à un laboratoire reconnu.
 
-<sup>2</sup> Les Services AFIS ADN traitent le numéro de contrôle de processus, les données relatives à une personne ou à une trace biologique et celles relatives aux lieux de l’infraction dans le Système informatisé IPAS. [^22]
+<sup>2</sup> Les Services AFIS ADN traitent le numéro de contrôle de processus, les données relatives à une personne ou à une trace biologique et celles relatives aux lieux de l’infraction dans le Système informatisé IPAS. [^23]
 
-<sup>3</sup> Le laboratoire établit le profil et le transmet avec le numéro de contrôle de processus au Service de coordination exclusivement.[^23]
+<sup>3</sup> Le laboratoire établit le profil et le transmet avec le numéro de contrôle de processus au Service de coordination exclusivement.[^24]
 
-<sup>4</sup> Le Service de coordination saisit le profil dans le système d’information, vérifie si une concordance s’établit avec les profils contenus dans le système d’information (comparaison des profils) et transmet le résultat aux Services AFIS ADN.[^24]
+<sup>4</sup> Le Service de coordination saisit le profil dans le système d’information, vérifie si une concordance s’établit avec les profils contenus dans le système d’information (comparaison des profils) et transmet le résultat aux Services AFIS ADN.[^25]
 
 <sup>5</sup> Les Services AFIS ADN relient, à l’aide du numéro de contrôle de processus, les concordances de profils d’ADN ou de traces biologiques communiquées par le Service de coordination avec les données relatives à des personnes ou à des traces biologiques et les données relatives aux lieux de l’infraction déjà contenues dans IPAS. Ils mettent le résultat de la comparaison à la disposition de l’autorité requérante et des autres autorités concernées.
 
@@ -210,9 +210,9 @@ Les autorités fédérales suivantes avertissent les Services AFIS ADN lorsque l
 
 ###### Art. 13 Traitement des communications d’effacement
 
-Lorsque les conditions légales pour un effacement sont remplies, les Services AFIS ADN effacent les données dans le système IPAS sur la base de la communication, conformément à l’art. 16, al. 2, de l’ordonnance IPAS du 21 novembre 2001[^25]. Parallèlement, ils font effacer le profil du système d’information.
+Lorsque les conditions légales pour un effacement sont remplies, les Services AFIS ADN effacent les données dans le système IPAS sur la base de la communication, conformément à l’art. 16, al. 2, de l’ordonnance IPAS du 21 novembre 2001[^26]. Parallèlement, ils font effacer le profil du système d’information.
 
-###### Art. 14[^26] Délais
+###### Art. 14[^27] Délais
 
 Le délai d’effacement prévu à l’art. 16, al. 3, de la loi sur les profils d’ADN court dès le moment du traitement signalétique.
 
@@ -220,25 +220,25 @@ Le délai d’effacement prévu à l’art. 16, al. 3, de la loi sur les profils
 
 Pour les effacements soumis à autorisation au sens de l’art. 17 de la loi sur les profils d’ADN, l’autorité requérante ne communique la demande d’effacement aux Services AFIS ADN que lorsqu’elle a obtenu l’autorisation requise du juge.
 
-###### Art. 15a[^27] Effacement d’un profil en cas de disjonction ou de jonction de procédures pénales
+###### Art. 15a[^28] Effacement d’un profil en cas de disjonction ou de jonction de procédures pénales
 
-Si une procédure pénale est disjointe ou jointe, en vertu de l’art. 30 du code de procédure pénale[^28], à celle d’un autre canton ou d’une autre autorité, le canton ou l’autorité ayant ordonné l’établissement d’un profil d’ADN dans le cadre de cette procédure conserve la responsabilité de l’effacement de ce profil.
+Si une procédure pénale est disjointe ou jointe, en vertu de l’art. 30 du code de procédure pénale[^29], à celle d’un autre canton ou d’une autre autorité, le canton ou l’autorité ayant ordonné l’établissement d’un profil d’ADN dans le cadre de cette procédure conserve la responsabilité de l’effacement de ce profil.
 
 ###### Art. 16 Effacement de profils étrangers dans le cadre de la coopération internationale
 
-<sup>1</sup> Lorsque, dans le cadre de la coopération internationale, une demande de comparaison est adressée à la Suisse pour un profil étranger, fedpol fait fonction d’autorité qui ordonne les mesures au sens de l’art. 7 de la loi sur les profils d’ADN.[^29]
+<sup>1</sup> Lorsque, dans le cadre de la coopération internationale, une demande de comparaison est adressée à la Suisse pour un profil étranger, fedpol fait fonction d’autorité qui ordonne les mesures au sens de l’art. 7 de la loi sur les profils d’ADN.[^30]
 
 <sup>2</sup> Si le profil étranger est assorti d’une date d’effacement, celle-ci doit être indiquée dans le système IPAS.
 
 # Section 4 Protection et sécurité des données
 
-###### Art. 17 Protection des données et confidentialité des informations[^30]
+###### Art. 17 Protection des données et confidentialité des informations[^31]
 
-<sup>1</sup> Le traitement de données relevant de la présente ordonnance est régi par la loi fédérale du 19 juin 1992 sur la protection des données[^31].
+<sup>1</sup> Le traitement de données relevant de la présente ordonnance est régi par la loi fédérale du 19 juin 1992 sur la protection des données[^32].
 
 <sup>2</sup> Toutes les personnes qui traitent des données dans le système d’information doivent s’assurer qu’elles sont correctes.
 
-<sup>3</sup> Les collaborateurs des laboratoires sont tenus de garder le secret en vertu de l’art. 35 de la loi fédérale du 19 juin 1992 sur la protection des données. S’ils occupent une fonction officielle, ils sont en outre soumis au secret de fonction au sens de l’art. 320 du code pénal[^32].[^33]
+<sup>3</sup> Les collaborateurs des laboratoires sont tenus de garder le secret en vertu de l’art. 35 de la loi fédérale du 19 juin 1992 sur la protection des données. S’ils occupent une fonction officielle, ils sont en outre soumis au secret de fonction au sens de l’art. 320 du code pénal[^33].[^34]
 
 ###### Art. 18 Planification et statistique
 
@@ -254,8 +254,8 @@ Si une procédure pénale est disjointe ou jointe, en vertu de l’art. 30 du co
 
 La sécurité des données est régie par:
 
-- a. les art. 20 à 23 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^34];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^35].[^36]
+- a. les art. 20 à 23 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^35];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^36].[^37]
 
 <sup>2</sup> Les cantons garantissent la sécurité des données dans leur domaine conformément aux règles visées à l’al. 1. Les dispositions cantonales plus strictes relatives à la sécurité des données sont réservées.
 
@@ -269,11 +269,11 @@ Le DFJP et les cantons exécutent la présente ordonnance dans leurs domaines d�
 
 ###### Art. 21 Modification du droit en vigueur
 
-...[^37]
+…[^38]
 
 ###### Art. 22 Dispositions transitoires
 
-<sup>1</sup> Les cantons indiquent à fedpol le 31 décembre 2009 au plus tard, la date d’effacement de chaque profil d’ADN figurant dans le système d’information qui a été établi conformément à l’ordonnance ADNS du 31 mai 2000[^38].
+<sup>1</sup> Les cantons indiquent à fedpol le 31 décembre 2009 au plus tard, la date d’effacement de chaque profil d’ADN figurant dans le système d’information qui a été établi conformément à l’ordonnance ADNS du 31 mai 2000[^39].
 
 <sup>2</sup> Dans les cas motivés, le DFJP peut accorder une prolongation de délai.
 
@@ -288,34 +288,35 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2005.
 [^5]: RS 946.512
 [^6]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2018 (RO 2014 3467).
 [^7]: Introduit par le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
-[^9]: Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^10]: Introduit par l’art. 22 de l’O du 14 fév. 2007 sur l’établissement de profils d’ADN en matière civile et administrative (RO 2007 669). Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
-[^12]: Introduit par l’art. 22 de l’O du 14 fév. 2007 sur l’établissement de profils d’ADN en matière civile et administrative, en vigueur depuis le 1er avril 2007 (RO 2007 669).
-[^13]: RS 172.041.1
-[^14]: RS 946.513.7
-[^15]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
-[^16]: Introduit par le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
-[^17]: Abrogé par le ch. I de l’O du 22 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3467).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
-[^19]: RS 235.1
-[^20]: Introduit par le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
+[^8]: Nouvelle teneur selon l’annexe 10 ch. II 13 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
+[^10]: Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^11]: Introduit par l’art. 22 de l’O du 14 fév. 2007 sur l’établissement de profils d’ADN en matière civile et administrative (RO 2007 669). Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
+[^13]: Introduit par l’art. 22 de l’O du 14 fév. 2007 sur l’établissement de profils d’ADN en matière civile et administrative, en vigueur depuis le 1er avril 2007 (RO 2007 669).
+[^14]: RS 172.041.1
+[^15]: RS 946.513.7
+[^16]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
+[^17]: Introduit par le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
+[^18]: Abrogé par le ch. I de l’O du 22 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3467).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
+[^20]: RS 235.1
 [^21]: Introduit par le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
-[^22]: Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
+[^22]: Introduit par le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
+[^23]: Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
-[^25]: [RO 2002 111, 2004 4813 annexe ch. 10, 2006 945. RO 2008 5043 art. 14]. Voir actuellement l’O du 15 oct. 2008 (RS 361.2).
-[^26]: Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^27]: Introduit par le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
-[^28]: RS 312.0
-[^29]: Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
-[^31]: RS 235.1
-[^32]: RS 311.0
-[^33]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
-[^34]: RS 235.11
-[^35]: RS 120.73
-[^36]: Nouvelle teneur selon l’annexe ch. 23 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^37]: La mod. peut être consultée au RO 2004 5279.
-[^38]: [RO 2000 1715, 2002 111 art. 19 ch. 1]
+[^25]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
+[^26]: [RO 2002 111, 2004 4813 annexe ch. 10, 2006 945. RO 2008 5043 art. 14]. Voir actuellement l’O du 15 oct. 2008 (RS 361.2).
+[^27]: Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^28]: Introduit par le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3467).
+[^29]: RS 312.0
+[^30]: Nouvelle teneur selon le ch. I 14 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
+[^32]: RS 235.1
+[^33]: RS 311.0
+[^34]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
+[^35]: RS 235.11
+[^36]: RS 120.73
+[^37]: Nouvelle teneur selon l’annexe ch. 23 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^38]: La mod. peut être consultée au RO 2004 5279.
+[^39]: [RO 2000 1715, 2002 111 art. 19 ch. 1]
