@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Ordonnance du 24 octobre 1979 concernant la justice pénale militaire (OJPM)"
 short: "OJPM"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20180101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la justice pénale militaire
 
 (OJPM)
 
-du 24 octobre 1979 (Etat le 1<sup>er</sup> janvier 2018)
+du 24 octobre 1979 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -349,7 +349,7 @@ Lorsqu’un dossier doit être transmis après la clôture de la procédure pén
 
 ###### Art. 58[^46] Informations classifiées
 
-<sup>1</sup> Si le dossier contient des informations classifiées «SECRET» ou «CONFIDENTIEL», le dossier intégral et le jugement sont classifiés «SECRET» ou «CONFIDENTIEL». A titre exceptionnel, les documents classifiés peuvent être retirés du dossier principal et versés dans un dossier spécial. Les actes du dossier principal ne portent aucune indication sur le contenu des actes classifiés du dossier spécial.[^47]
+<sup>1</sup> Si le dossier contient des informations classifiées «SECRET» ou «CONFIDENTIEL», le dossier intégral et le jugement sont classifiés «SECRET» ou «CONFIDENTIEL». À titre exceptionnel, les documents classifiés peuvent être retirés du dossier principal et versés dans un dossier spécial. Les actes du dossier principal ne portent aucune indication sur le contenu des actes classifiés du dossier spécial.[^47]
 
 <sup>2</sup>
 
@@ -372,13 +372,13 @@ Le président consigne au dossier et dans l’expédition du jugement l’entré
 
 Le dispositif du jugement doit être notifié aux offices suivants:
 
-- a. Aussitôt après la communication du jugement lorsque le condamné doit immédiatement être arrêté: à l’autorité cantonale chargée de l’exécution;
+- a. aussitôt après la communication du jugement lorsque le condamné doit immédiatement être arrêté: à l’autorité cantonale chargée de l’exécution;
 - b.
-  Sans retard après l’entrée en force:
-  - 1. à l’Office fédéral de la justice (Casier judiciaire suisse),
+  sans retard après l’entrée en force:
+  - 1.[^52] au service de coordination de la justice militaire pour saisie dans le casier judiciaire informatique VOSTRA,
   - 2. au canton chargé de l’exécution pour le recouvrement des amendes et des frais.
 
-###### Art. 60a[^52] Notification des expéditions du jugement (art. 154 PPM)
+###### Art. 60a[^53] Notification des expéditions du jugement (art. 154 PPM)
 
 <sup>1</sup> La notification des expéditions du jugement est du ressort de la chancellerie du tribunal.
 
@@ -391,20 +391,20 @@ La notification est faite aux destinataires suivants:
 - c. au lésé (dans la mesure où il a fait valoir une prétention) et à la victime (qui a demandé la notification du jugement);
 - d. à l’Office de l’auditeur en chef;
 - e. lorsque des peines privatives de liberté doivent être exécutées: au canton chargé de l’exécution;
-- f. dans les cas prévus à l’art. 81, al. 3 et 4, CPM: à l’Office fédéral du service civil (CIVI)[^53];
+- f. dans les cas prévus à l’art. 81, al. 3 et 4, CPM: à l’Office fédéral du service civil (CIVI)[^54];
 - g. au commandant qui a rendu l’ordonnance d’enquête ordinaire ou au service qui a demandé l’ouverture d’une procédure pénale pour son information et pour transmission au commandant de l’unité d’incorporation actuelle du condamné;
-- h.[^54] au commandement de l’Instruction et à la Base logistique de l’armée pour les infractions à la législation sur la circulation routière;
+- h.[^55] au commandement de l’Instruction et à la Base logistique de l’armée pour les infractions à la législation sur la circulation routière;
 - i. à la base logistique de l’armée, Section de la comptabilité de la troupe, en cas d’infraction dans le domaine de la comptabilité;
 - k. au Service de la poste de campagne, en cas d’infraction dans le domaine de la poste de campagne;
-- l.[^55] à l’assurance militaire, en cas de lésions corporelles ou d’homicide d’une personne assurée par cette assurance;
+- l.[^56] à l’assurance militaire, en cas de lésions corporelles ou d’homicide d’une personne assurée par cette assurance;
 - m. au Chef de la Justice militaire des Forces aériennes, en cas d’accident ou d’incident de vol ou de parachutisme;
 - n. au Ministère public de la Confédération, dans les cas d’espionnage ou d’atteinte à la sécurité militaire.
 
-<sup>3</sup> Si des défauts affectant des prescriptions ou le matériel ont été constatés, une copie du jugement rendu anonyme sera transmise au chef de l’Armée et au commandement de l’Instruction; le cas échéant, un rapport pourra être envoyé en lieu et place de la notification du jugement.[^56]
+<sup>3</sup> Si des défauts affectant des prescriptions ou le matériel ont été constatés, une copie du jugement rendu anonyme sera transmise au chef de l’Armée et au commandement de l’Instruction; le cas échéant, un rapport pourra être envoyé en lieu et place de la notification du jugement.[^57]
 
 <sup>4</sup> Pour la communication et la notification de jugements qui contiennent des faits qui doivent être tenus secrets, on se conformera à l’art. 154, al. 2, PPM et à l’art. 58 de la présente ordonnance.
 
-###### Art. 61[^57] Restitution d’objets, de valeurs et de pièces
+###### Art. 61[^58] Restitution d’objets, de valeurs et de pièces
 
 <sup>1</sup> Après l’entrée en force du jugement, les objets et valeurs séquestrés, placés en lieu sûr ou confisqués seront transmis à l’autorité compétente, conformément à la décision du juge et après concertation avec l’Office de l’auditeur en chef.
 
@@ -416,11 +416,11 @@ Les jugements à notifier à l’étranger doivent être remis à l’Office de 
 
 ### Section 3 …
 
-###### Art. 63[^58]
+###### Art. 63[^59]
 
 ### Section 4 …
 
-###### Art. 64 et 65[^59]
+###### Art. 64 et 65[^60]
 
 ## Chapitre 3 Voies de recours
 
@@ -428,13 +428,13 @@ Les jugements à notifier à l’étranger doivent être remis à l’Office de 
 
 Le greffier du tribunal qui a rendu le jugement annonce sans retard à la partie adverse le dépôt ou le retrait d’un recours (appel, cassation, recours).
 
-###### Art. 67[^60] Revision; éclaircissements
+###### Art. 67[^61] Revision; éclaircissements
 
 Si des éclaircissements sont nécessaires en cas de recours en révision, le juge d’instruction qui doit procéder à l’enquête est désigné par l’auditeur en chef après consultation du président compétent et du chef de la région de juges d’instruction concernée.
 
 ## Chapitre 4 Exécution des peines et mesures
 
-###### Art. 68 Exécution[^61]
+###### Art. 68 Exécution[^62]
 
 <sup>1</sup> Le canton de domicile doit être désigné comme canton chargé de l’exécution lorsque le condamné ou celui qui étant acquitté est frappé d’une sanction disciplinaire ou est condamné à payer les frais, est domicilié en Suisse.
 
@@ -442,9 +442,9 @@ Si des éclaircissements sont nécessaires en cas de recours en révision, le ju
 
 <sup>3</sup> L’auditeur en chef est compétent pour charger un canton autre que celui du domicile, de l’exécution d’une peine privative de liberté ou d’une mesure de sûreté (art. 212 PPM).
 
-<sup>4</sup> Le CIVI est l’autorité chargée de l’exécution en cas d’astreinte à un travail d’intérêt général.[^62]
+<sup>4</sup> Le CIVI est l’autorité chargée de l’exécution en cas d’astreinte à un travail d’intérêt général.[^63]
 
-###### Art. 69[^63] Encaissement des frais et des amendes
+###### Art. 69[^64] Encaissement des frais et des amendes
 
 Les cantons encaissent les frais mis à la charge de la personne jugée et les amendes qui lui sont infligées. Le montant des frais doit être remis à la Confédération. Les amendes échoient au canton qui encaisse.
 
@@ -456,25 +456,25 @@ Les cantons encaissent les frais mis à la charge de la personne jugée et les a
 
 ###### Art. 71 Exécution du jugement en cas d’extradition
 
-Lorsque le condamné a été extradé vers la Suisse en vue de l’exécution d’un jugement, les conditions auxquelles l’Etat requis a subordonné l’extradition doivent être respectées.
+Lorsque le condamné a été extradé vers la Suisse en vue de l’exécution d’un jugement, les conditions auxquelles l’État requis a subordonné l’extradition doivent être respectées.
 
-###### Art. 72 Signalement en vue de l’exécution du jugement[^64]
+###### Art. 72 Signalement en vue de l’exécution du jugement[^65]
 
 <sup>1</sup> Le signalement en vue de l’exécution du jugement incombe au canton chargé de l’exécution.
 
-<sup>2</sup> …[^65]
+<sup>2</sup> …[^66]
 
 ###### Art. 73 Révocation de signalements
 
 <sup>1</sup> Si le canton chargé de l’exécution signale un condamné par défaut en vue de l’exécution du jugement, l’office de contrôle révoque le signalement ordonné par le juge militaire.
 
-<sup>2</sup> Lorsque le condamné par défaut se présente ou est arrêté et demande le relief du jugement, la chancellerie compétente demande, après avoir consulté le président responsable du tribunal, la révocation du signalement au canton chargé de l’exécution. Si le condamné accepte le jugement, le canton chargé de l’exécution révoque de lui-même le signalement.[^66]
+<sup>2</sup> Lorsque le condamné par défaut se présente ou est arrêté et demande le relief du jugement, la chancellerie compétente demande, après avoir consulté le président responsable du tribunal, la révocation du signalement au canton chargé de l’exécution. Si le condamné accepte le jugement, le canton chargé de l’exécution révoque de lui-même le signalement.[^67]
 
-###### Art. 74[^67] Surveillance de l’exécution
+###### Art. 74[^68] Surveillance de l’exécution
 
 Lorsque le signalement en vue de l’exécution d’un jugement par défaut n’est pas intervenu dans les trois mois dès la condamnation, la chancellerie du tribunal en informe l’auditeur en chef.
 
-###### Art. 75[^68]
+###### Art. 75[^69]
 
 # Titre 3 Code pénal militaire
 
@@ -482,7 +482,7 @@ Lorsque le signalement en vue de l’exécution d’un jugement par défaut n’
 
 ### Section 1 Corps fédéral des gardes-frontière
 
-###### Art. 76[^69] Ordonnance d’enquête
+###### Art. 76[^70] Ordonnance d’enquête
 
 L’ordonnance d’enquête en complément de preuves ou d’enquête ordinaire contre des membres du corps des gardes-frontière est rendue par l’auditeur en chef.
 
@@ -494,11 +494,11 @@ L’ordonnance d’enquête en complément de preuves ou d’enquête ordinaire 
 
 ### Section 2 …
 
-###### Art. 78 à 85[^70]
+###### Art. 78 à 85[^71]
 
 ### Section 3 …
 
-###### Art. 86 à 90[^71]
+###### Art. 86 à 90[^72]
 
 ## Chapitre 2 Procédure dans les cas d’atteinte à l’honneur
 
@@ -516,7 +516,7 @@ L’ordonnance d’enquête en complément de preuves ou d’enquête ordinaire 
 
 <sup>2</sup> Si l’affaire ne peut être réglée à l’amiable, une enquête ordinaire doit être ordonnée. Il y a lieu, dans ce cas, d’indiquer si l’organe qui rend l’ordonnance d’enquête porte également plainte.
 
-<sup>3</sup> Lors de la première audition, le juge d’instruction communique au lésé les exigences quant à la forme de la plainte et lui accorde la possibilité de compléter ou de préciser cette dernière.[^72]
+<sup>3</sup> Lors de la première audition, le juge d’instruction communique au lésé les exigences quant à la forme de la plainte et lui accorde la possibilité de compléter ou de préciser cette dernière.[^73]
 
 ###### Art. 93 Retrait de la plainte
 
@@ -526,13 +526,13 @@ L’ordonnance d’enquête en complément de preuves ou d’enquête ordinaire 
 
 ## Chapitre 3 Dispositions concernant les fautes de discipline
 
-###### Art. 94[^73] Interdiction de délégation
+###### Art. 94[^74] Interdiction de délégation
 
-<sup>1</sup> Les commandants et les autorités militaires ne peuvent déléguer ni leur pouvoir de prononcer des sanctions disciplinaires ni leur compétence disciplinaire à des organes subordonnés. Est réservée la compétence du chef du DDPS de déléguer son pouvoir de prononcer des sanctions disciplinaires au chef de l’Armée et à son remplaçant, aux subordonnés directs du chef de l’Armée et au commandement de l’Instruction (Personnel de l’armée).[^74]
+<sup>1</sup> Les commandants et les autorités militaires ne peuvent déléguer ni leur pouvoir de prononcer des sanctions disciplinaires ni leur compétence disciplinaire à des organes subordonnés. Est réservée la compétence du chef du DDPS de déléguer son pouvoir de prononcer des sanctions disciplinaires au chef de l’Armée et à son remplaçant, aux subordonnés directs du chef de l’Armée et au commandement de l’Instruction (Personnel de l’armée).[^75]
 
 <sup>2</sup> Le pouvoir de prononcer des sanctions qui a été délégué ne peut l’être une seconde fois.
 
-###### Art. 95[^75] Pouvoir disciplinaire
+###### Art. 95[^76] Pouvoir disciplinaire
 
 <sup>1</sup>
 
@@ -543,7 +543,7 @@ Le pouvoir de prononcer des sanctions disciplinaires appartient:
   aux autorités militaires cantonales compétentes pour les fautes de peu de gravité commises dans les cas suivants:
   - 1. défaut à l’inspection, inobservation de prescriptions de service, abus et dilapidation de matériel dans le domaine de l’équipement personnel et de l’équipement d’officier,
   - 2. défaut au tir obligatoire, violation des prescriptions concernant les tirs hors service;
-- c.[^76] au commandement de l’Instruction dans tous les autres cas.
+- c.[^77] au commandement de l’Instruction dans tous les autres cas.
 
 <sup>2</sup>
 
@@ -557,15 +557,15 @@ Lorsque le pouvoir de prononcer des sanctions disciplinaires appartient aux auto
 
 L’annexe 2 détermine le pouvoir de prononcer des sanctions disciplinaires et les compétences.
 
-###### Art. 97[^77] Délégation du pouvoir de prononcer des sanctions disciplinaires
+###### Art. 97[^78] Délégation du pouvoir de prononcer des sanctions disciplinaires
 
-<sup>1</sup> Le pouvoir de prononcer des sanctions disciplinaires à l’égard des militaires envoyés à l’étranger qui ne servent pas dans un corps de troupe, dans une formation ou dans un service de promotion de la paix appartient au commandement de l’Etat d’envoi respectivement à l’unité administrative de l’Etat d’envoi. Si le pouvoir de prononcer des sanctions disciplinaires est insuffisant, le dossier est transmis à l’autorité supérieure immédiate. Dans tous les cas, les peines d’arrêts doivent être exécutées en Suisse.
+<sup>1</sup> Le pouvoir de prononcer des sanctions disciplinaires à l’égard des militaires envoyés à l’étranger qui ne servent pas dans un corps de troupe, dans une formation ou dans un service de promotion de la paix appartient au commandement de l’État d’envoi respectivement à l’unité administrative de l’État d’envoi. Si le pouvoir de prononcer des sanctions disciplinaires est insuffisant, le dossier est transmis à l’autorité supérieure immédiate. Dans tous les cas, les peines d’arrêts doivent être exécutées en Suisse.
 
 <sup>2</sup>
 
 Le pouvoir de prononcer des sanctions disciplinaires appartient au chef de l’armée et à son remplaçant pour les cas suivants:
 
-- a. violation des dispositions de la loi fédérale du 23 juin 1950 concernant la protection des ouvrages militaires[^78], ainsi que les violations des mesures et des actes d’application de cette loi;
+- a. violation des dispositions de la loi fédérale du 23 juin 1950 concernant la protection des ouvrages militaires[^79], ainsi que les violations des mesures et des actes d’application de cette loi;
 - b. violation de secrets militaires (art. 106 CPM);
 - c. désobéissance à des mesures prises par les autorités militaires et civiles en vue de préparer ou d’exécuter la mobilisation de l’armée ou de sauvegarder le secret militaire (art. 107 CPM).
 
@@ -581,7 +581,7 @@ Le pouvoir de prononcer des sanctions disciplinaires appartient au chef de l’a
 
 Toutes les places d’armes doivent être pourvues des locaux d’arrêts nécessaires. Lorsque la troupe est stationnée dans un autre lieu, elle prend les dispositions utiles en vue d’assurer des locaux d’arrêts appropriés.
 
-###### Art. 99a[^79]
+###### Art. 99a[^80]
 
 ###### Art. 100 Procédure de recours disciplinaire au tribunal
 
@@ -591,17 +591,17 @@ Toutes les places d’armes doivent être pourvues des locaux d’arrêts néces
 
 ## Chapitre 4 Juridiction
 
-###### Art. 101[^80] Juridiction en cas d’infraction à la législation routière
+###### Art. 101[^81] Juridiction en cas d’infraction à la législation routière
 
 Les militaires de métier, les militaires contractuels, ainsi que les personnes faisant partie du corps des gardes-frontière ne sont soumis à la juridiction militaire durant le trajet entre leur domicile et leur lieu de travail ou lieu d’engagement que si l’infraction à la législation routière a été commise en relation avec une violation d’une disposition du CPM. Ceci vaut également lors de l’emploi du véhicule de service ou si l’infraction a été commise en uniforme.
 
-###### Art. 101a[^81] Autorisation de poursuite pénale
+###### Art. 101a[^82] Autorisation de poursuite pénale
 
-<sup>1</sup> L’Office de l’auditeur en chef donne l’autorisation de poursuite aux autorités pénales ordinaires visés aux art. 219, al. 2, et 222, al. 1, CPM.[^82]
+<sup>1</sup> L’Office de l’auditeur en chef donne l’autorisation de poursuite aux autorités pénales ordinaires visés aux art. 219, al. 2, et 222, al. 1, CPM.[^83]
 
 <sup>2</sup> Les pouvoirs du commandant en chef de l’armée sont réservés.
 
-<sup>3</sup> L’autorisation selon l’art. 222 CPM n’est pas requise lorsqu’un organe compétent applique la loi fédérale du 24 juin 1970 sur les amendes d’ordre infligées aux usagers de la route[^83] ou une procédure cantonale d’amendes d’ordre.
+<sup>3</sup> L’autorisation selon l’art. 222 CPM n’est pas requise lorsqu’un organe compétent applique la loi fédérale du 24 juin 1970 sur les amendes d’ordre infligées aux usagers de la route[^84] ou une procédure cantonale d’amendes d’ordre.
 
 # Titre 4 Dispositions finales
 
@@ -609,26 +609,26 @@ Les militaires de métier, les militaires contractuels, ainsi que les personnes 
 
 Sont abrogés:
 
-- 1. L’ordonnance du 27 décembre 1927[^84] concernant la surveillance, pendant le service, des hommes astreints au service personnel condamnés avec sursis;
-- 2. L’arrêté du Conseil fédéral du 18 septembre 1933[^85] portant exécution de l’art. 3, ch. 3, CPM;
-- 3. L’arrêté du Conseil fédéral du 29 septembre 1947[^86] sur la procédure pénale pour le corps fédéral des gardes-frontière;
-- 4. L’arrêté du Conseil fédéral du 15 mai 1951[^87] assurant l’exécution du CPM et de la loi sur l’organisation judiciaire et la procédure pénale pour l’armée fédérale;
-- 5. L’ordonnance du 29 mai 1951[^88] concernant la comptabilité de la justice militaire;
-- 6. L’ordonnance du 29 janvier 1954[^89] concernant la justice pénale militaire;
-- 7. L’arrêté du Conseil fédéral du 14 février 1968[^90] concernant l’exécution des arrêts répressifs pour les objecteurs de conscience;
-- 8. L’ordonnance du 15 mai 1968[^91] sur l’application des dispositions concernant les fautes de discipline;
-- 9. L’ordonnance du 24 février 1971[^92] sur l’exécution militaire de l’emprisonnement;
-- 10. L’arrêté du Conseil fédéral du 3 novembre 1971[^93] concernant les tribunaux de division et les tribunaux territoriaux;
-- 11. L’ordonnance du DDPS du 4 août 1965[^94] concernant la compétence disciplinaire à l’égard des officiers instructeurs en mission à l’étranger;
-- 12. L’ordonnance du DDPS du 20 janvier 1966[^95] déléguant la compétence disciplinaire au Chef de l’état-major général.
+- 1. L’ordonnance du 27 décembre 1927[^85] concernant la surveillance, pendant le service, des hommes astreints au service personnel condamnés avec sursis;
+- 2. L’arrêté du Conseil fédéral du 18 septembre 1933[^86] portant exécution de l’art. 3, ch. 3, CPM;
+- 3. L’arrêté du Conseil fédéral du 29 septembre 1947[^87] sur la procédure pénale pour le corps fédéral des gardes-frontière;
+- 4. L’arrêté du Conseil fédéral du 15 mai 1951[^88] assurant l’exécution du CPM et de la loi sur l’organisation judiciaire et la procédure pénale pour l’armée fédérale;
+- 5. L’ordonnance du 29 mai 1951[^89] concernant la comptabilité de la justice militaire;
+- 6. L’ordonnance du 29 janvier 1954[^90] concernant la justice pénale militaire;
+- 7. L’arrêté du Conseil fédéral du 14 février 1968[^91] concernant l’exécution des arrêts répressifs pour les objecteurs de conscience;
+- 8. L’ordonnance du 15 mai 1968[^92] sur l’application des dispositions concernant les fautes de discipline;
+- 9. L’ordonnance du 24 février 1971[^93] sur l’exécution militaire de l’emprisonnement;
+- 10. L’arrêté du Conseil fédéral du 3 novembre 1971[^94] concernant les tribunaux de division et les tribunaux territoriaux;
+- 11. L’ordonnance du DDPS du 4 août 1965[^95] concernant la compétence disciplinaire à l’égard des officiers instructeurs en mission à l’étranger;
+- 12. L’ordonnance du DDPS du 20 janvier 1966[^96] déléguant la compétence disciplinaire au Chef de l’état-major général.
 
 ###### Art. 103 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1980.
 
-# Dispositions finales de la modification du 19 septembre 1988[^96]
+# Dispositions finales de la modification du 19 septembre 1988[^97]
 
-<sup>1</sup> Les conscrits et les militaires qui purgent une peine d’emprisonnement sous régime militaire lors de l’entrée en vigueur de la présente modification, continuent de se voir appliquer l’ancien régime jusqu’au 31 décembre 1988. Passé cette date, le solde des peines sera purgé conformément aux dispositions du code pénal suisse[^97].
+<sup>1</sup> Les conscrits et les militaires qui purgent une peine d’emprisonnement sous régime militaire lors de l’entrée en vigueur de la présente modification, continuent de se voir appliquer l’ancien régime jusqu’au 31 décembre 1988. Passé cette date, le solde des peines sera purgé conformément aux dispositions du code pénal suisse[^98].
 
 <sup>2</sup> Si le juge a ordonné l’exécution militaire de la peine d’emprisonnement et que cette exécution n’a pas commencé avant l’entrée en vigueur de la présente modification, la peine est purgée conformément aux dispositions du code pénal suisse.
 
@@ -687,7 +687,7 @@ Annexe 3
 [^10]: Abrogé par l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, avec effet au 1er janv. 2018 (RO 2017 7503).
 [^11]: Abrogés par l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, avec effet au 1er janv. 2018 (RO 2017 7503).
 [^12]: Abrogés par l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, avec effet au 1er janv. 2018 (RO 2017 7503).
-[^13]: Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Abrogé par l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, avec effet au 1er janv. 2018 ( RO 2017 7503).
+[^13]: Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Abrogé par l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, avec effet au 1er janv. 2018 (RO 2017 7503).
 [^14]: Abrogés par l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, avec effet au 1er janv. 2018 (RO 2017 7503).
 [^15]: Nouvelle expression selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541). Il a été tenu compte de cette mod. dans tout le texte
 [^16]: Abrogés par l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, avec effet au 1er janv. 2018 (RO 2017 7503).
@@ -726,49 +726,50 @@ Annexe 3
 [^49]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
 [^50]: Introduite par l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^52]: Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^53]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^54]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
-[^55]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
-[^56]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^58]: Abrogés par le ch. I de l’O du 20 nov. 1996, avec effet au 1er janv. 1997 (RO 1996 3259).
-[^59]: Abrogés par le ch. I de l’O du 29 nov. 1993, avec effet au 1er janv. 1994 (RO 1993 3298).
-[^60]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 3298).
-[^62]: Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 1992, en vigueur depuis le 1er janv. 1993 (RO 1992 2394).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^65]: Abrogé par le ch. I de l’O du 29 nov. 1993, avec effet au 1er janv. 1994 (RO 1993 3298).
-[^66]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^68]: Abrogé par le ch. I de l’O du 11 nov. 1992, avec effet au 1er janv. 1993 (RO 1992 2394).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 3298).
-[^70]: Abrogés par le ch. I de l’O du 19 sept. 1988, avec effet au 19 sept. 1988 (RO 1988 1552). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^71]: Abrogés par le ch. I de l’O du 29 nov. 1993, avec effet au 1er janv. 1994 (RO 1993 3298).
-[^72]: Introduit par le ch. I de l’O du 20 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3259).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^74]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2003 4541, 2004 943).
-[^76]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2003 4541, 2004 943).
-[^78]: RS 510.518
-[^79]: Introduit par le ch. I de l’O du 20 nov. 1996 (RO 1996 3259). Abrogé par le ch. I de l’O du 29 oct. 2003, avec effet au 1er mars 2004 (RO 2003 4541, 2004 943).
-[^80]: Introduit par le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^81]: Anciennement art. 101.
-[^82]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
-[^83]: RS 741.03
-[^84]: [RS 3 496]
-[^85]: [RS 3 448]
-[^86]: [RS 3 487]
-[^87]: [RO 1951 457, 1954 308 art. 76 al. 2 let. c]
-[^88]: [RO 1951 500, 1963 605 ch. I, II, 1972 785]
-[^89]: [RO 1954 308, 1968 652 art. 17 al. 2 1056 ch. I, II]
-[^90]: [RO 1968 239]
-[^91]: [RO 1968 652 728]
-[^92]: [RO 1971 277]
-[^93]: [RO 1972 689]
-[^94]: Non publiée au RO.
+[^52]: Nouvelle teneur selon l’annexe 10 ch. II 12 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^53]: Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+[^54]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^55]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
+[^56]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+[^57]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+[^59]: Abrogés par le ch. I de l’O du 20 nov. 1996, avec effet au 1er janv. 1997 (RO 1996 3259).
+[^60]: Abrogés par le ch. I de l’O du 29 nov. 1993, avec effet au 1er janv. 1994 (RO 1993 3298).
+[^61]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 3298).
+[^63]: Introduit par le ch. I de l’O du 29 nov. 1993 (RO 1993 3298). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 1992, en vigueur depuis le 1er janv. 1993 (RO 1992 2394).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+[^66]: Abrogé par le ch. I de l’O du 29 nov. 1993, avec effet au 1er janv. 1994 (RO 1993 3298).
+[^67]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+[^69]: Abrogé par le ch. I de l’O du 11 nov. 1992, avec effet au 1er janv. 1993 (RO 1992 2394).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 1993, en vigueur depuis le 1er janv. 1994 (RO 1993 3298).
+[^71]: Abrogés par le ch. I de l’O du 19 sept. 1988, avec effet au 19 sept. 1988 (RO 1988 1552). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^72]: Abrogés par le ch. I de l’O du 29 nov. 1993, avec effet au 1er janv. 1994 (RO 1993 3298).
+[^73]: Introduit par le ch. I de l’O du 20 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3259).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+[^75]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2003 4541, 2004 943).
+[^77]: Nouvelle teneur selon l’annexe 6 de l’O du 22 nov. 2017 concernant la justice militaire, en vigueur depuis le 1er janv. 2018 (RO 2017 7503).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2003 4541, 2004 943).
+[^79]: RS 510.518
+[^80]: Introduit par le ch. I de l’O du 20 nov. 1996 (RO 1996 3259). Abrogé par le ch. I de l’O du 29 oct. 2003, avec effet au 1er mars 2004 (RO 2003 4541, 2004 943).
+[^81]: Introduit par le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+[^82]: Anciennement art. 101.
+[^83]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4541).
+[^84]: RS 741.03
+[^85]: [RS 3 496]
+[^86]: [RS 3 448]
+[^87]: [RS 3 487]
+[^88]: [RO 1951 457, 1954 308 art. 76 al. 2 let. c]
+[^89]: [RO 1951 500, 1963 605 ch. I, II, 1972 785]
+[^90]: [RO 1954 308, 1968 652 art. 17 al. 2 1056 ch. I, II]
+[^91]: [RO 1968 239]
+[^92]: [RO 1968 652 728]
+[^93]: [RO 1971 277]
+[^94]: [RO 1972 689]
 [^95]: Non publiée au RO.
-[^96]: RO 1988 1552
-[^97]: RS 311.0
+[^96]: Non publiée au RO.
+[^97]: RO 1988 1552
+[^98]: RS 311.0
