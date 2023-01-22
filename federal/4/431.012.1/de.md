@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20220101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230123/de/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung <br>über die Durchführung von statistischen <br>Erhebungen des Bundes
 
-(Statistikerhebungsverordnung)**[^1]**
+(Statistikerhebungsverordnung)[^1]
 
-vom 30. Juni 1993 (Stand am 1. Januar 2022)
+vom 30. Juni 1993 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1366,8 +1366,8 @@ Anhang
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
-| Erhebungsgegenstand: | Im Strafregister eingetragene rechtskräftige Verurteilungen von Personen über 18 Jahren, Identifikationscode, soziodemografische Merkmale, Straftaten und Sanktionen |
-| Art der Erhebung und Erhebungsmethode: | Alle im elektronisch geführten Strafregister-Informationssystem (VOSTRA) eingetragenen Verurteilungen und nachträglichen Entscheide; Verknüpfung mit Daten der Statistik der Bevölkerung und der Haushalte (STATPOP), ausschliesslich zur Bestimmung der Nationalität. |
+| Erhebungsgegenstand: | Im Strafregister-Informationssystem VOSTRA eingetragene rechtskräftige Grundurteile und nachträgliche Entscheide betreffend Personen über 18 Jahren, Identifikationscode, soziodemografische Merkmale, Straftaten und Sanktionen. |
+| Art der Erhebung und Erhebungsmethode: | Alle in VOSTRA eingetragenen Grundurteile und nachträglichen Entscheide; Verknüpfung mit Daten der Statistik der Bevölkerung und der Haushalte (STATPOP), ausschliesslich zur Ergänzung eines fehlenden Aufenthaltsstatus. |
 | Befragte: | – |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
