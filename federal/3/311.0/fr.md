@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20230101-fr-xml-22.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20230123-fr-xml-26.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Code pénal suisse
 
-du 21 décembre 1937 (État le 1<sup>er</sup> janvier 2023)
+du 21 décembre 1937 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -38,7 +38,7 @@ Une peine ou une mesure ne peuvent être prononcées qu’en raison d’un acte 
 
 ###### Art. 2
 
-<sup>1</sup> Est jugé d’après le présent code quiconque commetun crime ou un délit après l’entrée en vigueur de ce code.
+<sup>1</sup> Est jugé d’après le présent code quiconque commet un crime ou un délit après l’entrée en vigueur de ce code.
 
 <sup>2</sup> Le présent code est aussi applicable aux crimes et aux délits commis avant la date de son entrée en vigueur si l’auteur n’est mis en jugement qu’après cette date et si le présent code lui est plus favorable que la loi en vigueur au moment de l’infraction.
 
@@ -436,9 +436,9 @@ Si un ayant droit a porté plainte contre un des participants à l’infraction,
 
 <sup>2</sup> Si la peine pécuniaire est prononcée par une autorité administrative, un juge doit statuer sur la peine privative de liberté de substitution.
 
-<sup>3</sup> à <sup>5</sup>...[^27]
+<sup>3</sup> à <sup>5</sup>…[^27]
 
-##### 2. ...
+##### 2. …
 
 ###### Art. 37 à 39[^28]
 
@@ -503,6 +503,8 @@ Le juge peut prononcer une peine privative de liberté à la place d’une peine
 
 <sup>3</sup> Le juge explique au condamné la portée et les conséquences du sursis ou du sursis partiel à l’exécution de la peine.
 
+<sup>4</sup> Le délai d’épreuve commence à courir à la notification du jugement exécutoire.[^37]
+
 ##### Succès de la mise à l’épreuve
 
 ###### Art. 45
@@ -513,7 +515,7 @@ Si le condamné a subi la mise à l’épreuve avec succès, il n’exécute pas
 
 ###### Art. 46
 
-<sup>1</sup> Si, durant le délai d’épreuve, le condamné commet un crime ou un délit et qu’il y a dès lors lieu de prévoir qu’il commettra de nouvelles infractions, le juge révoque le sursis ou le sursis partiel. Si la peine révoquée et la nouvelle peine sont du même genre, il fixe une peine d’ensemble en appliquant par analogie l’art. 49.[^37]
+<sup>1</sup> Si, durant le délai d’épreuve, le condamné commet un crime ou un délit et qu’il y a dès lors lieu de prévoir qu’il commettra de nouvelles infractions, le juge révoque le sursis ou le sursis partiel. Si la peine révoquée et la nouvelle peine sont du même genre, il fixe une peine d’ensemble en appliquant par analogie l’art. 49.[^38]
 
 <sup>2</sup> S’il n’y a pas lieu de prévoir que le condamné commettra de nouvelles infractions, le juge renonce à ordonner la révocation. Il peut adresser au condamné un avertissement et prolonger le délai d’épreuve de la moitié au plus de la durée fixée dans le jugement. Il peut ordonner une assistance de probation et imposer des règles de conduite pour le délai d’épreuve ainsi prolongé. Si la prolongation intervient après l’expiration du délai d’épreuve, elle court dès le jour où elle est ordonnée.
 
@@ -580,13 +582,13 @@ Si le jugement doit être motivé, le juge indique dans les motifs les circonsta
 
 ###### Art. 51
 
-Le juge impute sur la peine la détention avant jugement subie par l’auteur dans le cadre de l’affaire qui vient d’être jugée ou d’une autre procédure. Un jour de détention correspond à un jour-amende.[^38]
+Le juge impute sur la peine la détention avant jugement subie par l’auteur dans le cadre de l’affaire qui vient d’être jugée ou d’une autre procédure. Un jour de détention correspond à un jour-amende.[^39]
 
-##### Section 4 Exemption de peine et suspension et classement de la procédure[^39]
+##### Section 4 Exemption de peine et suspension et classement de la procédure[^40]
 
 ##### 1. Motifs de l’exemption de peine
 
-##### Absence d’intérêt à punir<sup>[^40]</sup>
+##### Absence d’intérêt à punir<sup>[^41]</sup>
 
 ###### Art. 52
 
@@ -594,7 +596,7 @@ Si la culpabilité de l’auteur et les conséquences de son acte sont peu impor
 
 ##### Réparation
 
-###### Art. 53[^41]
+###### Art. 53[^42]
 
 Lorsque l’auteur a réparé le dommage ou accompli tous les efforts que l’on pouvait raisonnablement attendre de lui pour compenser le tort qu’il a causé, l’autorité compétente renonce à le poursuivre, à le renvoyer devant le juge ou à lui infliger une peine:
 
@@ -618,23 +620,23 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 ##### 3. Suspension et classement de la procédure.
 
-##### Conjoint, partenaire enregistré ou partenaire victime <sup>[^42]</sup>
+##### Conjoint, partenaire enregistré ou partenaire victime <sup>[^43]</sup>
 
-###### Art. 55a[^43]
+###### Art. 55a[^44]
 
 <sup>1</sup>
 
-En cas de lésions corporelles simples (art. 123, ch. 2, al. 3 à 5), de voies de fait réitérées (art. 126, al. 2, let. b, b<sup>bis</sup> et c), de menace (art. 180, al. 2) ou de contrainte (art. 181), le ministère public ou le tribunal peut suspendre la procédure:[^44]
+En cas de lésions corporelles simples (art. 123, ch. 2, al. 3 à 5), de voies de fait réitérées (art. 126, al. 2, let. b, b<sup>bis</sup> et c), de menace (art. 180, al. 2) ou de contrainte (art. 181), le ministère public ou le tribunal peut suspendre la procédure:[^45]
 
-- a.<sup>[^45]</sup>
+- a.<sup>[^46]</sup>
   si la victime est:
   - 1. le conjoint ou ex-conjoint de l’auteur et que l’atteinte a été commise durant le mariage ou dans l’année qui a suivi le divorce,
   - 2. le partenaire ou ex-partenaire enregistré de l’auteur et que l’atteinte a été commise durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire,
   - 3. le partenaire ou ex-partenaire hétérosexuel ou homosexuel de l’auteur et que l’atteinte a été commise durant la période de ménage commun ou dans l’année qui a suivi la séparation, et
-- b.[^46] si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal le requiert, et
-- c.[^47] si la suspension semble pouvoir stabiliser ou améliorer la situation de la victime.
+- b.[^47] si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal le requiert, et
+- c.[^48] si la suspension semble pouvoir stabiliser ou améliorer la situation de la victime.
 
-<sup>2</sup> Le ministère public ou le tribunal peut obliger le prévenu à suivre un programme de prévention de la violence pendant la suspension de la procédure. Il communique les mesures prises au service cantonal chargé des problèmes de violence domestique.[^48]
+<sup>2</sup> Le ministère public ou le tribunal peut obliger le prévenu à suivre un programme de prévention de la violence pendant la suspension de la procédure. Il communique les mesures prises au service cantonal chargé des problèmes de violence domestique.[^49]
 
 <sup>3</sup>
 
@@ -642,11 +644,11 @@ La procédure ne peut pas être suspendue:
 
 - a. si le prévenu a été condamné pour un crime ou un délit contre la vie, l’intégrité corporelle, la liberté ou l’intégrité sexuelle;
 - b. si une peine ou une mesure a été ordonnée à son encontre, et
-- c. si le prévenu a commis l’acte punissable contre une victime au sens de l’al. 1, let. a.[^49]
+- c. si le prévenu a commis l’acte punissable contre une victime au sens de l’al. 1, let. a.[^50]
 
-<sup>4</sup> La suspension est limitée à six mois. Le ministère public ou le tribunal reprend la procédure si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal le demande, ou s’il apparaît que la suspension ne stabilise pas ni n’améliore la situation de la victime.[^50]
+<sup>4</sup> La suspension est limitée à six mois. Le ministère public ou le tribunal reprend la procédure si la victime ou, lorsqu’elle n’a pas l’exercice des droits civils, son représentant légal le demande, ou s’il apparaît que la suspension ne stabilise pas ni n’améliore la situation de la victime.[^51]
 
-<sup>5</sup> Avant la fin de la suspension, le ministère public ou le tribunal procède à une évaluation. Si la situation de la victime s’est stabilisée ou améliorée, il ordonne le classement de la procédure.[^51]
+<sup>5</sup> Avant la fin de la suspension, le ministère public ou le tribunal procède à une évaluation. Si la situation de la victime s’est stabilisée ou améliorée, il ordonne le classement de la procédure.[^52]
 
 #### Chapitre 2 Mesures
 
@@ -676,7 +678,7 @@ Pour ordonner une des mesures prévues aux art. 59 à 61, 63 et 64 ou en cas de 
 
 <sup>4</sup> Si l’auteur a commis une infraction au sens de l’art. 64, al. 1, l’expertise doit être réalisée par un expert qui n’a pas traité l’auteur ni ne s’en est occupé d’une quelconque manière.
 
-<sup>4bis</sup> Si l’internement à vie au sens de l’art. 64, al. 1<sup>bis</sup>, est envisagé, le juge prend sa décision en se fondant sur les expertises réalisées par au moins deux experts indépendants l’un de l’autre et expérimentés qui n’ont pas traité l’auteur ni ne s’en sont occupés d’une quelconque manière.[^52]
+<sup>4bis</sup> Si l’internement à vie au sens de l’art. 64, al. 1<sup>bis</sup>, est envisagé, le juge prend sa décision en se fondant sur les expertises réalisées par au moins deux experts indépendants l’un de l’autre et expérimentés qui n’ont pas traité l’auteur ni ne s’en sont occupés d’une quelconque manière.[^53]
 
 <sup>5</sup> En règle générale, le juge n’ordonne une mesure que si un établissement approprié est à disposition.
 
@@ -704,7 +706,7 @@ Pour ordonner une des mesures prévues aux art. 59 à 61, 63 et 64 ou en cas de 
 
 ###### Art. 58
 
-<sup>1</sup> ... [^53]
+<sup>1</sup> … [^54]
 
 <sup>2</sup> Les lieux d’exécution des mesures thérapeutiques visés aux art. 59 à 61 doivent être séparés des lieux d’exécution des peines.
 
@@ -723,7 +725,7 @@ Lorsque l’auteur souffre d’un grave trouble mental, le juge peut ordonner un
 
 <sup>2</sup> Le traitement institutionnel s’effectue dans un établissement psychiatrique approprié ou dans un établissement d’exécution des mesures.
 
-<sup>3</sup> Le traitement s’effectue dans un établissement fermé tant qu’il y a lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles infractions. Il peut aussi être effectué dans un établissement pénitentiaire au sens de l’art. 76, al. 2, dans la mesure où le traitement thérapeutique nécessaire est assuré par du personnel qualifié.[^54]
+<sup>3</sup> Le traitement s’effectue dans un établissement fermé tant qu’il y a lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles infractions. Il peut aussi être effectué dans un établissement pénitentiaire au sens de l’art. 76, al. 2, dans la mesure où le traitement thérapeutique nécessaire est assuré par du personnel qualifié.[^55]
 
 <sup>4</sup> La privation de liberté entraînée par le traitement institutionnel ne peut en règle générale excéder cinq ans. Si les conditions d’une libération conditionnelle ne sont pas réunies après cinq ans et qu’il est à prévoir que le maintien de la mesure détournera l’auteur de nouveaux crimes ou de nouveaux délits en relation avec son trouble mental, le juge peut, à la requête de l’autorité d’exécution, ordonner la prolongation de la mesure de cinq ans au plus à chaque fois.
 
@@ -757,7 +759,7 @@ Si l’auteur avait moins de 25 ans au moment de l’infraction et qu’il souff
 
 <sup>2</sup> Les établissements pour jeunes adultes doivent être séparés des autres établissements prévus par le présent code.
 
-<sup>3</sup> Le placement doit favoriser l’aptitude de l’auteur à vivre de façon responsable et sans commettre d’infractions. Il doit notamment lui permettre d’acquérir une formation ou une formation continue[^55].
+<sup>3</sup> Le placement doit favoriser l’aptitude de l’auteur à vivre de façon responsable et sans commettre d’infractions. Il doit notamment lui permettre d’acquérir une formation ou une formation continue[^56].
 
 <sup>4</sup> La privation de liberté entraînée par l’exécution de la mesure ne peut excéder quatre ans. En cas de réintégration à la suite de la libération conditionnelle, elle ne peut excéder six ans au total. La mesure doit être levée au plus tard lorsque l’auteur atteint l’âge de 30 ans.
 
@@ -841,7 +843,7 @@ La mesure est levée:
 
 <sup>4</sup> Si, lors de la levée d’une mesure ordonnée en raison d’une infraction prévue à l’art. 64, al. 1, il est sérieusement à craindre que l’auteur ne commette d’autres infractions du même genre, le juge peut ordonner l’internement à la requête de l’autorité d’exécution.
 
-<sup>5</sup> Si, lors de la levée de la mesure, l’autorité compétente estime qu’il est indiqué d’ordonner une mesure de protection de l’adulte, elle le signale à l’autorité de protection de l’adulte.[^56]
+<sup>5</sup> Si, lors de la levée de la mesure, l’autorité compétente estime qu’il est indiqué d’ordonner une mesure de protection de l’adulte, elle le signale à l’autorité de protection de l’adulte.[^57]
 
 <sup>6</sup> Le juge peut également lever une mesure thérapeutique institutionnelle, avant ou pendant l’exécution de cette mesure, et ordonner, à la place de cette mesure, une autre mesure thérapeutique institutionnelle s’il est à prévoir que cette nouvelle mesure sera manifestement mieux à même de détourner l’auteur d’autres crimes ou délits en relation avec son état.
 
@@ -912,22 +914,22 @@ L’autorité compétente ordonne l’arrêt du traitement ambulatoire:
 
 <sup>1</sup>
 
-Le juge ordonne l’internement si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage, une prise d’otage, un incendie, une mise en danger de la vie d’autrui, ou une autre infraction passible d’une peine privative de liberté maximale de cinq ans au moins, par laquelle il a porté ou voulu porter gravement atteinte à l’intégrité physique, psychique ou sexuelle d’autrui et si:[^57]
+Le juge ordonne l’internement si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage, une prise d’otage, un incendie, une mise en danger de la vie d’autrui, ou une autre infraction passible d’une peine privative de liberté maximale de cinq ans au moins, par laquelle il a porté ou voulu porter gravement atteinte à l’intégrité physique, psychique ou sexuelle d’autrui et si:[^58]
 
 - a. en raison des caractéristiques de la personnalité de l’auteur, des circonstances dans lesquelles il a commis l’infraction et de son vécu, il est sérieusement à craindre qu’il ne commette d’autres infractions du même genre, ou
 - b. en raison d’un grave trouble mental chronique ou récurrent en relation avec l’infraction, il est sérieusement à craindre que l’auteur ne commette d’autres infractions du même genre et que la mesure prévue à l’art. 59 semble vouée à l’échec.
 
 <sup>1bis</sup>
 
-Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage, une contrainte sexuelle, une séquestration, un enlèvement, une prise d’otage ou un crime de disparition forcée, s’il s’est livré à la traite d’êtres humains, a participé à un génocide ou a commis un crime contre l’humanité ou un crime de guerre (titre 12<sup>ter</sup>) et que les conditions suivantes sont remplies:[^58]
+Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un meurtre, une lésion corporelle grave, un viol, un brigandage, une contrainte sexuelle, une séquestration, un enlèvement, une prise d’otage ou un crime de disparition forcée, s’il s’est livré à la traite d’êtres humains, a participé à un génocide ou a commis un crime contre l’humanité ou un crime de guerre (titre 12<sup>ter</sup>) et que les conditions suivantes sont remplies:[^59]
 
 - a. en commettant le crime, l’auteur a porté ou voulu porter une atteinte particulièrement grave à l’intégrité physique, psychique ou sexuelle d’autrui;
 - b. il est hautement probable que l’auteur commette à nouveau un de ces crimes;
-- c. l’auteur est qualifié de durablement non amendable, dans la mesure où la thérapie semble, à longue échéance, vouée à l’échec.[^59]
+- c. l’auteur est qualifié de durablement non amendable, dans la mesure où la thérapie semble, à longue échéance, vouée à l’échec.[^60]
 
-<sup>2</sup> L’exécution d’une peine privative de liberté précède l’internement. Les dispositions relatives à la libération conditionnelle de la peine privative de liberté (art. 86 à 88) ne sont pas applicables.[^60]
+<sup>2</sup> L’exécution d’une peine privative de liberté précède l’internement. Les dispositions relatives à la libération conditionnelle de la peine privative de liberté (art. 86 à 88) ne sont pas applicables.[^61]
 
-<sup>3</sup> Si, pendant l’exécution de la peine privative de liberté, il est à prévoir que l’auteur se conduira correctement en liberté, le juge fixe la libération conditionnelle de la peine privative de liberté au plus tôt au jour où l’auteur a exécuté deux tiers de sa peine privative de liberté ou quinze ans en cas de condamnation à vie. Le juge qui a prononcé l’internement est compétent. Au demeurant, l’art. 64*a* est applicable.[^61]
+<sup>3</sup> Si, pendant l’exécution de la peine privative de liberté, il est à prévoir que l’auteur se conduira correctement en liberté, le juge fixe la libération conditionnelle de la peine privative de liberté au plus tôt au jour où l’auteur a exécuté deux tiers de sa peine privative de liberté ou quinze ans en cas de condamnation à vie. Le juge qui a prononcé l’internement est compétent. Au demeurant, l’art. 64*a* est applicable.[^62]
 
 <sup>4</sup> L’internement est exécuté dans un établissement d’exécution des mesures ou dans un établissement prévu à l’art. 76, al. 2. La sécurité publique doit être garantie. L’auteur est soumis, si besoin est, à une prise en charge psychiatrique.
 
@@ -935,7 +937,7 @@ Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un 
 
 ###### Art. 64a
 
-<sup>1</sup> L’auteur est libéré conditionnellement de l’internement au sens de l’art. 64, al. 1, dès qu’il est à prévoir qu’il se conduira correctement en liberté.[^62] Le délai d’épreuve est de deux à cinq ans. Une assistance de probation peut être ordonnée et des règles de conduite peuvent lui être imposées pour la durée de la mise à l’épreuve.
+<sup>1</sup> L’auteur est libéré conditionnellement de l’internement au sens de l’art. 64, al. 1, dès qu’il est à prévoir qu’il se conduira correctement en liberté.[^63] Le délai d’épreuve est de deux à cinq ans. Une assistance de probation peut être ordonnée et des règles de conduite peuvent lui être imposées pour la durée de la mise à l’épreuve.
 
 <sup>2</sup> Si, à l’expiration du délai d’épreuve, la poursuite de l’assistance de probation ou des règles de conduite paraît nécessaire pour prévenir d’autres infractions prévues à l’art. 64, al. 1, le juge peut prolonger le délai d’épreuve de deux à cinq ans à chaque fois, à la requête de l’autorité d’exécution.
 
@@ -947,7 +949,7 @@ Le juge ordonne l’internement à vie si l’auteur a commis un assassinat, un 
 
 ##### Examen de la libération
 
-###### Art. 64b[^63]
+###### Art. 64b[^64]
 
 <sup>1</sup>
 
@@ -968,7 +970,7 @@ d. l’audition de l’auteur.
 
 ##### Examen de la libération de l’internement à vie et libération conditionnelle
 
-###### Art. 64c[^64]
+###### Art. 64c[^65]
 
 <sup>1</sup> En cas d’internement à vie au sens de l’art. 64, al. 1<sup>bis</sup>, l’autorité compétente examine, d’office ou sur demande, si de nouvelles connaissances scientifiques pourraient permettre de traiter l’auteur de manière qu’il ne représente plus de danger pour la collectivité. Elle prend sa décision en se fondant sur le rapport de la commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie.
 
@@ -986,9 +988,9 @@ d. l’audition de l’auteur.
 
 ###### Art. 65
 
-<sup>1</sup> Si, avant ou pendant l’exécution d’une peine privative de liberté ou d’un internement au sens de l’art. 64, al. 1, le condamné réunit les conditions d’une mesure thérapeutique institutionnelle prévues aux art. 59 à 61, le juge peut ordonner cette mesure ultérieurement.[^65] Le juge compétent est celui qui a prononcé la peine ou ordonné l’internement. L’exécution du solde de la peine est suspendue.
+<sup>1</sup> Si, avant ou pendant l’exécution d’une peine privative de liberté ou d’un internement au sens de l’art. 64, al. 1, le condamné réunit les conditions d’une mesure thérapeutique institutionnelle prévues aux art. 59 à 61, le juge peut ordonner cette mesure ultérieurement.[^66] Le juge compétent est celui qui a prononcé la peine ou ordonné l’internement. L’exécution du solde de la peine est suspendue.
 
-<sup>2</sup> Si, pendant l’exécution de la peine privative de liberté, des faits ou des moyens de preuve nouveaux permettent d’établir qu’un condamné remplit les conditions de l’internement et que ces conditions étaient déjà remplies au moment du jugement sans que le juge ait pu en avoir connaissance, le juge peut ordonner l’internement ultérieurement. La compétence et la procédure sont déterminées par les règles sur la révision.[^66]
+<sup>2</sup> Si, pendant l’exécution de la peine privative de liberté, des faits ou des moyens de preuve nouveaux permettent d’établir qu’un condamné remplit les conditions de l’internement et que ces conditions étaient déjà remplies au moment du jugement sans que le juge ait pu en avoir connaissance, le juge peut ordonner l’internement ultérieurement. La compétence et la procédure sont déterminées par les règles sur la révision.[^67]
 
 ##### Section 2 Autres mesures
 
@@ -998,7 +1000,7 @@ d. l’audition de l’auteur.
 
 <sup>1</sup> S’il y a lieu de craindre que celui qui a menacé de commettre un crime ou un délit ne le commette effectivement ou si un condamné pour crime ou délit manifeste l’intention formelle de réitérer son acte, le juge peut, à la requête de la personne menacée, exiger de lui l’engagement de ne pas commettre l’infraction et l’astreindre à fournir des sûretés suffisantes.
 
-<sup>2</sup> S’il refuse de s’engager ou si, par mauvaise volonté, il ne fournit pas les sûretés dans le délai fixé, le juge peut l’y astreindre en ordonnant sa détention. Cette détention ne peut excéder deux mois. Elle est exécutée comme une courte peine privative de liberté (art. 79[^67]).
+<sup>2</sup> S’il refuse de s’engager ou si, par mauvaise volonté, il ne fournit pas les sûretés dans le délai fixé, le juge peut l’y astreindre en ordonnant sa détention. Cette détention ne peut excéder deux mois. Elle est exécutée comme une courte peine privative de liberté (art. 79[^68]).
 
 <sup>3</sup> S’il commet l’infraction dans les deux ans à partir du jour où il a fourni les sûretés, celles-ci sont acquises à l’État. En cas contraire, elles sont rendues à l’ayant droit.
 
@@ -1006,7 +1008,7 @@ d. l’audition de l’auteur.
 
 ##### a. Expulsion obligatoire
 
-###### Art. 66a[^68]
+###### Art. 66a[^69]
 
 <sup>1</sup>
 
@@ -1017,17 +1019,17 @@ Le juge expulse de Suisse l’étranger qui est condamné pour l’une des infra
 - c. abus de confiance qualifié (art. 138, ch. 2), vol qualifié (art. 139, ch. 2 et 3), brigandage (art. 140), escroquerie par métier (art. 146, al. 2), utilisation frauduleuse d’un ordinateur par métier (art. 147, al. 2), abus de cartes-chèques ou de cartes de crédit par métier (art. 148, al. 2), extorsion et chantage qualifiés (art. 156, ch. 2 à 4), usure par métier (art. 157, ch. 2), recel par métier (art. 160, ch. 2);
 - d. vol (art. 139) en lien avec une violation de domicile (art. 186);
 - e. escroquerie (art. 146, al. 1) à une assurance sociale ou à l’aide sociale, obtention illicite de prestations d’une assurance sociale ou de l’aide sociale (art. 148*a*, al. 1);
-- f. escroquerie (art. 146, al. 1), escroquerie en matière de prestations et de contributions (art. 14, al. 1, 2 et 4, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^69]), fraude fiscale, détournement de l’impôt à la source ou autre infraction en matière de contributions de droit public passible d’une peine privative de liberté maximale d’un an ou plus;
+- f. escroquerie (art. 146, al. 1), escroquerie en matière de prestations et de contributions (art. 14, al. 1, 2 et 4, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^70]), fraude fiscale, détournement de l’impôt à la source ou autre infraction en matière de contributions de droit public passible d’une peine privative de liberté maximale d’un an ou plus;
 - g. mariage forcé, partenariat forcé (art. 181*a*), traite d’êtres humains (art. 182), séquestration et enlèvement (art. 183), séquestration et enlèvement qualifiés (art. 184), prise d’otage (art. 185);
-- h.[^70] actes d’ordre sexuel avec des enfants (art. 187, ch. 1), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), encouragement à la prostitution (art. 195), pornographie (art. 197, al. 4, 2<sup>e</sup> phrase);
+- h.[^71] actes d’ordre sexuel avec des enfants (art. 187, ch. 1), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), encouragement à la prostitution (art. 195), pornographie (art. 197, al. 4, 2<sup>e</sup> phrase);
 - i. incendie intentionnel (art. 221, al. 1 et 2), explosion intentionnelle (art. 223, ch. 1, al. 1), emploi, avec dessein délictueux, d’explosifs ou de gaz toxiques (art. 224, al. 1), emploi intentionnel sans dessein délictueux (art. 225, al. 1), fabriquer, dissimuler et transporter des explosifs ou des gaz toxiques (art. 226), danger imputable à l’énergie nucléaire, à la radioactivité et aux rayonnements ionisants (art. 226<sup>bis</sup>), actes préparatoires punissables (art. 226<sup>ter</sup>), inondation, écroulement causés intentionnellement (art. 227, ch. 1, al. 1), dommages intentionnels aux installations électriques, travaux hydrauliques et ouvrages de protection (art. 228, ch. 1, al. 1);
 - j. mise en danger intentionnelle par des organismes génétiquement modifiés ou pathogènes (art. 230<sup>bis</sup>, al. 1), propagation d’une maladie de l’homme (art. 231, ch. 1), contamination intentionnelle d’eau potable (art. 234, al. 1);
 - k. entrave qualifiée de la circulation publique (art. 237, ch. 1, al. 2), entrave intentionnelle au service des chemins de fer (art. 238, al. 1);
-- l.[^71] actes préparatoires délictueux (art. 260<sup>bis</sup>, al. 1 et 3), participation ou soutien à une organisation criminelle ou terroriste (art. 260<sup>ter</sup>), mise en danger de la sécurité publique au moyen d’armes (art. 260<sup>quater</sup>), financement du terrorisme (art. 260<sup>quinquies</sup>), recrutement, formation et voyage en vue d’un acte terroriste (art. 260<sup>sexies</sup>);
-- m. génocide (art. 264), crimes contre l’humanité (art. 264*a*), infractions graves aux conventions de Genève du 12 août 1949[^72] (art. 264*c*), autres crimes de guerre (art. 264*d* à 264*h*);
-- n. infraction intentionnelle à l’art. 116, al. 3, ou 118, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers[^73];
-- o. infraction à l’art. 19, al. 2, ou 20, al. 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)[^74];
-- p.[^75] infraction visée à l’art. 74, al. 4, de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^76].
+- l.[^72] actes préparatoires délictueux (art. 260<sup>bis</sup>, al. 1 et 3), participation ou soutien à une organisation criminelle ou terroriste (art. 260<sup>ter</sup>), mise en danger de la sécurité publique au moyen d’armes (art. 260<sup>quater</sup>), financement du terrorisme (art. 260<sup>quinquies</sup>), recrutement, formation et voyage en vue d’un acte terroriste (art. 260<sup>sexies</sup>);
+- m. génocide (art. 264), crimes contre l’humanité (art. 264*a*), infractions graves aux conventions de Genève du 12 août 1949[^73] (art. 264*c*), autres crimes de guerre (art. 264*d* à 264*h*);
+- n. infraction intentionnelle à l’art. 116, al. 3, ou 118, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers[^74];
+- o. infraction à l’art. 19, al. 2, ou 20, al. 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)[^75];
+- p.[^76] infraction visée à l’art. 74, al. 4, de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^77].
 
 <sup>2</sup> Le juge peut exceptionnellement renoncer à une expulsion lorsque celle-ci mettrait l’étranger dans une situation personnelle grave et que les intérêts publics à l’expulsion ne l’emportent pas sur l’intérêt privé de l’étranger à demeurer en Suisse. À cet égard, il tiendra compte de la situation particulière de l’étranger qui est né ou qui a grandi en Suisse.
 
@@ -1035,13 +1037,13 @@ Le juge expulse de Suisse l’étranger qui est condamné pour l’une des infra
 
 ##### b. Expulsion non obligatoire
 
-###### Art. 66a<sup>bis</sup>[^77]
+###### Art. 66a<sup>bis</sup>[^78]
 
 Le juge peut expulser un étranger du territoire suisse pour une durée de trois à quinze ans si, pour un crime ou un délit non visé à l’art. 66*a*, celui-ci a été condamné à une peine ou a fait l’objet d’une mesure au sens des art. 59 à 61 ou 64.
 
 ##### c. Dispositions communes. Récidive
 
-###### Art. 66b[^78]
+###### Art. 66b[^79]
 
 <sup>1</sup> Lorsqu’une personne contre qui une expulsion a été ordonnée commet une nouvelle infraction remplissant les conditions d’une expulsion au sens de l’art. 66*a*, une nouvelle expulsion est prononcée pour une durée de vingt ans.
 
@@ -1049,7 +1051,7 @@ Le juge peut expulser un étranger du territoire suisse pour une durée de trois
 
 ##### d. Moment de l’exécution
 
-###### Art. 66c[^79]
+###### Art. 66c[^80]
 
 <sup>1</sup> L’expulsion s’applique dès l’entrée en force du jugement.
 
@@ -1063,13 +1065,13 @@ Le juge peut expulser un étranger du territoire suisse pour une durée de trois
 
 ##### e. Report de l’exécution de l’expulsion obligatoire
 
-###### Art. 66d[^80]
+###### Art. 66d[^81]
 
 <sup>1</sup>
 
-L’exécution de l’expulsion obligatoire selon l’art. 66*a* ne peut être reportée que:[^81]
+L’exécution de l’expulsion obligatoire selon l’art. 66*a* ne peut être reportée que:[^82]
 
-- a. lorsque la vie ou la liberté de la personne concernée dont le statut de réfugié a été reconnu par la Suisse serait menacée en raison de sa race, de sa religion, de sa nationalité, de son appartenance à un certain groupe social ou de ses opinions politiques; cette disposition ne s’applique pas au réfugié qui ne peut invoquer l’interdiction de refoulement prévue à l’art. 5, al. 2, de la loi du 26 juin 1998 sur l’asile[^82];
+- a. lorsque la vie ou la liberté de la personne concernée dont le statut de réfugié a été reconnu par la Suisse serait menacée en raison de sa race, de sa religion, de sa nationalité, de son appartenance à un certain groupe social ou de ses opinions politiques; cette disposition ne s’applique pas au réfugié qui ne peut invoquer l’interdiction de refoulement prévue à l’art. 5, al. 2, de la loi du 26 juin 1998 sur l’asile[^83];
 - b. lorsque d’autres règles impératives du droit international s’opposent à l’expulsion.
 
 <sup>2</sup> Lorsqu’elle prend sa décision, l’autorité cantonale compétente présume qu’une expulsion vers un État que le Conseil fédéral a désigné comme un État sûr au sens de l’art. 6*a*, al. 2, de la loi du 26 juin 1998 sur l’asile ne contrevient pas à l’art. 25, al. 2 et 3, de la Constitution.
@@ -1078,13 +1080,13 @@ L’exécution de l’expulsion obligatoire selon l’art. 66*a* ne peut être r
 
 ##### a. Interdiction d’exercer une activité, conditions
 
-###### Art. 67[^83]
+###### Art. 67[^84]
 
-<sup>1</sup> Si l’auteur a commis un crime ou un délit dans l’exercice d’une activité professionnelle ou d’une activité non professionnelle organisée et qu’il a été condamné pour cette infraction à une peine privative de liberté de plus de six mois, le juge peut lui interdire totalement ou partiellement l’exercice de cette activité ou d’activités comparables pour une durée de six mois à cinq ans, s’il y a lieu de craindre qu’il commette un nouveau crime ou délit dans l’exercice de cette activité.[^84]
+<sup>1</sup> Si l’auteur a commis un crime ou un délit dans l’exercice d’une activité professionnelle ou d’une activité non professionnelle organisée et qu’il a été condamné pour cette infraction à une peine privative de liberté de plus de six mois, le juge peut lui interdire totalement ou partiellement l’exercice de cette activité ou d’activités comparables pour une durée de six mois à cinq ans, s’il y a lieu de craindre qu’il commette un nouveau crime ou délit dans l’exercice de cette activité.[^85]
 
 <sup>2</sup> Si l’auteur a commis un crime ou un délit contre un mineur ou une autre personne particulièrement vulnérable et qu’il y a lieu de craindre qu’il commette un nouvel acte de même genre dans l’exercice d’une activité professionnelle ou d’une activité non professionnelle organisée impliquant des contacts réguliers avec des mineurs ou d’autres personnes particulièrement vulnérables, le juge peut lui interdire l’exercice de cette activité pour une durée de un à dix ans.
 
-<sup>2bis</sup> Le juge peut prononcer à vie une interdiction au sens de l’al. 2 s’il est à prévoir qu’une durée de dix ans ne suffira pas pour que l’auteur ne représente plus de danger. À la demande des autorités d’exécution, il peut prolonger de cinq ans en cinq ans au plus une interdiction limitée dans le temps prononcée en vertu de l’al. 2 lorsque cette prolongation est nécessaire pour empêcher l’auteur de commettre un nouveau crime ou délit de même genre que celui qui a donné lieu à l’interdiction.[^85]
+<sup>2bis</sup> Le juge peut prononcer à vie une interdiction au sens de l’al. 2 s’il est à prévoir qu’une durée de dix ans ne suffira pas pour que l’auteur ne représente plus de danger. À la demande des autorités d’exécution, il peut prolonger de cinq ans en cinq ans au plus une interdiction limitée dans le temps prononcée en vertu de l’al. 2 lorsque cette prolongation est nécessaire pour empêcher l’auteur de commettre un nouveau crime ou délit de même genre que celui qui a donné lieu à l’interdiction.[^86]
 
 <sup>3</sup>
 
@@ -1096,7 +1098,7 @@ S’il a été prononcé contre l’auteur une peine ou une mesure prévue aux a
 - d.
   pornographie (art. 197):
   - 1. au sens de l’art. 197, al. 1 ou 3,
-  - 2. au sens de l’art. 197, al. 4 ou 5, si les objets ou représentations avaient comme contenu des actes d’ordre sexuel avec des mineurs.[^86]
+  - 2. au sens de l’art. 197, al. 4 ou 5, si les objets ou représentations avaient comme contenu des actes d’ordre sexuel avec des mineurs.[^87]
 
 <sup>4</sup>
 
@@ -1109,24 +1111,24 @@ S’il a été prononcé contre l’auteur une peine ou une mesure prévue aux a
 - b.
   pornographie (art. 197, al. 2, 1<sup>re</sup> phrase, 4 ou 5), si les objets ou représentations avaient comme contenu:
   - 1. des actes d’ordre sexuel avec un adulte particulièrement vulnérable, ou
-  - 2. des actes d’ordre sexuel avec un adulte qui n’est pas particulièrement vulnérable mais qui, au moment des faits, était incapable de résistance ou de discernement ou dans un état de dépendance physique ou psychique l’empêchant de se défendre.[^87]
+  - 2. des actes d’ordre sexuel avec un adulte qui n’est pas particulièrement vulnérable mais qui, au moment des faits, était incapable de résistance ou de discernement ou dans un état de dépendance physique ou psychique l’empêchant de se défendre.[^88]
 
 <sup>4bis</sup>
 
 Dans les cas de très peu de gravité, le juge peut exceptionnellement renoncer à prononcer une interdiction d’exercer une activité au sens des al. 3 ou 4 lorsqu’elle ne paraît pas nécessaire pour détourner l’auteur d’autres infractions passibles de cette même mesure. Il ne peut le faire si l’auteur:
 
 - a. a été condamné pour traite d’êtres humains (art. 182), contrainte sexuelle (art. 189), viol (art. 190), actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191) ou encouragement à la prostitution (art. 195), ou qu’il
-- b. est pédophile conformément aux critères de classification internationalement reconnus.[^88]
+- b. est pédophile conformément aux critères de classification internationalement reconnus.[^89]
 
-<sup>5</sup> Si, dans le cadre d’une même procédure, il a été prononcé contre l’auteur une peine ou une mesure pour plusieurs infractions, le juge détermine la part de la peine ou la mesure qui correspond à une infraction donnant lieu à une interdiction d’exercer une activité. Il prononce une interdiction au sens des al. 1, 2, 2<sup>bis</sup>, 3 ou 4 en fonction de cette part de peine ou de cette mesure et de l’infraction commise. Les parts de peine qui correspondent à plusieurs infractions entrant en ligne de compte pour une interdiction donnée s’additionnent. Le juge peut prononcer plusieurs interdictions d’exercer une activité.[^89]
+<sup>5</sup> Si, dans le cadre d’une même procédure, il a été prononcé contre l’auteur une peine ou une mesure pour plusieurs infractions, le juge détermine la part de la peine ou la mesure qui correspond à une infraction donnant lieu à une interdiction d’exercer une activité. Il prononce une interdiction au sens des al. 1, 2, 2<sup>bis</sup>, 3 ou 4 en fonction de cette part de peine ou de cette mesure et de l’infraction commise. Les parts de peine qui correspondent à plusieurs infractions entrant en ligne de compte pour une interdiction donnée s’additionnent. Le juge peut prononcer plusieurs interdictions d’exercer une activité.[^90]
 
-<sup>6</sup> Le juge peut ordonner une assistance de probation pour la durée de l’interdiction.[^90]
+<sup>6</sup> Le juge peut ordonner une assistance de probation pour la durée de l’interdiction.[^91]
 
-<sup>7</sup> ...[^91]
+<sup>7</sup> …[^92]
 
 ##### Contenu et étendue
 
-###### Art. 67a[^92]
+###### Art. 67a[^93]
 
 <sup>1</sup> Sont des activités professionnelles au sens de l’art. 67 les activités déployées dans l’exercice à titre principal ou accessoire d’une profession, d’une industrie ou d’un commerce. Sont des activités non professionnelles organisées les activités exercées dans le cadre d’une association ou d’une autre organisation et ne servant pas, ou pas en premier lieu, des fins lucratives.
 
@@ -1151,13 +1153,13 @@ Par activités impliquant des contacts réguliers avec des mineurs ou d’autres
   - 7. la restauration,
   - 8. les transports,
   - 9. la vente et le prêt directs d’objets destinés spécifiquement aux mineurs ou à d’autres personnes particulièrement vulnérables, ainsi que l’activité d’intermédiaire direct dans de telles ventes ou de tels prêts, pour autant qu’il s’agisse d’une activité exercée à titre principal;
-- b. les autres activités exercées principalement ou régulièrement dans des établissements qui offrent les prestations visées à la let. a, à l’exception de celles dont l’emplacement ou l’horaire garantit qu’elles ne peuvent pas impliquer de contacts avec des mineurs ou d’autres personnes particulièrement vulnérables.[^93]
+- b. les autres activités exercées principalement ou régulièrement dans des établissements qui offrent les prestations visées à la let. a, à l’exception de celles dont l’emplacement ou l’horaire garantit qu’elles ne peuvent pas impliquer de contacts avec des mineurs ou d’autres personnes particulièrement vulnérables.[^94]
 
-<sup>6</sup> Par personnes particulièrement vulnérables, on entend des personnes qui ont besoin de l’assistance d’autrui pour accomplir les actes ordinaires de la vie ou déterminer leur existence en raison de leur âge, d’une maladie ou d’une déficience corporelle, mentale ou psychique durable.[^94]
+<sup>6</sup> Par personnes particulièrement vulnérables, on entend des personnes qui ont besoin de l’assistance d’autrui pour accomplir les actes ordinaires de la vie ou déterminer leur existence en raison de leur âge, d’une maladie ou d’une déficience corporelle, mentale ou psychique durable.[^95]
 
 ##### b. Interdiction de contact et interdiction géographique
 
-###### Art. 67b[^95]
+###### Art. 67b[^96]
 
 <sup>1</sup> Si l’auteur a commis un crime ou un délit contre une ou plusieurs personnes déterminées ou contre les membres d’un groupe déterminé, le juge peut ordonner une interdiction de contact ou une interdiction géographique d’une durée de cinq ans au plus, s’il y a lieu de craindre qu’il commette un nouveau crime ou délit en cas de contact avec ces personnes.
 
@@ -1179,7 +1181,7 @@ Par l’interdiction de contact ou l’interdiction géographique, il peut inter
 
 ##### Exécution de l’interdiction
 
-###### Art. 67c[^96]
+###### Art. 67c[^97]
 
 <sup>1</sup> L’interdiction prononcée a effet à partir du jour où le jugement entre en force.
 
@@ -1195,16 +1197,16 @@ L’auteur peut demander à l’autorité compétente de lever l’interdiction 
 
 - a. pour les interdictions au sens des art. 67, al. 1, et 67*b*: après une période d’exécution d’au moins deux ans;
 - b. pour les interdictions de durée limitée au sens de l’art. 67, al. 2: après la moitié de la durée de l’interdiction, mais après une période d’exécution d’au moins trois ans;
-- c.[^97] ...
-- d.[^98] pour les interdictions à vie au sens de l’art. 67, al. 2<sup>bis</sup>: après une période d’exécution d’au moins dix ans.
+- c.[^98] …
+- d.[^99] pour les interdictions à vie au sens de l’art. 67, al. 2<sup>bis</sup>: après une période d’exécution d’au moins dix ans.
 
 <sup>6</sup> S’il n’y a plus lieu de craindre que l’auteur commette un nouveau crime ou délit dans l’exercice de l’activité concernée ou en cas de contact avec des personnes déterminées ou des membres d’un groupe déterminé et s’il a réparé le dommage qu’il a causé autant qu’on pouvait l’attendre de lui, l’autorité compétente lève l’interdiction dans les cas prévus aux al. 4 et 5.
 
-<sup>6bis</sup> Les interdictions prévues à l’art. 67, al. 3 ou 4, ne peuvent pas être levées.[^99]
+<sup>6bis</sup> Les interdictions prévues à l’art. 67, al. 3 ou 4, ne peuvent pas être levées.[^100]
 
 <sup>7</sup> Si le condamné enfreint une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique, s’il se soustrait à l’assistance de probation dont est assortie l’interdiction ou encore si l’assistance de probation ne peut pas être exécutée ou n’est plus nécessaire, l’autorité compétente présente un rapport au juge ou à l’autorité d’exécution. Le juge ou l’autorité d’exécution peut lever l’assistance de probation ou en ordonner une nouvelle.
 
-<sup>7bis</sup> L’autorité d’exécution peut ordonner une assistance de probation pour toute la durée de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique.[^100]
+<sup>7bis</sup> L’autorité d’exécution peut ordonner une assistance de probation pour toute la durée de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique.[^101]
 
 <sup>8</sup> Si le condamné se soustrait à l’assistance de probation durant le délai d’épreuve, l’art. 95, al. 4 et 5, est applicable.
 
@@ -1212,7 +1214,7 @@ L’auteur peut demander à l’autorité compétente de lever l’interdiction 
 
 ##### Modification d’une interdiction ou prononcé ultérieur d’une interdiction
 
-###### Art. 67d[^101]
+###### Art. 67d[^102]
 
 <sup>1</sup> S’il s’avère, pendant l’exécution d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique, que l’auteur réunit les conditions d’une extension de l’interdiction ou d’une interdiction supplémentaire de ce type, le juge peut, ultérieurement, étendre l’interdiction ou en ordonner une nouvelle à la demande des autorités d’exécution.
 
@@ -1220,11 +1222,11 @@ L’auteur peut demander à l’autorité compétente de lever l’interdiction 
 
 ##### 3. Interdiction de conduire
 
-###### Art. 67e[^102]
+###### Art. 67e[^103]
 
 Si l’auteur a utilisé un véhicule automobile pour commettre un crime ou un délit, le juge peut ordonner conjointement à une peine ou à une mesure prévue aux art. 59 à 64 le retrait du permis d’élève conducteur ou du permis de conduire pour une durée d’un mois à cinq ans s’il y a lieu de craindre de nouveaux abus.
 
-###### Art. 67f[^103]
+###### Art. 67f[^104]
 
 ##### 4. Publication du jugement
 
@@ -1276,7 +1278,7 @@ Si l’auteur a utilisé un véhicule automobile pour commettre un crime ou un d
 
 ##### Confiscation de <br>valeurs patrimoniales d’une <br>organisation <br>criminelle ou terroriste
 
-###### Art. 72[^104]
+###### Art. 72[^105]
 
 Le juge prononce la confiscation de toutes les valeurs patrimoniales sur lesquelles une organisation criminelle ou terroriste exerce un pouvoir de disposition. Les valeurs appartenant à une personne qui a participé ou apporté son soutien à une telle organisation (art. 260<sup>ter</sup>) sont présumées soumises, jusqu’à preuve du contraire, au pouvoir de disposition de l’organisation.
 
@@ -1313,7 +1315,7 @@ Le détenu et la personne exécutant une mesure ont droit au respect de leur dig
 
 <sup>1</sup> L’exécution de la peine privative de liberté doit améliorer le comportement social du détenu, en particulier son aptitude à vivre sans commettre d’infractions. Elle doit correspondre autant que possible à des conditions de vie ordinaires, assurer au détenu l’assistance nécessaire, combattre les effets nocifs de la privation de liberté et tenir compte de manière adéquate du besoin de protection de la collectivité, du personnel et des codétenus.
 
-<sup>2</sup> ...[^105]
+<sup>2</sup> …[^106]
 
 <sup>3</sup> Le règlement de l’établissement prévoit qu’un plan d’exécution est établi avec le détenu. Le plan porte notamment sur l’assistance offerte, sur la possibilité de travailler et d’acquérir une formation ou une formation continue, sur la réparation du dommage, sur les relations avec le monde extérieur et sur la préparation de la libération.
 
@@ -1331,7 +1333,7 @@ Lorsque le détenu est libéré conditionnellement ou définitivement et qu’il
 
 ##### Mesures particulières de sécurité
 
-###### Art. 75a[^106]
+###### Art. 75a[^107]
 
 <sup>1</sup>
 
@@ -1370,7 +1372,7 @@ En règle générale, le détenu travaille dans l’établissement et y passe se
 
 ##### Semi-détention
 
-###### Art. 77b[^107]
+###### Art. 77b[^108]
 
 <sup>1</sup>
 
@@ -1394,13 +1396,13 @@ La détention cellulaire sous la forme de l’isolement ininterrompu d’avec le
 - a. pour une période d’une semaine au plus au début de la peine et pour en préparer l’exécution;
 - b. pour protéger le détenu ou des tiers;
 - c. à titre de sanction disciplinaire;
-- d.[^108] pour empêcher, si des éléments concrets le laissent présumer, qu’un détenu influence ses codétenus par une idéologie susceptible de favoriser l’accomplissement d’activités terroristes.
+- d.[^109] pour empêcher, si des éléments concrets le laissent présumer, qu’un détenu influence ses codétenus par une idéologie susceptible de favoriser l’accomplissement d’activités terroristes.
 
-###### Art. 79[^109]
+###### Art. 79[^110]
 
 ##### Travail d’intérêt général
 
-###### Art. 79a[^110]
+###### Art. 79a[^111]
 
 <sup>1</sup>
 
@@ -1422,7 +1424,7 @@ S’il n’y a pas lieu de craindre que le condamné s’enfuie ou commette d’
 
 ##### Surveillance électronique
 
-###### Art. 79b[^111]
+###### Art. 79b[^112]
 
 <sup>1</sup>
 
@@ -1497,9 +1499,9 @@ Le détenu doit, autant que possible, pouvoir acquérir une formation et une for
 
 <sup>6</sup> Des congés d’une longueur appropriée sont accordés au détenu pour lui permettre d’entretenir des relations avec le monde extérieur, de préparer sa libération ou pour des motifs particuliers, pour autant que son comportement pendant l’exécution de la peine ne s’y oppose pas et qu’il n’y ait pas lieu de craindre qu’il ne s’enfuie ou ne commette d’autres infractions.
 
-<sup>6bis</sup> Aucun congé ou autre allégement dans l’exécution n’est accordé aux personnes internées à vie pendant l’exécution de la peine qui précède l’internement.[^112]
+<sup>6bis</sup> Aucun congé ou autre allégement dans l’exécution n’est accordé aux personnes internées à vie pendant l’exécution de la peine qui précède l’internement.[^113]
 
-<sup>7</sup> Sont réservés l’art. 36 de la Convention de Vienne du 24 avril 1963 sur les relations consulaires[^113] et les autres règles du droit international public liant la Suisse en matière de visite et de correspondance.
+<sup>7</sup> Sont réservés l’art. 36 de la Convention de Vienne du 24 avril 1963 sur les relations consulaires[^114] et les autres règles du droit international public liant la Suisse en matière de visite et de correspondance.
 
 ##### Contrôles et inspections
 
@@ -1570,19 +1572,19 @@ La personne exécutant une mesure prévue aux art. 59 à 61 ne peut être soumis
 - a. à titre de mesure thérapeutique provisoire;
 - b. pour sa protection personnelle ou pour celle de tiers;
 - c. à titre de sanction disciplinaire;
-- d.[^114] pour empêcher, si des éléments concrets le laissent présumer, que la personne concernée influence d’autres personnes par une idéologie susceptible de favoriser l’accomplissement d’activités terroristes.
+- d.[^115] pour empêcher, si des éléments concrets le laissent présumer, que la personne concernée influence d’autres personnes par une idéologie susceptible de favoriser l’accomplissement d’activités terroristes.
 
 <sup>2</sup> Au début de l’exécution de la mesure, un plan est établi avec la personne concernée ou avec son représentant légal. Ce plan porte notamment sur le traitement du trouble mental, de la dépendance ou du trouble du développement de la personnalité et sur les moyens d’éviter la mise en danger de tiers.
 
-<sup>2bis</sup> Les mesures prévues aux art. 59 à 61 et 64 peuvent être exécutées sous la forme du travail et du logement externes si l’on peut raisonnablement supposer qu’elles contribueront ainsi de manière décisive à atteindre le but poursuivi et qu’il n’y a pas lieu de craindre que la personne placée ne s’enfuie ou ne commette d’autres infractions. L’art. 77*a*, al. 2 et 3, est applicable par analogie.[^115]
+<sup>2bis</sup> Les mesures prévues aux art. 59 à 61 et 64 peuvent être exécutées sous la forme du travail et du logement externes si l’on peut raisonnablement supposer qu’elles contribueront ainsi de manière décisive à atteindre le but poursuivi et qu’il n’y a pas lieu de craindre que la personne placée ne s’enfuie ou ne commette d’autres infractions. L’art. 77*a*, al. 2 et 3, est applicable par analogie.[^116]
 
 <sup>3</sup> Si la personne concernée est apte au travail, elle doit être incitée à travailler pour autant que le traitement institutionnel ou les soins le requièrent ou le permettent. Dans ce cas, les art. 81 à 83 sont applicables par analogie.
 
 <sup>4</sup> L’art. 84 est applicable par analogie aux relations de la personne concernée avec le monde extérieur, pour autant que les exigences du traitement institutionnel n’entraînent pas de restrictions complémentaires.
 
-<sup>4bis</sup> L’art. 75*a* est applicable par analogie au placement dans un établissement ouvert et à l’octroi d’allégements dans l’exécution.[^116]
+<sup>4bis</sup> L’art. 75*a* est applicable par analogie au placement dans un établissement ouvert et à l’octroi d’allégements dans l’exécution.[^117]
 
-<sup>4ter</sup> Aucun congé ou autre allégement dans l’exécution n’est accordé durant l’internement à vie.[^117]
+<sup>4ter</sup> Aucun congé ou autre allégement dans l’exécution n’est accordé durant l’internement à vie.[^118]
 
 <sup>5</sup> L’art. 85 sur les contrôles et les inspections est applicable par analogie.
 
@@ -1600,8 +1602,8 @@ Les sanctions disciplinaires sont:
 
 - a. l’avertissement;
 - b. la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières, des activités de loisirs et des relations avec le monde extérieur;
-- c.[^118] l’amende;
-- d.[^119] les arrêts, en tant que restriction supplémentaire de la liberté.
+- c.[^119] l’amende;
+- d.[^120] les arrêts, en tant que restriction supplémentaire de la liberté.
 
 <sup>3</sup> Les cantons édictent des dispositions disciplinaires en matière d’exécution des peines et des mesures. Ces dispositions définissent les éléments constitutifs des infractions disciplinaires, la nature des sanctions et les critères de leur fixation ainsi que la procédure applicable.
 
@@ -1613,11 +1615,11 @@ L’exécution des peines et des mesures peut être interrompue pour un motif gr
 
 ##### Droit à l’information
 
-###### Art. 92a[^120]
+###### Art. 92a[^121]
 
 <sup>1</sup>
 
-Les victimes et les proches de la victime au sens de l’art. 1, al. 1 et 2, de la loi du 23 mars 2007 sur l’aide aux victimes (LAVI)[^121] ainsi que les tiers, dans la mesure où ceux-ci ont un intérêt digne de protection, peuvent demander par écrit à l’autorité d’exécution qu’elle les informe:
+Les victimes et les proches de la victime au sens de l’art. 1, al. 1 et 2, de la loi du 23 mars 2007 sur l’aide aux victimes (LAVI)[^122] ainsi que les tiers, dans la mesure où ceux-ci ont un intérêt digne de protection, peuvent demander par écrit à l’autorité d’exécution qu’elle les informe:
 
 - a. du début de l’exécution d’une peine ou d’une mesure par le condamné, de l’établissement d’exécution, de la forme de l’exécution, si celle-ci diverge de l’exécution ordinaire, de l’interruption de l’exécution, de l’allégement dans l’exécution (art. 75*a*, al. 2), de la libération conditionnelle ou définitive et de la réintégration dans l’exécution;
 - b. sans délai, de toute fuite du condamné ou de la fin de celle-ci.
@@ -1650,11 +1652,11 @@ Les règles de conduite que le juge ou l’autorité d’exécution peuvent impo
 
 ###### Art. 95
 
-<sup>1</sup> Avant de statuer sur l’assistance de probation ou les règles de conduite, le juge et l’autorité d’exécution peuvent demander un rapport à l’autorité chargée de l’assistance de probation, du contrôle des règles de conduite ou de l’exécution de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique.[^122] La personne concernée peut prendre position sur ce rapport. Les avis divergents doivent y être mentionnés.
+<sup>1</sup> Avant de statuer sur l’assistance de probation ou les règles de conduite, le juge et l’autorité d’exécution peuvent demander un rapport à l’autorité chargée de l’assistance de probation, du contrôle des règles de conduite ou de l’exécution de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique.[^123] La personne concernée peut prendre position sur ce rapport. Les avis divergents doivent y être mentionnés.
 
 <sup>2</sup> Le jugement ou la décision doit fixer et motiver les dispositions sur l’assistance de probation et les règles de conduite.
 
-<sup>3</sup> Si le condamné se soustrait à l’assistance de probation, s’il viole les règles de conduite ou si l’assistance de probation ou les règles de conduite ne peuvent pas être exécutées ou ne sont plus nécessaires, l’autorité compétente présente un rapport au juge ou à l’autorité d’exécution.[^123]
+<sup>3</sup> Si le condamné se soustrait à l’assistance de probation, s’il viole les règles de conduite ou si l’assistance de probation ou les règles de conduite ne peuvent pas être exécutées ou ne sont plus nécessaires, l’autorité compétente présente un rapport au juge ou à l’autorité d’exécution.[^124]
 
 <sup>4</sup>
 
@@ -1687,13 +1689,13 @@ L’action pénale se prescrit:
 - a. par 30 ans si la peine maximale encourue est une peine privative de liberté à vie;
 - b. par quinze ans si la peine maximale encourue est une peine privative de liberté de plus de trois ans;
 - c. par dix ans si la peine maximale encourue est une peine privative de liberté de trois ans;
-- d. par sept ans si la peine maximale encourue est une autre peine.[^124]
+- d. par sept ans si la peine maximale encourue est une autre peine.[^125]
 
-<sup>2</sup> En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des personnes dépendantes (art. 188), et en cas d’infractions au sens des art. 111, 113, 122, 124, 182, 189 à 191, 195 et 197, al. 3, dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.[^125]
+<sup>2</sup> En cas d’actes d’ordre sexuel avec des enfants (art. 187) et des personnes dépendantes (art. 188), et en cas d’infractions au sens des art. 111, 113, 122, 124, 182, 189 à 191, 195 et 197, al. 3, dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans.[^126]
 
 <sup>3</sup> La prescription ne court plus si, avant son échéance, un jugement de première instance a été rendu.
 
-<sup>4</sup> La prescription de l’action pénale en cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111 à 113, 122, 182, 189 à 191 et 195 dirigées contre un enfant de moins de 16 ans commis avant l’entrée en vigueur de la modification du 5 octobre 2001[^126] est fixée selon les al. 1 à 3 si elle n’est pas encore échue à cette date.[^127]
+<sup>4</sup> La prescription de l’action pénale en cas d’actes d’ordre sexuel avec des enfants (art. 187) et des mineurs dépendants (art. 188), et en cas d’infractions au sens des art. 111 à 113, 122, 182, 189 à 191 et 195 dirigées contre un enfant de moins de 16 ans commis avant l’entrée en vigueur de la modification du 5 octobre 2001[^127] est fixée selon les al. 1 à 3 si elle n’est pas encore échue à cette date.[^128]
 
 ##### Point de départ
 
@@ -1745,12 +1747,12 @@ Sont imprescriptibles:
 - a. le génocide (art. 264);
 - b. les crimes contre l’humanité (art. 264*a*, al. 1 et 2);
 - c. les crimes de guerre (art. 264*c*, al. 1 à 3, 264*d*, al. 1 et 2, 264*e*, al. 1 et 2, 264*f*, 264*g*, al. 1 et 2, et 264*h*);
-- d. les crimes commis en vue d’exercer une contrainte ou une extorsion et qui mettent en danger ou menacent de mettre en danger la vie et l’intégrité corporelle d’un grand nombre de personnes, notamment par l’utilisation de moyens d’extermination massifs, par le déclenchement d’une catastrophe ou par une prise d’otage;[^128]
-- e.[^129] les actes d’ordre sexuel avec des enfants (art. 187, ch. 1), la contrainte sexuelle (art. 189), le viol (art. 190), les actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), les actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues (art. 192, al. 1) et l’abus de la détresse (art. 193, al. 1), lorsqu’ils ont été commis sur des enfants de moins de 12 ans.
+- d. les crimes commis en vue d’exercer une contrainte ou une extorsion et qui mettent en danger ou menacent de mettre en danger la vie et l’intégrité corporelle d’un grand nombre de personnes, notamment par l’utilisation de moyens d’extermination massifs, par le déclenchement d’une catastrophe ou par une prise d’otage;[^129]
+- e.[^130] les actes d’ordre sexuel avec des enfants (art. 187, ch. 1), la contrainte sexuelle (art. 189), le viol (art. 190), les actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance (art. 191), les actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues (art. 192, al. 1) et l’abus de la détresse (art. 193, al. 1), lorsqu’ils ont été commis sur des enfants de moins de 12 ans.
 
 <sup>2</sup> Le juge peut atténuer la peine dans le cas où l’action pénale est prescrite en vertu des art. 97 et 98.
 
-<sup>3</sup> Les al. 1, let. a, c et d, et 2 sont applicables si l’action pénale ou la peine n’était pas prescrite le 1<sup>er</sup> janvier 1983 en vertu du droit applicable à cette date. L’al. 1, let. b, est applicable si l’action pénale ou la peine n’était pas prescrite à l’entrée en vigueur de la modification du 18 juin 2010 du présent code, en vertu du droit applicable à cette date. L’al. 1, let. e, est applicable si l’action pénale ou la peine n’était pas prescrite le 30 novembre 2008 en vertu du droit applicable à cette date[^130].[^131]
+<sup>3</sup> Les al. 1, let. a, c et d, et 2 sont applicables si l’action pénale ou la peine n’était pas prescrite le 1<sup>er</sup> janvier 1983 en vertu du droit applicable à cette date. L’al. 1, let. b, est applicable si l’action pénale ou la peine n’était pas prescrite à l’entrée en vigueur de la modification du 18 juin 2010 du présent code, en vertu du droit applicable à cette date. L’al. 1, let. e, est applicable si l’action pénale ou la peine n’était pas prescrite le 30 novembre 2008 en vertu du droit applicable à cette date[^131].[^132]
 
 ### Titre 7 Responsabilité de l’entreprise
 
@@ -1760,7 +1762,7 @@ Sont imprescriptibles:
 
 <sup>1</sup> Un crime ou un délit qui est commis au sein d’une entreprise dans l’exercice d’activités commerciales conformes à ses buts est imputé à l’entreprise s’il ne peut être imputé à aucune personne physique déterminée en raison du manque d’organisation de l’entreprise. Dans ce cas, l’entreprise est punie d’une amende de cinq millions de francs au plus.
 
-<sup>2</sup> En cas d’infraction prévue aux art. 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 322<sup>ter</sup>, 322<sup>quinquies</sup>, 322<sup>septies</sup>, al. 1, ou 322<sup>octies</sup>, l’entreprise est punie indépendamment de la punissabilité des personnes physiques s’il doit lui être reproché de ne pas avoir pris toutes les mesures d’organisation raisonnables et nécessaires pour empêcher une telle infraction.[^132]
+<sup>2</sup> En cas d’infraction prévue aux art. 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 322<sup>ter</sup>, 322<sup>quinquies</sup>, 322<sup>septies</sup>, al. 1, ou 322<sup>octies</sup>, l’entreprise est punie indépendamment de la punissabilité des personnes physiques s’il doit lui être reproché de ne pas avoir pris toutes les mesures d’organisation raisonnables et nécessaires pour empêcher une telle infraction.[^133]
 
 <sup>3</sup> Le juge fixe l’amende en particulier d’après la gravité de l’infraction, du manque d’organisation et du dommage causé, et d’après la capacité économique de l’entreprise.
 
@@ -1773,7 +1775,7 @@ Sont des entreprises au sens du présent titre:
 - c. les sociétés;
 - d. les entreprises en raison individuelle.
 
-###### Art. 102a[^133]
+###### Art. 102a[^134]
 
 ## Partie 2 Contraventions
 
@@ -1793,11 +1795,11 @@ Les dispositions de la première partie du présent code s’appliquent aux cont
 
 ###### Art. 105
 
-<sup>1</sup> Les dispositions sur le sursis et le sursis partiel (art. 42 et 43), sur l’expulsion (art. 66*a* à 66*d*) et sur la responsabilité de l’entreprise (art. 102) ne s’appliquent pas en cas de contravention.[^134]
+<sup>1</sup> Les dispositions sur le sursis et le sursis partiel (art. 42 et 43), sur l’expulsion (art. 66*a* à 66*d*) et sur la responsabilité de l’entreprise (art. 102) ne s’appliquent pas en cas de contravention.[^135]
 
 <sup>2</sup> La tentative et la complicité ne sont punissables que dans les cas expressément prévus par la loi.
 
-<sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une activité (art. 67), l’interdiction de contact et l’interdiction géographique (art. 67*b*) ainsi que la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.[^135]**<br>**
+<sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une activité (art. 67), l’interdiction de contact et l’interdiction géographique (art. 67*b*) ainsi que la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.[^136]**<br>**
 
 ### Amende
 
@@ -1813,9 +1815,9 @@ Les dispositions de la première partie du présent code s’appliquent aux cont
 
 <sup>5</sup> Les art. 35 et 36, al. 2 à 5, sont applicables par analogie à l’exécution et à la conversion de l’amende.
 
-###### Art. 107[^136]
+###### Art. 107[^137]
 
-###### Art. 108[^137]
+###### Art. 108[^138]
 
 ### Prescription
 
@@ -1827,13 +1829,13 @@ L’action pénale et la peine se prescrivent par trois ans.
 
 ###### Art. 110
 
-<sup>1</sup> Les *proches* d’une personne sont son conjoint, son partenaire enregistré, ses parents en ligne directe, ses frères et sœurs germains, consanguins ou utérins ainsi que ses parents, frères et sœurs et enfants adoptifs.<sup>[^138]</sup>
+<sup>1</sup> Les *proches* d’une personne sont son conjoint, son partenaire enregistré, ses parents en ligne directe, ses frères et sœurs germains, consanguins ou utérins ainsi que ses parents, frères et sœurs et enfants adoptifs.<sup>[^139]</sup>
 
 <sup>2</sup> Les *familiers* d’une personne sont ceux qui font ménage commun avec elle.
 
 <sup>3</sup> Par *fonctionnaires*, on entend les fonctionnaires et les employés d’une administration publique et de la justice ainsi que les personnes qui occupent une fonction publique à titre provisoire, ou qui sont employés à titre provisoire par une administration publique ou la justice ou encore qui exercent une fonction publique temporaire.
 
-<sup>3bis</sup> Lorsqu’une disposition fait référence à la notion de chose, elle s’applique également aux animaux.[^139]
+<sup>3bis</sup> Lorsqu’une disposition fait référence à la notion de chose, elle s’applique également aux animaux.[^140]
 
 <sup>4</sup> Sont des *titres* tous les écrits destinés et propres à prouver un fait ayant une portée juridique et tous les signes destinés à prouver un tel fait. L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit s’il a la même destination.
 
@@ -1853,35 +1855,35 @@ L’action pénale et la peine se prescrivent par trois ans.
 
 ###### Art. 111
 
-Celui qui aura intentionnellement tué une personne sera puni d’une peine privative de liberté[^140] de cinq ans au moins, en tant que les conditions prévues aux articles suivants ne seront pas réalisées.
+Celui qui aura intentionnellement tué une personne sera puni d’une peine privative de liberté[^141] de cinq ans au moins, en tant que les conditions prévues aux articles suivants ne seront pas réalisées.
 
 #### Assassinat
 
-###### Art. 112[^141]
+###### Art. 112[^142]
 
-Si le délinquant a tué avec une absence particulière de scrupules, notamment si son mobile, son but ou sa façon d’agir est particulièrement odieux, il sera puni d’une peine privative de liberté à vie ou d’une peine privative de liberté de dix ans au moins.[^142]
+Si le délinquant a tué avec une absence particulière de scrupules, notamment si son mobile, son but ou sa façon d’agir est particulièrement odieux, il sera puni d’une peine privative de liberté à vie ou d’une peine privative de liberté de dix ans au moins.[^143]
 
 #### Meurtre passionnel
 
-###### Art. 113[^143]
+###### Art. 113[^144]
 
-Si le délinquant a tué alors qu’il était en proie à une émotion violente que les circonstances rendaient excusable, ou qu’il était au moment de l’acte dans un état de profond désarroi, il sera puni d’une peine privative de liberté d’un à dix ans.[^144]
+Si le délinquant a tué alors qu’il était en proie à une émotion violente que les circonstances rendaient excusable, ou qu’il était au moment de l’acte dans un état de profond désarroi, il sera puni d’une peine privative de liberté d’un à dix ans.[^145]
 
 #### Meurtre sur la demande de la victime
 
-###### Art. 114[^145]
+###### Art. 114[^146]
 
-Celui qui, cédant à un mobile honorable, notamment à la pitié, aura donné la mort à une personne sur la demande sérieuse et instante de celle-ci sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^146].
+Celui qui, cédant à un mobile honorable, notamment à la pitié, aura donné la mort à une personne sur la demande sérieuse et instante de celle-ci sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^147].
 
 #### Incitation et assistance au suicide
 
 ###### Art. 115
 
-Celui qui, poussé par un mobile égoïste, aura incité une personne au suicide, ou lui aura prêté assistance en vue du suicide, sera, si le suicide a été consommé ou tenté, puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire[^147].
+Celui qui, poussé par un mobile égoïste, aura incité une personne au suicide, ou lui aura prêté assistance en vue du suicide, sera, si le suicide a été consommé ou tenté, puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire[^148].
 
 #### Infanticide
 
-###### Art. 116[^148]
+###### Art. 116[^149]
 
 La mère qui aura tué son enfant pendant l’accouchement ou alors qu’elle se trouvait encore sous l’influence de l’état puerpéral sera punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -1895,19 +1897,19 @@ Celui qui, par négligence, aura causé la mort d’une personne sera puni d’u
 
 #### Interruption de grossesse punissable
 
-###### Art. 118[^149]
+###### Art. 118[^150]
 
 <sup>1</sup> Celui qui interrompt la grossesse d’une femme avec son consentement, ou encore l’instigue ou l’aide à interrompre sa grossesse sans que les conditions fixées à l’art. 119 soient remplies sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Celui qui interrompt la grossesse d’une femme sans son consentement sera puni d’une peine privative de liberté de un à dix ans[^150].
+<sup>2</sup> Celui qui interrompt la grossesse d’une femme sans son consentement sera puni d’une peine privative de liberté de un à dix ans[^151].
 
 <sup>3</sup> La femme qui interrompt sa grossesse, la fait interrompre ou participe à l’interruption d’une quelconque façon après la douzième semaine suivant le début des dernières règles, sans que les conditions fixées à l’art. 119, al. 1, soient remplies, sera punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>4</sup> Les actions pénales visées aux al. 1 et 3 se prescrivent par trois ans.[^151]
+<sup>4</sup> Les actions pénales visées aux al. 1 et 3 se prescrivent par trois ans.[^152]
 
 #### Interruption de grossesse non punissable
 
-###### Art. 119[^152]
+###### Art. 119[^153]
 
 <sup>1</sup> L’interruption de grossesse n’est pas punissable si un avis médical démontre qu’elle est nécessaire pour écarter le danger d’une atteinte grave à l’intégrité physique ou d’un état de détresse profonde de la femme enceinte. Le danger devra être d’autant plus grave que la grossesse est avancée.
 
@@ -1921,11 +1923,11 @@ Celui qui, par négligence, aura causé la mort d’une personne sera puni d’u
 
 #### Contraventions commises par le médecin
 
-###### Art. 120[^153]
+###### Art. 120[^154]
 
 <sup>1</sup>
 
-Sera puni d’une amende[^154] le médecin qui interrompt une grossesse en application de l’art. 119, al. 2, et omet avant l’intervention:
+Sera puni d’une amende[^155] le médecin qui interrompt une grossesse en application de l’art. 119, al. 2, et omet avant l’intervention:
 
 - a. d’exiger de la femme enceinte une requête écrite;
 - b.
@@ -1937,13 +1939,13 @@ Sera puni d’une amende[^154] le médecin qui interrompt une grossesse en appli
 
 <sup>2</sup> Sera puni de la même peine le médecin qui omet d’aviser l’autorité de santé publique compétente, conformément à l’art. 119, al. 5, de l’interruption de grossesse pratiquée.
 
-###### Art. 121[^155]
+###### Art. 121[^156]
 
 ### 3. Lésions corporelles
 
 #### Lésions corporelles graves
 
-###### Art. 122[^156]
+###### Art. 122[^157]
 
 Celui qui, intentionnellement, aura blessé une personne de façon à mettre sa vie en danger,
 
@@ -1951,15 +1953,15 @@ celui qui, intentionnellement, aura mutilé le corps d’une personne, un de ses
 
 celui qui, intentionnellement, aura fait subir à une personne toute autre atteinte grave à l’intégrité corporelle ou à la santé physique ou mentale,
 
-sera puni d’une peine privative de liberté de six mois à dix ans.[^157]
+sera puni d’une peine privative de liberté de six mois à dix ans.[^158]
 
 #### Lésions corporelles simples
 
-###### Art. 123[^158]
+###### Art. 123[^159]
 
 <sup>1.</sup> Celui qui, intentionnellement, aura fait subir à une personne une autre atteinte à l’intégrité corporelle ou à la santé sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Dans les cas de peu de gravité, le juge pourra atténuer la peine (art. 48*a*).[^159]
+Dans les cas de peu de gravité, le juge pourra atténuer la peine (art. 48*a*).[^160]
 
 <sup>2.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire et la poursuite aura lieu d’office,
 
@@ -1967,15 +1969,15 @@ si le délinquant a fait usage du poison, d’une arme ou d’un objet dangereux
 
 s’il s’en est pris à une personne hors d’état de se défendre ou à une personne, notamment à un enfant, dont il avait la garde ou sur laquelle il avait le devoir de veiller.
 
-si l’auteur est le conjoint de la victime et que l’atteinte a été commise durant le mariage ou dans l’année qui a suivi le divorce,[^160]
+si l’auteur est le conjoint de la victime et que l’atteinte a été commise durant le mariage ou dans l’année qui a suivi le divorce,[^161]
 
-si l’auteur est le partenaire enregistré de la victime et que l’atteinte a été commise durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire,<sup>[^161]</sup>
+si l’auteur est le partenaire enregistré de la victime et que l’atteinte a été commise durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire,<sup>[^162]</sup>
 
-si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour autant qu’ils fassent ménage commun pour une durée indéterminée et que l’atteinte ait été commise durant cette période ou dans l’année qui a suivi la séparation.[^162]
+si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour autant qu’ils fassent ménage commun pour une durée indéterminée et que l’atteinte ait été commise durant cette période ou dans l’année qui a suivi la séparation.[^163]
 
 #### Mutilation d’organes génitaux féminins
 
-###### Art. 124[^163]
+###### Art. 124[^164]
 
 <sup>1</sup> Celui qui aura mutilé des organes génitaux féminins, aura compromis gravement et durablement leur fonction naturelle ou leur aura porté toute autre atteinte sera puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire de 180 jours-amende au moins.
 
@@ -1985,7 +1987,7 @@ si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour 
 
 ###### Art. 125
 
-<sup>1</sup> Celui qui, par négligence, aura fait subir à une personne une atteinte à l’intégrité corporelle ou à la santé sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^164].
+<sup>1</sup> Celui qui, par négligence, aura fait subir à une personne une atteinte à l’intégrité corporelle ou à la santé sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^165].
 
 <sup>2</sup> Si la lésion est grave le délinquant sera poursuivi d’office.
 
@@ -2001,20 +2003,20 @@ La poursuite aura lieu d’office si l’auteur a agi à réitérées reprises:
 
 - a. contre une personne, notamment un enfant, dont il avait la garde ou sur laquelle il avait le devoir de veiller;
 - b. contre son conjoint durant le mariage ou dans l’année qui a suivi le divorce;
-- [tab] b<sup>bis</sup>.[^165] contre son partenaire durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire;
-- c. contre son partenaire hétérosexuel ou homosexuel pour autant qu’ils fassent ménage commun pour une durée indéterminée et que les atteintes aient été commises durant cette période ou dans l’année qui a suivi la séparation.[^166]
+- [tab] b<sup>bis</sup>.[^166] contre son partenaire durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire;
+- c. contre son partenaire hétérosexuel ou homosexuel pour autant qu’ils fassent ménage commun pour une durée indéterminée et que les atteintes aient été commises durant cette période ou dans l’année qui a suivi la séparation.[^167]
 
 ### 4. Mise en danger de la vie ou de la santé d’autrui
 
 #### Exposition
 
-###### Art. 127[^167]
+###### Art. 127[^168]
 
 Celui qui, ayant la garde d’une personne hors d’état de se protéger elle-même ou le devoir de veiller sur elle, l’aura exposée à un danger de mort ou à un danger grave et imminent pour la santé, ou l’aura abandonnée en un tel danger, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.**<br>**
 
 #### Omission de prêter secours
 
-###### Art. 128[^168]
+###### Art. 128[^169]
 
 Celui qui n’aura pas prêté secours à une personne qu’il a blessée ou à une personne en danger de mort imminent, alors que l’on pouvait raisonnablement l’exiger de lui, étant donné les circonstances,
 
@@ -2024,21 +2026,21 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 #### Fausse alerte
 
-###### Art. 128<sup>bis</sup>[^169]
+###### Art. 128<sup>bis</sup>[^170]
 
 Celui qui, sciemment et sans raison, aura alerté les services de sécurité publics ou d’intérêt général, les postes de sauvetage ou de secours, notamment la police, les pompiers ou les services sanitaires, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 #### Mise en danger de la vie d’autrui
 
-###### Art. 129[^170]
+###### Art. 129[^171]
 
 Celui qui, sans scrupules, aura mis autrui en danger de mort imminent sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-###### Art. 130à132[^171]
+###### Art. 130à132[^172]
 
 #### Rixe
 
-###### Art. 133[^172]
+###### Art. 133[^173]
 
 <sup>1</sup> Celui qui aura pris part à une rixe ayant entraîné la mort d’une personne ou une lésion corporelle sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2046,29 +2048,29 @@ Celui qui, sans scrupules, aura mis autrui en danger de mort imminent sera puni 
 
 #### Agression
 
-###### Art. 134[^173]
+###### Art. 134[^174]
 
-Celui qui aura participé à une agression dirigée contre une ou plusieurs personnes au cours de laquelle l’une d’entre elles ou un tiers aura trouvé la mort ou subi une lésion corporelle sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire[^174].
+Celui qui aura participé à une agression dirigée contre une ou plusieurs personnes au cours de laquelle l’une d’entre elles ou un tiers aura trouvé la mort ou subi une lésion corporelle sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire[^175].
 
 #### Représentation de la violence
 
-###### Art. 135[^175]
+###### Art. 135[^176]
 
 <sup>1</sup> Celui qui aura fabriqué, importé ou pris en dépôt, mis en circulation, promu, exposé, offert, montré, rendu accessibles ou mis à disposition des enregistrements sonores ou visuels, des images, d’autres objets ou des représentations qui illustrent avec insistance des actes de cruauté envers des êtres humains ou des animaux portant gravement atteinte à la dignité humaine, sans présenter aucune valeur d’ordre culturel ou scientifique digne de protection, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>1bis</sup> Celui qui aura acquis, obtenu par voie électronique ou d’une autre manière ou possédé des objets ou des représentations visés à l’al. 1, dans la mesure où ils illustrent des actes de violence contre des êtres humains ou des animaux, sera puni d’une peine privative de liberté d’un an au plus ou de l’amende.[^176] [^177]
+<sup>1bis</sup> Celui qui aura acquis, obtenu par voie électronique ou d’une autre manière ou possédé des objets ou des représentations visés à l’al. 1, dans la mesure où ils illustrent des actes de violence contre des êtres humains ou des animaux, sera puni d’une peine privative de liberté d’un an au plus ou de l’amende.[^177] [^178]
 
 <sup>2</sup> Les objets seront confisqués.
 
-<sup>3</sup> Si l’auteur a agi dans un dessein de lucre, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^178]
+<sup>3</sup> Si l’auteur a agi dans un dessein de lucre, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^179]
 
 #### Remise à des enfants de substances pouvant mettre en danger leur santé
 
-###### Art. 136[^179]
+###### Art. 136[^180]
 
 Quiconque aura remis à un enfant de moins de seize ans ou aura mis à sa disposition des boissons alcooliques ou d’autres substances dans des quantités pouvant mettre en danger sa santé sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-## Titre 2[^180] Infractions contre le patrimoine
+## Titre 2[^181] Infractions contre le patrimoine
 
 ### 1. Infractions contre le patrimoine
 
@@ -2098,7 +2100,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 L’abus de confiance commis au préjudice des proches ou des familiers ne sera poursuivi que sur plainte.
 
-<sup>2.</sup> Si l’auteur a agi en qualité de membre d’une autorité, de fonctionnaire, de tuteur, de curateur, de gérant de fortunes ou dans l’exercice d’une profession, d’une industrie ou d’un commerce auquel les pouvoirs publics l’ont autorisé, la peine sera une peine privative de liberté de dix ans au plus ou une peine pécuniaire[^181].
+<sup>2.</sup> Si l’auteur a agi en qualité de membre d’une autorité, de fonctionnaire, de tuteur, de curateur, de gérant de fortunes ou dans l’exercice d’une profession, d’une industrie ou d’un commerce auquel les pouvoirs publics l’ont autorisé, la peine sera une peine privative de liberté de dix ans au plus ou une peine pécuniaire[^182].
 
 #### Vol
 
@@ -2106,9 +2108,9 @@ L’abus de confiance commis au préjudice des proches ou des familiers ne sera 
 
 <sup>1.</sup> Celui qui, pour se procurer ou procurer à un tiers un enrichissement illégitime, aura soustrait une chose mobilière appartenant à autrui dans le but de se l’approprier sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-<sup>2.</sup> Le vol sera puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire de 90 jours-amende au moins[^182] si son auteur fait métier du vol.
+<sup>2.</sup> Le vol sera puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire de 90 jours-amende au moins[^183] si son auteur fait métier du vol.
 
-<sup>3.</sup> Le vol sera puni d’une peine privative de liberté de six mois à dix ans,[^183]
+<sup>3.</sup> Le vol sera puni d’une peine privative de liberté de six mois à dix ans,[^184]
 
 si son auteur l’a commis en qualité d’affilié à une bande formée pour commettre des brigandages ou des vols,
 
@@ -2122,11 +2124,11 @@ si de toute autre manière la façon d’agir dénote qu’il est particulièrem
 
 ###### Art. 140
 
-<sup>1.</sup> Celui qui aura commis un vol en usant de violence à l’égard d’une personne, en la menaçant d’un danger imminent pour la vie ou l’intégrité corporelle ou en la mettant hors d’état de résister sera puni d’une peine privative de liberté de six mois à dix ans.[^184]
+<sup>1.</sup> Celui qui aura commis un vol en usant de violence à l’égard d’une personne, en la menaçant d’un danger imminent pour la vie ou l’intégrité corporelle ou en la mettant hors d’état de résister sera puni d’une peine privative de liberté de six mois à dix ans.[^185]
 
 Celui qui, pris en flagrant délit de vol, aura commis un des actes de contrainte mentionnés à l’al. 1 dans le but de garder la chose volée encourra la même peine.
 
-<sup>2.</sup> Le brigandage sera puni d’une peine privative de liberté d’un an au moins[^185], si son auteur s’est muni d’une arme à feu ou d’une autre arme dangereuse.
+<sup>2.</sup> Le brigandage sera puni d’une peine privative de liberté d’un an au moins[^186], si son auteur s’est muni d’une arme à feu ou d’une autre arme dangereuse.
 
 <sup>3.</sup> Le brigandage sera puni d’une peine privative de liberté de deux ans au moins,
 
@@ -2166,7 +2168,7 @@ Celui qui, sans droit, aura utilisé à son profit ou au profit d’un tiers des
 
 #### Accès indu à un système informatique
 
-###### Art. 143<sup>bis</sup>[^186]
+###### Art. 143<sup>bis</sup>[^187]
 
 <sup>1</sup> Quiconque s’introduit sans droit, au moyen d’un dispositif de transmission de données, dans un système informatique appartenant à autrui et spécialement protégé contre tout accès de sa part est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2230,7 +2232,7 @@ Le débiteur qui, dans le dessein de nuire à son créancier, aura soustrait à 
 
 #### Obtention illicite de prestations d’une assurance sociale ou de l’aide sociale
 
-###### Art. 148a[^187]
+###### Art. 148a[^188]
 
 <sup>1</sup> Quiconque, par des déclarations fausses ou incomplètes, en passant des faits sous silence ou de toute autre façon, induit une personne en erreur ou la conforte dans son erreur, et obtient de la sorte pour lui-même ou pour un tiers des prestations indues d’une assurance sociale ou de l’aide sociale, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
@@ -2258,9 +2260,9 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 #### Fabrication et mise sur le marché d’équipements servant à décoder frauduleusement des services cryptés
 
-###### Art. 150<sup>bis</sup>[^188]
+###### Art. 150<sup>bis</sup>[^189]
 
-<sup>1</sup> Celui qui aura fabriqué, importé, exporté, transporté, mis sur le marché ou installé des appareils dont les composants ou les programmes de traitement des données servent à décoder frauduleusement des programmes de télévision ou des services de télécommunication cryptés ou sont utilisés à cet effet sera, sur plainte, puni de l’amende.[^189]
+<sup>1</sup> Celui qui aura fabriqué, importé, exporté, transporté, mis sur le marché ou installé des appareils dont les composants ou les programmes de traitement des données servent à décoder frauduleusement des programmes de télévision ou des services de télécommunication cryptés ou sont utilisés à cet effet sera, sur plainte, puni de l’amende.[^190]
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
@@ -2288,9 +2290,9 @@ Celui qui aura déterminé une autorité chargée du registre du commerce à pro
 
 ### Punissabilité des membres du conseil d’administration et de la direction de sociétés dont les actions sont cotées en bourse
 
-###### Art. 154[^190]
+###### Art. 154[^191]
 
-<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus et d’une peine pécuniaire quiconque, en tant que membre du conseil d’administration ou de la direction d’une société dont les actions sont cotées en bourse, octroie ou reçoit une indemnité dont le versement est interdit en vertu de l’art. 735*c*, ch. 1, 5 et 6, le cas échéant en relation avec l’art. 735*d*, ch. 1, du code des obligations (CO)[^191].
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus et d’une peine pécuniaire quiconque, en tant que membre du conseil d’administration ou de la direction d’une société dont les actions sont cotées en bourse, octroie ou reçoit une indemnité dont le versement est interdit en vertu de l’art. 735*c*, ch. 1, 5 et 6, le cas échéant en relation avec l’art. 735*d*, ch. 1, du code des obligations (CO)[^192].
 
 <sup>2</sup>
 
@@ -2317,7 +2319,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère.
 
-<sup>2.</sup> Si l’auteur fait métier de tels actes, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire, pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère.[^192]
+<sup>2.</sup> Si l’auteur fait métier de tels actes, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire, pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère.[^193]
 
 #### Extorsion et chantage
 
@@ -2331,7 +2333,7 @@ la peine sera une peine privative de liberté de un à dix ans.
 
 <sup>3.</sup> Si l’auteur a exercé des violences sur une personne ou s’il l’a menacée d’un danger imminent pour la vie ou l’intégrité corporelle, la peine sera celle prévue à l’art. 140.
 
-<sup>4.</sup> Si l’auteur a menacé de mettre en danger la vie ou l’intégrité corporelle d’un grand nombre de personnes ou de causer de graves dommages à des choses d’un intérêt public important, la peine sera une peine privative de liberté d’un an au moins[^193].
+<sup>4.</sup> Si l’auteur a menacé de mettre en danger la vie ou l’intégrité corporelle d’un grand nombre de personnes ou de causer de graves dommages à des choses d’un intérêt public important, la peine sera une peine privative de liberté d’un an au moins[^194].
 
 #### Usure
 
@@ -2377,9 +2379,9 @@ Si l’infraction préalable est poursuivie sur plainte, le recel ne sera poursu
 
 <sup>2.</sup> Si l’auteur fait métier du recel, la peine sera une peine privative de liberté de dix ans au plus ou une peine pécuniaire de 90 jours-amende au moins.
 
-###### Art. 161[^194]
+###### Art. 161[^195]
 
-###### Art. 161<sup>bis</sup>[^195]
+###### Art. 161<sup>bis</sup>[^196]
 
 ### 2. Violation du secret de fabrication ou du secret commercial
 
@@ -2445,7 +2447,7 @@ Le créancier qui aura entraîné le débiteur à contracter des dettes à la l�
 
 ###### Art. 166
 
-Le débiteur qui aura contrevenu à l’obligation légale de tenir régulièrement ou de conserver ses livres de comptabilité, ou de dresser un bilan, de façon qu’il est devenu impossible d’établir sa situation ou de l’établir complètement, sera, s’il a été déclaré en faillite ou si un acte de défaut de biens a été dressé contre lui à la suite d’une saisie pratiquée en vertu de l’art. 43 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^196], puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+Le débiteur qui aura contrevenu à l’obligation légale de tenir régulièrement ou de conserver ses livres de comptabilité, ou de dresser un bilan, de façon qu’il est devenu impossible d’établir sa situation ou de l’établir complètement, sera, s’il a été déclaré en faillite ou si un acte de défaut de biens a été dressé contre lui à la suite d’une saisie pratiquée en vertu de l’art. 43 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^197], puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 #### Avantages accordés à certains créanciers
 
@@ -2503,17 +2505,17 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ###### Art. 171<sup>bis</sup>
 
-<sup>1</sup> Lorsque la faillite est révoquée (art. 195 LP[^197]), l’autorité compétente pourra renoncer à une poursuite pénale, à un renvoi devant le tribunal ou au prononcé d’une peine.
+<sup>1</sup> Lorsque la faillite est révoquée (art. 195 LP[^198]), l’autorité compétente pourra renoncer à une poursuite pénale, à un renvoi devant le tribunal ou au prononcé d’une peine.
 
 <sup>2</sup> Lorsqu’un concordat judiciaire a été conclu, l’al. 1 n’est applicable que si le débiteur ou le tiers au sens des art. 163, ch. 2 et 164, ch. 2, a déployé des efforts particuliers d’ordre économique et a ainsi facilité son aboutissement.
 
 ### 4. Dispositions générales.
 
-#### ...
+#### …
 
-###### Art. 172[^198]
+###### Art. 172[^199]
 
-###### Art. 172<sup>bis</sup>[^199]
+###### Art. 172<sup>bis</sup>[^200]
 
 #### Infractions d’importance mineure
 
@@ -2523,19 +2525,19 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 <sup>2</sup> Cette disposition n’est pas applicable au vol qualifié (art. 139, ch. 2 et 3), au brigandage ainsi qu’à l’extorsion et au chantage.
 
-## Titre 3 Infractions contre l’honneur et contre le domaine secret ou le domaine privé[^200]
+## Titre 3 Infractions contre l’honneur et contre le domaine secret ou le domaine privé[^201]
 
 ### 1. Délits contre l’honneur
 
 #### Diffamation
 
-###### Art. 173[^201]
+###### Art. 173[^202]
 
 <sup>1.</sup> Celui qui, en s’adressant à un tiers, aura accusé une personne ou jeté sur elle le soupçon de tenir une conduite contraire à l’honneur, ou de tout autre fait propre à porter atteinte à sa considération,
 
 celui qui aura propagé une telle accusation ou un tel soupçon,
 
-sera, sur plainte, puni d’une peine pécuniaire.[^202]
+sera, sur plainte, puni d’une peine pécuniaire.[^203]
 
 <sup>2.</sup> L’inculpé n’encourra aucune peine s’il prouve que les allégations qu’il a articulées ou propagées sont conformes à la vérité ou qu’il avait des raisons sérieuses de les tenir de bonne foi pour vraies.
 
@@ -2553,9 +2555,9 @@ sera, sur plainte, puni d’une peine pécuniaire.[^202]
 
 celui qui aura propagé de telles accusations ou de tels soupçons, alors qu’il en connaissait l’inanité,
 
-sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^203]
+sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^204]
 
-<sup>2.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 30 jours-amende au moins[^204] si le calomniateur a, de propos délibéré, cherché à ruiner la réputation de sa victime.
+<sup>2.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 30 jours-amende au moins[^205] si le calomniateur a, de propos délibéré, cherché à ruiner la réputation de sa victime.
 
 <sup>3.</sup> Si, devant le juge, le délinquant reconnaît la fausseté de ses allégations et les rétracte, le juge pourra atténuer la peine. Le juge donnera acte de cette rétractation à l’offensé.
 
@@ -2577,7 +2579,7 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 ###### Art. 177
 
-<sup>1</sup> Celui qui, de toute autre manière, aura, par la parole, l’écriture, l’image, le geste ou par des voies de fait, attaqué autrui dans son honneur sera, sur plainte, puni d’une peine pécuniaire de 90 jours-amende au plus.[^205]
+<sup>1</sup> Celui qui, de toute autre manière, aura, par la parole, l’écriture, l’image, le geste ou par des voies de fait, attaqué autrui dans son honneur sera, sur plainte, puni d’une peine pécuniaire de 90 jours-amende au plus.[^206]
 
 <sup>2</sup> Le juge pourra exempter le délinquant de toute peine si l’injurié a directement provoqué l’injure par une conduite répréhensible.
 
@@ -2587,11 +2589,11 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 ###### Art. 178
 
-<sup>1</sup> Pour les délits contre l’honneur, l’action pénale se prescrit par quatre ans.[^206]
+<sup>1</sup> Pour les délits contre l’honneur, l’action pénale se prescrit par quatre ans.[^207]
 
-<sup>2</sup> L’art. 31 est applicable en ce qui concerne la plainte.[^207]
+<sup>2</sup> L’art. 31 est applicable en ce qui concerne la plainte.[^208]
 
-### 2. Infractions contre le domaine secret ou le domaine privé<sup>[^208]</sup>
+### 2. Infractions contre le domaine secret ou le domaine privé<sup>[^209]</sup>
 
 #### Violation de secrets privés
 
@@ -2605,7 +2607,7 @@ sera, sur plainte, puni d’une amende.
 
 #### Écoute et enregistrement de conversations entre d’autres personnes
 
-###### Art. 179<sup>bis</sup>[^209]
+###### Art. 179<sup>bis</sup>[^210]
 
 Celui qui, sans le consentement de tous les participants, aura écouté à l’aide d’un appareil d’écoute ou enregistré sur un porteur de son une conversation non publique entre d’autres personnes,
 
@@ -2617,17 +2619,17 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 #### Enregistrement non autorisé de conversations
 
-###### Art. 179<sup>ter</sup>[^210]
+###### Art. 179<sup>ter</sup>[^211]
 
 Celui qui, sans le consentement des autres interlocuteurs, aura enregistré sur un porteur de son une conversation non publique à laquelle il prenait part,
 
 celui qui aura conservé un enregistrement qu’il savait ou devait présumer avoir été réalisé au moyen d’une infraction visée à l’al. 1, ou en aura tiré profit, ou l’aura rendu accessible à un tiers,
 
-sera, sur plainte, puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^211]
+sera, sur plainte, puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^212]
 
 #### Violation du domaine secret ou du domaine privé au moyen d’un appareil de prise de vues
 
-###### Art. 179<sup>quater</sup>[^212]
+###### Art. 179<sup>quater</sup>[^213]
 
 Celui qui, sans le consentement de la personne intéressée, aura observé avec un appareil de prise de vues ou fixé sur un porteur d’images un fait qui relève du domaine secret de cette personne ou un fait ne pouvant être perçu sans autre par chacun et qui relève du domaine privé de celle-ci,
 
@@ -2639,11 +2641,11 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 #### Enregistrements non punissables
 
-###### Art. 179<sup>quinquies</sup>[^213]
+###### Art. 179<sup>quinquies</sup>[^214]
 
 <sup>1</sup>
 
-N’est pas punissable en vertu des art. 179<sup>bis</sup>, al. 1, et 179<sup>ter</sup>, al. 1, celui qui, en tant qu’interlocuteur ou en tant qu’abonné[^214] de la ligne utilisée, aura enregistré des conversations téléphoniques:
+N’est pas punissable en vertu des art. 179<sup>bis</sup>, al. 1, et 179<sup>ter</sup>, al. 1, celui qui, en tant qu’interlocuteur ou en tant qu’abonné[^215] de la ligne utilisée, aura enregistré des conversations téléphoniques:
 
 - a. avec des services d’assistance, de secours ou de sécurité;
 - b. portant sur des commandes, des mandats, des réservations ou d’autres transactions commerciales de même nature, dans le cadre de relations d’affaires;
@@ -2652,7 +2654,7 @@ N’est pas punissable en vertu des art. 179<sup>bis</sup>, al. 1, et 179<sup>te
 
 #### Mise en circulation et réclame en faveur d’appareils d’écoute, de prise de son et de prise de vues
 
-###### Art. 179<sup>sexies</sup>[^215]
+###### Art. 179<sup>sexies</sup>[^216]
 
 <sup>1.</sup> Celui qui aura fabriqué, importé, exporté, acquis, stocké, possédé, transporté, remis à un tiers, vendu, loué, prêté ou mis en circulation de toute autre manière des appareils techniques servant en particulier à l’écoute illicite ou à la prise illicite de son ou de vues, fourni des indications en vue de leur fabrication ou fait de la réclame en leur faveur,
 
@@ -2664,21 +2666,21 @@ Lorsque le tiers est une personne morale, une société en nom collectif ou en c
 
 #### Utilisation abusive d’une installation de télécommunication
 
-###### Art. 179<sup>septies</sup>[^216]
+###### Art. 179<sup>septies</sup>[^217]
 
 Celui qui, par méchanceté ou par espièglerie, aura utilisé abusivement une installation de télécommunication pour inquiéter un tiers ou pour l’importuner sera, sur plainte, puni d’une amende.
 
 #### Mesures officielles de surveillance. Exemption de peine
 
-###### Art. 179<sup>octies</sup>[^217]
+###### Art. 179<sup>octies</sup>[^218]
 
 <sup>1</sup> Celui qui, dans l’exercice d’une attribution que lui confère expressément la loi, ordonne ou met en œuvre la surveillance de la correspondance par poste et télécommunication d’une personne ou utilise des appareils techniques de surveillance (art. 179<sup>bis</sup> ss) n’est pas punissable, pour autant que l’autorisation du juge compétent ait été immédiatement demandée.
 
-<sup>2</sup> Les conditions de la surveillance de la correspondance par poste et télécommunication et la procédure sont régies par la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication[^218].
+<sup>2</sup> Les conditions de la surveillance de la correspondance par poste et télécommunication et la procédure sont régies par la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication[^219].
 
 #### Soustraction de données personnelles
 
-###### Art. 179<sup>novies</sup>[^219]
+###### Art. 179<sup>novies</sup>[^220]
 
 Celui qui aura soustrait d’un fichier des données personnelles sensibles ou des profils de la personnalité qui ne sont pas librement accessibles sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2695,8 +2697,8 @@ Celui qui aura soustrait d’un fichier des données personnelles sensibles ou d
 La poursuite aura lieu d’office:
 
 - a. si l’auteur est le conjoint de la victime et que la menace a été commise durant le mariage ou dans l’année qui a suivi le divorce;
-- [tab] a<sup>bis</sup>.[^220] si l’auteur est le partenaire de la victime et que la menace a été commise durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire;
-- b. si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour autant qu’ils fassent ménage commun pour une durée indéterminée et que la menace ait été commise durant cette période ou dans l’année qui a suivi la séparation.[^221]
+- [tab] a<sup>bis</sup>.[^221] si l’auteur est le partenaire de la victime et que la menace a été commise durant le partenariat enregistré ou dans l’année qui a suivi sa dissolution judiciaire;
+- b. si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour autant qu’ils fassent ménage commun pour une durée indéterminée et que la menace ait été commise durant cette période ou dans l’année qui a suivi la séparation.[^222]
 
 ### Contrainte
 
@@ -2706,7 +2708,7 @@ Celui qui, en usant de violence envers une personne ou en la menaçant d’un do
 
 ### Mariage forcé, partenariat forcé
 
-###### Art. 181a[^222]
+###### Art. 181a[^223]
 
 <sup>1</sup> Quiconque, en usant de violence envers une personne ou en la menaçant d’un dommage sérieux ou en l’entravant de quelque autre manière dans sa liberté d’action, l’oblige à conclure un mariage ou un partenariat enregistré est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -2714,7 +2716,7 @@ Celui qui, en usant de violence envers une personne ou en la menaçant d’un do
 
 ### Traite d’êtres humains
 
-###### Art. 182[^223]
+###### Art. 182[^224]
 
 <sup>1</sup> Celui qui, en qualité d’offreur, d’intermédiaire ou d’acquéreur, se livre à la traite d’un être humain à des fins d’exploitation sexuelle, d’exploitation de son travail ou en vue du prélèvement d’un organe, est puni d’une peine privative de liberté ou d’une peine pécuniaire. Le fait de recruter une personne à ces fins est assimilé à la traite.
 
@@ -2726,7 +2728,7 @@ Celui qui, en usant de violence envers une personne ou en la menaçant d’un do
 
 ### Séquestration et enlèvement
 
-###### Art. 183[^224]
+###### Art. 183[^225]
 
 <sup>1.</sup> Celui qui, sans droit, aura arrêté une personne, l’aura retenue prisonnière, ou l’aura, de toute autre manière, privée de sa liberté,
 
@@ -2738,7 +2740,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 ### Circonstances aggravantes
 
-###### Art. 184[^225]
+###### Art. 184[^226]
 
 La séquestration et l’enlèvement seront punis d’une peine privative de liberté d’un an au moins,
 
@@ -2752,7 +2754,7 @@ ou si la santé de la victime a été sérieusement mise en danger.
 
 ### Prise d’otage
 
-###### Art. 185[^226]
+###### Art. 185[^227]
 
 <sup>1.</sup> Celui qui aura séquestré, enlevé une personne ou de toute autre façon s’en sera rendu maître, pour contraindre un tiers à faire, à ne pas faire ou à laisser faire un acte,
 
@@ -2764,13 +2766,13 @@ sera puni d’une peine privative de liberté d’un an au moins.
 
 <sup>3.</sup> Dans les cas particulièrement graves, notamment lorsque l’acte a été dirigé contre un grand nombre de personnes, le juge pourra prononcer une peine privative de liberté à vie.
 
-<sup>4.</sup> Lorsque l’auteur a renoncé à la contrainte et libéré la victime, la peine pourra être atténuée (art. 48*a*).[^227]
+<sup>4.</sup> Lorsque l’auteur a renoncé à la contrainte et libéré la victime, la peine pourra être atténuée (art. 48*a*).[^228]
 
-<sup>5.</sup> Est également punissable celui qui aura commis l’infraction à l’étranger, s’il est arrêté en Suisse et n’est pas extradé. L’art. 7, al. 4 et 5, est applicable.[^228]
+<sup>5.</sup> Est également punissable celui qui aura commis l’infraction à l’étranger, s’il est arrêté en Suisse et n’est pas extradé. L’art. 7, al. 4 et 5, est applicable.[^229]
 
 ### Disparition forcée
 
-###### Art. 185<sup>bis</sup> [^229]
+###### Art. 185<sup>bis</sup> [^230]
 
 <sup>1</sup>
 
@@ -2787,7 +2789,7 @@ Est puni d’une peine privative de liberté d’un an au moins quiconque, dans 
 
 Celui qui, d’une manière illicite et contre la volonté de l’ayant droit, aura pénétré dans une maison, dans une habitation, dans un local fermé faisant partie d’une maison, dans un espace, cour ou jardin clos et attenant à une maison, ou dans un chantier, ou y sera demeuré au mépris de l’injonction de sortir à lui adressée par un ayant droit sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-## Titre 5[^230] Infractions contre l’intégrité sexuelle
+## Titre 5[^231] Infractions contre l’intégrité sexuelle
 
 ### 1. Mise en danger du développement de mineurs
 
@@ -2805,13 +2807,13 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 <sup>2.</sup> L’acte n’est pas punissable si la différence d’âge entre les participants ne dépasse pas trois ans.
 
-<sup>3.</sup> Si, au moment de l’acte ou du premier acte commis, l’auteur avait moins de 20 ans et en cas de circonstances particulières ou si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente peut renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.[^231]
+<sup>3.</sup> Si, au moment de l’acte ou du premier acte commis, l’auteur avait moins de 20 ans et en cas de circonstances particulières ou si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente peut renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.[^232]
 
 <sup>4.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si l’auteur a agi en admettant par erreur que sa victime était âgée de 16 ans au moins alors qu’en usant des précautions voulues il aurait pu éviter l’erreur.
 
-<sup>5.</sup> ...[^232]
+<sup>5.</sup> …[^233]
 
-<sup>6.</sup> ...[^233]
+<sup>6.</sup> …[^234]
 
 #### Actes d’ordre sexuel avec des personnes dépendantes
 
@@ -2823,7 +2825,7 @@ celui qui, profitant de liens de dépendance, aura entraîné une telle personne
 
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2.</sup> Si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.[^234]
+<sup>2.</sup> Si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.[^235]
 
 ### 2. Atteinte à la liberté et à l’honneur sexuels
 
@@ -2833,9 +2835,9 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 <sup>1</sup> Celui qui, notamment en usant de menace ou de violence envers une personne, en exerçant sur elle des pressions d’ordre psychique ou en la mettant hors d’état de résister l’aura contrainte à subir un acte analogue à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> ...[^235]
+<sup>2</sup> …[^236]
 
-<sup>3</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.[^236]
+<sup>3</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.[^237]
 
 #### Viol
 
@@ -2843,9 +2845,9 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 <sup>1</sup> Celui qui, notamment en usant de menace ou de violence, en exerçant sur sa victime des pressions d’ordre psychique ou en la mettant hors d’état de résister, aura contraint une personne de sexe féminin à subir l’acte sexuel, sera puni d’une peine privative de liberté de un à dix ans.
 
-<sup>2</sup> ...[^237]
+<sup>2</sup> …[^238]
 
-<sup>3</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.[^238]
+<sup>3</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.[^239]
 
 #### Actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance
 
@@ -2859,7 +2861,7 @@ Celui qui, sachant qu’une personne est incapable de discernement ou de résist
 
 <sup>1</sup> Celui qui, profitant d’un rapport de dépendance, aura déterminé une personne hospitalisée, internée, détenue, arrêtée ou prévenue, à commettre ou à subir un acte d’ordre sexuel, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.[^239]
+<sup>2</sup> Si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.[^240]
 
 #### Abus de la détresse
 
@@ -2867,13 +2869,13 @@ Celui qui, sachant qu’une personne est incapable de discernement ou de résist
 
 <sup>1</sup> Celui qui, profitant de la détresse où se trouve la victime ou d’un lien de dépendance fondé sur des rapports de travail ou d’un lien de dépendance de toute autre nature, aura déterminé celle-ci à commettre ou à subir un acte d’ordre sexuel sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.[^240]
+<sup>2</sup> Si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le poursuivre, à le renvoyer devant le tribunal ou à lui infliger une peine.[^241]
 
 #### Exhibitionnisme
 
 ###### Art. 194
 
-<sup>1</sup> Celui qui se sera exhibé sera, sur plainte, puni d’une peine pécuniaire.[^241]
+<sup>1</sup> Celui qui se sera exhibé sera, sur plainte, puni d’une peine pécuniaire.[^242]
 
 <sup>2</sup> Si l’auteur se soumet à un traitement médical, la procédure pourra être suspendue. Elle sera reprise s’il se soustrait au traitement.
 
@@ -2881,7 +2883,7 @@ Celui qui, sachant qu’une personne est incapable de discernement ou de résist
 
 #### Encouragement à la prostitution
 
-###### Art. 195[^242]
+###### Art. 195[^243]
 
 Est puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire quiconque:
 
@@ -2892,13 +2894,13 @@ Est puni d’une peine privative de liberté de dix ans au plus ou d’une peine
 
 #### Actes d’ordre sexuel avec des mineurs contre rémunération
 
-###### Art. 196[^243]
+###### Art. 196[^244]
 
 Quiconque, contre une rémunération ou une promesse de rémunération, commet un acte d’ordre sexuel avec un mineur ou l’entraîne à commettre un tel acte est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ### 4. Pornographie
 
-###### Art. 197[^244]
+###### Art. 197[^245]
 
 <sup>1</sup> Quiconque offre, montre, rend accessibles à une personne de moins de 16 ans ou met à sa disposition des écrits, enregistrements sonores ou visuels, images ou autres objets pornographiques ou des représentations pornographiques, ou les diffuse à la radio ou à la télévision, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2942,25 +2944,25 @@ Celui qui aura enfreint les dispositions cantonales réglementant les lieux, heu
 
 Lorsqu’une infraction prévue dans le présent titre aura été commise en commun par plusieurs personnes, le juge pourra augmenter la durée de la peine, mais pas au-delà de la moitié en sus du maximum de la peine prévue pour cette infraction. Il sera, en outre, lié par le maximum légal du genre de peine.
 
-###### Art. 201 à 212[^245]
+###### Art. 201 à 212[^246]
 
 ## Titre 6 Crimes ou délits contre la famille
 
 ### Inceste
 
-###### Art. 213[^246]
+###### Art. 213[^247]
 
 <sup>1</sup> L’acte sexuel entre ascendants et descendants, ou entre frères et soeurs germains, consanguins ou utérins, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Les mineurs n’encourront aucune peine s’ils ont été séduits.
 
-<sup>3</sup> ...[^247]
+<sup>3</sup> …[^248]
 
-###### Art. 214[^248]
+###### Art. 214[^249]
 
 ### Pluralité de mariages ou de partenariats enregistrés
 
-###### Art. 215[^249]
+###### Art. 215[^250]
 
 Celui qui, étant déjà marié ou lié par un partenariat enregistré, aura contracté mariage ou conclu un partenariat enregistré,
 
@@ -2968,29 +2970,29 @@ celui qui aura contracté mariage ou conclu un partenariat enregistré avec une 
 
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-###### Art. 216[^250]
+###### Art. 216[^251]
 
 ### Violation d’une obligation d’entretien
 
-###### Art. 217[^251]
+###### Art. 217[^252]
 
 <sup>1</sup> Celui qui n’aura pas fourni les aliments ou les subsides qu’il doit en vertu du droit de la famille, quoiqu’il en eût les moyens ou pût les avoir, sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Le droit de porter plainte appartient aussi aux autorités et aux services désignés par les cantons. Il sera exercé compte tenu des intérêts de la famille.
 
-###### Art. 218[^252]
+###### Art. 218[^253]
 
 ### Violation du devoir d’assistance ou d’éducation
 
-###### Art. 219[^253]
+###### Art. 219[^254]
 
 <sup>1</sup> Celui qui aura violé son devoir d’assister ou d’élever une personne mineure dont il aura ainsi mis en danger le développement physique ou psychique, ou qui aura manqué à ce devoir, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Si le délinquant a agi par négligence, la peine pourra être une amende au lieu d’une peine privative de liberté ou d’une peine pécuniaire.[^254]
+<sup>2</sup> Si le délinquant a agi par négligence, la peine pourra être une amende au lieu d’une peine privative de liberté ou d’une peine pécuniaire.[^255]
 
 ### Enlèvement de mineur
 
-###### Art. 220[^255]
+###### Art. 220[^256]
 
 Celui qui aura soustrait ou refusé de remettre un mineur au détenteur du droit de déterminer le lieu de résidence sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -3044,15 +3046,15 @@ Le juge pourra prononcer une peine privative de liberté de trois ans au plus ou
 
 ###### Art. 226
 
-<sup>1</sup> Celui qui aura fabriqué des explosifs ou des gaz toxiques, sachant ou devant présumer qu’ils étaient destinés à un emploi délictueux, sera puni d’une peine privative de liberté de six mois à dix ans.[^256]
+<sup>1</sup> Celui qui aura fabriqué des explosifs ou des gaz toxiques, sachant ou devant présumer qu’ils étaient destinés à un emploi délictueux, sera puni d’une peine privative de liberté de six mois à dix ans.[^257]
 
-<sup>2</sup> Celui qui se sera procuré soit des explosifs, soit des gaz toxiques, soit des substances propres à leur fabrication, ou qui les aura transmis à autrui, reçus d’autrui, conservés, dissimulés ou transportés, sachant ou devant présumer qu’ils étaient destinés à un emploi délictueux, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins[^257].
+<sup>2</sup> Celui qui se sera procuré soit des explosifs, soit des gaz toxiques, soit des substances propres à leur fabrication, ou qui les aura transmis à autrui, reçus d’autrui, conservés, dissimulés ou transportés, sachant ou devant présumer qu’ils étaient destinés à un emploi délictueux, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins[^258].
 
 <sup>3</sup> Celui qui, sachant ou devant présumer qu’une personne se propose de faire un emploi délictueux d’explosifs ou de gaz toxiques, lui aura fourni des indications pour les fabriquer sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.
 
 ### Danger imputable à l’énergie nucléaire, à la radioactivité et aux rayonnements ionisants
 
-###### Art. 226<sup>bis</sup>[^258]
+###### Art. 226<sup>bis</sup>[^259]
 
 <sup>1</sup> Quiconque, intentionnellement, aura mis en danger la vie ou la santé de personnes ou des biens d’une valeur considérable appartenant à des tiers en se servant de l’énergie nucléaire, de matières radioactives ou de rayonnements ionisants sera puni d’une peine privative de liberté ou d’une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
@@ -3060,7 +3062,7 @@ Le juge pourra prononcer une peine privative de liberté de trois ans au plus ou
 
 ### Actes préparatoires punissables
 
-###### Art. 226<sup>ter</sup>[^259]
+###### Art. 226<sup>ter</sup>[^260]
 
 <sup>1</sup> Quiconque aura préparé systématiquement, sur le plan technique ou organisationnel, des actes mettant en danger la vie ou la santé de personnes ou des biens appartenant à des tiers d’une valeur considérable en ayant recours à l’énergie nucléaire, aux matières radioactives ou aux rayonnements ionisants sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
@@ -3114,7 +3116,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ### Mise en danger par des organismes génétiquement modifiés ou pathogènes
 
-###### Art. 230<sup>bis</sup>[^260]
+###### Art. 230<sup>bis</sup>[^261]
 
 <sup>1</sup>
 
@@ -3127,7 +3129,7 @@ Celui qui, intentionnellement, aura disséminé dans l’environnement des organ
 
 ### Propagation d’une maladie de l’homme
 
-###### Art. 231[^261]
+###### Art. 231[^262]
 
 Celui qui, par bassesse de caractère, aura propagé une maladie de l’homme dangereuse et transmissible sera puni d’une peine privative de liberté d’un an au moins et de cinq ans au plus.
 
@@ -3165,7 +3167,7 @@ La peine sera une peine privative de liberté de un à cinq ans si, par bassesse
 
 <sup>1.</sup> Celui qui, intentionnellement, aura traité des fourrages naturels, ou fabriqué ou traité des fourrages artificiels à l’usage des animaux domestiques de telle façon que ces fourrages mettent en danger la santé de ces animaux sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 30 jours-amende au moins si le délinquant fait métier de telles manipulations ou fabrications. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^262] Le jugement de condamnation sera publié.
+La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 30 jours-amende au moins si le délinquant fait métier de telles manipulations ou fabrications. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^263] Le jugement de condamnation sera publié.
 
 <sup>2.</sup> La peine sera l’amende si le délinquant a agi par négligence.
 
@@ -3197,7 +3199,7 @@ Le juge pourra prononcer une peine privative de liberté de un à dix ans si le 
 
 ###### Art. 238
 
-<sup>1</sup> Celui qui, intentionnellement, aura empêché, troublé ou mis en danger le service des chemins de fer et aura par là sciemment mis en danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui, celui notamment qui aura fait naître le danger d’un déraillement ou d’une collision sera puni d’une peine privative de liberté ou d’une peine pécuniaire[^263].
+<sup>1</sup> Celui qui, intentionnellement, aura empêché, troublé ou mis en danger le service des chemins de fer et aura par là sciemment mis en danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui, celui notamment qui aura fait naître le danger d’un déraillement ou d’une collision sera puni d’une peine privative de liberté ou d’une peine pécuniaire[^264].
 
 <sup>2</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant a agi par négligence et par là mis en danger sérieux la vie ou l’intégrité corporelle de personnes ou la propriété d’autrui.
 
@@ -3229,7 +3231,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ###### Art. 241
 
-<sup>1</sup> Celui qui, dans le dessein de les mettre en circulation pour une valeur supérieure, aura falsifié des monnaies, du papier-monnaie ou des billets de banque sera puni d’une peine privative de liberté de six mois à cinq ans.[^264]
+<sup>1</sup> Celui qui, dans le dessein de les mettre en circulation pour une valeur supérieure, aura falsifié des monnaies, du papier-monnaie ou des billets de banque sera puni d’une peine privative de liberté de six mois à cinq ans.[^265]
 
 <sup>2</sup> Dans les cas de très peu de gravité, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire.
 
@@ -3237,13 +3239,13 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ###### Art. 242
 
-<sup>1</sup> Celui qui aura mis en circulation comme authentiques ou intacts des monnaies, du papier-monnaie ou des billets de banque faux ou falsifiés sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^265].
+<sup>1</sup> Celui qui aura mis en circulation comme authentiques ou intacts des monnaies, du papier-monnaie ou des billets de banque faux ou falsifiés sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^266].
 
 <sup>2</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant, son mandant ou son représentant avait reçu la monnaie ou les billets de banque comme authentiques ou intacts.
 
 ### Imitation de billets de banque, de pièces de monnaies ou de timbres officiels de valeur sans dessein de faux
 
-###### Art. 243[^266]
+###### Art. 243[^267]
 
 <sup>1</sup> Celui qui, sans dessein de commettre un faux, aura reproduit ou imité des billets de banque de telle manière que ces reproductions ou imitations créent, pour des personnes ou des appareils, un risque de confusion avec les billets authentiques, notamment si la totalité, une face ou la plus grande partie d’une des faces d’un billet est reproduite ou imitée sur une matière et dans un format identiques ou similaires à ceux de l’original,
 
@@ -3253,15 +3255,15 @@ celui qui, sans dessein de commettre un faux, aura reproduit ou imité des timbr
 
 celui qui aura importé de tels objets ou les aura mis en vente ou en circulation,
 
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^267]
+sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^268]
 
-<sup>2</sup> Si l’auteur a agi par négligence, il sera puni de l’amende.[^268]
+<sup>2</sup> Si l’auteur a agi par négligence, il sera puni de l’amende.[^269]
 
 ### Importation, acquisition et prise en dépôt de fausse monnaie
 
 ###### Art. 244
 
-<sup>1</sup> Celui qui aura importé, acquis ou pris en dépôt des pièces de monnaie, du papier-monnaie ou des billets de banque faux ou falsifiés, dans le dessein de les mettre en circulation comme authentiques ou comme intacts, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^269]
+<sup>1</sup> Celui qui aura importé, acquis ou pris en dépôt des pièces de monnaie, du papier-monnaie ou des billets de banque faux ou falsifiés, dans le dessein de les mettre en circulation comme authentiques ou comme intacts, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^270]
 
 <sup>2</sup> La peine sera une peine privative de liberté de un à cinq ans si le délinquant en a importé, acquis ou pris en dépôt de grandes quantités.
 
@@ -3283,7 +3285,7 @@ Le délinquant est aussi punissable lorsqu’il a commis le délit à l’étran
 
 ###### Art. 246
 
-Quiconque, dans le dessein de les employer comme authentiques ou intactes, contrefait ou falsifie les marques officielles que l’autorité appose sur un objet pour constater le résultat d’un examen ou l’octroi d’une autorisation, par exemple l’empreinte du poinçon du contrôle des ouvrages d’or et d’argent, les marques des inspecteurs de boucherie ou de l’Office fédéral de la douane et de la sécurité des frontières,[^270]
+Quiconque, dans le dessein de les employer comme authentiques ou intactes, contrefait ou falsifie les marques officielles que l’autorité appose sur un objet pour constater le résultat d’un examen ou l’octroi d’une autorisation, par exemple l’empreinte du poinçon du contrôle des ouvrages d’or et d’argent, les marques des inspecteurs de boucherie ou de l’Office fédéral de la douane et de la sécurité des frontières,[^271]
 
 celui qui aura employé comme authentiques ou intactes de telles marques contrefaites ou falsifiées,
 
@@ -3315,7 +3317,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 ### Confiscation
 
-###### Art. 249[^271]
+###### Art. 249[^272]
 
 <sup>1</sup> Les pièces de monnaie, le papier-monnaie, les billets de banque, les timbres officiels de valeur, les marques officielles, les mesures, poids, balances et autres instruments de mesure faux ou falsifiés, ainsi que les appareils servant à la falsification, seront confisqués et rendus inutilisables ou détruits.
 
@@ -3331,7 +3333,7 @@ Les dispositions du présent titre sont aussi applicables aux monnaies, au papie
 
 ### Faux dans les titres
 
-###### Art. 251[^272]
+###### Art. 251[^273]
 
 <sup>1.</sup> Celui qui, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite,
 
@@ -3345,7 +3347,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 ### Faux dans les certificats
 
-###### Art. 252[^273]
+###### Art. 252[^274]
 
 Celui qui, dans le dessein d’améliorer sa situation ou celle d’autrui,
 
@@ -3397,17 +3399,17 @@ Celui qui aura supprimé, déplacé, rendu méconnaissable ou placé à faux un 
 
 ### Menaces alarmant la population
 
-###### Art. 258[^274]
+###### Art. 258[^275]
 
 Celui qui aura jeté l’alarme dans la population par la menace ou l’annonce fallacieuse d’un danger pour la vie, la santé ou la propriété sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ### Provocation publique au crime ou à la violence
 
-###### Art. 259[^275]
+###### Art. 259[^276]
 
 <sup>1</sup> Celui qui aura provoqué publiquement à un crime sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>1bis</sup> La provocation publique au génocide (art. 264) est punissable même lorsqu’elle a lieu à l’étranger si tout ou partie du génocide devait être commis en Suisse. [^276]
+<sup>1bis</sup> La provocation publique au génocide (art. 264) est punissable même lorsqu’elle a lieu à l’étranger si tout ou partie du génocide devait être commis en Suisse. [^277]
 
 <sup>2</sup> Celui qui aura provoqué publiquement à un délit impliquant la violence contre autrui ou contre des biens, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -3421,7 +3423,7 @@ Celui qui aura jeté l’alarme dans la population par la menace ou l’annonce 
 
 ### Actes préparatoires délictueux
 
-###### Art. 260<sup>bis</sup>[^277]
+###### Art. 260<sup>bis</sup>[^278]
 
 <sup>1</sup>
 
@@ -3430,23 +3432,23 @@ Est puni d’une peine privative de liberté de cinq ans au plus ou d’une pein
 - a. meurtre (art. 111);
 - b. assassinat (art. 112);
 - c. lésions corporelles graves (art. 122);
-- c<sup>bis</sup>.[^278] mutilation d’organes génitaux féminins (art. 124);
+- c<sup>bis</sup>.[^279] mutilation d’organes génitaux féminins (art. 124);
 - d. brigandage (art. 140);
 - e. séquestration et enlèvement (art. 183);
 - f. prise d’otage (art. 185);
-- f<sup>bis</sup>.[^279] disparition forcée (art. 185<sup>bis</sup>);
+- f<sup>bis</sup>.[^280] disparition forcée (art. 185<sup>bis</sup>);
 - g. incendie intentionnel (art. 221);
 - h. génocide (art. 264);
 - i. crimes contre l’humanité (art. 264*a*);
-- j. crimes de guerre (art. 264*c* à 264*h).* [^280]
+- j. crimes de guerre (art. 264*c* à 264*h).* [^281]
 
 <sup>2</sup> Celui qui, de son propre mouvement, aura renoncé à poursuivre jusqu’au bout son activité préparatoire, sera exempté de toute peine.
 
-<sup>3</sup> Est également punissable celui qui commet les actes préparatoires à l’étranger lorsque les infractions doivent être commises en Suisse. L’art. 3, al. 2, est applicable.[^281]
+<sup>3</sup> Est également punissable celui qui commet les actes préparatoires à l’étranger lorsque les infractions doivent être commises en Suisse. L’art. 3, al. 2, est applicable.[^282]
 
 ### Organisations criminelles et terroristes
 
-###### Art. 260<sup>ter</sup>[^282]
+###### Art. 260<sup>ter</sup>[^283]
 
 <sup>1</sup>
 
@@ -3458,7 +3460,7 @@ Est puni d’une peine privative de liberté de dix ans au plus ou d’une peine
   - 2. commettre des actes de violence criminels visant à intimider une population ou à contraindre un État ou une organisation internationale à accomplir ou à s’abstenir d’accomplir un acte quelconque, ou
 - b. soutient une telle organisation dans son activité.
 
-<sup>2</sup> L’al. 1, let. b ne s’applique pas aux services humanitaires fournis par un organisme humanitaire impartial, tel que le Comité international de la Croix-Rouge, conformément à l’art. 3 commun aux Conventions de Genève du 12 août 1949[^283].
+<sup>2</sup> L’al. 1, let. b ne s’applique pas aux services humanitaires fournis par un organisme humanitaire impartial, tel que le Comité international de la Croix-Rouge, conformément à l’art. 3 commun aux Conventions de Genève du 12 août 1949[^284].
 
 <sup>3</sup> L’auteur est puni d’une peine privative de liberté de trois ans au moins s’il exerce une influence déterminante au sein de l’organisation.
 
@@ -3468,13 +3470,13 @@ Est puni d’une peine privative de liberté de dix ans au plus ou d’une peine
 
 ### Mise en danger de la sécurité publique au moyen d’armes
 
-###### Art. 260<sup>quater</sup>[^284]
+###### Art. 260<sup>quater</sup>[^285]
 
-Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers une arme à feu, une arme prohibée par la loi, un élément essentiel d’arme, des accessoires d’armes, des munitions ou des éléments de munitions, ou en aura fait le courtage, alors qu’il savait ou devait présumer qu’ils serviraient à la commission d’un délit ou d’un crime, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire,[^285] pour autant qu’il ne remplisse pas les éléments constitutifs d’une infraction plus grave.
+Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers une arme à feu, une arme prohibée par la loi, un élément essentiel d’arme, des accessoires d’armes, des munitions ou des éléments de munitions, ou en aura fait le courtage, alors qu’il savait ou devait présumer qu’ils serviraient à la commission d’un délit ou d’un crime, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire,[^286] pour autant qu’il ne remplisse pas les éléments constitutifs d’une infraction plus grave.
 
 ### Financement du terrorisme
 
-###### Art. 260<sup>quinquies</sup>[^286]
+###### Art. 260<sup>quinquies</sup>[^287]
 
 <sup>1</sup> Celui qui, dans le dessein de financer un acte de violence criminelle visant à intimider une population ou à contraindre un État ou une organisation internationale à accomplir ou à s’abstenir d’accomplir un acte quelconque, réunit ou met à disposition des fonds, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -3486,7 +3488,7 @@ Celui qui aura vendu, loué, donné ou laissé à la disposition d’un tiers un
 
 ### Recrutement, formation et voyage en vue d’un acte <br>terroriste
 
-###### Art. 260<sup>sexies</sup>[^287]
+###### Art. 260<sup>sexies</sup>[^288]
 
 <sup>1</sup>
 
@@ -3510,11 +3512,11 @@ celui qui aura méchamment empêché de célébrer ou troublé ou publiquement b
 
 celui qui, méchamment, aura profané un lieu ou un objet destiné à un culte ou à un acte cultuel garantis par la Constitution,
 
-sera puni d’une peine pécuniaire.[^288]
+sera puni d’une peine pécuniaire.[^289]
 
 ### Discrimination et incitation à la haine
 
-###### Art. 261<sup>bis</sup>[^289]
+###### Art. 261<sup>bis</sup>[^290]
 
 Quiconque, publiquement, incite à la haine ou à la discrimination envers une personne ou un groupe de personnes en raison de leur appartenance raciale, ethnique ou religieuse ou de leur orientation sexuelle,
 
@@ -3546,11 +3548,11 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ###### Art. 263
 
-<sup>1</sup> Celui qui, étant en état d’irresponsabilité causée par ivresse ou intoxication dues à sa faute, aura commis un acte réprimé comme crime ou délit sera puni d’une peine pécuniaire.[^290]
+<sup>1</sup> Celui qui, étant en état d’irresponsabilité causée par ivresse ou intoxication dues à sa faute, aura commis un acte réprimé comme crime ou délit sera puni d’une peine pécuniaire.[^291]
 
-<sup>2</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire, si la peine privative de liberté est la seule peine prévue par la disposition qui réprime le crime commis dans cet état.[^291]
+<sup>2</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire, si la peine privative de liberté est la seule peine prévue par la disposition qui réprime le crime commis dans cet état.[^292]
 
-## Titre 12<sup>bis</sup>[^292] Génocide et crimes contre l’humanité
+## Titre 12<sup>bis</sup>[^293] Génocide et crimes contre l’humanité
 
 ### Génocide
 
@@ -3609,7 +3611,7 @@ Est puni d’une peine privative de liberté de cinq ans au moins quiconque, dan
 
 <sup>3</sup> Dans les cas de moindre gravité relevant de l’al. 1, let. c à j, le juge peut prononcer une peine privative de liberté d’un an au moins.
 
-## Titre 12<sup>ter</sup>[^293] Crimes de guerre
+## Titre 12<sup>ter</sup>[^294] Crimes de guerre
 
 ### 1. Champ d’application
 
@@ -3623,7 +3625,7 @@ Les art. 264*d* à 264*j* sont applicables dans le contexte d’un conflit armé
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de cinq ans au moins quiconque commet, dans le contexte d’un conflit armé international, une infraction grave aux conventions de Genève du 12 août 1949[^294], à savoir l’un des actes ci-après visant des personnes ou des biens protégés par une de ces conventions:
+Est puni d’une peine privative de liberté de cinq ans au moins quiconque commet, dans le contexte d’un conflit armé international, une infraction grave aux conventions de Genève du 12 août 1949[^295], à savoir l’un des actes ci-après visant des personnes ou des biens protégés par une de ces conventions:
 
 - a. meurtre;
 - b. prise d’otages;
@@ -3650,7 +3652,7 @@ Est puni d’une peine privative de liberté de cinq ans au moins quiconque comm
 Est puni d’une peine privative de liberté de trois ans au moins quiconque, dans le contexte d’un conflit armé, dirige une attaque contre:
 
 - a. la population civile en tant que telle ou des civils qui ne participent pas directement aux hostilités;
-- b. des personnes, des installations, du matériel ou des véhicules employés dans le cadre d’une mission d’aide humanitaire ou de maintien de la paix conforme à la Charte des Nations Unies du 26 juin 1945[^295], lorsqu’ils sont protégés par le droit international humanitaire;
+- b. des personnes, des installations, du matériel ou des véhicules employés dans le cadre d’une mission d’aide humanitaire ou de maintien de la paix conforme à la Charte des Nations Unies du 26 juin 1945[^296], lorsqu’ils sont protégés par le droit international humanitaire;
 - c. des biens de caractère civil, des zones d’habitation et des bâtiments non défendus ou des zones démilitarisées qui ne constituent pas des objectifs militaires;
 - d. des unités sanitaires, des bâtiments, du matériel ou des véhicules munis d’un signe distinctif prévu par le droit international humanitaire ou dont le caractère protégé est reconnaissable malgré l’absence de signe distinctif, des hôpitaux ou des lieux où des malades et des blessés sont rassemblés;
 - e. des biens culturels, les personnes chargées de les protéger ou les véhicules affectés à leur transport ou encore des bâtiments consacrés à la religion, à l’art, à l’enseignement, à la science ou à l’action caritative, lorsqu’ils sont protégés par le droit international humanitaire.
@@ -3738,7 +3740,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 Quiconque, dans le contexte d’un conflit armé, enfreint, d’une manière qui n’est pas réprimée par les art. 264*c* à 264*i*, une norme du droit international humanitaire dont la violation est punissable en vertu du droit international coutumier ou d’une convention internationale reconnue comme contraignante par la Suisse est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-## Titre 12<sup>quater</sup>[^296] Dispositions communes aux titres 12<sup>bis</sup> et 12<sup>ter</sup>
+## Titre 12<sup>quater</sup>[^297] Dispositions communes aux titres 12<sup>bis</sup> et 12<sup>ter</sup>
 
 ### Punissabilité du supérieur
 
@@ -3775,14 +3777,14 @@ Lorsque l’auteur n’est pas de nationalité suisse et que l’acte commis à 
 
 La poursuite des actes visés aux titres 12<sup>bis</sup> et 12<sup>ter</sup> et à l’art. 264*k* n’est subordonnée à aucune des autorisations prévues par les dispositions suivantes:
 
-- a. art. 7, al. 2, let. b, du code de procédure pénale[^297];
-- b. art. 14 et 15 de la loi du 14 mars 1958 sur la responsabilité[^298];
-- c. art. 17 de la loi du 13 décembre 2002 sur le Parlement[^299];
-- d. art. 61*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^300];
-- e. art. 11 de la loi du 17 juin 2005 sur le Tribunal fédéral[^301];
-- f. art. 12 de la loi 17 juin 2005 sur le Tribunal administratif fédéral[^302]<sup>;</sup>
-- g. art. 16 de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets[^303];
-- h. art. 50 de la loi du 19 mars 2010 sur l’organisation des autorités de poursuite pénale[^304].
+- a. art. 7, al. 2, let. b, du code de procédure pénale[^298];
+- b. art. 14 et 15 de la loi du 14 mars 1958 sur la responsabilité[^299];
+- c. art. 17 de la loi du 13 décembre 2002 sur le Parlement[^300];
+- d. art. 61*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^301];
+- e. art. 11 de la loi du 17 juin 2005 sur le Tribunal fédéral[^302];
+- f. art. 12 de la loi 17 juin 2005 sur le Tribunal administratif fédéral[^303]<sup>;</sup>
+- g. art. 16 de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets[^304];
+- h. art. 50 de la loi du 19 mars 2010 sur l’organisation des autorités de poursuite pénale[^305].
 
 ## Titre 13 Crimes ou délits contre l’État et la défense nationale
 
@@ -3794,13 +3796,13 @@ La poursuite des actes visés aux titres 12<sup>bis</sup> et 12<sup>ter</sup> et
 
 Celui qui aura commis un acte tendant
 
-à modifier par la violence la Constitution ou la Constitution d’un canton[^305],
+à modifier par la violence la Constitution ou la Constitution d’un canton[^306],
 
 à renverser par la violence les autorités politiques instituées par la Constitution, ou à les mettre par la violence dans l’impossibilité d’exercer leur pouvoir,
 
 ou à détacher par la violence une partie du territoire suisse d’avec la Confédération ou une partie du territoire cantonal d’avec un canton,
 
-sera puni d’une peine privative de liberté d’un an au moins[^306].
+sera puni d’une peine privative de liberté d’un an au moins[^307].
 
 #### Atteinte à l’indépendance de la Confédération
 
@@ -3816,11 +3818,11 @@ sera puni d’une peine privative de liberté d’un an au moins.
 
 <sup>2.</sup> Celui qui aura noué des intelligences avec le gouvernement d’un État étranger ou avec un de ses agents dans le dessein de provoquer une guerre contre la Confédération sera puni d’une peine privative de liberté de trois ans au moins.
 
-Dans les cas graves, le juge pourra prononcer une peine privative de liberté à vie.[^307]
+Dans les cas graves, le juge pourra prononcer une peine privative de liberté à vie.[^308]
 
 #### Entreprises et menées de l’étranger contre la sécurité de la Suisse
 
-###### Art. 266<sup>bis</sup>[^308]
+###### Art. 266<sup>bis</sup>[^309]
 
 <sup>1</sup> Celui qui, à l’effet de provoquer ou de soutenir des entreprises ou menées de l’étranger contre la sécurité de la Suisse, sera entré en rapport avec un État étranger, ou avec des partis étrangers, ou avec d’autres organisations à l’étranger, ou avec leurs agents, ou aura lancé ou propagé des informations inexactes ou tendancieuses, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -3830,7 +3832,7 @@ Dans les cas graves, le juge pourra prononcer une peine privative de liberté à
 
 ###### Art. 267
 
-<sup>1.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible à un État étranger ou à l’un de ses agents un secret que l’intérêt de la Confédération commandait de garder,[^309]
+<sup>1.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible à un État étranger ou à l’un de ses agents un secret que l’intérêt de la Confédération commandait de garder,[^310]
 
 celui qui aura falsifié, détruit, fait disparaître ou soustrait des titres ou des moyens de preuve relatifs à des rapports de droit entre la Confédération ou un canton et un État étranger et aura ainsi, intentionnellement, compromis des intérêts de la Confédération ou d’un canton,
 
@@ -3838,9 +3840,9 @@ celui qui, en sa qualité de représentant de la Confédération, aura intention
 
 sera puni d’une peine privative de liberté d’un an au moins.
 
-<sup>2.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible au public un secret que l’intérêt de la Confédération commandait de garder, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^310]
+<sup>2.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible au public un secret que l’intérêt de la Confédération commandait de garder, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^311]
 
-<sup>3.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant a agi par négligence.[^311]
+<sup>3.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant a agi par négligence.[^312]
 
 #### Déplacement de bornes officielles
 
@@ -3850,7 +3852,7 @@ Celui qui aura supprimé, déplacé, rendu méconnaissable, falsifié ou placé 
 
 #### Violation de la souveraineté territoriale de la Suisse
 
-###### Art. 269[^312]
+###### Art. 269[^313]
 
 Celui qui aura pénétré sur le territoire suisse contrairement au droit des gens sera puni d’une peine privative de liberté ou d’une peine pécuniaire.
 
@@ -3862,7 +3864,7 @@ Celui qui, par malveillance, aura enlevé, dégradé, ou aura par des actes outr
 
 #### Actes exécutés sans droit pour un État étranger
 
-###### Art. 271[^313]
+###### Art. 271[^314]
 
 <sup>1.</sup> Celui qui, sans y être autorisé, aura procédé sur le territoire suisse pour un État étranger à des actes qui relèvent des pouvoirs publics,
 
@@ -3870,7 +3872,7 @@ celui qui aura procédé à de tels actes pour un parti étranger ou une autre o
 
 celui qui aura favorisé de tels actes,
 
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire et, dans les cas graves, d’une peine privative de liberté d’un an au moins.[^314]
+sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire et, dans les cas graves, d’une peine privative de liberté d’un an au moins.[^315]
 
 <sup>2.</sup> Celui qui, en usant de violence, ruse ou menace, aura entraîné une personne à l’étranger pour la livrer à une autorité, à un parti ou à une autre organisation de l’étranger, ou pour mettre sa vie ou son intégrité corporelle en danger, sera puni d’une peine privative de liberté d’un an au moins.
 
@@ -3880,7 +3882,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 #### Service de renseignements politiques
 
-###### Art. 272[^315]
+###### Art. 272[^316]
 
 <sup>1.</sup> Celui qui, dans l’intérêt d’un État étranger, ou d’un parti étranger ou d’une autre organisation de l’étranger, et au préjudice de la Suisse ou de ses ressortissants, habitants ou organismes, aura pratiqué un service de renseignements politiques, ou aura organisé un tel service,
 
@@ -3898,11 +3900,11 @@ Celui qui aura cherché à découvrir un secret de fabrication ou d’affaires p
 
 celui qui aura rendu accessible un secret de fabrication ou d’affaires à un organisme officiel ou privé étranger, ou à une entreprise privée étrangère, ou à leurs agents,
 
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire ou, dans les cas graves, d’une peine privative de liberté d’un an au moins. En cas de peine privative de liberté, une peine pécuniaire peut également être prononcée.[^316]
+sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire ou, dans les cas graves, d’une peine privative de liberté d’un an au moins. En cas de peine privative de liberté, une peine pécuniaire peut également être prononcée.[^317]
 
 #### Service de renseignements militaires
 
-###### Art. 274[^317]
+###### Art. 274[^318]
 
 <sup>1.</sup> Celui qui aura recueilli des renseignements militaires dans l’intérêt de l’étranger et au préjudice de la Suisse ou aura organisé un tel service,
 
@@ -3918,19 +3920,19 @@ Dans les cas graves, le juge pourra prononcer une peine privative de liberté d�
 
 #### Atteintes à l’ordre constitutionnel
 
-###### Art. 275[^318]
+###### Art. 275[^319]
 
-Celui qui aura commis un acte tendant à troubler ou à modifier d’une manière illicite l’ordre fondé sur la Constitution ou la Constitution d’un canton[^319], sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+Celui qui aura commis un acte tendant à troubler ou à modifier d’une manière illicite l’ordre fondé sur la Constitution ou la Constitution d’un canton[^320], sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 #### Propagande subversive
 
-###### Art. 275<sup>bis</sup>[^320]
+###### Art. 275<sup>bis</sup>[^321]
 
 Celui qui aura fait une propagande étrangère tendant à renverser par la violence l’ordre constitutionnel de la Confédération ou d’un canton sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 #### Groupements illicites
 
-###### Art. 275<sup>ter</sup>[^321]
+###### Art. 275<sup>ter</sup>[^322]
 
 Celui qui aura fondé un groupement qui vise ou dont l’activité consiste à accomplir des actes réprimés par les art. 265, 266, 266<sup>bis</sup>, 271 à 274, 275 et 275<sup>bis</sup>,
 
@@ -3970,7 +3972,7 @@ sera puni d’une peine privative de liberté ou d’une peine pécuniaire.
 
 ###### Art. 278
 
-Celui qui aura empêché un militaire de faire son service ou l’aura troublé dans son service sera puni d’une peine pécuniaire.[^322]
+Celui qui aura empêché un militaire de faire son service ou l’aura troublé dans son service sera puni d’une peine pécuniaire.[^323]
 
 ## Titre 14 Délits contre la volonté populaire
 
@@ -4018,11 +4020,11 @@ celui qui aura falsifié le résultat d’une élection, d’une votation ou le 
 
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2.</sup> Si le délinquant a agi en une qualité officielle, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 30 jours-amende au moins. En cas de peine privative de liberté, une peine pécuniaire peut également être prononcée.[^323]
+<sup>2.</sup> Si le délinquant a agi en une qualité officielle, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 30 jours-amende au moins. En cas de peine privative de liberté, une peine pécuniaire peut également être prononcée.[^324]
 
 ### Captation de suffrages
 
-###### Art. 282<sup>bis</sup>[^324]
+###### Art. 282<sup>bis</sup>[^325]
 
 Celui qui recueille, remplit ou modifie systématiquement des bulletins de vote ou qui distribue des bulletins ainsi remplis ou modifiés sera puni d’une amende.
 
@@ -4032,7 +4034,7 @@ Celui qui recueille, remplit ou modifie systématiquement des bulletins de vote 
 
 Celui qui, par des procédés illicites, aura réussi à découvrir dans quel sens un ou plusieurs électeurs usent de leur droit de vote sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-###### Art. 284[^325]
+###### Art. 284[^326]
 
 ## Titre 15 Infractions contre l’autorité publique
 
@@ -4042,19 +4044,19 @@ Celui qui, par des procédés illicites, aura réussi à découvrir dans quel se
 
 <sup>1.</sup> Celui qui, en usant de violence ou de menace, aura empêché une autorité, un membre d’une autorité ou un fonctionnaire de faire un acte entrant dans ses fonctions, les aura contraints à faire un tel acte ou se sera livré à des voies de fait sur eux pendant qu’ils y procédaient, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Les employés des entreprises définies par la loi du 20 décembre 1957 sur les chemins de fer[^326], la loi du 20 mars 2009 sur le transport de voyageurs[^327] et la loi du 19 décembre 2008 sur le transport ferroviaire de marchandises[^328] ainsi que les employés des organisations mandatées conformément à la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^329] et pourvues d’une autorisation de l’Office fédéral des transports sont également considérés comme des fonctionnaires.[^330] [^331]
+Les employés des entreprises définies par la loi du 20 décembre 1957 sur les chemins de fer[^327], la loi du 20 mars 2009 sur le transport de voyageurs[^328] et la loi du 19 décembre 2008 sur le transport ferroviaire de marchandises[^329] ainsi que les employés des organisations mandatées conformément à la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^330] et pourvues d’une autorisation de l’Office fédéral des transports sont également considérés comme des fonctionnaires.[^331] [^332]
 
 <sup>2.</sup> Si l’infraction a été commise par une foule ameutée, tous ceux qui auront pris part à l’attroupement seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^332]
+Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^333]
 
 ### Empêchement d’accomplir un acte officiel
 
-###### Art. 286[^333]
+###### Art. 286[^334]
 
 Celui qui aura empêché une autorité, un membre d’une autorité ou un fonctionnaire d’accomplir un acte entrant dans ses fonctions sera puni d’une peine pécuniaire de 30 jours-amende au plus.
 
-Les employés des entreprises définies par la loi du 20 décembre 1957 sur les chemins de fer[^334], la loi du 20 mars 2009 sur le transport de voyageurs[^335] et la loi du 19 décembre 2008 sur le transport ferroviaire de marchandises[^336] ainsi que les employés des organisations mandatées conformément à la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^337] et pourvues d’une autorisation de l’Office fédéral des transports sont également considérés comme des fonctionnaires. [^338]
+Les employés des entreprises définies par la loi du 20 décembre 1957 sur les chemins de fer[^335], la loi du 20 mars 2009 sur le transport de voyageurs[^336] et la loi du 19 décembre 2008 sur le transport ferroviaire de marchandises[^337] ainsi que les employés des organisations mandatées conformément à la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^338] et pourvues d’une autorisation de l’Office fédéral des transports sont également considérés comme des fonctionnaires. [^339]
 
 ### Usurpation de fonctions
 
@@ -4062,7 +4064,7 @@ Les employés des entreprises définies par la loi du 20 décembre 1957 sur les 
 
 Celui qui, dans un dessein illicite, aura usurpé l’exercice d’une fonction ou le pouvoir de donner des ordres militaires sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-###### Art. 288[^339]
+###### Art. 288[^340]
 
 ### Soustraction d’objets mis sous main de l’autorité
 
@@ -4094,23 +4096,23 @@ Celui qui ne se sera pas conformé à une décision à lui signifiée, sous la m
 
 ###### Art. 293
 
-<sup>1</sup> Celui qui aura livré à la publicité tout ou partie des actes, d’une instruction ou des débats d’une autorité qui sont secrets en vertu de la loi ou d’une décision prise par l’autorité conformément à la loi, sera puni de l’amende.[^340]
+<sup>1</sup> Celui qui aura livré à la publicité tout ou partie des actes, d’une instruction ou des débats d’une autorité qui sont secrets en vertu de la loi ou d’une décision prise par l’autorité conformément à la loi, sera puni de l’amende.[^341]
 
 <sup>2</sup> La complicité est punissable.
 
-<sup>3</sup> L’acte n’est pas punissable si aucun intérêt public ou privé prépondérant ne s’opposait à la publication.[^341]
+<sup>3</sup> L’acte n’est pas punissable si aucun intérêt public ou privé prépondérant ne s’opposait à la publication.[^342]
 
 ### Infraction à l’interdiction d’exercer une activité, à l’interdiction de contact ou à l’interdiction géographique
 
-###### Art. 294[^342]
+###### Art. 294[^343]
 
-<sup>1</sup> Quiconque exerce une activité au mépris de l’interdiction prononcée contre lui en vertu de l’art. 67 du présent code, de l’art. 50 du code pénal militaire du 13 juin 1927 (CPM)[^343] ou de l’art. 16*a* DPMin[^344] est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
+<sup>1</sup> Quiconque exerce une activité au mépris de l’interdiction prononcée contre lui en vertu de l’art. 67 du présent code, de l’art. 50 du code pénal militaire du 13 juin 1927 (CPM)[^344] ou de l’art. 16*a* DPMin[^345] est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Quiconque prend contact avec une ou plusieurs personnes déterminées ou des membres d’un groupe déterminé ou les approche ou fréquente certains lieux au mépris de l’interdiction prononcée contre lui en vertu de l’art. 67*b* du présent code, de l’art. 50*b* CPM ou de l’art. 16*a* DPMin est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
 ### Non-respect de l’assistance de probation ou des règles de conduite
 
-###### Art. 295[^345]
+###### Art. 295[^346]
 
 Quiconque se soustrait à l’assistance de probation ordonnée par le juge ou l’autorité d’exécution ou viole les règles de conduite imposées par le juge ou l’autorité d’exécution est puni de l’amende.
 
@@ -4118,13 +4120,13 @@ Quiconque se soustrait à l’assistance de probation ordonnée par le juge ou l
 
 ### Outrages aux États étrangers
 
-###### Art. 296[^346]
+###### Art. 296[^347]
 
 Celui qui, publiquement, aura outragé un État étranger dans la personne de son chef, dans son gouvernement ou dans la personne d’un de ses agents diplomatiques ou d’un de ses délégués officiels à une conférence diplomatique siégeant en Suisse ou d’un de ses représentants officiels au sein d’une institution interétatique ou de son organisation établie ou siégeant en Suisse, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 ### Outrages à des institutions interétatiques
 
-###### Art. 297[^347]
+###### Art. 297[^348]
 
 Celui qui, publiquement, aura outragé une institution interétatique ou son organisation établie ou siégeant en Suisse dans la personne d’un de ses représentants officiels sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4170,13 +4172,13 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ### Poursuite
 
-###### Art. 302[^348]
+###### Art. 302[^349]
 
 <sup>1</sup> Les crimes et les délits prévus au présent titre ne seront poursuivis que sur décision du Conseil fédéral.
 
 <sup>2</sup> Le Conseil fédéral n’ordonnera la poursuite que si la demande en est faite par le gouvernement de l’État étranger dans les cas prévus à l’art. 296 et par un organe de l’institution interétatique dans les cas visés à l’art. 297. En temps de service actif, il pourra ordonner la poursuite même en l’absence d’une telle requête.
 
-<sup>3</sup> Dans les cas prévus aux art. 296 et 297, l’action pénale se prescrit par deux ans.[^349]
+<sup>3</sup> Dans les cas prévus aux art. 296 et 297, l’action pénale se prescrit par deux ans.[^350]
 
 ## Titre 17 Crimes ou délits contre l’administration de la justice
 
@@ -4208,37 +4210,37 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 ###### Art. 305
 
-<sup>1</sup> Celui qui aura soustrait une personne à une poursuite pénale ou à l’exécution d’une peine ou d’une des mesures prévues aux art. 59 à 61, 63 et 64[^350] sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+<sup>1</sup> Celui qui aura soustrait une personne à une poursuite pénale ou à l’exécution d’une peine ou d’une des mesures prévues aux art. 59 à 61, 63 et 64[^351] sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>1bis</sup> Encourra la même peine celui qui aura soustrait une personne à une poursuite pénale ouverte à l’étranger ou à l’exécution d’une peine privative de liberté ou d’une mesure relevant des art. 59 à 61, 63 ou 64 prononcées à l’étranger pour un des crimes visés à l’art. 101.[^351]
+<sup>1bis</sup> Encourra la même peine celui qui aura soustrait une personne à une poursuite pénale ouverte à l’étranger ou à l’exécution d’une peine privative de liberté ou d’une mesure relevant des art. 59 à 61, 63 ou 64 prononcées à l’étranger pour un des crimes visés à l’art. 101.[^352]
 
 <sup>2</sup> Le juge pourra exempter le délinquant de toute peine si les relations de celui-ci avec la personne par lui favorisée sont assez étroites pour rendre sa conduite excusable.
 
-### Blanchiment d’argent<sup>[^352]</sup>
+### Blanchiment d’argent<sup>[^353]</sup>
 
-###### Art. 305<sup>bis</sup>[^353]
+###### Art. 305<sup>bis</sup>[^354]
 
-1. Celui qui aura commis un acte propre à entraver l’identification de l’origine, la découverte ou la confiscation de valeurs patrimoniales dont il savait ou devait présumer qu’elles provenaient d’un crime ou d’un délit fiscal qualifié, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^354]
+1. Celui qui aura commis un acte propre à entraver l’identification de l’origine, la découverte ou la confiscation de valeurs patrimoniales dont il savait ou devait présumer qu’elles provenaient d’un crime ou d’un délit fiscal qualifié, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^355]
 
-1<sup>bis</sup>. Sont considérées comme un délit fiscal qualifié, les infractions mentionnées à l’art. 186 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^355] et à l’art. 59, al. 1, 1<sup>er</sup> paragraphe, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes[^356], lorsque les impôts soustraits par période fiscale se montent à plus de 300 000 francs.[^357]
+1<sup>bis</sup>. Sont considérées comme un délit fiscal qualifié, les infractions mentionnées à l’art. 186 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^356] et à l’art. 59, al. 1, 1<sup>er</sup> paragraphe, de la loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes[^357], lorsque les impôts soustraits par période fiscale se montent à plus de 300 000 francs.[^358]
 
-<sup>2.</sup> Dans les cas graves, la peine sera une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire de 500 jours-amende au plus est également prononcée.[^358]
+<sup>2.</sup> Dans les cas graves, la peine sera une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire de 500 jours-amende au plus est également prononcée.[^359]
 
 Le cas est grave, notamment lorsque le délinquant:
 
-- a.[^359] agit comme membre d’une organisation criminelle ou terroriste (art. 260<sup>ter</sup>);
-- b. agit comme membre d’une bande formée pour se livrer de manière systématique au blanchiment d’argent[^360];
+- a.[^360] agit comme membre d’une organisation criminelle ou terroriste (art. 260<sup>ter</sup>);
+- b. agit comme membre d’une bande formée pour se livrer de manière systématique au blanchiment d’argent[^361];
 - c. réalise un chiffre d’affaires ou un gain importants en faisant métier de blanchir de l’argent.
 
-<sup>3.</sup> Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’État où elle a été commise.[^361]
+<sup>3.</sup> Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’État où elle a été commise.[^362]
 
-### Défaut de vigilance en matière d’opérations financières et droit de communication<sup>[^362]</sup>
+### Défaut de vigilance en matière d’opérations financières et droit de communication<sup>[^363]</sup>
 
-###### Art. 305<sup>ter</sup>[^363]
+###### Art. 305<sup>ter</sup>[^364]
 
-<sup>1</sup> Celui qui, dans l’exercice de sa profession, aura accepté, gardé en dépôt ou aidé à placer ou à transférer des valeurs patrimoniales appartenant à un tiers et qui aura omis de vérifier l’identité de l’ayant droit économique avec la vigilance que requièrent les circonstances, sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^364]
+<sup>1</sup> Celui qui, dans l’exercice de sa profession, aura accepté, gardé en dépôt ou aidé à placer ou à transférer des valeurs patrimoniales appartenant à un tiers et qui aura omis de vérifier l’identité de l’ayant droit économique avec la vigilance que requièrent les circonstances, sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.[^365]
 
-<sup>2</sup> Les personnes visées à l’al. 1 ont le droit de communiquer au Bureau de communication en matière de blanchiment d’argent de l’Office fédéral de la police les indices fondant le soupçon que des valeurs patrimoniales proviennent d’un crime ou d’un délit fiscal qualifié au sens de l’art. 305<sup>bis</sup>, ch. 1<sup>bis</sup>.[^365]
+<sup>2</sup> Les personnes visées à l’al. 1 ont le droit de communiquer au Bureau de communication en matière de blanchiment d’argent de l’Office fédéral de la police les indices fondant le soupçon que des valeurs patrimoniales proviennent d’un crime ou d’un délit fiscal qualifié au sens de l’art. 305<sup>bis</sup>, ch. 1<sup>bis</sup>.[^366]
 
 ### Fausse déclaration d’une partie en justice
 
@@ -4246,7 +4248,7 @@ Le cas est grave, notamment lorsque le délinquant:
 
 <sup>1</sup> Celui qui, étant partie dans un procès civil, aura donné sur les faits de la cause, après avoir été expressément invité par le juge à dire la vérité et rendu attentif aux suites pénales, une fausse déclaration constituant un moyen de preuve, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Si le déclarant a prêté serment ou s’il a promis solennellement de dire la vérité, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 90 jours-amende au moins.[^366]
+<sup>2</sup> Si le déclarant a prêté serment ou s’il a promis solennellement de dire la vérité, la peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire de 90 jours-amende au moins.[^367]
 
 ### Faux témoignage, faux rapport, fausse traduction en justice
 
@@ -4254,21 +4256,21 @@ Le cas est grave, notamment lorsque le délinquant:
 
 <sup>1</sup> Celui qui, étant témoin, expert, traducteur ou interprète en justice, aura fait une déposition fausse sur les faits de la cause, fourni un constat ou un rapport faux, ou fait une traduction fausse sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Si le déclarant a prêté serment ou s’il a promis solennellement de dire la vérité, la peine sera une peine privative de liberté de six mois à cinq ans.[^367]
+<sup>2</sup> Si le déclarant a prêté serment ou s’il a promis solennellement de dire la vérité, la peine sera une peine privative de liberté de six mois à cinq ans.[^368]
 
-<sup>3</sup> La peine sera une peine pécuniaire si[^368] la fausse déclaration a trait à des faits qui ne peuvent exercer aucune influence sur la décision du juge.
+<sup>3</sup> La peine sera une peine pécuniaire si[^369] la fausse déclaration a trait à des faits qui ne peuvent exercer aucune influence sur la décision du juge.
 
 ### Atténuations de peines
 
 ###### Art. 308
 
-<sup>1</sup> Si l’auteur d’un crime ou d’un délit prévu aux art. 303, 304, 306 et 307 a rectifié sa fausse dénonciation ou sa fausse déclaration de son propre mouvement et avant qu’il en soit résulté un préjudice pour les droits d’autrui, le juge pourra atténuer la peine (art. 48*a*); il pourra aussi exempter le délinquant de toute peine.[^369]
+<sup>1</sup> Si l’auteur d’un crime ou d’un délit prévu aux art. 303, 304, 306 et 307 a rectifié sa fausse dénonciation ou sa fausse déclaration de son propre mouvement et avant qu’il en soit résulté un préjudice pour les droits d’autrui, le juge pourra atténuer la peine (art. 48*a*); il pourra aussi exempter le délinquant de toute peine.[^370]
 
-<sup>2</sup> Si l’auteur d’un crime ou d’un délit prévu aux art. 306 et 307 a fait une déclaration fausse parce que, en disant la vérité, il se serait exposé ou aurait exposé l’un de ses proches à une poursuite pénale, le juge pourra atténuer la peine (art. 48*a*).[^370]
+<sup>2</sup> Si l’auteur d’un crime ou d’un délit prévu aux art. 306 et 307 a fait une déclaration fausse parce que, en disant la vérité, il se serait exposé ou aurait exposé l’un de ses proches à une poursuite pénale, le juge pourra atténuer la peine (art. 48*a*).[^371]
 
 ### Affaires administratives et procédure devant les tribunaux internationaux
 
-###### Art. 309[^371]
+###### Art. 309[^372]
 
 Les art. 306 à 308 sont aussi applicables:
 
@@ -4283,7 +4285,7 @@ Les art. 306 à 308 sont aussi applicables:
 
 <sup>2.</sup> Si l’infraction a été commise par une foule ameutée, tous ceux qui auront pris part à l’attroupement seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^372]
+Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^373]
 
 ### Mutinerie de détenus
 
@@ -4297,9 +4299,9 @@ de contraindre, par la violence ou la menace de violences, un fonctionnaire de l
 
 ou de s’évader en usant de violence,
 
-seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^373]
+seront punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^374]
 
-<sup>2.</sup> Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire de 90 jours-amende au moins.[^374]
+<sup>2.</sup> Ceux d’entre eux qui auront commis des violences contre les personnes ou les propriétés seront punis d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire de 90 jours-amende au moins.[^375]
 
 ## Titre 18 Infractions contre les devoirs de fonction <br>et les devoirs professionnels
 
@@ -4317,15 +4319,15 @@ Le fonctionnaire qui, dans un dessein de lucre, aura perçu des taxes, des émol
 
 ### Gestion déloyale des intérêts publics
 
-###### Art. 314[^375]
+###### Art. 314[^376]
 
-Les membres d’une autorité et les fonctionnaires qui, dans le dessein de se procurer ou de procurer à un tiers un avantage illicite, auront lésé dans un acte juridique les intérêts publics qu’ils avaient mission de défendre seront punis d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^376]
+Les membres d’une autorité et les fonctionnaires qui, dans le dessein de se procurer ou de procurer à un tiers un avantage illicite, auront lésé dans un acte juridique les intérêts publics qu’ils avaient mission de défendre seront punis d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^377]
 
-###### Art. 315 et 316[^377]
+###### Art. 315 et 316[^378]
 
 ### Faux dans les titres commis dans l’exercice de fonctions publiques
 
-###### Art. 317[^378]
+###### Art. 317[^379]
 
 <sup>1.</sup> Les fonctionnaires et les officiers publics qui auront intentionnellement créé un titre faux, falsifié un titre, ou abusé de la signature ou de la marque à la main réelles d’autrui pour fabriquer un titre supposé,
 
@@ -4337,13 +4339,13 @@ seront punis d’une peine privative de liberté de cinq ans au plus ou d’une 
 
 ### Actes non punissables
 
-###### Art. 317<sup>bis</sup>[^379]
+###### Art. 317<sup>bis</sup>[^380]
 
-<sup>1</sup> Quiconque, avec l’autorisation d’un juge, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture ou son identité d’emprunt dans le cadre d’une investigation secrète ou qui, avec l’autorisation du Service de renseignement de la Confédération (SRC) en vertu de l’art. 17 LRens[^380] ou avec l’aval du chef du Département fédéral de la défense, de la protection de la population et des sports (DDPS) en vertu de l’art. 18 LRens, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture ou son identité d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^381]
+<sup>1</sup> Quiconque, avec l’autorisation d’un juge, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture ou son identité d’emprunt dans le cadre d’une investigation secrète ou qui, avec l’autorisation du Service de renseignement de la Confédération (SRC) en vertu de l’art. 17 LRens[^381] ou avec l’aval du chef du Département fédéral de la défense, de la protection de la population et des sports (DDPS) en vertu de l’art. 18 LRens, fabrique, modifie ou utilise des titres pour constituer ou assurer sa couverture ou son identité d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^382]
 
-<sup>2</sup> Celui qui, autorisé à entreprendre une investigation secrète ou chargé par l’autorité compétente en vertu des art. 17 ou 18 LRens, fabrique ou modifie des titres pour constituer ou assurer des couvertures ou des identités d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^382]
+<sup>2</sup> Celui qui, autorisé à entreprendre une investigation secrète ou chargé par l’autorité compétente en vertu des art. 17 ou 18 LRens, fabrique ou modifie des titres pour constituer ou assurer des couvertures ou des identités d’emprunt n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^383]
 
-<sup>3</sup> Celui qui fabrique, modifie ou utilise des titres en exécution de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^383] n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^384]
+<sup>3</sup> Celui qui fabrique, modifie ou utilise des titres en exécution de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^384] n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^385]
 
 ### Faux certificat médical
 
@@ -4363,7 +4365,7 @@ Le fonctionnaire qui aura aidé dans son évasion ou aura laissé s’évader un
 
 ### Violation <br>du secret de fonction
 
-###### Art. 320[^385]
+###### Art. 320[^386]
 
 <sup>1.</sup> Quiconque révèle un secret à lui confié en sa qualité de membre d’une autorité ou de fonctionnaire, ou dont il a eu connaissance à raison de sa charge ou de son emploi ou en tant qu’auxiliaire d’une autorité ou d’un fonctionnaire, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4375,7 +4377,7 @@ La révélation demeure punissable alors même que la charge ou l’emploi ou l�
 
 ###### Art. 321
 
-<sup>1.</sup> Les ecclésiastiques, avocats, défenseurs en justice, notaires, conseils en brevet, contrôleurs astreints au secret professionnel en vertu du code des obligations[^386], médecins, dentistes, chiropraticiens, pharmaciens, sages-femmes, psychologues, infirmiers, physiothérapeutes, ergothérapeutes, diététiciens, optométristes, ostéopathes, ainsi que leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^387]
+<sup>1.</sup> Les ecclésiastiques, avocats, défenseurs en justice, notaires, conseils en brevet, contrôleurs astreints au secret professionnel en vertu du code des obligations[^387], médecins, dentistes, chiropraticiens, pharmaciens, sages-femmes, psychologues, infirmiers, physiothérapeutes, ergothérapeutes, diététiciens, optométristes, ostéopathes, ainsi que leurs auxiliaires, qui auront révélé un secret à eux confié en vertu de leur profession ou dont ils avaient eu connaissance dans l’exercice de celle-ci, seront, sur plainte, punis d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^388]
 
 Seront punis de la même peine les étudiants qui auront révélé un secret dont ils avaient eu connaissance à l’occasion de leurs études.
 
@@ -4383,19 +4385,19 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 
 <sup>2.</sup> La révélation ne sera pas punissable si elle a été faite avec le consentement de l’intéressé ou si, sur la proposition du détenteur du secret, l’autorité supérieure ou l’autorité de surveillance l’a autorisée par écrit.
 
-<sup>3.</sup> Demeurent réservées les dispositions de la législation fédérale et cantonale statuant un droit d’aviser une autorité et de collaborer, une obligation de renseigner une autorité ou une obligation de témoigner en justice.[^388]
+<sup>3.</sup> Demeurent réservées les dispositions de la législation fédérale et cantonale statuant un droit d’aviser une autorité et de collaborer, une obligation de renseigner une autorité ou une obligation de témoigner en justice.[^389]
 
 ### Secret professionnel en matière de recherche sur l’être humain
 
-###### Art. 321<sup>bis</sup>[^389]
+###### Art. 321<sup>bis</sup>[^390]
 
-<sup>1</sup> Celui qui, sans droit, aura révélé un secret professionnel dont il a eu connaissance dans le cadre de son activité pour la recherche sur l’être humain au sens de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^390] sera puni en vertu de l’art. 321.
+<sup>1</sup> Celui qui, sans droit, aura révélé un secret professionnel dont il a eu connaissance dans le cadre de son activité pour la recherche sur l’être humain au sens de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^391] sera puni en vertu de l’art. 321.
 
 <sup>2</sup> Un secret professionnel peut être levé à des fins de recherche sur les maladies humaines et sur la structure et le fonctionnement du corps humain si les conditions posées à l’art. 34 de la loi du 30 septembre 2011 relative à la recherche sur l’être humain sont remplies et que la commission d’éthique compétente a autorisé la levée du secret.
 
 ### Violation du secret des postes et des télécommunications
 
-###### Art. 321<sup>ter</sup>[^391]
+###### Art. 321<sup>ter</sup>[^392]
 
 <sup>1</sup> Celui qui, en sa qualité de fonctionnaire, d’employé ou d’auxiliaire d’une organisation fournissant des services postaux ou de télécommunication, aura transmis à un tiers des renseignements sur les relations postales, le trafic des paiements ou les télécommunications de la clientèle, ouvert un envoi fermé ou cherché à prendre connaissance de son contenu ou encore fourni à un tiers l’occasion de se livrer à un tel acte sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4409,21 +4411,21 @@ La révélation demeure punissable alors même que le détenteur du secret n’e
 
 ### Violation de l’obligation des médias de renseigner
 
-###### Art. 322[^392]
+###### Art. 322[^393]
 
-<sup>1</sup> Les entreprises de médias sont tenues d’indiquer immédiatement et par écrit à toute personne qui le demande l’adresse du siège de l’entreprise et l’identité du responsable de la publication (art. 28, al. 2 et 3).[^393]
+<sup>1</sup> Les entreprises de médias sont tenues d’indiquer immédiatement et par écrit à toute personne qui le demande l’adresse du siège de l’entreprise et l’identité du responsable de la publication (art. 28, al. 2 et 3).[^394]
 
 <sup>2</sup> Les journaux et les périodiques doivent en outre mentionner dans chaque édition l’adresse du siège de l’entreprise de médias, les participations importantes dans d’autres entreprises ainsi que le nom du rédacteur responsable. Lorsqu’un rédacteur n’est responsable que d’une partie du journal ou du périodique, il sera désigné comme rédacteur responsable de cette partie. Un rédacteur responsable sera désigné pour chaque partie du journal ou du périodique.
 
-<sup>3</sup> En cas de violation du présent article, le chef de l’entreprise sera puni de l’amende. La désignation d’une personne interposée comme responsable de la publication (art. 28, al. 2 et 3) est également punissable.[^394]
+<sup>3</sup> En cas de violation du présent article, le chef de l’entreprise sera puni de l’amende. La désignation d’une personne interposée comme responsable de la publication (art. 28, al. 2 et 3) est également punissable.[^395]
 
 ### Défaut d’opposition à une publication constituant une infraction
 
-###### Art. 322<sup>bis</sup>[^395]
+###### Art. 322<sup>bis</sup>[^396]
 
-La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication constituant une infraction[^396] sera punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^397] si, intentionnellement, elle ne s’est pas opposée à la publication. Si elle a agi par négligence, la peine sera l’amende.[^398]
+La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication constituant une infraction[^397] sera punie d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire[^398] si, intentionnellement, elle ne s’est pas opposée à la publication. Si elle a agi par négligence, la peine sera l’amende.[^399]
 
-## Titre 19[^399] Corruption
+## Titre 19[^400] Corruption
 
 ### 1. Corruption d’agents publics suisses
 
@@ -4445,23 +4447,23 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 #### Octroi d’un avantage
 
-###### Art. 322<sup>quinquies</sup>[^400]
+###### Art. 322<sup>quinquies</sup>[^401]
 
 Quiconque offre, promet ou octroie un avantage indu à un membre d’une autorité judiciaire ou autre, à un fonctionnaire, à un expert, un traducteur ou un interprète commis par une autorité, à un arbitre ou à un militaire, en faveur de cette personne ou d’un tiers, pour qu’il accomplisse les devoirs de sa charge est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.**<br>**
 
 #### Acceptation d’un avantage
 
-###### Art. 322<sup>sexies</sup>[^401]
+###### Art. 322<sup>sexies</sup>[^402]
 
 Quiconque, en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre, sollicite, se fait promettre ou accepte un avantage indu, en sa faveur ou en faveur d’un tiers, pour accomplir les devoirs de sa charge est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-### 2. Corruption d’agents publics étrangers<sup>[^402]</sup>
+### 2. Corruption d’agents publics étrangers<sup>[^403]</sup>
 
 ###### Art. 322<sup>septies</sup>
 
 Celui qui aura offert, promis ou octroyé un avantage indu à une personne agissant pour un État étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, ou en tant qu’arbitre ou militaire, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation,
 
-celui qui, agissant pour un État étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, en tant qu’arbitre ou militaire, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation,[^403]
+celui qui, agissant pour un État étranger ou une organisation internationale en tant que membre d’une autorité judiciaire ou autre, en tant que fonctionnaire, en tant qu’expert, traducteur ou interprète commis par une autorité, en tant qu’arbitre ou militaire, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité officielle et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation,[^404]
 
 sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire*.*
 
@@ -4469,7 +4471,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 #### Corruption privée active
 
-###### Art. 322<sup>octies</sup>[^404]
+###### Art. 322<sup>octies</sup>[^405]
 
 <sup>1</sup> Quiconque offre, promet ou octroie un avantage indu à un employé, un associé, un mandataire ou un autre auxiliaire d’autrui dans le secteur privé, en faveur de cette personne ou d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui est contraire à ses devoirs ou dépend de son pouvoir d’appréciation est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4477,7 +4479,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 #### Corruption privée passive
 
-###### Art. 322<sup>novies</sup>[^405]
+###### Art. 322<sup>novies</sup>[^406]
 
 <sup>1</sup> Quiconque, en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant qu’autre auxiliaire d’autrui dans le secteur privé, sollicite, se fait promettre ou accepte, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui est contraire à ses devoirs ou dépend de son pouvoir d’appréciation est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -4485,7 +4487,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 ### 4. Dispositions communes
 
-###### Art. 322<sup>decies</sup>[^406]
+###### Art. 322<sup>decies</sup>[^407]
 
 <sup>1</sup>
 
@@ -4496,19 +4498,19 @@ Ne constituent pas des avantages indus:
 
 <sup>2</sup> Les particuliers qui accomplissent des tâches publiques sont assimilés aux agents publics.
 
-## Titre 20[^407] Contraventions à des dispositions du droit fédéral
+## Titre 20[^408] Contraventions à des dispositions du droit fédéral
 
 ### Inobservation par le débiteur des règles de la procédure de poursuite pour dettes ou de faillite
 
-###### Art. 323[^408]
+###### Art. 323[^409]
 
-Seront punis de l’amende:[^409]
+Seront punis de l’amende:[^410]
 
-<sup>1.</sup> Le débiteur qui, avisé conformément à la loi, n’aura pas assisté en personne à une saisie ou à une prise d’inventaire et ne s’y sera pas fait représenter (art. 91, al. 1, ch. 1, 163, al. 2, 345, al. 1,[^410] LP[^411]);
+<sup>1.</sup> Le débiteur qui, avisé conformément à la loi, n’aura pas assisté en personne à une saisie ou à une prise d’inventaire et ne s’y sera pas fait représenter (art. 91, al. 1, ch. 1, 163, al. 2, 345, al. 1,[^411] LP[^412]);
 
 <sup>2.</sup> Le débiteur qui, lors d’une saisie ou de l’exécution d’un séquestre, n’aura pas indiqué jusqu’à due concurrence tous les biens qui lui appartiennent, même ceux qui ne sont pas en sa possession, ainsi que ses créances et autres droits contre des tiers (art. 91, al. 1, ch. 2 et art. 275 LP);
 
-<sup>3.</sup> Le débiteur qui, lors d’une prise d’inventaire, n’aura pas indiqué de façon complète tous les biens qui lui appartiennent, même ceux qui ne sont pas en sa possession, ainsi que ses créances et autres droits contre des tiers (art. 163, al. 2, 345, al. 1,[^412] LP);
+<sup>3.</sup> Le débiteur qui, lors d’une prise d’inventaire, n’aura pas indiqué de façon complète tous les biens qui lui appartiennent, même ceux qui ne sont pas en sa possession, ainsi que ses créances et autres droits contre des tiers (art. 163, al. 2, 345, al. 1,[^413] LP);
 
 <sup>4.</sup> Le failli qui n’aura pas indiqué tous ses biens à l’office des faillites, ou ne les aura pas mis à sa disposition (art. 222, al. 1, LP);
 
@@ -4516,11 +4518,11 @@ Seront punis de l’amende:[^409]
 
 ### Inobservation par un tiers des règles de la procédure de poursuite pour dettes ou de faillite ou de la procédure concordataire
 
-###### Art. 324[^413]
+###### Art. 324[^414]
 
 Seront punis de l’amende:
 
-<sup>1.</sup> Toute personne adulte qui n’aura pas indiqué à l’office des faillites tous les biens d’un failli décédé ou en fuite avec lequel elle faisait ménage commun, ou ne les aura pas mis à la disposition de l’office (art. 222, al. 2, LP[^414]);
+<sup>1.</sup> Toute personne adulte qui n’aura pas indiqué à l’office des faillites tous les biens d’un failli décédé ou en fuite avec lequel elle faisait ménage commun, ou ne les aura pas mis à la disposition de l’office (art. 222, al. 2, LP[^415]);
 
 <sup>2.</sup> Le débiteur d’un failli qui ne se sera pas annoncé dans le délai légal (art. 232, al. 2, ch. 3, LP);
 
@@ -4528,7 +4530,7 @@ Seront punis de l’amende:
 
 <sup>4.</sup> Celui qui, en qualité de créancier gagiste, détient des biens appartenant à un failli et qui ne les aura pas remis aux liquidateurs à l’expiration du délai légal (art. 324, al. 2, LP);
 
-<sup>5.</sup> Le tiers qui aura contrevenu à son obligation de renseigner et de remettre les objets conformément aux art. 57*a*, al 1, 91, al. 4, 163, al. 2, 222, al. 4, et 345, al. 1, [^415] de la LP.
+<sup>5.</sup> Le tiers qui aura contrevenu à son obligation de renseigner et de remettre les objets conformément aux art. 57*a*, al 1, 91, al. 4, 163, al. 2, 222, al. 4, et 345, al. 1, [^416] de la LP.
 
 ### Inobservation des prescriptions légales sur la comptabilité
 
@@ -4542,33 +4544,33 @@ sera puni d’une amende.
 
 ### Inobservation des prescriptions légales relatives à l’établissement d’un rapport sur les paiements effectués au profit de gouvernements
 
-###### Art. 325<sup>bis</sup>[^416]
+###### Art. 325<sup>bis</sup>[^417]
 
 Est puni de l’amende quiconque, intentionnellement:
 
-- a. donne de fausses indications dans le rapport sur les paiements effectués au profit de gouvernements visé à l’art. 964*d* CO[^417], ou omet totalement ou partiellement d’établir ce rapport;
+- a. donne de fausses indications dans le rapport sur les paiements effectués au profit de gouvernements visé à l’art. 964*d* CO[^418], ou omet totalement ou partiellement d’établir ce rapport;
 - b. contrevient à l’obligation de tenue et de conservation des rapports sur les paiements effectués au profit de gouvernements visée à l’art. 964*h* CO.
 
 ### Inobservation des prescriptions relatives à l’établissement d’autres rapports
 
-###### Art. 325<sup>ter</sup>[^418]
+###### Art. 325<sup>ter</sup>[^419]
 
 <sup>1</sup>
 
 Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
-- a. donne de fausses indications dans les rapports visés aux art. 964*a*, 964*b* et 964*l* CO[^419] ou omet d’établir ces rapports;
+- a. donne de fausses indications dans les rapports visés aux art. 964*a*, 964*b* et 964*l* CO[^420] ou omet d’établir ces rapports;
 - b. contrevient à l’obligation de conservation et de documentation des rapports visée aux art. 964*c* et 964*l* CO.
 
 <sup>2</sup> Quiconque agit par négligence est puni d’une amende de 50 000 francs au plus.
 
 ### Inobservation des prescriptions légales sur la protection des locataires d’habitations et de locaux commerciaux
 
-###### Art. 325<sup>quater</sup>[^420]
+###### Art. 325<sup>quater</sup>[^421]
 
 Celui qui, en menaçant le locataire de désavantages tels que la résiliation du bail, l’aura empêché ou aura tenté de l’empêcher de contester le montant du loyer ou d’autres prétentions du bailleur,
 
-celui qui aura dénoncé le bail parce que le locataire sauvegarde ou se propose de sauvegarder les droits que lui confère le CO[^421],
+celui qui aura dénoncé le bail parce que le locataire sauvegarde ou se propose de sauvegarder les droits que lui confère le CO[^422],
 
 celui qui, de manière illicite, aura appliqué ou tenté d’appliquer un loyer ou aura fait valoir ou tenté de faire valoir d’autres prétentions à la suite de l’échec de la tentative de conciliation ou à la suite d’une décision judiciaire,
 
@@ -4576,15 +4578,15 @@ sera, sur plainte du locataire, puni d’une amende.
 
 ### Personnes morales, sociétés commerciales et entreprises individuelles
 
-#### 1. ...
+#### 1. …
 
-###### Art. 326[^422]
+###### Art. 326[^423]
 
-#### 2. Dans le cas de l’art. 325<sup>quater</sup>[^423]
+#### 2. Dans le cas de l’art. 325<sup>quater</sup>[^424]
 
-###### Art. 326<sup>bis</sup>[^424]
+###### Art. 326<sup>bis</sup>[^425]
 
-<sup>1</sup> Si l’une des infractions prévues à l’art. 325<sup>quater</sup> est commise dans la gestion d’une personne morale, d’une société en nom collectif, d’une société en commandite ou d’une entreprise en raison individuelle[^425], ou de quelque autre manière dans l’exercice d’une activité pour un tiers, les dispositions pénales sont applicables aux personnes physiques qui ont commis l’infraction.[^426]
+<sup>1</sup> Si l’une des infractions prévues à l’art. 325<sup>quater</sup> est commise dans la gestion d’une personne morale, d’une société en nom collectif, d’une société en commandite ou d’une entreprise en raison individuelle[^426], ou de quelque autre manière dans l’exercice d’une activité pour un tiers, les dispositions pénales sont applicables aux personnes physiques qui ont commis l’infraction.[^427]
 
 <sup>2</sup> Le chef d’entreprise ou l’employeur, le mandant ou le représenté qui a connaissance de l’infraction ou qui en a eu connaissance après coup et qui, bien qu’il en ait eu la possibilité omet de la prévenir ou d’en supprimer les effets, encourt la même peine que l’auteur.
 
@@ -4592,7 +4594,7 @@ sera, sur plainte du locataire, puni d’une amende.
 
 ### Contravention aux dispositions concernant les raisons de commerce et les noms
 
-###### Art. 326<sup>ter</sup>[^427]
+###### Art. 326<sup>ter</sup>[^428]
 
 Celui qui, pour désigner une succursale ou un sujet inscrit au registre du commerce, utilise une dénomination non conforme à cette inscription et de nature à induire en erreur,
 
@@ -4600,36 +4602,36 @@ celui qui, pour désigner une succursale ou un sujet non inscrits au registre du
 
 celui qui crée l’illusion qu’un sujet étranger non inscrit au registre du commerce a son siège ou une succursale en Suisse,
 
-est puni d’une amende[^428].
+est puni d’une amende[^429].
 
 ### Faux renseignements émanant d’une institution de prévoyance en faveur du personnel
 
-###### Art. 326<sup>quater</sup> [^429]
+###### Art. 326<sup>quater</sup> [^430]
 
 Celui qui, en sa qualité d’organe d’une institution de prévoyance en faveur du personnel, est tenu légalement de renseigner les bénéficiaires et les autorités de surveillance et ne le fait pas ou donne des renseignements contraires à la vérité sera puni d’une amende.
 
 ### Violation des obligations d’annoncer l’ayant droit économique des actions ou des parts sociales
 
-###### Art. 327[^430]
+###### Art. 327[^431]
 
-Est puni d’une amende quiconque contrevient intentionnellement aux obligations prévues aux art. 697*j*, al. 1 à 4, ou 790*a*, al. 1 à 4, du code des obligations[^431] d’annoncer l’ayant droit économique des actions ou des parts sociales.
+Est puni d’une amende quiconque contrevient intentionnellement aux obligations prévues aux art. 697*j*, al. 1 à 4, ou 790*a*, al. 1 à 4, du code des obligations[^432] d’annoncer l’ayant droit économique des actions ou des parts sociales.
 
 ### Violation des obligations du droit des sociétés sur la tenue de listes et registres
 
-###### Art. 327a[^432]
+###### Art. 327a[^433]
 
 Est puni d’une amende quiconque, intentionnellement, ne tient pas conformément aux prescriptions l’un des registres suivants ou viole les obligations du droit des sociétés y relatives:
 
-- a. pour une société anonyme: le registre des actions au sens de l’art. 686, al. 1 à 3 et 5, du code des obligations[^433] ou la liste des ayants droit économiques des actions au sens de l’art. 697*l* du code des obligations;
+- a. pour une société anonyme: le registre des actions au sens de l’art. 686, al. 1 à 3 et 5, du code des obligations[^434] ou la liste des ayants droit économiques des actions au sens de l’art. 697*l* du code des obligations;
 - b. pour une société à responsabilité limitée: le registre des parts sociales au sens de l’art. 790, al. 1 à 3 et 5, du code des obligations ou la liste des ayants droit économiques des parts sociales au sens de l’art. 790*a,* al. 5, du code des obligations en relation avec l’art. 697*l* du code des obligations;
 - c. pour une société coopérative: la liste des associés au sens de l’art. 837, al. 1 et 2, du code des obligations;
-- d. pour une société d’investissement à capital variable (art. 36 de la loi du 23 juin 2006 sur les placements collectifs[^434]): le registre des actionnaires entrepreneurs ou la liste des ayants droit économiques des actions d’actionnaires entrepreneurs au sens de l’art. 46, al. 3, de la loi du 23 juin 2006 sur les placements collectifs.
+- d. pour une société d’investissement à capital variable (art. 36 de la loi du 23 juin 2006 sur les placements collectifs[^435]): le registre des actionnaires entrepreneurs ou la liste des ayants droit économiques des actions d’actionnaires entrepreneurs au sens de l’art. 46, al. 3, de la loi du 23 juin 2006 sur les placements collectifs.
 
 ### Inobservation des obligations applicables aux associations
 
-###### Art. 327b[^435]
+###### Art. 327b[^436]
 
-Quiconque, intentionnellement, viole les obligations des associations prévues aux art. 61*a* et 69, al. 2, du code civil[^436] est puni d’une amende.
+Quiconque, intentionnellement, viole les obligations des associations prévues aux art. 61*a* et 69, al. 2, du code civil[^437] est puni d’une amende.
 
 ### Contrefaçon de valeurs postales sans dessein de faux
 
@@ -4641,7 +4643,7 @@ celui qui aura importé ou aura mis en vente ou en circulation de tels fac-simil
 
 sera puni d’une amende.
 
-2.[^437] Les contrefaçons seront confisquées.
+2.[^438] Les contrefaçons seront confisquées.
 
 ### Violation de secrets militaires
 
@@ -4655,21 +4657,21 @@ sera puni d’une amende.
 
 ###### Art. 330
 
-Celui qui, d’une manière illicite, aura vendu ou acquis, donné ou reçu en gage, consommé, fait disparaître, détruit ou mis hors d’usage des objets séquestrés ou réquisitionnés par l’administration de l’armée dans l’intérêt de la défense nationale sera puni de l’amende.[^438]
+Celui qui, d’une manière illicite, aura vendu ou acquis, donné ou reçu en gage, consommé, fait disparaître, détruit ou mis hors d’usage des objets séquestrés ou réquisitionnés par l’administration de l’armée dans l’intérêt de la défense nationale sera puni de l’amende.[^439]
 
 ### Port indu de l’uniforme militaire
 
 ###### Art. 331
 
-Celui qui aura porté d’une manière illicite l’uniforme de l’armée suisse sera puni de l’amende.[^439]
+Celui qui aura porté d’une manière illicite l’uniforme de l’armée suisse sera puni de l’amende.[^440]
 
 ### Défaut d’avis en cas de trouvaille
 
-###### Art. 332[^440]
+###### Art. 332[^441]
 
-Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720*a*, et 725, al. 1, du code civil suisse[^441], sera puni de l’amende.
+Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720*a*, et 725, al. 1, du code civil suisse[^442], sera puni de l’amende.
 
-# Livre 3[^442] Entrée en vigueur et application du code pénal
+# Livre 3[^443] Entrée en vigueur et application du code pénal
 
 ## Titre 1 Relation entre le code pénal et les lois fédérales et cantonales
 
@@ -4687,7 +4689,7 @@ Dans les autres lois fédérales:
 - b. l’emprisonnement est remplacé par une peine privative de liberté de trois ans au plus ou par une peine pécuniaire;
 - c. l’emprisonnement de moins de six mois est remplacé par la peine pécuniaire, un mois d’emprisonnement valant 30 jours-amende d’au maximum 3000 francs.
 
-<sup>3</sup> L’infraction passible de l’amende ou des arrêts, ou de l’amende exclusivement, est une contravention. Les art. 106 et 107 sont applicables. Est réservé l’art. 8 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^443]. L’infraction passible, en vertu d’une autre loi fédérale entrée en vigueur avant 1942, d’une peine d’emprisonnement ne dépassant pas trois mois est également une contravention.
+<sup>3</sup> L’infraction passible de l’amende ou des arrêts, ou de l’amende exclusivement, est une contravention. Les art. 106 et 107 sont applicables. Est réservé l’art. 8 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^444]. L’infraction passible, en vertu d’une autre loi fédérale entrée en vigueur avant 1942, d’une peine d’emprisonnement ne dépassant pas trois mois est également une contravention.
 
 <sup>4</sup> Sont réservées les durées des peines qui dérogent à l’al. 2, les montants des amendes qui dérogent à l’art. 106, ainsi que l’art. 41.
 
@@ -4720,32 +4722,32 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition modifié
 
 <sup>2</sup> Ils peuvent édicter des sanctions pour les infractions au droit administratif et au droit de procédure cantonaux.
 
-## Titre 2 ...
+## Titre 2 …
 
-###### Art. 336 à 338[^444]
+###### Art. 336 à 338[^445]
 
-## Titre 3 ...
+## Titre 3 …
 
-###### Art. 339 à 348[^445]
+###### Art. 339 à 348[^446]
 
-## Titre 4 Entraide en matière de police[^446]
+## Titre 4 Entraide en matière de police[^447]
 
-###### Art. 349[^447]
+###### Art. 349[^448]
 
 ### 1. Protection des données personnelles
 
 #### a. Bases juridiques
 
-###### Art. 349a[^448]
+###### Art. 349a[^449]
 
-Les autorités fédérales compétentes ne sont en droit de communiquer des données personnelles que s’il existe une base légale au sens de l’art. 7 de la loi du 28 septembre 2018 sur la protection des données Schengen (LPDS)[^449] ou dans les cas suivants:
+Les autorités fédérales compétentes ne sont en droit de communiquer des données personnelles que s’il existe une base légale au sens de l’art. 7 de la loi du 28 septembre 2018 sur la protection des données Schengen (LPDS)[^450] ou dans les cas suivants:
 
 - a. la communication de données personnelles est nécessaire pour protéger la vie ou l’intégrité corporelle de la personne concernée ou d’un tiers;
 - b. la personne concernée a rendu ses données personnelles accessibles à tout un chacun et ne s’est pas expressément opposée à la communication.
 
 #### b. Égalité de traitement
 
-###### Art. 349b[^450]
+###### Art. 349b[^451]
 
 <sup>1</sup> La communication de données personnelles aux autorités compétentes des États qui sont liés à la Suisse par l’un des accords d’association à Schengen (États Schengen) ne doit pas être soumise à des règles de protection des données personnelles plus strictes que celles prévues pour la communication aux autorités pénales suisses.
 
@@ -4753,7 +4755,7 @@ Les autorités fédérales compétentes ne sont en droit de communiquer des donn
 
 #### c. Communication de données personnelles à un État tiers ou à un organisme international
 
-###### Art. 349c[^451]
+###### Art. 349c[^452]
 
 <sup>1</sup> Aucune donnée personnelle ne peut être communiquée à l’autorité compétente d’un État qui n’est pas lié à la Suisse par l’un des accords d’association à Schengen (État tiers) ou à un organisme international si la personnalité de la personne concernée devait s’en trouver gravement menacée, notamment du fait de l’absence d’un niveau de protection adéquat.
 
@@ -4780,7 +4782,7 @@ En dérogation à l’al. 1, des données personnelles peuvent être communiqué
 
 #### d. Communication de données personnelles provenant d’un État Schengen à un État tiers ou à un organisme international
 
-###### Art. 349d[^452]
+###### Art. 349d[^453]
 
 <sup>1</sup>
 
@@ -4801,7 +4803,7 @@ En dérogation à l’al. 1, let. b, des données personnelles peuvent être com
 
 #### e. Communication de données personnelles à un destinataire établi dans un État tiers
 
-###### Art. 349e[^453]
+###### Art. 349e[^454]
 
 <sup>1</sup>
 
@@ -4820,7 +4822,7 @@ Si des données personnelles ne peuvent pas être communiquées à l’autorité
 
 #### f. Exactitude des données personnelles
 
-###### Art. 349f[^454]
+###### Art. 349f[^455]
 
 <sup>1</sup> L’autorité compétente rectifie sans retard les données personnelles inexactes.
 
@@ -4839,14 +4841,14 @@ Elle communique en outre au destinataire toute information permettant de disting
 
 #### g. Vérification de la licéité du traitement
 
-###### Art. 349g[^455]
+###### Art. 349g[^456]
 
 <sup>1</sup>
 
 La personne concernée peut requérir du préposé qu’il vérifie si les éventuelles données la concernant sont traitées licitement dans les cas suivants:
 
-- a. son droit d’être informée d’un échange de données la concernant est restreint ou différé (art. 18*a*et 18*b*de la loi fédérale du 19 juin 1992 sur la protection des données[^456]);
-- b. son droit d’accès est rejeté, restreint ou différé (art. 17 et 18 LPDS[^457]);
+- a. son droit d’être informée d’un échange de données la concernant est restreint ou différé (art. 18*a*et 18*b*de la loi fédérale du 19 juin 1992 sur la protection des données[^457]);
+- b. son droit d’accès est rejeté, restreint ou différé (art. 17 et 18 LPDS[^458]);
 - c. son droit de demander la rectification, la destruction ou l’effacement de données la concernant est rejeté partiellement ou totalement (art. 19, al. 2, let. a, LPDS).
 
 <sup>2</sup> Une vérification ne peut être effectuée qu’à l’encontre d’une autorité fédérale assujettie à la surveillance du préposé.
@@ -4859,9 +4861,9 @@ La personne concernée peut requérir du préposé qu’il vérifie si les éven
 
 #### h. Enquête
 
-###### Art. 349h[^458]
+###### Art. 349h[^459]
 
-<sup>1</sup> La personne concernée qui rend vraisemblable qu’un échange de données personnelles la concernant pourrait être contraire à des prescriptions de protection des données personnelles peut demander au préposé l’ouverture d’une enquête au sens de l’art. 22 LPDS[^459].
+<sup>1</sup> La personne concernée qui rend vraisemblable qu’un échange de données personnelles la concernant pourrait être contraire à des prescriptions de protection des données personnelles peut demander au préposé l’ouverture d’une enquête au sens de l’art. 22 LPDS[^460].
 
 <sup>2</sup> Une enquête ne peut être ouverte qu’à l’encontre d’une autorité fédérale assujettie à la surveillance du préposé.<br>
 
@@ -4871,7 +4873,7 @@ La personne concernée peut requérir du préposé qu’il vérifie si les éven
 
 ### 2. Collaboration avec INTERPOL
 
-#### a. Compétence[^460]
+#### a. Compétence[^461]
 
 ###### Art. 350
 
@@ -4879,7 +4881,7 @@ La personne concernée peut requérir du préposé qu’il vérifie si les éven
 
 <sup>2</sup> Il lui appartient de procéder à des échanges d’informations entre les autorités fédérales et cantonales de poursuite pénale d’une part et les bureaux centraux nationaux d’autres États et le Secrétariat général d’INTERPOL d’autre part.
 
-#### b. Tâches[^461]
+#### b. Tâches[^462]
 
 ###### Art. 351
 
@@ -4891,375 +4893,123 @@ La personne concernée peut requérir du préposé qu’il vérifie si les éven
 
 <sup>4</sup> En vue de prévenir ou d’élucider des infractions, l’Office fédéral de la police peut recevoir des informations provenant de particuliers ou donner des informations à des particuliers, si cela est dans l’intérêt de la personne concernée et si celle-ci y a consenti ou que les circonstances permettent de présumer un tel consentement.
 
-#### c. Protection des données[^462]
+#### c. Protection des données[^463]
 
 ###### Art. 352
 
-<sup>1</sup> Les échanges d’informations relevant de la police criminelle s’effectuent conformément aux principes de la loi du 20 mars 1981 sur l’entraide pénale internationale[^463] et conformément aux statuts et aux règlements d’INTERPOL que le Conseil fédéral aura déclarés applicables.
+<sup>1</sup> Les échanges d’informations relevant de la police criminelle s’effectuent conformément aux principes de la loi du 20 mars 1981 sur l’entraide pénale internationale[^464] et conformément aux statuts et aux règlements d’INTERPOL que le Conseil fédéral aura déclarés applicables.
 
-<sup>2</sup> La loi fédérale du 19 juin 1992 sur la protection des données[^464] régit les échanges d’informations opérés en vue de rechercher des personnes disparues et d’identifier des inconnus de même que ceux qui sont effectués à des fins administratives.
+<sup>2</sup> La loi fédérale du 19 juin 1992 sur la protection des données[^465] régit les échanges d’informations opérés en vue de rechercher des personnes disparues et d’identifier des inconnus de même que ceux qui sont effectués à des fins administratives.
 
 <sup>3</sup> L’Office fédéral de la police peut transmettre des informations directement aux bureaux centraux nationaux d’autres pays si l’État destinataire est soumis aux prescriptions d’INTERPOL en matière de protection des données.
 
-#### d. Aides financières et indemnités[^465]
+#### d. Aides financières et indemnités[^466]
 
 ###### Art. 353
 
 La Confédération peut accorder à INTERPOL des aides financières et des indemnités.
 
-### 3. Collaboration à des fins d’identification de personnes[^466]
+### 3. Collaboration à des fins d’identification de personnes
 
-###### Art. 354
+###### Art. 354[^467]
 
-<sup>1</sup> Le département compétent enregistre et répertorie les données signalétiques relevées et transmises par des autorités cantonales, fédérales ou étrangères dans le cadre de poursuites pénales ou dans l’accomplissement d’autres tâches légales. Afin d’identifier une personne recherchée ou inconnue, il compare ces données entre elles.
+<sup>1</sup> Le département compétent enregistre et répertorie les données signalétiques biométriques relevées et transmises par des autorités cantonales, fédérales ou étrangères dans le cadre de poursuites pénales ou dans l’accomplissement d’autres tâches légales. Afin d’identifier une personne recherchée ou inconnue, il peut comparer ces données entre elles.
 
 <sup>2</sup>
 
-Les autorités suivantes peuvent comparer et traiter des données en vertu de l’al. 1:
+Les autorités suivantes peuvent comparer et traiter des données saisies en vertu de l’al. 1:
 
-- a. centre de calcul du Département fédéral de justice et police;
-- b. Office fédéral de la police;
-- c. postes frontière;
-- d. autorités de police des cantons;
-- e.[^467] Secrétariat d’État aux migrations (SEM).
+- a. l’Office fédéral de la police;
+- b. le Secrétariat d’État aux migrations (SEM);
+- c. l’Office fédéral de la justice;
+- d. l’Office fédéral de la douane et de la sécurité des frontières[^468];
+- e. les représentations suisses à l’étranger compétentes en matière d’octroi de visas;
+- f. le Service de renseignements de la Confédération;
+- g. les autorités de police des cantons;
+- h. les services cantonaux des migrations.[^469]
 
-<sup>3</sup> Les données personnelles se rapportant aux données signalétiques visées à l’al. 1 sont traitées dans des systèmes d’information séparés, à savoir les systèmes régis par la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^468], la loi fédérale du 26 juin 1998 sur l’asile[^469] et la loi fédérale du 16 décembre 2005 sur les étrangers[^470]. Le système d’information fondé sur les profils d’ADN est régi par la loi fédérale du 20 juin 2003 sur les profils d’ADN[^471].[^472]
+<sup>3</sup> Les données personnelles se rapportant aux données visées à l’al. 1 sont traitées dans des systèmes d’information séparés, à savoir les systèmes régis par la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération<sup>[^470]</sup>, la loi du 26 juin 1998 sur l’asile<sup>[^471]</sup>, la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration<sup>[^472]</sup> et la loi du 18 mars 2005 sur les douanes[^473].
 
 <sup>4</sup>
 
-Le Conseil fédéral:
+Elles peuvent être utilisées:
 
-- a. règle les modalités, notamment la responsabilité en matière de traitement des données, les catégories de données saisies, la durée de conservation de ces données et la collaboration avec les cantons;
-- b. désigne les autorités qui peuvent introduire et consulter les données personnelles en ligne et les autorités auxquelles des données peuvent être communiquées cas par cas;
-- c. règle les droits de procédure des personnes concernées, notamment la consultation de leurs données ainsi que leur rectification, leur archivage et leur destruction;
-- d.[^473] règle la transmission des données signalétiques par les autorités fédérales compétentes et les cantons.
+- a. jusqu’à l’expiration du délai fixé pour l’effacement des profils d’ADN par les art. 16 à 19 de la loi du 20 juin 2003 sur les profils d’ADN[^474], ou
+- b. en cas de condamnation pour contravention, pendant les 5 ans suivant le paiement d’une amende ou l’exécution d’une peine privative de liberté de substitution.[^475]
 
-<sup>5</sup> Le SEM ou l’Office fédéral de la police (fedpol) peut transmettre de manière automatisée les données à la partie nationale du Système d’information Schengen (N-SIS) et au Système d’information Schengen (SIS) aux fins de signalements dans le SIS.[^474]
+<sup>5</sup> Le Conseil fédéral fixe les modalités, notamment la durée de conservation des données enregistrées en dehors d’une procédure pénale, la procédure à suivre pour effacer les données et la collaboration avec les cantons. Il règle la transmission des données signalétiques par les autorités fédérales compétentes et les cantons.[^476]
 
-### 4. ...
+<sup>6</sup> Le SEM ou l’Office fédéral de la police (fedpol) peut transmettre de manière automatisée les données à la partie nationale du Système d’information Schengen (N-SIS) et au Système d’information Schengen (SIS) aux fins de signalements dans le SIS.[^477]
 
-###### Art. 355[^475]
+### 4. …
+
+###### Art. 355[^478]
 
 ### 5. Collaboration avec Europol
 
-#### a. Échange de données[^476]
+#### a. Échange de données[^479]
 
-###### Art. 355a[^477]
+###### Art. 355a[^480]
 
-<sup>1</sup> Fedpol et le Service de renseignement de la Confédération (SRC) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^478]
+<sup>1</sup> Fedpol et le Service de renseignement de la Confédération (SRC) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^481]
 
-<sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^479].
+<sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^482].
 
 <sup>3</sup> Lorsqu’il transmet des données à Europol, l’Office fédéral de la police lui notifie leur finalité ainsi que toute restriction de traitement à laquelle il est lui-même soumis par le droit fédéral ou le droit cantonal.
 
-<sup>4</sup> Les échanges de données personnelles avec Europol sont assimilés à un échange avec une autorité compétente d’un État Schengen (art. 349*b*).[^480]
+<sup>4</sup> Les échanges de données personnelles avec Europol sont assimilés à un échange avec une autorité compétente d’un État Schengen (art. 349*b*).[^483]
 
-#### b. Extension du mandat[^481]
+#### b. Extension du mandat[^484]
 
-###### Art. 355b[^482]
+###### Art. 355b[^485]
 
-Le Conseil fédéral est autorisé à convenir avec Europol d’une modification du champ d’application du mandat, dans le cadre de l’art. 3, par. 3, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^483].
+Le Conseil fédéral est autorisé à convenir avec Europol d’une modification du champ d’application du mandat, dans le cadre de l’art. 3, par. 3, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^486].
 
 ### 5<sup>bis</sup>. Coopération dans le cadre des accords d’association à Schengen
 
 #### Droit applicable.
 
-###### Art. 355c[^484]
+###### Art. 355c[^487]
 
-Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen[^485] en conformité avec la législation nationale.
+Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen[^488] en conformité avec la législation nationale.
 
-### 5<sup>ter</sup> ...
+### 5<sup>ter</sup> …
 
-###### Art. 355d[^486]
+###### Art. 355d[^489]
 
 ### 5<sup>quater</sup>. Bureau SIRENE
 
-###### Art. 355e[^487]
+###### Art. 355e[^490]
 
-<sup>1</sup> Fedpol gère le service centralisé responsable de l’échange d’informations supplémentaires avec les États Schengen (bureau SIRENE).[^488]
+<sup>1</sup> Fedpol gère le service centralisé responsable de l’échange d’informations supplémentaires avec les États Schengen (bureau SIRENE).[^491]
 
 <sup>2</sup> Le bureau SIRENE est l’autorité de contact, de coordination et de consultation pour l’échange d’informations en relation avec les signalements figurant dans le SIS. Il contrôle l’admissibilité formelle des signalements nationaux et étrangers dans le SIS.
 
-###### Art. 355fet 355g[^489]
+###### Art. 355fet 355g[^492]
 
-###### Art. 356 à 361[^490]
+###### Art. 356 à 361[^493]
 
 ### 6. Avis concernant la pornographie
 
-###### Art. 362[^491]
+###### Art. 362[^494]
 
 Lorsqu’une autorité d’instruction constate que des objets pornographiques (art. 197, al. 4) ont été fabriqués sur le territoire d’un État étranger ou qu’ils ont été importés, elle en informe immédiatement le service central institué par la Confédération en vue de la répression de la pornographie.
 
-## Titre 5 ...
+## Titre 5 …
 
-###### Art. 363[^492]
+###### Art. 363[^495]
 
-###### Art. 364[^493]
+###### Art. 364[^496]
 
-## Titre 6 Casier judiciaire
+## Titre 6 …
 
-### But
+###### Art. 365 à 369[^497]
 
-###### Art. 365
+###### Art. 369a[^498]
 
-<sup>1</sup> L’Office fédéral de la justice gère, en collaboration avec d’autres autorités fédérales et les cantons (art. 367, al. 1), un casier judiciaire informatisé contenant des données sensibles et des profils de la personnalité relatifs aux condamnations ainsi que des données sensibles et des profils de la personnalité relatifs aux demandes d’extrait du casier judiciaire déposées dans le cadre d’enquêtes pénales en cours. Ces deux types de données sont traités séparément dans le casier judiciaire informatisé.
+###### Art. 370 et 371[^499]
 
-<sup>2</sup>
-
-Le casier sert les autorités fédérales et cantonales dans l’accomplissement des tâches suivantes:[^494]
-
-- a. conduite de procédures pénales;
-- b. procédures internationales d’entraide judiciaire et d’extradition;
-- c. exécution des peines et des mesures;
-- d. contrôles de sécurité civils et militaires;
-- e. prise et levée de mesures d’éloignement contre des étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^495] et d’autres mesures d’expulsion administrative ou judiciaire;
-- f. appréciation de l’indignité du requérant d’asile en raison d’actes répréhensibles, au sens de la loi du 26 juin 1998 sur l’asile[^496];
-- g. procédure de naturalisation;
-- h. délivrance et retrait du permis de conduire et du permis d’élève conducteur selon la loi fédérale du 19 décembre 1958 sur la circulation routière[^497];
-- i. mise en œuvre de la protection consulaire;
-- j. travaux statistiques au sens de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^498];
-- k.[^499] prise et levée de mesures relevant de la protection de l’enfant ou de l’adulte.
-- l.[^500] exclusion du service civil ou interdiction d’accomplir des périodes de service en vertu de la loi fédérale du 6 octobre 1995 sur le service civil[^501];
-- m.[^502] vérification de la réputation pour certaines affectations en vertu de la loi fédérale sur le service civil;
-- n.[^503] décision de non-recrutement ou d’admission au recrutement, décision d’exclusion de l’armée ou de réintégration dans l’armée et décision de dégradation au sens de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)[^504];
-- o.[^505] détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
-- p.[^506] examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM;
-- q.[^507] décision d’exclusion du service de protection civile au sens de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^508];
-- r.[^509] détection à temps et prévention des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, LRens[^510];
-- s.[^511] transmission d’informations à Europol en vertu de l’art. 355*a*, pour autant que les données d’Europol soient utilisées aux fins visées à la let. r;
-- t.[^512] examen des mesures d’éloignement à l’encontre d’étrangers au sens de la loi fédérale du 16 décembre 2005 sur les étrangers[^513] et préparation des décisions d’expulsion au sens de l’art. 121, al. 2, de la Constitution;
-- u.[^514] recherche et transmission d’informations à des autorités de sûreté étrangères qui en font la demande au sens de l’art. 12, al. 1, let. d, LRens; les données dont la transmission n’est pas dans l’intérêt de la personne concernée ne peuvent être transmises qu’avec le consentement explicite de cette personne;
-- v.[^515] déterminer le risque pour la sécurité dans le cadre de la vérification des antécédents visée à l’art. 108*b* de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)[^516].
-
-### Contenu
-
-###### Art. 366
-
-<sup>1</sup> Sont mentionnées dans le casier judiciaire les personnes condamnées sur le territoire de la Confédération ainsi que les Suisses condamnés à l’étranger.
-
-<sup>2</sup>
-
-Sont inscrits au casier judiciaire:
-
-- a. les jugements pour crime ou délit, pour autant qu’une peine ou une mesure ait été prononcée;
-- b. les jugements prononcés pour les contraventions au présent code ou à une autre loi fédérale désignées dans une ordonnance du Conseil fédéral;
-- c. les communications provenant de l’étranger qui concernent des jugements prononcés à l’étranger et donnent lieu à une inscription en vertu du présent code;
-- d. les faits qui entraînent une modification des inscriptions portées au casier.
-
-<sup>3</sup>
-
-Les jugements concernant les mineurs ayant commis un crime ou un délit sont inscrits dans le casier judiciaire lorsqu’une des peines ou mesures suivantes a été prononcée:
-
-- a. une privation de liberté (art. 25 DPMin[^517]);
-- b. un placement (art. 15 DPMin);
-- c. un traitement ambulatoire (art. 14 DPMin);
-- d. une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 16*a* DPMin).[^518]
-
-<sup>3bis</sup> Les jugements concernant les mineurs ayant commis une contravention sont inscrits dans le casier judiciaire lorsqu’une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 16*a*DPMin) a été prononcée.[^519]
-
-<sup>4</sup> Sont également mentionnées dans le casier judiciaire les personnes contre lesquelles une procédure pénale pour crime ou délit est pendante en Suisse.[^520]
-
-### Traitement et consultation des données
-
-###### Art. 367
-
-<sup>1</sup>
-
-Les données personnelles relatives aux jugements visés à l’art. 366, al. 1 à 3 sont traitées par les autorités suivantes:[^521]
-
-- a. l’Office fédéral de la justice;
-- b. les autorités de poursuite pénale;
-- c. les autorités de la justice militaire;
-- d. les autorités d’exécution des peines;
-- e les services de coordination des cantons.
-
-<sup>2</sup>
-
-Les données personnelles relatives aux jugements visés à l’art. 366, al. 1, 2 et 3, let. a et b, peuvent être consultées en ligne par les autorités suivantes: [^522]
-
-- a. les autorités énumérées à l’al. 1;
-- b. le Ministère public de la Confédération;
-- c.[^523]
-  l’Office fédéral de la police:
-  - 1. dans le cadre des enquêtes de police judiciaire,
-  - 2. pour traiter les demandes d’autorisation d’acquisition et d’autorisation exceptionnelle de précurseurs de substances explosibles, vérifier ces autorisations, traiter les signalements d’événements suspects liés à un précurseur de substance explosible et poursuivre et juger les infractions conformément à la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^524];
-- d. le Groupement Défense[^525];
-- e.[^526] le Secrétariat d’état aux migrations[^527];
-- f.[^528] ...
-- g. les autorités cantonales de la police des étrangers;
-- h. les autorités cantonales chargées de la circulation routière;
-- i.[^529] les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 2, let. a, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^530];
-- j.[^531] l’Office fédéral du service civil[^532];
-- k.[^533] les services cantonaux chargés de l’exclusion du service de protection civile;
-- l.[^534] le Service de protection des témoins, en vertu de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^535], pour l’exécution de ses tâches;
-- m.[^536] le SRC;
-- n.[^537] les services de police cantonaux chargés de déterminer le risque pour la sécurité selon l’art. 108*c* LA[^538].
-
-<sup>2bis</sup>
-
-Les données personnelles relatives aux jugements visés à l’art. 366, al. 3, let. c, peuvent aussi être consultées en ligne par les autorités suivantes:
-
-- a. le Groupement Défense[^539], pour les décisions de non-recrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^540], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
-- b.[^541] les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 2, let. a, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure;
-- c. les autorités de poursuite pénale, pour la conduite de procédures pénales (art. 365, al. 2, let. a);
-- d. les services de coordination des cantons et l’Office fédéral de la justice, pour l’accomplissement de leurs tâches légales dans le cadre de la tenue du registre;
-- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^542]
-
-<sup>2ter</sup> Les autorités visées aux al. 2, let. c à l, et 2<sup>septies</sup>, peuvent consulter le jugement dans lequel est prononcée une expulsion aussi longtemps que la personne concernée est sous le coup de cette dernière. Si les délais déterminants au sens de l’art. 369 sont plus longs, ce sont eux qui s’appliquent à la consultation.[^543]
-
-<sup>2quater</sup>
-
-Afin de permettre au Groupement Défense d’accomplir les tâches visées à l’art. 365, al. 2, let. n à q, le service fédéral responsable du casier judiciaire lui communique régulièrement les données ci-après, nouvellement enregistrées dans VOSTRA, relatives aux conscrits, aux militaires et aux personnes astreintes à servir dans la protection civile:[^544]
-
-- a. les condamnations pour crime ou délit;
-- b. les mesures entraînant une privation de liberté;
-- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^545]
-
-<sup>2quinquies</sup> Le service fédéral responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2<sup>quater</sup>. Si l’état-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^546]
-
-<sup>2sexies</sup> La communication et le constat visés à l’al. 2<sup>quinquies</sup> peuvent être effectués par une interface entre le Système d’information sur le personnel de l’armée (SIPA) et le casier judiciaire.[^547]
-
-<sup>2septies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^548]
-
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^549], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
-
-<sup>4</sup> Les données personnelles relatives à des procédures pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e, i, j, l à n.[^550]
-
-<sup>4bis</sup> ...[^551]
-
-<sup>4ter</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d’examiner la réputation d’une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^552]
-
-<sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
-
-<sup>6</sup>
-
-Le Conseil fédéral fixe les modalités, notamment en ce qui concerne:
-
-- a. la responsabilité en matière de traitement des données;
-- b. les catégories de données saisies et leur durée de conservation;
-- c. la collaboration avec les autorités concernées;
-- d. les tâches des services de coordination;
-- e. le droit à l’information et les autres droits de procédure visant la protection des personnes concernées;
-- f. la sécurité des données;
-- g. les autorités qui peuvent communiquer des données personnelles par écrit, celles qui peuvent introduire des données dans le casier, celles qui peuvent consulter le casier et celles auxquelles des données personnelles peuvent être communiquées cas par cas;
-- h. la transmission électronique de données à l’Office fédéral de la statistique.
-
-### Communication de faits donnant lieu à une inscription
-
-###### Art. 368
-
-L’autorité fédérale compétente peut communiquer à l’État dont le condamné est ressortissant les inscriptions portées au casier judiciaire.
-
-### Élimination de l’inscription
-
-###### Art. 369
-
-<sup>1</sup>
-
-Les jugements qui prononcent une peine privative de liberté sont éliminés d’office lorsqu’il s’est écoulé, dès la fin de la durée de la peine fixée par le jugement:[^553]
-
-- a. 20 ans en cas de peine privative de liberté de cinq ans au moins;
-- b. quinze ans en cas de peine privative de liberté de un an ou plus, mais de moins de cinq ans;
-- c. dix ans en cas de peine privative de liberté de moins d’un an;
-- d.[^554] dix ans en cas de privation de liberté selon l’art. 25 DPMin[^555].
-
-<sup>2</sup> Les délais fixés à l’al. 1 sont augmentés d’une fois la durée d’une peine privative de liberté déjà inscrite.
-
-<sup>3</sup> Les jugements qui prononcent une peine privative de liberté avec sursis, une privation de liberté avec sursis, une peine pécuniaire, un travail d’intérêt général ou une amende comme peine principale sont éliminés d’office après dix ans.[^556]
-
-<sup>4</sup>
-
-Les jugements qui prononcent soit une mesure institutionnelle accompagnant une peine, soit exclusivement une mesure institutionnelle sont éliminés d’office:
-
-- a. après quinze ans en cas de mesure ordonnée en vertu des art. 59 à 61 et 64;
-- b. après dix ans en cas de placement en établissement fermé au sens de l’art. 15, al. 2, DPMin;
-- c.[^557] après sept ans en cas de placement en établissement ouvert ou chez des particuliers en vertu de l’art. 15, al. 1, DPMin. [^558]
-
-<sup>4bis</sup> Les jugements qui prononcent exclusivement un traitement ambulatoire au sens de l’art. 63 sont éliminés d’office après dix ans. Les jugements qui prononcent un traitement ambulatoire au sens de l’art. 14 DPMin sont éliminés d’office après cinq ans, si les al. 1 à 4 ne s’appliquent pas au calcul du délai. [^559]
-
-<sup>4ter</sup> Les jugements qui prononcent exclusivement une mesure au sens des art. 66, al. 1, 67, al. 1, et 67*e* du présent code ou 48, 50, al. 1, et 50*e* CPM[^560] sont éliminés d’office après dix ans.[^561]
-
-<sup>4quater</sup> Les jugements qui prononcent exclusivement une interdiction au sens des art. 67, al. 2 à 4, ou 67*b* du présent code ou des art. 50, al. 2 à 4, ou 50*b* CPM sont éliminés d’office après dix ans.[^562]
-
-<sup>4quinquies</sup> Les jugements qui prononcent exclusivement une interdiction au sens de l’art. 16*a* DPMin sont éliminés d’office après sept ans.[^563]
-
-<sup>5</sup> Les délais fixés à l’al. 4 sont augmentés de la durée du solde de la peine.
-
-<sup>5bis</sup> Le jugement dans lequel une expulsion est prononcée reste inscrit au casier judiciaire jusqu’au décès de la personne concernée. Si cette personne ne séjourne pas en Suisse, le jugement est éliminé du casier judiciaire au plus tard 100 ans après sa naissance. Si elle acquiert la nationalité suisse, elle peut demander huit ans plus tard l’élimination du jugement au terme des délais visés aux al. 1 à 5.[^564]
-
-<sup>6</sup>
-
-Le délai court:
-
-- a.[^565] à compter du jour où le jugement est exécutoire, pour les jugements visés aux al. 1, 3, 4<sup>ter</sup>, 4<sup>quater</sup> et 4<sup>quinquies</sup>;
-- b. à compter du jour de la levée de la mesure ou de la libération définitive de la personne concernée, pour les jugements visés aux al. 4 et 4<sup>bis</sup>.[^566]
-
-<sup>7</sup> L’inscription ne doit pas pouvoir être reconstituée après son élimination. Le jugement éliminé ne peut plus être opposé à la personne concernée.
-
-<sup>8</sup> Les inscriptions portées au casier judiciaire ne sont pas archivées.<br>
-
-### Élimination des jugements prononçant une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique
-
-###### Art. 369a[^567]
-
-Les jugements qui prononcent une interdiction au sens des art. 67, al. 2 à 4, ou 67*b* du présent code, des art. 50, al. 2 à 4, ou 50*b* CPM[^568] ou de l’art. 16*a* DPMin[^569] sont éliminés d’office dix ans après la fin de l’interdiction.[^570] Si les délais visés à l’art. 369 sont plus longs, ils sont appliqués.
-
-### Droit de consultation
-
-###### Art. 370
-
-<sup>1</sup> Toute personne a le droit de consulter dans son intégralité l’inscription qui la concerne.
-
-<sup>2</sup> Aucune copie ne peut être délivrée.
-
-### Extrait du casier judiciaire destiné à des particuliers[^571]
-
-###### Art. 371
-
-<sup>1</sup> Toute personne peut demander au casier judiciaire central suisse un extrait de son casier judiciaire. Y sont mentionnés les jugements pour crime et pour délit, ainsi que les jugements pour contravention dans lesquels est prononcée une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique au sens de l’art. 67 ou 67*b* du présent code, de l’art. 50 ou 50*b* CPM[^572] ou de l’art. 16*a* DPMin[^573].[^574]
-
-<sup>2</sup> Les jugements concernant les mineurs sont mentionnés dans l’extrait du casier judiciaire uniquement si le mineur a été condamné comme adulte en raison d’autres infractions qui doivent y figurer.
-
-<sup>3</sup> Le jugement dans lequel une peine est prononcée ne figure plus sur l’extrait du casier judiciaire lorsque deux tiers de la durée déterminante pour l’élimination de l’inscription en vertu de l’art. 369, al. 1 à 5 et 6, sont écoulés.[^575]
-
-<sup>3bis</sup> Un jugement qui prononce une peine avec sursis ou sursis partiel n’apparaît plus dans l’extrait du casier judiciaire lorsque le condamné a subi la mise à l’épreuve avec succès.[^576]
-
-<sup>4</sup> Le jugement dans lequel est prononcée soit une mesure accompagnant une peine soit une mesure exclusivement ne figure plus sur l’extrait du casier judiciaire lorsque la moitié de la durée déterminante pour l’élimination de l’inscription en vertu de l’art. 369, al. 1 à 5 et 6, est écoulée.[^577]
-
-<sup>4bis</sup> Le jugement dans lequel une expulsion est prononcée figure sur l’extrait du casier judiciaire pendant toute la durée de validité de l’expulsion. Si les délais visés aux al. 3 ou 4 sont plus longs, ce sont eux qui déterminent la durée pendant laquelle le jugement figure sur l’extrait du casier judiciaire.[^578]
-
-<sup>5</sup> Après l’expiration des délais visés aux al. 3, 4 et 4<sup>bis</sup>, le jugement reste mentionné sur l’extrait du casier judiciaire si cet extrait contient un autre jugement pour lequel le délai appliqué n’est pas encore expiré.[^579]
-
-### Extrait spécial du casier judiciaire destiné à des particuliers
-
-###### Art. 371a[^580]
-
-<sup>1</sup>
-
-Peut demander un extrait spécial de son casier judiciaire:
-
-- a.
-  quiconque postule:
-  - 1. à une activité professionnelle ou non professionnelle organisée impliquant des contacts réguliers avec des mineurs ou d’autres personnes particulièrement vulnérables, ou
-  - 2. à une activité professionnelle ou non professionnelle organisée relevant du domaine de la santé qui implique des contacts directs avec des patients;
-- b. quiconque exerce une activité au sens de la let. a.[^581]
-
-<sup>2</sup>
-
-Le requérant doit joindre à sa demande une confirmation écrite de l’entité qui exige la production d’un extrait spécial du casier judiciaire, qu’il s’agisse de l’employeur, de l’organisation ou de l’autorité compétente pour autoriser l’exercice de l’activité concernée, confirmation attestant:[^582]
-
-- a. qu’il postule à une activité au sens de l’al. 1 ou l’exerce;
-- b. qu’il doit produire l’extrait spécial pour exercer ou poursuivre l’activité concernée.
-
-<sup>3</sup>
-
-Sont mentionnés dans l’extrait spécial:
-
-- a.[^583] les jugements dans lesquels est prononcée une interdiction d’exercer une activité au sens de l’art. 67, al. 2 à 4, du présent code ou de l’art. 50, al. 2 à 4, CPM[^584];
-- b. les jugements dans lesquels est prononcée une interdiction de contact ou une interdiction géographique au sens de l’art. 67*b* du présent code ou de l’art. 50*b* CPM, visant à protéger les mineurs et les autres personnes particulièrement vulnérables;
-- c. les jugements à l’encontre de mineurs dans lesquels est prononcée une interdiction d’exercer une activité au sens de l’art. 16*a*, al. 1, DPMin[^585] ou une interdiction de contact ou une interdiction géographique au sens de l’art. 16*a*, al. 2, DPMin, visant à protéger les mineurs et les autres personnes particulièrement vulnérables.
-
-<sup>4</sup> Un jugement dans lequel est prononcée une interdiction au sens de l’al. 3 figure dans l’extrait spécial aussi longtemps que l’interdiction a effet.
+###### Art. 371a[^500]
 
 ## Titre 7 Exécution des peines et des mesures, assistance de probation, établissements
 
@@ -5271,7 +5021,7 @@ Sont mentionnés dans l’extrait spécial:
 
 <sup>2</sup> Sont assimilées aux jugements les décisions rendues en matière pénale par l’autorité de police ou par toute autre autorité compétente, ainsi que les ordonnances des autorités de mise en accusation.
 
-<sup>3</sup> Les cantons garantissent l’exécution uniforme des sanctions.[^586]
+<sup>3</sup> Les cantons garantissent l’exécution uniforme des sanctions.[^501]
 
 ### 2. Peines pécuniaires, amendes, frais et confiscations
 
@@ -5287,11 +5037,11 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>1</sup> Le produit des peines pécuniaires, des amendes et des confiscations prononcées en vertu du présent code appartient aux cantons.
 
-<sup>2</sup> Dans les causes jugées par la Cour des affaires pénales ou par la Cour d’appel du Tribunal pénal fédéral, ce produit appartient à la Confédération.[^587]
+<sup>2</sup> Dans les causes jugées par la Cour des affaires pénales ou par la Cour d’appel du Tribunal pénal fédéral, ce produit appartient à la Confédération.[^502]
 
 <sup>3</sup> L’allocation octroyée au lésé en vertu de l’art. 73 est réservée.
 
-<sup>4</sup> Les dispositions de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^588] sont réservées.[^589]
+<sup>4</sup> Les dispositions de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^503] sont réservées.[^504]
 
 ### 3. Travail d’intérêt général
 
@@ -5362,19 +5112,19 @@ Le condamné est astreint à participer aux frais de l’exécution dans une mes
 
 - a. par compensation de ceux-ci avec les prestations de travail dans l’établissement d’exécution des peines et des mesures;
 - b. proportionnellement à son revenu et à sa fortune, s’il refuse d’exécuter le travail qui lui est attribué, bien qu’il satisfasse aux exigences des art. 81 ou 90, al. 3;
-- c.[^590] par imputation d’une partie du gain qu’il réalise par une activité dans le cadre de la semi-détention, de l’exécution sous la forme de la surveillance électronique, du travail externe ou du travail et logement externes.
+- c.[^505] par imputation d’une partie du gain qu’il réalise par une activité dans le cadre de la semi-détention, de l’exécution sous la forme de la surveillance électronique, du travail externe ou du travail et logement externes.
 
 <sup>3</sup> Les cantons édictent des dispositions afin de préciser les modalités de la participation du condamné aux frais.
 
-## Titre 7a[^591] Responsabilité en cas de levée de l’internement à vie
+## Titre 7a[^506] Responsabilité en cas de levée de l’internement à vie
 
 ###### Art. 380a
 
 <sup>1</sup> Lorsqu’une autorité décide de lever l’internement à vie ordonné contre une personne ou de mettre en liberté conditionnelle une personne internée à vie et que cette personne commet à nouveau l’un des crimes visés à l’art. 64, al. 1<sup>bis</sup>, la collectivité publique dont relève l’autorité répond du dommage qui en résulte.
 
-<sup>2</sup> Les dispositions du code des obligations[^592] sur les actes illicites s’appliquent au recours contre l’auteur du crime ainsi qu’à la prescription de l’action en dommages-intérêts ou en réparation du tort moral.
+<sup>2</sup> Les dispositions du code des obligations[^507] sur les actes illicites s’appliquent au recours contre l’auteur du crime ainsi qu’à la prescription de l’action en dommages-intérêts ou en réparation du tort moral.
 
-<sup>3</sup> L’action récursoire contre les membres de l’autorité est régie par le droit cantonal ou par la loi du 14 mars 1958 sur la responsabilité[^593].
+<sup>3</sup> L’action récursoire contre les membres de l’autorité est régie par le droit cantonal ou par la loi du 14 mars 1958 sur la responsabilité[^508].
 
 ## Titre 8 Grâce, amnistie, révision
 
@@ -5386,14 +5136,14 @@ Le condamné est astreint à participer aux frais de l’exécution dans une mes
 
 Pour les jugements rendus en vertu du présent code ou d’une autre loi fédérale, le droit de grâce sera exercé:
 
-- a.[^594] par l’Assemblée fédérale, dans les causes jugées par la Cour des affaires pénales ou la Cour d’appel du Tribunal pénal fédéral ou par une autorité administrative fédérale;
+- a.[^509] par l’Assemblée fédérale, dans les causes jugées par la Cour des affaires pénales ou la Cour d’appel du Tribunal pénal fédéral ou par une autorité administrative fédérale;
 - b. par l’autorité compétente du canton, dans les causes jugées par les autorités cantonales.
 
 #### Recours en grâce
 
 ###### Art. 382
 
-<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.[^595]
+<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.[^510]
 
 <sup>2</sup> En matière de crimes ou délits politiques et d’infractions connexes avec un crime ou un délit politiques, le Conseil fédéral ou le gouvernement cantonal peut, en outre, ouvrir d’office une procédure en grâce.
 
@@ -5425,7 +5175,7 @@ Les cantons sont tenus de prévoir un recours en révision en faveur du condamn�
 
 ### 1. Mesures préventives
 
-###### Art. 386[^596]
+###### Art. 386[^511]
 
 <sup>1</sup> La Confédération peut prendre des mesures d’information et d’éducation ou d’autres mesures visant à éviter les infractions et à prévenir la délinquance.
 
@@ -5449,11 +5199,11 @@ Après consultation des cantons, le Conseil fédéral peut édicter des disposit
 - d. l’exécution, dans les conditions visées à l’art. 80, des peines et des mesures prononcées à l’encontre de femmes;
 - e. la rémunération du travail du détenu visée à l’art. 83.
 
-<sup>1bis</sup> Le Conseil fédéral édicte les dispositions relatives à la commission chargée de juger les possibilités de traiter les personnes internées à vie (art. 64*c*, al. 1), notamment la nomination des membres et leur rémunération, ainsi que la procédure et l’organisation.[^597]
+<sup>1bis</sup> Le Conseil fédéral édicte les dispositions relatives à la commission chargée de juger les possibilités de traiter les personnes internées à vie (art. 64*c*, al. 1), notamment la nomination des membres et leur rémunération, ainsi que la procédure et l’organisation.[^512]
 
 <sup>2</sup> Le Conseil fédéral peut édicter des dispositions spéciales sur la séparation des établissements du canton du Tessin sur proposition de l’autorité cantonale compétente.
 
-<sup>3</sup> Il peut prévoir que des données éliminées du casier judiciaire peuvent être conservées à des fins de recherche si la protection de la personnalité est garantie et que les principes de la protection des données sont respectés.
+<sup>3</sup> …[^513]
 
 <sup>4</sup>
 
@@ -5506,52 +5256,42 @@ Les cantons communiquent à la Confédération les lois d’application du prés
 
 Le présent code entre en vigueur le 1<sup>er</sup> janvier 1942.
 
-# Dispositions finales de la modification du 18 mars 1971[^598]
+# Dispositions finales de la modification du 18 mars 1971[^514]
 
-# Dispositions finales de la modification du 13 décembre 2002[^599]
+# Dispositions finales de la modification du 13 décembre 2002[^515]
 
 1. Exécution des peines
 
 <sup>1</sup> L’art. 46 est applicable à la révocation du sursis accordé par un jugement prononcé en vertu de l’ancien droit. Le juge peut ordonner, en lieu et place de la peine privative de liberté, une peine pécuniaire (art. 34 à 36) ou un travail d’intérêt général (art. 37 à 39).
 
-<sup>2</sup> Les peines accessoires que sont l’incapacité d’exercer une charge ou une fonction (art. 51 ancien[^600]), la déchéance de la puissance paternelle ou de la tutelle (art. 53 ancien[^601]), l’expulsion en vertu d’un jugement pénal (art. 55 ancien[^602]), l’interdiction des débits de boisson (art. 56 ancien[^603]) sont supprimées par le fait de l’entrée en vigueur du nouveau droit si elles ont été prononcées en vertu de l’ancien droit.
+<sup>2</sup> Les peines accessoires que sont l’incapacité d’exercer une charge ou une fonction (art. 51 ancien[^516]), la déchéance de la puissance paternelle ou de la tutelle (art. 53 ancien[^517]), l’expulsion en vertu d’un jugement pénal (art. 55 ancien[^518]), l’interdiction des débits de boisson (art. 56 ancien[^519]) sont supprimées par le fait de l’entrée en vigueur du nouveau droit si elles ont été prononcées en vertu de l’ancien droit.
 
 <sup>3</sup> Les dispositions du nouveau droit relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93 à 96) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
 
-2.[^604] Prononcé et exécution des mesures
+2.[^520] Prononcé et exécution des mesures
 
 <sup>1</sup> Les dispositions du nouveau droit relatives aux mesures (art. 56 à 65) et à leur exécution (art. 90) s’appliquent aussi aux auteurs d’actes commis ou jugés avant leur entrée en vigueur. Cependant:
 
 - a. le prononcé ultérieur de l’internement au sens de l’art. 65, al. 2, n’est admissible que si l’internement aurait également été possible sur la base de l’art. 42 ou 43, ch. 1, al. 2, de l’ancien droit;
-- b. le placement des jeunes adultes en maison d’éducation au travail (art. 100<sup>bis</sup> dans sa version du 18 mars 1971[^605]) et les mesures applicables aux jeunes adultes (art. 61) ne doivent pas durer plus de quatre ans.
+- b. le placement des jeunes adultes en maison d’éducation au travail (art. 100<sup>bis</sup> dans sa version du 18 mars 1971[^521]) et les mesures applicables aux jeunes adultes (art. 61) ne doivent pas durer plus de quatre ans.
 
 <sup>2</sup> Dans un délai de douze mois à compter de l’entrée en vigueur du nouveau droit, le juge examine si les personnes qui sont internées selon les art. 42 ou 43, ch. 1, al. 2, de l’ancien droit remplissent les conditions d’une mesure thérapeutique (art. 59 à 61 ou 63). Dans l’affirmative, le juge ordonne cette mesure; dans le cas contraire, l’internement se poursuit conformément au nouveau droit.
 
-3. Casier judiciaire
-
-<sup>1</sup> Les dispositions du nouveau droit relatives au casier judiciaire (art. 365 à 371) s’appliquent également aux jugements prononcés en vertu de l’ancien droit.
-
-<sup>2</sup> Dans un délai de six mois à compter de l’entrée en vigueur du nouveau droit, l’autorité compétente élimine d’office les inscriptions concernant:
-
-- a. les mesures éducatives (art. 91 dans sa version du 18 mars 1971[^606]), à l’exception de celles qui ont été prononcées en vertu de l’art. 91, ch. 2, dans sa version du 18 mars 1971;
-- b. les traitements spéciaux (art. 92, dans sa version du 18 mars 1971);
-- c. les astreintes au travail (art. 95, dans sa version du 18 mars 1971).[^607]
-
-<sup>3</sup> Les inscriptions radiées en vertu de l’ancien droit n’apparaissent plus dans les extraits du casier judiciaire destinés aux particuliers.[^608]
+3.[^522] …
 
 4. Établissements d’exécution des mesures
 
 Les cantons doivent créer des établissements pour l’exécution des mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui suivent l’entrée en vigueur des présentes modifications.
 
-# Disposition transitoire de la modification du 26 septembre 2014[^609]
+# Disposition transitoire de la modification du 26 septembre 2014[^523]
 
 Le droit à l’information prévu à l’art. 92*a* s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit.
 
-# Disposition transitoire de la modification du 12 décembre 2014[^610]
+# Disposition transitoire de la modification du 12 décembre 2014[^524]
 
 L’art. 305<sup>bis</sup> ne s’applique pas aux délits fiscaux qualifiés visés à l’art. 305<sup>bis</sup>, ch. 1bis, qui ont été commis avant l’entrée en vigueur de la modification du 12 décembre 2014.
 
-# Disposition transitoire de la modification du 19 juin 2015[^611]
+# Disposition transitoire de la modification du 19 juin 2015[^525]
 
 Il ne peut y avoir de sursis à l’exécution d’une peine (art. 42, al. 1) qu’en cas de circonstances particulièrement favorables si, durant les cinq ans qui précèdent l’infraction, l’auteur a été condamné à une peine pécuniaire de plus de 180 jours-amende en vertu de l’ancien droit.
 
@@ -5593,578 +5333,492 @@ Il ne peut y avoir de sursis à l’exécution d’une peine (art. 42, al. 1) qu
 [^34]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
 [^35]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
 [^36]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^37]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^38]: Nouvelle teneur de la phrase selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^39]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^40]: Nouvelle teneur selon l’art. 37 ch. 1 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^41]: Nouvelle teneur selon le ch. I 1 de la LF du 14 déc. 2018 modifiant la disposition sur la réparation, en vigueur depuis le 1er juil. 2019 (RO 2019 1809; FF 2018 3881, 5029).
-[^42]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^43]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^44]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^45]: Nouvelle teneur selon l’art. 37 ch. 1 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^46]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^47]: Inroduite par le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^48]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^37]: Introduit par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^38]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^39]: Nouvelle teneur de la phrase selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^40]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^41]: Nouvelle teneur selon l’art. 37 ch. 1 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^42]: Nouvelle teneur selon le ch. I 1 de la LF du 14 déc. 2018 modifiant la disposition sur la réparation, en vigueur depuis le 1er juil. 2019 (RO 2019 1809; FF 2018 3881, 5029).
+[^43]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^44]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
+[^45]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^46]: Nouvelle teneur selon l’art. 37 ch. 1 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^47]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^48]: Inroduite par le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
 [^49]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
 [^50]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^51]: Introduit par le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
-[^52]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^53]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^54]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^55]: Nouvelle expression selon l’annexe ch. 11 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265). Il a été tenu compte de cette mod. dans tout le texte.
-[^56]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^57]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^58]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Conv. internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
-[^59]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^60]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^51]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^52]: Introduit par le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^53]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^54]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^55]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^56]: Nouvelle expression selon l’annexe ch. 11 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265). Il a été tenu compte de cette mod. dans tout le texte.
+[^57]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^59]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Conv. internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
+[^60]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
 [^61]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^62]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^63]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^64]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^65]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^66]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^67]: Cet art. est abrogé (RO 2016 1249; FF 2012 4385).
-[^68]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^69]: RS 313.0
-[^70]: Erratum de la CdR de l’Ass. féd. du 28 nov. 2017, publié le 12 déc. 2017 (RO 2017 7257).
-[^71]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^72]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
-[^73]: RS 142.20
-[^74]: RS 812.121
-[^75]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^76]: RS 121
-[^77]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^63]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^64]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^65]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^66]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^67]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^68]: Cet art. est abrogé (RO 2016 1249; FF 2012 4385).
+[^69]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^70]: RS 313.0
+[^71]: Erratum de la CdR de l’Ass. féd. du 28 nov. 2017, publié le 12 déc. 2017 (RO 2017 7257).
+[^72]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^73]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
+[^74]: RS 142.20
+[^75]: RS 812.121
+[^76]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^77]: RS 121
 [^78]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 [^79]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 [^80]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^81]: Erratum de la CdR de l’Ass. féd. du 21 juin 2017, publié le 11 juil. 2017 (RO 2017 3695).
-[^82]: RS 142.31
-[^83]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^84]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^85]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^86]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^81]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^82]: Erratum de la CdR de l’Ass. féd. du 21 juin 2017, publié le 11 juil. 2017 (RO 2017 3695).
+[^83]: RS 142.31
+[^84]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^85]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^86]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
 [^87]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^88]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^89]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^88]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^89]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
 [^90]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^91]: Abrogé par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), avec effet au 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^92]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^93]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^91]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^92]: Abrogé par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), avec effet au 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^93]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
 [^94]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^95]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^95]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
 [^96]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^97]: Abrogée par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), avec effet au 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^98]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^99]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^97]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^98]: Abrogée par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), avec effet au 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^99]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
 [^100]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^101]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^102]: Anciennement art. 67b.
-[^103]: Sans objet selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions; RO 2016 1249; FF 2012 4385).
-[^104]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^105]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^106]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^107]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^108]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^109]: Abrogé par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^110]: Introduit par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^101]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
+[^102]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^103]: Anciennement art. 67b.
+[^104]: Sans objet selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions; RO 2016 1249; FF 2012 4385).
+[^105]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^106]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^107]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^108]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^109]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^110]: Abrogé par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
 [^111]: Introduit par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^112]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^113]: RS 0.191.02
-[^114]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^115]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^112]: Introduit par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^113]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^114]: RS 0.191.02
+[^115]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
 [^116]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^117]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^118]: Introduite par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^119]: Anciennement let. c.
-[^120]: Introduit par le ch. I 1 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863, 885).
-[^121]: RS 312.5
-[^122]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^117]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^118]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^119]: Introduite par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^120]: Anciennement let. c.
+[^121]: Introduit par le ch. I 1 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863, 885).
+[^122]: RS 312.5
 [^123]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^124]: Nouvelle teneur selon le ch. I l de la LF du 21 juin 2013 (Prorogation des délais de prescription), en vigueur depuis le 1er janv. 2014 (RO 2013 4417; FF 2012 8533)
-[^125]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
-[^126]: RO 2002 2993
-[^127]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 (Prot. facultatif du 25 mai 2000 se rapportant à la Conv. relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants), en vigueur depuis le 1er déc. 2006 (RO 2006 5437; FF 2005 2639).
-[^128]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^129]: Introduite par le ch. I 1 de la LF du 15 juin 2012 (Imprescriptibilité des actes d’ordre sexuel ou pornographique commis sur des enfants impubères), en vigueur depuis le 1er janv. 2013 (RO 2012 5951; FF 2011 5565).
-[^130]: Phrase introduite par le ch. I 1 de la LF du 15 juin 2012 (Imprescriptibilité des actes d’ordre sexuel ou pornographique commis sur des enfants impubères), en vigueur depuis le 1er janv. 2013 (RO 2012 5951; FF 2011 5565).
-[^131]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^132]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
-[^133]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^134]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^135]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^136]: Abrogé par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^137]: Pour des raisons de technique législative, cet article est sans contenu. Rectifié par la CdR de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
-[^138]: Nouvelle teneur selon l’art. 37 ch. 1 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^139]: RO 2006 3583
-[^140]: Nouvelle expression selon le ch. II 1 al. 1 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^141]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^142]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^143]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^144]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^145]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^146]: Nouvelle expression selon le ch. II 1 al. 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^147]: Nouvelle expression selon le ch. II 1 al. 3 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^148]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^149]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989; FF 1998 2629, 4734).
-[^150]: Nouvelle expression selon le ch. II 1 al. 4 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^151]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986; FF 2002 2512, 1579).
-[^152]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989; FF 1998 2629, 4734).
+[^124]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^125]: Nouvelle teneur selon le ch. I l de la LF du 21 juin 2013 (Prorogation des délais de prescription), en vigueur depuis le 1er janv. 2014 (RO 2013 4417; FF 2012 8533)
+[^126]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
+[^127]: RO 2002 2993
+[^128]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 (Prot. facultatif du 25 mai 2000 se rapportant à la Conv. relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants), en vigueur depuis le 1er déc. 2006 (RO 2006 5437; FF 2005 2639).
+[^129]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^130]: Introduite par le ch. I 1 de la LF du 15 juin 2012 (Imprescriptibilité des actes d’ordre sexuel ou pornographique commis sur des enfants impubères), en vigueur depuis le 1er janv. 2013 (RO 2012 5951; FF 2011 5565).
+[^131]: Phrase introduite par le ch. I 1 de la LF du 15 juin 2012 (Imprescriptibilité des actes d’ordre sexuel ou pornographique commis sur des enfants impubères), en vigueur depuis le 1er janv. 2013 (RO 2012 5951; FF 2011 5565).
+[^132]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^133]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
+[^134]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^135]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^136]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^137]: Abrogé par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^138]: Pour des raisons de technique législative, cet article est sans contenu. Rectifié par la CdR de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
+[^139]: Nouvelle teneur selon l’art. 37 ch. 1 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^140]: RO 2006 3583
+[^141]: Nouvelle expression selon le ch. II 1 al. 1 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^142]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^143]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^144]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^145]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^146]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^147]: Nouvelle expression selon le ch. II 1 al. 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^148]: Nouvelle expression selon le ch. II 1 al. 3 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^149]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^150]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989; FF 1998 2629, 4734).
+[^151]: Nouvelle expression selon le ch. II 1 al. 4 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^152]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986; FF 2002 2512, 1579).
 [^153]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989; FF 1998 2629, 4734).
-[^154]: Nouvelle expression selon le ch. II 1 al. 5 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^155]: Abrogé par le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), avec effet au 1er oct. 2002 (RO 2002 2989; FF 1998 2629, 4734).
-[^156]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^157]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^158]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^159]: Nouvelle teneur du par. selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^160]: Par. introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^161]: Par. introduit par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^162]: Anciennement par. 4. Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^163]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2575; FF 2010 5125, 5151).
-[^164]: Nouvelle expression selon le ch. II 1 al. 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^165]: Introduite par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^166]: Introduit par le ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 1985 II 1021). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^167]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^154]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1er oct. 2002 (RO 2002 2989; FF 1998 2629, 4734).
+[^155]: Nouvelle expression selon le ch. II 1 al. 5 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^156]: Abrogé par le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), avec effet au 1er oct. 2002 (RO 2002 2989; FF 1998 2629, 4734).
+[^157]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^158]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^159]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^160]: Nouvelle teneur du par. selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^161]: Par. introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
+[^162]: Par. introduit par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^163]: Anciennement par. 4. Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
+[^164]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2575; FF 2010 5125, 5151).
+[^165]: Nouvelle expression selon le ch. II 1 al. 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^166]: Introduite par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^167]: Introduit par le ch. I de la LF du 23 juin 1989 (RO 1989 2449; FF 1985 II 1021). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
 [^168]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^169]: Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-[^170]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^171]: Abrogés parle ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^172]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^169]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^170]: Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+[^171]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^172]: Abrogés parle ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
 [^173]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^174]: Nouvelle expression selon le ch. II 1 al. 6 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^175]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^176]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Erratum de la CdR de l’Ass. féd. du 25 fév. 2020, publié le 3 mars 2020 (RO 2020 623).
-[^177]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l’intégrité sexuelle; interdiction de la possession d’objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avr. 2002 (RO 2002 408; FF 2000 2769).
-[^178]: Nouvelles expressions selon le ch. II 1 al. 7 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^179]: Nouvelle teneur selon le ch. II de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623; 2011 2559; FF 2006 8141, 8211).
-[^180]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-[^181]: Nouvelle expression selon le ch. II 1 al. 8 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^182]: Nouvelle expression selon le ch. II 1 al. 9 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^183]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^174]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^175]: Nouvelle expression selon le ch. II 1 al. 6 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^176]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^177]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Erratum de la CdR de l’Ass. féd. du 25 fév. 2020, publié le 3 mars 2020 (RO 2020 623).
+[^178]: Introduit par le ch. I de la LF du 5 oct. 2001 (Infractions contre l’intégrité sexuelle; interdiction de la possession d’objets ou de représentations relevant de la pornographie dure), en vigueur depuis le 1er avr. 2002 (RO 2002 408; FF 2000 2769).
+[^179]: Nouvelles expressions selon le ch. II 1 al. 7 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^180]: Nouvelle teneur selon le ch. II de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623; 2011 2559; FF 2006 8141, 8211).
+[^181]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+[^182]: Nouvelle expression selon le ch. II 1 al. 8 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^183]: Nouvelle expression selon le ch. II 1 al. 9 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
 [^184]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^185]: Nouvelle expression selon le ch. II 1 al. 12 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^186]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 mars 2011 (Conv. du Conseil de l’Europe sur la cybercriminalité), en vigueur depuis le 1er janv. 2012 (RO 2011 6293; FF 2010 4275).
-[^187]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^188]: Introduit par l’annexe ch. 2 de la LF du 30 avr. 1997 sur les télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
-[^189]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^190]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109, 110; FF 2017 353).
-[^191]: RS 220
-[^192]: Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 (Recommandations révisées du Groupe d’action financière), en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-[^193]: Nouvelle expression selon le ch. II 1 al. 12 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^194]: Abrogé par le ch. II 3 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103; FF 2011 6329).
-[^195]: Introduit par l’art. 46 de la LF du 24 mars 1995 sur les bourses (RO 1997 68; FF 1993 I 1269). Abrogé par le ch. II 3 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103; FF 2011 6329).
-[^196]: RS 281.1
+[^185]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^186]: Nouvelle expression selon le ch. II 1 al. 12 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^187]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 mars 2011 (Conv. du Conseil de l’Europe sur la cybercriminalité), en vigueur depuis le 1er janv. 2012 (RO 2011 6293; FF 2010 4275).
+[^188]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^189]: Introduit par l’annexe ch. 2 de la LF du 30 avr. 1997 sur les télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
+[^190]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^191]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109, 110; FF 2017 353).
+[^192]: RS 220
+[^193]: Nouvelle teneur selon le ch. I 1 de la LF du 3 oct. 2008 (Recommandations révisées du Groupe d’action financière), en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
+[^194]: Nouvelle expression selon le ch. II 1 al. 12 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^195]: Abrogé par le ch. II 3 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103; FF 2011 6329).
+[^196]: Introduit par l’art. 46 de la LF du 24 mars 1995 sur les bourses (RO 1997 68; FF 1993 I 1269). Abrogé par le ch. II 3 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103; FF 2011 6329).
 [^197]: RS 281.1
-[^198]: Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^199]: Abrogé par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^200]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
-[^201]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
-[^202]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^203]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233). Voir aussi RO 57 1364.
-[^204]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^198]: RS 281.1
+[^199]: Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^200]: Abrogé par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^201]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
+[^202]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^203]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^204]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233). Voir aussi RO 57 1364.
 [^205]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^206]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986; FF 2002 2512, 1579).
-[^207]: Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^208]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
-[^209]: Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
+[^206]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^207]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986; FF 2002 2512, 1579).
+[^208]: Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^209]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
 [^210]: Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
-[^211]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^212]: Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
-[^213]: Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 823; FF 2001 2502, 5556).
-[^214]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^215]: Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
-[^216]: Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). Nouvelle teneur selon l’annexe ch. 2 de la LF du 30 avr. 1997 sur les télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
-[^217]: Introduit par le ch. VII de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon l’annexe ch. 1 de la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
-[^218]: [RO 2001 3096; 2003 3043 ch. I 2, 2004 3693; 2007 921 annexe ch. 3, 2010 1881 anexe 1 ch. II 26 3267 annexe ch. II 14, 2017 40195 annexe ch. II 12. RO 2018 117 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 780.1).
-[^219]: Introduit par l’annexe ch. 4 de la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
-[^220]: Introduite par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^221]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^222]: Introduit par le ch. I 6 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
-[^223]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 (Prot. facultatif du 25 mai 2000 se rapportant à la Conv. relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants), en vigueur depuis le 1er déc. 2006 (RO 2006 5437; FF 2005 2639).
-[^224]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
+[^211]: Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
+[^212]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^213]: Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
+[^214]: Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 823; FF 2001 2502, 5556).
+[^215]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^216]: Introduit par le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1er mai 1969 (RO 1969 327; FF 1968 I 609).
+[^217]: Introduit par le ch. I de la LF du 20 déc. 1968 (RO 1969 327; FF 1968 I 609). Nouvelle teneur selon l’annexe ch. 2 de la LF du 30 avr. 1997 sur les télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
+[^218]: Introduit par le ch. VII de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon l’annexe ch. 1 de la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
+[^219]: [RO 2001 3096; 2003 3043 ch. I 2, 2004 3693; 2007 921 annexe ch. 3, 2010 1881 anexe 1 ch. II 26 3267 annexe ch. II 14, 2017 40195 annexe ch. II 12. RO 2018 117 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 780.1).
+[^220]: Introduit par l’annexe ch. 4 de la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
+[^221]: Introduite par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^222]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
+[^223]: Introduit par le ch. I 6 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^224]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 24 mars 2006 (Prot. facultatif du 25 mai 2000 se rapportant à la Conv. relative aux droits de l’enfant, concernant la vente d’enfants, la prostitution des enfants et la pornographie mettant en scène des enfants), en vigueur depuis le 1er déc. 2006 (RO 2006 5437; FF 2005 2639).
 [^225]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
 [^226]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
-[^227]: Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^228]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^229]: Introduit par l’annexe 2 ch. 1 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
-[^230]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670; FF 1985 II 1021).
-[^231]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^232]: Abrogé par le ch. I de la LF du 21 mars 1997, avec effet au 1er sept. 1997 (RO 1997 1626; FF 1996 IV 1315, 1320)
-[^233]: Introduit par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315, 1320). Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002 (RO 2002 2993; FF 2000 2769).
-[^234]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^235]: Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^236]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^237]: Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^238]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
-[^239]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^227]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
+[^228]: Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^229]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^230]: Introduit par l’annexe 2 ch. 1 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
+[^231]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670; FF 1985 II 1021).
+[^232]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^233]: Abrogé par le ch. I de la LF du 21 mars 1997, avec effet au 1er sept. 1997 (RO 1997 1626; FF 1996 IV 1315, 1320)
+[^234]: Introduit par le ch. I de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315, 1320). Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002 (RO 2002 2993; FF 2000 2769).
+[^235]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^236]: Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
+[^237]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
+[^238]: Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
+[^239]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1er avr. 2004 (RO 2004 1403; FF 2003 1750, 1779).
 [^240]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^241]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^242]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
+[^241]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^242]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
 [^243]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
 [^244]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
-[^245]: Ces disp. abrogées (à l’exception de l’art. 211) sont remplacées par les art. 195, 196, 197, 198, 199 (cf. commentaires au ch. 23 du message; FF 1985 II 1021). L’art. 211 est biffé sans être remplacé.
-[^246]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^247]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002 (RO 2002 2993; FF 2000 2769).
-[^248]: Abrogé par le ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^249]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^250]: Abrogé par le ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^251]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^252]: Abrogé par le ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^253]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
-[^254]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^255]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^256]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^257]: Nouvelle expression selon le ch. II 1 al. 14 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^258]: Introduit par l’annexe ch. II 2 de la LF du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
+[^245]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
+[^246]: Ces disp. abrogées (à l’exception de l’art. 211) sont remplacées par les art. 195, 196, 197, 198, 199 (cf. commentaires au ch. 23 du message; FF 1985 II 1021). L’art. 211 est biffé sans être remplacé.
+[^247]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^248]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002 (RO 2002 2993; FF 2000 2769).
+[^249]: Abrogé par le ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^250]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^251]: Abrogé par le ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^252]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^253]: Abrogé par le ch. I de la LF du 23 juin 1989, avec effet au 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^254]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1er janv. 1990 (RO 1989 2449; FF 1985 II 1021).
+[^255]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^256]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^257]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^258]: Nouvelle expression selon le ch. II 1 al. 14 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
 [^259]: Introduit par l’annexe ch. II 2 de la LF du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
-[^260]: Introduit par l’annexe ch. 1 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^261]: Nouvelle teneur selon l’art. 86 ch. 1 de la LF du 28 sept. 2012 sur les épidémies, en vigueur depuis le 1er janv. 2016 (RO 2015 1435; FF 2011 291).
-[^262]: Nouvelle teneur des phrases selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^263]: Nouvelle expression selon le ch. II 1 al. 15 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^264]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^265]: Nouvelle expression selon le ch. II 1 al. 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^266]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RO 2000 1144; FF 1999 6536).
-[^267]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^260]: Introduit par l’annexe ch. II 2 de la LF du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
+[^261]: Introduit par l’annexe ch. 1 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^262]: Nouvelle teneur selon l’art. 86 ch. 1 de la LF du 28 sept. 2012 sur les épidémies, en vigueur depuis le 1er janv. 2016 (RO 2015 1435; FF 2011 291).
+[^263]: Nouvelle teneur des phrases selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^264]: Nouvelle expression selon le ch. II 1 al. 15 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^265]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^266]: Nouvelle expression selon le ch. II 1 al. 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^267]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RO 2000 1144; FF 1999 6536).
 [^268]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^269]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RO 2000 1144; FF 1999 6536).
-[^270]: Nouvelle teneur selon le ch. I 6 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^271]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RO 2000 1144; FF 1999 6536).
-[^272]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+[^269]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^270]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RO 2000 1144; FF 1999 6536).
+[^271]: Nouvelle teneur selon le ch. I 6 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^272]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 déc. 1999 sur l’unité monétaire et les moyens de paiement, en vigueur depuis le 1er mai 2000 (RO 2000 1144; FF 1999 6536).
 [^273]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
 [^274]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-[^275]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
-[^276]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^277]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
-[^278]: Introduite par le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2575; FF 2010 5125, 5151).
-[^279]: Introduite par l’annexe 2 ch. 1 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
-[^280]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^281]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^282]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^283]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
-[^284]: Introduit par l’art. 41 de la LF du 20 juin 1997 sur les armes, en vigueur depuis le 1er janv. 1999 (RO 1998 2535; FF 1996 I 1000).
-[^285]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^286]: Introduit par le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme), en vigueur depuis le 1er oct. 2003 (RO 2003 3043; FF 2002 5014).
-[^287]: Introduit par l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^288]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^289]: Introduit par l’art. 1 de la LF du 18 juin 1993 (RO 1994 2887; FF 1992 III 265). Nouvelle teneur selon le ch. I 1 de la LF du 14 déc. 2018 (Discrimination et incitation à la haine en raison de l’orientation sexuelle), en vigueur depuis le 1er juil. 2020 (RO 2020 1609; FF 2018 3897, 5327).
-[^290]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^291]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^292]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2725; FF 1999 4911). Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^293]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^294]: Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés et des malades dans les forces armées en campagne (CG I), RS 0.518.12; Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés, des malades et des naufragés des forces armées sur mer (CG II), RS 0.518.23; conv. de Genève du 12 août 1949 relative au traitement des prisonniers de guerre (CG III), RS 0.518.42; conv. de Genève du 12 août 1949 relative à la protection des personnes civiles en temps de guerre (CG IV), RS 0.518.51.
-[^295]: RS 0.120
-[^296]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^297]: RS 312.0
-[^298]: RS 170.32
-[^299]: RS 171.10
-[^300]: RS 172.010
-[^301]: RS 173.110
-[^302]: RS 173.32
-[^303]: RS 173.41
-[^304]: RS 173.71
-[^305]: RS 131.211/.235
-[^306]: Nouvelle expression selon le ch. II 1 al. 11 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^307]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
-[^308]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
-[^309]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998 (RO 1998 852; FF 1996 IV 533).
-[^310]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998 (RO 1998 852; FF 1996 IV 533).
-[^311]: Anciennement ch. 2
-[^312]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233). Voir aussi RO 57 1364.
-[^313]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
-[^314]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^315]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
-[^316]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^317]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
-[^318]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
-[^319]: RS 131.211/.235
-[^320]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
+[^275]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+[^276]: Nouvelle teneur selon le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
+[^277]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^278]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1530; FF 1980 I 1216).
+[^279]: Introduite par le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2575; FF 2010 5125, 5151).
+[^280]: Introduite par l’annexe 2 ch. 1 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
+[^281]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^282]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^283]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^284]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^285]: Introduit par l’art. 41 de la LF du 20 juin 1997 sur les armes, en vigueur depuis le 1er janv. 1999 (RO 1998 2535; FF 1996 I 1000).
+[^286]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^287]: Introduit par le ch. I 1 de la LF du 21 mars 2003 (Financement du terrorisme), en vigueur depuis le 1er oct. 2003 (RO 2003 3043; FF 2002 5014).
+[^288]: Introduit par l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^289]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^290]: Introduit par l’art. 1 de la LF du 18 juin 1993 (RO 1994 2887; FF 1992 III 265). Nouvelle teneur selon le ch. I 1 de la LF du 14 déc. 2018 (Discrimination et incitation à la haine en raison de l’orientation sexuelle), en vigueur depuis le 1er juil. 2020 (RO 2020 1609; FF 2018 3897, 5327).
+[^291]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^292]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^293]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2725; FF 1999 4911). Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^294]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^295]: Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés et des malades dans les forces armées en campagne (CG I), RS 0.518.12; Conv. de Genève du 12 août 1949 pour l’amélioration du sort des blessés, des malades et des naufragés des forces armées sur mer (CG II), RS 0.518.23; conv. de Genève du 12 août 1949 relative au traitement des prisonniers de guerre (CG III), RS 0.518.42; conv. de Genève du 12 août 1949 relative à la protection des personnes civiles en temps de guerre (CG IV), RS 0.518.51.
+[^296]: RS 0.120
+[^297]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^298]: RS 312.0
+[^299]: RS 170.32
+[^300]: RS 171.10
+[^301]: RS 172.010
+[^302]: RS 173.110
+[^303]: RS 173.32
+[^304]: RS 173.41
+[^305]: RS 173.71
+[^306]: RS 131.211/.235
+[^307]: Nouvelle expression selon le ch. II 1 al. 11 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le Livre.
+[^308]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
+[^309]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^310]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998 (RO 1998 852; FF 1996 IV 533).
+[^311]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998 (RO 1998 852; FF 1996 IV 533).
+[^312]: Anciennement ch. 2
+[^313]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233). Voir aussi RO 57 1364.
+[^314]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^315]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^316]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^317]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^318]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^319]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
+[^320]: RS 131.211/.235
 [^321]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
-[^322]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^323]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^324]: Introduit par l’art. 88 ch. 1 de la LF du 17 déc. 1976 sur les droits politiques, en vigueur depuis le 1er juil. 1978 (RO 1978 688; FF 1975 I 1337).
-[^325]: Abrogé par le ch. I de la LF du 18 mars 1971, avec effet au 1er juil. 1971 (RO 1971 777; FF 1965 I 569).
-[^326]: RS 742.101
-[^327]: RS 745.1
-[^328]: [RO 2009 5597, 6019; 2012 5619; 2013 1603. RO 2016 1845 annexe ch. I 1]. Voir actuellement la LF du 25 sept. 2015 (RS 742.41).
-[^329]: RS 745.2
-[^330]: Nouvelle teneur du par. selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1er oct. 2011 (RO 2011 3961; FF 2010 821, 845).
-[^331]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^332]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^333]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269; 2007 2517).
-[^334]: RS 742.101
-[^335]: RS 745.1
-[^336]: [RO 2009 5597, 6019; 2012 5619; 2013 1603. RO 2016 1845 annexe ch. I 1]. Voir actuellement la LF du 25 sept. 2015 (RS 742.41).
-[^337]: RS 745.2
-[^338]: Nouvelle teneur selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1er oct. 2011 (RO 2011 3961; FF 2010 821, 845)
-[^339]: Abrogé par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), avec effet au 1er mai 2000 (RO 2000 1121; FF 1999 5045).
-[^340]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017 (Publication de débats officiels secrets), en vigueur depuis le 1er mars 2018 (RO 2018 567; FF 2016 7105, 7359).
-[^341]: Introduit par le ch. I de la LF du 10 oct. 1997 (RO 1998 852; FF 1996 IV 533). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017 (Publication de débats officiels secrets), en vigueur depuis le 1er mars 2018 (RO 2018 567; FF 2016 7105, 7359).
-[^342]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^343]: RS 321.0
-[^344]: RS 311.1
-[^345]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^346]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^322]: Introduit par le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1 16; FF 1949 I 1233).
+[^323]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^324]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^325]: Introduit par l’art. 88 ch. 1 de la LF du 17 déc. 1976 sur les droits politiques, en vigueur depuis le 1er juil. 1978 (RO 1978 688; FF 1975 I 1337).
+[^326]: Abrogé par le ch. I de la LF du 18 mars 1971, avec effet au 1er juil. 1971 (RO 1971 777; FF 1965 I 569).
+[^327]: RS 742.101
+[^328]: RS 745.1
+[^329]: [RO 2009 5597, 6019; 2012 5619; 2013 1603. RO 2016 1845 annexe ch. I 1]. Voir actuellement la LF du 25 sept. 2015 (RS 742.41).
+[^330]: RS 745.2
+[^331]: Nouvelle teneur du par. selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1er oct. 2011 (RO 2011 3961; FF 2010 821, 845).
+[^332]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^333]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^334]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269; 2007 2517).
+[^335]: RS 742.101
+[^336]: RS 745.1
+[^337]: [RO 2009 5597, 6019; 2012 5619; 2013 1603. RO 2016 1845 annexe ch. I 1]. Voir actuellement la LF du 25 sept. 2015 (RS 742.41).
+[^338]: RS 745.2
+[^339]: Nouvelle teneur selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1er oct. 2011 (RO 2011 3961; FF 2010 821, 845)
+[^340]: Abrogé par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), avec effet au 1er mai 2000 (RO 2000 1121; FF 1999 5045).
+[^341]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017 (Publication de débats officiels secrets), en vigueur depuis le 1er mars 2018 (RO 2018 567; FF 2016 7105, 7359).
+[^342]: Introduit par le ch. I de la LF du 10 oct. 1997 (RO 1998 852; FF 1996 IV 533). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017 (Publication de débats officiels secrets), en vigueur depuis le 1er mars 2018 (RO 2018 567; FF 2016 7105, 7359).
+[^343]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
+[^344]: RS 321.0
+[^345]: RS 311.1
+[^346]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
 [^347]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
 [^348]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
-[^349]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986; FF 2002 2512, 1579).
-[^350]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^351]: Introduit par le ch. I de la LF du 9 oct. 1981 (RO 1982 1530; FF 1980 I 1216). Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^352]: Nouvelle teneur selon l’art. 43 de la LF du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avr. 1998 (RO 1998 892; FF 1996 III 1057).
-[^353]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077; FF 1989 II 961).
-[^354]: Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585). Voir aussi disp. trans. de cette mod. à la fin du texte.
-[^355]: RS 642.11
-[^356]: RS 642.14
-[^357]: Introduit par le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
-[^358]: Nouvelle teneur des phrases selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^359]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^360]: Nouvelle teneur selon l’art. 43 de la LF du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avr. 1998 (RO 1998 892; FF 1996 III 1057).
-[^361]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^362]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er août 1994 (RO 1994 1614; FF 1993 III 269).
-[^363]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077; FF 1989 II 961).
-[^364]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^365]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
-[^366]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^367]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^349]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
+[^350]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986; FF 2002 2512, 1579).
+[^351]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^352]: Introduit par le ch. I de la LF du 9 oct. 1981 (RO 1982 1530; FF 1980 I 1216). Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^353]: Nouvelle teneur selon l’art. 43 de la LF du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avr. 1998 (RO 1998 892; FF 1996 III 1057).
+[^354]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077; FF 1989 II 961).
+[^355]: Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585). Voir aussi disp. trans. de cette mod. à la fin du texte.
+[^356]: RS 642.11
+[^357]: RS 642.14
+[^358]: Introduit par le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
+[^359]: Nouvelle teneur des phrases selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^360]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^361]: Nouvelle teneur selon l’art. 43 de la LF du 10 oct. 1997 sur le blanchiment d’argent, en vigueur depuis le 1er avr. 1998 (RO 1998 892; FF 1996 III 1057).
+[^362]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^363]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er août 1994 (RO 1994 1614; FF 1993 III 269).
+[^364]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er août 1990 (RO 1990 1077; FF 1989 II 961).
+[^365]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^366]: Introduit par le ch. I de la LF du 18 mars 1994 (RO 1994 1614; FF 1993 III 269). Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
+[^367]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 [^368]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^369]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^369]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
 [^370]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^371]: Nouvelle teneur selon le ch. I 1 de la LF du 22 juin 2001 (Infractions aux disp. sur l’administration de la justice devant les tribunaux internationaux), en vigueur depuis le 1er juil. 2002 (RO 2002 1491; FF 2001 359).
-[^372]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^371]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^372]: Nouvelle teneur selon le ch. I 1 de la LF du 22 juin 2001 (Infractions aux disp. sur l’administration de la justice devant les tribunaux internationaux), en vigueur depuis le 1er juil. 2002 (RO 2002 1491; FF 2001 359).
 [^373]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 [^374]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^375]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-[^376]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^377]: Abrogés par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), avec effet au 1er mai 2000 (RO 2000 1121; FF 1999 5045).
-[^378]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-[^379]: Introduit par l’art. 24 ch. 1 de la LF du 20 juin 2003 sur l’investigation secrète (RO 2004 1409; FF 1998 3689). Nouvelle teneur selon l’annexe ch. 3 de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773; 2010 7147).
-[^380]: RS 121
-[^381]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^382]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^383]: RS 312.2
-[^384]: Introduit par l’annexe ch. 3 de la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
-[^385]: Nouvelle teneur selon l’annexe ch. 7 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2023 (RO 2022 232, 750; FF 2017 2765).
-[^386]: RS 220
-[^387]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^388]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
-[^389]: Introduit par l’annexe ch. 4 de la LF du 19 juin 1992 sur le protection des données (RO 1993 1945; FF 1988 II 421). Nouvelle teneur selon l’annexe ch. 2 de la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
-[^390]: RS 810.30
-[^391]: Introduit par l’annexe ch. 2 de la LF du 30 avr. 1997 sur les télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
-[^392]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998 (RO 1998 852; FF 1996 IV 533).
-[^393]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^394]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^395]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998 (RO 1998 852; FF 1996 IV 533).
-[^396]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^397]: Nouvelle du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^398]: Nouvelle teneur de la phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^399]: Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121; FF 1999 5045).
-[^400]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
+[^375]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^376]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+[^377]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^378]: Abrogés par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), avec effet au 1er mai 2000 (RO 2000 1121; FF 1999 5045).
+[^379]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+[^380]: Introduit par l’art. 24 ch. 1 de la LF du 20 juin 2003 sur l’investigation secrète (RO 2004 1409; FF 1998 3689). Nouvelle teneur selon l’annexe ch. 3 de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773; 2010 7147).
+[^381]: RS 121
+[^382]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^383]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^384]: RS 312.2
+[^385]: Introduit par l’annexe ch. 3 de la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
+[^386]: Nouvelle teneur selon l’annexe ch. 7 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2023 (RO 2022 232, 750; FF 2017 2765).
+[^387]: RS 220
+[^388]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^389]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^390]: Introduit par l’annexe ch. 4 de la LF du 19 juin 1992 sur le protection des données (RO 1993 1945; FF 1988 II 421). Nouvelle teneur selon l’annexe ch. 2 de la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
+[^391]: RS 810.30
+[^392]: Introduit par l’annexe ch. 2 de la LF du 30 avr. 1997 sur les télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2187; FF 1996 III 1361).
+[^393]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998 (RO 1998 852; FF 1996 IV 533).
+[^394]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^395]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^396]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1er avr. 1998 (RO 1998 852; FF 1996 IV 533).
+[^397]: Nouvelle teneur du membre de phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^398]: Nouvelle du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^399]: Nouvelle teneur de la phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^400]: Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1er mai 2000 (RO 2000 1121; FF 1999 5045).
 [^401]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
-[^402]: Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 7 oct. 2005 (Mise en oeuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add.), en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
-[^403]: Par. 2 introduit par l’art. 2 ch. 2 de l’AF du 7 oct. 2005 (Mise en oeuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add.), en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
-[^404]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
-[^405]: Introduit par le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
+[^402]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
+[^403]: Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 7 oct. 2005 (Mise en oeuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add.), en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+[^404]: Par. 2 introduit par l’art. 2 ch. 2 de l’AF du 7 oct. 2005 (Mise en oeuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add.), en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+[^405]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
 [^406]: Introduit par le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
-[^407]: Anciennement titre 19.
-[^408]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^409]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^410]: Actuellement: art. 341 al. 1.
-[^411]: RS 281.1
-[^412]: Actuellement: art. 341 al. 1.
-[^413]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^414]: RS 281.1
-[^415]: Actuellement: art. 341 al. 1.
-[^416]: Introduit par le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
-[^417]: RS 220
-[^418]: Introduit par le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
-[^419]: RS 220
-[^420]: Anciennement art. 325bis. Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (Bail à loyer et bail à ferme) (RO 1990 802; FF 1985 I 1369 in fine, disp. fin. tit. VIII et VIIIbis). Nouvelle teneur selon le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
-[^421]: RS 220
-[^422]: Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^423]: Nouvelle teneur selon le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
-[^424]: Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (Bail à loyer et bail à ferme), en vigueur depuis le 1er juil. 1990 (RO 1990 802; FF 1985 I 1369 in fine, disp. fin. tit. VIII et VIIIbis).
-[^425]: Actuellement: entreprise individuelle.
-[^426]: Nouvelle teneur selon le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
-[^427]: Introduit par le ch. I de la LF du 17 juin 1994 (RO 1994 2290; FF 1991 II 933). Nouvelle teneur selon l’annexe ch. 5 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949; 2004 3745).
-[^428]: Rectifié par la CdR de l’Ass. féd. (art. 58 al. 2 LParl; RS 171.10).
-[^429]: Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-[^430]: Nouvelle teneur selon le ch. I 2 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^431]: RS 220
-[^432]: Introduit par le ch. I 2 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^433]: RS 220
-[^434]: RS 951.31
-[^435]: Introduit par l’annexe 1 ch. 2 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^436]: RS 210
-[^437]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
-[^438]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^407]: Introduit par le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
+[^408]: Anciennement titre 19.
+[^409]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^410]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^411]: Actuellement: art. 341 al. 1.
+[^412]: RS 281.1
+[^413]: Actuellement: art. 341 al. 1.
+[^414]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^415]: RS 281.1
+[^416]: Actuellement: art. 341 al. 1.
+[^417]: Introduit par le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
+[^418]: RS 220
+[^419]: Introduit par le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
+[^420]: RS 220
+[^421]: Anciennement art. 325bis. Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (Bail à loyer et bail à ferme) (RO 1990 802; FF 1985 I 1369 in fine, disp. fin. tit. VIII et VIIIbis). Nouvelle teneur selon le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
+[^422]: RS 220
+[^423]: Abrogé par le ch. II 3 de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^424]: Nouvelle teneur selon le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
+[^425]: Introduit par le ch. II art. 4 de la LF du 15 déc. 1989 modifiant le CO (Bail à loyer et bail à ferme), en vigueur depuis le 1er juil. 1990 (RO 1990 802; FF 1985 I 1369 in fine, disp. fin. tit. VIII et VIIIbis).
+[^426]: Actuellement: entreprise individuelle.
+[^427]: Nouvelle teneur selon le ch. III 2 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
+[^428]: Introduit par le ch. I de la LF du 17 juin 1994 (RO 1994 2290; FF 1991 II 933). Nouvelle teneur selon l’annexe ch. 5 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949; 2004 3745).
+[^429]: Rectifié par la CdR de l’Ass. féd. (art. 58 al. 2 LParl; RS 171.10).
+[^430]: Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+[^431]: Nouvelle teneur selon le ch. I 2 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^432]: RS 220
+[^433]: Introduit par le ch. I 2 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^434]: RS 220
+[^435]: RS 951.31
+[^436]: Introduit par l’annexe 1 ch. 2 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^437]: RS 210
+[^438]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 (RO 1951 1; FF 1949 I 1233).
 [^439]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^440]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885, 5418).
-[^441]: RS 210
-[^442]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^443]: RS 313.0
-[^444]: Abrogés par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^445]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^446]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^447]: Abrogé par l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^448]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
-[^449]: RS 235.3
-[^450]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^440]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^441]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885, 5418).
+[^442]: RS 210
+[^443]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^444]: RS 313.0
+[^445]: Abrogés par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^446]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^447]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^448]: Abrogé par l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^449]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^450]: RS 235.3
 [^451]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
 [^452]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
 [^453]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
 [^454]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
 [^455]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
-[^456]: RS 235.1
-[^457]: RS 235.3
-[^458]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
-[^459]: RS 235.3
-[^460]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^456]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^457]: RS 235.1
+[^458]: RS 235.3
+[^459]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^460]: RS 235.3
 [^461]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^462]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^463]: RS 351.1
-[^464]: RS 235.1
-[^465]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^463]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^464]: RS 351.1
+[^465]: RS 235.1
 [^466]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^467]: Introduite par l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
-[^468]: RS 361
-[^469]: RS 142.31
-[^470]: RS 142.20
-[^471]: RS 363
-[^472]: Nouvelle teneur selon l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^473]: Introduite par l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
-[^474]: Introduit par l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 1er juil. 2021 (RO 2021 365; FF 2020 3361).
-[^475]: Abrogé par l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^476]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^477]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).
-[^478]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
-[^479]: RS 0.362.2
-[^480]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
-[^481]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^482]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).
-[^483]: RS 0.362.2
-[^484]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 (Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin), en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
-[^485]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces États dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
-[^486]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RO 2008 447; FF 2004 5593). Abrogé par l’annexe 2 ch. II de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^487]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
-[^488]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
-[^489]: Introduits par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale (RO 2010 3387, 3418; FF 2009 6091). Abrogés par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, avec effet au 1er mars 2019 (RO 2019 625; FF 2017 6565).
-[^490]: Abrogés par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^491]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
-[^492]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; BBl 2006 1057). Rectifié par la CdR de l’Ass. féd. le 20 fév. 2013 (RO 2013 845).
-[^493]: Abrogé par l’annexe ch. 1 de la LF du 15 déc. 2017 (Protection de l’enfant), avec effet au 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
-[^494]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^495]: [RS 1 113; RO 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146; 1999 1111, 2253, 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
-[^496]: RS 142.31
-[^497]: RS 741.01
-[^498]: RS 431.01
-[^499]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^500]: Introduite par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigeur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^501]: RS 824.0
-[^502]: Introduite par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015, en vigeur depuis le 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^503]: Introduite par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^504]: RS 510.10
-[^505]: Introduite par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^506]: Introduite par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^507]: Introduite par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^508]: RS 520.1
-[^509]: Introduite par l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^510]: RS 121
-[^511]: Introduite par l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^512]: Introduite par l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^513]: RS 142.20
-[^514]: Introduite par l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^515]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er janv. 2022 (RO 2021 565, 672; FF 2019 4541).
-[^516]: RS 748.0
-[^517]: RS 311.1
-[^518]: Introduit par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003 (RO 2006 3545; FF 1999 1787). Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^519]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^520]: Anciennement al. 3.
-[^521]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^522]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^523]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153). Cette mod. sera sans objet ou abrogée au moment de l’entrée en vigueur de la loi du 17 juin 2019 sur le casier judiciaire (RS 330; FF 2016 4703) (RO 2022 352 art. 42).
-[^524]: RS 941.42
-[^525]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^526]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1er janv. 2005 (RO 2004 4655).
-[^527]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4237).
-[^528]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1er janv. 2005 (RO 2004 4655).
-[^529]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^530]: RS 120
-[^531]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4843; FF 2001 5819).
-[^532]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^533]: Introduite par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv 2010 (RO 2009 6617; FF 2008 2841).
-[^534]: Introduite par l’annexe ch. 3 de la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6715; FF 2011 1).
-[^535]: RS 312.2
-[^536]: Introduite par l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^537]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er janv. 2022 (RO 2021 565, 672; FF 2019 4541).
-[^538]: RS 748.0
-[^539]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277; 2017 2297; FF 2014 6693).
-[^540]: RS 510.10
-[^541]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^542]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^543]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^544]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277; 2017 2297; FF 2014 6693).
-[^545]: Anciennement al. 2ter. Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée (RO 2009 6617; FF 2008 2841). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015; 2011 487; FF 2009 5331).
-[^546]: Introduit par l’annexe ch. 2 de la LF du 19 mars 2010 (RO 2010 6015; FF 2009 5331). Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^547]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^548]: Anciennement al. 2sexies. Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
-[^549]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4237).
-[^550]: Nouvelle teneur selon le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er janv. 2022 (RO 2021 565, 672; FF 2019 4541).
-[^551]: Introduit par le ch. II 1 de la LF du 3 oct. 2008 (RO 2009 1093; FF 2008 2379). Abrogé par selon le ch. II 1 de la LF du 25 sept. 2015, avec effet au 1er juil. 2016 (RO 2016 1883; FF 2014 6493).
-[^552]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
-[^553]: Nouvelle teneur selon l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
-[^554]: Introduite par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
-[^555]: RS 311.1
-[^556]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^557]: Introduite par l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^558]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539 3544; FF 2005 4425).
-[^559]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire, RO 2006 3539; FF 2005 4425). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 6015, 2011 487; FF 2009 5331).
-[^560]: RS 321.0
-[^561]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire, RO 2006 3539; FF 2005 4425). Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^562]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^563]: Introduit par le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^564]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^565]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^566]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^567]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^568]: RS 321.0
-[^569]: RS 311.1
-[^570]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^571]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^572]: RS 321.0
-[^573]: RS 311.1
-[^574]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^575]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^576]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^577]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^578]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^579]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^580]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055;FF 2012 8151).
-[^581]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^582]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^583]: Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 1er janv. 2019 (RO 2018 3803; FF 2016 5905).
-[^584]: RS 321.0
-[^585]: RS 311.1
-[^586]: Introduit par le ch. II 2 de la LF du 6 oct. 2006 (réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^587]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375; 2016 5983).
-[^588]: RS 312.4
-[^589]: Introduit par l’annexe ch. 1 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
-[^590]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^591]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^592]: RS 220
-[^593]: RS 170.32
-[^594]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375; 2016 5983).
-[^595]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^596]: En vigueur depuis le 1er janv. 2006 selon l’O du 2 déc. 2005 (RO 2005 5723).
-[^597]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
-[^598]: LF du 18 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 777; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840). Abrogées par le ch. IV de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459, 3535; FF 1999 1787).
-[^599]: RO 2006 3459; FF 1999 1787
-[^600]: RO 1971 777
-[^601]: RS 3 193
-[^602]: RO 1951 1
-[^603]: RS 3 193
-[^604]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^605]: RO 1971 777
-[^606]: RO 1971 777
-[^607]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^608]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
-[^609]: RO 2015 1623; FF 2014 863, 885
-[^610]: RO 2015 1389; FF 2014 585
-[^611]: RO 2016 1249; FF 2012 4385
+[^467]: Nouvelle teneur selon l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^468]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^469]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
+[^470]: RS 361
+[^471]: RS 142.31
+[^472]: RS 142.20
+[^473]: RS 631.0
+[^474]: RS 363
+[^475]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
+[^476]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
+[^477]: Introduit par l’annexe 2 ch. 1 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 23 janv. 2023 (RO 2021 365; 2022 638; FF 2020 3361).
+[^478]: Abrogé par l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^479]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^480]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).
+[^481]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
+[^482]: RS 0.362.2
+[^483]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^484]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^485]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1er avr. 2006 (RO 2006 1017; FF 2005 895).
+[^486]: RS 0.362.2
+[^487]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 (Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin), en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
+[^488]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces États dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32); Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
+[^489]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin (RO 2008 447; FF 2004 5593). Abrogé par l’annexe 2 ch. II de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^490]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1er juin 2008 (RO 2008 447; FF 2004 5593).
+[^491]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 (RO 2021 365; 2022 638; FF 2020 3361).
+[^492]: Introduits par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale (RO 2010 3387, 3418; FF 2009 6091). Abrogés par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, avec effet au 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^493]: Abrogés par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^494]: Nouvelle teneur selon l’annexe ch. I de l’AF du 27 sept. 2013 (Conv. de Lanzarote), en vigueur depuis le 1er juil. 2014 (RO 2014 1159; FF 2012 7051).
+[^495]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; BBl 2006 1057). Rectifié par la CdR de l’Ass. féd. le 20 fév. 2013 (RO 2013 845).
+[^496]: Abrogé par l’annexe ch. 1 de la LF du 15 déc. 2017 (Protection de l’enfant), avec effet au 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^497]: Abrogés par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^498]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique (RO 2014 2055;FF 2012 8151). Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^499]: Abrogés par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^500]: Introduit par le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique (RO 2014 2055;FF 2012 8151). Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^501]: Introduit par le ch. II 2 de la LF du 6 oct. 2006 (réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^502]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375; 2016 5983).
+[^503]: RS 312.4
+[^504]: Introduit par l’annexe ch. 1 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
+[^505]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^506]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^507]: RS 220
+[^508]: RS 170.32
+[^509]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375; 2016 5983).
+[^510]: Nouvelle teneur selon l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^511]: En vigueur depuis le 1er janv. 2006 selon l’O du 2 déc. 2005 (RO 2005 5723).
+[^512]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1er août 2008 (RO 2008 2961; FF 2006 869).
+[^513]: Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^514]: LF du 18 mars 1971, en vigueur depuis le 1er juil. 1971 (RO 1971 777; FF 1965 I 569) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1er janv. 1974 (RO 1973 1840). Abrogées par le ch. IV de la LF du 13 déc. 2002, avec effet au 1er janv. 2007 (RO 2006 3459, 3535; FF 1999 1787).
+[^515]: RO 2006 3459; FF 1999 1787
+[^516]: RO 1971 777
+[^517]: RS 3 193
+[^518]: RO 1951 1
+[^519]: RS 3 193
+[^520]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425).
+[^521]: RO 1971 777
+[^522]: Abrogé par l’annexe 1 ch. 3 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^523]: RO 2015 1623; FF 2014 863, 885
+[^524]: RO 2015 1389; FF 2014 585
+[^525]: RO 2016 1249; FF 2012 4385
