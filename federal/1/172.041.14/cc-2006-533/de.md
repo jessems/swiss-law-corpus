@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/533"
 title: "Verordnung vom 5. Juli 2006 über Gebühren für Dienstleistungen des Bundesamtes für Justiz (Gebührenverordnung BJ, GebV-BJ)"
 short: "GebV-BJ"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/533/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2006-533-20070101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/533/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2006-533-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Gebühren für Dienstleistungen des <br>Bundesamtes für Ju
 
 (Gebührenverordnung BJ, GebV-BJ)
 
-vom 5. Juli 2006 (Stand am 1. Januar 2007)
+vom 5. Juli 2006 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -39,12 +39,12 @@ Diese Verordnung gilt nicht für Verfügungen und Dienstleistungen:
 
 - a. des Eidgenössischen Handelsregisteramtes;
 - b. des Eidgenössischen Amtes für das Zivilstandswesen;
-- c. des Eidgenössischen Zentralstrafregisters;
-- d. des BJ gestützt auf das Öffentlichkeitsgesetz vom 17. Dezember 2004[^2].
+- c.[^2] der registerführenden Stelle des Strafregister-Informationssystems VOSTRA;
+- d. des BJ gestützt auf das Öffentlichkeitsgesetz vom 17. Dezember 2004[^3].
 
 ###### Art. 2 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^3].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^4].
 
 ###### Art. 3 Gebührenbemessung
 
@@ -58,13 +58,14 @@ Für Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit o
 
 ###### Art. 5 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Oktober 1985[^4] über Gebühren für Dienstleistungen des Bundesamtes für Justiz wird aufgehoben.
+Die Verordnung vom 30. Oktober 1985[^5] über Gebühren für Dienstleistungen des Bundesamtes für Justiz wird aufgehoben.
 
 ###### Art. 6 Inkrafttreten
 
 Die Verordnung tritt am 1. Januar 2007 in Kraft.
 
 [^1]: SR 172.010
-[^2]: SR 152.3
-[^3]: SR 172.041.1
-[^4]: [AS 1985 1699, 1993 1260, 1999 3480 Art. 17 Ziff. 1]
+[^2]: Fassung gemäss Anhang 10 Ziff. II 5 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^3]: SR 152.3
+[^4]: SR 172.041.1
+[^5]: [AS 1985 1699; 1993 1260; 1999 3480 Art. 17 Ziff. 1]
