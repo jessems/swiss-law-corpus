@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/597"
 title: "Verordnung vom 12. Oktober 2016 über die Informationssysteme des Bundes im Bereich Sport (IBSV)"
 short: "IBSV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2016-597-20200701-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2016-597-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Informationssysteme des Bundes im Bereich Sport
 
 (IBSV)
 
-vom 12. Oktober 2016 (Stand am 1. Juli 2020)
+vom 12. Oktober 2016 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -77,7 +77,7 @@ Der automatische Austausch von Daten ist zulässig:
 
 Die folgenden Daten werden während folgender verkürzten Dauer aufbewahrt:
 
-- a. Strafdaten, soweit sie zur Begründung eines Entscheids betreffend Erteilung, Sistierung oder Entzug einer Anerkennung als J+S-Kader erforderlich sind und sofern sie aus dem Strafregister entfernt worden sind: bis die betroffene Person die Vernichtung der Daten verlangt;
+- a.[^4] Strafdaten, soweit sie zur Begründung eines Entscheids betreffend Erteilung, Sistierung oder Entzug einer Anerkennung als J+S-Kader erforderlich sind und sofern sie im Strafregister-Informationssystems VOSTRA nicht mehr im Behördenauszug 2 erscheinen: bis die betroffene Person die Vernichtung der Daten verlangt;
 - b. Angaben über Untersuchungen und die Verhängung von Massnahmen im Zusammenhang mit Verstössen gegen Bestimmungen des fairen und sicheren Sports: bis zum unwiderruflichem Verlust der Wettkampflizenz bei Sportarten, bei denen die Teilnahme an Wettkämpfen nur mit Lizenz möglich ist;
 - c. alle übrigen Daten, die während zehn Jahren nicht verändert worden sind: bis die betroffene Person deren Vernichtung verlangt.
 
@@ -195,7 +195,7 @@ Erfasst werden folgende Personendaten:
 - f. Korrespondenzsprache;
 - g. Verweis auf erstellte und versendete Dokumente.
 
-###### Art. 22[^4]
+###### Art. 22[^5]
 
 ###### Art. 23 Aufbewahrungsdauer
 
@@ -233,7 +233,7 @@ Die Informationssysteme für Gebäude und Anlagen enthalten alle Personendaten u
 
 Informationen zu Reservationen und Nutzungen von Gebäuden und Anlagen können auf dem Gelände des BASPO auf öffentlich zugänglichen elektronischen Informationstafeln publiziert werden.
 
-###### Art. 27[^5]
+###### Art. 27[^6]
 
 ###### Art. 28 Aufbewahrungsdauer
 
@@ -286,7 +286,7 @@ Zuzüglich zur Pauschalgebühr müssen entrichten:
 - a. die Kantone und das Fürstentum Liechtenstein: 1 Franken für jeden J+S-Kurs oder jedes J+S-Lager, das unter ihrer Aufsicht durchgeführt wird;
 - b. die Kantone, das Fürstentum Liechtenstein und private Organisationen: 1 Franken für jedes unter ihrer Aufsicht durchgeführte Angebot der Kaderbildung in J+S und ESA.
 
-<sup>3</sup> Keine Gebühren werden erhoben von Sport- und Jugendverbänden, die nach dem Sportförderungsgesetz vom 17. Juni 2011[^6] unterstützt werden.
+<sup>3</sup> Keine Gebühren werden erhoben von Sport- und Jugendverbänden, die nach dem Sportförderungsgesetz vom 17. Juni 2011[^7] unterstützt werden.
 
 <sup>4</sup> Behörden und Organisationen, denen Daten des nationalen Informationssystems für Sport durch ein Abrufverfahren zugänglich gemacht werden, tragen die Anschaffungs- und Betriebskosten ihrer Informatikinfrastrukturen, wie Geräte, Netzwerke und Programme, die sie zur Nutzung des Informationssystems benötigen.
 
@@ -294,7 +294,7 @@ Zuzüglich zur Pauschalgebühr müssen entrichten:
 
 ###### Art. 33 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 5. September 2012[^7] über die Informationssysteme des Bundes im Bereich Sport wird aufgehoben.
+Die Verordnung vom 5. September 2012[^8] über die Informationssysteme des Bundes im Bereich Sport wird aufgehoben.
 
 ###### Art. 34 Inkrafttreten
 
@@ -303,7 +303,8 @@ Diese Verordnung tritt am 1. November 2016 in Kraft.
 [^1]: SR 172.010
 [^2]: SR 415.1
 [^3]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1545).
-[^4]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1545).
+[^4]: Fassung gemäss Anhang 10 Ziff. II 16 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
 [^5]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1545).
-[^6]: SR 415.0
-[^7]: [AS 2012 4645]
+[^6]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1545).
+[^7]: SR 415.0
+[^8]: [AS 2012 4645]
