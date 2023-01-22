@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/127"
 title: "Ordinanza del 12 febbraio 2020 sugli appalti pubblici (OAPub)"
 short: "OAPub"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-127-20210101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230123-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli appalti pubblici
 
 (OAPub)
 
-del 12 febbraio 2020 (Stato 1° gennaio 2021)
+del 12 febbraio 2020 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -401,7 +401,7 @@ A prova dell’adempimento delle condizioni di partecipazione e dei criteri di i
 - 14. dichiarazione sul numero e sulla funzione delle persone occupate dall’offerente nei tre anni precedenti il bando;
 - 15. dichiarazione riguardante le risorse di personale e i mezzi tecnici che possono essere impiegati in vista dell’esecuzione della commessa da aggiudicare;
 - 16. titoli di studio e attestati di capacità professionale dei collaboratori o dei quadri dirigenziali dell’offerente, segnatamente delle persone cui si prevede di affidare la responsabilità dell’esecuzione della commessa da aggiudicare;
-- 17. estratto del casellario giudiziale dei quadri dirigenziali e delle persone cui si prevede di affidare la responsabilità dell’esecuzione della commessa messa a concorso.
+- 17. estratto per privati del casellario giudiziale informatizzato VOSTRA dei quadri dirigenziali e delle persone cui si prevede di affidare la responsabilità dell’esecuzione della commessa messa a concorso.
 
 [^1]: RS 172.056.1
 [^2]: www.simap.ch
