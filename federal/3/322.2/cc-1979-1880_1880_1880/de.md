@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Verordnung vom 24. Oktober 1979 über die Militärstrafrechtspflege (MStV)"
 short: "MStV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20180101/de/xml/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20180101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20230123/de/xml/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärstrafrechtspflege
 
 (MStV)
 
-vom 24. Oktober 1979 (Stand am 1. Januar 2018)
+vom 24. Oktober 1979 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -375,10 +375,10 @@ Das Urteilsdispositiv wird folgenden Stellen zugestellt:
 - a. unmittelbar nach Eröffnung des Urteils, wenn die verurteilte Person sofort in Haft gesetzt wird: der zuständigen Behörde des Vollzugskantons;
 - b.
   unverzüglich nach Eintritt der Rechtskraft:
-  - 1. dem Bundesamt für Justiz (Schweizerisches Strafregister),
+  - 1.[^51] der Koordinationsstelle der Militärjustiz zur Eintragung in das Strafregister-Informationssystem VOSTRA,
   - 2. dem Vollzugskanton zum Vollzug von Bussen und Kosten.
 
-###### Art. 60a[^51] Zustellung von Urteilsausfertigungen
+###### Art. 60a[^52] Zustellung von Urteilsausfertigungen
 
 <sup>1</sup> Die Zustellung der Urteilsausfertigungen ist Sache der Gerichtskanzlei.
 
@@ -391,20 +391,20 @@ Urteilsausfertigungen werden folgenden Empfängern und Empfängerinnen zugestell
 - c. der geschädigten Person, sofern ein Zivilanspruch gestellt wurde, und dem Opfer, das die Zustellung des Urteils verlangt hat;
 - d. dem Oberauditorat;
 - e. bei zu vollziehenden Freiheitsstrafen: dem Vollzugskanton;
-- f. im Falle von Artikel 81 Absätze 3 und 4 MStG: dem Bundesamt für Zivildienst (ZIVI)[^52];
+- f. im Falle von Artikel 81 Absätze 3 und 4 MStG: dem Bundesamt für Zivildienst (ZIVI)[^53];
 - g. dem Kommandanten, der den Befehl zur Voruntersuchung erteilt hat oder der Dienststelle, die den Antrag auf Einleitung eines Strafverfahrens gestellt hat zur Kenntnisnahme und zur Weiterleitung an den Kommandanten der aktuellen Einteilungseinheit der verurteilten Person;
-- h.[^53] dem Kommando Ausbildung und der Logistikbasis der Armee bei Strassenverkehrsdelikten;
+- h.[^54] dem Kommando Ausbildung und der Logistikbasis der Armee bei Strassenverkehrsdelikten;
 - i. bei Delikten im Bereich des Rechnungswesens: der Logistikbasis der Armee, Sektion Truppenrechnungswesen;
 - k. bei Delikten im Bereich der Feldpost: dem Feldpostdienst;
-- l.[^54] in Fällen, bei denen eine der Militärversicherung unterstellte Person verletzt oder getötet worden ist: der Militärversicherung;
+- l.[^55] in Fällen, bei denen eine der Militärversicherung unterstellte Person verletzt oder getötet worden ist: der Militärversicherung;
 - m. bei Unfällen oder Zwischenfällen im Flugdienst- oder Fallschirmsprungdienst: dem Chef Militärjustiz der Luftwaffe;
 - n. in Fällen von Spionage oder Störung der militärischen Sicherheit: der Bundesanwaltschaft.
 
-<sup>3</sup> Wurden Mängel bei Vorschriften oder Material festgestellt, so sind dem Chef der Armee und dem Kommando Ausbildung Urteile in anonymisierter Fassung zu übermitteln; soweit ausreichend kann statt der Urteilszustellung ein Bericht erstattet werden.[^55]
+<sup>3</sup> Wurden Mängel bei Vorschriften oder Material festgestellt, so sind dem Chef der Armee und dem Kommando Ausbildung Urteile in anonymisierter Fassung zu übermitteln; soweit ausreichend kann statt der Urteilszustellung ein Bericht erstattet werden.[^56]
 
 <sup>4</sup> Für die Zustellung von Urteilen, die geheim zu haltende Tatsachen enthalten, sind Artikel 154 Absatz 2 MStP und Artikel 58 dieser Verordnung zu beachten.
 
-###### Art. 61[^56] Rückgabe von Gegenständen, Vermögenswerten und Gerichtsakten
+###### Art. 61[^57] Rückgabe von Gegenständen, Vermögenswerten und Gerichtsakten
 
 <sup>1</sup> Ist das Urteil rechtskräftig, so sind beschlagnahmte, verwahrte oder eingezogene Gegenstände sowie Vermögenswerte gemäss richterlicher Verfügung und nach allfälliger Absprache mit dem Oberauditorat an die zuständige Stelle weiterzuleiten.
 
@@ -416,11 +416,11 @@ Ins Ausland zuzustellende Urteile sind dem Oberauditorat zu übermitteln, der f�
 
 ### 3. Abschnitt: …
 
-###### Art. 63[^57]
+###### Art. 63[^58]
 
 ### 4. Abschnitt: …
 
-###### Art. 64 und 65[^58]
+###### Art. 64 und 65[^59]
 
 ## Drittes Kapitel: Rechtsmittel
 
@@ -428,13 +428,13 @@ Ins Ausland zuzustellende Urteile sind dem Oberauditorat zu übermitteln, der f�
 
 Der Gerichtsschreiber des Gerichts, das den Entscheid gefällt hat, meldet das Einreichen oder den Rückzug eines Rechtsmittels (Appellation, Kassationsbeschwerde, Rekurs) ohne Verzug der Gegenpartei.
 
-###### Art. 67[^59] Revision; Abklärungen
+###### Art. 67[^60] Revision; Abklärungen
 
 Sind bei Revisionsgesuchen Abklärungen durch den Untersuchungsrichter notwendig, so wird dieser nach Rücksprache mit dem zuständigen Präsidenten und dem Chef der betroffenen Untersuchungsrichterregion durch den Oberauditor bestimmt.
 
 ## Viertes Kapitel: Vollzug von Strafen und Massnahmen
 
-###### Art. 68 Vollzug[^60]
+###### Art. 68 Vollzug[^61]
 
 <sup>1</sup> Als Vollzugskanton ist der Wohnsitzkanton zu bezeichnen, wenn der Verurteilte oder der unter disziplinarischer Bestrafung oder Auferlegung von Kosten Freigesprochene Wohnsitz in der Schweiz hat.
 
@@ -442,9 +442,9 @@ Sind bei Revisionsgesuchen Abklärungen durch den Untersuchungsrichter notwendig
 
 <sup>3</sup> Zur Übertragung des Vollzugs einer Freiheitsstrafe oder einer sichernden Massnahme an einen andern als den Wohnsitzkanton (Art. 212 MStP) ist der Oberauditor zuständig.
 
-<sup>4</sup> Vollzugsinstanz bei Verpflichtung zu einer Arbeitsleistung im öffentlichen Interesse ist das ZIVI.[^61]
+<sup>4</sup> Vollzugsinstanz bei Verpflichtung zu einer Arbeitsleistung im öffentlichen Interesse ist das ZIVI.[^62]
 
-###### Art. 69[^62] Einzug von Kosten und Bussen
+###### Art. 69[^63] Einzug von Kosten und Bussen
 
 Die dem Beurteilten auferlegten Kosten und Bussen ziehen die Kantone ein. Die Erträge aus auferlegten Kosten sind dem Bund abzuliefern. Die Bussen verfallen dem einziehenden Kanton.
 
@@ -462,19 +462,19 @@ Ist der Verurteilte der Schweiz zum Vollzug eines Urteils ausgeliefert worden, s
 
 <sup>1</sup> Die Ausschreibung zum Vollzug des Urteils ist Sache des Vollzugskantons.
 
-<sup>2</sup> …[^63]
+<sup>2</sup> …[^64]
 
 ###### Art. 73 Widerruf von Ausschreibungen
 
 <sup>1</sup> Schreibt der Vollzugskanton einen in Abwesenheit Verurteilten zum Vollzug des Urteils aus, so widerruft die kontrollführende Stelle eine durch den militärischen Richter angeordnete Ausschreibung.
 
-<sup>2</sup> Stellt sich der in Abwesenheit Verurteilte oder wird er verhaftet, und verlangt er die Aufhebung des Urteils, so veranlasst die zuständige Kanzlei nach Rücksprache mit dem leitenden Präsidenten des Gerichts den Vollzugskanton zum Widerruf der Ausschreibung. Nimmt der Verurteilte das Urteil an, so widerruft der Vollzugskanton die Ausschreibung von sich aus.[^64]
+<sup>2</sup> Stellt sich der in Abwesenheit Verurteilte oder wird er verhaftet, und verlangt er die Aufhebung des Urteils, so veranlasst die zuständige Kanzlei nach Rücksprache mit dem leitenden Präsidenten des Gerichts den Vollzugskanton zum Widerruf der Ausschreibung. Nimmt der Verurteilte das Urteil an, so widerruft der Vollzugskanton die Ausschreibung von sich aus.[^65]
 
-###### Art. 74[^65] Überwachung des Vollzugs
+###### Art. 74[^66] Überwachung des Vollzugs
 
 Erfolgt die Ausschreibung zum Vollzug eines Abwesenheitsurteils nicht innert dreier Monate seit der Verurteilung, so meldet die Gerichtskanzlei dies dem Oberauditor.
 
-###### Art. 75[^66]
+###### Art. 75[^67]
 
 # Dritter Titel: Militärstrafgesetz
 
@@ -482,7 +482,7 @@ Erfolgt die Ausschreibung zum Vollzug eines Abwesenheitsurteils nicht innert dre
 
 ### 1. Abschnitt: Eidgenössisches Grenzwachtkorps
 
-###### Art. 76[^67] Untersuchungsbefehl
+###### Art. 76[^68] Untersuchungsbefehl
 
 Den Befehl zur vorläufigen Beweisaufnahme oder zur Voruntersuchung gegen Angehörige des Grenzwachtkorps erteilt der Oberauditor.
 
@@ -494,11 +494,11 @@ Den Befehl zur vorläufigen Beweisaufnahme oder zur Voruntersuchung gegen Angeh�
 
 ### 2. Abschnitt: …
 
-###### Art. 78–85[^68]
+###### Art. 78–85[^69]
 
 ### 3. Abschnitt: …
 
-###### Art. 86–90[^69]
+###### Art. 86–90[^70]
 
 ## Zweites Kapitel: Verfahren bei Ehrverletzungen
 
@@ -516,7 +516,7 @@ Den Befehl zur vorläufigen Beweisaufnahme oder zur Voruntersuchung gegen Angeh�
 
 <sup>2</sup> Kann die Sache nicht gütlich beigelegt werden, so ist der Befehl zur Voruntersuchung zu erteilen. Es ist dabei anzugeben, ob die den Befehl erteilende Stelle ihrerseits Strafantrag stellt oder nicht.
 
-<sup>3</sup> Der Untersuchungsrichter informiert den Verletzten bei der ersten Einvernahme über die Formvorschriften des Strafantrages und gibt ihm Gelegenheit, ihn allenfalls zu ergänzen oder zu präzisieren.[^70]
+<sup>3</sup> Der Untersuchungsrichter informiert den Verletzten bei der ersten Einvernahme über die Formvorschriften des Strafantrages und gibt ihm Gelegenheit, ihn allenfalls zu ergänzen oder zu präzisieren.[^71]
 
 ###### Art. 93 Rückzug des Strafantrags
 
@@ -526,13 +526,13 @@ Den Befehl zur vorläufigen Beweisaufnahme oder zur Voruntersuchung gegen Angeh�
 
 ## Drittes Kapitel: Disziplinarstrafordnung
 
-###### Art. 94[^71] Delegationsverbot
+###### Art. 94[^72] Delegationsverbot
 
-<sup>1</sup> Kommandanten und Militärbehörden dürfen weder ihre Disziplinarstrafgewalt noch ihre Disziplinarstrafbefugnisse auf untergeordnete Stellen übertragen. Vorbehalten bleibt die Befugnis des Chefs VBS, seine Disziplinarstrafgewalt dem Chef der Armee und seinem Stellvertreter, den Direktunterstellten des Chefs der Armee und dem Kommando Ausbildung (Personelles der Armee) zu übertragen.[^72]
+<sup>1</sup> Kommandanten und Militärbehörden dürfen weder ihre Disziplinarstrafgewalt noch ihre Disziplinarstrafbefugnisse auf untergeordnete Stellen übertragen. Vorbehalten bleibt die Befugnis des Chefs VBS, seine Disziplinarstrafgewalt dem Chef der Armee und seinem Stellvertreter, den Direktunterstellten des Chefs der Armee und dem Kommando Ausbildung (Personelles der Armee) zu übertragen.[^73]
 
 <sup>2</sup> Die übertragene Disziplinarstrafgewalt darf nicht weiter übertragen werden.
 
-###### Art. 95[^73] Disziplinarstrafgewalt
+###### Art. 95[^74] Disziplinarstrafgewalt
 
 <sup>1</sup>
 
@@ -542,7 +542,7 @@ Die Disziplinarstrafgewalt steht zu:
 - b. den zuständigen kantonalen Militärbehörden in leichten Fällen der
   - 1. Nichterfüllung der Inspektionspflicht, der Nichtbefolgung von Dienstvorschriften sowie des Missbrauchs und der Verschleuderung von Material im Bereich der Mannschafts- und Offiziersausrüstung,
   - 2. Nichterfüllung der Schiesspflicht und der Zuwiderhandlung gegen die Vorschriften des Schiesswesens ausser Dienst;
-- c.[^74] dem Kommando Ausbildung in allen andern Fällen.
+- c.[^75] dem Kommando Ausbildung in allen andern Fällen.
 
 <sup>2</sup>
 
@@ -556,7 +556,7 @@ Steht die Disziplinarstrafgewalt den kantonalen Militärbehörden zu, so wird si
 
 Die Strafbefugnisse und Zuständigkeiten bestimmt Anhang 2.
 
-###### Art. 97[^75] Übertragung der Disziplinarstrafgewalt
+###### Art. 97[^76] Übertragung der Disziplinarstrafgewalt
 
 <sup>1</sup> Die Disziplinarstrafgewalt gegenüber ins Ausland abkommandierten Angehörigen der Armee, die nicht Dienst in ihren Truppenkörpern/Formationen und keinen friedensfördernden Dienst leisten, steht dem entsendenden Kommando beziehungsweise. der entsendenden Verwaltungseinheit zu. Reicht die Strafbefugnis nicht aus, so sind die Akten der nächsten vorgesetzten Stelle zuzustellen. Arreststrafen müssen auf jeden Fall in der Schweiz vollzogen werden.
 
@@ -564,7 +564,7 @@ Die Strafbefugnisse und Zuständigkeiten bestimmt Anhang 2.
 
 Dem Chef der Armee und seinem Stellvertreter steht in folgenden Fällen die Disziplinarstrafgewalt gegenüber Zivilpersonen zu:
 
-- a. bei Verstössen gegen das Bundesgesetz vom 23. Juni 1950[^76] über den Schutz militärischer Anlagen oder gegen sich darauf stützende Erlasse oder Massnahmen;
+- a. bei Verstössen gegen das Bundesgesetz vom 23. Juni 1950[^77] über den Schutz militärischer Anlagen oder gegen sich darauf stützende Erlasse oder Massnahmen;
 - b. bei der Verletzung militärischer Geheimnisse (Art. 106 MStG);
 - c. bei Ungehorsam gegen militärische und behördliche Massnahmen, die der Vorbereitung oder Durchführung der Mobilmachung der Armee oder der Wahrung des militärischen Geheimnisses dienen (Art. 107 MStG).
 
@@ -580,7 +580,7 @@ Dem Chef der Armee und seinem Stellvertreter steht in folgenden Fällen die Disz
 
 Auf Waffenplätzen müssen genügend Arrestlokale vorhanden sein. An anderen Standorten hat die Truppe rechtzeitig dafür zu sorgen, dass geeignete Arrestlokale zur Verfügung stehen.
 
-###### Art. 99a[^77]
+###### Art. 99a[^78]
 
 ###### Art. 100 Disziplinargerichtsverfahren
 
@@ -590,17 +590,17 @@ Auf Waffenplätzen müssen genügend Arrestlokale vorhanden sein. An anderen Sta
 
 ## Viertes Kapitel: Gerichtsbarkeit
 
-###### Art. 101[^78] Gerichtsbarkeit bei Strassenverkehrsdelikten
+###### Art. 101[^79] Gerichtsbarkeit bei Strassenverkehrsdelikten
 
 Für Strassenverkehrsdelikte, begangen während Fahrten zwischen Wohnort und Arbeits- oder Einsatzort unterstehen die Berufs- und Zeitmilitärs sowie die Angehörigen des Grenzwachtkorps der Militärgerichtsbarkeit nur, wenn Verkehrsvorschriften im Zusammenhang mit einer anderen nach Militärstrafgesetz strafbaren Handlung verletzt werden. Dies gilt auch, wenn diese Personen ein Dienstfahrzeug benutzen oder die Uniform tragen.
 
-###### Art. 101a[^79] Ermächtigung zur Strafverfolgung
+###### Art. 101a[^80] Ermächtigung zur Strafverfolgung
 
-<sup>1</sup> Die Ermächtigung zur Durchführung des zivilen Verfahrens nach den Artikeln 219 Absatz 2 und 222 Absatz 1 MStG erteilt das Oberauditorat.[^80]
+<sup>1</sup> Die Ermächtigung zur Durchführung des zivilen Verfahrens nach den Artikeln 219 Absatz 2 und 222 Absatz 1 MStG erteilt das Oberauditorat.[^81]
 
 <sup>2</sup> Die Befugnisse des Oberbefehlshabers der Armee bleiben vorbehalten.
 
-<sup>3</sup> Die Ermächtigung nach Artikel 222 MStG muss nicht eingeholt werden, wenn durch ein zuständiges Organ das Bundesgesetz vom 24. Juni 1970[^81] über Ordnungsbussen im Strassenverkehr oder ein kantonales Ordnungsbussenverfahren angewendet wird.
+<sup>3</sup> Die Ermächtigung nach Artikel 222 MStG muss nicht eingeholt werden, wenn durch ein zuständiges Organ das Bundesgesetz vom 24. Juni 1970[^82] über Ordnungsbussen im Strassenverkehr oder ein kantonales Ordnungsbussenverfahren angewendet wird.
 
 # Vierter Titel: Schlussbestimmungen
 
@@ -608,26 +608,26 @@ Für Strassenverkehrsdelikte, begangen während Fahrten zwischen Wohnort und Arb
 
 Es werden aufgehoben:
 
-- 1. Verordnung vom 27. Dezember 1927[^82] betreffend die Aufsicht über die mit bedingtem Strafvollzug verurteilten Dienstpflichtigen während des Dienstes;
-- 2. Bundesratsbeschluss vom 18. September 1933[^83] über Ausführungsbestimmungen zu Artikel 3 Ziffer 3 des Militärstrafgesetzes;
-- 3. Bundesratsbeschluss vom 29. September 1947[^84] über die Strafrechtspflege für das eidgenössische Grenzwachtkorps;
-- 4. Bundesratsbeschluss vom 15. Mai 1951[^85] über Ausführungsbestimmungen zum Militärstrafgesetz und zur Militärstrafgerichtsordnung;
-- 5. Verordnung vom 29. Mai 1951[^86] über das Rechnungswesen der Militärjustiz;
-- 6. Verordnung vom 29. Januar 1954[^87] über die Militärstrafrechtspflege;
-- 7. Bundesratsbeschluss vom 14. Februar 1968[^88] über den Vollzug der Haftstrafe an Dienstverweigerern aus Gewissensgründen;
-- 8. Verordnung vom 15. Mai 1968[^89] über den Vollzug der Disziplinarstrafordnung;
-- 9. Verordnung vom 24. Februar 1971[^90] über den militärischen Vollzug der Gefängnisstrafe;
-- 10. Bundesratsbeschluss vom 3. November 1971[^91] über die Divisions- und Territorialgerichte;
-- 11. Verfügung des Eidgenössischen Militärdepartements vom 4. August 1965[^92] betreffend Übertragung der Disziplinarstrafgewalt gegenüber ins Ausland abkommandierten Instruktionsoffizieren;
-- 12. Verfügung des Eidgenössischen Militärdepartements vom 20. Januar 1966[^93] betreffend die Übertragung der Disziplinarstrafgewalt an den Generalstabschef.
+- 1. Verordnung vom 27. Dezember 1927[^83] betreffend die Aufsicht über die mit bedingtem Strafvollzug verurteilten Dienstpflichtigen während des Dienstes;
+- 2. Bundesratsbeschluss vom 18. September 1933[^84] über Ausführungsbestimmungen zu Artikel 3 Ziffer 3 des Militärstrafgesetzes;
+- 3. Bundesratsbeschluss vom 29. September 1947[^85] über die Strafrechtspflege für das eidgenössische Grenzwachtkorps;
+- 4. Bundesratsbeschluss vom 15. Mai 1951[^86] über Ausführungsbestimmungen zum Militärstrafgesetz und zur Militärstrafgerichtsordnung;
+- 5. Verordnung vom 29. Mai 1951[^87] über das Rechnungswesen der Militärjustiz;
+- 6. Verordnung vom 29. Januar 1954[^88] über die Militärstrafrechtspflege;
+- 7. Bundesratsbeschluss vom 14. Februar 1968[^89] über den Vollzug der Haftstrafe an Dienstverweigerern aus Gewissensgründen;
+- 8. Verordnung vom 15. Mai 1968[^90] über den Vollzug der Disziplinarstrafordnung;
+- 9. Verordnung vom 24. Februar 1971[^91] über den militärischen Vollzug der Gefängnisstrafe;
+- 10. Bundesratsbeschluss vom 3. November 1971[^92] über die Divisions- und Territorialgerichte;
+- 11. Verfügung des Eidgenössischen Militärdepartements vom 4. August 1965[^93] betreffend Übertragung der Disziplinarstrafgewalt gegenüber ins Ausland abkommandierten Instruktionsoffizieren;
+- 12. Verfügung des Eidgenössischen Militärdepartements vom 20. Januar 1966[^94] betreffend die Übertragung der Disziplinarstrafgewalt an den Generalstabschef.
 
 ###### Art. 103 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
-# Schlussbestimmung der Änderung vom 19. September 1988[^94]
+# Schlussbestimmung der Änderung vom 19. September 1988[^95]
 
-<sup>1</sup> Stellungspflichtige und Angehörige der Armee, die sich bei Inkrafttreten dieser Änderung im militärischen Vollzug der Gefängnisstrafe befinden, verbüssen ihre Strafe bis zum 31. Dezember 1988 weiterhin nach den bisherigen Bestimmungen. Reststrafen werden nach diesem Zeitpunkt nach den Bestimmungen des Strafgesetzbuches[^95] vollzogen.
+<sup>1</sup> Stellungspflichtige und Angehörige der Armee, die sich bei Inkrafttreten dieser Änderung im militärischen Vollzug der Gefängnisstrafe befinden, verbüssen ihre Strafe bis zum 31. Dezember 1988 weiterhin nach den bisherigen Bestimmungen. Reststrafen werden nach diesem Zeitpunkt nach den Bestimmungen des Strafgesetzbuches[^96] vollzogen.
 
 <sup>2</sup> Hat der Richter den militärischen Vollzug der Gefängnisstrafe angeordnet und ist die Strafe vor Inkrafttreten dieser Änderung noch nicht angetreten worden, wird sie nach den Bestimmungen des Strafgesetzbuches vollzogen.
 
@@ -671,16 +671,13 @@ Als Einheitskommandanten (Art. 197 MStG) gelten Kommandanten einer Kompanie, ein
 - v. Schul-, Lehrgangs-, Kompetenzzentren- und Kurskommandanten;
 - w. der Chef Personelles der Armee;
 - x. Berufsmilitär mit Offiziersgrad als Einheitsinstruktoren.
-- [tab]
 
 Anhang 3
-
-(Art. 11)
 
 [^1]: SR 321.0
 [^2]: SR 322.1
 [^3]: SR 510.10
-[^4]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
+[^4]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 Ziff. III; 1973 644; 1974 1857 Anhang Ziff. 7; 1980 1793 Ziff. I 1; 1992 1670 Ziff. III; 1994 1634 Ziff. I 3; 1995 1816; 1996 3371 Anhang 2 Ziff. 2; 1997 2465 Anhang Ziff. 13; 2000 1300 Art. 92, 1891 Ziff. VI 6; 2002 248 Ziff. I 1 Art. 41; 2004 4763 Anhang Ziff. II 1; 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
 [^5]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
 [^6]: Aufgehoben durch Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, mit Wirkung seit 1. Jan. 2018 (AS 2017 7503).
 [^7]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
@@ -727,48 +724,49 @@ Anhang 3
 [^48]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
 [^49]: Eingefügt durch Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
 [^50]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-[^51]: Eingefügt durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298). Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-[^52]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^53]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
-[^54]: Fassung gemäss Anhang Ziff. 4 der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
-[^55]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
-[^56]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-[^57]: Aufgehoben durch Ziff. I der V vom 20. Nov. 1996, mit Wirkung seit 1. Jan. 2004 (AS 1996 3259).
-[^58]: Aufgehoben durch Ziff. I der V vom 29. Nov. 1993, mit Wirkung seit 1. Jan. 1994 (AS 1993 3298).
-[^59]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
-[^60]: Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993 3298).
-[^61]: Eingefügt durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298). Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-[^62]: Fassung gemäss Ziff. I der V vom 11. Nov. 1992, in Kraft seit 1. Jan. 1993 (AS 1992 2394).
-[^63]: Aufgehoben durch Ziff. I der V vom 29. Nov. 1993, mit Wirkung seit 1. Jan. 1994 (AS 1993 3298).
-[^64]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
-[^65]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-[^66]: Aufgehoben durch Ziff. I der V vom 11. Nov. 1992, mit Wirkung seit 1. Jan. 1993 (AS 1992 2394).
-[^67]: Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993 3298).
-[^68]: Aufgehoben durch Ziff. I der V vom 19. Sept. 1988, mit Wirkung seit 19. Sept. 1988 (AS 1988 1552). Siehe auch die SchlB dieser Änd. am Schluss dieses Textes.
-[^69]: Aufgehoben durch Ziff. I der V vom 29. Nov. 1993, mit Wirkung seit 1. Jan. 1994 (AS 1993 3298).
-[^70]: Eingefügt durch Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3259).
-[^71]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-[^72]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
-[^73]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. März 2004 (AS 2003 4541, 2004 943).
-[^74]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
-[^75]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. März 2004 (AS 2003 4541, 2004 943).
-[^76]: SR 510.518
-[^77]: Eingefügt durch Ziff. I der V vom 20. Nov. 1996 (AS 1996 3259). Aufgehoben durch Ziff. I der V vom 29. Okt. 2003, mit Wirkung seit 1. März 2004 (AS 2003 4541, 2004 943).
-[^78]: Eingefügt durch Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-[^79]: Ursprünglich Art. 101.
-[^80]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
-[^81]: SR 741.03. Heute: Ordnungsbussengesetz.
-[^82]: [BS 3 503]
-[^83]: [BS 3 452]
-[^84]: [BS 3 493]
-[^85]: [AS 1951 454, 1954 299 Art. 76 Abs. 2 Bst. c]
-[^86]: [AS 1951 498, 1963 602 Ziff. I, II, 1972 777]
-[^87]: [AS 1954 299, 1968 627 Art. 17 Abs. 2 1016 Ziff. I, II]
-[^88]: [AS 1968 223]
-[^89]: [AS 1968 627 704]
-[^90]: [AS 1971 273]
-[^91]: [AS 1972 681]
-[^92]: In der AS nicht veröffentlicht.
+[^51]: Fassung gemäss Anhang 10 Ziff. II 12 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^52]: Eingefügt durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298). Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
+[^53]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^54]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
+[^55]: Fassung gemäss Anhang Ziff. 4 der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+[^56]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
+[^57]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
+[^58]: Aufgehoben durch Ziff. I der V vom 20. Nov. 1996, mit Wirkung seit 1. Jan. 2004 (AS 1996 3259).
+[^59]: Aufgehoben durch Ziff. I der V vom 29. Nov. 1993, mit Wirkung seit 1. Jan. 1994 (AS 1993 3298).
+[^60]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
+[^61]: Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993 3298).
+[^62]: Eingefügt durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298). Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
+[^63]: Fassung gemäss Ziff. I der V vom 11. Nov. 1992, in Kraft seit 1. Jan. 1993 (AS 1992 2394).
+[^64]: Aufgehoben durch Ziff. I der V vom 29. Nov. 1993, mit Wirkung seit 1. Jan. 1994 (AS 1993 3298).
+[^65]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
+[^66]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
+[^67]: Aufgehoben durch Ziff. I der V vom 11. Nov. 1992, mit Wirkung seit 1. Jan. 1993 (AS 1992 2394).
+[^68]: Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994 (AS 1993 3298).
+[^69]: Aufgehoben durch Ziff. I der V vom 19. Sept. 1988, mit Wirkung seit 19. Sept. 1988 (AS 1988 1552). Siehe auch die SchlB dieser Änd. am Schluss dieses Textes.
+[^70]: Aufgehoben durch Ziff. I der V vom 29. Nov. 1993, mit Wirkung seit 1. Jan. 1994 (AS 1993 3298).
+[^71]: Eingefügt durch Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3259).
+[^72]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
+[^73]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
+[^74]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. März 2004 (AS 2003 4541, 2004 943).
+[^75]: Fassung gemäss Anhang 6 der V vom 22. Nov. 2017 über die Militärjustiz, in Kraft seit 1. Jan. 2018 (AS 2017 7503).
+[^76]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. März 2004 (AS 2003 4541, 2004 943).
+[^77]: SR 510.518
+[^78]: Eingefügt durch Ziff. I der V vom 20. Nov. 1996 (AS 1996 3259). Aufgehoben durch Ziff. I der V vom 29. Okt. 2003, mit Wirkung seit 1. März 2004 (AS 2003 4541, 2004 943).
+[^79]: Eingefügt durch Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
+[^80]: Ursprünglich Art. 101.
+[^81]: Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
+[^82]: SR 741.03. Heute: Ordnungsbussengesetz.
+[^83]: [BS 3 503]
+[^84]: [BS 3 452]
+[^85]: [BS 3 493]
+[^86]: [AS 1951 454; 1954 299 Art. 76 Abs. 2 Bst. c]
+[^87]: [AS 1951 498; 1963 602 Ziff. I und II; 1972 777]
+[^88]: [AS 1954 299; 1968 627 Art. 17 Abs. 2, 1016 Ziff. I und II]
+[^89]: [AS 1968 223]
+[^90]: [AS 1968 627, 704]
+[^91]: [AS 1971 273]
+[^92]: [AS 1972 681]
 [^93]: In der AS nicht veröffentlicht.
-[^94]: AS 1988 1552
-[^95]: SR 311.0
+[^94]: In der AS nicht veröffentlicht.
+[^95]: AS 1988 1552
+[^96]: SR 311.0
