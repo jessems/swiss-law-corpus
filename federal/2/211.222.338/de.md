@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)"
 short: "PAVO"
 lang: "de"
-version: "2017-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20170620/de/xml/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20170620-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20230123/de/xml/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung<br>über die Aufnahme von Pflegekindern
 
-(Pflegekinderverordnung, PAVO)**[^1]**
+(Pflegekinderverordnung, PAVO)[^1]
 
-vom 19. Oktober 1977 (Stand am 20. Juni 2017)
+vom 19. Oktober 1977 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -32,7 +32,9 @@ verordnet:
 
 <sup>2</sup> Unabhängig von der Bewilligungspflicht kann die Aufnahme untersagt werden, wenn die beteiligten Personen erzieherisch, charakterlich oder gesundheitlich ihrer Aufgabe nicht gewachsen sind oder die Verhältnisse offensichtlich nicht genügen.
 
-<sup>3</sup> Vorbehalten bleiben
+<sup>3</sup>
+
+Vorbehalten bleiben:
 
 - a.[^10] die Befugnisse der Eltern, der Kindesschutzbehörde und der Jugendstrafrechtspflege;
 - b. die Bestimmungen des öffentlichen Rechts zum Schutz der Minderjährigen, insbesondere über die Bekämpfung der Tuberkulose.
@@ -114,7 +116,7 @@ Die Bewilligungspflicht besteht auch, wenn das Kind:
 
 <sup>1</sup> Die Bewilligung darf nur erteilt werden, wenn die Pflegeeltern und ihre Hausgenossen nach Persönlichkeit, Gesundheit und erzieherischer Eignung sowie nach den Wohnverhältnissen für gute Pflege, Erziehung und Ausbildung des Kindes Gewähr bieten und das Wohl anderer in der Pflegefamilie lebender Kinder nicht gefährdet wird.
 
-<sup>2</sup> und <sup>3</sup> ...[^19]
+<sup>2</sup> und <sup>3</sup> …[^19]
 
 ###### Art. 6[^20] Aufnahme ausländischer Kinder
 
@@ -133,11 +135,9 @@ Die Voraussetzungen nach Artikel 6 gelten nicht für die Aufnahme eines ausländ
 - a. seine Eltern eine Aufenthalts- oder Niederlassungsbewilligung in der Schweiz besitzen;
 - b. es auf Anordnung oder durch Vermittlung einer Bundesbehörde untergebracht wird.
 
-###### Art. 7 Untersuchung
+###### Art. 7[^24] Untersuchung
 
-<sup>1</sup> Die Behörde hat die Verhältnisse in geeigneter Weise, vorab durch Hausbesuche und nötigenfalls unter Beizug von Sachverständigen, abzuklären.
-
-<sup>2</sup> ...[^24]
+Die Behörde hat die Verhältnisse in geeigneter Weise, vorab durch Hausbesuche und nötigenfalls unter Beizug von Sachverständigen, abzuklären. Für die Überprüfung des Leumunds der Pflegeeltern holt sie einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA ein. Von weiteren im gleichen Haushalt lebenden Personen kann sie einen Privatauszug aus VOSTRA verlangen.
 
 ###### Art. 8 Bewilligung
 
@@ -169,7 +169,7 @@ Die Pflegeeltern müssen der Behörde innerhalb von zehn Tagen die Einreise des 
 
 <sup>1</sup> Eine Fachperson der Behörde besucht die Pflegefamilie so oft als nötig, jährlich aber wenigstens einmal, und führt über diese Besuche Protokoll.
 
-<sup>2</sup> Diese Person prüft, ob die Voraussetzungen für die Weiterführung des Pflegeverhältnisses erfüllt sind. Sie steht den Pflegeeltern bei Bedarf beratend zur Seite.
+<sup>2</sup> Diese Person prüft, ob die Voraussetzungen für die Weiterführung des Pflegeverhältnisses erfüllt sind. Insbesondere holt sie zur Überprüfung des Leumunds der Pflegeeltern einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA ein. Von weiteren im gleichen Haushalt lebenden Personen kann sie einen Privatauszug aus VOSTRA verlangen. Sie steht den Pflegeeltern bei Bedarf beratend zur Seite.[^30]
 
 <sup>3</sup> Die Behörde wacht darüber, dass die gesetzliche Vertretung des Kindes ordnungsgemäss geregelt ist und das Kind an Entscheidungen, die einen wesentlichen Einfluss auf sein Leben haben, entsprechend seinem Alter beteiligt wird.
 
@@ -177,11 +177,11 @@ Die Pflegeeltern müssen der Behörde innerhalb von zehn Tagen die Einreise des 
 
 <sup>1</sup> Können Mängel oder Schwierigkeiten auch in Zusammenarbeit mit dem gesetzlichen Vertreter oder dem Versorger nicht behoben werden und erscheinen andere Massnahmen zur Abhilfe nutzlos, so entzieht die Behörde die Bewilligung und fordert den gesetzlichen Vertreter oder den Versorger auf, das Kind binnen angemessener Frist anderswo unterzubringen.
 
-<sup>2</sup> Bleibt diese Aufforderung erfolglos, so benachrichtigt die Behörde die Kindesschutzbehörde am Wohnsitz und gegebenenfalls am Aufenthaltsort des Kindes.[^30]
+<sup>2</sup> Bleibt diese Aufforderung erfolglos, so benachrichtigt die Behörde die Kindesschutzbehörde am Wohnsitz und gegebenenfalls am Aufenthaltsort des Kindes.[^31]
 
-<sup>3</sup> Liegt Gefahr im Verzug, so nimmt die Behörde das Kind unter Anzeige an die Kindesschutzbehörde sofort weg und bringt es vorläufig anderswo unter.[^31]
+<sup>3</sup> Liegt Gefahr im Verzug, so nimmt die Behörde das Kind unter Anzeige an die Kindesschutzbehörde sofort weg und bringt es vorläufig anderswo unter.[^32]
 
-###### Art. 11a–11j[^32]
+###### Art. 11a–11j[^33]
 
 # 3. Abschnitt: Tagespflege
 
@@ -189,7 +189,7 @@ Die Pflegeeltern müssen der Behörde innerhalb von zehn Tagen die Einreise des 
 
 <sup>1</sup> Wer sich allgemein anbietet, Kinder unter zwölf Jahren gegen Entgelt regelmässig tagsüber in seinem Haushalt zu betreuen, muss dies der Behörde melden.
 
-<sup>2</sup> Die Aufsicht der Behörde richtet sich sinngemäss nach den Bestimmungen über die Familienpflege (Art. 5 und 10).
+<sup>2</sup> Die Aufsicht der Behörde richtet sich sinngemäss nach den Bestimmungen über die Familienpflege (Art. 5, 7 und 10).[^34]
 
 <sup>3</sup> Die Behörde untersagt den Tagespflegeeltern – unter Anzeige an den gesetzlichen Vertreter – die weitere Aufnahme von Kindern, wenn andere Massnahmen zur Behebung von Mängeln oder Schwierigkeiten erfolglos geblieben sind oder von vornherein ungenügend erscheinen.
 
@@ -207,13 +207,13 @@ Die Pflegeeltern müssen der Behörde innerhalb von zehn Tagen die Einreise des 
 Von der Bewilligungspflicht sind ausgenommen:
 
 - a. kantonale, kommunale oder gemeinnützige private Einrichtungen, die nach der Schul-, Gesundheits- oder Sozialhilfegesetzgebung einer besonderen Aufsicht unterstehen;
-- b. ...[^33]
+- b. …[^35]
 - c. Ferienkolonien und Ferienlager, unter Vorbehalt abweichender kantonaler Vorschriften;
-- d. ...[^34]
+- d. …[^36]
 
 <sup>3</sup> Minderjährige dürfen erst aufgenommen werden, wenn die Bewilligung erteilt worden ist.
 
-<sup>4</sup> Für Heime, die Dienstleistungen in der Familienpflege anbieten, gelten zusätzlich die Artikel 20*a*–20*f*.[^35]
+<sup>4</sup> Für Heime, die Dienstleistungen in der Familienpflege anbieten, gelten zusätzlich die Artikel 20*a*–20*f*.[^37]
 
 ###### Art. 14 Bewilligungsgesuch
 
@@ -223,7 +223,7 @@ Das Gesuch muss alle sachdienlichen, mindestens aber folgende Angaben enthalten:
 
 - a. Zweck, rechtliche Form und finanzielle Grundlage des Heims;
 - b. Anzahl, Alter und Art der aufzunehmenden Minderjährigen, gegebenenfalls Unterrichtsprogramm oder therapeutisches Angebot;
-- c. Personalien und Ausbildung des Leiters, Anzahl und Ausbildung der Mitarbeiter;
+- c.[^38] Personalien und Ausbildung der Leiterin oder des Leiters sowie der Mitarbeitenden;
 - d. Anordnung und Einrichtung der Wohn-, Unterrichts- und Freizeiträume.
 
 <sup>2</sup> Ist der Träger des Heims eine juristische Person, so sind die Statuten beizulegen und die Organe bekanntzugeben.
@@ -243,7 +243,7 @@ Die Bewilligung darf nur erteilt werden:
 - e. wenn das Heim eine gesicherte wirtschaftliche Grundlage hat;
 - f. wenn eine angemessene Kranken-, Unfall- und Haftpflichtversicherung der Minderjährigen gewährleistet ist.
 
-<sup>2</sup> Bevor sie die Bewilligung erteilt, prüft die Behörde in geeigneter Weise, insbesondere durch Augenschein, Besprechungen und Erkundigungen und wenn nötig unter Beizug von Sachverständigen, ob die Voraussetzungen erfüllt sind.
+<sup>2</sup> Bevor sie die Bewilligung erteilt, prüft die Behörde in geeigneter Weise, insbesondere durch Augenschein, Besprechungen und Erkundigungen und wenn nötig unter Beizug von Sachverständigen, ob die Voraussetzungen erfüllt sind. Zur Überprüfung des Leumunds der Leiterin oder des Leiters sowie aller Mitarbeitenden holt sie zudem einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA ein.[^39]
 
 ###### Art. 16 Bewilligung
 
@@ -253,7 +253,7 @@ Die Bewilligung darf nur erteilt werden:
 
 <sup>3</sup> Wechselt der verantwortliche Leiter, so ist eine neue Bewilligung einzuholen.
 
-###### Art. 16a[^36] Umplatzierungen
+###### Art. 16a[^40] Umplatzierungen
 
 <sup>1</sup>
 
@@ -267,7 +267,7 @@ Ein Heim darf aufgenommene Minderjährige nur dann in eine Pflegefamilie oder ei
 
 <sup>3</sup> Die Absätze 1 und 2 gelten auch für regelmässige Wochenend- und für Ferienplatzierungen.
 
-###### Art. 17 Verzeichnis der Minderjährigen
+###### Art. 17 Führen von Verzeichnissen[^41]
 
 <sup>1</sup>
 
@@ -282,13 +282,17 @@ Ein Heim darf aufgenommene Minderjährige nur dann in eine Pflegefamilie oder ei
 
 <sup>2</sup> Bei Einrichtungen, die Kinder nur tagsüber aufnehmen, müssen lediglich die Personalien der Kinder und ihrer Eltern oder Pflegeeltern aufgeführt werden.
 
+<sup>3</sup> Die Leitung oder Trägerschaft der Einrichtung stellt der Aufsichtsbehörde jährlich ein Verzeichnis mit den Personalien der Leiterin oder des Leiters sowie der Mitarbeitenden zu.[^42]
+
 ###### Art. 18 Änderung der Verhältnisse
 
-<sup>1</sup> Der Leiter und gegebenenfalls der Träger des Heims haben der Behörde beabsichtigte wesentliche Änderungen der Organisation, der Einrichtungen oder der Tätigkeit des Heims, insbesondere auch die Erweiterung, Verlegung oder Einstellung des Betriebs, rechtzeitig zum voraus mitzuteilen.
+<sup>1</sup> Die Leitung und gegebenenfalls die Trägerschaft des Heims haben der Behörde beabsichtigte wesentliche Änderungen der Organisation, der Einrichtungen oder der Tätigkeit des Heims, insbesondere die Anstellung neuer Mitarbeitender sowie die Erweiterung, Verlegung oder Einstellung des Betriebs, rechtzeitig im Voraus mitzuteilen.[^43]
 
 <sup>2</sup> Ausserdem sind alle besondern Vorkommnisse zu melden, welche die Gesundheit oder die Sicherheit der Minderjährigen betreffen, insbesondere schwere Krankheiten, Unfälle und Todesfälle.
 
 <sup>3</sup> Die Bewilligung darf nur bestehen bleiben, wenn das Wohl der Minderjährigen weiterhin gewährleistet ist; sie ist gegebenenfalls zu ändern und mit neuen Auflagen und Bedingungen zu verbinden.
+
+<sup>4</sup> Zur Prüfung des Leumunds der neu gemeldeten Mitarbeitenden hat die Behörde einen Behördenauszug 2 einzuholen.[^44]
 
 ###### Art. 19 Aufsicht
 
@@ -298,15 +302,17 @@ Ein Heim darf aufgenommene Minderjährige nur dann in eine Pflegefamilie oder ei
 
 <sup>3</sup> Sie wachen darüber, dass die Voraussetzungen für die Erteilung der Bewilligung erfüllt und die damit verbundenen Auflagen und Bedingungen eingehalten werden.
 
+<sup>4</sup> Anhand des von der Einrichtung nach Artikel 17 Absatz 3 zugestellten Verzeichnisses überprüft die Behörde jährlich den Leumund der darin aufgeführten Personen und holt dazu einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA ein.[^45]
+
 ###### Art. 20 Widerruf der Bewilligung
 
 <sup>1</sup> Können Mängel durch Beratung oder Vermittlung fachkundiger Hilfe nicht beseitigt werden, so fordert die Behörde den Leiter des Heims unter Mitteilung an den Träger auf, unverzüglich die zur Behebung der Mängel nötigen Vorkehren zu treffen.
 
 <sup>2</sup> Die Behörde kann das Heim einer besondern Aufsicht unterstellen und dafür besondere Vorschriften erlassen.
 
-<sup>3</sup> Sind diese Massnahmen erfolglos geblieben oder erscheinen sie von vornherein ungenügend, so entzieht die Behörde die Bewilligung. Sie trifft rechtzeitig die zur Schliessung des Heims erforderlichen Anordnungen und unterstützt nötigenfalls die Unterbringung der Minderjährigen; liegt Gefahr im Verzug, so verfügt sie unverzüglich die notwendigen Massnahmen.[^37]
+<sup>3</sup> Sind diese Massnahmen erfolglos geblieben oder erscheinen sie von vornherein ungenügend, so entzieht die Behörde die Bewilligung. Sie trifft rechtzeitig die zur Schliessung des Heims erforderlichen Anordnungen und unterstützt nötigenfalls die Unterbringung der Minderjährigen; liegt Gefahr im Verzug, so verfügt sie unverzüglich die notwendigen Massnahmen.[^46]
 
-# 4a. Abschnitt:[^38] Dienstleistungsangebote in der Familienpflege
+# 4a. Abschnitt:[^47] Dienstleistungsangebote in der Familienpflege
 
 ###### Art. 20a Meldepflicht
 
@@ -324,12 +330,14 @@ Gegenüber der zentralen kantonalen Behörde meldepflichtig und deren Aufsicht u
 Der Meldung der Anbieterin oder des Anbieters muss mindestens folgende Angaben und Belege enthalten:
 
 - a. Zweck und rechtliche Form sowie, wenn es sich um eine juristische Person handelt, Statuten und Organe;
-- b. Personalien und berufliche Qualifikationen der mit den Dienstleistungen betrauten Personen;
-- c. Strafregisterauszug der geschäftsführenden Personen und deren Erklärung, wonach die mit den Dienstleistungen betrauten Personen bei Stellenantritt sowie während der Dauer des Anstellungsverhältnisses jährlich entsprechend überprüft werden;
+- b.[^48] Personalien der geschäftsführenden Personen sowie Personalien und berufliche Qualifikationen der mit den Dienstleistungen betrauten Personen;
+- c.[^49] …
 - d. Konzept zu den angebotenen Dienstleistungen; im Konzept ist insbesondere darzulegen, ob genügend personelle und finanzielle Mittel für die Dienstleistungen vorhanden sind;
 - e. detaillierte Angaben zu den Tarifen für die angebotenen Dienstleistungen.
 
 <sup>2</sup> Die Meldung ist innerhalb dreier Monate nach Aufnahme der Tätigkeit zu machen.
+
+<sup>3</sup> Zur Überprüfung des Leumunds der geschäftsführenden und der mit den Dienstleistungen betrauten Personen hat die Behörde bei Eingang der Meldung einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA einzuholen.[^50]
 
 ###### Art. 20c Änderung der Verhältnisse
 
@@ -340,8 +348,10 @@ Der Meldung der Anbieterin oder des Anbieters muss mindestens folgende Angaben u
 Zu melden sind insbesondere:
 
 - a. wesentliche Änderungen der Statuten, der Organisation, der Tätigkeit und des Konzepts;
-- b. Wechsel der geschäftsführenden Personen;
+- b.[^51] Wechsel der geschäftsführenden sowie mit den Dienstleistungen betrauten Personen;
 - c. die Erweiterung, Verlegung oder Einstellung der Tätigkeit.
+
+<sup>3</sup> Die Behörde prüft die Meldungen und holt bei Änderungen nach Absatz 2 Buchstabe b einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA ein.[^52]
 
 ###### Art. 20d Führen von Verzeichnissen
 
@@ -369,6 +379,8 @@ Umfasst die Tätigkeit auch Dienstleistungen nach Artikel 20*a* Buchstaben b–d
 - b. besondere Vorkommnisse;
 - c. Entscheidungen, die einen wesentlichen Einfluss auf das Leben der betreuten Kinder haben, sowie deren Meinung zu diesen Entscheidungen.
 
+<sup>3bis</sup> Die Anbieterinnen und Anbieter führen zudem ein Verzeichnis mit den Personalien der geschäftsführenden und der mit den Dienstleistungen betrauten Personen.[^53]
+
 <sup>4</sup> Die Verzeichnisse sind der Behörde jährlich zuzustellen.
 
 <sup>5</sup> Die Behörde kann zusätzliche Unterlagen und Auskünfte verlangen.
@@ -378,6 +390,8 @@ Umfasst die Tätigkeit auch Dienstleistungen nach Artikel 20*a* Buchstaben b–d
 <sup>1</sup> Die Behörde prüft jährlich die Verzeichnisse der Anbieterinnen und Anbieter sowie allfällige weitere verlangte Unterlagen. Sie führt Protokoll über die Aufsichtstätigkeit.
 
 <sup>2</sup> Sie bildet sich auf geeignete Weise, insbesondere durch Augenschein, Besprechungen und Erkundigungen, ein Urteil über die ausgeübte Tätigkeit.
+
+<sup>3</sup> Anhand des zugestellten Verzeichnisses nach Artikel 20*d* Absatz 3<sup>bis</sup> überprüft die Behörde jährlich den Leumund der darin aufgeführten Personen und holt dazu einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA ein.[^54]
 
 ###### Art. 20f Aufsichtsmassnahmen
 
@@ -401,16 +415,16 @@ Untersagt die Behörde die Ausübung der Tätigkeit, so informiert sie:
 
 <sup>1</sup>
 
-Die Behörde führt Akten:[^39]
+Die Behörde führt Akten:[^55]
 
 - a. über die Kinder in Familienpflege, mit folgenden Angaben: Personalien des Kindes und der Pflegeeltern, Beginn und Ende des Pflegeverhältnisses, Ergebnisse der Besuche und allfällige Massnahmen;
 - b. über die Tagespflegeeltern mit folgenden Angaben: Personalien der Pflegeeltern, Zahl der Pflegeplätze, Ergebnisse der Besuche und allfällige Massnahmen;
 - c. über die Heime mit folgenden Angaben: Personalien des Leiters, gegebenenfalls der Träger, Zahl der Minderjährigen, Ergebnisse der Besuche und allfällige Massnahmen;
-- d.[^40] über die Anbieterinnen und Anbieter von Dienstleistungen in der Familienpflege, mit folgenden Angaben: Personalien der geschäftsführenden Personen; Personalien der Pflegeeltern, mit denen eine Zusammenarbeit besteht; Personalien der Kinder, für die Pflegeplätze vermittelt oder die platziert wurden; Ergebnisse der Aufsichtstätigkeit und allfällige Massnahmen.
+- d.[^56] über die Anbieterinnen und Anbieter von Dienstleistungen in der Familienpflege, mit folgenden Angaben: Personalien der geschäftsführenden Personen; Personalien der Pflegeeltern, mit denen eine Zusammenarbeit besteht; Personalien der Kinder, für die Pflegeplätze vermittelt oder die platziert wurden; Ergebnisse der Aufsichtstätigkeit und allfällige Massnahmen.
 
-<sup>2</sup> Das kantonale Recht kann die Erhebung weiterer Daten vorsehen.[^41]
+<sup>2</sup> Das kantonale Recht kann die Erhebung weiterer Daten vorsehen.[^57]
 
-<sup>3</sup> Das Eidgenössische Justiz- und Polizeidepartement kann statistische Erhebungen über die Pflegekinder anordnen und die nötigen Bestimmungen erlassen; das Bundesamt für Statistik führt die Erhebungen durch.[^42]
+<sup>3</sup> Das Eidgenössische Justiz- und Polizeidepartement kann statistische Erhebungen über die Pflegekinder anordnen und die nötigen Bestimmungen erlassen; das Bundesamt für Statistik führt die Erhebungen durch.[^58]
 
 ###### Art. 22 Schweigepflicht
 
@@ -418,7 +432,7 @@ Alle in der Pflegekinderaufsicht tätigen Personen sind gegenüber Dritten zur V
 
 ###### Art. 23 Mitteilung
 
-<sup>1</sup> Die Einwohnerkontrolle der Gemeinde meldet der Behörde neu zugezogene Minderjährige, die nicht bei ihren Eltern wohnen.[^43]
+<sup>1</sup> Die Einwohnerkontrolle der Gemeinde meldet der Behörde neu zugezogene Minderjährige, die nicht bei ihren Eltern wohnen.[^59]
 
 <sup>2</sup> Erfährt die Behörde, dass ein Kind auswärts in einer Pflegefamilie untergebracht wird, so benachrichtigt sie die dort zuständige Behörde; das gilt sinngemäss, wenn eine Pflegefamilie ihren Wohnsitz verlegt.
 
@@ -430,19 +444,19 @@ Die mit der Pflegekinderaufsicht betrauten Behörden und die übrigen für den S
 
 <sup>1</sup> Die Behörde darf für die Aufsicht über Familien- und Tagespflegeverhältnisse nur Gebühren erheben, wenn ein Pflegeplatz zu wiederholten oder schweren Beanstandungen Anlass gibt.
 
-<sup>2</sup> Auslagen, die der Behörde zusätzlich anfallen, wie Kosten für Arbeiten von Dritten, dürfen den Gesuchstellern belastet werden.[^44]
+<sup>2</sup> Auslagen, die der Behörde zusätzlich anfallen, wie Kosten für Arbeiten von Dritten, dürfen den Gesuchstellern belastet werden.[^60]
 
-###### Art. 26 Sanktionen[^45]
+###### Art. 26 Sanktionen[^61]
 
-<sup>1</sup> Wer die Pflichten, die sich aus dieser Verordnung oder aus einer gestützt darauf erlassenen Verfügung ergeben, vorsätzlich oder fahrlässig verletzt, wird von der Behörde mit einer Ordnungsbusse bis zu 1000 Franken belegt.[^46]
+<sup>1</sup> Wer die Pflichten, die sich aus dieser Verordnung oder aus einer gestützt darauf erlassenen Verfügung ergeben, vorsätzlich oder fahrlässig verletzt, wird von der Behörde mit einer Ordnungsbusse bis zu 1000 Franken belegt.[^62]
 
-<sup>2</sup> Wird eine Ordnungsbusse ausgesprochen, so kann die Behörde für die vorsätzliche Wiederholung Bestrafung mit Busse wegen Ungehorsams gegen eine amtliche Verfügung nach Artikel 292 des Strafgesetzbuches[^47] androhen.[^48]
+<sup>2</sup> Wird eine Ordnungsbusse ausgesprochen, so kann die Behörde für die vorsätzliche Wiederholung Bestrafung mit Busse wegen Ungehorsams gegen eine amtliche Verfügung nach Artikel 292 des Strafgesetzbuches[^63] androhen.[^64]
 
 <sup>3</sup> Behörden oder Beamte, die in ihrer dienstlichen Tätigkeit eine Widerhandlung gegen Bestimmungen dieser Verordnung wahrnehmen oder davon Kenntnis erhalten, sind verpflichtet, sie der Behörde sofort anzuzeigen.
 
 ###### Art. 27 Beschwerdeverfahren
 
-<sup>1</sup> Verfügungen, welche die Kindesschutzbehörde gestützt auf diese Verordnung erlässt, unterliegen der Beschwerde an das zuständige Gericht (Art. 450 ZGB).[^49]
+<sup>1</sup> Verfügungen, welche die Kindesschutzbehörde gestützt auf diese Verordnung erlässt, unterliegen der Beschwerde an das zuständige Gericht (Art. 450 ZGB).[^65]
 
 <sup>2</sup> Sind andere Stellen mit den Befugnissen der Behörde betraut, so richtet sich die Weiterziehung der Verfügung nach kantonalem Recht.
 
@@ -462,7 +476,7 @@ Die mit der Pflegekinderaufsicht betrauten Behörden und die übrigen für den S
 
 <sup>2</sup> Bestehende kantonale Bestimmungen über die Organisation des Schutzes von Minderjährigen, die ausserhalb des Elternhauses leben, bleiben in Kraft, solange die Kantone nichts anderes bestimmen.
 
-###### Art. 29a[^50] Übergangsbestimmung zur Änderung vom 10. Oktober 2012
+###### Art. 29a[^66] Übergangsbestimmung zur Änderung vom 10. Oktober 2012
 
 <sup>1</sup> Für Pflegeverhältnisse, die nach dem bisherigen Recht keiner Bewilligungspflicht unterlagen, für die aber das neue Recht eine Bewilligung verlangt, ist das Bewilligungsgesuch bis zum 31. März 2013 einzureichen. Bestehende Pflegeverhältnisse dürfen weitergeführt werden, bis die Behörde über das Gesuch entschieden hat.
 
@@ -497,30 +511,46 @@ Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 [^21]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54). Aufgehoben durch Ziff. I der V vom 29. Nov. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 4167).
 [^22]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
 [^23]: Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4167).
-[^24]: Aufgehoben durch Ziff. I der V vom 29. Nov. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 4167).
+[^24]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
 [^25]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
 [^26]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54). Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4167).
 [^27]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54). Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
 [^28]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988 (AS 1989 54). Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4167).
 [^29]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
-[^30]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^30]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
 [^31]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
-[^32]: Eingefügt durch Ziff. I der V vom 29. Nov. 2002 (AS 2002 4167). Aufgehoben durch Anhang Ziff. II 1 der Adoptionsverordnung vom 29. Juni 2011, mit Wirkung seit 1. Jan. 2010 (AS 2011 3637).
-[^33]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 5801).
-[^34]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 5801).
-[^35]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
-[^36]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
-[^37]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
-[^38]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2014 (AS 2012 5801).
-[^39]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^32]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^33]: Eingefügt durch Ziff. I der V vom 29. Nov. 2002 (AS 2002 4167). Aufgehoben durch Anhang Ziff. II 1 der Adoptionsverordnung vom 29. Juni 2011, mit Wirkung seit 1. Jan. 2010 (AS 2011 3637).
+[^34]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^35]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 5801).
+[^36]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 5801).
+[^37]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^38]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^39]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
 [^40]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
-[^41]: Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
-[^42]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
-[^43]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
-[^44]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
-[^45]: Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
-[^46]: Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
-[^47]: SR 311.0
-[^48]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^49]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
-[^50]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^41]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^42]: Eingefügt durch Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^43]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^44]: Eingefügt durch Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^45]: Eingefügt durch Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^46]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^47]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2014 (AS 2012 5801).
+[^48]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^49]: Aufgehoben durch Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^50]: Eingefügt durch Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^51]: Fassung gemäss Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^52]: Eingefügt durch Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^53]: Eingefügt durch Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^54]: Eingefügt durch Anhang 10 Ziff. II 9 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^55]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^56]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^57]: Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
+[^58]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
+[^59]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^60]: Eingefügt durch Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
+[^61]: Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
+[^62]: Fassung gemäss Ziff. I der V vom 21. Dez. 1988, in Kraft seit 1. Jan. 1989 (AS 1989 54).
+[^63]: SR 311.0
+[^64]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^65]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
+[^66]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5801).
