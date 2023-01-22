@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Federal Act of 23 June 2000 on the Free Movement of Lawyers (Lawyers Act, FMLA)"
 short: "FMLA"
 lang: "en"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20210301/en/xml/fedlex-data-admin-ch-eli-cc-2002-153-20210301-en-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20230123/en/xml/fedlex-data-admin-ch-eli-cc-2002-153-20230123-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Free Movement of Lawyers
 
 (Lawyers Act, FMLA)
 
-of 23 June 2000 (Status as of 1 March 2021)
+of 23 June 2000 (Status as of 23 January 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -105,7 +105,7 @@ To be entered on the roll, the lawyer must hold a lawyer’s practising certific
 To be entered on the roll, the lawyer must satisfy the following personal requirements:
 
 - a. they must have the capacity to act;
-- b.[^9] they must not have any criminal conviction for offences incompatible with the profession of being a lawyer, unless this conviction no longer appears in the criminal records extract for private individuals;
+- b.[^9] they must not have any criminal conviction for offences incompatible with the profession of being a lawyer, unless this conviction no longer appears on a standard private extract in accordance with Article 41 of the Criminal Records Register Act of 17 June 2016[^10];
 - c. they must not have any unpaid debt certificates issued against them;
 - d. they must be able to practise as a lawyer independently; they may be an employee only of persons who are also entered on a cantonal roll.
 
@@ -128,9 +128,9 @@ The following bodies and persons may inspect the roll:
 
 <sup>2</sup> Any person is entitled to information on whether a lawyer is entered on the roll and whether a lawyer is subject to a disqualification from practising.
 
-###### Art. 10a[^10] Report
+###### Art. 10a[^11] Report
 
-The data from the roll that is required to assign and use the Business Identification Number in accordance with the Federal Act of 18 June 2010[^11] on the Business Identification Number shall be reported to the Swiss Federal Statistical Office.
+The data from the roll that is required to assign and use the Business Identification Number in accordance with the Federal Act of 18 June 2010[^12] on the Business Identification Number shall be reported to the Swiss Federal Statistical Office.
 
 ###### Art. 11 Professional title
 
@@ -149,7 +149,7 @@ The following professional rules apply to lawyers:
 - c. They shall avoid any conflict between the interests of their clients and persons with whom they have a business or personal relationship.
 - d. They may advertise their services, provided the advertising remains objective and meets a public need for information.
 - e. They shall not enter into any agreement with their client before the conclusion of a legal dispute on sharing in the proceeds from the proceedings as a substitute for their fee; furthermore, they shall not undertake to waive their fee in the event of an unfavourable outcome to the proceedings.
-- f.[^12] They must obtain professional indemnity insurance commensurate with the nature and extent of the risks related to their work; the sum insured must amount to at least one million francs per annum; instead of indemnity insurance, other equivalent security may be provided.
+- f.[^13] They must obtain professional indemnity insurance commensurate with the nature and extent of the risks related to their work; the sum insured must amount to at least one million francs per annum; instead of indemnity insurance, other equivalent security may be provided.
 - g. They are required in the canton on whose roll they are entered to carry out official public defence work and provide legal representation under the legal aid system.
 - h. They shall keep the assets entrusted to them separate from their own assets.
 - i. They shall on taking on a case explain their billing principles to their client and inform their client periodically or on request about the amount of the fee due.
@@ -165,7 +165,7 @@ The following professional rules apply to lawyers:
 
 Each canton shall designate an authority to supervise the lawyers that represent parties before court authorities on its territory.
 
-###### Art. 15[^13] Duty to notify
+###### Art. 15[^14] Duty to notify
 
 <sup>1</sup> The cantonal court and administrative authorities shall immediately notify the supervisory authority for their canton of any failure to meet the personal requirements under Article 8 and of incidents that could breach the professional rules.
 
@@ -322,7 +322,7 @@ In addition to the professional title of the canton on whose roll they are enter
 
 ###### Art. 35 Amendment of current legislation
 
-...[^14]
+...[^15]
 
 ###### Art. 36 Transitional law
 
@@ -332,9 +332,9 @@ Persons who hold a lawyer’s practising certificate under the current cantonal 
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
-<sup>2</sup> The Federal Council shall determine the commencement date. Article 2 paragraphs 2 and 3 and Article 10 paragraph 1 letter b as well as Sections 4, 5 and 6 shall only come into force if the Agreement of 21 June 1999[^15] between the Swiss Confederation of the one part and the European Union and its member states of the other on the Free Movement of Persons comes into force.
+<sup>2</sup> The Federal Council shall determine the commencement date. Article 2 paragraphs 2 and 3 and Article 10 paragraph 1 letter b as well as Sections 4, 5 and 6 shall only come into force if the Agreement of 21 June 1999[^16] between the Swiss Confederation of the one part and the European Union and its member states of the other on the Free Movement of Persons comes into force.
 
-<sup>3</sup> For citizens of member states of EFTA, Article 2 paragraphs 2 and 3 and Article 10 paragraph 1 letter b as well as the Sections 4, 5 and 6 only come into force if the Federal Act of 14 December 2001[^16] in relation to the Provisions on the Free Movement of Persons in the Agreement of 21 June 2001 on the Amendment of the Convention of 4 January 1960 establishing the European Free Trade Association (EFTA) comes in force.[^17]
+<sup>3</sup> For citizens of member states of EFTA, Article 2 paragraphs 2 and 3 and Article 10 paragraph 1 letter b as well as the Sections 4, 5 and 6 only come into force if the Federal Act of 14 December 2001[^17] in relation to the Provisions on the Free Movement of Persons in the Agreement of 21 June 2001 on the Amendment of the Convention of 4 January 1960 establishing the European Free Trade Association (EFTA) comes in force.[^18]
 
 Commencement date: 1 June 2002
 
@@ -358,7 +358,7 @@ Finland Asianajaja/Advokat
 
 France Avocat
 
-Greece Δικηγορος
+Greece 
 
 Ireland Barrister, Solicitor
 
@@ -404,7 +404,7 @@ Hungary Ügyvéd
 
 United Kingdom Advocate/Barrister/Solicitor
 
-Cyprus Δικηγόρος
+Cyprus ό
 
 [^1]: SR 101
 [^2]: SR 0.142.112.681
@@ -414,12 +414,13 @@ Cyprus Δικηγόρος
 [^6]: Term added by No I of the FA of 22 March 2002, in force since 1 Aug. 2002 (AS 2002 2134; BBl 2002 2637). This amendment has been made throughout the text.
 [^7]: Inserted by Annex No 2 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Agreement between Switzerland and the United Kingdom on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement, in in force since 1 March 2021 (AS 2021 85; BBl 2020 1029).
 [^8]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^9]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^10]: Inserted by Annex No 3 of the FA of 18 June 2010 on the Business Identification Number, in force since 1 Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-[^11]: SR 431.03
-[^12]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^9]: Amended by Annex 1 No 13 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^10]: SR 330
+[^11]: Inserted by Annex No 3 of the FA of 18 June 2010 on the Business Identification Number, in force since 1 Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+[^12]: SR 431.03
 [^13]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^14]: The amendment may be consulted under AS 2002 863.
-[^15]: SR 0.142.112.681
-[^16]: AS 2002 685. This FA came into force on 1 June 2002.
-[^17]: Inserted by No I of the FA of 22 March 2002, in force since 1 Aug. 2002 (AS 2002 2134; BBl 2002 2637).
+[^14]: Amended by No I of the FA of 23 June 2006, in force since 1 Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^15]: The amendment may be consulted under AS 2002 863.
+[^16]: SR 0.142.112.681
+[^17]: AS 2002 685. This FA came into force on 1 June 2002.
+[^18]: Inserted by No I of the FA of 22 March 2002, in force since 1 Aug. 2002 (AS 2002 2134; BBl 2002 2637).

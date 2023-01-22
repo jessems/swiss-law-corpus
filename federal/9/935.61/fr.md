@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Loi fédérale du 23 juin 2000 sur la libre circulation des avocats (Loi sur les avocats, LLCA)"
 short: "LLCA"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2002-153-20210301-fr-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2002-153-20230123-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la libre circulation des avocats
 
 (Loi sur les avocats, LLCA)
 
-du 23 juin 2000 (Etat le 1<sup>er</sup> mars 2021)
+du 23 juin 2000 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -103,7 +103,7 @@ Pour être inscrit au registre, l’avocat doit être titulaire d’un brevet d�
 Pour être inscrit au registre, l’avocat doit remplir les conditions personnelles suivantes:
 
 - a. avoir l’exercice des droits civils;
-- b.[^9] ne pas faire l’objet d’une condamnation pénale pour des faits incompatibles avec la profession d’avocat, à moins que cette condamnation ne figure plus sur l’extrait privé du casier judiciaire;
+- b.[^9] ne pas faire l’objet d’une condamnation pénale pour des faits incompatibles avec la profession d’avocat, à moins que cette condamnation ne figure plus sur l’extrait destiné aux particuliers selon l’art. 41 de la loi du 17 juin 2016 sur le casier judiciaire[^10];
 - c. ne pas faire l’objet d’un acte de défaut de biens;
 - d. être en mesure de pratiquer en toute indépendance; il ne peut être employé que par des personnes elles-mêmes inscrites dans un registre cantonal.
 
@@ -126,9 +126,9 @@ Sont admis à consulter le registre:
 
 <sup>2</sup> Toute personne a le droit de demander si un avocat est inscrit au registre et s’il fait l’objet d’une interdiction de pratiquer.
 
-###### Art. 10a[^10] Communication
+###### Art. 10a[^11] Communication
 
-Les données du registre nécessaires à l’attribution et à l’utilisation du numéro d’identification des entreprises au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^11], sont communiquées à l’Office fédéral de la statistique.
+Les données du registre nécessaires à l’attribution et à l’utilisation du numéro d’identification des entreprises au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^12], sont communiquées à l’Office fédéral de la statistique.
 
 ###### Art. 11 Titre professionnel
 
@@ -147,7 +147,7 @@ L’avocat est soumis aux règles professionnelles suivantes:
 - c. il évite tout conflit entre les intérêts de son client et ceux des personnes avec lesquelles il est en relation sur le plan professionnel ou privé;
 - d. il peut faire de la publicité, pour autant que celle-ci se limite à des faits objectifs et qu’elle satisfasse à l’intérêt général;
 - e. il ne peut pas, avant la conclusion d’une affaire, passer une convention avec son client par laquelle ce dernier accepterait de faire dépendre les honoraires du résultat de l’affaire; il ne peut pas non plus s’engager à renoncer à ses honoraires en cas d’issue défavorable du procès;
-- f.[^12] il doit être au bénéfice d’une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l’étendue des risques liés à son activité; la somme couvrant les événements dommageables pour une année doit s’élever au minimum à un million de francs; des sûretés équivalentes peuvent remplacer l’assurance responsabilité civile;
+- f.[^13] il doit être au bénéfice d’une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l’étendue des risques liés à son activité; la somme couvrant les événements dommageables pour une année doit s’élever au minimum à un million de francs; des sûretés équivalentes peuvent remplacer l’assurance responsabilité civile;
 - g. il est tenu d’accepter les défenses d’office et les mandats d’assistance judiciaire dans le canton au registre duquel il est inscrit;
 - h. il conserve séparément les avoirs qui lui sont confiés et son patrimoine;
 - i. lorsqu’il accepte un mandat, il informe son client des modalités de facturation et le renseigne périodiquement ou à sa demande sur le montant des honoraires dus;
@@ -163,7 +163,7 @@ L’avocat est soumis aux règles professionnelles suivantes:
 
 Chaque canton désigne une autorité chargée de la surveillance des avocats qui pratiquent la représentation en justice sur son territoire.
 
-###### Art. 15[^13] Devoir de communication
+###### Art. 15[^14] Devoir de communication
 
 <sup>1</sup> Les autorités judiciaires et administratives cantonales annoncent sans retard à l’autorité de surveillance de leur canton le défaut d’une condition personnelle au sens de l’art. 8, ou les faits susceptibles de constituer une violation des règles professionnelles.
 
@@ -320,7 +320,7 @@ L’avocat peut utiliser, outre le titre professionnel du canton au registre duq
 
 ###### Art. 35 Modification du droit en vigueur
 
-…[^14]
+…[^15]
 
 ###### Art. 36 Droit transitoire
 
@@ -330,11 +330,11 @@ Les titulaires de brevets d’avocat délivrés conformément à l’ancien droi
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Les art. 2, al. 2 et 3, 10, al. 1, let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses États membres sur la libre circulation des personnes[^15] entre lui-même en vigueur.
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Les art. 2, al. 2 et 3, 10, al. 1, let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses États membres sur la libre circulation des personnes[^16] entre lui-même en vigueur.
 
-<sup>3</sup> Pour les ressortissants des États membres de l’AELE, les art. 2, al. 2 et 3, 10, al. 1, let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si la loi fédérale du 14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)[^16] entre elle-même en vigueur.[^17]
+<sup>3</sup> Pour les ressortissants des États membres de l’AELE, les art. 2, al. 2 et 3, 10, al. 1, let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si la loi fédérale du 14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)[^17] entre elle-même en vigueur.[^18]
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 2002[^18]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 2002[^19]
 
 Annexe
 
@@ -412,13 +412,14 @@ Suède Advokat
 [^6]: Nouvelle expression selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002 (RO 2002 2134; FF 2002 2477). Il a été tenu compte de cette mod. dans tout le texte.
 [^7]: Introduit par l’annexe ch. 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Accord entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989).
 [^8]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
-[^9]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
-[^10]: Introduit par l’annexe ch. 3 de la LF du 18 juin 2010 sur le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
-[^11]: RS 431.03
-[^12]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
+[^9]: Nouvelle teneur selon l’annexe 1 ch. 13 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^10]: RS 330
+[^11]: Introduit par l’annexe ch. 3 de la LF du 18 juin 2010 sur le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
+[^12]: RS 431.03
 [^13]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
-[^14]: La mod. peut être consultée au RO 2002 863.
-[^15]: RS 0.142.112.681
-[^16]: RO 2002 685. Cette loi est entrée en vigueur le 1er juin 2002.
-[^17]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002 (RO 2002 2134; FF 2002 2477).
-[^18]: ACF du 24 avril 2002
+[^14]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
+[^15]: La mod. peut être consultée au RO 2002 863.
+[^16]: RS 0.142.112.681
+[^17]: RO 2002 685. Cette loi est entrée en vigueur le 1er juin 2002.
+[^18]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002 (RO 2002 2134; FF 2002 2477).
+[^19]: ACF du 24 avril 2002
