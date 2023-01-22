@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/505"
 title: "Verordnung vom 29. Juni 2011 über die Adoption (Adoptionsverordnung, AdoV)"
 short: "AdoV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/505/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2011-505-20120101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/505/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2011-505-20230123-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Adoption
 
 (Adoptionsverordnung, AdoV)
 
-vom 29. Juni 2011 (Stand am 1. Januar 2012)
+vom 29. Juni 2011 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -98,7 +98,7 @@ Die Eignung besteht, wenn:
 
 <sup>5</sup> Zur Abklärung zieht die kantonale Behörde eine Person bei, die in sozialer Arbeit oder Psychologie fachlich qualifiziert ist und Berufserfahrung im Kindesschutz- oder Adoptionswesen hat.
 
-<sup>6</sup> Zur Abklärung nach Absatz 2 Buchstabe d Ziffer 3 verlangt die kantonale Behörde einen Auszug aus dem Strafregister-Informationssystem (VOSTRA). Von Ausländerinnen und Ausländern verlangt sie einen Auszug aus dem Strafregister ihres Herkunftsstaates oder ein gleichwertiges Dokument. Ist ein Strafverfahren wegen eines mit der Adoption unvereinbaren Delikts hängig, so sistiert die kantonale Behörde die Abklärung bis zum rechtskräftigen Abschluss des Verfahrens.
+<sup>6</sup> Zur Abklärung nach Absatz 2 Buchstabe d Ziffer 3 holt die kantonale Behörde einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA ein. Von Ausländerinnen und Ausländern verlangt sie einen Auszug aus dem Strafregister ihres Herkunftsstaates oder ein gleichwertiges Dokument. Ist ein Strafverfahren wegen eines mit der Adoption unvereinbaren Delikts hängig, so sistiert die kantonale Behörde die Abklärung bis zum rechtskräftigen Abschluss des Verfahrens.[^3]
 
 ###### Art. 6 Eignungsbescheinigung
 
@@ -144,7 +144,7 @@ Sind die Voraussetzungen nach Artikel 5 erfüllt, so kann die Bewilligung zur Au
 
 <sup>2</sup> Sie müssen der kantonalen Behörde innerhalb von zehn Tagen die Einreise des Kindes melden.
 
-<sup>3</sup> Die kantonale Behörde benachrichtigt die Kindesschutzbehörde[^3] im Hinblick auf die Ernennung eines Beistandes (Art. 17 BG-HAÜ) oder eines Vormundes (Art. 18 BG-HAÜ) und gegebenenfalls die kantonale Migrationsbehörde.
+<sup>3</sup> Die kantonale Behörde benachrichtigt die Kindesschutzbehörde[^4] im Hinblick auf die Ernennung eines Beistandes (Art. 17 BG-HAÜ) oder eines Vormundes (Art. 18 BG-HAÜ) und gegebenenfalls die kantonale Migrationsbehörde.
 
 ###### Art. 10 Aufsicht
 
@@ -160,7 +160,7 @@ Sind die Voraussetzungen nach Artikel 5 erfüllt, so kann die Bewilligung zur Au
 
 <sup>1</sup> Wer Pflichten aus diesem Abschnitt oder aus einer gestützt darauf erlassenen Verfügung verletzt, kann von der kantonalen Behörde mit einer Ordnungsbusse bis zu 2000 Franken belegt werden.
 
-<sup>2</sup> Wird eine Ordnungsbusse ausgesprochen, so kann die kantonale Behörde für die vorsätzliche Wiederholung Bestrafung wegen Ungehorsams gegen eine amtliche Verfügung nach Artikel 292 des Strafgesetzbuches[^4] androhen.
+<sup>2</sup> Wird eine Ordnungsbusse ausgesprochen, so kann die kantonale Behörde für die vorsätzliche Wiederholung Bestrafung wegen Ungehorsams gegen eine amtliche Verfügung nach Artikel 292 des Strafgesetzbuches[^5] androhen.
 
 # 3. Abschnitt: Adoptionsvermittlung
 
@@ -248,7 +248,7 @@ Das BJ entzieht die Bewilligung, wenn die Vermittlungsstelle:
 
 ###### Art. 24 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^5].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^6].
 
 ###### Art. 25 Gebührenpflicht
 
@@ -262,7 +262,7 @@ Gebührenpflichtige Leistungen des BJ sind:
 
 <sup>1</sup> Die Gebühr für Dienstleistungen nach Artikel 25 Buchstaben a und b bemisst sich nach Zeitaufwand und beträgt, einschliesslich Auslagen, 200–1000 Franken.
 
-<sup>2</sup> Die Gebühr für die Ausstellung eines Einreisedokuments nach Artikel 10 BG‑HAÜ richtet sich nach der Verordnung vom 29. November 2006[^6] über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
+<sup>2</sup> Die Gebühr für die Ausstellung eines Einreisedokuments nach Artikel 10 BG‑HAÜ richtet sich nach der Verordnung vom 29. November 2006[^7] über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
 
 ###### Art. 27 Gebührenermässigung oder Gebührenerlass
 
@@ -284,25 +284,26 @@ Anhang
 
 # Aufhebung und Änderung bisherigen Rechts
 
-# I
+I
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 29. November 2002[^7] über die Gebühren für Dienstleistungen bei internationalen Adoptionen;
-- 2. Verordnung vom 29. November 2002[^8] über die Adoptionsvermittlung.
+- 1. Verordnung vom 29. November 2002[^8] über die Gebühren für Dienstleistungen bei internationalen Adoptionen;
+- 2. Verordnung vom 29. November 2002[^9] über die Adoptionsvermittlung.
 
-# II
+II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…*[^9]*
+…[^10]
 
 [^1]: SR 210
 [^2]: SR 211.221.31
-[^3]: bis 31.12.2012 «Vormundschaftsbehörde»
-[^4]: SR 311.0
-[^5]: SR 172.041.1
-[^6]: SR 191.11
-[^7]: [AS 2002 4158, 2006 3385]
-[^8]: [AS 2002 4160]
-[^9]: Die Änderungen können unter AS 2011 3637 konsultiert werden.
+[^3]: Fassung gemäss Anhang 10 Ziff. II 8 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^4]: bis 31.12.2012 «Vormundschaftsbehörde»
+[^5]: SR 311.0
+[^6]: SR 172.041.1
+[^7]: [AS 2006 5321. AS 2015 3849 Art. 17]. Heute: die V vom 7. Okt. 2015 über die Gebühren des Eidgenössischen Departements für auswärtige Angelegenheiten (SR 191.11).
+[^8]: [AS 2002 4158; 2006 3385]
+[^9]: [AS 2002 4160]
+[^10]: Die Änderungen können unter AS 2011 3637 konsultiert werden.

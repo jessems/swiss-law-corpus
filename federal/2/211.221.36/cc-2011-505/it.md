@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/505"
 title: "Ordinanza del 29 giugno 2011 sull'adozione (OAdoz)"
 short: "OAdoz"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/505/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2011-505-20120101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/505/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2011-505-20230123-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’adozione
 
 (OAdoz)
 
-del 29 giugno 2011 (Stato 1° gennaio 2012)
+del 29 giugno 2011 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -98,7 +98,7 @@ L’idoneità sussiste se:
 
 <sup>5</sup> Ai fini dell’accertamento l’autorità cantonale ricorre a una persona in possesso di una qualifica specialistica nel settore sociale o in psicologia, che ha maturato esperienza professionale in materia di protezione di minori o di adozione.
 
-<sup>6</sup> Ai fini dell’accertamento secondo il capoverso 2 lettera d numero 3, l’autorità cantonale richiede un estratto del casellario giudiziale informatizzato (VOSTRA). I genitori adottivi stranieri presentano un estratto del casellario giudiziale del loro Paese d’origine o un documento equivalente. Se è in corso un procedimento penale per un reato incompatibile con l’adozione, l’autorità cantonale sospende l’accertamento fino alla chiusura del procedimento con decisione passata in giudicato.
+<sup>6</sup> Ai fini dell’accertamento secondo il capoverso 2 lettera d numero 3, l’autorità cantonale richiede un estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA. I genitori adottivi stranieri presentano un estratto del casellario giudiziale del loro Paese d’origine o un documento equivalente. Se è in corso un procedimento penale per un reato incompatibile con l’adozione, l’autorità cantonale sospende l’accertamento fino alla chiusura del procedimento con decisione passata in giudicato.[^4]
 
 ###### Art. 6 Certificato di idoneità
 
@@ -144,7 +144,7 @@ L’autorizzazione di accogliere un determinato minore può essere rilasciata se
 
 <sup>2</sup> Essi devono comunicare entro dieci giorni all’autorità cantonale l’arrivo del minore.
 
-<sup>3</sup> L’autorità cantonale informa l’autorità di protezione dei minori[^4] e, all’occorrenza, l’autorità cantonale competente in materia di migrazione della nomina di un curatore (art. 17 LF-CAA) o di un tutore (art. 18 LF-CAA).
+<sup>3</sup> L’autorità cantonale informa l’autorità di protezione dei minori[^5] e, all’occorrenza, l’autorità cantonale competente in materia di migrazione della nomina di un curatore (art. 17 LF-CAA) o di un tutore (art. 18 LF-CAA).
 
 ###### Art. 10 Vigilanza
 
@@ -160,7 +160,7 @@ L’autorizzazione di accogliere un determinato minore può essere rilasciata se
 
 <sup>1</sup> L’autorità cantonale può infliggere una multa disciplinare fino a 2000 franchi a chi viola gli obblighi risultanti dalla presente sezione o da una decisione presa in base alla stessa.
 
-<sup>2</sup> Se è inflitta una multa disciplinare, l’autorità cantonale può, in caso di recidiva, comminare la pena della multa per disobbedienza a decisioni delle autorità ai sensi dell’articolo 292 del Codice penale[^5].
+<sup>2</sup> Se è inflitta una multa disciplinare, l’autorità cantonale può, in caso di recidiva, comminare la pena della multa per disobbedienza a decisioni delle autorità ai sensi dell’articolo 292 del Codice penale[^6].
 
 # Sezione 3: Collocamento in vista d’adozione
 
@@ -248,7 +248,7 @@ L’UFG ritira l’autorizzazione se l’ufficio di collocamento in vista d’ad
 
 ###### Art. 24 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^6] sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^7] sugli emolumenti.
 
 ###### Art. 25 Assoggettamento a emolumenti
 
@@ -262,7 +262,7 @@ Sono soggette a emolumento le seguenti prestazioni dell’UFG:
 
 <sup>1</sup> L’emolumento per le prestazioni di cui all’articolo 25 lettere a e b è calcolato in base al tempo impiegato e ammonta a 200–1000 franchi, comprese le spese.
 
-<sup>2</sup> L’emolumento per il rilascio di un documento d’entrata secondo l’articolo 10 LF‑CAA si basa sull’ordinanza del 29 novembre 2006[^7] sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
+<sup>2</sup> L’emolumento per il rilascio di un documento d’entrata secondo l’articolo 10 LF‑CAA si basa sull’ordinanza del 29 novembre 2006[^8] sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
 
 ###### Art. 27 Riduzione o condono degli emolumenti
 
@@ -288,22 +288,23 @@ I
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 29 novembre 2002[^8] sugli emolumenti in materia d’adozione internazionale;
-- 2. ordinanza del 29 novembre 2002[^9] sul collocamento in vista d’adozione.
+- 1. ordinanza del 29 novembre 2002[^9] sugli emolumenti in materia d’adozione internazionale;
+- 2. ordinanza del 29 novembre 2002[^10] sul collocamento in vista d’adozione.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^10]
+...[^11]
 
 [^1]: RS 210
 [^2]: RS 211.221.31
 [^3]: RU 2011 4381
-[^4]: fino al 31.12.2012 «autorità tutoria»
-[^5]: RS 311.0
-[^6]: RS 172.041.1
-[^7]: RS 191.11
-[^8]: [RU 2002 4158, 2006 3385]
-[^9]: [RU 2002 4160]
-[^10]: Le mod. possono essere consultate alla RU 2011 3637.
+[^4]: Nuovo testo giusta l’all. 10 n. II 8 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^5]: fino al 31.12.2012 «autorità tutoria»
+[^6]: RS 311.0
+[^7]: RS 172.041.1
+[^8]: [RU 2006 5321. RU 2015 3849 art. 17]. Vedi ora l’O del 7 ott. 2015 sugli emolumenti del Dipartimento federale degli affari esteri (RS 191.11).
+[^9]: [RU 2002 4158, 2006 3385]
+[^10]: [RU 2002 4160]
+[^11]: Le mod. possono essere consultate alla RU 2011 3637.
