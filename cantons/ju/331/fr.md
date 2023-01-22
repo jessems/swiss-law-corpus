@@ -1,129 +1,68 @@
 ---
 jurisdiction: "JU"
 number: "331"
-title: "Ordonnance concernant le casier judiciaire informatisé"
+title: "Ordonnance portant exécution de la législation fédérale sur le casier judiciaire"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/47833/fr"
+version: "2023-01-23"
+source: "https://www.lexfind.ch/tolv/225491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9008"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-331
+Ordonnance portant exécution de la législation fédérale sur le casier judiciaire
 
-Ordonnance
-concernant le casier judiciaire informatisé
-du 18 janvier 2000
+du 20 décembre 2022
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 359 et 360bis du Code pénal suisse (CP)1),
-vu l'ordonnance fédérale du 1er décembre 1999 sur le casier judiciaire
-informatisé2),
-vu l'article 30 de la loi du 9 novembre 1978 3) sur l'introduction du Code pénal
-suisse,
+
+vu la loi fédérale du 17 juin 2016 sur le casier judiciaire informatique VOSTRA (Loi sur le casier judiciaire, LCJ)[^1],
+
+vu l’ordonnance fédérale du 19 octobre 2022 sur le casier judiciaire informatique VOSTRA (Ordonnance sur le casier judiciaire, OCJ)[^2],
+
+vu l’article 90, alinéa 2, de la Constitution cantonale[^3],
+
 arrête :
-Service de
-coordination
 
-Article premier Le Service de l'inspection et de l'exécution des peines
-fonctionne comme service cantonal de coordination au sens de la législation
-fédérale.
+###### Article premier Champ d’application
 
-Tâches
+La présente ordonnance règle l’application, dans la République et Canton du Jura, de la législation fédérale sur le casier judiciaire.
 
-Art. 2 1 Le Service de l’inspection et de l’exécution des peines :
-a) contrôle périodiquement les délais d’épreuve des jugements selon les
-articles 41, chiffre 4, 49, chiffre 4, et 96, chiffre 4, du Code pénal suisse
-ainsi que selon les articles 32, chiffre 4, ou 34, chiffre 4, du Code pénal
-militaire4); établit les demandes de radiation et enregistre ensuite les
-décisions correspondantes; pour les jugements assortis d’un délai
-d’épreuve prononcés par une autorité fédérale, la gestion des délais
-d’épreuve incombe à l’Office fédéral de la police;
-b) enregistre les jugements et les décisions ultérieures au nom des autorités
-cantonales non raccordées au casier judiciaire;
-c) établit les extraits du casier judiciaire pour les autorités cantonales non
-raccordées au casier judiciaire;
-d) assume la fonction de bureau de contact cantonal pour l’Office fédéral de
-la police en vue d’assurer le respect de l’ordonnance fédérale et des
-directives y relatives;
-e) informe le public et les autorités concernant le casier judiciaire informatisé.
-2 Le Gouvernement peut déférer des tâches supplémentaires au Service de
+###### Art. 2 Terminologie
 
-l'inspection et de l'exécution des peines.
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-1
+###### Art. 3 Service de coordination (art. 4 LCJ)
 
-331
+<sup>1</sup> Le Service juridique fonctionne en qualité de service de coordination (ci-après : "SERCO").
 
-Radiation des
-jugements
-étrangers
+<sup>2</sup> Il effectue à ce titre les tâches que lui confie la législation fédérale ainsi que la saisie des données spécifiées à l’article 4, alinéa 3.
 
-Art. 3 1 Le Service de l'inspection et de l'exécution des peines décide de la
-radiation de jugements étrangers rendus à l’encontre des ressortissants
-jurassiens.
-2 Il statue en appliquant par analogie les dispositions du Code pénal suisse
+###### Art. 4 Autorités compétentes pour saisir les données exigées par le droit fédéral (art. 6 LCJ)
 
-relatives à la radiation.
-Communication
-et
-enregistrement
+<sup>1</sup> Les autorités judiciaires pénales sont tenues de saisir les données qu’elles génèrent. L’alinéa 3, lettre a, est réservé.
 
-Art. 4 1 Tous les jugements donnant lieu à enregistrement et toutes les
-décisions ultérieures sont enregistrées au casier judiciaire au plus tard deux
-semaines après leur entrée en force.
-2 Les autorités cantonales compétentes enregistrent leurs communications au
+<sup>2</sup> Le Service juridique saisit les données générées par les autorités administratives d’exécution des peines et mesures, y compris celles émanant du département auquel il est rattaché.
 
-casier judiciaire.
-3 Les autorités qui enregistrent les données procèdent aux communications
+<sup>3</sup> Les autorités suivantes transmettent au SERCO pour saisie les données qu’elles génèrent :
 
-relatives au délai d’épreuve au sens de l’article 22, alinéas 1 et 3, de
-l’ordonnance fédérale.
-Communication
-d'extrait à des
-particuliers
+- a) le juge des mineurs et le Tribunal des mineurs;
+- b) les autorités administratives qui mènent des procédures pénales ou rendent des décisions pénales;
+- c) le Service de la population.
 
-Art. 5 La communication d’extrait du casier judiciaire à des particuliers est du
-ressort exclusif de l’Office fédéral de la police. Les formulaires de demande
-d’extrait peuvent être obtenus auprès du Service de l’inspection et de
-l’exécution des peines ainsi que dans les secrétariats communaux.
+<sup>4</sup> Les autorités mentionnées à l’alinéa 3 assument la responsabilité de transmettre leurs données au SERCO rapidement pour que les délais de saisie imposés par la législation fédérale puissent être respectés.
 
-Clause
-abrogatoire
+###### Art. 5 Abrogation du droit en vigueur
 
-Art. 6 1 L’ordonnance du 25 mars 1986 sur la tenue du casier judiciaire et du
-contrôle cantonal des condamnations est abrogée.
-2
+L’ordonnance du 18 janvier 2000 concernant le casier judiciaire informatisé est abrogée.
 
-Le casier judiciaire cantonal de même que le contrôle cantonal des
-condamnations sont supprimés.
-Disposition
-transitoire
+###### Art. 6 Entrée en vigueur
 
-Art. 7 Tant que les autorités cantonales ne seront pas raccordées au casier
-judiciaire informatisé, elles adressent les extraits de jugements et autres
-décisions au Service de l'inspection et de l'exécution des peines dans les cinq
-jours qui suivent leur entrée en force de chose jugée (art. 411, al. 2, Cpp) 5).
+La présente ordonnance entre en vigueur le 23 janvier 2023.
 
-2
+Delémont, le 20 décembre 2022
 
-331
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : David Eray Le chancelier : Jean-Baptiste Maître
 
-Entrée en
-vigueur
-
-Art. 8 La présente ordonnance entre en vigueur le 1 er janvier 2000.
-Delémont, le 20 janvier 2000
-
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Pierre Kohler
-Le chancelier : Sigismond Jacquod
-
-1) RS 311.0
-2) RS 331
-3) RSJU 311
-4) RS 321.0
-5) RSJU 321.1
-
-3
+[^1]: RS 330
+[^2]: RS 331
+[^3]: RSJU 101
