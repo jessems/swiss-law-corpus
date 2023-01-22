@@ -4,8 +4,8 @@ sr: "221.218.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/493"
 title: "Ordonnance du 10 novembre 1999 sur l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/493/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-493-20070101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/493/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-1999-493-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant
 
-du 10 novembre 1999 (Etat le 1<sup>er</sup> janvier 2007)
+du 10 novembre 1999 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -54,7 +54,7 @@ Ni la personne qui sollicite l’autorisation, ni celles qui sont responsables d
 
 ###### Art. 5 Demande d’autorisation
 
-<sup>1</sup> La demande d’autorisation doit être présentée par écrit à l’autorité compétente du canton du domicile de la personne ou du siège de la société qui la sollicite. A défaut, elle sera présentée à l’autorité du canton où la personne ou la société a sa succursale ou un autre local affecté à l’activité.
+<sup>1</sup> La demande d’autorisation doit être présentée par écrit à l’autorité compétente du canton du domicile de la personne ou du siège de la société qui la sollicite. À défaut, elle sera présentée à l’autorité du canton où la personne ou la société a sa succursale ou un autre local affecté à l’activité.
 
 <sup>2</sup>
 
@@ -69,7 +69,7 @@ Elle doit mentionner:
 
 Elle doit être accompagnée:
 
-- a. d’un extrait du casier judiciaire de la personne qui sollicite l’autorisation et des personnes responsables de l’activité;
+- a.[^2] d’un extrait destiné aux particuliers du casier judiciaire de la personne qui sollicite l’autorisation et des personnes responsables de l’activité;
 - b. d’une déclaration de la personne qui sollicite l’autorisation, des personnes responsables de l’activité et de leurs auxiliaires, attestant qu’aucune de toutes ces personnes n’est frappée d’une incompatibilité au sens de l’art. 4;
 - c. d’une déclaration des personnes responsables de l’activité attestant qu’elles connaissent les prescriptions sur l’entrée et le séjour des étrangers, en particulier celles qui régissent leur entrée et leur séjour en Suisse.
 
@@ -78,7 +78,7 @@ Elle doit être accompagnée:
 L’autorisation est accordée:
 
 - a. si la demande d’autorisation remplit les conditions prévues par l’art. 5;
-- b. si la demande d’autorisation et les documents qui l’accompagnent, notamment les extraits du casier judiciaire, permettent de penser que l’activité sera exercée consciencieusement et conformément au droit;
+- b.[^3] si la demande d’autorisation et les documents qui l’accompagnent, notamment les extraits du casier judiciaire destinés aux particuliers, permettent de penser que l’activité sera exercée consciencieusement et conformément au droit;
 - c. si les sûretés mentionnées à l’art. 8, al. 2, ont été fournies.
 
 ###### Art. 7 Durée et étendue de l’autorisation
@@ -175,7 +175,7 @@ Toute décision ou tout jugement exécutoire relatif à une autorisation (octroi
 
 <sup>4</sup> La cessation de l’activité doit être annoncée par écrit à l’autorité compétente.
 
-###### Art. 17[^2]
+###### Art. 17[^4]
 
 # Section 6 Dispositions pénales
 
@@ -190,7 +190,7 @@ Sera puni de l’amende jusqu’à 50 000 francs quiconque, intentionnellement:
 
 <sup>2</sup> La peine sera l’amende jusqu’à 5000 francs si l’auteur a agi par négligence.
 
-<sup>3</sup> Si une infraction est commise dans une entreprise, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^3] sont applicables.
+<sup>3</sup> Si une infraction est commise dans une entreprise, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^5] sont applicables.
 
 <sup>4</sup> La peine se prescrit par cinq ans.
 
@@ -205,5 +205,7 @@ Les personnes qui, au moment de l’entrée en vigueur de la présente ordonnanc
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2000.
 
 [^1]: RS 220
-[^2]: Abrogé par le ch. II 21 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^3]: RS 313.0
+[^2]: Nouvelle teneur selon l’annexe 10 ch. II 11 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^3]: Nouvelle teneur selon l’annexe 10 ch. II 11 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^4]: Abrogé par le ch. II 21 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^5]: RS 313.0
