@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2000-57-20230101-it-xml-5.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2000-57-20230123-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale<br>di giustizia e p
 
 (Org-DFGP)
 
-del 17 novembre 1999 (Stato 1° gennaio 2023)
+del 17 novembre 1999 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -169,7 +169,7 @@ L’UFG dirige tra l’altro:
 - a. l’Ufficio federale dello stato civile;
 - b. l’Ufficio federale per il diritto del registro fondiario e del diritto fondiario, incluso l’Ufficio svizzero del registro del naviglio;
 - c. l’Ufficio del registro di commercio;
-- d.[^29] insieme ad altre autorità federali e ai Cantoni un casellario giudiziale informatizzato.
+- d.[^29] insieme ad altre autorità federali e ai Cantoni, il casellario giudiziale informatizzato VOSTRA.
 
 <sup>2</sup> I compiti e le competenze degli uffici di cui al capoverso 1 sono disciplinati in atti normativi speciali[^30].
 
@@ -467,7 +467,7 @@ Gli atti normativi seguenti sono modificati come segue:
 [^26]: RS 272
 [^27]: Introdotto dal n. II 1 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 [^28]: Introdotto dal n. II 1 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^29]: Introdotta dal n. I dell’O del 28 giu. 2000, in vigore dal 1° lug. 2000 (RU 2000 1849).
+[^29]: Introdotta dal n. I dell’O del 28 giu. 2000 (RU 2000 1849). Nuovo testo giusta l’all. 10 n. II 7 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
 [^30]: RS 211.112.2, 211.432.1, 221.411,331
 [^31]: Introdotto dall’art. 16 n. 2 dell’O del 26 giu. 2013 sulla commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali internati a vita, in vigore dal 1° gen. 2014 (RU 2013 2109).
 [^32]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
@@ -502,7 +502,7 @@ Gli atti normativi seguenti sono modificati come segue:
 [^61]: Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 4787).
 [^62]: RS 941.42
 [^63]: Introdotto dall’all. 2 n. 3 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
-[^64]: Introdotto dall’all. dell’O del 23 nov. 2022 sul Comitato nazionale contro il terrorismo, in vigore dal 1° gen. 2023 (RU 2022 765; qui cpv. 16).
+[^64]: Introdotto dall’all. dell’O del 23 nov. 2022 sul Comitato nazionale contro il terrorismo, in vigore dal 1° gen. 2023 (RU 2022 765, qui cpv. 16).
 [^65]: RS 101
 [^66]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 [^67]: Abrogato dal n. I dell’O del 2 mar. 2018, con effetto dal 15 apr. 2018 (RU 2018 1241).
