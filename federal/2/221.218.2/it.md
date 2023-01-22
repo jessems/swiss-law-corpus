@@ -4,8 +4,8 @@ sr: "221.218.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/493"
 title: "Ordinanza del 10 novembre 1999 concernente la mediazione matrimoniale o di ricerca di partner a titolo professionale nei confronti di o per persone all'estero"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/493/20070101/it/xml/fedlex-data-admin-ch-eli-cc-1999-493-20070101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/493/20230123/it/xml/fedlex-data-admin-ch-eli-cc-1999-493-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente la mediazione matrimoniale<br>o di ricerca di partner a titolo professionale<br>nei confronti di o per persone all’estero
 
-del 10 novembre 1999 (Stato 1° gennaio 2007)
+del 10 novembre 1999 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -69,7 +69,7 @@ Nella domanda d’autorizzazione devono figurare:
 
 Alla domanda d’autorizzazione vanno acclusi:
 
-- a. l’estratto del casellario giudiziale della persona richiedente e delle persone responsabili della mediazione;
+- a.[^2] l’estratto per privati del casellario giudiziale informatizzato VOSTRA della persona richiedente e delle persone responsabili della mediazione;
 - b. una dichiarazione dalla quale risulti che la persona richiedente, le persone responsabili della mediazione e i loro ausiliari non esercitano un’attività incompatibile ai sensi dell’articolo 4;
 - c. una dichiarazione dalla quale risulti che le persone responsabili della mediazione conoscono le prescrizioni pertinenti in materia di diritto degli stranieri, segnatamente quelle sull’entrata e sul soggiorno in Svizzera.
 
@@ -78,7 +78,7 @@ Alla domanda d’autorizzazione vanno acclusi:
 L’autorizzazione è rilasciata se:
 
 - a. la domanda di autorizzazione è conforme all’articolo 5;
-- b. la domanda di autorizzazione e i documenti acclusi, in particolare gli estratti del casellario giudiziale, permettono di ritenere che la mediazione sarà esercitata con cura e conformemente al diritto;
+- b.[^3] la domanda di autorizzazione e i documenti acclusi, in particolare gli estratti per privati del casellario giudiziale informatizzato VOSTRA, permettono di ritenere che la mediazione sarà esercitata con cura e conformemente al diritto;
 - c. la cauzione giusta l’articolo 8 capoverso 2 è stata fornita.
 
 ###### Art. 7 Durata e portata dell’autorizzazione
@@ -175,7 +175,7 @@ Ogni decisione e ogni sentenza passata in giudicato concernenti un’autorizzazi
 
 <sup>4</sup> La sospensione dell’attività va comunicata per scritto all’autorità competente.
 
-###### Art. 17[^2]
+###### Art. 17[^4]
 
 # Sezione 6: Disposizioni penali
 
@@ -190,7 +190,7 @@ Ogni decisione e ogni sentenza passata in giudicato concernenti un’autorizzazi
 
 <sup>2</sup> L’infrazione colposa è punita con la multa fino a 5000 franchi.
 
-<sup>3</sup> In caso di infrazioni commesse nell’azienda, si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^3] sul diritto penale amministrativo.
+<sup>3</sup> In caso di infrazioni commesse nell’azienda, si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^5] sul diritto penale amministrativo.
 
 <sup>4</sup> La pena si prescrive in cinque anni.
 
@@ -205,5 +205,7 @@ Le persone che, al momento dell’entrata in vigore della presente ordinanza, gi
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
 [^1]: RS 220
-[^2]: Abrogato dal n. II 21 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^3]: RS 313.0
+[^2]: Nuovo testo giusta l’all. 10 n. II 11 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^3]: Nuovo testo giusta l’all. 10 n. II 11 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^4]: Abrogato dal n. II 21 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^5]: RS 313.0
