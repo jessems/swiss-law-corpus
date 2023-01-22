@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/597"
 title: "Verordnung vom 2. September 2015 über die Zulassung als Strassentransportunternehmen im Personen- und Güterverkehr (STUV)"
 short: "STUV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2015-597-20160101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2015-597-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Zulassung als Strassentransportunternehmen <br>im Perso
 
 (STUV)
 
-vom 2. September 2015 (Stand am 1. Januar 2016)
+vom 2. September 2015 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -42,15 +42,15 @@ Zulassungsbewilligungen nach Absatz 1 werden erteilt an Unternehmen mit tatsäch
 
 # 2. Abschnitt: Zulassungsbewilligung
 
-###### Art. 2 Nachweis der Zuverlässigkeit
+###### Art. 2[^3] Nachweis der Zuverlässigkeit
 
-Zum Nachweis der Zuverlässigkeit ist ein Auszug aus dem Strafregister des Verkehrsleiters oder der Verkehrsleiterin vorzulegen. Der Auszug darf nicht älter als drei Monate sein.
+Zum Nachweis der Zuverlässigkeit ist ein Privatauszug aus dem Strafregister-Informationssystem VOSTRA des Verkehrsleiters oder der Verkehrsleiterin vorzulegen. Der Auszug darf nicht älter als drei Monate sein.
 
 ###### Art. 3 Nachweis der finanziellen Leistungsfähigkeit
 
 <sup>1</sup> Finanziell leistungsfähig ist ein Unternehmen, dessen Eigenkapital und Reserven sich auf mindestens 11 000 Franken für das erste Fahrzeug und 6000 Franken für jedes weitere Fahrzeug belaufen. Erreichen das Eigenkapital und die Reserven diese Beträge nicht, so kann die Leistungsfähigkeit mit einer Bankgarantie gewährleistet werden.
 
-<sup>2</sup> Zum Nachweis der Leistungsfähigkeit ist die letzte Jahresrechnung einzureichen, bestehend aus Erfolgsrechnung, Bilanz und den weiteren vom Obligationenrecht[^3] vorgeschriebenen Angaben.
+<sup>2</sup> Zum Nachweis der Leistungsfähigkeit ist die letzte Jahresrechnung einzureichen, bestehend aus Erfolgsrechnung, Bilanz und den weiteren vom Obligationenrecht[^4] vorgeschriebenen Angaben.
 
 <sup>3</sup>
 
@@ -99,7 +99,7 @@ Die Prüfungen zum Nachweis der fachlichen Eignung können von den folgenden Org
 - b. Verband öffentlicher Verkehr;
 - c. Les Routiers Suisses.
 
-<sup>2</sup> Diese Träger erlassen ein Prüfungsreglement, dessen Prüfungsstoff dem Anhang I der Verordnung (EG) Nr. 1071/2009[^4] entspricht.
+<sup>2</sup> Diese Träger erlassen ein Prüfungsreglement, dessen Prüfungsstoff dem Anhang I der Verordnung (EG) Nr. 1071/2009[^5] entspricht.
 
 <sup>3</sup> Der Fachausweis wird nur an Personen ausgestellt, die ihren Wohnsitz oder Arbeitsort in der Schweiz haben.
 
@@ -157,7 +157,7 @@ Das BAV entzieht die Fahrerbescheinigung, wenn das Strassentransportunternehmen:
 
 <sup>1</sup> Mitzuführen sind jeweils eine vom BAV oder von der zuständigen Behörde beglaubigte Kopie der Zulassungsbewilligung und die Fahrerbescheinigung. Auf Verlangen sind diese den Kontrollorganen vorzuweisen.
 
-<sup>2</sup> Absatz 1 gilt nicht, wenn ein Fahrzeug im konzessionierten Linienverkehr nach Artikel 6 Buchstabe a der Verordnung vom 4. November 2009[^5] über die Personenbeförderung eingesetzt wird.
+<sup>2</sup> Absatz 1 gilt nicht, wenn ein Fahrzeug im konzessionierten Linienverkehr nach Artikel 6 Buchstabe a der Verordnung vom 4. November 2009[^6] über die Personenbeförderung eingesetzt wird.
 
 # 6. Abschnitt: Register zur Beurteilung der Zuverlässigkeit von Verkehrsleitern und Verkehrsleiterinnen
 
@@ -169,7 +169,7 @@ Zur Identifizierung der Verkehrsleiter und Verkehrsleiterinnen erfasst das BAV i
 
 <sup>1</sup> Das BAV kann die Daten nach Artikel 9*a* Absatz 3 STUG den für die Zulassung von Strassentransportunternehmen zuständigen ausländischen Behörden im Abrufverfahren zugänglich machen, wenn diese Behörden dem BAV mitgeteilt haben, wer als Kontaktstelle benannt wurde.
 
-<sup>2</sup> Zugang im Abrufverfahren haben die nach Artikel 18 der Verordnung (EG) Nr. 1071/2009[^6] von den EU-Mitgliedstaaten und EWR-Staaten benannten Kontaktstellen.
+<sup>2</sup> Zugang im Abrufverfahren haben die nach Artikel 18 der Verordnung (EG) Nr. 1071/2009[^7] von den EU-Mitgliedstaaten und EWR-Staaten benannten Kontaktstellen.
 
 ###### Art. 14 Auskunfts- und Berichtigungsrecht
 
@@ -194,7 +194,7 @@ Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig die folgenden Dokumen
 
 ###### Art. 17 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 1. November 2000[^7] über die Zulassung als Strassentransportunternehmen im Personen- und Güterverkehr wird aufgehoben.
+Die Verordnung vom 1. November 2000[^8] über die Zulassung als Strassentransportunternehmen im Personen- und Güterverkehr wird aufgehoben.
 
 ###### Art. 18 Inkrafttreten
 
@@ -202,8 +202,9 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 [^1]: SR 744.10
 [^2]: SR 0.740.72
-[^3]: SR 220
-[^4]: Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. L 300 vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
-[^5]: SR 745.11
-[^6]: Siehe Fussnote zu Art. 6 Abs. 2.
-[^7]: [AS 2000 2890, 2003 2484, 2009 5959 Ziff. I 7]
+[^3]: Fassung gemäss Anhang 10 Ziff. II 21 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^4]: SR 220
+[^5]: Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. L 300 vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
+[^6]: SR 745.11
+[^7]: Siehe Fussnote zu Art. 6 Abs. 2.
+[^8]: [AS 2000 2890; 2003 2484; 2009 5959 Ziff. I 7]
