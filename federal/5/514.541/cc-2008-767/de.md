@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230101-de-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Waffen, Waffenzubehör und Munition
 
 (Waffenverordnung, WV)
 
-vom 2. Juli 2008 (Stand am 1. Januar 2023)
+vom 2. Juli 2008 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -164,16 +164,16 @@ Wer dem Inhaber oder der Inhaberin einer Ausnahmebewilligung eine Feuerwaffe ode
 Das Gesuch ist mit den folgenden Beilagen bei der zuständigen kantonalen Behörde einzureichen:
 
 - a. von der Erbenvertretung unterzeichnetes Verzeichnis, das die ererbten Gegenstände unter Angabe von Waffenart, Hersteller, Kaliber, Bezeichnung und Waffennummer einzeln aufführt;
-- b. Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- b.[^25] …
 - c. Kopie eines gültigen Passes oder einer gültigen Identitätskarte;
 - d. gegebenenfalls amtliche Bestätigung nach Artikel 9*c*;
-- e. im Fall von Feuerwaffen der Nachweis, dass die angemessenen Vorkehrungen zur sicheren Aufbewahrung erbracht sind.[^25]
+- e. im Fall von Feuerwaffen der Nachweis, dass die angemessenen Vorkehrungen zur sicheren Aufbewahrung erbracht sind.[^26]
 
 <sup>4</sup> Sind die Voraussetzungen für die Erteilung der Ausnahmebewilligung erfüllt, so erteilt die zuständige kantonale Behörde eine einzige Bewilligung für sämtliche im Verzeichnis aufgeführten Gegenstände.
 
-<sup>4bis</sup> Die Erbenvertretung muss die zuständige Behörde innert 30 Tagen über die Erbteilung informieren und ihr mittteilen, welche Gegenstände welchen Erben und Erbinnen zugewiesen worden sind. Wurden Feuerwaffen oder wesentliche Bestandteile von Feuerwaffen der Erbenvertretung selber zugewiesen, so kann die zuständige Behörde diese verpflichten, für diese Gegenstände innerhalb von sechs Monaten nach der Erbteilung eine neue Ausnahmebewilligung einzuholen. Absatz 4 ist anwendbar.[^26]
+<sup>4bis</sup> Die Erbenvertretung muss die zuständige Behörde innert 30 Tagen über die Erbteilung informieren und ihr mittteilen, welche Gegenstände welchen Erben und Erbinnen zugewiesen worden sind. Wurden Feuerwaffen oder wesentliche Bestandteile von Feuerwaffen der Erbenvertretung selber zugewiesen, so kann die zuständige Behörde diese verpflichten, für diese Gegenstände innerhalb von sechs Monaten nach der Erbteilung eine neue Ausnahmebewilligung einzuholen. Absatz 4 ist anwendbar.[^27]
 
-<sup>5</sup> Erwerben bei der Erbteilung Erben und Erbinnen, die nicht Erbenvertretung waren, einen oder mehrere der im Verzeichnis aufgeführten Gegenstände, so müssen sie für diese innerhalb von sechs Monaten nach der Erbteilung ein Gesuch um eine Ausnahmebewilligung im eigenen Namen stellen. Absatz 4 ist anwendbar.[^27]
+<sup>5</sup> Erwerben bei der Erbteilung Erben und Erbinnen, die nicht Erbenvertretung waren, einen oder mehrere der im Verzeichnis aufgeführten Gegenstände, so müssen sie für diese innerhalb von sechs Monaten nach der Erbteilung ein Gesuch um eine Ausnahmebewilligung im eigenen Namen stellen. Absatz 4 ist anwendbar.[^28]
 
 <sup>6</sup> Zuständig ist jeweils die kantonale Behörde am Wohnsitz der erwerbenden Person. Die Behörde übermittelt der zuständigen Behörde am letzten Wohnort des Erblassers oder der Erblasserin eine Kopie der Bewilligung.
 
@@ -184,23 +184,23 @@ Das Gesuch ist mit den folgenden Beilagen bei der zuständigen kantonalen Behör
 Der Erwerb, der Besitz, das Anbieten, das Vermitteln und die Übertragung von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen sowie das Tragen von Waffen und das Schiessen mit Feuerwaffen sind Angehörigen folgender Staaten verboten:
 
 - a. Serbien;
-- b.[^28] …
+- b.[^29] …
 - c. Bosnien und Herzegowina;
 - d. Kosovo;
-- e.[^29] …
+- e.[^30] …
 - f. Nordmazedonien;
 - g. Türkei;
 - h. Sri Lanka;
 - i. Algerien;
 - j. Albanien.
 
-<sup>2</sup> Die zuständige kantonale Behörde hat die Ausnahmebewilligung nach Artikel 7 Absatz 2 WG zu befristen und kann sie mit Auflagen verbinden. Vorbehalten bleibt Artikel 49.[^30]
+<sup>2</sup> Die zuständige kantonale Behörde hat die Ausnahmebewilligung nach Artikel 7 Absatz 2 WG zu befristen und kann sie mit Auflagen verbinden. Vorbehalten bleibt Artikel 49.[^31]
 
 <sup>3</sup>
 
 Personen, die um eine Ausnahmebewilligung nach Absatz 2 ersuchen, müssen das dafür vorgesehene Formular ausfüllen und mit den folgenden Beilagen bei der zuständigen kantonalen Behörde einreichen:
 
-- a. Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- a.[^32] …
 - b. Kopie eines gültigen Passes oder einer gültigen Identitätskarte;
 - c. schriftliche Begründung des Gesuchs.
 
@@ -211,7 +211,7 @@ Um identifizierbar zu sein, muss die anbietende Person:
 - a. falls ihr Angebot anonym erscheint, bevor es veröffentlicht wird, eine Kopie ihres gültigen Passes oder ihrer gültigen Identitätskarte dem Veröffentlicher senden, der sie während der Dauer der Veröffentlichung, mindestens aber während sechs Monaten aufbewahren muss;
 - b. falls ihr Angebot nicht anonym erscheint, mindestens ihren Namen, Vornamen und Wohnsitz im Angebot erwähnen.
 
-## 2. Abschnitt:[^31] Messer und Dolche, Schlag- und Wurfgeräte
+## 2. Abschnitt:[^33] Messer und Dolche, Schlag- und Wurfgeräte
 
 ###### Art. 13a Verbote und Bewilligungen für Messer und Dolche (Art. 4 Abs. 1 Bst. c, 5 Abs. 2 Bst. a und Abs. 6 sowie 28b WG)
 
@@ -232,7 +232,7 @@ Nicht übertragen, erworben, an Empfänger und Empfängerinnen im Inland vermitt
 
 Die zuständigen kantonalen Behörden erteilen Ausnahmebewilligungen für Waffen nach Artikel 5 Absatz 2 Buchstabe b WG insbesondere, wenn es sich um Sportwaffen handelt, die durch Mitglieder von Sportschulen oder -vereinen verwendet werden.
 
-## 3. Abschnitt:[^32] Ausnahmebewilligungen für Sportschützen und ‑schützinnen
+## 3. Abschnitt:[^34] Ausnahmebewilligungen für Sportschützen und ‑schützinnen
 
 ###### Art. 13c Voraussetzungen und Gültigkeit (Art. 5 Abs. 6, 28c und 28d WG)
 
@@ -252,7 +252,7 @@ Die zuständigen kantonalen Behörden erteilen Ausnahmebewilligungen für Waffen
 
 Das Formular ist mit den folgenden Beilagen bei der zuständigen kantonalen Behörde einzureichen:
 
-- a. Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- a.[^35] …
 - b. Kopie eines gültigen Passes oder einer gültigen Identitätskarte;
 - c. gegebenenfalls amtliche Bestätigung nach Artikel 9*c*.
 
@@ -271,13 +271,13 @@ Um den Nachweis zu erbringen, muss die betreffende Person der zuständigen kanto
 
 ###### Art. 13f Nachweis der besonderen Voraussetzungen (Art. 5 Abs. 6, 28c und 28d WG)
 
-<sup>1</sup> Der Nachweis der Mitgliedschaft in einem Schiessverein kann namentlich mit einer Bestätigung des Vereins, mit einem Auszug aus der Vereins- und Verbandsadministration des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (Art. 179*g*–179*l* des BG vom 3. Okt. 2008[^33] über die militärischen Informationssysteme) oder mit einer Lizenz eines schweizerischen Schiesssportverbands erbracht werden.
+<sup>1</sup> Der Nachweis der Mitgliedschaft in einem Schiessverein kann namentlich mit einer Bestätigung des Vereins, mit einem Auszug aus der Vereins- und Verbandsadministration des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (Art. 179*g*–179*l* des BG vom 3. Okt. 2008[^36] über die militärischen Informationssysteme) oder mit einer Lizenz eines schweizerischen Schiesssportverbands erbracht werden.
 
 <sup>2</sup> Der Nachweis des regelmässigen sportlichen Schiessens ist mit dem dafür vorgesehenen Formular zu erbringen; auf diesem sind die einzelnen absolvierten Schiessen mit Ort und Datum anzugeben und von der vor Ort verantwortlichen oder einer anderen zuständigen Person zu visieren.
 
 <sup>3</sup> Absolvierte Schiessen, die aus dem militärischen Leistungsausweis oder dem Schiessbüchlein hervorgehen, können mittels Kopie dieser Dokumente nachgewiesen werden.
 
-## 4. Abschnitt:[^34] Ausnahmebewilligungen für Sammler und Sammlerinnen sowie Museen
+## 4. Abschnitt:[^37] Ausnahmebewilligungen für Sammler und Sammlerinnen sowie Museen
 
 ###### Art. 13g Sichere Aufbewahrung (Art. 5 Abs. 6, 28c und 28e WG)
 
@@ -291,7 +291,7 @@ Die Kantone können die Anforderungen an die angemessenen Vorkehrungen zur siche
 
 Das Formular ist mit den folgenden Beilagen bei der zuständigen kantonalen Behörde einzureichen:
 
-- a. Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- a.[^38] …
 - b. Kopie eines gültigen Passes oder einer gültigen Identitätskarte;
 - c. gegebenenfalls amtliche Bestätigung nach Artikel 9*c*;
 - d. Nachweis, dass die angemessenen Vorkehrungen zur sicheren Aufbewahrung erbracht sind;
@@ -301,11 +301,11 @@ Das Formular ist mit den folgenden Beilagen bei der zuständigen kantonalen Beh�
 
 Die zuständige kantonale Behörde kann eine einzige Ausnahmebewilligung ausstellen für den Erwerb von mehr als einer Waffe oder mehr als einem wesentlichen Waffenbestandteil, sofern diese gleichzeitig und beim gleichen Veräusserer erworben werden.
 
-## 5. Abschnitt: Ausnahmebewilligungen für das Schiessen an öffentlich zugänglichen Orten (Art. 5 Abs. 6 und 28c Abs. 3 WG)[^35]
+## 5. Abschnitt: Ausnahmebewilligungen für das Schiessen an öffentlich zugänglichen Orten (Art. 5 Abs. 6 und 28c Abs. 3 WG)[^39]
 
-###### Art. 14 …[^36]
+###### Art. 14 …[^40]
 
-Die zuständige kantonale Behörde kann eine Ausnahmebewilligung für das Schiessen mit Feuerwaffen an öffentlich zugänglichen Orten ausserhalb der behördlich zugelassenen Schiessanlässe und ausserhalb von Schiessplätzen erteilen, wenn die Voraussetzungen von Artikel 28*c* Absatz 3 WG erfüllt sind und:[^37]
+Die zuständige kantonale Behörde kann eine Ausnahmebewilligung für das Schiessen mit Feuerwaffen an öffentlich zugänglichen Orten ausserhalb der behördlich zugelassenen Schiessanlässe und ausserhalb von Schiessplätzen erteilen, wenn die Voraussetzungen von Artikel 28*c* Absatz 3 WG erfüllt sind und:[^41]
 
 - a. der betroffene Grundeigentümer oder die betroffene Grundeigentümerin die schriftliche Zustimmung erteilt hat;
 - b. die zuständige Gemeinde die schriftliche Zustimmung erteilt hat; und
@@ -323,7 +323,7 @@ Die zuständige kantonale Behörde kann eine Ausnahmebewilligung für das Schies
 
 Das Formular ist mit den folgenden Beilagen bei der zuständigen kantonalen Behörde einzureichen:
 
-- a. Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- a.[^42] …
 - b. Kopie eines gültigen Passes oder einer gültigen Identitätskarte;
 - c. amtliche Bestätigung nach Artikel 9*a* WG.
 
@@ -359,14 +359,14 @@ Das Formular ist mit den folgenden Beilagen bei der zuständigen kantonalen Beh�
 
 Liegt kein gegenteiliger Hinweis vor, so darf die übertragende Person davon ausgehen, dass kein Hinderungsgrund gegeben ist, wenn der Erwerber oder die Erwerberin:
 
-- a. ein Familiengenosse oder Angehöriger nach Artikel 110 Absätze 1 und 2 des Strafgesetzbuches[^38] ist; oder
+- a. ein Familiengenosse oder Angehöriger nach Artikel 110 Absätze 1 und 2 des Strafgesetzbuches[^43] ist; oder
 - b. für eine Waffe einen Waffenerwerbsschein vorlegt, der ihm oder ihr vor weniger als zwei Jahren ausgestellt wurde.
 
-<sup>3</sup> Muss die übertragende Person aufgrund der Umstände daran zweifeln, dass die Voraussetzungen für die Übertragung erfüllt sind, so muss sie von der erwerbenden Person einen Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Übertragung ausgestellt wurde, oder mit dem schriftlichen Einverständnis der erwerbenden Person die erforderlichen Informationen von den zuständigen Behörden oder Personen verlangen.
+<sup>3</sup> Muss die übertragende Person aufgrund der Umstände daran zweifeln, dass die Voraussetzungen für die Übertragung erfüllt sind, so muss sie von der erwerbenden Person einen Privatauszug aus dem Strafregister-Informationssystem VOSTRA[^44], der höchstens drei Monate vor der Übertragung ausgestellt wurde, oder mit dem schriftlichen Einverständnis der erwerbenden Person die erforderlichen Informationen von den zuständigen Behörden oder Personen verlangen.
 
-<sup>3bis</sup> Wird eine Feuerwaffe übertragen, so muss die übertragende Person eine Kopie des gültigen Passes oder der gültigen Identitätskarte der erwerbenden Person erstellen.[^39]
+<sup>3bis</sup> Wird eine Feuerwaffe übertragen, so muss die übertragende Person eine Kopie des gültigen Passes oder der gültigen Identitätskarte der erwerbenden Person erstellen.[^45]
 
-<sup>4</sup> Der schriftliche Vertrag, der Auszug aus dem schweizerischen Strafregister und die Kopie des gültigen Passes oder der gültigen Identitätskarte sind aufzubewahren. Wurde eine Feuerwaffe übertragen, so muss die übertragende Person der kantonalen Meldestelle eine Kopie der Dokumente zustellen.[^40]
+<sup>4</sup> Der schriftliche Vertrag, der Privatauszug aus dem Strafregister-Informationssystem VOSTRA und die Kopie des gültigen Passes oder der gültigen Identitätskarte sind aufzubewahren. Wurde eine Feuerwaffe übertragen, so muss die übertragende Person der kantonalen Meldestelle eine Kopie der Dokumente zustellen.[^46]
 
 ###### Art. 19 Handrepetiergewehre (Art. 10 Abs. 1 Bst. b WG)
 
@@ -374,14 +374,14 @@ Liegt kein gegenteiliger Hinweis vor, so darf die übertragende Person davon aus
 
 Ohne Waffenerwerbsschein können die folgenden Handrepetiergewehre erworben werden:
 
-- a.[^41] schweizerische Ordonnanzrepetiergewehre;
+- a.[^47] schweizerische Ordonnanzrepetiergewehre;
 - b. Sportgewehre, für in der Schweiz übliche Militärkalibermunition oder für Sportkalibermunition, wie Standardgewehre mit einem Verschlussrepetiersystem;
 - c. Jagdwaffen, die nach der eidgenössischen Jagdgesetzgebung für die Jagd zugelassen sind;
 - d. Sportgewehre, die für nationale und internationale Wettbewerbe des jagdsportlichen Schiessens zugelassen sind.
 
 <sup>2</sup> Einen Waffenerwerbsschein benötigt jedoch, wer ein Repetiergewehr mit einem Vorderschafts- oder Unterhebelrepetiersystem erwerben will.
 
-###### Art. 20 Ausnahmen von der Waffenerwerbsscheinpflicht bei Reparatur <br>von Waffen und bei Erwerb von Nichtfeuerwaffen[^42] (Art. 9b Abs. 2 und 10 Abs. 2 WG)
+###### Art. 20 Ausnahmen von der Waffenerwerbsscheinpflicht bei Reparatur <br>von Waffen und bei Erwerb von Nichtfeuerwaffen[^48] (Art. 9b Abs. 2 und 10 Abs. 2 WG)
 
 <sup>1</sup> Wer seine Waffe in einer Waffenhandlung reparieren lässt, benötigt für die Dauer der Reparatur keinen Waffenerwerbsschein für eine Ersatzwaffe der gleichen Art.
 
@@ -401,7 +401,7 @@ Ohne Waffenerwerbsschein können die folgenden Handrepetiergewehre erworben werd
 
 <sup>1</sup> Der vom Erblasser, von der Erblasserin oder von der Erbengemeinschaft bezeichnete Vertreter muss innerhalb von sechs Monaten nach dem Tod des Erblassers oder der Erblasserin die Meldung nach Artikel 11 Absatz 4 WG erstatten.
 
-<sup>2</sup> Der Vertreter reicht der Meldestelle zu diesem Zweck ein Verzeichnis ein, das die ererbten Gegenstände unter Angabe von Waffenart, Hersteller, Kaliber, Bezeichnung und Waffennummer einzeln aufführt. Er muss das Verzeichnis unterzeichnen und die Kopie seines gültigen Passes oder seiner gültigen Identitätskarte beilegen.[^43]
+<sup>2</sup> Der Vertreter reicht der Meldestelle zu diesem Zweck ein Verzeichnis ein, das die ererbten Gegenstände unter Angabe von Waffenart, Hersteller, Kaliber, Bezeichnung und Waffennummer einzeln aufführt. Er muss das Verzeichnis unterzeichnen und die Kopie seines gültigen Passes oder seiner gültigen Identitätskarte beilegen.[^49]
 
 <sup>3</sup> Erwirbt bei der Erbteilung ein Erbe, der nicht Vertreter nach Absatz 1 war, einen oder mehrere der im Verzeichnis aufgeführten Gegenstände, so muss er diese innerhalb von sechs Monaten nach der Erbteilung im eigenen Namen melden. Absatz 2 ist anwendbar.
 
@@ -411,17 +411,17 @@ Ohne Waffenerwerbsschein können die folgenden Handrepetiergewehre erworben werd
 
 <sup>1</sup>
 
-Folgende Sportwaffen dürfen mit dem schriftlichen Einverständnis der gesetzlichen Vertretung unmündigen Personen, die Mitglied eines anerkannten Schiessvereins sind, leihweise abgegeben werden:[^44]
+Folgende Sportwaffen dürfen mit dem schriftlichen Einverständnis der gesetzlichen Vertretung unmündigen Personen, die Mitglied eines anerkannten Schiessvereins sind, leihweise abgegeben werden:[^50]
 
 - a. Feuerwaffen, Druckluft- und CO<sub>2</sub>-Waffen, die von der International Shooting Sport Federation (ISSF) für das Sportschiessen und jagdschiesssportliche Wettbewerbe zugelassen sind;
-- b. Feuerwaffen, die vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport nach Artikel 3 Absatz 3 der Schiessverordnung vom 5. Dezember 2003[^45] für das Schiesswesen ausser Dienst zugelassen sind;
+- b. Feuerwaffen, die vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport nach Artikel 3 Absatz 3 der Schiessverordnung vom 5. Dezember 2003[^51] für das Schiesswesen ausser Dienst zugelassen sind;
 - c. Soft-Air-Waffen, die bei nationalen und internationalen Wettkämpfen zugelassen sind.
 
 <sup>2</sup> Die Aufbewahrung der leihweise abgegebenen Waffen durch unmündige Personen ist nur zulässig mit dem schriftlichen Einverständnis der gesetzlichen Vertretung; bei dieser darf kein Hinderungsgrund nach Artikel 8 Absatz 2 WG vorliegen.
 
 <sup>3</sup> Bestehen bei der gesetzlichen Vertretung Hinderungsgründe nach Artikel 8 Absatz 2 WG, so muss der Schiessverein für die Aufbewahrung der leihweise abgegebenen Waffen sorgen.
 
-<sup>4</sup> Der Schiessverein sorgt für die Aufbewahrung von Waffen nach Artikel 5 Absatz 1 Buchstaben b und c der Schiessverordnung vom 5. Dezember 2003, die an Personen, welche das 17. Altersjahr noch nicht vollendet haben, ausgeliehen werden.[^46]
+<sup>4</sup> Der Schiessverein sorgt für die Aufbewahrung von Waffen nach Artikel 5 Absatz 1 Buchstaben b und c der Schiessverordnung vom 5. Dezember 2003, die an Personen, welche das 17. Altersjahr noch nicht vollendet haben, ausgeliehen werden.[^52]
 
 ## 3. Abschnitt: Erwerb von Munition und Munitionsbestandteilen (Art. 15 und 16 WG)
 
@@ -436,9 +436,9 @@ Die übertragende Person darf davon ausgehen, dass kein Hinderungsgrund gegeben 
 - a. kein gegenteiliger Hinweis vorliegt; und
 - b. die erwerbende Person für die Waffe eine Ausnahmebewilligung oder einen Waffenerwerbsschein, die oder der ihr höchstens zwei Jahre vor dem Erwerb ausgestellt wurde, oder einen gültigen Europäischen Feuerwaffenpass vorlegt.
 
-<sup>3</sup> Muss die übertragende Person aufgrund der Umstände daran zweifeln, dass die Voraussetzungen für die Übertragung erfüllt sind, so muss sie von der erwerbenden Person einen Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Übertragung ausgestellt wurde, oder mit dem schriftlichen Einverständnis der erwerbenden Person die erforderlichen Informationen von den zuständigen Behörden oder Personen verlangen.
+<sup>3</sup> Muss die übertragende Person aufgrund der Umstände daran zweifeln, dass die Voraussetzungen für die Übertragung erfüllt sind, so muss sie von der erwerbenden Person einen Privatauszug aus dem Strafregister-Informationssystem VOSTRA, der höchstens drei Monate vor der Übertragung ausgestellt wurde, oder mit dem schriftlichen Einverständnis der erwerbenden Person die erforderlichen Informationen von den zuständigen Behörden oder Personen verlangen.
 
-## 4. Abschnitt:[^47] Erwerb von Ladevorrichtungen mit hoher Kapazität (Art. 16b WG)
+## 4. Abschnitt:[^53] Erwerb von Ladevorrichtungen mit hoher Kapazität (Art. 16b WG)
 
 ###### Art. 24a
 
@@ -446,13 +446,13 @@ Die übertragende Person darf davon ausgehen, dass kein Hinderungsgrund gegeben 
 
 <sup>2</sup> Ladevorrichtungen mit einer Kapazität von 11 bis 20 Patronen, die sowohl mit Handfeuerwaffen als auch mit Faustfeuerwaffen verwendet werden können, dürfen übertragen werden, wenn der erwerbenden Person eine Ausnahmebewilligung oder Bestätigung nach Absatz 1 oder ein Waffenerwerbsschein oder europäischer Feuerwaffenpass für eine passende Faustfeuerwaffe ausgestellt wurde.
 
-# 3. Kapitel: Typenprüfungen[^48]
+# 3. Kapitel: Typenprüfungen[^54]
 
-###### Art. 25 Typenprüfung zur Bestimmung von Seriefeuerwaffen und zu halbautomatischen Feuerwaffen umgebauten Seriefeuerwaffen (Art. 5 Abs. 1 Bst. a und b WG)[^49]
+###### Art. 25 Typenprüfung zur Bestimmung von Seriefeuerwaffen und zu halbautomatischen Feuerwaffen umgebauten Seriefeuerwaffen (Art. 5 Abs. 1 Bst. a und b WG)[^55]
 
-<sup>1</sup> Besteht Unklarheit darüber, ob es sich bei einer Waffe um eine Seriefeuerwaffe oder um eine zu einer halbautomatischen Feuerwaffe umgebaute Seriefeuerwaffe handelt, so muss bei der Zentralstelle Waffen eine Typenprüfung beantragt werden.[^50]
+<sup>1</sup> Besteht Unklarheit darüber, ob es sich bei einer Waffe um eine Seriefeuerwaffe oder um eine zu einer halbautomatischen Feuerwaffe umgebaute Seriefeuerwaffe handelt, so muss bei der Zentralstelle Waffen eine Typenprüfung beantragt werden.[^56]
 
-<sup>2</sup> Ist für einen Waffentyp eine Typenprüfung beantragt worden, so gibt die Zentralstelle Waffen dies den Vollzugsbehörden bekannt; Waffen dieses Typs dürfen erst gehandelt werden, wenn die Prüfung abgeschlossen ist.[^51]
+<sup>2</sup> Ist für einen Waffentyp eine Typenprüfung beantragt worden, so gibt die Zentralstelle Waffen dies den Vollzugsbehörden bekannt; Waffen dieses Typs dürfen erst gehandelt werden, wenn die Prüfung abgeschlossen ist.[^57]
 
 <sup>3</sup> Die Ergebnisse der Prüfung werden den antragstellenden Personen oder Amtsstellen durch Verfügung eröffnet und den interessierten Vollzugsbehörden bekannt gegeben.
 
@@ -460,7 +460,7 @@ Die übertragende Person darf davon ausgehen, dass kein Hinderungsgrund gegeben 
 
 <sup>5</sup> Die Zentralstelle Waffen kann anordnen, dass eine typengeprüfte Waffe zu Vergleichszwecken hinterlegt wird, solange mit diesem Waffentyp Handel getrieben wird.
 
-###### Art. 25a[^52] Typenprüfung zur Bestimmung von Schreckschuss- und Signalwaffen, die als Feuerwaffen gelten (Art. 4 Abs. 1 Bst. a WG)
+###### Art. 25a[^58] Typenprüfung zur Bestimmung von Schreckschuss- und Signalwaffen, die als Feuerwaffen gelten (Art. 4 Abs. 1 Bst. a WG)
 
 <sup>1</sup> Besteht Unklarheit darüber, ob eine Schreckschuss- oder Signalwaffe als Feuerwaffe gilt, so muss bei der Zentralstelle Waffen eine Typenprüfung beantragt werden.
 
@@ -472,7 +472,7 @@ Die übertragende Person darf davon ausgehen, dass kein Hinderungsgrund gegeben 
 
 <sup>5</sup> Die Zentralstelle Waffen kann anordnen, dass eine typengeprüfte Schreckschuss- oder Signalwaffe zu Vergleichszwecken hinterlegt wird, solange mit dem entsprechenden Typ Handel getrieben wird.
 
-# 3a. Kapitel: Verbotene Munition[^53]
+# 3a. Kapitel: Verbotene Munition[^59]
 
 ###### Art. 26 Verbotene Munition (Art. 6 WG)
 
@@ -485,11 +485,11 @@ Es ist verboten, folgende Munitionsarten zu erwerben, zu besitzen, herzustellen 
 - c. Munition mit einem oder mehreren Geschossen zur Freisetzung von Stoffen, welche die Gesundheit von Menschen auf Dauer schädigen, insbesondere von Reizstoffen nach Anhang 2;
 - d. Munition, Geschosse und Flugkörper für militärische Abschussgeräte mit Sprengwirkung;
 - e. Munition mit Geschossen zur Übertragung von Elektroschocks;
-- f.[^54] Munition für Faustfeuerwaffen mit Deformationswirkung oder hoher Penetrationsleistung nach Artikel 27.
+- f.[^60] Munition für Faustfeuerwaffen mit Deformationswirkung oder hoher Penetrationsleistung nach Artikel 27.
 
 <sup>2</sup> Die Zentralstelle Waffen kann insbesondere für industrielle Zwecke, für die Jagd oder für Sammlungen Ausnahmen vom Verbot bewilligen. Die Bewilligung ist zu befristen; sie kann mit Auflagen verbunden werden.
 
-###### Art. 27 Munition für Faustfeuerwaffen mit Deformationswirkung oder hoher Penetrationsleistung (Art. 6 WG)[^55]
+###### Art. 27 Munition für Faustfeuerwaffen mit Deformationswirkung oder hoher Penetrationsleistung (Art. 6 WG)[^61]
 
 <sup>1</sup>
 
@@ -499,7 +499,7 @@ Als Munition für Faustfeuerwaffen mit Deformationswirkung gilt eine Munition, b
 - b. der grösste Durchmesser nach dem Schuss grösser als der Nominaldurchmesser ist; und
 - c. die Stauchung nach dem Schuss mehr als 10 Prozent der Geschosslänge vor dem Schuss beträgt.
 
-<sup>2</sup> Als Munition für Faustfeuerwaffen mit hoher Penetrationsleistung gilt Munition, deren Geschoss eine Schutzplatte der Beschussklasse 4 bei einem senkrechten Beschuss aus einer Distanz von mindestens 5 Metern und maximal 10 Metern durchschlägt. Die Zentralstelle Waffen erlässt für die Prüfung erhöhter Penetrationsfähigkeit von Kurzwaffengeschossen eine technische Richtlinie.[^56]
+<sup>2</sup> Als Munition für Faustfeuerwaffen mit hoher Penetrationsleistung gilt Munition, deren Geschoss eine Schutzplatte der Beschussklasse 4 bei einem senkrechten Beschuss aus einer Distanz von mindestens 5 Metern und maximal 10 Metern durchschlägt. Die Zentralstelle Waffen erlässt für die Prüfung erhöhter Penetrationsfähigkeit von Kurzwaffengeschossen eine technische Richtlinie.[^62]
 
 # 4. Kapitel: Waffenhandel und Waffenherstellung
 
@@ -509,7 +509,7 @@ Als Munition für Faustfeuerwaffen mit Deformationswirkung gilt eine Munition, b
 
 Wer um eine Waffenhandelsbewilligung ersucht, muss das dafür vorgesehene Formular ausfüllen und mit den folgenden Beilagen der zuständigen kantonalen Behörde einreichen:
 
-- a. Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- a.[^63] …
 - b. Kopie eines gültigen Passes oder einer gültigen Identitätskarte;
 - c. Auszug aus dem Handelsregister;
 - d. Nachweis der bestandenen Prüfung für die Waffenhandelsbewilligung;
@@ -526,7 +526,7 @@ Die praktische Teilprüfung ist nicht erforderlich für Personen, die:
 
 <sup>4</sup> Personen, die an öffentlichen Waffenbörsen in der Schweiz teilnehmen wollen, benötigen für die Dauer der entsprechenden Veranstaltung keine schweizerische Waffenhandelsbewilligung, wenn sie bei der zuständigen kantonalen Behörde eine amtlich beglaubigte Kopie der gültigen ausländischen Waffenhandelsbewilligung einreichen.
 
-###### Art. 28a[^57] Antrag auf Zuweisung einer Markierungsnummer
+###### Art. 28a[^64] Antrag auf Zuweisung einer Markierungsnummer
 
 Inhaber und Inhaberinnen von Waffenhandelsbewilligungen, die Feuerwaffen, wesentliche Bestandteile von Feuerwaffen oder Feuerwaffenzubehör in das schweizerische Staatsgebiet verbringen, müssen in Besitz einer individuellen vierstelligen Markierungsnummer sein. Die Zentralstelle Waffen weist die Nummer auf Antrag hin zu.
 
@@ -536,7 +536,7 @@ Inhaber und Inhaberinnen von Waffenhandelsbewilligungen, die Feuerwaffen, wesent
 
 <sup>2</sup> Das verantwortliche Mitglied der Geschäftsleitung muss sicherstellen, dass die gesetzlichen Vorschriften jederzeit eingehalten werden.
 
-###### Art. 30[^58] Buchführung und Meldung an die Zentralstelle Waffen (Art. 21 und 24 Abs. 4 WG)[^59]
+###### Art. 30[^65] Buchführung und Meldung an die Zentralstelle Waffen (Art. 21 und 24 Abs. 4 WG)[^66]
 
 <sup>1</sup> Die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen müssen die Unterlagen nach Artikel 21 Absatz 2 WG geordnet aufbewahren.
 
@@ -544,20 +544,20 @@ Inhaber und Inhaberinnen von Waffenhandelsbewilligungen, die Feuerwaffen, wesent
 
 Sie müssen die Bücher nach Artikel 21 Absatz 1 WG als fortlaufendes Verzeichnis führen und darin festhalten:
 
-- a.[^60] Anzahl, Art, Bezeichnung, Hersteller oder Herstellerin, Herstellungsland oder Herstellungsort, Ausfuhrstaat, Kaliber, Nummer und Markierungen von Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und Feuerwaffenzubehör sowie Datum der Herstellung, der Beschaffung, der Übertragung, der Reparatur, der Markierung, des Verbringens in das schweizerische Staatsgebiet und der Ausfuhr;
+- a.[^67] Anzahl, Art, Bezeichnung, Hersteller oder Herstellerin, Herstellungsland oder Herstellungsort, Ausfuhrstaat, Kaliber, Nummer und Markierungen von Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und Feuerwaffenzubehör sowie Datum der Herstellung, der Beschaffung, der Übertragung, der Reparatur, der Markierung, des Verbringens in das schweizerische Staatsgebiet und der Ausfuhr;
 - b. Anzahl, Art und Bezeichnung der hergestellten, beschafften oder übertragenen Munition und des Schiesspulvers sowie Datum der Herstellung, Beschaffung oder Übertragung;
 - c. Personalien der liefernden oder erwerbenden Person;
 - d. Lagerbestand.
 
 <sup>3</sup> Sie müssen den zuständigen Behörden jederzeit Einsicht in die Unterlagen gewähren. Dritten ist die Einsicht zu verweigern.
 
-<sup>4</sup> Die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen müssen der Zentralstelle Waffen jeweils bis Ende Januar die Waffen, wesentlichen Waffenbestandteile und Munition melden, die sie im letzten Kalenderjahr gewerbsmässig ins schweizerische Staatsgebiet verbracht haben.[^61]
+<sup>4</sup> Die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen müssen der Zentralstelle Waffen jeweils bis Ende Januar die Waffen, wesentlichen Waffenbestandteile und Munition melden, die sie im letzten Kalenderjahr gewerbsmässig ins schweizerische Staatsgebiet verbracht haben.[^68]
 
-<sup>5</sup> Die Meldung muss folgende Angaben enthalten: Anzahl, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer und Herkunftsland der jeweiligen Lieferung.[^62]
+<sup>5</sup> Die Meldung muss folgende Angaben enthalten: Anzahl, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer und Herkunftsland der jeweiligen Lieferung.[^69]
 
-<sup>6</sup> Die Zentralstelle Waffen erstellt ein elektronisches Formular für die Meldung.[^63]
+<sup>6</sup> Die Zentralstelle Waffen erstellt ein elektronisches Formular für die Meldung.[^70]
 
-###### Art. 30a[^64] Elektronische Meldungen an die kantonale Behörde (Art. 21 Abs. 1<sup>bis</sup> WG)
+###### Art. 30a[^71] Elektronische Meldungen an die kantonale Behörde (Art. 21 Abs. 1<sup>bis</sup> WG)
 
 <sup>1</sup>
 
@@ -579,7 +579,7 @@ Die elektronische Meldung muss folgende Angaben enthalten:
 
 <sup>4</sup> Die Kantone legen die Art und Weise der elektronischen Meldung fest. Sie informieren die Zentralstelle Waffen auf Anfrage über die Meldungen und die registrierten Waffen.
 
-###### Art. 31[^65] Markierung von Feuerwaffen: bei der Herstellung (Art. 18a WG)
+###### Art. 31[^72] Markierung von Feuerwaffen: bei der Herstellung (Art. 18a WG)
 
 <sup>1</sup>
 
@@ -594,7 +594,7 @@ Auf Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und Feuerwaffenzubeh
 
 <sup>3</sup> Ist ein wesentlicher Bestandteil zu klein, um mit allen Angaben nach Absatz 1 markiert zu werden, so ist zumindest die individuelle numerische oder alphabetische Markierung anzubringen. Mindestens ein wesentlicher Bestandteil muss bei jedem Feuerwaffen-Modell mit allen Angaben nach Absatz 1 markiert werden.
 
-###### Art. 31a[^66] Markierung von Feuerwaffen: beim Verbringen aus einem Schengen-Staat (Art. 18a WG)
+###### Art. 31a[^73] Markierung von Feuerwaffen: beim Verbringen aus einem Schengen-Staat (Art. 18a WG)
 
 <sup>1</sup> Auf Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und Feuerwaffenzubehör, die aus einem Schengen-Staat in das schweizerische Staatsgebiet verbracht werden, ist von einem Inhaber oder einer Inhaberin einer Waffenhandelsbewilligung unverzüglich und deutlich sichtbar eine Importmarkierung anzubringen.
 
@@ -608,7 +608,7 @@ Die Importmarkierung umfasst in nachfolgend aufgeführter Reihenfolge:
 
 <sup>3</sup> Die Importmarkierung muss bei zusammengebauten Feuerwaffen nur auf einem wesentlichen Bestandteil angebracht werden.
 
-###### Art. 31b[^67] Markierung von Feuerwaffen: beim Verbringen aus einem Nicht-Schengen-Staat (Art. 18a WG)
+###### Art. 31b[^74] Markierung von Feuerwaffen: beim Verbringen aus einem Nicht-Schengen-Staat (Art. 18a WG)
 
 <sup>1</sup>
 
@@ -619,11 +619,11 @@ Auf Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und Feuerwaffenzubeh
 
 <sup>2</sup> Die Markierung nach Absatz 1 Buchstabe b ist bei zusammengebauten Feuerwaffen auf jedem wesentlichen Bestandteil anzubringen, der nicht wie ein Gegenstand nach Artikel 31 markiert ist.
 
-###### Art. 31c[^68] Markierung von Feuerwaffen: beim Übergang aus staatlichen Beständen in Privateigentum (Art. 18a WG)
+###### Art. 31c[^75] Markierung von Feuerwaffen: beim Übergang aus staatlichen Beständen in Privateigentum (Art. 18a WG)
 
 Gehen Feuerwaffen aus staatlichen Beständen in Privateigentum über, so sind sie mit einer Markierung zu versehen, welche die Ermittlung der übertragenden Stelle ermöglicht.
 
-###### Art. 31d[^69] Markierung von Feuerwaffen: Ausnahmen (Art. 18a WG)
+###### Art. 31d[^76] Markierung von Feuerwaffen: Ausnahmen (Art. 18a WG)
 
 <sup>1</sup> Die zuständigen kantonalen Behörden können ein Abweichen von den Vorgaben von Artikel 31 bewilligen, falls die Feuerwaffen, die wesentlichen Bestandteile von Feuerwaffen oder das Feuerwaffenzubehör zur Lieferung an Streitkräfte, ein Polizeikorps oder eine Behörde oder zum Verbringen in einen Staat, der kein Schengen-Staat ist, bestimmt sind.
 
@@ -638,7 +638,7 @@ Feuerwaffen, wesentliche Bestandteile von Feuerwaffen und Feuerwaffenzubehör, d
 
 <sup>3</sup> Die Zentralstelle Waffen kann das Verbringen solcher Gegenstände für weitere Zwecke bewilligen. Bewilligt sie das Verbringen von unmarkierten Feuerwaffen oder unmarkierten wesentlichen Bestandteilen von Feuerwaffen, so ist die Bewilligung auf längstens ein Jahr zu befristen.
 
-###### Art. 31e[^70] Markierung von Feuerwaffen: technische Anforderungen (Art. 18a WG)
+###### Art. 31e[^77] Markierung von Feuerwaffen: technische Anforderungen (Art. 18a WG)
 
 <sup>1</sup> Die Markierungen von Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und von Feuerwaffenzubehör müssen lesbar und dauerhaft sein und so angebracht werden, dass sie nicht ohne das Hinterlassen von deutlichen Spuren entfernt werden können.
 
@@ -653,7 +653,7 @@ Besteht ein Griffstück, ein Rahmen, ein Verschlussgehäuse oder ein Gehäuseobe
 
 <sup>4</sup> Die Schriftgrösse muss mindestens 1,6 mm betragen. Die zuständige Behörde kann Ausnahmen bewilligen.
 
-###### Art. 31f[^71] Markierung von Munition (Art. 18b WG)
+###### Art. 31f[^78] Markierung von Munition (Art. 18b WG)
 
 Auf den kleinsten Verpackungseinheiten von Munition, die in der Schweiz hergestellt oder in das schweizerische Staatsgebiet verbracht wird, sind unverzüglich einzeln und deutlich sichtbar anzubringen:
 
@@ -662,15 +662,15 @@ Auf den kleinsten Verpackungseinheiten von Munition, die in der Schweiz hergeste
 - c. Kaliber;
 - d. Munitionstyp.
 
-###### Art. 32 Ausnahmebewilligung für nichtgewerbsmässige Herstellung und nichtgewerbsmässigen Umbau (Art. 19 Abs. 3 WG)[^72]
+###### Art. 32 Ausnahmebewilligung für nichtgewerbsmässige Herstellung und nichtgewerbsmässigen Umbau (Art. 19 Abs. 3 WG)[^79]
 
 <sup>1</sup> Ausnahmebewilligungen für die nichtgewerbsmässige Herstellung von wesentlichen oder besonders konstruierten Waffenbestandteilen dürfen erteilt werden, wenn diese Bestandteile für die Reparatur bestehender Waffen benötigt werden.
 
-<sup>2</sup> Ausnahmebewilligungen für den nichtgewerbsmässigen Umbau von Waffen zu solchen nach Artikel 5 Absatz 1 oder 2 WG dürfen ausschliesslich für berufliche oder sportliche Zwecke erteilt werden.[^73]
+<sup>2</sup> Ausnahmebewilligungen für den nichtgewerbsmässigen Umbau von Waffen zu solchen nach Artikel 5 Absatz 1 oder 2 WG dürfen ausschliesslich für berufliche oder sportliche Zwecke erteilt werden.[^80]
 
-<sup>3</sup> Für die nichtgewerbsmässige Herstellung von Waffen nach Artikel 5 Absatz 1 oder 2 WG und von verbotener Munition nach Artikel 6 WG sowie für den nichtgewerbsmässigen Umbau von Feuerwaffen zu Seriefeuerwaffen dürfen keine Ausnahmebewilligungen erteilt werden.[^74]
+<sup>3</sup> Für die nichtgewerbsmässige Herstellung von Waffen nach Artikel 5 Absatz 1 oder 2 WG und von verbotener Munition nach Artikel 6 WG sowie für den nichtgewerbsmässigen Umbau von Feuerwaffen zu Seriefeuerwaffen dürfen keine Ausnahmebewilligungen erteilt werden.[^81]
 
-###### Art. 32a[^75] Bewilligung für nichtgewerbsmässigen Umbau und Meldung des Umbaus bei Ausnahmen von der Bewilligungspflicht (Art. 19 Abs. 2 WG)
+###### Art. 32a[^82] Bewilligung für nichtgewerbsmässigen Umbau und Meldung des Umbaus bei Ausnahmen von der Bewilligungspflicht (Art. 19 Abs. 2 WG)
 
 <sup>1</sup> Für die Bewilligung für den nichtgewerbsmässigen Umbau von Waffen zu anderen als in Artikel 5 Absatz 1 WG erfassten Feuerwaffen und für die Ausnahmen von der Bewilligungspflicht gelten die Artikel 15, 19 und 21 Absatz 1 sinngemäss.
 
@@ -695,7 +695,7 @@ Ausnahmebewilligungen für das Abändern oder Entfernen von Waffennummern dürfe
 
 <sup>3</sup> Das Verkürzen von Handfeuerwaffen zu Faustfeuerwaffen ist verboten.
 
-###### Art. 33a[^76] Gültigkeit von Ausnahmebewilligungen
+###### Art. 33a[^83] Gültigkeit von Ausnahmebewilligungen
 
 Ausnahmebewilligungen nach den Artikeln 32 und 33 können nur in schriftlich begründeten Einzelfällen, für eine bestimmte Person und grundsätzlich nur für eine einzige Waffe erteilt werden. Sie sind zu befristen und können mit Auflagen verbunden werden.
 
@@ -707,15 +707,15 @@ Ausnahmebewilligungen nach den Artikeln 32 und 33 können nur in schriftlich beg
 
 <sup>1</sup>
 
-Das Gesuch um eine Ausnahmebewilligung für das gewerbsmässige Verbringen von Waffen, Waffenzubehör, wesentlichen Waffenbestandteilen oder besonders konstruierten Waffenbestandteilen nach Artikel 5 Absätze 1 und 2 WG in das schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:[^77]
+Das Gesuch um eine Ausnahmebewilligung für das gewerbsmässige Verbringen von Waffen, Waffenzubehör, wesentlichen Waffenbestandteilen oder besonders konstruierten Waffenbestandteilen nach Artikel 5 Absätze 1 und 2 WG in das schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:[^84]
 
 - a. Kopie der Waffenhandelsbewilligung;
-- b.[^78] kantonale Ausnahmebewilligung nach Artikel 5 Absatz 6 WG;
-- c.[^79] …
+- b.[^85] kantonale Ausnahmebewilligung nach Artikel 5 Absatz 6 WG;
+- c.[^86] …
 
-<sup>1bis</sup> Bezieht sich das Gesuch auf das gewerbsmässige Verbringen von Waffen nach Artikel 5 Absatz 1 Buchstabe a, e oder f WG oder ihren besonders konstruierten Bestandteilen, so verlangt die Zentralstelle Waffen den Nachweis, dass die ausnahmebewilligungspflichtigen Gegenstände für die Sicherstellung der Bedürfnisse von Behörden im Sinne von Artikel 2 Absatz 1 WG oder von anderen Bestellern notwendig sind. Sie beschränkt die Ausnahmebewilligung entsprechend.[^80]
+<sup>1bis</sup> Bezieht sich das Gesuch auf das gewerbsmässige Verbringen von Waffen nach Artikel 5 Absatz 1 Buchstabe a, e oder f WG oder ihren besonders konstruierten Bestandteilen, so verlangt die Zentralstelle Waffen den Nachweis, dass die ausnahmebewilligungspflichtigen Gegenstände für die Sicherstellung der Bedürfnisse von Behörden im Sinne von Artikel 2 Absatz 1 WG oder von anderen Bestellern notwendig sind. Sie beschränkt die Ausnahmebewilligung entsprechend.[^87]
 
-<sup>1ter</sup> In den übrigen Fällen kann die Zentralstelle Waffen die Ausnahmebewilligung für eine unbeschränkte Anzahl Waffen, wesentliche Waffenbestandteile und Waffenzubehöre erteilen.[^81]
+<sup>1ter</sup> In den übrigen Fällen kann die Zentralstelle Waffen die Ausnahmebewilligung für eine unbeschränkte Anzahl Waffen, wesentliche Waffenbestandteile und Waffenzubehöre erteilen.[^88]
 
 <sup>2</sup>
 
@@ -728,18 +728,18 @@ Das Gesuch um eine Ausnahmebewilligung für das gewerbsmässige Verbringen von v
 
 <sup>1</sup>
 
-Das Gesuch um eine Ausnahmebewilligung für nichtgewerbsmässiges Verbringen von Waffen, Waffenzubehör, wesentlichen Waffenbestandteilen oder besonders konstruierten Waffenbestandteilen nach Artikel 5 Absätze 1 und 2 WG in das schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:[^82]
+Das Gesuch um eine Ausnahmebewilligung für nichtgewerbsmässiges Verbringen von Waffen, Waffenzubehör, wesentlichen Waffenbestandteilen oder besonders konstruierten Waffenbestandteilen nach Artikel 5 Absätze 1 und 2 WG in das schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:[^89]
 
-- a.[^83] kantonale Ausnahmebewilligung nach Artikel 5 Absatz 6 WG;
+- a.[^90] kantonale Ausnahmebewilligung nach Artikel 5 Absatz 6 WG;
 - b. Kopie des gültigen Passes oder der gültigen Identitätskarte.
 
-<sup>1bis</sup> Die Artikel 40–43 sind sinngemäss anwendbar.[^84]
+<sup>1bis</sup> Die Artikel 40–43 sind sinngemäss anwendbar.[^91]
 
 <sup>2</sup>
 
 Das Gesuch um eine Ausnahmebewilligung für nichtgewerbsmässiges Verbringen von verbotener Munition nach Artikel 26 in das schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:
 
-- a. Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- a.[^92] …
 - b. Kopie des gültigen Passes oder der gültigen Identitätskarte;
 - c. Angabe des Grundes für das Verbringen in das schweizerische Staatsgebiet (Art. 26 Abs. 2).
 
@@ -771,14 +771,14 @@ Das Gesuch um eine Ausnahmebewilligung für nichtgewerbsmässiges Verbringen von
 
 ## 3. Abschnitt: Nichtgewerbsmässiges Verbringen in das schweizerische Staatsgebiet
 
-###### Art. 39 Bewilligung für nichtgewerbsmässiges Verbringen in das schweizerische Staatsgebiet (Art. 25 Abs. 1 und 2<sup>bis</sup> WG)[^85]
+###### Art. 39 Bewilligung für nichtgewerbsmässiges Verbringen in das schweizerische Staatsgebiet (Art. 25 Abs. 1 und 2<sup>bis</sup> WG)[^93]
 
 <sup>1</sup>
 
 Das Gesuch um die Bewilligung für das nichtgewerbsmässige Verbringen von Waffen, wesentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen in das schweizerische Staatsgebiet ist auf dem dafür vorgesehenen Formular und mit den folgenden Beilagen bei der Zentralstelle Waffen einzureichen:
 
-- a.[^86] Original des von der zuständigen kantonalen Behörde ausgestellten Waffenerwerbsscheins, wenn der zu verbringende Gegenstand waffenerwerbsscheinpflichtig ist;
-- b.[^87] Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde, wenn es sich um Waffen oder wesentliche Bestandteile nach Artikel 10 Absatz 1 WG oder um Munition oder Munitionsbestandteile handelt;
+- a.[^94] Original des von der zuständigen kantonalen Behörde ausgestellten Waffenerwerbsscheins, wenn der zu verbringende Gegenstand waffenerwerbsscheinpflichtig ist;
+- b.[^95] …
 - c. Kopie des gültigen Passes oder der gültigen Identitätskarte;
 - d. amtliche Bestätigung nach Artikel 9*a* WG.
 
@@ -792,9 +792,9 @@ Das Gesuch um die Bewilligung für das nichtgewerbsmässige Verbringen von Waffe
 
 <sup>3</sup> Jäger und Schützen benötigen keine Bewilligung, wenn sie den Grund für die Reise, namentlich anhand einer Einladung zu einer Jagd- oder Sportveranstaltung, glaubhaft machen können und die mitgeführten Feuerwaffen im Europäischen Feuerwaffenpass eingetragen sind.
 
-<sup>4</sup> …[^88]
+<sup>4</sup> …[^96]
 
-###### Art. 40a[^89] Bewilligung für das vorübergehende Verbringen von Jagd- und Sportwaffen im Reiseverkehr in das schweizerische Staatsgebiet zur Teilnahme an Schiesssportveranstaltungen (Art. 25 Abs. 2<sup>bis</sup> WG)
+###### Art. 40a[^97] Bewilligung für das vorübergehende Verbringen von Jagd- und Sportwaffen im Reiseverkehr in das schweizerische Staatsgebiet zur Teilnahme an Schiesssportveranstaltungen (Art. 25 Abs. 2<sup>bis</sup> WG)
 
 <sup>1</sup> Sportschützen und -schützinnen, die von einem nationalen oder internationalen Verband anerkannt sind und gemeinsam an einer nationalen oder internationalen Schiesssportveranstaltung teilnehmen, kann die Zentralstelle Waffen auf Gesuch hin eine gemeinsame Bewilligung für das vorübergehende Verbringen von Jagd- und Sportwaffen sowie der dazugehörigen Munition im Reiseverkehr erteilen, ohne die Beilagen nach Artikel 39 Absatz 1 Buchstaben a, b und d einzuverlangen, wenn kein Grund zur Annahme besteht, dass sie die innere oder die öffentliche Sicherheit der Schweiz gefährden könnten.
 
@@ -826,23 +826,23 @@ Personen folgender Kategorien benötigen für das vorübergehende Verbringen von
 - a. in der Schweiz akkreditierte ausländische Mitglieder des Personals der diplomatischen Missionen, der ständigen Missionen bei den internationalen Organisationen, der konsularischen Posten und der Sondermissionen;
 - b. ausländische Streitkräfte im Rahmen des Militärprotokolls;
 - c. staatlich beauftragte Sicherheitsbegleiter im Rahmen angemeldeter offizieller Besuche;
-- d. [^90] Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die zusammen mit Mitarbeitern und Mitarbeiterinnen schweizerischer Grenzschutzbehörden bei operativen Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken;
-- e.[^91] Mitglieder ausländischer Polizeibehörden im Rahmen internationaler Einsätze oder Ausbildungen.
+- d. [^98] Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die zusammen mit Mitarbeitern und Mitarbeiterinnen schweizerischer Grenzschutzbehörden bei operativen Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken;
+- e.[^99] Mitglieder ausländischer Polizeibehörden im Rahmen internationaler Einsätze oder Ausbildungen.
 
 ###### Art. 43 Ausnahmen von der Zuführungs- und Anmeldepflicht beim <br>Verbringen in das schweizerische Zollgebiet (Art. 23 WG)
 
-Von der Zuführungs- und der Anmeldepflicht nach den Artikeln 21 und 25 des Zollgesetzes vom 18. März 2005[^92] sind befreit:
+Von der Zuführungs- und der Anmeldepflicht nach den Artikeln 21 und 25 des Zollgesetzes vom 18. März 2005[^100] sind befreit:
 
-- a. ausländische Mitglieder des Personals der diplomatischen Missionen, der ständigen Missionen bei den internationalen Organisationen, der konsularischen Posten und der Sondermissionen, wenn die Waffen, wesentlichen Waffenbestandteile, Munition und Munitionsbestandteile als persönliche Gebrauchsgegenstände im Sinne des Übereinkommens vom 26. Juni 1990[^93] über die vorübergehende Verwendung gelten;
+- a. ausländische Mitglieder des Personals der diplomatischen Missionen, der ständigen Missionen bei den internationalen Organisationen, der konsularischen Posten und der Sondermissionen, wenn die Waffen, wesentlichen Waffenbestandteile, Munition und Munitionsbestandteile als persönliche Gebrauchsgegenstände im Sinne des Übereinkommens vom 26. Juni 1990[^101] über die vorübergehende Verwendung gelten;
 - b. von ausländischen Staaten beauftragte Sicherheitsbegleiter bei angemeldeten offiziellen Besuchen, wenn sie ihre Waffen und die dazugehörige Munition in das schweizerische Zollgebiet verbringen;
 - c. von der Schweiz beauftragte Sicherheitsbegleiter bei angemeldeten offiziellen Besuchen im Ausland, wenn sie ihre Waffen und die dazugehörige Munition wieder in das schweizerische Zollgebiet verbringen;
-- c<sup>bis</sup>.[^94] Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die zusammen mit Mitarbeitern und Mitarbeiterinnen schweizerischer Grenzschutzbehörden bei operativen Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken;
+- c<sup>bis</sup>.[^102] Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die zusammen mit Mitarbeitern und Mitarbeiterinnen schweizerischer Grenzschutzbehörden bei operativen Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken;
 - d. Personen, die glaubhaft machen, dass sie ihre Waffen und die dazugehörige Munition für die Jagd oder den Schiess- oder Kampfsport im Ausland benötigt haben und dass es sich um dieselben Waffen handelt, die sie zu diesem Zweck ausgeführt haben;
 - e. Personen, die glaubhaft machen, dass sie ihre Waffen und die dazugehörige Munition für die Jagd oder den Schiess- oder Kampfsport in der Schweiz benötigen und dass sie die Waffen wieder ausführen werden.
 
 ## 4. Abschnitt: Ausfuhr
 
-###### Art. 44[^95] Meldepflicht und Begleitschein (Art. 22b WG)
+###### Art. 44[^103] Meldepflicht und Begleitschein (Art. 22b WG)
 
 <sup>1</sup> Wer Feuerwaffen, deren wesentliche Bestandteile oder die dazugehörige Munition in einen Schengen-Staat ausführen will, muss dies der Zentralstelle Waffen auf dem dafür vorgesehenen Formular melden.
 
@@ -862,13 +862,13 @@ Die Zentralstelle Waffen stellt den Begleitschein aus, wenn:
 
 - a. der sichere Transport gewährleistet ist;
 - b. der Gesuchsteller oder die Gesuchstellerin eine amtliche Bestätigung des Bestimmungsstaates vorlegt, wonach der Endempfänger oder die Endempfängerin zum Besitz der betreffenden Gegenstände berechtigt ist; und
-- c. der Endempfänger oder die Endempfängerin bei einem auszuführenden Gegenstand, der waffenerwerbsscheinpflichtig ist, die Kopie des von der zuständigen kantonalen Behörde ausgestellten Waffenerwerbsscheins oder bei Waffen oder wesentlichen Waffenbestandteilen nach Artikel 10 WG die Kopie des Vertrages nach Artikel 11 WG beilegt.[^96]
+- c. der Endempfänger oder die Endempfängerin bei einem auszuführenden Gegenstand, der waffenerwerbsscheinpflichtig ist, die Kopie des von der zuständigen kantonalen Behörde ausgestellten Waffenerwerbsscheins oder bei Waffen oder wesentlichen Waffenbestandteilen nach Artikel 10 WG die Kopie des Vertrages nach Artikel 11 WG beilegt.[^104]
 
-<sup>4</sup> Werden die Gegenstände von einem Inhaber oder einer Inhaberin einer Waffenhandelsbewilligung an eine am Bestimmungsort zum Waffenhandel berechtigte Person ausgeführt, so sind die Angaben nach Absatz 2 Buchstaben d und e und die Beilagen nach Absatz 3 Buchstabe c nicht erforderlich.[^97]
+<sup>4</sup> Werden die Gegenstände von einem Inhaber oder einer Inhaberin einer Waffenhandelsbewilligung an eine am Bestimmungsort zum Waffenhandel berechtigte Person ausgeführt, so sind die Angaben nach Absatz 2 Buchstaben d und e und die Beilagen nach Absatz 3 Buchstabe c nicht erforderlich.[^105]
 
 <sup>5</sup> Kann die Bestätigung nach Absatz 4 Buchstabe b nicht beigebracht werden, so kann die Zentralstelle Waffen eine Bestätigung ausstellen.
 
-###### Art. 45[^98]
+###### Art. 45[^106]
 
 ###### Art. 46 Europäischer Feuerwaffenpass (Art. 25b WG)
 
@@ -880,7 +880,7 @@ Die Zentralstelle Waffen stellt den Begleitschein aus, wenn:
 
 Dem Gesuch sind beizulegen:
 
-- a. ein Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- a.[^107] …
 - b. eine Kopie des gültigen Passes oder der gültigen Identitätskarte;
 - c. zwei aktuelle Passfotos.
 
@@ -906,7 +906,7 @@ Dem Gesuch sind beizulegen:
 
 Wer eine Waffentragbewilligung erhalten will, muss das dafür vorgesehene Formular ausfüllen und mit den folgenden Beilagen bei der zuständigen kantonalen Behörde einreichen:
 
-- a. Auszug aus dem schweizerischen Strafregister, der höchstens drei Monate vor der Einreichung des Gesuchs ausgestellt wurde;
+- a.[^108] …
 - b. Kopie eines gültigen Passes oder einer gültigen Identitätskarte;
 - c. zwei aktuelle Passfotos.
 
@@ -916,7 +916,7 @@ Wer eine Waffentragbewilligung erhalten will, muss das dafür vorgesehene Formul
 
 <sup>4</sup> Für das erneute Ausstellen der Waffentragbewilligung ist die praktische Prüfung nur abzulegen, wenn diese länger als drei Jahre zurückliegt. Auf die theoretische Prüfung kann unter der gleichen Voraussetzung verzichtet werden, wenn die gesetzlichen Vorschriften nicht massgeblich geändert haben und keine Zweifel an der ausreichenden Kenntnis der rechtlichen Voraussetzungen des Waffengebrauchs bestehen.
 
-###### Art. 49[^99] Waffentragbewilligungen für Diplomaten und staatlich beauftragte Sicherheitsbegleiter und Sicherheitsbegleiterinnen (Art. 27 Abs. 5 WG)
+###### Art. 49[^109] Waffentragbewilligungen für Diplomaten und staatlich beauftragte Sicherheitsbegleiter und Sicherheitsbegleiterinnen (Art. 27 Abs. 5 WG)
 
 <sup>1</sup> Ausländischen Mitgliedern des Personals der diplomatischen Missionen, der ständigen Missionen bei den internationalen Organisationen, der konsularischen Posten und der Sondermissionen wird die Waffentragbewilligung durch das Bundesamt für Polizei (fedpol) erteilt. Dieses nimmt vor dem Erteilen der Bewilligung Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten.
 
@@ -959,7 +959,7 @@ Die Bewilligungen nach dem Waffengesetz werden erteilt, wenn die gesuchstellende
 - d. guter Leumund;
 - e. Nachweis der vom Waffengesetz verlangten besonderen Fähigkeiten.
 
-<sup>2</sup> Das EJPD erstellt die Formulare für Gesuche, Bewilligungen und Verzeichnisse sowie einen Mustervertrag für die Übertragung einer Waffe oder eines wesentlichen Waffenbestandteils ohne Waffenerwerbsschein (Art. 11 Abs. 1 WG). Die Formulare und der Mustervertrag können bei der zuständigen kantonalen Behörde bezogen werden.[^100]
+<sup>2</sup> Das EJPD erstellt die Formulare für Gesuche, Bewilligungen und Verzeichnisse sowie einen Mustervertrag für die Übertragung einer Waffe oder eines wesentlichen Waffenbestandteils ohne Waffenerwerbsschein (Art. 11 Abs. 1 WG). Die Formulare und der Mustervertrag können bei der zuständigen kantonalen Behörde bezogen werden.[^110]
 
 <sup>3</sup> Formulare, die bei den zuständigen Behörden eingereicht oder an diese zurückgesandt wurden, sind nach 15 Jahren zu vernichten.
 
@@ -971,31 +971,31 @@ Die Bewilligungen nach dem Waffengesetz werden erteilt, wenn die gesuchstellende
 
 <sup>3</sup> Die Zentralstelle Waffen übt im Rahmen ihrer Zuständigkeiten die Kontrolle aus über das Verbringen von Waffen, wesentlichen Waffenbestandteilen, besonders konstruierten Waffenbestandteilen, Munition und Munitionsbestandteilen in das schweizerische Staatsgebiet und über die Ausfuhr solcher Gegenstände.
 
-###### Art. 54 Verfahren nach einer Beschlagnahme ohne Rückgabemöglichkeit (Art. 31 Abs. 5 WG)[^101]
+###### Art. 54 Verfahren nach einer Beschlagnahme ohne Rückgabemöglichkeit (Art. 31 Abs. 5 WG)[^111]
 
-<sup>1</sup> Ist der nach Artikel 31 WG beschlagnahmte Gegenstand verwertbar, so kann die zuständige Behörde frei darüber verfügen.[^102]
+<sup>1</sup> Ist der nach Artikel 31 WG beschlagnahmte Gegenstand verwertbar, so kann die zuständige Behörde frei darüber verfügen.[^112]
 
-<sup>2</sup> Ist der Gegenstand nicht verwertbar, so kann ihn die zuständige Behörde aufbewahren, zerstören oder an einen wissenschaftlichen Dienst der Kriminalpolizei oder ein Museum einer öffentlich-rechtlichen Körperschaft übertragen.[^103]
+<sup>2</sup> Ist der Gegenstand nicht verwertbar, so kann ihn die zuständige Behörde aufbewahren, zerstören oder an einen wissenschaftlichen Dienst der Kriminalpolizei oder ein Museum einer öffentlich-rechtlichen Körperschaft übertragen.[^113]
 
-<sup>3</sup> Die eigentumsberechtigte Person ist zu entschädigen, wenn ihr der Gegenstand nicht zurückgegeben werden kann.[^104]
+<sup>3</sup> Die eigentumsberechtigte Person ist zu entschädigen, wenn ihr der Gegenstand nicht zurückgegeben werden kann.[^114]
 
 <sup>4</sup> Wird der Gegenstand veräussert, so entspricht die Entschädigung dem erzielten Erlös. In den übrigen Fällen entspricht sie dem effektiven Wert des Gegenstandes. Die Kosten der Aufbewahrung und der Veräusserung werden von der Entschädigung abgezogen.
 
 <sup>5</sup> Kann kein Entschädigungsverfahren durchgeführt werden, insbesondere weil die eigentumsberechtigte Person unbekannt oder nicht auffindbar ist, so verfällt der erzielte Erlös dem Staat.
 
-###### Art. 54a[^105] Definitive Einziehung bei fehlender Markierung (Art. 31 WG)
+###### Art. 54a[^115] Definitive Einziehung bei fehlender Markierung (Art. 31 WG)
 
 Feuerwaffen, wesentliche Bestandteile von Feuerwaffen und Feuerwaffenzubehör, die unzulässigerweise ohne Markierung nach Artikel 31 Absatz 2 in das schweizerische Staatsgebiet verbracht worden sind, sind von der zuständigen Behörde definitiv einzuziehen.
 
 # 8. Kapitel: Gebühren
 
-###### Art. 55[^106] Gebührenansätze (Art. 32 WG)
+###### Art. 55[^116] Gebührenansätze (Art. 32 WG)
 
 Für die Bearbeitung von Bewilligungen, Prüfungen und Bestätigungen, für die Aufbewahrung beschlagnahmter Waffen und missbräuchlich getragener gefährlicher Gegenstände sowie für Vorkehrungen im Zusammenhang mit der Beschlagnahme, der definitiven Einziehung und der Verwertung von Gegenständen nach Artikel 4 WG gelten die Gebühren nach Anhang 1.
 
 ###### Art. 56 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^107].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^117].
 
 ###### Art. 57 Inkasso (Art. 32 WG)
 
@@ -1003,7 +1003,7 @@ Gebühren bis zu 1000 Franken können zum Voraus oder per Nachnahme erhoben werd
 
 # 9. Kapitel: Zentralstelle Waffen
 
-###### Art. 58[^108] Aufgaben (Art. 31c WG)
+###### Art. 58[^118] Aufgaben (Art. 31c WG)
 
 Die Zentralstelle Waffen nimmt insbesondere die folgenden Aufgaben wahr:
 
@@ -1021,11 +1021,11 @@ Die Zentralstelle Waffen nimmt insbesondere die folgenden Aufgaben wahr:
 - i. Sie weist Inhabern und Inhaberinnen von Waffenhandelsbewilligungen die Markierungsnummer zu (Art. 28*a*).
 - j. Sie koordiniert die Tätigkeiten der kantonalen Vollzugsbehörden und nimmt insbesondere Informationen der kantonalen Behörden über ihre Bewilligungspraxis entgegen.
 - k. Sie erlässt Richtlinien und erarbeitet Unterlagen für die Prüfung der Waffenhandelsbewilligung und der Waffentragbewilligung.
-- l.[^109] Sie stellt gesetzlich vorgesehene Formulare in elektronischer Form zuhanden der zuständigen kantonalen Behörden bereit.
+- l.[^119] Sie stellt gesetzlich vorgesehene Formulare in elektronischer Form zuhanden der zuständigen kantonalen Behörden bereit.
 
 # 10. Kapitel: Datenbearbeitung und Datenschutz
 
-###### Art. 59[^110] Inhalt der DARUE
+###### Art. 59[^120] Inhalt der DARUE
 
 <sup>1</sup>
 
@@ -1038,7 +1038,7 @@ Die DARUE enthält folgende Daten der Inhaber und Inhaberinnen von Waffenhandels
 
 <sup>2</sup> Inhaber und Inhaberinnen von Waffenhandelsbewilligungen, die mit Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen oder Feuerwaffenzubehör handeln, haben der Zentralstelle Waffen die Angaben nach Absatz 1 Buchstaben a und d mitzuteilen.
 
-###### Art. 59a[^111] Inhalt der DANTRAG
+###### Art. 59a[^121] Inhalt der DANTRAG
 
 Die DANTRAG enthält:
 
@@ -1046,13 +1046,13 @@ Die DANTRAG enthält:
 - b. die Dokumente, die die Zentralstelle Waffen, die Zollbehörden und die kantonalen Polizeibehörden elektronisch austauschen;
 - c. die Daten über die Koordination der Tätigkeiten der kantonalen Vollzugsbehörden.
 
-###### Art. 60[^112] In den Datenbanken enthaltene Personalien und zusätzliche Daten (Art. 32b WG)
+###### Art. 60[^122] In den Datenbanken enthaltene Personalien und zusätzliche Daten (Art. 32b WG)
 
 <sup>1</sup>
 
 Als Personalien enthalten:
 
-- a.[^113] die DEWA, die DEWS, die DEBBWA, die ASWA, die elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und das gemeinsame harmonisierte Informationssystem über den Erwerb und den Besitz von Feuerwaffen: Name, Vorname, Geburtsname, Geburtsdatum, Adresse und Staatsangehörigkeit;
+- a.[^123] die DEWA, die DEWS, die DEBBWA, die ASWA, die elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und das gemeinsame harmonisierte Informationssystem über den Erwerb und den Besitz von Feuerwaffen: Name, Vorname, Geburtsname, Geburtsdatum, Adresse und Staatsangehörigkeit;
 - b. die DAWA: Name, Vorname, Geburtsname, Geburtsdatum und Adresse.
 
 <sup>2</sup>
@@ -1062,7 +1062,7 @@ Zusätzlich zu den Daten nach Artikel 32*b* Absatz 2 WG enthält:
 - a. die DEBBWA: Daten zum Hersteller oder zur Herstellerin und zum Kaliber;
 - b. die DAWA: Daten zum Hersteller oder zur Herstellerin, zum Kaliber und zum Datum der Rücknahme der Feuerwaffe durch die zuständige Stelle der Militärverwaltung.
 
-###### Art. 61[^114] Zugriffsrechte (Art. 32c WG)
+###### Art. 61[^124] Zugriffsrechte (Art. 32c WG)
 
 <sup>1</sup>
 
@@ -1072,7 +1072,7 @@ Die folgenden Behörden haben für den Vollzug der Waffengesetzgebung im Abrufve
 - b. die kantonalen Polizeibehörden;
 - c. die Zollbehörden.
 
-<sup>1a</sup> Fedpol hat für die Bearbeitung von Gesuchen um Erwerbs- und Ausnahmebewilligungen für Vorläuferstoffe, zur Überprüfung dieser Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem Vorläuferstoffgesetz vom 25. September 2020[^115] im Abrufverfahren Zugriff auf die Daten der DEBBWA und der DAWA.[^116]
+<sup>1a</sup> Fedpol hat für die Bearbeitung von Gesuchen um Erwerbs- und Ausnahmebewilligungen für Vorläuferstoffe, zur Überprüfung dieser Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem Vorläuferstoffgesetz vom 25. September 2020[^125] im Abrufverfahren Zugriff auf die Daten der DEBBWA und der DAWA.[^126]
 
 <sup>2</sup>
 
@@ -1085,25 +1085,25 @@ Auf die Daten der DEBBWA haben ausserdem folgende Behörden im Abrufverfahren Zu
 - e. die Informations- und Objektsicherheit;
 - f. die kantonalen Kreiskommandos.
 
-<sup>3</sup> Die Bundeskriminalpolizei und die Internationale Polizeikooperation von fedpol haben zur Erfüllung ihrer Aufgaben nach dem Bundesgesetz vom 7. Oktober 1994[^117] über kriminalpolizeiliche Zentralstellen des Bundes, der Strafprozessordnung[^118] und dem Bundesgesetz vom 23. Dezember 2011[^119] über den ausserprozessualen Zeugenschutz im Abrufverfahren Zugriff auf die Daten der DEWA, der DEBBWA, der DAWA, der DANTRAG und des gemeinsamen harmonisierten Informationssystems über den Erwerb und den Besitz von Feuerwaffen.
+<sup>3</sup> Die Bundeskriminalpolizei und die Internationale Polizeikooperation von fedpol haben zur Erfüllung ihrer Aufgaben nach dem Bundesgesetz vom 7. Oktober 1994[^127] über kriminalpolizeiliche Zentralstellen des Bundes, der Strafprozessordnung[^128] und dem Bundesgesetz vom 23. Dezember 2011[^129] über den ausserprozessualen Zeugenschutz im Abrufverfahren Zugriff auf die Daten der DEWA, der DEBBWA, der DAWA, der DANTRAG und des gemeinsamen harmonisierten Informationssystems über den Erwerb und den Besitz von Feuerwaffen.
 
 <sup>4</sup> Den kantonalen Strafverfolgungsbehörden kann zur Erfüllung ihrer Aufgaben nach der Strafprozessordnung im Abrufverfahren Zugriff auf die Daten der DEWA, der DEBBWA, der DAWA der DANTRAG und des gemeinsamen harmonisierten Informationssystems über den Erwerb und den Besitz von Feuerwaffen gewährt werden.
 
 <sup>5</sup> Auf die Daten der DEWS darf nur die Zentralstelle Waffen zugreifen.
 
-<sup>5bis</sup> Die Behörden, die für die Erteilung von Bewilligungen nach dem WG zuständig sind, dürfen bis 10 Jahre nach Vernichtung der Waffe auf die Daten der elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und des gemeinsamen harmonisierten Informationssystems über den Erwerb und den Besitz von Feuerwaffen zugreifen. Die Behörden, die im Bereich der Prävention von Straftaten oder der Verfolgung von Straftaten tätig sind, dürfen bis zur Löschung darauf zugreifen.[^120]
+<sup>5bis</sup> Die Behörden, die für die Erteilung von Bewilligungen nach dem WG zuständig sind, dürfen bis 10 Jahre nach Vernichtung der Waffe auf die Daten der elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und des gemeinsamen harmonisierten Informationssystems über den Erwerb und den Besitz von Feuerwaffen zugreifen. Die Behörden, die im Bereich der Prävention von Straftaten oder der Verfolgung von Straftaten tätig sind, dürfen bis zur Löschung darauf zugreifen.[^130]
 
 <sup>6</sup> Die Einzelheiten der Zugriffsrechte sind in Anhang 3 geregelt.
 
-###### Art. 62[^121] Verwendung des Identitätsverwaltungs-Systems des Bundes (Art. 32c Abs. 7 WG)
+###### Art. 62[^131] Verwendung des Identitätsverwaltungs-Systems des Bundes (Art. 32c Abs. 7 WG)
 
 <sup>1</sup> Für die Kontrolle des Zugangs auf das gemeinsame harmonisierte Informationssystem über den Erwerb und den Besitz von Feuerwaffen kann das Identitätsverwaltungs-System des Bundes eingesetzt werden. Dieses ermöglicht die Feststellung der Identität der Benutzer und Benutzerinnen und die Bekanntgabe des Benutzernames, der E-Mail-Adresse und der lokalen Identifikatoren.
 
-<sup>2</sup> Zum Zweck der Feinsteuerung des Zugriffs kann die Bundeskanzlei dem gemeinsamen harmonisierten Informationssystem über den Erwerb und den Besitz von Feuerwaffen aus dem Identitätsverwaltungs-System des Bundes für jeden Benutzer und jede Benutzerin regelmässig Namensdaten, Kurzzeichen, lokale Identifikatoren, E-Mail-Adresse, Adressdaten sowie Daten zu Anstellungen, Funktionen und Rollen bekanntgeben.[^122]
+<sup>2</sup> Zum Zweck der Feinsteuerung des Zugriffs kann die Bundeskanzlei dem gemeinsamen harmonisierten Informationssystem über den Erwerb und den Besitz von Feuerwaffen aus dem Identitätsverwaltungs-System des Bundes für jeden Benutzer und jede Benutzerin regelmässig Namensdaten, Kurzzeichen, lokale Identifikatoren, E-Mail-Adresse, Adressdaten sowie Daten zu Anstellungen, Funktionen und Rollen bekanntgeben.[^132]
 
-###### Art. 63[^123]
+###### Art. 63[^133]
 
-###### Art. 64 Bekanntgabe der Daten an einen Staat, der durch keines <br>der Schengen-Assoziierungsabkommen gebunden ist[^124] (Art. 32e WG)
+###### Art. 64 Bekanntgabe der Daten an einen Staat, der durch keines <br>der Schengen-Assoziierungsabkommen gebunden ist[^134] (Art. 32e WG)
 
 Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 32*e* WG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer Bearbeitung Folgendes gewährleisten:
 
@@ -1121,40 +1121,40 @@ Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 32*e* WG lie
 
 ###### Art. 65 Rechte der Betroffenen
 
-Die Rechte der Betroffenen richten sich nach dem Bundesgesetz vom 19. Juni 1992[^125] über den Datenschutz.
+Die Rechte der Betroffenen richten sich nach dem Bundesgesetz vom 19. Juni 1992[^135] über den Datenschutz.
 
-###### Art. 66[^126] Dauer der Datenaufbewahrung (Art. 32c Abs. 4 W Art. 32c Abs. 8 WG G)[^127]
+###### Art. 66[^136] Dauer der Datenaufbewahrung (Art. 32c Abs. 4 W Art. 32c Abs. 8 WG G)[^137]
 
-<sup>1</sup> Die Daten der DEWA, der DEWS, der DEBBWA, der DAWA, der ASWA, der DARUE und der DANTRAG werden während 50 Jahren aufbewahrt.[^128]
+<sup>1</sup> Die Daten der DEWA, der DEWS, der DEBBWA, der DAWA, der ASWA, der DARUE und der DANTRAG werden während 50 Jahren aufbewahrt.[^138]
 
-<sup>2</sup> Die Daten der elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und des gemeinsamen harmonisierten Informationssystems über den Erwerb und den Besitz von Feuerwaffen werden während 30 Jahren nach Vernichtung der Waffe aufbewahrt. Die Löschung der Daten im elektronischen Informationssystem eines Kantons führt auch zur Löschung der Daten im gemeinsamen harmonisierten Informationssystem über den Erwerb und den Besitz von Feuerwaffen.[^129]
+<sup>2</sup> Die Daten der elektronischen Informationssysteme über den Erwerb und den Besitz von Feuerwaffen und des gemeinsamen harmonisierten Informationssystems über den Erwerb und den Besitz von Feuerwaffen werden während 30 Jahren nach Vernichtung der Waffe aufbewahrt. Die Löschung der Daten im elektronischen Informationssystem eines Kantons führt auch zur Löschung der Daten im gemeinsamen harmonisierten Informationssystem über den Erwerb und den Besitz von Feuerwaffen.[^139]
 
-###### Art. 66a[^130] Protokollierung
+###### Art. 66a[^140] Protokollierung
 
 Die Bearbeitung von Daten in den Datenbanken nach Artikel 32*a* Absatz 1 WG und nach Artikel 59*a* dieser Verordnung wird protokolliert. Die Protokolle werden ein Jahr aufbewahrt.
 
-###### Art. 66b[^131] Archivierung
+###### Art. 66b[^141] Archivierung
 
-Das Anbieten von Personendaten aus der Datenbank nach Artikel 59*a* an das Bundesarchiv richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^132] über den Datenschutz und nach Artikel 6 des Archivierungsgesetzes vom 26. Juni 1998[^133].
+Das Anbieten von Personendaten aus der Datenbank nach Artikel 59*a* an das Bundesarchiv richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^142] über den Datenschutz und nach Artikel 6 des Archivierungsgesetzes vom 26. Juni 1998[^143].
 
-###### Art. 66c[^134] Datensicherheit
+###### Art. 66c[^144] Datensicherheit
 
 <sup>1</sup>
 
 Die Gewährleistung der Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^135] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^136].[^137]
+- a. der Verordnung vom 14. Juni 1993[^145] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^146].[^147]
 
 <sup>2</sup> Die Zentralstelle Waffen trifft die erforderlichen organisatorischen Massnahmen, um den unbefugten Zugriff auf die Daten zu verhindern.
 
-###### Art. 66d[^138] Bearbeitungsreglement
+###### Art. 66d[^148] Bearbeitungsreglement
 
 Fedpol erlässt ein Reglement für die Bearbeitung der Daten in den Datenbanken nach Artikel 32*a* Absatz 1 WG und nach Artikel 59*a*dieser Verordnung.
 
 # 11. Kapitel: Schlussbestimmungen
 
-###### Art. 67 Vollzug durch das Bundesamt für Zoll und Grenzsicherheit[^139] (Art. 40 Abs. 4 WG)
+###### Art. 67 Vollzug durch das Bundesamt für Zoll und Grenzsicherheit[^149] (Art. 40 Abs. 4 WG)
 
 <sup>1</sup> Die Zollveranlagung richtet sich nach den Bestimmungen der Zollgesetzgebung.
 
@@ -1164,7 +1164,7 @@ Fedpol erlässt ein Reglement für die Bearbeitung der Daten in den Datenbanken 
 
 <sup>4</sup> Ist der Beizug der kantonalen Polizei nicht zweckmässig oder nicht möglich, so erstellt das BAZG nach Rücksprache mit der Polizei die Feststellungsprotokolle und übergibt diese zusammen mit den beschlagnahmten Gegenständen der zuständigen Untersuchungsbehörde zur Einleitung eines Strafverfahrens.
 
-###### Art. 68[^140] Meldungen kantonaler Behörden an die Zentralstelle Waffen (Art. 30a, 31 Abs. 4 und 32k WG)[^141]
+###### Art. 68[^150] Meldungen kantonaler Behörden an die Zentralstelle Waffen (Art. 30a, 31 Abs. 4 und 32k WG)[^151]
 
 <sup>1</sup> Die kantonalen Vollzugsbestimmungen sind der Zentralstelle Waffen mitzuteilen.
 
@@ -1172,28 +1172,28 @@ Fedpol erlässt ein Reglement für die Bearbeitung der Daten in den Datenbanken 
 
 Die zuständige Behörde des Wohnsitzkantons meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, denen die Bewilligung verweigert oder entzogen oder deren Waffe eingezogen wurde:
 
-- a.[^142] Name, Vorname, Geburtsname, Geburtsdatum, Adresse, Staatsangehörigkeit und AHV-Nummer sowie die Umstände, die zur Verweigerung oder zum Entzug der Bewilligung oder zur Einziehung der Waffe Anlass gegeben haben;
+- a.[^152] Name, Vorname, Geburtsname, Geburtsdatum, Adresse, Staatsangehörigkeit und AHV-Nummer sowie die Umstände, die zur Verweigerung oder zum Entzug der Bewilligung oder zur Einziehung der Waffe Anlass gegeben haben;
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum des Erwerbs;
-- c. Datum der Erfassung in der Datenbank.[^143]
+- c. Datum der Erfassung in der Datenbank.[^153]
 
 <sup>3</sup>
 
 Ferner meldet sie der Zentralstelle Waffen im automatisierten Verfahren die Daten nach Absatz 2 Buchstaben a–c von Personen:
 
 - a. ohne Niederlassungsbewilligung in der Schweiz, die im Inland eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben;
-- b. mit Wohnsitz in einem anderen Schengen-Staat, die im Inland eine Feuerwaffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben.[^144]
+- b. mit Wohnsitz in einem anderen Schengen-Staat, die im Inland eine Feuerwaffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben.[^154]
 
-<sup>4</sup> Die Erteilung und der Entzug von Waffenhandelsbewilligungen sind der Zentralstelle Waffen im automatisierten Verfahren unverzüglich zu melden. Die Zentralstelle Waffen informiert das Staatssekretariat für Wirtschaft.[^145]
+<sup>4</sup> Die Erteilung und der Entzug von Waffenhandelsbewilligungen sind der Zentralstelle Waffen im automatisierten Verfahren unverzüglich zu melden. Die Zentralstelle Waffen informiert das Staatssekretariat für Wirtschaft.[^155]
 
 ###### Art. 69 Meldungen der Militärverwaltung an die Zentralstelle Waffen (Art. 32j Abs. 2 WG)
 
-Die Logistikbasis der Armee meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, die beim Austritt aus der Armee eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil zu Eigentum erhalten haben oder denen die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde:[^146]
+Die Logistikbasis der Armee meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, die beim Austritt aus der Armee eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil zu Eigentum erhalten haben oder denen die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde:[^156]
 
-- a.[^147] Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Nummer[^148] sowie die Umstände, die zur Abnahme, zum Entzug oder zur Nichtabgabe der Waffe Anlass gegeben haben;
+- a.[^157] Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Nummer[^158] sowie die Umstände, die zur Abnahme, zum Entzug oder zur Nichtabgabe der Waffe Anlass gegeben haben;
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum der Übertragung;
 - c. Datum der Erfassung in der Datenbank.
 
-###### Art. 70[^149] Meldungen der Zentralstelle Waffen (Art. 32c Abs. 4 und 5 WG)
+###### Art. 70[^159] Meldungen der Zentralstelle Waffen (Art. 32c Abs. 4 und 5 WG)
 
 <sup>1</sup>
 
@@ -1211,13 +1211,13 @@ Sie meldet der zuständigen Behörde des Wohnsitzkantons im automatisierten Verf
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum der Übertragung;
 - c. Datum der Erfassung in der Datenbank.
 
-###### Art. 71[^150] Meldung des rechtmässigen Besitzes von Feuerwaffen und Bestätigung (Art. 42b Abs. 1 WG)
+###### Art. 71[^160] Meldung des rechtmässigen Besitzes von Feuerwaffen und Bestätigung (Art. 42b Abs. 1 WG)
 
 <sup>1</sup> Die Meldung nach Artikel 42*b* WG kann mit dem dafür vorgesehenen Formular bei der zuständigen kantonalen Behörde eingereicht werden. Die Kantone müssen zudem eine elektronische Einreichung der Meldung ermöglichen.
 
 <sup>2</sup> Die zuständige kantonale Behörde bestätigt den Besitz von Waffen, die nach Artikel 42*b* Absatz 1 WG gemeldet wurden oder unter die Ausnahme von Artikel 42*b* Absatz 2 WG fallen. Sie bestimmt, ob die Bestätigungen von Amtes wegen oder auf Gesuch hin erfolgen.
 
-###### Art. 71a[^151] Übergangsbestimmung zur Änderung vom 14. Juni 2019
+###### Art. 71a[^161] Übergangsbestimmung zur Änderung vom 14. Juni 2019
 
 <sup>1</sup> Waffenerwerbsscheine, die vor Inkrafttreten der Änderung vom 14. Juni 2019 ausgestellt wurden, berechtigen weiterhin zum Erwerb von Ordonnanz-Seriefeuerwaffen, die zu halbautomatischen Feuerwaffen umgebaut wurden, und von Feuerwaffen nach Artikel 5 Absatz 1 Buchstaben c und d WG. Sie können für diese Waffen aber nicht mehr verlängert werden.
 
@@ -1231,7 +1231,7 @@ Die Kantone legen die Art und Weise der elektronischen Meldungen nach Artikel 30
 
 - a. die Meldungen nach den Artikeln 9*c*, 11 Absatz 3 und 17 Absatz 7 WG sowie nach Artikel 9*e* dieser Verordnung, wobei für diese Meldungen eine Frist von 20 statt 30 Tagen gilt;
 - b. Meldungen über das Verbringen von Feuerwaffen und wesentlichen Bestandteilen von Feuerwaffen ins schweizerische Staatsgebiet; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Sitz des Inhabers oder der Inhaberin der Waffenhandelsbewilligung zu richten;
-- c. Meldungen über den Ersatz von Waffenbestandteilen nach Artikel 9*d* und Artikel 20 Absatz 2; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Wohnsitz der erwerbenden Person zu richten.[^152]
+- c. Meldungen über den Ersatz von Waffenbestandteilen nach Artikel 9*d* und Artikel 20 Absatz 2; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Wohnsitz der erwerbenden Person zu richten.[^162]
 
 ###### Art. 72 Aufhebung und Änderung bisherigen Rechts
 
@@ -1402,14 +1402,14 @@ I
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 21. September 1998[^153] über Waffen, Waffenzubehör und Munition;
-- 2. Verordnung des EJPD vom 1. Februar 2002[^154] über verbotene Munition.
+- 1. Verordnung vom 21. September 1998[^163] über Waffen, Waffenzubehör und Munition;
+- 2. Verordnung des EJPD vom 1. Februar 2002[^164] über verbotene Munition.
 
 II
 
 Die nachfolgenden Verordnungen werden wie folgt geändert:
 
-…[^155]
+…[^165]
 
 [^1]: SR 514.54
 [^2]: SR 510.10
@@ -1417,7 +1417,7 @@ Die nachfolgenden Verordnungen werden wie folgt geändert:
 [^4]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
 [^5]: Durchführungsrichtlinie (EU) 2019/69 der Kommission vom 16. Januar 2019 zur Festlegung technischer Spezifikationen für Schreckschuss- und Signalwaffen gemäss der Richtlinie 91/477/EWG des Rates über die Kontrolle des Erwerbs und des Besitzes von Waffen, Fassung gemäss ABl. L 15 vom 17.1.2019, S. 22.
 [^6]: Ursprünglich: Art. 1
-[^7]: [AS 1997 1016, 2000 734 Art. 19 Ziff. 2 762 Ziff. I 3, 2007 4477 Ziff. IV 23, 2009 6243 Anhang 3 Ziff. II 4, 2010 2583 Anhang 4 Ziff. II 1 2749 Ziff. I 1, 2013 3509 Anhang Ziff. 2. AS 2016 105 Art. 29]. Siehe heute: die V vom 25 Nov. 2015 (SR 734.26).
+[^7]: [AS 1997 1016; 2000 734 Art. 19 Ziff. 2, 762 Ziff. I 3; 2007 4477 Ziff. IV 23; 2009 6243 Anhang 3 Ziff. II 4; 2010 2583 Anhang 4 Ziff. II 1, 2749 Ziff. I 1; 2013 3509 Anhang Ziff. 2. AS 2016 105 Art. 29]. Siehe heute: die V vom 25 Nov. 2015 (SR 734.26).
 [^8]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
 [^9]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
 [^10]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
@@ -1435,134 +1435,144 @@ Die nachfolgenden Verordnungen werden wie folgt geändert:
 [^22]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
 [^23]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 15. Aug. 2019 (AS 2019 2377).
 [^24]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^25]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^26]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^27]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^28]: Aufgehoben durch Ziff. I der V vom 12. Febr. 2014, mit Wirkung seit 15. März 2014 (AS 2014 533).
+[^25]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^26]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^27]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^28]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
 [^29]: Aufgehoben durch Ziff. I der V vom 12. Febr. 2014, mit Wirkung seit 15. März 2014 (AS 2014 533).
-[^30]: Fassung gemäss Ziff. I der V vom 12. Febr. 2014, in Kraft seit 15. März 2014 (AS 2014 533).
-[^31]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^32]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^33]: SR 510.91
+[^30]: Aufgehoben durch Ziff. I der V vom 12. Febr. 2014, mit Wirkung seit 15. März 2014 (AS 2014 533).
+[^31]: Fassung gemäss Ziff. I der V vom 12. Febr. 2014, in Kraft seit 15. März 2014 (AS 2014 533).
+[^32]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^33]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
 [^34]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^35]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^36]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 15. Aug. 2019 (AS 2019 2377).
-[^37]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^38]: SR 311.0
+[^35]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^36]: SR 510.91
+[^37]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^38]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
 [^39]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^40]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^41]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^42]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^43]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^44]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^45]: SR 512.31
-[^46]: Eingefügt durch Ziff. III der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5071).
-[^47]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^48]: Fassung gemäss Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^40]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 15. Aug. 2019 (AS 2019 2377).
+[^41]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^42]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^43]: SR 311.0
+[^44]: Ausdruck gemäss Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^45]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^46]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^47]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^48]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
 [^49]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^50]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^51]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^52]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
-[^53]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
-[^54]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^55]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^56]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^57]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^58]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^59]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019 (AS 2019 2377).
-[^60]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^61]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^50]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^51]: SR 512.31
+[^52]: Eingefügt durch Ziff. III der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5071).
+[^53]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^54]: Fassung gemäss Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^55]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^56]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^57]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^58]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^59]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^60]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^61]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
 [^62]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^63]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^64]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019 (AS 2019 2377).
-[^65]: Fassung gemäss Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
-[^66]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
-[^67]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
-[^68]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
-[^69]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
-[^70]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
-[^71]: Ursprünglich: Art. 31a. Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^72]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^73]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^74]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^75]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^76]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^77]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^78]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^79]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 15. Aug. 2019 (AS 2019 2377).
-[^80]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^81]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^82]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^83]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^84]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^85]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^86]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^87]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^88]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010 (AS 2010 2827).
-[^89]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 15. Jan. 2020 (AS 2020 23).
-[^90]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^91]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^92]: SR 631.0
-[^93]: SR 0.631.24
-[^94]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^95]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^96]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^97]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^98]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010 (AS 2010 2827).
-[^99]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^100]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^101]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^102]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^63]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^64]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^65]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^66]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019 (AS 2019 2377).
+[^67]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^68]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^69]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^70]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^71]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019 (AS 2019 2377).
+[^72]: Fassung gemäss Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^73]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^74]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^75]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^76]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^77]: Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 1. Sept. 2020 (AS 2020 2955).
+[^78]: Ursprünglich: Art. 31a. Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^79]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^80]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^81]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^82]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^83]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^84]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^85]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^86]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 15. Aug. 2019 (AS 2019 2377).
+[^87]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^88]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^89]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^90]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^91]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^92]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^93]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^94]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^95]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^96]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010 (AS 2010 2827).
+[^97]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 15. Jan. 2020 (AS 2020 23).
+[^98]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^99]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^100]: SR 631.0
+[^101]: SR 0.631.24
+[^102]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
 [^103]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^104]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^105]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Juli 2013 (AS 2012 6781).
-[^106]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^107]: SR 172.041.1
-[^108]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^109]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^110]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^111]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^112]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^113]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^114]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^115]: SR 941.42
-[^116]: Eingefügt durch Anhang 2 Ziff. 9 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
-[^117]: SR 360
-[^118]: SR 312.0
-[^119]: SR 312.2
-[^120]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019 (AS 2019 2377).
-[^121]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^122]: Fassung gemäss Anhang Ziff. 13 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^123]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010 (AS 2010 2827).
-[^124]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^125]: SR 235.1
-[^126]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
-[^127]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^128]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^129]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019 (AS 2019 2377).
-[^130]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^131]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^132]: SR 235.1
-[^133]: SR 152.1
-[^134]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^135]: SR 235.11
-[^136]: SR 120.73
-[^137]: Fassung gemäss Anhang Ziff. 11 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^138]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^139]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^140]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^141]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^142]: Fassung gemäss Anhang Ziff. II 21 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^143]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^144]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^145]: Ursprünglich: Abs. 3
-[^146]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^147]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^148]: Ausdruck gemäss Anhang Ziff. II 21 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^149]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^150]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^151]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^152]: In Kraft seit 14. Dez. 2019 (AS 2019 2377).
-[^153]: [AS 1998 2549; 2001 1009; 2002 319 Ziff. II 2671; 2003 5143; 2005 2695 Ziff. II 4; 2007 1469 Anhang 4 Ziff. 11]
-[^154]: [AS 2002 258]
-[^155]: Die Änd. können unter AS 2008 5525 konsultiert werden.
+[^104]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^105]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^106]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010 (AS 2010 2827).
+[^107]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^108]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^109]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^110]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^111]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^112]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^113]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^114]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^115]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Juli 2013 (AS 2012 6781).
+[^116]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^117]: SR 172.041.1
+[^118]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^119]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^120]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^121]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^122]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^123]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^124]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^125]: SR 941.42
+[^126]: Eingefügt durch Anhang 2 Ziff. 9 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^127]: SR 360
+[^128]: SR 312.0
+[^129]: SR 312.2
+[^130]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019 (AS 2019 2377).
+[^131]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^132]: Fassung gemäss Anhang Ziff. 13 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^133]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 28. Juli 2010 (AS 2010 2827).
+[^134]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^135]: SR 235.1
+[^136]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010 (AS 2010 2827).
+[^137]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^138]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^139]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 14. Dez. 2019 (AS 2019 2377).
+[^140]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^141]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^142]: SR 235.1
+[^143]: SR 152.1
+[^144]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^145]: SR 235.11
+[^146]: SR 120.73
+[^147]: Fassung gemäss Anhang Ziff. 11 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^148]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^149]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^150]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^151]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^152]: Fassung gemäss Anhang Ziff. II 21 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^153]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^154]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^155]: Ursprünglich: Abs. 3
+[^156]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^157]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^158]: Ausdruck gemäss Anhang Ziff. II 21 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^159]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^160]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^161]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^162]: In Kraft seit 14. Dez. 2019 (AS 2019 2377).
+[^163]: [AS 1998 2549; 2001 1009; 2002 319 Ziff. II 2671; 2003 5143; 2005 2695 Ziff. II 4; 2007 1469 Anhang 4 Ziff. 11]
+[^164]: [AS 2002 258]
+[^165]: Die Änd. können unter AS 2008 5525 konsultiert werden.
