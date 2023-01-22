@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Ordinanza dell' 11 settembre 2002 sulla parte generale del diritto delle assicurazioni sociali (OPGA)"
 short: "OPGA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-569-20220101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2002-569-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla parte generale<br>del diritto delle assicurazioni sociali
 
 (OPGA)
 
-dell’11 settembre 2002 (Stato 1° gennaio 2022)
+dell’11 settembre 2002 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -129,8 +129,8 @@ Chi intende svolgere un’osservazione per un assicuratore necessita di un’aut
 
 L’autorizzazione è rilasciata se:
 
-- a. nell’estratto per privati di cui all’articolo 371 del Codice penale[^12] rilasciato al richiedente non figurano reati che hanno un nesso con l’attività soggetta ad autorizzazione;
-- b. il richiedente dichiara che nei suoi confronti non sono in corso procedimenti penali e non sono in corso, né sono stati conclusi negli ultimi dieci anni, procedimenti civili per lesioni della personalità secondo gli articoli 28–28*b* del Codice civile[^13] che hanno un nesso con l’attività soggetta ad autorizzazione e che possono pregiudicare la garanzia di esercizio irreprensibile di questa attività e la buona reputazione;
+- a.[^12] nell’estratto per privati di cui all’articolo 41 della legge del 17 giugno 2016[^13] sul casellario giudiziale rilasciato al richiedente non figurano reati che hanno un nesso con l’attività soggetta ad autorizzazione;
+- b. il richiedente dichiara che nei suoi confronti non sono in corso procedimenti penali e non sono in corso, né sono stati conclusi negli ultimi dieci anni, procedimenti civili per lesioni della personalità secondo gli articoli 28–28*b* del Codice civile[^14] che hanno un nesso con l’attività soggetta ad autorizzazione e che possono pregiudicare la garanzia di esercizio irreprensibile di questa attività e la buona reputazione;
 - c. non esistono attestati di carenza di beni contro il richiedente;
 - d. il richiedente ha acquisito, nel quadro di una formazione o formazione continua adeguata, le conoscenze giuridiche necessarie per l’esecuzione dell’osservazione conforme al diritto;
 - e. negli ultimi dieci anni il richiedente ha concluso con successo una formazione o una formazione continua di polizia o equivalente nel campo dell’osservazione; e
@@ -158,7 +158,7 @@ La richiesta per il rilascio dell’autorizzazione va inoltrata per iscritto all
 Il titolare dell’autorizzazione è tenuto a comunicare immediatamente all’UFAS:
 
 - a. qualsiasi cambiamento sostanziale della situazione che ha determinato il rilascio dell’autorizzazione;
-- b. l’eventuale apertura nei suoi confronti di un procedimento penale o civile per lesioni della personalità secondo gli articoli 28–28*b* del Codice civile[^14] che ha un nesso con l’attività soggetta ad autorizzazione e che può pregiudicare la garanzia di un esercizio irreprensibile di questa attività e la buona reputazione.
+- b. l’eventuale apertura nei suoi confronti di un procedimento penale o civile per lesioni della personalità secondo gli articoli 28–28*b* del Codice civile[^15] che ha un nesso con l’attività soggetta ad autorizzazione e che può pregiudicare la garanzia di un esercizio irreprensibile di questa attività e la buona reputazione.
 
 <sup>2</sup>
 
@@ -179,13 +179,13 @@ Essa può essere revocata, se il titolare dell’autorizzazione:
 
 <sup>1</sup> L’UFAS riscuote un emolumento di 700 franchi per l’esame di ciascuna richiesta di autorizzazione.
 
-<sup>2</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^15] sugli emolumenti.
+<sup>2</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^16] sugli emolumenti.
 
 ###### Art. 7g Registro dei titolari di un’autorizzazione
 
 L’UFAS tiene un registro dei titolari di un’autorizzazione.
 
-## Sezione 2:[^16] Svolgimento dell’osservazione (art. 43a e 43b LPGA)
+## Sezione 2:[^17] Svolgimento dell’osservazione (art. 43a e 43b LPGA)
 
 ###### Art. 7h Luogo dell’osservazione
 
@@ -206,7 +206,7 @@ Un luogo è considerato non liberamente visibile da un luogo accessibile al pubb
 
 <sup>3</sup> Per localizzare la posizione sono ammessi soltanto strumenti previsti specificamente a tal fine, in particolare apparecchi di localizzazione satellitari. Non possono essere impiegati apparecchi volanti.
 
-## Sezione 2a:[^17] Perizie
+## Sezione 2a:[^18] Perizie
 
 ###### Art. 7j Tentativo di conciliazione
 
@@ -241,7 +241,7 @@ L’assicurato può, mediante una dichiarazione scritta rivolta agli organi esec
 
 ###### Art. 7l Impiego e distruzione della registrazione del colloquio su supporto audio
 
-<sup>1</sup> La registrazione su supporto audio può essere ascoltata dall’assicurato, dall’assicuratore committente e dalle autorità decisionali soltanto nel quadro di una procedura amministrativa, di una procedura d’opposizione (art. 52 LPGA), in sede di revisione e riconsiderazione (art. 53 LPGA), nel quadro del contenzioso (art. 56 e 62 LPGA) nonché nel quadro della procedura di preavviso di cui all’articolo 57*a* della legge federale del 19 giugno 1959[^18] sull’assicurazione per l’invalidità.
+<sup>1</sup> La registrazione su supporto audio può essere ascoltata dall’assicurato, dall’assicuratore committente e dalle autorità decisionali soltanto nel quadro di una procedura amministrativa, di una procedura d’opposizione (art. 52 LPGA), in sede di revisione e riconsiderazione (art. 53 LPGA), nel quadro del contenzioso (art. 56 e 62 LPGA) nonché nel quadro della procedura di preavviso di cui all’articolo 57*a* della legge federale del 19 giugno 1959[^19] sull’assicurazione per l’invalidità.
 
 <sup>2</sup> La Commissione federale per la garanzia della qualità delle perizie mediche può ascoltare la registrazione su supporto audio nel quadro dello svolgimento dei propri compiti secondo l’articolo 7*p* capoversi 4 e 5.
 
@@ -253,14 +253,14 @@ L’assicurato può, mediante una dichiarazione scritta rivolta agli organi esec
 
 I periti medici possono allestire perizie secondo l’articolo 44 capoverso 1 LPGA, se:
 
-- a. dispongono di un titolo di perfezionamento secondo l’articolo 2 capoverso 1 lettere b e c dell’ordinanza del 27 giugno 2007[^19] sulle professioni mediche;
-- b. sono iscritti nel registro di cui all’articolo 51 capoverso 1 della legge del 23 giugno 2006[^20] sulle professioni mediche;
+- a. dispongono di un titolo di perfezionamento secondo l’articolo 2 capoverso 1 lettere b e c dell’ordinanza del 27 giugno 2007[^20] sulle professioni mediche;
+- b. sono iscritti nel registro di cui all’articolo 51 capoverso 1 della legge del 23 giugno 2006[^21] sulle professioni mediche;
 - c. sono in possesso di un’autorizzazione valida all’esercizio della professione o hanno adempiuto l’obbligo di annunciarsi, se questo è necessario secondo l’articolo 34 o 35 della legge sulle professioni mediche; e
 - d. dispongono di almeno cinque anni di esperienza clinica.
 
-<sup>2</sup> I medici specialisti in medicina interna generale, psichiatria e psicoterapia, neurologia, reumatologia, ortopedia, chirurgia ortopedica e traumatologia dell’apparato locomotore devono disporre del certificato dell’associazione Medicina assicurativa svizzera (Swiss Insurance Medicine, SIM). Sono esclusi i primari e i medici responsabili di servizi di cliniche universitarie.[^21]
+<sup>2</sup> I medici specialisti in medicina interna generale, psichiatria e psicoterapia, neurologia, reumatologia, ortopedia, chirurgia ortopedica e traumatologia dell’apparato locomotore devono disporre del certificato dell’associazione Medicina assicurativa svizzera (Swiss Insurance Medicine, SIM). Sono esclusi i primari e i medici responsabili di servizi di cliniche universitarie.[^22]
 
-<sup>3</sup> I periti in neuropsicologia devono adempiere i requisiti di cui all’articolo 50*b* dell’ordinanza del 27 giugno 1995[^22] sull’assicurazione malattie (OAMal).
+<sup>3</sup> I periti in neuropsicologia devono adempiere i requisiti di cui all’articolo 50*b* dell’ordinanza del 27 giugno 1995[^23] sull’assicurazione malattie (OAMal).
 
 <sup>4</sup> Con il consenso dell’assicurato, è possibile derogare a singoli requisiti di cui ai capoversi 1–3, se questo è oggettivamente necessario.
 
@@ -317,46 +317,46 @@ La Commissione si dota di un regolamento. Tale regolamento disciplina segnatamen
 
 <sup>4</sup> Il presidente e gli altri membri della Commissione e i collaboratori della segreteria sono tenuti all’obbligo del segreto secondo l’articolo 33 LPGA.
 
-## Sezione 3: Gestione, conservazione, consultazione e distruzione degli atti nonché notifica delle sentenze (art. 43a cpv. 9 lett. a, 46 e 47 LPGA)[^23]
+## Sezione 3: Gestione, conservazione, consultazione e distruzione degli atti nonché notifica delle sentenze (art. 43a cpv. 9 lett. a, 46 e 47 LPGA)[^24]
 
-###### Art. 8[^24] Gestione degli atti
+###### Art. 8[^25] Gestione degli atti
 
 <sup>1</sup> Gli atti vanno gestiti in modo sistematico e in ordine cronologico.
 
 <sup>2</sup> Deve essere tenuto un indice completo degli atti che fornisca indicazioni chiare e inequivocabili sul contenuto dei singoli documenti.
 
-###### Art. 8a[^25] Conservazione degli atti
+###### Art. 8a[^26] Conservazione degli atti
 
 <sup>1</sup> Gli atti vanno conservati in modo sicuro e appropriato, al riparo da influssi dannosi.
 
 <sup>2</sup> Devono essere protetti mediante misure adeguate di natura edilizia, tecnica e organizzativa da accessi non autorizzati, da modifiche non documentate e dal rischio di perdita.
 
-###### Art. 8b[^26] Forma della consultazione degli atti[^27]
+###### Art. 8b[^27] Forma della consultazione degli atti[^28]
 
 <sup>1</sup> L’assicuratore può subordinare a una domanda scritta la concessione della consultazione degli atti.
 
-<sup>2</sup> Di massima gli atti sono consultati presso la sede dell’assicuratore o dei suoi organi esecutivi. Su domanda del richiedente, l’assicuratore può trasmettergli una copia degli atti. Sono salvi l’articolo 47 capoverso 2 LPGA e l’articolo 8 capoverso 5 della legge federale del 19 giugno 1992[^28] sulla protezione dei dati.
+<sup>2</sup> Di massima gli atti sono consultati presso la sede dell’assicuratore o dei suoi organi esecutivi. Su domanda del richiedente, l’assicuratore può trasmettergli una copia degli atti. Sono salvi l’articolo 47 capoverso 2 LPGA e l’articolo 8 capoverso 5 della legge federale del 19 giugno 1992[^29] sulla protezione dei dati.
 
 <sup>3</sup>
 
 L’assicuratore deve trasmettere per consultazione gli atti o copia di essi:
 
 - a. alle autorità;
-- b. agli altri assicuratori e alle persone abilitate a esercitare la rappresentanza in giudizio a norma dell’articolo 2 della legge del 23 giugno 2000[^29] sugli avvocati.
+- b. agli altri assicuratori e alle persone abilitate a esercitare la rappresentanza in giudizio a norma dell’articolo 2 della legge del 23 giugno 2000[^30] sugli avvocati.
 
-###### Art. 8c[^30] Consultazione del materiale ottenuto in occasione dell’osservazione
+###### Art. 8c[^31] Consultazione del materiale ottenuto in occasione dell’osservazione
 
 <sup>1</sup> Se l’assicuratore informa oralmente l’assicurato, presso i propri locali, sull’osservazione svolta, gli permette di consultare tutto il materiale ottenuto in occasione dell’osservazione e gli segnala che ha la possibilità di richiedere copie di tutto il materiale in questione.
 
 <sup>2</sup> Se l’assicuratore informa per scritto l’assicurato sull’osservazione svolta, gli dà la possibilità di consultare presso la propria sede tutto il materiale ottenuto in occasione dell’osservazione. Gli segnala che ha la possibilità di richiedere copie di tutto il materiale in questione.
 
-###### Art. 9 Costi della consultazione degli atti[^31]
+###### Art. 9 Costi della consultazione degli atti[^32]
 
 <sup>1</sup> Di massima la consultazione degli atti è gratuita.
 
-<sup>2</sup> Un emolumento calcolato a norma dell’ordinanza del 10 settembre 1969[^32] sulle tasse e spese nella procedura amministrativa può essere percepito se la consultazione causa un lavoro particolarmente oneroso. È salvo l’articolo 2 dell’ordinanza del 14 giugno 1993[^33] sulla protezione dei dati.
+<sup>2</sup> Un emolumento calcolato a norma dell’ordinanza del 10 settembre 1969[^33] sulle tasse e spese nella procedura amministrativa può essere percepito se la consultazione causa un lavoro particolarmente oneroso. È salvo l’articolo 2 dell’ordinanza del 14 giugno 1993[^34] sulla protezione dei dati.
 
-###### Art. 9a[^34] Distruzione degli atti
+###### Art. 9a[^35] Distruzione degli atti
 
 <sup>1</sup> Salvo disposizione contraria della legge, gli atti senza valore archivistico vanno distrutti al termine della durata di conservazione.
 
@@ -366,13 +366,13 @@ L’assicuratore deve trasmettere per consultazione gli atti o copia di essi:
 
 <sup>4</sup> Gli atti relativi all’osservazione che immediatamente dopo la medesima non servono quali mezzi di prova per una modifica della prestazione vanno distrutti entro tre mesi dal passaggio in giudicato della decisione (art. 43*a* cpv. 8 LPGA). La distruzione deve essere confermata per scritto alla persona osservata.
 
-###### Art. 9b[^35] Notifica delle sentenze
+###### Art. 9b[^36] Notifica delle sentenze
 
 Gli organi d’esecuzione notificano ai periti di cui all’articolo 44 LPGA che hanno eseguito una perizia medica una copia delle sentenze dei tribunali cantonali delle assicurazioni, del Tribunale amministrativo federale e del Tribunale federale in cui la loro perizia è stata utilizzata come mezzo di prova.
 
 ## Sezione 4: Procedura di opposizione
 
-(art. 52 LPGA)[^36]
+(art. 52 LPGA)[^37]
 
 ###### Art. 10 Principio
 
@@ -382,8 +382,8 @@ Gli organi d’esecuzione notificano ai periti di cui all’articolo 44 LPGA che
 
 L’opposizione deve essere inoltrata per scritto contro decisioni:
 
-- a. impugnabili per opposizione ai sensi dell’articolo 52 LPGA in merito a prestazioni ai sensi della legge federale del 25 giugno 1982[^37] sull’assicurazione obbligatoria contro la disoccupazione e l’indennità per insolvenza o alla restituzione delle stesse;
-- b. emanate da un organo d’esecuzione della sicurezza sul lavoro ai sensi degli articoli 47–51 dell’ordinanza del 19 dicembre 1983[^38] sulla prevenzione degli infortuni e delle malattie professionali.
+- a. impugnabili per opposizione ai sensi dell’articolo 52 LPGA in merito a prestazioni ai sensi della legge federale del 25 giugno 1982[^38] sull’assicurazione obbligatoria contro la disoccupazione e l’indennità per insolvenza o alla restituzione delle stesse;
+- b. emanate da un organo d’esecuzione della sicurezza sul lavoro ai sensi degli articoli 47–51 dell’ordinanza del 19 dicembre 1983[^39] sulla prevenzione degli infortuni e delle malattie professionali.
 
 <sup>3</sup> In tutti gli altri casi l’opposizione può essere fatta per scritto o oralmente durante un colloquio personale.
 
@@ -409,13 +409,13 @@ L’opposizione ha effetto sospensivo, salvo i casi in cui:
 
 <sup>2</sup> Se intende modificare la decisione a sfavore dell’opponente, concede a quest’ultimo la possibilità di ritirare l’opposizione.
 
-## Sezione 5:[^39] Spese concernenti il patrocinio gratuito
+## Sezione 5:[^40] Spese concernenti il patrocinio gratuito
 
-(art. 37 cpv. 4 LPGA) [^40]
+(art. 37 cpv. 4 LPGA) [^41]
 
 ###### Art. 12a
 
-Gli articoli 8–13 del regolamento dell’11 dicembre 2006[^41] sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale sono applicabili per analogia alle spese d’avvocato di una parte che beneficia del gratuito patrocinio.
+Gli articoli 8–13 del regolamento dell’11 dicembre 2006[^42] sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale sono applicabili per analogia alle spese d’avvocato di una parte che beneficia del gratuito patrocinio.
 
 # Capitolo 3: Regresso
 
@@ -427,28 +427,28 @@ Gli assicuratori cui spetta il diritto di regresso ai sensi degli articoli 72–
 
 ###### Art. 14 Esercizio del regresso per l’AVS/AI
 
-<sup>1</sup> Per l’assicurazione per la vecchiaia e per i superstiti nonché per l’assicurazione contro l’invalidità, il regresso è esercitato dall’UFAS in collaborazione con le casse di compensazione e gli uffici AI. A tale scopo l’UFAS stipula le necessarie convenzioni con le casse di compensazione e gli uffici AI.[^42]
+<sup>1</sup> Per l’assicurazione per la vecchiaia e per i superstiti nonché per l’assicurazione contro l’invalidità, il regresso è esercitato dall’UFAS in collaborazione con le casse di compensazione e gli uffici AI. A tale scopo l’UFAS stipula le necessarie convenzioni con le casse di compensazione e gli uffici AI.[^43]
 
 <sup>2</sup> Se l’Istituto nazionale svizzero di assicurazione contro gli infortuni o l’assicurazione militare esercitano il regresso, essi fanno valere anche il diritto di regresso dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione contro l’invalidità. A tale scopo l’UFAS stipula con i due assicuratori sociali le necessarie convenzioni.
 
 ###### Art. 15 Esercizio del regresso per l’assicurazione contro la disoccupazione
 
-Per l’assicurazione contro la disoccupazione il regresso è esercitato dall’organo esecutivo dell’assicurazione contro la disoccupazione competente in virtù della legge federale del 25 giugno 1982[^43] sull’assicurazione contro la disoccupazione. Può esercitarlo anche la Segreteria di Stato dell’economia[^44].
+Per l’assicurazione contro la disoccupazione il regresso è esercitato dall’organo esecutivo dell’assicurazione contro la disoccupazione competente in virtù della legge federale del 25 giugno 1982[^44] sull’assicurazione contro la disoccupazione. Può esercitarlo anche la Segreteria di Stato dell’economia[^45].
 
-###### Art. 16[^45] Rapporto tra le assicurazioni sociali
+###### Art. 16[^46] Rapporto tra le assicurazioni sociali
 
 Se al regresso partecipano più assicurazioni sociali, esse sono tenute a compensare reciprocamente e proporzionalmente le prestazioni congruenti fornite e dovute da ognuna di esse.
 
 ###### Art. 17 Regresso contro un autore del danno non titolare di un’assicurazione per la responsabilità civile
 
-Se al regresso partecipano più assicuratori, essi designano un unico rappresentante nei confronti del responsabile. Se non giungono a un’intesa, la rappresentanza è esercitata nell’ordine seguente:[^46]
+Se al regresso partecipano più assicuratori, essi designano un unico rappresentante nei confronti del responsabile. Se non giungono a un’intesa, la rappresentanza è esercitata nell’ordine seguente:[^47]
 
 - a. dall’assicurazione contro gli infortuni;
 - b. dall’assicurazione militare;
 - c. dall’assicurazione malattia;
 - d. dall’assicurazione per la vecchiaia e per i superstiti e dall’assicurazione per l’invalidità.
 
-# Capitolo 3a:[^47] Esecuzione di convenzioni internazionali di sicurezza sociale
+# Capitolo 3a:[^48] Esecuzione di convenzioni internazionali di sicurezza sociale
 
 ## Sezione 1: Definizione delle competenze
 
@@ -459,9 +459,9 @@ Se al regresso partecipano più assicuratori, essi designano un unico rappresent
 Le autorità competenti secondo l’articolo 75*a* LPGA sono:
 
 - a. per tutte le prestazioni di sicurezza sociale, ad eccezione di quelle in caso di disoccupazione: l’UFAS;
-- b. per le prestazioni in caso di disoccupazione: l’ufficio di compensazione dell’assicurazione contro la disoccupazione di cui all’articolo 83 della legge del 25 giugno 1982[^48] sull’assicurazione contro la disoccupazione (LADI).
+- b. per le prestazioni in caso di disoccupazione: l’ufficio di compensazione dell’assicurazione contro la disoccupazione di cui all’articolo 83 della legge del 25 giugno 1982[^49] sull’assicurazione contro la disoccupazione (LADI).
 
-<sup>2</sup> Possono concludere accordi, se lo prevede il regolamento (CE) n. 883/2004[^49], in particolare gli articoli 16 paragrafo 1, 35 paragrafo 3, 41 paragrafo 2, 65 paragrafo 8 e 84 paragrafo 4.
+<sup>2</sup> Possono concludere accordi, se lo prevede il regolamento (CE) n. 883/2004[^50], in particolare gli articoli 16 paragrafo 1, 35 paragrafo 3, 41 paragrafo 2, 65 paragrafo 8 e 84 paragrafo 4.
 
 <sup>3</sup> Rappresentano la Svizzera in seno alla commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, alla commissione tecnica per l’elaborazione elettronica dei dati e alla commissione di controllo dei conti di cui agli articoli 72–74 del regolamento (CE) n. 883/2004.
 
@@ -469,17 +469,17 @@ Le autorità competenti secondo l’articolo 75*a* LPGA sono:
 
 Gli organismi di collegamento secondo l’articolo 75*a* LPGA sono:
 
-- a. per le prestazioni in caso di malattia e maternità: l’istituzione comune di cui all’articolo 18 della legge federale del 18 marzo 1994[^50] sull’assicurazione malattie (LAMal), se non è già organismo di collegamento secondo l’articolo 19 dell’ordinanza del 27 giugno 1995[^51] sull’assicurazione malattie (OAMal);
+- a. per le prestazioni in caso di malattia e maternità: l’istituzione comune di cui all’articolo 18 della legge federale del 18 marzo 1994[^51] sull’assicurazione malattie (LAMal), se non è già organismo di collegamento secondo l’articolo 19 dell’ordinanza del 27 giugno 1995[^52] sull’assicurazione malattie (OAMal);
 - b.
   per le prestazioni d’invalidità:
-  - 1. nell’ambito dell’assicurazione per l’invalidità: l’ufficio AI per gli assicurati residenti all’estero di cui all’articolo 56 della legge federale del 19 giugno 1995[^52] sull’assicurazione per l’invalidità,
-  - 2. nell’ambito della previdenza professionale: il fondo di garanzia di cui all’articolo 54 capoverso 2 lettera a della legge federale del 25 giugno 1982[^53] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP);
+  - 1. nell’ambito dell’assicurazione per l’invalidità: l’ufficio AI per gli assicurati residenti all’estero di cui all’articolo 56 della legge federale del 19 giugno 1995[^53] sull’assicurazione per l’invalidità,
+  - 2. nell’ambito della previdenza professionale: il fondo di garanzia di cui all’articolo 54 capoverso 2 lettera a della legge federale del 25 giugno 1982[^54] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP);
 - c.
   per le prestazioni di vecchiaia e in caso di decesso:
-  - 1. nell’ambito della previdenza per la vecchiaia e per i superstiti: la Cassa svizzera di compensazione di cui all’articolo 113 dell’ordinanza del 31 ottobre 1947[^54] sull’assicurazione per la vecchiaia e per i superstiti (OAVS),
+  - 1. nell’ambito della previdenza per la vecchiaia e per i superstiti: la Cassa svizzera di compensazione di cui all’articolo 113 dell’ordinanza del 31 ottobre 1947[^55] sull’assicurazione per la vecchiaia e per i superstiti (OAVS),
   - 2. nell’ambito della previdenza professionale: il fondo di garanzia;
-- d. per le prestazioni in caso di infortuni sul lavoro e malattie professionali: l’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI/Suva) di cui all’articolo 61 della legge federale del 20 marzo 1981[^55] sull’assicurazione contro gli infortuni;
-- e. per le prestazioni in caso di disoccupazione: l’ufficio di compensazione dell’assicurazione contro la disoccupazione di cui all’articolo 83 LADI[^56];
+- d. per le prestazioni in caso di infortuni sul lavoro e malattie professionali: l’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI/Suva) di cui all’articolo 61 della legge federale del 20 marzo 1981[^56] sull’assicurazione contro gli infortuni;
+- e. per le prestazioni in caso di disoccupazione: l’ufficio di compensazione dell’assicurazione contro la disoccupazione di cui all’articolo 83 LADI[^57];
 - f. per le prestazioni familiari: l’UFAS;
 - g. per la determinazione della legislazione applicabile: l’UFAS.
 
@@ -487,7 +487,7 @@ Gli organismi di collegamento secondo l’articolo 75*a* LPGA sono:
 
 Le istituzioni competenti secondo l’articolo 75*a* LPGA sono:
 
-- a. per le prestazioni in caso di malattia e maternità, ad eccezione dell’indennità di maternità: l’assicuratore secondo la LAMal[^57];
+- a. per le prestazioni in caso di malattia e maternità, ad eccezione dell’indennità di maternità: l’assicuratore secondo la LAMal[^58];
 - b.
   per le prestazioni d’invalidità:
   - 1.
@@ -510,21 +510,21 @@ Le istituzioni competenti secondo l’articolo 75*a* LPGA sono:
   per le prestazioni in caso di infortuni sul lavoro e malattie professionali:
   - 1. per i lavoratori dipendenti: l’assicuratore contro gli infortuni cui è affiliato il datore di lavoro,
   - 2. per i lavoratori indipendenti: l’assicuratore contro gli infortuni presso cui è assicurata la persona interessata;
-- f. per le prestazioni in caso di disoccupazione: la cassa di disoccupazione scelta dal disoccupato e il competente ufficio regionale di collocamento di cui all’articolo 85*b* LADI[^58];
+- f. per le prestazioni in caso di disoccupazione: la cassa di disoccupazione scelta dal disoccupato e il competente ufficio regionale di collocamento di cui all’articolo 85*b* LADI[^59];
 - g.
   per le prestazioni familiari:
-  - 1. secondo la legge del 24 marzo 2006[^59] sugli assegni familiari (LAFam): le casse di compensazione per assegni familiari di cui all’articolo 14 LAFam,
-  - 2. secondo la legge federale del 20 giugno 1952[^60] sugli assegni familiari nell’agricoltura: la cassa di compensazione AVS;
-- h. per l’esecuzione di crediti esteri in Svizzera: l’Ufficio centrale di compensazione (UCC) di cui all’articolo 71 della legge federale del 20 dicembre 1946[^61] sull’assicurazione per la vecchiaia e per i superstiti (LAVS);
+  - 1. secondo la legge del 24 marzo 2006[^60] sugli assegni familiari (LAFam): le casse di compensazione per assegni familiari di cui all’articolo 14 LAFam,
+  - 2. secondo la legge federale del 20 giugno 1952[^61] sugli assegni familiari nell’agricoltura: la cassa di compensazione AVS;
+- h. per l’esecuzione di crediti esteri in Svizzera: l’Ufficio centrale di compensazione (UCC) di cui all’articolo 71 della legge federale del 20 dicembre 1946[^62] sull’assicurazione per la vecchiaia e per i superstiti (LAVS);
 - i. per la determinazione della legislazione applicabile: la cassa di compensazione AVS.
 
 ###### Art. 17d Istituzioni competenti per l’assistenza reciproca
 
 <sup>1</sup>
 
-Le istituzioni competenti per l’assistenza reciproca ai sensi degli atti giuridici dell’Unione europea menzionati nell’allegato II sezione A punti 1–4 dell’Accordo del 21 giugno 1999[^62] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella loro versione vincolante per la Svizzera, sono:
+Le istituzioni competenti per l’assistenza reciproca ai sensi degli atti giuridici dell’Unione europea menzionati nell’allegato II sezione A punti 1–4 dell’Accordo del 21 giugno 1999[^63] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella loro versione vincolante per la Svizzera, sono:
 
-- a. per le prestazioni in caso di malattia e maternità: l’istituzione comune di cui all’articolo 18 LAMal[^63], se non è già istituzione competente per l’assistenza reciproca secondo l’articolo 19 OAMal[^64];
+- a. per le prestazioni in caso di malattia e maternità: l’istituzione comune di cui all’articolo 18 LAMal[^64], se non è già istituzione competente per l’assistenza reciproca secondo l’articolo 19 OAMal[^65];
 - b. per le prestazioni in caso di infortuni sul lavoro e malattie professionali: la Suva.
 
 <sup>2</sup> Assumono i compiti di cui al capoverso 1 anche nell’ambito di altre convenzioni internazionali di sicurezza sociale.
@@ -614,7 +614,7 @@ Se le istituzioni sono connesse al punto d’accesso elettronico tramite un’in
 
 # Capitolo 4: Altre disposizioni
 
-###### Art. 18[^65] Lavoro considerevole nell’ambito dell’assistenza giudiziaria e amministrativa (art. 32 LPGA)
+###### Art. 18[^66] Lavoro considerevole nell’ambito dell’assistenza giudiziaria e amministrativa (art. 32 LPGA)
 
 <sup>1</sup>
 
@@ -625,11 +625,11 @@ L’assistenza giudiziaria e amministrativa è rimborsata se:
 
 <sup>2</sup> Nei casi di cui all’articolo 32 capoverso 3 LPGA, l’organo che ha ricevuto la richiesta di comunicazione di dati può riscuotere un emolumento, se tale comunicazione richiede un lavoro considerevole o in caso di richieste sistematiche.
 
-###### Art. 18a[^66] Applicabilità dell’ordinanza generale sugli emolumenti
+###### Art. 18a[^67] Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^67] sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^68] sugli emolumenti.
 
-###### Art. 18b[^68] Disposizioni transitorie della modifica del 7 giugno 2019
+###### Art. 18b[^69] Disposizioni transitorie della modifica del 7 giugno 2019
 
 <sup>1</sup> In caso di inadempimento della condizione in materia di formazione e formazione continua di cui all’articolo 7*b* capoverso 1 lettera e, l’autorizzazione può essere rilasciata per due anni, entro sei mesi dall’entrata in vigore della modifica del 7 giugno 2019, se il richiedente adempie tutte le altre condizioni di autorizzazione e se nei sette anni precedenti l’entrata in vigore della modifica del 7 giugno 2019 ha svolto almeno 20 incarichi di sorveglianza di persone per conto di assicuratori sociali.
 
@@ -639,7 +639,7 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-# Disposizione transitoria della modifica del 3 novembre 2021[^69]
+# Disposizione transitoria della modifica del 3 novembre 2021[^70]
 
 Se è necessario un certificato della SIM secondo l’articolo 7*m* capoverso 2, questo deve essere conseguito entro cinque anni dall’entrata in vigore della modifica del 3 novembre 2021.
 
@@ -654,61 +654,62 @@ Se è necessario un certificato della SIM secondo l’articolo 7*m* capoverso 2,
 [^9]: Nuovo testo giusta l’all. n. 1 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^10]: Abrogato dal n. II 1 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
 [^11]: Introdotta dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^12]: RS 311.0
-[^13]: RS 210
+[^12]: Nuovo testo giusta l’all. 10 n. II 25 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^13]: RS 330
 [^14]: RS 210
-[^15]: RS 172.041.1
-[^16]: Introdotta dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^17]: Introdotta dall’all. n. 1 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^18]: RS 831.20
-[^19]: RS 811.112.0
-[^20]: RS 811.11
-[^21]: Vedi anche la disp. trans. della mod. del 3 nov. 2021 alla fine del presente testo.
-[^22]: RS 832.102
-[^23]: Nuovo testo giusta il n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^24]: Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^15]: RS 210
+[^16]: RS 172.041.1
+[^17]: Introdotta dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^18]: Introdotta dall’all. n. 1 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^19]: RS 831.20
+[^20]: RS 811.112.0
+[^21]: RS 811.11
+[^22]: Vedi anche la disp. trans. della mod. del 3 nov. 2021 alla fine del presente testo.
+[^23]: RS 832.102
+[^24]: Nuovo testo giusta il n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
 [^25]: Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^26]: Originario art. 8.
-[^27]: Nuovo testo giusta il n. II dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^28]: RS 235.1
-[^29]: RS 935.61
-[^30]: Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^31]: Nuovo testo giusta il n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^32]: RS 172.041.0
-[^33]: RS 235.11
-[^34]: Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^35]: Originario art. 9a. Introdotto dal n. II dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^36]: Nuovo testo giusta il n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^37]: RS 837.0
-[^38]: RS 832.30
-[^39]: Introdotta dal n. II dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
-[^40]: Nuovo testo giusta il n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^41]: [RU 2006 5305. RU 2008 2209 art. 22]. Vedi ora: l’O del 21 feb. 2008 (RS 173.320.2).
-[^42]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
-[^43]: RS 837.0
-[^44]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^45]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
+[^26]: Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^27]: Originario art. 8.
+[^28]: Nuovo testo giusta il n. II dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^29]: RS 235.1
+[^30]: RS 935.61
+[^31]: Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^32]: Nuovo testo giusta il n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^33]: RS 172.041.0
+[^34]: RS 235.11
+[^35]: Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^36]: Originario art. 9a. Introdotto dal n. II dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^37]: Nuovo testo giusta il n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^38]: RS 837.0
+[^39]: RS 832.30
+[^40]: Introdotta dal n. II dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
+[^41]: Nuovo testo giusta il n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^42]: [RU 2006 5305. RU 2008 2209 art. 22]. Vedi ora: l’O del 21 feb. 2008 (RS 173.320.2).
+[^43]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
+[^44]: RS 837.0
+[^45]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^46]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
-[^47]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
-[^48]: RS 837.0
-[^49]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale, nella versione vincolante per la Svizzera secondo l’Allegato II all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (RS 0.142.112.681) (una versione consolidata non vincolante di questo regolamento è pubblicata nella RS [RS 0.831.109.268.1]) e nella versione vincolante per la Svizzera secondo l’appendice 2 dell’allegato K della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) (RS 0.632.31).
-[^50]: RS 832.10
-[^51]: RS 832.102
-[^52]: RS 831.20
-[^53]: RS 831.40
-[^54]: RS 831.101
-[^55]: RS 832.20
-[^56]: RS 837.0
-[^57]: RS 832.10
-[^58]: RS 837.0
-[^59]: RS 836.2
-[^60]: RS 836.1
-[^61]: RS 831.10
-[^62]: RS 0.142.112.681
-[^63]: RS 832.10
-[^64]: RS 832.102
-[^65]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
-[^66]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
-[^67]: RS 172.041.1
-[^68]: Originario art. 18a. Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
-[^69]: RU 2021 706
+[^47]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
+[^48]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
+[^49]: RS 837.0
+[^50]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale, nella versione vincolante per la Svizzera secondo l’Allegato II all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (RS 0.142.112.681) (una versione consolidata non vincolante di questo regolamento è pubblicata nella RS [RS 0.831.109.268.1]) e nella versione vincolante per la Svizzera secondo l’appendice 2 dell’allegato K della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) (RS 0.632.31).
+[^51]: RS 832.10
+[^52]: RS 832.102
+[^53]: RS 831.20
+[^54]: RS 831.40
+[^55]: RS 831.101
+[^56]: RS 832.20
+[^57]: RS 837.0
+[^58]: RS 832.10
+[^59]: RS 837.0
+[^60]: RS 836.2
+[^61]: RS 836.1
+[^62]: RS 831.10
+[^63]: RS 0.142.112.681
+[^64]: RS 832.10
+[^65]: RS 832.102
+[^66]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
+[^67]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
+[^68]: RS 172.041.1
+[^69]: Originario art. 18a. Introdotto dal n. I dell’O del 7 giu. 2019, in vigore dal 1° ott. 2019 (RU 2019 2833).
+[^70]: RU 2021 706
