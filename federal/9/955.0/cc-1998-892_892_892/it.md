@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Legge federale del 10 ottobre 1997 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Legge sul riciclaggio di denaro, LRD)"
 short: "LRD"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230101-it-xml-5.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230123/it/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230123-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>relativa alla lotta contro il riciclaggio di denaro<br>e il fi
 
 (Legge sul riciclaggio di denaro, LRD)[^1]
 
-del 10 ottobre 1997 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
+del 10 ottobre 1997 (Stato 23 gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -713,45 +713,45 @@ Per svolgere i suoi compiti, l’Ufficio di comunicazione può verificare, media
 
 - a. registro nazionale di polizia;
 - b. sistema d’informazione centrale sulla migrazione;
-- c. casellario giudiziale informatizzato;
+- c.[^208] casellario giudiziale informatizzato VOSTRA;
 - d. sistema per il trattamento dei dati relativi alla protezione dello Stato;
 - e. sistema di gestione delle persone, degli atti e delle pratiche nel settore dell’assistenza giudiziaria internazionale in materia penale.
 
-<sup>2</sup> L’accesso a ulteriori informazioni è disciplinato dalle disposizioni applicabili a ciascun sistema d’informazione.
+<sup>2</sup> L’accesso a ulterior955.0i informazioni è disciplinato dalle disposizioni applicabili a ciascun sistema d’informazione.
 
 # Capitolo 6: Disposizioni penali e rimedi giuridici
 
-###### Art. 36[^208]
+###### Art. 36[^209]
 
-###### Art. 37[^209] Violazione dell’obbligo di comunicazione
+###### Art. 37[^210] Violazione dell’obbligo di comunicazione
 
 <sup>1</sup> È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente, viola l’obbligo di comunicazione previsto dall’articolo 9.
 
 <sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 150 000 franchi.
 
-<sup>3</sup> ...[^210]
+<sup>3</sup> ...[^211]
 
-###### Art. 38[^211] Violazione dell’obbligo di verifica
+###### Art. 38[^212] Violazione dell’obbligo di verifica
 
 <sup>1</sup> Il commerciante che viola intenzionalmente l’obbligo di cui all’articolo 15 di incaricare un’impresa di revisione è punito con la multa sino a 100 000 franchi.
 
 ## <sup>2</sup> Se ha agito per negligenza, è punito con la multa sino a 10 000 franchi.
 
-###### Art. 39 e 40[^212]
+###### Art. 39 e 40[^213]
 
 # Capitolo 7: Disposizioni finali
 
-###### Art. 41[^213] Attuazione
+###### Art. 41[^214] Attuazione
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni necessarie all’attuazione della presente legge.
 
-<sup>2</sup> Può autorizzare la FINMA, la CFCG, il DFGP e l’UDSC a emanare disposizioni di esecuzione negli ambiti di portata ridotta, segnatamente negli ambiti prevalentemente tecnici.[^214]
+<sup>2</sup> Può autorizzare la FINMA, la CFCG, il DFGP e l’UDSC a emanare disposizioni di esecuzione negli ambiti di portata ridotta, segnatamente negli ambiti prevalentemente tecnici.[^215]
 
-###### Art. 42[^215] Disposizione transitoria della modifica del 15 giugno 2018
+###### Art. 42[^216] Disposizione transitoria della modifica del 15 giugno 2018
 
 <sup>1</sup> Gli intermediari finanziari di cui all’articolo 2 capoverso 3 che all’entrata in vigore della modifica del 15 giugno 2018 dispongono di un’autorizzazione della FINMA secondo il previgente articolo 14, devono affiliarsi a un organismo di autodisciplina riconosciuto. Devono presentare una richiesta di affiliazione entro un anno da tale entrata in vigore. Possono proseguire la loro attività fino alla decisione concernente la richiesta.
 
-<sup>2</sup> Ai saggiatori del commercio e alle società del gruppo secondo la LCMP[^216] si applicano le disposizioni finali di tale legge.[^217]
+<sup>2</sup> Ai saggiatori del commercio e alle società del gruppo secondo la LCMP[^217] si applicano le disposizioni finali di tale legge.[^218]
 
 ###### Art. 43 Modifica del diritto vigente
 
@@ -763,7 +763,7 @@ Per svolgere i suoi compiti, l’Ufficio di comunicazione può verificare, media
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 1998[^218]
+Data dell’entrata in vigore: 1° aprile 1998[^219]
 
 [^1]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
 [^2]: RS 101
@@ -972,14 +972,15 @@ Data dell’entrata in vigore: 1° aprile 1998[^218]
 [^205]: RS 935.51
 [^206]: Nuovo testo giusta l’all. n. II 8 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
 [^207]: Introdotto dall’all. 1 n. 9 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^208]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^209]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^210]: Abrogato dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^211]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^212]: Abrogati dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^213]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° gen. 2010 (RU 2009 361 6401; FF 2007 5687).
-[^214]: Nuovo testo giusta l’all. 2 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^215]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^216]: RS 941.31
-[^217]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
-[^218]: DCF del 16 mar. 1998.
+[^208]: Nuovo testo giusta l’all. 1 n. 14 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^209]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^210]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^211]: Abrogato dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^212]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^213]: Abrogati dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^214]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° gen. 2010 (RU 2009 361 6401; FF 2007 5687).
+[^215]: Nuovo testo giusta l’all. 2 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^216]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^217]: RS 941.31
+[^218]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
+[^219]: DCF del 16 mar. 1998.

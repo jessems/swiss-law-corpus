@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Federal Act of 10 October 1997 on Combating Money Laundering and Terrorist Financing in the Financial Sector (Anti-Money Laundering Act, AMLA)"
 short: "AMLA"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230101-en-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230123/en/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230123-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Combating Money Laundering and<br>Terrorist Financing
 
 (Anti-Money Laundering Act, AMLA)<sup>[^1]</sup>
 
-of 10 October 1997 (Status as of 1 January 2023)
+of 10 October 1997 (Status as of 23 January 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -464,13 +464,12 @@ It must notify the responsible prosecution authority immediately if it has reaso
 
 - a.[^143] an offence as defined in Articles 260<sup>ter</sup> Number 1, 305<sup>bis</sup> or 305<sup>ter</sup> SCC[^144] has been committed;
 - b.[^145] assets are the proceeds of a felony or an aggravated tax misdemeanour under Article 305<sup>bis</sup> number 1<sup>bis</sup> SCC;
-
 - c.[^146] assets are subject to the power of disposal of a criminal or terrorist organisation; or
 - d. assets serve the financing of terrorism (Art. 260<sup>quinquies</sup> para. 1 SCC).[^147]
 
 <sup>5</sup> If it transmits the information reported by a financial intermediary under Article 9 paragraph 1 letter a of this Act or under Article 305<sup>ter</sup> paragraph 2 of the SCC to a prosecution authority, it shall inform the financial intermediary thereof, provided the financial intermediary has not terminated the business relationship in accordance with Article 9*b*.[^148]
 
-<sup>6</sup> ...[^149]
+<sup>6</sup> ….[^149]
 
 ## Section 5 Self-Regulatory Organisations
 
@@ -701,7 +700,7 @@ In order to fulfil its duties, the Reporting Office may by means of a computeris
 
 - a. the National Police Index;
 - b. the Central Migration Information System;
-- c. the automated Register of Convictions;
+- c.[^206] the Register of Criminal Records Information System VOSTRA;
 - d. the State Security Information System;
 - e. the person, file and case management system used in the field of mutual assistance in criminal matters.
 
@@ -709,37 +708,37 @@ In order to fulfil its duties, the Reporting Office may by means of a computeris
 
 # Chapter 6 Criminal Provisions and Procedure
 
-###### Art. 36[^206]
+###### Art. 36[^207]
 
-###### Art. 37[^207] Violation of the duty to report
+###### Art. 37[^208] Violation of the duty to report
 
 <sup>1</sup> Any person who fails to comply with the duty to report in terms of Article 9 shall be liable to a fine not exceeding 500,000 francs.
 
 <sup>2</sup> If the offender acts through negligence, he or she shall be liable to a fine not exceeding 150,000 francs.
 
-<sup>3</sup> ...[^208]
+<sup>3</sup> ...[^209]
 
-###### Art. 38[^209] Violation of the duty to verify
+###### Art. 38[^210] Violation of the duty to verify
 
 <sup>1</sup> Any dealer that wilfully violates the duty under Article 15 to appoint an audit firm shall be liable to a fine not exceeding 100,000 francs.
 
 <sup>2</sup> If the dealer acts through negligence, it shall be liable to a fine not exceeding 10,000 francs.
 
-###### Art. 39 and 40[^210]
+###### Art. 39 and 40[^211]
 
 # Chapter 7 Final Provisions
 
-###### Art. 41[^211] Implementation
+###### Art. 41[^212] Implementation
 
 <sup>1</sup> The Federal Council shall issue the provisions required for the implementation of this Act.
 
-<sup>2</sup> It may authorise FINMA, the FGB, the FDJP and the FOCBS to issue implementing provisions on matters of limited scope and in particular on matters of a primarily technical nature.[^212]
+<sup>2</sup> It may authorise FINMA, the FGB, the FDJP and the FOCBS to issue implementing provisions on matters of limited scope and in particular on matters of a primarily technical nature.[^213]
 
-###### Art. 42[^213] Transitional provision to the Amendment of 15 June 2018
+###### Art. 42[^214] Transitional provision to the Amendment of 15 June 2018
 
 <sup>1</sup> Financial intermediaries as defined in Article 2 paragraph 3 which at the time of the entry into force of the amendment to this Act of 15 June 2018 have FINMA authorisation in accordance with Article 14 must join a recognised self-regulatory organisation. They must submit their request within one year. They may continue to perform their activity until a decision has been made concerning their request.
 
-<sup>2</sup> The final provisions of the PMCA[^214] apply to trade assayers and group companies subject to the PMCA.[^215]
+<sup>2</sup> The final provisions of the PMCA[^215] apply to trade assayers and group companies subject to the PMCA.[^216]
 
 ###### Art. 43 Amendment of current legislation
 
@@ -751,7 +750,7 @@ Relevant to the French Text only
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-Commencement Date: 1 April 1998[^216]
+Commencement Date: 1 April 1998[^217]
 
 [^1]: Amended by No I 7 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^2]: SR 101
@@ -958,14 +957,15 @@ Commencement Date: 1 April 1998[^216]
 [^203]: Amended by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
 [^204]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^205]: Inserted by Annex 1 No 9 of the FA of 13 June 2008 on Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^206]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^207]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^208]: Repealed by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^209]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^210]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^211]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
-[^212]: Amended by Annex 2 No 1 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^213]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^214]: SR 941.31
-[^215]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^216]: FCD of 16 March 1998.
+[^206]: Amended by Annex 1 No 14 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^207]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^208]: Amended by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^209]: Repealed by Annex No 12 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^210]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^211]: Repealed by Annex No 17 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^212]: Amended by No I 4 of the FA of 3 Oct. 2008 on the Implementation of the revised Recommendations of the Financial Action Task Force, in force since 1 Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
+[^213]: Amended by Annex 2 No 1 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^214]: Amended by Annex No II 15 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^215]: SR 941.31
+[^216]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^217]: FCD of 16 March 1998.

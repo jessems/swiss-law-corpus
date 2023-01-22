@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereigesetz, GwG)"
 short: "GwG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230101-de-xml-5.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230123/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230123-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bekämpfung der Geldwäscherei und der <br>Terrorismus
 
 (Geldwäschereigesetz, GwG)[^1]
 
-vom 10. Oktober 1997 (Stand am 1. Januar 2023)
+vom 10. Oktober 1997 (Stand am 23. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -698,7 +698,7 @@ Zur Erfüllung ihrer Aufgaben kann die Meldestelle mittels Abrufverfahren überp
 
 - a. nationaler Polizeiindex;
 - b. zentrales Migrationsinformationssystem;
-- c. automatisiertes Strafregister;
+- c.[^206] Strafregister-Informationssystem VOSTRA;
 - d. Staatsschutz-Informations-System;
 - e. Personen-, Akten- und Geschäftsverwaltungssystem im Bereich der Rechtshilfe für Strafsachen.
 
@@ -706,37 +706,37 @@ Zur Erfüllung ihrer Aufgaben kann die Meldestelle mittels Abrufverfahren überp
 
 # 6. Kapitel: Strafbestimmungen und Rechtspflege
 
-###### Art. 36[^206]
+###### Art. 36[^207]
 
-###### Art. 37[^207] Verletzung der Meldepflicht
+###### Art. 37[^208] Verletzung der Meldepflicht
 
 <sup>1</sup> Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich die Meldepflicht nach Artikel 9 verletzt.
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
 
-<sup>3</sup> …[^208]
+<sup>3</sup> …[^209]
 
-###### Art. 38[^209] Verletzung der Prüfpflicht
+###### Art. 38[^210] Verletzung der Prüfpflicht
 
 <sup>1</sup> Eine Händlerin oder ein Händler, die oder der vorsätzlich die Pflicht nach Artikel 15 verletzt, ein Revisionsunternehmen zu beauftragen, wird mit Busse bis zu 100 000 Franken bestraft.
 
 <sup>2</sup> Handelt sie oder er fahrlässig, so wird sie oder er mit Busse bis zu 10 000 Franken bestraft.
 
-###### Art. 39 und 40[^210]
+###### Art. 39 und 40[^211]
 
 # 7. Kapitel: Schlussbestimmungen
 
-###### Art. 41[^211] Vollzug
+###### Art. 41[^212] Vollzug
 
 <sup>1</sup> Der Bundesrat erlässt die zur Umsetzung dieses Gesetzes notwendigen Bestimmungen.
 
-<sup>2</sup> Er kann die FINMA, die ESBK, das EJPD sowie das BAZG ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.[^212]
+<sup>2</sup> Er kann die FINMA, die ESBK, das EJPD sowie das BAZG ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.[^213]
 
-###### Art. 42[^213] Übergangsbestimmung zur Änderung vom 15. Juni 2018
+###### Art. 42[^214] Übergangsbestimmung zur Änderung vom 15. Juni 2018
 
 <sup>1</sup> Finanzintermediäre nach Artikel 2 Absatz 3, die bei Inkrafttreten der Änderung vom 15. Juni 2018 über eine Bewilligung der FINMA gemäss Artikel 14 des bisherigen Rechts verfügen, müssen sich neu einer anerkannten Selbstregulierungsorganisation anschliessen. Sie müssen das Gesuch innert eines Jahres ab Inkrafttreten dieser Änderung stellen. Bis zum Entscheid über das Gesuch können sie ihre Tätigkeit fortführen.
 
-<sup>2</sup> Für Handelsprüfer und Gruppengesellschaften, die unter das EMKG[^214] fallen, gelten die Schlussbestimmungen des EMKG.[^215]
+<sup>2</sup> Für Handelsprüfer und Gruppengesellschaften, die unter das EMKG[^215] fallen, gelten die Schlussbestimmungen des EMKG.[^216]
 
 ###### Art. 43 Änderung bisherigen Rechts
 
@@ -748,7 +748,7 @@ Betrifft nur den französischen Text.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 1998[^216]
+Datum des Inkrafttretens: 1. April 1998[^217]
 
 [^1]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^2]: SR 101
@@ -955,14 +955,15 @@ Datum des Inkrafttretens: 1. April 1998[^216]
 [^203]: Fassung gemäss Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
 [^204]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^205]: Eingefügt durch Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Infor‑ mationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^206]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^207]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^208]: Aufgehoben durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^209]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^210]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^211]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
-[^212]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^213]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^214]: SR 941.31
-[^215]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^216]: BRB vom 16. März 1998
+[^206]: Fassung gemäss Anhang 1 Ziff. 14 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^207]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^208]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^209]: Aufgehoben durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^210]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^211]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^212]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
+[^213]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^214]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^215]: SR 941.31
+[^216]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^217]: BRB vom 16. März 1998
