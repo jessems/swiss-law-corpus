@@ -4,8 +4,8 @@ sr: "221.218.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/493"
 title: "Verordnung vom 10. November 1999 über die berufsmässige Vermittlung von Personen aus dem Ausland oder ins Ausland zu Ehe oder fester Partnerschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/493/20070101/de/xml/fedlex-data-admin-ch-eli-cc-1999-493-20070101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/493/20230123/de/xml/fedlex-data-admin-ch-eli-cc-1999-493-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die berufsmässige Vermittlung von Personen <br>aus dem Ausland oder ins Ausland zu Ehe oder fester <br>Partnerschaft
 
-vom 10. November 1999 (Stand am 1. Januar 2007)
+vom 10. November 1999 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -69,7 +69,7 @@ Aus dem Bewilligungsgesuch müssen hervorgehen:
 
 Dem Bewilligungsgesuch sind beizulegen:
 
-- a. der Strafregisterauszug für die gesuchstellende Person und für die Personen, die für die Vermittlung verantwortlich sind;
+- a.[^2] der Privatauszug aus dem Strafregister-Informationssystem VOSTRA für die gesuchstellende Person und für die Personen, die für die Vermittlung verantwortlich sind;
 - b. eine Erklärung, dass bei der gesuchstellenden Person, bei den für die Vermittlung verantwortlichen Personen und ihren Hilfspersonen keine Unvereinbarkeit im Sinne von Artikel 4 vorliegt;
 - c. eine Erklärung der für die Vermittlung verantwortlichen Personen, dass sie die jeweiligen ausländerrechtlichen Vorschriften, namentlich diejenigen über die Einreise und den Aufenthalt in der Schweiz, kennen.
 
@@ -78,7 +78,7 @@ Dem Bewilligungsgesuch sind beizulegen:
 Die Bewilligung wird erteilt, wenn:
 
 - a. das Bewilligungsgesuch den Anforderungen von Artikel 5 entspricht;
-- b. auf Grund des Bewilligungsgesuchs und der beigelegten Dokumente, namentlich der Strafregisterauszüge, anzunehmen ist, dass die Vermittlungstätigkeit sorgfältig und rechtmässig sein wird;
+- b.[^3] auf Grund des Bewilligungsgesuchs und der beigelegten Dokumente, namentlich der Privatauszüge aus dem Strafregister-Informationssystem VOSTRA, anzunehmen ist, dass die Vermittlungstätigkeit sorgfältig und rechtmässig sein wird;
 - c. die Kaution nach Artikel 8 Absatz 2 geleistet worden ist.
 
 ###### Art. 7 Dauer und Umfang der Bewilligung
@@ -175,7 +175,7 @@ Jede Verfügung und jeder rechtskräftige Entscheid über eine Bewilligung (Erte
 
 <sup>4</sup> Die Einstellung der Geschäftstätigkeit ist der zuständigen Behörde schriftlich mitzuteilen.
 
-###### Art. 17[^2]
+###### Art. 17[^4]
 
 # 6. Abschnitt: Strafbestimmungen
 
@@ -190,7 +190,7 @@ Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>2</sup> Fahrlässige Begehung wird mit Busse bis zu 5000 Franken bestraft.
 
-<sup>3</sup> Auf Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^3] anwendbar.
+<sup>3</sup> Auf Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^5] anwendbar.
 
 <sup>4</sup> Die Strafe verjährt in fünf Jahren.
 
@@ -205,5 +205,7 @@ Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits eine Ver
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
 [^1]: SR 220
-[^2]: Aufgehoben durch Ziff. II 21 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^3]: SR 313.0
+[^2]: Fassung gemäss Anhang 10 Ziff. II 11 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^3]: Fassung gemäss Anhang 10 Ziff. II 11 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^4]: Aufgehoben durch Ziff. II 21 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^5]: SR 313.0
