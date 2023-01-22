@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Loi fédérale du 17 juin 2011 sur l'encouragement du sport et de l'activité physique (Loi sur l'encouragement du sport, LESp)"
 short: "LESp"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-460-20220101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230123-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’encouragement du sport et de l’activité physique[^1
 
 (Loi sur l’encouragement du sport, LESp)
 
-du 17 juin 2011 (Etat le 1<sup>er</sup> janvier 2022)
+du 17 juin 2011 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -115,7 +115,7 @@ Le programme «Jeunesse et sport» soutient des cours et des camps destinés à 
 
 <sup>3</sup> Si la personne a été condamnée par un jugement entré en force pour une infraction incompatible avec la fonction de cadre «Jeunesse et sport», l’OFSPO refuse ou retire le certificat.
 
-<sup>4</sup> L’OFSPO consulte les données personnelles du casier judiciaire relatives aux condamnations et aux enquêtes pénales en cours lors de l’examen de la réputation de la personne concernée.
+<sup>4</sup> L’OFSPO consulte les données personnelles du casier judiciaire selon la loi du 17 juin 2016 sur le casier judiciaire[^4] lors de l’examen de la réputation de la personne concernée.[^5]
 
 <sup>5</sup>
 
@@ -181,7 +181,7 @@ La Confédération peut soutenir la recherche scientifique dans le domaine du sp
 
 - a. offre de prestations visant à soutenir l’amélioration des performances des sportifs d’élite;
 - b. soutien de la formation et de la formation continue des entraîneurs;
-- c.[^4] création d’une formule permettant aux sportifs d’élite, ainsi qu’aux militaires engagés comme entraîneur, accompagnateur ou fonctionnaire pour le compte de sportifs d’élite, de mettre à profit le service militaire, obligatoire ou volontaire, pour améliorer leurs performances ou celles des sportifs pour le compte desquels ils sont engagés et pour participer à des compétitions.
+- c.[^6] création d’une formule permettant aux sportifs d’élite, ainsi qu’aux militaires engagés comme entraîneur, accompagnateur ou fonctionnaire pour le compte de sportifs d’élite, de mettre à profit le service militaire, obligatoire ou volontaire, pour améliorer leurs performances ou celles des sportifs pour le compte desquels ils sont engagés et pour participer à des compétitions.
 
 <sup>3</sup> La Confédération peut encourager des offres permettant de concilier sport et études.
 
@@ -217,9 +217,9 @@ La Confédération peut soutenir la recherche scientifique dans le domaine du sp
 
 <sup>1</sup> Les unités administratives de la Confédération, l’Institut suisse des produits thérapeutiques, les organes cantonaux compétents ainsi que l’autorité compétente en matière de lutte contre le dopage visée à l’art. 19 collaborent en vue de limiter la disponibilité des produits et des méthodes de dopage.
 
-<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) communique aux autorités cantonales de poursuite pénale les observations qui l’amènent à suspecter une infraction à la présente loi.[^5]
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) communique aux autorités cantonales de poursuite pénale les observations qui l’amènent à suspecter une infraction à la présente loi.[^7]
 
-<sup>3</sup> L’OFDF est habilité, s’il suspecte une infraction à la présente loi, à retenir des produits dopants à la frontière ou dans un entrepôt douanier et à faire appel à l’autorité compétente en matière de lutte contre le dopage (art. 19). Celle-ci mène l’enquête et prend les mesures nécessaires.[^6]
+<sup>3</sup> L’OFDF est habilité, s’il suspecte une infraction à la présente loi, à retenir des produits dopants à la frontière ou dans un entrepôt douanier et à faire appel à l’autorité compétente en matière de lutte contre le dopage (art. 19). Celle-ci mène l’enquête et prend les mesures nécessaires.[^8]
 
 <sup>4</sup> L’autorité compétente en matière de lutte contre le dopage (art. 19) peut, indépendamment de toute procédure pénale, ordonner la saisie et la destruction de produits dopants ou d’objets destinés au développement ou à l’application de méthodes de dopage.
 
@@ -263,13 +263,13 @@ Le cas est grave notamment lorsque l’auteur:
 
 ###### Art. 23 Poursuite pénale
 
-<sup>1</sup> La poursuite pénale est du ressort des cantons. Les autorités cantonales de poursuite pénale peuvent associer à l’enquête l’autorité compétente en matière de lutte contre le dopage (art. 19) et l’OFDF.[^7]
+<sup>1</sup> La poursuite pénale est du ressort des cantons. Les autorités cantonales de poursuite pénale peuvent associer à l’enquête l’autorité compétente en matière de lutte contre le dopage (art. 19) et l’OFDF.[^9]
 
 <sup>2</sup> Lorsqu’un contrôle antidopage révèle l’usage d’une méthode ou d’un produit visé à l’art. 19, al. 3, l’organe ayant réalisé le contrôle en informe les autorités de poursuite pénale compétentes et leur transmet les documents en sa possession.
 
 <sup>3</sup>
 
-Conformément à l’art. 104, al. 2, du code de procédure pénale[^8], l’autorité compétente en matière de lutte contre le dopage visée à (art. 19) est reconnue comme partie et dispose par conséquent des droits suivants:
+Conformément à l’art. 104, al. 2, du code de procédure pénale[^10], l’autorité compétente en matière de lutte contre le dopage visée à (art. 19) est reconnue comme partie et dispose par conséquent des droits suivants:
 
 - a. droit de faire recours contre les ordonnances de non entrée en matière et de classement;
 - b. droit de former opposition contre les ordonnances pénales;
@@ -300,7 +300,7 @@ Dans les cas visés à l’al. 1, let. b, seules les données suivantes peuvent 
 
 <sup>4</sup> L’autorité compétente en matière de lutte contre le dopage (art. 19) veille à ce que les données qu’elle communique ne soient pas transmises à des tiers non autorisés. Elle refuse de transmettre les données lorsque des droits de la personnalité sont menacés, en particulier lorsque le destinataire n’assure pas un niveau de protection des données adéquat.
 
-## Section 3[^9] Mesures contre la manipulation des compétitions
+## Section 3[^11] Mesures contre la manipulation des compétitions
 
 ###### Art. 25a Disposition pénale
 
@@ -317,7 +317,7 @@ Dans les cas graves, le juge prononce une peine privative de liberté de cinq an
 
 ###### Art. 25b Poursuite pénale
 
-<sup>1</sup> Les autorités de poursuite pénale compétentes peuvent associer à l’instruction l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 de la loi fédérale du 29 septembre 2017 sur les jeux d’argent (LJAr)[^10].
+<sup>1</sup> Les autorités de poursuite pénale compétentes peuvent associer à l’instruction l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 de la loi fédérale du 29 septembre 2017 sur les jeux d’argent (LJAr)[^12].
 
 <sup>2</sup> En cas de soupçons de manipulation d’une compétition sportive pour laquelle des paris sont offerts, l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 LJAr informe les autorités de poursuite pénale compétentes et leur transmet tous les documents pertinents.
 
@@ -331,7 +331,7 @@ L’autorité intercantonale de surveillance et d’exécution visée à l’art
 
 ###### Art. 25c Informations
 
-<sup>1</sup> Les autorités de poursuite pénale et les autorités judiciaires compétentes informent l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 LJAr[^11] des poursuites engagées pour des infractions au sens de l’art. 25*a*, ainsi que de leurs prononcés.
+<sup>1</sup> Les autorités de poursuite pénale et les autorités judiciaires compétentes informent l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 LJAr[^13] des poursuites engagées pour des infractions au sens de l’art. 25*a*, ainsi que de leurs prononcés.
 
 <sup>2</sup> Le Conseil fédéral détermine les informations qui doivent être transmises.
 
@@ -343,7 +343,7 @@ L’autorité intercantonale de surveillance et d’exécution visée à l’art
 
 <sup>1</sup> L’OFSPO exécute les tâches qui incombent à la Confédération en vertu de la présente loi, pour autant qu’elles ne relèvent pas d’autres organes fédéraux.
 
-<sup>2</sup> Il est responsable des systèmes d’information visés par la loi fédérale du 17 juin 2011 sur les systèmes d’information de la Confédération dans le domaine du sport[^12].
+<sup>2</sup> Il est responsable des systèmes d’information visés par la loi fédérale du 17 juin 2011 sur les systèmes d’information de la Confédération dans le domaine du sport[^14].
 
 <sup>3</sup> Il gère la Haute école fédérale de sport et deux centres de cours et de formation, l’un à Macolin, l’autre à Tenero.
 
@@ -415,17 +415,17 @@ La Confédération peut refuser des aides financières ou exiger leur restitutio
 
 <sup>2</sup> Les organisations fautives peuvent se voir refuser tout nouveau soutien.
 
-<sup>3</sup> Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^13] ne sont pas applicables dans les cas visés à l’al. 1, let. c.
+<sup>3</sup> Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^15] ne sont pas applicables dans les cas visés à l’al. 1, let. c.
 
 # Chapitre 8 Dispositions finales
 
 ###### Art. 33 Abrogation du droit en vigueur
 
-La loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports[^14] est abrogée.
+La loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports[^16] est abrogée.
 
 ###### Art. 34 Modification du droit en vigueur
 
-...[^15]
+...[^17]
 
 ###### Art. 35 Dispositions transitoires
 
@@ -436,7 +436,7 @@ Jusqu’à l’entrée en vigueur de la législation sur l’aide aux hautes éc
 
 ###### Art. 36 Coordination de l’art. 367, al. 2<sup>quinquies</sup>, du code pénal avec la modification du 19 mars 2010 de la loi sur l’armée
 
-Quel que soit l’ordre dans lequel la modification du 19 mars 2010[^16] de la loi du 3 février 1995 sur l’armée[^17] et la présente modification entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 367, al. 2<sup>quinquies</sup>, CP[^18] devient l’art. 367, al. 2<sup>sexies</sup>, CP.
+Quel que soit l’ordre dans lequel la modification du 19 mars 2010[^18] de la loi du 3 février 1995 sur l’armée[^19] et la présente modification entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 367, al. 2<sup>quinquies</sup>, CP[^20] devient l’art. 367, al. 2<sup>sexies</sup>, CP.
 
 ###### Art. 37 Référendum et entrée en vigueur
 
@@ -444,24 +444,26 @@ Quel que soit l’ordre dans lequel la modification du 19 mars 2010[^16] de la l
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^19]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^21]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2009 7401
-[^4]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 19 déc. 2019 sur la protection de la population et sur la protection civile, en vigueur depuis le 1er janv. 2021 (RO 2020 4995; FF 2019 515).
-[^5]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^6]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^4]: RS 330
+[^5]: Nouvelle teneur selon l’annexe 1 ch. 9 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^6]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 19 déc. 2019 sur la protection de la population et sur la protection civile, en vigueur depuis le 1er janv. 2021 (RO 2020 4995; FF 2019 515).
 [^7]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^8]: RS 312.0
-[^9]: Introduite par le ch. II 3 de l’annexe à la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^10]: RS 935.51
-[^11]: RS 935.51
-[^12]: [RO 2012 4639. RO 2016 3541 art. 37]. Voir actuellement la LF du 19 juin 2015 (RS 415.1).
-[^13]: RS 616.1
-[^14]: [RO 1972 909, 1987 107, 1994 1390, 1995 1458, 2000 1891, 2001 2790, 2007 5779]
-[^15]: Les mod. peuvent être consultées au RO 2012 3953.
-[^16]: RO 2010 6015, 2011 487
-[^17]: RS 510.10
-[^18]: RS 311.0
-[^19]: ACF du 23 mai 2012
+[^8]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^9]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^10]: RS 312.0
+[^11]: Introduite par l’annexe ch. II 3 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^12]: RS 935.51
+[^13]: RS 935.51
+[^14]: [RO 2012 4639. RO 2016 3541 art. 37]. Voir actuellement la LF du 19 juin 2015 (RS 415.1).
+[^15]: RS 616.1
+[^16]: [RO 1972 909, 1987 107, 1994 1390, 1995 1458, 2000 1891, 2001 2790, 2007 5779]
+[^17]: Les mod. peuvent être consultées au RO 2012 3953.
+[^18]: RO 2010 6015, 2011 487
+[^19]: RS 510.10
+[^20]: RS 311.0
+[^21]: ACF du 23 mai 2012
