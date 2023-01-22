@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/352"
 title: "Loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles (LPSE)"
 short: "LPSE"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/352/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-352-20230101-fr-xml-6.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/352/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2022-352-20230123-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur les précurseurs de substances explosibles
 
 (LPSE)
 
-du 25 septembre 2020 (Etat le 1<sup>er</sup> janvier 2023)
+du 25 septembre 2020 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -223,13 +223,13 @@ Les services compétents de fedpol peuvent accéder automatiquement aux système
 - f. index national de police visé à l’art. 17 LSIP;
 - g. système de gestion des affaires et des dossiers de fedpol visé à l’art. 18 LSIP;
 - h. système d’indexation des données INDEX SRC du Service de renseignement de la Confédération (SRC) visé à l’art. 51 de la loi fédérale du 25 septembre 2015 sur le renseignement[^5];
-- i. casier judiciaire informatisé visé à l’art. 365 du code pénal (CP)[^6];
-- j. banque de données relative au refus de délivrer des autorisations, à la révocation d’autorisations et à la mise sous séquestre d’armes (DEBBWA) visée à l’art. 32*a*, al. 1, let. c, de la loi du 20 juin 1997 sur les armes (LArm)[^7];
+- i.[^6] casier judiciaire informatisé au sens de la loi du 17 juin 2016 sur le casier judiciaire[^7];
+- j. banque de données relative au refus de délivrer des autorisations, à la révocation d’autorisations et à la mise sous séquestre d’armes (DEBBWA) visée à l’art. 32*a*, al. 1, let. c, de la loi du 20 juin 1997 sur les armes (LArm)[^8];
 - k. banque de données DAWA visée à l’art. 32*a*, al. 1, let. d, LArm;
-- l. système d’information sur les documents d’identité visé à l’art. 11 de la loi du 22 juin 2001 sur les documents d’identité[^8];
-- m. système d’information visé par la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^9].
+- l. système d’information sur les documents d’identité visé à l’art. 11 de la loi du 22 juin 2001 sur les documents d’identité[^9];
+- m. système d’information visé par la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^10].
 
-<sup>2</sup> Sur demande des services compétents de fedpol, les autorités fédérales et cantonales, notamment les autorités de poursuite pénale, l’OFDF et les autorités chargées de l’exécution de la LArm et de la loi du 25 mars 1977 sur les explosifs (LExpl)[^10], leur fournissent les renseignements nécessaires pour déceler et évaluer les menaces potentielles liées aux précurseurs.
+<sup>2</sup> Sur demande des services compétents de fedpol, les autorités fédérales et cantonales, notamment les autorités de poursuite pénale, l’OFDF et les autorités chargées de l’exécution de la LArm et de la loi du 25 mars 1977 sur les explosifs (LExpl)[^11], leur fournissent les renseignements nécessaires pour déceler et évaluer les menaces potentielles liées aux précurseurs.
 
 <sup>3</sup> En cas d’événements suspects, les services compétents de fedpol peuvent collecter des données personnelles provenant aussi de sources accessibles au public.
 
@@ -242,7 +242,7 @@ fedpol peut échanger des données personnelles, y compris des données sensible
 
 ###### Art. 20 Communication de jugements pénaux et de décisions pénales
 
-Les autorités pénales de la Confédération et des cantons communiquent à fedpol les jugements pénaux et les décisions pénales rendus en vertu des art. 224 à 226 CP[^11], en vertu de la LExpl[^12] ou en vertu de la présente loi.
+Les autorités pénales de la Confédération et des cantons communiquent à fedpol les jugements pénaux et les décisions pénales rendus en vertu des art. 224 à 226 CP[^12], en vertu de la LExpl[^13] ou en vertu de la présente loi.
 
 ###### Art. 21 Système d’information
 
@@ -259,18 +259,18 @@ Le système d’information contient les informations suivantes:
 - c. les informations sur les événements suspects signalés et sur les circonstances ayant conduit à de tels signalements;
 - d. les informations sur les mesures que fedpol a prises à la suite d’événements suspects;
 - e. les enseignements tirés des informations collectées en vertu des art. 18, 19 et 29, à condition qu’ils servent à l’accomplissement des tâches prévues par la présente loi;
-- f. les jugements pénaux et les décisions pénales rendus en vertu des art. 224 à 226 CP[^13], en vertu de la LExpl[^14] ou en vertu de la présente loi ainsi que des informations sur des événements liés à des produits chimiques ou à des substances explosibles;
+- f. les jugements pénaux et les décisions pénales rendus en vertu des art. 224 à 226 CP[^14], en vertu de la LExpl[^15] ou en vertu de la présente loi ainsi que des informations sur des événements liés à des produits chimiques ou à des substances explosibles;
 - g. les décisions rendues en vertu de la présente loi;
 - h. des informations techniques liées aux précurseurs et à leur usage abusif;
 - i. des données statistiques.
 
 ###### Art. 23 Droit d’accès et de rectification
 
-<sup>1</sup> Le droit d’accès et le droit de faire rectifier les données incorrectes sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^15].
+<sup>1</sup> Le droit d’accès et le droit de faire rectifier les données incorrectes sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^16].
 
 <sup>2</sup> fedpol fournit les renseignements après consultation de l’autorité dont proviennent les données.
 
-<sup>3</sup> Les art. 8, 8*a* et 16 LSIP[^16] sont réservés s’agissant des données visées à l’art. 18, al. 1, let. b à g.
+<sup>3</sup> Les art. 8, 8*a* et 16 LSIP[^17] sont réservés s’agissant des données visées à l’art. 18, al. 1, let. b à g.
 
 ###### Art. 24 Accès en ligne au système d’information
 
@@ -278,7 +278,7 @@ Le système d’information contient les informations suivantes:
 
 Le Conseil fédéral peut autoriser les autorités suivantes à accéder en ligne au système d’information visé à l’art. 21 pour accomplir les tâches qui leur incombent:
 
-- a. les autorités chargées de l’exécution de la LArm[^17] et de la LExpl[^18], pour examiner les motifs visés aux art. 8, al. 2, LArm et 14*a*, al. 1, LExpl;
+- a. les autorités chargées de l’exécution de la LArm[^18] et de la LExpl[^19], pour examiner les motifs visés aux art. 8, al. 2, LArm et 14*a*, al. 1, LExpl;
 - b. l’OFDF et les polices de la Confédération et des cantons pour vérifier si une personne dispose d’une autorisation d’acquisition ou d’une autorisation exceptionnelle et si la remise, l’importation ou l’exportation des précurseurs visés à l’art. 3, al. 2, let. b ou c, a été saisie;
 - c. les autorités participant à l’exécution de la présente loi, notamment aux contrôles visés à l’art. 28, al. 3, dans le cadre des vérifications auxquelles elles procèdent.
 
@@ -291,14 +291,14 @@ Le Conseil fédéral peut prévoir que fedpol donne à l’OFDF, pour accomplir 
 
 ###### Art. 25 Communication automatique de données aux autorités chargées <br>de l’exécution de la loi sur les armes
 
-fedpol peut communiquer automatiquement aux autorités chargées de l’exécution de la LArm[^19] qui sont autorisées, en vertu de l’art. 24, al. 1, let. a, à accéder au système d’information, le nom des personnes:
+fedpol peut communiquer automatiquement aux autorités chargées de l’exécution de la LArm[^20] qui sont autorisées, en vertu de l’art. 24, al. 1, let. a, à accéder au système d’information, le nom des personnes:
 
 - a. qui se sont vu refuser ou retirer une autorisation d’acquisition ou une autorisation exceptionnelle du fait de motifs visés à l’art. 7, al. 2, ou à l’encontre desquelles des mesures ont été prises du fait d’événements suspects, et
 - b. qui sont enregistrées dans le système d’information relatif à l’acquisition et à la possession d’armes à feu visé à l’art. 32*a*, al. 2, LArm avec leur numéro AVS.
 
 ###### Art. 26 Utilisation du numéro AVS
 
-<sup>1</sup> fedpol et les autorités autorisées, en vertu de l’art. 24, al. 1, à accéder en ligne au système d’information sont habilités à utiliser systématiquement le numéro AVS visé à l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^20].
+<sup>1</sup> fedpol et les autorités autorisées, en vertu de l’art. 24, al. 1, à accéder en ligne au système d’information sont habilités à utiliser systématiquement le numéro AVS visé à l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^21].
 
 <sup>2</sup> Le numéro AVS est utilisé pour l’échange électronique de données avec d’autres systèmes d’information dans lesquels il est utilisé systématiquement, à condition qu’une loi fédérale le prévoie.
 
@@ -394,9 +394,9 @@ Quiconque, intentionnellement, ne se conforme pas à une décision à lui signif
 
 ###### Art. 37 Poursuite et jugement par fedpol
 
-<sup>1</sup> La poursuite et le jugement des infractions visées aux art. 31 à 36 sont régis par la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^21]. L’autorité administrative fédérale de poursuite et de jugement est fedpol.
+<sup>1</sup> La poursuite et le jugement des infractions visées aux art. 31 à 36 sont régis par la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^22]. L’autorité administrative fédérale de poursuite et de jugement est fedpol.
 
-<sup>2</sup> Lorsqu’une affaire pénale qui relève de la compétence de fedpol en vertu de l’al. 1 est également soumise à la juridiction fédérale en vertu de l’art. 23, al. 1, let. d, du code de procédure pénale[^22], les deux procédures sont jointes et confiées au Ministère public de la Confédération.
+<sup>2</sup> Lorsqu’une affaire pénale qui relève de la compétence de fedpol en vertu de l’al. 1 est également soumise à la juridiction fédérale en vertu de l’art. 23, al. 1, let. d, du code de procédure pénale[^23], les deux procédures sont jointes et confiées au Ministère public de la Confédération.
 
 <sup>3</sup>
 
@@ -417,7 +417,7 @@ La modification d’autres actes est réglée en annexe.
 
 ###### Art. 40 Coordination avec la loi fédérale du 27 septembre 2019 <br>sur les services d’identification électronique (LSIE)
 
-Quel que soit l’ordre dans lequel la présente modification de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile (LDEA)[^23] (annexe, ch. 1) et la modification de la LDEA dans le cadre de la LSIE[^24] (annexe, ch. 1), à l’entrée en vigueur du dernier des deux actes ou à leur entrée en vigueur simultanée, la disposition ci-après a la teneur suivante:
+Quel que soit l’ordre dans lequel la présente modification de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile (LDEA)[^24] (annexe, ch. 1) et la modification de la LDEA dans le cadre de la LSIE[^25] (annexe, ch. 1), à l’entrée en vigueur du dernier des deux actes ou à leur entrée en vigueur simultanée, la disposition ci-après a la teneur suivante:
 
 Art. 9, al. 1, let. c
 
@@ -435,33 +435,21 @@ Le SEM peut permettre aux autorités et services ci-après d’accéder en ligne
   - 6. de la lutte contre le blanchiment d’argent, le trafic de stupéfiants et le crime organisé,
   - 6<sup>bis</sup>. de la lutte contre l’usage abusif de précurseurs de substances explosibles,
   - 7. du contrôle des pièces de légitimation,
-  - 8. de l’attribution des données d’identification personnelle et de leur mise à jour au sens de la loi fédérale du 27 septembre 2019 sur les services d’identification électronique (LSIE)[^25],
+  - 8. de l’attribution des données d’identification personnelle et de leur mise à jour au sens de la loi fédérale du 27 septembre 2019 sur les services d’identification électronique (LSIE)[^26],
   - 9. des recherches de personnes disparues,
-  - 10. du contrôle des entrées dans le système de recherches informatisées visé à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération (LSIP)[^26];
+  - 10. du contrôle des entrées dans le système de recherches informatisées visé à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération (LSIP)[^27];
 
 ###### Art. 41 Coordination avec la loi fédérale du 25 septembre 2020 <br>sur la protection des données
 
-À l’entrée en vigueur de la loi fédérale du 25 septembre 2020 sur la protection des données[^27], la disposition ci-après la teneur suivante:
+À l’entrée en vigueur de la loi fédérale du 25 septembre 2020 sur la protection des données[^28], la disposition ci-après la teneur suivante:
 
 Art. 23, al. 1
 
-<sup>1</sup> Le droit d’accès et le droit de faire rectifier les données incorrectes sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^28].
+<sup>1</sup> Le droit d’accès et le droit de faire rectifier les données incorrectes sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^29].
 
 ###### Art. 42 Coordination avec la loi du 17 juin 2016 sur le casier judiciaire
 
-À l’entrée en vigueur de la loi du 17 juin 2016 sur le casier judiciaire[^29], les dispositions ci-après ont la teneur suivante:
-
-Art. 18, al. 1, let. i
-
-<sup>1</sup>
-
-Les services compétents de fedpol peuvent accéder automatiquement aux systèmes d’information suivants pour traiter les demandes d’autorisation d’acquisition et d’autorisation exceptionnelle, vérifier ces autorisations et traiter les signalements d’événements suspects:
-
-- i. casier judiciaire informatisé au sens de la loi du 17 juin 2016 sur le casier judiciaire[^30];
-
-Art. 367, al. 2, let. c CP (annexe, ch. 2)
-
-Sans objet ou abrogée
+…[^30]
 
 ###### Art. 43 Référendum et entrée en vigueur
 
@@ -479,37 +467,37 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^32]
+…[^32]
 
 [^1]: RS 101
 [^2]: FF 2020 153
 [^3]: RO 2021 589
 [^4]: RS 361
 [^5]: RS 121
-[^6]: RS 311.0
-[^7]: RS 514.54
-[^8]: RS 143.1
-[^9]: RS 142.51
-[^10]: RS 941.41
-[^11]: RS 311.0
-[^12]: RS 941.41
-[^13]: RS 311.0
-[^14]: RS 941.41
-[^15]: RS 235.1
-[^16]: RS 361
-[^17]: RS 514.54
-[^18]: RS 941.41
-[^19]: RS 514.54
-[^20]: RS 831.10
-[^21]: RS 313.0
-[^22]: RS 312.0
-[^23]: RS 142.51
-[^24]: FF 2019 6227. Rejeté en votation populaire du 7 mars 2021 (FF 2021 1185).
+[^6]: Teneur selon l’art. 42, en vigueur depuis le 23 janv. 2023 (RO 2022 352, 600).
+[^7]: RS 330
+[^8]: RS 514.54
+[^9]: RS 143.1
+[^10]: RS 142.51
+[^11]: RS 941.41
+[^12]: RS 311.0
+[^13]: RS 941.41
+[^14]: RS 311.0
+[^15]: RS 941.41
+[^16]: RS 235.1
+[^17]: RS 361
+[^18]: RS 514.54
+[^19]: RS 941.41
+[^20]: RS 514.54
+[^21]: RS 831.10
+[^22]: RS 313.0
+[^23]: RS 312.0
+[^24]: RS 142.51
 [^25]: FF 2019 6227. Rejeté en votation populaire du 7 mars 2021 (FF 2021 1185).
-[^26]: RS 361
-[^27]: RS 235.1; FF 2020 7397
-[^28]: RS 235.1
-[^29]: RS 330; FF 2016 4703
-[^30]: RS 330
+[^26]: FF 2019 6227. Rejeté en votation populaire du 7 mars 2021 (FF 2021 1185).
+[^27]: RS 361
+[^28]: RS 235.1; FF 2020 7397
+[^29]: RS 235.1
+[^30]: La disp. de coordination peut être consultée au RO 2022 352.
 [^31]: ACF du 25 mai 2022
 [^32]: Les mod. peuvent être consultées au RO 2022 352.
