@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Militärstrafgesetz vom 13. Juni 1927 (MStG)"
 short: "MStG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230101/de/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230101-de-xml-7.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230123/de/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230123-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Militärstrafgesetz
 
 (MStG)
 
-vom 13. Juni 1927 (Stand am 1. Januar 2023)
+vom 13. Juni 1927 (Stand am 23. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -60,7 +60,7 @@ Dem Militärstrafrecht unterstehen:
 - 6. Berufs- und Zeitmilitärs, die Angehörigen des Grenzwachtkorps sowie Personen, die nach Artikel 66 des Militärgesetzes vom 3. Februar 1995[^7] Friedensförderungsdienst leisten, während der Ausübung des Dienstes, ausserhalb des Dienstes mit Bezug auf ihre dienstlichen Pflichten und ihre dienstliche Stellung oder wenn sie die Uniform tragen;
 - 7. Zivilpersonen oder ausländische Militärpersonen, die sich schuldig machen der landesverräterischen Verletzung militärischer Geheimnisse (Art. 86), der Sabotage (Art. 86*a*), der Schwächung der Wehrkraft (Art. 94–96), der Verletzung militärischer Geheimnisse (Art. 106) oder des Ungehorsams gegen militärische und behördliche Massnahmen, die der Vorbereitung oder Durchführung der Mobilmachung der Armee oder der Wahrung des militärischen Geheimnisses dienen (Art. 107);
 - 8.[^8] Zivilpersonen oder ausländische Militärpersonen für Taten nach den Artikeln 115–179, die sie als Angestellte oder Beauftragte der Armee oder der Militärverwaltung im Zusammenwirken mit der Truppe begehen;
-- 9.[^9] Zivilpersonen und ausländische Militärpersonen, die im Ausland gegen einen Angehörigen der Schweizer Armee eine Tat nach dem sechsten Abschnitt (Art. 108 und 109) oder dem sechsten Abschnitt<sup>bis</sup> (Art. 110–114) des zweiten Teils oder nach Artikel 114*a* begehen
+- 9.[^9] Zivilpersonen und ausländische Militärpersonen, die im Ausland gegen einen Angehörigen der Schweizer Armee eine Tat nach dem sechsten Abschnitt (Art. 108 und 109) oder dem sechsten Abschnitt<sup>bis</sup> (Art. 110–114) des zweiten Teils oder nach Artikel 114*a* begehen.
 
 <sup>2</sup> Die Personen nach Absatz 1 Ziffern 1, 2, 6 und 8 unterstehen für die ganze Dauer ihres Auslandeinsatzes dem Militärstrafrecht, wenn sie im Ausland eine nach diesem Gesetz strafbare Handlung begehen.
 
@@ -3340,27 +3340,21 @@ Ist jemand mehrerer strafbarer Handlungen beschuldigt, die teils der militärisc
 
 ###### Art. 225[^338]
 
-## Fünfter Titel: Strafregister[^339]
+## Fünfter Titel: …
 
-### Strafregister
+###### Art. 226[^339]
 
-###### Art. 226[^340]
+###### Art. 227[^340]
 
-<sup>1</sup> Die Verpflichtung zur Arbeitsleistung im öffentlichen Interesse gemäss Artikel 81 Absatz 3 oder 4 sowie Disziplinarstrafen werden nicht in das Strafregister eingetragen.
+## Sechster Titel: Rehabilitationsverfahren[^341]
 
-<sup>2</sup> Im Übrigen gelten die Artikel 365–371 des Strafgesetzbuches[^341].
+### Art. 228<sup>─</sup>232[^342]
 
-###### Art. 227[^342]
-
-## Sechster Titel: Rehabilitationsverfahren[^343]
-
-### Art. 228<sup>─</sup>232[^344]
-
-## Siebter Titel:[^345] Begnadigung und Amnestie[^346]
+## Siebter Titel:[^343] Begnadigung und Amnestie[^344]
 
 ### 1. Begnadigung.
 
-#### Zulässigkeit<sup>[^347]</sup>
+#### Zulässigkeit<sup>[^345]</sup>
 
 ###### Art. 232a
 
@@ -3368,25 +3362,25 @@ Die Begnadigung ist zulässig bei allen durch rechtskräftiges Urteil ausgesproc
 
 #### Zuständigkeit
 
-###### Art. 232b[^348]
+###### Art. 232b[^346]
 
 Bei Urteilen nach dem Militärstrafgesetz wird das Recht der Begnadigung ausgeübt:
 
 - a. wenn ein Militärgericht geurteilt hat vom Bundesrat; nachdem ein General ernannt wurde, von diesem;
-- b.[^349] wenn das Bundesstrafgericht geurteilt hat, von der Bundesversammlung;
+- b.[^347] wenn das Bundesstrafgericht geurteilt hat, von der Bundesversammlung;
 - c. wenn eine kantonale Behörde geurteilt hat, von der Begnadigungsbehörde des Kantons.
 
 #### Begnadigungsgesuch
 
 ###### Art. 232c
 
-<sup>1</sup> Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetzlichen Vertreter und, mit Einwilligung des Verurteilten, von seinem Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner gestellt werden.[^350]
+<sup>1</sup> Das Begnadigungsgesuch kann vom Verurteilten, von seinem gesetzlichen Vertreter und, mit Einwilligung des Verurteilten, von seinem Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner gestellt werden.[^348]
 
 <sup>2</sup> Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit einem politischen Verbrechen oder Vergehen zusammenhängen, kann der Bundesrat oder die Kantonsregierung von sich aus das Begnadigungsverfahren aufnehmen.
 
 <sup>3</sup> Die Begnadigungsbehörde kann bestimmen, dass ein abgelehntes Begnadigungsgesuch vor Ablauf eines gewissen Zeitraumes nicht erneuert werden darf.
 
-<sup>4</sup> …[^351]
+<sup>4</sup> …[^349]
 
 #### Wirkungen
 
@@ -3400,19 +3394,19 @@ Bei Urteilen nach dem Militärstrafgesetz wird das Recht der Begnadigung ausgeü
 
 ### 2. Amnestie
 
-###### Art. 232e[^352]
+###### Art. 232e[^350]
 
 <sup>1</sup> Die Bundesversammlung kann in Strafsachen, auf die dieses Gesetz Anwendung findet, eine Amnestie gewähren.
 
 <sup>2</sup> Durch die Amnestie wird die strafrechtliche Verfolgung bestimmter Taten oder Kategorien von Tätern ausgeschlossen und der Erlass entsprechender Strafen ausgesprochen.
 
-## Achter Titel: Ergänzende Bestimmungen und Schlussbestimmungen[^353]
+## Achter Titel: Ergänzende Bestimmungen und Schlussbestimmungen[^351]
 
-###### Art. 233[^354]
+###### Art. 233[^352]
 
 ### Verweisung auf aufgehobene <br>Bestimmungen
 
-###### Art. 234[^355]
+###### Art. 234[^353]
 
 Wird in Bundesvorschriften auf Bestimmungen verwiesen, die durch dieses Gesetz geändert oder aufgehoben werden, so sind diese Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
@@ -3422,8 +3416,8 @@ Wird in Bundesvorschriften auf Bestimmungen verwiesen, die durch dieses Gesetz g
 
 Vorbehalten bleiben:
 
-- 1. die Strafbestimmungen der Verordnung vom 7. Dezember 1925[^356] über das militärische Kontrollwesen, die Strafbestimmungen des Bundesgesetzes vom 28. Juni 1878[^357] über den Militärpflichtersatz, und andere Bestimmungen des militärpolizeilichen Übertretungsrechtes;
-- 2.[^358] das Disziplinarstrafrecht der Angehörigen des Grenzwachtkorps.
+- 1. die Strafbestimmungen der Verordnung vom 7. Dezember 1925[^354] über das militärische Kontrollwesen, die Strafbestimmungen des Bundesgesetzes vom 28. Juni 1878[^355] über den Militärpflichtersatz, und andere Bestimmungen des militärpolizeilichen Übertretungsrechtes;
+- 2.[^356] das Disziplinarstrafrecht der Angehörigen des Grenzwachtkorps.
 
 ### Dem Militärstrafrecht unterstelltes Personal
 
@@ -3433,7 +3427,7 @@ Vorbehalten bleiben:
 
 <sup>2</sup> Auf die dem Militärstrafrecht unterstellten Beamten, Angestellten und Arbeiter finden die Bestimmungen des ersten bis vierten Abschnittes des zweiten Teils des ersten Buchs dieses Gesetzes entsprechende Anwendung.
 
-###### Art. 236a[^359]
+###### Art. 236a[^357]
 
 ### Inkrafttreten
 
@@ -3441,29 +3435,25 @@ Vorbehalten bleiben:
 
 Dieses Gesetz tritt mit dem 1. Januar 1928 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 23. März 1979[^360]
+# Schlussbestimmungen der Änderung vom 23. März 1979[^358]
 
-<sup>1</sup> Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach den Artikeln 215, 216 Ziffer 2 und 217 Absatz 2.[^361]
+<sup>1</sup> Das Verhältnis der neuen Bestimmungen zum bisherigen Recht bestimmt sich nach den Artikeln 215, 216 Ziffer 2 und 217 Absatz 2.[^359]
 
 <sup>2</sup> Wehrmänner, gegen die vor dem Inkrafttreten dieses Gesetzes eine militärgerichtliche Voruntersuchung eröffnet worden ist, bleiben für die betreffende strafbare Handlung dem Militärstrafrecht unterstellt, auch wenn nach dem neuen Recht das bürgerliche Strafrecht anwendbar wäre.
 
-# Schlussbestimmungen der Änderung vom 21. März 2003[^362]
+# Schlussbestimmungen der Änderung vom 21. März 2003[^360]
 
 1. Vollzug von Strafen
 
-<sup>1</sup> Artikel 40 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem Recht angeordnet wurde, anwendbar. Das Gericht kann anstelle der Freiheitsstrafe eine Geldstrafe (Art. 28–30) oder gemeinnützige Arbeit (Art. 31–33) anordnen.[^363]
+<sup>1</sup> Artikel 40 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem Recht angeordnet wurde, anwendbar. Das Gericht kann anstelle der Freiheitsstrafe eine Geldstrafe (Art. 28–30) oder gemeinnützige Arbeit (Art. 31–33) anordnen.[^361]
 
-<sup>2</sup> Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-Art. 38[^364]) und Landesverweisung auf Grund eines Strafurteils (alt-Art. 40[^365]) sind mit Inkrafttreten dieses Gesetzes aufgehoben.
+<sup>2</sup> Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-Art. 38[^362]) und Landesverweisung auf Grund eines Strafurteils (alt-Art. 40[^363]) sind mit Inkrafttreten dieses Gesetzes aufgehoben.
 
-<sup>3</sup> Die Bestimmungen des Strafgesetzbuches[^366] über den Vollzug von Freiheitsstrafen (Art. 74–85, 91, 92 des Strafgesetzbuches) sowie über die Bewährungshilfe, die Weisungen und die freiwillige soziale Betreuung (Art. 93–96 des Strafgesetzbuches) sind auch auf die Täter anwendbar, die nach bisherigem Recht verurteilt wurden.
+<sup>3</sup> Die Bestimmungen des Strafgesetzbuches[^364] über den Vollzug von Freiheitsstrafen (Art. 74–85, 91, 92 des Strafgesetzbuches) sowie über die Bewährungshilfe, die Weisungen und die freiwillige soziale Betreuung (Art. 93–96 des Strafgesetzbuches) sind auch auf die Täter anwendbar, die nach bisherigem Recht verurteilt wurden.
 
-2. Strafregister
+2. …[^365]
 
-<sup>1</sup> Die Bestimmungen des Strafgesetzbuches über das Strafregister (Art. 365–371 des Strafgesetzbuches) sind auch auf Urteile anwendbar, die auf Grund des bisherigen Rechts ergangen sind.
-
-<sup>2</sup> Nach bisherigem Recht gelöschte Eintragungen erscheinen nicht mehr im Strafregisterauszug für Privatpersonen.[^367]
-
-# Übergangsbestimmung zur Änderung vom 19. Juni 2015[^368]
+# Übergangsbestimmung zur Änderung vom 19. Juni 2015[^366]
 
 Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat nach bisherigem Recht zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt, so ist der Aufschub des Vollzugs einer Strafe (Art. 36 Abs. 1) nur zulässig, wenn besonders günstige Umstände vorliegen.
 
@@ -3805,33 +3795,31 @@ Wurde der Täter innerhalb der letzten fünf Jahre vor der Tat nach bisherigem R
 [^336]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
 [^337]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
 [^338]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979, mit Wirkung seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
-[^339]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^340]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
-[^341]: SR 311.0
-[^342]: Aufgehoben durch Ziff. I des BG vom 13. Juni 1941, mit Wirkung seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^343]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^344]: Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^345]: Eingefügt durch Ziff. II des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
-[^346]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^347]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^348]: Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
-[^349]: Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^350]: Fassung gemäss Anhang Ziff. 22 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^351]: Aufgehoben durch Ziff. I des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
-[^352]: Eingefügt durch Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^353]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^354]: Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^355]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1). Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^356]: [AS 41 755, 51 171. BS 5 398 Art. 92 Abs. 1]. Heute: die Strafbestimmungen der V vom 10. Dez. 2004 (SR 511.22).
-[^357]: [BS 5 565. AS 1959 2035 Art. 48 Abs. 2 Bst. a]. Heute: die Strafbestimmungen des BG vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (SR 661).
-[^358]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
-[^359]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 1352 1355; BBl 1987 II 1311). Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
-[^360]: AS 1979 1037; BBl 1977 II 1
-[^361]: Art. 215 und 216 haben eine neue Fassung und Art. 217 ist aufgehoben.
-[^362]: AS 2006 3389; BBl 1999 1979
-[^363]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
-[^364]: AS 1975 55, 1979 1037
-[^365]: AS 1951 437
-[^366]: SR 311.0
-[^367]: Fassung gemäss Ziff. II des BG vom 24. März 2006 (Korrekturen am Sanktions- und Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689)
-[^368]: AS 2016 1249; BBl 2012 4721
+[^339]: Aufgehoben durch Anhang 1 Ziff. 7 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^340]: Aufgehoben durch Ziff. I des BG vom 13. Juni 1941, mit Wirkung seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^341]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^342]: Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^343]: Eingefügt durch Ziff. II des BG vom 13. Juni 1941, in Kraft seit 1. Jan. 1942 (AS 57 1269; BBl 1940 997).
+[^344]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^345]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^346]: Fassung gemäss Ziff. I 2 des BG vom 23. März 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1037; BBl 1977 II 1).
+[^347]: Fassung gemäss Anhang Ziff. 11 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^348]: Fassung gemäss Anhang Ziff. 22 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^349]: Aufgehoben durch Ziff. I des BG vom 20. März 1992, mit Wirkung seit 1. Sept. 1992 (AS 1992 1679; BBl 1991 II 1462, IV 184).
+[^350]: Eingefügt durch Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^351]: Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^352]: Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^353]: Aufgehoben durch Ziff. I 2 des BG vom 23. März 1979 (AS 1979 1037; BBl 1977 II 1). Fassung gemäss Ziff. III des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^354]: [AS 41 755, 51 171. BS 5 398 Art. 92 Abs. 1]. Heute: die Strafbestimmungen der V vom 10. Dez. 2004 (SR 511.22).
+[^355]: [BS 5 565. AS 1959 2035 Art. 48 Abs. 2 Bst. a]. Heute: die Strafbestimmungen des BG vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (SR 661).
+[^356]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004 (AS 2004 921; BBl 2002 7859).
+[^357]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 (AS 1991 1352 1355; BBl 1987 II 1311). Aufgehoben durch Ziff. III des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2007 (AS 2006 3389; BBl 1999 1979).
+[^358]: AS 1979 1037; BBl 1977 II 1
+[^359]: Art. 215 und 216 haben eine neue Fassung und Art. 217 ist aufgehoben.
+[^360]: AS 2006 3389; BBl 1999 1979
+[^361]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
+[^362]: AS 1975 55, 1979 1037
+[^363]: AS 1951 437
+[^364]: SR 311.0
+[^365]: Aufgehoben durch Anhang 1 Ziff. 7 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^366]: AS 2016 1249; BBl 2012 4721
