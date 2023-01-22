@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Lescha federala dals 20 da zercladur 1997 davart las armas, ils accessoris d'armas e la muniziun (Lescha d'armas, LArm)"
 short: "LArm"
 lang: "rm"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20230101-rm-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20230123/rm/xml/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20230123-rm-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart las armas, ils accessoris d’armas e la muniziun<br>(Lescha d’armas, LArm)
 
-dals 20 da zercladur 1997 (versiun dals 1 da schaner 2023)
+dals 20 da zercladur 1997 (versiun dals 23 da schaner 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -194,27 +194,27 @@ Nagina permissiun d’acquistar armas na survegnan persunas che:
 - a. n’han betg anc cumplenì 18 onns;
 - b.[^23] stattan sut curatella cumplessiva u vegnan represchentadas d’ina persuna incumbensada da prevenziun;
 - c. dattan l’occasiun da supponer ch’ellas pericliteschian sasezzas u terzas persunas cun l’arma;
-- d. èn inscrittas en il register penal pervia d’in act che demussa in caracter violent u privlus u pervia da crims u delicts commess repetidamain, uschè ditg che l’inscripziun n’è betg stizzada.
+- d.[^24] cumparan en l’extract privat tenor l’artitgel 41 da la Lescha federala dals 17 da zercladur 2016[^25] davart il register penal pervia d’in act che demussa in caracter violent u privlus u pervia da crims u delicts commess repetidamain.
 
-<sup>2bis</sup> Persunas ch’acquistan armas da fieu u parts essenzialas d’armas tras successiun d’ierta ston dumandar entaifer 6 mais ina permissiun d’acquistar armas, nun ch’ils objects vegnian transferids entaifer quest termin ad ina persuna autorisada.[^24]
+<sup>2bis</sup> Persunas ch’acquistan armas da fieu u parts essenzialas d’armas tras successiun d’ierta ston dumandar entaifer 6 mais ina permissiun d’acquistar armas, nun ch’ils objects vegnian transferids entaifer quest termin ad ina persuna autorisada.[^26]
 
-<sup>3–5</sup> ...[^25]
+<sup>3–5</sup> ...[^27]
 
-###### Art. 9[^26] Cumpetenza
+###### Art. 9[^28] Cumpetenza
 
 <sup>1</sup> La permissiun d’acquistar armas vegn concedida da l’autoritad cumpetenta dal chantun da domicil u, per persunas cun domicil a l’exteriur, da l’autoritad cumpetenta dal chantun, en il qual l’arma vegn acquistada.
 
-<sup>2</sup> L’autoritad dumonda ordavant ina posiziun da l’autoritad chantunala tenor l’artitgel 6 da la Lescha federala dals 21 da mars 1997[^27] davart mesiras per mantegnair la segirezza interna.
+<sup>2</sup> L’autoritad dumonda ordavant ina posiziun da l’autoritad chantunala tenor l’artitgel 6 da la Lescha federala dals 21 da mars 1997[^29] davart mesiras per mantegnair la segirezza interna.
 
-###### Art. 9a[^28] Conferma uffiziala
+###### Art. 9a[^30] Conferma uffiziala
 
 <sup>1</sup> Persunas cun domicil a l’exteriur ston preschentar a l’autoritad chantunala cumpetenta ina conferma uffiziala da lur stadi da domicil, tenor la quala ellas han il dretg d’acquistar l’arma u la part essenziala d’ina arma.
 
-<sup>1bis</sup> Burgais esters che n’han nagina permissiun da domicil, ma che abitan en Svizra ston preschentar a l’autoritad chantunala cumpetenta ina conferma uffiziala da lur stadi d’origin, tenor la quala els han il dretg d’acquistar l’arma da fieu u la part essenziala d’ina arma.[^29]
+<sup>1bis</sup> Burgais esters che n’han nagina permissiun da domicil, ma che abitan en Svizra ston preschentar a l’autoritad chantunala cumpetenta ina conferma uffiziala da lur stadi d’origin, tenor la quala els han il dretg d’acquistar l’arma da fieu u la part essenziala d’ina arma.[^31]
 
 <sup>2</sup> Sch’i dat dubis areguard l’autenticitad da la conferma u sch’ina tala na po betg vegnir preschentada, trametta il chantun vinavant ils documents al post central. Quel examinescha la conferma u po eventualmain conceder ina tala.
 
-###### Art. 9b[^30] Valaivladad da la permissiun d’acquistar armas
+###### Art. 9b[^32] Valaivladad da la permissiun d’acquistar armas
 
 <sup>1</sup> La permissiun d’acquistar armas vala per tut la Svizra ed autorisescha d’acquistar ina suletta arma u ina suletta part essenziala d’ina arma.
 
@@ -222,25 +222,25 @@ Nagina permissiun d’acquistar armas na survegnan persunas che:
 
 <sup>3</sup> La permissiun d’acquistar armas vala 6 mais. L’autoritad cumpetenta po prolungar la valaivladad per maximalmain 3 mais.
 
-###### Art. 9c[^31] Annunzia da la persuna transferenta
+###### Art. 9c[^33] Annunzia da la persuna transferenta
 
 Tgi che transferescha in’arma u ina part essenziala d’ina arma, sto trametter – entaifer 30 dis suenter la conclusiun dal contract – ina copia da la permissiun d’acquistar armas da l’acquistader a l’autoritad ch’è cumpetenta per conceder ina permissiun d’acquistar armas tenor l’artitgel 9.
 
-###### Art. 10[^32] Excepziuns da l’obligaziun d’ina permissiun d’acquistar armas
+###### Art. 10[^34] Excepziuns da l’obligaziun d’ina permissiun d’acquistar armas
 
 <sup>1</sup>
 
 Las suandantas armas sco er lur parts essenzialas dastgan vegnir acquistadas senza permissiun d’acquistar armas:
 
 - a. schluppets da chatscha a culp singul ed a pliras chonnas sco er reproducziuns da schluppets a culp singul per chargiar davant en;
-- b. schluppets a repetiziun manuala, designads dal Cussegl federal, che vegnan duvrads normalmain per il tir ordaifer il servetsch e per il tir da sport organisads da las societads da tir renconuschidas tenor la Lescha militara dals 3 da favrer 1995[^33] sco er per la chatscha en Svizra;
+- b. schluppets a repetiziun manuala, designads dal Cussegl federal, che vegnan duvrads normalmain per il tir ordaifer il servetsch e per il tir da sport organisads da las societads da tir renconuschidas tenor la Lescha militara dals 3 da favrer 1995[^35] sco er per la chatscha en Svizra;
 - c. floberts a culp singul;
 - d. armas ad aria cumprimida ed armas da CO<sub>2</sub> che sviluppan in’energia da sbuccada d’almain 7,5 joules u che pon vegnir confundidas cun vairas armas da fieu pervia da lur cumparsa;
-- e. armas d’imitaziun, armas d’alarm ed armas da soft air che pon vegnir confundidas cun vairas armas da fieu pervia da lur cumparsa.[^34]
+- e. armas d’imitaziun, armas d’alarm ed armas da soft air che pon vegnir confundidas cun vairas armas da fieu pervia da lur cumparsa.[^36]
 
 <sup>2</sup> Il Cussegl federal po fixar ulteriuras excepziuns u limitar il champ d’applicaziun da l’alinea 1 per burgais esters senza permissiun da domicil en Svizra.
 
-###### Art. 10a[^35] Examinaziun tras la persuna transferenta
+###### Art. 10a[^37] Examinaziun tras la persuna transferenta
 
 <sup>1</sup> La persuna che transferescha in’arma u ina part essenziala d’ina arma senza permissiun d’acquistar armas (art. 10) sto examinar l’identitad e la vegliadetgna da l’acquistader a maun d’in document d’identitad uffizial.
 
@@ -248,9 +248,9 @@ Las suandantas armas sco er lur parts essenzialas dastgan vegnir acquistadas sen
 
 <sup>3</sup> L’artitgel 9*a* vala tenor il senn.
 
-<sup>4</sup> La persuna transferenta po s’infurmar tar l’autoritad cumpetenta dal chantun da domicil da l’acquistader, sch’in motiv d’impediment s’oppona a l’acquist. Per far quai dovra ella il consentiment en scrit da l’acquistader.[^36]
+<sup>4</sup> La persuna transferenta po s’infurmar tar l’autoritad cumpetenta dal chantun da domicil da l’acquistader, sch’in motiv d’impediment s’oppona a l’acquist. Per far quai dovra ella il consentiment en scrit da l’acquistader.[^38]
 
-###### Art. 11[^37] Contract en scrit
+###### Art. 11[^39] Contract en scrit
 
 <sup>1</sup> Per mintga transferiment d’ina arma u d’ina part essenziala d’ina arma senza permissiun d’acquistar armas (art. 10) sto vegnir concludì in contract en scrit. Mintga part contractanta sto tegnair en salv il contract almain 10 onns.
 
@@ -260,17 +260,17 @@ Il contract sto cuntegnair las suandantas indicaziuns:
 
 - a. il num, il prenum, la data da naschientscha, l’adressa da domicil e la suttascripziun da la persuna che transferescha l’arma u la part essenziala d’ina arma;
 - b. il num, il prenum, la data da naschientscha, l’adressa da domicil e la suttascripziun da la persuna ch’acquista l’arma u la part essenziala d’ina arma;
-- c.[^38] il gener d’arma, il producent, la designaziun, il caliber, il numer da l’arma sco er la data ed il lieu dal transferiment;
-- d.[^39] il gener ed il numer dal document d’identitad uffizial da la persuna ch’acquista l’arma u la part essenziala d’ina arma u – en cas d’in transferiment d’ina arma da fieu – ina copia dal document d’identitad;
-- e.[^40] ina infurmaziun davart l’elavuraziun da datas persunalas en connex cun il contract tenor las disposiziuns davart la protecziun da datas da la Confederaziun e dals chantuns, sch’i vegnan transferidas armas da fieu.
+- c.[^40] il gener d’arma, il producent, la designaziun, il caliber, il numer da l’arma sco er la data ed il lieu dal transferiment;
+- d.[^41] il gener ed il numer dal document d’identitad uffizial da la persuna ch’acquista l’arma u la part essenziala d’ina arma u – en cas d’in transferiment d’ina arma da fieu – ina copia dal document d’identitad;
+- e.[^42] ina infurmaziun davart l’elavuraziun da datas persunalas en connex cun il contract tenor las disposiziuns davart la protecziun da datas da la Confederaziun e dals chantuns, sch’i vegnan transferidas armas da fieu.
 
-<sup>3</sup> Tgi che transferescha in’arma da fieu tenor l’artitgel 10 alineas 1 e 3[^41], sto trametter ina copia dal contract al post d’annunzia (art. 31*a*) entaifer 30 dis suenter la conclusiun dal contract. Ils chantuns pon prevair ulteriuras furmas d’annunzia adattadas.[^42]
+<sup>3</sup> Tgi che transferescha in’arma da fieu tenor l’artitgel 10 alineas 1 e 3[^43], sto trametter ina copia dal contract al post d’annunzia (art. 31*a*) entaifer 30 dis suenter la conclusiun dal contract. Ils chantuns pon prevair ulteriuras furmas d’annunzia adattadas.[^44]
 
-<sup>4</sup> Tgi ch’acquista in’arma da fieu u ina part essenziala d’ina arma tenor l’artitgel 10 tras successiun d’ierta, sto transmetter las indicaziuns tenor l’alinea 2 literas a–d al post d’annunzia entaifer 6 mais, sch’el na transferescha betg l’object entaifer quest termin ad ina persuna autorisada.[^43]
+<sup>4</sup> Tgi ch’acquista in’arma da fieu u ina part essenziala d’ina arma tenor l’artitgel 10 tras successiun d’ierta, sto transmetter las indicaziuns tenor l’alinea 2 literas a–d al post d’annunzia entaifer 6 mais, sch’el na transferescha betg l’object entaifer quest termin ad ina persuna autorisada.[^45]
 
 <sup>5</sup> Cumpetent è il post d’annunzia dal chantun da domicil da l’acquistader u, per persunas cun domicil a l’exteriur, il post d’annunzia dal chantun, en il qual l’arma da fieu è vegnida acquistada.
 
-###### Art. 11a[^44] Emprest d’armas da sport a persunas minorennas
+###### Art. 11a[^46] Emprest d’armas da sport a persunas minorennas
 
 <sup>1</sup> Ina persuna minorenna dastga emprestar in’arma da sport tar sia societad da tir u tar sia represchentanza legala, sch’ella po cumprovar ch’ella fa regularmain sport da tir cun questa arma e ch’i n’èn avant maun nagins motivs d’impediment tenor l’artitgel 8 alinea 2 litera b u c.
 
@@ -278,35 +278,35 @@ Il contract sto cuntegnair las suandantas indicaziuns:
 
 <sup>3</sup> Il Cussegl federal regla ils detagls.
 
-## 2. secziun Possess d’armas e da parts essenzialas d’armas[^45]
+## 2. secziun Possess d’armas e da parts essenzialas d’armas[^47]
 
-###### Art. 12[^46] Premissas
+###### Art. 12[^48] Premissas
 
 Il dretg da posseder in’arma, ina part essenziala d’ina arma u ina part d’ina arma construida spezialmain u in accessori d’ina arma ha quella persuna che ha acquistà legalmain l’object.
 
-###### Art. 13 e 14[^47]
+###### Art. 13 e 14[^49]
 
-# 3. chapitel Acquist e possess da muniziun e d’elements da muniziun[^48]
+# 3. chapitel Acquist e possess da muniziun e d’elements da muniziun[^50]
 
-###### Art. 15[^49] Acquist da muniziun e d’elements da muniziun
+###### Art. 15[^51] Acquist da muniziun e d’elements da muniziun
 
 <sup>1</sup> Muniziun ed elements da muniziun dastgan mo vegnir acquistads da persunas che han il dretg d’acquistar l’arma correspundenta.
 
 <sup>2</sup> La persuna transferenta examinescha, sche las premissas per l’acquist èn ademplidas. Per l’examinaziun vala l’artitgel 10*a* tenor il senn.
 
-###### Art. 16 Acquist da muniziun a chaschun d’occurrenzas da tir[^50]
+###### Art. 16 Acquist da muniziun a chaschun d’occurrenzas da tir[^52]
 
-<sup>1</sup> Tgi che sa participescha ad occurrenzas da tir da societads da tir, po acquistar libramain la muniziun necessaria. La societad organisanta procura per ina controlla adequata da la consegna da la muniziun.[^51]
+<sup>1</sup> Tgi che sa participescha ad occurrenzas da tir da societads da tir, po acquistar libramain la muniziun necessaria. La societad organisanta procura per ina controlla adequata da la consegna da la muniziun.[^53]
 
 <sup>2</sup> Tgi che n’ha betg anc cumplenì 18 onns, po acquistar libramain la muniziun, sche tala vegn sajettada immediatamain e sut surveglianza.
 
 <sup>3</sup> Resalvadas restan las disposiziuns davart il tir ordaifer il servetsch.
 
-###### Art. 16a[^52] Dretg da possess
+###### Art. 16a[^54] Dretg da possess
 
 Il dretg da posseder muniziun u elements da muniziun ha quella persuna che ha acquistà legalmain ils objects.
 
-# 3a. chapitel[^53] Acquist e possess d’indrizs per chargiar da gronda capacitad
+# 3a. chapitel[^55] Acquist e possess d’indrizs per chargiar da gronda capacitad
 
 ###### Art. 16b Acquist d’indrizs per chargiar da gronda capacitad
 
@@ -322,7 +322,7 @@ Il dretg da posseder indrizs da chargiar da gronda capacitad ha quella persuna c
 
 ## 1. secziun Commerzi cun armas
 
-###### Art. 17[^54]
+###### Art. 17[^56]
 
 <sup>1</sup> Tgi che acquista, offrescha, dat vinavant u intermediescha a titel professiunal armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun u elements da muniziun, dovra ina permissiun per il commerzi cun armas.
 
@@ -348,7 +348,7 @@ Ina permissiun per il commerzi cun armas survegn ina persuna:
 
 ## 2. secziun Producziun d’armas
 
-###### Art. 18[^55] Producziun, reparaziun e transfurmaziun a titel professiunal
+###### Art. 18[^57] Producziun, reparaziun e transfurmaziun a titel professiunal
 
 Ina permissiun per il commerzi cun armas dovra, tgi ch’exequescha ina da las suandantas activitads a titel professiunal:
 
@@ -356,9 +356,9 @@ Ina permissiun per il commerzi cun armas dovra, tgi ch’exequescha ina da las s
 - b. modifitgescha parts d’armas ch’èn essenzialas per la funcziun u per l’effect da l’arma; u
 - c. reparescha u modifitgescha armas da fieu, lur parts essenzialas u lur parts construidas spezialmain, accessoris d’armas, muniziun u elements da muniziun.
 
-###### Art. 18a[^56] Marcaziun d’armas da fieu
+###### Art. 18a[^58] Marcaziun d’armas da fieu
 
-<sup>1</sup> Ils producents d’armas da fieu sco er da lur parts essenzialas u da lur accessoris ston marcar differentamain mintgin da quests objects, per ch’els possian vegnir identifitgads e repersequitads. ... .[^57] [^58]
+<sup>1</sup> Ils producents d’armas da fieu sco er da lur parts essenzialas u da lur accessoris ston marcar differentamain mintgin da quests objects, per ch’els possian vegnir identifitgads e repersequitads. ... .[^59] [^60]
 
 <sup>2</sup> Mintga arma da fieu sco er mintgina da lur parts essenzialas e mintgin da lur accessoris che vegnan apportads en il territori svizzer ston esser marcads differentamain.
 
@@ -366,13 +366,13 @@ Ina permissiun per il commerzi cun armas dovra, tgi ch’exequescha ina da las s
 
 <sup>4</sup> Il Cussegl federal po fixar che armas da fieu betg marcadas dastgian vegnir apportadas per maximalmain 1 onn en il territori svizzer.
 
-###### Art. 18b[^59] Marcaziun da muniziun
+###### Art. 18b[^61] Marcaziun da muniziun
 
 <sup>1</sup> Ils producents da muniziun ston marcar mintgina da las pli pitschnas unitads d’emballadi da muniziun, per che quellas possian vegnir identifitgadas e repersequitadas.
 
 <sup>2</sup> Mintgina da las pli pitschnas unitads d’emballadi da muniziun apportada en il territori svizzer sto esser marcada.
 
-###### Art. 19[^60] Producziun e transfurmaziun a titel betg professiunal
+###### Art. 19[^62] Producziun e transfurmaziun a titel betg professiunal
 
 <sup>1</sup> Igl è scumandà da producir armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun ed elements da muniziun a titel betg professiunal sco er da transfurmar a titel betg professiunal objects en armas tenor l’artitgel 5 alineas 1 e 2.
 
@@ -382,7 +382,7 @@ Ina permissiun per il commerzi cun armas dovra, tgi ch’exequescha ina da las s
 
 <sup>4</sup> Igl è permess da rechargiar muniziun per il diever persunal.
 
-###### Art. 20[^61] Modificaziuns scumandadas
+###### Art. 20[^63] Modificaziuns scumandadas
 
 <sup>1</sup> Igl è scumandà da transfurmar armas da fieu mez automaticas en armas da fieu a seria, da modifitgar u d’allontanar ils numers da las armas sco er da scursanir armas da fieu da maun.
 
@@ -390,13 +390,13 @@ Ina permissiun per il commerzi cun armas dovra, tgi ch’exequescha ina da las s
 
 ## 3. secziun Contabilitad ed obligaziun da dar infurmaziuns
 
-###### Art. 21[^62] Contabilitad ed obligaziun d’annunzia[^63]
+###### Art. 21[^64] Contabilitad ed obligaziun d’annunzia[^65]
 
 <sup>1</sup> Ils titulars da permissiuns per il commerzi cun armas èn obligads da manar cudesch davart la producziun, davart la transfurmaziun, davart l’acquisiziun, davart la vendita e davart mintga auter commerzi cun armas, cun parts essenzialas d’armas u cun parts d’armas construidas spezialmain, cun accessoris d’armas, cun muniziun e cun pulvra da sajettar sco er davart reparaturas fatgas per restabilir il funcziunament d’armas da fieu.
 
-<sup>1bis</sup> Els èn obligads d’annunziar a l’autoritad chantunala cumpetenta per la gestiun dal sistem d’infurmaziun (art. 32*a* al. 2) entaifer 20 dis sin via electronica l’acquisiziun, la vendita u mintga auter commerzi cun in acquistader en Svizra.[^64]
+<sup>1bis</sup> Els èn obligads d’annunziar a l’autoritad chantunala cumpetenta per la gestiun dal sistem d’infurmaziun (art. 32*a* al. 2) entaifer 20 dis sin via electronica l’acquisiziun, la vendita u mintga auter commerzi cun in acquistader en Svizra.[^66]
 
-<sup>1ter</sup> Ils chantuns designeschan in’autoritad che retschaiva las annunzias da transacziuns suspectusas da muniziun u d’elements da muniziun, che vegnan inoltradas da titulars da permissiuns per il commerzi cun armas.[^65]
+<sup>1ter</sup> Ils chantuns designeschan in’autoritad che retschaiva las annunzias da transacziuns suspectusas da muniziun u d’elements da muniziun, che vegnan inoltradas da titulars da permissiuns per il commerzi cun armas.[^67]
 
 <sup>2</sup> Ils cudeschs sco er las copias da las permissiuns d’acquistar armas e da las permissiuns excepziunalas (documents) ston vegnir mess en salv durant 10 onns.
 
@@ -414,9 +414,9 @@ Ils documents ston vegnir surdads a l’autoritad chantunala cumpetenta per la g
 
 Ils titulars da permissiuns per il commerzi cun armas e lur persunal èn obligads da dar a las autoritads da controlla tut las infurmaziuns ch’èn necessarias per ina controlla adequata.
 
-# 5. chapitel Fatschentas cun l’exteriur[^66]
+# 5. chapitel Fatschentas cun l’exteriur[^68]
 
-###### Art. 22a[^67] Export, transit, intermediaziun e commerzi
+###### Art. 22a[^69] Export, transit, intermediaziun e commerzi
 
 <sup>1</sup>
 
@@ -425,9 +425,9 @@ L’export ed il transit, l’intermediaziun a retschaviders a l’exteriur ed i
 - a. tenor la legislaziun davart il material da guerra, sch’il bain è suttamess er a tala;
 - b. tenor la legislaziun davart la controlla da bains, sch’il bain n’è betg er suttamess a la legislaziun davart il material da guerra.
 
-<sup>2</sup> Ils artitgels 22*b*, 23, 25*a* e 25*b* restan resalvads.[^68]
+<sup>2</sup> Ils artitgels 22*b*, 23, 25*a* e 25*b* restan resalvads.[^70]
 
-###### Art. 22b[^69] Fegl accumpagnant
+###### Art. 22b[^71] Fegl accumpagnant
 
 <sup>1</sup> Tgi che vul exportar armas da fieu, lur parts essenzialas u muniziun en in stadi da Schengen, dovra in fegl accumpagnant dal post central.
 
@@ -439,17 +439,17 @@ L’export ed il transit, l’intermediaziun a retschaviders a l’exteriur ed i
 
 <sup>5</sup> A las autoritads cumpetentas dals stadis ch’èn pertutgads da l’export da las armas da fieu, da las parts essenzialas u da la muniziun transmetta il post central las infurmaziuns, da las qualas el dispona.
 
-###### Art. 22c[^70] Controlla tras l’Uffizi federal da la duana e da la segirezza dals cunfins
+###### Art. 22c[^72] Controlla tras l’Uffizi federal da la duana e da la segirezza dals cunfins
 
 En furma da sondagis controllescha l’Uffizi federal da la duana e da la segirezza dals cunfins (UDSC), sche las indicaziuns sin il fegl accumpagnant correspundan a las armas da fieu, a lur parts essenzialas u a la muniziun che duain vegnir exportadas.
 
-###### Art. 23 Obligaziun d’annunzia[^71]
+###### Art. 23 Obligaziun d’annunzia[^73]
 
-<sup>1</sup> Armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun ed elements da muniziun che vegnan apportads en il territori svizzer ston vegnir annunziads tenor las disposiziuns da la Lescha da duana dals 18 da mars 2005[^72].[^73]
+<sup>1</sup> Armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun ed elements da muniziun che vegnan apportads en il territori svizzer ston vegnir annunziads tenor las disposiziuns da la Lescha da duana dals 18 da mars 2005[^74].[^75]
 
 <sup>2</sup> Il Cussegl federal fixescha las excepziuns.
 
-###### Art. 24[^74] Apport a titel professiunal en il territori svizzer
+###### Art. 24[^76] Apport a titel professiunal en il territori svizzer
 
 <sup>1</sup> Tgi che vul apportar a titel professiunal armas, parts essenzialas d’armas, muniziun u elements da muniziun en il territori svizzer, dovra – ultra da la permissiun per il commerzi cun armas – ina permissiun tenor ils artitgels 24*a*, 24*b* u 24*c*.
 
@@ -459,37 +459,37 @@ En furma da sondagis controllescha l’Uffizi federal da la duana e da la segire
 
 <sup>4</sup> Il post central infurmescha l’autoritad chantunala cumpetenta a la sedia commerziala dal titular da la permissiun davart armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun ed elements da muniziun che vegnan apportads a titel professiunal en il territori svizzer.
 
-###### Art. 24a[^75] Permissiun individuala
+###### Art. 24a[^77] Permissiun individuala
 
 <sup>1</sup> Tgi che vul apportar a titel professiunal ina singula furniziun d’armas, da parts essenzialas d’armas, da muniziun u d’elements da muniziun en il territori svizzer, dovra ina permissiun individuala; ils objects apportads ston esser designads exactamain.
 
 <sup>2</sup> Tgi che posseda ina permissiun individuala e n’ha chaschunà durant 1 onn nagins motivs per reclamaziuns en connex cun l’apport en il territori svizzer, po dumandar che la permissiun individuala vegnia transfurmada en ina permissiun generala tenor l’artitgel 24*b* u 24*c*.
 
-###### Art. 24b[^76] Permissiun generala per autras armas che armas da fieu
+###### Art. 24b[^78] Permissiun generala per autras armas che armas da fieu
 
 Tgi che vul apportar regularmain ed a titel professiunal autras armas che armas da fieu u muniziun ed elements da muniziun en il territori svizzer, dovra ina permissiun generala per autras armas che armas da fieu.
 
-###### Art. 24c[^77] Permissiun generala per armas, accessoris d’armas e muniziun
+###### Art. 24c[^79] Permissiun generala per armas, accessoris d’armas e muniziun
 
 Tgi che vul apportar regularmain ed a titel professiunal armas, parts essenzialas d’armas, muniziun u elements da muniziun en il territori svizzer, dovra ina permissiun generala per armas, accessoris d’armas e muniziun.
 
-###### Art. 25[^78] Apport a titel betg professiunal en il territori svizzer
+###### Art. 25[^80] Apport a titel betg professiunal en il territori svizzer
 
 <sup>1</sup> Tgi che vul apportar a titel betg professiunal armas, parts essenzialas d’armas, muniziun u elements da muniziun en il territori svizzer, dovra ina permissiun. Quella vegn concedida, sch’il petent ha il dretg d’acquistar l’object correspundent.
 
-<sup>2</sup> Il post central conceda la permissiun e fixescha la durada da sia valaivladad. La permissiun autorisescha d’apportar a medem temp maximalmain trais armas u parts essenzialas d’armas en il territori svizzer.[^79]
+<sup>2</sup> Il post central conceda la permissiun e fixescha la durada da sia valaivladad. La permissiun autorisescha d’apportar a medem temp maximalmain trais armas u parts essenzialas d’armas en il territori svizzer.[^81]
 
-<sup>2bis</sup> Il Cussegl federal fixescha en tge furma e cun tge agiuntas che la dumonda da permissiun sto vegnir inoltrada; el fixescha la durada da la valaivladad da la permissiun.[^80]
+<sup>2bis</sup> Il Cussegl federal fixescha en tge furma e cun tge agiuntas che la dumonda da permissiun sto vegnir inoltrada; el fixescha la durada da la valaivladad da la permissiun.[^82]
 
-<sup>3</sup> El po prevair excepziuns da l’obligaziun da permissiun per apportar temporarmain autras armas che armas da fieu en il territori svizzer.[^81]
+<sup>3</sup> El po prevair excepziuns da l’obligaziun da permissiun per apportar temporarmain autras armas che armas da fieu en il territori svizzer.[^83]
 
 <sup>4</sup> Il post central infurmescha l’autoritad chantunala cumpetenta al domicil dal titular da la permissiun davart armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun ed elements da muniziun che vegnan apportads a titel betg professiunal en il territori svizzer.
 
-###### Art. 25a[^82] Apport temporar d’armas da fieu en il traffic da viadi[^83]
+###### Art. 25a[^84] Apport temporar d’armas da fieu en il traffic da viadi[^85]
 
-<sup>1</sup> Tgi che vul apportar temporarmain en il traffic da viadi armas da fieu e la muniziun appartegnenta en il territori svizzer, dovra ina permissiun tenor l’artitgel 25. Quella po vegnir concedida per maximalmain 1 onn sco er per in u per plirs viadis. Ella po mintgamai vegnir prolungada per maximalmain 1 onn.[^84]
+<sup>1</sup> Tgi che vul apportar temporarmain en il traffic da viadi armas da fieu e la muniziun appartegnenta en il territori svizzer, dovra ina permissiun tenor l’artitgel 25. Quella po vegnir concedida per maximalmain 1 onn sco er per in u per plirs viadis. Ella po mintgamai vegnir prolungada per maximalmain 1 onn.[^86]
 
-<sup>2</sup> Per armas che vegnan manadas cun sai or d’in stadi da Schengen vegn la permissiun concedida mo, sch’ellas èn registradas en la carta europeica d’armas da fieu.[^85] La permissiun sto vegnir inscritta en la carta europeica d’armas da fieu.
+<sup>2</sup> Per armas che vegnan manadas cun sai or d’in stadi da Schengen vegn la permissiun concedida mo, sch’ellas èn registradas en la carta europeica d’armas da fieu.[^87] La permissiun sto vegnir inscritta en la carta europeica d’armas da fieu.
 
 <sup>3</sup>
 
@@ -499,18 +499,18 @@ Il Cussegl federal po prevair excepziuns da l’obligaziun da permissiun per:
 - b. commembers esters dal persunal da missiuns diplomaticas, da las missiuns permanentas tar las organisaziuns internaziunalas, dals posts consulars e da las missiuns spezialas;
 - c. commembers da forzas armadas estras en il rom d’acziuns u instrucziuns internaziunalas;
 - d. agents da segirezza cun in mandat statal en il rom da visitas uffizialas annunziadas;
-- e.[^86] collavuraturs d’autoritads estras da guardia da cunfin che lavuran en Svizra ensemen cun collavuraturs da las autoritads svizras da guardia da cunfin tar acziuns operativas als cunfins exteriurs dal territori da Schengen;
-- f.[^87] commembers d’autoritads da polizia estras en il rom d’acziuns u instrucziuns internaziunalas.[^88]
+- e.[^88] collavuraturs d’autoritads estras da guardia da cunfin che lavuran en Svizra ensemen cun collavuraturs da las autoritads svizras da guardia da cunfin tar acziuns operativas als cunfins exteriurs dal territori da Schengen;
+- f.[^89] commembers d’autoritads da polizia estras en il rom d’acziuns u instrucziuns internaziunalas.[^90]
 
 <sup>4</sup> La carta europeica d’armas da fieu sto adina vegnir manada cun sai durant la dimora en Svizra e sto vegnir mussada a las autoritads sin dumonda.
 
-###### Art. 25b[^89] Export temporar d’armas da fieu en il traffic da viadi
+###### Art. 25b[^91] Export temporar d’armas da fieu en il traffic da viadi
 
-<sup>1</sup> Tgi che vul exportar temporarmain en il traffic da viadi armas da fieu e la muniziun appartegnenta en in stadi da Schengen, sto dumandar ina carta europeica d’armas da fieu tar l’autoritad cumpetenta dal chantun da domicil.[^90]
+<sup>1</sup> Tgi che vul exportar temporarmain en il traffic da viadi armas da fieu e la muniziun appartegnenta en in stadi da Schengen, sto dumandar ina carta europeica d’armas da fieu tar l’autoritad cumpetenta dal chantun da domicil.[^92]
 
 <sup>2</sup> La carta europeica d’armas da fieu vegn emessa, sch’il petent po far valair vardaivlamain d’avair il dretg da posseder questas armas. Ella vala maximalmain 5 onns e po mintgamai vegnir prolungada per 2 onns.
 
-# 6. chapitel Metter en salv, purtar e transportar armas e muniziun, purtar abusivamain objects privlus[^91]
+# 6. chapitel Metter en salv, purtar e transportar armas e muniziun, purtar abusivamain objects privlus[^93]
 
 ###### Art. 26 Metter en salv
 
@@ -518,7 +518,7 @@ Il Cussegl federal po prevair excepziuns da l’obligaziun da permissiun per:
 
 <sup>2</sup> Mintga perdita d’ina arma sto vegnir communitgada immediatamain a la polizia.
 
-###### Art. 27[^92] Purtar armas
+###### Art. 27[^94] Purtar armas
 
 <sup>1</sup> Tgi che vul purtar in’arma en lieus accessibels a la publicitad u transportar in’arma, dovra ina permissiun per purtar in’arma. Questa permissiun ston ins avair cun sai ed ella sto vegnir mussada, sch’ils organs da polizia u da duana pretendan quai. Resalvà resta l’artitgel 28 alinea 1.
 
@@ -540,11 +540,11 @@ Nagina permissiun na dovran:
 - b. participants ad occurrenzas, a las qualas vegnan purtadas armas en connex cun eveniments istorics;
 - c. participants ad occurrenzas da tir cun armas da soft air che han lieu sin in territori segirà, per purtar talas armas;
 - d. incumbensads esters da la segirezza aviatica sin il territori da las plazzas aviaticas svizras, premess che l’autoritad estra ch’è cumpetenta per la segirezza en il traffic aviatic disponia d’ina permissiun generala tenor l’artitgel 27*a*;
-- e.[^93] collavuraturs d’autoritads estras da guardia da cunfin che lavuran en Svizra ensemen cun collavuraturs da las autoritads svizras da guardia da cunfin tar acziuns operativas als cunfins exteriurs dal territori da Schengen.
+- e.[^95] collavuraturs d’autoritads estras da guardia da cunfin che lavuran en Svizra ensemen cun collavuraturs da las autoritads svizras da guardia da cunfin tar acziuns operativas als cunfins exteriurs dal territori da Schengen.
 
 <sup>5</sup> Il Cussegl federal regla ils detagls da la concessiun da permissiuns da purtar armas, spezialmain la concessiun a commembers esters dal persunal da missiuns diplomaticas, da las missiuns permanentas tar las organisaziuns internaziunalas, dals posts consulars e da las missiuns spezialas.
 
-###### Art. 27a[^94] Permissiun generala sin il territori da las plazzas aviaticas svizras
+###### Art. 27a[^96] Permissiun generala sin il territori da las plazzas aviaticas svizras
 
 <sup>1</sup> Per exequir funcziuns da segirezza sin il territori da las plazzas aviaticas svizras po vegnir concedida ina permissiun generala a societads aviaticas estras.
 
@@ -559,7 +559,7 @@ Ina permissiun generala po vegnir concedida mo, sche l’autoritad estra cumpete
 
 <sup>4</sup> La permissiun generala regla ils lieus d’acziun, il gener da las armas, la collavuraziun cun las autoritads localas e la dimensiun da las funcziuns da segirezza.
 
-###### Art. 28[^95] Transport d’armas
+###### Art. 28[^97] Transport d’armas
 
 <sup>1</sup>
 
@@ -573,18 +573,18 @@ Per il transport d’armas n’è betg necessaria ina permissiun per purtar in�
 
 <sup>2</sup> Tar il transport d’armas da fieu ston l’arma e la muniziun esser separadas.
 
-###### Art. 28a[^96] Purtar abusivamain objects privlus
+###### Art. 28a[^98] Purtar abusivamain objects privlus
 
 Igl è scumandà da purtar objects privlus en lieus accessibels a la publicitad e da transportar tals objects en vehichels:
 
 - a. sch’i na po betg vegnir fatg valair vardaivlamain che quai è giustifitgà, perquai ch’ils objects vegnan duvrads u mantegnids confurm a l’intent; e
 - b. sch’i vegn dada l’impressiun ch’ils objects vegnian applitgads en moda abusiva, en spezial per tementar, per smanatschar u per blessar persunas cun els.
 
-# 7. chapitel Permissiuns excepziunalas, controlla, sancziuns administrativas e taxas[^97]
+# 7. chapitel Permissiuns excepziunalas, controlla, sancziuns administrativas e taxas[^99]
 
-## 1. secziun Permissiuns excepziunalas[^98]
+## 1. secziun Permissiuns excepziunalas[^100]
 
-###### Art. 28b[^99] Autras armas che armas da fieu ed accessoris d’armas
+###### Art. 28b[^101] Autras armas che armas da fieu ed accessoris d’armas
 
 <sup>1</sup>
 
@@ -603,7 +603,7 @@ Sco motivs respectabels valan en spezial:
 - c. la cumpensaziun d’impediments corporals;
 - d. in’activitad da collecziun.
 
-###### Art. 28c[^100] Armas da fieu sco er parts essenzialas d’armas u parts d’armas construidas spezialmain
+###### Art. 28c[^102] Armas da fieu sco er parts essenzialas d’armas u parts d’armas construidas spezialmain
 
 <sup>1</sup>
 
@@ -625,7 +625,7 @@ Sco motivs respectabels valan:
 
 <sup>3</sup> Permissiuns excepziunalas per sajettar tenor l’artitgel 5 alineas 3 e 4 pon vegnir concedidas, sch’i n’èn avant maun nagins motivs d’impediment tenor l’artitgel 8 alinea 2 e sche la segirezza è garantida tras mesiras adattadas.
 
-###### Art. 28d[^101] Premissas particularas per tiradurs da sport
+###### Art. 28d[^103] Premissas particularas per tiradurs da sport
 
 <sup>1</sup> La concessiun da permissiuns excepziunalas concernent il tir da sport è limitada ad armas da fieu ed a parts essenzialas d’armas tenor l’artitgel 5 alinea 1 literas b e c sco er a parts d’armas construidas spezialmain ed ad accessoris d’armas che vegnan effectivamain duvrads per quest intent.
 
@@ -638,7 +638,7 @@ Permissiuns excepziunalas vegnan concedidas mo a persunas che cumprovan a l’au
 
 <sup>3</sup> La cumprova tenor l’alinea 2 sto vegnir furnida suenter 5 e suenter 10 onns.
 
-###### Art. 28e[^102] Premissas ed obligaziuns particularas per collecziunaders e per museums
+###### Art. 28e[^104] Premissas ed obligaziuns particularas per collecziunaders e per museums
 
 <sup>1</sup> Permissiuns excepziunalas per motivs da collecziun pon vegnir concedidas mo, sche las persunas u las instituziuns pertutgadas cumprovan ch’ellas hajan prendì mesiras adequatas en il senn da l’artitgel 26 per tegnair en salv la collecziun en moda segira.
 
@@ -649,9 +649,9 @@ Ils collecziunaders ed ils museums ston:
 - a. manar ina glista da tut las armas da fieu tenor l’artitgel 5 alinea 1 ch’èn en lur possess; questa glista sto vegnir actualisada cuntinuadamain;
 - b. pudair preschentar a las autoritads, sin dumonda, da tut temp la glista sco er las permissiuns excepziunalas appartegnentas.
 
-## 2. secziun Controlla, sancziuns administrativas e taxas<sup>[^103]</sup>
+## 2. secziun Controlla, sancziuns administrativas e taxas<sup>[^105]</sup>
 
-###### Art. 29[^104] Controlla
+###### Art. 29[^106] Controlla
 
 <sup>1</sup>
 
@@ -673,22 +673,22 @@ L’autoritad cumpetenta revochescha ina permissiun, sche:
 - a. las premissas per sia concessiun n’èn betg pli ademplidas;
 - b. las cundiziuns ch’èn colliadas cun la permissiun na vegnan betg pli ademplidas.
 
-<sup>2</sup> ...[^105]
+<sup>2</sup> ...[^107]
 
-###### Art. 30a[^106] Communicaziun da permissiuns refusadas e revocadas
+###### Art. 30a[^108] Communicaziun da permissiuns refusadas e revocadas
 
 <sup>1</sup> L’autoritad che refusa ina permissiun, communitgescha la refusa al post central inditgond ils motivs.
 
 <sup>2</sup> L’autoritad che revochescha ina permissiun, communitgescha la revocaziun a l’autoritad che ha concedì la permissiun ed al post central.
 
-###### Art. 30b[^107] Dretg d’annunzia
+###### Art. 30b[^109] Dretg d’annunzia
 
 Las persunas ch’èn obligadas d’observar il secret d’uffizi ed il secret da professiun èn autorisadas d’annunziar a las autoritads chantunalas e federalas da polizia e da giustia las persunas che:
 
 - a. pericliteschan sasezzas u terzas persunas tras il diever d’armas;
 - b. smanatschan da duvrar armas cunter sasezzas u cunter terzas persunas.
 
-###### Art. 31[^108] Sequestraziun e confiscaziun
+###### Art. 31[^110] Sequestraziun e confiscaziun
 
 <sup>1</sup>
 
@@ -697,39 +697,39 @@ L’autoritad cumpetenta sequestrescha:
 - a. armas che vegnan purtadas da persunas che n’han betg il dretg da purtar talas;
 - b. armas, parts essenzialas d’armas e parts d’armas construidas spezialmain, accessoris d’armas, muniziun ed elements da muniziun dal possess da persunas, per las qualas exista in motiv d’impediment tenor l’artitgel 8 alinea 2 u las qualas n’han betg il dretg da cumprar u da posseder quests objects;
 - c. objects privlus, che vegnan purtads en moda abusiva;
-- d.[^109] armas da fieu, lur parts essenzialas u lur parts accessoricas ch’èn marcadas tenor l’artitgel 18*a*;
-- e.[^110] las pli pitschnas unitads d’emballadi da muniziun che n’èn betg marcadas tenor l’artitgel 18*b*;
-- f.[^111] indrizs da chargiar da gronda capacitad e l’arma da fieu appartegnenta dal possess da persunas che n’han betg il dretg da cumprar u da posseder quests objects.
+- d.[^111] armas da fieu, lur parts essenzialas u lur parts accessoricas ch’èn marcadas tenor l’artitgel 18*a*;
+- e.[^112] las pli pitschnas unitads d’emballadi da muniziun che n’èn betg marcadas tenor l’artitgel 18*b*;
+- f.[^113] indrizs da chargiar da gronda capacitad e l’arma da fieu appartegnenta dal possess da persunas che n’han betg il dretg da cumprar u da posseder quests objects.
 
-<sup>2</sup> Sch’ella sequestrescha armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, indrizs da chargiar da gronda capacitad e l’arma da fieu appartegnenta, muniziun u elements da muniziun u objects privlus dal possess d’ina persuna, che n’ha betg il dretg da posseder quests objects, restituescha ella quests objects a la persuna che ha il dretg d’als posseder, sch’i n’exista nagin motiv d’impediment tenor l’artitgel 8 alinea 2.[^112]
+<sup>2</sup> Sch’ella sequestrescha armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, indrizs da chargiar da gronda capacitad e l’arma da fieu appartegnenta, muniziun u elements da muniziun u objects privlus dal possess d’ina persuna, che n’ha betg il dretg da posseder quests objects, restituescha ella quests objects a la persuna che ha il dretg d’als posseder, sch’i n’exista nagin motiv d’impediment tenor l’artitgel 8 alinea 2.[^114]
 
-<sup>2bis</sup> Sch’ella sequestrescha armas da fieu tenor l’artitgel 5 alinea 1 literas b–d, las qualas n’èn betg registradas en il sistem d’infurmaziun chantunal davart l’acquist d’armas da fieu tenor l’artitgel 32*a* alinea 2, per las qualas il possess legitim tenor l’artitgel 42*b* n’è betg vegnì annunzià u per las qualas la cumprova tenor l’artitgel 28*d* alinea 3 n’è betg vegnida furnida, sto il possessur inoltrar entaifer 3 mais ina dumonda per ina permissiun excepziunala tenor ils artitgels 28*c*–28*e* u transferir las armas da fieu ad ina persuna autorisada.[^113]
+<sup>2bis</sup> Sch’ella sequestrescha armas da fieu tenor l’artitgel 5 alinea 1 literas b–d, las qualas n’èn betg registradas en il sistem d’infurmaziun chantunal davart l’acquist d’armas da fieu tenor l’artitgel 32*a* alinea 2, per las qualas il possess legitim tenor l’artitgel 42*b* n’è betg vegnì annunzià u per las qualas la cumprova tenor l’artitgel 28*d* alinea 3 n’è betg vegnida furnida, sto il possessur inoltrar entaifer 3 mais ina dumonda per ina permissiun excepziunala tenor ils artitgels 28*c*–28*e* u transferir las armas da fieu ad ina persuna autorisada.[^115]
 
-<sup>2ter</sup> Sch’ella sequestrescha indrizs da chargiar da gronda capacitad e l’arma da fieu appartegnenta, sto il possessur inoltrar entaifer 3 mais ina dumonda per ina permissiun excepziunala tenor ils artitgels 28*c*–28*e* per l’arma da fieu u transferir ils objects ad ina persuna autorisada.[^114]
+<sup>2ter</sup> Sch’ella sequestrescha indrizs da chargiar da gronda capacitad e l’arma da fieu appartegnenta, sto il possessur inoltrar entaifer 3 mais ina dumonda per ina permissiun excepziunala tenor ils artitgels 28*c*–28*e* per l’arma da fieu u transferir ils objects ad ina persuna autorisada.[^116]
 
 <sup>3</sup>
 
 Ella confiscescha definitivamain ils objects sequestrads:
 
 - a. sch’igl exista il privel ch’els vegnian duvrads en moda abusiva, particularmain, perquai che persunas èn vegnidas smanatschadas u blessadas cun tals objects;
-- b. sch’i sa tracta d’objects tenor l’alinea 1 litera d u e ch’èn vegnids producids u apportads en il territori svizzer suenter ils 28 da fanadur 2010; u[^115]
-- c.[^116] sch’ils objects n’èn betg vegnids transferids ad ina persuna autorisada e sche la dumonda tenor l’alinea 2<sup>bis</sup> u 2<sup>ter</sup> n’è betg vegnida inoltrada u è vegnida refusada.[^117]
+- b. sch’i sa tracta d’objects tenor l’alinea 1 litera d u e ch’èn vegnids producids u apportads en il territori svizzer suenter ils 28 da fanadur 2010; u[^117]
+- c.[^118] sch’ils objects n’èn betg vegnids transferids ad ina persuna autorisada e sche la dumonda tenor l’alinea 2<sup>bis</sup> u 2<sup>ter</sup> n’è betg vegnida inoltrada u è vegnida refusada.[^119]
 
 <sup>4</sup> Ella communitgescha al post central la confiscaziun definitiva d’armas designond precisamain l’arma.
 
 <sup>5</sup> Il Cussegl federal regla la procedura per il cas che la restituziun n’è betg pussaivla.
 
-###### Art. 31a[^118] Recepziun d’armas tras ils chantuns
+###### Art. 31a[^120] Recepziun d’armas tras ils chantuns
 
 Ils chantuns èn obligads da prender encunter gratuitamain armas, parts essenzialas d’armas e parts d’armas construidas spezialmain, accessoris d’armas, muniziun ed elements da muniziun. Els dastgan adossar als titulars d’ina permissiun per il commerzi cun armas ina taxa per prender encunter quests objects.
 
-###### Art. 31b[^119] Post d’annunzia
+###### Art. 31b[^121] Post d’annunzia
 
 <sup>1</sup> Ils chantuns designeschan in post d’annunzia. Sias incumbensas pon els surdar ad organisaziuns d’impurtanza naziunala ch’èn activas en il sectur d’armas.
 
 <sup>2</sup> Il post d’annunzia ademplescha las incumbensas che al èn vegnidas surdadas tenor ils artitgels 11 alineas 3 e 4, 32*k* e 42*a*. Sin dumonda dat el las infurmaziuns necessarias a las autoritads da persecuziun penala dals chantuns e da la Confederaziun.
 
-###### Art. 31c[^120] Post central
+###### Art. 31c[^122] Post central
 
 <sup>1</sup> Il Cussegl federal designescha in post central che sustegna las autoritads executivas.
 
@@ -739,7 +739,7 @@ Ultra da sia incarica tenor ils artitgels 9*a* alinea 2, 22*b*, 24 alineas 3 e 4
 
 - a. el cusseglia las autoritads executivas;
 - b. el coordinescha lur activitads;
-- b<sup>bis</sup>.[^121] el elavura dumondas d’autoritads svizras u d’autoritads estras da repersequitar armas da fieu, lur parts essenzialas u lur parts accessoricas sco er muniziun ed elements da muniziun e transferescha ad autoritads estras las dumondas correspundentas d’autoritads svizras; el è il post da contact per dumondas tecnicas ed operativas en il sectur da la repersequitabladad;
+- b<sup>bis</sup>.[^123] el elavura dumondas d’autoritads svizras u d’autoritads estras da repersequitar armas da fieu, lur parts essenzialas u lur parts accessoricas sco er muniziun ed elements da muniziun e transferescha ad autoritads estras las dumondas correspundentas d’autoritads svizras; el è il post da contact per dumondas tecnicas ed operativas en il sectur da la repersequitabladad;
 - c. el funghescha sco post da retschavida e d’annunzia central per il barat d’infurmaziuns cun ils ulteriurs stadis da Schengen;
 - d. el transferescha als chantuns da domicil las communicaziuns sur da persunas che abitan en Svizra e che han acquistà in’arma da fieu en in stadi da Schengen;
 - e. el elavura las recumandaziuns concernent in’applicaziun unitara da la legislaziun davart las armas e concernent la concessiun da permissiuns excepziunalas;
@@ -747,25 +747,25 @@ Ultra da sia incarica tenor ils artitgels 9*a* alinea 2, 22*b*, 24 alineas 3 e 4
 
 <sup>3</sup> Il Cussegl federal regla ils detagls da l’activitad dal post central.
 
-###### Art. 31d[^122] Servetsch naziunal da coordinaziun per l’evaluaziun da fastizs d’armas da fieu
+###### Art. 31d[^124] Servetsch naziunal da coordinaziun per l’evaluaziun da fastizs d’armas da fieu
 
 <sup>1</sup> La Confederaziun ed ils chantuns pon manar in servetsch naziunal da coordinaziun per l’evaluaziun centrala da fastizs d’armas da fieu tenor l’artitgel 4 alinea 1 literas a ed f.
 
 <sup>2</sup> El stat sut la direcziun dal post central.
 
-###### Art. 32[^123] Taxas
+###### Art. 32[^125] Taxas
 
 Il Cussegl federal fixescha las taxa per:
 
 - a. elavurar permissiuns, examinaziuns e confermas tenor questa lescha;
-- b.[^124] metter en salv las armas ch’èn vegnidas sequestradas ed ils objects privlus purtads en moda abusiva ch’èn vegnids sequestrads;
-- c.[^125] prender mesiras en connex cun la sequestraziun, cun la confiscaziun definitiva e cun l’utilisaziun d’objects tenor l’artitgel 4.
+- b.[^126] metter en salv las armas ch’èn vegnidas sequestradas ed ils objects privlus purtads en moda abusiva ch’èn vegnids sequestrads;
+- c.[^127] prender mesiras en connex cun la sequestraziun, cun la confiscaziun definitiva e cun l’utilisaziun d’objects tenor l’artitgel 4.
 
-# 7a. chapitel[^126] Elavuraziun da datas e protecziun da datas
+# 7a. chapitel[^128] Elavuraziun da datas e protecziun da datas
 
-## 1. secziun[^127] Elavuraziun da datas
+## 1. secziun[^129] Elavuraziun da datas
 
-###### Art. 32a[^128] Sistems d’infurmaziun
+###### Art. 32a[^130] Sistems d’infurmaziun
 
 <sup>1</sup>
 
@@ -774,7 +774,7 @@ Il post spezialisà maina las suandantas bancas da datas:
 - a. banca da datas davart l’acquist d’armas tras burgais esters senza permissiun da domicil (DEWA);
 - b. banca da datas davart l’acquist d’armas tras persunas cun domicil en in auter stadi da Schengen (DEWS);
 - c. banca da datas davart la revocaziun e davart la refusa da permissiuns e davart la sequestraziun d’armas (DEBBWA);
-- d. banca da datas davart la surlaschada d’armas da l’armada sco proprietad e davart persunas obligadas da far la mustra e davart appartegnents da l’armada, per ils quals exista tenor l’artitgel 113 da la Lescha militara dals 3 da favrer 1995[^129] in motiv d’impediment per posseder in’arma persunala (DAWA);
+- d. banca da datas davart la surlaschada d’armas da l’armada sco proprietad e davart persunas obligadas da far la mustra e davart appartegnents da l’armada, per ils quals exista tenor l’artitgel 113 da la Lescha militara dals 3 da favrer 1995[^131] in motiv d’impediment per posseder in’arma persunala (DAWA);
 - e. banca da datas davart las marcaziuns per repersequitar armas da fieu e lur muniziun (DARUE).
 
 <sup>2</sup> Mintga chantun maina in sistem d’infurmaziun electronic davart l’acquist e davart il possess d’armas da fieu.
@@ -787,11 +787,11 @@ Il post spezialisà maina las suandantas bancas da datas:
 
 <sup>6</sup> Il Cussegl federal determinescha las premissas che ston esser ademplidas per che la Confederaziun concedia agids finanzials tenor l’alinea 5.
 
-###### Art. 32a<sup>bis</sup>[^130] Annunzia dal numer da la AVS
+###### Art. 32a<sup>bis</sup>[^132] Annunzia dal numer da la AVS
 
-Las autoritads ch’elavuran online datas en ils sistems d’infurmaziun tenor l’artitgel 32*a* alineas 2 e 3 annunzian al post central ils numers da la AVS tenor l’artitgel 50*c* da la Lescha federala dals 20 da december 1946[^131] davart l’assicuranza per vegls e survivents per duvrar tals en la DEBBWA ed en la DAWA.
+Las autoritads ch’elavuran online datas en ils sistems d’infurmaziun tenor l’artitgel 32*a* alineas 2 e 3 annunzian al post central ils numers da la AVS tenor l’artitgel 50*c* da la Lescha federala dals 20 da december 1946[^133] davart l’assicuranza per vegls e survivents per duvrar tals en la DEBBWA ed en la DAWA.
 
-###### Art. 32b[^132] Cuntegns da las bancas da datas
+###### Art. 32b[^134] Cuntegns da las bancas da datas
 
 <sup>1</sup>
 
@@ -805,8 +805,8 @@ La DEWA e la DEWS cuntegnan las suandantas datas:
 
 La DEBBWA cuntegna las suandantas datas:
 
-- a. persunalias e numer da la AVS[^133] da persunas, da las qualas èn vegnidas revocadas u a las qualas èn vegnidas refusadas permissiuns u da las qualas èn vegnidas sequestradas armas;
-- b.[^134] circumstanzas che han chaschunà la revocaziun u la refusa da la permissiun;
+- a. persunalias e numer da la AVS[^135] da persunas, da las qualas èn vegnidas revocadas u a las qualas èn vegnidas refusadas permissiuns u da las qualas èn vegnidas sequestradas armas;
+- b.[^136] circumstanzas che han chaschunà la revocaziun u la refusa da la permissiun;
 - c. gener, tip e numer da l’arma sco er data dal transferiment;
 - d. circumstanzas che han chaschunà la sequestraziun;
 - e. disposiziuns per las armas sequestradas;
@@ -818,7 +818,7 @@ La DAWA cuntegna las suandantas datas:
 
 - a. persunalias e numer da la AVS da las persunas, a las qualas è vegnida surlaschada in’arma sco proprietad, cur ch’ellas èn sortidas da l’armada;
 - b. persunalias e numer da la AVS da las persunas, da las qualas è vegnida prendida davent u revocada – sin basa da la legislaziun militara – l’arma persunala u l’arma ad emprest;
-- c. persunalias e numer da la AVS da las persunas, a las qualas n’è vegnida consegnada nagina arma pervia da motivs d’impediment concernent la consegna da l’arma persunala tenor l’artitgel 113 da la Lescha militara dals 3 da favrer 1995[^135];
+- c. persunalias e numer da la AVS da las persunas, a las qualas n’è vegnida consegnada nagina arma pervia da motivs d’impediment concernent la consegna da l’arma persunala tenor l’artitgel 113 da la Lescha militara dals 3 da favrer 1995[^137];
 - d. gener, tip e numer da l’arma sco er data dal transferiment u da la privaziun;
 - e. circumstanzas che han chaschunà che l’arma n’è betg vegnida consegnada, che l’arma è vegnida prendida davent u revocada da questas persunas;
 - f. disposiziun per las armas sequestradas;
@@ -838,7 +838,7 @@ La DARUE cuntegna las suandantas datas:
 Il sistem d’infurmaziun tenor l’artitgel 32*a* alinea 2 cuntegna las suandantas datas:
 
 - a. persunalias e numer da register da l’acquistader e da la persuna che transferescha l’arma;
-- b.[^136] gener da l’arma u da la part essenziala da l’arma, producent, designaziun, caliber, numer da l’arma, data dal transferiment e data da la destrucziun;
+- b.[^138] gener da l’arma u da la part essenziala da l’arma, producent, designaziun, caliber, numer da l’arma, data dal transferiment e data da la destrucziun;
 - c. persunalias dal titular d’ina carta europeica d’armas da fieu tenor l’artitgel 25*b* ed indicaziuns che figureschan en quella;
 - d. persunalias dal titular d’ina permissiun per purtar in’arma tenor l’artitgel 27 ed indicaziuns che figureschan en quella.
 
@@ -853,7 +853,7 @@ Il sistem d’infurmaziun cuminaivel armonisà tenor l’artitgel 32*a* alinea 3
 
 <sup>7</sup> Ils sistems d’infurmaziun tenor l’artitgel 32*a* alineas 2 e 3 dastgan er cuntegnair il numer da la AVS.
 
-###### Art. 32c[^137] Communicaziun da datas
+###### Art. 32c[^139] Communicaziun da datas
 
 <sup>1</sup>
 
@@ -865,7 +865,7 @@ Tut las datas da la DEWA, da la DEBBWA e da la DARUE pon vegnir communitgadas a 
 
 <sup>2</sup> Tut las datas da la DEWA, da la DEBBWA, da la DAWA e da la DARUE pon vegnir rendidas accessiblas a las autoritads da persecuziun penala da la Confederaziun e dals chantuns, a las autoritads da polizia dals chantuns sco er a las autoritads da duana cun agid d’ina procedura d’invista.
 
-<sup>3</sup> Tut las datas da la DEBBWA e da la DAWA pon vegnir rendidas accessiblas cun agid d’ina procedura d’invista als posts cumpetents da l’administraziun militara ed als posts cumpetents per l’execuziun da la Lescha federala dals 25 da settember 2020[^138] davart ils precursurs da substanzas explosivas.[^139]
+<sup>3</sup> Tut las datas da la DEBBWA e da la DAWA pon vegnir rendidas accessiblas cun agid d’ina procedura d’invista als posts cumpetents da l’administraziun militara ed als posts cumpetents per l’execuziun da la Lescha federala dals 25 da settember 2020[^140] davart ils precursurs da substanzas explosivas.[^141]
 
 <sup>4</sup> Il post central communitgescha immediatamain als posts cumpetents da l’administraziun militara ils appartegnents da l’armada e las persunas obligadas da far la mustra ch’èn vegnids inscrits da nov en la DEBBWA, sch’ina permissiun è vegnida revocada u refusada u sch’ina arma è vegnida sequestrada dad els. La communicaziun al Sistem d’infurmaziun per la gestiun integrada da las resursas (PSN) vegn fatga en ina procedura automatisada.
 
@@ -877,9 +877,9 @@ Tut las datas da la DEWA, da la DEBBWA e da la DARUE pon vegnir communitgadas a 
 
 <sup>8</sup> Il Cussegl federal regla en tge dimensiun che las datas duain vegnir communitgadas a las autoritads da la Confederaziun e dals chantuns sco er lur controlla, lur conservaziun, lur rectificaziun e lur stizzada.
 
-## 2. secziun Elavuraziun da datas e protecziun da datas en il rom da las cunvegnas d’associaziun a la reglamentaziun da Schengen[^140]
+## 2. secziun Elavuraziun da datas e protecziun da datas en il rom da las cunvegnas d’associaziun a la reglamentaziun da Schengen[^142]
 
-###### Art. 32d[^141] Communicaziun da datas da persunas ad in stadi da Schengen
+###### Art. 32d[^143] Communicaziun da datas da persunas ad in stadi da Schengen
 
 La communicaziun da datas da persunas a las autoritads cumpetentas da stadis da Schengen ha il medem status giuridic sco la communicaziun da datas persunalas tranter organs federals.
 
@@ -899,26 +899,26 @@ Sch’in terz stadi na garantescha betg in nivel da protecziun da datas adequat,
 
 <sup>4</sup> Il Cussegl federal fixescha la dimensiun da las garanzias che ston vegnir furnidas e las modalitads per furnir questas garanzias.
 
-###### Art. 32f[^142]
+###### Art. 32f[^144]
 
 ###### Art. 32g Dretg da dar infurmaziuns
 
-Il dretg da dar infurmaziuns sa drizza tenor las disposiziuns davart la protecziun da datas da la Confederaziun u dals chantuns.[^143] Il possessur da la collecziun da datas dat er infurmaziuns davart las indicaziuns disponiblas da la derivanza da las datas.
+Il dretg da dar infurmaziuns sa drizza tenor las disposiziuns davart la protecziun da datas da la Confederaziun u dals chantuns.[^145] Il possessur da la collecziun da datas dat er infurmaziuns davart las indicaziuns disponiblas da la derivanza da las datas.
 
-###### Art. 32h e 32i [^144]
+###### Art. 32h e 32i [^146]
 
-## 3. secziun[^145] Obligaziuns d’annunzia
+## 3. secziun[^147] Obligaziuns d’annunzia
 
 ###### Art. 32j Annunzias en il sectur da l’administraziun militara
 
-<sup>1</sup> ...[^146]
+<sup>1</sup> ...[^148]
 
 <sup>2</sup>
 
 Ils posts cumpetents da l’administraziun militara communitgeschan al post central:
 
 - a. l’identitad ed il numer da la AVS da persunas, a las qualas è vegnida surlaschada in’arma sco possess, cur ch’ellas en sortidas da l’armada, sco er il gener ed il numer da l’arma;
-- b. l’identitad ed il numer da la AVS da persunas, da las qualas è vegnida prendida davent u revocada – sin basa da la legislaziun militara – l’arma persunala u l’arma ad emprest u a las qualas n’è betg vegnida consegnada l’arma persunala u l’arma ad emprest.[^147]
+- b. l’identitad ed il numer da la AVS da persunas, da las qualas è vegnida prendida davent u revocada – sin basa da la legislaziun militara – l’arma persunala u l’arma ad emprest u a las qualas n’è betg vegnida consegnada l’arma persunala u l’arma ad emprest.[^149]
 
 ###### Art. 32k Obligaziun d’annunzia da las autoritads chantunalas e dals posts d’annunzia
 
@@ -930,19 +930,19 @@ Las autoritads chantunalas cumpetentas sco er ils posts d’annunzia transmettan
 
 # 8. chapitel Disposiziuns penalas
 
-###### Art. 33[^148] Delicts e crims[^149]
+###### Art. 33[^150] Delicts e crims[^151]
 
 <sup>1</sup>
 
 Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià, tgi che fa intenziunadamain il suandant:
 
-- a.[^150] offrescha, transferescha, intermediescha, acquista, posseda, producescha, mida, modifitgescha, porta, exporta en in stadi da Schengen u apporta en il territori svizzer senza autorisaziun armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun u elements da muniziun;
-- a<sup>bis</sup>.[^151] allontanescha, fa nunenconuschaivel, mida u cumplettescha senza autorisaziun la marcaziun ch’è prescritta tenor l’artitgel 18*a* per armas da fieu, per lur parts essenzialas u per lur accessoris;
+- a.[^152] offrescha, transferescha, intermediescha, acquista, posseda, producescha, mida, modifitgescha, porta, exporta en in stadi da Schengen u apporta en il territori svizzer senza autorisaziun armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun u elements da muniziun;
+- a<sup>bis</sup>.[^153] allontanescha, fa nunenconuschaivel, mida u cumplettescha senza autorisaziun la marcaziun ch’è prescritta tenor l’artitgel 18*a* per armas da fieu, per lur parts essenzialas u per lur accessoris;
 - b. apporta – sco titular d’ina permissiun per il commerzi cun armas – en il territori svizzer armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun u elements da muniziun, senza annunziar u declerar correctamain quests objects;
 - c. obtegna tras fraud ina permissiun per il commerzi cun armas cun far indicaziuns faussas u incumplettas;
 - d. violescha las obligaziuns tenor l’artitgel 21;
 - e. na metta – sco titular d’ina permissiun per il commerzi cun armas – betg en salv en moda segira armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun u elements da muniziun (art. 17 al. 2 lit. d);
-- f.[^152]
+- f.[^154]
   sco titular d’ina permissiun per il commerzi cun armas:
   - 1. producescha u apporta en il territori svizzer armas da fieu, lur parts essenzialas, accessoris d’armas u muniziun, senza munir quests objects cun ina marcaziun tenor l’artitgel 18*a* u 18*b*,
   - 2. offrescha, acquista, transferescha u intermediescha armas da fieu, lur parts essenzialas, accessoris d’armas u muniziun che n’èn betg vegnids marcads tenor l’artitgel 18*a* u 18*b*,
@@ -955,11 +955,11 @@ Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià,
 
 Cun in chasti da detenziun da fin 5 onns u cun in chasti pecuniar vegn chastià, tgi che fa intenziunadamain, a titel professiunal e senza autorisaziun il suandant:
 
-- a.[^153] offrescha, transferescha, intermediescha, producescha, reparescha, mida, modifitgescha, exporta en in stadi da Schengen u apporta en il territori svizzer armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun u elements da muniziun;
-- b.[^154] ...
-- c.[^155] offrescha, acquista, transferescha u intermediescha armas da fieu, lur parts essenzialas u construidas spezialmain, accessoris d’armas u muniziun che n’èn betg vegnids marcads tenor l’artitgel 18*a* u 18*b* u ch’èn vegnids apportads illegalmain en il territori svizzer.
+- a.[^155] offrescha, transferescha, intermediescha, producescha, reparescha, mida, modifitgescha, exporta en in stadi da Schengen u apporta en il territori svizzer armas, parts essenzialas d’armas u parts d’armas construidas spezialmain, accessoris d’armas, muniziun u elements da muniziun;
+- b.[^156] ...
+- c.[^157] offrescha, acquista, transferescha u intermediescha armas da fieu, lur parts essenzialas u construidas spezialmain, accessoris d’armas u muniziun che n’èn betg vegnids marcads tenor l’artitgel 18*a* u 18*b* u ch’èn vegnids apportads illegalmain en il territori svizzer.
 
-###### Art. 34[^156] Surpassaments
+###### Art. 34[^158] Surpassaments
 
 <sup>1</sup>
 
@@ -976,8 +976,8 @@ Cun ina multa vegn chastià, tgi che:
 - i. n’ademplescha betg sias obligaziuns d’annunzia tenor l’artitgel 7*a* alinea 1, 9*c*, 11 alineas 3 e 4, 11*a* alinea 2, 17 alinea 7 u 42 alinea 5;
 - j. n’ademplescha betg sco ertavel sias obligaziuns tenor l’artitgel 6*a,* 8 alinea 2<sup>bis</sup> u 11 alinea 4;
 - k. applitgescha furmas d’offrir scumandadas (art. 7*b*);
-- l.[^157] obtegna tras fraud il fegl accumpagnant cun far indicaziuns faussas u incumplettas;
-- l<sup>bis</sup>.[^158] exporta en in stadi da Schengen armas da fieu, lur parts essenzialas u muniziun (art. 22*b* al. 1), senza ch’il fegl accumpagnant saja vegnì agiuntà a la spediziun;
+- l.[^159] obtegna tras fraud il fegl accumpagnant cun far indicaziuns faussas u incumplettas;
+- l<sup>bis</sup>.[^160] exporta en in stadi da Schengen armas da fieu, lur parts essenzialas u muniziun (art. 22*b* al. 1), senza ch’il fegl accumpagnant saja vegnì agiuntà a la spediziun;
 - m. maina cun sai – cun entrar en Svizra or d’in stadi da Schengen – armas da fieu, parts essenzialas d’armas u parts d’armas construidas spezialmain u muniziun senza avair la carta europeica d’armas da fieu (art. 25*a* al. 4);
 - n. transporta in’arma da fieu senza separar l’arma e la muniziun (art. 28 al. 2);
 - o. cuntrafa intenziunadamain en autra moda ad ina disposiziun da questa lescha, da la quala il surpassament vegn declerà dal Cussegl federal sco chastiabel en las disposiziuns executivas.
@@ -986,17 +986,17 @@ Cun ina multa vegn chastià, tgi che:
 
 ###### Art. 35 Cuntravenziuns commessas en interpresas
 
-Per cuntravenziuns commessas en interpresas valan ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^159] davart il dretg penal administrativ.
+Per cuntravenziuns commessas en interpresas valan ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^161] davart il dretg penal administrativ.
 
 ###### Art. 36 Persecuziun penala
 
 <sup>1</sup> Ils chantuns persequiteschan e giuditgeschan cuntravenziuns. La Confederaziun sustegna la coordinaziun da la persecuziun penala tranter ils chantuns.
 
-<sup>2</sup> Il UDSC intercurescha e giuditgescha surpassaments da questa lescha en cas dal transit en il traffic da viadi ed en cas da l’apport d’armas en il territori svizzer.[^160]
+<sup>2</sup> Il UDSC intercurescha e giuditgescha surpassaments da questa lescha en cas dal transit en il traffic da viadi ed en cas da l’apport d’armas en il territori svizzer.[^162]
 
 <sup>3</sup> Sch’in surpassament tenor l’alinea 2 è il medem mument ina cuntravenziun cunter la legislaziun da duana u cunter la legislaziun davart la taglia sin la plivalur, vegn applitgà il chasti ch’è previs per la cuntravenziun pli greva; il chasti po vegnir augmentà commensuradamain.
 
-###### Art. 37[^161]
+###### Art. 37[^163]
 
 # 9. chapitel Disposiziuns finalas
 
@@ -1006,7 +1006,7 @@ Per cuntravenziuns commessas en interpresas valan ils artitgels 6 e 7 da la Lesc
 
 <sup>2</sup> Els decreteschan las disposiziuns per l’execuziun chantunala e communitgeschan quellas a las autoritads federalas.
 
-###### Art. 39[^162]
+###### Art. 39[^164]
 
 ###### Art. 40 Disposiziuns executivas dal Cussegl federal
 
@@ -1014,11 +1014,11 @@ Per cuntravenziuns commessas en interpresas valan ils artitgels 6 e 7 da la Lesc
 
 <sup>2</sup> En quellas regla el en spezial la furma ed il cuntegn da las permissiuns.
 
-<sup>3</sup> El designescha las autoritads che endateschan directamain las datas en las bancas da datas federalas.[^163]
+<sup>3</sup> El designescha las autoritads che endateschan directamain las datas en las bancas da datas federalas.[^165]
 
-<sup>4</sup> El po surdar incumbensas executivas al UDSC.[^164]
+<sup>4</sup> El po surdar incumbensas executivas al UDSC.[^166]
 
-###### Art. 41[^165]
+###### Art. 41[^167]
 
 ###### Art. 42 Disposiziun transitorica
 
@@ -1026,17 +1026,17 @@ Per cuntravenziuns commessas en interpresas valan ils artitgels 6 e 7 da la Lesc
 
 <sup>2</sup> Il dretg resta garantì, fin ch’ina decisiun davart la dumonda è vegnida prendida.
 
-<sup>3</sup> Las permissiuns d’import, d’export e da transit tenor la Lescha dals 30 da zercladur 1972[^166] e dals 13 da december 1996[^167] davart il material da guerra mantegnan lur valaivladad.
+<sup>3</sup> Las permissiuns d’import, d’export e da transit tenor la Lescha dals 30 da zercladur 1972[^168] e dals 13 da december 1996[^169] davart il material da guerra mantegnan lur valaivladad.
 
-<sup>4</sup> Tgi che ha tenor il dretg vertent ina permissiun per l’import, per l’export e per il transit d’armas, da parts essenzialas d’armas, da muniziun e d’elements da muniziun a titel professiunal, dastga vinavant apportar en il territori svizzer u exportar quests objects sin basa da questa permissiun.[^168]
+<sup>4</sup> Tgi che ha tenor il dretg vertent ina permissiun per l’import, per l’export e per il transit d’armas, da parts essenzialas d’armas, da muniziun e d’elements da muniziun a titel professiunal, dastga vinavant apportar en il territori svizzer u exportar quests objects sin basa da questa permissiun.[^170]
 
-<sup>5</sup> Tgi che posseda gia armas, parts essenzialas d’armas u parts d’armas construidas spezialmain tenor l’artitgel 5 alinea 2 u accessoris d’armas tenor l’artitgel 5 alinea 1 litera g, sto annunziar quests objects entaifer 3 mais suenter l’entrada en vigur da questa disposiziun a las autoritads chantunalas ch’èn cumpetentas per conceder permissiuns excepziunalas.[^169]
+<sup>5</sup> Tgi che posseda gia armas, parts essenzialas d’armas u parts d’armas construidas spezialmain tenor l’artitgel 5 alinea 2 u accessoris d’armas tenor l’artitgel 5 alinea 1 litera g, sto annunziar quests objects entaifer 3 mais suenter l’entrada en vigur da questa disposiziun a las autoritads chantunalas ch’èn cumpetentas per conceder permissiuns excepziunalas.[^171]
 
-<sup>6</sup> Entaifer 6 mais suenter l’entrada en vigur dal scumond tenor l’artitgel 5 alinea 2 po vegnir inoltrada ina dumonda per ina permissiun excepziunala. Exceptà da questa disposiziun è, tgi che ha gia ina permissiun excepziunala valaivla per acquistar l’arma. Tgi che na vul betg inoltrar ina dumonda, sto transferir ils objects entaifer 6 mais suenter l’entrada en vigur dal scumond ad ina persuna autorisada.[^170]
+<sup>6</sup> Entaifer 6 mais suenter l’entrada en vigur dal scumond tenor l’artitgel 5 alinea 2 po vegnir inoltrada ina dumonda per ina permissiun excepziunala. Exceptà da questa disposiziun è, tgi che ha gia ina permissiun excepziunala valaivla per acquistar l’arma. Tgi che na vul betg inoltrar ina dumonda, sto transferir ils objects entaifer 6 mais suenter l’entrada en vigur dal scumond ad ina persuna autorisada.[^172]
 
-<sup>7</sup> Sche la dumonda per ina permissiun excepziunala vegn refusada, ston ils objects vegnir transferids entaifer 4 mais suenter la refusa ad ina persuna autorisada.[^171]
+<sup>7</sup> Sche la dumonda per ina permissiun excepziunala vegn refusada, ston ils objects vegnir transferids entaifer 4 mais suenter la refusa ad ina persuna autorisada.[^173]
 
-###### Art. 42a[^172] Disposiziun transitorica da la midada dals 17 da december 2004
+###### Art. 42a[^174] Disposiziun transitorica da la midada dals 17 da december 2004
 
 <sup>1</sup> Tgi che posseda gia in’arma da fieu u ina part essenziala d’ina arma tenor l’artitgel 10, sto annunziar quest object al post d’annunzia dal chantun da domicil, e quai entaifer in onn suenter l’entrada en vigur da la midada dals 17 da december 2004 da questa lescha.
 
@@ -1047,7 +1047,7 @@ Tenor l’alinea 1 na ston betg vegnir annunziadas:
 - a. armas da fieu u parts essenzialas d’armas ch’èn vegnidas acquistadas da ses temp d’in titular d’ina permissiun per il commerzi cun armas;
 - b. armas da fieu d’ordonanza ch’èn – da ses temp – vegnidas cedidas da l’administraziun militara sco proprietad.
 
-###### Art. 42b[^173] Disposiziun transitorica da la midada dals 28 da settember 2018
+###### Art. 42b[^175] Disposiziun transitorica da la midada dals 28 da settember 2018
 
 <sup>1</sup> Tgi ch’è en possess d’ina arma da fieu tenor l’artitgel 5 alinea 1 literas b–d il mument da l’entrada en vigur da la midada dals 28 da settember 2018 da questa lescha, sto annunziar entaifer 3 onns il possess legitim da questa arma a las autoritads cumpetentas dal chantun da domicil.
 
@@ -1059,7 +1059,7 @@ Tenor l’alinea 1 na ston betg vegnir annunziadas:
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 1999[^174]
+Data da l’entrada en vigur: 1. da schaner 1999[^176]
 
 Agiunta
 
@@ -1069,11 +1069,11 @@ Agiunta
 
 Las cunvegnas d’associaziun a la reglamentaziun da Schengen cumpiglian:
 
-- a. la Cunvegna dals 26 d’october 2004[^175] tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da quest stadi tar la realisaziun, l’applicaziun ed il svilup da l’acquist da Schengen;
-- b. la Cunvegna dals 26 d’october 2004[^176] en furma d’ina correspundenza tranter il Cussegl da l’Uniun europeica e la Confederaziun svizra davart ils comités che sustegnan la Cumissiun europeica tar l’execuziun da sias cumpetenzas da realisaziun;
-- c. la Cunvegna dals 17 da december 2004[^177] tranter la Confederaziun svizra, la Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun, l’applicaziun ed il svilup da l’acquist a Schengen e davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar ina dumonda d’asil inoltrada en Svizra, en Islanda u en Norvegia;
-- d. la Cunvegna dals 28 d’avrigl 2005[^178] tranter la Confederaziun svizra ed il Reginavel dal Danemarc davart la realisaziun, l’applicaziun ed il svilup da quellas parts da l’acquist a Schengen che sa basan sin disposiziuns dal titel IV dal Tractat che instituescha la Communitad europeica;
-- e. il Protocol dals 28 da favrer 2008[^179] tranter la Confederaziun svizra, l’Uniun europeica, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun dal Principadi da Liechtenstein a la Cunvegna tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da la Confederaziun svizra a la realisaziun, a l’applicaziun ed al svilup da l’acquist da Schengen.
+- a. la Cunvegna dals 26 d’october 2004[^177] tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da quest stadi tar la realisaziun, l’applicaziun ed il svilup da l’acquist da Schengen;
+- b. la Cunvegna dals 26 d’october 2004[^178] en furma d’ina correspundenza tranter il Cussegl da l’Uniun europeica e la Confederaziun svizra davart ils comités che sustegnan la Cumissiun europeica tar l’execuziun da sias cumpetenzas da realisaziun;
+- c. la Cunvegna dals 17 da december 2004[^179] tranter la Confederaziun svizra, la Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun, l’applicaziun ed il svilup da l’acquist a Schengen e davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar ina dumonda d’asil inoltrada en Svizra, en Islanda u en Norvegia;
+- d. la Cunvegna dals 28 d’avrigl 2005[^180] tranter la Confederaziun svizra ed il Reginavel dal Danemarc davart la realisaziun, l’applicaziun ed il svilup da quellas parts da l’acquist a Schengen che sa basan sin disposiziuns dal titel IV dal Tractat che instituescha la Communitad europeica;
+- e. il Protocol dals 28 da favrer 2008[^181] tranter la Confederaziun svizra, l’Uniun europeica, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun dal Principadi da Liechtenstein a la Cunvegna tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da la Confederaziun svizra a la realisaziun, a l’applicaziun ed al svilup da l’acquist da Schengen.
 
 [^1]: SR 101
 [^2]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
@@ -1098,159 +1098,161 @@ Las cunvegnas d’associaziun a la reglamentaziun da Schengen cumpiglian:
 [^21]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
 [^22]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
 [^23]: Versiun tenor la cifra 17 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^24]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^25]: Abolì tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, cun effect dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^26]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^27]: SR 120
-[^28]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^29]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^24]: Versiun tenor la cifra 11 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, en vigur dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
+[^25]: SR 330
+[^26]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^27]: Abolì tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, cun effect dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^28]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^29]: SR 120
 [^30]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^31]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^32]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^33]: SR 510.10
-[^34]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^35]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^36]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^37]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^38]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^39]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^40]: Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2008 5499; BBl 2006 2713). Versiun tenor la cifra 6 da la LF dals 19 da mars 2010 davart la realisaziun dal Conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387 3417; BBl 2009 6749).
-[^41]: Oz: art. 10 al. 1 e 2.
-[^42]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^43]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^44]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^45]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^46]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^47]: Abolì tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, cun effect dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^48]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^49]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^50]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^31]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^32]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^33]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^34]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^35]: SR 510.10
+[^36]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^37]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^38]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^39]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^40]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^41]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^42]: Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2008 5499; BBl 2006 2713). Versiun tenor la cifra 6 da la LF dals 19 da mars 2010 davart la realisaziun dal Conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387 3417; BBl 2009 6749).
+[^43]: Oz: art. 10 al. 1 e 2.
+[^44]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^45]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^46]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^47]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^48]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^49]: Abolì tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, cun effect dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^50]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
 [^51]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^52]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^53]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^54]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^55]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^56]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin (AS 2008 447; BBl 2004 5965). Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^57]: Abolì la segunda frasa tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, cun effect dapi il 1. da sett. 2020 (AS 2019 2415, 2020 2953; BBl 2018 1881).
-[^58]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^59]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^60]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^61]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^62]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^63]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 14 da dec. 2019 (AS 2019 2415; BBl 2018 1881).
-[^64]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 14 da dec. 2019 (AS 2019 2415; BBl 2018 1881).
-[^65]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 14 da dec. 2019 (AS 2019 2415; BBl 2018 1881).
-[^66]: Oriundamain avant l’art. 23. Versiun tenor la cifra I 1 da la LF dals 22 da zer. 2001 davart la coordinaziun da la legislaziun federala davart las armas, il material da guerra, las materias explosivas sco er ils bains utilisabels per intents civils e militars, en vigur dapi il 1. da mars 2002 (AS 2002 248; BBl 2000 3369).
-[^67]: Integrà tras la cifra I 1 da la LF dals 22 da zer. 2001 davart la coordinaziun da la legislaziun federala davart las armas, il material da guerra, las materias explosivas sco er ils bains utilisabels per intents civils e militars, en vigur dapi il 1. da mars 2002 (AS 2002 248; BBl 2000 3369).
-[^68]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^69]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin (AS 2008 447; BBl 2004 5965). Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
-[^70]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas (AS 2010 2899; BBl 2009 3649). Versiun tenor la cifra I 13 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^71]: Versiun tenor la cifra 6 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
-[^72]: SR 631.0
-[^73]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^74]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^75]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^76]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^52]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^53]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^54]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^55]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^56]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^57]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^58]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin (AS 2008 447; BBl 2004 5965). Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^59]: Abolì la segunda frasa tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, cun effect dapi il 1. da sett. 2020 (AS 2019 2415, 2020 2953; BBl 2018 1881).
+[^60]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^61]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^62]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^63]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^64]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^65]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 14 da dec. 2019 (AS 2019 2415; BBl 2018 1881).
+[^66]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 14 da dec. 2019 (AS 2019 2415; BBl 2018 1881).
+[^67]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 14 da dec. 2019 (AS 2019 2415; BBl 2018 1881).
+[^68]: Oriundamain avant l’art. 23. Versiun tenor la cifra I 1 da la LF dals 22 da zer. 2001 davart la coordinaziun da la legislaziun federala davart las armas, il material da guerra, las materias explosivas sco er ils bains utilisabels per intents civils e militars, en vigur dapi il 1. da mars 2002 (AS 2002 248; BBl 2000 3369).
+[^69]: Integrà tras la cifra I 1 da la LF dals 22 da zer. 2001 davart la coordinaziun da la legislaziun federala davart las armas, il material da guerra, las materias explosivas sco er ils bains utilisabels per intents civils e militars, en vigur dapi il 1. da mars 2002 (AS 2002 248; BBl 2000 3369).
+[^70]: Versiun tenor l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^71]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin (AS 2008 447; BBl 2004 5965). Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
+[^72]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas (AS 2010 2899; BBl 2009 3649). Versiun tenor la cifra I 13 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^73]: Versiun tenor la cifra 6 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+[^74]: SR 631.0
+[^75]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^76]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
 [^77]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^78]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^79]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
-[^80]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
+[^78]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^79]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^80]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
 [^81]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
-[^82]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^83]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^84]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^85]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
-[^86]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da schan. 2013 (AS 2012 4551 6775; BBl 2011 4555).
-[^87]: Integrà tras la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
-[^88]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^89]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^90]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
-[^91]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^92]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^93]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da schan. 2013 (AS 2012 4551 6775; BBl 2011 4555).
-[^94]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^95]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^82]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
+[^83]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
+[^84]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^85]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^86]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^87]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
+[^88]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da schan. 2013 (AS 2012 4551 6775; BBl 2011 4555).
+[^89]: Integrà tras la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
+[^90]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^91]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^92]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
+[^93]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^94]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^95]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da schan. 2013 (AS 2012 4551 6775; BBl 2011 4555).
 [^96]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
 [^97]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^98]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^99]: Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713). Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^98]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^99]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
 [^100]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^101]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^101]: Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713). Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
 [^102]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
 [^103]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^104]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^105]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^106]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^107]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^108]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^109]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^110]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^111]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^112]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^104]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^105]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^106]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^107]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^108]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^109]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^110]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^111]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^112]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
 [^113]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^114]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^115]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^114]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^115]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
 [^116]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
 [^117]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^118]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^119]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^118]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^119]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
 [^120]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^121]: Integrà tras l’art. 2 dal COF dals 23 da dec. 2011 davart l’approvaziun e la realisaziun dal Protocol da l’ONU davart las armas da fieu, en vigur dapi il 1. da schan. 2013 (AS 2012 6777; BBl 2011 4555).
+[^121]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
 [^122]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^123]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^124]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
-[^125]: Integrà tras la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
-[^126]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^127]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^128]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
-[^129]: SR 510.10
-[^130]: Integrà tras la cifra I da la LF dals 23 da dec. 2011 (AS 2012 4551; BBl 2011 4555). Versiun tenor la cifra 15 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^131]: SR 831.10
-[^132]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
-[^133]: Expressiun tenor la cifra 15 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^134]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^135]: SR 510.10
-[^136]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 14 da dec. 2019 (AS 2019 2415; BBl 2018 1881).
-[^137]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
-[^138]: SR 941.42
-[^139]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 25 da sett. 2020 davart ils precursurs da substanzas explosivas, en vigur dapi il 1. da schan. 2023 (AS 2022 352; BBl 2020 161).
-[^140]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^141]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
-[^142]: Abolì tras la cifra 6 da la LF dals 19 da mars 2010 davart la realisaziun dal Conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, cun effect dapi il 1. da dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^143]: Versiun tenor la cifra 6 da la LF dals 19 da mars 2010 davart la realisaziun dal Conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^123]: Integrà tras l’art. 2 dal COF dals 23 da dec. 2011 davart l’approvaziun e la realisaziun dal Protocol da l’ONU davart las armas da fieu, en vigur dapi il 1. da schan. 2013 (AS 2012 6777; BBl 2011 4555).
+[^124]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^125]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^126]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
+[^127]: Integrà tras la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
+[^128]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^129]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^130]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
+[^131]: SR 510.10
+[^132]: Integrà tras la cifra I da la LF dals 23 da dec. 2011 (AS 2012 4551; BBl 2011 4555). Versiun tenor la cifra 15 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^133]: SR 831.10
+[^134]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
+[^135]: Expressiun tenor la cifra 15 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^136]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^137]: SR 510.10
+[^138]: Versiun tenor l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva la UE davart las armas, en vigur dapi ils 14 da dec. 2019 (AS 2019 2415; BBl 2018 1881).
+[^139]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
+[^140]: SR 941.42
+[^141]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 25 da sett. 2020 davart ils precursurs da substanzas explosivas, en vigur dapi il 1. da schan. 2023 (AS 2022 352; BBl 2020 161).
+[^142]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^143]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
 [^144]: Abolì tras la cifra 6 da la LF dals 19 da mars 2010 davart la realisaziun dal Conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, cun effect dapi il 1. da dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^145]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^146]: Abolì tras la cifra I da la LF dals 23 da dec. 2011, cun effect dapi il 1. da schan. 2013 (AS 2012 4551 6775; BBl 2011 4555).
-[^147]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
-[^148]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^149]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^150]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^151]: Integrà tras l’art. 2 dal COF dals 23 da dec. 2011 davart l’approvaziun e la realisaziun dal Protocol da l’ONU davart las armas da fieu, en vigur dapi il 1. da schan. 2013 (AS 2012 6777; BBl 2011 4555).
+[^145]: Versiun tenor la cifra 6 da la LF dals 19 da mars 2010 davart la realisaziun dal Conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^146]: Abolì tras la cifra 6 da la LF dals 19 da mars 2010 davart la realisaziun dal Conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, cun effect dapi il 1. da dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^147]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^148]: Abolì tras la cifra I da la LF dals 23 da dec. 2011, cun effect dapi il 1. da schan. 2013 (AS 2012 4551 6775; BBl 2011 4555).
+[^149]: Versiun tenor la cifra I 5 da la LF dals 25 da sett. 2015 davart meglieraziuns dal barat d’infurmaziuns tranter autoritads en quai che concerna armas, en vigur dapi il 1. da fan. 2016 (AS 2016 1831; BBl 2014 303).
+[^150]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^151]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
 [^152]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^153]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^154]: Abolì tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, cun effect dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^155]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^156]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^157]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
-[^158]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
-[^159]: SR 313.0
-[^160]: Versiun tenor la cifra I 13 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^161]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^162]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^163]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
-[^164]: Versiun tenor la cifra I 13 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^165]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^166]: [AS 1973 108. AS 1998 794 art. 44]
-[^167]: SR 514.51
-[^168]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^169]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^153]: Integrà tras l’art. 2 dal COF dals 23 da dec. 2011 davart l’approvaziun e la realisaziun dal Protocol da l’ONU davart las armas da fieu, en vigur dapi il 1. da schan. 2013 (AS 2012 6777; BBl 2011 4555).
+[^154]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^155]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^156]: Abolì tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, cun effect dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^157]: Integrà tras l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^158]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^159]: Versiun tenor la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
+[^160]: Integrà tras la cifra I da la LF dals 11 da dec. 2009 (adattaziun da la realisaziun da l’acquist da Schengen), en vigur dapi ils 28 da fan. 2010 (AS 2010 2823; BBl 2009 3649).
+[^161]: SR 313.0
+[^162]: Versiun tenor la cifra I 13 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^163]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^164]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^165]: Versiun tenor l’art. 2 dal COF dals 11 da dec. 2009 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE concernent la surpigliada da la directiva 2008/51/CE per midar la directiva davart las armas, en vigur dapi ils 28 da fan. 2010 (AS 2010 2899; BBl 2009 3649).
+[^166]: Versiun tenor la cifra I 13 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^167]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^168]: [AS 1973 108. AS 1998 794 art. 44]
+[^169]: SR 514.51
 [^170]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
 [^171]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
-[^172]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
-[^173]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
-[^174]: COCF dals 21 da sett. 1998.
-[^175]: SR 0.362.31
-[^176]: SR 0.362.1
-[^177]: SR 0.362.32
-[^178]: SR 0.362.33
-[^179]: SR 0.362.311
+[^172]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^173]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi ils 12 da dec. 2008 (AS 2008 5499 5405 art. 2 lit. d; BBl 2006 2713).
+[^174]: Integrà tras l’art. 3 cifra 6 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. e; BBl 2004 5965).
+[^175]: Integrà tras l’agiunta dal COF dals 28 da sett. 2018 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da la directiva (UE) 2017/853 per midar la directiva da la UE davart las armas, en vigur dapi ils 15 d’avust 2019 (AS 2019 2415; BBl 2018 1881).
+[^176]: COCF dals 21 da sett. 1998.
+[^177]: SR 0.362.31
+[^178]: SR 0.362.1
+[^179]: SR 0.362.32
+[^180]: SR 0.362.33
+[^181]: SR 0.362.311
