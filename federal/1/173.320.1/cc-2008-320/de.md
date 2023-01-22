@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR)"
 short: "VGR"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230101-de-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230123-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement<br>für das Bundesverwaltungsgericht
 
 (VGR)
 
-Vom 17. April 2008 (Stand am 1. Januar 2023)
+Vom 17. April 2008 (Stand am 23. Januar 2023)
 
 Das Bundesverwaltungsgericht (BVGer),
 
@@ -628,7 +628,8 @@ Der dritten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 - – Teilung eingezogener Vermögenswerte;
 - – Waffenrecht;
 - – Amts- oder Rechtshilfe, soweit sie Geschäfte der sechsten Abteilung betrifft;
-- – polizeiliche Massnahmen zur Bekämpfung von Terrorismus.
+- – polizeiliche Massnahmen zur Bekämpfung von Terrorismus;
+- – Festlegung eines fiktiven Vollzugsende-Datums (VOSTRA).
 
 <sup>3</sup> Der sechsten Abteilung können weitere asylrechtliche Geschäfte zugeteilt werden.
 
