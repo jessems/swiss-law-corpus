@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230101-de-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230123-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das informatisierte Personennachweis‑, <br>Aktennachweis-
 
 (IPAS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. Januar 2023)
+vom 15. Oktober 2008 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -131,7 +131,7 @@ Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behö
 - e. den zuständigen Diensten des Bundesamtes für Zoll und Grenzsicherheit[^6];
 - f. den für die Erteilung von Visa zuständigen schweizerischen Vertretungen im Ausland;
 - g.[^7] dem Nachrichtendienst des Bundes, im Rahmen seiner Tätigkeiten nach dem BWIS;
-- h.[^8] dem für das Strafregister zuständigen Dienst des Bundesamtes für Justiz für die Personenidentifikation im Strafregister-Informationssystem VOSTRA beim Verdacht auf falsch verknüpfte Daten;
+- h.[^8] der registerführenden Stelle im Bundesamt für Justiz für die Personenidentifikation im Strafregister-Informationssystem VOSTRA beim Verdacht auf falsch verknüpfte Daten;
 - i.[^9] den zentralen Koordinationsstellen der Kantone für die Abklärung der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003[^10] sowie für die Löschung der biometrischen erkennungsdienstlichen Daten nach den Artikeln 17–21 der Verordnung vom 6. Dezember 2013[^11] über die Bearbeitung biometrischer erkennungsdienstlicher Daten.
 
 <sup>2</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Behandlung von erkennungsdienstlichen Daten, Daten aus Interpol, Europol, N-SIS sowie Daten über die Nachforschung nach vermissten Personen und Ausweisen.[^12]
@@ -158,7 +158,7 @@ Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behö
 
 <sup>3</sup> Die Prozesskontrollnummer wird gelöscht, wenn über die Person beim Bund keine erkennungsdienstlichen Daten mehr aufbewahrt werden.
 
-<sup>4</sup> Die in den Kategorien *Nachforschung nach vermissten Personen* und *Identität**s**ausweise* gespeicherten Daten werden 50 Jahre nach der ersten Erfassung gelöscht. Die in der Kategorie *Nachforschung nach vermissten Personen* gespeicherten Daten können so lange aufbewahrt werden, als die Betroffenen nicht gefunden sind, höchstens aber, bis diese das 99. Lebensjahr erreicht hätten.
+<sup>4</sup> Die in den Kategorien *Nachforschung nach vermissten Personen* und *Identitäts**ausweise* gespeicherten Daten werden 50 Jahre nach der ersten Erfassung gelöscht. Die in der Kategorie *Nachforschung nach vermissten Personen* gespeicherten Daten können so lange aufbewahrt werden, als die Betroffenen nicht gefunden sind, höchstens aber, bis diese das 99. Lebensjahr erreicht hätten.
 
 <sup>5</sup> Die in der Kategorie *Interpol* gespeicherten Daten werden nach zehn Jahren gelöscht.
 
@@ -421,7 +421,7 @@ Legende
 [^5]: SR 141.0
 [^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^7]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^8]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^8]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Anhang 10 Ziff. II 14 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
 [^9]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
 [^10]: SR 363
 [^11]: SR 361.3

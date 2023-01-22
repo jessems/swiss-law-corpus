@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230101-it-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230123-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema informatizzato di gestione e indice <br>informatizzato 
 
 (Ordinanza IPAS)
 
-del 15 ottobre 2008 (Stato 1° gennaio 2023)
+del 15 ottobre 2008 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -131,7 +131,7 @@ Fedpol può, nell’ambito dell’assistenza amministrativa, trasmettere su rich
 - e. i servizi competenti dell’Ufficio federale della dogana e della sicurezza dei confini[^6];
 - f. le rappresentanze svizzere all’estero competenti per il rilascio dei visti;
 - g.[^7] il Servizio delle attività informative della Confederazione, nel quadro delle sue attività secondo la LMSI;
-- h.[^8] il servizio dell’Ufficio federale di giustizia competente del casellario giudiziale per l’identificazione di persone registrate nel sistema d’informazione VOSTRA sul casellario giudiziale qualora si sospetti un errore nel collegamento dei dati;
+- h.[^8] il Servizio del casellario giudiziale dell’Ufficio federale di giustizia per l’identificazione di persone registrate nel casellario giudiziale informatizzato VOSTRA qualora si sospetti un errore nel collegamento dei dati;
 - i.[^9] i servizi centrali di coordinamento dei Cantoni per determinare se sussistono i presupposti legali per cancellare un profilo del DNA ai sensi degli articoli 16–19 della legge del 20 giugno 2003[^10] sui profili del DNA, nonché per cancellare i dati segnaletici di natura biometrica ai sensi degli articoli 17–21 dell’ordinanza del 6 dicembre 2013[^11] sul trattamento dei dati segnaletici di natura biometrica.
 
 <sup>2</sup> Sono fatte salve le disposizioni legali che disciplinano il trattamento di dati segnaletici, dati provenienti da Interpol, Europol, N-SIS, nonché dati sulla ricerca di persone scomparse e documenti d’identità.[^12]
@@ -424,8 +424,6 @@ CO Contenuto
 
 GPA Sistema di gestione delle pratiche e degli atti di fedpol
 
-- [tab]
-
 [^1]: RS 361
 [^2]: Nuovo testo giusta l’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 [^3]: Nuovo testo giusta l’all. l n. II 5 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
@@ -433,7 +431,7 @@ GPA Sistema di gestione delle pratiche e degli atti di fedpol
 [^5]: RS 141.0
 [^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^7]: Introdotta dall’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^8]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^8]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 10 n. II 14 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
 [^9]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 [^10]: RS 363
 [^11]: RS 361.3
