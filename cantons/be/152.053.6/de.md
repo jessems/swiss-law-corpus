@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.6"
 title: "Reglement über die Berechtigungen der Gerichtsbehörden und der Staatsanwaltschaft für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214815/de"
+version: "2023-01-23"
+source: "https://www.lexfind.ch/tolv/225255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33868"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 
 Reglement
 über die Berechtigungen der Gerichtsbehörden und der
-Staatsanwaltschaft für die zentralen Personendatensammlungen
-(PDSR JUS)
-vom 24.02.2022 (Stand 01.03.2022)
+Staatsanwaltschaft für die zentralen Personendatensammlungen * (PDS
+R JUS)
+vom 24.02.2022 (Stand 23.01.2023)
 
 Die Justizleitung des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -41,8 +41,6 @@ Dieses Reglement gilt für die Gerichtsbehörden und die Staatsanwaltschaft
 sowie für Beauftragte, die im Auftrag der Behörde Personendaten bearbeiten
 (Art. 16 des Datenschutzgesetzes vom 19. Februar 1986 [KDSG] 4)).
 
-1)
-
 BSG 152.05
 BSG 152.051
 3)
@@ -51,17 +49,18 @@ BSG 152.052
 BSG 152.04
 * Änderungstabellen am Schluss des Erlasses
 22-023
+1)
 2)
 
 152.053.6
 
 2
 
-2
-
 Die berechtigten Organisationseinheiten, Funktionen und Systeme sowie die
 Funktionen, welche einen Antrag zur Errichtung eines Benutzerkontos stellen
 dürfen, werden pro zentrale Personendatensammlung in den nachfolgend genannten Anhängen aufgeführt:
+2
+
 a
 b
 
@@ -88,18 +87,29 @@ Die Stv. Leiterin der Stabsstelle für Ressourcen: Stokar von Neuforn
 Änderungstabelle - nach Beschluss
 Beschluss
 24.02.2022
+10.11.2022
+10.11.2022
 
 Inkrafttreten
 01.03.2022
+23.01.2023
+23.01.2023
 
 Element
 Erlass
+Erlasstitel
+Anhang 1
 
 Änderung
 Erstfassung
+geändert
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 22-023
+22-103
+22-103
 
 152.053.6
 
@@ -108,18 +118,29 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Anhang 1
 
 Beschluss
 24.02.2022
+10.11.2022
+10.11.2022
 
 Inkrafttreten
 01.03.2022
+23.01.2023
+23.01.2023
 
 Änderung
 Erstfassung
+geändert
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 22-023
+22-103
+22-103
 
 1
 
@@ -145,8 +166,7 @@ Geschlecht
 Konfession
 Staatsangehörigkeit
 Personenstatus (aktiv, weggezogen, verstorben)
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
+Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
 Art. 14 KDSG2, gesperrte Personen einsehen
 
 - Gerichtsschreiberinnen und Gerichtsschreiber
@@ -170,7 +190,7 @@ Basisprofil
 
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 
-(Stand 01.03.2022)
+(Stand 23.01.2023)
 
 Berechtigungsregeln der JUS für die GERES-Plattform
 
@@ -202,10 +222,6 @@ Antragsrecht Zivil- und Strafgerichte:
 
 152.053.6-A1
 
-Standardprofil 1: AHV - Nummer
-
-Standardprofil 2: Heimatort / Staatsangehörigkeit
-
 Standardprofil 3: Zivilstandsangaben
 
 Standardprofil 4: Bevölkerungsbewegung
@@ -242,20 +258,24 @@ Staatsangehörigkeit
 
 Personenstatus (aktiv, weggezogen, verstorben)
 
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
+Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
+Basisprofil
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
+Standardprofil 2: Heimatort / Staatsangehörigkeit
+
 152.053.6-A1
 
-Basisprofil
+Standardprofil 1: AHV - Nummer
 
 3
 
 X
-
---
 
 X
 
@@ -299,9 +319,6 @@ Alle
 
 --
 
-GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
-GERES V
-
 2 Staatsanwaltschaft
 -
 
@@ -311,11 +328,10 @@ Assistentinnen und Assistenten aller Abteilungen
 Juristische Sekretärinnen und juristische Sekretäre
 Mitarbeiterinnen und Mitarbeiter der Kanzleien aller
 Abteilungen
-- Mitarbeiterinnen und Mitarbeiter Registratur und
-Strafbefehl (Junior, Master, Senior)
+- Mitarbeiterinnen und Mitarbeiter Registratur und Straf- X
+befehl (Junior, Master, Senior)
 - Kaufmännische Auszubildende (Lernende, WMSPraktikantinnen und -praktikanten)
-Zweck: Abklärung und Kontrolle von Personalien im
-Vorverfahren, Hauptverfahren und Vollzug gemäss StPO1
+Zweck: Abklärung und Kontrolle von Personalien im Vorverfahren, Hauptverfahren und Vollzug gemäss StPO1
 und JStPO2
 
 1
@@ -343,6 +359,9 @@ Datum Stellungnahme
 01.03.2022
 17.02.2022
 
+23.01.2023
+20.10.2022
+
 Standardprofil 5: Ausländerrecht
 Standardprofil 6: ZEMIS-Nummer
 Standardprofil 7: ES-Massnahmen
@@ -359,8 +378,7 @@ Geschlecht
 Konfession
 Staatsangehörigkeit
 Personenstatus (aktiv, weggezogen, verstorben)
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
+Meldeverhältnis (Niederlassung, Aufenthalt, anderer Wohnsitz)
 Art. 14 KDSG, gesperrte Personen einsehen
 
 Alle Mitarbeiterinnen und Mitarbeiter
