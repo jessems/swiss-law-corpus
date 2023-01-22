@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Ordinanza del 24 ottobre 1979 concernente la giustizia penale militare (OGPM)"
 short: "OGPM"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20180101/it/xml/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20180101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20230123/it/xml/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la giustizia penale militare
 
 (OGPM)
 
-del 24 ottobre 1979 (Stato 1° gennaio 2018)
+del 24 ottobre 1979 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -375,10 +375,10 @@ Il dispositivo della sentenza è comunicato ai seguenti organi:
 - a. subito dopo la notificazione, all’autorità competente del Cantone d’esecuzione della sentenza, se la persona condannata è immediatamente incarcerata;
 - b.
   immediatamente dopo che la sentenza ha acquisito forza di cosa giudicata:
-  - 1. all’Ufficio federale di giustizia (Casellario giudiziale svizzero),
+  - 1.[^51] al Servizio di coordinamento della giustizia militare per l’iscrizione nel casellario giudiziale informatizzato VOSTRA,
   - 2. al Cantone d’esecuzione in vista della riscossione delle multe e delle spese.
 
-###### Art. 60a[^51] Notificazione di esemplari della sentenza
+###### Art. 60a[^52] Notificazione di esemplari della sentenza
 
 <sup>1</sup> La notificazione di esemplari della sentenza incombe alla cancelleria del tribunale.
 
@@ -391,20 +391,20 @@ Esemplari della sentenza sono notificati ai destinatari seguenti:
 - c. alla persona lesa, sempre che sia stata presentata una pretesa civile, e alla vittima che ha domandato la notificazione della sentenza;
 - d. all’Ufficio dell’uditore in capo;
 - e. al Cantone d’esecuzione, nei casi in cui debbano essere eseguite pene detentive;
-- f. all’Ufficio federale del servizio civile (CIVI)[^52], nei casi previsti all’articolo 81 capoversi 3 e 4 CPM;
+- f. all’Ufficio federale del servizio civile (CIVI)[^53], nei casi previsti all’articolo 81 capoversi 3 e 4 CPM;
 - g. al comandante che ha emanato l’ordine per l’istruzione preparatoria o al servizio che ha presentato la proposta d’apertura di un procedimento penale, per conoscenza e trasmissione al comandante dell’attuale unità di incorporazione della persona condannata;
-- h.[^53] al Comando Istruzione e alla Base logistica dell’esercito in caso di reati in materia di circolazione stradale;
+- h.[^54] al Comando Istruzione e alla Base logistica dell’esercito in caso di reati in materia di circolazione stradale;
 - i. alla Base logistica dell’esercito, Sezione della contabilità della truppa, in caso di reati in materia di contabilità;
 - k. al Servizio della posta da campo, in caso di reati in materia di posta da campo;
-- l.[^54] all’assicurazione militare, nei casi in cui sia stata ferita o uccisa una persona coperta dall’assicurazione militare;
+- l.[^55] all’assicurazione militare, nei casi in cui sia stata ferita o uccisa una persona coperta dall’assicurazione militare;
 - m. al capo della giustizia militare delle Forze aeree, in caso di infortuni o incidenti nel servizio di volo o nel servizio di lancio con il paracadute;
 - n. al Ministero pubblico della Confederazione, in caso di spionaggio o di perturbazione della sicurezza militare.
 
-<sup>3</sup> Se sono state riscontrate carenze nelle prescrizioni o nel materiale, le sentenze sono inviate in forma anonimizzata al capo dell’esercito e al Comando Istruzione; se sufficiente, in vece della notificazione della sentenza può essere steso un rapporto.[^55]
+<sup>3</sup> Se sono state riscontrate carenze nelle prescrizioni o nel materiale, le sentenze sono inviate in forma anonimizzata al capo dell’esercito e al Comando Istruzione; se sufficiente, in vece della notificazione della sentenza può essere steso un rapporto.[^56]
 
 <sup>4</sup> Per la notificazione di sentenze che contengono fatti che debbono essere tenuti segreti vanno osservati l’articolo 154 capoverso 2 PPM e l’articolo 58 della presente ordinanza.
 
-###### Art. 61[^56] Restituzione di oggetti, di beni e di atti giudiziari
+###### Art. 61[^57] Restituzione di oggetti, di beni e di atti giudiziari
 
 <sup>1</sup> Dopo che la sentenza ha acquisito forza di cosa giudicata, gli oggetti e i beni sequestrati, posti sotto custodia o confiscati sono trasmessi all’organo competente conformemente alla decisione giudiziaria e a quanto eventualmente convenuto con l’Ufficio dell’uditore in capo.
 
@@ -416,11 +416,11 @@ Le sentenze da notificare all’estero sono trasmesse al destinatario per il tra
 
 ### Sezione 3: …
 
-###### Art. 63[^57]
+###### Art. 63[^58]
 
 ### Sezione 4: …
 
-###### Art. 64 e 65[^58]
+###### Art. 64 e 65[^59]
 
 ## Capitolo 3: Rimedi giuridici
 
@@ -428,13 +428,13 @@ Le sentenze da notificare all’estero sono trasmesse al destinatario per il tra
 
 Il segretario del tribunale che ha preso la decisione annuncia senza indugio alla controparte il deposito o il ritiro di un rimedio giuridico (appello, ricorso per cassazione, ricorso).
 
-###### Art. 67[^59] Revisione; inchieste
+###### Art. 67[^60] Revisione; inchieste
 
 Se, in caso di domanda di revisione, sono necessarie nuove inchieste da parte di un giudice istruttore, questi è designato dall’uditore in capo, previa consultazione del presidente competente e del capo della Regione Giudici istruttori interessata.è designato dall’uditore in capo, previa consultazione del presidente competente.
 
 ## Capitolo 4: Esecuzione di pene e misure
 
-###### Art. 68 Esecuzione[^60]
+###### Art. 68 Esecuzione[^61]
 
 <sup>1</sup> Il Cantone di domicilio dev’essere designato Cantone d’esecuzione quando il condannato o la persona assolta, punita disciplinarmente o condannata a pagare le spese, è domiciliato in Svizzera.
 
@@ -442,9 +442,9 @@ Se, in caso di domanda di revisione, sono necessarie nuove inchieste da parte di
 
 <sup>3</sup> L’uditore in capo è competente per affidare l’esecuzione di una pena privativa della libertà o di una misura di sicurezza a un Cantone diverso da quello di domicilio (art. 212 PPM).
 
-<sup>4</sup> In caso di obbligo di prestare un lavoro di pubblico interesse, l’autorità d’esecuzione è il CIVI.[^61]
+<sup>4</sup> In caso di obbligo di prestare un lavoro di pubblico interesse, l’autorità d’esecuzione è il CIVI.[^62]
 
-###### Art. 69[^62] Riscossione delle spese e delle multe
+###### Art. 69[^63] Riscossione delle spese e delle multe
 
 Le spese e le multe addossate alla persona giudicata sono incassate dai Cantoni. Le spese devono essere rimesse alla Confederazione. Le multe sono lasciate al Cantone che la incassa.
 
@@ -462,19 +462,19 @@ Se il condannato è stato estradato alla Svizzera per l’esecuzione di una sent
 
 <sup>1</sup> La segnalazione in vista dell’esecuzione della sentenza incombe al Cantone d’esecuzione.
 
-<sup>2</sup> …[^63]
+<sup>2</sup> …[^64]
 
 ###### Art. 73 Revoca di segnalazioni
 
 <sup>1</sup> Se il Cantone d’esecuzione segnale un condannato in contumacia in vista dell’esecuzione della sentenza, l’organo di controllo revoca la segnalazione ordinata dal giudice militare.
 
-<sup>2</sup> Se il condannato in contumacia si costituisce o è arrestato e chiede la revoca della sentenza, la cancelleria competente, previa consultazione del presidente che dirige il tribunale, provvede affinché il Cantone d’esecuzione revochi la segnalazione. Se il condannato accetta la sentenza, il Cantone d’esecuzione revoca da sé la segnalazione.[^64]
+<sup>2</sup> Se il condannato in contumacia si costituisce o è arrestato e chiede la revoca della sentenza, la cancelleria competente, previa consultazione del presidente che dirige il tribunale, provvede affinché il Cantone d’esecuzione revochi la segnalazione. Se il condannato accetta la sentenza, il Cantone d’esecuzione revoca da sé la segnalazione.[^65]
 
-###### Art. 74[^65] Vigilanza sull’esecuzione
+###### Art. 74[^66] Vigilanza sull’esecuzione
 
 Se la segnalazione in vista dell’esecuzione di una sentenza contumaciale non avviene entro tre mesi dalla condanna, la cancelleria del tribunale ne informa l’uditore in capo.
 
-###### Art. 75[^66]
+###### Art. 75[^67]
 
 # Titolo terzo: Codice penale militare
 
@@ -482,7 +482,7 @@ Se la segnalazione in vista dell’esecuzione di una sentenza contumaciale non a
 
 ### Sezione 1: Corpo delle guardie di confine
 
-###### Art. 76[^67] Ordine d’inchiesta
+###### Art. 76[^68] Ordine d’inchiesta
 
 L’ordine di procedere all’assunzione preliminare delle prove o all’istruzione preparatoria contro un agente del Corpo delle guardie di confine è impartito dall’uditore in capo.
 
@@ -494,11 +494,11 @@ L’ordine di procedere all’assunzione preliminare delle prove o all’istruzi
 
 ### Sezione 2: …
 
-###### Art. 78 a 85[^68]
+###### Art. 78 a 85[^69]
 
 ### Sezione 3: …
 
-###### Art. 86 a 90[^69]
+###### Art. 86 a 90[^70]
 
 ## Capitolo 2: Procedura in caso di reati contro l’onore
 
@@ -516,7 +516,7 @@ L’ordine di procedere all’assunzione preliminare delle prove o all’istruzi
 
 <sup>2</sup> Se l’affare non può essere composto in via amichevole, dev’essere ordinata l’istruzione preparatoria. In queste caso, dev’essere indicato se l’organo che ordina l’istruzione presenta anch’esso querela penale.
 
-<sup>3</sup> In occasione del primo interrogatorio, il giudice istruttore informa la parte lesa sulle prescrizioni formali per la querela e le dà la possibilità, se del caso, di completarla o precisarla.[^70]
+<sup>3</sup> In occasione del primo interrogatorio, il giudice istruttore informa la parte lesa sulle prescrizioni formali per la querela e le dà la possibilità, se del caso, di completarla o precisarla.[^71]
 
 ###### Art. 93 Ritiro della querela
 
@@ -526,13 +526,13 @@ L’ordine di procedere all’assunzione preliminare delle prove o all’istruzi
 
 ## Capitolo 3: Ordinamento disciplinare
 
-###### Art. 94[^71] Divieto di delega
+###### Art. 94[^72] Divieto di delega
 
-<sup>1</sup> Ai comandanti e alle autorità militari non è consentito delegare il proprio potere disciplinare né le proprie competenze disciplinari a organi subordinati. È riservata la facoltà del capo del DDPS di delegare il suo potere disciplinare al capo dell’esercito e al sostituto di quest’ultimo, alle persone direttamente subordinate al capo dell’esercito e al Comando Istruzione (Personale dell’esercito).[^72]
+<sup>1</sup> Ai comandanti e alle autorità militari non è consentito delegare il proprio potere disciplinare né le proprie competenze disciplinari a organi subordinati. È riservata la facoltà del capo del DDPS di delegare il suo potere disciplinare al capo dell’esercito e al sostituto di quest’ultimo, alle persone direttamente subordinate al capo dell’esercito e al Comando Istruzione (Personale dell’esercito).[^73]
 
 <sup>2</sup> Il potere disciplinare delegato non può esserlo oltre.
 
-###### Art. 95[^73] Potere disciplinare
+###### Art. 95[^74] Potere disciplinare
 
 <sup>1</sup>
 
@@ -542,7 +542,7 @@ Il potere disciplinare spetta:
 - b. alle autorità militari cantonali competenti nei casi poco gravi di
   - 1. omissione dell’ispezione obbligatoria, inosservanza di prescrizioni di servizio, abuso e sperpero di materiale nell’ambito dell’equipaggiamento della truppa e degli ufficiali,
   - 2. omissione del tiro obbligatorio e violazione delle prescrizioni concernenti il tiro fuori del servizio;
-- c.[^74] al Comando Istruzione in tutti gli altri casi.
+- c.[^75] al Comando Istruzione in tutti gli altri casi.
 
 <sup>2</sup>
 
@@ -556,7 +556,7 @@ Quando il potere disciplinare compete alle autorità militari cantonali, esso è
 
 Le attribuzioni penali e le competenze sono determinate nell’allegato 2.
 
-###### Art. 97[^75] Delega del potere disciplinare
+###### Art. 97[^76] Delega del potere disciplinare
 
 <sup>1</sup> Il potere disciplinare nei confronti dei militari distaccati all’estero che non prestano servizio nei loro corpi di truppa o nelle loro formazioni né un servizio di promovimento della pace, spetta al comando d’invio o all’unità amministrativa d’invio. Se le attribuzioni penali non sono sufficienti, l’inserto è trasmesso all’organo superiore successivo. In ogni caso, gli arresti devono essere eseguiti in Svizzera.
 
@@ -564,7 +564,7 @@ Le attribuzioni penali e le competenze sono determinate nell’allegato 2.
 
 Il potere disciplinare nei confronti di persone di condizione civile spetta al capo dell’esercito e al suo sostituto nei casi di:
 
-- a. infrazione alla legge federale del 23 giugno 1950[^76] concernente la protezione delle opere militari o ad atti normativi o misure poggianti sulla medesima;
+- a. infrazione alla legge federale del 23 giugno 1950[^77] concernente la protezione delle opere militari o ad atti normativi o misure poggianti sulla medesima;
 - b. violazione di segreti militari (art. 106 CPM);
 - c. disobbedienza a misure prese dalle autorità militari o civili e finalizzate alla preparazione o all’attuazione della mobilitazione dell’esercito o alla tutela di segreti militari (art. 107 CPM).
 
@@ -580,7 +580,7 @@ Il potere disciplinare nei confronti di persone di condizione civile spetta al c
 
 Nelle piazze d’armi dev’essere a disposizione un numero sufficiente di locali d’arresti. Se stazionata altrove, la truppa deve provvedere affinché vi siano a disposizione appropriati locali d’arresti.
 
-###### Art. 99a[^77]
+###### Art. 99a[^78]
 
 ###### Art. 100 Procedura disciplinare dinnanzi al tribunale
 
@@ -590,17 +590,17 @@ Nelle piazze d’armi dev’essere a disposizione un numero sufficiente di local
 
 ## Capitolo 4: Giurisdizione
 
-###### Art. 101[^78] Giurisdizione in caso di reati in materia di circolazione stradale
+###### Art. 101[^79] Giurisdizione in caso di reati in materia di circolazione stradale
 
 Per i reati in materia di circolazione stradale commessi durante le corse dal luogo di domicilio al luogo di lavoro o al luogo d’impiego e viceversa, i militari di professione, i militari a contratto temporaneo e gli agenti del Corpo delle guardie di confine sottostanno alla giurisdizione militare soltanto se le prescrizioni sulla circolazione sono state violate in relazione con un altro reato punibile ai sensi del Codice penale militare. Questa disposizione si applica anche nei casi in cui le persone summenzionate utilizzano un veicolo di servizio o indossano l’uniforme.
 
-###### Art. 101a[^79] Autorizzazione a procedere
+###### Art. 101a[^80] Autorizzazione a procedere
 
-<sup>1</sup> L’autorizzazione per attuare un processo penale ordinario giusta gli articoli 219 capoverso 2 e 222 capoverso 1 CPM è rilasciata dall’Ufficio dell’uditore in capo.[^80]
+<sup>1</sup> L’autorizzazione per attuare un processo penale ordinario giusta gli articoli 219 capoverso 2 e 222 capoverso 1 CPM è rilasciata dall’Ufficio dell’uditore in capo.[^81]
 
 <sup>2</sup> Sono riservate le attribuzioni del comandante in capo dell’esercito.
 
-<sup>3</sup> L’autorizzazione giusta l’articolo 222 del CPM non è richiesta quando un organo competente applica la legge federale del 24 giugno 1970[^81] concernente le multe disciplinari inflitte agli utenti della strada o una procedura cantonale di multe disciplinari.
+<sup>3</sup> L’autorizzazione giusta l’articolo 222 del CPM non è richiesta quando un organo competente applica la legge federale del 24 giugno 1970[^82] concernente le multe disciplinari inflitte agli utenti della strada o una procedura cantonale di multe disciplinari.
 
 # Titolo quarto: Disposizioni finali
 
@@ -608,26 +608,26 @@ Per i reati in materia di circolazione stradale commessi durante le corse dal lu
 
 Sono abrogati:
 
-- 1. l’ordinanza del 27 dicembre 1927[^82] concernente la vigilanza, durante il servizio, degli obbligati al servizio militare condannati condizionalmente;
-- 2. il decreto del Consiglio federale del 18 settembre 1933[^83] concernente le disposizioni esecutive dell’articolo 3 numero 3 del Codice penale militare;
-- 3. il decreto del Consiglio federale del 29 settembre 1947[^84] su la procedura penale per il Corpo delle guardie di confine;
-- 4. il decreto del Consiglio federale del 15 maggio 1951[^85] per l’esecuzione del Codice penale militare e della legge sull’organizzazione giudiziaria e procedura penale per l’armata federale;
-- 5. l’ordinanza del 29 maggio 1951[^86] concernente la contabilità della giustizia militare;
-- 6. l’ordinanza del 29 gennaio 1954[^87] concernente la giustizia penale militare;
-- 7. il decreto del Consiglio federale del 14 febbraio 1968[^88] sull’esecuzione degli arresti repressivi per gli obiettori di coscienza;
-- 8. l’ordinanza del 15 maggio 1968[^89] concernente l’esecuzione dell’ordinamento disciplinare;
-- 9. l’ordinanza del 24 febbraio 1971[^90] sull’esecuzione militare della detenzione;
-- 10. il decreto del Consiglio federale del 3 novembre 1971[^91] concernente i tribunali militari e i tribunali territoriali;
-- 11. la decisione del Dipartimento militare federale del 4 agosto 1965[^92] concernente la delega dei poteri disciplinari riguardo agli ufficiali istruttori distaccati all’estero;
-- 12. la decisione del Dipartimento militare federale del 20 gennaio 1966[^93] concernente la delega dei poteri disciplinari al capo dello stato maggiore generale.
+- 1. l’ordinanza del 27 dicembre 1927[^83] concernente la vigilanza, durante il servizio, degli obbligati al servizio militare condannati condizionalmente;
+- 2. il decreto del Consiglio federale del 18 settembre 1933[^84] concernente le disposizioni esecutive dell’articolo 3 numero 3 del Codice penale militare;
+- 3. il decreto del Consiglio federale del 29 settembre 1947[^85] su la procedura penale per il Corpo delle guardie di confine;
+- 4. il decreto del Consiglio federale del 15 maggio 1951[^86] per l’esecuzione del Codice penale militare e della legge sull’organizzazione giudiziaria e procedura penale per l’armata federale;
+- 5. l’ordinanza del 29 maggio 1951[^87] concernente la contabilità della giustizia militare;
+- 6. l’ordinanza del 29 gennaio 1954[^88] concernente la giustizia penale militare;
+- 7. il decreto del Consiglio federale del 14 febbraio 1968[^89] sull’esecuzione degli arresti repressivi per gli obiettori di coscienza;
+- 8. l’ordinanza del 15 maggio 1968[^90] concernente l’esecuzione dell’ordinamento disciplinare;
+- 9. l’ordinanza del 24 febbraio 1971[^91] sull’esecuzione militare della detenzione;
+- 10. il decreto del Consiglio federale del 3 novembre 1971[^92] concernente i tribunali militari e i tribunali territoriali;
+- 11. la decisione del Dipartimento militare federale del 4 agosto 1965[^93] concernente la delega dei poteri disciplinari riguardo agli ufficiali istruttori distaccati all’estero;
+- 12. la decisione del Dipartimento militare federale del 20 gennaio 1966[^94] concernente la delega dei poteri disciplinari al capo dello stato maggiore generale.
 
 ###### Art. 103 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1980.
 
-# Disposizioni finali della modifica del 19 settembre 1988[^94]
+# Disposizioni finali della modifica del 19 settembre 1988[^95]
 
-<sup>1</sup> I reclutandi e i militari che si trovano in detenzione militare al momento dell’entrata in vigore della presente modificazione scontano la loro pena conformemente alle attuali disposizioni fino al 31 dicembre 1988. Dopo questa data, il resto della pena è scontato giusta le disposizioni del Codice penale svizzero[^95].
+<sup>1</sup> I reclutandi e i militari che si trovano in detenzione militare al momento dell’entrata in vigore della presente modificazione scontano la loro pena conformemente alle attuali disposizioni fino al 31 dicembre 1988. Dopo questa data, il resto della pena è scontato giusta le disposizioni del Codice penale svizzero[^96].
 
 <sup>2</sup> Se il giudice ha ordinato l’esecuzione militare della detenzione e questa non è ancora iniziata prima dell’entrata in vigore della presente modificazione, la pena è scontata secondo le disposizioni del Codice penale svizzero.
 
@@ -677,7 +677,7 @@ Allegato 3
 [^1]: RU 1979 1880 RS 321.0
 [^2]: RS 322.1
 [^3]: RS 510.10
-[^4]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7,1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0)
+[^4]: [CS 6 475; RU 1956 639;1959 1400 art. 11 n. III; 1973 644;1974 1857 all. n. 7;1980 1793 n. I 1;1992 1670 n. III; 1994 1634 n. I 3; 1995 1816; 1996 3371 all. 2 n. 2; 1997 2465 all. n. 13; 2000 1300 art. 92, 1891 n. VI 6; 2002 248 n. I 1 art. 41; 2004 4763 all. n. II 1; 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0)
 [^5]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
 [^6]: Abrogati dall’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, con effetto dal 1° gen. 2018 (RU 2017 7503).
 [^7]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
@@ -724,48 +724,49 @@ Allegato 3
 [^48]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
 [^49]: Introdotta dall’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
 [^50]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-[^51]: Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-[^52]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^53]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
-[^54]: Nuovo testo giusta il n. 4 dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^55]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
-[^56]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-[^57]: Abrogato dal n. I dell’O del 20 nov. 1996, con effetto dal 1° gen. 1997 (RU 1996 3259).
-[^58]: Abrogati dal n. I dell’O del 29 nov. 1993¸ con effetto dal 1° gen. 1994 (RU 1993 3298).
-[^59]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
-[^60]: Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-[^61]: Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-[^62]: Nuovo testo giusta il n. I dell’O dell’11 nov. 1992, in vigore dal 1° gen. 1993 (RU 1992 2394).
-[^63]: Abrogato dal n. I dell’O del 29 nov. 1993, con effetto dal 1° gen. 1994 (RU 1993 3298).
-[^64]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
-[^65]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-[^66]: Abrogato dal n. I dell’O dell’11 nov. 1992, con effetto dal 1° gen. 1993 (RU 1992 2394).
-[^67]: Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
-[^68]: Abrogati dal n. I dell’O del 19 set. 1988, con effetto dal 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di detta modifica alla fine del presente testo.
-[^69]: Abrogati dal n. I dell’O del 29 nov. 1993, con effetto dal 1° gen. 1994 (RU 1993 3298).
-[^70]: Introdotto dal n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
-[^71]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-[^72]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
-[^73]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° mar. 2004 (RU 2003 4541, 2004 943).
-[^74]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
-[^75]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° mar. 2004 (RU 2003 4541, 2004 943).
-[^76]: RS 510.518
-[^77]: Introdotto dal n. I dell’O del 20 nov. 1996 (RU 1996 3259). Abrogato dal n. I dell’O del 29 ott. 2003, con effetto dal 1° mar. 2004 (RU 2003 4541, 2004 943).
-[^78]: Introdotto dal n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-[^79]: Originario art. 101.
-[^80]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
-[^81]: RS 741.03
-[^82]: [CS 3 476]
-[^83]: [CS 3 429]
-[^84]: [CS 3 466]
-[^85]: [RU 1951 453, 1954 192 art. 76 cpv. 2 lett. c]
-[^86]: [RU 1951 499, 1963 622 n. I, II, 1972 709]
-[^87]: [RU 1954 192, 1968 644 art. 17 cpv. 2 972 n. I, II, 1970 556]
-[^88]: [RU 1968 239]
-[^89]: [RU 1968 644, 1970 528]
-[^90]: [RU 1971 277]
-[^91]: [RU 1972 613]
-[^92]: Non pubblicata nella RU.
+[^51]: Nuovo testo giusta l’all. 10 n. II 12 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^52]: Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+[^53]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^54]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
+[^55]: Nuovo testo giusta il n. 4 dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+[^56]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
+[^57]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+[^58]: Abrogato dal n. I dell’O del 20 nov. 1996, con effetto dal 1° gen. 1997 (RU 1996 3259).
+[^59]: Abrogati dal n. I dell’O del 29 nov. 1993¸ con effetto dal 1° gen. 1994 (RU 1993 3298).
+[^60]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
+[^61]: Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+[^62]: Introdotto dal n. I dell’O del 29 nov. 1993 (RU 1993 3298). Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+[^63]: Nuovo testo giusta il n. I dell’O dell’11 nov. 1992, in vigore dal 1° gen. 1993 (RU 1992 2394).
+[^64]: Abrogato dal n. I dell’O del 29 nov. 1993, con effetto dal 1° gen. 1994 (RU 1993 3298).
+[^65]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
+[^66]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+[^67]: Abrogato dal n. I dell’O dell’11 nov. 1992, con effetto dal 1° gen. 1993 (RU 1992 2394).
+[^68]: Nuovo testo giusta il n. I dell’O del 29 nov. 1993, in vigore dal 1° gen. 1994 (RU 1993 3298).
+[^69]: Abrogati dal n. I dell’O del 19 set. 1988, con effetto dal 19 set. 1988 (RU 1988 1552). Vedi anche le disp. fin. di detta modifica alla fine del presente testo.
+[^70]: Abrogati dal n. I dell’O del 29 nov. 1993, con effetto dal 1° gen. 1994 (RU 1993 3298).
+[^71]: Introdotto dal n. I dell’O del 20 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3259).
+[^72]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+[^73]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
+[^74]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° mar. 2004 (RU 2003 4541, 2004 943).
+[^75]: Nuovo testo giusta l’all. 6 dell’O del 22 nov. 2017 sulla giustizia militare, in vigore dal 1° gen. 2018 (RU 2017 7503).
+[^76]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° mar. 2004 (RU 2003 4541, 2004 943).
+[^77]: RS 510.518
+[^78]: Introdotto dal n. I dell’O del 20 nov. 1996 (RU 1996 3259). Abrogato dal n. I dell’O del 29 ott. 2003, con effetto dal 1° mar. 2004 (RU 2003 4541, 2004 943).
+[^79]: Introdotto dal n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+[^80]: Originario art. 101.
+[^81]: Nuovo testo giusta il n. I dell’O del 29 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4541).
+[^82]: RS 741.03
+[^83]: [CS 3 476]
+[^84]: [CS 3 429]
+[^85]: [CS 3 466]
+[^86]: [RU 1951 453, 1954 192 art. 76 cpv. 2 lett. c]
+[^87]: [RU 1951 499; 1963 622 n. I, II; 1972 709]
+[^88]: [RU 1954 192; 1968 644 art. 17 cpv. 2, 972 n. I, II; 1970 556]
+[^89]: [RU 1968 239]
+[^90]: [RU 1968 644, 1970 528]
+[^91]: [RU 1971 277]
+[^92]: [RU 1972 613]
 [^93]: Non pubblicata nella RU.
-[^94]: RU 1988 1552
-[^95]: RS 311.0
+[^94]: Non pubblicata nella RU.
+[^95]: RU 1988 1552
+[^96]: RS 311.0
