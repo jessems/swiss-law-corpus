@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230101-fr-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les documents d’identité des ressortissants suisses
 
 (Ordonnance sur les documents d’identité, OLDI)
 
-du 20 septembre 2002 (État le 1<sup>er</sup> janvier 2023)
+du 20 septembre 2002 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -277,7 +277,7 @@ Sauf disposition contraire de la présente section, les autres dispositions de l
 
 Pour établir la preuve de la bonne réputation, l’office peut demander, en plus du contrôle de sécurité des personnes, que les personnes physiques ou morales visées à l’art. 6*a*, al. 1 et 2, LDI ou leurs organes lui fournissent notamment les documents suivants:
 
-- a. extrait du casier judiciaire central;
+- a.[^38] extrait du casier judiciaire destiné aux particuliers;
 - b. extrait du registre du commerce;
 - c. extrait du registre des poursuites pour dettes et faillites portant sur les dix dernières années;
 - d. curriculum vitae, inventaire complet des engagements commerciaux compris;
@@ -290,7 +290,7 @@ Pour établir la preuve de la bonne réputation, l’office peut demander, en pl
 
 <sup>4</sup> L’office peut demander que les centres visés à l’art. 6*a*, al. 1, LDI vérifient périodiquement et de manière autonome la bonne réputation des personnes concernées et confirment qu’elles jouissent d’une bonne réputation.
 
-###### Art. 16[^38] Devoir de production et de contrôle
+###### Art. 16[^39] Devoir de production et de contrôle
 
 <sup>1</sup>
 
@@ -303,15 +303,15 @@ L’office peut demander aux centres visés à l’art. 6*a*, al. 1, LDI et, le 
 - e. programme de mesures de sécurité présentant notamment les mesures visant à garantir la protection des données et la sécurité des documents d’identité à produire et des éléments qui les composent;
 - f. description des mesures prises en vue d’acquérir, de maintenir à niveau et de développer les connaissances spécifiques et les qualifications dans le domaine des documents d’identité.
 
-<sup>2</sup> Les comptes annuels doivent être contrôlés par un organe de révision économiquement et juridiquement indépendant dans le cadre d’une révision ordinaire. Les entreprises agréées en tant qu’expert-réviseur au sens de l’ordonnance du 22 août 2007 sur l’agrément et la surveillance des réviseurs[^39] peuvent exercer la fonction d’organe de révision. Pour les sociétés dont le siège se trouve à l’étranger, les exigences étrangères équivalentes sont applicables.
+<sup>2</sup> Les comptes annuels doivent être contrôlés par un organe de révision économiquement et juridiquement indépendant dans le cadre d’une révision ordinaire. Les entreprises agréées en tant qu’expert-réviseur au sens de l’ordonnance du 22 août 2007 sur l’agrément et la surveillance des réviseurs[^40] peuvent exercer la fonction d’organe de révision. Pour les sociétés dont le siège se trouve à l’étranger, les exigences étrangères équivalentes sont applicables.
 
 <sup>3</sup> Les centres visés à l’art. 6*a*, al. 1, LDI apportent régulièrement la preuve qu’ils respectent et tiennent à jour le système de gestion de la qualité et le programme de mesures de sécurité.
 
-###### Art. 17[^40]
+###### Art. 17[^41]
 
-###### Art. 17a[^41]
+###### Art. 17a[^42]
 
-###### Art. 18 et 19[^42]
+###### Art. 18 et 19[^43]
 
 ## Section 4 Passeport remis en échange d’un passeport valable
 
@@ -348,7 +348,7 @@ Le requérant d’un document d’identité de remplacement doit présenter un a
 - a. d’une autorité de police suisse: en Suisse;
 - b. de l’autorité de police étrangère compétente: à l’étranger.
 
-###### Art. 24[^43] Documents d’identité perdus et documents d’identité retrouvés
+###### Art. 24[^44] Documents d’identité perdus et documents d’identité retrouvés
 
 <sup>1</sup> La perte d’un document d’identité au sens de l’art. 22 entraîne son invalidité. Le document d’identité cesse d’être utilisable.
 
@@ -358,13 +358,13 @@ Le requérant d’un document d’identité de remplacement doit présenter un a
 
 ###### Art. 25 Principe
 
-<sup>1</sup> L’ancien document d’identité est remis à l’autorité auprès de laquelle le requérant doit se présenter personnellement conformément à l’art. 12. Celle-ci le rend inutilisable avant d’approuver la demande.[^44]
+<sup>1</sup> L’ancien document d’identité est remis à l’autorité auprès de laquelle le requérant doit se présenter personnellement conformément à l’art. 12. Celle-ci le rend inutilisable avant d’approuver la demande.[^45]
 
-<sup>2</sup> Si l’ancien document d’identité ne peut être remis au moment de la demande, par exemple parce qu’il est encore requis pour un voyage ou un acte juridique, l’échange de documents d’identité doit être effectué par une autorité.[^45]
+<sup>2</sup> Si l’ancien document d’identité ne peut être remis au moment de la demande, par exemple parce qu’il est encore requis pour un voyage ou un acte juridique, l’échange de documents d’identité doit être effectué par une autorité.[^46]
 
 <sup>3</sup> Sur demande, le document d’identité annulé peut être remis à son titulaire ou aux parents d’une personne décédée si aucun abus n’est à craindre.
 
-<sup>4</sup> L’office peut exiger que d’anciens documents d’identité lui soient remis intacts pour contrôle et évaluation.[^46]
+<sup>4</sup> L’office peut exiger que d’anciens documents d’identité lui soient remis intacts pour contrôle et évaluation.[^47]
 
 ###### Art. 26 Restitution des passeports provisoires
 
@@ -372,9 +372,9 @@ Le requérant d’un document d’identité de remplacement doit présenter un a
 
 <sup>2</sup> Si cela se justifie, un passeport provisoire peut être utilisé au plus tard jusqu’à l’expiration de sa durée de validité.
 
-## Section 7 Remise, contrôle et manipulation[^47]
+## Section 7 Remise, contrôle et manipulation[^48]
 
-###### Art. 27[^48] Remise
+###### Art. 27[^49] Remise
 
 <sup>1</sup> Le centre chargé de produire les documents d’identité envoie directement le document d’identité à l’adresse indiquée par le requérant.
 
@@ -384,21 +384,21 @@ Le requérant d’un document d’identité de remplacement doit présenter un a
 
 <sup>4</sup> Le centre chargé de produire les documents d’identité vérifie le bon fonctionnement du passeport avant de l’envoyer à son titulaire.
 
-###### Art. 27a[^49] Contrôle
+###### Art. 27a[^50] Contrôle
 
 <sup>1</sup> La personne qui reçoit un document d’identité doit immédiatement contrôler qu’il ne contient pas d’erreurs et qu’il n’a pas été endommagé.
 
-<sup>2</sup> Le titulaire d’un passeport peut contrôler son bon fonctionnement et accéder au contenu de la puce. Les autorités d’établissement mettent à disposition les appareils de contrôle nécessaires. [^50]
+<sup>2</sup> Le titulaire d’un passeport peut contrôler son bon fonctionnement et accéder au contenu de la puce. Les autorités d’établissement mettent à disposition les appareils de contrôle nécessaires. [^51]
 
 <sup>3</sup>
 
-Le centre chargé de produire les documents informe le titulaire: [^51]
+Le centre chargé de produire les documents informe le titulaire: [^52]
 
 - a. de son obligation de contrôler le document d’identité selon l’al. 1;
 - b. de l’obligation de le manipuler avec soin selon l’art. 27*b*, et
-- c.[^52] de la possibilité qu’il a de contrôler le bon fonctionnement du passeport selon l’al. 2.
+- c.[^53] de la possibilité qu’il a de contrôler le bon fonctionnement du passeport selon l’al. 2.
 
-###### Art. 27b[^53] Manipulation
+###### Art. 27b[^54] Manipulation
 
 Les documents d’identité doivent être manipulés avec soin.
 
@@ -410,7 +410,7 @@ Les documents d’identité doivent être manipulés avec soin.
 
 ISA permet notamment:
 
-- a.[^54] de vérifier l’identité annoncée sur la base du document d’identité présenté ou des données biométriques;
+- a.[^55] de vérifier l’identité annoncée sur la base du document d’identité présenté ou des données biométriques;
 - b. de contrôler les documents d’identité valables et invalides;
 - c. d’empêcher l’établissement et la modification injustifiés de documents d’identité;
 - d. de décider du retrait des documents d’identité invalides ou utilisés abusivement;
@@ -418,8 +418,8 @@ ISA permet notamment:
 - f. d’empêcher l’établissement de documents d’identité qui permettraient à une personne de se soustraire à la poursuite pénale;
 - g. de vérifier l’authenticité des documents;
 - h. de gérer les documents vierges et les spécimens;
-- i.[^55] d’identifier les victimes d’accidents, de catastrophes naturelles et d’actes de violence ainsi que les personnes disparues;
-- k.[^56] d’enregistrer les résultats du contrôle des passeports prévu à l’art. 27*a*, al. 2.
+- i.[^56] d’identifier les victimes d’accidents, de catastrophes naturelles et d’actes de violence ainsi que les personnes disparues;
+- k.[^57] d’enregistrer les résultats du contrôle des passeports prévu à l’art. 27*a*, al. 2.
 
 ###### Art. 29 Contenu
 
@@ -441,9 +441,9 @@ Afin de prévenir les abus et l’établissement injustifié de plusieurs docume
 
 <sup>1</sup> L’accès des autorités concernées à ISA et l’étendue de leurs droits sont réglés à l’annexe 1.
 
-<sup>2</sup> La consultation des données d’ISA aux fins de la vérification de l’identité se fait exclusivement au moyen du numéro du document d’identité à contrôler. Lorsqu’une personne ne peut pas présenter un document d’identité mais qu’elle consent à une telle consultation, le Corps des gardes-frontière et les services de police désignés par la Confédération et les cantons peuvent consulter les données d’ISA au moyen du nom et des données biométriques. La consultation aux fins de la vérification de l’identité sur la seule base du nom ou sur la seule base des données biométriques est interdite.[^57]
+<sup>2</sup> La consultation des données d’ISA aux fins de la vérification de l’identité se fait exclusivement au moyen du numéro du document d’identité à contrôler. Lorsqu’une personne ne peut pas présenter un document d’identité mais qu’elle consent à une telle consultation, le Corps des gardes-frontière et les services de police désignés par la Confédération et les cantons peuvent consulter les données d’ISA au moyen du nom et des données biométriques. La consultation aux fins de la vérification de l’identité sur la seule base du nom ou sur la seule base des données biométriques est interdite.[^58]
 
-<sup>3</sup> La consultation des données d’ISA aux fins de l’identification des victimes d’accidents, de catastrophes naturelles et d’actes de violence ainsi que des personnes disparues est possible sur la seule base des noms et prénoms.[^58]
+<sup>3</sup> La consultation des données d’ISA aux fins de l’identification des victimes d’accidents, de catastrophes naturelles et d’actes de violence ainsi que des personnes disparues est possible sur la seule base des noms et prénoms.[^59]
 
 ###### Art. 31 Communication de données à des fins administratives
 
@@ -451,7 +451,7 @@ Des données d’ISA sont transmises périodiquement par voie électronique aux 
 
 ###### Art. 32 Communication de données pour l’enregistrement d’annonces de perte
 
-<sup>1</sup> Les services cantonaux saisissent les pertes de documents d’identité dans le RIPOL.[^59]
+<sup>1</sup> Les services cantonaux saisissent les pertes de documents d’identité dans le RIPOL.[^60]
 
 <sup>2</sup> ISA met une interface à la disposition des services cantonaux afin qu’ils puissent reporter dans leur système cantonal les données d’ISA nécessaires à la préparation de la mention dans le RIPOL.
 
@@ -485,9 +485,9 @@ Dans des cas d’espèce, l’office communique des données personnelles à des
 
 <sup>2</sup> Les données relatives à la saisie et au dépôt de documents d’identité sont détruites le jour même de la réception de la décision de levée de la mesure.
 
-## Section 3 Sécurité des données et surveillance[^60]
+## Section 3 Sécurité des données et surveillance[^61]
 
-###### Art. 37a[^61] Exigences concernant les autorités d’établissement
+###### Art. 37a[^62] Exigences concernant les autorités d’établissement
 
 <sup>1</sup> L’autorité d’établissement compétente veille à ce qu’au moins deux personnes participent au traitement de chaque demande.
 
@@ -525,17 +525,17 @@ Les données sont transmises exclusivement sous forme codée.
 
 <sup>2</sup> Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes les données sur le requérant qui sont enregistrées dans le système d’information.
 
-<sup>3</sup> L’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données[^62] s’applique au refus, à la restriction et au report de la communication des renseignements.
+<sup>3</sup> L’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données[^63] s’applique au refus, à la restriction et au report de la communication des renseignements.
 
 <sup>4</sup> Toute personne peut demander la rectification des données inexactes la concernant.
 
 ###### Art. 43 Autres droits des intéressés
 
-L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données[^63] s’applique aux autres droits des intéressés.
+L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données[^64] s’applique aux autres droits des intéressés.
 
 ## Section 5 Répartition des coûts entre la Confédération et les cantons
 
-###### Art. 44[^64]
+###### Art. 44[^65]
 
 <sup>1</sup> La Confédération finance le raccordement et l’exploitation des circuits de transmission du centre serveur jusqu’au dispositif central de connexion (distributeur principal) du chef-lieu du canton.
 
@@ -543,13 +543,13 @@ L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données[
 
 <sup>3</sup> Les cantons et les autres autorités raccordées à ISA prennent en charge les frais de maintenance et de remplacement des appareils acquis lors de l’introduction du passeport 03.
 
-<sup>4</sup> La Confédération définit les appareils de saisie et de contrôle des données biométriques et désigne leurs fournisseurs. L’acquisition des appareils est soumise à la loi fédérale du 16 décembre 1994 sur les marchés publics[^65].
+<sup>4</sup> La Confédération définit les appareils de saisie et de contrôle des données biométriques et désigne leurs fournisseurs. L’acquisition des appareils est soumise à la loi fédérale du 16 décembre 1994 sur les marchés publics[^66].
 
 <sup>5</sup> Les cantons acquièrent exclusivement les appareils définis par la Confédération auprès des fournisseurs désignés par celle-ci. Les cantons prennent en charge les coûts d’acquisition, de maintenance et de remplacement de l’infrastructure nécessaire à l’établissement et au contrôle des documents d’identité.
 
 # Chapitre 4 Émoluments
 
-###### Art. 45[^66] Émoluments pour les documents d’identité
+###### Art. 45[^67] Émoluments pour les documents d’identité
 
 Quiconque demande un document d’identité doit s’acquitter d’un émolument.
 
@@ -567,7 +567,7 @@ Un émolument est perçu pour les prestations suivantes:
 
 Un émolument peut être perçu pour les prestations suivantes:
 
-- a.[^67] les investigations supplémentaires liées à l’établissement d’un document d’identité ordinaire ou d’un passeport provisoire en vertu de l’art. 6, al. 4;
+- a.[^68] les investigations supplémentaires liées à l’établissement d’un document d’identité ordinaire ou d’un passeport provisoire en vertu de l’art. 6, al. 4;
 - b. le retrait d’un document d’identité;
 - c. la restitution d’un document d’identité retiré;
 - d. l’obtention de documents supplémentaires et la transmission de documents.
@@ -578,7 +578,7 @@ Le montant des émoluments figure à l’annexe 2.
 
 ###### Art. 48 Adaptation des émoluments
 
-<sup>1</sup> Le Conseil fédéral examine, après une phase de consolidation, si les émoluments permettent de couvrir les frais.[^68]
+<sup>1</sup> Le Conseil fédéral examine, après une phase de consolidation, si les émoluments permettent de couvrir les frais.[^69]
 
 <sup>2</sup> Les émoluments sont arrondis aux 5 francs supérieurs ou inférieurs.
 
@@ -594,7 +594,7 @@ Sont réputés débours les frais supplémentaires afférents à une prestation 
 - b. les frais des travaux que les unités administratives font exécuter par des tiers;
 - c. les frais de matériel et de diffusion.
 
-###### Art. 50[^69] Encaissement
+###### Art. 50[^70] Encaissement
 
 <sup>1</sup> Les émoluments sont en principe versés par le requérant à l’autorité d’établissement lorsqu’il se présente personnellement auprès d’elle. L’autorité d’établissement décide du mode de paiement.
 
@@ -602,11 +602,11 @@ Sont réputés débours les frais supplémentaires afférents à une prestation 
 
 <sup>3</sup> À l’étranger, les émoluments et les débours sont payés en monnaie locale. Le DFAE peut prévoir des dispositions dérogatoires. Les représentations déterminent le taux de change conformément aux directives du DFAE.
 
-###### Art. 51[^70] Remboursement en cas de refus de documents d’identité
+###### Art. 51[^71] Remboursement en cas de refus de documents d’identité
 
 Si le document d’identité demandé ne peut être établi, l’autorité d’établissement compétente rembourse la part des frais relative à la production selon l’annexe 3, pour autant que celle-ci n’ait pas encore eu lieu.
 
-###### Art. 52[^71] Prise en charge des frais en cas de défauts et de retards de livraison
+###### Art. 52[^72] Prise en charge des frais en cas de défauts et de retards de livraison
 
 <sup>1</sup> Si le requérant reçoit un document d’identité erroné, incomplet ou endommagé, un document de remplacement lui est fourni gratuitement s’il signale les défauts dans les 30 jours ouvrables suivant la réception du document d’identité.
 
@@ -632,7 +632,7 @@ Si le document d’identité demandé ne peut être établi, l’autorité d’�
 
 ###### Art. 54
 
-<sup>1</sup> Les décisions de l’autorité cantonale compétente sont susceptibles de recours conformément au droit cantonal applicable. Les décisions cantonales de dernière instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.[^72]
+<sup>1</sup> Les décisions de l’autorité cantonale compétente sont susceptibles de recours conformément au droit cantonal applicable. Les décisions cantonales de dernière instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.[^73]
 
 <sup>2</sup> L’office est l’autorité de décision pour les documents d’identité demandés à l’étranger.
 
@@ -653,17 +653,17 @@ Les passeports diplomatiques et les passeports de service peuvent être établis
 - e. pour les membres du Conseil fédéral, y compris le chancelier ou la chancelière de la Confédération, en fonction ou à la retraite, ainsi que pour les membres de leur famille et les personnes qui les accompagnent;
 - f. pour les présidents du Conseil national et du Conseil des États et pour les personnes exerçant une fonction aux Chambres fédérales qui voyagent à l’étranger dans le cadre d’une commission parlementaire.
 
-<sup>2</sup> Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.[^73]
+<sup>2</sup> Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.[^74]
 
-<sup>3</sup> …[^74]
+<sup>3</sup> …[^75]
 
-<sup>4</sup> Le DFAE règle les détails.[^75]
+<sup>4</sup> Le DFAE règle les détails.[^76]
 
-###### Art. 56[^76] Particularités
+###### Art. 56[^77] Particularités
 
 <sup>1</sup> Le DFAE règle les modalités relatives aux passeports diplomatiques et aux passeports de service selon les chap. 1 à 5 de la présente ordonnance.
 
-<sup>2</sup> Il exploite sa propre autorité d’établissement pour l’établissement et le contrôle des documents d’identité.[^77]
+<sup>2</sup> Il exploite sa propre autorité d’établissement pour l’établissement et le contrôle des documents d’identité.[^78]
 
 ###### Art. 57 Décisions
 
@@ -671,26 +671,26 @@ Les décisions et les prescriptions de service du DFAE relatives à l’établis
 
 # Chapitre 7 Dispositions finales
 
-###### Art. 58[^78] Exécution
+###### Art. 58[^79] Exécution
 
 <sup>1</sup> Le département est chargé de l’exécution de la présente ordonnance.
 
 <sup>2</sup> Il édicte les directives relatives aux documents d’identité nécessaires à l’exécution de la présente ordonnance.
 
-<sup>3</sup> et <sup>4</sup> …[^79]
+<sup>3</sup> et <sup>4</sup> …[^80]
 
-###### Art. 58a[^80]
+###### Art. 58a[^81]
 
 ###### Art. 59 Abrogation du droit en vigueur
 
 Sont abrogées:
 
-- 1. Ordonnance du 17 juillet 1959 relative aux passeports[^81];
-- 2. Ordonnance du 18 mai 1994 relative à la carte d’identité suisse[^82].
+- 1. Ordonnance du 17 juillet 1959 relative aux passeports[^82];
+- 2. Ordonnance du 18 mai 1994 relative à la carte d’identité suisse[^83].
 
 ###### Art. 60 Modification du droit en vigueur
 
-…[^83]
+…[^84]
 
 ###### Art. 61 Dispositions transitoires
 
@@ -698,15 +698,15 @@ Sont abrogées:
 
 <sup>2</sup> Afin d’éviter l’établissement injustifié de plusieurs documents d’identité, les autorités d’établissement sont tenues de consulter la banque de données fédérale sur la carte d’identité 95 et leurs registres cantonaux aussi longtemps qu’y figurent des enregistrements de documents d’identité valables. À cet effet, elles peuvent comparer les données d’ISA avec celles de leurs registres.
 
-<sup>3</sup> Les communes de domicile peuvent continuer à utiliser la procédure de demande actuelle sur formulaire papier au plus tard jusqu’au 31 décembre 2014.[^84]
+<sup>3</sup> Les communes de domicile peuvent continuer à utiliser la procédure de demande actuelle sur formulaire papier au plus tard jusqu’au 31 décembre 2014.[^85]
 
-###### Art. 61<sup>bis</sup>[^85] Nouveau document d’identité avec nom d’alliance
+###### Art. 61<sup>bis</sup>[^86] Nouveau document d’identité avec nom d’alliance
 
 <sup>1</sup> Quiconque a reçu ou commandé un document d’identité sur lequel ne figure pas le nom d’alliance peut demander un nouveau document d’identité sur lequel celui-ci figure, et ce à un prix réduit du fait de la déduction de la participation de la Confédération (part production et part fédérale au sens étroit; annexe 3). La présente disposition ne s’applique pas aux passeports provisoires.
 
 <sup>2</sup> La présente réglementation est en vigueur jusqu’au 31 juillet 2004.
 
-###### Art. 61<sup>ter</sup>et 61<sup>quater</sup>[^86]
+###### Art. 61<sup>ter</sup>et 61<sup>quater</sup>[^87]
 
 ###### Art. 62 Entrée en vigueur
 
@@ -790,7 +790,7 @@ Abréviations:
 
 Fedpol Doc. Id.: Section Documents d’identité de l’Office fédéral de la police <br>(service compétent de la Confédération, art. 12, al. 1, let. a, LDI)
 
-Fedpol Pol: Office fédéral de la police en tant que service de police compétent<br>de la Confédération et en tant que service compétent pour<br>l’exécution de la loi fédérale du 25 septembre 2020 sur les<br>précurseurs de substances explosibles[^87] (art. 12, al. 2, let. a, d et f,<br>et al. 3, LDI)
+Fedpol Pol: Office fédéral de la police en tant que service de police compétent<br>de la Confédération et en tant que service compétent pour<br>l’exécution de la loi fédérale du 25 septembre 2020 sur les<br>précurseurs de substances explosibles[^88] (art. 12, al. 2, let. a, d et f,<br>et al. 3, LDI)
 
 DFAE Ext A. ét.: Autorité d’établissement externe du DFAE pour les documents <br>d’identité, les passeports provisoires et les passeports <br>biométriques (art. 12, al. 1, let. b, LDI) = représentation suisse à <br>l’étranger
 
@@ -900,53 +900,54 @@ Annexe 3
 [^35]: Introduit par le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 455).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^39]: RS 221.302.3
-[^40]: Abrogés par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^41]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^42]: Abrogés par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^38]: Nouvelle teneur selon l’annexe 10 ch. II 3 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^40]: RS 221.302.3
+[^41]: Abrogés par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^42]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^43]: Abrogés par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^46]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^49]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^47]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^50]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^53]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^55]: Introduite par le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^54]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
 [^56]: Introduite par le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^58]: Introduit par le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^59]: Nouvelle teneur selon le ch. I 7 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^60]: Anciennement avant l’art. 38. Remplace la section 2a.
-[^61]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^62]: RS 235.1
+[^57]: Introduite par le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^59]: Introduit par le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^60]: Nouvelle teneur selon le ch. I 7 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^61]: Anciennement avant l’art. 38. Remplace la section 2a.
+[^62]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
 [^63]: RS 235.1
-[^64]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^65]: RS 172.056.1
-[^66]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^64]: RS 235.1
+[^65]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^66]: RS 172.056.1
+[^67]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
 [^68]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
 [^69]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
 [^71]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^72]: Nouvelle teneur selon le ch. IV 1 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^74]: Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^75]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^79]: Abrogés par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^80]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^81]: [RO 1959 603, 1969 81 ch. II let. C ch. 1]
-[^82]: [RO 1994 1412]
-[^83]: Les mod. peuvent être consultée au RO 2002 3151.
-[^84]: Introduit par le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 455).
-[^85]: Introduit par le ch. I de l’O du 2 juil. 2003, en vigueur depuis le 1er août 2003 (RO 2003 2195).
-[^86]: Introduit par le ch. I de l’O du 21 oct. 2009 (RO 2009 5535). Abrogé par le ch. I de l’O du 1er février 2012, avec effet au 1er mars 2012 (RO 2012 779).
-[^87]: RS 941.42
+[^72]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^73]: Nouvelle teneur selon le ch. IV 1 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^75]: Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^76]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^80]: Abrogés par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^81]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^82]: [RO 1959 603, 1969 81 ch. II let. C ch. 1]
+[^83]: [RO 1994 1412]
+[^84]: Les mod. peuvent être consultée au RO 2002 3151.
+[^85]: Introduit par le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014 (RO 2014 455).
+[^86]: Introduit par le ch. I de l’O du 2 juil. 2003, en vigueur depuis le 1er août 2003 (RO 2003 2195).
+[^87]: Introduit par le ch. I de l’O du 21 oct. 2009 (RO 2009 5535). Abrogé par le ch. I de l’O du 1er février 2012, avec effet au 1er mars 2012 (RO 2012 779).
+[^88]: RS 941.42
