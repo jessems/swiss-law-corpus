@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/505"
 title: "Ordinance of 29 June 2011 on Adoption (Adoption Ordinance, AdoptO)"
 short: "AdoptO"
 lang: "en"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/505/20120101/en/xml/fedlex-data-admin-ch-eli-cc-2011-505-20120101-en-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/505/20230123/en/xml/fedlex-data-admin-ch-eli-cc-2011-505-20230123-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Adoption
 
 (Adoption Ordinance, AdoptO)
 
-of 29 June 2011 (Status as of 1 January 2012)
+of 29 June 2011 (Status as of 23 January 2023)
 
 The Swiss Federal Council,
 
@@ -100,7 +100,7 @@ A person is suitable if:
 
 <sup>5</sup> The cantonal authority appoints a person to assess the case who is professionally qualified in social work or psychology and who has professional experience in child protection or adoption matters.
 
-<sup>6</sup> In order to confirm compliance with paragraph 2 letter d number 3, the cantonal authority requests an extract from the register of criminal convictions information system (VOSTRA). In the case of foreign nationals, it requests an extract from the register of criminal convictions in their country of origin or an equivalent document. If criminal proceedings are pending in connection with an offence which is incompatible with adoption, the cantonal authority suspends the assessment of suitability until the criminal proceedings have been finally concluded.
+<sup>6</sup> In order to confirm compliance with paragraph 2 letter d number 3, the cantonal authority shall request an Official Extract 2 from the VOSTRA information system of the Register of Criminal Records. In the case of foreign nationals, it requests an extract from the register of criminal convictions in their country of origin or an equivalent document. If criminal proceedings are pending in connection with an offence which is incompatible with adoption, the cantonal authority suspends the assessment of suitability until the criminal proceedings have been finally concluded.[^3]
 
 ###### Art. 6 Certificate of suitability
 
@@ -146,7 +146,7 @@ If the requirements of Article 5 are fulfilled, authorisation may be granted for
 
 <sup>2</sup> They must notify the cantonal authority within ten days of the child's entry.
 
-<sup>3</sup> The cantonal authority informs the child protection authority[^3] with a view to appointing a welfare advocate (Art. 17 HCAA) or a guardian (Art. 18 HCAA) and if applicable the cantonal migration authority.
+<sup>3</sup> The cantonal authority informs the child protection authority[^4] with a view to appointing a welfare advocate (Art. 17 HCAA) or a guardian (Art. 18 HCAA) and if applicable the cantonal migration authority.
 
 ###### Art. 10 Supervision
 
@@ -162,7 +162,7 @@ If the requirements of Article 5 are fulfilled, authorisation may be granted for
 
 <sup>1</sup> Where a person breaches obligations arising from this Section or a ruling issued on the basis thereof, the cantonal authority may impose a disciplinary fine not exceeding 2000 francs.
 
-<sup>2</sup> If a disciplinary fine is imposed, the cantonal authority may in cases of wilful repetition give notice that a penalty may be imposed for contempt of official orders under Article 292 of the Criminal Code[^4].
+<sup>2</sup> If a disciplinary fine is imposed, the cantonal authority may in cases of wilful repetition give notice that a penalty may be imposed for contempt of official orders under Article 292 of the Criminal Code[^5].
 
 # Section 3 Adoption Mediation
 
@@ -250,7 +250,7 @@ The FOJ revokes accreditation if the adoption agency:
 
 ###### Art. 24 Scope of application of the General Fees Ordinance
 
-Unless this Ordinance specifically provides otherwise, the provisions of the General Fees Ordinance of 8 September 2004[^5] apply.
+Unless this Ordinance specifically provides otherwise, the provisions of the General Fees Ordinance of 8 September 2004[^6] apply.
 
 ###### Art. 25 Obligation to pay fees
 
@@ -264,7 +264,7 @@ The following services provided by the FOJ are subject to a fee:
 
 <sup>1</sup> The fee for services under Article 25 letters a and b is based on the time worked and, inclusive of outlays, amounts to between 200 and 1000 francs.
 
-<sup>2</sup> The fee for issuing an entry document under Article 10 HCAA is governed by the Ordinance of 29 November 2006[^6] on the Fees charged by Swiss Diplomatic and Consular Representations.
+<sup>2</sup> The fee for issuing an entry document under Article 10 HCAA is governed by the Ordinance of 29 November 2006[^7] on the Fees charged by Swiss Diplomatic and Consular Representations.
 
 ###### Art. 27 Reduction or waiver of fee
 
@@ -290,21 +290,22 @@ I
 
 The following ordinances are repealed:
 
-- 1. Ordinance of 29 November 2002[^7] on Fees for Services relating to International Adoptions;
-- 2. Ordinance of 29 November 2002[^8] on Placements with a view to Adoption.
+- 1. Ordinance of 29 November 2002[^8] on Fees for Services relating to International Adoptions;
+- 2. Ordinance of 29 November 2002[^9] on Placements with a view to Adoption.
 
 II
 
 The following ordinances are amended as follows:
 
-…[^9]
+…[^10]
 
 [^1]: SR 210
 [^2]: SR 211.221.31
-[^3]: Until 31.12.2012 "guardianship authority".
-[^4]: SR 311.0
-[^5]: SR 172.041.1
-[^6]: SR 191.11
-[^7]: [AS 2002 4158, 2006 3385]
-[^8]: [AS 2002 4160]
-[^9]: The amendments may be consulted under AS 2011 3637.
+[^3]: Amended by Annex 10 No II 8 of the Criminal Records Register Ordinance of 19 Oct. 2022, in force since 23 Jan. 2023 (AS 2022 698).
+[^4]: Until 31.12.2012 "guardianship authority".
+[^5]: SR 311.0
+[^6]: SR 172.041.1
+[^7]: [AS 2006 5321. AS 2015 3849 Art. 17]. Now: the O of 7 Oct. 2015 on Fees charged by the Federal Department of Foreign Affairs (SR 191.11).
+[^8]: [AS 2002 4158, 2006 3385]
+[^9]: [AS 2002 4160]
+[^10]: The amendments may be consulted under AS 2011 3637.
