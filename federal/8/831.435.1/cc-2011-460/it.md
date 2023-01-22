@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Ordinanza del 22 giugno 2011 concernente la vigilanza nella previdenza professionale (OPP 1)"
 short: "OPP 1"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20150101/it/xml/fedlex-data-admin-ch-eli-cc-2011-460-20150101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2011-460-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la vigilanza nella previdenza professionale
 
 (OPP 1)
 
-del 10 e 22 giugno 2011 (Stato 1° gennaio 2015) (Stato 1° gennaio 2015)
+del 10 e 22 giugno 2011 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -131,17 +131,17 @@ La tassa di vigilanza a carico del fondo di garanzia, dell’istituto collettore
 
 <sup>1</sup> Per le decisioni e i servizi seguenti sono riscossi emolumenti in funzione del tempo impiegato, nei limiti del seguente quadro tariffario:
 
-| Decisione, servizio |  |  |  | Quadro tariffario<br>in franchi |
-|---|---|---|---|---|
-|  | a. | assunzione della vigilanza (compresa l’approvazione dell’atto di fondazione) |  | 1 000– 5 000 |
-|  | b. | approvazione delle modifiche dell’atto di fondazione |  | 500–10 000 |
-|  | c. | esame di regolamenti e delle loro modifiche |  | 500–10 000 |
-|  | d. | esame di contratti |  | 500– 800 |
-|  | e. | scioglimento di una fondazione d’investimento |  | 1 500–20 000 |
-|  | f. | fusione di fondazioni d’investimento |  | 1 000–30 000 |
-|  | g. | provvedimenti di vigilanza |  | 200–50 000 |
-|  | h.[^7] | abilitazione dei periti in materia di previdenza professionale |  | 500– 5 000 |
-|  | i.[^8] | dichiarazione di abilitazione per le persone e istituzioni <br>di cui all’articolo 48*f*capoverso 5 dell’ordinanza del 18 aprile 1984[^9] sulla previdenza professionale per la <br>vecchiaia, i superstiti e l’invalidità |  | 500– 5 000 |
+| Decisione, servizio | Quadro tariffario<br>in franchi |
+|---|---|
+| a. assunzione della vigilanza (compresa l’approvazione dell’atto di fondazione) | 1 000– 5 000 |
+| b. approvazione delle modifiche dell’atto di fondazione | 500–10 000 |
+| c. esame di regolamenti e delle loro modifiche | 500–10 000 |
+| d. esame di contratti | 500– 800 |
+| e. scioglimento di una fondazione d’investimento | 1 500–20 000 |
+| f. fusione di fondazioni d’investimento | 1 000–30 000 |
+| g. provvedimenti di vigilanza | 200–50 000 |
+| h.[^7] abilitazione dei periti in materia di previdenza professionale | 500– 5 000 |
+| i.[^8] dichiarazione di abilitazione per le persone e istituzioni di cui all’articolo 48*f*capoverso 5 dell’ordinanza del 18 aprile 1984[^9] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità | 500– 5 000 |
 
 <sup>2</sup> La tariffa oraria in funzione del tempo impiegato è di 250 franchi.
 
@@ -176,12 +176,12 @@ Devono fornire in particolare i seguenti documenti:
 
 Ai fini della verifica dell’integrità e della lealtà dei responsabili, gli istituti di previdenza e gli istituti dediti alla previdenza professionale devono inoltre fornire all’autorità di vigilanza i documenti seguenti:
 
-- a. per le persone fisiche: informazioni riguardanti cittadinanza, domicilio, partecipazioni qualificate ad altre società, procedimenti giudiziari e amministrativi pendenti, nonché un curriculum vitae firmato, referenze e un estratto del casellario giudiziale;
+- a.[^11] per le persone fisiche: informazioni riguardanti cittadinanza, domicilio, partecipazioni qualificate ad altre società, procedimenti giudiziari e amministrativi pendenti, nonché un curriculum vitae firmato, referenze e un estratto per privati del casellario giudiziale informatizzato VOSTRA;
 - b. per le società: gli statuti, un estratto del registro di commercio o un’attestazione corrispondente, una descrizione dell’attività, della situazione finanziaria e, all’occorrenza, della struttura del gruppo, nonché indicazioni su procedimenti giudiziari e amministrativi conclusi o pendenti.
 
 ###### Art. 13 Verifica da parte dell’autorità di vigilanza
 
-<sup>1</sup> L’autorità di vigilanza verifica se l’organizzazione prevista, la gestione, nonché l’amministrazione e l’investimento del patrimonio sono conformi alle disposizioni legali e regolamentari, in particolare se la struttura organizzativa, i processi e la suddivisione dei compiti sono disciplinati in modo chiaro e sufficiente e se sono rispettati gli articoli 51*b* capoverso 2 LPP e 48*h* dell’ordinanza del 18 aprile 1984[^11] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+<sup>1</sup> L’autorità di vigilanza verifica se l’organizzazione prevista, la gestione, nonché l’amministrazione e l’investimento del patrimonio sono conformi alle disposizioni legali e regolamentari, in particolare se la struttura organizzativa, i processi e la suddivisione dei compiti sono disciplinati in modo chiaro e sufficiente e se sono rispettati gli articoli 51*b* capoverso 2 LPP e 48*h* dell’ordinanza del 18 aprile 1984[^12] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 <sup>2</sup> Nel verificare i regolamenti di previdenza l’autorità di vigilanza controlla in particolare che le prestazioni regolamentari e il loro finanziamento si basino su un rapporto del perito in materia di previdenza professionale dal quale risulti che l’equilibrio finanziario è garantito.
 
@@ -189,7 +189,7 @@ Ai fini della verifica dell’integrità e della lealtà dei responsabili, gli i
 
 Nel verificare l’integrità e la lealtà dei responsabili tiene conto in particolare:
 
-- a. delle condanne penali la cui iscrizione nel casellario giudiziale svizzero non è stata eliminata;
+- a.[^13] delle condanne penali che figurano nell’estratto per privati del casellario giudiziale informatizzato VOSTRA;
 - b. degli attestati di carenza beni esistenti;
 - c. dei procedimenti giudiziari e amministrativi pendenti.
 
@@ -255,18 +255,18 @@ Al momento della costituzione il patrimonio di dotazione della fondazione d’in
 
 Sono abrogate:
 
-- 1. l’ordinanza del 29 giugno 1983[^12] concernente la vigilanza sugli istituti di previdenza e la loro registrazione;
-- 2. l’ordinanza del 17 ottobre 1984[^13] sulle tasse per la vigilanza di istituti della previdenza professionale, con effetto dal 31 dicembre 2014.
+- 1. l’ordinanza del 29 giugno 1983[^14] concernente la vigilanza sugli istituti di previdenza e la loro registrazione;
+- 2. l’ordinanza del 17 ottobre 1984[^15] sulle tasse per la vigilanza di istituti della previdenza professionale, con effetto dal 31 dicembre 2014.
 
 ###### Art. 24 Modifica del diritto vigente
 
-...[^14]
+...[^16]
 
 ###### Art. 25 Disposizioni transitorie
 
 <sup>1</sup> L’autorità cantonale di vigilanza informa la Commissione di alta vigilanza in merito alla sua costituzione in quanto istituto di diritto pubblico dotato di personalità giuridica propria conformemente all’articolo 61 LPP.
 
-<sup>2</sup> L’ordinanza del 17 ottobre 1984[^15] sulle tasse per la vigilanza di istituti della previdenza professionale si applica alle tasse a carico degli istituti posti sotto la vigilanza diretta dell’UFAS fintanto che la vigilanza su questi istituti non è stata trasferita alle autorità cantonali di vigilanza.
+<sup>2</sup> L’ordinanza del 17 ottobre 1984[^17] sulle tasse per la vigilanza di istituti della previdenza professionale si applica alle tasse a carico degli istituti posti sotto la vigilanza diretta dell’UFAS fintanto che la vigilanza su questi istituti non è stata trasferita alle autorità cantonali di vigilanza.
 
 <sup>3</sup> Nell’anno del trasferimento della vigilanza, la tassa di vigilanza annuale prevista dal diritto anteriore è dovuta *pro rata temporis* fino alla data del trasferimento. Sulla base dell’ultimo rapporto annuale fornitogli dall’istituto, l’UFAS stabilisce la tassa di vigilanza nella decisione relativa al trasferimento della vigilanza e la fattura all’istituto.
 
@@ -274,7 +274,7 @@ Sono abrogate:
 
 <sup>5</sup> L’UFAS trasferisce la vigilanza sull’istituto di previdenza alla competente autorità cantonale di vigilanza entro il 31 dicembre 2014; fissa inoltre la data del trasferimento. Competente è l’autorità cantonale di vigilanza del luogo in cui ha sede l’istituto di previdenza al momento del trasferimento. Non appena è passata in giudicato, la decisione relativa al trasferimento della vigilanza è comunicata all’Ufficio del registro di commercio per la modifica dell’iscrizione.
 
-###### Art. 25a[^16] Disposizione transitoria della modifica del 2 luglio 2014
+###### Art. 25a[^18] Disposizione transitoria della modifica del 2 luglio 2014
 
 L’articolo 6 capoversi 2 e 3, nonché gli articoli 7 e 8 della modifica del 2 luglio 2014 sono applicabili per la prima volta all’esercizio 2014.
 
@@ -292,9 +292,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^8]: Introdotta dall’all. all’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1349).
 [^9]: RS 831.441.1
 [^10]: RS 172.041.1
-[^11]: RS 831.441.1
-[^12]: [RU 1983 829, 1996 146 n. I 10, 1998 1662 art. 28 1840, 2004 4279 all. n. 3 4653, 2006 4705 n. II 94]
-[^13]: [RU 1984 1224, 2004 4279 all. n. 4 4653]
-[^14]: La mod. può essere consultata alla RU 2011 3425.
-[^15]: [RU 1984 1224, 2004 4279 all. n. 4 4653]
-[^16]: Introdotto dal n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
+[^11]: Nuovo testo giusta l’all. 10 n. II 26 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^12]: RS 831.441.1
+[^13]: Nuovo testo giusta l’all. 10 n. II 26 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^14]: [RU 1983 829; 1996 146 n. I 10; 1998 1662 art. 28, 1840; 2004 4279 all. n. 3, 4653; 2006 4705 n. II 94]
+[^15]: [RU 1984 1224; 2004 4279 all. n. 4, 4653]
+[^16]: La mod. può essere consultata alla RU 2011 3425.
+[^17]: [RU 1984 1224; 2004 4279 all. n. 4, 4653]
+[^18]: Introdotto dal n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).

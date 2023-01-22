@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Ordonnance du 22 juin 2011 sur la surveillance dans la prévoyance professionnelle (OPP 1)"
 short: "OPP 1"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-460-20150101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2011-460-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la surveillance dans la prévoyance professionnelle
 
 (OPP 1)
 
-des 10 et 22 juin 2011 (Etat le 1<sup>er</sup> janvier 2015)
+des 10 et 22 juin 2011 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -127,7 +127,7 @@ La taxe de surveillance due par le fonds de garantie, l’institution supplétiv
 
 <sup>5</sup> La clôture annuelle des comptes de l’institution qui a lieu au cours de l’année précédent l’exercice de la Commission de haute surveillance est déterminante pour le relevé de la fortune et du nombre de compartiments d’investissement.
 
-###### Art. 9 Emoluments ordinaires
+###### Art. 9 Émoluments ordinaires
 
 <sup>1</sup> Pour les décisions et les prestations de service suivantes, il est perçu un émolument compris dans les limites du barème cadre ci-après et calculé d’après le temps de travail nécessaire:
 
@@ -145,7 +145,7 @@ La taxe de surveillance due par le fonds de garantie, l’institution supplétiv
 
 <sup>2</sup> Le tarif d’après le temps de travail est de 250 francs l’heure.
 
-###### Art. 10 Emolument extraordinaire
+###### Art. 10 Émolument extraordinaire
 
 <sup>1</sup> Pour une inspection extraordinaire ou des investigations complexes, l’autorité de surveillance doit s’acquitter d’un émolument proportionné à l’ampleur des travaux, compris entre 2000 et 100 000 francs.
 
@@ -153,7 +153,7 @@ La taxe de surveillance due par le fonds de garantie, l’institution supplétiv
 
 ###### Art. 11 Ordonnance générale sur les émoluments
 
-A moins que la présente ordonnance prévoie des règles particulières, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^10] s’appliquent.
+À moins que la présente ordonnance prévoie des règles particulières, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^10] s’appliquent.
 
 # Section 4 Dispositions applicables à la création d’institutions de prévoyance professionnelle
 
@@ -176,12 +176,12 @@ Elles lui présentent en particulier les documents suivants:
 
 Elles soumettent en outre à l’autorité de surveillance, pour l’examen de l’intégrité et de la loyauté des responsables, les documents suivants:
 
-- a. pour les personnes physiques: des informations sur la nationalité, le domicile, les participations qualifiées détenues dans d’autres entités et d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitæ signé, des références et un extrait du casier judiciaire;
+- a.[^11] pour les personnes physiques: des informations sur la nationalité, le domicile, les participations qualifiées détenues dans d’autres entités et d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitæ signé, des références et un extrait du casier judiciaire destiné aux particuliers;
 - b. pour les sociétés: les statuts, un extrait du registre du commerce ou une attestation analogue, une description des activités, de la situation financière et, le cas échéant, de la structure du groupe, ainsi que des informations sur d’éventuelles procédures judiciaires ou administratives closes ou pendantes.
 
 ###### Art. 13 Examen par l’autorité de surveillance
 
-<sup>1</sup> L’autorité de surveillance examine si l’organisation prévue, la gestion ainsi que l’administration et le placement de la fortune sont conformes aux dispositions légales et réglementaires, et en particulier si la structure organisationnelle, les procédures et la répartition des tâches sont clairement et suffisamment réglées et si les art. 51*b*, al. 2, LPP et 48*h* de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^11] sont respectés.
+<sup>1</sup> L’autorité de surveillance examine si l’organisation prévue, la gestion ainsi que l’administration et le placement de la fortune sont conformes aux dispositions légales et réglementaires, et en particulier si la structure organisationnelle, les procédures et la répartition des tâches sont clairement et suffisamment réglées et si les art. 51*b*, al. 2, LPP et 48*h* de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^12] sont respectés.
 
 <sup>2</sup> Lorsqu’elle examine les règlements de prévoyance, l’autorité de surveillance veille à ce que les prestations réglementaires et leur financement soient fondés sur un rapport de l’expert en matière de prévoyance professionnelle montrant que l’équilibre financier est assuré.
 
@@ -189,7 +189,7 @@ Elles soumettent en outre à l’autorité de surveillance, pour l’examen de l
 
 Lorsqu’elle examine l’intégrité et la loyauté des responsables, elle prend notamment en considération:
 
-- a. les condamnations pénales dont l’inscription au Casier judiciaire suisse n’a pas été radiée;
+- a.[^13] les condamnations pénales qui figurent sur l’extrait du casier judiciaire destiné aux particuliers;
 - b. l’existence d’actes de défaut de biens;
 - c. les procédures judiciaires ou administratives pendantes.
 
@@ -255,18 +255,18 @@ Lors de la constitution d’une nouvelle fondation, le capital de dotation doit 
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des institutions de prévoyance professionnelle[^12];
-- 2. ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle[^13], avec effet au 31 décembre 2014.
+- 1. ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des institutions de prévoyance professionnelle[^14];
+- 2. ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle[^15], avec effet au 31 décembre 2014.
 
 ###### Art. 24 Modification du droit en vigueur
 
-…[^14]
+…[^16]
 
 ###### Art. 25 Dispositions transitoires
 
 <sup>1</sup> L’autorité cantonale de surveillance informe la Commission de haute surveillance de sa constitution en tant qu’établissement de droit public autonome doté de la personnalité juridique conformément à l’art. 61 LPP.
 
-<sup>2</sup> L’ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle[^15] reste applicable aux émoluments dus par les institutions placées sous la surveillance directe de l’OFAS tant que la surveillance de ces institutions n’a pas été transférée aux autorités cantonales de surveillance.
+<sup>2</sup> L’ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle[^17] reste applicable aux émoluments dus par les institutions placées sous la surveillance directe de l’OFAS tant que la surveillance de ces institutions n’a pas été transférée aux autorités cantonales de surveillance.
 
 <sup>3</sup> L’année du transfert, l’émolument annuel de surveillance prévu par l’ancien droit est dû *pro rata temporis* jusqu’à la date du transfert. L’OFAS fixe dans la décision de transfert l’émolument qui lui est dû sur la base du dernier rapport annuel de l’institution dont il dispose et le facture à l’institution.
 
@@ -274,7 +274,7 @@ Les ordonnances suivantes sont abrogées:
 
 <sup>5</sup> L’OFAS transfère d’ici au 31 décembre 2014 la surveillance des institutions de prévoyance à l’autorité cantonale de surveillance compétente; il fixe la date du transfert. L’autorité cantonale compétente est celle du siège de l’institution au moment du transfert. Dès que la décision de transfert de la surveillance est devenue exécutoire, elle est communiquée à l’office du registre du commerce en vue de la modification de l’inscription.
 
-###### Art. 25a[^16] Disposition transitoire relative à la modification du 2 juillet 2014
+###### Art. 25a[^18] Disposition transitoire relative à la modification du 2 juillet 2014
 
 L’art. 6, al. 2 et 3, ainsi que les art. 7 et 8 de la modification du 2 juillet 2014 de la présente ordonnance s’appliquent pour la première fois à l’exercice 2014.
 
@@ -289,12 +289,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 [^5]: RS 831.42
 [^6]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
-[^8]: Introduite par l’annexe à l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1349).
+[^8]: Introduite par l’annexe de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1349).
 [^9]: RS 831.441.1
 [^10]: RS 172.041.1
-[^11]: RS 831.441.1
-[^12]: [RO 1983 829, 1996 146 ch. I 10, 1998 1662 art. 28 1840, 2004 4279 annexe ch. 3 4653, 2006 4705 ch. II 94]
-[^13]: [RO 1984 1224, 2004 4279 annexe ch. 4 4653]
-[^14]: La mod. peut être consultée au RO 2011 3425.
-[^15]: [RO 1984 1224, 2004 4279 annexe ch. 4 4653]
-[^16]: Introduit par le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
+[^11]: Nouvelle teneur selon l’annexe 10 ch. II 26 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^12]: RS 831.441.1
+[^13]: Nouvelle teneur selon l’annexe 10 ch. II 26 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^14]: [RO 1983 829; 1996 146 ch. I 10; 1998 1662 art. 28, 1840; 2004 4279 annexe ch. 3, 4653; 2006 4705 ch. II 94]
+[^15]: [RO 1984 1224; 2004 4279 annexe ch. 4, 4653]
+[^16]: La mod. peut être consultée au RO 2011 3425.
+[^17]: [RO 1984 1224; 2004 4279 annexe ch. 4, 4653]
+[^18]: Introduit par le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).

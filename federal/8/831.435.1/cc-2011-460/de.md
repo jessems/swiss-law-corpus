@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Verordnung vom 22. Juni 2011 über die Aufsicht in der beruflichen Vorsorge (BVV 1)"
 short: "BVV 1"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2011-460-20150101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2011-460-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Aufsicht in der beruflichen Vorsorge
 
 (BVV 1)
 
-vom 10. und 22. Juni 2011 (Stand am 1. Januar 2015)
+vom 10. und 22. Juni 2011 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -176,12 +176,12 @@ Sie müssen insbesondere folgende Unterlagen einreichen:
 
 Für die Prüfung der Integrität und der Loyalität der Verantwortlichen müssen sie der Aufsichtsbehörde zudem folgende Unterlagen einreichen:
 
-- a. bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, einen unterzeichneten Lebenslauf, Referenzen und einen Strafregisterauszug;
+- a.[^11] bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, einen unterzeichneten Lebenslauf, Referenzen und einen Privatauszug aus dem Strafregister-Informationssystem VOSTRA;
 - b. bei Gesellschaften: die Statuten, einen Auszug aus dem Handelsregister oder eine entsprechende Bestätigung, einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und gegebenenfalls der Gruppenstruktur sowie Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren.
 
 ###### Art. 13 Prüfung durch die Aufsichtsbehörde
 
-<sup>1</sup> Die Aufsichtsbehörde prüft, ob die geplante Organisation, die Geschäftsführung, die Vermögensverwaltung sowie die Vermögensanlage den gesetzlichen und reglementarischen Bestimmungen entsprechen, insbesondere ob der organisatorische Aufbau, die Abläufe und Aufgaben klar und hinreichend geregelt sind und ob die Artikel 51*b* Absatz 2 BVG und 48*h* der Verordnung vom 18. April 1984[^11] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge eingehalten werden.
+<sup>1</sup> Die Aufsichtsbehörde prüft, ob die geplante Organisation, die Geschäftsführung, die Vermögensverwaltung sowie die Vermögensanlage den gesetzlichen und reglementarischen Bestimmungen entsprechen, insbesondere ob der organisatorische Aufbau, die Abläufe und Aufgaben klar und hinreichend geregelt sind und ob die Artikel 51*b* Absatz 2 BVG und 48*h* der Verordnung vom 18. April 1984[^12] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge eingehalten werden.
 
 <sup>2</sup> Bei der Prüfung der Vorsorgereglemente achtet sie insbesondere darauf, dass die reglementarischen Leistungen und deren Finanzierung sich auf eine Bestätigung des Experten oder der Expertin für berufliche Vorsorge stützen, woraus hervorgeht, dass das finanzielle Gleichgewicht gewährleistet ist.
 
@@ -189,7 +189,7 @@ Für die Prüfung der Integrität und der Loyalität der Verantwortlichen müsse
 
 Bei der Prüfung der Integrität und Loyalität der Verantwortlichen berücksichtigt sie insbesondere:
 
-- a. strafrechtliche Verurteilungen, deren Eintrag im Schweizerischen Strafregister nicht entfernt ist;
+- a.[^13] strafrechtliche Verurteilungen, die im Privatauszug des Strafregister-Informationssystems VOSTRA erscheinen;
 - b. bestehende Verlustscheine;
 - c. hängige Gerichts- und Verwaltungsverfahren.
 
@@ -255,20 +255,20 @@ Das bei der Gründung gewidmete Vermögen der Anlagestiftung muss mindestens 100
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 29. Juni 1983[^12] über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen;
-- 2. Verordnung vom 17. Oktober 1984[^13] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, mit Wirkung am 31. Dezember 2014.
+- 1. Verordnung vom 29. Juni 1983[^14] über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen;
+- 2. Verordnung vom 17. Oktober 1984[^15] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, mit Wirkung am 31. Dezember 2014.
 
 ###### Art. 24 Änderung bisherigen Rechts
 
-Die Handelsregisterverordnung vom 17. Oktober 2007[^14] wird wie folgt geändert:
+Die Handelsregisterverordnung vom 17. Oktober 2007[^16] wird wie folgt geändert:
 
-…[^15]
+…[^17]
 
 ###### Art. 25 Übergangsbestimmungen
 
 <sup>1</sup> Die kantonale Aufsichtsbehörde informiert die Oberaufsichtskommission über ihre Errichtung als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit nach Artikel 61 BVG.
 
-<sup>2</sup> Für die Gebühren zulasten der Einrichtungen unter der direkten Aufsicht des BSV gilt die Verordnung vom 17. Oktober 1984[^16] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, solange die Aufsicht über diese Einrichtungen nicht den kantonalen Aufsichtsbehörden übergeben worden ist.
+<sup>2</sup> Für die Gebühren zulasten der Einrichtungen unter der direkten Aufsicht des BSV gilt die Verordnung vom 17. Oktober 1984[^18] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, solange die Aufsicht über diese Einrichtungen nicht den kantonalen Aufsichtsbehörden übergeben worden ist.
 
 <sup>3</sup> Im Jahr der Aufsichtsübergabe ist die jährliche Aufsichtsgebühr nach altem Recht *pro rata temporis* bis zum Datum der Übergabe geschuldet. Das BSV legt die Gebühr, gestützt auf den letzten ihm verfügbaren Jahresbericht der Einrichtung, in der Verfügung zur Übertragung der Aufsicht fest und stellt sie der Einrichtung in Rechnung.
 
@@ -276,7 +276,7 @@ Die Handelsregisterverordnung vom 17. Oktober 2007[^14] wird wie folgt geändert
 
 <sup>5</sup> Das BSV übergibt die Aufsicht über die Vorsorgeeinrichtung bis am 31. Dezember 2014 der zuständigen kantonalen Aufsichtsbehörde; innerhalb dieser Frist legt es den Zeitpunkt der Übergabe fest. Zuständig ist die kantonale Aufsichtsbehörde am Sitz der Einrichtung im Zeitpunkt der Übergabe. Sobald die Verfügung zur Übertragung der Aufsicht rechtskräftig ist, wird sie dem Handelsregisteramt zwecks Änderung des Eintrags übermittelt.
 
-###### Art. 25a[^17] Übergangsbestimmung zur Änderung vom 2. Juli 2014
+###### Art. 25a[^19] Übergangsbestimmung zur Änderung vom 2. Juli 2014
 
 Artikel 6 Absätze 2 und 3 sowie die Artikel 7 und 8 der Änderung vom 2. Juli 2014 sind erstmals für das Geschäftsjahr 2014 anwendbar.
 
@@ -294,10 +294,12 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^8]: Eingefügt durch den Anhang der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1349).
 [^9]: SR 831.441.1
 [^10]: SR 172.041.1
-[^11]: SR 831.441.1
-[^12]: [AS 1983 829, 1996 146 Ziff. I 10, 1998 1662 Art. 28 1840, 2004 4279 Anhang Ziff. 3 4653, 2006 4705 Ziff. II 94]
-[^13]: [AS 1984 1224, 2004 4279 Anhang Ziff. 4 4653]
-[^14]: SR 221.411
-[^15]: Die Änderung kann unter AS 2011 3425 konsultiert werden.
-[^16]: AS 1984 1224, 2004 4279 4653
-[^17]: Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^11]: Fassung gemäss Anhang 10 Ziff. II 26 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^12]: SR 831.441.1
+[^13]: Fassung gemäss Anhang 10 Ziff. II 26 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^14]: [AS 1983 829; 1996 146 Ziff. I 10; 1998 1662 Art. 28, 1840; 2004 4279 Anhang Ziff. 3, 4653; 2006 4705 Ziff. II 94]
+[^15]: [AS 1984 1224; 2004 4279 Anhang Ziff. 4, 4653]
+[^16]: SR 221.411
+[^17]: Die Änderung kann unter AS 2011 3425 konsultiert werden.
+[^18]: AS 1984 1224; 2004 4279, 4653
+[^19]: Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
