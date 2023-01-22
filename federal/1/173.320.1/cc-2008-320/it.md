@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230101-it-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230123-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>del Tribunale amministrativo federale
 
 (RTAF)
 
-del 17 aprile 2008 (Stato 1° gennaio 2023)
+del 17 aprile 2008 (Stato 23 gennaio 2023)
 
 Il Tribunale amministrativo federale,
 
@@ -622,13 +622,14 @@ La terza corte giudica le cause in materia di:
 - – collocamento in vista d’adozione;
 - – prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure;
 - – aiuto finanziario ai cittadini svizzeri che soggiornano temporaneamente all’estero;
-- – aiuto sociale giusta la legge federale del 26 settembre 2014[^33] concernente persone e istituzioni svizzere all’estero;
+- – aiuto sociale giusta la legge del 26 settembre 2014[^33] sugli Svizzeri all’estero;
 - – rifiuto provvisorio dell’entrata in Svizzera e assegnazione di un luogo di soggiorno all’aeroporto (diritto degli stranieri);
 - – divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 1997[^34] sulle misure per la salvaguardia della sicurezza interna;
 - – ripartizione dei valori patrimoniali confiscati;
 - – legislazione sulle armi;
 - – assistenza amministrativa o giudiziaria (in quanto sia di competenza della sesta corte);
-- – misure di polizia per la lotta al terrorismo.
+- – misure di polizia per la lotta al terrorismo;
+- – determinazione di una data fittizia di fine dell’esecuzione (VOSTRA).
 
 <sup>3</sup> La sesta corte può giudicare altre cause nell’ambito della legislazione in materia d’asilo.
 
