@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Bundesgesetz vom 17. Juni 2011 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG)"
 short: "SpoFöG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-460-20220101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230123-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Förderung von Sport und Bewegung
 
 (Sportförderungsgesetz, SpoFöG)
 
-vom 17. Juni 2011 (Stand am 1. Januar 2022)
+vom 17. Juni 2011 (Stand am 23. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -115,7 +115,7 @@ Der Bund erreicht diese Ziele durch:
 
 <sup>3</sup> Ist die betroffene Person wegen einer Straftat, die mit ihrer Stellung als «Jugend und Sport»-Kader unvereinbar ist, rechtskräftig verurteilt worden, so verweigert oder entzieht das BASPO die Anerkennung.
 
-<sup>4</sup> Es nimmt für die Leumundsprüfung Einsicht in Strafregisterdaten über Urteile und über hängige Strafverfahren.
+<sup>4</sup> Es nimmt für die Leumundsprüfung Einsicht in die gemäss dem Strafregistergesetz vom 17. Juni 2016[^3] zugänglichen Strafregisterdaten.[^4]
 
 <sup>5</sup>
 
@@ -181,7 +181,7 @@ Er ergreift dazu insbesondere folgende Massnahmen:
 
 - a. Er erbringt Dienstleistungen zur Unterstützung von Spitzensportlerinnen und -sportlern in der Leistungsentwicklung.
 - b. Er unterstützt die Aus- und Weiterbildung von Trainerinnen und Trainern.
-- c.[^3] Er schafft für Spitzensportlerinnen und Spitzensportler sowie für Angehörige der Armee, die als Trainerinnen und Trainer, Betreuerinnen und Betreuer oder Funktionärinnen und Funktionäre zugunsten von Spitzensportlerinnen oder Spitzensportlern eingesetzt werden, die Möglichkeit, obligatorischen und freiwilligen Militärdienst für die Leistungsentwicklung und Wettkämpfe der Spitzensportlerinnen und Spitzensportler zu nutzen.
+- c.[^5] Er schafft für Spitzensportlerinnen und Spitzensportler sowie für Angehörige der Armee, die als Trainerinnen und Trainer, Betreuerinnen und Betreuer oder Funktionärinnen und Funktionäre zugunsten von Spitzensportlerinnen oder Spitzensportlern eingesetzt werden, die Möglichkeit, obligatorischen und freiwilligen Militärdienst für die Leistungsentwicklung und Wettkämpfe der Spitzensportlerinnen und Spitzensportler zu nutzen.
 
 <sup>3</sup> Er kann Angebote fördern, die es ermöglichen, Sport und Ausbildung zu vereinbaren.
 
@@ -217,9 +217,9 @@ Er ergreift dazu insbesondere folgende Massnahmen:
 
 <sup>1</sup> Die Verwaltungseinheiten des Bundes, das Schweizerische Heilmittelinstitut, die zuständigen kantonalen Stellen sowie die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle arbeiten zusammen, um die Verfügbarkeit von Dopingmitteln und -methoden einzuschränken.
 
-<sup>2</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) meldet Feststellungen, die einen Verdacht auf Zuwiderhandlungen gegen dieses Gesetz begründen, den kantonalen Strafverfolgungsbehörden.[^4]
+<sup>2</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) meldet Feststellungen, die einen Verdacht auf Zuwiderhandlungen gegen dieses Gesetz begründen, den kantonalen Strafverfolgungsbehörden.[^6]
 
-<sup>3</sup> Das BAZG ist berechtigt, bei Verdacht einer Zuwiderhandlung gegen dieses Gesetz Dopingmittel an der Grenze oder in Zolllagern zurückzuhalten und die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle beizuziehen. Diese nimmt die weiteren Abklärungen vor und trifft die erforderlichen Massnahmen.[^5]
+<sup>3</sup> Das BAZG ist berechtigt, bei Verdacht einer Zuwiderhandlung gegen dieses Gesetz Dopingmittel an der Grenze oder in Zolllagern zurückzuhalten und die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle beizuziehen. Diese nimmt die weiteren Abklärungen vor und trifft die erforderlichen Massnahmen.[^7]
 
 <sup>4</sup> Die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle kann unabhängig von einem allfälligen Strafverfahren die Einziehung und Vernichtung von Dopingmitteln oder von Gegenständen, die der unmittelbaren Entwicklung und Anwendung von Dopingmethoden dienen, verfügen.
 
@@ -263,13 +263,13 @@ Ein schwerer Fall liegt namentlich vor, wenn die Täterin oder der Täter:
 
 ###### Art. 23 Strafverfolgung
 
-<sup>1</sup> Die Strafverfolgung ist Sache der Kantone. Die kantonalen Strafverfolgungsbehörden können die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle und das BAZG zur Untersuchung beiziehen.[^6]
+<sup>1</sup> Die Strafverfolgung ist Sache der Kantone. Die kantonalen Strafverfolgungsbehörden können die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle und das BAZG zur Untersuchung beiziehen.[^8]
 
 <sup>2</sup> Werden bei einer Dopingkontrolle Mittel oder Methoden nach Artikel 19 Absatz 3 nachgewiesen, so informiert das Organ, das die Kontrolle durchgeführt hat, die zuständigen Strafverfolgungsbehörden und leitet sämtliche Unterlagen an diese weiter.
 
 <sup>3</sup>
 
-Der nach Artikel 19 für Massnahmen gegen Doping zuständigen Stelle stehen im Sinne von Artikel 104 Absatz 2 der Strafprozessordnung[^7] die folgenden Parteirechte zu:
+Der nach Artikel 19 für Massnahmen gegen Doping zuständigen Stelle stehen im Sinne von Artikel 104 Absatz 2 der Strafprozessordnung[^9] die folgenden Parteirechte zu:
 
 - a. die Beschwerde gegen Nichtanhandnahme- und Einstellungsverfügungen;
 - b. die Einsprache gegen Strafbefehle;
@@ -300,7 +300,7 @@ In den Fällen nach Absatz 1 Buchstabe b dürfen nur die folgenden Daten weiterg
 
 <sup>4</sup> Die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle hat dafür zu sorgen, dass die von ihr übermittelten Daten nicht an unberechtigte Dritte weitergegeben werden. Sie verweigert die Datenweitergabe, wenn eine Verletzung von Persönlichkeitsrechten droht, insbesondere wenn die Stelle, die die Daten erhält, keinen angemessenen Schutz der Daten gewährleisten kann.
 
-## 3. Abschnitt:[^8] Massnahmen gegen Wettkampfmanipulation
+## 3. Abschnitt:[^10] Massnahmen gegen Wettkampfmanipulation
 
 ###### Art. 25a Strafbestimmung
 
@@ -317,7 +317,7 @@ In schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geld
 
 ###### Art. 25b Strafverfolgung
 
-<sup>1</sup> Die zuständigen Strafverfolgungsbehörden können die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 des Geldspielgesetzes vom 29. September 2017[^9] (BGS) zur Untersuchung beiziehen.
+<sup>1</sup> Die zuständigen Strafverfolgungsbehörden können die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 des Geldspielgesetzes vom 29. September 2017[^11] (BGS) zur Untersuchung beiziehen.
 
 <sup>2</sup> Bei einem Verdacht auf eine Manipulation eines Sportwettkampfs, auf den Sportwetten angeboten werden, informiert die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS die zuständigen Strafverfolgungsbehörden und leitet sämtliche Unterlagen an diese weiter.
 
@@ -331,7 +331,7 @@ Der nach Artikel 105 BGS bezeichneten interkantonalen Aufsichts- und Vollzugsbeh
 
 ###### Art. 25c Informationen
 
-<sup>1</sup> Die zuständigen Strafverfolgungs- und Gerichtsbehörden informieren die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS[^10] über Strafverfahren, die sie wegen Verstössen nach Artikel 25*a* einleitet, sowie über ihre Entscheide.
+<sup>1</sup> Die zuständigen Strafverfolgungs- und Gerichtsbehörden informieren die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS[^12] über Strafverfahren, die sie wegen Verstössen nach Artikel 25*a* einleitet, sowie über ihre Entscheide.
 
 <sup>2</sup> Der Bundesrat legt fest, welche Informationen weitergegeben werden.
 
@@ -343,7 +343,7 @@ Der nach Artikel 105 BGS bezeichneten interkantonalen Aufsichts- und Vollzugsbeh
 
 <sup>1</sup> Das BASPO erfüllt die Aufgaben, die dem Bund aus dem vorliegenden Gesetz erwachsen, soweit nicht andere Bundesstellen damit befasst sind.
 
-<sup>2</sup> Es ist verantwortlich für die Informationssysteme nach dem Bundesgesetz vom 17. Juni 2011[^11] über die Informationssysteme des Bundes im Bereich Sport.
+<sup>2</sup> Es ist verantwortlich für die Informationssysteme nach dem Bundesgesetz vom 17. Juni 2011[^13] über die Informationssysteme des Bundes im Bereich Sport.
 
 <sup>3</sup> Es führt die Eidgenössische Hochschule für Sport sowie je ein Kurs- und Ausbildungszentrum in Magglingen und in Tenero.
 
@@ -415,17 +415,17 @@ Der Bund kann Finanzhilfen verweigern oder zurückfordern, wenn:
 
 <sup>2</sup> Fehlbare Organisationen können von der weiteren Förderung ausgeschlossen werden.
 
-<sup>3</sup> Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990[^12] sind in Fällen nach Absatz 1 Buchstabe c nicht anwendbar.
+<sup>3</sup> Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990[^14] sind in Fällen nach Absatz 1 Buchstabe c nicht anwendbar.
 
 # 8. Kapitel: Schlussbestimmungen
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 17. März 1972[^13] über die Förderung von Turnen und Sport wird aufgehoben.
+Das Bundesgesetz vom 17. März 1972[^15] über die Förderung von Turnen und Sport wird aufgehoben.
 
 ###### Art. 34 Änderung bisherigen Rechts
 
-...[^14]
+…[^16]
 
 ###### Art. 35 Übergangsbestimmungen
 
@@ -436,7 +436,7 @@ Bis zum Inkrafttreten der Gesetzgebung über die Förderung der Hochschulen und 
 
 ###### Art. 36 Koordination von Artikel 367 Absatz 2<sup>quinquies</sup> StGB mit der Änderung vom 19. März 2010 des Militärgesetzes
 
-Unabhängig davon, ob die Änderung vom 19. März 2010[^15] des Militärgesetzes vom 3. Februar 1995[^16] oder die vorliegende Änderung zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 367 Absatz 2<sup>quinquies</sup> des Strafgesetzbuchs (StGB)[^17] zu Artikel 367 Absatz 2<sup>sexies</sup>StGB.
+Unabhängig davon, ob die Änderung vom 19. März 2010[^17] des Militärgesetzes vom 3. Februar 1995[^18] oder die vorliegende Änderung zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 367 Absatz 2<sup>quinquies</sup> des Strafgesetzbuchs (StGB)[^19] zu Artikel 367 Absatz 2<sup>sexies</sup>StGB.
 
 ###### Art. 37 Referendum und Inkrafttreten
 
@@ -444,23 +444,25 @@ Unabhängig davon, ob die Änderung vom 19. März 2010[^15] des Militärgesetzes
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2012[^18]
+Datum des Inkrafttretens: 1. Oktober 2012[^20]
 
 [^1]: SR 101
 [^2]: BBl 2009 8189
-[^3]: Fassung gemäss Anhang Ziff. II 1 des Bevölkerungs- und Zivilschutzgesetzes vom 20. Dez. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 4995; BBl 2019 8687).
-[^4]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^5]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^3]: SR 330
+[^4]: Fassung gemäss Anhang 1 Ziff. 9 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^5]: Fassung gemäss Anhang Ziff. II 1 des Bevölkerungs- und Zivilschutzgesetzes vom 20. Dez. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 4995; BBl 2019 8687).
 [^6]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^7]: SR 312.0
-[^8]: Eingefügt durch Anhang Ziff. II 3 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^9]: SR 935.51
-[^10]: SR 935.51
-[^11]: [AS 2012 4639. AS 2016 3541 Art. 37]. Siehe heute: das BG vom 19. Juni 2015 (SR 415.1).
-[^12]: SR 616.1
-[^13]: [AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 Ziff. V 2, 2001 2790 Anhang Ziff. 1, 2007 5779 Ziff. II 6]
-[^14]: Die Änderungen können unter AS 2012 3953 konsultiert werden.
-[^15]: AS 2010 6015 und 2011 487
-[^16]: SR 510.10
-[^17]: SR 311.0
-[^18]: BRB vom 23. Mai 2012
+[^7]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^8]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^9]: SR 312.0
+[^10]: Eingefügt durch Anhang Ziff. II 3 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^11]: SR 935.51
+[^12]: SR 935.51
+[^13]: [AS 2012 4639. AS 2016 3541 Art. 37]. Siehe heute: das BG vom 19. Juni 2015 (SR 415.1).
+[^14]: SR 616.1
+[^15]: [AS 1972 897; 1987 107; 1994 1390; 1995 1458; 2000 1891 Ziff. V 2; 2001 2790 Anhang Ziff. 1; 2007 5779 Ziff. II 6]
+[^16]: Die Änderungen können unter AS 2012 3953 konsultiert werden.
+[^17]: AS 2010 6015 und 2011 487
+[^18]: SR 510.10
+[^19]: SR 311.0
+[^20]: BRB vom 23. Mai 2012
