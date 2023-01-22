@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Bundesgesetz vom 3. Oktober 2008 über militärische und andere Informationssysteme im VBS (MIG)"
 short: "MIG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2009-823-20230101-de-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2009-823-20230123-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die militärischen Informationssysteme
 
 (MIG)
 
-vom 3. Oktober 2008 (Stand am 1. Januar 2023)
+vom 3. Oktober 2008 (Stand am 23. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -271,7 +271,7 @@ Die Gruppe Verteidigung gibt folgende Daten des PISA folgenden Stellen und Perso
 
 - a. militärischen Vereinigungen und Schiessvereinen: Adressdaten, Grad und Einteilung von Militärdienstpflichtigen zum Zweck der Mitglieder- und Abonnentenwerbung sowie für die ausserdienstlichen Tätigkeiten;
 - b. den Medien: Name, Grad und Einteilung anlässlich von Beförderungen und Ernennungen;
-- c.[^34] der für das eidgenössische Strafregister zuständigen Stelle des Bundes: die für die Erfüllung der Meldepflicht nach Artikel 367 Absatz 2<sup>quater</sup> des Strafgesetzbuches[^35] notwendigen Personalien;
+- c.[^34] der für das Strafregister-Informationssystem VOSTRA zuständigen Stelle des Bundes: die für die Erfüllung der Meldepflicht nach Artikel 59 des Strafregistergesetzes vom 17. Juni 2016[^35] notwendigen Personalien;
 - d. der für die Kennzeichnung der Uniformen und von persönlichem Material zuständigen Stelle: Name und Vorname sowie für das persönliche Material zusätzlich die AHV-Nummer;
 - e.[^36] der Zentralstelle Waffen sowie den zuständigen kantonalen Behörden: den Entscheid über Hinderungsgründe betreffend die Abgabe der persönlichen Waffe sowie den Entscheid über deren Abnahme oder deren Entzug.
 
@@ -2144,9 +2144,9 @@ Anhang
 [^30]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4307; BBl 2014 6955).
 [^31]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4307; BBl 2014 6955).
 [^32]: Fassung gemäss Ziff. I 12 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^33]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4307; BBl 2014 6955).
-[^34]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4307; BBl 2014 6955).
-[^35]: SR 311.0
+[^33]: Fassung gemäss Anhang 2 Ziff. 4 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^34]: Fassung gemäss Anhang 2 Ziff. 4 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^35]: SR 330
 [^36]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
 [^37]: SR 514.54
 [^38]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
