@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1977 sull'accoglimento di minori a scopo di affiliazione (Ordinanza sull'affiliazione, OAMin)"
 short: "OAMin"
 lang: "it"
-version: "2017-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20170620/it/xml/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20170620-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20230123/it/xml/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sull’accoglimento di minori a scopo di affiliazione
 
-(Ordinanza sull’affiliazione, OAMin)**[^1]**
+(Ordinanza sull’affiliazione, OAMin)[^1]
 
-del 19 ottobre 1977 (Stato 20 giugno 2017)
+del 19 ottobre 1977 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -133,11 +133,9 @@ Le condizioni di cui all’articolo 6 non si applicano all’accoglimento di un 
 - a. i genitori sono a beneficio di un permesso di dimora o di domicilio in Svizzera;
 - b. egli è stato collocato per ordine o intervento di un’autorità federale.
 
-###### Art. 7 Indagine
+###### Art. 7[^24] Indagine
 
-<sup>1</sup> L’autorità deve indagare sulle circostanze in maniera adeguata, soprattutto con visite in casa e, se necessario, facendo ricorso a periti.
-
-<sup>2</sup> ...[^24]
+L’autorità deve indagare sulle circostanze in maniera adeguata, soprattutto con visite in casa e, se necessario, facendo ricorso a periti. Per verificare la buona reputazione dei genitori affilianti ottiene un estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA. Può richiedere un estratto per privati da VOSTRA ad altre persone che vivono nella stessa economia domestica.
 
 ###### Art. 8 Autorizzazione
 
@@ -169,11 +167,11 @@ I genitori affilianti devono annunciare entro dieci giorni all’autorità l’a
 
 <sup>1</sup> Un esperto designato dall’autorità visita la famiglia affiliante quando necessario, ma almeno una volta all’anno; redige un verbale di queste visite.
 
-<sup>2</sup> L’esperto accerta che siano adempiute le premesse della continuazione del rapporto di affiliazione. Consiglia i genitori affilianti in caso di necessità.
+<sup>2</sup> L’esperto accerta che siano adempiute le premesse per la continuazione del rapporto di affiliazione. In particolare, per verificare la buona reputazione dei genitori affilianti ottiene un estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA. Può richiedere un estratto per privati da VOSTRA ad altre persone che vivono nella stessa economia domestica. Consiglia i genitori affilianti in caso di necessità.[^31]
 
 <sup>3</sup> L’autorità vigila affinché la rappresentanza legale del minore sia debitamente disciplinata e quest’ultimo partecipi, in modo adeguato alla sua età, alle decisioni determinanti per la sua vita.
 
-###### Art. 11[^31] Revoca dell’autorizzazione
+###### Art. 11[^32] Revoca dell’autorizzazione
 
 <sup>1</sup> Ove deficienze o difficoltà non possano essere eliminate neppure in collaborazione con il rappresentante legale o con chi ha provveduto al collocamento e appaiano inutili altri provvedimenti, l’autorità revoca l’autorizzazione e invita il rappresentante legale o chi ha provveduto al collocamento a collocare il minore altrove, entro un termine ragionevole.
 
@@ -181,7 +179,7 @@ I genitori affilianti devono annunciare entro dieci giorni all’autorità l’a
 
 <sup>3</sup> Se vi è pericolo nel ritardo, l’autorità ritira subito il minore, informandone l’autorità di protezione dei minori, e lo colloca temporaneamente altrove.
 
-###### Art. 11a a 11j[^32]
+###### Art. 11a a 11j[^33]
 
 # Sezione 3: Accoglimento a giornata
 
@@ -189,7 +187,7 @@ I genitori affilianti devono annunciare entro dieci giorni all’autorità l’a
 
 <sup>1</sup> Chi si offre genericamente di accogliere regolarmente nella propria economia domestica, durante la giornata e dietro compenso, minori di meno di dodici anni, deve informarne le autorità.
 
-<sup>2</sup> Alla vigilanza dell’autorità sono applicabili analogicamente le disposizioni sull’accoglimento in una famiglia (art. 5 e 10).
+<sup>2</sup> Alla vigilanza dell’autorità sono applicabili per analogia le disposizioni sull’accoglimento in una famiglia (art. 5, 7 e 10).[^34]
 
 <sup>3</sup> L’autorità vieta ai genitori affilianti a giornata, informandone il rappresentante legale, l’ulteriore accoglimento di minori, ove altri provvedimenti per eliminare deficienze e difficoltà siano risultati vani, oppure appaiano insufficienti sin dall’inizio.
 
@@ -209,13 +207,13 @@ I genitori affilianti devono annunciare entro dieci giorni all’autorità l’a
 Non soggiacciono ad autorizzazione:
 
 - a. le istituzioni cantonali, comunali o private d’utilità pubblica che sottostanno a vigilanza particolare in virtù della legislazione sociale, scolastica o sanitaria;
-- b.[^33] ...
+- b.[^35] ...
 - c. le colonie e i campi di vacanza, con riserva delle disposizioni cantonali divergenti;
-- d. [^34] ...
+- d. [^36] ...
 
 <sup>3</sup> I minori possono essere accolti soltanto dopo il rilascio dell’autorizzazione.
 
-<sup>4</sup> Agli istituti che offrono servizi nell’ambito dell’accoglimento in famiglia si applicano inoltre gli articoli 20*a*–20*f*.[^35]
+<sup>4</sup> Agli istituti che offrono servizi nell’ambito dell’accoglimento in famiglia si applicano inoltre gli articoli 20*a*–20*f*.[^37]
 
 ###### Art. 14 Istanza d’autorizzazione
 
@@ -225,7 +223,7 @@ L’istanza deve contenere tutte le informazioni utili, ma almeno i dati seguent
 
 - a. scopo, forma giuridica e base finanziaria dell’istituto;
 - b. numero, età e genere di minori che possono essere accolti e, se del caso, programma d’insegnamento o cure terapeutiche offerte;
-- c. generalità e formazione del direttore, numero e formazione dei collaboratori;
+- c.[^38] generalità e formazione del direttore e dei collaboratori;
 - d. disposizione e attrezzature dei locali per l’abitazione, l’insegnamento e il tempo libero.
 
 <sup>2</sup> Se l’istituto dipende da una persona giuridica, devono essere allegati gli statuti e resi noti gli organi.
@@ -245,7 +243,7 @@ L’autorizzazione può essere rilasciata unicamente se:
 - e. l’istituto ha una base economica sicura;
 - f. i minori sono convenientemente assicurati contro le malattie, gli infortuni e la responsabilità civile.
 
-<sup>2</sup> Prima di rilasciare l’autorizzazione, l’autorità esamina in modo adeguato, in particolare con sopralluoghi, colloqui, informandosi e, se necessario, facendo ricorso a periti, se siano adempiute le premesse.
+<sup>2</sup> Prima di rilasciare l’autorizzazione, l’autorità esamina in modo adeguato, in particolare con sopralluoghi, colloqui, informandosi e, se necessario, facendo ricorso a periti, se siano adempiute le premesse. Per verificare la buona reputazione del direttore e di tutti i collaboratori ottiene un estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA.[^39]
 
 ###### Art. 16 Autorizzazione
 
@@ -255,7 +253,7 @@ L’autorizzazione può essere rilasciata unicamente se:
 
 <sup>3</sup> Se cambia il direttore responsabile, dev’essere richiesta una nuova autorizzazione.
 
-###### Art. 16a[^36] Nuovo collocamento
+###### Art. 16a[^40] Nuovo collocamento
 
 <sup>1</sup>
 
@@ -269,13 +267,13 @@ Un istituto può procedere a un nuovo collocamento di minore presso una famiglia
 
 <sup>3</sup> I capoversi 1 e 2 si applicano anche ai collocamenti regolari durante i fine settimana e le vacanze.
 
-###### Art. 17 Lista dei minori
+###### Art. 17 Tenuta delle liste[^41]
 
 <sup>1</sup>
 
 Dev’essere tenuta una lista dei minori accolti nella quale figurino i dati seguenti:
 
-- a. generalità del minore[^37] e dei genitori;
+- a. generalità del minore[^42] e dei genitori;
 - b. luogo di dimora anteriore;
 - c. nome del rappresentante legale e di chi ha provveduto al collocamento;
 - d. data dell’entrata e dell’uscita;
@@ -284,13 +282,17 @@ Dev’essere tenuta una lista dei minori accolti nella quale figurino i dati seg
 
 <sup>2</sup> Per gli istituti che accolgono minori soltanto durante la giornata, devono figurare unicamente le generalità degli stessi e dei genitori o dei genitori affilianti.
 
+<sup>3</sup> La direzione o l’organismo da cui dipende l’istituto deve consegnare annualmente all’autorità di vigilanza una lista contenente le generalità del direttore e dei collaboratori.[^43]
+
 ###### Art. 18 Modificazione delle circostanze
 
-<sup>1</sup> Il direttore e, se del caso, l’organismo da cui dipende l’istituto, devono comunicare tempestivamente all’autorità previste modificazioni rilevanti dell’organizzazione, delle attrezzature o dell’attività dell’istituto, soprattutto anche l’ampliamento, il trasferimento o la chiusura dell’esercizio.
+<sup>1</sup> La direzione e, se del caso, l’organismo da cui dipende l’istituto, devono comunicare tempestivamente all’autorità previste modificazioni rilevanti dell’organizzazione, delle attrezzature o dell’attività dell’istituto, soprattutto l’assunzione di nuovi collaboratori nonché l’ampliamento, il trasferimento o la chiusura dell’esercizio.[^44]
 
 <sup>2</sup> Inoltre devono essere comunicati tutti gli avvenimenti particolari che concernono la salute o la sicurezza dei minori, soprattutto malattie gravi, infortuni o decessi.
 
 <sup>3</sup> L’autorizzazione può essere mantenuta soltanto se è assicurato il bene dei minori; essa deve essere, se del caso, modificata e gravata di nuovi oneri e condizioni.
+
+<sup>4</sup> Per verificare la buona reputazione dei nuovi dipendenti, l’autorità ottiene un estratto 2 per autorità.[^45]
 
 ###### Art. 19 Vigilanza
 
@@ -300,15 +302,17 @@ Dev’essere tenuta una lista dei minori accolti nella quale figurino i dati seg
 
 <sup>3</sup> Essi vigilano affinché siano adempiute le premesse per il rilascio dell’autorizzazione e rispettati gli oneri e le condizioni.
 
+<sup>4</sup> L’autorità verifica annualmente la buona reputazione delle persone elencate nella lista consegnata dall’istituto ai sensi dell’articolo 17 capoverso 3 e ottiene a tal fine un estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA.[^46]
+
 ###### Art. 20 Revoca dell’autorizzazione
 
 <sup>1</sup> Ove le deficienze non possano essere eliminate con la consulenza o procurando un’assistenza adeguata, l’autorità invita il direttore, informandone l’organismo da cui dipende l’istituto, a provvedere immediatamente alla rimozione delle medesime.
 
 <sup>2</sup> L’autorità può sottoporre l’istituto a vigilanza speciale ed emanare in merito prescrizioni particolari.
 
-<sup>3</sup> Ove tali provvedimenti risultino vani, oppure appaiano insufficienti sin dall’inizio, l’autorità revoca l’autorizzazione. Prende tempestivamente le disposizioni necessarie alla chiusura dell’istituto e aiuta, se necessario, a collocare altrove i minori; se vi è pericolo nel ritardo decide immediatamente le misure necessarie.[^38]
+<sup>3</sup> Ove tali provvedimenti risultino vani, oppure appaiano insufficienti sin dall’inizio, l’autorità revoca l’autorizzazione. Prende tempestivamente le disposizioni necessarie alla chiusura dell’istituto e aiuta, se necessario, a collocare altrove i minori; se vi è pericolo nel ritardo decide immediatamente le misure necessarie.[^47]
 
-# Sezione 4a:[^39] Offerta di servizi nell’ambito dell’accoglimento in famiglia
+# Sezione 4a:[^48] Offerta di servizi nell’ambito dell’accoglimento in famiglia
 
 ###### Art. 20a Obbligo di comunicazione
 
@@ -326,12 +330,14 @@ Soggiace all’obbligo di comunicazione nei confronti dell’autorità centrale 
 La comunicazione dei fornitori deve contenere almeno i seguenti dati e documenti giustificativi:
 
 - a. scopo, forma giuridica e, nel caso di persone giuridiche, statuti e organi;
-- b. generalità e qualifiche professionali delle persone incaricate di offrire servizi;
-- c. estratto del casellario giudiziale delle persone preposte alla gestione e una loro dichiarazione secondo la quale le persone incaricate di offrire servizi sono sottoposte a pertinente verifica al momento dell’entrata in servizio e una volta all’anno per tutta la durata del rapporto d’impiego;
+- b.[^49] generalità delle persone preposte alla gestione e generalità e qualifiche professionali delle persone incaricate di offrire servizi;
+- c.[^50] …
 - d. progetto relativo ai servizi offerti; nel progetto occorre illustrare in particolare se l’organico e i mezzi finanziari sono sufficienti per offrire detti servizi;
 - e. indicazioni dettagliate sulle tariffe dei servizi offerti.
 
 <sup>2</sup> La comunicazione deve avvenire entro tre mesi dall’avvio dell’attività.
+
+<sup>3</sup> Per verificare la buona reputazione delle persone preposte alla gestione e delle persone incaricate di offrire servizi, alla ricezione della comunicazione, l’autorità ottiene un estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA.[^51]
 
 ###### Art. 20c Modificazione delle circostanze
 
@@ -342,8 +348,10 @@ La comunicazione dei fornitori deve contenere almeno i seguenti dati e documenti
 Devono essere comunicati in particolare:
 
 - a. importanti cambiamenti concernenti gli statuti, l’organizzazione, l’attività e il progetto;
-- b. sostituzioni delle persone preposte alla gestione;
+- b.[^52] sostituzioni delle persone preposte alla gestione e delle persone incaricate di offrire servizi;
 - c. l’ampliamento, il trasferimento o la cessazione dell’attività.
+
+<sup>3</sup> L’autorità verifica le comunicazioni e, in caso di modifiche secondo il capoverso 2 lettera b, ottiene un estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA.[^53]
 
 ###### Art. 20d Tenuta delle liste
 
@@ -371,6 +379,8 @@ Se l’attività comprende anche i servizi di cui all’articolo 20*a* lettere b
 - b. eventi particolari;
 - c. decisioni determinanti per la vita degli affiliati e la loro opinione al riguardo.
 
+<sup>3bis</sup> I fornitori tengono inoltre una lista con le generalità delle persone preposte alla gestione e delle persone incaricate di offrire servizi.[^54]
+
 <sup>4</sup> Le liste vanno consegnate annualmente alle autorità.
 
 <sup>5</sup> L’autorità può richiedere ulteriori documenti e informazioni.
@@ -380,6 +390,8 @@ Se l’attività comprende anche i servizi di cui all’articolo 20*a* lettere b
 <sup>1</sup> L’autorità verifica annualmente le liste dei fornitori ed eventuali ulteriori documenti richiesti. Redige un verbale dell’attività di vigilanza.
 
 <sup>2</sup> L’autorità valuta in modo adeguato, in particolare con sopralluoghi, colloqui e richieste di informazioni, l’attività svolta.
+
+<sup>3</sup> L’autorità verifica annualmente la buona reputazione delle persone elencate nella lista consegnata ai sensi dell’articolo 20*d* capoverso 3<sup>bis</sup> e a tal fine ottiene un estratto 2 per autorità del casellario giudiziale informatizzato VOSTRA.[^55]
 
 ###### Art. 20f Misure di vigilanza
 
@@ -403,16 +415,16 @@ Se decide di vietare l’esercizio dell’attività, l’autorità informa:
 
 <sup>1</sup>
 
-L’autorità tiene inserti:[^40]
+L’autorità tiene inserti:[^56]
 
 - a. sui minori accolti in una famiglia, con i dati seguenti: generalità dell’affiliato e dei genitori affilianti, inizio e fine del rapporto di affiliazione, esito delle visite ed eventuali provvedimenti;
 - b. sui genitori affilianti a giornata, con i dati seguenti: generalità degli affilianti, numero dei posti disponibili, esito delle visite ed eventuali provvedimenti;
 - c. sugli istituti, con i dati seguenti: generalità del direttore e, se del caso, l’organismo da cui dipendono, numero dei minori, esito delle visite ed eventuali provvedimenti;
-- d.[^41] sui fornitori di servizi nell’ambito dell’accoglimento in famiglia, con le seguenti indicazioni: generalità delle persone preposte alla gestione; generalità dei genitori affilianti con cui sussiste una collaborazione; generalità dei minori a cui è stato procurato un posto o che sono stati collocati; risultati dell’attività di sorveglianza ed eventuali misure.
+- d.[^57] sui fornitori di servizi nell’ambito dell’accoglimento in famiglia, con le seguenti indicazioni: generalità delle persone preposte alla gestione; generalità dei genitori affilianti con cui sussiste una collaborazione; generalità dei minori a cui è stato procurato un posto o che sono stati collocati; risultati dell’attività di sorveglianza ed eventuali misure.
 
-<sup>2</sup> Il diritto cantonale può prevedere il rilevamento di altri dati.[^42]
+<sup>2</sup> Il diritto cantonale può prevedere il rilevamento di altri dati.[^58]
 
-<sup>3</sup> Il Dipartimento federale di giustizia e polizia può ordinare l’esecuzione di indagini statistiche sugli affiliati ed emanare le disposizioni necessarie; l’Ufficio federale di statistica esegue le indagini.[^43]
+<sup>3</sup> Il Dipartimento federale di giustizia e polizia può ordinare l’esecuzione di indagini statistiche sugli affiliati ed emanare le disposizioni necessarie; l’Ufficio federale di statistica esegue le indagini.[^59]
 
 ###### Art. 22 Segreto
 
@@ -420,7 +432,7 @@ Tutte le persone attive nella vigilanza sugli affiliati sono obbligate a serbare
 
 ###### Art. 23 Comunicazione
 
-<sup>1</sup> Il controllo degli abitanti del Comune comunica all’autorità l’arrivo di minori che non vivono presso i loro genitori.[^44]
+<sup>1</sup> Il controllo degli abitanti del Comune comunica all’autorità l’arrivo di minori che non vivono presso i loro genitori.[^60]
 
 <sup>2</sup> Se l’autorità viene a conoscenza del fatto che un minore è collocato presso una famiglia affiliante, ne informa l’autorità competente di tale luogo; ciò vale analogicamente se una famiglia affiliante ha trasferito il proprio domicilio.
 
@@ -432,19 +444,19 @@ Le autorità alle quali è affidata la vigilanza sugli affiliati e le altre auto
 
 <sup>1</sup> L’autorità può riscuotere tasse in merito alla vigilanza sulle condizioni di affiliazione in una famiglia o a giornata soltanto se vi sono stati ripetuti o gravi reclami.
 
-<sup>2</sup> Gli esborsi supplementari dell’autorità, quali spese per lavori affidati a terzi, possono essere messi a carico dei richiedenti.[^45]
+<sup>2</sup> Gli esborsi supplementari dell’autorità, quali spese per lavori affidati a terzi, possono essere messi a carico dei richiedenti.[^61]
 
-###### Art. 26 Sanzioni[^46]
+###### Art. 26 Sanzioni[^62]
 
-<sup>1</sup> L’autorità infligge una multa disciplinare fino a 1000 franchi a chi intenzionalmente o per negligenza viola gli obblighi risultanti dalla presente ordinanza o da una decisione presa in base alla stessa.[^47]
+<sup>1</sup> L’autorità infligge una multa disciplinare fino a 1000 franchi a chi intenzionalmente o per negligenza viola gli obblighi risultanti dalla presente ordinanza o da una decisione presa in base alla stessa.[^63]
 
-<sup>2</sup> Se è inflitta una multa disciplinare, l’autorità può, in caso di recidiva, comminare la pena della multa per disobbedienza a decisioni delle autorità, ai sensi dell’articolo 292 del Codice penale[^48].[^49]
+<sup>2</sup> Se è inflitta una multa disciplinare, l’autorità può, in caso di recidiva, comminare la pena della multa per disobbedienza a decisioni delle autorità, ai sensi dell’articolo 292 del Codice penale[^64].[^65]
 
 <sup>3</sup> Autorità o funzionari che nell’esercizio della loro attività accertano o apprendono che un’infrazione è stata commessa contro le disposizioni della presente ordinanza sono obbligati a denunziarla subito all’autorità.
 
 ###### Art. 27 Procedura di ricorso
 
-<sup>1</sup> Contro le decisioni emanate dall’autorità di protezione dei minori in applicazione della presente ordinanza è dato ricorso al giudice competente (art. 450 CC).[^50]
+<sup>1</sup> Contro le decisioni emanate dall’autorità di protezione dei minori in applicazione della presente ordinanza è dato ricorso al giudice competente (art. 450 CC).[^66]
 
 <sup>2</sup> Se le competenze dell’autorità sono state affidate ad altri uffici, il ricorso contro le decisioni è retto dal diritto cantonale.
 
@@ -464,7 +476,7 @@ Le autorità alle quali è affidata la vigilanza sugli affiliati e le altre auto
 
 <sup>2</sup> Le disposizioni cantonali sull’organizzazione della protezione dei minori che vivono fuori della casa dei genitori restano in vigore fintanto che i Cantoni non dispongono altrimenti.
 
-###### Art. 29a[^51] Disposizione transitoria della modifica del 10 ottobre 2012
+###### Art. 29a[^67] Disposizione transitoria della modifica del 10 ottobre 2012
 
 <sup>1</sup> Per i rapporti di affiliazione che secondo il diritto anteriore non soggiacciono all’obbligo d’autorizzazione e per i quali il nuovo diritto richiede invece un’autorizzazione, la domanda d’autorizzazione deve essere presentata entro il 31 marzo 2013. I rapporti di affiliazione esistenti continuano a essere ammessi fino a decisione dell’autorità in merito alla domanda.
 
@@ -499,31 +511,47 @@ La presente ordinanza entra in vigore il 1° gennaio 1978.
 [^21]: Abrogato dal n. I dell’O del 29 nov. 2002, con effetto dal 1° gen. 2003 (RU 2002 4167).
 [^22]: Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
 [^23]: Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4167).
-[^24]: Abrogato dal n. I dell’O del 29 nov. 2002, con effetto dal 1° gen. 2003 (RU 2002 4167).
+[^24]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
 [^25]: Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
 [^26]: Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54). Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4167).
 [^27]: Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54). Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
 [^28]: Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54). Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4167).
 [^29]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
 [^30]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
-[^31]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
-[^32]: Introdotta dal n. I dell’O del 29 nov. 2002 (RU 2002 4167). Abrogata dal n. II 1 dell’all. all’O del 29 giu. 2011 sull’adozione, con effetto dal 1° gen. 2012 (RU 2011 3637).
-[^33]: Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 5801).
-[^34]: Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 5801).
-[^35]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2014 (RU 2012 5801).
-[^36]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
-[^37]: Nuovo termine giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801). Di detta mod. é tenuto conto in tutto il presente testo.
-[^38]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
-[^39]: Introdotta dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2014 (RU 2012 5801).
-[^40]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
-[^41]: Introdotta dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
-[^42]: Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
-[^43]: Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
-[^44]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
-[^45]: Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
-[^46]: Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
-[^47]: Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
-[^48]: RS 311.0
-[^49]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^50]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
-[^51]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+[^31]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^32]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+[^33]: Introdotta dal n. I dell’O del 29 nov. 2002 (RU 2002 4167). Abrogata dal n. II 1 dell’all. all’O del 29 giu. 2011 sull’adozione, con effetto dal 1° gen. 2012 (RU 2011 3637).
+[^34]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^35]: Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 5801).
+[^36]: Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 5801).
+[^37]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2014 (RU 2012 5801).
+[^38]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^39]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^40]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+[^41]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^42]: Nuovo termine giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801). Di detta mod. é tenuto conto in tutto il presente testo.
+[^43]: Introdotto dall’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^44]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^45]: Introdotto dall’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^46]: Introdotto dall’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^47]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+[^48]: Introdotta dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2014 (RU 2012 5801).
+[^49]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^50]: Abrogata dall’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^51]: Introdotto dall’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^52]: Nuovo testo giusta l’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^53]: Introdotto dall’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^54]: Introdotto dall’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^55]: Introdotto dall’all. 10 n. II 9 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^56]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+[^57]: Introdotta dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+[^58]: Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
+[^59]: Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
+[^60]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+[^61]: Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
+[^62]: Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
+[^63]: Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
+[^64]: RS 311.0
+[^65]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^66]: Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+[^67]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1977 sur le placement d'enfants (OPE)"
 short: "OPE"
 lang: "fr"
-version: "2017-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20170620/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20170620-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>sur le placement d’enfants
 
-(OPE)**[^1]**
+(OPE)[^1]
 
-du 19 octobre 1977 (Etat le 20 juin 2017)
+du 19 octobre 1977 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -116,7 +116,7 @@ L’autorisation reste requise:
 
 <sup>1</sup> L’autorisation ne peut être délivrée que si les qualités personnelles, les aptitudes éducatives, l’état de santé des parents nourriciers et des autres personnes vivant dans leur ménage, et les conditions de logement offrent toute garantie que l’enfant placé bénéficiera de soins, d’une éducation et d’une formation adéquats et que le bien-être des autres enfants vivant dans la famille sera sauvegardé.
 
-<sup>2</sup> et <sup>3</sup> ...[^18]
+<sup>2</sup> et <sup>3</sup> …[^18]
 
 ###### Art. 6[^19] Placement d’enfants de nationalité étrangère
 
@@ -135,11 +135,9 @@ Les dispositions fixées à l’art. 6 ne s’appliquent pas lorsqu’il s’agi
 - a. est né de parents qui sont au bénéfice d’une autorisation de séjour ou d’établissement en Suisse;
 - b. est placé sur l’ordre ou par l’intermédiaire d’une autorité fédérale.
 
-###### Art. 7 Enquête
+###### Art. 7[^23] Enquête
 
-<sup>1</sup> L’autorité doit déterminer de manière appropriée si les conditions d’accueil sont remplies, surtout en procédant à des visites à domicile et en prenant, s’il le faut, l’avis d’experts.
-
-<sup>2</sup> ...[^23]
+L’autorité doit déterminer de manière appropriée si les conditions d’accueil sont remplies, surtout en procédant à des visites à domicile et en prenant, s’il le faut, l’avis d’experts. Elle demande un extrait 2 du casier judiciaire destiné aux autorités pour s’assurer de la réputation des parents nourriciers. Elle peut demander un extrait destiné aux particuliers du casier judiciaire des personnes vivant dans le ménage.
 
 ###### Art. 8 Autorisation
 
@@ -171,7 +169,7 @@ Les parents nourriciers sont tenus d’annoncer l’arrivée de l’enfant à l�
 
 <sup>1</sup> Un spécialiste relevant de l’autorité fait des visites aussi fréquentes qu’il le faut au domicile des parents nourriciers, mais au moins une fois par an; il en rend compte dans un procès-verbal.
 
-<sup>2</sup> Il examine si les conditions auxquelles le placement est subordonné sont remplies. Au besoin, il conseille les parents nourriciers.
+<sup>2</sup> Il examine si les conditions auxquelles le placement est subordonné sont remplies. Il demande notamment un extrait 2 du casier judiciaire destiné aux autorités pour s’assurer de la réputation des parents nourriciers. Il peut demander un extrait destiné aux particuliers du casier judiciaire des personnes vivant dans le ménage. Au besoin, il conseille les parents nourriciers.[^30]
 
 <sup>3</sup> L’autorité veille à ce que la représentation légale de l’enfant soit dûment réglée et que l’enfant soit associé à toutes les décisions déterminantes pour son existence en fonction de son âge.
 
@@ -179,11 +177,11 @@ Les parents nourriciers sont tenus d’annoncer l’arrivée de l’enfant à l�
 
 <sup>1</sup> Lorsqu’il est impossible de remédier à certains manques ou de surmonter certaines difficultés, même avec le concours du représentant légal ou de celui qui a ordonné le placement ou y a procédé, et que d’autres mesures d’aide apparaissent inutiles, l’autorité retire l’autorisation; elle invite le représentant légal ou celui qui a ordonné le placement ou y a procédé à placer l’enfant ailleurs dans un délai convenable.
 
-<sup>2</sup> Si cette démarche est vaine, l’autorité en informe l’autorité de protection de l’enfant du lieu de domicile et, le cas échéant, du lieu de séjour de l’enfant.[^30]
+<sup>2</sup> Si cette démarche est vaine, l’autorité en informe l’autorité de protection de l’enfant du lieu de domicile et, le cas échéant, du lieu de séjour de l’enfant.[^31]
 
-<sup>3</sup> Lorsqu’il y a péril en la demeure, l’autorité doit retirer immédiatement l’enfant et le placer provisoirement ailleurs; elle en informe l’autorité de protection de l’enfant.[^31]
+<sup>3</sup> Lorsqu’il y a péril en la demeure, l’autorité doit retirer immédiatement l’enfant et le placer provisoirement ailleurs; elle en informe l’autorité de protection de l’enfant.[^32]
 
-###### Art. 11aà 11j[^32]
+###### Art. 11aà 11j[^33]
 
 # Section 3 Placement à la journée
 
@@ -191,7 +189,7 @@ Les parents nourriciers sont tenus d’annoncer l’arrivée de l’enfant à l�
 
 <sup>1</sup> Les personnes qui, publiquement, s’offrent à accueillir régulièrement dans leur foyer, à la journée et contre rémunération, des enfants de moins de 12 ans doivent l’annoncer à l’autorité.
 
-<sup>2</sup> Les dispositions concernant le placement d’enfants chez des parents nourriciers s’appliquent par analogie à la surveillance qu’exerce l’autorité en cas de placement à la journée (art. 5 et 10).
+<sup>2</sup> Les dispositions concernant le placement d’enfants chez des parents nourriciers s’appliquent par analogie à la surveillance qu’exerce l’autorité en cas de placement à la journée (art. 5, 7 et 10).[^34]
 
 <sup>3</sup> Lorsqu’il est impossible de remédier à des manques ou de surmonter des difficultés en prenant d’autres mesures, ou que celles-ci apparaissent d’emblée insuffisantes, l’autorité interdit aux parents nourriciers d’accueillir d’autres enfants; elle en informe les représentants légaux des pensionnaires.
 
@@ -211,13 +209,13 @@ Sont soumises à autorisation officielle les institutions qui s’occupent d’a
 Sont dispensés de requérir l’autorisation officielle:
 
 - a. les institutions cantonales, communales ou privées d’utilité publique soumises à une surveillance spéciale par la législation scolaire, sanitaire ou sociale;
-- b.[^33] ...
+- b.[^35] …
 - c. les colonies et camps de vacances, sous réserve de dispositions cantonales contraires;
-- d.[^34] ...
+- d.[^36] …
 
 <sup>3</sup> Les mineurs ne doivent être accueillis qu’une fois l’autorisation délivrée.
 
-<sup>4</sup> Les institutions qui fournissent des prestations dans le cadre du placement chez des parents nourriciers sont soumises en sus aux art. 20*a* à 20*f*.[^35]
+<sup>4</sup> Les institutions qui fournissent des prestations dans le cadre du placement chez des parents nourriciers sont soumises en sus aux art. 20*a* à 20*f*.[^37]
 
 ###### Art. 14 Demande d’autorisation
 
@@ -227,7 +225,7 @@ La demande d’autorisation doit contenir tout élément utile à son appréciat
 
 - a. le but, le statut juridique et l’organisation financière de l’établissement;
 - b. le nombre et l’âge des mineurs qui seront accueillis dans l’établissement, la catégorie à laquelle ils appartiennent, ainsi que, le cas échéant, son programme d’enseignement ou son équipement thérapeutique;
-- c. les qualités et la formation du directeur, l’effectif et la formation du personnel;
+- c.[^38] les données d’identité et la formation du directeur et du personnel;
 - d. l’aménagement et l’équipement des locaux destinés à la vie domestique, à l’enseignement et aux loisirs.
 
 <sup>2</sup> Lorsque l’institution dépend d’une personne morale, la demande doit être accompagnée d’un exemplaire de ses statuts ainsi que de renseignements sur ses organes.
@@ -247,7 +245,7 @@ L’autorisation ne peut être délivrée que:
 - e. si l’établissement a une base économique sûre;
 - f. si les pensionnaires sont assurés convenablement contre la maladie et les accidents ainsi qu’en matière de responsabilité civile.
 
-<sup>2</sup> Avant de délivrer l’autorisation l’autorité détermine de manière appropriée si les conditions d’accueil sont remplies, notamment en procédant à des visites, en ayant des entretiens, en prenant des renseignements et, s’il le faut, en recourant à des experts.
+<sup>2</sup> Avant de délivrer l’autorisation, l’autorité détermine de manière appropriée si les conditions d’accueil sont remplies, notamment en procédant à des visites, en ayant des entretiens, en prenant des renseignements et, s’il le faut, en recourant à des experts. Elle demande un extrait 2 du casier judiciaire destiné aux autorités pour s’assurer de la réputation du directeur et du personnel.[^39]
 
 ###### Art. 16 Autorisation
 
@@ -257,7 +255,7 @@ L’autorisation ne peut être délivrée que:
 
 <sup>3</sup> Tout changement de directeur exige le renouvellement de l’autorisation.
 
-###### Art. 16a[^36] Replacement
+###### Art. 16a[^40] Replacement
 
 <sup>1</sup>
 
@@ -271,7 +269,7 @@ Une institution ne peut replacer un enfant dans une famille nourricière ou dans
 
 <sup>3</sup> Les al. 1 et 2 s’appliquent aussi aux placements réguliers en fin de semaine et pendant les vacances.
 
-###### Art. 17 Liste des mineurs
+###### Art. 17 Listes[^41]
 
 <sup>1</sup>
 
@@ -286,13 +284,17 @@ La liste des mineurs placés doit être tenue à jour et contenir les informatio
 
 <sup>2</sup> Les institutions qui n’accueillent des enfants que pour la journée se borneront à indiquer l’identité de l’enfant et de ses parents ou parents nourriciers.
 
+<sup>3</sup> La direction ou l’organisme responsable de l’institution présente chaque année à l’autorité de surveillance une liste des données d’identité du directeur et du personnel.[^42]
+
 ###### Art. 18 Modification des conditions de placement
 
-<sup>1</sup> Le directeur et, le cas échéant, l’organisme ayant la charge de l’institution communiquent en temps utile à l’autorité toute modification importante qu’ils ont l’intention d’apporter à l’organisation, à l’équipement ou à l’activité de l’établissement, notamment les décisions d’agrandir, de transférer ou de cesser l’exploitation.
+<sup>1</sup> Le directeur et, le cas échéant, l’organisme ayant la charge de l’institution communiquent en temps utile à l’autorité toute modification importante qu’ils ont l’intention d’apporter à l’organisation, à l’équipement ou à l’activité de l’établissement, notamment l’engagement de nouveaux collaborateurs ainsi que les décisions d’agrandir, de transférer ou de cesser l’exploitation.[^43]
 
 <sup>2</sup> En outre, tout événement particulier qui a trait à la santé ou à la sécurité des pensionnaires doit être annoncé, surtout les maladies graves, les accidents ou les décès.
 
 <sup>3</sup> L’autorisation délivrée ne peut être maintenue que si le bien-être des pensionnaires est assuré; au besoin, elle peut être modifiée et assortie de nouvelles charges et conditions.
+
+<sup>4</sup> L’autorité demande un extrait 2 du casier judiciaire destiné aux autorités pour s’assurer de la réputation des nouveaux collaborateurs.[^44]
 
 ###### Art. 19 Surveillance
 
@@ -302,15 +304,17 @@ La liste des mineurs placés doit être tenue à jour et contenir les informatio
 
 <sup>3</sup> Il veille à ce que les conditions dont dépend l’autorisation soient remplies et que les charges et conditions s’y rapportant soient exécutées.
 
+<sup>4</sup> Chaque année, l’autorité s’assure de la réputation des personnes mentionnées dans la liste que lui remet l’établissement en vertu de l’art. 17, al. 3, sur la base d’un extrait 2 du casier judiciaire destiné aux autorités.[^45]
+
 ###### Art. 20 Retrait de l’autorisation
 
 <sup>1</sup> Lorsqu’il est impossible de corriger certains défauts, même après avoir chargé des personnes expérimentées de donner des conseils ou d’intervenir, l’autorité met le directeur de l’établissement en demeure de prendre sans retard les mesures nécessaires pour remédier aux manques constatés; elle en informe l’organisme ayant la charge de l’institution.
 
 <sup>2</sup> L’autorité peut soumettre l’établissement à une surveillance spéciale et arrêter à cet effet des prescriptions particulières.
 
-<sup>3</sup> Si ces mesures n’ont pas d’effet ou apparaissent d’emblée insuffisantes, l’autorité retire l’autorisation. Elle prend en temps utile les dispositions nécessaires pour la fermeture de l’établissement et, s’il le faut, aide au relogement des enfants; lorsqu’il y a péril en la demeure, elle prend immédiatement les mesures nécessaires.[^37]
+<sup>3</sup> Si ces mesures n’ont pas d’effet ou apparaissent d’emblée insuffisantes, l’autorité retire l’autorisation. Elle prend en temps utile les dispositions nécessaires pour la fermeture de l’établissement et, s’il le faut, aide au relogement des enfants; lorsqu’il y a péril en la demeure, elle prend immédiatement les mesures nécessaires.[^46]
 
-# Section 4a[^38] Prestations fournies dans le cadre du placement chez des parents nourriciers
+# Section 4a[^47] Prestations fournies dans le cadre du placement chez des parents nourriciers
 
 ###### Art. 20a Obligation d’annoncer
 
@@ -328,12 +332,14 @@ Est tenue de s’annoncer auprès de l’autorité et de se soumettre à la surv
 L’annonce faite par le prestataire doit être accompagnée au minimum des indications et des justificatifs suivants:
 
 - a. objet et forme juridique et, s’il s’agit d’une personne morale, statuts et organes;
-- b. identité et qualifications professionnelles du prestataire;
-- c. extrait du casier judiciaire du gérant et sa déclaration que les personnes auxquelles les tâches sont confiées sont contrôlées lors de leur entrée en fonction et une fois par an pendant toute la durée de leur engagement;
+- b.[^48] identité du gérant, identité et qualifications professionnelles du prestataire;
+- c.[^49] …
 - d. description des prestations offertes; le document doit notamment indiquer si les ressources humaines et les moyens financiers sont suffisants pour assurer les prestations;
 - e. indications détaillées sur les tarifs des prestations offertes.
 
 <sup>2</sup> L’annonce doit être faite dans les trois mois qui suivent le début de l’activité.
+
+<sup>3</sup> À la réception de l’annonce, l’autorité demande un extrait 2 du casier judiciaire destiné aux autorités pour s’assurer de la réputation du gérant et du prestataire.[^50]
 
 ###### Art. 20c Modification des activités de placement
 
@@ -344,8 +350,10 @@ L’annonce faite par le prestataire doit être accompagnée au minimum des indi
 Il communique en particulier:
 
 - a. toute modification importante des statuts, de l’organisation, de l’activité et de la description;
-- b. tout changement de gérant;
+- b.[^51] tout changement de gérant ou de prestataire;
 - c. toute extension, tout transfert ou toute cessation de l’activité.
+
+<sup>3</sup> L’autorité contrôle les modifications qui lui sont communiquées et demande, dans le cas de l’al. 2, let. b, un extrait 2 du casier judiciaire destiné aux autorités.[^52]
 
 ###### Art. 20d Listes
 
@@ -373,6 +381,8 @@ Lorsque l’activité englobe des prestations au sens de l’art. 20*a*, let. b 
 - b. faits particuliers;
 - c. décisions déterminantes pour l’existence des enfants et opinion desdits enfants à leur sujet.
 
+<sup>3bis</sup> Le prestataire tient en outre une liste de l’identité des gérants et des personnes auxquelles les tâches sont confiées.[^53]
+
 <sup>4</sup> Les listes sont adressées chaque année à l’autorité.
 
 <sup>5</sup> L’autorité peut exiger d’autres documents et renseignements.
@@ -382,6 +392,8 @@ Lorsque l’activité englobe des prestations au sens de l’art. 20*a*, let. b 
 <sup>1</sup> L’autorité contrôle chaque année les listes du prestataire et tout autre document exigé. Elle rend compte de son activité de surveillance dans un procès-verbal.
 
 <sup>2</sup> Elle se renseigne de manière appropriée, notamment à l’occasion de visites des lieux, d’entretiens et de questions, sur l’activité exercée.
+
+<sup>3</sup> Chaque année, l’autorité vérifie la réputation des personnes mentionnées dans la liste visée à l’art. 20*d*, al. 3<sup>bis</sup>, sur la base d’un extrait 2 du casier judiciaire destiné aux autorités.[^54]
 
 ###### Art. 20f Mesures de surveillance
 
@@ -410,11 +422,11 @@ L’autorité constitue les dossiers:
 - a. des enfants placés chez des parents nourriciers, en indiquant l’identité de l’enfant et des parents nourriciers, le début et la fin du lien nourricier, les résultats des visites et, le cas échéant, les mesures prises;
 - b. des parents nourriciers qui accueillent des enfants pour la journée, en indiquant leur identité, le nombre de places, les résultats des visites et, le cas échéant, les mesures prises;
 - c. des institutions, en indiquant l’identité du directeur et, le cas échéant, l’organisme qui a la charge de l’institution, le nombre des mineurs, les résultats des visites et, le cas échéant, les mesures prises;
-- d.[^39] des prestataires, en indiquant l’identité du gérant, l’identité des parents nourriciers avec lesquels il collabore, l’identité des enfants placés ou auxquels une place a été fournie, les résultats de l’activité de surveillance et, le cas échéant, les mesures prises.
+- d.[^55] des prestataires, en indiquant l’identité du gérant, l’identité des parents nourriciers avec lesquels il collabore, l’identité des enfants placés ou auxquels une place a été fournie, les résultats de l’activité de surveillance et, le cas échéant, les mesures prises.
 
-<sup>2</sup> Le droit cantonal peut prévoir que d’autres données seront recueillies.[^40]
+<sup>2</sup> Le droit cantonal peut prévoir que d’autres données seront recueillies.[^56]
 
-<sup>3</sup> Le Département fédéral de justice et police peut ordonner l’établissement de statistiques concernant les mineurs placés et édicter les dispositions nécessaires; l’Office fédéral de la statistique se charge de recueillir les données.[^41]
+<sup>3</sup> Le Département fédéral de justice et police peut ordonner l’établissement de statistiques concernant les mineurs placés et édicter les dispositions nécessaires; l’Office fédéral de la statistique se charge de recueillir les données.[^57]
 
 ###### Art. 22 Obligation de garder le secret
 
@@ -422,7 +434,7 @@ Toutes les personnes préposées à la surveillance des enfants placés doivent 
 
 ###### Art. 23 Communications
 
-<sup>1</sup> Le contrôle des habitants de la commune annonce à l’autorité les enfants nouvellement arrivés qui n’habitent pas chez leurs parents.[^42]
+<sup>1</sup> Le contrôle des habitants de la commune annonce à l’autorité les enfants nouvellement arrivés qui n’habitent pas chez leurs parents.[^58]
 
 <sup>2</sup> Lorsque l’autorité apprend qu’un enfant sera placé chez des parents nourriciers domiciliés en dehors de son arrondissement, elle en informe l’autorité compétente; cette disposition est applicable par analogie en cas de changement de domicile des parents nourriciers.
 
@@ -434,19 +446,19 @@ Les autorités préposées à la surveillance des enfants placés et celles qui 
 
 <sup>1</sup> L’autorité ne peut percevoir des émoluments pour la surveillance du placement chez des parents nourriciers ou à la journée que si les conditions de placement font l’objet de réclamations réitérées ou graves.
 
-<sup>2</sup> Les débours, tels que les frais supplémentaires occasionnés par des travaux confiés à des tiers, peuvent être mis à la charge des requérants.[^43]
+<sup>2</sup> Les débours, tels que les frais supplémentaires occasionnés par des travaux confiés à des tiers, peuvent être mis à la charge des requérants.[^59]
 
-###### Art. 26 Sanctions[^44]
+###### Art. 26 Sanctions[^60]
 
-<sup>1</sup> L’autorité inflige une amende de 1000 francs au plus à toute personne qui, intentionnellement ou par négligence, ne remplit pas les obligations qui résultent de la présente ordonnance ou d’une décision prise en vertu de celle-ci.[^45]
+<sup>1</sup> L’autorité inflige une amende de 1000 francs au plus à toute personne qui, intentionnellement ou par négligence, ne remplit pas les obligations qui résultent de la présente ordonnance ou d’une décision prise en vertu de celle-ci.[^61]
 
-<sup>2</sup> Lorsqu’une amende d’ordre a été prononcée, l’autorité peut, en cas de récidive intentionnelle, menacer le contrevenant d’une amende pour insoumission à une décision de l’autorité, selon l’art. 292 du code pénal[^46].[^47]
+<sup>2</sup> Lorsqu’une amende d’ordre a été prononcée, l’autorité peut, en cas de récidive intentionnelle, menacer le contrevenant d’une amende pour insoumission à une décision de l’autorité, selon l’art. 292 du code pénal[^62].[^63]
 
 <sup>3</sup> Les autorités ou les fonctionnaires qui, dans l’exercice de leurs fonctions, constatent ou apprennent que les dispositions de la présente ordonnance ont été enfreintes sont tenus d’en informer immédiatement l’autorité.
 
 ###### Art. 27 Procédure de recours
 
-<sup>1</sup> Les décisions prises par l’autorité de protection de l’enfant en vertu de la présente ordonnance peuvent faire l’objet d’un recours auprès du tribunal compétent (art. 450 CC).[^48]
+<sup>1</sup> Les décisions prises par l’autorité de protection de l’enfant en vertu de la présente ordonnance peuvent faire l’objet d’un recours auprès du tribunal compétent (art. 450 CC).[^64]
 
 <sup>2</sup> Lorsque l’autorité a délégué ses attributions à d’autres offices, le recours est régi par le droit cantonal.
 
@@ -466,7 +478,7 @@ Les autorités préposées à la surveillance des enfants placés et celles qui 
 
 <sup>2</sup> Les dispositions cantonales sur l’organisation de la protection des mineurs vivant en dehors de leur foyer restent en vigueur aussi longtemps que les cantons n’en ont pas édicté d’autres.
 
-###### Art. 29a[^49] Dispositions transitoires relatives à la modification du 10 octobre 2012
+###### Art. 29a[^65] Dispositions transitoires relatives à la modification du 10 octobre 2012
 
 <sup>1</sup> Les placements qui n’étaient pas soumis à autorisation selon l’ancien droit, mais le sont selon le nouveau droit, doivent faire l’objet d’une demande d’autorisation avant le 31 mars 2013. Ils peuvent subsister jusqu’à ce que l’autorité en décide.
 
@@ -500,30 +512,46 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1978.
 [^20]: Introduit par le ch. I de l’O du 21 déc. 1988 (RO 1989 54). Abrogé par le ch. I de l’O du 29 nov. 2002, avec effet au 1er janv. 2003 (RO 2002 4167).
 [^21]: Introduit par le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4167).
-[^23]: Abrogé par le ch. I de l’O du 29 nov. 2002, avec effet au 1er janv. 2003 (RO 2002 4167).
+[^23]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
 [^24]: Introduit par le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
 [^25]: Introduit par le ch. I de l’O du 21 déc. 1988 (RO 1989 54). Nouvelle teneur selon le ch. I de l’O du 29 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4167).
 [^26]: Introduit par le ch. I de l’O du 21 déc. 1988 (RO 1989 54). Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
 [^27]: Introduit par le ch. I de l’O du 21 déc. 1988 (RO 1989 54). Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
+[^30]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
-[^32]: Introduits par le ch. I de l’O du 29 nov. 2002 (RO 2002 4167). Abrogés par le ch. II de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), avec effet au 1er janv. 2012 (RO 2011 3637).
-[^33]: Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 5801).
-[^34]: Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 5801).
-[^35]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2014 (RO 2012 5801).
-[^36]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
-[^38]: Introduite par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2014 (RO 2012 5801).
-[^39]: Introduite par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
-[^41]: Introduit par le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
-[^43]: Introduit par le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
-[^46]: RS 311.0
-[^47]: Nouvelle teneur selon l'art. 334 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
-[^49]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
+[^33]: Introduits par le ch. I de l’O du 29 nov. 2002 (RO 2002 4167). Abrogés par l’annexe ch. II de l’O du 29 juin 2011 (O sur l’adoption), avec effet au 1er janv. 2012 (RO 2011 3637).
+[^34]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^35]: Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 5801).
+[^36]: Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 5801).
+[^37]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2014 (RO 2012 5801).
+[^38]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^39]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^40]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
+[^41]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^42]: Introduit par l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^43]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^44]: Introduit par l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^45]: Introduit par l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
+[^47]: Introduite par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2014 (RO 2012 5801).
+[^48]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^49]: Abrogée par l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 698).
+[^50]: Introduit par l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^51]: Nouvelle teneur selon l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^52]: Introduit par l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^53]: Introduit par l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^54]: Introduit par l’annexe 10 ch. II 9 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^55]: Introduite par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
+[^57]: Introduit par le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
+[^59]: Introduit par le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989 (RO 1989 54).
+[^62]: RS 311.0
+[^63]: Nouvelle teneur selon l'art. 334 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
+[^65]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5801).
