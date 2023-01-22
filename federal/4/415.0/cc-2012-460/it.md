@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Legge federale del 17 giugno 2011 sulla promozione dello sport e dell'attività fisica (Legge sulla promozione dello sport, LPSpo)"
 short: "LPSpo"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-460-20220101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230123-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla promozione dello sport e dell’attività fisica
 
 (Legge sulla promozione dello sport, LPSpo)
 
-del 17 giugno 2011 (Stato 1° gennaio 2022)
+del 17 giugno 2011 (Stato 23 gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -115,7 +115,7 @@ Con il programma Gioventù e Sport, nelle discipline ammesse vengono sostenuti c
 
 <sup>3</sup> Se la persona interessata è stata condannata con sentenza passata in giudicato per un reato incompatibile con il suo statuto di quadro Gioventù e Sport, l’UFSPO nega o revoca il riconoscimento.
 
-<sup>4</sup> Per verificare la reputazione, l’UFSPO consulta i dati del casellario giudiziale riguardanti le sentenze pronunciate e i procedimenti penali pendenti.
+<sup>4</sup> Per verificare la reputazione, l’UFSPO consulta i dati del casellario giudiziale accessibili secondo la legge del 17 giugno 2016[^3] sul casellario giudiziale.[^4]
 
 <sup>5</sup>
 
@@ -181,7 +181,7 @@ A tale scopo adotta in particolare le misure seguenti:
 
 - a. offre prestazioni per sostenere gli sportivi di punta nello sviluppo del loro livello competitivo;
 - b. sostiene la formazione e il perfezionamento degli allenatori;
-- c.[^3] offre agli sportivi di punta nonché a militari impiegati come allenatori, assistenti o funzionari a favore di sportivi di punta la possibilità di mettere a profitto il servizio militare obbligatorio o volontario per lo sviluppo del livello competitivo e per le gare degli sportivi di punta.
+- c.[^5] offre agli sportivi di punta nonché a militari impiegati come allenatori, assistenti o funzionari a favore di sportivi di punta la possibilità di mettere a profitto il servizio militare obbligatorio o volontario per lo sviluppo del livello competitivo e per le gare degli sportivi di punta.
 
 <sup>3</sup> Può promuovere offerte che consentono di conciliare sport e formazione.
 
@@ -217,9 +217,9 @@ A tale scopo adotta in particolare le misure seguenti:
 
 <sup>1</sup> Le unità amministrative della Confederazione, l’Istituto svizzero per gli agenti terapeutici, i servizi cantonali competenti e l’organo competente per le misure antidoping di cui all’articolo 19 collaborano per limitare la disponibilità di prodotti e metodi dopanti.
 
-<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) comunica alle autorità cantonali di perseguimento penale gli accertamenti che lo inducono a sospettare una violazione delle disposizioni della presente legge.[^4]
+<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) comunica alle autorità cantonali di perseguimento penale gli accertamenti che lo inducono a sospettare una violazione delle disposizioni della presente legge.[^6]
 
-<sup>3</sup> Nei casi di sospetta violazione delle disposizioni della presente legge, l’UDSC è autorizzato a trattenere alla frontiera o in depositi doganali i prodotti dopanti e a far capo all’organo competente per le misure antidoping di cui all’articolo 19. Quest’ultimo procede agli accertamenti del caso e adotta le misure necessarie.[^5]
+<sup>3</sup> Nei casi di sospetta violazione delle disposizioni della presente legge, l’UDSC è autorizzato a trattenere alla frontiera o in depositi doganali i prodotti dopanti e a far capo all’organo competente per le misure antidoping di cui all’articolo 19. Quest’ultimo procede agli accertamenti del caso e adotta le misure necessarie.[^7]
 
 <sup>4</sup> Indipendentemente da un eventuale procedimento penale, l’organo competente per le misure antidoping di cui all’articolo 19 può disporre la confisca e la distruzione di prodotti dopanti o di oggetti destinati direttamente allo sviluppo e all’applicazione di metodi dopanti.
 
@@ -263,13 +263,13 @@ Il caso è considerato grave segnatamente se l’autore:
 
 ###### Art. 23 Azione penale
 
-<sup>1</sup> L’azione penale compete ai Cantoni. Nell’ambito dell’inchiesta, le autorità cantonali di perseguimento penale possono far capo all’organo competente per le misure antidoping di cui all’articolo 19 e all’UDSC.[^6]
+<sup>1</sup> L’azione penale compete ai Cantoni. Nell’ambito dell’inchiesta, le autorità cantonali di perseguimento penale possono far capo all’organo competente per le misure antidoping di cui all’articolo 19 e all’UDSC.[^8]
 
 <sup>2</sup> Se i controlli antidoping dimostrano il ricorso a prodotti o metodi di cui all’articolo 19 capoverso 3, l’organo che ha eseguito i controlli informa le competenti autorità di perseguimento penale e trasmette loro tutti gli atti.
 
 <sup>3</sup>
 
-Conformemente all’articolo 104 capoverso 2 del Codice di procedura penale[^7], l’organo competente per le misure antidoping di cui all’articolo 19 dispone dei seguenti diritti di parte:
+Conformemente all’articolo 104 capoverso 2 del Codice di procedura penale[^9], l’organo competente per le misure antidoping di cui all’articolo 19 dispone dei seguenti diritti di parte:
 
 - a. il diritto di impugnare i decreti di non luogo a procedere e di abbandono;
 - b. il diritto di fare opposizione ai decreti d’accusa;
@@ -300,7 +300,7 @@ Nei casi di cui al capoverso 1 lettera b possono essere comunicati soltanto i da
 
 <sup>4</sup> L’organo competente per le misure antidoping di cui all’articolo 19 provvede affinché i dati da esso trasmessi non vengano inoltrati a terzi non autorizzati. Rifiuta di comunicare i dati se teme una violazione dei diritti della personalità, in particolare se l’organo ricevente non può garantire una protezione adeguata di tali dati.
 
-## Sezione 3:[^8] Misure contro la manipolazione di competizioni
+## Sezione 3:[^10] Misure contro la manipolazione di competizioni
 
 ###### Art. 25a Disposizioni penali
 
@@ -317,7 +317,7 @@ In casi gravi la pena è una pena detentiva sino a cinque anni o una pena pecuni
 
 ###### Art. 25b Perseguimento penale
 
-<sup>1</sup> Le competenti autorità di perseguimento penale possono far capo all’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 della legge federale del 29 settembre 2017[^9] sui giochi in denaro (LGD).
+<sup>1</sup> Le competenti autorità di perseguimento penale possono far capo all’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 della legge federale del 29 settembre 2017[^11] sui giochi in denaro (LGD).
 
 <sup>2</sup> In caso di sospetto di manipolazione di una competizione sportiva sulla quale sono proposte scommesse, l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD informa l'autorità di perseguimento penale competente e le trasmette tutti gli atti.
 
@@ -331,7 +331,7 @@ L’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 
 
 ###### Art. 25c Informazione
 
-<sup>1</sup> Le competenti autorità di perseguimento penale e giudiziarie informano l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD[^10] in merito ai procedimenti penali avviati per violazioni dell’articolo 25*a* e alle loro decisioni.
+<sup>1</sup> Le competenti autorità di perseguimento penale e giudiziarie informano l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD[^12] in merito ai procedimenti penali avviati per violazioni dell’articolo 25*a* e alle loro decisioni.
 
 <sup>2</sup> Il Consiglio federale stabilisce quali informazioni sono comunicate.
 
@@ -343,7 +343,7 @@ L’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 
 
 <sup>1</sup> L’UFSPO adempie i compiti che spettano alla Confederazione in virtù della presente legge sempre che non se ne occupino altri servizi della Confederazione.
 
-<sup>2</sup> È responsabile dei sistemi d’informazione conformemente alla legge federale del 17 giugno 2011[^11] sui sistemi d’informazione della Confederazione nel campo dello sport.
+<sup>2</sup> È responsabile dei sistemi d’informazione conformemente alla legge federale del 17 giugno 2011[^13] sui sistemi d’informazione della Confederazione nel campo dello sport.
 
 <sup>3</sup> Gestisce la Scuola universitaria federale dello sport e due centri per i corsi e la formazione, uno a Macolin e l’altro a Tenero.
 
@@ -415,17 +415,17 @@ La Confederazione può negare aiuti finanziari oppure chiederne la restituzione,
 
 <sup>2</sup> Le organizzazioni inadempienti possono essere escluse da ogni altro sostegno.
 
-<sup>3</sup> Gli articoli 37–39 della legge del 5 ottobre 1990[^12] sui sussidi non sono applicabili nei casi di cui al capoverso 1 lettera c.
+<sup>3</sup> Gli articoli 37–39 della legge del 5 ottobre 1990[^14] sui sussidi non sono applicabili nei casi di cui al capoverso 1 lettera c.
 
 # Capitolo 8: Disposizioni finali
 
 ###### Art. 33 Diritto previgente: abrogazione
 
-La legge federale del 17 marzo 1972[^13] che promuove la ginnastica e lo sport è abrogata.
+La legge federale del 17 marzo 1972[^15] che promuove la ginnastica e lo sport è abrogata.
 
 ###### Art. 34 Modifica del diritto vigente
 
-...[^14]
+...[^16]
 
 ###### Art. 35 Disposizioni transitorie
 
@@ -436,7 +436,7 @@ Fino all’entrata in vigore della legislazione sull’aiuto alle scuole univers
 
 ###### Art. 36 Coordinamento dell’articolo 367 capoverso 2<sup>quinquies</sup> del Codice penale con la modifica del 19 marzo 2010 della legge militare
 
-Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo 2010[^15] della legge militare del 3 febbraio 1995[^16] o la presente modifica, alla seconda di queste entrate in vigore o all’entrata in vigore simultanea delle due leggi, l’articolo 367 capoverso 2<sup>quinquies</sup> del Codice penale[^17] diviene l’articolo 367 capoverso 2<sup>sexies</sup>.
+Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo 2010[^17] della legge militare del 3 febbraio 1995[^18] o la presente modifica, alla seconda di queste entrate in vigore o all’entrata in vigore simultanea delle due leggi, l’articolo 367 capoverso 2<sup>quinquies</sup> del Codice penale[^19] diviene l’articolo 367 capoverso 2<sup>sexies</sup>.
 
 ###### Art. 37 Referendum ed entrata in vigore
 
@@ -444,23 +444,25 @@ Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo 2
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 2012[^18]
+Data dell’entrata in vigore: 1° ottobre 2012[^20]
 
 [^1]: RS 101
 [^2]: FF 2009 7113
-[^3]: Nuovo testo giusta l’all. n. II 1 della LF 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 4995; FF 2019 477).
-[^4]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^5]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^3]: RS 330
+[^4]: Nuovo testo giusta l’all. 1 n. 9 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^5]: Nuovo testo giusta l’all. n. II 1 della LF 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 4995; FF 2019 477).
 [^6]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^7]: RS 312.0
-[^8]: Introdotta dall’all. n. II 3 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^9]: RS 935.51
-[^10]: RS 935.51
-[^11]: [RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora la LF del 19 giu. 2015 (RS 415.1).
-[^12]: RS 616.1
-[^13]: [RU 1972 1069,1987 107,1994 1390, 1995 1458,2000 1891 n. V 2,2001 2790 all. n. 1, 2007 5779 n. II 6]
-[^14]: Le mod. possono essere consultate alla RU 2012 3953.
-[^15]: RU 2010 6015 e 2011 487
-[^16]: RS 510.10
-[^17]: RS 311.0
-[^18]: DCF del 23 mag. 2012.
+[^7]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^8]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^9]: RS 312.0
+[^10]: Introdotta dall’all. n. II 3 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^11]: RS 935.51
+[^12]: RS 935.51
+[^13]: [RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora la LF del 19 giu. 2015 (RS 415.1).
+[^14]: RS 616.1
+[^15]: [RU 1972 1069,1987 107,1994 1390, 1995 1458,2000 1891 n. V 2,2001 2790 all. n. 1, 2007 5779 n. II 6]
+[^16]: Le mod. possono essere consultate alla RU 2012 3953.
+[^17]: RU 2010 6015 e 2011 487
+[^18]: RS 510.10
+[^19]: RS 311.0
+[^20]: DCF del 23 mag. 2012.
