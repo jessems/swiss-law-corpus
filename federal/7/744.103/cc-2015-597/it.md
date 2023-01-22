@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/597"
 title: "Ordinanza del 2 settembre 2015 concernente l'accesso alle professioni di trasportatore di viaggiatori e di merci su strada (OATVM)"
 short: "OATVM"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2015-597-20160101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2015-597-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’accesso alle professioni di trasportatore<br>di via
 
 (OATVM)
 
-del 2 settembre 2015 (Stato 1° gennaio 2016) (Stato 1° gennaio 2016)
+del 2 settembre 2015 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -42,15 +42,15 @@ L’autorizzazione di accesso di cui al capoverso 1 è rilasciata alle imprese c
 
 # Sezione 2: Autorizzazione
 
-###### Art. 2 Prova dell’affidabilità
+###### Art. 2[^3] Prova dell’affidabilità
 
-Per comprovare l’affidabilità, occorre presentare un estratto del casellario giudiziale del gestore dei trasporti. L’estratto non deve essere stato rilasciato più di tre mesi prima.
+Per comprovare l’affidabilità, occorre presentare un estratto per privati del casellario giudiziale informatizzato VOSTRA del gestore dei trasporti. L’estratto non deve essere stato rilasciato più di tre mesi prima.
 
 ###### Art. 3 Prova della capacità finanziaria
 
 <sup>1</sup> La prova della capacità finanziaria è data se il capitale proprio e le riserve dell’impresa ammontano almeno a 11 000 franchi per il primo veicolo e a 6000 franchi per ogni veicolo ulteriore. Se il capitale proprio e le riserve non raggiungono tali importi, la prova della capacità finanziaria può essere data mediante garanzia bancaria.
 
-<sup>2</sup> Per comprovare la capacità finanziaria, occorre presentare l’ultimo conto annuale comprendente il conto economico, il bilancio e le altre informazioni prescritte dal Codice delle obbligazioni[^3].
+<sup>2</sup> Per comprovare la capacità finanziaria, occorre presentare l’ultimo conto annuale comprendente il conto economico, il bilancio e le altre informazioni prescritte dal Codice delle obbligazioni[^4].
 
 <sup>3</sup>
 
@@ -99,7 +99,7 @@ Le seguenti associazioni possono organizzare congiuntamente gli esami di capacit
 - b. Unione dei trasporti pubblici;
 - c. Les Routiers Suisses.
 
-<sup>2</sup> Queste associazioni elaborano un regolamento d’esame, il cui programma corrisponde all’Allegato I del regolamento (CE) n. 1071/2009[^4].
+<sup>2</sup> Queste associazioni elaborano un regolamento d’esame, il cui programma corrisponde all’Allegato I del regolamento (CE) n. 1071/2009[^5].
 
 <sup>3</sup> Il certificato di capacità è rilasciato soltanto a chi è domiciliato o lavora in Svizzera.
 
@@ -157,7 +157,7 @@ L’UFT ritira l’attestato di conducente se l’impresa di trasporti su strada
 
 <sup>1</sup> Una copia, certificata conforme dall’UFT o dall’autorità competente, dell’autorizzazione di accesso e l’attestato di conducente devono sempre essere recati con sé. Su richiesta, tali documenti vanno esibiti agli organi di controllo.
 
-<sup>2</sup> Il capoverso 1 non si applica se il veicolo è impiegato nel servizio di linea concessionario secondo l’articolo 6 lettera a dell’ordinanza del 4 novembre 2009[^5] sul trasporto di viaggiatori.
+<sup>2</sup> Il capoverso 1 non si applica se il veicolo è impiegato nel servizio di linea concessionario secondo l’articolo 6 lettera a dell’ordinanza del 4 novembre 2009[^6] sul trasporto di viaggiatori.
 
 # Sezione 6: Registro per la valutazione dell’affidabilità dei gestori dei trasporti
 
@@ -169,7 +169,7 @@ Per identificare i gestori dei trasporti l’UFT ne riporta nome e cognome, data
 
 <sup>1</sup> L’UFT può rendere i dati accessibili alle autorità estere competenti per l’accesso alle professioni di trasportatore su strada mediante procedura di richiamo secondo l’articolo 9*a* capoverso 3 LPTS, se le autorità stesse hanno comunicato all’UFT il punto di contatto designato a questo scopo.
 
-<sup>2</sup> Hanno accesso mediante procedura di richiamo i punti di contatto designati dagli Stati membri dell’UE e dagli Stati dello SEE secondo l’articolo 18 del regolamento (CE) n. 1071/2009[^6].
+<sup>2</sup> Hanno accesso mediante procedura di richiamo i punti di contatto designati dagli Stati membri dell’UE e dagli Stati dello SEE secondo l’articolo 18 del regolamento (CE) n. 1071/2009[^7].
 
 ###### Art. 14 Diritto d’accesso e di rettifica
 
@@ -194,7 +194,7 @@ Se un’impresa estera viola le prescrizioni svizzere sul trasporto di viaggiato
 
 ###### Art. 17 Abrogazione di un altro atto normativo
 
-L’ordinanza del 1° novembre 2000[^7] concernente l’accesso alle professioni di trasportatore di viaggiatori e di merci su strada è abrogata.
+L’ordinanza del 1° novembre 2000[^8] concernente l’accesso alle professioni di trasportatore di viaggiatori e di merci su strada è abrogata.
 
 ###### Art. 18 Entrata in vigore
 
@@ -202,8 +202,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2016.
 
 [^1]: RS 744.10
 [^2]: RS 0.740.72
-[^3]: RS 220
-[^4]: Regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che stabilisce norme comuni sulle condizioni da rispettare per esercitare l’attività di trasportatore su strada e abroga la direttiva 96/26/CE del Consiglio, GU L 300 del 14.11.2009, pag. 51; modificato da ultimo dal regolamento (UE) n. 517/2013, GU L 158 del 10.6.2013, pag. 1.
-[^5]: RS 745.11
-[^6]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 2.
-[^7]: [RU 2000 2890, 2003 2484, 2009 5959 II 7, 2010 1259]
+[^3]: Nuovo testo giusta l’all. 10 n. II 21 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^4]: RS 220
+[^5]: Regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che stabilisce norme comuni sulle condizioni da rispettare per esercitare l’attività di trasportatore su strada e abroga la direttiva 96/26/CE del Consiglio, GU L 300 del 14.11.2009, pag. 51; modificato da ultimo dal regolamento (UE) n. 517/2013, GU L 158 del 10.6.2013, pag. 1.
+[^6]: RS 745.11
+[^7]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 2.
+[^8]: [RU 2000 2890, 2003 2484, 2009 5959 II 7, 2010 1259]

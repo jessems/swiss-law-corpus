@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/597"
 title: "Ordonnance du 2 septembre 2015 sur la licence d'entreprise de transport de voyageurs et de marchandises par route (OTVM)"
 short: "OTVM"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-597-20160101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/597/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2015-597-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la licence d’entreprise de transport <br>de voyageurs et de 
 
 (OTVM)
 
-du 2 septembre 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 2 septembre 2015 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -42,15 +42,15 @@ Les licences visées à l’al. 1 sont octroyées aux entreprises dont le siège
 
 # Section 2 Licence
 
-###### Art. 2 Preuve de l’honorabilité
+###### Art. 2[^3] Preuve de l’honorabilité
 
-Pour prouver l’honorabilité, il faut présenter un extrait du casier judiciaire du gestionnaire de transport. Cet extrait ne doit pas être antérieur à trois mois.
+Pour prouver son honorabilité, le gestionnaire de transport doit présenter un extrait destiné aux particuliers de son casier judiciaire. Cet extrait ne doit pas être antérieur à trois mois.
 
 ###### Art. 3 Preuve de la capacité financière
 
 <sup>1</sup> La capacité financière d’une entreprise est établie lorsque son capital propre et ses réserves s’élèvent à 11 000 francs au moins pour le premier véhicule et à 6000 francs pour chaque véhicule supplémentaire. Si le capital propre et les réserves n’atteignent pas ces montants, la capacité financière peut être assurée à l’aide d’une garantie bancaire.
 
-<sup>2</sup> La preuve de la capacité financière est établie sur la base des derniers comptes annuels, qui comprennent le compte de résultats, le bilan et les autres informations prescrites par le code des obligations[^3].
+<sup>2</sup> La preuve de la capacité financière est établie sur la base des derniers comptes annuels, qui comprennent le compte de résultats, le bilan et les autres informations prescrites par le code des obligations[^4].
 
 <sup>3</sup>
 
@@ -99,7 +99,7 @@ Les associations suivantes peuvent organiser conjointement les examens de capaci
 - b. Union des transports publics;
 - c. Les Routiers Suisses.
 
-<sup>2</sup> Ces associations établissent un règlement d’examen dont le programme correspond à l’annexe I du règlement (CE) n<sup>o</sup> 1071/2009[^4].
+<sup>2</sup> Ces associations établissent un règlement d’examen dont le programme correspond à l’annexe I du règlement (CE) n<sup>o</sup> 1071/2009[^5].
 
 <sup>3</sup> Le certificat de capacité est délivré uniquement aux personnes dont le domicile ou le lieu de travail est en Suisse.
 
@@ -127,7 +127,7 @@ Les associations suivantes peuvent organiser conjointement les examens de capaci
 
 <sup>2</sup> L’attestation de conducteur certifie que la personne effectuant un transport par route est engagée ou employée selon les prescriptions applicables, notamment en matière de police des étrangers, d’assurances sociales et de droit du travail, pour effectuer des transports par route.
 
-<sup>3</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication peut exempter les ressortissants d’Etats appliquant le principe de réciprocité de l’obligation de détenir l’attestation de conducteur.
+<sup>3</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication peut exempter les ressortissants d’États appliquant le principe de réciprocité de l’obligation de détenir l’attestation de conducteur.
 
 ###### Art. 9 Octroi et validité
 
@@ -157,7 +157,7 @@ L’OFT retire l’attestation de conducteur lorsque l’entreprise de transport
 
 <sup>1</sup> Il est obligatoire de porter sur soi une copie de la licence authentifiée par l’OFT ou par l’autorité compétente et l’attestation de conducteur. Ces documents doivent être présentés sur demande aux organes de contrôle.
 
-<sup>2</sup> L’al. 1 ne s’applique pas si le véhicule est utilisé dans le service de ligne soumis à concession au sens de l’art. 6, let. a, de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs[^5].
+<sup>2</sup> L’al. 1 ne s’applique pas si le véhicule est utilisé dans le service de ligne soumis à concession au sens de l’art. 6, let. a, de l’ordonnance du 4 novembre 2009 sur le transport de voyageurs[^6].
 
 # Section 6 Registre destiné à l’évaluation de l’honorabilité des gestionnaires de transport
 
@@ -169,7 +169,7 @@ A des fins d’identification des gestionnaires de transport, l’OFT consigne d
 
 <sup>1</sup> L’OFT peut rendre les données visées à l’art. 9*a*, al. 3, LEnTR accessibles, par procédure d'appel, aux autorités étrangères compétentes pour admettre les entreprises de transport par route, si ces autorités lui ont indiqué le point de contact qu’elles ont désigné.
 
-<sup>2</sup> Ont accès par procédure d’appel les points de contact nationaux désignés conformément à l’art. 18 du règlement (CE) n<sup>o</sup> 1071/2009[^6] par les Etats membres de l’UE et par les Etats membres de l’EEE.
+<sup>2</sup> Ont accès par procédure d’appel les points de contact nationaux désignés conformément à l’art. 18 du règlement (CE) n<sup>o</sup> 1071/2009[^7] par les États membres de l’UE et par les États membres de l’EEE.
 
 ###### Art. 14 Droit d’accès et de rectification
 
@@ -194,7 +194,7 @@ Sera puni de l’amende quiconque, intentionnellement ou par négligence, n’es
 
 ###### Art. 17 Abrogation d’un autre acte
 
-L’ordonnance du 1<sup>er</sup> novembre 2000 sur la licence d’entreprise de transport de voyageurs et de marchandises par route[^7] est abrogée.
+L’ordonnance du 1<sup>er</sup> novembre 2000 sur la licence d’entreprise de transport de voyageurs et de marchandises par route[^8] est abrogée.
 
 ###### Art. 18 Entrée en vigueur
 
@@ -202,8 +202,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 
 [^1]: RS 744.10
 [^2]: RS 0.740.72
-[^3]: RS 220
-[^4]: Règlement (CE) no 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la directive 96/26/CE du Conseil, JO L 300 du 14.11.2009, p. 51; modifié en dernier lieu par le règlement (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
-[^5]: RS 745.11
-[^6]: Cf. note de bas de page relative à l’art. 6, al. 2.
-[^7]: [RO 2000 2890, 2003 2484, 2009 5959 ch. I 7]
+[^3]: Nouvelle teneur selon l’annexe 10 ch. II 21 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^4]: RS 220
+[^5]: Règlement (CE) no 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la directive 96/26/CE du Conseil, JO L 300 du 14.11.2009, p. 51; modifié en dernier lieu par le règlement (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
+[^6]: RS 745.11
+[^7]: Cf. note de bas de page relative à l’art. 6, al. 2.
+[^8]: [RO 2000 2890; 2003 2484; 2009 5959 ch. I 7]
