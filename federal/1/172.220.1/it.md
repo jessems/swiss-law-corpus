@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Legge del 24 marzo 2000 sul personale federale (LPers)"
 short: "LPers"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2001-123-20210101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2001-123-20230123-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge sul personale federale
 
 (LPers)
 
-del 24 marzo 2000 (Stato 1° gennaio 2021)
+del 24 marzo 2000 (Stato 23 gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -298,17 +298,21 @@ Le disposizioni d’esecuzione:
 
 <sup>2</sup> Durante la durata del rapporto di lavoro l’impiegato non presta alcun lavoro a titolo oneroso a favore di terzi, sempre che in tal modo violi il suo dovere di fedeltà.
 
+###### Art. 20a[^60] Estratto del casellario giudiziale
+
+Se necessario per tutelare i suoi interessi, il datore di lavoro può esigere dai candidati a un impiego e dagli impiegati che presentino un estratto del casellario giudiziale.
+
 ###### Art. 21 Obblighi del personale
 
 <sup>1</sup>
 
 Se necessario per l’adempimento dei compiti, le disposizioni d’esecuzione possono prevedere per il personale l’obbligo di:
 
-- a.[^60] risiedere in un determinato luogo o di accettare il trasferimento in un altro luogo di lavoro;
+- a.[^61] risiedere in un determinato luogo o di accettare il trasferimento in un altro luogo di lavoro;
 - b. abitare in un alloggio di servizio; le disposizioni d’esecuzione possono disciplinare il rapporto giuridico derogando alla legislazione sul diritto di locazione;
 - c. utilizzare determinati apparecchi, indumenti da lavoro e dispositivi di sicurezza;
-- c<sup>bis</sup>.[^61] accettare l’assegnazione ad altre funzioni o a un altro settore d’attività, sempre che il personale sottostia a un obbligo di trasferimento secondo la lettera a;
-- d.[^62] partecipare a provvedimenti che mirano alla reintegrazione nel processo lavorativo dopo un’assenza dovuta a malattia o a infortunio.
+- c<sup>bis</sup>.[^62] accettare l’assegnazione ad altre funzioni o a un altro settore d’attività, sempre che il personale sottostia a un obbligo di trasferimento secondo la lettera a;
+- d.[^63] partecipare a provvedimenti che mirano alla reintegrazione nel processo lavorativo dopo un’assenza dovuta a malattia o a infortunio.
 
 <sup>2</sup> Le disposizioni d’esecuzione possono obbligare il personale a fornire al datore di lavoro tutto o parte del reddito ricavato da attività a favore di terzi, se queste ultime sono esercitate grazie al rapporto di lavoro.
 
@@ -322,13 +326,13 @@ Se necessario per l’adempimento dei compiti, le disposizioni d’esecuzione po
 
 <sup>2</sup> Le disposizioni d’esecuzione definiscono il segreto d’ufficio a complemento della legislazione speciale.
 
-###### Art. 22a[^63] Obbligo di denuncia, diritto di segnalazione e protezione
+###### Art. 22a[^64] Obbligo di denuncia, diritto di segnalazione e protezione
 
 <sup>1</sup> Gli impiegati sono tenuti a denunciare alle autorità di perseguimento penale, ai loro superiori o al Controllo federale delle finanze (CDF) i crimini e i delitti perseguibili d’ufficio che constatano o sono loro segnalati nell’esercizio della loro funzione.
 
 <sup>2</sup> Sono fatti salvi gli obblighi di denuncia previsti da altre leggi federali.
 
-<sup>3</sup> L’obbligo di denuncia non si applica agli impiegati che secondo gli articoli 113 capoverso 1, 168 e 169 del Codice di procedura penale del 5 ottobre 2007[^64] hanno la facoltà di non deporre o di non rispondere.
+<sup>3</sup> L’obbligo di denuncia non si applica agli impiegati che secondo gli articoli 113 capoverso 1, 168 e 169 del Codice di procedura penale del 5 ottobre 2007[^65] hanno la facoltà di non deporre o di non rispondere.
 
 <sup>4</sup> Gli impiegati hanno il diritto di segnalare al CDF altre irregolarità constatate o loro segnalate nell’esercizio della loro funzione. Il CDF accerta i fatti e adotta i provvedimenti necessari.
 
@@ -349,7 +353,7 @@ Per le medesime ragioni può:
 - a. limitare la libertà di domicilio e la libertà economica oltre le restrizioni previste dalla legge;
 - b. imporre al personale obblighi che esulano dal contratto di lavoro.
 
-###### Art. 25[^65] Garanzia della corretta esecuzione dei compiti
+###### Art. 25[^66] Garanzia della corretta esecuzione dei compiti
 
 <sup>1</sup> Il datore di lavoro prende le misure necessarie per garantire la corretta esecuzione dei compiti.
 
@@ -363,11 +367,11 @@ Può ricorrere in particolare alle misure seguenti:
 
 <sup>3</sup> Se le misure riguardano il contratto di lavoro, il datore di lavoro le concorda per scritto con l’impiegato. In caso di disaccordo, si applica la procedura di cui agli articoli 34 e 36.
 
-###### Art. 26[^66]
+###### Art. 26[^67]
 
-# Sezione 3a: Trattamento dei dati[^67]
+# Sezione 3a: Trattamento dei dati[^68]
 
-###### Art. 27[^68] Gestione del personale
+###### Art. 27[^69] Gestione del personale
 
 <sup>1</sup>
 
@@ -406,16 +410,16 @@ Emana disposizioni di esecuzione concernenti:
 
 <sup>6</sup> Può prevedere la comunicazione di dati non degni di particolare protezione mediante procedura di richiamo. Emana le disposizioni di esecuzione.
 
-###### Art. 27a a 27c[^69]
+###### Art. 27a a 27c[^70]
 
-###### Art. 27d[^70] Fascicoli della Consulenza sociale del personale
+###### Art. 27d[^71] Fascicoli della Consulenza sociale del personale
 
 <sup>1</sup>
 
 La Consulenza sociale del personale dell’Amministrazione federale (CSPers) tratta in forma cartacea e in un sistema d’informazione i dati delle persone che le si rivolgono (clienti) e necessari per:
 
 - a. consigliare e sostenere i clienti nell’ambito lavorativo, sociale, della salute e delle finanze;
-- b. decidere in merito alle domande di prestazioni previste dall’ordinanza del 18 dicembre 2002[^71] concernente il fondo di soccorso del personale federale;
+- b. decidere in merito alle domande di prestazioni previste dall’ordinanza del 18 dicembre 2002[^72] concernente il fondo di soccorso del personale federale;
 - c. attribuire i fondi per l’integrazione professionale dei disabili nell’Amministrazione federale;
 - d. la gestione dei casi.
 
@@ -452,7 +456,7 @@ Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 - c. le autorizzazioni per il trattamento dei dati;
 - d. i cataloghi di dati.
 
-###### Art. 27e[^72]
+###### Art. 27e[^73]
 
 ###### Art. 28 Dati relativi alla salute
 
@@ -462,11 +466,11 @@ Il servizio medico competente tratta i dati personali degni di particolare prote
 
 - a. valutare l’idoneità dei candidati al momento dell’assunzione;
 - b. valutare l’idoneità degli impiegati nel corso della durata del rapporto di lavoro;
-- c. valutare i rischi di invalidità e morbilità dei candidati al momento dell’assunzione per funzioni rilevanti per la sicurezza.[^73]
+- c. valutare i rischi di invalidità e morbilità dei candidati al momento dell’assunzione per funzioni rilevanti per la sicurezza.[^74]
 
-<sup>1bis</sup> Può trattare questi dati in un sistema d’informazione.[^74]
+<sup>1bis</sup> Può trattare questi dati in un sistema d’informazione.[^75]
 
-<sup>1ter</sup> Gli impiegati del servizio medico e i servizi responsabili del supporto tecnico hanno accesso al sistema d’informazione, per quanto sia necessario per l’adempimento dei loro compiti.[^75]
+<sup>1ter</sup> Gli impiegati del servizio medico e i servizi responsabili del supporto tecnico hanno accesso al sistema d’informazione, per quanto sia necessario per l’adempimento dei loro compiti.[^76]
 
 <sup>1quater</sup>
 
@@ -475,7 +479,7 @@ Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 - a. l’organizzazione e la gestione del sistema d’informazione;
 - b. il trattamento dei dati, in particolare la loro raccolta, conservazione, comunicazione, archiviazione e distruzione;
 - c. i cataloghi di dati;
-- d. le misure di protezione tecniche e organizzative volte a impedire il trattamento di dati personali da parte di terzi non autorizzati.[^76]
+- d. le misure di protezione tecniche e organizzative volte a impedire il trattamento di dati personali da parte di terzi non autorizzati.[^77]
 
 <sup>2</sup> Può comunicare ai servizi interessati informazioni circa le conclusioni tratte da constatazioni mediche soltanto nella misura in cui ciò sia necessario per valutare se il candidato è idoneo a essere assunto, assicurato e a svolgere il suo lavoro oppure per pronunciarsi in merito a pretese desunte dal rapporto di lavoro.
 
@@ -503,11 +507,11 @@ L’autorizzazione di cui al capoverso 3 è negata se:
 
 <sup>1</sup> Il datore di lavoro, al momento dell’accaduto e fino a concorrenza dell’ammontare delle prestazioni che versa, surroga l’impiegato e i suoi superstiti nei riguardi di terzi che sono responsabili della malattia, dell’infortunio, dell’invalidità o del decesso di tale impiegato.
 
-<sup>2</sup> Il datore di lavoro può far valere il diritto di regresso nei confronti del coniuge o del partner registrato dell’impiegato, dei suoi parenti in linea ascendente e discendente o di persone che vivono con lui nella stessa economia domestica, soltanto se hanno provocato intenzionalmente o per grave negligenza l’impedimento al lavoro.[^77]
+<sup>2</sup> Il datore di lavoro può far valere il diritto di regresso nei confronti del coniuge o del partner registrato dell’impiegato, dei suoi parenti in linea ascendente e discendente o di persone che vivono con lui nella stessa economia domestica, soltanto se hanno provocato intenzionalmente o per grave negligenza l’impedimento al lavoro.[^78]
 
 ###### Art. 31 Misure e prestazioni sociali
 
-<sup>1</sup> Il Consiglio federale disciplina le prestazioni versate agli impiegati per il mantenimento dei figli a complemento degli assegni familiari versati secondo gli ordinamenti cantonali sugli assegni familiari.[^78]
+<sup>1</sup> Il Consiglio federale disciplina le prestazioni versate agli impiegati per il mantenimento dei figli a complemento degli assegni familiari versati secondo gli ordinamenti cantonali sugli assegni familiari.[^79]
 
 <sup>2</sup> Le disposizioni d’esecuzione possono prevedere misure per agevolare la custodia dei figli. Possono prevedere il versamento di prestazioni a favore degli impiegati che assistono o provvedono al mantenimento di persone inabili all’esercizio di un’attività lucrativa, nonché misure per agevolare tale assistenza.
 
@@ -529,9 +533,9 @@ Le disposizioni d’esecuzione possono inoltre prevedere:
 - f. l’acquisto di alloggi sul luogo di lavoro qualora l’offerta locale non sia sufficiente o se la particolarità della funzione lo esige, nonché sovvenzionare l’acquisto o la locazione di alloggi;
 - g. riduzioni di prezzo su prestazioni e prodotti della Confederazione.
 
-# Sezione 4b:[^79] Previdenza professionale
+# Sezione 4b:[^80] Previdenza professionale
 
-###### Art. 32a[^80] Personale assicurato
+###### Art. 32a[^81] Personale assicurato
 
 <sup>1</sup> Gli impiegati dei datori di lavoro di cui all’articolo 2 capoverso 1 lettere a, b, e–i sono assicurati presso PUBLICA contro le conseguenze economiche di vecchiaia, invalidità e morte.
 
@@ -539,7 +543,7 @@ Le disposizioni d’esecuzione possono inoltre prevedere:
 
 ###### Art. 32b Datore di lavoro
 
-<sup>1</sup> Il Consiglio federale è considerato datore di lavoro ai sensi della legge del 20 dicembre 2006[^81] su PUBLICA per gli impiegati di cui all’articolo 32*a*; è fatto salvo il capoverso 2.
+<sup>1</sup> Il Consiglio federale è considerato datore di lavoro ai sensi della legge del 20 dicembre 2006[^82] su PUBLICA per gli impiegati di cui all’articolo 32*a*; è fatto salvo il capoverso 2.
 
 <sup>2</sup> Le unità amministrative federali decentralizzate dotate di personalità giuridica e di contabilità proprie sono considerate datori di lavoro dei loro impiegati.
 
@@ -547,21 +551,21 @@ Le disposizioni d’esecuzione possono inoltre prevedere:
 
 ###### Art. 32c Affiliazione a PUBLICA
 
-<sup>1</sup> L’affiliazione dei datori di lavoro a PUBLICA ai sensi dell’articolo 4 capoverso 1 della legge del 20 dicembre 2006[^82] su PUBLICA è conclusa con un contratto di diritto pubblico. Il DFF firma il contratto a nome del Consiglio federale.[^83]
+<sup>1</sup> L’affiliazione dei datori di lavoro a PUBLICA ai sensi dell’articolo 4 capoverso 1 della legge del 20 dicembre 2006[^83] su PUBLICA è conclusa con un contratto di diritto pubblico. Il DFF firma il contratto a nome del Consiglio federale.[^84]
 
 <sup>2</sup> I regolamenti della previdenza costituiscono parte integrante del contratto d’affiliazione.
 
 <sup>3</sup> La conclusione e la modifica del contratto di affiliazione richiedono la partecipazione e il consenso dell’organo paritetico. I contratti di affiliazione di datori di lavoro che non siano il Consiglio federale devono inoltre essere approvati dal Consiglio federale perché siano validi.
 
-<sup>4</sup> La modifica del contratto di affiliazione richiede l’approvazione del Consiglio federale se ha conseguenze finanziarie per il datore di lavoro, gli impiegati, gli aventi diritto alle rendite o la cassa di previdenza.[^84]
+<sup>4</sup> La modifica del contratto di affiliazione richiede l’approvazione del Consiglio federale se ha conseguenze finanziarie per il datore di lavoro, gli impiegati, gli aventi diritto alle rendite o la cassa di previdenza.[^85]
 
 ###### Art. 32d Casse di previdenza
 
-<sup>1</sup> I datori di lavoro con i loro impiegati e con gli aventi diritto alle rendite che da loro dipendono costituiscono ciascuno una cassa di previdenza. Più datori di lavoro possono costituire con il consenso del Consiglio federale una cassa di previdenza comune. Il Consiglio federale può prescrivere l’affiliazione di più datori di lavoro a una cassa di previdenza comune.[^85]
+<sup>1</sup> I datori di lavoro con i loro impiegati e con gli aventi diritto alle rendite che da loro dipendono costituiscono ciascuno una cassa di previdenza. Più datori di lavoro possono costituire con il consenso del Consiglio federale una cassa di previdenza comune. Il Consiglio federale può prescrivere l’affiliazione di più datori di lavoro a una cassa di previdenza comune.[^86]
 
-<sup>2</sup> Le unità amministrative federali decentralizzate dotate di personalità giuridica e di contabilità proprie, che sottostanno alla presente legge senza deroghe previste da leggi speciali e senza disporre di proprie competenze in materia di diritto del personale ai sensi dell’articolo 3 capoverso 2 e dell’articolo 37 capoverso 3, costituiscono una cassa di previdenza comune con il datore di lavoro Consiglio federale (cassa di previdenza della Confederazione), nella misura in cui le prescrizioni di leggi speciali non prevedano altrimenti. Con il consenso del Consiglio federale possono affiliarsi alla cassa di previdenza della Confederazione anche le unità amministrative federali decentralizzate di cui all’articolo 32*a* capoverso 2.[^86] Ogni datore di lavoro della cassa di previdenza della Confederazione è parte contraente nel contratto comune di affiliazione.[^87]
+<sup>2</sup> Le unità amministrative federali decentralizzate dotate di personalità giuridica e di contabilità proprie, che sottostanno alla presente legge senza deroghe previste da leggi speciali e senza disporre di proprie competenze in materia di diritto del personale ai sensi dell’articolo 3 capoverso 2 e dell’articolo 37 capoverso 3, costituiscono una cassa di previdenza comune con il datore di lavoro Consiglio federale (cassa di previdenza della Confederazione), nella misura in cui le prescrizioni di leggi speciali non prevedano altrimenti. Con il consenso del Consiglio federale possono affiliarsi alla cassa di previdenza della Confederazione anche le unità amministrative federali decentralizzate di cui all’articolo 32*a* capoverso 2.[^87] Ogni datore di lavoro della cassa di previdenza della Confederazione è parte contraente nel contratto comune di affiliazione.[^88]
 
-<sup>2bis</sup> Se risulta opportuno per motivi di natura attuariale o di tecnica previdenziale, in particolare a causa delle dimensioni, della struttura o dei compiti di un datore di lavoro, il Consiglio federale può ordinare l’affiliazione a una cassa comune secondo il capoverso 1 o accogliere una richiesta di affiliazione alla cassa di previdenza della Confederazione.[^88]
+<sup>2bis</sup> Se risulta opportuno per motivi di natura attuariale o di tecnica previdenziale, in particolare a causa delle dimensioni, della struttura o dei compiti di un datore di lavoro, il Consiglio federale può ordinare l’affiliazione a una cassa comune secondo il capoverso 1 o accogliere una richiesta di affiliazione alla cassa di previdenza della Confederazione.[^89]
 
 <sup>3</sup> Le casse di previdenza stesse assumono i propri costi. Per le casse di previdenza comuni, PUBLICA tiene una contabilità separata per datore di lavoro.
 
@@ -591,7 +595,7 @@ Le disposizioni d’esecuzione possono inoltre prevedere:
 
 <sup>3</sup> I contributi dei datori di lavoro e dei lavoratori sono graduati secondo l’età degli assicurati.
 
-<sup>4</sup> Entro i limiti dell’articolo 66 capoverso 1 della legge federale del 25 giugno 1982[^89] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e dell’articolo 331 capoverso 3 CO[^90], i regolamenti della previdenza possono prevedere deroghe al finanziamento paritetico delle prestazioni per i rischi e delle prestazioni di vecchiaia.[^91]
+<sup>4</sup> Entro i limiti dell’articolo 66 capoverso 1 della legge federale del 25 giugno 1982[^90] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) e dell’articolo 331 capoverso 3 CO[^91], i regolamenti della previdenza possono prevedere deroghe al finanziamento paritetico delle prestazioni per i rischi e delle prestazioni di vecchiaia.[^92]
 
 <sup>5</sup> È considerato salario assicurabile il salario sottoposto all’AVS inclusi i supplementi di cui all’articolo 15. Non sono considerati salario assicurabile i rimborsi di spese e le compensazioni di prestazioni come il lavoro supplementare o straordinario, i picchetti, il lavoro notturno o il lavoro a turni.
 
@@ -605,7 +609,7 @@ I datori di lavoro riscuotono i contributi dovuti a PUBLICA presso le loro unit�
 
 ###### Art. 32i Previdenza per la vecchiaia
 
-<sup>1</sup> L’obbligo contributivo per la previdenza per la vecchiaia nel sistema del primato dei contributi inizia il 1° gennaio dopo il compimento del 21° anno d’età e dura sino alla fine dell’obbligo contributivo conformemente alla LAVS[^92].
+<sup>1</sup> L’obbligo contributivo per la previdenza per la vecchiaia nel sistema del primato dei contributi inizia il 1° gennaio dopo il compimento del 21° anno d’età e dura sino alla fine dell’obbligo contributivo conformemente alla LAVS[^93].
 
 <sup>2</sup> I regolamenti della previdenza possono prevedere che dopo la fine dell’obbligo contributivo i contributi della previdenza per la vecchiaia sono costitutivi di rendita fino al compimento del 70° anno d’età.
 
@@ -617,15 +621,15 @@ I datori di lavoro riscuotono i contributi dovuti a PUBLICA presso le loro unit�
 
 <sup>1</sup> L’obbligo contributivo per i rischi di invalidità e morte inizia il 1° gennaio dopo il compimento del 17° anno di età.
 
-<sup>2</sup> Le prestazioni per l’invalidità sono versate quando l’assicurato ne acquisisce il diritto conformemente all’articolo 23 LPP[^93] e quando cessa il versamento del salario da parte del datore di lavoro per conclusione del rapporto d’impiego oppure quando cessano le prestazioni assicurative sostitutive.[^94]
+<sup>2</sup> Le prestazioni per l’invalidità sono versate quando l’assicurato ne acquisisce il diritto conformemente all’articolo 23 LPP[^94] e quando cessa il versamento del salario da parte del datore di lavoro per conclusione del rapporto d’impiego oppure quando cessano le prestazioni assicurative sostitutive.[^95]
 
-<sup>2bis</sup> Se non vi è invalidità secondo il capoverso 2 e un esame medico effettuato dal servizio medico competente attesta che vi è soltanto invalidità professionale, PUBLICA può versare prestazioni d’invalidità, su richiesta del datore di lavoro, nel caso in cui i provvedimenti d’integrazione siano stati infruttuosi. Il datore di lavoro rimborsa a PUBLICA il capitale di copertura necessario.[^95]
+<sup>2bis</sup> Se non vi è invalidità secondo il capoverso 2 e un esame medico effettuato dal servizio medico competente attesta che vi è soltanto invalidità professionale, PUBLICA può versare prestazioni d’invalidità, su richiesta del datore di lavoro, nel caso in cui i provvedimenti d’integrazione siano stati infruttuosi. Il datore di lavoro rimborsa a PUBLICA il capitale di copertura necessario.[^96]
 
-<sup>3</sup> Le prestazioni in caso d’invalidità e morte si basano sull’avere di vecchiaia che può essere acquisito fino alla fine dell’obbligo contributivo conformemente alla LAVS[^96]. Per la determinazione di tale avere i regolamenti della previdenza possono prevedere un interesse di proiezione.[^97]
+<sup>3</sup> Le prestazioni in caso d’invalidità e morte si basano sull’avere di vecchiaia che può essere acquisito fino alla fine dell’obbligo contributivo conformemente alla LAVS[^97]. Per la determinazione di tale avere i regolamenti della previdenza possono prevedere un interesse di proiezione.[^98]
 
-###### Art. 32k[^98] Rendite transitorie
+###### Art. 32k[^99] Rendite transitorie
 
-<sup>1</sup> Le disposizioni d’esecuzione possono prevedere una rendita transitoria nei casi in cui il pensionamento avvenga prima di raggiungere l’età di pensionamento di cui all’articolo 21 LAVS[^99]. La rendita transitoria è di regola finanziata dagli impiegati. In singoli casi i datori di lavoro possono partecipare al finanziamento della rendita transitoria in ragione del 50 per cento al massimo.
+<sup>1</sup> Le disposizioni d’esecuzione possono prevedere una rendita transitoria nei casi in cui il pensionamento avvenga prima di raggiungere l’età di pensionamento di cui all’articolo 21 LAVS[^100]. La rendita transitoria è di regola finanziata dagli impiegati. In singoli casi i datori di lavoro possono partecipare al finanziamento della rendita transitoria in ragione del 50 per cento al massimo.
 
 <sup>2</sup> La partecipazione del datore di lavoro al finanziamento della rendita transitoria può essere superiore al 50 per cento per determinate categorie di personale o per motivi di ordine sociale.
 
@@ -633,9 +637,9 @@ I datori di lavoro riscuotono i contributi dovuti a PUBLICA presso le loro unit�
 
 <sup>1</sup> L’organo paritetico della cassa di previdenza decide l’entità dell’adeguamento delle rendite al rincaro in funzione del reddito patrimoniale disponibile a tale scopo. L’adeguamento al rincaro può essere operato soltanto dopo che sia stata costituita una riserva di fluttuazione di almeno il 15 per cento.
 
-<sup>2</sup> Nella cassa di previdenza della Confederazione la decisione dell’organo paritetico vale per tutti i datori di lavoro. Non ha conseguenze per gli ex impiegati federali che al momento dell’adeguamento ricevono le loro rendite da un istituto di previdenza che non sia PUBLICA oppure da un’altra cassa previdenziale che fa parte di PUBLICA. La decisione non incide nemmeno sugli aventi diritto alle rendite che fanno parte di un effettivo chiuso (art. 23 cpv. 2, secondo per. della L del 20 dic. 2006[^100] su PUBLICA) fintanto ch’essi non siano trasferiti nella Cassa di previdenza della Confederazione secondo l’articolo 24 capoverso 4 della legge del 20 dicembre 2006 su PUBLICA.
+<sup>2</sup> Nella cassa di previdenza della Confederazione la decisione dell’organo paritetico vale per tutti i datori di lavoro. Non ha conseguenze per gli ex impiegati federali che al momento dell’adeguamento ricevono le loro rendite da un istituto di previdenza che non sia PUBLICA oppure da un’altra cassa previdenziale che fa parte di PUBLICA. La decisione non incide nemmeno sugli aventi diritto alle rendite che fanno parte di un effettivo chiuso (art. 23 cpv. 2, secondo per. della L del 20 dic. 2006[^101] su PUBLICA) fintanto ch’essi non siano trasferiti nella Cassa di previdenza della Confederazione secondo l’articolo 24 capoverso 4 della legge del 20 dicembre 2006 su PUBLICA.
 
-###### Art. 32m[^101] Adeguamento straordinario delle rendite al rincaro e versamento di assegni unici da parte dei datori di lavoro
+###### Art. 32m[^102] Adeguamento straordinario delle rendite al rincaro e versamento di assegni unici da parte dei datori di lavoro
 
 <sup>1</sup> Se i redditi patrimoniali della cassa di previdenza non consentono alcun adeguamento delle rendite al rincaro o soltanto un adeguamento insufficiente, i datori di lavoro possono decidere un congruo adeguamento straordinario al rincaro delle rendite dei loro ex impiegati o il versamento di un assegno unico. Per i datori di lavoro che appartengono alla cassa di previdenza della Confederazione decide il Consiglio federale.
 
@@ -644,7 +648,7 @@ I datori di lavoro riscuotono i contributi dovuti a PUBLICA presso le loro unit�
 La decisione dei datori di lavoro di cui al capoverso 1 non ha conseguenze per:
 
 - a. gli ex impiegati che al momento dell’entrata in vigore di una misura di cui al capoverso 1 ricevono la loro rendita da un istituto di previdenza che non sia PUBLICA oppure da un’altra cassa di previdenza che fa parte di PUBLICA, o dipendono da un altro datore di lavoro affiliato a PUBLICA nel quadro di una cassa di previdenza comune ai sensi dell’articolo 32*d* capoversi 1 e 2; e
-- b. gli aventi diritto alle rendite che fanno parte di un effettivo chiuso (art. 23 cpv. 2, secondo periodo della L del 20 dic. 2006[^102] su PUBLICA).
+- b. gli aventi diritto alle rendite che fanno parte di un effettivo chiuso (art. 23 cpv. 2, secondo periodo della L del 20 dic. 2006[^103] su PUBLICA).
 
 <sup>3</sup> I datori di lavoro rimborsano a PUBLICA il capitale di copertura necessario per il finanziamento delle misure di cui al capoverso 1.
 
@@ -662,7 +666,7 @@ Consultano il personale e le sue organizzazioni:
 - b. prima di emanare disposizioni d’esecuzione della presente legge;
 - c. prima di creare o modificare sistemi per il trattamento di dati che riguardano il personale;
 - d. prima del trasferimento a terzi di parti dell’amministrazione o di un’azienda o parte di un’azienda;
-- e. per questioni legate alla sicurezza sul lavoro o ai provvedimenti sull’igiene del lavoro in virtù dell’articolo 6 capoverso 3 della legge sul lavoro del 13 marzo 1964[^103].
+- e. per questioni legate alla sicurezza sul lavoro o ai provvedimenti sull’igiene del lavoro in virtù dell’articolo 6 capoverso 3 della legge sul lavoro del 13 marzo 1964[^104].
 
 <sup>3</sup> I datori di lavoro conducono trattative con le organizzazioni del personale.
 
@@ -674,17 +678,17 @@ Consultano il personale e le sue organizzazioni:
 
 <sup>1</sup> Se in una controversia concernente il rapporto di lavoro non si giunge ad un’intesa, il datore di lavoro pronuncia una decisione.
 
-<sup>1bis</sup> Contro le decisioni di trasferimento o altre istruzioni di servizio destinate al personale sottoposto a un obbligo di trasferimento secondo l’articolo 21 capoverso 1 lettere a e c<sup>bis</sup> non è ammesso il ricorso.[^104]
+<sup>1bis</sup> Contro le decisioni di trasferimento o altre istruzioni di servizio destinate al personale sottoposto a un obbligo di trasferimento secondo l’articolo 21 capoverso 1 lettere a e c<sup>bis</sup> non è ammesso il ricorso.[^105]
 
-<sup>2</sup> La procedura di prima istanza nonché la procedura di ricorso di cui all’articolo 36 sono gratuite, tranne nei casi di temerarietà.[^105]
+<sup>2</sup> La procedura di prima istanza nonché la procedura di ricorso di cui all’articolo 36 sono gratuite, tranne nei casi di temerarietà.[^106]
 
-<sup>3</sup> Le persone la cui candidatura è stata respinta non hanno il diritto di esigere l’emanazione di una decisione impugnabile.[^106]
+<sup>3</sup> Le persone la cui candidatura è stata respinta non hanno il diritto di esigere l’emanazione di una decisione impugnabile.[^107]
 
-###### Art. 34a[^107] Effetto sospensivo
+###### Art. 34a[^108] Effetto sospensivo
 
 I ricorsi hanno effetto sospensivo soltanto se l’autorità di ricorso lo ordina, d’ufficio o ad istanza di parte.
 
-###### Art. 34b[^108] Decisione su ricorso in caso di disdetta
+###### Art. 34b[^109] Decisione su ricorso in caso di disdetta
 
 <sup>1</sup>
 
@@ -696,32 +700,32 @@ Se accoglie il ricorso contro una decisione di disdetta del rapporto di lavoro d
 
 <sup>2</sup> L’autorità di ricorso stabilisce l’indennità di cui al capoverso 1 lettera a dopo aver valutato tutte le circostanze. L’indennità ammonta di regola almeno a sei stipendi mensili e al massimo a uno stipendio annuo.
 
-###### Art. 34c[^109] Reintegrazione dell’impiegato
+###### Art. 34c[^110] Reintegrazione dell’impiegato
 
 <sup>1</sup>
 
 Il datore di lavoro offre all’impiegato di riprendere il lavoro che svolgeva in precedenza oppure, se ciò non è possibile, gli propone un altro lavoro ragionevolmente esigibile, se l’autorità di ricorso ha accolto il ricorso contro una decisione concernente la disdetta del rapporto di lavoro per uno dei seguenti motivi:
 
 - a. la disdetta è stata pronunciata poiché l’impiegato, in buona fede, ha sporto denuncia ai sensi dell’articolo 22*a*capoverso 1 o ha segnalato un’irregolarità ai sensi dell’articolo 22*a* capoverso 4, oppure ha deposto come testimone;
-- b. la disdetta è abusiva ai sensi dell’articolo 336 CO[^110];
+- b. la disdetta è abusiva ai sensi dell’articolo 336 CO[^111];
 - c. la disdetta è stata pronunciata durante uno dei periodi menzionati nell’articolo 336*c* capoverso 1 CO;
-- d. la disdetta è discriminatoria ai sensi degli articoli 3 o 4 della legge del 24 marzo 1995[^111] sulla parità dei sessi.
+- d. la disdetta è discriminatoria ai sensi degli articoli 3 o 4 della legge del 24 marzo 1995[^112] sulla parità dei sessi.
 
 <sup>2</sup> Se il ricorso è accolto, l’autorità di ricorso, su domanda dell’impiegato, gli accorda un’indennità corrispondente di regola almeno a sei stipendi mensili e al massimo a uno stipendio annuo invece del mantenimento dell’impiego secondo il capoverso 1.
 
-###### Art. 35[^112]
+###### Art. 35[^113]
 
-###### Art. 36[^113] Autorità giudiziarie di ricorso
+###### Art. 36[^114] Autorità giudiziarie di ricorso
 
-<sup>1</sup> Le decisioni del datore di lavoro possono essere impugnate mediante ricorso dinanzi al Tribunale amministrativo federale.[^114]
+<sup>1</sup> Le decisioni del datore di lavoro possono essere impugnate mediante ricorso dinanzi al Tribunale amministrativo federale.[^115]
 
-<sup>2</sup> I ricorsi contro decisioni concernenti un rapporto di lavoro presso il Tribunale federale sono giudicati da una commissione di ricorso composta dei presidenti dei tribunali amministrativi dei Cantoni di Vaud, Lucerna e Ticino. In caso di impedimento di un membro, si applicano le norme applicabili al tribunale amministrativo in cui lavora il membro impedito. La procedura è retta dalla legge del 17 giugno 2005[^115] sul Tribunale amministrativo federale. La commissione è presieduta dal membro la cui lingua di lavoro è quella in cui si svolge la procedura.
+<sup>2</sup> I ricorsi contro decisioni concernenti un rapporto di lavoro presso il Tribunale federale sono giudicati da una commissione di ricorso composta dei presidenti dei tribunali amministrativi dei Cantoni di Vaud, Lucerna e Ticino. In caso di impedimento di un membro, si applicano le norme applicabili al tribunale amministrativo in cui lavora il membro impedito. La procedura è retta dalla legge del 17 giugno 2005[^116] sul Tribunale amministrativo federale. La commissione è presieduta dal membro la cui lingua di lavoro è quella in cui si svolge la procedura.
 
 <sup>3</sup> I ricorsi contro decisioni concernenti un rapporto di lavoro presso il Tribunale penale federale sono giudicati dal Tribunale amministrativo federale.
 
 <sup>4</sup> I ricorsi contro decisioni concernenti un rapporto di lavoro presso il Tribunale amministrativo federale sono giudicati dal Tribunale penale federale.
 
-###### Art. 36a[^116] Controversie su componenti salariali al merito
+###### Art. 36a[^117] Controversie su componenti salariali al merito
 
 Nelle controversie concernenti componenti salariali al merito il ricorso a un’autorità giudiziaria (art. 36) è ammissibile soltanto per violazione della parità dei sessi.
 
@@ -733,20 +737,20 @@ Nelle controversie concernenti componenti salariali al merito il ricorso a un’
 
 <sup>2</sup> Le disposizioni d’esecuzione di cui al capoverso 1 sono applicabili anche al personale dei Servizi del Parlamento e del Tribunale federale, per quanto l’Assemblea federale o il Tribunale federale non emanino per il loro personale disposizioni completive o divergenti.
 
-<sup>3</sup> Gli altri datori di lavoro emanano le disposizioni d’esecuzione, per quanto la presente legge non attribuisca tale competenza unicamente al Consiglio federale.[^117]
+<sup>3</sup> Gli altri datori di lavoro emanano le disposizioni d’esecuzione, per quanto la presente legge non attribuisca tale competenza unicamente al Consiglio federale.[^118]
 
-<sup>3bis</sup> Le unità amministrative alle quali il Consiglio federale ha delegato le competenze del datore di lavoro secondo l’articolo 3 capoverso 2 emanano disposizioni d’esecuzione, fatta salva l’approvazione del Consiglio federale.[^118]
+<sup>3bis</sup> Le unità amministrative alle quali il Consiglio federale ha delegato le competenze del datore di lavoro secondo l’articolo 3 capoverso 2 emanano disposizioni d’esecuzione, fatta salva l’approvazione del Consiglio federale.[^119]
 
 <sup>4</sup>
 
-Se il CO[^119] si applica per analogia conformemente all’articolo 6 capoverso 2, nelle loro disposizioni d’esecuzione i datori di lavoro possono derogare:
+Se il CO[^120] si applica per analogia conformemente all’articolo 6 capoverso 2, nelle loro disposizioni d’esecuzione i datori di lavoro possono derogare:
 
 - a. alle disposizioni non imperative del CO;
-- b. alle disposizioni imperative del CO, purché la deroga sia a favore del personale.[^120]
+- b. alle disposizioni imperative del CO, purché la deroga sia a favore del personale.[^121]
 
 ###### Art. 38 Contratto collettivo di lavoro
 
-<sup>1</sup> Le Ferrovie federali svizzere e gli altri datori di lavoro autorizzati dal Consiglio federale concludono contratti collettivi di lavoro (CCL) con le associazioni del personale per il loro settore specifico.[^121]
+<sup>1</sup> Le Ferrovie federali svizzere e gli altri datori di lavoro autorizzati dal Consiglio federale concludono contratti collettivi di lavoro (CCL) con le associazioni del personale per il loro settore specifico.[^122]
 
 <sup>2</sup> Il CCL si applica di regola a tutto il personale del rispettivo datore di lavoro.
 
@@ -756,7 +760,7 @@ Se il CO[^119] si applica per analogia conformemente all’articolo 6 capoverso 
 
 Le parti possono in particolare prevedere nel CCL:
 
-- a. organi che decidono, invece degli organi statali ordinari, sulle controversie tra le parti del CCL; per quanto il CCL non preveda nessun organo contrattuale per la composizione di controversie, il Tribunale amministrativo federale decide in ultima istanza sulle controversie tra le parti del CCL;[^122]
+- a. organi che decidono, invece degli organi statali ordinari, sulle controversie tra le parti del CCL; per quanto il CCL non preveda nessun organo contrattuale per la composizione di controversie, il Tribunale amministrativo federale decide in ultima istanza sulle controversie tra le parti del CCL;[^123]
 - b. la riscossione di contributi per l’esecuzione del CCL.
 
 <sup>5</sup> Se gli interlocutori sociali non giungono ad un’intesa sul CCL, per le questioni controverse adiscono una commissione di conciliazione. Quest’ultima sottopone loro proposte di soluzione.
@@ -765,7 +769,7 @@ Le parti possono in particolare prevedere nel CCL:
 
 ###### Art. 39 Diritto previgente: abrogazione
 
-<sup>1</sup> L’ordinamento dei funzionari del 30 giugno 1927[^123] è abrogato.
+<sup>1</sup> L’ordinamento dei funzionari del 30 giugno 1927[^124] è abrogato.
 
 <sup>2</sup> L’articolo 48 capoversi 1–5<sup>ter</sup> dell’ordinamento dei funzionari del 30 giugno 1927 resta in vigore.
 
@@ -773,7 +777,7 @@ Le parti possono in particolare prevedere nel CCL:
 
 ###### Art. 40 Modifica del diritto vigente
 
-...[^124]
+...[^125]
 
 ###### Art. 41 Disposizioni transitorie
 
@@ -781,19 +785,19 @@ Le parti possono in particolare prevedere nel CCL:
 
 Finché le disposizioni d’esecuzione in virtù dell’articolo 37 o il CCL in virtù dell’articolo 38 necessari all’applicazione della presente legge non sono in vigore, i rapporti di lavoro sono retti:
 
-- a. nei dipartimenti, nella Cancelleria federale, nelle Commissioni federali di ricorso e arbitrali, nel Tribunale federale nonché nei Servizi del Parlamento, dal regolamento degli impiegati del 10 novembre 1959[^125];
-- b. presso le FFS, dal regolamento degli impiegati delle FFS del 2 luglio 1993[^126];
-- c. presso la Posta svizzera, dal regolamento degli impiegati PTT[^127];
+- a. nei dipartimenti, nella Cancelleria federale, nelle Commissioni federali di ricorso e arbitrali, nel Tribunale federale nonché nei Servizi del Parlamento, dal regolamento degli impiegati del 10 novembre 1959[^126];
+- b. presso le FFS, dal regolamento degli impiegati delle FFS del 2 luglio 1993[^127];
+- c. presso la Posta svizzera, dal regolamento degli impiegati PTT[^128];
 
-<sup>2</sup> Il Consiglio federale può dichiarare applicabili, per una durata limitata, altri atti legislativi basati sull’ordinamento dei funzionari del 30 giugno 1927[^128].
+<sup>2</sup> Il Consiglio federale può dichiarare applicabili, per una durata limitata, altri atti legislativi basati sull’ordinamento dei funzionari del 30 giugno 1927[^129].
 
 <sup>3</sup> Se una controversia su pretese inerenti al rapporto di lavoro è stata oggetto di una decisione prima dell’entrata in vigore della presente legge, la procedura di ricorso è retta dalla precedente legislazione.
 
 <sup>4</sup> I rapporti di lavoro esistenti prima dell’entrata in vigore della presente legge e retti dall’ordinamento dei funzionari del 30 giugno 1927, sono automaticamente valevoli secondo il nuovo diritto, a meno che siano stati sciolti mediante disdetta ordinaria o non rielezione secondo il diritto previgente.
 
-###### Art. 41a[^129] Disposizioni transitorie concernenti la modifica del 20 dicembre 2006
+###### Art. 41a[^130] Disposizioni transitorie concernenti la modifica del 20 dicembre 2006
 
-<sup>1</sup> La preparazione del passaggio al primato dei contributi è retta dall’articolo 26 della legge del 20 dicembre 2006[^130] su PUBLICA. L’organo paritetico propone tempestivamente al Consiglio federale, per il tramite del Dipartimento federale delle finanze, le misure necessarie affinché il contratto di affiliazione, ivi compresi i regolamenti previdenziali, possa avere efficacia al momento dell’entrata in vigore della presente legge.
+<sup>1</sup> La preparazione del passaggio al primato dei contributi è retta dall’articolo 26 della legge del 20 dicembre 2006[^131] su PUBLICA. L’organo paritetico propone tempestivamente al Consiglio federale, per il tramite del Dipartimento federale delle finanze, le misure necessarie affinché il contratto di affiliazione, ivi compresi i regolamenti previdenziali, possa avere efficacia al momento dell’entrata in vigore della presente legge.
 
 <sup>2</sup>
 
@@ -802,7 +806,7 @@ Finché per le donne vale un’età AVS meno elevata di quella degli uomini, i r
 - a. utilizzare la stessa aliquota di conversione applicata al 65° anno di età alle donne che vanno in pensione tra 64° e il 65° anno compiuto di età;
 - b. basare le prestazioni versate in caso di invalidità o di morte per gli uomini e le donne sulla proiezione dell’avere di vecchiaia accumulabile sino al compimento del 65° anno di età.
 
-<sup>3</sup> ...[^131]
+<sup>3</sup> ...[^132]
 
 ###### Art. 42 Entrata in vigore
 
@@ -810,7 +814,7 @@ Finché per le donne vale un’età AVS meno elevata di quella degli uomini, i r
 
 <sup>2</sup> Il Consiglio federale ne stabilisce l’entrata in vigore; può mettere in vigore la legge in diverse fasi temporali e gradualmente in funzione delle categorie di personale.
 
-Data dell’entrata in vigore per le FFS: 1° gennaio 2001[^132]<br>per l’Amministrazione federale, le unità amministrative decentralizzate, le commissioni<br>federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento[^133] <br>e la Posta[^134]: 1° gennaio 2002
+Data dell’entrata in vigore per le FFS: 1° gennaio 2001[^133]<br>per l’Amministrazione federale, le unità amministrative decentralizzate, le commissioni<br>federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parlamento[^134] <br>e la Posta[^135]: 1° gennaio 2002
 
 [^1]: RS 101
 [^2]: FF 1999 1343
@@ -871,78 +875,79 @@ Data dell’entrata in vigore per le FFS: 1° gennaio 2001[^132]<br>per l’Ammi
 [^57]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^58]: RS 220
 [^59]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^60]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^61]: Introdotta dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^60]: Introdotto dall’all. 1 n. 1 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^61]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^62]: Introdotta dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^63]: Introdotto dall’all. n. II 4 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-[^64]: RS 312.0
-[^65]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^66]: Abrogato dal n. I della L del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^67]: Introdotto dal n. I 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5583; FF 2010 6213).
-[^68]: Nuovo testo giusta l’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
-[^69]: Introdotti dal n. I 1 della LF del 17 giu. 2011 (RU 2011 5583; FF 2010 6213). Abrogati dall’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, con effetto dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
-[^70]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^71]: RS 172.222.023
-[^72]: Introdotto dal n. I della L del 14 dic. 2012 (RU 2013 1493; FF 2011 5959). Abrogato dall’all. n. 1 della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), con effetto dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^73]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^74]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^63]: Introdotta dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^64]: Introdotto dall’all. n. II 4 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+[^65]: RS 312.0
+[^66]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^67]: Abrogato dal n. I della L del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^68]: Introdotto dal n. I 1 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5583; FF 2010 6213).
+[^69]: Nuovo testo giusta l’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
+[^70]: Introdotti dal n. I 1 della LF del 17 giu. 2011 (RU 2011 5583; FF 2010 6213). Abrogati dall’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, con effetto dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
+[^71]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^72]: RS 172.222.023
+[^73]: Introdotto dal n. I della L del 14 dic. 2012 (RU 2013 1493; FF 2011 5959). Abrogato dall’all. n. 1 della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), con effetto dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^74]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^75]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^76]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^77]: Nuovo testo giusta l’all. n. 6 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^78]: Nuovo testo giusta l’all. n. 1 della L del 21 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
-[^79]: Introdotta dall’all. della L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per l’art. 32e cpv. 3 (RU 2007 2239; FF 2005 5171) e dal 1° lug. 2008 per le altre disposizioni (RU 2008 577).
-[^80]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^81]: RS 172.222.1
+[^77]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^78]: Nuovo testo giusta l’all. n. 6 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^79]: Nuovo testo giusta l’all. n. 1 della L del 21 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
+[^80]: Introdotta dall’all. della L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per l’art. 32e cpv. 3 (RU 2007 2239; FF 2005 5171) e dal 1° lug. 2008 per le altre disposizioni (RU 2008 577).
+[^81]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^82]: RS 172.222.1
-[^83]: Nuovo testo del per. giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^84]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^85]: Per. introdotto dall’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
-[^86]: Frase introdotta all’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
-[^87]: Originario: secondo per.
-[^88]: Introdotto dall’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
-[^89]: RS 831.40
-[^90]: RS 220
-[^91]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^92]: RS 831.10
-[^93]: RS 831.40
-[^94]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^95]: Introdotta dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^96]: RS 831.10
-[^97]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^98]: Nuovo testo giusta il n. I 2 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^99]: RS 831.10
-[^100]: RS 172.222.1
-[^101]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^102]: RS 172.222.1
-[^103]: RS 822.11
-[^104]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^105]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^106]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^83]: RS 172.222.1
+[^84]: Nuovo testo del per. giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^85]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^86]: Per. introdotto dall’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
+[^87]: Frase introdotta all’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
+[^88]: Originario: secondo per.
+[^89]: Introdotto dall’all. n. II 2 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2018 (RU 2017 7563; FF 2016 255).
+[^90]: RS 831.40
+[^91]: RS 220
+[^92]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^93]: RS 831.10
+[^94]: RS 831.40
+[^95]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^96]: Introdotta dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^97]: RS 831.10
+[^98]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^99]: Nuovo testo giusta il n. I 2 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^100]: RS 831.10
+[^101]: RS 172.222.1
+[^102]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^103]: RS 172.222.1
+[^104]: RS 822.11
+[^105]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^106]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^107]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^108]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^109]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^110]: RS 220
-[^111]: RS 151.1
-[^112]: Abrogato dal n. I della L del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^113]: Nuovo testo giusta l’all. n. 12 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^114]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^115]: RS 173.32
-[^116]: Introdotto dall’all. n. 12 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^117]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^118]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^119]: RS 220
-[^120]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^121]: Nuovo testo giusta l’all. n. II 1 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-[^122]: Nuovo testo del secondo membro del per. giusta l’all. n. 12 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^123]: [CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853, 2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]
-[^124]: Le mod. possono essere consultate alla RU 2001 894.
-[^125]: [RU 1959 1217, 1962 300 1288, 1968 136 1639, 1971 105, 1972 196, 1973 157, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097, 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1148 1397 1642, 1992 6, 1993 820 all. n. 2 1565 art. 13 cpv. 3 2819 2936, 1994 6 279 366, 1995 9 3867 all. n. 10 5099, 1997 237 305 804, 1998 732, 1999 584, 2000 457 all. 2958. RU 2001 2197 all. n. I 4]
-[^126]: [RU 1993 2915. RU 2003 4209]
-[^127]: [RU 1996 2127. RU 2007 4477 n. III 6-22]
-[^128]: [CS 1 453; RU 1958 1489 art. 27 lett. c, 1997 2465 all. n. 4, 2000 411 n. II 1853, 2001 2197 art. 2 3292 art. 2. RU 2008 3437 n. I 1]
-[^129]: Introdotto dall’all. della L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per il cpv. 1 (RU 2007 2239; FF 2005 5171) e dal 1° lug. 2008 per i rimanenti cpv. (RU 2008 577).
-[^130]: RS 172.222.1
-[^131]: Abrogato dal n. I 2 della LF del 17 mar. 2017 sul sul programma di stabilizzazione 2017–2019, con effetto dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^132]: Art. 1 cpv. 1 dell’O del 20 dic. 2000 (RU 2001 917).
-[^133]: Art. 1 cpv. 1 dell’O del 3 lug. 2001 (RU 2001 2197).
-[^134]: Art. 1 cpv. 1 dell’O del 21 nov. 2001 (RU 2001 3292).
+[^110]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^111]: RS 220
+[^112]: RS 151.1
+[^113]: Abrogato dal n. I della L del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^114]: Nuovo testo giusta l’all. n. 12 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^115]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^116]: RS 173.32
+[^117]: Introdotto dall’all. n. 12 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^118]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^119]: Introdotto dal n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^120]: RS 220
+[^121]: Nuovo testo giusta il n. I della L del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^122]: Nuovo testo giusta l’all. n. II 1 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+[^123]: Nuovo testo del secondo membro del per. giusta l’all. n. 12 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^124]: [CS 1 453; RU 1958 1489 art. 27 lett. c; 1997 2465 all. n. 4; 2000 411 n. II 1853; 2001 2197 art. 2, 3292 art. 2. RU 2008 3437 n. I 1]
+[^125]: Le mod. possono essere consultate alla RU 2001 894.
+[^126]: [RU 1959 1217; 1962 300, 1288; 1968 136, 1639; 1971 105; 1972 196; 1973 157; 1976 2713; 1977 1421; 1979 1290; 1982 49, 945, 1111; 1984 406, 743; 1986 197, 2097; 1987 974; 1988 31; 1989 30, 1223, 1498; 1990 105; 1991 1087, 1148, 1397, 1642; 1992 6; 1993 820 all. n. 2, 1565 art. 13 cpv. 3, 2819, 2936; 1994 6, 279, 366; 1995 9, 3867 all. n. 10, 5099; 1997 237, 305, 804; 1998 732; 1999 584; 2000 457 all. 2958. RU 2001 2197 all. n. I 4]
+[^127]: [RU 1993 2915. RU 2003 4209]
+[^128]: [RU 1996 2127. RU 2007 4477 n. III 6-22]
+[^129]: [CS 1 453; RU 1958 1489 art. 27 lett. c; 1997 2465 all. n. 4; 2000 411 n. II, 1853; 2001 2197 art. 2, 3292 art. 2. RU 2008 3437 n. I 1]
+[^130]: Introdotto dall’all. della L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per il cpv. 1 (RU 2007 2239; FF 2005 5171) e dal 1° lug. 2008 per i rimanenti cpv. (RU 2008 577).
+[^131]: RS 172.222.1
+[^132]: Abrogato dal n. I 2 della LF del 17 mar. 2017 sul sul programma di stabilizzazione 2017–2019, con effetto dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^133]: Art. 1 cpv. 1 dell’O del 20 dic. 2000 (RU 2001 917).
+[^134]: Art. 1 cpv. 1 dell’O del 3 lug. 2001 (RU 2001 2197).
+[^135]: Art. 1 cpv. 1 dell’O del 21 nov. 2001 (RU 2001 3292).
