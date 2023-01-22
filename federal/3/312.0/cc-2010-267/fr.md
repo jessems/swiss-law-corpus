@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)"
 short: "CPP"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-267-20230101-fr-xml-5.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2010-267-20230123-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Code de procédure pénale suisse
 
 (Code de procédure pénale, CPP)
 
-du 5 octobre 2007 (État le 1<sup>er</sup> janvier 2023)
+du 5 octobre 2007 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2702,20 +2702,18 @@ Au surplus, la loi du 20 juin 2003 sur les profils d’ADN[^76] est applicable.
 
 <sup>4</sup> Si la personne concernée refuse de se soumettre à l’injonction de la police, le ministère public statue.
 
-###### Art. 261 Utilisation et conservation des données signalétiques
+###### Art. 261[^77] Utilisation et conservation des données signalétiques
 
 <sup>1</sup>
 
-Les données signalétiques d’un prévenu ne peuvent être utilisées hors du dossier de la procédure que si des soupçons suffisants laissent présumer une récidive et ne peuvent être conservées que:
+Les données signalétiques d’un prévenu peuvent être conservées hors du dossier de la procédure et, si des soupçons suffisants laissent présumer une récidive, être utilisées:
 
-- a. jusqu’à l’expiration des délais impartis pour la radiation des inscriptions au casier judiciaire, lorsque la personne en cause a été condamnée ou a été acquittée pour cause d’irresponsabilité;
-- b. jusqu’à l’entrée en force de la décision, lorsque la personne en cause a été acquittée pour d’autres raisons, que la procédure a été classée ou que l’autorité a rendu une ordonnance de non-entrée en matière.
+- a. jusqu’à l’expiration du délai fixé pour l’effacement des profils d’ADN par les art. 16 à 18 de la loi du 20 juin 2003 sur les profils d’ADN[^78], ou
+- b. en cas de condamnation pour contravention, pendant les 5 ans suivant le paiement d’une amende ou l’exécution d’une peine privative de liberté de substitution.
 
-<sup>2</sup> Lorsque dans un cas visé à l’al. 1, let. b, certains faits permettent de supposer que les données signalétiques d’un prévenu serviront à élucider de futures infractions, ces données peuvent, avec l’autorisation de la direction de la procédure, être conservées et utilisées durant dix ans au plus à compter de l’entrée en force de la décision.
+<sup>2</sup> Les données signalétiques de personnes qui n’ont pas le statut de prévenu doivent être détruites sitôt que la procédure contre le prévenu est close ou a fait l’objet d’une ordonnance de classement ou de non-entrée en matière.
 
-<sup>3</sup> Les données signalétiques de personnes qui n’ont pas le statut de prévenu doivent être détruites sitôt que la procédure contre le prévenu est close ou a fait l’objet d’une ordonnance de classement ou de non-entrée en matière.
-
-<sup>4</sup> S’il appert avant l’expiration des délais prévus aux al. 1 à 3 que la conservation et l’utilisation des données signalétiques ne répondent plus à aucun intérêt, ces données sont détruites.
+<sup>3</sup> S’il appert avant l’expiration des délais prévus à l’al. 1 que la conservation et l’utilisation des données signalétiques ne répondent plus à aucun intérêt, ces données sont détruites.
 
 ###### Art. 262 Échantillons d’écriture ou de voix
 
@@ -2746,10 +2744,10 @@ Des objets et des valeurs patrimoniales appartenant au prévenu ou à des tiers 
 
 Quels que soient l’endroit où ils se trouvent et le moment où ils ont été conçus, ne peuvent être séquestrés:
 
-- a.[^77] les documents concernant des contacts entre le prévenu et son défenseur;
+- a.[^79] les documents concernant des contacts entre le prévenu et son défenseur;
 - b. les documents personnels et la correspondance du prévenu, si l’intérêt à la protection de la personnalité prime l’intérêt à la poursuite pénale;
-- c.[^78] les objets et les documents concernant des contacts entre le prévenu et une personne qui a le droit de refuser de témoigner en vertu des art. 170 à 173, si cette personne n’a pas le statut de prévenu dans la même affaire;
-- d.[^79] les objets et les documents concernant des contacts entre une autre personne et son avocat, si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^80] et n’a pas le statut de prévenu dans la même affaire.
+- c.[^80] les objets et les documents concernant des contacts entre le prévenu et une personne qui a le droit de refuser de témoigner en vertu des art. 170 à 173, si cette personne n’a pas le statut de prévenu dans la même affaire;
+- d.[^81] les objets et les documents concernant des contacts entre une autre personne et son avocat, si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^82] et n’a pas le statut de prévenu dans la même affaire.
 
 <sup>2</sup> Les restrictions prévues à l’al. 1 ne s’appliquent pas aux objets ni aux valeurs patrimoniales qui doivent être mis sous séquestre en vue de leur restitution au lésé ou de leur confiscation.
 
@@ -2770,7 +2768,7 @@ Ne sont pas soumis à l’obligation de dépôt:
   - 1. pourraient être rendues pénalement responsables,
   - 2. pourraient être rendues civilement responsables et que l’intérêt à assurer leur protection l’emporte sur l’intérêt de la procédure pénale.
 
-<sup>3</sup> L’autorité pénale peut sommer les personnes tenues d’opérer un dépôt de s’exécuter dans un certain délai, sous commination de la peine prévue à l’art. 292 CP[^81] ou d’une amende d’ordre.
+<sup>3</sup> L’autorité pénale peut sommer les personnes tenues d’opérer un dépôt de s’exécuter dans un certain délai, sous commination de la peine prévue à l’art. 292 CP[^83] ou d’une amende d’ordre.
 
 <sup>4</sup> Le recours à des mesures de contrainte n’est possible que si le détenteur a refusé de procéder au dépôt ou s’il y a lieu de supposer que la sommation de procéder au dépôt ferait échouer la mesure.
 
@@ -2784,7 +2782,7 @@ Ne sont pas soumis à l’obligation de dépôt:
 
 <sup>4</sup> Le séquestre d’une créance est notifié aux débiteurs, qui sont informés du fait que le paiement en mains du créancier n’éteint pas la dette.
 
-<sup>5</sup> Les objets sujets à une dépréciation rapide ou à un entretien dispendieux ainsi que les papiers-valeurs et autres valeurs cotées en bourse ou sur le marché peuvent être réalisés immédiatement selon les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^82]. Le produit est frappé de séquestre.
+<sup>5</sup> Les objets sujets à une dépréciation rapide ou à un entretien dispendieux ainsi que les papiers-valeurs et autres valeurs cotées en bourse ou sur le marché peuvent être réalisés immédiatement selon les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^84]. Le produit est frappé de séquestre.
 
 <sup>6</sup> Le Conseil fédéral règle le placement des valeurs patrimoniales séquestrées.
 
@@ -2813,7 +2811,7 @@ Le patrimoine d’un prévenu peut être séquestré dans la mesure qui paraît 
 
 <sup>2</sup> Lors du séquestre, l’autorité pénale tient compte du revenu et de la fortune du prévenu et de sa famille.
 
-<sup>3</sup> Les valeurs patrimoniales insaisissables selon les art. 92 à 94 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^83] sont exclues du séquestre.
+<sup>3</sup> Les valeurs patrimoniales insaisissables selon les art. 92 à 94 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^85] sont exclues du séquestre.
 
 ## Chapitre 8 Mesures de surveillance secrètes
 
@@ -2833,24 +2831,24 @@ Le ministère public peut ordonner la surveillance de la correspondance par post
 
 Une surveillance peut être ordonnée aux fins de poursuivre les infractions visées par les dispositions suivantes:
 
-- a.[^84] CP: art. 111 à 113, 115, 118, al. 2, 122, 124, 127, 129, 135, 138 à 140, 143, 144, al. 3, 144<sup>bis</sup>, ch. 1, par. 2, et ch. 2, par. 2, 146 à 148, 156, 157, ch. 2, 158, ch. 1, par. 3, et ch. 2, 160, 163, ch. 1, 180 à 185<sup>bis</sup>, 187, 188, ch. 1, 189 à 191, 192, al. 1, 195 à 197, 220, 221, al. 1 et 2, 223, ch. 1, 224, al. 1, 226, 227, ch. 1, par. 1, 228, ch. 1, par. 1, 230<sup>bis</sup>, 231, 232, ch. 1, 233, ch. 1, 234, al. 1, 237, ch. 1, 238, al. 1, 240, al. 1, 242, 244, 251, ch. 1, 258, 259, al. 1, 260<sup>bis</sup> à 260<sup>sexies</sup>, 261<sup>bis</sup>, 264 à 267, 271, 272, ch. 2, 273, 274, ch. 1, par. 2, 285, 301, 303, ch. 1, 305, 305<sup>bis</sup>, ch. 2, 310, 312, 314, 317, ch. 1, 319, 322<sup>ter</sup>, 322<sup>quater</sup> et 322<sup>septies</sup>;
-- b.[^85] loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^86]: art. 116, al. 3, et 118, al. 3;
-- c. loi fédérale du 22 juin 2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale[^87]: art. 24;
-- d.[^88] loi fédérale du 13 décembre 1996 sur le matériel de guerre[^89]: art. 33, al. 2, et 34 à 35*b*;
-- e. loi du 21 mars 2003 sur l’énergie nucléaire[^90]: art. 88, al. 1 et 2, 89, al. 1 et 2, et 90, al. 1;
-- f.[^91] loi du 3 octobre 1951 sur les stupéfiants[^92]: art. 19, al. 2, et 20, al. 2;
-- g. loi du 7 octobre 1983 sur la protection de l’environnement[^93]: art. 60, al. 1, let. g à i, m et o;
-- h. loi fédérale du 13 décembre 1996 sur le contrôle des biens[^94]: art. 14, al. 2;
-- i.[^95] loi du 17 juin 2011 sur l’encouragement du sport[^96]: art. 22, al. 2, et 25*a*, al. 3;
-- j.[^97] loi du 19 juin 2015 sur l’infrastructure des marchés financiers<sup>[^98]</sup>: art. 154 et 155;
-- k.[^99] loi du 20 juin 1997 sur les armes[^100]: art. 33, al. 3;
-- l.[^101] loi du 15 décembre 2000 sur les produits thérapeutiques[^102]: art. 86, al. 2 et 3;
-- m.[^103] loi fédérale du 29 septembre 2017 sur les jeux d’argent[^104]: art. 130, al. 2, pour les infractions visées à l’art. 130, al. 1, let. a;
-- n.[^105] loi fédérale du 25 septembre 2015 sur le renseignement[^106]: art. 74, al. 4.
+- a.[^86] CP: art. 111 à 113, 115, 118, al. 2, 122, 124, 127, 129, 135, 138 à 140, 143, 144, al. 3, 144<sup>bis</sup>, ch. 1, par. 2, et ch. 2, par. 2, 146 à 148, 156, 157, ch. 2, 158, ch. 1, par. 3, et ch. 2, 160, 163, ch. 1, 180 à 185<sup>bis</sup>, 187, 188, ch. 1, 189 à 191, 192, al. 1, 195 à 197, 220, 221, al. 1 et 2, 223, ch. 1, 224, al. 1, 226, 227, ch. 1, par. 1, 228, ch. 1, par. 1, 230<sup>bis</sup>, 231, 232, ch. 1, 233, ch. 1, 234, al. 1, 237, ch. 1, 238, al. 1, 240, al. 1, 242, 244, 251, ch. 1, 258, 259, al. 1, 260<sup>bis</sup> à 260<sup>sexies</sup>, 261<sup>bis</sup>, 264 à 267, 271, 272, ch. 2, 273, 274, ch. 1, par. 2, 285, 301, 303, ch. 1, 305, 305<sup>bis</sup>, ch. 2, 310, 312, 314, 317, ch. 1, 319, 322<sup>ter</sup>, 322<sup>quater</sup> et 322<sup>septies</sup>;
+- b.[^87] loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^88]: art. 116, al. 3, et 118, al. 3;
+- c. loi fédérale du 22 juin 2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale[^89]: art. 24;
+- d.[^90] loi fédérale du 13 décembre 1996 sur le matériel de guerre[^91]: art. 33, al. 2, et 34 à 35*b*;
+- e. loi du 21 mars 2003 sur l’énergie nucléaire[^92]: art. 88, al. 1 et 2, 89, al. 1 et 2, et 90, al. 1;
+- f.[^93] loi du 3 octobre 1951 sur les stupéfiants[^94]: art. 19, al. 2, et 20, al. 2;
+- g. loi du 7 octobre 1983 sur la protection de l’environnement[^95]: art. 60, al. 1, let. g à i, m et o;
+- h. loi fédérale du 13 décembre 1996 sur le contrôle des biens[^96]: art. 14, al. 2;
+- i.[^97] loi du 17 juin 2011 sur l’encouragement du sport[^98]: art. 22, al. 2, et 25*a*, al. 3;
+- j.[^99] loi du 19 juin 2015 sur l’infrastructure des marchés financiers<sup>[^100]</sup>: art. 154 et 155;
+- k.[^101] loi du 20 juin 1997 sur les armes[^102]: art. 33, al. 3;
+- l.[^103] loi du 15 décembre 2000 sur les produits thérapeutiques[^104]: art. 86, al. 2 et 3;
+- m.[^105] loi fédérale du 29 septembre 2017 sur les jeux d’argent[^106]: art. 130, al. 2, pour les infractions visées à l’art. 130, al. 1, let. a;
+- n.[^107] loi fédérale du 25 septembre 2015 sur le renseignement[^108]: art. 74, al. 4.
 
-<sup>3</sup> Lorsque le jugement d’une infraction relevant d’une juridiction militaire est délégué à une juridiction civile, la surveillance de la correspondance par poste et télécommunication peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 70, al. 2, de la procédure pénale militaire du 23 mars 1979[^107].
+<sup>3</sup> Lorsque le jugement d’une infraction relevant d’une juridiction militaire est délégué à une juridiction civile, la surveillance de la correspondance par poste et télécommunication peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 70, al. 2, de la procédure pénale militaire du 23 mars 1979[^109].
 
-###### Art. 269<sup>bis</sup>[^108] Utilisation de dispositifs techniques spéciaux de surveillance de la correspondance par télécommunication
+###### Art. 269<sup>bis</sup>[^110] Utilisation de dispositifs techniques spéciaux de surveillance de la correspondance par télécommunication
 
 <sup>1</sup>
 
@@ -2862,7 +2860,7 @@ Le ministère public peut ordonner l’utilisation de dispositifs techniques sp�
 
 <sup>2</sup> Le ministère public tient une statistique de ces surveillances. Le Conseil fédéral règle les modalités.
 
-###### Art. 269<sup>ter</sup>[^109] Utilisation de programmes informatiques spéciaux de surveillance de la correspondance par télécommunication
+###### Art. 269<sup>ter</sup>[^111] Utilisation de programmes informatiques spéciaux de surveillance de la correspondance par télécommunication
 
 <sup>1</sup>
 
@@ -2883,7 +2881,7 @@ Dans son ordre de surveillance, le ministère public indique:
 
 <sup>4</sup> Le ministère public tient une statistique de ces surveillances. Le Conseil fédéral règle les modalités.
 
-###### Art. 269<sup>quater</sup>[^110] Exigences posées aux programmes informatiques spéciaux de surveillance de la correspondance par télécommunication
+###### Art. 269<sup>quater</sup>[^112] Exigences posées aux programmes informatiques spéciaux de surveillance de la correspondance par télécommunication
 
 <sup>1</sup> Seuls peuvent être utilisés des programmes informatiques spéciaux qui génèrent un procès-verbal complet et inaltérable de la surveillance. Le procès-verbal est joint au dossier de la procédure.
 
@@ -2893,15 +2891,15 @@ Dans son ordre de surveillance, le ministère public indique:
 
 ###### Art. 270 Objet de la surveillance
 
-Peuvent faire l’objet d’une surveillance la correspondance par poste et télécommunication: [^111]
+Peuvent faire l’objet d’une surveillance la correspondance par poste et télécommunication: [^113]
 
 - a. du prévenu;
 - b.
   d’un tiers, si des faits déterminés laissent présumer:
-  - 1.[^112] que le prévenu utilise l’adresse postale ou le service de télécommunication du tiers,
+  - 1.[^114] que le prévenu utilise l’adresse postale ou le service de télécommunication du tiers,
   - 2. que le tiers reçoit des communications déterminées pour le compte du prévenu ou des communications émanant du prévenu, qu’il est chargé de retransmettre à d’autres personnes.
 
-###### Art. 271[^113] Protection du secret professionnel
+###### Art. 271[^115] Protection du secret professionnel
 
 <sup>1</sup> En cas de surveillance d’une personne appartenant à l’une des catégories professionnelles énumérées aux art. 170 à 173, le tri des informations qui n’ont pas de rapport avec l’objet de l’enquête ni avec le motif pour lequel la personne concernée est soumise à surveillance doit être exécuté sous la direction d’un tribunal. Ce tri est opéré de telle sorte que les autorités de poursuite pénale n’aient connaissance d’aucun secret professionnel. Les données écartées doivent être immédiatement détruites; elles ne peuvent pas être exploitées.
 
@@ -2918,13 +2916,13 @@ Le tri préalable des informations visé à l’al. 1 ne doit pas être effectu�
 
 <sup>1</sup> La surveillance de la correspondance par poste et télécommunication est soumise à l’autorisation du tribunal des mesures de contrainte.
 
-<sup>2</sup> Si l’enquête établit que la personne qui fait l’objet d’une surveillance change de service de télécommunication à intervalles rapprochés, le tribunal des mesures de contrainte peut exceptionnellement autoriser que chaque service identifié utilisé par cette personne soit surveillé sans nouvelle autorisation (autorisation-cadre)[^114]. Le ministère public soumet chaque mois, ainsi qu’après la levée de la surveillance, un rapport à l’approbation du tribunal des mesures de contrainte.
+<sup>2</sup> Si l’enquête établit que la personne qui fait l’objet d’une surveillance change de service de télécommunication à intervalles rapprochés, le tribunal des mesures de contrainte peut exceptionnellement autoriser que chaque service identifié utilisé par cette personne soit surveillé sans nouvelle autorisation (autorisation-cadre)[^116]. Le ministère public soumet chaque mois, ainsi qu’après la levée de la surveillance, un rapport à l’approbation du tribunal des mesures de contrainte.
 
-<sup>3</sup> Lorsque la surveillance d’un service faisant l’objet d’une autorisation-cadre exige des mesures de précaution non incluses dans cette autorisation dans le but de protéger le secret professionnel, cette surveillance doit faire l’objet d’une demande d’autorisation distincte au tribunal des mesures de contrainte.[^115]
+<sup>3</sup> Lorsque la surveillance d’un service faisant l’objet d’une autorisation-cadre exige des mesures de précaution non incluses dans cette autorisation dans le but de protéger le secret professionnel, cette surveillance doit faire l’objet d’une demande d’autorisation distincte au tribunal des mesures de contrainte.[^117]
 
-###### Art. 273[^116] Identification des usagers, localisation et caractéristiques techniques de la correspondance
+###### Art. 273[^118] Identification des usagers, localisation et caractéristiques techniques de la correspondance
 
-<sup>1</sup> Lorsque de graves soupçons laissent présumer qu’un crime, un délit ou une contravention au sens de l’art. 179<sup>septies</sup> CP[^117] a été commis et que les conditions visées à l’art. 269, al. 1, let. b et c du présent code, sont remplies, le ministère public peut exiger que lui soient fournies les données secondaires de télécommunication au sens de l’art. 8, let. b, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^118] et les données secondaires postales au sens de l’art. 19, al. 1, let. b, LSCPT de la personne surveillée.
+<sup>1</sup> Lorsque de graves soupçons laissent présumer qu’un crime, un délit ou une contravention au sens de l’art. 179<sup>septies</sup> CP[^119] a été commis et que les conditions visées à l’art. 269, al. 1, let. b et c du présent code, sont remplies, le ministère public peut exiger que lui soient fournies les données secondaires de télécommunication au sens de l’art. 8, let. b, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^120] et les données secondaires postales au sens de l’art. 19, al. 1, let. b, LSCPT de la personne surveillée.
 
 <sup>2</sup> L’ordre de surveillance est soumis à l’autorisation du tribunal des mesures de contrainte.
 
@@ -2941,14 +2939,14 @@ Le ministère public transmet dans les 24 heures à compter du moment où la sur
 
 <sup>2</sup> Le tribunal des mesures de contrainte statue dans les cinq jours à compter du moment où la surveillance a été ordonnée ou les renseignements fournis, en indiquant brièvement les motifs de sa décision. Il peut autoriser la surveillance à titre provisoire, assortir l’autorisation de conditions ou encore demander que le dossier soit complété ou que d’autres éclaircissements soient apportés.
 
-<sup>3</sup> Le tribunal des mesures de contrainte communique immédiatement sa décision au ministère public et au service chargé de la surveillance de la correspondance par poste et télécommunication au sens de l’art. 3 LSCPT[^119]. [^120]
+<sup>3</sup> Le tribunal des mesures de contrainte communique immédiatement sa décision au ministère public et au service chargé de la surveillance de la correspondance par poste et télécommunication au sens de l’art. 3 LSCPT[^121]. [^122]
 
 <sup>4</sup>
 
 L’autorisation indique expressément:
 
 - a. les mesures visant à protéger le secret professionnel qui doivent être prises;
-- b. s’il est permis de pénétrer dans un local qui n’est pas public pour introduire des programmes informatiques spéciaux de surveillance de la correspondance par télécommunication dans le système informatique considéré.[^121]
+- b. s’il est permis de pénétrer dans un local qui n’est pas public pour introduire des programmes informatiques spéciaux de surveillance de la correspondance par télécommunication dans le système informatique considéré.[^123]
 
 <sup>5</sup> Le tribunal des mesures de contrainte octroie l’autorisation pour trois mois au plus. L’autorisation ne peut être prolongée que pour des périodes n’excédant pas trois mois. Si la prolongation de la surveillance est nécessaire, le ministère public la demande avant l’expiration du délai en en indiquant les motifs.
 
@@ -2979,11 +2977,11 @@ Le ministère public lève immédiatement la surveillance dans les cas suivants:
 
 <sup>1</sup> Si, lors d’une surveillance, d’autres infractions que celles qui ont fait l’objet de l’ordre de surveillance sont découvertes, les informations recueillies peuvent être utilisées à l’encontre du prévenu lorsqu’une surveillance aurait pu être ordonnée aux fins de la poursuite de ces actes.
 
-<sup>1bis</sup> Si, lors d’une surveillance au sens des art. 35 et 36 LSCPT[^122], des infractions sont découvertes, les informations collectées peuvent être utilisées aux conditions fixées aux al. 2 et 3.[^123]
+<sup>1bis</sup> Si, lors d’une surveillance au sens des art. 35 et 36 LSCPT[^124], des infractions sont découvertes, les informations collectées peuvent être utilisées aux conditions fixées aux al. 2 et 3.[^125]
 
 <sup>2</sup> Les informations concernant une infraction dont l’auteur soupçonné ne figure pas dans l’ordre de surveillance peuvent être utilisées lorsque les conditions requises pour une surveillance de cette personne sont remplies.
 
-<sup>3</sup> Dans les cas visés aux al. 1, 1<sup>bis</sup> et 2, le ministère public ordonne immédiatement la surveillance et engage la procédure d’autorisation. [^124]
+<sup>3</sup> Dans les cas visés aux al. 1, 1<sup>bis</sup> et 2, le ministère public ordonne immédiatement la surveillance et engage la procédure d’autorisation. [^126]
 
 <sup>4</sup> Les documents et enregistrements qui ne peuvent être utilisés au titre de découvertes fortuites doivent être conservés séparément et détruits immédiatement après la clôture de la procédure.
 
@@ -3000,7 +2998,7 @@ Avec l’accord du tribunal des mesures de contrainte, il est possible de diffé
 - a. les informations recueillies ne sont pas utilisées à des fins probatoires;
 - b. cela est indispensable pour protéger des intérêts publics ou privés prépondérants.
 
-<sup>3</sup> Les personnes dont la correspondance par poste ou par télécommunication a été surveillée ou celles qui ont utilisé l’adresse postale ou le service de télécommunication surveillé peuvent interjeter recours conformément aux art. 393 à 397.[^125] Le délai de recours commence à courir dès la réception de la communication.
+<sup>3</sup> Les personnes dont la correspondance par poste ou par télécommunication a été surveillée ou celles qui ont utilisé l’adresse postale ou le service de télécommunication surveillé peuvent interjeter recours conformément aux art. 393 à 397.[^127] Le délai de recours commence à courir dès la réception de la communication.
 
 ### Section 2 Autres mesures techniques de surveillance
 
@@ -3077,9 +3075,9 @@ La banque ou l’établissement similaire ne sont pas tenus de fournir des infor
 
 <sup>4</sup> Les personnes dont les relations bancaires ont fait l’objet d’une surveillance peuvent interjeter recours conformément aux art. 393 à 397. Le délai de recours commence à courir dès la réception de l’information.
 
-### Section 5[^126] Investigation secrète
+### Section 5[^128] Investigation secrète
 
-###### Art. 285a[^127] Définition
+###### Art. 285a[^129] Définition
 
 Il y a investigation secrète lorsque des membres d’un corps de police ou des personnes engagées à titre provisoire pour accomplir des tâches de police nouent de manière trompeuse, sous le couvert d’une fausse identité attestée par un titre (identité d’emprunt), des contacts avec des individus dans l’intention d’instaurer avec eux une relation de confiance et d’infiltrer un milieu criminel afin d’élucider des infractions particulièrement graves.
 
@@ -3097,20 +3095,20 @@ Le ministère public peut ordonner une investigation secrète aux conditions sui
 
 L’investigation secrète peut être ordonnée aux fins de poursuivre les infractions visées par les dispositions suivantes:
 
-- a.[^128] CP: art. 111 à 113, 122, 124, 129, 135, 138 à 140, 143, al. 1, 144, al. 3, 144<sup>bis</sup>, ch. 1, par. 2, et ch. 2, par. 2, 146, al. 1 et 2, 147, al. 1 et 2, 148, 156, 160, 182 à 185<sup>bis</sup>, 187, 188, ch. 1, 189, al. 1 et 3, 190, al. 1 et 3, 191, 192, al. 1, 195, 196, 197, al. 3 à 5, 221, al. 1 et 2, 223, ch. 1, 224, al. 1, 227, ch. 1, par. 1, 228, ch. 1, par. 1, 230<sup>bis</sup>, 231, 232, ch. 1, 233, ch. 1, 234, al. 1, 237, ch. 1, 238, al. 1, 240, al. 1, 242, 244, al. 2, 251, ch. 1, 260<sup>bis</sup> à 260<sup>sexies</sup>, 264 à 267, 271, 272, ch. 2, 273, 274, ch. 1, par. 2, 301, 305<sup>bis</sup>, ch. 2, 310, 322<sup>ter</sup>, 322<sup>quater</sup> et 322<sup>septies</sup>;
-- b.[^129] loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^130]: <br> art. 116, al. 3, et 118, al. 3;
-- c. loi fédérale du 22 juin 2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale[^131]: art. 24;
-- d.[^132] loi fédérale du 13 décembre 1996 sur le matériel de guerre[^133]: art. 33, al. 2, et 34 à 35*b*;
-- e. loi du 21 mars 2003 sur l’énergie nucléaire[^134]: art. 88, al. 1 et 2, 89, al. 1 et 2, et 90, al. 1;
-- f.[^135] loi du 3 octobre 1951 sur les stupéfiants[^136]: art. 19, al. 2, et 20, al. 2;
-- g. loi du 13 décembre 1996 sur le contrôle des biens[^137]: art. 14, al. 2;
-- h.[^138] loi du 17 juin 2011 sur l’encouragement du sport[^139]: art. 22, al. 2, et 25*a*, al. 3;
-- i.[^140] loi du 20 juin 1997 sur les armes[^141]: art. 33, al. 3;
-- j.[^142] loi du 15 décembre 2000 sur les produits thérapeutiques[^143]: art. 86, al. 2 et 3;
-- k.[^144] loi fédérale du 29 septembre 2017 sur les jeux d’argent[^145]: art. 130, al. 2, pour les infractions visées à l’art. 130, al. 1, let. a;
-- l.[^146] loi fédérale du 25 septembre 2015 sur le renseignement[^147]: art. 74, al. 4.
+- a.[^130] CP: art. 111 à 113, 122, 124, 129, 135, 138 à 140, 143, al. 1, 144, al. 3, 144<sup>bis</sup>, ch. 1, par. 2, et ch. 2, par. 2, 146, al. 1 et 2, 147, al. 1 et 2, 148, 156, 160, 182 à 185<sup>bis</sup>, 187, 188, ch. 1, 189, al. 1 et 3, 190, al. 1 et 3, 191, 192, al. 1, 195, 196, 197, al. 3 à 5, 221, al. 1 et 2, 223, ch. 1, 224, al. 1, 227, ch. 1, par. 1, 228, ch. 1, par. 1, 230<sup>bis</sup>, 231, 232, ch. 1, 233, ch. 1, 234, al. 1, 237, ch. 1, 238, al. 1, 240, al. 1, 242, 244, al. 2, 251, ch. 1, 260<sup>bis</sup> à 260<sup>sexies</sup>, 264 à 267, 271, 272, ch. 2, 273, 274, ch. 1, par. 2, 301, 305<sup>bis</sup>, ch. 2, 310, 322<sup>ter</sup>, 322<sup>quater</sup> et 322<sup>septies</sup>;
+- b.[^131] loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^132]: <br> art. 116, al. 3, et 118, al. 3;
+- c. loi fédérale du 22 juin 2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale[^133]: art. 24;
+- d.[^134] loi fédérale du 13 décembre 1996 sur le matériel de guerre[^135]: art. 33, al. 2, et 34 à 35*b*;
+- e. loi du 21 mars 2003 sur l’énergie nucléaire[^136]: art. 88, al. 1 et 2, 89, al. 1 et 2, et 90, al. 1;
+- f.[^137] loi du 3 octobre 1951 sur les stupéfiants[^138]: art. 19, al. 2, et 20, al. 2;
+- g. loi du 13 décembre 1996 sur le contrôle des biens[^139]: art. 14, al. 2;
+- h.[^140] loi du 17 juin 2011 sur l’encouragement du sport[^141]: art. 22, al. 2, et 25*a*, al. 3;
+- i.[^142] loi du 20 juin 1997 sur les armes[^143]: art. 33, al. 3;
+- j.[^144] loi du 15 décembre 2000 sur les produits thérapeutiques[^145]: art. 86, al. 2 et 3;
+- k.[^146] loi fédérale du 29 septembre 2017 sur les jeux d’argent[^147]: art. 130, al. 2, pour les infractions visées à l’art. 130, al. 1, let. a;
+- l.[^148] loi fédérale du 25 septembre 2015 sur le renseignement[^149]: art. 74, al. 4.
 
-<sup>3</sup> Lorsque le jugement d’une infraction relevant d’une juridiction militaire est délégué à une juridiction civile, l’investigation secrète peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 70, al. 2, de la procédure pénale militaire du 23 mars 1979[^148].
+<sup>3</sup> Lorsque le jugement d’une infraction relevant d’une juridiction militaire est délégué à une juridiction civile, l’investigation secrète peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 70, al. 2, de la procédure pénale militaire du 23 mars 1979[^150].
 
 ###### Art. 287 Qualités requises de l’agent infiltré
 
@@ -3127,9 +3125,9 @@ Peut être désigné comme agent infiltré:
 
 ###### Art. 288 Identité d’emprunt et garantie de l’anonymat
 
-<sup>1</sup> La police dote l’agent infiltré d’une identité d’emprunt.[^149]
+<sup>1</sup> La police dote l’agent infiltré d’une identité d’emprunt.[^151]
 
-<sup>2</sup> Le ministère public peut garantir à l’agent infiltré que son identité véritable ne sera pas dévoilée, même lors d’une procédure devant un tribunal au cours de laquelle il comparaît à titre de personne appelée à donner des renseignements ou de témoin.[^150]
+<sup>2</sup> Le ministère public peut garantir à l’agent infiltré que son identité véritable ne sera pas dévoilée, même lors d’une procédure devant un tribunal au cours de laquelle il comparaît à titre de personne appelée à donner des renseignements ou de témoin.[^152]
 
 <sup>3</sup> Si l’agent infiltré s’est rendu coupable d’une infraction dans le cadre de sa mission, le tribunal des mesures de contrainte décide quelle identité sera retenue dans la procédure pénale.
 
@@ -3193,7 +3191,7 @@ La personne de contact a notamment les tâches suivantes:
 
 ###### Art. 294 Interventions lors de la poursuite de délits en matière de stupéfiants
 
-L’agent infiltré qui agit dans le cadre d’une investigation secrète dûment autorisée n’est pas punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les stupéfiants[^151].
+L’agent infiltré qui agit dans le cadre d’une investigation secrète dûment autorisée n’est pas punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les stupéfiants[^153].
 
 ###### Art. 295 Montants nécessaires à la conclusion d’un marché fictif
 
@@ -3236,7 +3234,7 @@ Avec l’accord du tribunal des mesures de contrainte, il est possible de diffé
 
 <sup>3</sup> Les personnes qui ont fait l’objet d’une investigation secrète peuvent interjeter recours conformément aux art. 393 à 397. Le délai de recours commence à courir dès la réception de la communication.
 
-### Section 5a[^152] Recherches secrètes
+### Section 5a[^154] Recherches secrètes
 
 ###### Art. 298a Définition
 
@@ -3332,7 +3330,7 @@ La procédure préliminaire est introduite:
 
 <sup>2</sup> Le fait de renoncer à porter plainte ou le retrait de la plainte pénale sont soumis aux mêmes exigences de forme.
 
-###### Art. 305[^153] Information de la victime et annonce des cas[^154]
+###### Art. 305[^155] Information de la victime et annonce des cas[^156]
 
 <sup>1</sup> Lors de la première audition, la police ou le ministère public informent de manière détaillée la victime sur ses droits et devoirs dans le cadre de la procédure pénale.
 
@@ -3343,7 +3341,7 @@ La police ou le ministère public fournissent par la même occasion à la victim
 - a. les adresses et les tâches des centres de consultation;
 - b. la possibilité de solliciter diverses prestations relevant de l’aide aux victimes;
 - c. le délai pour introduire une demande d’indemnisation et de réparation morale;
-- d.[^155] le droit prévu à l’art. 92*a* CP de demander à être informée sur les décisions et les faits se rapportant à l’exécution d’une peine ou d’une mesure par la personne condamnée.
+- d.[^157] le droit prévu à l’art. 92*a* CP de demander à être informée sur les décisions et les faits se rapportant à l’exécution d’une peine ou d’une mesure par la personne condamnée.
 
 <sup>3</sup> La police ou le ministère public communiquent les nom et adresse de la victime à un centre de consultation pour autant que celle-ci y consente.
 
@@ -3473,7 +3471,7 @@ Le ministère public peut suspendre une instruction, notamment:
 
 <sup>1</sup> Lorsque la procédure préliminaire porte exclusivement sur des infractions poursuivies sur plainte, le ministère public peut citer le plaignant et le prévenu à une audience dans le but d’aboutir à un arrangement à l’amiable. Si le plaignant fait défaut, la plainte est considérée comme retirée.
 
-<sup>2</sup> Si une exemption de peine au titre de réparation selon l’art. 53 CP[^156] entre en ligne de compte, le ministère public cite le lésé et le prévenu à une audience dans le but d’aboutir à une réparation.
+<sup>2</sup> Si une exemption de peine au titre de réparation selon l’art. 53 CP[^158] entre en ligne de compte, le ministère public cite le lésé et le prévenu à une audience dans le but d’aboutir à une réparation.
 
 <sup>3</sup> Si la conciliation aboutit, mention doit en être faite au procès-verbal signé des participants. Le ministère public classe alors la procédure.
 
@@ -3821,7 +3819,7 @@ Au terme de la procédure probatoire, les parties présentent et motivent leurs 
 
 - a. le ministère public;
 - b. la partie plaignante;
-- c. les tiers visés par une mesure de confiscation au sens des art. 69 à 73 CP[^157];
+- c. les tiers visés par une mesure de confiscation au sens des art. 69 à 73 CP[^159];
 - d. le prévenu ou son défenseur.
 
 <sup>2</sup> Les parties ont droit à une deuxième plaidoirie.
@@ -3872,10 +3870,10 @@ Le ministère public rend une ordonnance pénale si, durant la procédure préli
 
 - a. une amende;
 - b. une peine pécuniaire de 180 jours-amende au plus;
-- c.[^158] …
+- c.[^160] …
 - d. une peine privative de liberté de six mois au plus.
 
-<sup>2</sup> Chacune de ces peines peut être ordonnée conjointement à une mesure au sens des art. 66 et 67*e* à 73 CP[^159].[^160]
+<sup>2</sup> Chacune de ces peines peut être ordonnée conjointement à une mesure au sens des art. 66 et 67*e* à 73 CP[^161].[^162]
 
 <sup>3</sup> Les peines prévues à l’al. 1, let. b à d, peuvent être ordonnées conjointement si la totalité de la peine prononcée n’excède pas une peine privative de liberté de six mois. Une amende peut être infligée en sus.
 
@@ -4048,7 +4046,7 @@ Le tribunal apprécie librement:
 
 <sup>4</sup> Il donne à la personne concernée et aux autorités l’occasion de s’exprimer sur les décisions envisagées et de soumettre leurs propositions.
 
-###### Art. 364a[^161] Détention pour des motifs de sûreté ordonnée en vue d’une décision judiciaire ultérieure indépendante
+###### Art. 364a[^163] Détention pour des motifs de sûreté ordonnée en vue d’une décision judiciaire ultérieure indépendante
 
 <sup>1</sup>
 
@@ -4064,7 +4062,7 @@ L’autorité compétente pour l’introduction de la procédure tendant à rend
 
 <sup>3</sup> L’autorité compétente transmet le dossier et sa demande dès que possible au tribunal qui rend la décision ultérieure indépendante.
 
-###### Art. 364b[^162] Détention pour des motifs de sûreté pendant la procédure judiciaire
+###### Art. 364b[^164] Détention pour des motifs de sûreté pendant la procédure judiciaire
 
 <sup>1</sup> La direction de la procédure peut faire arrêter le condamné aux conditions de l’art. 364*a*, al. 1.
 
@@ -4149,7 +4147,7 @@ La procédure par défaut ne peut être engagée qu’aux conditions suivantes:
 
 ###### Art. 372 Conditions et compétence
 
-<sup>1</sup> Si un cautionnement préventif prévu à l’art. 66 CP[^163] ne peut être ordonné dans le cadre de la procédure pénale engagée contre le prévenu, une procédure indépendante est engagée.
+<sup>1</sup> Si un cautionnement préventif prévu à l’art. 66 CP[^165] ne peut être ordonné dans le cadre de la procédure pénale engagée contre le prévenu, une procédure indépendante est engagée.
 
 <sup>2</sup> Si le prévenu est en détention parce qu’il risque de passer à l’acte ou de récidiver, le cautionnement préventif n’est pas ordonné.
 
@@ -4157,7 +4155,7 @@ La procédure par défaut ne peut être engagée qu’aux conditions suivantes:
 
 ###### Art. 373 Procédure
 
-<sup>1</sup> Le ministère public interroge les personnes concernées, puis transmet le dossier au tribunal des mesures de contrainte. Celui-ci ordonne les mesures prévues à l’art. 66 CP[^164]. La personne concernée peut recourir devant l’autorité de recours contre la décision ordonnant la mise en détention.
+<sup>1</sup> Le ministère public interroge les personnes concernées, puis transmet le dossier au tribunal des mesures de contrainte. Celui-ci ordonne les mesures prévues à l’art. 66 CP[^166]. La personne concernée peut recourir devant l’autorité de recours contre la décision ordonnant la mise en détention.
 
 <sup>2</sup> La personne menacée dispose des mêmes droits que la partie plaignante. Elle peut pour de justes motifs être astreinte à fournir des sûretés pour couvrir les frais de procédure et les indemnités.
 
@@ -4171,7 +4169,7 @@ La procédure par défaut ne peut être engagée qu’aux conditions suivantes:
 
 ###### Art. 374 Conditions et procédure
 
-<sup>1</sup> Si le prévenu est irresponsable et que la punissabilité au sens de l’art. 19, al. 4, ou 263 CP[^165] n’entre pas en ligne de compte, le ministère public demande par écrit au tribunal de première instance de prononcer une mesure au sens des art. 59 à 61, 63, 64, 67, 67*b* ou 67*e* CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.[^166]
+<sup>1</sup> Si le prévenu est irresponsable et que la punissabilité au sens de l’art. 19, al. 4, ou 263 CP[^167] n’entre pas en ligne de compte, le ministère public demande par écrit au tribunal de première instance de prononcer une mesure au sens des art. 59 à 61, 63, 64, 67, 67*b* ou 67*e* CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.[^168]
 
 <sup>2</sup>
 
@@ -4245,7 +4243,7 @@ Le Ministère public de la Confédération peut recourir contre des décisions c
 
 <sup>2</sup> La partie plaignante ne peut pas interjeter recours sur la question de la peine ou de la mesure prononcée.
 
-<sup>3</sup> Si le prévenu, le condamné ou la partie plaignante décèdent, leurs proches au sens de l’art. 110, al. 1, CP[^167] peuvent, dans l’ordre de succession, interjeter recours ou poursuivre la procédure à condition que leurs intérêts juridiquement protégés aient été lésés.
+<sup>3</sup> Si le prévenu, le condamné ou la partie plaignante décèdent, leurs proches au sens de l’art. 110, al. 1, CP[^169] peuvent, dans l’ordre de succession, interjeter recours ou poursuivre la procédure à condition que leurs intérêts juridiquement protégés aient été lésés.
 
 ###### Art. 383 Fourniture de sûretés
 
@@ -4522,7 +4520,7 @@ La juridiction d’appel ne peut traiter l’appel en procédure écrite que:
 - b. si seules les conclusions civiles sont attaquées;
 - c. si le jugement de première instance ne porte que sur des contraventions et que l’appel ne porte pas sur une déclaration de culpabilité pour un crime ou un délit;
 - d. si seuls des frais, des indemnités ou la réparation du tort moral sont attaqués;
-- e. si seules des mesures au sens des art. 66 à 73 CP[^168] sont attaquées.
+- e. si seules des mesures au sens des art. 66 à 73 CP[^170] sont attaquées.
 
 <sup>2</sup>
 
@@ -4577,9 +4575,9 @@ Toute personne lésée par un jugement entré en force, une ordonnance pénale, 
 
 <sup>2</sup>
 
-La révision pour violation de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^169] peut être demandée aux conditions suivantes:
+La révision pour violation de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^171] peut être demandée aux conditions suivantes:
 
-- a.[^170] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
+- a.[^172] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -4696,7 +4694,7 @@ On entend notamment par débours:
 
 <sup>1</sup> Les frais de procédure sont mis à la charge de la Confédération ou du canton qui a conduit la procédure; les dispositions contraires du présent code sont réservées.
 
-<sup>2</sup> et <sup>3</sup> …[^171]
+<sup>2</sup> et <sup>3</sup> …[^173]
 
 ###### Art. 424 Calcul et émoluments
 
@@ -4877,7 +4875,7 @@ Les jugements et les autres décisions de clôture contre lesquels un moyen de r
 
 ###### Art. 439 Exécution des peines et des mesures
 
-<sup>1</sup> La Confédération et les cantons désignent les autorités compétentes pour l’exécution des peines et des mesures et règlent la procédure; les réglementations spéciales prévues par le présent code et par le CP[^172] sont réservées.
+<sup>1</sup> La Confédération et les cantons désignent les autorités compétentes pour l’exécution des peines et des mesures et règlent la procédure; les réglementations spéciales prévues par le présent code et par le CP[^174] sont réservées.
 
 <sup>2</sup> L’autorité d’exécution édicte un ordre d’exécution de peine.
 
@@ -4916,7 +4914,7 @@ Elle défère le cas dans les cinq jours à compter de la mise en détention:
 
 ###### Art. 442 Exécution des décisions sur le sort des frais de procédure et des autres prestations financières
 
-<sup>1</sup> Le recouvrement des frais de procédure, des peines pécuniaires, des amendes et des autres prestations financières découlant d’une procédure pénale est régi par les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^173].
+<sup>1</sup> Le recouvrement des frais de procédure, des peines pécuniaires, des amendes et des autres prestations financières découlant d’une procédure pénale est régi par les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^175].
 
 <sup>2</sup> Les créances portant sur les frais de procédure se prescrivent par dix ans à compter du jour où la décision sur les frais est entrée en force. L’intérêt moratoire se monte à 5 %.
 
@@ -4926,7 +4924,7 @@ Elle défère le cas dans les cinq jours à compter de la mise en détention:
 
 ###### Art. 443 Exécution des décisions portant sur des prétentions civiles
 
-Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté conformément au droit de procédure civile applicable au lieu de l’exécution et à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^174].
+Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté conformément au droit de procédure civile applicable au lieu de l’exécution et à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^176].
 
 ###### Art. 444 Publications officielles
 
@@ -5010,7 +5008,7 @@ L’art. 453 est applicable par analogie aux oppositions contre les ordonnancesp
 
 Lorsque des procédures introduites par la partie plaignante selon l’ancien droit cantonal étaient pendantes devant un tribunal de première instance avant l’entrée en vigueur du présent code, elles se poursuivent jusqu’à la clôture de la procédure de première instance selon l’ancien droit, devant le tribunal compétent jusqu’alors.
 
-### Section 5[^175] Disposition transitoire de la modification du 28 septembre 2012
+### Section 5[^177] Disposition transitoire de la modification du 28 septembre 2012
 
 ###### Art. 456a
 
@@ -5024,7 +5022,7 @@ Les auditions accomplies dans le cadre des procédures en cours après l’entr�
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^176]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^178]
 
 Annexe 1
 
@@ -5036,14 +5034,14 @@ I
 
 Sont abrogées:
 
-- 1. la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale[^177];
-- 2. la loi fédérale du 20 juin 2003 sur l’investigation secrète[^178].
+- 1. la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale[^179];
+- 2. la loi fédérale du 20 juin 2003 sur l’investigation secrète[^180].
 
 II
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-…[^179]
+…[^181]
 
 Annexe 2
 
@@ -5053,7 +5051,7 @@ Annexe 2
 
 ## 1. C Coordination de l’art. 305, al. 2, let. b, CPP avec la nouvelle LAVI
 
-Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007 (CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)[^180] entrent en vigueur[^181], à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
+Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007 (CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)[^182] entrent en vigueur[^183], à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
 
 …
 
@@ -5061,7 +5059,7 @@ Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2
 
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 9 de l’annexe 1 du CPP devient caduc et la nouvelle LAVI est modifiée conformément au ch. 10 de l’annexe 1 du CPP.
 
-## 3. C Coordination de la procédure pénale militaire du 23 mars 1979[^182] (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
+## 3. C Coordination de la procédure pénale militaire du 23 mars 1979[^184] (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
 
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, les art. 84a, 104, al. 3, et 118, al. 2 du ch. 12 de l’annexe 1 du CPP ont la teneur suivante:
 
@@ -5145,109 +5143,111 @@ Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueu
 [^74]: RS 311.0
 [^75]: Nouvelle teneur selon le ch. III de la LF du 30 sept. 2011, en vigueur depuis le 1er juil. 2012 (RO 2012 2575; FF 2010 5125 5151).
 [^76]: RS 363
-[^77]: Nouvelle teneur selon le ch. I 6 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
-[^78]: Nouvelle teneur selon le ch. I 6 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
-[^79]: Introduite par le ch. I 6 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
-[^80]: RS 935.61
-[^81]: RS 311.0
-[^82]: RS 281.1
-[^83]: RS 281.1
-[^84]: Nouvelle teneur selon l’annexe ch. II 3 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^85]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^86]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
-[^87]: RS 211.221.31
-[^88]: Nouvelle teneur selon le ch. II de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^89]: RS 514.51
-[^90]: RS 732.1
-[^91]: Erratum de la CdR de l’Ass. féd. du 19 sept. 2011, publié le 4 oct. 2011 (RO 2011 4487).
-[^92]: RS 812.121
-[^93]: RS 814.01
-[^94]: RS 946.202
-[^95]: Introduite par l’art. 34 ch. 2 de la LF du 17 juin 2011 sur l’encouragement du sport (RO 2012 3953; FF 2009 7401). Nouvelle teneur selon l’annexe ch. II 2 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^96]: RS 415.0
-[^97]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10). Introduit par le ch. II 4 de la LF du 28 sept. 2012 (RO 2013 1103;FF 2011 6329). Nouvelle teneur selon l’annexe ch. 4 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^98]: RS 958.1
-[^99]: Introduite par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^100]: RS 514.54
-[^101]: Introduite par l’annexe ch. 1 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
-[^102]: RS 812.21
-[^103]: Introduite par l’annexe ch. II 2 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^104]: RS 935.51
-[^105]: Introduite par l’annexe ch. II 3 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^106]: RS 121
-[^107]: RS 322.1
-[^108]: Introduit par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^109]: Introduit par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^77]: Nouvelle teneur selon l’annexe 1 ch. 5 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^78]: RS 363
+[^79]: Nouvelle teneur selon le ch. I 6 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
+[^80]: Nouvelle teneur selon le ch. I 6 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
+[^81]: Introduite par le ch. I 6 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
+[^82]: RS 935.61
+[^83]: RS 311.0
+[^84]: RS 281.1
+[^85]: RS 281.1
+[^86]: Nouvelle teneur selon l’annexe ch. II 3 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^87]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^88]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
+[^89]: RS 211.221.31
+[^90]: Nouvelle teneur selon le ch. II de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^91]: RS 514.51
+[^92]: RS 732.1
+[^93]: Erratum de la CdR de l’Ass. féd. du 19 sept. 2011, publié le 4 oct. 2011 (RO 2011 4487).
+[^94]: RS 812.121
+[^95]: RS 814.01
+[^96]: RS 946.202
+[^97]: Introduite par l’art. 34 ch. 2 de la LF du 17 juin 2011 sur l’encouragement du sport (RO 2012 3953; FF 2009 7401). Nouvelle teneur selon l’annexe ch. II 2 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^98]: RS 415.0
+[^99]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10). Introduit par le ch. II 4 de la LF du 28 sept. 2012 (RO 2013 1103;FF 2011 6329). Nouvelle teneur selon l’annexe ch. 4 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^100]: RS 958.1
+[^101]: Introduite par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^102]: RS 514.54
+[^103]: Introduite par l’annexe ch. 1 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
+[^104]: RS 812.21
+[^105]: Introduite par l’annexe ch. II 2 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^106]: RS 935.51
+[^107]: Introduite par l’annexe ch. II 3 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^108]: RS 121
+[^109]: RS 322.1
 [^110]: Introduit par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^111]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^112]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^111]: Introduit par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^112]: Introduit par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^113]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^114]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^115]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^116]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^117]: RS 311.0
-[^118]: RS 780.1
-[^119]: RS 780.1
-[^120]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^121]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^122]: RS 780.1
-[^123]: Introduit par l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales (RO 2010 3267;FF 2008 7371). Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^124]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^125]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^126]: Précédemment avant l’art. 286.
-[^127]: Introduit par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-[^128]: Nouvelle teneur selon l’annexe ch. II 3 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^129]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^130]: RS 142.20
-[^131]: RS 211.221.31
-[^132]: Nouvelle teneur selon le ch. II de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
-[^133]: RS 514.51
-[^134]: RS 732.1
-[^135]: Erratum de la CdR de l’Ass. féd. du 19 sept. 2011, publié le 4 oct. 2011 (RO 2011 4487).
-[^136]: RS 812.121
-[^137]: RS 946.202
-[^138]: Introduite par l’art. 34 ch. 2 de la LF du 17 juin 2011 sur l’encouragement du sport (RO 2012 3953; FF 2009 7401). Nouvelle teneur selon l’annexe ch. II 2 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^139]: RS 415.0
-[^140]: Introduite par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^141]: RS 514.54
-[^142]: Introduite par l’annexe ch. 1 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
-[^143]: RS 812.21
-[^144]: Introduite par l’annexe ch. II 2 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^145]: RS 935.51
-[^146]: Introduite par l’annexe ch.II 1 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
-[^147]: RS 121
-[^148]: RS 322.1
-[^149]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-[^150]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-[^151]: RS 812.121
-[^152]: Introduite par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-[^153]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^154]: Nouvelle teneur selon le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
-[^155]: Introduite par le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
-[^156]: RS 311.0
-[^157]: RS 311.0
-[^158]: Abrogée par l’annexe ch. 3 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^117]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^118]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^119]: RS 311.0
+[^120]: RS 780.1
+[^121]: RS 780.1
+[^122]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^123]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^124]: RS 780.1
+[^125]: Introduit par l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales (RO 2010 3267;FF 2008 7371). Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^126]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^127]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^128]: Précédemment avant l’art. 286.
+[^129]: Introduit par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+[^130]: Nouvelle teneur selon l’annexe ch. II 3 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^131]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^132]: RS 142.20
+[^133]: RS 211.221.31
+[^134]: Nouvelle teneur selon le ch. II de la LF du 16 mars 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 295; FF 2011 5495).
+[^135]: RS 514.51
+[^136]: RS 732.1
+[^137]: Erratum de la CdR de l’Ass. féd. du 19 sept. 2011, publié le 4 oct. 2011 (RO 2011 4487).
+[^138]: RS 812.121
+[^139]: RS 946.202
+[^140]: Introduite par l’art. 34 ch. 2 de la LF du 17 juin 2011 sur l’encouragement du sport (RO 2012 3953; FF 2009 7401). Nouvelle teneur selon l’annexe ch. II 2 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^141]: RS 415.0
+[^142]: Introduite par l’annexe ch. II 1 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^143]: RS 514.54
+[^144]: Introduite par l’annexe ch. 1 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
+[^145]: RS 812.21
+[^146]: Introduite par l’annexe ch. II 2 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^147]: RS 935.51
+[^148]: Introduite par l’annexe ch.II 1 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1er juil. 2021 (RO 2021 360; FF 2018 6469).
+[^149]: RS 121
+[^150]: RS 322.1
+[^151]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+[^152]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+[^153]: RS 812.121
+[^154]: Introduite par le ch. I de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+[^155]: Nouvelle teneur selon l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^156]: Nouvelle teneur selon le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
+[^157]: Introduite par le ch. I 3 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
+[^158]: RS 311.0
 [^159]: RS 311.0
-[^160]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^161]: Introduit par le ch. I de la LF du 25 sept. 2020 (Détention pour des motifs de sûreté dans le cadre d’une procédure ultérieure indépendante), en vigueur depuis le 1er mars 2021 (RO 2021 75; FF 2019 6351).
-[^162]: Introduit par le ch. I de la LF du 25 sept. 2020 (Détention pour des motifs de sûreté dans le cadre d’une procédure ultérieure indépendante), en vigueur depuis le 1er mars 2021 (RO 2021 75; FF 2019 6351).
-[^163]: RS 311.0
-[^164]: RS 311.0
+[^160]: Abrogée par l’annexe ch. 3 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^161]: RS 311.0
+[^162]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^163]: Introduit par le ch. I de la LF du 25 sept. 2020 (Détention pour des motifs de sûreté dans le cadre d’une procédure ultérieure indépendante), en vigueur depuis le 1er mars 2021 (RO 2021 75; FF 2019 6351).
+[^164]: Introduit par le ch. I de la LF du 25 sept. 2020 (Détention pour des motifs de sûreté dans le cadre d’une procédure ultérieure indépendante), en vigueur depuis le 1er mars 2021 (RO 2021 75; FF 2019 6351).
 [^165]: RS 311.0
-[^166]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et de l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^166]: RS 311.0
 [^167]: RS 311.0
-[^168]: RS 311.0
-[^169]: RS 0.101
-[^170]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
-[^171]: Abrogés par l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^172]: RS 311.0
-[^173]: RS 281.1
-[^174]: RS 281.1
-[^175]: Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-[^176]: ACF du 31 mars 2010
-[^177]: [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3]
-[^178]: [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
-[^179]: Les mod. peuvent être consultées au RO 2010 1881.
-[^180]: RS 312.5
-[^181]: La nouvelle LAVI est entrée en vigueur le 1er janv. 2009.
-[^182]: RS 322.1
+[^168]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et de l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^169]: RS 311.0
+[^170]: RS 311.0
+[^171]: RS 0.101
+[^172]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^173]: Abrogés par l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^174]: RS 311.0
+[^175]: RS 281.1
+[^176]: RS 281.1
+[^177]: Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+[^178]: ACF du 31 mars 2010
+[^179]: [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3]
+[^180]: [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
+[^181]: Les mod. peuvent être consultées au RO 2010 1881.
+[^182]: RS 312.5
+[^183]: La nouvelle LAVI est entrée en vigueur le 1er janv. 2009.
+[^184]: RS 322.1
