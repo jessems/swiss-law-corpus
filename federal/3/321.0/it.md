@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Codice penale militare del 13 giugno 1927 (CPM)"
 short: "CPM"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230101/it/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230101-it-xml-7.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230123/it/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230123-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Codice penale militare
 
-del 13 giugno 1927 (Stato 1° gennaio 2023)
+del 13 giugno 1927 (Stato 23 gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -3317,51 +3317,45 @@ Se una persona è accusata di più reati spettanti gli uni alla giurisdizione mi
 
 ## Capo quinto: ...
 
-### Casellario giudiziale
-
 ###### Art. 226[^347]
 
-<sup>1</sup> L’obbligo di prestare lavori di pubblica utilità secondo l’articolo 81 capoversi 3 o 4 nonché le pene disciplinari non sono iscritti nel casellario giudiziale.
+###### Art. 227[^348]
 
-<sup>2</sup> Per il resto, si applicano gli articoli 365–371 del CP[^348].
+## Capo sesto:[^349] Procedura di riabilitazione
 
-###### Art. 227[^349]
+###### Art. 228 a 232[^350]
 
-## Capo sesto:[^350] Procedura di riabilitazione
-
-###### Art. 228 a 232[^351]
-
-## Capo settimo:[^352] Grazia e amnistia[^353]
+## Capo settimo:[^351] Grazia e amnistia[^352]
 
 ### 1. Grazia
 
 #### Ammissibilità
 
-###### Art. 232a[^354]
+###### Art. 232a[^353]
 
 La grazia può essere accordata per tutte le pene pronunciate mediante sentenza passata in giudicato, salvo per le pene disciplinari.
 
 #### Competenza
 
-###### Art. 232b[^355]
+###### Art. 232b[^354]
 
 Per le sentenze pronunciate in applicazione del Codice penale militare, il diritto di grazia spetta:
 
 - a. al Consiglio federale nelle cause giudicate da un tribunale militare; se è stato nominato il generale, a quest’ultimo;
-- [tab] b.[^356] all’Assemblea federale nelle cause giudicate dal Tribunale penale federale;
+- [tab] b.[^355] all’Assemblea federale nelle cause giudicate dal Tribunale penale federale;
 - c. all’autorità competente del Cantone, nelle cause giudicate dalle autorità cantonali.
 
 #### Domanda di grazia
 
 ###### Art. 232c
 
-<sup>1</sup> La domanda di grazia può essere presentata dal condannato, dal suo rappresentante legale e, col consenso del condannato, dal difensore, dal coniuge o dal partner registrato.[^357]
+<sup>1</sup> La domanda di grazia può essere presentata dal condannato, dal suo rappresentante legale e, col consenso del condannato, dal difensore, dal coniuge o dal partner registrato.[^356]
 
 <sup>2</sup> Per crimini o delitti politici e per reati connessi con un crimine o un delitto politico, il Consiglio federale o il Governo cantonale può promuovere d’ufficio la procedura per la grazia.
 
 <sup>3</sup> L’autorità che pronuncia sulla grazia può decidere che una domanda respinta non deve essere ripresentata prima che sia trascorso un termine determinato.
 
-<sup>4</sup> …[^358]
+<sup>4</sup> …[^357]
 
 #### Effetti
 
@@ -3375,19 +3369,19 @@ Per le sentenze pronunciate in applicazione del Codice penale militare, il dirit
 
 ### 2. Amnistia
 
-###### Art. 232e[^359]
+###### Art. 232e[^358]
 
 <sup>1</sup> Nelle cause penali in cui si applica il presente Codice, l’Assemblea federale può concedere un’amnistia.
 
 <sup>2</sup> Con l’amnistia si esclude il perseguimento penale di determinati fatti o categorie di autori e si dispone il condono delle relative pene.
 
-## Capo ottavo: Disposizioni completive e finali[^360]
+## Capo ottavo: Disposizioni completive e finali[^359]
 
-###### Art. 233[^361]
+###### Art. 233[^360]
 
 ### Rimandi a disposizioni modificate o abrogate
 
-###### Art. 234[^362]
+###### Art. 234[^361]
 
 I rimandi a disposizioni modificate o abrogate dal presente Codice, contenuti in altri atti normativi della Confederazione, s’interpretano come rimandi alle corrispondenti disposizioni del nuovo diritto.
 
@@ -3397,8 +3391,8 @@ I rimandi a disposizioni modificate o abrogate dal presente Codice, contenuti in
 
 Sono riservate:
 
-- 1. le disposizioni penali dell’ordinanza del 7 dicembre 1925[^363] sui controlli militari, le disposizioni penali della legge federale del 28 giugno 1878[^364] sulla tassa d’esenzione del servizio militare e le altre disposizioni concernenti le contravvenzioni di polizia militare;
-- [tab] 2.[^365] le disposizioni disciplinari applicabili ai membri del Corpo delle guardie di confine.
+- 1. le disposizioni penali dell’ordinanza del 7 dicembre 1925[^362] sui controlli militari, le disposizioni penali della legge federale del 28 giugno 1878[^363] sulla tassa d’esenzione del servizio militare e le altre disposizioni concernenti le contravvenzioni di polizia militare;
+- [tab] 2.[^364] le disposizioni disciplinari applicabili ai membri del Corpo delle guardie di confine.
 
 ### Ordinamento del personale sottoposto al diritto penale militare
 
@@ -3408,7 +3402,7 @@ Sono riservate:
 
 <sup>2</sup> Ai funzionari, impiegati e operai sottoposti al diritto penale militare si applicano per analogia le disposizioni dei capi primo a quarto della parte seconda del libro primo del presente Codice.
 
-###### Art. 236a[^366]
+###### Art. 236a[^365]
 
 ### Entrata in vigore del Codice
 
@@ -3416,29 +3410,25 @@ Sono riservate:
 
 Il presente Codice entra in vigore il 1° gennaio 1928.
 
-# Disposizione finale della modifica del 23 marzo 1979[^367]
+# Disposizione finale della modifica del 23 marzo 1979[^366]
 
-<sup>1</sup> La relazione tra le nuove disposizioni e il diritto previgente è determinata dagli articoli 215, 216 numero 2 e 217 capoverso 2[^368].
+<sup>1</sup> La relazione tra le nuove disposizioni e il diritto previgente è determinata dagli articoli 215, 216 numero 2 e 217 capoverso 2[^367].
 
 <sup>2</sup> I militari contro cui è stata aperta un’istruzione preparatoria militare prima dell’entrata in vigore della presente legge rimangono, per il reato commesso, soggetti al diritto penale militare anche se secondo il nuovo diritto fosse applicabile il diritto penale ordinario.
 
-# Disposizioni finali della modifica del 21 marzo 2003[^369]
+# Disposizioni finali della modifica del 21 marzo 2003[^368]
 
 1. Esecuzione delle pene
 
-<sup>1</sup> L’articolo 40 è applicabile alla revoca della sospensione condizionale della pena ordinata secondo il diritto anteriore. Il giudice può, invece della pena detentiva, pronunciare una pena pecuniaria (art. 28–30) o ordinare un lavoro di pubblica utilità (art. 31–33).[^370]
+<sup>1</sup> L’articolo 40 è applicabile alla revoca della sospensione condizionale della pena ordinata secondo il diritto anteriore. Il giudice può, invece della pena detentiva, pronunciare una pena pecuniaria (art. 28–30) o ordinare un lavoro di pubblica utilità (art. 31–33).[^369]
 
-<sup>2</sup> Le pene accessorie dell’incapacità ad esercitare una carica o un ufficio (ex art. 38<sup>[^371]</sup>) e dell’espulsione (ex art. 40<sup>[^372]</sup>) sono soppresse con l’entrata in vigore della presente legge.
+<sup>2</sup> Le pene accessorie dell’incapacità ad esercitare una carica o un ufficio (ex art. 38<sup>[^370]</sup>) e dell’espulsione (ex art. 40<sup>[^371]</sup>) sono soppresse con l’entrata in vigore della presente legge.
 
-<sup>3</sup> Le disposizioni del Codice penale svizzero<sup>[^373]</sup> concernenti l’esecuzione delle pene detentive (art. 74–85, 91 e 92) nonché l’assistenza riabilitativa, le norme di condotta e l’assistenza sociale volontaria (art. 93–96) sono applicabili anche a chi è stato condannato secondo il diritto anteriore.
+<sup>3</sup> Le disposizioni del Codice penale svizzero<sup>[^372]</sup> concernenti l’esecuzione delle pene detentive (art. 74–85, 91 e 92) nonché l’assistenza riabilitativa, le norme di condotta e l’assistenza sociale volontaria (art. 93–96) sono applicabili anche a chi è stato condannato secondo il diritto anteriore.
 
-2. Casellario giudiziale
+2. ...[^373]
 
-<sup>1</sup> Le disposizioni del Codice penale svizzero concernenti il casellario giudiziale (art. 365–371) sono applicabili anche alle sentenze pronunciate in base al diritto anteriore.
-
-<sup>2</sup> Le iscrizioni cancellate secondo il diritto anteriore non figurano più su estratti del casellario giudiziale rilasciati a privati.[^374]
-
-# Disposizione transitoria della modifica del 19 giugno 2015[^375]
+# Disposizione transitoria della modifica del 19 giugno 2015[^374]
 
 Se, nei cinque anni prima del reato, l’autore è stato condannato secondo il diritto anteriore a una pena pecuniaria superiore a 180 aliquote giornaliere, l’esecuzione di una pena può essere sospesa (art. 36 cpv. 1) soltanto in presenza di circostanze particolarmente favorevoli.
 
@@ -3788,32 +3778,31 @@ Se, nei cinque anni prima del reato, l’autore è stato condannato secondo il d
 [^344]: Abrogato dal n. I 2 della LF del 23 mar. 1979, con effetto dal 1° gen. 1980 (RU 1979 1037; FF 1977 II 1).
 [^345]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
 [^346]: Abrogato dal n. I 2 della LF del 23 mar. 1979, con effetto dal 1° gen. 1980 (RU 1979 1037; FF 1977 II 1).
-[^347]: Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^348]: RS 311.0
-[^349]: Abrogato dal n. I della LF del 13 giu. 1941, con effetto dal 1° gen. 1942 (RU 57 1337; FF 1940 513).
-[^350]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^351]: Abrogati dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^352]: Introdotto dal n. II della LF del 13 giu. 1941, con effetto dal 1° gen. 1942 (RU 57 1337; FF 1940 513).
+[^347]: Abrogato dall’all. 1 n. 7 della LF del 17 giu. 2016 sul casellario giudiziale informatizzato VOSTRA, con effetto dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^348]: Abrogato dal n. I della LF del 13 giu. 1941, con effetto dal 1° gen. 1942 (RU 57 1337; FF 1940 513).
+[^349]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
+[^350]: Abrogati dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
+[^351]: Introdotto dal n. II della LF del 13 giu. 1941, con effetto dal 1° gen. 1942 (RU 57 1337; FF 1940 513).
+[^352]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
 [^353]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^354]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^355]: Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980 (RU 1979 1037; FF 1977 II 1).
-[^356]: Nuovo testo giusta l’all. n. 11 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
-[^357]: Nuovo testo giusta l’all. n. 22 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^358]: Abrogato dal n. I della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
-[^359]: Introdotto dal n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^360]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^361]: Abrogato dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^362]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^363]: [RU 41 769, 51 189. CS 5 385 art. 92 cpv. 1]. Ora: le disp. penali dell’O del 10 dic. 2004 sui controlli militari (RS 511.22).
-[^364]: [CS 5 151. RU 1959 2125 art. 48 cpv. 2 lett. a]. Ora: le disp. penali della LF del 12 giu. 1959 sulla tassa d’esenzione dall’obbligo militare (RS 661).
-[^365]: Nuovo testo giusta il n. II della LF del 3 ott. 2003 (Revisione dell’ordinamento disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
-[^366]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 15 lug. 1991 (RU 1991 1352; FF 1987 II 1100). Abrogato dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^367]: RU 1979 1037; FF 1977 II 1
-[^368]: Questi art. hanno ora un nuovo testo.
-[^369]: RU 2006 3389 3424; FF 1999 1669
-[^370]: Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^371]: RU 1975 55, 1979 1037
-[^372]: RU 1951 435 452
-[^373]: RS 311.0
-[^374]: Nuovo testo giusta il n. II della LF del 24 mar. 2006 (Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2007 (RU 2006 3539; FF 2005 4197).
-[^375]: RU 2016 1249; FF 2012 4181
+[^354]: Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980 (RU 1979 1037; FF 1977 II 1).
+[^355]: Nuovo testo giusta l’all. n. 11 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133 2131; FF 2001 3764).
+[^356]: Nuovo testo giusta l’all. n. 22 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^357]: Abrogato dal n. I della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
+[^358]: Introdotto dal n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
+[^359]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
+[^360]: Abrogato dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
+[^361]: Nuovo testo giusta il n. III della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
+[^362]: [RU 41 769, 51 189. CS 5 385 art. 92 cpv. 1]. Ora: le disp. penali dell’O del 10 dic. 2004 sui controlli militari (RS 511.22).
+[^363]: [CS 5 151. RU 1959 2125 art. 48 cpv. 2 lett. a]. Ora: le disp. penali della LF del 12 giu. 1959 sulla tassa d’esenzione dall’obbligo militare (RS 661).
+[^364]: Nuovo testo giusta il n. II della LF del 3 ott. 2003 (Revisione dell’ordinamento disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+[^365]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 15 lug. 1991 (RU 1991 1352; FF 1987 II 1100). Abrogato dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
+[^366]: RU 1979 1037; FF 1977 II 1
+[^367]: Questi art. hanno ora un nuovo testo.
+[^368]: RU 2006 3389 3424; FF 1999 1669
+[^369]: Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^370]: RU 1975 55, 1979 1037
+[^371]: RU 1951 435 452
+[^372]: RS 311.0
+[^373]: Abrogato dall’all. 1 n. 7 della LF del 17 giu. 2016 sul casellario giudiziale informatizzato VOSTRA, con effetto dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^374]: RU 2016 1249; FF 2012 4181

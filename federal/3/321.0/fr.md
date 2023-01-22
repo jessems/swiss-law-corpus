@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Code pénal militaire du 13 juin 1927 (CPM)"
 short: "CPM"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230101-fr-xml-7.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230123-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Code pénal militaire
 
 (CPM)
 
-du 13 juin 1927 (État le 1<sup>er</sup> janvier 2023)
+du 13 juin 1927 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -3333,53 +3333,47 @@ Lorsqu’une personne est inculpée de plusieurs infractions dont les unes sont 
 
 ###### Art. 225[^343]
 
-## Titre 5 Casier judiciaire[^344]
+## Titre 5 …
 
-### Casier judiciaire
+###### Art. 226[^344]
 
-###### Art. 226[^345]
+###### Art. 227[^345]
 
-<sup>1</sup> L’astreinte à un travail d’intérêt public au sens de l’art. 81, al. 3 ou 4, et les sanctions disciplinaires ne sont pas inscrites au casier judiciaire.
+## Titre 6 Procédure en réhabilitation[^346]
 
-<sup>2</sup> Au surplus, les art. 365 à 371 CP[^346] sont applicables.
+###### Art. 228 à 232[^347]
 
-###### Art. 227[^347]
-
-## Titre 6 Procédure en réhabilitation[^348]
-
-###### Art. 228 à 232[^349]
-
-## Titre 7[^350] Grâce et amnistie[^351]
+## Titre 7[^348] Grâce et amnistie[^349]
 
 ### 1. Grâce
 
-#### Principe<sup>[^352]</sup>
+#### Principe<sup>[^350]</sup>
 
 ###### Art. 232a
 
-La grâce peut être accordée pour toutes les peines prononcées par un jugement passé en force, sauf les sanctions[^353] disciplinaires.
+La grâce peut être accordée pour toutes les peines prononcées par un jugement passé en force, sauf les sanctions[^351] disciplinaires.
 
 #### Compétence
 
-###### Art. 232b[^354]
+###### Art. 232b[^352]
 
 Pour les jugements rendus en vertu du code pénal militaire, le droit de grâce appartient:
 
 - a. au Conseil fédéral ou, si un général a été élu, à celui-ci, dans les causes jugées par un tribunal militaire;
-- b.[^355] à l’Assemblée fédérale dans les causes jugées par le Tribunal pénal fédéral;
+- b.[^353] à l’Assemblée fédérale dans les causes jugées par le Tribunal pénal fédéral;
 - c. à l’autorité compétente du canton, dans les causes jugées par les autorités cantonales.
 
 #### Recours en grâce
 
 ###### Art. 232c
 
-<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.[^356]
+<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.[^354]
 
 <sup>2</sup> En matière de crimes ou délits politiques et d’infractions connexes avec un crime ou un délit politique, le Conseil fédéral ou le gouvernement cantonal peuvent ouvrir d’office une procédure en grâce.
 
 <sup>3</sup> L’autorité qui exerce le droit de grâce peut décider qu’un recours rejeté ne pourra pas être renouvelé avant l’expiration d’un délai déterminé.
 
-<sup>4</sup> …[^357]
+<sup>4</sup> …[^355]
 
 #### Effets
 
@@ -3393,19 +3387,19 @@ Pour les jugements rendus en vertu du code pénal militaire, le droit de grâce 
 
 ### 2. Amnistie
 
-###### Art. 232e[^358]
+###### Art. 232e[^356]
 
 <sup>1</sup> L’Assemblée fédérale peut accorder l’amnistie dans les affaires pénales auxquelles le présent code ou une autre loi fédérale s’appliquent.
 
 <sup>2</sup> L’amnistie exclut la poursuite de certaines infractions ou de certaines catégories d’auteurs et entraîne la remise des peines correspondantes.
 
-## Titre 8 Dispositions complémentaires et dispositions finales[^359]
+## Titre 8 Dispositions complémentaires et dispositions finales[^357]
 
-###### Art. 233[^360]
+###### Art. 233[^358]
 
 ### Renvoi à des dispositions abrogées
 
-###### Art. 234[^361]
+###### Art. 234[^359]
 
 Lorsqu’une prescription du droit fédéral renvoie à une disposition abrogée ou modifiée par le présent code, le renvoi s’applique à la disposition de ce code qui règle la matière.
 
@@ -3413,10 +3407,10 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition abrogée
 
 ###### Art. 235
 
-Sont réservées:[^362]
+Sont réservées:[^360]
 
-- 1. les dispositions pénales de l’ordonnance du 7 décembre 1925 sur les contrôles militaires[^363], celle de la loi fédérale du 28 juin 1878 sur la taxe d’exemption du service militaire[^364] et les autres dispositions concernant des contraventions de police militaire;
-- 2.[^365] les dispositions disciplinaires applicables aux membres du corps des gardes-frontière.
+- 1. les dispositions pénales de l’ordonnance du 7 décembre 1925 sur les contrôles militaires[^361], celle de la loi fédérale du 28 juin 1878 sur la taxe d’exemption du service militaire[^362] et les autres dispositions concernant des contraventions de police militaire;
+- 2.[^363] les dispositions disciplinaires applicables aux membres du corps des gardes-frontière.
 
 ### Statut du personnel soumis au droit pénal militaire
 
@@ -3426,7 +3420,7 @@ Sont réservées:[^362]
 
 <sup>2</sup> Les chap. 1 à 4 de la partie 2 du livre 1 du présent code leur sont applicables par analogie.
 
-###### Art. 236a[^366]
+###### Art. 236a[^364]
 
 ### Entrée en vigueur
 
@@ -3434,29 +3428,25 @@ Sont réservées:[^362]
 
 Le présent code entrera en vigueur le 1<sup>er</sup> janvier 1928.
 
-# Dispositions finales de la modification du 23 mars 1979[^367]
+# Dispositions finales de la modification du 23 mars 1979[^365]
 
-<sup>1</sup> La relation entre les dispositions nouvelles et la législation antérieure est régie par les art. 215, 216, ch. 2, et 217, al. 2[^368].
+<sup>1</sup> La relation entre les dispositions nouvelles et la législation antérieure est régie par les art. 215, 216, ch. 2, et 217, al. 2[^366].
 
 <sup>2</sup> Les militaires contre lesquels une enquête ordinaire militaire a été ouverte avant l’entrée en vigueur de cette loi restent soumis au droit pénal militaire pour l’infraction en cause, alors même qu’en vertu du nouveau droit ils seraient soumis au droit pénal ordinaire.
 
-# Dispositions finales de la modification du 21 mars 2003[^369]
+# Dispositions finales de la modification du 21 mars 2003[^367]
 
 1. Exécution des peines
 
-<sup>1</sup> L’art. 40 est applicable à la révocation du sursis accordé par un jugement prononcé en vertu de l’ancien droit. Le juge peut ordonner, en lieu et place de la peine privative de liberté, une peine pécuniaire (art. 28 à 30) ou un travail d’intérêt général (art. 31 à 33).[^370]
+<sup>1</sup> L’art. 40 est applicable à la révocation du sursis accordé par un jugement prononcé en vertu de l’ancien droit. Le juge peut ordonner, en lieu et place de la peine privative de liberté, une peine pécuniaire (art. 28 à 30) ou un travail d’intérêt général (art. 31 à 33).[^368]
 
-<sup>2</sup> Les peines accessoires que sont l’incapacité d’exercer une charge ou une fonction (art. 38 ancien[^371]) et l’expulsion en vertu d’un jugement pénal (art. 40 ancien[^372]) prononcées en vertu de l’ancien droit sont supprimées à l’entrée en vigueur de la présente modification.
+<sup>2</sup> Les peines accessoires que sont l’incapacité d’exercer une charge ou une fonction (art. 38 ancien[^369]) et l’expulsion en vertu d’un jugement pénal (art. 40 ancien[^370]) prononcées en vertu de l’ancien droit sont supprimées à l’entrée en vigueur de la présente modification.
 
-<sup>3</sup> Les dispositions du CP[^373] relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92 CP), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93 à 96 CP) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
+<sup>3</sup> Les dispositions du CP[^371] relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92 CP), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93 à 96 CP) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
 
-2. Casier judiciaire
+2. …[^372]
 
-<sup>1</sup> Les dispositions du CP relatives au casier judiciaire (art. 365 à 371 CP) s’appliquent également aux jugements prononcés en vertu de l’ancien droit.
-
-<sup>2</sup> Les inscriptions radiées en vertu de l’ancien droit n’apparaissent plus dans les extraits du casier judiciaire destinés aux particuliers.[^374]
-
-# Disposition transitoire de la modification du 19 juin 2015[^375]
+# Disposition transitoire de la modification du 19 juin 2015[^373]
 
 Il ne peut y avoir de sursis à l’exécution d’une peine (art. 36, al. 1) qu’en cas de circonstances particulièrement favorables si, durant les cinq ans qui précèdent l’infraction, l’auteur a été condamné à une peine pécuniaire de plus de 180 jours-amende en vertu de l’ancien droit.
 
@@ -3803,35 +3793,33 @@ Il ne peut y avoir de sursis à l’exécution d’une peine (art. 36, al. 1) qu
 [^341]: Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
 [^342]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 [^343]: Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
-[^344]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^345]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^346]: RS 311.0
-[^347]: Abrogé par le ch. I de la LF du 13 juin 1941, avec effet au 1er janv. 1942 (RO 57 1301; FF 1940 1021).
-[^348]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^349]: Abrogés par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^350]: Introduit par le ch. II de la LF du 13 juin 1941 , en vigueur depuis le 1er janv. 1942 (RO 57 1301; FF 1940 1021).
-[^351]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^352]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^353]: Nouveau terme selon le ch. I 1 al. 3 de la LF du 23 mars 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
-[^354]: Nouvelle teneur selon le ch. I 2 de la LF du 23 mars 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
-[^355]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
-[^356]: Nouvelle teneur selon l’annexe ch. 22 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^357]: Abrogé par le ch. I de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
-[^358]: Introduit par le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^359]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^360]: Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^361]: Abrogé par le ch. I 2 de la LF du 23 mars 1979 (RO 1979 1037; FF 1977 II 1). Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^362]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^363]: [RO 41 777, 51 175. RS 5 404 art. 92 al. 1]. Actuellement «les dispositions pénales de l’O du 10 déc. 2004» (RS 511.22).
-[^364]: [RS 5 156. RO 1959 2097 art. 48 al. 2 let. a]. Actuellement «les dispositions pénales de la LF du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir» (RS 661).
-[^365]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^366]: Introduit par le ch. I de la LF du 5 oct. 1990 (RO 1991 1352; FF 1987 II 1335). Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
-[^367]: RO 1979 1037; FF 1977 II 1
-[^368]: Les art. 215 et 216 ont actuellement une nouvelle teneur et l’art. 217 est abrogé.
-[^369]: RO 2006 3389; FF 1999 1787
-[^370]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^371]: RO 1975 55, 1979 1037
-[^372]: RO 1951 439
-[^373]: RS 311.0
-[^374]: Nouvelle teneur selon le ch. II de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1er janv. 2007 (RO 2006 3539; FF 2005 4425)
-[^375]: RO 2016 1249; FF 2012 4385
+[^344]: Abrogé par l’annexe 1 ch. 7 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^345]: Abrogé par le ch. I de la LF du 13 juin 1941, avec effet au 1er janv. 1942 (RO 57 1301; FF 1940 1021).
+[^346]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^347]: Abrogés par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^348]: Introduit par le ch. II de la LF du 13 juin 1941 , en vigueur depuis le 1er janv. 1942 (RO 57 1301; FF 1940 1021).
+[^349]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^350]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^351]: Nouveau terme selon le ch. I 1 al. 3 de la LF du 23 mars 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
+[^352]: Nouvelle teneur selon le ch. I 2 de la LF du 23 mars 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
+[^353]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+[^354]: Nouvelle teneur selon l’annexe ch. 22 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^355]: Abrogé par le ch. I de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
+[^356]: Introduit par le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^357]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^358]: Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^359]: Abrogé par le ch. I 2 de la LF du 23 mars 1979 (RO 1979 1037; FF 1977 II 1). Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^360]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^361]: [RO 41 777, 51 175. RS 5 404 art. 92 al. 1]. Actuellement «les dispositions pénales de l’O du 10 déc. 2004» (RS 511.22).
+[^362]: [RS 5 156. RO 1959 2097 art. 48 al. 2 let. a]. Actuellement «les dispositions pénales de la LF du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir» (RS 661).
+[^363]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^364]: Introduit par le ch. I de la LF du 5 oct. 1990 (RO 1991 1352; FF 1987 II 1335). Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+[^365]: RO 1979 1037; FF 1977 II 1
+[^366]: Les art. 215 et 216 ont actuellement une nouvelle teneur et l’art. 217 est abrogé.
+[^367]: RO 2006 3389; FF 1999 1787
+[^368]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^369]: RO 1975 55, 1979 1037
+[^370]: RO 1951 439
+[^371]: RS 311.0
+[^372]: Abrogé par l’annexe 1 ch. 7 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^373]: RO 2016 1249; FF 2012 4385
