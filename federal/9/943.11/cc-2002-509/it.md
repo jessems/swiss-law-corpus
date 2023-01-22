@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordinanza del 4 settembre 2002 sul commercio ambulante (OCAmb)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-509-20220101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2002-509-20230123-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul commercio ambulante
 
 (OCAmb)[^1]
 
-del 4 settembre 2002 (Stato 1° gennaio 2022)
+del 4 settembre 2002 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -82,9 +82,9 @@ I documenti previsti nell’articolo 4 capoverso 2 della legge federale devono s
 
 - a. l’estratto del registro di commercio deve essere stato rilasciato nel corso degli ultimi tre mesi;
 - b. il documento di identità può essere presentato in forma di passaporto valido, nella licenza di condurre o nella carta d’identità valida; nella procedura di domanda scritta è sufficiente una fotocopia dei documenti menzionati;
-- c. l’estratto del casellario giudiziale deve essere stato rilasciato nel corso dell’ultimo mese;
+- c.[^9] l’estratto per privati del casellario giudiziale informatizzato VOSTRA deve essere stato rilasciato nel corso dell’ultimo mese;
 - d. l’attestato di domicilio deve essere stato rilasciato nel corso degli ultimi <br> 12 mesi;
-- e.[^9] il richiedente deve presentare l’autorizzazione scritta del titolare del diritto di utilizzazione del fondo in questione se prevede concretamente, al momento della domanda, di parcheggiare il proprio veicolo durante la notte nell’ambito della sua attività di commercio ambulante. Se il parcheggio è previsto in aree di sosta o di transito ufficiali, decade l’obbligo di presentare l’autorizzazione scritta.
+- e.[^10] il richiedente deve presentare l’autorizzazione scritta del titolare del diritto di utilizzazione del fondo in questione se prevede concretamente, al momento della domanda, di parcheggiare il proprio veicolo durante la notte nell’ambito della sua attività di commercio ambulante. Se il parcheggio è previsto in aree di sosta o di transito ufficiali, decade l’obbligo di presentare l’autorizzazione scritta.
 
 <sup>2</sup> La domanda deve essere corredata di due fotografie formato passaporto recenti del commerciante ambulante.
 
@@ -94,7 +94,7 @@ I documenti previsti nell’articolo 4 capoverso 2 della legge federale devono s
 
 <sup>1</sup> Se la domanda non è compilata correttamente o è incompleta, l’autorità cantonale competente oppure l’impresa o l’associazione di categoria ai sensi della sezione 3 può respingerla affinché sia rettificata o completata.
 
-<sup>2</sup> L’autorità cantonale competente chiede un preavviso alla Segreteria di Stato dell’economia (SECO)[^10] se, sulla base dell’esame dell’estratto del casellario giudiziale, entra in linea di conto un rifiuto dell’autorizzazione in virtù dell’articolo 4 capoverso 1 della legge federale. A tal fine l’autorità cantonale trasmette senza indugio alla SECO la domanda di autorizzazione e l’estratto del casellario giudiziale, comunicando la data in cui il richiedente intende iniziare l’attività.
+<sup>2</sup> L’autorità cantonale competente chiede un preavviso alla Segreteria di Stato dell’economia (SECO) se, sulla base dell’esame dell’estratto per privati del casellario giudiziale informatizzato VOSTRA entra in linea di conto un rifiuto dell’autorizzazione in virtù dell’articolo 4 capoverso 1 della legge federale. A tal fine l’autorità cantonale trasmette senza indugio alla SECO la domanda di autorizzazione e l’estratto per privati, comunicando la data in cui il richiedente intende iniziare l’attività.[^11]
 
 <sup>3</sup> Prima di dare il suo preavviso, la SECO può consultare presso le autorità giudiziarie competenti i documenti penali del richiedente. Dopo di che comunica immediatamente il suo preavviso motivato all’autorità cantonale.
 
@@ -106,13 +106,13 @@ I documenti previsti nell’articolo 4 capoverso 2 della legge federale devono s
 
 <sup>3</sup> Nel caso di commercianti ambulanti stranieri che soggiornano o sono domiciliati all’estero, l’autorità cantonale può adeguare la durata di validità dell’autorizzazione in funzione della legislazione sugli stranieri applicabile.
 
-###### Art. 10[^11] Rifiuto dell’autorizzazione
+###### Art. 10[^12] Rifiuto dell’autorizzazione
 
 <sup>1</sup> L’autorità cantonale rifiuta l’autorizzazione se le condizioni per il rilascio secondo l’articolo 4 capoverso 1 della legge federale non sono soddisfatte o se nei due anni precedenti la domanda il richiedente ha gravemente perturbato l’ordine pubblico (art. 4 cpv. 3<sup>bis</sup> della legge federale).
 
 <sup>2</sup> Si è in presenza di una perturbazione grave in particolare quando il commerciante ambulante, nell’ambito della sua attività, occupa illegalmente un fondo pubblico o privato arrecando gravi danni al proprietario.
 
-###### Art. 10a[^12] Revoca dell’autorizzazione
+###### Art. 10a[^13] Revoca dell’autorizzazione
 
 <sup>1</sup>
 
@@ -136,9 +136,9 @@ L’autorità cantonale revoca l’autorizzazione al commerciante ambulante esig
 
 <sup>3</sup> La SECO è competente per l’uniformità della tessera di legittimazione.
 
-###### Art. 12[^13] Obblighi dei commercianti ambulanti
+###### Art. 12[^14] Obblighi dei commercianti ambulanti
 
-<sup>1</sup> Durante l’esercizio dell’attività il commerciante ambulante deve avere con sé la tessera di legittimazione rilasciata a suo nome. Su richiesta, deve presentarla alla clientela e agli organi preposti al controllo; ciò vale anche per i controlli effettuati dall’Ufficio federale della dogana e della sicurezza dei confini[^14] in virtù dell’articolo 100 della legge del 18 marzo 2005[^15] sulle dogane.[^16]
+<sup>1</sup> Durante l’esercizio dell’attività il commerciante ambulante deve avere con sé la tessera di legittimazione rilasciata a suo nome. Su richiesta, deve presentarla alla clientela e agli organi preposti al controllo; ciò vale anche per i controlli effettuati dall’Ufficio federale della dogana e della sicurezza dei confini[^15] in virtù dell’articolo 100 della legge del 18 marzo 2005[^16] sulle dogane.[^17]
 
 <sup>2</sup> Nell’ambito delle sue attività commerciali il commerciante ambulante può utilizzare la tessera di legittimazione solo nei confronti dei consumatori.
 
@@ -174,7 +174,7 @@ Le imprese e le associazioni di categoria abilitate:
 - a. rilasciano la tessera di legittimazione direttamente ai propri dipendenti, soci o dipendenti di questi ultimi;
 - b. rinnovano la tessera di legittimazione.
 
-<sup>2</sup> Se entra in linea di conto un rifiuto del rilascio in virtù dell’articolo 4 capoverso 1 della legge federale, le imprese o le associazioni di categoria abilitate trasmettono il modulo di domanda e l’estratto del casellario giudiziale della persona interessata all’autorità cantonale competente. Quest’ultima li inoltra alla SECO.
+<sup>2</sup> Se entra in linea di conto un rifiuto del rilascio in virtù dell’articolo 4 capoverso 1 della legge federale, le imprese o le associazioni di categoria abilitate trasmettono il modulo di domanda e l’estratto per privati del casellario giudiziale informatizzato VOSTRA della persona interessata all’autorità cantonale competente. Quest’ultima li inoltra alla SECO.[^18]
 
 <sup>3</sup> Esse rilasciano le tessere di legittimazione conformemente ai requisiti di cui all’articolo 11.
 
@@ -183,7 +183,7 @@ Le imprese e le associazioni di categoria abilitate:
 Entro sette giorni dalla consegna o dal rinnovo della tessera di legittimazione, esse inviano all’autorità cantonale competente:
 
 - a. una copia del modulo di domanda del commerciante ambulante;
-- b. una copia dell’estratto del casellario giudiziale del commerciante ambulante;
+- b.[^19] una copia dell’estratto per privati del commerciante ambulante;
 - c. una copia della tessera di legittimazione rilasciata o rinnovata.
 
 ###### Art. 16 Revoca della tessera di legittimazione da parte delle imprese <br>e delle associazioni di categoria abilitate
@@ -194,7 +194,7 @@ Entro sette giorni dalla consegna o dal rinnovo della tessera di legittimazione,
 
 ###### Art. 17 Compiti dell’autorità cantonale competente
 
-<sup>1</sup> L’autorità cantonale competente controlla per sondaggio se le imprese e associazioni di categoria abilitate soddisfano le condizioni legali. A tale scopo controlla periodicamente le copie degli estratti del casellario giudiziale e delle tessere di legittimazione.
+<sup>1</sup> L’autorità cantonale competente controlla per sondaggio se le imprese e associazioni di categoria abilitate soddisfano le condizioni legali. A tale scopo controlla periodicamente le copie degli estratti per privati del casellario giudiziale informatizzato VOSTRA e delle tessere di legittimazione.[^20]
 
 <sup>2</sup> Può revocare direttamente la tessera di legittimazione a singoli commercianti ambulanti, se le condizioni di cui all’articolo 10 della legge federale sono adempiute.
 
@@ -235,7 +235,7 @@ I documenti previsti nell’articolo 5 capoverso 2 della legge federale devono s
 
 <sup>2</sup> L’attestato di sicurezza deve essere rinnovato con la periodicità specificata nell’allegato 2. Esso è parimenti rinnovato qualora siano effettuate modifiche essenziali all’impianto.
 
-<sup>2bis</sup> La durata di validità degli attestati di sicurezza rilasciati prima dell’entrata in vigore della presente disposizione è prolungata automaticamente di sei mesi.[^17]
+<sup>2bis</sup> La durata di validità degli attestati di sicurezza rilasciati prima dell’entrata in vigore della presente disposizione è prolungata automaticamente di sei mesi.[^21]
 
 <sup>3</sup>
 
@@ -247,7 +247,7 @@ Non occorre presentare un attestato di sicurezza per:
 - d. palcoscenici con una superficie al suolo inferiore a 100 m<sup>2</sup>;
 - e. palchi di altezza inferiore a un metro;
 - f. tettoie di altezza inferiore a cinque metri;
-- g.[^18]
+- g.[^22]
   impianti gonfiabili, tranne nei casi in cui:
   - 1. la parte accessibile dell’impianto ha un’altezza superiore ai cinque metri,
   - 2. l’impianto dispone di un settore coperto che dista dall’uscita più di tre metri, o più di dieci metri qualora l’abbassamento del settore coperto sia impedito da un’apposita costruzione.
@@ -258,8 +258,8 @@ Non occorre presentare un attestato di sicurezza per:
 
 L’organismo d’ispezione deve:
 
-- a. essere accreditato dal Servizio d’accreditamento svizzero (SAS) conformemente all’ordinanza del 17 giugno 1996[^19] sull’accreditamento e sulla designazione;
-- [tab] a<sup>bis</sup>.[^20] essere accreditato, per i tipi di impianti di cui all’allegato 2, da un servizio d’accreditamento estero equivalente al SAS, in particolare dal servizio d’accreditamento tedesco (DAkkS[^21]), francese (Cofrac[^22]), austriaco (AA[^23]) o italiano (Accredia[^24]);
+- a. essere accreditato dal Servizio d’accreditamento svizzero (SAS) conformemente all’ordinanza del 17 giugno 1996[^23] sull’accreditamento e sulla designazione;
+- a<sup>bis</sup>.[^24] essere accreditato, per i tipi di impianti di cui all’allegato 2, da un servizio d’accreditamento estero equivalente al SAS, in particolare dal servizio d’accreditamento tedesco (DAkkS[^25]), francese (Cofrac[^26]), austriaco (AA[^27]) o italiano (Accredia[^28]);
 - b. essere riconosciuto dalla Svizzera nell’ambito di un accordo internazionale; o
 - c. essere abilitato o riconosciuto ad altro titolo dal diritto federale.
 
@@ -288,9 +288,9 @@ L’organismo d’ispezione iscrive nel registro di controllo o nel registro d�
 - f. data in cui deve essere rinnovato l’attestato di sicurezza;
 - g. disposizioni accessorie quali oneri o eccezioni.
 
-<sup>4</sup> L’organismo d’ispezione comunica alla SECO i casi in cui in sede di controllo è risultato che un impianto non adempie o non adempie più i requisiti di sicurezza.[^25]
+<sup>4</sup> L’organismo d’ispezione comunica alla SECO i casi in cui in sede di controllo è risultato che un impianto non adempie o non adempie più i requisiti di sicurezza.[^29]
 
-<sup>5</sup> La SECO è autorizzata a emanare istruzioni sul rilascio dell’attestato di sicurezza.[^26]
+<sup>5</sup> La SECO è autorizzata a emanare istruzioni sul rilascio dell’attestato di sicurezza.[^30]
 
 ###### Art. 24 Attestato di assicurazione responsabilità civile sufficiente
 
@@ -330,9 +330,9 @@ Oltre a presentare la domanda, il richiedente deve dimostrare di avere stipulato
 
 <sup>5</sup> La SECO sorveglia l’esecuzione della legge federale e della presente ordinanza. È autorizzata a emanare istruzioni e circolari destinate ai Cantoni e a esigere dagli stessi informazioni e documenti, ai fini di un’esecuzione uniforme. Fattura ai Cantoni il materiale ad essi fornito per la consegna della tessera di legittimazione.
 
-###### Art. 27 Estratti del casellario giudiziale dei commercianti ambulanti
+###### Art. 27[^31] Estratti del casellario giudiziale dei commercianti ambulanti
 
-Se vi sono indizi che le condizioni legali non sono più adempiute, l’autorità cantonale competente può ingiungere alla persona interessata di presentare un estratto attuale del casellario giudiziale.
+Se vi sono indizi che le condizioni legali non sono più adempiute, l’autorità cantonale competente può ingiungere alla persona interessata di presentare un estratto per privati aggiornato del casellario giudiziale informatizzato VOSTRA.
 
 ###### Art. 28 Tasse
 
@@ -362,13 +362,13 @@ Per il rilascio, il rifiuto o la revoca dell’abilitazione a imprese e associaz
 
 <sup>1</sup> La SECO, le autorità cantonali competenti e le imprese e associazioni di categoria abilitate sono responsabili della sicurezza dei dati personali da essi trattati. Essi adottano, nel proprio ambito, le misure organizzative e tecniche atte a garantire la sicurezza dei dati personali.
 
-<sup>2</sup> I dati personali devono essere distrutti al più tardi dieci anni dopo il loro rilevamento. Sono salve le disposizioni della legge federale del 26 giugno 1998[^27] sull’archiviazione o delle leggi cantonali in materia di archiviazione.
+<sup>2</sup> I dati personali devono essere distrutti al più tardi dieci anni dopo il loro rilevamento. Sono salve le disposizioni della legge federale del 26 giugno 1998[^32] sull’archiviazione o delle leggi cantonali in materia di archiviazione.
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 30 Tessera internazionale di legittimazione industriale per viaggiatori grossisti
 
-<sup>1</sup> Le imprese iscritte nel registro di commercio svizzero che desiderano, per i propri viaggiatori grossisti, una tessera internazionale di legittimazione industriale ai sensi della Convenzione internazionale del 3 novembre 1923[^28] per la semplificazione delle formalità doganali possono ottenerla presentando una domanda scritta alla SECO.
+<sup>1</sup> Le imprese iscritte nel registro di commercio svizzero che desiderano, per i propri viaggiatori grossisti, una tessera internazionale di legittimazione industriale ai sensi della Convenzione internazionale del 3 novembre 1923[^33] per la semplificazione delle formalità doganali possono ottenerla presentando una domanda scritta alla SECO.
 
 <sup>2</sup> Sono considerati viaggiatori grossisti le persone che si procurano ordinazioni di merci da commercianti, imprese o amministrazioni pubbliche o private che rivenderanno le merci o le utilizzeranno nell’esercizio della propria attività.
 
@@ -385,9 +385,9 @@ Per il rilascio, il rifiuto o la revoca dell’abilitazione a imprese e associaz
 L’attestato di sicurezza ai sensi dell’articolo 21 deve essere presentato per la prima volta entro i seguenti termini:
 
 - a. per gli impianti di baracconisti: entro il 31 dicembre 2004;
-- b. per gli impianti degli impresari circensi: entro il 31 dicembre 2005.[^29]
+- b. per gli impianti degli impresari circensi: entro il 31 dicembre 2005.[^34]
 
-<sup>2bis</sup> Fino al momento della prima presentazione dell’attestato di cui all’articolo 21, la prova della sicurezza è retta dalle disposizioni cantonali vigenti.[^30]
+<sup>2bis</sup> Fino al momento della prima presentazione dell’attestato di cui all’articolo 21, la prova della sicurezza è retta dalle disposizioni cantonali vigenti.[^35]
 
 <sup>3</sup>
 
@@ -395,15 +395,15 @@ Per gli impianti che non dispongono di un registro di controllo o di un registro
 
 - a. per gli impianti delle categorie 1 e 2 di cui all’allegato 2: entro il 31 dicembre 2005;
 - b. per gli impianti della categoria 3 di cui all’allegato 2: entro il 31 dicembre 2007;
-- c. per gli impianti della categoria 4 di cui all’allegato 2: entro il 31 dicembre 2010.[^31]
+- c. per gli impianti della categoria 4 di cui all’allegato 2: entro il 31 dicembre 2010.[^36]
 
 <sup>4</sup> Fino all’allestimento del registro d’ispezione di cui al capoverso 3, la sicurezza degli impianti è esaminata annualmente da un organismo d’ispezione unicamente sulla base di un controllo a vista. L’attestato di sicurezza è rilasciato in un documento contenente i dati menzionati nell’articolo 23 capoverso 3.
 
-<sup>5</sup> Gli impianti dei baracconisti e i tendoni da circo messi per la prima volta in circolazione in Svizzera devono disporre dal 1° gennaio 2005 di un registro di controllo.[^32]
+<sup>5</sup> Gli impianti dei baracconisti e i tendoni da circo messi per la prima volta in circolazione in Svizzera devono disporre dal 1° gennaio 2005 di un registro di controllo.[^37]
 
 ###### Art. 32 Abrogazione del diritto previgente
 
-Il regolamento d’esecuzione del 5 giugno 1931[^33] della legge federale sui viaggiatori di commercio è abrogato.
+Il regolamento d’esecuzione del 5 giugno 1931[^38] della legge federale sui viaggiatori di commercio è abrogato.
 
 ###### Art. 33 Entrata in vigore
 
@@ -420,7 +420,7 @@ Allegato 1
 Le merci seguenti non possono essere vendute da commercianti <br>ambulanti:
 
 - a. apparecchiature mediche la cui utilizzazione comporta rischi per la salute;
-- b. dispositivi medico-diagnostici in vitro ai sensi dell’ordinanza del 17 ottobre 2001[^34] relativa ai dispositivi medici;
+- b. dispositivi medico-diagnostici in vitro ai sensi dell’ordinanza del 17 ottobre 2001[^39] relativa ai dispositivi medici;
 - c. armi, parti essenziali di armi, munizioni e elementi di munizioni nonché <br> oggetti che, a causa del loro aspetto, possono essere scambiati per armi vere, come armi ad aria compressa, armi a base di CO<sub>2</sub>, imitazioni di armi, scacciacani e Soft Air Gun;
 - d. bevande contenenti alcol; sono tuttavia autorizzate la raccolta di ordinazioni per bevande fermentate e la raccolta di ordinazioni e la vendita di bevande fermentate sul mercato.
 
@@ -428,13 +428,13 @@ Le merci seguenti non possono essere vendute da commercianti <br>ambulanti:
 
 La vendita delle merci seguenti da parte di commercianti ambulanti è limitata o esclusa in virtù di altre disposizioni del diritto federale:
 
-- a. lavori di metalli preziosi, plurimetalli, lavori placcati e imitazioni in virtù dell’articolo 23 della legge del 20 giugno 1933[^35] sul controllo dei metalli preziosi;
-- b. biglietti di lotterie in virtù degli articoli 9 e 40 della legge federale dell’8 giugno 1923[^36] concernente le lotterie e le scommesse professionalmente organizzate;
-- c. esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 1977[^37] sugli esplosivi;
+- a. lavori di metalli preziosi, plurimetalli, lavori placcati e imitazioni in virtù dell’articolo 23 della legge del 20 giugno 1933[^40] sul controllo dei metalli preziosi;
+- b. biglietti di lotterie in virtù degli articoli 9 e 40 della legge federale dell’8 giugno 1923[^41] concernente le lotterie e le scommesse professionalmente organizzate;
+- c. esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 1977[^42] sugli esplosivi;
 - d. ...
-- e. medicamenti delle categorie di consegna A, B, C e D in virtù dell’articolo 23 della legge del 15 dicembre 2000[^38] sugli agenti terapeutici;
-- f. uova da consumo in virtù dell’articolo 5 dell’ordinanza del 7 dicembre 1998[^39] sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 1999[^40] sulle dichiarazioni agricole e all’occorrenza <br> altri prodotti agricoli soggetti all’obbligo di dichiarazione in virtù dell’articolo 11 della legge del 29 aprile 1998[^41] sull’agricoltura;
-- g. animali in virtù dellʼarticolo 21 della legge del 1° luglio 1966[^42] sulle epizoozie.
+- e. medicamenti delle categorie di consegna A, B, C e D in virtù dell’articolo 23 della legge del 15 dicembre 2000[^43] sugli agenti terapeutici;
+- f. uova da consumo in virtù dell’articolo 5 dell’ordinanza del 7 dicembre 1998[^44] sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 1999[^45] sulle dichiarazioni agricole e all’occorrenza <br> altri prodotti agricoli soggetti all’obbligo di dichiarazione in virtù dell’articolo 11 della legge del 29 aprile 1998[^46] sull’agricoltura;
+- g. animali in virtù dellʼarticolo 21 della legge del 1° luglio 1966[^47] sulle epizoozie.
 
 Allegato 2
 
@@ -482,37 +482,42 @@ Allegato 3
 [^6]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
 [^7]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
 [^8]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^9]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^12]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^13]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^14]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^15]: RS 631.0
-[^16]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^17]: Introdotto dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
-[^18]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^19]: RS 946.512
-[^20]: Introdotta dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
-[^21]: Deutsche Akkreditierungsstelle
-[^22]: Comité français d’accréditation
-[^23]: Akkreditierung Austria
-[^24]: Ente Italiano di Accreditamento
-[^25]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^26]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^27]: RS 152.1
-[^28]: RS 0.631.121.1
-[^29]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^30]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^31]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^32]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^33]: [CS 10 221; RU 1956 1240 art. 2, 1982 701 n. II, 1997 1311, 2000 187 art. 22 cpv. 1 n. 26].
-[^34]: RS 812.213
-[^35]: RS 941.31
-[^36]: [CS 10 247; RU 2006 2197 all. n. 132, 2008 3437 n. II 54, 2010 1881 all. 1 n. II 31. RU 2018 5103 all. n. I 1]. Vedi ora la LF del 29 set. 2017 sui giochi in denaro (LGD) (RS 935.51).
-[^37]: RS 941.41
-[^38]: RS 812.21
-[^39]: [RU 1999 126, 2001 2513, 2002 2841. RU 2003 4947 art. 11]. Vedi ora: l’art. 4 dell’O del 26 nov. 2003 (RS 916.371).
-[^40]: [RU 1999 2854. RU 2003 4957 art. 15]. Vedi ora: l’O del 26 nov. 2003 (RS 916.51).
-[^41]: RS 910.1
-[^42]: RS 916.40
+[^9]: Nuovo testo giusta l’all. 10 n. II 28 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^10]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^11]: Nuovo testo giusta l’all. 10 n. II 28 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^12]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^13]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^14]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^15]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^16]: RS 631.0
+[^17]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^18]: Nuovo testo giusta l’all. 10 n. II 28 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^19]: Nuovo testo giusta l’all. 10 n. II 28 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^20]: Nuovo testo giusta l’all. 10 n. II 28 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^21]: Introdotto dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
+[^22]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^23]: RS 946.512
+[^24]: Introdotta dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
+[^25]: Deutsche Akkreditierungsstelle
+[^26]: Comité français d’accréditation
+[^27]: Akkreditierung Austria
+[^28]: Ente Italiano di Accreditamento
+[^29]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^30]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^31]: Nuovo testo giusta l’all. 10 n. II 28 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^32]: RS 152.1
+[^33]: RS 0.631.121.1
+[^34]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[^35]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[^36]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[^37]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[^38]: [CS 10 221; RU 1956 1240 art. 2, 1982 701 n. II, 1997 1311, 2000 187 art. 22 cpv. 1 n. 26].
+[^39]: RS 812.213
+[^40]: RS 941.31
+[^41]: [CS 10 247; RU 2006 2197 all. n. 132, 2008 3437 n. II 54, 2010 1881 all. 1 n. II 31. RU 2018 5103 all. n. I 1]. Vedi ora la LF del 29 set. 2017 sui giochi in denaro (LGD) (RS 935.51).
+[^42]: RS 941.41
+[^43]: RS 812.21
+[^44]: [RU 1999 126, 2001 2513, 2002 2841. RU 2003 4947 art. 11]. Vedi ora: l’art. 4 dell’O del 26 nov. 2003 (RS 916.371).
+[^45]: [RU 1999 2854. RU 2003 4957 art. 15]. Vedi ora: l’O del 26 nov. 2003 (RS 916.51).
+[^46]: RS 910.1
+[^47]: RS 916.40
