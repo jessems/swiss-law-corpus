@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)"
 short: "JStG"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2006-551-20190701-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2006-551-20230123-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Jugendstrafrecht
 
 (Jugendstrafgesetz, JStG)
 
-vom 20. Juni 2003 (Stand am 1. Juli 2019)
+vom 20. Juni 2003 (Stand am 23. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -54,7 +54,7 @@ Ergänzend zu diesem Gesetz sind die folgenden Bestimmungen des StGB sinngemäss
 - l. Artikel 110 (Begriffe);
 - m. die Artikel 111–332 (Zweites Buch: Besondere Bestimmungen);
 - n.[^8] die Artikel 333–392 (Drittes Buch: Einführung und Anwendung des Gesetzes), mit Ausnahme der Artikel 380 (Kostentragung), 387 Absatz 1 Buchstabe d und 2 (Ergänzende Bestimmungen des Bundesrates) und 388 Absatz 3 (Vollzug früherer Urteile);
-- o. Ziffer 3 der Übergangsbestimmungen der Änderung vom 13. Dezember 2002[^9] (Strafregister).
+- o.[^9] …
 
 <sup>3</sup> Bei der Anwendung dieser Bestimmungen des StGB müssen die Grundsätze nach Artikel 2 beachtet sowie Alter und Entwicklungsstand des Jugendlichen zu seinen Gunsten berücksichtigt werden.
 
@@ -457,7 +457,7 @@ Datum des Inkrafttretens: 1. Januar 2007[^44]
 [^6]: Fassung gemäss Ziff. I 2 des BG vom 15. Juni 2012 (Unverjährbarkeit sexueller und pornografischer Straftaten an Kindern vor der Pubertät), in Kraft seit 1. Jan. 2013 (AS 2012 5951; BBl 2011 5977).
 [^7]: AS 2009 6103
 [^8]: Fassung gemäss Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^9]: SR 311.0 in fine
+[^9]: Aufgehoben durch Anhang 1 Ziff. 4 des Strafregistergesetzes vom 17. Juni 2016, mit Wirkung seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
 [^10]: SR 311.0
 [^11]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzbehörde.
 [^12]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
