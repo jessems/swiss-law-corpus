@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/127"
 title: "Ordinance of 12 February 2020 on Public Procurement (PPO)"
 short: "PPO"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2020-127-20210101-en-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230123/en/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230123-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Public Procurement
 
 (PPO)
 
-of 12 February 2020 (Status as of 1 January 2021)
+of 12 February 2020 (Status as of 23 January 2023)
 
 The Swiss Federal Council,
 
@@ -339,7 +339,7 @@ The following legislative instruments are repealed:
 - 1. Ordinance of 11 December 1995[^7] on Public Procurement;
 - 2. DETEC Ordinance of 18 July 2002[^8] on Exemption from Public Procurement Law.
 
-<sup>2</sup> ...*[^9]*
+<sup>2</sup> ...[^9]
 
 ###### Art. 32 Commencement
 
@@ -380,30 +380,30 @@ Annex 3
 
 # Evidence of fulfilment of the participation conditions and the eligibility criteria
 
-The contracting authority may, in particular, request documents set out in the following list as evidence that the participation conditions and the eligibility criteria are fulfilled:
+The contracting authority may, in particular, request any of the documents set out in the following list as evidence that the participation conditions and the eligibility criteria are fulfilled:
 
 - 1.
-  declaration or evidence of compliance with:
+  a declaration or evidence of compliance with:
   - a. the provisions on workplace health and safety and employment conditions,
   - b. rules on equal pay for men and women,
   - c. environmental law,
   - d. the rules of conduct to prevent corruption;
 - 2. evidence of payment of social security contributions and taxes;
-- 3. extract from the commercial register;
-- 4. extract from the debt collection register;
+- 3. an extract from the commercial register;
+- 4. an extract from the debt collection register;
 - 5. balance sheets or balance sheet extracts of the tenderer for the last three financial years prior to the invitation to tender;
-- 6. declaration of the tenderer's total turnover in the three years preceding the invitation to tender;
-- 7. latest independent auditor's report in the case of legal entities;
-- 8. bank guarantee;
+- 6. a declaration of the tenderer's total turnover in the three years preceding the invitation to tender;
+- 7. the latest independent auditor's report in the case of legal entities;
+- 8. a bank guarantee;
 - 9. confirmation from a bank that the tenderer will be granted the necessary credit if the contract is awarded;
 - 10. confirmation of the existence of a recognised quality management system;
-- 11. list of the main goods and/or services provided over the past five years prior to the invitation to tender;
+- 11. a list of the main goods and/or services provided over the past five years prior to the invitation to tender;
 - 12. references that enable the contracting authority to ascertain whether the tenderer has previously provided its goods and/or services correctly and, in particular, to obtain the following information: value of the goods or service; time and place of performance; statement by the contracting authority at the time as to whether the goods or services complied with the accepted rules concerning technology and whether the tenderer provided them correctly;
 - 13. in the case of planning competitions, project-specific evidence, in particular with regard to the training, efficiency and practices of the tenderer;
-- 14. declaration of the number and function of persons employed by the tenderer in the three years prior to the invitation to tender;
-- 15. declaration of the workforce and equipment available with regard to the performance of the contract to be awarded;
+- 14. a declaration of the number and function of persons employed by the tenderer in the three years prior to the invitation to tender;
+- 15. a declaration of the workforce and equipment available with regard to the performance of the contract to be awarded;
 - 16. evidence of studies and certificates of professional competence for the tenderer's employees and its managers, in particular for the persons responsible for performance of the contract to be awarded;
-- 17. extract from the register of convictions for managers and persons responsible for the performance of the contract to be awarded.
+- 17. a standard private extract from the VOSTRA Criminal Records Register Information System relating to the managers responsible and persons responsible for the performance of the contract to be awarded.
 
 [^1]: SR 172.056.1
 [^2]: www.simap.ch
@@ -411,8 +411,8 @@ The contracting authority may, in particular, request documents set out in the f
 [^4]: SR 172.010.21
 [^5]: SR 235.1
 [^6]: AS 2020 6943
-[^7]: [AS 1996 518, 1997 2779 Annex No II 5, 2002 886 1759, 2006 1667 5613 Art. 30 para. 2 No 1, 2009 6149 No I and II, 2010 3175 Annex 3 No 2, 2015 775, 2017 5161 Annex 2 No II 3]
-[^8]: [AS 2002 2663, 2006 4777 , 2007 4519]
+[^7]: [AS 1996 518; 1997 2779 Annex No II 5; 2002 886, 1759; 2006 1667, 5613 Art. 30 para. 2 No 1; 2009 6149 No I and II; 2010 3175 Annex 3 No 2; 2015 775; 2017 5161 Annex 2 No II 3]
+[^8]: [AS 2002 2663, 2006 4777, 2007 4519]
 [^9]: The amendment may be consulted under AS 2020 691.
 [^10]: SR 0.814.02
 [^11]: SR 0.814.021

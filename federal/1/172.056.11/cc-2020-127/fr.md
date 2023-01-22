@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/127"
 title: "Ordonnance du 12 février 2020 sur les marchés publics (OMP)"
 short: "OMP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-127-20210101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230123-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les marchés publics
 
 (OMP)
 
-du 12 février 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 12 février 2020 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -337,7 +337,7 @@ Sont abrogées:
 - 1. l’ordonnance du 11 décembre 1995 sur les marchés publics[^7];
 - 2. l’ordonnance du DETEC du 18 juillet 2002 sur l’exemption du droit des marchés publics[^8].
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> …[^9]
 
 ###### Art. 32 Entrée en vigueur
 
@@ -401,7 +401,7 @@ L’adjudicateur peut demander notamment les documents mentionnés dans la prés
 - 14. déclaration portant sur le nombre et la fonction des personnes occupées au sein du soumissionnaire durant les trois années qui ont précédé l’appel d’offres;
 - 15. déclaration portant sur les ressources humaines et les moyens techniques dont le soumissionnaire dispose pour exécuter le travail prévu;
 - 16. diplômes et certificats attestant les capacités professionnelles des collaborateurs du soumissionnaire ou de ses cadres dirigeants, notamment des responsables prévus pour l’exécution du marché;
-- 17. extrait du casier judiciaire des dirigeants et des responsables prévus pour l’exécution du marché.
+- 17. extrait destiné aux particuliers du casier judiciaire des dirigeants et des responsables prévus pour l’exécution du marché.
 
 [^1]: RS 172.056.1
 [^2]: www.simap.ch
