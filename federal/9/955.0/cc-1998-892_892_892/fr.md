@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA)"
 short: "LBA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230101-fr-xml-5.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20230123-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>concernant la lutte contre le blanchiment d’argent et le fin
 
 (Loi sur le blanchiment d’argent, LBA)[^1]
 
-du 10 octobre 1997 (État le 1<sup>er</sup> janvier 2023)
+du 10 octobre 1997 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -698,7 +698,7 @@ Pour accomplir ses tâches, le bureau de communication peut vérifier en ligne s
 
 - a. index national de police;
 - b. système d’information central sur la migration;
-- c. casier judiciaire informatisé;
+- c.[^205] casier judiciaire informatique VOSTRA;
 - d. système de traitement des données relatives à la protection de l’État;
 - e. système de gestion de personnes, de dossiers et d’affaires dans le cadre de l’entraide judiciaire internationale en matière pénale.
 
@@ -706,41 +706,41 @@ Pour accomplir ses tâches, le bureau de communication peut vérifier en ligne s
 
 # Chapitre 6 Dispositions pénales et voies de droit
 
-###### Art. 36[^205]
+###### Art. 36[^206]
 
-###### Art. 37[^206] Violation de l’obligation de communiquer
+###### Art. 37[^207] Violation de l’obligation de communiquer
 
 <sup>1</sup> Est puni d’une amende de 500 000 francs au plus celui qui, intentionnellement, enfreint l’obligation de communiquer prévue à l’art. 9.
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 150 000 francs au plus.
 
-<sup>3</sup> ...[^207]
+<sup>3</sup> ...[^208]
 
-###### Art. 38[^208] Violation de l’obligation de contrôler
+###### Art. 38[^209] Violation de l’obligation de contrôler
 
 <sup>1</sup> Le négociant qui enfreint intentionnellement l’obligation prévue à l’art. 15 de mandater une entreprise de révision est puni d’une amende de 100 000 francs au plus.
 
 <sup>2</sup> S’il agit par négligence, il est puni d’une amende de 10 000 francs au plus.
 
-###### Art. 39 et 40[^209]
+###### Art. 39 et 40[^210]
 
 # Chapitre 7 Dispositions finales
 
-###### Art. 41[^210] Mise en œuvre
+###### Art. 41[^211] Mise en œuvre
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions nécessaires à la mise en œuvre de la présente loi.
 
-<sup>2</sup> Il peut autoriser la FINMA, la CFMJ, le DFJP et l’OFDF à édicter des dispositions d’exécution dans les domaines de portée restreinte, notamment de nature essentiellement technique.[^211]
+<sup>2</sup> Il peut autoriser la FINMA, la CFMJ, le DFJP et l’OFDF à édicter des dispositions d’exécution dans les domaines de portée restreinte, notamment de nature essentiellement technique.[^212]
 
-###### Art. 42[^212] Dispositions transitoires de la modification du 15 juin 2018
+###### Art. 42[^213] Dispositions transitoires de la modification du 15 juin 2018
 
 <sup>1</sup> Les intermédiaires financiers au sens de l’art. 2, al. 3, qui, au moment de l’entrée en vigueur de la modification du 15 juin 2018, disposent d’une autorisation de la FINMA en vertu de l’art. 14 de l’ancien droit doivent s’affilier à un organisme d’autorégulation reconnu. Ils doivent déposer une demande correspondante dans un délai d’un an à compter de l’entrée en vigueur de cette modification. Ils peuvent poursuivre leur activité jusqu’à ce qu’une décision concernant leur demande soit rendue.
 
-<sup>2</sup> Les dispositions finales de la LCMP[^213] sont applicables aux essayeurs du commerce et aux sociétés de groupe qui sont visés par cette loi.[^214]
+<sup>2</sup> Les dispositions finales de la LCMP[^214] sont applicables aux essayeurs du commerce et aux sociétés de groupe qui sont visés par cette loi.[^215]
 
 ###### Art. 43 Modification du droit en vigueur
 
-...[^215]
+...[^216]
 
 ###### Art. 44 Référendum et entrée en vigueur
 
@@ -748,7 +748,7 @@ Pour accomplir ses tâches, le bureau de communication peut vérifier en ligne s
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^216]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^217]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. Nouvelle teneur selon le ch. I 7 de la LF du 12 déc. 2014 sur la mise en œuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
 [^2]: RS 101
@@ -954,15 +954,16 @@ Date de l’entrée en vigueur: 1<sup>er</sup> avril 1998[^216]
 [^202]: Nouvelle teneur selon l’annexe 1 ch. 9 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
 [^203]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
 [^204]: Introduit par l’annexe 1 ch. 9 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^205]: Abrogé par l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^206]: Nouvelle teneur selon l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^207]: Abrogé par l’annexe ch. 12 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^208]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^209]: Abrogés par l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^210]: Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er janv. 2010 (RO 2009 361 6401; FF 2007 5919).
-[^211]: Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^212]: Nouvelle teneur selon l’annexe ch. II 15 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^213]: RS 941.31
-[^214]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
-[^215]: La mod. peut être consultée au RO 1998 892.
-[^216]: ACF du 16 mars 1998
+[^205]: Nouvelle teneur selon l’annexe 1 ch. 14 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^206]: Abrogé par l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^207]: Nouvelle teneur selon l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^208]: Abrogé par l’annexe ch. 12 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^209]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^210]: Abrogés par l’annexe ch. 17 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^211]: Nouvelle teneur selon le ch. I 4 de la LF du 3 oct. 2008 sur la mise en œuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er janv. 2010 (RO 2009 361 6401; FF 2007 5919).
+[^212]: Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^213]: Nouvelle teneur selon l’annexe ch. II 15 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^214]: RS 941.31
+[^215]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
+[^216]: La mod. peut être consultée au RO 1998 892.
+[^217]: ACF du 16 mars 1998
