@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Lescha federala dals 20 da zercladur 2003 davart il dretg penal per giuvenils (Dretg penal per giuvenils, DPG)"
 short: "DPG"
 lang: "rm"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20190701/rm/xml/fedlex-data-admin-ch-eli-cc-2006-551-20190701-rm-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20230123/rm/xml/fedlex-data-admin-ch-eli-cc-2006-551-20230123-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart il dretg penal per giuvenils
 
 (Dretg penal per giuvenils, DPG)
 
-dals 20 da zercladur 2003 (versiun dal 1. da fanadur 2019)
+dals 20 da zercladur 2003 (versiun dals 23 da schaner 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -56,7 +56,7 @@ En cumplettaziun da questa lescha èn las suandantas disposiziuns dal CP applitg
 - l. l’artitgel 110 (noziuns);
 - m. ils artitgels 111–332 (segund cudesch: disposiziuns spezialas);
 - n.[^8] ils artitgels 333–392 (terz cudesch: introducziun ed applicaziun da la lescha), cun excepziun dals artitgels 380 (custs), 387 alinea 1 litera d e 2 (disposiziuns cumplementaras dal Cussegl federal) e 388 alinea 3 (execuziun da sentenzias anteriuras);
-- o. la cifra 3 da las disposiziuns transitoricas da la midada dals 13 da december 2002[^9] (register penal).
+- o.[^9] …
 
 <sup>3</sup> Applitgond questas disposiziuns dal CP ston vegnir observads ils princips tenor l’artitgel 2, e la vegliadetgna ed il stadi da svilup dal giuvenil ston vegnir resguardads a sia favur.
 
@@ -459,7 +459,7 @@ Data da l’entrada en vigur: 1. da schaner 2007[^44]
 [^6]: Versiun tenor la cifra I 2 da la LF dals 15 da zer. 2012 (nunsurannaziun da malfatgs sexuals e pornografics cunter uffants avant la pubertad), en vigur dapi il 1. da schan. 2013 (AS 2012 5951; BBl 2011 5977).
 [^7]: AS 2009 6103
 [^8]: Versiun tenor la cifra 1 da l’agiunta da la Procedura penala per giuvenils dals 20 da mars 2009, en vigur dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^9]: SR 311.0 a la fin
+[^9]: Abolì tras la cifra 4 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, cun effect dapi ils 23 da schan. 2023 (AS 2022 600; BBl 2014 5713).
 [^10]: SR 311.0
 [^11]: Dapi l’entrada en vigur da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants; AS 2011 725) il 1. da schan. 2013: autoritad per la protecziun d’uffants.
 [^12]: Abolì tras la cifra 1 da l’agiunta da la Procedura penala per giuvenils dals 20 da mars 2009, cun effect dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).

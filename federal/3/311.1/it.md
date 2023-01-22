@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Legge federale del 20 giugno 2003 sul diritto penale minorile (Diritto penale minorile, DPMin)"
 short: "DPMin"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20190701/it/xml/fedlex-data-admin-ch-eli-cc-2006-551-20190701-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2006-551-20230123-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul diritto penale minorile
 
 (Diritto penale minorile, DPMin)
 
-del 20 giugno 2003 (Stato 1° luglio 2019)
+del 20 giugno 2003 (Stato 23 gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -54,7 +54,7 @@ A complemento della presente legge si applicano per analogia le seguenti disposi
 - l. l’articolo 110 (Definizioni);
 - m. gli articoli 111–332 (Libro secondo: Disposizioni speciali);
 - n.[^8] gli articoli 333–392 (Libro terzo: Dell’attuazione e dell’applicazione del Codice penale), eccetto gli articoli 380 (Spese), 387 capoverso 1 lettera d e capoverso 2 (Disposizioni completive del Consiglio federale) e 388 capoverso 3 (Esecuzione di sentenze anteriori);
-- o. la cifra 3 delle disposizioni transitorie della modifica del 13 dicembre 2002[^9] (Casellario giudiziale).
+- o.[^9] ...
 
 <sup>3</sup> Nell’applicare le suddette disposizioni del CP vanno considerati i principi di cui all’articolo 2 nonché, nel suo interesse, l’età e il grado di sviluppo del minore.
 
@@ -458,7 +458,7 @@ Data dell’entrata in vigore: 1° gennaio 2007[^42]
 [^6]: Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (Imprescrittibilità dei reati sessuali o di pornografia commessi su fanciulli impuberi), in vigore dal 1° gen. 2013 (RU 2012 5951; FF 2011 5393).
 [^7]: RU 2009 6103
 [^8]: Nuovo testo giusta l’all. n. 1 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^9]: RS 311.0 in fine
+[^9]: Abrogato dall’all. 1 n. 4 della LF del 17 giu. 2016 sul casellario giudiziale informatizzato VOSTRA, con effetto dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
 [^10]: RS 311.0
 [^11]: Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione dei minori.
 [^12]: Abrogati dall’all. n. 1 della Procedura penale minorile del 20 mar. 2009, con effetto dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).

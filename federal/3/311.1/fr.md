@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (Droit pénal des mineurs, DPMin)"
 short: "DPMin"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-551-20190701-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2006-551-20230123-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>régissant la condition pénale des mineurs
 
 (Droit pénal des mineurs, DPMin)
 
-du 20 juin 2003 (Etat le 1<sup>er</sup> juillet 2019)
+du 20 juin 2003 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -54,7 +54,7 @@ Les dispositions ci-après du CP, applicables par analogie, complètent la prés
 - l. art. 110 (définitions);
 - m. art. 111 à 332 (Livre 2: Dispositions spéciales);
 - n.[^8] art. 333 à 392 (Livre 3: Entrée en vigueur et application du code pénal), à l’exception des art. 380 (Frais), 387, al. 1, let. d, et 2 (Dispositions complémentaires du Conseil fédéral) et 388, al. 3 (Exécution des jugements antérieurs);
-- o. ch. 3 des dispositions transitoires de la modification du 13 décembre 2002[^9] (casier judiciaire).
+- o.[^9] …
 
 <sup>3</sup> Lors de l’application de ces dispositions du CP, les principes définis à l’art. 2 doivent être pris en compte et l’âge et le degré de développement du mineur doivent peser en sa faveur.
 
@@ -457,7 +457,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^42]
 [^6]: Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 concernant l’imprescriptibilité des actes d’ordre sexuel ou pornographique commis sur des enfants impubères, en vigueur depuis le 1er janv. 2013 (RO 2012 5951; FF 2011 5565).
 [^7]: RO 2009 6103
 [^8]: Nouvelle teneur selon l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^9]: RS 311.0 in fine
+[^9]: Abrogée par l’annexe 1 ch. 4 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
 [^10]: RS 311.0
 [^11]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité de protection de l’enfant.
 [^12]: Abrogés par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
