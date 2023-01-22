@@ -4,8 +4,8 @@ sr: "744.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/671_669_691"
 title: "Vollziehungsverordnung vom 6. Juli 1951 zum Bundesgesetz über die Trolleybusunternehmungen (Trolleybus-Verordnung)"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20120701/de/xml/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20120701-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20230123/de/xml/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Vollziehungsverordnung <br>zum Bundesgesetz <br>über die Trolleybusunternehmung
 
 (Trolleybus-Verordnung)
 
-vom 6. Juli 1951 (Stand am 1. Juli 2012)
+vom 6. Juli 1951 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -185,7 +185,7 @@ Die Unternehmung hat über jeden Trolleybus und jeden Anhänger eine Kontrolle m
 
 <sup>2</sup> Der Lernfahrausweis für Trolleybusse wird für die in Artikel 18 vorgesehenen Lernfahrten ausgestellt.
 
-<sup>3</sup> Der Führerausweis für Trolleybusse bildet eine eigene Kategorie des Führerausweises. Er darf nur Personen erteilt werden, die das 21. Lebensjahr vollendet haben und die den ärztlichen Minimalanforderungen zur Führung eines schweren Motorwagens zum Personentransport entsprechen.[^23] Der Bewerber hat ein Zeugnis eines durch die kantonale Behörde anerkannten Arztes, ein Leumundszeugnis und einen Strafregisterauszug beizubringen.
+<sup>3</sup> Der Führerausweis für Trolleybusse bildet eine eigene Kategorie des Führerausweises. Er darf nur Personen erteilt werden, die das 21. Lebensjahr vollendet haben und die den ärztlichen Minimalanforderungen zur Führung eines schweren Motorwagens zum Personentransport entsprechen. Der Bewerber hat ein Zeugnis eines durch die kantonale Behörde anerkannten Arztes, ein Leumundszeugnis und einen Privatauszug aus dem Strafregister-Informationssystem VOSTRA beizubringen.[^23]
 
 ### Führerausbildung
 
@@ -275,31 +275,31 @@ Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 199
 Diese Verordnung tritt am 20. Juli 1951 in Kraft.
 
 [^1]: SR 744.21
-[^2]: Aufgehoben durch Art. 52 Abs. 2 der V vom 25. Nov. 1998 über die Personenbeförderungskonzession (AS 1999 721).
-[^3]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^2]: Aufgehoben durch Art. 52 Abs. 2 der V vom 25. Nov. 1998 über die Personenbeförderungskonzession, mit Wirkung seit 1. Jan. 1999 (AS 1999 721).
+[^3]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 [^4]: SR 744.21
 [^5]: Fassung gemäss Beilage 2 Ziff. II 5 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
 [^6]: SR 742.141.1
-[^7]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^7]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 [^8]: SR 742.101
 [^9]: SR 742.142.1
-[^10]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-[^11]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-[^12]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^10]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^11]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^12]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 [^13]: Fassung gemäss Beilage 2 Ziff. II 5 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
 [^14]: SR 742.141.1
-[^15]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-[^16]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-[^17]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-[^18]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-[^19]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-[^20]: Fassung gemäss Ziff. I des BRB vom 15. Okt. 1957 (AS 1957 834).
+[^15]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^16]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^17]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^18]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^19]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^20]: Fassung gemäss Ziff. I des BRB vom 15. Okt. 1957, in Kraft seit 1. Nov. 1957 (AS 1957 834).
 [^21]: Fassung gemäss Beilage 2 Ziff. II 5 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
-[^22]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (AS 2005 1167).
-[^23]: Fassung der ersten zwei Sätze gemäss Art. 152 Ziff. 2 der V vom 27. Okt. 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr, in Kraft seit 1. Jan. 1977 (AS 1976 2423).
-[^24]: Fassung gemäss Ziff. I des BRB vom 15. Okt. 1957 (AS 1957 834).
-[^25]: Aufgehoben durch Art. 153 Bst. m der V vom 27. Okt. 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (AS 1976 2423).
-[^26]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-[^27]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+[^22]: Eingefügt durch Anhang Ziff. II 6 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen, in Kraft seit 1. März 2005 (AS 2005 1167).
+[^23]: Fassung gemäss Anhang 10 Ziff. II 22 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^24]: Fassung gemäss Ziff. I des BRB vom 15. Okt. 1957, in Kraft seit 1. Nov. 1957 (AS 1957 834).
+[^25]: Aufgehoben durch Art. 153 Bst. m der V vom 27. Okt. 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr, mit Wirkung seit 1. Jan. 1977 (AS 1976 2423).
+[^26]: Fassung gemäss Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^27]: Aufgehoben durch Ziff. II 4 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
 [^28]: Eingefügt durch Art. 52 Bst. c der Gebührenverordnung BAV vom 1. Juli 1987 (AS 1987 1052). Fassung gemäss Anhang Ziff. 6 der Gebührenverordnung BAV vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 754).
 [^29]: SR 742.102

@@ -4,8 +4,8 @@ sr: "744.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/671_669_691"
 title: "Ordinanza d'esecuzione del 6 luglio 1951 della legge federale sulle imprese filoviarie (Ordinanza sulle filovie)"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20120701/it/xml/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20120701-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20230123/it/xml/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza d’esecuzione <br>della legge federale sulle imprese filoviarie
 
 (Ordinanza sulle filovie)
 
-del 6 luglio 1951 (Stato 1° luglio 2012)
+del 6 luglio 1951 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -178,7 +178,7 @@ Per ogni filobus o rimorchio, l’impresa deve tenere un controllo in cui sono i
 
 <sup>2</sup> La licenza d’allievo conducente di filobus è rilasciata per le corse di tirocinio previste nell’articolo 18.
 
-<sup>3</sup> La licenza di condurre per filobus costituisce una categoria particolare di licenza di condurre. Può essere rilasciata soltanto a conducenti che hanno compiuto l’età di 21 anni, che adempiono le condizioni <br>mediche minime richieste per la guida degli autoveicoli pesanti adibiti al trasporto di persone.[^23] Il richiedente deve presentare l’attestato di un medico riconosciuto dalle autorità cantonali, come pure un certificato di buona condotta e un estratto del casellario giudiziale.
+<sup>3</sup> La licenza di condurre per filobus costituisce una categoria particolare di licenza di condurre. Può essere rilasciata soltanto a conducenti che hanno compiuto l’età di 21 anni, che adempiono le condizioni mediche minime richieste per la guida degli autoveicoli pesanti adibiti al trasporto di persone. Il richiedente deve presentare l’attestato di un medico riconosciuto dalle autorità cantonali, come pure un certificato di buona condotta e un estratto per privati del casellario giudiziale informatizzato VOSTRA.[^23]
 
 ### Formazione dei conducenti
 
@@ -268,32 +268,32 @@ Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 1998[^30] sugl
 La presente ordinanza entra in vigore il 20 luglio 1951.
 
 [^1]: RS 744.21
-[^2]: Abrogati dall’art. 52 n. 2 dell’O del 25 nov. 1998 sulla concessione per il trasporto di viaggiatori (RU 1999 721).
-[^3]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+[^2]: Abrogati dall’art. 52 n. 2 dell’O del 25 nov. 1998 sulla concessione per il trasporto di viaggiatori, in vigore dal 1° gen. 1999 (RU 1999 721).
+[^3]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
 [^4]: Nuovo testo giusta il n. II 5 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
 [^5]: RS 742.141.1
-[^6]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+[^6]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
 [^7]: RS 742.101
 [^8]: RS 742.142.1
-[^9]: Abrogati dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^10]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^11]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+[^9]: Abrogati dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
+[^10]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^11]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
 [^12]: Nuovo testo giusta il n. II 5 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
 [^13]: RS 742.141.1
-[^14]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^15]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^16]: Abrogata dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^17]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^18]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^19]: Nuova espressione giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703). Di detta mod. è tenuto conto in tutto il presente testo.
-[^20]: Nuovo testo giusta il n. I del DCF del 15 ott. 1957 (RU 1957 865).
+[^14]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^15]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^16]: Abrogata dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
+[^17]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^18]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^19]: Nuova espr. giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703). Di detta mod. è tenuto conto in tutto il presente testo.
+[^20]: Nuovo testo giusta il n. I del DCF del 15 ott. 1957, in vigore dal 1° nov. 1957 (RU 1957 865).
 [^21]: Nuovo testo giusta il n. II 5 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
-[^22]: Introdotto dal n. II 6 dell’all. all’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti (RU 2005 1167).
-[^23]: Nuovo testo dei due primi per. giusta l’art. 152 n. 2 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
-[^24]: Nuovo testo giusta il n. I del DCF del 15 ott. 1957 (RU 1957 865).
-[^25]: Abrogato dall’art. 153 lett. m dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli (RU 1976 2423).
-[^26]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^27]: Abrogati dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-[^28]: Introdotto dall’art. 52 lett. c dell’O del 1° lug. 1987 sugli emolumenti all’UFT (RU 1987 1052).
+[^22]: Introdotto dal n. II 6 dell’all. all’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+[^23]: Nuovo testo giusta l’all. 10 n. II 22 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^24]: Nuovo testo giusta il n. I del DCF del 15 ott. 1957, in vigore dal 1° nov. 1957 (RU 1957 865).
+[^25]: Abrogato dall’art. 153 lett. m dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal ° gen. 1977 (RU 1976 2423).
+[^26]: Nuovo testo giusta il n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^27]: Abrogati dal n. II 4 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
+[^28]: Introdotto dall’art. 52 lett. c dell’O del 1° lug. 1987 sugli emolumenti all’UFT, in vigore dal 1° ott. 1987(RU 1987 1052).
 [^29]: Nuovo testo giusta il n. 6 dell’all. dell’O del 25 nov. 1998 sugli emolumenti all’UFT, in vigore dal 1° gen. 1999 (RU 1999 754).
 [^30]: RS 742.102
