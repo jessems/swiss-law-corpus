@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/763"
 title: "Verordnung vom 6. November 2019 über die Finanzinstitute (Finanzinstitutsverordnung, FINIV)"
 short: "FINIV"
 lang: "de"
-version: "2022-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20220826/de/xml/fedlex-data-admin-ch-eli-cc-2019-763-20220826-de-xml-5.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2019-763-20230123-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Finanzinstitute
 
 (Finanzinstitutsverordnung, FINIV)
 
-vom 6. November 2019 (Stand am 26. August 2022)
+vom 6. November 2019 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -180,7 +180,7 @@ Das Gesuch um Bewilligung für ein neues Finanzinstitut muss zu den mit der Verw
   - 1. Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen am Finanzinstitut oder an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren,
   - 2. einen von der betreffenden Person unterzeichneten Lebenslauf,
   - 3. Referenzen,
-  - 4. einen Auszug aus dem Strafregister und dem Betreibungsregister oder eine entsprechende Bestätigung;
+  - 4.[^12] einen Privatauszug aus dem Strafregister-Informationssystem VOSTRA und einen Betreibungsregisterauszug oder entsprechende ausländische Bestätigungen bei Wohnsitz im Ausland;
 - b.
   zu Gesellschaften:
   - 1. die Statuten,
@@ -198,7 +198,7 @@ Das Gesuch um Bewilligung für ein neues Finanzinstitut muss zu den mit der Verw
 
 ###### Art. 14 Öffentliches Angebot von Effekten auf dem Primärmarkt (Art. 12 FINIG)
 
-<sup>1</sup> Ob ein öffentliches Angebot vorliegt, richtet sich nach Artikel 3 Buchstaben g und h des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^12] (FIDLEG).
+<sup>1</sup> Ob ein öffentliches Angebot vorliegt, richtet sich nach Artikel 3 Buchstaben g und h des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^13] (FIDLEG).
 
 <sup>2</sup> Angebote an Einrichtungen und Personen nach Artikel 65 Absätze 2 und 3 gelten nicht als öffentlich.
 
@@ -317,7 +317,7 @@ Vorbehältlich Artikel 20 Absatz 2 FINIG kann die FINMA vom Vermögensverwalter 
 
 ###### Art. 24 Aufgaben (Art. 19 FINIG)
 
-<sup>1</sup> Der Vermögensverwalter sorgt dafür, dass die ihm zur Verwaltung anvertrauten Vermögenswerte gesondert für jede Kundin und jeden Kunden bei einer Bank nach dem BankG[^13], einem Wertpapierhaus nach dem FINIG, einem Handelssystem für Distributed Ledger Technology-Effekten (DLT-Handelssystem) nach dem FinfraG[^14] oder einem sonstigen Institut, das einer Aufsicht untersteht, die derjenigen in der Schweiz gleichwertig ist, aufbewahrt werden.[^15]
+<sup>1</sup> Der Vermögensverwalter sorgt dafür, dass die ihm zur Verwaltung anvertrauten Vermögenswerte gesondert für jede Kundin und jeden Kunden bei einer Bank nach dem BankG[^14], einem Wertpapierhaus nach dem FINIG, einem Handelssystem für Distributed Ledger Technology-Effekten (DLT-Handelssystem) nach dem FinfraG[^15] oder einem sonstigen Institut, das einer Aufsicht untersteht, die derjenigen in der Schweiz gleichwertig ist, aufbewahrt werden.[^16]
 
 <sup>2</sup> Er verwaltet die Vermögenswerte gestützt auf eine schriftliche oder eine in anderer Form, die den Nachweis durch Text ermöglicht, erteilte Vollmacht. Die Vollmacht muss sich auf Verwaltungshandlungen beschränken. Ist der Vermögensverwalter mit der Erbringung weiterer Dienstleistungen beauftragt, welche weiterreichende Vollmachten erfordern, so dokumentiert er die Grundlagen und die Ausübung dieser Tätigkeiten.
 
@@ -420,7 +420,7 @@ Juristische Personen können an die Eigenmittel anrechnen:
 - a. das liberierte Aktien- und Partizipationskapital bei der Aktien- und der Kommanditaktiengesellschaft, das Stammkapital bei der Gesellschaft mit beschränkter Haftung und das Genossenschaftskapital bei der Genossenschaft;
 - b. die gesetzlichen und anderen Reserven;
 - c. den Gewinnvortrag;
-- d. den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht oder Revision nach dem OR[^16] des Zwischenabschlusses oder der Jahresrechnung die vorgesehenen Zusicherungen ergeben;
+- d. den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht oder Revision nach dem OR[^17] des Zwischenabschlusses oder der Jahresrechnung die vorgesehenen Zusicherungen ergeben;
 - e. stille Reserven, sofern sie auf einem besonderen Konto ausgeschieden und als Eigenmittel gekennzeichnet werden und ihre Anrechenbarkeit im Rahmen der Prüfung nach Artikel 62 FINIG bestätigt wird.
 
 <sup>2</sup>
@@ -461,7 +461,7 @@ Bei der Berechnung der Eigenmittel sind abzuziehen:
 
 ###### Art. 32 Rechnungslegung (Art. 9, 22 und 23 FINIG)
 
-<sup>1</sup> Auf Vermögensverwalter und Trustees kommen die Rechnungslegungsvorschriften des OR[^17] zur Anwendung. Artikel 957 Absätze 2 und 3 OR sind nicht anwendbar.
+<sup>1</sup> Auf Vermögensverwalter und Trustees kommen die Rechnungslegungsvorschriften des OR[^18] zur Anwendung. Artikel 957 Absätze 2 und 3 OR sind nicht anwendbar.
 
 <sup>2</sup> Unterliegen die Vermögensverwalter und Trustees strengeren spezialgesetzlichen Rechnungslegungsvorschriften, so gehen diese vor.
 
@@ -644,7 +644,7 @@ Juristische Personen können an die Eigenmittel anrechnen:
 - a. das liberierte Aktien- und Partizipationskapital bei der Aktien- und der Kommanditaktiengesellschaft und das Stammkapital bei der Gesellschaft mit beschränkter Haftung;
 - b. die gesetzlichen und anderen Reserven;
 - c. den Gewinnvortrag;
-- d. den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht oder Revision nach dem OR[^18] des Zwischenabschlusses oder der Jahresrechnung die vorgesehenen Zusicherungen ergeben;
+- d. den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht oder Revision nach dem OR[^19] des Zwischenabschlusses oder der Jahresrechnung die vorgesehenen Zusicherungen ergeben;
 - e. stille Reserven, sofern sie auf einem besonderen Konto ausgeschieden und als Eigenmittel gekennzeichnet werden und ihre Anrechenbarkeit im Rahmen der Prüfung nach Artikel 63 FINIG bestätigt wird.
 
 <sup>2</sup>
@@ -679,7 +679,7 @@ Bei der Berechnung der Eigenmittel sind abzuziehen:
 
 ###### Art. 47 Rechnungslegung und Geschäftsbericht (Art. 9, 28 und 29 FINIG)
 
-<sup>1</sup> Auf Verwalter von Kollektivvermögen kommen die Rechnungslegungsvorschriften des OR[^19] zur Anwendung. Unterliegen die Verwalter von Kollektivvermögen strengeren spezialgesetzlichen Rechnungslegungsvorschriften, so gehen diese vor.
+<sup>1</sup> Auf Verwalter von Kollektivvermögen kommen die Rechnungslegungsvorschriften des OR[^20] zur Anwendung. Unterliegen die Verwalter von Kollektivvermögen strengeren spezialgesetzlichen Rechnungslegungsvorschriften, so gehen diese vor.
 
 <sup>2</sup> Der Verwalter von Kollektivvermögen reicht den Geschäftsbericht und den umfassenden Bericht an das Organ für die Oberleitung, Aufsicht und Kontrolle innerhalb von 30 Tagen nach der Genehmigung durch das Organ für die Geschäftsführung der FINMA ein. Er legt dem Geschäftsbericht eine Aufstellung über die am Bilanzstichtag vorgeschriebenen und die vorhandenen Eigenmittel bei.
 
@@ -702,13 +702,13 @@ Die selbstständige Verwaltung von Anlagefonds in eigenem Namen und für Rechnun
 - c. die Festsetzung der Ausgabe- und Rücknahmepreise sowie der Gewinnausschüttungen;
 - d. die Geltendmachung aller zum Anlagefonds gehörenden Rechte.
 
-<sup>2</sup> Institute, die ausschliesslich die Administration für eine fremdverwaltete Investmentgesellschaft mit variablem Kapital (SICAV) nach KAG[^20] praktizieren, nehmen die selbstständige Verwaltung von Anlagefonds wahr und sind als Fondsleitungen nach Artikel 5 Absatz 1 in Verbindung mit Artikel 32 FINIG bewilligungspflichtig.
+<sup>2</sup> Institute, die ausschliesslich die Administration für eine fremdverwaltete Investmentgesellschaft mit variablem Kapital (SICAV) nach KAG[^21] praktizieren, nehmen die selbstständige Verwaltung von Anlagefonds wahr und sind als Fondsleitungen nach Artikel 5 Absatz 1 in Verbindung mit Artikel 32 FINIG bewilligungspflichtig.
 
 ###### Art. 50 Hauptverwaltung in der Schweiz (Art. 33 Abs. 1 FINIG)
 
 Die Hauptverwaltung der Fondsleitung liegt in der Schweiz, wenn folgende Voraussetzungen erfüllt sind:
 
-- a. Die unübertragbaren und unentziehbaren Aufgaben des Verwaltungsrates nach Artikel 716*a* OR[^21] werden in der Schweiz wahrgenommen.
+- a. Die unübertragbaren und unentziehbaren Aufgaben des Verwaltungsrates nach Artikel 716*a* OR[^22] werden in der Schweiz wahrgenommen.
 - b.
   Für jeden von der Fondsleitung verwalteten Anlagefonds werden mindestens folgende Aufgaben in der Schweiz wahrgenommen:
   - 1. Entscheid über die Ausgabe von Anteilen;
@@ -749,7 +749,7 @@ Die Hauptverwaltung der Fondsleitung liegt in der Schweiz, wenn folgende Vorauss
 
 <sup>2</sup> Nicht zulässig ist die gleichzeitige Mitgliedschaft im Organ für die Geschäftsführung von Fondsleitung und Depotbank.
 
-<sup>3</sup> Die Mehrheit der Mitglieder des Organs für die Oberleitung, Aufsicht und Kontrolle der Fondsleitung muss von den bei der Depotbank mit Aufgaben nach Artikel 73 KAG[^22] betrauten Personen unabhängig sein. Nicht als unabhängig gelten die mit Aufgaben nach Artikel 73 KAG betrauten Personen der Depotbank auf Geschäftsleitungsebene.
+<sup>3</sup> Die Mehrheit der Mitglieder des Organs für die Oberleitung, Aufsicht und Kontrolle der Fondsleitung muss von den bei der Depotbank mit Aufgaben nach Artikel 73 KAG[^23] betrauten Personen unabhängig sein. Nicht als unabhängig gelten die mit Aufgaben nach Artikel 73 KAG betrauten Personen der Depotbank auf Geschäftsleitungsebene.
 
 <sup>4</sup> Keine der für die Fondsleitung unterschriftsberechtigten Personen darf gleichzeitig bei der Depotbank für Aufgaben nach Artikel 73 KAG verantwortlich sein.
 
@@ -819,7 +819,7 @@ Sie werden in Prozenten des Gesamtvermögens der von der Fondsleitung verwaltete
 - d. ¼ Prozent für den Teil, der 150, nicht aber 250 Millionen Franken übersteigt;
 - e. ⅛ Prozent für den Teil, der 250 Millionen Franken übersteigt.
 
-<sup>3</sup> Erbringt die Fondsleitung weitere Dienstleistungen nach Artikel 34 FINIG, so werden die operationellen Risiken aus diesen Geschäften nach dem Basisindikatoransatz nach Artikel 92 der Eigenmittelverordnung vom 1. Juni 2012[^23] (ERV) berechnet.
+<sup>3</sup> Erbringt die Fondsleitung weitere Dienstleistungen nach Artikel 34 FINIG, so werden die operationellen Risiken aus diesen Geschäften nach dem Basisindikatoransatz nach Artikel 92 der Eigenmittelverordnung vom 1. Juni 2012[^24] (ERV) berechnet.
 
 <sup>4</sup> Wird die Fondsleitung mit der Administration und der Portfolioverwaltung des Vermögens einer SICAV beauftragt, so ist deren Gesamtvermögen für die Berechnung der Eigenmittel nach Absatz 2 einzubeziehen.
 
@@ -861,7 +861,7 @@ Bei der Berechnung der Eigenmittel sind abzuziehen:
 
 ###### Art. 62 Rechnungslegung und Geschäftsbericht (Art. 9, 33, 36 und 37 FINIG)
 
-<sup>1</sup> Auf Fondsleitungen kommen die Rechnungslegungsvorschriften des OR[^24] zur Anwendung. Unterliegen die Fondsleitungen strengeren spezialgesetzlichen Rechnungslegungsvorschriften, so gehen diese vor.
+<sup>1</sup> Auf Fondsleitungen kommen die Rechnungslegungsvorschriften des OR[^25] zur Anwendung. Unterliegen die Fondsleitungen strengeren spezialgesetzlichen Rechnungslegungsvorschriften, so gehen diese vor.
 
 <sup>2</sup> Die Fondsleitung reicht den Geschäftsbericht und den umfassenden Bericht an das Organ für die Oberleitung, Aufsicht und Kontrolle innerhalb von 30 Tagen nach der Genehmigung durch das Organ für die Geschäftsführung der FINMA ein. Sie legt dem Geschäftsbericht eine Aufstellung über die am Bilanzstichtag vorgeschriebenen und die vorhandenen Eigenmittel bei.
 
@@ -871,7 +871,7 @@ Die interne Dokumentation der Fondsleitungen muss es der Prüfgesellschaft und d
 
 ###### Art. 64 Wechsel der Fondsleitung (Art. 39 FINIG)
 
-Auf den Wechsel der Fondsleitung sind Artikel 27 KAG[^25] und Artikel 41 der Kollektivanlagenverordnung vom 22. November 2006[^26] (KKV) sinngemäss anwendbar.
+Auf den Wechsel der Fondsleitung sind Artikel 27 KAG[^26] und Artikel 41 der Kollektivanlagenverordnung vom 22. November 2006[^27] (KKV) sinngemäss anwendbar.
 
 ## 4. Abschnitt: Wertpapierhäuser
 
@@ -893,7 +893,7 @@ Nicht als Kundinnen oder Kunden im Sinne von Artikel 41 Buchstabe a FINIG gelten
 
 <sup>5</sup> Als Mitglied eines Handelsplatzes im Sinne von Artikel 41 Buchstabe b Ziffer 2 FINIG ist tätig, wer als direkter Teilnehmer eines Handelsplatzes zugelassen ist.
 
-<sup>6</sup> Ein Wertpapierhaus stellt Kurse im Sinne von Artikel 41 Buchstabe c FINIG öffentlich, wenn sie nach Artikel 3 Buchstaben g und h FIDLEG[^27] Teil eines Angebots sind, das sich an das Publikum richtet. Angebote an Einrichtungen und Personen nach den Absätzen 2 und 3 gelten nicht als öffentlich.
+<sup>6</sup> Ein Wertpapierhaus stellt Kurse im Sinne von Artikel 41 Buchstabe c FINIG öffentlich, wenn sie nach Artikel 3 Buchstaben g und h FIDLEG[^28] Teil eines Angebots sind, das sich an das Publikum richtet. Angebote an Einrichtungen und Personen nach den Absätzen 2 und 3 gelten nicht als öffentlich.
 
 <sup>7</sup> Nicht als Wertpapierhäuser gelten Fondsleitungen.
 
@@ -971,9 +971,9 @@ Als Fixkosten gelten:
 
 <sup>3</sup> Der Teil des Personalaufwandes, der ausschliesslich vom Geschäftsergebnis abhängig ist oder auf den kein Rechtsanspruch besteht, ist vom Personalaufwand abzuziehen.
 
-<sup>4</sup> Wertpapierhäuser, die selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führen, haben die Bestimmungen der ERV[^28] einzuhalten.
+<sup>4</sup> Wertpapierhäuser, die selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führen, haben die Bestimmungen der ERV[^29] einzuhalten.
 
-###### Art. 70a[^29] Anrechenbare Eigenmittel (Art. 46 FINIG)
+###### Art. 70a[^30] Anrechenbare Eigenmittel (Art. 46 FINIG)
 
 <sup>1</sup>
 
@@ -987,7 +987,7 @@ Wertpapierhäuser können an die Eigenmittel nach Artikel 70 Absätze 1–3 anre
 
 <sup>2</sup> Die Mittel nach Absatz 1 Buchstaben a–c können vollständig angerechnet werden.
 
-<sup>3</sup> Der Quartalsgewinn kann, nach Abzug des geschätzten Gewinnausschüttungsanteils, zu 70 Prozent angerechnet werden, sofern eine vollständige Erfolgsrechnung nach den auf Artikel 42 der Bankenverordnung vom 30. April 2014[^30] gestützten Ausführungsbestimmungen der FINMA oder nach einem durch die FINMA anerkannten internationalen Standard vorliegt, auch wenn die Erfolgsrechnung keiner prüferischen Durchsicht unterzogen wurde. In begründeten Fällen kann die FINMA ein Testat verlangen.
+<sup>3</sup> Der Quartalsgewinn kann, nach Abzug des geschätzten Gewinnausschüttungsanteils, zu 70 Prozent angerechnet werden, sofern eine vollständige Erfolgsrechnung nach den auf Artikel 42 der Bankenverordnung vom 30. April 2014[^31] gestützten Ausführungsbestimmungen der FINMA oder nach einem durch die FINMA anerkannten internationalen Standard vorliegt, auch wenn die Erfolgsrechnung keiner prüferischen Durchsicht unterzogen wurde. In begründeten Fällen kann die FINMA ein Testat verlangen.
 
 <sup>4</sup>
 
@@ -1004,11 +1004,11 @@ Von den anrechenbaren Eigenmitteln nach Absatz 1 Buchstaben a–d vollständig a
 
 <sup>1</sup> Wertpapierhäuser, die selbst keine Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führen, müssen ihre Mittel so anlegen, dass jederzeit eine ausreichende Liquidität gewährleistet ist.
 
-<sup>2</sup> Wertpapierhäuser, die selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führen, haben die Bestimmungen der Liquiditätsverordnung vom 30. November 2012[^31] einzuhalten.
+<sup>2</sup> Wertpapierhäuser, die selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG führen, haben die Bestimmungen der Liquiditätsverordnung vom 30. November 2012[^32] einzuhalten.
 
 ###### Art. 72 Rechnungslegung (Art. 45–48 FINIG)
 
-Die Vorschriften über die Rechnungslegung der Bankenverordnung vom 30. April 2014[^32] gelten sinngemäss.
+Die Vorschriften über die Rechnungslegung der Bankenverordnung vom 30. April 2014[^33] gelten sinngemäss.
 
 ###### Art. 73 Interne Dokumentation (Art. 9 FINIG)
 
@@ -1018,7 +1018,7 @@ Die interne Dokumentation der Wertpapierhäuser muss es der Prüfgesellschaft un
 
 <sup>1</sup> Das Wertpapierhaus zeichnet sämtliche bei ihm eingegangenen Aufträge und von ihm getätigten Geschäfte in Effekten auf.
 
-<sup>2</sup> Die Aufzeichnungspflicht gilt auch für Aufträge und Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz oder DLT-Handelssystem[^33] zum Handel zugelassen sind.
+<sup>2</sup> Die Aufzeichnungspflicht gilt auch für Aufträge und Geschäfte in Derivaten, die aus Effekten abgeleitet werden, die an einem Handelsplatz oder DLT-Handelssystem[^34] zum Handel zugelassen sind.
 
 <sup>3</sup> Sie gilt sowohl für die Geschäfte, die auf eigene Rechnung, als auch für Geschäfte, die auf Rechnung der Kundinnen und Kunden getätigt werden.
 
@@ -1044,7 +1044,7 @@ Das Wertpapierhaus meldet sämtliche von ihm getätigten Geschäfte in Effekten,
 Nicht zu melden sind folgende im Ausland getätigte Geschäfte:
 
 - a.
-  Geschäfte in Effekten, die an einem Handelsplatz oder DLT-Handelssystem in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz oder DLT-Handelssystem die zu meldenden Tatsachen gestützt auf eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG[^34] oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde regelmässig mitgeteilt werden, wenn:
+  Geschäfte in Effekten, die an einem Handelsplatz oder DLT-Handelssystem in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz oder DLT-Handelssystem die zu meldenden Tatsachen gestützt auf eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG[^35] oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde regelmässig mitgeteilt werden, wenn:
   - 1. sie von der Zweigniederlassung eines schweizerischen Wertpapierhauses oder von einem ausländischen zugelassenen Teilnehmer getätigt werden, und
   - 2. die Zweigniederlassung oder der ausländische Teilnehmer von der betreffenden ausländischen Aufsichtsbehörde zum Handel ermächtigt und im betreffenden Staat oder im Heimatstaat meldepflichtig ist;
 - b. Geschäfte in ausländischen Effekten, die an einem Handelsplatz oder DLT-Handelssystem in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, die an einem anerkannten ausländischen Handelsplatz oder DLT-Handelssystem getätigt werden.
@@ -1063,7 +1063,7 @@ Als ausländisches Finanzinstitut gilt jedes nach ausländischem Recht organisie
 - b. in der Firma, in der Bezeichnung des Geschäftszwecks oder in Geschäftsunterlagen Ausdrücke nach Artikel 13 Absatz 2 FINIG oder einen Ausdruck mit ähnlicher Bedeutung verwendet; oder
 - c. als Finanzinstitut im Sinne von Artikel 2 Absatz 1 FINIG tätig ist.
 
-<sup>2</sup> Wird das ausländische Finanzinstitut tatsächlich in der Schweiz geleitet oder wickelt es seine Geschäfte ausschliesslich oder überwiegend in oder von der Schweiz aus ab, so muss es sich nach schweizerischem Recht organisieren und untersteht den Bestimmungen über die inländischen Finanzinstitute.[^35]
+<sup>2</sup> Wird das ausländische Finanzinstitut tatsächlich in der Schweiz geleitet oder wickelt es seine Geschäfte ausschliesslich oder überwiegend in oder von der Schweiz aus ab, so muss es sich nach schweizerischem Recht organisieren und untersteht den Bestimmungen über die inländischen Finanzinstitute.[^36]
 
 ###### Art. 77 Bewilligungspflicht und Bewilligungsvoraussetzungen (Art. 52 Abs. 1 und 53 FINIG)
 
@@ -1082,7 +1082,7 @@ Das ausländische Finanzinstitut muss verfügen über:
 
 Die Zweigniederlassung muss:
 
-- a. die Bestimmungen des FIDLEG[^36] einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringt;
+- a. die Bestimmungen des FIDLEG[^37] einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringt;
 - b. die Voraussetzungen nach Artikel 20 FINIG einhalten im Falle von ausländischen Finanzinstituten, die Vermögenswerte verwalten oder eine Tätigkeit als Trustee ausüben (Art. 52 Abs. 1 Bst. a FINIG);
 - c.
   einer Aufsicht unterstehen:
@@ -1147,17 +1147,17 @@ Die Prüfgesellschaft übermittelt ihren Bericht:
 
 Das ausländische Finanzinstitut holt vor der Aufhebung einer Zweigniederlassung die Genehmigung der FINMA ein.
 
-## 6. Abschnitt:[^37] Vertretungen (Art. 58 Abs. 1 und 2 sowie 59 FINIG)
+## 6. Abschnitt:[^38] Vertretungen (Art. 58 Abs. 1 und 2 sowie 59 FINIG)
 
 ###### Art. 82
 
 <sup>1</sup>
 
-Die Vertretung eines ausländischen Finanzinstituts, die Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG[^38] erbringt, muss:
+Die Vertretung eines ausländischen Finanzinstituts, die Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG[^39] erbringt, muss:
 
 - a. die Bestimmungen des FIDLEG einhalten;
 - b. ihre Kundenberaterinnen und -berater in ein Beraterregister nach Artikel 28 FIDLEG eintragen lassen, wenn diese ihre Dienstleistungen in der Schweiz nicht ausschliesslich gegenüber professionellen oder institutionellen Kunden nach Artikel 4 FIDLEG erbringen.
-- [tab] <sup>2</sup> Das Verbot zur Errichtung einer Vertretung einer ausländischen Fondsleitung nach Artikel 58 Absatz 2 FINIG[^39] gilt ausschliesslich für Vertretungstätigkeiten in Bezug auf die Leitung und Verwaltung von Anlagefonds.
+- [tab] <sup>2</sup> Das Verbot zur Errichtung einer Vertretung einer ausländischen Fondsleitung nach Artikel 58 Absatz 2 FINIG[^40] gilt ausschliesslich für Vertretungstätigkeiten in Bezug auf die Leitung und Verwaltung von Anlagefonds.
 
 # 3. Kapitel: Aufsicht
 
@@ -1176,13 +1176,13 @@ Die Vertretung eines ausländischen Finanzinstituts, die Finanzdienstleistungen 
 Die Aufsichtsorganisation prüft laufend, ob die ihr unterstellten Beaufsichtigten insbesondere:
 
 - a. den Anforderungen des FINIG genügen;
-- b. die Pflichten nach dem Geldwäschereigesetz vom 10. Oktober 1997[^40] (GwG) einhalten;
-- c. die Pflichten nach dem FIDLEG[^41] einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringen;
-- d. die Pflichten nach dem KAG[^42] einhalten, wenn sie dem KAG unterstellte Tätigkeiten ausüben.
+- b. die Pflichten nach dem Geldwäschereigesetz vom 10. Oktober 1997[^41] (GwG) einhalten;
+- c. die Pflichten nach dem FIDLEG[^42] einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringen;
+- d. die Pflichten nach dem KAG[^43] einhalten, wenn sie dem KAG unterstellte Tätigkeiten ausüben.
 
 <sup>2</sup> Die FINMA macht den Aufsichtsorganisationen Vorgaben für die Prüfung und Aufsicht. Insbesondere gibt sie den Aufsichtsorganisationen ein System zur Risikobeurteilung sowie Mindestanforderungen an das Aufsichtskonzept vor. Sie hört die Aufsichtsorganisationen vorgängig an.
 
-<sup>3</sup> Prüfhandlungen und deren Ergebnisse sind in Prüfberichten festzuhalten. Prüfberichte sind in einer Amtssprache zu verfassen. Ausnahmen durch Prüfgesellschaften nach Artikel 43*k* FINMAG[^43] bedürfen der Zustimmung der Aufsichtsorganisation.
+<sup>3</sup> Prüfhandlungen und deren Ergebnisse sind in Prüfberichten festzuhalten. Prüfberichte sind in einer Amtssprache zu verfassen. Ausnahmen durch Prüfgesellschaften nach Artikel 43*k* FINMAG[^44] bedürfen der Zustimmung der Aufsichtsorganisation.
 
 <sup>4</sup> Beaufsichtigt die Aufsichtsorganisation ein Finanzinstitut, dessen Tätigkeit bei Überschreiten von Schwellenwerten eine höhere Bewilligung erfordert, so überwacht sie die Einhaltung dieser Schwellenwerte und meldet deren Überschreiten der FINMA und dem Finanzinstitut.
 
@@ -1196,7 +1196,7 @@ Bei Vermögensverwaltern und Trustees koordinieren die FINMA und die Aufsichtsor
 
 Sofern die Aufsichtsorganisation die Prüfung der Beaufsichtigten nicht selber ausführt, stellt sie sicher, dass:
 
-- a. die beigezogene Prüfgesellschaft korrekt mandatiert und nach Artikel 43*k* FINMAG[^44] zugelassen ist;
+- a. die beigezogene Prüfgesellschaft korrekt mandatiert und nach Artikel 43*k* FINMAG[^45] zugelassen ist;
 - b. die beigezogene Prüfgesellschaft die Vorgaben der FINMA umsetzt;
 - c. die Prüfgebiete und die entsprechenden Prüftiefen der Risikoeinschätzung ihrem Aufsichtskonzept entspricht; und
 - d. sie umgehend über Missstände informiert wird.
@@ -1220,9 +1220,9 @@ Sofern die Aufsichtsorganisation die Prüfung der Beaufsichtigten nicht selber a
 Die Prüfgesellschaft prüft, ob die Beaufsichtigten insbesondere:
 
 - a. den Anforderungen des FINIG genügen;
-- b. die Pflichten nach dem GwG[^45] einhalten;
-- c. die Pflichten nach dem FIDLEG[^46] einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringen;
-- d. die Pflichten nach dem KAG[^47] einhalten, wenn sie dem KAG unterstellte Tätigkeiten ausüben.
+- b. die Pflichten nach dem GwG[^46] einhalten;
+- c. die Pflichten nach dem FIDLEG[^47] einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringen;
+- d. die Pflichten nach dem KAG[^48] einhalten, wenn sie dem KAG unterstellte Tätigkeiten ausüben.
 
 <sup>2</sup> Beaufsichtigte, für welche die Prüfgesellschaft eine jährliche Risikoanalyse einreicht, sind von der Pflicht zur Berichterstattung über die Konformität der Geschäftstätigkeit nach Artikel 63 Absatz 3 FINIG befreit.
 
@@ -1234,7 +1234,7 @@ Prüfgesellschaften von Beaufsichtigten, die nach Artikel 14, 27 oder 35 FINIG z
 
 ###### Art. 90
 
-Artikel 24 BankG[^48] gilt für Fondsleitungen und Wertpapierhäuser sinngemäss.
+Artikel 24 BankG[^49] gilt für Fondsleitungen und Wertpapierhäuser sinngemäss.
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -1246,7 +1246,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>1</sup>
 
-Vermögensverwalter und Trustees, die bis zum Inkrafttreten des FINIG von der FINMA als direkt unterstellte Finanzintermediäre nach GwG[^49] beaufsichtigt wurden, müssen sich keiner Selbstregulierungsorganisation nach Artikel 24 GwG mehr anschliessen, wenn sie innerhalb eines Jahres nach Inkrafttreten des FINIG:
+Vermögensverwalter und Trustees, die bis zum Inkrafttreten des FINIG von der FINMA als direkt unterstellte Finanzintermediäre nach GwG[^50] beaufsichtigt wurden, müssen sich keiner Selbstregulierungsorganisation nach Artikel 24 GwG mehr anschliessen, wenn sie innerhalb eines Jahres nach Inkrafttreten des FINIG:
 
 - a. von einer Aufsichtsorganisation die Zusage einer Unterstellung nach Artikel 7 Absatz 2 FINIG erhalten; und
 - b. bei der FINMA ein Bewilligungsgesuch stellen.
@@ -1262,7 +1262,7 @@ Sie erstatten einen Bericht über die Konformität ihrer Geschäftstätigkeit mi
 
 <sup>1</sup> Artikel 5 Absatz 2 FINIG ist nicht anwendbar auf Finanzinstitute, die bei Inkrafttreten des FINIG bereits im Handelsregister eingetragen sind.
 
-<sup>2</sup> Finanzinstitute, die Finanzdienstleistungen nach FIDLEG[^50] erbringen, haben sich spätestens sechs Monate, nachdem das Eidgenössische Finanzdepartement für sie eine Ombudsstelle nach Artikel 84 FIDLEG anerkannt oder errichtet hat, der Ombudsstelle anzuschliessen. Die Frist ist gewahrt mit Einreichen des Gesuchs.
+<sup>2</sup> Finanzinstitute, die Finanzdienstleistungen nach FIDLEG[^51] erbringen, haben sich spätestens sechs Monate, nachdem das Eidgenössische Finanzdepartement für sie eine Ombudsstelle nach Artikel 84 FIDLEG anerkannt oder errichtet hat, der Ombudsstelle anzuschliessen. Die Frist ist gewahrt mit Einreichen des Gesuchs.
 
 <sup>3</sup> Finanzinstitute mit Sitz im Ausland, die aufgrund einer Zweigniederlassung oder Vertretung in der Schweiz bereits über eine Bewilligung verfügen, müssen kein neues Bewilligungsgesuch stellen. Sie müssen die gesetzlichen Anforderungen innert eines Jahres ab Inkrafttreten erfüllen.
 
@@ -1270,7 +1270,7 @@ Sie erstatten einen Bericht über die Konformität ihrer Geschäftstätigkeit mi
 
 <sup>5</sup> Artikel 77 Absatz 3 ist nicht anwendbar auf Zweigniederlassungen, die bei Inkrafttreten des FINIG bereits im Handelsregister eingetragen sind.
 
-<sup>6</sup> Befreiungen, welche die FINMA gestützt auf Artikel 18 Absatz 3 KAG[^51] in der Fassung vom 28. September 2012[^52] Vermögensverwaltern kollektiver Kapitalanlagen gewährt hat, gelten im Rahmen von Artikel 7 dieser Verordnung weiter.
+<sup>6</sup> Befreiungen, welche die FINMA gestützt auf Artikel 18 Absatz 3 KAG[^52] in der Fassung vom 28. September 2012[^53] Vermögensverwaltern kollektiver Kapitalanlagen gewährt hat, gelten im Rahmen von Artikel 7 dieser Verordnung weiter.
 
 ###### Art. 94 Inkrafttreten
 
@@ -1284,13 +1284,13 @@ Anhang 1
 
 I
 
-Die Börsenverordnung vom 2. Dezember 1996[^53] wird aufgehoben.
+Die Börsenverordnung vom 2. Dezember 1996[^54] wird aufgehoben.
 
 II
 
 Die folgenden Erlasse werden wie folgt geändert:
 
-…[^54]
+…[^55]
 
 [^1]: SR 954.1
 [^2]: SR 210
@@ -1303,46 +1303,47 @@ Die folgenden Erlasse werden wie folgt geändert:
 [^9]: SR 961.01
 [^10]: SR 951.31
 [^11]: SR 961.01
-[^12]: SR 950.1
-[^13]: SR 952.0
-[^14]: SR 958.1
-[^15]: Fassung gemäss Ziff. I 7 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^16]: SR 220
+[^12]: Fassung gemäss Anhang 10 Ziff. II 30 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^13]: SR 950.1
+[^14]: SR 952.0
+[^15]: SR 958.1
+[^16]: Fassung gemäss Ziff. I 7 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
 [^17]: SR 220
 [^18]: SR 220
 [^19]: SR 220
-[^20]: SR 951.31
-[^21]: SR 220
-[^22]: SR 951.31
-[^23]: SR 952.03
-[^24]: SR 220
-[^25]: SR 951.31
-[^26]: SR 951.311
-[^27]: SR 950.1
-[^28]: SR 952.03
-[^29]: Eingefügt durch Ziff. I 7 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^30]: SR 952.02
-[^31]: SR 952.06
-[^32]: SR 952.02
-[^33]: Ausdruck gemäss Ziff. I 7 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^34]: SR 958.1
-[^35]: Die Berichtigung vom 26. Aug. 2022 betrifft nur den französischen Text (AS 2022 470).
-[^36]: SR 950.1
-[^37]: Fassung gemäss Ziff. I 7 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
-[^38]: SR 950.1
-[^39]: SR 954.1
-[^40]: SR 955.0
-[^41]: SR 950.1
-[^42]: SR 951.31
-[^43]: SR 956.1
+[^20]: SR 220
+[^21]: SR 951.31
+[^22]: SR 220
+[^23]: SR 951.31
+[^24]: SR 952.03
+[^25]: SR 220
+[^26]: SR 951.31
+[^27]: SR 951.311
+[^28]: SR 950.1
+[^29]: SR 952.03
+[^30]: Eingefügt durch Ziff. I 7 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^31]: SR 952.02
+[^32]: SR 952.06
+[^33]: SR 952.02
+[^34]: Ausdruck gemäss Ziff. I 7 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^35]: SR 958.1
+[^36]: Die Berichtigung vom 26. Aug. 2022 betrifft nur den französischen Text (AS 2022 470).
+[^37]: SR 950.1
+[^38]: Fassung gemäss Ziff. I 7 der V vom 18. Juni 2021 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 400).
+[^39]: SR 950.1
+[^40]: SR 954.1
+[^41]: SR 955.0
+[^42]: SR 950.1
+[^43]: SR 951.31
 [^44]: SR 956.1
-[^45]: SR 955.0
-[^46]: SR 950.1
-[^47]: SR 951.31
-[^48]: SR 952.0
-[^49]: SR 955.0
-[^50]: SR 950.1
-[^51]: SR 951.31
-[^52]: AS 2013 585
-[^53]: [AS 1997 85 2044 Art. 2, 2004 2781, 2005 4849 Ziff. III, 2006 4307 Anhang 7 Ziff. 2, 2008 5363 Anhang Ziff. 9, 2012 5441 Anhang 6 Ziff. 3, 2013 1111, 2014 1269 Anhang 2 Ziff. 6 2321 Anhang 4 Ziff. 2 4295 Anhang Ziff. 4, 2015 5413 Anhang 1 Ziff. 12, 2017 3715 Ziff. III]
-[^54]: Die Änderungen können unter AS 2019 4633 konsultiert werden.
+[^45]: SR 956.1
+[^46]: SR 955.0
+[^47]: SR 950.1
+[^48]: SR 951.31
+[^49]: SR 952.0
+[^50]: SR 955.0
+[^51]: SR 950.1
+[^52]: SR 951.31
+[^53]: AS 2013 585
+[^54]: [AS 1997 85, 2044 Art. 2; 2004 2781; 2005 4849 Ziff. III; 2006 4307 Anhang 7 Ziff. 2; 2008 5363 Anhang Ziff. 9; 2012 5441 Anhang 6 Ziff. 3; 2013 1111; 2014 1269 Anhang 2 Ziff. 6, 2321 Anhang 4 Ziff. 2, 4295 Anhang Ziff. 4; 2015 5413 Anhang 1 Ziff. 12; 2017 3715 Ziff. III]
+[^55]: Die Änderungen können unter AS 2019 4633 konsultiert werden.
