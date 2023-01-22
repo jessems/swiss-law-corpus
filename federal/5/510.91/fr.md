@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA)"
 short: "LSIA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-823-20230101-fr-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2009-823-20230123-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les systèmes d’information de l’armée<sup>[^1]</s
 
 (LSIA)
 
-du 3 octobre 2008 (État le 1<sup>er</sup> janvier 2023)
+du 3 octobre 2008 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -271,7 +271,7 @@ Le Groupement Défense communique les données ci-après aux services et personn
 
 - a. les associations militaires et les sociétés de tir: l’adresse, le grade et l’incorporation des personnes astreintes au service militaire, pour le recrutement de membres ou la souscription d’abonnements, ainsi que pour les activités hors du service;
 - b. les médias: le nom, le grade et l’incorporation en cas de promotion ou de nomination;
-- c.[^37] le service fédéral chargé du casier judiciaire: l’identité des personnes visées par la communication prévue à l’art. 367, al. 2quater, du code pénal[^38];
+- c.[^37] le service fédéral qui gère le casier judiciaire informatique VOSTRA: l’identité des personnes devant être annoncées aux termes de l’art. 59 de la loi du 17 juin 2016 sur le casier judiciaire[^38];
 - d. le service compétent chargé du marquage des uniformes et du matériel personnel: le nom et le prénom, ainsi que, pour le matériel personnel, le numéro AVS;
 - e.[^39] l’Office central des armes et les autorités cantonales compétentes: la décision attestant l’existence de motifs qui s’opposent à la remise d’une arme personnelle ou justifient sa reprise préventive ou son retrait.
 
@@ -2148,8 +2148,8 @@ Annexe
 [^34]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^35]: Nouvelle teneur selon le ch. I 12 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^36]: Nouvelle teneur selon l’annexe 2 ch. 4 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^37]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^38]: RS 311.0
+[^37]: Nouvelle teneur selon l’annexe 2 ch. 4 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^38]: RS 330
 [^39]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
 [^40]: RS 514.54
 [^41]: Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
