@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/468"
 title: "Bundesgesetz vom 19. März 2004 über die Teilung eingezogener Vermögenswerte (TEVG)"
 short: "TEVG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/468/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2004-468-20070101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/468/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2004-468-20230123-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Teilung eingezogener Vermögenswerte
 
 (TEVG)
 
-vom 19. März 2004 (Stand am 1. Januar 2007)
+vom 19. März 2004 (Stand am 23. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -74,33 +74,42 @@ Der Nettobetrag der eingezogenen Vermögenswerte ist wie folgt aufzuteilen:
 
 <sup>4</sup> Die beteiligten Kantone und der Bund können über ihre Anteile Vereinbarungen treffen, die von den Absätzen 1–3 abweichen.
 
-## 2. Abschnitt: Teilungsverfahren, Rechtsschutz und Vollstreckung[^7]
+## 2. Abschnitt: Teilungsverfahren, Rechtsschutz, Vollstreckung und Archivierung[^7]
 
 ###### Art. 6 Teilungsverfahren
 
-<sup>1</sup> Die kantonalen oder eidgenössischen Behörden teilen dem Bundesamt für Justiz (Bundesamt) rechtskräftige Entscheide über die Einziehung von Vermögenswerten innerhalb von zehn Tagen mit, wenn der Bruttobetrag nicht offensichtlich weniger als 100 000 Franken beträgt (Art. 3).
+<sup>1</sup>
 
-<sup>2</sup> Das Bundesamt setzt ihnen eine Frist, innert welcher sie ihm die für den Teilungsentscheid notwendigen Unterlagen einzureichen haben, namentlich Listen der Kosten und Verwendungen zu Gunsten Geschädigter (Art. 4) sowie der Gemeinwesen, die voraussichtlich am Teilungsverfahren beteiligt sind (Art. 5).
+Rechtskräftige Entscheide über die Einziehung von Vermögenswerten werden dem Bundesamt für Justiz (BJ) mitgeteilt:
 
-<sup>3</sup> Das Bundesamt weist sie an, wie ihm die eingezogenen Werte zur Verfügung zu stellen sind.
+- a. gemäss Artikel 61 des Strafregistergesetzes vom 17. Juni 2016[^8], wenn der Einziehungsentscheid zusammen mit einem strafrechtlichen Entscheid im Strafregister einzutragen ist;
+- b. innerhalb von zehn Tagen durch die kantonale oder eidgenössische Behörde, wenn es sich um einen selbstständigen Einziehungsentscheid handelt, dessen Bruttobetrag mindestens 100 000 Franken beträgt.[^9]
+
+<sup>2</sup> Das BJ setzt den kantonalen oder den eidgenössischen Behörden eine Frist, innert welcher sie ihm die für den Teilungsentscheid notwendigen Unterlagen einzureichen haben, namentlich Listen der Kosten und Verwendungen zu Gunsten Geschädigter (Art. 4) sowie der Gemeinwesen, die voraussichtlich am Teilungsverfahren beteiligt sind (Art. 5).[^10]
+
+<sup>3</sup> Das BJ[^11] weist sie an, wie ihm die eingezogenen Werte zur Verfügung zu stellen sind.
 
 <sup>4</sup> Es setzt den Behörden der Kantone, sowie, in Angelegenheiten, welche in die Zuständigkeit von Bundesbehörden fallen, der Bundesanwaltschaft oder der zuständigen Verwaltungsbehörde des Bundes, eine Frist zur Stellungnahme.
 
-<sup>5</sup> Übersteigt der Bruttobetrag der eingezogenen Vermögenswerte 10 Millionen Franken, so holt das Bundesamt die Stellungnahme der Eidgenössischen Finanzverwaltung ein.
+<sup>5</sup> Übersteigt der Bruttobetrag der eingezogenen Vermögenswerte 10 Millionen Franken, so holt das BJ die Stellungnahme der Eidgenössischen Finanzverwaltung ein.
 
-<sup>6</sup> Das Bundesamt erlässt eine Verfügung über die Beträge, die den beteiligten Kantonen und dem Bund zustehen.
+<sup>6</sup> Das BJ erlässt eine Verfügung über die Beträge, die den beteiligten Kantonen und dem Bund zustehen.
 
-<sup>7</sup> Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 1968[^8] über das Verwaltungsverfahren.
+<sup>7</sup> Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 1968[^12] über das Verwaltungsverfahren.
 
-###### Art. 7 Rechtsschutz[^9]
+###### Art. 7 Rechtsschutz[^13]
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^10]
+<sup>1</sup> Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^14]
 
 <sup>2</sup> Beschwerdeberechtigt sind die von der Verfügung betroffenen Kantone.
 
 ###### Art. 8 Vollstreckung des Teilungsentscheides
 
-Nach Eintritt der Rechtskraft des Teilungsentscheides überweist das Bundesamt die Beträge den beteiligten Kantonen und dem Bund.
+Nach Eintritt der Rechtskraft des Teilungsentscheides überweist das BJ die Beträge den beteiligten Kantonen und dem Bund.
+
+###### Art. 8a[^15] Archivierung des Falldossiers
+
+Das BJ führt für jeden gemeldeten Einziehungsentscheid ein Falldossier. Nach vollzogener Teilung wird das vollständige Falldossier an das Bundesarchiv weitergeleitet.
 
 ## 3. Abschnitt: Besondere Bestimmungen
 
@@ -110,9 +119,9 @@ Wird die Einziehungsverfügung nach der Teilung geändert und dabei die ganze od
 
 ###### Art. 10 Spätere Teilung abgezogener Beträge
 
-<sup>1</sup> Werden den kantonalen oder eidgenössischen Behörden abgezogene Kosten oder Verwendungen zu Gunsten Geschädigter nachträglich erstattet (Art. 4) oder ergibt sich beim Strafvollzug eine Einsparungvon Kosten (Art. 4 Abs. 1 Bst. c), so ist dieser Betrag dem Bundesamt zur Verfügung zu stellen, wenn er 10 000 Franken übersteigt.
+<sup>1</sup> Werden den kantonalen oder eidgenössischen Behörden abgezogene Kosten oder Verwendungen zu Gunsten Geschädigter nachträglich erstattet (Art. 4) oder ergibt sich beim Strafvollzug eine Einsparungvon Kosten (Art. 4 Abs. 1 Bst. c), so ist dieser Betrag dem BJ zur Verfügung zu stellen, wenn er 10 000 Franken übersteigt.
 
-<sup>2</sup> Das Bundesamt führt die Teilung dieses Betrages entsprechend dem nach Artikel 6 Absatz 6 ergangenen Entscheid durch.
+<sup>2</sup> Das BJ führt die Teilung dieses Betrages entsprechend dem nach Artikel 6 Absatz 6 ergangenen Entscheid durch.
 
 # 3. Kapitel: Teilung zwischen Staaten
 
@@ -131,35 +140,35 @@ Der Bund kann Vereinbarungen über die Teilung von Vermögenswerten abschliessen
 
 ###### Art. 12 Verhandlungen
 
-<sup>1</sup> Kommt infolge oder im Hinblick auf eine Einziehung eine Teilung mit einem ausländischen Staat in Betracht, so informieren die Behörden der Kantone oder des Bundes das Bundesamt.
+<sup>1</sup> Kommt infolge oder im Hinblick auf eine Einziehung eine Teilung mit einem ausländischen Staat in Betracht, so informieren die Behörden der Kantone oder des Bundes das BJ.
 
-<sup>2</sup> Das Bundesamt führt mit den ausländischen Behörden die Verhandlungen über den Abschluss einer Teilungsvereinbarung. Es hört vorgängig die zuständigen Behörden der Kantone sowie, in Angelegenheiten, welche in die Zuständigkeit von Bundesbehörden fallen, die Bundesanwaltschaft oder die zuständige Verwaltungsbehörde des Bundes an und informiert die zuständige Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten.
+<sup>2</sup> Das BJ führt mit den ausländischen Behörden die Verhandlungen über den Abschluss einer Teilungsvereinbarung. Es hört vorgängig die zuständigen Behörden der Kantone sowie, in Angelegenheiten, welche in die Zuständigkeit von Bundesbehörden fallen, die Bundesanwaltschaft oder die zuständige Verwaltungsbehörde des Bundes an und informiert die zuständige Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten.
 
 <sup>3</sup> Die Teilungsvereinbarung muss die Teilungsmodalitäten und den Teilungsschlüssel enthalten. In der Regel sind die eingezogenen Vermögenswerte gleichmässig zwischen der Schweiz und dem ausländischen Staat aufzuteilen. Von dieser Regel kann in begründeten Fällen abgewichen werden und dabei auch eine Rückerstattung an den ausländischen Staat vorgenommen werden, namentlich in Anbetracht der Natur des Anlassdeliktes, des Ortes, wo sich die Vermögenswerte befinden, der Bedeutung der von den beteiligten Staaten geleisteten Beiträge an die Untersuchung, der zwischen der Schweiz und dem ausländischen Staat herrschenden Gepflogenheiten oder Zusicherungen des Gegenrechts sowie wegen des internationalen Kontextes und der Bedeutung der verletzten Interessen des ausländischen Staates.
 
 ###### Art. 13 Abschluss der Teilungsvereinbarung
 
-<sup>1</sup> Das Bundesamt schliesst die Teilungsvereinbarung ab. Übersteigt der Bruttobetrag der eingezogenen oder einzuziehenden Vermögenswerte 10 Millionen Franken, so holt es die Genehmigung des Eidgenössischen Justiz- und Polizeidepartements ein; dieses hört vorgängig das Eidgenössische Finanzdepartement an.
+<sup>1</sup> Das BJ schliesst die Teilungsvereinbarung ab. Übersteigt der Bruttobetrag der eingezogenen oder einzuziehenden Vermögenswerte 10 Millionen Franken, so holt es die Genehmigung des Eidgenössischen Justiz- und Polizeidepartements ein; dieses hört vorgängig das Eidgenössische Finanzdepartement an.
 
-<sup>2</sup> In Fällen von politischer Bedeutung holt das Bundesamt vor Abschluss der Teilungsvereinbarung die Stellungnahme der zuständigen Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten ein.
+<sup>2</sup> In Fällen von politischer Bedeutung holt das BJ vor Abschluss der Teilungsvereinbarung die Stellungnahme der zuständigen Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten ein.
 
-<sup>3</sup> Sind schweizerische Behörden zur Einziehung der Vermögenswerte zuständig, so holt das Bundesamt die Zustimmung der zuständigen Behörden der betroffenen Kantone und des Bundes ein. Im Fall von Meinungsverschiedenheiten entscheidet der Bundesrat endgültig.
+<sup>3</sup> Sind schweizerische Behörden zur Einziehung der Vermögenswerte zuständig, so holt das BJ die Zustimmung der zuständigen Behörden der betroffenen Kantone und des Bundes ein. Im Fall von Meinungsverschiedenheiten entscheidet der Bundesrat endgültig.
 
 ###### Art. 14 Vollstreckung der Teilungsvereinbarung
 
-<sup>1</sup> In der Schweiz befindliche Vermögenswerte, welche Gegenstand der Teilungsvereinbarung bilden, sind dem Bundesamt auszuhändigen; dieses überweist dem ausländischen Staat den ihm zustehenden Anteil. Es kann die kantonalen Behörden beauftragen, dem ausländischen Staat seinen Anteil direkt zu überweisen.
+<sup>1</sup> In der Schweiz befindliche Vermögenswerte, welche Gegenstand der Teilungsvereinbarung bilden, sind dem BJ auszuhändigen; dieses überweist dem ausländischen Staat den ihm zustehenden Anteil. Es kann die kantonalen Behörden beauftragen, dem ausländischen Staat seinen Anteil direkt zu überweisen.
 
-<sup>2</sup> Befinden sich die Vermögenswerte im Ausland, so ist der Anteil, der gemäss Teilungsvereinbarung der Schweiz zusteht, dem Bundesamt zu überweisen.
+<sup>2</sup> Befinden sich die Vermögenswerte im Ausland, so ist der Anteil, der gemäss Teilungsvereinbarung der Schweiz zusteht, dem BJ zu überweisen.
 
 ###### Art. 15 Innerstaatliche Teilung
 
 <sup>1</sup> Werden die Vermögenswerte von schweizerischen Behörden in der Schweiz eingezogen, ist der nach der Teilungsvereinbarung der Schweiz zustehende Anteil nach Artikel 5 aufzuteilen.
 
-<sup>2</sup> Wird die Einziehung von einem ausländischen Staat ausgesprochen, so ist der Teilbetrag von <sup>5</sup>/<sub>10</sub> nach Artikel 5 Absatz 1 Buchstabe a zu gleichen Teilen unter den Kantonen, die im Rahmen eines Rechtshilfe- oder Auslieferungsersuchens Ermittlungen durchführten oder der ausländischen Behörde unaufgefordert Beweismittel übermittelt haben, sowie, wenn neben dem Bundesamt noch eine andere Bundesbehörde beteiligt war, dem Bund aufzuteilen.
+<sup>2</sup> Wird die Einziehung von einem ausländischen Staat ausgesprochen, so ist der Teilbetrag von <sup>5</sup>/<sub>10</sub> nach Artikel 5 Absatz 1 Buchstabe a zu gleichen Teilen unter den Kantonen, die im Rahmen eines Rechtshilfe- oder Auslieferungsersuchens Ermittlungen durchführten oder der ausländischen Behörde unaufgefordert Beweismittel übermittelt haben, sowie, wenn neben dem BJ noch eine andere Bundesbehörde beteiligt war, dem Bund aufzuteilen.
 
 <sup>3</sup> Befinden sich die Vermögenswerte im Ausland, ist der Teilbetrag von <sup>2</sup>/<sub>10</sub> nach Artikel 5 Absatz 1 Buchstabe c unter den anderen beteiligten Gemeinwesen im Verhältnis der ihnen zustehenden Anteile aufzuteilen.
 
-<sup>4</sup> Das Bundesamt entscheidet über die Verteilung des Betrages, der gemäss Teilungsvereinbarung der Schweiz zusteht. Die Artikel 4 und 6–10 sind sinngemäss anwendbar.
+<sup>4</sup> Das BJ entscheidet über die Verteilung des Betrages, der gemäss Teilungsvereinbarung der Schweiz zusteht. Die Artikel 4 und 6–10 sind sinngemäss anwendbar.
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -179,7 +188,7 @@ Die Änderung des bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 2004[^11]
+Datum des Inkrafttretens: 1. August 2004[^16]
 
 Anhang
 
@@ -189,7 +198,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^12]
+…[^17]
 
 [^1]: SR 101
 [^2]: BBl 2002 441
@@ -197,9 +206,14 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^4]: SR 444.1
 [^5]: SR 311.0;mit Inkrafttreten der Änd. vom 13. Dez. 2002 des Allgemeinen Teils des Strafgesetzbuches (BBl 2002 8240) wird Art. 60 zu Art. 73.
 [^6]: SR 311.0; mit Inkrafttreten der Änd. vom 13. Dez. 2002 des Allgemeinen Teils des Strafgesetzbuches (BBl 2002 8240) wird Art. 59 Ziff. 2 Abs. 3 zu Art. 71 Abs. 3.
-[^7]: Fassung gemäss Anhang Ziff. 28 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
-[^8]: SR 172.021
-[^9]: Fassung gemäss Anhang Ziff. 28 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
-[^10]: Fassung gemäss Anhang Ziff. 28 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
-[^11]: BRB vom 2. Juni 2004 (AS 2004 3509)
-[^12]: Die Änderungen können unter AS 2004 3503 konsultiert werden.
+[^7]: Fassung gemäss Anhang 1 Ziff. 6 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^8]: SR 330
+[^9]: Fassung gemäss Anhang 1 Ziff. 6 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^10]: Fassung gemäss Anhang 1 Ziff. 6 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^11]: Ausdruck gemäss Anhang 1 Ziff. 6 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^12]: SR 172.021
+[^13]: Fassung gemäss Anhang Ziff. 28 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^14]: Fassung gemäss Anhang Ziff. 28 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^15]: Eingefügt durch Anhang 1 Ziff. 6 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^16]: BRB vom 2. Juni 2004
+[^17]: Die Änderungen können unter AS 2004 3503 konsultiert werden.
