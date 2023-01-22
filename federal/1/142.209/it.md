@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2023-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20230111/it/xml/fedlex-data-admin-ch-eli-cc-2007-763-20230111-it-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2007-763-20230123-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti della legge federale <br>sugli stranieri e la loro
 
 (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)
 
-del 24 ottobre 2007 (Stato 11 gennaio 2023)
+del 24 ottobre 2007 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -78,7 +78,7 @@ Per gli emolumenti cantonali, la procedura è retta dal diritto cantonale.
 | f. per la proroga del termine di controllo della carta di soggiorno certificante il domicilio | <br>65 |
 | g. per la proroga del termine durante il quale resta in vigore il permesso di domicilio di uno straniero che si trova all’estero | <br>65 |
 | h. per la proroga della carta di soggiorno di persone ammesse provvisoriamente | <br>40 |
-| i. per la richiesta di un estratto del casellario giudiziale | 25 |
+| i.[^9] per la richiesta di un estratto del casellario giudiziale informatizzato VOSTRA o di un casellario giudiziale estero | 25 |
 | j. per tutti i cambiamenti nel Sistema d’informazione centrale sulla migrazione (SIMIC) che non richiedono il rilascio di una nuova carta di soggiorno, nello specifico per il cambiamento di indirizzo | <br>30 |
 | k. per la conferma della notifica dei lavoratori e dei lavoratori indipendenti | <br>25 |
 | l. per la verifica, la registrazione e il trattamento in SIMIC di tutte le restanti modifiche alla carta di soggiorno | 40 |
@@ -100,9 +100,9 @@ Per gli emolumenti cantonali, la procedura è retta dal diritto cantonale.
 
 <sup>4</sup>
 
-Per i cittadini di uno Stato parte dell’ALC[^9] o di uno Stato membro dell’AELS e per i lavoratori distaccati da un’impresa con sede in uno Stato parte dell’ALC o in uno Stato membro dell’AELS per un soggiorno in Svizzera di oltre 90 giorni lavorativi nell’arco di un anno civile, vigono gli emolumenti massimi seguenti:
+Per i cittadini di uno Stato parte dell’ALC[^10] o di uno Stato membro dell’AELS e per i lavoratori distaccati da un’impresa con sede in uno Stato parte dell’ALC o in uno Stato membro dell’AELS per un soggiorno in Svizzera di oltre 90 giorni lavorativi nell’arco di un anno civile, vigono gli emolumenti massimi seguenti:
 
-- a.[^10] l’emolumento per la procedura di cui al capoverso 1 lettera a, b o e, nonché per l’allestimento e la produzione della carta di soggiorno secondo il capoverso 2 lettera b e per il rilevamento e la registrazione dei dati secondo il capoverso 3 lettera b ammonta a 65 franchi al massimo;
+- a.[^11] l’emolumento per la procedura di cui al capoverso 1 lettera a, b o e, nonché per l’allestimento e la produzione della carta di soggiorno secondo il capoverso 2 lettera b e per il rilevamento e la registrazione dei dati secondo il capoverso 3 lettera b ammonta a 65 franchi al massimo;
 - b. la competente autorità cantonale rinuncia a prelevare un emolumento supplementare se le persone interessate presentano un’assicurazione del rilascio di un permesso (cpv. 1 lett. a);
 - c. per le persone non coniugate e minori di 18 anni, l’emolumento per le procedure di autorizzazione di cui al capoverso 1 lettere a–h, l ed m, nonché per l’allestimento e la produzione della carta di soggiorno secondo il capoverso 2 lettera b e per il rilevamento e la registrazione dei dati secondo il capoverso 3 lettera b, ammonta complessivamente a 30 franchi al massimo. L’emolumento per le prestazioni di cui al capoverso 1 lettere i e j ammonta a 20 franchi al massimo.
 
@@ -119,7 +119,7 @@ Per i cittadini di uno Stato non parte dell’ALC e non membro dell’AELS, memb
 
 ###### Art. 9 Determinazione degli emolumenti da parte dei Cantoni
 
-I Cantoni possono fissare loro stessi gli emolumenti per altre decisioni o prestazioni di diritto degli stranieri non previsti dall’articolo 8 nonché per le decisioni prese in materia di mercato del lavoro in applicazione dell’ordinanza del 24 ottobre 2007[^11] sull’ammissione, il soggiorno e l’attività lucrativa.
+I Cantoni possono fissare loro stessi gli emolumenti per altre decisioni o prestazioni di diritto degli stranieri non previsti dall’articolo 8 nonché per le decisioni prese in materia di mercato del lavoro in applicazione dell’ordinanza del 24 ottobre 2007[^12] sull’ammissione, il soggiorno e l’attività lucrativa.
 
 # Sezione 3: Emolumenti federali
 
@@ -130,11 +130,11 @@ I Cantoni possono fissare loro stessi gli emolumenti per altre decisioni o prest
 |  | Fr. |
 |---|---|
 | a. per la sospensione provvisoria di un divieto d’entrata | 150 |
-| b. per l’abrogazione anticipata di un divieto d’entrata | 150.[^12] |
+| b. per l’abrogazione anticipata di un divieto d’entrata | 150.[^13] |
 
 <sup>2</sup>
 
-L’emolumento per il trattamento dei dati nel SIMIC è compreso nell’ammontare dell’emolumento secondo l’articolo 8 ed è prelevato dalla SEM[^13] direttamente presso i Cantoni.[^14] Esso ammonta al massimo a 10 franchi per straniero. Per il calcolo dell’emolumento da parte della SEM sono determinanti:
+L’emolumento per il trattamento dei dati nel SIMIC è compreso nell’ammontare dell’emolumento secondo l’articolo 8 ed è prelevato dalla SEM[^14] direttamente presso i Cantoni.[^15] Esso ammonta al massimo a 10 franchi per straniero. Per il calcolo dell’emolumento da parte della SEM sono determinanti:
 
 - a. la media degli effettivi della popolazione residente straniera al 31 dicembre dell’anno precedente e al 31 agosto dell’anno corrente; e
 - b. le spese annue della SEM per la costituzione, l’esercizio e l’ammortamento del SIMIC nonché per l’esecuzione della LStrI nella misura in cui non sia già previsto un emolumento speciale secondo la presente ordinanza.
@@ -143,27 +143,27 @@ L’emolumento per il trattamento dei dati nel SIMIC è compreso nell’ammontar
 
 <sup>1</sup> Il calcolo degli emolumenti per le decisioni relative al mercato del lavoro della SEM è retto dagli articoli 2 e 4.
 
-<sup>2</sup> Gli emolumenti prelevati per le decisioni prese in materia di mercato del lavoro in applicazione dell’ordinanza del 24 ottobre 2007[^15] sull’ammissione, il soggiorno e l’attività lucrativa, e che sono diretti al datore di lavoro, sono a carico di quest’ultimo.
+<sup>2</sup> Gli emolumenti prelevati per le decisioni prese in materia di mercato del lavoro in applicazione dell’ordinanza del 24 ottobre 2007[^16] sull’ammissione, il soggiorno e l’attività lucrativa, e che sono diretti al datore di lavoro, sono a carico di quest’ultimo.
 
 # Sezione 4: Emolumenti per i visti
 
-###### Art. 12[^16] Emolumenti
+###### Art. 12[^17] Emolumenti
 
 <sup>1</sup> L’importo dell’emolumento è fissato in franchi svizzeri e corrisponde ai seguenti importi in euro:
 
 |  | EUR |
 |---|---|
-| a. per una domanda di visto ai sensi degli articoli 8–10 dell’ordinanza del 15 agosto 2018[^17] concernente l’entrata e il rilascio del visto | 80 |
-| b. per un visto per bambini di età tra i sei e i 12 anni | 40. [^18] |
+| a. per una domanda di visto ai sensi degli articoli 8–10 dell’ordinanza del 15 agosto 2018[^18] concernente l’entrata e il rilascio del visto | 80 |
+| b. per un visto per bambini di età tra i sei e i 12 anni | 40. [^19] |
 
 <sup>2</sup>
 
 Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può, in singoli casi, ridurre o condonare l’emolumento:
 
 - a. al fine di promuovere interessi culturali o sportivi oppure interessi in materia di politica estera, di politica di sviluppo o altri importanti interessi pubblici della Svizzera; o
-- b. per motivi umanitari o per ossequiare obblighi internazionali.[^19]
+- b. per motivi umanitari o per ossequiare obblighi internazionali.[^20]
 
-<sup>3</sup> Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può aumentare gli emolumenti per i cittadini di determinati Stati qualora un accordo internazionale lo preveda.[^20]
+<sup>3</sup> Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può aumentare gli emolumenti per i cittadini di determinati Stati qualora un accordo internazionale lo preveda.[^21]
 
 <sup>4</sup> Sono fatti salvi gli emolumenti previsti da accordi internazionali.
 
@@ -176,11 +176,11 @@ Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può, in
 I visti sono esenti da emolumento per i seguenti stranieri :
 
 - a. i minori di sei anni;
-- b. le persone che vengono in Svizzera in missione ufficiale, comprese le persone beneficiarie di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 2 della legge del 22 giugno 2007[^21] sullo Stato ospite;
+- b. le persone che vengono in Svizzera in missione ufficiale, comprese le persone beneficiarie di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 2 della legge del 22 giugno 2007[^22] sullo Stato ospite;
 - c. i titolari di passaporti ufficiali, in particolare di un passaporto diplomatico, di servizio o speciale valido;
 - d. gli scolari, gli studenti, gli studenti postgrado e gli insegnanti-accompagnatori per un viaggio a fini di studio o formazione;
-- e. i ricercatori cittadini di Paesi terzi, ai quali è applicabile la raccomandazione 2005/761/CE[^22];
-- e<sup>bis</sup>.[^23] i rappresentanti di organizzazioni di utilità pubblica fino all’età di 25 anni che partecipano a manifestazioni organizzate da organizzazioni di utilità pubblica;
+- e. i ricercatori cittadini di Paesi terzi, ai quali è applicabile la raccomandazione 2005/761/CE[^23];
+- e<sup>bis</sup>.[^24] i rappresentanti di organizzazioni di utilità pubblica fino all’età di 25 anni che partecipano a manifestazioni organizzate da organizzazioni di utilità pubblica;
 - f. i borsisti dei Politecnici federali, della Commissione federale delle borse e del Fondo nazionale svizzero per le ricerche scientifiche;
 - g. i borsisti delle Nazioni Unite, delle istituzioni specializzate e di altri organi dell’ONU che vengono in Svizzera presso queste organizzazioni per ricevere istruzioni o per presentare il loro rapporto finale;
 - h. i borsisti della cooperazione tecnica bilaterale e multilaterale o di organizzazioni private, quali la Fondazione Ford o la Fondazione Rockefeller, come pure Swissaid, Swisscontact e Helvetas, che vengono in Svizzera a scopo d’istruzione;
@@ -192,9 +192,9 @@ I visti sono esenti da emolumento per i seguenti stranieri :
   i seguenti familiari di un cittadino di uno Stato dell’UE o dell’AELS:
   - 1. il coniuge e i parenti in linea discendente, se minori di 21 anni o a carico,
   - 2. i parenti e gli affini in linea ascendente, se a carico,
-  - 3. nel caso di studenti, il coniuge e i figli a carico.[^24]
+  - 3. nel caso di studenti, il coniuge e i figli a carico.[^25]
 
-<sup>1bis</sup> In deroga al capoverso 1 lettera c, i visti non sono rilasciati gratuitamente ai titolari di passaporti ufficiali validi della Repubblica del Gambia. Sono fatti salvi gli obblighi internazionali della Svizzera in quanto Stato ospite di conferenze e di organizzazioni internazionali.[^25]
+<sup>1bis</sup> In deroga al capoverso 1 lettera c, i visti non sono rilasciati gratuitamente ai titolari di passaporti ufficiali validi della Repubblica del Gambia. Sono fatti salvi gli obblighi internazionali della Svizzera in quanto Stato ospite di conferenze e di organizzazioni internazionali.[^26]
 
 <sup>2</sup>
 
@@ -203,13 +203,13 @@ D’intesa con il DFAE, la SEM può assoggettare all’emolumento i titolari di 
 - a. da uno Stato che non accorda la reciprocità;
 - b. per scopi che, secondo la prassi costante della Svizzera o il diritto internazionale pubblico, non giustificano questo rilascio.
 
-<sup>3</sup> È fatta salva l’esenzione dagli emolumenti prevista in trattati internazionali.[^26]
+<sup>3</sup> È fatta salva l’esenzione dagli emolumenti prevista in trattati internazionali.[^27]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza del 20 maggio 1987[^27] sulle tasse da riscuotere in applicazione della legge federale concernente la dimora e il domicilio degli stranieri è abrogata.
+L’ordinanza del 20 maggio 1987[^28] sulle tasse da riscuotere in applicazione della legge federale concernente la dimora e il domicilio degli stranieri è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
@@ -223,12 +223,12 @@ Allegato
 
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004<sup>[^28]</sup> tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004<sup>[^29]</sup> sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011<sup>[^30]</sup> tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. Accordo del 17 dicembre 2004<sup>[^31]</sup> tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005<sup>[^32]</sup> tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008<sup>[^33]</sup> tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004<sup>[^29]</sup> tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004<sup>[^30]</sup> sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011<sup>[^31]</sup> tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. Accordo del 17 dicembre 2004<sup>[^32]</sup> tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005<sup>[^33]</sup> tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008<sup>[^34]</sup> tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 [^1]: RS 142.20
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
@@ -238,28 +238,29 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^6]: RS 0.142.113.672
 [^7]: RS 172.041.1
 [^8]: Nuovo testo giusta l’all. n. 2 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^9]: RS 0.142.112.681
-[^10]: Nuovo testo giusta il n. I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1841).
-[^11]: RS 142.201
-[^12]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3045).
-[^13]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 sulle pubblicazioni ufficiali del 17 nov. 2004 (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo
-[^14]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^15]: RS 142.201
-[^16]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^17]: RS 142.204
-[^18]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
+[^9]: Nuovo testo giusta l’all. 10 n. II 2 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^10]: RS 0.142.112.681
+[^11]: Nuovo testo giusta il n. I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1841).
+[^12]: RS 142.201
+[^13]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3045).
+[^14]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 sulle pubblicazioni ufficiali del 17 nov. 2004 (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo
+[^15]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^16]: RS 142.201
+[^17]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^18]: RS 142.204
 [^19]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
-[^20]: Nuovo testo giusta il n. I dell’O dell’11 gen. 2023, in vigore dall’11 gen. 2023 alle ore 18.00 (RU 2023 10).
-[^21]: RS 192.12
-[^22]: Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a facilitare il rilascio, da parte degli Stati membri, di visti uniformi di soggiorno di breve durata per i ricercatori di paesi terzi che si spostano nella Comunità a fini di ricerca scientifica (GU L 289 del 3.11.2005, pag. 23).
-[^23]: Introdotta dal n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010 (RU 2010 1205).
-[^24]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^25]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 5 nov. 2021 (RU 2021 637).
-[^26]: Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^27]: [RU 1987 784; 1995 5266; 1998 194 art. 30, 847; 2002 3985; 2003 1380 art. 18 n. 2, 4331; 2004 1569 n. II 4; 2006 1945 all. 3 n. 3, 3363, 4869 n. I 1]
-[^28]: RS 0.362.31
-[^29]: RS 0.362.1
-[^30]: RS 0.362.11
-[^31]: RS 0.362.32
-[^32]: RS 0.362.33
-[^33]: RS 0.362.311
+[^20]: Nuovo testo giusta l’all. n. 1 dell’O del 14 ago. 2019, in vigore dal 2 feb. 2019 (RU 2019 2633).
+[^21]: Nuovo testo giusta il n. I dell’O dell’11 gen. 2023, in vigore dall’11 gen. 2023 alle ore 18.00 (RU 2023 10).
+[^22]: RS 192.12
+[^23]: Raccomandazione del Parlamento europeo e del Consiglio, del 28 set. 2005, diretta a facilitare il rilascio, da parte degli Stati membri, di visti uniformi di soggiorno di breve durata per i ricercatori di paesi terzi che si spostano nella Comunità a fini di ricerca scientifica (GU L 289 del 3.11.2005, pag. 23).
+[^24]: Introdotta dal n. II dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010 (RU 2010 1205).
+[^25]: Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^26]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 5 nov. 2021 (RU 2021 637).
+[^27]: Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^28]: [RU 1987 784; 1995 5266; 1998 194 art. 30, 847; 2002 3985; 2003 1380 art. 18 n. 2, 4331; 2004 1569 n. II 4; 2006 1945 all. 3 n. 3, 3363, 4869 n. I 1]
+[^29]: RS 0.362.31
+[^30]: RS 0.362.1
+[^31]: RS 0.362.11
+[^32]: RS 0.362.32
+[^33]: RS 0.362.33
+[^34]: RS 0.362.311
