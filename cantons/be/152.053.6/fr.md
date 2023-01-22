@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.6"
 title: "Reglement über die Berechtigungen der Gerichtsbehörden und der Staatsanwaltschaft für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214815/fr"
+version: "2023-01-23"
+source: "https://www.lexfind.ch/tolv/225255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33868"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 
 Règlement
 sur les droits d'accès aux fichiers centralisés de données personnelles
-délivrés par les autorités judiciaires et le Ministère public (FDPR JUS)
-du 24.02.2022 (état au 01.03.2022)
+délivrés par les autorités judiciaires et le Ministère public * (FDP R JUS)
+du 24.02.2022 (état au 23.01.2023)
 
 La Direction de la magistrature du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -41,11 +41,10 @@ Champ d'application
 Le présent règlement s'applique aux autoriés judiciaires et au Ministère public
 ainsi qu'aux organisations qu'ils mandatent pour traiter des données personnelles (art. 16 de la loi du 19 février 1986 sur la protection des données
 [LCPD])4).
+Les unités, fonctions et systèmes ayant un droit d'accès, ainsi que les fonctions autorisées à demander la création d'un compte d'utilisateur sont répertoriés, par fichier centralisé de données personnelles, dans les annexes ci-après:
 2
 
-Les unités, fonctions et systèmes ayant un droit d'accès, ainsi que les fonctions autorisées à demander la création d'un compte d'utilisateur sont répertoriés, par fichier centralisé de données personnelles, dans les annexes ci-après:
 a
-1)
 
 annexe 1 pour l'accès à la plateforme GERES,
 
@@ -57,6 +56,7 @@ RSB 152.052
 RSB 152.04
 * Tableaux des modifications à la fin du document
 22-023
+1)
 2)
 
 152.053.6
@@ -88,9 +88,15 @@ la cheffe suppléante de l'état-major des ressources: Stokar von Neuforn
 Tableau des modifications par date de décision
 Décision
 24.02.2022
+10.11.2022
 
 Entrée en vigueur
 01.03.2022
+23.01.2023
+
+10.11.2022
+
+23.01.2023
 
 Elément
 
@@ -99,10 +105,19 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre de l'acte législatif
+Annexe 1
 
 première version
+modifié
 
 22-023
+22-103
+
+Titre et contenu
+modifiés
+
+22-103
 
 152.053.6
 
@@ -113,20 +128,35 @@ Elément
 
 Décision
 
-Texte législatif
-
-24.02.2022
-
-Entrée en vigueur
-01.03.2022
-
 Modification
 
 Référence ROB
 
+24.02.2022
+10.11.2022
+
+Entrée en vigueur
+01.03.2022
+23.01.2023
+
+Texte législatif
+Titre de l'acte législatif
+Annexe 1
+
 première version
+modifié
 
 22-023
+22-103
+
+10.11.2022
+
+23.01.2023
+
+Titre et contenu
+modifiés
+
+22-103
 
 1
 
@@ -205,7 +235,7 @@ Profil de base
 
 Annexe 1 à l’article 2, alinéa 2, lettre a
 
-(état au 01.03.2022)
+(état au 23.01.2023)
 
 Réglementation de la JUS des droits d’accès à la plateforme GERES
 
@@ -264,7 +294,7 @@ domicile)
 
 Profil standard 6 : numéro SYMIC
 
---
+X
 
 Statut des personnes (active, partie, décédée)
 
@@ -327,6 +357,9 @@ Date de l’avis
 
 01.03.2022
 17.02.2022
+
+23.01.2023
+20.10.2022
 
 Avis du Bureau pour la surveillance de la protection des données :
 Historisation (nombre d'années)
