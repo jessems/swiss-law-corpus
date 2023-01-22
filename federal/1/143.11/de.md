@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230101-de-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausweise für Schweizer Staatsangehörige
 
 (Ausweisverordnung, VAwG)
 
-vom 20. September 2002 (Stand am 1. Januar 2023)
+vom 20. September 2002 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -277,7 +277,7 @@ Sofern dieser Abschnitt nicht etwas anderes bestimmt, sind die weiteren Bestimmu
 
 Zur Überprüfung des guten Rufes kann das Bundesamt neben der Anordnung einer Personensicherheitsprüfung namentlich die folgenden Unterlagen von natürlichen oder juristischen Personen gemäss Artikel 6*a* Absätze 1 und 2 AwG, beziehungsweise deren Organe, einfordern:
 
-- a. Auszug aus dem Zentralstrafregister;
+- a.[^38] Privatauszug aus dem Strafregister-Informationssystem VOSTRA;
 - b. Auszug aus dem Handelsregister;
 - c. Auszug der letzten zehn Jahre aus dem Schuldbetreibungs- und Konkursregister;
 - d. Lebenslauf einschliesslich sämtlicher geschäftlicher Engagements;
@@ -290,7 +290,7 @@ Zur Überprüfung des guten Rufes kann das Bundesamt neben der Anordnung einer P
 
 <sup>4</sup> Das Bundesamt kann verlangen, dass die Stellen gemäss Artikel 6*a* Absatz 1 AwG die Überprüfung des guten Rufes der betroffenen Personen periodisch selbstständig vornehmen und die Gewährleistung des guten Rufes bestätigen.
 
-###### Art. 16[^38] Einreichungs- und Prüfungspflicht
+###### Art. 16[^39] Einreichungs- und Prüfungspflicht
 
 <sup>1</sup>
 
@@ -303,15 +303,15 @@ Von den Stellen gemäss Artikel 6*a* Absatz 1 AwG sowie gegebenenfalls den Mitgl
 - e. Sicherheitskonzept, welches namentlich die Gewährleistung des Datenschutzes sowie der Sicherheit der zu produzierenden Ausweise und deren Bestandteile darlegt;
 - f. Beschrieb der getroffenen Massnahmen zur Erlangung, Aufrechterhaltung und Weiterentwicklung des Fachwissens und der Qualifikationen im Ausweisschriftenbereich.
 
-<sup>2</sup> Die Jahresrechnung ist von einer wirtschaftlich und rechtlich unabhängigen Revisionsstelle im Rahmen einer ordentlichen Revision prüfen zu lassen. Als Revisionsstelle können Revisionsunternehmen tätig sein, die über eine Zulassung als Revisionsexpertin oder Revisionsexperte gemäss der Verordnung vom 22. August 2007[^39] über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren verfügen. Für Gesellschaften mit Sitz im Ausland sind gleichwertige ausländische Anforderungen anwendbar.
+<sup>2</sup> Die Jahresrechnung ist von einer wirtschaftlich und rechtlich unabhängigen Revisionsstelle im Rahmen einer ordentlichen Revision prüfen zu lassen. Als Revisionsstelle können Revisionsunternehmen tätig sein, die über eine Zulassung als Revisionsexpertin oder Revisionsexperte gemäss der Verordnung vom 22. August 2007[^40] über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren verfügen. Für Gesellschaften mit Sitz im Ausland sind gleichwertige ausländische Anforderungen anwendbar.
 
 <sup>3</sup> Die Stellen gemäss Artikel 6*a* Absatz 1 AwG weisen periodisch die Einhaltung und Aktualität des Qualitätsmanagementsystems und des Sicherheitskonzeptes nach.
 
-###### Art. 17[^40]
+###### Art. 17[^41]
 
-###### Art. 17a[^41]
+###### Art. 17a[^42]
 
-###### Art. 18 und 19[^42]
+###### Art. 18 und 19[^43]
 
 ## 4. Abschnitt: Austauschpässe
 
@@ -348,7 +348,7 @@ Wird ein Ersatzausweis beantragt, so ist eine Verlustanzeige vorzulegen:
 - a. im Inland: einer schweizerischen Polizeistelle;
 - b. im Ausland: der zuständigen ausländischen Polizeistelle.
 
-###### Art. 24[^43] Verlorene und wieder aufgefundene Ausweise
+###### Art. 24[^44] Verlorene und wieder aufgefundene Ausweise
 
 <sup>1</sup> Der Verlust eines Ausweises im Sinne von Artikel 22 hat dessen Ungültigkeit zur Folge. Der Ausweis darf nicht weiterverwendet werden.
 
@@ -358,13 +358,13 @@ Wird ein Ersatzausweis beantragt, so ist eine Verlustanzeige vorzulegen:
 
 ###### Art. 25 Grundsatz
 
-<sup>1</sup> Der alte Ausweis ist bei der Behörde abzugeben, bei welcher die persönliche Vorsprache nach Artikel 12 stattfindet. Diese macht ihn unbrauchbar, bevor sie den Antrag genehmigt.[^44]
+<sup>1</sup> Der alte Ausweis ist bei der Behörde abzugeben, bei welcher die persönliche Vorsprache nach Artikel 12 stattfindet. Diese macht ihn unbrauchbar, bevor sie den Antrag genehmigt.[^45]
 
-<sup>2</sup> Kann der alte Ausweis im Zeitpunkt der Antragstellung nicht abgegeben werden, weil er beispielsweise noch für eine Reise oder einen Rechtsakt benötigt wird, so muss der Austausch des Ausweises über eine Behörde erfolgen.[^45]
+<sup>2</sup> Kann der alte Ausweis im Zeitpunkt der Antragstellung nicht abgegeben werden, weil er beispielsweise noch für eine Reise oder einen Rechtsakt benötigt wird, so muss der Austausch des Ausweises über eine Behörde erfolgen.[^46]
 
 <sup>3</sup> Der unbrauchbar gemachte Ausweis kann der Inhaberin, dem Inhaber oder den Angehörigen einer verstorbenen Person auf Wunsch belassen werden, wenn kein Missbrauch zu befürchten ist.
 
-<sup>4</sup> Das Bundesamt kann verlangen, dass ihm alte Ausweise zur Kontrolle und Auswertung unbeschädigt ausgehändigt werden.[^46]
+<sup>4</sup> Das Bundesamt kann verlangen, dass ihm alte Ausweise zur Kontrolle und Auswertung unbeschädigt ausgehändigt werden.[^47]
 
 ###### Art. 26 Rückgabe provisorischer Pässe
 
@@ -372,9 +372,9 @@ Wird ein Ersatzausweis beantragt, so ist eine Verlustanzeige vorzulegen:
 
 <sup>2</sup> In begründeten Fällen kann ein provisorischer Pass bis spätestens zum Ablauf der Gültigkeit weiterbenützt werden.
 
-## 7. Abschnitt: Zustellung, Kontrolle und Behandlung[^47]
+## 7. Abschnitt: Zustellung, Kontrolle und Behandlung[^48]
 
-###### Art. 27[^48] Zustellung
+###### Art. 27[^49] Zustellung
 
 <sup>1</sup> Die Ausfertigungsstelle stellt den Ausweis direkt an die von der antragstellenden Person angegebene Zustelladresse zu.
 
@@ -384,11 +384,11 @@ Wird ein Ersatzausweis beantragt, so ist eine Verlustanzeige vorzulegen:
 
 <sup>4</sup> Die Ausfertigungsstelle prüft die Funktionstüchtigkeit des Passes, bevor er dessen Inhaberin oder Inhaber zugestellt wird.
 
-###### Art. 27a[^49] Kontrolle
+###### Art. 27a[^50] Kontrolle
 
 <sup>1</sup> Die Inhaberin oder der Inhaber muss einen Ausweis sofort nach Erhalt auf Fehler oder Beschädigungen hin überprüfen.
 
-<sup>2</sup> Die Inhaberin oder der Inhaber des Passes kann dessen Funktionstüchtigkeit kontrollieren und den Inhalt des Datenchips einsehen. Die ausstellenden Behörden stellen die notwendigen Kontrollgeräte zur Verfügung.[^50]
+<sup>2</sup> Die Inhaberin oder der Inhaber des Passes kann dessen Funktionstüchtigkeit kontrollieren und den Inhalt des Datenchips einsehen. Die ausstellenden Behörden stellen die notwendigen Kontrollgeräte zur Verfügung.[^51]
 
 <sup>3</sup>
 
@@ -396,9 +396,9 @@ Die Ausfertigungsstelle informiert die Inhaberin oder den Inhaber:
 
 - a. über die Pflicht, den Ausweis nach Absatz 1 zu überprüfen;
 - b. über die Pflicht, ihn nach Artikel 27*b* sorgfältig zu behandeln; und
-- c.[^51] über die Möglichkeit, Pässe auf die Funktionstüchtigkeit nach Absatz 2 zu kontrollieren.
+- c.[^52] über die Möglichkeit, Pässe auf die Funktionstüchtigkeit nach Absatz 2 zu kontrollieren.
 
-###### Art. 27b[^52] Behandlung
+###### Art. 27b[^53] Behandlung
 
 Die Ausweise sind sorgfältig zu behandeln.
 
@@ -410,7 +410,7 @@ Die Ausweise sind sorgfältig zu behandeln.
 
 Das ISA dient insbesondere:
 
-- a.[^53] der Überprüfung der geltend gemachten Identität auf Grund eines vorgelegten Ausweises oder der biometrischen Daten;
+- a.[^54] der Überprüfung der geltend gemachten Identität auf Grund eines vorgelegten Ausweises oder der biometrischen Daten;
 - b. der Kontrolle über vorhandene gültige und ungültige Ausweise;
 - c. der Verhinderung unberechtigter Ausstellung und Veränderung von Ausweisen;
 - d. dem Entscheid zum Entzug von ungültigen oder unrechtmässig verwendeten Ausweisen;
@@ -418,8 +418,8 @@ Das ISA dient insbesondere:
 - f. der Verhinderung der Ausstellung von Ausweisen, die dazu dienen, dass sich eine Person der Strafverfolgung entzieht;
 - g. der Überprüfung der Echtheit der Dokumente;
 - h. der Verwaltung von Blankodokumenten und Spezimen;
-- i.[^54] der Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten sowie von vermissten Personen;
-- k.[^55] der Speicherung der Ergebnisse der Kontrolle von Pässen nach Artikel 27*a* Absatz 2.
+- i.[^55] der Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten sowie von vermissten Personen;
+- k.[^56] der Speicherung der Ergebnisse der Kontrolle von Pässen nach Artikel 27*a* Absatz 2.
 
 ###### Art. 29 Inhalt
 
@@ -441,9 +441,9 @@ Von Personen, für die noch kein Ausweis nach AwG ausgestellt worden ist, könne
 
 <sup>1</sup> Die Berechtigungen der beteiligten Behörden zum Zugriff auf das ISA und der Umfang der Zugriffsrechte sind im Anhang 1 geregelt.
 
-<sup>2</sup> Die Abfrage der Daten aus ISA zur Identitätsklärung erfolgt ausschliesslich anhand der Ausweisnummer des zu kontrollierenden Ausweises. Kann sich eine Person nicht ausweisen, können das Grenzwachtkorps sowie die vom Bund und den Kantonen bezeichneten Polizeidienststellen die ISA-Daten anhand des Namens und der biometrischen Daten abfragen, sofern sich die Person damit einverstanden erklärt. Die der Klärung der Identität dienende Abfrage allein anhand eines Namens oder allein anhand biometrischer Daten ist verboten.[^56]
+<sup>2</sup> Die Abfrage der Daten aus ISA zur Identitätsklärung erfolgt ausschliesslich anhand der Ausweisnummer des zu kontrollierenden Ausweises. Kann sich eine Person nicht ausweisen, können das Grenzwachtkorps sowie die vom Bund und den Kantonen bezeichneten Polizeidienststellen die ISA-Daten anhand des Namens und der biometrischen Daten abfragen, sofern sich die Person damit einverstanden erklärt. Die der Klärung der Identität dienende Abfrage allein anhand eines Namens oder allein anhand biometrischer Daten ist verboten.[^57]
 
-<sup>3</sup> Die Abfrage der Daten aus ISA zur Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten sowie vermissten Personen kann allein anhand Name(n) und Vorname(n) erfolgen.[^57]
+<sup>3</sup> Die Abfrage der Daten aus ISA zur Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten sowie vermissten Personen kann allein anhand Name(n) und Vorname(n) erfolgen.[^58]
 
 ###### Art. 31 Datenbekanntgabe zu administrativen Zwecken
 
@@ -451,7 +451,7 @@ Zur Rechnungsstellung und zu administrativen und statistischen Zwecken werden de
 
 ###### Art. 32 Datenbekanntgabe für Aufnahme von Verlustmeldungen
 
-<sup>1</sup> Die kantonalen Stellen tragen die Ausweisverluste in das RIPOL ein.[^58]
+<sup>1</sup> Die kantonalen Stellen tragen die Ausweisverluste in das RIPOL ein.[^59]
 
 <sup>2</sup> Das ISA stellt zu diesem Zweck eine Schnittstelle zur Verfügung, damit die kantonalen Stellen aus dem ISA diejenigen Daten, die sie zur Vorbereitung der RIPOL-Eintragung benötigen, aus dem ISA in ihr kantonales Rapportiersystem übertragen können.
 
@@ -485,9 +485,9 @@ Das Bundesamt gibt im Einzelfall Personendaten ausländischen Behörden auf dere
 
 <sup>2</sup> Daten über Schriftensperren und Ausweishinterlegungen werden am gleichen Tag vernichtet, an dem die Aufhebungsverfügung eintrifft.
 
-## 3. Abschnitt: Datensicherheit und Aufsicht[^59]
+## 3. Abschnitt: Datensicherheit und Aufsicht[^60]
 
-###### Art. 37a[^60] Anforderungen an ausstellende Behörden
+###### Art. 37a[^61] Anforderungen an ausstellende Behörden
 
 <sup>1</sup> Die zuständige ausstellende Behörde sorgt dafür, dass mindestens zwei Personen bei der Bearbeitung eines Antrages beteiligt sind (4-Augen-Prinzip).
 
@@ -525,17 +525,17 @@ Die Datenübertragung hat lückenlos in chiffrierter Form zu erfolgen.
 
 <sup>2</sup> Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im Informationssystem gespeicherten Daten über die ersuchende Person.
 
-<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 9 des Datenschutzgesetzes vom 19. Juni 1992[^61].
+<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 9 des Datenschutzgesetzes vom 19. Juni 1992[^62].
 
 <sup>4</sup> Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 
 ###### Art. 43 Weitere Ansprüche der Betroffenen
 
-Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 1992[^62].
+Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 1992[^63].
 
 ## 5. Abschnitt: Aufteilung der Kosten zwischen Bund und Kantonen
 
-###### Art. 44[^63]
+###### Art. 44[^64]
 
 <sup>1</sup> Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen vom Zentralrechner zu einem zentralen Anschlusspunkt (Hauptverteiler) am Kantonshauptort.
 
@@ -543,13 +543,13 @@ Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzg
 
 <sup>3</sup> Die Kantone und die anderen am ISA angeschlossenen Behörden übernehmen die Kosten für den Unterhalt und den Ersatz der im Rahmen der Einführung des Passes 03 angeschafften Geräte.
 
-<sup>4</sup> Der Bund bestimmt die Geräte zur Erfassung und Kontrolle biometrischer Daten und deren Lieferanten. Die Beschaffung der Geräte erfolgt gemäss dem Bundesgesetz vom 16. Dezember 1994[^64] über das öffentliche Beschaffungswesen.
+<sup>4</sup> Der Bund bestimmt die Geräte zur Erfassung und Kontrolle biometrischer Daten und deren Lieferanten. Die Beschaffung der Geräte erfolgt gemäss dem Bundesgesetz vom 16. Dezember 1994[^65] über das öffentliche Beschaffungswesen.
 
 <sup>5</sup> Die Kantone beziehen ausschliesslich die vom Bund bestimmten Geräte bei dem vom Bund bestimmten Lieferanten. Sie übernehmen die Kosten für die Anschaffung, den Unterhalt und den Ersatz der für die Ausstellung und Kontrolle von Ausweisen notwendigen Infrastruktur.
 
 # 4. Kapitel: Gebühren
 
-###### Art. 45[^65] Gebühren für Ausweise
+###### Art. 45[^66] Gebühren für Ausweise
 
 Wer einen Ausweis beantragt, muss eine Gebühr entrichten.
 
@@ -565,9 +565,9 @@ Für die folgenden weiteren Dienstleistungen werden Gebühren erhoben:
 
 <sup>2</sup>
 
-Für die folgenden Dienstleistungen kann eine Gebühr erhoben werden:[^66]
+Für die folgenden Dienstleistungen kann eine Gebühr erhoben werden:[^67]
 
-- a.[^67] Zusätzliche Abklärungen in Zusammenhang mit dem Ausstellen eines ordentlichen Ausweises oder eines provisorischen Passes nach Artikel 6 Absatz 4;
+- a.[^68] Zusätzliche Abklärungen in Zusammenhang mit dem Ausstellen eines ordentlichen Ausweises oder eines provisorischen Passes nach Artikel 6 Absatz 4;
 - b. Entzug eines Ausweises;
 - c. Rückgabe eines entzogenen Ausweises;
 - d. Einholung von zusätzlichen Unterlagen und Übermittlung von Dokumenten.
@@ -578,7 +578,7 @@ Die Gebührensätze sind im Anhang 2 aufgeführt.
 
 ###### Art. 48 Gebührenanpassungen
 
-<sup>1</sup> Der Bundesrat überprüft nach einer Konsolidierungsphase, ob die Gebühren kostendeckend sind.[^68]
+<sup>1</sup> Der Bundesrat überprüft nach einer Konsolidierungsphase, ob die Gebühren kostendeckend sind.[^69]
 
 <sup>2</sup> Die Gebühren werden auf ganze Fünffrankenbeträge auf- oder abgerundet.
 
@@ -594,7 +594,7 @@ Als Auslagen gelten alle Kosten, welche für die einzelnen Dienstleistungen zus�
 - b. Kosten für Arbeiten, welche Verwaltungseinheiten durch Dritte verrichten lassen;
 - c. Material- und Vertriebskosten.
 
-###### Art. 50[^69] Inkasso
+###### Art. 50[^70] Inkasso
 
 <sup>1</sup> Die Gebühren für Ausweise sind grundsätzlich bei der persönlichen Vorsprache bei der ausstellenden Behörde zu entrichten. Diese bestimmt die Zahlungsart.
 
@@ -602,11 +602,11 @@ Als Auslagen gelten alle Kosten, welche für die einzelnen Dienstleistungen zus�
 
 <sup>3</sup> Im Ausland sind die Gebühren und Auslagen in der entsprechenden Landeswährung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den Umrechnungskurs bestimmen die Vertretungen nach Weisung des EDA.
 
-###### Art. 51[^70] Kostenrückerstattung bei abgelehnten Ausweisen
+###### Art. 51[^71] Kostenrückerstattung bei abgelehnten Ausweisen
 
 Kann der beantragte Ausweis nicht ausgestellt werden, so erstattet die zuständige ausstellende Behörde den Anteil für die Ausfertigung gemäss Anhang 3 zurück, sofern die Ausfertigung noch nicht erfolgt ist.
 
-###### Art. 52[^71] Kostenübernahme bei Mängeln und Versäumnis der Zustellfrist
+###### Art. 52[^72] Kostenübernahme bei Mängeln und Versäumnis der Zustellfrist
 
 <sup>1</sup> Erhält die antragstellende Person einen fehlerhaften, unvollständigen oder beschädigten Ausweis, so wird ihr kostenloser Ersatz geliefert, wenn sie den Mangel innerhalb von 30 Arbeitstagen nach Empfang des Ausweises geltend macht.
 
@@ -632,7 +632,7 @@ Kann der beantragte Ausweis nicht ausgestellt werden, so erstattet die zuständi
 
 ###### Art. 54
 
-<sup>1</sup> Gegen Verfügungen der zuständigen kantonalen Behörde kann gestützt auf das kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an das Bundesgericht.[^72]
+<sup>1</sup> Gegen Verfügungen der zuständigen kantonalen Behörde kann gestützt auf das kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an das Bundesgericht.[^73]
 
 <sup>2</sup> Für Ausweise, die im Ausland beantragt worden sind, ist das Bundesamt die verfügende Behörde.
 
@@ -653,17 +653,17 @@ Diplomaten- und Dienstpässe können ausgestellt werden:
 - e. für Mitglieder des Bundesrates, inklusive Bundeskanzlerin oder Bundeskanzler, im Amt oder im Ruhestand, sowie für deren Familienmitglieder beziehungsweise Begleitpersonen;
 - f. für die Präsidentinnen oder Präsidenten des Nationalrates und des Ständerates und für Funktionsträgerinnen und Funktionsträger der eidgenössischen Räte, die im Rahmen einer parlamentarischen Kommission ins Ausland reisen.
 
-<sup>2</sup> Sie können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.[^73]
+<sup>2</sup> Sie können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.[^74]
 
-<sup>3</sup> …[^74]
+<sup>3</sup> …[^75]
 
-<sup>4</sup> Das EDA regelt die Einzelheiten.[^75]
+<sup>4</sup> Das EDA regelt die Einzelheiten.[^76]
 
-###### Art. 56[^76] Besonderheiten
+###### Art. 56[^77] Besonderheiten
 
 <sup>1</sup> Das EDA regelt die Besonderheiten für die Diplomaten- und Dienstpässe bezüglich der Kapitel 1–5 dieser Verordnung.
 
-<sup>2</sup> Zur Ausstellung und Kontrolle von Ausweisen betreibt es eine eigene ausstellende Behörde.[^77]
+<sup>2</sup> Zur Ausstellung und Kontrolle von Ausweisen betreibt es eine eigene ausstellende Behörde.[^78]
 
 ###### Art. 57 Entscheide
 
@@ -671,28 +671,28 @@ Entscheide und dienstliche Anordnungen des EDA bezüglich der Ausstellung und Ab
 
 # 7. Kapitel: Schlussbestimmungen
 
-###### Art. 58[^78] Vollzug
+###### Art. 58[^79] Vollzug
 
 <sup>1</sup> Das Departement vollzieht diese Verordnung.
 
 <sup>2</sup> Es erlässt die zur Durchführung dieser Verordnung erforderlichen Weisungen über Ausweise.
 
-<sup>3</sup> und <sup>4</sup> …[^79]
+<sup>3</sup> und <sup>4</sup> …[^80]
 
-###### Art. 58a[^80]
+###### Art. 58a[^81]
 
 ###### Art. 59 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 17. Juli 1959[^81] über den Schweizerpass;
-- 2. Verordnung vom 18. Mai 1994[^82] über die schweizerische Identitätskarte.
+- 1. Verordnung vom 17. Juli 1959[^82] über den Schweizerpass;
+- 2. Verordnung vom 18. Mai 1994[^83] über die schweizerische Identitätskarte.
 
 ###### Art. 60 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^83]
+…[^84]
 
 ###### Art. 61 Übergangsbestimmungen
 
@@ -700,15 +700,15 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 <sup>2</sup> Zur Verhinderung von unberechtigten Mehrfachausstellungen haben die ausstellenden Behörden die Datenbank des Bundes über die Identitätskarte 95 und ihre kantonalen Register so lange zu konsultieren, als darin Einträge von gültigen Ausweisen bestehen. Zu diesem Zweck können sie die Daten aus dem ISA mit ihrem bestehenden Register vergleichen.
 
-<sup>3</sup> Die Wohnsitzgemeinden können das bestehende Antragsverfahren mit Papierformularen längstens bis 31. Dezember 2014 weiter nutzen.[^84]
+<sup>3</sup> Die Wohnsitzgemeinden können das bestehende Antragsverfahren mit Papierformularen längstens bis 31. Dezember 2014 weiter nutzen.[^85]
 
-###### Art. 61<sup>bis</sup>[^85] Neuer Ausweis mit Allianznamen
+###### Art. 61<sup>bis</sup>[^86] Neuer Ausweis mit Allianznamen
 
 <sup>1</sup> Wer einen Ausweis ohne Allianznamen bereits erhalten oder bestellt hat, kann einen neuen Ausweis mit Allianznamen zum durch den Bundesanteil (Anteil Produktion und Bundesanteil i. e. S.; Anhang 3) reduzierten Preis beantragen. Diese Bestimmung gilt nicht für provisorische Pässe.
 
 <sup>2</sup> Diese Regelung gilt bis zum 31. Juli 2004.
 
-###### Art. 61<sup>ter</sup> und 61<sup>quater</sup>[^86]
+###### Art. 61<sup>ter</sup> und 61<sup>quater</sup>[^87]
 
 ###### Art. 62 Inkrafttreten
 
@@ -791,7 +791,7 @@ A = Abfrage; E = Eingabe und Abfrage
 Abkürzungen:
 
 - Fedpol Aw: Bundesamt für Polizei, Sektion Ausweisschriften (zuständige Stelle des Bundes, Art. 12 Abs. 1 Bst. a AwG)
-- Fedpol Pol: Bundesamt für Polizei als zuständige Polizeistelle des Bundes und als zuständige Stelle für den Vollzug des Vorläuferstoffgesetzes vom 25. September 2020[^87] (Art. 12 Abs. 2 Bst. a, d und f und Abs. 3 AwG)
+- Fedpol Pol: Bundesamt für Polizei als zuständige Polizeistelle des Bundes und als zuständige Stelle für den Vollzug des Vorläuferstoffgesetzes vom 25. September 2020[^88] (Art. 12 Abs. 2 Bst. a, d und f und Abs. 3 AwG)
 - EDA Ext AsB: EDA-externe ausstellende Behörde für Ausweise, provisorische Pässe und biometrische Pässe (Art. 12 Abs. 1 Bst. b AwG) = Auslandsvertretung
 - EDA Int AsB: EDA-interne ausstellende Behörde für biometrische Diplomaten- und Dienstpässe und provisorische Pässe (Art. 12 Abs. 1 Bst. b AwG)
 - EDA Int Red: EDA-interne Behörde zur Ausstellung von Reiseersatzdokumenten
@@ -891,53 +891,54 @@ Anhang 3
 [^35]: Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 455).
 [^36]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
 [^37]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^38]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^39]: SR 221.302.3
-[^40]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^41]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^42]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^43]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^44]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^38]: Fassung gemäss Anhang 10 Ziff. II 3 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^39]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^40]: SR 221.302.3
+[^41]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+[^42]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+[^43]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+[^44]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
 [^45]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^46]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^47]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^48]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^49]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^50]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^46]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^47]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^48]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^49]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^50]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
 [^51]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^52]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^53]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^54]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^52]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^53]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^54]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
 [^55]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^56]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^57]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^58]: Fassung gemäss Ziff. I 7 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^59]: Vormals: vor Art. 38. Ersezt Abschnitt 2a.
-[^60]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^61]: SR 235.1
+[^56]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^57]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^58]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^59]: Fassung gemäss Ziff. I 7 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^60]: Vormals: vor Art. 38. Ersezt Abschnitt 2a.
+[^61]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
 [^62]: SR 235.1
-[^63]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^64]: SR 172.056.1
-[^65]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^63]: SR 235.1
+[^64]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^65]: SR 172.056.1
 [^66]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^67]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^67]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
 [^68]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
 [^69]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
 [^70]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
 [^71]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^72]: Fassung gemäss Ziff. IV 1 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
-[^73]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^74]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^75]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^76]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^77]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^78]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^79]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^80]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^81]: [AS 1959 581; 1969 77 Ziff. II Bst. C Ziff. 1]
-[^82]: [AS 1994 1412]
-[^83]: Die Änderungen können unter AS 2002 3151 konsultiert werden.
-[^84]: Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 455).
-[^85]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
-[^86]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009 (AS 2009 5535). Aufgehoben durch Ziff. I der V vom 1. Febr. 2012, mit Wirkung seit 1. März 2012 (AS 2012 779).
-[^87]: SR 941.42
+[^72]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^73]: Fassung gemäss Ziff. IV 1 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+[^74]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^75]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+[^76]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^77]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^78]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^79]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^80]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+[^81]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+[^82]: [AS 1959 581; 1969 77 Ziff. II Bst. C Ziff. 1]
+[^83]: [AS 1994 1412]
+[^84]: Die Änderungen können unter AS 2002 3151 konsultiert werden.
+[^85]: Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 455).
+[^86]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
+[^87]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009 (AS 2009 5535). Aufgehoben durch Ziff. I der V vom 1. Febr. 2012, mit Wirkung seit 1. März 2012 (AS 2012 779).
+[^88]: SR 941.42
