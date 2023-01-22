@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA)"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2004-811-20221201-it-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230123-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sull’utilizzo di profili del DNA nel procedimento penale<br>
 
 (Legge sui profili del DNA)
 
-del 20 giugno 2003 (Stato 1° dicembre 2022)
+del 20 giugno 2003 (Stato 23 gennaio 2023) (Stato 23 gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -230,25 +230,25 @@ L’Ufficio federale cancella i profili del DNA di persone allestiti giusta gli 
 - a. non appena, nel corso del procedimento, si è potuto scagionare la persona implicata;
 - b. dopo la morte della persona implicata;
 - c. non appena il procedimento in corso si è concluso con una sentenza d’assoluzione passata in giudicato;
-- d. un anno dopo l’abbandono definitivo del procedimento;
-- e.[^17] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
-- f.[^18] cinque anni dopo il pagamento di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
-- g.[^19] cinque anni dopo un’ammonizione, dopo il pagamento di una multa o dopo la fine di una prestazione personale ai sensi degli articoli 22–24 DPMin[^20];
-- h.[^21] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
-- i.[^22] cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
-- j.[^23] dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
-- k.[^24] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
-- l.[^25] dieci anni dopo la fine dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 e 67*b* CP[^26], 50 e 50*b* del Codice penale militare del 13 giugno 1927[^27] o 16*a* DPMin, fatta salva una cancellazione successiva secondo il capoverso 4.
+- d.[^17] un anno dopo il passaggio in giudicato di un decreto di abbandono o di non luogo a procedere;
+- e.[^18] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
+- f.[^19] cinque anni dopo il pagamento di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena detentiva sostitutiva;
+- g.[^20] cinque anni dopo un’ammonizione, dopo il pagamento di una multa o dopo la fine di una prestazione personale ai sensi degli articoli 22–24 DPMin[^21];
+- h.[^22] cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
+- i.[^23] cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
+- j.[^24] dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
+- k.[^25] dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
+- l.[^26] dieci anni dopo la fine dellʼinterdizione di esercitare unʼattività o del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 e 67*b* CP[^27], 50 e 50*b* del Codice penale militare del 13 giugno 1927[^28] o 16*a* DPMin, fatta salva una cancellazione successiva secondo il capoverso 4.
 
-<sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, il profilo del DNA non viene cancellato se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.
+<sup>2</sup> Se in uno dei casi di cui al capoverso 1 lettera c o d determinati fatti inducono a supporre che il profilo del DNA dell’imputato potrebbe servire a far luce su reati futuri, con il consenso di chi dirige il procedimento tale profilo può essere conservato e utilizzato al massimo per dieci anni dal passaggio in giudicato della decisione. Il profilo del DNA non viene cancellato secondo il capoverso 1 lettera c o d se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.[^29]
 
 <sup>3</sup> Dopo 30 anni, l’Ufficio federale cancella tutti i profili del DNA che già non lo siano stati in virtù del capoverso 1. Rimane salva una cancellazione successiva secondo il capoverso 4.
 
-<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura o dell’espulsione.[^28]
+<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura o dell’espulsione.[^30]
 
 ###### Art. 17 Cancellazioni subordinate a consenso
 
-<sup>1</sup> Nei casi di cui all’articolo 16 capoversi 1 lettere e–k e 4, l’Ufficio federale chiede il consenso dell’autorità giudiziaria competente.[^29] Questa può negare il consenso se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.
+<sup>1</sup> Nei casi di cui all’articolo 16 capoversi 1 lettere e–k e 4, l’Ufficio federale chiede il consenso dell’autorità giudiziaria competente.[^31] Questa può negare il consenso se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.
 
 <sup>2</sup> Si può prescindere dal chiedere il consenso a un’autorità estera.
 
@@ -290,11 +290,11 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 ###### Art. 23 Disposizioni transitorie
 
-<sup>1</sup> La presente legge è parimenti applicabile ai profili del DNA già registrati nel sistema d’informazione in virtù dell’ordinanza del 31 maggio 2000[^30] concernente il sistema d’informazione basato sui profili di DNA (ordinanza SIDNA).
+<sup>1</sup> La presente legge è parimenti applicabile ai profili del DNA già registrati nel sistema d’informazione in virtù dell’ordinanza del 31 maggio 2000[^32] concernente il sistema d’informazione basato sui profili di DNA (ordinanza SIDNA).
 
 <sup>2</sup> Il riconoscimento provvisorio dei laboratori secondo l’articolo 20 dell’ordinanza SIDNA permane valido per due anni dopo l’entrata in vigore della presente legge.
 
-<sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^31], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
+<sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^33], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
 
 ###### Art. 24 Referendum ed entrata in vigore
 
@@ -302,7 +302,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2005[^32]
+Data dell’entrata in vigore: 1° gennaio 2005[^34]
 
 [^1]: RS 101
 [^2]: FF 2001 11
@@ -320,19 +320,21 @@ Data dell’entrata in vigore: 1° gennaio 2005[^32]
 [^14]: RS 235.1
 [^15]: RS 311.0
 [^16]: RS 235.1
-[^17]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^17]: Nuovo testo giusta l’all. 1 n. 8 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
 [^18]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^19]: Introdotto dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^20]: RS 311.1
-[^21]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^19]: Nuovo testo giusta l’all. 1 n. 8 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^20]: Introdotto dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^21]: RS 311.1
 [^22]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 [^23]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 [^24]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^25]: Introdotta dall’all. n. 4 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765).
-[^26]: RS 311.0
-[^27]: RS 321.0
-[^28]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^29]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-[^30]: [RU 2000 1715, 2002 111 art. 19 n. 1]
-[^31]: RS 311.0
-[^32]: DCF del 3 dic. 2004.
+[^25]: Introdotta dall’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^26]: Introdotta dall’all. n. 4 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055; FF 2012 7765).
+[^27]: RS 311.0
+[^28]: RS 321.0
+[^29]: Nuovo testo giusta l’all. 1 n. 8 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^30]: Nuovo testo giusta l’all. n. 9 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^31]: Nuovo testo giusta l’all. n. 4 della Procedura penale minorile del 20 mar. 2009, in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+[^32]: [RU 2000 1715, 2002 111 art. 19 n. 1]
+[^33]: RS 311.0
+[^34]: DCF del 3 dic. 2004.

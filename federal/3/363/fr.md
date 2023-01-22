@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Loi fédérale du 20 juin 2003 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Loi sur les profils d'ADN)"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2004-811-20221201-fr-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230123-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur l’utilisation de profils d’ADN <br>dans les procédure
 
 (Loi sur les profils d’ADN)
 
-du 20 juin 2003 (État le 1<sup>er</sup> décembre 2022)
+du 20 juin 2003 (État le 23 janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -230,25 +230,25 @@ L’office efface les profils d’ADN établis en vertu des art. 3 et 5:[^17]
 - a. sitôt qu’il s’avère, au cours de la procédure, que la personne en cause ne peut être l’auteur du crime ou du délit;
 - b. lorsque la personne en cause est décédée;
 - c. lorsque la procédure en cause est close par un acquittement entré en force;
-- d. un an après le non-lieu;
-- e.[^18] cinq ans après l’expiration du délai d’épreuve en cas de sursis ou de sursis partiel à l’exécution de la peine;
-- f.[^19] cinq ans après le paiement d’une peine pécuniaire ou la cessation d’un travail d’intérêt général ou cinq ans après l’exécution d’une peine de substitution;
-- g.[^20] cinq ans après une réprimande, le paiement d’une amende ou la fin d’une prestation personnelle au sens des art. 22 à 24 DPMin[^21];
-- h.[^22] cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution d’une amende, d’une prestation personnelle ou d’une privation de liberté au sens de l’art. 35 DPMin;
-- i.[^23] cinq ans après l’exécution d’une mesure de protection au sens des art. 12 à 14 DPMin;
-- j.[^24] dix ans après l’exécution d’une privation de liberté au sens de l’art. 25 DPMin;
-- k.[^25] dix ans après la cessation d’un placement au sens de l’art. 15 DPMin;
-- l.[^26] dix ans après la fin de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique au sens des art. 67 et 67*b* CP[^27], des art. 50 et 50*b* du code pénal militaire du 13 juin 1927[^28] ou de l’art. 16*a* DPMin, sous réserve d’un effacement ultérieur au sens de l’al. 4.
+- d.[^18] un an après l’entrée en force de l’ordonnance de classement ou de non-entrée en matière;
+- e.[^19] cinq ans après l’expiration du délai d’épreuve en cas de sursis ou de sursis partiel à l’exécution de la peine;
+- f.[^20] cinq ans après le paiement d’une peine pécuniaire, la cessation d’un travail d’intérêt général ou l’exécution d’une peine privative de liberté de substitution;
+- g.[^21] cinq ans après une réprimande, le paiement d’une amende ou la fin d’une prestation personnelle au sens des art. 22 à 24 DPMin[^22];
+- h.[^23] cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution d’une amende, d’une prestation personnelle ou d’une privation de liberté au sens de l’art. 35 DPMin;
+- i.[^24] cinq ans après l’exécution d’une mesure de protection au sens des art. 12 à 14 DPMin;
+- j.[^25] dix ans après l’exécution d’une privation de liberté au sens de l’art. 25 DPMin;
+- k.[^26] dix ans après la cessation d’un placement au sens de l’art. 15 DPMin;
+- l.[^27] dix ans après la fin de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique au sens des art. 67 et 67*b* CP[^28], des art. 50 et 50*b* du code pénal militaire du 13 juin 1927[^29] ou de l’art. 16*a* DPMin, sous réserve d’un effacement ultérieur au sens de l’al. 4.
 
-<sup>2</sup> Dans les cas visés à l’al. 1, let. c et d, le profil d’ADN n’est pas effacé lorsque l’acquittement ou le non-lieu a été décidé pour cause d’irresponsabilité de l’auteur.
+<sup>2</sup> Lorsque, dans un cas visé à l’al. 1, let. c ou d, certains faits permettent de supposer que le profil d’ADN d’un prévenu servira à élucider de futures infractions, ce profil peut, avec l’autorisation de la direction de la procédure, être conservé et utilisé durant 10 ans au plus à compter de l’entrée en force de la décision. Le profil d’ADN n’est pas effacé selon l’al. 1, let. c ou d, lorsque l’acquittement ou le non-lieu a été décidé pour cause d’irresponsabilité de l’auteur.[^30]
 
 <sup>3</sup> L’office efface après 30 ans tous les profils d’ADN qui n’ont pas déjà été effacés en vertu de l’al. 1. Un effacement ultérieur au sens de l’al. 4 est réservé.
 
-<sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée, se voit appliquer une mesure thérapeutique ou est expulsée au sens des art. 66*a*ou 66*a*<sup>bis</sup> du code pénal ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927, l’office efface son profil d’ADN 20 ans après la libération de la peine privative de liberté ou de l’internement, après l’exécution de la mesure thérapeutique ou l’exécution de l’expulsion.[^29]
+<sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée, se voit appliquer une mesure thérapeutique ou est expulsée au sens des art. 66*a*ou 66*a*<sup>bis</sup> du code pénal ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927, l’office efface son profil d’ADN 20 ans après la libération de la peine privative de liberté ou de l’internement, après l’exécution de la mesure thérapeutique ou l’exécution de l’expulsion.[^31]
 
 ###### Art. 17 Effacement soumis à autorisation
 
-<sup>1</sup> Dans les cas visés à l’art. 16, al. 1, let. e à k, et 4, l’office soumet l’effacement à l’approbation de l’autorité judiciaire compétente.[^30] Celle-ci peut refuser s’il subsiste un soupçon concret relatif à un crime ou à un délit non prescrit ou s’il y a lieu de craindre une récidive.
+<sup>1</sup> Dans les cas visés à l’art. 16, al. 1, let. e à k, et 4, l’office soumet l’effacement à l’approbation de l’autorité judiciaire compétente.[^32] Celle-ci peut refuser s’il subsiste un soupçon concret relatif à un crime ou à un délit non prescrit ou s’il y a lieu de craindre une récidive.
 
 <sup>2</sup> L’office peut renoncer à demander l’approbation d’une autorité étrangère.
 
@@ -290,11 +290,11 @@ Le Conseil fédéral édicte les dispositions d’exécution réglant notamment:
 
 ###### Art. 23 Dispositions transitoires
 
-<sup>1</sup> La présente loi s’applique également aux profils d’ADN déjà saisis dans le système d’information conformément à l’ordonnance du 31 mai 2000 sur le système d’information fondé sur les profils d’ADN (ordonnance ADNS)<sup>[^31]</sup>.
+<sup>1</sup> La présente loi s’applique également aux profils d’ADN déjà saisis dans le système d’information conformément à l’ordonnance du 31 mai 2000 sur le système d’information fondé sur les profils d’ADN (ordonnance ADNS)<sup>[^33]</sup>.
 
 <sup>2</sup> La reconnaissance provisoire des laboratoires accordée en vertu de l’art. 20 de l’ordonnance ADNS a effet pendant deux ans à compter de l’entrée en vigueur de la présente loi.
 
-<sup>3</sup> Un échantillon peut être prélevé ainsi qu’une analyse de l’ADN établie et saisie dans le système d’information de personnes qui, avant l’entrée en vigueur de la présente loi, ont été condamnées à une peine privative de liberté sans sursis de plus d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 59, 61 ou 64 CP[^32] a été prononcée, tant que dure la peine privative de liberté ou la mesure privative de liberté, mais au plus tard jusqu’à un an après l’entrée en vigueur de la présente loi.
+<sup>3</sup> Un échantillon peut être prélevé ainsi qu’une analyse de l’ADN établie et saisie dans le système d’information de personnes qui, avant l’entrée en vigueur de la présente loi, ont été condamnées à une peine privative de liberté sans sursis de plus d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 59, 61 ou 64 CP[^34] a été prononcée, tant que dure la peine privative de liberté ou la mesure privative de liberté, mais au plus tard jusqu’à un an après l’entrée en vigueur de la présente loi.
 
 ###### Art. 24 Référendum et entrée en vigueur
 
@@ -302,7 +302,7 @@ Le Conseil fédéral édicte les dispositions d’exécution réglant notamment:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005<sup>[^33]</sup>
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005<sup>[^35]</sup>
 
 [^1]: RS 101
 [^2]: FF 2001 19
@@ -321,19 +321,21 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005<sup>[^33]</sup>
 [^15]: RS 311.0
 [^16]: RS 235.1
 [^17]: Nouvelle teneur selon l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^18]: Nouvelle teneur selon l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^18]: Nouvelle teneur selon l’annexe 1 ch. 8 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
 [^19]: Nouvelle teneur selon l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^20]: Introduite par l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^21]: RS 311.1
-[^22]: Introduite par l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^20]: Nouvelle teneur selon l’annexe 1 ch. 8 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^21]: Introduite par l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^22]: RS 311.1
 [^23]: Introduite par l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
 [^24]: Introduite par l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
 [^25]: Introduite par l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^26]: Introduite par l’annexe ch. 4 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
-[^27]: RS 311.0
-[^28]: RS 321.0
-[^29]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^30]: Nouvelle teneur selon l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^31]: [RO 2000 1715, 2002 111 art. 19 ch. 1]
-[^32]: RS 311.0
-[^33]: ACF du 3 déc. 2004
+[^26]: Introduite par l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^27]: Introduite par l’annexe ch. 4 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^28]: RS 311.0
+[^29]: RS 321.0
+[^30]: Nouvelle teneur selon l’annexe 1 ch. 8 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^31]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^32]: Nouvelle teneur selon l’annexe ch. 3 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^33]: [RO 2000 1715, 2002 111 art. 19 ch. 1]
+[^34]: RS 311.0
+[^35]: ACF du 3 déc. 2004
