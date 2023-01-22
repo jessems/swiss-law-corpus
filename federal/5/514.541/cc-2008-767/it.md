@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordinanza del 2 luglio 2008 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230101-it-xml-3.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle armi, gli accessori di armi e le munizioni
 
 (Ordinanza sulle armi, OArm)
 
-del 2 luglio 2008 (Stato 1° gennaio 2023)
+del 2 luglio 2008 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -164,16 +164,16 @@ Chiunque aliena un’arma da fuoco o una parte essenziale di arma da fuoco al ti
 La domanda va inviata alla competente autorità cantonale con i seguenti allegati:
 
 - a. una lista, firmata dal rappresentante degli eredi, dei singoli oggetti ereditati con l’indicazione del tipo, del fabbricante, del calibro, della designazione e del numero dell’arma;
-- b. un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda;
+- b.[^25] …
 - c. una copia del passaporto valido o della carta d’identità valida;
 - d. se del caso, l’attestazione ufficiale di cui all’articolo 9*c*;
-- e. in caso di armi da fuoco, la prova di aver adottato le misure appropriate per garantire la custodia in sicurezza.[^25]
+- e. in caso di armi da fuoco, la prova di aver adottato le misure appropriate per garantire la custodia in sicurezza.[^26]
 
 <sup>4</sup> Se le condizioni per il rilascio di un’autorizzazione eccezionale sono adempite, la competente autorità cantonale rilascia un’unica autorizzazione per tutti gli oggetti elencati nella lista.
 
-<sup>4bis</sup> Il rappresentante degli eredi deve informare l’autorità competente entro 30 giorni della divisione ereditaria e comunicarle quale oggetto è stato attribuito a quale erede. Se sono state attribuite armi da fuoco o parti essenziali di armi da fuoco al rappresentante degli eredi, l’autorità competente può obbligarlo a chiedere il rilascio, entro sei mesi dalla divisione ereditaria, di una nuova autorizzazione eccezionale per tali oggetti. È applicabile il capoverso 4.[^26]
+<sup>4bis</sup> Il rappresentante degli eredi deve informare l’autorità competente entro 30 giorni della divisione ereditaria e comunicarle quale oggetto è stato attribuito a quale erede. Se sono state attribuite armi da fuoco o parti essenziali di armi da fuoco al rappresentante degli eredi, l’autorità competente può obbligarlo a chiedere il rilascio, entro sei mesi dalla divisione ereditaria, di una nuova autorizzazione eccezionale per tali oggetti. È applicabile il capoverso 4.[^27]
 
-<sup>5</sup> Se in seguito alla divisione ereditaria un erede, che non sia il rappresentante degli eredi, acquista uno o più oggetti elencati nella lista, egli presenta a proprio nome, entro sei mesi dalla divisione ereditaria, una domanda per l’autorizzazione eccezionale. È applicabile il capoverso 4.[^27]
+<sup>5</sup> Se in seguito alla divisione ereditaria un erede, che non sia il rappresentante degli eredi, acquista uno o più oggetti elencati nella lista, egli presenta a proprio nome, entro sei mesi dalla divisione ereditaria, una domanda per l’autorizzazione eccezionale. È applicabile il capoverso 4.[^28]
 
 <sup>6</sup> È competente l’autorità cantonale del luogo di domicilio dell’acquirente. L’autorità trasmette una copia dell’autorizzazione all’autorità competente dell’ultimo luogo di domicilio dell’ereditando.
 
@@ -184,23 +184,23 @@ La domanda va inviata alla competente autorità cantonale con i seguenti allegat
 L’acquisto, il possesso, l’offerta, la mediazione e l’alienazione di armi, parti di armi essenziali o appositamente costruite, accessori di armi, munizioni ed elementi di munizioni, nonché il porto di armi e il tiro con armi da fuoco sono vietati ai cittadini dei seguenti Stati:
 
 - a. Serbia;
-- b.[^28] ...
+- b.[^29] …
 - c. Bosnia ed Erzegovina;
 - d. Kosovo;
-- e.[^29] ...
+- e.[^30] …
 - f. Macedonia;
 - g. Turchia;
 - h. Sri Lanka;
 - i. Algeria;
 - j. Albania.
 
-<sup>2</sup> L’autorità cantonale competente limita nel tempo l’autorizzazione eccezionale di cui all’articolo 7 capoverso 2 LArm e può vincolarla a oneri. È fatto salvo l’articolo 49.[^30]
+<sup>2</sup> L’autorità cantonale competente limita nel tempo l’autorizzazione eccezionale di cui all’articolo 7 capoverso 2 LArm e può vincolarla a oneri. È fatto salvo l’articolo 49.[^31]
 
 <sup>3</sup>
 
 Le persone che chiedono un’autorizzazione eccezionale ai sensi del capoverso 2 devono compilare l’apposito modulo e inviarlo alla competente autorità cantonale con i seguenti allegati:
 
-- a. un estratto dal casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda;
+- a.[^32] …
 - b. una copia del passaporto valido o della carta d’identità valida;
 - c. una motivazione scritta della domanda.
 
@@ -211,7 +211,7 @@ Per essere identificabile, l’offerente deve:
 - a. se l’offerta appare in forma anonima, inviare, prima della pubblicazione, una copia del proprio passaporto valido o della propria carta d’identità valida all’organo di pubblicazione, che dovrà conservarla per tutta la durata della pubblicazione, ma almeno per sei mesi;
 - b. se l’offerta non appare in forma anonima, indicare nell’offerta almeno il proprio nome, cognome e domicilio.
 
-## Sezione 2:[^31] Coltelli e pugnali, dispositivi contundenti e da lancio
+## Sezione 2:[^33] Coltelli e pugnali, dispositivi contundenti e da lancio
 
 ###### Art. 13a Divieti e autorizzazioni per coltelli e pugnali (art. 4 cpv. 1 lett. c, 5 cpv. 2 lett. a e cpv. 6 nonché 28b LArm)
 
@@ -232,7 +232,7 @@ Sono vietati l’alienazione, l’acquisto, la mediazione per destinatari in Svi
 
 Le autorità cantonali competenti rilasciano autorizzazioni eccezionali per armi di cui all’articolo 5 capoverso 2 lettera b LArm in particolare se si tratta di armi da sport utilizzate da membri di scuole o società sportive.
 
-## Sezione 3:[^32] Autorizzazioni eccezionali per tiratori sportivi
+## Sezione 3:[^34] Autorizzazioni eccezionali per tiratori sportivi
 
 ###### Art. 13c Condizioni e validità (art. 5 cpv. 6, 28c e 28d LArm)
 
@@ -252,7 +252,7 @@ Le autorità cantonali competenti rilasciano autorizzazioni eccezionali per armi
 
 Il modulo va inviato alla competente autorità cantonale con i seguenti allegati:
 
-- a. un estratto dal casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda;
+- a.[^35] …
 - b. una copia del passaporto valido o della carta d’identità valida;
 - c. se del caso, l’attestazione ufficiale di cui all’articolo 9*c*.
 
@@ -271,13 +271,13 @@ Per fornire la prova, la persona interessata deve inviare alla competente autori
 
 ###### Art. 13f Prova delle condizioni specifiche (art. 5 cpv. 6, 28c e 28d LArm)
 
-<sup>1</sup> La prova dell’appartenenza a una società di tiro può essere fornita segnatamente mediante una conferma della società, un estratto del sistema d’informazione Amministrazione della federazione e delle società del Dipartimento federale della difesa, della protezione della popolazione e dello sport (art. 179*g*–179*l* della LF del 3 ott. 2008[^33] sui sistemi d’informazione militari) o una licenza di una federazione sportiva svizzera di tiro.
+<sup>1</sup> La prova dell’appartenenza a una società di tiro può essere fornita segnatamente mediante una conferma della società, un estratto del sistema d’informazione Amministrazione della federazione e delle società del Dipartimento federale della difesa, della protezione della popolazione e dello sport (art. 179*g*–179*l* della LF del 3 ott. 2008[^36] sui sistemi d’informazione militari) o una licenza di una federazione sportiva svizzera di tiro.
 
 <sup>2</sup> La prova della pratica regolare del tiro sportivo deve essere fornita utilizzando l’apposito modulo; su di esso i singoli esercizi di tiro eseguiti devono essere indicati con relativi luogo e data e devono essere vidimati dalla persona responsabile in loco o da un’altra persona competente.
 
 <sup>3</sup> Gli esercizi di tiro eseguiti che risultano iscritti nel libretto delle prestazioni militari o nel libretto di tiro possono essere comprovati mediante copia di tali documenti.
 
-## Sezione 4:[^34] Autorizzazioni eccezionali per collezionisti e musei
+## Sezione 4:[^37] Autorizzazioni eccezionali per collezionisti e musei
 
 ###### Art 13g Custodia in sicurezza (art. 5 cpv. 6, 28c e 28e LArm)
 
@@ -291,7 +291,7 @@ I Cantoni possono precisare i requisiti relativi alle misure appropriate per gar
 
 Il modulo va inviato alla competente autorità cantonale con i seguenti allegati:
 
-- a. un estratto dal casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda;
+- a.[^38] …
 - b. una copia del passaporto valido o della carta d’identità valida;
 - c. se del caso, l’attestazione ufficiale di cui all’articolo 9*c*;
 - d. la prova che sono state adottate misure appropriate per garantire la custodia in sicurezza;
@@ -301,11 +301,11 @@ Il modulo va inviato alla competente autorità cantonale con i seguenti allegati
 
 La competente autorità cantonale può rilasciare un’autorizzazione eccezionale unica che autorizza l’acquisto di più di un’arma o di più di una parte essenziale di arma, a condizione che dette armi o parti essenziali di armi siano acquistate contemporaneamente presso il medesimo alienante.
 
-## Sezione 5: Autorizzazione eccezionale per il tiro in luoghi accessibili al pubblico (art. 5 cpv. 6 e 28c cpv. 3 LArm)[^35]
+## Sezione 5: Autorizzazione eccezionale per il tiro in luoghi accessibili al pubblico (art. 5 cpv. 6 e 28c cpv. 3 LArm)[^39]
 
-###### Art. 14 ...[^36]
+###### Art. 14 …[^40]
 
-L’autorità cantonale competente può rilasciare un’autorizzazione eccezionale per il tiro con armi da fuoco in luoghi accessibili al pubblico al di fuori delle manifestazioni di tiro ufficialmente autorizzate e al di fuori delle piazze di tiro se le condizioni di cui all’articolo 28*c* capoverso 3 LArm sono adempite e:[^37]
+L’autorità cantonale competente può rilasciare un’autorizzazione eccezionale per il tiro con armi da fuoco in luoghi accessibili al pubblico al di fuori delle manifestazioni di tiro ufficialmente autorizzate e al di fuori delle piazze di tiro se le condizioni di cui all’articolo 28*c* capoverso 3 LArm sono adempite e:[^41]
 
 - a. il proprietario del fondo in questione ha rilasciato un’autorizzazione scritta;
 - b. il Comune competente ha rilasciato un’autorizzazione scritta; e
@@ -323,7 +323,7 @@ L’autorità cantonale competente può rilasciare un’autorizzazione ecceziona
 
 Il modulo va inviato alla competente autorità cantonale con i seguenti allegati:
 
-- a. un estratto dal casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda;
+- a.[^42] …
 - b. una copia del passaporto valido o della carta d’identità valida;
 - c. l’attestazione ufficiale di cui all’articolo 9*a* LArm.
 
@@ -359,14 +359,14 @@ Il modulo va inviato alla competente autorità cantonale con i seguenti allegati
 
 Se non vi sono indizi contrari, l’alienante è autorizzato a presupporre l’assenza di un motivo d’impedimento se l’acquirente:
 
-- a. è un membro della comunione domestica o un congiunto ai sensi dell’articolo 110 capoversi 1 e 2 del Codice penale[^38]; oppure
+- a. è un membro della comunione domestica o un congiunto ai sensi dell’articolo 110 capoversi 1 e 2 del Codice penale[^43]; oppure
 - b. presenta un permesso d’acquisto per un’arma che gli è stato rilasciato da meno di due anni.
 
-<sup>3</sup> Se, considerate le circostanze, dubita che le condizioni per l’alienazione dell’arma siano adempite, l’alienante deve esigere dall’acquirente un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi prima dell’alienazione, o chiedere, con il consenso scritto dell’acquirente, le necessarie informazioni presso le autorità o le persone competenti.
+<sup>3</sup> Se, considerate le circostanze, dubita che le condizioni per l’alienazione dell’arma siano adempite, l’alienante deve esigere dall’acquirente un estratto per privati del casellario giudiziale informatizzato VOSTRA[^44], rilasciato al massimo tre mesi prima dell’alienazione, o chiedere, con il consenso scritto dell’acquirente, le necessarie informazioni presso le autorità o le persone competenti.
 
-<sup>3bis</sup> Se è alienata un’arma da fuoco, l’alienante deve effettuare una copia del passaporto valido o della carta d’identità valida dell’acquirente.[^39]
+<sup>3bis</sup> Se è alienata un’arma da fuoco, l’alienante deve effettuare una copia del passaporto valido o della carta d’identità valida dell’acquirente.[^45]
 
-<sup>4</sup> Il contratto scritto, l’estratto del casellario giudiziale svizzero e la copia del passaporto valido o della carta d’identità valida devono essere conservati. Se è stata alienata un’arma da fuoco, l’alienante deve trasmettere una copia dei documenti al servizio di comunicazione cantonale.[^40]
+<sup>4</sup> Il contratto scritto, l’estratto per privati del casellario giudiziale informatizzato VOSTRA e la copia del passaporto valido o della carta d’identità valida devono essere conservati. Se è stata alienata un’arma da fuoco, l’alienante deve trasmettere una copia dei documenti al servizio di comunicazione cantonale.[^46]
 
 ###### Art. 19 Fucili a ripetizione portatili (art. 10 cpv. 1 lett. b LArm)
 
@@ -374,14 +374,14 @@ Se non vi sono indizi contrari, l’alienante è autorizzato a presupporre l’a
 
 Possono essere acquistati senza permesso d’acquisto di armi i fucili a ripetizione portatili seguenti:
 
-- a.[^41] i fucili a ripetizione d’ordinanza svizzeri;
+- a.[^47] i fucili a ripetizione d’ordinanza svizzeri;
 - b. i fucili da sport per la munizione di calibro militare usuale in Svizzera e per la munizione di calibro sportivo, quali i fucili standard con sistema di culatta a ripetizione;
 - c. le armi da caccia ammesse per la caccia dalla legislazione federale sulla caccia;
 - d. i fucili da sport ammessi per concorsi nazionali e internazionali di tiro di caccia sportiva.
 
 <sup>2</sup> Chiunque intende acquistare un fucile con sistema di ripetizione a pompa o con leva guardamano necessita di un permesso d’acquisto di armi.
 
-###### Art. 20 Eccezioni all’obbligo del permesso d’acquisto di armi in caso di riparazioni di armi e di acquisto di armi bianche[^42] (art. 9b cpv. 2 e 10 cpv. 2 LArm)
+###### Art. 20 Eccezioni all’obbligo del permesso d’acquisto di armi in caso di riparazioni di armi e di acquisto di armi bianche[^48] (art. 9b cpv. 2 e 10 cpv. 2 LArm)
 
 <sup>1</sup> Chiunque fa riparare la propria arma da un negoziante di armi, per la durata della riparazione non necessita del permesso d’acquisto per un’arma sostitutiva dello stesso tipo.
 
@@ -401,7 +401,7 @@ Possono essere acquistati senza permesso d’acquisto di armi i fucili a ripetiz
 
 <sup>1</sup> Il rappresentante designato dall’ereditando o dalla comunione ereditaria deve trasmettere entro sei mesi dalla morte dell’ereditando la comunicazione di cui all’articolo 11 capoverso 4 LArm.
 
-<sup>2</sup> A tale scopo, il rappresentante deve trasmettere al servizio di comunicazione la lista degli oggetti ereditati con l’indicazione del tipo, del fabbricante, del calibro, della designazione e del numero dell’arma. Deve firmare la lista e allegarvi una copia del suo passaporto valido o della sua carta d’identità valida.[^43]
+<sup>2</sup> A tale scopo, il rappresentante deve trasmettere al servizio di comunicazione la lista degli oggetti ereditati con l’indicazione del tipo, del fabbricante, del calibro, della designazione e del numero dell’arma. Deve firmare la lista e allegarvi una copia del suo passaporto valido o della sua carta d’identità valida.[^49]
 
 <sup>3</sup> Se in seguito alla divisione ereditaria un erede che non sia il rappresentante di cui al capoverso 1 acquista uno o più oggetti elencati nella lista, egli deve segnalare tali oggetti a proprio nome, entro sei mesi dalla divisione ereditaria. È applicabile il capoverso 2.
 
@@ -411,17 +411,17 @@ Possono essere acquistati senza permesso d’acquisto di armi i fucili a ripetiz
 
 <sup>1</sup>
 
-Ai minorenni membri di una società di tiro riconosciuta possono essere consegnate a titolo di prestito, con il consenso scritto del loro rappresentante legale, le seguenti armi da sport: [^44]
+Ai minorenni membri di una società di tiro riconosciuta possono essere consegnate a titolo di prestito, con il consenso scritto del loro rappresentante legale, le seguenti armi da sport: [^50]
 
 - a. le armi da fuoco, le armi ad aria compressa e a CO<sub>2</sub> ammesse dall’International Shooting Sport Federation (ISSF) per il tiro sportivo e i concorsi di tiro di caccia sportiva;
-- b. le armi da fuoco ammesse dal Dipartimento federale della difesa, della protezione della popolazione e dello sport ai sensi dell’articolo 3 capoverso 3 dell’ordinanza del 5 dicembre 2003[^45] sul tiro fuori del servizio;
+- b. le armi da fuoco ammesse dal Dipartimento federale della difesa, della protezione della popolazione e dello sport ai sensi dell’articolo 3 capoverso 3 dell’ordinanza del 5 dicembre 2003[^51] sul tiro fuori del servizio;
 - c. le armi soft air ammesse nelle gare nazionali e internazionali.
 
 <sup>2</sup> La custodia da parte di minorenni di armi consegnate a titolo di prestito è consentita solo con il consenso scritto del rappresentante legale; per quest’ultimo non deve sussistere alcun motivo d’impedimento ai sensi dell’articolo 8 capoverso 2 LArm.
 
 <sup>3</sup> Se per il rappresentante legale sussistono motivi d’impedimento ai sensi dell’articolo 8 capoverso 2 LArm, la società di tiro deve provvedere alla custodia delle armi consegnate a titolo di prestito.
 
-<sup>4</sup> La società di tiro provvede alla custodia delle armi secondo l’articolo 5 capoverso 1 lettere b e c dell’ordinanza del 5 dicembre 2003 sul tiro, prestate a persone che non hanno ancora compiuto 17 anni.[^46]
+<sup>4</sup> La società di tiro provvede alla custodia delle armi secondo l’articolo 5 capoverso 1 lettere b e c dell’ordinanza del 5 dicembre 2003 sul tiro, prestate a persone che non hanno ancora compiuto 17 anni.[^52]
 
 ## Sezione 3: Acquisto di munizioni ed elementi di munizioni (art. 15 e 16 LArm)
 
@@ -436,9 +436,9 @@ L’alienante è autorizzato a presupporre l’assenza di un motivo d’impedime
 - a. non sussistono indizi contrari; e
 - b. l’acquirente presenta per l’arma un’autorizzazione eccezionale o un permesso d’acquisto di armi rilasciatagli da meno di due anni oppure una carta europea d’arma da fuoco valida.
 
-<sup>3</sup> Se, considerate le circostanze, dubita che le condizioni per l’alienazione dell’arma siano adempite, l’alienante deve esigere dall’acquirente un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi prima dell’alienazione, o chiedere, con il consenso scritto dell’alienante, le necessarie informazioni presso le autorità o persone competenti.
+<sup>3</sup> Se, considerate le circostanze, dubita che le condizioni per l’alienazione dell’arma siano adempite, l’alienante deve esigere dall’acquirente un estratto per privati del casellario giudiziale informatizzato VOSTRA, rilasciato al massimo tre mesi prima dell’alienazione, o chiedere, con il consenso scritto dell’alienante, le necessarie informazioni presso le autorità o persone competenti.
 
-## Sezione 4:[^47] Acquisto di caricatori ad alta capacità di colpi (art. 16b LArm)
+## Sezione 4:[^53] Acquisto di caricatori ad alta capacità di colpi (art. 16b LArm)
 
 ###### Art. 24a
 
@@ -446,13 +446,13 @@ L’alienante è autorizzato a presupporre l’assenza di un motivo d’impedime
 
 <sup>2</sup> I caricatori con una capacità compresa tra le 11 e le 20 cartucce che possono essere utilizzati sia con armi da fuoco portatili sia con armi da fuoco corte, possono essere alienati se all’acquirente è stata rilasciata un’autorizzazione eccezionale, una conferma ai sensi del capoverso 1, un permesso d’acquisto di armi o una carta europea d’arma da fuoco per un’arma da fuoco corta compatibile.
 
-# Capitolo 3: Omologazioni[^48]
+# Capitolo 3: Omologazioni[^54]
 
-###### Art. 25 Omologazione per determinare le armi da fuoco per il tiro a raffica e le armi da fuoco per il tiro a raffica modificate in armi da fuoco semiautomatiche (art. 5 cpv. 1 lett. a e b LArm)[^49]
+###### Art. 25 Omologazione per determinare le armi da fuoco per il tiro a raffica e le armi da fuoco per il tiro a raffica modificate in armi da fuoco semiautomatiche (art. 5 cpv. 1 lett. a e b LArm)[^55]
 
-<sup>1</sup> Qualora non sia chiaro se un’arma è un’arma da fuoco per il tiro a raffica oppure un’arma da fuoco per il tiro a raffica modificata in arma da fuoco semiautomatica, occorre chiedere la relativa omologazione all’Ufficio centrale Armi.[^50]
+<sup>1</sup> Qualora non sia chiaro se un’arma è un’arma da fuoco per il tiro a raffica oppure un’arma da fuoco per il tiro a raffica modificata in arma da fuoco semiautomatica, occorre chiedere la relativa omologazione all’Ufficio centrale Armi.[^56]
 
-<sup>2</sup> L’Ufficio centrale Armi comunica alle autorità esecutive il deposito di una domanda di omologazione per un determinato tipo d’arma; il commercio di armi di tale tipo è consentito soltanto dopo che l’esame è terminato.[^51]
+<sup>2</sup> L’Ufficio centrale Armi comunica alle autorità esecutive il deposito di una domanda di omologazione per un determinato tipo d’arma; il commercio di armi di tale tipo è consentito soltanto dopo che l’esame è terminato.[^57]
 
 <sup>3</sup> I risultati dell’esame sono notificati mediante decisione alle persone o ai servizi che hanno chiesto l’omologazione e comunicati alle autorità esecutive interessate.
 
@@ -460,7 +460,7 @@ L’alienante è autorizzato a presupporre l’assenza di un motivo d’impedime
 
 <sup>5</sup> L’Ufficio centrale Armi può ordinare che un’arma omologata sia depositata a scopo di confronto fintanto che essa è in commercio.
 
-###### Art. 25a[^52] Omologazione per determinare le scacciacani e le armi da segnalazione considerate armi da fuoco (art. 4 cpv. 1 lett. a LArm)
+###### Art. 25a[^58] Omologazione per determinare le scacciacani e le armi da segnalazione considerate armi da fuoco (art. 4 cpv. 1 lett. a LArm)
 
 <sup>1</sup> Qualora non sia chiaro se una scacciacani o un’arma da segnalazione è considerata un’arma da fuoco, occorre chiedere la relativa omologazione all’Ufficio centrale Armi.
 
@@ -472,7 +472,7 @@ L’alienante è autorizzato a presupporre l’assenza di un motivo d’impedime
 
 <sup>5</sup> L’Ufficio centrale Armi può ordinare che una scacciacani o un’arma da segnalazione omologata sia depositata a scopo di confronto fintanto che essa è in commercio.
 
-# Capitolo 3a: Munizioni vietate[^53]
+# Capitolo 3a: Munizioni vietate[^59]
 
 ###### Art. 26 Munizioni vietate (art. 6 LArm)
 
@@ -485,11 +485,11 @@ Sono vietati l’acquisto, il possesso, la fabbricazione e l’introduzione nel 
 - c. le munizioni con uno o più proiettili destinati a liberare sostanze, che alla lunga pregiudicano la salute dell’essere umano, in particolare le sostanze irritanti di cui all’allegato 2;
 - d. le munizioni, i proiettili e i missili per ordigni militari per il lancio con effetto dirompente;
 - e. le munizioni con proiettili che producono elettrochoc;
-- f.[^54] le munizioni per armi da pugno con effetto deformante o elevata capacità di penetrazione di cui all’articolo 27.
+- f.[^60] le munizioni per armi da pugno con effetto deformante o elevata capacità di penetrazione di cui all’articolo 27.
 
 <sup>2</sup> L’Ufficio centrale Armi può autorizzare deroghe al divieto, segnatamente per scopi industriali, per la caccia o per collezioni. L’autorizzazione va limitata nel tempo; essa può essere vincolata a oneri.
 
-###### Art. 27 Munizioni per armi da pugno con effetto deformante o elevata capacità di penetrazione (art. 6 LArm)[^55]
+###### Art. 27 Munizioni per armi da pugno con effetto deformante o elevata capacità di penetrazione (art. 6 LArm)[^61]
 
 <sup>1</sup>
 
@@ -499,7 +499,7 @@ Per munizioni per armi da pugno con effetto deformante si intendono le munizioni
 - b. il diametro massimo dopo lo sparo è superiore al diametro nominale; e
 - c. la deformazione a fungo dopo lo sparo è superiore al 10 per cento della lunghezza del proiettile prima dello sparo.
 
-<sup>2</sup> Per munizioni per armi da pugno con elevata capacità di penetrazione si intendono le munizioni i cui proiettili perforano una piastra balistica della classe di protezione 4 a seguito di un tiro effettuato verticalmente da una distanza di almeno 5 metri e di al massimo 10 metri. L’Ufficio centrale Armi emana una direttiva tecnica relativa all’esame dell’accresciuta capacità di penetrazione di proiettili sparati da armi a canna corta.[^56]
+<sup>2</sup> Per munizioni per armi da pugno con elevata capacità di penetrazione si intendono le munizioni i cui proiettili perforano una piastra balistica della classe di protezione 4 a seguito di un tiro effettuato verticalmente da una distanza di almeno 5 metri e di al massimo 10 metri. L’Ufficio centrale Armi emana una direttiva tecnica relativa all’esame dell’accresciuta capacità di penetrazione di proiettili sparati da armi a canna corta.[^62]
 
 # Capitolo 4: Commercio e fabbricazione di armi
 
@@ -509,7 +509,7 @@ Per munizioni per armi da pugno con effetto deformante si intendono le munizioni
 
 Chiunque chiede una patente di commercio di armi deve compilare l’apposito modulo e inviarlo alla competente autorità cantonale con i seguenti allegati:
 
-- a. un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda;
+- a.[^63] …
 - b. una copia del passaporto valido o della carta d’identità valida;
 - c. un estratto del registro di commercio;
 - d. l’attestato di superamento dell’esame per la patente di commercio di armi;
@@ -526,7 +526,7 @@ La parte pratica dell’esame non è richiesta per chi:
 
 <sup>4</sup> Chiunque intende partecipare a mercati pubblici di armi in Svizzera, non necessita, per la durata della manifestazione, di una patente di commercio di armi svizzera se invia all’autorità cantonale competente una copia autenticata della patente di commercio di armi valida all’estero.
 
-###### Art. 28a[^57] Richiesta di attribuzione di un numero di contrassegno
+###### Art. 28a[^64] Richiesta di attribuzione di un numero di contrassegno
 
 I titolari di patenti di commercio di armi che introducono nel territorio svizzero armi da fuoco, parti essenziali di armi da fuoco o accessori di armi da fuoco devono essere in possesso di un numero di contrassegno individuale a quattro cifre. L’Ufficio centrale Armi attribuisce il numero su richiesta.
 
@@ -536,7 +536,7 @@ I titolari di patenti di commercio di armi che introducono nel territorio svizze
 
 <sup>2</sup> Il membro della direzione in questione deve garantire in ogni momento il rispetto delle prescrizioni legali.
 
-###### Art. 30[^58] Contabilità e comunicazione all’Ufficio centrale Armi (art. 21 e 24 cpv. 4 LArm)[^59]
+###### Art. 30[^65] Contabilità e comunicazione all’Ufficio centrale Armi (art. 21 e 24 cpv. 4 LArm)[^66]
 
 <sup>1</sup> I titolari di patenti di commercio di armi devono conservare in modo ordinato i documenti di cui all’articolo 21 capoverso 2 LArm.
 
@@ -544,20 +544,20 @@ I titolari di patenti di commercio di armi che introducono nel territorio svizze
 
 Devono tenere i libri contabili di cui all’articolo 21 capoverso 1 LArm sotto forma di registri progressivi e indicarvi:
 
-- a.[^60] la quantità, il tipo, la designazione, il fabbricante, il Paese o il luogo di fabbricazione, il Paese di esportazione, il calibro, il numero e il contrassegno di armi da fuoco, parti essenziali di armi da fuoco e accessori di armi da fuoco, nonché la data di fabbricazione, acquisto, alienazione, riparazione, contrassegno, introduzione nel territorio svizzero ed esportazione;
+- a.[^67] la quantità, il tipo, la designazione, il fabbricante, il Paese o il luogo di fabbricazione, il Paese di esportazione, il calibro, il numero e il contrassegno di armi da fuoco, parti essenziali di armi da fuoco e accessori di armi da fuoco, nonché la data di fabbricazione, acquisto, alienazione, riparazione, contrassegno, introduzione nel territorio svizzero ed esportazione;
 - b. la quantità, il tipo e la designazione delle munizioni e della polvere da sparo, fabbricate, acquistate o alienate, nonché la data di fabbricazione, acquisto o alienazione;
 - c. le generalità del fornitore o dell’acquirente;
 - d. le scorte di magazzino.
 
 <sup>3</sup> Devono permettere in ogni momento la consultazione dei documenti all’autorità competente. Va negata la consultazione a terzi.
 
-<sup>4</sup> Entro la fine di gennaio di ogni anno, i titolari di patenti di commercio di armi devono comunicare all’Ufficio centrale Armi le armi, le parti essenziali di armi e le munizioni che hanno introdotto a titolo professionale nel territorio svizzero nel corso dell’anno civile precedente.[^61]
+<sup>4</sup> Entro la fine di gennaio di ogni anno, i titolari di patenti di commercio di armi devono comunicare all’Ufficio centrale Armi le armi, le parti essenziali di armi e le munizioni che hanno introdotto a titolo professionale nel territorio svizzero nel corso dell’anno civile precedente.[^68]
 
-<sup>5</sup> La comunicazione deve contenere le indicazioni seguenti: la quantità, il fabbricante, la designazione, il calibro, il numero delle armi e il Paese d’origine della fornitura in questione.[^62]
+<sup>5</sup> La comunicazione deve contenere le indicazioni seguenti: la quantità, il fabbricante, la designazione, il calibro, il numero delle armi e il Paese d’origine della fornitura in questione.[^69]
 
-<sup>6</sup> L’Ufficio centrale Armi allestisce un modulo elettronico per effettuare la comunicazione.[^63]
+<sup>6</sup> L’Ufficio centrale Armi allestisce un modulo elettronico per effettuare la comunicazione.[^70]
 
-###### Art. 30a[^64] Comunicazione elettronica all’autorità cantonale (art. 21 cpv. 1<sup>bis</sup> LArm)
+###### Art. 30a[^71] Comunicazione elettronica all’autorità cantonale (art. 21 cpv. 1<sup>bis</sup> LArm)
 
 <sup>1</sup>
 
@@ -579,7 +579,7 @@ La comunicazione elettronica deve contenere le indicazioni seguenti:
 
 <sup>4</sup> I Cantoni definiscono le modalità relative alla comunicazione elettronica. Su richiesta, informano l’Ufficio centrale Armi sulle comunicazioni e le armi registrate.
 
-###### Art. 31[^65] Contrassegno di armi da fuoco: dopo la fabbricazione (art. 18a LArm)
+###### Art. 31[^72] Contrassegno di armi da fuoco: dopo la fabbricazione (art. 18a LArm)
 
 <sup>1</sup>
 
@@ -594,7 +594,7 @@ Sulle armi da fuoco, parti essenziali di armi da fuoco e accessori di armi da fu
 
 <sup>3</sup> Se una parte essenziale è troppo piccola per essere contrassegnata con tutte le indicazioni di cui al capoverso 1, deve essere apposto perlomeno il contrassegno individuale numerico o alfabetico. Per ogni tipo di arma da fuoco, almeno una parte essenziale deve essere contrassegnata con tutte le indicazioni di cui al capoverso 1.
 
-###### Art. 31a[^66] Contrassegno di armi da fuoco: in caso di introduzione nel territorio svizzero da uno Stato Schengen (art. 18a LArm)
+###### Art. 31a[^73] Contrassegno di armi da fuoco: in caso di introduzione nel territorio svizzero da uno Stato Schengen (art. 18a LArm)
 
 <sup>1</sup> Sulle armi da fuoco, le parti essenziali di armi da fuoco e gli accessori di armi da fuoco introdotti nel territorio svizzero da uno Stato Schengen, il titolare di una patente di commercio di armi deve apporre immediatamente e in modo chiaramente leggibile un contrassegno di importazione.
 
@@ -608,7 +608,7 @@ Il contrassegno di importazione comprende nell’ordine seguente:
 
 <sup>3</sup> Per le armi da fuoco assemblate il contrassegno di importazione deve essere apposto su una sola parte essenziale.
 
-###### Art. 31b[^67] Contrassegno di armi da fuoco: in caso di introduzione nel territorio svizzero da uno Stato non Schengen (art. 18a LArm)
+###### Art. 31b[^74] Contrassegno di armi da fuoco: in caso di introduzione nel territorio svizzero da uno Stato non Schengen (art. 18a LArm)
 
 <sup>1</sup>
 
@@ -619,11 +619,11 @@ Sulle armi da fuoco, le parti essenziali di armi da fuoco e gli accessori di arm
 
 <sup>2</sup> Per le armi da fuoco assemblate il contrassegno di cui al capoverso 1 lettera b deve essere apposto su ogni parte essenziale non contrassegnata come un oggetto ai sensi dell’articolo 31.
 
-###### Art. 31c[^68] Contrassegno di armi da fuoco: in caso di ripresa in proprietà dalle scorte dello Stato (art. 18a LArm)
+###### Art. 31c[^75] Contrassegno di armi da fuoco: in caso di ripresa in proprietà dalle scorte dello Stato (art. 18a LArm)
 
 Se le armi da fuoco sono riprese in proprietà dalle scorte dello Stato, occorre apporvi un contrassegno che permetta di risalire al servizio alienante.
 
-###### Art. 31d[^69] Contrassegno di armi da fuoco: eccezioni (art. 18a LArm)
+###### Art. 31d[^76] Contrassegno di armi da fuoco: eccezioni (art. 18a LArm)
 
 <sup>1</sup> Le autorità cantonali competenti possono prevedere una deroga alle prescrizioni di cui all’articolo 31, se le armi da fuoco, le parti essenziali di armi da fuoco o gli accessori di armi da fuoco sono destinati a rifornire le forze armate, un corpo di polizia o un’autorità oppure all’esportazione in uno Stato che non è uno Stato Schengen.
 
@@ -638,7 +638,7 @@ Le armi da fuoco, le parti essenziali di armi da fuoco e gli accessori di armi d
 
 <sup>3</sup> L’Ufficio centrale Armi può autorizzare l’introduzione nel territorio svizzero di tali oggetti per altri scopi. Se autorizza l’introduzione di armi da fuoco non contrassegnate o di parti essenziali di armi da fuoco non contrassegnate, l’autorizzazione deve essere limitata a un anno al massimo.
 
-###### Art. 31e[^70] Contrassegno di armi da fuoco: requisiti tecnici (art. 18a LArm)
+###### Art. 31e[^77] Contrassegno di armi da fuoco: requisiti tecnici (art. 18a LArm)
 
 <sup>1</sup> Il contrassegno di armi da fuoco, parti essenziali di armi da fuoco e accessori di armi da fuoco deve essere chiaro e permanente ed essere apposto in modo che non possa essere rimosso senza lasciare segni evidenti.
 
@@ -653,7 +653,7 @@ Se l’impugnatura, il telaio, il castello di culatta oppure la parte superiore 
 
 <sup>4</sup> La dimensione minima dei caratteri è di 1,6 mm. L’autorità competente può autorizzare eccezioni.
 
-###### Art. 31f[^71] Contrassegno di munizioni (art. 18b LArm)
+###### Art. 31f[^78] Contrassegno di munizioni (art. 18b LArm)
 
 Sulle unità elementari d’imballaggio di munizioni fabbricate in Svizzera o introdotte nel territorio svizzero devono figurare immediatamente, singolarmente e in modo chiaramente leggibile:
 
@@ -662,15 +662,15 @@ Sulle unità elementari d’imballaggio di munizioni fabbricate in Svizzera o in
 - c. il calibro;
 - d. il tipo di munizioni.
 
-###### Art. 32 Autorizzazione eccezionale per la fabbricazione e la modifica a titolo non professionale (art. 19 cpv. 3 LArm)[^72]
+###### Art. 32 Autorizzazione eccezionale per la fabbricazione e la modifica a titolo non professionale (art. 19 cpv. 3 LArm)[^79]
 
 <sup>1</sup> Le autorizzazioni eccezionali per la fabbricazione a titolo non professionale di parti essenziali di armi o di parti di armi appositamente costruite possono essere rilasciate se tali parti sono necessarie per riparare armi già esistenti.
 
-<sup>2</sup> Le autorizzazioni eccezionali per la modifica a titolo non professionale di armi in armi di cui all’articolo 5 capoverso 1 o 2 LArm possono essere rilasciate esclusivamente per scopi professionali o sportivi.[^73]
+<sup>2</sup> Le autorizzazioni eccezionali per la modifica a titolo non professionale di armi in armi di cui all’articolo 5 capoverso 1 o 2 LArm possono essere rilasciate esclusivamente per scopi professionali o sportivi.[^80]
 
-<sup>3</sup> Non è consentito il rilascio di autorizzazioni eccezionali per la fabbricazione a titolo non professionale di armi di cui all’articolo 5 capoverso 1 o 2 LArm e di munizioni vietate di cui all’articolo 6 LArm, nonché per la modifica a titolo non professionale di armi da fuoco in armi da fuoco per il tiro a raffica.[^74]
+<sup>3</sup> Non è consentito il rilascio di autorizzazioni eccezionali per la fabbricazione a titolo non professionale di armi di cui all’articolo 5 capoverso 1 o 2 LArm e di munizioni vietate di cui all’articolo 6 LArm, nonché per la modifica a titolo non professionale di armi da fuoco in armi da fuoco per il tiro a raffica.[^81]
 
-###### Art. 32a[^75] Autorizzazione per la modifica a titolo non professionale e comunicazione della modifica in caso di eccezione all’obbligo di autorizzazione (art. 19 cpv. 2 LArm)
+###### Art. 32a[^82] Autorizzazione per la modifica a titolo non professionale e comunicazione della modifica in caso di eccezione all’obbligo di autorizzazione (art. 19 cpv. 2 LArm)
 
 <sup>1</sup> All’autorizzazione per la modifica a titolo non professionale di armi in armi diverse dalle armi da fuoco di cui all’articolo 5 capoverso 1 LArm e alle eccezioni all’obbligo di autorizzazione si applicano per analogia gli articoli 15, 19 e 21 capoverso 1.
 
@@ -695,7 +695,7 @@ Le autorizzazioni eccezionali per la modifica o la rimozione dei numeri di contr
 
 <sup>3</sup> È vietato accorciare le armi da fuoco portatili trasformandole in armi corte da fuoco.
 
-###### Art. 33a[^76] Validità delle autorizzazioni eccezionali
+###### Art. 33a[^83] Validità delle autorizzazioni eccezionali
 
 Le autorizzazioni eccezionali di cui agli articoli 32 e 33 possono essere rilasciate soltanto in singoli casi motivati per scritto, per una determinata persona e di norma per un’unica arma. Vanno limitate nel tempo e possono essere vincolate a oneri.
 
@@ -707,15 +707,15 @@ Le autorizzazioni eccezionali di cui agli articoli 32 e 33 possono essere rilasc
 
 <sup>1</sup>
 
-La domanda di autorizzazione eccezionale per l’introduzione nel territorio svizzero a titolo professionale di armi, accessori di armi, parti essenziali di armi o parti di armi appositamente costruite di cui all’articolo 5 capoversi 1 e 2 LArm deve essere presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati seguenti:[^77]
+La domanda di autorizzazione eccezionale per l’introduzione nel territorio svizzero a titolo professionale di armi, accessori di armi, parti essenziali di armi o parti di armi appositamente costruite di cui all’articolo 5 capoversi 1 e 2 LArm deve essere presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati seguenti:[^84]
 
 - a. una copia della patente di commercio di armi;
-- b.[^78] l’autorizzazione cantonale eccezionale di cui all’articolo 5 capoverso 6 LArm;
-- c.[^79] ...
+- b.[^85] l’autorizzazione cantonale eccezionale di cui all’articolo 5 capoverso 6 LArm;
+- c.[^86] …
 
-<sup>1bis</sup> Se la domanda concerne l’introduzione nel territorio svizzero a titolo professionale di armi di cui all’articolo 5 capoverso 1 lettera a, e o f LArm o di loro parti appositamente costruite, l’Ufficio centrale Armi esige la prova che gli oggetti soggetti all’obbligo di autorizzazione eccezionale sono necessari per coprire il fabbisogno delle autorità ai sensi dell’articolo 2 capoverso 1 LArm o di altri committenti. Limita l’autorizzazione eccezionale di conseguenza.[^80]
+<sup>1bis</sup> Se la domanda concerne l’introduzione nel territorio svizzero a titolo professionale di armi di cui all’articolo 5 capoverso 1 lettera a, e o f LArm o di loro parti appositamente costruite, l’Ufficio centrale Armi esige la prova che gli oggetti soggetti all’obbligo di autorizzazione eccezionale sono necessari per coprire il fabbisogno delle autorità ai sensi dell’articolo 2 capoverso 1 LArm o di altri committenti. Limita l’autorizzazione eccezionale di conseguenza.[^87]
 
-<sup>1ter</sup> Negli altri casi, l’Ufficio centrale Armi può rilasciare l’autorizzazione eccezionale per un numero illimitato di armi, parti essenziali di armi e accessori di armi.[^81]
+<sup>1ter</sup> Negli altri casi, l’Ufficio centrale Armi può rilasciare l’autorizzazione eccezionale per un numero illimitato di armi, parti essenziali di armi e accessori di armi.[^88]
 
 <sup>2</sup>
 
@@ -728,18 +728,18 @@ La domanda di autorizzazione eccezionale per l’introduzione nel territorio svi
 
 <sup>1</sup>
 
-La domanda di autorizzazione eccezionale per l’introduzione nel territorio svizzero a titolo non professionale di armi, accessori di armi, parti essenziali di armi o parti di armi appositamente costruite di cui all’articolo 5 capoversi 1 e 2 LArm deve essere presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati seguenti:[^82]
+La domanda di autorizzazione eccezionale per l’introduzione nel territorio svizzero a titolo non professionale di armi, accessori di armi, parti essenziali di armi o parti di armi appositamente costruite di cui all’articolo 5 capoversi 1 e 2 LArm deve essere presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati seguenti:[^89]
 
-- a.[^83] l’autorizzazione cantonale eccezionale di cui all’articolo 5 capoverso 6 LArm;
+- a.[^90] l’autorizzazione cantonale eccezionale di cui all’articolo 5 capoverso 6 LArm;
 - b. una copia del passaporto valido o della carta d’identità valida.
 
-<sup>1bis</sup> Gli articoli 40−43 si applicano per analogia.[^84]
+<sup>1bis</sup> Gli articoli 40−43 si applicano per analogia.[^91]
 
 <sup>2</sup>
 
 La domanda di autorizzazione eccezionale per l’introduzione nel territorio svizzero a titolo non professionale di munizioni vietate ai sensi dell’articolo 26 deve essere inoltrata con l’apposito modulo e i seguenti allegati all’Ufficio centrale Armi:
 
-- a. un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi prima dell’inoltro della domanda;
+- a.[^92] …
 - b. una copia del passaporto valido o della carta d’identità valida;
 - c. l’indicazione del motivo dell’introduzione nel territorio svizzero (art. 26 cpv. 2).
 
@@ -771,14 +771,14 @@ La domanda di autorizzazione eccezionale per l’introduzione nel territorio svi
 
 ## Sezione 3: Introduzione nel territorio svizzero a titolo non professionale
 
-###### Art. 39 Autorizzazione per l’introduzione nel territorio svizzero a titolo non professionale (art. 25 cpv. 1 e 2<sup>bis</sup> LArm)[^85]
+###### Art. 39 Autorizzazione per l’introduzione nel territorio svizzero a titolo non professionale (art. 25 cpv. 1 e 2<sup>bis</sup> LArm)[^93]
 
 <sup>1</sup>
 
 La domanda di autorizzazione per l’introduzione a titolo non professionale di armi, parti essenziali di armi, munizioni o elementi di munizioni nel territorio svizzero deve essere presentata all’Ufficio centrale Armi con l’apposito modulo e gli allegati seguenti:
 
-- a.[^86] l’originale del permesso d’acquisto di armi rilasciato dalla competente autorità cantonale se per l’oggetto da introdurre nel territorio svizzero è necessario tale permesso;
-- b.[^87] un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda se si tratta di armi o di loro parti essenziali di cui all’articolo 10 capoverso 1 LArm oppure di munizioni o elementi di munizioni;
+- a.[^94] l’originale del permesso d’acquisto di armi rilasciato dalla competente autorità cantonale se per l’oggetto da introdurre nel territorio svizzero è necessario tale permesso;
+- b.[^95] …
 - c. una copia del passaporto valido o della carta d’identità valida;
 - d. l’attestazione ufficiale di cui all’articolo 9*a* LArm.
 
@@ -792,9 +792,9 @@ La domanda di autorizzazione per l’introduzione a titolo non professionale di 
 
 <sup>3</sup> I cacciatori e i tiratori non necessitano di un’autorizzazione se sono in grado di dimostrare il motivo del viaggio, segnatamente mediante un invito a un evento di caccia o sportivo, e se le armi da fuoco trasportate sono iscritte nella carta europea d’arma da fuoco
 
-<sup>4</sup> ...[^88]
+<sup>4</sup> …[^96]
 
-###### Art. 40a[^89] Autorizzazione per l’introduzione temporanea nel territorio svizzero di armi da caccia e da sport nel traffico passeggeri per la partecipazione a manifestazioni di tiro sportivo (art. 25 cpv. 2<sup>bis</sup> LArm)
+###### Art. 40a[^97] Autorizzazione per l’introduzione temporanea nel territorio svizzero di armi da caccia e da sport nel traffico passeggeri per la partecipazione a manifestazioni di tiro sportivo (art. 25 cpv. 2<sup>bis</sup> LArm)
 
 <sup>1</sup> L’Ufficio centrale Armi può rilasciare, su richiesta, un’autorizzazione comune ai tiratori sportivi riconosciuti da una federazione nazionale o internazionale che partecipano insieme a una manifestazione di tiro sportivo nazionale o internazionale per l’introduzione temporanea di armi da caccia e da sport e delle relative munizioni nel traffico passeggeri senza esigere gli allegati di cui all’articolo 39 capoverso 1 lettere a, b e d, se non vi è motivo di ritenere che possano esporre a pericolo la sicurezza interna o pubblica della Svizzera.
 
@@ -826,23 +826,23 @@ Le seguenti categorie di persone non necessitano di alcuna autorizzazione per l�
 - a. i membri stranieri del personale di missioni diplomatiche, missioni permanenti presso organizzazioni internazionali, posti consolari e missioni speciali accreditati in Svizzera;
 - b. i membri di forze armate estere nell’ambito del protocollo militare;
 - c. gli agenti di sicurezza con mandato statale nell’ambito di visite ufficiali annunciate;
-- d.[^90] i collaboratori di autorità estere di protezione dei confini che partecipano in Svizzera, unitamente a collaboratori delle autorità svizzere di protezione dei confini, a impieghi operativi alle frontiere esterne dello spazio Schengen;
-- e.[^91] i membri di autorità di polizia estere nell’ambito di impieghi o corsi d’istruzione internazionali.
+- d.[^98] i collaboratori di autorità estere di protezione dei confini che partecipano in Svizzera, unitamente a collaboratori delle autorità svizzere di protezione dei confini, a impieghi operativi alle frontiere esterne dello spazio Schengen;
+- e.[^99] i membri di autorità di polizia estere nell’ambito di impieghi o corsi d’istruzione internazionali.
 
 ###### Art. 43 Eccezioni agli obblighi di presentazione e di dichiarazione al momento dell’introduzione nel territorio doganale svizzero (art. 23 LArm)
 
-Sono esentati dall’obbligo di presentazione e di dichiarazione di cui agli articoli 21 e 25 della legge del 18 marzo 2005[^92] sulle dogane:
+Sono esentati dall’obbligo di presentazione e di dichiarazione di cui agli articoli 21 e 25 della legge del 18 marzo 2005[^100] sulle dogane:
 
-- a. i membri stranieri del personale di missioni diplomatiche, missioni permanenti presso organizzazioni internazionali, posti consolari e missioni speciali se le armi, le parti essenziali di armi, le munizioni e gli elementi di munizioni sono effetti personali ai sensi della Convenzione del 26 giugno 1990[^93] relativa all’ammissione temporanea;
+- a. i membri stranieri del personale di missioni diplomatiche, missioni permanenti presso organizzazioni internazionali, posti consolari e missioni speciali se le armi, le parti essenziali di armi, le munizioni e gli elementi di munizioni sono effetti personali ai sensi della Convenzione del 26 giugno 1990[^101] relativa all’ammissione temporanea;
 - b. gli agenti di sicurezza incaricati da Stati esteri nell’ambito di visite ufficiali annunciate se introducono nel territorio doganale svizzero le loro armi e le relative munizioni;
 - c. gli agenti di sicurezza incaricati dalla Svizzera nell’ambito di visite ufficiali annunciate all’estero se reintroducono nel territorio doganale svizzero le loro armi e le relative munizioni;
-- c<sup>bis</sup>.[^94] i collaboratori di autorità estere di protezione dei confini che partecipano in Svizzera, unitamente a collaboratori delle autorità svizzere di protezione dei confini, a impieghi operativi alle frontiere esterne dello spazio Schengen;
+- c<sup>bis</sup>.[^102] i collaboratori di autorità estere di protezione dei confini che partecipano in Svizzera, unitamente a collaboratori delle autorità svizzere di protezione dei confini, a impieghi operativi alle frontiere esterne dello spazio Schengen;
 - d. le persone che comprovano di aver impiegato le loro armi e le relative munizioni per la caccia, il tiro sportivo o lo sport di combattimento all’estero e che introducono le stesse armi che avevano esportato a tale scopo;
 - e. le persone che comprovano di impiegare le loro armi e le relative munizioni per la caccia, il tiro sportivo o lo sport di combattimento in Svizzera e che in seguito riesporteranno le medesime.
 
 ## Sezione 4: Esportazione
 
-###### Art. 44[^95] Obbligo di comunicazione e bolletta di scorta (art. 22b LArm)
+###### Art. 44[^103] Obbligo di comunicazione e bolletta di scorta (art. 22b LArm)
 
 <sup>1</sup> Chiunque intende esportare armi da fuoco, loro parti essenziali o le relative munizioni in uno Stato Schengen deve comunicarlo all’Ufficio centrale Armi mediante l’apposito modulo.
 
@@ -862,11 +862,11 @@ L’Ufficio centrale Armi rilascia la bolletta di scorta se:
 
 - a. è garantito il trasporto sicuro;
 - b. il richiedente presenta un’attestazione ufficiale del Paese di destinazione secondo cui il destinatario finale è legittimato al possesso degli oggetti in questione; e
-- c. il destinatario finale allega, per gli oggetti destinati all’esportazione che necessitano di un permesso d’acquisto di armi, la copia del permesso d’acquisto di armi rilasciato dalla competente autorità cantonale oppure, per le armi o le parti essenziali di armi di cui all’articolo 10 LArm, la copia del contratto ai sensi dell’articolo 11 LArm.[^96]
+- c. il destinatario finale allega, per gli oggetti destinati all’esportazione che necessitano di un permesso d’acquisto di armi, la copia del permesso d’acquisto di armi rilasciato dalla competente autorità cantonale oppure, per le armi o le parti essenziali di armi di cui all’articolo 10 LArm, la copia del contratto ai sensi dell’articolo 11 LArm.[^104]
 
-<sup>4</sup> Se gli oggetti sono esportati dal titolare di una patente di commercio di armi per essere recapitati a una persona autorizzata al commercio di armi nel luogo di destinazione, le indicazioni di cui al capoverso 2 lettere d ed e, nonché gli allegati di cui al capoverso 3 lettera c non sono necessari.[^97]
+<sup>4</sup> Se gli oggetti sono esportati dal titolare di una patente di commercio di armi per essere recapitati a una persona autorizzata al commercio di armi nel luogo di destinazione, le indicazioni di cui al capoverso 2 lettere d ed e, nonché gli allegati di cui al capoverso 3 lettera c non sono necessari.[^105]
 
-###### Art. 45[^98]
+###### Art. 45[^106]
 
 ###### Art. 46 Carta europea d’arma da fuoco (art. 25b LArm)
 
@@ -878,7 +878,7 @@ L’Ufficio centrale Armi rilascia la bolletta di scorta se:
 
 La domanda deve essere corredata di:
 
-- a. un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda;
+- a.[^107] …
 - b. una copia del passaporto valido o della carta d’identità valida;
 - c. due fototessere recenti.
 
@@ -904,7 +904,7 @@ La domanda deve essere corredata di:
 
 Chiunque intende ottenere un permesso di porto di armi deve compilare l’apposito modulo e inviarlo alla competente autorità cantonale con i seguenti allegati:
 
-- a. un estratto del casellario giudiziale svizzero, rilasciato al massimo tre mesi prima della presentazione della domanda;
+- a.[^108] …
 - b. una copia del passaporto valido o della carta d’identità valida;
 - c. due fototessere recenti.
 
@@ -914,7 +914,7 @@ Chiunque intende ottenere un permesso di porto di armi deve compilare l’apposi
 
 <sup>4</sup> Per il rinnovo del permesso di porto di armi, l’esame pratico va sostenuto soltanto se tale permesso è stato rilasciato da più di tre anni. Alle medesime condizioni si può rinunciare all’esame teorico se le disposizioni legali non hanno subito modifiche significative e se non vi sono dubbi che il titolare dispone di conoscenze sufficienti sulle condizioni legali per l’uso dell’arma.
 
-###### Art. 49[^99] Permessi di porto di armi rilasciati a diplomatici e ad agenti di sicurezza con mandato statale (art. 27 cpv. 5 LArm)
+###### Art. 49[^109] Permessi di porto di armi rilasciati a diplomatici e ad agenti di sicurezza con mandato statale (art. 27 cpv. 5 LArm)
 
 <sup>1</sup> L’Ufficio federale di polizia (fedpol) rilascia il permesso di porto di armi ai membri stranieri del personale di missioni diplomatiche, missioni permanenti presso le organizzazioni internazionali, posti consolari e missioni speciali. Prima di rilasciare il permesso, consulta il Dipartimento federale degli affari esteri.
 
@@ -957,7 +957,7 @@ Le autorizzazioni ai sensi della legge sulle armi sono rilasciate se il richiede
 - d. gode di buona reputazione;
 - e. dà prova delle particolari capacità previste dalla legge sulle armi.
 
-<sup>2</sup> Il DFGP appronta i moduli per le domande, le autorizzazioni e le liste, nonché un modello di contratto per l’alienazione di un’arma o di una parte essenziale di arma senza permesso d’acquisto di armi (art. 11 cpv. 1 LArm). I moduli e il modello di contratto possono essere richiesti all’autorità cantonale competente.[^100]
+<sup>2</sup> Il DFGP appronta i moduli per le domande, le autorizzazioni e le liste, nonché un modello di contratto per l’alienazione di un’arma o di una parte essenziale di arma senza permesso d’acquisto di armi (art. 11 cpv. 1 LArm). I moduli e il modello di contratto possono essere richiesti all’autorità cantonale competente.[^110]
 
 <sup>3</sup> I moduli presentati o rispediti alle autorità competenti devono essere distrutti dopo 15 anni.
 
@@ -969,31 +969,31 @@ Le autorizzazioni ai sensi della legge sulle armi sono rilasciate se il richiede
 
 <sup>3</sup> L’Ufficio centrale Armi esercita, nell’ambito delle sue competenze, il controllo relativo all’introduzione nel territorio svizzero e all’esportazione di armi, parti essenziali di armi, parti di armi appositamente costruite, munizioni ed elementi di munizioni.
 
-###### Art. 54 Procedura dopo un sequestro senza possibilità di restituzione (art. 31 cpv. 5 LArm)[^101]
+###### Art. 54 Procedura dopo un sequestro senza possibilità di restituzione (art. 31 cpv. 5 LArm)[^111]
 
-<sup>1</sup> Se l’oggetto sequestrato conformemente all’articolo 31 LArm è realizzabile, l’autorità competente può disporne liberamente.[^102]
+<sup>1</sup> Se l’oggetto sequestrato conformemente all’articolo 31 LArm è realizzabile, l’autorità competente può disporne liberamente.[^112]
 
-<sup>2</sup> Se l’oggetto non è realizzabile, l’autorità competente può custodirlo, distruggerlo oppure consegnarlo a un servizio scientifico della polizia giudiziaria o a un museo che appartiene a un ente di diritto pubblico.[^103]
+<sup>2</sup> Se l’oggetto non è realizzabile, l’autorità competente può custodirlo, distruggerlo oppure consegnarlo a un servizio scientifico della polizia giudiziaria o a un museo che appartiene a un ente di diritto pubblico.[^113]
 
-<sup>3</sup> Il legittimo proprietario dev’essere indennizzato se l’oggetto non può essergli restituito.[^104]
+<sup>3</sup> Il legittimo proprietario dev’essere indennizzato se l’oggetto non può essergli restituito.[^114]
 
 <sup>4</sup> Se l’oggetto è alienato, l’indennizzo corrisponde al ricavato. Negli altri casi, l’indennizzo corrisponde al valore effettivo dell’oggetto. Le spese di custodia e di alienazione sono dedotte dall’indennizzo.
 
 <sup>5</sup> Se la procedura d’indennizzo non può aver luogo, in particolare perché il legittimo proprietario è sconosciuto o irreperibile, il ricavato è devoluto allo Stato.
 
-###### Art. 54a[^105] Confisca definitiva in caso di assenza di contrassegno (art. 31 LArm)
+###### Art. 54a[^115] Confisca definitiva in caso di assenza di contrassegno (art. 31 LArm)
 
 Le armi da fuoco, le parti essenziali di armi da fuoco e gli accessori di armi da fuoco introdotti nel territorio svizzero illecitamente senza il contrassegno di cui all’articolo 31 capoverso 2, sono confiscati definitivamente dall’autorità competente.
 
 # Capitolo 8: Emolumenti
 
-###### Art. 55[^106] Tariffe (art. 32 LArm)
+###### Art. 55[^116] Tariffe (art. 32 LArm)
 
 Per le pratiche relative a autorizzazioni, esami e omologazioni, per la custodia di armi e oggetti pericolosi portati abusivamente che sono stati sequestrati, nonché per le misure relative al sequestro, alla confisca definitiva e alla realizzazione degli oggetti di cui all’articolo 4 LArm si applicano gli emolumenti secondo l’allegato 1.
 
 ###### Art. 56 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali, vigono le disposizioni dell’ordinanza generale dell’8 settembre 2004[^107] sugli emolumenti.
+Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali, vigono le disposizioni dell’ordinanza generale dell’8 settembre 2004[^117] sugli emolumenti.
 
 ###### Art. 57 Riscossione (art. 32 LArm)
 
@@ -1001,7 +1001,7 @@ Gli emolumenti fino a 1000 franchi possono essere riscossi in anticipo o per con
 
 # Capitolo 9: Ufficio centrale Armi
 
-###### Art. 58[^108] Compiti (art. 31c LArm)
+###### Art. 58[^118] Compiti (art. 31c LArm)
 
 L’Ufficio centrale Armi svolge in particolare i compiti seguenti:
 
@@ -1019,11 +1019,11 @@ L’Ufficio centrale Armi svolge in particolare i compiti seguenti:
 - i. attribuisce il numero di contrassegno ai titolari di patenti di commercio di armi (art. 28*a*);
 - j. coordina le attività delle autorità cantonali d’esecuzione e riceve in particolare informazioni dalle autorità cantonali sulla loro prassi in materia di autorizzazioni;
 - k. emana direttive ed elabora documenti d’esame per la patente di commercio di armi e per il permesso di porto di armi;
-- l.[^109] mette a disposizione delle autorità cantonali competenti, sotto forma elettronica, i moduli previsti dalla legge.
+- l.[^119] mette a disposizione delle autorità cantonali competenti, sotto forma elettronica, i moduli previsti dalla legge.
 
 # Capitolo 10: Trattamento e protezione dei dati
 
-###### Art. 59[^110] Contenuto della DARUE
+###### Art. 59[^120] Contenuto della DARUE
 
 <sup>1</sup>
 
@@ -1036,7 +1036,7 @@ La DARUE contiene i seguenti dati dei titolari di patenti di commercio di armi c
 
 <sup>2</sup> I titolari di patenti di commercio di armi che commerciano armi da fuoco, parti essenziali di armi da fuoco o accessori di armi da fuoco comunicano all’Ufficio centrale Armi le informazioni di cui al capoverso 1 lettere a e d.
 
-###### Art. 59a[^111] Contenuto della DANTRAG
+###### Art. 59a[^121] Contenuto della DANTRAG
 
 La DANTRAG contiene:
 
@@ -1044,13 +1044,13 @@ La DANTRAG contiene:
 - b. i documenti che l’Ufficio centrale Armi, le autorità doganali e le autorità cantonali di polizia si scambiano elettronicamente;
 - c. i dati sul coordinamento delle attività delle autorità cantonali d’esecuzione.
 
-###### Art. 60[^112] Generalità e altri dati contenuti nelle banche dati (art. 32b LArm)
+###### Art. 60[^122] Generalità e altri dati contenuti nelle banche dati (art. 32b LArm)
 
 <sup>1</sup>
 
 Come generalità figurano:
 
-- a.[^113] nella DEWA, nella DEWS, nella DEBBWA, nell’ASWA, nei sistemi d’informazione elettronici sull’acquisto e il possesso di armi da fuoco e nel sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco: il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e la cittadinanza;
+- a.[^123] nella DEWA, nella DEWS, nella DEBBWA, nell’ASWA, nei sistemi d’informazione elettronici sull’acquisto e il possesso di armi da fuoco e nel sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco: il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e la cittadinanza;
 - b. nella DAWA: il cognome, il nome, il cognome alla nascita, la data di nascita e l’indirizzo.
 
 <sup>2</sup>
@@ -1060,7 +1060,7 @@ Oltre alle indicazioni di cui all’articolo 32*b* capoverso 2 LArm figurano:
 - a. nella DEBBWA: i dati sul fabbricante e il calibro;
 - b. nella DAWA: i dati sul fabbricante, il calibro e la data del ritiro dell’arma da fuoco da parte del servizio competente dell’amministrazione militare.
 
-###### Art. 61[^114] Diritti d’accesso (art. 32c LArm)
+###### Art. 61[^124] Diritti d’accesso (art. 32c LArm)
 
 <sup>1</sup>
 
@@ -1070,7 +1070,7 @@ Ai fini dell’esecuzione della legislazione sulle armi, le seguenti autorità p
 - b. le autorità cantonali di polizia;
 - c. le autorità doganali.
 
-<sup>1a</sup> Fedpol può accedere ai dati della DEBBWA e della DAWA per mezzo di una procedura di richiamo, al fine di trattare domande di autorizzazione di acquisto e di autorizzazione eccezionale concernenti i precursori di sostanze esplodenti, di verificare tali autorizzazioni e di trattare segnalazioni di eventi sospetti secondo la legge federale del 25 settembre 2020[^115] sui precursori di sostanze esplodenti.[^116]
+<sup>1a</sup> Fedpol può accedere ai dati della DEBBWA e della DAWA per mezzo di una procedura di richiamo, al fine di trattare domande di autorizzazione di acquisto e di autorizzazione eccezionale concernenti i precursori di sostanze esplodenti, di verificare tali autorizzazioni e di trattare segnalazioni di eventi sospetti secondo la legge federale del 25 settembre 2020[^125] sui precursori di sostanze esplodenti.[^126]
 
 <sup>2</sup>
 
@@ -1083,25 +1083,25 @@ Inoltre le autorità seguenti possono accedere ai dati della DEBBWA per mezzo di
 - e. la Protezione delle informazioni e delle opere;
 - f. i comandi di circondario cantonali.
 
-<sup>3</sup> La Polizia giudiziaria federale e la Cooperazione internazionale di polizia di fedpol possono accedere ai dati della DEWA, della DEBBWA, della DAWA, della DANTRAG e del sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco per mezzo di una procedura di richiamo, al fine di adempiere i propri compiti sanciti dalla legge federale del 7 ottobre 1994[^117] sugli Uffici centrali di polizia giudiziaria della Confederazione, dal Codice di procedura penale[^118] e dalla legge federale del 23 dicembre 2011[^119] sulla protezione extraprocessuale dei testimoni.
+<sup>3</sup> La Polizia giudiziaria federale e la Cooperazione internazionale di polizia di fedpol possono accedere ai dati della DEWA, della DEBBWA, della DAWA, della DANTRAG e del sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco per mezzo di una procedura di richiamo, al fine di adempiere i propri compiti sanciti dalla legge federale del 7 ottobre 1994[^127] sugli Uffici centrali di polizia giudiziaria della Confederazione, dal Codice di procedura penale[^128] e dalla legge federale del 23 dicembre 2011[^129] sulla protezione extraprocessuale dei testimoni.
 
 <sup>4</sup> Le autorità di perseguimento penale cantonali possono essere autorizzate ad accedere ai dati della DEWA, della DEBBWA, della DAWA, della DANTRAG e del sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco per mezzo di una procedura di richiamo, al fine di adempiere i propri compiti sanciti dal Codice di procedura penale.
 
 <sup>5</sup> Ai dati della DEWS può accedere unicamente l’Ufficio centrale Armi.
 
-<sup>5bis</sup> Le autorità competenti per il rilascio di autorizzazioni ai sensi della LArm possono accedere ai dati dei sistemi d’informazione elettronici sull’acquisto e il possesso di armi da fuoco e del sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco fino a dieci anni dopo la distruzione dell’arma. Le autorità che operano nell’ambito della prevenzione o del perseguimento di reati possono accedere a tali dati fino alla loro cancellazione.[^120]
+<sup>5bis</sup> Le autorità competenti per il rilascio di autorizzazioni ai sensi della LArm possono accedere ai dati dei sistemi d’informazione elettronici sull’acquisto e il possesso di armi da fuoco e del sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco fino a dieci anni dopo la distruzione dell’arma. Le autorità che operano nell’ambito della prevenzione o del perseguimento di reati possono accedere a tali dati fino alla loro cancellazione.[^130]
 
 <sup>6</sup> I dettagli dei diritti d’accesso sono disciplinati nell’allegato 3.
 
-###### Art. 62[^121] Utilizzo del sistema di gestione delle identità della Confederazione (art. 32c cpv. 7 LArm)
+###### Art. 62[^131] Utilizzo del sistema di gestione delle identità della Confederazione (art. 32c cpv. 7 LArm)
 
 <sup>1</sup> Ai fini del controllo dell’accesso al sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco, è possibile utilizzare il sistema di gestione delle identità della Confederazione. Quest’ultimo permette di accertare l’identità degli utenti e di comunicare il nome dell’utente, l’indirizzo di posta elettronica e gli identificatori locali.
 
-<sup>2</sup> Ai fini della gestione puntuale dell’accesso, la Cancelleria federale può comunicare regolarmente, per ogni utente, al sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco i dati relativi al nome, la sigla, gli identificatori locali, l’indirizzo di posta elettronica, i dati relativi all’indirizzo, nonché all’impiego, alla funzione e al ruolo tratti dal sistema di gestione delle identità della Confederazione.[^122]
+<sup>2</sup> Ai fini della gestione puntuale dell’accesso, la Cancelleria federale può comunicare regolarmente, per ogni utente, al sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco i dati relativi al nome, la sigla, gli identificatori locali, l’indirizzo di posta elettronica, i dati relativi all’indirizzo, nonché all’impiego, alla funzione e al ruolo tratti dal sistema di gestione delle identità della Confederazione.[^132]
 
-###### Art. 63[^123]
+###### Art. 63[^133]
 
-###### Art. 64 Comunicazione di dati a uno Stato non vincolato da un accordo di associazione alla normativa di Schengen[^124] (art. 32e LArm)
+###### Art. 64 Comunicazione di dati a uno Stato non vincolato da un accordo di associazione alla normativa di Schengen[^134] (art. 32e LArm)
 
 È data una protezione adeguata della persona interessata ai sensi dell’articolo 32*e* LArm se in relazione ai dati trasmessi e al loro trattamento sono fornite garanzie sufficienti, risultanti segnatamente dalle clausole contrattuali, sui punti seguenti:
 
@@ -1119,40 +1119,40 @@ Inoltre le autorità seguenti possono accedere ai dati della DEBBWA per mezzo di
 
 ###### Art. 65 Diritti degli interessati
 
-I diritti degli interessati sono retti dalle legge federale del 19 giugno 1992[^125] sulla protezione dei dati.
+I diritti degli interessati sono retti dalle legge federale del 19 giugno 1992[^135] sulla protezione dei dati.
 
-###### Art. 66[^126] Durata della conservazione dei dati (art. 32c cpv. 8 LArm)[^127]
+###### Art. 66[^136] Durata della conservazione dei dati (art. 32c cpv. 8 LArm)[^137]
 
-<sup>1</sup> I dati della DEWA, della DEWS, della DEBBWA, della DAWA, dell’ASWA, della DARUE e della DANTRAG sono conservati per 50 anni.[^128]
+<sup>1</sup> I dati della DEWA, della DEWS, della DEBBWA, della DAWA, dell’ASWA, della DARUE e della DANTRAG sono conservati per 50 anni.[^138]
 
-<sup>2</sup> I dati dei sistemi d’informazione elettronici sull’acquisto e il possesso di armi da fuoco e del sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco sono conservati per 30 anni dopo la distruzione dell’arma. La cancellazione dei dati dal sistema d’informazione elettronico di un Cantone comporta anche la cancellazione dei dati dal sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco.[^129]
+<sup>2</sup> I dati dei sistemi d’informazione elettronici sull’acquisto e il possesso di armi da fuoco e del sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco sono conservati per 30 anni dopo la distruzione dell’arma. La cancellazione dei dati dal sistema d’informazione elettronico di un Cantone comporta anche la cancellazione dei dati dal sistema d’informazione comune armonizzato sull’acquisto e il possesso di armi da fuoco.[^139]
 
-###### Art. 66a[^130] Verbalizzazione
+###### Art. 66a[^140] Verbalizzazione
 
 Il trattamento dei dati contenuti nelle banche dati di cui all’articolo 32*a* capoverso 1 LArm e all’articolo 59*a* della presente ordinanza è verbalizzato. I verbali sono conservati per un anno.
 
-###### Art. 66b[^131] Archiviazione
+###### Art. 66b[^141] Archiviazione
 
-L’offerta di dati personali della banca dati di cui all’articolo 59*a* all’Archivio federale è retta dall’articolo 21 della legge federale del 19 giugno 1992[^132] sulla protezione dei dati e dall’articolo 6 della legge del 26 giugno 1998[^133] sull’archiviazione.
+L’offerta di dati personali della banca dati di cui all’articolo 59*a* all’Archivio federale è retta dall’articolo 21 della legge federale del 19 giugno 1992[^142] sulla protezione dei dati e dall’articolo 6 della legge del 26 giugno 1998[^143] sull’archiviazione.
 
-###### Art. 66c[^134] Sicurezza dei dati
+###### Art. 66c[^144] Sicurezza dei dati
 
 <sup>1</sup>
 
 La sicurezza dei dati è retta:
 
-- a. dall’ordinanza del 14 giugno 1993[^135] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^136] sui ciber-rischi.[^137]
+- a. dall’ordinanza del 14 giugno 1993[^145] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^146] sui ciber-rischi.[^147]
 
 <sup>2</sup> L’Ufficio centrale Armi adotta le misure organizzative necessarie per impedire l’accesso non autorizzato ai dati.
 
-###### Art. 66d[^138] Regolamento sul trattamento dei dati
+###### Art. 66d[^148] Regolamento sul trattamento dei dati
 
 Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui all’articolo 32*a* capoverso 1 LArm e all’articolo 59*a* della presente ordinanza.
 
 # Capitolo 11: Disposizioni finali
 
-###### Art. 67 Esecuzione da parte dell’Ufficio federale della dogana e della sicurezza dei confini[^139] (art. 40 cpv. 4 LArm)
+###### Art. 67 Esecuzione da parte dell’Ufficio federale della dogana e della sicurezza dei confini[^149] (art. 40 cpv. 4 LArm)
 
 <sup>1</sup> L’imposizione doganale è retta dalle disposizioni della legislazione doganale.
 
@@ -1162,7 +1162,7 @@ Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui al
 
 <sup>4</sup> Se l’intervento della polizia cantonale non è opportuno o possibile, l’UDSC, d’intesa con la polizia, stende il verbale di accertamento e lo trasmette, insieme agli oggetti sequestrati, al competente giudice istruttore per l’apertura di un procedimento penale.
 
-###### Art. 68[^140] Comunicazioni delle autorità cantonali all’Ufficio centrale Armi (art. 30a, 31 cpv. 4 e 32k LArm)[^141]
+###### Art. 68[^150] Comunicazioni delle autorità cantonali all’Ufficio centrale Armi (art. 30a, 31 cpv. 4 e 32k LArm)[^151]
 
 <sup>1</sup> Le disposizioni cantonali d’esecuzione devono essere comunicate all’Ufficio centrale Armi.
 
@@ -1170,28 +1170,28 @@ Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui al
 
 L’autorità competente del Cantone di domicilio comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone cui è stata rifiutata o revocata l’autorizzazione oppure cui è stata confiscata l’arma:
 
-- a.[^142] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo, la cittadinanza e il numero AVS, nonché le circostanze che hanno portato al rifiuto o alla revoca dell’autorizzazione o alla confisca dell’arma;
+- a.[^152] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo, la cittadinanza e il numero AVS, nonché le circostanze che hanno portato al rifiuto o alla revoca dell’autorizzazione o alla confisca dell’arma;
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’acquisto;
-- c. la data della registrazione nella banca dati.[^143]
+- c. la data della registrazione nella banca dati.[^153]
 
 <sup>3</sup>
 
 Comunica inoltre all’Ufficio centrale Armi per mezzo di una procedura automatizzata i dati di cui al capoverso 2 lettere a–c relativi alle persone:
 
 - a. senza permesso di domicilio che hanno acquistato in Svizzera un’arma, una parte essenziale di arma o una parte di arma appositamente costruita;
-- b. con domicilio in un altro Stato Schengen che hanno acquistato in Svizzera un’arma da fuoco, una parte essenziale di arma o una parte di arma appositamente costruita.[^144]
+- b. con domicilio in un altro Stato Schengen che hanno acquistato in Svizzera un’arma da fuoco, una parte essenziale di arma o una parte di arma appositamente costruita.[^154]
 
-<sup>4</sup> Il rilascio e la revoca di una patente di commercio di armi vanno comunicati immediatamente all’Ufficio centrale Armi mediante procedura automatizzata. Quest’ultimo informa la Segreteria di Stato dell’economia.[^145]
+<sup>4</sup> Il rilascio e la revoca di una patente di commercio di armi vanno comunicati immediatamente all’Ufficio centrale Armi mediante procedura automatizzata. Quest’ultimo informa la Segreteria di Stato dell’economia.[^155]
 
 ###### Art. 69 Comunicazioni dell’amministrazione militare all’Ufficio centrale Armi (art. 32j cpv. 2 LArm)
 
-Al proscioglimento dell’obbligo militare, la Base logistica dell’esercito comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone che hanno ricevuto in proprietà un’arma, una parte essenziale di arma o una parte di arma appositamente costruita, cui l’arma personale o l’arma in prestito è stata ritirata a titolo cautelare o definitivo oppure cui non è stata consegnata alcuna arma personale o in prestito:[^146]
+Al proscioglimento dell’obbligo militare, la Base logistica dell’esercito comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone che hanno ricevuto in proprietà un’arma, una parte essenziale di arma o una parte di arma appositamente costruita, cui l’arma personale o l’arma in prestito è stata ritirata a titolo cautelare o definitivo oppure cui non è stata consegnata alcuna arma personale o in prestito:[^156]
 
-- a.[^147] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero AVS[^148], nonché le circostanze che hanno portato al ritiro cautelare, al ritiro definitivo o alla mancata consegna dell’arma;
+- a.[^157] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero AVS[^158], nonché le circostanze che hanno portato al ritiro cautelare, al ritiro definitivo o alla mancata consegna dell’arma;
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’alienazione;
 - c. la data della registrazione nella banca dati.
 
-###### Art. 70[^149] Comunicazioni dell’Ufficio centrale Armi (art. 32c cpv. 4 e 5 LArm)
+###### Art. 70[^159] Comunicazioni dell’Ufficio centrale Armi (art. 32c cpv. 4 e 5 LArm)
 
 <sup>1</sup>
 
@@ -1209,13 +1209,13 @@ Comunica all’autorità competente del Cantone di domicilio per mezzo di una pr
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’alienazione;
 - c. la data della registrazione nella banca dati.
 
-###### Art. 71[^150] Notifica del legittimo possesso di armi da fuoco e conferma (art. 42b cpv. 1 LArm)
+###### Art. 71[^160] Notifica del legittimo possesso di armi da fuoco e conferma (art. 42b cpv. 1 LArm)
 
 <sup>1</sup> La notifica ai sensi dell’articolo 42*b* LArm può essere presentata alla competente autorità cantonale mediante l’apposito modulo. I Cantoni devono inoltre offrire la possibilità di effettuare la notifica elettronicamente.
 
 <sup>2</sup> La competente autorità cantonale conferma il possesso di armi che sono state notificate in virtù dell’articolo 42*b* capoverso 1 LArm o che rientrano nell’eccezione di cui all’articolo 42*b* capoverso 2 LArm. Stabilisce se le conferme sono fornite d’ufficio o su richiesta.
 
-###### Art. 71a[^151] Disposizione transitoria della modifica del 14 giugno 2019
+###### Art. 71a[^161] Disposizione transitoria della modifica del 14 giugno 2019
 
 <sup>1</sup> I permessi d’acquisto di armi rilasciati prima dell’entrata in vigore della modifica del 14 giugno 2019, consentono tuttora di acquistare armi da fuoco d’ordinanza per il tiro a raffica modificate in armi da fuoco semiautomatiche e armi da fuoco di cui all’articolo 5 capoverso 1 lettere c e d LArm. Non possono tuttavia essere prorogati per queste armi.
 
@@ -1229,7 +1229,7 @@ I Cantoni definiscono le modalità della comunicazione elettronica di cui all’
 
 - a. gli annunci ai sensi degli articoli 9*c*, 11 capoverso 3 e 17 capoverso 7 LArm nonché dell’articolo 9*e* della presente ordinanza, entro un termine di 20 giorni invece di 30 giorni;
 - b. le comunicazioni sull’introduzione di armi da fuoco e parti essenziali di armi da fuoco nel territorio svizzero; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui ha sede il titolare della patente di commercio di armi;
-- c. le comunicazioni sulla sostituzione di parti essenziali di arma ai sensi degli articoli 9*d* e 20 capoverso 2; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui è domiciliato l’acquirente.[^152]
+- c. le comunicazioni sulla sostituzione di parti essenziali di arma ai sensi degli articoli 9*d* e 20 capoverso 2; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui è domiciliato l’acquirente.[^162]
 
 ###### Art. 72 Abrogazione e modifica del diritto vigente
 
@@ -1250,7 +1250,7 @@ Per le pratiche relative a domande d’autorizzazione, per la custodia di armi e
 |  | Fr. |
 |---|---|
 | a. permesso d’acquisto di armi: |  |
-| 1. ... |  |
+| 1. … |  |
 | 2. spray per l’autodifesa | 20.— |
 | 3. armi da fuoco | 50.— |
 | 4. altre armi | 50.— |
@@ -1399,14 +1399,14 @@ I
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 21 settembre 1998[^153] sulle armi, gli accessori di armi e le munizioni;
-- 2. ordinanza del DFGP del 1° febbraio 2002[^154] sulle munizioni vietate.
+- 1. ordinanza del 21 settembre 1998[^163] sulle armi, gli accessori di armi e le munizioni;
+- 2. ordinanza del DFGP del 1° febbraio 2002[^164] sulle munizioni vietate.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^155]
+…[^165]
 
 [^1]: RS 514.54
 [^2]: RS 510.10
@@ -1432,134 +1432,144 @@ Le ordinanze qui appresso sono modificate come segue:
 [^22]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
 [^23]: Abrogato dal n. I dell’O del 14 giu. 2019, con effetto dal 15 ago. 2019 (RU 2019 2377).
 [^24]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^25]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^26]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^27]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^28]: Abrogata dal n. I dell’O del 12 feb. 2014, con effetto dal 15 mar. 2014 (RU 2014 533).
+[^25]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^26]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^27]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^28]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
 [^29]: Abrogata dal n. I dell’O del 12 feb. 2014, con effetto dal 15 mar. 2014 (RU 2014 533).
-[^30]: Nuovo testo giusta il n. I dell’O del 12 feb. 2014, in vigore dal 15 mar. 2014 (RU 2014 533).
-[^31]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^32]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^33]: RS 510.91
+[^30]: Abrogata dal n. I dell’O del 12 feb. 2014, con effetto dal 15 mar. 2014 (RU 2014 533).
+[^31]: Nuovo testo giusta il n. I dell’O del 12 feb. 2014, in vigore dal 15 mar. 2014 (RU 2014 533).
+[^32]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^33]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
 [^34]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^35]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^36]: Abrogata dal n. I dell’O del 14 giu. 2019, con effetto dal 15 ago. 2019 (RU 2019 2377).
-[^37]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^38]: RS 311.0
+[^35]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^36]: RS 510.91
+[^37]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^38]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
 [^39]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^40]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^41]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^42]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^43]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^44]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^45]: RS 512.31
-[^46]: Introdotto dal n. III dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5071).
-[^47]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^48]: Nuovo testo giusta il n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^40]: Abrogata dal n. I dell’O del 14 giu. 2019, con effetto dal 15 ago. 2019 (RU 2019 2377).
+[^41]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^42]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^43]: RS 311.0
+[^44]: Nuova espr. giusta l’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698). Di detta mod. é tenuto conto in tutto il presente testo.
+[^45]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^46]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^47]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+[^48]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
 [^49]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^50]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^51]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^52]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
-[^53]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
-[^54]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^55]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^56]: Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^57]: Introdotto dal. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^58]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^59]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 14 dic. 2019 (RU 2019 2377).
-[^60]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^61]: Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^50]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+[^51]: RS 512.31
+[^52]: Introdotto dal n. III dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5071).
+[^53]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^54]: Nuovo testo giusta il n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^55]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^56]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^57]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^58]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^59]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^60]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^61]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
 [^62]: Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^63]: Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^64]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 14 dic. 2019 (RU 2019 2377).
-[^65]: Nuovo testo giusta il n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
-[^66]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
-[^67]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
-[^68]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
-[^69]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
-[^70]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
-[^71]: Originario art. 31a. Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^72]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^73]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^74]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^75]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^76]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^77]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^78]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^79]: Abrogata dal n. I dell’O del 14 giu. 2019, con effetto dal 15 ago. 2019 (RU 2019 2377).
-[^80]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^81]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^82]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^83]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^84]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^85]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^86]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^87]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^88]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
-[^89]: Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 15 gen. 2020 (RU 2020 23).
-[^90]: Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^91]: Introdotta dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^92]: RS 631.0
-[^93]: RS 0.631.24
-[^94]: Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^95]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^96]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^97]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^98]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
-[^99]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^100]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^101]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^102]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^103]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^104]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^105]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° lug. 2013 (RU 2012 6781).
-[^106]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^107]: RS 172.041.1
-[^108]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^109]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^110]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^111]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^112]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^63]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^64]: Introdotto dal. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^65]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+[^66]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 14 dic. 2019 (RU 2019 2377).
+[^67]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^68]: Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^69]: Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^70]: Introdotto dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^71]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 14 dic. 2019 (RU 2019 2377).
+[^72]: Nuovo testo giusta il n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^73]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^74]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^75]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^76]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^77]: Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 1° set. 2020 (RU 2020 2955).
+[^78]: Originario art. 31a. Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+[^79]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^80]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^81]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^82]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^83]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^84]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^85]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^86]: Abrogata dal n. I dell’O del 14 giu. 2019, con effetto dal 15 ago. 2019 (RU 2019 2377).
+[^87]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^88]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^89]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^90]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^91]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^92]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^93]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^94]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^95]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^96]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
+[^97]: Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 15 gen. 2020 (RU 2020 23).
+[^98]: Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^99]: Introdotta dal n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^100]: RS 631.0
+[^101]: RS 0.631.24
+[^102]: Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^103]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+[^104]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^105]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^106]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
+[^107]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^108]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^109]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^110]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^111]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+[^112]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
 [^113]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^114]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^115]: RS 941.42
-[^116]: Introdotto dall’all. 2 n. 9 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
-[^117]: RS 360
-[^118]: RS 312.0
-[^119]: RS 312.2
-[^120]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 14 dic. 2019 (RU 2019 2377).
-[^121]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^122]: Nuovo testo giusta l’all. n. 13 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^123]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
-[^124]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^125]: RS 235.1
-[^126]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
-[^127]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^128]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^129]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 14 dic. 2019 (RU 2019 2377).
-[^130]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^131]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^132]: RS 235.1
-[^133]: RS 152.1
-[^134]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^135]: RS 235.11
-[^136]: RS 120.73
-[^137]: Nuovo testo giusta l’all. n. 11 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^138]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^139]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^140]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^141]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^142]: Nuovo testo giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^143]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^144]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^145]: Originario cpv. 3.
-[^146]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^147]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^148]: Nuova espr. giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto in tutto il presente testo.
-[^149]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^150]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^151]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^152]: In vigore dal 14 dic. 2019 (RU 2019 2377).
-[^153]: [RU 1998 2549; 2001 1009; 2002 319 n. II, 2671; 2003 5143; 2005 2695 n. II 4; 2007 1469 all. 4 n. 11]
-[^154]: [RU 2002 258]
-[^155]: Le mod. possono essere consultate alla RU 2008 5525.
+[^114]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+[^115]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° lug. 2013 (RU 2012 6781).
+[^116]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^117]: RS 172.041.1
+[^118]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^119]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^120]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^121]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^122]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^123]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^124]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^125]: RS 941.42
+[^126]: Introdotto dall’all. 2 n. 9 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^127]: RS 360
+[^128]: RS 312.0
+[^129]: RS 312.2
+[^130]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 14 dic. 2019 (RU 2019 2377).
+[^131]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^132]: Nuovo testo giusta l’all. n. 13 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^133]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 28 lug. 2010 (RU 2010 2827).
+[^134]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^135]: RS 235.1
+[^136]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 28 lug. 2010 (RU 2010 2827).
+[^137]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^138]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^139]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 14 dic. 2019 (RU 2019 2377).
+[^140]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^141]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^142]: RS 235.1
+[^143]: RS 152.1
+[^144]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^145]: RS 235.11
+[^146]: RS 120.73
+[^147]: Nuovo testo giusta l’all. n. 11 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^148]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^149]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^150]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^151]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^152]: Nuovo testo giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^153]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^154]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^155]: Originario cpv. 3.
+[^156]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^157]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^158]: Nuova espr. giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto in tutto il presente testo.
+[^159]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^160]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^161]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^162]: In vigore dal 14 dic. 2019 (RU 2019 2377).
+[^163]: [RU 1998 2549; 2001 1009; 2002 319 n. II, 2671; 2003 5143; 2005 2695 n. II 4; 2007 1469 all. 4 n. 11]
+[^164]: [RU 2002 258]
+[^165]: Le mod. possono essere consultate alla RU 2008 5525.
