@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-57-20230101-fr-xml-5.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2000-57-20230123-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de justice et polic
 
 (Org DFJP)
 
-du 17 novembre 1999 (État le 1<sup>er</sup> janvier 2023)
+du 17 novembre 1999 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -169,7 +169,7 @@ L’OFJ gère entre autres:
 - a. l’Office fédéral de l’état civil;
 - b. l’Office fédéral chargé du droit du registre foncier et du droit foncier, y compris l’Office du registre des navires suisses;
 - c. l’Office du registre du commerce;
-- d.[^29] un casier judiciaire informatisé, en collaboration avec d’autres autorités fédérales et avec les cantons.
+- d.[^29] le casier judiciaire informatique VOSTRA, en collaboration avec d’autres autorités fédérales et avec les cantons.
 
 <sup>2</sup> Leurs tâches et compétences sont régies par des actes législatifs particuliers[^30].
 
@@ -463,7 +463,7 @@ Les actes législatifs suivants sont modifiés comme suit:
 [^26]: RS 272
 [^27]: Introduit par le ch. II 1 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 [^28]: Introduit par le ch. II 1 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^29]: Introduite par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er juil. 2000 (RO 2000 1849).
+[^29]: Introduite par le ch. I de l’O du 28 juin 2000 (RO 2000 1849). Nouvelle teneur selon l’annexe 10 ch. II 7 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
 [^30]: RS 211.112.2, 211.432.1, 221.411,331
 [^31]: Introduit par l’art. 16 ch. 2 de l’O du 26 juin 2013 sur la Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie, en vigueur depuis le 1er janv. 2014 (RO 2013 2109.)
 [^32]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).

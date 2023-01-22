@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2000-57-20230101-de-xml-5.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2000-57-20230123-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>für das Eidgenössische Justiz- und Polizeideparteme
 
 (OV-EJPD)
 
-vom 17. November 1999 (Stand am 1. Januar 2023)
+vom 17. November 1999 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -169,7 +169,7 @@ Das BJ führt unter anderen:
 - a. das Eidgenössische Amt für das Zivilstandswesen;
 - b. das Eidgenössische Amt für Grundbuch- und Bodenrecht, einschliesslich das Schweizerische Seeschiffsregisteramt[^29];
 - c. das Amt für das Handelsregister;
-- d.[^30] ein automatisiertes Strafregister unter Mitwirkung anderer Bundesbehörden und der Kantone.
+- d.[^30] das Strafregister-Informationssystems VOSTRA unter Mitwirkung anderer Bundesbehörden und der Kantone.
 
 <sup>2</sup> Ihre Aufgaben und Zuständigkeiten werden in besonderen Erlassen[^31] geregelt.
 
@@ -468,7 +468,7 @@ Die nachfolgenden Erlasse werden wie folgt geändert:
 [^27]: Eingefügt durch Ziff. II 1 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
 [^28]: Eingefügt durch Ziff. II 1 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
 [^29]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^30]: Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Juli 2000 (AS 2000 1849).
+[^30]: Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849). Fassung gemäss Anhang 10 Ziff. II 7 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
 [^31]: SR 211.112.2, 211.432.1, 221.411,331
 [^32]: Eingefügt durch Art. 16 Ziff. 2 der V vom 26. Juni 2013 über die Eidgenössische Fachkommission zur Beurteilung der Behandlung lebenslänglich verwahrter Straftäter, in Kraft seit 1. Jan. 2014 (AS 2013 2109).
 [^33]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
