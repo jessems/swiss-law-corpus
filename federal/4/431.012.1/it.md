@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20220101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230123/it/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordinanza<br>sull’esecuzione di rilevazioni statistiche federali
 
-(Ordinanza sulle rilevazioni statistiche)**[^1]**
+(Ordinanza sulle rilevazioni statistiche)[^1]
 
-del 30 giugno 1993 (Stato 1° gennaio 2022)
+del 30 giugno 1993 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -554,7 +554,7 @@ Allegato
 | Data della rilevazione: | – |
 | Periodicità: | Trimestrale: per la rilevazione sulle nuove imprese, per l’aggiornamento del genere di attività economica, per tutte le imprese con più di dieci stabilimenti e più di 100 addetti annuale: per le altre imprese con più stabilimenti; secondo il bisogno: per le altre rilevazioni |
 | Partecipanti all’esecuzione: | Servizi della Confederazione e dei Cantoni, Comuni e associazioni |
-| Disposizioni speciali: | In deroga all’articolo 9, i numeri d’identificazione assegnati nel RIS alle imprese e agli stabilimenti nonché le attività economiche attribuite dall’UST (codice NOGA) e l’indicazione se si tratta della sede principale di un’impresa o di una sua filiale possono essere comunicati a terzi, salvo che le imprese lo vietino espressamente. Conformemente all’articolo 10 capoverso 2 possono essere pubblicati dati sulle imprese, sulle aziende, sul numero di addetti e sugli equivalenti a tempo pieno ripartiti per Comuni, aggregazioni territoriali, attività economiche, classi di grandezza delle aziende e forma giuridica. |
+| <br>Disposizioni speciali: | In deroga all’articolo 9, i numeri d’identificazione assegnati nel RIS alle imprese e agli stabilimenti nonché le attività economiche attribuite dall’UST (codice NOGA) e l’indicazione se si tratta della sede principale di un’impresa o di una sua filiale possono essere comunicati a terzi, salvo che le imprese lo vietino espressamente. Conformemente all’articolo 10 capoverso 2 possono essere pubblicati dati sulle imprese, sulle aziende, sul numero di addetti e sugli equivalenti a tempo pieno ripartiti per Comuni, aggregazioni territoriali, attività economiche, classi di grandezza delle aziende e forma giuridica. |
 
 ## 23. Statistica strutturale e demografica delle imprese (STATENT)
 
@@ -1364,8 +1364,8 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Condanne passate in giudicato iscritte nel casellario giudiziale pronunciate nei confronti di persone con più di 18 anni; codici d’identificazione, caratteristiche sociodemografiche, reati e sanzioni |
-| Tipo e metodo di rilevazione: | Tutte le condanne iscritte nel sistema d’informazione sul casellario giudiziale (VOSTRA) e le decisioni successive; collegamento con i dati della statistica della popolazione e delle economie domestiche (STATPOP), unicamente per determinare la nazionalità. |
+| Oggetto della rilevazione: | Sentenze originarie e decisioni successive passate in giudicato iscritte nel casellario giudiziale informatizzato VOSTRA pronunciate nei confronti di persone di più di 18 anni; codici d’identificazione, caratteristiche socio­demografiche, reati e sanzioni |
+| Tipo e metodo di rilevazione: | Tutte le sentenze originarie e le decisioni successive iscritte in VOSTRA; collegamento con i dati della statistica della popolazione e delle economie domestiche (STATPOP), unicamente per integrare uno statuto di soggiorno mancante. |
 | Fonte dei dati: | – |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -3033,8 +3033,8 @@ Entrata in vigore
 - 121. Sentinella
 - 122. Swiss Paediatric Surveillance Unit (SPSU)
 - 123. Statistica della riduzione dei premi
-- 124. *Abr**o**gata*
-- 125. *Abr**o**gata*
+- 124. *Abrogata*
+- 125. *Abrogata*
 - 126. Statistica dell’assicurazione malattie
 - 127. *Abrogata*
 - 128. Health Behaviour in School-Aged Children (HBSC)
@@ -3044,11 +3044,11 @@ Entrata in vigore
 - 132. Sondaggi federali «ch-x» fra i giovani e le reclute
 - 133. Acquisto di fondi da parte di persone all’estero
 - 134. Elenco ufficiale dei circondari dello stato civile della Svizzera
-- 135. *Abr**o**gata*
+- 135. *Abrogata*
 - 136. Resoconto (conto annuale e rilevazione statistica Special Data Dissemination Standard Plus) delle imprese di assicurazione operanti in Svizzera
 - 137. Statistica finanziaria degli enti pubblici
 - 138. Statistica dell’imposta federale diretta
-- 139. *Abr**o**gata*
+- 139. *Abrogata*
 - 140. Onere fiscale in Svizzera
 - 141. Statistica svizzera della sostanza delle persone fisiche
 - 142. Statistica del commercio con l’estero

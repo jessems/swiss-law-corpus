@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20220101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordonnance<br>concernant l’exécution des relevés statistiques fédéraux
 
-(Ordonnance sur les relevés statistiques)**[^1]**
+(Ordonnance sur les relevés statistiques)[^1]
 
-du 30 juin 1993 (Etat le 1<sup>er</sup> janvier 2022)
+du 30 juin 1993 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -450,7 +450,7 @@ Annexe
 | Milieux participant à l’enquête: | – |
 | Dispositions particulières: | – |
 
-## 14. Codes des états et des territoires utilisés dans les statistiques de la Confédération
+## 14. Codes des États et des territoires utilisés dans les statistiques de la Confédération
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
@@ -1180,7 +1180,7 @@ Annexe
 
 ## 73. Enquête auprès des diplômés des hautes écoles
 
-| <br><br>Organe responsable de l’enquête: | Office fédéral de la statistique |
+| <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | études, recherche d’un emploi à la fin des études, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin des études, formation continue et évolution de la carrière professionnelle au cours des années; numéro AVS |
 | Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec des données du fichier suisse des étudiants du SIUS |
@@ -1366,8 +1366,8 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | jugements avec force exécutoire et inscrits au casier judiciaire à l’encontre des personnes de plus de 18 ans; codes d’identification, caractères socio-démographiques, infractions et sanctions |
-| Type et méthode d’enquête: | toutes les condamnations inscrites au casier judiciaire informatisé (VOSTRA) et décisions ultérieures; appariement avec des données de la statistique de la population et des ménages (STATPOP), exclusivement pour déterminer la nationalité |
+| Objet de l’enquête: | jugements et décisions ultérieures à l’encontre des personnes de plus de 18 ans ayant force exécutoire et saisis dans le casier judiciaire informatique VOSTRA; codes d’identification, caractères socio-démographiques, infractions et sanctions |
+| Type et méthode d’enquête: | tous les jugements et décisions ultérieures saisis dans VOSTRA; appariement avec des données de la statistique de la population et des ménages (STATPOP), exclusivement pour indiquer le statut de séjour s’il fait défaut |
 | Milieux interrogés: | – |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
