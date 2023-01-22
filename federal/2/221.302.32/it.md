@@ -5,10 +5,12 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/739"
 title: "Ordinanza dell'Autorità federale di sorveglianza dei revisori del 14 novembre 2008 concernente l'accesso ai dati non accessibili al pubblico (Ordinanza sui dati ASR, OD-ASR)"
 short: "OD-ASR"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2008-739-20160101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2008-739-20230123-it-xml-4.xml"
 format: "akn"
 ---
+
+221.302.32
 
 221.302.32
 
@@ -16,7 +18,7 @@ Ordinanza<br>dell’Autorità federale di sorveglianza dei revisori<br>concernen
 
 (Ordinanza sui dati ASR, OD-ASR)
 
-del 14 novembre 2008 (Stato 1° gennaio 2016)
+del 14 novembre 2008 (Stato 23 gennaio 2023)
 
 L’Autorità federale di sorveglianza dei revisori,
 
@@ -119,7 +121,7 @@ Portata dell’accesso:
 | Diploma o attestato equivalente della conclusione di un ciclo di formazione secondo l’art. 4 cpv. 2 LSR[^10] |  | A |
 | Eventualmente, la conferma scritta del datore di lavoro concernente l’esperienza professionale sotto sorveglianza |  | A |
 | Eventuale prova delle conoscenze necessarie del diritto svizzero con l’attestato che certifichi il superamento di un esame al termine di un ciclo di formazione riconosciuto |  | A |
-| Estratto attuale del casellario giudiziale centrale (aggiornato ad almeno 3 mesi prima della data di presentazione della domanda), ed eventualmente delle sentenze cui si fa riferimento; le persone domiciliate da più di due anni all’estero devono presentare un estratto o attestato corrispondente dello Stato di domicilio |  | A |
+| Estratto attuale del casellario giudiziale informatizzato VOSTRA conformemente alla legge del 17 giugno 2016[^11] sul casellario giudiziale (rilasciato non più di tre mesi prima della data di presentazione della domanda) ed eventualmente le sentenze cui si fa riferimento; le persone domiciliate da più di due anni all’estero devono presentare un estratto o attestato corrispondente dello Stato di domicilio |  | A |
 | Procedimenti di responsabilità civile o amministrativa nonché procedimenti davanti ad autorità di sorveglianza istituite da una legge speciale, ad organi sanzionatori ai sensi del diritto sulle borse o a organi professionali di categoria, passati in giudicato nei dieci anni precedenti l’inoltro della domanda e relativi a servizi di revisione prescritti dalla legge |  | A |
 | Estratto attuale del registro esecuzioni e fallimenti (aggiornato ad almeno 3 mesi prima della data di presentazione della domanda); le persone domiciliate all’estero devono presentare un estratto o attestato corrispondente dello Stato di domicilio. (In caso di cambiamenti di domicilio, l’autorità di sorveglianza si riserva il diritto di chiedere estratti o attestati precedenti.) |  | A |
 | Eventuale documentazione che attesti l’acquisizione di esperienza professionale senza sorveglianza |  | A |
@@ -141,7 +143,7 @@ Portata dell’accesso:
 | Lista dei procedimenti giudiziari o procedimenti penali amministrativi pendenti in materia di servizi di revisione, nei confronti dell’impresa di revisione o dei suoi collaboratori |  | A |
 | Eventuale elenco delle società con azioni quotate in borsa i cui conti annuali o di gruppo vengono sottoposti a verifica, con menzione delle informazioni seguenti: |  | A |
 | – ditta o nome, sede e numero del registro di commercio della società con azioni quotate in borsa |  |  |
-| – tipo di società con azioni quotate in borsa (art. 727 cpv. 1 n. 1 CO[^11]) |  |  |
+| – tipo di società con azioni quotate in borsa (art. 727 cpv. 1 n. 1 CO[^12]) |  |  |
 | – se del caso, nome e sede della borsa presso la quale sono quotati i titoli di partecipazione o le obbligazioni della società con azioni quotate in borsa |  |  |
 | – le norme relative al rendiconto in base alle quali la società con azioni quotate in borsa allestisce il proprio conto annuale ed eventualmente il conto di gruppo |  |  |
 | – cognome, nome e numero di registro del capo revisore |  |  |
@@ -157,7 +159,7 @@ Portata dell’accesso:
 | 2.4 Dati supplementari contenuti nei documenti allegati dalle imprese di revisione che presentano domanda di abilitazione a esercitare la funzione di impresa di revisione sotto sorveglianza statale |  |  |
 | Statuti attuali o contratto di società attuale nonché regolamenti organizzativi e interni o documenti equivalenti |  | A |
 | Descrizione scritta e rappresentazione grafica dei rapporti di proprietà, compresi gli accordi tra proprietari e altre possibilità di controllo o di influsso determinante |  | A |
-| Lista dei membri appartenenti all’organo superiore di direzione o di amministrazione nonché all’organo di gestione, indicandone cognome, nome, domicilio, luogo d’origine, data di nascita, professione ed eventuale numero di registro; per i membri non abilitati a esercitare la funzione di revisore o perito revisore va prodotto anche un estratto attuale del casellario giudiziale centrale e del registro delle esecuzioni e fallimenti (aggiornati ad almeno 3 mesi prima della data di presentazione della domanda) |  | A |
+| Lista dei membri appartenenti all’organo superiore di direzione o di ammi-nistrazione nonché all’organo di gestione, indicandone cognome, nome, domicilio, luogo d’origine, data di nascita, professione ed eventuale numero di registro; per i membri non abilitati a esercitare la funzione di revisore o perito revisore va prodotto anche un estratto del casellario giudiziale informatizzato VOSTRA conformemente alla legge del 17 giugno 2016 sul casellario giudiziale e del registro delle esecuzioni e fallimenti (entrambi rilasciati non più di tre mesi prima della data di presentazione della domanda) |  | A |
 | Descrizione scritta e rappresentazione grafica della struttura esterna dell’impresa (struttura del gruppo e della partecipazione), incluse le filiali in Svizzera e all’estero, le succursali e ogni significativa partecipazione diretta e indiretta, con indicazione delle attività e dei rispettivi conti annuali |  | A |
 | Descrizione scritta e rappresentazione grafica (organigramma) della struttura interna dell’impresa e della direzione, con i nomi dei responsabili dei singoli settori |  | A |
 | Se disponibili, rapporti di gestione degli ultimi tre esercizi, inclusi l’eventuale conto di gruppo e le relative relazioni di revisione |  | A |
@@ -179,4 +181,5 @@ Portata dell’accesso:
 [^8]: Nuovo testo giusta il n. 2 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
 [^9]: Nuovo testo giusta il n. 2 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
 [^10]: RS 221.302
-[^11]: RS 220
+[^11]: RS 330; RU 2022 600
+[^12]: RS 220

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/739"
 title: "Ordonnance de l'Autorité fédérale de surveillance en matière de révision du 14 novembre 2008 sur l'accès électronique aux données non accessibles au public (Ordonnance sur les données ASR, OD-ASR)"
 short: "OD-ASR"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-739-20160101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2008-739-20230123-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>de l’Autorité fédérale de surveillance en matière de révisi
 
 (Ordonnance sur les données ASR, OD-ASR)
 
-du 14 novembre 2008 (Etat le 1<sup>er</sup> janvier 2016)
+du 14 novembre 2008 (État le 23 janvier 2023)
 
 L’autorité fédérale de surveillance en matière de révision,
 
@@ -119,10 +119,10 @@ Niveau d’accès:
 | Diplôme ou attestation équivalente confirmant l’accomplissement d’une formation au sens de l’art. 4, al. 2, LSR[^10] |  | A |
 | Le cas échéant, attestations écrites de l’employeur concernant la pratique professionnelle acquise sous supervision |  | A |
 | Le cas échéant, preuve que la personne possède les connaissances requises du droit suisse par une attestation indiquant qu’une formation reconnue a été suivie avec succès |  | A |
-| Extrait actuel du casier judiciaire central (ne datant pas de plus de trois mois au moment du dépôt de la demande) et, le cas échéant, jugements qui en découlent; pour les personnes domiciliées à l’étranger depuis plus de deux ans, justificatif officiel ou une preuve équivalente de leur Etat de domicile |  | A |
+| Extrait actuel du casier judiciaire informatique VOSTRA selon la loi du 17 juin 2016 sur le casier judiciaire[^11] (ne datant pas de plus de trois mois au moment du dépôt de la demande) et, le cas échéant, jugements qui en découlent; pour les personnes domiciliées à l’étranger depuis plus de deux ans, justificatif officiel ou une preuve équivalente de leur État de domicile |  | A |
 | Procédures en responsabilité de droit civil ou administratif, procédures conduites par une autorité de surveillance instaurée par des lois spéciales, par une autorité de sanction boursière ou par un organe disciplinaire d’un ordre professionnel, en rapport avec des prestations de révision prescrites par la loi et clôturées au cours des dix années précédant la demande d’agrément |  | A |
-| Extrait actuel du registre des poursuites et faillites (ne datant pas plus de trois mois au moment de l’introduction de la demande); pour les personnes domiciliées à l’étranger, un justificatif officiel ou une preuve équivalente de leur Etat de domicile (en cas de changement de domicile, l’autorité fédérale de surveillance en matière de révision se réserve le droit d’exiger des justificatifs officiels ou des preuves équivalentes des domiciles précédents). |  | A |
-| Eventuels documents prouvant l’expérience pratique non supervisée |  | A |
+| Extrait actuel du registre des poursuites et faillites (ne datant pas plus de trois mois au moment de l’introduction de la demande); pour les personnes domiciliées à l’étranger, un justificatif officiel ou une preuve équivalente de leur État de domicile (en cas de changement de domicile, l’autorité fédérale de surveillance en matière de révision se réserve le droit d’exiger des justificatifs officiels ou des preuves équivalentes des domiciles précédents) |  | A |
+| Éventuels documents prouvant l’expérience pratique non supervisée |  | A |
 | 2. Données relatives aux entreprises de révision |  |  |
 | 2.1. Données contenues dans la demande d’agrément de toutes les entreprises de révision |  |  |
 | Le cas échéant, adresse du site web |  | A |
@@ -136,12 +136,12 @@ Niveau d’accès:
 | Déclaration quant à l’existence d’un système d’assurance-qualité et, le cas échéant, lequel; à défaut, engagement de l’entreprise de révision de s’affilier d’ici au 31 août 2010 à un système d’évaluation régulière de ses activités de révision par des professionnels de même rang |  | A |
 | Procédures pénales ou de droit pénal administratif définitivement closes dans les dix ans précédant le dépôt de la demande |  | A |
 | Procédures en responsabilité de droit civil ou administratif, procédures conduites par une autorité de surveillance instaurée par des lois spéciales, par une autorité de sanction boursière ou par un organe disciplinaire d’un ordre professionnel, en rapport avec des prestations de révision prescrites par la loi et clôturées au cours des dix années précédant la demande d’agrément |  | A |
-| 2.2. Données contenues dans la demande des entreprises de révision en vue de l’agrément en qualité d’entreprise de révision soumise à la surveillance de l’Etat |  |  |
+| 2.2. Données contenues dans la demande des entreprises de révision en vue de l’agrément en qualité d’entreprise de révision soumise à la surveillance de l’État |  |  |
 | Déclaration quant à l’existence d’une couverture d’assurance suffisante contre les risques en matière de responsabilité civile ou de sûretés financières équivalentes |  | A |
 | Liste des procédures judiciaires ou de droit pénal administratif pendantes à l’encontre de l’entreprise de révision ou de ses collaborateurs en rapport avec des prestations en matière de révision |  | A |
 | Le cas échéant, liste des sociétés ouvertes au public dont les comptes annuels ou les comptes de groupe sont révisés, avec indication des informations suivantes: |  | A |
 | – raison de commerce ou nom, siège et numéro d’inscription au registre du commerce de la société ouverte au public |  |  |
-| – genre de société ouverte au public (art. 727, al. 1, ch. 1, CO[^11]) |  |  |
+| – genre de société ouverte au public (art. 727, al. 1, ch. 1, CO[^12]) |  |  |
 | – le cas échéant, nom et siège de la bourse auprès de laquelle les titres de participation ou les emprunts de la société ouverte au public sont cotés |  |  |
 | – standards de comptabilité selon lesquels la société ouverte au public établit ses comptes annuels et éventuellement ses comptes consolidés |  |  |
 | – nom, prénom et numéro de registre du réviseur qui dirige la révision |  |  |
@@ -154,10 +154,10 @@ Niveau d’accès:
 | Le cas échéant, décisions ou jugements clôturant une procédure de droit pénal ou de droit pénal administratif |  | A |
 | Le cas échéant, décisions ou jugements clôturant une procédure en responsabilité de droit civil ou de droit administratif, une procédure conduite par une autorité de surveillance instaurée par des lois spéciales, par une autorité de sanction boursière ou par un organe disciplinaire d’un ordre professionnel, en rapport avec des prestations de révision prescrites par la loi et clôturées au cours des dix années précédant la demande d’agrément |  | A |
 | Extrait récent du registre des poursuites et faillites (tous les justificatifs doivent dater de moins de trois mois au moment du dépôt de la demande d’agrément) |  | A |
-| 2.4. Données correspondant aux documents suivants produits, au moins sous forme de copie, par les entreprises de révision pour l’agrément en qualité d’entreprise de révision soumise à la surveillance de l’Etat |  |  |
+| 2.4. Données correspondant aux documents suivants produits, au moins sous forme de copie, par les entreprises de révision pour l’agrément en qualité d’entreprise de révision soumise à la surveillance de l’État |  |  |
 | Statuts actuels ou contrat actuel de société et règlements d’organisation et d’entreprise ou autres documents équivalents |  | A |
 | Description écrite et représentation graphique des rapports de propriété, y compris les accords entre les propriétaires et les autres possibilités soit de prise de contrôle, soit d'une autre prise d’influence déterminante |  | A |
-| Liste des membres de l’organe supérieur de direction ou d’administration et de l’organe de direction, avec indication des nom, prénom, domicile, lieu d’origine, date de naissance; le cas échéant, numéro de registre, profession et extrait actuel du casier judiciaire central et du registre des poursuites et faillites (ces extraits ne doivent pas dater de plus de trois mois au moment du dépôt de la demande) y seront joints pour les membres qui ne disposent pas d’un agrément en qualité de réviseur ou d'expert-réviseur |  | A |
+| Liste des membres de l’organe supérieur de direction ou d’administration et de l’organe de direction, avec indication des nom, prénom, domicile, lieu d’origine, date de naissance, le cas échéant, du numéro de registre et de la profession; un extrait actuel du casier judiciaire informatique VOSTRA selon la loi du 17 juin 2016 sur le casier judiciaire et un extrait du registre des poursuites et faillites (ces extraits ne doivent pas dater de plus de trois mois au moment du dépôt de la demande) y seront joints pour les membres qui ne disposent pas d’un agrément en qualité de réviseur ou d’expert-réviseur |  | A |
 | Description écrite et représentation graphique de la structure externe de l’entreprise (structure du groupe et structure de participation), y compris les filiales suisses et étrangères, les succursales et toutes les participations directes et les participations importantes indirectes, et indication des activités et des comptes annuels |  | A |
 | Description écrite et représentation graphique (organigramme) de la structure interne de l’entreprise et de sa direction, avec indication des noms des personnes responsables de chaque secteur |  | A |
 | Dans la mesure où ils existent, rapports de gestion des trois derniers exercices, y compris les éventuels comptes de groupe et les rapports de révision correspondants |  | A |
@@ -170,13 +170,14 @@ Niveau d’accès:
 | Toutes autres données récoltées par l’autorité fédérale de surveillance en matière de révision dans le cadre de l’application de la LSR |  | A |
 
 [^1]: RS 221.302.3
-[^2]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^2]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 [^3]: RS 221.302
 [^4]: RS 221.302
 [^5]: RS 235.1
 [^6]: RS 221.302
-[^7]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-[^8]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-[^9]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^7]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^8]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^9]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 [^10]: RS 221.302
-[^11]: RS 220
+[^11]: RS 330
+[^12]: RS 220
