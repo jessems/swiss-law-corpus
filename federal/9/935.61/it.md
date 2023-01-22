@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Legge federale del 23 giugno 2000 sulla libera circolazione degli avvocati (Legge sugli avvocati, LLCA)"
 short: "LLCA"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2002-153-20210301-it-xml-4.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2002-153-20230123-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla libera circolazione degli avvocati
 
 (Legge sugli avvocati, LLCA)
 
-del 23 giugno 2000 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
+del 23 giugno 2000 (Stato 23 gennaio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -103,7 +103,7 @@ Per poter essere iscritto nel registro, l’avvocato dev’essere titolare di un
 Per poter essere iscritto nel registro, l’avvocato deve adempiere le condizioni personali seguenti:
 
 - a. avere l’esercizio dei diritti civili;
-- b.[^9] non aver subìto condanne penali pronunciate per fatti incompatibili con la professione di avvocato, salvo che tali condanne non figurino più negli estratti del casellario giudiziale destinati a privati;
+- b.[^9] non aver subito condanne penali pronunciate per fatti incompatibili con la professione di avvocato, salvo che tali condanne non figurino più nell’estratto per privati di cui all’articolo 41 della legge del 17 giugno 2016[^10] sul casellario giudiziale;
 - c. non essere gravato da attestati di carenza di beni;
 - d. essere in grado di esercitare in piena indipendenza; può essere impiegato soltanto di persone iscritte a loro volta in un registro cantonale.
 
@@ -126,9 +126,9 @@ Il registro può essere consultato:
 
 <sup>2</sup> Chiunque ha il diritto di sapere se un avvocato è iscritto nel registro e se è sospeso o definitivamente escluso dall’esercizio dell’avvocatura.
 
-###### Art. 10a[^10] Notifica
+###### Art. 10a[^11] Notifica
 
-I dati del registro necessari per l’attribuzione e l’utilizzo del numero d’identificazione delle imprese ai sensi della legge federale del 18 giugno 2010[^11] sul numero d’identificazione delle imprese sono inoltre comunicati all’Ufficio federale di statistica.
+I dati del registro necessari per l’attribuzione e l’utilizzo del numero d’identificazione delle imprese ai sensi della legge federale del 18 giugno 2010[^12] sul numero d’identificazione delle imprese sono inoltre comunicati all’Ufficio federale di statistica.
 
 ###### Art. 11 Denominazione professionale
 
@@ -147,7 +147,7 @@ L’avvocato è soggetto alle regole professionali seguenti:
 - c. evita qualsiasi conflitto tra gli interessi del suo cliente e quelli delle persone con cui ha rapporti professionali o privati;
 - d. può pubblicizzare i servizi offerti, sempreché la pubblicità si limiti a fatti oggettivi e risponda ai bisogni d’informazione del pubblico;
 - e. prima della conclusione di una causa, non può stipulare un accordo nel quale il suo cliente s’impegni a versargli parte dei proventi della causa anziché onorari; non può inoltre impegnarsi a rinunciare all’onorario in caso di soccombenza;
-- f.[^12] dev’essere assicurato contro le conseguenze della sua responsabilità civile professionale secondo la natura e l’entità dei rischi connessi con la sua attività; la copertura assicurativa deve ammontare almeno a 1 milione di franchi all’anno; in luogo dell’assicurazione di responsabilità civile possono essere fornite garanzie equivalenti;
+- f.[^13] dev’essere assicurato contro le conseguenze della sua responsabilità civile professionale secondo la natura e l’entità dei rischi connessi con la sua attività; la copertura assicurativa deve ammontare almeno a 1 milione di franchi all’anno; in luogo dell’assicurazione di responsabilità civile possono essere fornite garanzie equivalenti;
 - g. è tenuto ad assumere le difese d’ufficio e ad accettare i mandati di gratuito patrocinio nel Cantone nel cui registro è iscritto;
 - h. custodisce separatamente dal proprio patrimonio gli averi che gli sono affidati;
 - i. all’atto dell’accettazione del mandato spiega al cliente i principi della fatturazione; lo informa inoltre regolarmente, o su sua domanda, circa l’importo degli onorari dovuti;
@@ -163,7 +163,7 @@ L’avvocato è soggetto alle regole professionali seguenti:
 
 Ogni Cantone designa un’autorità incaricata della sorveglianza degli avvocati che esercitano la rappresentanza in giudizio nel suo territorio.
 
-###### Art. 15[^13] Obbligo di comunicazione
+###### Art. 15[^14] Obbligo di comunicazione
 
 <sup>1</sup> Le autorità giudiziarie e amministrative cantonali comunicano senza indugio all’autorità di sorveglianza del loro Cantone l’inadempimento delle condizioni personali di cui all’articolo 8, nonché i fatti che potrebbero costituire una violazione delle regole professionali.
 
@@ -320,7 +320,7 @@ L’avvocato può far uso, a fianco della denominazione professionale del Canton
 
 ###### Art. 35 Diritto vigente: abrogazione e modifica
 
-...[^14]
+...[^15]
 
 ###### Art. 36 Diritto transitorio
 
@@ -330,11 +330,11 @@ I titolari di patenti di avvocato rilasciate conformemente al diritto cantonale 
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Gli articoli 2 capoversi 2 e 3 e 10 capoverso 1 lettera b e le sezioni 4, 5 e 6 entrano in vigore soltanto in caso di entrata in vigore dell’Accordo del 21 giugno 1999[^15] tra la Confederazione Svizzera, da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore. Gli articoli 2 capoversi 2 e 3 e 10 capoverso 1 lettera b e le sezioni 4, 5 e 6 entrano in vigore soltanto in caso di entrata in vigore dell’Accordo del 21 giugno 1999[^16] tra la Confederazione Svizzera, da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
 
-<sup>3</sup> Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’articolo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 2001[^16] relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS).[^17]
+<sup>3</sup> Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’articolo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 2001[^17] relativa alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del 21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS).[^18]
 
-Data dell’entrata in vigore: 1° giugno 2002[^18]
+Data dell’entrata in vigore: 1° giugno 2002[^19]
 
 Allegato
 
@@ -348,7 +348,7 @@ Belgio Avocat/Advocaat/Rechtsanwalt
 
 Bulgaria Aдвокат
 
-Cipro Δικηγόρος
+Cipro ό
 
 Croazia Odvjetnik/Odvjetnica
 
@@ -362,7 +362,7 @@ Francia Avocat
 
 Germania Rechtsanwalt
 
-Grecia Δικηγορος
+Grecia 
 
 Irlanda Barrister, Solicitor
 
@@ -412,13 +412,14 @@ Ungheria Ügyvéd
 [^6]: Nuova espr. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134; FF 2002 2381). Di detta mod. è tenuto conto in tutto il presente testo.
 [^7]: Introdotto dall’all. n. 2 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e il Regno Unito sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone, in vigore dal 1° mar. 2021 (RU 2021 85; FF 2020 915).
 [^8]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399; FF 2005 5907).
-[^9]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399; FF 2005 5907).
-[^10]: Introdotto dall’all. n. 3 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
-[^11]: RS 431.03
-[^12]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399, 2007 2785; FF 2005 5907).
-[^13]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399; FF 2005 5907).
-[^14]: La modifica può essere consultata alla RU 2002 863.
-[^15]: RS 0.142.112.681
-[^16]: RU 2002 685. Questa L è entrata in vigore il 1° giu. 2002.
-[^17]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134; FF 2002 2381).
-[^18]: DCF del 24 apr. 2002.
+[^9]: Nuovo testo giusta l’all. 1 n. 13 della L del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^10]: RS 330
+[^11]: Introdotto dall’all. n. 3 della LF del 18 giu. 2010 sul numero d’identificazione delle imprese, in vigore dal 1° gen. 2011 (RU 2010 4989; FF 2009 6817).
+[^12]: RS 431.03
+[^13]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399, 2007 2785; FF 2005 5907).
+[^14]: Nuovo testo giusta il n. I della LF del 23 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 4399; FF 2005 5907).
+[^15]: La mod. può essere consultata alla RU 2002 863.
+[^16]: RS 0.142.112.681
+[^17]: RU 2002 685. Questa L è entrata in vigore il 1° giu. 2002.
+[^18]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134; FF 2002 2381).
+[^19]: DCF del 24 apr. 2002.
