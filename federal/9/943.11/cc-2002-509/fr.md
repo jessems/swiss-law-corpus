@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordonnance du 4 septembre 2002 sur le commerce itinérant (OCi)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-509-20220101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2002-509-20230123-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le commerce itinérant
 
 (OCI)[^1]
 
-du 4 septembre 2002 (État le 1<sup>er</sup> janvier 2022)
+du 4 septembre 2002 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -82,9 +82,9 @@ Les documents exigés à l’art. 4, al. 2, de la loi doivent répondre aux exig
 
 - a. l’extrait du registre du commerce doit avoir été établi dans les trois derniers mois;
 - b. la pièce d’identité peut être présentée sous la forme d’un passeport, d’un permis de conduire ou d’une carte d’identité valable; dans une procédure écrite, une photocopie de ces documents est suffisante;
-- c. l’extrait du casier judiciaire doit avoir été établi au cours du dernier mois;
+- c.[^9] l’extrait du casier judiciaire destiné aux particuliers doit avoir été établi au cours du dernier mois;
 - d. l’attestation de domicile doit avoir été établie dans les douze derniers mois;
-- e.[^9] le consentement de l’ayant droit sur l’utilisation d’une parcelle de terrain doit être obtenu par écrit au cas où le requérant prévoit concrètement, au moment de déposer sa demande, de garer son véhicule pour la nuit sur ladite parcelle dans le cadre de son activité de commerce itinérant; le requérant est dispensé de cette obligation s’il envisage de garer son véhicule sur une aire de séjour et de transit officielle.
+- e.[^10] le consentement de l’ayant droit sur l’utilisation d’une parcelle de terrain doit être obtenu par écrit au cas où le requérant prévoit concrètement, au moment de déposer sa demande, de garer son véhicule pour la nuit sur ladite parcelle dans le cadre de son activité de commerce itinérant; le requérant est dispensé de cette obligation s’il envisage de garer son véhicule sur une aire de séjour et de transit officielle.
 
 <sup>2</sup> Toute demande doit être accompagnée de deux photos d’identité récentes du commerçant itinérant.
 
@@ -94,7 +94,7 @@ Les documents exigés à l’art. 4, al. 2, de la loi doivent répondre aux exig
 
 <sup>1</sup> Si la demande n’est pas correctement remplie ou si elle est incomplète, l’autorité cantonale compétente ou l’entreprise ou l’association économique au sens de la section 3 peut la retourner afin qu’elle soit rectifiée ou complétée.
 
-<sup>2</sup> L’autorité cantonale compétente demande un préavis au Secrétariat d’État à l’économie (SECO) lorsqu’elle estime qu’il y a lieu de refuser l’autorisation en vertu de l’art. 4, al. 1, de la loi sur la base de l’examen de l’extrait du casier judiciaire. Elle lui transmet sans retard la demande du requérant ainsi que l’extrait du casier judiciaire et lui indique la date à laquelle le requérant souhaite commencer son activité.
+<sup>2</sup> L’autorité cantonale compétente demande un préavis au Secrétariat d’État à l’économie (SECO) lorsqu’elle estime qu’il y a lieu de refuser l’autorisation en vertu de l’art. 4, al. 1, de la loi sur la base de l’examen de l’extrait du casier judiciaire destiné aux particuliers. Elle lui transmet sans retard la demande du requérant ainsi que l’extrait du casier judiciaire destiné aux particuliers et lui indique la date à laquelle le requérant souhaite commencer son activité.[^11]
 
 <sup>3</sup> Avant de rendre son préavis, le SECO peut consulter le dossier du requérant auprès des autorités judiciaires compétentes. Il communique immédiatement son préavis motivé à l’autorité cantonale.
 
@@ -106,13 +106,13 @@ Les documents exigés à l’art. 4, al. 2, de la loi doivent répondre aux exig
 
 <sup>3</sup> Pour les ressortissants étrangers qui séjournent à l’étranger ou y ont leur domicile, elle peut adapter la durée de validité de l’autorisation en fonction de la législation sur les étrangers applicable.
 
-###### Art. 10[^10] Refus de l’autorisation
+###### Art. 10[^12] Refus de l’autorisation
 
 <sup>1</sup> L’autorité cantonale refuse l’autorisation si les conditions d’octroi prévues à l’art. 4, al. 1, de la loi ne sont pas réunies ou si le requérant a causé des troubles graves à l’ordre public au cours des deux dernières années qui précèdent le dépôt de la demande (art. 4, al. 3<sup>bis</sup>, de la loi).
 
 <sup>2</sup> Il y a troubles graves à l’ordre public notamment si le commerçant itinérant, en occupant sans droit une parcelle privée ou publique dans l’exercice d’une activité commerciale, porte un préjudice important à son propriétaire.
 
-###### Art. 10a[^11] Retrait de l’autorisation
+###### Art. 10a[^13] Retrait de l’autorisation
 
 <sup>1</sup>
 
@@ -136,9 +136,9 @@ L’autorité cantonale retire l’autorisation au commerçant itinérant en exi
 
 <sup>3</sup> Le SECO est compétent pour l’uniformité de la carte de légitimation.
 
-###### Art. 12[^12] Obligations des commerçants itinérants
+###### Art. 12[^14] Obligations des commerçants itinérants
 
-<sup>1</sup> Les commerçants itinérants doivent porter la carte de légitimation sur eux durant l’exercice de leur activité. Sur demande, ils doivent la présenter à la clientèle et aux organes chargés du contrôle; ces obligations valent aussi lors des contrôles effectués par l’Office fédéral de la douane et de la sécurité des frontières[^13] en vertu de l’art. 100 de la loi du 18 mars 2005 sur les douanes[^14].[^15]
+<sup>1</sup> Les commerçants itinérants doivent porter la carte de légitimation sur eux durant l’exercice de leur activité. Sur demande, ils doivent la présenter à la clientèle et aux organes chargés du contrôle; ces obligations valent aussi lors des contrôles effectués par l’Office fédéral de la douane et de la sécurité des frontières[^15] en vertu de l’art. 100 de la loi du 18 mars 2005 sur les douanes[^16].[^17]
 
 <sup>2</sup> Dans le cadre de leurs activités commerciales, ils ne peuvent utiliser leur carte de légitimation que vis-à-vis des consommateurs.
 
@@ -174,7 +174,7 @@ Les entreprises et les associations habilitées:
 - a. remettent la carte de légitimation directement à leurs employés, à leurs membres ou aux personnes qui travaillent pour ces membres;
 - b. renouvellent la carte de légitimation.
 
-<sup>2</sup> Si les entreprises et les associations économiques habilitées envisagent de refuser la carte de légitimation conformément à l’art. 4, al. 1, de la loi, elles transmettent à l’autorité cantonale compétente le formulaire de demande et l’extrait du casier judiciaire de la personne concernée. L’autorité cantonale compétente les transmet au SECO.
+<sup>2</sup> Si les entreprises et les associations économiques habilitées envisagent de refuser la carte de légitimation conformément à l’art. 4, al. 1, de la loi, elles transmettent à l’autorité cantonale compétente le formulaire de demande et l’extrait destiné aux particuliers du casier judiciaire de la personne concernée. L’autorité cantonale compétente les transmet au SECO.[^18]
 
 <sup>3</sup> Elles établissent les cartes de légitimation conformément aux exigences définies à l’art. 11.
 
@@ -183,7 +183,7 @@ Les entreprises et les associations habilitées:
 Elles communiquent à l’autorité cantonale compétente, dans les sept jours à compter de la date d’établissement ou de renouvellement de la carte de légitimation:
 
 - a. une copie du formulaire de demande du commerçant itinérant;
-- b. une copie de l’extrait du casier judiciaire du commerçant itinérant;
+- b.[^19] une copie de l’extrait destiné aux particuliers du casier judiciaire du commerçant itinérant;
 - c. une copie de la carte remise ou renouvelée.
 
 ###### Art. 16 Retrait de la carte de légitimation par les entreprises ou les associations économiques habilitées
@@ -194,7 +194,7 @@ Elles communiquent à l’autorité cantonale compétente, dans les sept jours �
 
 ###### Art. 17 Tâches de l’autorité cantonale compétente
 
-<sup>1</sup> L’autorité cantonale compétente procède à des contrôles par sondage pour vérifier si les entreprises et les associations économiques habilitées répondent aux conditions légales. À cet effet, elle examine périodiquement les copies des extraits du casier judiciaire et des cartes de légitimation.
+<sup>1</sup> L’autorité cantonale compétente procède à des contrôles par sondage pour vérifier si les entreprises et les associations économiques habilitées répondent aux conditions légales. À cet effet, elle examine périodiquement les copies des extraits du casier judiciaire destinés aux particuliers et des cartes de légitimation.[^20]
 
 <sup>2</sup> Elle peut retirer directement la carte de légitimation aux commerçants itinérants lorsque les conditions de l’art. 10, al. 1, de la loi sont remplies.
 
@@ -235,7 +235,7 @@ Les documents exigés à l’art. 5, al. 2, de la loi doivent répondre aux exig
 
 <sup>2</sup> L’attestation de sécurité doit être renouvelée périodiquement selon l’annexe 2. Elle doit être également renouvelée lorsque des modifications essentielles ont été apportées à l’installation.
 
-<sup>2bis</sup> La durée de validité des attestations de sécurité émises avant l’entrée en vigueur de la présente disposition est automatiquement prolongée de six mois.[^16]
+<sup>2bis</sup> La durée de validité des attestations de sécurité émises avant l’entrée en vigueur de la présente disposition est automatiquement prolongée de six mois.[^21]
 
 <sup>3</sup>
 
@@ -247,7 +247,7 @@ Sont dispensés de l’attestation de sécurité:
 - d. les scènes ayant une surface au sol inférieure à 100 m<sup>2</sup>;
 - e. les planchers d’une hauteur inférieure à 1 m;
 - f. les toits d’une hauteur inférieure à 5 m;
-- g.[^17]
+- g.[^22]
   les installations gonflables, sauf si:
   - 1. elles comportent une zone accessible d’une hauteur supérieure à 5 m,
   - 2. elles comportent des zones couvertes qui sont éloignées de plus de 3 m ou, si des mesures de construction en empêchent l’affaissement, de plus de 10 m de la sortie.
@@ -258,8 +258,8 @@ Sont dispensés de l’attestation de sécurité:
 
 L’organisme d’inspection doit:
 
-- a. être accrédité par le Service d’accréditation suisse (SAS) conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^18];
-- a<sup>bis</sup>.[^19] être accrédité, pour un type d’installation visé à l’annexe 2, par un organisme d’accréditation étranger équivalent au SAS, en particulier par le service d’accréditation allemand (DAkkS[^20]), français (Cofrac[^21]), autrichien (AA[^22]) ou italien (Accredia[^23]);
+- a. être accrédité par le Service d’accréditation suisse (SAS) conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^23];
+- a<sup>bis</sup>.[^24] être accrédité, pour un type d’installation visé à l’annexe 2, par un organisme d’accréditation étranger équivalent au SAS, en particulier par le service d’accréditation allemand (DAkkS[^25]), français (Cofrac[^26]), autrichien (AA[^27]) ou italien (Accredia[^28]);
 - b. être reconnu par la Suisse dans le cadre d’un accord international, ou
 - c. être habilité ou reconnu à un autre titre par le droit fédéral.
 
@@ -288,9 +288,9 @@ L’organisme d’inspection inscrit dans le registre de consignation ou d’ins
 - f. date à laquelle l’attestation de sécurité doit être renouvelée;
 - g. dispositions accessoires (telles que conditions ou exceptions).
 
-<sup>4</sup> Si, lors de l’examen, il constate que l’installation ne remplit pas ou plus les conditions de sécurité, il le signale au SECO.[^24]
+<sup>4</sup> Si, lors de l’examen, il constate que l’installation ne remplit pas ou plus les conditions de sécurité, il le signale au SECO.[^29]
 
-<sup>5</sup> Le SECO est autorisé à émettre des directives sur l’établissement de l’attestation de sécurité.[^25]
+<sup>5</sup> Le SECO est autorisé à émettre des directives sur l’établissement de l’attestation de sécurité.[^30]
 
 ###### Art. 24 Attestation d’une assurance responsabilité civile suffisante
 
@@ -330,9 +330,9 @@ Le requérant doit joindre à sa demande une attestation qui établit qu’il a 
 
 <sup>5</sup> Le SECO surveille l’exécution de la loi et de la présente ordonnance. Il est habilité à prendre des directives à l’égard des cantons pour assurer une exécution uniforme et à exiger d’eux des informations et des documents. Il met à la charge des cantons le matériel qui leur est livré pour pouvoir remettre la carte de légitimation.
 
-###### Art. 27 Extraits du casier judiciaire des commerçants itinérants
+###### Art. 27[^31] Extraits du casier judiciaire des commerçants itinérants
 
-L’autorité cantonale compétente peut exiger d’une personne qu’elle remette un extrait actuel de son casier judiciaire lorsqu’il existe des indices qu’elle ne répond plus aux conditions légales.
+L’autorité cantonale compétente peut exiger d’une personne qu’elle remette un extrait destiné aux particuliers actuel de son casier judiciaire lorsqu’il existe des indices qu’elle ne répond plus aux conditions légales.
 
 ###### Art. 28 Émoluments
 
@@ -362,13 +362,13 @@ Concernant l’octroi, le refus ou le retrait de l’habilitation aux entreprise
 
 <sup>1</sup> Le SECO, les autorités cantonales compétentes ainsi que les entreprises et les associations économiques habilitées sont responsables de la sécurité des données personnelles qu’ils traitent. Ils prennent, chacun dans leur secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
 
-<sup>2</sup> Les données doivent être détruites au plus tard dix ans après leur enregistrement. Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^26] et des lois cantonales sur l’archivage sont réservées.
+<sup>2</sup> Les données doivent être détruites au plus tard dix ans après leur enregistrement. Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^32] et des lois cantonales sur l’archivage sont réservées.
 
 # Section 7 Dispositions finales
 
 ###### Art. 30 Carte internationale de légitimation industrielle pour voyageur de commerce en gros
 
-<sup>1</sup> Les entreprises inscrites au registre suisse du commerce qui souhaitent, pour leurs voyageurs de commerce en gros, une carte internationale de légitimation industrielle au sens de la Convention internationale du 3 novembre 1923 pour la simplification des formalités douanières[^27] peuvent l’obtenir en adressant une demande écrite au SECO.
+<sup>1</sup> Les entreprises inscrites au registre suisse du commerce qui souhaitent, pour leurs voyageurs de commerce en gros, une carte internationale de légitimation industrielle au sens de la Convention internationale du 3 novembre 1923 pour la simplification des formalités douanières[^33] peuvent l’obtenir en adressant une demande écrite au SECO.
 
 <sup>2</sup> Est considéré comme voyageur de commerce en gros celui qui recherche des commandes de marchandises auprès de commerçants, d’entreprises privées ou publiques ou d’administrations revendant les marchandises offertes ou les utilisant dans l’exercice de leur activité.
 
@@ -385,9 +385,9 @@ Concernant l’octroi, le refus ou le retrait de l’habilitation aux entreprise
 L’attestation de sécurité au sens de l’art. 21 doit être fournie pour la première fois dans les délais suivants:
 
 - a. pour les installations foraines: d’ici au 31 décembre 2004;
-- b. pour les installations de cirque: d’ici au 31 décembre 2005.[^28]
+- b. pour les installations de cirque: d’ici au 31 décembre 2005.[^34]
 
-<sup>2bis</sup> Jusqu’au moment du premier dépôt de ce document au sens de l’art. 21, l’attestation de sécurité est régie par les dispositions cantonales en vigueur.[^29]
+<sup>2bis</sup> Jusqu’au moment du premier dépôt de ce document au sens de l’art. 21, l’attestation de sécurité est régie par les dispositions cantonales en vigueur.[^35]
 
 <sup>3</sup>
 
@@ -395,15 +395,15 @@ Pour les installations qui ne disposent pas d’un registre de consignation ou d
 
 - a. pour les installations classées dans les catégories 1 et 2 de l’annexe 2: d’ici au 31 décembre 2005;
 - b. pour les installations classées dans la catégorie 3 de l’annexe 2: d’ici au 31 décembre 2007;
-- c. pour les installations classées dans la catégorie 4 de l’annexe 2: d’ici au 31 décembre 2010.[^30]
+- c. pour les installations classées dans la catégorie 4 de l’annexe 2: d’ici au 31 décembre 2010.[^36]
 
 <sup>4</sup> Jusqu’à l’établissement du registre d’inspection conformément à l’al. 3, la sécurité des installations est examinée annuellement par un organisme d’inspection sur la seule base d’un contrôle visuel. L’attestation de sécurité est établie dans un document qui doit contenir les indications énumérées à l’art. 23 , al. 3.
 
-<sup>5</sup> Les installations foraines et les tentes de cirque mises nouvellement en circulation en Suisse doivent disposer à partir du 1<sup>er</sup> janvier 2005 d’un registre de consignation.[^31]
+<sup>5</sup> Les installations foraines et les tentes de cirque mises nouvellement en circulation en Suisse doivent disposer à partir du 1<sup>er</sup> janvier 2005 d’un registre de consignation.[^37]
 
 ###### Art. 32 Abrogation du droit en vigueur
 
-Le règlement d’exécution du 5 juin 1931 de la loi fédérale du 4 octobre 1930 sur les voyageurs de commerce[^32] est abrogé.
+Le règlement d’exécution du 5 juin 1931 de la loi fédérale du 4 octobre 1930 sur les voyageurs de commerce[^38] est abrogé.
 
 ###### Art. 33 Entrée en vigueur
 
@@ -420,7 +420,7 @@ Annexe 1
 Le commerce itinérant des marchandises suivantes est interdit:
 
 - a. appareils médicaux dont l’utilisation constitue un risque pour la santé;
-- b. dispositifs médicaux de diagnostic in vitro au sens de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux[^33];
+- b. dispositifs médicaux de diagnostic in vitro au sens de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux[^39];
 - c. armes, éléments essentiels d’armes, munitions et éléments de munitions; objets qui, en raison de leur apparence, peuvent être confondus avec de véritables armes, comme les armes à air comprimé, armes au CO<sub>2</sub>, imitations d’armes, armes d’alarme et soft air guns;
 - d. boissons alcoolisées; sont cependant autorisées la prise de commande de boissons fermentées ainsi que la prise de commande et la vente de boissons fermentées dans un marché.
 
@@ -428,13 +428,13 @@ Le commerce itinérant des marchandises suivantes est interdit:
 
 Le commerce itinérant des marchandises suivantes est restreint ou interdit conformément à des dispositions spéciales du droit fédéral:
 
-- a. ouvrages en métaux précieux, ouvrages multimétaux, ouvrages plaqués et similis selon l’art. 23 de la loi du 20 juin 1933 sur le contrôle des métaux précieux[^34];
-- b. billets de loterie selon les art. 9 et 40 de la loi du 8 juin 1923 sur les loteries et les paris professionnels[^35];
-- c. explosifs et engins pyrotechniques selon l’art. 15 de la loi du 25 mars 1977 sur les explosifs[^36];
+- a. ouvrages en métaux précieux, ouvrages multimétaux, ouvrages plaqués et similis selon l’art. 23 de la loi du 20 juin 1933 sur le contrôle des métaux précieux[^40];
+- b. billets de loterie selon les art. 9 et 40 de la loi du 8 juin 1923 sur les loteries et les paris professionnels[^41];
+- c. explosifs et engins pyrotechniques selon l’art. 15 de la loi du 25 mars 1977 sur les explosifs[^42];
 - d. …
-- e. médicaments des catégories de remise A, B, C, D selon l’art. 23 de la loi du 15 décembre 2000 sur les produits thérapeutiques[^37];
-- f. œufs de consommation selon l’art. 5 de l’ordonnance du 7 décembre 1998 sur les œufs[^38], viande et œufs de consommation selon l’art. 2 de l’ordonnance agricole du 3 novembre 1999 sur la déclaration[^39] et autres produits agricoles soumis à l’obligation de déclaration selon l’art. 18 de la loi du 29 avril 1998 sur l’agriculture[^40];
-- g. animaux visés à l’art. 21 de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^41].
+- e. médicaments des catégories de remise A, B, C, D selon l’art. 23 de la loi du 15 décembre 2000 sur les produits thérapeutiques[^43];
+- f. œufs de consommation selon l’art. 5 de l’ordonnance du 7 décembre 1998 sur les œufs[^44], viande et œufs de consommation selon l’art. 2 de l’ordonnance agricole du 3 novembre 1999 sur la déclaration[^45] et autres produits agricoles soumis à l’obligation de déclaration selon l’art. 18 de la loi du 29 avril 1998 sur l’agriculture[^46];
+- g. animaux visés à l’art. 21 de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^47].
 
 Annexe 2
 
@@ -482,36 +482,42 @@ Annexe 3
 [^6]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
-[^9]: Introduite par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
-[^11]: Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
+[^9]: Nouvelle teneur selon l’annexe 10 ch. II 28 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^10]: Introduite par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
+[^11]: Nouvelle teneur selon l’annexe 10 ch. II 28 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
-[^13]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^14]: RS 631.0
-[^15]: Nouvelle teneur selon l’annexe 3 ch. 3 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^16]: Introduit par le ch. I de l’O du 8 mai 2020, en vigueur depuis le 11 mai 2020 (RO 2020 1509; 2021 249).
-[^17]: Introduite par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
-[^18]: RS 946.512
-[^19]: Introduite par le ch. I de l’O du 8 mai 2020, en vigueur depuis le 11 mai 2020 (RO 2020 1509; 2021 249).
-[^20]: Acronyme de: Deutsche Akkreditierungsstelle
-[^21]: Acronyme de: Comité français d’accréditation
-[^22]: Acronyme de: Akkreditierung Austria
-[^23]: Acronyme de: Ente italiano di Accreditamento
-[^24]: Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
-[^25]: Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
-[^26]: RS 152.1
-[^27]: RS 0.631.121.1
-[^28]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
-[^29]: Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
-[^31]: Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
-[^32]: [RS 10 219; RO 1956 1230 art. 2, 1982 701 ch. II, 1997 1311, 2000 187 art. 22 al. 1 ch. 26]
-[^33]: RS 812.213
-[^34]: RS 941.31
-[^35]: [RS 10 247; RO 2006 2197 annexe ch. 132, 2008 3437 ch. II 54, 2010 1881 annexe 1 ch. II 31. RO 2018 5103 annexe ch. I 1]. Voir actuellement la LF du 29 sept. 2017 sur les jeux d’argent (RS 935.51).
-[^36]: RS 941.41
-[^37]: RS 812.21
-[^38]: [RO 1999 126, 2001 2513, 2002 2841. RO 2003 4947 art. 11]. Voir actuellement «l’art. 4 de l’O du 26 nov. 2003» (RS 916.371).
-[^39]: [RO 1999 2854. RO 2003 4957 art. 15]. Voir actuellement l’O du 26 nov. 2003 (RS 916.51).
-[^40]: RS 910.1
-[^41]: RS 916.40
+[^13]: Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
+[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^16]: RS 631.0
+[^17]: Nouvelle teneur selon l’annexe 3 ch. 3 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^18]: Nouvelle teneur selon l’annexe 10 ch. II 28 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^19]: Nouvelle teneur selon l’annexe 10 ch. II 28 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^20]: Nouvelle teneur selon l’annexe 10 ch. II 28 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^21]: Introduit par le ch. I de l’O du 8 mai 2020, en vigueur depuis le 11 mai 2020 (RO 2020 1509; 2021 249).
+[^22]: Introduite par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
+[^23]: RS 946.512
+[^24]: Introduite par le ch. I de l’O du 8 mai 2020, en vigueur depuis le 11 mai 2020 (RO 2020 1509; 2021 249).
+[^25]: Acronyme de: Deutsche Akkreditierungsstelle
+[^26]: Acronyme de: Comité français d’accréditation
+[^27]: Acronyme de: Akkreditierung Austria
+[^28]: Acronyme de: Ente italiano di Accreditamento
+[^29]: Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
+[^30]: Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
+[^31]: Nouvelle teneur selon l’annexe 10 ch. II 28 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^32]: RS 152.1
+[^33]: RS 0.631.121.1
+[^34]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
+[^35]: Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
+[^37]: Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004 (RO 2004 753).
+[^38]: [RS 10 219; RO 1956 1230 art. 2, 1982 701 ch. II, 1997 1311, 2000 187 art. 22 al. 1 ch. 26]
+[^39]: RS 812.213
+[^40]: RS 941.31
+[^41]: [RS 10 247; RO 2006 2197 annexe ch. 132, 2008 3437 ch. II 54, 2010 1881 annexe 1 ch. II 31. RO 2018 5103 annexe ch. I 1]. Voir actuellement la LF du 29 sept. 2017 sur les jeux d’argent (RS 935.51).
+[^42]: RS 941.41
+[^43]: RS 812.21
+[^44]: [RO 1999 126, 2001 2513, 2002 2841. RO 2003 4947 art. 11]. Voir actuellement «l’art. 4 de l’O du 26 nov. 2003» (RS 916.371).
+[^45]: [RO 1999 2854. RO 2003 4957 art. 15]. Voir actuellement l’O du 26 nov. 2003 (RS 916.51).
+[^46]: RS 910.1
+[^47]: RS 916.40
