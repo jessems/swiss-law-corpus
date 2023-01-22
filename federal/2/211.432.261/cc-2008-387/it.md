@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/387"
 title: "Ordinanza del 21 maggio 2008 sugli ingegneri geometri (Ordinanza sui geometri, Ogeom)"
 short: "Ogeom"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2008-387-20120101-it-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2008-387-20230123-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli ingegneri geometri
 
 (Ordinanza sui geometri, Ogeom)
 
-del 21 maggio 2008 (Stato 1° gennaio 2012) (Stato 1° gennaio 2012)
+del 21 maggio 2008 (Stato 23 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -242,7 +242,7 @@ Nel registro degli ingegneri geometri (registro dei geometri) possono essere isc
 
 - a. sono titolari della patente di ingegnere geometra;
 - b. hanno l'esercizio dei diritti civili e sono capaci di discernimento;
-- c. non sono state oggetto di una condanna penale per reati incompatibili con l’esercizio della professione di geometra oppure la cui iscrizione nel casellario giudiziale è stata cancellata; e
+- c.[^2] non sono state oggetto di una condanna penale per reati che figurano nell’estratto per privati del casellario giudiziale informatizzato VOSTRA e sono incompatibili con l’esercizio della professione di geometra; e
 - d. sono in grado di esercitare la professione di geometra sotto la propria responsabilità.
 
 ###### Art. 18 Iscrizione
@@ -255,7 +255,7 @@ Alla domanda devono essere allegati i documenti seguenti:
 
 - a. il modulo d’iscrizione compilato correttamente;
 - b. una copia della patente;
-- c. un estratto attuale del casellario giudiziale;
+- c.[^3] un estratto per privati aggiornato del casellario giudiziale informatizzato VOSTRA;
 - d. un certificato di buona condotta del Comune di domicilio, attestante anche il godimento dei diritti civili;
 - e. una dichiarazione, firmata di proprio pugno, attestante la capacità di cui all’articolo 17 lettera d.
 
@@ -391,13 +391,13 @@ In caso di violazione degli obblighi professionali o di rifiuto di permettere l�
 
 # Sezione 6: Commissione dei geometri
 
-###### Art. 29 ...[^2]
+###### Art. 29 ...[^4]
 
 <sup>1</sup> Per l’adempimento dei compiti secondo l’articolo 41 capoverso 2 LGI e conformemente alla presente ordinanza è istituita una Commissione federale degli ingegneri geometri (Commissione dei geometri).
 
-<sup>2</sup> Ha facoltà di deliberare se sono presenti almeno cinque membri.[^3]
+<sup>2</sup> Ha facoltà di deliberare se sono presenti almeno cinque membri.[^5]
 
-###### Art. 30 a 34[^4]
+###### Art. 30 a 34[^6]
 
 # Sezione 7: Emolumenti
 
@@ -428,7 +428,7 @@ Gli emolumenti devono essere pagati entro 30 giorni dalla fatturazione.
 
 ###### Art. 39 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non preveda disciplinamenti particolari, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^5] sugli emolumenti.
+Per quanto la presente ordinanza non preveda disciplinamenti particolari, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^7] sugli emolumenti.
 
 # Sezione 8: Disposizioni finali
 
@@ -436,8 +436,8 @@ Per quanto la presente ordinanza non preveda disciplinamenti particolari, si app
 
 Sono abrogate:
 
-- a. l’ordinanza del 16 novembre 1994[^6] concernente la patente federale d’ingegnere geometra;
-- b. l’ordinanza del 6 ottobre 1980[^7] concernente le tasse d’esame per tecnici catastali.
+- a. l’ordinanza del 16 novembre 1994[^8] concernente la patente federale d’ingegnere geometra;
+- b. l’ordinanza del 6 ottobre 1980[^9] concernente le tasse d’esame per tecnici catastali.
 
 ###### Art. 41 Disposizioni transitorie
 
@@ -456,9 +456,11 @@ Sono abrogate:
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
 [^1]: RS 510.62
-[^2]: Abrogato dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
-[^3]: Introdotto dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^4]: Abrogati dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
-[^5]: RS 172.041.1
-[^6]: [RU 1995 881, 1997 1678, 2005 1095, 2006 4705 n. II 20]
-[^7]: [RU 1980 1517]
+[^2]: Nuovo testo giusta l’all. 10 n. II 10 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^3]: Nuovo testo giusta l’all. 10 n. II 10 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^4]: Abrogato dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+[^5]: Introdotto dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^6]: Abrogati dal n. I 4.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+[^7]: RS 172.041.1
+[^8]: [RU 1995 881, 1997 1678, 2005 1095, 2006 4705 n. II 20]
+[^9]: [RU 1980 1517]
