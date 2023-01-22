@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/387"
 title: "Verordnung vom 21. Mai 2008 über die Ingenieur-Geometerinnen und Ingenieur-Geometer (Geometerverordnung, GeomV)"
 short: "GeomV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2008-387-20120101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-387-20230123-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ingenieur-Geometerinnen und <br>Ingenieur-Geometer
 
 (Geometerverordnung, GeomV)
 
-vom 21. Mai 2008 (Stand am 1. Januar 2012)
+vom 21. Mai 2008 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -241,7 +241,7 @@ In das Register der Ingenieur-Geometerinnen und Ingenieur-Geometer (Geometerregi
 
 - a. die das Patent als Ingenieur-Geometer oder Ingenieur-Geometerin besitzen;
 - b. die handlungs- und urteilsfähig sind;
-- c. die nicht strafrechtlich verurteilt wurden wegen Handlungen, die mit der Ausübung des Geometerberufs unvereinbar sind, oder deren Eintrag im Strafregister entfernt ist; und
+- c.[^2] die nicht strafrechtlich verurteilt wurden wegen Handlungen, die im Privatauszug des Strafregister-Informationssystems VOSTRA erscheinen und mit der Ausübung des Geometerberufs unvereinbar sind; und
 - d. die fähig sind, den Geometerberuf eigenverantwortlich auszuüben.
 
 ###### Art. 18 Eintragung
@@ -254,7 +254,7 @@ Dem Gesuch sind folgende Urkunden beizulegen:
 
 - a. korrekt ausgefülltes Anmeldeformular;
 - b. Kopie des Patents;
-- c. aktueller Auszug aus dem Strafregister;
+- c.[^3] aktueller Privatauszug aus dem Strafregister-Informationssystems VOSTRA;
 - d. Leumundzeugnis der Wohnsitzgemeinde, das auch die Handlungsfähigkeit bescheinigt;
 - e. eigenhändig unterzeichnete Bestätigung der Befähigung nach Artikel 17 Buchstabe d.
 
@@ -390,13 +390,13 @@ Bei Verletzung der Berufspflichten oder Verweigerung des Inspektionsrechts kann 
 
 # 6. Abschnitt: Geometerkommission
 
-###### Art. 29 …[^2]
+###### Art. 29 …[^4]
 
 <sup>1</sup> Zur Erfüllung der Aufgaben nach Artikel 41 Absatz 2 GeoIG und nach dieser Verordnung wird eine Eidgenössische Kommission für Ingenieur-Geometerinnen und ‑Geometer (Geometerkommission) eingesetzt.
 
-<sup>2</sup> Die Kommission ist beschlussfähig, wenn mindestens fünf Mitglieder anwesend sind.[^3]
+<sup>2</sup> Die Kommission ist beschlussfähig, wenn mindestens fünf Mitglieder anwesend sind.[^5]
 
-###### Art. 30–34[^4]
+###### Art. 30–34[^6]
 
 # 7. Abschnitt: Gebühren
 
@@ -427,7 +427,7 @@ Gebühren sind innert 30 Tagen seit Rechnungsstellung zu bezahlen.
 
 ###### Art. 39 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^5].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^7].
 
 # 8. Abschnitt: Schlussbestimmungen
 
@@ -435,8 +435,8 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 Folgende Verordnungen werden aufgehoben:
 
-- a. Verordnung vom 16. November 1994[^6] über das eidgenössische Patent für Ingenieur-Geometerinnen und -Geometer;
-- b. Verordnung vom 6. Oktober 1980[^7] über Prüfungsgebühren für Vermessungstechniker.
+- a. Verordnung vom 16. November 1994[^8] über das eidgenössische Patent für Ingenieur-Geometerinnen und -Geometer;
+- b. Verordnung vom 6. Oktober 1980[^9] über Prüfungsgebühren für Vermessungstechniker.
 
 ###### Art. 41 Übergangsbestimmungen
 
@@ -455,9 +455,11 @@ Folgende Verordnungen werden aufgehoben:
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
 [^1]: SR 510.62
-[^2]: Aufgehoben durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
-[^3]: Eingefügt durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^2]: Fassung gemäss Anhang 10 Ziff. II 10 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^3]: Fassung gemäss Anhang 10 Ziff. II 10 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
 [^4]: Aufgehoben durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
-[^5]: SR 172.041.1
-[^6]: [AS 1995 881, 1997 1678, 2005 1095, 2006 4705 Ziff. II 20]
-[^7]: [AS 1980 1517]
+[^5]: Eingefügt durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^6]: Aufgehoben durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
+[^7]: SR 172.041.1
+[^8]: [AS 1995 881; 1997 1678; 2005 1095; 2006 4705 Ziff. II 20]
+[^9]: [AS 1980 1517]
