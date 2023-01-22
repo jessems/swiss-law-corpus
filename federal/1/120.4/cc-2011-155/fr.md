@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-155-20220101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2011-155-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les contrôles de sécurité relatifs aux personnes
 
 (OCSP)
 
-du 4 mars 2011 (Etat le 1<sup>er</sup> janvier 2022)
+du 4 mars 2011 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -293,11 +293,11 @@ Le contrôle de sécurité relatif aux personnes est répété au bout de:
 
 <sup>1</sup>
 
-Pour mener à bien ses tâches, le Service spécialisé CSP DDPS dispose d’un accès en ligne direct aux registres et aux bases de données ci-après, dans la limite prescrite par les ordonnances édictées à cet effet:
+Pour mener à bien ses tâches, le Service spécialisé CSP DDPS dispose d’un accès en ligne direct aux registres et aux bases de données ci-après, dans la limite prescrite par les lois et les ordonnances édictées à cet effet:[^26]
 
-- a. le casier judiciaire informatisé, conformément à l’ordonnance du 29 septembre 2006 sur le casier judiciaire[^26];
-- b. l’index national de police, conformément à l’ordonnance du 15 octobre 2008 sur l’index national de police[^27];
-- c. le système d’information sécurité intérieure (ISIS), conformément à l’ordonnance du 4 décembre 2009 sur les systèmes d’information du Service de renseignement de la Confédération[^28].
+- a.[^27] le casier judiciaire informatique VOSTRA, conformément à la loi du 17 juin 2016 sur le casier judiciaire[^28];
+- b. l’index national de police, conformément à l’ordonnance du 15 octobre 2008 sur l’index national de police[^29];
+- c. le système d’information sécurité intérieure (ISIS), conformément à l’ordonnance du 4 décembre 2009 sur les systèmes d’information du Service de renseignement de la Confédération[^30].
 
 <sup>2</sup> S’il a besoin de données supplémentaires pour lesquelles il ne dispose pas d’un droit d’accès direct, le Service spécialisé CSP DDPS peut les demander par l’entremise des organes fédéraux chargés de la sécurité ou des autorités cantonales compétentes.
 
@@ -322,7 +322,7 @@ Si l’autorité chargée du contrôle émet une réserve fondée pour cause de 
 
 <sup>1</sup> Lorsque l’autorité chargée du contrôle envisage de ne pas prononcer la décision visée à l’art. 22, al. 1, let. a, elle accorde à la personne concernée le droit d’être entendue en lui donnant la possibilité de prendre position par écrit sur le résultat des investigations.
 
-<sup>2</sup> La personne concernée peut, en tout temps, consulter les documents produits lors du contrôle, sous réserve de l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données[^29], et des art. 27 et 28 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^30].
+<sup>2</sup> La personne concernée peut, en tout temps, consulter les documents produits lors du contrôle, sous réserve de l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données[^31], et des art. 27 et 28 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^32].
 
 ###### Art. 22 Décision
 
@@ -351,7 +351,7 @@ L’autorité chargée du contrôle rend une des décisions suivantes:
 
 <sup>4</sup> Concernant les militaires, les autorités militaires compétentes s’assurent que la déclaration de sécurité a été enregistrée avec le degré de contrôle dans le système d’information sur le personnel de l’armée.
 
-<sup>5</sup> Concernant les membres de la protection civile, les autorités cantonales compétentes en matière de protection civile s’assurent que la déclaration de sécurité a été enregistrée avec le degré de contrôle dans le système cantonal de contrôle.[^31]
+<sup>5</sup> Concernant les membres de la protection civile, les autorités cantonales compétentes en matière de protection civile s’assurent que la déclaration de sécurité a été enregistrée avec le degré de contrôle dans le système cantonal de contrôle.[^33]
 
 # Chapitre 3 Tâches des autorités décisionnelles
 
@@ -368,7 +368,7 @@ Dans le cadre des contrôles de sécurité visés à l’art. 19, al. 1, let. d,
 
 ###### Art. 25 Obligation d’informer
 
-<sup>1</sup> L’autorité décisionnelle informe la personne concernée de sa décision. Dans le cas de tiers, c’est l’employeur qui les en informe. Si l’autorité chargée du contrôle délivre une déclaration de sécurité et si l’autorité décisionnelle procède au transfert de la fonction ou de l’activité, l’information peut ne pas être transmise à la personne concernée dans le cas des militaires, des membres de la protection civile et des tiers, et en cas de répétition du contrôle de sécurité.[^32]
+<sup>1</sup> L’autorité décisionnelle informe la personne concernée de sa décision. Dans le cas de tiers, c’est l’employeur qui les en informe. Si l’autorité chargée du contrôle délivre une déclaration de sécurité et si l’autorité décisionnelle procède au transfert de la fonction ou de l’activité, l’information peut ne pas être transmise à la personne concernée dans le cas des militaires, des membres de la protection civile et des tiers, et en cas de répétition du contrôle de sécurité.[^34]
 
 <sup>2</sup> Si l’autorité chargée du contrôle délivre une des décisions visées à l’art. 22, al. 1, let. b à d, l’autorité décisionnelle informe par écrit l’autorité chargée du contrôle de sa propre décision.
 
@@ -391,7 +391,7 @@ La personne concernée peut, en tout temps, demander à l’autorité chargée d
 - a. de procéder à la destruction ou à la rectification de données;
 - b. d’apposer une remarque de contestation au dossier.
 
-###### Art. 28[^33] Utilisation
+###### Art. 28[^35] Utilisation
 
 Les documents produits lors du contrôle de sécurité relatif aux personnes ne doivent pas être utilisés à d’autres fins, sous réserve de leur utilisation dans une procédure pénale ouverte par la Confédération à l’encontre de la personne concernée ou à des fins de sauvegarde de la sûreté intérieure ou extérieure de la Suisse.
 
@@ -413,7 +413,7 @@ Le DDPS demande au Conseil fédéral d’actualiser les annexes 1 et 2 au moins 
 
 ###### Art. 31 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux personnes[^34] est abrogée.
+<sup>1</sup> L’ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux personnes[^36] est abrogée.
 
 <sup>2</sup> La modification du droit en vigueur est réglée à l’annexe 3.
 
@@ -525,7 +525,7 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 | Office fédéral de la justice |  |
 | En général | Vice-directeurs Chef de l’information Adjoints à la direction Traducteurs |
 | Division de l’entraide judiciaire internationale | Chef de division et suppl. Chef des domaines spécialisés et suppl. Collaborateurs scientifiques (juristes) Spécialistes |
-| Secrétariat d’État aux migrations[^35] |  |
+| Secrétariat d’État aux migrations[^37] |  |
 | En général | Responsables des domaines de direction et suppl. Chef État-major Conduite de l’office et suppl. Chef Information et communication et suppl. Chefs de division et suppl. Collaborateurs ayant accès à des informations et du matériel à partir de l’échelon de classification CONFIDENTIEL ou à des installations militaires des zones protégées 2 ou plus Adjoints des responsables des domaines de direction Assistants des membres de la direction Adjoints des chefs de division Assistants des chefs de division Attachés de migration |
 | Services linguistiques | toutes |
 | Service du personnel | toutes |
@@ -572,7 +572,7 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 | Office fédéral du personnel | Responsable Bases et systèmes Responsable de la gestion des indemnités et suppl. Experts en gestion des indemnités Responsable et collaborateurs Service juridique Responsable suppl. Gestion du personnel et controlling Chef État-major et communication et suppl. Assistant de direction Responsable Servicecenter Responsable du courrier et de l’enregistrement |
 | Administration fédérale des finances | toutes, à l’exception des fonctions assumées par les collaborateurs de la Centrale de compensation |
 | Administration fédérale des contributions | Chef de division principale et suppl. Chef de division Responsable Politique fiscale et suppl. Responsable et collaborateurs État-major de direction ayant accès à des affaires confidentielles du Conseil fédéral Collaborateurs Division des affaires internationales (sauf secrétariat) Responsable Service d’état-major Législation et suppl. Responsable Personnel et organisation Responsable des finances et des dépenses Responsable et collaborateurs de l’inspectorat des finances Responsable et collaborateurs Coordination informatique Responsable Taxe d’exemption de l’obligation de servir et suppl. |
-| Office fédéral de la douane <br>et de la sécurité des frontières[^36] | Personnel civil pour les engagements internationaux Coordonnateurs Learning Management System Émetteurs de certificats électroniques Responsable Acquisitions, achats I et achats IV Collaborateurs Office central antifraude douanière Collaborateurs Section Véhicules et redevances sur le trafic routier Collaborateurs Sections antifraude Collaborateurs équipes MOBE ayant accès à RIPOL Collaborateurs des offices de douane aéroportuaires ayant accès à RIPOL Collaborateurs ayant accès aux systèmes classifiés |
+| Office fédéral de la douane <br>et de la sécurité des frontières[^38] | Personnel civil pour les engagements internationaux Coordonnateurs Learning Management System Émetteurs de certificats électroniques Responsable Acquisitions, achats I et achats IV Collaborateurs Office central antifraude douanière Collaborateurs Section Véhicules et redevances sur le trafic routier Collaborateurs Sections antifraude Collaborateurs équipes MOBE ayant accès à RIPOL Collaborateurs des offices de douane aéroportuaires ayant accès à RIPOL Collaborateurs ayant accès aux systèmes classifiés |
 | Corps des gardes-frontière | toutes |
 | Office fédéral de l’informatique et de la télécommunication | toutes |
 | Office fédéral des constructions et de la logistique | toutes |
@@ -583,7 +583,7 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 
 | Unité administrative | Fonctions |
 |---|---|
-| SG DEFR | Responsable du service Droit et sécurité ...[^37] Responsable du dossier des affaires du Conseil fédéral Responsable de la Chancellerie Administrateur de système de l’Information Service Center ISCeco |
+| SG DEFR | Responsable du service Droit et sécurité ...[^39] Responsable du dossier des affaires du Conseil fédéral Responsable de la Chancellerie Administrateur de système de l’Information Service Center ISCeco |
 | Secrétariat d’État à l’économie | Responsable de la Direction du travail Responsable de la Direction des affaires économiques extérieures Responsable des Relations économiques bilatérales Responsable de la Stratégie et coordination des relations économiques bilatérales Responsable du ressort Politique de contrôle à l’exportation Responsable du ressort Sanctions Responsable du ressort Contrôles à l’exportation/Produits industriels Responsable du ressort Contrôles à l’exportation/Matériel de guerre Responsable du ressort Amériques Responsable du ressort Moyen-Orient et Afrique Responsable du ressort Asie/Océanie Responsable du ressort Europe/Asie centrale |
 | Office fédéral pour l’approvisionnement économique du pays | Toutes |
 | Domaine des EPF | Président du Conseil des EPF |
@@ -610,7 +610,7 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 | Inspection fédérale des pipelines | toutes |
 | Inspection fédérale de la sécurité nucléaire | toutes |
 
-## 3. Fonctions au sein des Services du Parlement[^38]
+## 3. Fonctions au sein des Services du Parlement[^40]
 
 | Unité administrative | Fonctions |
 |---|---|
@@ -632,15 +632,15 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 | Projet et gestion de l’intégration | toutes |
 | Apprentis | toutes |
 
-## 4. Fonctions au sein du Tribunal pénal fédéral[^39]
+## 4. Fonctions au sein du Tribunal pénal fédéral[^41]
 
 Toutes, à l’exception des juges
 
 ## 4a. Fonctions au sein du Tribunal administratif fédéral
 
-Collaborateurs qui participent à la procédure d’autorisation prévue à l’art. 36*b* de la loi du 17 juin 2005 sur le Tribunal administratif fédéral<sup>[^40]</sup> ou qui assurent l’exploitation et la maintenance des moyens informatiques classifiés<sup>[^41]</sup>.
+Collaborateurs qui participent à la procédure d’autorisation prévue à l’art. 36*b* de la loi du 17 juin 2005 sur le Tribunal administratif fédéral<sup>[^42]</sup> ou qui assurent l’exploitation et la maintenance des moyens informatiques classifiés<sup>[^43]</sup>.
 
-## 5. Fonctions au sein du Ministère public de la Confédération[^42]
+## 5. Fonctions au sein du Ministère public de la Confédération[^44]
 
 Toutes, à l’exception du procureur général de la Confédération et du procureur général suppléant de la Confédération
 
@@ -729,7 +729,7 @@ Annexe 2
 
 ## 11. Justice militaire (JM)
 
-| Formations | Fonctions<sup>[^43]</sup> |
+| Formations | Fonctions<sup>[^45]</sup> |
 |---|---|
 | EM OAC | toutes |
 | TMC | toutes |
@@ -766,7 +766,7 @@ Annexe 3
 
 # Modification du droit en vigueur
 
-...[^44]
+...[^46]
 
 [^1]: RS 120
 [^2]: RS 510.10
@@ -793,22 +793,24 @@ Annexe 3
 [^23]: RS 172.220.111.3
 [^24]: Introduite par le ch. III 1 de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5903).
 [^25]: Nouvelle teneur selon le ch. I du l’O du 15 juin 2012, en vigueur depuis le 16 juil. 2012 (RO 2012 3765).
-[^26]: RS 331
-[^27]: RS 361.4
-[^28]: [RO 2009 7041, 2011 6081, 2013 4359. RO 2014 3231 art. 45]. Voir actuellement l’O du 16 août 2017 sur les systèmes d'information du Service de renseignement de la Confédération (RS 121.2).
-[^29]: RS 235.1
-[^30]: RS 172.021
-[^31]: Introduit par le ch. III 1 de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5903).
-[^32]: Nouvelle teneur selon le ch. III 1 de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5903).
-[^33]: Nouvelle teneur selon le ch. II 1 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^34]: [RO 2002 377, 2005 4571, 2006 4177 art. 13 4705 ch. II 1, 2008 4943 ch. I 3 5747 annexe ch. 2, 2009 6937 annexe 4 ch. II 2]
-[^35]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^36]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^37]: La désignation de l’unité administrative a été supprimée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^38]: Liste conforme aux renseignements communiqués par les Services du Parlement.
-[^39]: Liste conforme aux renseignements communiqués par le Tribunal pénal fédéral
-[^40]: RS 173.32
-[^41]: Liste fournie par le Tribunal administratif fédéral
-[^42]: Liste conforme aux renseignements communiqués par le Ministère public de la Confédération
-[^43]: La fonction de juge pour la troupe ne relève pas de la justice militaire.
-[^44]: Les mod. peuvent être consultées au RO 2011 1031.
+[^26]: Nouvelle teneur selon l’annexe 10 ch. II 1 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^27]: Nouvelle teneur selon l’annexe 10 ch. II 1 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^28]: RS 330
+[^29]: RS 361.4
+[^30]: [RO 2009 7041, 2011 6081, 2013 4359. RO 2014 3231 art. 45]. Voir actuellement l’O du 16 août 2017 sur les systèmes d'information du Service de renseignement de la Confédération (RS 121.2).
+[^31]: RS 235.1
+[^32]: RS 172.021
+[^33]: Introduit par le ch. III 1 de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5903).
+[^34]: Nouvelle teneur selon le ch. III 1 de l’O du 30 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5903).
+[^35]: Nouvelle teneur selon le l’annexe 4 ch. II 1 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^36]: [RO 2002 377, 2005 4571, 2006 4177 art. 13 4705 ch. II 1, 2008 4943 ch. I 3 5747 annexe ch. 2, 2009 6937 annexe 4 ch. II 2]
+[^37]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^38]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^39]: La désignation de l’unité administrative a été supprimée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^40]: Liste conforme aux renseignements communiqués par les Services du Parlement.
+[^41]: Liste conforme aux renseignements communiqués par le Tribunal pénal fédéral
+[^42]: RS 173.32
+[^43]: Liste fournie par le Tribunal administratif fédéral
+[^44]: Liste conforme aux renseignements communiqués par le Ministère public de la Confédération
+[^45]: La fonction de juge pour la troupe ne relève pas de la justice militaire.
+[^46]: Les mod. peuvent être consultées au RO 2011 1031.
