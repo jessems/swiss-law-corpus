@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/127"
 title: "Verordnung vom 12. Februar 2020 über das öffentliche Beschaffungswesen (VöB)"
 short: "VöB"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-127-20210101-de-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230123-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das öffentliche Beschaffungswesen
 
 (VöB)
 
-vom 12. Februar 2020 (Stand am 1. Januar 2021)
+vom 12. Februar 2020 (Stand am 23. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -401,7 +401,7 @@ Die Auftraggeberin kann zum Nachweis der Erfüllung der Teilnahmebedingungen und
 - 14. Erklärung über Anzahl und Funktion der in den drei Jahren vor der Ausschreibung bei der Anbieterin beschäftigten Personen;
 - 15. Erklärung betreffend einsetzbare Personalkapazität und Ausstattung im Hinblick auf die Erbringung des zu vergebenden Auftrags;
 - 16. Studiennachweise und Bescheinigungen über die berufliche Befähigung der Mitarbeiterinnen und Mitarbeiter der Anbieterin oder von deren Führungskräften, insbesondere der für die Ausführung des zu vergebenden Auftrags vorgesehenen verantwortlichen Personen;
-- 17. Strafregisterauszug der Führungskräfte sowie der für die Ausführung des ausgeschriebenen Auftrags vorgesehenen verantwortlichen Personen.
+- 17. Privatauszug aus dem Strafregister-Informationssystem VOSTRA der verantwortlichen Führungskräfte sowie der für die Ausführung des ausgeschriebenen Auftrages vorgesehenen verantwortlichen Personen.
 
 [^1]: SR 172.056.1
 [^2]: www.simap.ch
@@ -409,8 +409,8 @@ Die Auftraggeberin kann zum Nachweis der Erfüllung der Teilnahmebedingungen und
 [^4]: SR 172.010.21
 [^5]: SR 235.1
 [^6]: AS 2020 6493
-[^7]: [AS 1996 518, 1997 2779 Anhang Ziff. II 5, 2002 886 1759, 2006 1667 5613 Art. 30 Abs. 2 Ziff. 1, 2009 6149 Ziff. I und II, 2010 3175 Anhang 3 Ziff. 2, 2015 775, 2017 5161 Anhang 2 Ziff. II 3]
-[^8]: [AS 2002 2663, 2006 4777 , 2007 4519]
+[^7]: [AS 1996 518; 1997 2779 Anhang Ziff. II 5; 2002 886, 1759; 2006 1667, 5613 Art. 30 Abs. 2 Ziff. 1; 2009 6149 Ziff. I und II; 2010 3175 Anhang 3 Ziff. 2; 2015 775; 2017 5161 Anhang 2 Ziff. II 3]
+[^8]: [AS 2002 2663; 2006 4777; 2007 4519]
 [^9]: Die Änderung kann unter AS 2020 691 konsultiert werden.
 [^10]: SR 0.814.02
 [^11]: SR 0.814.021
