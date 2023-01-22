@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordonnance du 9 novembre 2005 sur la surveillance des entreprises d'assurance privées (Ordonnance sur la surveillance, OS)"
 short: "OS"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-735-20160101-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2005-735-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la surveillance des entreprises d’assurance privées
 
 (Ordonnance sur la surveillance, OS)
 
-du 9 novembre 2005 (Etat le 1<sup>er</sup> janvier 2016)
+du 9 novembre 2005 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -32,7 +32,7 @@ arrête:
 
 Une activité d’assurance en Suisse est réputée telle lorsque, indépendamment du mode et du lieu de conclusion du contrat:
 
-- a. une personne physique ou morale domiciliée en Suisse est preneur d’assurance ou assurée; ou
+- a. une personne physique ou morale domiciliée en Suisse est preneur d’assurance ou assurée, ou
 - b. des choses situées en Suisse sont assurées.
 
 <sup>2</sup>
@@ -59,14 +59,14 @@ Les entreprises d’assurance ayant leur siège à l’étranger mais aucune suc
 
 L’agrément relatif à la pratique d’une branche d’assurance dommages autorise également la pratique des branches B1 à B13, B16 et B18 dans la mesure où les risques concernés:
 
-- a. sont liés au risque principal ou concernent l’objet couvert contre le risque principal; et
+- a. sont liés au risque principal ou concernent l’objet couvert contre le risque principal, et
 - b. sont garantis par le même contrat que le risque principal.
 
 <sup>3</sup>
 
 Le risque compris dans la branche d’assurance B17 peut être couvert sans agrément supplémentaire aux conditions de l’al. 2 s’il:
 
-- a. est lié aux risques relevant de la branche d’assurance B18; ou
+- a. est lié aux risques relevant de la branche d’assurance B18, ou
 - b. concerne des litiges ou des prétentions qui résultent de l’utilisation de navires de mer ou sont en rapport avec cette utilisation.
 
 <sup>4</sup> L’agrément pour les branches d’assurance A1, A3, A4 et A5, ainsi que B1 et B2 autorise également l’exploitation de l’assurance-invalidité.
@@ -215,7 +215,7 @@ Ne sont pas de sa compétence les déclarations portant sur:
 
 ###### Art. 20 Activités à l’étranger
 
-<sup>1</sup> L’entreprise d’assurance étrangère, qui exerce son activité depuis la Suisse mais uniquement à l’étranger, doit prouver qu’elle possède l’autorisation d’exercer une activité d’assurance dans l’Etat où elle a son siège et que la FINMA de cet Etat a approuvé son établissement en Suisse.[^15]
+<sup>1</sup> L’entreprise d’assurance étrangère, qui exerce son activité depuis la Suisse mais uniquement à l’étranger, doit prouver qu’elle possède l’autorisation d’exercer une activité d’assurance dans l’État où elle a son siège et que la FINMA de cet État a approuvé son établissement en Suisse.[^15]
 
 <sup>2</sup> Les dispositions concernant le mandataire général s’appliquent par analogie.
 
@@ -324,7 +324,7 @@ Les pourcentages des art. 28, al. 3, let. b, et 29, al. 3, let. b, sont réduits
 
 - a. les primes perçues sont calculées sur la base de tables de morbidité selon les méthodes mathématiques appliquées en matière d’assurance;
 - b. une provision de vieillissement est constituée;
-- c. un supplément de sécurité approprié est perçu; et
+- c. un supplément de sécurité approprié est perçu, et
 - d. l’entreprise d’assurance ne peut dénoncer le contrat qu’avant l’échéance de la troisième année d’assurance au plus tard.
 
 ###### Art. 32 Assistance touristique
@@ -379,7 +379,7 @@ Pour les entreprises d’assurance qui exploitent l’assurance dommages ou la r
 
 ###### Art. 40 Contrôle et rapport
 
-<sup>1</sup> L’entreprise d’assurance charge un organe interne de contrôler la marge de solvabilité disponible. A la fin de chaque exercice annuel, cet organe établit un rapport et le présente à la direction et à la FINMA dans un délai de trois mois.
+<sup>1</sup> L’entreprise d’assurance charge un organe interne de contrôler la marge de solvabilité disponible. À la fin de chaque exercice annuel, cet organe établit un rapport et le présente à la direction et à la FINMA dans un délai de trois mois.
 
 <sup>2</sup> Dans des situations particulières, la FINMA peut ordonner que le rapport soit établi plus d’une fois par année.
 
@@ -402,7 +402,7 @@ Pour les entreprises d’assurance qui exploitent l’assurance dommages ou la r
 Le capital cible est déterminé par:
 
 - a. un modèle de quantification des risques pertinents;
-- b. l’évaluation d’un certain nombre de scénarios; et
+- b. l’évaluation d’un certain nombre de scénarios, et
 - c. une procédure d’agrégation qui regroupe les résultats du modèle et de l’éva-luation des scénarios.
 
 <sup>2</sup> La FINMA définit les risques pertinents; les risques de marché, les risques de crédit et les risques d’assurance en font dans tous les cas partie.[^30]
@@ -627,7 +627,7 @@ Les provisions techniques, déduction faite d’éventuels frais d’acquisition
 
 ###### Art. 65[^56] Zillmérisation de provisions techniques et activation de frais d’acquisition non encore amortis
 
-<sup>1</sup> La zillmérisation des provisions techniques n’est pas autorisée. Font exception les provisions techniques des succursales d’entreprises d’assurance suisses situées dans des Etats dont le droit de la surveillance tolère la zillmérisation.
+<sup>1</sup> La zillmérisation des provisions techniques n’est pas autorisée. Font exception les provisions techniques des succursales d’entreprises d’assurance suisses situées dans des États dont le droit de la surveillance tolère la zillmérisation.
 
 <sup>2</sup> L’activation de frais d’acquisition non encore amortis est en principe autorisée. La FINMA édicte des directives concernant l’étendue et les modalités de l’activation. Elle peut interdire l’activation pour de justes motifs.
 
@@ -663,7 +663,7 @@ Sont des provisions techniques:
 - f. les provisions techniques pour rentes;
 - g. toutes les autres provisions techniques requises pour constituer des provisions suffisantes.
 
-<sup>2</sup> Les provisions pour fluctuations dans l’assurance-crédit sont constituées d’après la méthode n<sup>o</sup> 2 de l’annexe 5 à l’accord du 10 octobre 1989 entre la Confédération suisse et la CEE concernant l’assurance directe autre que l’assurance sur la vie[^60].
+<sup>2</sup> Les provisions pour fluctuations dans l’assurance-crédit sont constituées d’après la méthode n<sup>o</sup> 2 de l’annexe 5 à l’accord du 10 octobre 1989 entre la Confédération suisse et la CEE concernant l’assurance directe autre que l’assurance sur la vie.
 
 <sup>3</sup> Les entreprises d’assurance exerçant l’assurance-crédit sont libérées de l’obligation de constituer des provisions pour fluctuations, dans la mesure où les primes encaissées dans cette branche n’atteignent pas 4 % du total des primes encaissées ni le montant de 4 millions de francs.
 
@@ -678,7 +678,7 @@ Lors de sa constitution, la fortune liée se monte au moins à:
 - a. 750 000 francs pour les entreprises d’assurance qui exploitent l’assurance sur la vie;
 - b. 100 000 francs pour les entreprises d’assurance qui exploitent l’assurance dommages.
 
-###### Art. 71[^61] Calcul du débit de la fortune liée
+###### Art. 71[^60] Calcul du débit de la fortune liée
 
 <sup>1</sup> L’entreprise d’assurance calcule le débit séparément pour chaque fortune liée, en fonction des provisions techniques du moment.
 
@@ -686,7 +686,7 @@ Lors de sa constitution, la fortune liée se monte au moins à:
 
 ###### Art. 72 Rapport
 
-<sup>1</sup> Dans les trois mois qui suivent la fin de l’exercice, l’entreprise d’assurance communique à la société d’audit le débit calculé séparément pour chaque fortune liée à la fin de l’exercice, avec l’inventaire des valeurs de couverture. L’entreprise d’assurance présente un rapport à la FINMA dans les quatre mois qui suivent la fin de l’exercice.[^62]
+<sup>1</sup> Dans les trois mois qui suivent la fin de l’exercice, l’entreprise d’assurance communique à la société d’audit le débit calculé séparément pour chaque fortune liée à la fin de l’exercice, avec l’inventaire des valeurs de couverture. L’entreprise d’assurance présente un rapport à la FINMA dans les quatre mois qui suivent la fin de l’exercice.[^61]
 
 <sup>2</sup> Dans le même délai, les entreprises d’assurance ayant leur siège en Suisse présentent à la FINMA un rapport supplémentaire pour chaque portefeuille d’assurance étranger pour lequel elle doit constituer des sûretés à l’étranger.
 
@@ -700,12 +700,12 @@ Constitue un portefeuille d’assurance étranger selon l’art. 17, al. 2, LSA 
 
 <sup>2</sup> Si elle constate un découvert, l’entreprise d’assurance complète la fortune liée sans retard. Si des circonstances spéciales le justifient, la FINMA peut accorder un délai.
 
-###### Art. 75[^63] Prêt de valeurs mobilières et opérations de mise ou de prise en pension
+###### Art. 75[^62] Prêt de valeurs mobilières et opérations de mise ou de prise en pension
 
-La FINMA édicte des prescriptions concernant le prêt de valeurs mobilières (*secur**i**ties lending*) et les opérations de mise ou de prise en pension (*repo, reverse repo*) effectués par les entreprises d’assurance, en particulier en ce qui concerne:
+La FINMA édicte des prescriptions concernant le prêt de valeurs mobilières (*securities lending*) et les opérations de mise ou de prise en pension (*repo, reverse repo*) effectués par les entreprises d’assurance, en particulier en ce qui concerne:
 
 - a. les modalités des sûretés;
-- b. le contenu des contrats; et
+- b. le contenu des contrats, et
 - c. leur volume.
 
 ### Section 2 Constitution
@@ -718,7 +718,7 @@ La FINMA édicte des prescriptions concernant le prêt de valeurs mobilières (*
 
 <sup>3</sup> On tendra à un rendement conforme au marché en application des principes de diversification adéquats et on veillera à ce que le besoin prévisible de liquidités soit assuré en tout temps.
 
-###### Art. 77[^64] Fortunes liées distinctes
+###### Art. 77[^63] Fortunes liées distinctes
 
 <sup>1</sup>
 
@@ -756,24 +756,24 @@ L’entreprise d’assurance dispose:
 
 Les biens suivants peuvent être affectés à la fortune liée:
 
-- a.[^65] le numéraire, notamment les avoirs en banque, les dépôts à terme et autres placements sur le marché monétaire;
+- a.[^64] le numéraire, notamment les avoirs en banque, les dépôts à terme et autres placements sur le marché monétaire;
 - b. les créances dont le montant est fixe, notamment les obligations et les emprunts à option, ainsi que les emprunts convertibles avec caractère d’obligations;
 - c. les produits de placement structurés, les créances titrisées et les dérivés de crédit;
 - d. d’autres reconnaissances de dette;
 - e. les actions, bons de jouissance, bons de participation, emprunts convertibles avec caractère d’actions, les parts de sociétés coopératives et les papiers-valeurs analogues, lorsqu’ils sont négociables sur un marché réglementé et à court terme;
 - f. les immeubles d’habitation et commerciaux situés en Suisse qui sont propriété de l’entreprise d’assurance, et les participations à des sociétés dont le but social vise uniquement l’acquisition et la vente, ainsi que la location et l’affermage de leurs propres immeubles (sociétés immobilières), si ces participations sont supérieures à 50 %;
 - g. les créances garanties par un gage sur un immeuble situé en Suisse;
-- h. les placements financiers alternatifs tels les *Hedge Funds* et la *Private Equ**i**ty*;
+- h. les placements financiers alternatifs tels les *Hedge Funds* et la *Private Equity*;
 - i. les instruments financiers dérivés utilisés à des fins de garantie et n’exerçant aucun effet de levier sur la fortune liée, si les sous-jacents sont affectés à la fortune liée à une valeur d’affectation tenant compte des variations du marché;
 - j. les participations à des placements collectifs et à des fonds à investisseur unique.
 
-<sup>2</sup> Dans certaines limites et à certaines conditions, les instruments financiers dérivés détenus aux fins de préparer des acquisitions, augmenter le revenu ou garantir des flux de paiement découlant des obligations techniques peuvent être affectés à la fortune liée. La FINMA définit les limites et les conditions.[^66]
+<sup>2</sup> Dans certaines limites et à certaines conditions, les instruments financiers dérivés détenus aux fins de préparer des acquisitions, augmenter le revenu ou garantir des flux de paiement découlant des obligations techniques peuvent être affectés à la fortune liée. La FINMA définit les limites et les conditions.[^65]
 
-<sup>3</sup> Sur demande, la FINMA peut autoriser l’entreprise d’assurance à affecter d’autres biens à la fortune liée pour autant que cela ne compromette pas la sécurité.[^67]
+<sup>3</sup> Sur demande, la FINMA peut autoriser l’entreprise d’assurance à affecter d’autres biens à la fortune liée pour autant que cela ne compromette pas la sécurité.[^66]
 
-###### Art. 80[^68]
+###### Art. 80[^67]
 
-###### Art. 81[^69] Biens admis pour les assurances vie liées à des participations
+###### Art. 81[^68] Biens admis pour les assurances vie liées à des participations
 
 <sup>1</sup> La fortune liée pour les droits des assurés découlant de contrats d’assurance dans les branches A2.1, A2.2, A2.3 et A6.1 doit être constituée des parts sous-jacentes aux contrats d’assurance.
 
@@ -790,7 +790,7 @@ La fortune liée pour les droits des assurés découlant de contrats d’assuran
 
 L’entreprise d’assurance peut prendre en compte pour la fortune liée des participations à des placements collectifs dans la mesure où:
 
-- a. ceux-ci sont soumis à une surveillance effective visant la protection des investisseurs; et
+- a. ceux-ci sont soumis à une surveillance effective visant la protection des investisseurs, et
 - b. les participations sont négociées sur un marché réglementé et liquide ou sont en tout temps négociables.
 
 <sup>2</sup>
@@ -800,7 +800,7 @@ Elle peut prendre en compte pour la fortune liée des participations à des fond
 - a. sont soumis à une surveillance effective;
 - b. sont détenus à 100 % par l’entreprise d’assurance;
 - c. garantissent en tout temps la mainmise sur les placements individuels du fonds;
-- d. effectuent des placements selon l’art. 79; et
+- d. effectuent des placements selon l’art. 79, et
 - e. remplissent les conditions de l’art. 87.
 
 <sup>3</sup> L’organisation des placements collectifs et des fonds à investisseur unique est réglée, en ce qui concerne les directives de placement et le règlement des compétences, ainsi que la détermination, l’achat et la reprise des parts, de manière que les intérêts des entreprises d’assurance participantes soient préservés.
@@ -819,7 +819,7 @@ La FINMA peut fixer des limites pour certaines catégories de placements.
 
 <sup>2</sup> Les biens affectés à la fortune liée doivent être libres de tout engagement. Les engagements de l’entreprise d’assurance ne peuvent être compensés par des créances appartenant à la fortune liée. L’art. 91, al. 3 (instruments financiers dérivés), est réservé.
 
-<sup>2bis</sup> La FINMA peut autoriser des dérogations pour autant que cela ne compromette pas la sécurité de la fortune liée.[^70]
+<sup>2bis</sup> La FINMA peut autoriser des dérogations pour autant que cela ne compromette pas la sécurité de la fortune liée.[^69]
 
 ###### Art. 85 Vérifications par la FINMA
 
@@ -857,11 +857,11 @@ La FINMA vérifie au moins une fois par an:
 
 <sup>2</sup> La conservation par des tiers n’est autorisée que si le dépositaire répond en Suisse envers l’entreprise d’assurance de l’exécution des obligations de garde.
 
-<sup>3</sup> La conservation par des tiers à l’étranger est autorisée si la primauté de la fortune liée au sens du droit suisse reste garantie.[^71]
+<sup>3</sup> La conservation par des tiers à l’étranger est autorisée si la primauté de la fortune liée au sens du droit suisse reste garantie.[^70]
 
-<sup>4</sup> La FINMA peut autoriser d’autres dérogations s’il existe des sûretés appropriées.[^72]
+<sup>4</sup> La FINMA peut autoriser d’autres dérogations s’il existe des sûretés appropriées.[^71]
 
-### Section 4 Evaluation des biens
+### Section 4 Évaluation des biens
 
 ###### Art. 88 Papiers-valeurs à intérêt fixe
 
@@ -869,9 +869,9 @@ La FINMA vérifie au moins une fois par an:
 
 <sup>2</sup> Lorsque la valeur de marché d’une obligation convertible est nettement supérieure à sa valeur nominale, la FINMA peut autoriser que l’obligation soit évaluée à sa valeur de marché. Les obligations qui doivent obligatoirement être converties en actions sont évaluées au maximum à leur valeur de marché.
 
-<sup>3</sup> Les produits structurés ou les combinaisons d’instruments financiers comparables à des papiers-valeurs à intérêt fixe peuvent être pris en compte au maximum à la valeur obtenue selon la méthode scientifique ou linéaire d’amortissement des coûts. La FINMA définit les limites et les conditions de leur prise en compte.[^73]
+<sup>3</sup> Les produits structurés ou les combinaisons d’instruments financiers comparables à des papiers-valeurs à intérêt fixe peuvent être pris en compte au maximum à la valeur obtenue selon la méthode scientifique ou linéaire d’amortissement des coûts. La FINMA définit les limites et les conditions de leur prise en compte.[^72]
 
-###### Art. 88a[^74] Intérêts courus
+###### Art. 88a[^73] Intérêts courus
 
 L’évaluation des placements tient compte également des intérêts courus.
 
@@ -895,7 +895,7 @@ L’évaluation des placements tient compte également des intérêts courus.
 
 <sup>3</sup> La compensation (netting) de toutes les opérations dérivées conclues dans un contrat cadre n’est autorisée que si un tel contrat cadre est conclu séparément pour chaque fortune liée. Les postes négatifs qui découleraient de tels accords de compensation sont déduits de la fortune liée. L’autorité peut édicter des règles concernant le contenu des contrats cadres.
 
-###### Art. 91a[^75] Constitution de sûretés
+###### Art. 91a[^74] Constitution de sûretés
 
 <sup>1</sup> Lors de la conclusion d’opérations sur dérivés, la constitution de sûretés par prélèvement sur la fortune liée est autorisée. Cette disposition est valable tant pour le dépôt de marge initial que pour les dépôts supplémentaires.
 
@@ -903,7 +903,7 @@ L’évaluation des placements tient compte également des intérêts courus.
 
 La constitution de sûretés peut prendre la forme d’un droit de gage régulier ou d’un droit de gage irrégulier selon le droit suisse ou selon un droit comparable au droit suisse, pour autant:
 
-- a. que le dépôt de marge initial ait lieu auprès d’un tiers indépendant sous ségrégation complète; et
+- a. que le dépôt de marge initial ait lieu auprès d’un tiers indépendant sous ségrégation complète, et
 - b. que le contrat garantisse qu’en cas de faillite, le dépôt de marge initial ne peut servir à chacune des parties contractantes qu’à compenser par des créances ouvertes vis-à-vis de l’assureur des opérations sur dérivés effectuées par lui par l’intermédiaire de la contrepartie centrale ou du *clearing broker*.
 
 <sup>3</sup> La FINMA règle les détails concernant l’affectation et la prise en compte de ces biens. Elle peut limiter la constitution de sûretés ou autoriser des dérogations pour de justes motifs.
@@ -920,7 +920,7 @@ La constitution de sûretés peut prendre la forme d’un droit de gage régulie
 
 <sup>2</sup> Les autres biens, y compris les créances garanties par un gage immobilier et les dépôts à terme, sont évalués compte tenu de leur sûreté et de leur rendement, à une somme qui ne peut toutefois dépasser leur valeur nominale.
 
-###### Art. 93a[^76] Placements servant à garantir les contrats liés à des participations
+###### Art. 93a[^75] Placements servant à garantir les contrats liés à des participations
 
 Les placements qui servent à garantir les engagements découlant de contrats d’assurance dans les branches d’assurance A2, A6.1 et A6.2 sont évalués jusqu’à concurrence de leur valeur de marché.
 
@@ -956,14 +956,14 @@ La gestion des risques comporte notamment:
 - a. la détermination et l’examen régulier, par les organes de l’entreprise d’assurance, des stratégies et des mesures concernant tous les risques encourus;
 - b. une politique de couverture tenant compte des effets de la stratégie d’entreprise et comprenant une dotation en capital adéquate;
 - c. des procédures adéquates garantissant que la surveillance des risques est intégrée dans l’organisation d’entreprise;
-- d.[^77] l’identification, la surveillance, la quantification et le pilotage de tous les risques importants;
+- d.[^76] l’identification, la surveillance, la quantification et le pilotage de tous les risques importants;
 - e. un système de rapports internes pour déterminer, évaluer et contrôler les risques et les concentrations de risques, ainsi que les processus qui leur sont liés.
 
-<sup>3</sup> Les mécanismes de contrôle internes comprennent une fonction et des processus de compliance efficaces. Ils garantissent dans leur globalité le respect des règles de droit et des directives internes.[^78]
+<sup>3</sup> Les mécanismes de contrôle internes comprennent une fonction et des processus de compliance efficaces. Ils garantissent dans leur globalité le respect des règles de droit et des directives internes.[^77]
 
-<sup>4</sup> Les fonctions de gestion des risques et de compliance doivent être indépendantes. Elles doivent être en adéquation avec la taille de l’entreprise d’assurance, la complexité de ses affaires et de son organisation et les risques qu’elle encourt.[^79]
+<sup>4</sup> Les fonctions de gestion des risques et de compliance doivent être indépendantes. Elles doivent être en adéquation avec la taille de l’entreprise d’assurance, la complexité de ses affaires et de son organisation et les risques qu’elle encourt.[^78]
 
-###### Art. 96a[^80] Evaluation interne des risques et des besoins en capital
+###### Art. 96a[^79] Évaluation interne des risques et des besoins en capital
 
 <sup>1</sup>
 
@@ -1003,11 +1003,11 @@ Cette documentation couvre notamment les points suivants:
 
 <sup>3</sup> Elle peut remettre des questionnaires facilitant l’auto-évaluation. Une fois remplis et signés par la direction, ces documents lui sont retournés dans les trois mois suivant le bouclement annuel.
 
-<sup>4</sup> Si l’évaluation montre que certains risques pourraient conduire à une solvabilité insuffisante, la FINMA peut notamment intensifier ses contrôles auprès de l’entreprise d’assurance.[^81]
+<sup>4</sup> Si l’évaluation montre que certains risques pourraient conduire à une solvabilité insuffisante, la FINMA peut notamment intensifier ses contrôles auprès de l’entreprise d’assurance.[^80]
 
 <sup>5</sup> L’entreprise d’assurance rassemble et analyse les données relatives aux dommages survenus suite à la réalisation des risques opérationnels.
 
-###### Art. 98a[^82] Exigences en matière de liquidités
+###### Art. 98a[^81] Exigences en matière de liquidités
 
 <sup>1</sup> L’entreprise d’assurance doit disposer à tout moment de liquidités suffisantes pour être capable d’assumer ses engagements financiers, y compris en situation de crise (exigences quantitatives en matière de liquidités).
 
@@ -1092,17 +1092,17 @@ L’entreprise d’assurance adresse une fois par an à la FINMA un rapport sur 
 
 <sup>2</sup> Concernant les participations à des fonds à investisseur unique selon l’art. 82, al. 2, les dispositions du présent article s’appliquent aux placements directs de la fortune du fonds.
 
-<sup>3</sup> …[^83]
+<sup>3</sup> …[^82]
 
 <sup>4</sup> Avec l’autorisation de la FINMA, l’entreprise d’assurance peut estimer les papiers-valeurs concernant les domaines d’activité à l’étranger selon les prescriptions du droit de la surveillance des pays concernés.
 
-<sup>5</sup> Les placements qui servent à garantir des contrats d’assurance conclus dans les branches d’assurance A2, A6.1 et A6.2 figurent dans le bilan à la valeur du marché.[^84]
+<sup>5</sup> Les placements qui servent à garantir des contrats d’assurance conclus dans les branches d’assurance A2, A6.1 et A6.2 figurent dans le bilan à la valeur du marché.[^83]
 
 <sup>6</sup>
 
 Les instruments financiers dérivés ouverts à la date du bilan peuvent:
 
-- a. être pris en considération pour l’évaluation des sous-jacents, en se fondant sur des hypothèses prudentes; ou
+- a. être pris en considération pour l’évaluation des sous-jacents, en se fondant sur des hypothèses prudentes, ou
 - b. figurer de façon indépendante dans le bilan. Dans ce cas, ils sont évalués en se fondant sur des hypothèses prudentes, mais au maximum à la valeur du marché. Pour les instruments financiers dérivés qui n’ont pas de valeur du marché, l’évaluation ne peut excéder celle calculée sur la base de modèles d’évaluation reconnus.
 
 ###### Art. 111 Risques lors de l’évaluation des papiers-valeurs
@@ -1113,7 +1113,7 @@ Les instruments financiers dérivés ouverts à la date du bilan peuvent:
 
 <sup>3</sup> Les valeurs calculées selon l’art. 110, al. 6 sont corrigées de façon appropriée en fonction du risque, en particulier en ce qui concerne la négociabilité, les frais d’annulation et d’exécution, le risque de crédit ou l’importance des positions propres par rapport au volume du marché.
 
-###### Art. 111a[^85] Rapport sur la situation financière
+###### Art. 111a[^84] Rapport sur la situation financière
 
 <sup>1</sup> Les entreprises d’assurance publient au moins une fois par an un rapport relatif à leur situation financière dans le cadre du compte rendu en matière de surveillance.
 
@@ -1135,20 +1135,20 @@ Ce rapport contient des informations quantitatives et qualitatives et décrit en
 
 <sup>5</sup> La FINMA règle les détails. Elle peut notamment prévoir des dérogations à l’obligation de publication.
 
-###### Art. 111b[^86] Structure minimale des comptes annuels
+###### Art. 111b[^85] Structure minimale des comptes annuels
 
 <sup>1</sup> La FINMA édicte les dispositions d’exécution concernant la structure minimale des comptes annuels.
 
 <sup>2</sup>
 
-Elle peut prévoir des dérogations aux art. 959*a*, al. 1 et 2, 959*b*, al. 2 et 3, et 959*c*, al. 1 et 2, du code des obligations[^87] pour autant que les particularités de l’activité d’assurance le requièrent. La structure minimale doit en particulier:
+Elle peut prévoir des dérogations aux art. 959*a*, al. 1 et 2, 959*b*, al. 2 et 3, et 959*c*, al. 1 et 2, du code des obligations[^86] pour autant que les particularités de l’activité d’assurance le requièrent. La structure minimale doit en particulier:
 
 - a. contenir une présentation normalisée du bilan et du compte de résultat;
 - b. permettre une comparaison des placements avec les provisions techniques correspondantes.
 
 ## Chapitre 5 …
 
-###### Art. 112 à 116[^88]
+###### Art. 112 à 116[^87]
 
 ## Chapitre 6 Autres principes régissant l’exercice de l’activité d’assurance
 
@@ -1162,7 +1162,7 @@ Constituent des abus au sens de l’art. 46, al. 1, let. f, LSA les préjudices 
 - b. l’utilisation de dispositions contractuelles violant des normes impératives de la loi sur le contrat d’assurance ou des normes impératives d’autres actes législatifs applicables au contrat;
 - c. l’utilisation de dispositions contractuelles qui prévoient une répartition des droits et des obligations s’écartant fortement de la nature du contrat.
 
-<sup>2</sup> Constitue également un abus le préjudice porté à une personne assurée ou à un ayant droit par une inégalité de traitement importante et juridiquement ou actuariellement injustifiable.[^89]
+<sup>2</sup> Constitue également un abus le préjudice porté à une personne assurée ou à un ayant droit par une inégalité de traitement importante et juridiquement ou actuariellement injustifiable.[^88]
 
 ###### Art. 118 Prestations d’assurance avec délai d’attente
 
@@ -1190,7 +1190,7 @@ La montant total des dépôts de primes que l’entreprise d’assurance gère p
 
 <sup>1</sup> Lorsque des contrats d’assurance sur la vie comportent une garantie d’intérêt, le taux d’intérêt technique utilisé pour la tarification en dehors de la prévoyance professionnelle ne peut dépasser 60 % de la moyenne roulante sur dix ans du taux d’intérêt de référence. La FINMA fixe le taux d’intérêt de référence.
 
-<sup>2</sup> Dans les cas justifiés, la FINMA peut modifier cette limite.[^90]
+<sup>2</sup> Dans les cas justifiés, la FINMA peut modifier cette limite.[^89]
 
 <sup>3</sup> Si l’entreprise d’assurance donne des garanties dont la tarification repose sur des bases liées au marché des capitaux autres que des taux d’intérêt techniques, elle doit fixer ces bases prudemment et en fonction de la garantie.
 
@@ -1222,9 +1222,9 @@ L’entreprise d’assurance peut utiliser des méthodes de calcul de primes, qu
 
 Lorsqu’une entreprise d’assurance exploite l’assurance-invalidité dans le cadre de l’assurance sur la vie, les dispositions applicables à l’assurance sur la vie s’appliquent également à l’assurance-invalidité.
 
-###### Art. 125a[^91] Assurance vie liée à des participations
+###### Art. 125a[^90] Assurance vie liée à des participations
 
-Les contrats d’assurance dans les branches A2.1, A2.2, A2.3 et A6.1 doivent être liés à des placements collectifs ouverts régis par la loi du 23 juin 2006 sur les placements collectifs de capitaux[^92].
+Les contrats d’assurance dans les branches A2.1, A2.2, A2.3 et A6.1 doivent être liés à des placements collectifs ouverts régis par la loi du 23 juin 2006 sur les placements collectifs de capitaux[^91].
 
 ###### Art. 126 Garantie d’assurabilité
 
@@ -1252,12 +1252,12 @@ Lorsqu’elle accorde une garantie d’assurabilité, l’entreprise d’assuran
 Les valeurs de règlement sont approuvées aux conditions suivantes:
 
 - a. elles sont équitables;
-- b.[^93] elles sont déterminées en fonction des provisions mathématiques d’inventaire calculées avec les bases techniques du contrat d’assurance correspondant;
-- c.[^94] des déductions des provisions mathématiques d’inventaire ne sont autorisées que pour le risque d’intérêt et pour les frais d’acquisition non amortis;
+- b.[^92] elles sont déterminées en fonction des provisions mathématiques d’inventaire calculées avec les bases techniques du contrat d’assurance correspondant;
+- c.[^93] des déductions des provisions mathématiques d’inventaire ne sont autorisées que pour le risque d’intérêt et pour les frais d’acquisition non amortis;
 - d. l’assurance réduite est de même nature que l’assurance sur la vie initiale; si l’entreprise d’assurance s’écarte de cette règle, elle doit le justifier;
 - e. le taux de zillmérisation à la base de la déduction pour frais d’acquisition non amortis ne peut excéder les pourcentages fixés par la FINMA. Ces pourcentages tiennent compte des différences entre les couvertures contractuelles;
 - f. la FINMA communique de manière appropriée les pourcentages selon la let. e et la base ayant servi à leur calcul;
-- g.[^95] le total des déductions pour risque d’intérêt et pour frais d’acquisition non amortis ne doit pas être supérieur au tiers des provisions mathématiques d’inventaire si le preneur d’assurance a payé les primes pendant trois ans au moins.
+- g.[^94] le total des déductions pour risque d’intérêt et pour frais d’acquisition non amortis ne doit pas être supérieur au tiers des provisions mathématiques d’inventaire si le preneur d’assurance a payé les primes pendant trois ans au moins.
 
 <sup>3</sup> Pour son approbation, la FINMA peut se fonder sur un rapport de l’actuaire responsable.
 
@@ -1370,7 +1370,7 @@ Le contrat d’assurance collectif et les contrats individuels qui lui sont lié
 L’entreprise d’assurance transmet aux preneurs d’assurance, dans les cinq mois qui suivent la date du bilan:
 
 - a. la comptabilité des assurances de prévoyance professionnelle;
-- b. les indications concernant l’attribution au fonds d’excédents et la distribution des parts excédents; et
+- b. les indications concernant l’attribution au fonds d’excédents et la distribution des parts excédents, et
 - c. toutes les autres informations nécessaires aux preneurs d’assurance pour remplir leurs obligations légales d’information.
 
 ### Section 2 Participation aux excédents
@@ -1408,7 +1408,7 @@ Le processus d’épargne comprend:
 Le processus de risque comprend:
 
 - a. le paiement des prestations en cas de décès et leur liquidation, sous forme de prestations en capital, de rentes de veuves, de veufs et d’orphelins;
-- b. le paiement de prestations en cas d’invalidité et leur liquidation, sous forme de capital, de rentes, de rentes d’enfants d’invalides et de libération du service des primes; et
+- b. le paiement de prestations en cas d’invalidité et leur liquidation, sous forme de capital, de rentes, de rentes d’enfants d’invalides et de libération du service des primes, et
 - c. la liquidation des expectatives liées à des rentes de vieillesse en cours et des rentes de survivants qui en résultent.
 
 <sup>2</sup> Le produit du processus de risque (composante risque) correspond aux primes de risque échues.
@@ -1441,7 +1441,7 @@ Le processus de risque comprend:
 
 <sup>2</sup>
 
-Si la composante épargne atteint 6 % ou plus de la réserve mathématique et que le taux minimum prévu à l’art. 15 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^96] correspond à deux tiers ou moins de ce taux en pour-cent, les excédents sont répartis de la manière suivante:
+Si la composante épargne atteint 6 % ou plus de la réserve mathématique et que le taux minimum prévu à l’art. 15 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^95] correspond à deux tiers ou moins de ce taux en pour-cent, les excédents sont répartis de la manière suivante:
 
 - a. le produit net du rendement des capitaux de la marge de solvabilité en faveur de l’entreprise d’assurance;
 - b. 90 % du résultat en faveur des preneurs d’assurance et 10 % en faveur de l’entreprise d’assurance. Par résultat, on entend le solde total positif selon l’art. 149, al. 1 et 3, déduction faite des montants prévus par le plan d’exploitation pour la constitution de provisions, selon l’art. 149, al. 1, let. a.
@@ -1506,11 +1506,11 @@ Si le solde global est négatif, les mesures suivantes sont prises l’une aprè
 
 <sup>1</sup> Les parts d’excédents accumulées dans le fonds d’excédents sont distribuées selon des méthodes actuarielles reconnues, mais au maximum à concurrence des deux tiers du fonds d’excédents par année.
 
-<sup>2</sup> Les parts d’excédents sont distribuées aux institutions de prévoyance en fonction de la part à la réserve mathématique, du cours des sinistres pour les risques assurés et des dépenses de gestion causées, tout en tenant compte de l’art. 68*a* LPP[^97].
+<sup>2</sup> Les parts d’excédents sont distribuées aux institutions de prévoyance en fonction de la part à la réserve mathématique, du cours des sinistres pour les risques assurés et des dépenses de gestion causées, tout en tenant compte de l’art. 68*a* LPP[^96].
 
 <sup>3</sup> Pour des motifs particuliers, la FINMA peut prononcer des dérogations à la règle des deux tiers selon l’al. 1.
 
-###### Art. 154[^98]
+###### Art. 154[^97]
 
 ## Chapitre 4 Assurance-maladie et assurance-accidents
 
@@ -1544,11 +1544,11 @@ Pour l’assurance individuelle ou collective d’enfants en cas d’accidents, 
 
 Lorsqu’une entreprise d’assurance exploite l’assurance-invalidité dans le cadre de l’assurance-maladie et accidents, les dispositions applicables à l’assurance-maladie et accidents s’appliquent également à l’assurance-invalidité.
 
-###### Art. 160a[^99] Coordination entre autorités de surveillance
+###### Art. 160a[^98] Coordination entre autorités de surveillance
 
 <sup>1</sup>
 
-La FINMA et l’autorité de surveillance au sens de la LSAMal[^100] coordonnent leurs activités de surveillance lorsque la pratique d’une assurance au sens de l’art. 2, al. 2, LSAMal a ou peut avoir une influence sur l’assurance-maladie sociale. Ont une influence sur l’assurance-maladie sociale notamment:
+La FINMA et l’autorité de surveillance au sens de la LSAMal[^99] coordonnent leurs activités de surveillance lorsque la pratique d’une assurance au sens de l’art. 2, al. 2, LSAMal a ou peut avoir une influence sur l’assurance-maladie sociale. Ont une influence sur l’assurance-maladie sociale notamment:
 
 - a. des fonds propres insuffisants;
 - b. des provisions insuffisantes;
@@ -1672,7 +1672,7 @@ Ne font pas l’objet de l’assurance combinée incendie et dommages dus à des
 - d. aux chemins de fer de montagne, funiculaires, téléphériques, téléskis, lignes électriques aériennes et pylônes (à l’exclusion du réseau local);
 - e. aux choses se trouvant sur des chantiers de construction;
 - f. aux serres, ainsi qu’aux vitrages et plantes de couche;
-- g. aux installations nucléaires selon l’art. 3, let. d, de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire[^101].
+- g. aux installations nucléaires selon l’art. 3, let. d, de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire[^100].
 
 <sup>2</sup> Est réputé chantier de construction l’ensemble du terrain sur lequel se trouvent des valeurs mobilières ayant un rapport avec un ouvrage, même si les travaux n’ont pas encore commencé ou sont déjà terminés.
 
@@ -1699,7 +1699,7 @@ Sont exclus de l’assurance des dommages dus à des événements naturels:
 - a. les dommages causés par la pression de la neige et qui touchent seulement des tuiles ou autres matériaux de couverture, des cheminées, des chenaux ou des tuyaux d’écoulement;
 - b. les dommages dus aux tempêtes et à l’eau que subissent les bateaux lorsqu’ils se trouvent sur l’eau.
 
-###### Art. 175[^102] Franchise
+###### Art. 175[^101] Franchise
 
 <sup>1</sup>
 
@@ -1719,7 +1719,7 @@ L’ayant droit supporte les franchises suivantes:
 
 <sup>1</sup> Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en Suisse ont à verser en raison d’un événement assuré à un seul preneur d’assurance dépassent 25 millions de francs, ces indemnités seront alors réduites à ce montant. Une réduction plus importante selon l’al. 2 demeure réservée.
 
-<sup>2</sup> Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en Suisse ont à verser en raison d’un événement assuré dépassent 1 milliard de francs, les indemnités revenant aux différents ayants droit seront réduites de sorte qu’elles ne dépassent pas ensemble ce montant.[^103]
+<sup>2</sup> Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en Suisse ont à verser en raison d’un événement assuré dépassent 1 milliard de francs, les indemnités revenant aux différents ayants droit seront réduites de sorte qu’elles ne dépassent pas ensemble ce montant.[^102]
 
 <sup>3</sup> Les indemnités pour meubles et immeubles ne sont pas additionnées.
 
@@ -1780,7 +1780,7 @@ L’intermédiaire d’assurance n’est pas soumis à l’obligation de se fair
 - a. si ses commissions proviennent en majorité d’une ou de deux entreprises d’assurance au cours d’une année civile;
 - b. si les dédommagements ou autres avantages pécuniaires qu’il reçoit d’une entreprise d’assurance ne correspondent pas à la rémunération usuelle de l’intermédiation en assurance et sont ainsi de nature à entamer son indépendance;
 - c. si des accords de collaboration ou autres arrangements qu’il a conclus avec une entreprise d’assurance entament sa liberté de choisir une entreprise d’assurance;
-- d. s’il possède directement ou indirectement une participation s’élevant à plus de 10 % du capital d’une entreprise d’assurance; ou
+- d. s’il possède directement ou indirectement une participation s’élevant à plus de 10 % du capital d’une entreprise d’assurance, ou
 - e. s’il exerce une fonction dirigeante dans une entreprise d’assurance ou peut exercer d’une autre manière une influence sur la marche des affaires de l’entreprise d’assurance.
 
 <sup>2</sup>
@@ -1805,7 +1805,7 @@ L’intermédiaire d’assurance n’est pas non plus soumis à l’obligation d
 L’intermédiaire doit remplir les conditions personnelles suivantes:
 
 - a. il a l’exercice des droits civils;
-- b. il n’existe aucune condamnation pénale pour des faits qui ne sont pas compatibles avec l’activité d’intermédiaire et dont l’inscription au casier judiciaire n’est pas biffée;
+- b.[^103] l’extrait du casier judiciaire destiné aux particuliers ou, s’il a son domicile à l’étranger, une attestation équivalente des autorités étrangères ne comporte aucune condamnation pénale pour des faits qui ne sont pas compatibles avec l’activité d’intermédiaire;
 - c.[^104] il n’existe à son encontre aucun acte de défaut de biens lié à un comportement incompatible avec l’activité d’intermédiaire d’assurance.
 
 ###### Art. 186 Sûretés financières
@@ -1814,7 +1814,7 @@ L’intermédiaire doit remplir les conditions personnelles suivantes:
 
 <sup>2</sup> Il est délié de cette obligation si un tiers a conclu une assurance de responsabilité civile professionnelle qui l’inclut dans la couverture.
 
-<sup>3</sup> A la place d’un contrat d’assurance de responsabilité civile professionnelle, il peut fournir une sûreté financière équivalente. La FINMA décide dans chaque cas si la sûreté financière peut être considérée comme équivalente.
+<sup>3</sup> À la place d’un contrat d’assurance de responsabilité civile professionnelle, il peut fournir une sûreté financière équivalente. La FINMA décide dans chaque cas si la sûreté financière peut être considérée comme équivalente.
 
 <sup>4</sup> La personne qui souhaite s’inscrire au registre en tant qu’intermédiaire aussi bien selon l’art. 43, al. 1, que selon l’art. 43, al. 2, LSA, doit prouver l’existence des sûretés financières requises pour les deux formes d’intermédiation.
 
@@ -1854,8 +1854,8 @@ Les intermédiaires inscrits communiquent les modifications suivantes à la FINM
 - f. le changement de l’entreprise d’assurance pour qui l’intermédiaire au sens de l’art. 43, al. 2, LSA conclut des contrats;
 - g. le changement de l’entreprise d’intermédiation pour laquelle l’intermédiaire exerce son activité;
 - h. un changement d’adresse;
-- i.[^105] une condamnation pénale inscrite au casier judiciaire pour l’une des infractions contre le patrimoine visées aux art. 137 à 172<sup>ter</sup> CP;
-- k.[^106] un acte de défaut de biens.
+- i.[^105] une condamnation pénale inscrite au casier judiciaire informatique VOSTRA pour l’une des infractions contre le patrimoine visées aux art. 137 à 172<sup>ter</sup> du code pénal[^106];
+- k.[^107] un acte de défaut de biens.
 
 <sup>2</sup> L’entreprise d’assurance avec laquelle l’intermédiaire a conclu une assurance de responsabilité civile professionnelle en vertu de l’art. 186, al. 1, doit informer immédiatement la FINMA lorsque cette assurance est suspendue ou supprimée. Il en est de même lorsque la couverture descend en dessous du minimum prescrit.
 
@@ -1885,7 +1885,7 @@ Si des changements surviennent dans les informations données aux assurés selon
 
 <sup>1</sup> Chaque année, dans les trois mois suivant la clôture des comptes, le groupe d’assurance remet à la FINMA un organigramme du groupe complet, dans lequel figurent toutes les entreprises du groupe. La FINMA peut exiger la remise de ce document à intervalles plus rapprochés.
 
-<sup>2</sup> Le groupe d’assurance annonce à la FINMA toute intention de l’une de ses entreprises de créer, d’acquérir ou de vendre une participation importante.[^107]
+<sup>2</sup> Le groupe d’assurance annonce à la FINMA toute intention de l’une de ses entreprises de créer, d’acquérir ou de vendre une participation importante.[^108]
 
 <sup>3</sup> La FINMA détermine dans les cas particuliers ce qu’il faut entendre par une participation importante, en se fondant sur la taille et la complexité du groupe d’assurance.
 
@@ -1900,14 +1900,14 @@ Les transactions internes sont les opérations par lesquelles des entreprises su
 - c. les opérations et transactions concernant des biens mentionnés à l’art. 37, al. 2, let. d;
 - d. les placements de capitaux;
 - e. les opérations de réassurance;
-- f. les conventions de répartition des coûts; et
+- f. les conventions de répartition des coûts, et
 - g. les autres opérations de transfert de risques.
 
 <sup>2</sup> Sont réputées importantes, les transactions internes qui modifient, ou modifieront encore, sensiblement la situation financière du groupe d’assurance ou de l’une de ses entreprises, et qui excèdent les valeurs minimales fixées par la FINMA.
 
 ###### Art. 194 Surveillance des transactions internes
 
-<sup>1</sup> Le groupe d’assurance communique à la FINMA toutes les transactions internes importantes avant qu’elles ne déploient leurs effets juridiques. En outre, il remet chaque année, dans les trois mois qui suivent la fin de l’exercice, un rapport à la FINMA sur l’état de ces transactions. La FINMA peut exiger un rapport à intervalles plus rapprochés.[^108]
+<sup>1</sup> Le groupe d’assurance communique à la FINMA toutes les transactions internes importantes avant qu’elles ne déploient leurs effets juridiques. En outre, il remet chaque année, dans les trois mois qui suivent la fin de l’exercice, un rapport à la FINMA sur l’état de ces transactions. La FINMA peut exiger un rapport à intervalles plus rapprochés.[^109]
 
 <sup>2</sup> L’al. 1 s’applique également lorsque les transactions internes sont réalisées par des personnes physiques ou morales extérieures au groupe d’assurance, en vue de soutenir les entreprises du groupe.
 
@@ -1915,7 +1915,7 @@ Les transactions internes sont les opérations par lesquelles des entreprises su
 
 ### Section 2 Gestion des risques
 
-###### Art. 195[^109] But et contenu
+###### Art. 195[^110] But et contenu
 
 <sup>1</sup> Les art. 96, 96*a*, 98 et 98*a* s’appliquent par analogie au but et au contenu de la gestion des risques.
 
@@ -1927,15 +1927,15 @@ Les transactions internes sont les opérations par lesquelles des entreprises su
 
 <sup>2</sup> Pour le reste, l’art. 97 s’applique par analogie.
 
-###### Art. 197[^110]
+###### Art. 197[^111]
 
 ### Section 3 Solvabilité
 
-###### Art. 198[^111] Evaluation et compte rendu
+###### Art. 198[^112] Évaluation et compte rendu
 
 L’évaluation de la solvabilité des groupes d’assurance et le compte rendu correspondant s’effectuent par analogie avec les art. 41 à 53*a* relatifs au test suisse de solvabilité (SST de groupe).
 
-###### Art. 198a[^112] SST de groupe consolidé
+###### Art. 198a[^113] SST de groupe consolidé
 
 <sup>1</sup> Le groupe d’assurance évalue sa solvabilité au moyen d’un SST de groupe consolidé. Ce dernier est fondé sur un bilan consolidé proche du marché pour déterminer le capital porteur de risques et le capital cible.
 
@@ -1946,7 +1946,7 @@ La FINMA peut:
 - a. édicter des dispositions qui tiennent compte de la disponibilité et de la transmissibilité du capital au sein du groupe d’assurance;
 - b. ordonner d’augmenter le capital cible ou de réduire le capital porteur de risques si la fongibilité est fortement restreinte et que le modèle n’en tient pas suffisamment compte.
 
-###### Art. 198b[^113] SST de groupe granulaire
+###### Art. 198b[^114] SST de groupe granulaire
 
 <sup>1</sup> Le groupe d’assurance peut, avec l’approbation de la FINMA, évaluer sa solvabilité au moyen d’un SST de groupe granulaire.
 
@@ -1956,26 +1956,26 @@ La FINMA peut:
 
 <sup>4</sup> La FINMA peut accorder à un groupe d’assurance des simplifications concernant le SST de groupe granulaire, par exemple le regroupement de plusieurs entités juridiques dans une entité virtuelle (*cluster*).
 
-###### Art. 198c[^114] Respect des exigences
+###### Art. 198c[^115] Respect des exigences
 
 Un groupe d’assurance répond aux exigences en matière de solvabilité:
 
-- a. s’il satisfait aux exigences du SST de groupe consolidé; ou
+- a. s’il satisfait aux exigences du SST de groupe consolidé, ou
 - b. s’il satisfait aux exigences du SST de groupe granulaire approuvé par la FINMA.
 
-###### Art. 199 à 202[^115]
+###### Art. 199 à 202[^116]
 
 ###### Art. 203 Vérification externe
 
-<sup>1</sup> Le groupe d’assurance mandate une société d’audit[^116]. Celui-ci vérifie annuellement que le groupe d’assurance respecte les obligations contenues dans la présente ordonnance et qu’il applique les processus de contrôle de risques décrits dans la documentation visée à l’art. 196. Il rédige à ce sujet un rapport à l’attention de la FINMA.
+<sup>1</sup> Le groupe d’assurance mandate une société d’audit[^117]. Celui-ci vérifie annuellement que le groupe d’assurance respecte les obligations contenues dans la présente ordonnance et qu’il applique les processus de contrôle de risques décrits dans la documentation visée à l’art. 196. Il rédige à ce sujet un rapport à l’attention de la FINMA.
 
 <sup>2</sup> La FINMA fixe des directives pour la vérification. Elle peut autoriser qu’une tierce personne, qualifiée et indépendante, effectue la vérification.
 
-###### Art. 203a[^117] Rapport sur la situation financière
+###### Art. 203a[^118] Rapport sur la situation financière
 
 L’art. 111*a* s’applique par analogie aux groupes d’assurance. Pour décrire la solvabilité, il est possible de recourir au SST de groupe consolidé.
 
-### Section 4[^118] Faillite
+### Section 4[^119] Faillite
 
 ###### Art. 203b
 
@@ -1983,7 +1983,7 @@ Les fonctions d’une société du groupe sont significatives pour les activité
 
 ## Chapitre 2 Conglomérats d’assurance
 
-###### Art. 204[^119] Dispositions applicables
+###### Art. 204[^120] Dispositions applicables
 
 Les art. 191 à 203*a* relatifs aux groupes d’assurance s’appliquent par analogie aux conglomérats d’assurance.
 
@@ -1991,29 +1991,29 @@ Les art. 191 à 203*a* relatifs aux groupes d’assurance s’appliquent par ana
 
 <sup>1</sup> Les entreprises sont réparties entre le secteur assurance et le secteur financier en fonction de leur activité principale et du secteur auquel elles offrent leurs prestations. Lorsqu’une entreprise ne peut être clairement attribuée à l’un ou l’autre des secteurs, elle est intégrée au secteur assurances.
 
-<sup>2</sup> …[^120]
+<sup>2</sup> …[^121]
 
-###### Art. 206[^121]
+###### Art. 206[^122]
 
-###### Art. 206a[^122] Faillite
+###### Art. 206a[^123] Faillite
 
 Les fonctions d’une société du conglomérat sont significatives pour les activités soumises à autorisation lorsqu’elles sont nécessaires à la poursuite de processus opérationnels importants, notamment dans la sélection des risques, la gestion du portefeuille, la liquidation des sinistres et la comptabilité, les ressources humaines, les technologies de l’information ainsi que le placement des capitaux.
 
 # Titre 9 …
 
-###### Art. 207 et 208[^123]
+###### Art. 207 et 208[^124]
 
-###### Art. 209 à 214[^124]
+###### Art. 209 à 214[^125]
 
 # Titre 10 …
 
-###### Art. 215[^125]
+###### Art. 215[^126]
 
 # Titre 11 Dispositions transitoires et finales
 
 ###### Art. 216 Dispositions transitoires
 
-<sup>1</sup> et <sup>2</sup> …[^126]
+<sup>1</sup> et <sup>2</sup> …[^127]
 
 <sup>3</sup> D’éventuelles réserves d’évaluation selon l’art. 37, al. 2, let. c, constituées sur des papiers-valeurs à taux d’intérêt fixe peuvent être prises en compte pendant cinq dans les limites suivantes: ne peut être prise en compte pendant la période transitoire que la valeur la plus basse des réserves d’évaluation lors de la dernière clôture des comptes avant l’entrée en vigueur de la présente ordonnance ou de lors de l’évaluation suivante à la fin de l’exercice.
 
@@ -2021,25 +2021,25 @@ Les fonctions d’une société du conglomérat sont significatives pour les act
 
 Concernant le capital cible (art. 41 à 46) et le capital porteur de risques (art. 47 à 50), les dispositions suivantes s’appliquent:
 
-- [tab] a. à c.[^127] …
+- [tab] a. à c.[^128] …
 - d. elles constituent le capital porteur de risques en couverture du capital cible dans le délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance;
-- [tab] e. à h.[^128] …
+- [tab] e. à h.[^129] …
 
-<sup>5</sup> …[^129]
+<sup>5</sup> …[^130]
 
 <sup>6</sup> Au plus tard lors de la première information annuelle qui aura lieu après l’entrée en vigueur de la présente ordonnance en application de l’art. 130, let. e, l’entreprise d’assurance fournit aux preneurs d’assurance un avenant au contrat, contenant les détails de la participation aux excédents selon l’art. 130. Cet avenant doit correspondre aux données contenues dans le plan d’exploitation.
 
-<sup>7</sup> à <sup>9</sup> …[^130]
+<sup>7</sup> à <sup>9</sup> …[^131]
 
-<sup>10</sup> Les entreprises d’assurance qui ne sont pas autorisées à exploiter des affaires d’assurance sur la vie et qui, à la date de l’entrée en vigueur de la présente ordonnance, avaient inclus le paiement d’une indemnité de décès dans des couvertures d’assurance avec des prestations limitées en cas d’accident, de maladie ou d’invalidité, comme par exemple l’assurance par abonnement à un périodique, peuvent maintenir cet arrangement concernant l’indemnité de décès jusqu’à l’échéance du contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^131] est réservé.
+<sup>10</sup> Les entreprises d’assurance qui ne sont pas autorisées à exploiter des affaires d’assurance sur la vie et qui, à la date de l’entrée en vigueur de la présente ordonnance, avaient inclus le paiement d’une indemnité de décès dans des couvertures d’assurance avec des prestations limitées en cas d’accident, de maladie ou d’invalidité, comme par exemple l’assurance par abonnement à un périodique, peuvent maintenir cet arrangement concernant l’indemnité de décès jusqu’à l’échéance du contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^132] est réservé.
 
-<sup>11</sup> à <sup>15</sup> …[^132]
+<sup>11</sup> à <sup>15</sup> …[^133]
 
-<sup>16</sup> Les art. 175 et 176, al. 2, s’appliquent aux contrats d’assurance en cours au moment de l’entrée en vigueur de la modification du 18 octobre 2006 et à ceux qui sont conclus après cette date.[^133]
+<sup>16</sup> Les art. 175 et 176, al. 2, s’appliquent aux contrats d’assurance en cours au moment de l’entrée en vigueur de la modification du 18 octobre 2006 et à ceux qui sont conclus après cette date.[^134]
 
-###### Art. 216a[^134]
+###### Art. 216a[^135]
 
-###### Art. 216b[^135] Dispositions transitoires concernant la modification du 25 mars 2015
+###### Art. 216b[^136] Dispositions transitoires concernant la modification du 25 mars 2015
 
 <sup>1</sup> Les doubles fonctions au sens de l’art. 13, al. 1, doivent être éliminées dans les trois ans qui suivent l’entrée en vigueur de la modification du 25 mars 2015. Les dérogations au sens de l’art. 13, al. 3, accordées en vertu du droit actuel restent valables.
 
@@ -2051,17 +2051,17 @@ Concernant le capital cible (art. 41 à 46) et le capital porteur de risques (ar
 
 Les actes suivants sont abrogés:
 
-- 1. Arrêté du Conseil fédéral du 22 novembre 1978 concernant l’entrée en vigueur de la loi sur la surveillance des assurances et le maintien en vigueur de certains actes législatifs[^136];
-- 2. Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance[^137];
-- 3. Ordonnance du 11 septembre 1931 sur la surveillance des institutions d’assurance privées[^138];
-- 4. Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances[^139];
-- 5. Ordonnance du 3 décembre 1979 sur l’exercice d’activités étrangères à l’assurance par les institutions d’assurance privées[^140];
-- 6. Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle[^141];
-- 7. Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique[^142];
-- 8. Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des événements naturels[^143];
-- 9. Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie[^144];
-- 10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance sur la vie[^145];
-- 11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit[^146].
+- 1. Arrêté du Conseil fédéral du 22 novembre 1978 concernant l’entrée en vigueur de la loi sur la surveillance des assurances et le maintien en vigueur de certains actes législatifs[^137];
+- 2. Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance[^138];
+- 3. Ordonnance du 11 septembre 1931 sur la surveillance des institutions d’assurance privées[^139];
+- 4. Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances[^140];
+- 5. Ordonnance du 3 décembre 1979 sur l’exercice d’activités étrangères à l’assurance par les institutions d’assurance privées[^141];
+- 6. Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle[^142];
+- 7. Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique[^143];
+- 8. Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des événements naturels[^144];
+- 9. Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie[^145];
+- 10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance sur la vie[^146];
+- 11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit[^147].
 
 ###### Art. 218 Entrée en vigueur
 
@@ -2217,17 +2217,17 @@ Annexe 3
 
 (art. 48, al. 1)
 
-# Evaluation proche du marché
+# Évaluation proche du marché
 
 ## 1. Définition
 
-<sup>1</sup> Par valeur proche du marché, on entend la valeur de marché si elle existe («*Ma**r**king-to-Market*»).
+<sup>1</sup> Par valeur proche du marché, on entend la valeur de marché si elle existe («*Marking-to-Market*»).
 
 <sup>2</sup> S’il n’y a pas de valeur du marché disponible, la valeur proche du marché est déterminée sur la base d’un modèle correspondant («*Marking-to-Model*»).
 
 ## 2. Actifs
 
-<sup>1</sup> Lorsqu’il existe une valeur de marché sûre pour les actifs, celle-ci sert de base d’évaluation. Entrent notamment dans cette catégorie les espèces, les emprunts d’Etat et les actions cotées en bourse.
+<sup>1</sup> Lorsqu’il existe une valeur de marché sûre pour les actifs, celle-ci sert de base d’évaluation. Entrent notamment dans cette catégorie les espèces, les emprunts d’État et les actions cotées en bourse.
 
 <sup>2</sup> La FINMA règle l’évaluation des actifs dont la valeur de marché ne peut être que difficilement déterminée. La valeur du marché est éventuellement déduite des modèles se rapportant à des instruments financiers analogues, mais cotés en bourse (combinaison de «*Marking-to-Market*» et de «*Marking-to-Model*»).
 
@@ -2263,15 +2263,15 @@ Annexe 3
 [^4]: RS 0.961.514
 [^5]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^7]: Nouvelle expression selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Introduit par le ch. 6 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^7]: Nouvelle expression selon l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Introduit par l’annexe ch. 6 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 [^9]: RS 832.12
 [^10]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^13]: Nouvelle teneur selon le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
+[^13]: Nouvelle teneur selon l’annexe ch. II 11 de l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
 [^14]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^15]: Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+[^15]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^18]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
@@ -2316,90 +2316,91 @@ Annexe 3
 [^57]: Abrogés par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
 [^58]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^59]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^60]: RS 0.961.1
+[^60]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^62]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^63]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^64]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^65]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^67]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^68]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^66]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^67]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^69]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^70]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^71]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^72]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^73]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^74]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^75]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^76]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^77]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^78]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^79]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^80]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^82]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^83]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^81]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^82]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^84]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^85]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^86]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^87]: RS 220
-[^88]: Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
-[^90]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^91]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^92]: RS 951.31
+[^86]: RS 220
+[^87]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
+[^89]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^90]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^91]: RS 951.31
+[^92]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^93]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^94]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^95]: RS 831.40
 [^96]: RS 831.40
-[^97]: RS 831.40
-[^98]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^99]: Introduit par le ch. 6 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-[^100]: RS 832.12
-[^101]: RS 732.1
+[^97]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^98]: Introduit par l’annexe ch. 6 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^99]: RS 832.12
+[^100]: RS 732.1
+[^101]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
 [^102]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
+[^103]: Nouvelle teneur selon l’annexe 10 ch. II 31 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
 [^104]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^105]: Introduite par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^106]: Introduite par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^107]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^105]: Introduite par le ch. I de l’O du 25 mars 2015 (RO 2015 1147). Nouvelle teneur selon l’annexe 10 ch. II 31 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^106]: RS 311.0
+[^107]: Introduite par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^108]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^109]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^110]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^112]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^111]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^112]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^113]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^114]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^115]: Abrogés par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^116]: Nouvelle expression selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-[^117]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^118]: Introduit par le ch. 14 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^120]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^115]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^116]: Abrogés par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^117]: Nouvelle expression selon l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+[^118]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^119]: Introduit par l’annexe 1 ch. 14 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^120]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^121]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^122]: Introduit par le ch. 14 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-[^123]: Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^124]: Abrogés par l’art. 38 al. 2 de l’O du 15 oct. 2008 sur les émoluments et les taxes de la FINMA, avec effet au 1er janv. 2009 (RO 2008 5343).
-[^125]: Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^126]: Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^127]: Abrogées par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^128]: Abrogées par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^129]: Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^130]: Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^131]: RS 832.102
-[^132]: Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^133]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
-[^134]: Introduit par le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de la révision (RS 221.302.3). Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^135]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^136]: [RO 1978 1856, 1985 885 art. 4, 1986 689 art. 6, 1988 116 ch. II al. 1 let. c]
-[^137]: [RO 1998 84]
-[^138]: [RS 10 301; RO 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415, 1993 2614 3219, 1994 100 1995 3867 annexe ch. 7, 1996 2243 ch. I 38, 1998 84 annexe ch. 1, 1999 3671]
-[^139]: [RO 1976 239]
-[^140]: [RO 1980 53]
-[^141]: [RO 1955 1040]
-[^142]: [RO 1992 2355]
-[^143]: [RO 1992 2359, 1995 1063 1452, 2000 24]
-[^144]: [RO 1993 3230, 1994 358, 1996 208 art. 2 let. s 2243 ch. I 39, 1998 84 annexe ch. 2, 2003 4991, 2004 1615, 2005 2387]
-[^145]: [RO 1993 2620, 1995 5690, 1998 84 annexe ch. 3, 2001 1286 ch. II, 2003 4999, 2005 2389]
-[^146]: [RO 1992 2380]
+[^122]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^123]: Introduit par l’annexe 1 ch. 14 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^124]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^125]: Abrogés par l’art. 38 al. 2 de l’O du 15 oct. 2008 sur les émoluments et les taxes de la FINMA, avec effet au 1er janv. 2009 (RO 2008 5343).
+[^126]: Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^127]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^128]: Abrogées par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^129]: Abrogées par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^130]: Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^131]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^132]: RS 832.102
+[^133]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^134]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
+[^135]: Introduit par l’annexe ch. II 11 de l’O du 22 août 2007 sur la surveillance de la révision (RO 2007 3989). Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^136]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^137]: [RO 1978 1856, 1985 885 art. 4, 1986 689 art. 6, 1988 116 ch. II al. 1 let. c]
+[^138]: [RO 1998 84]
+[^139]: [RS 10 301; RO 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415, 1993 2614 3219, 1994 100 1995 3867 annexe ch. 7, 1996 2243 ch. I 38, 1998 84 annexe ch. 1, 1999 3671]
+[^140]: [RO 1976 239]
+[^141]: [RO 1980 53]
+[^142]: [RO 1955 1040]
+[^143]: [RO 1992 2355]
+[^144]: [RO 1992 2359, 1995 1063 1452, 2000 24]
+[^145]: [RO 1993 3230, 1994 358, 1996 208 art. 2 let. s 2243 ch. I 39, 1998 84 annexe ch. 2, 2003 4991, 2004 1615, 2005 2387]
+[^146]: [RO 1993 2620, 1995 5690, 1998 84 annexe ch. 3, 2001 1286 ch. II, 2003 4999, 2005 2389]
+[^147]: [RO 1992 2380]
