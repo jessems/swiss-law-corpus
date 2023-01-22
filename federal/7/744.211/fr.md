@@ -4,8 +4,8 @@ sr: "744.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/671_669_691"
 title: "Ordonnance d'exécution du 6 juillet 1951 de la loi sur les entreprises de trolleybus (Ordonnance sur les trolleybus)"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20120701/fr/xml/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20120701-fr-xml-2.xml"
+version: "2023-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/671_669_691/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-1951-671_669_691-20230123-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance d’exécution<br>de la loi sur les entreprises de trolleybus
 
 (Ordonnance sur les trolleybus)
 
-du 6 juillet 1951 (Etat le 1<sup>er</sup> juillet 2012)
+du 6 juillet 1951 (État le 23 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -23,7 +23,7 @@ vu l’art. 20 de la loi fédérale du 29 mars 1950 sur les entreprises de troll
 
 arrête:
 
-# A. ...
+# A. …
 
 ###### Art. 1 et 2[^2]
 
@@ -37,7 +37,7 @@ La surveillance sur les entreprises de trolleybus incombe à l’Office fédéra
 
 ## a. Constructions et installations fixes
 
-### Dispositions applicables
+### Dispositions <br>applicables
 
 ###### Art. 4[^4]
 
@@ -53,7 +53,7 @@ Les dispositions de la loi fédérale du 20 décembre 1957 sur les chemins de fe
 
 ## b. Trolleybus et remorques de trolleybus
 
-### Véhicule routier[^10]
+### Véhicule <br>routier[^10]
 
 ###### Art. 8
 
@@ -99,7 +99,7 @@ Les documents suivant concernant le véhicule routier doivent être présentés:
 - h. Des dessins et calculs des ressorts de suspension;
 - i. Un schéma des conduites d’air avec indication des pressions et du volume des réservoirs, ainsi que du type et de la puissance des compresseurs;
 - k. Les courbes caractéristiques des moteurs et des véhicules (traction et freinage);
-- l. ...[^16]
+- l. …[^16]
 - m. Des schémas des circuits auxiliaires, d’asservissement, de chauffage, d’éclairage, de ventilation et de signalisation, avec indication des tensions et des puissances.
 
 <sup>3</sup>
@@ -124,7 +124,7 @@ Les documents suivants concernant les installations à courant fort doivent êtr
 
 <sup>4</sup> Lors de l’approbation, il n’est tenu aucun compte des contrats de construction ou de livraison conclus antérieurement.
 
-### Signe distinctif de l’entreprise. Numérotage des véhicules et désignation des lignes
+### Signe distinctif de l’entreprise. Numérotage des véhicules et <br>désignation des lignes
 
 ###### Art. 12
 
@@ -140,7 +140,7 @@ Les documents suivants concernant les installations à courant fort doivent êtr
 
 L’entreprise doit disposer des véhicules de réserve ou des pièces de rechange nécessaires pour garantir la régularité de l’exploitation. Ils seront périodiquement visités à fond et remis en état. Du point de vue électrique, l’état de l’isolation doit être vérifié de manière suivie.
 
-### Contrôle des véhicules
+### Contrôle des <br>véhicules
 
 ###### Art. 14
 
@@ -154,7 +154,7 @@ Pour chaque trolleybus ou remorque, l’entreprise doit tenir un contrôle qui d
 - f. Les réparations et modifications importantes qu’a subies le véhicule, des données concernant le remplacement ou le changement de parties mécaniques ou de la partie électrique comme par exemple l’appareil de direction, les freins, le moteur, les induits; la date des réparations;
 - g. Les incidents importants.
 
-### Mise en circulation et<br>vérification des véhicules
+### Mise en <br>circulation et<br>vérification des véhicules
 
 ###### Art. 15
 
@@ -186,7 +186,7 @@ Pour chaque trolleybus ou remorque, l’entreprise doit tenir un contrôle qui d
 
 <sup>2</sup> Le permis d’élève-conducteur de trolleybus est établi pour les courses d’apprentissage prévues à l’article 18.
 
-<sup>3</sup> Le permis de conduire pour trolleybus constitue une catégorie particulière du permis de conduire. Il ne peut être délivré qu’à des conducteurs ayant atteint l’âge de 21 ans qui remplissent les conditions médicales minimums requises pour la conduite des voitures automobiles lourdes servant au transport de personnes.[^22] Le requérant doit présenter un certificat d’un médecin reconnu par l’autorité cantonale, ainsi qu’un certificat de bonnes moeurs et un extrait du casier judiciaire.
+<sup>3</sup> Le permis de conduire pour trolleybus constitue une catégorie particulière du permis de conduire. Il ne peut être délivré qu’à des conducteurs ayant atteint l’âge de 21 ans qui remplissent les conditions médicales minimums requises pour la conduite des voitures automobiles lourdes servant au transport de personnes. Le requérant doit présenter un certificat d’un médecin reconnu par l’autorité cantonale, ainsi qu’un certificat de bonnes mœurs et un extrait du casier judiciaire destiné aux particuliers.[^22]
 
 ### Formation des conducteurs
 
@@ -206,7 +206,7 @@ Pour chaque trolleybus ou remorque, l’entreprise doit tenir un contrôle qui d
 
 <sup>7</sup> Les courses d’apprentissage avec des trolleybus ne peuvent être effectuées qu’avec le concours d’une personne munie du permis de conduire pour ce genre de véhicules.
 
-### Examen des conducteurs
+### Examen des <br>conducteurs
 
 ###### Art. 19
 
@@ -227,7 +227,7 @@ Pour l’admission à l’examen de conduite après l’apprentissage visé par 
 
 ## d. Exploitation
 
-### Dispositions applicables
+### Dispositions <br>applicables
 
 ###### Art. 21[^25]
 
@@ -247,11 +247,11 @@ Les règlements d’exploitation et les dispositions d’application corresponda
 
 <sup>2</sup> Avant d’autoriser l’ouverture de l’exploitation, l’office procède à une inspection des constructions, des installations et des véhicules, à laquelle seront convoquées les autorités fédérales et cantonales intéressées.
 
-# D. ...
+# D. …
 
 ###### Art. 24 et 25[^26]
 
-# D<sup>bis</sup>.[^27] Emoluments
+# D<sup>bis</sup>.[^27] Émoluments
 
 ###### Art. 25a[^28]
 
@@ -276,31 +276,31 @@ Les émoluments sont fixés d’après l’ordonnance du 25 novembre 1998 sur le
 La présente ordonnance entre en vigueur le 20 juillet 1951.
 
 [^1]: RS 744.21
-[^2]: Abrogés par l’art. 52 al. 2 de l’O du 25 novembre 1998 sur les concessions pour le transport des voyageurs (RO 1999 721).
-[^3]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^4]: Nouvelle teneur selon le ch. II 5 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012 (RO 2011 6233).
+[^2]: Abrogés par l’art. 52 al. 2 de l’O du 25 novembre 1998 sur les concessions pour le transport des voyageurs, avec effet au 1er janv. 1999 (RO 1999 721).
+[^3]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012 (RO 2011 6233).
 [^5]: RS 742.141.1
-[^6]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
+[^6]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
 [^7]: RS 742.101
 [^8]: RS 742.142.1
-[^9]: Abrogés par le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^10]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^11]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^12]: Nouvelle teneur selon le ch. II 5 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012 (RO 2011 6233).
+[^9]: Abrogés par le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
+[^10]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^11]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^12]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012 (RO 2011 6233).
 [^13]: RS 742.141.1
-[^14]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^15]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^16]: Abrogée par le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^17]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^18]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^19]: Nouvelle teneur selon le ch. I de l’ACF du 15 oct. 1957 (RO 1957 840).
-[^20]: Nouvelle teneur selon le ch. II 5 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012 (RO 2011 6233).
-[^21]: Introduit par le ch. II 6 de l’annexe à l’O du 23 fév. 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (RO 2005 1167).
-[^22]: Nouvelle teneur des deux premières phrases selon l’art. 152 ch. 2 de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977 (RO 1976 2423).
-[^23]: Nouvelle teneur selon le ch. I de l’ACF du 15 oct. 1957 (RO 1957 840).
+[^14]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^15]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^16]: Abrogée par le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
+[^17]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^18]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^19]: Nouvelle teneur selon le ch. I de l’ACF du 15 oct. 1957, en vigueur depuis le 1er nov. 1957 (RO 1957 840).
+[^20]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 16 nov. 2011, en vigueur depuis le 1er juillet 2012 (RO 2011 6233).
+[^21]: Introduit par l’annexe ch. II 6 de l’O du 23 fév. 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs, en vigueur depuis le 1er mars 2005 (RO 2005 1167).
+[^22]: Nouvelle teneur selon l’annexe 10 ch. II 22 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^23]: Nouvelle teneur selon le ch. I de l’ACF du 15 oct. 1957, en vigueur depuis le 1er nov. 1957 (RO 1957 840).
 [^24]: Abrogé par l’art. 153 let. m de l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation routière, en vigueur depuis le 1er janv. 1977 (RO 1976 2423).
-[^25]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^26]: Abrogés par le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^27]: Introduit par l’art. 52 let. c de l’O du 1er juillet 1987 sur les émoluments de l’OFT (RO 1987 1052).
-[^28]: Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 25 nov. 1998 sur les émoluments de l’OFT, en vigueur depuis le 1er janv. 1999 (RO 1999 754).
+[^25]: Nouvelle teneur selon le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^26]: Abrogés par le ch. II 4 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
+[^27]: Introduit par l’art. 52 let. c de l’O du 1er juillet 1987 sur les émoluments de l’OFT, en vigueur depuis le 1er oct. 1987 (RO 1987 1052).
+[^28]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 1998 sur les émoluments de l’OFT, en vigueur depuis le 1er janv. 1999 (RO 1999 754).
 [^29]: RS 742.102
