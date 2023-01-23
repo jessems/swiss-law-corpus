@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Verordnung vom 28. März 2018 über Massnahmen gegenüber Venezuela"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-191-20220101-de-xml-2.xml"
+version: "2023-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20230124/de/xml/fedlex-data-admin-ch-eli-cc-2018-191-20230124-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Venezuela
 
-vom 28. März 2018 (Stand am 1. Januar 2022) (Stand am 1. Januar 2022)
+vom 28. März 2018 (Stand am 24. Januar 2023) (Stand am 24. Januar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -244,6 +244,6 @@ Ausgenommen von den Ziffern 1–3 ist:
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^3]: SR 946.202.1
 [^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^5]: In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^5]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffent-licht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/27 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^6]: SR 514.511
 [^7]: SR 946.202.1
