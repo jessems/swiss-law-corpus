@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2022-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20220114/fr/xml/fedlex-data-admin-ch-eli-cc-2011-203-20220114-fr-xml-3.xml"
+version: "2023-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20230124/fr/xml/fedlex-data-admin-ch-eli-cc-2011-203-20230124-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Libye
 
-du 30 mars 2011 (État le 14 janvier 2022)
+du 30 mars 2011 (État le 24 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -262,7 +262,7 @@ Annexe 5
 [^17]: RS 946.202.1. L’annexe 3 peut être consultée sur le site internet suivant: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
 [^18]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité du Conseil concernant la Libye > Matériaux relatifs à la liste de sanctions.
 [^19]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^20]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
+[^20]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/24 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^21]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité du Conseil concernant la Libye > Matériaux relatifs à la liste de sanctions.
 [^22]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^23]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
+[^23]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/24 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
