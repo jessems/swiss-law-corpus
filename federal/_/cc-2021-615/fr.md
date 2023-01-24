@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordonnance de l’OSAV du 15 octobre 2021 instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord"
 lang: "fr"
-version: "2022-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20221216/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20221216-fr-xml-3.xml"
+version: "2023-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230125/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230125-fr-xml-2.xml"
 format: "akn"
 ---
 
 916.443.102.1
 
-Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir l’introduction <br>de l’influenza aviaire présente dans certains États membres <br>de l’Union européenne et en Irlande du Nord<sup>[^1]</sup>
+Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir l’introduction<br>de l’influenza aviaire présente dans certains États membres <br>de l’Union européenne<sup>[^1]</sup>
 
-du 15 octobre 2021 (État le 16 décembre 2022)
+du 15 octobre 2021 (État le 25 janvier 2023)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -56,45 +56,43 @@ La présente ordonnance entre en vigueur le 19 octobre 2021.
 
 Annexe
 
-(art. 1 et 2, al. 1, et 3 à 5)
+(art. 1, 2, al. 1, et art. 3 à 5)
 
 # Régions et zones réglementées
 
-## 1 Zones réglementées dans les États membres de l’UE concernés et en Irlande du Nord
+## 1 Zones réglementées dans les États membres de l’UE concernés
 
-Les États membres de l’UE concernés ainsi que leurs zones réglementées et les zones réglementées d’Irlande du Nord sont inscrits dans la décision d’exécution suivante:
+Les États membres de l’UE concernés ainsi que leurs zones réglementées sont inscrits dans la décision d’exécution suivante:
 
 | Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication des actes modificateurs |
 |---|---|
-| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2022/2420, JO L 318 du 12.12.2022, p. 9 |
+| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2023/125, JO L 16 du 18.1.2023, p. 42 |
 
-## 2 États membres de l’UE et Irlande du Nord
+## 2 États membres de l’UE
 
-Des zones réglementées ont été délimitées en Irlande du Nord et dans les États membres de l’UE suivants:
+Des zones réglementées ont été délimitées dans les États membres de l’UE suivants:
 
 Allemagne
 
-Autriche
-
 Belgique
 
-Bulgarie
-
-Croatie
-
 Danemark
+
+Espagne
 
 France
 
 Hongrie
 
-Irlande
-
 Italie
 
 Pays-Bas
 
-[^1]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 14 déc. 2022, en vigueur depuis le 16 déc. 2022 (RO 2022 815).
+Pologne
+
+Tchéquie
+
+[^1]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 janv. 2023, en vigueur depuis le 25 janv. 2023 (RO 2023 22).
 [^2]: RS 916.40
 [^3]: RS 916.443.11
 [^4]: Règlement délégué (UE) 2020/687 de la Commission du 17 décembre 2019 complétant le règlement (UE) 2016/429 du Parlement européen et du Conseil en ce qui concerne les règles relatives à la prévention de certaines maladies répertoriées et à la lutte contre celles-ci, JO L 174 du 3.6.2020, p. 64 ; modifié par le règlement délégué (UE) 2021/1140, JO L 247 du 13.7.2021, p. 50
