@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2021-12-15"
-source: "https://www.lexfind.ch/tolv/222497/fr"
+version: "2023-01-25"
+source: "https://www.lexfind.ch/tolv/225345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 décembre 2021
+Dernières modifications au 25 janvier 2023
 
 Règlement fixant le statut des
 membres du corps enseignant
@@ -536,7 +536,7 @@ ou 3° d’une personne en faveur de laquelle le
 membre du personnel remplit une obligation
 légale d’entretien,
 atteint dans sa santé : le congé est limité au temps nécessaire à la prise en charge
-et à 15 jours par année civile au total, moyennant un certificat médical dès le 1 er
+et à 15 jours par année civile au total, moyennant un certificat médical dès le 1er
 jour (sauf pour les enfants jusqu’à 10 ans)(55)
 j) déménagement
 2 jours(55)
@@ -715,7 +715,7 @@ vacances des membres du corps enseignant devant être prises durant les vacances
 proportionnelle du traitement est opérée.(55)
 7 Les bénéficiaires du congé extraordinaire sans traitement ne peuvent exercer d'activité rémunérée de nature
 concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du département. (55)
-8 A l’expiration du congé extraordinaire sans traitement, le droit au travail est garanti. (55)
+8 A l’expiration du congé extraordinaire sans traitement, le droit au travail est garanti.(55)
 9 Les membres du personnel qui obtiennent un congé extraordinaire sans traitement d’un semestre ou plus sont
 réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction.(55)
 10 En dérogation aux alinéas 1, 2, 3 et 8, les membres du corps enseignant qui atteignent l'âge leur donnant
@@ -804,12 +804,12 @@ les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un
 responsable des ressources humaines soit présent.
 3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit
-lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
+lorsque l'entretien a pour objet une infraction aux devoirs du personnel.(25)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle
 rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences
 éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du personnel dans un délai de
-14 jours, dès réception du compte rendu de l'entretien de service. (25)
+14 jours, dès réception du compte rendu de l'entretien de service.(25)
 Procédure écrite
 6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas
 se dérouler dans les locaux de l'administration en raison, notamment, de la détention du membre du personnel,
@@ -877,14 +877,14 @@ conseillère ou du conseiller d'Etat chargé du département pour les lettres a 
 respectivement du directeur général avec l'accord du secrétaire général, lorsque cet accord est exigé par la
 conseillère ou le conseiller d'Etat, pour la lettre b.
 Art. 48(37) Entretiens individuels après la période probatoire
-1 En règle générale une fois tous les 3 ans, des entretiens individuels réunissant le directeur d'établissement
-ou, sur délégation du directeur, un doyen et le membre du personnel enseignant ont lieu.
+1 En règle générale, une fois tous les 5 ans, des entretiens individuels réunissant la directrice ou le directeur
+d'établissement ou, sur délégation de celle-ci ou de celui-ci, une doyenne ou un doyen et le membre du
+personnel enseignant ont lieu. En cas de besoin, des entretiens intermédiaires ont lieu.(58)
 2 Les entretiens portent sur les tâches dévolues au membre du personnel enseignant et en adéquation avec les
 objectifs de l'établissement, ainsi que sur les besoins et les moyens à disposition.
-3 La date de l’entretien est arrêtée au moins 2 semaines à l’avance. A cette occasion, la formule et le guide y
-relatifs parviennent au collaborateur.
-4 La formule d’entretien est signée par les deux parties. Les divergences éventuelles peuvent y figurer ou faire
-l’objet d’une note rédigée par l’intéressé.
+3 La date de l’entretien est arrêtée au moins 2 semaines à l’avance. (58)
+4 Le protocole d'entretien est signé par les deux parties. Les divergences éventuelles peuvent y figurer ou faire
+l'objet d'une note rédigée par l'intéressée ou l’intéressé.(58)
 5 Un recours auprès de l’autorité hiérarchique supérieure est ouvert. Le membre du personnel enseignant peut
 se faire accompagner d’une personne de son choix.
 Art. 49
@@ -953,7 +953,7 @@ Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est
 remplacé par une indemnité pour incapacité de travail.
 2 Moyennant une prime payée par le fonctionnaire, ou un membre du personnel enseignant sous contrat de
-droit public, dès la 2e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils. (20)
+droit public, dès la 2e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils.(20)
 3 Lorsqu’une absence a dépassé 45 jours ininterrompus pour des raisons médicales, la hiérarchie signale le
 cas au médecin-conseil de l’Etat. Ce dernier peut prendre contact avec le médecin traitant du membre du
 personnel et décide de toutes mesures pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat.
@@ -2556,6 +2556,7 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 56. n.t. : rectification selon 7C/1, B 2 05
 (29A/1, 29A/2, 30/2a)
 57. n.t. : 33/1, 33/2, 33/3, 33/4, 33/5
+58. n.t. : 48/1, 48/3, 48/4
 
 12.11.2014
 14.01.2015
@@ -2620,7 +2621,9 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 31.08.2021
 
 08.12.2021
+18.01.2023
 
 15.12.2021
+25.01.2023
 
 Source SILGENEVE PUBLIC, 37
