@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222675/fr"
+version: "2023-01-25"
+source: "https://www.lexfind.ch/tolv/225347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er novembre 2022
+Dernières modifications au 25 janvier 2023
 
 Règlement sur les commissions
 officielles
@@ -98,9 +98,9 @@ t) la commission de coordination du réseau de soins;(65)
 u) la commission consultative en matière d'addictions;(65)
 v) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(65)
-w) la commission consultative chargée d’évaluer les formations des psychologues; (65)
+w) la commission consultative chargée d’évaluer les formations des psychologues;(65)
 x) la commission de surveillance des professions de la santé et des droits des patients; (65)
-y) la commission chargée de statuer sur les demandes de levée du secret professionnel; (65)
+y) la commission chargée de statuer sur les demandes de levée du secret professionnel;(65)
 z) la commission de surveillance en matière d’assistance au suicide;(65)
 aa) la commission cantonale d’éthique de la recherche;(65)
 bb) la commission de contrôle du fonds des épizooties;(65)
@@ -153,7 +153,7 @@ Dépendent du département des infrastructures :
 a) le conseil des déplacements;
 b) le conseil du transport privé professionnel de marchandises;
 c) la commission consultative instituée par le règlement sur la passation des marchés publics;
-d) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (63)
+d) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire.(63)
 Art. 7(49) Département de l’économie et de l’emploi(58)
 Dépendent du département de l’économie et de l’emploi :(58)
 a) le conseil stratégique de la promotion économique;
@@ -349,8 +349,13 @@ sont rémunérés à raison de 200 francs par heure.(25)
 65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent. (37)
 11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
-12 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée. (45)
+12 En dérogation aux alinéas 1 et 2, le membre de la commission pluridisciplinaire de recommandation sur les
+mesures de pédagogie spécialisée représentant une organisation se vouant statutairement à la défense des
+droits des personnes à besoin éducatif particulier ou handicapées, en application de l'article 22, alinéa 4, lettre
+f, du règlement sur la pédagogie spécialisée, du 23 juin 2021, est rémunéré à raison de 80 francs pour chaque
+heure d'étude de dossiers et de séance.(67)
+13 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
+commission au secrétariat général du département auquel la commission est rattachée. (67)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -360,7 +365,7 @@ base d’un décompte détaillé dûment établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect
 du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12 (48).
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 13. (67)
 Art. 26
 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont
@@ -377,7 +382,7 @@ personnel de l'administration cantonale, du 21 février 2007, s’applique par a
 remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à
-l’article 24, alinéa 12(48).
+l’article 24, alinéa 13.(67)
 Art. 29
 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité
@@ -386,15 +391,16 @@ Art. 30
 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui
 perçoit une aide financière ou une indemnité au sens de la loi sur les indemnités et les aides financières, du
+Source SILGENEVE PUBLIC, 6
+
+rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus
 de l’institution ou dépasse 100 000 francs.
 
 Chapitre V
 
 Information du public
-Source SILGENEVE PUBLIC, 6
 
-rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 Art. 31
 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés
@@ -454,10 +460,6 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 n.t. : 4 (note), 4 phr. 1, 5 (note), 5 phr. 1,
 6 (note), 6 phr. 1;
 a. : 4/x, 4/y, 4/z, 4/aa
-12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
-a. : 6/a, 6/b, 6/c, 6/d, 6/j
-13. n. : 5/k
-14. a. : 3/h
 
 Date
 d'adoption
@@ -495,18 +497,13 @@ vigueur
 15.05.2012
 07.07.2012
 
-21.08.2012
-
-29.08.2012
-
-21.08.2012
-14.11.2012
-
-29.08.2012
-01.01.2013
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
+a. : 6/a, 6/b, 6/c, 6/d, 6/j
+13. n. : 5/k
+14. a. : 3/h
 15. n. : 8/u; a. : 7/j
 16. n. : 8/v, 24/3d, (d. : 24/5-7 >> 24/6-8)
 24/5
@@ -558,14 +555,18 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 57. n.t. : 4/ff
 58. n. : 7/c, 7/d, 7/e, 7/f, 7/g, 7/h, 7/i, 7/j, 7/k;
 n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
-a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
-4/cc (d. : 4/dd-rr >> 4/u-ii)
-59. n. : 3/n
-60. n. : 3/o
 
+21.08.2012
+
+29.08.2012
+
+21.08.2012
+14.11.2012
 12.12.2012
 12.12.2012
 
+29.08.2012
+01.01.2013
 19.12.2012
 01.01.2013
 
@@ -664,34 +665,40 @@ a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 17.03.2021
 27.03.2021
 30.04.2021
-
-09.06.2021
-23.06.2021
-
-16.06.2021
-30.06.2021
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
+4/cc (d. : 4/dd-rr >> 4/u-ii)
+59. n. : 3/n
+60. n. : 3/o
 61. n.t. : 5/q
 62. n.t. : 3/b
 63. n. : 6/d
 64. n.t. : 5/x, 5/y
 65. a. : 4/p, 4/q, 4/r (d. : 4/s-ii >> 4/p-ff)
 66. n. : 7/l
+67. n. : (d. : 24/12 >> 24/13) 24/12;
+n.t. : 25/4, 28/3
 
+09.06.2021
+23.06.2021
 15.12.2021
 29.06.2022
 17.08.2022
 07.09.2022
 19.10.2022
 19.10.2022
+18.01.2023
 
+16.06.2021
+30.06.2021
 22.12.2021
 06.07.2022
 24.08.2022
 14.09.2022
 01.11.2022
 01.11.2022
+25.01.2023
 
 Source SILGENEVE PUBLIC, 9
