@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/1"
 title: "Verordnung des EJPD vom 4. Dezember 2018 über den Betrieb von Zentren des Bundes und Unterkünften an den Flughäfen"
 lang: "de"
-version: "2023-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230115/de/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230115-de-xml-3.xml"
+version: "2023-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230126/de/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230126-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EJPD<br>über den Betrieb von Zentren des Bundes und Unterkünften an den Flughäfen
 
-vom 4. Dezember 2018 (Stand am 15. Januar 2023)
+vom 4. Dezember 2018 (Stand am 26. Januar 2023)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -281,7 +281,7 @@ Die Disziplinarbehörde kann gegenüber Asylsuchenden und Schutzbedürftigen die
 
 <sup>1</sup>
 
-Asylsuchende und Schutzbedürftige können zur Abwehr einer ernsten, unmittelbaren und nicht anders abwendbaren Gefahr auf Anordnung der Leitung des Zentrums des Bundes oder der Unterkunft am Flughafen nötigenfalls in einem dafür besonders ausgestatteten, überwachten und geschlossenen Raum innerhalb der Unterkunft vorübergehend festgehalten werden, wenn sie:
+Asylsuchende und Schutzbedürftige können zur Abwehr einer ernsten, unmittelbaren und nicht anders abwendbaren Gefahr auf Anordnung der Leitung des Zentrums des Bundes oder der Unterkunft am Flughafen nötigenfalls in einem dafür besonders ausgestatteten, überwachten und geschlossenen Raum innerhalb der Unterkunft vorübergehend festgehalten werden, wenn sie:[^10]
 
 - a. andere Personen erheblich gefährden;
 - b. sich selbst erheblich gefährden; oder
@@ -297,7 +297,7 @@ Asylsuchende und Schutzbedürftige können zur Abwehr einer ernsten, unmittelbar
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-Die Verordnung des EJPD vom 24. November 2007[^10] über den Betrieb von Unterkünften des Bundes im Asylbereich wird aufgehoben.
+Die Verordnung des EJPD vom 24. November 2007[^11] über den Betrieb von Unterkünften des Bundes im Asylbereich wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -312,4 +312,5 @@ Diese Verordnung tritt am 1. März 2019 in Kraft.
 [^7]: Eingefügt durch Ziff. I der V des EJPD vom 6. Dez. 2022, in Kraft seit 15. Jan. 2023 (AS 2022 852).
 [^8]: SR 172.021
 [^9]: Eingefügt durch Ziff. I der V des EJPD vom 6. Dez. 2022, in Kraft seit 15. Jan. 2023 (AS 2022 852).
-[^10]: [AS 2007 6621; 2013 3071; 2015 2051;2017 5887]
+[^10]: Die Berichtigung vom 26. Jan. 2023 betrifft nur den italienischen Text (AS 2023 32).
+[^11]: [AS 2007 6621; 2013 3071; 2015 2051;2017 5887]
