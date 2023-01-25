@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/1"
 title: "Ordonnance du DFJP du 4 décembre 2018 relative à l'exploitation des centres de la Confédération et des logements dans les aéroports"
 lang: "fr"
-version: "2023-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230115/fr/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230115-fr-xml-3.xml"
+version: "2023-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230126/fr/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230126-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFJP<br>relative à l’exploitation des centres de la Confédération et des logements dans les aéroports
 
-du 4 décembre 2018 (État le 15 janvier 2023)
+du 4 décembre 2018 (État le 26 janvier 2023)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -281,7 +281,7 @@ L’autorité disciplinaire peut prononcer les mesures disciplinaires suivantes 
 
 <sup>1</sup>
 
-Si cela s’avère nécessaire pour parer à un danger sérieux, direct et imminent, un requérant d’asile ou une personne à protéger peut, sur ordre de la direction du centre de la Confédération ou du logement dans l’aéroport, être retenu provisoirement dans un local fermé, spécialement aménagé et surveillé à l’intérieur du logement, s’il:
+Si cela s’avère nécessaire pour parer à un danger sérieux, direct et imminent, un requérant d’asile ou une personne à protéger peut, sur ordre de la direction du centre de la Confédération ou du logement dans l’aéroport, être retenu provisoirement dans un local fermé, spécialement aménagé et surveillé à l’intérieur du logement, s’il:[^10]
 
 - a. met gravement en danger d’autres personnes;
 - b. met gravement en danger sa propre personne, ou
@@ -297,7 +297,7 @@ Si cela s’avère nécessaire pour parer à un danger sérieux, direct et immin
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance du DFJP du 24 novembre 2007 relative à l’exploitation des logements de la Confédération dans le domaine de l’asile[^10] est abrogée.
+L’ordonnance du DFJP du 24 novembre 2007 relative à l’exploitation des logements de la Confédération dans le domaine de l’asile[^11] est abrogée.
 
 ###### Art. 31 Entrée en vigueur
 
@@ -312,4 +312,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2019.
 [^7]: Introduit par le ch. I de l’O du DFJP du 6 déc. 2022, en vigueur depuis le 15 janv. 2023 (RO 2022 852).
 [^8]: RS 172.021
 [^9]: Introduite par le ch. I de l’O du DFJP du 6 déc. 2022, en vigueur depuis le 15 janv. 2023 (RO 2022 852).
-[^10]: [RO 2007 6621; 2013 3071; 2015 2051; 2017 5887]
+[^10]: Erratum du 26 janv. 2023, ne concerne que le texte italien (RO 2023 32).
+[^11]: [RO 2007 6621; 2013 3071; 2015 2051; 2017 5887]
