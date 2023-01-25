@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/1"
 title: "Ordinanza del DFGP del 4 dicembre 2018 sull'esercizio dei centri della Confederazione e degli alloggi presso gli aeroporti"
 lang: "it"
-version: "2023-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230115/it/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230115-it-xml-3.xml"
+version: "2023-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/1/20230126/it/xml/fedlex-data-admin-ch-eli-cc-2019-1-20230126-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFGP<br>sull’esercizio dei centri della Confederazione<br>e degli alloggi presso gli aeroporti
 
-del 4 dicembre 2018 (Stato 15 gennaio 2023)
+del 4 dicembre 2018 (Stato 26 gennaio 2023)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -281,7 +281,7 @@ L’autorità disciplinare può ordinare nei confronti di richiedenti l’asilo 
 
 <sup>1</sup>
 
-Per scongiurare un pericolo grave, immediato e non altrimenti evitabile, su ordine della direzione del centro della Confederazione o dell’alloggio presso l’aeroporto i richiedenti l’asilo e le persone bisognose di protezione possono essere temporaneamente trattenuti, se necessario, in un locale appositamente attrezzato, sorvegliato e chiuso all’interno dell’alloggio, se:
+Per scongiurare un pericolo grave, immediato e non altrimenti evitabile, su ordine della direzione del centro della Confederazione o dell’alloggio presso l’aeroporto i richiedenti l’asilo e le persone bisognose di protezione possono essere temporaneamente trattenuti, se necessario, in un locale appositamente attrezzato, sorvegliato e chiuso all’interno del centro o dell’alloggio, se:[^10]
 
 - a. mettono in serio pericolo altre persone;
 - b. mettono in serio pericolo sé stessi; oppure
@@ -297,7 +297,7 @@ Per scongiurare un pericolo grave, immediato e non altrimenti evitabile, su ordi
 
 ###### Art. 30 Abrogazione del diritto vigente
 
-L’ordinanza del DFGP del 24 novembre 2007[^10] sulla gestione degli alloggi della Confederazione nel settore dell’asilo è abrogata.
+L’ordinanza del DFGP del 24 novembre 2007[^11] sulla gestione degli alloggi della Confederazione nel settore dell’asilo è abrogata.
 
 ###### Art. 31 Entrata in vigore
 
@@ -312,4 +312,5 @@ La presente ordinanza entra in vigore il 1° marzo 2019.
 [^7]: Introdotto dal n. I dell’O del DFGP del 6 dic. 2022, in vigore dal 15 gen. 2023 (RU 2022 852).
 [^8]: RS 172.021
 [^9]: Introdotta dal n. I dell’O del DFGP del 6 dic. 2022, in vigore dal 15 gen. 2023 (RU 2022 852).
-[^10]: [RU 2007 6621, 2013 3071, 2015 2051, 2017 5887]
+[^10]: Correzione del 26 gen. 2023 (RU 2023 32).
+[^11]: [RU 2007 6621, 2013 3071, 2015 2051, 2017 5887]
