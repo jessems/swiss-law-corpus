@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2015-07-11"
-source: "https://www.lexfind.ch/tolv/115592/de"
+version: "2023-01-27"
+source: "https://www.lexfind.ch/tolv/243442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ Kanton Zug
 Verordnung
 zum Wahl- und Abstimmungsgesetz
 (Wahl- und Abstimmungsverordnung, WAV)
-Vom 29. April 2008 (Stand 11. Juli 2015)
+Vom 29. April 2008 (Stand 27. Januar 2023)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom 28. September 20061),
+gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom
+28. September 20061), *
 beschliesst:
 
 1. Politischer Wohnsitz; Stimmregister
@@ -108,8 +109,7 @@ Das Stimmregister der Einwohnergemeinde dient den Bürger-, Kirch- und
 Korporationsgemeinden als Grundlage bei der Führung ihrer besonderen
 Register.
 2
-Die Einwohnerkontrollen überlassen den Stimmregisterführerinnen und
--führern der Bürgergemeinden, der Kirchgemeinden und der Korporationsgemeinden Auszüge über deren Mitglieder.
+Die Einwohnerkontrollen überlassen den Stimmregisterführerinnen und führern der Bürgergemeinden, der Kirchgemeinden und der Korporationsgemeinden Auszüge über deren Mitglieder.
 3
 Für die Mitbenützung des Stimmregisters kann von den anderen öffentlich-rechtlichen Körperschaften der Gemeinde eine kostendeckende Gebühr
 erhoben werden.
@@ -143,7 +143,8 @@ Stempel oder einer anderen amtlichen Kennzeichnung zu versehen,
 131.2
 d)
 
-die Stimm- und Wahlzettel zu zählen und über deren Gültigkeit zu entscheiden,
+die Stimm- und Wahlzettel zu zählen und über deren Gültigkeit zu
+entscheiden,
 e) über die Wahl oder Abstimmung ein Protokoll zu erstellen.
 2
 Das mit der Abstempelung der Zettel betraute Mitglied des Stimmbüros
@@ -167,8 +168,7 @@ Haupt- und Nebenurnen
 1
 Der Gemeinderat bestimmt, in welchen Lokalen die Haupt- und in welchen die Nebenurnen aufzustellen sind und wo die Ermittlung der Ergebnisse erfolgt.
 2
-In jedem Wahl- und Abstimmungslokal ist mindestens eine verschliessbare
-Urne aufzustellen.
+In jedem Wahl- und Abstimmungslokal ist mindestens eine verschliessbare Urne aufzustellen.
 § 14
 
 Sicherungsmassnahmen bei vorzeitiger und brieflicher
@@ -179,7 +179,8 @@ die vorzeitige und briefliche Stimmabgabe.
 2
 Vorzeitig und brieflich eingegangene Rücksendekuverts sind zu zählen
 und umgehend unter Wahrung des Stimmgeheimnisses in einem sicheren
-Behältnis (versiegelte Urne, Tresor usw.) zu verschliessen. Die Zahl der eingegangenen Rücksendekuverts ist täglich schriftlich festzuhalten.
+Behältnis (versiegelte Urne, Tresor usw.) zu verschliessen. Die Zahl der
+eingegangenen Rücksendekuverts ist täglich schriftlich festzuhalten.
 
 4
 
@@ -188,9 +189,8 @@ Behältnis (versiegelte Urne, Tresor usw.) zu verschliessen. Die Zahl der eingeg
 Mitteilung, Veröffentlichung
 1
 Bei eidgenössischen und kantonalen Wahlen und Abstimmungen teilt der
-Gemeinderat den Standort der Wahl- und Abstimmungslokale sowie die Urnenöffnungszeiten am Abstimmungssonntag und an den Vortagen spätestens
-bis am achtletzten Montag vor dem Wahl- oder Abstimmungssonntag der
-Staatskanzlei mit.
+Gemeinderat den Standort der Wahl- und Abstimmungslokale sowie die Urnenöffnungszeiten am Abstimmungssonntag und an den Vortagen spätestens bis am achtletzten Montag vor dem Wahl- oder Abstimmungssonntag
+der Staatskanzlei mit.
 2
 Die Staatskanzlei veröffentlicht in den beiden letzten Amtsblättern vor
 dem Abstimmungssonntag eine Zusammenstellung der Wahl- und Abstimmungslokale und -zeiten in sämtlichen Gemeinden.
@@ -280,9 +280,8 @@ Gemeinden auf eigene Kosten den Gemeindenamen und das Gemeindewappen aufdrucken.
 Ersatz für vermisstes Stimmmaterial
 1
 Wer sein Stimmmaterial nicht rechtzeitig erhalten hat oder sonst vermisst,
-teilt dies bis zum Büroschluss am Freitagabend vor dem Wahl- oder Abstimmungssonntag der Gemeindekanzlei mit. Die oder der Stimmberechtigte erhält dann einen Stimmrechtsausweis, der als Doppel zu kennzeichnen ist,
-sowie das übrige Stimmmaterial. Im Stimmregister ist ein entsprechender
-Vermerk anzubringen.
+teilt dies bis zum Büroschluss am Freitagabend vor dem Wahl- oder Abstimmungssonntag der Gemeindekanzlei mit. Die oder der Stimmberechtigte erhält dann einen Stimmrechtsausweis, der als Doppel zu kennzeichnen
+ist, sowie das übrige Stimmmaterial. Im Stimmregister ist ein entsprechender Vermerk anzubringen.
 2
 In gleicher Weise kann das Stimmbüro der Haupturne einer stimmberechtigten Person ausnahmsweise das Stimmmaterial am Abstimmungssonntag
 abgeben.
@@ -298,7 +297,7 @@ abgegeben werden.
 Amtliche Abstimmungserläuterungen
 1
 Die Richtlinien des Regierungsrates über die Ausgestaltung von amtlichen
-Abstimmungserläuterungen1) gelten sinngemäss auch für die Gemeinden.
+Abstimmungserläuterungen3) gelten sinngemäss auch für die Gemeinden.
 2
 Bei besonders umfangreichen oder komplizierten Vorlagen können die
 Stimmberechtigten in den Abstimmungserläuterungen auf ergänzende Unterlagen verwiesen werden, die auf der zuständigen Verwaltungsstelle oder
@@ -307,7 +306,7 @@ im Internet eingesehen werden können.
 Herstellung des Stimmmaterials bei Gemeindeabstimmungen
 1
 Bei Gemeindewahlen und -abstimmungen ist die Herstellung des Wahlund Stimmmaterials Sache der Gemeinden.
-1)
+3)
 
 BGS 131.7
 
@@ -320,8 +319,7 @@ Stellvertretung
 1
 Die Stellvertretung im Sinne von § 16 des Gesetzes kann jeder stimmberechtigten Person übertragen werden.
 2
-Die Stellvertretung kann für eine einzelne Wahl oder Abstimmung, für
-eine bestimmte Zeit oder auf Widerruf übertragen werden.
+Die Stellvertretung kann für eine einzelne Wahl oder Abstimmung, für eine bestimmte Zeit oder auf Widerruf übertragen werden.
 3
 Ist die behinderte Person nicht in der Lage, den Stimmrechtsausweis selber
 zu unterschreiben, unterzeichnet ihn die Stellvertreterin oder der Stellvertreter mit dem Vermerk «i.V.».
@@ -333,7 +331,8 @@ Grundsätze
 Das Stimmbüro beginnt am Abstimmungssonntag mit der Auszählung in
 einem dafür geeigneten Raum; es führt sie so rasch wie möglich zu Ende.
 2
-Die Urnen dürfen nur in Anwesenheit der zur Auszählung bestimmten Mitglieder des Stimmbüros geöffnet werden.
+Die Urnen dürfen nur in Anwesenheit der zur Auszählung bestimmten
+Mitglieder des Stimmbüros geöffnet werden.
 3
 Anschliessend sind die Zettel in gültige, leere und ungültige aufzuteilen
 und auszuzählen.
@@ -370,8 +369,10 @@ Eine Nachzählung findet statt, sofern beim Gesamtergebnis
 a) einer Majorzwahl die Differenz der Stimmen zwischen der letzten
 gewählten und der ersten nicht gewählten Person weniger als 0.3 %
 der Kandidatenstimmen beträgt;
-b) einer Majorzwahl im ersten Wahlgang keine Person das absolute Mehr
-erreicht und die Differenz zwischen den Kandidatenstimmen der bestplatzierten Person einerseits und dem absoluten Mehr andererseits weniger als 0.3 % des absoluten Mehr beträgt;
+b) einer Majorzwahl im ersten Wahlgang keine Person das absolute
+Mehr erreicht und die Differenz zwischen den Kandidatenstimmen der
+bestplatzierten Person einerseits und dem absoluten Mehr andererseits
+weniger als 0.3 % des absoluten Mehr beträgt;
 c) einer Abstimmung die Differenz zwischen den Ja- und Nein-Stimmen
 weniger als 0.3 % beträgt.
 3
@@ -414,9 +415,9 @@ Rücksendekuverts
 Bei ungültig erklärten Stimm- und Wahlzetteln ist der Grund der Ungültigkeit auf dem Zettel anzugeben und mit dem Kürzel eines Mitglieds des
 Stimmbüros zu versehen.
 2
-Bei Rücksendekuverts ist der Grund, weshalb sie im Sinne von § 15 Abs. 2
-des Gesetzes für den Urnengang ausser Betracht fallen, in gleicher Weise zu
-vermerken.
+Bei Rücksendekuverts ist der Grund, weshalb sie im Sinne von § 15 Abs.
+2 des Gesetzes für den Urnengang ausser Betracht fallen, in gleicher Weise
+zu vermerken.
 
 8. Protokollierung; Sicherung des Stimmmaterials
 § 38
@@ -441,9 +442,9 @@ k) bei eidgenössischen Wahlen und Abstimmungen: die Zahl der stimmberechtigten
 Auslandschweizerinnen
 und
 Auslandschweizer
-(Art. 14 Abs. 1 BPR1)).
+(Art. 14 Abs. 1 BPR4)).
 
-1)
+4)
 
 10
 
@@ -452,7 +453,8 @@ SR 161.1
 131.2
 3
 
-Eine Ausfertigung des Protokolls bleibt auf der Gemeindekanzlei, die andere ist am Montag nach dem Urnengang der Direktion des Innern zuzustellen.
+Eine Ausfertigung des Protokolls bleibt auf der Gemeindekanzlei, die
+andere ist am Montag nach dem Urnengang der Direktion des Innern zuzustellen.
 4
 Allfällige Einsprachen oder Bemerkungen von Mitgliedern des Stimmbüros sind vor Unterzeichnung des Protokolls anzubringen.
 § 39
@@ -532,7 +534,6 @@ Wahlzettelbogen
 Für alle Wahlen werden amtliche Wahlzettelbogen gedruckt.
 2
 …*
-
 12
 
 131.2
@@ -545,16 +546,20 @@ b) für jede Liste einen separaten vorgedruckten Wahlzettel;
 c) einen leeren Wahlzettel.
 2
 Die amtliche Wegleitung, die separaten vorgedruckten Wahlzettel sowie
-der leere Wahlzettel sind durch Perforation voneinander getrennt.
+der leere Wahlzettel sind durch Perforation voneinander getrennt. Anstelle
+der Perforation können die voneinander zu trennenden Seiten auch geleimt
+sein. *
 3
 Für die Wahlzettelbogengestaltung im Proporzverfahren ist im Weiteren
-das Muster im Anhang 11) massgebend.
+das Muster im Anhang 15) massgebend.
+4
+Anstelle eines Wahlzettelbogens kann auch ein amtliches Wahlzettelbüchlein gedruckt und verwendet werden. *
 § 47b *
 Wahlzettelbogen bei Majorzwahlen
 1
 Der Wahlzettelbogen enthält:
 a) eine amtliche Wegleitung für die Stimmabgabe;
-b) ein Beiblatt gemäss § 39 Abs. 1a des Wahl- und Abstimmungsgesetzes2);
+b) ein Beiblatt gemäss § 39 Abs. 1a des Wahl- und Abstimmungsgesetzes6);
 c) einen einzigen leeren Wahlzettel.
 2
 Durch Perforation voneinander getrennt sind nur das Beiblatt und der leere
@@ -566,31 +571,26 @@ Auf dem leeren Wahlzettel wird ausdrücklich erwähnt, dass nur dieser in
 das Wahlzettelkuvert oder in die Urne gelegt werden darf.
 5
 Für die Wahlzettelbogengestaltung im Majorzverfahren sind im Weiteren
-die Muster in den Anhängen 2 bis 43) massgebend.
-§ 47c *
-Geringfügige Anpassungen
-1
-Im Einvernehmen mit der Wahlaufsicht (§ 6 Abs. 1 Wahl- und Abstimmungsgesetz4)) kann die Staatskanzlei geringfügige Anpassungen an den
-Mustern der Wahlzettelbogen gemäss den Anhängen 1 bis 45) vornehmen, so
-namentlich redaktionelle Bereinigungen, Anpassungen der Schriftgrössen
-oder Veränderungen der grafischen Elemente. Die Staatskanzlei orientiert
-die Einwohnergemeinden.
+die Muster in den Anhängen 2 bis 47) massgebend.
 
-1)
-2)
-3)
-4)
 5)
+6)
+7)
 
 BGS 131.2-A1
 BGS 131.1
 BGS 131.2-A2, BGS 131.2-A3, BGS 131.2-A4
-BGS 131.1
-BGS 131.2-A1, BGS 131.2-A2, BGS 131.2-A3, BGS 131.2-A4
 
 13
 
 131.2
+§ 47c *
+Geringfügige Anpassungen
+1
+Im Einvernehmen mit der Wahlaufsicht (§ 6 Abs. 1 Wahl- und Abstimmungsgesetz8)) kann die Staatskanzlei geringfügige Anpassungen an den
+Mustern der Wahlzettelbogen gemäss den Anhängen 1 bis 4 9) vornehmen,
+so namentlich redaktionelle Bereinigungen, Anpassungen der Schriftgrössen oder Veränderungen der grafischen Elemente. Die Staatskanzlei orientiert die Einwohnergemeinden.
+
 9.4. Weitere Bestimmungen *
 § 48
 Bereinigung veränderter Wahlzettel
@@ -619,15 +619,22 @@ Losziehung bei Stimmengleichheit; Verfahren
 1
 Die Standesweibelin oder der Standesweibel bzw. der Landschreiber oder
 deren Stellvertretung zieht das Los bei den Ständerats-, den Regierungsratsund den Richterwahlen. Bei der Losziehung sind anwesend die Frau Landammann bzw. der Landammann und die Landschreiberin bzw. der Landschreiber.
+8)
+9)
+
+14
+
+BGS 131.1
+BGS 131.2-A1, BGS 131.2-A2, BGS 131.2-A3, BGS 131.2-A4
+
+131.2
 2
+
 In den übrigen Fällen zieht die Gemeindeweibelin oder der Gemeindeweibel das Los in Anwesenheit der Gemeindepräsidentin bzw. des Gemeindepräsidenten und der Gemeindeschreiberin bzw. des Gemeindeschreibers
 oder deren Stellvertretung.
 3
 Die betroffenen Kandidatinnen und Kandidaten sind zur Losziehung einzuladen.
 
-14
-
-131.2
 10. Verschiedene Bestimmungen
 § 52
 Amtsführung bis zur Wahl des Präsidiums
@@ -641,7 +648,9 @@ Wird eine Wahl kassiert, haben die bisherigen Mitglieder der Behörde die
 Amtsgeschäfte so lange weiterzuführen, bis eine gültige Neuwahl zustande
 gekommen ist.
 § 54
-Statistische Auswertung der Wahl- und Abstimmungsergebnisse
+
+Statistische Auswertung der Wahl- und
+Abstimmungsergebnisse
 1
 Der Regierungsrat ordnet nach Bedarf statistische Auswertungen der
 Wahl- und Abstimmungsergebnisse an.
@@ -651,19 +660,23 @@ Das Stimmgeheimnis ist zu wahren.
 Behebung von Mängeln
 1
 Werden bei der Stimmregisterführung oder bei der Vorbereitung und
-Durchführung von Wahlen und Abstimmungen Verfahrensmängel oder andere Unregelmässigkeiten festgestellt, trifft der Regierungsrat die notwendigen Verfügungen zur Behebung der Mängel. Er kann eine Wahl oder Abstimmung verschieben oder absagen oder eine Nachprüfung der Resultate
-anordnen.
+Durchführung von Wahlen und Abstimmungen Verfahrensmängel oder
+andere Unregelmässigkeiten festgestellt, trifft der Regierungsrat die notwendigen Verfügungen zur Behebung der Mängel. Er kann eine Wahl oder
+Abstimmung verschieben oder absagen oder eine Nachprüfung der Resultate anordnen.
 2
 Eine Nachprüfung ist anzuordnen, wenn ernsthafte Zweifel an der zuverlässigen Ermittlung des Ergebnisses einer Wahl oder einer Abstimmung bestehen.
 3
 Werden bei einer Nachprüfung der Wahl- oder Abstimmungsresultate Fehler festgestellt, verfügt der Regierungsrat die Berichtigung des Ergebnisses
 oder die Aufhebung der Wahl oder Abstimmung.
+15
+
+131.2
 § 56
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
-15
+16
 
 131.2
 
@@ -689,8 +702,9 @@ Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
-
-16
+24.01.2023
+24.01.2023
+24.01.2023
 
 Inkrafttreten
 01.07.2008
@@ -713,6 +727,9 @@ Inkrafttreten
 11.07.2015
 11.07.2015
 11.07.2015
+27.01.2023
+27.01.2023
+27.01.2023
 
 Element
 Erlass
@@ -735,6 +752,9 @@ Titel 9.3.
 § 47b
 § 47c
 Titel 9.4.
+Ingress
+§ 47a Abs. 2
+§ 47a Abs. 4
 
 Änderung
 Erstfassung
@@ -756,6 +776,9 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 
 GS Fundstelle
@@ -779,12 +802,18 @@ GS 2015/032
 GS 2015/032
 GS 2015/032
 GS 2015/032
+GS 2023/006
+GS 2023/006
+GS 2023/006
+
+17
 
 131.2
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
 § 5 Abs. 1
@@ -800,13 +829,18 @@ Titel 9.2.
 Titel 9.3.
 § 47 Abs. 2
 § 47a
+§ 47a Abs. 2
+§ 47a Abs. 4
 § 47b
 § 47c
 Titel 9.4.
 § 50 Abs. 1
 
+18
+
 Beschluss
 29.04.2008
+24.01.2023
 27.11.2012
 27.11.2012
 27.11.2012
@@ -822,6 +856,8 @@ Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
+24.01.2023
+24.01.2023
 07.07.2015
 07.07.2015
 07.07.2015
@@ -829,6 +865,7 @@ Beschluss
 
 Inkrafttreten
 01.07.2008
+27.01.2023
 01.01.2013
 01.01.2013
 01.01.2013
@@ -844,6 +881,8 @@ Inkrafttreten
 11.07.2015
 11.07.2015
 11.07.2015
+27.01.2023
+27.01.2023
 11.07.2015
 11.07.2015
 11.07.2015
@@ -854,6 +893,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -865,6 +905,8 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -873,6 +915,7 @@ aufgehoben
 
 GS Fundstelle
 GS 29, 707
+GS 2023/006
 GS 31, 687
 GS 31, 687
 GS 31, 687
@@ -888,9 +931,9 @@ GS 2015/032
 GS 2015/032
 GS 2015/032
 GS 2015/032
+GS 2023/006
+GS 2023/006
 GS 2015/032
 GS 2015/032
 GS 2015/032
 GS 2014/040
-
-17
