@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2015-07-11"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/1445/show_as_json"
+version: "2023-01-27"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/2409/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Wahl- und Abstimmungsgesetz
 
 (Wahl- und Abstimmungsverordnung, WAV)
 
-Vom 29. April 2008 (Stand 11. Juli 2015)
+Vom 29. April 2008 (Stand 27. Januar 2023)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom 28. September 2006[^1],
+gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom 28. September 2006[^1], \*
 
 beschliesst:
 
@@ -370,9 +370,11 @@ beschliesst:
 - b) für jede Liste einen separaten vorgedruckten Wahlzettel;
 - c) einen leeren Wahlzettel.
 
-<sup>2</sup> Die amtliche Wegleitung, die separaten vorgedruckten Wahlzettel sowie der leere Wahlzettel sind durch Perforation voneinander getrennt.
+<sup>2</sup> Die amtliche Wegleitung, die separaten vorgedruckten Wahlzettel sowie der leere Wahlzettel sind durch Perforation voneinander getrennt. Anstelle der Perforation können die voneinander zu trennenden Seiten auch geleimt sein. \*
 
 <sup>3</sup> Für die Wahlzettelbogengestaltung im Proporzverfahren ist im Weiteren das Muster im Anhang 1[^5] massgebend.
+
+<sup>4</sup> Anstelle eines Wahlzettelbogens kann auch ein amtliches Wahlzettelbüchlein gedruckt und verwendet werden. \*
 
 ###### § 47b \* Wahlzettelbogen bei Majorzwahlen
 
@@ -476,12 +478,16 @@ GS 29, 707
 | 07.07.2015 | 11.07.2015 | § 47b | eingefügt | GS 2015/032 |
 | 07.07.2015 | 11.07.2015 | § 47c | eingefügt | GS 2015/032 |
 | 07.07.2015 | 11.07.2015 | Titel 9.4. | eingefügt | GS 2015/032 |
+| 24.01.2023 | 27.01.2023 | Ingress | geändert | GS 2023/006 |
+| 24.01.2023 | 27.01.2023 | § 47a Abs. 2 | geändert | GS 2023/006 |
+| 24.01.2023 | 27.01.2023 | § 47a Abs. 4 | eingefügt | GS 2023/006 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.04.2008 | 01.07.2008 | Erstfassung | GS 29, 707 |
+| Ingress | 24.01.2023 | 27.01.2023 | geändert | GS 2023/006 |
 | § 1 Abs. 1, a) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 1 Abs. 1, b) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 5 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
@@ -497,6 +503,8 @@ GS 29, 707
 | Titel 9.3. | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
 | § 47 Abs. 2 | 07.07.2015 | 11.07.2015 | aufgehoben | GS 2015/032 |
 | § 47a | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
+| § 47a Abs. 2 | 24.01.2023 | 27.01.2023 | geändert | GS 2023/006 |
+| § 47a Abs. 4 | 24.01.2023 | 27.01.2023 | eingefügt | GS 2023/006 |
 | § 47b | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
 | § 47c | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
 | Titel 9.4. | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
