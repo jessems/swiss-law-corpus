@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "857.110"
 title: "Regolamento della legge sul rilancio dell’occupazione e sul sostegno ai disoccupati"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223619/it"
+version: "2023-01-27"
+source: "https://www.lexfind.ch/tolv/225404/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge sul rilancio dell’occupazione e sul sostegno ai disoccupati
 (RL-rilocc)1
-del 4 febbraio 1998 (stato 1° gennaio 2023)
+del 4 febbraio 1998 (stato 27 gennaio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sul rilancio dell’occupazione e sul sostegno ai disoccupati del 13 ottobre 1997 (Lrilocc);
@@ -155,9 +155,10 @@ g) trasmette gli atti al Ministero pubblico in caso di infrazioni all'art. 105 L
 di cui all'art. 106 LADI se commesse da impiegati di un organo d'esecuzione cantonale o di una
 cassa di disoccupazione privata;33
 h) svolgere i compiti assegnati all’autorità cantonale nell’ambito della sorveglianza del
-collocamento privato e della fornitura di personale a prestito giusta la LC, segnatamente
-riguardo all’esame delle domande, al rilascio e alla revoca delle autorizzazioni secondo la
-legislazione federale applicabile in materia.34
+collocamento privato e della fornitura di personale a prestito giusta la legge federale sul
+collocamento e il personale a prestito del 6 ottobre 1989 (LC), segnatamente riguardo all’esame
+delle domande, al rilascio e alla revoca delle autorizzazioni secondo la legislazione federale
+applicabile in materia.34
 Cassa cantonale contro la disoccupazione
 a) organizzazione e vigilanza35
 1La CCAD è subordinata, quanto alla sua organizzazione e al suo funzionamento, alla
@@ -184,7 +185,6 @@ residente da almeno un anno nel Canton Ticino.
 momento dell’inizio del periodo sussidiato.
 3…
 Domanda
-
 Nota marginale modificata dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263.
 Art. introdotto dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
 29 Frase modificata dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263.
@@ -193,7 +193,8 @@ Art. introdotto dal R 15.10.2003; in vigore dal 5.11.2003 - BU 2003, 281 e 513.
 32 Lett. reintrodotta dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263; precedenti modifiche: BU
 2008, 37; BU 2009, 492.
 33 Lett. modificata dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263.
-34 Lett. introdotta dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
+34 Lett. modificata dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24; precedente modifica: BU 2008,
+37.
 35 Nota marginale modificata dal R 23.6.2009; in vigore dal 1.1.2009 - BU 2009, 292.
 36 Cpv. introdotto dal R 23.6.2009; in vigore dal 1.1.2009 - BU 2009, 292.
 37 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedenti modifiche: BU 2000,
@@ -429,21 +430,19 @@ a) presupposti del diritto
 1Possono chiedere il sostegno di cui all’art. 6 L-rilocc le persone che desiderano avviare
 Art. 962
 una nuova attività indipendente o rilevare un’attività esistente se:
-a) hanno almeno 20 anni e
+a) hanno almeno 20 anni, oppure almeno 18 anni e una formazione professionale conclusa e63
 b) non hanno avviato altre attività lucrative indipendenti nel corso dei cinque anni precedenti la
 domanda.
 2Il Cantone assume i costi d’organizzazione dei corsi di formazione solo per i partecipanti che non
 sono al beneficio di prestazioni di sostegno all’attività indipendente previste dalla LADI.
 b) …
 c) domanda
-Art. 1063 1La domanda deve essere presentata in forma scritta su formulario ufficiale, completa
+Art. 1064 1La domanda deve essere presentata in forma scritta su formulario ufficiale, completa
 della documentazione richiesta dall'autorità competente (art. 6 cpv. 2 L-rilocc).
 2Per l'esame della domanda l'autorità competente può avvalersi del supporto di altri uffici
 dell'amministrazione cantonale o di enti esterni.
 d) rimborso degli oneri sociali
-Art. 1164 1Se è comprovato il pagamento degli oneri sociali, il sussidio viene versato annualmente
-sulla base dei giustificativi richiesti dall’autorità cantonale. Tali documenti devono essere inoltrati
-entro i primi sei mesi dell’anno successivo a quello per il quale si è richiesto il rimborso.
+
 Nota marginale introdotta dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 Nota marginale modificata dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 59 Art. introdotto dal R 31.5.2011; in vigore dal 1.6.2011 - BU 2011, 336.
@@ -451,20 +450,22 @@ Nota marginale modificata dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 55
 61 Art. introdotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 62 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedenti modifiche: BU 2000,
 288; BU 2008, 37; BU 2011, 336.
-63 Art. modificato dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263; precedenti modifiche: BU 2008,
+63 Lett. modificata dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24.
+64 Art. modificato dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263; precedenti modifiche: BU 2008,
 37; BU 2015, 550.
-64 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
 57
 58
 
 7
 
 857.110
+Art. 1165 1Se è comprovato il pagamento degli oneri sociali, il sussidio viene versato annualmente
+sulla base dei giustificativi richiesti dall’autorità cantonale. Tali documenti devono essere inoltrati
+entro i primi sei mesi dell’anno successivo a quello per il quale si è richiesto il rimborso.
 2I salari massimi di riferimento corrispondono al salario determinante per l’assicurazione contro la
-
 disoccupazione (guadagno assicurato).
 e) fideiussione
-Art. 11a65 1L’aiuto cantonale può essere concesso solo in relazione a fideiussioni accordate da
+Art. 11a66 1L’aiuto cantonale può essere concesso solo in relazione a fideiussioni accordate da
 organizzazioni che beneficiano degli aiuti previsti dalla legge federale sugli aiuti finanziari alle
 organizzazioni che concedono fideiussioni alle piccole e medie imprese del 6 ottobre 2006.
 2I costi relativi all’esame della pratica da parte dell’organizzazione che concede fideiussioni può
@@ -474,7 +475,7 @@ diritto cantonale.
 4La Divisione dell’economia decide in merito alle domande di garanzia e tiene una contabilità
 separata dei rischi di perdita.
 f) Corsi di formazione
-Art. 11b66 1Sono ammesse quali misure di sostegno esclusivamente i corsi di formazione in
+Art. 11b67 1Sono ammesse quali misure di sostegno esclusivamente i corsi di formazione in
 rapporto diretto con lo sviluppo delle competenze necessarie alla progettazione e alla gestione delle
 nuove attività indipendenti.
 2Sono espressamente escluse dalle misure finanziabili le formazioni di base, di perfezionamento o
@@ -484,55 +485,54 @@ dall’Ufficio delle misure attive.
 Indennità di trasloco
 (art. 7 L-rilocc)
 a) domanda
-Art. 1267 1Assieme alla domanda d’indennità il richiedente deve presentare:
+Art. 1268 1Assieme alla domanda d’indennità il richiedente deve presentare:
 a) …;
 b) il contratto di lavoro e di locazione nella regione di destinazione;
 c) tutti i documenti giustificativi comprovanti le spese di trasporto sostenute a causa del trasloco.
-b) termini68
+b) termini69
 2La domanda d’indennità deve essere presentata all’autorità competente entro 6 mesi dall’inizio
 dell’attività lavorativa.
-c) decisione69
+c) decisione70
 3L’autorità competente determina l’importo riconosciuto e procede al rimborso direttamente al
 beneficiario.
 Sezione 2
 Sostegno ai disoccupati
 Indennità straordinarie
 (art. 10 e 11 L-rilocc)
-1…70
+1…71
 Art. 13
 2L’indennità straordinaria di disoccupazione viene versata nella forma di un’indennità giornaliera.
 Per una settimana vengono corrisposte cinque indennità giornaliere.
 3Il disoccupato che chiede il versamento delle indennità straordinarie di disoccupazione soggiace
 alle prescrizioni di controllo previste dalla LADI.
-4…71
-5…72
-6…73
+4…72
+Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
 Art. introdotto dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-Art. introdotto dal R 31.5.2011; in vigore dal 1.6.2011 - BU 2011, 336.
-67 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-68 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
+67 Art. introdotto dal R 31.5.2011; in vigore dal 1.6.2011 - BU 2011, 336.
+68 Art. modificato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
 69 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-70 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45; precedente modifica: BU 2002,
+70 Nota marginale modificata dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
+71 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45; precedente modifica: BU 2002,
 288.
-71 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
 72 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
-73 Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
 65
 66
 
 8
 
 857.110
+5…73
+6…74
 
 Contributo ai premi assicurativi
 (art. 13 L-rilocc)
-Art. 1474 La domanda per l’ottenimento del sussidio deve essere presentata entro 6 mesi
+Art. 1475 La domanda per l’ottenimento del sussidio deve essere presentata entro 6 mesi
 dall’ultima indennità federale o cantonale percepita.
 Capitolo III
 Disposizioni diverse
 Art. 15
 
-…75
+…76
 
 Obblighi del datore di lavoro
 (art. 21 L-rilocc)
@@ -551,16 +551,17 @@ licenziato.
 Prestito di personale - impiego della cauzione
 (art. 14 LC)
 a) determinazione dei crediti salariali
-Art. 1776 1L’autorità competente, in caso d’impiego di una cauzione ai sensi dell’art. 39 cpv. 4 OC,
-procede alla pubblicazione nel Foglio ufficiale cantonale di un avviso per l’insinuazione dei crediti
-salariali e dei relativi mezzi di prova.
+Art. 1777 1L’autorità competente, in caso d’impiego di una cauzione ai sensi dell’art. 39 cpv. 4
+ordinanza sul collocamento e il personale a prestito del 16 gennaio 1991 (OC), procede alla
+pubblicazione nel Foglio ufficiale cantonale di un avviso per l’insinuazione dei crediti salariali e dei
+relativi mezzi di prova.78
 2Il termine per l’insinuazione dei crediti è di 30 giorni.
 3Scaduto il termine di cui al capoverso 1 l’autorità sottopone al prestatore e al garante i crediti
 insinuati e fissa un termine per pronunciarsi in merito agli stessi.
 4I crediti insinuati tardivamente sono ammessi sino al momento della ripartizione. Il creditore deve
 pagare le spese cagionate dal ritardo e può essere costretto ad una conveniente anticipazione.
 b) piano di ripartizione
-Art. 17a77 1L’autorità si determina in merito ad ogni credito insinuato e redige un piano di
+Art. 17a79 1L’autorità si determina in merito ad ogni credito insinuato e redige un piano di
 ripartizione.
 2Il piano di ripartizione è intimato ai lavoratori che hanno insinuato un credito salariale, al garante e
 alla cassa cantonale di disoccupazione. Se è pendente una procedura di fallimento nei confronti del
@@ -568,25 +569,30 @@ prestatore, il piano di ripartizione è trasmesso per informazione anche al comp
 d’esecuzione e fallimenti.
 3Dalla cauzione sono innanzitutto prelevate le spese vive, segnatamente le spese postali e di
 pubblicazione, sopportate per l’impiego della cauzione.
+
+Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
+Cpv. abrogato dal R 17.12.2002; in vigore dal 1.2.2003 - BU 2003, 45.
+75 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
+37.
+76 Art. abrogato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
+77 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
+37.
+78 Cpv. modificato dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24.
+79 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
+37.
+73
+74
+
+9
+
+857.110
 4Dopo la crescita in giudicato del piano di ripartizione l’autorità competente dispone il pagamento
+
 dei crediti ammessi nei limiti di copertura della cauzione. L’eventuale eccedenza è riversata al
 garante.
 Capitolo IV
 Restituzione delle prestazioni
 Privazione e restituzione
-74 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
-
-37.
-Art. abrogato dal R 23.1.2008; in vigore dal 1.1.2008 - BU 2008, 37.
-76 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
-37.
-77 Art. modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
-37.
-75
-
-9
-
-857.110
 Art. 18
 La privazione e la restituzione delle prestazioni o indennità previste dalla L-rilocc, sono
 decise dalle autorità competenti per la loro concessione.
@@ -597,7 +603,7 @@ Art. 19
 È abrogato il regolamento della legge sul sostegno all’occupazione e ai disoccupati del
 9 marzo 1994.
 Norma transitoria
-Art. 2078 Possono beneficiare delle indennità straordinarie di disoccupazione per gli ex dipendenti
+Art. 2080 Possono beneficiare delle indennità straordinarie di disoccupazione per gli ex dipendenti
 solo i disoccupati che hanno esaurito il diritto alle prestazioni LADI successivamente all’entrata in
 vigore del modificato art. 10 L-rilocc.
 Entrata in vigore
@@ -606,7 +612,7 @@ Questo regolamento, ottenuta l’approvazione della Confederazione giusta l’ar
 1 LADI, è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Canton Ticino ed entra
 in vigore il 1° marzo 1998.
 Pubblicato nel BU 1998, 37.
-Allegato 179
+Allegato 181
 I settori economici che possono beneficiare dell’incentivo all’assunzione (art. 3 cpv. 6 L-rilocc) sono*:
 B
 05-09
@@ -657,28 +663,24 @@ R
 90-93
 Attività artistiche, di intrattenimento e divertimento
 * La suddivisione delle attività segue la sistematica della nomenclatura generale delle attività
-economiche (NOGA) dell’Ufficio federale di statistica, Berna (Ed. 2008).
-Fino al 31 dicembre 2022 tutti i settori economici possono beneficiare dell’incentivo all’assunzione
-di giovani al primo impiego (art. 4a cpv. 3 L-rilocc).80
-Allegato 1a81
-Nessun distretto può beneficiare dell’incentivo all’assunzione (art. 3 cpv. 6 L-rilocc). Fino al 31
-dicembre 2022 il tasso di riferimento per l’incentivo all’assunzione di giovani al primo impiego è
-dell’1%. Tutti i distretti possono beneficiare dell’incentivo all’assunzione di giovani al primo impiego
-(art. 4a cpv. 3 L-rilocc).
-78 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
+economiche (NOGA) dell’Ufficio federale di statistica, Berna (Ed. 2008).82
+
+80 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
 
 37.
 Allegato modificato dal R 31.3.2021; in vigore dal 2.4.2021 - BU 2021, 114; precedenti modifiche: BU
 2000, 290 e 312; BU 2003, 240; BU 2004, 332; BU 2011, 366; BU 2015, 550; BU 2017, 93.
-80 Frase modificata dal R 2.2.2022; in vigore dal 4.2.2022 - BU 2022, 34.
-81 Allegato modificato dal R 2.2.2022; in vigore dal 4.2.2022 - BU 2022, 34; precedenti modifiche: BU
-2015, 550; BU 2017, 93; BU 2019, 143; BU 2021, 114.
-79
+82 Frase modificata dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24; precedente modifica: BU 2022,
+34.
+81
 
 10
 
 857.110
-Allegato 282
+Allegato 1a83
+Nessun distretto può beneficiare dell’incentivo all’assunzione (art. 3 cpv. 6 L-rilocc) e dell’incentivo
+all’assunzione di giovani al primo impiego (art. 4a cpv. 3 L-rilocc).
+Allegato 284
 Comprensori di competenza degli Uffici regionali di collocamento (art. 2a cpv. 2).
 La competenza territoriale degli Uffici regionali di collocamento è stabilita come segue:
 Ufficio regionale di collocamento di Bellinzona e Valli
@@ -696,7 +698,7 @@ Faido
 Riviera
 Bellinzona
 Giornico
-S. Antonino
+Sant’Antonino
 Biasca
 Lumino
 Serravalle
@@ -723,8 +725,7 @@ Avegno Gordevio
 Gambarogno
 Bosco Gurin
 Gordola
-Brione S/Minusio
-Lavertezzo
+Brione Sopra Minusio Lavertezzo
 Brissago
 Lavizzara
 Campo (Vallemaggia) Linescio
@@ -740,7 +741,7 @@ Minusio
 Muralto
 Onsernone
 Orselina
-Ronco S/Ascona
+Ronco Sopra Ascona
 Tenero-Contra
 Terre di Pedemonte
 Verzasca
@@ -796,9 +797,10 @@ Vernate
 Vezia
 Vico Morcote
 
-Allegato modificato dal R 26.10.2022; in vigore dal 1.1.2023 - BU 2022, 253; precedenti modifiche: BU
+Allegato modificato dal R 25.1.2023; in vigore dal 27.1.2023 - BU 2023, 24; precedenti modifiche: BU
+2015, 550; BU 2017, 93; BU 2019, 143; BU 2021, 114; BU 2022, 34.
+84 Allegato modificato dal R 26.10.2022; in vigore dal 1.1.2023 - BU 2022, 253; precedenti modifiche: BU
 2008, 37; BU 2017, 93.
-
-82
+83
 
 11
