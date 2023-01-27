@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/220687/fr"
+version: "2023-01-28"
+source: "https://www.lexfind.ch/tolv/225383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 mars 2021
+Dernières modifications au 28 janvier 2023
 
 Loi sur l’organisation des
 institutions de droit public
@@ -194,7 +194,8 @@ Art. 14
 Mandat
 Durée
 1 La durée du mandat des membres des conseils est de 5 ans.
-2 Le mandat commence au 1er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat.
+2 Le mandat commence au 1er février de l’année qui suit le renouvellement du Grand Conseil et du Conseil
+d’Etat.(6)
 3 Les membres nommés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de
 celui-ci.
 Cumul de mandats
@@ -210,6 +211,7 @@ communes, le personnel de l’institution et les autres entités disposant, de p
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
+
 Art. 16
 Conditions de nomination
 1 Pour être nommé membre d’un conseil, le candidat doit remplir les conditions suivantes :
@@ -652,6 +654,10 @@ janvier de l’année suivant le renouvellement d’un éventuel contrat de pres
 la présente loi n’entre pas en vigueur un 1er janvier, l’article 35, alinéa 2, prend effet au 1er janvier de l’année
 qui suit l’entrée en vigueur de la présente loi.(1)
 8 L’article 33 s’applique dès l’exercice comptable suivant l’année de l’entrée en vigueur de la présente loi.
+Modification du 24 novembre 2022
+9 Les mandats des personnes nommées à partir du 1 er décembre 2018 et encore en fonction lors de l’entrée en
+vigueur de la loi modifiant la loi sur les commissions officielles, du 24 novembre 2022, sont prolongés jusqu’au
+31 janvier 2024.(6)
 
 RSG
 A 2 24
@@ -667,6 +673,7 @@ Modifications :
 3. n.t. : 32/1
 4. n. : 3/1w; n.t. : 17/1b
 5. n.t. : 3/1f
+6. n. : 55/9; n.t. : 14/2
 
 Date
 d'adoption
@@ -686,10 +693,12 @@ vigueur
 23.11.2018
 28.02.2019
 28.01.2021
+24.11.2022
 
 28.07.2018
 26.01.2019
 11.05.2019
 27.03.2021
+28.01.2023
 
 Source SILGENEVE PUBLIC, 10
