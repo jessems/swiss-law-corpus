@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2018-01-27"
-source: "https://www.lexfind.ch/tolv/220662/fr"
+version: "2023-01-28"
+source: "https://www.lexfind.ch/tolv/225384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20: Loi sur les commissions officielles (LCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 janvier 2018
+Dernières modifications au 28 janvier 2023
 
 Loi sur les commissions
 officielles
@@ -46,7 +46,8 @@ l’objet d’une législation distincte.
 Art. 2
 Durée du mandat
 1 La durée du mandat des membres des commissions est de 5 ans. (9)
-2 Le mandat commence au 1er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat. (9)
+2 Le mandat commence au 1er février de l’année qui suit le renouvellement du Grand Conseil et du Conseil
+d’Etat.(14)
 3 Les commissaires désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue
 de celui-ci.
 Art. 3
@@ -70,16 +71,14 @@ sujettes à recours cantonal.
 4 Le Conseil d’Etat fixe par voie règlementaire les détails de la procédure de nomination.
 
 Chapitre II
-Art. 5
 
 Composition des commissions
-
-Critères de composition
 Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 20: Loi sur les commissions officielles (LCOf)
+Art. 5
+Critères de composition
 1 La composition des commissions se détermine d’abord par la législation spéciale qui les institue et les critères
-
 spécifiques qu’elle pose; ceux-ci ne peuvent toutefois contenir des discriminations liées au sexe, à l’âge ou à
 la nationalité des candidats.
 2 Les autorités de nomination s’assurent pour le surplus du respect des conditions posées à l’article 7.
@@ -143,7 +142,6 @@ pour les travaux de celle-ci.
 Art. 11
 
 Secret de fonction
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 20: Loi sur les commissions officielles (LCOf)
@@ -183,14 +181,17 @@ Publicité
 1 Les séances des commissions entrant dans le champ d’application de la présente loi, ainsi que celles des
 sous-commissions ou groupes de travail en dépendant, ne sont pas publiques; elles ne se déroulent à huis clos
 que si la loi le prévoit.
-2 La commission établit chaque année avant le 31 juillet un rapport annuel d’activité, qu’elle remet au Conseil
-d’Etat, qui le rend public.
-3 Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées
+2 La commission établit chaque année avant le 31 mars un rapport annuel d’activité, qu’elle remet au
+département dont elle dépend, qui le rend public. Le rapport contient un chapitre spécifique relatif à sa
+composition au regard des exigences relatives à la parité.(14)
+3 Le Conseil d’Etat tient une statistique de la composition de toutes les commissions officielles et établit un
+rapport chaque année.(14)
+4 Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées
 à l’article 11, alinéa 6, ne doivent communiquer spontanément au public des informations sur leurs travaux,
-sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat.
-4 Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur
+sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat. (14)
+5 Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur
 l’information du public, l’accès aux documents et la protection des données personnelles (1), du 5 octobre 2001,
-doivent être adressées au président de la commission, qui statue.
+doivent être adressées au président de la commission, qui statue. (14)
 Art. 15
 Procès-verbaux
 1 Toutes les séances de commission et de sous-commissions font l’objet de procès-verbaux, qui ne sont pas
@@ -206,13 +207,13 @@ instaurées par une loi, sauf si celle-ci dispose du contraire.
 prévu.
 3 En dérogation aux alinéas précédents, n’ont pas droit à une rémunération pour l’activité déployée dans ce
 cadre :
+Source SILGENEVE PUBLIC, 3
+
+rsGE A 2 20: Loi sur les commissions officielles (LCOf)
 a) les membres du personnel de l’administration cantonale siégeant en qualité de représentants de l’Etat, de
 représentants du personnel, de membres d’une organisation syndicale ou professionnelle;
 b) les membres du personnel d’une institution subventionnée par l’Etat et siégeant en qualité de représentant
 de ladite institution au sein de la commission;
-Source SILGENEVE PUBLIC, 3
-
-rsGE A 2 20: Loi sur les commissions officielles (LCOf)
 c) les magistrats du pouvoir judiciaire, lorsqu’ils sont membres de droit d’une commission;
 d) les membres du Conseil d’Etat.
 4 Le Conseil d’Etat détermine par voie réglementaire :
@@ -275,17 +276,23 @@ Modification du 13 septembre 2012
 mandat issu de ce renouvellement dure du 1er octobre 2012 au 31 mai 2014. Le mandat du conseil de la
 Fondation genevoise pour l'animation socioculturelle (FASe) et du conseil de la Fondation en faveur de la
 formation professionnelle et continue dure jusqu'au 31 mai 2014.(6)
-7 L'alinéa 6 prime toute disposition légale contraire. (6)
-Modification du 15 octobre 2015
-
 Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 20: Loi sur les commissions officielles (LCOf)
+7 L'alinéa 6 prime toute disposition légale contraire. (6)
+
+Modification du 15 octobre 2015
 8 Les mandats des entités visées à l’alinéa 6, ainsi que ceux des commissions soumises à la présente loi,
 
 renouvelés dès le 1er juin 2014, prennent fin le 30 novembre 2018. Il en va de même pour la commission du
 barreau.(13)
 9 L’alinéa 8 prime toute disposition légale contraire. (9)
+Modification du 24 novembre 2022
+10 Les mandats des personnes nommées à partir du 1 er décembre 2018 et encore en fonction lors de l’entrée
+en vigueur de la loi modifiant la loi sur les commissions officielles, du 24 novembre 2022, sont prolongés
+jusqu’au 31 janvier 2024.(14)
+11 Dès l’entrée en vigueur de la modification du 24 novembre 2022, les rapports annuels d’activité sont rendus
+avant le 31 janvier et ce jusqu’à et y compris l’année du renouvellement du Grand Conseil et du Conseil d’Etat. (14)
 
 RSG
 
@@ -309,6 +316,9 @@ a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
 11. n. : 6/2c
 12. n.t. : 8/1a
 13. n.t. : 23/8
+14. n. : (d. : 14/3-4 >> 14/4-5) 14/3, 23/10,
+23/11;
+n.t. : 2/2, 14/2
 
 Date
 d'adoption
@@ -346,10 +356,12 @@ vigueur
 29.01.2016
 25.11.2016
 24.11.2017
+24.11.2022
 
 01.05.2016
 30.03.2016
 01.01.2018
 27.01.2018
+28.01.2023
 
 Source SILGENEVE PUBLIC, 5
