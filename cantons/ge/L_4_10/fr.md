@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2022-04-30"
-source: "https://www.lexfind.ch/tolv/220727/fr"
+version: "2023-01-28"
+source: "https://www.lexfind.ch/tolv/225382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 avril 2022
+Dernières modifications au 28 janvier 2023
 
 Loi sur la protection générale des
 rives du lac
@@ -33,6 +33,16 @@ accès publics aux rives du lac en des lieux appropriés dans la mesure où il n
 naturels dignes de protection.
 2 Par rive du lac, on entend la partie terrestre riveraine et la partie aquatique délimitée par la zone littorale
 effective.
+Art. 1A(19) Installations solaires
+1 En application de l’article 18a, alinéa 2, lettre a, de la loi fédérale sur l’aménagement du territoire, du 22 juin
+1979, et selon les modalités de l’article 1, alinéa 3, de la loi sur les constructions et les installations diverses,
+du 14 avril 1988, la pose d’installations solaires n’est pas soumise à autorisation de construire, sous réserve de
+l’alinéa 2 et dans les limites fixées par le droit fédéral, en particulier à l’article 32a de l’ordonnance fédérale sur
+l’aménagement du territoire, du 28 juin 2000.
+2 La pose d’installations solaires sur des bâtiments au bénéfice d’une mesure de protection individuelle au sens
+de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ou désignés par le droit
+fédéral comme bien culturel d’importance nationale, est soumise à autorisation de construire, sur préavis de
+l’office du patrimoine et des sites.
 Art. 2(13) Périmètres
 1 Le périmètre du territoire à protéger, délimité par les plans N os 28122A-600, 28123-600 et 28124-600,
 complété ou adapté par les plans Nos 29287-516, 29691-228, 29760-530, 29779-541, 30002-198-261-516 et
@@ -56,6 +66,10 @@ la création d’un port public et l’extension du port de la Nautique le long 
 conséquence le plan N° 28122A-600 et les plans de zones annexés à la loi d’application de la loi fédérale sur
 l’aménagement du territoire, du 4 juin 1987.
 6 Le plan N° 30085A-506-530, adopté le 25 février 2022, modifie en conséquence le plan N° 28122A-600.(18)
+Source SILGENEVE PUBLIC, 1
+
+rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
+
 Art. 2A(13) Dispositions particulières liées au plan N° 30002-198-261-516
 1 Les secteurs de baignade sont accessibles au public et destinés à la baignade. Aucun bâtiment ou installation
 ne peut y être implanté. Seuls peuvent y être autorisés, dans le sous-secteur parc, 5 édicules d’un seul niveau,
@@ -66,11 +80,7 @@ secteur de renaturation doit être aménagé et maintenu.
 2 Le secteur de port de plaisance est accessible au public et destiné aux installations et ouvrages de protection
 nécessaires à l’amarrage de la navigation de plaisance et au stockage hors d’eau des dériveurs. Il doit permettre
 l’accès lacustre au secteur de port de pêche.
-Source SILGENEVE PUBLIC, 1
-
-rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 3 Le secteur de port de pêche est accessible au public et destiné à accueillir les bâtiments et installations
-
 nécessaires aux activités de pêche, notamment professionnelle, et aux activités de l’Etat liées au lac.
 4 Le secteur de renaturation est inaccessible au public et destiné à des espaces réservés à la faune et à la flore
 et à des interventions de renaturation. Des accès piétons aux autres secteurs, construits en superstructures,
@@ -115,7 +125,10 @@ et les installations diverses, du 14 avril 1988, n’est donc pas applicable.
 protéger peut être subordonné à l’accord du propriétaire que la partie de sa parcelle bordant le lac fasse l’objet
 d’aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d’enrochements
 ou de murs dont le maintien dans leur état actuel ne se justifie pas et dont la suppression ou la modification
-n’entraîne pas un coût disproportionné. Le département du territoire(15) (ci-après : département) peut, toutefois,
+Source SILGENEVE PUBLIC, 2
+
+rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
+n’entraîne pas un coût disproportionné. Le département du territoire (15) (ci-après : département) peut, toutefois,
 renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n’est pas applicable à l’octroi d’une
 autorisation portant sur une construction de peu d’importance.
 Art. 4
@@ -125,10 +138,6 @@ figurant à cet effet sur les plans visés à l’article 2, des plans de site a
 protection des monuments, de la nature et des sites, du 4 juin 1976.
 Art. 5(13) Alignements
 Les dispositions de l’article 15 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
-Source SILGENEVE PUBLIC, 2
-
-rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
-
 Art. 6
 Constructions lacustres
 1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties
@@ -137,7 +146,7 @@ immergées des parcelles riveraines du lac.
 avec l’utilisation du lac ou des ouvrages de protection contre l’érosion.
 3 En outre, dans les secteurs de port et de baignade accessibles au public, le département (15) peut autoriser des
 constructions lacustres, telles que murs, remblais, digues et installations, pour autant qu’elles soient
-nécessaires aux aménagements prévus par les plans annexés à la présente loi.(13)
+nécessaires aux aménagements prévus par les plans annexés à la présente loi. (13)
 4 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 21 juin 1991, sont
 réservées. A ce titre, le département, assisté de la commission consultative de la diversité biologique, veille
 plus particulièrement à la protection des grèves et des roselières, de même qu’à celle des lieux propices au
@@ -162,7 +171,7 @@ a) 1,50 m pour les murs, palissades à partir du niveau du terrain naturel;
 b) 2 m pour les haies.
 2 Afin de ménager les vues, les clôtures visées à l’alinéa 1, lettre a, doivent être discontinues.
 Art. 11(12) Frondaisons
-Le cadre végétal existant doit être sauvegardé. Au besoin, l’office cantonal de l'agriculture et de la nature (16) peut
+Le cadre végétal existant doit être sauvegardé. Au besoin, l’office cantonal de l'agriculture et de la nature(16) peut
 demander qu’il soit adapté. Les plantations nouvelles doivent s’intégrer au site tout en ménageant les vues. Un
 plan d’aménagements paysagers doit être joint à la requête d’autorisation de construire en cas de modification
 de l’état extérieur des lieux.
@@ -175,21 +184,21 @@ b) la végétation existante digne d’intérêt;
 c) les aménagements extérieurs tels que voies d’accès et places de parc;
 d) le calcul du rapport des surfaces.
 Art. 13(14) Dérogation
+Source SILGENEVE PUBLIC, 3
+
+rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 1 Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la
+
 présente loi, le département peut déroger aux articles 6 à 11.
 2 Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure
 accélérée, font l’objet d’un préavis de la commune concernée, de la commission des monuments, de la nature
-et des sites, le cas échéant de l’office cantonal de l’agriculture et de la nature (16), ainsi que de la commission
+et des sites, le cas échéant de l’office cantonal de l’agriculture et de la nature(16), ainsi que de la commission
 consultative de la diversité biologique.
 3 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune
 concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la
 nature(16), ainsi qu’à la commission consultative de la diversité biologique.
 Art. 14
-
 Restrictions du droit de propriété
-Source SILGENEVE PUBLIC, 3
-
-rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une
 mention au registre foncier.
 Art. 15
@@ -232,6 +241,7 @@ n.t. : 2, 5, 6/4
 13/2, 13/3)
 17. n.t. : 2/1 phr. 1
 18. n. : 2/6, 2B; n.t. : 2/1, 2/2, 2/3
+19. n. : 1A
 
 Date
 d'adoption
@@ -293,8 +303,10 @@ vigueur
 
 07.06.2019
 25.02.2022
+25.11.2022
 
 07.09.2019
 30.04.2022
+28.01.2023
 
 Source SILGENEVE PUBLIC, 4
