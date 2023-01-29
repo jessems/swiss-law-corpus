@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Ordonnance du 2 novembre 2022 sur les améliorations structurelles dans l’agriculture (Ordonnance sur les améliorations structurelles, OAS)"
 short: "OAS"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-754-20230101-fr-xml-6.xml"
+version: "2023-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20230130/fr/xml/fedlex-data-admin-ch-eli-cc-2022-754-20230130-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les améliorations structurelles<br>dans l’agriculture
 
 (Ordonnance sur les améliorations structurelles, OAS)
 
-du 2 novembre 2022 (État le 1<sup>er</sup> janvier 2023)
+du 2 novembre 2022 (État le 30 janvier 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1334,7 +1334,7 @@ Annexe 6
 
 ## 1. Crédit d’investissement pour l’aide initiale accordée pour encourager l’acquisition d’exploitations agricoles et de biens-fonds (art. 40, al. 2, let. a)
 
-- 1.1 Le montant du crédit d’investissement pour l’aide initiale est échelonné en fonction de la taille de l’exploitation. Le forfait représente 100 000 francs pour les exploitations à un UMOS et augmente ensuite par tranches de 25 000 francs pour chaque demi UMOS supplémentaire.
+- 1.1 Le montant du crédit d’investissement pour l’aide initiale est échelonné en fonction de la taille de l’exploitation. Le forfait représente 125 000 francs pour les exploitations à un UMOS et augmente ensuite par tranches de 25 000 francs pour chaque demi UMOS supplémentaire.
 - 1.2 Dans les régions visées à l’art. 6, al. 2, let. b et c, les exploitations de moins d’un UMOS obtiennent également un crédit d’investissement pour l’aide initiale d’un montant de 100 000 francs.
 - 1.3 Les exploitants d’une entreprise de pêche ou de pisciculture exerçant leur profession à titre principal obtiennent un crédit d’investissement pour l’aide initiale de 110 000 francs.
 
@@ -1482,10 +1482,10 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^9]: RS 784.101.1
 [^10]: RS 412.10
 [^11]: La version applicable du guide peut être consultée à l’adresse suivante: www.blw.admin.ch > Instruments > Paiements directs > Prestations écologiques requises > Bilan de fumure équilibré et analyses du sol (art. 13 OPD).
-[^12]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www. bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
-[^13]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www. bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
-[^14]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www. bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
-[^15]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www. bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
+[^12]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
+[^13]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
+[^14]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
+[^15]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
 [^16]: RS 910.13
 [^17]: RS 814.011
 [^18]: RS 700
