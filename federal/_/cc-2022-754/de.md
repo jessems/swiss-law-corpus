@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Verordnung vom 2. November 2022 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)"
 short: "SVV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2022-754-20230101-de-xml-6.xml"
+version: "2023-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20230130/de/xml/fedlex-data-admin-ch-eli-cc-2022-754-20230130-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Strukturverbesserungen <br>in der Landwirtschaft
 
 (Strukturverbesserungsverordnung, SVV)
 
-vom 2. November 2022 (Stand am 1. Januar 2023)
+vom 2. November 2022 (Stand am 30. Januar 2023)
 
 Der Schweizerische Bundesrat,
 

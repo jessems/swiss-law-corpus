@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Ordinanza del 2 novembre 2022 sui miglioramenti strutturali nell’agricoltura (Ordinanza sui miglioramenti strutturali, OMSt)"
 short: "OMSt"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-754-20230101-it-xml-6.xml"
+version: "2023-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20230130/it/xml/fedlex-data-admin-ch-eli-cc-2022-754-20230130-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui miglioramenti strutturali nell’agricoltura
 
 (Ordinanza sui miglioramenti strutturali, OMSt)
 
-del 2 novembre 2022 (Stato 1° gennaio 2023)
+del 2 novembre 2022 (Stato 30 gennaio 2023)
 
 Il Consiglio federale svizzero,
 
