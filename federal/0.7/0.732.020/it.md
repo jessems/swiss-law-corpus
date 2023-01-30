@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convenzione del 17 giugno 1994 sulla sicurezza nucleare"
 lang: "it"
-version: "2020-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20200519/it/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20200519-it-xml-5.xml"
+version: "2023-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20230131/it/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20230131-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificata dalla Svizzera con strumento depositato il 12 settembre 1996
 
 Entrata in vigore per la Svizzera l’11 dicembre 1996
 
-(Stato 19 maggio 2020)
+(Stato 31 gennaio 2023)
 
 *Preambolo*
 
@@ -326,17 +326,18 @@ Fatto a Vienna, il 17 giugno 1994.
 
 (Seguono le firme)
 
-Campo d’applicazione il 19 maggio 2020
+Campo d’applicazione il 31 gennaio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 29 giugno | 2011 A | 27 settembre | 2011 |
+| Angola | 21 settembre | 2020 A | 20 dicembre | 2020 |
 | Arabia Saudita | 18 marzo | 2010 A | 16 giugno | 2010 |
 | Argentina | 17 aprile | 1997 | 16 luglio | 1997 |
 | Armenia | 21 settembre | 1998 | 20 dicembre | 1998 |
 | Australia | 24 dicembre | 1996 | 24 marzo | 1997 |
 | Austria<sup>**</sup> | 26 agosto | 1997 | 24 novembre | 1997 |
-| Bahrein | 11 ottobre | 2011 A | 9 febbraio | 2011 |
+| Bahrein | 11 novembre | 2010 A | 9 febbraio | 2011 |
 | Bangladesh | 21 settembre | 1995 | 24 ottobre | 1996 |
 | Belarus | 29 ottobre | 1998 A | 27 gennaio | 1999 |
 | Belgio | 13 gennaio | 1997 | 13 aprile | 1997 |
@@ -351,11 +352,13 @@ Campo d’applicazione il 19 maggio 2020
 | Cile | 20 dicembre | 1996 | 20 marzo | 1997 |
 | Cina | 9 aprile | 1996 | 24 ottobre | 1996 |
 | Cipro | 17 marzo | 1999 A | 15 giugno | 1999 |
-| Comunità Europea dell’Energia Atomica (EURATOM)<sup>*</sup> | 31 gennaio | 2000 A | 30 aprile | 2000 |
+| Comunità Europea dell’Energia <br> Atomica(EURATOM)<sup>*</sup> | 31 gennaio | 2000 A | 30 aprile | 2000 |
+| Congo (Kinshasa) | 15 marzo | 2021 A | 13 giugno | 2021 |
 | Corea (Sud) | 19 settembre | 1995 | 24 ottobre | 1996 |
 | Croazia | 18 aprile | 1996 | 24 ottobre | 1996 |
 | Cuba | 3 luglio | 2017 | 1° ottobre | 2017 |
-| Danimarca<sup>*</sup> | 13 novembre | 1998 | 11 febbraio | 1999 |
+| Danimarca<sup>a</sup> | 13 novembre | 1998 | 11 febbraio | 1999 |
+| Groenlandia | 26 settembre | 2016 | 26 settembre | 2016 |
 | Emirati Arabi Uniti | 31 luglio | 2009 A | 29 ottobre | 2009 |
 | Estonia | 3 febbraio | 2006 A | 4 maggio | 2006 |
 | Finlandia | 22 gennaio | 1996 | 24 ottobre | 1996 |
@@ -396,6 +399,7 @@ Campo d’applicazione il 19 maggio 2020
 | Perù | 1° luglio | 1997 | 29 settembre | 1997 |
 | Polonia | 14 giugno | 1995 | 24 ottobre | 1996 |
 | Portogallo | 20 maggio | 1998 | 18 agosto | 1998 |
+| Quatar | 14 dicembre | 2020 A | 14 marzo | 2021 |
 | Regno Unito<sup>*</sup> | 17 gennaio | 1996 | 24 ottobre | 1996 |
 | Guernesey | 17 gennaio | 1996 | 24 ottobre | 1996 |
 | Isola di Man | 17 gennaio | 1996 | 24 ottobre | 1996 |
@@ -421,7 +425,7 @@ Campo d’applicazione il 19 maggio 2020
 | Ungheria | 18 marzo | 1996 | 24 ottobre | 1996 |
 | Uruguay | 3 settembre | 2003 | 2 dicembre | 2003 |
 | Vietnam | 16 aprile | 2010 A | 15 luglio | 2010 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup>Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): https://www.iaea.org/> Resources > treaties > treaties-under-IAEA-auspices, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, fran-cese ed inglese, può essere consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): https://www.iaea.org/> Resources > treaties > treaties-under-IAEA-auspices, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faroe. |  |  |  |  |
 
 [^1]: RU 1997 2379
 [^2]: RS 0.732.031
