@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convention du 17 juin 1994 sur la sûreté nucléaire"
 lang: "fr"
-version: "2020-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20200519/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20200519-fr-xml-5.xml"
+version: "2023-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20230131/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20230131-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 12 septembre 1996
 
 Entrée en vigueur pour la Suisse le 11 décembre 1996
 
-(Etat le 19 mai 2020)
+(État le 31 janvier 2023)
 
 *Préambule*
 
@@ -324,19 +324,20 @@ Fait à Vienne, le 17 juin 1994.
 
 (Suivent les signatures)
 
-Champ d’application le 19 mai 2020
+Champ d’application le 31 janvier 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 24 décembre | 1996 | 24 mars | 1997 |
 | Albanie | 29 juin | 2011 A | 27 septembre | 2011 |
 | Allemagne | 20 janvier | 1997 | 20 avril | 1997 |
+| Angola | 21 septembre | 2020 A | 20 décembre | 2020 |
 | Arabie Saoudite | 18 mars | 2010 A | 16 juin | 2010 |
 | Argentine | 17 avril | 1997 | 16 juillet | 1997 |
 | Arménie | 21 septembre | 1998 | 20 décembre | 1998 |
 | Australie | 24 décembre | 1996 | 24 mars | 1997 |
 | Autriche** | 26 août | 1997 | 24 novembre | 1997 |
-| Bahreïn | 11 octobre | 2011 A | 9 février | 2011 |
+| Bahreïn | 11 novembre | 2010 A | 9 février | 2011 |
 | Bangladesh | 21 septembre | 1995 | 24 octobre | 1996 |
 | Bélarus | 29 octobre | 1998 A | 27 janvier | 1999 |
 | Belgique | 13 janvier | 1997 | 13 avril | 1997 |
@@ -351,10 +352,12 @@ Champ d’application le 19 mai 2020
 | Chine | 9 avril | 1996 | 24 octobre | 1996 |
 | Chypre | 17 mars | 1999 A | 15 juin | 1999 |
 | [tab]Communauté européenne de l’énergie atomique (CEEA/EURATOM)* | 31 janvier | 2000 A | 30 avril | 2000 |
+| Congo (Kinshasa) | 15 mars | 2021 A | 13 juin | 2021 |
 | Corée (Sud) | 19 septembre | 1995 | 24 octobre | 1996 |
 | Croatie | 18 avril | 1996 | 24 octobre | 1996 |
 | Cuba | 3 juillet | 2017 | 1<sup>er</sup> octobre | 2017 |
-| Danemark* | 13 novembre | 1998 | 11 février | 1999 |
+| Danemark* <sup>a</sup> | 13 novembre | 1998 | 11 février | 1999 |
+| Groenland | 26 septembre | 2016 | 26 septembre | 2016 |
 | Émirats arabes unis | 31 juillet | 2009 A | 29 octobre | 2009 |
 | Espagne | 4 juillet | 1995 | 24 octobre | 1996 |
 | Estonie | 3 février | 2006 A | 4 mai | 2006 |
@@ -397,6 +400,7 @@ Champ d’application le 19 mai 2020
 | Pérou | 1<sup>er</sup> juillet | 1997 | 29 septembre | 1997 |
 | Pologne | 14 juin | 1995 | 24 octobre | 1996 |
 | Portugal | 20 mai | 1998 | 18 août | 1998 |
+| Qatar | 14 décembre | 2020 A | 14 mars | 2021 |
 | République tchèque | 18 septembre | 1995 | 24 octobre | 1996 |
 | Roumanie | 1<sup>er</sup> juin | 1995 | 24 octobre | 1996 |
 | Royaume-Uni* | 17 janvier | 1996 | 24 octobre | 1996 |
@@ -419,7 +423,7 @@ Champ d’application le 19 mai 2020
 | Ukraine* | 8 avril | 1998 | 7 juillet | 1998 |
 | Uruguay | 3 septembre | 2003 | 2 décembre | 2003 |
 | Vietnam | 16 avril | 2010 A | 15 juillet | 2010 |
-| <sup>*</sup> Réserves et déclarations.<sup>**</sup> Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site de l’Agence internationale de l’énergie atomique (AIEA): https://www.iaea.org/> Resources > treaties > treaties-under-IAEA-auspices, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.<sup>**</sup> Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site de l’Agence internationale de l’énergie atomique (AIEA): https://www.iaea.org/> Resources > treaties > treaties-under-IAEA-auspices, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux Iles Féroé. |  |  |  |  |
 
 [^1]: RO 1997 2380; FF 1995 IV 1308 RO 1997 2379
 [^2]: RS 0.732.031

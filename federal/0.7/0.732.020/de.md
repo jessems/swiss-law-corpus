@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit"
 lang: "de"
-version: "2020-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20200519/de/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20200519-de-xml-5.xml"
+version: "2023-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20230131/de/xml/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20230131-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1997** 2380; BBl **1995** IV 1343
 
 Abgeschlossen in Wien am 17. Juni 1994 <br>Von der Bundesversammlung genehmigt am 20. Juni 1996[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. September 1996 <br>In Kraft getreten für die Schweiz am 11. Dezember 1996
 
-(Stand am 19. Mai 2020)
+(Stand am 31. Januar 2023)
 
 *Präambel*
 
@@ -316,15 +316,16 @@ Geschehen zu Wien am 17. Juni 1994.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 19. Mai 2020
+Geltungsbereich am 31. Januar 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 29. Juni | 2011 B | 27. September | 2011 |
+| Angola | 21. September | 2020 B | 20. Dezember | 2020 |
 | Argentinien | 17. April | 1997 | 16. Juli | 1997 |
 | Armenien | 21. September | 1998 | 20. Dezember | 1998 |
 | Australien | 24. Dezember | 1996 | 24. März | 1997 |
-| Bahrain | 11. Oktober | 2011 B | 9. Februar | 2011 |
+| Bahrain | 11. November | 2010 B | 9. Februar | 2011 |
 | Bangladesch | 21. September | 1995 | 24. Oktober | 1996 |
 | Belarus | 29. Oktober | 1998 B | 27. Januar | 1999 |
 | Belgien | 13. Januar | 1997 | 13. April | 1997 |
@@ -335,7 +336,8 @@ Geltungsbereich am 19. Mai 2020
 | Bulgarien | 8. November | 1995 | 24. Oktober | 1996 |
 | Chile | 20. Dezember | 1996 | 20. März | 1997 |
 | China | 9. April | 1996 | 24. Oktober | 1996 |
-| Dänemark* | 13. November | 1998 | 11. Februar | 1999 |
+| Dänemark*<sup>a</sup> | 13. November | 1998 | 11. Februar | 1999 |
+| Grönland | 26. September | 2016 | 26. September | 2016 |
 | Deutschland | 20. Januar | 1997 | 20. April | 1997 |
 | Estland | 3. Februar | 2006 B | 4. Mai | 2006 |
 | [tab]Europäische Atomgemeinschaft (EURATOM)* | 31. Januar | 2000 B | 30. April | 2000 |
@@ -353,6 +355,8 @@ Geltungsbereich am 19. Mai 2020
 | Kambodscha | 5. April | 2012 B | 4. Juli | 2012 |
 | Kanada | 12. Dezember | 1995 | 24. Oktober | 1996 |
 | Kasachstan | 10. März | 2010 | 8. Juni | 2010 |
+| Katar | 14. Dezember | 2020 B | 14. März | 2021 |
+| Kongo (Kinshasa) | 15. März | 2021 B | 13. Juni | 2021 |
 | Korea (Süd-) | 19. September | 1995 | 24. Oktober | 1996 |
 | Kroatien | 18. April | 1996 | 24. Oktober | 1996 |
 | Kuba | 3. Juli | 2017 | 1. Oktober | 2017 |
@@ -411,6 +415,7 @@ Geltungsbereich am 19. Mai 2020
 | Jersey | 17. Januar | 1996 | 24. Oktober | 1996 |
 | Vietnam | 16. April | 2010 B | 15. Juli | 2010 |
 | Zypern | 17. März | 1999 B | 15. Juni | 1999 |
+| <sup>a</sup> Das Übereinkommen gilt nicht für die Färöer. |  |  |  |  |
 | * Vorbehalte und Erklärungen |  |  |  |  |
 | ** Einwendung.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht publiziert. Die französischen und englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): https://www.iaea.org/> Resources > treaties > treaties-under-IAEA-auspices eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
