@@ -3,800 +3,389 @@ jurisdiction: "VD"
 number: "840.11"
 title: "LOI sur le logement"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/209751/fr"
+version: "2023-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/840.11?id=1b9db09a-aa55-43a2-beba-dd12b7271035"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23610"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2013 (Actuelle)
-Document généré le : 14.10.2021
-
 LOI
+
 sur le logement
+
 (LL)
 
-840.11
-
 du 9 septembre 1975
+
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu la loi fédérale encourageant la construction et l'accession à la propriété de logements
-du 4 octobre 1974 [A]
+
+vu la loi fédérale encourageant la construction et l'accession à la propriété de logements du 4 octobre 1974[^1]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
-[A] Loi fédérale du 04.10.1974 encourageant la construction et l’accession à la propriété de
 
-logements (RS 843)
+# Titre I Généralités
 
-Titre I
+## Chapitre I But
 
-Généralités
+###### Art. 1
 
-Chapitre I
+<sup>1</sup> La présente loi a pour but de promouvoir une politique du logement qui mette à la disposition de la population des habitations adaptées à ses besoins et de favoriser un équilibre démographique satisfaisant des diverses régions du canton.
 
-But
+<sup>2</sup> Cette politique est fondée sur la collaboration de l'économie privée, des communes et de l'Etat.
 
-Art. 1
-1 La présente loi a pour but de promouvoir une politique du logement qui mette à la disposition de la
+## Chapitre II Tâches des communes
 
-population des habitations adaptées à ses besoins et de favoriser un équilibre démographique
-satisfaisant des diverses régions du canton.
+###### Art. 2[^2]
 
-2 Cette politique est fondée sur la collaboration de l'économie privée, des communes et de l'Etat.
+<sup>1</sup> Les autorités communales suivent en permanence l'évolution du problème du logement sur leur territoire et déterminent en tout temps les besoins non couverts pour les diverses catégories de logements. Elles prennent en temps opportun les mesures de prévention et d'exécution nécessaires pour maintenir ou créer un équilibre satisfaisant entre l'offre et la demande, notamment par l'acquisition, la cession et la mise à disposition de terrains à bâtir, des suggestions aux sociétés et particuliers pour la construction de logements répondant aux besoins, des facilités financières appropriées, telles que prêt, garantie ou cautionnement en faveur de constructeurs de logements à loyers modérés, prise en charge d'une part de l'intérêt.
 
-1
+<sup>2</sup> Les autorités communales doivent renseigner le département en charge du logement (ci-après : le département)[^3] au sujet de la situation du marché du logement sur leur territoire. Le département peut demander des rapports en tout temps.
 
-Chapitre II
-Art. 2
+###### Art. 3
 
-Tâches des communes
+<sup>1</sup> Les autorités communales s'efforcent de procurer un logement approprié aux familles et personnes établies sur leur territoire et à celles dont la présence dans la commune a une justification économique ou sociale; elles doivent vouer une attention toute particulière aux familles et personnes qui se trouvent privées de leur logement pour des raisons indépendantes de leur volonté (vente ou démolition d'immeuble, évacuation d'appartement insalubre, expropriation, incendie, etc.).
 
-3
+###### Art. 4
 
-1 Les autorités communales suivent en permanence l'évolution du problème du logement sur leur
+<sup>1</sup> Les communes où les problèmes posés par le logement revêtent une certaine importance doivent créer un «Office communal du logement».
 
-territoire et déterminent en tout temps les besoins non couverts pour les diverses catégories de
-logements. Elles prennent en temps opportun les mesures de prévention et d'exécution nécessaires
-pour maintenir ou créer un équilibre satisfaisant entre l'offre et la demande, notamment par
-l'acquisition, la cession et la mise à disposition de terrains à bâtir, des suggestions aux sociétés et
-particuliers pour la construction de logements répondant aux besoins, des facilités financières
-appropriées, telles que prêt, garantie ou cautionnement en faveur de constructeurs de logements à
-loyers modérés, prise en charge d'une part de l'intérêt.
-2 Les autorités communales doivent renseigner le département en charge du logement (ci-après : le
+###### Art. 5[^4]
 
-département)[B] au sujet de la situation du marché du logement sur leur territoire. Le département peut
-demander des rapports en tout temps.
-[B]
+<sup>1</sup> Les autorités cantonales et communales peuvent prescrire aux propriétaires et gérants d'immeubles l'obligation de renseigner les offices du logement sur le nombre d'appartements vacants, l'état locatif des nouveaux immeubles, leurs caractéristiques, etc., dans les limites fixées d'entente avec le département.
 
-Voir l'organigramme de l'Etat de Vaud
+<sup>2</sup> Les communes doivent remettre au département une copie des permis de construire des maisons d'habitation et des permis d'habiter, au fur et à mesure qu'elles les délivrent.
 
-Art. 3
-1 Les autorités communales s'efforcent de procurer un logement approprié aux familles et personnes
+###### Art. 6
 
-établies sur leur territoire et à celles dont la présence dans la commune a une justification économique
-ou sociale; elles doivent vouer une attention toute particulière aux familles et personnes qui se
-trouvent privées de leur logement pour des raisons indépendantes de leur volonté (vente ou démolition
-d'immeuble, évacuation d'appartement insalubre, expropriation, incendie, etc.).
+<sup>1</sup> Les communes doivent permettre l'édification rationnelle et économique de logements, par une adaptation judicieuse de leurs règlements sur la police des constructions.
 
-Art. 4
-1 Les communes où les problèmes posés par le logement revêtent une certaine importance doivent
+<sup>2</sup> Le Conseil d'Etat peut, lorsqu'il s'agit de la construction d'immeubles visés par la présente loi, fixer, dans le cadre de la loi sur les constructions et l'aménagement du territoire[^5] , des dispositions applicables à ces immeubles.
 
-créer un «Office communal du logement».
+###### Art. 7
 
-Art. 5
+<sup>1</sup> Lors de l'établissement de plans d'urbanisme, les autorités communales veillent à réserver des zones d'habitations collectives conformes aux besoins de la commune et de la région et tenant compte de leur développement prévisible.
 
-3
+<sup>2</sup> Lorsque l'intérêt général le commande, les mesures indiquées à l'alinéa précédent doivent avoir un caractère intercommunal.
 
-1 Les autorités cantonales et communales peuvent prescrire aux propriétaires et gérants d'immeubles
+## Chapitre III Tâches de l'Etat
 
-l'obligation de renseigner les offices du logement sur le nombre d'appartements vacants, l'état locatif
-des nouveaux immeubles, leurs caractéristiques, etc., dans les limites fixées d'entente avec le
-département.
-2 Les communes doivent remettre au département une copie des permis de construire des maisons
+###### Art. 8[^6]
 
-d'habitation et des permis d'habiter, au fur et à mesure qu'elles les délivrent.
+<sup>1</sup> L'Etat veille à la réalisation du but mentionné à l'article premier. Son action s'exerce par :
 
-Art. 6
-1 Les communes doivent permettre l'édification rationnelle et économique de logements, par une
+- a. une activité de coordination générale ;
+- b. une activité d'information ;
+- c. les mesures financières directes ou indirectes prévues dans le cadre de la présente loi.
 
-adaptation judicieuse de leurs règlements sur la police des constructions.
+<sup>2</sup> …
 
-3
+###### Art. 9[^7]
 
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
+<sup>1</sup> Une « Commission cantonale consultative du logement », représentant les principaux milieux intéressés au problème du logement, collabore avec le département à l'application de la présente loi.
 
-2
+<sup>2</sup> La Commission est désignée par le Conseil d'Etat, pour cinq ans. Les dispositions d'exécution règlent son fonctionnement.
 
-2 Le Conseil d'Etat peut, lorsqu'il s'agit de la construction d'immeubles visés par la présente loi, fixer,
+###### Art. 10
 
-dans le cadre de la loi sur les constructions et l'aménagement du territoire [C] , des dispositions
-applicables à ces immeubles.
-[C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+<sup>1</sup> Dans le cadre de son activité de coordination, l'Etat peut encourager des études ou des recherches sur des problèmes touchant au logement, notamment dans les domaines de la statistique, des études de marché, de l'abaissement du coût de la construction, de la conception du logement et des zones destinées à l'habitation.
 
-Art. 7
-1 Lors de l'établissement de plans d'urbanisme, les autorités communales veillent à réserver des zones
+<sup>2</sup> Il encourage le règlement paritaire des problèmes touchant aux relations entre locataires et propriétaires, notamment en matière de baux, de règlements de maisons, de règles et usages locatifs. Il peut recommander l'application de conventions adoptées paritairement par des organisations représentatives, si celles-ci en font la demande.
 
-d'habitations collectives conformes aux besoins de la commune et de la région et tenant compte de
-leur développement prévisible.
-2 Lorsque l'intérêt général le commande, les mesures indiquées à l'alinéa précédent doivent avoir un
+###### Art. 11
 
-caractère intercommunal.
+<sup>1</sup> Dans le cadre de son activité d'information, l'Etat renseigne les milieux intéressés sur la situation du marché du logement, sur les études en cours et sur leurs résultats, et sur tous les éléments d'intérêt général en sa possession sur le problème du logement.
 
-Chapitre III
-Art. 8
+# Titre II Mesures financières
 
-Tâches de l'Etat
+## Chapitre I Généralités
 
-3
+###### Art. 12[^8]
 
-1 L'Etat veille à la réalisation du but mentionné à l'article premier. Son action s'exerce par :
+<sup>1</sup> Lorsque la situation du logement dans tout ou partie du canton le justifie, une aide financière peut être octroyée dans les limites prévues dans le présent titre pour des réalisations économiquement rationnelles et socialement justifiées. Le cumul des mesures financières prévues au présent titre est, en principe, exclu.
 
-a.
+<sup>2</sup> Cette aide pourra être octroyée à des communes, des sociétés coopératives, des fondations, des sociétés à responsabilité limitée, des sociétés anonymes à actions exclusivement nominatives ou des particuliers.
 
-une activité de coordination générale ;
+<sup>3</sup> L'Etat encourage, en particulier, les projets intercommunaux et ceux favorisant la mixité sociale.
 
-b.
+<sup>4</sup> Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire[^9] .
 
-une activité d'information ;
+###### Art. 12a[^10]
 
-c.
+<sup>1</sup> L'aide financière est octroyée par :
 
-les mesures financières directes ou indirectes prévues dans le cadre de la présente loi.
+- a. le chef du département jusqu'à un million de francs, avec compétence de délégation au chef du service;
+- b. le Conseil d'Etat au-delà d'un million de francs.
 
-2…
+<sup>2</sup> Toute demande de mesure financière au sens du présent titre est adressée au département, par son service en charge du logement.
 
-Art. 9
+<sup>3</sup> Les décisions rendues par le chef de département ou de service peuvent faire l'objet d'un recours à l'autorité hiérarchique supérieure. Celle-ci statue définitivement.
 
-2, 3
+<sup>4</sup> Les décisions rendues par le Conseil d'Etat sont définitives.
 
-1 Une « Commission cantonale consultative du logement », représentant les principaux milieux
+<sup>5</sup> Les décisions cantonales ou communales relatives aux conditions d'occupation et au revenu locatif peuvent faire l'objet d'une réclamation. La loi sur la procédure administrative est applicable.
 
-intéressés au problème du logement, collabore avec le département à l'application de la présente loi.
-2 La Commission est désignée par le Conseil d'Etat, pour cinq ans. Les dispositions d'exécution règlent
+<sup>6</sup> ...
 
-son fonctionnement.
+## Chapitre II Garanties, emprunts, prêts et autres interventions des pouvoirs publics
 
-Art. 10
-1 Dans le cadre de son activité de coordination, l'Etat peut encourager des études ou des recherches
+###### Art. 13[^11]
 
-sur des problèmes touchant au logement, notamment dans les domaines de la statistique, des études
-de marché, de l'abaissement du coût de la construction, de la conception du logement et des zones
-destinées à l'habitation.
-2 Il encourage le règlement paritaire des problèmes touchant aux relations entre locataires et
+<sup>1</sup> L'autorité compétente au sens de l'article 12a (ci-après : l'autorité compétente) peut :
 
-propriétaires, notamment en matière de baux, de règlements de maisons, de règles et usages locatifs. Il
-peut recommander l'application de conventions adoptées paritairement par des organisations
-représentatives, si celles-ci en font la demande.
+- a. donner la garantie de l'Etat à des prêts ou en consentir elle-même aux taux les plus bas, destinés à financer l'acquisition et l'équipement de terrains, l'acquisition, l'étude et la construction de logements;
+- b. donner la garantie de l'Etat à des établissements de cautionnement pour des opérations entrant dans le cadre de la présente loi;
+- c. financer ou subsidier les études mentionnées à l'article 10, alinéa 1;
+- d. faciliter par son intervention la conclusion d'emprunts par les communes, ou par les constructeurs ou acquéreurs eux-mêmes avec la garantie de la commune, par cautionnement ou sous une autre forme;
+- e. subventionner les dépenses d'équipement occasionnées aux communes par la construction de logements à loyers modérés édifiés conformément à la présente loi;
+- f. subventionner les études intercommunales ayant pour objet la création de zones d'habitations collectives, notamment par l'établissement de plans de quartier.
 
-3
-2
+<sup>2</sup> Le taux des subventions prévues aux lettres e) et f) est fixé par l'autorité compétente, compte tenu de la situation du marché du logement dans les régions en cause et de la situation financière de la ou des communes requérantes.
 
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
-Modifié par la loi du 21.03.2006 entrée en vigueur le 01.07.2006
+<sup>3</sup> Les aides prévues à l'alinéa 1, lettres a), b) et d) peuvent être accordées pour la construction et l'acquisition de logements à prix modérés destinés à devenir la propriété de leur utilisateur.
 
-3
+###### Art. 14[^12]
 
-Art. 11
-1 Dans le cadre de son activité d'information, l'Etat renseigne les milieux intéressés sur la situation du
+<sup>1</sup> Les communes sur le territoire desquelles des logements sont édifiés par des propriétaires mis au bénéfice des dispositions de l'article 13, lettres a) et b), doivent, en règle générale, mettre gratuitement à disposition les terrains à bâtir ou accorder d'autres facilités ayant des effets au moins équivalents sur la réduction des charges des immeubles (prise en charge d'une partie des intérêts des capitaux, subventions, etc.; les exonérations fiscales prévues à l'art. 23, al. 1 et 2, n'entrent toutefois pas en considération).
 
-marché du logement, sur les études en cours et sur leurs résultats, et sur tous les éléments d'intérêt
-général en sa possession sur le problème du logement.
+<sup>2</sup> L'autorité compétente peut renoncer à demander une prestation de la commune dans les cas qu'elle estime justifiés.
 
-Titre II
+###### Art. 15
 
-Mesures financières
+<sup>1</sup> Le capital garanti ou prêté par l'Etat ne peut être supérieur à 240 millions de francs au total, ni dépasser, pour chaque construction, le 95 % des capitaux nécessaires, les fonds propres devant représenter le 5 % au minimum.
 
-Chapitre I
+<sup>2</sup> Les subventions prévues à l'article 13, lettres e) et f), ne sont pas comprises dans le montant fixé à l'alinéa premier. Elles font l'objet d'inscriptions au budget ou, le cas échéant, d'un décret du Grand Conseil.
 
-Généralités
+###### Art. 16
 
-Art. 12
+<sup>1</sup> Le Conseil d'Etat crée une institution dotée de la personnalité juridique ayant les tâches suivantes:
 
-3
+- 1. acquérir des terrains qui doivent servir à la création d'infrastructures et à l'édification de logements essentiellement à loyers modérés;
+- 2. préparer ces terrains à leur destination finale, notamment par l'étude de plans d'extension ou de plans de quartier et la création de l'équipement et des raccordements nécessaires;
+- 3. céder ces terrains à des communes, sociétés ou fondations sans but lucratif, sociétés anonymes à actions exclusivement nominatives, ou particuliers, essentiellement pour la réalisation de logements à loyers modérés; cette cession sera faite de préférence sous forme de droit de superficie, moyennant des garanties de longue durée quant à leur affectation selon les dispositions prévues aux articles 18 à 21;
+- 4. acquérir exceptionnellement des immeubles bâtis en vue de les céder selon les principes mentionnés au chiffre 3;
+- 5. si l'intérêt public le requiert, construire exceptionnellement des immeubles et les céder selon les principes mentionnés au chiffre 3 ci-dessus;
+- 6. gérer les immeubles qui n'ont pu être cédés;
+- 7. favoriser la création et le développement de sociétés construisant sans but lucratif, notamment par des prêts sous forme de terrains ou de financement des premières études, et coordonner leur action;
+- 8. assumer toutes autres tâches de préparation de terrains ou de constructions d'utilité publique que le Conseil d'Etat lui confiera.
 
-1 Lorsque la situation du logement dans tout ou partie du canton le justifie, une aide financière peut
+<sup>2</sup> Les fonds nécessaires à l'activité de cette institution lui seront fournis par des apports publics ou privés. Les apports de l'Etat sont limités par les dispositions de l'article 15.
 
-être octroyée dans les limites prévues dans le présent titre pour des réalisations économiquement
-rationnelles et socialement justifiées. Le cumul des mesures financières prévues au présent titre est,
-en principe, exclu.
-2 Cette aide pourra être octroyée à des communes, des sociétés coopératives, des fondations, des
+<sup>3</sup> Le Conseil d'Etat présente chaque année au Grand Conseil un rapport sur les opérations effectuées par l'institution.
 
-sociétés à responsabilité limitée, des sociétés anonymes à actions exclusivement nominatives ou des
-particuliers.
-3 L'Etat encourage, en particulier, les projets intercommunaux et ceux favorisant la mixité sociale.
-4 Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire
-[D] .
+<sup>4</sup> Cette institution est garantie par l'Etat, qui en a la maîtrise juridique et économique.
 
-[D] Voir règlement du 18.03.1988 sur les conditions de l'octroi de l'aide individuelle en matière de
+###### Art. 17[^13]
 
-logement (BLV 840.11.3), règlement du 24.07.1991 sur les conditions d'occupation des logements
-construits ou rénovés avec l'appui financier des pouvoirs publics (BLV 840.11.2) et arrêté du
-26.06.1996 fixant les conditions d'occupation des logements au bénéfice des abaissements
-complémentaires cantonaux et le taux de ces aides (BLV 840.11.4.1)
+<sup>1</sup> En règle générale, les garanties ou les prêts de l'Etat sont subordonnés à une garantie de la ou des communes intéressées. L'autorité compétente fixe la nature et les conditions de la garantie communale. L'autorité compétente peut renoncer à cette garantie dans les cas qu'elle estime justifiés.
 
-Art. 12a
+###### Art. 18[^14]
 
-3, 4, 5
+<sup>1</sup> Les modalités concernant les garanties, prêts et toute autre prestation des pouvoirs publics sont fixées dans une convention.
 
-1 L'aide financière est octroyée par :
+<sup>2</sup> Cette convention prévoit notamment les droits et obligations de l'Etat, de la commune et du propriétaire et en fixe la durée.
 
-a.
+<sup>3</sup> Le contrôle des pouvoirs publics sur le transfert, la gestion et les loyers des immeubles est en principe de durée illimitée.
 
-le chef du département jusqu'à un million de francs, avec compétence de délégation au chef du
-service;
+<sup>4</sup> L'autorité compétente peut toutefois, en accord avec les communes concernées, si les conditions du marché du logement le permettent, renoncer à son contrôle, le limiter dans le temps ou le remplacer par une surveillance lui permettant de réprimer les abus.
 
-b.
+<sup>5</sup> Le propriétaire ne peut se soustraire unilatéralement aux obligations qu'il a contractées en bénéficiant d'une aide des pouvoirs publics, même s'il a remboursé ou amorti les prêts ou subventions accordés ou garantis par l'Etat ou la commune.
 
-le Conseil d'Etat au-delà d'un million de francs.
+<sup>6</sup> Exceptionnellement, il pourra être libéré de ses engagements, moyennant un accord avec l'Etat et la commune sauvegardant les intérêts des locataires.
 
-2 Toute demande de mesure financière au sens du présent titre est adressée au département, par son
+###### Art. 19[^15]
 
-service en charge du logement.
+<sup>1</sup> L'Etat est au bénéfice d'une hypothèque légale, conformément au code de droit privé judiciaire vaudois[^16] , pour toutes les prestations qu'il fournit en vertu de la présente loi, notamment pour les prêts, subventions, cautionnements ou autres garanties, prises en charge d'intérêts, cessions gratuites de terrain, remboursements de leur prix ou pour les impôts non payés en vertu de l'exonération. La créance est imprescriptible.
 
-3 Les décisions rendues par le chef de département ou de service peuvent faire l'objet d'un recours à
+<sup>2</sup> L'hypothèque s'éteint si elle n'est pas inscrite au Registre foncier dans les six mois dès la convention, sur réquisition de l'autorité compétente, indiquant le nom du débiteur, les immeubles grevés et le montant de la garantie, accompagnée d'une copie de la convention certifiée conforme à l'original par le chef du service en charge du logement (ci-après : le service). Elle subsiste tant que dure la créance. Les communes jouissent également de la garantie hypothécaire prévue ci-dessus. L'inscription est requise par la municipalité.
 
-l'autorité hiérarchique supérieure. Celle-ci statue définitivement.
-3
-4
-5
+###### Art. 20
 
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+<sup>1</sup> Les immeubles construits ou acquis avec l'une des facilités prévues par la loi ne peuvent pas être vendus sans l'assentiment préalable de la commune et de l'Etat.
 
-4
+<sup>2</sup> Cette disposition s'applique également au transfert d'actions isolées ou en bloc.
 
-4 Les décisions rendues par le Conseil d'Etat sont définitives.
-5 Les décisions relatives à l'aide individuelle, aux conditions d'occupation, de revenu locatif et de prêt
+<sup>3</sup> Une autorisation de transfert n'est accordée que si le nouveau propriétaire souscrit aux engagements pris par le précédent bénéficiaire.
 
-au logement peuvent faire l'objet d'un recours, pour les décisions communales à la municipalité, pour
-les décisions du service au département. La loi sur la procédure administrative [E] est applicable.
-6 Les décisions rendues en vertu de l'alinéa 5 peuvent faire l'objet d'un recours au Tribunal cantonal. La
+<sup>4</sup> L'aliénation de l'immeuble ne peut justifier en aucun cas une hausse des loyers.
 
-loi sur la procédure administrative est applicable.
+<sup>5</sup> En cas d'aliénation, la commune et l'Etat ont un droit de préemption légal à l'égard du tiers acquéreur.
 
-[E] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+###### Art. 21
 
-Chapitre II
-Art. 13
+<sup>1</sup> La commune intéressée et l'Etat de Vaud ont le droit d'acquérir les immeubles construits avec l'appui de l'une des mesures financières prévues par la loi. Ce droit ne peut s'exercer que si les conditions légales ou conventionnelles ne sont pas respectées.
 
-Garanties, emprunts, prêts et autres interventions des
-pouvoirs publics
+<sup>2</sup> En cas de mise à disposition du terrain sous forme de droit de superficie, le prix d'achat se calcule suivant les dispositions spéciales fixées le cas échéant dans l'acte constitutif de ce droit.
 
-3
+<sup>3</sup> Dans tous les autres cas, le prix d'achat se calcule d'après le prix d'achat du terrain, sans intérêts, et la valeur de la construction au moment du transfert. La valeur de la construction ne peut toutefois excéder le coût net de l'immeuble et des travaux en plus-value autorisés par l'OCL , moins les amortissements de vétusté prévus par les dispositions légales, provisions, réserves et le report à nouveau du compte de pertes et profits.
 
-1 L'autorité compétente au sens de l'article 12a (ci-après : l'autorité compétente) peut :
+###### Art. 22[^17]
 
-a.
+<sup>1</sup> Les dispositions d'application précisent les catégories de logements pouvant bénéficier des mesures de la présente loi et fixent les autres conditions, notamment l'amortissement, les limites du coût de construction, le contrôle de la qualité des plans et de la construction, l'échelonnement éventuel des travaux, les locataires admissibles, le nombre de pièces et de personnes par logement, le montant du loyer, les limites de revenus, les conditions de domicile, les limitations à la sous-location, la restriction du droit d'aliéner, l'utilisation du droit de superficie, les conditions de transfert de propriété, le droit d'emption, le droit de préemption, les mentions au Registre foncier, la représentation de l'Etat et des communes dans les sociétés bénéficiaires, les mesures de contrôle fixées par l'autorité compétente, les limites de rendement et de rémunération des fonds propres.
 
-donner la garantie de l'Etat à des prêts ou en consentir elle-même aux taux les plus bas, destinés à
-financer l'acquisition et l'équipement de terrains, l'acquisition, l'étude et la construction de
-logements;
+<sup>2</sup> Les communes sont chargées de veiller à la stricte observation des conditions fixées en application du présent article.
 
-b.
+<sup>3</sup> Le département, par son service en charge du logement, peut déléguer aux autorités communales les tâches de contrôle des conditions d'occupation, la révision de la comptabilité, la surveillance de l'administration et de la gérance des immeubles construits ou rénovés avec l'appui financier du canton et de la commune.
 
-donner la garantie de l'Etat à des établissements de cautionnement pour des opérations entrant
-dans le cadre de la présente loi;
+###### Art. 22a[^18]
 
-c.
+<sup>1</sup> Les autorités cantonales fournissent, gratuitement et sur demande motivée, au service en charge du logement ou, par son intermédiaire, à l'autorité communale au bénéfice d'une délégation de compétences, les informations dont il a besoin pour atteindre le but qui lui incombe en vertu de la présente loi.
 
-financer ou subsidier les études mentionnées à l'article 10, alinéa 1;
+## Chapitre III Exonérations fiscales et autres
 
-d.
+###### Art. 23[^19]
 
-faciliter par son intervention la conclusion d'emprunts par les communes, ou par les constructeurs
-ou acquéreurs eux-mêmes avec la garantie de la commune, par cautionnement ou sous une autre
-forme;
+<sup>1</sup> Les personnes morales remplissant les conditions de la présente loi, celles de ses dispositions d'application[^20] et de l'article 90g de la loi sur les impôts directs cantonaux (LI) du 4 juillet 2000[^21] sont exonérées, totalement ou partiellement, du droit de mutation sur l'achat de leur immeuble et de l'impôt complémentaire sur les immeubles.
 
-e.
+<sup>2</sup> En outre, ces personnes morales bénéficient de l'exonération de l'impôt sur le bénéfice et le capital afférents aux logements dont la construction a été terminée après le 1er janvier 1961 et qui répondent aux conditions de la présente loi et ses dispositions d'application.
 
-subventionner les dépenses d'équipement occasionnées aux communes par la construction de
-logements à loyers modérés édifiés conformément à la présente loi;
+<sup>3</sup> …
 
-f.
+<sup>4</sup> Toutefois, pour les sociétés anonymes, l'exonération est subordonnée à la condition qu'elles fournissent l'état des détenteurs de leur capital avec, pour chacun d'eux, l'indication du nombre de titres et en cas de transfert des actions, du prix de cession de celles-ci.
 
-subventionner les études intercommunales ayant pour objet la création de zones d'habitations
-collectives, notamment par l'établissement de plans de quartier.
+<sup>5</sup> Les particuliers remplissant les conditions de la présente loi et de ses dispositions d'application sont exonérés du droit de mutation afférent à l'achat de tout immeuble affecté à la construction de logements à loyer modéré.
 
-2 Le taux des subventions prévues aux lettres e) et f) est fixé par l'autorité compétente, compte tenu de
+###### Art. 24[^22]
 
-la situation du marché du logement dans les régions en cause et de la situation financière de la ou des
-communes requérantes.
-3 Les aides prévues à l'alinéa 1, lettres a), b) et d) peuvent être accordées pour la construction et
+<sup>1</sup> Les demandes d'exonération formulées en application de l'article précédent sont adressées au département en charge des finances qui statue après avoir reçu les renseignements nécessaires du département.
 
-l'acquisition de logements à prix modérés destinés à devenir la propriété de leur utilisateur.
+###### Art. 25
 
-3
+<sup>1</sup> Les actes, tels que les conventions, reconnaissances de dettes, réquisitions au Registre foncier, titres hypothécaires, etc., établis conformément à la présente loi et à ses dispositions d'exécution[^20] , sont exonérés du droit de timbre cantonal[^23] et de tous émoluments.
 
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
+###### Art. 26
 
-5
+<sup>1</sup> L'exonération de l'impôt foncier communal sans défalcation[^24] est du ressort des communes.
 
-Art. 14
+## Chapitre IV Prise en charge par les pouvoirs publics d'une partie de l'intérêt ou de l'amortissement et péréquation des loyers
 
-3
+###### Art. 27
 
-1 Les communes sur le territoire desquelles des logements sont édifiés par des propriétaires mis au
+<sup>1</sup> Lorsque les facilités prévues aux articles 13, 14 et 23 à 26 ne permettent pas de construire des logements à loyer suffisamment bas eu égard aux ressources des catégories de personnes et de familles en cause, l'Etat peut assumer, le cas échéant conjointement avec la commune et la Confédération, le paiement momentané de tout ou partie des amortissements et des charges de l'immeuble, renoncer à ce paiement si c'est lui qui a prêté les fonds, ou garantir le remboursement de ces charges si c'est un tiers qui les supporte momentanément. L'abaissement des charges de l'immeuble qui résulte de l'intervention des pouvoirs publics doit être intégralement reporté sur les loyers.
 
-bénéfice des dispositions de l'article 13, lettres a) et b), doivent, en règle générale, mettre gratuitement
-à disposition les terrains à bâtir ou accorder d'autres facilités ayant des effets au moins équivalents
-sur la réduction des charges des immeubles (prise en charge d'une partie des intérêts des capitaux,
-subventions, etc.; les exonérations fiscales prévues à l'art. 23, al. 1 et 2, n'entrent toutefois pas en
-considération).
-2 L'autorité compétente peut renoncer à demander une prestation de la commune dans les cas qu'elle
+<sup>2</sup> Les loyers ou les charges seront ensuite adaptés régulièrement de manière à permettre dans un délai fixé par l'autorité cantonale le remboursement avec intérêt des montants avancés ou garantis par l'Etat.
 
-estime justifiés.
+<sup>3</sup> Le propriétaire peut être contraint, aux même conditions, de renoncer momentanément à une partie de la rémunération admise pour ses fonds propres.
 
-Art. 15
-1 Le capital garanti ou prêté par l'Etat ne peut être supérieur à 240 millions de francs au total, ni
+<sup>4</sup> Le Conseil d'Etat fixe les modalités d'exécution[^25] .
 
-dépasser, pour chaque construction, le 95 % des capitaux nécessaires, les fonds propres devant
-représenter le 5 % au minimum.
-2 Les subventions prévues à l'article 13, lettres e) et f), ne sont pas comprises dans le montant fixé à
+###### Art. 28[^26]
 
-l'alinéa premier. Elles font l'objet d'inscriptions au budget ou, le cas échéant, d'un décret du Grand
-Conseil.
+<sup>1</sup> L'aide financière à la pierre est une contribution à fonds perdu destinée à diminuer la charge locative de l'immeuble.
 
-Art. 16
-1 Le Conseil d'Etat crée une institution dotée de la personnalité juridique ayant les tâches suivantes:
+<sup>2</sup> Elle est versée aux propriétaires prévus à l'article 12 de la loi pour la construction ou la rénovation des logements à loyers modérés[^27] .
 
-3
+<sup>3</sup> L'aide à la pierre est octroyée, en principe, pour une durée de 15 ans. L'approbation du budget annuel de l'Etat par le Grand Conseil est réservée.
 
-1.
+<sup>4</sup> Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire[^25] .
 
-acquérir des terrains qui doivent servir à la création d'infrastructures et à l'édification de logements
-essentiellement à loyers modérés;
+###### Art. 29
 
-2.
+<sup>1</sup> Si le loyer payé par une famille ou une personne habitant un immeuble construit avec l'aide des pouvoirs publics excède une part supportable de son revenu malgré l'application des dispositions des articles précédents, l'Etat peut assumer à fonds perdu, conjointement avec la commune et le cas échéant la Confédération, une part supplémentaire des charges afférentes au logement de l'intéressé.
 
-préparer ces terrains à leur destination finale, notamment par l'étude de plans d'extension ou de
-plans de quartier et la création de l'équipement et des raccordements nécessaires;
+<sup>2</sup> Cette prise en charge ne peut excéder la moitié de l'intérêt du capital engagé. Elle peut être portée aux trois quarts de cet intérêt lorsqu'il s'agit d'appartements de 1 ou 2 pièces pour personnes âgées, d'appartements pour invalides ou d'appartements de 4 pièces ou plus destinés à des familles nombreuses. A titre exceptionnel, le Conseil d'Etat peut apporter d'autres dérogations à la règle générale dans les cas qu'il estime justifiés.
 
-3.
+<sup>3</sup> La participation communale est en principe égale à celle de l'Etat. Toutefois, le Conseil d'Etat a la possibilité de diminuer ou de supprimer les contributions de la commune afin de tenir compte de la situation et de ses possibilités. Il peut accepter aussi que la part communale soit assumée par un tiers. L'aide prévue au présent article peut être accordée à des locataires habitant des immeubles du marché libre à la condition que les loyers ne soient pas excessifs et que le propriétaire de l'immeuble accepte que le loyer de l'appartement intéressé ne puisse être augmenté sans l'accord des autorités compétentes.
 
-céder ces terrains à des communes, sociétés ou fondations sans but lucratif, sociétés anonymes à
-actions exclusivement nominatives, ou particuliers, essentiellement pour la réalisation de logements
-à loyers modérés; cette cession sera faite de préférence sous forme de droit de superficie,
-moyennant des garanties de longue durée quant à leur affectation selon les dispositions prévues aux
-articles 18 à 21;
+###### Art. 29a[^28]
 
-4.
+<sup>1</sup> Pour l'attribution d'un logement liée à l'aide à la pierre et pour l'aide individuelle au logement au sens des articles 28 et 29, la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[^29] est applicable en ce qui concerne le calcul du revenu déterminant, la composition de l'unité économique de référence et la hiérarchisation des prestations sociales.
 
-acquérir exceptionnellement des immeubles bâtis en vue de les céder selon les principes
-mentionnés au chiffre 3;
+###### Art. 30
 
-5.
+<sup>1</sup> Les dépenses occasionnées au canton par l'application de l'article 29 de la présente loi sont inscrites au budget annuel ou font l'objet de demandes de crédits supplémentaires.
 
-si l'intérêt public le requiert, construire exceptionnellement des immeubles et les céder selon les
-principes mentionnés au chiffre 3 ci-dessus;
+<sup>2</sup> Le Conseil d'Etat crée un fonds de roulement limité par les dispositions de l'article 15 qui servira à assurer les prestations prévues aux articles 13, lettre a), et 27.
 
-6.
+###### Art. 31
 
-gérer les immeubles qui n'ont pu être cédés;
+<sup>1</sup> Les dispositions de l'article 27 sont applicables dans le cadre de l'encouragement à l'acquisition de maisons familiales et de logements en propriété, mais non celles des articles 28 et 29.
 
-7.
+###### Art. 32[^30]
 
-favoriser la création et le développement de sociétés construisant sans but lucratif, notamment par
-des prêts sous forme de terrains ou de financement des premières études, et coordonner leur action;
+<sup>1</sup> L'autorité compétente peut octroyer une aide financière sous forme de prêts sans intérêts pour la transformation, l'agrandissement ou la création de logements dans les volumes existants des maisons d'habitation construites dans les zones périphériques.
 
-8.
+<sup>2</sup> L'autorité compétente peut octroyer des prêts sans intérêts pour le financement de la construction ou la rénovation de la partie immobilière d'habitats destinés à l'accueil de personnes âgées.
 
-assumer toutes autres tâches de préparation de terrains ou de constructions d'utilité publique que le
-Conseil d'Etat lui confiera.
+<sup>3</sup> Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire[^25] .
 
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
+## Chapitre V Evaluation
 
-6
+###### Art. 32a[^31]
 
-2 Les fonds nécessaires à l'activité de cette institution lui seront fournis par des apports publics ou
+<sup>1</sup> Le Conseil d'Etat fait procéder régulièrement à l'évaluation des effets et de l'efficacité des mesures prises en application de la présente loi et de ses règlements d'application dans un rapport qu'il met à la disposition du Grand Conseil.
 
-privés. Les apports de l'Etat sont limités par les dispositions de l'article 15.
+<sup>2</sup> Cette évaluation est faite par un organisme indépendant de l'administration.
 
-3 Le Conseil d'Etat présente chaque année au Grand Conseil un rapport sur les opérations effectuées
+# Titre III Sanctions administratives et pénales
 
-par l'institution.
+###### Art. 33
 
-4 Cette institution est garantie par l'Etat, qui en a la maîtrise juridique et économique.
+<sup>1</sup> Les infractions à la présente loi, ainsi qu'à ses dispositions d'application générales ou spéciales, sont passibles d'une amende de 20 à 20'000 francs. La poursuite a lieu conformément à la loi sur la répression des contraventions[^32] .
 
-Art. 17
+<sup>2</sup> Les facilités accordées peuvent en outre être immédiatement supprimées ou suspendues pour une durée indéterminée aux sociétés, organes et particuliers fautifs, cette suppression ou cette suspension ne pouvant entraîner aucune augmentation de loyer ni réalisation de baux.
 
-3
+<sup>3</sup> La restitution des sommes versées par l'Etat ou par les communes peut être exigée sans délai, de même que le paiement des impôts non payés en vertu de l'exonération. La décision de restitution a force exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et faillite[^33] .
 
-1 En règle générale, les garanties ou les prêts de l'Etat sont subordonnés à une garantie de la ou des
+<sup>4</sup> La poursuite des infractions tombant sous le coup de la loi pénale reste réservée.
 
-communes intéressées. L'autorité compétente fixe la nature et les conditions de la garantie
-communale. L'autorité compétente peut renoncer à cette garantie dans les cas qu'elle estime justifiés.
+# Titre IV Dispositions transitoires et finales
 
-Art. 18
+###### Art. 33a Dispositions transitoires de la loi modifiante du 8 novembre 2022[^34]
 
-3
+<sup>1</sup> Les recours contre les décisions notifiées avant l'entrée en vigueur de la modification de l'article 12a , alinéas 5 et 6 adoptée le 8 novembre 2022 demeurent régis par l'ancien droit.
 
-1 Les modalités concernant les garanties, prêts et toute autre prestation des pouvoirs publics sont
+###### Art. 34 …[^35]
 
-fixées dans une convention.
+###### Art. 35
 
-2 Cette convention prévoit notamment les droits et obligations de l'Etat, de la commune et du
+<sup>1</sup> Le Conseil d'Etat peut appliquer les nouvelles dispositions aux immeubles bénéficiant de l'aide des pouvoirs publics en vertu d'autres dispositions que celles de la présente loi.
 
-propriétaire et en fixe la durée.
+###### Art. 36
 
-3 Le contrôle des pouvoirs publics sur le transfert, la gestion et les loyers des immeubles est en
+<sup>1</sup> Le Conseil d'Etat peut décider que l'Etat participe aux charges causées par la construction de nouveaux logements en vertu des dispositions fédérales concernant l'encouragement à la construction de logements.
 
-principe de durée illimitée.
+###### Art. 37 …[^36]
 
-4 L'autorité compétente peut toutefois, en accord avec les communes concernées, si les conditions du
+###### Art. 38 …[^37]
 
-marché du logement le permettent, renoncer à son contrôle, le limiter dans le temps ou le remplacer
-par une surveillance lui permettant de réprimer les abus.
-
-5 Le propriétaire ne peut se soustraire unilatéralement aux obligations qu'il a contractées en bénéficiant
-
-d'une aide des pouvoirs publics, même s'il a remboursé ou amorti les prêts ou subventions accordés ou
-garantis par l'Etat ou la commune.
-6 Exceptionnellement, il pourra être libéré de ses engagements, moyennant un accord avec l'Etat et la
-
-commune sauvegardant les intérêts des locataires.
-
-Art. 19
-
-3, 6
-
-1 L'Etat est au bénéfice d'une hypothèque légale, conformément au code de droit privé judiciaire
-
-vaudois [F] , pour toutes les prestations qu'il fournit en vertu de la présente loi, notamment pour les
-prêts, subventions, cautionnements ou autres garanties, prises en charge d'intérêts, cessions gratuites
-de terrain, remboursements de leur prix ou pour les impôts non payés en vertu de l'exonération. La
-créance est imprescriptible.
-2 L'hypothèque s'éteint si elle n'est pas inscrite au Registre foncier dans les six mois dès la convention,
-
-sur réquisition de l'autorité compétente, indiquant le nom du débiteur, les immeubles grevés et le
-montant de la garantie, accompagnée d'une copie de la convention certifiée conforme à l'original par le
-chef du service en charge du logement (ci-après : le service). Elle subsiste tant que dure la créance. Les
-communes jouissent également de la garantie hypothécaire prévue ci-dessus. L'inscription est requise
-par la municipalité.
-3
-6
-
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-7
-
-[F] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-Art. 20
-1 Les immeubles construits ou acquis avec l'une des facilités prévues par la loi ne peuvent pas être
-
-vendus sans l'assentiment préalable de la commune et de l'Etat.
-
-2 Cette disposition s'applique également au transfert d'actions isolées ou en bloc.
-3 Une autorisation de transfert n'est accordée que si le nouveau propriétaire souscrit aux engagements
-
-pris par le précédent bénéficiaire.
-
-4 L'aliénation de l'immeuble ne peut justifier en aucun cas une hausse des loyers.
-5 En cas d'aliénation, la commune et l'Etat ont un droit de préemption légal à l'égard du tiers acquéreur.
-
-Art. 21
-1 La commune intéressée et l'Etat de Vaud ont le droit d'acquérir les immeubles construits avec l'appui
-
-de l'une des mesures financières prévues par la loi. Ce droit ne peut s'exercer que si les conditions
-légales ou conventionnelles ne sont pas respectées.
-
-2 En cas de mise à disposition du terrain sous forme de droit de superficie, le prix d'achat se calcule
-
-suivant les dispositions spéciales fixées le cas échéant dans l'acte constitutif de ce droit.
-
-3 Dans tous les autres cas, le prix d'achat se calcule d'après le prix d'achat du terrain, sans intérêts, et la
-
-valeur de la construction au moment du transfert. La valeur de la construction ne peut toutefois
-excéder le coût net de l'immeuble et des travaux en plus-value autorisés par l'OCL , moins les
-amortissements de vétusté prévus par les dispositions légales, provisions, réserves et le report à
-nouveau du compte de pertes et profits.
-
-Art. 22
-
-3
-
-1 Les dispositions d'application précisent les catégories de logements pouvant bénéficier des mesures
-
-de la présente loi et fixent les autres conditions, notamment l'amortissement, les limites du coût de
-construction, le contrôle de la qualité des plans et de la construction, l'échelonnement éventuel des
-travaux, les locataires admissibles, le nombre de pièces et de personnes par logement, le montant du
-loyer, les limites de revenus, les conditions de domicile, les limitations à la sous-location, la restriction
-du droit d'aliéner, l'utilisation du droit de superficie, les conditions de transfert de propriété, le droit
-d'emption, le droit de préemption, les mentions au Registre foncier, la représentation de l'Etat et des
-communes dans les sociétés bénéficiaires, les mesures de contrôle fixées par l'autorité compétente,
-les limites de rendement et de rémunération des fonds propres.
-2 Les communes sont chargées de veiller à la stricte observation des conditions fixées en application
-
-du présent article.
-
-3 Le département, par son service en charge du logement, peut déléguer aux autorités communales les
-
-tâches de contrôle des conditions d'occupation, la révision de la comptabilité, la surveillance de
-l'administration et de la gérance des immeubles construits ou rénovés avec l'appui financier du canton
-et de la commune.
-3
-
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
-
-8
-
-Art. 22a
-
-3
-
-1 Les autorités cantonales fournissent, gratuitement et sur demande motivée, au service en charge du
-
-logement ou, par son intermédiaire, à l'autorité communale au bénéfice d'une délégation de
-compétences, les informations dont il a besoin pour atteindre le but qui lui incombe en vertu de la
-présente loi.
-
-Chapitre III
-Art. 23
-
-Exonérations fiscales et autres
-
-1, 3
-
-1 Les personnes morales remplissant les conditions de la présente loi, celles de ses dispositions
-
-d'application [G] et de l'article 90g de la loi sur les impôts directs cantonaux (LI) du 4 juillet 2000 [H] sont
-exonérées, totalement ou partiellement, du droit de mutation sur l'achat de leur immeuble et de l'impôt
-complémentaire sur les immeubles.
-2 En outre, ces personnes morales bénéficient de l'exonération de l'impôt sur le bénéfice et le capital
-
-afférents aux logements dont la construction a été terminée après le 1er janvier 1961 et qui répondent
-aux conditions de la présente loi et ses dispositions d'application.
-3…
-4 Toutefois, pour les sociétés anonymes, l'exonération est subordonnée à la condition qu'elles
-
-fournissent l'état des détenteurs de leur capital avec, pour chacun d'eux, l'indication du nombre de
-titres et en cas de transfert des actions, du prix de cession de celles-ci.
-5 Les particuliers remplissant les conditions de la présente loi et de ses dispositions d'application sont
-
-exonérés du droit de mutation afférent à l'achat de tout immeuble affecté à la construction de
-logements à loyer modéré.
-
-[G] Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1)
-
-et règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés
-avec l'appui financier des pouvoirs publics (BLV 840.11.2)
-[H] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-Art. 24
-
-3
-
-1 Les demandes d'exonération formulées en application de l'article précédent sont adressées au
-
-département en charge des finances qui statue après avoir reçu les renseignements nécessaires du
-département.
-
-Art. 25
-1 Les actes, tels que les conventions, reconnaissances de dettes, réquisitions au Registre foncier, titres
-
-hypothécaires, etc., établis conformément à la présente loi et à ses dispositions d'exécution [G] , sont
-exonérés du droit de timbre cantonal [I] et de tous émoluments.
-
-3
-1
-
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
-Modifié par la loi du 04.07.2000 entrée en vigueur le 01.01.2001
-
-9
-
-[G] Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1)
-
-et règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés
-avec l'appui financier des pouvoirs publics (BLV 840.11.2)
-[I] Loi du 10.12.2013 sur le droit de timbre (BLV 652.11)
-
-Art. 26
-1 L'exonération de l'impôt foncier communal sans défalcation [J] est du ressort des communes.
-
-[J] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
-
-Chapitre IV
-
-Prise en charge par les pouvoirs publics d'une partie de
-l'intérêt ou de l'amortissement et péréquation des loyers
-
-Art. 27
-1 Lorsque les facilités prévues aux articles 13, 14 et 23 à 26 ne permettent pas de construire des
-
-logements à loyer suffisamment bas eu égard aux ressources des catégories de personnes et de
-familles en cause, l'Etat peut assumer, le cas échéant conjointement avec la commune et la
-Confédération, le paiement momentané de tout ou partie des amortissements et des charges de
-l'immeuble, renoncer à ce paiement si c'est lui qui a prêté les fonds, ou garantir le remboursement de
-ces charges si c'est un tiers qui les supporte momentanément. L'abaissement des charges de
-l'immeuble qui résulte de l'intervention des pouvoirs publics doit être intégralement reporté sur les
-loyers.
-2 Les loyers ou les charges seront ensuite adaptés régulièrement de manière à permettre dans un délai
-
-fixé par l'autorité cantonale le remboursement avec intérêt des montants avancés ou garantis par
-l'Etat.
-
-3 Le propriétaire peut être contraint, aux même conditions, de renoncer momentanément à une partie
-
-de la rémunération admise pour ses fonds propres.
-
-4 Le Conseil d'Etat fixe les modalités d'exécution [K] .
-
-[K] Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1)
-
-Art. 28
-
-3
-
-1 L'aide financière à la pierre est une contribution à fonds perdu destinée à diminuer la charge locative
-
-de l'immeuble.
-
-2 Elle est versée aux propriétaires prévus à l'article 12 de la loi pour la construction ou la rénovation des
-
-logements à loyers modérés [L] .
-
-3 L'aide à la pierre est octroyée, en principe, pour une durée de 15 ans. L'approbation du budget annuel
-
-de l'Etat par le Grand Conseil est réservée.
-
-3
-
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
-
-10
-
-4 Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire
-[K] .
-
-[K] Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1)
-[L] Cette loi n'existe pas. Il s'agit en fait de l'art. 12 de la présente loi
-
-Art. 29
-1 Si le loyer payé par une famille ou une personne habitant un immeuble construit avec l'aide des
-
-pouvoirs publics excède une part supportable de son revenu malgré l'application des dispositions des
-articles précédents, l'Etat peut assumer à fonds perdu, conjointement avec la commune et le cas
-échéant la Confédération, une part supplémentaire des charges afférentes au logement de l'intéressé.
-2 Cette prise en charge ne peut excéder la moitié de l'intérêt du capital engagé. Elle peut être portée aux
-
-trois quarts de cet intérêt lorsqu'il s'agit d'appartements de 1 ou 2 pièces pour personnes âgées,
-d'appartements pour invalides ou d'appartements de 4 pièces ou plus destinés à des familles
-nombreuses. A titre exceptionnel, le Conseil d'Etat peut apporter d'autres dérogations à la règle
-générale dans les cas qu'il estime justifiés.
-
-3 La participation communale est en principe égale à celle de l'Etat. Toutefois, le Conseil d'Etat a la
-
-possibilité de diminuer ou de supprimer les contributions de la commune afin de tenir compte de la
-situation et de ses possibilités. Il peut accepter aussi que la part communale soit assumée par un tiers.
-L'aide prévue au présent article peut être accordée à des locataires habitant des immeubles du marché
-libre à la condition que les loyers ne soient pas excessifs et que le propriétaire de l'immeuble accepte
-que le loyer de l'appartement intéressé ne puisse être augmenté sans l'accord des autorités
-compétentes.
-
-Art. 29a
-
-7
-
-1 Pour l'attribution d'un logement liée à l'aide à la pierre et pour l'aide individuelle au logement au sens
-
-des articles 28 et 29, la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises [M] est applicable en ce qui concerne le
-calcul du revenu déterminant, la composition de l'unité économique de référence et la hiérarchisation
-des prestations sociales.
-[M] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
-Art. 30
-1 Les dépenses occasionnées au canton par l'application de l'article 29 de la présente loi sont inscrites
-
-au budget annuel ou font l'objet de demandes de crédits supplémentaires.
-
-2 Le Conseil d'Etat crée un fonds de roulement limité par les dispositions de l'article 15 qui servira à
-
-assurer les prestations prévues aux articles 13, lettre a), et 27.
-
-7
-
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-
-11
-
-Art. 31
-1 Les dispositions de l'article 27 sont applicables dans le cadre de l'encouragement à l'acquisition de
-
-maisons familiales et de logements en propriété, mais non celles des articles 28 et 29.
-
-Art. 32
-
-3
-
-1 L'autorité compétente peut octroyer une aide financière sous forme de prêts sans intérêts pour la
-
-transformation, l'agrandissement ou la création de logements dans les volumes existants des maisons
-d'habitation construites dans les zones périphériques.
-2 L'autorité compétente peut octroyer des prêts sans intérêts pour le financement de la construction ou
-
-la rénovation de la partie immobilière d'habitats destinés à l'accueil de personnes âgées.
-
-3 Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire
-[K] .
-
-[K] Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1)
-
-Chapitre V
-Art. 32a
-
-Evaluation
-
-3
-
-1 Le Conseil d'Etat fait procéder régulièrement à l'évaluation des effets et de l'efficacité des mesures
-
-prises en application de la présente loi et de ses règlements d'application dans un rapport qu'il met à la
-disposition du Grand Conseil.
-2 Cette évaluation est faite par un organisme indépendant de l'administration.
-
-Titre III
-
-Sanctions administratives et pénales
-
-Art. 33
-1 Les infractions à la présente loi, ainsi qu'à ses dispositions d'application générales ou spéciales, sont
-
-passibles d'une amende de 20 à 20'000 francs. La poursuite a lieu conformément à la loi sur la
-répression des contraventions [N] .
-
-2 Les facilités accordées peuvent en outre être immédiatement supprimées ou suspendues pour une
-
-durée indéterminée aux sociétés, organes et particuliers fautifs, cette suppression ou cette suspension
-ne pouvant entraîner aucune augmentation de loyer ni réalisation de baux.
-3 La restitution des sommes versées par l'Etat ou par les communes peut être exigée sans délai, de
-
-même que le paiement des impôts non payés en vertu de l'exonération. La décision de restitution a
-force exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour
-dettes et faillite [O] .
-4 La poursuite des infractions tombant sous le coup de la loi pénale reste réservée.
-
-3
-
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
-
-12
-
-[N] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[O] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-
-Titre IV
-Art. 34
-
-Dispositions transitoires et finales
-…3
-
-Art. 35
-1 Le Conseil d'Etat peut appliquer les nouvelles dispositions aux immeubles bénéficiant de l'aide des
-
-pouvoirs publics en vertu d'autres dispositions que celles de la présente loi.
-
-Art. 36
-1 Le Conseil d'Etat peut décider que l'Etat participe aux charges causées par la construction de
-
-nouveaux logements en vertu des dispositions fédérales concernant l'encouragement à la construction
-de logements.
-
-Art. 37
-
-…3
-
-Art. 38
-
-…3
-
-3
-
-Modifié par la loi du 28.03.2006 entrée en vigueur le 01.10.2006
-
-13
+[^1]: Loi fédérale du 04.10.1974 encourageant la construction et l’accession à la propriété de logements (RS 843)
+[^2]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 2; entrée en vigueur au 01.10.2006)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 3 du 28.03.2006 (Modification Art. 5; entrée en vigueur au 01.10.2006)
+[^5]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^6]: Historique: Modif. 3 du 28.03.2006 (Abrogation Al. 2; entrée en vigueur au 01.10.2006)
+[^7]: Historique: Modif. 2 du 21.03.2006 (Modification Al. 2; entrée en vigueur au 01.07.2006) / Modif. 3 du 28.03.2006 (Modification Art. 9; entrée en vigueur au 01.10.2006)
+[^8]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1,2; entrée en vigueur au 01.10.2006; Introduction Al. 3,4; entrée en vigueur au 01.10.2006)
+[^9]: Voir règlement du 18.03.1988 sur les conditions de l'octroi de l'aide individuelle en matière de logement (BLV 840.11.3), règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics (BLV 840.11.2) et arrêté du 26.06.1996 fixant les conditions d'occupation des logements au bénéfice des abaissements complémentaires cantonaux et le taux de ces aides (BLV 840.11.4.1)
+[^10]: Historique: Modif. 3 du 28.03.2006 (Introduction Art. 12a; entrée en vigueur au 01.10.2006) / Modif. 4 du 06.05.2008 (Introduction Al. 3-5; entrée en vigueur au 01.01.2009) / Modif. 5 du 28.10.2008 (Modification Al. 5; entrée en vigueur au 01.01.2009; Introduction Al. 6; entrée en vigueur au 01.01.2009) / Modif. 8 du 08.11.2022 (Modification Al. 5; entrée en vigueur au 01.02.2023; Abrogation Al. 6; entrée en vigueur au 01.02.2023)
+[^11]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1,2; entrée en vigueur au 01.10.2006)
+[^12]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 2; entrée en vigueur au 01.10.2006)
+[^13]: Historique: Modif. 3 du 28.03.2006 (Modification Art. 17; entrée en vigueur au 01.10.2006)
+[^14]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 4; entrée en vigueur au 01.10.2006)
+[^15]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 2; entrée en vigueur au 01.10.2006) / Modif. 6 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^16]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^17]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006; Introduction Al. 3; entrée en vigueur au 01.10.2006)
+[^18]: Historique: Modif. 3 du 28.03.2006 (Introduction Art. 22a; entrée en vigueur au 01.10.2006)
+[^19]: Historique: Modif. 1 du 04.07.2000 (Modification Al. 1,2; entrée en vigueur au 01.01.2001) / Modif. 3 du 28.03.2006 (Modification Al. 1,2; entrée en vigueur au 01.10.2006; Abrogation Al. 3; entrée en vigueur au 01.10.2006)
+[^20]: Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1) et règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics (BLV 840.11.2)
+[^21]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^22]: Historique: Modif. 3 du 28.03.2006 (Modification Art. 24; entrée en vigueur au 01.10.2006)
+[^23]: Loi du 10.12.2013 sur le droit de timbre (BLV 652.11)
+[^24]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+[^25]: Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1)
+[^26]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1-3; entrée en vigueur au 01.10.2006; Introduction Al. 4; entrée en vigueur au 01.10.2006)
+[^27]: Cette loi n'existe pas. Il s'agit en fait de l'art. 12 de la présente loi
+[^28]: Historique: Modif. 7 du 09.11.2010 (Introduction Art. 29a; entrée en vigueur au 01.01.2013)
+[^29]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^30]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006; Introduction Al. 2,3; entrée en vigueur au 01.10.2006)
+[^31]: Historique: Modif. 3 du 28.03.2006 (Introduction Art. 32a; entrée en vigueur au 01.10.2006)
+[^32]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^33]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^34]: Historique: Modif. 8 du 08.11.2022 (Introduction Art. 33a; entrée en vigueur au 01.02.2023)
+[^35]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 34; entrée en vigueur au 01.10.2006)
+[^36]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 37; entrée en vigueur au 01.10.2006)
+[^37]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 38; entrée en vigueur au 01.10.2006)
+[^38]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^39]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
