@@ -1,19 +1,21 @@
 ---
 jurisdiction: "LU"
 number: "541p"
-title: "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Kirchliche Jugendarbeit» an der Theologischen Fakultät der Universität Luzern"
+title: "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Kirchliche Jugendarbeit und Gemeindeanimation» an der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2021-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/541p/versions/3732/show_as_json"
+version: "2023-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/541p/versions/4040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33447"
 format: "lexwork"
 ---
 
 541p
 
-Reglement<br>über den Zertifikatslehrgang (Certificate of Advanced Studies) «Kirchliche Jugendarbeit» an der Theologischen Fakultät der Universität Luzern
+Reglement<br>über den Zertifikatslehrgang (Certificate of Advanced Studies, CAS) «Kirchliche Jugendarbeit und Gemeindeanimation» an der Theologischen Fakultät der Universität Luzern \*
 
-vom 24.03.2021 (Stand 01.04.2021)
+(CAS Kirchliche Jugendarbeit und Gemeindeanimation)
+
+vom 24.03.2021 (Stand 01.02.2023)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -25,15 +27,15 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Der Zertifikatslehrgang «Kirchliche Jugendarbeit» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Theologischen Fakultät.
+<sup>1</sup> Der Zertifikatslehrgang «Kirchliche Jugendarbeit und Gemeindeanimation» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Theologischen Fakultät. \*
 
-<sup>2</sup> Der Lehrgang vermittelt religionspädagogische Fach- und Vermittlungskompetenzen im Praxisfeld Kirchliche Jugendarbeit.
+<sup>2</sup> Der Lehrgang vermittelt religionspädagogische Fach- und Vermittlungskompetenzen im Praxisfeld Kirchliche Jugendarbeit und Gemeindeanimation. \*
 
-<sup>3</sup> Der Lehrgang ist eine Ergänzung und Erweiterung des grundständigen Hochschulabschlusses und richtet sich an Theologinnen und Theologen sowie weitere kirchliche Mitarbeitende mit Hochschulabschluss, die mit Blick auf das religionspädagogische Arbeitsfeld Kirchliche Jugendarbeit vertiefte Fach- und Vermittlungskompetenzen erwerben möchten.
+<sup>3</sup> Der Lehrgang ist eine Ergänzung und Erweiterung des grundständigen Hochschulabschlusses und richtet sich an Theologinnen und Theologen sowie weitere kirchliche Mitarbeitende mit Hochschulabschluss, die mit Blick auf das religionspädagogische Arbeitsfeld Kirchliche Jugendarbeit und Gemeindeanimation vertiefte Fach- und Vermittlungskompetenzen erwerben möchten. \*
 
 ###### § 2 Gegenstand
 
-<sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikates «Kirchliche Jugendarbeit».
+<sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikates «Kirchliche Jugendarbeit und Gemeindeanimation». \*
 
 <sup>2</sup> Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für das Weiterbildungsangebot der Universität Luzern[^2].
 
@@ -41,7 +43,7 @@ beschliesst:
 
 ###### § 3 Organisation und Leitung
 
-<sup>1</sup> Der Lehrgang «Kirchliche Jugendarbeit» ist am Religionspädagogischen Institut der Theologischen Fakultät angesiedelt.
+<sup>1</sup> Der Lehrgang «Kirchliche Jugendarbeit und Gemeindeanimation» ist am Religionspädagogischen Institut der Theologischen Fakultät angesiedelt. \*
 
 <sup>2</sup> Die wissenschaftliche Gesamtleitung des Lehrgangs liegt bei der Inhaberin oder dem Inhaber der Professur für Religionspädagogik. Die wissenschaftliche Leiterin bzw. der Leiter kann eine Co-Leiterin oder einen Co-Leiter aus der Dozierendenschaft des Religionspädagogischen Instituts mit der operativen Leitung beauftragen. Gemeinsam bilden sie die Studienleitung des Lehrgangs.
 
@@ -83,7 +85,7 @@ beschliesst:
 
 ###### § 9 Aufbau des Lehrgangs
 
-<sup>1</sup> Der Lehrgang «Kirchliche Jugendarbeit» beinhaltet die Teilnahme an mehreren Lehrveranstaltungen nach Wahl (vgl. § 10) mit entsprechendem Selbststudium, einer Einführungs- und einer Auswertungsveranstaltung sowie der Praxisberatung. Abgeschlossen wird der Studiengang mit einer Zertifikatsarbeit.
+<sup>1</sup> Der Lehrgang «Kirchliche Jugendarbeit und Gemeindeanimation» beinhaltet die Teilnahme an mehreren Lehrveranstaltungen nach Wahl (vgl. § 10) mit entsprechendem Selbststudium, einer Einführungs- und einer Auswertungsveranstaltung sowie der Praxisberatung. Abgeschlossen wird der Studiengang mit einer Zertifikatsarbeit. \*
 
 <sup>2</sup> Der Lehrgang erstreckt sich in der Regel über 1–2 Jahre.
 
@@ -91,7 +93,7 @@ beschliesst:
 
 ###### § 10 Lehrveranstaltungen
 
-<sup>1</sup> Für den Lehrgang «Kirchliche Jugendarbeit» werden im Lehrangebot der Theologischen Fakultät (inkl. Religionspädagogisches Institut) verschiedene religionspädagogische Lehrveranstaltungen bezeichnet, die für die Absolventinnen und Absolventen fachfremd und qualifizierend sind.
+<sup>1</sup> Für den Lehrgang «Kirchliche Jugendarbeit und Gemeindeanimation» werden im Lehrangebot der Theologischen Fakultät (inkl. Religionspädagogisches Institut) verschiedene religionspädagogische Lehrveranstaltungen bezeichnet, die für die Absolventinnen und Absolventen fachfremd und qualifizierend sind. \*
 
 <sup>2</sup> Die Absolventinnen und Absolventen wählen gemäss ihrem Bedarf Lehrveranstaltungen im Umfang von 10 Kreditpunkten aus. Das Lehrangebot wird im Studienplan beschrieben.
 
@@ -103,7 +105,7 @@ beschliesst:
 
 ###### § 12 Praxisberatung
 
-<sup>1</sup> Die Praxisberatung dient der Reflexion und Bearbeitung konkreter Aufgabenstellungen und Herausforderungen in der kirchlichen Jugendarbeit.
+<sup>1</sup> Die Praxisberatung dient der Reflexion und Bearbeitung konkreter Aufgabenstellungen und Herausforderungen in der kirchlichen Jugendarbeit und Gemeindeanimation. \*
 
 <sup>2</sup> Absolventinnen und Absolventen des Lehrgangs sind verpflichtet, an mindestens vier Veranstaltungen der Praxisberatung teilzunehmen.
 
@@ -141,7 +143,7 @@ beschliesst:
 
 <sup>3</sup> Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden, kann sie oder er innert einer Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung der Studienleitung verlangen.
 
-<sup>4</sup> Wer den Zertifikatslehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die bestandenen Kurseinheiten und die erworbenen ECTS (Academic Record).
+<sup>4</sup> Wer den Lehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die bestandenen Kurseinheiten und die erworbenen ECTS (Academic Record). \*
 
 ###### § 19 Unkorrektheiten bei Leistungsnachweisen
 
@@ -149,7 +151,7 @@ beschliesst:
 
 ###### § 20 Abschluss und Verleihung der Abschlussausweise
 
-<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das Lehrgangszertifikat «Certificate of Advanced Studies in Kirchlicher Jugendarbeit der Universität Luzern» sowie ein Diploma Supplement, das alle erbrachten Studienleistungen mit den entsprechenden ECTS ausweist.
+<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das Lehrgangszertifikat «Certificate of Advanced Studies in Kirchlicher Jugendarbeit und Gemeindeanimation der Universität Luzern» sowie ein Diploma Supplement, das alle erbrachten Studienleistungen mit den entsprechenden ECTS ausweist. \*
 
 <sup>2</sup> Das Zertifikat wird im Namen der Theologischen Fakultät der Universität Luzern ausgestellt. Der Abschlussausweis enthält die Unterschriften der Studienleitung des Lehrgangs sowie der Dekanin oder des Dekans der Theologischen Fakultät.
 
@@ -192,12 +194,34 @@ G 2021-025
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.03.2021 | 01.04.2021 | Erstfassung | G 2021-025 |
+| Erlasstitel | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 1 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 1 Abs. 2 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 1 Abs. 3 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 2 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 3 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 9 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 10 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 12 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 18 Abs. 4 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
+| § 20 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-007 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 24.03.2021 | 01.04.2021 | Erlass | Erstfassung | G 2021-025 |
+| 21.12.2022 | 01.02.2023 | Erlasstitel | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 1 Abs. 1 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 1 Abs. 2 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 1 Abs. 3 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 2 Abs. 1 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 3 Abs. 1 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 9 Abs. 1 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 10 Abs. 1 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 12 Abs. 1 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 18 Abs. 4 | geändert | G 2023-007 |
+| 21.12.2022 | 01.02.2023 | § 20 Abs. 1 | geändert | G 2023-007 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539i
