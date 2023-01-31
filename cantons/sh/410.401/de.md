@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.401"
 title: "Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/220109/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/224551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14000"
 format: "pdf"
 ---
@@ -543,44 +543,48 @@ Der Regierungsrat setzt die Höhe der Sitzungsgelder fest.
 1
 
 § 34
-Für Stellvertretungen werden pro Unterrichtslektion Entschädigun- Stellgen basierend auf dem Minimum des jeweiligen Lohnbandes ausge- vertretungen
-richtet.
+Für Stellvertretungen werden pro Unterrichtslektion Entschädigun- Stellgen basierend auf dem altersabhängigen Minimum der Bandposition vertretungen
+b des jeweiligen Lohnbandes ausgerichtet. 9)
 2
 Für im Schuldienst des Kantons Schaffhausen tätige Lehrpersonen
 werden die Stellvertretungsansätze basierend auf ihrem aktuellen
 Lohn ausgerichtet.
+2bis Für Lehrpersonen, welche im Kanton Schaffhausen pensioniert
+wurden, werden die Stellvertretungsansätze funktionsbezogen, basierend auf ihrem letzten Lohn ausgerichtet. 10)
+2ter Für Lehrpersonen, welche in den letzten fünf Jahren vor der Anstellung als Stellvertretung beim Kanton Schaffhausen als Lehrperson ordnungsgemäss eingestuft waren, werden die Stellvertretungsansätze funktionsbezogen, basierend auf ihrem letzten ordnungsgemäss eingestuften Lohn ausgerichtet, sofern dieser höher ist als der
+Entschädigungsansatz gemäss Abs. 1. 10)
 3 § 17 dieser Verordnung gilt für die Ansätze gemäss Abs. 1 und Abs.
 2 entsprechend.
-4
-Bei Stellvertretungen, die länger als vier Monate dauern, werden
-die Lehrpersonen ordnungsgemäss eingestuft.
-1
-
-§ 35
-Expertinnen bzw. Experten an der Kantonsschule, die für Prüfun- Mitwirkung an
-gen von ausserhalb der Schule beigezogen werden, erhalten für ihre Prüfungen,
-PrüfungsTätigkeit bei den mündlichen und schriftlichen Abschlussprüfungen experten
-eine Entschädigung. 5)
-2 Die Lehrpersonen der Kantonsschule haben unentgeltlich als Prüfungsexaminatorinnen bzw. -examinatoren an den Aufnahme-, Zwischen- und Abschlussprüfungen mitzuwirken. Diese Pflicht hat in einem angemessenen Verhältnis zur erteilten Lektionenzahl zu stehen. 5)
+4 Bei Stellvertretungen, die durchgehend drei Monate oder länger
+dauern, werden die Lehrpersonen ordnungsgemäss eingestuft. 9)
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2022
+1/2023
 
 11
 
 410.401
 
 Lehrerverordnung
-3 Geht die Mitwirkung als Prüfungsexaminatorin bzw. -examinator an
+
+Mitwirkung an
+Prüfungen,
+Prüfungsexperten
+
+Expertinnen bzw. Experten an der Kantonsschule, die für Prüfungen von ausserhalb der Schule beigezogen werden, erhalten für ihre
+Tätigkeit bei den mündlichen und schriftlichen Abschlussprüfungen
+eine Entschädigung. 5)
+2 Die Lehrpersonen der Kantonsschule haben unentgeltlich als Prüfungsexaminatorinnen bzw. -examinatoren an den Aufnahme-, Zwischen- und Abschlussprüfungen mitzuwirken. Diese Pflicht hat in einem angemessenen Verhältnis zur erteilten Lektionenzahl zu stehen. 5)
+3
+Geht die Mitwirkung als Prüfungsexaminatorin bzw. -examinator an
 den Aufnahme-, Zwischen- und Abschlussprüfungen über ein angemessenes Verhältnis zur erteilten Lektionenzahl hinaus, so erhalten
 die Lehrpersonen eine Entschädigung, die derjenigen der Prüfungsexpertinnen bzw. -experten entspricht.
 4 Die Einzelheiten der Entschädigung werden von der Schulleitung
 in einem Reglement geregelt, welches vom Erziehungsdepartement
 genehmigt wird. 5)
 
-§ 36
 Praxisausbildung von
 Studierenden
 
@@ -593,6 +597,11 @@ bzw. Schüler der Kantonschule oder der Diplommittelschule betreuen, erhalten f�
 3
 Die Einzelheiten der Entschädigung werden von der Hochschulleitung der Pädagogischen Hochschule in einem Reglement geregelt,
 welches vom Erziehungsdepartement genehmigt wird. 5)
+
+§ 35
+1
+
+§ 36
 1
 
 § 37
@@ -604,19 +613,18 @@ Mentorate
 Betreuung von neu angestellten Lehrpersonen pro Schulsemester
 eine Entschädigung. 5) Diese ist aus dem der Schule zur Verfügung
 stehenden Lektionenpool zu leisten.
-2
-Die Entschädigung von Mentorinnen und Mentoren an Kindergärten, Primar- und Orientierungsschulen wird von der Dienststelle Primar- und Sekundarstufe I 3) in einem Reglement geregelt, welches
-vom Erziehungsdepartement genehmigt wird. Die Entschädigung
-von Mentorinnen und Mentoren an den Schaffhauser Sonderschulen
-regelt der Sonderschulrat in einem Reglement.
 
 Schaffhauser Rechtsbuch 1997
 
 410.401
 
 Lehrerverordnung
-§ 38
+2 Die Entschädigung von Mentorinnen und Mentoren an Kindergärten, Primar- und Orientierungsschulen wird von der Dienststelle Primar- und Sekundarstufe I 3) in einem Reglement geregelt, welches
+vom Erziehungsdepartement genehmigt wird. Die Entschädigung
+von Mentorinnen und Mentoren an den Schaffhauser Sonderschulen
+regelt der Sonderschulrat in einem Reglement.
 
+§ 38
 Lehrpersonen, welche freiwillige Kurse für die hauswirtschaftliche HausWeiterbildung leiten, erhalten pro erteilte Stunde eine Entschädi- wirtschaftliche
 Weiterbildung
 gung, welche durch die Dienststelle Primar- und Sekundarstufe I 3)
@@ -643,10 +651,21 @@ a) die Ermöglichung des Besuches von Veranstaltungen, Seminarien, Kursen und Ko
 der allgemeinen Kenntnisse dienen;
 b) die Veranstaltung von kantonalen Kursen und Tagungen;
 c) die Unterstützung der Lehrervereine für die berufliche Fortbildung ihrer Mitglieder.
-2 Die Weiterbildung gemäss Art. 66 des Schulgesetzes ist den Lehrpersonen nach Möglichkeit zu gestatten.
+2
+Die Weiterbildung gemäss Art. 66 des Schulgesetzes ist den Lehrpersonen nach Möglichkeit zu gestatten.
 3 Die Weiterbildung kann durch Gewährung von Urlaub oder von Beiträgen an die Kosten unterstützt werden.
 4 Die Einzelheiten werden durch separate Verordnung geregelt.
 1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2023
+
+13
+
+410.401
+
+Lehrerverordnung
 
 7.
 
@@ -655,19 +674,11 @@ Abschnitt:
 Verfahrens- und Formvorschriften
 
 § 41
-Das Verfahren und der Rechtsschutz richten sich nach Art. 16 des Grundsatz und
-Personalgesetzes. Insbesondere ist für den Rechtsweg bei Streitig- Rechtsweg
-keiten aus dem Arbeitsverhältnis das Verwaltungsrechtspflegegesetz anwendbar.
+Grundsatz und
+Rechtsweg
 
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-13
-
-410.401
-
-Lehrerverordnung
+Das Verfahren und der Rechtsschutz richten sich nach Art. 16 des
+Personalgesetzes. Insbesondere ist für den Rechtsweg bei Streitigkeiten aus dem Arbeitsverhältnis das Verwaltungsrechtspflegegesetz anwendbar.
 
 8.
 
@@ -685,13 +696,13 @@ bzw. die entsprechenden Unterrichtsfächer notwendige Lehr- bzw.
 Fachlehrdiplom verfügen, werden bis zur Auflösung des Arbeitsverhältnisses weiterhin unbefristet angestellt, wenn sie im Zeitpunkt des
 In-Kraft-Tretens dieser Verordnung bereits während mindestens
 zweier Jahre unbefristet angestellt waren.
-3 Lehrpersonen an der Kantonsschule und an der Pädagogischen
+3
+Lehrpersonen an der Kantonsschule und an der Pädagogischen
 Hochschule mit im Zeitpunkt des In-Kraft-Tretens dieser Verordnung
 a) bestehendem unbefristetem Arbeitsverhältnis und
 b) einer Entlöhnung von 100% des Ansatzes gemäss dem jeweiligen Lohnband
 werden bis zur Auflösung des Arbeitsverhältnisses weiterhin unbefristet angestellt und nach den vor dem In-Kraft-Treten dieser Verordnung geltenden Grundsätzen entlöhnt.
-4
-Die Entlöhnung der Lehrpersonen mit Besoldungsansatz gemäss
+4 Die Entlöhnung der Lehrpersonen mit Besoldungsansatz gemäss
 § 17 Abs. 2 dieser Verordnung wird mit dem im Zeitpunkt des InKraft-Tretens dieser Bestimmung ausgerichteten Betrag in das jeweilige Lohnband überführt.
 1
 
@@ -700,25 +711,24 @@ Aufhebung des
 bisherigen
 Rechts
 
+14
+
 Mit dem In-Kraft-Treten dieser Verordnung wird die Verordnung über
 die Arbeitsverhältnisse der Lehrpersonen an öffentlichen Schulen
 (Lehrerverordnung) vom 21. Dezember 2004 aufgehoben.
-§ 44
-
-In-Kraft-Treten
-
-Diese Verordnung tritt am 1. November 2005 in Kraft.
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-2
-
-14
 
 Schaffhauser Rechtsbuch 1997
 
 Lehrerverordnung
 
 410.401
+
+§ 44
+In-Kraft-Treten
+Diese Verordnung tritt am 1. November 2005 in Kraft.
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+1
+2
 
 Fussnoten:
 
@@ -736,6 +746,10 @@ dem 31. Dezember 2020 geboren werden.
 2021 (Amtsblatt 2021, S. 1216).
 8) Aufgehoben durch RRB vom 15. März 2022, in Kraft getreten am
 1. August 2022 (Amtsblatt 2022, S. 483).
+9) Fassung gemäss RRB vom 8. November 2022, in Kraft getreten am
+1. Februar 2023 (Amtsblatt 2022, S. 2009).
+10) Eingefügt durch RRB vom 8. November 2022, in Kraft getreten am
+1. Februar 2023 (Amtsblatt 2022, S. 2009).
 
 Schaffhauser Rechtsbuch 1997
 
