@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.112"
 title: "Geschäfts- und Organisationsreglement der Gerichte des Kantons Basel-Landschaft"
 lang: "de"
-version: "2021-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170.112/versions/2969/show_as_json"
+version: "2023-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170.112/versions/3520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4216"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäfts- und Organisationsreglement der Gerichte des Kantons Basel-Landschaft
 
 (GOR)
 
-Vom 08.05.2019 (Stand 01.04.2021)
+Vom 08.05.2019 (Stand 01.02.2023)
 
 Die Geschäftsleitung der Gerichte des Kantons Basel-Landschaft,
 
@@ -33,7 +33,11 @@ beschliesst:
 
 <sup>3</sup> Abweichungen von der Zuteilung nach dem Ausgewogenheitsprinzip sind aus sachlichen Gründen im Einzelfall unter Zustimmung des den Fall übernehmenden Präsidiums möglich.
 
+<sup>3<sup>ter</sup></sup> Die Zustimmung des den Fall übernehmenden Präsidiums ist nicht erforderlich, wenn bei Parallelfällen die Anwendung des Ausgewogenheitsprinzips die Einheitlichkeit der Rechtsprechung beeinträchtigen könnte. \*
+
 <sup>4</sup> Die Fallzuteilung an die Vizepräsidien oder an Mitglieder des Gerichts gemäss § 4 Abs. 1<sup>bis</sup> GOG[^3] erfolgt durch das gemäss Abs. 1 mit dem Fall befasste Präsidium.
+
+<sup>5</sup> Bei einer Rückweisung durch die Rechtsmittelinstanz ist der Fall demselben Präsidium zuzuteilen, welches für den angefochtenen Entscheid zuständig war. \*
 
 ###### § 2 Bildung der Spruchkörper
 
@@ -184,6 +188,8 @@ GS 2019.027
 | 10.02.2021 | 01.04.2021 | § 13 | eingefügt | GS 2021.033 |
 | 10.02.2021 | 01.04.2021 | § 14 | eingefügt | GS 2021.033 |
 | 10.02.2021 | 01.04.2021 | § 15 | eingefügt | GS 2021.033 |
+| 16.12.2022 | 01.02.2023 | § 1 Abs. 3<sup>ter</sup> | eingefügt | GS 2023.008 |
+| 16.12.2022 | 01.02.2023 | § 1 Abs. 5 | eingefügt | GS 2023.008 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -192,6 +198,8 @@ GS 2019.027
 | Erlass | 08.05.2019 | 01.07.2019 | Erstfassung | GS 2019.027 |
 | Erlasstitel | 23.09.2019 | 01.01.2020 | geändert | GS 2019.052 |
 | Titel 1 | 23.09.2019 | 01.01.2020 | eingefügt | GS 2019.052 |
+| § 1 Abs. 3<sup>ter</sup> | 16.12.2022 | 01.02.2023 | eingefügt | GS 2023.008 |
+| § 1 Abs. 5 | 16.12.2022 | 01.02.2023 | eingefügt | GS 2023.008 |
 | Titel 2 | 23.09.2019 | 01.01.2020 | eingefügt | GS 2019.052 |
 | § 3 | 23.09.2019 | 01.01.2020 | eingefügt | GS 2019.052 |
 | Titel 3 | 10.02.2021 | 01.04.2021 | eingefügt | GS 2021.033 |
