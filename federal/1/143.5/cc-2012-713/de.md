@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2022-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20220312/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20220312-de-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausstellung von Reisedokumenten <br>für ausländische 
 
 (RDV)
 
-vom 14. November 2012 (Stand am 12. März 2022)
+vom 14. November 2012 (Stand am 1. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -378,67 +378,53 @@ Die nachfolgend aufgeführten Daten werden unterteilt in Daten, welche auf dem R
 
 A = Abfrage; B = Bearbeitung und Abfrage
 
-| Datenfeldname | Bund |  |  |  |  | Kanton und Gemeinde |  |  |
-|---|---|---|---|---|---|---|---|---|
-|  | SEM Admin | SEM User | SEM Leser | BBL | GWK | Ausländerbehörden | Passämter | Polizeistellen |
-| Datensatz Reisedokumente + Datenbank |  |  |  |  |  |  |  |  |
-| I. Reisedokumentdaten |  |  |  |  |  |  |  |  |
-| Reisedokumentart (Art. 3 und 4 RDV) | B | B | A | A | A | B | A | A |
-| Name(n) (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Vorname(n) (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Geschlecht (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Geburtsdatum (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Geburtsort (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Staatsangehörigkeit oder Staatenlosigkeit (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Grösse (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Fotografie (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | B | A |
-| Fingerabdrücke (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | B |  |
-| Personennummer (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Ausstellungsdatum (Art. 111 Abs. 2 Bst. c AIG) | B | B | A | B | A | B | A | A |
-| Gültigkeitsdauer (Art. 111 Abs. 2 Bst. c AIG) | B | B | A | A | A | B | A | A |
-| Ländercode (Art. 111 Abs. 2 Bst. c AIG) | B | B | A | A | A | B | A | A |
-| Reisedokumentnummer (Art. 111 Abs. 2 Bst. c AIG) | B | B | A | B | A | B | A | A |
-| Ausstellende Behörde (Art. 111 Abs. 2 Bst. c AIG) | B | B | A | A | A | B | A | A |
-| Gesetzliche Vertretung von minderjährigen <br>oder entmündigten ausländischen Personen (Art. 111 Abs. 2 Bst. d AIG) | B | B | A | A | A | B | A | A |
-| Von der antragstellenden Person verlangte Eintragungen (Art. 111 Abs. 2 Bst. e AIG) | B | B | A | A | A | B | A | A |
-| Reisedauer (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | B | B | A | A | A | B | A | A |
-| Aufenthaltsrechtlicher Status (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | B | B | A | A | A | B | A | A |
-| Reisegrund (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | B | B | A | A | A | B | B | A |
-| Reiseziel (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | B | B | A | A | A | B | B | A |
-| II. Zusatzdaten in Datenbank |  |  |  |  |  |  |  |  |
-| Angaben zum Verlust eines Reisedokumentes (Art. 111 Abs. 2 Bst. f AIG und Art. 20 Abs. 1 RDV) | B | B | A | A | A | B | A | A |
-| Angaben zu einer Ausschreibung oder der Revozierung einer Ausschreibung eines Reisedokumentes im RIPOL (Art. 111 Abs. 2 Bst. f AIG und Art. 20 Abs. 5 RDV) | B | B | A | A | A | B | A | A |
-| Entzug (Art. 22 RDV) | B | B | A | A | A | B | A | A |
-| Adresse (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Namen und Vornamen der Eltern (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Ledignamen der Eltern (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Unterschrift (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Dossiernummer (Art. 111 Abs. 2 Bst. a AIG) | B | B | A | A | A | B | A | A |
-| Gesuchseingang (Art. 111 Abs. 2 Bst. b AIG) | B | B | A | A | A | B | A | A |
-| Gesuchsentscheid (Art. 111 Abs. 2 Bst. b AIG) | B | B | A | A | A | B | A | A |
-| Weitere Angaben zum Stand des Gesuchs (Art. 111 Abs. 2 Bst. b AIG) | B | B | A | A | A | B | A | A |
-| Weitere Angaben zum Status eines Reisedokumentes (Art. 111 Abs. 2 Bst. c AIG) | B | B | A | A | A | B | A | A |
-| Unterschriften der gesetzlichen Vertretung von minderjährigen oder entmündigten ausländischen Personen (Art. 111 Abs. 2 Bst. d AIG) | B | B | A | A | A | B | A | A |
+| Datenfeldname | Bund |  |  |  |  |  |  |  | Kanton und Gemeinde |
+|---|---|---|---|---|---|---|---|---|---|
+|  | fedpol | SEM Admin | SEM User | SEM Leser | BBL | GWK | Ausländerbehörden | Passämter | Polizeistellen |
+| Datensatz Reisedokumente + Datenbank |  |  |  |  |  |  |  |  |  |
+| I. Reisedokumentdaten |  |  |  |  |  |  |  |  |  |
+| Reisedokumentart (Art. 3 und 4 RDV) | A | B | B | A | A | A | B | A | A |
+| Name(n) (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Vorname(n) (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Geschlecht (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Geburtsdatum (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Geburtsort (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Staatsangehörigkeit oder Staatenlosigkeit (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Grösse (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Fotografie (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | B | A |
+| Fingerabdrücke (Art. 111 Abs. 2 Bst. a AIG) |  | B | B | A | A | A | B | B |  |
+| Personennummer (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Ausstellungsdatum (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | B | A | B | A | A |
+| Gültigkeitsdauer (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | A | A | B | A | A |
+| Ländercode (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | A | A | B | A | A |
+| Reisedokumentnummer (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | B | A | B | A | A |
+| Ausstellende Behörde (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | A | A | B | A | A |
+| Gesetzliche Vertretung von minderjährigen <br>oder entmündigten ausländischen Personen (Art. 111 Abs. 2 Bst. d AIG) | A | B | B | A | A | A | B | A | A |
+| Von der antragstellenden Person verlangte Eintragungen (Art. 111 Abs. 2 Bst. e AIG) | A | B | B | A | A | A | B | A | A |
+| Reisedauer (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | A | B | B | A | A | A | B | A | A |
+| Aufenthaltsrechtlicher Status (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | A | B | B | A | A | A | B | A | A |
+| Reisegrund (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | A | B | B | A | A | A | B | B | A |
+| Reiseziel (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | A | B | B | A | A | A | B | B | A |
+| II. Zusatzdaten in Datenbank |  |  |  |  |  |  |  |  |  |
+| Angaben zum Verlust eines Reisedokumentes (Art. 111 Abs. 2 Bst. f AIG und Art. 20 Abs. 1 RDV) | A | B | B | A | A | A | B | A | A |
+| Angaben zu einer Ausschreibung oder der Revozierung einer Ausschreibung eines Reisedokumentes im RIPOL (Art. 111 Abs. 2 Bst. f AIG und Art. 20 Abs. 5 RDV) | A | B | B | A | A | A | B | A | A |
+| Entzug (Art. 22 RDV) | A | B | B | A | A | A | B | A | A |
+| Adresse (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Namen und Vornamen der Eltern (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Ledignamen der Eltern (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Unterschrift (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Dossiernummer (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
+| Gesuchseingang (Art. 111 Abs. 2 Bst. b AIG) | A | B | B | A | A | A | B | A | A |
+| Gesuchsentscheid (Art. 111 Abs. 2 Bst. b AIG) | A | B | B | A | A | A | B | A | A |
+| Weitere Angaben zum Stand des Gesuchs (Art. 111 Abs. 2 Bst. b AIG) | A | B | B | A | A | A | B | A | A |
+| Weitere Angaben zum Status eines Reisedokumentes (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | A | A | B | A | A |
+| Unterschriften der gesetzlichen Vertretung von minderjährigen oder entmündigten ausländischen Personen (Art. 111 Abs. 2 Bst. d AIG) | A | B | B | A | A | A | B | A | A |
 
-Abkürzungen:
+Abkürzungen
 
-Bundesstellen
+Bundesstellenfedpol Bundesamt für Polizei, SIRENE-Büro (Art. 7*a* Abs. 3 Bst. g und 9 Abs. 1 Bst. c und p, Abs. 2 Bst. c des Bundesgesetzes vom 20. Juni 2003<sup>[^46]</sup> über das Informationssystem für den Ausländer- und den Asylbereich)SEM Admin Staatssekretariat für Migration, Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)SEM User Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1 dieser Verordnung und Art. 111 Abs. 4 AIG)SEM Leser Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)BBL Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente (Art. 111 Abs. 5 Bst. a AIG)GWK Grenzwachtkorps sowie Grenzposten der Polizeibehörden der Kantone (Art. 111 Abs. 5 Bst. b AIG)
 
-- SEM Admin Staatssekretariat für Migration, Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)
-- SEM User Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1 dieser Verordnung und Art. 111 Abs. 4 AIG)
-- SEM Leser Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)
-- BBL Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente (Art. 111 Abs. 5 Bst. a AIG)
-- GWK Grenzwachtkorps sowie Grenzposten der Polizeibehörden der Kantone (Art. 111 Abs. 5 Bst. b AIG)
-
-Kantonale und kommunale Stellen
-
-Ausländerbehörden und Passämter
-
-- [tab] Zuständige kantonale und kommunale Behörden (Art. 14–16)
-
-Polizeistellen
-
-- [tab] Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung und zur Aufnahme von Meldungen verlorener Reisedokumente (Art. 20 Abs. 5 Bst. a dieser Verordnung und Art. 111 Abs. 5 Bst. c AIG)
+Kantonale und kommunale Stellen[tab]Ausländerbehörden und PassämterZuständige kantonale und kommunale Behörden (Art. 14–16)Polizeistellen Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung und zur Aufnahme von Meldungen verlorener Reisedokumente (Art. 20 Abs. 5 Bst. a dieser Verordnung und Art. 111 Abs. 5 Bst. c AIG)[tab]
 
 Anhang 2
 
@@ -457,7 +443,7 @@ Anhang 2
 
 |  | EUR |
 |---|---|
-| 2.1 für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007[^46]) | gebührenfrei |
+| 2.1 für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007[^47]) | gebührenfrei |
 | 2.2 für Personen zwischen 6 und 12 Jahren | 40.– |
 | 2.3 für Personen ab 13 Jahren | 80.– |
 
@@ -470,7 +456,7 @@ Anhang 2
 |  | CHF |
 |---|---|
 | 4.1 Gebühr für die Entgegennahme des Gesuchs | 25.– |
-| 4.2 Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004[^47]) | 150.– |
+| 4.2 Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004[^48]) | 150.– |
 
 Anhang 3
 
@@ -491,8 +477,8 @@ Anhang 3
 | Personen ab 13 Jahren |  | EUR 80.– | CHF 25.– | – |
 | Rückreisevisa mit biometrischen Daten |  |  |  |  |
 | Kinder unter 6 Jahren |  | – | – | – |
-| Personen zwischen 6 und 12 Jahren |  | Restbetrag[^48] | – | CHF 20.– |
-| Personen ab 13 Jahren |  | Restbetrag<sup>[^49]</sup> | CHF 25.– | CHF 20.– |
+| Personen zwischen 6 und 12 Jahren |  | Restbetrag[^49] | – | CHF 20.– |
+| Personen ab 13 Jahren |  | Restbetrag<sup>[^50]</sup> | CHF 25.– | CHF 20.– |
 
 Anhang 4
 
@@ -502,7 +488,7 @@ Anhang 4
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^50]
+…[^51]
 
 [^1]: SR 142.20
 [^2]: SR 142.31
@@ -549,8 +535,9 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^43]: Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 [^44]: SR 235.1
 [^45]: [AS 2010 621]
-[^46]: SR 142.209
-[^47]: SR 172.041.1
-[^48]: 40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
-[^49]: 80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
-[^50]: Die Änderungen können unter AS 2012 6049 konsultiert werden.
+[^46]: SR 142.51
+[^47]: SR 142.209
+[^48]: SR 172.041.1
+[^49]: 40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+[^50]: 80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+[^51]: Die Änderungen können unter AS 2012 6049 konsultiert werden.

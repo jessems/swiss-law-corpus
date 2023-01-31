@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordonnance du 14 novembre 2012 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2022-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20220312/fr/xml/fedlex-data-admin-ch-eli-cc-2012-713-20220312-fr-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’établissement de documents de voyage pour étrangers
 
 (ODV)
 
-du 14 novembre 2012 (Etat le 12 mars 2022)
+du 14 novembre 2012 (État le 1<sup>er</sup> février 2023)
 
 Le Conseil fédéral suisse,
 
@@ -378,67 +378,53 @@ Les données énumérées ci-après sont réparties en deux catégories: celles 
 
 C = Consultation; T = Traitement et consultation
 
-| Nom du champ de données | Confédération |  |  |  |  | Canton et commune |  |  |
-|---|---|---|---|---|---|---|---|---|
-|  | SEM Admin | SEM Utilisateur | SEM Lecteur | OFCL | Cgfr | Autorités migratoires | Bureaux des passeports | Postes de police |
-| Données documents de voyage + banque de données |  |  |  |  |  |  |  |  |
-| I. Données figurant sur le document de voyage |  |  |  |  |  |  |  |  |
-| Type de document de voyage (art. 3 et 4 ODV) | T | T | C | C | C | T | C | C |
-| Nom(s) (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Prénom(s) (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Sexe (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Date de naissance (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Lieu de naissance (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Nationalité ou apatridie (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Taille (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Photographie (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | T | C |
-| Empreintes digitales (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | T |  |
-| Numéro personnel (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Date d’établissement (art. 111, al. 2, let. c, LEI) | T | T | C | T | C | T | C | C |
-| Durée de validité (art. 111, al. 2, let. c, LEI) | T | T | C | C | C | T | C | C |
-| Code pays (art. 111, al. 2, let. c, LEI) | T | T | C | C | C | T | C | C |
-| Numéro du document de voyage (art. 111, al. 2, let. c, LEI) | T | T | C | T | C | T | C | C |
-| Autorité d’établissement (art. 111, al. 2, let. c, LEI) | T | T | C | C | C | T | C | C |
-| Représentant légal de l’étranger mineur ou interdit (art. 111, al. 2, let. d, LEI) | T | T | C | C | C | T | C | C |
-| Informations inscrites à la demande de la personne (art. 111, al. 2, let. e, LEI) | T | T | C | C | C | T | C | C |
-| Durée du voyage (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | T | T | C | C | C | T | C | C |
-| Statut de séjour (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | T | T | C | C | C | T | C | C |
-| Motif du voyage (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | T | T | C | C | C | T | T | C |
-| Destination (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | T | T | C | C | C | T | T | C |
-| **II. Données complémentaires enregistrées dans la banque de données** |  |  |  |  |  |  |  |  |
-| Indications relatives à la perte d’un document de voyage (art. 111, al. 2, let. f, LEI et 20, al. 1, ODV) | T | T | C | C | C | T | C | C |
-| Indications relatives à l’enregistrement ou à la suppression de l’enregistrement d’un document de voyage dans RIPOL (art. 111, al. 2, let. f, LEI et 20, al. 5, ODV) | T | T | C | C | C | T | C | C |
-| Retrait (art. 22 ODV) | T | T | C | C | C | T | C | C |
-| Adresse (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Noms et prénoms des parents (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Noms des parents avant mariage (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Signature (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Numéro de dossier (art. 111, al. 2, let. a, LEI) | T | T | C | C | C | T | C | C |
-| Date du dépôt de la demande (art. 111, al. 2, let. b, LEI) | T | T | C | C | C | T | C | C |
-| Date de la décision (art. 111, al. 2, let. b, LEI) | T | T | C | C | C | T | C | C |
-| Autres indications relatives à la demande (art. 111, al. 2, let. b, LEI) | T | T | C | C | C | T | C | C |
-| Autres indications relatives au document de voyage (art. 111, al. 2, let. c, LEI) | T | T | C | C | C | T | C | C |
-| Signature du représentant légal de l’étranger mineur ou interdit (art. 111, al. 2, let. d, LEI) | T | T | C | C | C | T | C | C |
+| Nom du champ de données | Confédération |  |  |  |  |  |  | Cantons <br>et communes |  |
+|---|---|---|---|---|---|---|---|---|---|
+|  | fedpol | SEM Admin | SEM Utilisateur | SEM Lecteur | OFCL | Cgfr | Autorités migratoires | Bureaux des passeports | Postes de police |
+| Données documents de voyage + banque de données |  |  |  |  |  |  |  |  |  |
+| I. Données figurant sur le document de voyage |  |  |  |  |  |  |  |  |  |
+| Type de document de voyage (art. 3 et 4 ODV) | C | T | T | C | C | C | T | C | C |
+| Nom(s) (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Prénom(s) (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Sexe (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Date de naissance (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Lieu de naissance (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Nationalité ou apatridie (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Taille (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Photographie (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | T | C |
+| Empreintes digitales (art. 111, al. 2, let. a, LEI) |  | T | T | C | C | C | T | T |  |
+| Numéro personnel (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Date d’établissement (art. 111, al. 2, let. c, LEI) | C | T | T | C | T | C | T | C | C |
+| Durée de validité (art. 111, al. 2, let. c, LEI) | C | T | T | C | C | C | T | C | C |
+| Code pays (art. 111, al. 2, let. c, LEI) | C | T | T | C | C | C | T | C | C |
+| Numéro du document de voyage (art. 111, al. 2, let. c, LEI) | C | T | T | C | T | C | T | C | C |
+| Autorité d’établissement (art. 111, al. 2, let. c, LEI) | C | T | T | C | C | C | T | C | C |
+| Représentant légal de l’étranger mineur ou interdit (art. 111, al. 2, let. d, LEI) | C | T | T | C | C | C | T | C | C |
+| Informations inscrites à la demande de la personne (art. 111, al. 2, let. e, LEI) | C | T | T | C | C | C | T | C | C |
+| Durée du voyage (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | C | T | T | C | C | C | T | C | C |
+| Statut de séjour (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | C | T | T | C | C | C | T | C | C |
+| Motif du voyage (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | C | T | T | C | C | C | T | T | C |
+| Destination (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | C | T | T | C | C | C | T | T | C |
+| II. Données complémentaires enregistrées dans la banque de données |  |  |  |  |  |  |  |  |  |
+| Indications relatives à la perte d’un document de voyage (art. 111, al. 2, let. f, LEI et 20, al. 1, ODV) | C | T | T | C | C | C | T | C | C |
+| Indications relatives à l’enregistrement ou à la suppression de l’enregistrement d’un document de voyage dans RIPOL (art. 111, al. 2, let. f, LEI et 20, al. 5, ODV) | C | T | T | C | C | C | T | C | C |
+| Retrait (art. 22 ODV) | C | T | T | C | C | C | T | C | C |
+| Adresse (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Noms et prénoms des parents (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Noms des parents avant mariage (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Signature (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Numéro de dossier (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
+| Date du dépôt de la demande (art. 111, al. 2, let. b, LEI) | C | T | T | C | C | C | T | C | C |
+| Date de la décision (art. 111, al. 2, let. b, LEI) | C | T | T | C | C | C | T | C | C |
+| Autres indications relatives à la demande (art. 111, al. 2, let. b, LEI) | C | T | T | C | C | C | T | C | C |
+| Autres indications relatives au document de voyage (art. 111, al. 2, let. c, LEI) | C | T | T | C | C | C | T | C | C |
+| Signature du représentant légal de l’étranger mineur ou interdit (art. 111, al. 2, let. d, LEI) | C | T | T | C | C | C | T | C | C |
 
-Abréviations:
+Abréviations
 
-Organes fédéraux
+Organes fédérauxfedpol Office fédéral de la police, bureau SIRENE (art. 7*a*, al. 3, let. g, et 9, al. 1, let. c et p, et al. 2, let. c, de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^45])SEM Admin Secrétariat d’État aux migrations, Section Documents de voyage de la Division Admission Séjour (art. 1)SEM Utilisateur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1 de la présente ordonnance et 111, al. 4, LEI)SEM Lecteur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1)OFCL Office fédéral des constructions et de la logistique, service chargé de fabriquer les documents de voyage (art. 111, al. 5, let. a, LEI)Cgfr Corps des gardes-frontière et postes-frontière des polices cantonales (art. 111, al. 5, let. b, LEI)
 
-- SEM Admin Secrétariat d’État aux migrations, Section Documents de voyage de la Division Admission Séjour (art. 1)
-- SEM User Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1 de la présente ordonnance et 111, al. 4, LEI)
-- SEM Lecteur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1)
-- OFCL Office fédéral des constructions et de la logistique, service chargé de fabriquer les documents de voyage (art. 111, al. 5, let. a, LEI)
-- Cgfr Corps des gardes-frontière et postes-frontière des polices cantonales (art. 111, al. 5, let. b, LEI)
-
-Organes cantonaux et communaux
-
-Autorités migratoires et bureaux des passeports
-
-- [tab] Autorités cantonales et communales compétentes (art. 14 à 16)
-
-Postes de police
-
-- [tab] Postes de police désignés par les cantons pour les vérifications d’identité et l’enregistrement des déclarations de perte de documents de voyage (art. 20, al. 5, let. a, de la présente ordonnance et 111, al. 5, let. c, LEI)
+Organes cantonaux et communaux[tab]Autorités migratoires et bureaux des passeportsAutorités cantonales et communales compétentes (art. 14 à 16)Postes de police Postes de police désignés par les cantons pour les vérifications d’identité et l’enregistrement des déclarations de perte de documents de voyage (art. 20, al. 5, let. a, de la présente ordonnance et 111, al. 5, let. c, LEI)
 
 Annexe 2
 
@@ -457,7 +443,7 @@ Annexe 2
 
 |  | EUR |
 |---|---|
-| 2.1 Enfants de moins de 6 ans (art. 13 du tarif des émoluments LEI du 24 octobre 2007[^45]) | gratuit |
+| 2.1 Enfants de moins de 6 ans (art. 13 du tarif des émoluments LEI du 24 octobre 2007[^46]) | gratuit |
 | 2.2 Enfants de 6 à 12 ans | 40.– |
 | 2.3 Personnes de 13 ans et plus | 80.– |
 
@@ -470,7 +456,7 @@ Annexe 2
 |  | CHF |
 |---|---|
 | 4.1 Émolument pour la réception de la demande | 25.– |
-| 4.2 Émolument pour l’établissement d’une décision de refus (art. 2 de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^46]) | 150.– |
+| 4.2 Émolument pour l’établissement d’une décision de refus (art. 2 de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^47]) | 150.– |
 
 Annexe 3
 
@@ -491,8 +477,8 @@ Annexe 3
 | Personnes de 13 ans et plus |  | 80 euros | 25 francs | – |
 | Visa de retour avec données biométriques |  |  |  |  |
 | Enfants de moins de 6 ans |  | – | – | – |
-| Enfants de 6 à 12 ans |  | Solde[^47] | – | 20 francs |
-| Personnes de 13 ans et plus |  | Solde<sup>[^48]</sup> | 25 francs | 20 francs |
+| Enfants de 6 à 12 ans |  | Solde[^48] | – | 20 francs |
+| Personnes de 13 ans et plus |  | Solde<sup>[^49]</sup> | 25 francs | 20 francs |
 
 Annexe 4
 
@@ -502,7 +488,7 @@ Annexe 4
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^49]
+...[^50]
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -548,8 +534,9 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^42]: RS 172.041.1
 [^43]: RS 235.1
 [^44]: [RO 2010 621]
-[^45]: RS 142.209
-[^46]: RS 172.041.1
-[^47]: Les 20 francs payés au canton sont déduits des 40 euros perçus pour le visa.
-[^48]: Les 20 francs payés au canton sont déduits des 80 euros perçus pour le visa.
-[^49]: Les mod. peuvent être consultées au RO 2012 6049.
+[^45]: RS 142.51
+[^46]: RS 142.209
+[^47]: RS 172.041.1
+[^48]: Les 20 francs payés au canton sont déduits des 40 euros perçus pour le visa.
+[^49]: Les 20 francs payés au canton sont déduits des 80 euros perçus pour le visa.
+[^50]: Les mod. peuvent être consultées au RO 2012 6049.
