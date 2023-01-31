@@ -1,20 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "413.226"
-title: "Verordnung des Regierungsrates über die Maturitätsabteilung an den thurgauischen Kantonsschulen"
+title: "Verordnung über die Maturitätsabteilung an den thurgauischen Kantonsschulen"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/219593/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/256481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18397"
 format: "pdf"
 ---
 
 413.226
 
-Verordnung des Regierungsrates über die
-Maturitätsabteilung an den thurgauischen
-Kantonsschulen * (MKV)
-vom 6. Juli 1999 (Stand 1. August 2021)
+Verordnung über die Maturitätsabteilung an den
+thurgauischen Kantonsschulen * (MKV)
+vom 6. Juli 1999 (Stand 1. Februar 2023)
 
 1. Unterricht
 § 1
@@ -59,14 +58,14 @@ Biologie und Chemie
 6.
 Wirtschaft und Recht
 7. * Bildnerisches Gestalten
+8. * Russisch
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 413.226
-8. * Russisch
-4 Mögliche Ergänzungsfächer sind: *
+Mögliche Ergänzungsfächer sind: *
 1.
 Physik
 2.
@@ -75,7 +74,7 @@ Chemie
 Biologie
 4.
 Anwendungen der Mathematik
-4bis Informatik
+4a. Informatik
 5.
 Geschichte
 6.
@@ -94,6 +93,7 @@ Pädagogik/Psychologie
 Wirtschaft und Recht
 2.
 Informatik
+4
 
 2. Promotion
 § 3
@@ -109,7 +109,7 @@ Französisch
 Englisch
 4.
 Mathematik
-4bis. * Informatik
+4a. * Informatik
 5.
 Biologie
 6.
@@ -132,22 +132,20 @@ Geographie
 
 MKV
 
-413.226
-
 MKV
 
+413.226
+
 § 3a *
-
 Promotionsverfahren
-
-Die Schulleitung legt die Art der Promotion fest. Folgende Modelle stehen zur
+1 Die Schulleitung legt die Art der Promotion fest. Folgende Modelle stehen zur
 Wahl:
 1.
-Durchgängige Semesterpromotion;
+Durchgängige Semesterpromotion
 2.
-Jahrespromotion für die dritte und vierte Klasse;
+Jahrespromotion für die dritte und vierte Klasse
 3.
-Jahrespromotion für die vierte Klasse.
+Jahrespromotion für die vierte Klasse
 2 Für die Semesterpromotion gilt: Der Konvent entscheidet am Ende eines Semesters
 aufgrund der Zeugnisnoten des Semesters in den Promotionsfächern, ob eine Schülerin oder ein Schüler in das nächste Semester befördert werden kann.
 3 Für Kantonsschulen mit Jahrespromotion für die dritte und vierte Klasse gilt:
@@ -174,8 +172,6 @@ in den Promotionsfächern gemäss Jahreszeugnis, ob eine Schülerin oder ein
 Schüler in das Maturajahr befördert werden kann.
 3.
 Im siebten und achten Semester erfolgen keine Promotionsentscheide.
-1
-
 § 3b *
 Zeugnis und Zwischenbeurteilung
 1 Bei der Semesterpromotion wird am Ende des Semesters ein Zeugnis über die Leistungen während des Semesters ausgestellt.
@@ -184,19 +180,17 @@ Schülerinnen und Schüler am Ende des vierten, sechsten und achten Semesters ei
 Jahreszeugnis, in dem die Leistungen des ganzen Schuljahres beurteilt werden, und
 am Ende des fünften und siebten Semesters eine nicht-promotionsrelevante Zwischenbeurteilung.
 3 Für Kantonsschulen mit Jahrespromotion gemäss § 3a Abs. 1 Ziff. 3 erhalten die
-Schülerinnen und Schüler am Ende des sechsten und achten Semesters ein Jahreszeugnis, in dem die Leistungen des ganzen Schuljahres beurteilt werden, und am
-Ende des siebten Semesters eine nicht-promotionsrelevante Zwischenbeurteilung.
+Schülerinnen und Schüler am Ende des sechsten und achten Semesters ein Jahreszeugnis, in dem die Leistungen des ganzen Schuljahres beurteilt werden, und am Ende des siebten Semesters eine nicht-promotionsrelevante Zwischenbeurteilung.
 
 3
 
 413.226
-§ 4
 
 MKV
 
+§ 4
 Bewertung
-
-Die Leistungen werden in jedem Fach wie folgt bewertet:
+1 Die Leistungen werden in jedem Fach wie folgt bewertet:
 1.
 Note 6: sehr gut
 2.
@@ -210,8 +204,6 @@ Note 2: schwach
 6.
 Note 1: sehr schwach
 2 Halbe Noten sind gestattet.
-1
-
 § 5
 Definitive Promotion
 1 Eine Schülerin oder ein Schüler wird definitiv befördert, wenn von den massgebenden Noten *
@@ -224,24 +216,20 @@ ist als die einfache Summe der Notenabweichungen nach oben.
 Provisorische Promotion und Nichtpromotion *
 1 Für die Semesterpromotion gilt: Wer bei der Promotion die Bedingungen für eine
 definitive Promotion nicht erfüllt, wird für das nächste Semester provisorisch befördert, sofern die Schülerin oder der Schüler bei der vorhergehenden Promotion definitiv befördert wurde und an der Kantonsschule nicht mehr als einmal provisorisch
-befördert worden ist. Vorbehalten bleiben die Regelungen zur Probezeit. *
+befördert worden ist. *
+1bis Eine Schülerin oder ein Schüler der 1. Klasse wird am Ende des ersten Semesters
+von der Schule gewiesen, wenn in den für die Promotion massgebenden Fächern
+mehr als vier Noten unter 4 vorliegen. Eine Repetition ist nicht möglich. *
 2 Für Kantonsschulen mit Jahrespromotion gemäss § 3a Abs. 1 Ziff. 2 gilt: *
-1.
-Ende der ersten drei Semester gilt Abs. 1.
+1. * Ende der ersten drei Semester gilt Abs. 1 und Abs. 1bis.
 2.
 Wer Ende des vierten Semesters die Bedingungen für eine definitive Promotion nicht erfüllt, wird nicht ins dritte Schuljahr befördert.
 3.
 Wer Ende des sechsten Semesters die Bedingungen für eine definitive Promotion nicht erfüllt, wird nicht ins vierte Schuljahr befördert.
 3 Für Kantonsschulen mit Jahrespromotion gemäss § 3a Abs. 1 Ziff. 3 gilt: *
-1.
-Ende der ersten fünf Semester gilt Abs. 1.
+1. * Ende der ersten fünf Semester gilt Abs. 1 und Abs. 1bis.
 2.
 Wer Ende des sechsten Semesters die Bedingungen für eine definitive Promotion nicht erfüllt, wird nicht ins vierte Schuljahr befördert.
-§ 7
-Repetition *
-1 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zwei zuletzt
-besuchten Semester wiederholen. An der Kantonsschule kann nur einmal repetiert
-werden. *
 
 4
 
@@ -249,16 +237,17 @@ werden. *
 
 MKV
 
+§ 7
+Repetition *
+1 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zwei zuletzt
+besuchten Semester wiederholen. An der Kantonsschule kann nur einmal repetiert
+werden. *
 § 8
-
 Ausnahmsweise Promotion
-
-Ausnahmsweise kann aus wichtigen Gründen zugunsten der Schülerin oder des
+1 Ausnahmsweise kann aus wichtigen Gründen zugunsten der Schülerin oder des
 Schülers von den Promotionsbestimmungen abgewichen werden. Die Gründe sind
 zu protokollieren und dem Departement für Erziehung und Kultur zur Kenntnis zu
 bringen.
-1
-
 § 9
 Promotionsentscheid
 1 Der Promotionsentscheid wird im Zeugnis festgehalten.
@@ -287,34 +276,33 @@ Prüfungsfächer
 1 Prüfungsfächer sind:
 1.
 Deutsch:
-2.
-Französisch:
-3.
-Englisch:
-4.
-Mathematik:
-5.
-Schwerpunktfach oder -fächergruppe:
 
-schriftlich und mündlich
-schriftlich und mündlich
-schriftlich und mündlich
-schriftlich und mündlich
 schriftlich und mündlich
 
 5
 
 413.226
-§ 14
+2.
+3.
+4.
+5.
+
+Französisch:
+Englisch:
+Mathematik:
+Schwerpunktfach oder -fächergruppe:
 
 MKV
 
+schriftlich und mündlich
+schriftlich und mündlich
+schriftlich und mündlich
+schriftlich und mündlich
+
+§ 14
 Prüfungsdauer
-
-Die schriftlichen Prüfungen dauern in jedem Fach und in jeder Fächergruppe mindestens zwei, höchstens aber vier Stunden. Die Schulleitung entscheidet nach Anhören der Fachlehrperson über Art und Dauer in den einzelnen Fächern oder Fächergruppen. *
+1 Die schriftlichen Prüfungen dauern in jedem Fach und in jeder Fächergruppe mindestens zwei, höchstens aber vier Stunden. Die Schulleitung entscheidet nach Anhören der Fachlehrperson über Art und Dauer in den einzelnen Fächern oder Fächergruppen. *
 2 Die mündlichen Prüfungen dauern pro Schülerin oder Schüler und Fach oder Fächergruppe je eine Viertelstunde.
-1
-
 § 15
 Hilfsmittel
 1 Die Schulleitung bezeichnet auf Antrag der Fachlehrpersonen die erlaubten Hilfsmittel. *
@@ -334,12 +322,6 @@ Durchschnitt von Erfahrungsnote und Prüfungsnote. In den übrigen Fächern und 
 2 Zwischenrundungen bei Erfahrungs- und Prüfungsnoten sind ausgeschlossen.
 3 Die Maturitätsnote der Maturaarbeit wird aufgrund des Arbeitsprozesses, der
 schriftlichen Arbeit und der mündlichen Präsentation festgelegt. *
-§ 19
-Bestehen der Prüfung
-1 Die Maturitätsprüfung ist bestanden, wenn in den Maturitätsfächern *
-1. * nicht mehr als vier Noten unter 4 erteilt wurden, und
-2. * die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
-ist als die Summe aller Notenabweichungen nach oben.
 
 6
 
@@ -347,10 +329,14 @@ MKV
 
 413.226
 
-Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile
+§ 19
+Bestehen der Prüfung
+1 Die Maturitätsprüfung ist bestanden, wenn in den Maturitätsfächern *
+1. * nicht mehr als vier Noten unter 4 erteilt wurden, und
+2. * die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
+ist als die Summe aller Notenabweichungen nach oben.
+2 Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile
 verschafft, hat die Prüfung nicht bestanden.
-2
-
 § 20 *
 Wiederholung der Prüfung
 1 Wer die Prüfung nicht bestanden hat, kann das letzte Schuljahr und anschliessend
@@ -372,13 +358,6 @@ der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Janua
 3 … *
 4 Der Konvent kann weitere Fächer bestimmen, bei denen Noten eingetragen werden. *
 
-4. Übergangs- und Schlussbestimmungen
-§ 23 *
-Übergangsbestimmungen
-1 Die Änderungen von § 1, § 2 Abs. 3, Abs. 4 und Abs. 5, § 3, § 5, § 6 und
-§ 22 Abs. 2 und Abs. 4 sowie des Anhangs gelten für alle ab Schuljahr 2020/2021
-ins erste Semester eintretenden Schülerinnen und Schüler. *
-
 1)
 
 Rechtssammlung EDK Nr. 4.2.1.1; https://edudoc.ch/record/38112/files/VO_MAR_d.pdf.
@@ -389,13 +368,15 @@ Rechtssammlung EDK Nr. 4.2.1.1; https://edudoc.ch/record/38112/files/VO_MAR_d.pd
 
 MKV
 
-Die Jahrespromotion kann für Schülerinnen und Schüler, die ab Schuljahr
-2020/2021 ins erste Semester eingetreten sind, eingeführt werden. Schülerinnen und
-Schüler, die früher eingetreten sind, werden durchgehend semesterweise promoviert.
-Repetitionen bleiben vorbehalten. *
+4. Übergangs- und Schlussbestimmungen
+§ 23 *
+Übergangsbestimmungen
+1 Die Änderungen von § 1, § 2 Abs. 3, Abs. 4 und Abs. 5, § 3, § 5, § 6 und
+§ 22 Abs. 2 und Abs. 4 sowie des Anhangs gelten für alle ab Schuljahr 2020/2021
+ins erste Semester eintretenden Schülerinnen und Schüler. *
+1bis Die Jahrespromotion kann für Schülerinnen und Schüler, die ab Schuljahr 2020/2021 ins erste Semester eingetreten sind, eingeführt werden. Schülerinnen
+und Schüler, die früher eingetreten sind, werden durchgehend semesterweise promoviert. Repetitionen bleiben vorbehalten. *
 2–3 … *
-1bis
-
 § 24–25 * …
 
 8
@@ -407,6 +388,7 @@ MKV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 Erlasstitel
 §1
 § 1 Abs. 1
@@ -426,7 +408,7 @@ Erlasstitel
 § 3 Abs. 1bis
 § 3 Abs. 2
 § 3 Abs. 2
-§ 3 Abs. 2, 4bis.
+§ 3 Abs. 2, 4a.
 § 3 Abs. 2, 10.
 § 3 Abs. 3
 § 3a
@@ -435,8 +417,13 @@ Erlasstitel
 §6
 § 6 Abs. 1
 § 6 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1bis
 § 6 Abs. 2
+§ 6 Abs. 2, 1.
 § 6 Abs. 3
+§ 6 Abs. 3
+§ 6 Abs. 3, 1.
 §7
 § 7 Abs. 1
 § 10 Abs. 1
@@ -444,16 +431,11 @@ Erlasstitel
 § 11 Abs. 1
 § 11 Abs. 1
 § 12
-§ 14 Abs. 1
-§ 15 Abs. 1
-§ 17
-§ 17 Abs. 1
-§ 18 Abs. 3
-§ 19 Abs. 1
 
 Beschluss
 06.07.1999
 25.06.2019
+24.05.2022
 25.06.2019
 25.06.2019
 25.06.2019
@@ -481,8 +463,13 @@ Beschluss
 12.01.2021
 25.06.2019
 12.01.2021
+24.05.2022
+24.05.2022
 12.01.2021
+24.05.2022
 12.01.2021
+24.05.2022
+24.05.2022
 12.01.2021
 12.01.2021
 11.12.2007
@@ -490,16 +477,11 @@ Beschluss
 02.03.2004
 11.12.2007
 12.02.2008
-11.12.2007
-11.12.2007
-12.02.2008
-12.01.2021
-12.02.2008
-12.02.2008
 
 Inkrafttreten
 01.08.1999
 01.08.2020
+01.02.2023
 01.08.2020
 01.08.2020
 01.08.2020
@@ -527,8 +509,13 @@ Inkrafttreten
 01.08.2021
 01.08.2020
 01.08.2021
+01.02.2023
+01.02.2023
 01.08.2021
+01.02.2023
 01.08.2021
+01.02.2023
+01.02.2023
 01.08.2021
 01.08.2021
 01.01.2008
@@ -536,16 +523,11 @@ Inkrafttreten
 01.06.2004
 01.01.2008
 01.08.2008
-01.01.2008
-01.01.2008
-01.08.2008
-01.08.2021
-01.08.2008
-01.08.2008
 
 Änderung
 Erstfassung
 geändert
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -573,8 +555,13 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -582,16 +569,11 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
 
 Amtsblatt
 ABl. 27/1999
 26/2019
+22/2022
 26/2019
 26/2019
 26/2019
@@ -619,22 +601,29 @@ ABl. 27/1999
 2/2021
 26/2019
 2/2021
+22/2022
+22/2022
 2/2021
+22/2022
 2/2021
+22/2022
+22/2022
 2/2021
 2/2021
 7/2008
 10/2004
-7/2008
-7/2008
-2/2021
-7/2008
 7/2008
 
 9
 
 413.226
 Element
+§ 14 Abs. 1
+§ 15 Abs. 1
+§ 17
+§ 17 Abs. 1
+§ 18 Abs. 3
+§ 19 Abs. 1
 § 19 Abs. 1, 1.
 § 19 Abs. 1, 2.
 § 20
@@ -659,6 +648,12 @@ Anhang 1
 MKV
 
 Beschluss
+11.12.2007
+11.12.2007
+12.02.2008
+12.01.2021
+12.02.2008
+12.02.2008
 12.02.2008
 12.02.2008
 12.02.2008
@@ -679,6 +674,12 @@ Beschluss
 25.06.2019
 
 Inkrafttreten
+01.01.2008
+01.01.2008
+01.08.2008
+01.08.2021
+01.08.2008
+01.08.2008
 01.08.2008
 01.08.2008
 01.08.2008
@@ -703,6 +704,12 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -719,6 +726,10 @@ aufgehoben
 eingefügt
 
 Amtsblatt
+7/2008
+2/2021
+7/2008
+7/2008
 7/2008
 7/2008
 7/2008
