@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.211"
 title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)"
 lang: "de"
-version: "2013-03-07"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.211/versions/1865/show_as_json"
+version: "2023-02-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.211/versions/3307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1682"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)
 
-Vom 06.07.2006 (Stand 07.03.2013)
+Vom 06.07.2006 (Stand 01.02.2023)
 
 Der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),
 
@@ -34,7 +34,9 @@ beschliesst:[^3][^4]
 <sup>1</sup> Die Gebühren betragen:
 
 - 1. Gebühr für das Erfassen der Personendaten und der Angaben zum Diplom
-- 2. Gebühr für die Erteilung von Auskünften aus dem Register
+- 2. \*
+  -  Gebühr für die Erteilung von Auskünften aus dem Register
+  -  Jährliche Gebühr für die Erteilung von Auskünften aus dem Register an eine öffentliche oder private Stelle über eine Standardschnittstelle
 - 3.
   -  Gebühr für die Anerkennung einer ausländischen Berufsqualifikation sowie für die Nachprüfung der Qualifikation von Dienstleistungserbringenden gemäss Art. 8 VO Ausland je
   -  Ist die Prüfung des Anerkennungsgesuchs bzw. die Nachprüfung der Qualifikation sehr aufwändig, kann die Gebühr angemessen erhöht werden, jedoch höchstens auf je
@@ -54,19 +56,19 @@ beschliesst:[^3][^4]
 
 ###### Art. 4 In-Kraft-Treten
 
-<sup>1</sup> Diese Verordnung ist gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen in Kraft getreten. Die Änderung vom 7. März 2013 tritt mit dem Beschluss des Gemischten Ausschusses zur Übernahme der Richtlinie 2005/36/EG in Kraft.
+<sup>1</sup> Diese Verordnung tritt gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 in Kraft.[^7] \*
 
-Bern, 6. Juli 2006
+Bern, 24. August 2006
 
 Im Namen der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
 
 Der Präsident
 
-Dr. Carlo Conti
+Markus Dürr
 
 Der Zentralsekretär
 
-Michael Jordi
+Franz Wyss
 
 2013/6-01
 
@@ -75,12 +77,20 @@ Michael Jordi
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 06.07.2006 | 01.01.2008 | Erlass | Erstfassung | 2013/6-01 |
+| 26.01.2023 | 01.02.2023 | Art. 2 Abs. 1, lit. 2. | geändert | 2023/04-05 |
+| 26.01.2023 | 01.02.2023 | Art. 2 Abs. 1, lit. 2., a) | eingefügt | 2023/04-05 |
+| 26.01.2023 | 01.02.2023 | Art. 2 Abs. 1, lit. 2., b) | eingefügt | 2023/04-05 |
+| 26.01.2023 | 01.02.2023 | Art. 4 Abs. 1 | geändert | 2023/04-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.07.2006 | 01.01.2008 | Erstfassung | 2013/6-01 |
+| Art. 2 Abs. 1, lit. 2. | 26.01.2023 | 01.02.2023 | geändert | 2023/04-05 |
+| Art. 2 Abs. 1, lit. 2., a) | 26.01.2023 | 01.02.2023 | eingefügt | 2023/04-05 |
+| Art. 2 Abs. 1, lit. 2., b) | 26.01.2023 | 01.02.2023 | eingefügt | 2023/04-05 |
+| Art. 4 Abs. 1 | 26.01.2023 | 01.02.2023 | geändert | 2023/04-05 |
 
 [^1]: SAR 400.700
 [^2]: SAR 311.213
@@ -88,3 +98,4 @@ Michael Jordi
 [^4]: Die Fassungen von Art. 1 Abs. 2, 2 Abs. 1 Ziff. 3a, 3b, 4a und 5 sowie 4 Abs. 1 Satz 2 entsprechen dem Änderungsbeschluss der GDK vom 7. März 2013.
 [^5]: Art. 10 Abs. 2 IKV
 [^6]: SR 0.142.112.681
+[^7]: In Kraft getreten am 1. Januar 2008.
