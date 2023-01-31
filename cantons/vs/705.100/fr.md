@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/3005/show_as_json"
+version: "2023-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/3165/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les constructions
 
 (OC)
 
-du 22.03.2017 (état 01.01.2022)
+du 22.03.2017 (état 01.02.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -42,6 +42,10 @@ ordonne:[^1]
 <sup>1</sup> L’autorité communale au sens de la LC et de l’OC est le conseil municipal.
 
 <sup>2</sup> Pour l’accomplissement de leurs tâches concernant les procédures d’autorisation de construire et de police des constructions, les communes peuvent collaborer conformément aux dispositions de la loi sur les communes. Dans ce cadre, un service technique intercommunal peut être créé. Les communes veillent à acquérir les connaissances techniques nécessaires en matière de constructions.
+
+###### Art. 2a \* Plateforme numérique
+
+<sup>1</sup> La validation des documents déposés sur la plateforme fait office de signature manuscrite, à l’exception des cas prévus à l’article 27 de la présente ordonnance.
 
 # 2 Règles de construction
 
@@ -235,13 +239,13 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 
 <sup>4</sup> Les installations solaires sur des biens culturels ou dans des sites naturels d’importance cantonale ou nationale sont toujours soumises à une autorisation de construire; elles ne doivent pas porter atteinte majeure à ces biens ou sites.
 
-<sup>5</sup> Les projets dispensés d’autorisation doivent être annoncés avant le début des travaux à l’autorité délivrant les autorisations de construire. L’annonce doit être faite dans un délai de 30 jours avant le début des travaux.
+<sup>5</sup> Les projets dispensés d’autorisation de construire doivent être annoncés avant le début des travaux à l’autorité délivrant les autorisations de construire. L’annonce doit être faite au format papier ou au format numérique sur la plateforme, au choix de celui qui est tenu d’annoncer, dans un délai de 30 jours avant le début des travaux. \*
 
 <sup>6</sup> Les plans et autres documents à joindre à l’annonce ainsi que le nombre d’exemplaires sont fixés par une directive élaborée par le département en charge des constructions (ci-après: département). Les documents comprennent les éléments d’information utiles et nécessaires pour vérifier le respect des conditions de dispense d’autorisation.
 
 ###### Art. 20 Renouvellement et remplacement des installations de combustion
 
-<sup>1</sup> Le renouvellement et le remplacement des chaudières à mazout, à gaz et à bois, sans changement d’emplacement de la cheminée, doit être annoncé avant le début des travaux à l’autorité délivrant les autorisations de construire. L’annonce doit être faite dans un délai de 30 jours avant le début des travaux.
+<sup>1</sup> Le renouvellement et le remplacement des chaudières à mazout, à gaz et à bois, sans changement d’emplacement de la cheminée, doit être annoncé avant le début des travaux à l’autorité délivrant les autorisations de construire. L’annonce doit être faite au format papier ou au format numérique sur la plateforme, au choix de celui qui est tenu d’annoncer, dans un délai de 30 jours avant le début des travaux. \*
 
 <sup>2</sup> Les plans et autres documents à joindre à l’annonce ainsi que le nombre d’exemplaires sont fixés par une directive élaborée par le département. Les documents comprennent les éléments d’information utiles et nécessaires pour vérifier le respect des conditions de la législation spéciale.
 
@@ -289,13 +293,13 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 
 ### 3.3.1 Demande d’autorisation de construire
 
-###### Art. 24 Demande - Forme - Plateforme informatique \*
+###### Art. 24 Demande - Format numérique \*
 
-<sup>1</sup> La demande d’autorisation de construire doit être déposée sur la plateforme informatique (ci-après: plateforme) pour tous les dossiers relevant de la compétence de la CCC ou d’une commune n’ayant pas renoncé à l’utilisation de la plateforme. Les dossiers déposés au format papier sont digitalisés par l’autorité compétente. \*
+<sup>1</sup> Pour tous les dossiers relevant de la compétence de la CCC ou d’une commune n’ayant pas renoncé à l’utilisation de la plateforme, le choix du format numérique est effectif dès la validation de la demande d’autorisation de construire déposée sur la plateforme. \*
 
-<sup>2</sup> La validation de la demande d’autorisation de construire et des documents sur la plateforme remplace la signature individuelle. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Lors du dépôt de la demande d’autorisation de construire, le formulaire présent sur la plateforme doit être dûment rempli et validé par le requérant ou son mandataire, l’auteur des plans et le propriétaire du fonds. En présence de plusieurs propriétaires, les règles de consentement sont notamment régies par le droit civil. \*
+<sup>3</sup> Lors du dépôt de la demande d’autorisation de construire sur la plateforme, le formulaire officiel mis à disposition sur la plateforme doit être rempli et ensuite validé par l’auteur des plans, le propriétaire du fonds et le requérant ou son mandataire. \*
 
 - a) \* …
 - b) \* …
@@ -308,24 +312,24 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 - b) \* les plans et les documents spéciaux du projet;
 - c) \* un extrait valable du Registre foncier ou du cadastre avec mention des servitudes et des restrictions de droit public si nécessaire.
 
-<sup>5</sup> Pour les projets de peu d’importance, l’autorité compétente en matière d’autorisation de construire peut déroger aux règles de forme de la demande.
+<sup>5</sup> … \*
 
-###### Art. 24a \* Demande - Forme - Papier
+###### Art. 24a \* Demande - Format papier \*
 
-<sup>1</sup> Pour les projets relevant de la compétence du conseil municipal d’une commune ayant renoncé à l’utilisation de la plateforme, la demande d’autorisation de construire doit être adressée sous forme de dossier plié au format A4.
+<sup>1</sup> Pour les projets relevant de la compétence du conseil municipal d’une commune ayant renoncé à l’utilisation de la plateforme ou pour les projets d’administrés ayant renoncé à l’utilisation de la plateforme, la demande d’autorisation de construire doit être adressée sous forme de dossier plié au format A4. \*
 
-<sup>2</sup> Le formulaire officiel mis à disposition auprès des communes doit être dûment rempli et signé par le requérant ou son mandataire, l’auteur du projet et le propriétaire du fonds. En présence de plusieurs propriétaires, les règles de consentement sont notamment régies par le droit civil.
+<sup>2</sup> Le formulaire officiel mis à disposition auprès des communes doit être dûment rempli et signé manuscritement par l’auteur des plans, le propriétaire du fonds et le requérant ou son mandataire. \*
 
-<sup>3</sup> Les documents suivants sont joints en deux exemplaires à la demande déposée au format papier:
+<sup>3</sup> Les documents suivants sont joints en deux exemplaires à la demande déposée au format papier: \*
 
 - a) le plan de situation;
 - b) les plans et les documents spéciaux du projet;
 - c) un extrait valable du Registre foncier ou du cadastre avec mention des servitudes et des restrictions de droit public si nécessaire;
 - d) un extrait de la carte topographique au 1:25'000 comportant l’emplacement du projet désigné par une croix rouge.
 
-###### Art. 24b \* Demande - Forme - Dispositions communes
+###### Art. 24b \* Demande - Format - Dispositions communes \*
 
-<sup>1</sup> Les dispositions du présent article sont applicables aux demandes déposées sur la plateforme ainsi qu’aux demandes déposées au format papier.
+<sup>1</sup> Les dispositions du présent article sont applicables aux demandes déposées sur la plateforme ainsi qu’aux demandes déposées au format papier. \*
 
 <sup>2</sup> Pour les reconstructions, transformations et modifications de constructions et d’installations existantes, une copie des autorisations octroyées antérieurement doit être jointe au dossier, dans la mesure de sa disponibilité.
 
@@ -371,9 +375,9 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 
 <sup>2</sup> La demande doit le cas échéant contenir l’indication que le projet touche un objet particulièrement digne de protection compris dans un inventaire, un classement ou dans le plan d’affectation de zones.
 
-###### Art. 27 Plan de situation - Forme
+###### Art. 27 Plan de situation - Format \*
 
-<sup>1</sup> Le plan de situation doit être établi et signé par le géomètre breveté inscrit au registre fédéral ou, à défaut de mensuration fédérale, sur un extrait du plan cadastral attesté par le teneur de cadastre.
+<sup>1</sup> Le plan de situation doit être établi et signé par le géomètre breveté inscrit au registre fédéral ou, à défaut de mensuration fédérale, sur un extrait du plan cadastral attesté par le teneur de cadastre. Le géomètre doit apposer sur ces documents une signature manuscrite lorsque le format papier est applicable et une signature électronique qualifiée lorsque le format numérique est applicable. \*
 
 <sup>2</sup> Si l’auteur du projet fait figurer lui-même sur le plan de situation les indications requises, il utilise des couleurs permettant de les distinguer des inscriptions attestées par le géomètre breveté inscrit au registre fédéral ou le teneur de cadastre.
 
@@ -444,9 +448,13 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 
 ###### Art. 33 Dossier de compétence cantonale
 
-<sup>1</sup> La CCC transmet à la commune, par le biais de la plateforme, la demande d’autorisation de construire et les documents annexes afin que le dossier puisse être consulté par les personnes intéressées et que le chargé de sécurité puisse examiner le projet. \*
+<sup>1</sup> Le SeCC transmet à la commune la demande d’autorisation de construire relevant de la compétence de la CCC et les documents annexes sur la plateforme. \*
+
+<sup>1<sup>bis</sup></sup> Le dossier complet doit pouvoir être consulté au format applicable à la procédure par les personnes intéressées et par le chargé de sécurité afin que ce dernier puisse examiner le projet. \*
 
 <sup>2</sup> Au plus tard 30 jours après la fin de la mise à l’enquête, le conseil municipal dépose sur la plateforme son préavis ainsi que les autres documents à remplir, tels que les formulaires à valider par le chargé de sécurité. \*
+
+<sup>3</sup> Si le format papier est applicable, le SeCC imprime les préavis pour les intégrer au dossier papier. \*
 
 ### 3.3.3 Opposition
 
@@ -464,19 +472,13 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 
 <sup>1</sup> A l’expiration du délai d’opposition ou, le cas échéant, après la séance de conciliation, l’autorité compétente examine d’office si la demande est conforme aux dispositions du droit public. Elle peut, en outre, consulter des spécialistes, voire exiger des expertises et autres mesures.
 
-###### Art. 36 Consultation des organes cantonaux par les communes
-
-<sup>1</sup> Après avoir examiné la conformité du projet aux dispositions du droit des constructions dont l’application lui incombe, la commune peut transmettre le dossier au SeCC afin que ce dernier consulte les organes cantonaux concernés. La transmission du dossier est faite par le biais de la plateforme. \*
-
-<sup>2</sup> Les demandes d'autorisation de construire qui, en raison de prescriptions légales, nécessitent obligatoirement la consultation d'un service cantonal spécialisé, doivent être transmises au SeCC par le biais de la plateforme. Le SeCC consulte ensuite uniquement les organes cantonaux devant obligatoirement être consultés. La commune est libre de solliciter d'autres préavis des services cantonaux. \*
-
-<sup>3</sup> Les préavis motivés des organes cantonaux qui répondent à l’application impérative d’une législation spéciale doivent préciser les dispositions légales sur lesquelles ils se fondent. \*
-
-<sup>4</sup> En cas de consultation, le SeCC communique au conseil municipal, dans les 30 jours dès réception des dossiers complets, le résultat des prises de position des organes cantonaux. Si pour des raisons impératives ce délai doit être prolongé, les parties doivent être informées de cet ajournement et de ses motifs. \*
+###### Art. 36 \* …
 
 ###### Art. 37 Octroi ou refus
 
 <sup>1</sup> En veillant à respecter le principe de coordination et après examen des éventuels préavis des services cantonaux, l’autorité compétente délivre l’autorisation de construire, le cas échéant, avec les autorisations spéciales.
+
+<sup>1<sup>bis</sup></sup> Les autres autorisations nécessaires sont notifiées aux intéressés par l’autorité de la procédure décisive en même temps que la décision relative à l'autorisation de construire dans la mesure où aucune disposition de la législation spéciale ne s'y oppose, ce conformément au format choisi lors de l’engagement de la procédure. Les autorisations spéciales cantonales font partie intégrante de la décision d’autorisation de construire rendues par la CCC. \*
 
 <sup>2</sup> L’autorité compétente refuse l’autorisation de construire lorsque le projet contrevient à des dispositions légales et réglementaires de droit public.
 
@@ -511,23 +513,27 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
   -  avant que l’autorité compétente ait autorisé le début anticipé des travaux aux risques et périls du requérant;
 - c) en cas de démolition totale ou partielle, la mention selon laquelle le bénéficiaire ne peut faire usage de l’autorisation avant qu’elle ne soit en force.
 
-###### Art. 39 Notification - Plateforme \*
+###### Art. 39 Notification - Format numérique \*
 
-<sup>1</sup> La décision de la CCC ou du conseil municipal d’une commune utilisant la plateforme est déposée sur celle-ci accompagnée du formulaire de demande d’autorisation de construire ainsi que des plans approuvés. Le requérant ou son mandataire et les opposants sont informés que la décision accompagnée des plans autorisés est disponible sur la plateforme. Pour les décisions de compétence communale, le SeCC est également informé. \*
+<sup>1</sup> L’autorité compétente notifie ses décisions sur la plateforme pour autant que les administrés aient expressément accepté cette forme de communication. L’acceptation expresse se fait via l’insertion, par l’administré, d’une coche au lieu indiqué sur la plateforme. \*
 
-<sup>2</sup> La décision est notifiée par écrit au requérant ou à son mandataire et aux opposants n’ayant pas accès à la plateforme. L’autorisation de construire notifiée au requérant ou à son mandataire sera accompagnée d’un exemplaire de la formule de demande d’autorisation de construire ainsi que des plans approuvés. \*
+<sup>2</sup> Les décisions sont munies d’une signature électronique qualifiée conformément à la législation fédérale sur la signature électronique. \*
 
-<sup>3</sup> Le moment de la consultation de la décision sur la plateforme après la communication par l’autorité détermine le moment de la notification. \*
+<sup>3</sup> Lorsque le format numérique est applicable, la décision de la CCC ou du conseil municipal est notifiée sur la plateforme accompagnée du formulaire de demande d’autorisation de construire ainsi que des plans approuvés. \*
 
-<sup>4</sup> Une décision n’ayant pas été consultée sur la plateforme est réputée notifiée au plus tard 7 jours après la communication de l’autorité. \*
+<sup>4</sup> Toute décision de l’autorité est notifiée par le dépôt, sur la plateforme, d’un message à l’attention de l’administré. La consultation de ce message par l’administré vaut notification dudit message ainsi que des liens qu’il contient et qui renvoient à la décision. A défaut de consultation de ce message, celui-ci, de même que les liens qu’il contient et la décision à laquelle ceux-ci renvoient, sont réputés notifiés et consultés au plus tard 7 jours après le dépôt du message. \*
 
-<sup>5</sup> Le Conseil d’Etat fixe les modalités de communication dans le règlement d’accès et d’utilisation de la plateforme. \*
+<sup>4<sup>bis</sup></sup> Les décisions de compétence communale et ses annexes (y compris notamment les plans approuvés et les éventuelles autorisations spéciales) sont adressées au SeCC pour information. \*
 
-###### Art. 39a \* Notification - Ecrite
+<sup>5</sup> Le Conseil d’Etat fixe les autres modalités de notification des décisions dans le ReC. \*
 
-<sup>1</sup> La décision du conseil municipal d’une commune ayant renoncé à l’utilisation de la plateforme est notifiée par écrit au requérant ou à son mandataire et aux opposants. L’autorisation de construire notifiée au requérant ou à son mandataire sera accompagnée d’un exemplaire du formulaire de demande d’autorisation de construire ainsi que des plans approuvés par le conseil municipal.
+###### Art. 39a \* Notification - Format papier \*
 
-<sup>2</sup> La décision accompagnée du formulaire de demande d’autorisation de construire ainsi que des plans approuvés est transmise au SeCC par le biais de la plateforme.
+<sup>1</sup> La décision du conseil municipal d’une commune ayant renoncé à l’utilisation de la plateforme est notifiée par écrit au requérant ou à son mandataire et aux opposants. Il en va de même dans le cas où l’administré a renoncé à l’utilisation de la plateforme. \*
+
+<sup>1<sup>bis</sup></sup> L’autorisation de construire notifiée au requérant ou à son mandataire est accompagnée d’un exemplaire du formulaire de demande d’autorisation de construire ainsi que des plans approuvés par le conseil municipal, du formulaire eConstruction et des éventuelle autorisations spéciales. \*
+
+<sup>2</sup> La décision accompagnée des documents mentionnés à l’alinéa 1<sup>bis</sup> du présent article est transmise au SeCC sur la plateforme \*
 
 ### 3.3.5 Validité de l’autorisation de construire
 
@@ -572,6 +578,8 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 <sup>2</sup> Lorsque les travaux sont suspendus sans justes motifs - pour un ensemble de constructions depuis plus de deux ans -, l’autorité compétente doit exiger soit leur achèvement, soit une adaptation acceptable ou, le cas échéant, la démolition des constructions et installations commencées avec remise en état des lieux dans un état conforme au droit.
 
 <sup>3</sup> Les dispositions de la loi concernant l’exécution par substitution, l’intervention sans procédure préalable et la garantie des frais y relatifs sont applicables.
+
+<sup>4</sup> Le format applicable à la procédure de demande d’autorisation de construire autorisée s’applique dans les cas énoncés aux alinéas précédents. \*
 
 ###### Art. 45 Modifications du projet sans mise à l’enquête publique
 
@@ -645,6 +653,16 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 
 <sup>2</sup> Les modalités de transfert des dossiers et des documents de l’ancien article 36 restent applicables jusqu’à ce que le Conseil d’Etat constate le fonctionnement adéquat de la plateforme dans une commune. Dans tous les cas, cette période transitoire ne peut excéder une durée de 3 ans dès l’entrée en vigueur des présentes modifications.
 
+# T3 Disposition transitoire de la modification du 16 septembre 2022 \*
+
+###### Art. T3-1 \*
+
+<sup>1</sup> La présente ordonnance s’applique dès son entrée en vigueur, y compris aux procédures pendantes que la loi réglemente.
+
+<sup>2</sup> Les procédures mentionnées dans la présente ordonnance sont implémentées et rendues accessibles au public sur la plateforme d’ici au 31 décembre 2024. L’implémentation d’une procédure sur la plateforme et son accessibilité au public fait l’objet d’une communication au Bulletin officiel par le Département en charge des constructions.
+
+<sup>3</sup> Durant une période d’un an à compter de l’entrée en vigueur de la loi, les plans de situation mentionnés à l’article 27 de la présente ordonnance peuvent, dans le cas où le géomètre ne se trouve pas encore au bénéfice d’une signature électronique qualifiée, être numérisés et déposés sur la plateforme par le requérant pour autant qu’ils soient munis de la signature manuscrite du géomètre. Le requérant doit, dans un délai de 10 jours, transmettre les originaux des documents scannés à l’autorité compétente, par poste.
+
 # A1 Annexe 1
 
 ###### Art. A1-1 Tableau de conversion entre l’indice d’utilisation et l’indice brut d’utilisation du sol (en aucun cas en défaveur du requérant)
@@ -705,6 +723,41 @@ RCV BO/Abl. 31/2017
 | 28.02.2018 | 01.01.2022 | Art. 39a | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | 28.02.2018 | 01.01.2022 | Titre T2 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | 28.02.2018 | 01.01.2022 | Art. T2-1 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 16.09.2022 | 01.02.2023 | Art. 2a | introduit | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 19 al. 5 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 20 al. 1 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24 | titre modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24 al. 1 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24 al. 2 | abrogé | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24 al. 3 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24 al. 5 | abrogé | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24a | titre modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24a al. 1 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24a al. 2 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24a al. 3 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24b | titre modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 24b al. 1 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 27 | titre modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 27 al. 1 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 33 al. 1 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 33 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 33 al. 3 | introduit | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 36 | abrogé | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 37 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39 | titre modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39 al. 1 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39 al. 2 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39 al. 3 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39 al. 4 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39 al. 4<sup>bis</sup> | introduit | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39 al. 5 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39a | titre modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39a al. 1 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39a al. 1<sup>bis</sup> | introduit | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 39a al. 2 | modifié | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. 44 al. 4 | introduit | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Titre T3 | introduit | RO/AGS 2023-013 |
+| 16.09.2022 | 01.02.2023 | Art. T3-1 | introduit | RO/AGS 2023-013 |
 
 # Tableau des modifications par disposition
 
@@ -712,12 +765,19 @@ RCV BO/Abl. 31/2017
 |---|---|---|---|---|
 | Acte législatif | 22.03.2017 | 01.01.2018 | première version | BO/Abl. 31/2017 |
 | Préambule | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 2a | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
 | Art. 12 al. 1 | 28.02.2018 | 01.06.2018 | modifié | BO/Abl. 22/2018 |
+| Art. 19 al. 5 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 20 al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 23 al. 3 | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 | 28.02.2018 | 01.01.2022 | titre modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 24 | 16.09.2022 | 01.02.2023 | titre modifié | RO/AGS 2023-013 |
 | Art. 24 al. 1 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 24 al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 24 al. 2 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 24 al. 2 | 16.09.2022 | 01.02.2023 | abrogé | RO/AGS 2023-013 |
 | Art. 24 al. 3 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 24 al. 3 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 24 al. 3, a) | 28.02.2018 | 01.01.2022 | abrogé | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 al. 3, b) | 28.02.2018 | 01.01.2022 | abrogé | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 al. 3, c) | 28.02.2018 | 01.01.2022 | abrogé | RO/AGS 2021-182, 2021-183, 2021-184 |
@@ -726,23 +786,51 @@ RCV BO/Abl. 31/2017
 | Art. 24 al. 4, a) | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 al. 4, b) | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 al. 4, c) | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 24 al. 5 | 16.09.2022 | 01.02.2023 | abrogé | RO/AGS 2023-013 |
 | Art. 24a | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 24a | 16.09.2022 | 01.02.2023 | titre modifié | RO/AGS 2023-013 |
+| Art. 24a al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 24a al. 2 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 24a al. 3 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 24b | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 24b | 16.09.2022 | 01.02.2023 | titre modifié | RO/AGS 2023-013 |
+| Art. 24b al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 27 | 16.09.2022 | 01.02.2023 | titre modifié | RO/AGS 2023-013 |
+| Art. 27 al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 32 al. 1 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 33 al. 1 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 33 al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 33 al. 1<sup>bis</sup> | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
 | Art. 33 al. 2 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 33 al. 3 | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
+| Art. 36 | 16.09.2022 | 01.02.2023 | abrogé | RO/AGS 2023-013 |
 | Art. 36 al. 1 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 36 al. 2 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 36 al. 3 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 36 al. 4 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 37 al. 1<sup>bis</sup> | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
 | Art. 39 | 28.02.2018 | 01.01.2022 | titre modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 | 16.09.2022 | 01.02.2023 | titre modifié | RO/AGS 2023-013 |
 | Art. 39 al. 1 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 39 al. 2 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 2 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 39 al. 3 | 28.02.2018 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 3 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 39 al. 4 | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 4 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 39 al. 4<sup>bis</sup> | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
 | Art. 39 al. 5 | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 5 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
 | Art. 39a | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39a | 16.09.2022 | 01.02.2023 | titre modifié | RO/AGS 2023-013 |
+| Art. 39a al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 39a al. 1<sup>bis</sup> | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
+| Art. 39a al. 2 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 44 al. 4 | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
 | Titre T2 | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. T2-1 | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Titre T3 | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
+| Art. T3-1 | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
