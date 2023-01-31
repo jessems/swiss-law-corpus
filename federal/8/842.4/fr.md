@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Ordonnance de l'OFL du 27 janvier 2004 concernant les limites de coûts et les montants des prêts en faveur des immeubles locatifs ou en propriété"
 lang: "fr"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20201215/fr/xml/fedlex-data-admin-ch-eli-cc-2004-60-20201215-fr-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2004-60-20230201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l’OFL<br>concernant les limites de coûts et les montants des prêts en faveur des immeubles locatifs ou en propriété
 
-du 27 janvier 2004 (Etat le 15 décembre 2020)
+du 27 janvier 2004 (État le 1<sup>er</sup> février 2023)
 
 L’Office fédéral du logement (OFL),
 
@@ -37,13 +37,13 @@ La cuisine et la salle de bain ne sont pas prises en compte dans le calcul du no
 
 | Taille du logement | Niveau I | Niveau II | Niveau III | Niveau IV | Niveau V | Niveau VI |
 |---|---|---|---|---|---|---|
-| 1 pièce | 180 000 | 195 000 | 210 000 | 225 000 | 255 000 | 280 000 |
-| 2 pièces | 240 000 | 265 000 | 280 000 | 300 000 | 340 000 | 380 000 |
-| 3 pièces | 305 000 | 335 000 | 360 000 | 380 000 | 435 000 | 480 000 |
-| 4 pièces | 380 000 | 420 000 | 450 000 | 475 000 | 540 000 | 600 000 |
-| 5 pièces | 450 000 | 495 000 | 530 000 | 565 000 | 640 000 | 715 000 |
-| 6 pièces | 515 000 | 565 000 | 605 000 | 640 000 | 730 000 | 810 000 |
-| 7 pièces | 625 000 | 690 000 | 735 000 | 780 000 | 890 000 | 990 000[^2] |
+| 1 pièce | 195 000 | 215 000 | 230 000 | 245 000 | 280 000 | 315 000 |
+| 2 pièces | 260 000 | 285 000 | 305 000 | 325 000 | 375 000 | 425 000 |
+| 3 pièces | 330 000 | 365 000 | 390 000 | 420 000 | 480 000 | 540 000 |
+| 4 pièces | 415 000 | 455 000 | 490 000 | 525 000 | 600 000 | 675 000 |
+| 5 pièces | 495 000 | 540 000 | 580 000 | 620 000 | 715 000 | 805 000 |
+| 6 pièces | 560 000 | 615 000 | 660 000 | 710 000 | 815 000 | 915 000 |
+| 7 pièces | 680 000 | 750 000 | 805 000 | 860 000 | 990 000 | 1 110 000[^2] |
 
 <sup>2</sup> Les coûts sont pris en compte à l’intérieur des limites fixées à l’al. 1 en fonction des loyers demandés pour des logements comparables situés au même endroit.
 
@@ -53,22 +53,22 @@ La cuisine et la salle de bain ne sont pas prises en compte dans le calcul du no
 
 | Taille du logement | Niveau I | Niveau II | Niveau III | Niveau IV | Niveau V | Niveau VI |
 |---|---|---|---|---|---|---|
-| 2 pièces | 270 000 | 300 000 | 325 000 | 345 000 | 395 000 | 440 000 |
-| 3 pièces | 345 000 | 385 000 | 415 000 | 440 000 | 505 000 | 560 000 |
-| 4 pièces | 430 000 | 480 000 | 520 000 | 550 000 | 630 000 | 700 000 |
-| 5 pièces | 515 000 | 570 000 | 620 000 | 655 000 | 745 000 | 830 000 |
-| 6 pièces | 585 000 | 645 000 | 705 000 | 745 000 | 850 000 | 945 000 |
-| 7 pièces | 710 000 | 785 000 | 855 000 | 905 000 | 1 035 000 | 1 150 000 [^4] |
+| 2 pièces | 340 000 | 370 000 | 400 000 | 425 000 | 490 000 | 550 000 |
+| 3 pièces | 440 000 | 480 000 | 515 000 | 550 000 | 635 000 | 715 000 |
+| 4 pièces | 550 000 | 605 000 | 650 000 | 695 000 | 805 000 | 900 000 |
+| 5 pièces | 660 000 | 725 000 | 780 000 | 835 000 | 960 000 | 1 080 000 |
+| 6 pièces | 755 000 | 830 000 | 895 000 | 955 000 | 1 100 000 | 1 235 000 |
+| 7 pièces | 915 000 | 1 005 000 | 1 080 000 | 1 155 000 | 1 330 000 | 1 495 000 [^4] |
 
 <sup>2</sup> Pour les prêts directs et les prêts du Fonds de roulement accordés pour des maisons individuelles ou des maisons mitoyennes, les coûts de revient pris en compte ne peuvent dépasser les limites de coûts suivantes:
 
 | Taille du logement | Niveau I | Niveau II | Niveau III | Niveau IV | Niveau V | Niveau VI |
 |---|---|---|---|---|---|---|
-| 3 pièces | 485 000 | 505 000 | 540 000 | 570 000 | 615 000 | 685 000 |
-| 4 pièces | 600 000 | 630 000 | 675 000 | 710 000 | 765 000 | 850 000 |
-| 5 pièces | 715 000 | 745 000 | 795 000 | 845 000 | 910 000 | 1 010 000 |
-| 6 pièces | 815 000 | 850 000 | 910 000 | 960 000 | 1 040 000 | 1 155 000 |
-| 7 pièces | 990 000 | 1 030 000 | 1 105 000 | 1 100 000 | 1 260 000 | 1 400 000 [^5] |
+| 3 pièces | 605 000 | 640 000 | 675 000 | 720 000 | 780 000 | 875 000 |
+| 4 pièces | 760 000 | 800 000 | 850 000 | 905 000 | 980 000 | 1 100 000 |
+| 5 pièces | 910 000 | 960 000 | 1 015 000 | 1 080 000 | 1 170 000 | 1 315 000 |
+| 6 pièces | 1 045 000 | 1 105 000 | 1 170 000 | 1 245 000 | 1 350 000 | 1 515 000 |
+| 7 pièces | 1 265 000 | 1 335 000 | 1 410 000 | 1 505 000 | 1 630 000 | 1 830 000 [^5] |
 
 <sup>3</sup>
 
@@ -86,10 +86,10 @@ En cas d’acquisition d’un objet en propriété de plus de cinq ans et normal
 
 |  | Niveaux I + II | Niveaux III + IV | Niveaux V + VI |
 |---|---|---|---|
-| Garage, box en sous-sol ou place de stationnement intérieure pour dix deux-roues | 34 000 | 38 000 | 42 000 |
-| Place de parking ou de stationnement couverte pour dix deux-roues | 19 000 | 21 000 | 23 000 |
-| Place de parking ou de stationnement en plein air pour dix deux-roues | 12 000 | 13 000 | 14 000 |
-| Local annexe | 22 000 | 23 000 | 24 000 [^6] |
+| Garage, box en sous-sol ou place de stationnement intérieure pour dix deux-roues | 37 000 | 42 000 | 46 000 |
+| Place de parking ou de stationnement couverte pour dix deux-roues | 21 000 | 23 000 | 25 000 |
+| Place de parking ou de stationnement en plein air pour dix deux-roues | 13 000 | 14 000 | 15 000 |
+| Local annexe | 26 000 | 27 000 | 29 000 [^6] |
 
 <sup>2</sup> En règle générale, les coûts de revient pris en compte pour les logements locatifs sont les coûts correspondant à un garage, à un box en sous-sol, à une place de parking couverte ou à une place de parking en plein air pour chaque logement et à un local annexe pour trois logements. Si l’offre s’écarte trop de cette norme, elle doit être retirée du projet au motif qu’il s’agit de logements en propriété par étage et être financée séparément.
 
@@ -143,10 +143,10 @@ Pour la construction de nouveaux logements en propriété, sont accordés à tit
 La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2004.
 
 [^1]: RS 842
-[^2]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 12 nov. 2020, en vigueur depuis le 15 déc. 2020 (RO 2020 5163).
+[^2]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 20 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 4).
 [^3]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 27 fév. 2007, en vigueur depuis le 1er mars 2007 (RO 2007 679).
-[^4]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 12 nov. 2020, en vigueur depuis le 15 déc. 2020 (RO 2020 5163).
-[^5]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 12 nov. 2020, en vigueur depuis le 15 déc. 2020 (RO 2020 5163).
-[^6]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 12 nov. 2020, en vigueur depuis le 15 déc. 2020 (RO 2020 5163).
+[^4]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 20 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 4).
+[^5]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 20 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 4).
+[^6]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 20 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 4).
 [^7]: Nouvelle teneur selon le ch. I de l’O de l’OFL du 9 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6147).
 [^8]: Nouvelle teneur selon le ch. I de l’O du l’OFL du 14 janv. 2014, en vigueur depuis le 1er fév. 2014 (RO 2014 197).
