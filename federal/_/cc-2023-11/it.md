@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/11"
 title: "Accordo del 17 novembre 2022tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sul reciproco riconoscimento in materia di valutazione della conformità"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230101-it-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Traduzione
 
 Accordo<br>tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sul reciproco riconoscimento in materia di valutazione della conformità
 
-Concluso il 17 novembre 2022<br>Applicato provvisoriamente dal 1° gennaio 2023
+Concluso il 17 novembre 2022<br>Applicato provvisoriamente dal 1° gennaio 2023<br>Entrato in vigore mediante scambio di note il 1° febbraio 2023[^1]
 
-(Stato 1° gennaio 2023)
+(Stato 1° febbraio 2023)
 
 La Confederazione Svizzera («Svizzera»)<br>e<br>il Regno Unito di Gran Bretagna e Irlanda del Nord («Regno Unito»),
 
@@ -26,7 +26,7 @@ congiuntamente denominati «le Parti»,
 
 considerando le strette relazioni esistenti tra le Parti,
 
-considerando l’Accordo commerciale dell’11 febbraio 2019[^1] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord,
+considerando l’Accordo commerciale dell’11 febbraio 2019[^2] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord,
 
 desiderando concludere un ulteriore accordo più ambizioso che consenta il reciproco riconoscimento dei risultati delle procedure di valutazione della conformità richieste per accedere ai rispettivi mercati delle Parti in determinati settori di prodotti,
 
@@ -34,7 +34,7 @@ considerando che il reciproco riconoscimento in materia di valutazione della con
 
 considerando che l’esistenza di quadri normativi analoghi facilita il reciproco riconoscimento,
 
-considerando i loro obblighi in quanto Parti contraenti dell’Accordo che istituisce l’Organizzazione mondiale del commercio[^2], e in particolare dell’Accordo sugli ostacoli tecnici al commercio, che promuove la negoziazione di accordi di reciproco riconoscimento,
+considerando i loro obblighi in quanto Parti contraenti dell’Accordo che istituisce l’Organizzazione mondiale del commercio[^3], e in particolare dell’Accordo sugli ostacoli tecnici al commercio, che promuove la negoziazione di accordi di reciproco riconoscimento,
 
 considerando che gli accordi di reciproco riconoscimento possono contribuire all’armonizzazione a livello internazionale delle norme e dei regolamenti tecnici,
 
@@ -52,7 +52,7 @@ hanno convenuto quanto segue:
 
 <sup>4</sup> Il presente Accordo non comporta la reciproca accettazione delle norme e dei regolamenti tecnici delle Parti né il reciproco riconoscimento dell’equivalenza di norme e regolamenti tecnici.
 
-<sup>5</sup> Il presente Accordo non limita la facoltà delle Parti di preparare, adottare, applicare o emendare i regolamenti tecnici e le procedure di valutazione della conformità secondo gli articoli 2 e 5 dell’Accordo dell’OMC del 15 aprile 1994[^3] sugli ostacoli tecnici al commercio.
+<sup>5</sup> Il presente Accordo non limita la facoltà delle Parti di preparare, adottare, applicare o emendare i regolamenti tecnici e le procedure di valutazione della conformità secondo gli articoli 2 e 5 dell’Accordo dell’OMC del 15 aprile 1994[^4] sugli ostacoli tecnici al commercio.
 
 ###### Art. 2 Definizioni
 
@@ -80,7 +80,7 @@ hanno convenuto quanto segue:
 
 «Regolamento tecnico», un documento che definisce le caratteristiche di un prodotto o i relativi processi e metodi di produzione, comprese le disposizioni amministrative previste, la cui osservanza è obbligatoria. Può anche includere o contemplare esclusivamente i requisiti in materia di terminologia, simboli, confezionamento, marcatura o etichettatura applicabili a un prodotto, processo o metodo di produzione.
 
-<sup>2</sup> Per stabilire il significato dei termini generali relativi alla valutazione della conformità contenuti nel presente Accordo possono essere utilizzate le definizioni ISO[^4] e CEI[^5]. In caso di incongruenza tra le definizioni ISO e CEI e quelle del presente Accordo, prevalgono queste ultime.
+<sup>2</sup> Per stabilire il significato dei termini generali relativi alla valutazione della conformità contenuti nel presente Accordo possono essere utilizzate le definizioni ISO[^5] e CEI[^6]. In caso di incongruenza tra le definizioni ISO e CEI e quelle del presente Accordo, prevalgono queste ultime.
 
 ###### Art. 3 Campo di applicazione, struttura ed eccezioni
 
@@ -562,8 +562,9 @@ Allegato III
 
 <sup>5</sup> Se la contestazione non viene risolta entro 120 giorni dalla ricezione della notifica di cui al paragrafo 4, la Parte smette di riconoscere qualsiasi organismo di valutazione della conformità.
 
-[^1]: RS 0.946.293.671
-[^2]: RS 0.632.20
-[^3]: RS 0.632.20 all. 1A.6
-[^4]: International Organization for Standardization
-[^5]: Commissione elettrotecnica internazionale
+[^1]: RU 2023 97
+[^2]: RS 0.946.293.671
+[^3]: RS 0.632.20
+[^4]: RS 0.632.20 all. 1A.6
+[^5]: International Organization for Standardization
+[^6]: Commissione elettrotecnica internazionale
