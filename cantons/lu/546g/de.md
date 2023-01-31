@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "546g"
-title: "Promotionsordnung des Departements Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat der Medizin (Dr. med.)"
+title: "Promotionsordnung der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.)"
 lang: "de"
-version: "2022-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/546g/versions/3889/show_as_json"
+version: "2023-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/546g/versions/4041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33828"
 format: "lexwork"
 ---
 
 546g
 
-Promotionsordnung<br>des Departements Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat der Medizin (Dr. med.)
+Promotionsordnung<br>der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat in Humanmedizin (Dr. med.) \*
 
-vom 17.12.2021 (Stand 01.02.2022)
+vom 17.12.2021 (Stand 01.02.2023)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -27,11 +27,11 @@ beschliesst:
 
 ###### § 1 Grundsatz und Titel
 
-<sup>1</sup> Diese Promotionsordnung regelt die Promotion zur Doktorin bzw. zum Doktor der Medizin am Departement Gesundheitswissenschaften und Medizin (nachfolgend Departement) der Universität Luzern.
+<sup>1</sup> Diese Promotionsordnung regelt die Promotion zur Doktorin bzw. zum Doktor der Humanmedizin an der Fakultät für Gesundheitswissenschaften und Medizin (nachfolgend Fakultät) der Universität Luzern. \*
 
 <sup>2</sup> Besondere Regelungen aus Vereinbarungen mit anderen Hochschulen bleiben vorbehalten.
 
-<sup>3</sup> Das Departement verleiht den Titel einer Doktorin oder eines Doktors der Medizin (Doctor medicinae, Dr. med.).
+<sup>3</sup> Die Fakultät verleiht den Titel einer Doktorin oder eines Doktors der Humanmedizin (Doctor medicinae, Dr. med.). \*
 
 <sup>4</sup> Der Titel «Doctor medicinae» (Dr. med.) wird auf Englisch mit «Medical Doctor» (MD) übersetzt.
 
@@ -55,9 +55,9 @@ beschliesst:
 
 # 2 Organe und Zuständigkeiten
 
-###### § 5 Departementsversammlung
+###### § 5 Fakultätsversammlung \*
 
-<sup>1</sup> Die Departementsversammlung erlässt Wegleitungen zu dieser Ordnung.
+<sup>1</sup> Die Fakultätsversammlung erlässt eine Wegleitung zu dieser Ordnung. \*
 
 <sup>2</sup> Sie beschliesst im Rahmen dieser Ordnung mit den Stimmen ihrer promovierten Mitglieder.
 
@@ -65,7 +65,7 @@ beschliesst:
 
 ###### § 6 Betreuerinnen und Betreuer
 
-<sup>1</sup> Ein Mitglied des Departements mit Promotionsrecht fungiert während der gesamten Dauer der Promotion als Betreuerin oder Betreuer. Zusätzlich sind auf Antrag an das Departement und nach Genehmigung durch die Departementsversammlung auch Lehrbeauftragte promotionsberechtigt, sofern sie als Mitglied einer medizinischen Fakultät einer Schweizer Universität über das Promotionsrecht verfügen.
+<sup>1</sup> Ein Mitglied der Fakultät mit Promotionsrecht fungiert während der gesamten Dauer der Promotion als Betreuerin oder Betreuer. Zusätzlich sind auf Antrag an die Fakultät und nach Genehmigung durch die Fakultätsversammlung auch Lehrbeauftragte promotionsberechtigt, sofern sie als Mitglied einer medizinischen Fakultät einer Schweizer Universität über das Promotionsrecht verfügen. \*
 
 <sup>2</sup> Die Betreuerinnen und Betreuer geben regelmässig Rückmeldung an die Promovierenden zu Qualität und Fortschritt ihrer Forschungsarbeit.
 
@@ -97,29 +97,29 @@ beschliesst:
 
 ###### § 9 Eröffnung und Zulassung zum Promotionsverfahren
 
-<sup>1</sup> Nach Fertigstellung der Dissertation beantragt die oder der Promovierende bei der Departementsversammlung die Eröffnung des Promotionsverfahrens.
+<sup>1</sup> Nach Fertigstellung der Dissertation beantragt die oder der Promovierende bei der Fakultätsversammlung die Eröffnung des Promotionsverfahrens. \*
 
 <sup>2</sup> Die dem Antrag beizufügenden Unterlagen sind in einer Wegleitung geregelt.
 
-<sup>3</sup> Nach Genehmigung der Eröffnung des Promotionsverfahren durch die Departementsversammlung beauftragt die Kommission Medizinische Wissenschaften die Gutachterinnen und Gutachter mit der Erstellung des Gutachtens.
+<sup>3</sup> Nach Genehmigung der Eröffnung des Promotionsverfahrens durch die Fakultätsversammlung beauftragt die Kommission Medizinische Wissenschaften die Gutachterinnen und Gutachter mit der Erstellung des Gutachtens. \*
 
 <sup>4</sup> Der Antrag auf Eröffnung des Promotionsverfahrens kann zurückgezogen werden, solange keine Gutachten vorliegen.
 
 ###### § 10 Bewertung der Dissertation
 
-<sup>1</sup> Die Dissertation wird von der Betreuerin oder dem Betreuer sowie allen Gutachterinnen und Gutachtern bewertet. Die Gutachten enthalten je eine Note und sind spätestens zwei Monate nach Eröffnung des Promotionsverfahrens beim Departement einzureichen.
+<sup>1</sup> Die Dissertation wird von der Betreuerin oder dem Betreuer sowie allen Gutachterinnen und Gutachtern bewertet. Die Gutachten enthalten je eine Note und sind spätestens zwei Monate nach Eröffnung des Promotionsverfahrens bei der Fakultät einzureichen. \*
 
 <sup>2</sup> Die Dissertation ist angenommen, wenn alle Gutachterinnen und Gutachter die Dissertation mindestens mit der Note 4 bewerten.
 
 <sup>3</sup> Wird die Dissertation von einer Gutachterin oder einem Gutachter als ungenügend benotet, kann die Kommission Medizinische Wissenschaften ein weiteres Gutachten anfordern, um letztendlich über die Annahme oder die Ablehnung der Dissertation zu entscheiden.
 
-<sup>4</sup> Liegen alle Gutachten vor, so werden sie zusammen mit der Dissertation für die Dauer von drei Wochen beim Departement zur Einsichtnahme für die promovierten Mitglieder des Departements aufgelegt. Bis drei Tage nach Ablauf der Auflagefrist können diese zusätzliche schriftliche Stellungnahmen zur Dissertation und den vorgelegten Gutachten einreichen.
+<sup>4</sup> Liegen alle Gutachten vor, so werden sie zusammen mit der Dissertation für die Dauer von drei Wochen bei der Fakultät zur Einsichtnahme für die promovierten Mitglieder der Fakultät aufgelegt. Bis drei Tage nach Ablauf der Auflagefrist können diese zusätzliche schriftliche Stellungnahmen zur Dissertation und zu den vorgelegten Gutachten einreichen. \*
 
 <sup>5</sup> Bei Vorliegen weiterer Gutachten gemäss Absatz 3 bzw. Stellungnahmen nach Absatz 4 entscheidet die Kommission Medizinische Wissenschaften über Annahme und Benotung der Dissertation.
 
-<sup>6</sup> Eine in der Gesamtbeurteilung als ungenügend beurteilte Dissertation kann innert einer von der Departementsversammlung festgelegten Frist überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt.
+<sup>6</sup> Eine in der Gesamtbeurteilung als ungenügend beurteilte Dissertation kann innert einer von der Fakultätsversammlung festgelegten Frist überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt. \*
 
-<sup>7</sup> Im Falle der Ablehnung der Dissertation wird dies der oder dem Promovierenden von der Departementsvorsteherin oder dem Departementsvorsteher mittels Verfügung mitgeteilt. Eine abgelehnte Arbeit bleibt mit allen Gutachten bei den Akten des Departements.
+<sup>7</sup> Im Falle der Ablehnung der Dissertation wird dies der oder dem Promovierenden von der Dekanin oder dem Dekan mittels Verfügung mitgeteilt. Eine abgelehnte Arbeit bleibt mit allen Gutachten bei den Akten des Departements. \*
 
 ###### § 11 Bewertungen
 
@@ -136,7 +136,7 @@ beschliesst:
 
 ###### § 12 Protokolle
 
-<sup>1</sup> Über alle das Promotionsverfahren betreffenden Beschlüsse der Departementsversammlung und der Kommission Medizinische Wissenschaften ist ein Protokoll anzufertigen.
+<sup>1</sup> Über alle das Promotionsverfahren betreffenden Beschlüsse der Fakultätsversammlung und der Kommission Medizinische Wissenschaften ist ein Protokoll anzufertigen. \*
 
 <sup>2</sup> Promovierende haben das Recht, in die eigenen Prüfungsakten Einsicht zu nehmen.
 
@@ -150,17 +150,17 @@ beschliesst:
 
 ###### § 14 Publikation
 
-<sup>1</sup> Die Doktorat wird rechtsgültig, wenn innert zwei Jahren nach Promotionsbeschluss der Zentral- und Hochschulbibliothek Luzern die vier Pflichtexemplare der genehmigten Dissertation abgeliefert werden.
+<sup>1</sup> Das Doktorat wird rechtsgültig, wenn innert zwei Jahren nach Promotionsbeschluss der Zentral- und Hochschulbibliothek Luzern die vier Pflichtexemplare der genehmigten Dissertation abgeliefert werden. \*
 
 <sup>2</sup> Dissertationen können auch in elektronischer Form publiziert werden. Dazu stellt die Universität Luzern zusammen mit der Zentral- und Hochschulbibliothek Luzern eine Publikationsplattform zur Verfügung.
 
-<sup>3</sup> Auf begründeten Antrag kann die Vorsteherin oder der Vorsteher die Publikationsfrist der Dissertation einmal um ein Jahr verlängern. Ist die Dissertation drei Jahre nach Promotionsbeschluss noch nicht publiziert, gilt die Promotion als erfolglos beendet, und die vorläufige Bescheinigung für das Bestehen des Promotionsverfahrens ist dem Departement zurückzugeben.
+<sup>3</sup> Auf begründeten Antrag kann die Dekanin oder der Dekan die Publikationsfrist der Dissertation einmal um ein Jahr verlängern. Ist die Dissertation drei Jahre nach Promotionsbeschluss noch nicht publiziert, gilt die Promotion als erfolglos beendet, und die vorläufige Bescheinigung für das Bestehen des Promotionsverfahrens ist der Fakultät zurückzugeben. \*
 
 ###### § 15 Abschluss der Promotion
 
 <sup>1</sup> Nach Ablieferung der Pflichtexemplare erfolgt die Promotion zur Doktorin oder zum Doktor der Humanmedizin.
 
-<sup>2</sup> Über die Promotion erteilt das Departement eine mit der Unterschrift der Departementsvorsteherin oder des Departementsvorstehers und der Fachbereichsleiterin oder des Fachbereichsleiters Medizin versehene Urkunde.
+<sup>2</sup> Über die Promotion erteilt die Fakultät eine mit der Unterschrift der Dekanin oder des Dekans und der Prodekanin oder des Prodekans Medizin versehene Urkunde. \*
 
 # 5 Schlussbestimmungen
 
@@ -181,12 +181,44 @@ G 2022-008
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 17.12.2021 | 01.02.2022 | Erstfassung | G 2022-008 |
+| Erlasstitel | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 1 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 1 Abs. 3 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 5 | 21.12.2022 | 01.02.2023 | Titel geändert | G 2023-008 |
+| § 5 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 6 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 9 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 9 Abs. 3 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 10 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 10 Abs. 4 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 10 Abs. 6 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 10 Abs. 7 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 12 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 14 Abs. 1 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 14 Abs. 3 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
+| § 15 Abs. 2 | 21.12.2022 | 01.02.2023 | geändert | G 2023-008 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 17.12.2021 | 01.02.2022 | Erlass | Erstfassung | G 2022-008 |
+| 21.12.2022 | 01.02.2023 | Erlasstitel | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 1 Abs. 1 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 1 Abs. 3 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 5 | Titel geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 5 Abs. 1 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 6 Abs. 1 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 9 Abs. 1 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 9 Abs. 3 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 10 Abs. 1 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 10 Abs. 4 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 10 Abs. 6 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 10 Abs. 7 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 12 Abs. 1 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 14 Abs. 1 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 14 Abs. 3 | geändert | G 2023-008 |
+| 21.12.2022 | 01.02.2023 | § 15 Abs. 2 | geändert | G 2023-008 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539g
