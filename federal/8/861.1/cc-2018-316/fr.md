@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/316"
 title: "Ordonnance du 25 avril 2018 sur les aides financières à l'accueil extra-familial pour enfants (OAAcc)"
 short: "OAAcc"
 lang: "fr"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20190201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-316-20190201-fr-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-316-20230201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les aides financières à l’accueil extra-familial <br>pour 
 
 (OAAcc)
 
-du 25 avril 2018 (Etat le 1<sup>er</sup> février 2019)
+du 25 avril 2018 (État le 1<sup>er</sup> février 2023)
 
 Le Conseil fédéral suisse,
 
@@ -36,14 +36,14 @@ La présente ordonnance règle pour les aides financières visées à l’art. 1
 - d. le versement des aides financières;
 - e. l’évaluation des effets des aides financières.
 
-###### Art. 2 Champ d’application temporel
+###### Art. 2[^2] Champ d’application temporel
 
 La présente ordonnance s’applique:
 
-- a.[^2] aux structures visées au chapitre 2 qui ouvrent, augmentent leur offre ou commencent la réalisation d’une mesure au plus tard le 31 janvier 2023;
-- b.[^3] aux projets à caractère novateur visés au chapitre 3 qui débutent au plus tard le 31 janvier 2023;
-- c. aux augmentations de subventions visées au chapitre 4 prenant effet au plus tard le 30 juin 2023;
-- d. aux projets visés au chapitre 5 dont l’élaboration du concept détaillé débute au plus tard le 30 juin 2023.
+- a. aux structures visées au chapitre 2 qui ouvrent, augmentent leur offre ou commencent la réalisation d’une mesure au plus tard le 31 décembre 2024;
+- b. aux projets à caractère novateur visés au chapitre 3 qui débutent au plus tard le 31 décembre 2024;
+- c. aux augmentations de subventions visées au chapitre 4 prenant effet au plus tard le 31 décembre 2024;
+- d. aux projets visés au chapitre 5 dont l’élaboration du concept détaillé débute au plus tard le 31 décembre 2024.
 
 # Chapitre 2 Aides financières à la création de places d’accueil extra-familial pour enfants
 
@@ -75,12 +75,12 @@ Peuvent recevoir des aides financières les structures d’accueil collectif de 
 
 <sup>3</sup>
 
-L’existence d’une augmentation significative de l’offre se détermine par une comparaison avec l’offre existante prise dans sa globalité. Est considérée comme une augmentation significative de l’offre:[^4]
+Est considérée comme une augmentation significative de l’offre:[^3]
 
 - a. une augmentation d’un tiers du nombre de places d’accueil, mais au minimum de 10 places, ou
 - b. une extension d’un tiers des heures d’ouverture, mais au minimum de 375 heures par année.
 
-<sup>4</sup> Une structure d’accueil collectif de jour existante qui change d’organisme responsable ou qui ouvre à nouveau n’est pas considérée comme une nouvelle structure. Tel est le cas notamment lorsque des enfants, du personnel ou une partie de l’infrastructure de la structure existante sont repris.[^5]
+<sup>4</sup> Une structure d’accueil collectif de jour existante qui change d’organisme responsable ou qui ouvre à nouveau n’est pas considérée comme une nouvelle structure. Tel est le cas notamment lorsque des enfants, du personnel ou une partie de l’infrastructure de la structure existante sont repris.[^4]
 
 ###### Art. 5 Financement à long terme
 
@@ -115,12 +115,12 @@ Peuvent recevoir des aides financières les structures d’accueil parascolaire 
 
 <sup>3</sup>
 
-L’existence d’une augmentation significative de l’offre se détermine par une comparaison avec l’offre existante prise dans sa globalité. Est considérée comme une augmentation significative de l’offre:[^6]
+Est considérée comme une augmentation significative de l’offre:[^5]
 
 - a. une augmentation d’un tiers du nombre de places d’accueil, mais au minimum de 10 places, ou
 - b. une extension des heures d’ouverture par l’augmentation d’un tiers du nombre de blocs horaires, mais au minimum de 50 blocs horaires par année.
 
-<sup>4</sup> Une structure d’accueil parascolaire existante qui change d’organisme responsable ou qui ouvre à nouveau n’est pas considérée comme une nouvelle structure. Tel est le cas notamment lorsque des enfants, du personnel ou une partie de l’infrastructure de la structure existante sont repris.[^7]
+<sup>4</sup> Une structure d’accueil parascolaire existante qui change d’organisme responsable ou qui ouvre à nouveau n’est pas considérée comme une nouvelle structure. Tel est le cas notamment lorsque des enfants, du personnel ou une partie de l’infrastructure de la structure existante sont repris.[^6]
 
 ###### Art. 8 Financement à long terme
 
@@ -169,7 +169,7 @@ Les structures coordonnant l’accueil familial de jour peuvent recevoir des aid
 La demande d’aide financière doit comprendre:
 
 - a. un descriptif détaillé du projet à soutenir, notamment des informations sur le but et le besoin, ainsi que tous les renseignements nécessaires concernant les personnes participant au projet;
-- b.[^8] pour les structures d’accueil collectif de jour et les structures d’accueil parascolaire, un budget détaillé, un concept de financement qui s’étend sur six ans au moins et la preuve du besoin concret avec une liste des inscriptions;
+- b.[^7] pour les structures d’accueil collectif de jour et les structures d’accueil parascolaire, un budget détaillé, un concept de financement qui s’étend sur six ans au moins et la preuve du besoin concret avec une liste des inscriptions;
 - c. pour les mesures réalisées par les structures coordonnant l’accueil familial de jour, un budget détaillé et un concept de financement ainsi que, pour la formation et la formation continue, un programme annuel et le nombre de familles de jour occupées.
 
 <sup>2</sup> Les demandes d’aides financières complètes doivent être présentées à l’Office fédéral des assurances sociales (OFAS) avant l’ouverture de la structure, l’augmentation de l’offre ou la réalisation de la mesure, mais au plus tôt quatre mois auparavant.
@@ -185,7 +185,7 @@ L’OFAS transmet la demande d’aide financière, pour avis, à l’autorité c
 - a. quelle appréciation le canton porte sur le projet dans son principe;
 - b. si le canton estime que le projet soumis répond à un besoin;
 - c. s’il estime qu’il satisfait aux exigences de qualité;
-- d. s’il y a lieu de penser que l’autorisation requise, le cas échéant, au sens de l’ordonnance du 19 octobre 1977 sur le placement d’enfants[^9] sera délivrée;
+- d. s’il y a lieu de penser que l’autorisation requise, le cas échéant, au sens de l’ordonnance du 19 octobre 1977 sur le placement d’enfants[^8] sera délivrée;
 - e. quelle appréciation le canton porte sur le concept de financement quant à l’existence à long terme de la structure visée aux art. 4 et 7.
 
 <sup>2</sup> L’OFAS met à la disposition du canton des formulaires appropriés pour la consultation.
@@ -207,7 +207,7 @@ L’OFAS fixe le montant des aides financières:
 
 <sup>3</sup> Les documents susmentionnés doivent être présentés à l’OFAS dans les 3 mois qui suivent la fin de l’année pour laquelle l’aide financière a été allouée (année de contribution) ou la clôture du projet. Ce délai peut être prolongé d’un mois au maximum avant son expiration sur demande écrite et pour des raisons suffisantes. La non-observation sans raison valable du délai ordinaire ou du délai prolongé entraîne une réduction de l’aide financière d’un cinquième en cas de retard allant jusqu’à un mois, et d’un autre cinquième pour chaque mois de retard supplémentaire.
 
-<sup>4</sup> L’OFAS peut accorder des avances sur demande écrite. Celles-ci ne sont versées aux structures d’accueil collectif de jour et aux structures d’accueil parascolaire qu’après que les requérants ont présenté à l’OFAS une copie de l’autorisation requise, le cas échéant, au sens de l’ordonnance du 19 octobre 1977 sur le placement d’enfants[^10] et l’ont informé par écrit de l’ouverture de la structure ou de l’augmentation de l’offre.
+<sup>4</sup> L’OFAS peut accorder des avances sur demande écrite. Celles-ci ne sont versées aux structures d’accueil collectif de jour et aux structures d’accueil parascolaire qu’après que les requérants ont présenté à l’OFAS une copie de l’autorisation requise, le cas échéant, au sens de l’ordonnance du 19 octobre 1977 sur le placement d’enfants[^9] et l’ont informé par écrit de l’ouverture de la structure ou de l’augmentation de l’offre.
 
 <sup>5</sup> Les bénéficiaires des aides financières sont tenus d’informer l’OFAS sans délai de toute modification importante.
 
@@ -364,14 +364,14 @@ Peuvent recevoir des aides financières les projets visés à l’al. 1 qui:
 Pour les offres d’accueil extra-familial dans le domaine préscolaire, on entend par:
 
 - a. heures d’ouverture usuelles: au moins onze heures par jour entre 6 et 19 heures pendant au moins cinq jours par semaine et 48 semaines par année;
-- b.[^11] heures d’ouverture élargies de manière significative: au moins 10 heures supplémentaires d’ouverture par semaine ou deux semaines supplémentaires d’ouverture par année par rapport aux exigences de la let. a ou par rapport aux heures d’ouverture existantes avant leur élargissement si ces heures étaient supérieures aux exigences de la let. a.
+- b.[^10] heures d’ouverture élargies de manière significative: au moins 10 heures supplémentaires d’ouverture par semaine ou deux semaines supplémentaires d’ouverture par année par rapport aux exigences de la let. a ou par rapport aux heures d’ouverture existantes avant leur élargissement si ces heures étaient supérieures aux exigences de la let. a.
 
 <sup>3</sup>
 
 Pour les offres d’accueil extra-familial dans le domaine parascolaire, on entend par:
 
 - a. heures d’ouverture usuelles: les périodes libres de cours entre 7 et 18 heures cinq jours par semaine et pendant toutes les semaines d’école;
-- b.[^12] heures d’ouverture élargies de manière significative: au moins 10 heures supplémentaires d’ouverture par semaine ou huit semaines supplémentaires d’ouverture par année pendant les vacances scolaires par rapport aux exigences de la let. a ou par rapport aux heures d’ouverture existantes avant leur élargissement si ces heures étaient supérieures aux exigences de la let. a.
+- b.[^11] heures d’ouverture élargies de manière significative: au moins 10 heures supplémentaires d’ouverture par semaine ou huit semaines supplémentaires d’ouverture par année pendant les vacances scolaires par rapport aux exigences de la let. a ou par rapport aux heures d’ouverture existantes avant leur élargissement si ces heures étaient supérieures aux exigences de la let. a.
 
 ###### Art. 30 Coûts pris en compte et calcul des aides financières
 
@@ -477,34 +477,32 @@ L’OFAS veille à ce que les effets des aides financières soient évalués.
 
 ###### Art. 39
 
-L’ordonnance du 9 décembre 2002 sur les aides financières à l’accueil extra-familial pour enfants[^13] est abrogée.
+L’ordonnance du 9 décembre 2002 sur les aides financières à l’accueil extra-familial pour enfants[^12] est abrogée.
 
 ## Section 2 Dispositions transitoires
 
-###### Art. 40[^14] Aides financières prévues aux chapitres 2 et 3
+###### Art. 40[^13] Aides financières prévues aux chapitres 2 et 3
 
 <sup>1</sup>
 
-Peuvent être déposées jusqu’au 28 février 2019:
+Peuvent être déposées jusqu’au 28 février 2023:
 
-- a. les demandes d’aides financières pour les structures (chap. 2) qui ouvrent, augmentent leur offre ou débutent la réalisation d’une mesure entre le 1<sup>er</sup> février 2019 et le 28 février 2019;
-- b. les demandes d’aides financières pour les projets à caractère novateur (chap. 3) qui débutent entre le 1<sup>er</sup> février 2019 et le 28 février 2019.
+- a. les demandes d’aides financières pour les structures (chap. 2) qui ouvrent, augmentent leur offre ou commencent la réalisation d’une mesure entre le 1<sup>er</sup> février 2023 et le 28 février 2023;
+- b. les demandes d’aides financières pour les projets à caractère novateur (chap. 3) qui débutent entre le 1<sup>er</sup> février 2023 et le 28 février 2023.
 
 <sup>2</sup>
 
-Peuvent être déposées jusqu’au 30 janvier 2023:
+Peuvent être déposées jusqu’au 30 décembre 2024:
 
-- a. les demandes d’aides financières pour les structures (chap. 2) qui ouvrent, augmentent leur offre ou commencent la réalisation d’une mesure au plus tard le 31 janvier 2023;
-- b. les demandes d’aides financières pour les projets à caractère novateur (chap. 3) qui débutent au plus tard le 31 janvier 2023.
+- a. les demandes d’aides financières pour les structures (chap. 2) qui ouvrent, augmentent leur offre ou commencent la réalisation d’une mesure au plus tard le 31 décembre 2024;
+- b. les demandes d’aides financières pour les projets à caractère novateur (chap. 3) qui débutent au plus tard le 31 décembre 2024.
 
-<sup>3</sup> Les demandes d’aides financières déposées au plus tard le 30 janvier 2019 et inscrites sur une liste d’attente conformément à l’ordre de priorité édicté en vertu de l’art. 4, al. 3, LAAcc sont traitées comme de nouvelles demandes.
+###### Art. 41[^14] Aides financières prévues aux chapitres 4 et 5
 
-###### Art. 41 Aides financières prévues aux chapitres 4 et 5
+Peuvent être déposées jusqu’au 30 décembre 2024 :
 
-Peuvent être déposées jusqu’au 31 juillet 2018:
-
-- a. les demandes d’aides financières pour les augmentations de subventions (chap. 4) prenant effet entre le 1<sup>er</sup> janvier 2018 et le 31 juillet 2018;
-- b. les demandes d’aides financières pour les projets (chap. 5) dont l’élaboration du concept détaillé débute entre le 1<sup>er</sup> janvier 2018 et le 31 juillet 2018.
+- a. les demandes d’aides financières pour les augmentations de subventions (chap. 4) prenant effet au plus tard le 31 décembre 2024;
+- b. les demandes d’aides financières pour les projets (chap. 5) dont l’élaboration du concept détaillé débute au plus tard le 31 décembre 2024.
 
 ## Section 3 Entrée en vigueur et durée de validité
 
@@ -515,6 +513,8 @@ Peuvent être déposées jusqu’au 31 juillet 2018:
 <sup>2</sup> Les chapitres 2 et 3 (art. 3 à 20) ainsi que l’art. 40 ont effet jusqu’au 31 janvier 2019.
 
 <sup>3</sup> La durée de validité selon l’al. 2 est prolongée jusqu’au 31 janvier 2023.
+
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2024.[^16]
 
 Annexe 1
 
@@ -588,17 +588,18 @@ Légende:
 - ∑ = somme du nombre de places par bloc horaire et par semaine
 
 [^1]: RS 861
-[^2]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
+[^8]: RS 211.222.338
 [^9]: RS 211.222.338
-[^10]: RS 211.222.338
+[^10]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
-[^13]: [RO 2003 258, 2011 189, 2015 25]
-[^14]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
+[^12]: [RO 2003 258; 2011 189; 2015 25]
+[^13]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
+[^16]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
