@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/225130/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/230612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32679"
 format: "pdf-layout"
 ---
@@ -24,7 +24,7 @@ RRB Regierungsratsbeschluss
 
 | SR | Systematische Sammlung des Bundesrechts |
 |---|---|
-| SRSZ | Systematische Gesetzsammlung des Kanton Schwyz |
+| SRSZ | Systematische Gesetzsammlung des Kantons Schwyz |
 
 VO Verordnung VV Vollzugsverordnung
 
@@ -40,7 +40,7 @@ ArchG Archivgesetz ArchV Archivverordnung
 | BetreuVO | Verordnung über Betreuungseinrichtungen |
 | BFSV | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundausbildung (Berufsfachschulvereinbarung) |
 
-DSG Denkmalschutzgesetz DSV Denkmalschutzverordnung
+BezV Steuerbezugsverordnung DSG Denkmalschutzgesetz DSV Denkmalschutzverordnung
 
 | EGzBGS | Einführungsgesetz zum Bundesgesetz über die Geldspiele |
 |---|---|
@@ -48,12 +48,12 @@ DSG Denkmalschutzgesetz DSV Denkmalschutzverordnung
 | EGzGSchG | Einführungsgesetz zum Gewässerschutzgesetz |
 | EGzNSG | Einführungsgesetz zum Nationalstrassengesetz |
 | EGzOR | Einführungsgesetz zum Schweizerischen Obligationenrecht |
-| EGzRLG | Einführungsgesetz zum Rohrleitungsgesetz |
 
 # Abkürzungsverzeichnis
 
-| EGzSchKG | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs |
+| EGzRLG | Einführungsgesetz zum Rohrleitungsgesetz |
 |---|---|
+| EGzSchKG | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs |
 | EGzStromVG | Einführungsgesetz zum Stromversorgungsgesetz |
 | EGzSVG | Einführungsgesetz zum Strassenverkehrsgesetz |
 | EGzUSG | Einführungsgesetz zum Umweltschutzgesetz |
@@ -83,12 +83,12 @@ GGStV Grundstückgewinnsteuerverordnung
 | HuG | Gesetz über das Halten von Hunden |
 | IFHV | Interkantonale Fachhochschulvereinbarung |
 | IFM | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |
-| IFSV | Interkantonale Fachschulvereinbarung |
 
 # Abkürzungsverzeichnis
 
-| Ik-GBV | Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik |
+| IFSV | Interkantonale Fachschulvereinbarung |
 |---|---|
+| Ik-GBV | Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik |
 | IKTV | Verordnung über die Informations- und Kommunikations-Technologie |
 | IPHV | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |
 | IRV | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung) |
@@ -113,21 +113,23 @@ GGStV Grundstückgewinnsteuerverordnung
 | KÖREBKV | Verordnung über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen KQStV Quellensteuerverordnung |
 | KRV-USA | Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika |
 
-KRWG Kantonsratswahlgesetz KTG Kurtaxengesetz KV Kantonsverfassung
-
-| KVAV | Verordnung über die amtliche Vermessung |
-|---|---|
+KRWG Kantonsratswahlgesetz KTG Kurtaxengesetz
 
 # Abkürzungsverzeichnis
 
-| KVStA | Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern |
+KV Kantonsverfassung
+
+| KVAV | Verordnung über die amtliche Vermessung |
 |---|---|
+| KVStA | Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern |
 | KVStV | Kantonale Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer |
 | KWaG | Kantonales Waldgesetz KWRG Wasserrechtsgesetz |
 | KWRV | Vollzugsverordnung zum Wasserrechtsgesetz LG Landwirtschaftsgesetz |
 | LSchätzG | Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe |
 | LSG | Gesetz über den Landschafts- und Naturschutz (Landschafts- und Naturschutzgesetz) LV Landwirtschaftsverordnung |
-| MfzAG | Gesetz über die Motorfahrzeugabgaben (2016) |
+| MaG | Gesetz über die Rechtsstellung der Mitglieder des Regierungsrates und der kantonalen Gerichte (Gesetz über die Magistratspersonen) |
+| MESP | Verordnung zur Mitfinanzierung von Entwicklungsschwerpunkten |
+| MfzAG | Gesetz über die Motorfahrzeugabgaben |
 | MigG | Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) |
 | MigV | Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz |
 
@@ -137,27 +139,25 @@ MSG Mittelschulgesetz MSV Mittelschulverordnung
 |---|---|
 | ÖDSV | Verordnung zum Öffentlichkeits- und Datenschutzgesetz |
 | PBG | Planungs- und Baugesetz |
-| PBV | Vollzugsverordnung zum Planungs- und Baugesetz |
+| PBV | Planungs- und Bauverordnung (PBV) |
 | PG | Personal- und Besoldungsgesetz (Personalgesetz) |
 | PGL | Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule |
 | PKG | Gesetz über die Pensionskasse des Kantons Schwyz (Pensionskassengesetz) PolG Polizeigesetz PolV Polizeiverordnung |
 | PReglN | Prüfungsreglement für Notare |
 | PV | Personal- und Besoldungsverordnung (Personalverordnung) |
 | PVL | Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule |
-| RVOG | Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Regierungs- und Verwaltungsorganisationsgesetz) |
-| SEG | Gesetz über soziale Einrichtungen |
-| SFV | Verordnung über die Förderung des Sports |
-| ShG | Gesetz über die Sozialhilfe |
-| ShV | Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung) |
 
 # Abkürzungsverzeichnis
 
-SpitG Spitalgesetz StG Steuergesetz
-
-| StHG | Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre |
+| RVOG | Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Regierungs- und Verwaltungsorganisationsgesetz) |
 |---|---|
+| SEG | Gesetz über soziale Einrichtungen |
+| SFV | Verordnung über die Förderung des Sports |
+| ShG | Gesetz über die Sozialhilfe |
+| ShV | Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung) SpitG Spitalgesetz StG Steuergesetz |
+| StHG | Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre |
 | StrafG | Gesetz über das kantonale Strafrecht StraG Strassengesetz StraV Strassenverordnung |
-| SZKBG | Gesetz über die Schwyzer Kantonalbank |
+| SZKBG | Gesetz über die Schwyzer Kantonalbank TPG Transparenzgesetz |
 | ÜbeV | Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen (Übergangsverordnung) |
 | ÜVStHG | Verordnung über die vorläufige Anpassung des kantonalen Steuerrechts an das Steuerharmonisierungsgesetz |
 
@@ -179,4 +179,9 @@ VRP Verwaltungsrechtspflegegesetz VSG Volksschulgesetz VSV Volksschulverordnung
 | VVzUSG | Vollzugsverordnung zum Einführungsgesetz zum Umweltschutzgesetz |
 | WAG | Wahl- und Abstimmungsgesetz |
 | WAV | Wahl- und Abstimmungsverordnung |
+
+# Abkürzungsverzeichnis
+
 | WBV | Verordnung über den Weinbau |
+|---|---|
+| WFV | Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen (Weiterbildungsfinanzierungsvereinbarung) |
