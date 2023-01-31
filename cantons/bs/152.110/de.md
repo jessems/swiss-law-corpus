@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/5809/show_as_json"
+version: "2023-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/5825/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 1. Februar 2022)
+Vom 29. Juni 2006 (Stand 1. Februar 2023)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -27,13 +27,13 @@ erlässt folgende Ausführungsbestimmungen:
 
 ###### § 1 Sitzungsort
 
-<sup>1</sup> Die Beratungen des Grossen Rates finden im Rathaus statt. Die Beratungen des Grossen Rates können, solange einschlägige Vorschriften des Bundes oder des Kantons im Rahmen der Bekämpfung des Coronavirus (COVID-19) anwendbar sind, jedoch bis längstens am 31. Januar 2023, in anderen gemäss diesen Vorschriften konformen Lokalitäten stattfinden. \*
+<sup>1</sup> Die Beratungen des Grossen Rates finden im Rathaus statt.
 
-<sup>2</sup> Das Ratsbüro und die Kommissionen halten ihre Sitzungen im Rathaus oder anderen von ihren Präsidien bestimmten geeigneten Sitzungsräumen ab. Solange einschlägige Vorschriften des Bundes oder des Kantons im Rahmen der Bekämpfung des Coronavirus (COVID-19) anwendbar sind, jedoch bis längstens am 31. Januar 2023, sind vollständig oder teilweise virtuelle Kommissionssitzungen möglich. \*
+<sup>2</sup> Das Ratsbüro und die Kommissionen halten ihre Sitzungen im Rathaus oder anderen von ihren Präsidien bestimmten geeigneten Sitzungsräumen ab.
 
 ###### § 2 Sitzordnung
 
-<sup>1</sup> Die Mitglieder des Grossen Rates nehmen im Plenum ihre Sitze nach Wahlkreisen und in der Reihenfolge der von ihren Parteien und ihnen persönlich erhaltenen Stimmen ein. Solange der Grosse Rat im Congress Center Basel oder in einer anderen konformen Lokalität tagt, jedoch längstens bis 31. Januar 2023, kann das Ratsbüro Änderungen an der Sitzordnung vornehmen. \*
+<sup>1</sup> Die Mitglieder des Grossen Rates nehmen im Plenum ihre Sitze nach Wahlkreisen und in der Reihenfolge der von ihren Parteien und ihnen persönlich erhaltenen Stimmen ein.
 
 ###### § 3 Sitzungsdaten
 
@@ -537,9 +537,6 @@ KB 05.07.2006
 | 29.06.2016 | 03.07.2016 | § 46 Abs. 1 | geändert | KB 02.07.2016 |
 | 29.06.2016 | 03.07.2016 | § 50 Abs. 1 | geändert | KB 02.07.2016 |
 | 29.06.2016 | 03.07.2016 | § 51 Abs. 1 | geändert | KB 02.07.2016 |
-| 12.01.2022 | 01.02.2022 | § 1 Abs. 1 | geändert | KB 15.01.2022; Änderung befristet bis 31. Januar 2023 |
-| 12.01.2022 | 01.02.2022 | § 1 Abs. 2 | geändert | KB 15.01.2022; Änderung befristet bis 31. Januar 2023 |
-| 12.01.2022 | 01.02.2022 | § 2 Abs. 1 | geändert | KB 15.01.2022; Änderung befristet bis 31. Januar 2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -547,9 +544,6 @@ KB 05.07.2006
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 09.09.2006 | Erstfassung | KB 05.07.2006 |
 | Ingress | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
-| § 1 Abs. 1 | 12.01.2022 | 01.02.2022 | geändert | KB 15.01.2022; Änderung befristet bis 31. Januar 2023 |
-| § 1 Abs. 2 | 12.01.2022 | 01.02.2022 | geändert | KB 15.01.2022; Änderung befristet bis 31. Januar 2023 |
-| § 2 Abs. 1 | 12.01.2022 | 01.02.2022 | geändert | KB 15.01.2022; Änderung befristet bis 31. Januar 2023 |
 | § 5 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 6 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 7 Abs. 1, lit. d) | 17.10.2012 | 01.02.2013 | geändert | - |
