@@ -4,8 +4,8 @@ sr: "0.232.112.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/338"
 title: "Regolamento di esecuzione del 2 ottobre 2018 concernente il Protocollo relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/338/20221101/it/xml/fedlex-data-admin-ch-eli-cc-2020-338-20221101-it-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/338/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2020-338-20230201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Regolamento di esecuzione <br>concernente il Protocollo relativo all’Accordo d
 
 Adottato dall’Assemblea dell’Unione di Madrid il 2 ottobre 2018<br>Entrata in vigore il 1° febbraio 2020
 
-(Stato 1° novembre 2022)
+(Stato 1° febbraio 2023)
 
 # Indice
 
@@ -303,9 +303,9 @@ Gli emolumenti e tasse prescritti che sono applicabili alla domanda internaziona
   - ii)[^17] l’indirizzo del depositante, indicato conformemente alle istruzioni amministrative, nonché il suo indirizzo di posta elettronica;
   - iii)[^18] il nome e l’indirizzo del mandatario, se ve ne è uno, indicati conformemente alle istruzioni amministrative, nonché il suo indirizzo di posta elettronica;
   - iv) quando il depositante desidera, in virtù della Convenzione di Parigi per la protezione della proprietà industriale, beneficiare della priorità di un deposito precedente, una dichiarazione con la quale richieda la priorità di tale deposito, integrata dall’indicazione del nome dell’Ufficio presso il quale tale deposito è stato effettuato come pure dalla data e, se disponibile, dal numero di tale deposito e, quando il deposito precedente non copre l’insieme dei prodotti e servizi elencati nella domanda internazionale, dall’indicazione dei prodotti e servizi coperti dal deposito precedente;
-  - v) una riproduzione del marchio che deve inserirsi nel riquadro previsto allo scopo nel modulo ufficiale; tale riproduzione deve essere nitida e deve essere in bianco e nero od a colori a seconda che la riproduzione nella domanda di base o la registrazione di base sia in bianco e nero o a colori;
+  - v)[^19] una rappresentazione del marchio, fornita conformemente alle istruzioni amministrative, che deve essere a colori quando il colore è richiesto in virtù del punto vii);
   - vi) quando il depositante desidera che il marchio sia considerato come marchio a caratteri standard, una dichiarazione in tal senso;
-  - vii) quando il colore è richiesto nella domanda di base o nella registrazione di base quale elemento distintivo del marchio, o quando il depositante desidera richiedere il colore quale elemento distintivo del marchio e il marchio contenuto nella domanda di base o la registrazione di base è a colori, un’indicazione che il colore è richiesto e un’indicazione, espressa in parole, del colore o della combinazione di colori richiesta e, quando la riproduzione fornita come stabilito al punto v) è in bianco e nero, una riproduzione a colori del marchio;
+  - vii)[^20] quando il colore è richiesto nella domanda di base o nella registrazione di base, o quando il depositante desidera richiedere il colore quale elemento distintivo del marchio e il marchio contenuto nella domanda di base o la registrazione di base è a colori o è oggetto di una domanda di protezione a colori o è protetto a colori, un’indicazione che il colore è richiesto e un’indicazione, espressa in parole, del colore o della combinazione di colori richiesta;
   - [tab] vii<sup>bis</sup>) quando il marchio che è oggetto della domanda di base o della registrazione di base consiste in un colore o in una combinazione di colori in quanto tali, un’indicazione di questo fatto;
   - viii) quando la domanda di base o la registrazione di base si riferisce ad un marchio tridimensionale, l’indicazione «marchio tridimensionale»;
   - ix) quando la domanda di base o la registrazione di base si riferisce ad un marchio sonoro, l’indicazione «marchio sonoro»;
@@ -340,7 +340,7 @@ Gli emolumenti e tasse prescritti che sono applicabili alla domanda internaziona
   - ii) che il depositante nominato nella domanda internazionale e il depositante nominato nella domanda di base o il titolare nominato nella registrazione di base sono, a seconda del caso, una sola ed unica persona;
   - iii) che qualsiasi indicazione di cui all’alinea 4)a)vii<sup>bis</sup>) a xi) e contenuta nella domanda internazionale figura anche nella domanda di base o nella registrazione di base, a seconda del caso;
   - iv) che il marchio oggetto della domanda internazionale è il medesimo che figura nella domanda di base o nella registrazione di base, a seconda del caso;
-  - v) che, se il colore è richiesto quale elemento distintivo del marchio nella domanda di base o nella registrazione di base, la stessa richiesta figura nella domanda internazionale o che, se il colore è richiesto quale elemento distintivo del marchio nella domanda internazionale senza esserlo stato nella domanda di base o nella registrazione di base, il marchio nella domanda di base o nella registrazione di base è proprio del colore o della combinazione di colori richiesta; e
+  - v) [^21] che, se il colore è richiesto quale elemento distintivo del marchio nella domanda di base o nella registrazione di base o che il marchio che è oggetto della domanda di base o della registrazione di base è a colori o protetto a colori, una richiesta di colore figura nella domanda internazionale o che, se il colore è richiesto quale elemento distintivo del marchio nella domanda internazionale senza esserlo stato nella domanda di base o nella registrazione di base, il marchio nella domanda di base o nella registrazione di base è proprio del colore o della combinazione di colori richiesta; e
   - vi) che i prodotti e servizi indicati nella domanda internazionale sono coperti dall’elenco di prodotti e servizi che figurano nella domanda di base o nella registrazione di base a seconda del caso.
 - e) Quando la domanda internazionale è fondata su più domande di base o registrazioni di base, la dichiarazione di cui al punto d) è considerata applicarsi a tutte queste domande di base ed a tutte queste registrazioni di base.
 - f)
@@ -489,7 +489,7 @@ La registrazione internazionale contiene:
   Quando la domanda internazionale ricevuta dall’Ufficio internazionale non contiene tutti i seguenti elementi:
   - i) le indicazioni che permettano di stabilire l<sup>’</sup>identità del depositante e che siano sufficienti per entrare in contatto con il depositante o con il mandatario, se ve ne è uno;
   - ii) le parti contraenti designate;
-  - iii) una riproduzione del marchio;
+  - iii)[^22] una rappresentazione del marchio;
   - iv) l’indicazione dei prodotti e servizi per i quali è richiesta la registrazione del marchio;
   - v) ...
 - la registrazione internazionale porta la data in cui l’ultimo degli elementi mancanti è pervenuto all’Ufficio internazionale; tuttavia, se l’ultimo degli elementi mancanti perviene all’Ufficio internazionale entro il termine di due mesi di cui all’articolo 3.4) del Protocollo, la registrazione internazionale porta la data in cui la domanda internazionale in difetto è stata ricevuta dall’Ufficio d’origine.
@@ -528,7 +528,7 @@ Una notifica di rifiuto provvisorio contiene o indica:
 - ii) il numero della registrazione internazionale, accompagnato, di preferenza, da altre indicazioni che permettono di confermare l’identità della registrazione internazionale, come gli elementi verbali della marca o il numero della domanda di base o della registrazione di base;
 - iii) …
 - iv) tutti i motivi sui quali è fondato il rifiuto provvisorio, accompagnati da un rinvio alle corrispondenti disposizioni essenziali della legge;
-- v) quando i motivi su cui si fonda il rifiuto provvisorio si riferiscono ad un marchio che è stato oggetto di una domanda o di una registrazione e con cui il marchio che è oggetto della registrazione internazionale appare essere in conflitto, la data ed il numero di deposito, la data di priorità (all’occorrenza), la data ed il numero di registrazione (se sono disponibili), il nome e l’indirizzo del titolare ed una riproduzione di questo primo marchio, nonché l’elenco di tutti i prodotti e servizi o dei prodotti e servizi pertinenti che figurano nella domanda o la registrazione riguardante questo primo marchio, essendo convenuto che il suddetto elenco può essere redatto nella lingua della suddetta domanda o della suddetta registrazione;
+- v)[^23] quando i motivi su cui si fonda il rifiuto provvisorio si riferiscono ad un marchio che è stato oggetto di una domanda o di una registrazione e con cui il marchio che è oggetto della registrazione internazionale appare essere in conflitto, la data ed il numero di deposito, la data di priorità (all’occorrenza), la data ed il numero di registrazione (se sono disponibili), il nome e l’indirizzo del titolare ed una rappresentazione di questo primo marchio o come procedere per accedere a questa rappresentazione, nonché l’elenco di tutti i prodotti e servizi o dei prodotti e servizi pertinenti che figurano nella domanda o la registrazione riguardante questo primo marchio, essendo convenuto che il suddetto elenco può essere redatto nella lingua della suddetta domanda o della suddetta registrazione;
 - vi) sia che i motivi su cui è fondato il rifiuto provvisorio concernono la totalità dei prodotti e servizi, sia un’indicazione dei prodotti e servizi che sono interessati, o che non sono interessati, dal rifiuto provvisorio;
 - vii) il termine, ragionevole considerate le circostanze, per presentare una richiesta di riesame o un ricorso riferito al rifiuto provvisorio d’ufficio o al rifiuto provvisorio fondato su un’opposizione e, all’occorrenza, per presentare una risposta all’opposizione, preferibilmente con un’indicazione della data in cui il suddetto termine spira, nonché l’autorità competente per giudicare tale richiesta di riesame, tale ricorso o tale risposta, con l’indicazione, all’occorrenza, dell’obbligo di presentare la richiesta di riesame, il ricorso o la risposta tramite un mandatario che ha l’indirizzo sul territorio della parte contraente il cui Ufficio ha pronunciato il rifiuto.
 - viii) …
@@ -595,9 +595,9 @@ L’Ufficio internazionale iscrive nel Registro internazionale ogni dichiarazion
 
 ## Regola 18<sup>ter</sup>Decisione finale concernente la situazione del marchio in una parte contraente designata
 
-1) [Dichiarazione di concessione della protezione quando non è stata comunicata alcuna notifica di rifiuto provvisorio][^19]
+1) [Dichiarazione di concessione della protezione quando non è stata comunicata alcuna notifica di rifiuto provvisorio][^24]
 
-Quando, prima della scadenza del termine previsto all’articolo 5.2)a), b) o c) del Protocollo, tutte le procedure dinnanzi a un Ufficio sono concluse e non sussiste alcun motivo per cui tale Ufficio debba rifiutare la protezione, l’Ufficio invia all’Ufficio internazionale, non appena possibile e prima della scadenza di tale termine, una dichiarazione indicante che la protezione del marchio oggetto della registrazione internazionale è concessa nella parte contraente interessata.[^20]
+Quando, prima della scadenza del termine previsto all’articolo 5.2)a), b) o c) del Protocollo, tutte le procedure dinnanzi a un Ufficio sono concluse e non sussiste alcun motivo per cui tale Ufficio debba rifiutare la protezione, l’Ufficio invia all’Ufficio internazionale, non appena possibile e prima della scadenza di tale termine, una dichiarazione indicante che la protezione del marchio oggetto della registrazione internazionale è concessa nella parte contraente interessata.[^25]
 
 2) [Dichiarazione di concessione della protezione a seguito di un rifiuto provvisorio]
 
@@ -612,7 +612,7 @@ Un Ufficio che ha inviato all’Ufficio internazionale una notifica di rifiuto p
 
 4) [Nuova decisione]
 
-Quando una notifica di rifiuto provvisorio non è stata inviata entro il termine applicabile in virtù dell’articolo 5.2) del Protocollo, o quando, dopo l’invio di una dichiarazione in virtù dell’alinea 1), 2) o 3) una nuova decisione, presa dall’Ufficio o da un’altra autorità, influisce sulla protezione del marchio, l’Ufficio, nella misura in cui è a conoscenza di tale decisione, senza pregiudicare le disposizioni della regola 19, invia all’Ufficio internazionale una nuova dichiarazione indicante lo stato del marchio e, all’occorrenza, i prodotti e i servizi per cui il marchio è protetto nella parte contraente interessata.[^21]
+Quando una notifica di rifiuto provvisorio non è stata inviata entro il termine applicabile in virtù dell’articolo 5.2) del Protocollo, o quando, dopo l’invio di una dichiarazione in virtù dell’alinea 1), 2) o 3) una nuova decisione, presa dall’Ufficio o da un’altra autorità, influisce sulla protezione del marchio, l’Ufficio, nella misura in cui è a conoscenza di tale decisione, senza pregiudicare le disposizioni della regola 19, invia all’Ufficio internazionale una nuova dichiarazione indicante lo stato del marchio e, all’occorrenza, i prodotti e i servizi per cui il marchio è protetto nella parte contraente interessata.[^26]
 
 5) [Iscrizione, informazione del titolare e trasmissione di copie]
 
@@ -710,7 +710,7 @@ Gli alinea 1) a 3) si applicano *mutatis mutandis* a una domanda di modifica o d
 - a) L’Ufficio di una parte contraente la cui legislazione non prevede l’iscrizione di licenze di marchi può notificare al Direttore generale che l’iscrizione delle licenze nel registro internazionale è priva di effetto in questa parte contraente.
 - b) L’Ufficio di una parte contraente la cui legislazione prevede l’iscrizione di licenze di marchi può, prima della data in cui la presente regola entra in vigore o alla data in cui la suddetta parte contraente diventa vincolata dal Protocollo, notificare al Direttore generale che l’iscrizione delle licenze nel registro internazionale è priva di effetto in questa parte contraente. Tale notifica può essere ritirata in ogni momento.
 
-## Regola 21[^22]Sostituzione di una registrazione nazionale o regionale con una registrazione internazionale
+## Regola 21[^27]Sostituzione di una registrazione nazionale o regionale con una registrazione internazionale
 
 1) [Domanda e notifica]
 
@@ -767,7 +767,7 @@ L’Ufficio internazionale iscrive nel registro internazionale le informazioni n
   - iii) i fatti e le decisioni che incidono sulla registrazione di base o, quando la registrazione internazionale considerata è fondata su una domanda di base che non ha dato luogo ad una registrazione, i fatti e le decisioni che incidono sulla domanda di base o, quando la registrazione internazionale si fonda su una domanda di base che ha dato luogo ad una registrazione, i fatti e le decisioni che incidono su tale registrazione, nonché la data a decorrere dalla quale tali fatti e decisioni entrano in vigore; e
   - iv) quando i suddetti fatti e decisioni incidono sulla registrazione internazionale soltanto nei confronti di taluni dei prodotti e servizi, i prodotti e servizi su cui tali fatti e decisioni incidono o quelli su cui tali fatti e decisioni non incidono.
 - b) Quando una procedura oggetto del punto i), ii) oppure iii) dell’articolo 6.3) del Protocollo, ha avuto inizio prima della scadenza del periodo di cinque anni ma non si è conclusa, prima della scadenza di tale periodo, con la decisione finale oggetto della seconda frase dell’articolo 6.3) del Protocollo o con il ritiro o la rinuncia oggetto della terza frase dell’articolo 6.3) del Protocollo, l’Ufficio d’origine, quando ne è a conoscenza, notifica tale fatto all’Ufficio internazionale non appena possibile dopo la scadenza del suddetto periodo.
-- c)[^23] Non appena la procedura oggetto del punto b) si è conclusa con la decisione finale oggetto della seconda frase dell’articolo 6.3) del Protocollo o col ritiro o la rinuncia oggetto della terza frase dell’articolo 6.3) del Protocollo, l’Ufficio d’origine, quando ne è a conoscenza, notifica tale fatto all’Ufficio internazionale e fornisce le indicazioni oggetto del punto a)i) a iv). Quando la procedura oggetto del punto b) si conclude senza giudizio definitivo, ritiro o rinuncia di cui sopra, l’Ufficio d’origine, quando ne è a conoscenza, o a richiesta del titolare, lo notifica all’Ufficio internazionale.
+- c)[^28] Non appena la procedura oggetto del punto b) si è conclusa con la decisione finale oggetto della seconda frase dell’articolo 6.3) del Protocollo o col ritiro o la rinuncia oggetto della terza frase dell’articolo 6.3) del Protocollo, l’Ufficio d’origine, quando ne è a conoscenza, notifica tale fatto all’Ufficio internazionale e fornisce le indicazioni oggetto del punto a)i) a iv). Quando la procedura oggetto del punto b) si conclude senza giudizio definitivo, ritiro o rinuncia di cui sopra, l’Ufficio d’origine, quando ne è a conoscenza, o a richiesta del titolare, lo notifica all’Ufficio internazionale.
 
 2) [Iscrizione e trasmissione della notifica; radiazione della registrazione internazionale]
 
@@ -835,7 +835,7 @@ L’Ufficio internazionale trasmette al titolare la comunicazione di cui all’a
 - a)
   Fatto salvo l’alinea 7)b), la designazione successiva deve contenere o indicare:
   - i) il numero di registrazione internazionale considerata;
-  - ii)[^24] il nome del titolare;
+  - ii)[^29] il nome del titolare;
   - iii) la parte contraente che è designata;
   - iv) se la designazione successiva si riferisce a tutti i prodotti e servizi elencati nella registrazione internazionale considerata, tale fatto, oppure, se la designazione successiva si riferisce soltanto a una parte dei prodotti e servizi elencati nella registrazione internazionale considerata, tali prodotti e servizi;
   - v) l’ammontare degli emolumenti e tasse pagati e le modalità di pagamento, o le direttive per prelevare l’ammontare richiesto degli emolumenti e tasse da un conto aperto presso l’Ufficio internazionale, e l’identità dell’autore del pagamento o delle direttive; e
@@ -914,7 +914,7 @@ Se le condizioni dell’alinea 2)a) non sono soddisfatte, la designazione succes
   La domanda di iscrizione di una modifica o la domanda di iscrizione di una radiazione deve contenere o indicare, oltre all’iscrizione o alla radiazione richiesta:
   - i) il numero della registrazione internazionale considerata;
   - ii) il nome del titolare o il nome del mandatario, quando la modifica si riferisce al nome o all’indirizzo del mandatario;
-  - iii)[^25] nel caso di un cambiamento di titolare della registrazione internazionale, il nome e l’indirizzo, indicati in conformità delle istruzioni amministrative, nonché l’indirizzo di posta elettronica della persona fisica o giuridica indicata nella domanda come nuovo titolare della registrazione internazionale (più avanti chiamato «nuovo titolare»);
+  - iii)[^30] nel caso di un cambiamento di titolare della registrazione internazionale, il nome e l’indirizzo, indicati in conformità delle istruzioni amministrative, nonché l’indirizzo di posta elettronica della persona fisica o giuridica indicata nella domanda come nuovo titolare della registrazione internazionale (più avanti chiamato «nuovo titolare»);
   - iv) nel caso di un cambiamento di titolare della registrazione internazionale, la parte contraente o le parti contraenti nei cui confronti il nuovo titolare soddisfa le condizioni previste nell’articolo 2 del Protocollo per essere il titolare di una registrazione internazionale;
   - v) nel caso di un cambiamento di titolare della registrazione internazionale, quando l’indirizzo del nuovo titolare indicato in conformità del punto iii) non è sul territorio della parte contraente o di una delle parti contraenti, indicato in conformità del punto iv), e a meno che il nuovo titolare non abbia indicato di essere cittadino di uno Stato contraente o di uno Stato membro di un’organizzazione contraente, l’indirizzo dell’azienda, o il domicilio, del nuovo titolare nella parte contraente o in una delle parti contraenti nei confronti della quale costui soddisfa le condizioni richieste per essere titolare della registrazione internazionale;
   - vi) nel caso di un cambiamento di titolare della registrazione internazionale che non riguarda tutti i prodotti e servizi e neppure tutte le parti contraenti designate, i prodotti e servizi e le parti contraenti designate che sono interessate dal cambiamento di titolare; e
@@ -959,7 +959,7 @@ Se le condizioni della regola 25.1)b) non sono soddisfatte, la domanda non è co
 - a) Un cambiamento di titolare della registrazione internazionale riguardante una parte soltanto dei prodotti e servizi o soltanto talune delle parti contraenti designate è iscritto nel registro internazionale sotto il numero della registrazione internazionale interessata dal cambiamento parziale di titolare.
 - b) La parte della registrazione internazionale per la quale è stato iscritto il cambiamento di titolare è radiata dalla registrazione internazionale interessata ed è oggetto di una registrazione internazionale separata.
 
-3) …
+3) ...
 
 4) [Dichiarazione in base alla quale un cambiamento di titolare è privo di effetto]
 
@@ -1069,14 +1069,13 @@ Il fatto che l’avviso ufficioso di scadenza di cui all’articolo 7.3) del Pro
   - i) dell’emolumento di base;
   - ii) all’occorrenza, dell’emolumento suppletivo; e
   - iii) dell’emolumento complementare o della tassa individuale, a seconda del caso, per ciascuna parte contraente designata per la quale nessuna dichiarazione di rifiuto in virtù della regola 18<sup>ter</sup> né invalidazione per l’insieme dei prodotti e servizi considerati sono iscritte nel registro internazionale, come specificati o elencati al punto 6 degli emolumenti e tasse. Tuttavia, questo pagamento può essere fatto entro un termine di sei mesi a decorrere dalla data in cui il rinnovo della registrazione deve essere effettuato, a condizione che la sovrattassa specificata al punto 6.5 dell’elenco delle tasse e degli emolumenti sia pagata contemporaneamente.
-- b)[^26] Qualsiasi pagamento per il rinnovo che è ricevuto dall’Ufficio internazionale oltre sei mesi prima della data in cui il rinnovo della registrazione internazionale deve essere effettuato è considerato essere stato ricevuto sei mesi prima di tale data.
+- b)[^31] Qualsiasi pagamento per il rinnovo che è ricevuto dall’Ufficio internazionale oltre sei mesi prima della data in cui il rinnovo della registrazione internazionale deve essere effettuato è considerato essere stato ricevuto sei mesi prima di tale data.
 - c) Senza pregiudicare le disposizioni dell’alinea 2, quando una dichiarazione in virtù della regola 8<sup>ter</sup>.2) o 4) è stata iscritta nel registro internazionale per una parte contraente a cui è dovuto il pagamento di una tassa individuale in virtù del punto a)iii), l’ammontare di tale tassa individuale è determinato tenendo conto unicamente dei prodotti e servizi indicati nella dichiarazione in questione.
 
 2) [Precisazioni ulteriori]
 
 - a) Quando il titolare non desidera rinnovare la registrazione internazionale nei confronti di una parte contraente designata per la quale nessuna dichiarazione di rifiuto in virtù della regola 18<sup>ter</sup> per l’insieme dei prodotti e servizi considerati è iscritta nel registro internazionale, il pagamento delle tasse richieste deve essere accompagnato da una dichiarazione del titolare in base alla quale il rinnovo della registrazione internazionale non deve essere iscritto nel registro internazionale nei confronti di questa parte contraente.
 - b) Quando il titolare desidera rinnovare la registrazione internazionale nei confronti di una parte contraente designata nonostante il fatto che una dichiarazione di rifiuto in virtù della regola 18<sup>ter</sup> è iscritta nel registro internazionale per questa parte contraente per l’insieme dei prodotti e servizi considerati, il pagamento delle tasse richieste, compresi l’emolumento complementare o la tassa individuale, a seconda del caso, per tale parte contraente, deve essere accompagnato da una dichiarazione del titolare in base alla quale il rinnovo della registrazione internazionale deve essere iscritto nel registro internazionale nei confronti di tale parte contraente per tutti i prodotti e servizi considerati.
-
 - c) La registrazione internazionale non può essere rinnovata nei confronti di una parte contraente designata nei cui confronti è stata iscritta un’invalidazione per tutti i prodotti e servizi in virtù della regola 19.2) o nei cui confronti è stata iscritta una rinuncia in virtù della regola 27.1)a). La registrazione internazionale non può essere rinnovata nei confronti di una parte contraente designata per i prodotti e servizi per i quali un’invalidazione degli effetti della registrazione internazionale in questa parte contraente è stata iscritta in virtù della regola 19.2) o per i quali una limitazione è stata iscritta in virtù della regola 27.1)a).
 - d) ...
 - e) Il fatto che la registrazione internazionale non sia rinnovata nei confronti di tutte le parti contraenti designate non è considerato costituire una modifica ai sensi dell’articolo 7.2) del Protocollo.
@@ -1132,8 +1131,8 @@ L’Ufficio internazionale notifica il rinnovo agli Uffici delle parti contraent
   - xi) le informazioni iscritte in virtù delle regole 20, 20<sup>bis</sup>, 21, 21<sup>bis</sup>, 22 2)a), 23 e 27 4);
   - xii) registrazioni internazionali non rinnovate;
   - xiii) iscrizioni della costituzione del mandatario del titolare comunicata in virtù della regola 3.2)b) e radiazioni richieste dal titolare o dal mandatario del titolare in virtù della regola 3.6)a).
-- b) La riproduzione del marchio è pubblicata come figura nella domanda internazionale. Quando il depositante ha fatto una dichiarazione di cui alla regola 9.4)a)vi), la pubblicazione indica tale fatto.
-- c) Quando una riproduzione a colori è fornita in virtù della regola 9.4)a)v) o vii), il bollettino contiene sia una riproduzione del marchio in bianco e nero che la riproduzione a colori.
+- b)[^32] La rappresentazione del marchio è pubblicata come fornita nella domanda internazionale. Quando il depositante ha fatto una dichiarazione di cui alla regola 9.4)a)vi), la pubblicazione indica tale fatto.
+- c)[^33] ...
 
 2) [Informazioni riguardanti esigenze particolari e talune dichiarazioni di parti contraenti, nonché altre informazioni generali]
 
@@ -1232,7 +1231,7 @@ Tutti i pagamenti dovuti in conformità di questo regolamento di esecuzione devo
 Le iscrizioni relative ai seguenti dati sono esenti da tasse:
 
 - i) la costituzione di un mandatario, qualsiasi modifica riguardante un mandatario e la radiazione dell’iscrizione di un mandatario;
-- ii)[^27] qualsiasi modifica riguardante il numero di telefono, l’indirizzo per la corrispondenza, l’indirizzo di posta elettronica e gli altri mezzi di comunicazione elettronica con il depositante, il titolare o il mandatario, secondo le modalità specificate nelle istruzioni amministrative;
+- ii)[^34] qualsiasi modifica riguardante il numero di telefono, l’indirizzo per la corrispondenza, l’indirizzo di posta elettronica e gli altri mezzi di comunicazione elettronica con il depositante, il titolare o il mandatario, secondo le modalità specificate nelle istruzioni amministrative;
 - iii) la radiazione della registrazione internazionale;
 - iv) qualsiasi rinuncia in virtù della regola 25.1)a)iii);
 - v) qualsiasi limitazione effettuata nella domanda internazionale stessa in virtù della regola 9.4)a)xiii) o in una designazione successiva in conformità della regola 24.3)a)iv);
@@ -1264,10 +1263,10 @@ Qualsiasi tassa individuale pagata all’Ufficio internazionale nei confronti di
 
 ## Regola39Continuazione degli effetti delle registrazioni internazionali in taluni Stati successori
 
-1) Quando uno Stato («Stato successore») il cui territorio faceva parte, prima dell’indipendenza di tale Stato, del territorio di una parte contraente («parte contraente predecessora») ha deposto dinnanzi al Direttore generale una dichiarazione di continuazione che ha come effetto l’applicazione del Protocollo da parte dello Stato successore, qualsiasi registrazione internazionale che era in vigore nella parte contraente predecessora alla data stabilita in conformità dell’alinea 2) produce i suoi effetti nello Stato successore se sono osservate le condizioni seguenti:[^28]
+1) Quando uno Stato («Stato successore») il cui territorio faceva parte, prima dell’indipendenza di tale Stato, del territorio di una parte contraente («parte contraente predecessora») ha deposto dinnanzi al Direttore generale una dichiarazione di continuazione che ha come effetto l’applicazione del Protocollo da parte dello Stato successore, qualsiasi registrazione internazionale che era in vigore nella parte contraente predecessora alla data stabilita in conformità dell’alinea 2) produce i suoi effetti nello Stato successore se sono osservate le condizioni seguenti:[^35]
 
 - i) deposito presso l’Ufficio internazionale, entro i sei mesi che seguono un parere indirizzato in tal senso dall’Ufficio internazionale al titolare della registrazione considerata, di una domanda affinché tale registrazione internazionale continui ad avere effetto nello Stato successore; e
-- ii)[^29] pagamento all’Ufficio internazionale, entro i medesimi termini di scadenza, della tassa indicata al punto 10.1 dell’elenco delle tasse e degli emolumenti dovuta all’Ufficio internazionale e della tassa indicata al punto 10.2 di tale elenco, che sarà trasferita dall’Ufficio internazionale allo Stato successore.
+- ii)[^36] pagamento all’Ufficio internazionale, entro i medesimi termini di scadenza, della tassa indicata al punto 10.1 dell’elenco delle tasse e degli emolumenti dovuta all’Ufficio internazionale e della tassa indicata al punto 10.2 di tale elenco, che sarà trasferita dall’Ufficio internazionale allo Stato successore.
 
 2) La data di cui all’alinea 1) è la data notificata dallo Stato successore all’Ufficio internazionale ai sensi di questa regola, a condizione che tale data non sia antecedente alla data dell’indipendenza dello Stato successore.
 
@@ -1315,7 +1314,7 @@ Se, alla data in cui la presente regola entra in vigore o alla data in cui una p
 
 7) [Disposizione transitoria relativa alla sostituzione parziale]
 
-Nessun Ufficio è tenuto ad applicare il secondo periodo della regola 21.3)d) prima del 1° febbraio 2025.[^30]
+Nessun Ufficio è tenuto ad applicare il secondo periodo della regola 21.3)d) prima del 1° febbraio 2025.[^37]
 
 ## Regola 41Istruzioni amministrative
 
@@ -1337,18 +1336,18 @@ L’Assemblea può invitare il Direttore generale a modificare qualsiasi disposi
 
 In caso di divergenza fra una disposizione delle istruzioni amministrative, da un canto, e una disposizione del Protocollo o del presente regolamento di esecuzione, dall’altro, quest’ultima prevale.
 
-# Elenco delle tasse e degli emolumenti
+# Elenco delle tasse e degli emolumenti[^38]
 
-(testo in vigore il 1° novembre 2021)
+(testo in vigore il 1° febbraio 2023)
 
 |  | Franchi svizzeri |
 |---|---|
 | 1. ... |  |
 | 2. Domanda internazionale |  |
 | I seguenti emolumenti e tasse devono essere pagati e coprono 10 anni: |  |
-| 2.1 Emolumento di base (articolo 8.2)i) del Protocollo[^31]* |  |
-| 2.1.1 quando nessuna riproduzione del marchio è a colori | 653 |
-| 2.1.2 quando una riproduzione del marchio è a colori | 903 |
+| 2.1 Emolumento di base (articolo 8.2)i) del Protocollo[^39]* |  |
+| 2.1.1 quando nessuna rappresentazione del marchio è a colori | 653 |
+| 2.1.2 quando una rappresentazione del marchio è a colori | 903 |
 | 2.2 Emolumento suppletivo per ogni classe di prodotti e servizi oltre la terza, salvo quando sono designate soltanto parti contraenti per cui devono essere pagate (articoli 8.2)ii) e 7)a)i) del Protocollo) tasse individuali (vedasi il punto 2.4 qui di seguito) | 100 |
 | 2.3 Emolumento complementare per ogni parte contraente designata, salvo quando la parte contraente designata è una parte contraente per la quale deve essere pagata una tassa individuale <br>(articolo 8.2)iii) e 7)a)ii) del Protocollo) (vedasi il punto 2.4 qui di seguito) | 100 |
 | 2.4 Tassa individuale per ogni parte contraente designata per la quale una tassa individuale (e non un emolumento complementare) deve essere pagata, salvo quando la parte contraente designata e la parte contraente dell’Ufficio di origine sono entrambe Stati vincolati anche dall’Accordo, nel qual caso un emolumento complementare dev’essere pagato per la suddetta parte contraente designata (articoli 8.7)a) e 9<sup>sexies</sup>.1)b) del Protocollo): l’ammontare della tassa individuale è stabilito da ciascuna parte contraente interessata |  |
@@ -1395,7 +1394,7 @@ In caso di divergenza fra una disposizione delle istruzioni amministrative, da u
 | 10.1 Tassa dovuta all’Ufficio internazionale | 23 |
 | 10.2 Tassa trasferita dall’Ufficio internazionale allo Stato successore | 41 |
 
-# Istruzioni amministrative per l’applicazione del Protocollo relativo all’Accordo di Madrid concernente la registrazione internazionale dei marchi[^32]
+# Istruzioni amministrative per l’applicazione del Protocollo relativo all’Accordo di Madrid concernente la registrazione internazionale dei marchi[^40]
 
 (testo in vigore il 1° febbraio 2021)
 
@@ -1547,17 +1546,25 @@ Gli emolumenti e le tasse sono pagati all’Ufficio internazionale:
 [^16]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2021 624).
 [^17]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2021 (RU 2021 92).
 [^18]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2021 (RU 2021 92).
-[^19]: Quando ha adottato questa disposizione l’Assemblea dell’Unione di Madrid ha considerato che una dichiarazione di concessione della protezione può riferirsi a più registrazioni internazionali e assumere le sembianze di un elenco, comunicato elettronicamente o in forma cartacea, che consente di identificare queste registrazioni internazionali.
-[^20]: Quando ha adottato gli alinea 1) e 2) di questa regola l’Assemblea dell’Unione di Madrid ha considerato che quando la regola 34.3) sarà applicabile, la protezione sarà concessa previo pagamento della seconda parte della tassa.
-[^21]: Dichiarazione interpretativa approvata dall’Assemblea dell’Unione di Madrid: «Nella regola 18ter.4), il riferimento a una nuova decisione che influisce sulla protezione del marchio si estende anche alle nuove decisioni prese dall’Ufficio, ad esempio in caso di restitutio in integrum, anche nei casi in cui lo stesso ha già dichiarato che le procedure davanti all’Ufficio sono concluse».
-[^22]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2023 66).
-[^23]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2021 624).
-[^24]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2021 624).
-[^25]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2021 (RU 2021 92).
-[^26]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2022 (RU 2023 67).
-[^27]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2021 (RU 2021 92).
+[^19]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2023 (RU 2023 68).
+[^20]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2023 (RU 2023 68).
+[^21]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2023 (RU 2023 68).
+[^22]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2023 (RU 2023 68).
+[^23]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2023 (RU 2023 68).
+[^24]: Quando ha adottato questa disposizione l’Assemblea dell’Unione di Madrid ha considerato che una dichiarazione di concessione della protezione può riferirsi a più registrazioni internazionali e assumere le sembianze di un elenco, comunicato elettronicamente o in forma cartacea, che consente di identificare queste registrazioni internazionali.
+[^25]: Quando ha adottato gli alinea 1) e 2) di questa regola l’Assemblea dell’Unione di Madrid ha considerato che quando la regola 34.3) sarà applicabile, la protezione sarà concessa previo pagamento della seconda parte della tassa.
+[^26]: Dichiarazione interpretativa approvata dall’Assemblea dell’Unione di Madrid: «Nella regola 18ter.4), il riferimento a una nuova decisione che influisce sulla protezione del marchio si estende anche alle nuove decisioni prese dall’Ufficio, ad esempio in caso di restitutio in integrum, anche nei casi in cui lo stesso ha già dichiarato che le procedure davanti all’Ufficio sono concluse».
+[^27]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2023 66).
 [^28]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2021 624).
 [^29]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2021 624).
-[^30]: Introdotto dalla mod. in vigore dal 1° nov. 2021 (RU 2023 66).
-[^31]: * Per le domande internazionali depositate da depositanti il cui Paese d’origine è un Paese che figura nell’elenco dei Paesi meno avanzati dell’Organizzazione delle Nazioni Unite, l’emolumento di base è pari al 10% dell’importo fissato (arrotondato al numero intero più vicino). L’emolumento di base sarà quindi di 65 franchi svizzeri (se nessuna riproduzione del marchio è a colori) e di 90 franchi svizzeri (se una riproduzione del marchio è a colori).
-[^32]: Aggiornate dalla mod. in vigore dal 1° feb. 2021 (RU 2021 172).
+[^30]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2021 (RU 2021 92).
+[^31]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2022 (RU 2023 67).
+[^32]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2023 (RU 2023 68).
+[^33]: Abrogata dalla mod. con effetto dal 1° feb. 2023 (RU 2023 68).
+[^34]: Nuovo testo giusta la mod. in vigore dal 1° feb. 2021 (RU 2021 92).
+[^35]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2021 624).
+[^36]: Nuovo testo giusta la mod. in vigore dal 1° nov. 2021 (RU 2021 624).
+[^37]: Introdotto dalla mod. in vigore dal 1° nov. 2021 (RU 2023 66).
+[^38]: Aggiornato dalle mod. in vigore dal 2° nov 2021 (RU 2021 624) e 1° feb. 2023 (RU 2023 68).
+[^39]: * Per le domande internazionali depositate da depositanti il cui Paese d’origine è un Paese che figura nell’elenco dei Paesi meno avanzati dell’Organizzazione delle Nazioni Unite, l’emolumento di base è pari al 10 % dell’importo fissato (arrotondato al numero intero più vicino). L’emolumento di base sarà quindi di 65 franchi svizzeri (se nessuna rappresentazione del marchio è a colori) e di 90 franchi svizzeri (se una rappresentazione del marchio è a colori).
+[^40]: Aggiornate dalla mod. in vigore dal 1° feb. 2021 (RU 2021 172).
