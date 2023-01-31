@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "470.100"
 title: "Enteignungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83627/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/230407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16931"
 format: "pdf-layout"
 ---
@@ -150,13 +150,14 @@ Die Enteignung kann nur gegen volle Entschädigung erfolgen.
 
 <sup>3</sup> Ein Ersatzgrundstück darf nur zugewiesen werden, wenn der Enteignete zustimmt und die Pfandgläubiger des enteigneten Grundstücks, deren Rechte nicht abgelöst werden, das Ersatzgrundstück als Pfand annehmen. In diesem Fall werden die Pfandrechte gemäss Art. 802 ZGB verlegt. Vorbehalten bleiben die Vorschriften über Güterzusammenlegung und Bodenverbesserung.
 
-###### § 19 3. Umfang der Entschädigung
+###### § 19[^3] 3. Umfang der Entschädigung
 
 Bei der Festsetzung der Entschädigung sind alle Nachteile zu berücksichtigen, die dem Enteigneten aus der Entziehung oder Beschränkung seiner Rechte erwachsen. Demnach sind zu vergüten:
 
 - a) der volle Verkehrswert des enteigneten Rechts;
-- b) der Minderwert, der entsteht, wenn von einem Grundstück oder von mehreren wirtschaftlich zusammenhängenden Grundstücken nur ein Teil in Anspruch genommen wird;
-- c) die weiteren geldwerten Nachteile, die sich nach dem gewöhnlichen Lauf der Dinge als Folge der Enteignung voraussehen lassen.
+- b) für Kulturland im Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB)[^4] das Dreifache des ermittelten Höchstpreises gemäss Art. 66 Abs. 1 BGBB, mindestens aber Fr. 20.-- pro m<sup>2</sup>;
+- c) der Minderwert, der entsteht, wenn von einem Grundstück oder von mehreren wirtschaftlich zusammenhängenden Grundstücken nur ein Teil in Anspruch genommen wird;
+- d) die weiteren geldwerten Nachteile, die sich nach dem gewöhnlichen Lauf der Dinge als Folge der Enteignung voraussehen lassen.
 
 ###### § 20 4. Bemessung der Entschädigung – a) Grundsätze
 
@@ -239,7 +240,7 @@ Bei der Festsetzung der Entschädigung sind alle Nachteile zu berücksichtigen, 
 - c) für den Kanton und im Falle von § 6 Abs. 2 Bst. b der Regierungsrat;
 - d) für eine nach der Spezialgesetzgebung enteignungsberechtigte Körperschaft ihr geschäftsführendes Organ.
 
-<sup>2</sup> Gegen die Enteignung steht den Betroffenen die Beschwerdemöglichkeit nach dem Verwaltungsrechtspflegegesetz[^3] zur Verfügung.
+<sup>2</sup> Gegen die Enteignung steht den Betroffenen die Beschwerdemöglichkeit nach dem Verwaltungsrechtspflegegesetz[^5] zur Verfügung.
 
 <sup>3</sup> Dem Verwaltungsgericht steht volle Kognition zu.
 
@@ -391,8 +392,8 @@ Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 
 ###### § 51 2. Aufhebung und Änderungen von Erlassen
 
-- a) Mit dem Inkrafttreten dieses Gesetzes wird das Expropriationsgesetz des Kantons Schwyz vom 1. Dezember 1870[^4] aufgehoben.
-- b) Das Planungs- und Baugesetz vom 14. Mai 1987[^5] wird wie folgt geändert:
+- a) Mit dem Inkrafttreten dieses Gesetzes wird das Expropriationsgesetz des Kantons Schwyz vom 1. Dezember 1870[^6] aufgehoben.
+- b) Das Planungs- und Baugesetz vom 14. Mai 1987[^7] wird wie folgt geändert:
 
 § 34
 
@@ -410,18 +411,20 @@ Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 
 <sup>2</sup> Die vom Kantonsrat gewählten Mitglieder der Schätzungskommission sind bis Ende der laufenden Legislatur gewählt.
 
-###### § 53[^6] 4. Referendum, Publikation, Inkrafttreten
+###### § 53[^8] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 22-72 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 22-72 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 26. Oktober 2022 (GS 26-89).
 [^2]: Angenommen in der Volksabstimmung vom 27. September 2009 mit 22 894 Ja gegen 11 525 Nein (Abl 2009 2245).
-[^3]: SRSZ 234.110.
-[^4]: RGS II 376.
-[^5]: GS 17-685; SRSZ 400.100.
-[^6]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^7]: 1. April 2011 (Abl 2010 2648); Änderungen vom vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^3]: Bst. b und c in der Fassung vom, Bst. d neu eingefügt am 26. Oktober 2022.
+[^4]: SR 211.412.11.
+[^5]: SRSZ 234.110.
+[^6]: RGS II 376.
+[^7]: GS 17-685; SRSZ 400.100.
+[^8]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^9]: 1. April 2011 (Abl 2010 2648); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 26. Oktober 2022 am 1. Februar 2023 (Abl 2023 114) in Kraft getreten.
