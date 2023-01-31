@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.11"
 title: "Arrêté relatif au subventionnement des bornes de recharge"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213453/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/227033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33816"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif au subventionnement des bornes de recharge
 (ASBor)
 
 État au
-1er janvier 2022
+1er février 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l’article 5 du décret portant octroi, dans le cadre d’un programme d’impulsion
@@ -65,7 +65,7 @@ c) toute borne installée avant le 1er janvier 2022.
 Bénéficiaire de la
 subvention
 
-Art. 3
+Art. 33)
 
 1
 
@@ -76,17 +76,22 @@ a) une commune pour une borne ouverte au public ;
 FO 2021 No 47
 1) RSN 740.1
 2) RSN 601.8
+3) Teneur selon A du 1er février 2023 (FO 2023 N° 5) avec effet immédiat
 
 1
 
 740.11
-b) les propriétaires ou les copropriétaires d’un bâtiment de deux logements ou
-plus où une borne est installée pour ses habitant-e-s ou visiteurs ;
-c) une personne morale ou un établissement de droit public doté de la
+b) les propriétaires ou copropriétaires d’un bâtiment de deux logements ou plus
+pour une borne utilisable par ses habitant-e-s ou personnes en visite ;
+c) conjointement, plusieurs propriétaires de bâtiments individuels distincts pour
+une borne utilisable par leurs habitant-e-s ou personnes en visite ;
+d) une personne morale ou un établissement de droit public doté de la
 personnalité juridique pour une borne utilisable par son personnel, sa
-clientèle, ses visiteurs ou fournisseurs ;
-d) conjointement plusieurs propriétaires de bâtiments individuels distincts, pour
-les habitant-e-s ou visiteurs de ces bâtiments.
+clientèle, ses hôtes ou partenaires commerciaux ;
+e) une personne morale qui investit pour l’installation d’une borne chez un-e
+propriétaire éligible selon les lettres a, b, c et d ;
+f) un-e locataire qui investit pour l’installation d’une borne avec l’accord d’un-e
+propriétaire éligible selon les lettres b, c et d.
 Au maximum 30 bornes par requérant-e et par an peuvent bénéficier d’une
 subvention.
 2
@@ -152,30 +157,29 @@ Décision et
 versement
 
 Art. 10
+2
 
 1
 
 Le service statue sur la demande par voie de décision.
 
-2
-
 En cas de décision positive, la subvention est versée une fois la décision entrée
 en force.
+
+2
+
+740.11
 3
 
 Toutefois, le versement se fait dans les limites des dispositions budgétaires de
 l’État et il peut par conséquent être réparti sur plusieurs exercices financiers.
 Recours
 
-2
-
 Art. 11 1La décision du service peut faire l’objet d’un recours auprès du
 Département du développement territorial et de l’environnement (DDTE).
-
-740.11
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19793)
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794)
 est applicable.
 Sanctions
 
@@ -206,7 +210,7 @@ leur dépôt.
 Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-3)
+4)
 
 RSN 152.130
 
