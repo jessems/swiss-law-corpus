@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.711.1"
 title: "Organisationsreglement der Staatsanwaltschaft"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/132817/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23659"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 162.711.1
 
 Organisationsreglement der Staatsanwaltschaft (OrR StAw)
-vom 15.10.2010 (Stand 01.04.2018)
+vom 15.10.2010 (Stand 01.02.2023)
 
 Die Generalstaatsanwaltschaft des Kantons Bern,
 gestützt auf Artikel 12 des Gesetzes vom 11. Juni 2009 über die Organisation
@@ -33,24 +33,22 @@ Jugendlichen und juristischen Personen betreffen.
 
 Sie ist in diesem Bereich Ansprechpartnerin der gesetzgebenden, der ausführenden und der richterlichen Gewalt des Kantons Bern sowie von Behörden
 und Organisationen anderer Kantone, des Bundes und des Auslands.
-3
-
 Bei Jugendlichen ist sie zudem Vollzugsbehörde im Sinne von Artikel 42 der
 Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO)2).
+3
+
 4
 
 Wo in diesem Reglement von leitenden Staatsanwältinnen und Staatsanwälten die Rede ist, gelten die Bestimmungen auch für die leitenden Jugendanwältinnen und Jugendanwälte.
-5
-
 Wo in diesem Reglement von Staatsanwältinnen und Staatsanwälten die
 Rede ist, gelten die Bestimmungen auch für die Jugendanwältinnen und Jugendanwälte.
+5
+
 Art. 2
 Organisationseinheiten
 1
 Die Staatsanwaltschaft besteht aus
 a
-
-1)
 
 der Generalstaatsanwaltschaft,
 
@@ -58,6 +56,7 @@ BSG 161.1
 SR 312.1
 * Änderungstabellen am Schluss des Erlasses
 10-89
+1)
 2)
 
 162.711.1
@@ -140,10 +139,9 @@ Teilzeitstellen und Jobsharing *
 Bei Neuanstellungen von Staatsanwältinnen und Staatsanwälten beträgt der
 Beschäftigungsgrad mindestens 80 Prozent. Vorbehalten bleibt ein Beschäftigungsgrad von mindestens 60 Prozent nach Geburt oder Adoption gemäss Artikel 60c der Personalverordnung vom 18. Mai 2005 (PV) 1). Ausnahmen sind
 nur aus triftigen Gründen möglich. *
-2
-
 Der Beschäftigungsgrad bei Teilzeitstellen der übrigen Mitarbeiterinnen und
 Mitarbeiter beträgt mindestens 50 Prozent. Ein Beschäftigungsgrad von weniger als 50 Prozent ist nur im Jobsharing möglich. *
+2
 
 2 Führungsinstrumente
 Art. 6
@@ -194,22 +192,22 @@ Generalstaatsanwältin oder Generalstaatsanwalt
 Die Generalstaatsanwältin oder der Generalstaatsanwalt leitet die gesamte
 Staatsanwaltschaft nach Massgabe der Gesetzgebung und vertritt sie nach
 aussen.
+Sie oder er ist verantwortlich für die fachgerechte und effiziente Strafverfolgung und die Zuteilung der personellen, finanziellen und sachlichen Mittel.
 2
 
-Sie oder er ist verantwortlich für die fachgerechte und effiziente Strafverfolgung und die Zuteilung der personellen, finanziellen und sachlichen Mittel.
 3
 
-Sie oder er ist Mitglied der Justizleitung und kann sich dort nur bei zwingender Abwesenheit vertreten lassen.
+Sie oder er ist Mitglied der Justizleitung und kann sich dort nur bei zwingen der Abwesenheit vertreten lassen.
 Art. 12
 
 Stellvertretende Generalstaatsanwältinnen und Generalstaatsanwälte
 1
 Die stellvertretenden Generalstaatsanwältinnen und Generalstaatsanwälte
 vertreten die Generalstaatsanwältin oder den Generalstaatsanwalt im Verhinderungsfall.
-2
-
 Die Generalstaatsanwältin oder der Generalstaatsanwalt kann ihnen einzelne
 Geschäfts- oder Führungsbereiche übertragen.
+2
+
 3
 
 Die stellvertretenden Generalstaatsanwältinnen und Generalstaatsanwälte
@@ -235,9 +233,10 @@ und
 
 162.711.1
 
+Diese unterstützen die Generalstaatsanwaltschaft in der Vertretung der Anklage vor Ober- und Bundesgericht und in ihnen besonders zugeordneten
+Fachbereichen.
 2
 
-Diese unterstützen die Generalstaatsanwaltschaft in der Vertretung der Anklage vor Ober- und Bundesgericht und in ihnen besonders zugeordneten Fachbereichen.
 Art. 14
 Stab
 1
@@ -384,26 +383,44 @@ Leitende Staatsanwältinnen und Staatsanwälte
 1
 Jede regionale oder kantonale Staatsanwaltschaft steht unter der Leitung einer leitenden Staatsanwältin oder eines leitenden Staatsanwalts. Die Generalstaatsanwaltschaft ernennt sie nach Anhörung der Konferenz der regionalen
 oder der kantonalen Staatsanwältinnen und Staatsanwälte.
-2
-
 Die leitenden Staatsanwältinnen und Staatsanwälte sind von Gesetzes wegen
 verantwortlich für die fachgerechte und effiziente Strafverfolgung in ihrem örtlichen und sachlichen Zuständigkeitsbereich und vertreten ihre Staatsanwaltschaft nach aussen.
+2
+
 3
 
 Sie vertreten ihre Staatsanwaltschaft in der Konferenz der leitenden Staatsanwältinnen und Staatsanwälte und können sich dort nur bei zwingender Abwesenheit vertreten lassen.
+Sie inspizieren halbjährlich die unterstellten Staatsanwältinnen und Staatsanwälte.
 4
 
-Sie inspizieren halbjährlich die unterstellten Staatsanwältinnen und Staatsanwälte.
 Art. 22
-Ausgabenbefugnisse
+Ausgabenbefugnisse, Rechnungsprüfung *
 1
-Die leitenden Staatsanwältinnen und Staatsanwälte bewilligen Ausgaben wie
-folgt:
+Die leitenden Staatsanwältinnen und Staatsanwälte bewilligen Ausgaben ihrer
+Staatsanwaltschaft wie folgt: *
+a * neue einmalige Ausgaben bis 10'000 Franken,
+b * neue wiederkehrende Ausgaben bis 2000 Franken
+2
+Der Stabschef oder die Stabschefin der Generalstaatsanwaltschaft bewilligt
+Ausgaben der Generalstaatsanwaltschaft wie folgt: *
 a
 b
 
-neue einmalige Ausgaben bis 10 000 Franken,
-neue wiederkehrende Ausgaben bis 2000 Franken.
+neue einmalige Ausgaben bis 10'000 Franken,
+neue wiederkehrende Ausgaben bis 2000 Franken
+3
+Ausnahmen gemäss Art. 31 Abs. 2 FHaV von der Ausgabenbewilligung bleiben vorbehalten. *
+4
+
+Im Übrigen nimmt die Generalstaatsanwältin oder der Generalstaatsanwalt
+die Ausgabenbefugnis gemäss Art. 3 JFinR wahr. *
+Die Generalstaatsanwaltschaft legt die Befugnisse zur finanziellen Freigabe
+im Rahmen der Rechnungsprüfung fest. *
+5
+
+162.711.1
+
+8
 
 Art. 23
 Stellvertretende leitende Staatsanwältinnen und Staatsanwälte
@@ -416,15 +433,11 @@ Staatsanwältinnen und Staatsanwälte.
 
 Sie nehmen die Leitung im Verhinderungsfall wahr.
 
-162.711.1
-
-8
-
-3
-
 Die leitende Staatsanwältin oder der leitende Staatsanwalt kann der Stellvertreterin oder dem Stellvertreter einzelne Geschäfts- oder Führungsbereiche
 übertragen. Handelt es sich dabei um die Handhabung von Führungsinstrumenten, erfolgt die Übertragung im Geschäftsreglement der regionalen oder
 der kantonalen Staatsanwaltschaft.
+3
+
 Art. 24
 Staatsanwältinnen und Staatsanwälte
 1
@@ -433,20 +446,20 @@ Die Staatsanwältinnen und Staatsanwälte sind verantwortlich für die fachgerec
 
 Sie leisten Pikettdienst. Die leitenden Staatsanwältinnen und Staatsanwälte
 können Ausnahmen vorsehen.
-3
-
 Sie führen eine fortlaufende Liste der Geschäfte, aus der sich namentlich die
 beschuldigte Person, das Datum des Eingangs, der Gegenstand des Verfahrens, eine allfällige Haft, der aktuelle Stand und die geplanten Verfahrensschritte ergeben, und legen diese monatlich der leitenden Staatsanwältin oder dem
 leitenden Staatsanwalt vor.
+3
+
 4
 
 Eine gleiche Liste führen die Jugendanwältinnen und Jugendanwälte zudem
 über die Jugendlichen im Straf- oder Massnahmenvollzug. Sie legen sie halbjährlich der leitenden Jugendanwältin oder dem leitenden Jugendanwalt vor.
-5
-
 Die Staatsanwältinnen und Staatsanwälte werden in der Aufgabenerfüllung
 unterstützt durch Assistentinnen und Assistenten. Sie sind diesen gegenüber
 weisungsbefugt.
+5
+
 Art. 25
 Gruppenbildung
 1
@@ -456,23 +469,23 @@ und Assistenten bilden zusammen eine Gruppe.
 
 a
 b
-c
-d
 
 Sie behandeln innerhalb der Gruppe insbesondere
 die gegenseitige Stellvertretung,
 die Planung von Abwesenheiten,
-Massnahmen für die Gewährleistung der gleichmässigen Belastung des
-Sekretariats durch die Staatsanwältinnen und Staatsanwälte,
-Anträge an die leitende Staatsanwältin oder den leitenden Staatsanwalt
-betreffend die Umteilung von Geschäften innerhalb der Gruppe oder darüber hinaus.
 
 9
 
 162.711.1
 
-3
+c
 
+Massnahmen für die Gewährleistung der gleichmässigen Belastung des
+Sekretariats durch die Staatsanwältinnen und Staatsanwälte,
+d
+Anträge an die leitende Staatsanwältin oder den leitenden Staatsanwalt
+betreffend die Umteilung von Geschäften innerhalb der Gruppe oder darüber hinaus.
+3
 Die leitende Staatsanwältin oder der leitende Staatsanwalt bestimmt auf Vorschlag der Gruppe eine Staatsanwältin oder einen Staatsanwalt als Ansprechperson für Fragen, welche für die Gruppe als solche von Interesse sind. Diese
 Person ist verantwortlich für die Mitarbeitergespräche mit den Assistentinnen
 und Assistenten.
@@ -483,9 +496,9 @@ Art. 26
 Kanzleien der regionalen Staatsanwaltschaften
 1
 Jede regionale Staatsanwaltschaft verfügt über eine zentrale Kanzlei.
+Die Kanzlei steht unter der Leitung einer Kanzleichefin oder eines Kanzleichefs. Sie oder er ist verantwortlich für die Durchführung der jährlichen Mitarbeitergespräche.
 2
 
-Die Kanzlei steht unter der Leitung einer Kanzleichefin oder eines Kanzleichefs. Sie oder er ist verantwortlich für die Durchführung der jährlichen Mitarbeitergespräche.
 3
 
 a
@@ -509,9 +522,13 @@ Art. 27
 Kanzleien der kantonalen Staatsanwaltschaften
 1
 Jede kantonale Staatsanwaltschaft verfügt über eine Kanzlei.
+Das Kanzleiwesen der kantonalen Staatsanwaltschaften wird in deren Geschäftsreglementen geregelt.
 2
 
-Das Kanzleiwesen der kantonalen Staatsanwaltschaften wird in deren Geschäftsreglementen geregelt.
+162.711.1
+
+10
+
 Art. 28
 
 Konferenz der regionalen oder der kantonalen Staatsanwältinnen
@@ -524,17 +541,12 @@ und Assistenten zu einer Konferenz ein.
 2
 
 a
-
-Die Konferenz dient
-der gegenseitigen Information,
-
-162.711.1
 b
 c
 d
 
-10
-
+Die Konferenz dient
+der gegenseitigen Information,
 der Vorbereitung von Reglementen, Weisungen und Richtlinien für die
 betreffende Staatsanwaltschaft,
 der Aussprache, insbesondere über Verfahrensabläufe, Personaleinsatz
@@ -570,7 +582,14 @@ Art. 30
 1
 Die Generalstaatsanwältin oder der Generalstaatsanwalt kann in Ergänzung
 zu diesem Reglement allgemeine Weisungen und Richtlinien über die Geschäftsführung erlassen.
+
+11
+
+162.711.1
+
 2
+
+Sie oder er erlässt insbesondere Bestimmungen über
 
 a
 b
@@ -580,7 +599,6 @@ e
 f
 g
 
-Sie oder er erlässt insbesondere Bestimmungen über
 die Handhabung des Verfahrensrechts,
 die Information der Öffentlichkeit,
 den Inhalt und den Aufbau der Berichterstattung,
@@ -588,10 +606,6 @@ die Teilzeitarbeit,
 die Rechte und Pflichten zur Weiterbildung,
 die Ausbildung der Lernenden,
 die Kompetenzen und Abläufe im Finanzbereich.
-
-11
-
-162.711.1
 
 6 Schlussbestimmungen
 Art. 31
@@ -622,30 +636,70 @@ Beschluss
 22.08.2017
 22.08.2017
 22.08.2017
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Inkrafttreten
 01.01.2011
 01.04.2018
 01.04.2018
 01.04.2018
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 
 Element
 Erlass
 Art. 5
 Art. 5 Abs. 1
 Art. 5 Abs. 2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a
+Art. 22 Abs. 1, b
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 5
 
 Änderung
 Erstfassung
 Titel geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 10-89
 18-018
 18-018
 18-018
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
 
 13
 
@@ -657,27 +711,67 @@ Erlass
 Art. 5
 Art. 5 Abs. 1
 Art. 5 Abs. 2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a
+Art. 22 Abs. 1, b
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 5
 
 Beschluss
 15.10.2010
 22.08.2017
 22.08.2017
 22.08.2017
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Inkrafttreten
 01.01.2011
 01.04.2018
 01.04.2018
 01.04.2018
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 
 Änderung
 Erstfassung
 Titel geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 10-89
 18-018
 18-018
 18-018
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
