@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219331/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.22
 Reglement über das Verfahren zur Bewertung und
 Einreihung der Funktionen des Staatspersonals (BEFR)
-vom 11.06.1991 (Fassung in Kraft getreten am 01.07.2022)
+vom 11.06.1991 (Fassung in Kraft getreten am 01.02.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987 über
@@ -133,7 +133,8 @@ Art. 7
 Einreihung
 1
 Der Staatsrat beschliesst gestützt auf den Kommissionsbericht und die Stellungnahme der Delegation über die Beibehaltung oder die Änderung der Einreihung der betreffenden Funktionen oder über ihre erstmalige Einreihung. Er
-ändert gegebenenfalls den Beschluss vom 19. November 1990 über die Einreihung der Funktionen des Staatspersonals.
+ändert gegebenenfalls die Verordnung über die Einreihung der Funktionen
+des Staatspersonals.
 
 3
 
@@ -153,8 +154,9 @@ Art. 8
 Antrag auf formellen Entscheid
 1
 Die Mitarbeiter oder gegebenenfalls Berufsverbände (die Antragstellenden),
-die die Einreihung ihrer Funktion beziehungsweise der Funktion ihrer Mitglieder anfechten wollen, müssen beim Staatsrat beantragen, dass er einen
-formellen Entscheid darüber fällt, ob der Beschluss über die Einreihung der
+welche die Einreihung ihrer Funktion beziehungsweise der Funktion ihrer
+Mitglieder anfechten wollen, müssen beim Staatsrat beantragen, dass er einen
+formellen Entscheid darüber fällt, ob die Verordnung über die Einreihung der
 Funktionen auf sie angewendet wird.
 2
 Bevor der Staatsrat seinen Entscheid trifft, teilt er den Antrag der Kommission mit. Er weist sie an, die Einsichtnahme ins Dossier an ihrem Sitz zu organisieren und den Antragstellenden bei Bedarf weitere Auskünfte zu erteilen.
@@ -201,6 +203,8 @@ Beschluss
 24.05.2022
 24.05.2022
 24.05.2022
+17.01.2023
+17.01.2023
 
 Berührtes Element
 Erlass
@@ -221,6 +225,8 @@ Art. 2
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 2 Abs. 3
+Art. 7 Abs. 1
+Art. 8 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -241,6 +247,8 @@ geändert
 geändert
 totalrevidiert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.1992
@@ -261,6 +269,8 @@ Inkrafttreten
 01.07.2022
 01.07.2022
 01.07.2022
+01.02.2023
+01.02.2023
 
 Quelle (ASF seit 2002)
 BL/AGS 1991 f 302 / d 308
@@ -281,6 +291,8 @@ BL/AGS 1999 f 235 / d 238
 2022_063
 2022_063
 2022_063
+2023_004
+2023_004
 
 Inkrafttreten
 01.01.1992
@@ -297,8 +309,10 @@ Inkrafttreten
 29.03.1994
 01.07.1999
 01.07.1999
+01.02.2023
 01.07.1999
 01.07.1999
+01.02.2023
 01.07.1999
 01.01.2008
 
@@ -317,8 +331,10 @@ BL/AGS 1999 f 235 / d 238
 BL/AGS 1994 f 215 / d 219
 BL/AGS 1999 f 235 / d 238
 BL/AGS 1999 f 235 / d 238
+2023_004
 BL/AGS 1999 f 235 / d 238
 BL/AGS 1999 f 235 / d 238
+2023_004
 BL/AGS 1999 f 235 / d 238
 2008_001
 
@@ -338,8 +354,10 @@ Art. 5
 Art. 6
 Art. 6
 Art. 7
+Art. 7 Abs. 1
 Abschnitt 4
 Art. 8
+Art. 8 Abs. 1
 Art. 9
 Art. 9
 
@@ -352,6 +370,8 @@ geändert
 totalrevidiert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -378,8 +398,10 @@ Beschluss
 29.03.1994
 29.06.1999
 29.06.1999
+17.01.2023
 29.06.1999
 29.06.1999
+17.01.2023
 29.06.1999
 08.01.2008
 

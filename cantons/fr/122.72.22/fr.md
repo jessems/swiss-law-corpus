@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219331/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.22
 Règlement relatif à la procédure d'évaluation et de
 classification des fonctions du personnel de l'Etat (RECF)
-du 11.06.1991 (version entrée en vigueur le 01.07.2022)
+du 11.06.1991 (version entrée en vigueur le 01.02.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 4, 13 et 14 de la loi du 26 février 1987 sur les traitements du
@@ -130,9 +130,7 @@ Art. 7
 Classification
 1
 Sur la base du rapport de la Commission et du préavis de la DCE, le Conseil
-d'Etat décide du maintien, de la modification ou de la création de la classification de la ou des fonctions concernées. Le cas échéant, il modifie l'arrêté du
-19 novembre 1990 concernant la classification des fonctions du personnel de
-l'Etat.
+d'Etat décide du maintien, de la modification ou de la création de la classification de la ou des fonctions concernées. Le cas échéant, il modifie l'ordonnance relative à la classification des fonctions du personnel de l'Etat.
 2
 La Commission constitue un répertoire des résultats de l'évaluation, qui
 contient les points obtenus par domaine et par fonction concernée, ainsi qu'un
@@ -153,8 +151,8 @@ Requête de décision formelle
 1
 Le collaborateur ou, le cas échéant, une association professionnelle (ciaprès: le requérant) qui veut contester la classification de sa fonction ou de la
 fonction de ses membres doit requérir du Conseil d'Etat une décision formelle
-d'application, à son égard, de l'arrêté du 19 novembre 1990 concernant la
-classification des fonctions du personnel de l'Etat.
+d'application, à son égard, de l'ordonnance relative à la classification des
+fonctions du personnel de l'Etat.
 2
 Avant de rendre sa décision, le Conseil d'Etat communique la requête de décision à la Commission. Il lui enjoint d'organiser la consultation du dossier à
 son siège et, si nécessaire, de fournir au requérant des renseignements complémentaires.
@@ -203,6 +201,8 @@ Elément touché
 24.05.2022
 24.05.2022
 24.05.2022
+17.01.2023
+17.01.2023
 
 Acte
 Art. 2
@@ -222,6 +222,8 @@ Art. 2
 Art. 2 al. 1
 Art. 2 al. 2
 Art. 2 al. 3
+Art. 7 al. 1
+Art. 8 al. 1
 
 Type de
 modification
@@ -242,6 +244,8 @@ modifié
 modifié
 modifié
 révisé totalement
+modifié
+modifié
 modifié
 
 Entrée en
@@ -264,6 +268,8 @@ vigueur
 01.07.2022
 01.07.2022
 01.07.2022
+01.02.2023
+01.02.2023
 
 Source (ROF depuis 2002)
 
@@ -283,8 +289,10 @@ vigueur
 29.03.1994
 01.07.1999
 01.07.1999
+01.02.2023
 01.07.1999
 01.07.1999
+01.02.2023
 01.07.1999
 01.01.2008
 
@@ -308,6 +316,8 @@ BL/AGS 1999 f 235 / d 238
 2022_063
 2022_063
 2022_063
+2023_004
+2023_004
 
 Tableau des modifications – Par article
 Elément touché
@@ -325,8 +335,10 @@ Art. 5
 Art. 6
 Art. 6
 Art. 7
+Art. 7 al. 1
 Section 4
 Art. 8
+Art. 8 al. 1
 Art. 9
 Art. 9
 
@@ -340,6 +352,8 @@ modifié
 révisé totalement
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -366,8 +380,10 @@ Adoption
 29.03.1994
 29.06.1999
 29.06.1999
+17.01.2023
 29.06.1999
 29.06.1999
+17.01.2023
 29.06.1999
 08.01.2008
 
@@ -387,7 +403,9 @@ BL/AGS 1999 f 235 / d 238
 BL/AGS 1994 f 215 / d 219
 BL/AGS 1999 f 235 / d 238
 BL/AGS 1999 f 235 / d 238
+2023_004
 BL/AGS 1999 f 235 / d 238
 BL/AGS 1999 f 235 / d 238
+2023_004
 BL/AGS 1999 f 235 / d 238
 2008_001
