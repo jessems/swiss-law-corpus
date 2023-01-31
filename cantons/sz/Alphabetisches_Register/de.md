@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "Alphabetisches Register"
 title: "Alphabetisches Register"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/225132/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/230611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32680"
 format: "pdf-layout"
 ---
@@ -32,6 +32,11 @@ Abstimmungen
 
 Adoptionsrecht siehe EGzZGB
 
+Ärztliche Weiterbildung
+
+- – KRB über den Beitritt zur Interkantonalen Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen 574.400
+- – Interkantonale Vereinbarung 574.400.1
+
 Alkoholische Getränke siehe Gastgewerbe
 
 Alters-, Hinterlassenen- und Invalidenversicherung
@@ -52,6 +57,8 @@ Amtseid und Amtseinweis der Bezirks- und Gemeindebehörden, RRB 150.211
 
 Anrechnung ausländischer Quellensteuern (KVStA), Kantonale VO 171.311
 
+# Alphabetisches Register
+
 Anwälte
 
 - – Anwaltsreglement 280.211
@@ -59,8 +66,6 @@ Anwälte
 - – Kantonales Anwaltsgesetz (KAnwG) 280.110
 
 Arbeitnehmerinnen und Arbeitnehmer, in die Schweiz entsandte, KVVzBG 351.411
-
-# Alphabetisches Register
 
 Arbeitsgesetz, KVVzBG 351.111
 
@@ -109,13 +114,13 @@ Ausländische Arbeitnehmer, Besteuerung (Quellensteuer) 172.311
 
 Ausweisverordnung, Kantonale (KAV) 113.111
 
+# Alphabetisches Register
+
 Autobahnpolizei, Vereinbarung Zürich-Schwyz betr. N 3 520.311.1
 
 Automobile siehe Motorfahrzeuge
 
 Azetylen, Sauerstoff und Kalziumkarbid, VV zur bundesrätlichen VO 351.520
-
-# Alphabetisches Register
 
 # B
 
@@ -126,7 +131,7 @@ Baugebietsabgrenzungen für Gemeinden ohne Zonenplan, RRB 400.311
 Baurecht
 
 - – Planungs- und Baugesetz (PBG) 400.100
-- – VVzPBG (PBV) 400.111
+- – Planungs- und Bauverordnung (PBV) 400.111
 
 Beglaubigung, G über die Beurkundung und Beglaubigung 210.210
 
@@ -159,17 +164,15 @@ Berufsfachschulen
 - – Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen 145.112
 - – Reglement über die Brückenangebote an den Berufsfachschulen 622.112
 
+# Alphabetisches Register
+
 Beschaffungswesen, öffentliches
 
 - – Interkantonale Vereinbarung (IVöB) 430.120.1
 - – KRB über den Beitritt zur Interkantonalen Vereinbarung 430.120
-- – VO zur Interkantonalen Vereinbarung 430.130
-
-# Alphabetisches Register
 
 Besoldungen
 
-- – der Behörden und des Staatspersonals, G 140.510
 - – für die Lehrpersonen an der Volksschule (PGL), G 612.110
 - – für die Lehrpersonen an der Volksschule (PVL), VO 612.111
 - – für die Lehrpersonen an Mittel- und Berufsfachschulen, Reglement 145.112
@@ -210,14 +213,14 @@ Bodenverbesserungen siehe Landwirtschaftsgesetz, Landwirtschaftsverordnung und F
 
 Brückenangebote an den Berufsfachschulen, Reglement 622.112
 
-Bundessteuer, direkte, KVVzBG 171.111
+Bundessteuer, direkte (VVDBG), KVVzBG 171.111
+
+# Alphabetisches Register
 
 Bürgerrecht
 
 - – Bürgerrechtsgesetz (KBüG) 110.100
 - – Bürgerrechtsverordnung (KBüV) 110.111
-
-# Alphabetisches Register
 
 Bürgschaftsfonds des Kantons Schwyz, G 322.110
 
@@ -241,8 +244,6 @@ Denkmalschutz
 - – VO 720.111
 
 Departemente und Staatskanzlei, Aufgaben und Gliederung, VV 143.111
-
-Dienstverhältnis des Staatspersonals, G 140.510
 
 Dingliche Rechte, Bereinigung siehe Grundbuch
 
@@ -289,6 +290,10 @@ Enteignung
 - – VO zum Enteignungsgesetz (EntV) 470.111
 
 Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder, G 140.520
+
+Entwicklungsschwerpunkte
+
+- – Mitfinanzierung (MESP), VO 311.111
 
 Epidemien
 
@@ -345,8 +350,7 @@ Feiertage siehe Ruhetagsgesetz
 Feuerschutz
 
 - – Feuerschutzgesetz (FSG) 530.110
-
-Feuerschutzverordnung (FSV) 530.111
+- – Feuerschutzverordnung (FSV) 530.111
 
 Feuerversicherung
 
@@ -378,10 +382,10 @@ Fischerei
 - – Kantonales Fischereigesetz (KFG) 771.110
 - – Fischerei im Vierwaldstättersee
   - – Ausführungsbestimmungen 772.112
-    - – Interkantonale Vereinbarung 772.111.1
+  - – Interkantonale Vereinbarung 772.111.1
 - – Fischerei im Zugersee
   - – Ausführungsbestimmungen 772.311
-    - – Konkordat, KRB 772.310
+  - – Konkordat, KRB 772.310
   - – Konkordat 772.310.1
 - – Fischerei im Zürichsee, Linthkanal und Walensee
   - – Ausführungsbestimmungen 772.422, 772.423
@@ -452,18 +456,22 @@ Gemeindeschreiber, Prüfung und Wahl, Reglement 152.113
 
 Geoinformation
 
-- – Gebühren und Nutzungsmodalitäten im Bereich der Geoinformation (GebGeoi), VO 214.112
+- – Gebühren und Nutzungsmodalitäten im Bereich der Geoinformation (Geb-Geoi), VO 214.112
 - – Kantonales Geoinformationsgesetz (KGeoiG) 214.110
 - – VOzKGeoiG (KGeoiV) 214.111
+
+Gerichte
+
+- – Besoldung, G 140.500
 
 Geschäftsordnung
 
 - – für den Kantonsrat (GOKR) 142.110
 - – für den Regierungsrat 143.112
 
-Gesundheitspflege, Weisungen 614.111
-
 # Alphabetisches Register
+
+Gesundheitspflege, Weisungen 614.111
 
 Gesundheitsgesetz (GesG) 571.110
 
@@ -547,8 +555,6 @@ Hochschule für Heilpädagogik Zürich
 
 Hochschule Rapperswil
 
-- – Entschädigung der Mitglieder des Technikumsrates, VO 631.131
-- – Organisation und Verfahren der Rekurskommission, VO 631.132
 - – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB 631.130
 - – Vereinbarung über die OST, Ostschweizer Fachhochschule 631.130.1
 
@@ -653,7 +659,7 @@ Krankenversicherung
 - – EGzBG über die Krankenversicherung, KRB 361.110
 - – Kostenübernahme bei ausserkantonaler stationärer Spitalbehandlung, VO 361.411
 - – Pflegefinanzierungsverordnung 361.511
-- – Kostenübernahme bei elektiven Eingriffen, VO 361.211
+- – Kostenübernahme bei elektiven Eingriffen VO 361.211
 - – VVzEGzBG über die Krankenversicherung 361.111
 - – Zulassung von Leistungserbringern, Einschränkung, VVzVO 572.211
 
@@ -733,6 +739,10 @@ Luftseilbahnen und Skilifte
 
 # M
 
+Magistratspersonen
+
+- – Rechtsstellung der Mitglieder des Regierungsrates und der kantonalen Gerichte (MaG), G 140.500
+
 Mass siehe Messgesetz
 
 Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
@@ -748,12 +758,12 @@ Maturitätsprüfungen, Reglement 624.113
 
 Mediation im Jugendstrafverfahren (VMJV), VO 233.611
 
+# Alphabetisches Register
+
 Medizin, hochspezialisierte
 
 - – Interkantonale Vereinbarung (IVHSM), KRB 574.310
 - – Interkantonale Vereinbarung (IVHSM) 574.310.1
-
-# Alphabetisches Register
 
 Melioration der Linthebene in den Kantonen Schwyz und St. Gallen
 
@@ -791,6 +801,8 @@ Nationalbank, Beteiligung, KRB 320.110
 
 Nationalstrassen, EGzNSG 441.110
 
+# Alphabetisches Register
+
 Natur- und Landschaftsschutz
 
 - – Abgeltungen und Bewirtschaftungsbeiträge, VO 721.111
@@ -800,14 +812,11 @@ Natur- und Landschaftsschutz
   - – Bätzimatt 722.114
   - – Frauenwinkel 722.111
   - – Hopfräben 722.315
-  - – Ibergeregg 722.314
-
-# Alphabetisches Register
-
-- – Moorlandschaft Rothenthurm 722.311
-- – Nuoler Ried 722.113
-- – Sägel und Schutt sowie Lauerzersee 722.211
-- – Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig 722.313
+    - – Ibergeregg 722.314
+    - – Moorlandschaft Rothenthurm 722.311
+    - – Nuoler Ried 722.113
+    - – Sägel und Schutt sowie Lauerzersee 722.211
+  - – Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig 722.313
 
 Normalarbeitsvertrag
 
@@ -842,14 +851,14 @@ Obligationenrecht, EGzOR 217.110
 
 Opfer von Straftaten, Hilfe, VVzBG 381.111
 
+# Alphabetisches Register
+
 Ordnungsbussen
 
 - – Kantonales Ordnungsbussengesetz (KOBG) 233.210
 - – VVzKOBG (KOBV) 233.211
 
 Organisation des Regierungsrates und der kantonalen Verwaltung, Regierungs- und Verwaltungsorganisationsgesetz (RVOG) 143.110
-
-# Alphabetisches Register
 
 # P
 
@@ -886,7 +895,9 @@ Pflegefinanzierungsverordnung 361.511
 Planungsrecht
 
 - – Planungs- und Baugesetz (PBG) 400.100
-- – VVzPBG (PBV) 400.111
+- – Planungs- und Bauverordnung (PBV) 400.111
+
+# Alphabetisches Register
 
 Polizei
 
@@ -900,8 +911,6 @@ Polizeiliche Zusammenarbeit in der Zentralschweiz
 - – Polizeikonkordat, KRB 520.250
 - – Polizeikonkordat 520.250.1
 
-# Alphabetisches Register
-
 Primarlehrer siehe Lehrpersonen
 
 Private Volksschulen, Weisungen zur Führung 618.111
@@ -909,7 +918,7 @@ Private Volksschulen, Weisungen zur Führung 618.111
 Psychiatrische Klinik Oberwil-Zug
 
 - – Psychiatriekonkordat, KRB 574.210
-- – Psychiatriekonkordat 574.210.1
+- – Psychiatriekonkordat, 574.210.1
 
 # Q
 
@@ -926,10 +935,9 @@ Rechtsanwälte siehe Anwälte
 
 Regierungsrat
 
-- – Besoldung, G 140.510
+- – Besoldung, G 140.500
 - – Geschäftsordnung 143.112
 - – Organisation (RVOG), G 143.110
-- – Ruhegehälter, G 143.310
 
 Register über die Gesundheitsfachpersonen NAREG, VO 620.111
 
@@ -938,6 +946,8 @@ Reisenden- und Marktgewerbe, EGzOR 217.110
 Reisepässe siehe Ausweisverordnung
 
 Richter, nebenamtliche, Entschädigung, G 140.520
+
+# Alphabetisches Register
 
 Riemenstaldnerbach
 
@@ -949,10 +959,6 @@ Rohrleitungsgesetz, EGzRLG 420.310
 Rothenthurm
 
 - – Moorlandschaft, Schutzverordnung 722.311
-
-# Alphabetisches Register
-
-Ruhegehälter der Regierungsräte, G 143.310
 
 Ruhetagsgesetz 545.110
 
@@ -993,13 +999,13 @@ Schulkoordination
 - – Konkordat, KRB 611.110
 - – Konkordat 611.110.1
 
+# Alphabetisches Register
+
 Schulreglement über die Rechte und Pflichten der Lehrpersonen und Schülerinnen und Schüler an der Volksschule (Schulreglement) 611.212
 
 Schulsport siehe Turnen und Sport
 
 Schwantenau, Roblosen, Breitried usw., Schutzverordnung 722.313
-
-# Alphabetisches Register
 
 Schwarzarbeit, KVVzBG 351.411
 
@@ -1045,18 +1051,18 @@ Spielbankenabgabe, kantonale, VO 172.611
 
 Spitalgesetz (SpitG) 574.110
 
+# Alphabetisches Register
+
 Sport siehe Turnen und Sport
 
 Staatsanwaltschaft, Organisation (VOSta), VO 231.111
 
 Staatspersonal siehe Personal und Besoldung, Dienstverhältnis
 
-# Alphabetisches Register
-
 Steuern
 
 - – Anrechnung ausländischer Quellensteuern (KVStA), Kantonale VO 171.311
-- – Direkte Bundessteuer, KVVzBG 171.111
+- – Direkte Bundessteuer (VVDBG), KVVzBG 171.111
 - – Grundstückgewinnsteuerverordnung (GGStV) 172.213
 - – Grundstückschätzungen, landwirtschaftliche (LSchätzG), G 172.220
 - – Grundstückschätzungen, nichtlandwirtschaftliche, G 172.230
@@ -1067,7 +1073,7 @@ Steuern
 - – Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika (KRV-USA), VO 171.411
 - – Schiffsabgaben, G 784.100
 - – Steuerabkommen, Ausschluss, Konkordate 172.410, 172.410.1, 172.411
-- – Steuerbezugsverordnung 172.212
+- – Steuerbezugsverordnung (BezV) 172.212
 - – Steuergesetz (StG) 172.200
 - – Steuergesetz (VVStG), VVzStG 172.211
 - – Verrechnungssteuer (KVStV), KVVzBG 171.211
@@ -1091,6 +1097,8 @@ Strafvollzug
 
 Strandboden, VO 454.110
 
+# Alphabetisches Register
+
 Strassen
 
 - – Strassengesetz (StraG) 442.110
@@ -1100,8 +1108,6 @@ Strassen
 Strassenverkehr, EGzSVG 782.110
 
 - – siehe auch Motorfahrzeuge
-
-# Alphabetisches Register
 
 Stromversorgung, EGzStromVG 420.410
 
@@ -1119,10 +1125,10 @@ Südostbahn
 
 Technikum Rapperswil
 
-- – Entschädigung der Mitglieder des Technikumsrates, VO 631.131
-- – Organisation und Verfahren der Rekurskommission, VO 631.132
 - – Vereinbarung über den Beitritt zur OST, Ostschweizer Fachhochschule, KRB 631.130
 - – Vereinbarung über die OST, Ostschweizer Fachhochschule 631.130.1
+
+Transparenzgesetz (TPG) 140.700
 
 Tuberkulose, KVVzBG 571.211
 
@@ -1139,6 +1145,8 @@ Umweltagentur, interkantonale
 - – Vereinbarung über die Gründung, KRB 711.510
 - – Vereinbarung über die Gründung 711.510.1
 
+# Alphabetisches Register
+
 Umweltschutz
 
 - – EGzUSG 711.110
@@ -1148,9 +1156,7 @@ Unfallverhütung nach Unfallversicherungsgesetz, KVVzBG 351.111
 
 Unglücksfälle siehe Katastrophenhilfe
 
-# Alphabetisches Register
-
-Universitätsvereinbarung, interkantonale
+Universitätsvereinbarung, interkantonale (IUV)
 
 - – Vereinbarung, KRB 632.110
 - – Vereinbarung 632.110.1
@@ -1189,12 +1195,12 @@ Veterinär
 - – Veterinärgesetz (VetG) 312.420
 - – Veterinärverordnung (VetV) 312.421
 
+# Alphabetisches Register
+
 ViCLAS-Konkordat
 
 - – Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten, KRB 520.240
 - – Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten 520.240.1
-
-# Alphabetisches Register
 
 Vierwaldstättersee
 
@@ -1234,20 +1240,20 @@ Wanderwege siehe Fuss- und Wanderwege
 
 Wappen des Standes Schwyz, Festlegung der Grösse, RRB 100.111
 
+# Alphabetisches Register
+
 Wasserrecht
 
 - – Wasserrechtsgesetz (KWRG) 451.100
 - – Wasserverordnung 451.111
 
-# Alphabetisches Register
-
 Wasserrechtskonzessionen
 
 - – Bezirk Höfe, Sihl bei Schindellegi 452.710, 452.710.1
 - – Camenzind + Co. AG, Gersau 452.650, 452.650.1
-- – Elektrizitätswerk des Bezirks Schwyz 452.320, 452.410 – 452.520.1
+- – Elektrizitätswerk des Bezirks Schwyz 452.320, 452.410-452.520.1
 - – Elektrizitätswerk Schwyz (EWS) 452.610, 452.610.1
-- – Etzelwerk 452.110 – 452.240
+- – Etzelwerk 452.110-452.240
 - – Kleinwasserkraftwerk Schöngarn GmbH, Cham 452.660, 452.660.1
 - – Kollektivgesellschaft Grotzenmühle, Einsiedeln 452.660, 452.660.1
 - – Kraftwerk Feusisberg AG, Sihl oberhalb Schindellegi 452.910, 452.910.1
@@ -1281,11 +1287,11 @@ Wohnverhältnisse in Berggebieten, Verbesserung, G 390.300
 
 Wohnwagen siehe Planungs- und Baugesetz, Zeltplätze
 
+# Alphabetisches Register
+
 # Z
 
 Zeltplätze, Errichtung und Betrieb, G 543.110
-
-# Alphabetisches Register
 
 Zentralschweizer BVG- und Stiftungsaufsicht
 
