@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Ordinanza dell'UFAB del 27 gennaio 2004 concernente i limiti dei costi e gli importi dei mutui per gli oggetti locativi o in proprietà"
 lang: "it"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20201215/it/xml/fedlex-data-admin-ch-eli-cc-2004-60-20201215-it-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2004-60-20230201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFAB<br>concernente i limiti dei costi e gli importi dei mutui<br>per gli oggetti locativi o in proprietà
 
-del 27 gennaio 2004 (Stato 15 dicembre 2020)
+del 27 gennaio 2004 (Stato 1° febbraio 2023)
 
 L’Ufficio federale delle abitazioni (UFAB),
 
@@ -33,42 +33,42 @@ La cucina e il bagno non sono presi in considerazione nel calcolo del numero di 
 
 ###### Art. 3 Limiti dei costi per le abitazioni locative
 
-<sup>1</sup> Per i mutui diretti, i mutui di fondi di rotazione e le fideiussioni accordati per la costruzione di abitazioni locative nuove o per il rinnovo di abitazioni locative esistenti, i costi d’impianto o di rinnovo computabili non possono superare i livelli seguenti secondo la graduatoria:
+Per i mutui diretti, i mutui di fondi di rotazione e le fideiussioni accordati per la costruzione di abitazioni locative nuove o per il rinnovo di abitazioni locative esistenti, i costi d’impianto o di rinnovo computabili non possono superare i livelli seguenti secondo la graduatoria:
 
 | Dimensioni dell’abitazione | Livello I | Livello II | Livello III | Livello IV | Livello V | Livello VI |
 |---|---|---|---|---|---|---|
-| Abitazione di 1 vano | 180 000 | 195 000 | 210 000 | 225 000 | 255 000 | 280 000 |
-| Abitazione di 2 vani | 240 000 | 265 000 | 280 000 | 300 000 | 340 000 | 380 000 |
-| Abitazione di 3 vani | 305 000 | 335 000 | 360 000 | 380 000 | 435 000 | 480 000 |
-| Abitazione di 4 vani | 380 000 | 420 000 | 450 000 | 475 000 | 540 000 | 600 000 |
-| Abitazione di 5 vani | 450 000 | 495 000 | 530 000 | 565 000 | 640 000 | 715 000 |
-| Abitazione di 6 vani | 515 000 | 565 000 | 605 000 | 640 000 | 730 000 | 810 000 |
-| Abitazione di 7 vani | 625 000 | 690 000 | 735 000 | 780 000 | 890 000 | 990 000 .[^2] |
+| Abitazione di 1 vano | 195 000 | 215 000 | 230 000 | 245 000 | 280 000 | 315 000 |
+| Abitazione di 2 vani | 260 000 | 285 000 | 305 000 | 325 000 | 375 000 | 425 000 |
+| Abitazione di 3 vani | 330 000 | 365 000 | 390 000 | 420 000 | 480 000 | 540 000 |
+| Abitazione di 4 vani | 415 000 | 455 000 | 490 000 | 525 000 | 600 000 | 675 000 |
+| Abitazione di 5 vani | 495 000 | 540 000 | 580 000 | 620 000 | 715 000 | 805 000 |
+| Abitazione di 6 vani | 560 000 | 615 000 | 660 000 | 710 000 | 815 000 | 915 000 |
+| Abitazione di 7 vani | 680 000 | 750 000 | 805 000 | 860 000 | 990 000 | 1 110 000.[^2] |
 
 <sup>2</sup> Entro i limiti dei costi fissati al capoverso 1, la pigione ottenibile per abitazioni comparabili nella rispettiva ubicazione è determinante per il riconoscimento dei costi.
 
 ###### Art. 4[^3] Limiti dei costi per oggetti in proprietà
 
-<sup>1</sup> Per i mutui diretti e i mutui di fondi di rotazione accordati per l’acquisto di abitazioni in proprietà per piani, i costi d’impianto computabili non possono superare i livelli seguenti secondo la graduatoria:
+<sup>1</sup> Per i mutui diretti e i mutui di fondi di rotazione accordati per l’acquisto di abita-zioni in proprietà per piani, i costi d’impianto computabili non possono superare i livelli seguenti secondo la graduatoria:
 
 | Dimensioni dell’abitazione | Livello I | Livello II | Livello III | Livello IV | Livello V | Livello VI |
 |---|---|---|---|---|---|---|
-| Abitazione di 2 vani | 270 000 | 300 000 | 325 000 | 345 000 | 395 000 | 440 000 |
-| Abitazione di 3 vani | 345 000 | 385 000 | 415 000 | 440 000 | 505 000 | 560 000 |
-| Abitazione di 4 vani | 430 000 | 480 000 | 520 000 | 550 000 | 630 000 | 700 000 |
-| Abitazione di 5 vani | 515 000 | 570 000 | 620 000 | 655 000 | 745 000 | 830 000 |
-| Abitazione di 6 vani | 585 000 | 645 000 | 705 000 | 745 000 | 850 000 | 945 000 |
-| Abitazione di 7 vani | 710 000 | 785 000 | 855 000 | 905 000 | 1 035 000 | 1 150 000.[^4] |
+| Abitazione di 2 vani | 340 000 | 370 000 | 400 000 | 425 000 | 490 000 | 550 000 |
+| Abitazione di 3 vani | 440 000 | 480 000 | 515 000 | 550 000 | 635 000 | 715 000 |
+| Abitazione di 4 vani | 550 000 | 605 000 | 650 000 | 695 000 | 805 000 | 900 000 |
+| Abitazione di 5 vani | 660 000 | 725 000 | 780 000 | 835 000 | 960 000 | 1 080 000 |
+| Abitazione di 6 vani | 755 000 | 830 000 | 895 000 | 955 000 | 1 100 000 | 1 235 000 |
+| Abitazione di 7 vani | 915 000 | 1 005 000 | 1 080 000 | 1 155 000 | 1 330 000 | 1 495 000.[^4] |
 
-<sup>2</sup> Per i mutui dirett i e i mutui di fondi di rotazione accordati per le case a schiera e le case unifamiliari, i costi d’impianto computabili non possono superare i livelli seguenti secondo la graduatoria:
+<sup>2</sup> Per i mutui diretti e i mutui di fondi di rotazione accordati per le case a schiera e le case unifamiliari, i costi d’impianto computabili non possono superare i livelli seguenti secondo la graduatoria:
 
 | Dimensioni dell’abitazione | Livello I | Livello II | Livello III | Livello IV | Livello V | Livello VI |
 |---|---|---|---|---|---|---|
-| Abitazione di 3 vani | 485 000 | 505 000 | 540 000 | 570 000 | 615 000 | 685 000 |
-| Abitazione di 4 vani | 600 000 | 630 000 | 675 000 | 710 000 | 765 000 | 850 000 |
-| Abitazione di 5 vani | 715 000 | 745 000 | 795 000 | 845 000 | 910 000 | 1 010 000 |
-| Abitazione di 6 vani | 815 000 | 850 000 | 910 000 | 960 000 | 1 040 000 | 1 155 000 |
-| Abitazione di 7 vani | 990 000 | 1 030 000 | 1 105 000 | 1 100 000 | 1 260 000 | 1 400 000.[^5] |
+| Abitazione di 3 vani | 605 000 | 640 000 | 675 000 | 720 000 | 780 000 | 875 000 |
+| Abitazione di 4 vani | 760 000 | 800 000 | 850 000 | 905 000 | 980 000 | 1 100 000 |
+| Abitazione di 5 vani | 910 000 | 960 000 | 1 015 000 | 1 080 000 | 1 170 000 | 1 315 000 |
+| Abitazione di 6 vani | 1 045 000 | 1 105 000 | 1 170 000 | 1 245 000 | 1 350 000 | 1 515 000 |
+| Abitazione di 7 vani | 1 265 000 | 1 335 000 | 1 410 000 | 1 505 000 | 1 630 000 | 1 830 000.[^5] |
 
 <sup>3</sup>
 
@@ -86,10 +86,10 @@ In caso di acquisto di un oggetto in proprietà di più di cinque anni, i limiti
 
 |  | Livello I + II | Livello III + IV | Livello V + VI |
 |---|---|---|---|
-| Garage o parcheggio in un’autorimessa o area di stazionamento al chiuso per 10 velocipedi | 34 000 | 38 000 | 42 000 |
-| Parcheggio coperto o area di stazionamento <br>coperta per 10 velocipedi | 19 000 | 21 000 | 23 000 |
-| Parcheggio o area di stazionamento per 10 velocipedi all’aperto | 12 000 | 13 000 | 14 000 |
-| Locale secondario | 22 000 | 23 000 | 24 000.[^6] |
+| Garage o parcheggio in un’autorimessa o area di stazionamento al chiuso per 10 velocipedi | 37 000 | 42 000 | 46 000 |
+| Parcheggio coperto o area di stazionamento coperta per 10 velocipedi | 21 000 | 23 000 | 25 000 |
+| Parcheggio o area di stazionamento per 10 velocipedi all’aperto | 13 000 | 14 000 | 15 000 |
+| Locale secondario | 26 000 | 27 000 | 29 000.[^6] |
 
 <sup>2</sup> Di regola, i costi d’impianto computabili per le abitazioni locative corrispondono ai costi di un garage, di un posteggio in un’autorimessa, di un parcheggio coperto o di un parcheggio all’aperto per ogni abitazione e a un locale secondario per tre appartamenti. Se l’offerta differisce eccessivamente da questa norma, essa deve essere ritirata dal progetto con la motivazione che si tratta di abitazioni in proprietà per piani ed essere finanziata separatamente.
 
@@ -141,10 +141,10 @@ I limiti dei costi fissati agli articoli 3 e 4 sono aumentati nella misura del 1
 La presente ordinanza entra in vigore il 1° febbraio 2004.
 
 [^1]: RS 842
-[^2]: Nuovo testo giusta il n. I dell’O dell’UFAB del 12 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5163).
+[^2]: Nuovo testo giusta il n. I dell’O dell’UFAB del 20 dic. 2022, in vigore dal 1° feb. 20203 (RU 2023 4).
 [^3]: Nuovo testo giusta il n. I dell’O dell’UFAB del 27 feb. 2007, in vigore dal 1° mar. 2007 (RU 2007 679).
-[^4]: Nuovo testo giusta il n. I dell’O dell’UFAB del 12 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5163).
-[^5]: Nuovo testo giusta il n. I dell’O dell’UFAB del 12 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5163).
-[^6]: Nuovo testo giusta il n. I dell’O dell’UFAB del 12 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5163).
+[^4]: Nuovo testo giusta il n. I dell’O dell’UFAB del 20 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 4).
+[^5]: Nuovo testo giusta il n. I dell’O dell’UFAB del 20 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 4).
+[^6]: Nuovo testo giusta il n. I dell’O dell’UFAB del 20 dic. 2022, in vigore dal 1° feb. 2023 (RU 2023 4).
 [^7]: Nuovo testo giusta il n. I dell’O dell’UFAB del 9 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6147).
 [^8]: Nuovo testo giusta il n. I dell’O dell’UFAB del 14 gen. 2014, in vigore dal 1° feb. 2014 (RU 2014 197).
