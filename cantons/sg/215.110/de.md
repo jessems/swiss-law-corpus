@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.110"
 title: "Aufnahmereglement der Mittelschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/2989/show_as_json"
+version: "2023-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/3430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17024"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Aufnahmereglement der Mittelschulen\*
 
-vom 25.06.2011 (Stand 01.08.2020)
+vom 25.06.2011 (Stand 01.02.2023)
 
 Der Erziehungsrat des Kantons St.Gallen
 
@@ -30,7 +30,7 @@ als Reglement:[^2]
 <sup>1</sup> Dieser Erlass regelt:
 
 - a)\* die Aufnahme in die erste Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule;
-- b)\* den Übertritt in eine höhere Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule.
+- b)\* den Übertritt in eine andere Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule.
 
 ###### Art. 2 Zeitpunkt
 
@@ -67,7 +67,7 @@ als Reglement:[^2]
 <sup>1</sup> Zur Prüfung zugelassen wird, wer im Zeitpunkt der Aufnahme:
 
 - a) in das Gymnasium die zweite Klasse der Oberstufe der Volksschule absolviert und höchstens das 17. Altersjahr erfüllt hat. Für die Aufnahme in das Schwerpunktfach Musik wird der Besuch von drei Semestern Instrumentalunterricht während der Oberstufe vorausgesetzt. Für die Aufnahme in das Schwerpunktfach Latein wird der Besuch von wenigstens drei Semestern Lateinunterricht während der Oberstufe vorausgesetzt;
-- b)\* in die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule die dritte Klasse der Oberstufe der Volksschule absolviert und höchstens das 18. Altersjahr erfüllt hat. Für die Aufnahme in das Schwerpunktfach Musik wird der Besuch von fünf Semestern Instrumentalunterricht während der Oberstufe vorausgesetzt.
+- b)\* in die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule die dritte Klasse der Oberstufe der Volksschule absolviert und höchstens das 18. Altersjahr erfüllt hat.
 
 <sup>2</sup> Für die Aufnahme oder den Übertritt in ein höheres Schuljahr gilt das entsprechend höhere Altersjahr.
 
@@ -291,13 +291,15 @@ als Reglement:[^2]
 
 <sup>2</sup> Der Wechsel kann von der Rektorin oder dem Rektor abgelehnt werden, wenn die Bildung ausgeglichener Klassen beeinträchtigt wird.
 
-# (3.) III. Übertritt in eine höhere Klasse
+# (3.) III. Übertritt\*
 
 ###### Art. 31 Staatliche st.gallische Mittelschulen
 
 <sup>1</sup> Wer eine staatliche st.gallische Mittelschule besucht, kann prüfungsfrei in den gleichen Ausbildungsgang einer anderen staatlichen st.gallischen Mittelschule übertreten, wenn sachliche Gründe für einen Übertritt vorliegen und die Bildung ausgeglichener Klassen nicht beeinträchtigt wird.
 
-<sup>2</sup> Wer ein staatliches st.gallisches Gymnasium besucht, wird auf Gesuch hin von der Rektorin oder dem Rektor in die geeignete Klasse der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule eingeteilt. Die Aufnahme erfolgt auf eine Probezeit von einem Semester.\*
+<sup>2</sup> Wer eine staatliche st.gallische Mittelschule besucht, kann in begründeten Fällen auf Gesuch hin in die geeignete Klasse eines anderen Ausbildungsgangs einer staatlichen st.gallischen Mittelschule eingeteilt werden. Die Aufnahme erfolgt auf eine Probezeit von einem Semester.\*
+
+<sup>2<sup>bis</sup></sup> Zuständig für die Beurteilung des Gesuchs nach Abs. 2 dieser Bestimmung ist die Rektorin oder der Rektor derjenigen staatlichen st.gallischen Mittelschule, an die der Übertritt erfolgen soll.\*
 
 <sup>3</sup> Verfügungen über Promotion und Disziplinarmassnahmen bleiben gültig.
 
@@ -348,11 +350,13 @@ nGS 46–104
 | Erlasstitel | geändert | 2020-041 | 18.03.2020 | 01.08.2020 |
 | Art. 1, Abs. 1, a) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 1, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 1, Abs. 1, b) | geändert | 2022-068 | 16.11.2022 | 01.02.2023 |
 | Art. 3 | geändert | 47–71 | 15.02.2012 | *keine Angabe* |
 | Art. 3, Abs. 3 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 3, Abs. 3, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 4, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 5, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 5, Abs. 1, b) | geändert | 2022-068 | 16.11.2022 | 01.02.2023 |
 | Art. 9a | eingefügt | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 10, Abs. 1, a) | geändert | 2020-041 | 18.03.2020 | 01.08.2020 |
 | Art. 10, Abs. 1, b) | geändert | 2020-041 | 18.03.2020 | 01.08.2020 |
@@ -379,7 +383,10 @@ nGS 46–104
 | Art. 29, Abs. 1, b) | geändert | 2014-048 | 14.03.2014 | 01.04.2014 |
 | Art. 29, Abs. 2 | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
 | Art. 29, Abs. 3 | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
+| Gliederungstitel 3. | geändert | 2022-068 | 16.11.2022 | 01.02.2023 |
 | Art. 31, Abs. 2 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 31, Abs. 2 | geändert | 2022-068 | 16.11.2022 | 01.02.2023 |
+| Art. 31, Abs. 2<sup>bis</sup> | eingefügt | 2022-068 | 16.11.2022 | 01.02.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -421,6 +428,11 @@ nGS 46–104
 | 18.03.2020 | 01.08.2020 | Art. 19, Abs. 1, a) | geändert | 2020-041 |
 | 18.03.2020 | 01.08.2020 | Art. 23, Abs. 1 | geändert | 2020-041 |
 | 18.03.2020 | 01.08.2020 | Art. 25, Abs. 3 | eingefügt | 2020-041 |
+| 16.11.2022 | 01.02.2023 | Art. 1, Abs. 1, b) | geändert | 2022-068 |
+| 16.11.2022 | 01.02.2023 | Art. 5, Abs. 1, b) | geändert | 2022-068 |
+| 16.11.2022 | 01.02.2023 | Gliederungstitel 3. | geändert | 2022-068 |
+| 16.11.2022 | 01.02.2023 | Art. 31, Abs. 2 | geändert | 2022-068 |
+| 16.11.2022 | 01.02.2023 | Art. 31, Abs. 2<sup>bis</sup> | eingefügt | 2022-068 |
 
 [^1]: sGS 215.1.
 [^2]: Veröffentlicht im Amtlichen Schulblatt am 15. Oktober 2011, Nr. 10, und im Amtsblatt am 3. Oktober 2011, ABl 2011, 2513; in Vollzug ab 1. August 2011.
