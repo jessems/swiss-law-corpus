@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2339/show_as_json"
+version: "2023-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV A/21/1
 
 Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.07.2022)
+Vom 24.01.1991 (Stand 01.02.2023)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1458,11 +1458,11 @@ Das Präsidium des kantonalen Kirchenrates entscheidet, ob die Disziplinarbehör
 
 ###### Art. 209 Baufonds
 
-<sup>1</sup> Die Evangelisch-Reformierte Landeskirche unterhält einen Fonds zum Zweck der Mitfinanzierung von Bauvorhaben der Kirchgemeinden und der Landeskirche. \*
+<sup>1</sup> Die Evangelisch-Reformierte Landeskirche unterhält einen Fonds zum Zweck der Mitfinanzierung von Bauvorhaben der Kirchgemeinden. \*
 
-<sup>2</sup> Dieser Fonds wird gespiesen durch Beiträge gemäss Artikel 204 Buchstabe b. \*
+<sup>2</sup> Dieser Fonds wird gespiesen durch Steuerbeiträge der Kirchgemeinden gemäss Artikel 204 Buchstabe b. \*
 
-<sup>3</sup> Die Bedingungen für Zahlungen aus dem Fonds sind in einer Verordnung festgelegt.
+<sup>3</sup> Die Synode regelt die Bedingungen für Leistungen aus dem Fonds und das Gesuchverfahren in einer Verordnung. \*
 
 ## 2.2. Organe der Evangelisch-Reformierten Landeskirche
 
@@ -1955,6 +1955,9 @@ SBE IV/6 415
 | 03.06.2021 | 03.06.2021 | Art. 223 | aufgehoben | SBE 2021 23 |
 | 09.06.2022 | 01.07.2022 | Art. 45 Abs. 1, a. | geändert | SBE 2022 42 |
 | 09.06.2022 | 01.07.2022 | Art. 47 Abs. 1 | geändert | SBE 2022 42 |
+| 10.11.2022 | 01.02.2023 | Art. 209 Abs. 1 | geändert | SBE 2023 15 |
+| 10.11.2022 | 01.02.2023 | Art. 209 Abs. 2 | geändert | SBE 2023 15 |
+| 10.11.2022 | 01.02.2023 | Art. 209 Abs. 3 | geändert | SBE 2023 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2182,7 +2185,10 @@ SBE IV/6 415
 | Art. 208 | 11.11.2004 | 11.11.2004 | aufgehoben | - |
 | Art. 208a | 14.11.2013 | 01.01.2014 | eingefügt | SBE 2014 60 |
 | Art. 209 Abs. 1 | 31.05.2007 | 31.05.2007 | geändert | - |
+| Art. 209 Abs. 1 | 10.11.2022 | 01.02.2023 | geändert | SBE 2023 15 |
 | Art. 209 Abs. 2 | 14.11.2013 | 01.01.2014 | geändert | SBE 2014 60 |
+| Art. 209 Abs. 2 | 10.11.2022 | 01.02.2023 | geändert | SBE 2023 15 |
+| Art. 209 Abs. 3 | 10.11.2022 | 01.02.2023 | geändert | SBE 2023 15 |
 | Art. 216 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 216 Abs. 1, a. | 24.05.2006 | 24.05.2006 | geändert | - |
 | Art. 216 Abs. 1, b. | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
