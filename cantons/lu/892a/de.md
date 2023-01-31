@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892a/versions/3675/show_as_json"
+version: "2023-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892a/versions/4028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "lexwork"
 ---
@@ -15,11 +15,13 @@ Sozialhilfeverordnung
 
 (SHV)
 
-vom 24.11.2015 (Stand 01.01.2021)
+vom 24.11.2015 (Stand 01.02.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 18 Absatz 2, 30 Absatz 1, 31 Absätze 1 und 2, 32 und 45 Unterabsatz d des Sozialhilfegesetzes vom 16. März 2015[^1] und 110 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^2], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 6 Absatz 1, 18 Absatz 2, 30 Absatz 1, 31 Absätze 1 und 2, 32, 43 Absatz 4, 43b Absatz 4 und 46 Absatz 5 des Sozialhilfegesetzes vom 16. März 2015[^1] und 110 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^2],
+
+auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
 beschliesst:
 
@@ -37,9 +39,31 @@ beschliesst:
 
 <sup>2</sup> Zivilrechtlicher Wohnsitz im Sinn dieser Verordnung ist der Wohnsitz nach den Bestimmungen des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^6] (ZGB).
 
-###### § 3 Zuständige Dienststelle
+###### § 2a \* Fachliche Anforderungen an die Leistungserbringer
 
-<sup>1</sup> Die Dienststelle Soziales und Gesellschaft ist die für die Sozialhilfe des Kantons zuständige Dienststelle, soweit der Regierungsrat keine andere Dienststelle bezeichnet. \*
+<sup>1</sup> Der Sozialdienst muss im jeweiligen Fachbereich über mindestens eine fachlich geeignete Person verfügen.
+
+<sup>2</sup> Im Bereich der persönlichen und wirtschaftlichen Sozialhilfe sowie der Nothilfe gelten Personen als fachlich geeignet, die
+
+- a. über einen Fachhochschulabschluss in Sozialer Arbeit oder eine gleichwertige Ausbildung verfügen oder
+- b. zwischen dem 1. Januar 2012 und dem 31. Dezember 2022 während mindestens dreier Jahre in einem Sozialdienst tätig waren und während dieser Zeit mindestens 80 Lektionen fachliche Weiterbildung absolviert haben.
+
+<sup>3</sup> Im Bereich der Alimentenhilfen gelten Personen als fachlich geeignet, die
+
+- a. die Weiterbildung zur Alimentenfachperson abgeschlossen haben oder berufsbegleitend absolvieren oder
+- b. zwischen dem 1. Januar 2012 und dem 31. Dezember 2022 während mindestens dreier Jahre im Bereich der Alimentenhilfen tätig waren und während dieser Zeit mindestens 40 Lektionen fachliche Weiterbildung absolviert haben.
+
+###### § 3 Zuständigkeit und Koordination \*
+
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft ist für den Vollzug der Sozialhilfe, die dem Kanton übertragen ist, und für die Koordination der Sozialhilfe zuständig, soweit der Regierungsrat keine andere Dienststelle bezeichnet. \*
+
+<sup>2</sup> Die Koordination der Dienststelle Soziales und Gesellschaft umfasst insbesondere: \*
+
+- a. Förderung der inner- und interkantonalen Zusammenarbeit,
+- b. Information und Beratung der Gemeinden und Sozialdienste,
+- c. Herausgabe von Merkblättern, Vorlagen und Musterdokumenten.
+
+<sup>3</sup> Im Bereich der Alimentenhilfen kann die Dienststelle Soziales und Gesellschaft Weiterbildungen und Schulungen durchführen. \*
 
 ###### § 4 Gesuche
 
@@ -47,7 +71,7 @@ beschliesst:
 
 <sup>2</sup> Die hilfebedürftige Person hat das Gesuch um persönliche oder wirtschaftliche Sozialhilfe beim Sozialdienst ihres Unterstützungswohnsitzes zu stellen. Hat die hilfebedürftige Person keinen Unterstützungswohnsitz oder ist sie ausserhalb ihres Unterstützungswohnsitzes auf sofortige Hilfe angewiesen, ist das Gesuch beim Sozialdienst der Aufenthaltsgemeinde zu stellen.
 
-<sup>3</sup> Der unterhaltsberechtigte Ehegatte, der eingetragene Partner oder die eingetragene Partnerin und das unterhaltsberechtigte Kind haben das Gesuch um unentgeltliche Inkassohilfe beim Sozialdienst ihres zivilrechtlichen Wohnsitzes einzureichen. Das unterhaltsberechtigte Kind hat das Gesuch um Bevorschussung beim Sozialdienst seines zivilrechtlichen Wohnsitzes einzureichen.
+<sup>3</sup> Der unterhaltsberechtigte Ehegatte, der eingetragene Partner oder die eingetragene Partnerin und das unterhaltsberechtigte Kind haben das Gesuch um Inkassohilfe beim Sozialdienst ihres zivilrechtlichen Wohnsitzes, in grenzüberschreitenden Fällen bei der vom Kanton bezeichneten Fachstelle, einzureichen. Das unterhaltsberechtigte Kind hat das Gesuch um Bevorschussung beim Sozialdienst seines zivilrechtlichen Wohnsitzes einzureichen. \*
 
 <sup>4</sup> Das Gesundheits- und Sozialdepartement, die Einwohnergemeinden und andere zuständige Stellen können für die Entgegennahme der Gesuche andere öffentliche oder private Stellen als zuständig bezeichnen.
 
@@ -231,13 +255,18 @@ beschliesst:
 
 ## 4.1 Inkassohilfe
 
-###### § 27
+###### § 27 \* …
 
-<sup>1</sup> Die unentgeltliche Inkassohilfe wird aufgrund einer Inkassovollmacht gewährt. Bei der Inkassohilfe zugunsten eines unterhaltsberechtigten Kindes ist die Vollmacht von diesem beziehungsweise seiner Vertretung zu unterzeichnen.
+###### § 27b \* Kostenbeteiligung berechtigte Person
 
-<sup>2</sup> Die Inkassovollmacht ermächtigt den Sozialdienst auch, beim Richter oder bei der Richterin die Anweisung an die Schuldner des unterhaltspflichtigen Elternteils (Art. 291 ZGB) oder des unterhaltspflichtigen Ehegatten (Art. 132 Abs. 1 und 177 ZGB) beziehungsweise des eingetragenen Partners oder der eingetragenen Partnerin (Art. 13 Abs. 3 Partnerschaftsgesetz vom 18. Juni 2004[^12]) und die Sicherstellung der Unterhaltsbeiträge (Art. 132 Abs. 2 und 292 ZGB) zu beantragen.
+<sup>1</sup> Die erforderlichen Mittel gemäss § 43b Absätze 2 und 3 des Sozialhilfegesetzes liegen vor, wenn das massgebende Einkommen gemäss § 46a des Sozialhilfegesetzes
 
-<sup>3</sup> Dem Gesuch um unentgeltliche Inkassohilfe sind der Rechtstitel gemäss § 28 und der Schriftenempfangsschein beizulegen.
+- a. von Alleinstehenden 120'000 Franken übersteigt oder
+- b. von Verheirateten oder in eingetragener Partnerschaft oder in einem stabilen Konkubinat lebenden Personen gesamthaft 180'000 Franken übersteigt.
+
+Bei minderjährigen Kindern ist das Einkommen des Elternteils, des Stiefelternteils, des eingetragenen Partners oder der eingetragenen Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in deren Haushalt das Kind lebt, zu berücksichtigen, bei volljährigen Kindern deren eigenes Einkommen.
+
+<sup>2</sup> Die Kostenbeteiligung für die Leistungen der Fachstelle beträgt pauschal 800 Franken für das ganze Jahr.
 
 ## 4.2 Bevorschussung
 
@@ -252,7 +281,7 @@ beschliesst:
 
 - a. rechtskräftige Scheidungs- und Trennungsurteile (Art. 133 Abs. 1 und 118 Abs. 2 ZGB),
 - b. Entscheide über gesetzliche Massnahmen im Eheschutzverfahren zugunsten von Kindern (Art. 173 Abs. 1 und 176 Abs. 3 ZGB),
-- c. Entscheide über vorsorgliche Massnahmen im Ehetrennungs- und Ehescheidungsverfahren (Art. 118 Abs. 2 ZGB und Art. 276 Abs. 1 Schweizerische Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008[^13]),
+- c. Entscheide über vorsorgliche Massnahmen im Ehetrennungs- und Ehescheidungsverfahren (Art. 118 Abs. 2 ZGB und Art. 276 Abs. 1 Schweizerische Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008[^12]),
 - d. Entscheide über vorsorgliche Massnahmen im Vaterschaftsverfahren (Art. 303 ZPO),
 - e. rechtskräftige Unterhaltsurteile (Art. 279 ZGB) oder Entscheide über vorsorgliche Massnahmen im Unterhaltsverfahren (Art. 303 ZPO).
 
@@ -274,7 +303,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss Steuergesetz vom 22. November 1999[^14]. \*
+<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss Steuergesetz vom 22. November 1999[^13]. \*
 
 <sup>4</sup> Weichen die tatsächlichen Verhältnisse bei der Einreichung des Gesuchs oder während der Bevorschussung um mehr als 15 Prozent vom massgebenden Einkommen gemäss der letzten Steuerveranlagung ab, werden die tatsächlichen Verhältnisse berücksichtigt.
 
@@ -317,9 +346,11 @@ beschliesst:
 - a. das wahrheitsgemäss ausgefüllte Gesuchsformular,
 - b. die Erklärung, wonach davon Kenntnis genommen wird, dass unrechtmässig erhaltene Vorschüsse zurückzuerstatten sind und dass gegebenenfalls Strafanzeige erstattet wird.
 
+## 4.3 Allgemeines \*
+
 ###### § 34 Verwendung eingehender Zahlungen
 
-<sup>1</sup> Die Verwendung eingehender Zahlungen richtet sich nach den Artikeln 85–87 des Schweizerischen Obligationenrechts vom 30. März 1911[^15].
+<sup>1</sup> Die Verwendung eingehender Zahlungen richtet sich nach den Artikeln 85–87 des Schweizerischen Obligationenrechts vom 30. März 1911[^14]. Vorbehalten bleibt Artikel 15 der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen vom 6. Dezember 2019[^15]. \*
 
 <sup>2</sup> Der Sozialdienst hat dem unterhaltsberechtigten Kind einen allfälligen Überschuss auszubezahlen.
 
@@ -335,7 +366,11 @@ beschliesst:
 
 ###### § 37 Übergangsbestimmung
 
-<sup>1</sup> Die Dienststelle Soziales und Gesellschaft hat der zuständigen Heimatgemeinde die Kosten für die wirtschaftliche Sozialhilfe, die dem Kanton vor dem 8. April 2018 in Rechnung gestellt werden (§ 62 Abs. 3 Sozialhilfegesetz), bis zum 30. Juni 2018 weiterzuverrechnen.
+<sup>1</sup> … \*
+
+###### § 37a \* Übergangsbestimmung zur Änderung vom 10. Januar 2023
+
+<sup>1</sup> Die Einwohnergemeinden haben die fachlichen Anforderungen an die Leistungserbringer gemäss § 2a bis spätestens am 1. September 2024 zu erfüllen.
 
 ###### § 38 Inkrafttreten
 
@@ -348,8 +383,17 @@ G 2015 273
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.11.2015 | 01.01.2016 | Erstfassung | G 2015 273 |
+| Ingress | 10.01.2023 | 01.02.2023 | geändert | G 2023-010 |
+| § 2a | 10.01.2023 | 01.02.2023 | eingefügt | G 2023-010 |
+| § 3 | 10.01.2023 | 01.02.2023 | Titel geändert | G 2023-010 |
 | § 3 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | G 2016-38 |
+| § 3 Abs. 1 | 10.01.2023 | 01.02.2023 | geändert | G 2023-010 |
+| § 3 Abs. 2 | 10.01.2023 | 01.02.2023 | eingefügt | G 2023-010 |
+| § 3 Abs. 3 | 10.01.2023 | 01.02.2023 | eingefügt | G 2023-010 |
+| § 4 Abs. 3 | 10.01.2023 | 01.02.2023 | geändert | G 2023-010 |
 | § 14 Abs. 2 | 24.11.2020 | 01.01.2021 | geändert | G 2020-091 |
+| § 27 | 10.01.2023 | 01.02.2023 | aufgehoben | G 2023-010 |
+| § 27b | 10.01.2023 | 01.02.2023 | eingefügt | G 2023-010 |
 | § 29 Abs. 1 | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
 | § 29 Abs. 1, b. | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
 | § 29 Abs. 1, c. | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
@@ -362,6 +406,10 @@ G 2015 273
 | § 32 Abs. 1, c. | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
 | § 32 Abs. 1, d. | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
 | § 32 Abs. 1, e. | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
+| Titel 4.3 | 10.01.2023 | 01.02.2023 | eingefügt | G 2023-010 |
+| § 34 Abs. 1 | 10.01.2023 | 01.02.2023 | geändert | G 2023-010 |
+| § 37 Abs. 1 | 10.01.2023 | 01.02.2023 | aufgehoben | G 2023-010 |
+| § 37a | 10.01.2023 | 01.02.2023 | eingefügt | G 2023-010 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -382,6 +430,19 @@ G 2015 273
 | 11.02.2020 | 01.03.2020 | § 32 Abs. 1, d. | geändert | G 2020-009 |
 | 11.02.2020 | 01.03.2020 | § 32 Abs. 1, e. | geändert | G 2020-009 |
 | 24.11.2020 | 01.01.2021 | § 14 Abs. 2 | geändert | G 2020-091 |
+| 10.01.2023 | 01.02.2023 | Ingress | geändert | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 2a | eingefügt | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 3 | Titel geändert | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 3 Abs. 1 | geändert | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 3 Abs. 2 | eingefügt | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 3 Abs. 3 | eingefügt | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 4 Abs. 3 | geändert | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 27 | aufgehoben | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 27b | eingefügt | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | Titel 4.3 | eingefügt | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 34 Abs. 1 | geändert | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 37 Abs. 1 | aufgehoben | G 2023-010 |
+| 10.01.2023 | 01.02.2023 | § 37a | eingefügt | G 2023-010 |
 
 [^1]: SRL Nr. 892
 [^2]: SRL Nr. 40
@@ -394,8 +455,8 @@ G 2015 273
 [^9]: SR 831.301
 [^10]: SRL Nr. 881
 [^11]: SR 101.
-[^12]: SR 211.231
-[^13]: SR 272
-[^14]: SRL Nr. 620
-[^15]: SR 220
+[^12]: SR 272
+[^13]: SRL Nr. 620
+[^14]: SR 220
+[^15]: SR 211.214.32
 [^16]: G 1990 471 (SRL Nr. 892a)
