@@ -1,20 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "413.253"
-title: "Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen"
+title: "Verordnung über die Ausbildung an den Fachmittelschulen der thurgauischen Kantonsschulen"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/214318/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/227475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18344"
 format: "pdf"
 ---
 
 413.253
 
-Verordnung des Regierungsrates über die Ausbildung an
-den Fachmittelschulen der Thurgauischen Kantonsschulen
-(RRV FMS)
-vom 25. Januar 2005 (Stand 1. August 2021)
+Verordnung über die Ausbildung an den Fachmittelschulen
+der thurgauischen Kantonsschulen * (RRV FMS)
+vom 25. Januar 2005 (Stand 1. Februar 2023)
 
 1. Unterricht
 § 1
@@ -44,7 +43,8 @@ Fachmittelschulausweisfächer
 6. * Geschichte
 7. * Fächergruppe Wirtschaft und Recht, Geografie (gleich gewichtet)
 8. * Psychologie
-
+9. * Fächergruppe Bildnerisches Gestalten/Werken, Musik (gleich gewichtet)
+10. * Sport
 * Änderungstabelle am Schluss des Erlasses
 
 1
@@ -53,8 +53,6 @@ Fachmittelschulausweisfächer
 
 RRV FMS
 
-9. * Fächergruppe Bildnerisches Gestalten/Werken, Musik (gleich gewichtet)
-10. * Sport
 11. * Selbständige Arbeit
 2 Fachmittelschulausweisfächer im Berufsfeld Gesundheit/Naturwissenschaften sind
 zusätzlich: *
@@ -101,6 +99,9 @@ Chemie
 Physik
 8.
 Geschichte
+9.
+Geografie
+10. Wirtschaft und Recht
 
 2
 
@@ -108,9 +109,6 @@ RRV FMS
 
 413.253
 
-9.
-Geografie
-10. Wirtschaft und Recht
 11. Psychologie
 12. Sport
 13. Musik
@@ -144,9 +142,9 @@ Note 1: sehr schwach
 Definitive Promotion
 1 Eine Schülerin oder ein Schüler wird definitiv befördert, wenn
 1.
-der Notendurchschnitt in den Promotionsfächern mindestens 4 beträgt;
+der Notendurchschnitt in den Promotionsfächern mindestens 4 beträgt,
 2.
-höchstens zwei Promotionsnoten ungenügend sind und
+höchstens zwei Promotionsnoten ungenügend sind, und
 3.
 die Summe der Differenzen der ungenügenden Promotionsnoten zur Note 4
 den Wert 2 nicht übersteigt.
@@ -166,6 +164,9 @@ RRV FMS
 Nichtpromotion, Repetition
 
 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zuletzt besuchte Klasse wiederholen. An der Fachmittelschule kann nur einmal repetiert werden.
+2 Eine Schülerin oder ein Schüler der 1. Klasse wird am Ende des ersten Semesters
+von der Schule gewiesen, wenn in den für die Promotion massgebenden Fächern
+mehr als vier Noten unter 4 vorliegen. Eine Repetition ist nicht möglich. *
 1
 
 § 9
@@ -184,18 +185,14 @@ Organisation
 Expertinnen und Experten. Diese überwachen die mündlichen Prüfungen und wirken
 bei der Notengebung mit. *
 § 12
-
 Prüfungskommission
-
-Die Prüfungskommission besteht aus den Hauptlehrerinnen und Hauptlehrern und
+1 Die Prüfungskommission besteht aus den Hauptlehrerinnen und Hauptlehrern und
 den übrigen an den Prüfungen beteiligten Lehrpersonen sowie den Expertinnen und
 Experten. *
 2 Den Vorsitz führt ein Mitglied der Schulleitung.
 3 Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über den
 Erwerb des Fachmittelschulausweises. Sie kann unter Würdigung aller Umstände
 eine Fachmittelschulausweisnote verändern.
-1
-
 § 13
 Selbstständige Arbeit FMS
 1 Im dritten Jahr ist unter der Leitung einer Fachlehrperson eine selbstständige
@@ -369,11 +366,11 @@ Rektorin oder dem Rektor unterzeichnet wird. Er enthält die Fachmittelschulausw
 Vorausgesetzte Leistungen
 1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Naturwissenschaften sind
 folgende Leistungen zu erbringen: *
-1. * Einführungskurs am Bildungszentrum für Gesundheit und Soziales von fünf
-Wochen sowie Vertiefungstage. Der Einführungskurs umfasst mindestens 20
-Kurstage zu acht Stunden;
-2. * Praktikum in einer Institution des Gesundheitswesens von mindestens 24 Wochen;
-3. * Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
+1. * Einführungskurs am Bildungszentrum für Gesundheit und Soziales von
+fünf Wochen sowie Vertiefungstage. Der Einführungskurs umfasst mindestens
+20 Kurstage zu acht Stunden
+2. * Praktikum in einer Institution des Gesundheitswesens von mindestens 24 Wochen
+3. * Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum
 § 26 *
 Einführungskurs
 1 Der Einführungskurs am Bildungszentrum für Gesundheit und Soziales wird mit
@@ -446,11 +443,11 @@ Rangierung geführt. Wird ein Platz frei, wird der oder die erste auf der Liste 
 1 Nach Erwerb des Fachmittelschulausweises Pädagogik sind folgende Leistungen
 zu erbringen: *
 1.
-Besuch des Unterrichts gemäss § 31b;
+Besuch des Unterrichts gemäss § 31b
 2.
-Abfassen und Präsentieren einer Fachmaturaarbeit;
+Abfassen und Präsentieren einer Fachmaturaarbeit
 3.
-Prüfung.
+Prüfung
 § 31b * Unterricht
 1 Der Präsenzunterricht dauert ein Semester. Unterrichtsfächer sind mit folgender
 Anzahl Lektionen pro Woche:
@@ -562,9 +559,9 @@ RRV FMS
 Bestehen der Prüfung
 
 Die Prüfung ist bestanden, wenn
-1. * der Notendurchschnitt aller fünf Noten der Prüfungsfächer sowie der Fachmaturaarbeit mindestens 4 beträgt;
+1. * der Notendurchschnitt aller fünf Noten der Prüfungsfächer sowie der Fachmaturaarbeit mindestens 4 beträgt
 2.
-höchstens zwei Noten der Prüfungsfächer ungenügend sind;
+höchstens zwei Noten der Prüfungsfächer ungenügend sind und
 3.
 die Summe der Notenabweichungen der fünf Prüfungsfächer von 4 nach unten
 nicht mehr als 1 beträgt.
@@ -587,9 +584,9 @@ Beurteilung der Fachmaturaarbeit sowie die Noten der Prüfungsfächer.
 Vorausgesetzte Leistungen *
 1 Nach Erwerb des Fachmittelschulausweises Soziale Arbeit sind folgende Leistungen zu erbringen:
 1.
-Nachweis von mindestens 40 Wochen Arbeitspraxis, davon mindestens 24
-Wochen in einem Betrieb des Sozialwesens;
-2. * Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
+Nachweis von mindestens 40 Wochen Arbeitspraxis, davon mindestens
+24 Wochen in einem Betrieb des Sozialwesens
+2. * Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum
 § 33 *
 Bewertung der Fachmaturaarbeit
 1 Die Fachmaturaarbeit mit Bezug zum Praktikum wird von der betreuenden Lehrperson unter Beizug einer Expertin oder eines Experten bewertet.
@@ -633,11 +630,11 @@ Vorausgesetzte Leistungen *
 folgende Leistungen zu erbringen: *
 1. * Nachweis von mindestens 24 Wochen Praktikum. Die Festlegung der genauen
 Dauer und der Art des Praktikums erfolgt im Rahmen der Bestimmungen für
-die Zulassung zum Aufnahmeverfahren einer Fachhochschule;
+die Zulassung zum Aufnahmeverfahren einer Fachhochschule.
 2. * Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, Spanisch oder Italienisch), die mindestens das Niveau B2 nachweisen
-müssen (gemäss Gemeinsamem Europäischen Referenzrahmen);
+müssen (gemäss Gemeinsamem Europäischen Referenzrahmen).
 3. * Nachweis von je einem mindestens dreiwöchigen Sprachaufenthalt in den
-zwei für die Sprachzertifikate gewählten Sprachgebieten;
+zwei für die Sprachzertifikate gewählten Sprachgebieten.
 4. * Abfassen und Präsentieren einer Fachmaturaarbeit. Die Arbeit kann in
 Deutsch, Französisch, Englisch, Spanisch oder Italienisch verfasst werden.
 
@@ -688,11 +685,11 @@ RRV FMS
 1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Naturwissenschaften sind
 folgende Leistungen zu erbringen:
 1.
-Nachweis von mindestens 24 Wochen Praktikum im Berufsfeld Naturwissenschaften;
+Nachweis von mindestens 24 Wochen Praktikum im Berufsfeld Naturwissenschaften
 2.
-Absolvieren eines berufsfeldspezifischen Kurses gemäss Vorgaben der Schulleitung;
+Absolvieren eines berufsfeldspezifischen Kurses gemäss Vorgaben der Schulleitung
 3.
-Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
+Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum
 § 45b * Qualitätssicherung Praktikum
 1 Das Amt erlässt eine Richtlinie zur Sicherstellung der Qualität der Praktika.
 § 45c *
@@ -733,7 +730,7 @@ der Fachmaturaarbeit.
 § 46 *
 Übergangsbestimmung
 1 Die Änderungen von § 1, § 2, § 3, § 3a, § 4, § 14, § 15, § 19, § 25, § 31a und § 38
-gelten fürdie ab Schuljahr 2020/21 ins erste Semester der Fachmittelschule eintretenden Schülerinnen und Schüler. Ab Schuljahr 2024/25 gelten sie für alle Schülerinnen und Schüler. *
+gelten für die ab Schuljahr 2020/21 ins erste Semester der Fachmittelschule eintretenden Schülerinnen und Schüler. Ab Schuljahr 2024/25 gelten sie für alle Schülerinnen und Schüler. *
 2 Die Fachmatura Naturwissenschaften (Kapitel 6a, § 45a bis § 45g) wird per Schuljahr 2020/21 eingeführt. Der Fachmittelschulausweis Gesundheit/Pädagogik berechtigt zum Eintritt in die Fachmatura Naturwissenschaften. *
 3 Die Prüfung für den Fachmittelschulausweis wird letztmals im Sommer 2022 gemäss der Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen vom 25. Januar 2005 in der Fassung
 vom 3. Mai 2016 durchgeführt. *
@@ -750,6 +747,7 @@ RRV FMS
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1, 1.
@@ -792,12 +790,12 @@ Erlass
 § 2 Abs. 3
 § 2 Abs. 3, 1.
 § 2 Abs. 3, 2.
-§ 2 Abs. 3, 3.
 
 16
 
 Beschluss
 25.01.2005
+24.05.2022
 15.12.2009
 14.12.2010
 03.05.2016
@@ -837,13 +835,13 @@ Beschluss
 15.12.2009
 14.12.2010
 03.05.2016
-14.05.2019
 14.05.2019
 14.05.2019
 14.05.2019
 
 Inkrafttreten
 01.08.2005
+01.02.2023
 01.01.2010
 01.01.2011
 01.08.2016
@@ -883,7 +881,6 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.08.2016
-01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
@@ -896,37 +893,37 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -936,6 +933,7 @@ geändert
 
 Amtsblatt
 ABl. 4/2005
+22/2022
 51/2009
 50/2010
 19/2016
@@ -975,7 +973,6 @@ ABl. 4/2005
 51/2009
 50/2010
 19/2016
-20/2019
 20/2019
 20/2019
 20/2019
@@ -985,6 +982,7 @@ ABl. 4/2005
 RRV FMS
 
 Element
+§ 2 Abs. 3, 3.
 § 2 Abs. 3, 4.
 § 2 Abs. 4
 § 2 Abs. 4
@@ -1003,6 +1001,7 @@ Element
 §3
 § 3a
 § 4 Abs. 2
+§ 8 Abs. 2
 § 11 Abs. 1
 § 11 Abs. 2
 § 12 Abs. 1
@@ -1029,10 +1028,9 @@ Element
 § 19 Abs. 2
 § 19 Abs. 3
 § 19 Abs. 3
-§ 19 Abs. 4
-§ 19 Abs. 4
 
 Beschluss
+14.05.2019
 14.05.2019
 15.12.2009
 14.12.2010
@@ -1051,6 +1049,7 @@ Beschluss
 14.05.2019
 14.05.2019
 14.05.2019
+24.05.2022
 27.05.2008
 27.05.2008
 27.05.2008
@@ -1077,10 +1076,9 @@ Beschluss
 14.05.2019
 15.12.2009
 14.05.2019
-15.12.2009
-15.12.2010
 
 Inkrafttreten
+01.08.2020
 01.08.2020
 01.01.2010
 01.01.2011
@@ -1099,6 +1097,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.02.2023
 31.05.2008
 31.05.2008
 31.05.2008
@@ -1125,28 +1124,28 @@ Inkrafttreten
 01.08.2020
 01.01.2010
 01.08.2020
-01.01.2010
-01.01.2011
 
 Änderung
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -1173,10 +1172,9 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
 
 Amtsblatt
+20/2019
 20/2019
 51/2009
 50/2010
@@ -1195,6 +1193,7 @@ Amtsblatt
 20/2019
 20/2019
 20/2019
+22/2022
 22/2008
 22/2008
 22/2008
@@ -1221,13 +1220,13 @@ Amtsblatt
 20/2019
 51/2009
 20/2019
-51/2009
-50/2010
 
 17
 
 413.253
 Element
+§ 19 Abs. 4
+§ 19 Abs. 4
 § 19 Abs. 4
 § 19 Abs. 4
 § 19 Abs. 5
@@ -1272,14 +1271,14 @@ Titel 4a.
 § 31bis Abs. 4
 § 31a
 § 31a Abs. 1
-§ 31b
-§ 31b Abs. 3
 
 18
 
 RRV FMS
 
 Beschluss
+15.12.2009
+15.12.2010
 03.05.2016
 14.05.2019
 15.12.2009
@@ -1324,10 +1323,10 @@ Beschluss
 09.06.2020
 03.05.2016
 14.05.2019
-03.05.2016
-09.06.2020
 
 Inkrafttreten
+01.01.2010
+01.01.2011
 01.08.2016
 01.08.2020
 01.01.2010
@@ -1372,11 +1371,11 @@ Inkrafttreten
 01.08.2021
 01.08.2016
 01.08.2020
-01.08.2016
-01.08.2020
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1420,10 +1419,10 @@ geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
 
 Amtsblatt
+51/2009
+50/2010
 19/2016
 20/2019
 51/2009
@@ -1468,14 +1467,14 @@ Amtsblatt
 24/2020
 19/2016
 20/2019
-19/2016
-24/2020
 
 413.253
 
 RRV FMS
 
 Element
+§ 31b
+§ 31b Abs. 3
 § 31c
 § 31c Abs. 2
 § 31c Abs. 2bis
@@ -1520,10 +1519,10 @@ Titel 6.
 § 44
 § 44 Abs. 1
 § 45
-§ 45 Abs. 1
-Titel 6a.
 
 Beschluss
+03.05.2016
+09.06.2020
 03.05.2016
 02.05.2017
 14.05.2019
@@ -1568,11 +1567,11 @@ Beschluss
 14.12.2010
 03.05.2016
 14.12.2010
-03.05.2016
-14.05.2019
 
 Inkrafttreten
 01.08.2016
+01.08.2020
+01.08.2016
 01.06.2017
 01.08.2019
 01.06.2017
@@ -1616,11 +1615,11 @@ Inkrafttreten
 01.01.2011
 01.08.2017
 01.01.2011
-01.08.2017
-01.08.2020
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1659,8 +1658,6 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-eingefügt
-geändert
 eingefügt
 geändert
 eingefügt
@@ -1668,6 +1665,8 @@ geändert
 eingefügt
 
 Amtsblatt
+19/2016
+24/2020
 19/2016
 18/2017
 20/2019
@@ -1712,13 +1711,13 @@ Amtsblatt
 50/2010
 19/2016
 50/2010
-19/2016
-20/2019
 
 19
 
 413.253
 Element
+§ 45 Abs. 1
+Titel 6a.
 § 45a
 § 45b
 § 45c
@@ -1742,6 +1741,8 @@ Anhang 1
 RRV FMS
 
 Beschluss
+03.05.2016
+14.05.2019
 14.05.2019
 14.05.2019
 14.05.2019
@@ -1761,6 +1762,8 @@ Beschluss
 14.05.2019
 
 Inkrafttreten
+01.08.2017
+01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1780,6 +1783,8 @@ Inkrafttreten
 01.08.2020
 
 Änderung
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1799,6 +1804,8 @@ aufgehoben
 eingefügt
 
 Amtsblatt
+19/2016
+20/2019
 20/2019
 20/2019
 20/2019
