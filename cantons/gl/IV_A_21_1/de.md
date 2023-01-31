@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/227398/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/230708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV A/21/1
 Kirchenordnung für die Evangelisch-Reformierte
 Landeskirche des Kantons Glarus
-Vom 24. Januar 1991 (Stand 1. Juli 2022)
+Vom 24. Januar 1991 (Stand 1. Februar 2023)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -2579,13 +2579,13 @@ Art. 209
 Baufonds
 
 Die Evangelisch-Reformierte Landeskirche unterhält einen Fonds zum
-Zweck der Mitfinanzierung von Bauvorhaben der Kirchgemeinden und der
-Landeskirche. *
+Zweck der Mitfinanzierung von Bauvorhaben der Kirchgemeinden. *
 2
-Dieser Fonds wird gespiesen durch Beiträge gemäss Artikel 204 Buchstabe b. *
+Dieser Fonds wird gespiesen durch Steuerbeiträge der Kirchgemeinden
+gemäss Artikel 204 Buchstabe b. *
 3
-Die Bedingungen für Zahlungen aus dem Fonds sind in einer Verordnung
-festgelegt.
+Die Synode regelt die Bedingungen für Leistungen aus dem Fonds und das
+Gesuchverfahren in einer Verordnung. *
 1
 
 2.2. Organe der Evangelisch-Reformierten Landeskirche
@@ -5667,6 +5667,36 @@ geändert
 
 SBE 2022 42
 
+10.11.2022
+
+01.02.2023
+
+Art. 209 Abs. 1
+
+geändert
+
+SBE 2023 15
+
+10.11.2022
+
+01.02.2023
+
+Art. 209 Abs. 2
+
+geändert
+
+SBE 2023 15
+
+10.11.2022
+
+01.02.2023
+
+Art. 209 Abs. 3
+
+geändert
+
+SBE 2023 15
+
 56
 
 IV A/21/1
@@ -7957,6 +7987,16 @@ geändert
 
 -
 
+Art. 209 Abs. 1
+
+10.11.2022
+
+01.02.2023
+
+geändert
+
+SBE 2023 15
+
 Art. 209 Abs. 2
 
 14.11.2013
@@ -7966,6 +8006,26 @@ Art. 209 Abs. 2
 geändert
 
 SBE 2014 60
+
+Art. 209 Abs. 2
+
+10.11.2022
+
+01.02.2023
+
+geändert
+
+SBE 2023 15
+
+Art. 209 Abs. 3
+
+10.11.2022
+
+01.02.2023
+
+geändert
+
+SBE 2023 15
 
 Art. 216 Abs. 1
 
@@ -8137,6 +8197,19 @@ eingefügt
 
 -
 
+62
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 218b
 
 03.06.2010
@@ -8166,19 +8239,6 @@ Art. 218c
 eingefügt
 
 SBE 2021 23
-
-62
-
-IV A/21/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 221 Abs. 3
 
