@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordinanza del 14 novembre 2012 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2022-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20220312/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20220312-it-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il rilascio di documenti <br>di viaggio per stranieri
 
 (ODV)
 
-del 14 novembre 2012 (Stato 12 marzo 2022)
+del 14 novembre 2012 (Stato 1° febbraio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -380,52 +380,53 @@ I dati elencati qui di seguito sono suddivisi in dati che figurano sul documento
 
 C = consultazione; T = trattamento e consultazione
 
-| Nome del campo dei dati | Confederazione |  |  |  |  | Cantone e Comune |  |  |
-|---|---|---|---|---|---|---|---|---|
-|  | SEM Admin | SEM User | SEM Lettori | UFCL | Cgcf | Autorità degli stranieri | Uffici dei passaporti | Posti di polizia |
-| Dati doc. di viaggio + banca dati |  |  |  |  |  |  |  |  |
-| I. Dati del documento di viaggio |  |  |  |  |  |  |  |  |
-| Tipo di documento di viaggio (art. 3 e 4 ODV) | T | T | C | C | C | T | C | C |
-| Cognome(i) (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Nome(i) (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Sesso (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Data di nascita (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Luogo di nascita (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Cittadinanza o apolidia (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Statura (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Fotografia (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | T | C |
-| Impronte digitali (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | T |  |
-| Numero personale (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Data del rilascio (art. 111 cpv. 2 lett. c LStrI) | T | T | C | T | C | T | C | C |
-| Durata di validità (art. 111 cpv. 2 lett. c LStrI) | T | T | C | C | C | T | C | C |
-| Codice del Paese (art. 111 cpv. 2 lett. c LStrI) | T | T | C | C | C | T | C | C |
-| Numero del documento di viaggio (art. 111 cpv. 2 lett. c LStrI) | T | T | C | T | C | T | C | C |
-| Autorità di rilascio (art. 111 cpv. 2 lett. c LStrI) | T | T | C | C | C | T | C | C |
-| Rappresentante legale degli stranieri minorenni o interdetti (art. 111 cpv. 2 lett. d LStrI) | T | T | C | C | C | T | C | C |
-| Registrazioni su richiesta del richiedente (art. 111 cpv. 2 lett. e LStrI) | T | T | C | C | C | T | C | C |
-| Durata del viaggio (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | T | T | C | C | C | T | C | C |
-| Statuto di soggiorno (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | T | T | C | C | C | T | C | C |
-| Motivo del viaggio (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | T | T | C | C | C | T | T | C |
-| Destinazione (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | T | T | C | C | C | T | T | C |
-| II. Dati supplementari nella banca dati |  |  |  |  |  |  |  |  |
-| Dati sulla perdita di un documento di viaggio (art. 111 cpv. 2 lett. f LStrI e art. 20 cpv. 1 ODV) | T | T | C | C | C | T | C | C |
-| Dati sulla registrazione o sulla revoca di una registrazione di un documento di viaggio nel RIPOL (art. 111 cpv. 2 lett. f LStrI e art. 20 cpv. 5 ODV) | T | T | C | C | C | T | C | C |
-| Revoca (art. 22 ODV) | T | T | C | C | C | T | C | C |
-| Indirizzo (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Cognomi e nomi dei genitori (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Cognomi dei genitori prima del matrimonio (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Firma (art. 111 cpv. 2 lett. a LStrI) | T | T | C | C | C | T | C | C |
-| Numero dell’incarto (art. 111 cpv. 2 lett. a LStr) | T | T | C | C | C | T | C | C |
-| Data di presentazione della domanda (art. 111 cpv. 2 lett. b LStrI) | T | T | C | C | C | T | C | C |
-| Data della decisione sulla domanda (art. 111 cpv. 2 lett. b LStrI) | T | T | C | C | C | T | C | C |
-| Altri dati relativi alla domanda (art. 111 cpv. 2 lett. b LStrI) | T | T | C | C | C | T | C | C |
-| Altri dati relativi al documento di viaggio (art. 111 cpv. 2 lett. c LStrI) | T | T | C | C | C | T | C | C |
-| Firme dei rappresentanti legali di stranieri minorenni o interdetti (art. 111 cpv. 2 lett. d LStrI) | T | T | C | C | C | T | C | C |
+| Nome del campo dei dati | Confederazione |  |  |  |  |  |  |  | Cantone e Comune |
+|---|---|---|---|---|---|---|---|---|---|
+|  | fedpol | SEM Admin | SEM User | SEM Lettori | UFCL | Cgcf | Autorità degli stranieri | Uffici dei passaporti | Posti di polizia |
+| Dati doc. di viaggio + banca dati |  |  |  |  |  |  |  |  |  |
+| I. Dati del documento di viaggio |  |  |  |  |  |  |  |  |  |
+| Tipo di documento di viaggio (art. 3 e 4 ODV) | C | T | T | C | C | C | T | C | C |
+| Cognome(i) (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Nome(i) (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Sesso (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Data di nascita (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Luogo di nascita (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Cittadinanza o apolidia (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Statura (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Fotografia (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | T | C |
+| Impronte digitali (art. 111 cpv. 2 lett. a LStrI) |  | T | T | C | C | C | T | T |  |
+| Numero personale (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Data del rilascio (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | T | C | T | C | C |
+| Durata di validità (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | C | C | T | C | C |
+| Codice del Paese (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | C | C | T | C | C |
+| Numero del documento di viaggio (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | T | C | T | C | C |
+| Autorità di rilascio (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | C | C | T | C | C |
+| Rappresentante legale degli stranieri minorenni o interdetti (art. 111 cpv. 2 lett. d LStrI) | C | T | T | C | C | C | T | C | C |
+| Registrazioni su richiesta del richiedente (art. 111 cpv. 2 lett. e LStrI) | C | T | T | C | C | C | T | C | C |
+| Durata del viaggio (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | C | T | T | C | C | C | T | C | C |
+| Statuto di soggiorno (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | C | T | T | C | C | C | T | C | C |
+| Motivo del viaggio (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | C | T | T | C | C | C | T | T | C |
+| Destinazione (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | C | T | T | C | C | C | T | T | C |
+| II. Dati supplementari nella banca dati |  |  |  |  |  |  |  |  |  |
+| Dati sulla perdita di un documento di viaggio (art. 111 cpv. 2 lett. f LStrI e art. 20 cpv. 1 ODV) | C | T | T | C | C | C | T | C | C |
+| Dati sulla registrazione o sulla revoca di una registrazione di un documento di viaggio nel RIPOL (art. 111 cpv. 2 lett. f LStrI e art. 20 cpv. 5 ODV) | C | T | T | C | C | C | T | C | C |
+| Revoca (art. 22 ODV) | C | T | T | C | C | C | T | C | C |
+| Indirizzo (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Cognomi e nomi dei genitori <br>(art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Cognomi dei genitori prima del matrimonio (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Firma (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
+| Numero dell’incarto (art. 111 cpv. 2 lett. a LStr) | C | T | T | C | C | C | T | C | C |
+| Data di presentazione della domanda <br>(art. 111 cpv. 2 lett. b LStrI) | C | T | T | C | C | C | T | C | C |
+| Data della decisione sulla domanda <br>(art. 111 cpv. 2 lett. b LStrI) | C | T | T | C | C | C | T | C | C |
+| Altri dati relativi alla domanda <br>(art. 111 cpv. 2 lett. b LStrI) | C | T | T | C | C | C | T | C | C |
+| Altri dati relativi al documento di viaggio (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | C | C | T | C | C |
+| Firme dei rappresentanti legali di stranieri minorenni o interdetti (art. 111 cpv. 2 lett. d LStrI) | C | T | T | C | C | C | T | C | C |
 
-Abbreviazioni:
+Abbreviazioni
 
 Servizi federali
 
+- fedpol Ufficio federale di polizia, Ufficio SIRENE (art. 7*a* cpv. 3 lett. g e 9 cpv. 1 lett. c e p, cpv. 2 lett. c della legge federale del 20 giungo 2003[^45] sul sistema d’informazione per il settore degli stranieri e dell’asilo)
 - SEM Admin Segreteria di Stato della migrazione, Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1)
 - SEM User Segreteria di Stato della migrazione, Direzione e supplenza della direzione della Divisione Ammissione Dimora e Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1 della presente ordinanza e art. 111 cpv. 4 LStrI)
 - SEM Lettori Segreteria di Stato della migrazione, Direzione e supplenza della direzione della Divisione Ammissione Dimora e Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1)
@@ -434,13 +435,9 @@ Servizi federali
 
 Servizi cantonali e comunali
 
-Autorità degli stranieri e uffici dei passaporti
-
+- [tab] Autorità degli stranieri e uffici dei passaporti
 - Autorità cantonali e comunali competenti (art. 14–16)
-
-Posti di polizia
-
-- Posti di polizia designati dai Cantoni per l’identificazione delle persone e per la ricezione di notificazioni concernenti documenti di viaggio smarriti (art. 20 cpv. 5 lett. a della presente ordinanza e art. 111 cpv. 5 lett. c LStrI)
+- Posti di polizia Posti di polizia designati dai Cantoni per l’identificazione delle persone e per la ricezione di notificazioni concernenti documenti di viaggio smarriti (art. 20 cpv. 5 lett. a della presente ordinanza e art. 111 cpv. 5 lett. c LStrI)
 
 Allegato 2
 
@@ -459,7 +456,7 @@ Allegato 2
 
 |  | EUR |
 |---|---|
-| 2.1 bambini minori di sei anni (art. 13 dell’O del 24 ott. 2007[^45] sugli emolumenti LStrI) | Esente da emolumento |
+| 2.1 bambini minori di sei anni (art. 13 dell’O del 24 ott. 2007[^46] sugli emolumenti LStrI) | Esente da emolumento |
 | 2.2 bambini di età tra i sei e i 12 anni | 40.– |
 | 2.3 persone a partire dai 13 anni | 80.– |
 
@@ -472,7 +469,7 @@ Allegato 2
 |  | CHF |
 |---|---|
 | 4.1 Emolumento per la ricezione della domanda | 25.– |
-| 4.2 Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 set. 2004[^46] sugli emolumenti) | 150.– |
+| 4.2 Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 set. 2004[^47] sugli emolumenti) | 150.– |
 
 Allegato 3
 
@@ -493,8 +490,8 @@ Allegato 3
 | Persone a partire dai 13 anni |  | EUR 80.– | CHF 25.– | – |
 | Visto di ritorno con dati biometrici |  |  |  |  |
 | Bambini minori di sei anni |  | – | – | – |
-| Bambini di età tra i sei e i 12 anni |  | Importo <br>residuo[^47] | – | CHF 20.– |
-| Persone a partire dai 13 anni |  | Importo <br>residuo<sup>[^48]</sup> | CHF 25.– | CHF 20.– |
+| Bambini di età tra i sei e i 12 anni |  | Importo <br>residuo[^48] | – | CHF 20.– |
+| Persone a partire dai 13 anni |  | Importo <br>residuo<sup>[^49]</sup> | CHF 25.– | CHF 20.– |
 
 Allegato 4
 
@@ -504,7 +501,7 @@ Allegato 4
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^49]
+...[^50]
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -550,8 +547,9 @@ Le ordinanze qui appresso sono modificate come segue:
 [^42]: RS 172.041.1
 [^43]: RS 235.1
 [^44]: [RU 2010 621]
-[^45]: RS 142.209
-[^46]: RS 172.041.1
-[^47]: I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
-[^48]: I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
-[^49]: Le mod. possono essere consultate alla RU 2012 6049.
+[^45]: RS 142.51
+[^46]: RS 142.209
+[^47]: RS 172.041.1
+[^48]: I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
+[^49]: I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
+[^50]: Le mod. possono essere consultate alla RU 2012 6049.
