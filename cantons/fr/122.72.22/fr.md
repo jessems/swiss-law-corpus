@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2022-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/7501/show_as_json"
+version: "2023-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/7722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif à la procédure d'évaluation et de classification des fonct
 
 (RECF)
 
-du 11.06.1991 (version entrée en vigueur le 01.07.2022)
+du 11.06.1991 (version entrée en vigueur le 01.02.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -95,7 +95,7 @@ Arrête:
 
 ###### Art. 7 Classification
 
-<sup>1</sup> Sur la base du rapport de la Commission et du préavis de la DCE, le Conseil d'Etat décide du maintien, de la modification ou de la création de la classification de la ou des fonctions concernées. Le cas échéant, il modifie l'arrêté du 19 novembre 1990 concernant la classification des fonctions du personnel de l'Etat.
+<sup>1</sup> Sur la base du rapport de la Commission et du préavis de la DCE, le Conseil d'Etat décide du maintien, de la modification ou de la création de la classification de la ou des fonctions concernées. Le cas échéant, il modifie l'ordonnance relative à la classification des fonctions du personnel de l'Etat.
 
 <sup>2</sup> La Commission constitue un répertoire des résultats de l'évaluation, qui contient les points obtenus par domaine et par fonction concernée, ainsi qu'un bref descriptif des exigences et des inconvénients dans les domaines intellectuel, psychosocial et physique et dans le domaine de la responsabilité.
 
@@ -103,7 +103,7 @@ Arrête:
 
 ###### Art. 8 Requête de décision formelle
 
-<sup>1</sup> Le collaborateur ou, le cas échéant, une association professionnelle (ci-après: le requérant) qui veut contester la classification de sa fonction ou de la fonction de ses membres doit requérir du Conseil d'Etat une décision formelle d'application, à son égard, de l'arrêté du 19 novembre 1990 concernant la classification des fonctions du personnel de l'Etat.
+<sup>1</sup> Le collaborateur ou, le cas échéant, une association professionnelle (ci-après: le requérant) qui veut contester la classification de sa fonction ou de la fonction de ses membres doit requérir du Conseil d'Etat une décision formelle d'application, à son égard, de l'ordonnance relative à la classification des fonctions du personnel de l'Etat.
 
 <sup>2</sup> Avant de rendre sa décision, le Conseil d'Etat communique la requête de décision à la Commission. Il lui enjoint d'organiser la consultation du dossier à son siège et, si nécessaire, de fournir au requérant des renseignements complémentaires.
 
@@ -145,6 +145,8 @@ BL/AGS 1991 f 302 / d 308
 | 24.05.2022 | Art. 2 al. 1 | modifié | 01.07.2022 | 2022_063 |
 | 24.05.2022 | Art. 2 al. 2 | révisé totalement | 01.07.2022 | 2022_063 |
 | 24.05.2022 | Art. 2 al. 3 | modifié | 01.07.2022 | 2022_063 |
+| 17.01.2023 | Art. 7 al. 1 | modifié | 01.02.2023 | 2023_004 |
+| 17.01.2023 | Art. 8 al. 1 | modifié | 01.02.2023 | 2023_004 |
 
 # Tableau des modifications – Par article
 
@@ -164,7 +166,9 @@ BL/AGS 1991 f 302 / d 308
 | Art. 6 | modifié | 29.03.1994 | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
 | Art. 6 | modifié | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
 | Art. 7 | modifié | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 7 al. 1 | modifié | 17.01.2023 | 01.02.2023 | 2023_004 |
 | Section 4 | modifié | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
 | Art. 8 | modifié | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 8 al. 1 | modifié | 17.01.2023 | 01.02.2023 | 2023_004 |
 | Art. 9 | modifié | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
 | Art. 9 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
