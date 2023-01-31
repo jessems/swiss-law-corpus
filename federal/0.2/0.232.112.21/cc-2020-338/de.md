@@ -4,8 +4,8 @@ sr: "0.232.112.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/338"
 title: "Ausführungsordnung von 2. Oktober 2018 betreffend das Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/338/20221101/de/xml/fedlex-data-admin-ch-eli-cc-2020-338-20221101-de-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/338/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2020-338-20230201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Ausführungsordnung <br>betreffend das Protokoll zum Madrider Abkommen über die
 
 Angenommen von der Versammlung des Madrider Verbands am 2. Oktober 2018 <br>In Kraft getreten am 1. Februar 2020
 
-(Stand am 1. November 2022)
+(Stand am 1. Februar 2023)
 
 # Verzeichnis der Regeln
 
@@ -39,7 +39,7 @@ Angenommen von der Versammlung des Madrider Verbands am 2. Oktober 2018 <br>In K
 | Regel 9 | Erfordernisse bezüglich des internationalen Gesuchs |
 | Regel 10 | Gebühren für das internationale Gesuch |
 | Regel 11 | Andere als die Klassifikation der Waren und Dienstleistungen betreffende Mängel |
-| Regel 12 | Mängel in Bezug auf die Klassifikation der Waren und D (Stand am 1. November 2022)ienstleistungen |
+| Regel 12 | Mängel in Bezug auf die Klassifikation der Waren und D (Stand am 1. Februar 2023)ienstleistungen |
 | Regel 13 | Mängel in bezog auf die Angabe der Waren und Dienstleistungen |
 | Kapitel 3: | Internationale Registrierungen |
 | Regel 14 | Eintragung der Marke im internationalen Register |
@@ -154,7 +154,7 @@ An das Internationale Büro gerichtete Mitteilungen sind so vorzunehmen, wie in 
 
 - a) Ist nach Auffassung des Internationalen Büros die Bestellung eines Vertreters nach Absatz 2 nicht vorschriftsmäßig, so benachrichtigt es den Hinterleger oder den Inhaber, den vermeintlichen Vertreter und, falls es sich bei dem Absender oder Übermittler um eine Behörde handelt, diese Behörde entsprechend.
 - b) Solange die einschlägigen Erfordernisse nach Absatz 2 nicht erfüllt sind, übersendet das Internationale Büro alle diesbezüglichen Mitteilungen an den Hinterleger oder Inhaber, jedoch nicht an den vermeintlichen Vertreter.
-- c) ….
+- c) …
 
 4) [Eintragung der Bestellung eines Vertreters und Mitteilung darüber; Datum des Wirksamwerdens der Bestellung]
 
@@ -303,9 +303,9 @@ Die für das internationale Gesuch geltenden vorgeschriebenen Gebühren sind nac
   - ii)[^18] die nach den Verwaltungsvorschriften angegebene Anschrift und die <br> E-Mail-Adresse des Hinterlegers;
   - iii)[^19] gegebenenfalls den nach den Verwaltungsvorschriften angegebenen Namen und die Anschrift, sowie die E-Mail-Adresse des Vertreters;
   - iv) falls der Hinterleger sich aufgrund der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums die Priorität einer früheren Anmeldung zunutze zu machen wünscht, eine Erklärung, in der die Priorität dieser früheren Anmeldung beansprucht wird, zusammen mit der Angabe des Namens der Behörde, bei der die Anmeldung eingereicht wurde, und des Datums sowie, falls vorhanden, die Nummer dieser Anmeldung und, falls sich die frühere Anmeldung nicht auf alle in dem internationalen Gesuch aufgeführten Waren und Dienstleistungen bezieht, die Angabe der Waren und Dienstleistungen, auf die sich die frühere Anmeldung bezieht;
-  - v) eine Wiedergabe der Marke, die in das dafür vorgesehene Feld im amtlichen Formblatt passen muss; die Wiedergabe muss deutlich und in Schwarzweiss oder in Farbe sein, je nachdem, ob die Wiedergabe in dem Basisgesuch oder der Basiseintragung in Schwarzweiss oder in Farbe ist;
+  - v)[^20] eine Abbildung der Marke, die gemäss den Verwaltungsvorschriften eingereicht wird, muss in Farbe sein, wenn die Farbe gemäss Ziffer vii) beansprucht wird;
   - vi) falls der Hinterleger wünscht, dass die Marke als Marke in Standardschriftzeichen angesehen wird, eine dahin gehende Erklärung;
-  - vii) falls Farbe als unterscheidendes Merkmal der Marke im Basisgesuch oder der Basiseintragung beansprucht wird, oder der Hinterleger Farbe als unterscheidendes Merkmal der Marke beanspruchen möchte und die im Basisgesuch oder der Basiseintragung enthaltene Marke in Farbe ist, die Angabe, dass Farbe beansprucht wird, und die Angabe der beanspruchten Farbe oder Farbenzusammenstellung in Worten und, falls die unter Ziffer v eingereichte Wiedergabe in Schwarzweiss ist, eine Wiedergabe der Marke in Farbe;
+  - vii)[^21] falls Farbe als unterscheidendes Merkmal der Marke im Basisgesuch oder der Basiseintragung beansprucht wird, oder der Hinterleger Farbe als unterscheidendes Merkmal der Marke beanspruchen möchte und die im Basisgesuch oder der Basiseintragung enthaltene Marke in Farbe ist, in Farbe geschützt ist, oder der Schutz der Farbe beantragt wurde, die Angabe, dass Farbe beansprucht wird, und die Angabe der beanspruchten Farbe oder Farbenzusammenstellung in Worten;
   - [tab] vii<sup>bis</sup> falls die Marke, die Gegenstand des Basisgesuchs oder der Basiseintragung ist, aus einer Farbe oder einer Kombination von Farben an sich besteht, eine dahingehende Angabe;
   - viii) falls sich das Basisgesuch oder die Basiseintragung auf eine dreidimensionale Marke bezieht, die Angabe «three-dimensional mark»/«marque tridimensionnelle» («dreidimensionale Marke»);
   - ix) falls sich das Basisgesuch oder die Basiseintragung auf ein Hörzeichen bezieht, die Angabe «sound mark»/«marque sonore» («Hörzeichen»);
@@ -340,7 +340,7 @@ Die für das internationale Gesuch geltenden vorgeschriebenen Gebühren sind nac
   - ii) dass der in dem internationalen Gesuch genannte Hinterleger und der Inhaber der Basiseintragung dieselbe Person ist;
   - iii) dass jede in Absatz 4 Buchstabe a Ziffern viibis bis xi genannte und im internationalen Gesuch gemachte Angabe auch im Basisgesuch beziehungsweise in der Basiseintragung gemacht wurde;
   - iv) dass die Marke, die Gegenstand des internationalen Gesuchs ist, dieselbe ist wie im Basisgesuch beziehungsweise in der Basiseintragung;
-  - v) dass, falls Farbe als unterscheidendes Merkmal der Marke im Basisgesuch oder der Basiseintragung beansprucht wird, derselbe Anspruch in das internationale Gesuch aufgenommen wird, oder, falls Farbe als unterscheidendes Merkmal der Marke im internationalen Gesuch beansprucht wird, ohne im Basisgesuch oder der Basiseintragung beansprucht worden zu sein, die Marke im Basisgesuch oder der Basiseintragung tatsächlich in der beanspruchten Farbe oder Farbkombination ist; und
+  - v)[^22] dass, falls Farbe als unterscheidendes Merkmal der Marke im Basisgesuch oder der Basiseintragung beansprucht wird, oder, falls für die Marke im Basisgesuch oder der Basiseintragung der Schutz der Farbe beantragt wurde oder die Marke in Farbe geschützt ist, ein Farbanspruch in das internationale Gesuch aufgenommen wird, oder, falls Farbe als unterscheidendes Merkmal der Marke im internationalen Gesuch beansprucht wird, ohne im Basisgesuch oder der Basiseintragung beansprucht worden zu sein, die Marke im Basisgesuch oder der Basiseintragung tatsächlich in der beanspruchten Farbe oder Farbkombination ist; und
   - vi) dass die im internationalen Gesuch angegebenen Waren und Dienstleistungen von dem Verzeichnis der Waren und Dienstleistungen des Basisgesuchs beziehungsweise der Basiseintragung erfasst sind.
 - e) Stützt sich das internationale Gesuch auf zwei oder mehr Basisgesuche oder Basiseintragungen, so gilt die unter Buchstabe d genannte Erklärung als auf alle jene Basisgesuche oder Basiseintragungen anwendbar.
 - f) Enthält das internationale Gesuch die Benennung einer Vertragspartei, die eine Notifikation nach Regel 7 Absatz 2 vorgenommen hat, so muss das internationale Gesuch auch eine Erklärung über die beabsichtigte Benutzung der Marke in dem Gebiet dieser Vertragspartei enthalten; die Erklärung wird als Teil der Benennung der Vertragspartei betrachtet, die sie verlangt, und ist, wie von der Vertragspartei verlangt,
@@ -487,7 +487,7 @@ Die internationale Registrierung enthält folgendes:
   Enthält das beim Internationalen Büro eingegangene internationale Gesuch nicht sämtliche der folgenden Bestandteile:
   - i) Angaben, welche die Feststellung der Identität des Hinterlegers gestatten und ausreichen, um mit dem Hinterleger oder gegebenenfalls dem Vertreter in Verbindung zu treten,
   - ii) die benannten Vertragsparteien;
-  - iii) eine Wiedergabe der Marke;
+  - iii)[^23] eine Abbildung der Marke;
   - iv) die Angabe der Waren und Dienstleistungen, für die um Registrierung der Marke nachgesucht wird,
 - so trägt die internationale Registrierung das Datum des Tages, an dem der letzte fehlende Bestandteil beim Internationalen Büro eingegangen ist; geht der letzte der fehlenden Bestandteile jedoch innerhalb der in Artikel 3 Absatz 4 des Protokolls genannten Frist von zwei Monaten beim Internationalen Büro ein, so trägt die internationale Registrierung das Datum des Tages, an dem das fehlerhafte internationale Gesuch bei der Ursprungsbehörde eingegangen ist.
 - b) …
@@ -525,7 +525,7 @@ Eine Mitteilung über die vorläufige Schutzverweigerung hat folgendes zu enthal
 - ii) die Nummer der internationalen Registrierung, vorzugsweise versehen mit anderen Angaben, die die Identifizierung der internationalen Registrierung erlauben, wie zum Beispiel Wortbestandteile der Marke oder die Nummer des Basisgesuchs oder der Basiseintragung;
 - iii) …
 - iv) alle Gründe, auf die sich die vorläufige Schutzverweigerung stützt, mit einem Hinweis auf die entsprechenden wesentlichen Bestimmungen des Gesetzes;
-- v) beziehen sich die Gründe, auf die sich die vorläufige Schutzverweigerung stützt, auf eine Marke, die Gegenstand einer Anmeldung oder einer Eintragung gewesen ist und mit der die Marke, die Gegenstand der internationalen Registrierung ist, offenbar kollidiert, das Anmeldedatum und die Anmeldenummer, gegebenenfalls das Prioritätsdatum, das Datum und die Nummer der Eintragung, den Namen und die Anschrift des Inhabers sowie eine Wiedergabe der früheren Marke zusammen mit einem Verzeichnis sämtlicher oder der betroffenen Waren und Dienstleistungen in der Anmeldung oder der Eintragung der früheren Marke, wobei dieses Verzeichnis in der Sprache dieser Anmeldung oder dieser Eintragung abgefasst sein kann;
+- v)[^24] beziehen sich die Gründe, auf die sich die vorläufige Schutzverweigerung stützt, auf eine Marke, die Gegenstand einer Anmeldung oder einer Eintragung gewesen ist und mit der die Marke, die Gegenstand der internationalen Registrierung ist, offenbar kollidiert, das Anmeldedatum und die Anmeldenummer, gegebenenfalls das Prioritätsdatum, das Datum und die Nummer der Eintragung, den Namen und die Anschrift des Inhabers sowie eine Abbildung der früheren Marke, oder Angaben dazu wie man darauf zugreifen kann, zusammen mit einem Verzeichnis sämtlicher oder der betroffenen Waren und Dienstleistungen in der Anmeldung oder der Eintragung der früheren Marke, wobei dieses Verzeichnis in der Sprache dieser Anmeldung oder dieser Eintragung abgefasst sein kann;
 - vi) entweder, dass die Gründe, auf die die vorläufige Schutzverweigerung gestützt ist, alle Waren und Dienstleistungen berühren oder eine Angabe der Waren und Dienstleistungen, die von der vorläufigen Schutzverweigerung berührt beziehungsweise nicht berührt sind;
 - vii) die unter den Umständen angemessene Frist zur Einreichung des Antrags auf Überprüfung oder Beschwerde gegen die vorläufige Schutzverweigerung von Amts wegen oder die vorläufige auf einen Widerspruch gestützte Schutzverweigerung beziehungsweise zur Einreichung einer Erwiderung auf den Widerspruch, vorzugsweise mit einer Angabe des Datums, an dem die entsprechende Frist abläuft, und die für den Antrag auf Überprüfung, Beschwerde oder Erwiderung zuständige Behörde, gegebenenfalls mit dem Hinweis, dass der Antrag auf Überprüfung oder die Beschwerde über einen Vertreter einzureichen ist, dessen Anschrift sich innerhalb des Gebiets der Vertragspartei befindet, deren Behörde die Schutzverweigerung ausgesprochen hat;
 - viii) …
@@ -590,9 +590,9 @@ Das Internationale Büro trägt die nach dieser Regel eingegangenen Erklärungen
 
 ## Regel 18<sup>ter</sup>Endgültige Entscheidung über den Status einer Marke in einer benannten Vertragspartei
 
-1) [Erklärung über die Schutzgewährung, wenn keine Mitteilung über die vorläufige Schutzverweigerung übermittelt wurde][^20]
+1) [Erklärung über die Schutzgewährung, wenn keine Mitteilung über die vorläufige Schutzverweigerung übermittelt wurde][^25]
 
-Wurden alle Verfahren vor einer Behörde vor Ablauf der in Artikel 5 Absatz 2 Buchstabe a, b oder c des Protokolls vorgesehenen Frist abgeschlossen und besteht für diese Behörde kein Grund für eine Schutzverweigerung, so übersendet diese Behörde schnellstmöglich und vor Ablauf dieser Frist dem Internationalen Büro eine Erklärung, dass der Marke, die in der betroffenen Vertragspartei Gegenstand der internationalen Registrierung ist, Schutz gewährt wird.[^21]
+Wurden alle Verfahren vor einer Behörde vor Ablauf der in Artikel 5 Absatz 2 Buchstabe a, b oder c des Protokolls vorgesehenen Frist abgeschlossen und besteht für diese Behörde kein Grund für eine Schutzverweigerung, so übersendet diese Behörde schnellstmöglich und vor Ablauf dieser Frist dem Internationalen Büro eine Erklärung, dass der Marke, die in der betroffenen Vertragspartei Gegenstand der internationalen Registrierung ist, Schutz gewährt wird.[^26]
 
 2) [Erklärung über die Schutzgewährung nach vorläufiger Schutzverweigerung]
 
@@ -609,7 +609,7 @@ Eine Behörde, die dem Internationalen Büro eine Mitteilung über eine völlige
 
 4) [Weitere Entscheidung]
 
-Sofern eine Mitteilung über eine vorläufige Schutzverweigerung nicht innerhalb der nach Artikel 5 Absatz 2 des Protokolls vorgesehenen Frist übermittelt worden ist oder sofern nach der Übersendung einer Erklärung nach Absatz 1, 2 oder 3 eine weitere von der Behörde oder einer anderen Stelle getroffene Entscheidung den Schutz der Marke berührt, muss die Behörde, soweit sie von dieser Entscheidung Kenntnis hat, unbeschadet der Regel 19 dem Internationalen Büro eine weitere Erklärung übersenden, in der der Status der Marke und gegebenenfalls die Waren und Dienstleistungen angegeben werden, für welche die Marke in der betroffenen Vertragspartei geschützt wird.[^22]
+Sofern eine Mitteilung über eine vorläufige Schutzverweigerung nicht innerhalb der nach Artikel 5 Absatz 2 des Protokolls vorgesehenen Frist übermittelt worden ist oder sofern nach der Übersendung einer Erklärung nach Absatz 1, 2 oder 3 eine weitere von der Behörde oder einer anderen Stelle getroffene Entscheidung den Schutz der Marke berührt, muss die Behörde, soweit sie von dieser Entscheidung Kenntnis hat, unbeschadet der Regel 19 dem Internationalen Büro eine weitere Erklärung übersenden, in der der Status der Marke und gegebenenfalls die Waren und Dienstleistungen angegeben werden, für welche die Marke in der betroffenen Vertragspartei geschützt wird.[^27]
 
 5) [Eintragung, Benachrichtigung des Inhabers und Übermittlung von Kopien]
 
@@ -670,7 +670,7 @@ Wurde dem Internationalen Büro eine Einschränkung des Verfügungsrechts des In
   - ii) ist der Lizenznehmer eine juristische Person, Angaben über die Rechtsnatur der juristischen Person sowie den Staat und gegebenenfalls die Gebietseinheit innerhalb des Staates, nach dessen oder deren Recht die juristische Person gegründet ist;
   - iii) dass die Lizenz nur einen Teil des Gebietes einer angegebenen benannten Vertragspartei betrifft;
   - iv) hat der Lizenznehmer einen Vertreter, den Namen und die Anschrift des Vertreters nach den Verwaltungsvorschriften;
-  - v) gegebenenfalls die Tatsache, dass die Lizenz eine ausschliessliche Lizenz oder eine alleinige Lizenz ist;[^23]
+  - v) gegebenenfalls die Tatsache, dass die Lizenz eine ausschliessliche Lizenz oder eine alleinige Lizenz ist;[^28]
   - vi) gegebenenfalls die Laufzeit der Lizenz.
 - d) Der Antrag ist vom Inhaber oder der Behörde, über die er eingereicht wird, zu unterschreiben.
 
@@ -707,7 +707,7 @@ Die Absätze 1–3 gelten sinngemäss für einen Antrag auf Änderung oder Lösc
 - a) Die Behörde einer Vertragspartei, nach deren Recht die Eintragung von Lizenzen für Marken nicht vorgesehen ist, kann dem Generaldirektor mitteilen, dass die Eintragung von Lizenzen in das internationale Register in dieser Vertragspartei unwirksam ist.
 - b) Die Behörde einer Vertragspartei, nach deren Recht die Eintragung von Lizenzen für Marken vorgesehen ist, kann vor dem Datum, an dem die vorliegende Regel in Kraft tritt, oder dem Datum, an dem diese Vertragspartei durch das Protokoll gebunden wird, dem Generaldirektor mitteilen, dass die Eintragung von Lizenzen in das internationale Register in dieser Vertragspartei unwirksam ist. Diese Mitteilung kann jederzeit zurückgenommen werden.
 
-## Regel 21[^24]Ersetzung einer nationalen oder regionalen Eintragung durch eine internationale Registrierung
+## Regel 21[^29]Ersetzung einer nationalen oder regionalen Eintragung durch eine internationale Registrierung
 
 1) [Antrag und Mitteilung]
 
@@ -764,7 +764,7 @@ Das Internationale Büro trägt die nach den Absätzen 1 bis 3 mitgeteilten Anga
   - iii) die die Basiseintragung berührenden Tatsachen und Entscheidungen oder, falls die betreffende internationale Registrierung auf einem Basisgesuch beruht, das nicht zu einer Eintragung geführt hat, die das Basisgesuch berührenden Tatsachen und Entscheidungen, oder, falls die internationale Registrierung auf einem Basisgesuch beruht, das zu einer Eintragung geführt hat, die diese Eintragung berührenden Tatsachen und Entscheidungen sowie das Datum des Wirksamwerdens dieser Tatsachen und Entscheidungen; und
   - iv) falls die genannten Tatsachen und Entscheidungen die internationale Registrierung nur in Bezug auf einige der Waren und Dienstleistungen berühren, diejenigen Waren und Dienstleistungen, die von den Tatsachen und Entscheidungen berührt beziehungsweise nicht berührt werden.
 - b) Hat ein in Artikel 6 Absatz 3 Ziffer i, ii oder iii des Protokolls genanntes Verfahren vor Ablauf der Frist von fünf Jahren begonnen, hat es aber vor Ablauf dieser Frist nicht zu der in Artikel 6 Absatz 3 Satz 2 des Protokolls genannten rechtskräftigen Entscheidung oder zu der Rücknahme oder dem Verzicht nach Artikel 6 Absatz 3 Satz 3 des Protokolls geführt, so teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat und so bald wie möglich nach Ablauf der genannten Frist, dies dem Internationalen Büro mit.
-- c)[^25] Sobald das unter Buchstabe b genannte Verfahren zu der in Artikel 6 Absatz 3 Satz 2 des Protokolls genannten rechtskräftigen Entscheidung oder zu der Rücknahme oder dem Verzicht nach Artikel 6 Absatz 3 Satz 3 des Protokolls geführt hat, teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat, dies umgehend dem Internationalen Büro mit und macht die unter Buchstabe a Ziffern i bis iv genannten Angaben. Sofern das unter Buchstabe b genannte Verfahren abgeschlossen worden ist, aber nicht zu einem rechtskräftigen Urteil, einer rechtskräftigen Entscheidung, einer Rücknahme oder einem Verzicht, wie oben genannt, geführt hat, teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat oder auf Antrag des Inhabers, dies umgehend dem Internationalen Büro mit.
+- c)[^30] Sobald das unter Buchstabe b genannte Verfahren zu der in Artikel 6 Absatz 3 Satz 2 des Protokolls genannten rechtskräftigen Entscheidung oder zu der Rücknahme oder dem Verzicht nach Artikel 6 Absatz 3 Satz 3 des Protokolls geführt hat, teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat, dies umgehend dem Internationalen Büro mit und macht die unter Buchstabe a Ziffern i bis iv genannten Angaben. Sofern das unter Buchstabe b genannte Verfahren abgeschlossen worden ist, aber nicht zu einem rechtskräftigen Urteil, einer rechtskräftigen Entscheidung, einer Rücknahme oder einem Verzicht, wie oben genannt, geführt hat, teilt die Ursprungsbehörde, wenn sie davon Kenntnis hat oder auf Antrag des Inhabers, dies umgehend dem Internationalen Büro mit.
 
 2) [Eintragung und Übermittlung der Mitteilung; Löschung der internationalen Registrierung]
 
@@ -832,7 +832,7 @@ Das Internationale Büro übermittelt die in Absatz 1 genannte Mitteilung in dem
 - a)
   Vorbehaltlich des Absatzes 7) Buchstabe b) hat die nachträgliche Benennung Folgendes zu enthalten oder anzugeben:
   - i) die Nummer der betreffenden internationalen Registrierung;
-  - ii)[^26] den Namen des Inhabers;
+  - ii)[^31] den Namen des Inhabers;
   - iii) die Vertragspartei, die benannt worden ist;
   - iv) falls die nachträgliche Benennung für alle in der betreffenden internationalen Registrierung angegebenen Waren und Dienstleistungen gilt, diese Tatsache, oder, wenn die nachträgliche Benennung lediglich für einen Teil der in der betreffenden internationalen Registrierung angegebenen Waren und Dienstleistungen gilt, diese Waren und Dienstleistungen;
   - v) die Höhe der zu zahlenden Gebühren und die gewählte Zahlungsweise oder den Auftrag zur Abbuchung des erforderlichen Gebührenbetrags von einem beim Internationalen Büro eröffneten Konto sowie die Bezeichnung des Einzahlers oder Auftraggebers; und
@@ -908,10 +908,10 @@ Werden die Erfordernisse des Absatzes 2 Buchstabe a) nicht erfüllt, so wird die
 2) [Inhalt des Antrags]
 
 - a)
-  Ein Antrag nach Absatz 1 Buchstabe a hat neben der beantragten Eintragung Folgendes zu enthalten oder anzugeben:[^27]
+  Ein Antrag nach Absatz 1 Buchstabe a hat neben der beantragten Eintragung Folgendes zu enthalten oder anzugeben:[^32]
   - i) die Nummer der betreffenden internationalen Registrierung;
   - ii) den Namen des Inhabers oder den Namen des Vertreters, wenn die Änderung den Namen oder die Anschrift des Vertreters betrifft;
-  - iii)[^28] im Fall einer Änderung des Inhabers der internationalen Registrierung den nach den Verwaltungsvorschriften angegebenen Namen und die Anschrift sowie die E-Mail-Adresse der natürlichen oder juristischen Person, die im Antrag als neuer Inhaber der internationalen Registrierung genannt wird (im Folgenden als «Erwerber» bezeichnet);
+  - iii)[^33] im Fall einer Änderung des Inhabers der internationalen Registrierung den nach den Verwaltungsvorschriften angegebenen Namen und die Anschrift sowie die E-Mail-Adresse der natürlichen oder juristischen Person, die im Antrag als neuer Inhaber der internationalen Registrierung genannt wird (im Folgenden als «Erwerber» bezeichnet);
   - iv) im Fall einer Änderung des Inhabers der internationalen Registrierung die Vertragspartei oder die Vertragsparteien, für die der Erwerber die Voraussetzungen nach Artikel 2 des Protokolls für die Inhaberschaft einer internationalen Registrierung erfüllt;
   - v) im Fall einer Änderung des Inhabers der internationalen Registrierung, wenn die nach Ziffer iii angegebene Anschrift des Erwerbers nicht im Gebiet der nach Ziffer iv angegebenen Vertragspartei oder einer der Vertragsparteien liegt und sofern der Erwerber nicht angegeben hat, Angehöriger eines Vertragsstaats oder eines Staates zu sein, der Mitglied einer Vertragsorganisation ist, die Anschrift der Niederlassung oder des Wohnsitzes des Erwerbers in der Vertragspartei oder in einer der Vertragsparteien, für die der Erwerber die Voraussetzungen für die Inhaberschaft einer internationalen Registrierung erfüllt;
   - vi) im Fall einer Änderung des Inhabers der internationalen Registrierung, die nicht alle Waren und Dienstleistungen und nicht alte benannten Vertragsparteien betrifft, die Waren und Dienstleistungen und die benannten Vertragsparteien, auf die sich die Änderung des Inhabers bezieht; und
@@ -1066,7 +1066,7 @@ Die Tatsache, dass die in Artikel 7 Absatz 3 des Protokolls genannte offiziöse 
   - i) der Grundgebühr;
   - ii) gegebenenfalls der Zusatzgebühr; und
   - iii) der Ergänzungsgebühr beziehungsweise der individuellen Gebühr für jede benannte Vertragspartei, für die keine Erklärung über die Schutzverweigerung nach Regel 18<sup>ter</sup> oder Ungültigerklärung in Bezug auf alle betroffenen Waren und Dienstleistungen im internationalen Register eingetragen ist, wie unter Nummer 6 des Gebührenverzeichnisses angegeben oder genannt. Die Zahlung kann jedoch innerhalb von sechs Monaten nach dem Datum erfolgen, an dem die Erneuerung der internationalen Registrierung vorzunehmen ist, sofern gleichzeitig die unter Nummer 6.5 des Gebührenverzeichnisses angegebene Zuschlagsgebühr entrichtet wird.
-- b)[^29] Gehen Zahlungen zum Zweck der Erneuerung beim Internationalen Büro mehr als sechs Monate vor dem Datum ein, an dem die Erneuerung der internationalen Registrierung fällig ist, so gelten sie als sechs Monate vor dem Fälligkeitsdatum der Erneuerung eingegangen.
+- b)[^34] Gehen Zahlungen zum Zweck der Erneuerung beim Internationalen Büro mehr als sechs Monate vor dem Datum ein, an dem die Erneuerung der internationalen Registrierung fällig ist, so gelten sie als sechs Monate vor dem Fälligkeitsdatum der Erneuerung eingegangen.
 - c) Ist unbeschadet des Absatzes 2 eine Erklärung gemäss Regel 18<sup>ter</sup> Absatz 2 oder 4 im internationalen Register für eine Vertragspartei eingetragen worden, für welche die Zahlung einer individuellen Gebühr nach Buchstabe a Ziffer iii geschuldet ist, so wird der Betrag dieser individuellen Gebühr nur unter Berücksichtigung der in der genannten Erklärung angegebenen Waren und Dienstleistungen ermittelt.
 
 2) [Weitere Einzelheiten]
@@ -1074,7 +1074,7 @@ Die Tatsache, dass die in Artikel 7 Absatz 3 des Protokolls genannte offiziöse 
 - a) Beabsichtigt der Inhaber nicht, die internationale Registrierung für eine benannte Vertragspartei, für die keine Erklärung über die Schutzverweigerung nach Regel 18<sup>ter</sup> in Bezug auf alle betroffenen Waren und Dienstleistungen im internationalen Register eingetragen ist, zu erneuern, so ist der Zahlung der erforderlichen Gebühren eine Erklärung des Inhabers beizufügen, dass die Erneuerung der internationalen Registrierung für diese Vertragspartei im internationalen Register nicht einzutragen ist.
 - b) Beabsichtigt der Inhaber, die internationale Registrierung für eine benannte Vertragspartei ungeachtet der Tatsache zu erneuern, dass für diese Vertragspartei im internationalen Register eine Erklärung über die Schutzverweigerung nach Regel 18<sup>ter</sup> in Bezug auf alle betroffenen Waren und Dienstleistungen eingetragen ist, so ist der Zahlung der erforderlichen Gebühren einschliesslich der Ergänzungsgebühr beziehungsweise der individuellen Gebühr für diese Vertragspartei eine Erklärung des Inhabers beizufügen, dass die Erneuerung der internationalen Registrierung für diese Vertragspartei für die betroffenen Waren und Dienstleistungen im internationalen Register einzutragen ist.
 - c) Die internationale Registrierung wird für eine benannte Vertragspartei, für die eine Ungültigerklärung hinsichtlich aller Waren und Dienstleistungen nach Regel 19 Absatz 2 oder ein Verzicht nach Regel 27 Absatz 1 Buchstabe a eingetragen worden ist, nicht erneuert. Die internationale Registrierung wird in Bezug auf eine benannte Vertragspartei für diejenigen Waren und Dienstleistungen nicht erneuert, für die eine Ungültigerklärung der Wirkungen der internationalen Registrierung in dieser Vertragspartei nach Regel 19 Absatz 2 oder eine Einschränkung nach Regel 27 Absatz 1 Buchstabe a eingetragen worden ist.
-- d) ….
+- d) …
 - e) Die Tatsache, dass die internationale Registrierung nicht für alle benannten Vertragsparteien erneuert wird, gilt nicht als Änderung im Sinne des Artikels 7 Absatz 2 des Protokolls.
 
 3) [Nicht ausreichende Gebühren]
@@ -1128,8 +1128,8 @@ Das Internationale Büro teilt die Erneuerung den Behörden der beteiligten bena
   - xi) die nach den Regeln 20, 20<sup>bis</sup>, 21, 21<sup>bis</sup>, 22 Absatz 2 Buchstabe a, 23 und 27 Absatz 4 eingetragenen Informationen;
   - xii) die nicht erneuerten internationalen Registrierungen;
   - xiii) Eintragungen der nach Regel 3 Absatz 2 Buchstabe b mitgeteilten Bestellung des Vertreters des Inhabers und Löschungen auf Antrag des Inhabers oder des Vertreters des Inhabers nach Regel 3 Absatz 6 Buchstabe a.
-- b) Die Wiedergabe der Marke wird in der im internationalen Gesuch erscheinenden Form veröffentlicht. Hat der Hinterleger die in Regel 9 Absatz 4 Buchstabe a Ziffer vi genannte Erklärung abgegeben, so wird in der Veröffentlichung darauf hingewiesen.
-- c) Wird eine farbige Wiedergabe der Marke nach Regel 9 Absatz 4 Buchstabe a Ziffer v oder vii eingereicht, so enthält das Blatt sowohl eine Wiedergabe der Marke in Schwarzweiss als auch eine Wiedergabe in Farbe.
+- b)[^35] Die Abbildung der Marke wird in der im internationalen Gesuch eingereichten Form veröffentlicht. Hat der Hinterleger die in Regel 9 Absatz 4 Buchstabe a Ziffer vi genannte Erklärung abgegeben, so wird in der Veröffentlichung darauf hingewiesen.
+- c)[^36] …
 
 2) [Informationen über besondere Erfordernisse und bestimmte Erklärungen von Vertragsparteien sowie andere allgemeine Informationen]
 
@@ -1228,7 +1228,7 @@ Alle aufgrund dieser Ausführungsordnung fälligen Zahlungen sind in Schweizer W
 Die nachstehenden Eintragungen sind gebührenfrei:
 
 - i) die Bestellung eines Vertreters, jede Änderung betreffend einen Vertreter und die Löschung der Eintragung eines Vertreters;
-- ii)[^30] jede Änderung betreffend die Telefonnummer, Zustellanschrift, E-Mail-Adresse und jedes andere Mittel der Kommunikation mit dem Hinterleger, Inhaber oder Vertreter, wie in den Verwaltungsvorschriften angegeben;
+- ii)[^37] jede Änderung betreffend die Telefonnummer, Zustellanschrift, E-Mail-Adresse und jedes andere Mittel der Kommunikation mit dem Hinterleger, Inhaber oder Vertreter, wie in den Verwaltungsvorschriften angegeben;
 - iii) die Löschung der internationalen Registrierung;
 - iv) jeder Verzicht nach Regel 25 Absatz 1 Buchstabe a Ziffer iii;
 - v) jede Einschränkung im internationalen Gesuch selbst nach Regel 9 Absatz 4 Buchstabe a Ziffer xiii oder in einer nachträglichen Benennung nach Regel 24 Absatz 3 Buchstabe a Ziffer iv;
@@ -1263,7 +1263,7 @@ Jede in Bezug auf eine Vertragspartei, die eine Erklärung nach Artikel 8 Absatz
 1) Hat ein Staat («Nachfolgestaat»), dessen Hoheitsgebiet vor der Unabhängigkeit des Staates Teil des Hoheitsgebiets einer Vertragspartei («Vorgängervertragspartei») war, beim Generaldirektor eine Weitergeltungserklärung hinterlegt, welche die Anwendung des Protokolls durch den Nachfolgestaat bewirkt, so wirkt sich eine internationale Registrierung mit einer in der Vorgängervertragspartei vor dem in Absatz 2 festgesetzten Datum wirksamen Ausdehnung des Schutzes im Nachfolgestaat erst aus, wenn folgende Voraussetzungen erfüllt sind:
 
 - i) Hinterlegung eines Gesuchs beim Internationalen Büro um Fortdauer der Wirkungen der betreffenden internationalen Registrierung im Nachfolgestaat innerhalb von sechs Monaten nach dem Datum einer vom Internationalen Büro zu diesem Zweck an den Inhaber der internationalen Registrierung übersandten Mitteilung; und
-- ii)[^31] Zahlung an das Internationale Büro innerhalb derselben Frist der unter der Nr. 10.1 des Gebührenverzeichnisses dem Internationalen Büro zustehenden Gebühr und der unter der Nr. 10.2 dieses Gebührenverzeichnisses angegebenen Gebühr, die dieses an den Nachfolgestaat überweist.
+- ii)[^38] Zahlung an das Internationale Büro innerhalb derselben Frist der unter der Nr. 10.1 des Gebührenverzeichnisses dem Internationalen Büro zustehenden Gebühr und der unter der Nr. 10.2 dieses Gebührenverzeichnisses angegebenen Gebühr, die dieses an den Nachfolgestaat überweist.
 
 2) Das in Absatz 1 genannte Datum ist das vom Nachfolgestaat dem Internationalen Büro für die Zwecke dieser Regel notifizierte Datum; allerdings darf dieses Datum nicht vor dem Datum der Unabhängigkeit des Nachfolgestaats liegen.
 
@@ -1311,7 +1311,7 @@ Ist an dem Datum, an dem die vorliegende Regel in Kraft tritt, oder dem Datum, v
 
 7) [Übergangsbestimmung hinsichtlich der Teilersetzung]
 
-Kein Amt ist verpflichtet, Regel 21 Absatz 3 Buchstabe d Satz 2 vor dem 1. Februar 2025 anzuwenden.[^32]
+Kein Amt ist verpflichtet, Regel 21 Absatz 3 Buchstabe d Satz 2 vor dem 1. Februar 2025 anzuwenden.[^39]
 
 ## Regel 41Verwaltungsvorschriften
 
@@ -1333,18 +1333,18 @@ Die Versammlung kann den Generaldirektor auffordern, Bestimmungen der Verwaltung
 
 Im Falle eines Widerspruchs zwischen einer Bestimmung der Verwaltungsvorschriften einerseits und einer Bestimmung des Protokolls oder dieser Ausführungsordnung andererseits hat letztere Vorrang.
 
-# Gebührenverzeichnis[^33]
+# Gebührenverzeichnis[^40]
 
-(am 1. November 2021 geltender Text)
+(am 1. Februar 2023 geltender Text)
 
 |  | Schweizer Franken |
 |---|---|
 | 1. … |  |
 | 2. Internationales Gesuch |  |
 | Folgende Gebühren sind zu zahlen; sie umfassen einen Zeitraum von 10 Jahren: |  |
-| 2.1 Grundgebühr (Artikel 8 Absatz 2 Ziffer i des Protokolls)[^34]* |  |
-| 2.1.1 wenn keine der Wiedergaben der Marke in Farbe ist | 653 |
-| 2.1.2 wenn eine der Wiedergaben der Marke in Farbe ist | 903 |
+| 2.1 Grundgebühr (Artikel 8 Absatz 2 Ziffer i des Protokolls)[^41]* |  |
+| 2.1.1 wenn keine der Abbildungen der Marke in Farbe ist | 653 |
+| 2.1.2 wenn eine der Abbildungen der Marke in Farbe ist | 903 |
 | 2.2 Zusatzgebühr für jede die dritte Klasse übersteigende Klasse der Waren oder Dienstleistungen, sofern nicht ausschliesslich Vertragsparteien benannt werden, für die individuelle Gebühren (siehe Nr. 2.4) zu zahlen sind (Art. 8 Abs. 2 Ziff. ii und 7 Bst. a Ziff. i des Prot.) | 100 |
 | 2.3 Ergänzungsgebühr für jede benannte Vertragspartei, sofern es sich bei der benannten Vertragspartei nicht um eine Vertragspartei handelt, für die eine individuelle Gebühr (siehe Nr. 2.4) zu zahlen ist (Art. 8 Abs. 2 Ziff. iii und 7 Bst. a Ziff. ii des Prot.) | 100 |
 | 2.4 Individuelle Gebühr für jede Vertragspartei, für die eine individuelle Gebühr (anstatt einer Ergänzungsgebühr) zu zahlen ist, sofern es sich bei der benannten Vertragspartei und bei der Vertragspartei der Ursprungsbehörde nicht um Staaten handelt, die auch durch das Abkommen gebunden sind; in diesem Fall ist für die benannte Vertragspartei eine Ergänzungsgebühr zu zahlen (Art. 8 Abs. 7 Bst. a und 9<sup>sexies</sup> Abs. 1 Bst. b des Prot.): Der Betrag der individuellen Gebühr wird von jeder betroffenen Vertragspartei festgesetzt |  |
@@ -1391,7 +1391,7 @@ Im Falle eines Widerspruchs zwischen einer Bestimmung der Verwaltungsvorschrifte
 | 10.1 Dem internationalen Büro zustehende Gebühr | 23 |
 | 10.2 Vom Internationalen Büro an den Nachfolgestaat zu überweisende Gebühr | 41 |
 
-# Verwaltungsvorschriften für die Anwendung des Protokolls zum Madrider Abkommen über die internationale Registrierung von Marken[^35]
+# Verwaltungsvorschriften für die Anwendung des Protokolls zum Madrider Abkommen über die internationale Registrierung von Marken[^42]
 
 (Am 1. Februar 2021 geltender Text)
 
@@ -1544,19 +1544,26 @@ Die Zahlung der Gebühren an das Internationale Büro erfolgt:
 [^17]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
 [^18]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
 [^19]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
-[^20]: Die Annahme dieser Bestimmung durch die Versammlung des Madrider Verbands erfolgte in dem Verständnis, dass eine Erklärung über die Schutzgewährung mehrere inernationale Registrierungen betreffen und die Form einer Liste haben kann, welche – elektronisch oder in Papierform übermittelt – die Identifizierung dieser internationalen Registrierungen erlaubt.
-[^21]: Die Annahme der Absätze 1 und 2 dieser Regel durch die Versammlung des Madrider Verbands erfolgte in dem Verständnis, dass, sofern Regel 34 Absatz 3 Anwendung findet, die Schutzgewährung erst erfolgt, wenn der zweite Teilbetrag entrichtet ist.
-[^22]: Von der Versammlung des Madrider Verbands gebilligte Auslegungserklärung: «Die Bezugnahme in Regel 18ter Absatz 4 auf eine weitere Entscheidung, die den Schutz der Marke berührt, gilt auch für den Fall, dass das Amt diese weitere Entscheidung trifft, zum Beispiel für den Fall einer Wiedereinsetzung in den vorigen Stand, selbst wenn das Amt bereits erklärt hat, dass die Verfahren vor dem Amt abgeschlossen sind.»
-[^23]: Von der Versammlung des Madrider Verbands gebilligte Auslegungserklärung: «Wenn der Antrag auf Eintragung einer Lizenz keine Angaben gemäss Regel 20bis.1)c), zu der Tatsache enthält, dass die Lizenz eine ausschliessliche Lizenz oder eine alleinige Lizenz ist, wird angenommen, dass es sich um eine nicht exklusive Lizenz handelt.»
-[^24]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2023 66).
-[^25]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
-[^26]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
-[^27]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
-[^28]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
-[^29]: Fassung gemäss der am 1. Nov. 2022 in Kraft getretenen Änd. (AS 2023 67).
-[^30]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
+[^20]: Fassung gemäss der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^21]: Fassung gemäss der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^22]: Fassung gemäss der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^23]: Fassung gemäss der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^24]: Fassung gemäss der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^25]: Die Annahme dieser Bestimmung durch die Versammlung des Madrider Verbands erfolgte in dem Verständnis, dass eine Erklärung über die Schutzgewährung mehrere inernationale Registrierungen betreffen und die Form einer Liste haben kann, welche – elektronisch oder in Papierform übermittelt – die Identifizierung dieser internationalen Registrierungen erlaubt.
+[^26]: Die Annahme der Absätze 1 und 2 dieser Regel durch die Versammlung des Madrider Verbands erfolgte in dem Verständnis, dass, sofern Regel 34 Absatz 3 Anwendung findet, die Schutzgewährung erst erfolgt, wenn der zweite Teilbetrag entrichtet ist.
+[^27]: Von der Versammlung des Madrider Verbands gebilligte Auslegungserklärung: «Die Bezugnahme in Regel 18ter Absatz 4 auf eine weitere Entscheidung, die den Schutz der Marke berührt, gilt auch für den Fall, dass das Amt diese weitere Entscheidung trifft, zum Beispiel für den Fall einer Wiedereinsetzung in den vorigen Stand, selbst wenn das Amt bereits erklärt hat, dass die Verfahren vor dem Amt abgeschlossen sind.»
+[^28]: Von der Versammlung des Madrider Verbands gebilligte Auslegungserklärung: «Wenn der Antrag auf Eintragung einer Lizenz keine Angaben gemäss Regel 20bis.1)c), zu der Tatsache enthält, dass die Lizenz eine ausschliessliche Lizenz oder eine alleinige Lizenz ist, wird angenommen, dass es sich um eine nicht exklusive Lizenz handelt.»
+[^29]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2023 66).
+[^30]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
 [^31]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
-[^32]: Eingefügt gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2023 66).
-[^33]: Bereinigt gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
-[^34]: * Für internationale Gesuche, die von Hinterlegern eingereicht werden, deren Ursprungsland zu denen am wenigsten entwickelten Ländern gemäss Liste der Vereinten Nationen gehört, ist nur 10 Prozent der vorgeschriebenen Grundgebühr zu zahlen (gerundet auf die nächste ganze Zahl). Somit beträgt die Grundgebühr 65 Schweizer Franken, wenn keine der Wiedergaben der Marke in Farbe ist, bzw. auf 90 Schweizer Franken, wenn eine der Wiedergaben der Marke in Farbe ist.
-[^35]: Bereinigt gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 172).
+[^32]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
+[^33]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
+[^34]: Fassung gemäss der am 1. Nov. 2022 in Kraft getretenen Änd. (AS 2023 67).
+[^35]: Fassung gemäss der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^36]: Aufgehoben durch die am 1. Febr. 2023 in Kraft getretene Änd. (AS 2023 68).
+[^37]: Fassung gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 92).
+[^38]: Fassung gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624).
+[^39]: Eingefügt gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2023 66).
+[^40]: Bereinigt gemäss der am 1. Nov. 2021 in Kraft getretenen Änd. (AS 2021 624) und der am 1. Febr. 2023 in Kraft getretenen Änd. (AS 2023 68).
+[^41]: * Für internationale Gesuche, die von Hinterlegern eingereicht werden, deren Ursprungsland zu denen am wenigsten entwickelten Ländern gemäss Liste der Vereinten Nationen gehört, ist nur 10 Prozent der vorgeschriebenen Grundgebühr zu zahlen (gerundet auf die nächste ganze Zahl). Somit beträgt die Grundgebühr 65 Schweizer Franken, wenn keine der Abbildungen der Marke in Farbe ist, bzw. auf 90 Schweizer Franken, wenn eine der Abbildungen der Marke in Farbe ist.
+[^42]: Bereinigt gemäss der am 1. Febr. 2021 in Kraft getretenen Änd. (AS 2021 172).
