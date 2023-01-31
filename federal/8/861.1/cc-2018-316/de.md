@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/316"
 title: "Verordnung vom 25. April 2018 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHV)"
 short: "KBFHV"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20190201/de/xml/fedlex-data-admin-ch-eli-cc-2018-316-20190201-de-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2018-316-20230201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Finanzhilfen für familienergänzende <br>Kinderbetreuung
 
 (KBFHV)
 
-vom 25. April 2018 (Stand am 1. Februar 2019)
+vom 25. April 2018 (Stand am 1. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -36,14 +36,14 @@ Diese Verordnung regelt für die Finanzhilfen nach Artikel 1 Absatz 2 KBFHG:
 - d. die Ausrichtung der Finanzhilfen;
 - e. die Evaluation der Auswirkungen der Finanzhilfen.
 
-###### Art. 2 Zeitlicher Geltungsbereich
+###### Art. 2[^2] Zeitlicher Geltungsbereich
 
 Diese Verordnung gilt für:
 
-- a.[^2] Institutionen nach dem 2. Kapitel, die spätestens am 31. Januar 2023 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der Durchführung einer Massnahme beginnen;
-- b.[^3] Projekte mit Innovationscharakter nach dem 3. Kapitel, die spätestens am 31. Januar 2023 beginnen;
-- c. Subventionserhöhungen nach dem 4. Kapitel, die spätestens auf den 30. Juni 2023 wirksam werden;
-- d. Projekte nach dem 5. Kapitel, bei denen mit der Erarbeitung des Detailkonzepts spätestens am 30. Juni 2023 begonnen wird.
+- a. Institutionen nach dem 2. Kapitel, die spätestens am 31. Dezember 2024 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der Durchführung einer Massnahme beginnen;
+- b. Projekte mit Innovationscharakter nach dem 3. Kapitel, die spätestens am 31. Dezember 2024 beginnen;
+- c. Subventionserhöhungen nach dem 4. Kapitel, die spätestens auf den 31. Dezember 2024 wirksam werden;
+- d. Projekte nach dem 5. Kapitel, bei denen mit der Erarbeitung des Detailkonzepts spätestens am 31. Dezember 2024 begonnen wird.
 
 # 2. Kapitel: Finanzhilfen für die Schaffung von familienergänzenden Betreuungsplätzen für Kinder
 
@@ -75,12 +75,12 @@ Finanzhilfen können Kindertagesstätten erhalten, die:
 
 <sup>3</sup>
 
-Ob eine wesentliche Erhöhung des Angebotes vorliegt, wird im Vergleich zum gesamten bestehenden Angebot beurteilt; als wesentliche Erhöhung des Angebotes gilt:[^4]
+Als wesentliche Erhöhung des Angebotes gilt:[^3]
 
 - a. eine Erhöhung der Anzahl Plätze um einen Drittel, mindestens aber um 10 Plätze; oder
 - b. eine Ausdehnung der Öffnungszeiten um einen Drittel, mindestens aber um 375 Stunden pro Jahr.
 
-<sup>4</sup> Wird eine bestehende Kindertagesstätte unter neuer Trägerschaft weitergeführt oder neu eröffnet, so gilt sie nicht als neue Institution. Dies ist insbesondere dann der Fall, wenn Kinder, Personal oder Teile der Infrastruktur der bestehenden Kindertagesstätte übernommen werden.[^5]
+<sup>4</sup> Wird eine bestehende Kindertagesstätte unter neuer Trägerschaft weitergeführt oder neu eröffnet, so gilt sie nicht als neue Institution. Dies ist insbesondere dann der Fall, wenn Kinder, Personal oder Teile der Infrastruktur der bestehenden Kindertagesstätte übernommen werden.[^4]
 
 ###### Art. 5 Langfristige Finanzierung
 
@@ -115,12 +115,12 @@ Finanzhilfen können Einrichtungen für schulergänzende Betreuung erhalten, die
 
 <sup>3</sup>
 
-Ob eine wesentliche Erhöhung des Angebotes vorliegt, wird im Vergleich zum gesamten bestehenden Angebot beurteilt; als wesentliche Erhöhung des Angebotes gilt:[^6]
+Als wesentliche Erhöhung des Angebotes gilt:[^5]
 
 - a. eine Erhöhung der Anzahl Plätze um einen Drittel, mindestens aber um 10 Plätze; oder
 - b. eine Ausdehnung der Öffnungszeiten durch eine Erhöhung der Anzahl Betreuungseinheiten um einen Drittel, mindestens aber um 50 Betreuungseinheiten pro Jahr.
 
-<sup>4</sup> Wird eine bestehende Einrichtung für die schulergänzende Betreuung unter neuer Trägerschaft weitergeführt oder neu eröffnet, so gilt sie nicht als neue Institution. Dies ist insbesondere dann der Fall, wenn Kinder, Personal oder Teile der Infrastruktur der bestehenden Einrichtung für die schulergänzende Betreuung übernommen werden.[^7]
+<sup>4</sup> Wird eine bestehende Einrichtung für die schulergänzende Betreuung unter neuer Trägerschaft weitergeführt oder neu eröffnet, so gilt sie nicht als neue Institution. Dies ist insbesondere dann der Fall, wenn Kinder, Personal oder Teile der Infrastruktur der bestehenden Einrichtung für die schulergänzende Betreuung übernommen werden.[^6]
 
 ###### Art. 8 Langfristige Finanzierung
 
@@ -169,7 +169,7 @@ Strukturen für die Koordination der Betreuung in Tagesfamilien können Finanzhi
 Das Beitragsgesuch muss enthalten:
 
 - a. eine genaue Beschreibung des zu unterstützenden Vorhabens, insbesondere auch Informationen über das Ziel und den Bedarf, sowie alle notwendigen Angaben über die am Vorhaben Beteiligten;
-- b.[^8] für Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung einen detaillierten Voranschlag, ein Finanzierungskonzept, das mindestens sechs Jahre umfasst, und einen konkreten Bedarfsnachweis mit einer Anmeldeliste;
+- b.[^7] für Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung einen detaillierten Voranschlag, ein Finanzierungskonzept, das mindestens sechs Jahre umfasst, und einen konkreten Bedarfsnachweis mit einer Anmeldeliste;
 - c. für Massnahmen von Strukturen für die Koordination der Betreuung in Tagesfamilien einen detaillierten Voranschlag und ein Finanzierungskonzept sowie für die Aus- und Weiterbildung ein Jahresprogramm und die Anzahl beschäftigter Tagesfamilien.
 
 <sup>2</sup> Die vollständigen Beitragsgesuche sind vor der Betriebsaufnahme der Institution, vor der Erhöhung des Angebots oder vor der Durchführung der entsprechenden Massnahme beim Bundesamt für Sozialversicherungen (BSV) einzureichen, frühestens jedoch vier Monate vorher.
@@ -185,7 +185,7 @@ Das BSV übermittelt das Beitragsgesuch der zuständigen Behörde jenes Kantons 
 - a. wie der Kanton das entsprechende Vorhaben grundsätzlich beurteilt;
 - b. ob aus Sicht des Kantons das entsprechende Vorhaben einem Bedarf entspricht;
 - c. ob aus Sicht des Kantons die Qualitätsanforderungen erfüllt sind;
-- d. ob eine allenfalls notwendige Bewilligung im Sinne der Pflegekinderverordnung vom 19. Oktober 1977[^9] voraussichtlich erteilt werden wird;
+- d. ob eine allenfalls notwendige Bewilligung im Sinne der Pflegekinderverordnung vom 19. Oktober 1977[^8] voraussichtlich erteilt werden wird;
 - e. wie der Kanton das Finanzierungskonzept hinsichtlich eines langfristigen Bestehens der Institution nach Artikel 4 oder 7 beurteilt.
 
 <sup>2</sup> Das BSV stellt dem Kanton für die Stellungnahme entsprechende Formulare zur Verfügung.
@@ -207,7 +207,7 @@ Das BSV legt den Betrag der Finanzhilfe fest:
 
 <sup>3</sup> Dem BSV sind die entsprechenden Unterlagen innert 3 Monaten nach Ablauf des Beitragsjahres beziehungsweise nach Beendigung des Projektes einzureichen. Bei Vorliegen zureichender Gründe kann die Frist vor ihrem Ablauf auf schriftliches Gesuch hin um maximal 1 Monat erstreckt werden. Wird die ordentliche oder erstreckte Frist ohne triftigen Grund nicht eingehalten, so wird die auszurichtende Finanzhilfe bei einer Verspätung bis zu 1 Monat um einen Fünftel und für jeden weiteren Monat um einen weiteren Fünftel gekürzt.
 
-<sup>4</sup> Das BSV kann auf schriftlichen Antrag hin Vorschüsse gewähren. Diese werden an Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung erst ausgerichtet, nachdem die Gesuchstellenden dem BSV eine Kopie einer allenfalls notwendigen Bewilligung im Sinne der Pflegekinderverordnung vom 19. Oktober 1977[^10] vorgelegt und schriftlich mitgeteilt haben, dass die Betriebsaufnahme oder Erhöhung des Angebotes erfolgt ist.
+<sup>4</sup> Das BSV kann auf schriftlichen Antrag hin Vorschüsse gewähren. Diese werden an Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung erst ausgerichtet, nachdem die Gesuchstellenden dem BSV eine Kopie einer allenfalls notwendigen Bewilligung im Sinne der Pflegekinderverordnung vom 19. Oktober 1977[^9] vorgelegt und schriftlich mitgeteilt haben, dass die Betriebsaufnahme oder Erhöhung des Angebotes erfolgt ist.
 
 <sup>5</sup> Die Empfänger von Finanzhilfen sind verpflichtet, das BSV umgehend über wesentliche Änderungen zu informieren.
 
@@ -364,14 +364,14 @@ Finanzhilfen können Projekte nach Absatz 1 erhalten, die:
 Bei Betreuungsangeboten im Vorschulbereich gelten:
 
 - a. als übliche Öffnungszeiten: mindestens elf Stunden pro Tag zwischen 6 und 19 Uhr während mindestens fünf Tagen pro Woche und während mindestens 48 Wochen pro Jahr;
-- b.[^11] als wesentlich erweiterte Öffnungszeiten: mindestens zehn zusätzliche Stunden pro Woche oder mindestens zwei zusätzliche Wochen pro Jahr im Vergleich zu den Öffnungszeiten nach Buchstabe a oder im Vergleich zu den bestehenden Öffnungszeiten vor der Erweiterung, wenn diese länger waren als die Öffnungszeiten nach Buchstabe a.
+- b.[^10] als wesentlich erweiterte Öffnungszeiten: mindestens zehn zusätzliche Stunden pro Woche oder mindestens zwei zusätzliche Wochen pro Jahr im Vergleich zu den Öffnungszeiten nach Buchstabe a oder im Vergleich zu den bestehenden Öffnungszeiten vor der Erweiterung, wenn diese länger waren als die Öffnungszeiten nach Buchstabe a.
 
 <sup>3</sup>
 
 Bei Betreuungsangeboten im schulergänzenden Bereich gelten:
 
 - a. als übliche Öffnungszeiten: in den unterrichtsfreien Zeiten zwischen 7 und 18 Uhr an fünf Tagen pro Woche während allen Schulwochen;
-- b.[^12] als wesentlich erweiterte Öffnungszeiten: mindestens zehn zusätzliche Stunden pro Woche oder zusätzlich während mindestens acht Schulferienwochen pro Jahr im Vergleich zu den Öffnungszeiten nach Buchstabe a oder im Vergleich zu den bestehenden Öffnungszeiten vor der Erweiterung, wenn diese länger waren als die Öffnungszeiten nach Buchstabe a.
+- b.[^11] als wesentlich erweiterte Öffnungszeiten: mindestens zehn zusätzliche Stunden pro Woche oder zusätzlich während mindestens acht Schulferienwochen pro Jahr im Vergleich zu den Öffnungszeiten nach Buchstabe a oder im Vergleich zu den bestehenden Öffnungszeiten vor der Erweiterung, wenn diese länger waren als die Öffnungszeiten nach Buchstabe a.
 
 ###### Art. 30 Anrechenbare Projektkosten und Berechnung der Finanzhilfen
 
@@ -477,34 +477,32 @@ Das BSV sorgt für die Evaluation der Auswirkungen der Finanzhilfen.
 
 ###### Art. 39
 
-Die Verordnung vom 9. Dezember 2002[^13] über Finanzhilfen für familienergänzende Kinderbetreuung wird aufgehoben.
+Die Verordnung vom 9. Dezember 2002[^12] über Finanzhilfen für familienergänzende Kinderbetreuung wird aufgehoben.
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
-###### Art. 40[^14] Finanzhilfen nach dem 2. und 3. Kapitel
+###### Art. 40[^13] Finanzhilfen nach dem 2. und 3. Kapitel
 
 <sup>1</sup>
 
-Bis zum 28. Februar 2019 können eingereicht werden:
+Bis zum 28. Februar 2023 können eingereicht werden:
 
-- a. Gesuche um Finanzhilfen für Institutionen (2. Kapitel), die zwischen dem 1. und dem 28. Februar 2019 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der Durchführung einer Massnahme beginnen;
-- b. Gesuche um Finanzhilfen für Projekte mit Innovationscharakter (3. Kapitel), die zwischen dem 1. und dem 28. Februar 2019 beginnen.
+- a. Gesuche um Finanzhilfen für Institutionen (2. Kapitel), die zwischen dem 1. und dem 28. Februar 2023 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der Durchführung einer Massnahme beginnen;
+- b. Gesuche um Finanzhilfen für Projekte mit Innovationscharakter (3. Kapitel), die zwischen dem 1. und dem 28. Februar 2023 beginnen.
 
 <sup>2</sup>
 
-Bis zum 30. Januar 2023 können eingereicht werden:
+Bis zum 30. Dezember 2024 können eingereicht werden:
 
-- a. Gesuche um Finanzhilfen für Institutionen (2. Kapitel), die spätestens am 31. Januar 2023 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der Durchführung einer Massnahme beginnen;
-- b. Gesuche um Finanzhilfen für Projekte mit Innovationscharakter (3. Kapitel), die spätestens am 31. Januar 2023 beginnen.
+- a. Gesuche um Finanzhilfen für Institutionen (2. Kapitel), die spätestens am 31. Dezember 2024 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder mit der Durchführung einer Massnahme beginnen;
+- b. Gesuche um Finanzhilfen für Projekte mit Innovationscharakter (3. Kapitel), die spätestens am 31. Dezember 2024 beginnen.
 
-<sup>3</sup> Beitragsgesuche, die spätestens am 30. Januar 2019 eingereicht wurden und die gestützt auf die Prioritätenordnung nach Artikel 4 Absatz 3 KBFHG auf einer Warteliste stehen, werden wie neue Gesuche geprüft.
+###### Art. 41[^14] Finanzhilfen nach dem 4. und 5. Kapitel
 
-###### Art. 41 Finanzhilfen nach dem 4. und 5. Kapitel
+Bis zum 30. Dezember 2024 können eingereicht werden:
 
-Bis zum 31. Juli 2018 können eingereicht werden:
-
-- a. Gesuche um Finanzhilfen für Subventionserhöhungen (4. Kapitel), die in der Zeit zwischen dem 1. Januar 2018 und dem 31. Juli 2018 wirksam werden;
-- b. Gesuche um Finanzhilfen für Projekte (5. Kapitel), bei denen mit der Erarbeitung des Detailkonzepts zwischen dem 1. Januar 2018 und dem 31. Juli 2018 begonnen wird.
+- a. Gesuche um Finanzhilfen für Subventionserhöhungen (4. Kapitel), die bis spätestens 31. Dezember 2024 wirksam werden;
+- b. Gesuche um Finanzhilfen für Projekte (5. Kapitel), bei denen mit der Erarbeitung des Detailkonzepts bis spätestens 31. Dezember 2024 begonnen wird.
 
 ## 3. Abschnitt: Inkrafttreten und Geltungsdauer
 
@@ -515,6 +513,8 @@ Bis zum 31. Juli 2018 können eingereicht werden:
 <sup>2</sup> Das 2. und das 3. Kapitel (Art. 3–20) sowie Artikel 40 gelten bis zum 31. Januar 2019.
 
 <sup>3</sup> Die Geltungsdauer nach Absatz 2 wird bis zum 31. Januar 2023 verlängert.
+
+<sup>4</sup> Die Geltungsdauer der Verordnung wird bis zum 31. Dezember 2024 verlängert.[^16]
 
 Anhang 1
 
@@ -588,17 +588,18 @@ Legende:
 - ∑ = Summe der Anzahl Plätze pro Betreuungseinheit pro Woche
 
 [^1]: SR 861
-[^2]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
-[^3]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
-[^4]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
-[^5]: Zweiter Satz eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
-[^6]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
-[^7]: Zweiter Satz eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
-[^8]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
+[^2]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 868).
+[^3]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 868).
+[^4]: Zweiter Satz eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
+[^5]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 868).
+[^6]: Zweiter Satz eingefügt durch Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
+[^7]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
+[^8]: SR 211.222.338
 [^9]: SR 211.222.338
-[^10]: SR 211.222.338
+[^10]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
 [^11]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
-[^12]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
-[^13]: [AS 2003 258, 2011 189, 2015 25]
-[^14]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
+[^12]: [AS 2003 258; 2011 189; 2015 25]
+[^13]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 868).
+[^14]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 868).
 [^15]: Fassung gemäss Ziff. I der V vom 7. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 339).
+[^16]: Eingefügt durch Ziff. I der V vom 16. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 868).
