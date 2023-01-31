@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Règlement d'exécution du 7 décembre 2006 de la convention sur le brevet européen (RE CBE 2000) (avec R relatif aux taxes)"
 short: "RE CBE 2000"
 lang: "fr"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20221101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-850-20221101-fr-xml-5.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-850-20230201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par le Conseil d’administration le 7 décembre 2006
 
 Entré en vigueur pour la Suisse le 13 décembre 2007
 
-(État le 1<sup>er</sup> novembre 2022)
+(État le 1<sup>er</sup> février 2023)
 
 # Partie I Dispositions générales et institutionnelles
 
@@ -537,34 +537,7 @@ Sans préjudice de l’art. 82, une demande de brevet européen ne peut contenir
 
 <sup>(3)</sup> Si une taxe de revendication n’est pas acquittée dans les délais, la revendication correspondante est réputée abandonnée.
 
-###### Règle 46 Forme des dessins
-
-<sup>(1)</sup> La surface utile des feuilles contenant les dessins ne doit pas excéder 26,2 cm × 17 cm. La surface utile ou la surface utilisée de ces feuilles ne doit pas comporter de cadres. Les marges minimales sont les suivantes:
-
-marge du haut: 2,5 cm
-
-marge de gauche: 2,5 cm
-
-marge de droite: 1,5 cm
-
-marge du bas: 1 cm
-
-<sup>(2)</sup>
-
-Les dessins doivent être exécutés comme suit:
-
-- a) Les dessins doivent être exécutés en lignes et traits durables, noirs, suffisamment denses et foncés, uniformément épais et bien délimités, sans couleurs ni lavis.
-- b) Les coupes doivent être indiquées par des hachures qui ne doivent pas nuire à une lecture facile des signes de référence et des lignes directrices.
-- c) L’échelle des dessins et leur exécution graphique doivent être telles qu’une reproduction électronique ou photographique effectuée avec réduction linéaire aux deux tiers permette d’en distinguer sans peine tous les détails. Si, par exception, l’échelle figure sur un dessin, elle doit être représentée graphiquement.
-- d) Tous les chiffres, lettres et signes de référence figurant dans les dessins doivent être simples et clairs. L’utilisation de parenthèses, cercles ou guillemets, en combinaison avec des chiffres et des lettres, n’est pas autorisée.
-- e) Toutes les lignes des dessins doivent en principe être tracées à l’aide d’instruments de dessin technique.
-- f) Les éléments d’une même figure doivent être proportionnés les uns par rapport aux autres, à moins qu’une différence de proportion ne soit indispensable pour la clarté de la figure.
-- g) La hauteur des chiffres et des lettres ne doit pas être inférieure à 0,32 cm. L’alphabet latin et, si telle est la pratique usuelle, l’alphabet grec, doivent être utilisés lorsque des lettres figurent sur les dessins.
-- h) Une même feuille de dessin peut contenir plusieurs figures. Lorsque des figures dessinées sur plusieurs feuilles sont censées constituer une seule figure, elles doivent être présentées de sorte que la figure d’ensemble puisse être composée sans que soit cachée aucune partie des figures qui se trouvent sur les différentes feuilles. Les différentes figures doivent être disposées, de préférence verticalement, sur une ou plusieurs feuilles, chacune étant clairement séparée des autres mais sans place perdue. Lorsque les figures ne sont pas disposées verticalement, elles doivent être présentées horizontalement, la partie supérieure des figures étant orientée du côté gauche de la feuille; elles doivent être numérotées consécutivement en chiffres arabes, indépendamment de la numérotation des feuilles.
-- i) Des signes de référence ne peuvent être utilisés pour les dessins que s’ils figurent dans la description et dans les revendications et vice‑versa. Les signes de référence des mêmes éléments doivent être uniformes dans toute la demande.
-- j) Les dessins ne doivent pas contenir de texte**,**à l’exception de quelques mots‑clés tels que «eau», «vapeur», «ouvert», «fermé», «coupe suivant AB», lorsque ceux‑ci sont indispensables à la compréhension des dessins. Ces mots‑clés doivent être placés de telle manière que leur traduction éventuelle puisse leur être substituée sans que soit cachée aucune ligne des dessins.
-
-<sup>(3)</sup> Les schémas d’étapes de processus et les diagrammes sont réputés être des dessins.
+###### Règle 46[^28]
 
 ###### Règle 47 Forme et contenu de l’abrégé
 
@@ -592,55 +565,19 @@ La demande de brevet européen ne doit pas contenir:
 
 <sup>(3)</sup> Lorsque la demande contient des déclarations visées au par. 1 b), l’Office européen des brevets peut les omettre de la demande telle que publiée, en indiquant la place et le nombre des mots omis. L’Office européen des brevets fournit sur requête une copie des passages omis.
 
-###### Règle 49 Dispositions générales relatives à la présentation des pièces de la demande
+###### Règle 49 Présentation des pièces de la demande[^29]
 
 <sup>(1)</sup> Toute traduction produite conformément à l’art. 14, par. 2, ou à la règle 40, par. 3, est réputée être une pièce de la demande de brevet européen.
 
-<sup>(2)</sup> Les pièces de la demande doivent être présentées de manière à permettre leur reproduction tant électronique que directe, en particulier par le moyen de la numérisation, de la photographie, de procédés électrostatiques, de l’offset et du microfilm en un nombre illimité d’exemplaires. Les feuilles ne doivent pas être déchirées, froissées ou pliées. Un seul côté des feuilles doit être utilisé.
+<sup>(2)</sup> Le Président de l’Office européen des brevets arrête les exigences de présentation des pièces de la demande.[^30]
 
-<sup>(3)</sup> Les pièces de la demande doivent être remises sur papier souple, fort, blanc, lisse, mat et durable, de format A4 (29,7 cm × 21 cm). Sous réserve du par. 9 et de la règle 46, par. 2 h), chaque feuille doit être utilisée de façon à ce que les petits côtés se trouvent en haut et en bas (sens vertical).[^28]
-
-<sup>(4)</sup> Chaque pièce de la demande (requête, description, revendications, dessins, abrégé) doit commencer sur une nouvelle feuille. Toutes les feuilles doivent être réunies de façon à pouvoir être facilement feuilletées et aisément séparées et réunies à nouveau.
-
-<sup>(5)</sup> Sous réserve de la règle 46, par. 1, les marges minimales doivent être les suivantes:
-
-marge du haut: 2 cm
-
-marge de gauche: 2,5 cm
-
-marge de droite: 2 cm
-
-marge du bas: 2 cm
-
-Le maximum recommandé des marges citées ci‑dessus est le suivant:
-
-marge du haut: 4 cm
-
-marge de gauche: 4 cm
-
-marge de droite: 3 cm
-
-marge du bas: 3 cm
-
-<sup>(6)</sup> Toutes les feuilles de la demande doivent être numérotées consécutivement en chiffres arabes. Les numéros des feuilles doivent être inscrits en haut des feuilles au milieu, mais non dans la marge du haut.
-
-<sup>(7)</sup> Les lignes de chaque feuille de la description et des revendications doivent en principe être numérotées de cinq en cinq, les numéros étant portés sur le côté gauche, à droite de la marge.
-
-<sup>(8)</sup> La requête en délivrance du brevet européen, la description, les revendications et l’abrégé doivent être dactylographiés ou imprimés. Seuls les symboles et caractères graphiques, les formules chimiques ou mathématiques peuvent être manuscrits ou dessinés, en cas de nécessité. Pour les textes dactylographiés, l’interligne doit être de 1½. Tous les textes doivent être écrits en caractères dont les majuscules ont au moins 0,21 cm de haut, dans une couleur noire et indélébile.
-
-<sup>(9)</sup> La requête en délivrance du brevet européen, la description, les revendications et l’abrégé ne doivent pas comporter de dessins. La description, les revendications et l’abrégé peuvent comporter des formules chimiques ou mathématiques. La description et l’abrégé peuvent comporter des tableaux. Les revendications ne peuvent comporter des tableaux que si l’objet desdites revendications en fait apparaître l’intérêt. Les tableaux et les formules mathématiques ou chimiques peuvent être disposés horizontalement sur la feuille s’ils ne peuvent être présentés convenablement verticalement. Les tableaux ou les formules mathématiques ou chimiques présentés horizontalement doivent être disposés de telle sorte que les parties supérieures des tableaux ou des formules soient orientées du côté gauche de la feuille.
-
-<sup>(10)</sup> Les valeurs doivent être exprimées en unités conformes aux normes internationales, et, s’il y a lieu, selon le système métrique en utilisant les unités SI. Toute indication ne répondant pas à cette exigence doit en outre être exprimée en unités conformes aux normes internationales. Seuls les termes, formules, signes et symboles techniques généralement admis dans le domaine considéré doivent être utilisés.[^29]
-
-<sup>(11)</sup> La terminologie et les signes utilisés doivent être uniformes dans toute la demande de brevet européen.
-
-<sup>(12)</sup> Aucune feuille ne doit être gommée plus qu’il n’est raisonnable ni comporter de corrections. Des dérogations à cette règle peuvent être autorisées si l’authenticité du contenu n’est pas en cause et si elles ne nuisent pas aux conditions nécessaires à une bonne reproduction.
+<sup>(3)</sup> à (12) …[^31]
 
 ###### Règle 50 Documents produits ultérieurement
 
-<sup>(1)</sup> Les règles 42, 43 et 46 à 49 s’appliquent aux documents remplaçant des pièces de la demande de brevet européen. La règle 49, par. 2 à 12, s’applique en outre aux traductions des revendications visées à la règle 71.
+<sup>(1)</sup> Les règles 42, 43 et 47 à 49 s’appliquent aux documents remplaçant des pièces de la demande de brevet européen. La règle 49, paragraphe 2, s’applique en outre aux traductions des revendications visées à la règle 71.[^32]
 
-<sup>(2)</sup> Tous les documents autres que les pièces de la demande doivent, en principe, être dactylographiés ou imprimés. Une marge d’environ 2,5 cm doit être réservée sur le côté gauche de la feuille.
+<sup>(2)</sup> Le Président de l’Office européen des brevets arrête les exigences de présentation de tous les documents autres que les pièces de la demande.[^33]
 
 <sup>(3)</sup> À l’exclusion des pièces annexes, les documents postérieurs au dépôt de la demande doivent être signés. Si un document n’est pas signé, l’Office européen des brevets invite l’intéressé à remédier à cette irrégularité dans un délai qu’il lui impartit. Si le document est signé dans les délais, il garde le bénéfice de sa date. Dans le cas contraire, le document est réputé non déposé.
 
@@ -648,9 +585,9 @@ marge du bas: 3 cm
 
 ###### Règle 51 Paiement des taxes annuelles
 
-<sup>(1)</sup> La taxe annuelle due au titre de l’année à venir pour une demande de brevet européen vient à échéance le dernier jour du mois de la date anniversaire du dépôt de la demande de brevet européen. La taxe annuelle due au titre de la troisième année ne peut pas être valablement acquittée plus de six mois avant son échéance. Toutes les autres taxes annuelles ne peuvent pas être valablement acquittées plus de trois mois avant leur échéance.[^30]
+<sup>(1)</sup> La taxe annuelle due au titre de l’année à venir pour une demande de brevet européen vient à échéance le dernier jour du mois de la date anniversaire du dépôt de la demande de brevet européen. La taxe annuelle due au titre de la troisième année ne peut pas être valablement acquittée plus de six mois avant son échéance. Toutes les autres taxes annuelles ne peuvent pas être valablement acquittées plus de trois mois avant leur échéance.[^34]
 
-<sup>(2)</sup> Si une taxe annuelle n’est pas acquittée à l’échéance visée au par. 1, elle peut encore être acquittée dans un délai de six mois à compter de ladite échéance, sous réserve du paiement d’une surtaxe dans ce délai. La conséquence juridique prévue par l’art. 86, par. 1, se produit à l’expiration du délai de six mois.[^31]
+<sup>(2)</sup> Si une taxe annuelle n’est pas acquittée à l’échéance visée au par. 1, elle peut encore être acquittée dans un délai de six mois à compter de ladite échéance, sous réserve du paiement d’une surtaxe dans ce délai. La conséquence juridique prévue par l’art. 86, par. 1, se produit à l’expiration du délai de six mois.[^35]
 
 <sup>(3)</sup> Les taxes annuelles dues pour une demande antérieure à la date à laquelle une demande divisionnaire est déposée doivent également être acquittées pour la demande divisionnaire à la date de son dépôt. Ces taxes ainsi que toute taxe annuelle due dans un délai de quatre mois à compter du dépôt de la demande divisionnaire peuvent être acquittées sans surtaxe dans ce délai. Le par. 2 est applicable.
 
@@ -691,7 +628,7 @@ Si la Grande Chambre de recours rouvre la procédure devant la chambre de recour
 
 <sup>(2)</sup> La copie de la demande antérieure est réputée dûment produite si une copie de cette demande, qui est à la disposition de l’Office européen des brevets, doit être versée au dossier de la demande de brevet européen dans les conditions déterminées par le Président de l’Office européen des brevets.
 
-<sup>(3)</sup> Lorsque la demande antérieure n’est pas rédigée dans une langue officielle de l’Office européen des brevets et que la validité de la revendication de priorité est pertinente pour établir si l’invention en cause est brevetable, l’Office européen des brevets invite le demandeur ou le titulaire du brevet européen à produire, dans un délai qu’il lui impartit, une traduction de cette demande dans l’une des langues officielles. Au lieu de cette traduction, une déclaration peut être présentée selon laquelle la demande de brevet européen est une traduction intégrale de la demande antérieure. Le paragraphe 2 est applicable. Si la traduction requise d’une demande antérieure n’est pas produite dans les délais, le droit de priorité découlant de cette demande est perdu pour la demande de brevet européen ou le brevet européen. Le demandeur ou le titulaire du brevet européen en est informé.[^32]
+<sup>(3)</sup> Lorsque la demande antérieure n’est pas rédigée dans une langue officielle de l’Office européen des brevets et que la validité de la revendication de priorité est pertinente pour établir si l’invention en cause est brevetable, l’Office européen des brevets invite le demandeur ou le titulaire du brevet européen à produire, dans un délai qu’il lui impartit, une traduction de cette demande dans l’une des langues officielles. Au lieu de cette traduction, une déclaration peut être présentée selon laquelle la demande de brevet européen est une traduction intégrale de la demande antérieure. Le paragraphe 2 est applicable. Si la traduction requise d’une demande antérieure n’est pas produite dans les délais, le droit de priorité découlant de cette demande est perdu pour la demande de brevet européen ou le brevet européen. Le demandeur ou le titulaire du brevet européen en est informé.[^36]
 
 ###### Règle 54 Délivrance de documents de priorité
 
@@ -709,7 +646,7 @@ S’il résulte de l’examen prévu à l’art. 90, par. 1, que la demande ne s
 
 <sup>(1)</sup> S’il résulte de l’examen prévu à l’art. 90, par. 1, que des parties de la description, ou des dessins auxquels il est fait référence dans la description ou dans les revendications, ne semblent pas figurer dans la demande, l’Office européen des brevets invite le demandeur à déposer les parties manquantes dans un délai de deux mois. Le demandeur ne peut se prévaloir de l’omission d’une telle notification.
 
-<sup>(2)</sup> Si des parties manquantes de la description ou des dessins manquants sont déposés après la date de dépôt, mais dans un délai de deux mois à compter de la date de dépôt ou, lorsqu’une invitation est émise conformément au par. 1 ou conformément à la règle 56<sup>bis</sup>, par. 1, dans un délai de deux mois à compter de cette invitation, la date de dépôt de la demande est celle à laquelle les parties manquantes de la description ou les dessins manquants ont été déposés. L’Office européen des brevets en informe le demandeur.[^33]
+<sup>(2)</sup> Si des parties manquantes de la description ou des dessins manquants sont déposés après la date de dépôt, mais dans un délai de deux mois à compter de la date de dépôt ou, lorsqu’une invitation est émise conformément au par. 1 ou conformément à la règle 56<sup>bis</sup>, par. 1, dans un délai de deux mois à compter de cette invitation, la date de dépôt de la demande est celle à laquelle les parties manquantes de la description ou les dessins manquants ont été déposés. L’Office européen des brevets en informe le demandeur.[^37]
 
 <sup>(3)</sup>
 
@@ -717,7 +654,7 @@ Si les parties manquantes de la description ou les dessins manquants sont dépos
 
 - a) produise une copie de la demande antérieure, à moins qu’une telle copie ne soit à la disposition de l’Office européen des brevets en vertu de la règle 53, par. 2;
 - b) produise, lorsque la demande antérieure n’est pas rédigée dans une langue officielle de l’Office européen des brevets, une traduction de la demande antérieure dans l’une de ces langues, à moins qu’une telle traduction ne soit à la disposition de l’Office européen des brevets en vertu de la règle 53, par. 3, et
-- c) indique l’endroit où les parties manquantes de la description ou les dessins manquants figurent intégralement dans la demande antérieure et, le cas échéant, dans la traduction de celle-ci.[^34]
+- c) indique l’endroit où les parties manquantes de la description ou les dessins manquants figurent intégralement dans la demande antérieure et, le cas échéant, dans la traduction de celle-ci.[^38]
 
 <sup>(4)</sup>
 
@@ -730,7 +667,7 @@ Si le demandeur:
 
 <sup>(6)</sup> Dans un délai d’un mois à compter de la notification visée au par. 2 ou 5, dernière phrase, le demandeur peut retirer les parties manquantes de la description ou les dessins manquants déposés, auquel cas la nouvelle date est réputée ne pas avoir été attribuée. L’Office européen des brevets en informe le demandeur.
 
-###### Règle 56<sup>bis</sup>[^35] Pièces de la demande ou parties indûment déposées
+###### Règle 56<sup>bis</sup>[^39] Pièces de la demande ou parties indûment déposées
 
 <sup>(1)</sup> S’il résulte de l’examen prévu à l’art. 90, par. 1, que la description, les revendications, les dessins, ou des parties de ces pièces de la demande, semblent avoir été indûment déposés, l’Office européen des brevets invite le demandeur à déposer les pièces correctes de la demande ou les parties correctes dans un délai de deux mois. Le demandeur ne peut se prévaloir de l’omission d’une telle notification.
 
@@ -773,7 +710,7 @@ le dépôt des pièces correctes de la demande ou des parties correctes est rép
 
 Si une date de dépôt a été accordée à une demande de brevet européen, l’Office européen des brevets examine, conformément à l’art. 90, par. 3:
 
-- a)[^36] si la traduction de la demande requise en vertu de l’art. 14, par. 2, de la règle 36, par. 2, deuxième phrase, ou de la règle 40, par. 3, deuxième phrase, a été produite dans les délais;
+- a)[^40] si la traduction de la demande requise en vertu de l’art. 14, par. 2, de la règle 36, par. 2, deuxième phrase, ou de la règle 40, par. 3, deuxième phrase, a été produite dans les délais;
 - b) si la requête en délivrance d’un brevet européen satisfait aux exigences de la règle 41;
 - c) si la demande contient une ou plusieurs revendications conformément à l’art. 78, par. 1 c), ou un renvoi à une demande déposée antérieurement conformément à la règle 40, par. 1 c), 2 et 3, précisant qu’il remplace également les revendications;
 - d) si la demande contient un abrégé conformément à l’art. 78, par. 1 e);
@@ -781,8 +718,8 @@ Si une date de dépôt a été accordée à une demande de brevet européen, l�
 - f) si la désignation de l’inventeur a été effectuée conformément à la règle 19, par. 1;
 - g) le cas échéant, s’il est satisfait aux exigences des règles 52 et 53 concernant la revendication de priorité;
 - h) le cas échéant, s’il est satisfait aux exigences de l’art. 133, par. 2;
-- i) si la demande satisfait aux exigences de la règle 46 et de la règle 49, par. 1 à 9 et 12<sup>bis</sup> à 12<sup>quinquies</sup>[^37];
-- j)[^38] si la demande satisfait aux exigences de la règle 30.
+- i)[^41] si la demande satisfait aux exigences de la règle 49, paragraphe 1, ainsi qu’aux exigences applicables prescrites par le Président de l’Office européen des brevets en vertu de la règle 49, paragraphe 2;
+- j)[^42] si la demande satisfait aux exigences de la règle 30.
 
 ###### Règle 58 Correction d’irrégularités dans les pièces de la demande
 
@@ -820,13 +757,13 @@ Si le numéro de dépôt de la demande antérieure visé à la règle 52, par. 1
 
 <sup>(2)</sup> L’avis visé au par. 1 n’est pas publié avec le rapport de recherche.
 
-###### Règle 62<sup>bis</sup>[^39] Demandes contenant plusieurs revendications indépendantes
+###### Règle 62<sup>bis</sup>[^43] Demandes contenant plusieurs revendications indépendantes
 
 <sup>(1)</sup> Si l’Office européen des brevets estime que les revendications telles que déposées ne sont pas conformes à la règle 43, par. 2, il invite le demandeur à indiquer, dans un délai de deux mois, les revendications conformes à la règle 43, par. 2, sur la base desquelles la recherche doit être effectuée. Si le demandeur ne fournit pas cette indication dans les délais, la recherche est effectuée sur la base de la première revendication de chaque catégorie.
 
 <sup>(2)</sup> La division d’examen invite le demandeur à limiter les revendications aux éléments qui ont fait l’objet de la recherche, à moins qu’elle ne constate que l’objection visée au par. 1 n’était pas justifiée.
 
-###### Règle 63[^40] Recherche incomplète
+###### Règle 63[^44] Recherche incomplète
 
 <sup>(1)</sup> Si l’Office européen des brevets estime que la demande de brevet européen n’est pas conforme aux dispositions de la convention, au point qu’une recherche significative sur l’état de la technique ne peut être effectuée au regard de tout ou partie de l’objet revendiqué, il invite le demandeur à déposer, dans un délai de deux mois, une déclaration indiquant les éléments qui doivent faire l’objet de la recherche.
 
@@ -836,13 +773,13 @@ Si le numéro de dépôt de la demande antérieure visé à la règle 52, par. 1
 
 ###### Règle 64 Rapport de recherche européenne en cas d’absence d’unité d’invention
 
-<sup>(1)</sup> Si l’Office européen des brevets estime que la demande de brevet européen ne satisfait pas à l’exigence d’unité d’invention, il établit un rapport partiel de recherche pour les parties de la demande qui se rapportent à l’invention, ou à la pluralité d’inventions au sens de l’art. 82, mentionnée en premier lieu dans les revendications. Il notifie au demandeur que si le rapport de recherche européenne doit couvrir les autres inventions, une nouvelle taxe de recherche doit être acquittée pour chaque invention concernée dans un délai de deux mois. Le rapport de recherche européenne est établi pour les parties de la demande qui se rapportent aux inventions pour lesquelles les taxes de recherche ont été acquittées.[^41]
+<sup>(1)</sup> Si l’Office européen des brevets estime que la demande de brevet européen ne satisfait pas à l’exigence d’unité d’invention, il établit un rapport partiel de recherche pour les parties de la demande qui se rapportent à l’invention, ou à la pluralité d’inventions au sens de l’art. 82, mentionnée en premier lieu dans les revendications. Il notifie au demandeur que si le rapport de recherche européenne doit couvrir les autres inventions, une nouvelle taxe de recherche doit être acquittée pour chaque invention concernée dans un délai de deux mois. Le rapport de recherche européenne est établi pour les parties de la demande qui se rapportent aux inventions pour lesquelles les taxes de recherche ont été acquittées.[^45]
 
 <sup>(2)</sup> Toute taxe acquittée en vertu du par. 1 est remboursée si, au cours de l’examen de la demande de brevet européen,le demandeur le requiert et si la division d’examen constate que la notification émise conformément au par. 1 n’était pas justifiée.
 
-###### Règle 65 Transmission du rapport de recherche européenne
+###### Règle 65[^46] Transmission du rapport de recherche européenne
 
-Dès qu’il est établi, le rapport de recherche européenne est transmis au demandeur avec les copies de tous les documents cités.
+Dès qu’il est établi, le rapport de recherche européenne est transmis au demandeur. L’Office européen des brevets met à disposition les copies de tous les documents cités.
 
 ###### Règle 66 Contenu définitif de l’abrégé
 
@@ -866,7 +803,7 @@ Lorsqu’il établit le rapport de recherche européenne, l’Office européen d
 
 <sup>(4)</sup> Si les revendications n’ont pas été déposées à la date de dépôt de la demande, cela est indiqué lors de la publication. Si, avant la fin des préparatifs techniques entrepris en vue de la publication de la demande, les revendications ont été modifiées en vertu de la règle 137, par. 2, les revendications nouvelles ou modifiées figurent dans la publication en sus des revendications telles que déposées.
 
-###### Règle 69[^42] Renseignements concernant la publication
+###### Règle 69[^47] Renseignements concernant la publication
 
 <sup>(1)</sup> L’Office européen des brevets notifie au demandeur la date à laquelle le Bulletin européen des brevets mentionne la publication du rapport de recherche européenne et appelle son attention sur les dispositions de la règle 70, par. 1, de l’art. 94, par. 2, et de la règle 70<sup>bis</sup>, par. 1.
 
@@ -882,7 +819,7 @@ Lorsqu’il établit le rapport de recherche européenne, l’Office européen d
 
 ## Chapitre IV Examen par la division d’examen
 
-###### Règle 70<sup>bis</sup>[^43] Réponse au rapport de recherche européenne élargi
+###### Règle 70<sup>bis</sup>[^48] Réponse au rapport de recherche européenne élargi
 
 <sup>(1)</sup> Dans l’avis qui accompagne le rapport de recherche européenne, l’Office européen des brevets donne la possibilité au demandeur de prendre position sur le rapport de recherche européenne élargi et, s’il y a lieu, l’invite à remédier aux irrégularités constatées dans l’avis précité et à modifier la description, les revendications et les dessins dans le délai prévu à la règle 70, par. 1.
 
@@ -890,7 +827,7 @@ Lorsqu’il établit le rapport de recherche européenne, l’Office européen d
 
 <sup>(3)</sup> Si le demandeur ne donne pas suite à une invitation émise conformément au par. 1 ou 2 ni ne prend position au sujet de cette invitation, la demande est réputée retirée.
 
-###### Règle 70<sup>ter</sup>[^44] Demande de copie des résultats de la recherche
+###### Règle 70<sup>ter</sup>[^49] Demande de copie des résultats de la recherche
 
 <sup>(1)</sup> Si l’Office européen des brevets constate, au moment où la division d’examen devient compétente pour examiner la demande, que la copie visée à la règle 141, par. 1, n’a pas été produite par le demandeur et n’est pas réputée dûment produite en vertu de la règle 141, par. 2, il invite le demandeur à produire dans un délai de deux mois cette copie ou une déclaration selon laquelle les résultats de la recherche visés à la règle 141, par. 1, ne sont pas encore à sa disposition.
 
@@ -902,19 +839,19 @@ Lorsqu’il établit le rapport de recherche européenne, l’Office européen d
 
 <sup>(2)</sup> La notification prévue à l’art. 94, par. 3, doit être motivée et indiquer, s’il y a lieu, l’ensemble des motifs qui s’opposent à la délivrance du brevet européen.
 
-<sup>(3)</sup> Avant de prendre la décision de délivrer le brevet européen, la division d’examen notifie au demandeur le texte dans lequel elle envisage de délivrer le brevet européen, ainsi que les données bibliographiques pertinentes. Dans cette notification, la division d’examen invite le demandeur à acquitter la taxe de délivrance et de publication ainsi qu’à produire une traduction des revendications dans les deux langues officielles de l’Office européen des brevets autres que la langue de la procédure dans un délai de quatre mois.[^45]
+<sup>(3)</sup> Avant de prendre la décision de délivrer le brevet européen, la division d’examen notifie au demandeur le texte dans lequel elle envisage de délivrer le brevet européen, ainsi que les données bibliographiques pertinentes. Dans cette notification, la division d’examen invite le demandeur à acquitter la taxe de délivrance et de publication ainsi qu’à produire une traduction des revendications dans les deux langues officielles de l’Office européen des brevets autres que la langue de la procédure dans un délai de quatre mois.[^50]
 
-<sup>(4)</sup> Si le texte dans lequel il est envisagé de délivrer le brevet européen comporte plus de quinze revendications, la division d’examen invite le demandeur à acquitter dans le délai prévu au par. 3 des taxes de revendication pour toutes les revendications à partir de la seizième, dans la mesure où ces taxes n’ont pas déjà été acquittées en vertu de la règle 45 ou de la règle 162.[^46]
+<sup>(4)</sup> Si le texte dans lequel il est envisagé de délivrer le brevet européen comporte plus de quinze revendications, la division d’examen invite le demandeur à acquitter dans le délai prévu au par. 3 des taxes de revendication pour toutes les revendications à partir de la seizième, dans la mesure où ces taxes n’ont pas déjà été acquittées en vertu de la règle 45 ou de la règle 162.[^51]
 
-<sup>(5)</sup> Si, dans le délai prévu au par. 3, le demandeur acquitte les taxes visées au par. 3 et, le cas échéant, au par. 4, et produit les traductions visées au par. 3, il est réputé avoir donné son accord sur le texte qui lui a été notifié conformément au par. 3 et avoir vérifié les données bibliographiques.[^47]
+<sup>(5)</sup> Si, dans le délai prévu au par. 3, le demandeur acquitte les taxes visées au par. 3 et, le cas échéant, au par. 4, et produit les traductions visées au par. 3, il est réputé avoir donné son accord sur le texte qui lui a été notifié conformément au par. 3 et avoir vérifié les données bibliographiques.[^52]
 
-<sup>(6)</sup> Si, dans le délai prévu au par. 3, le demandeur requiert des modifications ou des corrections motivées concernant le texte notifié ou maintient la dernière version du texte qu’il a soumise, la division d’examen émet une nouvelle notification conformément au par. 3 dans la mesure où elle approuve lesdites modifications ou corrections; dans le cas contraire, elle reprend la procédure d’examen.[^48]
+<sup>(6)</sup> Si, dans le délai prévu au par. 3, le demandeur requiert des modifications ou des corrections motivées concernant le texte notifié ou maintient la dernière version du texte qu’il a soumise, la division d’examen émet une nouvelle notification conformément au par. 3 dans la mesure où elle approuve lesdites modifications ou corrections; dans le cas contraire, elle reprend la procédure d’examen.[^53]
 
-<sup>(7)</sup> Si la taxe de délivrance et de publication, ou les taxes de revendication ne sont pas acquittées dans les délais, ou si les traductions ne sont pas produites dans les délais, la demande de brevet européen est réputée retirée.[^49]
+<sup>(7)</sup> Si la taxe de délivrance et de publication, ou les taxes de revendication ne sont pas acquittées dans les délais, ou si les traductions ne sont pas produites dans les délais, la demande de brevet européen est réputée retirée.[^54]
 
-<sup>(8)</sup> à (11) …[^50]
+<sup>(8)</sup> à (11) …[^55]
 
-###### Règle 71<sup>bis</sup>[^51] Conclusion de la procédure de délivrance
+###### Règle 71<sup>bis</sup>[^56] Conclusion de la procédure de délivrance
 
 <sup>(1)</sup> La décision de délivrance du brevet européen est prise si toutes les taxes ont été acquittées, si une traduction des revendications dans les deux langues officielles de l’Office européen des brevets autres que la langue de la procédure a été produite et s’il y a accord sur le texte dans lequel il est envisagé de délivrer le brevet européen. Cette décision indique le texte de la demande de brevet européen sur la base duquel elle a été prise.
 
@@ -1009,7 +946,7 @@ Sans préjudice de la règle 138, la description, les revendications et les dess
 
 <sup>(1)</sup> Avant de prendre la décision de maintenir le brevet européen sous une forme modifiée, la division d’opposition notifie aux parties le texte dans lequel elle envisage de maintenir le brevet et les invite à présenter leurs observations dans un délai de deux mois si elles ne sont pas d’accord avec ce texte.
 
-<sup>(2)</sup> Si une partie n’est pas d’accord avec le texte notifié par la division d’opposition, l’examen de l’opposition peut être poursuivi. Dans le cas contraire, la division d’opposition, à l’expiration du délai visé au par. 1, invite le titulaire du brevet européen à acquitter la taxe prescrite et à produire une traduction des revendications modifiées dans les langues officielles de l’Office européen des brevets autres que celle de la procédure, dans un délai de trois mois. Si, lors d’une procédure orale, une décision a été prise au titre de l’art. 106, par. 2, ou de l’art. 111, par. 2, sur la base de documents qui ne sont pas conformes à la règle 49, par. 8, le titulaire du brevet européen est invité à déposer le texte modifié sous une forme conforme à la règle 49, par. 8, dans le délai de trois mois.[^52]
+<sup>(2)</sup> Si une partie n’est pas d’accord avec le texte notifié par la division d’opposition, l’examen de l’opposition peut être poursuivi. Dans le cas contraire, la division d’opposition, à l’expiration du délai visé au paragraphe 1, invite le titulaire du brevet à acquitter la taxe prescrite et à produire une traduction des revendications modifiées dans les langues officielles de l’Office européen des brevets autres que celle de la procédure, dans un délai de trois mois. Si, lors d’une procédure orale, une décision a été prise au titre de l’article 106, paragraphe 2, ou de l’article 111, paragraphe 2, sur la base de documents qui ne sont pas conformes aux exigences applicables prescrites par le Président de l’Office européen des brevets en vertu de la règle 49, paragraphe 2, le titulaire du brevet est invité à déposer le texte modifié sous une forme conforme à ces exigences, dans le délai de trois mois.[^57]
 
 <sup>(3)</sup> Si les actes requis au par. 2 ne sont pas accomplis dans les délais, ils peuvent encore être accomplis dans un délai de deux mois à compter de la notification signalant que le délai prévu n’a pas été observé, sous réserve du paiement d’une surtaxe dans ce délai. Dans le cas contraire, le brevet est révoqué.
 
@@ -1065,7 +1002,7 @@ La division d’examen statue sur les requêtes en limitation ou en révocation 
 
 ###### Règle 92 Exigences auxquelles doit satisfaire la requête
 
-<sup>(1)</sup> La requête en limitation ou en révocation d’un brevet européen doit être présentée par écrit dans l’une des langues officielles de l’Office européen des brevets. Elle peut également être présentée dans une langue officielle d’un État contractant, à condition qu’une traduction dans l’une des langues officielles de l’Office européen des brevets soit produite dans le délai prévu à la règle 6, par. 2. La troisième partie du règlement d’exécution s’applique aux documents produits au cours de la procédure de limitation ou de révocation.[^53]
+<sup>(1)</sup> La requête en limitation ou en révocation d’un brevet européen doit être présentée par écrit dans l’une des langues officielles de l’Office européen des brevets. Elle peut également être présentée dans une langue officielle d’un État contractant, à condition qu’une traduction dans l’une des langues officielles de l’Office européen des brevets soit produite dans le délai prévu à la règle 6, par. 2. La troisième partie du règlement d’exécution s’applique aux documents produits au cours de la procédure de limitation ou de révocation.[^58]
 
 <sup>(2)</sup>
 
@@ -1093,7 +1030,7 @@ Si la division d’examen constate que la requête en limitation ou en révocati
 
 <sup>(2)</sup> Si la requête en limitation est recevable, la division d’examen examine si les revendications modifiées représentent une limitation par rapport aux revendications du brevet tel que délivré ou tel que modifié dans la procédure d’opposition ou de limitation, et si elles satisfont à l’art. 84 ainsi qu’à l’art. 123, par. 2 et 3. Si la requête ne satisfait pas à ces exigences, la division d’examen donne au requérant une seule possibilité de remédier aux irrégularités constatées et de modifier les revendications ainsi que, s’il y a lieu, la description et les dessins, dans un délai qu’elle lui impartit.
 
-<sup>(3)</sup> S’il y a lieu de faire droit à la requête en limitation en vertu du par. 2, la division d’examen le notifie au requérant et l’invite à acquitter la taxe prescrite et à produire une traduction des revendications modifiées dans les langues officielles de l’Office européen des brevets autres que la langue de la procédure, dans un délai de trois mois; la règle 82, par. 3, première phrase, est applicable. Si le requérant accomplit ces actes dans les délais, la division d’examen limite le brevet.[^54]
+<sup>(3)</sup> S’il y a lieu de faire droit à la requête en limitation en vertu du par. 2, la division d’examen le notifie au requérant et l’invite à acquitter la taxe prescrite et à produire une traduction des revendications modifiées dans les langues officielles de l’Office européen des brevets autres que la langue de la procédure, dans un délai de trois mois; la règle 82, par. 3, première phrase, est applicable. Si le requérant accomplit ces actes dans les délais, la division d’examen limite le brevet.[^59]
 
 <sup>(4)</sup> Si le requérant ne répond pas dans les délais à la notification émise conformément au par. 2, s’il ne peut être fait droit à la requête en limitation ou si le requérant n’accomplit pas dans les délais les actes requis au par. 3, la division d’examen rejette la requête.
 
@@ -1156,7 +1093,7 @@ La décision est authentifiée par le président de la chambre de recours et l�
 - g) les motifs;
 - h) le dispositif, y compris, le cas échéant, la décision relative aux frais de procédure.
 
-###### Règle 103[^55] Remboursement de la taxe de recours
+###### Règle 103[^60] Remboursement de la taxe de recours
 
 <sup>(1)</sup>
 
@@ -1223,7 +1160,7 @@ La requête doit comporter:
 
 <sup>(2)</sup> Si la Grande Chambre de recours constate que la requête n’est pas conforme à la règle 107, par. 1 a), elle le notifie au requérant et l’invite à remédier aux irrégularités constatées dans un délai qu’elle lui impartit. S’il n’est pas remédié à ces irrégularités dans les délais, la Grande Chambre de recours rejette le recours comme irrecevable.
 
-<sup>(3)</sup> Si la requête est fondée, la Grande Chambre de recours annule la décision de la chambre de recours et ordonne la réouverture de la procédure devant la chambre de recours compétente en vertu de la règle 12<sup>bis</sup> [^56]. La Grande Chambre de recours peut ordonner que des membres de la chambre de recours qui ont pris part à la décision annulée soient remplacés.
+<sup>(3)</sup> Si la requête est fondée, la Grande Chambre de recours annule la décision de la chambre de recours et ordonne la réouverture de la procédure devant la chambre de recours compétente en vertu de la règle 12<sup>bis</sup> [^61]. La Grande Chambre de recours peut ordonner que des membres de la chambre de recours qui ont pris part à la décision annulée soient remplacés.
 
 ###### Règle 109 Procédure en cas de requête en révision
 
@@ -1286,7 +1223,7 @@ La Grande Chambre de recours ordonne le remboursement de la taxe de requête en 
 
 <sup>(2)</sup> Si le demandeur ou le titulaire du brevet a reçu notification des motifs s’opposant à la délivrance ou au maintien du brevet, il peut être invité à produire, au plus tard à la date visée au par. 1, deuxième phrase, des pièces satisfaisant aux exigences de la convention. Le par. 1, troisième et quatrième phrases, est applicable.
 
-###### Règle 117[^57] Décision ordonnant une mesure d’instruction
+###### Règle 117[^62] Décision ordonnant une mesure d’instruction
 
 Lorsque l’Office européen des brevets estime nécessaire d’entendre une partie, un témoin ou un expert ou de procéder à une descente sur les lieux, il rend à cet effet une décision qui énonce la mesure d’instruction envisagée, les faits pertinents à prouver, ainsi que les jour, heure et lieu où il sera procédé à ladite mesure d’instruction, et qui indique si cette mesure sera exécutée par visioconférence. Si l’audition d’un témoin ou d’un expert a été demandée par une partie, la décision fixe le délai dans lequel cette partie doit communiquer le nom et l’adresse du témoin ou de l’expert.
 
@@ -1301,7 +1238,7 @@ La citation des parties, des témoins ou des experts doit comporter un délai mi
 - a) un extrait de la décision visée à la règle 117, précisant les jour, heure et lieu où il sera procédé à la mesure d’instruction ordonné, indiquant si celle-ci sera exécuté par vidéoconférence, et énonçant les faits sur lesquels les parties, témoins ou experts seront entendus;
 - b) le nom des parties et l’indication des droits auxquels les témoins et experts peuvent prétendre en vertu de la règle 122, par. 2 à 4;
 - c) une indication selon laquelle une partie, un témoin ou un expert cita à comparaître dans les locaux de l’Office européen des brevets peut, à sa demande, être entendu par visioconférence;
-- d) une indication selon laquelle toute partie, tout témoin ou tout expert peut demander à être entendu par les autorités judiciaires compétentes de l’État dans lequel il a son domicile, conformément à la règle 120, et une invitation à faire savoir à l’Office européen des brevets, dans un délai qui lui est imparti, s’il est disposé à comparaître devant l’Office européen des brevets.[^58]
+- d) une indication selon laquelle toute partie, tout témoin ou tout expert peut demander à être entendu par les autorités judiciaires compétentes de l’État dans lequel il a son domicile, conformément à la règle 120, et une invitation à faire savoir à l’Office européen des brevets, dans un délai qui lui est imparti, s’il est disposé à comparaître devant l’Office européen des brevets.[^63]
 
 ###### Règle 119 Exécution des mesures d’instruction devant l’Office européen des brevets
 
@@ -1370,7 +1307,7 @@ La requête doit contenir:
 
 <sup>(2)</sup> Le procès‑verbal de la déposition d’un témoin, d’un expert ou d’une partie lui est lu, lui est soumis pour qu’il en prenne connaissance ou, lorsque le procès-verbal est enregistré par des moyens techniques, est réentendu par lui pour autant qu’il ne renonce pas à ce droit. Mention est portée au procès‑verbal que cette formalité a été accomplie et que le procès‑verbal a été approuvé par l’auteur de la déposition. Lorsque le procès‑verbal n’est pas approuvé, mention y est faite des objections formulées. Il n’est pas nécessaire de faire réentendre le procès‑verbal ou de le faire approuver si la déposition a été enregistrée textuellement et directement à l’aide de moyens techniques.
 
-<sup>(3)</sup> Le procès-verbal est authentifié par l’agent chargé de l’établir et par l’agent qui a dirigé la procédure orale ou l’instruction, soit par leur signature, soit par tout autre moyen approprié.[^59]
+<sup>(3)</sup> Le procès-verbal est authentifié par l’agent chargé de l’établir et par l’agent qui a dirigé la procédure orale ou l’instruction, soit par leur signature, soit par tout autre moyen approprié.[^64]
 
 <sup>(4)</sup> Une copie du procès‑verbal est remise aux parties.
 
@@ -1378,14 +1315,14 @@ La requête doit contenir:
 
 ###### Règle 125 Dispositions générales
 
-<sup>(1)</sup> L’Office européen des brevets signifie d’office toutes les décisions et citations ainsi que les notifications ou communications qui font courir un délai ou dont la signification est prévue par d’autres dispositions de la convention ou prescrite par le Président de l’Office européen des brevets. Les significations portent sur l’original de la pièce, sur une copie de cette pièce certifiée conforme ou portant le sceau de l’Office européen des brevets, sur un imprimé établi par ordinateur et portant un tel sceau ou sur une pièce électronique comportant un tel sceau ou certifiée par un autre moyen. Les copies de pièces produites par les parties elles-mêmes ne requièrent pas une telle certification.[^60]
+<sup>(1)</sup> L’Office européen des brevets signifie d’office toutes les décisions et citations ainsi que les notifications ou communications qui font courir un délai ou dont la signification est prévue par d’autres dispositions de la convention ou prescrite par le Président de l’Office européen des brevets. Les significations portent sur l’original de la pièce, sur une copie de cette pièce certifiée conforme ou portant le sceau de l’Office européen des brevets, sur un imprimé établi par ordinateur et portant un tel sceau ou sur une pièce électronique comportant un tel sceau ou certifiée par un autre moyen. Les copies de pièces produites par les parties elles-mêmes ne requièrent pas une telle certification.[^65]
 
 <sup>(2)</sup>
 
 La signification directe est faite, soit:
 
-- a)[^61] par un service postal conformément à la règle 126;
-- b)[^62] par des moyens de communication électronique conformément à la règle 127;
+- a)[^66] par un service postal conformément à la règle 126;
+- b)[^67] par des moyens de communication électronique conformément à la règle 127;
 - c) par remise dans les locaux de l’Office européen des brevets conformément à la règle 128;
 - d) par publication conformément à la règle 129.
 
@@ -1393,9 +1330,9 @@ La signification directe est faite, soit:
 
 <sup>(4)</sup> Si, une pièce étant parvenue à son destinataire, l’Office européen des brevets n’est pas en mesure de prouver qu’elle a été régulièrement signifiée, ou si les dispositions relatives à la signification n’ont pas été observées, la pièce est réputée signifiée à la date à laquelle l’Office européen des brevets prouve qu’elle a été reçue.
 
-###### Règle 126[^63] Signification par un service postal
+###### Règle 126[^68] Signification par un service postal
 
-<sup>(1)</sup> Toutes les significations par un service postal sont faites par lettre recommandée.[^64]
+<sup>(1)</sup> Toutes les significations par un service postal sont faites par lettre recommandée.[^69]
 
 <sup>(2)</sup> Lorsque la signification est faite conformément au paragraphe 1, la lettre est réputée remise à son destinataire le dixième jour après sa remise au prestataire de services postaux, à moins qu’elle ne lui soit pas parvenue ou ne lui soit parvenue qu’à une date ultérieure; en cas de contestation, il incombe à l’Office européen des brevets d’établir que la lettre est parvenue à destination ou d’établir, le cas échéant, la date de sa remise au destinataire.
 
@@ -1403,7 +1340,7 @@ La signification directe est faite, soit:
 
 <sup>(4)</sup> Si la signification par un service postal n’est pas entièrement réglée par les paragraphes 1 à 3, le droit applicable est celui de l’État dans lequel la signification est faite.
 
-###### Règle 127[^65] Signification par des moyens de communication électronique
+###### Règle 127[^70] Signification par des moyens de communication électronique
 
 <sup>(1)</sup> La signification peut être faite par des moyens de communication électronique que détermine le Président de l’Office européen des brevets et dans les conditions qu’il arrête.
 
@@ -1449,13 +1386,13 @@ La signification peut être effectuée dans les locaux de l’Office européen d
 
 ###### Règle 133 Pièces reçues tardivement
 
-<sup>(1)</sup> Une pièce reçue en retard par l’Office européen des brevets est réputée avoir été reçue dans les délais lorsque, avant l’expiration du délai et conformément aux conditions fixées par le Président de l’Office européen des brevets, ladite pièce a, en temps utile, été remise à un prestataire reconnu de services postaux, sauf si elle a été reçue plus de trois mois après l’expiration du délai.[^66]
+<sup>(1)</sup> Une pièce reçue en retard par l’Office européen des brevets est réputée avoir été reçue dans les délais lorsque, avant l’expiration du délai et conformément aux conditions fixées par le Président de l’Office européen des brevets, ladite pièce a, en temps utile, été remise à un prestataire reconnu de services postaux, sauf si elle a été reçue plus de trois mois après l’expiration du délai.[^71]
 
 <sup>(2)</sup> Le par. 1 est applicable lorsqu’il s’agit d’actes accomplis auprès de l’administration compétente visée à l’art. 75, par. 1 b) ou 2 b).
 
 ###### Règle 134 Prorogation des délais
 
-<sup>(1)</sup> Si un délai expire soit un jour où l’un des bureaux de réception de l’Office européen des brevets au sens de la règle 35, par. 1, n’est pas ouvert pour recevoir des documents, soit un jour où le courrier n’y est pas distribué, pour des raisons autres que celles indiquées au par. 2, le délai est prorogé jusqu’au premier jour suivant où tous les bureaux de réception sont ouverts pour recevoir ces documents et où le courrier est distribué. La première phrase est applicable si des documents déposés par l’un des moyens de communication électronique autorisés par le Président de l’Office européen des brevets en vertu de la règle 2, par. 1, ne peuvent pas être reçus.[^67]
+<sup>(1)</sup> Si un délai expire soit un jour où l’un des bureaux de réception de l’Office européen des brevets au sens de la règle 35, par. 1, n’est pas ouvert pour recevoir des documents, soit un jour où le courrier n’y est pas distribué, pour des raisons autres que celles indiquées au par. 2, le délai est prorogé jusqu’au premier jour suivant où tous les bureaux de réception sont ouverts pour recevoir ces documents et où le courrier est distribué. La première phrase est applicable si des documents déposés par l’un des moyens de communication électronique autorisés par le Président de l’Office européen des brevets en vertu de la règle 2, par. 1, ne peuvent pas être reçus.[^72]
 
 <sup>(2)</sup> Si un délai expire un jour où se produit une perturbation générale concernant la distribution ou l’acheminement du courrier dans un État contractant, le délai est prorogé jusqu’au premier jour suivant la fin de cette période de perturbation pour les parties qui ont leur domicile ou leur siège dans cet État ou qui ont désigné des mandataires ayant leur domicile professionnel dans cet État. Lorsque l’État concerné est l’État où l’Office européen des brevets a son siège, la présente disposition est applicable à toutes les parties et à leurs mandataires. Le présent paragraphe est applicable au délai prévu à la règle 37, par. 2.
 
@@ -1463,13 +1400,13 @@ La signification peut être effectuée dans les locaux de l’Office européen d
 
 <sup>(4)</sup> Les dates de début et de fin d’une éventuelle perturbation au sens du par. 2 sont publiées par l’Office européen des brevets.
 
-<sup>(5)</sup> Sans préjudice des par. 1 à 4, toute partie intéressée peut apporter la preuve que, lors de l’un quelconque des dix jours qui ont précédé la date d’expiration d’un délai, la distribution ou l’acheminement du courrier ont été perturbés en raison de circonstances exceptionnelles telles que calamité naturelle, guerre, désordre civil, panne générale de l’un quelconque des moyens de communication électronique autorisés par le Président de l’Office européen des brevets conformément à la règle 2, par. 1, ou pour d’autres raisons semblables qui ont touché la localité où la partie intéressée ou son mandataire a son domicile ou son siège. Si la preuve produite est convaincante pour l’Office européen des brevets, le document reçu tardivement sera réputé avoir été reçu dans les délais, à condition que l’expédition ou l’acheminement du courrier aient été effectués au plus tard le cinquième jour suivant la fin de la perturbation.[^68]
+<sup>(5)</sup> Sans préjudice des par. 1 à 4, toute partie intéressée peut apporter la preuve que, lors de l’un quelconque des dix jours qui ont précédé la date d’expiration d’un délai, la distribution ou l’acheminement du courrier ont été perturbés en raison de circonstances exceptionnelles telles que calamité naturelle, guerre, désordre civil, panne générale de l’un quelconque des moyens de communication électronique autorisés par le Président de l’Office européen des brevets conformément à la règle 2, par. 1, ou pour d’autres raisons semblables qui ont touché la localité où la partie intéressée ou son mandataire a son domicile ou son siège. Si la preuve produite est convaincante pour l’Office européen des brevets, le document reçu tardivement sera réputé avoir été reçu dans les délais, à condition que l’expédition ou l’acheminement du courrier aient été effectués au plus tard le cinquième jour suivant la fin de la perturbation.[^73]
 
 ###### Règle 135 Poursuite de la procédure
 
 <sup>(1)</sup> La poursuite de la procédure prévue à l’art. 121, par. 1, doit être requise, au moyen du paiement de la taxe prescrite, dans un délai de deux mois à compter de la notification signalant l’inobservation d’un délai ou une perte de droits. L’acte non accompli doit l’être dans le délai de présentation de la requête.
 
-<sup>(2)</sup> Sont exclus de la poursuite de la procédure les délais visés à l’art. 121, par. 4, ainsi que les délais prévus à la règle 6, par. 1, à la règle 16, par. 1 a), à la règle 31, par. 2, à la règle 36, par. 2, à la règle 40, par. 3, à la règle 51, par. 2 à 5, à la règle 52, par. 2 et 3, aux règles 55, 56, à la règle 56<sup>bis</sup>, par. 1 et 3 à 7, aux règles 58, 59, 62<sup>bis</sup>, 63, 64, à la règle 112, par. 2 et à la règle 164, par. 1 et 2.[^69]
+<sup>(2)</sup> Sont exclus de la poursuite de la procédure les délais visés à l’art. 121, par. 4, ainsi que les délais prévus à la règle 6, par. 1, à la règle 16, par. 1 a), à la règle 31, par. 2, à la règle 36, par. 2, à la règle 40, par. 3, à la règle 51, par. 2 à 5, à la règle 52, par. 2 et 3, aux règles 55, 56, à la règle 56<sup>bis</sup>, par. 1 et 3 à 7, aux règles 58, 59, 62<sup>bis</sup>, 63, 64, à la règle 112, par. 2 et à la règle 164, par. 1 et 2.[^74]
 
 <sup>(3)</sup> L’instance qui est compétente pour statuer sur l’acte non accompli statue sur la requête en poursuite de la procédure.
 
@@ -1485,7 +1422,7 @@ La signification peut être effectuée dans les locaux de l’Office européen d
 
 ## Chapitre VI Modifications et corrections
 
-###### Règle 137[^70] Modification de la demande de brevet européen
+###### Règle 137[^75] Modification de la demande de brevet européen
 
 <sup>(1)</sup> Sauf s’il en est disposé autrement, le demandeur ne peut modifier la description, les revendications ou les dessins d’une demande de brevet européen avant d’avoir reçu le rapport de recherche européenne.
 
@@ -1511,7 +1448,7 @@ Dans les décisions de l’Office européen des brevets, seules les fautes d’e
 
 ## Chapitre VII Informations sur l’état de la technique
 
-###### Règle 141[^71] Informations sur l’état de la technique
+###### Règle 141[^76] Informations sur l’état de la technique
 
 <sup>(1)</sup> Un demandeur qui revendique une priorité au sens de l’art. 87 doit produire une copie des résultats de toute recherche effectuée par l’administration auprès de laquelle la demande antérieure a été déposée, conjointement à la demande de brevet européen, au moment de l’entrée dans la phase européenne s’il s’agit d’une demande euro-PCT, ou sans délai dès que ces résultats sont à sa disposition.
 
@@ -1531,7 +1468,7 @@ La procédure devant l’Office européen des brevets est interrompue:
 - b) si le demandeur ou le titulaire du brevet se trouve dans l’impossibilité juridique de poursuivre la procédure en raison d’une action engagée contre ses biens;
 - c) en cas de décès ou d’incapacité du mandataire du demandeur ou du mandataire du titulaire du brevet, ou si le mandataire se trouve dans l’impossibilité juridique de poursuivre la procédure en raison d’une action engagée contre ses biens.
 
-<sup>(2)</sup> Si l’Office européen des brevets a connaissance de l’identité de la personne habilitée à poursuivre la procédure dans les cas visés au par. 1 a) ou b), il notifie à cette personne et, le cas échéant, à toute autre partie que la procédure sera reprise à l’expiration du délai qu’il a imparti. Si, trois ans après que la date d’interruption a été publiée au Bulletin européen des brevets, l’identité de la personne habilitée à poursuivre la procédure n’a pas été portée à la connaissance de l’Office européen des brevets, celui-ci peut fixer la date à laquelle il envisage de reprendre la procédure d’office.[^72]
+<sup>(2)</sup> Si l’Office européen des brevets a connaissance de l’identité de la personne habilitée à poursuivre la procédure dans les cas visés au par. 1 a) ou b), il notifie à cette personne et, le cas échéant, à toute autre partie que la procédure sera reprise à l’expiration du délai qu’il a imparti. Si, trois ans après que la date d’interruption a été publiée au Bulletin européen des brevets, l’identité de la personne habilitée à poursuivre la procédure n’a pas été portée à la connaissance de l’Office européen des brevets, celui-ci peut fixer la date à laquelle il envisage de reprendre la procédure d’office.[^77]
 
 <sup>(3)</sup>
 
@@ -1556,7 +1493,7 @@ Les mentions suivantes sontinscrites au Registre européen des brevets:
 - d) les symboles de la classification attribués à la demande;
 - e) les États contractants désignés;
 - f) les indications concernant le demandeur ou le titulaire du brevet telles que prévues à la règle 41, par. 2 c);
-- g)[^73] les nom et prénoms de l’inventeur désigné par le demandeur ou par le titulaire du brevet, ainsi que le pays et le lieu de son domicile, à moins que l’inventeur n’ait renoncé au droit d’être mentionné en tant que tel en vertu de la règle 20, par. 1;
+- g)[^78] les nom et prénoms de l’inventeur désigné par le demandeur ou par le titulaire du brevet, ainsi que le pays et le lieu de son domicile, à moins que l’inventeur n’ait renoncé au droit d’être mentionné en tant que tel en vertu de la règle 20, par. 1;
 - h) les indications concernant le mandataire du demandeur ou du titulaire du brevet telles que prévues à la règle 41, par. 2 d); en cas de pluralité de mandataires, uniquement les indications concernant le premier mandataire cité, suivies de la mention «et autres», et dans le cas d’un groupement visé à la règle 152, par. 11, uniquement sa dénomination et son adresse;
 - i) les indications relatives à la priorité (date, État et numéro de dépôt de la demande antérieure);
 - j) en cas de division de la demande, le numéro de toutes les demandes divisionnaires;
@@ -1599,11 +1536,11 @@ Sous réserve des restrictions prévues à l’art. 128, par. 1 à 4, et à la r
 
 ###### Règle 147 Constitution, tenue et conservation des dossiers
 
-<sup>(1)</sup> L’Office européen des brevets constitue, tient et conserve sous forme électronique des dossiers pour toutes les demandes de brevet européen et tous les brevets européens.[^74]
+<sup>(1)</sup> L’Office européen des brevets constitue, tient et conserve sous forme électronique des dossiers pour toutes les demandes de brevet européen et tous les brevets européens.[^79]
 
-<sup>(2)</sup> Le Président de l’Office européen des brevets arrête toutes les modalités techniques et administratives nécessaires à la gestion des dossiers électroniques, telle que prévue au par. 1.[^75]
+<sup>(2)</sup> Le Président de l’Office européen des brevets arrête toutes les modalités techniques et administratives nécessaires à la gestion des dossiers électroniques, telle que prévue au par. 1.[^80]
 
-<sup>(3)</sup> Les documents incorporés dans un dossier électronique sont considérés comme des originaux. La version initialement produite sur papier d’un tel document ne sera détruite qu’après l’expiration d’une période d’au moins cinq années. Ce délai de conservation commence à courir à compter de l’expiration de l’année au cours de laquelle le document a été incorporé dans le dossier électronique.[^76]
+<sup>(3)</sup> Les documents incorporés dans un dossier électronique sont considérés comme des originaux. La version initialement produite sur papier d’un tel document ne sera détruite qu’après l’expiration d’une période d’au moins cinq années. Ce délai de conservation commence à courir à compter de l’expiration de l’année au cours de laquelle le document a été incorporé dans le dossier électronique.[^81]
 
 <sup>(4)</sup>
 
@@ -1686,9 +1623,9 @@ Le Président de l’Office européen des brevets peut prescrire la forme et le 
 
 <sup>(11)</sup> La désignation d’un groupement de mandataires est réputée conférer pouvoir d’agir à tout mandataire qui peut prouver qu’il exerce au sein du groupement.
 
-###### Règle 153 Protection du secret professionnel[^77]
+###### Règle 153 Protection du secret professionnel[^82]
 
-<sup>(1)</sup> Lorsqu’un mandataire agréé est consulté en cette qualité, nul ne peut être contraint, dans les procédures devant l’Office européen des brevets, de divulguer les communications échangées à ce propos entre ce mandataire et son mandant ou toute autre personne et relevant de l’art. 2 du règlement en matière de discipline des mandataires agréés, à moins que le mandant n’ait expressément renoncé à ce droit.[^78]
+<sup>(1)</sup> Lorsqu’un mandataire agréé est consulté en cette qualité, nul ne peut être contraint, dans les procédures devant l’Office européen des brevets, de divulguer les communications échangées à ce propos entre ce mandataire et son mandant ou toute autre personne et relevant de l’art. 2 du règlement en matière de discipline des mandataires agréés, à moins que le mandant n’ait expressément renoncé à ce droit.[^83]
 
 <sup>(2)</sup>
 
@@ -1705,7 +1642,7 @@ Sont notamment concernés toute communication ou tout document portant sur:
 Tout mandataire agréé est radié de la liste des mandataires agréés sur sa requête ou si, en dépit d’un rappel, il n’a pas acquitté le montant applicable de la cotisation annuelle à l’Institut dans un délai de cinq mois à compter soit:
 
 - a) du 1<sup>er</sup> janvier, pour les membres figurant sur la liste à cette date, soit
-- b) de la date d’inscription, pour les membres inscrits sur la liste après le 1<sup>er</sup> janvier de l’année pour laquelle la cotisation est due.[^79]
+- b) de la date d’inscription, pour les membres inscrits sur la liste après le 1<sup>er</sup> janvier de l’année pour laquelle la cotisation est due.[^84]
 
 <sup>(2)</sup>
 
@@ -1737,7 +1674,7 @@ Sans préjudice des mesures disciplinaires prises conformément à l’art. 134<
 
 ###### Règle 157 L’Office européen des brevets agissant en qualité d’office récepteur
 
-<sup>(1)</sup> L’Office européen des brevets est compétent pour agir en qualité d’office récepteur au sens du PCT[^80], lorsque le demandeur a la nationalité d’un État partie à la présente convention et au PCT ou y a son domicile ou son siège. Si le demandeur choisit l’Office européen des brevets en qualité d’office récepteur, la demande internationale doit, sans préjudice du par. 3, être déposée directement auprès de l’Office européen des brevets. L’art. 75, par. 2, est applicable.
+<sup>(1)</sup> L’Office européen des brevets est compétent pour agir en qualité d’office récepteur au sens du PCT[^85], lorsque le demandeur a la nationalité d’un État partie à la présente convention et au PCT ou y a son domicile ou son siège. Si le demandeur choisit l’Office européen des brevets en qualité d’office récepteur, la demande internationale doit, sans préjudice du par. 3, être déposée directement auprès de l’Office européen des brevets. L’art. 75, par. 2, est applicable.
 
 <sup>(2)</sup> Lorsque l’Office européen des brevets agit en qualité d’office récepteur au sens du PCT, la demande internationale doit être déposée en allemand, en anglais ou en français. Le Président de l’Office européen des brevets peut décider que la demande internationale et toute pièce y afférente doivent être déposées en plus d’un exemplaire.
 
@@ -1747,7 +1684,7 @@ Sans préjudice des mesures disciplinaires prises conformément à l’art. 134<
 
 ###### Règle 158 L’Office européen des brevets agissant en qualité d’administration chargée de la recherche internationale ou d’administration chargée de l’examen préliminaire international
 
-<sup>(1)</sup> Dans le cas visé à l’art. 17, par. 3 a) PCT[^81], une taxe additionnelle de recherche internationale doit être acquittée pour chacune des autres inventions devant faire l’objet d’une recherche internationale.
+<sup>(1)</sup> Dans le cas visé à l’art. 17, par. 3 a) PCT[^86], une taxe additionnelle de recherche internationale doit être acquittée pour chacune des autres inventions devant faire l’objet d’une recherche internationale.
 
 <sup>(2)</sup> Dans le cas visé à l’art. 34, par. 3 a) PCT, une taxe additionnelle d’examen préliminaire international doit être acquittée pour chacune des autres inventions devant faire l’objet d’un examen préliminaire international.
 
@@ -1762,31 +1699,31 @@ Dans le cas d’une demande internationale visée à l’art. 153, le demandeur 
 - a) remettre, le cas échéant, la traduction de la demande internationale requise en vertu de l’art. 153, par. 4;
 - b) préciser les pièces de la demande, telles que déposées ou modifiées, sur lesquelles la procédure de délivrance européenne doit se fonder;
 - c) payer la taxe de dépôt prévue à l’art. 78, par. 2;
-- d)[^82] payer la taxe de désignation si le délai prévu à la règle 39, par. 1, a expiré plus tôt;
+- d)[^87] payer la taxe de désignation si le délai prévu à la règle 39, par. 1, a expiré plus tôt;
 - e) payer la taxe de recherche lorsqu’un rapport complémentaire de recherche européenne doit être établi;
 - f) présenter la requête en examen prévue à l’art. 94 si le délai visé à la règle 70, par. 1, a expiré plus tôt;
 - g) payer la taxe annuelle due pour la troisième année, prévue à l’art. 86, par. 1, si cette taxe est exigible plus tôt conformément à la règle 51, par. 1;
 - h) produire, le cas échéant, l’attestation d’exposition visée à l’art. 55, par. 2, et à la règle 25.
 
-<sup>(2)</sup> Les divisions d’examen sont compétentes pour prendre les décisions prévues à l’art. 25, par. 2 a) PCT[^83].
+<sup>(2)</sup> Les divisions d’examen sont compétentes pour prendre les décisions prévues à l’art. 25, par. 2 a) PCT[^88].
 
-###### Règle 160[^84] Conséquences de l’inobservation de certaines conditions
+###### Règle 160[^89] Conséquences de l’inobservation de certaines conditions
 
 <sup>(1)</sup> Si la traduction de la demande internationale n’est pas produite dans les délais, si la requête en examen n’est pas présentée dans les délais, si la taxe de dépôt, la taxe de recherche ou la taxe de désignation n’est pas acquittée dans les délais, la demande de brevet européen est réputée retirée.
 
 <sup>(2)</sup> Si l’Office européen des brevets constate que la demande est réputée retirée en vertu du par. 1, il le notifie au demandeur. La règle 112, par. 2, est applicable.
 
-###### Règle 161[^85] Modification de la demande
+###### Règle 161[^90] Modification de la demande
 
 <sup>(1)</sup> Si l’Office européen des brevets a agi en qualité d’administration chargée de la recherche internationale et, lorsqu’une demande d’examen préliminaire international a été déposée au titre de l’art. 31 PCT, d’administration chargée de l’examen préliminaire international pour une demande euro-PCT, il donne la possibilité au demandeur de prendre position sur l’opinion écrite de l’administration chargée de la recherche internationale ou sur le rapport d’examen préliminaire international et, s’il y a lieu, l’invite à remédier aux irrégularités constatées dans l’opinion écrite ou dans le rapport d’examen préliminaire international et à modifier la description, les revendications et les dessins dans un délai de six mois à compter de la notification correspondante. Si l’Office européen des brevets a établi un rapport de recherche internationale supplémentaire, l’invitation émise conformément à la première phrase concerne les explications fournies en vertu de la règle 45*bis*.7 e) PCT. Si le demandeur ne donne pas suite à une invitation émise conformément à la première ou à la deuxième phrase ni ne prend position au sujet de cette invitation, la demande est réputée retirée.
 
 <sup>(2)</sup> Lorsque l’Office européen des brevets établit un rapport complémentaire de recherche européenne pour une demande euro-PCT, la demande peut être modifiée une seule fois, dans un délai de six mois à compter de la notification en informant le demandeur. La demande modifiée sert de base à la recherche européenne complémentaire.
 
-###### Règle 162[^86] Revendications donnant lieu au paiement de taxes
+###### Règle 162[^91] Revendications donnant lieu au paiement de taxes
 
 <sup>(1)</sup> Si les pièces de la demande sur lesquelles la procédure de délivrance européenne doit se fonder comportent plus de quinze revendications, des taxes de revendication doivent être acquittées pour toutes les revendications à partir de la seizième, conformément au règlement relatif aux taxes, dans le délai prévu à la règle 159, par. 1.
 
-<sup>(2)</sup> Si les taxes de revendication ne sont pas acquittées dans les délais, elles peuvent encore l’être dans le délai prévu à la règle 161, par. 1 ou par. 2, selon le cas. Si des revendications modifiées sont produites dans ce délai, les taxes de revendication exigibles sont calculées sur la base de ces revendications modifiées et doivent être acquittées dans ce délai.[^87]
+<sup>(2)</sup> Si les taxes de revendication ne sont pas acquittées dans les délais, elles peuvent encore l’être dans le délai prévu à la règle 161, par. 1 ou par. 2, selon le cas. Si des revendications modifiées sont produites dans ce délai, les taxes de revendication exigibles sont calculées sur la base de ces revendications modifiées et doivent être acquittées dans ce délai.[^92]
 
 <sup>(3)</sup> Les taxes de revendication acquittées dans le délai prévu au par. 1 en sus de celles exigibles conformément au par. 2, deuxième phrase, sont remboursées.
 
@@ -1796,7 +1733,7 @@ Dans le cas d’une demande internationale visée à l’art. 153, le demandeur 
 
 <sup>(1)</sup> Si la désignation de l’inventeur prévue à la règle 19, par. 1, n’a pas été effectuée dans le délai prévu à la règle 159, par. 1, l’Office européen des brevets invite le demandeur à effectuer cette désignation dans un délai de deux mois.
 
-<sup>(2)</sup> Si la priorité d’une demande antérieure est revendiquée et que le numéro de dépôt ou la copie de la demande antérieure prévus à la règle 52, par. 1, et à la règle 53 n’ont pas encore été produits dans le délai prévu à la règle 159, par. 1, l’Office européen des brevets invite le demandeur à produire ce numéro ou cette copie dans un délai de deux mois. La règle 53, par. 2, est applicable.[^88]
+<sup>(2)</sup> Si la priorité d’une demande antérieure est revendiquée et que le numéro de dépôt ou la copie de la demande antérieure prévus à la règle 52, par. 1, et à la règle 53 n’ont pas encore été produits dans le délai prévu à la règle 159, par. 1, l’Office européen des brevets invite le demandeur à produire ce numéro ou cette copie dans un délai de deux mois. La règle 53, par. 2, est applicable.[^93]
 
 <sup>(3)</sup> Si, à l’expiration du délai prévu à la règle 159, par. 1, un listage de séquences établi conformément à la norme fixée dans les Instructions administratives du PCT n’est pas parvenu à l’Office européen des brevets, le demandeur est invité à déposer dans un délai de deux mois un listage de séquences établi conformément aux règles arrêtées par le Président de l’Office européen des brevets. La règle 30, par. 2 et 3, est applicable.
 
@@ -1806,7 +1743,7 @@ Dans le cas d’une demande internationale visée à l’art. 153, le demandeur 
 
 <sup>(6)</sup> Lorsqu’il n’est pas remédié aux irrégularités constatées au titre des par. 1, 4 ou 5 dans les délais, la demande de brevet européen est rejetée. Lorsqu’il n’est pas remédié à l’irrégularité constatée au titre du par. 2 dans les délais, le droit de priorité est perdu pour la demande.
 
-###### Règle 164[^89] Unité d’invention et recherches supplémentaires
+###### Règle 164[^94] Unité d’invention et recherches supplémentaires
 
 <sup>(1)</sup>
 
@@ -1838,13 +1775,13 @@ S’il est renoncé au rapport complémentaire de recherche européenne et que l
 
 Une demande euro‑PCT est considérée comme comprise dans l’état de la technique au sens de l’art. 54, par. 3, si les conditions prévues à l’art. 153, par. 3 ou 4 sont remplies, et si la taxe de dépôt visée à la règle 159, par. 1 c) a été payée.
 
-# Dispositions transitoires de la modification du 21 octobre 2008[^90]
+# Dispositions transitoires de la modification du 21 octobre 2008[^95]
 
 (1) Les dispositions du règlement d’exécution visées et modifiées à l’art. 1, points 5 à 8, 10 à 17 et 20 de la présente décision entrent en vigueur le 1<sup>er</sup> avril 2009.
 
 (2) Les dispositions du règlement d’exécution visées et modifiées à l’art. 1, points 1 à 4, 9, 18 et 19 de la présente décision entrent en vigueur le 1<sup>er</sup> avril 2009 et s’appliquent aux demandes de brevet européen déposées à compter de cette date, ainsi qu’aux demandes internationales entrant dans la phase régionale à compter de cette date.
 
-# Dispositions transitoires de la modification du 25 mars 2009[^91]
+# Dispositions transitoires de la modification du 25 mars 2009[^96]
 
 (1) Les dispositions visées à l’art. 1 de la présente décision entrent en vigueur le 1<sup>er</sup> avril 2010.
 
@@ -1852,101 +1789,105 @@ Une demande euro‑PCT est considérée comme comprise dans l’état de la tech
 
 (3) La règle 161 telle que modifiée par l’art. 1, point 8 de la présente décision est applicable aux demandes de brevet européen pour lesquelles aucune notification n’a été émise avant le 1<sup>er</sup> avril 2010 au titre de l’actuelle règle 161.
 
-# Dispositions transitoires de la modification du 25 mars 2009[^92]
+# Dispositions transitoires de la modification du 25 mars 2009[^97]
 
 (1) La présente décision entre en vigueur le 1<sup>er</sup> avril 2010.
 
 (2) La règle 36, par. 1 et 2, telle que modifiée par la présente décision, est applicable aux demandes divisionnaires déposées à compter de cette date.
 
-# Dispositions transitoires de la modification du 28 octobre 2009[^93]
+# Dispositions transitoires de la modification du 28 octobre 2009[^98]
 
 (1) Les dispositions figurant à l’art. 1 de la présente décision entrent en vigueur le 1<sup>er</sup> janvier 2011.
 
 (2) La règle 141, telle que modifiée par l’art. 1, par. 1 de la présente décision, et la nouvelle règle 70<sup>ter</sup> introduite par la présente décision s’appliquent aux demandes de brevet européen et aux demandes internationales déposées à compter de cette date.
 
-# Dispositions transitoires de la modification du 26 octobre 2010[^94]
+# Dispositions transitoires de la modification du 26 octobre 2010[^99]
 
 (1) La présente décision entre en vigueur le 26 octobre 2010.
 
 (2) Sans préjudice de l’art. 3 de la décision CA/D 2/09 du Conseil d’administration, la règle 36, par. 1, telle que modifiée par l’article premier de la présente décision s’applique aux demandes divisionnaires déposées à compter du 1<sup>er</sup> avril 2010.
 
-# Dispositions transitoires de la modification du 26 octobre 2010[^95]
+# Dispositions transitoires de la modification du 26 octobre 2010[^100]
 
 Les règles 161 et 162 CBE telles que modifiées par l’article premier de la présente décision s’appliquent aux demandes euro-PCT pour lesquelles aucune notification au titre des actuelles règles 161 et 162 CBE n’a été émise avant le 1<sup>er</sup> mai 2011.
 
-# Dispositions transitoires de la modification du 26 octobre 2010[^96]
+# Dispositions transitoires de la modification du 26 octobre 2010[^101]
 
 (1) Les dispositions énoncées à l’article premier de la présente décision entrent en vigueur le 1<sup>er</sup> avril 2012.
 
 (2) La règle 71 CBE telle que modifiée et la règle 71<sup>bis</sup> CBE telle qu’insérée par l’article premier de la présente décision sont applicables aux demandes de brevet européen qui, d’ici la date d’entrée en vigueur de ces dispositions, n’auront pas encore donné lieu à l’envoi d’une notification en vertu du texte actuel de la règle 71, par. 3 CBE.
 
-# Dispositions transitoires de la modification du 27 juin 2012[^97]
+# Dispositions transitoires de la modification du 27 juin 2012[^102]
 
 (1) La présente décision entre en vigueur le 1<sup>er</sup> avril 2013.
 
 (2) La règle 53 CBE telle que modifiée par l’article premier de la présente décision s’applique aux demandes européennes et aux demandes euro-PCT, ainsi qu’aux brevets européens pour lesquels il n’a pas encore été émis d’invitation au titre de la règle 53 (3) CBE à la date d’entrée en vigueur de la disposition modifiée.
 
-# Dispositions transitoires de la modification du 16 octobre 2013[^98]
+# Dispositions transitoires de la modification du 16 octobre 2013[^103]
 
 (1) La présente décision entre en vigueur le 1<sup>er</sup> avril 2014.
 
 (2) Elle est applicable aux demandes divisionnaires déposées à compter de cette date.
 
-# Dispositions transitoires de la modification du 16 octobre 2013[^99]
+# Dispositions transitoires de la modification du 16 octobre 2013[^104]
 
 (1) La règle 164(1) CBE, telle que modifiée par l’article premier de la présente décision, s’applique à toute demande pour laquelle le rapport complémentaire de recherche européenne visé à l’art. 153(7) CBE n’a pas été établi à la date à laquelle elle entre en vigueur.
 
 (2) La règle 164(2) CBE, telle que modifiée par l’article premier de la présente décision, s’applique à toute demande pour laquelle la première notification prévue à l’art. 94(3) CBE et à la règle 71(1) et (2) CBE ou, le cas échéant, à la règle 71(3) CBE n’a pas été émise à la date à laquelle elle entre en vigueur.
 
-# Dispositions transitoires de la modification du 13 décembre 2013[^100]
+# Dispositions transitoires de la modification du 13 décembre 2013[^105]
 
 (1) La règle 6 CBE et l’art. 14 (1) du règlement relatif aux taxes, tels que modifiés en vertu de l’art. 1 et de l’art. 2 de la présente décision, sont applicables aux demandes de brevet européen déposées à compter du 1<sup>er</sup> avril 2014, ainsi qu’aux demandes internationales entrant dans la phase européenne à compter de cette date.
 
 (2) La règle 6 CBE et l’art. 14 (1) du règlement relatif aux taxes, tels que modifiés en vertu de l’art. 1 et de l’art. 2 de la présente décision, sont applicables aux oppositions ou aux recours formés à compter du 1<sup>er</sup> avril 2014, ainsi qu’aux requêtes en révision, en limitation ou en révocation présentées à compter de cette date.
 
-# Disposition transitoire de la modification du 14 octobre 2015[^101]
+# Disposition transitoire de la modification du 14 octobre 2015[^106]
 
 Les dispositions énoncées à l’art. 1 de la présente décision s’appliquent à tous les brevets européens pour lesquels une décision est prise au titre de l’art. 106, par. 2, ou de l’art. 111, par. 2 CBE lors d’une procédure orale à compter de leur date d’entrée en vigueur.
 
-# Disposition transitoire de la modification du 14 octobre 2015[^102]
+# Disposition transitoire de la modification du 14 octobre 2015[^107]
 
 Les dispositions figurant à l’art. 1 de la présente décision s’appliquent à toutes les demandes de brevet européen et à tous les brevets européens, sous réserve que le délai de conservation de cinq années prévu à la règle 147 (3) CBE n’expire pas avant le 31 décembre 2018, quelle que soit la date à laquelle le document a été incorporé dans le dossier électronique.
 
-# Disposition transitoire de la modification du 14 décembre 2016[^103]
+# Disposition transitoire de la modification du 14 décembre 2016[^108]
 
 La règle 162(2) CBE, telle que modifiée par l’art. 1 de la présente décision, s’applique à toute demande euro-PCT pour laquelle la notification au titre des règles 161 et 162 CBE n’a pas été émise à la date d’entrée en vigueur.
 
-# Disposition transitoire de la modification du 28 juin 2017[^104]
+# Disposition transitoire de la modification du 28 juin 2017[^109]
 
 Les règles 32 et 33 CBE telles que modifiées à l’art. 1 de la présente décision s’appliquent aux demandes de brevet européen en instance à la date d’entrée en vigueur de la décision et aux demandes de brevet européen déposées après cette date.
 
-# Disposition transitoire de la modification du 29 juin 2017[^105]
+# Disposition transitoire de la modification du 29 juin 2017[^110]
 
 Les règles 27 et 28 CBE, telles que modifiées par l’art. 1 et l’art. 2 de la présente décision, s’appliquent aux demandes de brevet européen déposées à compter de cette date, ainsi qu’aux brevets européens et aux demandes de brevet européen en instance à cette date.
 
-# Disposition transitoire de la modification du 5 octobre 2017[^106]
+# Disposition transitoire de la modification du 5 octobre 2017[^111]
 
 La règle 51, par. 1 CBE, telle que modifiée par l’article premier de la présente décision, s’applique à toutes les demandes pour lesquelles la taxe annuelle est acquittée à compter du 1<sup>er</sup> avril 2018.
 
-# Dispositions transitoires de la modification du 12 décembre 2019[^107]
+# Dispositions transitoires de la modification du 12 décembre 2019[^112]
 
 La règle 103 CBE telle que modifiée à l’article premier de la présente décision s’applique aux recours en instance à la date d’entrée en vigueur de la décision ainsi qu’aux recours formés après cette date.
 
-# Dispositions transitoires de la modification du 26 mars 2020[^108]
+# Dispositions transitoires de la modification du 26 mars 2020[^113]
 
 La règle 142, par. 2, telle que modifiée par l’article premier de la présente décision, s’applique à toutes les procédures qui sont déjà interrompues à cette date ou qui seront interrompues à compter de cette date.
 
-# Dispositions transitoires de la modification du 15 décembre 2020[^109]
+# Dispositions transitoires de la modification du 15 décembre 2020[^114]
 
 La règle 19(1) CBE telle que modifiée s’applique à toute désignation de l’inventeur déposée ou rectifiée à compter de cette date. La règle 19(1) CBE telle que modifiée s’applique également à toute demande internationale entrant dans la phase européenne à compter de cette date.
 
-# Dispositions transitoires de la modification du 15 décembre 2020[^110]
+# Dispositions transitoires de la modification du 15 décembre 2020[^115]
 
 La règle 143 CBE telle que modifiée à l’art. 1 de la présente décision entre en vigueur le 1<sup>er</sup>novembre 2021. Elle s’applique à toutes les demandes de brevet publiées au Registre européen des brevets à compter de cette date.
 
-# Dispositions transitoires de la modification du 7 septembre 2021[^111]
+# Dispositions transitoires de la modification du 7 septembre 2021[^116]
 
 Les règles 56 (2) et (3) et 135 (2) CBE, telles que modifiées, et la règle 56<sup>bis</sup> CBE telle qu’insérée en vertu de l’article premier de la présente décision s’appliquent à toutes les demandes de brevet déposées à compter de cette date.
+
+# Dispositions transitoires de la modification du 12 octobre 2022[^117]
+
+Les règles 46, 49, 50, 57 et 82 telles que modifiées par l’article premier de la présente décision s’appliquent aux documents déposés auprès de l’Office européen des brevets à compter du 1<sup>er</sup> février 2023.
 
 Champ d’application du Règlement d’exécution
 
@@ -1977,87 +1918,93 @@ Champ d’application du Règlement d’exécution
 [^25]: Introduit par selon l’art. 1 de la D du Conseil d’administration du 16 oct. 2013, en vigueur depuis le 1er avr. 2014 (RO 2014 2403). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 [^26]: Nouvelle teneur selon l’art. 1 par. 4 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 [^27]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 6 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 1745).
-[^28]: Nouvelle teneur selon l’art. 1 par. 5 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
-[^29]: Nouvelle teneur selon l’art. 1 par. 5 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
-[^30]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 5 oct. 2017, en vigueur depuis le 1er avr. 2018 (RO 2018 2763). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^31]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 14 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 7199).
-[^32]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 27 juin 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 929). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^33]: Nouvelle teneur selon l’art. 1 ch. 1 de la D du Conseil d’administration du 7 sept. 2021, en vigueur depuis le 1er nov. 2022 (RO 2022 856). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^34]: Nouvelle teneur selon l’art. 1 ch. 1 de la D du Conseil d’administration du 7 sept. 2021, en vigueur depuis le 1er nov. 2022 (RO 2022 856). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^35]: Introduit par l’art. 1 ch. 2 de la D du Conseil d’administration du 7 sept. 2021, en vigueur depuis le 1er nov. 2022 (RO 2022 856). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^36]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 471).
-[^37]: Nouvelle expression selon l’art. 2 par. 3 de la D du Conseil d’administration du 30 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2017 7193).
-[^38]: Nouvelle teneur selon l’art. 1 par. 7 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
-[^39]: Introduite par l’art. 1 par. 1 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^40]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^41]: Nouvelle teneur selon l’art. 1 par. 3 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83).
-[^42]: Nouvelle teneur selon l’art. 1 par. 4 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83).
-[^43]: Introduite par l’art. 1 par. 5 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^44]: Introduite par l’art. 1 par. 2 de la D du Conseil d’administration du 28 oct. 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 4443). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^45]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^46]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^47]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^48]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^49]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^50]: Abrogés par l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, avec effet au 1er avr. 2012 (RO 2011 3303).
-[^51]: Introduite par l’art. 1 par. 2 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte
-[^52]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 14 oct. 2015, en vigueur depuis le 1er mai 2016 (RO 2017 2095). Voir aussi la disp. trans. à la fin du texte.
-[^53]: Nouvelle teneur selon l’art. 1 par. 13 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
-[^54]: Nouvelle teneur selon l’art. 1 par. 4 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303).
-[^55]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 12 déc. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1471). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^56]: Nouvelle expression selon l’art. 2 par. 3 de la D du Conseil d’administration du 30 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2017 7193).
-[^57]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 15 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2021 84).
-[^58]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 15 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2021 84).
-[^59]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^60]: Nouvelle teneur selon l’art. 1 ch. 3 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^61]: Nouvelle teneur selon l’art. 1 ch. 3 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^62]: Nouvelle teneur selon l’art. 1 ch. 3 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^63]: Nouvelle teneur selon l’art. 1 ch. 4 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^64]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 28 mars 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3515).
-[^65]: Nouvelle teneur selon l’art. 1 ch. 5 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^66]: Nouvelle teneur selon l’art. 1 ch. 7 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^67]: Nouvelle teneur selon l’art. 1 ch. 8 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^68]: Nouvelle teneur selon l’art. 1 ch. 9 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
-[^69]: Nouvelle teneur selon l’art. 1 ch.3 de la D du Conseil d’administration du 7 sept. 2021, en vigueur depuis le 1er nov. 2022 (RO 2022 856). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^70]: Nouvelle teneur selon l’art. 1 par. 7 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^71]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 28 oct. 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 4443). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^72]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 26 mars 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2877). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^73]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 15 déc. 2020, en vigueur depuis le 1er nov. 2021 (RO 2021 652). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^74]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 14 oct. 2015, en vigueur depuis le 1er nov. 2016 (RO 2017 2097).
-[^75]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 14 oct. 2015, en vigueur depuis le 1er nov. 2016 (RO 2017 2097).
-[^76]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 14 oct. 2015, en vigueur depuis le 1er nov. 2016 (RO 2017 2097). Voir aussi la disp. trans. à la fin du texte.
-[^77]: Nouvelle teneur selon l’art. 1 par. 15 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
-[^78]: Nouvelle teneur selon l’art. 1 par. 16 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
-[^79]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 7 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 345).
-[^80]: RS 0.232.141.1
-[^81]: RS 0.232.141.1
-[^82]: Nouvelle teneur selon l’art. 1 par. 18 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^83]: RS 0.232.141.1
-[^84]: Nouvelle teneur selon l’art. 1 par. 19 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^85]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er mai 2011 (RO 2011 1513). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^86]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er mai 2011 (RO 2011 1513). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^87]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 14 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 7199). Voir aussi les disp. trans. de cette mod. à la fin du texte
-[^88]: Nouvelle teneur selon l’art. 1 par. 20 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
-[^89]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 16 oct. 2013, en vigueur depuis le 1er nov. 2014 (RO 2014 3275). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^90]: RO 2009 2539 art. 2
-[^91]: RO 2010 83 art. 2
-[^92]: RO 2010 471 art. 2
-[^93]: RO 2010 4443 art. 2
-[^94]: RO 2010 5923 art. 2
-[^95]: RO 2011 1513 art. 2
-[^96]: RO 2011 3303 art. 2
-[^97]: RO 2013 929 art. 2
-[^98]: RO 2014 2403 art. 2
-[^99]: RO 2014 3275 art. 3
-[^100]: RO 2014 2405 art. 4
-[^101]: RO 2017 2095 art. 2
-[^102]: RO 2017 2097 art. 2 al. 2
-[^103]: RO 2017 7199 art. 3
-[^104]: RO 2017 7203 art. 2
-[^105]: RO 2017 7201 art. 3
-[^106]: RO 2018 2763 art. 3
-[^107]: RO 2020 1471 art. 2
-[^108]: RO 2020 2877 art. 2
-[^109]: RO 2021 224 art. 2
-[^110]: RO 2022 652 art. 2
-[^111]: RO 2022 856 art. 3
+[^28]: Abrogée par l’art. 1 par. 1 de la D du Conseil d’administration du 12 oct. 2022, avec effet au 1er fév. 2023 (RO 2023 164). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^29]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 12 oct. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 164). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^30]: Nouvelle teneur selon l’art. 1 par. 3 de la D du Conseil d’administration du 12 oct. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 164). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^31]: Abrogés par l’art. 1 par. 4 de la D du Conseil d’administration du 12 oct. 2022, avec effet au 1er fév. 2023 (RO 2023 164). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^32]: Nouvelle teneur selon l’art. 1 par. 5 de la D du Conseil d’administration du 12 oct. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 164). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^33]: Nouvelle teneur selon l’art. 1 par. 6 de la D du Conseil d’administration du 12 oct. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 164). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^34]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 5 oct. 2017, en vigueur depuis le 1er avr. 2018 (RO 2018 2763). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^35]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 14 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 7199).
+[^36]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 27 juin 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 929). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^37]: Nouvelle teneur selon l’art. 1 ch. 1 de la D du Conseil d’administration du 7 sept. 2021, en vigueur depuis le 1er nov. 2022 (RO 2022 856). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^38]: Nouvelle teneur selon l’art. 1 ch. 1 de la D du Conseil d’administration du 7 sept. 2021, en vigueur depuis le 1er nov. 2022 (RO 2022 856). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^39]: Introduit par l’art. 1 ch. 2 de la D du Conseil d’administration du 7 sept. 2021, en vigueur depuis le 1er nov. 2022 (RO 2022 856). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^40]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 471).
+[^41]: Nouvelle teneur selon l’art. 1 par. 7 de la D du Conseil d’administration du 12 oct. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 164). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^42]: Nouvelle teneur selon l’art. 1 par. 7 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
+[^43]: Introduite par l’art. 1 par. 1 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^44]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^45]: Nouvelle teneur selon l’art. 1 par. 3 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83).
+[^46]: Nouvelle teneur selon l’art. 1 par. 8 de la D du Conseil d’administration du 12 oct. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 164).
+[^47]: Nouvelle teneur selon l’art. 1 par. 4 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83).
+[^48]: Introduite par l’art. 1 par. 5 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^49]: Introduite par l’art. 1 par. 2 de la D du Conseil d’administration du 28 oct. 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 4443). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^50]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^51]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^52]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^53]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^54]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^55]: Abrogés par l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, avec effet au 1er avr. 2012 (RO 2011 3303).
+[^56]: Introduite par l’art. 1 par. 2 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303). Voir aussi les disp. trans. de cette mod. à la fin du texte
+[^57]: Nouvelle teneur selon l’art. 1 par. 9 de la D du Conseil d’administration du 12 oct. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 164). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^58]: Nouvelle teneur selon l’art. 1 par. 13 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
+[^59]: Nouvelle teneur selon l’art. 1 par. 4 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er avr. 2012 (RO 2011 3303).
+[^60]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 12 déc. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1471). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^61]: Nouvelle expression selon l’art. 2 par. 3 de la D du Conseil d’administration du 30 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2017 7193).
+[^62]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 15 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2021 84).
+[^63]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 15 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2021 84).
+[^64]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^65]: Nouvelle teneur selon l’art. 1 ch. 3 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^66]: Nouvelle teneur selon l’art. 1 ch. 3 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^67]: Nouvelle teneur selon l’art. 1 ch. 3 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^68]: Nouvelle teneur selon l’art. 1 ch. 4 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^69]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 28 mars 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3515).
+[^70]: Nouvelle teneur selon l’art. 1 ch. 5 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^71]: Nouvelle teneur selon l’art. 1 ch. 7 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^72]: Nouvelle teneur selon l’art. 1 ch. 8 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^73]: Nouvelle teneur selon l’art. 1 ch. 9 de la D du Conseil d’administration du 15 oct. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 4199).
+[^74]: Nouvelle teneur selon l’art. 1 ch.3 de la D du Conseil d’administration du 7 sept. 2021, en vigueur depuis le 1er nov. 2022 (RO 2022 856). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^75]: Nouvelle teneur selon l’art. 1 par. 7 de la D du Conseil d’administration du 25 mars 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 83). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^76]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 28 oct. 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 4443). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^77]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 26 mars 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2877). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^78]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 15 déc. 2020, en vigueur depuis le 1er nov. 2021 (RO 2021 652). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^79]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 14 oct. 2015, en vigueur depuis le 1er nov. 2016 (RO 2017 2097).
+[^80]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 14 oct. 2015, en vigueur depuis le 1er nov. 2016 (RO 2017 2097).
+[^81]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 14 oct. 2015, en vigueur depuis le 1er nov. 2016 (RO 2017 2097). Voir aussi la disp. trans. à la fin du texte.
+[^82]: Nouvelle teneur selon l’art. 1 par. 15 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
+[^83]: Nouvelle teneur selon l’art. 1 par. 16 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
+[^84]: Nouvelle teneur selon l’art. 1 de la D du Conseil d’administration du 7 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 345).
+[^85]: RS 0.232.141.1
+[^86]: RS 0.232.141.1
+[^87]: Nouvelle teneur selon l’art. 1 par. 18 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^88]: RS 0.232.141.1
+[^89]: Nouvelle teneur selon l’art. 1 par. 19 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^90]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er mai 2011 (RO 2011 1513). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^91]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 26 oct. 2010, en vigueur depuis le 1er mai 2011 (RO 2011 1513). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^92]: Nouvelle teneur selon l’art. 1 par. 2 de la D du Conseil d’administration du 14 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2017 7199). Voir aussi les disp. trans. de cette mod. à la fin du texte
+[^93]: Nouvelle teneur selon l’art. 1 par. 20 de la D du Conseil d’administration du 21 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 2539).
+[^94]: Nouvelle teneur selon l’art. 1 par. 1 de la D du Conseil d’administration du 16 oct. 2013, en vigueur depuis le 1er nov. 2014 (RO 2014 3275). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^95]: RO 2009 2539 art. 2
+[^96]: RO 2010 83 art. 2
+[^97]: RO 2010 471 art. 2
+[^98]: RO 2010 4443 art. 2
+[^99]: RO 2010 5923 art. 2
+[^100]: RO 2011 1513 art. 2
+[^101]: RO 2011 3303 art. 2
+[^102]: RO 2013 929 art. 2
+[^103]: RO 2014 2403 art. 2
+[^104]: RO 2014 3275 art. 3
+[^105]: RO 2014 2405 art. 4
+[^106]: RO 2017 2095 art. 2
+[^107]: RO 2017 2097 art. 2 al. 2
+[^108]: RO 2017 7199 art. 3
+[^109]: RO 2017 7203 art. 2
+[^110]: RO 2017 7201 art. 3
+[^111]: RO 2018 2763 art. 3
+[^112]: RO 2020 1471 art. 2
+[^113]: RO 2020 2877 art. 2
+[^114]: RO 2021 224 art. 2
+[^115]: RO 2022 652 art. 2
+[^116]: RO 2022 856 art. 3
+[^117]: RO 2023 164 art. 3
