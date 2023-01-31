@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218733/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31290"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Dernières modifications au 1er février 2023
 
 Loi instituant une assurance en
 cas de maternité et d’adoption
@@ -25,8 +25,7 @@ du 21 avril 2005
 (Entrée en vigueur : 1er juillet 2005)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur
-les allocations pour perte de gain), du 25 septembre 1952 (ci-après : la loi fédérale),
+vu les articles 16h et 16x de la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952 (ciaprès : la loi fédérale),(12)
 décrète ce qui suit :
 
 Chapitre I
@@ -38,12 +37,12 @@ Objet
 Il est institué une assurance cantonale ayant pour but de compléter les prestations prévues par la loi fédérale
 et de verser :
 a) une allocation pour perte de gain en cas de maternité (allocation de maternité);
-b) une allocation pour perte de gain en cas de placement d'un enfant en vue de son adoption (allocation
-d'adoption).
-Art. 2
-Droit applicable
+b) une allocation pour perte de gain en cas d’accueil d’un enfant en vue de son adoption (allocation
+d’adoption).(12)
+Art. 2(12) Droit applicable
 Dans la mesure où la présente loi ne contient pas de dispositions expresses, les dispositions pertinentes de la
-loi fédérale, notamment ses articles 16b et suivants, sont applicables par analogie.
+loi fédérale, notamment ses articles 16b et suivants, ainsi que ses articles 16t et suivants, sont applicables par
+analogie.
 Art. 3
 Personnes assujetties et tenues de cotiser
 1 Sont assujetties à la présente loi et tenues de verser des cotisations pour assurer le financement de
@@ -67,13 +66,13 @@ tenu de payer des cotisations et les cotisations des indépendants sont égales 
 Art. 4
 Bénéficiaires
 1 Bénéficient des prestations de l'assurance cantonale en cas de maternité et d'adoption les personnes qui :
-a) ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les neuf
-mois précédant l'accouchement ou le placement de l'enfant en vue de son adoption;
+a) ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les 9 mois
+précédant l’accouchement ou l’accueil de l’enfant en vue de son adoption; (12)
 b) ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
-c) à la date de l'accouchement ou du placement de l'enfant en vue de son adoption :
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
+c) à la date de l’accouchement ou de l’accueil de l’enfant en vue de son adoption :(12)
 1° sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances
 sociales (LPGA), du 6 octobre 2000, dans le canton de Genève,
 2° exercent une activité indépendante au sens de l'article 12 LPGA dans le canton de Genève,
@@ -120,31 +119,64 @@ Allocation d'adoption
 
 Art. 7(9)
 Conditions de l'allocation d'adoption
-1 En cas de placement d’un enfant en vue de son adoption, les prestations sont accordées aux futurs parents
-adoptifs si, à la date du placement :
+1 En cas d’accueil d’un enfant en vue de son adoption, les prestations sont accordées aux futurs parents adoptifs
+si, à la date de l’accueil :(12)
 a) l’enfant a moins de 8 ans révolus;
 b) l’enfant n’est pas celui du conjoint, du partenaire enregistré ou de la personne avec laquelle il mène de fait
 une vie de couple au sens de l’article 264c, alinéa 1, du code civil suisse;
 c) la personne assurée est en possession de l’autorisation, le cas échéant provisoire, d’accueillir un enfant;
 d) le parent qui demande l’allocation cesse effectivement le travail pendant le congé d’adoption.
 2 En cas d’adoption conjointe ou d’adoption simultanée de plusieurs enfants, les futurs parents adoptifs ne
-peuvent prétendre qu’une seule fois aux prestations. Celles-ci doivent être versées à la même personne. Les
-parents adoptifs choisissent lequel d’entre eux en est le bénéficiaire.
-Art. 8
+peuvent prétendre qu’une seule fois aux prestations.(12)
+3 Les futurs parents adoptifs choisissent lequel d’entre eux en est le bénéficiaire. Si les futurs parents adoptifs
+se partagent le congé d’adoption, chacun des parents a droit à l’allocation pendant sa part du congé. Le congé
+est pris sous forme de semaines consécutives ou isolées. Le bénéficiaire touche 7 indemnités journalières par
+semaine.(12)
+Art. 8(12)
+
 Durée du droit et montant maximal
-1 Lorsqu’un enfant est placé en vue de son adoption, le futur parent adoptif a droit à une allocation pendant 112
-jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi. (9)
-2 Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de
-travail ou le contrat individuel de travail.
+Adoption d’un enfant de moins de 4 ans
+1 Lorsqu’un enfant de moins de 4 ans est accueilli en vue de son adoption, le futur parent adoptif a droit à une
+allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente
+loi, sous déduction des montants et indemnités journalières qu’il a touchés en vertu de la loi fédérale.
+2 Si, dans le cadre d’une adoption conjointe, les futurs parents adoptifs se sont partagé le congé d’adoption au
+sens de la loi fédérale, l’allocation d’adoption est versée pendant 112 jours au total, à concurrence du gain
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
+maximal assuré défini à l’article 10, alinéa 3, de la présente loi, sous déduction des montants et indemnités
+journalières que chaque parent a touchés en vertu de la loi fédérale et conformément au partage convenu au
+sens de l’article 7, alinéa 3, de la présente loi.
+3 Si, dans le cadre d’une adoption conjointe, le bénéficiaire désigné conformément à l’article 7, alinéa 3, de la
+présente loi n’a pas perçu d’allocations en vertu de la loi fédérale, il a droit à une allocation pendant 112 jours,
+à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi. En cas de partage des
+prestations cantonales entre les deux parents adoptifs au sens de l’article 7, alinéa 3, celles-ci sont réparties
+conformément au partage convenu.
+Adoption d’un enfant de plus de 4 ans jusqu’à 8 ans révolus
+4 Lorsqu’un enfant de plus de 4 ans jusqu’à 8 ans révolus est accueilli en vue de son adoption, l’allocation
+d’adoption est versée pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3,
+de la présente loi.
+5 En cas de partage des prestations cantonales entre les deux parents adoptifs au sens de l’article 7, alinéa 3,
+de la présente loi, celles-ci sont réparties conformément au partage convenu.
+Droit réservé
+6 Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de
+travail ou par le contrat individuel de travail.
+Art. 8A(12) Début du droit et délai-cadre
+1 L’allocation d’adoption est accordée au plus tôt dès le jour de l’accueil de l’enfant en vue de son adoption et
+peut être perçue dans un délai-cadre d’une année qui commence à courir le jour de l’accueil de l’enfant.
+2 En cas d’accueil d’un enfant de moins de 4 ans en vue de son adoption, les prestations cantonales sont
+accordées après que, pour ce même enfant, le droit à l’allocation d’adoption en vertu de la loi fédérale a été
+entièrement exercé auprès de la caisse de compensation compétente.
+Art. 8B(12) Allocation d’adoption en cas de chômage ou d’incapacité de travail
+Les futurs parents adoptifs dont le droit aux prestations fédérales n’est pas ouvert pour cause d’incapacité de
+travail ou de chômage peuvent bénéficier des prestations cantonales, s’ils remplissent les conditions découlant
+de la réglementation en lien avec l’article 16b, alinéa 3, de la loi fédérale, applicable par analogie.
 Art. 9
 Primauté des indemnités fédérales et d'autres indemnités sur les allocations d'adoption
 1 L’allocation d’adoption n’est versée, pendant la durée prévue par la présente loi, que dans la mesure où,
 ajoutée aux prestations énumérées ci-dessous, elle ne dépasse pas le montant défini à l'article 10, alinéa 1, de
 la présente loi.
 2 Sont visées les :
-Source SILGENEVE PUBLIC, 2
-
-rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
 a) indemnités journalières versées par l’assurance-maladie sociale ou par un assureur privé;
 b) indemnités journalières de l’assurance-chômage fédérale;
 c) indemnités journalières de l’assurance-invalidité;
@@ -175,8 +207,16 @@ Allocations et cotisations aux assurances sociales
 fonds cantonal de compensation de l'assurance-maternité sont financées par :
 a) les suppléments aux cotisations dues au titre de la loi sur l’assurance-vieillesse et survivants;
 b) les intérêts du fonds cantonal de compensation de l’assurance-maternité(11).
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
 2 Sont soumis à l'obligation de payer des cotisations les assurés et les employeurs assujettis au sens de l'article
+
 3 de la présente loi et visés par les articles 3 et 12 de la loi sur l’assurance-vieillesse et survivants.
+Art. 11A(12) Dommage causé par l’employeur
+L’employeur qui, intentionnellement ou par négligence grave, n’observe pas des prescriptions et cause ainsi un
+dommage au fonds cantonal de compensation de l’assurance-maternité ou à la caisse de compensation AVS
+est tenu de le réparer. L’article 52 de la loi sur l’assurance-vieillesse et survivants s’applique par analogie.
 Art. 12
 Couverture des frais d’administration
 Les frais d’administration des caisses de compensation liés à l’encaissement des cotisations et au versement
@@ -213,10 +253,6 @@ Art. 15
 Exercice du droit
 Les ayants droit font valoir leur droit auprès de la caisse de compensation qui a prélevé les dernières cotisations
 cantonales.
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
 Art. 16
 Compensation
 Peuvent être compensées avec les allocations échues :
@@ -238,6 +274,9 @@ Voies de droit
 Art. 18
 Décisions
 Sur demande de l'intéressé, une décision écrite et motivée est notifiée, avec l'indication des voies de droit.
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
 Art. 19
 Opposition
 1 Les décisions prises par les caisses de compensation ou le fonds cantonal de compensation de l'assurancematernité peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès
@@ -275,10 +314,7 @@ Assistance juridique gratuite
 pour la procédure devant les caisses de compensation.
 2 Les modalités d'octroi de cette assistance sont définies par le règlement.
 3 En cas de recours au sens de l’article 20 de la présente loi, l’assistance juridique gratuite est accordée au
-demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985. (5)
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
+demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985.(5)
 
 Chapitre VIII
 
@@ -301,7 +337,11 @@ Fonds cantonal de compensation de l'assurance-maternité
 prestations prévues par la loi sur l'assurance-maternité, du 14 décembre 2000, qui ne sont pas prescrites au
 moment de l'abrogation de ladite loi.
 Allocations non prescrites
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
 2 Le fonds cantonal de compensation de l'assurance-maternité garantit les allocations encore dues en vertu de
+
 la loi sur l'assurance-maternité, du 14 décembre 2000, dans la mesure où elles ne sont pas prescrites.
 Cotisations non prescrites
 3 Les cotisations encore dues en vertu de la loi sur l'assurance-maternité, du 14 décembre 2000, peuvent être
@@ -333,6 +373,11 @@ entrée en vigueur.
 10 Lorsque le placement de l'enfant en vue de son adoption est intervenu avant l'entrée en vigueur de la présente
 loi, l'allocation d'adoption continue à être versée sur la base de la loi sur l'assurance-maternité, du 14 décembre
 2000, jusqu'à épuisement de 112 indemnités journalières.
+Modification du 24 novembre 2022
+11 Lorsque l’accueil de l’enfant en vue de son adoption est intervenu avant l’entrée en vigueur de la modification
+du 24 novembre 2022, l’allocation d’adoption prévue par la présente loi continue à être versée sur la base et
+selon les modalités de l’ancien droit, jusqu’à épuisement de 112 indemnités journalières; la prise en compte
+des allocations d’adoption versées en vertu de la loi fédérale est réservée. (12)
 
 RSG
 J 5 07
@@ -344,25 +389,6 @@ cas de maternité et d’adoption
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (17)
 2. n.t. : 17
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-21.04.2005
-
-01.07.2005
-
-28.02.2006
-17.11.2006
-
-28.02.2006
-27.01.2007
-Source SILGENEVE PUBLIC, 5
-
-rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
 3. n.t. : 4/1c 3°
 4. n.t. : 17/3
 5. n.t. : 20, 23/3
@@ -376,12 +402,26 @@ rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (
 11. n.t. : rectification selon 7C/1, B 2 05
 (11/1b)
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+21.04.2005
+
+01.07.2005
+
+28.02.2006
+17.11.2006
 24.01.2008
 27.08.2009
 26.09.2010
 13.03.2014
 15.05.2014
 
+28.02.2006
+27.01.2007
 01.07.2008
 01.01.2011
 01.01.2011
@@ -399,5 +439,15 @@ rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (
 18.02.2019
 
 18.02.2019
-
 Source SILGENEVE PUBLIC, 6
+
+rsGE J 5 07: Loi instituant une assurance en cas de maternité et d’adoption (LAMat)
+12. n. : 7/3, 8A, 8B, 11A, 27/11;
+n.t. : cons., 1/b, 2, 4/1a, 4/1c phr. 1, 7/1
+phr. 1, 7/2, 8
+
+24.11.2022
+
+01.02.2023
+
+Source SILGENEVE PUBLIC, 7
