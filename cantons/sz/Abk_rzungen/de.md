@@ -3,15 +3,14 @@ jurisdiction: "SZ"
 number: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/225130/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/230612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32679"
 format: "pdf"
 ---
 
 Abkürzungsverzeichnis
 Abkürzungsverzeichnis
-
 Allgemeine Abkürzungen
 Abl
 AS
@@ -42,7 +41,8 @@ Neue revidierte, nach Materien geordnete Ausgabe
 in zwei Bänden, 1892
 Regierungsratsbeschluss
 Systematische Sammlung des Bundesrechts
-Systematische Gesetzsammlung des Kanton Schwyz
+Systematische Gesetzsammlung des Kantons
+Schwyz
 Verordnung
 Vollzugsverordnung
 
@@ -55,6 +55,7 @@ BBWG
 BehiVO
 BetreuVO
 BFSV
+BezV
 DSG
 DSV
 EGzBGS
@@ -62,8 +63,8 @@ EGzBSG
 EGzGSchG
 EGzNSG
 EGzOR
-EGzRLG
-SRSZ 1.2.2022
+
+SRSZ 1.2.2023
 
 Archivgesetz
 Archivverordnung
@@ -75,6 +76,7 @@ Verordnung über Behinderteneinrichtungen
 Verordnung über Betreuungseinrichtungen
 Interkantonale Vereinbarung über die Beiträge an die
 Ausbildungskosten in der beruflichen Grundausbildung (Berufsfachschulvereinbarung)
+Steuerbezugsverordnung
 Denkmalschutzgesetz
 Denkmalschutzverordnung
 Einführungsgesetz zum Bundesgesetz über die Geldspiele
@@ -82,10 +84,11 @@ Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt
 Einführungsgesetz zum Gewässerschutzgesetz
 Einführungsgesetz zum Nationalstrassengesetz
 Einführungsgesetz zum Schweizerischen Obligationenrecht
-Einführungsgesetz zum Rohrleitungsgesetz
+
 1
 
 Abkürzungsverzeichnis
+EGzRLG
 EGzSchKG
 EGzStromVG
 EGzSVG
@@ -122,10 +125,10 @@ HSMV
 HuG
 IFHV
 IFM
-IFSV
 
 2
 
+Einführungsgesetz zum Rohrleitungsgesetz
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 Einführungsgesetz zum Stromversorgungsgesetz
 Einführungsgesetz zum Strassenverkehrsgesetz
@@ -164,9 +167,9 @@ Haft-, Straf- und Massnahmenvollzugsverordnung
 Gesetz über das Halten von Hunden
 Interkantonale Fachhochschulvereinbarung
 Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld
-Interkantonale Fachschulvereinbarung
 
 Abkürzungsverzeichnis
+IFSV
 Ik-GBV
 IKTV
 IPHV
@@ -197,10 +200,10 @@ KQStV
 KRV-USA
 KRWG
 KTG
-KV
-KVAV
-SRSZ 1.2.2022
 
+SRSZ 1.2.2023
+
+Interkantonale Fachschulvereinbarung
 Verordnung über die Ersterfassung und Führung des
 Grundbuchs mittels Informatik
 Verordnung über die Informations- und Kommunikations-Technologie
@@ -238,11 +241,12 @@ Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der Ve
 Amerika
 Kantonsratswahlgesetz
 Kurtaxengesetz
-Kantonsverfassung
-Verordnung über die amtliche Vermessung
+
 3
 
 Abkürzungsverzeichnis
+KV
+KVAV
 KVStA
 KVStV
 KWaG
@@ -252,6 +256,8 @@ LG
 LSchätzG
 LSG
 LV
+MaG
+MESP
 MfzAG
 MigG
 MigV
@@ -269,14 +275,11 @@ PolV
 PReglN
 PV
 PVL
-RVOG
-SEG
-SFV
-ShG
-ShV
 
 4
 
+Kantonsverfassung
+Verordnung über die amtliche Vermessung
 Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern
 Kantonale Vollzugsverordnung zum Bundesgesetz
 über die Verrechnungssteuer
@@ -288,7 +291,10 @@ Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und
 Gesetz über den Landschafts- und Naturschutz
 (Landschafts- und Naturschutzgesetz)
 Landwirtschaftsverordnung
-Gesetz über die Motorfahrzeugabgaben (2016)
+Gesetz über die Rechtsstellung der Mitglieder des
+Regierungsrates und der kantonalen Gerichte (Gesetz über die Magistratspersonen)
+Verordnung zur Mitfinanzierung von Entwicklungsschwerpunkten
+Gesetz über die Motorfahrzeugabgaben
 Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz)
 Vollzugsverordnung zum Kantonalen Gesetz zum
 Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz
@@ -298,7 +304,7 @@ Gesetz über die Öffentlichkeit der Verwaltung und
 den Datenschutz
 Verordnung zum Öffentlichkeits- und Datenschutzgesetz
 Planungs- und Baugesetz
-Vollzugsverordnung zum Planungs- und Baugesetz
+Planungs- und Bauverordnung (PBV)
 Personal- und Besoldungsgesetz (Personalgesetz)
 Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule
 Gesetz über die Pensionskasse des Kantons Schwyz
@@ -308,15 +314,13 @@ Polizeiverordnung
 Prüfungsreglement für Notare
 Personal- und Besoldungsverordnung (Personalverordnung)
 Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule
-Gesetz über die Organisation des Regierungsrates
-und der kantonalen Verwaltung (Regierungs- und
-Verwaltungsorganisationsgesetz)
-Gesetz über soziale Einrichtungen
-Verordnung über die Förderung des Sports
-Gesetz über die Sozialhilfe
-Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung)
 
 Abkürzungsverzeichnis
+RVOG
+SEG
+SFV
+ShG
+ShV
 SpitG
 StG
 StHG
@@ -324,6 +328,7 @@ StrafG
 StraG
 StraV
 SZKBG
+TPG
 ÜbeV
 ÜVStHG
 VetG
@@ -342,10 +347,16 @@ VVzWPEG
 VVzUSG
 WAG
 WAV
-WBV
 
-SRSZ 1.2.2022
+SRSZ 1.2.2023
 
+Gesetz über die Organisation des Regierungsrates
+und der kantonalen Verwaltung (Regierungs- und
+Verwaltungsorganisationsgesetz)
+Gesetz über soziale Einrichtungen
+Verordnung über die Förderung des Sports
+Gesetz über die Sozialhilfe
+Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung)
 Spitalgesetz
 Steuergesetz
 Gesetz über die Haftung des Gemeinwesens und die
@@ -354,6 +365,7 @@ Gesetz über das kantonale Strafrecht
 Strassengesetz
 Strassenverordnung
 Gesetz über die Schwyzer Kantonalbank
+Transparenzgesetz
 Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen (Übergangsverordnung)
 Verordnung über die vorläufige Anpassung des kantonalen Steuerrechts an das Steuerharmonisierungsgesetz
 Veterinärgesetz
@@ -375,6 +387,17 @@ Vollzugsverordnung zum Einführungsgesetz zum
 Umweltschutzgesetz
 Wahl- und Abstimmungsgesetz
 Wahl- und Abstimmungsverordnung
-Verordnung über den Weinbau
 
 5
+
+Abkürzungsverzeichnis
+WBV
+WFV
+
+6
+
+Verordnung über den Weinbau
+Interkantonale Vereinbarung über die kantonalen
+Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den
+Kantonen
+(Weiterbildungsfinanzierungsvereinbarung)
