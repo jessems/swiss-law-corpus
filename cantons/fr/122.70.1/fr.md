@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.1/versions/7467/show_as_json"
+version: "2023-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.1/versions/8361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le personnel de l'Etat
 
 (LPers)
 
-du 17.10.2001 (version entrée en vigueur le 01.01.2022)
+du 17.10.2001 (version entrée en vigueur le 01.02.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -176,7 +176,7 @@ Décrète:
 
 <sup>2</sup> Les critères d'évaluation sont liés aux exigences intellectuelles, psychosociales, physiques et de responsabilité de la fonction.
 
-<sup>3</sup> Le Conseil d'Etat adopte par voie de directives la description des fonctions et le système d'évaluation des fonctions. Il procède à la classification salariale des fonctions et la publie par voie d'arrêté.
+<sup>3</sup> Le Conseil d'Etat adopte par voie de directives la description des fonctions et le système d'évaluation des fonctions. Il procède à la classification salariale des fonctions et la publie par voie d'ordonnance.
 
 ###### Art. 18 Description, évaluation et classification des fonctions – Commission d'évaluation et de classification des fonctions
 
@@ -1074,7 +1074,7 @@ Décrète:
 
 ###### Art. 127b Consultation sociale et de conseil du personnel
 
-<sup>1</sup> La Consultation sociale et de conseil du personnel de l'Etat de Fribourg traite, sur papier ou dans un système d'information, les données qui concernent les personnes faisant appel à ses services et dont elle a besoin pour exécuter ses tâches, notamment:
+<sup>1</sup> La Consultation sociale et de conseil du personnel de l'Etat de Fribourg[^2] traite, sur papier ou dans un système d'information, les données qui concernent les personnes faisant appel à ses services et dont elle a besoin pour exécuter ses tâches, notamment:
 
 - a) les atteintes à la santé physique ou psychique;
 - b) les risques psychosociaux au travail;
@@ -1243,7 +1243,7 @@ Décrète:
 
 ###### Art. 143 Exécution et entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^2]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^3]
 
 <sup>2</sup> Il peut prévoir une entrée en vigueur différée de certaines dispositions.
 
@@ -1418,6 +1418,7 @@ BL/AGS 2001 f 471 / d 478
 | 22.06.2021 | Art. 127c | introduit | 01.01.2022 | 2021_078 |
 | 22.06.2021 | Art. 131 | abrogé | 01.01.2022 | 2021_078 |
 | 22.06.2021 | Art. 132 al. 3 | abrogé | 01.01.2022 | 2021_078 |
+| 17.01.2023 | Art. 17 al. 3 | modifié | 01.02.2023 | 2023_004 |
 
 # Tableau des modifications – Par article
 
@@ -1462,6 +1463,7 @@ BL/AGS 2001 f 471 / d 478
 | Art. 14 | abrogé | 22.06.2021 | 01.01.2022 | 2021_078 |
 | Art. 15 | abrogé | 22.06.2021 | 01.01.2022 | 2021_078 |
 | Art. 16 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 17 al. 3 | modifié | 17.01.2023 | 01.02.2023 | 2023_004 |
 | Art. 18 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 20 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -1590,4 +1592,5 @@ BL/AGS 2001 f 471 / d 478
 | Art. 140 | modifié | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
 
 [^1]: Les articles 92 à 94, tels qu'adoptés par la loi du 17.10.2001, ne sont jamais entrés en vigueur et sont considérés comme abrogés par la loi du 22.06.2021.
-[^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2003, à l'exception des articles 48 al. 2, 78 à 90, 96 à 107, 110, 136 à 138 et 140 qui sont entrés en vigueur le 1<sup>er</sup> janvier 2004 (O 03.11.2003) et des art. 92 à 94 dont l'entrée en vigueur sera fixée ultérieurement (O 25.06.2002).
+[^2]: La Consultation sociale et de conseil du personnel de l'Etat de Fribourg s'intitule «Consultation Espace santé-social» dans l'ordonnance d'exécution (cf. art. 1 de l'ordonnance du 18 décembre 2018 sur la Consultation Espace santé-social (RSF 122.70.15)).
+[^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2003, à l'exception des articles 48 al. 2, 78 à 90, 96 à 107, 110, 136 à 138 et 140 qui sont entrés en vigueur le 1<sup>er</sup> janvier 2004 (O 03.11.2003) et des art. 92 à 94 dont l'entrée en vigueur sera fixée ultérieurement (O 25.06.2002).
