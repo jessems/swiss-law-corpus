@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.310"
 title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.310/versions/2265/show_as_json"
+version: "2023-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.310/versions/3537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16907"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
 
-vom 06.07.2006 (Stand 01.01.2017)
+vom 06.07.2006 (Stand 01.02.2023)
 
 Gestützt auf Art. 12 und 12<sup>ter</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^1] (IKV) und Art. 13 der Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie (Verordnung Ausland) vom 22. November 2012
 
@@ -34,7 +34,9 @@ der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinn
 <sup>1</sup> Die Gebühren betragen:
 
 - 1. Gebühr für das Erfassen der Personendaten und der Angaben zum Diplom: Fr. 70.– bis 130.–
-- 2. Gebühr für die Erteilung von Auskünften aus dem Register: Fr. 90.– bis 130.–
+- 2.\*
+  -  Gebühr für die Erteilung von Auskünften aus dem Register: Fr. 90.– bis 130.–
+  -  Jährliche Gebühr für die Erteilung von Auskünften aus dem Register an eine öffentliche oder private Stelle über eine Standardschnittstelle Fr. 100.– bis 1000.–
 - 3.
   -  Gebühr für die Anerkennung einer ausländischen Berufsqualifikation sowie für die Nachprüfung der Qualifikation von Dienstleistungserbringenden gemäss Art. 8 VO Ausland je: Fr. 400.–
   -  Ist die Prüfung des Anerkennungsgesuchs bzw. die Nachprüfung der Qualifikation sehr aufwendig, kann die Gebühr angemessen erhöht werden, jedoch höchstens auf je: Fr. 1000.–
@@ -52,9 +54,9 @@ der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinn
 
 <sup>1</sup> Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen, wenn im Einzelfall die Auferlegung der Gebühr zu einer Härte führen würde oder andere besondere Gründe dies rechtfertigen.
 
-###### Art. 4\* In-Kraft-Treten
+###### Art. 4\* Inkrafttreten[^5]\*
 
-<sup>1</sup> Die Änderung vom 2. Juni 2016 tritt gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (IKV) in Kraft.\*
+<sup>1</sup> Diese Verordnung tritt gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 in Kraft.\*
 
 nGS 44–80
 
@@ -68,11 +70,16 @@ nGS 44–80
 | Art. 1 | geändert | 48–81 | 07.03.2013 | 07.03.2013 |
 | Art. 2 | geändert | 45–67 | 01.07.2010 | *keine Angabe* |
 | Art. 2 | geändert | 48–81 | 07.03.2013 | 07.03.2013 |
+| Art. 2, Abs. 1, 2. | geändert | – | 26.01.2023 | 01.02.2023 |
+| Art. 2, Abs. 1, 2., a) | eingefügt | – | 26.01.2023 | 01.02.2023 |
+| Art. 2, Abs. 1, 2., b) | eingefügt | – | 26.01.2023 | 01.02.2023 |
 | Art. 2, Abs. 1, 4., a) | geändert | - | 02.06.2016 | 01.01.2017 |
 | Art. 2, Abs. 1, 4., b) | geändert | - | 02.06.2016 | 01.01.2017 |
 | Art. 3 | geändert | 45–67 | 01.07.2010 | *keine Angabe* |
 | Art. 4 | geändert | 48–81 | 07.03.2013 | 07.03.2013 |
+| Art. 4 | Artikeltitel geändert | – | 26.01.2023 | 01.02.2023 |
 | Art. 4, Abs. 1 | geändert | - | 02.06.2016 | 01.01.2017 |
+| Art. 4, Abs. 1 | geändert | – | 26.01.2023 | 01.02.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -89,8 +96,14 @@ nGS 44–80
 | 02.06.2016 | 01.01.2017 | Art. 2, Abs. 1, 4., a) | geändert | - |
 | 02.06.2016 | 01.01.2017 | Art. 2, Abs. 1, 4., b) | geändert | - |
 | 02.06.2016 | 01.01.2017 | Art. 4, Abs. 1 | geändert | - |
+| 26.01.2023 | 01.02.2023 | Art. 2, Abs. 1, 2. | geändert | – |
+| 26.01.2023 | 01.02.2023 | Art. 2, Abs. 1, 2., a) | eingefügt | – |
+| 26.01.2023 | 01.02.2023 | Art. 2, Abs. 1, 2., b) | eingefügt | – |
+| 26.01.2023 | 01.02.2023 | Art. 4 | Artikeltitel geändert | – |
+| 26.01.2023 | 01.02.2023 | Art. 4, Abs. 1 | geändert | – |
 
 [^1]: sGS 230.31.
 [^2]: Im Amtsblatt veröffentlicht am 20. Juli 2009, ABl 2009, 2154 f.; in Vollzug ab 14. Mai 2009.
 [^3]: Art. 10 Abs. 2 IKV.
 [^4]: SR 0.142.112.681.
+[^5]: In Kraft getreten am 1. Januar 2008.
