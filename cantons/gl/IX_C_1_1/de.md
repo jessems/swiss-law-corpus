@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX C/1/1"
 title: "Gesetz zur Entwicklung des Tourismus"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20C/1/1/versions/2041/show_as_json"
+version: "2023-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20C/1/1/versions/2404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz zur Entwicklung des Tourismus \*
 
 (Tourismusentwicklungsgesetz, TEG)
 
-Vom 06.05.2007 (Stand 01.07.2018)
+Vom 06.05.2007 (Stand 01.02.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -165,7 +165,7 @@ Vom 06.05.2007 (Stand 01.07.2018)
 <sup>1</sup> Eine Kurtaxe haben zu entrichten:
 
 - a. die Betreiber von
-  -  gewerbsmässigen Beherbergungsbetrieben gemäss Gastgewerbegesetz Artikel 2 Buchstabe d[^2],
+  -  gewerbsmässigen Beherbergungsbetrieben,
   -  Gruppenunterkünften,
   -  Campingplätzen;
 - b. die Eigentümer von Ferienwohnungen und Ferienhäusern.
@@ -211,7 +211,7 @@ Vom 06.05.2007 (Stand 01.07.2018)
 
 <sup>3</sup> Gegen Entscheide über Finanzhilfen ist die Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen des Regierungsrates mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Finanzhilfen. \*
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^3]. \*
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^2]. \*
 
 ###### Art. 18 Strafbestimmung
 
@@ -255,6 +255,7 @@ SBE X/4 207
 | 06.05.2018 | 01.07.2018 | Art. 15 | Sachüberschrift geänd. | SBE 2018 29 |
 | 06.05.2018 | 01.07.2018 | Art. 15 Abs. 1 | geändert | SBE 2018 29 |
 | 06.05.2018 | 01.07.2018 | Art. 16 Abs. 1 | geändert | SBE 2018 29 |
+| 01.05.2022 | 01.02.2023 | Art. 13 Abs. 1, a., 1. | geändert | SBE 2023 03 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -274,6 +275,7 @@ SBE X/4 207
 | Art. 10 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
 | Art. 12 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
 | Art. 12 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
+| Art. 13 Abs. 1, a., 1. | 01.05.2022 | 01.02.2023 | geändert | SBE 2023 03 |
 | Art. 15 | 06.05.2018 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 29 |
 | Art. 15 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
 | Art. 16 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
@@ -282,5 +284,4 @@ SBE X/4 207
 | Art. 17 Abs. 4 | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 520 |
 
 [^1]: GS VI A
-[^2]: GS IX B/22/1
-[^3]: GS III G/1
+[^2]: GS III G/1
