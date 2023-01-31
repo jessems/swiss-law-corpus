@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.11"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2021-11-05"
-source: "https://www.lexfind.ch/tolv/210132/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ erteilt, jedoch längstens bis zum Erreichen des 70. Altersjahres der der Bewill
 Gesuchstellerin oder des Gesuchstellers. Danach wird sie jeweils für
 die Dauer von längstens drei Jahren erteilt.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 1
 
@@ -131,7 +131,7 @@ ihrer unselbstständig tätigen Medizinalpersonen.
 2 Bei kurzfristiger Abwesenheit im Sinne von § 8 gewährleistet sie
 die Erreichbarkeit während ihre unselbstständig tätigen Medizinalpersonen Tätigkeiten im Sinne von § 3 GesG2 vornehmen.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 3
 
@@ -216,7 +216,7 @@ c. die Gewährleistung der Qualität der Leistungserbringung,
 d. die Meldung von Mitgliederwechseln in der gesamtverantwortlichen
 Leitung,
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 5
 
@@ -292,14 +292,14 @@ des Gesundheimen und Polikliniken gilt § 19 sinngemäss.
 heitswesens
 
 4. Abschnitt: Apothekerinnen und Apotheker
-§ 24.7 1 Bewilligungen der zuständigen Stelle berechtigen Heil- Tätigkeitsbereich
+§ 24.10 1 Bewilligungen der zuständigen Stelle berechtigen Heil- Tätigkeitsbereich
 mittel in Verkehr zu bringen.
 2 Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur
 Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer
 Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der
 Wissenschaften auszuführen.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 7
 
@@ -309,26 +309,26 @@ Verordnung über die universitären Medizinalberufe (MedBV)
 
 3 Sie sind im Rahmen ihrer Berufsausübung zur Anwendung von
 verschreibungspflichtigen und nicht verschreibungspflichtigen Arzneimitteln berechtigt. Mit Bewilligung der Gesundheitsdirektion sind sie
-befugt, ohne ärztliche Verschreibung an Personen ab 16 Jahren folgende
-Impfungen vorzunehmen:
+befugt, ohne ärztliche Verschreibung folgende Impfungen mit Totimpfstoffen vorzunehmen:
 a. Impfung gegen Grippe,
 b. Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
 c. Impfung gegen Hepatitis A und B,
 d. Impfung gegen Diphtherie, Tetanus, Pertussis und Poliomyelitis,
-e.8 Impfung gegen Covid-19.
+e.8 Impfung gegen Covid-19,
+f. Impfung gegen Gürtelrose (Herpes Zoster), bei Personen ab 65 Jahren.
 4 Impfungen durch Apothekerinnen und Apotheker sind unzulässig
-bei Vorliegen einer
+bei
 a. Kontraindikation,
-b. Schwangerschaft,
+b. Schwangerschaft, ausser bei Impfungen aufgrund ärztlicher Verschreibung,
 c. Immunschwäche,
-d. Autoimmunkrankheit.
+d. Autoimmunkrankheit,
+e. Personen unter 16 Jahren.
 5 Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und
 Apothekern erteilt, die über eine genügende fachliche Aus- oder Weiterbildung verfügen.
-6 Apothekerinnen und Apotheker können Pharma-Assistentinnen
-und Pharma-Assistenten sowie Fachfrauen und Fachmänner Apotheke
-für das Aufziehen und die Injektion des Impfstoffs beiziehen, wenn die
-beigezogenen Personen über eine entsprechende Aus- oder Weiterbildung verfügen. Die beigezogenen Personen handeln unter Aufsicht und
-in Verantwortung der Apothekerin oder des Apothekers.9
+6 Apothekerinnen und Apotheker können für das Aufziehen und
+die Injektion des Impfstoffs Personen mit Berufen aus dem Gesundheitswesen mit entsprechender Aus- oder Weiterbildung beiziehen. Die
+beigezogenen Personen handeln unter Aufsicht und in Verantwortung
+der Apothekerin oder des Apothekers.
 
 Tätigkeit
 in Institutionen
@@ -343,20 +343,17 @@ Tätigkeitsbereich
 
 § 26. Bewilligungen der zuständigen Stelle berechtigen zur tierärztlichen Tätigkeit im Umfang von § 3 Abs. 1 lit. a und c–e GesG2.
 
-Tätigkeit
-in Kliniken
-der VetsuisseFakultät
-
-§ 27. 1 Die Kliniken der Vetsuisse-Fakultät am Standort Zürich
-dürfen ohne Bewilligung nach § 6 GesG2 beschäftigen:
-a. Tierärztinnen und Tierärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Diplom,
-
 8
 
 Verordnung über die universitären Medizinalberufe (MedBV)
 
 811.11
 
+§ 27. 1 Die Kliniken der Vetsuisse-Fakultät am Standort Zürich Tätigkeit
+in Kliniken
+dürfen ohne Bewilligung nach § 6 GesG2 beschäftigen:
+der Vetsuissea. Tierärztinnen und Tierärzte mit eidgenössischem oder eidgenös- Fakultät
+sisch anerkanntem ausländischem Diplom,
 b. Studierende der Veterinärmedizin mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss.
 2 Die Beschäftigung anderer Tierärztinnen und Tierärzte sowie anderer Studierender der Veterinärmedizin ist bewilligungspflichtig. Die
 Bewilligung wird befristet und in der Regel nur dann erteilt, wenn sich
@@ -385,10 +382,7 @@ e. Fr. 1000 bis 10 000 für erstmalige Betriebsbewilligungen und Fr. 250
 bis 2500 für deren Erneuerungen,
 f. Fr. 100 bis 300 für Bescheinigungen.
 2 Innerhalb eines Gebührenrahmens wird die Gebühr nach Aufwand und nach der Bedeutung der Sache bestimmt.
-§ 30. 1 Mit Busse bis Fr. 10 000 wird bestraft, wer vorsätzlich:
-Strafa. sich durch eine zur Assistenz bewilligte universitäre Medizinal- bestimmungen
-person vertreten lässt, ohne dass diese über die erforderliche praktische Weiterbildung verfügt,
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 9
 
@@ -396,12 +390,17 @@ person vertreten lässt, ohne dass diese über die erforderliche praktische Weit
 
 Verordnung über die universitären Medizinalberufe (MedBV)
 
+Strafbestimmungen
+
+§ 30. 1 Mit Busse bis Fr. 10 000 wird bestraft, wer vorsätzlich:
+a. sich durch eine zur Assistenz bewilligte universitäre Medizinalperson vertreten lässt, ohne dass diese über die erforderliche praktische Weiterbildung verfügt,
 b. gegen Einschränkungen und Auflagen nach § 5 Abs. 5 verstösst,
 c. Praktikantinnen und Praktikanten beschäftigt, ohne dass diese die
 Voraussetzungen nach § 7 erfüllen.
 2 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
+
 Übergangsbestimmungen
 
 § 31. 1 Für Personen, die bei Inkrafttreten dieser Verordnung bereits unselbstständig tätig sind und deren Tätigkeit neu bewilligungspflichtig wird, ist innert eines Jahres nach Inkrafttreten dieser Verordnung eine Bewilligung bei der zuständigen Stelle einzuholen.
@@ -414,6 +413,13 @@ eines Apothekerassistentendiploms nach alter Studienordnung ist oder
 wer vor Inkrafttreten dieser Verordnung zur Assistenz nach bisherigem Recht bewilligt worden ist, wird auf entsprechendes Gesuch weiterhin zur Assistenz bewilligt.
 4 Bekanntmachungen sind innert eines Jahres seit Inkrafttreten
 dieser Verordnung anzupassen.
+
+10
+
+Verordnung über die universitären Medizinalberufe (MedBV)
+
+811.11
+
 § 32. Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
 Inkrafttreten
@@ -433,6 +439,10 @@ Kraft seit 1. Juli 2020.
 Kraft seit 17. Februar 2021.
 9 Eingefügt durch RRB vom 27. Oktober 2021 (OS 76, 439; ABl 2021-10-29). In
 Kraft seit 5. November 2021.
+10 Fassung gemäss RRB vom 23. November 2022 (OS 78, 55; ABl 2022-12-02). In
+Kraft seit 1. Februar 2023.
 2
 
-10
+1. 4. 23 - 120
+
+11
