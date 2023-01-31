@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "816.1"
 title: "Gesetz über die Kursaalabgabe"
 lang: "de"
-version: "2002-12-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/816.1/versions/374/show_as_json"
+version: "2023-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/816.1/versions/3464/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16060"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Kursaalabgabe
 
-vom 21.06.2001 (Stand 01.12.2002)
+vom 21.06.2001 (Stand 01.02.2023)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -51,7 +51,7 @@ als Gesetz:[^3]
 
 ###### Art. 6 Verwendung[^6]
 
-<sup>1</sup> Der Ertrag der Kursaalabgabe wird je zur Hälfte dem allgemeinen Staatshaushalt und der Tourismusrechnung[^7] zugewiesen.
+<sup>1</sup> Der Ertrag der Kursaalabgabe wird der Tourismusrechnung[^7] zugewiesen.\*
 
 ###### Art. 7 Schlussbestimmung
 
@@ -64,12 +64,14 @@ nGS 38–22
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 38–22 | 21.06.2001 | 01.12.2002 |
+| Art. 6, Abs. 1 | geändert | 2023-005 | 24.01.2023 | 01.02.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 21.06.2001 | 01.12.2002 | Erlass | Grunderlass | 38–22 |
+| 24.01.2023 | 01.02.2023 | Art. 6, Abs. 1 | geändert | 2023-005 |
 
 [^1]: ABl 2000, 2069.
 [^2]: Insbesondere eidg Spielbankengesetz vom 18. Dezember 1998, SR 935.52, und eidg Spielbankenverordnung vom 23. Februar 2000, SR 935.521.
