@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Loi fédérale du 13 octobre 1965 sur l'impôt anticipé (LIA)"
 short: "LIA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230101-fr-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230201-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’impôt anticipé
 
 (LIA<sup>[^1]</sup>)
 
-du 13 octobre 1965 (Etat le 1<sup>er</sup> janvier 2023)
+du 13 octobre 1965 (Etat le 1<sup>er</sup> février 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -562,7 +562,7 @@ L’obligation du secret n’existe pas:
 
 <sup>3</sup> La procédure de déclaration au sens de l’art. 20*a*, al. 1, s’effectue dans les nonante jours qui suivent l’échéance de la prestation imposable et la déclaration doit être accompagnée des pièces justificatives et d’une attestation de domicile du gagnant.[^90]
 
-<sup>4</sup> …[^91]
+<sup>4</sup> Toute déclaration au sens de l’art. 19 de prestations d’assurances servies à des personnes physiques domiciliées en Suisse doit mentionner le numéro AVS de ces dernières.[^91]
 
 <sup>5</sup> Les personnes physiques domiciliées en Suisse qui ont droit à des prestations d’assurances au sens de l’art. 7 doivent communiquer leur numéro AVS à la personne soumise à l’obligation de déclarer au sens de l’art. 19. Si ce numéro n’est pas fourni, les effets légaux ou contractuels de la demeure sont suspendus pour la personne soumise à l’obligation de déclarer jusqu’à ce que cette personne l’ait reçu. L’art. 19, al. 3, est réservé.[^92]
 
@@ -1062,12 +1062,12 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1967[^143]
 [^83]: Nouvelle teneur selon le ch. I 3 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
 [^84]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
 [^85]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^86]: [RS 3 521; RO 1948 473 art. 86; 1955 893 art. 118; 1959 931; 1969 757 art. 80 let. b, 787; 1977 237 ch. II 3, 862 art. 52 ch. 2, 1323 ch. III; 1978 688 art. 88 ch. 3, 1450; 1979 42; 1980 31 ch. IV, 1718 art. 52 ch. 2, 1819 art. 12 al. 1; 1982 1676 annexe ch. 13; 1983 1886 art. 36 ch. 1; 1986 926 art. 59 ch. 1; 1987 226 ch. II 1, 1665 ch. II; 1988 1776 annexe ch. II 1; 1989 504 art. 33 let. a; 1990 938 ch. III al. 5; 1992 288; 1993 274 art. 75 ch. 1, 1945 annexe ch. 1; 1995 1227 annexe ch. 3, 4093 annexe ch. 4; 1996 508 art. 36, 750 art. 17, 1445 annexe ch. 2, 1498 annexe ch. 2; 1997 1155 annexe ch. 6, 2465 app. ch. 5; 1998 2847 annexe ch. 3, 3033 annexe ch. 2; 1999 1118 annexe ch. 1, 3071 ch. I 2; 2000 273 annexe ch. 6, 416 ch. I 2, 505 ch. I 1, 2355 annexe ch. 1, 2719; 2001 114 ch. I, 4 894 art. 40 ch. 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 ch. 1, 2767 ch. II, 3988 annexe ch. 1; 2003 2133 annexe ch. 7, 3543 annexe ch. II 4 let. a, 4557 annexe ch. II 1; 2004 1985 annexe ch. II 1, 4719 annexe ch. II 1; 2005 5685 annexe ch. 7; 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la LF du 17 juin 2005 sur le TF (RS 173.110).
+[^86]: [RS 3 521; RO 1948 473 art. 86; 1955 893 art. 118; 1959 931; 1969 757 art. 80 let. b, 787; 1977 237 ch. II 3, 862 art. 52 ch. 2, 1323 ch. III; 1978 688 art. 88 ch. 3, 1450; 1979 42; 1980 31 ch. IV, 1718 art. 52 ch. 2, 1819 art. 12 al. 1; 1982 1676 annexe ch. 13; 1983 1886 art. 36 ch. 1; 1986 926 art. 59 ch. 1; 1987 226 ch. II 1, 1665 ch. II; 1988 1776 annexe ch. II 1; 1989 504 art. 33 let. a; 1990 938 ch. III al. 5; 1992 288; 1993 274 art. 75 ch. 1, 1945 annexe ch. 1; 1995 1227 annexe ch. 3, 4093 annexe ch. 4; 1996 508 art. 36, 750 art. 17, 1445 annexe ch. 2, 1498 annexe ch. 2; 1997 1155 annexe ch. 6, 2465 app. ch. 5; 1998 2847 annexe ch. 3, 3033 annexe ch. 2; 1999 1118 annexe ch. 1, 3071 ch. I 2; 2000 273 annexe ch. 6, 416 ch. I 2, 505 ch. I 1, 2355 annexe ch. 1, 2719; 2001 114 ch. I, 4 894 art. 40 ch. 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 ch. 1, 2767 ch. II 3988 annexe ch. 1; 2003 2133 annexe ch. 7, 3543 annexe ch. II 4 let. a, 4557 annexe ch. II 1; 2004 1985 annexe ch. II 1, 4719 annexe ch. II 1; 2005 5685 annexe ch. 7; 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la LF du 17 juin 2005 sur le TF (RS 173.110).
 [^87]: Introduit par le ch. VI 2 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381)
 [^88]: Phrase sans objet (RO 2021 673 ch. II; FF 2020 4579).
 [^89]: Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avr. 1980 concernant l’adaptation des dispositions du droit fédéral aux nouvelles dénominations des départements et des offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.
 [^90]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2019 433; FF 2018 2379).
-[^91]: Entre en vigueur le 1er fév. 2023 (RO 2021 673; FF 2020 4579)
+[^91]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er fév. 2023 (RO 2021 673; FF 2020 4579).
 [^92]: Introduit par le ch. I 5 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er sept. 2022 (RO 2021 673; FF 2020 4579).
 [^93]: Nouvelle teneur selon l’annexe ch. 60 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^94]: RS 952.0

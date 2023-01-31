@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Legge federale del 13 ottobre 1965 sull'imposta preventiva (LIP)"
 short: "LIP"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230101-it-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230201/it/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230201-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposta preventiva
 
 (LIP)[^1]
 
-del 13 ottobre 1965 (Stato 1° gennaio 2023)
+del 13 ottobre 1965 (Stato 1° febbraio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -562,7 +562,7 @@ Non vi è obbligo di osservare il segreto d’ufficio:
 
 <sup>3</sup> La notifica nell’ambito della procedura di cui all’articolo 20*a* capoverso 1 va fatta nei 90 giorni successivi alla scadenza della prestazione imponibile allegando i giustificativi e il certificato di domicilio del vincitore.[^89]
 
-<sup>4</sup> ...[^90]
+<sup>4</sup> Per le notifiche di cui all’articolo 19 concernenti le prestazioni d’assicurazione versate alle persone fisiche domiciliate in Svizzera deve essere indicato il loro numero AVS.[^90]
 
 <sup>5</sup> Le persone fisiche domiciliate in Svizzera che hanno diritto alle prestazioni d’assicurazione di cui all’articolo 7 devono comunicare il loro numero AVS all’assoggettato all’obbligo di notifica secondo l’articolo 19. In mancanza di tale comunicazione, per l’assoggettato all’obbligo di notifica gli effetti legali o contrattuali della mora restano in sospeso fino all’ottenimento del numero AVS. È fatto salvo l’articolo 19 capoverso 3.[^91]
 
@@ -1061,11 +1061,11 @@ Data dell’entrata in vigore: 1° gennaio 1967[^139]
 [^83]: Nuovo testo giusta il n. I 3 della LF del 15 dic. 2000 sul coordinamento e la semplificazione delle procedure di imposizione delle imposte dirette nei rapporti intercantonali, in vigore dal 1° gen. 2001 (RU 2001 1050; FF 2000 3390).
 [^84]: Introdotto dal n. I 5 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
 [^85]: Espr. mod. dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^86]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b, 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1, 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 let. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
+[^86]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450, 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1, 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 let. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2: 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
 [^87]: Introdotto dal n. VI 2 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
 [^88]: Privo di oggetto (RU 2021 67 n. II; FF 2020 4215).
 [^89]: Nuovo testo giusta il n. I della LF del 28 set. 2018, in vigore dal 1° gen. 2019 (RU 2019 433; FF 2018 1951).
-[^90]: In vigore dal 1° feb. 2023 (RU 2021 673; FF 2020 4215).
+[^90]: Introdotto dal n. I 5 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° feb. 2023 (RU 2021 673; FF 2020 4215).
 [^91]: Introdotto dal n. I 5 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° set. 2022 (RU 2021 673; FF 2020 4215).
 [^92]: Nuovo testo giusta l’all. n. 60 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^93]: RS 952.0
