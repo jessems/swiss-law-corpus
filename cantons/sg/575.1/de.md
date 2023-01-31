@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "575.1"
 title: "Tourismusgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/575.1/versions/2161/show_as_json"
+version: "2023-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/575.1/versions/3463/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tourismusgesetz
 
-vom 26.11.1995 (Stand 01.01.2017)
+vom 26.11.1995 (Stand 01.02.2023)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -106,11 +106,13 @@ als Gesetz:[^2]
 
 <sup>1</sup> Der Staat führt eine Tourismusrechnung als Spezialfinanzierung.[^3]
 
+<sup>2</sup> Er leistet im Jahr 2023 eine Einmaleinlage in die Tourismusrechnung aus dem besonderen Eigenkapital in der Höhe von Fr. 2'200'000.–.\*
+
 ###### Art. 11 Gemeinsame Bestimmungen a) Verwendung
 
 <sup>1</sup> Die Erträge der Beherbergungs- und der Gastwirtschaftsabgabe werden der Tourismusrechnung gutgeschrieben.
 
-<sup>2</sup> Sie decken die Aufwendungen des Staates für den Vollzug dieses Gesetzes.
+<sup>2</sup> Sie decken zusammen mit dem Ertrag nach Art. 6 des Gesetzes über die Kursaalabgabe vom 21. Juni 2001[^4] die Aufwendungen des Staates für den Vollzug dieses Gesetzes.\*
 
 ###### Art. 12 b) Abgabesatz
 
@@ -131,7 +133,7 @@ als Gesetz:[^2]
 - a) Staatsbeiträge;
 - b) Abgabesätze.
 
-<sup>2</sup> Sie kann die Befugnis zur Festsetzung der Staatsbeiträge durch Verordnung dem zuständigen Departement[^4] übertragen.
+<sup>2</sup> Sie kann die Befugnis zur Festsetzung der Staatsbeiträge durch Verordnung dem zuständigen Departement[^5] übertragen.
 
 ###### Art. 15 Zuständige Stelle des Staates
 
@@ -198,11 +200,11 @@ als Gesetz:[^2]
 
 ###### Art. 24 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Fremdenverkehrsgesetz vom 25. April 1971[^5] wird aufgehoben.
+<sup>1</sup> Das Fremdenverkehrsgesetz vom 25. April 1971[^6] wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen a) Fremdenverkehrsfond
 
-<sup>1</sup> Die Mittel des Fremdenverkehrsfondes[^6] werden der Tourismusrechnung gutgeschrieben.
+<sup>1</sup> Die Mittel des Fremdenverkehrsfondes[^7] werden der Tourismusrechnung gutgeschrieben.
 
 <sup>2</sup> Der Grosse Rat kann über die Belastung der Tourismusrechnung für die Unterstützung touristischer Ausbauten beschliessen.
 
@@ -212,7 +214,7 @@ als Gesetz:[^2]
 
 ###### Art. 27 c) Rückforderung von Staatsbeiträgen
 
-<sup>1</sup> Staatsbeiträge an den Bau von Anlagen und Einrichtungen für Sport und Erholung, die gestützt auf das Fremdenverkehrsgesetz vom 25. April 1971[^7] ausbezahlt worden sind, werden bis zehn Jahre seit Vollzugsbeginn dieses Gesetzes zurückgefordert, wenn:
+<sup>1</sup> Staatsbeiträge an den Bau von Anlagen und Einrichtungen für Sport und Erholung, die gestützt auf das Fremdenverkehrsgesetz vom 25. April 1971[^8] ausbezahlt worden sind, werden bis zehn Jahre seit Vollzugsbeginn dieses Gesetzes zurückgefordert, wenn:
 
 - a) Beitragsbedingungen nicht erfüllt oder Auflagen nicht eingehalten werden;
 - b) der Unterhalt vernachlässigt wird;
@@ -222,11 +224,11 @@ als Gesetz:[^2]
 
 ###### Art. 28 Rechtsgültigkeit
 
-<sup>1</sup> Dieses Gesetz wird mit dem Gastwirtschaftsgesetz[^8] rechtsgültig.[^9]
+<sup>1</sup> Dieses Gesetz wird mit dem Gastwirtschaftsgesetz[^9] rechtsgültig.[^10]
 
 ###### Art. 29 Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^10]
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^11]
 
 nGS 31–15
 
@@ -235,6 +237,8 @@ nGS 31–15
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 31–15 | 26.11.1995 | 01.04.1996 |
+| Art. 10, Abs. 2 | eingefügt | 2023-005 | 24.01.2023 | 01.02.2023 |
+| Art. 11, Abs. 2 | geändert | 2023-005 | 24.01.2023 | 01.02.2023 |
 | Art. 17, Abs. 2 | aufgehoben | 2016-094 | 28.06.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -243,14 +247,17 @@ nGS 31–15
 |---|---|---|---|---|
 | 26.11.1995 | 01.04.1996 | Erlass | Grunderlass | 31–15 |
 | 28.06.2016 | 01.01.2017 | Art. 17, Abs. 2 | aufgehoben | 2016-094 |
+| 24.01.2023 | 01.02.2023 | Art. 10, Abs. 2 | eingefügt | 2023-005 |
+| 24.01.2023 | 01.02.2023 | Art. 11, Abs. 2 | geändert | 2023-005 |
 
 [^1]: ABl 1994, 2476.
 [^2]: Vom Grossen Rat erlassen am 11. Mai 1995; nach unbenützter Referendumsfrist und nach der Annahme des Gastwirtschaftsgesetzes (sGS 553.1) in der Volksabstimmung rechtsgültig geworden am 26. November 1995; in Vollzug ab 1. April 1996.
 [^3]: Siehe Art. 51StVG, sGS 140.1.
-[^4]: Volkswirtschaftsdepartement, Art. 21 lit. d GeschR, sGS 141.3.
-[^5]: nGS 13–70 (sGS 575.1).
-[^6]: Art. 10 des Fremdenverkehrsgesetzes, nGS 13–70 (sGS 575.1).
-[^7]: nGS 13–70 (sGS 575.1).
-[^8]: nGS 31–14 (sGS 553.1).
-[^9]: 26. November 1995.
-[^10]: 1. April 1996.
+[^4]: sGS 816.1.
+[^5]: Volkswirtschaftsdepartement, Art. 21 lit. d GeschR, sGS 141.3.
+[^6]: nGS 13–70 (sGS 575.1).
+[^7]: Art. 10 des Fremdenverkehrsgesetzes, nGS 13–70 (sGS 575.1).
+[^8]: nGS 13–70 (sGS 575.1).
+[^9]: nGS 31–14 (sGS 553.1).
+[^10]: 26. November 1995.
+[^11]: 1. April 1996.
