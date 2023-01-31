@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206734/it"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/227419/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinanza relativa alla legge sanitaria (OLSan)
-del 20 giugno 2017 (stato 1 giugno 2021)
+del 20 giugno 2017 (stato 1 febbraio 2023)
 
 emanata dal Governo il 20 giugno 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -22,7 +22,7 @@ Art. 1
 Cantone
 1
 La competenza per i compiti che la legge sanitaria ha attribuito al Cantone spetta
-all'Ufficio dell'igiene pubblica, nella misura in cui tali compiti non sono stati attribuiti a un altro ufficio. L'Ufficio dell'igiene pubblica è altresì competente per la co municazione dei dati previsti dal diritto federale al registro delle professioni mediche, al registro delle professioni psicologiche e al registro nazionale delle professioni sanitarie (NAREG).
+all'Ufficio dell'igiene pubblica, nella misura in cui tali compiti non sono stati attribuiti a un altro ufficio. L'Ufficio dell'igiene pubblica è altresì competente per la comunicazione dei dati previsti dal diritto federale al registro delle professioni mediche, al registro delle professioni psicologiche e al registro nazionale delle professioni sanitarie (NAREG).
 1bis
 Il Governo può attribuire a terzi i compiti conformemente all'articolo 5 capoverso 1 lettera a, lettera b e lettera h della legge sanitaria2). *
 2
@@ -56,7 +56,7 @@ Comuni
 1
 I comuni devono:
 a)
-designare un ufficio competente per la promozione della salute e la prevenzio ne a livello comunale e scolastico;
+designare un ufficio competente per la promozione della salute e la prevenzione a livello comunale e scolastico;
 b)
 tenere conto di soluzioni compatibili con la salute nell'adempimento dei compiti loro spettanti.
 2
@@ -81,23 +81,28 @@ terzi
 I professionisti della salute privi dell'autorizzazione all'esercizio della professione
 possono esercitare attività soggette all'obbligo di autorizzazione se la responsabilità
 per l'attività da loro svolta viene assunta da un terzo:
-a)
-in caso di medici da una persona in possesso di un titolo di medico specialista
-nel settore in cui essa si assume la responsabilità per l'attività di un medico;
+a) * presso centri di perfezionamento professionale medico riconosciuti, da una
+persona in possesso di un titolo di medico specialista nella disciplina in cui
+essa si assume la responsabilità per l'attività di un medico. La supervisione dei
+medici in perfezionamento deve essere garantita da parte del corrispondente
+medico specialista. I medici con studi privati possono assumere al massimo un
+medico che svolge l'assistenza in studio medico per ciascuna sede. Inoltre il
+medico insegnante deve essere presente in studio per almeno il 75% dell'orario di lavoro del medico che svolge l'assistenza in studio medico;
 abis) * nel caso di psicoterapeuti attivi presso aziende del settore sanitario da un medico in possesso di un titolo di medico specialista in psichiatria e psicoterapia;
 b)
 nel caso di altri professionisti della salute da una persona che esercita la stessa
 professione.
-2
-La persona che si assume la responsabilità deve inoltre disporre di un'autorizzazione all'esercizio della professione nel Cantone.
-Art. 5
-Cura di familiari
-1
-La persona bisognosa di cure decide autonomamente se una persona le è vicina.
 
 2
 
 500.010
+La persona che si assume la responsabilità deve inoltre disporre di un'autorizzazione all'esercizio della professione nel Cantone.
+2
+
+Art. 5
+Cura di familiari
+1
+La persona bisognosa di cure decide autonomamente se una persona le è vicina.
 Art. 6
 Attività ammesse senza autorizzazione
 1
@@ -113,7 +118,7 @@ Art. 8
 Conoscenze linguistiche
 1
 Se la formazione e il perfezionamento professionali non sono stati svolti in misura
-prevalente in una lingua ufficiale del Cantone, il richiedente deve presentare un di ploma di lingue riconosciuto a livello internazionale del livello B2 secondo il quadro
+prevalente in una lingua ufficiale del Cantone, il richiedente deve presentare un diploma di lingue riconosciuto a livello internazionale del livello B2 secondo il quadro
 comune europeo di riferimento per le lingue in una lingua cantonale ufficiale.
 Art. 9
 Farmacisti
@@ -140,6 +145,9 @@ d) * vaccinazione contro la COVID-19.
 I farmacisti che desiderano effettuare vaccinazioni devono previamente annunciarsi
 al farmacista cantonale utilizzando il modulo previsto a tale scopo.
 
+3
+
+500.010
 4. Aziende del settore sanitario
 4.1. CONDIZIONI GENERALI
 Art. 10
@@ -147,11 +155,7 @@ Cure infermieristiche
 1
 Le cure infermieristiche possono essere prestate soltanto da infermieri diplomati e
 da ausiliari di cure del settore cura e assistenza.
-3
-
-500.010
 2
-
 L'Ufficio dell'igiene pubblica tiene un elenco delle professioni del settore cura e assistenza. L'elenco comprende le professioni del personale diplomato e del personale
 ausiliario.
 3
@@ -162,7 +166,7 @@ Art. 11
 Requisiti quantitativi
 1
 Gli ospedali, le cliniche e le case per partorienti soddisfano i requisiti quantitativi
-relativi al personale, se è disponibile l'effettivo di personale necessario per il tratta mento e la cura adeguati dei pazienti, per garantire la qualità e per seguire gli ap prendisti.
+relativi al personale, se è disponibile l'effettivo di personale necessario per il trattamento e la cura adeguati dei pazienti, per garantire la qualità e per seguire gli ap prendisti.
 2
 Gli ospedali pubblici e le cliniche pubbliche sono tenuti a fornire per ogni impiego
 a tempo pieno in cura e assistenza 11,9 settimane di formazione e perfezionamento
@@ -182,6 +186,10 @@ od ostetriche devono disporre della corrispondente autorizzazione all'esercizio 
 professione nel Cantone.
 2
 Il perfezionamento professionale dei medici specialisti attivi nell'ospedale deve essere conforme al regolamento concernente la formazione continua dell'Istituto svizzero per la formazione medica.
+
+4
+
+500.010
 Art. 13
 Requisiti operativi
 1
@@ -196,11 +204,7 @@ l'accesso al pronto soccorso, all'ambulatorio e all'accettazione pazienti è seg
 d)
 la supplenza per la direzione del settore medico, del settore delle cure e del
 settore terapeutico è disciplinata per iscritto;
-4
-
-500.010
 e)
-
 in ogni divisione ospedaliera o reparto occupato da pazienti è presente 24 ore
 su 24 un infermiere diplomato o un operatore sociosanitario.
 2
@@ -229,6 +233,10 @@ pure ai requisiti posti dall'Ufficio dell'igiene pubblica agli spazi, agli impia
 all'aperto, nonché ai reparti per persone affette da demenza di case di cura.
 2
 In singoli casi, l'Ufficio dell'igiene pubblica può autorizzare eccezioni.
+
+5
+
+500.010
 Art. 17
 Requisiti operativi
 1
@@ -248,12 +256,7 @@ e)
 dispongono di un farmacista consulente;
 f)
 impiegano 24 ore su 24 personale di cura e di assistenza specializzato;
-
-5
-
-500.010
 g)
-
 dispongono delle infrastrutture, degli apparecchi e degli strumenti necessari
 per la cura e l'assistenza degli ospiti;
 h)
@@ -294,7 +297,11 @@ b)
 formare studenti della scuola specializzata superiore in cure infermieristiche
 (SSS cure) in misura di un sessantesimo dell'effettivo di personale necessario
 per una cura e un'assistenza adeguate.
+6
+
+500.010
 2
+
 In singoli casi, l'Ufficio dell'igiene pubblica può prevedere eccezioni.
 
 4.4. SERVIZI DI CURA E ASSISTENZA A DOMICILIO
@@ -305,12 +312,7 @@ I servizi di cura e assistenza a domicilio soddisfano i requisiti dal punto di v
 dell'esercizio se:
 a)
 dispongono di un concetto d'esercizio, nonché di un concetto di cura e assistenza;
-
-6
-
-500.010
 b)
-
 nei giorni lavorativi, durante gli orari d'ufficio, l'amministrazione è reperibile
 telefonicamente per almeno cinque ore;
 c) * per gli utenti per i quali vi è da attendersi il sopravvenire di una situazione di
@@ -343,6 +345,9 @@ loro effettivo di personale di cura e assistenza.
 2
 In singoli casi, l'Ufficio dell'igiene pubblica può autorizzare eccezioni. *
 
+7
+
+500.010
 4.5. TRASPORTO A SCOPO PROFESSIONALE DI MALATI E
 INFORTUNATI
 Art. 23
@@ -355,11 +360,7 @@ Il trasporto di persone malate o infortunate è considerato a scopo professional
 viene svolto per professione e dietro compenso.
 3
 La libera scelta del medico e dell'ospedale è considerata osservata, se la persona
-malata o infortunata viene affidata a un'altra organizzazione, la quale procede al trasporto dal medico o all'ospedale desiderati.
-
-7
-
-500.010
+malata o infortunata viene affidata a un'altra organizzazione, la quale procede al tra sporto dal medico o all'ospedale desiderati.
 Art. 24
 Condizioni d'autorizzazione
 1
@@ -386,6 +387,10 @@ Art. 26
 Interessi del paziente
 1
 L'obbligo di salvaguardare gli interessi dei pazienti è riferito all'aspetto sanitario.
+
+8
+
+500.010
 Art. 27
 Obbligo di notifica in caso di decessi
 1
@@ -400,16 +405,13 @@ malattia;
 c)
 cadaveri di identità ignota o non certa.
 
-8
-
-500.010
 5.2. PROFESSIONISTI DELLA SALUTE
 Art. 28
 
 Durata ed entità dell'aggiornamento nelle professioni assoggettate ad
 autorizzazione *
 1
-La durata minima e l'entità minima dell'aggiornamento nelle professioni assoggettate all'obbligo di autorizzazione secondo la legge sanitaria si conformano alle regolamentazioni in materia della corrispondente organizzazione di categoria o della corrispondente associazione professionale, nella misura in cui queste mirino a garantire
+La durata minima e l'entità minima dell'aggiornamento nelle professioni assoggettate all'obbligo di autorizzazione secondo la legge sanitaria si conformano alle regolamentazioni in materia della corrispondente organizzazione di categoria o della cor rispondente associazione professionale, nella misura in cui queste mirino a garantire
 un'assistenza di elevata qualità e affidabile alla popolazione. *
 2
 L'Ufficio dell'igiene pubblica può incaricare le organizzazioni di categoria e le associazioni professionali di controllare che i requisiti relativi all'aggiornamento specifici per la professione siano rispettati per quanto riguarda durata ed entità.
@@ -430,7 +432,10 @@ Durante gli orari di apertura effettivi dello studio medico, ogni medico è di p
 2
 Il servizio di picchetto medico regionale ha il compito di garantire l'assistenza medica alla popolazione al di fuori degli orari di apertura degli studi medici in caso di
 malattie e infortuni. Il trattamento deve limitarsi alle urgenze. *
-3
+
+9
+
+500.010
 Durante il servizio di picchetto medico regionale, il medico in servizio deve sce gliere il luogo in cui si trattiene in modo tale che la reperibilità telefonica sia costantemente garantita e che l'intervento d'urgenza possa essere prestato in tempi brevi. *
 4
 Il medico in servizio deve definire le tempistiche del trattamento in funzione delle
@@ -443,18 +448,15 @@ merito alla diagnosi e al trattamento. *
 6
 I medici attivi in diverse regioni del Cantone sono tenuti a prestare servizio di picchetto in ciascuna regione in funzione del loro volume di lavoro presso il rispettivo
 luogo di lavoro. *
-
-9
-
-500.010
 7
-
 In accordo con l'Ufficio dell'igiene pubblica, al fine di garantire la sicurezza
 dell'assistenza l'obbligo di prestare servizio di picchetto può essere adempiuto anche
 al di fuori della propria regione di picchetto. *
 8
 I medici attivi anche in altri Cantoni sono tenuti a prestare servizio di picchetto nel
 Cantone in funzione del loro volume di lavoro. *
+3
+
 Art. 30a *
 2. Servizio di picchetto dentistico
 1
@@ -480,7 +482,9 @@ sotto la propria responsabilità professionale.
 7
 I dentisti attivi in diverse regioni del Cantone sono tenuti a prestare servizio di picchetto in ciascuna regione in funzione del loro volume di lavoro presso il rispettivo
 luogo di lavoro.
-8
+10
+
+500.010
 In accordo con l'Ufficio dell'igiene pubblica, al fine di garantire la sicurezza
 dell'assistenza l'obbligo di prestare servizio di picchetto può essere adempiuto anche
 al di fuori della propria regione di picchetto.
@@ -488,10 +492,8 @@ al di fuori della propria regione di picchetto.
 In linea di principio, i dentisti attivi anche in altri Cantoni sono pienamente soggetti all'obbligo di prestare servizio di picchetto nel Cantone.
 10
 Nei casi di cui al capoverso 9, in accordo con l'organizzazione di categoria cantonale l'Ufficio dell'igiene pubblica può autorizzare una riduzione dell'obbligo di prestare servizio di picchetto.
+8
 
-10
-
-500.010
 Art. 30b *
 Accordo di prestazioni con l'Ordine dei medici grigioni
 1
@@ -528,24 +530,33 @@ Art. 33
 Assistenza spirituale
 1
 L'adeguata assistenza spirituale si conforma alle esigenze dei pazienti rispettivamente degli ospiti.
-2
+
+11
+
+500.010
 Al fine di garantire l'assistenza spirituale, gli ospedali e le case di cura devono sti pulare un accordo con le Chiese riconosciute dallo Stato o con i comuni parrocchiali
 locali.
+2
+
 Art. 34
 Cure palliative
 1
 L'assistenza globale include la considerazione completa di tutti gli aspetti della persona affetta da una malattia incurabile, nel rispetto delle sue condizioni di vita, della
 sua idea di malattia e salute nonché del suo desiderio di partecipare al processo terapeutico o di assumere in esso un atteggiamento passivo.
 
-11
-
-500.010
 7. Prevenzione e lotta contro le malattie trasmissibili dell'essere
 umano
 Art. 35
 Autorità esecutiva
 1
-L'Ufficio dell'igiene pubblica esegue i compiti attribuiti al Cantone dalla legislazio ne federale per la lotta contro le malattie trasmissibili dell'essere umano.
+L'Ufficio dell'igiene pubblica esegue i compiti attribuiti al Cantone dalla legislazione federale per la lotta contro le malattie trasmissibili dell'essere umano.
+
+8. Protezione dalle radiazioni non ionizzanti nei solarium e nel
+settore estetico *
+Art. 36 *
+Autorità esecutiva
+1
+L'Ufficio dell'igiene pubblica esegue i compiti assegnati al Cantone dalla legislazione federale sulla protezione dai pericoli delle radiazioni non ionizzanti e degli stimoli sonori nel settore dell'utilizzo di solarium e di prodotti per scopi estetici.
 
 12
 
@@ -580,6 +591,9 @@ Decisione
 27.04.2021
 27.04.2021
 27.04.2021
+24.01.2023
+24.01.2023
+24.01.2023
 
 Entrata in vigore
 01.01.2018
@@ -609,6 +623,9 @@ Entrata in vigore
 01.06.2021
 01.06.2021
 01.06.2021
+01.02.2023
+01.02.2023
+01.02.2023
 
 Elemento
 atto normativo
@@ -638,6 +655,9 @@ Art. 30 cpv. 7
 Art. 30 cpv. 8
 Art. 30a
 Art. 30b
+Art. 4 cpv. 1, a)
+Titolo 8.
+Art. 36
 
 Cambiamento
 prima versione
@@ -665,6 +685,9 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
+introduzione
+modifica
 introduzione
 introduzione
 
@@ -696,6 +719,9 @@ Rimando AGS
 2021-016
 2021-016
 2021-016
+2023-001
+2023-001
+2023-001
 
 13
 
@@ -705,6 +731,7 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1 cpv. 1bis
+Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, abis)
 Art. 9 cpv. 2, c)
 Art. 9 cpv. 2, c)
@@ -730,12 +757,15 @@ Art. 30 cpv. 7
 Art. 30 cpv. 8
 Art. 30a
 Art. 30b
+Titolo 8.
+Art. 36
 
 14
 
 Decisione
 20.06.2017
 10.02.2020
+24.01.2023
 10.02.2020
 10.02.2020
 26.01.2021
@@ -761,10 +791,13 @@ Decisione
 27.04.2021
 27.04.2021
 27.04.2021
+24.01.2023
+24.01.2023
 
 Entrata in vigore
 01.01.2018
 01.02.2020
+01.02.2023
 01.02.2020
 01.02.2020
 01.02.2021
@@ -790,10 +823,13 @@ Entrata in vigore
 01.06.2021
 01.06.2021
 01.06.2021
+01.02.2023
+01.02.2023
 
 Cambiamento
 prima versione
 introduzione
+modifica
 introduzione
 modifica
 modifica
@@ -819,10 +855,13 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2017-024
 2020-002
+2023-001
 2020-002
 2020-002
 2021-003
@@ -848,3 +887,5 @@ Rimando AGS
 2021-016
 2021-016
 2021-016
+2023-001
+2023-001
