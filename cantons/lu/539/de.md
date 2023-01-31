@@ -3,19 +3,15 @@ jurisdiction: "LU"
 number: "539"
 title: "Gesetz über die universitäre Hochschulbildung"
 lang: "de"
-version: "2014-11-30"
-source: "https://srl.lu.ch/api/de/texts_of_law/539/versions/2860/show_as_json"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9917"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-539
+Gesetz über die universitäre Hochschulbildung (Universitätsgesetz, UniG)
 
-Gesetz<br>über die universitäre Hochschulbildung
-
-(Universitätsgesetz, UniG)
-
-vom 17.01.2000 (Stand 30.11.2014)
+vom 17. Januar 2000 (Stand 1. Februar 2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -35,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Die universitäre Hochschulbildung ist wie folgt in das Bildungswesen eingebettet:
 
-Grafik gemäss Anhang 1
+[Bild]
 
 # 2 Bildungsziele
 
@@ -110,12 +106,23 @@ Grafik gemäss Anhang 1
 - a. Fakultäten,
 - b. Seminare,
 - c. Institute,
-- c<sup>bis</sup>. \* Zentrale Dienste,
+
+c<sup>bis</sup>. \* Dienste,
+
 - d. weitere Organisationseinheiten.
 
 ###### § 10 Fakultäten
 
-<sup>1</sup> Die Universität besteht aus einer theologischen, einer kultur- und sozialwissenschaftlichen, einer rechtswissenschaftlichen sowie einer wirtschaftswissenschaftlichen Fakultät. Der Regierungsrat schliesst über die Belange der theologischen Fakultät eine Vereinbarung mit dem Bischof von Basel ab. \*
+<sup>1</sup> Die Universität besteht aus folgenden Fakultäten: \*
+
+- a. \* Theologische Fakultät,
+- b. \* Kultur- und sozialwissenschaftliche Fakultät,
+- c. \* Rechtswissenschaftliche Fakultät,
+- d. \* Wirtschaftswissenschaftliche Fakultät,
+- e. \* Fakultät für Gesundheitswissenschaften und Medizin,
+- f. \* Fakultät für Verhaltenswissenschaften und Psychologie.
+
+<sup>1bis</sup> Der Regierungsrat schliesst über die Belange der Theologischen Fakultät eine Vereinbarung mit dem Bischof von Basel ab. \*
 
 <sup>2</sup> Die Fakultäten nehmen die Aufgaben der Universität in ihren Wissenschaftsbereichen wahr und sind verantwortlich für die Darstellung und die Koordination der einzelnen Fachbereiche.
 
@@ -133,9 +140,9 @@ Grafik gemäss Anhang 1
 
 <sup>2</sup> Sie werden in der Regel einer Fakultät zugeordnet. Eine Zuordnung zu mehreren Fakultäten ist möglich.
 
-###### § 12a \* Zentrale Dienste
+###### § 12a \* Dienste \*
 
-<sup>1</sup> Die Zentralen Dienste erbringen Dienstleistungen für die Universität.
+<sup>1</sup> Die Dienste erbringen Dienstleistungen für die Universität. \*
 
 ###### § 13 \* Weitere Organisationseinheiten
 
@@ -154,7 +161,7 @@ Grafik gemäss Anhang 1
 - e. die Fakultätsversammlung,
 - f. weitere im Universitätsstatut[^3] und in Fakultätsreglementen geschaffene Organe.
 
-<sup>2</sup> Anstelle der Rektorin oder des Rektors kann das Universitätsstatut ein Rektorat vorsehen, das mindestens aus einer Rektorin oder einem Rektor und zwei bis vier Prorektorinnen oder Prorektoren besteht. \*
+<sup>2</sup> … \*
 
 ###### § 15 Universitätsrat
 
@@ -162,7 +169,7 @@ Grafik gemäss Anhang 1
 
 <sup>2</sup> Dem Universitätsrat gehören die Vorsteherin oder der Vorsteher des zuständigen Departementes, vier bis acht vom Regierungsrat gewählte Persönlichkeiten aus Wissenschaft, Wirtschaft, Kultur und Gesellschaft sowie mit beratender Stimme die Rektorin oder der Rektor der Universität an. Universitätspersonal und Studierende sind nicht wählbar.
 
-<sup>3</sup> Die Amtsdauer der vom Regierungsrat gewählten Mitglieder beträgt vier Jahre. Der Regierungsrat kann von ihm gewählte Mitglieder aus wichtigen Gründen abberufen. \*
+<sup>3</sup> Die Amtsdauer der vom Regierungsrat gewählten Mitglieder beträgt vier Jahre. Die Wiederwahl ist zweimal möglich. Der Regierungsrat kann von ihm gewählte Mitglieder aus wichtigen Gründen abberufen. \*
 
 <sup>4</sup> Der Universitätsrat konstituiert sich selbst. Er kann weitere Personen beiziehen und ihnen beratende Stimme einräumen. \*
 
@@ -190,27 +197,30 @@ Grafik gemäss Anhang 1
 
 <sup>1</sup> Die Rektorin oder der Rektor hat die operative und betriebliche Leitung der Universität inne und vertritt die Universität gegen aussen. Sie oder er nimmt alle Funktionen und Aufgaben wahr, die keinem anderen Organ zugewiesen sind.
 
-<sup>2</sup> Der Universitätsrat wählt die Rektorin oder den Rektor und die Mitglieder des Rektorats. Die Amtsdauer beträgt vier Jahre. Die Wiederwahl ist möglich. \*
+<sup>2</sup> Der Universitätsrat wählt die Rektorin oder den Rektor. Die Amtsdauer beträgt vier Jahre. Die Wiederwahl ist möglich. \*
 
 <sup>3</sup> Der Wahlantrag wird in einer Versammlung beschlossen, an der mit Stimmrecht teilnehmen: \*
 
 - a. die stimmberechtigten Mitglieder der Fakultätsversammlungen,
-- b. die Direktorinnen oder Direktoren der Zentralen Dienste sowie bis zu zwölf weitere Universitätsangehörige, welche die Studierendenorganisation, die Mittelbauvereinigung sowie die Zentralen Dienste der Universität Luzern vertreten; der Senat bestimmt die Zahl der Vertretungen.
+- b. \* die Universitätsmanagerin oder der Universitätsmanager sowie bis zu zwölf weitere Universitätsangehörige, welche die Studierendenorganisation, die Mittelbauorganisation sowie die Organisation des administrativen und technischen Personals der Universität Luzern vertreten; der Senat bestimmt die Zahl der Vertretungen.
 
-<sup>4</sup> In der betrieblichen und akademischen Leitung der Universität wird die Rektorin oder der Rektor durch die Zentralen Dienste unterstützt. \*
+<sup>4</sup> … \*
 
 ###### § 18 \* Senat
 
 <sup>1</sup> Der Senat ist das gesamtuniversitäre Führungs- und Koordinationsorgan.
 
-<sup>2</sup> Er setzt sich aus 12 bis 20 Mitgliedern zusammen, nämlich:
+<sup>2</sup> Er setzt sich zusammen aus: \*
 
 - a. der Rektorin oder dem Rektor,
-- b. der Dekanin oder dem Dekan jeder Fakultät,
-- c. zwei Direktorinnen oder Direktoren der Zentralen Dienste sowie
-- d. je zwei oder drei Vertreterinnen oder Vertretern der Professorinnen und Professoren sowie der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter und der Studierenden; bei einer Zusammensetzung von 16 bis 20 Mitgliedern erhalten auch die administrativ-technischen Mitarbeiterinnen und Mitarbeiter eine Vertretung.
 
-<sup>3</sup> Die Zusammensetzung ist so zu gestalten, dass die der Gruppe der Professuren angehörenden Mitglieder über die Hälfte der Stimmen verfügen.
+a<sup>bis</sup>. \* den Prorektorinnen und Prorektoren,
+
+- b. der Dekanin oder dem Dekan jeder Fakultät,
+- c. \* der Universitätsmanagerin oder dem Universitätsmanager sowie
+- d. \* je zwei oder drei Vertreterinnen oder Vertretern der Professorinnen und Professoren, der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter, der weiteren Mitarbeiterinnen und Mitarbeiter sowie der Studierenden.
+
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Senat beruft Professorinnen und Professoren und befasst sich insbesondere mit gesamtuniversitären akademischen Angelegenheiten. Er bereitet die Geschäfte des Universitätsrates vor und stellt entsprechend Antrag.
 
@@ -250,7 +260,7 @@ Grafik gemäss Anhang 1
 
 <sup>1</sup> Die immatrikulierten Studierenden der Universität bilden die Studierendenorganisation Luzern (SOL). Diese ist eine öffentlich-rechtliche Körperschaft des kantonalen Rechts. Die SOL kann sich in Fachschaften gliedern.
 
-<sup>2</sup> Studierende, die der SOL und damit auch der Fachschaft nicht angehören wollen, teilen dies der Rektorin oder dem Rektor schriftlich mit.
+<sup>2</sup> Studierende, die der SOL und damit auch der Fachschaft nicht angehören wollen, teilen dies der Rektorin oder dem Rektor schriftlich mit. Die Mitgliedschaft in der Mittelbauorganisation der Universität Luzern (MOL) führt zum Ausscheiden aus der SOL. \*
 
 <sup>3</sup> Die SOL gibt sich eine eigene Ordnung, die vom Universitätsrat zu genehmigen ist. Entsprechende Ordnungen der Fachschaften unterliegen der Genehmigung der Rektorin oder des Rektors.
 
@@ -260,17 +270,27 @@ Grafik gemäss Anhang 1
 
 ###### § 24 Grundsatz
 
-<sup>1</sup> Das Universitätspersonal setzt sich aus wissenschaftlichem, administrativem und technischem Personal zusammen. Das Nähere über Aufgaben, Rechte und Pflichten des Universitätspersonals wird im Universitätsstatut festgelegt. \*
+<sup>1</sup> Das Universitätspersonal setzt sich aus wissenschaftlichem, administrativem und technischem und weiterem Personal zusammen. Das Nähere über Aufgaben, Rechte und Pflichten des Universitätspersonals wird im Universitätsstatut festgelegt. \*
 
 <sup>2</sup> Für das Universitätspersonal gilt grundsätzlich das Personal- und Besoldungsrecht des Kantons Luzern. Um den universitären Verhältnissen Rechnung zu tragen, kann der Regierungsrat auf Antrag des Universitätsrates besondere personalrechtliche Bestimmungen erlassen.
 
 ###### § 24a \* Mittelbauorganisation
 
-<sup>1</sup> Die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Lehr- und Forschungsbeauftragten des Mittelbaus bilden die Mittelbauorganisation der Universität Luzern (MOL). Diese ist eine öffentlich-rechtliche Körperschaft des kantonalen Rechts.
+<sup>1</sup> Die immatrikulierten Doktorierenden, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Lehr- und Forschungsbeauftragten des Mittelbaus bilden die Mittelbauorganisation der Universität Luzern (MOL). Diese ist eine öffentlich-rechtliche Körperschaft des kantonalen Rechts. \*
 
-<sup>2</sup> Wissenschaftliche Mitarbeiterinnen und Mitarbeiter sowie Lehr- und Forschungsbeauftragte, die der MOL nicht angehören wollen, teilen dies der Rektorin oder dem Rektor schriftlich mit.
+<sup>2</sup> Immatrikulierte Doktorierende, wissenschaftliche Mitarbeiterinnen und Mitarbeiter sowie Lehr- und Forschungsbeauftragte, die der MOL nicht angehören wollen, teilen dies der Rektorin oder dem Rektor schriftlich mit. \*
 
 <sup>3</sup> Die MOL gibt sich eine eigene Ordnung, die vom Universitätsrat zu genehmigen ist.
+
+<sup>4</sup> Die Mitwirkung und die Vertretung in Universitätsorganen werden im Universitätsstatut geregelt.
+
+###### § 24b \* Organisation des administrativen und technischen Personals
+
+<sup>1</sup> Die administrativen und technischen sowie weiteren nichtwissenschaftlichen Mitarbeiterinnen und Mitarbeiter bilden die Organisation des administrativen und technischen Personals (ATOL). Diese ist eine öffentlich-rechtliche Körperschaft des kantonalen Rechts.
+
+<sup>2</sup> Mitarbeiterinnen und Mitarbeiter, die der ATOL nicht angehören wollen, teilen dies der Rektorin oder dem Rektor schriftlich mit.
+
+<sup>3</sup> Die ATOL gibt sich eine eigene Ordnung, die vom Universitätsrat zu genehmigen ist.
 
 <sup>4</sup> Die Mitwirkung und die Vertretung in Universitätsorganen werden im Universitätsstatut geregelt.
 
@@ -280,7 +300,7 @@ Grafik gemäss Anhang 1
 
 <sup>2</sup> Bei der Nutzung und dem Transfer von urheberrechtlich geschützten Werken sind die Interessen der beteiligten Mitarbeiterinnen und Mitarbeiter angemessen zu berücksichtigen.
 
-<sup>2<sup>bis</sup></sup> Primärdaten, die im Rahmen von Forschungsprojekten an der Universität Luzern erarbeitet werden, bleiben grundsätzlich Eigentum der Universität; vorbehalten bleibt eine andere Regelung mit externen Projektpartnern. \*
+<sup>2bis</sup> Primärdaten, die im Rahmen von Forschungsprojekten an der Universität Luzern erarbeitet werden, bleiben grundsätzlich Eigentum der Universität; vorbehalten bleibt eine andere Regelung mit externen Projektpartnern. \*
 
 <sup>3</sup> Das Nähere wird im Universitätsstatut festgelegt.
 
@@ -321,7 +341,7 @@ Grafik gemäss Anhang 1
 
 <sup>1</sup> Die Universität kann aus dem Jahresgewinn Eigenkapital bilden.
 
-<sup>2</sup> Das Eigenkapital der Universität darf höchstens zehn Prozent des jährlichen Bruttoaufwandes erreichen. Darüber hinausgehende Gewinne gehen an den Kanton.
+<sup>2</sup> Das Eigenkapital der Universität darf höchstens zwanzig Prozent des jährlichen Bruttoaufwandes erreichen. Darüber hinausgehende Gewinne gehen an den Kanton. \*
 
 ###### § 28b \* Mehrjährige Leistungsvereinbarung
 
@@ -379,7 +399,7 @@ Grafik gemäss Anhang 1
 
 ###### § 33 Titelschutz
 
-<sup>1</sup> Ein unrechtmässig erworbener Titel wird durch die Instanz entzogen, die ihn verliehen hat.
+<sup>1</sup> Die von der Universität Luzern verliehenen Titel sind geschützt. Ein unrechtmässig erworbener Titel wird durch die Instanz entzogen, die ihn verliehen hat. \*
 
 <sup>2</sup> Vorbehalten bleiben die strafrechtlichen Bestimmungen über die unbefugte Führung akademischer Titel.
 
@@ -403,7 +423,9 @@ Grafik gemäss Anhang 1
 
 <sup>1</sup> Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht widersprechen.
 
-<sup>2</sup> Der Universitätsrat errichtet die wirtschaftswissenschaftliche Fakultät, sobald deren Finanzierung gesichert ist. \*
+<sup>2</sup> … \*
+
+<sup>3</sup> Der Universitätsrat errichtet die Fakultät für Gesundheitswissenschaften und Medizin sowie die Fakultät für Verhaltenswissenschaften und Psychologie, sobald deren Finanzierung gesichert ist. \*
 
 ###### § 37 Inkrafttreten
 
@@ -411,121 +433,175 @@ Grafik gemäss Anhang 1
 
 <sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^9]
 
-K 2000 125 | G 2000 257
+Änderungstabelle - nach Paragraf
 
-# Anhänge
+| Element |  | Beschlussdatum |  | Inkrafttreten |  | Änderung |  | Fundstelle G |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 17.01.2000 |  | 01.10.2000 |  | Erstfassung |  | K 2000 125 \| G 2000 257 |  |
+| § 1 Abs. 2 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 3 Abs. 3 |  | 10.12.2012 |  | 01.08.2013 |  | geändert |  | G 2013 133 |  |
+| § 4 Abs. 1, e. |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 5 Abs. 3 |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 5 Abs. 4 |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 6 Abs. 1 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 6 Abs. 2 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 7 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 8 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 9 Abs. 1, c<sup>bis</sup>. |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 9 Abs. 1, c<sup>bis</sup>. |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 10 Abs. 1 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 10 Abs. 1 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 10 Abs. 1, a. |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 10 Abs. 1, b. |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 10 Abs. 1, c. |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 10 Abs. 1, d. |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 10 Abs. 1, e. |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 10 Abs. 1, f. |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 10 Abs. 1<sup>bis</sup> |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 10 Abs. 3 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 12a |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 12a |  | 24.10.2022 |  | 01.02.2023 |  | Titel geändert |  | G 2023-003 |  |
+| § 12a Abs. 1 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 13 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 14 Abs. 1 |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 14 Abs. 2 |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 14 Abs. 2 |  | 24.10.2022 |  | 01.02.2023 |  | aufgehoben |  | G 2023-003 |  |
+| § 15 Abs. 1 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 15 Abs. 3 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 15 Abs. 3 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 15 Abs. 4 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 16 Abs. 1, a. |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 16 Abs. 1, b. |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 16 Abs. 1, g. |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 16 Abs. 1, n. |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 17 Abs. 2 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 17 Abs. 2 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 17 Abs. 3 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 17 Abs. 3, b. |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 17 Abs. 4 |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 17 Abs. 4 |  | 24.10.2022 |  | 01.02.2023 |  | aufgehoben |  | G 2023-003 |  |
+| § 18 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 18 Abs. 2 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 18 Abs. 2, a<sup>bis</sup>. |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 18 Abs. 2, c. |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 18 Abs. 2, d. |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 18 Abs. 3 |  | 24.10.2022 |  | 01.02.2023 |  | aufgehoben |  | G 2023-003 |  |
+| § 19 Abs. 2 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 22 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 23 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 23 Abs. 2 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 24 Abs. 1 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 24 Abs. 1 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 24a |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 24a Abs. 1 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 24a Abs. 2 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 24b |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
+| § 25 |  | 31.03.2014 |  | 30.11.2014 |  | Titel geändert |  | G 2014 393 |  |
+| § 25 Abs. 1 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 25 Abs. 2<sup>bis</sup> |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 25a |  | 13.09.2010 |  | 01.01.2011 |  | eingefügt |  | G 2010 252 |  |
+| § 27 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 28 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 28a |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 28a Abs. 2 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 28b |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 28c |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 28d |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 29 Abs. 1 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 29 Abs. 4 |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 30 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 31 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| Titel 9 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 32 |  | 31.03.2014 |  | 30.11.2014 |  | geändert |  | G 2014 393 |  |
+| § 33 Abs. 1 |  | 24.10.2022 |  | 01.02.2023 |  | geändert |  | G 2023-003 |  |
+| § 36 Abs. 2 |  | 31.03.2014 |  | 30.11.2014 |  | eingefügt |  | G 2014 393 |  |
+| § 36 Abs. 2 |  | 24.10.2022 |  | 01.02.2023 |  | aufgehoben |  | G 2023-003 |  |
+| § 36 Abs. 3 |  | 24.10.2022 |  | 01.02.2023 |  | eingefügt |  | G 2023-003 |  |
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/287)
+Änderungstabelle - nach Beschlussdatum
 
-# Änderungstabelle - nach Paragraf
-
-| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
-|---|---|---|---|---|
-| Erlass | 17.01.2000 | 01.10.2000 | Erstfassung | K 2000 125 \| G 2000 257 |
-| § 1 Abs. 2 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 3 Abs. 3 | 10.12.2012 | 01.08.2013 | geändert | G 2013 133 |
-| § 4 Abs. 1, e. | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 5 Abs. 3 | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 5 Abs. 4 | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 6 Abs. 1 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 6 Abs. 2 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 7 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 8 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 9 Abs. 1, c<sup>bis</sup>. | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 10 Abs. 1 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 10 Abs. 3 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 12a | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 13 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 14 Abs. 1 | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 14 Abs. 2 | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 15 Abs. 1 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 15 Abs. 3 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 15 Abs. 4 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 16 Abs. 1, a. | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 16 Abs. 1, b. | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 16 Abs. 1, g. | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 16 Abs. 1, n. | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 17 Abs. 2 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 17 Abs. 3 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 17 Abs. 4 | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 18 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 19 Abs. 2 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 22 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 23 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 24 Abs. 1 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 24a | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 25 | 31.03.2014 | 30.11.2014 | Titel geändert | G 2014 393 |
-| § 25 Abs. 1 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 25 Abs. 2<sup>bis</sup> | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 25a | 13.09.2010 | 01.01.2011 | eingefügt | G 2010 252 |
-| § 27 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 28 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 28a | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 28b | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 28c | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 28d | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 29 Abs. 1 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 29 Abs. 4 | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-| § 30 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 31 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| Titel 9 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 32 | 31.03.2014 | 30.11.2014 | geändert | G 2014 393 |
-| § 36 Abs. 2 | 31.03.2014 | 30.11.2014 | eingefügt | G 2014 393 |
-
-# Änderungstabelle - nach Beschlussdatum
-
-| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
-|---|---|---|---|---|
-| 17.01.2000 | 01.10.2000 | Erlass | Erstfassung | K 2000 125 \| G 2000 257 |
-| 13.09.2010 | 01.01.2011 | § 25a | eingefügt | G 2010 252 |
-| 10.12.2012 | 01.08.2013 | § 3 Abs. 3 | geändert | G 2013 133 |
-| 31.03.2014 | 30.11.2014 | § 1 Abs. 2 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 4 Abs. 1, e. | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 5 Abs. 3 | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 5 Abs. 4 | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 6 Abs. 1 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 6 Abs. 2 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 7 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 8 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 9 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 10 Abs. 1 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 10 Abs. 3 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 12a | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 13 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 14 Abs. 1 | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 14 Abs. 2 | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 15 Abs. 1 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 15 Abs. 3 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 15 Abs. 4 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 16 Abs. 1, a. | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 16 Abs. 1, b. | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 16 Abs. 1, g. | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 16 Abs. 1, n. | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 17 Abs. 2 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 17 Abs. 3 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 17 Abs. 4 | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 18 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 19 Abs. 2 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 22 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 23 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 24 Abs. 1 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 24a | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 25 | Titel geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 25 Abs. 1 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 25 Abs. 2<sup>bis</sup> | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 27 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 28 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 28a | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 28b | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 28c | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 28d | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 29 Abs. 1 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 29 Abs. 4 | eingefügt | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 30 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 31 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | Titel 9 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 32 | geändert | G 2014 393 |
-| 31.03.2014 | 30.11.2014 | § 36 Abs. 2 | eingefügt | G 2014 393 |
+| Beschlussdatum |  | Inkrafttreten |  | Element |  | Änderung |  | Fundstelle G |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 17.01.2000 |  | 01.10.2000 |  | Erlass |  | Erstfassung |  | K 2000 125 \| G 2000 257 |  |
+| 13.09.2010 |  | 01.01.2011 |  | § 25a |  | eingefügt |  | G 2010 252 |  |
+| 10.12.2012 |  | 01.08.2013 |  | § 3 Abs. 3 |  | geändert |  | G 2013 133 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 1 Abs. 2 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 4 Abs. 1, e. |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 5 Abs. 3 |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 5 Abs. 4 |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 6 Abs. 1 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 6 Abs. 2 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 7 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 8 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 9 Abs. 1, c<sup>bis</sup>. |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 10 Abs. 1 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 10 Abs. 3 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 12a |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 13 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 14 Abs. 1 |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 14 Abs. 2 |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 15 Abs. 1 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 15 Abs. 3 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 15 Abs. 4 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 16 Abs. 1, a. |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 16 Abs. 1, b. |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 16 Abs. 1, g. |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 16 Abs. 1, n. |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 17 Abs. 2 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 17 Abs. 3 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 17 Abs. 4 |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 18 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 19 Abs. 2 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 22 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 23 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 24 Abs. 1 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 24a |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 25 |  | Titel geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 25 Abs. 1 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 25 Abs. 2<sup>bis</sup> |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 27 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 28 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 28a |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 28b |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 28c |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 28d |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 29 Abs. 1 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 29 Abs. 4 |  | eingefügt |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 30 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 31 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | Titel 9 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 32 |  | geändert |  | G 2014 393 |  |
+| 31.03.2014 |  | 30.11.2014 |  | § 36 Abs. 2 |  | eingefügt |  | G 2014 393 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 9 Abs. 1, c<sup>bis</sup>. |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 10 Abs. 1 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 10 Abs. 1, a. |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 10 Abs. 1, b. |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 10 Abs. 1, c. |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 10 Abs. 1, d. |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 10 Abs. 1, e. |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 10 Abs. 1, f. |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 10 Abs. 1<sup>bis</sup> |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 12a |  | Titel geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 12a Abs. 1 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 14 Abs. 2 |  | aufgehoben |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 15 Abs. 3 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 17 Abs. 2 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 17 Abs. 3, b. |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 17 Abs. 4 |  | aufgehoben |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 18 Abs. 2 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 18 Abs. 2, a<sup>bis</sup>. |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 18 Abs. 2, c. |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 18 Abs. 2, d. |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 18 Abs. 3 |  | aufgehoben |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 23 Abs. 2 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 24 Abs. 1 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 24a Abs. 1 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 24a Abs. 2 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 24b |  | eingefügt |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 28a Abs. 2 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 33 Abs. 1 |  | geändert |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 36 Abs. 2 |  | aufgehoben |  | G 2023-003 |  |
+| 24.10.2022 |  | 01.02.2023 |  | § 36 Abs. 3 |  | eingefügt |  | G 2023-003 |  |
 
 [^1]: GR 1999 1535
 [^2]: SRL Nr. 543a
