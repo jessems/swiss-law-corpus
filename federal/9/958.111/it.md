@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordinanza del 3 dicembre 2015 dell'Autorità federale di vigilanza sui mercati finanziari sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza FINMA sull'infrastruttura finanziaria, OInFi-FINMA)"
 short: "OInFi-FINMA"
 lang: "it"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20211126/it/xml/fedlex-data-admin-ch-eli-cc-2015-855-20211126-it-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2015-855-20230201-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Autorità federale di vigilanza sui mercati finanziari sulle
 
 (Ordinanza FINMA sull’infrastruttura finanziaria, OInFi-FINMA)
 
-del 3 dicembre 2015 (Stato 26 novembre 2021) (Stato 26 novembre 2021)
+del 3 dicembre 2015 (Stato 1° febbraio 2023)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
@@ -67,17 +67,17 @@ La dichiarazione contiene le seguenti indicazioni:
 
 - a.[^11] la designazione della società di intermediazione mobiliare soggetta all’obbligo di comunicazione secondo la LIsFi o del partecipante ammesso a una sede di negoziazione;
 - b. la descrizione del tipo di transazione (acquisto/vendita);
-- c. la denominazione esatta dei valori mobiliari o dei derivati negoziati;
+- c.[^12] la denominazione esatta dei valori mobiliari o dei derivati negoziati; inoltre, per i derivati, la denominazione dei relativi sottostanti come pure di ulteriori caratteristiche determinanti dei derivati, segnatamente la classificazione del derivato;
 - d. l’entità della transazione e precisamente il valore nominale per le obbligazioni e il numero di titoli o di contratti per gli altri valori mobiliari e derivati;
-- e. il corso;
+- e.[^13] il corso dei valori mobiliari o dei derivati negoziati; inoltre, per i derivati, gli altri parametri di determinazione del valore stabiliti in funzione della classificazione del derivato, segnatamente l’indicazione se si tratta di un’opzione di vendita o di acquisto, il prezzo di esercizio, il moltiplicatore del prezzo e la data di cessazione o di scadenza;
 - f. la data e l’ora precisa della transazione;
-- g. la data di valuta;
+- g.[^14] ...
 - h. l’indicazione se si tratta di una transazione per proprio conto o per conto di clienti;
-- i. la designazione della controparte quale membro di borsa, altra società di intermediazione mobiliare[^12], cliente; nel caso di trasmissioni degli ordini, la designazione del mandatario;
+- i. la designazione della controparte quale membro di borsa, altra società di intermediazione mobiliare[^15], cliente; nel caso di trasmissioni degli ordini, la designazione del mandatario;
 - j. l’indicazione della sede di negoziazione alla quale il valore mobiliare o il derivato è stato negoziato oppure l’indicazione che la transazione è avvenuta al di fuori di una sede di negoziazione;
 - k. nelle transazioni per conto di clienti, un riferimento standardizzato che permetta l’identificazione dell’avente economicamente diritto alla transazione (art. 37 cpv. 1 lett. d OInFi e art. 31 cpv. 1 lett. d OBVM).
 
-<sup>2</sup> Nelle transazioni per conto di clienti, contiene inoltre un riferimento standardizzato che permetta l’identificazione dell’avente economicamente diritto alla transazione (art. 37 cpv. 1 lett. d OInFi e art. 75 cpv. 1 lett. d OIsFi).[^13]
+<sup>2</sup> Nelle transazioni per conto di clienti, contiene inoltre un riferimento standardizzato che permetta l’identificazione dell’avente economicamente diritto alla transazione (art. 37 cpv. 1 lett. d OInFi e art. 75 cpv. 1 lett. d OIsFi).[^16]
 
 ###### Art. 4 Termine di dichiarazione
 
@@ -89,7 +89,7 @@ Le transazioni devono essere dichiarate entro i termini fissati dai regolamenti 
 
 <sup>2</sup> Se in Svizzera un valore mobiliare è ammesso al commercio in più sedi di negoziazione autorizzate dalla FINMA, le società di intermediazione mobiliare soggette all’obbligo di comunicazione possono scegliere la sede di negoziazione in cui adempiere l’obbligo di comunicazione.
 
-<sup>3</sup> Le transazioni in derivati ai sensi dell’articolo 75 capoverso 2 OIsFi e dell’articolo 37 capoverso 2 OInFi devono essere comunicate alla sede di negoziazione in cui il sottostante è ammesso al commercio. Se il derivato ha come sottostanti più valori mobiliari, in alternativa la dichiarazione dovrà essere effettuata a una delle sedi di negoziazione in cui uno dei sottostanti è ammesso al commercio.[^14]
+<sup>3</sup> Le transazioni in derivati ai sensi dell’articolo 75 capoverso 2 OIsFi e dell’articolo 37 capoverso 2 OInFi devono essere comunicate alla sede di negoziazione in cui il sottostante è ammesso al commercio. Se il derivato ha come sottostanti più valori mobiliari, in alternativa la dichiarazione dovrà essere effettuata a una delle sedi di negoziazione in cui uno dei sottostanti è ammesso al commercio.[^17]
 
 <sup>4</sup> Nella loro organizzazione, le sedi di negoziazione prevedono un organo particolare (ufficio delle dichiarazioni) incaricato di ricevere ed elaborare le dichiarazioni.
 
@@ -130,7 +130,7 @@ Per decidere se una categoria di derivati viene riportata nell’allegato 1, si 
 
 <sup>2</sup> In linea di principio, le raccomandazioni degli organi per la pubblicità sono comunicate alle parti, ai richiedenti e alla FINMA per telefax o per posta elettronica.
 
-<sup>3</sup> Alle dichiarazioni per via elettronica in procedimenti amministrativi si applica l’ordinanza del 18 giugno 2010[^15] sulla comunicazione per via elettronica nell’ambito di procedimenti amministrativi. Le dichiarazioni alla Commissione delle offerte pubbliche di acquisto possono inoltre essere trasmesse via telefax.
+<sup>3</sup> Alle dichiarazioni per via elettronica in procedimenti amministrativi si applica l’ordinanza del 18 giugno 2010[^18] sulla comunicazione per via elettronica nell’ambito di procedimenti amministrativi. Le dichiarazioni alla Commissione delle offerte pubbliche di acquisto possono inoltre essere trasmesse via telefax.
 
 ###### Art. 9 Calcolo dei termini (art. 123 cpv. 1 LInFi)
 
@@ -150,7 +150,7 @@ Per decidere se una categoria di derivati viene riportata nell’allegato 1, si 
 
 <sup>1</sup> Sono soggetti all’obbligo di comunicazione gli aventi economicamente diritto a titoli di partecipazione secondo l’articolo 120 capoverso 1 LInFi. È considerata avente economicamente diritto la persona che controlla i diritti di voto legati a una partecipazione e sopporta il rischio derivante da quest’ultima.
 
-<sup>2</sup> Se i diritti di voto non sono esercitati direttamente o indirettamente dall’avente economicamente diritto, secondo l’articolo 120 capoverso 3 LInFi sottostà inoltre all’obbligo di comunicazione chiunque può esercitare liberamente i diritti di voto. Se la persona legittimata al libero esercizio dei diritti di voto è direttamente o indirettamente controllata, l’obbligo di comunicazione è altresì considerato adempiuto se la persona che esercita il controllo effettua la dichiarazione su base consolidata. In questo caso la persona che esercita il controllo sottostà all’obbligo di comunicazione.[^16]
+<sup>2</sup> Se i diritti di voto non sono esercitati direttamente o indirettamente dall’avente economicamente diritto, secondo l’articolo 120 capoverso 3 LInFi sottostà inoltre all’obbligo di comunicazione chiunque può esercitare liberamente i diritti di voto. Se la persona legittimata al libero esercizio dei diritti di voto è direttamente o indirettamente controllata, l’obbligo di comunicazione è altresì considerato adempiuto se la persona che esercita il controllo effettua la dichiarazione su base consolidata. In questo caso la persona che esercita il controllo sottostà all’obbligo di comunicazione.[^19]
 
 <sup>3</sup>
 
@@ -226,7 +226,7 @@ Un obbligo di comunicazione sussiste in particolare anche se si raggiunge, si su
 
 - a. in seguito a un aumento, una riduzione o una ristrutturazione del capitale societario;
 - b. in caso di acquisto o alienazione di titoli di partecipazione propri da parte di una società;
-- c.[^17] in caso di acquisto e alienazione di titoli di partecipazione per portafogli collettivi interni secondo l’articolo 71 della legge del 15 giugno 2018[^18] sui servizi finanziari (LSerFi);
+- c.[^20] in caso di acquisto e alienazione di titoli di partecipazione per portafogli collettivi interni secondo l’articolo 71 della legge del 15 giugno 2018[^21] sui servizi finanziari (LSerFi);
 - d. soltanto in virtù della quota dei diritti di voto delle posizioni di acquisto di cui all’articolo 14 capoverso 1 lettera a numero 1, a prescindere dal fatto che siano esercitabili o meno e che la quota totale dei diritti di voto, tenuto conto dei derivati su titoli di partecipazione di cui all’articolo 15, raggiunga, superi o scenda al di sotto di un valore soglia;
 - e. in seguito a un trasferimento di titoli di partecipazione avvenuto in virtù della legge o di una decisione giudiziaria o amministrativa.
 
@@ -250,7 +250,7 @@ Un obbligo di comunicazione sussiste in particolare anche se si raggiunge, si su
 
 ###### Art. 18 Investimenti collettivi di capitale (art. 120 cpv. 1, 121, 123 cpv. 1 LInFi)
 
-<sup>1</sup> Gli obblighi di comunicazione secondo l’articolo 120 capoverso 1 LInFi relativi alle partecipazioni in investimenti collettivi di capitale approvati secondo la legge del 23 giugno 2006 sugli investimenti collettivi (LICol)<sup>[^19]</sup> devono essere adempiuti dal titolare dell’autorizzazione<sup>[^20]</sup> (art. 5 cpv. 1 in combinato disposto con l’art. 2 cpv. 1 lett. d LIsFi, art. 13 cpv. 2 lett. a–d LICol nonché art. 15 cpv. 1 lett. e in combinato disposto con l’art. 120 cpv. 1 LICol).[^21]
+<sup>1</sup> Gli obblighi di comunicazione secondo l’articolo 120 capoverso 1 LInFi relativi alle partecipazioni in investimenti collettivi di capitale approvati secondo la legge del 23 giugno 2006 sugli investimenti collettivi (LICol)<sup>[^22]</sup> devono essere adempiuti dal titolare dell’autorizzazione<sup>[^23]</sup> (art. 5 cpv. 1 in combinato disposto con l’art. 2 cpv. 1 lett. d LIsFi, art. 13 cpv. 2 lett. a–d LICol nonché art. 15 cpv. 1 lett. e in combinato disposto con l’art. 120 cpv. 1 LICol).[^24]
 
 <sup>2</sup>
 
@@ -261,9 +261,9 @@ Per l’adempimento dell’obbligo di comunicazione sono applicabili i seguenti 
 - c. nel caso delle società di investimento a capitale variabile (SICAV) con gestione di terzi, gli obblighi di comunicazione devono essere adempiuti dalla direzione del fondo;
 - d. ogni segmento di un investimento collettivo di capitale aperto multi-comparto costituisce un investimento collettivo di capitale a sé stante ai sensi del capoverso 1.
 
-<sup>3</sup> Nel caso di investimenti collettivi di capitale esteri non autorizzati per l’offerta che non sono dipendenti da un gruppo, la direzione del fondo o la società deve adempiere gli obblighi di comunicazione secondo l’articolo 120 capoverso 1 LInFi. Ai fini dell’adempimento dell’obbligo di comunicazione si applica il capoverso 2.[^22]
+<sup>3</sup> Nel caso di investimenti collettivi di capitale esteri non autorizzati per l’offerta che non sono dipendenti da un gruppo, la direzione del fondo o la società deve adempiere gli obblighi di comunicazione secondo l’articolo 120 capoverso 1 LInFi. Ai fini dell’adempimento dell’obbligo di comunicazione si applica il capoverso 2.[^25]
 
-<sup>4</sup> Nel caso di investimenti collettivi di capitale esteri non autorizzati per l’offerta che sono dipendenti da un gruppo, gli obblighi di comunicazione secondo l’articolo 120 capoverso 1 LInFi sono adempiuti dal gruppo.[^23]
+<sup>4</sup> Nel caso di investimenti collettivi di capitale esteri non autorizzati per l’offerta che sono dipendenti da un gruppo, gli obblighi di comunicazione secondo l’articolo 120 capoverso 1 LInFi sono adempiuti dal gruppo.[^26]
 
 <sup>5</sup>
 
@@ -292,15 +292,15 @@ Nei casi di cui al capoverso 3, il gruppo deve presentare al competente organo p
 
 <sup>1</sup>
 
-Nel calcolo delle posizioni di acquisto (art. 14 cpv. 1 lett. a) e delle posizioni di vendita (art. 14 cpv. 1 lett. b), le banche e le società di intermediazione mobiliare secondo la LIsFi hanno la facoltà di non considerare i titoli di partecipazione e derivati su titoli di partecipazione che:[^24]
+Nel calcolo delle posizioni di acquisto (art. 14 cpv. 1 lett. a) e delle posizioni di vendita (art. 14 cpv. 1 lett. b), le banche e le società di intermediazione mobiliare secondo la LIsFi hanno la facoltà di non considerare i titoli di partecipazione e derivati su titoli di partecipazione che:[^27]
 
 - a. detengono nel loro portafoglio commerciale, se tale quota non raggiunge il 5 per cento dei diritti di voto;
 - b. detengono nell’ambito di prestiti di valori mobiliari, di cessioni in garanzia o di operazioni di pronti contro termine, se tale quota non raggiunge il 5 per cento dei diritti di voto;
 - c. detengono esclusivamente e per due giorni di borsa al massimo a fini di compensazione e regolamento.
 
-<sup>2</sup> Il conteggio secondo il capoverso 1 è ammesso se non vi è l’intenzione di esercitare i diritti di voto per le relative quote o di influire altrimenti sulla gestione operativa dell’emittente[^25] e se la quota dei diritti di voto non supera, in totale, il 10 per cento.
+<sup>2</sup> Il conteggio secondo il capoverso 1 è ammesso se non vi è l’intenzione di esercitare i diritti di voto per le relative quote o di influire altrimenti sulla gestione operativa dell’emittente[^28] e se la quota dei diritti di voto non supera, in totale, il 10 per cento.
 
-<sup>3</sup> I titoli di partecipazione per portafogli collettivi interni secondo l’articolo 71 LSerFi devono essere annoverati tra i titoli detenuti dalla banca o dalla società di intermediazione mobiliare.[^26]
+<sup>3</sup> I titoli di partecipazione per portafogli collettivi interni secondo l’articolo 71 LSerFi devono essere annoverati tra i titoli detenuti dalla banca o dalla società di intermediazione mobiliare.[^29]
 
 ###### Art. 20 Procedura di offerta pubblica di acquisto (art. 123 cpv. 1 LInFi)
 
@@ -308,7 +308,7 @@ Nel calcolo delle posizioni di acquisto (art. 14 cpv. 1 lett. a) e delle posizio
 
 Dal momento della pubblicazione dell’annuncio preliminare dell’offerta pubblica di acquisto o del prospetto concernente tale offerta (prospetto dell’offerta) fino alla scadenza del termine suppletivo, le seguenti persone sono soggette unicamente agli obblighi di comunicazione emanati dalla Commissione delle offerte pubbliche di acquisto ai sensi dell’articolo 134 capoverso 5 LInFi:
 
-- a. l’offerente<sup>[^27]</sup>;
+- a. l’offerente<sup>[^30]</sup>;
 - b. persone che operano d’intesa con l’offerente o come gruppo organizzato;
 - c. persone secondo l’articolo 134 capoverso 1 LInFi, che detengono, direttamente, indirettamente o d’intesa con terzi, una partecipazione di almeno il 3 per cento dei diritti di voto, esercitabili o meno, della società mirata o eventualmente di un’altra società, i cui titoli di partecipazione sono oggetto di scambio;
 - d. persone designate dalla Commissione delle offerte pubbliche di acquisto secondo l’articolo 134 capoverso 3 LInFi.
@@ -352,7 +352,7 @@ La dichiarazione contiene le seguenti indicazioni:
 
 Oltre alle indicazioni di cui al capoverso 1, nei casi elencati qui di seguito occorre fornire parimenti le seguenti indicazioni:
 
-- a.[^28]
+- a.[^31]
   nei casi di cui all’articolo 120 capoverso 3 LInFi:
   - 1. la quota dei diritti di voto interessata dal libero esercizio di tali diritti, che la persona legittimata è tenuta a specificare nella dichiarazione,
   - 2. se del caso, che la dichiarazione non è effettuata dalla persona legittimata al libero esercizio dei diritti di voto bensì dalla persona che li controlla direttamente o indirettamente (dichiarazione su base consolidata);
@@ -366,7 +366,7 @@ Oltre alle indicazioni di cui al capoverso 1, nei casi elencati qui di seguito o
   - 4. il prezzo di esercizio,
   - 5. il termine di esercizio,
   - 6. le modalità di esercizio;
-- e.[^29] nel caso di investimenti collettivi di capitale secondo l’articolo 18 capoverso 3, l’indicazione che i requisiti di cui all’articolo 18 capoverso 5 sono soddisfatti;
+- e.[^32] nel caso di investimenti collettivi di capitale secondo l’articolo 18 capoverso 3, l’indicazione che i requisiti di cui all’articolo 18 capoverso 5 sono soddisfatti;
 - f.
   nel caso dei negozi giuridici di cui all’articolo 17:
   - 1. la quota dei diritti di voto, la categoria e il numero dei titoli di partecipazione o dei derivati su titoli di partecipazione trasferiti ai sensi dell’articolo 15 e dei diritti di voto ad essi vincolati,
@@ -516,7 +516,7 @@ Importanti motivi sussistono in particolare se:
 L’obbligo di presentare un’offerta decade se:
 
 - a. il valore soglia è superato nell’ambito di un risanamento a seguito di una riduzione di capitale volta a compensare una perdita e del conseguente aumento di capitale;
-- b.[^30] banche o società di intermediazione mobiliare secondo la LIsFi, in autonomia o sotto forma di sindacato, assumono a fermo, nell’ambito di un’emissione, titoli di partecipazione e si impegnano ad alienare nuovamente il numero di titoli di partecipazione che supera il valore soglia stabilito entro tre mesi a decorrere dal superamento, e l’alienazione avviene parimenti effettivamente entro questo termine.
+- b.[^33] banche o società di intermediazione mobiliare secondo la LIsFi, in autonomia o sotto forma di sindacato, assumono a fermo, nell’ambito di un’emissione, titoli di partecipazione e si impegnano ad alienare nuovamente il numero di titoli di partecipazione che supera il valore soglia stabilito entro tre mesi a decorrere dal superamento, e l’alienazione avviene parimenti effettivamente entro questo termine.
 
 <sup>2</sup> La richiesta di deroga secondo il capoverso 1 o l’articolo 136 capoverso 2 LInFi deve essere dichiarata alla Commissione delle offerte pubbliche di acquisto. Quest’ultima avvia un procedimento amministrativo entro cinque giorni di borsa se ha motivo di presumere che le condizioni del capoverso 1 non siano adempiute.
 
@@ -606,9 +606,15 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>4</sup> Fino alla messa in esercizio di una piattaforma elettronica per la pubblicazione di cui al capoverso 3, la società pubblica le dichiarazioni sul Foglio ufficiale svizzero di commercio e in almeno uno dei principali media elettronici che diffondono informazioni borsistiche. Per l’osservanza del termine di cui all’articolo 24 capoverso 2 fa stato il momento della trasmissione della dichiarazione ai media elettronici. La pubblicazione deve essere trasmessa simultaneamente anche al competente organo per la pubblicità.
 
-###### Art. 50a[^31] Disposizione transitoria della modifica del 26 gennaio 2017
+###### Art. 50a[^34] Disposizione transitoria della modifica del 26 gennaio 2017
 
 L’obbligo di comunicazione di cui all’articolo 10 capoverso 2 OInFi-FINMA nella versione della modifica del 26 gennaio 2017 deve essere adempiuto entro il 31 agosto 2017.
+
+###### Art. 50b[^35] Disposizione transitoria della modifica dell’8 dicembre 2022
+
+<sup>1</sup> L’obbligo di dichiarazione di cui all’articolo 3 capoverso 1 lettere c ed e nella versione della modifica dell’8 dicembre 2022 deve essere adempiuto al più tardi 15 mesi dopo l’entrata in vigore.
+
+<sup>2</sup> Gli uffici delle dichiarazioni adeguano di conseguenza i loro regolamenti di cui all’articolo 5 capoverso 5 e le specifiche tecniche al più tardi sei mesi dopo l’entrata in vigore e informano le persone soggette all’obbligo di dichiarazione in merito a tale adeguamento.
 
 ###### Art. 51 Entrata in vigore
 
@@ -624,20 +630,14 @@ Allegato 1
 
 | Tipo | Tasso d’interesse di riferimento | Valuta di regolamento | Scadenza | Tipo di valuta di regolamento | Opzione | Tipo di valore nominale |
 |---|---|---|---|---|---|---|
-| 1. Base Swap | EURIBOR | EUR | 28D-50Y | Valuta unica | No | Costante o variabile |
-| 2. Base Swap | LIBOR | GBP | 28D-50Y | Valuta unica | No | Costante o variabile |
-| 3. Base Swap | LIBOR | JPY | 28D-30Y | Valuta unica | No | Costante o variabile |
-| 4. Base Swap | LIBOR | USD | 28D-50Y | Valuta unica | No | Costante o variabile |
-| 5. Fixed-to-Float | EURIBOR | EUR | 28D-50Y | Valuta unica | No | Costante o variabile |
-| 6. Fixed-to-Float | LIBOR | GBP | 28D-50Y | Valuta unica | No | Costante o variabile |
-| 7. Fixed-to-Float | LIBOR | JPY | 28D-30Y | Valuta unica | No | Costante o variabile |
-| 8. Fixed-to-Float | LIBOR | USD | 28D-50Y | Valuta unica | No | Costante o variabile |
-| 9. Forward Rate Agreement | EURIBOR | EUR | 3D-3Y | Valuta unica | No | Costante o variabile |
-| 10. Forward Rate Agreement | LIBOR | GBP | 3D-3Y | Valuta unica | No | Costante o variabile |
-| 11. Forward Rate Agreement | LIBOR | USD | 3D-3Y | Valuta unica | No | Costante o variabile |
-| 12. Overnight Index Swap | EONIA | EUR | 7D-3Y | Valuta unica | No | Costante o variabile |
-| 13. Overnight Index Swap | FedFunds | USD | 7D-3Y | Valuta unica | No | Costante o variabile |
-| 14. Overnight Index Swap | SONIA | GBP | 7D-3Y | Valuta unica | No | Costante o variabile |
+| 1. Base Swap | EURIBOR | EUR | 28D–50Y | Valuta unica | No | Costante o variabile |
+| 2. Fixed-to-Float | EURIBOR | EUR | 28D–50Y | Valuta unica | No | Costante o variabile |
+| 3. Forward Rate Agreement | EURIBOR | EUR | 3D–3Y | Valuta unica | No | Costante o variabile |
+| 4. Overnight Index Swap | FedFunds | USD | 7D–3Y | Valuta unica | No | Costante o variabile |
+| 5. Overnight Index Swap | €STR | EUR | 7D–3Y | Valuta unica | No | Costante o variabile |
+| 6. Overnight Index Swap | SONIA | GBP | 7D–50Y | Valuta unica | No | Costante o variabile |
+| 7. Overnight Index Swap | SOFR | USD | 7D–3Y | Valuta unica | No | Costante o variabile |
+| 8. Overnight Index Swap | TONA | JPY | 7D–30Y | Valuta unica | No | Costante o variabile |
 
 ## II. Derivati OTC su crediti
 
@@ -654,13 +654,13 @@ Allegato 2
 
 I
 
-L’ordinanza FINMA del 25 ottobre 2008[^32] sulle borse è abrogata.
+L’ordinanza FINMA del 25 ottobre 2008[^36] sulle borse è abrogata.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^33]
+...[^37]
 
 [^1]: RS 954.1
 [^2]: RS 954.11
@@ -673,25 +673,29 @@ I seguenti atti normativi sono modificati come segue:
 [^9]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
 [^10]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
 [^11]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^12]: Nuova espr. giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327). Di detta mod. é tenuto conto in tutto il presente testo.
-[^13]: Introdotto dall’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^14]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^15]: RS 172.021.2
-[^16]: Nuovo testo giusta il n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
+[^12]: Nuovo testo giusta dal n. I dell’O della FINMA dell’8 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 845).
+[^13]: Nuovo testo giusta dal n. I dell’O della FINMA dell’8 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 845).
+[^14]: Abrogata dal n. I dell’O della FINMA dell’8 dic. 2022, con effetto dal 1° feb. 2023 (RU 2022 845).
+[^15]: Nuova espr. giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327). Di detta mod. é tenuto conto in tutto il presente testo.
+[^16]: Introdotto dall’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
 [^17]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^18]: RS 950.1
-[^19]: RS 951.31
-[^20]: Poiché i titolari dell’autorizzazione sono precipuamente persone giuridiche, si rinuncia al pari trattamento linguistico.
-[^21]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^22]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^23]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^18]: RS 172.021.2
+[^19]: Nuovo testo giusta il n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
+[^20]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^21]: RS 950.1
+[^22]: RS 951.31
+[^23]: Poiché i titolari dell’autorizzazione sono precipuamente persone giuridiche, si rinuncia al pari trattamento linguistico.
 [^24]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^25]: Poiché gli emittenti sono precipuamente persone giuridiche, si rinuncia al pari trattamento linguistico.
+[^25]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
 [^26]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^27]: Poiché gli offerenti sono precipuamente persone giuridiche, si rinuncia al pari trattamento linguistico.
-[^28]: Nuovo testo giusta il n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
-[^29]: Correzione del 26 nov. 2021 (RU 2021 775).
-[^30]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^31]: Introdotto dal n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
-[^32]: [RU 2008 6521, 2011 6285, 2013 1117, 2014 4563]
-[^33]: Le mod. possono essere consultate alla RU 2015 5509.
+[^27]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^28]: Poiché gli emittenti sono precipuamente persone giuridiche, si rinuncia al pari trattamento linguistico.
+[^29]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^30]: Poiché gli offerenti sono precipuamente persone giuridiche, si rinuncia al pari trattamento linguistico.
+[^31]: Nuovo testo giusta il n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
+[^32]: Correzione del 26 nov. 2021 (RU 2021 775).
+[^33]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^34]: Introdotto dal n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
+[^35]: Introdotto dal n. I dell’O della FINMA dell’8 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 845).
+[^36]: [RU 2008 6521, 2011 6285, 2013 1117, 2014 4563]
+[^37]: Le mod. possono essere consultate alla RU 2015 5509.

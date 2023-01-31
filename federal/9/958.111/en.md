@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordinance of 3 December 2015 of the Swiss Financial Market Supervisory Authority on Financial Market Infrastructures and Market Conduct in Securities and Derivatives Trading (FINMA Financial Market Infrastructure Ordinance, FinMIO-FINMA)"
 short: "FinMIO-FINMA"
 lang: "en"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20211126/en/xml/fedlex-data-admin-ch-eli-cc-2015-855-20211126-en-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20230201/en/xml/fedlex-data-admin-ch-eli-cc-2015-855-20230201-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>of the Swiss Financial Market Supervisory Authority on Financial Ma
 
 (FINMA Financial Market Infrastructure Ordinance, FinMIO-FINMA)
 
-of 3 December 2015 (Status as of 26 November 2021)
+of 3 December 2015 (Status as of 1 February 2023)
 
 The Swiss Financial Market Supervisory Authority (FINMA),
 
@@ -69,16 +69,17 @@ The report shall contain the following details:
 
 - a.[^11] the name of the securities firm subject to the reporting duty in accordance with FinIA or the participant admitted to a trading venue;
 - b. the transaction type (buy/sell);
-- c. the exact name of the securities or derivatives in question;
+- c.[^12] the exact name of the securities or derivatives in question; and additionally in the case of derivatives: the name of the underlyings and further determining characteristics of the derivative, namely the classification of the derivative;
 - d. the volume of the transaction as follows: nominal amount for bonds, units or contracts for other securities and derivatives;
-- e. the price;
+- e.[^13] the price of the securities or derivatives in question; and additionally in the case of derivatives, the further value-determining parameters, depending on the classification of the derivative, namely whether it is a call or put option, the strike price, the price multiplier and the term of the contract or the expiry date;
 - f. the date and time of execution;
-- g. the value date;
+- g.[^14] …
 - h. whether it is a proprietary or client transaction;
-- i. the designation of the counterparty as a stock exchange member, other securities firm[^12], customer; in the case of transmissions of orders: designation of the party to which the order was transmitted;
+- i. the designation of the counterparty as a stock exchange member, other securities firm[^15], customer; in the case of transmissions of orders: designation of the party to which the order was transmitted;
 - j. the name of the trading venue where the security or derivative was traded, or the notification that the transaction was made outside a trading venue;
 - k. for client transactions: a standardised reference enabling the identification of the beneficial owner of the transaction (Art. 37 para. 1 let. d FinMIO and Art. 31 para. 1 let. d FinIO).
-- [tab] <sup>2</sup> For client transactions, it shall further contain a standardised reference enabling the identification of the beneficial owner of the transaction (Art. 37 para. 1 let. d FinMIO and Art. 75 para. 1 let. d FinIO).[^13]
+
+<sup>2</sup> For client transactions, it shall further contain a standardised reference enabling the identification of the beneficial owner of the transaction (Art. 37 para. 1 let. d FinMIO and Art. 75 para. 1 let. d FinIO).[^16]
 
 ###### Art. 4 Reporting deadline
 
@@ -90,7 +91,7 @@ Transactions shall be reported within the deadlines outlined in the regulations 
 
 <sup>2</sup> If a security is admitted for trading at more than one trading venue in Switzerland licensed by FINMA, the reporting parties may choose at which trading venue to fulfil their reporting obligations.
 
-<sup>3</sup> The derivatives transactions under Article 75 paragraph 2 FinIO and Article 37 paragraph 2 FinMIO must be reported to the trading venue where the underlying is admitted for trading. If the derivative has more than one security as underlyings, the report may be made to the trading venue where one of the underlyings is admitted for trading.[^14]
+<sup>3</sup> The derivatives transactions under Article 75 paragraph 2 FinIO and Article 37 paragraph 2 FinMIO must be reported to the trading venue where the underlying is admitted for trading. If the derivative has more than one security as underlyings, the report may be made to the trading venue where one of the underlyings is admitted for trading.[^17]
 
 <sup>4</sup> Trading venues shall have a dedicated office (reporting office) in their organisation for receiving and processing reports.
 
@@ -131,7 +132,7 @@ The decision whether to list derivatives categories in Annex 1 is based on wheth
 
 <sup>2</sup> As a rule, recommendations by the disclosure offices are served upon the parties, applicants and FINMA by fax or e-mail.
 
-<sup>3</sup> The Ordinance of 18 June 2010[^15] on Electronic Communication in Administrative Proceedings applies to electronic submissions in administrative proceedings. Submissions to the Takeover Board may also be made by fax.
+<sup>3</sup> The Ordinance of 18 June 2010[^18] on Electronic Communication in Administrative Proceedings applies to electronic submissions in administrative proceedings. Submissions to the Takeover Board may also be made by fax.
 
 ###### Art. 9 Determination of deadlines (Art. 123 para. 1 FinMIA)
 
@@ -151,7 +152,7 @@ The decision whether to list derivatives categories in Annex 1 is based on wheth
 
 <sup>1</sup> The beneficial owners of equity securities under Article 120 paragraph 1 FinMIA are subject to the notification duty. A beneficial owner is the party controlling the voting rights stemming from a shareholding and bearing the associated economic risk.
 
-<sup>2</sup> If the voting rights are not exercised directly or indirectly by the beneficial owner, any person who has full discretionary powers to exercise the voting rights is also subject to the notification duty in accordance with Article 120 para. 3 FinMIA. If the person who has full discretionary powers to exercise voting rights is directly or indirectly controlled, their notification duty is met where the controlling person reports on a consolidated basis. In such case, the controlling person is considered to be subject to the notification duty.[^16]
+<sup>2</sup> If the voting rights are not exercised directly or indirectly by the beneficial owner, any person who has full discretionary powers to exercise the voting rights is also subject to the notification duty in accordance with Article 120 para. 3 FinMIA. If the person who has full discretionary powers to exercise voting rights is directly or indirectly controlled, their notification duty is met where the controlling person reports on a consolidated basis. In such case, the controlling person is considered to be subject to the notification duty.[^19]
 
 <sup>3</sup>
 
@@ -227,7 +228,7 @@ A notification duty applies in particular when one of the thresholds under Artic
 
 - a. due to an increase, decrease or restructuring of share capital;
 - b. due to the acquisition or disposal of proprietary equity securities by a company;
-- c.[^17] due to the acquisition and disposal of equity securities for in-house funds in accordance with Article 71 of the Financial Services Act of 15 June 2018[^18] (FinSA);
+- c.[^20] due to the acquisition and disposal of equity securities for in-house funds in accordance with Article 71 of the Financial Services Act of 15 June 2018[^21] (FinSA);
 - d. through the proportion of voting rights in the acquisition positions in accordance with Article 14 paragraph 1 letter a 1, alone, whether exercisable or not and regardless of whether the total proportion of voting rights including equity derivatives under Article 15 reaches, exceeds or falls below a threshold;
 - e. when transferring equity securities by virtue of the law or following a court or authority ruling.
 
@@ -251,7 +252,7 @@ The notification duty is only incumbent on the contracting party acquiring tempo
 
 ###### Art. 18 Collective investment schemes (Art. 120 para. 1, 121, 123 para. 1 FinMIA)
 
-<sup>1</sup> The notification duties under Article 120 paragraph 1 FinMIA for shareholdings held by approved collective investment schemes under the Collective Investment Schemes Act of 23 June 2006<sup>[^19]</sup> (CISA) must be met by the licence holder<sup>[^20]</sup> (Art. 5 para. 1 in conjunction with Article 2 paragraph 1 letter d FinIA, Article 13 paragraph. 2 letters a–d CISA and Article 15 paragraph 1 letter e in conjunction with Article 120 paragraph 1 CISA).[^21]
+<sup>1</sup> The notification duties under Article 120 paragraph 1 FinMIA for shareholdings held by approved collective investment schemes under the Collective Investment Schemes Act of 23 June 2006<sup>[^22]</sup> (CISA) must be met by the licence holder<sup>[^23]</sup> (Art. 5 para. 1 in conjunction with Article 2 paragraph 1 letter d FinIA, Article 13 paragraph. 2 letters a–d CISA and Article 15 paragraph 1 letter e in conjunction with Article 120 paragraph 1 CISA).[^24]
 
 <sup>2</sup>
 
@@ -262,9 +263,9 @@ Fulfilling the notification duty involves:
 - c. The notification duty of externally managed investment companies with variable capital (SICAV) is met by the fund management company.
 - d. Each sub-fund of an open-ended collective investment scheme with sub-funds qualifies as an individual collective investment scheme under paragraph 1.
 
-<sup>3</sup> For foreign collective investment schemes not approved for offer which do not depend on a group of companies, the notification duties in Article 120 paragraph 1 FinMIA shall be met by the fund management company or the legal entity itself. The requirements of paragraph 2 apply.[^22]
+<sup>3</sup> For foreign collective investment schemes not approved for offer which do not depend on a group of companies, the notification duties in Article 120 paragraph 1 FinMIA shall be met by the fund management company or the legal entity itself. The requirements of paragraph 2 apply.[^25]
 
-<sup>4</sup> For foreign collective investment schemes not approved for offer which depend on a group of companies, the reporting requirements in Article 120 paragraph 1 FinMIA are met by the group.[^23]
+<sup>4</sup> For foreign collective investment schemes not approved for offer which depend on a group of companies, the reporting requirements in Article 120 paragraph 1 FinMIA are met by the group.[^26]
 
 <sup>5</sup>
 
@@ -293,15 +294,15 @@ The group of companies must provide the competent disclosure office with the fol
 
 <sup>1</sup>
 
-When calculating their acquisition positions (Art. 14 para. 1 let. a) and disposal positions (Art. 14 para. 1 let. b), banks and securities firms under the FinIA may disregard equity securities and equity derivatives which they hold:[^24]
+When calculating their acquisition positions (Art. 14 para. 1 let. a) and disposal positions (Art. 14 para. 1 let. b), banks and securities firms under the FinIA may disregard equity securities and equity derivatives which they hold:[^27]
 
-- a. in their trading book, provided their share does not reach 5 per cent of voting rights;
-- b. as part of securities loans, collateral transactions or repurchase agreements provided their share does not reach 5 per cent of voting rights;
+- a. in their trading book, provided their share does not reach 5% of voting rights;
+- b. as part of securities loans, collateral transactions or repurchase agreements provided their share does not reach 5% of voting rights;
 - c. only for up to two trading days and exclusively for clearing and settling purposes.
 
-<sup>2</sup> The calculation under paragraph 1 is only permitted if there is no intention to exercise the voting rights or to intervene in the management of the issuer'[^25] in any other way, and the voting share does not exceed 10 per cent of the voting rights.
+<sup>2</sup> The calculation under paragraph 1 is only permitted if there is no intention to exercise the voting rights or to intervene in the management of the issuer'[^28] in any other way, and the voting share does not exceed 10% of the voting rights.
 
-<sup>3</sup> Equity securities for in-house funds under Article 71 FinSA shall be attributed to the bank's or securities firm's proprietary holdings.[^26]
+<sup>3</sup> Equity securities for in-house funds under Article 71 FinSA shall be attributed to the bank's or securities firm's proprietary holdings.[^29]
 
 ###### Art. 20 Takeover proceedings (Art. 123 para. 1 FinMIA)
 
@@ -309,9 +310,9 @@ When calculating their acquisition positions (Art. 14 para. 1 let. a) and dispos
 
 From the publication of the pre-announcement or of the prospectus (offer prospectus) of the takeover offer until the end of the extension period, the following persons are subject exclusively to the notification duties of the Takeover Board based on Article 134 paragraph 5 FinMIA:
 
-- a. the offeror<sup>[^27]</sup>;
+- a. the offeror<sup>[^30]</sup>;
 - b. persons acting in concert or as an organised group with the offeror;
-- c. persons under Article 134 paragraph 1 FinMIA holding at least 3 per cent of the voting rights directly, indirectly or in concert with third parties, whether exercisable or not, in the target company or, if applicable, in another company whose equity securities are being offered in exchange;
+- c. persons under Article 134 paragraph 1 FinMIA holding at least 3% of the voting rights directly, indirectly or in concert with third parties, whether exercisable or not, in the target company or, if applicable, in another company whose equity securities are being offered in exchange;
 - d. persons designated by the Takeover Board in accordance with Article 134 paragraph 3 FinMIA.
 
 <sup>2</sup> Cases requiring notification which occur during the takeover proceedings must be reported in accordance with the provisions of this Ordinance after expiry of the extension period.
@@ -332,7 +333,7 @@ From the publication of the pre-announcement or of the prospectus (offer prospec
 
 The notification contains the following details:
 
-- a. the proportion of voting rights, type and number of all equity securities or equity derivatives under Article 15 and the associated voting rights held by the persons involved. When falling below the threshold of 3 per cent, the notification to that effect may be given without specifying the actual voting proportion;
+- a. the proportion of voting rights, type and number of all equity securities or equity derivatives under Article 15 and the associated voting rights held by the persons involved. When falling below the threshold of 3%, the notification to that effect may be given without specifying the actual voting proportion;
 - b.
   the trigger event, such as:
   - 1. acquisition,
@@ -353,7 +354,7 @@ The notification contains the following details:
 
 In the following instances, the information in paragraph 1 shall be supplemented with:
 
-- a.[^28]
+- a.[^31]
   in the cases outlined in Article 120 paragraph 3 FinMIA:
   - 1. concerning the notification of the person with full discretionary powers over the exercise of the voting rights: the proportion of voting rights covered by the authorisation to exercise,
   - 2. where the notification is not submitted by the person with full discretionary powers to exercise voting rights, but by the person who directly or indirectly controls the person with full discretionary powers to exercise voting rights (consolidated reporting): a respective reference;
@@ -367,7 +368,7 @@ In the following instances, the information in paragraph 1 shall be supplemented
   - 4. the strike price,
   - 5. the exercise period,
   - 6. the exercise type;
-- e.[^29] for collective investment schemes in accordance with Article 18 paragraph 3: confirmation that the requirements under Article 18 paragraph 5 are met;
+- e.[^32] for collective investment schemes in accordance with Article 18 paragraph 3: confirmation that the requirements under Article 18 paragraph 5 are met;
 - f.
   for transactions under Article 17:
   - 1. the proportion of voting rights, type and number of transferred equity securities or equity derivatives under Article 15 and the associated voting rights,
@@ -484,11 +485,11 @@ Article 12 paragraph 1 applies to persons acting in concert or as an organised g
 
 ###### Art. 36 Transfer of the duty to make an offer to the acquiring person (Art. 135 para. 4, 136 para. 2, 163 FinMIA)
 
-If the person previously entitled to the equity securities was subject to the duty to make an offer for all equity securities on exceeding the threshold of 50 per cent of voting rights pursuant to the transitional regulation of Article 163 FinMIA, this duty passes over to the person acquiring a holding between 33⅓ and 50 per cent of the voting rights, if that person is exempted from the duty to make an offer under Article 136 paragraph 2 FinMIA.
+If the person previously entitled to the equity securities was subject to the duty to make an offer for all equity securities on exceeding the threshold of 50% of voting rights pursuant to the transitional regulation of Article 163 FinMIA, this duty passes over to the person acquiring a holding between 33⅓ and 50% of the voting rights, if that person is exempted from the duty to make an offer under Article 136 paragraph 2 FinMIA.
 
 ###### Art. 37 Resurgence of the duty to make an offer (Art. 135 para. 4 FinMIA)
 
-A person who reduces a holding of 50 per cent or more of the voting rights in a company acquired prior to 1 January 1998 to under 50 per cent must make an offer under Article 135 FinMIA, if the said person's holding subsequently exceeds the threshold of 50 per cent.
+A person who reduces a holding of 50% or more of the voting rights in a company acquired prior to 1 January 1998 to under 50% must make an offer under Article 135 FinMIA, if the said person's holding subsequently exceeds the threshold of 50%.
 
 ###### Art. 38 Duty to make an offer and conditions (Art. 135 paras. 1 and 4, 136 para. 2 FinMIA)
 
@@ -517,7 +518,7 @@ Good cause is particularly present if:
 The duty to make an offer lapses, if:
 
 - a. the threshold is exceeded during a restructuring resulting from a capital reduction immediately followed by a capital increase for the purpose of offsetting a loss;
-- b.[^30] banks or securities firms under FinIA acting independently or as a syndicate acquire equity securities as part of an issue and undertake to sell the number of equity securities exceeding the threshold within three months after exceeding the threshold and the sale actually takes place within this period.
+- b.[^33] banks or securities firms under FinIA acting independently or as a syndicate acquire equity securities as part of an issue and undertake to sell the number of equity securities exceeding the threshold within three months after exceeding the threshold and the sale actually takes place within this period.
 
 <sup>2</sup> The claim to an exception under paragraph 1 or Article 136 paragraph 2 FinMIA has to be notified to the Takeover Board. The Takeover Board shall initiate an administrative procedure within five trading days if it has reason to suspect that the conditions in paragraph 1 are not met.
 
@@ -537,7 +538,7 @@ Further justified cases under Article 136 paragraph 1 FinMIA are particularly th
 
 <sup>3</sup> When granting exceptions conditions may be attached; in particular the acquiring person may be made subject to certain obligations.
 
-<sup>4</sup> The conditions under paragraph 3 transfer to a legal successor who acquires a shareholding exceeding 33⅓ per cent even if the legal successor is exempt from the duty to make an offer under Article 136 paragraph 2 FinMIA.
+<sup>4</sup> The conditions under paragraph 3 transfer to a legal successor who acquires a shareholding exceeding 33⅓% even if the legal successor is exempt from the duty to make an offer under Article 136 paragraph 2 FinMIA.
 
 ## Section 3 Determining the Offer Price
 
@@ -607,9 +608,15 @@ The repeal and amendment of other legislative instruments are regulated in Annex
 
 <sup>4</sup> Until an electronic publishing platform becomes operational in accordance with paragraph 3, the company publishes its disclosure notifications in the Swiss Official Gazette of Commerce and in at least one of the prominent electronic media used for disseminating stock exchange information. The relevant point in time in determining compliance with the deadline under Article 24 paragraph 2 is the communication of the disclosure notification to the electronic media. Such disclosure notification must be sent to the disclosure office at the same time.
 
-###### Art. 50a[^31] Transitional Provision to the Amendment of 26 January 2017
+###### Art. 50a[^34] Transitional Provision to the Amendment of 26 January 2017
 
 The duty to report under Article 10 para. 2 FinMIO-FINMA in its version amended on 26 January 2017 must be met by 31 August 2017.
+
+###### Art.50b[^35] Transitional Provision to the Amendment of 8 December 2022
+
+<sup>1</sup> The reporting duty under Article 3 paragraph 1 letters c and e in the version amended on 8 December 2022 must be met at the latest by 15 months after the Amendment comes into force.
+
+<sup>2</sup> The reporting offices must amend their regulations in accordance with Article 5 paragraph 5 and the technical specifications at the latest by 6 months after the Amendment comes into force and inform the reporting parties about this Amendment.
 
 ###### Art. 51 Commencement
 
@@ -626,19 +633,13 @@ Annex 1
 | Type | Reference interest rate | Settlement currency | Term | Type of settlement currency | Option | Type of nominal value |
 |---|---|---|---|---|---|---|
 | 1. Basis-Swap | EURIBOR | EUR | 28D–50Y | same <br>currency | no | constant or variable |
-| 2. Basis-Swap | LIBOR | GBP | 28D–50Y | same <br>currency | no | constant or variable |
-| 3. Basis-Swap | LIBOR | JPY | 28D–30Y | same <br>currency | no | constant or variable |
-| 4. Basis-Swap | LIBOR | USD | 28D–50Y | same <br>currency | no | constant or variable |
-| 5. Fixed-to-Float | EURIBOR | EUR | 28D–50Y | same <br>currency | no | constant or variable |
-| 6. Fixed-to-Float | LIBOR | GBP | 28D–50Y | same <br>currency | no | constant or variable |
-| 7. Fixed-to-Float | LIBOR | JPY | 28D–30Y | same <br>currency | no | constant or variable |
-| 8. Fixed-to-Float | LIBOR | USD | 28D–50Y | same <br>currency | no | constant or variable |
-| 9. Forward Rate Agreement | EURIBOR | EUR | 3D–3Y | same <br>currency | no | constant or variable |
-| 10. Forward Rate Agreement | LIBOR | GBP | 3D–3Y | same <br>currency | no | constant or variable |
-| 11. Forward Rate Agreement | LIBOR | USD | 3D–3Y | same <br>currency | no | constant or variable |
-| 12. Overnight Index Swap | EONIA | EUR | 7D–3Y | same <br>currency | no | constant or variable |
-| 13. Overnight Index Swap | FedFunds | USD | 7D–3Y | same <br>currency | no | constant or variable |
-| 14. Overnight Index Swap | SONIA | GBP | 7D–3Y | same <br>currency | no | constant or variable |
+| 2. Fixed-to-Float | EURIBOR | EUR | 28D–50Y | same <br>currency | no | constant or variable |
+| 3. Forward Rate Agreement | EURIBOR | EUR | 3D–3Y | same <br>currency | no | constant or variable |
+| 4. Overnight Index Swap | FedFunds | USD | 7D–3Y | same <br>currency | no | constant or variable |
+| 5. Overnight Index Swap | €STR | EUR | 7D–3Y | same <br>currency | no | constant or variable |
+| 6. Overnight Index Swap | SONIA | GBP | 7D–50Y | same <br>currency | no | constant or variable |
+| 7. Overnight Index Swap | SOFR | USD | 7D–3Y | same <br>currency | no | constant or variable |
+| 8. Overnight Index Swap | TONA | JPY | 7D–30Y | same <br>currency | no | constant or variable |
 
 ## II. OTC credit derivatives
 
@@ -655,13 +656,13 @@ Annex 2
 
 I
 
-The FINMA Stock Exchange Ordinance of 25 October 2008[^32] is repealed.
+The FINMA Stock Exchange Ordinance of 25 October 2008[^36] is repealed.
 
 II
 
 The following legislative instruments are amended as follows:
 
-...[^33]
+...[^37]
 
 [^1]: SR 954.1
 [^2]: SR 954.11
@@ -674,25 +675,29 @@ The following legislative instruments are amended as follows:
 [^9]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
 [^10]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
 [^11]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^12]: Term in accordance with Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327). This amendment has been made throughout the text.
-[^13]: Inserted by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^14]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^15]: SR 172.021.2
-[^16]: Amended by No I of the FINMA Ordinance of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
+[^12]: Amended by No I of the FINMA O of 8 Dec. 2022, in force since 1 Feb. 2023 (AS 2022 845).
+[^13]: Amended by No I of the FINMA O of 8 Dec. 2022, in force since 1 Feb. 2023 (AS 2022 845).
+[^14]: Repealed by No I of the FINMA O of 8 Dec. 2022, with effect from 1 Feb. 2023 (AS 2022 845).
+[^15]: Term in accordance with Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327). This amendment has been made throughout the text.
+[^16]: Inserted by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
 [^17]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^18]: SR 950.1
-[^19]: SR 951.31
-[^20]: As most licence holders are companies, gender-neutral terminology is not used in this text.
-[^21]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^22]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^23]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
+[^18]: SR 172.021.2
+[^19]: Amended by No I of the FINMA O of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
+[^20]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
+[^21]: SR 950.1
+[^22]: SR 951.31
+[^23]: As most licence holders are companies, gender-neutral terminology is not used in this text.
 [^24]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^25]: As most issuers are legal entities, gender-neutral terminology is not used in this text.
+[^25]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
 [^26]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^27]: As most offerors are legal entities, gender-neutral terminology is not used in this text.
-[^28]: Amended by No I of the FINMA Ordinance of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
-[^29]: Correction of 26 Nov. 2021 (AS 2021 775).
-[^30]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^31]: Inserted by No I of the FINMA Ordinance of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
-[^32]: [AS 2008 6521, 2011 6285, 2013 1117]
-[^33]: The amendments may be consulted under AS 2015 5509.
+[^27]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
+[^28]: As most issuers are legal entities, gender-neutral terminology is not used in this text.
+[^29]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
+[^30]: As most offerors are legal entities, gender-neutral terminology is not used in this text.
+[^31]: Amended by No I of the FINMA O of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
+[^32]: Correction of 26 Nov. 2021 (AS 2021 775).
+[^33]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
+[^34]: Inserted by No I of the FINMA O of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
+[^35]: Inserted by No I of the FINMA O of 8 Dec. 2022, in force since 1 Feb. 2023 (AS 2022 845).
+[^36]: [AS 2008 6521; 2011 6285; 2013 1117]
+[^37]: The amendments may be consulted under AS 2015 5509.
