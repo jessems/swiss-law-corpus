@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Gemeinsames Übereinkommen vom 5. September 1997 über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle"
 lang: "de"
-version: "2020-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20200526/de/xml/fedlex-data-admin-ch-eli-cc-2005-12-20200526-de-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2005-12-20230201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **2005** 33; BBl **1999**4409
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Gemeinsames Übereinkommen <br>über die Sicherheit der Behandlung abgebrannter <br>Brennelemente und über die Sicherheit der Behandlung <br>radioaktiver Abfälle
 
@@ -21,7 +21,7 @@ Abgeschlossen in Wien am 5. September 1997
 
 Von der Bundesversammlung genehmigt am 14. Dezember 1999[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 5. April 2000 <br>In Kraft getreten für die Schweiz am 18. Juni 2001
 
-(Stand am 26. Mai 2020)
+(Stand am 1. Februar 2023)
 
 *Präambel*
 
@@ -504,16 +504,16 @@ Geschehen zu Wien, am 5. September 1997.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Mai 2020
+Geltungsbereich am 1. Februar 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 29. Juni | 2011 B | 27. September | 2011 |
 | Argentinien | 14. November | 2000 | 18. Juni | 2001 |
 | Armenien | 22. Mai | 2013 B | 20. August | 2013 |
-| Australien | 5. Oktober | 2003 | 3. November | 2003 |
+| Australien | 5. August | 2003 | 3. November | 2003 |
 | Belarus | 26. November | 2002 | 24. Februar | 2003 |
-| Belgien | 5. November | 2002 | 4. Dezember | 2002 |
+| Belgien | 5. September | 2002 | 4. Dezember | 2002 |
 | Benin | 18. September | 2019 B | 17. Dezember | 2019 |
 | Bolivien | 16. September | 2019 B | 15. Dezember | 2019 |
 | Bosnien und Herzegowina | 2. August | 2012 B | 31. Oktober | 2012 |
@@ -523,6 +523,7 @@ Geltungsbereich am 26. Mai 2020
 | Chile | 26. September | 2011 B | 25. Dezember | 2011 |
 | China* <sup>a</sup> | 13. September | 2006 B | 12. Dezember | 2006 |
 | Dänemark <sup>b</sup> | 3. September | 1999 | 18. Juni | 2001 |
+| Grönland | 15. Dezember | 2016 | 15. Dezember | 2016 |
 | Deutschland | 13. Oktober | 1998 | 18. Juni | 2001 |
 | Eritrea* | 13. März | 2020 B | 11. Juni | 2020 |
 | Estland | 3. Februar | 2006 | 4. Mai | 2006 |
@@ -538,10 +539,11 @@ Geltungsbereich am 26. Mai 2020
 | Island | 27. Januar | 2006 B | 27. April | 2006 |
 | Italien | 8. Februar | 2006 | 9. Mai | 2006 |
 | Japan* | 26. August | 2003 B | 24. November | 2003 |
-| Jordanien | 15. April | 2016 B | 17. Juli | 2016 |
+| Jordanien | 15. April | 2016 B | 14. Juli | 2016 |
 | Kanada | 7. Mai | 1998 | 18. Juni | 2001 |
 | Kasachstan | 10. März | 2010 | 8. Juni | 2010 |
 | Kirgisistan | 18. Dezember | 2006 B | 18. März | 2007 |
+| Kongo (Kinshasa) | 15. März | 2021 B | 13. Juni | 2021 |
 | Korea (Süd-) | 16. November | 2002 | 15. Dezember | 2002 |
 | Kroatien | 10. Mai | 1999 | 18. Juni | 2001 |
 | Kuba | 3. Juli | 2017 B | 1. Oktober | 2017 |
@@ -550,6 +552,7 @@ Geltungsbereich am 26. Mai 2020
 | Litauen | 16. März | 2004 | 14. Juni | 2004 |
 | Luxemburg | 21. August | 2001 | 19. November | 2001 |
 | Madagaskar | 3. März | 2017 B | 1. Juni | 2017 |
+| Malawi | 11. Februar | 2022 B | 12. Mai | 2022 |
 | Malta | 16. September | 2013 B | 15. Dezember | 2013 |
 | Marokko | 23. Juli | 1999 | 18. Juni | 2001 |
 | Mauretanien | 19. September | 2011 B | 18. Dezember | 2011 |
@@ -568,6 +571,7 @@ Geltungsbereich am 26. Mai 2020
 | Peru | 8. Februar | 2016 | 8. Mai | 2016 |
 | Polen | 5. Mai | 2000 | 18. Juni | 2001 |
 | Portugal | 15. Mai | 2009 B | 13. August | 2009 |
+| Ruanda | 23. September | 2021 B | 22. Dezember | 2021 |
 | Rumänien | 6. September | 1999 | 18. Juni | 2001 |
 | Russland | 19. Januar | 2006 | 19. April | 2006 |
 | Saudi-Arabien | 19. September | 2011 B | 18. Dezember | 2011 |
@@ -575,17 +579,19 @@ Geltungsbereich am 26. Mai 2020
 | Schweiz | 5. April | 2000 | 18. Juni | 2001 |
 | Senegal | 24. Dezember | 2008 B | 24. März | 2009 |
 | Serbien | 18. Dezember | 2017 B | 18. März | 2018 |
+| Simbabwe | 20. September | 2021 B | 19. Dezember | 2021 |
 | Slowakei | 6. Oktober | 1998 | 18. Juni | 2001 |
 | Slowenien | 25. Februar | 1999 | 18. Juni | 2001 |
 | Spanien | 11. Mai | 1999 | 18. Juni | 2001 |
 | Südafrika | 15. November | 2006 B | 13. Februar | 2007 |
 | Tadschikistan | 12. Dezember | 2007 B | 11. März | 2008 |
+| Syrien | 25. November | 2021 B | 23. Februar | 2022 |
 | Thailand | 3. Juli | 2018 B | 1. Oktober | 2018 |
 | Tschechische Republik | 25. März | 1999 | 18. Juni | 2001 |
 | Ukraine | 24. Juli | 2000 | 18. Juni | 2001 |
 | Ungarn | 2. Juni | 1998 | 18. Juni | 2001 |
 | Uruguay | 28. Dezember | 2005 B | 28. März | 2006 |
-| Usbekistan | 19. Juli | 2009 B | 19. April | 2009 |
+| Usbekistan | 19. Januar | 2009 B | 19. April | 2009 |
 | Vereinigte Arabische Emirate | 31. Juli | 2009 B | 29. Oktober | 2009 |
 | Vereinigte Staaten | 15. April | 2003 | 14. Juli | 2003 |
 | Vereinigtes Königreich | 12. März | 2001 | 18. Juni | 2001 |
@@ -594,8 +600,8 @@ Geltungsbereich am 26. Mai 2020
 | * Vorbehalte und Erklärungen. |  |  |  |  |
 | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereinkommen gilt nicht für die Besondere Verwaltungsregion (SAR) Macau der Volksrepublik China |  |  |  |  |
-| <sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
-| <sup>c</sup>Für das Königreich in Europa. |  |  |  |  |
+| <sup>b</sup> Das Übereinkommen gilt nicht für die Färöer. |  |  |  |  |
+| <sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Zwischen Deutschland, Österreich und der Schweiz abgestimmte Übersetzung auf der Basis des englischen und des französischen Originaltextes.
 [^2]: AS 2005 31

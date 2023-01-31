@@ -4,14 +4,14 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convenzione comune del 5 settembre 1997 sulla sicurezza dello smaltimento di combustibile esaurito e sulla sicurezza dello smaltimento di rifiuti radioattivi"
 lang: "it"
-version: "2020-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20200526/it/xml/fedlex-data-admin-ch-eli-cc-2005-12-20200526-it-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2005-12-20230201-it-xml-2.xml"
 format: "akn"
 ---
 
 0.732.11
 
-RU **2005** 33; FF **1999** 3788
+<sup></sup>RU **2005** 33; FF **1999** 3788
 
 Traduzione
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 5 aprile 2000
 
 Entrata in vigore per la Svizzera il 18 giugno 2001
 
-(Stato 26 maggio 2020)
+(Stato 1° febbraio 2023)
 
 *Preambolo*
 
@@ -531,18 +531,18 @@ Fatto a Vienna il 5 settembre 1997.
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 26 maggio 2020
+Campo d’applicazione il 1° febbraio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 29 giugno | 2011 A | 27 settembre | 2011 |
 | Arabia Saudita | 19 settembre | 2011 A | 18 dicembre | 2011 |
 | Argentina | 14 novembre | 2000 | 18 giugno | 2001 |
 | Armenia | 22 maggio | 2013 A | 20 agosto | 2013 |
-| Australia | 5 ottobre | 2003 | 3 novembre | 2003 |
+| Australia | 5 agosto | 2003 | 3 novembre | 2003 |
 | Austria | 13 giugno | 2001 | 11 settembre | 2001 |
 | Belarus | 26 novembre | 2002 | 24 febbraio | 2003 |
-| Belgio | 5 novembre | 2002 | 4 dicembre | 2002 |
+| Belgio | 5 settembre | 2002 | 4 dicembre | 2002 |
 | Benin | 18 settembre | 2019 A | 17 dicembre | 2019 |
 | Bolivia | 16 settembre | 2019 A | 15 dicembre | 2019 |
 | Bosnia ed Erzegovina | 2 agosto | 2012 A | 31 ottobre | 2012 |
@@ -555,10 +555,12 @@ Campo d’applicazione il 26 maggio 2020
 | Cina<sup>*</sup> <sup>a</sup> | 13 settembre | 2006 A | 12 dicembre | 2006 |
 | Cipro | 21 ottobre | 2009 A | 19 gennaio | 2010 |
 | Comunità Europea dell’Energia<br> Atomica (CEEA/EURATOM)<sup>*</sup> | 4 ottobre | 2005 A | 2 gennaio | 2006 |
+| Congo (Kinshasa) | 15 marzo | 2021 A | 13 giugno | 2021 |
 | Corea (Sud) | 16 novembre | 2002 | 15 dicembre | 2002 |
 | Croazia | 10 maggio | 1999 | 18 giugno | 2001 |
 | Cuba | 3 luglio | 2017 A | 1° ottobre | 2017 |
 | Danimarca<sup>* b</sup> | 3 settembre | 1999 | 18 giugno | 2001 |
+| Groenlandia | 15 dicembre | 2016 | 15 dicembre | 2016 |
 | Emirati Arabi Uniti | 31 luglio | 2009 A | 29 ottobre | 2009 |
 | Eritrea* | 13 marzo | 2020 A | 11 giugno | 2020 |
 | Estonia | 3 febbraio | 2006 | 4 maggio | 2006 |
@@ -569,7 +571,7 @@ Campo d’applicazione il 26 maggio 2020
 | Germania | 13 ottobre | 1998 | 18 giugno | 2001 |
 | Ghana | 1° giugno | 2011 A | 30 agosto | 2011 |
 | Giappone<sup>*</sup> | 26 agosto | 2003 A | 24 novembre | 2003 |
-| Giordania | 15 aprile | 2016 A | 17 luglio | 2016 |
+| Giordania | 15 aprile | 2016 A | 14 luglio | 2016 |
 | Grecia | 18 luglio | 2000 | 18 giugno | 2001 |
 | Indonesia | 1° aprile | 2011 | 30 giugno | 2011 |
 | Irlanda | 20 marzo | 2001 | 18 giugno | 2001 |
@@ -583,6 +585,7 @@ Campo d’applicazione il 26 maggio 2020
 | Lussemburgo | 21 agosto | 2001 | 19 novembre | 2001 |
 | Macedonia del Nord | 31 dicembre | 2009 A | 31 marzo | 2010 |
 | Madagascar | 3 marzo | 2017 A | 1° giugno | 2017 |
+| Malawi | 11 febbraio | 2022 A | 12 maggio | 2022 |
 | Malta | 16 settembre | 2013 A | 15 dicembre | 2013 |
 | Marocco | 23 luglio | 1999 | 18 giugno | 2001 |
 | Mauritania | 19 settembre | 2011 A | 18 dicembre | 2011 |
@@ -601,9 +604,11 @@ Campo d’applicazione il 26 maggio 2020
 | Portogallo | 15 maggio | 2009 A | 13 agosto | 2009 |
 | Regno Unito | 12 marzo | 2001 | 18 giugno | 2001 |
 | Romania | 6 settembre | 1999 | 18 giugno | 2001 |
+| Ruanda | 23 settembre | 2021 A | 22 dicembre | 2021 |
 | Russia | 19 gennaio | 2006 | 19 aprile | 2006 |
 | Senegal | 24 dicembre | 2008 A | 24 marzo | 2009 |
 | Serbia | 18 dicembre | 2017 A | 18 marzo | 2018 |
+| Siria | 25 novembre | 2021 A | 23 febbraio | 2022 |
 | Slovacchia | 6 ottobre | 1998 | 18 giugno | 2001 |
 | Slovenia | 25 febbraio | 1999 | 18 giugno | 2001 |
 | Spagna | 11 maggio | 1999 | 18 giugno | 2001 |
@@ -616,12 +621,13 @@ Campo d’applicazione il 26 maggio 2020
 | Ucraina | 24 luglio | 2000 | 18 giugno | 2001 |
 | Ungheria | 2 giugno | 1998 | 18 giugno | 2001 |
 | Uruguay | 28 dicembre | 2005 A | 28 marzo | 2006 |
-| Uzbekistan | 19 luglio | 2009 A | 19 aprile | 2009 |
+| Uzbekistan | 19 gennaio | 2009 A | 19 aprile | 2009 |
 | Vietnam | 9 ottobre | 2013 A | 7 gennaio | 2014 |
+| Zimbabwe | 20 settembre | 2021 A | 19 dicembre | 2021 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Non vale per la Regione amministrativa speciale (RAS) Macao della Repubblica Popolare Cinese. |  |  |  |  |
-| <sup>b</sup>Non vale per le Isole Färöer e la Groenlandia. |  |  |  |  |
-| <sup>c</sup>Per il Regno in Europa. |  |  |  |  |
+| <sup>b</sup> La Conv. non si applica alle Isole Faroe. |  |  |  |  |
+| <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2005 31
 [^2]: RS 0.732.020

@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convention commune du 5 septembre 1997 sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs"
 lang: "fr"
-version: "2020-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20200526/fr/xml/fedlex-data-admin-ch-eli-cc-2005-12-20200526-fr-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-12-20230201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 5 avril 2000
 
 Entrée en vigueur pour la Suisse le 18 juin 2001
 
-(Etat le 26 mai 2020)
+(État le 1<sup>er</sup> février 2023)
 
 *Préambule*
 
@@ -531,7 +531,11 @@ Fait à Vienne, le 5 septembre 1997.
 
 (Suivent les signatures)
 
-Champ d’application le 26 mai 2020
+Champ d’application le 1
+
+er
+
+février 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -541,10 +545,10 @@ Champ d’application le 26 mai 2020
 | Arabie Saoudite | 19 septembre | 2011 A | 18 décembre | 2011 |
 | Argentine | 14 novembre | 2000 | 18 juin | 2001 |
 | Arménie | 22 mai | 2013 A | 20 août | 2013 |
-| Australie | 5 octobre | 2003 | 3 novembre | 2003 |
+| Australie | 5 août | 2003 | 3 novembre | 2003 |
 | Autriche | 13 juin | 2001 | 11 septembre | 2001 |
 | Bélarus | 26 novembre | 2002 | 24 février | 2003 |
-| Belgique | 5 novembre | 2002 | 4 décembre | 2002 |
+| Belgique | 5 septembre | 2002 | 4 décembre | 2002 |
 | Bénin | 18 septembre | 2019 A | 17 décembre | 2019 |
 | Bolivie | 16 septembre | 2019 A | 15 décembre | 2019 |
 | Bosnie et Herzégovine | 2 août | 2012 A | 31 octobre | 2012 |
@@ -555,11 +559,13 @@ Champ d’application le 26 mai 2020
 | Chili | 26 septembre | 2011 A | 25 décembre | 2011 |
 | Chine<sup>*</sup> <sup>a</sup> | 13 septembre | 2006 A | 12 décembre | 2006 |
 | Chypre | 21 octobre | 2009 A | 19 janvier | 2010 |
-| Communauté européenne de l’énergie atomique (CEEA/EURATOM)<sup>*</sup> | 4 octobre | 2005 A | 2 janvier | 2006 |
+| Communauté européenne de<br> l’énergie atomique<br> (CEEA/EURATOM)<sup>*</sup> | 4 octobre | 2005 A | 2 janvier | 2006 |
+| Congo (Kinshasa) | 15 mars | 2021 A | 13 juin | 2021 |
 | Corée (Sud) | 16 novembre | 2002 | 15 décembre | 2002 |
 | Croatie | 10 mai | 1999 | 18 juin | 2001 |
 | Cuba | 3 juillet | 2017 A | 1<sup>er</sup> octobre | 2017 |
 | Danemark <sup>b</sup> | 3 septembre | 1999 | 18 juin | 2001 |
+| Groenland | 15 décembre | 2016 | 15 décembre | 2016 |
 | Émirats arabes unis | 31 juillet | 2009 A | 29 octobre | 2009 |
 | Érythrée<sup>*</sup> | 13 mars | 2020 A | 11 juin | 2020 |
 | Espagne | 11 mai | 1999 | 18 juin | 2001 |
@@ -577,7 +583,7 @@ Champ d’application le 26 mai 2020
 | Islande | 27 janvier | 2006 A | 27 avril | 2006 |
 | Italie | 8 février | 2006 | 9 mai | 2006 |
 | Japon<sup>*</sup> | 26 août | 2003 A | 24 novembre | 2003 |
-| Jordanie | 15 avril | 2016 A | 17 juillet | 2016 |
+| Jordanie | 15 avril | 2016 A | 14 juillet | 2016 |
 | Kazakhstan | 10 mars | 2010 | 8 juin | 2010 |
 | Kirghizistan | 18 décembre | 2006 A | 18 mars | 2007 |
 | Lesotho | 26 septembre | 2016 A | 25 décembre | 2016 |
@@ -586,6 +592,7 @@ Champ d’application le 26 mai 2020
 | Luxembourg | 21 août | 2001 | 19 novembre | 2001 |
 | Macédoine du Nord | 31 décembre | 2009 A | 31 mars | 2010 |
 | Madagascar | 3 mars | 2017 A | 1<sup>er</sup> juin | 2017 |
+| Malawi | 11 février | 2022 A | 12 mai | 2022 |
 | Malte | 16 septembre | 2013 A | 15 décembre | 2013 |
 | Maroc | 23 juillet | 1999 | 18 juin | 2001 |
 | Maurice | 15 avril | 2013 A | 14 juillet | 2013 |
@@ -597,7 +604,7 @@ Champ d’application le 26 mai 2020
 | Nigéria | 4 avril | 2007 A | 3 juillet | 2007 |
 | Norvège | 12 janvier | 1998 | 18 juin | 2001 |
 | Oman | 28 mai | 2013 A | 26 août | 2013 |
-| Ouzbékistan | 19 juillet | 2009 A | 19 avril | 2009 |
+| Ouzbékistan | 19 janvier | 2009 A | 19 avril | 2009 |
 | Paraguay | 16 août | 2018 A | 14 novembre | 2018 |
 | Pays-Bas <sup>c</sup> | 26 avril | 2000 | 18 juin | 2001 |
 | Pérou | 8 février | 2016 | 8 mai | 2016 |
@@ -607,18 +614,21 @@ Champ d’application le 26 mai 2020
 | Roumanie | 6 septembre | 1999 | 18 juin | 2001 |
 | Royaume-Uni | 12 mars | 2001 | 18 juin | 2001 |
 | Russie | 19 janvier | 2006 | 19 avril | 2006 |
+| Rwanda | 23 septembre | 2021 A | 22 décembre | 2021 |
 | Sénégal | 24 décembre | 2008 A | 24 mars | 2009 |
 | Serbie | 18 décembre | 2017 A | 18 mars | 2018 |
 | Slovaquie | 6 octobre | 1998 | 18 juin | 2001 |
 | Slovénie | 25 février | 1999 | 18 juin | 2001 |
 | Suède | 29 juillet | 1999 | 18 juin | 2001 |
 | Suisse | 5 avril | 2000 | 18 juin | 2001 |
+| Syrie | 25 novembre | 2021 A | 23 février | 2022 |
 | Tadjikistan | 12 décembre | 2007 A | 11 mars | 2008 |
 | Thaïlande | 3 juillet | 2018 A | 1<sup>er</sup> octobre | 2018 |
 | Ukraine | 24 juillet | 2000 | 18 juin | 2001 |
 | Uruguay | 28 décembre | 2005 A | 28 mars | 2006 |
 | Vietnam | 9 octobre | 2013 A | 7 janvier | 2014 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s'applique pas à la Région administrative spéciale (RAS) Macao de la République populaire de Chine.<sup>b</sup>La Convention ne s’applique pas aux îles Féroé et au Groenland.<sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| Zimbabwe | 20 septembre | 2021 A | 19 décembre | 2021 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s'applique pas à la Région administrative spéciale (RAS) Macao de la République populaire de Chine.<sup>b</sup> La Convention ne s’applique pas aux îles Féroé.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2005 31
 [^2]: RS 0.732.020
