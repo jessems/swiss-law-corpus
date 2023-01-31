@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.110"
 title: "Aufnahmereglement der Mittelschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189620/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17024"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 215.110
 
 Aufnahmereglement der Mittelschulen*
-vom 25. Juni 2011 (Stand 1. August 2020)
+vom 25. Juni 2011 (Stand 1. Februar 2023)
 
 Der Erziehungsrat des Kantons St.Gallen
 erlässt
@@ -30,7 +30,7 @@ Inhalt
 
 Dieser Erlass regelt:
 a)* die Aufnahme in die erste Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule;
-b)* den Übertritt in eine höhere Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule.
+b)* den Übertritt in eine andere Klasse des Gymnasiums, der Wirtschaftsmittelschule, der Informatikmittelschule oder der Fachmittelschule.
 1
 
 Art. 2
@@ -101,8 +101,7 @@ und höchstens das 17. Altersjahr erfüllt hat. Für die Aufnahme in das Schwerp
 während der Oberstufe vorausgesetzt. Für die Aufnahme in das Schwerpunktfach Latein wird der Besuch von wenigstens drei Semestern Lateinunterricht
 während der Oberstufe vorausgesetzt;
 b)* in die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule die dritte Klasse der Oberstufe der Volksschule absolviert und
-höchstens das 18. Altersjahr erfüllt hat. Für die Aufnahme in das Schwerpunktfach Musik wird der Besuch von fünf Semestern Instrumentalunterricht
-während der Oberstufe vorausgesetzt.
+höchstens das 18. Altersjahr erfüllt hat.
 1
 
 Für die Aufnahme oder den Übertritt in ein höheres Schuljahr gilt das entsprechend höhere Altersjahr.
@@ -521,7 +520,7 @@ Der Wechsel kann von der Rektorin oder dem Rektor abgelehnt werden, wenn
 die Bildung ausgeglichener Klassen beeinträchtigt wird.
 2
 
-III. Übertritt in eine höhere Klasse
+III. Übertritt*
 Art. 31
 
 (3.)
@@ -534,11 +533,16 @@ gleichen Ausbildungsgang einer anderen staatlichen st.gallischen Mittelschule
 ausgeglichener Klassen nicht beeinträchtigt wird.
 1
 
-Wer ein staatliches st.gallisches Gymnasium besucht, wird auf Gesuch hin von
-der Rektorin oder dem Rektor in die geeignete Klasse der Wirtschaftsmittelschule,
-der Informatikmittelschule oder der Fachmittelschule eingeteilt. Die Aufnahme
-erfolgt auf eine Probezeit von einem Semester.*
+Wer eine staatliche st.gallische Mittelschule besucht, kann in begründeten Fällen
+auf Gesuch hin in die geeignete Klasse eines anderen Ausbildungsgangs einer
+staatlichen st.gallischen Mittelschule eingeteilt werden. Die Aufnahme erfolgt auf
+eine Probezeit von einem Semester.*
 2
+
+Zuständig für die Beurteilung des Gesuchs nach Abs. 2 dieser Bestimmung ist
+die Rektorin oder der Rektor derjenigen staatlichen st.gallischen Mittelschule, an
+die der Übertritt erfolgen soll.*
+2bis
 
 3
 
@@ -646,10 +650,12 @@ Erlass
 Erlasstitel
 Art. 1, Abs. 1, a)
 Art. 1, Abs. 1, b)
+Art. 1, Abs. 1, b)
 Art. 3
 Art. 3, Abs. 3
 Art. 3, Abs. 3, b)
 Art. 4, Abs. 1, b)
+Art. 5, Abs. 1, b)
 Art. 5, Abs. 1, b)
 Art. 9a
 Art. 10, Abs. 1, a)
@@ -677,12 +683,15 @@ Art. 29, Abs. 1, a)
 Art. 29, Abs. 1, b)
 Art. 29, Abs. 2
 Art. 29, Abs. 3
+Gliederungstitel 3.
 Art. 31, Abs. 2
 
 12
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -718,17 +727,20 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 
 nGS-Fundstelle
 46–104
 2020-041
 2017-003
 2017-003
+2022-068
 47–71
 2017-003
 2017-003
 2017-003
 2017-003
+2022-068
 2017-003
 2020-041
 2020-041
@@ -748,11 +760,13 @@ Erlassdatum
 18.03.2020
 17.10.2016
 17.10.2016
+16.11.2022
 15.02.2012
 17.10.2016
 17.10.2016
 17.10.2016
 17.10.2016
+16.11.2022
 17.10.2016
 18.03.2020
 18.03.2020
@@ -772,11 +786,13 @@ Vollzugsbeginn
 01.08.2020
 01.08.2016
 01.08.2016
+01.02.2023
 keine Angabe
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.02.2023
 01.08.2016
 01.08.2020
 01.08.2020
@@ -804,6 +820,7 @@ keine Angabe
 2014-048
 2014-048
 2014-048
+2022-068
 2017-003
 
 17.10.2016
@@ -819,6 +836,7 @@ keine Angabe
 14.03.2014
 14.03.2014
 14.03.2014
+16.11.2022
 17.10.2016
 
 01.08.2016
@@ -834,9 +852,28 @@ keine Angabe
 01.04.2014
 01.04.2014
 01.04.2014
+01.02.2023
 01.08.2016
 
 215.110
+Bestimmung
+Art. 31, Abs. 2
+Art. 31, Abs. 2bis
+
+Änderungstyp
+geändert
+eingefügt
+
+nGS-Fundstelle
+2022-068
+2022-068
+
+Erlassdatum Vollzugsbeginn
+16.11.2022
+01.02.2023
+16.11.2022
+01.02.2023
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 25.06.2011
@@ -1032,3 +1069,41 @@ nGS-Fundstelle
 2020-041
 
 13
+
+215.110
+Erlassdatum
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+16.11.2022
+
+14
+
+Vollzugsbeginn
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+
+Bestimmung
+Art. 1, Abs. 1, b)
+Art. 5, Abs. 1, b)
+Gliederungstitel 3.
+Art. 31, Abs. 2
+Art. 31, Abs. 2bis
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2022-068
+2022-068
+2022-068
+2022-068
+2022-068
