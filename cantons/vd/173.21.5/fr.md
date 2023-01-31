@@ -1,48 +1,40 @@
 ---
 jurisdiction: "VD"
 number: "173.21.5"
-title: "ARRÊTÉ fixant le nombre de procureurs généraux adjoints et le nombre de procureurs, ainsi que le découpage territorial du Ministère public"
+title: "RÈGLEMENT sur les frais de procédure pour le Ministère public en matière administrative"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/183271/fr"
+version: "2023-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.21.5?id=9078e4e1-3bf0-4ef9-b45e-283ce7bcec13"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24247"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2011 (Actuelle)
-Document généré le : 23.02.2020
+RÈGLEMENT
 
-ARRÊTÉ
-173.21.5
-fixant le nombre de procureurs généraux adjoints et le nombre
-de procureurs, ainsi que le découpage territorial du Ministère
-public
-(AMPu)
-du 19 mai 2010
-LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu le préavis du Département de l'intérieur
+sur les frais de procédure pour le Ministère public en matière administrative
 
-arrête
-Art. 1
-1 Le Ministère public est composé du procureur général, de deux procureurs généraux adjoints
+(RFPMPu)
 
-et 44.6 équivalents plein temps de procureurs.
+du 1 janvier 2023
 
-Art. 2
-1 Le Ministère public est composé d'un Ministère public central et de quatre ministères publics
+LE COLLÈGE DES PROCUREURS
 
-d'arrondissement.
+vu l'article 23, alinéa 1<sup>bis</sup> de la loi sur le Ministère public du 19 mai 2009 (LMPu)[^1]
 
-2 Les arrondissements du Ministère public correspondent aux arrondissements judiciaires, tels que
+vu les articles 4 et 45 de la loi sur la procédure administrative du 28 octobre 2008 (LPA-VD)[^2]
 
-fixés dans l'arrêté sur les arrondissements judiciaires et le siège des tribunaux d'arrondissement [A] .
-[A] Arrêté du 10.04.2000 sur les arrondissements judiciaires et le siège des tribunaux
+édicte
 
-d'arrondissement (BLV 173.01.2)
+###### Art. 1 Principes
 
-Art. 3
-1 Le Département de l'intérieur est chargé de l'exécution du présent arrêté qui entre en vigueur le 1er
+<sup>1</sup> L'instruction et le jugement des causes dans lesquelles le Ministère public agit en tant qu'autorité administrative donne lieu à la perception d'un émolument et au recouvrement des frais qu'ils ont occasionnés.
 
-janvier 2011.
+<sup>2</sup> Il est fait application par analogie du Tarif des frais judiciaires et des dépens en matière administrative du 28 avril 2015 (TFJDA)[^3].
 
-1
+###### Art. 2 Entrée en vigueur
+
+<sup>1</sup> Le Collège des procureurs est chargé de l'exécution du présent règlement qui entre en vigueur le 1<sup>er</sup> février 2023.
+
+[^1]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+[^2]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^3]: Tarif du 28.04.2015 des frais judiciaires et des dépens en matière administrative (BLV 173.36.5.1)
