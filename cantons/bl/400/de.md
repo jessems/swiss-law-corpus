@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224350/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 400
 
 Raumplanungs- und Baugesetz (RBG)
-Vom 8. Januar 1998 (Stand 1. Januar 2023)
+Vom 8. Januar 1998 (Stand 1. Februar 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1, § 116 und § 119 der Verfassung des Kantons BaselLandschaft vom 17. Mai 19841),
 beschliesst:2)
@@ -1946,8 +1946,7 @@ Abstellplätze
 1
 Die Erstellung, der Umbau und die Zweckänderung von Bauten und Anlagen,
 für die ein Abstellplatzbedarf für Motorfahrzeuge und Fahrräder besteht, dürfen
-nur bewilligt werden, wenn eine bestimmte Anzahl Abstellplätze ausgewiesen
-wird.
+nur bewilligt werden, wenn eine bestimmte Anzahl Abstellplätze (Mindestabstellplatzbedarf) ausgewiesen wird. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1963,11 +1962,14 @@ Nähe liegen.
 Die Abstellplätze auf fremdem Boden sind durch Dienstbarkeiten grundbuchlich zu sichern. Diese können nur mit Zustimmung der Baubewilligungsbehörde
 gelöscht werden.
 4
-Der Regierungsrat legt in der Verordnung den Normalabstellplatzbedarf fest
-und bestimmt, in welchen Fällen die Anzahl der Abstellplätze beschränkt werden kann.
+Der Regierungsrat regelt in der Verordnung, wie der Mindestabstellplatzbedarf ermittelt wird. *
 5
-Die Bau- und Umweltschutzdirektion legt nach Anhören der Gemeinde Reduktionsfaktoren fest, wobei insbesondere die Qualität der Erschliessung durch
-den öffentlichen Verkehr berücksichtigt wird.
+Die Gemeinden können in einem Reglement den Abstellplatzbedarf selber regeln. Sie nehmen eine Abstimmung von Siedlung und Verkehr vor. Diese geht
+dem vom Regierungsrat geregelten Mindestabstellplatzbedarf gemäss Abs. 4
+vor. *
+6
+Der Regierungsrat regelt die Genehmigungsvoraussetzungen für Reglemente
+gemäss Abs. 5. *
 2
 
 § 107
@@ -1997,7 +1999,6 @@ Erdgeschoss, bei solchen mit Erschliessung durch Lift zum Teil auch in den
 Obergeschossen, so zu erstellen, dass eine Anpassung an die Bedürfnisse Behinderter möglich ist. Die Zugänge zu den Wohnungen und Nebenräumen sowie Aussenanlagen sind hindernisfrei (rollstuhlgängig) zu gestalten. In schwierigen topographischen Verhältnissen können Ausnahmen gestattet werden.
 3
 Für Bauten, die Arbeitsplätze enthalten, gilt Abs. 2 sinngemäss.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -3631,6 +3632,56 @@ Inhalt geändert
 
 GS 2022.049
 
+02.06.2022
+
+01.02.2023
+
+§ 106 Abs. 1
+
+geändert
+
+GS 2023.010
+
+02.06.2022
+
+01.02.2023
+
+§ 106 Abs. 4
+
+geändert
+
+GS 2023.010
+
+02.06.2022
+
+01.02.2023
+
+§ 106 Abs. 5
+
+geändert
+
+GS 2023.010
+
+02.06.2022
+
+01.02.2023
+
+§ 106 Abs. 6
+
+eingefügt
+
+GS 2023.010
+
+02.06.2022
+
+01.02.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.010
+
 30.06.2022
 
 01.01.2023
@@ -4217,6 +4268,46 @@ eingefügt
 
 GS 2015.040
 
+§ 106 Abs. 1
+
+02.06.2022
+
+01.02.2023
+
+geändert
+
+GS 2023.010
+
+§ 106 Abs. 4
+
+02.06.2022
+
+01.02.2023
+
+geändert
+
+GS 2023.010
+
+§ 106 Abs. 5
+
+02.06.2022
+
+01.02.2023
+
+geändert
+
+GS 2023.010
+
+§ 106 Abs. 6
+
+02.06.2022
+
+01.02.2023
+
+eingefügt
+
+GS 2023.010
+
 § 109a
 
 15.12.2021
@@ -4437,6 +4528,23 @@ Name und Inhalt geändert
 
 GS 2014.105
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+59
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 18.09.2014
@@ -4477,23 +4585,6 @@ Inhalt geändert
 
 GS 2017.043
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-59
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang 1
 
 30.11.2017
@@ -4533,6 +4624,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2022.049
+
+Anhang 1
+
+02.06.2022
+
+01.02.2023
+
+Inhalt geändert
+
+GS 2023.010
 
 Anhang 1
 
@@ -4591,6 +4692,10 @@ GS-Nr.
 
 In Kraft seit Bemerkungen
 
+02.06.2022 2023.010
+
+01.02.2023 2016/405, Gemeindeautonomie bei der Parkplatzerstellungspflicht
+
 30.06.2022 2022.088
 
 01.01.2023 2022/198, Publikationsgesetz für den Kanton
@@ -4646,17 +4751,17 @@ Wahl-/Abstimmungsplakaten
 
 01.01.2015 2013/139, Anpassung RBG an IVHB
 
-27.06.2013
-
-01.10.2013 2013/019, Ausscheidung Gewässerraum
-
-38.257
-
 und
 
 1/2
 
 Vademecum SGS 400
+
+27.06.2013
+
+38.257
+
+01.10.2013 2013/019, Ausscheidung Gewässerraum
 
 27.06.2013
 
