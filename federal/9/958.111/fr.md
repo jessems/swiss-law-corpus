@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordonnance du 3 décembre 2015 de l'Autorité fédérale de surveillance des marchés financiers sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance de la FINMA sur l'infrastructure des marchés financiers, OIMF-FINMA)"
 short: "OIMF-FINMA"
 lang: "fr"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20211126/fr/xml/fedlex-data-admin-ch-eli-cc-2015-855-20211126-fr-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-855-20230201-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>de l’Autorité fédérale de surveillance des marchés financier
 
 (Ordonnance de la FINMA sur l’infrastructure des marchés financiers, OIMF-FINMA)
 
-du 3 décembre 2015 (Etat le 26 novembre 2021)
+du 3 décembre 2015 (État le 1<sup>er</sup> février 2023)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
@@ -67,17 +67,17 @@ La déclaration doit contenir les informations suivantes:
 
 - a.[^10] l’identité de la maison de titres soumise à l’obligation de déclarer les transactions selon la LEFin ou du participant admis sur une plate-forme de négociation;
 - b. le type de transaction (achat ou vente);
-- c. la désignation exacte des valeurs mobilières ou des dérivés négociés;
+- c.[^11] la désignation exacte des valeurs mobilières ou des dérivés négociés, ainsi que, pour les dérivés, la désignation des valeurs de leurs sous-jacents de même que d’autres caractéristiques déterminantes des dérivés, telles que la classification des dérivés;
 - d. la taille de la transaction, notamment: la valeur nominale pour les obligations, le nombre de pièces ou de contrats pour les autres valeurs mobilières et dérivés;
-- e. le cours;
+- e.[^12] le cours des valeurs mobilières ou des dérivés négociés, ainsi que, pour les dérivés, les autres paramètres déterminant la valeur en fonction de leur classification, tels que l’indication qu’il s’agit d’une option d’achat ou de vente, le prix d’exercice, le multiplicateur de prix et l’échéance du contrat ou la date d’expiration;
 - f. la date et l’heure de la transaction;
-- g. la date valeur;
+- g.[^13] …
 - h. s’il s’agit d’une transaction pour le compte du négociant ou pour le compte de tiers;
 - i. l’identité de la contrepartie, comme membre de la bourse, autre négociant, client et, en cas de transmission d’ordre, l’identité du preneur d’ordre;
 - j. la désignation de la plate-forme auprès de laquelle la valeur mobilière ou le dérivé a été négocié(e) ou l’indication que la transaction a été effectuée en dehors d’une plate-forme;
 - k. une référence standardisée pour les opérations de client, qui permet de vérifier l’identité de l’ayant droit économique de l’opération (art. 37, al. 1, let. d, OIMF et art. 31, al. 1, let. d, OBVM).
 
-<sup>2</sup> Pour les opérations de client, elle contient également une référence standardisée qui permet de vérifier l’identité de l’ayant droit économique de l’opération (art. 37, al. 1, let. d, OIMF et 75, al. 1, let. d, OEFin).[^11]
+<sup>2</sup> Pour les opérations de client, elle contient également une référence standardisée qui permet de vérifier l’identité de l’ayant droit économique de l’opération (art. 37, al. 1, let. d, OIMF et 75, al. 1, let. d, OEFin).[^14]
 
 ###### Art. 4 Délai de déclaration
 
@@ -89,7 +89,7 @@ Les transactions doivent être déclarées dans les délais fixés par les règl
 
 <sup>2</sup> Lorsqu’une valeur mobilière se négocie en Suisse auprès de plusieurs plates-formes de négociation autorisées par la FINMA, les personnes soumises à l’obligation de déclarer peuvent choisir la plate-forme de négociation à laquelle elles entendent adresser leur déclaration.
 
-<sup>3</sup> Une transaction portant sur des dérivés selon les art. 75, al. 2, OEFin et 37, al. 2, OIMF doit être déclarée à la plate-forme de négociation auprès de laquelle le sous-jacent est admis au négoce. Si le dérivé a plusieurs valeurs mobilières comme sous-jacents, la déclaration doit être adressée au choix à la plate-forme de négociation auprès de laquelle l’un des sous-jacents est admis au négoce.[^12]
+<sup>3</sup> Une transaction portant sur des dérivés selon les art. 75, al. 2, OEFin et 37, al. 2, OIMF doit être déclarée à la plate-forme de négociation auprès de laquelle le sous-jacent est admis au négoce. Si le dérivé a plusieurs valeurs mobilières comme sous-jacents, la déclaration doit être adressée au choix à la plate-forme de négociation auprès de laquelle l’un des sous-jacents est admis au négoce.[^15]
 
 <sup>4</sup> Les plates-formes de négociation prévoient dans leur organisation un service particulier chargé de recevoir et de traiter les déclarations (instance pour les déclarations).
 
@@ -130,7 +130,7 @@ Pour qu’une catégorie de dérivés soit répertoriée dans l’annexe 1, il f
 
 <sup>2</sup> Les recommandations des instances pour la publicité des participations sont en principe notifiées aux parties, aux requérants et à la FINMA par télécopie ou par courriel.
 
-<sup>3</sup> Dans le cadre d’une procédure administrative, l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures administratives[^13] s’applique aux données électroniques. Les données peuvent en outre être transmises par télécopie à la Commission des offres publiques d’acquisition.
+<sup>3</sup> Dans le cadre d’une procédure administrative, l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures administratives[^16] s’applique aux données électroniques. Les données peuvent en outre être transmises par télécopie à la Commission des offres publiques d’acquisition.
 
 ###### Art. 9 Calcul des délais (art. 123, al. 1, LIMF)
 
@@ -150,7 +150,7 @@ Pour qu’une catégorie de dérivés soit répertoriée dans l’annexe 1, il f
 
 <sup>1</sup> L’obligation de déclarer incombe aux ayants droit économiques de titres de participation au sens de l’art. 120, al. 1, LIMF. Est considéré comme ayant droit économique celui qui contrôle les droits de vote découlant d’une participation et qui supporte le risque économique de la participation.
 
-<sup>2</sup> Si les droits de vote ne sont pas directement ou indirectement exercés par l’ayant droit économique, est également soumis à l’obligation de déclarer, selon l’art. 120, al. 3, LIMF, quiconque peut exercer librement les droits de vote. Si la personne pouvant exercer librement les droits de vote est dominée directement ou indirectement, l’obligation de déclarer est également considérée comme respectée si la personne dominante procède à une déclaration sur une base consolidée. Dans ce cas, la personne dominante est considérée comme soumise à l’obligation de déclarer.[^14]
+<sup>2</sup> Si les droits de vote ne sont pas directement ou indirectement exercés par l’ayant droit économique, est également soumis à l’obligation de déclarer, selon l’art. 120, al. 3, LIMF, quiconque peut exercer librement les droits de vote. Si la personne pouvant exercer librement les droits de vote est dominée directement ou indirectement, l’obligation de déclarer est également considérée comme respectée si la personne dominante procède à une déclaration sur une base consolidée. Dans ce cas, la personne dominante est considérée comme soumise à l’obligation de déclarer.[^17]
 
 <sup>3</sup>
 
@@ -214,7 +214,7 @@ Doivent être déclarés:
 
 - a. l’acquisition ou l’aliénation de droits d’échange ou d’acquisition (en particulier les options d’achat) ainsi que de droits d’aliénation (en particulier les options de vente) qui prévoient ou permettent une exécution en nature;
 - b. l’émission de droits d’échange ou d’acquisition (en particulier les options d’achat) ainsi que de droits d’aliénation (en particulier les options de vente), qui prévoient ou permettent une exécution en nature;
-- c. les dérivés de participation qui prévoient ou permettent une exécution en espèces ainsi que les autres contrats à terme avec règlement en espèce tels que les *Contracts for Difference, Financial F**u**tures*.
+- c. les dérivés de participation qui prévoient ou permettent une exécution en espèces ainsi que les autres contrats à terme avec règlement en espèce tels que les *Contracts for Difference, Financial Futures*.
 
 <sup>3</sup> Les dérivés de participations déclarés en application de l’al. 2 doivent être déclarés à nouveau si, en raison de leur exercice ou de leur non-exercice, la participation atteint le seuil défini par l’art. 120, al. 1, LIMF ou le franchit, à la hausse ou à la baisse.
 
@@ -226,7 +226,7 @@ Une obligation de déclarer existe également en particulier quand l’un des se
 
 - a. parce qu’une société augmente, réduit ou restructure son capital;
 - b. parce qu’une société procède à l’acquisition ou à l’aliénation de ses propres titres de participation;
-- c.[^15] parce que des titres de participation sont achetés ou vendus pour des portefeuilles collectifs internes au sens de l’art. 71 de la loi du 15 juin 2018 sur les services financiers (LSFin)[^16];
+- c.[^18] parce que des titres de participation sont achetés ou vendus pour des portefeuilles collectifs internes au sens de l’art. 71 de la loi du 15 juin 2018 sur les services financiers (LSFin)[^19];
 - d. par les seuls droits de vote relatifs aux positions d’acquisition prévues à l’art. 14, al. 1, let. a, ch. 1, que l’actionnaire soit habilité à en faire usage ou non, indépendamment du fait que l’ensemble des droits de vote en tenant compte des dérivés de participation au sens de l’art. 15 atteigne, dépasse ou descende sous un seuil;
 - e. en raison d’un transfert de titres de participation en vertu de la loi ou d’une décision judiciaire ou administrative.
 
@@ -250,7 +250,7 @@ L’obligation de déclarer incombe uniquement à la partie contractante qui, da
 
 ###### Art. 18 Placements collectifs de capitaux (art. 120, al. 1, 121, et 123, al. 1, LIMF)
 
-<sup>1</sup> Le titulaire d’une autorisation (art. 5, al. 1, en relation avec l’art. 2, al. 1, let. d, LEFin, art. 13, al. 2, let. a à d, de la loi du 23 juin 2006 sur les placements collectifs (LPCC) et art. 15, al. 1, let. e, en relation avec l’art. 120, al. 1, LPCC) est tenu de déclarer au sens de l’art. 120, al. 1, LIMF les participations des placements collectifs autorisés en vertu de la LPCC[^17].[^18]
+<sup>1</sup> Le titulaire d’une autorisation (art. 5, al. 1, en relation avec l’art. 2, al. 1, let. d, LEFin, art. 13, al. 2, let. a à d, de la loi du 23 juin 2006 sur les placements collectifs (LPCC) et art. 15, al. 1, let. e, en relation avec l’art. 120, al. 1, LPCC) est tenu de déclarer au sens de l’art. 120, al. 1, LIMF les participations des placements collectifs autorisés en vertu de la LPCC[^20].[^21]
 
 <sup>2</sup>
 
@@ -261,9 +261,9 @@ Les règles suivantes s’appliquent à l’obligation de déclarer:
 - c. la direction du fonds déclare les sociétés d’investissement à capital variable (SICAV) à gestion externe;
 - d. chaque compartiment d’un placement collectif ouvert divisé en compartiments constitue un placement collectif de capitaux au sens de l’al. 1.
 
-<sup>3</sup> Dans le cas des placements collectifs étrangers qui ne dépendent pas d’un groupe et dont l’offre n’est pas autorisée, les obligations de déclarer selon l’art. 120, al. 1, LIMF doivent être satisfaites par la direction du fonds ou la société. L’al. 2 s’applique à l’obligation de déclarer.[^19]
+<sup>3</sup> Dans le cas des placements collectifs étrangers qui ne dépendent pas d’un groupe et dont l’offre n’est pas autorisée, les obligations de déclarer selon l’art. 120, al. 1, LIMF doivent être satisfaites par la direction du fonds ou la société. L’al. 2 s’applique à l’obligation de déclarer.[^22]
 
-<sup>4</sup> Dans le cas des placements collectifs étrangers qui dépendent d’un groupe et dont l’offre n’est pas autorisée, les obligations de déclarer selon l’art. 120, al. 1, LIMF sont remplies par le groupe.[^20]
+<sup>4</sup> Dans le cas des placements collectifs étrangers qui dépendent d’un groupe et dont l’offre n’est pas autorisée, les obligations de déclarer selon l’art. 120, al. 1, LIMF sont remplies par le groupe.[^23]
 
 <sup>5</sup>
 
@@ -288,11 +288,11 @@ Dans les cas prévus à l’al. 3, le groupe doit remettre les documents suivant
 
 <sup>9</sup> Aucune indication sur l’identité des investisseurs n’est requise.
 
-###### Art. 19 Banques et maisons de titres[^21] (art. 123, al. 2, LIMF)
+###### Art. 19 Banques et maisons de titres[^24] (art. 123, al. 2, LIMF)
 
 <sup><sup>1</sup></sup>
 
-Les banques et les maisons de titres selon la LEFin peuvent, lors du calcul des positions d’acquisition (art. 14, al. 1, let. a) et des positions d’aliénation (art. 14, al. 1, let. b), ne pas prendre en compte les titres de participation ou les dérivés de participation:[^22]
+Les banques et les maisons de titres selon la LEFin peuvent, lors du calcul des positions d’acquisition (art. 14, al. 1, let. a) et des positions d’aliénation (art. 14, al. 1, let. b), ne pas prendre en compte les titres de participation ou les dérivés de participation:[^25]
 
 - a. détenus dans leur position de négoce pour autant que le pourcentage des droits de vote n’atteigne pas 5 %;
 - b. détenus dans le cadre de prêts de valeurs mobilières, de cessions à titre de garantie ou de pension de titres pour autant que le pourcentage des droits de vote n’atteigne pas 5 %;
@@ -300,7 +300,7 @@ Les banques et les maisons de titres selon la LEFin peuvent, lors du calcul des 
 
 <sup>2</sup> Le calcul au sens de l’al. 1 n’est autorisé que s’il n’existe aucune intention d’exercer les droits de vote pour ces participations, ou d’influencer d’une autre manière la gestion des affaires de l’émetteur, et que la part totale des droits de vote n’excède pas 10 % de l’ensemble des droits de vote.
 
-<sup>3</sup> Les titres de participation pour des portefeuilles collectifs internes au sens de l’art. 71 LSFin doivent être ajoutés aux titres détenus pour son propre compte par la banque ou la maison de titres.[^23]
+<sup>3</sup> Les titres de participation pour des portefeuilles collectifs internes au sens de l’art. 71 LSFin doivent être ajoutés aux titres détenus pour son propre compte par la banque ou la maison de titres.[^26]
 
 ###### Art. 20 Procédure d’offre publique d’acquisition (art. 123, al. 1, LIMF)
 
@@ -352,7 +352,7 @@ La déclaration contient les indications suivantes:
 
 Dans les cas énumérés ci-après, les indications prévues à l’al. 1 doivent notamment être complétées comme suit:
 
-- a.[^24]
+- a.[^27]
   dans les cas prévus à l’art. 120, al. 3, LIMF:
   - 1. dans la déclaration de la personne autorisée à exercer librement les droits de vote, le pourcentage des droits de vote couvert par le droit d’exercice,
   - 2. si l’annonce est faite par la personne dominant directement ou indirectement celle autorisée à exercer librement les droits de vote (déclaration consolidée), l’indication que l’annonce n’est pas faite par cette dernière;
@@ -366,7 +366,7 @@ Dans les cas énumérés ci-après, les indications prévues à l’al. 1 doiven
   - 4. le prix d’exercice,
   - 5. la durée d’exercice,
   - 6. le genre d’exercice;
-- e.[^25] s’agissant de placements collectifs de capitaux selon l’art. 18, al. 3: l’indication que les conditions de l’art. 18, al. 5, sont remplies;
+- e.[^28] s’agissant de placements collectifs de capitaux selon l’art. 18, al. 3: l’indication que les conditions de l’art. 18, al. 5, sont remplies;
 - f.
   s’agissant des actes juridiques prévus à l’art. 17:
   - 1. le pourcentage des droits de vote, le type et la quantité de titres de participation ou de dérivés de participation au sens de l’art. 15 qui ont été transférés et les droits de vote qu’ils confèrent,
@@ -516,7 +516,7 @@ Il y a notamment justes motifs dans les cas suivants:
 Il n’y a pas d’obligation de présenter une offre dans les cas suivants:
 
 - a. lors d’une opération d’assainissement, le dépassement du seuil résulte directement de la réduction de capital suivie de sa réaugmentation immédiate pour absorber une perte;
-- b.[^26] des banques ou des maisons de titres selon la LEFin, seules ou sous forme de syndicat, prennent ferme des titres de participation lors d’une émission et s’engagent à revendre le nombre de titres de participation dépassant le seuil dans les trois mois suivant son dépassement, si cette revente a effectivement lieu dans le délai.
+- b.[^29] des banques ou des maisons de titres selon la LEFin, seules ou sous forme de syndicat, prennent ferme des titres de participation lors d’une émission et s’engagent à revendre le nombre de titres de participation dépassant le seuil dans les trois mois suivant son dépassement, si cette revente a effectivement lieu dans le délai.
 
 <sup>2</sup> Quiconque fait valoir une dérogation au sens de l’al. 1 ou de l’art. 136, al. 2, LIMF doit l’annoncer à la Commission des offres publiques d’acquisition. Celle-ci ouvre une procédure administrative dans les cinq jours de bourse lorsqu’elle a des raisons de penser que les conditions de l’al. 1 ne sont pas satisfaites.
 
@@ -598,7 +598,7 @@ L’abrogation et la modification d’autres actes législatifs sont réglées d
 
 ###### Art. 50 Disposition transitoire concernant la publicité des participations
 
-<sup>1</sup> Les déclarations effectuées en vertu de l’ancien droit restent valables. Les faits qui se sont produits avant l’entrée en vigueur de la LIMF[^27] et qui ne doivent être déclarés qu’en vertu de cette loi et de la présente ordonnance doivent être déclarés jusqu’au 31 mars 2016.
+<sup>1</sup> Les déclarations effectuées en vertu de l’ancien droit restent valables. Les faits qui se sont produits avant l’entrée en vigueur de la LIMF[^30] et qui ne doivent être déclarés qu’en vertu de cette loi et de la présente ordonnance doivent être déclarés jusqu’au 31 mars 2016.
 
 <sup>2</sup> Les faits survenus après l’entrée en vigueur de la présente ordonnance peuvent, dans un premier temps, être déclarés conformément à l’ancien droit jusqu’au 31 mars 2016, à condition de contenir une mention correspondante. La déclaration selon le nouveau droit doit parvenir à l’instance pour la publicité des participations compétente jusqu’au 31 mars 2016.
 
@@ -606,9 +606,15 @@ L’abrogation et la modification d’autres actes législatifs sont réglées d
 
 <sup>4</sup> Jusqu’à l’entrée en fonction de la plate-forme électronique de publication visée à l’al. 3, la société publie les déclarations dans la Feuille officielle suisse du commerce et dans au moins un des médias électroniques importants qui diffusent des informations boursières. Le moment de la communication de la déclaration aux médias électroniques est déterminant pour le respect du délai de l’art. 24, al. 2. La publication doit être transmise simultanément à l’instance pour la publicité des participations compétente.
 
-###### Art. 50a[^28] Disposition transitoire relative à la modification du 26 janvier 2017
+###### Art. 50a[^31] Disposition transitoire relative à la modification du 26 janvier 2017
 
 L’obligation de déclarer prévue à l’art. 10, al. 2, OIMF-FINMA, dans sa version modifiée le 26 janvier 2017, doit être remplie d’ici le 31 août 2017.
+
+###### Art. 50b[^32] Disposition transitoire relative à la modification du 8 décembre 2022
+
+<sup>1</sup> L’obligation de déclarer prévue à l’art. 3, al. 1, let. c et e, dans sa version modifiée le 8 décembre 2022, doit être remplie au plus tard 15 mois après l’entrée en vigueur.
+
+<sup>2</sup> Les instances pour les déclarations adaptent en conséquence leurs règlements selon l’art. 5, al. 5, ainsi que les spécifications techniques au plus tard 6 mois après l’entrée en vigueur et informent les personnes soumises à l’obligation de déclarer de ces adaptations.
 
 ###### Art. 51 Entrée en vigueur
 
@@ -625,19 +631,13 @@ Annexe 1
 | Type | Indice de référence | Devise de règlement | Durée résiduelle | Type de devise de règlement | Optionalité | Type de notionnel |
 |---|---|---|---|---|---|---|
 | 1. Swap de base | EURIBOR | EUR | 28J-50A | Devise unique | Non | Constant ou variable |
-| 2. Swap de base | LIBOR | GBP | 28J-50A | Devise unique | Non | Constant ou variable |
-| 3. Swap de base | LIBOR | JPY | 28J-30A | Devise unique | Non | Constant ou variable |
-| 4. Swap de base | LIBOR | USD | 28J-50A | Devise unique | Non | Constant ou variable |
-| 5. Swap fixe contre variable | EURIBOR | EUR | 28J-50A | Devise unique | Non | Constant ou variable |
-| 6. Swap fixe contre variable | LIBOR | GBP | 28J-50A | Devise unique | Non | Constant ou variable |
-| 7. Swap fixe contre variable | LIBOR | JPY | 28J-30A | Devise unique | Non | Constant ou variable |
-| 8. Swap fixe contre variable | LIBOR | USD | 28J-50A | Devise unique | Non | Constant ou variable |
-| 9. Forward Rate Agreement | EURIBOR | EUR | 3J-3A | Devise unique | Non | Constant ou variable |
-| 10. Forward Rate Agreement | LIBOR | GBP | 3J-3A | Devise unique | Non | Constant ou variable |
-| 11. Forward Rate Agreement | LIBOR | USD | 3J-3A | Devise unique | Non | Constant ou variable |
-| 12. Swap indexé sur le taux à un jour | EONIA | EUR | 7J-3A | Devise unique | Non | Constant ou variable |
-| 13. Swap indexé sur le taux à un jour | FedFunds | USD | 7J-3A | Devise unique | Non | Constant ou variable |
-| 14. Swap indexé sur le taux à un jour | SONIA | GBP | 7J-3A | Devise unique | Non | Constant ou variable |
+| 2. Swap fixe contre variable | EURIBOR | EUR | 28J-50A | Devise unique | Non | Constant ou variable |
+| 3. Forward Rate Agreement | EURIBOR | EUR | 3J-3A | Devise unique | Non | Constant ou variable |
+| 4. Swap indexé sur le taux à un jour | FedFunds | USD | 7J-3A | Devise unique | Non | Constant ou variable |
+| 5. Swap indexé sur le taux à un jour | €STR | EUR | 7J-3A | Devise unique | Non | Constant ou variable |
+| 6. Swap indexé sur le taux à un jour | SONIA | GBP | 7J-50A | Devise unique | Non | Constant ou variable |
+| 7. Swap indexé sur le taux à un jour | SOFR | USD | 7J-3A | Devise unique | Non | Constant ou variable |
+| 8. Swap indexé sur le taux à un jour | TONA | JPY | 7J-30A | Devise unique | Non | Constant ou variable |
 
 ## II. Dérivés sur défaut de crédit de gré à gré
 
@@ -654,13 +654,13 @@ Annexe 2
 
 I
 
-L’ordonnance de la FINMA du 25 octobre 2008 sur les bourses[^29] est abrogée.
+L’ordonnance de la FINMA du 25 octobre 2008 sur les bourses[^33] est abrogée.
 
 II
 
 Les actes suivants sont modifiés comme suit:
 
-…[^30]
+…[^34]
 
 [^1]: RS 954.1
 [^2]: RS 954.11
@@ -672,23 +672,27 @@ Les actes suivants sont modifiés comme suit:
 [^8]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^9]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^10]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^11]: Introduit par l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^12]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^13]: RS 172.021.2
-[^14]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
+[^11]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 8 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 845).
+[^12]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 8 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 845).
+[^13]: Abrogée par le ch. I de l’O de la FINMA du 8 déc. 2022, avec effet au 1er fév. 2023 (RO 2022 845).
+[^14]: Introduit par l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^15]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^16]: RS 950.1
-[^17]: RS 951.31
+[^16]: RS 172.021.2
+[^17]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
 [^18]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^19]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^20]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^21]: Nouvelle expression selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327). Il a été tenu compte de cette mod. dans tout le texte.
+[^19]: RS 950.1
+[^20]: RS 951.31
+[^21]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^22]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^23]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^24]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
-[^25]: Erratum du 26 nov. 2021 (RO 2021 775).
+[^24]: Nouvelle expression selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327). Il a été tenu compte de cette mod. dans tout le texte.
+[^25]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^26]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^27]: RS 958.1
-[^28]: Introduit par le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
-[^29]: [RO 2008 6521, 2011 6285, 2013 1117, 2014 4563]
-[^30]: Les mod. peuvent être consultées au RO 2015 5509.
+[^27]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
+[^28]: Erratum du 26 nov. 2021 (RO 2021 775).
+[^29]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^30]: RS 958.1
+[^31]: Introduit par le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
+[^32]: Introduit par le ch. I de l’O de la FINMA du 8 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 845).
+[^33]: [RO 2008 6521; 2011 6285; 2013 1117; 2014 4563]
+[^34]: Les mod. peuvent être consultées au RO 2015 5509.

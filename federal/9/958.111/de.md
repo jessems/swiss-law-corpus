@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Verordnung vom 3. Dezember 2015 der Eidgenössischen Finanzmarktaufsicht über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)"
 short: "FinfraV-FINMA"
 lang: "de"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20211126/de/xml/fedlex-data-admin-ch-eli-cc-2015-855-20211126-de-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2015-855-20230201-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>der Eidgenössischen Finanzmarktaufsicht<br>über die Finanzmarkti
 
 (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)
 
-vom 3. Dezember 2015 (Stand am 26. November 2021)
+vom 3. Dezember 2015 (Stand am 1. Februar 2023)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 
-gestützt auf Artikel 51 Absatz 2 des Finanzinstitutsgesetzes vom 15. Juni 2018[^1] (FINIG), <br>Artikel 74 Absatz 4 der Finanzinstitutsverordnung vom 6. November 2019[^2] (FINIV), <br>die Artikel 39 Absatz 2, 101 Absätze 1 und 2, 123 Absätze 1 und 2 sowie 135 Absatz 4 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^3] (FinfraG)<br>und Artikel 36 Absatz 4 der Finanzmarktinfrastrukturverordnung<br>vom 25. November 2015[^4] (FinfraV),[^5]
+gestützt auf Artikel 51 Absatz 2 des Finanzinstitutsgesetzes vom 15. Juni 2018[^1] (FINIG), <br>Artikel 74 Absatz 4 der Finanzinstitutsverordnung vom 6. November 2019[^2] (FINIV), <br>die Artikel 39 Absatz 2, 101 Absätze 1 und 2, 123 Absätze 1 und 2 sowie 135 Absatz 4 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^3] (FinfraG) <br>und Artikel 36 Absatz 4 der Finanzmarktinfrastrukturverordnung <br>vom 25. November 2015[^4] (FinfraV),[^5]
 
 verordnet:
 
@@ -67,17 +67,17 @@ Die Meldung enthält folgende Angaben:
 
 - a.[^11] die Bezeichnung des meldepflichtigen Wertpapierhauses nach FINIG oder des an einem Handelsplatz zugelassenen Teilnehmers;
 - b. die Bezeichnung der Geschäftsart (Kauf/Verkauf);
-- c. die genaue Bezeichnung der umgesetzten Effekten oder Derivate;
+- c.[^12] die genaue Bezeichnung der umgesetzten Effekten oder Derivate; bei Derivaten zusätzlich die Bezeichnung der diesen zugrundeliegenden Basiswerte sowie weitere das Derivat bestimmende Merkmale, namentlich die Klassifizierung des Derivats;
 - d. den Umfang des Geschäfts, und zwar wie folgt: für Obligationen in Nominal, für übrige Effekten und Derivate in Stücken beziehungsweise Kontrakten;
-- e. den Kurs;
+- e.[^13] den Kurs der umgesetzten Effekten oder Derivate; bei Derivaten zusätzlich die weiteren wertbestimmenden Parameter, in Abhängigkeit von der Klassifizierung des Derivats namentlich die Angabe, ob es sich um eine Kauf- oder Verkaufsoption handelt, den Ausübungspreis, den Preismultiplikator und das Verfalls- beziehungsweise Ablaufdatum;
 - f. das Datum und die Zeit der Ausführung;
-- g. das Valutadatum;
+- g.[^14] …
 - h. die Angabe, ob es sich um ein Eigen- oder um ein Kundengeschäft handelt;
-- i. die Bezeichnung der Gegenpartei wie Börsenmitglied, anderes Wertpapierhaus[^12], Kunde oder Kundin; bei Auftragsweitergaben: die Bezeichnung des Auftragnehmers;
+- i. die Bezeichnung der Gegenpartei wie Börsenmitglied, anderes Wertpapierhaus[^15], Kunde oder Kundin; bei Auftragsweitergaben: die Bezeichnung des Auftragnehmers;
 - j. die Bezeichnung des Handelsplatzes, an dem die Effekte oder das Derivat gehandelt wurde, oder die Angabe, dass der Abschluss ausserhalb eines Handelsplatzes erfolgte;
 - k. bei Kundengeschäften: eine standardisierte Referenz, die die Identifizierung der am Geschäft wirtschaftlich berechtigten Person (Art. 37 Abs. 1 Bst. d FinfraV und Art. 31 Abs. 1 Bst. d BEHV) ermöglicht.
 
-<sup>2</sup> Bei Kundengeschäften enthält sie zusätzlich eine standardisierte Referenz, die die Identifizierung der am Geschäft wirtschaftlich berechtigten Person (Art. 37 Abs. 1 Bst. d FinfraV und Art. 75 Abs. 1 Bst. d FINIV) ermöglicht.[^13]
+<sup>2</sup> Bei Kundengeschäften enthält sie zusätzlich eine standardisierte Referenz, die die Identifizierung der am Geschäft wirtschaftlich berechtigten Person (Art. 37 Abs. 1 Bst. d FinfraV und Art. 75 Abs. 1 Bst. d FINIV) ermöglicht.[^16]
 
 ###### Art. 4 Meldefrist
 
@@ -89,7 +89,7 @@ Abschlüsse sind innerhalb der Fristen zu melden, die in den Reglementen der Han
 
 <sup>2</sup> Ist eine Effekte an mehreren von der FINMA bewilligten Handelsplätzen in der Schweiz zum Handel zugelassen, so können die Meldepflichtigen wählen, an welchem Handelsplatz sie die Meldepflicht erfüllen.
 
-<sup>3</sup> Die Abschlüsse in Derivaten nach Artikel 75 Absatz 2 FINIV und Artikel 37 Absatz 2 FinfraV sind dem Handelsplatz zu melden, an dem der Basiswert zum Handel zugelassen ist. Bezieht sich das Derivat auf mehrere Effekten als Basiswerte, so ist die Meldung wahlweise dem Handelsplatz zu erstatten, an dem einer der Basiswerte zum Handel zugelassen ist.[^14]
+<sup>3</sup> Die Abschlüsse in Derivaten nach Artikel 75 Absatz 2 FINIV und Artikel 37 Absatz 2 FinfraV sind dem Handelsplatz zu melden, an dem der Basiswert zum Handel zugelassen ist. Bezieht sich das Derivat auf mehrere Effekten als Basiswerte, so ist die Meldung wahlweise dem Handelsplatz zu erstatten, an dem einer der Basiswerte zum Handel zugelassen ist.[^17]
 
 <sup>4</sup> Für die Entgegennahme und Verarbeitung der Meldungen sehen Handelsplätze in ihrer Organisation eine besondere Stelle vor (Meldestelle).
 
@@ -130,7 +130,7 @@ Beim Entscheid, ob eine Derivatekategorie im Anhang 1 aufgeführt wird, wird ber
 
 <sup>2</sup> Empfehlungen der Offenlegungsstellen werden den Parteien, den Gesuchstellern und Gesuchstellerinnen sowie der FINMA grundsätzlich per Telefax oder E-Mail eröffnet.
 
-<sup>3</sup> Für elektronische Eingaben in Verwaltungsverfahren gilt die Verordnung vom 18. Juni 2010[^15] über die elektronische Übermittlung im Rahmen des Verwaltungsverfahrens. Eingaben an die Übernahmekommission können zudem per Telefax übermittelt werden.
+<sup>3</sup> Für elektronische Eingaben in Verwaltungsverfahren gilt die Verordnung vom 18. Juni 2010[^18] über die elektronische Übermittlung im Rahmen des Verwaltungsverfahrens. Eingaben an die Übernahmekommission können zudem per Telefax übermittelt werden.
 
 ###### Art. 9 Fristenberechnung (Art. 123 Abs. 1 FinfraG)
 
@@ -150,7 +150,7 @@ Beim Entscheid, ob eine Derivatekategorie im Anhang 1 aufgeführt wird, wird ber
 
 <sup>1</sup> Meldepflichtig sind die wirtschaftlich Berechtigten an Beteiligungspapieren nach Artikel 120 Absatz 1 FinfraG. Als wirtschaftlich berechtigt gilt, wer die aus einer Beteiligung fliessenden Stimmrechte kontrolliert und das wirtschaftliche Risiko aus der Beteiligung trägt.
 
-<sup>2</sup> Werden die Stimmrechte nicht direkt oder indirekt durch die wirtschaftlich berechtigte Person ausgeübt, so ist nach Artikel 120 Absatz 3 FinfraG zudem meldepflichtig, wer zur Ausübung der Stimmrechte nach freiem Ermessen ermächtigt ist. Wird die Person, die zur Ausübung der Stimmrechte nach freiem Ermessen ermächtigt ist, direkt oder indirekt beherrscht, gilt deren Meldepflicht auch als erfüllt, wenn die beherrschende Person auf konsolidierter Basis meldet. Die beherrschende Person gilt in diesem Fall als meldepflichtig.[^16]
+<sup>2</sup> Werden die Stimmrechte nicht direkt oder indirekt durch die wirtschaftlich berechtigte Person ausgeübt, so ist nach Artikel 120 Absatz 3 FinfraG zudem meldepflichtig, wer zur Ausübung der Stimmrechte nach freiem Ermessen ermächtigt ist. Wird die Person, die zur Ausübung der Stimmrechte nach freiem Ermessen ermächtigt ist, direkt oder indirekt beherrscht, gilt deren Meldepflicht auch als erfüllt, wenn die beherrschende Person auf konsolidierter Basis meldet. Die beherrschende Person gilt in diesem Fall als meldepflichtig.[^19]
 
 <sup>3</sup>
 
@@ -214,7 +214,7 @@ Zu melden sind:
 
 - a. der Erwerb oder die Veräusserung von Wandel- und Erwerbsrechten, insbesondere Call-Optionen, sowie von Veräusserungsrechten, insbesondere Put-Optionen, die eine Realerfüllung vorsehen oder zulassen;
 - b. das Einräumen (Schreiben) von Wandel- und Erwerbsrechten, insbesondere Call-Optionen, sowie von Veräusserungsrechten, insbesondere Put-Optionen, die eine Realerfüllung vorsehen oder zulassen; und
-- c. Beteiligungsderivate, die einen Barausgleich vorsehen oder zulassen, sowie weitere Differenzgeschäfte wie *Contracts for Difference*, *Financial F**u**tures*.
+- c. Beteiligungsderivate, die einen Barausgleich vorsehen oder zulassen, sowie weitere Differenzgeschäfte wie *Contracts for Difference*, *Financial Futures*.
 
 <sup>3</sup> Die Ausübung oder Nichtausübung von nach den Absatz 2 gemeldeten Beteiligungsderivaten ist erneut zu melden, wenn dadurch einer der Grenzwerte nach Artikel 120 Absatz 1 FinfraG erreicht, über- oder unterschritten wird.
 
@@ -226,7 +226,7 @@ Eine Meldepflicht besteht insbesondere auch, wenn einer der Grenzwert nach Artik
 
 - a. als Folge einer Erhöhung, Herabsetzung oder Umstrukturierung des Gesellschaftskapitals;
 - b. bei Erwerb oder Veräusserung eigener Beteiligungspapiere durch eine Gesellschaft;
-- c.[^17] bei Erwerb und Veräusserung von Beteiligungspapieren für interne Sondervermögen nach Artikel 71 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^18] (FIDLEG);
+- c.[^20] bei Erwerb und Veräusserung von Beteiligungspapieren für interne Sondervermögen nach Artikel 71 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^21] (FIDLEG);
 - d. durch den Stimmrechtsanteil der Erwerbspositionen gemäss Artikel 14 Absatz 1 Buchstabe a Ziffer 1, allein, ob ausübbar oder nicht und unabhängig davon, ob der gesamte Stimmrechtsanteil unter Berücksichtigung der Beteiligungsderivate nach Artikel 15 einen Grenzwert erreicht, über- oder unterschreitet;
 - e. bei Übertragung von Beteiligungspapieren von Gesetzes wegen oder aufgrund eines Gerichts- oder Behördenentscheides.
 
@@ -250,7 +250,7 @@ Meldepflichtig ist nur die Vertragspartei, welche im Rahmen solcher Geschäfte d
 
 ###### Art. 18 Kollektive Kapitalanlagen (Art. 120 Abs. 1, 121, 123 Abs. 1 FinfraG)
 
-<sup>1</sup> Die Meldepflichten nach Artikel 120 Absatz 1 FinfraG sind für Beteiligungen genehmigter kollektiver Kapitalanlagen gemäss dem Kollektivanlagengesetz vom 23. Juni 2006 (KAG)<sup>[^19]</sup> durch den Bewilligungsträger<sup>[^20]</sup> (Art. 5 Abs. 1 i. V. m. Art. 2 Abs. 1 Bst. d FINIG, Art. 13 Abs. 2 a–d KAG sowie Art. 15 Abs. 1 Bst. e i. V. m. Art. 120 Abs. 1 KAG) zu erfüllen.[^21]
+<sup>1</sup> Die Meldepflichten nach Artikel 120 Absatz 1 FinfraG sind für Beteiligungen genehmigter kollektiver Kapitalanlagen gemäss dem Kollektivanlagengesetz vom 23. Juni 2006 (KAG)<sup>[^22]</sup> durch den Bewilligungsträger<sup>[^23]</sup> (Art. 5 Abs. 1 i. V. m. Art. 2 Abs. 1 Bst. d FINIG, Art. 13 Abs. 2 a–d KAG sowie Art. 15 Abs. 1 Bst. e i. V. m. Art. 120 Abs. 1 KAG) zu erfüllen.[^24]
 
 <sup>2</sup>
 
@@ -261,9 +261,9 @@ Für die Erfüllung der Meldepflicht gilt:
 - c. Bei einer fremdverwalteten Investmentgesellschaft mit variablem Kapital (SICAV) hat die Fondsleitung die Meldepflichten für diese zu erfüllen.
 - d. Jedes Teilvermögen einer offenen kollektiven Kapitalanlage mit Teilvermögen gilt als einzelne kollektive Kapitalanlage im Sinne von Absatz 1.
 
-<sup>3</sup> Bei nicht zum Angebot genehmigten ausländischen kollektiven Kapitalanlagen, die nicht von einem Konzern abhängig sind, sind die Meldepflichten gemäss Artikel 120 Absatz 1 FinfraG durch die Fondsleitung oder die Gesellschaft zu erfüllen. Für die Erfüllung der Meldepflicht gilt Absatz 2.[^22]
+<sup>3</sup> Bei nicht zum Angebot genehmigten ausländischen kollektiven Kapitalanlagen, die nicht von einem Konzern abhängig sind, sind die Meldepflichten gemäss Artikel 120 Absatz 1 FinfraG durch die Fondsleitung oder die Gesellschaft zu erfüllen. Für die Erfüllung der Meldepflicht gilt Absatz 2.[^25]
 
-<sup>4</sup> Bei nicht zum Angebot genehmigten ausländischen kollektiven Kapitalanlagen, die von einem Konzern abhängig sind, werden die Meldepflichten gemäss Artikel 120 Absatz 1 FinfraG durch den Konzern erfüllt.[^23]
+<sup>4</sup> Bei nicht zum Angebot genehmigten ausländischen kollektiven Kapitalanlagen, die von einem Konzern abhängig sind, werden die Meldepflichten gemäss Artikel 120 Absatz 1 FinfraG durch den Konzern erfüllt.[^26]
 
 <sup>5</sup>
 
@@ -292,15 +292,15 @@ In den Fällen nach Absatz 3 muss der Konzern der zuständigen Offenlegungsstell
 
 <sup>1</sup>
 
-Banken und Wertpapierhäuser nach FINIG können bei der Berechnung der Erwerbspositionen (Art. 14 Abs. 1 Bst. a) und der Veräusserungspositionen (Art. 14 Abs. 1 Bst. b) Beteiligungspapiere und Beteiligungsderivate je nicht berücksichtigen, die sie:[^24]
+Banken und Wertpapierhäuser nach FINIG können bei der Berechnung der Erwerbspositionen (Art. 14 Abs. 1 Bst. a) und der Veräusserungspositionen (Art. 14 Abs. 1 Bst. b) Beteiligungspapiere und Beteiligungsderivate je nicht berücksichtigen, die sie:[^27]
 
 - a. in ihrem Handelsbestand halten, sofern deren Anteil 5 Prozent der Stimmrechte nicht erreicht;
 - b. im Rahmen von Effektenleihen, Sicherungsübereignungen oder Repo-Geschäften halten, sofern deren Anteil 5 Prozent der Stimmrechte nicht erreicht;
 - c. ausschliesslich und während höchstens zwei Börsentagen zum Zwecke der Abrechnung oder Abwicklung von Geschäften halten.
 
-<sup>2</sup> Die Berechnung nach Absatz 1 ist nur zulässig, sofern für diese Anteile keine Absicht besteht, die Stimmrechte auszuüben oder anderweitig auf die Geschäftsführung des Emittenten[^25] Einfluss zu nehmen, und der Stimmrechtsanteil insgesamt 10 Prozent der Stimmrechte nicht übersteigt.
+<sup>2</sup> Die Berechnung nach Absatz 1 ist nur zulässig, sofern für diese Anteile keine Absicht besteht, die Stimmrechte auszuüben oder anderweitig auf die Geschäftsführung des Emittenten[^28] Einfluss zu nehmen, und der Stimmrechtsanteil insgesamt 10 Prozent der Stimmrechte nicht übersteigt.
 
-<sup>3</sup> Beteiligungspapiere für interne Sondervermögen nach Artikel 71 FIDLEG sind den eigenen Beständen der Bank oder des Wertpapierhauses zuzurechnen.[^26]
+<sup>3</sup> Beteiligungspapiere für interne Sondervermögen nach Artikel 71 FIDLEG sind den eigenen Beständen der Bank oder des Wertpapierhauses zuzurechnen.[^29]
 
 ###### Art. 20 Übernahmeverfahren (Art. 123 Abs. 1 FinfraG)
 
@@ -308,7 +308,7 @@ Banken und Wertpapierhäuser nach FINIG können bei der Berechnung der Erwerbspo
 
 Ab der Veröffentlichung der Voranmeldung des Übernahmeangebots oder des Prospekts zu diesem Angebot (Angebotsprospekt) bis zum Ende der Nachfrist gelten für folgende Personen ausschliesslich die von der Übernahmekommission gestützt auf Artikel 134 Absatz 5 FinfraG erlassenen Meldepflichten:
 
-- a. den Anbieter<sup>[^27]</sup>;
+- a. den Anbieter<sup>[^30]</sup>;
 - b. Personen, die mit dem Anbieter in gemeinsamer Absprache oder als organisierte Gruppe handeln;
 - c. Personen gemäss Artikel 134 Absatz 1 FinfraG, die direkt, indirekt oder in gemeinsamer Absprache mit Dritten über eine Beteiligung von mindestens 3 Prozent der Stimmrechte, ob ausübbar oder nicht, der Zielgesellschaft oder gegebenenfalls einer anderen Gesellschaft, deren Beteiligungspapiere zum Tausch angeboten werden, verfügen;
 - d. Personen, die von der Übernahmekommission gemäss Artikel 134 Absatz 3 FinfraG bezeichnet werden.
@@ -352,7 +352,7 @@ Die Meldung enthält folgende Angaben:
 
 Die Angaben nach Absatz 1 sind in folgenden Fällen namentlich mit nachstehenden Angaben zu ergänzen:
 
-- a.[^28]
+- a.[^31]
   in Fällen von Artikel 120 Absatz 3 FinfraG:
   - 1. in der Meldung der zur Ausübung der Stimmrechte nach freiem Ermessen berechtigten Person: der von der Ausübungsermächtigung erfasste Anteil der Stimmrechte,
   - 2. Hinweis, sofern die Meldung nicht durch den nach freiem Ermessen Ermächtigten erfolgt, sondern durch denjenigen, der diesen direkt oder indirekt beherrscht (konsolidierte Meldung);
@@ -366,7 +366,7 @@ Die Angaben nach Absatz 1 sind in folgenden Fällen namentlich mit nachstehenden
   - 4. den Ausübungspreis,
   - 5. die Ausübungsfrist,
   - 6. die Ausübungsart;
-- e.[^29] bei kollektiven Kapitalanlagen nach Artikel 18 Absatz 3: den Hinweis, dass die Anforderungen nach Artikel 18 Absatz 5 erfüllt sind;
+- e.[^32] bei kollektiven Kapitalanlagen nach Artikel 18 Absatz 3: den Hinweis, dass die Anforderungen nach Artikel 18 Absatz 5 erfüllt sind;
 - f.
   bei Rechtsgeschäften nach Artikel 17:
   - 1. Stimmrechtsanteil, Art und Anzahl der übertragenen Beteiligungspapiere oder Beteiligungsderivate nach Artikel 15 und der mit diesen verbundenen Stimmrechte,
@@ -516,7 +516,7 @@ Wichtige Gründe liegen insbesondere vor, wenn:
 Die Angebotspflicht entfällt, wenn:
 
 - a. der Grenzwert im Rahmen einer Sanierung infolge einer zur Verrechnung eines Verlusts durchgeführten Kapitalherabsetzung und umgehenden Kapitalerhöhung überschritten wird;
-- b.[^30] Banken oder Wertpapierhäuser nach FINIG allein oder als Syndikat im Rahmen einer Emission Beteiligungspapiere fest übernehmen und sich verpflichten, die den Grenzwert übersteigende Anzahl von Beteiligungspapieren innerhalb von drei Monaten ab Überschreitung des Grenzwertes wieder zu veräussern und die Veräusserung innert dieser Frist auch tatsächlich erfolgt.
+- b.[^33] Banken oder Wertpapierhäuser nach FINIG allein oder als Syndikat im Rahmen einer Emission Beteiligungspapiere fest übernehmen und sich verpflichten, die den Grenzwert übersteigende Anzahl von Beteiligungspapieren innerhalb von drei Monaten ab Überschreitung des Grenzwertes wieder zu veräussern und die Veräusserung innert dieser Frist auch tatsächlich erfolgt.
 
 <sup>2</sup> Die Beanspruchung einer Ausnahme nach Absatz 1 oder nach Artikel 136 Absatz 2 FinfraG ist der Übernahmekommission zu melden. Diese eröffnet innert fünf Börsentagen ein Verwaltungsverfahren, wenn sie Grund zur Annahme hat, dass die Voraussetzungen von Absatz 1 nicht erfüllt sind.
 
@@ -606,9 +606,15 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang 2 geregelt.
 
 <sup>4</sup> Bis zur Inbetriebnahme einer elektronischen Veröffentlichungsplattform gemäss Absatz 3 veröffentlicht die Gesellschaft die Meldungen im Schweizerischen Handelsamtsblatt sowie in mindestens einem der bedeutenden elektronischen Medien, die Börseninformationen verbreiten. Für die Fristwahrung nach Artikel 24 Absatz 2 ist der Zeitpunkt der Übermittlung der Meldung an die elektronischen Medien massgebend. Die Veröffentlichung ist gleichzeitig der zuständigen Offenlegungsstelle zuzusenden.
 
-###### Art. 50a[^31] Übergangsbestimmung zur Änderung vom 26. Januar 2017
+###### Art. 50a[^34] Übergangsbestimmung zur Änderung vom 26. Januar 2017
 
 Die Meldepflicht nach Artikel 10 Absatz 2 FinfraV-FINMA in der Fassung der Änderung vom 26. Januar 2017 ist bis zum 31. August 2017 zu erfüllen.
+
+###### Art. 50b[^35] Übergangsbestimmung zur Änderung vom 8. Dezember 2022
+
+<sup>1</sup> Die Meldepflicht nach Artikel 3 Absatz 1 Buchstaben c und e in der Fassung der Änderung vom 8. Dezember 2022 ist spätestens 15 Monate nach Inkrafttreten zu erfüllen.
+
+<sup>2</sup> Die Meldestellen passen ihre Reglemente nach Artikel 5 Absatz 5 und die technischen Spezifikationen spätestens 6 Monate nach Inkrafttreten entsprechend an und informieren die Meldepflichtigen über diese Anpassung.
 
 ###### Art. 51 Inkrafttreten
 
@@ -625,19 +631,13 @@ Anhang 1
 | Art | Referenzzinssatz | Abwicklungs-währung | Laufzeit | Art der Abwicklungswährung | Option | Art des Nominalwerts |
 |---|---|---|---|---|---|---|
 | 1. Basis-Swap | EURIBOR | EUR | 28T–50J | dieselbe Währung | nein | konstant oder variabel |
-| 2. Basis-Swap | LIBOR | GBP | 28T–50J | dieselbe Währung | nein | konstant oder variabel |
-| 3. Basis-Swap | LIBOR | JPY | 28T–30J | dieselbe Währung | nein | konstant oder variabel |
-| 4. Basis-Swap | LIBOR | USD | 28T–50J | dieselbe Währung | nein | konstant oder variabel |
-| 5. Fixed-to-Float | EURIBOR | EUR | 28T–50J | dieselbe Währung | nein | konstant oder variabel |
-| 6. Fixed-to-Float | LIBOR | GBP | 28T–50J | dieselbe Währung | nein | konstant oder variabel |
-| 7. Fixed-to-Float | LIBOR | JPY | 28T–30J | dieselbe Währung | nein | konstant oder variabel |
-| 8. Fixed-to-Float | LIBOR | USD | 28T–50J | dieselbe Währung | nein | konstant oder variabel |
-| 9. Forward Rate Agreement | EURIBOR | EUR | 3T–3J | dieselbe Währung | nein | konstant oder variabel |
-| 10. Forward Rate Agreement | LIBOR | GBP | 3T–3J | dieselbe Währung | nein | konstant oder variabel |
-| 11. Forward Rate Agreement | LIBOR | USD | 3T–3J | dieselbe Währung | nein | konstant oder variabel |
-| 12. Overnight Index Swap | EONIA | EUR | 7T–3J | dieselbe Währung | nein | konstant oder variabel |
-| 13. Overnight Index Swap | FedFunds | USD | 7T–3J | dieselbe Währung | nein | konstant oder variabel |
-| 14. Overnight Index Swap | SONIA | GBP | 7T–3J | dieselbe Währung | nein | konstant oder variabel |
+| 2. Fixed-to-Float | EURIBOR | EUR | 28T–50J | dieselbe Währung | nein | konstant oder variabel |
+| 3. Forward Rate Agreement | EURIBOR | EUR | 3T–3J | dieselbe Währung | nein | konstant oder variabel |
+| 4. Overnight Index Swap | FedFunds | USD | 7T–3J | dieselbe Währung | nein | konstant oder variabel |
+| 5. Overnight Index Swap | €STR | EUR | 7T–3J | dieselbe Währung | nein | konstant oder variabel |
+| 6. Overnight Index Swap | SONIA | GBP | 7T–50J | dieselbe Währung | nein | konstant oder variabel |
+| 7. Overnight Index Swap | SOFR | USD | 7T–3J | dieselbe Währung | nein | konstant oder variabel |
+| 8. Overnight Index Swap | TONA | JPY | 7T–30J | dieselbe Währung | nein | konstant oder variabel |
 
 ## II. OTC-Kreditderivate
 
@@ -654,13 +654,13 @@ Anhang 2
 
 I
 
-Die Börsenverordnung-FINMA vom 25. Oktober 2008[^32] wird aufgehoben.
+Die Börsenverordnung-FINMA vom 25. Oktober 2008[^36] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^33]
+…[^37]
 
 [^1]: SR 954.1
 [^2]: SR 954.11
@@ -673,25 +673,29 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^9]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
 [^10]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
 [^11]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^12]: Ausdruck gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^13]: Eingefügt durch Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^14]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^15]: SR 172.021.2
-[^16]: Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
+[^12]: Fassung gemäss Ziff. I der V der FINMA vom 8. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 845).
+[^13]: Fassung gemäss Ziff. I der V der FINMA vom 8. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 845).
+[^14]: Aufgehoben durch Ziff. I der V der FINMA vom 8. Dez. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 845).
+[^15]: Ausdruck gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^16]: Eingefügt durch Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
 [^17]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^18]: SR 950.1
-[^19]: SR 951.31
-[^20]: Weil es sich bei den Bewilligungsträgern überwiegend um Gesellschaften handelt, wird hier auf die Paarform verzichtet.
-[^21]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^22]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^23]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^18]: SR 172.021.2
+[^19]: Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
+[^20]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^21]: SR 950.1
+[^22]: SR 951.31
+[^23]: Weil es sich bei den Bewilligungsträgern überwiegend um Gesellschaften handelt, wird hier auf die Paarform verzichtet.
 [^24]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^25]: Weil es sich bei den Emittenten überwiegend um juristische Personen handelt, wird hier auf die Paarform verzichtet.
+[^25]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
 [^26]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^27]: Weil es sich bei den Anbietern überwiegend um juristische Personen handelt, wird hier auf die Paarform verzichtet.
-[^28]: Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
-[^29]: Berichtigung vom 26. Nov. 2021 (AS 2021 775).
-[^30]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^31]: Eingefügt durch Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
-[^32]: [AS 2008 6521; 2011 6285; 2013 1117]
-[^33]: Die Änderungen können unter AS 2015 5509 konsultiert werden.
+[^27]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^28]: Weil es sich bei den Emittenten überwiegend um juristische Personen handelt, wird hier auf die Paarform verzichtet.
+[^29]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^30]: Weil es sich bei den Anbietern überwiegend um juristische Personen handelt, wird hier auf die Paarform verzichtet.
+[^31]: Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
+[^32]: Berichtigung vom 26. Nov. 2021 (AS 2021 775).
+[^33]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^34]: Eingefügt durch Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
+[^35]: Eingefügt durch Ziff. I der V der FINMA vom 8. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 845).
+[^36]: [AS 2008 6521; 2011 6285; 2013 1117]
+[^37]: Die Änderungen können unter AS 2015 5509 konsultiert werden.
