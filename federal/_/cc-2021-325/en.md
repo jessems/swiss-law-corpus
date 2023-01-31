@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230101-en-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230201/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230201-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 1 January 2023)
+of 4 June 2021 (Status as of 1 February 2023)
 
 The Swiss Federal Council,
 
@@ -640,6 +640,7 @@ Annex 2
 |---|---|
 | Johnson&Johnson | Janssen COVID-19 vaccine |
 | CanSino | Convidecia (Ad5.CoV2‑S) |
+| Sanofi Pasteur | VidPrevtyn Beta |
 
 - 3.2.2
   Indication of level of vaccination in the case of basic immunisation:
@@ -656,6 +657,7 @@ Annex 2
 |---|---|
 | AstraZeneca | Vaxzevria (ChAdOx1 nCoV-19) |
 | Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 |
+|  | Spikevax Bivalent Original/Omicron BA.4-5 |
 | Novavax | Nuvaxovid (NVX-CoV2373) |
 | Indian Council for Medical Research | Bharat Biotech Covaxin |
 | Pfizer/BioNTech | Comirnaty (BNT162b2) Comirnaty Bivalent Original/Omicron BA.1 Comirnaty Original/Omicron BA.4/5 |
