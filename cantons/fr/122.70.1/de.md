@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.1/versions/7467/show_as_json"
+version: "2023-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.1/versions/8361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Staatspersonal
 
 (StPG)
 
-vom 17.10.2001 (Fassung in Kraft getreten am 01.01.2022)
+vom 17.10.2001 (Fassung in Kraft getreten am 01.02.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -176,7 +176,7 @@ beschliesst:
 
 <sup>2</sup> Die Bewertungskriterien werden aus den Anforderungen im intellektuellen, psychosozialen und physischen Bereich und aus der Verantwortung der Funktion abgeleitet.
 
-<sup>3</sup> Der Staatsrat erlässt mit Weisungen den Funktionsbeschrieb und das Funktionsbewertungssystem. Er reiht die Funktionen in Gehaltsklassen ein. Die Einreihung wird in einem Staatsratsbeschluss veröffentlicht.
+<sup>3</sup> Der Staatsrat erlässt mit Weisungen den Funktionsbeschrieb und das Funktionsbewertungssystem. Er reiht die Funktionen in Gehaltsklassen ein. Die Einreihung wird in einer Verordnung veröffentlicht.
 
 ###### Art. 18 Beschrieb, Bewertung und Einreihung der Funktionen – Kommission für die Bewertung und Einreihung der Funktionen
 
@@ -1074,7 +1074,7 @@ beschliesst:
 
 ###### Art. 127b Personal- und Sozialberatung
 
-<sup>1</sup> Die Personal- und Sozialberatung des Staates Freiburg bearbeitet in Papierform oder in einem Informationssystem Daten, die sich auf Personen beziehen, die diese Beratungsdienste in Anspruch nehmen, und die sie für die Erfüllung ihrer Aufgaben benötigt, namentlich:
+<sup>1</sup> Die Personal- und Sozialberatung des Staates Freiburg[^2] bearbeitet in Papierform oder in einem Informationssystem Daten, die sich auf Personen beziehen, die diese Beratungsdienste in Anspruch nehmen, und die sie für die Erfüllung ihrer Aufgaben benötigt, namentlich:
 
 - a) zu Beeinträchtigungen der körperlichen oder psychischen Gesundheit;
 - b) zu psychosozialen Risiken am Arbeitsplatz;
@@ -1243,7 +1243,7 @@ beschliesst:
 
 ###### Art. 143 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^2]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^3]
 
 <sup>2</sup> Er kann gewisse Bestimmungen auch später in Kraft setzen.
 
@@ -1418,6 +1418,7 @@ BL/AGS 2001 f 471 / d 478
 | 22.06.2021 | Art. 127c | eingefügt | 01.01.2022 | 2021_078 |
 | 22.06.2021 | Art. 131 | aufgehoben | 01.01.2022 | 2021_078 |
 | 22.06.2021 | Art. 132 Abs. 3 | aufgehoben | 01.01.2022 | 2021_078 |
+| 17.01.2023 | Art. 17 Abs. 3 | geändert | 01.02.2023 | 2023_004 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1462,6 +1463,7 @@ BL/AGS 2001 f 471 / d 478
 | Art. 14 | aufgehoben | 22.06.2021 | 01.01.2022 | 2021_078 |
 | Art. 15 | aufgehoben | 22.06.2021 | 01.01.2022 | 2021_078 |
 | Art. 16 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 17 Abs. 3 | geändert | 17.01.2023 | 01.02.2023 | 2023_004 |
 | Art. 18 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 20 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -1590,4 +1592,5 @@ BL/AGS 2001 f 471 / d 478
 | Art. 140 | geändert | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
 
 [^1]: Die Artikel 92–94 in der Fassung des Gesetzes vom 17. Oktober 2001 sind nie in Kraft getreten und gelten als aufgehoben durch die Gesetz vom 22. Juni 2021.
-[^2]: Datum des Inkrafttretens: 1. Januar 2003. Ausgenommen davon sind die Artikel 48 Abs. 2, 78–90, 96–107, 110, 136–138 und 140, die am 1. Januar 2004 in Kraft getreten sind (V 03.11.2003). Das Datum des Inkrafttretens der Artikel 92–94 wird zu einem späteren Zeitpunkt festgelegt (V 25.06.2002).
+[^2]: Die Sozial- und Personalberatung des Staates Freiburg wird in der Ausführungsverordnung als «Beratungsstelle Espace Gesundheit-Soziales (CESS)» bezeichnet (vgl. Art. 1 der Verordnung vom 18. Dezember 2018 über die Beratungsstelle Gesundheit-Soziales (SGF 122.70.15)).
+[^3]: Datum des Inkrafttretens: 1. Januar 2003. Ausgenommen davon sind die Artikel 48 Abs. 2, 78–90, 96–107, 110, 136–138 und 140, die am 1. Januar 2004 in Kraft getreten sind (V 03.11.2003). Das Datum des Inkrafttretens der Artikel 92–94 wird zu einem späteren Zeitpunkt festgelegt (V 25.06.2002).
