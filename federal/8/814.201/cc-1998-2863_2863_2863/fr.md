@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230101-fr-xml-4.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230201-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des eaux
 
 (OEaux)
 
-du 28 octobre 1998 (État le 1<sup>er</sup> janvier 2023)
+du 28 octobre 1998 (État le 1<sup>er</sup> février 2023)
 
 Le Conseil fédéral suisse,
 
@@ -851,39 +851,76 @@ Si l’autorité constate que les eaux ne satisfont pas aux exigences fixées da
 
 <sup>2</sup> Si plusieurs sources de pollution sont impliquées, les mesures à prendre par les responsables doivent être harmonisées.
 
+###### Art. 47a[^81] Contrôle des aires de remplissage et de lavage
+
+<sup>1</sup> Les cantons recensent et contrôlent au moins une fois dans un délai de quatre ans les aires de remplissage et de lavage des utilisateurs professionnels et commerciaux de produits phytosanitaires sur lesquelles sont remplis ou nettoyés les pulvérisateurs et les atomiseurs.
+
+<sup>2</sup> En fonction de la gravité du risque de pollution des eaux, ils veillent à ce qu’il soit remédié immédiatement, mais au plus tard dans un délai de deux ans, aux manquements constatés.
+
+<sup>3</sup> Ils remettent à l’OFEV tous les quatre ans un rapport sur l’état d’avancement du recensement et des contrôles, sur les manquements constatés ainsi que sur les mesures qui ont été prises pour y remédier.
+
 ###### Art. 48 Analyses et mesures
 
-<sup>1</sup> Les analyses et les mesures sont établies d’après les règles reconnues de la technique; sont notamment reconnues comme telles les normes du CEN (Comité européen de normalisation)[^81] ou d’autres normes qui permettent d’obtenir des résultats équivalents.
+<sup>1</sup> Les analyses et les mesures sont établies d’après les règles reconnues de la technique; sont notamment reconnues comme telles les normes du CEN (Comité européen de normalisation)[^82] ou d’autres normes qui permettent d’obtenir des résultats équivalents.
 
 <sup>2</sup> Dans la mesure où la présente ordonnance ne contient aucune prescription sur le mode et la fréquence des prélèvements ainsi que sur la manière de procéder pour déterminer si les exigences sont respectées, l’autorité fixe elle-même des prescriptions au cas par cas.
+
+<sup>3</sup> Les cantons communiquent à l’OFEV, selon ses indications, les résultats de leurs analyses et de leurs enquêtes sur les pesticides dans les eaux au plus tard le 1<sup>er</sup> juin de chaque année.[^83]
+
+###### Art. 48a[^84] Déclaration de dépassement d’une valeur limite
+
+<sup>1</sup>
+
+L’OFEV déclare les pesticides aux services d’homologation des produits phytosanitaires et des produits biocides pour qu’ils réexaminent l’autorisation lorsque:
+
+- a. les pesticides ou les produits issus de leur dégradation dépassent de manière répétée et étendue la valeur limite de 0,1 µg/l dans les eaux qui servent à l’approvisionnement en eau potable ou sont prévues à cet effet (art. 9, al. 3, let. a, LEaux), ou
+- b. les pesticides dépassent de manière répétée et étendue les valeurs limites justifiées du point de vue écotoxicologique dans les eaux superficielles (art. 9, al. 3, let. b, LEaux).
+
+<sup>2</sup> Sont considérées comme valeurs limites justifiées du point de vue écotoxicologique les exigences chiffrées relatives à la qualité des eaux prévues à l’annexe 2, ch. 11, al. 3, tableau, n<sup>o</sup> 4, qui s’écartent de la valeur générale de 0,1 µg/l.
+
+<sup>3</sup>
+
+Une valeur limite au sens de l’art. 9, al. 3, LEaux est considérée comme dépassée de manière répétée et étendue dans les eaux qui servent à l’approvisionnement en eau potable ou sont prévues à cet effet lorsque les conditions suivantes sont réunies:
+
+- a. en l’espace d’un an, un dépassement est constaté dans au moins trois cantons;
+- b. un dépassement est constaté dans au moins 5 % des eaux analysées;
+- c. l’étendue visée aux let. a et b est constatée au moins lors de deux ans sur une période de cinq ans consécutifs.
+
+<sup>4</sup>
+
+Une valeur limite au sens de l’art. 9, al. 3, LEaux est considérée comme dépassée de manière répétée et étendue dans les eaux superficielles lorsque les conditions suivantes sont réunies:
+
+- a. en l’espace d’un an, un dépassement est constaté dans au moins trois cantons;
+- b. un dépassement est constaté dans au moins 10 % des eaux analysées;
+- c. l’étendue visée aux let. a et b est constatée au moins lors de deux ans sur une période de cinq ans consécutifs.
 
 ###### Art. 49 Information
 
 <sup>1</sup> L’OFEV informe la population de l’état des eaux et de leur protection, pour autant que cela présente un intérêt national; en particulier, il rédige et publie des rapports sur l’état de la protection des eaux en Suisse. Les cantons lui fournissent les indications nécessaires.
 
-<sup>2</sup> Les cantons informent la population de l’état des eaux et de leur protection sur leur territoire; ce faisant, ils fournissent des informations sur les mesures prises et sur leur efficacité, ainsi que sur les lieux de baignade qui ne remplissent pas les conditions requises pour la baignade (annexe 2, ch. 11, al. 1, let. e).[^82]
+<sup>2</sup> Les cantons informent la population de l’état des eaux et de leur protection sur leur territoire; ce faisant, ils fournissent des informations sur les mesures prises et sur leur efficacité, ainsi que sur les lieux de baignade qui ne remplissent pas les conditions requises pour la baignade (annexe 2, ch. 11, al. 1, let. e).[^85]
 
-###### Art. 49a[^83] Géoinformation
+###### Art. 49a[^86] Géoinformation
 
-L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^84].
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^87].
 
-###### Art. 50[^85]
+###### Art. 50[^88]
 
-###### Art. 51 Décisions, recommandations et commissions internationales[^86]
+###### Art. 51 Décisions, recommandations et commissions internationales[^89]
 
 <sup>1</sup>
 
-Le Département est habilité à approuver, avec l’accord du Département fédéral de l’économie, de la formation et de la recherche, les décisions et recommandations découlant des accords internationaux suivants:[^87]
+Le Département est habilité à approuver, avec l’accord du Département fédéral de l’économie, de la formation et de la recherche, les décisions et recommandations découlant des accords internationaux suivants:[^90]
 
-- a. Convention du 22 septembre 1992 sur la protection du milieu marin de l’Atlantique du Nord-Est (OSPAR)[^88];
-- b. Accord du 29 avril 1963 concernant la Commission internationale pour la protection du Rhin contre la pollution[^89];
-- c. Convention du 3 décembre 1976 relative à la protection du Rhin contre la pollution chimique[^90].
+- a. Convention du 22 septembre 1992 sur la protection du milieu marin de l’Atlantique du Nord-Est (OSPAR)[^91];
+- b. Accord du 29 avril 1963 concernant la Commission internationale pour la protection du Rhin contre la pollution[^92];
+- c. Convention du 3 décembre 1976 relative à la protection du Rhin contre la pollution chimique[^93].
 
 <sup>2</sup> Si des tiers le demandent, l’OFEV leur présente les décisions et les recommandations qui ont été approuvées.
 
-<sup>3</sup> Le département nomme les membres des délégations suisses auprès des commissions internationales chargées de la protection des eaux.[^91]
+<sup>3</sup> Le département nomme les membres des délégations suisses auprès des commissions internationales chargées de la protection des eaux.[^94]
 
-# Chapitre 8a[^92] Taxe fédérale sur les eaux usées
+# Chapitre 8a[^95] Taxe fédérale sur les eaux usées
 
 ###### Art. 51a Montant de la taxe
 
@@ -902,7 +939,7 @@ Les cantons doivent:
 
 <sup>2</sup> Il peut facturer la taxe aux cantons qui en font la demande, dans la mesure où ils expliquent percevoir la taxe auprès des stations d’épuration des eaux usées sur leur territoire selon le même modèle que l’OFEV. Ils présentent leur demande au plus tard le 31 mars à l’OFEV.
 
-<sup>3</sup> Le délai de paiement est de 60 jours à compter du moment de l’exigibilité. La taxe est exigible à partir de la réception de la facture ou, si celle-ci est contestée, à partir de l’entrée en vigueur de la décision fixant la taxe selon l’al. 1. Un intérêt moratoire de 5 % est dû en cas de retard de paiement.[^93]
+<sup>3</sup> Le délai de paiement est de 60 jours à compter du moment de l’exigibilité. La taxe est exigible à partir de la réception de la facture ou, si celle-ci est contestée, à partir de l’entrée en vigueur de la décision fixant la taxe selon l’al. 1. Un intérêt moratoire de 5 % est dû en cas de retard de paiement.[^96]
 
 ###### Art. 51d Prescription
 
@@ -919,9 +956,9 @@ La prescription est interrompue et recommence à courir:
 
 # Chapitre 9 Octroi de subventions fédérales
 
-## Section 1[^94] Mesures
+## Section 1[^97] Mesures
 
-###### Art. 52 Élimination de l’azote dans les installations d’évacuation et d’épuration des eaux usées[^95]
+###### Art. 52 Élimination de l’azote dans les installations d’évacuation et d’épuration des eaux usées[^98]
 
 <sup>1</sup> Le montant des indemnités globales pour les installations et les équipements servant à l’élimination de l’azote (art. 61, al. 1, LEaux) est fonction du nombre de tonnes d’azote éliminées chaque année.
 
@@ -929,7 +966,7 @@ La prescription est interrompue et recommence à courir:
 
 <sup>3</sup> Le montant des indemnités globales est négocié entre l’OFEV et le canton concerné.
 
-###### Art. 52a[^96] Élimination des composés traces organiques dans les installations d’évacuation et d’épuration des eaux usées
+###### Art. 52a[^99] Élimination des composés traces organiques dans les installations d’évacuation et d’épuration des eaux usées
 
 <sup>1</sup> Les indemnités pour les mesures servant à l’élimination des composés traces organiques selon l’art. 61*a*, al. 1, LEaux sont allouées aux cantons individuellement.
 
@@ -951,13 +988,13 @@ S’agissant des installations d’élimination des déchets qui sont subvention
 
 <sup>3</sup> Le montant des indemnités globales est négocié entre l’Office fédéral de l’agriculture (OFAG) et le canton concerné.
 
-###### Art. 54a[^97] Planification des mesures de revitalisation
+###### Art. 54a[^100] Planification des mesures de revitalisation
 
 <sup>1</sup> Le montant des indemnités globales pour la planification de mesures destinées à revitaliser les eaux (art. 62*b*, al. 1, LEaux) dépend de la longueur des cours d’eau et des rives des étendues d’eau inclus dans la planification.
 
 <sup>2</sup> Le montant des indemnités globales est négocié entre l’OFEV et le canton concerné.
 
-###### Art. 54b[^98] Réalisation de mesures de revitalisation
+###### Art. 54b[^101] Réalisation de mesures de revitalisation
 
 <sup>1</sup>
 
@@ -986,7 +1023,7 @@ Des indemnités peuvent être allouées au cas par cas lorsque les mesures:
 
 <sup>5</sup> Des indemnités ne sont allouées pour des revitalisations que si le canton concerné a établi une planification de revitalisations répondant aux exigences de l’art. 41*d.*
 
-<sup>6</sup> Aucune indemnité ne sera allouée en vertu de l’art. 62*b*, al. 1, LEaux pour des mesures devant être réalisées en application de l’art. 4 de la loi fédérale du 21 juin 1991 sur l’aménagement des cours d’eau[^99].
+<sup>6</sup> Aucune indemnité ne sera allouée en vertu de l’art. 62*b*, al. 1, LEaux pour des mesures devant être réalisées en application de l’art. 4 de la loi fédérale du 21 juin 1991 sur l’aménagement des cours d’eau[^102].
 
 ###### Art. 55 Études de base
 
@@ -1029,13 +1066,13 @@ Les aides financières allouées pour l’information de la population se monten
 
 <sup>4</sup> Les art. 61*c* et 61*d* s’appliquent par analogie à la procédure.
 
-###### Art. 58[^100] Coûts imputables
+###### Art. 58[^103] Coûts imputables
 
 <sup>1</sup> Ne sont imputables que les coûts effectifs et directement nécessaires à l’accomplissement approprié de la tâche subventionnée. Ils comprennent également les coûts d’installations pilotes et, dans le cas des revitalisations d’eaux, les coûts engendrés par l’achat des terrains nécessaires.
 
 <sup>2</sup> Ne sont en particulier pas imputables les taxes et les impôts.
 
-## Section 2[^101] Procédure pour l’octroi d’indemnités globales
+## Section 2[^104] Procédure pour l’octroi d’indemnités globales
 
 ###### Art. 59 Demande
 
@@ -1055,7 +1092,7 @@ La demande contient les indications relatives:
 
 Est compétent pour conclure la convention-programme:
 
-- a.[^102] l’OFEV pour les indemnités concernant les installations d’évacuation et d’épuration des eaux, de même que pour la planification et la réalisation de mesures destinées à revitaliser les eaux;
+- a.[^105] l’OFEV pour les indemnités concernant les installations d’évacuation et d’épuration des eaux, de même que pour la planification et la réalisation de mesures destinées à revitaliser les eaux;
 - b. l’OFAG pour les indemnités concernant les mesures prises par l’agriculture.
 
 <sup>2</sup>
@@ -1072,7 +1109,7 @@ La convention–programme est conclue par région. Elle a notamment pour objets:
 La durée de la convention-programme portant sur des indemnités est:
 
 - a. de six ans en général pour les mesures prises par l’agriculture;
-- b. de quatre ans pour les autres mesures.[^103]
+- b. de quatre ans pour les autres mesures.[^106]
 
 <sup>4</sup> L’office fédéral compétent édicte des directives sur la procédure à suivre dans le cadre des conventions-programmes et sur les informations et documents relatifs aux objets de celles-ci.
 
@@ -1104,9 +1141,9 @@ L’office fédéral compétent retient tout ou partie des paiements échelonné
 
 <sup>3</sup> Si des installations ou des constructions qui ont bénéficié d’indemnités sont affectées à un autre but, l’office fédéral compétent peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
 
-<sup>4</sup> Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’office fédéral ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)[^104].
+<sup>4</sup> Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’office fédéral ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)[^107].
 
-## Section 3[^105] Procédure pour l’octroi d’indemnités ou d’aides financières au cas par cas
+## Section 3[^108] Procédure pour l’octroi d’indemnités ou d’aides financières au cas par cas
 
 ###### Art. 61c Demande
 
@@ -1124,7 +1161,7 @@ L’office fédéral compétent retient tout ou partie des paiements échelonné
 
 <sup>1</sup> Si en dépit d’une mise en demeure, le bénéficiaire d’une indemnité ou d’une aide financière n’exécute pas la mesure ou l’exécute de manière imparfaite, l’indemnité ou l’aide financière n’est pas versée ou est réduite.
 
-<sup>2</sup> Si les indemnités ou aides financières ont été versées et que le bénéficiaire, en dépit d’une mise en demeure, n’exécute pas la mesure ou l’exécute de manière imparfaite, la restitution est régie par l’art. 28 LSu[^106].
+<sup>2</sup> Si les indemnités ou aides financières ont été versées et que le bénéficiaire, en dépit d’une mise en demeure, n’exécute pas la mesure ou l’exécute de manière imparfaite, la restitution est régie par l’art. 28 LSu[^109].
 
 <sup>3</sup> Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
 
@@ -1140,11 +1177,11 @@ En matière de compte rendu et de contrôle, lors d’indemnités et d’aides f
 
 La présente modification entre en vigueur le 1<sup>er</sup> janvier 1999.
 
-# Disposition transitoire de la modification du 18 octobre 2006[^107]
+# Disposition transitoire de la modification du 18 octobre 2006[^110]
 
 Les installations et les éléments d’installation qui ont été construits conformément aux prescriptions avant l’entrée en vigueur de la présente modification peuvent continuer à être exploités s’ils sont en état de fonctionner et s’ils ne présentent pas un danger concret de pollution des eaux; les réservoirs enterrés à simple paroi contenant des liquides de nature à polluer les eaux peuvent être exploités au plus tard jusqu’au 31 décembre 2014.
 
-# Dispositions transitoires de la modification du 4 mai 2011[^108]
+# Dispositions transitoires de la modification du 4 mai 2011[^111]
 
 <sup>1</sup> Les cantons déterminent l’espace réservé aux eaux visé aux art. 41*a* et 41*b* d’ici au 31 décembre 2018.
 
@@ -1154,15 +1191,15 @@ Les installations et les éléments d’installation qui ont été construits co
 - b. 20 m concernant les cours d’eau dont le fond du lit existant mesure plus de 12 m de large;
 - c. 20 m concernant les étendues d’eau d’une superficie supérieure à 0,5 ha.
 
-<sup>3</sup> En lieu et place des critères définis à l’art. 54*b*, al. 1, let. a et b, le montant des indemnités pour des revitalisations réalisées avant le 31 décembre 2024 peut être déterminé en fonction de l’ampleur des mesures.[^109]
+<sup>3</sup> En lieu et place des critères définis à l’art. 54*b*, al. 1, let. a et b, le montant des indemnités pour des revitalisations réalisées avant le 31 décembre 2024 peut être déterminé en fonction de l’ampleur des mesures.[^112]
 
 <sup>4</sup> L’art. 54*b* al. 5 ne s’applique pas aux revitalisations réalisées avant le 31 décembre 2015.
 
-# Disposition transitoire de la modification du 25 mai 2011[^110]
+# Disposition transitoire de la modification du 25 mai 2011[^113]
 
 L’autorité cantonale peut accorder, jusqu’au 31 décembre 2015, une dérogation au sens de l’art. 25, al. 1, aux exploitations qui, en raison de l’interdiction d’utiliser des sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas pour alimenter les animaux, ne satisfont plus aux exigences visées à l’art. 25, al. 3, let. c et d, lorsque ces exploitations peuvent prouver qu’elles avaient jusqu’alors recours à des sous-produits d’abattage et de boucherie ou des déchets de cuisine et restes de repas, et qu’il leur a été impossible de les remplacer par d’autres sous-produits alimentaires.
 
-# Dispositions transitoires de la modification du 4 novembre 2015[^111]
+# Dispositions transitoires de la modification du 4 novembre 2015[^114]
 
 <sup>1</sup> Les cantons veillent à ce que la mise en œuvre de toutes les mesures nécessaires au respect des exigences figurant à l’annexe 3.1, ch. 2, n<sup>o</sup> 8, commence au plus tard le 31 décembre 2035. Ils fixent la date limite pour réaliser les mesures, selon l’urgence de la situation et en tenant compte des aspects suivants:
 
@@ -1172,6 +1209,10 @@ L’autorité cantonale peut accorder, jusqu’au 31 décembre 2015, une déroga
 - d. la longueur du tronçon dans le cours d’eau affecté par le déversement des eaux usées.
 
 <sup>2</sup> Pour les captages et installations d’alimentation artificielle dans des aquifères karstiques ou fissurés fortement hétérogènes, il n’est pas nécessaire de délimiter les zones S<sub>h</sub> et S<sub>m</sub> visées à l’annexe 4, ch. 125, si les zones de protection des eaux souterraines et les aires d’alimentation ont été délimitées en vertu du droit en vigueur et si celles-ci ne font pas l’objet d’une révision importante.
+
+# Dispositions transitoires de la modification du 16 décembre 2022[^115]
+
+Les cantons recensent et contrôlent une première fois jusqu’au 31 décembre 2026 les aires de remplissage et de lavage visées à l’art. 47*a*. Tout manquement constaté est immédiatement corrigé, mais au plus tard jusqu’au 31 décembre 2028, en fonction de la gravité du risque de pollution des eaux. Jusqu’au terme de ces contrôles initiaux, les rapports (art. 47*a*, al. 3) sont établis chaque année.
 
 Annexe 1
 
@@ -1379,7 +1420,7 @@ Annexe 3.1
 - a. les eaux des ménages (eaux provenant effectivement des ménages et eaux de qualité comparable);
 - b. les eaux de ruissellement s’écoulant des surfaces bâties ou imperméabilisées et évacuées avec les eaux des ménages.
 
-<sup>2</sup> Les exigences qui suivent sont applicables aux eaux polluées communales provenant des stations d’épuration de plus de 200 équivalent-habitants (EH[^112]). Elles sont applicables au point de déversement pour l’exploitation normale; les situations exceptionnelles, telles que de très fortes précipitations, sont réservées.
+<sup>2</sup> Les exigences qui suivent sont applicables aux eaux polluées communales provenant des stations d’épuration de plus de 200 équivalent-habitants (EH[^116]). Elles sont applicables au point de déversement pour l’exploitation normale; les situations exceptionnelles, telles que de très fortes précipitations, sont réservées.
 
 <sup>3</sup> L’autorité fixe cas par cas, en fonction des conditions locales, les exigences auxquelles doivent satisfaire les eaux polluées communales provenant de stations d’épuration de 200 EH ou moins et les eaux de déversoirs d’orage dans les réseaux d’égouts en système unitaire.
 
@@ -1400,7 +1441,7 @@ Annexe 3.1
 |  |  | Dans ces cas, on procédera à une nitrification durant toute l’année. *Remarque: l’azote obtenu par la méthode de Kjeldahl est la somme de l’azote contenu dans l’ammonium, l’ammoniac et les substances azotées organiques.* |
 | 6 | Nitrite *(N-NO**<sub>2</sub>**<sup>-</sup>**)* | 0,3 mg/l N (valeur indicative) |
 | 7 | Composés organiques halogénés adsorbables *(AOX)* | 0,08 mg/l X Si la valeur n’est pas respectée, l’autorité identifiera les substances impliquées, évaluera leur provenance et fixera le cas échéant les exigences à poser conformément aux annexes 3.2 et 3.3. |
-| 8 | Substances organiques qui peuvent polluer les eaux même en faible concentration *(composés traces organiques)* | Le taux d’épuration par rapport aux eaux polluées brutes, mesuré à partir d’une sélection de substances doit atteindre 80 % pour les eaux usées provenant des installations suivantes:– installations auxquelles sont raccordés 80 000 habitants ou plus;– installations auxquelles sont raccordés 24 000 habitants ou plus dans le bassin versant de lacs; le canton peut accorder des dérogations si le bénéfice d’une épuration est faible pour l’environnement et pour l’approvisionnement en eau potable;– installations auxquelles sont raccordés 8000 habitants ou plus, qui déversent leur effluent dans un cours d’eau contenant plus de 10 % d’eaux usées non épurées des composés traces organiques; le canton désigne, dans le cadre d’une planification dans le bassin versant, les installations qui doivent prendre des mesures;– autres installations auxquelles sont raccordés 8000 habitants ou plus si une épuration est indispensable en raison de conditions hydrogéologiques spéciales;–[^113] ... Le Département précise dans une ordonnance les substances avec lesquelles le taux d’épuration sera mesuré et le mode de calcul qui sera appliqué. |
+| 8 | Substances organiques qui peuvent polluer les eaux même en faible concentration *(composés traces organiques)* | Le taux d’épuration par rapport aux eaux polluées brutes, mesuré à partir d’une sélection de substances doit atteindre 80 % pour les eaux usées provenant des installations suivantes:– installations auxquelles sont raccordés 80 000 habitants ou plus;– installations auxquelles sont raccordés 24 000 habitants ou plus dans le bassin versant de lacs; le canton peut accorder des dérogations si le bénéfice d’une épuration est faible pour l’environnement et pour l’approvisionnement en eau potable;– installations auxquelles sont raccordés 8000 habitants ou plus, qui déversent leur effluent dans un cours d’eau contenant plus de 10 % d’eaux usées non épurées des composés traces organiques; le canton désigne, dans le cadre d’une planification dans le bassin versant, les installations qui doivent prendre des mesures;– autres installations auxquelles sont raccordés 8000 habitants ou plus si une épuration est indispensable en raison de conditions hydrogéologiques spéciales;–[^117] … Le Département précise dans une ordonnance les substances avec lesquelles le taux d’épuration sera mesuré et le mode de calcul qui sera appliqué. |
 | 9 | Demande biochimique en oxygène *(DBO**<sub>5</sub>**, avec blocage de la nitrification)* | Pour les installations de moins de 10 000 EH, où les concentrations de DBO<sub>5</sub> dans les eaux polluées peuvent avoir des effets néfastes sur la qualité de l’eau d’un cours d’eau, les valeurs fixées sont les suivantes:– concentration dans les eaux déversées: 20 mg/l O<sub>2</sub> et – taux d’épuration par rapport aux eaux polluées brutes: 90 % Pour les installations de 10 000 EH et plus, où les concentrations de DBO<sub>5</sub> dans les eaux polluées peuvent avoir des effets néfastes sur la qualité de l’eau d’un cours d’eau, les valeurs fixées sont les suivantes:– concentration dans les eaux déversées: 15 mg/l O<sub>2</sub> et – taux d’épuration par rapport aux eaux polluées brutes: 90 % |
 
 ## 3 Exigences supplémentaires pour les eaux polluées qui sont déversées dans des eaux sensibles
@@ -1524,7 +1565,7 @@ Annexe 3.2
 
 ## 3 Exigences particulières pour des substances déterminées provenant de branches industrielles données
 
-En plus des exigences suivantes, les décisions et les recommandations internationales qui ont été approuvées par le Conseil fédéral ou le département en vertu de l’art. 51 sont applicables sur l’ensemble du territoire suisse.[^114]
+En plus des exigences suivantes, les décisions et les recommandations internationales qui ont été approuvées par le Conseil fédéral ou le département en vertu de l’art. 51 sont applicables sur l’ensemble du territoire suisse.[^118]
 
 ### 31 Préparation des denrées alimentaires
 
@@ -1793,7 +1834,7 @@ Les périmètres de protection des eaux souterraines sont délimités de manièr
 
 Lorsque les eaux sont polluées par l’exploitation des sols dans les aires d’alimentation Z<sub>u</sub> et Z<sub>o</sub>, du fait de l’entraînement par le ruissellement et par la lixiviation de substances telles que des produits phytosanitaires ou des engrais, les cantons définissent les mesures nécessaires pour assurer la protection des eaux. Sont par exemple considérées comme telles les mesures consistant à:
 
-- a. restreindre l’utilisation des produits phytosanitaires et des engrais que les cantons déterminent en vertu des annexes 2.5, ch. 1.1, al. 4, et 2.6, ch. 3.3.1, al. 3, de l’O du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^115];
+- a. restreindre l’utilisation des produits phytosanitaires et des engrais que les cantons déterminent en vertu des annexes 2.5, ch. 1.1, al. 4, et 2.6, ch. 3.3.1, al. 3, de l’O du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^119];
 - b. limiter les surfaces de grandes cultures et de cultures maraîchères;
 - c. limiter le choix des cultures, de la rotation et des techniques culturales;
 - d. renoncer à retourner les prairies à l’automne;
@@ -1811,11 +1852,11 @@ Lorsque les eaux sont polluées par l’exploitation des sols dans les aires d�
 - b. les constructions diminuant le volume d’emmagasinement ou la section d’écoulement de l’aquifère; l’autorité peut accorder des dérogations pour des motifs importants si toute menace pour l’utilisation de l’eau potable peut être exclue;
 - c. l’infiltration d’eaux à évacuer, à l’exception des eaux non polluées (art. 3, al. 3) à travers une couche de sol biologiquement active;
 - d. la réduction préjudiciable des couches protectrices (sol et couches de couverture);
-- e. les canalisations soumises à la loi du 4 octobre 1963 sur les installations de transport par conduites[^116], à l’exception des conduites de gaz;
+- e. les canalisations soumises à la loi du 4 octobre 1963 sur les installations de transport par conduites[^120], à l’exception des conduites de gaz;
 - f. les circuits thermiques qui prélèvent ou rejettent de la chaleur dans le soussol;
 - g. les réservoirs et les conduites enterrés contenant des liquides de nature à polluer les eaux;
 - h. les réservoirs contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 450 l par ouvrage de protection, à l’exception des réservoirs non enterrés pour huile de chauffage et huile diesel destinés à l’approvisionnement en énergie de bâtiments ou d’exploitations pour deux ans au maximum; le volume utile total de ces réservoirs ne doit pas dépasser 30 m<sup>3</sup> par ouvrage de protection;
-- i. les installations d’exploitation contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant faible[^117] ou de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant fort[^118].
+- i. les installations d’exploitation contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant faible[^121] ou de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant fort[^122].
 - [tab] <sup>2</sup> L’utilisation de produits pour la conservation du bois, de produits phytosanitaires et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6 de l’ORRChim.
 
 #### 221<sup>bis</sup> Zone S<sub>m</sub>
@@ -1918,12 +1959,12 @@ Annexe 5
 
 Sont abrogés:
 
-- a. l’ordonnance générale du 19 juin 1972[^119] sur la protection des eaux;
-- b. l’ordonnance du 8 décembre 1975[^120] sur le déversement des eaux usées;
-- c. l’ordonnance du 22 octobre 1981[^121] sur la représentation cartographique;
-- d. le règlement du 9 août 1972[^122] de la Commission fédérale de la protection des eaux.
+- a. l’ordonnance générale du 19 juin 1972[^123] sur la protection des eaux;
+- b. l’ordonnance du 8 décembre 1975[^124] sur le déversement des eaux usées;
+- c. l’ordonnance du 22 octobre 1981[^125] sur la représentation cartographique;
+- d. le règlement du 9 août 1972[^126] de la Commission fédérale de la protection des eaux.
 
-## 2. à 5. …[^123]
+## 2. à 5. …[^127]
 
 [^1]: RS 814.20
 [^2]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
@@ -2005,46 +2046,50 @@ Sont abrogés:
 [^78]: RS 814.01
 [^79]: RS 822.11
 [^80]: RS 832.20
-[^81]: Les normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch
-[^82]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
-[^83]: Introduit par l’annexe 2 ch. 7 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-[^84]: RS 510.620
-[^85]: Abrogé par le ch. II 2 de l’O du 12 août 2015, avec effet au 1er oct. 2015 (RO 2015 2903).
-[^86]: Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^87]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
-[^88]: FF 1993 III 873
-[^89]: [RO 1965 395, 1979 93 art. 2. RO 2003 1934 art. 19 ch. 1 let. a]. Voir actuellement la conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
-[^90]: [RO 1979 96, 1983 323, 1989 161. RO 2003 1934 art. 19 ch. 1 let. c]
-[^91]: Introduit par le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-[^92]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
-[^94]: Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
-[^96]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
-[^97]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
-[^98]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^99]: RS 721.100
-[^100]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
-[^101]: Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^81]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 3).
+[^82]: Les normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch
+[^83]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 3).
+[^84]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 3).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^86]: Introduit par l’annexe 2 ch. 7 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^87]: RS 510.620
+[^88]: Abrogé par le ch. II 2 de l’O du 12 août 2015, avec effet au 1er oct. 2015 (RO 2015 2903).
+[^89]: Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^91]: FF 1993 III 873
+[^92]: [RO 1965 395, 1979 93 art. 2. RO 2003 1934 art. 19 ch. 1 let. a]. Voir actuellement la conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
+[^93]: [RO 1979 96, 1983 323, 1989 161. RO 2003 1934 art. 19 ch. 1 let. c]
+[^94]: Introduit par le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
+[^95]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+[^97]: Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^98]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^99]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+[^100]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^101]: Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^102]: RS 721.100
 [^103]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
-[^104]: RS 616.1
-[^105]: Introduite par le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^106]: RS 616.1
-[^107]: RO 2006 4291
-[^108]: RO 2011 1955
-[^109]: Nouvelle teneur selon le ch. I 1 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
-[^110]: RO 2011 2407
-[^111]: RO 2015 4791
-[^112]: Un EH correspond à une charge polluante organique biologiquement dégradable déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
-[^113]: Entre en vigueur le 1er janv. 2028 (RO 2019 1489).
-[^114]: Commande: Office fédéral de l’environnement, 3003 Berne
-[^115]: RS 814.81
-[^116]: RS 746.1
-[^117]: RS 734.1
-[^118]: RS 734.2
-[^119]: [RO 1972 967, 1980 48, 1986 1254 ch. II 2, 1993 3022 ch. I, II, 1991 370 annexe ch. 6]
-[^120]: [RO 1975 2403, 1989 2048, 1993 3022 ch. IV 5]
-[^121]: [RO 1981 1738]
-[^122]: [RO 1972 1737]
-[^123]: Les mod. peuvent être consultées au RO 1998 2863.
+[^104]: Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
+[^107]: RS 616.1
+[^108]: Introduite par le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^109]: RS 616.1
+[^110]: RO 2006 4291
+[^111]: RO 2011 1955
+[^112]: Nouvelle teneur selon le ch. I 1 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
+[^113]: RO 2011 2407
+[^114]: RO 2015 4791
+[^115]: RO 2023 3
+[^116]: Un EH correspond à une charge polluante organique biologiquement dégradable déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
+[^117]: Entre en vigueur le 1er janv. 2028 (RO 2019 1489).
+[^118]: Commande: Office fédéral de l’environnement, 3003 Berne
+[^119]: RS 814.81
+[^120]: RS 746.1
+[^121]: RS 734.1
+[^122]: RS 734.2
+[^123]: [RO 1972 967, 1980 48, 1986 1254 ch. II 2, 1993 3022 ch. I, II, 1991 370 annexe ch. 6]
+[^124]: [RO 1975 2403, 1989 2048, 1993 3022 ch. IV 5]
+[^125]: [RO 1981 1738]
+[^126]: [RO 1972 1737]
+[^127]: Les mod. peuvent être consultées au RO 1998 2863.
