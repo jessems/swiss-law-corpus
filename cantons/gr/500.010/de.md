@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206734/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/227419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Verordnung zum Gesundheitsgesetz (VOzGesG)
-Vom 20. Juni 2017 (Stand 1. Juni 2021)
+Vom 20. Juni 2017 (Stand 1. Februar 2023)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 20. Juni 2017
@@ -61,11 +61,9 @@ b)
 bei der Erfüllung der ihnen obliegenden Aufgaben auf gesundheitsverträgliche
 Lösungen zu achten.
 2
-Sanitätsdienstliche Konzepte bei Veranstaltungen mit erhöhtem Risiko für Leib und
-Leben sind gemäss den Richtlinien des Interverbandes für Rettungswesen (IVR) zu
-erstellen und mit dem Rettungsdienst der entsprechenden Spitalregion abzustimmen.
-Die Konzepte sind mindestens zwei Monate vor Durchführung der Veranstaltung der
-Sanitätsnotrufzentrale 144 zur Kenntnisnahme einzureichen.
+Sanitätsdienstliche Konzepte bei Veranstaltungen mit erhöhtem Risiko für Leib
+und Leben sind gemäss den Richtlinien des Interverbandes für Rettungswesen (IVR)
+zu erstellen und mit dem Rettungsdienst der entsprechenden Spitalregion abzustimmen. Die Konzepte sind mindestens zwei Monate vor Durchführung der Veranstaltung der Sanitätsnotrufzentrale 144 zur Kenntnisnahme einzureichen.
 
 2. Gesundheitspolizeiliche Bewilligungen
 Art. 3
@@ -78,16 +76,23 @@ Art. 4
 Berufsausübung unter fachlicher Verantwortung
 1
 Gesundheitsfachpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung über ihre Tätigkeit wahrgenommen wird:
-a)
-bei Ärztinnen und Ärzten von einer Person, die über einen Facharzttitel in
-dem Fachgebiet verfügt, in dem sie die Verantwortung für die Tätigkeit für
-eine Ärztin oder einen Arzt übernimmt;
+a) * an anerkannten ärztlichen Weiterbildungsstätten von einer Person, die über
+einen Facharzttitel in dem Fachgebiet verfügt, in dem sie die Verantwortung
+für die Tätigkeit für eine Ärztin oder einen Arzt übernimmt. Die Supervision
+der Aus- und Weiterzubildenden muss durch die entsprechende Fachärztin
+oder den entsprechenden Facharzt gewährleistet sein. Freipraktizierende Ärztinnen und Ärzte dürfen pro Standort maximal eine Praxisassistenzärztin oder
+einen Praxisassistenzarzt anstellen. Zudem muss die lehrärztliche Präsenz
+mindestens 75 Prozent des Pensums der Praxisassistenzärztin oder des Praxisassistenzarztes betragen;
 abis) * bei Psychotherapeutinnen und Psychotherapeuten, die in Betrieben des Gesundheitswesens tätig sind, von einer Ärztin oder einem Arzt mit dem Facharzttitel Psychiatrie und Psychotherapie;
 b)
 bei den übrigen Gesundheitsfachpersonen von einer Person des gleichen
 Berufs.
 2
 Die die Verantwortung wahrnehmende Person muss zudem über eine Berufsausübungsbewilligung im Kanton verfügen.
+
+2
+
+500.010
 Art. 5
 Pflege von Angehörigen
 1
@@ -98,13 +103,10 @@ Ohne Bewilligung zulässige Tätigkeiten
 1
 Die Atlaslogie und die Craniosacraltherapie gelten nicht als Manipulationen an der
 Wirbelsäule und sind somit ohne Bewilligung zulässige Tätigkeiten.
-2
-
-500.010
 Art. 7
 Ohne Bewilligung nicht zulässige Tätigkeiten
 1
-Als Verrichtungen an den Zähnen oder in der Mundhöhle und somit als ohne Be willigung nicht zulässige Tätigkeiten gelten alle Behandlungsschritte in der Mundhöhle, so auch die Anfertigung und Anpassung von funktions-prothetischen Rekonstruktionen sowie die professionelle Zahnreinigung.
+Als Verrichtungen an den Zähnen oder in der Mundhöhle und somit als ohne Bewilligung nicht zulässige Tätigkeiten gelten alle Behandlungsschritte in der Mundhöhle, so auch die Anfertigung und Anpassung von funktions-prothetischen Rekonstruktionen sowie die professionelle Zahnreinigung.
 Art. 8
 Sprachkenntnisse
 1
@@ -114,7 +116,8 @@ gemeinsamen europäischen Referenzrahmen für Sprachen nachzuweisen.
 Art. 9
 Apothekerinnen und Apotheker
 1
-Apothekerinnen und Apotheker dürfen ohne ärztliche Verschreibung impfen, wenn:
+Apothekerinnen und Apotheker dürfen ohne ärztliche Verschreibung impfen,
+wenn:
 a)
 sie über eine Bewilligung zur Berufsausübung verfügen;
 b)
@@ -135,6 +138,9 @@ d) * Impfung gegen COVID-19.
 Apothekerinnen und Apotheker, die impfen möchten, müssen sich vorgängig mit
 dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker melden.
 
+3
+
+500.010
 4. Betriebe des Gesundheitswesens
 4.1. ALLGEMEINE VORAUSSETZUNGEN
 Art. 10
@@ -149,9 +155,7 @@ Betreuung. Die Liste enthält die Berufe der Fach- und Assistenzpersonen.
 Für die Ausübung von pflegerischen Verrichtungen haben die Personen, welche
 über ein ausländisches Diplom verfügen, dieses durch das Schweizerische Rote
 Kreuz anerkennen zu lassen.
-3
 
-500.010
 4.2. SPITÄLER, KLINIKEN UND GEBURTSHÄUSER
 Art. 11
 Quantitative Anforderungen
@@ -176,6 +180,10 @@ Personen, die eine medizinisch, pflegerisch oder geburtshilflich fachlich verant
 Die Fortbildung der am Spital tätigen Fachärztinnen beziehungsweise Fachärzte
 hat der Fortbildungsordnung des schweizerischen Instituts für ärztliche Weiter- und
 Fortbildung zu entsprechen.
+
+4
+
+500.010
 Art. 13
 Betriebliche Anforderungen
 1
@@ -195,10 +203,6 @@ oder Abteilung ist rund um die Uhr eine diplomierte Pflegefachperson oder
 Fachperson Gesundheit anwesend.
 2
 Bei Spitälern muss zudem der Notfalldienst rund um die Uhr erreichbar sein.
-
-4
-
-500.010
 Art. 14
 Qualitätsbericht
 1
@@ -222,6 +226,10 @@ Die Betriebe erfüllen die Anforderungen in räumlicher Hinsicht, wenn die räum
 den Anforderungen des Gesundheitsamtes an Räume und Freianlagen sowie an Demenzstationen von Pflegeheimen entspricht.
 2
 Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen.
+
+5
+
+500.010
 Art. 17
 Betriebliche Anforderungen
 1
@@ -246,10 +254,6 @@ h)
 ein prozessorientiertes Qualitätsmanagement einsetzen und zertifiziert sind.
 2
 Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen. *
-
-5
-
-500.010
 Art. 18
 Personelle Anforderungen
 1
@@ -280,7 +284,11 @@ a)
 Lernende des Bildungsganges Fachfrau oder Fachmann Gesundheit (FaGe) im
 Umfang eines Zwanzigstels des für eine angemessene Pflege und Betreuung
 notwendigen Personalbestandes auszubilden;
+6
+
+500.010
 b)
+
 Studierende der Höheren Fachschule Pflege (HF Pflege) im Umfang eines
 Sechzigstels des für eine angemessene Pflege und Betreuung notwendigen
 Personalbestandes auszubilden.
@@ -299,10 +307,6 @@ b)
 die Administration an Werktagen zu den Bürozeiten während mindestens fünf
 Stunden telefonisch erreichbar ist;
 c) * für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst durch eine Pflegefachperson FH oder HF rund um die Uhr bereitgestellt werden kann;
-
-6
-
-500.010
 d) * eine Pflegefachperson FH oder HF während den Pflegezeiten dem zur Pflege
 eingesetzten Personal für die Anleitung und Begleitung zur Verfügung steht.
 2
@@ -332,6 +336,9 @@ die ersten zwei Lehrjahre auszubilden.
 2
 Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen. *
 
+7
+
+500.010
 4.5. GEWERBSMÄSSIGER KRANKEN- UND
 VERUNFALLTENTRANSPORT
 Art. 23
@@ -342,12 +349,8 @@ Als Kranken- und Verunfalltentransport gilt der Transport von kranken oder verun
 Der Transport von kranken und verunfallten Personen gilt als gewerbsmässig,
 wenn er berufsmässig und gegen Entgelt erfolgt.
 3
-Die freie Arzt- und Spitalwahl gilt als berücksichtigt, wenn die kranke oder verun fallte Person einer anderen Organisation übergeben wird, die den Transport zur
+Die freie Arzt- und Spitalwahl gilt als berücksichtigt, wenn die kranke oder verunfallte Person einer anderen Organisation übergeben wird, die den Transport zur
 gewünschten Ärztin beziehungsweise zum gewünschten Arzt oder Spital durchführt.
-
-7
-
-500.010
 Art. 24
 Bewilligungsvoraussetzungen
 1
@@ -377,6 +380,10 @@ Patienteninteressen
 1
 Die Pflicht zur Wahrung der Interessen der Patientinnen und Patienten bezieht sich
 auf den gesundheitlichen Aspekt.
+
+8
+
+500.010
 Art. 27
 Meldepflicht bei Todesfällen
 1
@@ -391,9 +398,6 @@ kann;
 c)
 Leichen mit unbekannter oder unklarer Identität.
 
-8
-
-500.010
 5.2. GESUNDHEITSFACHPERSONEN
 Art. 28
 
@@ -419,8 +423,8 @@ Art. 30
 Notfalldienst
 1. Regionaler ärztlicher Notfalldienst *
 1
-Während der effektiven Öffnungszeiten der Praxis ist grundsätzlich jede Ärztin und
-jeder Arzt für die Notfallbehandlung der eigenen Patientinnen und Patienten zuständig. *
+Während der effektiven Öffnungszeiten der Praxis ist grundsätzlich jede Ärztin
+und jeder Arzt für die Notfallbehandlung der eigenen Patientinnen und Patienten zuständig. *
 2
 Aufgabe des regionalen ärztlichen Notfalldienstes ist die Sicherstellung der medizinischen Versorgung der Bevölkerung ausserhalb der Praxisöffnungszeiten bei Erkrankungen und Unfällen. Die Behandlung ist auf den Notfall zu beschränken. *
 3
@@ -428,31 +432,29 @@ Die diensthabende Ärztin oder der diensthabende Arzt hat während des regionale
 Notfalldienstes den Aufenthaltsort so zu wählen, dass die telefonische Erreichbarkeit
 jederzeit gewährleistet ist und der Notfalldiensteinsatz kurzfristig erbracht werden
 kann. *
-4
-Die diensthabende Ärztin oder der diensthabende Arzt hat den Behandlungszeitpunkt auf den medizinischen Zustand der den ärztlichen Notfalldienst beanspruchenden Person abzustimmen. Sofern die den ärztlichen Notfalldienst beanspruchende
-Person nicht in die Arztpraxis kommen kann, hat die medizinische Notfallversorgung mittels Hausbesuch am Ort der betreffenden Person zu erfolgen. *
-5
-Die diensthabende Ärztin oder der diensthabende Arzt hat die Ärztin oder den Arzt,
-welche oder welcher die Patientin oder den Patienten ordentlicherweise behandelt,
-über die Diagnose und die Behandlung schriftlich zu informieren. *
-6
-Ärztinnen und Ärzte, die in verschiedenen Regionen des Kantons tätig sind, sind in
-jeder Region entsprechend ihrem Arbeitspensum am jeweiligen Arbeitsort notfalldienstpflichtig. *
 
 9
 
 500.010
+Die diensthabende Ärztin oder der diensthabende Arzt hat den Behandlungszeitpunkt auf den medizinischen Zustand der den ärztlichen Notfalldienst beanspruchenden Person abzustimmen. Sofern die den ärztlichen Notfalldienst beanspruchende
+Person nicht in die Arztpraxis kommen kann, hat die medizinische Notfallversorgung mittels Hausbesuch am Ort der betreffenden Person zu erfolgen. *
+5
+Die diensthabende Ärztin oder der diensthabende Arzt hat die Ärztin oder den
+Arzt, welche oder welcher die Patientin oder den Patienten ordentlicherweise behandelt, über die Diagnose und die Behandlung schriftlich zu informieren. *
+6
+Ärztinnen und Ärzte, die in verschiedenen Regionen des Kantons tätig sind, sind in
+jeder Region entsprechend ihrem Arbeitspensum am jeweiligen Arbeitsort notfalldienstpflichtig. *
 7
-
 Zur Gewährleistung der Versorgungssicherheit kann die Notfalldienstpflicht nach
 Rücksprache mit dem Gesundheitsamt auch ausserhalb der eigenen Notfalldienstregion geleistet werden. *
 8
 Ärztinnen und Ärzte, die auch in anderen Kantonen tätig sind, sind im Kanton entsprechend ihrem Arbeitspensum notfalldienstpflichtig. *
+4
+
 Art. 30a *
 2. Zahnärztlicher Notfalldienst
 1
-Während der effektiven Öffnungszeiten der Praxis ist grundsätzlich jede Zahnärztin
-und jeder Zahnarzt für die Notfallbehandlung der eigenen Patientinnen und Patienten zuständig.
+Während der effektiven Öffnungszeiten der Praxis ist grundsätzlich jede Zahnärz tin und jeder Zahnarzt für die Notfallbehandlung der eigenen Patientinnen und Patienten zuständig.
 2
 Aufgabe des zahnärztlichen Notfalldienstes ist die Sicherstellung der zahnärztlichen Versorgung der Bevölkerung ausserhalb der Praxisöffnungszeiten bei zahnmedizinischen Problemen. Die Behandlung ist auf den Notfall zu beschränken.
 3
@@ -469,7 +471,10 @@ oder den Zahnarzt, welche oder welcher die Patientin oder den Patienten ordentli
 Zahnärztinnen und Zahnärzte, welche die Voraussetzungen zur Erlangung der Berufsausübung erfüllen und im Kanton tätig sind, sind zur Teilnahme am regionalen
 Notfalldienst der kantonalen Standesorganisation gemäss deren Regelung verpflichtet, wenn sie während drei Jahren bei einer Zahnärztin oder einem Zahnarzt mit Berufsausübungsbewilligung und drei Jahren Berufsausübung in eigener fachlicher
 Verantwortung tätig gewesen sind.
-7
+
+10
+
+500.010
 Zahnärztinnen und Zahnärzte, die in verschiedenen Regionen des Kantons tätig
 sind, sind in jeder Region entsprechend ihrem Arbeitspensum am jeweiligen Arbeitsort notfalldienstpflichtig.
 8
@@ -480,10 +485,8 @@ Zahnärztinnen und Zahnärzte, die auch in anderen Kantonen tätig sind, sind gr
 10
 Das Gesundheitsamt kann in Fällen gemäss Absatz 9 nach Rücksprache mit der
 kantonalen Standesorganisation eine Reduktion der Notfalldienstpflicht bewilligen.
+7
 
-10
-
-500.010
 Art. 30b *
 Leistungsvereinbarung mit dem Bündner Ärzteverein
 1
@@ -515,6 +518,9 @@ Obhuts- und Schutzpflichten
 Die Obhuts- und Schutzpflichten verpflichten die Betriebe des Gesundheitswesens,
 die Patientinnen und Patienten durch geeignete, auf das individuelle Gefährdungspotential abgestimmte Massnahmen vor Schaden zu bewahren.
 
+11
+
+500.010
 6. Rechte der Patientinnen und Patienten
 Art. 33
 Seelsorge
@@ -532,9 +538,6 @@ Die ganzheitliche Betreuung beinhaltet die umfassende Berücksichtigung aller
 Aspekte des unheilbar kranken Menschen unter Beachtung seiner Lebensbedingungen, seiner Vorstellung von Krankheit und Gesundheit sowie seiner Wünsche, am
 Behandlungsprozess teilzunehmen oder sich in ihm passiv zu verhalten.
 
-11
-
-500.010
 7. Verhütung und Bekämpfung übertragbarer Krankheiten des
 Menschen
 Art. 35
@@ -542,6 +545,15 @@ Vollzugsbehörde
 1
 Das Gesundheitsamt vollzieht die dem Kanton in der Bundesgesetzgebung über die
 Bekämpfung übertragbarer Krankheiten zugewiesenen Aufgaben.
+
+8. Schutz vor nichtionisierender Strahlung in Solarien und in der
+Kosmetik *
+Art. 36 *
+Vollzugsbehörde
+1
+Das Gesundheitsamt vollzieht die dem Kanton in der Bundesgesetzgebung über
+den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall zugewiesenen Aufgaben im Bereich der Verwendung von Solarien und von Produkten
+für kosmetische Zwecke.
 
 12
 
@@ -576,6 +588,9 @@ Beschluss
 27.04.2021
 27.04.2021
 27.04.2021
+24.01.2023
+24.01.2023
+24.01.2023
 
 Inkrafttreten
 01.01.2018
@@ -605,6 +620,9 @@ Inkrafttreten
 01.06.2021
 01.06.2021
 01.06.2021
+01.02.2023
+01.02.2023
+01.02.2023
 
 Element
 Erlass
@@ -634,6 +652,9 @@ Art. 30 Abs. 7
 Art. 30 Abs. 8
 Art. 30a
 Art. 30b
+Art. 4 Abs. 1, a)
+Titel 8.
+Art. 36
 
 Änderung
 Erstfassung
@@ -661,6 +682,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -692,6 +716,9 @@ AGS Fundstelle
 2021-016
 2021-016
 2021-016
+2023-001
+2023-001
+2023-001
 
 13
 
@@ -701,6 +728,7 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 1bis
+Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, abis)
 Art. 9 Abs. 2, c)
 Art. 9 Abs. 2, c)
@@ -726,12 +754,15 @@ Art. 30 Abs. 7
 Art. 30 Abs. 8
 Art. 30a
 Art. 30b
+Titel 8.
+Art. 36
 
 14
 
 Beschluss
 20.06.2017
 10.02.2020
+24.01.2023
 10.02.2020
 10.02.2020
 26.01.2021
@@ -757,10 +788,13 @@ Beschluss
 27.04.2021
 27.04.2021
 27.04.2021
+24.01.2023
+24.01.2023
 
 Inkrafttreten
 01.01.2018
 01.02.2020
+01.02.2023
 01.02.2020
 01.02.2020
 01.02.2021
@@ -786,10 +820,13 @@ Inkrafttreten
 01.06.2021
 01.06.2021
 01.06.2021
+01.02.2023
+01.02.2023
 
 Änderung
 Erstfassung
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -815,10 +852,13 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2017-024
 2020-002
+2023-001
 2020-002
 2020-002
 2021-003
@@ -844,3 +884,5 @@ AGS Fundstelle
 2021-016
 2021-016
 2021-016
+2023-001
+2023-001

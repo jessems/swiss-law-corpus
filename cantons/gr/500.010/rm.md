@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206734/rm"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/227419/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinaziun tar la lescha da sanadad (OtLSan)
-dals 20-06-2017 (versiun dals 01-06-2021)
+dals 20-06-2017 (versiun dals 01-02-2023)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 20 da zercladur 2017
@@ -93,23 +93,30 @@ Pratica da la professiun sut responsabladad professiunala
 Las persunas spezialisadas dal sectur da sanadad senza permissiun per pratitgar la
 professiun dastgan pratitgar activitads che dovran ina permissiun, sche la
 responsabladad per lur activitad vegn surpigliada:
-a)
-en cas da medias e medis: d'ina persuna che ha in titel da media spezialista u
-medi spezialist en il sectur spezial, en il qual ella surpiglia la responsabladad
-per l'activitad per ina media u in medi;
+a) * en instituziuns da furmaziun supplementara: d'ina persuna che ha in titel da
+media spezialista u medi spezialist en il sectur spezial, en il qual ella surpiglia
+la responsabladad per l'activitad per ina media u in medi; La supervisiun da
+las persunas en scolaziun u en furmaziun supplementara sto vegnir garantida
+da la media spezialista respectiva u dal medi spezialist respectiv. Medias e
+medis che pratitgeschan en moda libra dastgan engaschar per lieu
+maximalmain ina media assistenta da pratica u in medi assistent da pratica.
+Plinavant sto la media u il medi ch'instruescha esser preschent durant almain
+75 pertschient dal pensum da la media assistenta da pratica u dal medi
+assistent da pratica;
 abis) * en cas da psicoterapeutas e psicoterapeuts che lavuran en manaschis dal sectur
 da sanadad: d'ina media u d'in medi cun in titel da medi spezialist en
 psichiatria ed en psicoterapia;
+
+2
+
+500.010
 b)
+
 en cas da las autras persunas spezialisadas dal sectur da sanadad: d'ina persuna
 da la medema professiun.
 2
 La persuna che surpiglia la responsabladad sto ultra da quai posseder ina
 permissiun per pratitgar la professiun en il chantun.
-
-2
-
-500.010
 Art. 5
 Tgira da confamigliaras e confamigliars
 1
@@ -325,16 +332,15 @@ a)
 emprendistas ed emprendists che frequentan la scolaziun sco spezialista u
 spezialist da sanadad, en la dimensiun d'in 20avel dal dumber da persunal ch'è
 necessari per ina tgira ed assistenza adequata;
-
-6
-
-500.010
 b)
-
 studentas e students da la scola spezialisada superiura da tgira (SSS-tgira) en
 la dimensiun d'in 60avel dal dumber da persunal ch'è necessari per ina tgira ed
 assistenza adequata.
+6
+
+500.010
 2
+
 L'uffizi da sanadad po prevair excepziuns da cas a cas.
 
 4.4. SERVETSCHS DA LA TGIRA ED ASSISTENZA A CHASA
@@ -383,6 +389,7 @@ spezialisada superiura da tgira (SSS-tgira) en la dimensiun d'in 60avel dal
 dumber da persunal effectiv da la tgira ed assistenza.
 2
 L'Uffizi da sanadad po permetter excepziuns da cas a cas. *
+
 7
 
 500.010
@@ -494,8 +501,6 @@ d'urgenza. *
 9
 
 500.010
-3
-
 Durant il servetsch regiunal d'urgenza sto la media u il medi en servetsch tscherner
 ses lieu da dimora uschia, che la cuntanschibladad per telefon è garantida da tut
 temp e ch'il servetsch d'urgenza po vegnir ademplì a curta vista. *
@@ -519,6 +524,8 @@ l'Uffizi da sanadad è perencletg cun quai. *
 8
 Medias e medis che lavuran er en auters chantuns, ston prestar servetsch d'urgenza
 en il chantun confurm a lur pensum da lavur. *
+3
+
 Art. 30a *
 2. servetsch dentistic d'urgenza
 1
@@ -552,8 +559,6 @@ atgna responsabladad professiunala.
 10
 
 500.010
-7
-
 Dentistas e dentists che lavuran en differentas regiuns dal chantun, ston prestar
 servetsch d'urgenza en mintga regiun confurm a lur pensum da lavur al lieu da lavur
 respectiv.
@@ -568,6 +573,8 @@ servetsch d'urgenza cumplain en il chantun.
 En cas tenor l'alinea 9 po l'Uffizi da sanadad – suenter avair consultà
 l'organisaziun professiunala chantunala – permetter ina reducziun da l'obligaziun da
 prestar servetsch d'urgenza.
+7
+
 Art. 30b *
 Cunvegna da prestaziun cun l'Uniun grischuna da medis
 1
@@ -630,6 +637,16 @@ Autoritad executiva
 L'uffizi da sanadad exequescha las incumbensas che la legislaziun federala davart il
 cumbat cunter malsognas transmissiblas attribuescha al chantun.
 
+8. Protecziun cunter radiaziuns nunionisantas en solariums ed en
+la cosmetica *
+Art. 36 *
+Autoritad executiva
+1
+En il sectur da l'utilisaziun da solariums e da products per intents cosmetics
+exequescha l'Uffizi da sanadad las incumbensas ch'èn vegnidas attribuidas al
+chantun tras la legislaziun federala davart la protecziun cunter ils privels da las
+radiaziuns nunionisantas e dal sun.
+
 12
 
 500.010
@@ -663,6 +680,9 @@ Conclus
 27-04-2021
 27-04-2021
 27-04-2021
+24-01-2023
+24-01-2023
+24-01-2023
 
 Entrada en vigur
 01-01-2018
@@ -692,6 +712,9 @@ Entrada en vigur
 01-06-2021
 01-06-2021
 01-06-2021
+01-02-2023
+01-02-2023
+01-02-2023
 
 Element
 relasch
@@ -721,6 +744,9 @@ Art. 30 al. 7
 Art. 30 al. 8
 Art. 30a
 Art. 30b
+Art. 4 al. 1, a)
+Titel 8.
+Art. 36
 
 Modificaziun
 emprima versiun
@@ -748,6 +774,9 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
+integraziun
+midada
 integraziun
 integraziun
 
@@ -779,6 +808,9 @@ Publicaziun en la CUL
 2021-016
 2021-016
 2021-016
+2023-001
+2023-001
+2023-001
 
 13
 
@@ -788,6 +820,7 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 1bis
+Art. 4 al. 1, a)
 Art. 4 al. 1, abis)
 Art. 9 al. 2, c)
 Art. 9 al. 2, c)
@@ -813,12 +846,15 @@ Art. 30 al. 7
 Art. 30 al. 8
 Art. 30a
 Art. 30b
+Titel 8.
+Art. 36
 
 14
 
 Conclus
 20-06-2017
 10-02-2020
+24-01-2023
 10-02-2020
 10-02-2020
 26-01-2021
@@ -844,10 +880,13 @@ Conclus
 27-04-2021
 27-04-2021
 27-04-2021
+24-01-2023
+24-01-2023
 
 Entrada en vigur
 01-01-2018
 01-02-2020
+01-02-2023
 01-02-2020
 01-02-2020
 01-02-2021
@@ -873,10 +912,13 @@ Entrada en vigur
 01-06-2021
 01-06-2021
 01-06-2021
+01-02-2023
+01-02-2023
 
 Modificaziun
 emprima versiun
 integraziun
+midada
 integraziun
 midada
 midada
@@ -902,10 +944,13 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2017-024
 2020-002
+2023-001
 2020-002
 2020-002
 2021-003
@@ -931,3 +976,5 @@ Publicaziun en la CUL
 2021-016
 2021-016
 2021-016
+2023-001
+2023-001
