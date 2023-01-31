@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX C/1/1"
 title: "Gesetz zur Entwicklung des Tourismus"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/194234/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/227379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6820"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IX C/1/1
 Gesetz zur Entwicklung des Tourismus *
 (Tourismusentwicklungsgesetz, TEG)
-Vom 6. Mai 2007 (Stand 1. Juli 2018)
+Vom 6. Mai 2007 (Stand 1. Februar 2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -20,6 +20,8 @@ Vom 6. Mai 2007 (Stand 1. Juli 2018)
 Art. 1
 
 Wirkungsziele
+
+1
 
 Der Kanton und die Gemeinden fördern das touristische Potenzial des
 Kantons Glarus mit dem Ziel einer nachhaltigen Entwicklung. Sie schaffen
@@ -36,11 +38,11 @@ die Interessen der einheimischen Bevölkerung und der Gäste.
 Sie setzen sich dafür ein, dass der glarnerische Tourismus seine Wettbewerbsfähigkeit und Wertschöpfung verbessern kann.
 4
 Sie unterstützen Massnahmen zur Förderung des Aufenthalts- und Tagestourismus.
-1
-
 Art. 2
 
 Instrumente
+
+1
 
 Der Kanton und die Gemeinden: *
 a. *
@@ -73,8 +75,6 @@ g.
 die Förderung der Zusammenarbeit,
 h.
 Institutionen.
-1
-
 SBE X/4 207
 
 1
@@ -84,6 +84,8 @@ IX C/1/1
 Art. 3
 
 Allgemeine Voraussetzungen
+
+1
 
 Finanzhilfen
 a.
@@ -101,11 +103,11 @@ c.
 das Vorhaben mit genügend Eigenmitteln ausgestattet ist.
 3
 Auf Finanzhilfen besteht kein Rechtsanspruch.
-1
-
 Art. 4
 
 Arten
+
+1
 
 Finanzhilfen können gewährt werden als
 a.
@@ -116,20 +118,19 @@ c.
 Sicherstellungen oder Defizitdeckungsgarantien.
 2
 Bei wiederkehrend ausgerichteten Finanzhilfen legt die zuständige kantonale Verwaltungsbehörde regelmässig die Leistungsziele in einer Leistungsvereinbarung fest.
-1
-
 Art. 5
 
 Ansätze *
+
+1
 
 Der Ansatz beträgt bis zu 50 Prozent der massgebenden Kosten bei
 Projekten und bis zu 25 Prozent bei Infrastruktur-Investitionen.
 2
 Für Investitionen in systemrelevante, touristische Kerninfrastrukturen zumindest regionaler Bedeutung, die ansonsten nicht kostendeckend erstellt
 und betrieben werden könnten, gilt ein Maximalansatz von 40 Prozent. *
-1
-
 Art. 6
+1
 
 Bemessung
 
@@ -149,7 +150,6 @@ f.
 wirtschaftliche Möglichkeiten der Trägerin oder des Trägers,
 g.
 Leistungen Dritter.
-1
 
 2
 
@@ -157,6 +157,8 @@ IX C/1/1
 Art. 7
 
 Bedingungen und Auflagen
+
+1
 
 Finanzhilfen können mit Bedingungen und Auflagen verbunden werden wie
 die Festlegung des Verwendungszwecks der Mittel oder der Berichterstattung über die Entwicklung des Vorhabens.
@@ -170,11 +172,11 @@ b.
 Einhaltung der Gesamtarbeitsverträge oder der orts- und branchenüblichen Arbeitsbedingungen,
 c.
 Führen einer kaufmännischen Buchhaltung.
-1
-
 Art. 8
 
 Ausschluss
+
+1
 
 Keine Finanzhilfen werden gewährt an Vorhaben, die
 a.
@@ -186,11 +188,11 @@ c.
 einzig der Strukturerhaltung dienen,
 d.
 die in der Verordnung festgelegte Mindestgrösse nicht erreichen.
-1
-
 Art. 9
 
 Nachträgliche Gesuche
+
+1
 
 Hat die Umsetzung des Vorhabens zum Zeitpunkt der Gesuchseinreichung
 schon begonnen, werden Finanzhilfen nur gewährt, wenn
@@ -199,16 +201,16 @@ die zuständige kantonale Verwaltungsbehörde der Ausführung
 vorgängig zugestimmt hat oder
 b.
 nachträgliche, unvorhersehbare Umstände eine kantonale Unterstützung erforderlich machen.
-1
 
 3. Tourismusfonds
 Art. 10
+1
+
 Die Beiträge werden aus dem Tourismusfonds erbracht.
 Der Tourismusfonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt 1) geführt und von der Staatskasse verwaltet.
 3
 Der Landrat kann jeweils bis zu vier Millionen Franken für vier Jahre in den
 Tourismusfonds einlegen. *
-1
 2
 
 1)
@@ -220,6 +222,8 @@ GS VI A
 IX C/1/1
 4. Marktbearbeitung
 Art. 11
+1
+
 Die Gemeinden finanzieren die Marktbearbeitung selber.
 Der Kanton kann die Marktbearbeitung mit Projektbeiträgen unterstützen,
 wenn
@@ -230,13 +234,14 @@ eine Tourismusregion vollständig neu positioniert wird,
 c.
 gesamtkantonale oder kantonsübergreifende Kooperationen im
 Marketing realisiert werden.
-1
 2
 
 5. Kurtaxe und Tourismusförderungsabgabe
 Art. 12
 
 Grundsatz
+
+1
 
 Die Gemeinden erheben eine Kurtaxe für das Beherbergen von Gästen sowie für den Aufenthalt in Ferienhäusern und Ferienwohnungen. Sie können
 ausserdem eine Tourismusförderungsabgabe erheben. *
@@ -245,18 +250,16 @@ Als Beherbergen gilt das entgeltliche und unentgeltliche Überlassen von
 Wohnraum, Platz in einem Massenlager oder der Möglichkeit zum Campieren. Dauert das Überlassen länger als einen Monat, so können Pauschalen erhoben werden. *
 3
 Die Gemeinden haben die Bestimmungen über Kurtaxen und Tourismusförderungsabgaben dem zuständigen Departement zur Genehmigung vorzulegen.
-1
-
 Art. 13
+1
 
 Abgabepflicht und Bezug
 
 Eine Kurtaxe haben zu entrichten:
 a.
 die Betreiber von
-1.
-gewerbsmässigen Beherbergungsbetrieben gemäss
-Gastgewerbegesetz Artikel 2 Buchstabe d2),
+1. *
+gewerbsmässigen Beherbergungsbetrieben,
 2.
 Gruppenunterkünften,
 3.
@@ -267,23 +270,18 @@ die Eigentümer von Ferienwohnungen und Ferienhäusern.
 Die Kurtaxe wird in der Regel durch die Beherbergenden eingezogen und
 kann auf den Beherbergungspreis überwälzt werden. Die Beherbergenden
 haben gegenüber den zuständigen Gemeindestellen eine Meldepflicht bezüglich aller abgabepflichtigen Personen.
-1
-
-2)
-
-4
-
-GS IX B/22/1
-
-IX C/1/1
+3
 Die Tourismusförderungsabgabe ist von juristischen Personen mit Sitz
 oder Betriebsstätte in der Gemeinde und selbstständig erwerbstätigen natürlichen Personen mit Geschäftsbetrieb oder Betriebsstätte in der Gemeinde zu entrichten. Territoriale Abstufungen und solche nach Branchen sind
 zulässig.
-3
+4
 
+IX C/1/1
 Art. 14
 
 Ausnahmen
+
+1
 
 Keine Abgaben sind zu entrichten für die Beherbergung von
 a.
@@ -297,11 +295,11 @@ Kindern unter sechs Jahren.
 2
 Kinder und Jugendliche zwischen sechs und 16 Jahren haben die hälftigen
 Abgaben zu entrichten.
-1
-
 Art. 15
 
 Ansätze für Kurtaxen *
+
+1
 
 Die Gemeinden legen die Tagestaxen und die Pauschalen fest. Die Tagestaxe für Gäste beträgt höchstens fünf Franken. Die Jahrespauschalen betragen höchstens 450 Franken pro Objekt oder neun Franken pro Schlafplatz in
 Gruppenunterkünften und Clubhäusern. *
@@ -316,11 +314,11 @@ allfälliges Dienstpersonal; für Gäste sind die ordentlichen Kurtaxen zu entri
 Der Regierungsrat kann für weitere Fälle einen Pauschalbetrag festlegen,
 wenn der Aufwand für die Erhebung gemäss Absatz 2 unverhältnismässig
 ist.
-1
-
 Art. 16
 
 Verwendung der Mittel
+
+1
 
 Die Kurtaxen sind für die Finanzierung von touristischen Einrichtungen,
 Veranstaltungen und Dienstleistungen zu verwenden, die überwiegend im
@@ -329,7 +327,6 @@ Marktbearbeitung im Tourismus zu verwenden. *
 2
 Die Gemeinden können die Erhebung und Verwendung dieser Abgaben
 Tourismusorganisationen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben.
-1
 
 5
 
@@ -338,6 +335,8 @@ IX C/1/1
 Art. 17
 
 Rechtspflege und Vollstreckung
+
+1
 
 Gegen Verfügungen der Gemeinden kann binnen 30 Tagen beim zuständigen Departement und gegen dessen Entscheide beim Verwaltungsgericht
 Beschwerde geführt werden.
@@ -351,27 +350,26 @@ Verfügungen betreffend die Rückforderung gewährter Finanzhilfen. *
 4
 Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem
 Gesetz über die Verwaltungsrechtspflege1). *
-1
-
 Art. 18
 
 Strafbestimmung
+
+1
 
 Wer die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis
 1000 Franken bestraft.
 2
 Unabhängig von der Busse sind in jedem Falle nicht bezahlte Beträge
 nachzuzahlen.
-1
 
 7. Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz vom 5. Mai 1991 zur Förderung des Tourismus wird aufgehoben.
 1
 
+Das Gesetz vom 5. Mai 1991 zur Förderung des Tourismus wird aufgehoben.
 Art. 20
 1
 
@@ -588,6 +586,16 @@ geändert
 
 SBE 2018 29
 
+01.05.2022
+
+01.02.2023
+
+Art. 13 Abs. 1, a., 1.
+
+geändert
+
+SBE 2023 03
+
 7
 
 IX C/1/1
@@ -732,6 +740,16 @@ Art. 12 Abs. 2
 geändert
 
 SBE 2018 29
+
+Art. 13 Abs. 1, a., 1.
+
+01.05.2022
+
+01.02.2023
+
+geändert
+
+SBE 2023 03
 
 Art. 15
 
