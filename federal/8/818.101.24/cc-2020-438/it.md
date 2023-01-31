@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20230101-it-xml-7.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20230201-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 1° gennaio 2023)
+del 19 giugno 2020 (Stato 1° febbraio 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 3, 4, 5 lettere a e b, nonché 8 della legge COVID-19 <br>del 25 settembre 2020[^1]; <br>visto l’articolo 63 capoverso 3 della legge del 15 dicembre 2000[^2] sugli <br>agenti terapeutici;<br>visto l’articolo 41 capoverso 1 della legge del 28 settembre 2012[^3] sulle epidemie (LEp),[^4]
+visti gli articoli 3, 4, 5 lettere a e b, nonché 8 della legge COVID-19 <br>del 25 settembre 2020[^1]; <br>visto l’articolo 63 capoverso 3 della legge del 15 dicembre 2000[^2] sugli <br>agenti terapeutici; <br>visto l’articolo 41 capoverso 1 della legge del 28 settembre 2012[^3] sulle epidemie (LEp),[^4]
 
 ordina:
 
@@ -171,7 +171,7 @@ Il Gruppo di lavoro interdipartimentale materiale medico è costituito da rappre
 
 <sup>3</sup> Il SSC può, sentito il Gruppo di lavoro interdipartimentale materiale medico, attribuire materiale medico importante a Cantoni, organizzazioni di utilità pubblica e terzi.
 
-<sup>4</sup> ... [^34]
+<sup>4</sup> ...[^34]
 
 ###### Art. 16 Fornitura e distribuzione di materiale medico importante
 
@@ -276,7 +276,7 @@ I test rapidi non automatizzati per il rilevamento diretto del SARS-CoV-2 sul si
 
 <sup>2</sup> I test rapidi SARS-CoV-2 possono essere eseguiti anche al di fuori della sede delle strutture di cui al capoverso 1 lettera b, a condizione che uno specialista con un titolo di perfezionamento rilasciato dall’Associazione svizzera dei laboratori medici in Svizzera (FAMH), un medico o un farmacista si assuma la responsabilità del rispetto dei requisiti di cui al presente articolo e agli articoli 24*a* e 24*b*.[^64]
 
-<sup>3</sup> Se le strutture di cui al capoverso 1 lettera a offrono test rapidi SARS-CoV-2 al di fuori della loro sede, devono notificare queste offerte al Cantone.[^65]
+<sup>3</sup> Le strutture di cui al capoverso 1 lettera a che offrono test rapidi SARS-CoV-2 al di fuori della loro sede autorizzata devono disporre di un’autorizzazione da parte di Swissmedic e notificare queste offerte al Cantone della loro sede.[^65]
 
 <sup>4</sup>
 
@@ -656,7 +656,7 @@ Allegato 7
 [^62]: RS 831.20
 [^63]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^64]: Nuovo testo giusta il n. I dell’O del 21 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 838).
-[^65]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^65]: Nuovo testo giusta il n. I dell’O del 21 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 838).
 [^66]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^67]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^68]: Introdotto dal n. I dell’O del 12 mar. 2021 (RU 2021 145). Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
@@ -678,7 +678,7 @@ Allegato 7
 [^84]: Introdotti dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Abrogati dal n. I dell’O del 21 dic. 2022, con effetto dal 1° gen. 2023 (RU 2022 838).
 [^85]: Abrogato dal n. I dell’O del 21 dic. 2022, con effetto dal 1° gen. 2023 (RU 2022 838).
 [^86]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio) (RU 2021 5). Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 al 31 mar. 2022 (RU 2021 881; art. 29 cpv. 7).
-[^87]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
+[^87]: [RU 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. 2]
 [^88]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
 [^89]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
 [^90]: Abrogato dal n. I dell’O del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 96).

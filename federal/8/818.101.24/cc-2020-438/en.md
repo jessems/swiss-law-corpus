@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20230101-en-xml-5.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20230201/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20230201-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 1 January 2023)
+of 19 June 2020 (Status as of 1 February 2023)
 
 The Swiss Federal Council,
 
@@ -271,48 +271,48 @@ FFP masks under paragraph 1 held in federal and cantonal stocks may be supplied 
 
 Non-automated single-patient rapid tests for direct detection of Sars-CoV-2 (Sars-CoV-2 rapid tests) for specialist use may only be carried out in the following facilities:[^59]
 
-- a.[^60] laboratories licensed under Article 16 EpidA;
-- b.[^61] medical practices, pharmacies and hospitals, homes for the elderly and care homes and socio-medical institutions, and test centres operated by or on behalf of the canton.
+- a.[^60] laboratories licensed under Article 16 of the Epidemics Act of 28 September 2012<sup>[^61]</sup> (EpidA);
+- b.[^62] medical practices, pharmacies and hospitals, homes for the elderly and care homes and socio-medical institutions, and test centres operated by or on behalf of the canton.
 
-<sup>1bis</sup> They may also be carried out in and by organisations that provide nursing services and other assistance at home as well as by assistants as defined in the Federal Act of 19 June 1959[^62] on Invalidity Insurance (InvIA).[^63]
+<sup>1bis</sup> They may also be carried out in and by organisations that provide nursing services and other assistance at home as well as by assistants as defined in the Federal Act of 19 June 1959[^63] on Invalidity Insurance (InvIA).[^64]
 
-<sup>2</sup> Sars-CoV-2 rapid tests may also be carried out at a location outside the facilities mentioned in paragraph 1 letter b provided a specialist with a CET qualification awarded by the Swiss «The Medical Laboratories of Switzerland» Federation (FAMH), a doctor or a pharmacist accepts responsibility for complying with the requirements of this article and Articles 24*a* and 24*b*.[^64]
+<sup>2</sup> Sars-CoV-2 rapid tests may also be carried out at a location outside the facilities mentioned in paragraph 1 letter b provided a specialist with a CET qualification awarded by the Swiss «The Medical Laboratories of Switzerland» Federation (FAMH), a doctor or a pharmacist accepts responsibility for complying with the requirements of this article and Articles 24*a* and 24*b*.[^65]
 
-<sup>3</sup> If facilities under paragraph 1 letter a offer Sars-CoV-2 rapid tests at a location outside the facilities, they must notify the canton of their offer.[^65]
+<sup>3</sup> If facilities under paragraph 1 letter a offer Sars-CoV-2 rapid tests at a location outside the licensed facilities, they require a licence from Swissmedic and must notify the canton at the location of their offer.[^66]
 
 <sup>4</sup>
 
-Facilities under paragraphs 1 letter b and 1<sup>bis</sup> may carry out Sars-CoV-2 rapid tests for specialist use without a licence under Article 16 EpidA and outside closed systems provided they comply with the following conditions:[^66]
+Facilities under paragraphs 1 letter b and 1<sup>bis</sup> may carry out Sars-CoV-2 rapid tests for specialist use without a licence under Article 16 EpidA and outside closed systems provided they comply with the following conditions:[^67]
 
 - a. Suitable safety measures and precautionary measures plans to protect persons, animals, the environment and biological diversity have been prepared and implemented.
-- b.[^67] The tests are only carried out by persons specifically trained for this purpose according to the instructions provided by the test manufacturer.
+- b.[^68] The tests are only carried out by persons specifically trained for this purpose according to the instructions provided by the test manufacturer.
 - c. The test results are interpreted under the supervision of persons with the required expertise; external experts may also be consulted.
 - d. The facilities keep records that permit the traceability and prove the quality of the test systems used. The records must be preserved.
 - e. The facilities are authorised by the canton to carry out such tests.
 
-<sup>4bis</sup> Sars-CoV-2 rapid tests for self-testing by the public (Sars-CoV-2 self-tests) may be supplied and used if they are intended for self-testing by the manufacturer and certified accordingly.[^68]
+<sup>4bis</sup> Sars-CoV-2 rapid tests for self-testing by the public (Sars-CoV-2 self-tests) may be supplied and used if they are intended for self-testing by the manufacturer and certified accordingly.[^69]
 
-<sup>5</sup> Sars-CoV-2 rapid tests are direct detection methods that detect the antigens to Sars-CoV-2. The tests are not automated and are carried out with the minimum of instruments; only the reading of the test result may be automated.[^69]
+<sup>5</sup> Sars-CoV-2 rapid tests are direct detection methods that detect the antigens to Sars-CoV-2. The tests are not automated and are carried out with the minimum of instruments; only the reading of the test result may be automated.[^70]
 
-###### Art. 24a[^70] Permitted Sars-CoV-2 rapid tests for specialist use
+###### Art. 24a[^71] Permitted Sars-CoV-2 rapid tests for specialist use
 
 <sup>1</sup> The only test systems that may be used for Sars-CoV-2 rapid tests for specialist use are those authorised in the EU for issuing the EU’s digital COVID certificate.
 
-<sup>2</sup> In derogation from paragraph 1, other test systems may also be used provided the Sars-CoV-2 rapid tests are carried out by laboratories licensed under Article 16 EpidA.[^71]
+<sup>2</sup> In derogation from paragraph 1, other test systems may also be used provided the Sars-CoV-2 rapid tests are carried out by laboratories licensed under Article 16 EpidA.[^72]
 
-###### Art. 24b[^72] Notifying the canton of a positives test result in the absence of a confirmatory diagnosis
+###### Art. 24b[^73] Notifying the canton of a positives test result in the absence of a confirmatory diagnosis
 
-If no confirmatory diagnosis is made following a positive result for a Sars-CoV-2 rapid test and if the FDHA has not required a report on the result of Sars-CoV-2 rapid tests on the basis of Article 19 of the Epidemics Ordinance of 29 April 2015[^73], the facility or person responsible for conducting the tests must notify the cantonal authority or organisation responsible for contact tracing of the positive test result.
+If no confirmatory diagnosis is made following a positive result for a Sars-CoV-2 rapid test and if the FDHA has not required a report on the result of Sars-CoV-2 rapid tests on the basis of Article 19 of the Epidemics Ordinance of 29 April 2015[^74], the facility or person responsible for conducting the tests must notify the cantonal authority or organisation responsible for contact tracing of the positive test result.
 
-###### Art. 24c[^74] Lists of Sars-CoV-2 rapid tests
+###### Art. 24c[^75] Lists of Sars-CoV-2 rapid tests
 
 The FOPH shall maintain continuously updated lists of Sars-CoV-2 rapid tests for specialist use in accordance with Article 24*a*and the Sars-CoV-2 self-tests in accordance with Article 24 paragraph 4<sup>bis</sup> and shall publish the lists on its website.
 
-###### Art. 24d[^75] Responsibility of the cantons for carrying out Sars-CoV-2 rapid tests
+###### Art. 24d[^76] Responsibility of the cantons for carrying out Sars-CoV-2 rapid tests
 
 The cantons are responsible for monitoring and enforcing compliance with the conditions in Articles 24–24*b* for Sars-CoV-2 rapid tests that are not carried out at the facilities referred to in Article 24 paragraph 1 letter a.
 
-###### Art. 24e[^76] Collecting samples for molecular-biological analyses for Sars-CoV-2
+###### Art. 24e[^77] Collecting samples for molecular-biological analyses for Sars-CoV-2
 
 <sup>1</sup>
 
@@ -320,7 +320,7 @@ Samples for molecular-biological analyses for Sars-CoV-2 may be collected:
 
 - a. in laboratories licensed under Article 16 EpidA and in sample collection stations that they operate;
 - b. in facilities or by persons in accordance with Article 24 paragraphs 1 letter b, 1<sup>bis</sup> and 2;
-- c.[^77] …
+- c.[^78] …
 
 <sup>2</sup> The sample collection station must verify the identity of the person being tested. The sample must be collected by a person trained for this purpose.
 
@@ -331,15 +331,15 @@ The sample may also be collected by the person being tested themselves:
 - a. in the facility, provided the facility verifies the identity of the person being tested and supervises the collection of the sample as it is being done; or
 - b. outside the facility, provided the facility verifies the identity of the person being tested and guarantees that the sample is correctly assigned to the person being tested by taking suitable precautions, in particular by the video monitoring of the process.
 
-###### Art. 24f[^78] Responsibility for monitoring the collection of samples for molecular-biological analyses for Sars-CoV-2
+###### Art. 24f[^79] Responsibility for monitoring the collection of samples for molecular-biological analyses for Sars-CoV-2
 
 Swissmedic is responsible for monitoring compliance with the requirements set out in Article 24*e* by laboratories licensed under Article 16 EpidA and the cantons are responsible for monitoring in the facilities in accordance with Article 24*e* paragraph 1 letter b.
 
-###### Art. 24f<sup>bis</sup>[^79] Conducting molecular-biological analyses for <br>Sars-CoV-2 abroad
+###### Art. 24f<sup>bis</sup>[^80] Conducting molecular-biological analyses for <br>Sars-CoV-2 abroad
 
 Only laboratories with a licence under Article 16 EpidA may commission a foreign laboratory to conduct molecular-biological analyses for Sars-CoV-2. They remain subject to the requirement to report under Article 12 EpidA.
 
-###### Art. 24g[^80] Disclosure of data
+###### Art. 24g[^81] Disclosure of data
 
 Swissmedic may disclose data on essential medical goods to the federal offices and organisations mentioned in Article 12 paragraph 1, provided this is required in order to implement this Ordinance. The data must not include sensitive personal data.
 
@@ -358,7 +358,7 @@ For this purpose, they may require hospitals and clinics:
 
 <sup>3</sup> The hospitals and clinics must ensure that supplies of medicinal products for COVID-19 patients and for other urgently required medical examinations and treatments is guaranteed in their outpatient and inpatient departments.
 
-###### Art. 25a[^81] Duty of the cantons to report healthcare capacities
+###### Art. 25a[^82] Duty of the cantons to report healthcare capacities
 
 The cantons shall be required to report the following regularly to the Coordinated Medical Services:
 
@@ -369,41 +369,41 @@ The cantons shall be required to report the following regularly to the Coordinat
 - e. the availability of medical and nursing staff in hospitals;
 - f. the maximum capacities, i.e. the total number of patients and of COVID-19 patients that can be treated in their hospitals taking into consideration the numbers of available beds and of available staff.
 
-###### Art. 26[^82]
+###### Art. 26[^83]
 
-###### Art. 26a[^83]
+###### Art. 26a[^84]
 
-###### Art. 26b and 26c[^84]
+###### Art. 26b and 26c[^85]
 
 # Chapter 4 …
 
-###### Art. 27[^85]
+###### Art. 27[^86]
 
 # Chapter 4a …
 
-###### Art. 27a[^86]
+###### Art. 27a[^87]
 
 # Chapter 5 Final Provisions
 
 ###### Art. 28 Repeal of another enactment
 
-The COVID-19 Ordinance 2 of 13 March 2020[^87] is repealed.
+The COVID-19 Ordinance 2 of 13 March 2020[^88] is repealed.
 
-###### Art. 28a[^88] Transitional provision to the Amendment of 11 September 2020
+###### Art. 28a[^89] Transitional provision to the Amendment of 11 September 2020
 
 Personal protective equipment that was permitted under Article 24 of the previous law may continue to be placed on the market until 30 June 2021.
 
-###### Art. 28b[^89] Transitional provisions to the Amendment of 23 June 2021
+###### Art. 28b[^90] Transitional provisions to the Amendment of 23 June 2021
 
-<sup>1</sup> …[^90]
+<sup>1</sup> …[^91]
 
 <sup>2</sup> Pharmacies may continue to supply Sars-CoV-2 self-tests licensed under Article 23*a*of the previous law provided the requirements of Article 24 paragraph 4<sup>bis</sup> letter b are met.
 
-<sup>3</sup> …[^91]
+<sup>3</sup> …[^92]
 
-###### Art. 28c[^92]
+###### Art. 28c[^93]
 
-###### Art. 28d[^93] Transitional provision to the Amendment of 21 December 2022
+###### Art. 28d[^94] Transitional provision to the Amendment of 21 December 2022
 
 The costs of analyses for Sars-CoV-2 for which a sample is taken before the Amendment of 21 December 2022 comes into force shall be covered in accordance with Articles 26–26*c*of the previous law.
 
@@ -411,19 +411,19 @@ The costs of analyses for Sars-CoV-2 for which a sample is taken before the Amen
 
 <sup>1</sup> This Ordinance comes into force on 22 June 2020 at 00.00.
 
-<sup>2</sup> It applies until 13 September 2020.[^94]
+<sup>2</sup> It applies until 13 September 2020.[^95]
 
-<sup>3</sup> ...[^95]
+<sup>3</sup> ...[^96]
 
-<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021, subject to paragraph 5.[^96]
+<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021, subject to paragraph 5.[^97]
 
-<sup>5</sup> …[^97]
+<sup>5</sup> …[^98]
 
-<sup>6</sup> The term of application of this Ordinance shall be extended to 31 December 2022, subject to paragraphs 5 and 7.[^98]
+<sup>6</sup> The term of application of this Ordinance shall be extended to 31 December 2022, subject to paragraphs 5 and 7.[^99]
 
-<sup>7</sup> Article 27*a* and Annex 7 apply until 31 March 2022.[^99]
+<sup>7</sup> Article 27*a* and Annex 7 apply until 31 March 2022.[^100]
 
-<sup>8</sup> The period of validity of this Ordinance shall be extended to 30 June 2024.[^100]
+<sup>8</sup> The period of validity of this Ordinance shall be extended to 30 June 2024.[^101]
 
 Annex 1
 
@@ -454,7 +454,7 @@ Annex 1a
   - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
   - d. has been shown to have the same composition as a vaccine licensed under letters a, b or c, but marketed by the licence holder under another name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
 - 1.2 A vaccination is valid for 270 days from the date of vaccination in full or from the date of a booster vaccination following vaccination in full; the Janssen Ad26.COV2.S / COVID-19 vaccine is regarded as being effective for 270 days from the 22nd day after it was administered in full.
-- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^101] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
+- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^102] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
 - 1.4
   Proof may also be provided in a different form from that in number 3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. the date of vaccination;
@@ -466,7 +466,7 @@ Annex 1a
   Proof of recovery is valid for the following periods:
   - a. in the case of a molecular-biological analysis for Sars-CoV-2: from the 11th to the 180th day following confirmation of the infection;
   - b. in the case of a Sars-CoV-2 rapid test for specialist use or a laboratory-based immunological analysis for Sars-CoV-2, with the exception of tests and analyses based on a sample taken solely from the nasal cavity or on a saliva sample: from the 11th to the 180th day following confirmation of the infection;
-  - c. in the case of an analysis for Sars-CoV-2 antibodies: for the period of validity of the related certificate (Art. 34*a* para. 1 let. c of the COVID-19 Ordinance on Certificates of 4 June 2021[^102]);
+  - c. in the case of an analysis for Sars-CoV-2 antibodies: for the period of validity of the related certificate (Art. 34*a* para. 1 let. c of the COVID-19 Ordinance on Certificates of 4 June 2021[^103]);
 - 2.2 Proof of recovery may be provided in the form of a COVID-19 certificate under Article 1 letter a number 2 of the COVID-19 Ordinance on Certificates or a recognised foreign certificate under Section 7 of the COVID-19-Ordinance of Certificates.
 - 2.3
   Proof may also be provided in forms other than in Number 2.2. It must be a form of proof that currently commonly accepted. It must, in addition to the surname, first name(s) and date of birth of the person concerned contain either of the following:
@@ -593,7 +593,7 @@ Annex 4
 
 51. Baricitinib
 
-## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^103]
+## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^104]
 
 1. Ventilators
 
@@ -617,7 +617,7 @@ Annex 4
 
 ## 3. Personal protective equipment and other equipment
 
-### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^104]
+### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^105]
 
 1. Respirators (FFP2 and FFP3)
 
@@ -720,47 +720,48 @@ Annex 7
 [^58]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^59]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
 [^60]: Amended by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
-[^61]: Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
-[^62]: SR 831.20
-[^63]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^64]: Amended by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
-[^65]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^66]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^61]: SR 818.101
+[^62]: Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
+[^63]: SR 831.20
+[^64]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^65]: Amended by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
+[^66]: Amended by No I of the O of 21 Dec. 2022, in force since 1 Feb. 2023 (AS 2022 838).
 [^67]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^68]: Inserted by No I of the O of 12 March 2021 (AS 2021 145). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^69]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^70]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^71]: Amended by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
-[^72]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^73]: SR 818.101.1
-[^74]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^75]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
-[^76]: Inserted by No I of the O of 25 Aug. 2021, in force since 1 Oct. 2021 (AS 2021 507).
-[^77]: Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
-[^78]: Inserted by No I of the O of 25 Aug. 2021 (AS 2021 507). Amended by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
-[^79]: Inserted by No I of the O of 16 Feb. 2022, in force since 15 March 2022 (AS 2022 96).
-[^80]: Originally Art. 24e. Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^81]: Inserted by Annex No 2 of the COVID-19 Special Situation Ordinance of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 97).
-[^82]: Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
-[^83]: Inserted by No I of the O of 24 June 2020 (AS 2020 2549). Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
-[^84]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP masks) (AS 2021 54). Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
-[^85]: Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
-[^86]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk) (AS 2021 5). Amended by No I of the O of 17. Dez. 2021, in force from 1 Jan. 2022 to 31 March 2022 (AS 2021 881; Art. 29 para. 7).
-[^87]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
-[^88]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
-[^89]: Inserted by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
-[^90]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
+[^68]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^69]: Inserted by No I of the O of 12 March 2021 (AS 2021 145). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^70]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^71]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^72]: Amended by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
+[^73]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^74]: SR 818.101.1
+[^75]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^76]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
+[^77]: Inserted by No I of the O of 25 Aug. 2021, in force since 1 Oct. 2021 (AS 2021 507).
+[^78]: Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
+[^79]: Inserted by No I of the O of 25 Aug. 2021 (AS 2021 507). Amended by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
+[^80]: Inserted by No I of the O of 16 Feb. 2022, in force since 15 March 2022 (AS 2022 96).
+[^81]: Originally Art. 24e. Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
+[^82]: Inserted by Annex No 2 of the COVID-19 Special Situation Ordinance of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 97).
+[^83]: Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
+[^84]: Inserted by No I of the O of 24 June 2020 (AS 2020 2549). Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
+[^85]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP masks) (AS 2021 54). Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
+[^86]: Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
+[^87]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk) (AS 2021 5). Amended by No I of the O of 17. Dez. 2021, in force from 1 Jan. 2022 to 31 March 2022 (AS 2021 881; Art. 29 para. 7).
+[^88]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
+[^89]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
+[^90]: Inserted by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
 [^91]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
-[^92]: Inserted by No I of the O of 25. Aug. 2021 (AS 2021 507). Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
-[^93]: Inserted by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
-[^94]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
-[^95]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
-[^96]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs) (AS 2020 3695). Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
-[^97]: Inserted by No I of the O of 27. Okt. 2021 (AS 2021 634). Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
-[^98]: Inserted by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 881).
+[^92]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
+[^93]: Inserted by No I of the O of 25. Aug. 2021 (AS 2021 507). Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
+[^94]: Inserted by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
+[^95]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+[^96]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+[^97]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs) (AS 2020 3695). Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
+[^98]: Inserted by No I of the O of 27. Okt. 2021 (AS 2021 634). Repealed by No I of the O of 21 Dec. 2022, with effect from 1 Jan. 2023 (AS 2022 838).
 [^99]: Inserted by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 881).
-[^100]: Inserted by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
-[^101]: SR 818.102.2
+[^100]: Inserted by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 881).
+[^101]: Inserted by No I of the O of 21 Dec. 2022, in force since 1 Jan. 2023 (AS 2022 838).
 [^102]: SR 818.102.2
-[^103]: SR 812.213
-[^104]: SR 930.115
+[^103]: SR 818.102.2
+[^104]: SR 812.213
+[^105]: SR 930.115
