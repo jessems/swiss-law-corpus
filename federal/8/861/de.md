@@ -4,18 +4,18 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20190201/de/xml/fedlex-data-admin-ch-eli-cc-2003-31-20190201-de-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2003-31-20230201-de-xml-2.xml"
 format: "akn"
 ---
 
 861
 
-Bundesgesetz*<br>*über Finanzhilfen für familienergänzende <br>Kinderbetreuung
+Bundesgesetz *<br>*über Finanzhilfen für familienergänzende <br>Kinderbetreuung
 
-(KBFHG)**<sup>[^1]</sup>**
+(KBFHG)<sup>[^1]</sup>
 
-vom 4. Oktober 2002 (Stand am 1. Februar 2019)
+vom 4. Oktober 2002 (Stand am 1. Februar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -171,7 +171,9 @@ Das BSV gewährt Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) längstens bi
 
 ###### Art. 9b[^29] Verlängerung der Frist nach Artikel 9a
 
-Die Frist nach Artikel 9*a* wird bis zum 31. Januar 2023 verlängert.
+<sup>1</sup> Die Frist nach Artikel 9*a* wird bis zum 31. Januar 2023 verlängert.
+
+<sup>2</sup> Die Frist nach Artikel 9*a* wird bis zum 31. Dezember 2024 verlängert.[^30]
 
 ###### Art. 10 Referendum, Geltungsdauer und Inkrafttreten
 
@@ -181,13 +183,15 @@ Die Frist nach Artikel 9*a* wird bis zum 31. Januar 2023 verlängert.
 
 <sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-<sup>4</sup> Die Geltungsdauer des Gesetzes wird bis zum 31. Januar 2015 letztmals verlängert.[^30]
+<sup>4</sup> Die Geltungsdauer des Gesetzes wird bis zum 31. Januar 2015 letztmals verlängert.[^31]
 
-<sup>5</sup> In Abweichung von Absatz 4 wird die Geltungsdauer dieses Gesetzes bis zum 31. Januar 2019 verlängert.[^31]
+<sup>5</sup> In Abweichung von Absatz 4 wird die Geltungsdauer dieses Gesetzes bis zum 31. Januar 2019 verlängert.[^32]
 
-<sup>6</sup> Die Geltungsdauer des Gesetzes wird ab Inkrafttreten der Änderung vom 16. Juni 2017 um fünf Jahre verlängert.[^32]
+<sup>6</sup> Die Geltungsdauer des Gesetzes wird ab Inkrafttreten der Änderung vom 16. Juni 2017 um fünf Jahre verlängert.[^33]
 
-Datum des Inkrafttretens: 1. Febr. 2003[^33]
+<sup>7</sup> Die Geltungsdauer des Gesetzes wird bis zum 31. Dezember 2024 verlängert.[^34]
+
+Datum des Inkrafttretens: 1. Febr. 2003[^35]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
 [^2]: SR 101
@@ -218,7 +222,9 @@ Datum des Inkrafttretens: 1. Febr. 2003[^33]
 [^27]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
 [^28]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
 [^29]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 349; BBl 2018 3335 3361).
-[^30]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
-[^31]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit1. Febr. 2015 (AS 2015 513; BBl 2014 6619 6643).
-[^32]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
-[^33]: BRB vom 9. Dez. 2002
+[^30]: Eingefügt ducrh Ziff. I des BG 30. Sept. 2022, in Kraft seit 1. Febr. 2023 (AS 2023 35; BBl 2022 1056, 1254).
+[^31]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627).
+[^32]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit1. Febr. 2015 (AS 2015 513; BBl 2014 6619 6643).
+[^33]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377).
+[^34]: Eingefügt ducrh Ziff. I des BG 30. Sept. 2022, in Kraft seit 1. Febr. 2023 (AS 2023 35; BBl 2022 1056, 1254).
+[^35]: BRB vom 9. Dez. 2002
