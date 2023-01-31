@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2023-01-14"
-source: "https://www.lexfind.ch/tolv/225104/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 janvier 2023
+Dernières modifications au 1er février 2023
 
 Loi sur l’organisation judiciaire
 (LOJ)
@@ -122,7 +122,7 @@ g) ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état
 conciliateurs-assesseurs du Tribunal des prud’hommes.(28)
 4 Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des
 prud’hommes.(28)
-5 Les exigences posées à l’alinéa 1, lettres b à e, ne s’appliquent pas aux procureurs extraordinaires. (38)
+5 Les exigences posées à l’alinéa 1, lettres b à e, ne s’appliquent pas aux procureurs extraordinaires.(38)
 6 Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats. (38)
 Art. 6
 Incompatibilités à raison de la fonction
@@ -272,8 +272,8 @@ Composition du conseil
 1 Le conseil est composé :
 a) du procureur général;
 b) du président de la Cour de justice;
-c) de 2 magistrats titulaires élus par les magistrats titulaires en fonction; (27)
-d) de 3 membres désignés par le Conseil d’Etat, qui ne peuvent être magistrats ou avocats;(11)
+c) de 2 magistrats titulaires élus par les magistrats titulaires en fonction;(27)
+d) de 3 membres désignés par le Conseil d’Etat, qui ne peuvent être magistrats ou avocats; (11)
 e) de 2 avocats au barreau, élus par les avocats inscrits au registre cantonal.
 2 Le mandat des membres visés à l’alinéa 1, lettres c à e, est de 3 ans, renouvelable une seule fois.(27)
 3 Un magistrat ou un avocat ayant fait l’objet d’une sanction disciplinaire ne peut siéger au conseil pendant une
@@ -304,7 +304,7 @@ publiée dans la Feuille d’avis officielle.
 Art. 18
 Organisation du conseil
 1 Le président de la Cour de justice préside le conseil.
-2 Le conseil délibère valablement lorsque 7 de ses membres au moins sont présents ou suppléés.(27)
+2 Le conseil délibère valablement lorsque 7 de ses membres au moins sont présents ou suppléés. (27)
 3 Il statue à la majorité simple. En cas d’égalité, la voix du président est prépondérante.
 4 Le président de juridiction à laquelle appartient le magistrat mis en cause participe à la délibération avec voix
 consultative, même lorsqu’il est par ailleurs membre du conseil.
@@ -387,7 +387,7 @@ Chaque année civile, les juridictions adressent à la commission de gestion du 
 de leurs activités.
 Art. 27
 Dotation
-Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2e partie de la présente
+Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2 e partie de la présente
 loi s’entend en autant de pleines charges.
 Art. 28
 Pleines charges et demi-charges
@@ -464,7 +464,7 @@ Art. 35
 Greffier de juridiction
 1 Les juridictions disposent d’un greffier de juridiction disposant de compétences reconnues en matière de
 gestion.
-2 Au besoin, les juridictions peuvent être dotées d’un ou de plusieurs greffiers de juridiction adjoints. (11)
+2 Au besoin, les juridictions peuvent être dotées d’un ou de plusieurs greffiers de juridiction adjoints.(11)
 3 Un greffier de juridiction peut être affecté à plusieurs juridictions. (11)
 4 Après consultation du secrétaire général du pouvoir judiciaire, les magistrats titulaires de la juridiction
 concernée choisissent le greffier de juridiction et ses adjoints. (11)
@@ -1203,7 +1203,7 @@ Chapitre I
 Tribunal de protection de l’adulte et de l’enfant
 
 Art. 103(12) Dotation
-1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 9 postes de juge titulaire. (32)
+1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 9 postes de juge titulaire.(32)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de
 l’enfant.
 3 Des juges assesseurs sont rattachés au Tribunal de protection de l'adulte et de l'enfant. Ils sont :
@@ -1269,7 +1269,7 @@ Titre VI
 Tribunal des mineurs
 
 Art. 111 Dotation
-1 Le Tribunal des mineurs est doté de 7 postes de juge titulaire. (39)
+1 Le Tribunal des mineurs est doté de 7 postes de juge titulaire.(39)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal des mineurs.
 3 12 juges assesseurs, soit 6 médecins et 6 spécialistes de l’éducation, sont rattachés au Tribunal des mineurs.
 Art. 112 Composition
@@ -1303,7 +1303,7 @@ d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur 
 Source SILGENEVE PUBLIC, 19
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-5 Le juge qui préside la composition peut réviser ses décisions. (35)
+5 Le juge qui préside la composition peut réviser ses décisions.(35)
 6 Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans
 
 une décision qu’il a prise.(35)
@@ -1348,7 +1348,7 @@ a) de l’expérience acquise dans les juridictions dont la chambre concernée c
 décisions;
 b) des compétences particulières dans les branches du droit concernées, sanctionnées notamment par un
 titre universitaire ou l’expérience professionnelle;
-c) pour la chambre constitutionnelle, de l’équilibre des sensibilités politiques.(21)
+c) pour la chambre constitutionnelle, de l’équilibre des sensibilités politiques. (21)
 Art. 118A Changements de jurisprudence et précédents
 1 Une chambre ne peut s’écarter de la jurisprudence arrêtée par une ou plusieurs autres chambres qu’avec
 l’accord des chambres intéressées réunies.
@@ -1529,12 +1529,12 @@ a) de radiation du rôle pour cause de retrait du recours, ainsi que de défaut 
 b) d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison
 d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du
 12 septembre 1985.(35)
-5 Le juge délégué peut réviser ses décisions.(35)
+5 Le juge délégué peut réviser ses décisions. (35)
 6 Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans
 une décision qu’il a prise.(35)
 Art. 132 Compétence
 1 La chambre administrative est l’autorité supérieure ordinaire de recours en matière administrative. Les
-compétences de la chambre constitutionnelle et de la chambre des assurances sociales sont réservées. (21)
+compétences de la chambre constitutionnelle et de la chambre des assurances sociales sont réservées.(21)
 2 Le recours à la chambre administrative est ouvert contre les décisions des autorités et juridictions
 administratives au sens des articles 4, 4A, 5, 6, alinéa 1, lettres a et e, et 57 de la loi sur la procédure
 administrative, du 12 septembre 1985. Sont réservées les exceptions prévues par la loi.
@@ -1573,7 +1573,7 @@ a) de radiation du rôle pour cause de retrait du recours, ainsi que de défaut 
 b) d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison
 d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du
 12 septembre 1985.(35)
-5 Le juge qui préside la composition peut réviser ses décisions.(35)
+5 Le juge qui préside la composition peut réviser ses décisions. (35)
 6 Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans
 une décision qu’il a prise.(35)
 Source SILGENEVE PUBLIC, 23
@@ -1591,8 +1591,7 @@ sociales, du 6 octobre 2000, et qui sont relatives à :
 4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994,
 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981,
 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992,
-7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans
-l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952,
+7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,(41)
 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982,
 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952,
 10° la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales,
@@ -1696,14 +1695,14 @@ présente loi sont reprises par la Cour d’appel du pouvoir judiciaire.
 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61.
 Modification du 29 juin 2012
 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux
-affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.(12)
+affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant. (12)
 Modification du 11 avril 2014
 Source SILGENEVE PUBLIC, 25
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 11 La chambre administrative est compétente pour connaître des recours en matière de votations et élections
 
-dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril 2014. (21)
+dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril 2014.(21)
 12 Dès l’entrée en vigueur de la modification du 11 avril 2014, les procédures de recours contre les lois
 constitutionnelles, les lois et les règlements du Conseil d’Etat, ainsi que les procédures de recours en matière
 de validité des initiatives populaires sont reprises par la chambre constitutionnelle de la Cour de justice. (21)
@@ -2038,6 +2037,7 @@ n.t. : 124/b
 145/7
 39. n.t. : 91/1, 111/1, 117/1
 40. n. : 144/11, 144/12, 144/13
+41. n.t. : 134/1a 7°
 
 24.11.2016
 
@@ -2082,8 +2082,10 @@ n.t. : 124/b
 
 20.05.2022
 03.11.2022
+24.11.2022
 
 20.08.2022
 14.01.2023
+01.02.2023
 
 Source SILGENEVE PUBLIC, 29
