@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230101-it-xml-6.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 1° gennaio 2023)
+del 4 giugno 2021 (Stato 1° febbraio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -635,6 +635,7 @@ Allegato 2
 |---|---|
 | Johnson&Johnson | COVID-19 Vaccine Janssen |
 | CanSino | Convidecia (Ad5.CoV2‑S) |
+| Sanofi Pasteur | VidPrevtyn Beta |
 
 - 3.2.2
   Indicazione della completezza in caso di immunizzazione di base:
@@ -650,11 +651,11 @@ Allegato 2
 | Fabbricante | Nome(i) del prodotto |
 |---|---|
 | AstraZeneca | Vaxzevria (ChAdOx1 nCoV-19) |
-| Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 |
+| Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 Spikevax Bivalent Original/Omicron BA.4-5 |
 | Novavax | Nuvaxovid (NVX-CoV2373) |
 | Indian Council for Medical Research | Bharat Biotech Covaxin |
 | Pfizer/BioNTech | Comirnaty (BNT162b2) Comirnaty Bivalent Original/Omicron BA.1 Comirnaty Original/Omicron BA.4/5 |
-| Sinopharm Wuhan/Sinopharm Beijing | BIBP P-CoV |
+| Sinopharm <br>Wuhan/Sinopharm <br>Beijing | BIBP P-CoV |
 | Sinovac | CoronaVac |
 | Valneva | Valneva (VLA 2001) |
 
