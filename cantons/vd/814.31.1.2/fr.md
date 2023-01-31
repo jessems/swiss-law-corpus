@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.31.1.2"
 title: "RÈGLEMENT sur l'entretien des installations particulières d'épuration des eaux usées ménagères et des installations de prétraitement industrielles"
 lang: "fr"
-version: "2009-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f1e769dd-0909-462f-bfd2-e68c38da2140/html"
+version: "2023-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/814.31.1.2?id=cd76726f-a593-4e37-b938-b4d64fe0dfc4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19198"
 format: "portal-html"
 ---
@@ -143,8 +143,9 @@ arrête
 
 <sup>2</sup> Les entreprises de vidange doivent remplir les conditions suivantes :
 
-- a. Etre au bénéfice d'une licence de transporteur au sens de l'ordonnance sur la licence d'entreprise de transport de voyageurs et de marchandises par route[^5] .
-- b. Disposer d'au moins un camion vidangeur aménagé conformément à la législation en vigueur.
+- a. ...
+- b. ...
+- bbis. Disposer de véhicule vidangeur motorisé aménagé conformément à l'état de la technique.
 - c. Etre titulaire d'une assurance en responsabilité civile d'au moins 5 millions de francs.
 - d. Disposer de personnel convenablement formé. A défaut, le personnel peut être astreint par le département à des cours de formation. Les conducteurs doivent être en possession d'un certificat ADR (Accord européen relatif au transport international des marchandises dangereuses par route[^7] ) qui mentionne les classes des marchandises dangereuses qu'ils peuvent transporter et d'une attestation de suivi du cours de perfectionnement organisé par l'Association suisse des transports routiers (ASTAG).
 - e. Respecter les prescriptions de vidange découlant des normes et directives professionnelles, ainsi que des règles de l'art.
