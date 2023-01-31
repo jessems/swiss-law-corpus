@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211864/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/244360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Bauverordnung
 (BauV)
-vom 22.03.2017 (Stand 01.01.2022)
+vom 22.03.2017 (Stand 01.02.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -57,6 +57,13 @@ Gemeindegesetzes zusammenarbeiten. Hierbei kann ein interkommunales
 Bauamt errichtet werden. Die Gemeinden stellen die notwendige baurechtliche Fachkompetenz sicher.
 2
 
+Art. 2a *
+
+Digitale Plattform
+
+Die Validierung der auf der Plattform hinterlegten Dokumente gilt als eigenhändige Unterschrift, mit Ausnahme der in Artikel 27 dieser Verordnung vorgesehenen Fälle.
+1
+
 2 Bauvorschriften
 2.1 Allgemeines
 Art. 3
@@ -89,19 +96,19 @@ a)
 
 b)
 
+2
+
 sämtliche erforderlichen Anlagen vorhanden sind oder Gewähr dafür
 besteht, dass sie spätestens bei Fertigerstellung der Bauten und Anlagen oder soweit nötig bei Baubeginn, vollendet sein werden;
 die Anschlüsse an das öffentliche Strassennetz und die öffentliche Kanalisation bewilligt sind.
 
+705.100
 Bei Erschliessungsanlagen auf fremdem Boden gilt die Erschliessung
 ebenfalls als sichergestellt, wenn für die Grundeigentümer entweder ein verbindlicher Plan besteht oder das Recht zu ihrer Erstellung und Erhaltung vor
 Erteilung der Baubewilligung vereinbart ist. Die benötigten Rechte müssen
 bei Baubeginn erworben sein.
 3
 
-2
-
-705.100
 Erschliessungsanlagen gelten als genügend, wenn die durch neue Bauvorhaben oder Umbauten bedingte Mehrbelastung durch die bestehenden
 Erschliessungsanlagen aufgenommen werden kann.
 4
@@ -500,7 +507,7 @@ Denkmäler nicht wesentlich beeinträchtigen.
 
 Bewilligungsfreie Vorhaben sind vor Baubeginn der für Baubewilligungen
 zuständigen Behörde zu melden. Die Meldung hat spätestens 30 Tage vor
-Baubeginn zu erfolgen.
+Baubeginn nach Wahl des Meldepflichtigen im Papierformat oder im digitalen Format über die Plattform zu erfolgen. *
 5
 
 Das für das Bauwesen zuständige Departement legt in einer Richtlinie fest,
@@ -512,8 +519,8 @@ Art. 20
 
 Erneuerung und Ersatz einer Verbrennungsanlage
 
-Die Erneuerung und der Ersatz eines Öl-, Gaskessels, oder einer Holzheizung, ohne Änderung des Standorts des Kamins, sind vor Baubeginn der für
-Baubewilligungen zuständigen Behörde zu melden. Die Meldung hat spätestens 30 Tage vor Baubeginn zu erfolgen.
+Die Erneuerung und der Ersatz eines Öl-, Gaskessels oder einer Holzheizung, ohne Änderung des Standorts des Kamins, sind vor Baubeginn der für
+Baubewilligungen zuständigen Behörde zu melden. Die Meldung hat spätestens 30 Tage vor Baubeginn nach Wahl des Meldepflichtigen im Papierformat oder im digitalen Format über die Plattform zu erfolgen. *
 1
 
 Das für das Bauwesen zuständige Departement legt in einer Richtlinie fest,
@@ -540,7 +547,6 @@ Präsidium und die beiden anderen die Funktion des Vize-Präsidenten
 drei Vertretern der kantonalen Dienststellen, die mit der Raumplanung,
 dem Hochbau und den Rechtsfragen des zuständigen Departements
 vertraut sind, diese können sich vertreten lassen.
-
 11
 
 705.100
@@ -615,18 +621,18 @@ Das Gesuch um Auskunft und Vorentscheid ist nach denselben Modalitäten einzurei
 3.3.1 Baugesuch
 Art. 24
 
-Baugesuch - Form - Informatikplattform *
+Baugesuch - digitales Format *
 
 Für alle Dossiers in der Zuständigkeit der KBK oder einer Gemeinde, die
-nicht auf die Benutzung der Informatikplattform (nachstehend: Plattform) verzichtet, ist das Baugesuch auf der Plattform einzureichen. In Papierform eingereichte Dossiers werden von der zuständigen Behörde digitalisiert. *
+nicht auf die Benutzung der Plattform verzichtet hat, wird die Wahl des digitalen Formats mit der Validierung des auf der Plattform eingereichten Baugesuchs wirksam. *
 1
 
-Die Validierung des Baugesuchs und der Unterlagen auf der Plattform ersetzt die persönliche Unterschrift. *
 2
 
-Für die Eingabe des Baugesuchs ist das auf der Plattform vorhandene Gesuchsformular zu verwenden. Es muss ordnungsgemäss ausgefüllt und vom
-Gesuchsteller oder einem Vertreter, vom Projektverfasser und vom Grundeigentümer validiert werden. Bei Vorhandensein mehrerer Eigentümer gelten
-für die Zustimmung insbesondere die Regeln des Zivilrechts. *
+…*
+
+Bei der Einreichung des Baugesuchs muss das auf der Plattform zur Verfügung gestellte offizielle Formular ausgefüllt und anschliessend vom Planverfasser, vom Grundeigentümer und vom Gesuchsteller oder seinem Vertreter
+validiert werden. *
 3
 
 a) *
@@ -644,27 +650,32 @@ beizulegen: *
 4
 
 a) * der Situationsplan;
+b) * die projektspezifischen Pläne und Unterlagen;
+
 13
 
 705.100
-b) * die projektspezifischen Pläne und Unterlagen;
-c) * ein gültiger Grundbuch- oder Katasterauszug, sofern erforderlich mit
-Angabe der Dienstbarkeiten und öffentlichrechtlichen Eigentumsbeschränkungen.
-Bei unbedeutenden Bauvorhaben kann die zuständige Baubewilligungsbehörde von den formalen Vorschriften für das Baugesuch abweichen.
+c) *
+
 5
 
-Art. 24a * Baugesuch - Form - Papierform
-Baugesuche in der Zuständigkeit des Gemeinderats einer Gemeinde, die
-auf die Benutzung der Plattform verzichtet, sind dieser in Form eines im Format A4 geordneten Baudossiers einzureichen.
+ein gültiger Grundbuch- oder Katasterauszug, sofern erforderlich mit
+Angabe der Dienstbarkeiten und öffentlichrechtlichen Eigentumsbeschränkungen.
+
+…*
+
+Art. 24a * Baugesuch - Papierformat *
+Baugesuche für Vorhaben in der Zuständigkeit des Gemeinderats einer
+Gemeinde, die auf die Benutzung der Plattform verzichtet, oder für Baugesuche eines Beteiligten, der auf die Benutzung der Plattform verzichtet, sind
+der Gemeinde in Form eines im Format A4 geordneten Baudossiers einzureichen. *
 1
 
-Es ist das amtliche, bei den Gemeinden zu beziehende Gesuchsformular
-zu verwenden. Es muss ordnungsgemäss ausgefüllt und vom Gesuchsteller
-oder einem Vertreter, vom Projektverfasser und vom Grundeigentümer unterzeichnet sein. Bei Vorhandensein mehrerer Eigentümer gelten für die Zustimmung insbesondere die Regeln des Zivilrechts.
+Das amtliche, bei den Gemeinden zu beziehende Gesuchsformular ist ordnungsgemäss auszufüllen und vom Planverfasser, vom Grundeigentümer
+und vom Gesuchsteller oder seinem Vertreter eigenhändig zu unterschrieben. *
 2
 
-Dem in Papierform eingereichten Gesuch sind die folgenden Unterlagen in
-zweifacher Ausführung beizulegen:
+Dem im Papierformat eingereichten Gesuch sind die folgenden Unterlagen
+in zweifacher Ausführung beizulegen: *
 3
 
 a)
@@ -680,9 +691,9 @@ Angabe der Dienstbarkeiten und öffentlichrechtlichen Eigentumsbeschränkungen;
 ein topographischer Kartenabschnitt im Massstab 1:25'000, auf dem
 der Projektstandort mit einem roten Kreuz eingezeichnet ist.
 
-Art. 24b * Baugesuch - Form - Gemeinsame Bestimmungen
+Art. 24b * Baugesuch - Format - Gemeinsame Bestimmungen *
 Die Bestimmungen des vorliegenden Artikels gelten sowohl für auf der
-Plattform als auch für in Papierform eingereichte Gesuche.
+Plattform als auch für im Papierformat eingereichte Gesuche. *
 1
 
 Beim Wiederaufbau, Umbau und bei der Änderung bestehender Bauten
@@ -805,13 +816,14 @@ Objekt, ist dies im Baugesuch anzugeben.
 
 Art. 27
 
-Situationsplan - Form
+Situationsplan - Format *
 
-Der Situationsplan ist im eidgenössisch vermessenen Kantonsgebiet auf
-einer von einem patentierten, im eidgenössischen Register eingetragenen
-Geometer unterzeichneten Auszug des Grundbuchplanes zu erstellen. Wo
-die eidgenössische Grundbuchvermessung noch fehlt, ist er auf einem vom
-Registerhalter unterzeichneten Auszug des Katasterplanes zu erstellen.
+Der Situationsplan ist von einem patentierten, im eidgenössischen Register
+eingetragenen Geometer zu erstellen und zu unterzeichnen. Falls die eidgenössische Grundbuchvermessung fehlt, ist er auf einem vom Registerhalter
+unterzeichneten Auszug des Katasterplanes zu erstellen. Der Geometer
+muss diese Dokumente mit einer eigenhändigen Unterschrift versehen wenn
+das Papierformat verwendet wird und mit einer qualifizierten elektronischen
+Signatur wenn das digitale Format verwendet wird. *
 1
 
 16
@@ -989,8 +1001,7 @@ Nach Erhalt des Baugesuchs prüft die zuständige Behörde deren Richtigkeit und
 oder vorschriftswidrige Baugesuche an den Gesuchsteller oder seinen Vertreter zur Verbesserung zurück.
 1
 
-Die zuständige Behörde kann zur Verbesserung und Vervollständigung
-eine Frist ansetzen mit der ausdrücklichen Androhung, dass bei Nichtbeachtung der Frist das Gesuch abgeschrieben wird. Der Abschreibungsentscheid
+Die zuständige Behörde kann zur Verbesserung und Vervollständigung eine Frist ansetzen mit der ausdrücklichen Androhung, dass bei Nichtbeachtung der Frist das Gesuch abgeschrieben wird. Der Abschreibungsentscheid
 ist wie ein Bauentscheid zu eröffnen.
 2
 
@@ -1013,10 +1024,14 @@ Art. 33
 
 Dossiers in kantonaler Zuständigkeit
 
-Die KBK lässt der Gemeinde das Baubewilligungsgesuch und die zugehörigen Unterlagen über die Plattform zukommen, damit das Dossier durch die
-interessierten Personen konsultiert werden und der Sicherheitsbeauftragte
-das Projekt prüfen kann. *
+Das KBS übermittelt der Gemeinde das Baubewilligungsgesuch, das in die
+Zuständigkeit der KBK fällt, und die zugehörigen Unterlagen über die Plattform. *
 1
+
+Das vollständige Dossier muss von den interessierten Personen im für
+das Verfahren gewählten Format eingesehen werden können und auch für
+den Sicherheitsbeauftragten einsehbar sein, damit dieser das Vorhaben prüfen kann. *
+1bis
 
 20
 
@@ -1024,6 +1039,10 @@ das Projekt prüfen kann. *
 Spätestens 30 Tage nach Beendigung der öffentlichen Auflage hat der
 Gemeinderat das Dossier mit seiner Vormeinung sowie den übrigen auszufüllenden Formularen, wie die Formulare, die durch den Sicherheitsbeauftragen zu validieren sind, auf der Plattform einzugeben. *
 2
+
+Wenn das Papierformat verwendet wird, druckt das KBS die Vormeinungen
+aus und fügt sie dem Papierdossier hinzu. *
+3
 
 3.3.3 Einsprache
 Art. 34
@@ -1057,35 +1076,13 @@ das Baugesuch den öffentlich-rechtlichen Vorschriften entspricht. Sie kann
 überdies Sachverständige beiziehen oder Gutachten und andere Massnahmen verlangen.
 1
 
-Art. 36
+Art. 36 *
 
-Anhörung der kantonalen Organe durch die Gemeinden
-
-Entspricht das Bauvorhaben den Bauvorschriften, deren Anwendung der
-Gemeinde obliegt, so kann diese das Gesuch dem KBS übermitteln, welches das Bauvorhaben den zuständigen kantonalen Dienststellen zur Vormeinung unterbreitet. Die Übermittlung des Dossiers erfolgt über die Plattform. *
-1
+…
 
 21
 
 705.100
-Baugesuche für Projekte, die aufgrund gesetzlicher Vorschriften zwingend
-der Anhörung einer kantonalen Fachdienststelle bedürfen, sind dem KBS
-über die Plattform zu überweisen. Daraufhin konsultiert das KBS ausschliesslich die zwingend anzuhörenden kantonalen Organe. Der Gemeinde
-steht es frei, weitere Vormeinungen der kantonalen Dienststellen einzuverlangen. *
-2
-
-Die begründeten Vormeinungen der kantonalen Dienststellen, die sich auf
-die Anwendung von zwingenden spezialgesetzlichen Vorschriften beziehen,
-müssen die gesetzlichen Bestimmungen, auf die sie sich stützen, enthalten. *
-3
-
-Im Vernehmlassungsfall teilt das KBS dem Gemeinderat innert 30 Tagen
-nach Erhalt der vollständigen Bauakten das Ergebnis der Stellungnahmen
-der kantonalen Dienststellen mit. Muss diese Frist aus zwingenden Gründen
-verlängert werden, sind die Beteiligten unter Angabe der Gründe über diese
-Fristverlängerung zu benachrichtigen. *
-4
-
 Art. 37
 
 Baubewilligung oder Bauabschlag
@@ -1094,6 +1091,12 @@ Unter Einhaltung des Koordinationsprinzips und nach Prüfung der allfälligen Vo
 die Baubewilligung zuständige Behörde ihren Entscheid, zusammen mit den
 allfälligen Spezialbewilligungen.
 1
+
+Gleichzeitig mit dem Bauentscheid werden den Betroffenen die weiteren
+erforderlichen Bewilligungen eröffnet, soweit keine Bestimmungen der
+Spezialgesetzgebung entgegenstehen, und zwar in dem Format, das bei der
+Einleitung des Verfahrens gewählt wurde. Die kantonalen Spezialbewilligungen bilden einen integralen Bestandteil des Bauentscheides der KBK. *
+1bis
 
 Die zuständige Behörde hat die Baubewilligung zu verweigern, wenn das
 Bauvorhaben den gesetzlichen und reglementarischen Bestimmungen des
@@ -1121,6 +1124,13 @@ Das Dispositiv enthält:
 
 a)
 b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
 22
 
 die Gründe für die Bedingungen, Auflagen und öffentlich-rechtlichen
@@ -1129,18 +1139,6 @@ die Gründe für den Bauabschlag;
 die Stellungnahme zu den Einsprachen.
 die Erteilung oder Verweigerung der nachgesuchten Ausnahmebewilligungen;
 die Erteilung oder Verweigerung der Baubewilligung;
-
-705.100
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-4
-
 die Bedingungen und Auflagen der Baubewilligung sowie die öffentlich-rechtlichen Eigentumsbeschränkungen;
 den Vorbehalt, des vorgängigen Inkrafttretens allfällig anderer Bewilligungen;
 im Fall der Teilbaubewilligung oder eines Vorentscheides die Elemente, die noch einer zusätzlichen Bewilligung bedürfen;
@@ -1148,8 +1146,12 @@ den Vorbehalt der Rechte Dritter und des Beschwerderechts;
 den Hinweis auf eine allfällige Rechtsverwahrung;
 den Entscheid über die Einsprachen;
 die Gültigkeitsdauer der Baubewilligung;
-die Kosten und Gebühren für den Entscheid.
 
+705.100
+j)
+4
+
+die Kosten und Gebühren für den Entscheid.
 Die Rechtsmittelbelehrung enthält:
 
 a)
@@ -1171,44 +1173,48 @@ vollständigen oder teilweisen Abbruch eines Gebäudes von dieser Bewilligung er
 
 Art. 39
 
-Eröffnung – auf der Plattform *
+Eröffnung - digitales Format *
 
-Der Entscheid der KBK oder des Gemeinderats einer Gemeinde, welche
-die Plattform benutzt, wird auf der Plattform eingegeben, zusammen mit
-dem Baugesuchsformular und den genehmigten Plänen. Der Gesuchsteller
-oder sein Vertreter sowie die Einsprecher werden benachrichtigt, dass der
-Entscheid zusammen mit den bewilligten Plänen auf der Plattform zur Verfügung steht. Bei Entscheiden in kommunaler Zuständigkeit wird auch das
-KBS benachrichtigt. *
+Die zuständige Behörde eröffnet ihre Entscheide auf der Plattform, sofern
+der Beteiligte dieser Form der Kommunikation ausdrücklich zugestimmt hat.
+Seine ausdrückliche Zustimmung gibt der Beteiligte, indem er an der angegebenen Stelle auf der Plattform ein Häkchen setzt. *
 1
 
-Einem Gesuchsteller oder dessen Vertreter sowie den Einsprechern, die
-keinen Zugang zur Plattform haben, wird der Entscheid schriftlich eröffnet.
-Der Baubewilligung an den Gesuchsteller oder seinen Vertreter werden ein
-Exemplar des Baugesuchsformulars sowie die genehmigten Pläne beigelegt. *
+Die Entscheide werden mit einer qualifizierten elektronischen Signatur gemäss der Bundesgesetzgebung über die elektronische Signatur versehen. *
 2
+
+Wenn das digitale Format verwendet wird, wird der Entscheid der KBK
+oder des Gemeinderats zusammen mit dem Baugesuchsformular und den
+genehmigten Plänen auf der Plattform eröffnet. *
+3
+
+Jeder Entscheid der Behörde wird durch Hinterlegung einer Nachricht an
+den Beteiligten auf der Plattform eröffnet. Der Abruf dieser Nachricht gilt als
+Zustellzeitpunkt für die Nachricht sowie die darin enthaltenen Links, die auf
+den Entscheid verweisen. Wird diese Nachricht nicht abgerufen, so gilt sie,
+ebenso wie die Links und der Entscheid, auf den diese verweisen, spätestens 7 Tage nach ihrer Hinterlegung als zugestellt. *
+4
+
+Die Entscheide in kommunaler Zuständigkeit und ihre Anhänge (einschliesslich insbesondere die genehmigten Pläne und allfällige Spezialbewilligungen) werden dem KBS zur Kenntnisnahme zugestellt. *
+4bis
+
+Der Staatsrat legt die übrigen Modalitäten für die Zustellung der Entscheide
+im ReC fest. *
+5
 
 23
 
 705.100
-Als Eröffnungszeitpunkt gilt der Moment, in dem der Entscheid nach der
-behördlichen Benachrichtigung auf der Plattform eingesehen wird. *
-3
-
-Ein Entscheid, der auf der Plattform nicht eingesehen wird, gilt spätestens
-7 Tage nach der behördlichen Benachrichtigung als eröffnet. *
-4
-
-Die Modalitäten der Benachrichtigung werden vom Staatsrat im Reglement
-über den Zugang zur Plattform und deren Benutzung festgelegt. *
-5
-
-Art. 39a * Eröffnung – schriftlich
-Der Entscheid des Gemeinderats einer Gemeinde, welche auf die Benutzung der Plattform verzichtet, wird dem Gesuchsteller oder seinem Vertreter
-sowie den Einsprechern schriftlich eröffnet. Der Baubewilligung an den Gesuchsteller oder seinen Vertreter werden ein Exemplar des Baugesuchsformulars sowie die vom Gemeinderat genehmigten Pläne beigelegt.
+Art. 39a * Eröffnung - Papierformat *
+Der Entscheid des Gemeinderats einer Gemeinde, welche auf die Benutzung der Plattform verzichtet hat, wird dem Gesuchsteller oder seinem Vertreter sowie den Einsprechern schriftlich eröffnet. Dasselbe gilt, wenn der
+Beteiligte auf die Benutzung der Plattform verzichtet hat. *
 1
 
-Die Übermittlung des Entscheids, zusammen mit dem Baugesuchsformular
-sowie den genehmigten Plänen, an das KBS erfolgt über die Plattform.
+Die Baubewilligung wird dem Gesuchsteller oder seinem Vertreter zusammen mit einem Exemplar des Baugesuchsformulars sowie den vom
+Gemeinderat genehmigten Plänen, dem Formular eConstruction und allfälligen Spezialbewilligungen eröffnet. *
+1bis
+
+Die Übermittlung des Entscheids, zusammen mit den im Absatz 1bis erwähnten Dokumenten, an das KBS erfolgt über die Plattform. *
 2
 
 3.3.5 Gültigkeit der Baubewilligung
@@ -1238,9 +1244,6 @@ Ob diese besonderen Bedingungen durch die Inhaber einer Baubewilligung
 erfüllt werden, entscheidet die zuständige Bewilligungsbehörde, deren Verfügung wie ein Bauentscheid anfechtbar ist.
 4
 
-24
-
-705.100
 Art. 41
 
 Anschlag der Bescheinigung der Baubewilligung
@@ -1250,6 +1253,9 @@ der Bauarbeiten am Eingang der Baustelle an einem gut sichtbaren Ort eine
 Bescheinigung der Baubewilligung anzuschlagen.
 1
 
+24
+
+705.100
 Diese Bescheinigung enthält die Dossiernummer, den Namen des Inhabers der Baubewilligung, die Parzellennummer oder die Ortsbezeichnung,
 den Gegenstand der Bewilligung, das Datum ihrer Ausstellung und die Gültigkeitsdauer. Ihr Inhalt ist identisch mit der ersten Seite der Baubewilligung.
 2
@@ -1294,18 +1300,22 @@ Stehen keine hinreichenden Gründe entgegen, sind die Bauarbeiten bis zu
 ihrer Beendigung fortzuführen.
 1
 
-25
-
-705.100
 Wenn die Bauarbeiten ohne hinreichende Gründe eingestellt werden - bei
 Gesamtüberbauungen länger als zwei Jahre -, hat die zuständige Baubewilligungsbehörde die Beendigung der Arbeiten, eine annehmbare Anpassung
 oder gegebenenfalls den Abbruch der begonnenen Bauten und Anlagen mit
 Wiederherstellung des rechtmässigen Zustandes zu verlangen.
 2
 
+25
+
+705.100
 Die Bestimmungen des Gesetzes, welche die Ersatzvornahme, das Eingreifen ohne weiteres Verfahren und die Sicherung der Kosten betrifft, sind
 anwendbar.
 3
+
+Das für das Baubewilligungsverfahren gewählte Format ist für die in den
+vorstehenden Absätzen genannten Fälle zu verwenden. *
+4
 
 Art. 45
 
@@ -1466,6 +1476,26 @@ Die Modalitäten des bisherigen Artikels 36 für die Übermittlung von Dossiers 
 länger als 3 Jahre dauern.
 2
 
+T3 Übergangsbestimmung der Änderung vom 16. September
+2022 *
+Art. T3-1 *
+Diese Verordnung ist ab dem Inkrafttreten auch für hängige Verfahren anwendbar.
+1
+
+Die in dieser Verordnung erwähnten Verfahren werden bis zum 31. Dezember 2024 auf der Plattform implementiert und der Öffentlichkeit zugänglich gemacht. Die Implementierung eines Verfahrens auf der Plattform und
+seine Zugänglichkeit für die Öffentlichkeit werden vom für das Bauwesen zuständigen Departement im Amtsblatt bekannt gegeben.
+2
+
+29
+
+705.100
+Während eines Zeitraums von einem Jahr ab Inkrafttreten des Gesetzes
+können die in Artikel 27 dieser Verordnung erwähnten Situationspläne, falls
+der Geometer noch nicht über eine qualifizierte elektronische Signatur verfügt, digitalisiert und vom Gesuchsteller auf der Plattform hinterlegt werden,
+sofern sie mit der eigenhändigen Unterschrift des Geometers versehen sind.
+Der Gesuchsteller muss die Originale der digitalisierten Dokumente innerhalb von 10 Tagen per Post an die zuständige Behörde übermitteln.
+3
+
 A1 Anhang 1
 Art. A1-1
 
@@ -1483,14 +1513,6 @@ Geschossflächenziffer (GFZ) (Entwurf Art. 18 BauG und 13 ff. BauV)
 ≤ 0.35
 
 0.5
-
-29
-
-705.100
-Ausnützungsziffer (Art. 13 BauG
-und 5 ff. BauV)
-
-Geschossflächenziffer (GFZ) (Entwurf Art. 18 BauG und 13 ff. BauV)
 
 0.40
 
@@ -1552,337 +1574,426 @@ Erlass
 Art. 12 Abs. 1
 Ingress
 
+28.02.2018 01.01.2022
+
+Art. 23 Abs. 3
+
+28.02.2018 01.01.2022
+
+Art. 24
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 1
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 2
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 3
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 3, a)
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 3, b)
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 3, c)
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 3, d)
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 4
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 4, a)
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 4, b)
+
+28.02.2018 01.01.2022
+
+Art. 24 Abs. 4, c)
+
+28.02.2018 01.01.2022
+
+Art. 24a
+
+28.02.2018 01.01.2022
+
+Art. 24b
+
+28.02.2018 01.01.2022
+
+Art. 32 Abs. 1
+
+28.02.2018 01.01.2022
+
+Art. 33 Abs. 1
+
+28.02.2018 01.01.2022
+
+Art. 33 Abs. 2
+
+28.02.2018 01.01.2022
+
+Art. 36 Abs. 1
+
+28.02.2018 01.01.2022
+
+Art. 36 Abs. 2
+
+28.02.2018 01.01.2022
+
+Art. 36 Abs. 3
+
+28.02.2018 01.01.2022
+
+Art. 36 Abs. 4
+
+28.02.2018 01.01.2022
+
+Art. 39
+
 Änderung
 Erstfassung
 geändert
 geändert
 
-28.02.2018
-
-01.01.2022
-
-Art. 23 Abs. 3
-
-eingefügt
-
-28.02.2018
-
-01.01.2022
-
-Art. 24
-
-Titel geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 1
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 2
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 3
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 3, a)
-
-aufgehoben
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 3, b)
-
-aufgehoben
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 3, c)
-
-aufgehoben
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 3, d)
-
-aufgehoben
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 4
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 4, a)
-
-eingefügt
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 4, b)
-
-eingefügt
-
-28.02.2018
-
-01.01.2022
-
-Art. 24 Abs. 4, c)
-
-eingefügt
-
-28.02.2018
-
-01.01.2022
-
-Art. 24a
-
-eingefügt
-
-28.02.2018
-
-01.01.2022
-
-Art. 24b
-
-eingefügt
-
-28.02.2018
-
-01.01.2022
-
-Art. 32 Abs. 1
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 33 Abs. 1
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 33 Abs. 2
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 36 Abs. 1
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 36 Abs. 2
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 36 Abs. 3
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 36 Abs. 4
-
-geändert
-
-28.02.2018
-
-01.01.2022
-
-Art. 39
-
-Titel geändert
-
 Quelle Publikation
 BO/Abl. 31/2017
 BO/Abl. 22/2018
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+Titel geändert RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+aufgehoben
+RO/AGS 2021-182, 2021-183,
+2021-184
+aufgehoben
+RO/AGS 2021-182, 2021-183,
+2021-184
+aufgehoben
+RO/AGS 2021-182, 2021-183,
+2021-184
+aufgehoben
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+Titel geändert RO/AGS 2021-182, 2021-183,
+2021-184
 
 31
 
 705.100
-Beschluss
-28.02.2018
-
-Inkrafttreten
-01.01.2022
-
-Element
+Beschluss Inkrafttreten Element
+28.02.2018 01.01.2022
 Art. 39 Abs. 1
 
 Änderung
 geändert
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 Art. 39 Abs. 2
 
 geändert
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 Art. 39 Abs. 3
 
 geändert
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 Art. 39 Abs. 4
 
 eingefügt
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 Art. 39 Abs. 5
 
 eingefügt
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 Art. 39a
 
 eingefügt
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 Titel T2
 
 eingefügt
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 Art. T2-1
 
 eingefügt
 
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+
+Art. 2a
+Art. 19 Abs. 5
+Art. 20 Abs. 1
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 5
+Art. 24a
+Art. 24a Abs. 1
+Art. 24a Abs. 2
+Art. 24a Abs. 3
+Art. 24b
+Art. 24b Abs. 1
+Art. 27
+Art. 27 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1bis
+Art. 33 Abs. 3
+Art. 36
+Art. 37 Abs. 1bis
+Art. 39
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 39 Abs. 4
+Art. 39 Abs. 4bis
+Art. 39 Abs. 5
+Art. 39a
+Art. 39a Abs. 1
+Art. 39a Abs. 1bis
+Art. 39a Abs. 2
+Art. 44 Abs. 4
+Titel T3
+Art. T3-1
+
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
 32
 
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+
 Quelle Publikation
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
 
 705.100
 
@@ -1891,345 +2002,410 @@ Element
 Erlass
 Ingress
 
-Beschluss
-22.03.2017
-28.02.2018
-
-Inkrafttreten
-01.01.2018
-01.01.2022
-
-Änderung
+Beschluss Inkrafttreten Änderung
+22.03.2017 01.01.2018
 Erstfassung
+28.02.2018 01.01.2022
 geändert
 
+Art. 2a
 Art. 12 Abs. 1
+Art. 19 Abs. 5
+Art. 20 Abs. 1
 Art. 23 Abs. 3
 
+16.09.2022
 28.02.2018
+16.09.2022
+16.09.2022
 28.02.2018
-
-01.06.2018
-01.01.2022
-
-geändert
-eingefügt
 
 Art. 24
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 Titel geändert
 
+Art. 24
 Art. 24 Abs. 1
 
-28.02.2018
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
 
-01.01.2022
+Titel geändert
+geändert
 
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
+
+geändert
 geändert
 
 Art. 24 Abs. 2
+Art. 24 Abs. 3
 
-28.02.2018
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
 
-01.01.2022
-
+aufgehoben
 geändert
 
 Art. 24 Abs. 3
-
-28.02.2018
-
-01.01.2022
+16.09.2022 01.02.2023
+Art. 24 Abs. 3, a) 28.02.2018 01.01.2022
 
 geändert
+aufgehoben
 
-Art. 24 Abs. 3, a)
-
-28.02.2018
-
-01.01.2022
+Art. 24 Abs. 3, b) 28.02.2018 01.01.2022
 
 aufgehoben
 
-Art. 24 Abs. 3, b)
-
-28.02.2018
-
-01.01.2022
+Art. 24 Abs. 3, c) 28.02.2018 01.01.2022
 
 aufgehoben
 
-Art. 24 Abs. 3, c)
-
-28.02.2018
-
-01.01.2022
-
-aufgehoben
-
-Art. 24 Abs. 3, d)
-
-28.02.2018
-
-01.01.2022
+Art. 24 Abs. 3, d) 28.02.2018 01.01.2022
 
 aufgehoben
 
 Art. 24 Abs. 4
 
-28.02.2018
-
-01.01.2022
+28.02.2018 01.01.2022
 
 geändert
 
-Art. 24 Abs. 4, a)
-
-28.02.2018
-
-01.01.2022
+Art. 24 Abs. 4, a) 28.02.2018 01.01.2022
 
 eingefügt
 
-Art. 24 Abs. 4, b)
-
-28.02.2018
-
-01.01.2022
+Art. 24 Abs. 4, b) 28.02.2018 01.01.2022
 
 eingefügt
 
-Art. 24 Abs. 4, c)
+Art. 24 Abs. 4, c) 28.02.2018 01.01.2022
 
-28.02.2018
+eingefügt
 
-01.01.2022
+Art. 24 Abs. 5
+Art. 24a
 
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
+
+aufgehoben
 eingefügt
 
 Art. 24a
-
-28.02.2018
-
-01.01.2022
-
-eingefügt
-
+Art. 24a Abs. 1
+Art. 24a Abs. 2
+Art. 24a Abs. 3
 Art. 24b
 
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
 28.02.2018
 
-01.01.2022
-
-eingefügt
-
-Art. 32 Abs. 1
-
-28.02.2018
-
-01.01.2022
-
-geändert
-
-Art. 33 Abs. 1
-
-28.02.2018
-
-01.01.2022
-
-geändert
-
-Art. 33 Abs. 2
-
-28.02.2018
-
-01.01.2022
-
-geändert
-
-Art. 36 Abs. 1
-
-28.02.2018
-
-01.01.2022
-
-geändert
-
-Art. 36 Abs. 2
-
-28.02.2018
-
-01.01.2022
-
-geändert
-
-Art. 36 Abs. 3
-
-28.02.2018
-
-01.01.2022
-
-geändert
-
-Art. 36 Abs. 4
-
-28.02.2018
-
-01.01.2022
-
-geändert
-
-Art. 39
-
-28.02.2018
-
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 01.01.2022
 
 Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Art. 24b
+Art. 24b Abs. 1
+Art. 27
+Art. 27 Abs. 1
+
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+
+Titel geändert
+geändert
+Titel geändert
+geändert
+
+01.02.2023
+01.06.2018
+01.02.2023
+01.02.2023
+01.01.2022
+
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 31/2017
-RO/AGS 2021-182,
-2021-183, 2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
 BO/Abl. 22/2018
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2021-182, 2021-183,
+2021-184
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
+RO/AGS 2023-013
 
 33
 
 705.100
 Element
+Art. 32 Abs. 1
+
+Beschluss Inkrafttreten Änderung
+28.02.2018 01.01.2022
+geändert
+
+Art. 33 Abs. 1
+
+28.02.2018 01.01.2022
+
+Art. 33 Abs. 1
+Art. 33 Abs. 1bis
+Art. 33 Abs. 2
+
+16.09.2022 01.02.2023
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
+
+Art. 33 Abs. 3
+Art. 36
+Art. 36 Abs. 1
+
+16.09.2022 01.02.2023
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
+
+Art. 36 Abs. 2
+
+28.02.2018 01.01.2022
+
+Art. 36 Abs. 3
+
+28.02.2018 01.01.2022
+
+Art. 36 Abs. 4
+Art. 37 Abs. 1
+Art. 39
+
+28.02.2018 01.01.2022
+bis
+
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
+
+Art. 39
 Art. 39 Abs. 1
 
-Beschluss
-28.02.2018
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
 
-Inkrafttreten
-01.01.2022
-
-Änderung
-geändert
-
+Art. 39 Abs. 1
 Art. 39 Abs. 2
 
-28.02.2018
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
 
-01.01.2022
-
-geändert
-
+Art. 39 Abs. 2
 Art. 39 Abs. 3
 
-28.02.2018
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
 
-01.01.2022
-
-geändert
-
+Art. 39 Abs. 3
 Art. 39 Abs. 4
 
-28.02.2018
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
 
-01.01.2022
-
-eingefügt
-
+Art. 39 Abs. 4
+Art. 39 Abs. 4bis
 Art. 39 Abs. 5
 
-28.02.2018
+16.09.2022 01.02.2023
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
 
-01.01.2022
-
-eingefügt
-
+Art. 39 Abs. 5
 Art. 39a
 
-28.02.2018
+16.09.2022 01.02.2023
+28.02.2018 01.01.2022
 
-01.01.2022
-
-eingefügt
-
+Art. 39a
+Art. 39a Abs. 1
+Art. 39a Abs. 1bis
+Art. 39a Abs. 2
+Art. 44 Abs. 4
 Titel T2
 
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
+16.09.2022
 28.02.2018
-
-01.01.2022
-
-eingefügt
 
 Art. T2-1
 
-28.02.2018
+28.02.2018 01.01.2022
 
-01.01.2022
+Titel T3
+Art. T3-1
 
-eingefügt
+16.09.2022 01.02.2023
+16.09.2022 01.02.2023
 
 34
 
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.01.2022
+
 Quelle Publikation
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2023-013
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2023-013
+aufgehoben
+RO/AGS 2023-013
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2023-013
+Titel geändert RO/AGS 2021-182, 2021-183,
+2021-184
+Titel geändert RO/AGS 2023-013
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-013
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-013
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+Titel geändert RO/AGS 2023-013
+geändert
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2023-013
+geändert
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2023-013
+eingefügt
+RO/AGS 2023-013
