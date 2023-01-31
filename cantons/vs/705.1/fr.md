@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211860/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/246985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Loi
 sur les constructions
 (LC)
-du 15.12.2016 (état 01.01.2022)
+du 15.12.2016 (état 01.02.2023)
 
 Le Grand Conseil du canton du Valais
 vu les articles 6, 31 alinéa 1 et 42 alinéa 1 de la Constitution cantonale;
-vu l'article 2 alinéa 1 de la loi d'adhésion à l'Accord intercantonal sur l'harmonisation de la terminologie dans le domaine de la construction du 15 décembre 2016;
+vu l'article 2 alinéa 1 de la loi d'adhésion à l'Accord intercantonal sur l'har monisation de la terminologie dans le domaine de la construction du 15 décembre 2016;
 sur la proposition du Conseil d’Etat,
 ordonne:1)
 
@@ -29,7 +29,7 @@ But et champ d'application
 
 La présente loi fixe de manière uniforme la réalisation, la transformation, la
 démolition, la reconstruction ainsi que l'entretien des constructions et installations et veille notamment à ce que ces dernières respectent les exigences
-relatives à la santé publique, à la sécurité publique, à la protection de l'environnement et garantissent la qualité du milieu bâti et de son environnement.
+relatives à la santé publique, à la sécurité publique, à la protection de l'envi ronnement et garantissent la qualité du milieu bâti et de son environnement.
 1
 
 Elle observe les buts et les principes de droit fédéral et cantonal sur l'aménagement du territoire dans le respect de la propriété privée.
@@ -100,36 +100,124 @@ d'un autre droit réel.
 
 Art. 2a *
 
-Plateforme informatique
+Plateforme numérique *
 
-Le canton met à disposition une plateforme informatique (ci-après: plateforme) permettant le dépôt et la gestion des dossiers de construction.
+Le canton met à disposition une plateforme numérique cantonale eConstruction (ci-après: plateforme) permettant l’introduction et la gestion de tous
+les actes de procédure (notamment les demandes d’autorisations de
+construire, les annonces, les rappels, les sommations, les notifications) prévus par la présente loi et son ordonnance, à l’exception des procédures de
+surveillance. *
 1
-
-La CCC et les communes utilisent la plateforme pour la gestion des dossiers de construction. Les communes peuvent renoncer à imposer l’utilisation de celle-ci pour les dossiers relevant de leur compétence.
-2
-
-Les accès aux dossiers sont déterminés par l’autorité compétente au sens
-de l’article 2 LC.
-3
 
 2
 
 705.1
-La validation des documents déposés sur la plateforme remplace la signature individuelle. La plateforme assure l’intégrité et l’horodatage de chaque
-document et certifie l’identité de la personne l’ayant déposé ou validé.
+Les communes, pour les dossiers relevant de leur compétence, et les administrés, lorsque l’utilisation de la plateforme est offerte par l’autorité compétente, peuvent renoncer à l’utilisation de la plateforme. Les communes
+doivent publier leur décision de renoncer à l’utilisation de la plateforme au
+Bulletin officiel. A défaut, elles sont tenues d’offrir la possibilité d’utiliser la
+plateforme aux administrés. *
+2
+
+Les droits d’accès des autorités administratives devant se prononcer sur
+les dossiers déposés sur la plateforme sont déterminés par l’autorité compétente au sens de l’article 2 de la présente loi. *
+3
+
+A défaut d’exception prévue par la présente loi ou son ordonnance, la validation des documents déposés sur la plateforme fait office de signature manuscrite. Pour chaque communication et document, la plateforme assure
+que le contenu n’est pas modifié (intégrité) et que les données numériques
+déterminées existent à un moment précis (horodatage). *
 4
 
-Le Conseil d’Etat édicte un règlement d’accès et d’utilisation de la plateforme.
+Une identité numérique vérifiée est obligatoire pour procéder à la validation. *
+4bis
+
+Le Conseil d’Etat édicte un règlement d’accès et d’utilisation de la plateforme numérique cantonale eConstruction (ci-après: ReC). *
 5
 
-Les systèmes utilisés par les communes, les unités administratives ou les
-tiers permettant le dépôt de documents sur la plateforme doivent être
-conformes aux exigences techniques et sécuritaires fixées par le règlement.
+Les systèmes permettant la validation de documents sur la plateforme que
+les autorités administratives utilisent doivent être conformes aux exigences
+techniques et sécuritaires fixées par le ReC. *
 6
 
 Les dispositions en matière de protection des données sont expressément
 réservées.
 7
+
+Art. 2b *
+
+Engagement et poursuite de la procédure
+
+Lorsque l’utilisation de la plateforme est offerte par l’autorité compétente,
+les procédures relatives au droit des constructions sont engagées et se déroulent au format numérique ou au format papier, selon le choix des administrés opéré pour chaque procédure individuellement. Une fois le choix effectué, la procédure et toutes les communications qui lui sont liées se font
+conformément à ce choix, jusqu’à l’archivage du dossier. A titre exceptionnel, l’autorité peut accorder un changement du format choisi sur demande
+dûment motivée.
+1
+
+3
+
+705.1
+L’administré qui choisit le format numérique doit s’attendre à tout moment à
+ce qu’une communication lui soit notifiée sur la plateforme. Une communication peut contenir un lien que l’administré est tenu de consulter. L'autorité
+compétente n'est en aucun cas responsable des conséquences découlant
+d’une consultation irrégulière ou tardive de la plateforme, des communications qui y sont notifiées et des liens que celles-ci contiennent. Il en va de
+même de l’absence de consultation de la plateforme, des communications
+qui y sont notifiées et des liens que celles-ci contiennent.
+2
+
+Le choix du format numérique impose à l’administré l’obligation de consulter la plateforme de manière à prendre connaissance des communications
+qui y sont notifiées par l'autorité compétente d’une part et à consulter les
+éventuels liens que ces communications contiennent d’autre part, en temps
+utile.
+3
+
+Les dossiers traités au format papier sont numérisés et archivés par l’autorité compétente.
+4
+
+Art. 2c *
+
+Communication, computation des délais, horodatage et défaut
+de signature électronique qualifiée sur la plateforme
+
+Toute communication numérique d'une autorité est opérée par le dépôt,
+sur la plateforme, d’un message à l’attention de l’administré. La consultation
+de ce message par l’administré vaut notification dudit message ainsi que
+consultation des éventuels liens qu’il contient. A défaut de consultation de ce
+message, celui-ci, de même que les éventuels liens qu’il contient, sont réputés notifiés et consultés au plus tard 7 jours après le dépôt du message.
+1
+
+Toute communication numérique d'une autorité, de même que toute
+consultation d’un message, fait l’objet d’un horodatage permettant de déterminer le moment exact du dépôt ainsi que de la consultation d’un message à
+l’attention de l’administré sur la plateforme.
+2
+
+Toute communication numérique des administrés fait l’objet d’un horodatage permettant de déterminer le moment exact auquel elle est opérée.
+3
+
+L’horodatage permet notamment de vérifier que les délais impartis aux administrés ont été observés.
+4
+
+Si la signature électronique qualifiée requise fait défaut, l’autorité impartit
+un délai à l’administré pour corriger ce vice. Si la correction du vice est faite
+dans le délai imparti, celui-ci est réputé réparé. A défaut, le document pour
+lequel la signature électronique qualifiée est requise est irrecevable, de
+même que ses éventuelles annexes.
+5
+
+4
+
+705.1
+Art. 2d *
+
+Notification des décisions
+
+L’autorité compétente notifie ses décisions par le biais de la plateforme
+pour autant que l'administré ait expressément accepté cette forme de communication. L’acceptation expresse se fait via l’insertion, par l’administré,
+d’une coche au lieu indiqué sur la plateforme.
+1
+
+Les décisions sont munies d’une signature électronique qualifiée conformément à la législation fédérale sur la signature électronique.
+2
+
+Les autres modalités relatives à la notification sont réglées dans l’ordonnance.
+3
 
 2 Règles de construction
 2.1 Généralités
@@ -166,7 +254,7 @@ peuvent introduire des notions qui ne sont pas comprises dans l'AIHC.
 
 Les règles de droit public ressortant de lois spéciales sont réservées.
 
-3
+5
 
 705.1
 A défaut de prescriptions prévues dans la législation cantonale et la réglementation communale, l'autorité compétente peut s'inspirer des règles fixées
@@ -220,7 +308,7 @@ dans la mesure où aucun intérêt public ni aucun intérêt privé prépondéra
 d'un voisin ne s'en trouve lésé.
 2
 
-4
+6
 
 705.1
 Les autorités compétentes peuvent, dans le respect des droits des tiers et
@@ -273,7 +361,7 @@ et la limite de parcelle. La distance entre bâtiments est la distance entre les
 projections des pieds de façade de deux bâtiments.
 1
 
-5
+7
 
 705.1
 Les saillies ne sont pas considérées dans le calcul des distances. Sont réservées les règles spécifiques sur les saillies ressortant de la législation sur
@@ -327,7 +415,7 @@ Alignements
 L'alignement correspond à une limite d'implantation des constructions, dictée notamment par des motifs d'urbanisme ou réservant l'espace à des installations existantes ou projetées.
 1
 
-6
+8
 
 705.1
 Des alignements sont fixés en particulier le long des voies de communication, des conduites, des objets naturels et culturels. Les procédures et la détermination des alignements sont régies par la législation spéciale et la réglementation communale.
@@ -380,7 +468,7 @@ hauteur totale. L'ordonnance sur les constructions (ci-après: OC) peut prévoir
 pas en prolongation de la hauteur totale.
 1
 
-7
+9
 
 705.1
 Art. 13
@@ -437,7 +525,7 @@ en compte.
 La surface des accès au bâtiment est prise en compte. Ne sont pas comptées les surfaces relatives au réseau routier (principal, collecteur et de desserte).
 3
 
-8
+10
 
 705.1
 Art. 18
@@ -492,7 +580,7 @@ Les propriétaires fonciers concernés peuvent convenir, en constituant une
 servitude, de transférer sur une autre parcelle à bâtir l'indice non utilisé.
 1
 
-9
+11
 
 705.1
 Le transfert n'est possible que sur des fonds situés dans la même zone à
@@ -541,7 +629,7 @@ de la commune.
 Si, après constitution de la servitude de contiguïté, un des propriétaires renonce à construire en contiguïté, il doit respecter le double de la distance légale à la limite.
 2
 
-10
+12
 
 705.1
 2.2.6 Contrôle du respect des règles de construction et registre
@@ -591,7 +679,7 @@ Les matériaux et les teintes des façades et toitures doivent assurer une
 unité et une harmonie dans l'aspect général et dans l'intégration au site.
 1
 
-11
+13
 
 705.1
 L'autorité compétente peut exiger, en tant que condition dans l'autorisation
@@ -640,7 +728,7 @@ Les logements d'ouvriers, les réfectoires, les installations de chantier et
 toutes les activités liées à la construction sont soumis aux exigences en matière d'hygiène et de prévention des accidents.
 4
 
-12
+14
 
 705.1
 Art. 29
@@ -679,14 +767,14 @@ des effets qui seraient en contradiction avec le RCCZ.
 1
 
 Dans les secteurs jouxtant les zones d'habitation, il faut tenir compte de
-ces dernières. Des conditions et charges nécessaires peuvent être imposées ou la modification du projet exigée dans le cadre de la procédure d'autorisation de construire.
+ces dernières. Des conditions et charges nécessaires peuvent être imposées ou la modification du projet exigée dans le cadre de la procédure d'au torisation de construire.
 2
 
 Les dispositions de la législation sur la protection de l'environnement sont
 réservées.
 3
 
-13
+15
 
 705.1
 Art. 32
@@ -727,7 +815,7 @@ prescriptions techniques concernant la prévention des dangers naturels ou
 l'accessibilité des personnes handicapées sont réservées.
 1
 
-14
+16
 
 705.1
 3 Autorisation de construire
@@ -736,10 +824,13 @@ Art. 34
 
 Assujettissement à une autorisation de construire
 
-Sont assujetties à une autorisation de construire la création, la transformation, l'agrandissement, la rénovation, le changement d'affectation ainsi que
+Sont assujettis à une autorisation de construire la création, la transformation, l'agrandissement, la rénovation, le changement d'affectation ainsi que
 la démolition de tout aménagement durable créé par l'homme et ayant une
 incidence du point de vue de l'aménagement du territoire, de la protection de
-l'environnement ou de la police des constructions. L'assujettissement à autorisation de construire des installations solaires est régi par l'OC, sous réserve du droit fédéral.
+l'environnement ou de la police des constructions. L'assujettissement à autorisation de construire des installations utilisant des ressources énergétiques
+renouvelables telles que des installations solaires ou des pompes à chaleur
+est régi par l'OC, qui définit notamment le type d’installations concerné ainsi
+que les conditions qu’elles doivent remplir, sous réserve du droit fédéral.
 1
 
 Art. 35
@@ -769,7 +860,7 @@ applicable dans la mesure où la législation sur les constructions ne contient
 pas de dispositions spéciales.
 1
 
-15
+17
 
 705.1
 3.2 Demande de renseignements et demande de décision préalable
@@ -812,16 +903,15 @@ Art. 39
 
 Demande
 
-Le requérant engage la procédure par le dépôt d’une demande d’autorisation de construire sur la plateforme. Les dossiers déposés sous forme papier
-sont digitalisés par l’autorité compétente. *
+Le requérant engage la procédure par le dépôt d’une demande d’autorisation de construire auprès de l’autorité compétente. *
 1
 
 Les demandes relevant de la compétence du conseil municipal d’une
-commune ayant renoncé à l’utilisation de la plateforme sont déposées sous
-forme papier auprès de celle-ci. *
+commune ayant renoncé à l’utilisation de la plateforme sont déposées au
+format papier auprès de celle-ci. *
 1bis
 
-16
+18
 
 705.1
 La demande doit contenir toutes les indications et tous les documents nécessaires à son examen ainsi qu'à l'examen des autres demandes d'autorisations nécessaires.
@@ -830,7 +920,9 @@ La demande doit contenir toutes les indications et tous les documents nécessair
 Lorsque le projet nécessite des dérogations, la demande motivée de dérogation doit être annexée à la demande d'autorisation de construire.
 3
 
-La demande est signée ou validée par le requérant, le propriétaire et l'auteur des plans. En présence de plusieurs propriétaires, les règles de
+La demande est signée manuscritement (format papier) ou validée (format
+numérique) par l’auteur des plans, le propriétaire du fonds et le requérant ou
+son mandataire. En présence de plusieurs propriétaires, les règles de
 consentement sont notamment régies par le droit civil. *
 4
 
@@ -838,17 +930,16 @@ La demande est également valable pour les autres autorisations que nécessite l
 5
 
 Art. 39a * Consultation des organes cantonaux par les communes
-Après avoir examiné la conformité du projet aux dispositions du droit des
-constructions dont l’application lui incombe, la commune peut transmettre le
-dossier au SeCC afin que ce dernier consulte les organes cantonaux
-concernés. La transmission du dossier est faite par le biais de la plateforme.
+Après avoir examiné la conformité du projet à celles des dispositions de la
+présente loi et de son ordonnance dont l’application lui incombe, la commune peut transmettre le dossier complet (y compris les documents spéciaux) au SeCC afin que ce dernier consulte les organes cantonaux concernés. Quel que soit le format applicable, la transmission du dossier aux organes cantonaux concernés est faite sur la plateforme. *
 1
 
 Les demandes d'autorisation de construire qui, en raison de prescriptions
 légales, nécessitent obligatoirement la consultation d'un service cantonal
-spécialisé, doivent être transmises au SeCC par le biais de la plateforme. Le
-SeCC consulte ensuite uniquement les organes cantonaux devant obligatoirement être consultés. La commune est libre de solliciter d'autres préavis
-des services cantonaux.
+spécialisé doivent être transmises au SeCC sur la plateforme, quel que soit
+le format applicable à la procédure. Le SeCC consulte ensuite uniquement
+les organes cantonaux devant obligatoirement être consultés. La commune
+est libre de solliciter d'autres préavis de services cantonaux. *
 2
 
 Les préavis motivés des organes cantonaux qui répondent à l’application
@@ -863,6 +954,9 @@ doit être prolongé, les parties doivent être informées de cet ajournement et
 de ses motifs.
 4
 
+19
+
+705.1
 Art. 40
 
 Auteur de plans - Qualité
@@ -873,17 +967,14 @@ plans de construction doivent être établis par:
 
 a)
 
-un titulaire d'un master ou d'un bachelor dans le domaine de la
-construction, en particulier d'une école polytechnique fédérale, d'une
-haute école spécialisée, ou d'une école jugée équivalente;
-17
-
-705.1
 b)
 c)
 d)
 2
 
+un titulaire d'un master ou d'un bachelor dans le domaine de la
+construction, en particulier d'une école polytechnique fédérale, d'une
+haute école spécialisée, ou d'une école jugée équivalente;
 un titulaire d'un diplôme d'une école supérieure technique (ES) dans le
 domaine de la construction;
 un titulaire d'une maîtrise fédérale ou d'un brevet fédéral exerçant son
@@ -927,29 +1018,28 @@ touchent pas aux intérêts des tiers, il peut être fait abstraction de l'enqu�
 publique. Le requérant est avisé de la renonciation à l'enquête publique. *
 3
 
+20
+
+705.1
 Art. 43
 1
+
+Contenu de la publication
 
 La publication doit contenir:
 
 a)
 b)
 
-18
-
-Contenu de la publication
-
-le nom du requérant et de l'auteur des plans;
-la désignation exacte de la parcelle (numéro, plan et nom local), les
-coordonnées de la carte topographique, le nom du propriétaire et la
-nature du projet;
-
-705.1
 c)
 
 d)
 e)
 
+le nom du requérant et de l'auteur des plans;
+la désignation exacte de la parcelle (numéro, plan et nom local), les
+coordonnées de la carte topographique, le nom du propriétaire et la
+nature du projet;
 l'affectation de la zone et l'éventuelle indication des dispositions spéciales relatives à la construction pour les plans d'aménagement détaillés ou les plans de quartier;
 l'éventuelle indication que le projet nécessite des dérogations par rapport à la législation en vigueur;
 l'indication des modalités de consultation du dossier et de la possibilité
@@ -963,6 +1053,11 @@ La demande d'autorisation, les plans et les pièces annexes peuvent être
 consultés auprès de l'autorité compétente par toute personne intéressée,
 dans le délai d'opposition. Les dossiers de compétence de la CCC sont également consultables auprès de l'administration communale.
 1
+
+Lorsque le format numérique est applicable, la consultation est faite par les
+intéressés au moyen du code du dossier publié lors de la mise à l’enquête
+publique. *
+2
 
 3.3.3 Opposition
 Art. 45
@@ -986,6 +1081,9 @@ les personnes qui se trouvent directement lésées dans leurs propres
 intérêts dignes de protection par le projet déposé;
 toute autre personne physique ou morale que la loi autorise à recourir.
 
+21
+
+705.1
 Art. 47
 
 Délai et forme
@@ -994,16 +1092,33 @@ Le délai d'opposition est de 30 jours à partir de la date de la publication
 dans le Bulletin officiel.
 1
 
-Les oppositions doivent être formulées par écrit auprès de l’autorité compétente mentionnée dans la publication officielle. Pour les projets relevant
-de la compétence d’une autorité utilisant la plateforme, les oppositions
-peuvent être formulées par écrit ou déposées sur la plateforme. Les oppositions doivent être motivées en particulier quant à la qualité pour faire opposition. *
+Les oppositions doivent être formulées par écrit, au format numérique ou
+au format papier, auprès de l’autorité compétente mentionnée dans la publication officielle. *
 2
 
-19
+Pour les projets engagés par le requérant sur la plateforme, les oppositions doivent être munies d’une signature manuscrite si le format papier est
+choisi par l’opposant et d’une signature électronique qualifiée si le format numérique est choisi par l’opposant. Une fois le choix de format opéré par l’opposant, l’opposition et toutes les notifications, avis et autres communications
+qui lui sont liés se font, en ce qui le concerne, conformément à ce choix, ce
+jusqu’à l’archivage du dossier. A titre exceptionnel, l’autorité peut accorder
+un changement du format choisi sur demande dûment motivée. *
+2bis
 
-705.1
+Pour les projets engagés par le requérant au format papier, l’opposition
+est impérativement déposée au format papier. *
+2ter
+
+Les oppositions sont motivées en particulier quant à la qualité pour
+faire opposition. *
+2quater
+
+Dans le cas où le format numérique est applicable et que l’opposition
+est formulée au format papier, l’autorité compétente la numérise et la dépose sur la plateforme. Il en va de même de tous les autres documents
+transmis au format papier à l’autorité compétente. *
+2quinquies
+
 Un représentant est désigné pour les oppositions collectives; à défaut, le
-premier des signataires est considéré comme représentant.
+premier des signataires est considéré comme représentant si le format papier est applicable et l’auteur de la première validation est considéré comme
+représentant si le format numérique est applicable. *
 3
 
 Art. 48
@@ -1017,6 +1132,9 @@ d'indemnité.
 Quiconque a la jouissance et l'exercice des droits civils peut invoquer la réserve de ses droits, dans le délai d'opposition.
 2
 
+22
+
+705.1
 Art. 49
 
 Séance de conciliation
@@ -1053,18 +1171,20 @@ assurances nécessaires, sous forme de garantie ou de gages immobiliers.
 3
 
 Les autres autorisations nécessaires doivent être notifiées aux intéressés
-en même temps que la décision relative à l'autorisation de construire dans la
-mesure où aucune disposition de la législation spéciale ne s'y oppose.
+par l’autorité de la procédure décisive en même temps que la décision relative à l'autorisation de construire, dans la mesure où aucune disposition de
+la législation spéciale ne s'y oppose, ce conformément au format applicable
+à la procédure d’autorisation de construire. Les autorisations spéciales cantonales font partie intégrante de la décision relative à l’autorisation de
+construire de la CCC. *
 4
 
-20
-
-705.1
 Les communes rendent leur décision dans un délai de huit semaines dès la
 fin de la mise à l'enquête ou, le cas échéant, à partir du moment où celles-ci
 disposent d'un dossier complet.
 5
 
+23
+
+705.1
 Art. 51
 
 Durée de validité
@@ -1112,14 +1232,14 @@ Le bénéficiaire d'une autorisation de démolition totale ou partielle d'une
 construction ne peut en faire usage avant qu'elle ne soit entrée en force.
 4
 
-21
-
-705.1
 Durant les procédures de recours, la police des constructions incombe à
 l'autorité de première instance, hormis le prononcé relatif à l'effet suspensif
 et à d'éventuelles mesures provisionnelles.
 5
 
+24
+
+705.1
 Lorsque l'effet suspensif est ordonné sur requête du recourant, celui-ci
 peut être astreint à fournir des sûretés pour les frais de procédure et pour
 une éventuelle indemnité de partie. Si les sûretés ne sont pas fournies dans
@@ -1169,21 +1289,19 @@ a)
 
 b)
 
-22
+c)
+d)
 
 de faire rétablir l'état conforme au droit lorsque les travaux de
 construction sont illicites ou que des dispositions en matière de
 construction ou les conditions et charges n'ont pas été respectées;
 de veiller à la suppression des troubles causés à l'ordre public et provenant de constructions et installations inachevées, mal entretenues
 ou contraires aux prescriptions;
-
-705.1
-c)
-d)
-
 de délivrer ou de refuser le permis d'habiter ou d'utiliser;
 de dresser le procès-verbal des infractions commises.
+25
 
+705.1
 Pour l'établissement des faits, les organes de police des constructions
 peuvent notamment:
 2
@@ -1199,8 +1317,7 @@ exiger des personnes interpellées tous renseignements ainsi que tous
 documents nécessaires aux travaux en cours et justificatifs antérieurs
 sur l'objet.
 
-Le bénéficiaire d'une autorisation de construire ou son mandataire est
-tenu:
+Le bénéficiaire d'une autorisation de construire ou son mandataire est tenu:
 3
 
 a)
@@ -1233,9 +1350,6 @@ peut ordonner l'interdiction d'utiliser les bâtiments et installations illicite
 Ces décisions sont immédiatement exécutoires et un recours n'a pas d'effet suspensif.
 2
 
-23
-
-705.1
 Art. 57
 
 Remise en état des lieux et régularisation
@@ -1246,6 +1360,9 @@ au perturbateur (par situation et/ou par comportement) pour se déterminer
 sur les travaux exécutés.
 1
 
+26
+
+705.1
 Si une régularisation n'est pas d'emblée exclue, l'autorité impartit un délai
 convenable pour déposer une demande d'autorisation de construire en vue
 de la régularisation des travaux effectués. A défaut de dépôt d'une demande
@@ -1278,7 +1395,7 @@ en violation des prescriptions en vigueur.
 Quiconque porte une telle atteinte à l'ordre public fait l'objet d'une sommation de l'autorité de police des constructions l'obligeant à remédier à l'atteinte dans un délai convenable. Si le perturbateur est inconnu, la sommation est adressée au propriétaire du bien-fonds duquel émane l'atteinte.
 2
 
-24
+27
 
 705.1
 Art. 59
@@ -1327,7 +1444,7 @@ En cas de danger imminent et sérieux pour des personnes ou des biens
 importants, l'autorité compétente agit sans procédure préalable.
 2
 
-25
+28
 
 705.1
 Les frais d'exécution par substitution incombent à l'obligé. Pour garantir la
@@ -1340,6 +1457,26 @@ Si une autorité de police des constructions néglige ses devoirs, le Conseil
 d'Etat prend les mesures nécessaires à sa place. La commune répond envers l'Etat des frais découlant de cette intervention.
 4
 
+Art. 60a * Engagement et déroulement de la procédure de police
+Les autorités de police des constructions adressent leur première correspondance au format papier au perturbateur. Dans le cas où l’utilisation de la
+plateforme est offerte, les autorités de police des constructions impartissent
+un délai au perturbateur pour indiquer s’il choisit que la procédure soit menée au format papier ou au format numérique. A défaut de réponse du perturbateur dans le délai imparti, le format papier est applicable.
+1
+
+Une fois le format applicable à la procédure déterminé, celle-ci se poursuit
+conformément à ce format jusqu’à l’archivage du dossier. A titre exceptionnel, l’autorité peut accorder un changement du format choisi sur demande
+dûment motivée.
+2
+
+Pour le surplus, les dispositions applicables en matière d’autorisation de
+construire prévues par la présente loi et son ordonnance s’appliquent, par
+analogie, aux procédures de police des constructions, sauf disposition
+contraire de la présente loi ou de son ordonnance.
+3
+
+29
+
+705.1
 5 Dispositions pénales
 Art. 61
 
@@ -1378,9 +1515,6 @@ ordre d'arrêt ou une interdiction d'utiliser la construction ou l'installation 
 été signifié.
 3
 
-26
-
-705.1
 En cas d'inexécution de la remise en état des lieux dans le délai imparti,
 des amendes sont prononcées par l'autorité compétente. Si l'autorité compétente décide exceptionnellement d'accorder un délai supplémentaire, des
 amendes plus élevées sont infligées pour chaque nouveau délai accordé.
@@ -1393,10 +1527,13 @@ législations.
 Art. 62
 1
 
+30
+
 Prescription
 
 Les infractions se prescrivent par sept ans.
 
+705.1
 Art. 63
 
 Dispositions diverses
@@ -1429,9 +1566,6 @@ Frais et dépens
 Les communes, la CCC et le secrétariat cantonal des constructions prélèvent des frais séparés pour leurs activités en matière de procédure d'autorisation de construire. Ces frais comportent les émoluments et des débours.
 1
 
-27
-
-705.1
 Les frais perçus par la CCC et le secrétariat cantonal des constructions
 sont fixés dans un arrêté du Conseil d'Etat. Les émoluments peuvent varier
 entre un minimum de 100 francs et un maximum de 4'000 francs par dossier
@@ -1455,6 +1589,9 @@ Les frais de délivrance ou de refus de l'autorisation de construire sont à la
 charge du requérant ou de son mandataire.
 1
 
+31
+
+705.1
 Les frais peuvent être mis à la charge de l'opposant qui invoque des motifs
 manifestement infondés ou qui n'a manifestement pas qualité pour faire opposition.
 2
@@ -1486,18 +1623,16 @@ L'OC fixe des règles concernant notamment:
 a)
 b)
 
-28
-
-l'application des règles de construction pour des cas particuliers;
-la procédure d'autorisation de construire, en particulier la demande, les
-documents à fournir, l'examen préliminaire, la notification des décisions;
-
-705.1
 c)
 
 d)
 e)
 
+32
+
+l'application des règles de construction pour des cas particuliers;
+la procédure d'autorisation de construire, en particulier la demande, les
+documents à fournir, l'examen préliminaire, la notification des décisions;
 l'organisation, la composition et les tâches de la CCC et du secrétariat
 cantonal des constructions, y compris la compétence du président de
 la CCC pour statuer sur des demandes d'importance mineure;
@@ -1505,6 +1640,7 @@ la police des constructions;
 la validité, la durée et la prolongation de l'autorisation de construire
 ainsi que le début des travaux.
 
+705.1
 T1 Disposition transitoire
 Art. T1-1
 
@@ -1541,9 +1677,6 @@ les auteurs de plans disposent d'un délai de cinq ans dès l'entrée en vigueur
 de la présente loi pour acquérir les compétences ou les reconnaissances requises.
 4
 
-29
-
-705.1
 T2 Disposition transitoire de la modification du 11 février 2021 *
 Art. T2-1 *
 L’échéancier d’initialisation de la plateforme est défini par le Conseil d’Etat.
@@ -1551,262 +1684,416 @@ Le Conseil d’Etat constate pour chaque commune et pour le SeCC que la
 plateforme fonctionne de manière adéquate.
 1
 
+33
+
+705.1
 Durant les 6 mois suivant la constatation par le Conseil d’Etat du fonctionnement adéquat de la plateforme dans une commune ou au SeCC, les dossiers déposés sous forme papier sont digitalisés et déposés sans frais sur la
 plateforme par l’autorité compétente.
 2
 
-30
+T3 Disposition transitoire de la modification du 15 septembre
+2022 *
+Art. T3-1 *
+La présente loi s’applique dès son entrée en vigueur, y compris aux procédures pendantes qu’elle réglemente.
+1
+
+Les procédures mentionnées à l’article 2a de la présente loi sont implémentées et rendues accessibles au public sur la plateforme d’ici au 31 décembre 2024. L’implémentation d’une procédure sur la plateforme et son accessibilité au public font l’objet d’une communication au Bulletin officiel par
+le département en charge des constructions.
+2
+
+34
 
 705.1
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-15.12.2016
-
-Entrée en
-vigueur
-01.01.2018
-
+Adoption
+Entrée en vigueur Elément
+15.12.2016 01.01.2018
 Acte législatif
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 2a
 
-première
-version
-introduit
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 39 al. 1
 
-15.12.2016
+15.12.2016 01.01.2022
 
-01.01.2022
+Art. 39 al. 1bis
 
-Art. 39 al. 1
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 39 al. 4
 
-modifié
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 39 al. 5
 
-introduit
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 39a
 
-introduit
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 42 al. 3
 
-modifié
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 47 al. 2
 
-modifié
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Titre T2
 
-introduit
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. T2-1
 
-introduit
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
 
-BO/Abl. 1/2017,
+Art. 2a
+Art. 2a al. 1
+Art. 2a al. 2
+Art. 2a al. 3
+Art. 2a al. 4
+Art. 2a al. 4bis
+Art. 2a al. 5
+Art. 2a al. 6
+Art. 2b
+Art. 2c
+Art. 2d
+Art. 39 al. 1
+Art. 39 al. 1bis
+Art. 39 al. 4
+Art. 39a al. 1
+Art. 39a al. 2
+Art. 44 al. 2
+Art. 47 al. 2
+Art. 47 al. 2bis
+Art. 47 al. 2ter
+Art. 47 al. 2quater
+Art. 47 al. 2quinquies
+Art. 47 al. 3
+Art. 50 al. 4
+Art. 60a
+Titre T3
+Art. T3-1
+
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+
+Modification
+Source publication
+première version BO/Abl. 1/2017,
 31/2017
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-
-modifié
-bis
-
 introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+modifié
+RO/AGS 2021-182,
+2021-183, 2021-184
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+modifié
+RO/AGS 2021-182,
+2021-183, 2021-184
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+modifié
+RO/AGS 2021-182,
+2021-183, 2021-184
+modifié
+RO/AGS 2021-182,
+2021-183, 2021-184
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+titre modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+modifié
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
+introduit
+RO/AGS 2023-012
 
-31
+35
 
 705.1
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-15.12.2016
-
-Entrée en
-vigueur
-01.01.2018
-
 Art. 2a
-
-15.12.2016
-
+Art. 2a
+Art. 2a al. 1
+Art. 2a al. 2
+Art. 2a al. 3
+Art. 2a al. 4
+Art. 2a al. 4bis
+Art. 2a al. 5
+Art. 2a al. 6
+Art. 2b
+Art. 2c
+Art. 2d
 Art. 39 al. 1
 Art. 39 al. 1
-
-Modification
-
-Source publication
-
-01.01.2022
-
-première
-version
-introduit
-
-15.12.2016
-
-01.01.2022
-
-modifié
-
-BO/Abl. 1/2017,
-31/2017
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-
-15.12.2016
-
-01.01.2022
-
-introduit
-
+Art. 39 al. 1bis
+Art. 39 al. 1bis
 Art. 39 al. 4
-
-15.12.2016
-
-01.01.2022
-
-modifié
-
+Art. 39 al. 4
 Art. 39 al. 5
-
-15.12.2016
-
-01.01.2022
-
-introduit
-
 Art. 39a
-
-15.12.2016
-
-01.01.2022
-
-introduit
-
+Art. 39a al. 1
+Art. 39a al. 2
 Art. 42 al. 3
-
-15.12.2016
-
-01.01.2022
-
-modifié
-
+Art. 44 al. 2
 Art. 47 al. 2
-
-15.12.2016
-
-01.01.2022
-
-modifié
-
+Art. 47 al. 2
+Art. 47 al. 2bis
+Art. 47 al. 2ter
+Art. 47 al. 2quater
+Art. 47 al. 2quinquies
+Art. 47 al. 3
+Art. 50 al. 4
+Art. 60a
 Titre T2
-
-15.12.2016
-
-01.01.2022
-
-introduit
-
 Art. T2-1
+Titre T3
+Art. T3-1
 
-15.12.2016
+36
 
-01.01.2022
-
+Adoption
+Entrée en vigueur Modification
+Source publication
+15.12.2016 01.01.2018
+première version BO/Abl. 1/2017,
+31/2017
+15.12.2016 01.01.2022
 introduit
-
-32
-
-bis
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.09.2022 01.02.2023
+titre modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.12.2016 01.01.2022
+modifié
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.12.2016 01.01.2022
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.12.2016 01.01.2022
+modifié
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.12.2016 01.01.2022
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.12.2016 01.01.2022
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.12.2016 01.01.2022
+modifié
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.12.2016 01.01.2022
+modifié
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+modifié
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.12.2016 01.01.2022
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.12.2016 01.01.2022
+introduit
+RO/AGS 2021-182,
+2021-183, 2021-184
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012
+15.09.2022 01.02.2023
+introduit
+RO/AGS 2023-012

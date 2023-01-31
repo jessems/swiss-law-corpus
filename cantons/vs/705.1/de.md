@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211860/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/246985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Baugesetz
 (BauG)
-vom 15.12.2016 (Stand 01.01.2022)
+vom 15.12.2016 (Stand 01.02.2023)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 6, 31 Absatz 1 und 42 Absatz 1 der Kantonsverfassung;
@@ -101,39 +101,124 @@ am Bauvorhaben beteiligt ist.
 
 Art. 2a *
 
-Informatikplattform
+Digitale Plattform *
 
-Der Kanton stellt eine Informatikplattform (nachstehend: Plattform) zur Verfügung, welche die Eingabe und die Verwaltung von Baudossiers erlaubt.
+Der Kanton stellt eine kantonale digitale Plattform, eConstruction (nachstehend: Plattform), zur Verfügung, welche die Einleitung und Verwaltung aller
+Verfahrenshandlungen (namentlich Baugesuche, Anzeigen, Ermahnungen,
+Aufforderungen, Benachrichtigungen) ermöglicht, die im vorliegenden Gesetz und seiner Verordnung vorgesehen sind, mit Ausnahme der Aufsichtsverfahren. *
 1
-
-Die KBK und die Gemeinden benützen die Plattform für die Verwaltung von
-Baudossiers. Für Dossiers in ihrer Zuständigkeit können die Gemeinden auf
-die zwingende Benutzung der Plattform verzichten.
-2
-
-Über den Zugang zu den Dossiers bestimmen die gemäss Artikel 2 BauG
-zuständigen Behörden.
-3
 
 2
 
 705.1
-Die Validierung der auf der Plattform eingegebenen Unterlagen ersetzt die
-persönliche Unterschrift. Die Plattform gewährleistet die Integrität und den
-Zeitstempel der einzelnen Dokumente und bescheinigt die Identität der Person, die es eingereicht oder validiert hat.
+Für die Dossiers in ihrer Zuständigkeit kann eine Gemeinde auf die Benutzung der Plattform verzichten, ebenso ein Beteiligter, dem die Benutzung
+der Plattform von der zuständigen Behörde angeboten wird. Die Gemeinden
+müssen ihren Entscheid, auf die Benutzung der Plattform zu verzichten, im
+Amtsblatt veröffentlichen. Andernfalls müssen sie den Beteiligten die Möglichkeit bieten, die Plattform zu nutzen. *
+2
+
+Über die Zugangsberechtigungen der Verwaltungsbehörden, die sich zu
+den auf der Plattform eingereichten Dossiers äussern müssen, bestimmen
+die gemäss Artikel 2 des vorliegenden Gesetzes zuständigen Behörden. *
+3
+
+Abgesehen von Ausnahmen gemäss vorliegendem Gesetz oder dessen
+Verordnung gilt die Validierung der auf der Plattform eingereichten Dokumente als eigenhändige Unterschrift. Die Plattform stellt für jede Kommunikation und jedes Dokument sicher, dass der Inhalt nicht verändert wird (Authentizität) und dass die Hinterlegung der digitalen Daten einem bestimmten
+Zeitpunkt zugeordnet werden kann (Zeitstempel). *
 4
 
-Der Staatsrat erlässt ein Reglement betreffend Zugang zur Plattform und
-deren Benutzung.
+Um die Validierung vorzunehmen, ist eine verifizierte digitale Identität erforderlich. *
+4bis
+
+Der Staatsrat erlässt ein Reglement für Zugang und Benutzung der kantonalen digitalen Plattform eConstruction (nachstehend: ReC). *
 5
 
-Die Systeme, die von den Gemeinden, den Verwaltungseinheiten oder Dritten verwendet werden und eine Dokumenteneingabe auf der Plattform ermöglichen, haben den im Reglement hinsichtlich Technik und Sicherheit
-festgesetzten Anforderungen zu entsprechen.
+Die von den Verwaltungsbehörden zur Validierung von Dokumenten auf
+der Plattform verwendeten Systeme müssen den im ReC hinsichtlich Technik und Sicherheit festgesetzten Anforderungen entsprechen. *
 6
 
 7
 
 Die Datenschutzbestimmungen bleiben ausdrücklich vorbehalten.
+
+Art. 2b *
+
+Einleitung und Ablauf des Verfahrens
+
+Wird die Benutzung der Plattform von der zuständigen Behörde angeboten,
+hat der Beteiligte für jedes einzelne baurechtliche Verfahren die Wahl, ob es
+im digitalen Format oder im Papierformat eingeleitet und geführt werden soll.
+Hat er seine Wahl getroffen, erfolgen das Verfahren und alle damit verbundenen Mitteilungen, bis hin zur Archivierung des Dossiers, im gewählten
+Format. In Ausnahmefällen kann die Behörde auf begründetes Gesuch hin
+einer Änderung des Formats zustimmen.
+1
+
+3
+
+705.1
+Der Beteiligte, der das digitale Format gewählt hat, muss jederzeit damit
+rechnen, dass ihm auf der Plattform eine Mitteilung zugestellt wird. Eine Mitteilung kann einen Link enthalten, den der Beteiligte abrufen muss. Die zuständige Behörde ist in keiner Weise für die Folgen verantwortlich, die sich
+aus einer unregelmässigen oder verspäteten Konsultation der Plattform und
+der dort kommunizierten Mitteilungen und Links ergeben. Dasselbe gilt,
+wenn die Plattform und die dort kommunizierten Mitteilungen und Links nicht
+konsultiert werden.
+2
+
+Mit der Wahl des digitalen Formats verpflichtet sich der Beteiligte, die Plattform auf eine Weise zu konsultieren, dass er einerseits die darauf von der
+zuständigen Behörde eingegebenen Mitteilungen zur Kenntnis nehmen und
+andererseits allfällige Links in diesen Mitteilungen rechtzeitig abrufen kann.
+3
+
+Im Papierformat behandelte Dossiers werden von der zuständigen Behörde digitalisiert und archiviert.
+4
+
+Art. 2c *
+
+Kommunikation, Fristenberechnung, Zeitstempel und Fehlen
+der qualifizierten elektronischen Signatur auf der Plattform
+
+Jede digitale Kommunikation einer Behörde erfolgt durch die Hinterlegung
+einer Nachricht an den Beteiligten auf der Plattform. Der Abruf dieser Nachricht durch den Beteiligten gilt als Zustellzeitpunkt der Nachricht und der darin enthaltenen Links. Wird die Nachricht nicht abgerufen, so gelten sie und
+die darin enthaltenen Links spätestens 7 Tage nach ihrer Hinterlegung auf
+der Plattform als zugestellt und abgerufen.
+1
+
+Jede digitale Kommunikation einer Behörde sowie jeder Abruf der Nachricht auf der Plattform erhalten einen Zeitstempel, mit dem sich der genaue
+Zeitpunkt der Hinterlegung einer Nachricht an den Beteiligten sowie der Zeitpunkt des Abrufs einer Nachricht auf der Plattform bestimmen lassen.
+2
+
+Jede digitale Kommunikation eines Beteiligten erhält einen Zeitstempel, mit
+dem sich der genaue Zeitpunkt der Kommunikation bestimmen lässt.
+3
+
+Mit dem Zeitstempel kann insbesondere überprüft werden, ob die dem Beteiligten gesetzten Fristen eingehalten wurden.
+4
+
+Fehlt die erforderliche qualifizierte elektronische Signatur, so setzt die Behörde dem Beteiligten eine Frist, um diesen Mangel zu beheben. Wird die
+fehlende Signatur fristgerecht nachgereicht, gilt der Mangel als behoben.
+Andernfalls sind das Dokument, für das die qualifizierte elektronische Signatur erforderlich ist, sowie dessen allfällige Beilagen unzulässig.
+5
+
+4
+
+705.1
+Art. 2d *
+
+Eröffnung der Entscheide
+
+Die zuständige Behörde eröffnet ihre Entscheide über die Plattform, sofern
+der Beteiligte dieser Form der Kommunikation ausdrücklich zugestimmt hat.
+Die ausdrückliche Zustimmung erfolgt, indem der Beteiligte an der auf der
+Plattform angegebenen Stelle ein Häkchen setzt.
+1
+
+Die Entscheide sind in Übereinstimmung mit der Bundesgesetzgebung
+über die elektronische Signatur mit einer qualifizierten elektronischen Signatur versehen.
+2
+
+3
+
+Die weiteren Modalitäten der Eröffnung sind in der Verordnung geregelt.
 
 2 Bauvorschriften
 2.1 Allgemeines
@@ -166,13 +251,13 @@ erlässt. Die kantonale Gesetzgebung und die Gemeindereglemente können
 Begriffe, die nicht in der IVHB enthalten sind, einführen.
 1
 
-3
-
-705.1
 Vorbehalten bleiben öffentlich-rechtliche Bestimmungen, die sich aus
 Spezialgesetzgebungen ergeben.
 2
 
+5
+
+705.1
 Wenn es im kantonalen Gesetz und im kommunalen Reglement keine Vorschrift gibt, kann sich die zuständige Behörde an den Regeln orientieren,
 welche Fachorganisationen in technischen Normen erlassen haben.
 3
@@ -218,14 +303,14 @@ Ausnahmen für jederzeit entfernbare Klein- oder Fahrnisbauten können auf
 Zusehen hin bewilligt werden, wenn der Gesuchsteller ein hinreichendes Interesse geltend machen kann und wenn keine öffentlichen oder überwiegenden privaten Interessen eines Nachbarn beeinträchtigt werden.
 2
 
-4
-
-705.1
 Bei Bauvorhaben mit traditionellem oder experimentellem Charakter (sowohl in architektonischer als auch in bautechnischer Hinsicht) können die
 zuständigen Behörden unter Beachtung der Rechte Dritter sowie des Landschafts- und Ortsbildschutzes Ausnahmen von den im vorliegenden Gesetz,
 in seinen Ausführungsbestimmungen und in den BZR festgelegten Vorschriften bewilligen.
 3
 
+6
+
+705.1
 Ausnahmebewilligungen können für eine bestimmte Dauer oder mit dem
 Vorbehalt jederzeitigen Widerrufs gewährt werden. Nach Ablauf der Befristung oder nach deren Widerruf ist die bewilligte Baute oder Anlage vom jeweiligen Eigentümer innert angemessener Frist zu entfernen. Er hat keinen
 Anspruch auf Entschädigung.
@@ -266,9 +351,6 @@ Grenzabstand und Gebäudeabstand
 Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze. Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude.
 1
 
-5
-
-705.1
 Vorspringende Gebäudeteile werden bei der Abstandberechnung nicht berücksichtigt. Vorbehalten bleiben die spezifischen Vorschriften der Strassengesetzgebung betreffend die vorspringenden Gebäudeteile.
 2
 
@@ -276,6 +358,9 @@ Unterirdische Bauten unterstehen nicht den Regeln über die Bauabstände
 und können bis an die Grundstückgrenzen gebaut werden.
 3
 
+7
+
+705.1
 Die Abstände gegenüber Strassen werden durch die Strassengesetzgebung und die Gemeindereglemente bestimmt.
 4
 
@@ -316,13 +401,13 @@ Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehend
 Gestaltung.
 1
 
-6
-
-705.1
 Baulinien werden insbesondere entlang von Verkehrsanlagen und Leitungen sowie Natur- und Kulturobjekten festgelegt. Die Verfahren und die Festsetzung der Baulinien werden durch die Spezialgesetzgebung und durch die
 kommunalen Reglemente festgelegt.
 2
 
+8
+
+705.1
 Gestaltungsbaulinien bestimmen die Lage und die Umrisse der Bauten
 oder legen den Verlauf der Fassadenflucht fest. Rückwärtige Baulinien und
 Innenbaulinien legen die zulässige horizontale Bautiefe und die Grösse der
@@ -362,9 +447,6 @@ sind, wird die Gesamthöhe für jeden Gebäudeteil separat ermittelt.
 Dachaufbauten werden bei der Berechnung der Gesamthöhe nicht mitgerechnet.
 4
 
-7
-
-705.1
 Art. 12
 
 Aushubhöhe
@@ -375,6 +457,9 @@ Verlängerung der Gesamthöhe. Die Bauverordnung (nachstehend: BauV)
 kann für spezifische Fälle vorsehen, dass die Aushubhöhe nicht in der Verlängerung der Gesamthöhe gemessen wird.
 1
 
+9
+
+705.1
 Art. 13
 
 Gesamthöhe mit Aushub
@@ -412,9 +497,6 @@ Die Gemeinden können für jeden Zonentyp eine minimale oder maximale
 Vollgeschosszahl festlegen.
 2
 
-8
-
-705.1
 2.2.4 Nutzungsziffern
 Art. 17
 
@@ -431,6 +513,9 @@ Grundstück wird berücksichtigt.
 Die Fläche der Hauszufahrten wird angerechnet. Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung.
 3
 
+10
+
+705.1
 Art. 18
 
 Nutzungsziffern
@@ -460,9 +545,6 @@ Die Gemeinden können eine oder mehrere Nutzungsziffern einfügen und
 für jede ihrer Bauzonen die Art und den Höchstwert der Nutzungsziffern festlegen.
 1
 
-9
-
-705.1
 Falls sie ganz oder teilweise auf die Festlegung einer Nutzungsziffer verzichten, müssen sie andere Vorschriften erlassen, um eine kohärente Ortsplanung sicherzustellen.
 2
 
@@ -479,6 +561,9 @@ Die beteiligten Grundeigentümer können mittels Dienstbarkeitsvertrag vereinbar
 Bauparzelle übertragen wird.
 1
 
+11
+
+705.1
 Die Übertragung ist nur auf in derselben Bauzone gelegene Grundstücke
 zulässig und sofern die fragliche Zone dadurch nicht zweckentfremdet oder
 zonenwidrig genutzt wird. Die Übertragung über eine hauptsächlich der Feinerschliessung dienenden Strasse hinweg ist möglich.
@@ -510,16 +595,11 @@ gestattet:
 1
 
 a)
-
-10
-
-wenn das BZR es vorsieht;
-
-705.1
 b)
 
 c)
 
+wenn das BZR es vorsieht;
 wenn das Nachbargebäude an der Grundstücksgrenze steht und die
 geschlossene Bauweise hinsichtlich Architektur und Hygiene zulässig
 ist;
@@ -531,6 +611,9 @@ geschlossene Bauweise, hat er den doppelten gesetzlichen Grenzabstand
 einzuhalten.
 2
 
+12
+
+705.1
 2.2.6 Kontrolle der Einhaltung der Bauvorschriften und Register
 Art. 23
 
@@ -568,13 +651,13 @@ Bauten und Anlagen müssen sich namentlich hinsichtlich Grösse, Lage,
 Form, Material und Farbe in die bauliche und landschaftliche Umgebung einordnen.
 1
 
-11
-
-705.1
 Bauten, Anlagen und Aussenanlagen sind so zu gestalten und zu unterhalten, dass sie sich harmonisch in die landschaftliche und bauliche Umgebung
 einfügen und so ein qualitativ ansprechendes Erscheinungsbild gewährleisten.
 2
 
+13
+
+705.1
 Art. 26
 
 Material- und Farbwahl
@@ -616,9 +699,6 @@ Bauten und Anlagen müssen den anerkannten Regeln der Baukunde entsprechen. Sie 
 gesundheits- und gewerbepolizeilichen Anforderungen entsprechen.
 1
 
-12
-
-705.1
 Bauten und Anlagen dürfen die Sicherheit und Gesundheit von Personen
 nicht gefährden und das Eigentum Dritter nicht beeinträchtigen.
 2
@@ -627,6 +707,9 @@ Bauherren und ihre Auftragnehmer sind für die Einhaltung der Vorschriften
 und der anerkannten Regeln der Baukunde verantwortlich.
 3
 
+14
+
+705.1
 Arbeiterunterkünfte, Verpflegungsörtlichkeiten, Baustelleneinrichtungen
 und alle Aktivitäten im Zusammenhang mit Bauvorgängen müssen den Anforderungen an die Hygiene und an die Unfallverhütung entsprechen.
 4
@@ -641,8 +724,7 @@ durch Errichtung einer Dienstbarkeit zugunsten der Gemeinde gesichert
 werden.
 1
 
-Die Aussenräume sind so zu gestalten, dass sie den Anforderungen an
-eine gute Wohnqualität entsprechen.
+Die Aussenräume sind so zu gestalten, dass sie den Anforderungen an eine gute Wohnqualität entsprechen.
 2
 
 Art. 30
@@ -673,7 +755,7 @@ Baubewilligungsverfahren können die erforderlichen Bedingungen und Auflagen ver
 
 Vorbehalten bleiben die Vorschriften der Umweltschutzgesetzgebung.
 
-13
+15
 
 705.1
 Art. 32
@@ -717,12 +799,13 @@ Art. 34
 Baubewilligungspflicht
 
 Baubewilligungspflichtig sind die Errichtung, Umgestaltung, Erweiterung,
-Erneuerung, Zweckänderung und der Abbruch sämtlicher künstlich geschaffenen und auf Dauer angelegten Einrichtungen, die eine Auswirkung auf die
+Erneuerung, Zweckänderung und der Abbruch sämtlicher künstlich geschaffener und auf Dauer angelegter Einrichtungen, die eine Auswirkung auf die
 Raumplanung, den Umweltschutz oder das Baupolizeiwesen haben. Die
-Baubewilligungspflicht für Solaranlagen wird, unter Vorbehalt des Bundesrechts, in der BauV geregelt.
+Baubewilligungspflicht für Anlagen zur Nutzung von Energie aus erneuerbaren Quellen wie Solaranlagen oder Wärmepumpen wird, unter Vorbehalt des
+Bundesrechts, in der BauV geregelt, in der insbesondere der betroffene Anlagentyp sowie die zu erfüllenden Bedingungen definiert werden.
 1
 
-14
+16
 
 705.1
 Art. 35
@@ -773,7 +856,7 @@ Baubewilligungsbehörde um einen Vorentscheid ersucht werden. Dem Gesuch sind al
 
 Anwendbar ist dasselbe Verfahren wie bei einem Baugesuch.
 
-15
+17
 
 705.1
 Der Vorentscheid ist für Dritte und die Baubewilligungsbehörden für die behandelten Gegenstände verbindlich, sofern er immer noch in Kraft ist und
@@ -791,8 +874,7 @@ Art. 39
 
 Baugesuch
 
-Der Gesuchsteller leitet das Verfahren mit der Einreichung des Baugesuchs auf der Plattform ein. In Papierform eingereichte Dossiers werden von
-der zuständigen Behörde digitalisiert. *
+Der Gesuchsteller leitet das Verfahren mit der Einreichung des Baugesuchs bei der zuständigen Behörde ein. *
 1
 
 Baugesuche in Zuständigkeit des Gemeinderats einer Gemeinde, die auf
@@ -807,10 +889,8 @@ sind.
 Erfordert das Bauvorhaben Ausnahmen, so ist dem Baugesuch das begründete Ausnahmegesuch beizufügen.
 3
 
-Das Baugesuch ist vom Gesuchsteller, vom Grundeigentümer und vom
-Projektverfasser zu unterzeichnen oder zu validieren. Bei Vorhandensein
-mehrerer Eigentümer gelten für die Zustimmung insbesondere die Regeln
-des Zivilrechts. *
+Das Baugesuch wird vom Planverfasser, vom Grundeigentümer und vom
+Gesuchsteller oder dessen Vertreter eigenhändig unterschrieben (Papierformat) oder validiert (digitales Format). Bei Vorhandensein mehrerer Eigentümer gelten für die Zustimmung insbesondere die Regeln des Zivilrechts. *
 4
 
 Das Baugesuch gilt zugleich als Gesuch für die weiteren Bewilligungen, die
@@ -818,17 +898,18 @@ für das Bauvorhaben erforderlich sind. *
 5
 
 Art. 39a * Anhörung der kantonalen Organe durch die Gemeinden
-Entspricht das Bauvorhaben den Bauvorschriften, deren Anwendung der
-Gemeinde obliegt, so kann diese das Gesuch dem KBS übermitteln, welches das Bauvorhaben den zuständigen kantonalen Dienststellen zur Vormeinung unterbreitet. Die Übermittlung des Dossiers erfolgt über die Plattform.
+Nachdem die Gemeinde die Konformität des Bauvorhabens mit den Bestimmungen des vorliegenden Gesetzes und seiner Verordnung, für deren
+Anwendung sie verantwortlich ist, geprüft hat, kann sie das vollständige
+Dossier (einschliesslich der besonderen Unterlagen) an das KBS weiterleiten, damit dieses das Bauvorhaben den betroffenen kantonalen Dienststellen unterbreitet. Unabhängig vom gewählten Format erfolgt die Weiterleitung
+des Dossiers an die zuständigen kantonalen Stellen über die Plattform. *
 1
 
-16
+18
 
 705.1
-Baugesuche für Projekte, die aufgrund gesetzlicher Vorschriften zwingend
-der Anhörung einer kantonalen Fachdienststelle bedürfen, sind dem KBS
-über die Plattform zu überweisen. Daraufhin konsultiert das KBS ausschliesslich die zwingend anzuhörenden kantonalen Organe. Der Gemeinde
-steht es frei, weitere Vormeinungen der kantonalen Dienststellen einzuverlangen.
+Baugesuche für Vorhaben, die aufgrund gesetzlicher Vorschriften zwingend der Anhörung einer kantonalen Fachdienststelle bedürfen, sind dem
+KBS unabhängig vom für das Verfahren gewählten Format über die Plattform zu übermitteln. Daraufhin konsultiert das KBS ausschliesslich die zwingend anzuhörenden kantonalen Organe. Der Gemeinde steht es frei, weitere
+Vormeinungen kantonaler Dienststellen einzufordern. *
 2
 
 Die begründeten Vormeinungen der kantonalen Dienststellen, die sich auf
@@ -879,7 +960,7 @@ Eine Sistierung ist nur zulässig, wenn der Gemeinderat zumindest definitiv
 über die Änderung entschieden hat.
 2
 
-17
+19
 
 705.1
 Die Sistierung bleibt aufrechterhalten, wenn innerhalb von zwölf Monaten
@@ -933,9 +1014,13 @@ Das Baugesuch, die zugehörigen Pläne und die weiteren Unterlagen können von j
 der Kompetenz der KBK können auch bei der Gemeindeverwaltung eingesehen werden.
 1
 
-18
+20
 
 705.1
+Wird das digitale Format verwendet, erfolgt die Einsichtnahme durch die interessierten Personen mittels des bei der öffentlichen Auflage publizierten
+Dossiercodes. *
+2
+
 3.3.3 Einsprache
 Art. 45
 
@@ -967,14 +1052,34 @@ Die Einsprachefrist beträgt 30 Tage und beginnt mit der Publikation im
 Amtsblatt.
 1
 
-Die Einsprachen sind schriftlich bei der in der Publikation als zuständig bezeichneten Behörde einzureichen. Einsprachen gegen ein Bauvorhaben in
-Zuständigkeit einer Behörde, welche die Plattform benutzt, können schriftlich
-oder auf der Plattform eingereicht werden. Sie sind insbesondere in Bezug
-auf die Einsprachebefugnis zu begründen. *
+Die Einsprachen sind schriftlich, im digitalen Format oder im Papierformat,
+bei der in der Publikation als zuständig bezeichneten Behörde einzureichen. *
 2
 
+Bei Bauvorhaben, die vom Gesuchsteller auf der Plattform eingeleitet
+wurden, muss die Einsprache mit einer eigenhändigen Unterschrift versehen
+sein, wenn der Einsprecher das Papierformat wählt, und mit einer qualifizierten elektronischen Signatur, wenn er das digitale Format wählt. Hat er seine
+Wahl getroffen, erfolgen die Einsprache und alle mit ihr verbundenen Benachrichtigungen, Stellungnahmen und übrigen Mitteilungen, bis hin zur Archivierung des Dossiers, im gewählten Format. In Ausnahmefällen kann die
+Behörde auf begründetes Gesuch hin einer Änderung des Formats zustimmen. *
+2bis
+
+Eine Einsprache gegen ein vom Gesuchsteller im Papierformat eingereichtes Bauvorhaben muss zwingend im Papierformat erfolgen. *
+2ter
+
+Einsprachen sind insbesondere in Bezug auf die Einsprachelegitimation zu begründen. *
+2quater
+
+21
+
+705.1
+Wird das digitale Format verwendet und wird die Einsprache im Papierformat erhoben, digitalisiert die zuständige Behörde die Einsprache und
+gibt sie auf der Plattform ein. Dasselbe gilt für alle anderen Dokumente, die
+bei der zuständigen Behörde im Papierformat eingehen. *
+2quinquies
+
 Bei gemeinsamen Einsprachen ist ein Vertreter zu bezeichnen. Fehlt diese
-Bezeichnung, so gilt der Erstunterzeichnete als Vertreter.
+Bezeichnung, so gilt bei einer Verwendung des Papierformats der Erstunterzeichnete als Vertreter; bei einer Verwendung des digitalen Formats gilt als
+Vertreter, wer die Einsprache als erster validiert hat. *
 3
 
 Art. 48
@@ -990,9 +1095,6 @@ könnten.
 Zur Anmeldung einer Rechtsverwahrung ist innert der Einsprachefrist jedermann befugt, der zivilrechtlich rechts- und handlungsfähig ist.
 2
 
-19
-
-705.1
 Art. 49
 
 Einigungsverhandlung
@@ -1017,6 +1119,9 @@ Der Bauentscheid umfasst die Beurteilung des Baugesuchs, der zugehörigen Ausnah
 Der Bauentscheid kann Bedingungen und Auflagen enthalten, deren Anmerkung im Grundbuch angeordnet werden kann.
 2
 
+22
+
+705.1
 Für Bauten und Anlagen, die eigens zum Zweck einer bestimmten Tätigkeit
 errichtet werden und deren Entfernung mit Beendigung dieser Tätigkeit gerechtfertigt ist, namentlich für besondere landwirtschaftliche, gewerbliche
 oder industrielle Bauten, kann die zuständige Behörde in der Baubewilligung
@@ -1026,16 +1131,15 @@ verlangen, dass er die erforderlichen Sicherheiten in Form einer Garantie
 oder eines Grundpfandes erbringt.
 3
 
-Gleichzeitig mit dem Bauentscheid sind den Beteiligten die weiteren erforderlichen Bewilligungen zu eröffnen, soweit dem keine Bestimmungen der
-besonderen Gesetzgebung entgegenstehen.
+Gleichzeitig mit dem Bauentscheid hat die Behörde des massgeblichen
+Verfahrens den Betroffenen die weiteren erforderlichen Bewilligungen in
+dem für das Baubewilligungsverfahren verwendeten Format zu eröffnen, soweit dem keine Bestimmungen der Spezialgesetzgebung entgegenstehen.
+Die kantonalen Spezialbewilligungen bilden integralen Bestandteil des Bauentscheids der KBK. *
 4
 
 Die Gemeinden fällen ihren Entscheid innert acht Wochen ab Ende der öffentlichen Auflage oder gegebenenfalls ab Erhalt der vollständigen Bauakten.
 5
 
-20
-
-705.1
 Art. 51
 
 Geltungsdauer
@@ -1062,6 +1166,9 @@ Die zuständige Baubewilligungsbehörde kann die Geltungsdauer einer Bewilligung
 Die Verlängerung ist ausgeschlossen, wenn sich die zum Zeitpunkt des Bauentscheids massgebenden tatsächlichen oder rechtlichen Verhältnisse verändert haben.
 4
 
+23
+
+705.1
 3.3.5 Beschwerde
 Art. 52
 
@@ -1085,9 +1192,6 @@ Der Inhaber einer Bewilligung für den vollständigen oder teilweisen Abbruch ei
 rechtskräftig ist.
 4
 
-21
-
-705.1
 Mit Ausnahme der Entscheide bezüglich der aufschiebenden Wirkung und
 allfälliger vorsorglicher Massnahmen obliegt die Baupolizei während des Beschwerdeverfahrens der erstinstanzlichen Behörde.
 5
@@ -1110,6 +1214,9 @@ dessen Kreis das vom Baugesuch betroffene Grundstück liegt, oder am
 Wohnsitz des Beschwerdeführers zu erheben.
 2
 
+24
+
+705.1
 4 Baupolizei
 Art. 54
 1
@@ -1130,23 +1237,19 @@ sind.
 Art. 55
 1
 
+Aufgaben
+
 Den Baupolizeibehörden obliegt insbesondere:
 
 a)
 
 b)
 
-22
-
-Aufgaben
-
-die Wiederherstellung des rechtmässigen Zustands bei widerrechtlicher Bauausführung oder bei nachträglicher Missachtung von Bauvorschriften, Bedingungen und Auflagen;
-die Beseitigung von Störungen der öffentlichen Ordnung, die von unvollendeten, mangelhaft unterhaltenen oder anderweitig ordnungswidrigen Bauten und Anlagen ausgehen;
-
-705.1
 c)
 d)
 
+die Wiederherstellung des rechtmässigen Zustands bei widerrechtlicher Bauausführung oder bei nachträglicher Missachtung von Bauvorschriften, Bedingungen und Auflagen;
+die Beseitigung von Störungen der öffentlichen Ordnung, die von unvollendeten, mangelhaft unterhaltenen oder anderweitig ordnungswidrigen Bauten und Anlagen ausgehen;
 die Erteilung oder Verweigerung der Wohn- oder Nutzungsbewilligung;
 die Erstellung eines Protokolls über die begangenen Widerhandlungen.
 
@@ -1168,10 +1271,14 @@ Der Inhaber einer Baubewilligung oder sein Vertreter ist verpflichtet:
 
 a)
 
-b)
-
 während der Dauer der Bauarbeiten am Eingang der Baustelle auf seine Kosten eine Bescheinigung der Baubewilligung anzubringen, wenn
 die zuständige Behörde dies in der Baubewilligung verlangt;
+
+25
+
+705.1
+b)
+
 der zuständigen Behörde den Baubeginn und die Beendigung der
 Bauarbeiten mitzuteilen. Vorbehalten bleibt die Verpflichtung der Anzeige an andere Behörden, insbesondere an das für den Zivilschutz
 zuständige Amt.
@@ -1197,9 +1304,6 @@ Diese Verfügungen sind unverzüglich vollstreckbar und eine Beschwerde
 gegen sie hat keine aufschiebende Wirkung.
 2
 
-23
-
-705.1
 Art. 57
 
 Wiederherstellung des rechtmässigen Zustands und Legalisierung
@@ -1218,6 +1322,9 @@ Baugesuchsdossier erarbeiten. Zur Sicherstellung der Forderungen und Zinsen der 
 anderen auf dem Grundstück lastenden Pfandrechten, das zur Gültigkeit keiner Eintragung in das Grundbuch bedarf.
 2
 
+26
+
+705.1
 Ist eine Legalisierung der Baute von vornherein offensichtlich ausgeschlossen, so erlässt die Behörde eine Verfügung zur Wiederherstellung des rechtmässigen Zustands. Diese Verfügung muss die genaue Bezeichnung der
 Massnahmen, die zur Herbeiführung des rechtmässigen Zustands zu treffen
 sind, die Frist, innert welcher die verfügten Massnahmen auszuführen sind,
@@ -1241,9 +1348,6 @@ Wer die öffentliche Ordnung in der genannten Weise stört, ist von der Baupoliz
 des Grundstücks zu richten, von dem die Störung ausgeht.
 2
 
-24
-
-705.1
 Art. 59
 
 Beseitigung nicht mehr genutzter oder nicht mehr betriebener
@@ -1258,6 +1362,9 @@ vollständige Wiederherstellung des ursprünglichen Zustands sowie zur Deckung d
 in angemessener Form (Personalsicherheiten, Realsicherheiten, andere Sicherheiten) erbringt.
 1
 
+27
+
+705.1
 Bevor die Behörde die Sicherheitsleistung anordnet, setzt sie eine angemessene Frist für die Stellungnahme zu Art, Umfang und Modalitäten der Sicherheit. Die Höhe der Sicherheit wird unter Berücksichtigung von Art, Aufwand und Besonderheiten der auszuführenden Arbeiten festgelegt. Die Behörde und der Empfänger der Anordnung können sich auf die Bedingungen
 der Sicherheit einigen, so dass diese nicht verfügt werden muss.
 2
@@ -1288,9 +1395,6 @@ Verfügungen nach den Artikeln des vorliegenden Titels, die sofort vollstreckbar
 durch, wenn der Pflichtige trotz Androhung der Ersatzvornahme der Verfügung nicht nachkommt.
 1
 
-25
-
-705.1
 Besteht unmittelbare und ernste Gefahr für Personen oder erhebliche
 Sachwerte, so handelt die zuständige Behörde ohne weiteres Verfahren.
 2
@@ -1301,6 +1405,25 @@ bedarf.
 
 Vernachlässigt eine Baupolizeibehörde ihre Pflichten, verfügt an ihrer Stelle der Staatsrat die erforderlichen Massnahmen. Die Gemeinde haftet gegenüber dem Staat für die Kosten dieser Intervention.
 4
+
+28
+
+705.1
+Art. 60a * Einleitung und Abwicklung des baupolizeilichen Verfahrens
+Die Baupolizeibehörden richten ihre erste Korrespondenz im Papierformat
+an den Störer. Wird die Nutzung der Plattform angeboten, setzen die Baupolizeibehörden dem Störer eine Frist, innerhalb der er mitteilen muss, ob das
+Verfahren im Papierformat oder im digitalen Format geführt werden soll. Antwortet der Störer nicht innerhalb der gesetzten Frist, ist das Papierformat zu
+verwenden.
+1
+
+Sobald das für das Verfahren gewählte Format bestimmt ist, wird das Verfahren bis zur Archivierung des Dossiers in diesem Format weitergeführt. In
+Ausnahmefällen kann die Behörde auf begründetes Gesuch hin einer Änderung des Formats zustimmen.
+2
+
+Im Übrigen gelten die für das Baubewilligungsverfahren anwendbaren Bestimmungen des vorliegenden Gesetzes und seiner Verordnung sinngemäss
+auch für die baupolizeilichen Verfahren, soweit das vorliegende Gesetz und
+seine Verordnung nichts anderes vorsehen.
+3
 
 5 Strafbestimmungen
 Art. 61
@@ -1320,8 +1443,7 @@ wer als Verantwortlicher (insbesondere als Eigentümer, Gesuchsteller,
 Projektverantwortlicher, Bauherr, Architekt, Ingenieur, Bauleiter, Bauunternehmer) Bauarbeiten ausführt oder ausführen lässt, ohne im
 Besitze einer Baubewilligung zu sein, oder dessen Baubewilligung
 noch nicht rechtskräftig geworden ist, der zuständigen Behörde den
-Baubeginn und die Beendigung der Bauarbeiten nicht anzeigt, die Bedingungen und Auflagen der erteilten Baubewilligung nicht einhält,
-eine Baubewilligung aufgrund ungenauer Angaben beantragt, ohne
+Baubeginn und die Beendigung der Bauarbeiten nicht anzeigt, die Bedingungen und Auflagen der erteilten Baubewilligung nicht einhält, eine Baubewilligung aufgrund ungenauer Angaben beantragt, ohne
 Wohn- oder Nutzungsbewilligung eine Baute oder Anlage bewohnt,
 vermietet oder benutzt, baupolizeilichen Anordnungen nicht nachkommt, die ihm gegenüber ergangen sind;
 wer einer ihm vom vorliegenden Gesetz auferlegten Verpflichtung nicht
@@ -1329,13 +1451,13 @@ nachkommt;
 wer in irgendeiner anderen Weise gegen die Bestimmungen des vorliegenden Gesetzes oder dessen Ausführungsbestimmungen verstösst.
 
 In leichten Fällen kann die Busse reduziert werden.
+29
+
+705.1
 In schweren Fällen, insbesondere bei Ausführung von Bauten und Anlagen
 trotz rechtskräftigem Bauabschlag, bei Verletzung der Vorschriften aus Habgier oder im Wiederholungsfall, kann die Busse bis auf 200'000 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss den Bestimmungen des Schweizerischen Strafgesetzbuches einzuziehen.
 2
 
-26
-
-705.1
 Eine Busse von mindestens 10'000 Franken wird gegenüber demjenigen
 ausgesprochen, der Bauarbeiten weiterführt oder Bauten und Anlagen weiterhin benutzt, obwohl ihm eine Baueinstellung oder ein Benützungsverbot
 zugestellt wurde.
@@ -1377,19 +1499,18 @@ sind befugt, auch hinsichtlich des Strafmasses Berufung einzulegen.
 Falls das vorliegende Gesetz keine besonderen Bestimmungen enthält, gelangen die eidgenössischen und kantonalen Strafgesetzgebungen zur Anwendung.
 4
 
+30
+
+705.1
 6 Kosten und Parteientschädigungen
 Art. 64
 
 Kosten und Parteientschädigungen
 
-Die Gemeinden, die KBK und das Kantonale Bausekretariat erheben für
-ihre Tätigkeiten im Baubewilligungsverfahren gesonderte Kosten. Diese
+Die Gemeinden, die KBK und das Kantonale Bausekretariat erheben für ihre Tätigkeiten im Baubewilligungsverfahren gesonderte Kosten. Diese
 Kosten beinhalten die Gebühren und die Auslagen.
 1
 
-27
-
-705.1
 Die von der KBK und vom Kantonalen Bausekretariat erhobenen Kosten
 werden durch einen Beschluss des Staatsrates festgelegt. Die Gebühren
 können zwischen mindestens 100 Franken und maximal 4'000 Franken pro
@@ -1423,6 +1544,9 @@ Kostenvorschuss
 Die zuständige Behörde kann jederzeit vom Gesuchsteller oder von seinem Vertreter und von den Einsprechern, unter Ansetzung einer angemessenen Frist und mit dem Hinweis, dass im Unterlassungsfalle auf das Gesuch respektive auf die Einsprache nicht eingetreten wird, einen angemessenen Kostenvorschuss verlangen.
 1
 
+31
+
+705.1
 7 Schlussbestimmung
 Art. 67
 
@@ -1439,18 +1563,14 @@ Die BauV regelt insbesondere:
 a)
 b)
 
-28
-
-die Anwendung der baurechtlichen Vorschriften in besonderen Fällen;
-das Baubewilligungsverfahren, insbesondere das Baugesuch, die beizubringenden Unterlagen, die vorläufige Prüfung, die Eröffnung der
-Entscheide;
-
-705.1
 c)
 
 d)
 e)
 
+die Anwendung der baurechtlichen Vorschriften in besonderen Fällen;
+das Baubewilligungsverfahren, insbesondere das Baugesuch, die beizubringenden Unterlagen, die vorläufige Prüfung, die Eröffnung der
+Entscheide;
 die Organisation, die Zusammensetzung und die Aufgaben der KBK
 sowie des Kantonalen Bausekretariats, inklusive die Entscheidkompetenz des Präsidenten der KBK in Fällen von untergeordneter Bedeutung;
 die Baupolizei;
@@ -1472,11 +1592,14 @@ a)
 
 b)
 
+32
+
 die Ausnützungsziffer nach altem Recht wird mit Inkrafttreten des vorliegenden Gesetzes durch die GFZ ersetzt. Eine Tabelle im Anhang
 zur BauV gibt für die bisherigen Werte der Ausnützungsziffer die entsprechenden GFZ-Werte an. Die Einführung der neuen Bauziffer soll
 keinesfalls zu einer Verringerung des Baupotenzials führen;
 bis die kantonalen Bestimmungen im BZR eingefügt worden sind, werden die Gesamthöhe und die Fassadenhöhe nach altem Recht berechnet.
 
+705.1
 Die BZR sind innert sieben Jahren ab Inkrafttreten des vorliegenden Gesetzes anzupassen.
 2
 
@@ -1489,9 +1612,6 @@ Personen, welche die Mindestqualifikationen für die Erarbeitung von Plänen nic
 vorliegenden Gesetzes, um die erforderlichen Kompetenzen oder Anerkennungen zu erwerben.
 4
 
-29
-
-705.1
 T2 Übergangsbestimmung der Änderung vom 11. Februar
 2021 *
 Art. T2-1 *
@@ -1502,248 +1622,450 @@ fest, dass die Plattform funktionstüchtig ist.
 In den 6 Monaten nach der Feststellung der Funktionstüchtigkeit der Plattform in einer Gemeinde oder beim KBS durch den Staatsrat werden in Papierform eingereichte Dossier von der zuständigen Behörde kostenlos digitalisiert und auf der Plattform eingegeben.
 2
 
-30
+T3 Übergangsbestimmung der Änderung vom 15. September
+2022 *
+Art. T3-1 *
+Das vorliegende Gesetz ist ab seinem Inkrafttreten anwendbar, auch auf
+die von ihm geregelten hängigen Verfahren.
+1
+
+Die in Artikel 2a des vorliegenden Gesetzes erwähnten Verfahren werden
+bis zum 31. Dezember 2024 implementiert und auf der Plattform der Öffentlichkeit zugänglich gemacht. Die Implementierung eines Verfahrens auf der
+Plattform und seine öffentliche Zugänglichkeit werden vom für Bauwesen zuständigen Departement im Amtsblatt bekannt gegeben.
+2
+
+33
 
 705.1
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-15.12.2016
-
-Inkrafttreten
-01.01.2018
-
-Element
+Beschluss Inkrafttreten Element
+15.12.2016 01.01.2018
 Erlass
-
-Änderung
-Erstfassung
-
-15.12.2016
-
-01.01.2022
-
+15.12.2016 01.01.2022
 Art. 2a
-
-eingefügt
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 39 Abs. 1
 
-15.12.2016
+15.12.2016 01.01.2022
 
-01.01.2022
+Art. 39 Abs. 1bis
 
-Art. 39 Abs. 1
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 39 Abs. 4
 
-geändert
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 39 Abs. 5
 
-eingefügt
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 39a
 
-eingefügt
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 42 Abs. 3
 
-geändert
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. 47 Abs. 2
 
-geändert
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Titel T2
 
-eingefügt
-
-15.12.2016
-
-01.01.2022
+15.12.2016 01.01.2022
 
 Art. T2-1
 
-eingefügt
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
 
-geändert
-bis
+Art. 2a
+Art. 2a Abs. 1
+Art. 2a Abs. 2
+Art. 2a Abs. 3
+Art. 2a Abs. 4
+Art. 2a Abs. 4bis
+Art. 2a Abs. 5
+Art. 2a Abs. 6
+Art. 2b
+Art. 2c
+Art. 2d
+Art. 39 Abs. 1
+Art. 39 Abs. 1bis
+Art. 39 Abs. 4
+Art. 39a Abs. 1
+Art. 39a Abs. 2
+Art. 44 Abs. 2
+Art. 47 Abs. 2
+Art. 47 Abs. 2bis
+Art. 47 Abs. 2ter
+Art. 47 Abs. 2quater
+Art. 47 Abs. 2quinquies
+Art. 47 Abs. 3
+Art. 50 Abs. 4
+Art. 60a
+Titel T3
+Art. T3-1
 
+34
+
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+
+Änderung
+Erstfassung
 eingefügt
 
 Quelle Publikation
-BO/Abl. 1/2017,
-31/2017
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-
-31
+BO/Abl. 1/2017, 31/2017
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+Titel geändert RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
 
 705.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-15.12.2016
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-Erstfassung
-
 Art. 2a
 
-15.12.2016
-
-01.01.2022
-
+Beschluss Inkrafttreten Änderung
+15.12.2016 01.01.2018
+Erstfassung
+15.12.2016 01.01.2022
 eingefügt
 
+Art. 2a
+Art. 2a Abs. 1
+Art. 2a Abs. 2
+Art. 2a Abs. 3
+Art. 2a Abs. 4
+Art. 2a Abs. 4bis
+Art. 2a Abs. 5
+Art. 2a Abs. 6
+Art. 2b
+Art. 2c
+Art. 2d
+Art. 39 Abs. 1
+
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
 15.12.2016
 
-01.01.2022
+Art. 39 Abs. 1
+Art. 39 Abs. 1bis
 
-geändert
+15.09.2022 01.02.2023
+15.12.2016 01.01.2022
 
-15.12.2016
-
-01.01.2022
-
-eingefügt
-
+Art. 39 Abs. 1bis
 Art. 39 Abs. 4
 
-15.12.2016
+15.09.2022 01.02.2023
+15.12.2016 01.01.2022
 
-01.01.2022
-
-geändert
-
+Art. 39 Abs. 4
 Art. 39 Abs. 5
 
-15.12.2016
-
-01.01.2022
-
-eingefügt
+15.09.2022 01.02.2023
+15.12.2016 01.01.2022
 
 Art. 39a
 
-15.12.2016
+15.12.2016 01.01.2022
 
-01.01.2022
-
-eingefügt
-
+Art. 39a Abs. 1
+Art. 39a Abs. 2
 Art. 42 Abs. 3
 
-15.12.2016
+15.09.2022 01.02.2023
+15.09.2022 01.02.2023
+15.12.2016 01.01.2022
 
-01.01.2022
-
-geändert
-
+Art. 44 Abs. 2
 Art. 47 Abs. 2
 
-15.12.2016
+15.09.2022 01.02.2023
+15.12.2016 01.01.2022
 
-01.01.2022
-
-geändert
-
+Art. 47 Abs. 2
+Art. 47 Abs. 2bis
+Art. 47 Abs. 2ter
+Art. 47 Abs. 2quater
+Art. 47 Abs. 2quinquies
+Art. 47 Abs. 3
+Art. 50 Abs. 4
+Art. 60a
 Titel T2
 
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
+15.09.2022
 15.12.2016
-
-01.01.2022
-
-eingefügt
 
 Art. T2-1
 
-15.12.2016
+15.12.2016 01.01.2022
 
+Titel T3
+Art. T3-1
+
+15.09.2022 01.02.2023
+15.09.2022 01.02.2023
+
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 01.01.2022
 
-eingefügt
-
-Art. 39 Abs. 1
-Art. 39 Abs. 1
-
-32
-
-bis
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.01.2022
 
 Quelle Publikation
-BO/Abl. 1/2017,
-31/2017
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
-RO/AGS 2021-182,
-2021-183, 2021-184
+BO/Abl. 1/2017, 31/2017
+RO/AGS 2021-182, 2021-183,
+2021-184
+Titel geändert RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2023-012
+geändert
+RO/AGS 2021-182, 2021-183,
+2021-184
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+geändert
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2021-182, 2021-183,
+2021-184
+eingefügt
+RO/AGS 2023-012
+eingefügt
+RO/AGS 2023-012
+
+35
