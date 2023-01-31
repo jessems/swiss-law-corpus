@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.170"
 title: "5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2019-2023"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193058/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19716"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Arrêté
 quinquennal sur l'exercice de la pêche en
 Valais pour les années 2019-2023
-du 28.11.2018 (état 01.01.2021)
+du 28.11.2018 (état 01.02.2023)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la pêche du 21 juin 1991 (LFSP);
@@ -29,44 +29,55 @@ Art. 1
 
 Définition
 
-Les plans et cours d'eau ouverts à la pêche sont énumérés ci-après et reportés sur une carte; en cas de divergence entre la carte et le texte, ce
-dernier l'emporte.
+Les plans et cours d'eau ouverts à la pêche sont énumérés ci-après et reportés sur une carte interactive (ci-après: carte de pêche). *
 1
 
-Art. 2
+La carte de pêche du service, sur la base de la carte 1:25'000, comporte
+les différentes couches relatives aux périmètres et éléments en lien avec la
+pratique de la pêche. *
+2
 
-Rhône et rivières de plaine
+Sur la carte de pêche, les périmètres et tronçons suivent des éléments
+marquants du paysage (routes, chemins, cours d'eau, etc.). En l’absence
+d'une délimitation visible, ces limites sont signalées par un balisage dans le
+terrain. *
+3
 
-Le permis cantonal donne le droit de pêcher dans les cours d'eau de
-plaine suivants:
-1
-
-a)
-b)
-c)
-d)
-
-le Rhône, du Léman au pont sur le Rhône à Massaboden ("Schwarze
-Brücke");
-le Kelchbach, du pont de la Blattenstrasse à Naters au pont de Moos;
-le Mundbach, en aval de la ligne du Lötschberg;
-la Saltina, en aval du pont de Napoléon;
+En cas de divergence entre le texte de la décision et la carte de pêche,
+cette dernière l'emporte. *
+4
 
 * Tableaux des modifications à la fin du document
 
 1
 
 923.170
-e)
-f)
-g)
-h)
-i)
+Art. 2
 
+Rhône et rivières de plaine
+
+Le permis cantonal donne le droit de pêcher dans les cours d'eau de plaine
+suivants:
+1
+
+a)
+
+le Rhône, du Léman au pont sur le Rhône à Massaboden ("Schwarze
+Brücke");
+b)
+le Kelchbach, du pont de la Blattenstrasse à Naters au pont de Moos;
+c)
+le Mundbach, en aval de la ligne du Lötschberg;
+d) * la Saltina, en aval de la centrale de Grindji;
+e)
 le Bietschbach, en aval de la ligne du Lötschberg;
+f)
 le Baltschiederbach, en aval de la ligne du Lötschberg;
+g)
 le Jolibach, en aval de la ligne du Lötschberg;
+h)
 la Gamsa, en aval du pont de Rohrberg;
+i)
 la Vispa, depuis son intersection avec celles de Saas et Zermatt en
 aval;
 j)
@@ -102,20 +113,23 @@ z)
 la Salentze, en aval du pont le Favouay-Morthey;
 aa) la Dranse de Bagnes, en aval du pont de Champsec;
 ab) la Dranse d’Entremont, en aval du pont de la Tsi;
-ac) la Dranse de Ferret, en aval du pont de Praz-de-Fort;
-ad) le Durnand, en aval du pont du Borgeaud;
-ae) le Trient, en aval du pont des Leysettes;
-af) la Salanfe/Pissevache, en aval du pied de la cascade; du pied de la
+2
+
+923.170
+ac)
+ad)
+ae)
+af)
+
+la Dranse de Ferret, en aval du pont de Praz-de-Fort;
+le Durnand, en aval du pont du Borgeaud;
+le Trient, en aval du pont des Leysettes;
+la Salanfe/Pissevache, en aval du pied de la cascade; du pied de la
 cascade jusqu’au vieux pont de la centrale EOS, la pêche n’est autorisée que sur la rive droite pour des raison de sécurité;
 ag) le Torrent de Mauvoisin, en aval du pont des Cases;
 ah) le Saint-Barthélemy;
 ai) la Vièze de Champéry, en aval du pont des Moulins à Champéry;
-2
-
-923.170
-aj)
-
-le Torrent de la Greffe, en aval de la route cantonale à son embouchure dans le fossé des Talons (Le Vaux);
+aj) le Torrent de la Greffe, en aval de la route cantonale à son embouchure dans le fossé des Talons (Le Vaux);
 ak) l'Avançon, en aval de la route cantonale à son embouchure au Stockalper;
 al) le Torrent de Mayen, en aval de la route cantonale à sa jonction avec
 l’Avançon;
@@ -152,22 +166,24 @@ g)
 le lac Ferdensee jusqu’au pont du Kastlersteg;
 h)
 le Meidsee;
+3
+
+923.170
 i)
-l’Illsee;
 j)
-le Lämmerensee;
 k)
-le lac de Moiry;
 l)
+m)
+
+l’Illsee;
+le Lämmerensee;
+le lac de Moiry;
 le lac de Zeuzier;
-m) le lac de la Moubra, à l’exception de la partie ouest du lac, définie par
+le lac de la Moubra, à l’exception de la partie ouest du lac, définie par
 balisage;
 n)
 le lac de la Grande-Dixence;
 o) * le lac du Grand Désert;
-3
-
-923.170
 p) * le lac de Cleuson;
 q) * le lac du Sanetsch;
 r) * le lac du Godet (Derborence);
@@ -191,20 +207,22 @@ c)
 d)
 e)
 
+4
+
+Gouilles
+
 la gouille du "Baggersee" à Rarogne;
 le lac de la Corne à Sierre/Grône, à l’exception de la partie ouest du
 lac, définie par balisage;
 les Gouilles de la Bourgeoisie de Sion aux Iles (Grande gouille et
 gouille camping);
 l'étang du Rosel à Martigny;
-la gouille des Mangettes à Monthey, à l’exception de la zone nature
-de la partie ouest du lac, définie par balisage; la pêche, dans la partie
-ouverte, est autorisée uniquement depuis les berges.
+la gouille des Mangettes à Monthey, à l’exception de la zone nature de
+la partie ouest du lac, définie par balisage; la pêche, dans la partie ouverte, est autorisée uniquement depuis les berges.
 
+923.170
 Art. 6
 1
-
-Gouilles
 
 Canaux
 
@@ -215,31 +233,19 @@ Art. 7
 
 Définition
 
-L'exercice de la pêche est interdit dans les eaux qui constituent des réserves au sens des articles 8 et suivants, sous réserve des exceptions
-mentionnées.
+L'exercice de la pêche est interdit dans les eaux qui constituent des réserves au sens des articles 8 et suivants, sous réserve des exceptions mentionnées.
 1
 
-4
-
-923.170
 Art. 8
 1
+
+Rhône et rivières
 
 Les eaux suivantes constituent des réserves:
 
 a)
 
 b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-Rhône et rivières
 
 district de Conches:
 1.
@@ -266,10 +272,34 @@ Rhône;
 district de Brigue:
 1.
 le Riedbach, sur les communes de Brigue et Ried-Brigue,
-2. * la Saltina, de la centrale de Grindji à l'entrée des gorges, seule
-la pratique de la pêche à la mouche est autorisée,
-3. * le Kelchbach, de la confluence avec le Rhône au pont de Blattenstrasse à Naters,
+2. * la Saltina, de la centrale de Grindji à l'entrée des gorges, seule la
+pratique de la pêche à la mouche est autorisée,
+3. * le Kelchbach, de la confluence avec le Rhône à l'entrée des
+gorges en amont de Schloss,
 4. * le Bruchji, de la confluence avec le Kelchbach à Wiichje;
+
+5
+
+923.170
+c)
+
+d)
+
+e)
+
+f)
+
+g)
+h)
+
+i)
+
+j)
+
+k)
+
+6
+
 district de Viège:
 1.
 la Vispa, de l’entrée de Saas-Almagell (confluence avec le Leebach) jusqu’au barrage de Mattmark, seuls les leurres artificiels
@@ -287,20 +317,8 @@ district de Sierre:
 1.
 la Navizence, de l’embouchure du torrent de Pinsec au bassin
 d’accumulation de Vissoie,
-5
-
-923.170
-
-g)
-h)
-
-i)
-
-j)
-k)
-
-2.
-le Torrent de Pinsec;
+2. * le Torrent de Pinsec,
+3. * la Lienne, du pont de Saint-Gérard au pont des Hombes;
 district de Sion:
 1.
 le Torrent de Drône;
@@ -311,20 +329,23 @@ Cleuson, sans la Printse de Tortin;
 district d’Entremont:
 1.
 le Torrent de Bruson et torrent la Dransette (Le Pessot) à Lourtier, sur la totalité des parcours,
-2. * les torrents en amont du lac de Champex jusqu’à la route du
-Lac, en amont du dépotoir,
-3. * le secteur des gouilles de la Bierle, en rive droite du Trient, de la
-confluence avec le Trient jusqu'à la source;
+2. * les torrents en amont du lac de Champex jusqu’à la route du Lac,
+en amont du dépotoir;
+3. * …
 district de Martigny:
-1.
-les deux torrents du Mont aboutissant au canal de Sarvaz-Gru;
+1. * les deux torrents du Mont aboutissant au canal de Sarvaz-Gru,
+2. * le secteur des gouilles de la Bierle, en rive droite du Trient, de la
+confluence avec le Trient jusqu'à la source;
 district de Monthey:
 1.
-le Nant de Choëx, de l’embouchure de la Vièze jusqu’à la
-grande chute contre le mont.
+le Nant de Choëx, de l’embouchure de la Vièze jusqu’à la grande
+chute contre le mont.
 
+923.170
 Art. 9
 1
+
+Canaux
 
 Les eaux suivantes constituent des réserves:
 
@@ -334,9 +355,11 @@ b)
 
 c)
 
-6
+d)
 
-Canaux
+e)
+
+f)
 
 district de Viège:
 1.
@@ -359,16 +382,6 @@ le canal Mühlackern,
 3.
 le canal du Russen du pont de Zudannazstrasse au pont de la
 Pisciculture;
-
-923.170
-d)
-
-e)
-
-f)
-
-g)
-
 district de Sierre:
 1.
 le canal de Crêtelongue du pont du Robinson à l’embouchure de
@@ -376,8 +389,7 @@ la Rèche,
 2.
 le canal de Granges dans les marais de Pouta-Fontana (réserve
 voir affiche),
-3.
-le canal en aval de la pisciculture de Sierre,
+3. * le canal alimentant la pisciculture de Sierre,
 4.
 l’ancien lit de la Raspille à proximité du Rhône,
 5.
@@ -394,8 +406,19 @@ le canal des Polonais,
 le canal de Vissigen de la digue de la Borgne en aval jusqu’à la
 route d’Hérens;
 district de Conthey:
-1. * le canal Sion-Riddes, du viaduc de la Lizerne au premier pont
-en aval (les Carros);
+1. * le canal Sion-Riddes, du viaduc de la Lizerne au premier pont en
+aval (les Carros);
+
+7
+
+923.170
+g)
+
+h)
+i)
+
+8
+
 district de Martigny:
 1.
 tous les canaux du district sont interdits à la pêche, à l'exception
@@ -408,33 +431,18 @@ des canaux suivants:
 2.
 les tronçons suivants des ces canaux demeurent toutefois réservés, il s'agit:
 2.1. sur le canal de Fully:
-2.1.1. du pont du Grand-Blettay (en amont de l’écluse) jusqu’au pont
-de l’autoroute (les Mûres),
-2.1.2.
-du pont de Châtaignier au premier pont aval de Châtaignier,
-2.1.3.
-du pont Mottier au pont de Branson,
+2.1.1.du pont du Grand-Blettay (en amont de l’écluse) jusqu’au pont de
+l’autoroute (les Mûres),
+2.1.2.du pont de Châtaignier au premier pont aval de Châtaignier,
+2.1.3.du pont Mottier au pont de Branson,
 2.2. sur le canal du Syndicat:
-2.2.1.
-du pont Morand à la passerelle d’Ecône,
-
-7
-
-923.170
-
-h)
-i)
-
-2.2.2. *
-de la route d’accès au pont de Saillon à l’ancien pont des
-Oies,
-2.2.3.
-du barrage à la gare de Saxon au chemin des Pralongs,
-2.2.4.
-du barrage au domaine de la Sarvaz à l’ancien passage à niveau Mon-Moulin,
+2.2.1.du pont Morand à la passerelle d’Ecône,
+2.2.2. * de la route d’accès au pont de Saillon à l’ancien pont des Oies,
+2.2.3.du barrage à la gare de Saxon au chemin des Pralongs,
+2.2.4.du barrage au domaine de la Sarvaz à l’ancien passage à niveau
+Mon-Moulin,
 2.3. sur le canal du Milieu:
-2.3.1.
-du pont du Marais-Neuf à la Salentze,
+2.3.1.du pont du Marais-Neuf à la Salentze,
 2.3.2. * du pont de la route des Chasseurs au carrefour Saillon-Fully,
 2.3.3. * du pont du chemin de Pierre Grosse au pont du chemin de la
 Cantine,
@@ -448,14 +456,25 @@ district de Monthey:
 1.
 le canal des Mangettes.
 
+923.170
 Art. 10
 
 Lacs de montagne et gouilles
 
-Les plans d’eau non mentionnés aux articles 4 et 5 sont considérés
-comme des réserves, à moins qu’ils ne soient affermés, et sont soumis à la
-régale de la pêche.
+Les plans d’eau non mentionnés aux articles 4 et 5 sont considérés comme
+des réserves, à moins qu’ils ne soient affermés, et de ce fait, soumis à la régale de la pêche. *
 1
+
+Les lacs de montagne et les gouilles de plaine en statut de protection particulier, lié à la loi sur la protection de la nature (LPN), constituent des réserves de pêche: *
+2
+
+a)
+b)
+c)
+
+le site de Derborence,
+la gouille des Epines,
+les Etangs de Pouta-Fontana.
 
 Art. 11
 
@@ -473,36 +492,36 @@ La pêche dans le lac Léman est régie par un accord franco-suisse et un
 concordat intercantonal.
 1
 
-Toute pêche est interdite dans le lac Léman, dans un rayon de 300
-mètres aux embouchures du Rhône, du canal Stockalper et de la Bouverette.
+Toute pêche est interdite dans le lac Léman, dans un rayon de 300 mètres
+aux embouchures du Rhône, du canal Stockalper et de la Bouverette.
 2
 
 Les permis de pêche pour le lac Léman peuvent être obtenus auprès des
 revendeurs officiels ou via le service. *
 3
 
-8
-
-923.170
 Art. 13
 
 Canal de Lavey
 
-Les titulaires d’un permis de pêche valaisan domicilié-e-s dans le district
-de Saint-Maurice ont l'autorisation de pêcher dans le canal de décharge de
+Les titulaires d’un permis de pêche valaisan domicilié-e-s dans le district de
+Saint-Maurice ont l'autorisation de pêcher dans le canal de décharge de
 l’usine électrique de Lavey, sur la rive gauche uniquement, en conformité
-avec le règlement cantonal vaudois sur la pêche. Les poissons capturés
-sur ce parcours doivent être inscrits sur le carnet de prises valaisan.
+avec le règlement cantonal vaudois sur la pêche. Les poissons capturés sur
+ce parcours doivent être inscrits sur le carnet de prises valaisan.
 1
 
+9
+
+923.170
 2 Permis
 Art. 14
 
-Délivrance
+Délivrance des permis *
 
-Les permis canaux sont délivrés par les sections de la FCVPA. Les permis valables pour les autres eaux cantonales sont délivrés par le service ou
-pour les permis journaliers et deux jours par la FCVPA. Les modalités de
-délivrance ainsi que les points de vente sont disponibles sur les sites Internet du service et de la FCVPA.
+Les permis canaux sont délivrés par les sections de la Fédération cantonale valaisanne des pêcheurs amateurs (ci-après: FCVPA). Les permis valables pour les autres eaux cantonales sont délivrés par le service ou pour
+les permis journaliers et deux jours par la FCVPA. Les modalités de délivrance ainsi que les points de vente sont disponibles sur les sites Internet
+du service et de la FCVPA. *
 1
 
 Art. 15
@@ -591,16 +610,16 @@ Pour les permis journaliers et deux jours, un supplément de 5 francs maximum es
 3
 
 Canaux *
-9
 
-923.170
 Type de
 permis
 
 Lieu de Taxe
 domicile
 
-Repeu- Fourniplement tures
+Repeuplement
+
+Fournitures
 
 Taxe
 FCVPA
@@ -630,6 +649,26 @@ Fr. 137
 
 Fr. 2
 
+10
+
+Fr. 296
+
+923.170
+Type de
+permis
+
+Lieu de Taxe
+domicile
+
+Repeuplement
+
+Fournitures
+
+Taxe
+FCVPA
+
+TOTAL
+
 Deux
 jours
 
@@ -646,8 +685,6 @@ Fr. 15
 Fr. 10
 
 Fr. 25
-
-Fr. 296
 
 Pour les permis journaliers et deux jours, un supplément de 5 francs maximum est perçu pour les frais de délivrance.
 4
@@ -668,42 +705,40 @@ Duplicata carnet
 Fr. 50
 
 Les jeunes qui ont atteint l’âge de 13 ans révolus ont droit à une réduction
-de 50 pour cent de la taxe de base. Le tarif adulte est dû dès 16 ans révo lus.
+de 50 pour cent de la taxe de base. Le tarif adulte est dû dès 16 ans révolus.
 5
 
 Les personnes étrangères, en possession d’un permis de séjour et dont le
-domicile est en Valais, s’acquittent du prix du permis fixé pour les résidente-s valaisan-ne-s.
+domicile est en Valais, s’acquittent du prix du permis fixé pour les résident-es valaisan-ne-s.
 6
 
 Art. 16
 
 Surtaxe pour les plans d'eau affermés
 
-La pêcheuse ou le pêcheur qui n'est pas titulaire du permis cantonal ou
-du permis canaux pour l’année en cours, doit payer une surtaxe régalienne
-d’un montant maximal de 50 francs par an, le cas échéant d’un montant de
-2 francs par jour ou de 10 francs pour une semaine.
+La pêcheuse ou le pêcheur qui n'est pas titulaire du permis cantonal ou du
+permis canaux pour l’année en cours, doit payer une surtaxe régalienne d’un
+montant maximal de 50 francs par an, le cas échéant d’un montant de 2
+francs par jour ou de 10 francs pour une semaine.
 1
 
 Cette perception se fait au moyen de timbres fournis annuellement par le
-service, sur demande de la fermière ou du fermier. La fermière ou le fer mier est responsable de toute pêche pratiquée dans son plan d’eau. En cas
-de pêche sans timbres sur le document faisant office de permis, elle ou il
-encourt des sanctions pénales et administratives allant jusqu'à la révocation du contrat d’affermage en cas de faute grave ou répétée.
+service, sur demande de la fermière ou du fermier. La fermière ou le fermier
+est responsable de toute pêche pratiquée dans son plan d’eau. En cas de
+pêche sans timbres sur le document faisant office de permis, elle ou il encourt des sanctions pénales et administratives allant jusqu'à la révocation du
+contrat d’affermage en cas de faute grave ou répétée.
 2
 
-10
+11
 
 923.170
 Art. 17
 
-Supplément pour les non-membres d'une société
+Supplément pour les non-membres *
 
-La pêcheuse ou le pêcheur, quel que soit son domicile, non membre
-d’une section de pêche affiliée à la Fédération cantonale valaisanne des
-pêcheurs amateurs (FCVPA), est tenu-e de verser un supplément de 80
-francs par permis annuel et de 40 francs par permis mi-mensuel en com pensation du travail de repeuplement effectué par les sections et de leur
-collaboration avec l’Etat pour la pratique de la pêche dans le canton. Ce
-supplément est ristourné à la FCVPA.
+La pêcheuse ou le pêcheur, quel que soit son domicile, non membre d’une
+section de pêche affiliée à la FCVPA, est tenu-e de verser un supplément de
+80 francs par permis annuel et de 40 francs par permis mi-mensuel en compensation du travail de repeuplement effectué par les sections et de leur collaboration avec l’Etat pour la pratique de la pêche dans le canton. Ce supplément est ristourné à la FCVPA. *
 1
 
 Art. 18
@@ -725,7 +760,8 @@ Art. 19
 
 Mesure minimale du poisson
 
-Quel que soit la nature du permis, et pour autant que dans le présent arrêté il n’y ait pas d’autres restrictions spécifiques au plan d’eau, le prélèvement journalier maximum autorisé est le suivant:
+Quel que soit la nature du permis, et pour autant que dans le présent arrêté il n’y ait pas d’autres restrictions spécifiques au plan d’eau, le prélèvement
+journalier maximum autorisé est le suivant:
 1
 
 a)
@@ -739,6 +775,8 @@ h)
 i)
 
 1)
+
+12
 
 namaycush (Cristivomer)
 corégone
@@ -760,17 +798,16 @@ perche
 60cm
 15cm
 
-Pour les tronçons réservés aux leurres artificiels la mesure est fixée à 30cm et pour ce
-ux réservés à la pratique de la pêche à la mouche à 40cm.
-
-11
+Pour les tronçons réservés aux leurres artificiels la mesure est fixée à 30cm et pour
+ceux réservés à la pratique de la pêche à la mouche à 40cm.
 
 923.170
 Art. 20
 
 Limitation de capture
 
-Quel que soit la nature du permis, et pour autant que dans le présent arrêté il n’y ait pas d’autres restrictions spécifiques au plan d’eau, le prélèvement journalier maximum autorisé est le suivant:
+Quel que soit la nature du permis, et pour autant que dans le présent arrêté il n’y ait pas d’autres restrictions spécifiques au plan d’eau, le prélèvement
+journalier maximum autorisé est le suivant:
 1
 
 a)
@@ -780,20 +817,18 @@ d)
 e)
 
 brochets et tanches
+4 pièces par jour
 salmonidés
-300 par année2)3)
+5 pièces par jour, mais au maximum 300 par année2)3)
 perches
+50 pièces par jour
 vairons
+50 pièces par jour
 carpes
+2 pièces par jour
 
 Art. 21
 1
-
-4 pièces par jour
-5 pièces par jour, mais au maximum
-50 pièces par jour
-50 pièces par jour
-2 pièces par jour
 
 Écrevisses
 
@@ -808,215 +843,141 @@ Le Département en charge de la pêche est chargé de l’exécution du présent
 pêche ainsi que ses avenants.
 1
 
-2)
-
-La limitation de capture est fixée à 8 pièces par jour pour les permis annuels, mais au
-maximum 300 par année.
+La limitation de capture est fixée à 8 pièces par jour pour les permis annuels, mais
+au maximum 300 par année.
 3)
-Pour les tronçons réservés à la pratique de la pêche à la mouche la limite est fixée à 2
-pièces par jour.
-
-12
-
-923.170
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.01.2019
-
-Acte législatif
-
-RO/AGS 2018-075
-
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-18.11.2020
-
-01.01.2021
-
-modifié
-
-RO/AGS 2020-099
-
-18.11.2020
-
-01.01.2021
-
-modifié
-
-RO/AGS 2020-099
-
-18.11.2020
-18.11.2020
-18.11.2020
-
-01.01.2021
-01.01.2021
-01.01.2021
-
-Art. 2 al. 1, l)
-Art. 2 al. 1, y)
-Art. 4 al. 1, b)
-Art. 4 al. 1, o)
-Art. 4 al. 1, p)
-Art. 4 al. 1, q)
-Art. 4 al. 1, r)
-Art. 4 al. 1, s)
-Art. 4 al. 1, t)
-Art. 4 al. 1, u)
-Art. 4 al. 1, v)
-Art. 4 al. 1, w)
-Art. 4 al. 1, x)
-Art. 4 al. 1, y)
-Art. 4 al. 1, z)
-Art. 4 al. 1, aa)
-Art. 8 al. 1, b), 2.
-Art. 8 al. 1, b), 3.
-Art. 8 al. 1, b), 4.
-Art. 8 al. 1, i), 2.
-Art. 8 al. 1, i), 3.
-Art. 9 al. 1, f), 1.
-Art. 9 al. 1, g),
-2.2.2.
-Art. 9 al. 1, g),
-2.3.2.
-Art. 9 al. 1, g),
-2.3.3.
-Art. 12 al. 3
-Art. 15 al. 2
-Art. 15 al. 3
-
-première
-version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-
-modifié
-modifié
-modifié
-
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
+Pour les tronçons réservés à la pratique de la pêche à la mouche la limite est fixée à
+2 pièces par jour.
+2)
 
 13
 
 923.170
 
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
+Tableau des modifications par date de décision
+Date
+d'adoption
 28.11.2018
 
 Entrée en
 vigueur
 01.01.2019
+
+Elément
+
+Modification
+
+Source publication
+
+Acte législatif
+
+RO/AGS 2018-075
+
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+18.11.2020
+
+01.01.2021
+
+modifié
+
+RO/AGS 2020-099
+
+18.11.2020
+
+01.01.2021
+
+modifié
+
+RO/AGS 2020-099
+
+18.11.2020
+18.11.2020
+18.11.2020
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 
 Art. 2 al. 1, l)
 Art. 2 al. 1, y)
@@ -1049,61 +1010,23 @@ Art. 9 al. 1, g),
 Art. 12 al. 3
 Art. 15 al. 2
 Art. 15 al. 3
-
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-18.11.2020
-
-14
-
-Modification
-
-Source publication
-RO/AGS 2018-075
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 1 al. 3
+Art. 1 al. 4
+Art. 2 al. 1, d)
+Art. 8 al. 1, b), 3.
+Art. 8 al. 1, f), 2.
+Art. 8 al. 1, f), 3.
+Art. 8 al. 1, i), 2.
+Art. 8 al. 1, i), 3.
+Art. 8 al. 1, j), 1.
+Art. 8 al. 1, j), 2.
+Art. 9 al. 1, d), 3.
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 14
+Art. 14 al. 1
 
 première
 version
@@ -1131,6 +1054,283 @@ introduit
 modifié
 modifié
 
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+introduit
+titre modifié
+modifié
+
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+
+14
+
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+
+923.170
+Date
+d'adoption
+08.02.2023
+08.02.2023
+
+Entrée en
+vigueur
+01.02.2023
+01.02.2023
+
+Elément
+
+Modification
+
+Source publication
+
+Art. 17
+Art. 17 al. 1
+
+titre modifié
+modifié
+
+RO/AGS 2023-016
+RO/AGS 2023-016
+
+15
+
+923.170
+
+Tableau des modifications par disposition
+Elément
+Acte législatif
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 1 al. 3
+Art. 1 al. 4
+Art. 2 al. 1, d)
+Art. 2 al. 1, l)
+Art. 2 al. 1, y)
+Art. 4 al. 1, b)
+Art. 4 al. 1, o)
+Art. 4 al. 1, p)
+Art. 4 al. 1, q)
+Art. 4 al. 1, r)
+Art. 4 al. 1, s)
+Art. 4 al. 1, t)
+Art. 4 al. 1, u)
+Art. 4 al. 1, v)
+Art. 4 al. 1, w)
+Art. 4 al. 1, x)
+Art. 4 al. 1, y)
+Art. 4 al. 1, z)
+Art. 4 al. 1, aa)
+Art. 8 al. 1, b), 2.
+Art. 8 al. 1, b), 3.
+Art. 8 al. 1, b), 3.
+Art. 8 al. 1, b), 4.
+Art. 8 al. 1, f), 2.
+Art. 8 al. 1, f), 3.
+Art. 8 al. 1, i), 2.
+Art. 8 al. 1, i), 2.
+Art. 8 al. 1, i), 3.
+Art. 8 al. 1, i), 3.
+Art. 8 al. 1, j), 1.
+Art. 8 al. 1, j), 2.
+Art. 9 al. 1, d), 3.
+Art. 9 al. 1, f), 1.
+Art. 9 al. 1, g),
+2.2.2.
+Art. 9 al. 1, g),
+2.3.2.
+Art. 9 al. 1, g),
+2.3.3.
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 12 al. 3
+Art. 14
+Art. 14 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+
+16
+
+Date
+d'adoption
+28.11.2018
+
+Entrée en
+vigueur
+01.01.2019
+
+Modification
+
+Source publication
+RO/AGS 2018-075
+
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.02.2023
+01.01.2021
+01.02.2023
+01.02.2023
+01.01.2021
+01.02.2023
+01.01.2021
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.01.2021
+01.01.2021
+
+première
+version
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+08.02.2023
+18.11.2020
+08.02.2023
+08.02.2023
+18.11.2020
+08.02.2023
+18.11.2020
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+18.11.2020
+18.11.2020
 18.11.2020
 
 01.01.2021
@@ -1147,22 +1347,43 @@ modifié
 
 RO/AGS 2020-099
 
+08.02.2023
+08.02.2023
 18.11.2020
+08.02.2023
+08.02.2023
 18.11.2020
 18.11.2020
 
+01.02.2023
+01.02.2023
 01.01.2021
+01.02.2023
+01.02.2023
 01.01.2021
 01.01.2021
 
 modifié
+introduit
+modifié
+titre modifié
+modifié
 modifié
 modifié
 
+RO/AGS 2023-016
+RO/AGS 2023-016
 RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2023-016
 RO/AGS 2020-099
 RO/AGS 2020-099
 
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
 RO/AGS 2020-099
 RO/AGS 2020-099
 RO/AGS 2020-099
@@ -1181,8 +1402,43 @@ RO/AGS 2020-099
 RO/AGS 2020-099
 RO/AGS 2020-099
 RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
 RO/AGS 2020-099
 RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
+
+923.170
+Elément
+Art. 17
+Art. 17 al. 1
+
+Date
+d'adoption
+08.02.2023
+08.02.2023
+
+Entrée en
+vigueur
+01.02.2023
+01.02.2023
+
+Modification
+
+Source publication
+
+titre modifié
+modifié
+
+RO/AGS 2023-016
+RO/AGS 2023-016
+
+17
