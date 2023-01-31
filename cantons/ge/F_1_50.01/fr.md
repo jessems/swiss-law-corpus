@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2022-06-29"
-source: "https://www.lexfind.ch/tolv/219285/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut d
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 juin 2022
+Dernières modifications au 1er février 2023
 
 Règlement sur l'organisation des
 établissements et le statut du
@@ -250,7 +250,7 @@ Tâches et missions du personnel pénitentiaire
 a) la surveillance interne du bâtiment occupé par l’établissement;
 b) la surveillance externe, qui couvre :
 1° l’extérieur du bâtiment occupé par l’établissement jusqu’à l’enceinte, y compris les cours de promenade,
-2° le chemin de ronde extérieur, l’entrée de l’établissement et la zone située devant l’entrée. (5)
+2° le chemin de ronde extérieur, l’entrée de l’établissement et la zone située devant l’entrée.(5)
 2 Le personnel pénitentiaire maintient l’ordre et la sécurité intérieure au sein de l’établissement. Il assure le
 fonctionnement quotidien de l’établissement et veille au respect des ordres de la hiérarchie.
 3 Le personnel pénitentiaire accompagne et encadre les personnes détenues dans le respect des droits
@@ -464,7 +464,7 @@ Engagement et formation
 
 Art. 32
 Engagement des agents de détention
-1 Les autres conditions d’engagement des agents de détention, au sens de l'article 17, 2 e phrase, de la loi,
+1 Les autres conditions d’engagement des agents de détention, au sens de l'article 17, 2e phrase, de la loi,
 peuvent notamment porter sur le résultat de l'enquête de moralité, sur les antécédents judiciaires et de police,
 sur la formation, sur les connaissances générales, sur les aptitudes physiques et psychologiques que requiert
 la profession d'agent de détention, ainsi que sur l’âge des candidats. Ces conditions sont détaillées par voie de
@@ -731,8 +731,9 @@ Indemnité pour utilisation du téléphone portable privé
 Source SILGENEVE PUBLIC, 11
 
 rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
-1 Les membres du personnel pénitentiaire qui sont astreints au service de piquet reçoivent à cette fin une
+1 Les membres du personnel pénitentiaire qui sont astreints au service de
 
+piquet reçoivent à cette fin une
 indemnité pour l’utilisation de leur téléphone portable privé, dont le montant est déterminé par le Conseil d'Etat.
 2 La liste des bénéficiaires de cette indemnité est approuvée par la direction générale. La liste est revue au
 minimum une fois par année civile.
@@ -908,6 +909,13 @@ Modification du 22 juin 2022
 souhaitent s’affilier à la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires
 (CP) doivent faire valoir leur choix au sens de l’article 36, alinéa 9, de la loi jusqu'au 30 juin 2022. En l’absence
 de choix dans ce délai, le changement de caisse n’est plus possible. (6)
+Modification du 25 janvier 2023
+10 Pendant un délai de 6 ans à compter du 1 er mars 2023, un agent de détention dont les états de service ont
+donné satisfaction peut postuler au grade de gardien principal, après 6 années de service accomplies à compter
+de l'obtention du statut d'employé et sous réserve d'une évaluation des compétences réussie. Après ce délai,
+l’article 41, alinéa 3, s’applique pleinement. L’agent de détention qui a intégré l’effectif de relève visé par l’article
+43, alinéa 4, durant le délai transitoire de 6 ans peut postuler à des postes de gardien principal même après la
+fin de ce délai.(7)
 
 RSG
 
@@ -925,6 +933,7 @@ n.t. : 30, 51, 56 (note), 56/1;
 a. : 57, 58/4 (d. : 58/5 >> 58/4)
 5. n. : 27A, 27B; n.t. : 19/1, 50
 6. n. : 67/9
+7. n. : 67/10
 
 Date
 d'adoption
@@ -948,8 +957,10 @@ vigueur
 
 28.04.2021
 22.06.2022
+25.01.2023
 
 05.05.2021
 29.06.2022
+01.02.2023
 
 Source SILGENEVE PUBLIC, 14
