@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230123-de-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausweise für Schweizer Staatsangehörige
 
 (Ausweisverordnung, VAwG)
 
-vom 20. September 2002 (Stand am 23. Januar 2023)
+vom 20. September 2002 (Stand am 1. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -694,19 +694,9 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 …[^84]
 
-###### Art. 61 Übergangsbestimmungen
+###### Art. 61[^85]
 
-<sup>1</sup> Verluste von Ausweisen, die vor dem 1. Januar 2003 ausgestellt worden sind, können nicht ins ISA eingetragen werden.
-
-<sup>2</sup> Zur Verhinderung von unberechtigten Mehrfachausstellungen haben die ausstellenden Behörden die Datenbank des Bundes über die Identitätskarte 95 und ihre kantonalen Register so lange zu konsultieren, als darin Einträge von gültigen Ausweisen bestehen. Zu diesem Zweck können sie die Daten aus dem ISA mit ihrem bestehenden Register vergleichen.
-
-<sup>3</sup> Die Wohnsitzgemeinden können das bestehende Antragsverfahren mit Papierformularen längstens bis 31. Dezember 2014 weiter nutzen.[^85]
-
-###### Art. 61<sup>bis</sup>[^86] Neuer Ausweis mit Allianznamen
-
-<sup>1</sup> Wer einen Ausweis ohne Allianznamen bereits erhalten oder bestellt hat, kann einen neuen Ausweis mit Allianznamen zum durch den Bundesanteil (Anteil Produktion und Bundesanteil i. e. S.; Anhang 3) reduzierten Preis beantragen. Diese Bestimmung gilt nicht für provisorische Pässe.
-
-<sup>2</sup> Diese Regelung gilt bis zum 31. Juli 2004.
+###### Art. 61<sup>bis</sup>[^86]
 
 ###### Art. 61<sup>ter</sup> und 61<sup>quater</sup>[^87]
 
@@ -726,82 +716,69 @@ A = Abfrage; E = Eingabe und Abfrage
 
 | Datenfeldname | Bund |  |  |  |  |  |  | Kantone |  | Dritte |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Fedpol Aw | Fedpol Pol | EDA Ext AsB | EDA Int AsB | EDA Int Red | GWK | NDB | Kant. AsB | Kant. PPS | Pol St ID-Abkl | Pol St Verlust | Asf St |
-| Datensatz Ausweis und Datenbank |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | fedpol AEI | fedpol Pol | EDA Ext AsB | EDA Int AsB | EDA Int Red | GWK | Kant. AsB | Kant. PPS | Pol St ID-Abkl | Pol St Verlust | Asf St |  |
+| Datensatz Ausweis + Datenbank |  |  |  |  |  |  |  |  |  |  |  |  |
 | I. Ausweisdaten |  |  |  |  |  |  |  |  |  |  |  |  |
-| Amtlicher Name nach Art. 2 Abs. 1 <br>Bst. a AwG oder Allianzname | E | A | E | E | A | A | A | E | E | A | A |  |
-| Vorname(n), Bst. b | E | A | E | E | A | A | A | E | E | A | A |  |
-| Geschlecht, Bst. c | E | A | E | E | A | A | A | E | E | A | A |  |
-| Geburtsdatum, Bst. d | E | A | E | E | A | A | A | E | E | A | A |  |
-| Heimatort, Bst. e | E | A | E | E | A | A | A | E | E | A | A |  |
-| Nationalität, Bst. f | E | A | E | E | A | A | A | E | E | A | A | E |
-| Grösse, Bst. g | E | A | E | E | A | A | A | E | E | A | A |  |
-| Unterschrift, Bst. h | E | A | E | E | A | A | A | E | E | A | A |  |
-| Fotografie, Bst. i / digitalisierte Fotografie, Art. 14*a* Abs. 1 Bst. b VAwG | E | A | E | E | A | A | A | E | E | A | A | E |
-| Fingerabdrücke, Art. 14*a* Abs. 1 Bst. c VAwG | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
-| Ausstellende Behörde, Bst. j AwG | E | A | E | E | A | A | A | E | E | A | A |  |
-| Datum der Ausstellung, Bst. k | E | A | E | E | A | A | A | E | E | A | A | E |
-| Datum Gültigkeitsablauf, Bst. l | E | A | E | E | A | A | A | E | E | A | A | E |
-| Ausweisnummer, Bst. m | E | A | E | E | A | A | A | E | E | A | A | E |
+| Amtlicher Name nach Art. 2 Abs. 1 <br>Bst. a AwG, oder Allianzname | E | A | E | E | A | A | E | E | A | A |  |  |
+| Vorname(n), Bst. b | E | A | E | E | A | A | E | E | A | A |  |  |
+| Geschlecht, Bst. c | E | A | E | E | A | A | E | E | A | A |  |  |
+| Geburtsdatum, Bst. d | E | A | E | E | A | A | E | E | A | A |  |  |
+| Heimatort, Bst. e | E | A | E | E | A | A | E | E | A | A |  |  |
+| Nationalität, Bst. f | E | A | E | E | A | A | E | E | A | A | E |  |
+| Grösse, Bst. g | E | A | E | E | A | A | E | E | A | A |  |  |
+| Unterschrift, Bst. h | E | A | E | E | A | A | E | E | A | A |  |  |
+| Fotografie, Bst. i/digitalisierte Fotografie, Art. 14*a* Abs. 1 Bst. b VAwG | E | A | E | E | A | A | E | E | A | A | E |  |
+| Fingerabdrücke, Art. 14*a* Abs. 1 Bst. c VAwG | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |  |
+| Ausstellende Behörde, Bst. j AwG | E | A | E | E | A | A | E | E | A | A |  |  |
+| Datum der Ausstellung, Bst. k | E | A | E | E | A | A | E | E | A | A | E |  |
+| Datum Gültigkeitsablauf, Bst. l | E | A | E | E | A | A | E | E | A | A | E |  |
+| Ausweisnummer, Bst. m | E | A | E | E | A | A | E | E | A | A | E |  |
+| Ausweisart, Bst. m | E | A | E | E | A | A | E | E | A | A |  |  |
+| Maschinenlesbare Zone,<br>Art. 2 Abs. 2 AwG | E | A | E | E | A | A | E | E | A | A | E |  |
 | <sup>1</sup> Nur Vergleich, keine Anzeige auf dem Bildschirm und kein Datenexport möglich. |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ausweisart, Bst. m | E | A | E | E | A | A | A | E | E | A | A |  |
-| Maschinenlesbare Zone,<br>Art. 2 Abs. 2 AwG | E | A | E | E | A | A | A | E | E | A | A | E |
-| Einschränkung Geltungsbereich, Abs. 3 | E | A | E | E | A | A | A | E | E | A | A |  |
-| Von der Antragstellerin / vom Antragsteller verlangte Eintragungen, Abs. 4 | E | A | E | E | A | A | A | E | E | A | A |  |
-| Gesetzliche Vertretung <br>von Minderjährigen, Abs. 5 | E | A | E | E | A | A | A | E | E | A | A |  |
+| Einschränkung Geltungsbereich, Abs. 3 | E | A | E | E | A | A | E | E | A | A |  |  |
+| Vom/n AntragstellerIn verlangte Eintragungen, Abs. 4 | E | A | E | E | A | A | E | E | A | A |  |  |
+| Gesetzliche Vertretung <br>von Minderjährigen, Abs. 5 | E | A | E | E | A | A | E | E | A | A |  |  |
 | II. Zusatzdaten in Datenbank |  |  |  |  |  |  |  |  |  |  |  |  |
-| Antragstellende Behörde, <br>Art. 11 Abs. 1 Bst. a AwG | E | A | E | E | A | A | A | E | E | A | A |  |
-| Antragsnummer | E | A | E | E | A | A | A | E | E | A | A |  |
-| Antragsdatum | E | A | E | E | A | A | A | E | E | A | A |  |
-| Geschäftsnummer | E |  | E | E | A |  |  | E | E |  |  |  |
-| Dossiernummer | E |  | E | E | A |  |  | E | E |  |  |  |
-| Antragsart | E |  | E | E | A |  |  | E | E |  |  |  |
-| Antragsgrund | E |  | E | E | A |  |  | E | E |  |  |  |
-| Bemerkungen zum Antrag | E |  | E | E | A |  |  | E | E |  |  |  |
-| Akten zum Antrag | E |  | E | E | A |  |  | E | E |  |  |  |
-| Reiseersatzdokumente | E |  | E |  | A | A | A | A | A | A |  |  |
-| Eingabedatum | E |  | E | E | A |  |  | E | E |  |  |  |
-| Produktionsstätte | E |  | E | E | A |  |  | E | E |  |  | E |
-| Produktionszustand | E | A | E | E | A | A | A | E | E | A | A | E |
-| Versandnummer | E |  | E | E | A |  |  | E | A |  |  | E |
-| Sprachcode | E | A | E | E | A | A | A | E | E | A | A |  |
-| Zustelldatum Produzent | E |  | E | E | A |  |  | E |  |  |  | E |
-| Verrechnungsart | E |  | E | E | A |  |  | E | E |  |  |  |
-| Produktionsbestätigung | E |  | E | E | A |  |  | E |  |  |  | E |
-| Versanddatum | E |  | E | E | A |  |  | E |  |  |  | E |
-| Wohnadresse | E |  | E | E | A |  |  | E | E |  |  |  |
-| Kontaktdaten | E |  | E | E | A |  |  | E | E |  |  |  |
-| Versandadresse | E |  | E | E | A |  |  | E | E |  |  |  |
-| Geburtsort, Art. 11 Abs. 1 Bst. b AwG | E | A | E | E | A | A | A | E | E | A | A |  |
-| Namen und Vornamen der Eltern, <br>Bst. d | E | A | E | E | A | A | A | E | E | A | A |  |
-| AHV-Versichertennummer | A |  |  |  |  |  |  |  |  |  |  |  |
-| Datum der Erst- und der <br>Neuausstellung, Bst. e | E | A | E | E | A | A | A | E | E | A | A |  |
-| Änderungen der im Ausweis <br>aufgeführten Daten | E | A | E | E | A | A | A | E | E | A | A |  |
-| Einträge über Schriftensperre, Bst. f | E |  | E | E | A |  |  | E | A |  |  |  |
-| Ausweishinterlegung | E | A | E | E | A | A | A | E | A | A | A |  |
-| Verweigerung | E | A | E | E | A |  |  | E | A |  |  |  |
-| Verlustanzeige/-revokation | E |  | E | E | A |  |  | E | A |  | E |  |
-| Entzug | E | A | E | E | A | A | A | E | A | A | A |  |
-| Schutzmassnahmen für Minderjährige/<br>Entmündigte, Bst. g | E |  | E | E | A |  |  | E | A |  |  |  |
-| Unterschrift/en der gesetzlichen <br>Vertretung bei Ausweisen <br>für Minderjährige, Bst. h | E |  | E | E | A |  |  | E | E |  |  |  |
-| Verlust und Widerruf des Bürgerrechts, Bst. i | E |  | E | E | A |  |  | E | A |  |  |  |
+| Antragstellende Behörde, <br>Art. 11 Abs. 1 Bst. a AwG | E | A | E | E | A | A | E | E | A | A |  |  |
+| Antragsnummer | E | A | E | E | A | A | E | E | A | A |  |  |
+| Antragsdatum | E | A | E | E | A | A | E | E | A | A |  |  |
+| Geschäftsnummer | E |  | E | E | A |  | E | E |  |  |  |  |
+| Dossiernummer | E |  | E | E | A |  | E | E |  |  |  |  |
+| Antragsart | E |  | E | E | A |  | E | E |  |  |  |  |
+| Antragsgrund | E |  | E | E | A |  | E | E |  |  |  |  |
+| Bemerkungen zum Antrag | E |  | E | E | A |  | E | E |  |  |  |  |
+| Akten zum Antrag | E |  | E | E | A |  | E | E |  |  |  |  |
+| Reiseersatzdokumente | E |  | E |  | A | A | A | A | A |  |  |  |
+| Eingabedatum | E |  | E | E | A |  | E | E |  |  |  |  |
+| Produktionsstätte | E |  | E | E | A |  | E | E |  |  | E |  |
+| Produktionszustand | E | A | E | E | A | A | E | E | A | A | E |  |
+| Versandnummer | E |  | E | E | A |  | E | A |  |  | E |  |
+| Sprachcode | E | A | E | E | A | A | E | E | A | A |  |  |
+| Zustelldatum Produzent | E |  | E | E | A |  | E |  |  |  | E |  |
+| Verrechnungsart | E |  | E | E | A |  | E | E |  |  |  |  |
+| Produktionsbestätigung | E |  | E | E | A |  | E |  |  |  | E |  |
+| Versanddatum | E |  | E | E | A |  | E |  |  |  | E |  |
+| Wohnadresse | E |  | E | E | A |  | E | E |  |  |  |  |
+| Kontaktdaten | E |  | E | E | A |  | E | E |  |  |  |  |
+| Versandadresse | E |  | E | E | A |  | E | E |  |  |  |  |
+| Geburtsort, Art. 11 Abs. 1 Bst. b AwG | E | A | E | E | A | A | E | E | A | A |  |  |
+| Namen und Vornamen der Eltern, <br>Bst. d | E | A | E | E | A | A | E | E | A | A |  |  |
+| AHV-Nummer | A |  |  |  |  |  |  |  |  |  |  |  |
+| Datum der Erst- und der <br>Neuausstellung, Bst. e | E | A | E | E | A | A | E | E | A | A |  |  |
+| Änderungen der im Ausweis<br>aufgeführten Daten | E | A | E | E | A | A | E | E | A | A |  |  |
+| Einträge über Schriftensperre, Bst. f | E |  | E | E | A |  | E | A |  |  |  |  |
+| Ausweishinterlegung | E | A | E | E | A | A | E | A | A | A |  |  |
+| Verweigerung | E | A | E | E | A |  | E | A |  |  |  |  |
+| Verlustanzeige/-revokation | E |  | E | E | A |  | E | A |  | E |  |  |
+| Entzug | E | A | E | E | A | A | E | A | A | A |  |  |
+| Schutzmassnahmen für Minderjährige/<br>Entmündigte, Bst. g | E |  | E | E | A |  | E | A |  |  |  |  |
+| Unterschrift/en der gesetzlichen <br>Vertretung bei Ausweisen <br>für Minderjährige, Bst. h | E |  | E | E | A |  | E | E |  |  |  |  |
+| Verlust und Widerruf des Bürgerrechts, Bst. i | E |  | E | E | A |  | E | A |  |  |  |  |
 | Besonderheiten diplomatische <br>und konsularische Ausweise, Bst. j <br>(besonderes Feld) | A |  |  | E |  |  |  |  |  |  |  |  |
-| Ausweiszustand | E | A | E | E | A | A | A | E | A | A | A |  |
+| Ausweiszustand | E | A | E | E | A | A | E | A | A | A |  |  |
 
-Abkürzungen:
-
-- Fedpol Aw: Bundesamt für Polizei, Sektion Ausweisschriften (zuständige Stelle des Bundes, Art. 12 Abs. 1 Bst. a AwG)
-- Fedpol Pol: Bundesamt für Polizei als zuständige Polizeistelle des Bundes und als zuständige Stelle für den Vollzug des Vorläuferstoffgesetzes vom 25. September 2020[^88] (Art. 12 Abs. 2 Bst. a, d und f und Abs. 3 AwG)
-- EDA Ext AsB: EDA-externe ausstellende Behörde für Ausweise, provisorische Pässe und biometrische Pässe (Art. 12 Abs. 1 Bst. b AwG) = Auslandsvertretung
-- EDA Int AsB: EDA-interne ausstellende Behörde für biometrische Diplomaten- und Dienstpässe und provisorische Pässe (Art. 12 Abs. 1 Bst. b AwG)
-- EDA Int Red: EDA-interne Behörde zur Ausstellung von Reiseersatzdokumenten
-- GWK: Grenzwachtkorps (Art. 12 Abs. 2 Bst. c AwG)
-- NDB: Nachrichtendienst des Bundes (Art. 12 Abs. 2 Bst. g AwG)
-- Kant. AsB: kantonale ausstellende Behörde (Art. 12 Abs. 1 Bst. b AwG)
-- Kant. PPS: kantonale ausstellende Behörde für provisorische Pässe (Art. 12 Abs. 1 Bst. b AwG)
-- Pol St ID-Abkl: von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung (Art. 12 Abs. 2 Bst. d AwG)
-- Pol St Verlust: von den Kantonen bezeichnete Polizeistellen zur Aufnahme von Verlustmeldungen (Art. 12 Abs. 2 Bst. e AwG)
-- Asf St: Ausfertigungsstelle für ordentliche Ausweise (Art. 12 Abs. 1 Bst. c AwG)
+Abkürzungenfedpol AEI: Bundesamt für Polizei, Bereich Ausweise (zuständige Stelle des Bundes, Art. 12 Abs. 1 Bst. a AwG)fedpol Pol: Bundesamt für Polizei als zuständige Polizeistelle des Bundes (Art. 12 Abs. 2 Bst. d und f AwG sowie Art. 12 Abs. 3 AwG)EDA Ext AsB: EDA-externe ausstellende Behörde für Ausweise, provisorische Pässe und biometrische Pässe (Art. 12 Abs. 1 Bst. b AwG) = AuslandsvertretungEDA Int AsB: EDA-interne ausstellende Behörde für biometrische Diplomaten-und Dienstpässe und provisorische Pässe (Art. 12 Abs. 1 Bst. b AwG)EDA Int Red: EDA-interne Behörde zur Ausstellung von ReiseersatzdokumentenGWK: Grenzwachtkorps (Art. 12 Abs. 2 Bst. c AwG)Kant. AsB: kantonale ausstellende Behörde (Art. 12 Abs. 1 Bst. b AwG)Kant. PPS: kantonale ausstellende Behörde für provisorische Pässe (Art. 12 Abs. 1 Bst. b AwG)Pol St ID-Abkl: von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung (Art. 12 Abs. 2 Bst. d AwG)Pol St Verlust: von den Kantonen bezeichnete Polizeistellen zur Aufnahme von Verlustmeldungen (Art. 12 Abs. 2 Bst. e AwG)Asf St: Ausfertigungsstelle für ordentliche Ausweise (Art. 12 Abs. 1 Bst. c AwG)
 
 Anhang 2
 
@@ -938,7 +915,6 @@ Anhang 3
 [^82]: [AS 1959 581; 1969 77 Ziff. II Bst. C Ziff. 1]
 [^83]: [AS 1994 1412]
 [^84]: Die Änderungen können unter AS 2002 3151 konsultiert werden.
-[^85]: Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 455).
-[^86]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
+[^85]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 781).
+[^86]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195). Aufgehoben durch Ziff. I der V vom 2. Dez. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 781).
 [^87]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009 (AS 2009 5535). Aufgehoben durch Ziff. I der V vom 1. Febr. 2012, mit Wirkung seit 1. März 2012 (AS 2012 779).
-[^88]: SR 941.42
