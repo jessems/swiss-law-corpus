@@ -3,125 +3,99 @@ jurisdiction: "AG"
 number: "311.211"
 title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)"
 lang: "de"
-version: "2013-03-07"
-source: "https://www.lexfind.ch/tolv/6365/de"
+version: "2023-02-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.211/versions/3307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1682"
-format: "pdf"
+format: "lexwork"
 ---
 
 311.211
 
-Gebührenverordnung der Schweizerischen Konferenz der
-kantonalen Gesundheitsdirektorinnen und -direktoren
-(GDK)
-Vom 6. Juli 2006 (Stand 7. März 2013)
+Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)
+
+Vom 06.07.2006 (Stand 01.02.2023)
 
 Der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),
-gestützt auf Artikel 12 und Art. 12ter der Interkantonalen Vereinbarung über die
-Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 1) (IKV) und
-Art. 13 der Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie (Verordnung Ausland) vom
-22. November 2012 2),
-beschliesst: 3) 4)
-Art. 1 Geltungsbereich
-1
-Die vorliegende Verordnung regelt die Gebühren für die Registrierung von Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und für die Erteilung von Auskünften aus dem Register.
-2
-Die vorliegende Verordnung regelt ausserdem die Gebühren für Tätigkeiten und
-Entscheide der interkantonalen Prüfungskommission in Osteopathie und der Rekurskommission 5) im Zusammenhang mit dem Vollzug des Personenfreizügigkeitsabkommens CH-EU 6), insbesondere mit der Anerkennung und Nachprüfung ausländischer Berufsqualifikationen gemäss der Verordnung Ausland der GDK.
 
-1)
-2)
-3)
+gestützt auf Artikel 12 und Art. 12ter der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^1] (IKV) und Art. 13 der Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie (Verordnung Ausland) vom 22. November 2012[^2],
 
-4)
+beschliesst:[^3][^4]
 
-5)
-6)
+###### Art. 1 Geltungsbereich
 
-SAR 400.700
-SAR 311.213
-Die Fassungen von Art. 1 und 2 Abs. 2 entsprechen dem Änderungsbeschluss der GDK
-vom 1. Juli 2010.
-Die Fassungen von Art. 1 Abs. 2, 2 Abs. 1 Ziff. 3a, 3b, 4a und 5 sowie 4 Abs. 1 Satz 2
-entsprechen dem Änderungsbeschluss der GDK vom 7. März 2013.
-Art. 10 Abs. 2 IKV
-SR 0.142.112.681
+<sup>1</sup> Die vorliegende Verordnung regelt die Gebühren für die Registrierung von Inhaberinnen und Inhabern in- und ausländischer Ausbildungsabschlüsse und für die Erteilung von Auskünften aus dem Register.
 
-* Änderungstabellen am Schluss des Erlasses
-AGS 2013/6-1
+<sup>2</sup> Die vorliegende Verordnung regelt ausserdem die Gebühren für Tätigkeiten und Entscheide der interkantonalen Prüfungskommission in Osteopathie und der Rekurskommission[^5] im Zusammenhang mit dem Vollzug des Personenfreizügigkeitsabkommens CH-EU[^6], insbesondere mit der Anerkennung und Nachprüfung ausländischer Berufsqualifikationen gemäss der Verordnung Ausland der GDK.
 
-1
+<sup>3</sup> Ferner regelt sie die Gebühren, die die Rekurskommission für Entscheide über Beschwerden gegen die Entscheide der interkantonalen Prüfungskommission erheben kann.
 
-311.211
-3
+###### Art. 2 Gebührenansätze
 
-Ferner regelt sie die Gebühren, die die Rekurskommission für Entscheide über
-Beschwerden gegen die Entscheide der interkantonalen Prüfungskommission erheben kann.
-Art. 2 Gebührenansätze
-1
-Die Gebühren betragen:
-1.
-Gebühr für das Erfassen der Personendaten und der
-Angaben zum Diplom
-CHF 70.– bis 130.–
-2.
-Gebühr für die Erteilung von Auskünften aus dem Register
-CHF 90.– bis 130.–
-3.
-a)
-Gebühr für die Anerkennung einer ausländischen
-Berufsqualifikation sowie für die Nachprüfung
-der Qualifikation von Dienstleistungserbringenden gemäss Art. 8 VO Ausland je
-CHF 400.–
-b)
-Ist die Prüfung des Anerkennungsgesuchs bzw.
-die Nachprüfung der Qualifikation sehr aufwändig, kann die Gebühr angemessen erhöht werden,
-jedoch höchstens auf je
-CHF 1'000.–
-4.
-a)
-Entscheide der Rekurskommission betreffend
-ausländische Berufsqualifikationen und gemäss
-Art. 24 des Reglements für die interkantonale
-Prüfung in Osteopathie
-CHF 1'000.–
-b)
-Ist das Beschwerdeverfahren sehr aufwändig,
-kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf
-CHF 2'000.–
-5.
-Gebühr für das Ausstellen von Bescheinigungen an
-Personen mit einer schweizerischen Berufsqualifikation,
-die ihren Beruf im Ausland ausüben wollen
-CHF 100.–
-6.
-Schriftliche Auskunftserteilung mit erheblichem Aufwand
-CHF 100.– bis 300.–
-2
-Die Gebühren gemäss Ziffer 1, 2, 3a und 5 sind im Voraus zu entrichten.
-3
-Bei Beschwerdeverfahren gemäss Ziffer 4 kann ein Kostenvorschuss in angemessener Höhe verlangt werden.
-Art. 3 Gebührenerlass
-1
-Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen, wenn im
-Einzelfall die Auferlegung der Gebühr zu einer Härte führen würde oder andere
-besondere Gründe dies rechtfertigen.
+<sup>1</sup> Die Gebühren betragen:
 
-2
+- 1. Gebühr für das Erfassen der Personendaten und der Angaben zum Diplom
+- 2. \*
+  -  Gebühr für die Erteilung von Auskünften aus dem Register
+  -  Jährliche Gebühr für die Erteilung von Auskünften aus dem Register an eine öffentliche oder private Stelle über eine Standardschnittstelle
+- 3.
+  -  Gebühr für die Anerkennung einer ausländischen Berufsqualifikation sowie für die Nachprüfung der Qualifikation von Dienstleistungserbringenden gemäss Art. 8 VO Ausland je
+  -  Ist die Prüfung des Anerkennungsgesuchs bzw. die Nachprüfung der Qualifikation sehr aufwändig, kann die Gebühr angemessen erhöht werden, jedoch höchstens auf je
+- 4.
+  -  Entscheide der Rekurskommission betreffend ausländische Berufsqualifikationen und gemäss Art. 24 des Reglements für die interkantonale Prüfung in Osteopathie
+  -  Ist das Beschwerdeverfahren sehr aufwändig, kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf
+- 5. Gebühr für das Ausstellen von Bescheinigungen an Personen mit einer schweizerischen Berufsqualifikation, die ihren Beruf im Ausland ausüben wollen
+- 6. Schriftliche Auskunftserteilung mit erheblichem Aufwand
 
-311.211
-Art. 4 In-Kraft-Treten
-Diese Verordnung ist gleichzeitig mit der revidierten interkantonalen Vereinbarung
-über die Anerkennung von Ausbildungsabschlüssen in Kraft getreten. Die Änderung
-vom 7. März 2013 tritt mit dem Beschluss des Gemischten Ausschusses zur Übernahme der Richtlinie 2005/36/EG in Kraft.
-1
+<sup>2</sup> Die Gebühren gemäss Ziffer 1, 2, 3a und 5 sind im Voraus zu entrichten.
 
-Bern, 6. Juli 2006
+<sup>3</sup> Bei Beschwerdeverfahren gemäss Ziffer 4 kann ein Kostenvorschuss in angemessener Höhe verlangt werden.
+
+###### Art. 3 Gebührenerlass
+
+<sup>1</sup> Die entscheidende Behörde kann Gebühren ganz oder teilweise erlassen, wenn im Einzelfall die Auferlegung der Gebühr zu einer Härte führen würde oder andere besondere Gründe dies rechtfertigen.
+
+###### Art. 4 In-Kraft-Treten
+
+<sup>1</sup> Diese Verordnung tritt gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 in Kraft.[^7] \*
+
+Bern, 24. August 2006
 
 Im Namen der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
-Der Präsident
-DR. CARLO CONTI
-Der Zentralsekretär
-MICHAEL JORDI
 
-3
+Der Präsident
+
+Markus Dürr
+
+Der Zentralsekretär
+
+Franz Wyss
+
+2013/6-01
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 06.07.2006 | 01.01.2008 | Erlass | Erstfassung | 2013/6-01 |
+| 26.01.2023 | 01.02.2023 | Art. 2 Abs. 1, lit. 2. | geändert | 2023/04-05 |
+| 26.01.2023 | 01.02.2023 | Art. 2 Abs. 1, lit. 2., a) | eingefügt | 2023/04-05 |
+| 26.01.2023 | 01.02.2023 | Art. 2 Abs. 1, lit. 2., b) | eingefügt | 2023/04-05 |
+| 26.01.2023 | 01.02.2023 | Art. 4 Abs. 1 | geändert | 2023/04-05 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.07.2006 | 01.01.2008 | Erstfassung | 2013/6-01 |
+| Art. 2 Abs. 1, lit. 2. | 26.01.2023 | 01.02.2023 | geändert | 2023/04-05 |
+| Art. 2 Abs. 1, lit. 2., a) | 26.01.2023 | 01.02.2023 | eingefügt | 2023/04-05 |
+| Art. 2 Abs. 1, lit. 2., b) | 26.01.2023 | 01.02.2023 | eingefügt | 2023/04-05 |
+| Art. 4 Abs. 1 | 26.01.2023 | 01.02.2023 | geändert | 2023/04-05 |
+
+[^1]: SAR 400.700
+[^2]: SAR 311.213
+[^3]: Die Fassungen von Art. 1 und 2 Abs. 2 entsprechen dem Änderungsbeschluss der GDK vom 1. Juli 2010.
+[^4]: Die Fassungen von Art. 1 Abs. 2, 2 Abs. 1 Ziff. 3a, 3b, 4a und 5 sowie 4 Abs. 1 Satz 2 entsprechen dem Änderungsbeschluss der GDK vom 7. März 2013.
+[^5]: Art. 10 Abs. 2 IKV
+[^6]: SR 0.142.112.681
+[^7]: In Kraft getreten am 1. Januar 2008.
