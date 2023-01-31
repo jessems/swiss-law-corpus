@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "181.1"
 title: "Loi d'organisation judiciaire"
 lang: "fr"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/200184/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8719"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 181.1
 
 Loi
-d'organisation judiciaire
+d'organisation judiciaire (LOJ)27)
 du 23 février 2000
 
 Le Parlement de la République et Canton du Jura,
@@ -123,10 +123,19 @@ Parlement.
 3
 
 Après examen des candidatures, le Conseil de surveillance de la
-magistrature adresse son préavis motivé au Parlement et présente une
-proposition de candidature par poste à pourvoir. La proposition doit être
-communiquée au Parlement au moins trente jours avant la date de
-l'élection.
+magistrature adresse son préavis au Parlement selon les modalités
+suivantes :
+le préavis est rendu par écrit dans un rapport accessible au public;
+il indique les candidats éligibles, présentés dans un bref curriculum
+vitae;
+parmi ceux-ci, il précise le nom du candidat ou des candidats dont il
+préavise favorablement l'élection;
+lorsqu'il préavise favorablement plus d'un candidat par poste à pourvoir,
+il mentionne un ordre de préférence;
+le rapport indique, de manière brève et objective, les motifs qui ont
+conduit au préavis favorable, respectivement à l'ordre de préférence;
+le rapport doit être transmis au Parlement au moins trente jours avant la
+date de l'élection.28)
 4
 
 Lors de l'examen des candidatures, le Conseil de surveillance de la
@@ -134,40 +143,60 @@ magistrature tient compte de la formation, de l'expérience professionnelle et
 des qualités personnelles des candidats.
 5 En principe, le Conseil de surveillance de la magistrature auditionne les
 
-candidats qui remplissent les conditions d'éligibilité. Pour le surplus, il fixe la
-procédure d'examen des candidatures par voie de règlement.
+candidats qui remplissent les conditions d'éligibilité.28)
+6
+
+Lorsqu'aucun candidat n'offre les qualités attendues, le Conseil de
+surveillance de la magistrature peut, avec l'aval du Bureau du Parlement,
+recommencer la procédure d'élection.29)
+7
+
+Pour le surplus, le Conseil de surveillance de la magistrature fixe la
+procédure d'examen des candidatures par voie de règlement. 29)
 d) Procédure de
 réélection
 
-Art. 8b21) 1 En prévision des élections pour une nouvelle législature, le
-Conseil de surveillance de la magistrature invite les magistrats en fonction à
-lui communiquer s'ils sollicitent leur réélection.
-2
-
-Si le Conseil de surveillance de la magistrature envisage de ne pas
-proposer la réélection d'un magistrat, il en informe l'intéressé, au moins six
-mois avant la date de l'élection, avec indication des motifs, et l’entend
-personnellement. S'il maintient sa position, il adresse un préavis motivé au
-Parlement au moins trente jours avant la date de l'élection.
-3 Au moins trois mois avant la séance constitutive du Parlement, le Conseil
-
-de surveillance de la magistrature publie un avis dans le Journal officiel
-mentionnant que lors de sa séance constitutive, le Parlement procédera à la
-réélection des membres des autorités judiciaires. L’avis contient les noms
-des magistrats candidats à leur réélection et indique que d'autres
-candidatures peuvent être déposées dans un délai de trois semaines.
-4 Dans tous les cas, les nouvelles candidatures sont traitées conformément
-
-à l'article 8a.
+Art. 8b21)28) 1 En prévision des élections pour une nouvelle législature, le
+Conseil de surveillance de la magistrature invite, au moins huit mois avant
+la date de l'élection, les juges, le procureur général et les procureurs en
+fonction à lui communiquer s'ils sollicitent leur réélection.
 
 3
 
 181.1
 
-5 Le membre concerné doit se récuser lors du vote portant sur sa réélection.
+2
 
-Il n'est pas remplacé et le Conseil de surveillance de la magistrature siège à
-cinq membres.
+Si le Conseil de surveillance de la magistrature envisage de ne pas
+proposer la réélection d'un juge, du procureur général ou d'un procureur, il
+en informe l'intéressé, au moins six mois avant la date de l'élection, avec
+indication des motifs, et l’entend personnellement. S'il maintient sa position,
+il adresse un préavis motivé à l'intéressé en lui impartissant un délai pour se
+prononcer quant au maintien de sa demande de réélection.
+3 Au moins trois mois avant la date de l'élection, le Conseil de surveillance
+
+de la magistrature publie un avis dans le Journal officiel mentionnant que
+lors de sa séance constitutive, le Parlement procédera à la réélection des
+membres des autorités judiciaires. L’avis contient les noms des magistrats
+candidats à leur réélection, ainsi que les noms de ceux dont la réélection
+est préavisée favorablement. Il indique que d'autres candidatures peuvent
+être déposées dans un délai de trois semaines. Lorsqu'un poste est vacant
+ou que la réélection du titulaire à celui-ci n'est pas préavisée favorablement,
+le candidat précise si sa candidature porte ou non sur ce poste en
+particulier.
+4 Lorsqu'un titulaire maintient sa candidature malgré le fait que le Conseil de
+
+surveillance de la magistrature préavise celle-ci négativement et qu'il n'y a
+pas plus de candidats que de postes à repourvoir, celui-ci doit atteindre la
+majorité absolue des voix exprimées par les députés participant à l'élection
+pour être réélu.
+5 Dans tous les cas, les nouvelles candidatures sont traitées conformément
+
+à l'article 8a.
+6 Le membre du Conseil de surveillance de la magistrature concerné doit se
+
+récuser lors du vote portant sur sa réélection. Il n'est pas remplacé et le
+Conseil de surveillance de la magistrature siège à cinq membres.
 c) Vacance
 pendant la
 période de
@@ -191,6 +220,10 @@ b) Devoirs
 généraux
 
 Art. 11 1 Le juge est indépendant et impartial.
+
+4
+
+181.1
 2 Il agit avec célérité.
 3 Il lui est interdit de conférer avec les parties sur l’objet du procès. Il peut
 
@@ -215,10 +248,6 @@ l’impartialité de la justice.
 du Tribunal des mineurs, de juge extraordinaire et de procureur
 extraordinaire, sont incompatibles avec l'exercice du barreau.7)
 3 Le Gouvernement statue sur les cas d’incompatibilité.
-
-4
-
-181.1
 4 La loi d’incompatibilité2) demeure réservée.
 
 Promesse
@@ -239,6 +268,11 @@ Effectifs
 
 Art. 157) 1 Le Tribunal cantonal est composé de juges permanents et de
 juges suppléants.
+
+5
+
+181.1
+
 2 Il lui est attribué quatre à six postes de juges permanents. En outre, le
 
 Parlement désigne dix juges suppléants au maximum parmi les personnes
@@ -266,10 +300,6 @@ personnes éligibles selon l'article 7.8)
 a) le départ, la maladie, l’empêchement durable;
 b) les affaires qui occasionnent un travail particulièrement important si les
 titulaires ne peuvent pas l’assumer en raison d’un surcroît d’occupation.
-
-5
-
-181.1
 3 Le
 
 département chargé des relations avec les autorités judiciaires doit
@@ -293,7 +323,16 @@ Tribunal cantonal
 a) Sections
 
 Art. 208) Le Tribunal cantonal est composé des sections suivantes :
+a) la Cour constitutionnelle;
+b) la Cour civile;
+c) la Cour pénale;
+6
 
+181.1
+d) la Chambre pénale des recours;
+e) la Cour administrative;
+f) la Cour des assurances;
+g) la Cour des poursuites et faillites.
 b) Composition
 des sections
 1. En général
@@ -301,15 +340,6 @@ des sections
 Art. 21 1 Sous réserve des articles qui suivent, les sections du Tribunal
 cantonal sont composées de trois juges et sont présidées par un juge
 permanent.
-
-a) la Cour constitutionnelle;
-b) la Cour civile;
-c) la Cour pénale;
-d) la Chambre pénale des recours;
-e) la Cour administrative;
-f) la Cour des assurances;
-g) la Cour des poursuites et faillites.
-
 2 …9)
 
 Juge unique
@@ -330,10 +360,6 @@ administrative3), la Cour constitutionnelle comprend cinq juges pour :
 
 a) exercer les attributions qui lui sont conférées par l’article 104, alinéas 1
 et 2, lettre a, de la Constitution cantonale1);
-
-6
-
-181.1
 b) statuer sur les recours formés contre les décisions du Parlement et du
 Gouvernement;
 c) trancher les conflits de compétence dans lesquels le Parlement ou le
@@ -354,9 +380,11 @@ a)
 
 statuer sur les recours formés contre les décisions du Parlement, du
 Gouvernement et du Conseil de surveillance de la magistrature;
-17)
-b)
-statuer sur les recours formés contre les décisions de licenciement du
+
+7
+
+181.1
+b)17) statuer sur les recours formés contre les décisions de licenciement du
 personnel de l'Etat;
 c)
 …22)
@@ -386,11 +414,6 @@ juges, des procureurs et des greffiers.
 2 Le programme général de formation du personnel de l’Etat est également
 
 ouvert aux juges, aux procureurs et aux employés de l'ordre judiciaire.17)
-
-7
-
-181.1
-
 Formation des
 stagiaires
 
@@ -417,6 +440,10 @@ Art. 307)26) Quatre à six postes de juges permanents sont attribués au
 Tribunal de première instance. En outre, le Parlement désigne au maximum
 dix juges suppléants parmi les personnes éligibles selon l'article 7.
 
+8
+
+181.1
+
 Présidence et
 vice-présidence
 
@@ -441,10 +468,6 @@ e) le juge pénal;
 f) le Tribunal pénal;
 g) le juge des mesures de contrainte;
 h) le juge administratif.
-
-8
-
-181.1
 
 Répartition des
 affaires
@@ -471,6 +494,11 @@ Art. 368) 1 Le Tribunal pénal est composé de trois juges.
 2 Il peut être présidé par un juge suppléant dans une affaire déterminée.
 
 Art. 379)
+
+9
+
+181.1
+
 Règlement
 interne
 
@@ -493,11 +521,6 @@ procureur général suppléant. Il est immédiatement rééligible.
 définit, en concertation avec le Gouvernement, la
 politique criminelle suivie par le Ministère public. Il assume la direction du
 Ministère public et en détermine l'organisation du travail.
-
-9
-
-181.1
-
 4 Il a en particulier les compétences suivantes :
 
 présider le collège des procureurs;
@@ -522,9 +545,11 @@ soumis aux dispositions applicables à ceux-ci.
 
 Les procureurs se répartissent les affaires entre eux. En cas de
 désaccord, le procureur général tranche.
-8 Les procureurs agissent à titre indépendant
 
-et se suppléent en cas de
+10
+
+181.1
+8 Les procureurs agissent à titre indépendant et se suppléent en cas de
 
 besoin.
 Procureur
@@ -542,11 +567,6 @@ Principes
 Art. 46 1 Les autorités judiciaires disposent chacune d’un greffe qui assume
 les tâches ordinaires de secrétariat et de gestion en se conformant aux
 instructions des juges, des procureurs et des greffiers.8)
-
-10
-
-181.1
-
 2 Sous
 
 réserve des dispositions qui suivent, l’administration judiciaire est
@@ -583,6 +603,11 @@ Art. 50 1 Le Tribunal cantonal dispose d’un premier greffier et des greffiers
 nécessaires pour ses sections. Le premier greffier est notamment chargé de
 la direction du personnel et des autres affaires administratives du Tribunal
 cantonal.
+
+11
+
+181.1
+
 2 En cas de nécessité, le président du Tribunal cantonal peut désigner un
 
 greffier extraordinaire ayant la formation professionnelle voulue.
@@ -605,11 +630,6 @@ administratives du Tribunal de première instance.20)
 
 désigner un greffier extraordinaire ayant la formation professionnelle voulue.
 L’article 50, alinéa 3, est applicable.
-
-11
-
-181.1
-
 Greffiers du
 Ministère public
 
@@ -646,6 +666,10 @@ judiciaire
 Art. 55 Le Gouvernement nomme les greffiers et les employés des
 autorités judiciaires, sur proposition de celles-ci.
 
+12
+
+181.1
+
 Eligibilité aux
 fonctions de
 greffier
@@ -671,10 +695,6 @@ indemnités
 Art. 598) 1 Les traitements et les indemnités des juges, des procureurs et
 des autres personnes affectées à l’administration judiciaire sont fixés selon
 la législation applicable au personnel de l'Etat.
-
-12
-
-181.1
 2 Les juges suppléants et les juges extraordinaires touchent des indemnités
 
 selon les barèmes arrêtés par le Parlement.
@@ -699,9 +719,13 @@ comptes
 
 Art. 62 Les budgets et les comptes des tribunaux sont intégrés dans la
 comptabilité générale de l’Etat.
+
+13
+
+181.1
+
 CHAPITRE VIII : Surveillance de la justice
 SECTION 1 : Compétences du Parlement
-
 Principe
 
 Art. 63 1 Le Parlement exerce la haute surveillance sur les autorités
@@ -724,11 +748,6 @@ Le Tribunal cantonal peut édicter, sous forme de circulaires, des
 instructions relatives notamment à l'interprétation et à l'application du droit
 de procédure, ainsi qu'à l'organisation et au fonctionnement des autorités
 judiciaires, à la gestion des dossiers ou à la publication des jugements.
-
-13
-
-181.1
-
 SECTION 3 : Responsabilité disciplinaire
 Principe
 
@@ -749,6 +768,10 @@ disciplinaire
 
 Art. 66 1 Le pouvoir disciplinaire est exercé par un Conseil de surveillance
 de la magistrature composé de six membres et de suppléants.20)
+
+14
+
+181.1
 2 Sont membres du Conseil de surveillance :
 
  le président du Parlement;
@@ -773,11 +796,6 @@ jusqu'à son terme par le Conseil de surveillance dans la composition qui
 6 Le Conseil de surveillance édicte son règlement interne, en précisant en
 
 particulier les règles relatives à la suppléance des membres.8)
-
-14
-
-181.1
-
 Sanctions
 disciplinaires
 
@@ -804,6 +822,11 @@ Après un examen préliminaire, il peut refuser d'ouvrir une enquête ou
 classer l'affaire en tout temps lorsqu'il estime que les faits ne justifient pas
 une poursuite disciplinaire. Il communique les dispositions prises au juge ou
 au procureur concerné.8)
+
+15
+
+181.1
+
 Suspension et
 autres mesures
 provisionnelles
@@ -834,10 +857,6 @@ l'établissement des faits. Il peut se faire assister par une personne de son
 choix. Il a le droit d'alléguer des faits et de fournir des preuves. Il peut
 consulter le dossier et participer aux actes de l'enquête dès l'ouverture de la
 procédure disciplinaire.
-
-15
-
-181.1
 3
 
 L'enquêteur établit un rapport qui énonce les faits et les discute sous
@@ -856,6 +875,11 @@ Décision
 
 Art. 69c10) 1 Le Conseil de surveillance examine le rapport d'enquête. Il
 peut demander à l'enquêteur de le compléter.
+
+16
+
+181.1
+
 2 Il rend une décision disciplinaire et la communique à l'intéressé.
 3 La décision est sujette à recours à la Cour administrative. La procédure
 
@@ -887,11 +911,6 @@ décision ont lieu à huis clos.8)
 
 Les membres du Conseil de surveillance sont soumis au secret de
 fonction.
-
-16
-
-181.1
-
 Art. 7119)
 CHAPITRE IX : Dispositions transitoires et finales
 Compétences du
@@ -908,6 +927,10 @@ d'exécution
 
 Art. 73 Le Gouvernement règle les questions d’organisation qui ne le sont
 pas par la présente loi, les lois de procédure ou les lois spéciales.
+
+17
+
+181.1
 
 Modification du
 droit en vigueur
@@ -933,10 +956,6 @@ Article 16a, alinéa 1
 …12)
 Article 19b
 …12)
-
-17
-
-181.1
 Article 20
 …12)
 Loi du 30 juin 1983 instituant le Tribunal des baux à loyer et à ferme 14)
@@ -949,6 +968,10 @@ Article 13e
 Code de procédure administrative3) du 30 novembre 1978
 Article 41, alinéa 2, lettre d
 …15)
+
+18
+
+181.1
 Loi du 9 novembre 1978 sur les communes16)
 Article 31, alinéa 3
 …12)
@@ -977,11 +1000,6 @@ terminologie. En particulier, sont remplacés le ou les termes de :
  "Autorité cantonale de surveillance en matière de poursuites et faillites" par
 ceux de "Cour des poursuites et faillites";
  "Chambre de révocation" par ceux de "Chambre administrative".
-
-18
-
-181.1
-
 2 Sont également remplacés les termes de :
 
  Chambre administrative par Cour administrative;
@@ -994,6 +1012,10 @@ Art. 76 La loi d’organisation judiciaire du 26 octobre 1978 est abrogée.
 Référendum
 
 Art. 77 La présente loi est soumise au référendum facultatif.
+
+19
+
+181.1
 
 Entrée en
 vigueur
@@ -1019,25 +1041,30 @@ Au moment de l'entrée en vigueur de la présente modification, le Parlement
 élit le procureur général, qui entre en fonction au début du mois suivant
 l'élection.
 
-19
-
-181.1
-
 1)
+2)
+3)
+4)
 
 RSJU 101
 RSJU 170.31
-3) RSJU 175.1
-4) RSJU 173.11
-5) RSJU 171.21
-6) Entrée en vigueur le 15 juin 2000 : articles 7, 10, 12, 13, 15, alinéa 3, 30, 33, 36, alinéa
+RSJU 175.1
+RSJU 173.11
+
+20
+
+181.1
+5)
+
+RSJU 171.21
+Entrée en vigueur le 15 juin 2000 : articles 7, 10, 12, 13, 15, alinéa 3, 30, 33, 36, alinéa
 1, 38, 40, 46, 47, 51, alinéas 1 et 2, 55, 56, 58 et 59, alinéa 1.
 Entrée en vigueur le 1er janvier 2001 : les autres dispositions
 7) Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le
 1er décembre 2010
 8) Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier
 2011
-9) Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
+9) Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier 2011
 10) Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier 2011
 11) Introduite par le ch. I de la loi du 16 juin 2010. Abrogée par le ch. I de la loi du 29 janvier
 2014, en vigueur depuis le 1er mai 2014
@@ -1057,7 +1084,7 @@ liés au changement de statut des magistrats, fonctionnaires, employés de l’E
 enseignants, en vigueur depuis le 1er janvier 2015
 20) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le
 1er mars 2016
-21) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1er mars 2016
+21) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 22) Abrogée par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 23) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er août
 2016
@@ -1068,6 +1095,15 @@ et Canton du Jura du 30 septembre 2020 (RSJU 171.21), en vigueur depuis le
 16 décembre 2020
 26) Nouvelle teneur selon le ch. I de la loi du 18 novembre 2020, en vigueur depuis le
 1er février 2021
-2)
+27) Nouvelle teneur du titre selon le ch. I de la loi du 26 octobre 2022, en vigueur depuis le
+1er février 2023
+28) Nouvelle teneur selon le ch. I de la loi du 26 octobre 2022, en vigueur depuis le
+1er février 2023
+29) Introduit par le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1 er février 2023
+6)
 
-20
+21
+
+181.1
+
+22
