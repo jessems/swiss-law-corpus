@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Legge federale del 24 gennaio 1991 sulla protezione delle acque (LPAc)"
 short: "LPAc"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20220101-it-xml-2.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20230201/it/xml/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20230201-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione delle acque
 
 (LPAc)
 
-del 24 gennaio 1991 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 24 gennaio 1991 (Stato 1° febbraio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -106,6 +106,19 @@ Esso emana prescrizioni su:
 - b. l’infiltrazione delle acque di scarico;
 - c. le sostanze che, per il modo in cui vengono impiegate, possono pervenire nelle acque e, in ragione delle loro proprietà o delle quantità usate, possono inquinare le acque o nuocere al funzionamento degli impianti di evacuazione e di depurazione delle acque di scarico.
 
+<sup>3</sup>
+
+L’omologazione dei prodotti fitosanitari o biocidi (pesticidi) è verificata se:
+
+- a. nelle acque che assicurano l’approvvigionamento in acqua potabile o previste per questo scopo, il valore limite di 0,1 µg/l per i pesticidi o per i prodotti risultanti dalla loro degradazione è ripetutamente e ampiamente superato; oppure
+- b. nelle acque superficiali, i valori limite giustificati dal profilo ecotossicologico per i pesticidi sono ripetutamente e ampiamente superati.[^9]
+
+<sup>4</sup> La nuova decisione di omologazione deve garantire che i valori limite siano rispettati.[^10]
+
+<sup>5</sup> Se non è possibile rispettare i valori limite mediante prescrizioni d’uso, viene revocata l’omologazione del corrispondente pesticida o, in caso di prodotti fitosanitari, l’approvazione del corrispondente principio attivo.[^11]
+
+<sup>6</sup> Se l’adozione di una misura secondo il capoverso 5 pregiudicherebbe fortemente l’approvvigionamento indigeno in importanti colture agricole, il Consiglio federale può, per un periodo limitato, prescindere dalla revoca.[^12]
+
 ### Sezione 2: Trattamento delle acque di scarico e sfruttamento del concime di fattoria
 
 ###### Art. 10 Canalizzazioni pubbliche e stazioni centrali di depurazione delle acque di scarico
@@ -117,13 +130,13 @@ I Cantoni provvedono alla costruzione di canalizzazioni pubbliche e di stazioni 
 - a. dalle zone edificabili;
 - b. da gruppi di edifici esistenti che si trovano fuori della zona edificabile e per i quali i metodi speciali per l’eliminazione delle acque di scarico (art. 13) non garantiscono una protezione sufficiente delle acque o non sono economici.
 
-<sup>1bis</sup> Essi provvedono a un esercizio economico di questi impianti.[^9]
+<sup>1bis</sup> Essi provvedono a un esercizio economico di questi impianti.[^13]
 
 <sup>2</sup> Nelle regioni discoste o scarsamente abitate, le acque di scarico inquinate devono essere trattate con altri sistemi e non in una stazione centrale di depurazione, sempreché la protezione delle acque superficiali e sotterranee sia garantita.
 
 <sup>3</sup> Le canalizzazioni private che servono anche per scopi pubblici sono equiparate alle canalizzazioni pubbliche.
 
-<sup>4</sup> …[^10]
+<sup>4</sup> ...[^14]
 
 ###### Art. 11 Obbligo di allacciamento e di accettazione
 
@@ -170,9 +183,9 @@ In un’azienda agricola con un notevole effettivo di bovini o suini, le acque d
 
 <sup>3</sup> L’azienda deve disporre di impianti che permettano il deposito per almeno tre mesi. L’autorità cantonale può prescrivere una capacità di deposito superiore per le aziende site in regione di montagna o esposte a condizioni climatiche sfavorevoli o a condizioni particolari per quanto concerne la copertura vegetale. Può autorizzare una capacità di deposito inferiore per le stalle dove il bestiame è presente solo temporaneamente.
 
-<sup>4</sup> La quantità di concime sparso per ettaro non deve superare quella di tre unità di bestiame grosso-letame. Se una parte del concime proveniente dall’esercizio dell’azienda viene valorizzata fuori del raggio d’esercizio d’uso locale, l’effettivo massimo degli animali da reddito che possono essere tenuti è fissato in modo tale che sulla superficie utile, propria o affittata, possa essere valorizzata almeno la metà del concime proveniente dall’esercizio dell’azienda.[^11]
+<sup>4</sup> La quantità di concime sparso per ettaro non deve superare quella di tre unità di bestiame grosso-letame. Se una parte del concime proveniente dall’esercizio dell’azienda viene valorizzata fuori del raggio d’esercizio d’uso locale, l’effettivo massimo degli animali da reddito che possono essere tenuti è fissato in modo tale che sulla superficie utile, propria o affittata, possa essere valorizzata almeno la metà del concime proveniente dall’esercizio dell’azienda.[^15]
 
-<sup>5</sup> Le aziende che cedono concime devono registrare ogni fornitura nel sistema d’informazione di cui all’articolo 165*f* della legge del 29 aprile 1998[^12] sull’agricoltura.[^13]
+<sup>5</sup> Le aziende che cedono concime devono registrare ogni fornitura nel sistema d’informazione di cui all’articolo 165*f* della legge del 29 aprile 1998[^16] sull’agricoltura.[^17]
 
 <sup>6</sup> L’autorità cantonale riduce il numero di unità di bestiame grosso-letame ammesso per ettaro, qualora la capacità del suolo di sopportare aggravi inquinanti, l’altitudine o la situazione topografica lo richiedano.
 
@@ -185,9 +198,9 @@ Il Consiglio federale può prevedere eccezioni alle esigenze relative alla super
 
 <sup>8</sup> Un’unità di bestiame grosso-letame corrisponde alla quantità media annua di colaticcio e di letame prodotta da una vacca di 600 chilogrammi.
 
-###### Art. 15 Costruzione e controllo di impianti e installazioni[^14]
+###### Art. 15 Costruzione e controllo di impianti e installazioni[^18]
 
-<sup>1</sup> I detentori di impianti di evacuazione e di depurazione delle acque di scarico, di installazioni di deposito e di impianti per il trattamento tecnico di concime di fattoria e digestato liquido, come pure di sili per foraggi grezzi provvedono affinché la loro costruzione, il loro impiego, la loro manutenzione e la loro riparazione avvengano a regola d’arte.[^15] Il funzionamento degli impianti d’evacuazione e di depurazione delle acque di scarico, come pure degli impianti adibiti al trattamento di concimi, deve essere controllato periodicamente.
+<sup>1</sup> I detentori di impianti di evacuazione e di depurazione delle acque di scarico, di installazioni di deposito e di impianti per il trattamento tecnico di concime di fattoria e digestato liquido, come pure di sili per foraggi grezzi provvedono affinché la loro costruzione, il loro impiego, la loro manutenzione e la loro riparazione avvengano a regola d’arte.[^19] Il funzionamento degli impianti d’evacuazione e di depurazione delle acque di scarico, come pure degli impianti adibiti al trattamento di concimi, deve essere controllato periodicamente.
 
 <sup>2</sup> L’autorità cantonale assicura il controllo periodico degli impianti.
 
@@ -223,7 +236,7 @@ Il permesso di costruzione o di trasformazione di un edificio può essere conces
 
 <sup>1</sup> I Cantoni suddividono il loro territorio in settori di protezione delle acque a seconda dei pericoli che minacciano le acque superficiali e sotterranee. Il Consiglio federale emana le necessarie prescrizioni.
 
-<sup>2</sup> La costruzione e la modificazione di edifici e impianti come pure l’esecuzione di lavori di scavo, di sterro e simili nei settori particolarmente minacciati necessitano di un’autorizzazione cantonale qualora costituiscano un potenziale pericolo per le acque.[^16]
+<sup>2</sup> La costruzione e la modificazione di edifici e impianti come pure l’esecuzione di lavori di scavo, di sterro e simili nei settori particolarmente minacciati necessitano di un’autorizzazione cantonale qualora costituiscano un potenziale pericolo per le acque.[^20]
 
 ###### Art. 20 Zone di protezione delle acque sotterranee
 
@@ -245,7 +258,7 @@ Il proprietario di una captazione d’acqua sotterranea deve:
 
 ### Sezione 5: Esigenze concernenti i liquidi inquinanti
 
-###### Art. 22[^17] Esigenze generali
+###### Art. 22[^21] Esigenze generali
 
 <sup>1</sup> I detentori di impianti contenenti liquidi che costituiscono un pericolo per le acque devono provvedere affinché le opere e le apparecchiature necessarie alla protezione delle acque vengano realizzate e regolarmente controllate e che il loro esercizio e la loro manutenzione siano ineccepibili. Gli impianti di deposito che necessitano di un’autorizzazione (art. 19 cpv. 2) devono essere controllati almeno ogni dieci anni; a seconda del pericolo che costituiscono per le acque, il Consiglio federale stabilisce a quali intervalli altri impianti devono essere controllati.
 
@@ -261,7 +274,7 @@ Il proprietario di una captazione d’acqua sotterranea deve:
 
 <sup>7</sup> I capoversi 2–5 non si applicano agli impianti non pericolosi per le acque o con un esiguo potenziale di pericolo.
 
-###### Art. 23[^18]
+###### Art. 23[^22]
 
 ###### Art. 24 Caverne-serbatoio
 
@@ -271,13 +284,15 @@ I liquidi inquinanti non devono essere depositati in caverne-serbatoio, se risch
 
 Gli articoli 22 e 24 si applicano per analogia alle sostanze che, in contatto con liquidi, possono diventare liquidi inquinanti.
 
-###### Art. 26[^19]
+###### Art. 26[^23]
 
 ### Sezione 6: Sfruttamento del suolo e provvedimenti concernenti le acque
 
 ###### Art. 27 Sfruttamento del suolo
 
 <sup>1</sup> I suoli vanno sfruttati secondo lo stato della tecnica, evitando ogni effetto pregiudizievole per le acque, in particolare quelli causati dal convogliamento e dal dilavamento dei fertilizzanti e dei prodotti per il trattamento delle piante.
+
+<sup>1bis</sup> Nei settori di alimentazione di captazioni di acqua potabile possono essere impiegati soltanto prodotti fitosanitari il cui impiego non comporti nella falda freatica concentrazioni di principi attivi e prodotti di degradazione superiori a 0,1 µg/l.[^24]
 
 <sup>2</sup> Il Consiglio federale può emanare le prescrizioni necessarie.
 
@@ -342,9 +357,9 @@ Se non possono essere presi altri provvedimenti, i deflussi residuali calcolati 
 
 I Cantoni possono autorizzare deflussi minimi inferiori:
 
-- a.[^20] se la portata Q<sub>347</sub> del corso d’acqua è inferiore a 50 l/s, su un tratto di 1000 m a valle del punto di prelievo di un corso d’acqua che si trovi a un’altitudine superiore a 1700 m o di un corso d’acqua non piscicolo che si trovi a un’altitudine compresa tra 1500 e 1700 m;
+- a.[^25] se la portata Q<sub>347</sub> del corso d’acqua è inferiore a 50 l/s, su un tratto di 1000 m a valle del punto di prelievo di un corso d’acqua che si trovi a un’altitudine superiore a 1700 m o di un corso d’acqua non piscicolo che si trovi a un’altitudine compresa tra 1500 e 1700 m;
 - b. nel caso di prelievi da acque non piscicole, fino ad un deflusso residuale corrispondente al 35 per cento della portata Q<sub>347</sub>;
-- b<sup>bis</sup>.[^21] in tratti di corsi d’acqua con un esiguo potenziale ecologico, su un tratto di 1000 m a valle del punto di prelievo, purché le funzioni naturali del corso d’acqua non siano sensibilmente pregiudicate
+- b<sup>bis</sup>.[^26] in tratti di corsi d’acqua con un esiguo potenziale ecologico, su un tratto di 1000 m a valle del punto di prelievo, purché le funzioni naturali del corso d’acqua non siano sensibilmente pregiudicate
 - c. nell’ambito di una pianificazione per la protezione e l’utilizzazione del territorio di una regione limitata e topograficamente coerente, a condizione di una corrispettiva compensazione con provvedimenti adeguati, come la rinuncia ad un altro prelievo d’acqua nella stessa regione. La pianificazione surriferita dev’essere sottoposta al Consiglio federale per approvazione;
 - d. in casi di emergenza, per prelievi limitati nel tempo e destinati in particolare all’approvvigionamento con acqua potabile, allo spegnimento di incendi o all’irrigazione agricola.
 
@@ -396,9 +411,9 @@ Quando prelievi effettuati da laghi o da falde freatiche influiscono sensibilmen
 
 <sup>2</sup> Se fornisce la prova che il deflusso effettivo è temporaneamente inferiore alla portata di dotazione fissata, deve restituire, durante tale periodo, solo una quantità d’acqua pari al deflusso effettivo.
 
-## Capitolo 3: Prevenzione e rimozione di altri effetti pregiudizievoli alle acque[^22]
+## Capitolo 3: Prevenzione e rimozione di altri effetti pregiudizievoli alle acque[^27]
 
-###### Art. 36a[^23] Spazio riservato alle acque
+###### Art. 36a[^28] Spazio riservato alle acque
 
 <sup>1</sup>
 
@@ -410,7 +425,7 @@ Previa consultazione degli ambienti interessati, i Cantoni determinano lo spazio
 
 <sup>2</sup> Il Consiglio federale disciplina i dettagli.
 
-<sup>3</sup> I Cantoni provvedono affinché lo spazio riservato alle acque sia preso in considerazione nei piani direttori e di utilizzazione e sia sistemato e sfruttato in modo estensivo. Lo spazio riservato alle acque non è considerato superficie per l’avvicendamento delle colture. La perdita di superfici per l’avvicendamento delle colture va compensata secondo quanto previsto nei piani settoriali della Confederazione di cui all’articolo 13 della legge del 22 giugno 1979[^24] sulla pianificazione del territorio.
+<sup>3</sup> I Cantoni provvedono affinché lo spazio riservato alle acque sia preso in considerazione nei piani direttori e di utilizzazione e sia sistemato e sfruttato in modo estensivo. Lo spazio riservato alle acque non è considerato superficie per l’avvicendamento delle colture. La perdita di superfici per l’avvicendamento delle colture va compensata secondo quanto previsto nei piani settoriali della Confederazione di cui all’articolo 13 della legge del 22 giugno 1979[^29] sulla pianificazione del territorio.
 
 ###### Art. 37 Arginatura e correzione dei corsi d’acqua
 
@@ -418,14 +433,14 @@ Previa consultazione degli ambienti interessati, i Cantoni determinano lo spazio
 
 I corsi d’acqua possono essere arginati o corretti solo se:
 
-- a.[^25] la protezione dell’uomo o di beni materiali importanti lo esige (art. 3 cpv. 2 della LF del 21 giu. 1991[^26] sulla sistemazione dei corsi d’acqua);
+- a.[^30] la protezione dell’uomo o di beni materiali importanti lo esige (art. 3 cpv. 2 della LF del 21 giu. 1991[^31] sulla sistemazione dei corsi d’acqua);
 - b. l’arginatura o la correzione è necessaria per rendere navigabile o per sfruttare nel pubblico interesse le forze idriche;
-- b<sup>bis</sup>.[^27] l’arginatura o la correzione è necessaria per realizzare una discarica che può essere ubicata soltanto nel luogo previsto e nella quale viene depositato esclusivamente materiale di scavo e di sgombero non inquinato;
+- b<sup>bis</sup>.[^32] l’arginatura o la correzione è necessaria per realizzare una discarica che può essere ubicata soltanto nel luogo previsto e nella quale viene depositato esclusivamente materiale di scavo e di sgombero non inquinato;
 - c. in tal modo si migliora ai sensi della presente legge un corso d’acqua già arginato o corretto.
 
 <sup>2</sup>
 
-Nell’ambito dell’arginatura o correzione, il tracciato naturale del corso d’acqua dev’essere per quanto possibile rispettato o ricostituito. Il corso d’acqua e lo spazio riservato alle acque devono essere sistemati in modo da:[^28]
+Nell’ambito dell’arginatura o correzione, il tracciato naturale del corso d’acqua dev’essere per quanto possibile rispettato o ricostituito. Il corso d’acqua e lo spazio riservato alle acque devono essere sistemati in modo da:[^33]
 
 - a. poter servire da biotopo ad una fauna e ad una flora diversificate;
 - b. conservare in larga misura le interazioni fra le acque superficiali e quelle sotterranee;
@@ -449,11 +464,11 @@ L’autorità può autorizzare deroghe per:
 - d. i piccoli canali artificiali di drenaggio con deflusso non permanente;
 - e. il rifacimento di coperture o messe in galleria esistenti, sempreché non sia possibile ripristinare lo scorrimento a cielo aperto o qualora ne derivi un importante pregiudizio per l’agricoltura.
 
-###### Art. 38a[^29] Rivitalizzazione delle acque
+###### Art. 38a[^34] Rivitalizzazione delle acque
 
 <sup>1</sup> I Cantoni provvedono alla rivitalizzazione delle acque. Tengono conto dei benefici della stessa per la natura e il paesaggio, nonché delle sue conseguenze economiche.
 
-<sup>2</sup> I Cantoni pianificano le rivitalizzazioni e ne stabiliscono lo scadenzario. Provvedono affinché tale pianificazione sia presa in considerazione nei piani direttori e di utilizzazione. La perdita di superfici per l’avvicendamento delle colture va compensata secondo quanto previsto nei piani settoriali della Confederazione di cui all’articolo 13 della legge del 22 giugno 1979[^30] sulla pianificazione del territorio.
+<sup>2</sup> I Cantoni pianificano le rivitalizzazioni e ne stabiliscono lo scadenzario. Provvedono affinché tale pianificazione sia presa in considerazione nei piani direttori e di utilizzazione. La perdita di superfici per l’avvicendamento delle colture va compensata secondo quanto previsto nei piani settoriali della Confederazione di cui all’articolo 13 della legge del 22 giugno 1979[^35] sulla pianificazione del territorio.
 
 ###### Art. 39 Introduzione di sostanze solide nei laghi
 
@@ -468,7 +483,7 @@ L’autorità cantonale può autorizzare il riporto:
 
 <sup>3</sup> I riporti devono essere sistemati nel modo più naturale possibile e la vegetazione ripuale distrutta deve essere sostituita.
 
-###### Art. 39a[^31] Deflussi discontinui
+###### Art. 39a[^36] Deflussi discontinui
 
 <sup>1</sup> I detentori di centrali idroelettriche prendono misure di natura edile atte a prevenire o a eliminare le variazioni repentine e artificiali del deflusso di un corso d’acqua che arrecano sensibile pregiudizio alla fauna e alla flora indigene nonché ai loro biotopi. Su domanda del detentore di una centrale idroelettrica, l’autorità può ordinare misure di esercizio in luogo di misure di natura edile.
 
@@ -520,7 +535,7 @@ Le misure sono definite in base ai seguenti criteri:
 
 <sup>6</sup> Il drenaggio di una regione, qualora comporti su una grande area l’abbassamento del livello della falda freatica, è autorizzato soltanto se costituisce il solo mezzo per garantire lo sfruttamento agricolo.
 
-###### Art. 43a[^32] Bilancio in materiale detritico
+###### Art. 43a[^37] Bilancio in materiale detritico
 
 <sup>1</sup> Il bilancio in materiale detritico di un corso d’acqua non può essere modificato da impianti al punto da arrecare sensibile pregiudizio alla fauna e alla flora indigene, ai loro biotopi, al regime delle acque sotterranee e alla protezione contro le piene. I detentori degli impianti prendono le misure del caso.
 
@@ -550,7 +565,7 @@ L’autorizzazione non può essere concessa se i lavori sono eseguiti:
 
 <sup>3</sup> Se la falda, per quantità e qualità dell’acqua, si presta alla captazione, l’estrazione può essere autorizzata al di sopra del suo livello, sempreché uno strato protettivo di materiale sia mantenuto al di sopra del livello massimo cui la falda può giungere. Lo spessore dello strato è calcolato secondo le condizioni locali.
 
-# Titolo terzo: Esecuzione, studi di base, finanziamento, promovimento e procedura[^33]
+# Titolo terzo: Esecuzione, studi di base, finanziamento, promovimento e procedura[^38]
 
 ## Capitolo 1: Esecuzione
 
@@ -578,11 +593,11 @@ Il Consiglio federale disciplina il coordinamento:
 
 <sup>1</sup> Il Consiglio federale emana le prescrizioni esecutive.
 
-<sup>2</sup> …[^34]
+<sup>2</sup> …[^39]
 
-###### Art. 48[^35] Competenza esecutiva della Confederazione
+###### Art. 48[^40] Competenza esecutiva della Confederazione
 
-<sup>1</sup> L’autorità federale che esegue un’altra legge federale o un trattato internazionale è competente, nell’adempimento del suo compito, anche per l’esecuzione della presente legge. Prima di decidere consulta i Cantoni interessati. L’Ufficio federale dell’ambiente (Ufficio federale)[^36] e gli altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^37] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> L’autorità federale che esegue un’altra legge federale o un trattato internazionale è competente, nell’adempimento del suo compito, anche per l’esecuzione della presente legge. Prima di decidere consulta i Cantoni interessati. L’Ufficio federale dell’ambiente (Ufficio federale)[^41] e gli altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^42] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> Se per determinati compiti la procedura di cui al capoverso 1 è inadeguata, il Consiglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.
 
@@ -600,7 +615,7 @@ Il Consiglio federale disciplina il coordinamento:
 
 <sup>3</sup> La Confederazione e i Cantoni possono, per compiti d’esecuzione, in particolare per il controllo e la sorveglianza, far capo a corporazioni di diritto pubblico e a privati.
 
-###### Art. 50[^38] Informazione e consulenza
+###### Art. 50[^43] Informazione e consulenza
 
 <sup>1</sup>
 
@@ -623,11 +638,11 @@ I Cantoni provvedono affinché sia assicurata una consulenza per l’esecuzione 
 
 <sup>2</sup> Le persone incaricate dell’esecuzione della presente legge, gli esperti e i membri di commissioni e comitati tecnici sono tenuti al segreto d’ufficio.
 
-<sup>3</sup> …[^39]
+<sup>3</sup> …[^44]
 
 ###### Art. 53 Misure coattive
 
-Le autorità possono imporre coattivamente l’esecuzione dei provvedimenti da loro ordinati. Qualora la legislazione cantonale non preveda prescrizioni in materia, o non preveda prescrizioni più severe, nella procedura cantonale è applicabile l’articolo 41 della legge federale del 20 dicembre 1968[^40] sulla procedura amministrativa.
+Le autorità possono imporre coattivamente l’esecuzione dei provvedimenti da loro ordinati. Qualora la legislazione cantonale non preveda prescrizioni in materia, o non preveda prescrizioni più severe, nella procedura cantonale è applicabile l’articolo 41 della legge federale del 20 dicembre 1968[^45] sulla procedura amministrativa.
 
 ###### Art. 54 Costo delle misure di prevenzione e di riparazione dei danni
 
@@ -680,9 +695,9 @@ In mancanza di misurazioni sufficienti, la portata Q<sub>347</sub> è determinat
 
 Prima di autorizzare qualsiasi intervento con effetti sulle acque in prossimità di una stazione per rilevamenti idrologici o d’altra natura, l’autorità informa i servizi responsabili della stazione.
 
-## Capitolo 3:[^41] Finanziamento
+## Capitolo 3:[^46] Finanziamento
 
-###### Art. 60a Tasse cantonali sulle acque di scarico[^42]
+###### Art. 60a Tasse cantonali sulle acque di scarico[^47]
 
 <sup>1</sup>
 
@@ -699,7 +714,7 @@ I Cantoni provvedono affinché i costi di costruzione, esercizio, manutenzione, 
 
 <sup>4</sup> Le basi per il calcolo delle tasse sono a disposizione del pubblico.
 
-###### Art. 60b[^43] Tassa federale sulle acque di scarico
+###### Art. 60b[^48] Tassa federale sulle acque di scarico
 
 <sup>1</sup> La Confederazione riscuote dai detentori di stazioni centrali di depurazione delle acque di scarico una tassa per finanziare l’indennità per le misure destinate a eliminare le sostanze organiche in tracce di cui all’articolo 61*a*, comprese le spese di esecuzione della Confederazione.
 
@@ -711,9 +726,9 @@ I Cantoni provvedono affinché i costi di costruzione, esercizio, manutenzione, 
 
 <sup>5</sup> I detentori delle stazioni accollano la tassa a chi ha reso necessarie le misure.
 
-## Capitolo 4:[^44]<sup></sup> Promovimento
+## Capitolo 4:[^49]<sup></sup> Promovimento
 
-###### Art. 61[^45] Eliminazione dell’azoto negli impianti per le acque di scarico[^46]
+###### Art. 61[^50] Eliminazione dell’azoto negli impianti per le acque di scarico[^51]
 
 <sup>1</sup>
 
@@ -724,7 +739,7 @@ Entro i limiti dei crediti stanziati e sulla base di accordi di programma, la Co
 
 <sup>2</sup> Le indennità sono stabilite in funzione della quantità di azoto eliminato mediante i provvedimenti di cui al capoverso 1.
 
-###### Art. 61a[^47] Eliminazione delle sostanze organiche in tracce negli impianti per le acque di scarico
+###### Art. 61a[^52] Eliminazione delle sostanze organiche in tracce negli impianti per le acque di scarico
 
 <sup>1</sup>
 
@@ -737,7 +752,7 @@ Entro i limiti dei crediti stanziati e dei mezzi disponibili, la Confederazione 
 
 <sup>3</sup> Le indennità ammontano al 75 per cento dei costi computabili.
 
-###### Art. 62[^48] Impianti per i rifiuti
+###### Art. 62[^53] Impianti per i rifiuti
 
 <sup>1</sup> Entro i limiti dei crediti stanziati, la Confederazione assegna ai Cantoni indennità per la costruzione e l’acquisto di impianti, installazioni e apparecchiature destinati allo smaltimento di rifiuti speciali qualora tali infrastrutture siano d’interesse nazionale.
 
@@ -750,18 +765,18 @@ Il diritto alle indennità federali secondo il capoverso 2 permane se:
 - a. la decisione di prima istanza relativa alla realizzazione di un impianto è stata presa entro il termine prorogato;
 - b. per ragioni tecniche che non possono essere imputate al Cantone, dev’essere autorizzato un nuovo impianto;
 - c. la nuova decisione di prima istanza è presa prima del 1° novembre 2005; e
-- d. la costruzione inizia prima del 1° novembre 2006.[^49]
+- d. la costruzione inizia prima del 1° novembre 2006.[^54]
 
-<sup>3</sup> …[^50]
+<sup>3</sup> …[^55]
 
 <sup>4</sup>
 
 Le indennità ammontano:
 
 - a. al 25 per cento dei costi computabili per gli impianti, le installazioni e le apparecchiature giusta i capoversi 1 e 2;
-- b.[^51] …
+- b.[^56] …
 
-###### Art. 62a[^52] Provvedimenti presi dall’agricoltura
+###### Art. 62a[^57] Provvedimenti presi dall’agricoltura
 
 <sup>1</sup>
 
@@ -771,13 +786,13 @@ Entro i limiti dei crediti stanziati, la Confederazione assegna indennità per p
 - b. il Cantone interessato ha designato le zone in cui sono necessari i provvedimenti e ha armonizzato i provvedimenti previsti;
 - c. i provvedimenti non sono economicamente sostenibili.
 
-<sup>2</sup> Le indennità sono stabilite in funzione delle proprietà e della quantità di sostanze di cui si previene il convogliamento e il dilavamento, nonché dei costi dei provvedimenti che non sono indennizzati mediante i contributi secondo la legge del 29 aprile 1998[^53] sull’agricoltura o secondo la legge federale del 1° luglio 1966[^54] sulla protezione della natura e del paesaggio.[^55]
+<sup>2</sup> Le indennità sono stabilite in funzione delle proprietà e della quantità di sostanze di cui si previene il convogliamento e il dilavamento, nonché dei costi dei provvedimenti che non sono indennizzati mediante i contributi secondo la legge del 29 aprile 1998[^58] sull’agricoltura o secondo la legge federale del 1° luglio 1966[^59] sulla protezione della natura e del paesaggio.[^60]
 
-<sup>3</sup> …[^56]
+<sup>3</sup> …[^61]
 
-<sup>4</sup> L’Ufficio federale dell’agricoltura accorda le indennità come contributi globali sulla base di accordi di programma conclusi con i Cantoni per ogni zona in cui sono necessari provvedimenti. Per valutare se i programmi previsti assicurano un’adeguata protezione delle acque, consulta l’Ufficio federale. I Cantoni attribuiscono le indennità ai singoli aventi diritto.[^57]
+<sup>4</sup> L’Ufficio federale dell’agricoltura accorda le indennità come contributi globali sulla base di accordi di programma conclusi con i Cantoni per ogni zona in cui sono necessari provvedimenti. Per valutare se i programmi previsti assicurano un’adeguata protezione delle acque, consulta l’Ufficio federale. I Cantoni attribuiscono le indennità ai singoli aventi diritto.[^62]
 
-###### Art. 62b[^58] Rivitalizzazione delle acque
+###### Art. 62b[^63] Rivitalizzazione delle acque
 
 <sup>1</sup> Entro i limiti dei crediti stanziati e sulla base di accordi di programma, la Confederazione accorda ai Cantoni, sotto forma di contributi globali, indennità per la pianificazione e l’attuazione di misure di rivitalizzazione delle acque.
 
@@ -787,42 +802,42 @@ Entro i limiti dei crediti stanziati, la Confederazione assegna indennità per p
 
 <sup>4</sup> Non sono versati contributi per lo smantellamento di impianti al quale il detentore è tenuto a procedere.
 
-<sup>5</sup> Chi sfrutta lo spazio riservato alle acque è indennizzato secondo la legge del 29 aprile 1998[^59] sull’agricoltura per lo sfruttamento estensivo delle proprie superfici. Il preventivo agricolo e il relativo limite di spesa sono aumentati a tal fine.
+<sup>5</sup> Chi sfrutta lo spazio riservato alle acque è indennizzato secondo la legge del 29 aprile 1998[^64] sull’agricoltura per lo sfruttamento estensivo delle proprie superfici. Il preventivo agricolo e il relativo limite di spesa sono aumentati a tal fine.
 
-###### Art. 62c[^60] Pianificazione del risanamento dei deflussi discontinui e del bilancio in materiale detritico
+###### Art. 62c[^65] Pianificazione del risanamento dei deflussi discontinui e del bilancio in materiale detritico
 
 <sup>1</sup> Entro i limiti dei crediti stanziati, la Confederazione accorda ai Cantoni indennità per la pianificazione di cui all’articolo 83*b*, sempreché quest’ultima le sia presentata entro il 31 dicembre 2014.
 
 <sup>2</sup> Le indennità ammontano al 35 per cento dei costi computabili.
 
-###### Art. 63[^61] Condizioni generali per la concessione di indennità
+###### Art. 63[^66] Condizioni generali per la concessione di indennità
 
 Le indennità sono assegnate soltanto se la soluzione prevista risponde a una pianificazione efficace, garantisce una protezione adeguata delle acque, è conforme allo stato della tecnica ed è economica.
 
 ###### Art. 64 Studi di base, formazione e informazione
 
-<sup>1</sup> Entro i limiti dei crediti stanziati, la Confederazione può assegnare ai Cantoni indennità per ricerche sulle cause della insufficiente qualità di acque importanti, al fine di stabilire le misure di risanamento necessarie.[^62]
+<sup>1</sup> Entro i limiti dei crediti stanziati, la Confederazione può assegnare ai Cantoni indennità per ricerche sulle cause della insufficiente qualità di acque importanti, al fine di stabilire le misure di risanamento necessarie.[^67]
 
-<sup>2</sup> Essa può assegnare aiuti finanziari per la formazione e per la formazione continua di personale specializzato e per l’informazione della popolazione.[^63]
+<sup>2</sup> Essa può assegnare aiuti finanziari per la formazione e per la formazione continua di personale specializzato e per l’informazione della popolazione.[^68]
 
 <sup>3</sup>
 
 Entro i limiti dei crediti stanziati, essa può sostenere mediante indennità e lavori condotti per proprio conto la compilazione di inventari cantonali degli impianti per l’approvvigionamento in acqua, nonché delle falde freatiche, purché:
 
 - a. gli inventari siano allestiti conformemente alle direttive federali; e
-- b. le domande siano presentate prima del 1° novembre 2010.[^64]
+- b. le domande siano presentate prima del 1° novembre 2010.[^69]
 
-<sup>4</sup> Le prestazioni della Confederazione ammontano al massimo al 40 per cento dei costi.[^65]
+<sup>4</sup> Le prestazioni della Confederazione ammontano al massimo al 40 per cento dei costi.[^70]
 
-###### Art. 64a[^66] Garanzia contro i rischi
+###### Art. 64a[^71] Garanzia contro i rischi
 
 La Confederazione può assumere una garanzia contro i rischi per gli impianti, le installazioni e le apparecchiature promettenti e innovativi. La garanzia non deve superare il 60 per cento dei costi computabili.
 
-###### Art. 65[^67] Finanziamento
+###### Art. 65[^72] Finanziamento
 
-<sup>1</sup> L’Assemblea federale stanzia mediante decreto federale semplice un credito d’impegno[^68] limitato nel tempo per l’assegnazione dei contributi.[^69]
+<sup>1</sup> L’Assemblea federale stanzia mediante decreto federale semplice un credito d’impegno[^73] limitato nel tempo per l’assegnazione dei contributi.[^74]
 
-<sup>2</sup> Essa stanzia di volta in volta per quattro anni, con decreto federale semplice, i mezzi destinati al pagamento delle indennità per le quali è stata assegnata una prestazione di massima in applicazione dell’articolo 13 capoverso 6 della legge del 5 ottobre 1990<sup>©RS_616.1_i®</sup>[^70] sui sussidi.
+<sup>2</sup> Essa stanzia di volta in volta per quattro anni, con decreto federale semplice, i mezzi destinati al pagamento delle indennità per le quali è stata assegnata una prestazione di massima in applicazione dell’articolo 13 capoverso 6 della legge del 5 ottobre 1990<sup>©RS_616.1_i®</sup>[^75] sui sussidi.
 
 <sup>3</sup> Essa stanzia un credito d’impegno pluriennale fino a concorrenza del quale la Confederazione può assumere garanzie contro i rischi giusta l’articolo 64*a.*
 
@@ -830,37 +845,37 @@ La Confederazione può assumere una garanzia contro i rischi per gli impianti, l
 
 <sup>1</sup> Le prestazioni federali indebitamente ottenute devono essere restituite. Ciò vale anche se un impianto o un’installazione viene distolto dal suo scopo.
 
-<sup>2</sup> Il diritto della Confederazione alla restituzione si prescrive in tre anni dal giorno in cui essa ne ha avuto conoscenza, ma in ogni caso in dieci anni dal giorno in cui è sorto.[^71]
+<sup>2</sup> Il diritto della Confederazione alla restituzione si prescrive in tre anni dal giorno in cui essa ne ha avuto conoscenza, ma in ogni caso in dieci anni dal giorno in cui è sorto.[^76]
 
-<sup>3</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^72]
+<sup>3</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^77]
 
-## Capitolo 5:[^73] Procedura
+## Capitolo 5:[^78] Procedura
 
-###### Art. 67[^74] Rimedi giuridici
+###### Art. 67[^79] Rimedi giuridici
 
 La procedura di ricorso è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
-###### Art. 67a[^75] Diritto di ricorso delle autorità
+###### Art. 67a[^80] Diritto di ricorso delle autorità
 
 <sup>1</sup> L’Ufficio federale può impugnare le decisioni delle autorità cantonali in applicazione della presente legge e delle sue disposizioni d’esecuzione con i rimedi giuridici del diritto federale e del diritto cantonale.
 
-<sup>2</sup> …[^76]
+<sup>2</sup> …[^81]
 
-###### Art. 68[^77] Ricomposizione particellare, espropriazione e possesso
+###### Art. 68[^82] Ricomposizione particellare, espropriazione e possesso
 
 <sup>1</sup> Se l’esecuzione della presente legge lo esige, i Cantoni possono ordinare ricomposizioni particellari, sempreché un acquisto a trattative private non entri in linea di conto. La Confederazione e i Cantoni possono acquistare i diritti necessari mediante espropriazione. Possono delegare tale facoltà a terzi.
 
 <sup>2</sup> La procedura d’espropriazione è applicabile soltanto se sono falliti i tentativi di acquistare i diritti necessari mediante trattative private o ricomposizione particellare.
 
-<sup>3</sup> Nelle loro prescrizioni esecutive, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^78] sull’espropriazione. Essi prevedono che il governo cantonale decida sulle opposizioni rimaste controverse.[^79]
+<sup>3</sup> Nelle loro prescrizioni esecutive, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^83] sull’espropriazione. Essi prevedono che il governo cantonale decida sulle opposizioni rimaste controverse.[^84]
 
 <sup>4</sup> La legislazione federale sull’espropriazione è applicabile alle opere situate sul territorio di più Cantoni. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni decide sulle espropriazioni.
 
-<sup>5</sup> Le superfici sfruttate dello spazio riservato alle acque restano per quanto possibile in possesso degli agricoltori. Sono considerate superfici per la promozione della biodiversità.[^80]
+<sup>5</sup> Le superfici sfruttate dello spazio riservato alle acque restano per quanto possibile in possesso degli agricoltori. Sono considerate superfici per la promozione della biodiversità.[^85]
 
 # Titolo quarto: …
 
-###### Art. 69[^81]
+###### Art. 69[^86]
 
 # Titolo quinto: Disposizioni penali
 
@@ -868,7 +883,7 @@ La procedura di ricorso è retta dalle disposizioni generali sull’amministrazi
 
 <sup>1</sup>
 
-È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:[^82]
+È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:[^87]
 
 - a. illecitamente, direttamente o indirettamente, introduce nelle acque, lascia infiltrare oppure deposita o spande fuori dalle acque sostanze atte a inquinarle e con ciò provoca un pericolo d’inquinamento delle acque (art. 6);
 - b. come detentore di impianti contenenti liquidi inquinanti, omette di prendere le misure di natura edile e di predisporre le apparecchiature necessarie secondo la presente legge, o non provvede alla loro manutenzione e con ciò inquina le acque o fa insorgere un pericolo di inquinamento (art. 22);
@@ -878,13 +893,13 @@ La procedura di ricorso è retta dalle disposizioni generali sull’amministrazi
 - f. senza esserne autorizzato dall’autorità cantonale o contrariamente alle condizioni fissate nell’autorizzazione, introduce sostanze solide in un lago (art. 39 cpv. 2);
 - g. senza esserne autorizzato dall’autorità cantonale o contrariamente alle condizioni fissate nell’autorizzazione, estrae ghiaia, sabbia o altro materiale, o intraprende lavori di scavo a tale scopo (art. 44).
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^83]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^88]
 
 ###### Art. 71 Contravvenzioni
 
 <sup>1</sup>
 
-È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente:[^84]
+È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente:[^89]
 
 - a. contravviene altrimenti alla presente legge;
 - b. contravviene a una singola decisione comunicatagli sotto comminatoria delle pene previste nel presente articolo.
@@ -893,15 +908,15 @@ La procedura di ricorso è retta dalle disposizioni generali sull’amministrazi
 
 <sup>3</sup> La complicità è punibile.
 
-<sup>4</sup> …[^85]
+<sup>4</sup> …[^90]
 
 ###### Art. 72 Applicazione del Codice penale svizzero
 
-Se un’infrazione alla presente legge adempie contemporaneamente la fattispecie dell’articolo 234 del Codice penale svizzero[^86], soltanto quest’ultima disposizione è applicabile. Del rimanente, le disposizioni penali della presente legge si applicano accanto a quelle del Codice penale svizzero.
+Se un’infrazione alla presente legge adempie contemporaneamente la fattispecie dell’articolo 234 del Codice penale svizzero[^91], soltanto quest’ultima disposizione è applicabile. Del rimanente, le disposizioni penali della presente legge si applicano accanto a quelle del Codice penale svizzero.
 
 ###### Art. 73 Applicazione del diritto penale amministrativo
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^87] sul diritto penale amministrativo sono applicabili per analogia ai reati secondo la presente legge.
+Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^92] sul diritto penale amministrativo sono applicabili per analogia ai reati secondo la presente legge.
 
 # Titolo sesto: Disposizioni finali
 
@@ -909,17 +924,17 @@ Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^87] sul diritto penal
 
 ###### Art. 74 Abrogazione della legge contro l’inquinamento delle acque
 
-La legge federale dell’8 ottobre 1971[^88] contro l’inquinamento delle acque è abrogata.
+La legge federale dell’8 ottobre 1971[^93] contro l’inquinamento delle acque è abrogata.
 
 ###### Art. 75 Modifica di leggi federali
 
-…[^89]
+…[^94]
 
 ## Capitolo 2: Disposizioni transitorie
 
 ### Sezione 1: Eliminazione delle acque di scarico non inquinate impianti per il deposito di concime di fattoria e detriti fluttuanti presso impianti di ritenuta
 
-###### Art. 76[^90] Eliminazione delle acque di scarico non inquinate
+###### Art. 76[^95] Eliminazione delle acque di scarico non inquinate
 
 I Cantoni provvedono affinché, entro 15 anni a contare dall’entrata in vigore dalla presente legge, non pervengano più in stazioni di depurazione acque di scarico non inquinate con afflusso permanente (art. 12 cpv. 3) che ne pregiudicano l’efficacia.
 
@@ -927,7 +942,7 @@ I Cantoni provvedono affinché, entro 15 anni a contare dall’entrata in vigore
 
 I Cantoni stabiliscono il termine per l’adattamento della capacità degli impianti di deposito di concime di fattoria tenendo conto dell’urgenza di ogni singolo caso. Essi vegliano affinché tutti gli impianti di deposito siano risanati entro 15 anni a contare dall’entrata in vigore della presente legge.
 
-###### Art. 78 e 79[^91]
+###### Art. 78 e 79[^96]
 
 ### Sezione 2: Prelievi di acqua
 
@@ -935,15 +950,15 @@ I Cantoni stabiliscono il termine per l’adattamento della capacità degli impi
 
 <sup>1</sup> Qualora un corso d’acqua sia sensibilmente influenzato da prelievi, il suo corso a valle deve essere risanato, conformemente alle prescrizioni dell’autorità, nella misura in cui non si arrechi ai diritti esistenti di sfruttamento delle acque un pregiudizio tale da giustificare il versamento di un’indennità.
 
-<sup>2</sup> L’autorità ordina misure di risanamento supplementari per i corsi d’acqua che attraversano paesaggi o biotopi inclusi in un inventario nazionale o cantonale, ovvero qualora altri interessi pubblici preponderanti lo esigano. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 1930[^92] sull’espropriazione.
+<sup>2</sup> L’autorità ordina misure di risanamento supplementari per i corsi d’acqua che attraversano paesaggi o biotopi inclusi in un inventario nazionale o cantonale, ovvero qualora altri interessi pubblici preponderanti lo esigano. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 1930[^97] sull’espropriazione.
 
-<sup>3</sup> Qualora la disposizione di misure di risanamento supplementari nelle zone inventariate secondo il capoverso 2 concerna piccole centrali idroelettriche, o altri impianti situati lungo corsi d’acqua, che presentano un valore sotto il profilo della protezione dei monumenti, l’autorità pondera gli interessi della protezione dei monumenti e quelli della protezione delle zone inventariate.[^93]
+<sup>3</sup> Qualora la disposizione di misure di risanamento supplementari nelle zone inventariate secondo il capoverso 2 concerna piccole centrali idroelettriche, o altri impianti situati lungo corsi d’acqua, che presentano un valore sotto il profilo della protezione dei monumenti, l’autorità pondera gli interessi della protezione dei monumenti e quelli della protezione delle zone inventariate.[^98]
 
 ###### Art. 81 Termini per il risanamento
 
 <sup>1</sup> L’autorità stabilisce i termini per l’attuazione delle misure di risanamento tenuto conto dell’urgenza di ogni singolo caso.
 
-<sup>2</sup> Essa provvede affinché le misure di risanamento siano concluse entro la fine del 2012.[^94]
+<sup>2</sup> Essa provvede affinché le misure di risanamento siano concluse entro la fine del 2012.[^99]
 
 ###### Art. 82 Criteri per il risanamento
 
@@ -964,11 +979,11 @@ I Cantoni compilano l’inventario dei prelievi d’acqua esistenti definiti nel
 
 <sup>1</sup> Per i progetti di prelievo per cui la concessione è stata rilasciata prima dell’entrata in vigore della presente legge, la protezione delle acque a valle deve essere garantita da provvedimenti secondo la presente legge, nella misura in cui non si arrechi ai diritti esistenti di sfruttamento delle acque un pregiudizio tale da giustificare il versamento di un’indennità. Le misure giusta l’articolo 31 non danno luogo ad indennizzo, sempreché la concessione sia stata accordata dopo il 1° giugno 1987.
 
-<sup>2</sup> Se interessi pubblici preponderanti esigono una protezione supplementare, l’autorità ordina le misure necessarie secondo la presente legge. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 1930[^95] sull’espropriazione.
+<sup>2</sup> Se interessi pubblici preponderanti esigono una protezione supplementare, l’autorità ordina le misure necessarie secondo la presente legge. La procedura di accertamento dell’obbligo di indennizzo e la determinazione dell’ammontare dell’indennizzo sono disciplinati dalla legge federale del 20 giugno 1930[^100] sull’espropriazione.
 
 <sup>3</sup> L’autorità ordina le misure al più tardi prima dell’inizio dei lavori di costruzione degli impianti destinati al prelievo d’acqua.
 
-### Sezione 2<sup>bis</sup>:[^96] Deflussi discontinui e bilancio in materiale detritico
+### Sezione 2<sup>bis</sup>:[^101] Deflussi discontinui e bilancio in materiale detritico
 
 ###### Art. 83a Misure di risanamento
 
@@ -976,7 +991,7 @@ I detentori delle centrali idroelettriche esistenti e degli altri impianti esist
 
 ###### Art. 83b Pianificazione e rapporto
 
-<sup>1</sup> I Cantoni pianificano le misure di cui all’articolo 83*a* e stabiliscono i termini per la loro attuazione. Tale pianificazione comprende anche i provvedimenti che i detentori di centrali idroelettriche devono prendere in virtù dell’articolo 10 della legge federale del 21 giugno 1991[^97] sulla pesca.
+<sup>1</sup> I Cantoni pianificano le misure di cui all’articolo 83*a* e stabiliscono i termini per la loro attuazione. Tale pianificazione comprende anche i provvedimenti che i detentori di centrali idroelettriche devono prendere in virtù dell’articolo 10 della legge federale del 21 giugno 1991[^102] sulla pesca.
 
 <sup>2</sup> I Cantoni presentano la pianificazione alla Confederazione entro il 31 dicembre 2014.
 
@@ -984,7 +999,7 @@ I detentori delle centrali idroelettriche esistenti e degli altri impianti esist
 
 ### Sezione 3: ...
 
-###### Art. 84[^98]
+###### Art. 84[^103]
 
 ## Capitolo 3: Referendum e entrata in vigore
 
@@ -994,13 +1009,13 @@ I detentori delle centrali idroelettriche esistenti e degli altri impianti esist
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° novembre 1992[^99]
+Data dell’entrata in vigore: 1° novembre 1992[^104]
 
-# Disposizioni finali della modifica del 20 giugno 1997[^100]
+# Disposizioni finali della modifica del 20 giugno 1997[^105]
 
-<sup>1</sup> Le domande di indennità giusta l’articolo 61 capoverso 2 lettere a, b, c, e ed f della legge sulla protezione delle acque nella versione del 24 gennaio 1991<sup>©RU_1992_18®</sup>[^101] sono decise secondo questo diritto se sono presentate prima del 1° gennaio 1995. Al posto della condizione ivi contenuta, secondo la quale i lavori di costruzione dovevano incominciare entro cinque anni dall’entrata in vigore della legge, subentra la condizione secondo cui la decisione di prima istanza sulla costruzione dell’impianto deve essere presa prima del 1° novembre 1997.
+<sup>1</sup> Le domande di indennità giusta l’articolo 61 capoverso 2 lettere a, b, c, e ed f della legge sulla protezione delle acque nella versione del 24 gennaio 1991<sup>©RU_1992_18®</sup>[^106] sono decise secondo questo diritto se sono presentate prima del 1° gennaio 1995. Al posto della condizione ivi contenuta, secondo la quale i lavori di costruzione dovevano incominciare entro cinque anni dall’entrata in vigore della legge, subentra la condizione secondo cui la decisione di prima istanza sulla costruzione dell’impianto deve essere presa prima del 1° novembre 1997.
 
-<sup>2</sup> Le domande di indennità giusta l’articolo 61 capoverso 1 lettera c della legge sulla protezione delle acque nella versione del 18 marzo 1994<sup>©RU_1994_16®</sup>[^102] sono decise secondo questo diritto se sono presentate prima del 1° novembre 2002 e se i provvedimenti sono presi e conteggiati prima di tale data.
+<sup>2</sup> Le domande di indennità giusta l’articolo 61 capoverso 1 lettera c della legge sulla protezione delle acque nella versione del 18 marzo 1994<sup>©RU_1994_16®</sup>[^107] sono decise secondo questo diritto se sono presentate prima del 1° novembre 2002 e se i provvedimenti sono presi e conteggiati prima di tale data.
 
 <sup>3</sup> Le domande di indennità giusta l’articolo 61 capoverso 2 della legge sulla protezione delle acque nella versione del 18 marzo 1994, presentate prima dell’entrata in vigore della presente modifica, sono decise secondo il nuovo diritto.
 
@@ -1012,97 +1027,102 @@ Data dell’entrata in vigore: 1° novembre 1992[^99]
 [^6]: Nuovo testo giusta il n. I 3 della LF del 21 dic. 2007 sulla soppressione e la semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008 (RU 2008 2265; FF 2007 309).
 [^7]: Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
 [^8]: Abrogato dall’all. n. 2 della LF del 21 dic. 1995, con effetto dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
-[^9]: Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
-[^10]: Abrogato dal n. I della LF del 20 giu. 1997, con effetto dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
-[^11]: Nuovo testo giusta l’all. n. 6 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^12]: RS 910.1
-[^13]: Nuovo testo giusta l’all. n. 6 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^14]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
+[^9]: Introdotto dal n. I 2 della LF del 19 mar. 2021 (Modifica della legge sui prodotti chimici, della legge federale sulla protezione delle acque e della legge sull’agricoltura), in vigore dal 1° feb. 2023 (RU 2022 263; 2023 2; FF 2020 5759, 5967).
+[^10]: Introdotto dal n. I 2 della LF del 19 mar. 2021 (Modifica della legge sui prodotti chimici, della legge federale sulla protezione delle acque e della legge sull’agricoltura), in vigore dal 1° feb. 2023 (RU 2022 263; 2023 2; FF 2020 5759, 5967).
+[^11]: Introdotto dal n. I 2 della LF del 19 mar. 2021 (Modifica della legge sui prodotti chimici, della legge federale sulla protezione delle acque e della legge sull’agricoltura), in vigore dal 1° feb. 2023 (RU 2022 263; 2023 2; FF 2020 5759, 5967).
+[^12]: Introdotto dal n. I 2 della LF del 19 mar. 2021 (Modifica della legge sui prodotti chimici, della legge federale sulla protezione delle acque e della legge sull’agricoltura), in vigore dal 1° feb. 2023 (RU 2022 263; 2023 2; FF 2020 5759, 5967).
+[^13]: Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
+[^14]: Abrogato dal n. I della LF del 20 giu. 1997, con effetto dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
 [^15]: Nuovo testo giusta l’all. n. 6 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^16]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
-[^17]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
-[^18]: Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
-[^19]: Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
-[^20]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009(Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^21]: Introdotta dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^22]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^23]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^24]: RS 700
-[^25]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° ago. 2013 (RU 2013 2339; FF 2012 8271 8279).
-[^26]: RS 721.100
-[^27]: Introdotta dal n. I della LF del 22 mar. 2013, in vigore dal 1° ago. 2013 (RU 2013 2339; FF 2012 8271 8279).
-[^28]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^29]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^30]: RS 700
-[^31]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^32]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^33]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
-[^34]: Abrogato dall’art. 12 n. 3 della L del 18 mar. 2005 sulla consultazione, con effetto dal 1° set. 2005 (RU 2005 4099; FF 2004 453).
-[^35]: Nuovo testo giusta il n. I 15 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^36]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RO 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^37]: RS 172.010
-[^38]: Nuovo testo giusta l’art. 2 n. 2 del DF del 27 set. 2013 (Convenzione di Aarhus), in vigore dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
-[^39]: Abrogato dall’art. 2 n. 2 del DF del 27 set. 2013 (Convenzione di Aarhus), con effetto dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
-[^40]: RS 172.021
-[^41]: Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
-[^42]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
-[^43]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
-[^44]: Originario Cap. 3.
-[^45]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^46]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
+[^16]: RS 910.1
+[^17]: Nuovo testo giusta l’all. n. 6 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^18]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
+[^19]: Nuovo testo giusta l’all. n. 6 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^20]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
+[^21]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
+[^22]: Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
+[^23]: Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° gen. 2007 (RU 2006 4287; FF 2005 835).
+[^24]: Introdotto dal n. I 2 della LF del 19 mar. 2021 (Modifica della legge sui prodotti chimici, della legge federale sulla protezione delle acque e della legge sull’agricoltura), in vigore dal 1° feb. 2023 (RU 2022 263; 2023 2; FF 2020 5759, 5967).
+[^25]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009(Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^26]: Introdotta dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^27]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^28]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^29]: RS 700
+[^30]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° ago. 2013 (RU 2013 2339; FF 2012 8271 8279).
+[^31]: RS 721.100
+[^32]: Introdotta dal n. I della LF del 22 mar. 2013, in vigore dal 1° ago. 2013 (RU 2013 2339; FF 2012 8271 8279).
+[^33]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^34]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^35]: RS 700
+[^36]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^37]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^38]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
+[^39]: Abrogato dall’art. 12 n. 3 della L del 18 mar. 2005 sulla consultazione, con effetto dal 1° set. 2005 (RU 2005 4099; FF 2004 453).
+[^40]: Nuovo testo giusta il n. I 15 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^41]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RO 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^42]: RS 172.010
+[^43]: Nuovo testo giusta l’art. 2 n. 2 del DF del 27 set. 2013 (Convenzione di Aarhus), in vigore dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
+[^44]: Abrogato dall’art. 2 n. 2 del DF del 27 set. 2013 (Convenzione di Aarhus), con effetto dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
+[^45]: RS 172.021
+[^46]: Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
 [^47]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
-[^48]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
-[^49]: Introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° ott. 2006 (RU 2006 3859; FF 2003 6957 6977).
-[^50]: ¶Abrogato dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^51]: ¶Abrogata dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^52]: Introdotto dall’all. n. 6 della LF del 29 apr. 1998 sull’agricoltura, in vigore dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
-[^53]: RS 910.1
-[^54]: RS 451
-[^55]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^56]: Abrogato dal n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^57]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^58]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^59]: RS 910.1
-[^60]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^61]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
+[^48]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
+[^49]: Originario Cap. 3.
+[^50]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^51]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
+[^52]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
+[^53]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
+[^54]: Introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° ott. 2006 (RU 2006 3859; FF 2003 6957 6977).
+[^55]: ¶Abrogato dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^56]: ¶Abrogata dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^57]: Introdotto dall’all. n. 6 della LF del 29 apr. 1998 sull’agricoltura, in vigore dal 1° gen. 1999 (RU 1998 3033; FF 1996 IV 1).
+[^58]: RS 910.1
+[^59]: RS 451
+[^60]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^61]: Abrogato dal n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^62]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^63]: Nuovo testo giusta l’all. n. 32 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^64]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^65]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
-[^66]: Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
-[^67]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
-[^68]: Nuova espr. giusta l’all. n. 8 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^63]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^64]: RS 910.1
+[^65]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^66]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
+[^67]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^68]: Nuovo testo giusta l’all. n. 32 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^69]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^70]: RS 616.1
-[^71]: Nuovo testo giusta l’all. n. 18 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^72]: Introdotto dall’all. n. 18 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^73]: Originario Cap. 4.
-[^74]: Nuovo testo giusta l’all. n. 92 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^75]: Introdotto dal n. I 15 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^76]: Abrogato dall’all. n. 92 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^77]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^78]: RS 711
-[^79]: Nuovo testo giusta l’all. n. 18 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^80]: Nuovo testo giusta l’all. n. 6 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^81]: Abrogato dall’all. n. 2 della LF del 21 dic. 1995, con effetto dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
-[^82]: Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-[^83]: Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-[^84]: Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-[^85]: Abrogato dal n. II 2 della LF del 19 mar. 2010, con effetto dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-[^86]: RS 311.0
-[^87]: RS 313.0
-[^88]: [RU 1972 1120, 1979 1573art.38, 1980 1796, 1982 1961, 1984 1122 art. 66 n. 3, 1985 600 n. I 51, 1991 362 n. II 402 857 all. n. 19, 1992 288 all. n. 32. RU 1992 1860 art. 74]
-[^89]: Le mod. possono essere consultate alla RU 1992 1860.
-[^90]: La correzione della CdR dell’AF del 24 ago. 2015 concerne solo il testo francese (RU 2015 3021).
-[^91]: ¶Abrogati dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^92]: RS 711
-[^93]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^94]: Nuovo testo giusta il n. I 11 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° dic. 2005 (RU 2004 1633; FF 2003 4857).
-[^95]: RS 711
-[^96]: Introdotta dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-[^97]: RS 923.0
-[^98]: Abrogato dal n. I della LF del 21 mar. 2014, con effetto dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
-[^99]: DCF del 5 ott. 1992.
-[^100]: RU 1997 2243
-[^101]: RU 1992 1860
-[^102]: RU 1994 1634
+[^70]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
+[^71]: Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
+[^72]: Nuovo testo giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° nov. 1997 (RU 1997 2243; FF 1996 IV 1041).
+[^73]: Nuova espr. giusta l’all. n. 8 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^74]: Nuovo testo giusta il n. II 23 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^75]: RS 616.1
+[^76]: Nuovo testo giusta l’all. n. 18 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^77]: Introdotto dall’all. n. 18 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^78]: Originario Cap. 4.
+[^79]: Nuovo testo giusta l’all. n. 92 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^80]: Introdotto dal n. I 15 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^81]: Abrogato dall’all. n. 92 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^82]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^83]: RS 711
+[^84]: Nuovo testo giusta l’all. n. 18 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^85]: Nuovo testo giusta l’all. n. 6 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^86]: Abrogato dall’all. n. 2 della LF del 21 dic. 1995, con effetto dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
+[^87]: Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^88]: Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^89]: Nuovo testo giusta il n. II 2 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^90]: Abrogato dal n. II 2 della LF del 19 mar. 2010, con effetto dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+[^91]: RS 311.0
+[^92]: RS 313.0
+[^93]: [RU 1972 1120; 1979 1573art.38; 1980 1796; 1982 1961; 1984 1122 art. 66 n. 3; 1985 600 n. I 51; 1991 362 n. II 402, 857 all. n. 19; 1992 288 all. n. 32. RU 1992 1860 art. 74]
+[^94]: Le mod. possono essere consultate alla RU 1992 1860.
+[^95]: La correzione della CdR dell’AF del 24 ago. 2015 concerne solo il testo francese (RU 2015 3021).
+[^96]: ¶Abrogati dal n. II 33 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^97]: RS 711
+[^98]: Introdotto dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^99]: Nuovo testo giusta il n. I 11 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° dic. 2005 (RU 2004 1633; FF 2003 4857).
+[^100]: RS 711
+[^101]: Introdotta dal n. I della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^102]: RS 923.0
+[^103]: Abrogato dal n. I della LF del 21 mar. 2014, con effetto dal 1° gen. 2016 (RU 2014 3327; FF 2013 4767).
+[^104]: DCF del 5 ott. 1992.
+[^105]: RU 1997 2243
+[^106]: RU 1992 1860
+[^107]: RU 1994 1634
