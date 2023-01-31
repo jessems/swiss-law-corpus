@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Waters Protection Ordinance of 28 October 1998 (WPO)"
 short: "WPO"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230101-en-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230201/en/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230201-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Waters Protection Ordinance
 
 (WPO)
 
-of 28 October 1998 (Status as of 1 January 2023)
+of 28 October 1998 (Status as of 1 February 2023)
 
 The Swiss Federal Council,
 
@@ -156,7 +156,7 @@ They may apply less stringent requirements if:
 
 They shall set additional or stricter requirementsif by discharge of waste water:
 
-- a. operation of public sewers may be restrict or disrupted;
+- a. operation of public sewers may be restricted or disrupted;
 - b. in the case of waste water from the central waste water treatment plant, the requirements on discharge into a body of water are not met or may only be met by disproportionate measures, or could restrict or disrupt the operation of the plant in another way; or
 - c.[^8] ...
 - d. the operation of the plant in which sludge is incinerated may restricted or disrupted.
@@ -318,7 +318,7 @@ The disposal plan sets the following as a minimum:
 
 <sup>1</sup> Persons responsible for waste water treatment plants shall ensure that they can store the sludge until environmentally compatible disposal is guaranteed.
 
-<sup>2</sup> If sludge from a waste water treatment plant cannot be disposed of in an environmentally compatible manner at any time, the plant must have a storage capacities of at least two months.[^13]
+<sup>2</sup> If sludge from a waste water treatment plant cannot be disposed of in an environmentally compatible manner at any time, the plant must have a storage capacity of at least two months.[^13]
 
 <sup>3</sup> ...[^14]
 
@@ -854,39 +854,76 @@ If the authorities establish that a body of water does not fulfil the requiremen
 
 <sup>2</sup> If several sources of pollution are involved, the measures to be taken by those responsible must be coordinated.
 
+###### Art. 47a[^81] Inspection of filling and washing stations
+
+<sup>1</sup> The cantons shall survey and inspect at least once every four years the filling and washing stations of professional or commercial users of plant protection products where sprayers are filled or washed out.
+
+<sup>2</sup> They shall ensure that any defects identified are rectified immediately or within two years at the latest, depending on the severity of the risk of pollution to the waters.
+
+<sup>3</sup> They shall report to the FOEN every four years on the status of the surveys, inspections, defects identified and their rectification.
+
 ###### Art. 48 Investigations and assessments
 
-<sup>1</sup> Investigations and assessments are subject to the recognised state of the art; in particular, the relevant standards of the European Committee for Standardisation (CEN)[^81] or other standards that provide equivalent results apply.
+<sup>1</sup> Investigations and assessments are subject to the recognised state of the art; in particular, the relevant standards of the European Committee for Standardisation (CEN)[^82] or other standards that provide equivalent results apply.
 
 <sup>2</sup> Insofar as this Ordinance contains no regulations on the type and frequency of sampling or the assessment of compliance with requirements, the authorities shall specify such regulations on a case-by-case basis.
+
+<sup>3</sup> The cantons shall notify the FOEN of the results of their investigations and findings regarding pesticides in waters by 1 June of each year as specified by the FOEN.[^83]
+
+###### Art. 48a[^84] Reporting of limit value exceedances
+
+<sup>1</sup>
+
+The FOEN shall notify the authorisation bodies for plant protection products and biocidal products of pesticides for authorisation review if:
+
+- a. these or their degradation products repeatedly and widely exceed the limit value of 0.1 µg/l in waters used or intended for use for drinking water (Art. 9 para. 3 let. a WPA); or
+- b. these repeatedly and widely exceed the ecotoxicological limit values in surface waters (Art. 9 para. 3 let. b WPA).
+
+<sup>2</sup> The ecotoxicological limit values are the numerical requirements for water quality in accordance with Annex 2 No 11 paragraph 3 Table number 4 which deviate from the general value of 0.1 µg/l.
+
+<sup>3</sup>
+
+A limit value in accordance with Article 9 paragraph 3 WPA is considered to be repeatedly and widely exceeded for waters that are used or intended for use for drinking water if:
+
+- a. it is exceeded in at least three cantons within one year;
+- b. it is exceeded in at least five per cent of all waters studied; and
+- c. a distribution according to letters a and b is measured in at least two out of five consecutive years.
+
+<sup>4</sup>
+
+A limit value in accordance with Article 9 paragraph 3 WPA is considered to be repeatedly and widely exceeded for surface waters if:
+
+- a. it is exceeded in at least three cantons within one year;
+- b. it is exceeded in at least 10 per cent of all waters studied; and
+- c. a distribution according to letters a and b is measured in at least two out of five consecutive years.
 
 ###### Art. 49 Information
 
 <sup>1</sup> The FOEN shall provide information on the state of waters and waters protection, provided this is in the interest of Switzerland as a whole. In particular it shall publish reports on the state of waters protection in Switzerland. The cantonal authorities shall provide the necessary information.
 
-<sup>2</sup> The cantonal authorities shall provide information on the state of waters and waters protection in their canton. At the same time they shall also provide information on the measures taken and their impact and on bathing sites where the requirements for bathing are not met (Annex 2 no 11 para. 1 let. e).[^82]
+<sup>2</sup> The cantonal authorities shall provide information on the state of waters and waters protection in their canton. At the same time they shall also provide information on the measures taken and their impact and on bathing sites where the requirements for bathing are not met (Annex 2 no 11 para. 1 let. e).[^85]
 
-###### Art. 49a[^83] Geoinformation
+###### Art. 49a[^86] Geoinformation
 
-The FOEN shall provide specifications for the minimum geodata models and presentation models for the official geodata under this Ordinance for which it is designated federal specialist authority in Annex 1 to the Geoinformation Ordinance of 21 May 2008[^84].
+The FOEN shall provide specifications for the minimum geodata models and presentation models for the official geodata under this Ordinance for which it is designated federal specialist authority in Annex 1 to the Geoinformation Ordinance of 21 May 2008.[^87]
 
-###### Art. 50[^85]
+###### Art. 50[^88]
 
-###### Art. 51 International decisions, recommendations and commissions[^86]
+###### Art. 51 International decisions, recommendations and commissions[^89]
 
 <sup>1</sup>
 
-The Department is authorised to approve decisions and recommendations that are based on the following international agreements, with the agreement of the Federal Department of Economic Affairs, Education and Research:[^87]
+The Department is authorised to approve decisions and recommendations that are based on the following international agreements, with the agreement of the Federal Department of Economic Affairs, Education and Research:[^90]
 
-- a. convention of 22 September 1992[^88] for the Protection of the Marine Environment of the North-East Atlantic (OSPAR Convention);
-- b. convention of 29 April 1963[^89] on the International Commission for Protection of the Rhine against Pollution;
-- c. convention of 3 December 1976[^90] on the Protection of the Rhine against Chemical Pollution.
+- a. convention of 22 September 1992[^91] for the Protection of the Marine Environment of the North-East Atlantic (OSPAR Convention);
+- b. convention of 29 April 1963[^92] on the International Commission for Protection of the Rhine against Pollution;
+- c. convention of 3 December 1976[^93] on the Protection of the Rhine against Chemical Pollution.
 
 <sup>2</sup> The FOEN shall supply the approved decisions and recommendations to third parties on request.
 
-<sup>3</sup> The Department shall elect members of the Swiss delegations to the inter-state commissions for protection of waters.[^91]
+<sup>3</sup> The Department shall elect members of the Swiss delegations to the inter-state commissions for protection of waters.[^94]
 
-# Chapter 8a[^92] Federal Waste Water Charge
+# Chapter 8a[^95] Federal Waste Water Charge
 
 ###### Art. 51a Charge rate
 
@@ -905,7 +942,7 @@ The cantons must:
 
 <sup>2</sup> At the request of the canton, the FOEN may invoice the canton for the charge if the canton confirms that it collects the charge from the waste water treatment plants on its territory on the same terms as those of the FOEN. This request must be submitted to the FOEN by 31 March.
 
-<sup>3</sup> Payment must be made within 60 days of the due date. The charge becomes due on receipt of the invoice or, if the invoice is disputed, on the ruling on the charge taking full legal effect in accordance with paragraph 1. In the event of late payment, interest of 5 per cent becomes due.[^93]
+<sup>3</sup> Payment must be made within 60 days of the due date. The charge becomes due on receipt of the invoice or, if the invoice is disputed, on the ruling on the charge taking full legal effect in accordance with paragraph 1. In the event of late payment, interest of 5 per cent becomes due.[^96]
 
 ###### Art. 51d Time limit
 
@@ -922,9 +959,9 @@ The time limitation period is interrupted and restarted:
 
 # Chapter 9 Granting of Federal Subsidies
 
-## Section 1[^94] Measures
+## Section 1[^97] Measures
 
-###### Art. 52 Nitrogen removal at waste water treatment plants[^95]
+###### Art. 52 Nitrogen removal at waste water treatment plants[^98]
 
 <sup>1</sup> The level of the global compensatory payments made to installations and equipment for nitrogen removal (Art. 61 para. 1 WPA) is governed by the number of tonnes of nitrogen removed each year.
 
@@ -932,7 +969,7 @@ The time limitation period is interrupted and restarted:
 
 <sup>3</sup> The level of the global compensatory payments shall be agreed between the FOEN and the canton concerned.
 
-###### Art. 52a[^96] Elimination of organic trace substances at waste water plants
+###### Art. 52a[^99] Elimination of organic trace substances at waste water plants
 
 <sup>1</sup> Compensatory payments in respect of measures to eliminate organic trace substances under Article 61*a* paragraph 1 WPA shall be made to the cantons on a case-by-case basis.
 
@@ -954,13 +991,13 @@ Compensatory payments made in respect of waste disposal installations eligible f
 
 <sup>3</sup> The level of the global compensatory payments shall be agreed between the Federal Office for Agriculture (FOAG) and the canton concerned.
 
-###### Art. 54a[^97] Planning of rehabilitation measures
+###### Art. 54a[^100] Planning of rehabilitation measures
 
 <sup>1</sup> The level of the global compensatory payments made for planning measures to rehabilitate waters (Art. 62*b* para. 1 WPA) is governed by the length the bodies of water to which the plan relates.
 
 <sup>2</sup> The level of the global compensatory payments shall be agreed between the FOEN and the canton concerned.
 
-###### Art. 54b[^98] Implementation of rehabilitation measures
+###### Art. 54b[^101] Implementation of rehabilitation measures
 
 <sup>1</sup>
 
@@ -989,7 +1026,7 @@ Compensatory payments may be made individually if the measures:
 
 <sup>5</sup> Compensatory payments for rehabilitation shall only be granted if the canton concerned has drawn up a rehabilitation plan that meets the requirements of Article 41*d*.
 
-<sup>6</sup> No compensatory payments shall be granted under Article 62*b* paragraph 1 WPA for measures required under Article 4 of the Federal Act of 21 June 1991[^99] on Hydraulic Engineering.
+<sup>6</sup> No compensatory payments shall be granted under Article 62*b* paragraph 1 WPA for measures required under Article 4 of the Federal Act of 21 June 1991[^102] on Hydraulic Engineering.
 
 ###### Art. 55 Initial procurement studies
 
@@ -1032,13 +1069,13 @@ The financial assistance for the provision of information to the public amounts 
 
 <sup>4</sup> For the procedure, Articles 61c and 61d apply by analogy.
 
-###### Art. 58[^100] Attributable costs
+###### Art. 58[^103] Attributable costs
 
 <sup>1</sup> Attributable costs are those costs that are genuinely incurred and are directly connected with implementing projects giving rise to entitlement to subsidy. These include the cost of pilot projects, and in the case of the rehabilitation of bodies of water, the cost of acquiring the required land.
 
 <sup>2</sup> Costs that are not attributable are in particular fees and taxes.
 
-## Section 2[^101] Procedure for Granting Global Compensatory Payments
+## Section 2[^104] Procedure for Granting Global Compensatory Payments
 
 ###### Art. 59 Application
 
@@ -1058,7 +1095,7 @@ The application must include information on:
 
 The following authorities are responsible for concluding the programme agreement:
 
-- a.[^102] the FOEN for compensatory payments to waste water treatment plants and for the planning and conduct of measures to rehabilitate waters;
+- a.[^105] the FOEN for compensatory payments to waste water treatment plants and for the planning and conduct of measures to rehabilitate waters;
 - b. the FOAG for compensatory payments for measures in agriculture.
 
 <sup>2</sup>
@@ -1075,7 +1112,7 @@ The programme agreement shall be concluded for a specific territory. The subject
 The duration of the programme agreement amounts in the case of compensatory payments to:
 
 - a. measures in agriculture: normally 6 years;
-- b. other measures: 4 years.[^103]
+- b. other measures: 4 years.[^106]
 
 <sup>4</sup> The competent Federal Office shall issue guidelines on the procedure in the case of programme agreements and on the information and documents on the subject matter of the programme agreement.
 
@@ -1107,9 +1144,9 @@ The competent Federal Office shall withhold all or part of the instalment paymen
 
 <sup>3</sup> If installations or equipment for which compensatory payments have been made are used for a purpose other than that intended, the competent Federal Office may require the canton to stop or remedy the misuse within a reasonable period.
 
-<sup>4</sup> If the defects are not rectified or if the misuse does not stop or is not remedied, the payments may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act of 5 October 1990[^104].
+<sup>4</sup> If the defects are not rectified or if the misuse does not stop or is not remedied, the payments may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act of 5 October 1990[^107].
 
-## Section 3[^105] Procedure for Granting Compensatory Payments or Financial Assistance in Specific Cases
+## Section 3[^108] Procedure for Granting Compensatory Payments or Financial Assistance in Specific Cases
 
 ###### Art. 61c Application
 
@@ -1127,7 +1164,7 @@ The competent Federal Office shall withhold all or part of the instalment paymen
 
 <sup>1</sup> If the recipient of a promised compensatory payment or financial assistance despite being warned fails to carry out a measure not or does so inadequately, the compensatory payment or financial assistance shall not be paid out or shall be reduced.
 
-<sup>2</sup> If compensatory payments or financial assistance have been paid out and the recipient despite being warned fails to carry out a measure not or does so inadequately, the payments may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act[^106].
+<sup>2</sup> If compensatory payments or financial assistance have been paid out and the recipient despite being warned fails to carry out a measure not or does so inadequately, the payments may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act[^109].
 
 <sup>3</sup> If installations or equipment for which compensatory payments or financial assistance have been paid out are used for a purpose other than that intended, the FOEN may require the canton to stop or remedy the misuse within a reasonable period.
 
@@ -1143,11 +1180,11 @@ Reporting and controls in relation to compensatory payments and financial assist
 
 This Ordinance comes into force on 1 January 1999.
 
-# Transitional provision to the Amendment of 18 October 2006[^107]
+# Transitional Provision to the Amendment of 18 October 2006[^110]
 
 Installations and parts of installation that were constructed in accordance with the regulations before this Amendment comes into force may continue to be operated if they are fit for operation and do not represent a specific risk to the waters; single wall underground storage tanks for liquids which may pollute water may continue to be used until 31 December 2014 at the latest.
 
-# Transitional Provisions to the Amendment of 4 May 2011[^108]
+# Transitional Provisions to the Amendment of 4 May 2011[^111]
 
 <sup>1</sup> The cantons shall specify the space provided for waters in accordance with Articles 41*a* and 41*b* by 31 December 2018.
 
@@ -1157,15 +1194,15 @@ Installations and parts of installation that were constructed in accordance with
 - b. 20 m in the case of watercourses with an existing channel bed of more than 12 m width;
 - c. 20 m in the case of standing waters with a surface area of more than 0.5 ha.
 
-<sup>3</sup> Instead of the criteria under Article 54*b* paragraph 1 letters a and b, the level of the compensatory payments for rehabilitation operations carried out before 31 December 2024 may be determined by the extent of the measures.[^109]
+<sup>3</sup> Instead of the criteria under Article 54*b* paragraph 1 letters a and b, the level of the compensatory payments for rehabilitation operations carried out before 31 December 2024 may be determined by the extent of the measures.[^112]
 
 <sup>4</sup> Article 54*b* paragraph 5 does not apply to rehabilitation operations carried out before 31 December 2015.
 
-# Transitional Provision to the Amendment of 25 May 2011[^110]
+# Transitional Provision to the Amendment of 25 May 2011[^113]
 
 The cantonal authority may grant an exception under Article 25 paragraph 1 until 31 December 2015 at the latest to farms that no longer meet the requirements of Article 25 paragraph 3 letters c and d, as a result of the ban on the feeding of slaughterhouse and butcher's by-products and left-over food, provided these farms prove that they have used slaughterhouse and butcher's by-products and left-over food as feed and cannot compensate for the loss of such feed by using other food by-products.
 
-# Transitional Provision to the Amendment of 4 November 2015[^111]
+# Transitional Provision to the Amendment of 4 November 2015[^114]
 
 <sup>1</sup> The cantons shall ensure that the implementation of all the measures required to comply with the requirements of Annex 3.1 clause 2 no 8 begin by 31 December 2035 at the latest. They shall fix the last possible date for implement the measures according to their urgency and in doing so take account of the following:
 
@@ -1175,6 +1212,10 @@ The cantonal authority may grant an exception under Article 25 paragraph 1 until
 - d. the length of the flow section in waters that are affected by the discharge of waste water.
 
 <sup>2</sup> For groundwater wells and groundwater recharge installations in highly heterogeneous karst and fissured rock aquifers, Zones S<sub>h</sub> and S<sub>m</sub> in terms of Annex 4 number 125 need not be designated if the groundwater protection zones and areas of contribution were designated under the previous law and have not been modified to a substantial extent.
+
+# Transitional Provision to the Amendment of 16 December 2022[^115]
+
+The cantons shall survey and inspect the filling and washing stations in accordance with Article 47*a* for the first time by 31 December 2026 at the latest. Any defects identified shall be remedied immediately, but no later than 31 December 2028, depending on the severity of the risk of pollution to the waters. Until the completion of these initial checks, reporting (Art. 47*a* para. 3) shall be carried out annually.
 
 Annex 1
 
@@ -1382,7 +1423,7 @@ Annex 3.1
 - a. domestic waste water (waste water from households and similar waste water);
 - b. precipitation water running off built-up or sealed surfaces and discharged along with domestic waste water.
 
-<sup>2</sup> The following requirements apply to communal waste water from waste water treatment plants treating in excess of 200-population equivalent (PE[^112]). They apply at the site of discharge and for the standard operation of the plant, subjectto exceptional situations such as unusually heavy rainfall.
+<sup>2</sup> The following requirements apply to communal waste water from waste water treatment plants treating in excess of 200-population equivalent (PE[^116]). They apply at the site of discharge and for the standard operation of the plant, subjectto exceptional situations such as unusually heavy rainfall.
 
 <sup>3</sup> For communal waste water from waste water treatment plants with 200 PE or fewer and for waste water from overflows from combined systems**,** the authorities determine the requirements from case to case taking local conditions into consideration.
 
@@ -1399,7 +1440,7 @@ Annex 3.1
 | 5 | Ammonium *(sum of NH**<sub>4</sub>**<sup>+</sup>* *‑ N and NH**<sub>3</sub>**- N)* | If the ammonium concentrations in the waste water are potentially detrimental to the water quality of a watercourse, the following requirements apply if the waste water temperature is higher than 10 °C; – discharge concentration: 2 mg/l N and– removal efficiency: 90 %, expressed as [Bild] In these cases nitrification must be carried out throughout the year: *Remark*: Kjeldahl nitrogen is the sum of the nitrogen inform the ammonium, ammonia and organic nitrogen. |
 | 6 | Nitrite *(NO**<sub>2</sub>*<sup>–</sup> *- N)* | 0.3 mg/l N (guide value) |
 | 7 | Adsorbable organic halogen *(AOX)* | 0.08 mg/l X. If the value is not complied with, the authorities shall assess the substances, determine their origin and if necessary specify the required procedures in accordance with Annexes 3.2 and 3.3. |
-| 8 | Organic substances that can pollute waters even <br>in low concentrations *(organic trace substances)* | The removal efficiency with respect to raw waste water and measured using selected substances must amount to 80 % for waste water from:– plants with 80 000 or more connected residents;– plants with 24 000 or more connected residents in the catchment area of lakes; the canton may authorise exceptions if the benefit of removal for the environment and for the drinking water supply is negligible;– plants with 8000 or more connected residents that discharge into a watercourse containing more than 10 % waste water untreated for organic trace substances; the canton shall identify the plants that must take measures as part of a plan for the catchment area; – other plants with 8000 or more connected residents if removal is required due to special hydrogeological conditions;– ...[^113] The Department shall specify the substances to be used to measure the removal efficiency in an ordinance, and how efficiency is calculated. |
+| 8 | Organic substances that can pollute waters even <br>in low concentrations *(organic trace substances)* | The removal efficiency with respect to raw waste water and measured using selected substances must amount to 80 % for waste water from:– plants with 80 000 or more connected residents;– plants with 24 000 or more connected residents in the catchment area of lakes; the canton may authorise exceptions if the benefit of removal for the environment and for the drinking water supply is negligible;– plants with 8000 or more connected residents that discharge into a watercourse containing more than 10 % waste water untreated for organic trace substances; the canton shall identify the plants that must take measures as part of a plan for the catchment area; – other plants with 8000 or more connected residents if removal is required due to special hydrogeological conditions;– ...[^117] The Department shall specify the substances to be used to measure the removal efficiency in an ordinance, and how efficiency is calculated. |
 | 9 | Biochemical oxygen demand *(Bod**<sub>5</sub>**, with nitrification inhibition)* | For waste water from plants with less than 10 000 PE for which the Bod<sub>5</sub> concentrations in the waste water have a detrimental effect on the water quality of a watercourses the following applies:– discharge concentration: 20 mg/l O<sub>2</sub> and – removal efficiency with respect to raw waste water: 90 % For waste water from plants from 10 000 PE for which the Bod<sub>5</sub> concentrations in the waste water have a detrimental effect on the water quality of a watercourses the following applies:– discharge concentration: 15 mg/l O<sub>2</sub> and – removal efficiency with respect to raw waste water: 90 % |
 
 ## 3 Additional requirements for discharge into sensitive waters
@@ -1511,7 +1552,7 @@ Annex 3.2
 
 ## 3 Special requirements for specific substances from certain industrial sectors
 
-In addition to the following requirements, the internationally agreed decisions and recommendations approved by the Federal Council or the Department in under Article 51 apply to the whole of Switzerland.[^114]
+In addition to the following requirements, the internationally agreed decisions and recommendations approved by the Federal Council or the Department in under Article 51 apply to the whole of Switzerland.[^118]
 
 ### 31 Foodstuff processing
 
@@ -1780,7 +1821,7 @@ Groundwater protection areas are demarcated in such a way as to enable the locat
 
 If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</sub> and Z<sub>o</sub> by runoff and leaching of substances such as plant protection products or fertilisers, the cantons shall specify the measures required for waters protection. For example:
 
-- a. restrictions of use for plant protection products and fertilisers specified by the cantons in accordance with Annexes 2.5 number 1.1 paragraph 4 and 2.6 number 3.3.1 paragraph 3 of the Chemicals Risk Reduction Ordinance of 18 May 2005[^115] (ORRChem);
+- a. restrictions of use for plant protection products and fertilisers specified by the cantons in accordance with Annexes 2.5 number 1.1 paragraph 4 and 2.6 number 3.3.1 paragraph 3 of the Chemicals Risk Reduction Ordinance of 18 May 2005[^119] (ORRChem);
 - b. limiting the areas for production of large crops and vegetables;
 - c. limiting crop selection and rotation as well as farming techniques;
 - d. refraining from ploughing grasslands in autumn;
@@ -1798,11 +1839,11 @@ If, due to soil use, waters are polluted in the areas of contribution Z<sub>u</s
 - b. constructions that decrease the storage volume or the flow capacity of the aquifer; the authority may permit exceptions for good cause if a risk to drinking water sources can be excluded;
 - c. infiltration of waste water, except for infiltration of non-polluted waste water from roof tops (Art. 3 para. 3 letter a) through a biologically active soil;
 - d. substantial reductions in the protective covering (soil and protective layer);
-- e. pipelines which are subject to the Pipelines Act of 4 October 1963[^116]; gas pipelines are exempt;
+- e. pipelines which are subject to the Pipelines Act of 4 October 1963[^120]; gas pipelines are exempt;
 - f. circuits that remove heat from or add heat to the subsoil;
 - g. underground storage tanks and pipes containing liquids which may pollute water;
 - h. storage tanks containing liquids which may pollute water with more than 450 l of usable volume in each protective structure; exempted therefrom are free-standing storage tanks with heating oil or diesel that supply energy to buildings or facilities for no more than two years; the total usable volume may amount to a maximum of 30 m<sup>3</sup> for each protective structure;
-- i. operating plants containing liquids which may pollute water with more than 2000 l of usable volume; exempted therefrom are plants that are permitted in Zone S3 under Article 7 paragraph 2 of the Low Current Installations Ordinance of 30 March 1994[^117] or Article 7 paragraph 2 of the Heavy Current Installations Ordinance of 30 March 1994[^118].
+- i. operating plants containing liquids which may pollute water with more than 2000 l of usable volume; exempted therefrom are plants that are permitted in Zone S3 under Article 7 paragraph 2 of the Low Current Installations Ordinance of 30 March 1994[^121] or Article 7 paragraph 2 of the Heavy Current Installations Ordinance of 30 March 1994[^122].
 
 <sup>2</sup> The application of plant protection substances, wood protection substances, as well as fertilisers and similar products, is governed by Annexes 2.4 numbers 1, 2.5 and 2.6 ORRChem.
 
@@ -1906,14 +1947,14 @@ Annex 5
 
 The following are repealed:
 
-- a. General Water Protection Ordinance of 19 June 1972[^119];
-- b. Ordinance of 8 December 1975[^120] on Waste Water Discharge;
-- c. Ordinance of 22 October 1981[^121] on Zone Surveys for Protection of Bodies of Water;
-- d. Regulations of 9 August 1972[^122] of the Federal Water Protection Commission.
+- a. General Water Protection Ordinance of 19 June 1972[^123];
+- b. Ordinance of 8 December 1975[^124] on Waste Water Discharge;
+- c. Ordinance of 22 October 1981[^125] on Zone Surveys for Protection of Bodies of Water;
+- d. Regulations of 9 August 1972[^126] of the Federal Water Protection Commission.
 
 ## 2.-5.
 
-...[^123]
+…[^127]
 
 [^1]: SR 814.20
 [^2]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
@@ -1936,9 +1977,9 @@ The following are repealed:
 [^19]: Amended by Annex 9 No 2 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
 [^20]: Amended by Annex 9 No 2 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
 [^21]: Repealed by Annex 9 No 2 of the Direct Payments Ordinance of 23 Oct. 2013, with effect from 1 Jan. 2014 (AS 2013 4145).
-[^22]: Amended by No II of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5881). See also the Transitional Provision of this modification at the end of the text.
+[^22]: Amended by No II of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5881). See also the Transitional Provision to this amendment at the end of the text.
 [^23]: Amended by No III of the O of 25 May 2011, in force since 1 July 2011 (AS 2011 2407).
-[^24]: Inserted by No III of the O of 25 May 2011, in force since 1 July 2011 (AS 2011 2407). See also the Transitional Provision of this modification at the end of the text.
+[^24]: Inserted by No III of the O of 25 May 2011, in force since 1 July 2011 (AS 2011 2407). See also the Transitional Provision to this amendment at the end of the text.
 [^25]: Amended by Annex 9 No 2 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
 [^26]: Amended by Annex 9 No 2 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
 [^27]: Repealed by Annex 9 No 2 of the Direct Payments Ordinance of 23 Oct. 2013, with effect from 1 Jan. 2014 (AS 2013 4145).
@@ -1960,7 +2001,7 @@ The following are repealed:
 [^43]: Term in accordance with No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and the Cantons, in force since 1 Jan. 2008 (AS 2007 5823). This amendment has been made throughout the text.
 [^44]: Amended by No I 1 of the O of 29 June 2011 on the Amendment of Ordinances in the Environment Sector, in force since 1 Aug. 2011 (AS 2011 3379).
 [^45]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^46]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955). See also the Transitional Provision of this modification at the end of the text.
+[^46]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955). See also the Transitional Provision to this amendment at the end of the text.
 [^47]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
 [^48]: Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
 [^49]: Inserted by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
@@ -1995,46 +2036,50 @@ The following are repealed:
 [^78]: SR 814.01
 [^79]: SR 822.11
 [^80]: SR 832.20
-[^81]: Standards may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^82]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^83]: Inserted by Annex 2 No 7 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-[^84]: SR 510.620
-[^85]: Repealed by No III 2 of the O of 12 Aug. 2015, with effect from 1 Oct. 2015 (AS 2015 2903).
-[^86]: Amended by No II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
-[^87]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^88]: SR 0.814.293
-[^89]: [AS 1965 388, 1979 93. AS 2003 1934 Art. 19 No 2, 3]. Today: Convention of 12 April 1999 on the International Commission for Protection of the Rhine against Pollution (SR 0.814.284).
-[^90]: [AS 1979 97, 1983 323, 1989 161. AS 2003 1934 Art. 19 No 2].
-[^91]: Inserted by fig. II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
-[^92]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^93]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
-[^94]: Amended by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
-[^95]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^96]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^97]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^98]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955). See also the transitional provision relating to this amendment at the end of the text.
-[^99]: SR 721.100
-[^100]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^101]: Amended by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
-[^102]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^81]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3). See also the Transitional Provision to this amendment at the end of the text.
+[^82]: Standards may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^83]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3).
+[^84]: Inserted by No I of the O of 16 Dec. 2022, in force since 1 Feb. 2023 (AS 2023 3).
+[^85]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^86]: Inserted by Annex 2 No 7 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+[^87]: SR 510.620
+[^88]: Repealed by No III 2 of the O of 12 Aug. 2015, with effect from 1 Oct. 2015 (AS 2015 2903).
+[^89]: Amended by No II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
+[^90]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^91]: SR 0.814.293
+[^92]: [AS 1965 388, 1979 93. AS 2003 1934 Art. 19 No 2, 3]. Today: Convention of 12 April 1999 on the International Commission for Protection of the Rhine against Pollution (SR 0.814.284).
+[^93]: [AS 1979 97, 1983 323, 1989 161. AS 2003 1934 Art. 19 No 2].
+[^94]: Inserted by fig. II 12 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000 (AS 2000 703).
+[^95]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^96]: Amended by No I of the O of 22 March 2017, in force since 1 May 2017 (AS 2017 2585).
+[^97]: Amended by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^98]: Amended by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^99]: Inserted by No I of the O of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^100]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^101]: Inserted by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955). See also the Transitional Provision to this amendment at the end of the text.
+[^102]: SR 721.100
 [^103]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
-[^104]: SR 616.1
-[^105]: Inserted by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
-[^106]: SR 616.1
-[^107]: AS 2006 4291
-[^108]: AS 2011 1955
-[^109]: Amended by No I 1 of the O of 17 April 2019 on Amendments to Ordinance Law on the Environment, in particular in relation to the programme agreements for the programme period 2020-2024, in force since 1 Jan. 2020 (AS 2019 1487).
-[^110]: AS 2011 2407
-[^111]: AS 2015 4791
-[^112]: One PE corresponds to one organic biodegradable load with a biochemical oxygen demand in 5 days of 60 g of oxygen per day.
-[^113]: Comes into force on 1 Jan. 2028 (AS 2019 1489).
-[^114]: Available from the Federal Office for the Environment, 3003 Bern.
-[^115]: SR 814.81
-[^116]: SR 746.1
-[^117]: SR 734.1
-[^118]: SR 734.2
-[^119]: [AS 1972 967, 1980 48, 1986 1254 No II 2, 1991 370 Annex No 6, 1993 3022 No I, II]
-[^120]: [AS 1975 2403, 1989 2048, 1993 3022 No IV 5]
-[^121]: [AS 1981 1738]
-[^122]: [AS 1972 1708]
-[^123]: The amendments may be consulted under AS 1998 2863.
+[^104]: Amended by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^105]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^106]: Amended by No I of the O of 4 May 2011, in force since 1 June 2011 (AS 2011 1955).
+[^107]: SR 616.1
+[^108]: Inserted by No I 13 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and the Division of Tasks between the Confederation and Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^109]: SR 616.1
+[^110]: AS 2006 4291
+[^111]: AS 2011 1955
+[^112]: Amended by No I 1 of the O of 17 April 2019 on Amendments to Ordinance Law on the Environment, in particular in relation to the programme agreements for the programme period 2020-2024, in force since 1 Jan. 2020 (AS 2019 1487).
+[^113]: AS 2011 2407
+[^114]: AS 2015 4791
+[^115]: AS 2023 3
+[^116]: One PE corresponds to one organic biodegradable load with a biochemical oxygen demand in 5 days of 60 g of oxygen per day.
+[^117]: Comes into force on 1 Jan. 2028 (AS 2019 1489).
+[^118]: Available from the Federal Office for the Environment, 3003 Bern.
+[^119]: SR 814.81
+[^120]: SR 746.1
+[^121]: SR 734.1
+[^122]: SR 734.2
+[^123]: [AS 1972 967, 1980 48, 1986 1254 No II 2, 1991 370 Annex No 6, 1993 3022 No I, II]
+[^124]: [AS 1975 2403, 1989 2048, 1993 3022 No IV 5]
+[^125]: [AS 1981 1738]
+[^126]: [AS 1972 1708]
+[^127]: The amendments may be consulted under AS 1998 2863.
