@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.262.1"
 title: "Rahmenordnung für Bachelor- und Masterstudiengänge der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213611/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33830"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ Bachelor- und Masterstudiengänge der ZHdK
 Rahmenordnung
 für Bachelor- und Masterstudiengänge
 der Zürcher Hochschule der Künste (RO)
-(vom 2. November 2021)1, 2, 3
+(vom 2. November 2021)1, 2
 Der Fachhochschulrat,
 gestützt auf § 10 Abs. 3 lit. c des Fachhochschulgesetzes vom 2. April
-2007 (FaHG)5,
+2007 (FaHG)4,
 beschliesst:
 
 I. Abschnitt: Allgemeine Bestimmungen
@@ -40,7 +40,7 @@ beschreibung
 der Minor-StuSie enthält insbesondere die Eingangskompetenzen, die Anmeldebedin- dienprogramme
 gungen, die Anzahl der Studienplätze, die nicht kombinierbaren Programme und die Programmstruktur mit den Angaben zur Anzahl Credits.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 1
 
@@ -143,7 +143,7 @@ angemeldet als in der Minorbeschreibung vorgegeben, kann auf die
 Durchführung verzichtet werden. In diesem Fall können sich die betroffenen Studierenden nachträglich für ein anderes Minor-Studienprogramm mit freien Studienplätzen anmelden.
 3 Die Hochschulleitung legt die Anmeldebedingungen und das Verfahren der Zuteilung in die Minor-Studienprogramme fest.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 3
 
@@ -238,7 +238,7 @@ den, sofern sie mit den Anforderungen des Studienganges und dem Stu- erworbener
 Credits
 dienziel mindestens gleichwertig sind.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 5
 
@@ -314,7 +314,7 @@ nicht erbracht werden, können Kandidatinnen und Kandidaten trotz Bestehen der E
 § 23. Die Zulassung zum Studiengang gilt unter der Bedingung, Durchführung
 dass das Major-Studienprogramm, zu dem die Zulassung erfolgt ist, der MajorStudiendurchgeführt wird.
 programme
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 7
 
@@ -350,8 +350,8 @@ Eigenleistungen
 
 § 26. 1 Die Studierenden erbringen ihre Leistungsnachweise eigenständig.
 2 Disziplinarverstösse wie nicht eigenständig erbrachte Leistungsnachweise, nicht deklarierte Verwertungen fremder Arbeitsergebnisse
-sowie die Verwendung unerlaubter Hilfsmittel, werden nach der Disziplinarordnung7 in der Verordnung zum Fachhochschulgesetz vom 8. April
-20096 geahndet.
+sowie die Verwendung unerlaubter Hilfsmittel, werden nach der Disziplinarordnung6 in der Verordnung zum Fachhochschulgesetz vom 8. April
+20095 geahndet.
 3 Leistungsnachweise können als Einzel- oder Gruppenarbeit erbracht werden.
 
 Bewertungen
@@ -414,7 +414,7 @@ muss diese nachholen. Als Gründe gelten insbesondere höhere Gewalt,
 Militärdienst, Krankheit, Unfall, Schwangerschaft, Mutter- und Vaterschaftsurlaub, Todesfall oder Betreuungsnotfall in der Familie. Der Hinderungsgrund muss den Dozierenden unverzüglich mitgeteilt und belegt
 werden.
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 9
 
@@ -498,7 +498,7 @@ wollen, gelten die Bestimmungen des gewählten neuen Minor-Studien- Abbruch des
 Minor-Studienprogramms.
 programms
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 11
 
@@ -586,7 +586,7 @@ B. Diplomierung
 § 43. 1 Die ZHdK verleiht für einen erfolgreich abgeschlossenen Diplomtitel
 Bachelorstudiengang den Titel «Bachelor of Arts ZHdK in [Bezeichnung Studiengang] mit Major in [Bezeichnung] und Minor(s) [Bezeichnung] oder individuellem Studienbereich».
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 13
 
@@ -629,7 +629,7 @@ c. die Wahlpflichtmodule nach § 30 Abs. 4 nicht bestanden wurden.
 3 Die Studienordnung kann abschliessend festhalten, welcher der in
 Abs. 2 aufgeführten Ausschlussgründe zwingend zum Ausschluss führt.
 4 Ausschlüsse aufgrund der Disziplinarordnung richten sich nach
-§ 8 ff. der Verordnung zum Fachhochschulgesetz vom 8. April 20096.
+§ 8 ff. der Verordnung zum Fachhochschulgesetz vom 8. April 20095.
 14
 
 Bachelor- und Masterstudiengänge der ZHdK
@@ -637,8 +637,8 @@ Bachelor- und Masterstudiengänge der ZHdK
 414.262.1
 
 B. Rechtsschutz
-§ 46. Das Rechtsmittelverfahren richtet sich nach dem FaHG5 und Grundlage
-dem Verwaltungsrechtspflegegesetz vom 24. Mai 19594.
+§ 46. Das Rechtsmittelverfahren richtet sich nach dem FaHG4 und Grundlage
+dem Verwaltungsrechtspflegegesetz vom 24. Mai 19593.
 § 47. 1 Anordnungen der ZHdK können mit Rekurs angefochten Rechtsmittel
 werden. Die Rekursfrist beträgt 30 Tage.
 2 Anordnungen im Zusammenhang mit der Zulassung an die ZHdK
@@ -648,24 +648,24 @@ Hochschulen.
 4 Leistungsbewertungen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
 VIII. Abschnitt: Übergangsbestimmung
-§ 48. 1 Bachelorstudierende, die ihr Studium vor dem Herbstsemes- Übergangster 2022/23 begonnen haben, und Masterstudierende, die ihr Studium bestimmung
-vor dem Herbstsemester 2023/24 begonnen haben, schliessen es nach
-bisherigem Recht ab.
-2 Das Studium nach bisherigem Recht ist vor Ablauf der Höchststudiendauer zu beenden.
-3 Studierende, die ihr Studium unterbrechen, werden unter das neue
+§ 48.7 1 Bachelorstudierende, die ihr Studium vor dem Herbstse- Übergangsmester 2023/24 begonnen haben, und Masterstudierende, die ihr Stu- bestimmung
+dium vor dem Herbstsemester 2024/25 begonnen haben, schliessen es
+nach bisherigem Recht ab.
+2 Studierende, die ihr Studium unterbrechen, werden unter das neue
 Recht gestellt. Die Bedingungen des Wiedereintritts sowie der Anrechnung von früheren Studienleistungen richten sich nach § 34.
 
 1
 
 OS 77, 24; Begründung siehe ABl 2021-11-12.
-Inkrafttreten: 1. Februar 2022 (Bachelorstudiengänge).
-3 Inkrafttreten: 1. Februar 2023 (Masterstudiengänge).
-4 LS 175.2.
-5 LS 414.10.
-6 LS 414.101.
-7 LS 415.33.
+Inkrafttreten: 1. Februar 2023 (OS 77, 145).
+3 LS 175.2.
+4 LS 414.10.
+5 LS 414.101.
+6 LS 415.33.
+7 Fassung gemäss B vom 15. Februar 2022 (OS 77, 145; ABl 2022-02-25). In Kraft
+seit 1. Februar 2023.
 2
 
-1. 4. 22 - 116
+1. 1. 23 - 119
 
 15
