@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.22"
 title: "Geschäftsordnung des Kirchenrates"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/214035/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/230723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23123"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ wirtschaftliche sowie ziel- und auftragsorientierte Erfüllung der Aufgaben des 
 ist.
 2 Er weist jedem Ressort die zu verantwortenden Themen- und Aufgabenbereiche zu.
 
-1. 10. 21 - 114
+1. 4. 23 - 120
 
 1
 
@@ -120,7 +120,7 @@ Gremien und Kommissionen von Körperschaften, Anstalten, Stiftungen, Vereinen un
 b. Beteiligungen an Unternehmen des privaten Rechts, die mindestens 5% des Gesellschaftskapitals oder der Stimmrechte umfassen.
 2 Die Kirchenratskanzlei veröffentlicht die Angaben.
 
-B. Sitzngen
+B. Sitzungen
 § 13. 1 Der Kirchenrat versammelt sich, so oft es die Geschäfte Einberufung
 erfordern.
 2 Er wird im Auftrag der Kirchenratspräsidentin oder des Kirchenratspräsidenten durch die Kirchenratsschreiberin oder den Kirchenratsschreiber einberufen.
@@ -133,7 +133,7 @@ einzelnen Geschäften beiziehen. Sofern der Kirchenrat nichts anderes
 bestimmt, treten die beigezogenen Personen bei Abstimmungen in den
 Ausstand.
 
-1. 10. 21 - 114
+1. 4. 23 - 120
 
 3
 
@@ -224,7 +224,7 @@ begründen. § 5 Abs. 2 gilt ungeachtet eines solchen Begehrens.
 4 Ein Minderheitsantrag und eine abweichende Meinung werden
 unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Es erfolgt keine Eröffnung gemäss § 35 Abs. 2.
 
-1. 10. 21 - 114
+1. 4. 23 - 120
 
 5
 
@@ -322,7 +322,7 @@ von dieser unterzeichnet.
 dass die redaktionelle Fassung eines Beschlusses vor der Ausfertigung
 dem Kirchenrat zur Genehmigung vorgelegt wird.
 
-1. 10. 21 - 114
+1. 4. 23 - 120
 
 7
 
@@ -392,7 +392,7 @@ d. entscheidet über die Zuteilung von Geschäften innerhalb der Gesamtkirchlich
 e. regelt unter Vorbehalt der Befugnisse des Kirchenrates die organisatorischen und administrativen Belange der Gesamtkirchlichen
 Dienste,
 
-1. 10. 21 - 114
+1. 4. 23 - 120
 
 9
 
@@ -461,7 +461,7 @@ der Kirchenratsschreiberin oder dem Kirchenratsschreiber und Mitarbeitenden der 
 Aufgaben besondere Vollmachten.
 2 Anträge, Berichte und Antworten des Kirchenrates an die Kirchensynode tragen die Namen der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der Kirchenratsschreiberin oder des Kirchenratsschreibers.
 
-1. 10. 21 - 114
+1. 4. 23 - 120
 
 11
 
@@ -523,9 +523,13 @@ Inkrafttreten: 1. November 2020.
 9 LS 181.402.
 10 Fassung gemäss B vom 16. Juni 2021 (OS 76, 283; ABl 2021-06-25). In Kraft seit
 1. Oktober 2021.
+11 Eingefügt durch B vom 2. November 2022 (OS 78, 26; ABl 2022-11-04). In Kraft
+seit 1. Februar 2023.
+12 Fassung gemäss B vom 2. November 2022 (OS 78, 26; ABl 2022-11-04). In Kraft
+seit 1. Februar 2023.
 2
 
-1. 10. 21 - 114
+1. 4. 23 - 120
 
 13
 
@@ -533,33 +537,34 @@ Inkrafttreten: 1. November 2020.
 
 Geschäftsordnung des Kirchenrates (GO KR)
 
-Anhang 1
+Anhang 112
 Selbstständige Verfügungsbefugnisse der Kirchenratsschreiberin
 oder des Kirchenratsschreibers gemäss § 41 Abs. 1
 1. Erlass von Grundsätzen für die Personalführung in den Gesamtkirchlichen Diensten.
-2. Entscheid über die Anstellung der Pfarrerinnen und Pfarrern in Institutionen sowie der Angestellten der Gesamtkirchlichen Dienste
+2. Entscheid über die Verschiebung von Stellenprozenten innerhalb
+der Stabdienste und Abteilungen der Gesamtkirchlichen Dienste
+sowie zwischen diesen, innerhalb der vom Kirchenrat im Stellenplan
+für die Gesamtkirchlichen Dienste bewilligten Stellenprozente.
+3. Entscheid über die Anstellung der Pfarrerinnen und Pfarrern in Institutionen sowie der Angestellten der Gesamtkirchlichen Dienste
 in den vom Kirchenrat bezeichneten Funktionen gemäss Einreihungsplan (§ 18 Abs. 1 Personalverordnung7).
-3. Anstellung von gewählten Pfarrerinnen und Pfarrern durch Verfügung nach rechtskräftig erfolgter Wahl (§ 18 Abs. 2 Personalverordnung).
-4. Entscheid über die Gewährung individueller Lohnerhöhungen für
+4. Anstellung von gewählten Pfarrerinnen und Pfarrern durch Verfügung nach rechtskräftig erfolgter Wahl (§ 18 Abs. 2 Personalverordnung).
+5. Entscheid über die Gewährung individueller Lohnerhöhungen für
 Angestellte der Gesamtkirchlichen Dienste in den vom Kirchenrat
 bezeichneten Funktionen (§§ 49 ff. Vollzugsverordnung zur Personalverordnung8), unter einmal jährlicher Information des Kirchenrates
 über die gewährten individuellen Lohnerhöhungen und die dabei
 berücksichtigten Pfarrerinnen, Pfarrer und Angestellten.
-5. Entscheid über die Gewährung von Funktionszulagen, Einmalzulagen und Leistungsprämien (§§ 64 und 65 Vollzugsverordnung zur
+6. Entscheid über die Gewährung von Funktionszulagen, Einmalzulagen und Leistungsprämien (§§ 64 und 65 Vollzugsverordnung zur
 Personalverordnung), unter einmal jährlicher Information des Kirchenrates über die gewährten Funktionszulagen, Einmalzulagen und
 Leistungsprämien und die dabei berücksichtigten Pfarrerinnen, Pfarrer und Angestellten.
-6. Entscheid über die Wiederbesetzung freier Stellen in den Pfarrämtern in Institutionen und in den Gesamtkirchlichen Diensten.
-7. Entscheid über die Beendigung des Arbeitsverhältnisses von Pfarrerinnen und Pfarrern in Institutionen sowie von Angestellten der
+7. Entscheid über die Wiederbesetzung freier Stellen in den Pfarrämtern in Institutionen und in den Gesamtkirchlichen Diensten.
+8. Entlassung von Pfarrerinnen und Pfarrern aus dem Amt (Art. 132
+KO6), soweit einem Gesuch vollumfänglich entsprochen wird oder
+sie von Gesetzes wegen erfolgt.
+9. Entscheid über die Beendigung des Arbeitsverhältnisses von Pfarrerinnen und Pfarrern in Institutionen sowie von Angestellten der
 Gesamtkirchlichen Dienste in den vom Kirchenrat bezeichneten
 Funktionen gemäss Einreihungsplan (§§ 26 ff. Personalverordnung).
-8. Entscheid über die Gewährung eines Weiterbildungsurlaubs (§ 80
+10. Entscheid über die Gewährung eines Weiterbildungsurlaubs (§ 80
 Personalverordnung).
-9. Erteilung der Wählbarkeit für Pfarrerinnen und Pfarrer (Art. 129
-KO).
-10. Entscheid über die Zulassung zum Kolloquium (§ 37 Verordnung
-über das Pfarramt in der Landeskirche9).
-11. Abordnung von Stellvertreterinnen und Stellvertretern (Art. 121
-KO).
 
 14
 
@@ -567,15 +572,34 @@ Geschäftsordnung des Kirchenrates (GO KR)
 
 181.22
 
-12. Bewilligung von Nebenbeschäftigungen und der Übernahme von
+11. Empfehlung von Pfarrerinnen und Pfarrern für die Aufnahme in
+den Weiterbildungsstudiengang zur Ausbildungspfarrerin oder zum
+Ausbildungpfarrer, unter Einbezug der Kirchenratspräsidentin oder
+des Kirchenratspräsidenten.
+12. Empfehlung von Personen, die sich um den Quereinstieg in das
+Pfarramt bewerben, unter Einbezug der Kirchenratspräsidentin oder
+des Kirchenratspräsidenten.
+13. Empfehlung für das Lernvikariat von Anwärterinnen und Anwärtern für das Pfarramt sowie Bezeichnung der Kirchgemeinde, in der
+diese das Lernvikariat absolvieren, und der zuständigen Vikariatsleiterinnen und Vikariatsleiter, unter Einbezug der Kirchenratspräsidentin oder des Kirchenratspräsidenten.
+14. Erstreckung der Frist für die Einberufung einer Kirchgemeindeversammlung zur Wahl einer Pfarrwahlkommission oder zum Entscheid über einen Wahlvorschlag ohne Einsetzung einer Pfarrwahlkommission (§ 9 Abs. 1 Verordnung über das Pfarramt in der Landeskirche9), unter Einbezug der Kirchenratspräsidentin oder des
+Kirchenratspräsidenten.
+15. Erteilung der Wählbarkeit für Pfarrerinnen und Pfarrer (Art. 129
+KO).
+16. Entscheid über die Zulassung zum Kolloquium (§ 37 Verordnung
+über das Pfarramt in der Landeskirche9).
+17. Abordnung von Stellvertreterinnen und Stellvertretern (Art. 121
+KO).
+18. Bewilligung von Nebenbeschäftigungen und der Übernahme von
 öffentlichen Ämtern einschliesslich des Entscheids über den Ausgleich von beanspruchter Arbeitszeit und über die Ablieferung von
 Einkünften (§§ 93 ff. Personalverordnung).
-13. Befreiung von Pfarrerinnen und Pfarrern von der Wohnsitzpflicht
+19. Befreiung von Pfarrerinnen und Pfarrern von der Wohnsitzpflicht
 für längstens sechs Monate (Art. 122 Abs. 3 KO).
-14. Gewährung von bezahltem und unbezahltem Urlaub (§§ 92 ff. Vollzugsverordnung zur Personalverordnung).
-15. Gewährung von Urlaub bei Elternschaft (§§ 104 ff. Vollzugsverordnung zur Personalverordnung).
+20. Gewährung von bezahltem und unbezahltem Urlaub (§§ 92 ff. Vollzugsverordnung zur Personalverordnung).
+21. Gewährung von Urlaub bei Elternschaft (§§ 104 ff. Vollzugsverordnung zur Personalverordnung).
+22. Entscheid über die Genehmigung von Kirchgemeindeordnungen
+(Art. 153 Abs. 3 KO).
 
-1. 10. 21 - 114
+1. 4. 23 - 120
 
 15
 
@@ -585,15 +609,18 @@ Geschäftsordnung des Kirchenrates (GO KR)
 
 Anhang 2
 Ausgabenbefugnisse gemäss § 46 GO KR
-1. Kirchenratspräsidentin oder Kirchenratspräsident
+1.
+
+Kirchenratspräsidentin oder Kirchenratspräsident
 Neue, im Budget nicht enthaltene Ausgaben oder Einnahmeausfälle:
 – bis Fr. 50 000 im Einzelfall für einmalige Ausgaben,
 – bis Fr. 10 000 im Einzelfall für jährlich wiederkehrende Ausgaben.
-2. Kirchenratsschreiberin oder Kirchenratsschreiber
+
+2.
+
+Kirchenratsschreiberin oder Kirchenratsschreiber
 a. Im Rahmen des Budgets und bewilligter Nachtragskredite Ausgaben oder entsprechende Einnahmeausfälle im eigenen Verantwortungsbereich:
-– mit Zustimmung des zuständigen Mitglieds des Kirchenrates
-über Fr. 50 000 und nicht mehr als Fr. 100 000 im Einzelfall
-für einmalige Ausgaben,
+– mit Zustimmung des zuständigen Mitglieds des Kirchenrates über Fr. 50 000 und nicht mehr als Fr. 100 000 im Einzelfall für einmalige Ausgaben,
 – bis Fr. 50 000 im Einzelfall für einmalige Ausgaben,
 – bis Fr. 25 000 im Einzelfall für jährlich wiederkehrende Ausgaben,
 – gebundene Ausgaben.
@@ -603,30 +630,47 @@ sofern dieser Betrag im Gesamtbudget der Gesamtkirchlichen
 Dienste ausgeglichen wird.
 c. Im eigenen Verantwortungsbereich Freigabe von in Rechnung
 gestellten Ausgaben im Rahmen der bewilligten Verpflichtungskredite.
-3. Abteilungsleiterinnen und Abteilungsleiter der Gesamtkirchlichen
+
+3.
+
+Abteilungsleiterinnen und Abteilungsleiter der Gesamtkirchlichen
 Dienste
 a. Im Rahmen des Budgets und bewilligter Nachtragskredite Ausgaben oder entsprechende Einnahmeausfälle im eigenen Verantwortungsbereich:
 – bis Fr. 30 000 im Einzelfall für einmalige Ausgaben,
 – bis Fr. 5000 im Einzelfall für jährlich wiederkehrende Ausgaben,
 – gebundene Ausgaben.
-b. Im eigenen Verantwortungsbereich Freigabe von in Rechnung
-gestellten Ausgaben im Rahmen der bewilligten Verpflichtungskredite.
+
 16
 
 Geschäftsordnung des Kirchenrates (GO KR)
 
 181.22
 
-4. Bereichsleiterinnen und Bereichsleiter der Gesamtkirchlichen
+b. Im eigenen Verantwortungsbereich Freigabe von in Rechnung
+gestellten Ausgaben im Rahmen der bewilligten Verpflichtungskredite.
+4.
+
+Bereichsleiterinnen und Bereichsleiter der Gesamtkirchlichen
 Dienste
 Im Rahmen des Budgets und bewilligter Nachtragskredite Ausgaben oder entsprechende Einnahmeausfälle im eigenen Verantwortungsbereich bis Fr. 5000 im Einzelfall für einmalige Ausgaben.
-5. Mitarbeitende der Gesamtkirchlichen Dienste
-Im Rahmen des Budgets und bewilligter Nachtragskredite Ausgaben
-oder entsprechende Einnahmeausfälle im eigenen Verantwortungsbereich bis Fr. 5000 im Einzelfall für einmalige Ausgaben, sofern die
-Delegation der Zuständigkeit schriftlich erfolgt und von der Kirchenratsschreiberin oder vom Kirchenratsschreiber genehmigt ist.
-6. Geschäftsführerin oder Geschäftsführer von Kloster Kappel
-Im Rahmen des Budgets und bewilligter Nachtragskredite Ausgaben oder entsprechende Einnahmeausfälle im eigenen Verantwortungsbereich gemäss dem Leistungsauftrag des Kirchenrates.
 
-1. 10. 21 - 114
+5.
+
+Mitarbeitende der Gesamtkirchlichen Dienste
+Im Rahmen des Budgets und bewilligter Nachtragskredite Ausgaben oder entsprechende Einnahmeausfälle im eigenen Verantwortungsbereich bis Fr. 5000 im Einzelfall für einmalige Ausgaben,
+sofern die Delegation der Zuständigkeit schriftlich erfolgt und von
+der Kirchenratsschreiberin oder vom Kirchenratsschreiber genehmigt ist.
+
+6.12 Geschäftsführerin oder Geschäftsführer von Kloster Kappel
+Im Rahmen des Budgets und bewilligter Nachtragskredite sowie
+der Beschlüsse des Kirchenrates Ausgaben oder entsprechende Einnahmeausfälle im eigenen Verantwortungsbereich gemäss dem
+Leistungsauftrag des Kirchenrates.
+7.11 Leiterin oder Leiter der kirchlichen Fachstelle bei Arbeitslosigkeit
+DFA
+Im Rahmen des Budgets und bewilligter Nachtragskredite sowie
+der Beschlüsse des Kirchenrates Ausgaben oder entsprechende
+Einnahmeausfälle im eigenen Verantwortungsbereich.
+
+1. 4. 23 - 120
 
 17
