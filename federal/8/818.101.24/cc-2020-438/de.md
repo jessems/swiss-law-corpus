@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20230101-de-xml-7.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20230201-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 1. Januar 2023)
+vom 19. Juni 2020 (Stand am 1. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -276,7 +276,7 @@ Nicht automatisierte Einzelpatienten-Schnelltests zum direkten Nachweis von Sars
 
 <sup>2</sup> Sars-CoV-2-Schnelltests dürfen auch ausserhalb des Standortes der in Absatz 1 Buchstabe b erwähnten Einrichtungen durchgeführt werden, sofern eine Fachperson mit einem durch den Schweizerischen Verband «Die medizinischen Laboratorien der Schweiz» (FAMH) verliehenen Weiterbildungstitel, eine Ärztin oder ein Arzt oder eine Apothekerin oder ein Apotheker die Verantwortung für die Einhaltung der Anforderungen dieses Artikels und der Artikel 24*a* und 24*b* übernimmt.[^64]
 
-<sup>3</sup> Bieten Einrichtungen nach Absatz 1 Buchstabe a Sars-CoV-2-Schnelltests ausserhalb ihres Standortes an, so müssen sie diese Angebote dem Kanton melden.[^65]
+<sup>3</sup> Bieten Einrichtungen nach Absatz 1 Buchstabe a Sars-CoV-2-Schnelltests ausserhalb ihres bewilligten Standortes an, benötigen sie dafür eine Bewilligung der Swissmedic und müssen dieses Angebot dem Standortkanton melden.[^65]
 
 <sup>4</sup>
 
@@ -662,7 +662,7 @@ Anhang 7
 [^62]: SR 831.20
 [^63]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^64]: Fassung gemäss Ziff. I der V vom 21. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 838).
-[^65]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
+[^65]: Fassung gemäss Ziff. I der V vom 21. Dez. 2022, in Kraft seit 1. Febr. 2023 (AS 2022 838).
 [^66]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^67]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^68]: Eingefügt durch Ziff. I der V vom 12. März 2021 (AS 2021 145). Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
