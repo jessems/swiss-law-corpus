@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230101-de-xml-6.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 1. Januar 2023)
+vom 4. Juni 2021 (Stand am 1. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -636,6 +636,7 @@ Anhang 2
 |---|---|
 | Johnson&Johnson | COVID-19 Vaccine Janssen |
 | CanSino | Convidecia (Ad5.CoV2‑S) |
+| Sanofi Pasteur | VidPrevtyn Beta |
 
 - 3.2.2
   Angabe der Vollständigkeit bei der Grundimmunisierung:
@@ -651,11 +652,11 @@ Anhang 2
 | Hersteller | Produktename(n) |
 |---|---|
 | AstraZeneca | Vaxzevria (ChAdOx1 nCoV-19) |
-| Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 |
+| Moderna | Spikevax (mRNA-1273) Spikevax Bivalent Original/Omicron BA.1 Spikevax Bivalent Original/Omicron BA.4-5 |
 | Novavax | Nuvaxovid (NVX-CoV2373) |
 | Indian Council for Medical Research | Bharat Biotech Covaxin |
 | Pfizer/BioNTech | Comirnaty (BNT162b2) Comirnaty Bivalent Original/Omicron BA.1 Comirnaty Original/Omicron BA.4/5 |
-| Sinopharm Wuhan/Sinopharm Beijing | BIBP P-CoV |
+| Sinopharm <br>Wuhan/Sinopharm <br>Beijing | BIBP P-CoV |
 | Sinovac | CoronaVac |
 | Valneva | Valneva (VLA 2001) |
 
