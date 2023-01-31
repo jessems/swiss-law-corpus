@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "814.01"
 title: "Verordnung zum Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/814.01/versions/1051/show_as_json"
+version: "2023-02-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/814.01/versions/1453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2473"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Einführung der Bundesgesetze über den Umwel
 
 (Umwelt- und Gewässerschutzverordnung; UGsV)
 
-vom 16.08.2005 (Stand 01.01.2016)
+vom 16.08.2005 (Stand 01.02.2023)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -124,7 +124,7 @@ verordnet:
 - a) bei Lagereinrichtungen für Hofdünger: Projekt-, Ausführungs- und Zustandskontrollen;
 - b) bei Kleinkläranlagen: Emissionskontrollen;
 - c) bei Abwasser-Vorbehandlungsanlagen von Garagebetrieben: Emissionskontrollen;
-- d) bei Öl- und Gasfeuerungen in der Zuständigkeit der Gemeinden: periodische Emissionskontrollen.
+- d) \* bei messpflichtigen Öl-, Gas- und Holzfeuerungen in der Zuständigkeit der Gemeinden: periodische Emissionskontrollen.
 
 ###### Art. 13 Anforderungen an die Privaten
 
@@ -407,6 +407,7 @@ Lf. Nr. / Abl. 914
 | 11.05.2015 | 01.01.2016 | Art. 2 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 20 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 21 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 24.01.2023 | 01.02.2023 | Art. 12 Abs. 1, d) | geändert | 1472 / 27.01.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -418,6 +419,7 @@ Lf. Nr. / Abl. 914
 | Art. 11 Abs. 4, a) | 24.08.2010 | 01.10.2010 | geändert | 1170 / 2010, S. 1029 |
 | Art. 11 Abs. 4, b) | 24.08.2010 | 01.10.2010 | geändert | 1170 / 2010, S. 1029 |
 | Art. 11 Abs. 4, c) | 24.08.2010 | 01.10.2010 | eingefügt | 1170 / 2010, S. 1029 |
+| Art. 12 Abs. 1, d) | 24.01.2023 | 01.02.2023 | geändert | 1472 / 27.01.2023 |
 | Art. 19 Abs. 2 | 24.08.2010 | 01.10.2010 | eingefügt | 1170 / 2010, S. 1029 |
 | Art. 20 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 21 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
