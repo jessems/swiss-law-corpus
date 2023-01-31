@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG)"
 short: "VStG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230101-de-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20230201/de/xml/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20230201-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Verrechnungssteuer
 
 (Verrechnungssteuergesetz, VStG)[^1]
 
-vom 13. Oktober 1965 (Stand am 1. Januar 2023)
+vom 13. Oktober 1965 (Stand am 1. Februar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -107,7 +107,7 @@ Von der Steuer sind ausgenommen:
     die FINMA im Hinblick auf die Erfüllung regulatorischer Erfordernisse genehmigt hat:
     - – bei nicht systemrelevanten Banken oder bei Konzerngesellschaften von Finanzgruppen: im Zeitpunkt der Emission
     - – bei systemrelevanten Banken nach den Artikeln 7 Absatz 1 BankG: im Zeitpunkt der Emission oder bei einem Wechsel von einem ausländischen zu einem schweizerischen Emittenten, und
-- 2. zwischen dem 1. Januar 2017 und dem 31. Dezember 2026 ausgegeben werden oder deren Emittent während dieser Zeit nach Ziffer 1 wechselt.
+  - 2. zwischen dem 1. Januar 2017 und dem 31. Dezember 2026 ausgegeben werden oder deren Emittent während dieser Zeit nach Ziffer 1 wechselt.
 
 <sup>1bis</sup> Die Rückzahlung von Reserven aus Kapitaleinlagen, die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital, wenn die Reserven aus Kapitaleinlagen von der Kapitalgesellschaft oder Genossenschaft in der Handelsbilanz auf einem gesonderten Konto ausgewiesen werden und die Gesellschaft oder Genossenschaft jede Veränderung auf diesem Konto der Eidgenössischen Steuerverwaltung (ESTV) meldet. Absatz 1<sup>ter</sup> bleibt vorbehalten.[^33]
 
@@ -562,7 +562,7 @@ Keine Geheimhaltungspflicht besteht:
 
 <sup>3</sup> Für Meldeverfahren nach Artikel 20*a*Absatz 1 ist die Meldung innert 90 Tagen nach Fälligkeit der steuerbaren Leistung zusammen mit den Belegen und einer Wohnsitzbestätigung der Gewinnerin oder des Gewinners zu erstatten.[^90]
 
-<sup>4</sup> …[^91]
+<sup>4</sup> Bei Meldungen nach Artikel 19 über Versicherungsleistungen an inländische natürliche Personen ist deren AHV-Nummer anzugeben.[^91]
 
 <sup>5</sup> Inländische natürliche Personen mit Anspruch auf Versicherungsleistungen nach Artikel 7 müssen der nach Artikel 19 meldepflichtigen Person ihre AHV-Nummer bekanntgeben. Fehlt die Selbstauskunft, so werden die Verzugsfolgen aus Gesetz oder Vertrag bei der meldepflichtigen Person bis zum Erhalt der AHV-Nummer aufgeschoben. Artikel 19 Absatz 3 bleibt vorbehalten.[^92]
 
@@ -1067,7 +1067,7 @@ Datum des Inkrafttretens: 1. Januar 1967[^139]
 [^88]: Dritter Satz gegenstandslos (AS 2021 673 Ziff. II; BBl 2020 4705).
 [^89]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 [^90]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2019 433; BBl 2018 2325).
-[^91]: Tritt am 1. Febr. 2023 in Kraft (AS 2021 673; BBl 2020 4705).
+[^91]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Febr. 2023 (AS 2021 673; BBl 2020 4705).
 [^92]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Sept. 2022 (AS 2021 673; BBl 2020 4705).
 [^93]: Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^94]: SR 952.0
