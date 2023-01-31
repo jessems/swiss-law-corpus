@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.170"
 title: "5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2019-2023"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193058/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19716"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 5-Jahres-Beschluss über die Ausübung der
 Fischerei im Wallis für die Jahre 2019-2023
-vom 28.11.2018 (Stand 01.01.2021)
+vom 28.11.2018 (Stand 01.02.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Fischerei vom 21. Juni 1991;
@@ -29,11 +29,27 @@ Art. 1
 
 Begriffsbestimmung
 
-Die nachstehend auf der Fischereikarte eingetragenen Gewässer sind für
-die Fischerei geöffnet. Bei Nichtübereinstimmung zwischen dem Text des
-Beschlusses und der Fischereikarte ist der Text massgebend.
+Die nachstehend auf einer interaktiven Fischereikarte (nachfolgend: Fischereikarte) eingetragenen Gewässer sind für die Fischerei geöffnet. *
 1
 
+Die Fischereikarte der Dienststelle basiert auf der 1:25'000 Karte und enthält verschiedene Layer zum Perimeter und anderen Elementen bezüglich
+der Fischerei. *
+2
+
+Auf der Fischereikarte folgen die Perimeter und Strecke der Banngebiete
+markanten Landschaftsmerkmalen (Strassen, Wege, Wasserläufe usw.). Ist
+keine sichtbare Grenze vorhanden, werden die Grenzen durch Markierungen vor Ort angegeben. *
+3
+
+Bei Nichtübereinstimmung zwischen dem Text des Beschlusses und der
+Fischereikarte ist die Fischereikarte massgebend. *
+4
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+923.170
 Art. 2
 
 Rhone und Talbäche
@@ -43,43 +59,33 @@ Talebene zu fischen:
 1
 
 a)
-b)
-c)
-d)
 
 die Rhone, vom Genfersee bis zur Brücke über die Rhone beim
 Massaboden ("Schwarze Brücke");
+b)
 Kelchbach, von der Brücke der Blattenstrasse in Naters bis zur Moosbrücke;
+c)
 Mundbach, von der Lötschberglinie abwärts;
-Saltina, von der Napoleonsbrücke abwärts;
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-923.170
+d) * Saltina, vom Kraftwerk im Grindji abwärts;
 e)
-f)
-g)
-h)
-i)
-j)
-k)
-l) *
-m)
-n)
-o)
-
 Bietschbach, von der Lötschberglinie abwärts;
+f)
 Baltschiederbach, von der Lötschberglinie abwärts;
+g)
 Jolibach, von der Lötschberglinie abwärts;
+h)
 Gamsa, von der Rohrbergbrücke abwärts;
+i)
 Vispa, vom Zusammenfluss der Saaser- und Mattervispa abwärts;
+j)
 Löübbach, von der Einmündung des Ronbaches abwärts;
+k)
 Milibach, von der Einmündung des Gorbatbaches abwärts;
-Turtmänna, von der Wasserfassung Hübschweidi abwärts;
-Dala, von der Brücke der Kantonsstrasse bei Rumeling abwärts;
+l) * Turtmänna, von der Wasserfassung Hübschweidi abwärts;
+m) Dala, von der Brücke der Kantonsstrasse bei Rumeling abwärts;
+n)
 Monderèche, von der Strasse von Aminona abwärts;
+o)
 Liène, bis und mit zum Ausgleichbecken des Elektrizitätswerkes von
 Croix;
 p)
@@ -104,21 +110,23 @@ z)
 Salentze, von der Brücke von Favouay-Marthey abwärts;
 aa) Dranse de Bagnes, von der Brücke Champsec abwärts;
 ab) Dranse d'Entremont, von der Brücke "La Tsi" abwärts;
-ac) Dranse de Ferret, von der Brücke Praz-de-Fort abwärts;
-ad) Durnant, von der Brücke Borgeaud abwärts;
-ae) Trient, von der Brücke Leysettes abwärts;
-af) Salanfe oder Pissevache, vom Fuss des Wasserfalls abwärts, vom
+2
+
+923.170
+ac)
+ad)
+ae)
+af)
+
+Dranse de Ferret, von der Brücke Praz-de-Fort abwärts;
+Durnant, von der Brücke Borgeaud abwärts;
+Trient, von der Brücke Leysettes abwärts;
+Salanfe oder Pissevache, vom Fuss des Wasserfalls abwärts, vom
 Fuss des Wasserfalls bis zur alten Brücke bei der Zentrale EOS darf
 aus Sicherheitsgründen nur vom rechten Ufer aus gefischt werden;
 ag) Torrent de Mauvoisin, von der Brücke Les Cases abwärts;
 ah) Sankt-Barthélémy;
-
-2
-
-923.170
-ai)
-
-Vièze de Champéry, von der Brücke Les Moulins in Champéry abwärts;
+ai) Vièze de Champéry, von der Brücke Les Moulins in Champéry abwärts;
 aj) Torrent de la Greffe, von der Kantonsstrasse abwärts bis zur Einmündung beim Bach Talons (Le Vaux);
 ak) Avançon, von der Kantonsstrasse abwärts bis zur Einmündung in den
 Stockalperkanal;
@@ -156,20 +164,22 @@ h)
 Meidsee;
 i)
 Illsee;
+3
+
+923.170
 j)
-Lämmernsee;
 k)
-Bergsee von Moiry;
 l)
+m)
+
+Lämmernsee;
+Bergsee von Moiry;
 Bergsee von Zeuzier;
-m) Bergsee von Moubra, mit Ausnahme des westlichen Teils, gemäss
+Bergsee von Moubra, mit Ausnahme des westlichen Teils, gemäss
 Markierung;
 n)
 Bergsee Grand-Dixence;
 o) * Bergsee Grand Désert;
-3
-
-923.170
 p) * Bergsee Cleuson;
 q) * Bergsee Sanetsch;
 r) * Bergsee Godet (Derborence);
@@ -194,7 +204,8 @@ d)
 e)
 
 Teich "Baggersee" in Raron;
-Teich "Lac de la Corne" in Sierre/Grône, mit Ausnahme des westlichen Teils, gemäss Markierung;
+Teich "Lac de la Corne" in Sierre/Grône, mit Ausnahme des westlichen
+Teils, gemäss Markierung;
 Teiche "des Iles" in Sitten (Grosser Teich und Teich beim Camping);
 Teich "du Rosel" in Martinach;
 Teich "des Mangettes" in Monthey, mit Ausnahme des Naturschutzgebietes im westlichen Teil des Sees, gemäss Markierung. Die Fischerei
@@ -203,22 +214,24 @@ ist im offenen Teil des Teichs nur vom Ufer aus gestattet.
 Art. 6
 1
 
+4
+
 Teiche
 
 Kanale
 
 In den Kanälen darf nur mit dem Kanalpatent gefischt werden.
 
+923.170
 1.2 Reservate
 Art. 7
 In den Reservaten gemäss den Artikeln 8 bis 13 ist ausser in den dort erwähnten Ausnahmen jegliches Fischen verboten.
 1
 
-4
-
-923.170
 Art. 8
 1
+
+Rhone und Bäche
 
 Folgende Gewässer gelten als Reservate:
 
@@ -229,12 +242,6 @@ b)
 c)
 
 d)
-
-e)
-
-f)
-
-Rhone und Bäche
 
 Bezirk Goms:
 1.
@@ -259,7 +266,8 @@ Bezirk Brig:
 1.
 der Riedbach, auf Gebiet der Gemeinden Brig und Ried-Brig,
 2. * die Saltina, vom Kraftwerk im Grindji bis zum Eingang der Saltinaschlucht, ist nur die Fliegenfischerei erlaubt,
-3. * der Kelchbach, von der Rottenmündung bis zur Brücke der Blattenstrasse in Naters,
+3. * der Kelchbach, von der Rottenmündung bis zum Eingang der
+Schlucht oberhalb Schloss,
 4. * vom Zusammenfluss des Bruchji mit dem Kelchbach bis Wiichje;
 Bezirk Visp:
 1.
@@ -271,19 +279,14 @@ Bezirk Westlich-Raron:
 Uisträ Talbach,
 2.
 Inrä Talbach;
-Bezirk Leuk:
-1.
-Turtmänna, von der Wasserfassung Hübschweidi bis zur Brücke
-Zer Tänt, ist nur die Fliegenfischerei erlaubt;
-Bezirk Siders:
-1.
-Navizence, von der Einmündung des Baches Pinsec bis zum
-Ausgleichbecken von Vissoie,
-2.
-Torrent de Pinsec;
+
 5
 
 923.170
+e)
+
+f)
+
 g)
 h)
 
@@ -293,6 +296,17 @@ j)
 
 k)
 
+Bezirk Leuk:
+1.
+Turtmänna, von der Wasserfassung Hübschweidi bis zur Brücke
+Zer Tänt, ist nur die Fliegenfischerei erlaubt;
+Bezirk Siders:
+1.
+Navizence, von der Einmündung des Baches Pinsec bis zum
+Ausgleichbecken von Vissoie,
+2. * Torrent de Pinsec,
+3. * Lienne, von der Brücke im Saint-Gérard bis zur Brücke "Les
+Hombes";
 Bezirk Sitten:
 1.
 Bach von Drône;
@@ -304,11 +318,11 @@ Bezirk Entremont:
 die Bäche von Bruson und Dransette (Le Pessot) in Lourtier, auf
 der ganzen Länge,
 2. * die Bäche, vom Champexsee aufwärts bis zur "route du Lac"
-oberhalb des Kiesfangs,
-3. * das Gebiet der Teiche von Bierle, auf dem rechten Ufer des Trients, vom Zusammenfluss mit dem Trient bis zur Wasserquelle;
+oberhalb des Kiesfangs;
+3. * …
 Bezirk Martinach:
-1.
-die zwei Bäche von Mont, die in den Sarvaz-Grukanal einmünden;
+1. * die zwei Bäche von Mont, die in den Sarvaz-Grukanal einmünden,
+2. * das Gebiet der Teiche von Bierle, auf dem rechten Ufer der Trient, vom Zusammenfluss mit der Trient bis zur Wasserquelle;
 Bezirk Monthey:
 1.
 Nant de Choex, von der Einmündung in die Vièze bis zum
@@ -323,8 +337,6 @@ a)
 
 b)
 
-c)
-
 6
 
 Kanäle
@@ -337,6 +349,19 @@ der Grossgrundkanal;
 Bezirk Westlich-Raron:
 1.
 der Nordkanal,
+
+923.170
+
+c)
+
+d)
+
+e)
+
+f)
+
+g)
+
 2.
 der Grossgrundkanal,
 3.
@@ -349,25 +374,14 @@ der Mühleackerkanal,
 3.
 der Russen Kanal, zwischen der Brücke der Zudannazstrasse
 und der Brücke zur Fischzucht;
-
-923.170
-d)
-
-e)
-
-f)
-
-g)
-
 Bezirk Siders:
 1.
-der Kanal von Crêtelongue von der Robinsonbrücke bis zur
-Mündung der Rèche,
+der Kanal von Crêtelongue von der Robinsonbrücke bis zur Mündung der Rèche,
 2.
 der Kanal von Granges und die Sümpfe von Pouta Fontanaz
 (siehe Hinweistafel),
-3.
-der Kanal unterhalb der Aufzuchtanlage der Fischereisektion Siders,
+3. * der Kanal, welcher die Fischzucht der Fischereisektion Siders
+speist,
 4.
 das alte Bachbett der Raspille, neben der Rhone,
 5.
@@ -382,8 +396,8 @@ Kanal Blancherie,
 3.
 Kanal des Polonais,
 4.
-Vissigenkanal, vom Ufer der Borgne abwärts bis zur Strasse
-von Hérens;
+Vissigenkanal, vom Ufer der Borgne abwärts bis zur Strasse von
+Hérens;
 Bezirk Conthey:
 1. * Sion-Riddes, vom Viadukt der Lizerne bis zur ersten Brücke abwärts (les Carros);
 Bezirk Martinach:
@@ -397,15 +411,6 @@ alle Kanäle des Bezirkes sind Reservate, ausgenommen:
 2.
 jedoch gelten folgende Abschnitte dieser Kanäle als Reservate:
 2.1. im Kanal von Fully:
-2.1.1. von der Brücke du Grand-Blettay (von der Schleuse aufwärts)
-bis zur Autobahnbrücke (les Mûres),
-2.1.2.
-von der Brücke von Châtaignier abwärts bis zur nächsten
-Brücke,
-2.1.3.
-von der Brücke von Mottier bis zur Brücke von Branson,
-2.2. im Kanal Syndicat:
-2.2.1. von der "Morand"-Brücke bis zur Fussgängerbrücke von Ecône,
 7
 
 923.170
@@ -413,22 +418,24 @@ von der Brücke von Mottier bis zur Brücke von Branson,
 h)
 i)
 
+2.1.1.von der Brücke du Grand-Blettay (von der Schleuse aufwärts) bis
+zur Autobahnbrücke (les Mûres),
+2.1.2.von der Brücke von Châtaignier abwärts bis zur nächsten
+Brücke,
+2.1.3.von der Brücke von Mottier bis zur Brücke von Branson,
+2.2. im Kanal Syndicat:
+2.2.1.von der "Morand"-Brücke bis zur Fussgängerbrücke von Ecône,
 2.2.2. * von der Zufahrtstrasse bei der Brücke von Saillon bis zur alten
 Brücke "des Oies",
-2.2.3.
-von der Sperre beim Bahnhof Saxon bis zum Weg des Pralongs,
-2.2.4.
-von der Sperre des Landgutes "Sarvaz" bis zum alten Bahnübergang von Mont-Moulin,
+2.2.3.von der Sperre beim Bahnhof Saxon bis zum Weg des Pralongs,
+2.2.4.von der Sperre des Landgutes "Sarvaz" bis zum alten Bahnübergang von Mont-Moulin,
 2.3. im Kanal Milieu:
-2.3.1.
-von der Brücke Marais-Neuf bis zur Salentze,
-2.3.2. * von der Brücke "route des Chasseurs" bis zur Kreuzung Saillon - Fully,
-2.3.3. *
-von der Brücke "chemin de Pierre Grosse" bis zur Brücke
-"chemin de la Cantine",
+2.3.1.von der Brücke Marais-Neuf bis zur Salentze,
+2.3.2. *von der Brücke "route des Chasseurs" bis zur Kreuzung Saillon
+- Fully,
+2.3.3. * von der Brücke "chemin de Pierre Grosse" bis zur Brücke "chemin de la Cantine",
 2.4. im Kanal Sarvaz-Gru:
-2.4.1.
-auf der gesamten Länge ist nur die Fliegenfischerei erlaubt;
+2.4.1.auf der gesamten Länge ist nur die Fliegenfischerei erlaubt;
 Bezirk Saint-Maurice:
 1.
 Kanal Loéna (oberer Teil des Kanal des Mangettes);
@@ -440,9 +447,23 @@ Art. 10
 
 Bergseen und Teiche
 
-Die Bergseen und Teiche, die im Artikel 4 und 5 nicht aufgeführt sind, gelten als Reservate, sofern sie nicht verpachtet sind und dem kantonalen Regal unterstehen.
+Die Bergseen und Teiche, die im Artikel 4 und 5 nicht aufgeführt sind, gelten als Reservate, sofern sie nicht verpachtet sind und dem kantonalen Regal unterstehen. *
 1
 
+Bergseen und Teiche der Rhoneebene mit einem besonderen Schutzstatus, der mit dem Naturschutzgesetz (NSG) verbunden ist, bilden Fischereireservate: *
+2
+
+a)
+b)
+c)
+
+8
+
+das Gebiet von Derborence;
+der Teiche "les Epines";
+die Teiche von "Pouta-Fontana".
+
+923.170
 Art. 11
 
 Werke für die Fischwanderung
@@ -465,27 +486,23 @@ in den Genfersee ist die Fischerei in einem Umkreis von 300 m verboten.
 Fischereipatente für den Genfersee können in den offiziellen Verkaufsstellen, sowie bei der Dienststelle bezogen werden. *
 3
 
-8
-
-923.170
 Art. 13
 
 Kanal von Lavey
 
 Inhaberinnen und Inhabern des Walliser Fischereipatentes, die im Bezirk
-Saint-Maurice wohnsässig sind, ist das Fischen im Ausflusskanal des Laveywerkes ausschliesslich auf dem linken Ufer erlaubt. Dabei sind die Bestimmungen des Waadtänder Fischereigesetzes anwendbar. Die auf dieser
-Strecke gefangenen Fische müssen im walliserischen Kontrollbüchlein eingetragen werden.
+Saint-Maurice wohnsässig sind, ist das Fischen im Ausflusskanal des Laveywerkes ausschliesslich auf dem linken Ufer erlaubt. Dabei sind die Bestimmungen des Waadtänder Fischereigesetzes anwendbar. Die auf dieser Strecke gefangenen Fische müssen im walliserischen Kontrollbüchlein eingetragen werden.
 1
 
 2 Patente
 Art. 14
 
-Patentausgabe
+Patentausgabe *
 
-Die Kanalpatente werden durch die Sektionen des WKSFV ausgestellt.
-Die Patente für die anderen kantonalen Gewässer werden von der Dienststelle oder für Tages- und Zweitagespatente auch vom WKSFV ausgestellt.
-Die Ausgabemodalitäten sowie die Ausgabestellen werden via Internetseite
-der Dienststelle und des WKSFV bekannt gemacht.
+Die Kanalpatente werden durch die Sektionen des Walliser Kantonalen
+Sportfischer-Verbands (nachfolgend: WKSFV) ausgestellt. Die Patente für
+die anderen kantonalen Gewässer werden von der Dienststelle oder für Tages- und Zweitagespatente auch vom WKSFV ausgestellt. Die Ausgabemodalitäten sowie die Ausgabestellen werden via Internetseite der Dienststelle
+und des WKSFV bekannt gemacht. *
 1
 
 Art. 15
@@ -500,6 +517,9 @@ Die Preise der verschiedenen Patente sind wie folgt festgelegt:
 
 Rhone, Flüsse, Bergseen und Teiche *
 
+9
+
+923.170
 Art der
 Patente
 
@@ -548,39 +568,24 @@ Fr. 196
 
 ZweitagesPatent
 
+Fr. 26
+
 Fr. 19
 
 Fr. 45
 
-Halbmoim Kanton
-natspatent
-
-Fr. 26
-
-Fr. 20
-
-9
-
-923.170
-Art der
-Patente
-
-Wohnort
-
 Tagespatent
-
-Taxe
-
-Wiederbe- Taxe
-völkerung WKSFV
-
-TOTAL
 
 Fr. 15
 
 Fr. 10
 
 Fr. 25
+
+Halbmoim Kanton
+natspatent
+
+Fr. 20
 
 Für die Tages- sowie Zweitagespatente wird eine Zusatzgebühr von maximal 5 Franken für die Ausstellungskosten verlangt.
 3
@@ -645,9 +650,12 @@ Fr. 296
 Für die Tages- sowie Zweitagespatente wird eine Zusatzgebühr von maximal 5 Franken für die Ausstellungskosten verlangt.
 4
 
-Verschiedene Gebühren
-TOTAL
+10
 
+Verschiedene Gebühren
+
+923.170
+TOTAL
 Ersatzpatent Kanal
 
 Fr. 10
@@ -669,9 +677,6 @@ sind, und deren Wohnort im Kanton Wallis ist, wird das Fischereipatent zum
 gleichen Preis wie für Einheimische abgegeben.
 6
 
-10
-
-923.170
 Art. 16
 
 Zusätzliche Fischereigebühr
@@ -684,23 +689,23 @@ oder 50 Franken pro Jahr zu entrichten.
 Die Erhebung dieser Gebühr erfolgt mittels Marken, die jährlich durch die
 Dienststelle auf Gesuch hin abgegeben werden. Die Pächterinnen oder
 Pächter sind verantwortlich für jegliches Fischen in ihren Gewässern. Das
-Fischen ohne die erforderliche Marke auf dem als Patent geltenden Dokument zieht strafrechtliche und administrative Folgen nach sich; in schwerwiegenden Fällen oder im Wiederholungsfall kann es die Aufhebung des
-Pachtvertrages zur Folge haben.
+Fischen ohne die erforderliche Marke auf dem als Patent geltenden Dokument zieht strafrechtliche und administrative Folgen nach sich; in schwerwiegenden Fällen oder im Wiederholungsfall kann es die Aufhebung des Pachtvertrages zur Folge haben.
 2
 
 Art. 17
 
-Zusatzgebühr für Nichtmitglieder
+Zusatzgebühr für Nichtmitglieder *
 
-Für die im Wallis wohnsässigen Fischerinnen und Fischer, die nicht einer
-dem Walliser Fischereiverband angeschlossenen Fischersektion angehören
-sowie für die nicht dem kantonalen Fischereiverband angeschlossenen Fischereisektionen wird für das Jahrespatent eine zusätzliche Gebühr von 80
-Franken und für die Halbmonatspatente eine solche von 40 Franken berechnet. Diese Gebühren dienen als Ausgleich für die von den Sektionen
-ausgeführten Wiederbevölkerungsarbeiten und ihrer Zusammenarbeit mit
-dem Staat in Fischereibelangen. Diese Gebühren werden dem WKSFV
-überwiesen.
+Für Fischerinnen und Fischer, unabhängig des Wohnsitzes, die nicht einer
+Fischersektion angehören welche dem WKSFV angeschlossenen ist, wird
+für das Jahrespatent eine zusätzliche Gebühr von 80 Franken und für die
+Halbmonatspatente eine solche von 40 Franken berechnet. Diese Gebühren
+dienen als Ausgleich für die von den Sektionen ausgeführten Wiederbevölkerungsarbeiten und ihrer Zusammenarbeit mit dem Kanton in Fischereibelangen. Diese Gebühren werden dem WKSFV überwiesen. *
 1
 
+11
+
+923.170
 Art. 18
 
 Spezialgebühr Gesundheit und Wiederbevölkerungstaxe
@@ -708,14 +713,9 @@ Spezialgebühr Gesundheit und Wiederbevölkerungstaxe
 Die Spezialgebühr für die Gesundheitsförderung nach dem entsprechenden Staatsratsbeschluss vom 2. November 2016 wird nur bei der erstmaligen Ausstellung des Jahrespatentes (Kanton oder Kanal) erhoben.
 1
 
-Die Wiederbevölkerungstaxe ist nur einmal pro Jahr, entweder bei der
-Ausstellung des kantonalen Jahrespatentes oder bei der Ausstellung des
-Jahrespatentes für die Kanäle, zu entrichten .
+Die Wiederbevölkerungstaxe ist nur einmal pro Jahr, entweder bei der Ausstellung des kantonalen Jahrespatentes oder bei der Ausstellung des Jahrespatentes für die Kanäle, zu entrichten .
 2
 
-11
-
-923.170
 3 Schutzmassnahmen
 Art. 19
 
@@ -765,12 +765,26 @@ sind, dürfen pro Tag maximal folgende Anzahl Fische entnommen werden:
 
 a)
 b)
+
+Hechte und Schleien
+Salmoniden
+
+4 pro Tag
+5 pro Tag, maximal 300 pro Jahr2)3)
+
+Für Abschnitte, die für künstliche Köder reserviert sind, wird das Mass auf 30 Zentimeter und für Abschnitte, die für das Fliegenfischen reserviert sind, auf 40 Zentimeter festgelegt.
+2)
+Die Fangzahlbeschränkung wird auf 8 pro Tag je Jahrespatent festgelegt, maximal
+300 pro Jahr.
+1)
+
+12
+
+923.170
 c)
 d)
 e)
 
-Hechte und Schleien
-Salmoniden
 Barsche (Egli)
 Elritze
 Karpfen
@@ -778,10 +792,6 @@ Karpfen
 Art. 21
 1
 
-1)
-
-4 pro Tag
-5 pro Tag, maximal 300 pro Jahr2)3)
 50 pro Tag
 50 pro Tag
 2 pro Tag
@@ -790,33 +800,26 @@ Krebse
 
 Die Krebse sind auf dem ganzen Gebiet des Kantons Wallis geschützt.
 
-Für Abschnitte, die für künstliche Köder reserviert sind, wird das Mass auf 30 Zentimeter und für Abschnitte, die für das Fliegenfischen reserviert sind, auf 40 Zentimeter fest
-gelegt.
-2)
-Die Fangzahlbeschränkung wird auf 8 pro Tag je Jahrespatent festgelegt, maximal 300
-pro Jahr.
-3)
-Für Abschnitte, die für das Fliegenfischen reserviert sind, wird die Fangzahlbeschränkung auf 2 pro Tag festgelegt.
-
-12
-
-923.170
 4 Schlussbestimmungen
 Art. 22
 
 Ausführung und Aufhebungen
 
 Das für die Fischerei zuständige Departement ist mit der Ausführung des
-vorliegenden Beschlusses betraut. Dieser Beschluss hebt jenen vom 27.
-November 2013 sowie dessen Nachträge auf.
+vorliegenden Beschlusses betraut. Dieser Beschluss hebt jenen vom 27. November 2013 sowie dessen Nachträge auf.
 1
+
+3)
+
+Für Abschnitte, die für das Fliegenfischen reserviert sind, wird die Fangzahlbeschränkung auf 2 pro Tag festgelegt.
 
 13
 
 923.170
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdat
+um
 28.11.2018
 18.11.2020
 18.11.2020
@@ -843,6 +846,13 @@ Beschluss
 18.11.2020
 
 Inkrafttreten
+
+Element
+
+Änderung
+
+Quelle Publikation
+
 01.01.2019
 01.01.2021
 01.01.2021
@@ -868,25 +878,116 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+
+RO/AGS 2018-075
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+
 18.11.2020
 
 01.01.2021
 
+geändert
+
+RO/AGS 2020-099
+
 18.11.2020
 
 01.01.2021
 
+geändert
+
+RO/AGS 2020-099
+
 18.11.2020
 18.11.2020
 18.11.2020
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
 
 01.01.2021
 01.01.2021
 01.01.2021
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 
-14
-
-Element
 Erlass
 Art. 2 Abs. 1, l)
 Art. 2 Abs. 1, y)
@@ -919,80 +1020,101 @@ Art. 9 Abs. 1, g),
 Art. 12 Abs. 3
 Art. 15 Abs. 2
 Art. 15 Abs. 3
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 1 Abs. 4
+Art. 2 Abs. 1, d)
+Art. 8 Abs. 1, b), 3.
+Art. 8 Abs. 1, f), 2.
+Art. 8 Abs. 1, f), 3.
+Art. 8 Abs. 1, i), 2.
+Art. 8 Abs. 1, i), 3.
+Art. 8 Abs. 1, j), 1.
+Art. 8 Abs. 1, j), 2.
+Art. 9 Abs. 1, d), 3.
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 14
+Art. 14 Abs. 1
+Art. 17
+
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+
+14
+
+923.170
+Beschlussdat Inkrafttreten
+um
+08.02.2023
+01.02.2023
+
+Element
 
 Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 
 Quelle Publikation
-RO/AGS 2018-075
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
+
+Art. 17 Abs. 1
 
 geändert
 
-RO/AGS 2020-099
+RO/AGS 2023-016
 
-geändert
-
-RO/AGS 2020-099
-
-geändert
-geändert
-geändert
-
-RO/AGS 2020-099
-RO/AGS 2020-099
-RO/AGS 2020-099
+15
 
 923.170
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 1 Abs. 4
+Art. 2 Abs. 1, d)
 Art. 2 Abs. 1, l)
 Art. 2 Abs. 1, y)
 Art. 4 Abs. 1, b)
@@ -1011,9 +1133,17 @@ Art. 4 Abs. 1, z)
 Art. 4 Abs. 1, aa)
 Art. 8 Abs. 1, b), 2.
 Art. 8 Abs. 1, b), 3.
+Art. 8 Abs. 1, b), 3.
 Art. 8 Abs. 1, b), 4.
+Art. 8 Abs. 1, f), 2.
+Art. 8 Abs. 1, f), 3.
+Art. 8 Abs. 1, i), 2.
 Art. 8 Abs. 1, i), 2.
 Art. 8 Abs. 1, i), 3.
+Art. 8 Abs. 1, i), 3.
+Art. 8 Abs. 1, j), 1.
+Art. 8 Abs. 1, j), 2.
+Art. 9 Abs. 1, d), 3.
 Art. 9 Abs. 1, f), 1.
 Art. 9 Abs. 1, g),
 2.2.2.
@@ -1021,12 +1151,25 @@ Art. 9 Abs. 1, g),
 2.3.2.
 Art. 9 Abs. 1, g),
 2.3.3.
+Art. 10 Abs. 1
+Art. 10 Abs. 2
 Art. 12 Abs. 3
+Art. 14
+Art. 14 Abs. 1
 Art. 15 Abs. 2
 Art. 15 Abs. 3
+Art. 17
 
-Beschluss
+16
+
+Beschlussdat
+um
 28.11.2018
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
 18.11.2020
 18.11.2020
 18.11.2020
@@ -1045,66 +1188,108 @@ Beschluss
 18.11.2020
 18.11.2020
 18.11.2020
+08.02.2023
 18.11.2020
+08.02.2023
+08.02.2023
 18.11.2020
+08.02.2023
 18.11.2020
+08.02.2023
+08.02.2023
+08.02.2023
+08.02.2023
 18.11.2020
 18.11.2020
 
 Inkrafttreten
-01.01.2019
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 
 Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 
 Quelle Publikation
+
+01.01.2019
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.02.2023
+01.01.2021
+01.02.2023
+01.02.2023
+01.01.2021
+01.02.2023
+01.01.2021
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.01.2021
+01.01.2021
+
+Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
 RO/AGS 2018-075
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
 RO/AGS 2020-099
 RO/AGS 2020-099
 RO/AGS 2020-099
@@ -1123,9 +1308,17 @@ RO/AGS 2020-099
 RO/AGS 2020-099
 RO/AGS 2020-099
 RO/AGS 2020-099
+RO/AGS 2023-016
 RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2023-016
 RO/AGS 2020-099
+RO/AGS 2023-016
 RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2023-016
 RO/AGS 2020-099
 RO/AGS 2020-099
 
@@ -1145,20 +1338,57 @@ geändert
 
 RO/AGS 2020-099
 
+08.02.2023
+08.02.2023
+18.11.2020
+08.02.2023
+08.02.2023
 18.11.2020
 18.11.2020
-18.11.2020
+08.02.2023
 
+01.02.2023
+01.02.2023
+01.01.2021
+01.02.2023
+01.02.2023
 01.01.2021
 01.01.2021
-01.01.2021
+01.02.2023
 
+geändert
+eingefügt
+geändert
+Titel geändert
 geändert
 geändert
 geändert
+Titel geändert
 
+RO/AGS 2023-016
+RO/AGS 2023-016
+RO/AGS 2020-099
+RO/AGS 2023-016
+RO/AGS 2023-016
 RO/AGS 2020-099
 RO/AGS 2020-099
-RO/AGS 2020-099
+RO/AGS 2023-016
 
-15
+923.170
+Element
+Art. 17 Abs. 1
+
+Beschlussdat Inkrafttreten
+um
+08.02.2023
+01.02.2023
+
+Änderung
+
+Quelle Publikation
+
+geändert
+
+RO/AGS 2023-016
+
+17
