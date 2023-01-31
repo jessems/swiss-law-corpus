@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.1"
 title: "RÈGLEMENT relatif à la classification des fonctions"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/223567/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24199"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2022 jusqu'au 31.01.2023 (Actuelle)
-Document généré le : 20.12.2022
+Entrée en vigueur dès le 01.02.2023 (Actuelle)
+Document généré le : 01.02.2023
 
 RÈGLEMENT
 relatif à la classification des fonctions
@@ -45,7 +45,7 @@ Entrée en vigueur
 
 règlement qui entre en vigueur le 1er décembre 2008.
 
-Annexes 1, 2, 3, 4, 5
+Annexes 1, 2, 3, 4, 5, 6
 1. Fonctions hors périmètre
 2. Grille des fonctions
 
@@ -54,12 +54,14 @@ Annexes 1, 2, 3, 4, 5
 3
 4
 5
+6
 
 Modifié par le règlement du 19.05.2010 entré en vigueur le 01.01.2011
 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
 Modifié par le règlement du 04.07.2018 entré en vigueur le 01.07.2018
 Modifié par le règlement du 15.09.2021 entré en vigueur le 01.07.2021
 Modifié par le règlement du 15.06.2022 entré en vigueur le 01.07.2022
+Modifié par le règlement du 02.11.2022 entré en vigueur le 01.02.2023
 
 1
 
@@ -127,7 +129,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -229,7 +231,7 @@ Encadrement de détenus
 
 2 Conduite
 
-Version 07.2022
+Version 12.2022
 
 Secteur
 
@@ -258,7 +260,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -300,7 +302,11 @@ ne
 
 1
 
-3 Inspection et protection
+1 PRESTATIONS
+A LA
+3 Inspection
+et POPULATION
+protection
 1 Traitement
 
 Contrôle - Inspection
@@ -361,7 +367,7 @@ Procureur général adjoint
 
 Préfet
 
-Version 07.2022
+Version 12.2022
 
 139
 
@@ -384,7 +390,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -426,7 +432,10 @@ ne
 
 1
 
-3 ENSEIGNEMENT - RECHERCHE - BIBLIOTHEQUE ET DOCUMENTATION
+1 PRESTATIONS
+A LA POPULATION
+3 ENSEIGNEMENT
+- RECHERCHE - BIBLIOTHEQUE ET DOCUMENTATION
 1 Enseignement
 1 Enseignement obligatoire et postobligatoire
 
@@ -505,7 +514,7 @@ Constitution de fond documentaire
 
 2 Conduite
 
-Version 07.2022
+Version 12.2022
 
 Equipe
 
@@ -538,7 +547,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -580,7 +589,10 @@ ne
 
 1
 
-4 INTERVENTIONS ET SOUTIENS EDUCATIFS, PSYCHOLOGIQUE ET SOCIAL - INSERTION PROFESSIONNELLE
+1 PRESTATIONS
+A LA POPULATION
+4 INTERVENTIONS
+ET SOUTIENS EDUCATIFS, PSYCHOLOGIQUE ET SOCIAL - INSERTION PROFESSIONNELLE
 1 Accueil de l'enfance
 1 Intervention
 
@@ -643,7 +655,7 @@ Conseil
 
 Secteur
 
-Version 07.2022
+Version 12.2022
 
 212
 
@@ -666,7 +678,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -708,6 +720,8 @@ ne
 
 1
 
+1 PRESTATIONS
+A LA POPULATION
 5 SANTE - LABORATOIRES
 1 Soins, réhabilitation et diagnostic
 1 Support
@@ -788,7 +802,7 @@ Profil expert
 
 4 Conduite
 
-Version 07.2022
+Version 12.2022
 
 Equipe
 
@@ -824,7 +838,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -866,7 +880,12 @@ ne
 
 1
 
-6 TERRITOIRE - ENVIRONNEMENT - PATRIMOINE
+1 PRESTATIONS
+A LA
+POPULATION
+6 TERRITOIRE
+- ENVIRONNEMENT
+- PATRIMOINE
 1 Entretien, construction et exploitation
 1 Support
 
@@ -937,7 +956,7 @@ Profil expert
 
 3 Conduite
 
-Version 07.2022
+Version 12.2022
 
 Domaine
 
@@ -966,7 +985,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -1008,7 +1027,11 @@ ne
 
 1
 
-7 FISCALITE - POURSUITES ET FAILLITES - ETAT CIVIL
+1 PRESTATIONS
+LA POPULATION
+7 FISCALITE A
+- POURSUITES
+ET FAILLITES - ETAT CIVIL
 1 Fiscalité
 1 Taxation - Finances - Inspection
 
@@ -1103,7 +1126,7 @@ Traitement
 
 2
 
-Version 07.2022
+Version 12.2022
 
 Secteur
 
@@ -1130,7 +1153,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -1172,7 +1195,11 @@ ne
 
 1
 
-2 SUPPORT INTERNE
+1 SUPPORT
+PRESTATIONS
+A LA POPULATION
+2
+INTERNE
 1 LOGISTIQUE
 1 Logistique
 1 Support
@@ -1211,7 +1238,7 @@ Conciergerie
 
 6 Conduite
 
-Version 07.2022
+Version 12.2022
 
 Equipe
 
@@ -1244,7 +1271,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -1286,7 +1313,10 @@ ne
 
 1
 
-2 TECHNOLOGIES DE L'INFORMATION
+1 PRESTATIONS
+A LA POPULATION
+2 TECHNOLOGIES
+DE L'INFORMATION
 1 Informatique
 1 Production, exploitation et support
 
@@ -1343,7 +1373,7 @@ Domaine
 2 Communication
 1 Médias
 
-Version 07.2022
+Version 12.2022
 
 Travaux techniques
 
@@ -1376,7 +1406,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -1418,7 +1448,10 @@ ne
 
 1
 
-3 ADMINISTRATION GENERALE - GESTION, CONSEIL ET CONTROLE
+1 PRESTATIONS
+A LA POPULATION
+3 ADMINISTRATION
+GENERALE - GESTION, CONSEIL ET CONTROLE
 1 Administration générale
 1 Support
 
@@ -1485,9 +1518,16 @@ Profil expert
 
 Domaine
 
-Version 07.2022
-
 363
+
+3 Ressources humaines
+1 Traitement
+
+Assistance
+
+Version 12.2022
+
+401
 
 10/11
 
@@ -1508,7 +1548,7 @@ u
 C pe
 h
 
-DCIRH / SPEV
+DGRH
 
 2
 
@@ -1550,12 +1590,16 @@ ne
 
 1
 
-3 CADRES DIRIGEANTS
+1 CADRES
+PRESTATIONS
+A LA POPULATION
+3
+DIRIGEANTS
 1 DIRECTION GENERALE
 1 Direction générale
 1 Management
 
-Version 07.2022
+Version 12.2022
 
 Profil cadre de direction
 
