@@ -1,19 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "412.215"
-title: "Verordnung des Regierungsrates über die Berufsmaturität an den Berufsfachschulen"
+title: "Verordnung über die Berufsmaturität an den Berufsfachschulen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213148/de"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/237296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18571"
 format: "pdf"
 ---
 
 412.215
 
-Verordnung des Regierungsrates über die Berufsmaturität
-an den Berufsfachschulen (BbM)
-vom 27. April 2015 (Stand 1. Januar 2022)
+Verordnung über die Berufsmaturität an den
+Berufsfachschulen * (BbM)
+vom 27. April 2015 (Stand 1. Februar 2023)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -35,7 +35,7 @@ bewilligen, namentlich für Personen, die berufsbegleitend den Berufsmaturitäts
 Berufsmaturitätskommission
 1 Das Departement für Erziehung und Kultur (Departement) ernennt eine Berufsmaturitätskommission pro Berufsfachschule mit der Ausbildung zur Berufsmaturität.
 2 Jede Berufsmaturitätskommission weist mindestens ein Mitglied der abgebenden
-Schulstufe und der Berufschulkommission auf.
+Schulstufe und der Berufsfachschulkommission auf. *
 3 Die Berufsmaturitätskommission entscheidet auf Antrag der Schulleitung über das
 Bestehen des Aufnahmeverfahrens und der Berufsmaturitätsprüfung.
 4 Sie übt die Aufsicht über die Prüfungen aus und erstattet der Chefin oder dem Chef
@@ -46,16 +46,14 @@ des Amtes Bericht über den Prüfungsverlauf.
 1
 
 412.215
-§ 4
 
 BbM
 
+§ 4
 Fachexpertinnen und -experten
-
-Die Berufsmaturitätskommissionen ernennen und entlassen Fachexpertinnen und experten.
+1 Die Berufsmaturitätskommissionen ernennen und entlassen Fachexpertinnen und
+-experten.
 2 Fachexpertinnen und -experten sind zur Weiterbildung verpflichtet.
-1
-
 § 5
 Dispens
 1 Die Schulleitungen entscheiden über den Dispens vom Unterricht eines einzelnen
@@ -96,42 +94,43 @@ Diese stellt die Koordination des Übertritts von der Sekundarstufe I in die Sek
 2
 
 § 9
-Empfehlung
-1 Die Lehrpersonen der von der Kandidatin oder vom Kandidaten zuletzt besuchten
-Schule geben mit der Anmeldung eine der folgenden Empfehlungen ab:
-Empfehlung A: vorbehaltlos empfohlen
-Empfehlung B: empfohlen
-Empfehlung C: bedingt empfohlen
-Empfehlung D: nicht empfohlen
-2 Für Kandidatinnen und Kandidaten, welche die Prüfung während des ersten Lehrjahres absolvieren, wird eine Empfehlung der Berufsfachschullehrpersonen eingeholt.
+Anmeldung und einzureichende Unterlagen *
+1 … *
+1bis Die Kandidatinnen und Kandidaten haben sich rechtzeitig gemäss den Vorgaben
+der Berufsmaturitätsschulen zur Aufnahmeprüfung anzumelden. *
+2 Die Klassenlehrperson der von der Kandidatin oder vom Kandidaten zuletzt besuchten Schule reicht der prüfenden Schule nach der Anmeldung das ausgefüllte
+Formular des Departements für Erziehung und Kultur mit der Einschätzung der Eignung der Kandidatin oder des Kandidaten ein. Mit dem Formular zur Einschätzung
+der Eignung wird eine der folgenden Empfehlungen abgegeben und begründet: *
+1. * Empfehlung A: vorbehaltlos empfohlen
+2. * Empfehlung B: empfohlen
+3. * Empfehlung C: bedingt empfohlen
+4. * Empfehlung D: nicht empfohlen
 § 10
 Prüfung
-1 Es werden folgende Fächer schriftlich geprüft:
-1.
-Deutsch
-2.
-Französisch
-3.
-Mathematik
+1 Alle Kandidatinnen und Kandidaten haben eine schriftliche Prüfung in den Fächern
+Deutsch und Mathematik zu absolvieren. *
+1bis Wer in der schriftlichen Prüfung einen Notendurchschnitt von unter 3.5 erreicht,
+hat die Prüfung nicht bestanden und wird zur mündlichen Prüfung nicht mehr zugelassen. *
+1ter Eine mündliche Prüfung auf Französisch hat abzulegen, wer in der schriftlichen
+Prüfung die Aufnahmeprüfung nach den Bedingungen von § 11 Abs. 1 und Abs. 2
+nicht bestanden und einen Notendurchschnitt von mindestens 3.5 erreicht hat. *
 2 Die Aufnahmeprüfung wird in der Regel in der 3. Klasse der Sekundarstufe I oder
 während des ersten Lehrjahres abgelegt.
-3 Die Prüfung beinhaltet den Schulstoff der 3. Klasse der Sekundarstufe I, soweit er
-bis zum Prüfungszeitpunkt zu erarbeiten war.
-§ 11
-Bestehen der Prüfung
-1 Die Aufnahmeprüfung hat bestanden,
+3 Der Prüfungsstoff, der Prüfungszeitpunkt und die Prüfungsdauer werden mindestens ein halbes Jahr vor dem ersten Prüfungstermin in geeigneter Form publiziert. *
+§ 10a * Bewertung
+1 Die Leistungen werden wie folgt bewertet:
 1.
-wer einen Notendurchschnitt von 4.0 erreicht hat,
+Note 6: sehr gut
 2.
-wer einen Notendurchschnitt von 3.7 erreicht hat und eine Empfehlung A
-besitzt,
+Note 5: gut
 3.
-wer einen Notendurchschnitt von 3.8 erreicht hat und eine Empfehlung B
-besitzt.
-2 Die Empfehlungen sind nur wirksam, wenn es sich bei der abgebenden Schule um
-eine staatliche Schule der obligatorischen Schulzeit handelt und die Schülerin oder
-der Schüler in den Prüfungsfächern das Niveau E der Sekundarschule besucht. Das
-Departement kann Empfehlungen privater Schulen für wirksam erklären.
+Note 4: genügend
+4.
+Note 3: nicht genügend
+5.
+Note 2: schwach
+6.
+Note 1: sehr schwach
 
 3
 
@@ -139,12 +138,44 @@ Departement kann Empfehlungen privater Schulen für wirksam erklären.
 
 BbM
 
-Die Schule kann ausnahmsweise eine Kandidatin oder einen Kandidaten trotz nicht
-bestandener Aufnahmeprüfung aufnehmen, wenn auf Grund besonderer Umstände
-sowie der Zeugnisse, der Beurteilung der Lehrpersonen der abgebenden Schule sowie der Examinationsberichte angenommen werden kann, dass sie oder er fähig ist,
-die gewünschte Abteilung zu durchlaufen.
+Für die schriftlichen Teilprüfungen eines Fachs werden Zehntelnoten, für die
+mündliche Prüfung Viertelnoten gesetzt. Die Prüfungsnote, die sich aus den Teilprüfungen zusammensetzt, und die Bestehensnote werden auf eine Stelle nach dem
+Komma gerundet.
+3 In der schriftlichen Prüfung werden die beiden Prüfungsfächer gleich gewichtet.
+2
+
+§ 11
+Bestehen der Prüfung
+1 Die Aufnahmeprüfung hat bestanden, wer in der schriftlichen Prüfung einen
+Notendurchschnitt von mindestens 4.0 erreicht. *
+2 Bei Kandidatinnen und Kandidaten, die in der schriftlichen Prüfung eine Durchschnittsnote von weniger als 4.0 erreichen, wird die Empfehlung berücksichtigt.
+Aufgenommen werden auch Kandidatinnen und Kandidaten mit *
+1. * Empfehlung A und einem Notendurchschnitt in der schriftlichen Prüfung von
+mindestens 3.7,
+2. * Empfehlung B und einem Notendurchschnitt in der schriftlichen Prüfung von
+mindestens 3.8 oder
+3. * Empfehlung C und einem Notendurchschnitt in der schriftlichen Prüfung von
+mindestens 3.9.
+2bis Wer aus schriftlicher und mündlicher Prüfung mindestens einen Notendurchschnitt von 4.0 erzielt, hat ebenfalls bestanden. Die schriftliche und die mündliche
+Prüfung werden gleich gewichtet. *
+3 Die Schule kann ausnahmsweise eine Kandidatin oder einen Kandidaten trotz nicht
+bestandener Aufnahmeprüfung auf Grund besonderer Umstände aufnehmen, wenn
+angenommen werden kann, dass die Schülerin oder der Schüler fähig ist, die Ausbildung zur Berufsmaturität zu durchlaufen. *
 4 Die bestandene Aufnahmeprüfung berechtigt zur Aufnahme des Berufsmaturitätsunterrichts innerhalb zweier Jahre.
-3
+§ 11a * Privatschulen und Privatunterricht
+1 Privatschulen können ihre Empfehlungen beim Departement anerkennen lassen.
+Eine Anerkennung im Zusammenhang mit dem Aufnahmeverfahren der kantonalen
+Maturitätsschulen gilt auch im Aufnahmeverfahren für die Ausbildung zur Berufsmaturität.
+2 Kandidatinnen oder Kandidaten aus Privatschulen mit anerkannten Empfehlungen
+werden gleichbehandelt wie diejenigen aus öffentlichen Schulen.
+3 Bei Kandidatinnen und Kandidaten aus einem Privatunterricht oder aus einer Privatschule, die über keine Anerkennung der Empfehlung verfügt, gilt die Prüfung als
+bestanden, wenn der Notendurchschnitt der schriftlichen Prüfung oder der Notendurchschnitt aus schriftlicher und mündlicher Prüfung mindestens 4.0 beträgt.
+
+4
+
+BbM
+
+412.215
 
 § 12
 Aufnahme
@@ -170,14 +201,8 @@ Vorleistungen können zur Dispensation von einzelnen Teilprüfungen führen. Die
 Schulen bieten Vorkurse und Beratung an.
 3 Das Amt bestimmt die für die Durchschnittsnote massgebenden Fächer, die
 massgebenden Berufsfelder zur entsprechenden Ausrichtung der Berufsmaturität,
-die Fächer der Aufnahmeprüfungen, die anrechenbaren Vorleistungen sowie die Fächer, welche von den Berufsfachschullehrpersonen zur Empfehlung führen.
+die Fächer der Aufnahmeprüfungen und die anrechenbaren Vorleistungen. *
 4 Die Aufnahme erfolgt definitiv.
-
-4
-
-BbM
-
-412.215
 
 4. Promotion und Abschluss
 § 15
@@ -188,6 +213,16 @@ Promotion
 Organisation der Berufsmaturitätsprüfung
 1 Die Berufsmaturitätsprüfung wird von der Schulleitung organisiert und in der Regel von den Lehrpersonen abgenommen, welche die Kandidatinnen und Kandidaten
 in den Prüfungsfächern unterrichtet haben.
+1)
+
+SR 412.103.1
+
+5
+
+412.215
+
+BbM
+
 § 17
 Prüfungsfächer, -stoff und -modalitäten
 1 Die Prüfungsfächer, der Prüfungsstoff und die Prüfungsmodalitäten richten sich
@@ -208,23 +243,10 @@ Wiederholung der Prüfung
 Eidgenössische Berufsmaturität
 1 Wer die Prüfung bestanden hat und im Besitze des eidgenössischen Fähigkeitsausweises ist, erhält die eidgenössische Berufsmaturität, die von der Chefin oder dem
 Chef des Departements und der Rektorin oder dem Rektor unterzeichnet wird.
-
-1)
-
-SR 412.103.1
-
-5
-
-412.215
 § 22
-
-BbM
-
 Rechtsmittel
-
-Die Anfechtbarkeit von Entscheiden richtet sich nach § 44 des Gesetzes über die
+1 Die Anfechtbarkeit von Entscheiden richtet sich nach § 44 des Gesetzes über die
 Berufsbildung und die Mittelschulen (Sekundarstufe II)1).
-1
 
 5. … *
 § 23 *
@@ -244,31 +266,181 @@ BbM
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
+§ 3 Abs. 2
+§9
+§ 9 Abs. 1
+§ 9 Abs. 1bis
+§ 9 Abs. 2
+§ 9 Abs. 2, 1.
+§ 9 Abs. 2, 2.
+§ 9 Abs. 2, 3.
+§ 9 Abs. 2, 4.
+§ 10 Abs. 1
+§ 10 Abs. 1, 1.
+§ 10 Abs. 1, 2.
+§ 10 Abs. 1, 3.
+§ 10 Abs. 1bis
+§ 10 Abs. 1ter
+§ 10 Abs. 3
+§ 10a
+§ 11 Abs. 1
+§ 11 Abs. 1, 1.
+§ 11 Abs. 1, 2.
+§ 11 Abs. 1, 3.
+§ 11 Abs. 2
+§ 11 Abs. 2, 1.
+§ 11 Abs. 2, 2.
+§ 11 Abs. 2, 3.
+§ 11 Abs. 2bis
+§ 11 Abs. 3
+§ 11a
 § 14 Abs. 1
+§ 14 Abs. 3
 Titel 5.
 § 23
 
 Beschluss
 27.04.2015
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
 21.12.2021
+24.05.2022
 21.12.2021
 21.12.2021
 
 Inkrafttreten
 01.08.2015
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 01.01.2022
+01.02.2023
 01.01.2022
 01.01.2022
 
 Änderung
 Erstfassung
 geändert
+geändert
+Titel geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 aufgehoben
 
 Amtsblatt
 18/2015
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
+22/2022
 51/2021
+22/2022
 51/2021
 51/2021
 
