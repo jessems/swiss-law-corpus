@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.12"
 title: "Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit und über den Nachrichtendienst"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/550.12/versions/7330/show_as_json"
+version: "2023-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/550.12/versions/8612/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6007"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit und über den Nachrichtendienst
 
-vom 20.08.2019 (Fassung in Kraft getreten am 01.02.2022)
+vom 20.08.2019 (Fassung in Kraft getreten am 01.02.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -51,6 +51,14 @@ beschliesst:
 
 <sup>2</sup> Als solche übt sie namentlich alle Aufgaben aus, die das Bundesrecht der kantonalen Vollzugsbehörde überträgt.
 
+###### Art. 3a Präventiv-polizeiliche Massnahmen
+
+<sup>1</sup> Die Kantonspolizei ist die zuständige kantonale Behörde für die Beantragung, die Koordination, den Vollzug und die Kontrolle der Massnahmen nach den Artikeln 23e und folgende BWIS[^1].
+
+<sup>2</sup> Die sozialen, integrativen oder therapeutischen Massnahmen nach Artikel 23f Abs. 2 BWIS[^2] werden auf Empfehlung der Kantonspolizei von den zuständigen Ämtern des Kantons und der Gemeinden angeordnet.
+
+<sup>3</sup> Das Amt für Justizvollzug und Bewährungshilfe (JVBHA) ist die zuständige kantonale Behörde für den Vollzug und die Kontrolle der elektronischen Überwachung im Sinne von Artikel 23q Abs. 2 BWIS[^3].
+
 ###### Art. 4 Sicherheitsprüfung
 
 <sup>1</sup> Die Direktion kann die Beamtinnen und Beamten der Kantonspolizei, die bei Aufgaben zur Wahrung der inneren Sicherheit mitwirken, einer Sicherheitsprüfung unterziehen.
@@ -77,6 +85,7 @@ beschliesst:
 |---|---|---|---|---|
 | 20.08.2019 | Erlass | Grunderlass | 01.01.2020 | 2019_065 |
 | 11.03.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
+| 31.01.2023 | Art. 3a | eingefügt | 01.02.2023 | 2023_009 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -84,3 +93,8 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 20.08.2019 | 01.01.2020 | 2019_065 |
 | Art. 1 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 3a | eingefügt | 31.01.2023 | 01.02.2023 | 2023_009 |
+
+[^1]: SR 120
+[^2]: SR 120
+[^3]: SR 120

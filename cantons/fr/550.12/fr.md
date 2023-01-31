@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.12"
 title: "Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit und über den Nachrichtendienst"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/550.12/versions/7330/show_as_json"
+version: "2023-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/550.12/versions/8612/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6007"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur les mesures visant au maintien de la sûreté intérieure et sur le renseignement
 
-du 20.08.2019 (version entrée en vigueur le 01.02.2022)
+du 20.08.2019 (version entrée en vigueur le 01.02.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -51,6 +51,14 @@ Arrête:
 
 <sup>2</sup> Elle exerce, à ce titre, notamment toutes les tâches confiées par le droit fédéral à l'autorité d'exécution cantonale.
 
+###### Art. 3a Mesures de police préventive
+
+<sup>1</sup> La Police cantonale est l'autorité cantonale compétente pour la demande, la coordination, l'exécution et le contrôle des mesures visées aux articles 23e et suivants LMSI[^1].
+
+<sup>2</sup> Les mesures sociales, intégratives ou thérapeutiques prévues par l'article 23f al. 2 LMSI[^2] sont ordonnées par les services cantonaux ou communaux compétents sur recommandation de la Police cantonale.
+
+<sup>3</sup> Le Service de l'exécution des sanctions pénales et de la probation (SESPP) est l'autorité cantonale compétente pour l'exécution et le contrôle en matière de surveillance électronique au sens de l'article 23q al. 2 LMSI[^3].
+
 ###### Art. 4 Contrôles de sécurité
 
 <sup>1</sup> Les agents et agentes de la Police cantonale qui coopèrent à des tâches visant au maintien de la sûreté intérieure peuvent être assujettis, par la Direction, à un contrôle de sécurité.
@@ -77,6 +85,7 @@ Arrête:
 |---|---|---|---|---|
 | 20.08.2019 | Acte | acte de base | 01.01.2020 | 2019_065 |
 | 11.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_030 |
+| 31.01.2023 | Art. 3a | introduit | 01.02.2023 | 2023_009 |
 
 # Tableau des modifications – Par article
 
@@ -84,3 +93,8 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 20.08.2019 | 01.01.2020 | 2019_065 |
 | Art. 1 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 3a | introduit | 31.01.2023 | 01.02.2023 | 2023_009 |
+
+[^1]: RS 120
+[^2]: RS 120
+[^3]: RS 120
