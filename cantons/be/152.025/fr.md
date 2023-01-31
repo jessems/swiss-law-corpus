@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214410/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/242235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -15,117 +15,79 @@ format: "pdf"
 
 Ordonnance
 sur les procédures de consultation et de corapport (OPC)
-du 26.06.1996 (état au 01.03.2022)
+du 21.12.2022 (état au 01.02.2023)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 41 et 50, lettres c et d de la loi du 20 juin 1995 sur l'organisation
-du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1), sur proposition de la Chancellerie d'Etat,
+vu l'article 79, alinéa 1, lettre c et l'article 90, alinéa 1, lettre e de la Constitution
+cantonale (ConstC)1) ainsi que les articles 41 et 50, alinéa 1, lettres c et d de la
+loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration
+(loi d'organisation, LOCA)2),
+sur proposition de la Chancellerie d'État,
 arrête:
 
-1 Dispositions générales
+1 Champ d'application
 Art. 1
-Champ d'application
 1
 La présente ordonnance règle
 a
-
-la procédure préliminaire (procédure de consultation, autres formes de
-consultation externe),
 b
-la procédure de corapport,
 c
-les consultations sur les projets de la Confédération.
-2
-Les dispositions de la législation sur le Grand Conseil concernant la procédure de consultation relative aux initiatives parlementaires sont réservées.
-Art. 2
-Participation politique
-1
-Les dispositions concernant la participation politique du Jura bernois et de la
-population francophone de l'arrondissement administratif de Biel/Bienne sont
-applicables dans tous les cas. *
-Art. 3 *
-Suivi législatif
-1
-Tous les projets d’actes législatifs qui sont envoyés aux Directions et à la
-Chancellerie d’Etat pour avis sont en même temps soumis au Service de législation, des affaires jurassiennes et du bilinguisme de la Chancellerie d’Etat.
-2
+d
 
-Les projets d’ordonnances de Direction sont soumis pour avis au Service de
-législation, des affaires jurassiennes et du bilinguisme dans les deux langues
-officielles même si les Directions et la Chancellerie d’Etat ne sont pas consultées.
+la procédure de consultation,
+la consultation,
+la procédure de corapport,
+les procédures de consultation sur les projets de la Confédération.
+2
+Les dispositions de la législation sur le Grand Conseil concernant la procédure de consultation sont réservées.
+
+2 Procédure de consultation
+2.1 Généralités
+Art. 2
+But
+1
+La procédure de consultation sert à requérir l'avis des autorités cantonales,
+des communes, des Églises nationales, des partis politiques, des organisations
+patronales et syndicales ainsi que des autres milieux intéressés au sujet des
+projets qui revêtent une importance politique.
 1)
 
+RSB 101.1
 RSB 152.01
 * Tableaux des modifications à la fin du document
-96-49
+23-002
+2)
 
 152.025
 
 2
 
-3
-
-Les projets législatifs sont adressés au Service de législation, des affaires jurassiennes et du bilinguisme dans les deux langues officielles. Si cela n’est pas
-possible, la traduction lui est remise au plus vite pour contrôle.
-4
-
-Les questions particulières concernant l’entrée en vigueur et la publication officielle doivent être réglées avec le Service de législation, des affaires jurassiennes et du bilinguisme de la Chancellerie d’Etat au plus tard pendant la pro cédure de corapport.
-Art. 3a *
-
-Coordination avec l’autorité de surveillance de la protection des
-données
-1
-Les projets d’actes législatifs et d’autres mesures au sens de l’article 34, alinéa 1, lettre k de la loi du 19 février 1986 sur la protection des données
-(LCPD)1), qui concernent le traitement de données personnelles et la protection
-des données sont soumis à l’autorité de surveillance de la protection des don nées.
-Art. 3b *
-Participation de la Direction de la magistrature
-1
-Les projets d'actes législatifs et d'autres affaires concernant les autorités judiciaires ou le Ministère public sont soumis à la Direction de la magistrature.
-
-2 Procédure de consultation en procédure préliminaire
-2.1 Procédure de consultation
-2.1.1 Généralités
-Art. 4 *
-Principe
-1
-La procédure de consultation requiert l’avis des autorités cantonales, des
-communes, des Eglises nationales, des partis politiques, des organisations patronales et syndicales et des autres milieux intéressés au sujet des projets qui
-revêtent une importance politique.
 2
 
-La procédure de consultation est généralement menée par voie électronique.
-
-Art. 5
+Elle permet de déterminer si un projet du canton est matériellement correct,
+exécutable et susceptible d’être bien accepté.
+Art. 3
 Objet
 1
 La procédure de consultation est organisée
 a
 b
 c
-1)
-
-sur les projets de modifications constitutionnelles,
-sur les projets de loi,
-sur les projets d'arrêtés de principe du Grand Conseil,
-RSB 152.04
-
-3
-
-152.025
-
 d
 
+sur les projets de modifications constitutionnelles;
+sur les projets de loi;
+sur les projets d'arrêtés de principe du Grand Conseil;
 sur les projets d'actes législatifs qui ont des incidences considérables
-pour les communes,
+pour les communes;
 e
-dans les cas où le droit cantonal le prescrit.
+lorsque des prescriptions cantonales l'exigent.
 2
-Il est possible de renoncer à la consultation pour les projets revêtant peu d'importance.
+Il est possible de renoncer à la procédure de consultation pour les projets revêtant peu d'importance.
 3
 
 Les projets suivants peuvent également faire l'objet d'une procédure de
-consultation si leur portée ou des circonstances particulières le justifient:
+consultation si leur portée ou des circonstances particulières le justifient, notamment:
 a
 b
 c
@@ -138,468 +100,358 @@ décrets,
 ordonnances,
 arrêtés du Grand Conseil.
 
-2.1.2 Déroulement
-Art. 6
+Art. 4
+Participation
+1
+Toute autorité, organisation ou personne physique peut participer à la procédure de consultation et soumettre un avis.
+2
+
+La Chancellerie d'État tient une liste des destinataires de tous les projets soumis à la procédure de consultation. Cette liste comprend
+a
+b
+c
+d
+e
+f
+g
+h
+i
+k
+
+la Direction administrative de la magistrature,
+le Tribunal administratif,
+les associations des communes bernoises,
+les communes de plus de 10'000 habitantes et habitants,
+les régions d'aménagement et les conférences régionales,
+le Conseil du Jura bernois (CJB),
+le Conseil des affaires francophones de l'arrondissement de Biel/Bienne
+(CAF),
+l'Association des préfètes et préfets bernois,
+les Églises nationales,
+la Communauté d'intérêt des communautés israélites du canton de Berne,
+
+3
+
+152.025
+
+l
+
+les partis politiques représentés au Grand Conseil ainsi que leur jeunesse
+de parti au niveau cantonal,
+m les associations faîtières patronales et syndicales du canton de Berne ainsi que les associations syndicales du secteur public,
+n
+les associations faîtières des organisations féminines et masculines bernoises,
+o
+la Commission de l'égalité,
+p
+le Contrôle des finances,
+q
+le Bureau cantonal pour la surveillance de la protection des données
+(BPD),
+r
+le Service de législation, des affaires jurassiennes et du bilinguisme de la
+Chancellerie d’État (LJB).
+3
+Les Directions et la Chancellerie d'État peuvent
+a
+
+compléter la liste figurant à l'alinéa 2 avec les noms des autres autorités
+et organisations à consulter dans leurs domaines;
+b
+soumettre leur propre avis à la Direction en charge du projet ou à la
+Chancellerie d'État; un tel avis n'est pas public.
+5
+Lorsque le Grand Conseil ou l'un de ses organes ouvre une procédure de
+consultation, le Conseil-exécutif figure également parmi les destinataires.
+
+2.2 Déroulement
+Art. 5
 Ouverture
 1
 Le Conseil-exécutif décide de l'ouverture de la procédure de consultation sur
-proposition de la Direction compétente ou de la Chancellerie d'Etat.
+proposition de la Direction compétente ou de la Chancellerie d'État.
 2
 
-…*
-
+La Chancellerie d'État publie sur Internet, dans les deux langues officielles,
+les documents soumis à la consultation, avec indication du délai de réponse.
 3
 
-Le projet des documents à soumettre à la consultation et le projet de communiqué de presse sont joints à la proposition adressée au Conseil-exécutif. *
+La Direction compétente ou la Chancellerie d'État informe les destinataires de
+l'ouverture de la procédure de consultation et leur fournit la documentation correspondante, avec indication du délai de réponse.
+Art. 6
+Délai
+1
+Le délai de consultation est en principe de trois mois. Il est notamment fonction de la nature et de l'ampleur du projet.
+2
+
+Des délais plus courts peuvent être fixés en cas d'urgence.
+
 Art. 7
-Déroulement
+Forme
 1
-Le déroulement de la procédure de consultation est du ressort de la Direction
-compétente ou de la Chancellerie d'Etat.
-2
-
-La Direction compétente ou la Chancellerie d’Etat envoie les documents soumis à la consultation par voie électronique et communique le délai de réponse
-aux destinataires. *
-3
-
-La liste de tous les destinataires et, en règle générale, une liste de questions
-sont jointes aux documents envoyés en consultation.
-4
-
-L'invitation à la consultation est adressée à l'organe directeur de l'autorité ou
-de l'organisation consultée.
-Art. 8
-Langue
-1
-Les documents soumis à la consultation sont rédigés en allemand et en français et en principe adressés à tous les destinataires dans les deux langues.
+L’avis est formulé par écrit.
 
 152.025
 
 4
 
-Art. 9
-Délai
-1
-Le délai de consultation est en principe de trois mois. Il est notamment fonction de la nature et de l'ampleur du projet. Les vacances et les jours fériés sont
-pris en considération.
 2
 
-Des délais plus courts peuvent être fixés en cas d'urgence.
+Les autorités et les personnes suivantes sont tenues de soumettre leur avis
+sous la forme numérique prévue par l'invitation à la procédure de consultation:
+a
+b
+c
 
-Art. 10
-Forme
-1
-L’avis est formulé par écrit. Il peut être déposé par voie électronique ou sur
-support papier. *
-2
-
-Pour de justes motifs, en particulier lorsque le projet est urgent, le Conseilexécutif peut décider que la consultation aura lieu par voie de conférence et
-non par écrit. La consultation fait l'objet d'un procès-verbal.
+autorités,
+personnes morales,
+personnes physiques participant à la procédure de consultation dans le
+cadre de leur activité professionnelle.
 3
+Pour de justes motifs, notamment lorsque le projet est urgent, le Conseil-exécutif peut décider que la consultation aura lieu par voie de conférence et non
+par écrit; celle-ci fait l'objet d'un procès-verbal.
+4
 
 Le dépôt d'un avis écrit reste possible dans les cas de consultation par voie
 de conférence.
-Art. 11 *
-Evaluation
+Art. 8
+Évaluation, publication sur Internet et rapport
 1
-La Direction compétente ou la Chancellerie d’Etat dépouille les avis et met le
-projet au net. Les avis des Directions et de la Chancellerie d’Etat sont dépouillés séparément.
+La Direction compétente ou la Chancellerie d’État évalue les avis et les procès-verbaux des consultations par voie de conférence et met le projet au net,
+en procédant toutefois à une évaluation séparée des éventuels avis des Directions et de la Chancellerie d’État.
 2
+
+Le dépôt d’un avis ne confère pas le droit de recevoir une réponse ni d’être
+consulté une nouvelle fois.
+3
+
+À l'issue de la procédure de consultation, les avis et les procès-verbaux des
+consultations par voie de conférence sont publiés sur Internet. Sont exceptés
+les éventuels avis des Directions et de la Chancellerie d'État.
+4
+
+Les tableaux d'évaluation compilés par l'administration sont mis à la disposition des commissions parlementaires pour l'examen préalable des projets qui
+relèvent de leur domaine de compétence. Sont exceptés les éventuels avis des
+Directions et de la Chancellerie d'État.
+5
 
 Le rapport présente sous une forme appropriée le résultat de la procédure de
-consultation et indique les points principaux sur lesquels le projet est contesté.
-Les avis des Directions et de la Chancellerie d’Etat ne sont pas mentionnés.
+consultation et indique les points principaux sur lesquels le projet est contesté,
+sans toutefois mentionner les éventuels avis des Directions et de la Chancellerie d'État.
 
-2.1.3 Information du public
-Art. 12
-Publication
+3 Consultation
+Art. 9
 1
-La Chancellerie d’Etat annonce l’ouverture de la procédure de consultation en
-publiant un avis dans la Feuille officielle et sur le site Internet du canton. *
-2
-
-L'avis indique
-
-a
-b
-c*
-
-le titre du projet soumis à la consultation,
-le délai de réponse,
-le service chargé de mener la procédure de consultation et de répondre
-aux éventuelles questions complémentaires,
-d * l’adresse Internet des documents soumis à la consultation,
-e * le droit pour chacun et chacune de participer à la consultation (art. 16 et
-17a).
-Art. 13 *
-
-…
+Le Conseil-exécutif, les Directions, la Chancellerie d'État et, selon le règlement interne de ces dernières, leurs offices peuvent consulter les milieux intéressés.
 
 5
 
 152.025
 
-Art. 14
-Information des médias
-1
-L’Office de la communication annonce l’ouverture de la procédure de consultation portant sur un projet du canton et remet par voie électronique les documents soumis à la consultation aux professionnels des médias accrédités. *
 2
 
-En règle générale, une conférence de presse est organisée pour présenter
-les projets de grande envergure.
-Art. 15
-Principe de la publicité
-1
-Les documents soumis à la consultation, les avis émis, les procès-verbaux
-des consultations menées par voie de conférence et les rapports d’évaluation
-sont accessibles au public. *
-2
+Le rapport présente sous une forme appropriée le résultat de la consultation
+et indique les points principaux sur lesquels le projet est contesté.
 
-Il incombe à la Chancellerie d’Etat de publier les documents soumis à la
-consultation dès l’adoption de l’arrêté du Conseil-exécutif sur l’ouverture de la
-procédure de consultation. *
-3
-
-Les Directions ou la Chancellerie d’Etat décident de la publication éventuelle
-des avis émis, des procès-verbaux des consultations menées par voie de
-conférence et des rapports d’évaluation. Les avis des Directions et de la Chancellerie d’Etat sont confidentiels. *
-4
-
-Lorsqu'il s'agit d'un projet de grande envergure, l'Office de la communication
-diffuse une information sur les résultats de la consultation. *
-
-2.1.4 Destinataires
-Art. 16
-Liste des destinataires
-1
-La Chancellerie d'Etat tient une liste des destinataires de tous les projets soumis à la consultation. Cette liste comprend *
-a
-les Directions de l'administration cantonale et la Chancellerie d'Etat,
-b * le Service de législation, des affaires jurassiennes et du bilinguisme de la
-Chancellerie d’Etat,
-c
-la Commission de l'égalité,
-d * la Direction de la magistrature,
-e
-le Tribunal administratif,
-f* …
-g
-les Eglises nationales,
-h
-la Communauté d'intérêt des communautés israélites du canton de Berne,
-i
-les associations des communes bernoises,
-k
-les communes de plus de 10 000 habitants,
-l
-les conférences régionales,
-
-152.025
-
-6
-
-m * le Conseil du Jura bernois,
-n * le Conseil des affaires francophones de l'arrondissement de Biel/Bienne,
-o
-l'Association des préfets bernois,
-p
-les partis politiques représentés au Grand Conseil,
-q
-les associations faîtières patronales et syndicales du canton de Berne et
-r
-les associations faîtières des organisations féminines bernoises.
-2
-La Chancellerie d’Etat publie la liste des destinataires. *
-3
-
-Chaque Direction et la Chancellerie d'Etat peuvent compléter cette liste avec
-les noms des autres autorités et organisations à consulter dans leurs domaines.
-Art. 17
-Demandes d'inscription
-1
-Les demandes d'inscription sur la liste des destinataires de tous les projets
-soumis à la consultation (art. 16, 1er al.) sont adressées à la Chancellerie
-d'Etat qui statue. Une décision de rejet peut être contestée selon les dispositions de la loi sur la procédure et la juridiction administratives 1).
-2
-
-Les demandes d'inscription sur les listes complémentaires des Directions ou
-de la Chancellerie d'Etat (art. 16, 3e al.) sont adressées à la Direction compétente ou à la Chancellerie d'Etat. Il n'existe pas de droit à l'inscription sur ces
-listes.
-Art. 17a * Autres participants et participantes
-1
-Les organisations et les particuliers qui ne figurent pas sur la liste des destinataires au sens de l’article 16 peuvent également déposer un avis par écrit.
-Art. 17b * Traitement des avis
-1
-Il est pris connaissance des avis exprimés, qui sont pondérés et évalués.
-2
-
-Le dépôt d’un avis ne confère pas le droit de recevoir une réponse ni d’être
-consulté une seconde fois.
-
-2.1.5 Frais
-Art. 18 *
-Accès gratuit
-1
-Les documents soumis à la consultation sont accessibles gratuitement sur Internet.
-
-1)
-
-RSB 155.21
-
-7
-
-152.025
-
-Art. 19 *
-Remise des documents contre paiement
-1
-Les documents soumis à la consultation peuvent être obtenus sur support papier auprès du service compétent contre paiement d’un émolument (art. 25 de
-l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale, OEmo)1).
-Art. 20 *
-Consultation des documents
-1
-La consultation des documents officiels des procédures de consultation est
-gratuite une fois la procédure achevée.
-
-2.2 Autres formes de consultation
-Art. 21
-1
-Durant la procédure préliminaire, les Directions, la Chancellerie d'Etat et,
-conformément au règlement interne de ces dernières, leurs offices peuvent
-consulter les milieux intéressés en dehors d'une procédure de consultation
-également.
-2
-
-Dans les cas visés à l'article 5, 1er alinéa, une telle consultation ne remplace
-pas la procédure de consultation.
-3
-
-Le rapport soumis au Conseil-exécutif présente sous une forme appropriée le
-résultat de la procédure de consultation et indique les points principaux sur lesquels le projet est contesté.
-
-3 Procédure de corapport
-Art. 22
-Principe
+4 Procédure de corapport
+4.1 Généralités
+Art. 10
+But
 1
 La procédure de corapport sert à la formation de l'opinion et à l'élimination
 des divergences à l'échelon du Conseil-exécutif.
 2
 
+Elle n'est pas publique.
+
+Art. 11
+Objet
+1
+La procédure de corapport est menée
 a
+
+auprès de toutes les Directions et de la Chancellerie d'État
+1. sur les projets d'actes législatifs, d'arrêtés de principe du Grand
+Conseil ainsi que d'initiatives et de rapports du Conseil-exécutif au
+Grand Conseil,
+2. avant la décision d'ouvrir une procédure de consultation (art. 5),
 b
+auprès des Directions concernées ou intéressées et de la Chancellerie
+d'État, dans la mesure où
+1. elles répondent à des interventions parlementaires, conformément à
+l'attribution du Conseil-exécutif ou après concertation;
+2. plusieurs Directions ou états-majors sont parties prenantes à une affaire ou y sont intéressés (art. 36, al. 1 LOCA);
+3. la législation spéciale l'exige;
+4. le Conseil-exécutif en décide ainsi par voie d'arrêté.
+2
+Il est possible de renoncer à la procédure de corapport
+a
 
-1)
+3)
+4)
 
-La procédure de corapport a lieu
-sur le projets d'actes législatifs, d'arrêtés de principe du Grand Conseil,
-d'initiatives et de rapports du Conseil-exécutif au Grand Conseil, auprès
-des Directions et de la Chancellerie d'Etat;
-sur les réponses aux interventions parlementaires, conformément à l'attribution du Conseil-exécutif;
+sur les actes législatifs
+1. en cas de rectifications au sens des articles 25 ss de la loi du 18 janvier 1993 sur les publications officielles (LPO)3),
+2. en cas d'adaptation de la législation suite à la suppression ou à la
+modification du territoire de communes au sens de l'article 4a de la
+loi du 16 mars 1998 sur les communes (LCo)4),
 
-RSB 154.21
+RSB 103.1
+RSB 170.11
 
 152.025
+b
 
-8
+6
 
-dans les autres cas prévus à l'article 36 LOCA 1) et lorsque la législation
-spéciale l'exige, auprès des Directions concernées ou de la Chancellerie
-d'Etat;
-d
-sur ordre du Conseil-exécutif conformément à sa décision;
-e
-dans des cas particuliers avant que ne soit décidée l'ouverture d'une procédure de consultation (art. 6), auprès des Directions et de la Chancellerie d'Etat.
-3
-La procédure de corapport a lieu juste avant que la Direction ou la Chancellerie d'Etat soumette le projet au Conseil-exécutif pour décision, indépendamment de toute consultation durant la procédure préliminaire.
-c
+sur les affaires du Conseil-exécutif, en cas de situation de crise; toutefois,
+les Directions concernées au premier chef ou la Chancellerie d'État, lorsqu'elle est concernée au premier chef, doivent être consultées de manière
+appropriée.
 
-Art. 23 *
+Art. 12
+Calendrier
+1
+La procédure de corapport a lieu en règle générale juste avant que la Direction ou la Chancellerie d'État soumette le projet au Conseil-exécutif pour décision.
+Art. 13
 Forme
 1
-La procédure de corapport se déroule par écrit, sur support papier ou électronique.
+La procédure de corapport se déroule sous forme numérique.
 2
 
-Si la Direction des finances est la seule à être consultée conformément à la
-législation sur les finances cantonales, les documents sont envoyés sur support papier.
-Art. 24
+Les procédures de corapport concernant les affaires du Conseil-exécutif classées secrètes peuvent se dérouler sur support papier.
+Art. 14
 Délai
 1
-Le délai de réponse est d’au moins trois semaines. Il est prolongé dans une
-mesure appropriée lorsqu’il court durant une période de vacances du Conseilexécutif. *
+Le délai de réponse est d’au moins trois semaines.
 2
+
+Il est prolongé dans une mesure appropriée lorsqu’il court durant une période
+de vacances du Conseil-exécutif.
+3
 
 a
 b
 
 Il est possible de fixer un délai plus court
 dans les cas d'urgence,
-lorsque les Directions et la Chancellerie d'Etat ont déjà été consultées durant la procédure préliminaire.
+lorsque les Directions et la Chancellerie d'État ont déjà été consultées.
 
-Art. 25 *
+Art. 15
 Résultat
 1
-La lettre au Conseil-exécutif concernant l’inscription du projet à l’ordre du jour
-présente le résultat de la procédure de corapport. Elle indique les modifications
-apportées au projet suite au corapport ainsi que les opinions divergentes.
-Art. 25a * Confidentialité
-1
-Les avis des membres du Conseil-exécutif, des Directions, de la Chancellerie
-d'Etat et de la Direction de la magistrature dans la procédure de corapport ainsi
-que les informations sur le résultat de la procédure de corapport ne sont pas
-publics. *
-1)
+Le résultat de la procédure de corapport doit être porté à la connaissance du
+Conseil-exécutif conformément à l'article 8 de l'ordonnance du 18 octobre 1995
+sur l'organisation du Conseil-exécutif (ordonnance d'organisation CE; OO
+CE5)).
 
-RSB 152.01
+4.2 Participation d'autres autorités
+Art. 16
+
+Conseil du Jura bernois (CJB) et Conseil des affaires francophones de l'arrondissement de Biel/Bienne (CAF)
+1
+Le CJB et le CAF doivent être impliqués dans la procédure de corapport
+conformément aux dispositions relatives à la participation politique de la législation sur le statut particulier du Jura bernois et de la minorité francophone de
+l'arrondissement administratif de Biel/Bienne.
+5)
+
+RSB 152.11
+
+7
+
+152.025
+
+Art. 17
+
+Service de législation, des affaires jurassiennes et du bilinguisme
+(LJB)
+1
+Tous les projets d’actes législatifs qui sont envoyés aux Directions et à la
+Chancellerie d’État pour avis sont en même temps soumis au LJB.
+2
+
+Les projets d'ordonnances de Direction sont soumis au LJB même si les Directions et la Chancellerie d’État ne sont pas consultées.
+3
+
+Les projets d'actes législatifs sont adressés au LJB dans les deux langues officielles. Si cela n’est pas possible, la traduction lui est remise au plus vite pour
+contrôle.
+4
+
+Les questions particulières concernant l’entrée en vigueur et la publication officielle doivent être réglées avec le LJB au plus tard pendant la procédure de
+corapport.
+Art. 18
+
+Bureau cantonal pour la surveillance de la protection des données
+(BPD)
+1
+Les projets d'actes législatifs et les autres mesures au sens de l'article 34, alinéa 1, lettre k de la loi du 19 février 1986 sur la protection des données
+(LCPD)6) concernant le traitement de données personnelles ainsi que la protection des données sont soumises au BPD pour avis.
+Art. 19
+
+Contrôle des finances, Bureau du Grand Conseil, Services parlementaires et Direction administrative de la magistrature
+1
+Les projets d'actes législatifs et d'autres affaires sont soumis pour avis
+a
+b
+c
+d
+
+au Contrôle de finances, lorsqu'il est concerné;
+au Bureau du Grand Conseil, lorsque le Grand Conseil ou l'un de ses organes est concerné;
+aux Services parlementaires, lorsqu'ils sont concernés;
+à la Direction administrative de la magistrature, lorsque les autorités judiciaires ou le Ministère public sont concernés.
+
+5 Projets de la Confédération
+Art. 20
+1
+Sous réserve des droits de participation de la population et du Grand Conseil,
+le Conseil-exécutif est compétent pour se prononcer sur les projets qui lui sont
+soumis par la Confédération.
+6)
+
+RSB 152.04
+
+152.025
+
+8
+
+2
+
+Il peut coordonner l'avis qu'il émet avec d'autres cantons.
+
+3
+
+Les avis relatifs aux projets de la Confédération sont publiés sur Internet.
+
+6 Dispositions finales
+Art. 21
+Abrogation d'un acte législatif
+1
+L'ordonnance du 26 juin 1996 sur les procédures de consultation et de corapport (OPC)7) est abrogée.
+Art. 22
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er février 2023.
+
+Berne, le 21 décembre 2022
+
+7)
+
+RSB 152.025
+
+Au nom du Conseil-exécutif,
+la présidente: Häsler
+le chancelier: Auer
 
 9
 
 152.025
 
-4 Projets de la Confédération
-Art. 26
-*
-1
-Sous réserve des droits de participation de la population et du Grand Conseil,
-le Conseil-exécutif est compétent pour se prononcer sur les projets qui lui sont
-soumis par la Confédération. Il peut coordonner l'avis qu'il émet avec d'autres
-cantons.
-2
-
-La Chancellerie d’Etat remet les avis sur les projets de la Confédération aux
-membres bernois de l’Assemblée fédérale, aux professionnels des médias accrédités et, sur demande, aux tiers intéressés.
-3
-
-…*
-
-4a Archivage *
-Art. 26a *
-1
-Les documents produits dans le cadre d’une procédure de consultation ou de
-corapport doivent être archivés sur support papier conformément aux dispositions de l’ordonnance du 24 juin 1992 sur les Archives de l’Etat de Berne 1).
-
-5 Dispositions finales
-Art. 27
-Modification d'un acte législatif
-1
-L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments, OEmo) 2) est modifiée comme suit:
-Art. 28
-Abrogation d'un acte législatif
-1
-L'ordonnance du 24 février 1993 sur la procédure de consultation (OPC) est
-abrogée.
-Art. 29
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er août 1996.
-
-1)
-2)
-
-Abrogée par O du 4. 11. 2009 sur l'archivage (OArch); RSB 108.111
-RSB 154.21
-
-152.025
-
-10
-
-A1 … *
-Berne, le 26 juin 1996
-
-Au nom du Conseil-exécutif,
-le président: Lauri
-le chancelier: Nuspliger
-
-11
-
-152.025
-
 Tableau des modifications par date de décision
 Décision
-26.06.1996
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-02.07.2008
-02.07.2008
-22.10.2008
-25.02.2009
-25.02.2009
-02.12.2009
-02.12.2009
-02.12.2009
-13.03.2013
-13.03.2013
-13.03.2013
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
+21.12.2022
 
 Entrée en vigueur
-01.08.1996
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2008
-01.08.2008
-01.01.2009
-01.05.2009
-01.05.2009
-01.02.2010
-01.02.2010
-01.02.2010
-01.10.2013
-01.10.2013
-01.10.2013
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
+01.02.2023
 
 Elément
 
@@ -608,174 +460,14 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 4
-Art. 6 al. 3
-Art. 7 al. 2
-Art. 10 al. 1
-Art. 12 al. 1
-Art. 12 al. 2, c
-Art. 12 al. 2, d
-Art. 12 al. 2, e
-Art. 13
-Art. 14 al. 1
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 16 al. 2
-Art. 17a
-Art. 17b
-Art. 18
-Art. 19
-Art. 20
-Art. 26
-Art. 26 al. 3
-Titre 4a
-Art. 26a
-Titre A1
-Art. 14 al. 1
-Art. 15 al. 4
-Art. 3a
-Art. 6 al. 2
-Art. 24 al. 1
-Art. 11
-Art. 15 al. 3
-Art. 25
-Art. 16 al. 1
-Art. 23
-Art. 25a
-Art. 3
-Art. 16 al. 1, b
-Art. 16 al. 1, d
-Art. 16 al. 1, f
-Art. 16 al. 1, m
-Art. 16 al. 1, n
 
 première version
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-titre modifié
-abrogé
-introduit
-introduit
-abrogé
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
 
-96-49
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-08-73
-08-73
-08-119
-09-29
-09-29
-10-1
-10-1
-10-1
-13-19
-13-19
-13-19
-14-28
-14-28
-14-28
-14-28
-14-28
-14-28
+23-002
 
 152.025
-Décision
-26.11.2014
-26.11.2014
-02.02.2022
-02.02.2022
-02.02.2022
 
-12
-Entrée en vigueur
-01.02.2015
-01.02.2015
-01.03.2022
-01.03.2022
-01.03.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 3b
-Art. 25a al. 1
-Art. 2 al. 1
-Art. 12 al. 1
-Art. 16 al. 1, n
-
-introduit
-modifié
-modifié
-modifié
-modifié
-
-15-2
-15-2
-22-010
-22-010
-22-010
-
-13
-
-152.025
+10
 
 Tableau des modifications par disposition
 Elément
@@ -783,259 +475,16 @@ Elément
 Décision
 
 Texte législatif
-Art. 2 al. 1
-Art. 3
-Art. 3a
-Art. 3b
-Art. 4
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 7 al. 2
-Art. 10 al. 1
-Art. 11
-Art. 12 al. 1
-Art. 12 al. 1
-Art. 12 al. 2, c
-Art. 12 al. 2, d
-Art. 12 al. 2, e
-Art. 13
-Art. 14 al. 1
-Art. 14 al. 1
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 15 al. 4
-Art. 16 al. 1
-Art. 16 al. 1, b
-Art. 16 al. 1, d
-Art. 16 al. 1, f
-Art. 16 al. 1, m
-Art. 16 al. 1, n
-Art. 16 al. 1, n
-Art. 16 al. 2
-Art. 17a
-Art. 17b
-Art. 18
-Art. 19
-Art. 20
-Art. 23
-Art. 24 al. 1
-Art. 25
-Art. 25a
-Art. 25a al. 1
 
-26.06.1996
-02.02.2022
-19.02.2014
-22.10.2008
-26.11.2014
-17.05.2006
-25.02.2009
-17.05.2006
-17.05.2006
-17.05.2006
-02.12.2009
-17.05.2006
-02.02.2022
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-02.07.2008
-17.05.2006
-17.05.2006
-02.12.2009
-02.07.2008
-13.03.2013
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-19.02.2014
-02.02.2022
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-13.03.2013
-25.02.2009
-02.12.2009
-13.03.2013
-26.11.2014
+21.12.2022
 
 Entrée en vigueur
-01.08.1996
-01.03.2022
-01.03.2014
-01.01.2009
-01.02.2015
-01.08.2006
-01.05.2009
-01.08.2006
-01.08.2006
-01.08.2006
-01.02.2010
-01.08.2006
-01.03.2022
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2008
-01.08.2006
-01.08.2006
-01.02.2010
-01.08.2008
-01.10.2013
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2014
-01.03.2022
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.10.2013
-01.05.2009
-01.02.2010
-01.10.2013
-01.02.2015
+01.02.2023
 
 Modification
 
 Référence ROB
 
 première version
-modifié
-modifié
-introduit
-introduit
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
-96-49
-22-010
-14-28
-08-119
-15-2
-06-63
-09-29
-06-63
-06-63
-06-63
-10-1
-06-63
-22-010
-06-63
-06-63
-06-63
-06-63
-06-63
-08-73
-06-63
-06-63
-10-1
-08-73
-13-19
-14-28
-14-28
-14-28
-14-28
-14-28
-22-010
-06-63
-06-63
-06-63
-06-63
-06-63
-06-63
-13-19
-09-29
-10-1
-13-19
-15-2
-
-152.025
-
-14
-
-Elément
-
-Décision
-
-Art. 26
-Art. 26 al. 3
-Titre 4a
-Art. 26a
-Titre A1
-
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
-
-Entrée en vigueur
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-
-Modification
-
-Référence ROB
-
-titre modifié
-abrogé
-introduit
-introduit
-abrogé
-
-06-63
-06-63
-06-63
-06-63
-06-63
+23-002
