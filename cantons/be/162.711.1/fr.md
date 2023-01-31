@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.711.1"
 title: "Organisationsreglement der Staatsanwaltschaft"
 lang: "fr"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/132817/fr"
+version: "2023-02-01"
+source: "https://www.lexfind.ch/tolv/225374/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23659"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Règlement
 d’organisation du Ministère public (RO MP)
-du 15.10.2010 (état au 01.04.2018)
+du 15.10.2010 (état au 01.02.2023)
 
 Le Parquet général du canton de Berne,
 vu l’article 12 de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)1),
@@ -34,24 +34,23 @@ morales.
 Il est l’interlocuteur, pour ces questions, des autorités législatives, exécutives
 et judiciaires du canton de Berne, ainsi que des autorités et organisations
 d’autres cantons, de la Confédération et d’autres Etats.
-3
-
 De plus, pour les mineurs, il est l’autorité d’exécution au sens de l’article 42
 de la loi fédérale sur la procédure pénale applicable aux mineurs (procédure
 pénale applicable aux mineurs, PPMin)2).
+3
+
 4
 
 Les dispositions du présent règlement qui s’appliquent aux procureurs et procureures en chef s’appliquent aussi aux procureurs et procureures des mineurs
 en chef.
+Les dispositions du présent règlement qui s’appliquent aux procureurs et procureures s’appliquent aussi aux procureurs et procureures des mineurs.
 5
 
-Les dispositions du présent règlement qui s’appliquent aux procureurs et procureures s’appliquent aussi aux procureurs et procureures des mineurs.
 Art. 2
 Unités administratives
 1
 Le Ministère public est constitué
 a
-1)
 
 du Parquet général,
 
@@ -59,6 +58,7 @@ RSB 161.1
 RS 312.1
 * Tableaux des modifications à la fin du document
 10-89
+1)
 2)
 
 162.711.1
@@ -145,10 +145,9 @@ Emploi à temps partiel et partage de poste *
 Lorsqu'un poste de procureur ou de procureure est nouvellement pourvu, le
 degré d’occupation est d’au moins 80 pour cent. Est réservé un taux d’occupation d’au moins 60 pour cent après une naissance ou une adoption conformément à l’article 60c de l’ordonnance du 18 mai 2005 sur le personnel (OPers) 1).
 Des exceptions ne sont possibles qu’en présence de motifs pertinents. *
-2
-
 Le degré d’occupation des postes à temps partiel pour les autres collaborateurs et collaboratrices est d’au moins 50 pour cent. Un taux d’occupation de
 moins de 50 pour cent n’est possible qu’en cas de partage de poste. *
+2
 
 2 Instruments de conduite
 Art. 6
@@ -182,10 +181,10 @@ RSB 153.011.1
 
 4
 
-2
-
 Les supérieurs et supérieures hiérarchiques apportent également cet appui
 d’eux-mêmes.
+2
+
 Art. 10
 Entretien d’évaluation périodique
 1
@@ -201,11 +200,11 @@ Art. 11
 Procureur général ou procureure générale
 1
 Le procureur général ou la procureure générale dirige l’entier du Ministère public selon la législation et le représente vis-à-vis des tiers.
-2
-
 Il ou elle assume la responsabilité du professionnalisme et de l’efficacité de la
 poursuite pénale et de l’allocation des ressources en personnel, financières et
 matérielles.
+2
+
 3
 
 Il ou elle est membre de la Direction de la magistrature. Il ou elle ne peut s’y
@@ -217,9 +216,9 @@ Procureurs généraux suppléants et procureures générales suppléantes
 Les procureurs généraux suppléants et procureures générales suppléantes
 assurent la suppléance du procureur général ou de la procureure générale en
 cas d’empêchement.
+Le procureur général ou la procureure générale peut leur déléguer des compétences, dont des compétences de conduite, déterminées.
 2
 
-Le procureur général ou la procureure générale peut leur déléguer des compétences, dont des compétences de conduite, déterminées.
 3
 
 Les procureurs généraux suppléants et procureures générales suppléantes
@@ -239,10 +238,10 @@ des secrétaires juristes.
 
 162.711.1
 
-2
-
 Ceux-ci apportent leur appui au Parquet général pour représenter l’accusation
 devant la Cour suprême ou devant le Tribunal fédéral, ainsi que dans des domaines qui leur sont plus particulièrement attribués.
+2
+
 Art. 14
 Etat-major
 1
@@ -331,9 +330,9 @@ Chancellerie
 1
 La chancellerie gère le secrétariat du Parquet général et apporte son appui à
 ce dernier dans les questions administratives.
+Le procureur général ou la procureure générale peut lui confier des compétences dans des domaines déterminés.
 2
 
-Le procureur général ou la procureure générale peut lui confier des compétences dans des domaines déterminés.
 Art. 19
 Conférence des procureurs et procureures en chef
 1
@@ -398,27 +397,51 @@ Procureurs et procureures en chef
 Chaque ministère public régional ou cantonal est dirigé par un procureur ou
 une procureure en chef. Le Parquet général les nomme après avoir entendu la
 conférence des procureurs et procureures régionaux ou cantonaux.
+Les procureurs et procureures en chef sont responsables de par la loi du professionnalisme et de l’efficacité de la poursuite pénale dans le domaine qui relève de leur compétence à raison du lieu et de la matière. Ils ou elles représentent leur ministère public vis-à-vis de tiers.
 2
 
-Les procureurs et procureures en chef sont responsables de par la loi du professionnalisme et de l’efficacité de la poursuite pénale dans le domaine qui relève de leur compétence à raison du lieu et de la matière. Ils ou elles représentent leur ministère public vis-à-vis de tiers.
 3
 
 Ils ou elles représentent leur ministère public à la conférence des procureurs
 et procureures en chef. Ils ou elles ne peuvent s’y faire représenter qu’en cas
 d’absence pour raison impérative.
-4
-
 Chaque semestre, ils procèdent à l’inspection des procureurs et procureures
 qui leur sont subordonnés.
+4
+
 Art. 22
-Compétences en matière d’autorisation de dépenses
+
+Compétences en matière d’autorisation de dépenses, vérification
+des factures *
 1
-Les procureurs et procureures en chef autorisent les dépenses suivantes:
+Les procureures et procureurs en chef autorisent les dépenses suivantes de
+leur ministère public: *
+a * dépense nouvelle unique inférieure ou égale à 10’000 francs,
+b * dépense nouvelle périodique inférieure ou égale à 2000 francs.
+2
+La cheffe ou le chef d’état-major du Parquet général autorise les dépenses
+suivantes du Parquet général: *
 a
 b
 
-dépense nouvelle unique inférieure ou égale à 10 000 francs,
-dépense nouvelle périodique inférieure ou égale à 2 000 francs.
+dépense nouvelle unique inférieure ou égale à 10’000 francs,
+dépense nouvelle périodique inférieure ou égale à 2000 francs.
+
+162.711.1
+
+8
+
+Les exceptions selon l’article 31, alinéa 2 OFin à l’autorisation des dépenses
+sont réservées. *
+3
+
+4
+
+Au surplus, la procureure générale ou le procureur général est compétent
+pour autoriser les dépenses conformément à l’article 3 RFinJ. *
+Le Parquet général fixe les compétences relatives à la validation financière
+dans le cadre de la vérification des factures. *
+5
 
 Art. 23
 
@@ -427,20 +450,16 @@ chef
 1
 Chaque procureur ou procureure en chef a un ou deux suppléants ou suppléantes, en fonction de la taille et des spécificités, de nature linguistique notamment. Le Parquet général les nomme après avoir entendu la conférence
 des procureurs et procureures régionaux ou cantonaux.
-
-162.711.1
 2
 
-8
-
 Ceux-ci assurent la direction en cas d’empêchement.
-
-3
 
 Le procureur ou la procureure en chef peut, dans des domaines déterminés,
 déléguer aux suppléants ou suppléantes le traitement d’affaires ou des tâches
 de conduite. S’il s’agit de la mise en oeuvre d’instruments de conduite, la délégation est fixée dans le règlement de gestion du ministère public régional ou
 cantonal.
+3
+
 Art. 24
 Procureurs et procureures
 1
@@ -450,51 +469,49 @@ l’efficacité du traitement des affaires pénales qui leur sont confiées.
 
 Ils effectuent un service de garde. Les procureurs ou procureures en chef
 peuvent prévoir des exceptions.
-3
-
 Ils ou elles tiennent à jour une liste des affaires qui indique notamment le nom
 du prévenu, la date de l’inscription au registre, l’objet de la procédure, la détention éventuelle, l’avancement de la procédure et les étapes prévues de celle-ci.
 Chaque mois, ils ou elles la présentent au procureur ou à la procureure en
 chef.
+3
+
 4
 
 Les procureurs et procureures des mineurs tiennent une même liste au sujet
 des mineurs concernés par l’exécution d’une peine ou d’une mesure. Cette
 liste est présentée au procureur ou à la procureure des mineurs en chef
 chaque semestre.
-5
-
 Pour accomplir leurs tâches, les procureurs et procureures reçoivent l’appui
 d’assistants et assistantes, à qui ils peuvent donner des instructions.
+5
+
+9
+
+162.711.1
+
 Art. 25
 Formation de groupes
 1
 Ensemble, plusieurs procureurs et procureures et plusieurs assistants et assistantes forment un groupe.
 2
 
+Au sein du groupe, ils ou elles organisent notamment
+
 a
 b
 c
-d
 
-Au sein du groupe, ils ou elles organisent notamment
 leurs remplacements mutuels,
 la planification des absences,
 des mesures permettant d’assurer une répartition équilibrée de la charge
 de travail du secrétariat par les procureurs et procureures,
+d
 des demandes au procureur ou à la procureure en chef concernant la répartition des affaires, au sein du groupe ou à l’extérieur de celui-ci.
-
-9
-
-162.711.1
-
 3
-
 Le procureur ou la procureure en chef désigne, sur proposition du groupe, un
 procureur ou une procureure qui sera l’interlocuteur ou l’interlocutrice pour les
-questions concernant le groupe en tant que tel. L’interlocuteur ou l’interlocutrice
-est responsable des entretiens d’évaluation périodique avec les assistants et
-assistantes.
+questions concernant le groupe en tant que tel. L’interlocuteur ou l’interlocutrice est responsable des entretiens d’évaluation périodique avec les assistants
+et assistantes.
 4
 
 Un règlement de gestion du ministère public régional ou cantonal peut déroger à ces règles dans des cas justifiés.
@@ -502,10 +519,10 @@ Art. 26
 Chancelleries des ministères publics régionaux
 1
 Chaque ministère public régional dispose d’une chancellerie centrale.
-2
-
 La chancellerie est dirigée par un chef ou une cheffe de chancellerie. Celui-ci
 ou celle-ci est responsable de l’exécution de l’entretien annuel d’évaluation périodique.
+2
+
 3
 
 a
@@ -531,10 +548,15 @@ Art. 27
 Chancelleries des ministères publics cantonaux
 1
 Chaque ministère public cantonal dispose d’une chancellerie.
-2
+
+162.711.1
+
+10
 
 Le fonctionnement des chancelleries des ministères publics cantonaux est
 fixé dans leur règlement de gestion.
+2
+
 Art. 28
 
 Conférence des procureurs et procureures régionaux ou cantonaux
@@ -545,17 +567,12 @@ la cheffe de chancellerie ainsi qu’une représentation des assistants et assis
 2
 
 a
-
-La conférence permet
-l’échange d’informations,
-
-162.711.1
 b
 c
 d
 
-10
-
+La conférence permet
+l’échange d’informations,
 la préparation de règlements, d’instructions ou de directives concernant le
 ministère public en question,
 des discussions portant en particulier sur des sujets tels que le déroulement des procédures, l’emploi du personnel, la charge de travail,
@@ -568,9 +585,9 @@ Pour le surplus, les procureurs et procureures en chef fixent par règlement la
 gestion des affaires de leur ministère public.
 2
 
-Ce règlement fixera au moins les éléments suivants:
-
 a
+
+Ce règlement fixera au moins les éléments suivants:
 
 la répartition des tâches, des compétences et des responsabilités entre
 un chef ou une cheffe et son suppléant ou sa suppléante,
@@ -587,6 +604,10 @@ la mise en œuvre par le Ministère public des mineurs de l’exécution des
 peines et des mesures.
 3
 Le règlement est approuvé par le Parquet général.
+
+11
+
+162.711.1
 
 5 Instructions et directives complémentaires
 Art. 30
@@ -611,10 +632,6 @@ le travail à temps partiel,
 les droits et les obligations qui accompagnent la formation continue,
 la formation des apprenants et apprenantes,
 les compétences et déroulements applicables au domaine financier.
-
-11
-
-162.711.1
 
 6 Dispositions finales
 Art. 31
@@ -645,12 +662,28 @@ Décision
 22.08.2017
 22.08.2017
 22.08.2017
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Entrée en vigueur
 01.01.2011
 01.04.2018
 01.04.2018
 01.04.2018
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 
 Elément
 
@@ -662,16 +695,40 @@ Texte législatif
 Art. 5
 Art. 5 al. 1
 Art. 5 al. 2
+Art. 22
+Art. 22 al. 1
+Art. 22 al. 1, a
+Art. 22 al. 1, b
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 22 al. 4
+Art. 22 al. 5
 
 première version
 titre modifié
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
 
 10-89
 18-018
 18-018
 18-018
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
 
 13
 
@@ -686,17 +743,41 @@ Texte législatif
 Art. 5
 Art. 5 al. 1
 Art. 5 al. 2
+Art. 22
+Art. 22 al. 1
+Art. 22 al. 1, a
+Art. 22 al. 1, b
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 22 al. 4
+Art. 22 al. 5
 
 15.10.2010
 22.08.2017
 22.08.2017
 22.08.2017
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
+06.12.2022
 
 Entrée en vigueur
 01.01.2011
 01.04.2018
 01.04.2018
 01.04.2018
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
+01.02.2023
 
 Modification
 
@@ -706,8 +787,24 @@ première version
 titre modifié
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
 
 10-89
 18-018
 18-018
 18-018
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
+23-001
