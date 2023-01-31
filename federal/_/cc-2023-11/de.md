@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/11"
 title: "Abkommen vom 17. November 2022 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die gegenseitige Anerkennung von Konformitätsbewertungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230101-de-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ AS **2023** 11
 
 Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und <br>dem Vereinigten Königreich von Grossbritannien und Nordirland <br>über die gegenseitige Anerkennung von Konformitätsbewertungen
 
-Abgeschlossen am 17. November 2022 <br>Vorläufig angewendet ab dem 1. Januar 2023
+Abgeschlossen am 17. November 2022 <br>Vorläufig angewendet ab dem 1. Januar 2023 <br>In Kraft getreten durch Notenaustausch am 1. Februar 2023[^1]
 
-(Stand am 1. Januar 2023)
+(Stand am 1. Februar 2023)
 
 Die Schweizerische Eidgenossenschaft <br>(die «Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(das «Vereinigte Königreich»),
 
@@ -26,7 +26,7 @@ beide im Folgenden «Parteien» genannt,
 
 eingedenk der engen Beziehungen zwischen den Parteien,
 
-in Anbetracht des Handelsabkommens zwischen der Schweizerische Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland vom 11. Februar 2019[^1],
+in Anbetracht des Handelsabkommens zwischen der Schweizerische Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland vom 11. Februar 2019[^2],
 
 in dem Wunsch, ein zusätzliches, ehrgeizigeres Abkommen abzuschliessen, das die gegenseitige Anerkennung der Ergebnisse der für den Zugang zu den Märkten der Parteien verbindlich vorgeschriebenen Konformitätsbewertungsverfahren für bestimmte Produktsektoren ermöglicht,
 
@@ -34,7 +34,7 @@ in der Erwägung, dass die gegenseitige Anerkennung von Konformitätsbewertungen
 
 in der Erwägung, dass vergleichbare rechtliche Rahmenbedingungen die gegenseitige Anerkennung erleichtern,
 
-eingedenk ihrer Verpflichtungen als Parteien des Abkommens zur Errichtung der Welthandelsorganisation[^2] und insbesondere des Abkommens über technische Handelshemmnisse, das die Aushandlung von Abkommen über gegenseitige Anerkennung fördert,
+eingedenk ihrer Verpflichtungen als Parteien des Abkommens zur Errichtung der Welthandelsorganisation[^3] und insbesondere des Abkommens über technische Handelshemmnisse, das die Aushandlung von Abkommen über gegenseitige Anerkennung fördert,
 
 in der Erwägung, dass die Abkommen über gegenseitige Anerkennung zur internationalen Harmonisierung von Normen und technischen Vorschriften beitragen können,
 
@@ -52,7 +52,7 @@ sind wie folgt übereingekommen:
 
 <sup>4</sup> Dieses Abkommen beinhaltet weder die gegenseitige Anerkennung der Normen bzw. technischen Vorschriften der Parteien noch die gegenseitige Anerkennung der Gleichwertigkeit der Normen bzw. technischen Vorschriften.
 
-<sup>5</sup> Die Fähigkeit einer Partei, technische Vorschriften und Konformitätsbewertungsverfahren nach Massgabe von Artikel 2 und 5 des WTO-Übereinkommens vom 15. April 1994[^3] über technische Handelshemmnisse zu erarbeiten, zu erlassen, anzuwenden oder zu ändern, bleibt durch dieses Abkommen unbeschränkt.
+<sup>5</sup> Die Fähigkeit einer Partei, technische Vorschriften und Konformitätsbewertungsverfahren nach Massgabe von Artikel 2 und 5 des WTO-Übereinkommens vom 15. April 1994[^4] über technische Handelshemmnisse zu erarbeiten, zu erlassen, anzuwenden oder zu ändern, bleibt durch dieses Abkommen unbeschränkt.
 
 ###### Art. 2 Begriffsbestimmungen
 
@@ -80,7 +80,7 @@ sind wie folgt übereingekommen:
 
 «Technische Vorschrift» bezeichnet ein Dokument, das Merkmale eines Produkts oder die entsprechenden Verfahren und Produktionsmethoden einschliesslich der anwendbaren Verwaltungsbestimmungen festlegt, deren Einhaltung zwingend vorgeschrieben ist. Das Dokument kann auch oder ausschliesslich Festlegungen über Terminologie, Bildzeichen sowie Verpackungs-, Kennzeichnungs- oder Beschriftungserfordernisse für ein Produkt, ein Verfahren oder eine Produktionsmethode enthalten.
 
-<sup>2</sup> Zur Bestimmung der Bedeutung der in diesem Abkommen verwendeten allgemeinen Begriffe der Konformitätsbewertung können die von ISO und IEC[^4] festgelegten Begriffsbestimmungen herangezogen werden. Im Falle eines Widerspruchs zwischen den Begriffsbestimmungen von ISO/IEC und den Begriffsbestimmungen dieses Abkommens sind die Begriffsbestimmungen dieses Abkommens massgebend.
+<sup>2</sup> Zur Bestimmung der Bedeutung der in diesem Abkommen verwendeten allgemeinen Begriffe der Konformitätsbewertung können die von ISO und IEC[^5] festgelegten Begriffsbestimmungen herangezogen werden. Im Falle eines Widerspruchs zwischen den Begriffsbestimmungen von ISO/IEC und den Begriffsbestimmungen dieses Abkommens sind die Begriffsbestimmungen dieses Abkommens massgebend.
 
 ###### Art. 3 Geltungsbereich, Struktur und Ausnahmen
 
@@ -562,7 +562,8 @@ Anhang III
 
 <sup>5</sup> Wird die Anfechtung nicht innerhalb von 120 Tagen nach Eingang der in Absatz 4 erwähnten Notifizierung bei der anderen Partei geklärt, beendet die Partei die Anerkennung aller Konformitätsbewertungsstellen.
 
-[^1]: SR 0.946.293.671
-[^2]: SR 0.632.20
-[^3]: SR 0.632.20, Anhang 1A.6
-[^4]: ISO = Internationale Organisation für Normung IEC = Internationale Elektrotechnische Kommission
+[^1]: AS 2023 97
+[^2]: SR 0.946.293.671
+[^3]: SR 0.632.20
+[^4]: SR 0.632.20, Anhang 1A.6
+[^5]: ISO = Internationale Organisation für Normung IEC = Internationale Elektrotechnische Kommission

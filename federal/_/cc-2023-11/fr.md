@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/11"
 title: "Accord du 17 novembre 2022 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230101-fr-xml-3.xml"
+version: "2023-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Texte original
 
 Accord<br>entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité
 
-Conclu le 17 novembre 2022<br>Appliqué provisoirement dès le 1<sup>er</sup> janvier 2023
+Conclu le 17 novembre 2022<br>Appliqué provisoirement dès le 1<sup>er</sup> janvier 2023<br>Entré en vigueur par échange de notes le 1<sup>er</sup> fév. 2023[^1]
 
-(État le 1<sup>er</sup> janvier 2023)
+(État le 1<sup>er</sup> février 2023)
 
 La Confédération suisse <br>(la «Suisse»)<br>et <br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord <br>(le «Royaume-Uni»),
 
@@ -26,7 +26,7 @@ ci-après dénommés les «Parties»,
 
 considérant les relations étroites qui existent entre les Parties,
 
-considérant l’Accord commercial du 11 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord[^1],
+considérant l’Accord commercial du 11 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord[^2],
 
 désireux de conclure un accord additionnel plus ambitieux qui permette la reconnaissance mutuelle des résultats des procédures obligatoires d’évaluation de la conformité pour l’accès aux marchés respectifs des Parties pour certains secteurs de produits,
 
@@ -34,7 +34,7 @@ considérant que la reconnaissance mutuelle en matière d’évaluation de la co
 
 considérant que des structures juridiques comparables facilitent la reconnaissance mutuelle,
 
-considérant leurs obligations en tant que Parties contractantes de l’Accord instituant l’Organisation mondiale du commerce[^2], et en particulier de l’Accord sur les obstacles techniques au commerce, qui encourage la négociation d’accords de reconnaissance mutuelle,
+considérant leurs obligations en tant que Parties contractantes de l’Accord instituant l’Organisation mondiale du commerce[^3], et en particulier de l’Accord sur les obstacles techniques au commerce, qui encourage la négociation d’accords de reconnaissance mutuelle,
 
 considérant que les accords de reconnaissance mutuelle peuvent contribuer à l’harmonisation des normes et des règlements techniques sur le plan international,
 
@@ -52,7 +52,7 @@ sont convenus de conclure l’Accord suivant:
 
 <sup>4</sup> Le présent Accord n’implique pas l’acceptation mutuelle des normes ou des règlements techniques des Parties, ni la reconnaissance mutuelle de l’équivalence de normes ou de règlements techniques.
 
-<sup>5</sup> Le présent Accord ne limite pas la capacité d’une Partie à élaborer, adopter, appliquer ou modifier des règlements techniques et des procédures d’évaluation de la conformité conformément aux art. 2 et 5 de l’Accord sur les obstacles techniques au commerce[^3].
+<sup>5</sup> Le présent Accord ne limite pas la capacité d’une Partie à élaborer, adopter, appliquer ou modifier des règlements techniques et des procédures d’évaluation de la conformité conformément aux art. 2 et 5 de l’Accord sur les obstacles techniques au commerce[^4].
 
 ###### Art. 2 Définitions
 
@@ -80,7 +80,7 @@ sont convenus de conclure l’Accord suivant:
 
 «règlement technique», document qui énonce les caractéristiques d’un produit ou les procédés et méthodes de production s’y rapportant, y compris les dispositions administratives qui s’y appliquent, dont le respect est obligatoire. Il peut aussi traiter en partie ou en totalité de terminologie, de symboles, de prescriptions en matière d’emballage, de marquage ou d’étiquetage, pour un produit, un procédé ou une méthode de production donnés.
 
-<sup>2</sup> Les définitions formulées par l’ISO[^4] et la CEI[^5] peuvent être utilisées pour établir le sens des termes généraux relatifs à l’évaluation de la conformité employés dans le présent Accord. En cas d’incohérence entre les définitions formulées par l’ISO et la CEI, d’une part, et les définitions figurant dans le présent Accord, d’autre part, ce sont ces dernières qui prévalent.
+<sup>2</sup> Les définitions formulées par l’ISO[^5] et la CEI[^6] peuvent être utilisées pour établir le sens des termes généraux relatifs à l’évaluation de la conformité employés dans le présent Accord. En cas d’incohérence entre les définitions formulées par l’ISO et la CEI, d’une part, et les définitions figurant dans le présent Accord, d’autre part, ce sont ces dernières qui prévalent.
 
 ###### Art. 3 Champ d’application, structure et exceptions
 
@@ -562,8 +562,9 @@ Annexe III
 
 <sup>5</sup> Si la contestation n’est pas réglée dans un délai de 120 jours après que l’autre Partie a reçu la notification prévue au par. 4, la Partie contestataire cesse de reconnaître tout organisme d’évaluation de la conformité.
 
-[^1]: RS 0.946.293.671
-[^2]: RS 0.632.20
-[^3]: RS 0.632.20 annexe 1A.6
-[^4]: Organisation internationale de normalisation
-[^5]: Commission électrotechnique internationale
+[^1]: RO 2023 97
+[^2]: RS 0.946.293.671
+[^3]: RS 0.632.20
+[^4]: RS 0.632.20 annexe 1A.6
+[^5]: Organisation internationale de normalisation
+[^6]: Commission électrotechnique internationale
