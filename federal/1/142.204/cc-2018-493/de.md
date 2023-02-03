@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Verordnung vom 15. August 2018 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2022-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220622/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220622-de-xml-4.xml"
+version: "2023-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20230204/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20230204-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Einreise und die Visumerteilung
 
 (VEV)
 
-vom 15. August 2018 (Stand am 22. Juni 2022)
+vom 15. August 2018 (Stand am 4. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -964,7 +964,7 @@ Anhang 5
 
 # Durchführungsrechtsakte und delegierte Rechtsakte der Europäischen Kommission zur vorübergehenden Aussetzung der Befreiung von der Visumpflicht für den kurzfristigen Aufenthalt, die gestützt auf die Verordnung (EU) 2018/1806 erlassen wurden
 
-Durchführungsverordnung (EU) 2022/693 der Kommission vom 27. April 2022 über die vorübergehende Aussetzung der Befreiung von der Visumpflicht für Staatsangehörige Vanuatus, ABl. L 129 vom 3.5.2022, S. 18
+Delegierte Verordnung (EU) 2023/222 der Kommission vom 1. Dezember 2022 über die vorübergehende Aussetzung der Befreiung von der Visumpflicht für alle Staatsangehörige Vanuatus, ABl L 32 vom 3.2.2023, S. 1
 
 [^1]: SR 142.20
 [^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
