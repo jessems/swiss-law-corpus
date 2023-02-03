@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2022-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220622/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220622-fr-xml-4.xml"
+version: "2023-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20230204/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20230204-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’entrée et l’octroi de visas
 
 (OEV)
 
-du 15 août 2018 (Etat le 22 juin 2022)
+du 15 août 2018 (État le 4 février 2023)
 
 Le Conseil fédéral suisse,
 
@@ -964,7 +964,7 @@ Annexe 5
 
 # Actes d’exécution et actes délégués de la Commission européenne portant suspension temporaire de l’exemption de visa pour les séjours de courte durée fondés sur le règlement (UE) 2018/1806
 
-Règlement d’exécution (UE) 2022/693 de la Commission du 27 avril 2022 relatif à la suspension temporaire de l’exemption de l’obligation de visa à l’égard des ressortissants du Vanuatu, JO L 129 du 3.5.2022, p. 18
+Règlement délégué (UE) 2023/222 de la Commission du 1<sup>er</sup> décembre 2022 relatif à la suspension temporaire de l’exemption de l’obligation de visa à l’égard de tous les ressortissants du Vanuatu, JO L 32 du 3.2.2023, p. 1.
 
 [^1]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: Nouvelle teneur selon le ch. I de l’O du 13 mai 2020, en vigueur depuis le 15 juin 2020 (RO 2020 1837).
