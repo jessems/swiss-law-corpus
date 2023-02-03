@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2022-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220622/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220622-it-xml-4.xml"
+version: "2023-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20230204/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20230204-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’entrata e il rilascio del visto
 
 (OEV)
 
-del 15 agosto 2018 (Stato 22 giugno 2022)
+del 15 agosto 2018 (Stato 4 febbraio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -964,7 +964,7 @@ Allegato 5
 
 # Atti di esecuzione e atti delegati della Commissione europea per sospendere in via temporanea l’esenzione dall’obbligo del visto per soggiorni di breve durata, emanati in virtù del regolamento (UE) 2018/1806
 
-Regolamento d’esecuzione (UE) 2022/693 della Commissione del 27 aprile 2022 sulla sospensione temporanea dell’esenzione dall’obbligo del visto per i cittadini di Vanuatu, GU L 129 del 3.5.2022, pag. 18
+Regolamento delegato (UE) 2023/222 della Commissione del 1° dicembre 2022 sulla sospensione temporanea dell’esenzione dall’obbligo del visto per tutti i cittadini di Vanuatu, GU L 32 del 3. 2. 2023, pag. 1.
 
 [^1]: RS 142.20
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
