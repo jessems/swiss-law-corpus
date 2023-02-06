@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI)"
 short: "RAI"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230101-fr-xml-9.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230207/fr/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230207-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>sur l’assurance-invalidité
 
 (RAI)[^1]
 
-du 17 janvier 1961 (État le 1<sup>er</sup> janvier 2023)
+du 17 janvier 1961 (État le 7 février 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1602,7 +1602,7 @@ Les fournisseurs de prestations doivent faire figurer sur leurs factures toutes 
 - b. les prestations fournies, détaillées comme le prévoit le tarif applicable, et les positions tarifaires correspondantes;
 - c. les diagnostics et les procédures nécessaires au calcul du tarif applicable;
 - d. le numéro et la date de la décision ou de la communication;
-- e. le numéro d’assuré selon la LAVS[^345];
+- e.[^345] le numéro AVS de l’assuré;
 - f. pour les traitements stationnaires, la part des frais à charge du canton et de l’assurance-invalidité.
 
 <sup>2</sup> Le fournisseur de prestations doit établir deux factures séparées, l’une pour les prestations prises en charge par l’assurance-invalidité et l’autre pour les autres prestations.
@@ -2494,7 +2494,7 @@ Les conventions existantes entre l’OFAS et les titulaires d’autorisation qui
 [^342]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^343]: Introduit par le ch. 2 de l’O du 18 oct. 1974 (RO 1974 1594). Nouvelle teneur selon le ch. I de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 1251).
 [^344]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^345]: RS 831.10
+[^345]: Erratum du 7 fév. 2023 (RO 2023 53).
 [^346]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^347]: RS 832.102
 [^348]: RS 431.012.1
