@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20220401/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20220401-it-xml-4.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230207/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230207-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sull’assicurazione obbligatoria contro <br>la disoccupazione e l’indennità per insolvenza
 
-(Ordinanza sull’assicurazione contro la disoccupazione, OADI**[^1]**)
+(Ordinanza sull’assicurazione contro la disoccupazione, OADI[^1])
 
-del 31 agosto 1983 (Stato 1° aprile 2022)
+del 31 agosto 1983 (Stato 7 febbraio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -860,7 +860,7 @@ L’indennità per intemperie può essere pagata nei rami seguenti:
 - e.[^176] selvicoltura, vivai ed estrazione della torba, nella misura in cui tali attività non siano esercitate a titolo accessorio da un’azienda agricola;
 - f. estrazione d’argilla e industria laterizia;
 - g. pesca professionale;
-- [tab] h.[^177] trasporti, nella misura in cui i veicoli siano esclusivamente utilizzati per il trasporto di materiale di scavo e di costruzione verso e da i cantieri o il trasporto di sabbia e ghiaia dai luoghi di estrazione;
+- h.[^177] trasporti, nella misura in cui i veicoli siano esclusivamente utilizzati per il trasporto di materiale di scavo e di costruzione verso e da i cantieri o il trasporto di sabbia e ghiaia dai luoghi di estrazione;
 - i.[^178] segherie.
 
 <sup>2</sup> ...[^179]
@@ -1552,11 +1552,11 @@ L’ufficio di compensazione approva le domande di partecipazione temporanea all
 
 Questo conteggio deve contenere almeno i dati seguenti:
 
-- [tab] a. indicazioni circa l’importo in franchi da rimborsare;
-- [tab] b. numeri d’assicurato AVS degli assicurati;
-- [tab] c. numero delle indennità giornaliere pagate;
-- [tab] d. contributi alle assicurazioni sociali; e
-- [tab] e. spese per i provvedimenti svolti inerenti al mercato del lavoro.
+- a. indicazioni circa l’importo in franchi da rimborsare;
+- b.[^316] numero AVS degli assicurati;
+- c. numero delle indennità giornaliere pagate;
+- d. contributi alle assicurazioni sociali; e
+- e. spese per i provvedimenti svolti inerenti al mercato del lavoro.
 
 <sup>2</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione trasmette una copia del conteggio all’Ufficio federale delle assicurazioni sociali.
 
@@ -1564,13 +1564,13 @@ Questo conteggio deve contenere almeno i dati seguenti:
 
 ### Sezione 5: Commissione di sorveglianza
 
-###### Art. 121[^316]
+###### Art. 121[^317]
 
-###### Art. 121a[^317] Comitato della Commissione di sorveglianza (art. 89 LADI)
+###### Art. 121a[^318] Comitato della Commissione di sorveglianza (art. 89 LADI)
 
 La Commissione di sorveglianza può delegare a un comitato i compiti di cui all’articolo 89 LADI.
 
-###### Art. 121b[^318] Collocamento del patrimonio del fondo di compensazione (art. 89 cpv. 1 LADI)
+###### Art. 121b[^319] Collocamento del patrimonio del fondo di compensazione (art. 89 cpv. 1 LADI)
 
 <sup>1</sup> La Commissione di sorveglianza decide in merito ai collocamenti del patrimonio.
 
@@ -1588,7 +1588,7 @@ La Commissione di sorveglianza può delegare a un comitato i compiti di cui all�
 
 <sup>4</sup> Le casse di compensazione AVS, le quali provino che il risarcimento non copre manifestamente le loro spese di riscossione dei contributi, possono esigere dall’Ufficio federale delle assicurazioni sociali un’adeguata indennità complementare. L’Ufficio risolve d’intesa con l’ufficio di compensazione dell’assicurazione contro la disoccupazione.
 
-###### Art. 122a[^319] Costi computabili risultanti dalla gestione degli URC, del servizio LPML e del servizio cantonale (art. 92 cpv. 7 LADI)
+###### Art. 122a[^320] Costi computabili risultanti dalla gestione degli URC, del servizio LPML e del servizio cantonale (art. 92 cpv. 7 LADI)
 
 <sup>1</sup> Sono presi in considerazione i costi d’esercizio e i costi d’investimento.
 
@@ -1604,11 +1604,11 @@ La Commissione di sorveglianza può delegare a un comitato i compiti di cui all�
 
 <sup>7</sup> Alla fine di gennaio al più tardi, il Cantone presenta all’ufficio di compensazione un conteggio dettagliato dei costi effettivi dell’anno precedente.
 
-<sup>8</sup> L’ufficio di compensazione esamina il conteggio conformemente all’ordinanza del 29 giugno 2001[^320] sull’indennizzo delle spese d’esecuzione della LADI.[^321]
+<sup>8</sup> L’ufficio di compensazione esamina il conteggio conformemente all’ordinanza del 29 giugno 2001[^321] sull’indennizzo delle spese d’esecuzione della LADI.[^322]
 
 <sup>9</sup> Il servizio cantonale tiene un inventario degli oggetti acquistati con i sussidi dell’assicurazione contro la disoccupazione. Siffatti oggetti possono essere alienati o destinati a un altro uso soltanto con l’approvazione dell’ufficio di compensazione. Il loro valore residuo deve essere dedotto dal conteggio.
 
-###### Art. 122b[^322] Convenzione sulle prestazioni con i titolari delle casse (art. 92 cpv. 6 LADI)
+###### Art. 122b[^323] Convenzione sulle prestazioni con i titolari delle casse (art. 92 cpv. 6 LADI)
 
 <sup>1</sup>
 
@@ -1624,11 +1624,11 @@ La convenzione sulle prestazioni secondo l’articolo 92 capoverso 6 LADI discip
 
 <sup>2</sup> Il DEFR può affidare l’elaborazione della convenzione e la valutazione dei risultati ottenuti a una commissione diretta dall’ufficio di compensazione, nella quale sono rappresentate le casse.
 
-<sup>3</sup> Se un titolare non ha firmato la convenzione in un anno civile, i costi computabili sono rimborsati in base alla prestazione. La valutazione degli indicatori concernenti la prestazione è effettuata analogamente alla convenzione sulle prestazioni secondo l’articolo 92 capoverso 6 LADI, conclusa tra il DEFR e gli altri titolari di casse. Se la prestazione di una cassa si situa nella zona neutra o nella zona del bonus, i costi computabili secondo l’ordinanza del 12 febbraio 1986[^323] concernente il rimborso delle spese amministrative delle casse di disoccupazione sono interamente rimborsati al titolare. Se la prestazione si trova nella zona del malus, è applicato il disciplinamento del malus della convenzione sulle prestazioni conclusa con gli altri titolari.
+<sup>3</sup> Se un titolare non ha firmato la convenzione in un anno civile, i costi computabili sono rimborsati in base alla prestazione. La valutazione degli indicatori concernenti la prestazione è effettuata analogamente alla convenzione sulle prestazioni secondo l’articolo 92 capoverso 6 LADI, conclusa tra il DEFR e gli altri titolari di casse. Se la prestazione di una cassa si situa nella zona neutra o nella zona del bonus, i costi computabili secondo l’ordinanza del 12 febbraio 1986[^324] concernente il rimborso delle spese amministrative delle casse di disoccupazione sono interamente rimborsati al titolare. Se la prestazione si trova nella zona del malus, è applicato il disciplinamento del malus della convenzione sulle prestazioni conclusa con gli altri titolari.
 
 <sup>4</sup> Il DEFR definisce la struttura minima necessaria per garantire la disponibilità a intervenire delle casse di disoccupazione. Stabilisce il costo di questa disponibilità a intervenire, tenuto conto della necessità di preservare il livello della qualifica del personale e di garantire un rapido ingrandimento delle strutture nel caso di un nuovo aumento del numero dei disoccupati.
 
-###### Art. 122c[^324] Convenzione sulle prestazioni con gli URC, con il servizio LPML e con il servizio cantonale (art. 92 cpv. 7 LADI)
+###### Art. 122c[^325] Convenzione sulle prestazioni con gli URC, con il servizio LPML e con il servizio cantonale (art. 92 cpv. 7 LADI)
 
 <sup>1</sup>
 
@@ -1649,11 +1649,11 @@ La convenzione sulle prestazioni secondo l’articolo 92 capoverso 7 LADI discip
 
 <sup>5</sup> Se un Cantone non ha firmato la convenzione, il DEFR determina, mediante decisione formale, in che misura la convenzione debba essere applicata.
 
-###### Art. 123[^325]
+###### Art. 123[^326]
 
 # Titolo 4: Disposizioni diverse
 
-###### Art. 124[^326] Versamento dell’arretrato a terzi che hanno effettuato anticipi (art. 94 cpv. 3 LADI)
+###### Art. 124[^327] Versamento dell’arretrato a terzi che hanno effettuato anticipi (art. 94 cpv. 3 LADI)
 
 <sup>1</sup> L’organismo che effettua un anticipo deve far valere il suo diritto presso la cassa di disoccupazione competente al momento del versamento dell’anticipo.
 
@@ -1664,9 +1664,9 @@ Sono considerati anticipi:
 - a. le prestazioni volontarie, nella misura in cui l’assicurato sia tenuto a rimborsarle e abbia acconsentito per iscritto al pagamento dell’arretrato all’organismo che gli ha concesso l’anticipo;
 - b. le prestazioni versate per legge o in virtù di un contratto, nella misura in cui il diritto alla restituzione, in caso di pagamento dell’arretrato, risulti chiaramente dalla legge o dal contratto.
 
-###### Art. 124a[^327]
+###### Art. 124a[^328]
 
-###### Art. 125[^328] Conservazione dei dati (art. 46 LPGA; art. 96c cpv. 3 LADI)
+###### Art. 125[^329] Conservazione dei dati (art. 46 LPGA; art. 96c cpv. 3 LADI)
 
 <sup>1</sup> I dati dei libri di commercio e dei documenti contabili sono conservati per dieci anni.
 
@@ -1674,13 +1674,13 @@ Sono considerati anticipi:
 
 <sup>3</sup> L’ufficio di compensazione dell’assicurazione contro la disoccupazione sorveglia l’esecuzione della conservazione dei dati.
 
-###### Art. 126 Diritto alla protezione dei dati delle persone interessate (art. 96b, 96c e 97a LADI)<sup>[^329]</sup>
+###### Art. 126 Diritto alla protezione dei dati delle persone interessate (art. 96b, 96c e 97a LADI)<sup>[^330]</sup>
 
 <sup>1</sup>
 
 Le persone interessate, quando s’annunciano o fanno valere i loro diritti, devono essere informate su:
 
-- a.[^330] lo scopo dei sistemi d’informazione;
+- a.[^331] lo scopo dei sistemi d’informazione;
 - b. i dati trattati e i destinatari regolari;
 - c. i loro diritti.
 
@@ -1694,27 +1694,27 @@ La persona interessata può esigere dai servizi d’elaborazione dei dati che:
 
 <sup>3</sup> La persona interessata può esigere inoltre che una rettificazione, un complemento o una distruzione di dati siano parimente comunicati ai servizi ai quali i dati erano stati trasmessi.
 
-<sup>4</sup> ...[^331]
+<sup>4</sup> ...[^332]
 
-<sup>5</sup> Se diversi organi esecutivi partecipano a un sistema d’informazione comune, uno di essi è designato quale responsabile dell’intero sistema.[^332]
+<sup>5</sup> Se diversi organi esecutivi partecipano a un sistema d’informazione comune, uno di essi è designato quale responsabile dell’intero sistema.[^333]
 
-###### Art. 126a[^333] Spese di comunicazione e di pubblicazione dei dati (art. 97a cpv. 6 LADI)
+###### Art. 126a[^334] Spese di comunicazione e di pubblicazione dei dati (art. 97a cpv. 6 LADI)
 
-<sup>1</sup> Nei casi di cui all’articolo 97*a* capoverso 4 LADI è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^334].[^335]
+<sup>1</sup> Nei casi di cui all’articolo 97*a* capoverso 4 LADI è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^335].[^336]
 
 <sup>2</sup> Per le pubblicazioni di cui all’articolo 97*a* capoverso 3 LADI è riscosso un emolumento a copertura delle spese.
 
 <sup>3</sup> L’emolumento può essere ridotto o condonato in caso di indigenza o per altri gravi motivi.
 
-###### Art. 127[^336]
+###### Art. 127[^337]
 
-###### Art. 128[^337] Competenza del tribunale cantonale delle assicurazioni (art. 100 cpv. 3 LADI)
+###### Art. 128[^338] Competenza del tribunale cantonale delle assicurazioni (art. 100 cpv. 3 LADI)
 
-<sup>1</sup> La competenza del tribunale cantonale delle assicurazioni per giudicare i ricorsi contro le decisioni delle casse è disciplinata in analogia con gli articoli 77 e 119.[^338]
+<sup>1</sup> La competenza del tribunale cantonale delle assicurazioni per giudicare i ricorsi contro le decisioni delle casse è disciplinata in analogia con gli articoli 77 e 119.[^339]
 
 <sup>2</sup> Il tribunale cantonale delle assicurazioni è competente per giudicare i ricorsi contro le decisioni di un servizio dello stesso Cantone.
 
-###### Art. 128a[^339] Procedura (art. 34 LPGA e 102 LADI)<sup>[^340]</sup>
+###### Art. 128a[^340] Procedura (art. 34 LPGA e 102 LADI)<sup>[^341]</sup>
 
 <sup>1</sup> Le decisioni dell’ultima istanza cantonale sono notificate alle parti, all’istanza precedente, al servizio cantonale e all’ufficio di compensazione dell’assicurazione contro la disoccupazione.
 
@@ -1725,44 +1725,44 @@ All’ufficio di compensazione dell’assicurazione contro la disoccupazione son
 - a. le decisioni di sospensione secondo l’articolo 30 capoverso 1 lettere c e d LADI, se non sono emanate dall’URC (art. 85*b* cpv. 1 LADI);
 - b. le decisioni di sospensione secondo l’articolo 30 capoverso 1 lettera e LADI, se è stato violato l’obbligo di informare il servizio cantonale o l’ufficio del lavoro e le decisioni non sono emanate dall’URC (art. 85*b* cpv. 1 LADI);
 - c. le decisioni di sospensione secondo l’articolo 30 capoverso 4 LADI;
-- d.[^341] ...
+- d.[^342] ...
 - e. le decisioni secondo gli articoli 36 capoverso 4 e 45 capoverso 4 LADI;
 - f. le decisioni sui casi che, in virtù dell’articolo 81 capoverso 2 LADI, sono sottoposti per decisione al servizio cantonale o ad un’altra autorità da esso designata;
 - g. le decisioni secondo l’articolo 85 capoverso 1 lettera d LADI, se non sono emanate dall’URC (art. 85*b* cpv. 1 LADI);
 - h. le decisioni su domande di condono secondo l’articolo 95 LADI;
 - i. le decisioni su opposizione riguardo decisioni che devono essere notificate all’ufficio di compensazione dell’assicurazione contro la disoccupazione ai termini delle lettere a–h, come pure le decisioni su opposizione che devono essere emanate da un organo differente da quello che ha emanato la decisione (art. 100 cpv. 2 LADI).
 
-###### Art. 129[^342]
+###### Art. 129[^343]
 
-###### Art. 129a[^343] Relazione con il diritto europeo
+###### Art. 129a[^344] Relazione con il diritto europeo
 
 Gli Stati membri della Comunità europea ai sensi dell’articolo 14 capoverso 3 LADI sono gli Stati membri dell’Unione europea ai quali si applica l’Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone di cui all’articolo 121 capoverso 1 lettera a LADI.
 
 # Titolo 5: Disposizioni finali
 
-###### Art. 130[^344] Diritto previgente: abrogazione
+###### Art. 130[^345] Diritto previgente: abrogazione
 
-L’ordinanza 25 febbraio 1986[^345] sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
+L’ordinanza 25 febbraio 1986[^346] sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
 
-###### Art. 131[^346] Modifica del diritto vigente
+###### Art. 131[^347] Modifica del diritto vigente
 
-...[^347]
+...[^348]
 
-###### Art. 131a[^348]
+###### Art. 131a[^349]
 
-###### Art. 132[^349] Entrata in vigore
+###### Art. 132[^350] Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1984, ad eccezione dell’articolo 76 capoversi 1 lettera c e 2.
 
 <sup>2</sup> L’articolo 76 capoversi 1 lettera c e 2 entra in vigore il 1° gennaio 1985.
 
-# Disposizione finale della modifica del 25 aprile 1985[^350]
+# Disposizione finale della modifica del 25 aprile 1985[^351]
 
-# Disposizione finale della modifica del 6 novembre 1996[^351]
+# Disposizione finale della modifica del 6 novembre 1996[^352]
 
-# Disposizione transitoria della modifica del 2 marzo 2012[^352]
+# Disposizione transitoria della modifica del 2 marzo 2012[^353]
 
-Per quanto riguarda l’Islanda, il Lichtenstein e la Norvegia, fino all’entrata in vigore della modifica del 12 novembre 2015[^353] dell’Allegato K della Convenzione del 4 gennaio 1960[^354] istitutiva dell’Associazione europea di libero scambio rimane valido il diritto vigente.
+Per quanto riguarda l’Islanda, il Lichtenstein e la Norvegia, fino all’entrata in vigore della modifica del 12 novembre 2015[^354] dell’Allegato K della Convenzione del 4 gennaio 1960[^355] istitutiva dell’Associazione europea di libero scambio rimane valido il diritto vigente.
 
 Allegato
 
@@ -2093,42 +2093,43 @@ Allegato
 [^313]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^314]: Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 [^315]: Introdotto dall’all. n. 6 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^316]: Abrogato dal n. I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
-[^317]: Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^318]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^319]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^320]: RS 837.023.3
-[^321]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^322]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^323]: RS 837.12
-[^324]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^325]: Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
-[^326]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^327]: Introdotto dal n. I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3945).
-[^328]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^329]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
-[^330]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
-[^331]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
-[^332]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
-[^333]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
-[^334]: RS 172.041.1
-[^335]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^336]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^337]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
-[^338]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
-[^339]: Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
-[^340]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-[^341]: Abrogata dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-[^342]: Abrogato dal n. II 100 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^343]: Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1715). Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
-[^344]: Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-[^345]: [RU 1986 507]
-[^346]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-[^347]: Le mod. possono essere consultate alla RU 2011 1179.
-[^348]: Introdotto dal n. I dell’O del 29 giu. 2005 (RU 2005 3591). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-[^349]: RU 2011 1241
-[^350]: RU 1985 648. Abrogata dal n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^351]: RU 1996 3071. Abrogata dal n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^352]: RU 2012 1203
-[^353]: RU 2015 5877
-[^354]: RS 0.632.31
+[^316]: Correzione del 7 feb. 2023 (RU 2023 53).
+[^317]: Abrogato dal n. I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
+[^318]: Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^319]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^320]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^321]: RS 837.023.3
+[^322]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^323]: Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^324]: RS 837.12
+[^325]: Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^326]: Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
+[^327]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^328]: Introdotto dal n. I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3945).
+[^329]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^330]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
+[^331]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
+[^332]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
+[^333]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
+[^334]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2921).
+[^335]: RS 172.041.1
+[^336]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^337]: Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^338]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
+[^339]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
+[^340]: Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
+[^341]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+[^342]: Abrogata dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+[^343]: Abrogato dal n. II 100 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^344]: Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1715). Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
+[^345]: Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+[^346]: [RU 1986 507]
+[^347]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+[^348]: Le mod. possono essere consultate alla RU 2011 1179.
+[^349]: Introdotto dal n. I dell’O del 29 giu. 2005 (RU 2005 3591). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+[^350]: RU 2011 1241
+[^351]: RU 1985 648. Abrogata dal n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^352]: RU 1996 3071. Abrogata dal n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^353]: RU 2012 1203
+[^354]: RU 2015 5877
+[^355]: RS 0.632.31

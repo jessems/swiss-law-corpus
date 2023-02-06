@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20220401/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20220401-de-xml-4.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230207/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230207-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die obligatorische Arbeitslosenversicherung <br>und die Inso
 
 (Arbeitslosenversicherungsverordnung, AVIV)
 
-vom 31. August 1983 (Stand am 1. April 2022)
+vom 31. August 1983 (Stand am 7. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1549,7 +1549,7 @@ Die Ausgleichsstelle kann Gesuche um vorübergehende Kostenbeteiligung an der Op
 Die Abrechnung muss mindestens enthalten:
 
 - a. Angaben über den zu vergütenden Frankenbetrag;
-- b. Versichertennummer der AHV der versicherten Personen;
+- [tab] b.[^309] AHV-Nummer der versicherten Personen;
 - c. Anzahl ausbezahlter Taggelder;
 - d. Sozialversicherungsbeiträge; und
 - e. die Kosten für die besuchten arbeitsmarktlichen Massnahmen.
@@ -1560,13 +1560,13 @@ Die Abrechnung muss mindestens enthalten:
 
 ### 5. Abschnitt: Aufsichtskommission
 
-###### Art. 121[^309]
+###### Art. 121[^310]
 
-###### Art. 121a[^310] Ausschuss der Aufsichtskommission (Art. 89 AVIG)
+###### Art. 121a[^311] Ausschuss der Aufsichtskommission (Art. 89 AVIG)
 
 Die Aufsichtskommission kann Aufgaben nach Artikel 89 AVIG einem Ausschuss übertragen.
 
-###### Art. 121b[^311] Vermögensanlage des Ausgleichsfonds (Art. 89 Abs. 1 AVIG)
+###### Art. 121b[^312] Vermögensanlage des Ausgleichsfonds (Art. 89 Abs. 1 AVIG)
 
 <sup>1</sup> Die Aufsichtskommission entscheidet über die Anlage der Mittel*.*
 
@@ -1584,7 +1584,7 @@ Die Aufsichtskommission kann Aufgaben nach Artikel 89 AVIG einem Ausschuss über
 
 <sup>4</sup> AHV-Ausgleichskassen, die nachweisen, dass die Entschädigung die Kosten des Beitragsbezuges offensichtlich nicht deckt, können beim Bundesamt für Sozialversicherungen eine angemessene zusätzliche Entschädigung verlangen. Dieses Amt entscheidet im Einvernehmen mit der Ausgleichsstelle der Arbeitslosenversicherung.
 
-###### Art. 122a[^312] Anrechenbare Kosten der RAV, der LAM-Stelle und der kantonalen Amtsstelle (Art. 92 Abs. 7 AVIG)
+###### Art. 122a[^313] Anrechenbare Kosten der RAV, der LAM-Stelle und der kantonalen Amtsstelle (Art. 92 Abs. 7 AVIG)
 
 <sup>1</sup> Anrechenbar sind die Betriebskosten und Investitionskosten.
 
@@ -1600,11 +1600,11 @@ Die Aufsichtskommission kann Aufgaben nach Artikel 89 AVIG einem Ausschuss über
 
 <sup>7</sup> Bis spätestens Ende Januar reicht der Kanton der Ausgleichsstelle eine detaillierte Abrechnung über die effektiv entstandenen Kosten des Vorjahres ein.
 
-<sup>8</sup> Die Ausgleichsstelle prüft die Abrechnung nach den Vorgaben der Verordnung vom 29. Juni 2001[^313] über die Entschädigung der Kantone für den Vollzug des Arbeitslosenversicherungsgesetzes.[^314]
+<sup>8</sup> Die Ausgleichsstelle prüft die Abrechnung nach den Vorgaben der Verordnung vom 29. Juni 2001[^314] über die Entschädigung der Kantone für den Vollzug des Arbeitslosenversicherungsgesetzes.[^315]
 
 <sup>9</sup> Die kantonale Amtsstelle führt über die mit Beiträgen der Arbeitslosenversicherung angeschafften Objekte ein Inventar. Solche Objekte dürfen nur mit Zustimmung der Ausgleichsstelle veräussert oder zweckentfremdet werden. Ihr Restwert muss bei der Abrechnung abgezogen werden.
 
-###### Art. 122b[^315] Vereinbarung mit den Trägern der Arbeitslosenkassen (Art. 92 Abs. 6 AVIG)
+###### Art. 122b[^316] Vereinbarung mit den Trägern der Arbeitslosenkassen (Art. 92 Abs. 6 AVIG)
 
 <sup>1</sup>
 
@@ -1620,11 +1620,11 @@ Die Vereinbarung nach Artikel 92 Absatz 6 AVIG regelt die Zusammenarbeit zwische
 
 <sup>2</sup> Das WBF kann die Ausarbeitung der Vereinbarung sowie die Evaluation der erreichten Wirkungen einer durch die Ausgleichsstelle geleiteten Kommission übertragen, in welcher die Kassen vertreten sind.
 
-<sup>3</sup> Hat ein Träger für ein Kalenderjahr die Vereinbarung nicht unterzeichnet, so wird die Vergütung seiner anrechenbaren Kosten auf Grund der erzielten Leistung festgelegt. Die Bemessung der Leistungsindikatoren erfolgt analog der Leistungsvereinbarung nach Artikel 92 Absatz 6 AVIG, die das WBF mit den anderen Kassenträgern abgeschlossen hat. Befindet sich die Leistung einer Arbeitslosenkasse innerhalb der neutralen Zone oder in der Bonuszone, so werden dem Träger 100 Prozent der anrechenbaren Kosten nach der Verordnung vom 12. Februar 1986[^316] über die Verwaltungskostenentschädigung der Arbeitslosenkassen entschädigt. Befindet sich die Leistung in der Maluszone, so wird die Malusregelung der Leistungsvereinbarung angewendet, die mit den anderen Trägern abgeschlossen wurde.
+<sup>3</sup> Hat ein Träger für ein Kalenderjahr die Vereinbarung nicht unterzeichnet, so wird die Vergütung seiner anrechenbaren Kosten auf Grund der erzielten Leistung festgelegt. Die Bemessung der Leistungsindikatoren erfolgt analog der Leistungsvereinbarung nach Artikel 92 Absatz 6 AVIG, die das WBF mit den anderen Kassenträgern abgeschlossen hat. Befindet sich die Leistung einer Arbeitslosenkasse innerhalb der neutralen Zone oder in der Bonuszone, so werden dem Träger 100 Prozent der anrechenbaren Kosten nach der Verordnung vom 12. Februar 1986[^317] über die Verwaltungskostenentschädigung der Arbeitslosenkassen entschädigt. Befindet sich die Leistung in der Maluszone, so wird die Malusregelung der Leistungsvereinbarung angewendet, die mit den anderen Trägern abgeschlossen wurde.
 
 <sup>4</sup> Das WBF definiert die erforderliche Minimalstruktur für die Bereitschaftsfunktion der Arbeitslosenkassen. Es legt die Bereitschaftskosten so fest, dass die bestehende Qualifikation des Personals erhalten bleibt und ein rascher Aufbau der Strukturen bei einem Wiederanstieg der Anzahl der Arbeitslosen gewährleistet ist.
 
-###### Art. 122c[^317] Vereinbarung mit RAV, LAM-Stelle und kantonaler Amtsstelle (Art. 92 Abs. 7 AVIG)
+###### Art. 122c[^318] Vereinbarung mit RAV, LAM-Stelle und kantonaler Amtsstelle (Art. 92 Abs. 7 AVIG)
 
 <sup>1</sup>
 
@@ -1645,11 +1645,11 @@ Die Vereinbarung nach Artikel 92 Absatz 7 AVIG regelt die Zusammenarbeit zwische
 
 <sup>5</sup> Hat ein Kanton die vorgeschlagene Vereinbarung nicht unterzeichnet, so bestimmt das WBF per Verfügung darüber, in welchem Umfang diese angewendet wird.
 
-###### Art. 123[^318]
+###### Art. 123[^319]
 
 # Vierter Titel: Verschiedene Bestimmungen
 
-###### Art. 124[^319] Nachzahlungen an bevorschussende Dritte (Art. 94 Abs. 3 AVIG)
+###### Art. 124[^320] Nachzahlungen an bevorschussende Dritte (Art. 94 Abs. 3 AVIG)
 
 <sup>1</sup> Die bevorschussende Stelle hat ihren Anspruch bei der zuständigen Arbeitslosenkasse im Zeitpunkt der Ausrichtung des Vorschusses geltend zu machen.
 
@@ -1660,9 +1660,9 @@ Als Vorschussleistungen gelten:
 - a. freiwillige Leistungen, sofern die versicherte Person zu deren Rückerstattung verpflichtet ist und sie der Auszahlung der Nachzahlung an die bevorschussende Stelle schriftlich zugestimmt hat;
 - b. von Gesetzes wegen oder aufgrund eines Vertrages erbrachte Leistungen, soweit aus dem Gesetz oder dem Vertrag ein eindeutiges Rückforderungsrecht infolge der Nachzahlung abgeleitet werden kann.
 
-###### Art. 124a[^320]
+###### Art. 124a[^321]
 
-###### Art. 125[^321] Datenaufbewahrung (Art. 46 ATSG; Art. 96c Abs. 3 AVIG)
+###### Art. 125[^322] Datenaufbewahrung (Art. 46 ATSG; Art. 96c Abs. 3 AVIG)
 
 <sup>1</sup> Daten aus Geschäftsbüchern und Buchungsbelegen sind zehn Jahre aufzubewahren.
 
@@ -1670,13 +1670,13 @@ Als Vorschussleistungen gelten:
 
 <sup>3</sup> Die Ausgleichsstelle der Arbeitslosenversicherung überwacht die Datenaufbewahrung.
 
-###### Art. 126 Datenschutzrechte der betroffenen Person (Art. 96b, 96c und 97a AVIG)<sup>[^322]</sup>
+###### Art. 126 Datenschutzrechte der betroffenen Person (Art. 96b, 96c und 97a AVIG)<sup>[^323]</sup>
 
 <sup>1</sup>
 
 Bei der Anmeldung und der Geltendmachung von Ansprüchen werden die betroffenen Personen orientiert über:
 
-- a.[^323] den Zweck der Informationssysteme;
+- a.[^324] den Zweck der Informationssysteme;
 - b. die bearbeiteten Daten und über deren regelmässige Empfänger;
 - c. ihre Rechte.
 
@@ -1690,27 +1690,27 @@ Die betroffene Person kann von den Stellen, welche die Daten bearbeiten, verlang
 
 <sup>3</sup> Die betroffene Person kann zudem verlangen, dass eine Berichtigung, Ergänzung oder Vernichtung von Daten auch denjenigen Stellen mitgeteilt wird, an welche die Daten weitergegeben wurden.
 
-<sup>4</sup> …[^324]
+<sup>4</sup> …[^325]
 
-<sup>5</sup> Beteiligen sich mehrere Durchführungsstellen an einem gemeinsamen Informationssystem, so ist eine zu bezeichnen, die insgesamt die Verantwortung trägt.[^325]
+<sup>5</sup> Beteiligen sich mehrere Durchführungsstellen an einem gemeinsamen Informationssystem, so ist eine zu bezeichnen, die insgesamt die Verantwortung trägt.[^326]
 
-###### Art. 126a[^326] Kosten der Bekanntgabe und Publikation von Daten (Art. 97a Abs. 6 AVIG)
+###### Art. 126a[^327] Kosten der Bekanntgabe und Publikation von Daten (Art. 97a Abs. 6 AVIG)
 
-<sup>1</sup> In Fällen nach Artikel 97*a* Absatz 4 AVIG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Es gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^327].[^328]
+<sup>1</sup> In Fällen nach Artikel 97*a* Absatz 4 AVIG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Es gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^328].[^329]
 
 <sup>2</sup> Für Publikationen nach Artikel 97*a* Absatz 3 AVIG wird eine kostendeckende Gebühr erhoben.
 
 <sup>3</sup> Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus anderen wichtigen Gründen ermässigt oder erlassen werden.
 
-###### Art. 127[^329]
+###### Art. 127[^330]
 
-###### Art. 128[^330] Zuständigkeit des kantonalen Versicherungsgerichts (Art. 100 Abs. 3 AVIG)
+###### Art. 128[^331] Zuständigkeit des kantonalen Versicherungsgerichts (Art. 100 Abs. 3 AVIG)
 
-<sup>1</sup> Die Zuständigkeit des kantonalen Versicherungsgerichts für die Beurteilung von Beschwerden gegen Kassenverfügungen richtet sich sinngemäss nach den Artikeln 77 und 119.[^331]
+<sup>1</sup> Die Zuständigkeit des kantonalen Versicherungsgerichts für die Beurteilung von Beschwerden gegen Kassenverfügungen richtet sich sinngemäss nach den Artikeln 77 und 119.[^332]
 
 <sup>2</sup> Zuständig für die Beurteilung von Beschwerden gegen Verfügungen einer kantonalen Amtsstelle ist das Versicherungsgericht desselben Kantons.
 
-###### Art. 128a[^332] Übriges Verfahren (Art. 34 ATSG, 102 AVIG)<sup>[^333]</sup>
+###### Art. 128a[^333] Übriges Verfahren (Art. 34 ATSG, 102 AVIG)<sup>[^334]</sup>
 
 <sup>1</sup> Die Entscheide der letzten kantonalen Instanz sind den Parteien, der Vorinstanz, der kantonalen Amtsstelle und der Ausgleichsstelle der Arbeitslosenversicherung zu eröffnen.
 
@@ -1721,44 +1721,44 @@ Der Ausgleichsstelle der Arbeitslosenversicherung sind überdies zu eröffnen:
 - a. Einstellungsverfügungen nach Artikel 30 Absatz 1 Buchstaben c und d AVIG, sofern diese nicht durch die RAV erlassen werden (Art. 85*b* Abs. 1 AVIG);
 - b. Einstellungsverfügungen nach Artikel 30 Absatz 1 Buchstabe e AVIG, sofern die Auskunftspflicht gegenüber der kantonalen Amtsstelle oder dem Arbeitsamt verletzt wurde und die Verfügungen nicht durch die RAV erlassen werden (Art. 85*b* Abs. 1 AVIG);
 - c. Einstellungsverfügungen nach Artikel 30 Absatz 4 AVIG;
-- d.[^334] …
+- d.[^335] …
 - e. Verfügungen nach Artikel 36 Absatz 4 und Artikel 45 Absatz 4 AVIG;
 - f. Verfügungen über Fälle, die gestützt auf Artikel 81 Absatz 2 AVIG der kantonalen Amtsstelle oder einer von dieser bezeichneten Stelle zum Entscheid unterbreitet worden sind;
 - g. Verfügungen nach Artikel 85 Absatz 1 Buchstabe d AVIG, sofern diese nicht durch die RAV erlassen werden (Art. 85*b* Abs. 1 AVIG);
 - h. Entscheide über Erlassgesuche nach Artikel 95 AVIG;
 - i. Einspracheentscheide über Verfügungen, die gemäss Buchstaben a–h der Ausgleichsstelle der Arbeitslosenversicherung zu eröffnen sind, sowie Einspracheentscheide, die von einer anderen als der verfügenden Stelle erlassen werden (Art. 100 Abs. 2 AVIG).
 
-###### Art. 129[^335]
+###### Art. 129[^336]
 
-###### Art. 129a[^336] Verhältnis zum europäischen Recht
+###### Art. 129a[^337] Verhältnis zum europäischen Recht
 
 Mitgliedstaaten der Europäischen Gemeinschaft im Sinn von Artikel 14 Absatz 3 AVIG sind diejenigen Mitgliedstaaten der Europäischen Union, für die das in Artikel 121 Absatz 1 Buchstabe a AVIG erwähnte Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit gilt.
 
 # Fünfter Titel: Schlussbestimmungen
 
-###### Art. 130[^337] Aufhebung bisherigen Rechts
+###### Art. 130[^338] Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. Februar 1986[^338] über die Verwaltungskostenbeschwerden der Arbeitslosenkassen wird aufgehoben
+Die Verordnung vom 25. Februar 1986[^339] über die Verwaltungskostenbeschwerden der Arbeitslosenkassen wird aufgehoben
 
-###### Art. 131[^339] Änderung bisherigen Rechts
+###### Art. 131[^340] Änderung bisherigen Rechts
 
-…[^340]
+…[^341]
 
-###### Art. 131a[^341]
+###### Art. 131a[^342]
 
-###### Art. 132[^342] Inkrafttreten
+###### Art. 132[^343] Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt mit Ausnahme von Artikel 76 Absätze 1 Buchstabe c und 2 am 1. Januar 1984 in Kraft.
 
 <sup>2</sup> Artikel 76 Absätze 1 Buchstabe c und 2 tritt am 1. Januar 1985 in Kraft.
 
-# Schlussbestimmung der Änderung vom 25. April 1985[^343]
+# Schlussbestimmung der Änderung vom 25. April 1985[^344]
 
-# Schlussbestimmungen der Änderung vom 6. November 1996[^344]
+# Schlussbestimmungen der Änderung vom 6. November 1996[^345]
 
-# Übergangsbestimmung zur Änderung vom 2. März 2012[^345]
+# Übergangsbestimmung zur Änderung vom 2. März 2012[^346]
 
-In Bezug auf Island, Liechtenstein, und Norwegen gilt bis zum Inkrafttreten der Änderung vom 12. November 2015[^346] von Anhang K des Übereinkommens vom 4. Januar 1960[^347] zur Errichtung der Europäischen Freihandelsassoziation das bisherige Recht.
+In Bezug auf Island, Liechtenstein, und Norwegen gilt bis zum Inkrafttreten der Änderung vom 12. November 2015[^347] von Anhang K des Übereinkommens vom 4. Januar 1960[^348] zur Errichtung der Europäischen Freihandelsassoziation das bisherige Recht.
 
 Anhang
 
@@ -2082,42 +2082,43 @@ Anhang
 [^306]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^307]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 [^308]: Eingefügt durch Anhang Ziff. 6 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^309]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
-[^310]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^311]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^312]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^313]: SR 837.023.3
-[^314]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^315]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^316]: SR 837.12
-[^317]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^318]: Aufgehoben durch Ziff. I der V vom 11. Dez. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1996 295).
-[^319]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^320]: Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3945).
-[^321]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^322]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
-[^323]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
-[^324]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2921).
-[^325]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
-[^326]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
-[^327]: SR 172.041.1
-[^328]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^329]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^330]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
-[^331]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^332]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
-[^333]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-[^334]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
-[^335]: Aufgehoben durch Ziff. II 100 der V über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^336]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1715). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1203).
-[^337]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-[^338]: [AS 1986 507]
-[^339]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-[^340]: Die Änderung kann unter AS 2011 1179 konsultiert werden.
-[^341]: Eingefügt durch Ziff. I der V vom 29. Juni 2005 (AS 2005 3591). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-[^342]: AS 2011 1241
-[^343]: AS 1985 648. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^344]: AS 1996 3071. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^345]: AS 2012 1203
-[^346]: AS 2015 5877
-[^347]: SR 0.632.31
+[^309]: Berichtigung vom 7. Febr. 2023 (AS 2023 53).
+[^310]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001 (AS 2000 3097).
+[^311]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^312]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^313]: Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^314]: SR 837.023.3
+[^315]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^316]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^317]: SR 837.12
+[^318]: Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^319]: Aufgehoben durch Ziff. I der V vom 11. Dez. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1996 295).
+[^320]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^321]: Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3945).
+[^322]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^323]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
+[^324]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
+[^325]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2921).
+[^326]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
+[^327]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
+[^328]: SR 172.041.1
+[^329]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^330]: Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^331]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
+[^332]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^333]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
+[^334]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+[^335]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
+[^336]: Aufgehoben durch Ziff. II 100 der V über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^337]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1715). Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012 (AS 2012 1203).
+[^338]: Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+[^339]: [AS 1986 507]
+[^340]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+[^341]: Die Änderung kann unter AS 2011 1179 konsultiert werden.
+[^342]: Eingefügt durch Ziff. I der V vom 29. Juni 2005 (AS 2005 3591). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+[^343]: AS 2011 1241
+[^344]: AS 1985 648. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^345]: AS 1996 3071. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^346]: AS 2012 1203
+[^347]: AS 2015 5877
+[^348]: SR 0.632.31
