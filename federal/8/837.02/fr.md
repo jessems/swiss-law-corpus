@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20220401-fr-xml-4.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230207/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230207-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-chômage obligatoire et l’indemnité en cas d�
 
 (Ordonnance sur l’assurance-chômage, OACI)
 
-du 31 août 1983 (Etat le 1<sup>er</sup> avril 2022)
+du 31 août 1983 (État le 7 février 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1552,7 +1552,7 @@ L’organe de compensation peut approuver les demandes de prise en charge tempor
 Le décompte contient au moins:
 
 - a. des indications sur le montant à rembourser en francs;
-- b. le numéro AVS de l’assuré;
+- b.[^321] le numéro AVS des assurés;
 - c. le nombre d’indemnités journalières versées;
 - d. les cotisations aux assurances sociales, et
 - e. les coûts des mesures relatives au marché du travail.
@@ -1563,13 +1563,13 @@ Le décompte contient au moins:
 
 ### Section 5 Commission de surveillance
 
-###### Art. 121[^321]
+###### Art. 121[^322]
 
-###### Art. 121a[^322] Sous-commission de la commission de surveillance (art. 89 LACI)
+###### Art. 121a[^323] Sous-commission de la commission de surveillance (art. 89 LACI)
 
 La commission de surveillance peut déléguer à une sous-commission des tâches relevant de l’art. 89 LACI.
 
-###### Art. 121b[^323] Placement de la fortune du fonds de compensation (art. 89, al. 1, LACI)
+###### Art. 121b[^324] Placement de la fortune du fonds de compensation (art. 89, al. 1, LACI)
 
 <sup>1</sup> La Commission de surveillance statue sur les placements de la fortune.
 
@@ -1581,13 +1581,13 @@ La commission de surveillance peut déléguer à une sous-commission des tâches
 
 <sup>1</sup> Les frais occasionnés par la perception des cotisations sont remboursés aux caisses de compensation de l’AVS sous forme d’une indemnité forfaitaire.
 
-<sup>2</sup> L’indemnité de la caisse de compensation de l’AVS se calcule d’après le nombre des employeurs affiliés et d’après la somme moyenne des cotisations AVS/AI/APG versées par employeur. L’OFAS fixe les taux d’indemnisation en accord avec l’organe de compensation de l’assurance-chômage.[^324]
+<sup>2</sup> L’indemnité de la caisse de compensation de l’AVS se calcule d’après le nombre des employeurs affiliés et d’après la somme moyenne des cotisations AVS/AI/APG versées par employeur. L’OFAS fixe les taux d’indemnisation en accord avec l’organe de compensation de l’assurance-chômage.[^325]
 
-<sup>3</sup> L’OFAS fixe les années de référence, fournit les éléments de calcul et détermine chaque indemnité.[^325]
+<sup>3</sup> L’OFAS fixe les années de référence, fournit les éléments de calcul et détermine chaque indemnité.[^326]
 
-<sup>4</sup> Les caisses de compensation de l’AVS qui apportent la preuve que leur indemnité ne couvre manifestement pas leurs frais de perception des cotisations peuvent exiger une indemnité complémentaire équitable auprès de l’OFAS. Ce dernier statue en accord avec l’organe de compensation de l’assurance-chômage.[^326]
+<sup>4</sup> Les caisses de compensation de l’AVS qui apportent la preuve que leur indemnité ne couvre manifestement pas leurs frais de perception des cotisations peuvent exiger une indemnité complémentaire équitable auprès de l’OFAS. Ce dernier statue en accord avec l’organe de compensation de l’assurance-chômage.[^327]
 
-###### Art. 122a[^327] Frais à prendre en compte pour la gestion des ORP, du service LMMT et de l’autorité cantonale (art. 92, al. 7, LACI)
+###### Art. 122a[^328] Frais à prendre en compte pour la gestion des ORP, du service LMMT et de l’autorité cantonale (art. 92, al. 7, LACI)
 
 <sup>1</sup> Sont pris en compte les frais d’exploitation et les frais d’investissement.
 
@@ -1603,11 +1603,11 @@ La commission de surveillance peut déléguer à une sous-commission des tâches
 
 <sup>7</sup> À la fin janvier au plus tard, le canton présente à l’organe de compensation un décompte détaillé des frais effectifs de l’année précédente.
 
-<sup>8</sup> L’organe de compensation examine le décompte conformément à l’ordonnance du 29 juin 2001 sur l’indemnisation des frais d’exécution de la LACI[^328].[^329]
+<sup>8</sup> L’organe de compensation examine le décompte conformément à l’ordonnance du 29 juin 2001 sur l’indemnisation des frais d’exécution de la LACI[^329].[^330]
 
 <sup>9</sup> L’autorité cantonale tient un inventaire des objets achetés à l’aide des subventions de l’assurance-chômage. De tels objets ne peuvent être aliénés ou affectés à un autre usage qu’avec l’approbation de l’organe de compensation. Leur valeur résiduelle sera portée en déduction dans le décompte final.
 
-###### Art. 122b[^330] Accord de prestations avec les fondateurs des caisses de chômage (art. 92, al. 6, LACI)
+###### Art. 122b[^331] Accord de prestations avec les fondateurs des caisses de chômage (art. 92, al. 6, LACI)
 
 <sup>1</sup>
 
@@ -1623,11 +1623,11 @@ L’accord de prestations selon l’art. 92, al. 6, LACI régit la coopération 
 
 <sup>2</sup> Le DEFR peut confier l’élaboration de l’accord ainsi que l’évaluation des résultats obtenus à une commission dirigée par l’organe de compensation, dans laquelle les caisses sont représentées.
 
-<sup>3</sup> Si un fondateur ne signe pas l’accord pour une année civile, les frais à prendre en compte sont remboursés sur la base des prestations fournies. Les indicateurs de prestations sont mesurés conformément à l’accord de prestations visé à l’art. 92, al. 6, LACI que le DEFR a conclu avec les autres fondateurs de caisses. Si les indicateurs de prestations d’une caisse se situent dans la zone neutre ou dans la zone de bonus, les frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des frais d’administration des caisses de chômage[^331] sont entièrement remboursés au fondateur. Si cet indice se trouve dans la zone de malus, le système de malus de l’accord de prestations conclu avec les autres fondateurs est appliqué.
+<sup>3</sup> Si un fondateur ne signe pas l’accord pour une année civile, les frais à prendre en compte sont remboursés sur la base des prestations fournies. Les indicateurs de prestations sont mesurés conformément à l’accord de prestations visé à l’art. 92, al. 6, LACI que le DEFR a conclu avec les autres fondateurs de caisses. Si les indicateurs de prestations d’une caisse se situent dans la zone neutre ou dans la zone de bonus, les frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des frais d’administration des caisses de chômage[^332] sont entièrement remboursés au fondateur. Si cet indice se trouve dans la zone de malus, le système de malus de l’accord de prestations conclu avec les autres fondateurs est appliqué.
 
 <sup>4</sup> Le DEFR définit la structure minimale propre à garantir le service minimal des caisses de chômage. Il fixe le coût de ce service minimal en tenant compte de la nécessité de préserver le niveau de qualification du personnel et de garantir un agrandissement rapide des structures en cas d’augmentation du nombre de demandeurs d’emploi.
 
-###### Art. 122c[^332] Accord de prestations pour la gestion des ORP, du service LMMT et de l’autorité cantonale (art. 92, al. 7, LACI)
+###### Art. 122c[^333] Accord de prestations pour la gestion des ORP, du service LMMT et de l’autorité cantonale (art. 92, al. 7, LACI)
 
 <sup>1</sup>
 
@@ -1648,11 +1648,11 @@ L’accord de prestations selon l’art. 92, al. 7, LACI, régit la coopération
 
 <sup>5</sup> Si un canton n’a pas signé l’accord, le DEFR détermine par voie de décision dans quelle mesure l’accord doit être appliqué.
 
-###### Art. 123[^333]
+###### Art. 123[^334]
 
 # Titre 4 Dispositions diverses
 
-###### Art. 124[^334] Recouvrement des avances versées par des tiers (art. 94, al. 3, LACI)
+###### Art. 124[^335] Recouvrement des avances versées par des tiers (art. 94, al. 3, LACI)
 
 <sup>1</sup> L’institution qui verse une avance doit exercer son droit auprès de la caisse de chômage compétente au moment du versement de l’avance.
 
@@ -1663,9 +1663,9 @@ Sont réputées avances:
 - a. les prestations volontaires pour autant que l’assuré soit tenu de les rembourser et qu’il ait donné son consentement écrit au paiement des prestations versées ultérieurement à l’institution qui en a fait l’avance;
 - b. les prestations allouées en vertu de la loi ou d’un contrat, dans la mesure où le droit à leur restitution en cas de recouvrement ressort clairement de la loi ou du contrat.
 
-###### Art. 124a[^335]
+###### Art. 124a[^336]
 
-###### Art. 125[^336] Conservation des données (art. 46 LPGA; art. 96c, al. 3, LACI)
+###### Art. 125[^337] Conservation des données (art. 46 LPGA; art. 96c, al. 3, LACI)
 
 <sup>1</sup> Les données des livres et pièces comptables sont conservées pendant dix ans.
 
@@ -1673,13 +1673,13 @@ Sont réputées avances:
 
 <sup>3</sup> L’organe de compensation de l’assurance-chômage supervise la conservation des données.
 
-###### Art. 126 Droits des personnes concernées à la protection des données (art. 96b, 96c et 97a LACI)<sup>[^337]</sup>
+###### Art. 126 Droits des personnes concernées à la protection des données (art. 96b, 96c et 97a LACI)<sup>[^338]</sup>
 
 <sup>1</sup>
 
 Au moment où les personnes concernées s’annoncent ou font valoir leurs droits, elles seront renseignées sur:
 
-- a.[^338] le but des systèmes d’information;
+- a.[^339] le but des systèmes d’information;
 - b. les données traitées et leurs destinataires réguliers;
 - c. leurs droits.
 
@@ -1693,27 +1693,27 @@ La personne concernée peut exiger des services qui traitent les données qu’i
 
 <sup>3</sup> La personne concernée peut exiger, de surcroît, qu’une rectification, un complément ou une destruction de données soit également communiqué aux services auxquels lesdites données avaient été transmises.
 
-<sup>4</sup> …[^339]
+<sup>4</sup> …[^340]
 
-<sup>5</sup> Lorsque plusieurs organes d’exécution participent à un système d’information commun, l’un d’eux est désigné comme responsable de l’ensemble.[^340]
+<sup>5</sup> Lorsque plusieurs organes d’exécution participent à un système d’information commun, l’un d’eux est désigné comme responsable de l’ensemble.[^341]
 
-###### Art. 126a[^341] Frais de communication et de publication de données (art. 97a, al. 6, LACI)
+###### Art. 126a[^342] Frais de communication et de publication de données (art. 97a, al. 6, LACI)
 
-<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 97*a*, al. 4, LACI, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières. L’ordonnance générale du 8 septembre 2004 sur les émoluments[^342] est applicable.[^343]
+<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 97*a*, al. 4, LACI, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières. L’ordonnance générale du 8 septembre 2004 sur les émoluments[^343] est applicable.[^344]
 
 <sup>2</sup> Un émolument couvrant les frais est perçu pour les publications au sens de l’art. 97*a*, al. 3, LACI.
 
 <sup>3</sup> L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou pour d’autres justes motifs.
 
-###### Art. 127[^344]
+###### Art. 127[^345]
 
-###### Art. 128[^345] Compétence du tribunal cantonal des assurances (art. 100, al. 3, LACI)
+###### Art. 128[^346] Compétence du tribunal cantonal des assurances (art. 100, al. 3, LACI)
 
-<sup>1</sup> La compétence du tribunal cantonal des assurances pour connaître des recours contre les décisions des caisses de chômage est réglée par analogie aux art. 77 et 119.[^346]
+<sup>1</sup> La compétence du tribunal cantonal des assurances pour connaître des recours contre les décisions des caisses de chômage est réglée par analogie aux art. 77 et 119.[^347]
 
 <sup>2</sup> Le tribunal cantonal des assurances est compétent pour connaître des recours contre les décisions d’une autorité du même canton.
 
-###### Art. 128a[^347] Autre procédure (art. 34 LPGA, et 102 LACI)<sup>[^348]</sup>
+###### Art. 128a[^348] Autre procédure (art. 34 LPGA, et 102 LACI)<sup>[^349]</sup>
 
 <sup>1</sup> Les décisions prises par l’autorité cantonale de dernière instance seront notifiées aux parties, à l’autorité inférieure, à l’autorité cantonale et à l’organe de compensation de l’assurance-chômage.
 
@@ -1724,44 +1724,44 @@ Sont en outre notifiées à l’organe de compensation de l’assurance-chômage
 - a. les décisions de suspension en vertu de l’art. 30, al. 1, let. c et d, LACI, dans la mesure où elles ne sont pas rendues par un ORP (art. 85*b*, al. 1, LACI);
 - b. les décisions de suspension en vertu de l’art. 30, al. 1, let. e, LACI, dans la mesure où l’obligation de renseigner l’autorité cantonale ou l’office du travail a été enfreinte et où les décisions ne sont pas rendues par un ORP (art. 85*b*, al. 1, LACI);
 - c. les décisions de suspension en vertu de l’art. 30, al. 4, LACI;
-- d.[^349] …
+- d.[^350] …
 - e. les décisions en vertu de l’art. 36, al. 4, et de l’art. 45, al. 4, LACI;
 - f. les décisions concernant des cas soumis pour décision à l’autorité cantonale ou à un organe désigné par elle en vertu de l’art. 81, al. 2, LACI;
 - g. les décisions en vertu de l’art. 85, al. 1, let. d, LACI, dans la mesure où elles n’ont pas été rendues par un ORP (art. 85*b*, al. 1, LACI);
 - h. les décisions sur les demandes de remise en vertu de l’art. 95 LACI;
 - i. les décisions sur opposition concernant les décisions devant être notifiées à l’organe de compensation de l’assurance-chômage conformément aux let. a à h, ainsi que les décisions sur opposition rendues par une autorité autre que celle qui a pris la décision (art. 100, al. 2, LACI).
 
-###### Art. 129[^350]
+###### Art. 129[^351]
 
-###### Art. 129a[^351] Relation avec le droit européen (art. 121 LACI)
+###### Art. 129a[^352] Relation avec le droit européen (art. 121 LACI)
 
 Les États membres de la Communauté européenne au sens de l’art. 14, al. 3, LACI sont les États membres de l’Union européenne auxquels s’applique l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses État membres, d’autre part, sur la libre circulation des personnes, mentionné à l’art. 121, al. 1, let. a, LACI.
 
 # Titre 5 Dispositions finales
 
-###### Art. 130[^352] Abrogation du droit en vigueur
+###### Art. 130[^353] Abrogation du droit en vigueur
 
-L’ordonnance du 25 février 1986 sur les décisions en cas de recours concernant l’indemnisation des frais d’administration de l’assurance-chômage[^353] est abrogée.
+L’ordonnance du 25 février 1986 sur les décisions en cas de recours concernant l’indemnisation des frais d’administration de l’assurance-chômage[^354] est abrogée.
 
-###### Art. 131[^354] Modification du droit en vigueur
+###### Art. 131[^355] Modification du droit en vigueur
 
-…[^355]
+…[^356]
 
-###### Art. 131a[^356]
+###### Art. 131a[^357]
 
-###### Art. 132[^357] Entrée en vigueur
+###### Art. 132[^358] Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1984, à l’exception de l’art. 76, al. 1, let. c, et al. 2.
 
 <sup>2</sup> L’art. 76, al. 1, let. c, et al. 2, entre en vigueur le 1<sup>er</sup> janvier 1985.
 
-# Disposition finale de la modification du 25 avril 1985[^358]
+# Disposition finale de la modification du 25 avril 1985[^359]
 
-# Dispositions finales de la modification du 6 novembre 1996[^359]
+# Dispositions finales de la modification du 6 novembre 1996[^360]
 
-# Disposition transitoire de la modification du 2 mars 2012[^360]
+# Disposition transitoire de la modification du 2 mars 2012[^361]
 
-L’ancien droit reste applicable à l’Islande, au Liechtenstein et à la Norvège jusqu’à l’entrée en vigueur de la modification du 12 novembre 2015[^361] de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Échange[^362].
+L’ancien droit reste applicable à l’Islande, au Liechtenstein et à la Norvège jusqu’à l’entrée en vigueur de la modification du 12 novembre 2015[^362] de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Échange[^363].
 
 Annexe
 
@@ -2097,45 +2097,46 @@ Annexe
 [^318]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^319]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^320]: Introduit par l’annexe ch. 6 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^321]: Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
-[^322]: Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^323]: Introduit par ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^324]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^321]: Erratum du 7 fév. 2023 (RO 2023 53).
+[^322]: Abrogé par le ch. I de l’O du 15 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3097).
+[^323]: Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^324]: Introduit par ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^325]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^326]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^327]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^328]: RS 837.023.3
-[^329]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^330]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^331]: RS 837.12
-[^332]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^333]: Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
-[^334]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^335]: Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3945).
-[^336]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^337]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
-[^338]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
-[^339]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
-[^340]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
-[^341]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
-[^342]: RS 172.041.1
-[^343]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^344]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^345]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
-[^346]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
-[^347]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
-[^348]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^349]: Abrogée par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
-[^350]: Abrogé par le ch. II 100 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^351]: Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1715). Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1203).
-[^352]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-[^353]: [RO 1986 507]
-[^354]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
-[^355]: La mod. peut être consultée au RO 2011 1179.
-[^356]: Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
-[^357]: RO 2011 1241
-[^358]: RO 1985 648. Abrogée par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^359]: RO 1996 3071. Abrogées par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^360]: RO 2012 1203
-[^361]: RO 2015 5877
-[^362]: RS 0.632.31
+[^327]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^328]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^329]: RS 837.023.3
+[^330]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^331]: Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^332]: RS 837.12
+[^333]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^334]: Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
+[^335]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^336]: Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3945).
+[^337]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^338]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
+[^339]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
+[^340]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
+[^341]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
+[^342]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
+[^343]: RS 172.041.1
+[^344]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^345]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^346]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
+[^347]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
+[^348]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
+[^349]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
+[^350]: Abrogée par le ch. I de l’O du 28 mai 2003, avec effet au 1er juil. 2003 (RO 2003 1828).
+[^351]: Abrogé par le ch. II 100 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^352]: Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1715). Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1203).
+[^353]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+[^354]: [RO 1986 507]
+[^355]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
+[^356]: La mod. peut être consultée au RO 2011 1179.
+[^357]: Introduit par le ch. I de l’O du 29 juin 2005 (RO 2005 3591). Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1179).
+[^358]: RO 2011 1241
+[^359]: RO 1985 648. Abrogée par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^360]: RO 1996 3071. Abrogées par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^361]: RO 2012 1203
+[^362]: RO 2015 5877
+[^363]: RS 0.632.31
