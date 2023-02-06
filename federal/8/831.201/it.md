@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI)"
 short: "OAI"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230101-it-xml-9.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230207/it/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230207-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione per l’invalidità
 
 (OAI)[^1]
 
-del 17 gennaio 1961 (Stato 1° gennaio 2023)
+del 17 gennaio 1961 (Stato 7 febbraio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1602,7 +1602,7 @@ I fornitori di prestazioni devono fornire nelle loro fatture tutte le indicazion
 - b. le prestazioni fornite, dettagliate secondo la tariffa determinante e le relative posizioni tariffali;
 - c. le diagnosi e le procedure necessarie al calcolo della tariffa applicabile;
 - d. il numero e la data della decisione o della comunicazione;
-- e. il numero d’assicurato ai sensi della LAVS[^347];
+- e.[^347] il numero AVS dell’assicurato;
 - f. in caso di cure ospedaliere, le quote a carico del Cantone e dell’assicurazione per l’invalidità.
 
 <sup>2</sup> Il fornitore di prestazioni emette due fatture separate per le prestazioni a carico dell’assicurazione per l’invalidità e per le altre prestazioni.
@@ -2496,7 +2496,7 @@ Le convenzioni esistenti concluse tra l’UFAS e il titolare dell’omologazione
 [^344]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^345]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
 [^346]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^347]: RS 831.10
+[^347]: Correzione del 7 feb. 2023 (RU 2023 53).
 [^348]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^349]: RS 832.102
 [^350]: RS 431.012.1
