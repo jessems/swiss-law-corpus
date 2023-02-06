@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV)"
 short: "IVV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230101-de-xml-9.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230207/de/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230207-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Invalidenversicherung
 
 (IVV)<sup>[^1]</sup>
 
-vom 17. Januar 1961 (Stand am 1. Januar 2023)
+vom 17. Januar 1961 (Stand am 7. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1602,7 +1602,7 @@ Die Leistungserbringer haben in ihren Rechnungen alle administrativen und medizi
 - b. erbrachte Leistungen im Detaillierungsgrad, den der massgebliche Tarif vorsieht, und die zugehörigen Tarifziffern;
 - c. Diagnosen und Prozeduren, die zur Berechnung des anwendbaren Tarifs notwendig sind;
 - d. Nummer und Datum der Verfügung oder Mitteilung;
-- e. Versichertennummer nach dem AHVG[^347];
+- e.[^347] AHV-Nummer der versicherten Person;
 - f. bei stationärer Behandlung: die auf den Kanton und die Invalidenversicherung entfallenden Anteile.
 
 <sup>2</sup> Der Leistungserbringer muss für die von der Invalidenversicherung übernommenen Leistungen und die anderen Leistungen zwei getrennte Rechnungen erstellen.
@@ -2497,7 +2497,7 @@ Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor 
 [^344]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^345]: Eingefügt durch Ziff. 2 der V vom 18. Okt. 1974 (AS 1974 1594). Fassung gemäss Ziff. I der V vom 15. Juni 1992, in Kraft seit 1. Juli 1992 (AS 1992 1251).
 [^346]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^347]: SR 831.10
+[^347]: Berichtigung vom 7. Febr. 2023 (AS 2023 53).
 [^348]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^349]: SR 832.102
 [^350]: SR 431.012.1
