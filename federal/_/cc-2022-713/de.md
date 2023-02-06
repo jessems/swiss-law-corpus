@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/713"
 title: "Verordnung des BLV vom 24. November 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2022-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20221222/de/xml/fedlex-data-admin-ch-eli-cc-2022-713-20221222-de-xml-3.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230207/de/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230207-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung <br>der Weiterverbreitung der Aviären Influenza
 
-vom 24. November 2022 (Stand am 22. Dezember 2022)
+vom 24. November 2022 (Stand am 7. Februar 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -110,9 +110,12 @@ Auf Anordnung des BLV sorgt die Kantonstierärztin oder der Kantonstierarzt daf�
 
 <sup>4</sup> Die Artikel 2–6 und der Anhang gelten bis zum 21. Dezember 2022.
 
+<sup>5</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 15. März 2023 verlängert.[^5]
+
 Anhang
 
 [^1]: SR 916.40
 [^2]: SR 916.401
 [^3]: SR 916.443.11
 [^4]: In Kraft bis zum 21. Dez. 2022 (siehe Art. 13 Abs. 4).
+[^5]: Eingefügt durch Ziff. I der V des BLV vom 3. Febr. 2023, in Kraft seit 7. Febr. 2023 (AS 2023 48).

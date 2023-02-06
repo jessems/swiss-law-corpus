@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/713"
 title: "Ordonnance de l’OSAV du 24 novembre 2022 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2022-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20221222/fr/xml/fedlex-data-admin-ch-eli-cc-2022-713-20221222-fr-xml-3.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230207/fr/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230207-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir la propagation de l’influenza aviaire
 
-du 24 novembre 2022 (État le 22 décembre 2022)
+du 24 novembre 2022 (État le 7 février 2023)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -110,9 +110,12 @@ Sur ordre de l’OSAV, le vétérinaire cantonal veille à ce qu’un dépistage
 
 <sup>4</sup> Les art. 2 à 6 et l’annexe ont effet jusqu’au 21 décembre 2022.
 
+<sup>5</sup> La durée de validité de la présente ordonnance et prolongée jusqu’au 15 mars 2023, sous réserve de l’al. 4.[^5]
+
 Annexe
 
 [^1]: RS 916.40
 [^2]: RS 916.401
 [^3]: RS 916.443.11
 [^4]: En vigueur jusqu’au 21 déc. 2022 (art. 13, al. 4).
+[^5]: Introduit par le ch. I de l’O de l’OSAV du 3 fév. 2023, en vigueur depuis le 7 fév. 2023 (RO 2023 48).

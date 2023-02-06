@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/713"
 title: "Ordinanza dell’USAV del 24 novembre 2022 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2022-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20221222/it/xml/fedlex-data-admin-ch-eli-cc-2022-713-20221222-it-xml-3.xml"
+version: "2023-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230207/it/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230207-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria
 
-del 24 novembre 2022 (Stato 22 dicembre 2022)
+del 24 novembre 2022 (Stato 7 febbraio 2023)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -110,6 +110,8 @@ Su ordine dell’USAV, il veterinario cantonale provvede affinché nella zona di
 
 <sup>4</sup> Gli articoli 2–6 e l’allegato hanno effetto sino al 21 dicembre 2022.
 
+<sup>5</sup> Fatto salvo il capoverso 4, la durata di validità della presente ordinanza è prorogata sino al 15 marzo 2023.[^5]
+
 Allegato
 
 (art. 2)
@@ -118,3 +120,4 @@ Allegato
 [^2]: RS 916.401
 [^3]: RS 916.443.11
 [^4]: In vigore fino al 21 dic. 2022 (art. 13 cpv. 4).
+[^5]: Introdotto dal n. I dell’O dell’USAV del 3 feb. 2023, in vigore dal 7 feb. 2023 (RU 2023 48).
