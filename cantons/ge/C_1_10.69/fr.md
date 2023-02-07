@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.69"
 title: "Règlement relatif à l'école de culture générale pour adultes"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/219064/fr"
+version: "2023-02-08"
+source: "https://www.lexfind.ch/tolv/225577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32008"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.69: Règlement relatif à l'école de culture générale pour adulte
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 8 février 2023
 
 Règlement relatif à l'école de
 culture générale pour adultes
@@ -30,7 +30,7 @@ reconnaissance des certificats délivrés par les écoles de culture générale,
 vu la loi sur l'instruction publique, du 17 septembre 2015;
 vu le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016;
 vu le règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021;
-vu le règlement relatif à l'école de culture générale, du 29 juin 2016,
+vu le règlement relatif à l'école de culture générale, du 1er février 2023,(1)
 arrête :
 
 Titre I
@@ -323,11 +323,10 @@ Titre III
 
 Maturité spécialisée
 
-Art. 20
-Certificat de maturité spécialisée
+Art. 20(1) Certificat de maturité spécialisée
 L'étudiante ou l'étudiant ayant obtenu un certificat de l'école de culture générale mentionnant l'option spécifique
 préprofessionnelle suivie peut s'inscrire en maturité spécialisée du même domaine aux conditions posées dans
-le règlement relatif à l'école de culture générale, du 29 juin 2016.
+le règlement relatif à l'école de culture générale, du 1er février 2023.
 
 Titre IV
 
@@ -358,7 +357,8 @@ Intitulé
 
 C 1 10.69 R relatif à l'école de culture
 générale pour adultes
-Modification : néant
+Modifications :
+1. n.t. : 5°cons., 20
 
 Date
 d'adoption
@@ -369,5 +369,9 @@ vigueur
 25.05.2022
 
 01.06.2022
+
+01.02.2023
+
+08.02.2023
 
 Source SILGENEVE PUBLIC, 6
