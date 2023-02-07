@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.35"
 title: "Règlement relatif à la formation complémentaire à un titre du degré secondaire II dans le domaine de la santé"
 lang: "fr"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/218286/fr"
+version: "2023-02-08"
+source: "https://www.lexfind.ch/tolv/225576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32036"
 format: "pdf"
 ---
 
-rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
+rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré secondaire II ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 avril 2021
+Dernières modifications au 8 février 2023
 
 Règlement relatif à la formation
 complémentaire à un titre du
@@ -29,7 +29,7 @@ du 13 décembre 2017
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l'instruction publique, du 17 septembre 2015;
 vu le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016;
-vu le règlement relatif à l'école de culture générale, du 29 juin 2016,
+vu le règlement relatif à l'école de culture générale, du 1er février 2023,(3)
 arrête :
 
 Chapitre I
@@ -42,7 +42,7 @@ Champ d'application
 complémentaire à un titre du degré secondaire II dans le domaine de la santé (ci-après : modules
 complémentaires santé).
 2 Il s'applique également aux élèves inscrits en maturité spécialisée santé à l'école de culture générale pour
-toute problématique non traitée par le règlement relatif à l'école de culture générale, du 29 juin 2016.
+toute problématique non traitée par le règlement relatif à l'école de culture générale, du 1er février 2023.(3)
 Art. 2
 Généralités
 1 Les modules complémentaires santé correspondent à une année d'expérience dans le monde du travail
@@ -74,7 +74,7 @@ d) d'un certificat de l'école de culture générale complété d'un certificat 
 non apparentée au domaine de la santé;
 Source SILGENEVE PUBLIC, 1
 
-rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
+rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré secondaire II ...
 e) d'un titre étranger d'études secondaires jugé équivalent, reconnu d'après la liste établie par le centre suisse
 d'information sur les questions de reconnaissance (Swiss ENIC) et en conformité avec les décisions du
 rectorat de la HES-SO.
@@ -142,7 +142,7 @@ a) 14 semaines de cours (théoriques et pratiques);
 b) 8 semaines de stage spécifique au domaine de la santé dans une organisation socio-sanitaire;
 Source SILGENEVE PUBLIC, 2
 
-rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
+rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré secondaire II ...
 c) 6 semaines de stage dans le monde du travail au sens large;
 d) 4 semaines consacrées à la réalisation d'un projet personnel.
 2 L'organisation du stage dans le monde du travail au sens large est de la responsabilité de l'élève.
@@ -206,7 +206,7 @@ Taxe de formation et contribution aux frais d'études
 B, du 29 juin 2016, sont exonérés du paiement de la taxe de formation prévue à l'article 53 du même règlement.
 Source SILGENEVE PUBLIC, 3
 
-rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
+rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré secondaire II ...
 2 La Haute école de santé de Genève peut prélever auprès de tous les élèves des contributions aux frais
 
 d’études pour les moyens d’enseignement mis à disposition.
@@ -269,10 +269,9 @@ insuffisantes.
 dans le calcul de la moyenne finale du module de cours théoriques et pratiques.
 3 Lorsque plus de 2 unités de cours sont insuffisantes, l'élève ne peut pas bénéficier d'une remédiation, ce qui
 entraîne un échec aux modules complémentaires santé.
-
 Source SILGENEVE PUBLIC, 4
 
-rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
+rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré secondaire II ...
 4 L'élève obtenant une note insuffisante au projet personnel peut bénéficier d'une remédiation à la condition
 
 que sa note soit comprise entre 3,5 et 3,9.
@@ -330,6 +329,7 @@ domaine de la santé
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 2. n.t. : 4/3
+3. n.t. : 3°cons., 1/2
 
 Date
 d'adoption
@@ -343,8 +343,10 @@ vigueur
 
 04.09.2018
 14.04.2021
+01.02.2023
 
 04.09.2018
 21.04.2021
+08.02.2023
 
 Source SILGENEVE PUBLIC, 5
