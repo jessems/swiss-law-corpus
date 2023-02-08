@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Loi fédérale du 30 mars 1911 complétant le code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20230101-fr-xml-25.xml"
+version: "2023-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20230209/fr/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20230209-fr-xml-30.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>complétant le Code civil suisse
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (État le 1<sup>er</sup> janvier 2023)
+du 30 mars 1911 (État le 9 février 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4097,11 +4097,11 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 L’employeur ne peut traiter des données concernant le travailleur que dans la mesure où ces données portent sur les aptitudes du travailleur à remplir son emploi ou sont nécessaires à l’exécution du contrat de travail. En outre, les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^127] sont applicables.
 
+##### VIII. Congés et vacances
+
 ##### 1. Congés hebdomadaire et usuels <sup>[^128]</sup>
 
 ###### Art. 329
-
-VIII. Congés et vacances
 
 <sup>1</sup> L’employeur accorde au travailleur un jour de congé par semaine, en règle générale le dimanche ou, si les circonstances ne le permettent pas, un jour ouvrable entier.
 
@@ -8596,7 +8596,7 @@ Le conseil d’administration peut supprimer ou adapter la disposition statutair
 
 <sup>1</sup> Lorsqu’il est prévu de réduire le capital-actions, le conseil d’administration informe les créanciers qu’ils peuvent exiger des sûretés s’ils produisent leurs créances. L’appel est publié dans la Feuille officielle suisse du commerce. Les créances sont produites par écrit, en précisant leur montant et leur motif juridique.
 
-<sup>2</sup> La société garantit les créances à concurrence de la diminution de la couverture résultant de la réduction du cpital lorsque les créanciers l’exigent dans les 30 jours qui suivent la parution dans la Feuille officielle suisse du commerce.
+<sup>2</sup> La société garantit les créances à concurrence de la diminution de la couverture résultant de la réduction du capital lorsque les créanciers l’exigent dans les 30 jours qui suivent la parution dans la Feuille officielle suisse du commerce.
 
 <sup>3</sup> L’obligation de fournir des sûretés s’éteint si la société exécute la créance ou prouve que la réduction du capital ne compromet pas l’exécution de la créance. S’il existe une attestation de vérification, l’exécution de la créance est réputée ne pas être compromise.
 
@@ -10591,7 +10591,7 @@ Les conditions suivantes doivent être respectées:
 
 ###### Art. 735c
 
-Le versement des indemnités ci-après aux membres en fonction et aux anciens membres du conseil d’administration, de la direction et du conseil consultatif ou à leurs proches proches est interdit:
+Le versement des indemnités ci-après aux membres en fonction et aux anciens membres du conseil d’administration, de la direction et du conseil consultatif ou à leurs proches est interdit:
 
 - 1. les indemnités de départ convenues contractuellement et celles prévues par les statuts; les indemnités dues jusqu’à la fin des contrats ne sont pas considérées comme des indemnités de départ;
 - 2. les indemnités découlant d’une interdiction de faire concurrence qui dépassent la rémunération moyenne des trois derniers exercices ou d’une interdiction de faire concurrence qui n’est pas justifiée par l’usage commercial;
@@ -11881,7 +11881,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 - 2. les apports en nature, leur objet et le prix pour lequel ils sont acceptés, ainsi que la personne de l’associé intéressé;
 - 3.[^712] …
 - 4. les dérogations aux règles de la loi sur l’entrée dans la société et la perte de la qualité d’associé;
-- 5.[^713] la responsabilité individuelle des associés et leur obligation d’effectuer des versements supplémentaires ou de fournir des prestations en argent ou sous une autre forme, ainsi que la nature et le montantdes prestations concernées;
+- 5.[^713] la responsabilité individuelle des associés et leur obligation d’effectuer des versements supplémentaires ou de fournir des prestations en argent ou sous une autre forme, ainsi que la nature et le montant des prestations concernées;
 - 6. les dérogations aux règles de la loi sur l’organisation, la représentation, ainsi que sur la modification des statuts et le mode des décisions à prendre par l’assemblée générale;
 - 7. l’extension ou la restriction du droit de vote;
 - 8.[^714] le calcul et l’affectation du bénéfice résultant du bilan dans le compte d’exercice et en cas de liquidation.
@@ -13756,7 +13756,7 @@ L’organe suprême de direction ou d’administration veille à ce que le rappo
 
 ###### Art. 964d
 
-<sup>1</sup> Les entreprises que la loi soumet au contrôle ordinaire et qui sont, directement ou indirectement, actives dans la production de minerais, de pétrole ou de gaz naturel ou dans l’exploitation de forêts primaires, doivent établir chaque année un rapport sur les paiements effectués au profit de gouvernements.
+<sup>1</sup> Les entreprises que la loi soumet au contrôle ordinaire et qui sont, directement ou par l’intermédiaire d’une entreprise qu’elles contrôlent, actives dans la production de minerais, de pétrole ou de gaz naturel ou dans l’exploitation de forêts primaires, doivent établir chaque année un rapport sur les paiements effectués au profit de gouvernements.[^811]
 
 <sup>2</sup> Les entreprises tenues d’établir des comptes annuels consolidés établissent un rapport consolidé sur leurs paiements au profit de gouvernements (rapport sur les paiements du groupe); celui-ci remplace le rapport des sociétés du groupe.
 
@@ -13818,7 +13818,7 @@ L’art. 958*f* s’applique par analogie à la tenue et à la conservation du r
 
 Le Conseil fédéral peut, dans le cadre d’une procédure harmonisée à l’échelle internationale, décider que les obligations visées aux art. 964*d* à 964*h* s’appliquent également aux entreprises actives dans le négoce de matières premières.
 
-### Chapitre VIII:[^811] Devoirs de diligence et de transparence en matière de minerais et de métaux provenant de zones de conflit et en matière de travail des enfants
+### Chapitre VIII:[^812] Devoirs de diligence et de transparence en matière de minerais et de métaux provenant de zones de conflit et en matière de travail des enfants
 
 #### A. Principe
 
@@ -13874,7 +13874,7 @@ L’organe suprême de direction ou d’administration veille à ce que le rappo
 
 <sup>5</sup> Les entreprises qui offrent des biens ou des services d’entreprises ayant établi un rapport ne sont pas tenues d’établir un rapport pour ces produits ou services.
 
-# Cinquième partie: Des papiers-valeurs[^812]
+# Cinquième partie: Des papiers-valeurs[^813]
 
 ## Titre trente-troisième: Des titres nominatifs, au porteur ou à ordre
 
@@ -13956,9 +13956,9 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 #### G. Dépôt collectif, certificat global et droits-valeurs simples
 
-##### I. Dépôt collectif de papiers-valeurs[^813]
+##### I. Dépôt collectif de papiers-valeurs[^814]
 
-###### Art. 973a[^814]
+###### Art. 973a[^815]
 
 <sup>1</sup> Le dépositaire est autorisé à conserver ensemble les papiers-valeurs fongibles de plusieurs déposants à moins qu’un déposant n’exige expressément la conservation séparée de ses titres.
 
@@ -13968,17 +13968,17 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 ##### II. Certificat global
 
-###### Art. 973b[^815]
+###### Art. 973b[^816]
 
 <sup>1</sup> Le débiteur peut émettre des certificats globaux ou remplacer par un certificat global les papiers-valeurs fongibles conservés par un même dépositaire, pour autant que les conditions de l’émission ou ses statuts le prévoient ou que les déposants aient donné leur consentement.
 
 <sup>2</sup> Le certificat global est un papier-valeur de même espèce que les papiers-valeurs qu’il remplace. Il appartient en copropriété aux propriétaires des titres qu’il remplace à proportion de leurs quote-parts respectives. L’art. 973*a*, al. 2, est applicable par analogie aux droits des copropriétaires.
 
-##### III. Droits-valeurs simples[^816]
+##### III. Droits-valeurs simples[^817]
 
-###### Art. 973c[^817]
+###### Art. 973c[^818]
 
-<sup>1</sup> Le débiteur peut émettre des droits-valeurs simples ou remplacer par de tels droits-valeurs des papiers-valeurs fongibles ou des certificats globaux conservés par un même dépositaire, pour autant que les conditions de l’émission ou ses statuts le prévoient ou que les déposants aient donné leur consentement.[^818]
+<sup>1</sup> Le débiteur peut émettre des droits-valeurs simples ou remplacer par de tels droits-valeurs des papiers-valeurs fongibles ou des certificats globaux conservés par un même dépositaire, pour autant que les conditions de l’émission ou ses statuts le prévoient ou que les déposants aient donné leur consentement.[^819]
 
 <sup>2</sup> Le débiteur inscrit dans un registre le nombre et la valeur nominale des droits-valeurs émis ainsi que leurs créanciers. Ce registre n’est pas public.
 
@@ -13990,7 +13990,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 ##### I. Constitution
 
-###### Art. 973d[^819]
+###### Art. 973d[^820]
 
 <sup>1</sup>
 
@@ -14012,7 +14012,7 @@ Le registre de droits-valeurs doit satisfaire aux exigences suivantes:
 
 ##### II. Effets
 
-###### Art. 973e[^820]
+###### Art. 973e[^821]
 
 <sup>1</sup> Le débiteur d’un droit-valeur inscrit n’a le droit et n’est tenu de s’exécuter qu’envers la personne à qui le registre de droits-valeurs confère la qualité de créancier et contre une adaptation correspondante du registre.
 
@@ -14030,7 +14030,7 @@ Le débiteur ne peut opposer à l’action dérivant d’un droit-valeur inscrit
 
 ##### III. Transfert
 
-###### Art. 973f[^821]
+###### Art. 973f[^822]
 
 <sup>1</sup> Le transfert d’un droit-valeur inscrit est régi par les règles de la convention d’inscription.
 
@@ -14046,7 +14046,7 @@ En cas de faillite du créancier d’un droit-valeur inscrit, d’exécution d�
 
 ##### IV. Sûretés
 
-###### Art. 973g[^822]
+###### Art. 973g[^823]
 
 <sup>1</sup>
 
@@ -14059,12 +14059,12 @@ Une sûreté peut être constituée sans transfert de droit-valeur inscrit si le
 
 Au surplus:
 
-- 1. le droit de rétention sur les droits-valeurs inscrits est régi par les dispositions sur le droit de rétention applicables aux papiers-valeurs (art. 895 à 898 CC[^823]);
+- 1. le droit de rétention sur les droits-valeurs inscrits est régi par les dispositions sur le droit de rétention applicables aux papiers-valeurs (art. 895 à 898 CC[^824]);
 - 2. le droit de gage sur les droits-valeurs inscrits est régi par les dispositions relatives au gage sur les créances et autres droits applicables aux papiers-valeurs (art. 899 à 906 CC).
 
 #### V. Annulation
 
-###### Art. 973h[^824]
+###### Art. 973h[^825]
 
 <sup>1</sup> L’ayant droit d’un droit-valeur inscrit peut requérir du juge l’annulation de ce droit-valeur s’il rend plausible qu’il avait le pouvoir d’en disposer et qu’il a perdu ce pouvoir. S’il obtient l’annulation, il peut faire valoir son droit en dehors du registre ou demander à ses frais au débiteur l’attribution d’un nouveau droit-valeur inscrit. La procédure et les effets de l’annulation sont régis pour le surplus par les art. 982 à 986 qui sont applicables par analogie.
 
@@ -14072,7 +14072,7 @@ Au surplus:
 
 #### VI. Information et responsabilité
 
-###### Art. 973i[^825]
+###### Art. 973i[^826]
 
 <sup>1</sup>
 
@@ -14151,13 +14151,13 @@ Le débiteur qui s’est réservé, sur le titre nominatif, la faculté de payer
 
 ##### I. En général
 
-##### 1. Requête<sup>[^826]</sup>
+##### 1. Requête<sup>[^827]</sup>
 
 ###### Art. 981
 
 <sup>1</sup> L’annulation des titres au porteur, tels qu’actions, obligations, bons de jouissance, feuilles de coupons, talons pour le renouvellement des feuilles de coupons, mais à l’exclusion des coupons isolés, est prononcée par le juge à la requête de l’ayant droit.
 
-<sup>2</sup> …[^827]
+<sup>2</sup> …[^828]
 
 <sup>3</sup> Le requérant doit rendre plausible qu’il a possédé le titre et qu’il l’a perdu.
 
@@ -14181,7 +14181,7 @@ Si le juge estime dignes de foi les allégations du requérant au sujet de la po
 
 ###### Art. 984
 
-<sup>1</sup> La sommation de produire le titre est publiée dans la Feuille officielle suisse du commerce.[^828]
+<sup>1</sup> La sommation de produire le titre est publiée dans la Feuille officielle suisse du commerce.[^829]
 
 <sup>2</sup> Le juge peut exceptionnellement prescrire telles autres mesures de publicité qui lui paraîtraient utiles.
 
@@ -14221,7 +14221,7 @@ Ne peuvent être l’objet d’une demande d’annulation les billets de banque 
 
 #### D. Cédule hypothécaire
 
-###### Art. 989[^829]
+###### Art. 989[^830]
 
 Les dispositions spéciales relatives à la cédule hypothécaire au porteur sont réservées.
 
@@ -14598,7 +14598,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>1</sup> Le porteur d’une lettre de change payable à jour fixe ou à un certain délai de date ou de vue doit présenter la lettre de change au paiement, soit le jour où elle est payable, soit l’un des deux jours ouvrables qui suivent.
 
-<sup>2</sup> La présentation d’une lettre de change à une chambre de compensation reconnue par la Banque nationale suisse équivaut à une présentation au paiement.[^830]
+<sup>2</sup> La présentation d’une lettre de change à une chambre de compensation reconnue par la Banque nationale suisse équivaut à une présentation au paiement.[^831]
 
 ##### 2. Quittance. Paiement partiel
 
@@ -14642,7 +14642,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 ##### 1. Recours du porteur
 
-###### Art. 1033[^831]
+###### Art. 1033[^832]
 
 Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autres obligés:
 
@@ -15069,7 +15069,7 @@ La prescription est interrompue par l’introduction d’une action en justice, 
 
 ###### Art. 1072
 
-<sup>1</sup> Celui qui est dessaisi sans sa volonté d’une lettre de change peut requérir du juge une ordonnance interdisant au tiré de payer le titre.[^832]
+<sup>1</sup> Celui qui est dessaisi sans sa volonté d’une lettre de change peut requérir du juge une ordonnance interdisant au tiré de payer le titre.[^833]
 
 <sup>2</sup> Dans cette ordonnance, le juge autorise le tiré à consigner, lors de l’échéance, le montant de la lettre de change et il désigne le lieu de la consignation.
 
@@ -15111,7 +15111,7 @@ Après ces justifications, le juge somme le détenteur inconnu de produire la le
 
 ###### Art. 1077
 
-<sup>1</sup> La sommation de produire la lettre de change est publiée dans la Feuille officielle suisse du commerce.[^833]
+<sup>1</sup> La sommation de produire la lettre de change est publiée dans la Feuille officielle suisse du commerce.[^834]
 
 <sup>2</sup> Le juge peut exceptionnellement prescrire telles autres mesures de publicité qui lui paraîtraient utiles.
 
@@ -15149,9 +15149,9 @@ Après ces justifications, le juge somme le détenteur inconnu de produire la le
 
 ###### Art. 1081
 
-<sup>1</sup> Le paiement d’une lettre de change dont l’échéance est à un dimanche ou à un autre jour reconnu férié[^834] par l’État ne peut être exigé que le premier jour ouvrable qui suit. De même, tous autres actes relatifs à la lettre de change, notamment la présentation à l’acceptation et le protêt, ne peuvent être faits qu’un jour ouvrable.
+<sup>1</sup> Le paiement d’une lettre de change dont l’échéance est à un dimanche ou à un autre jour reconnu férié[^835] par l’État ne peut être exigé que le premier jour ouvrable qui suit. De même, tous autres actes relatifs à la lettre de change, notamment la présentation à l’acceptation et le protêt, ne peuvent être faits qu’un jour ouvrable.
 
-<sup>2</sup> Lorsqu’un de ces actes doit être accompli dans un certain délai dont le dernier jour est un dimanche ou un autre jour reconnu férié[^835] par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
+<sup>2</sup> Lorsqu’un de ces actes doit être accompli dans un certain délai dont le dernier jour est un dimanche ou un autre jour reconnu férié[^836] par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
 
 ##### b. Calcul des délais
 
@@ -15496,7 +15496,7 @@ Lorsqu’un chèque est tiré entre deux places ayant des calendriers différent
 
 ##### 4. Présentation à une chambre de compensation
 
-###### Art. 1118[^836]
+###### Art. 1118[^837]
 
 La présentation d’un chèque à une chambre de compensation reconnue par la Banque nationale suisse équivaut à la présentation au paiement.
 
@@ -15588,7 +15588,7 @@ Le tiré qui paie un chèque endossable est obligé de vérifier la régularité
 
 <sup>1</sup> Le porteur d’un chèque de compensation peut toutefois exiger du tiré qu’il paie comptant et, faute par celui-ci de le faire, exercer son recours si le tiré est en faillite, a suspendu ses paiements ou a été l’objet d’une saisie infructueuse.
 
-<sup>2</sup> Il en est de même du porteur qui, par suite de mesures prises en application de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^837], ne peut pas disposer de son avoir auprès du tiré.
+<sup>2</sup> Il en est de même du porteur qui, par suite de mesures prises en application de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^838], ne peut pas disposer de son avoir auprès du tiré.
 
 ##### c. Droits du porteur en cas de refus d’opérer virement ou compensation
 
@@ -15667,7 +15667,7 @@ Sauf les chèques au porteur, tout chèque émis dans un pays et payable dans un
 
 ###### Art. 1135
 
-Dans le présent chapitre, le mot «banquier» comprend les raisons de commerce qui sont soumises à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^838].
+Dans le présent chapitre, le mot «banquier» comprend les raisons de commerce qui sont soumises à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^839].
 
 ##### 2. Délais
 
@@ -15677,7 +15677,7 @@ Dans le présent chapitre, le mot «banquier» comprend les raisons de commerce 
 
 <sup>1</sup> La présentation et le protêt d’un chèque ne peuvent être faits qu’un jour ouvrable.
 
-<sup>2</sup> Lorsque le dernier jour du délai accordé par la loi pour l’accomplissement des actes relatifs au chèque et notamment pour la présentation ou pour l’établissement du protêt ou d’un acte équivalent, est un dimanche ou un autre jour reconnu férié[^839] par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
+<sup>2</sup> Lorsque le dernier jour du délai accordé par la loi pour l’accomplissement des actes relatifs au chèque et notamment pour la présentation ou pour l’établissement du protêt ou d’un acte équivalent, est un dimanche ou un autre jour reconnu férié[^840] par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
 
 ##### b. Calcul des délais
 
@@ -15825,7 +15825,7 @@ Les assignations qui ne sont pas définies dans le titre comme effets de change,
 
 ###### Art. 1150
 
-Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^840] relatives à la poursuite pour effets de change ne sont pas applicables à l’assignation à ordre.
+Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^841] relatives à la poursuite pour effets de change ne sont pas applicables à l’assignation à ordre.
 
 ##### II. Promesse de payer à ordre
 
@@ -15835,7 +15835,7 @@ Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour det
 
 <sup>2</sup> Toutefois, les promesses de payer créées à ordre ne sont pas soumises aux règles concernant le paiement par intervention.
 
-<sup>3</sup> Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^841] relatives à la poursuite pour effets de change ne sont pas applicables aux promesses de payer à ordre.
+<sup>3</sup> Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^842] relatives à la poursuite pour effets de change ne sont pas applicables aux promesses de payer à ordre.
 
 #### C. Autres titres endossables
 
@@ -15851,7 +15851,7 @@ Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour det
 
 #### A. Conditions
 
-##### I. En général[^842]
+##### I. En général[^843]
 
 ###### Art. 1153
 
@@ -15868,7 +15868,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 ##### II. Titres représentatifs de marchandises d’un registre de droits-valeurs
 
-###### Art. 1153a[^843]
+###### Art. 1153a[^844]
 
 <sup>1</sup> Les parties peuvent prévoir des titres représentatifs de marchandises sous la forme de droits-valeurs inscrits. Les art. 1154 et 1155 sont applicables par analogie.
 
@@ -15894,9 +15894,9 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 ### Chapitre I: …
 
-###### Art. 1156[^844]
+###### Art. 1156[^845]
 
-### Chapitre II: De la communauté des créanciers dans les emprunts par obligations[^845]
+### Chapitre II: De la communauté des créanciers dans les emprunts par obligations[^846]
 
 #### A. Conditions
 
@@ -15994,9 +15994,9 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>2</sup> Le débiteur est tenu de la convoquer dans les vingt jours lorsque des créanciers qui possèdent ensemble au moins un vingtième du capital en circulation ou lorsque le représentant de la communauté le demandent par écrit en indiquant le but et les motifs de cette convocation.
 
-<sup>3</sup> Si le débiteur ne donne pas suite à la demande, le juge peut autoriser ses auteurs à convoquer eux-mêmes l’assemblée. Le juge du siège actuel ou du dernier siège du débiteur en Suisse est impérativement compétent.[^846]
+<sup>3</sup> Si le débiteur ne donne pas suite à la demande, le juge peut autoriser ses auteurs à convoquer eux-mêmes l’assemblée. Le juge du siège actuel ou du dernier siège du débiteur en Suisse est impérativement compétent.[^847]
 
-<sup>4</sup> Lorsque le débiteur n’a ou n’avait qu’un établissement en Suisse, le tribunal du lieu de cet établissement est impérativement compétent.[^847]
+<sup>4</sup> Lorsque le débiteur n’a ou n’avait qu’un établissement en Suisse, le tribunal du lieu de cet établissement est impérativement compétent.[^848]
 
 ##### 2. Sursis
 
@@ -16004,7 +16004,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>1</sup> Il est sursis à l’exercice des droits exigibles appartenant aux créanciers de l’emprunt dès que la convocation de l’assemblée des créanciers a été régulièrement publiée et jusqu’à ce que la procédure devant l’autorité de concordat soit définitivement close.
 
-<sup>2</sup> Ce sursis n’est pas assimilé à la suspension de paiement aux termes de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^848]; la faillite ne peut être déclarée sans poursuite préalable.
+<sup>2</sup> Ce sursis n’est pas assimilé à la suspension de paiement aux termes de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^849]; la faillite ne peut être déclarée sans poursuite préalable.
 
 <sup>3</sup> Pendant la durée du sursis pour les droits exigibles appartenant aux créanciers de l’emprunt la prescription ou la péremption qui pourraient être interrompues par un acte de poursuite restent suspendues.
 
@@ -16100,7 +16100,7 @@ Une majorité des deux tiers au moins du capital en circulation est nécessaire 
 
 ##### c. État de situation et bilan
 
-###### Art. 1175[^849]
+###### Art. 1175[^850]
 
 Des propositions visant les mesures prévues à l’art. 1170 ne peuvent être faites par le débiteur et discutées par l’assemblée des créanciers que sur la base d’un état de situation au jour de sa réunion ou d’un bilan remontant à six mois au plus, régulièrement dressé et certifié exact par l’organe de révision, s’il y en a un.
 
@@ -16185,7 +16185,7 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 ###### Art. 1184
 
-<sup>1</sup> Dans la procédure concordataire, les créanciers ne prennent, sous réserve de ce qui est prescrit pour les emprunts garantis par gage, aucune décision au sujet du concordat et leur adhésion est exclusivement régie par la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^850].
+<sup>1</sup> Dans la procédure concordataire, les créanciers ne prennent, sous réserve de ce qui est prescrit pour les emprunts garantis par gage, aucune décision au sujet du concordat et leur adhésion est exclusivement régie par la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^851].
 
 <sup>2</sup> Les règles de la communauté des créanciers s’appliquent aux créanciers de l’emprunt garantis par gage, en tant que des restrictions seraient apportées à leurs droits dans une mesure excédant les effets du concordat.
 
@@ -16203,7 +16203,7 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 #### F. Conventions dérogatoires
 
-###### Art. 1186[^851]
+###### Art. 1186[^852]
 
 <sup>1</sup> Les droits conférés par la loi à la communauté des créanciers et à son représentant ne peuvent être supprimés, modifiés ou restreints par les conditions de l’emprunt ou par des conventions spéciales entre les créanciers et le débiteur que si une majorité de créanciers peut continuer à adapter les conditions de l’emprunt.
 
@@ -16211,33 +16211,33 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 # Dispositions transitoires de la loi fédérale du 30 mars 1911
 
-I. Le titre final du code civil[^852] reçoit les modifications suivantes:
+I. Le titre final du code civil[^853] reçoit les modifications suivantes:
 
-…[^853]
+…[^854]
 
 II. La présente loi entrera en vigueur le 1<sup>er</sup> janvier 1912.
 
-Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874 concernant les votations populaires sur les lois et arrêtés fédéraux[^854], de publier la présente loi.
+Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874 concernant les votations populaires sur les lois et arrêtés fédéraux[^855], de publier la présente loi.
 
-# Dispositions finales de la modification du 23 mars 1962[^855]
+# Dispositions finales de la modification du 23 mars 1962[^856]
 
 ## A. Privilège dans la faillite
 
 ###### Art. 1
 
-…[^856]
+…[^857]
 
 ## B. Concurrence déloyale
 
 ###### Art. 2
 
-…[^857]
+…[^858]
 
 ## C. Dispositions transitoires
 
 ###### Art. 3
 
-<sup>1</sup> Les art. 226*f*, 226*g*, 226*h*, 226*i* et 226*k*[^858] sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
+<sup>1</sup> Les art. 226*f*, 226*g*, 226*h*, 226*i* et 226*k*[^859] sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> L’art. 226*k* est seul applicable aux ventes avec paiements préalables conclues avant l’entrée en vigueur de la présente loi. Ces contrats doivent toutefois être adaptés dans le délai d’une année à l’art. 227*b*, à défaut de quoi ils sont caducs, l’avoir intégral de l’acheteur, intérêts et bonifications compris, devant lui être remis.
 
@@ -16247,7 +16247,7 @@ Le Conseil fédéral est chargé, conformément aux dispositions de la loi féd�
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-# Dispositions transitoires de la modification du 16 décembre 2005[^859]
+# Dispositions transitoires de la modification du 16 décembre 2005[^860]
 
 ## A. Règle générale
 
@@ -16275,7 +16275,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 <sup>1</sup> Lorsque, dans des sociétés à responsabilité limitée qui, à l’entrée en vigueur de la présente loi, sont inscrites au registre du commerce, les apports n’ont pas été libérés au prix d’émission de l’ensemble des parts sociales, la libération doit être effectuée dans les deux ans.
 
-<sup>2</sup> Les associés répondent de toutes les obligations de la société, conformément à l’art. 802 du code des obligations dans sa teneur du 18 décembre 1936[^860], aussi longtemps que les apports n’ont pas été intégralement libérés jusqu’à concurrence du montant du capital social.
+<sup>2</sup> Les associés répondent de toutes les obligations de la société, conformément à l’art. 802 du code des obligations dans sa teneur du 18 décembre 1936[^861], aussi longtemps que les apports n’ont pas été intégralement libérés jusqu’à concurrence du montant du capital social.
 
 ## D. Bons de participation et bons de jouissance
 
@@ -16331,19 +16331,19 @@ Lorsque, avant l’entrée en vigueur de la présente loi, le capital-actions ou
 
 ###### Art. 11
 
-Le droit exclusif aux raisons de commerce qui ont été inscrites au registre du commerce avant l’entrée en vigueur de la présente loi est régi par l’art. 951 du code des obligations dans sa teneur du 18 décembre 1936[^861].
+Le droit exclusif aux raisons de commerce qui ont été inscrites au registre du commerce avant l’entrée en vigueur de la présente loi est régi par l’art. 951 du code des obligations dans sa teneur du 18 décembre 1936[^862].
 
-# Disposition transitoire de la modification du 17 juin 2011[^862]
+# Disposition transitoire de la modification du 17 juin 2011[^863]
 
 La disposition de la présente modification est applicable dès l’exercice qui commence avec l’entrée en vigueur de la présente modification ou qui la suit.
 
-# Dispositions transitoires de la modification du 23 décembre 2011[^863]
+# Dispositions transitoires de la modification du 23 décembre 2011[^864]
 
 ## A. Règle générale
 
 ###### Art. 1
 
-<sup>1</sup> Le titre final du code civil[^864] est applicable à la présente loi, sous réserve des dispositions suivantes.
+<sup>1</sup> Le titre final du code civil[^865] est applicable à la présente loi, sous réserve des dispositions suivantes.
 
 <sup>2</sup> La modification du 23 décembre 2011 s’applique dès son entrée en vigueur à toutes les sociétés existantes.
 
@@ -16359,13 +16359,13 @@ La disposition de la présente modification est applicable dès l’exercice qui
 
 <sup>4</sup> Lors de la première application des dispositions relatives à la présentation des comptes, l’entreprise peut renoncer à mentionner les chiffres des exercices précédents. Ensuite, seuls les chiffres de l’exercice précédent doivent être mentionnés. Si les chiffres des exercices antérieurs sont mentionnés, l’entreprise peut déroger au principe de permanence de la présentation et à la structure des comptes. Ce choix doit être commenté dans l’annexe.
 
-# Dispositions transitoires de la modification du 12 décembre 2014[^865]
+# Dispositions transitoires de la modification du 12 décembre 2014[^866]
 
 ## A. Règle générale
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^866] sont applicables à la présente loi, sous réserve des dispositions suivantes.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^867] sont applicables à la présente loi, sous réserve des dispositions suivantes.
 
 <sup>2</sup> Les dispositions de la modification du 12 décembre 2014 s’appliquent dès son entrée en vigueur à toutes les sociétés existantes.
 
@@ -16385,13 +16385,13 @@ La disposition de la présente modification est applicable dès l’exercice qui
 
 <sup>2</sup> Le délai relatif à l’extinction des droits patrimoniaux (art. 697*m*, al. 3) expire six mois après l’entrée en vigueur de la modification du 12 décembre 2014.
 
-# Dispositions transitoires de la modification du 25 septembre 2015[^867]
+# Dispositions transitoires de la modification du 25 septembre 2015[^868]
 
 ## A. Règle générale
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^868] sont applicables à la présente loi dans la mesure où les dispositions suivantes n’en disposent pas autrement.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^869] sont applicables à la présente loi dans la mesure où les dispositions suivantes n’en disposent pas autrement.
 
 <sup>2</sup> Les dispositions de la modification du 25 septembre 2015 s’appliquent dès son entrée en vigueur aux entités juridiques existantes.
 
@@ -16407,13 +16407,13 @@ Les sociétés en nom collectif, les sociétés en commandite, et les sociétés
 
 Le droit exclusif à la raison de commerce d’une société en nom collectif, d’une société en commandite ou d’une société en commandite par actions, qui a été inscrite dans le registre du commerce avant l’entrée en vigueur de modification du 25 septembre 2015, est régi par l’art. 946 du droit en vigueur et par l’art. 951 de l’ancien droit.
 
-# Dispositions transitoires relatives à la modification du 17 mars 2017[^869]
+# Dispositions transitoires relatives à la modification du 17 mars 2017[^870]
 
 ## A. Règles générales
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^870] sont applicables à la modification du 17 mars 2017, sous réserve des dispositions suivantes.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^871] sont applicables à la modification du 17 mars 2017, sous réserve des dispositions suivantes.
 
 <sup>2</sup> Le nouveau droit s’applique à toutes les entités juridiques existantes dès son entrée en vigueur.
 
@@ -16423,13 +16423,13 @@ Le droit exclusif à la raison de commerce d’une société en nom collectif, d
 
 Les instituts de droit public constitués avant l’entrée en vigueur du nouveau droit et qui exercent principalement une activité économique lucrative privée sont tenus de requérir leur inscription au registre du commerce dans les deux ans.
 
-# Dispositions transitoires de la modification du 21 juin 2019[^871]
+# Dispositions transitoires de la modification du 21 juin 2019[^872]
 
 ## A. Dispositions générales
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^872] sont applicables à la présente loi, sous réserve des dispositions suivantes.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^873] sont applicables à la présente loi, sous réserve des dispositions suivantes.
 
 <sup>2</sup> Les dispositions de la modification du 21 juin 2019 s’appliquent dès leur entrée en vigueur aux sociétés existantes.
 
@@ -16500,13 +16500,13 @@ Les art. 4 à 8 s’appliquent aux sociétés qui n’ont pas de titres de parti
 
 <sup>2</sup> Les actionnaires dont les actions ont été annulées sans faute de leur part peuvent faire valoir auprès de la société un droit à une indemnisation dans un délai de dix ans à compter de l’annulation des actions s’ils prouvent qu’ils avaient la qualité d’actionnaire à ce moment-là. L’indemnisation correspond à la valeur réelle des actions au moment de leur conversion au sens de l’art. 4. Si la valeur réelle des actions est plus basse au moment de la revendication qu’au moment de leur conversion, la valeur la plus basse est due par la société. Une indemnisation est exclue si la société ne dispose pas des fonds propres librement disponibles nécessaires.
 
-# Dispositions transitoires de la modification du 19 juin 2020[^873]
+# Dispositions transitoires de la modification du 19 juin 2020[^874]
 
 ## A. Règle générale
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^874] sont applicables à la modification du 19 juin 2020, sous réserve des dispositions suivantes.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^875] sont applicables à la modification du 19 juin 2020, sous réserve des dispositions suivantes.
 
 <sup>2</sup> Les dispositions du nouveau droit s’appliquent dès son entrée en vigueur à toutes les sociétés existantes.
 
@@ -16550,19 +16550,19 @@ Les contrats existant au moment de l’entrée en vigueur du nouveau droit doive
 
 Les art. 964*d* à 964*h* sont applicables à compter de l’exercice qui commence une année après l’entrée en vigueur du nouveau droit.
 
-# Disposition transitoire de la modification du 19 juin 2020[^875]
+# Disposition transitoire de la modification du 19 juin 2020[^876]
 
 Les dispositions des chapitres VI et VIII du titre trente-deuxième sont applicables à compter de l’exercice qui commence une année après l’entrée en vigueur de la modification du 19 juin 2020.
 
-# Dispositions finales des titres huitième et huitième<sup>bis</sup> [^876]
+# Dispositions finales des titres huitième et huitième<sup>bis</sup> [^877]
 
 ###### Art. 1
 
-L’arrêté fédéral du 30 juin 1972[^877] instituant des mesures contre les abus dans le secteur locatif est abrogé.
+L’arrêté fédéral du 30 juin 1972[^878] instituant des mesures contre les abus dans le secteur locatif est abrogé.
 
 ###### Art. 2 à 4
 
-…[^878]
+…[^879]
 
 ###### Art. 5
 
@@ -16576,37 +16576,37 @@ L’arrêté fédéral du 30 juin 1972[^877] instituant des mesures contre les a
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-# Dispositions finales et transitoires du titre dixième[^879]
+# Dispositions finales et transitoires du titre dixième[^880]
 
 ## Modification du CO
 
 ###### Art. 1
 
-…[^880]
+…[^881]
 
 ## Modification du CC
 
 ###### Art. 2
 
-…[^881]
+…[^882]
 
 ## Modification de la loi sur le contrat d’assurance
 
 ###### Art. 3
 
-…[^882]
+…[^883]
 
 ## Modification de la loi sur l’agriculture
 
 ###### Art. 4
 
-…[^883]
+…[^884]
 
 ## Modification de la loi sur le travail
 
 ###### Art. 5
 
-…[^884]
+…[^885]
 
 ## Abrogation de dispositions de droit fédéral
 
@@ -16615,17 +16615,17 @@ L’arrêté fédéral du 30 juin 1972[^877] instituant des mesures contre les a
 Sont abrogés dès l’entrée en vigueur de la présente loi:
 
 - 1. les art. 159 et 463 du code des obligations;
-- 2. l’art. 130 de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents[^885];
-- 3. les art. 20 à 26, 28, 29 et 69, al. 2 et 5, de la loi fédérale du 18 juin 1914 sur le travail dans les fabriques[^886];
-- 4. les art. 4, 8, al. 1, 2 et 5, 9 et 19 de la loi fédérale du 12 décembre 1940 sur le travail à domicile[^887];
-- 5. la loi fédérale du 13 juin 1941 sur les conditions d’engagement des voyageurs de commerce[^888];
-- 6. la loi fédérale du 1<sup>e</sup><sup>r</sup> avril 1949 restreignant le droit de résilier un contrat de travail en cas de service militaire[^889];
-- 7. les art. 96 et 97 de la loi fédérale du 3 octobre 1951 sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture)[^890];
-- 8. l’art. 32 de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en faveur des militaires et des personnes astreintes à servir dans l’organisation de la protection civile[^891];
-- 9. l’art. 19 de la loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^892];
-- 10. l’art. 49 de la loi fédérale du 23 mars 1962 sur la protection civile[^893];
-- 11. les art. 20, al. 2, et 59 de la loi fédérale du 20 septembre 1963 sur la formation professionnelle[^894];
-- 12. les art. 64 et 72, al. 2, let. a*,* de la loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail)[^895].
+- 2. l’art. 130 de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents[^886];
+- 3. les art. 20 à 26, 28, 29 et 69, al. 2 et 5, de la loi fédérale du 18 juin 1914 sur le travail dans les fabriques[^887];
+- 4. les art. 4, 8, al. 1, 2 et 5, 9 et 19 de la loi fédérale du 12 décembre 1940 sur le travail à domicile[^888];
+- 5. la loi fédérale du 13 juin 1941 sur les conditions d’engagement des voyageurs de commerce[^889];
+- 6. la loi fédérale du 1<sup>e</sup><sup>r</sup> avril 1949 restreignant le droit de résilier un contrat de travail en cas de service militaire[^890];
+- 7. les art. 96 et 97 de la loi fédérale du 3 octobre 1951 sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture)[^891];
+- 8. l’art. 32 de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en faveur des militaires et des personnes astreintes à servir dans l’organisation de la protection civile[^892];
+- 9. l’art. 19 de la loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^893];
+- 10. l’art. 49 de la loi fédérale du 23 mars 1962 sur la protection civile[^894];
+- 11. les art. 20, al. 2, et 59 de la loi fédérale du 20 septembre 1963 sur la formation professionnelle[^895];
+- 12. les art. 64 et 72, al. 2, let. a*,* de la loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail)[^896].
 
 ## Adaptation des rapports juridiques nés sous l’empire de l’ancien droit
 
@@ -16633,7 +16633,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 
 <sup>1</sup> Les contrats de travail (contrats individuels de travail, contrats-types de travail et conventions collectives de travail) existant au moment de l’entrée en vigueur de la présente loi doivent être adaptés à ses dispositions dans le délai d’une année; passé ce délai, la présente loi est applicable à tous les contrats de travail.
 
-<sup>2</sup> Les institutions de prévoyance en faveur du personnel qui existent au moment de l’entrée en vigueur[^896] de la présente loi doivent, jusqu’au 1<sup>er</sup> janvier 1977, adapter leurs statuts ou règlements, en observant les prescriptions de forme prévues pour leur modification, aux art. 331*a*, 331*b* et 331*c*; ceux-ci s’appliquent dès le 1<sup>er</sup> janvier 1977 à toutes les institutions de prévoyance.[^897]
+<sup>2</sup> Les institutions de prévoyance en faveur du personnel qui existent au moment de l’entrée en vigueur[^897] de la présente loi doivent, jusqu’au 1<sup>er</sup> janvier 1977, adapter leurs statuts ou règlements, en observant les prescriptions de forme prévues pour leur modification, aux art. 331*a*, 331*b* et 331*c*; ceux-ci s’appliquent dès le 1<sup>er</sup> janvier 1977 à toutes les institutions de prévoyance.[^898]
 
 ## Entrée en vigueur
 
@@ -16641,7 +16641,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-# Dispositions finales du chapitre IV du titre treizième[^898]
+# Dispositions finales du chapitre IV du titre treizième[^899]
 
 ## A. Régime transitoire
 
@@ -16657,7 +16657,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 ###### Art. 2
 
-…[^899]
+…[^900]
 
 ## C. Entrée en vigueur
 
@@ -16665,7 +16665,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-# Dispositions transitoires du titre vingtième[^900]
+# Dispositions transitoires du titre vingtième[^901]
 
 <sup>1</sup> Les dispositions du droit nouveau sont applicables à tous les cautionnements donnés après l’entrée en vigueur de la présente loi.
 
@@ -16678,17 +16678,17 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 - 5. l’art. 505, al. 2, n’est applicable qu’aux faillites et sursis concordataires prononcés trois mois au moins après l’entrée en vigueur de la loi;
 - 6. le délai indiqué à l’art. 509, al. 3, ne court que du jour de l’entrée en vigueur de la loi.
 
-<sup>3</sup> Les art. 77 à 80 de la loi du 18 mars 2005 sur les douanes[^901] sont réservées.[^902]
+<sup>3</sup> Les art. 77 à 80 de la loi du 18 mars 2005 sur les douanes[^902] sont réservées.[^903]
 
 <sup>4</sup> Le Conseil fédéral fixe la date d’entrée en vigueur de la présente loi.
 
-# Dispositions finales et transitoires des titres vingt‑quatrième à trente-troisième[^903]
+# Dispositions finales et transitoires des titres vingt‑quatrième à trente-troisième[^904]
 
 ## A. Application du titre final
 
 ###### Art. 1
 
-Les dispositions du titre final du code civil[^904] sont applicables aux matières régies par la présente loi.
+Les dispositions du titre final du code civil[^905] sont applicables aux matières régies par la présente loi.
 
 ## B. Adaptation des sociétés de l’ancien droit au nouveau régime légal
 
@@ -16704,13 +16704,13 @@ Les dispositions du titre final du code civil[^904] sont applicables aux matièr
 
 <sup>4</sup> Le Conseil fédéral peut, dans un cas déterminé, prolonger l’application de la loi ancienne aux sociétés coopératives d’assurance et de crédit. La demande doit lui en être faite avant l’expiration de trois ans à partir de l’entrée en vigueur de la loi.
 
-### II. Fonds de bienfaisance<sup>[^905]</sup>
+### II. Fonds de bienfaisance<sup>[^906]</sup>
 
 ###### Art. 3
 
-Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^906] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^907] et 862[^908].
+Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^907] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^908] et 862[^909].
 
-###### Art. 4[^909]
+###### Art. 4[^910]
 
 ## C. Règles concernant le bilan
 
@@ -16722,7 +16722,7 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 <sup>2</sup> Lorsqu’une telle décision a été appliquée pour l’établissement d’un bilan, il en est fait mention dans ce dernier.
 
-###### Art. 6[^910]
+###### Art. 6[^911]
 
 ## D. Responsabilité des membres d’une société coopérative
 
@@ -16730,7 +16730,7 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 <sup>1</sup> Les modifications que subit, de par la présente loi, la responsabilité des membres de sociétés coopératives ne peuvent porter atteinte aux droits des créanciers existant lors de l’entrée en vigueur de la législation nouvelle.
 
-<sup>2</sup> Les sociétés coopératives dont les membres ne répondent personnellement des engagements sociaux qu’en vertu de l’art. 689 du code des obligations jusqu’ici en vigueur[^911] demeurent pendant cinq ans soumises audit code.
+<sup>2</sup> Les sociétés coopératives dont les membres ne répondent personnellement des engagements sociaux qu’en vertu de l’art. 689 du code des obligations jusqu’ici en vigueur[^912] demeurent pendant cinq ans soumises audit code.
 
 <sup>3</sup> Au cours de cette période, l’assemblée générale peut, à la majorité absolue des voix, exclure totalement ou partiellement ou constater expressément la responsabilité individuelle. La disposition de l’art. 889, al. 2, relative à la sortie n’est pas applicable.
 
@@ -16779,17 +16779,17 @@ Les lettres de change et les chèques créés avant l’entrée en vigueur de la
 
 ###### Art. 13
 
-Les dispositions de l’ordonnance du 20 février 1918[^912] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^913], demeurent applicables aux cas qui ont été réglés sous leur empire.
+Les dispositions de l’ordonnance du 20 février 1918[^913] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^914], demeurent applicables aux cas qui ont été réglés sous leur empire.
 
 ## H. …
 
-###### Art. 14[^914]
+###### Art. 14[^915]
 
 ## J. Modification de la loi sur la poursuite pour dettes et la faillite
 
 ###### Art. 15
 
-…[^915]
+…[^916]
 
 ## K. Rapport avec la loi sur les banques
 
@@ -16797,19 +16797,19 @@ Les dispositions de l’ordonnance du 20 février 1918[^912] sur la communauté 
 
 ###### Art. 16
 
-Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^916].
+Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^917].
 
 ### II. Modification de certaines prescriptions
 
 ###### Art. 17
 
-…[^917]
+…[^918]
 
 ## L. Abrogation du droit civil fédéral
 
 ###### Art. 18
 
-Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes les dispositions contraires du droit civil fédéral, en particulier la troisième partie du code fédéral des obligations, du 14 juin 1881[^918], intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
+Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes les dispositions contraires du droit civil fédéral, en particulier la troisième partie du code fédéral des obligations, du 14 juin 1881[^919], intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
 
 ## M. Entrée en vigueur de la présente loi
 
@@ -16817,17 +16817,17 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 <sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> juillet 1937.
 
-<sup>2</sup> Est excepté le chapitre concernant la communauté des créanciers dans les emprunts par obligations (art. 1157 à 1182), dont l’entrée en vigueur sera fixée par le Conseil fédéral.[^919]
+<sup>2</sup> Est excepté le chapitre concernant la communauté des créanciers dans les emprunts par obligations (art. 1157 à 1182), dont l’entrée en vigueur sera fixée par le Conseil fédéral.[^920]
 
 <sup>3</sup> Le Conseil fédéral est chargé d’assurer l’exécution de la présente loi.
 
-# Dispositions finales du titre vingt-sixième[^920]
+# Dispositions finales du titre vingt-sixième[^921]
 
 ## A. Titre final du code civil
 
 ###### Art. 1
 
-Le titre final du code civil[^921] est applicable à la présente loi.
+Le titre final du code civil[^922] est applicable à la présente loi.
 
 ## B. Adaptation au nouveau régime légal
 
@@ -16863,7 +16863,7 @@ En complément à l’art. 685d, al. 1, la société peut, en vertu d’une disp
 
 ###### Art. 5
 
-Les sociétés qui, en application de l’art. 10 des dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 sur la révision des titres vingt-quatrième à trente-troisième du code des obligations[^922], ont maintenu des actions à droit de vote privilégié avec une valeur nominale inférieure à 10 francs ainsi que les sociétés dont les plus grandes actions ont une valeur nominale supérieure à dix fois celle des plus petites, n’ont pas l’obligation d’adapter leurs statuts à l’art. 693, al. 2, deuxième phrase. Toutefois, elles ne peuvent plus émettre de nouvelles actions dont la valeur nominale est supérieure à dix fois la valeur nominale des plus petites ou inférieure à 10 % de la valeur nominale des plus grandes.
+Les sociétés qui, en application de l’art. 10 des dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 sur la révision des titres vingt-quatrième à trente-troisième du code des obligations[^923], ont maintenu des actions à droit de vote privilégié avec une valeur nominale inférieure à 10 francs ainsi que les sociétés dont les plus grandes actions ont une valeur nominale supérieure à dix fois celle des plus petites, n’ont pas l’obligation d’adapter leurs statuts à l’art. 693, al. 2, deuxième phrase. Toutefois, elles ne peuvent plus émettre de nouvelles actions dont la valeur nominale est supérieure à dix fois la valeur nominale des plus petites ou inférieure à 10 % de la valeur nominale des plus grandes.
 
 #### 4. Majorités qualifiées
 
@@ -16875,7 +16875,7 @@ Si une société, en reproduisant simplement des dispositions de l’ancien droi
 
 ###### Art. 7
 
-…[^923]
+…[^924]
 
 ## D. Référendum
 
@@ -16889,14 +16889,14 @@ La présente loi est sujette au référendum facultatif.
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-# Dispositions finales du chapitre II du titre trente‑quatrième[^924]
+# Dispositions finales du chapitre II du titre trente‑quatrième[^925]
 
-- [tab] 1. et 2.[^925]
+- [tab] 1. et 2.[^926]
 - 3. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
 - Les décisions votées après l’entrée en vigueur de la présente loi sont soumises aux prescriptions du nouveau droit.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’art. 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 révisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
-- 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^926] sur la communauté des créanciers dans les emprunts par obligations.
+- 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^927] sur la communauté des créanciers dans les emprunts par obligations.
 - 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 [^1]: FF 1905 II 1, 1909 III 747, 1911 I 695
@@ -17709,119 +17709,120 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 [^808]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 [^809]: RS 221.302
 [^810]: Anciennement chap. VI, art. 964a à 964f. Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2021 (RO 2020 4005; FF 2017 353). Voir aussi l’art. 7 des disp. trans. de cette mod. à la fin du texte.
-[^811]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^812]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir aussi les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
-[^813]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^814]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^811]: Erratum de la CdR de l’Ass. féd. du 21 nov. 2022, publié le 9 fév. 2023 (RO 2023 62).
+[^812]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^813]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir aussi les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
+[^814]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^815]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-[^816]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^817]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-[^818]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^819]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^816]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^817]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^818]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^819]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^820]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^821]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^822]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^823]: RS 210
-[^824]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^823]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^824]: RS 210
 [^825]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^826]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
-[^827]: Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
-[^828]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^829]: Nouvelle teneur selon le ch. II 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^830]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
-[^831]: Dans le texte allemand, cet article compte deux alinéas. L’al. 2 commence à «même avant l’échéance».
-[^832]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
-[^833]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^834]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
+[^826]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^827]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
+[^828]: Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
+[^829]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^830]: Nouvelle teneur selon le ch. II 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^831]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
+[^832]: Dans le texte allemand, cet article compte deux alinéas. L’al. 2 commence à «même avant l’échéance».
+[^833]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
+[^834]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^835]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
-[^836]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
-[^837]: RS 952.0
+[^836]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
+[^837]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
 [^838]: RS 952.0
-[^839]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
-[^840]: RS 281.1
+[^839]: RS 952.0
+[^840]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
 [^841]: RS 281.1
-[^842]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^843]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^844]: Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^845]: Nouvelle teneur selon le ch. I de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir aussi les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
-[^846]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^842]: RS 281.1
+[^843]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^844]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^845]: Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^846]: Nouvelle teneur selon le ch. I de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir aussi les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
 [^847]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^848]: RS 281.1
-[^849]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^850]: RS 281.1
-[^851]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
-[^852]: RS 210
-[^853]: Les mod. peuvent être consultées au RO 27 321.
-[^854]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
-[^855]: RO 1962 1082; FF 1960 I 537
-[^856]: Les mod. peuvent être consultées au RO 1962 1082.
+[^848]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^849]: RS 281.1
+[^850]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^851]: RS 281.1
+[^852]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^853]: RS 210
+[^854]: Les mod. peuvent être consultées au RO 27 321.
+[^855]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
+[^856]: RO 1962 1082; FF 1960 I 537
 [^857]: Les mod. peuvent être consultées au RO 1962 1082.
-[^858]: Ces articles sont actuellement abrogés.
-[^859]: RO 2007 4791; FF 2002 2949, 2004 3745
-[^860]: RO 53 185
+[^858]: Les mod. peuvent être consultées au RO 1962 1082.
+[^859]: Ces articles sont actuellement abrogés.
+[^860]: RO 2007 4791; FF 2002 2949, 2004 3745
 [^861]: RO 53 185
-[^862]: RO 2011 5863; FF 2008 1407
-[^863]: RO 2012 6679; FF 2008 1407
-[^864]: RS 210
-[^865]: RO 2015 1389; FF 2014 585
-[^866]: RS 210
-[^867]: RO 2016 1507; FF 2014 9105
-[^868]: RS 210
-[^869]: RO 2020 957; FF 2015 3255
-[^870]: RS 210
-[^871]: RO 2019 3161; FF 2019 277.
-[^872]: RS 210
-[^873]: RO 2020 4005; 2021 846 ch. III 1; 2022 109; FF 2017 353
-[^874]: RS 210
-[^875]: RO 2021 846; FF 2017 353
-[^876]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802: FF 1985 I 1369).
-[^877]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
-[^878]: Les mod. peuvent être consultées au RO 1990 802.
-[^879]: Introduites par le ch. II de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
-[^880]: Les mod. peuvent être consultées au RO 1971 1461.
+[^862]: RO 53 185
+[^863]: RO 2011 5863; FF 2008 1407
+[^864]: RO 2012 6679; FF 2008 1407
+[^865]: RS 210
+[^866]: RO 2015 1389; FF 2014 585
+[^867]: RS 210
+[^868]: RO 2016 1507; FF 2014 9105
+[^869]: RS 210
+[^870]: RO 2020 957; FF 2015 3255
+[^871]: RS 210
+[^872]: RO 2019 3161; FF 2019 277.
+[^873]: RS 210
+[^874]: RO 2020 4005; 2021 846 ch. III 1; 2022 109; FF 2017 353
+[^875]: RS 210
+[^876]: RO 2021 846; FF 2017 353
+[^877]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802: FF 1985 I 1369).
+[^878]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
+[^879]: Les mod. peuvent être consultées au RO 1990 802.
+[^880]: Introduites par le ch. II de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
 [^881]: Les mod. peuvent être consultées au RO 1971 1461.
 [^882]: Les mod. peuvent être consultées au RO 1971 1461.
 [^883]: Les mod. peuvent être consultées au RO 1971 1461.
 [^884]: Les mod. peuvent être consultées au RO 1971 1461.
-[^885]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]
-[^886]: RS 821.41
-[^887]: [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
-[^888]: [RS 2 768; RO 1966 57 art. 69]
-[^889]: [RO 1949 II 1394]
-[^890]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088,1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640,1989 504 art. 33 let. c,1991 362 ch. II 51 857 appendice ch. 25 2611,1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2,1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
-[^891]: RS 834.1. Actuellement: LF sur les allocations pour perte de gain en cas de service et de maternité.
-[^892]: RS 221.215.311
-[^893]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b,1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
-[^894]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
-[^895]: RS 822.11. L’art. 64 a actuellement une nouvelle teneur.
-[^896]: 1er janv. 1972
-[^897]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1972; FF 1976 I 1273).
-[^898]: Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 813; FF 1947 III 681).
-[^899]: Les mod. peuvent être consultées au RO 1949 I 813.
-[^900]: Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942 (RO 58 279 290 646; FF 1939 II 857).
-[^901]: RS 631.0
-[^902]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^903]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
-[^904]: RS 210
-[^905]: Actuellement: «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
-[^906]: Actuellement «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
-[^907]: Cet article a actuellement une nouvelle teneur.
+[^885]: Les mod. peuvent être consultées au RO 1971 1461.
+[^886]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]
+[^887]: RS 821.41
+[^888]: [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
+[^889]: [RS 2 768; RO 1966 57 art. 69]
+[^890]: [RO 1949 II 1394]
+[^891]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088,1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640,1989 504 art. 33 let. c,1991 362 ch. II 51 857 appendice ch. 25 2611,1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2,1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
+[^892]: RS 834.1. Actuellement: LF sur les allocations pour perte de gain en cas de service et de maternité.
+[^893]: RS 221.215.311
+[^894]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b,1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
+[^895]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
+[^896]: RS 822.11. L’art. 64 a actuellement une nouvelle teneur.
+[^897]: 1er janv. 1972
+[^898]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1972; FF 1976 I 1273).
+[^899]: Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 813; FF 1947 III 681).
+[^900]: Les mod. peuvent être consultées au RO 1949 I 813.
+[^901]: Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942 (RO 58 279 290 646; FF 1939 II 857).
+[^902]: RS 631.0
+[^903]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^904]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
+[^905]: RS 210
+[^906]: Actuellement: «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
+[^907]: Actuellement «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
 [^908]: Cet article a actuellement une nouvelle teneur.
-[^909]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^910]: Sans objet.
-[^911]: RO 27 321
-[^912]: [RO 34 231, 35 301, 36 637 913]
-[^913]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
-[^914]: Abrogé par l’annexe ch. I let. c de la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
-[^915]: Les mod. peuvent être consultées au RO 53 185.
-[^916]: RS 952.0
-[^917]: Les mod. peuvent être consultées au RO 53 185.
-[^918]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
-[^919]: Ce chapitre a été mis en vigueur selon le texte du 1er avr. 1949 (RO 53 185).
-[^920]: Introduites par le ch. III de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^921]: RS 210
-[^922]: Ci-devant.
-[^923]: Les mod. peuvent être consultées au RO 1992 733.
-[^924]: Introduites par le ch. II de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820; FF 1947 III 905).
-[^925]: Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
-[^926]: [RO 34 231, 35 301, 36 637 913]
+[^909]: Cet article a actuellement une nouvelle teneur.
+[^910]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^911]: Sans objet.
+[^912]: RO 27 321
+[^913]: [RO 34 231, 35 301, 36 637 913]
+[^914]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
+[^915]: Abrogé par l’annexe ch. I let. c de la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
+[^916]: Les mod. peuvent être consultées au RO 53 185.
+[^917]: RS 952.0
+[^918]: Les mod. peuvent être consultées au RO 53 185.
+[^919]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
+[^920]: Ce chapitre a été mis en vigueur selon le texte du 1er avr. 1949 (RO 53 185).
+[^921]: Introduites par le ch. III de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^922]: RS 210
+[^923]: Ci-devant.
+[^924]: Les mod. peuvent être consultées au RO 1992 733.
+[^925]: Introduites par le ch. II de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820; FF 1947 III 905).
+[^926]: Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
+[^927]: [RO 34 231, 35 301, 36 637 913]
