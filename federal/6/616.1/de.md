@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Bundesgesetz vom 5. Oktober 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG)"
 short: "SuG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20220101-de-xml-3.xml"
+version: "2023-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20230213/de/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20230213-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Finanzhilfen und Abgeltungen
 
 (Subventionsgesetz, SuG)
 
-vom 5. Oktober 1990 (Stand am 1. Januar 2022)
+vom 5. Oktober 1990 (Stand am 13. Februar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -36,7 +36,7 @@ Dieses Gesetz stellt sicher, dass Finanzhilfen und Abgeltungen im gesamten Berei
 - b. ihren Zweck auf wirtschaftliche und wirkungsvolle Art erreichen;
 - c. einheitlich und gerecht geleistet werden;
 - d. nach finanzpolitischen Erfordernissen ausgestaltet werden;
-- e.[^3] ...
+- e.[^3] …
 
 <sup>2</sup> Es stellt Grundsätze für die Rechtsetzung auf und formuliert allgemeine Bestimmungen über die einzelnen Finanzhilfe- und Abgeltungsverhältnisse.
 
@@ -381,7 +381,8 @@ Sie verzichtet auf den Widerruf, wenn:
 - a. der Empfänger aufgrund der Verfügung Massnahmen getroffen hat, die nicht ohne unzumutbare finanzielle Einbussen rückgängig gemacht werden können;
 - b. die Rechtsverletzung für ihn nicht leicht erkennbar war;
 - c. eine allfällig unrichtige oder unvollständige Feststellung des Sachverhalts nicht auf schuldhaftes Handeln des Empfängers zurückzuführen ist.
-- [tab] <sup>2bis</sup> Finanzhilfen können ganz oder teilweise entzogen oder zurückgefordert werden, wenn der Empfänger bei der Verwendung dieser Mittel gegen beschaffungsrechtliche Vorgaben verstösst.[^30]
+
+<sup>2bis</sup> Finanzhilfen können ganz oder teilweise entzogen oder zurückgefordert werden, wenn der Empfänger bei der Verwendung dieser Mittel gegen beschaffungsrechtliche Vorgaben verstösst.[^30]
 
 <sup>3</sup> Mit dem Widerruf fordert die Behörde die bereits ausgerichteten Leistungen zurück. Hat der Empfänger schuldhaft gehandelt, so erhebt sie zudem einen Zins von jährlich 5 Prozent seit der Auszahlung.
 
@@ -468,7 +469,7 @@ Anhang
 
 # Änderung von Bundeserlassen
 
-...[^42]
+…[^42]
 
 [^1]: [BS 1 3]
 [^2]: BBl 1987 I 369
@@ -493,7 +494,7 @@ Anhang
 [^21]: Eingefügt durch Anhang 7 Ziff. II 4 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
 [^22]: Eingefügt durch Ziff. I 4 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
 [^23]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2007 über den Übergang zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
-[^24]: Eingefügt durch Anhang 7 Ziff. II 4 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^24]: Eingefügt durch Anhang 7 Ziff. II 4 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851). Die Berichtigung der RedK der BVers vom 9. Febr. 2023, publiziert am 13. Febr. 2023 betrifft nur den französischen Text (AS 2023 64).
 [^25]: Heute: Art. 16 Abs. 4.
 [^26]: Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^27]: Fassung gemäss Anhang 7 Ziff. II 1 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
