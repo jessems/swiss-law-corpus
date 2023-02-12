@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Loi fédérale du 5 octobre 1990 sur les aides financières et les indemnités (Loi sur les subventions, LSu)"
 short: "LSu"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20220101-fr-xml-3.xml"
+version: "2023-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20230213/fr/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20230213-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur les aides financières et les indemnités
 
 (Loi sur les subventions, LSu)
 
-du 5 octobre 1990 (Etat le 1<sup>er</sup> janvier 2022)
+du 5 octobre 1990 (État le 13 février 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu la compétence reconnue à la Confédération, en vertu de la Constitution[^1], d’allouer des aides financières et des indemnités,<br>vu l’art. 64<sup>bis</sup> de la constitution[^2],<br>vu le message du Conseil fédéral du 15 décembre 1986[^3],
+vu la compétence reconnue à la Confédération, en vertu de la Constitution[^1], d’allouer des aides financières et des indemnités,<br>vu l’art. 64<sup>bis</sup> de la Constitution[^2],<br>vu le message du Conseil fédéral du 15 décembre 1986[^3],
 
 arrête:
 
@@ -269,7 +269,7 @@ Lorsque l’autorité prend une décision avant que l’allocataire n’ait acco
 - b. le délai imparti pour l’accomplissement de la tâche (début et fin);
 - c. toutes les charges requises en vue d’assurer le meilleur usage possible de la prestation et l’accomplissement adéquat de la tâche dans les délais et au moindre coût.
 
-<sup>4</sup> Si des indices conduisent à penser que le bénéficiaire d’une aide financière acquiert des marchandises, des services ou des travaux de construction dont le coût total est financé à plus de 50 % par des fonds publics, l’autorité peut le contraindre à garantir une concurrence équitable. Le bénéficiaire est généralement tenu de demander trois offres.[^25]
+<sup>4</sup> Si des indices conduisent à penser que le bénéficiaire d’une aide financière acquiert des marchandises, des services ou des travaux de construction dont le coût total est financé à plus de 50 % par des aides financières de la Confédération, l’autorité peut le contraindre à garantir une concurrence équitable. Le bénéficiaire est généralement tenu de demander au moins trois offres.[^25]
 
 ###### Art. 18 b. Fixation ultérieure du montant définitif
 
@@ -364,7 +364,7 @@ Des modifications importantes ou génératrices de frais supplémentaires ne peu
 
 ###### Art. 29 Aides, désaffectation et aliénation
 
-<sup>1</sup> Lorsqu’un bien immobilier (immeuble, construction, autre ouvrage) ou mobilier pour lequel une aide a été versée est désaffecté ou aliéné, l’autorité compétente exige la restitution de l’aide Le montant à restituer est fonction de la relation entre d’une part la durée pendant laquelle l’allocataire a effectivement utilisé le bien conformément à l’affectation prévue et, d’autre part, la durée d’affectation qui avait été fixée. Le montant à restituer peut être réduit en cas de rigueurs excessives.
+<sup>1</sup> Lorsqu’un bien immobilier (immeuble, construction, autre ouvrage) ou mobilier pour lequel une aide a été versée est désaffecté ou aliéné, l’autorité compétente exige la restitution de l’aide. Le montant à restituer est fonction de la relation entre d’une part la durée pendant laquelle l’allocataire a effectivement utilisé le bien conformément à l’affectation prévue et, d’autre part, la durée d’affectation qui avait été fixée. Le montant à restituer peut être réduit en cas de rigueurs excessives.
 
 <sup>2</sup> Dans les cas d’aliénation, l’autorité peut renoncer en tout ou partie à la restitution de l’aide lorsque l’acquéreur remplit les conditions qui y donnent droit et qu’il assume toutes les obligations de l’allocataire.
 
@@ -495,7 +495,7 @@ Annexe
 [^22]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
 [^23]: Introduit par le ch. I 4 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
 [^24]: Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2007 sur la mise en œuvre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
-[^25]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).
+[^25]: Introduit par l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695). Erratum de la CdR de l’Ass. féd. du 9 fév. 2023, publié le 13 fév. 2023 (RO 2023 64).
 [^26]: Actuellement «L’art. 16, al. 4»
 [^27]: Nouvelle teneur selon le ch. II 10 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^28]: Nouvelle teneur selon l’annexe 7 ch. II 4 de la LF du 21 juin 2019 sur les marchés publics, en vigueur depuis le 1er janv. 2021 (RO 2020 641; FF 2017 1695).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Legge federale del 5 ottobre 1990 sugli aiuti finanziari e le indennità (Legge sui sussidi, LSu)"
 short: "LSu"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20220101-it-xml-3.xml"
+version: "2023-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20230213/it/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20230213-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli aiuti finanziari e le indennità
 
 (Legge sui sussidi, LSu)
 
-del 5 ottobre 1990 (Stato 1° gennaio 2022)
+del 5 ottobre 1990 (Stato 13 febbraio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -495,7 +495,7 @@ Allegato
 [^22]: Introdotto dall’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
 [^23]: Introdotto dal n. I 4 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
 [^24]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2007 sulla nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5953; FF 2007 607).
-[^25]: Introdotto dall’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^25]: Introdotto dall’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587). La correzione della CdR dell’AF del 9 feb. 2023, pubblicata il 13 feb. 2023, concerne soltanto il testo francese (RU 2023 64).
 [^26]: Ora: l’art. 16 cpv. 4.
 [^27]: Nuovo testo giusta il n. II 10 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^28]: Nuovo testo giusta l’all. 7 n. II 4 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
