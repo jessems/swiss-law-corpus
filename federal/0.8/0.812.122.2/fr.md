@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convention internationale du 19 octobre 2005 contre le dopage dans le sport (avec annexes et appendices)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-95-20230101-fr-xml-3.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20230215/fr/xml/fedlex-data-admin-ch-eli-cc-2009-95-20230215-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale<br>contre le dopage dans le sport
 
 Conclue à Paris le 19 octobre 2005<br>Approuvée par l’Assemblée fédérale le 13 juin 2008[^1]<br>Instrument de ratification déposé par la Suisse le 23 octobre 2008<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> décembre 2008
 
-(État le 1<sup>er</sup> janvier 2023)
+(État le 15 février 2023)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture ci-après dénommée «l’UNESCO», réunie à Paris<br>du 3 au 21 octobre 2005 en sa 33<sup>e</sup> session,
 
@@ -425,7 +425,7 @@ Annexe II
 
 # Standard international pour les autorisations d’usage à des fins thérapeutiques[^5]
 
-Champ d’application le 13 juin 2018
+Champ d’application le 15 février 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -526,6 +526,7 @@ Champ d’application le 13 juin 2018
 | Laos | 23 janvier | 2017 A | 1<sup>er</sup> mars | 2017 |
 | Lesotho | 31 juillet | 2012 A | 1<sup>er</sup> septembre | 2012 |
 | Lettonie | 10 avril | 2006 A | 1<sup>er</sup> février | 2007 |
+| Liban | 10 novembre | 2020 A | 1<sup>er</sup> janvier | 2021 |
 | Libéria | 6 octobre | 2011 | 1<sup>er</sup> décembre | 2011 |
 | Libye | 30 mai | 2007 | 1<sup>er</sup> juillet | 2007 |
 | Lituanie | 2 août | 2006 | 1<sup>er</sup> février | 2007 |
@@ -539,6 +540,7 @@ Champ d’application le 13 juin 2018
 | Malte | 6 décembre | 2011 | 1<sup>er</sup> février | 2012 |
 | Maroc | 15 avril | 2009 | 1<sup>er</sup> juin | 2009 |
 | Maurice | 6 juillet | 2006 | 1<sup>er</sup> février | 2007 |
+| Mauritanie | 15 novembre | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Mexique | 11 avril | 2007 | 1<sup>er</sup> juin | 2007 |
 | Moldova | 19 février | 2008 | 1<sup>er</sup> avril | 2008 |
 | Monaco | 30 janvier | 2006 | 1<sup>er</sup> février | 2007 |
@@ -593,6 +595,7 @@ Champ d’application le 13 juin 2018
 | Saint-Marin | 22 février | 2010 A | 1<sup>er</sup> avril | 2010 |
 | Saint-Vincent-et-les Grenadines | 25 août | 2009 A | 1<sup>er</sup> octobre | 2009 |
 | Samoa | 8 août | 2007 | 1<sup>er</sup> octobre | 2007 |
+| Sao Tomé-et-Principe | 16 octobre | 2020 | 1<sup>er</sup> décembre | 2020 |
 | Sénégal | 29 avril | 2008 | 1<sup>er</sup> juin | 2008 |
 | Serbie | 19 juin | 2009 | 1<sup>er</sup> août | 2009 |
 | Seychelles | 5 juillet | 2006 | 1<sup>er</sup> février | 2007 |
@@ -611,6 +614,7 @@ Champ d’application le 13 juin 2018
 | Tanzanie | 29 août | 2017 | 1<sup>er</sup> octobre | 2017 |
 | Tchad | 10 octobre | 2008 | 1<sup>er</sup> décembre | 2008 |
 | Thaïlande | 15 janvier | 2007 | 1<sup>er</sup> mars | 2007 |
+| Timor-Leste | 11 mars | 2019 A | 1<sup>er</sup> mai | 2019 |
 | Togo | 3 décembre | 2009 | 1<sup>er</sup> février | 2010 |
 | Tonga | 14 juin | 2010 | 1<sup>er</sup> août | 2010 |
 | Trinité-et-Tobago | 9 mars | 2007 A | 1<sup>er</sup> mai | 2007 |

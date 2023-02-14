@@ -4,14 +4,14 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Internationales Übereinkommen vom 19. Oktober 2005 gegen Doping im Sport (mit Anhängen und Anlagen)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2009-95-20230101-de-xml-3.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20230215/de/xml/fedlex-data-admin-ch-eli-cc-2009-95-20230215-de-xml-4.xml"
 format: "akn"
 ---
 
 0.812.122.2
 
-<sup></sup>RO **2009** 521; FF **2007** 6133
+AS **2009** 521; BBl **2007** 6489
 
 Übersetzung
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen <br>gegen Doping im Sport
 
 Abgeschlossen in Paris am 19. Oktober 2005 <br>Von der Bundesversammlung genehmigt am 13. Juni 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Oktober 2008 <br>In Kraft getreten für die Schweiz am 1. Dezember 2008
 
-(Stand am 1. Januar 2023)
+(Stand am 15. Februar 2023)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur, im Folgenden als «UNESCO» bezeichnet, die vom <br>3. bis zum 21. Oktober 2005 in Paris zu ihrer 33. Tagung zusammengetreten ist,
 
@@ -427,7 +427,7 @@ Anlage II
 
 # Internationaler Standard zu <br>Ausnahmebewilligungen zu therapeutischen Zwecken[^5]
 
-Geltungsbereich am 13. Juni 2018
+Geltungsbereich am 15. Februar 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -462,7 +462,6 @@ Geltungsbereich am 13. Juni 2018
 | Burundi | 5. September | 2007 | 1. November | 2007 |
 | Chile | 11. Februar | 2011 | 1. April | 2011 |
 | China | 9. Oktober | 2006 B | 1. Februar | 2007 |
-| Cook-Inseln | 15. Februar | 2006 B | 1. Februar | 2007 |
 | Costa Rica | 27. Februar | 2012 | 1. April | 2012 |
 | Côte d’Ivoire | 29. Juli | 2008 | 1. September | 2008 |
 | Dänemark <sup>a</sup> | 15. Dezember | 2005 | 1. Februar | 2007 |
@@ -522,6 +521,7 @@ Geltungsbereich am 13. Juni 2018
 | Laos | 23. Januar | 2017 B | 1. März | 2017 |
 | Lesotho | 31. Juli | 2012 B | 1. September | 2012 |
 | Lettland | 10. April | 2006 B | 1. Februar | 2007 |
+| Libanon | 10. November | 2020 B | 1. Januar | 2021 |
 | Liberia | 6. Oktober | 2011 | 1. Dezember | 2011 |
 | Libyen | 30. Mai | 2007 | 1. Juli | 2007 |
 | Litauen | 2. August | 2006 | 1. Februar | 2007 |
@@ -534,6 +534,7 @@ Geltungsbereich am 13. Juni 2018
 | Malta | 6. Dezember | 2011 | 1. Februar | 2012 |
 | Marokko | 15. April | 2009 | 1. Juni | 2009 |
 | Marshallinseln | 3. Juni | 2010 | 1. August | 2010 |
+| Mauretanien | 15. November | 2019 | 1. Januar | 2020 |
 | Mauritius | 6. Juli | 2006 | 1. Februar | 2007 |
 | Mexiko | 11. April | 2007 | 1. Juni | 2007 |
 | Moldau | 19. Februar | 2008 | 1. April | 2008 |
@@ -546,6 +547,7 @@ Geltungsbereich am 13. Juni 2018
 | Nauru | 4. Mai | 2006 | 1. Februar | 2007 |
 | Nepal | 15. Juni | 2010 | 1. August | 2010 |
 | Neuseeland <sup>b</sup> | 23. Dezember | 2005 | 1. Februar | 2007 |
+| Cook-Inseln | 15. Februar | 2006 B | 1. Februar | 2007 |
 | Nicaragua | 15. Januar | 2010 B | 1. März | 2010 |
 | Niederlande | 17. November | 2006 | 1. Februar | 2007 |
 | Aruba | [tab]17. November | [tab]2006 | [tab] 1. Februar | [tab]2007 |
@@ -575,6 +577,7 @@ Geltungsbereich am 13. Juni 2018
 | Sambia | 2. Dezember | 2008 B | 1. Februar | 2009 |
 | Samoa | 8. August | 2007 | 1. Oktober | 2007 |
 | San Marino | 22. Februar | 2010 B | 1. April | 2010 |
+| São Tomé und Príncipe | 16. Oktober | 2020 | 1. Dezember | 2020 |
 | Saudi-Arabien | 22. Mai | 2008 B | 1. Juli | 2008 |
 | Schweden | 9. November | 2005 | 1. Februar | 2007 |
 | Schweiz | 23. Oktober | 2008 B | 1. Dezember | 2008 |
@@ -599,6 +602,7 @@ Geltungsbereich am 13. Juni 2018
 | Tadschikistan | 30. März | 2012 | 1. Mai | 2012 |
 | Tansania | 29. August | 2017 | 1. Oktober | 2017 |
 | Thailand | 15. Januar | 2007 | 1. März | 2007 |
+| Timor-Leste | 11. März | 2019 B | 1. Mai | 2019 |
 | Togo | 3. Dezember | 2009 | 1. Februar | 2010 |
 | Tonga | 14. Juni | 2010 | 1. August | 2010 |
 | Trinidad und Tobago | 9. März | 2007 B | 1. Mai | 2007 |
@@ -628,7 +632,7 @@ Geltungsbereich am 13. Juni 2018
 | Vietnam | 2. Oktober | 2009 B | 1. Dezember | 2009 |
 | Zentralafrikanische Republik | 8. Juni | 2016 | 1. August | 2016 |
 | Zypern | 8. September | 2009 | 1. November | 2009 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe «Textes normatifs») eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland und die Färöer Inseln.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland und die Färöer Inseln.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 2009 519
 [^2]: Die Anhänge 1-3 zu diesem Übereink. sind in der AS nicht veröffentlicht. Sie können im Internet unter www.unesco.de eingesehen werden.
