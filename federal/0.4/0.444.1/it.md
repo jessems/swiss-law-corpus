@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali"
 lang: "it"
-version: "2018-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20180425/it/xml/fedlex-data-admin-ch-eli-cc-2004-357-20180425-it-xml-2.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20230215/it/xml/fedlex-data-admin-ch-eli-cc-2004-357-20230215-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>concernente le misure da adottare per interdire e impedire l’illecita importazione, esportazione e trasferimento di <br>proprietà dei beni culturali
 
-Conclusa a Parigi il 14 novembre 1970
+Conclusa a Parigi il 14 novembre 1970<br>Approvata dall’Assemblea federale il 12 giugno 2003[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 3 ottobre 2003<br>Entrata in vigore per la Svizzera il 3 gennaio 2004
 
-Approvata dall’Assemblea federale il 12 giugno 2003[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 3 ottobre 2003
-
-Entrata in vigore per la Svizzera il 3 gennaio 2004
-
-(Stato 25 aprile 2018)
+(Stato 15 febbraio 2023)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -240,7 +234,7 @@ Il testo che precede è il testo autentico della Convenzione debitamente adottat
 
 (Seguono le firme)
 
-Campo d’applicazione il 25 aprile 2018
+Campo d’applicazione il 15 febbraio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -278,6 +272,7 @@ Campo d’applicazione il 25 aprile 2018
 | Cina | 28 novembre | 1989 | 28 febbraio | 1990 |
 | Cipro | 19 ottobre | 1979 | 19 gennaio | 1980 |
 | Colombia | 24 maggio | 1988 | 24 agosto | 1988 |
+| Comore | 17 marzo | 2021 | 17 giugno | 2021 |
 | Congo (Kinshasa) | 23 settembre | 1974 | 23 dicembre | 1974 |
 | Corea (Nord) | 13 maggio | 1983 | 13 agosto | 1983 |
 | Corea (Sud) | 14 febbraio | 1983 | 14 maggio | 1983 |
@@ -294,6 +289,7 @@ Campo d’applicazione il 25 aprile 2018
 | El Salvador | 20 febbraio | 1978 | 20 maggio | 1978 |
 | Emirati Arabi Uniti | 9 ottobre | 2017 | 9 gennaio | 2018 |
 | Estonia | 27 ottobre | 1995 | 27 gennaio | 1996 |
+| Eswatini | 30 ottobre | 2012 | 30 gennaio | 2013 |
 | Etiopia | 22 novembre | 2017 | 22 febbraio | 2017 |
 | Finlandia<sup>*</sup> | 14 giugno | 1999 | 14 settembre | 1999 |
 | Francia<sup>*</sup> | 7 gennaio | 1997 | 7 aprile | 1997 |
@@ -321,12 +317,14 @@ Campo d’applicazione il 25 aprile 2018
 | Kuwait | 22 giugno | 1972 | 22 settembre | 1972 |
 | Laos | 22 dicembre | 2015 | 22 marzo | 2016 |
 | Lesotho | 17 luglio | 2013 | 17 ottobre | 2013 |
+| Lettonia | 21 gennaio | 2019 | 21 aprile | 2019 |
 | Libano | 25 agosto | 1972 | 25 novembre | 1972 |
 | Libia | 9 gennaio | 1973 | 9 aprile | 1973 |
 | Lituania | 27 luglio | 1998 | 27 ottobre | 1998 |
 | Lussemburgo | 3 febbraio | 2015 | 3 maggio | 2015 |
-| Macedonia | 30 aprile | 1997 S | 17 novembre | 1991 |
+| Macedonia del Nord | 30 aprile | 1997 S | 17 novembre | 1991 |
 | Madagascar | 21 giugno | 1989 | 21 settembre | 1989 |
+| Malawi | 7 luglio | 2022 | 7 ottobre | 2022 |
 | Mali | 6 aprile | 1987 | 6 luglio | 1987 |
 | Marocco | 3 febbraio | 2003 | 3 maggio | 2003 |
 | Mauritania | 27 aprile | 1977 | 27 luglio | 1977 |
@@ -370,20 +368,22 @@ Campo d’applicazione il 25 aprile 2018
 | Sudafrica | 18 dicembre | 2003 | 18 marzo | 2004 |
 | Svezia<sup>*</sup> | 13 gennaio | 2003 | 13 aprile | 2003 |
 | Svizzera | 3 ottobre | 2003 | 3 gennaio | 2004 |
-| Swaziland | 30 ottobre | 2012 | 30 gennaio | 2013 |
 | Tagikistan | 28 agosto | 1992 S | 9 settembre | 1991 |
 | Tanzania | 2 agosto | 1977 | 2 novembre | 1977 |
+| Togo | 19 novembre | 2018 | 19 febbraio | 2019 |
 | Tunisia | 10 marzo | 1975 | 10 giugno | 1975 |
 | Turchia | 21 aprile | 1981 | 21 luglio | 1981 |
-| Ucraina<sup>*</sup> | 28 aprile | 1988 | 28 luglio | 1988 |
+| Turkmenistan | 1° giugno | 2022 | 1° settembre | 2022 |
+| Ucraina | 28 aprile | 1988 | 28 luglio | 1988 |
 | Ungheria<sup>*</sup> | 23 ottobre | 1978 | 23 gennaio | 1979 |
 | Uruguay | 9 agosto | 1977 | 9 novembre | 1977 |
 | Uzbekistan | 15 marzo | 1996 | 15 giugno | 1996 |
 | Venezuela | 21 marzo | 2005 | 21 giugno | 2005 |
 | Vietnam | 20 settembre | 2005 A | 20 dicembre | 2005 |
+| Yemen | 3 giugno | 2019 | 3 settembre | 2019 |
 | Zambia | 21 giugno | 1985 | 21 settembre | 1985 |
 | Zimbabwe | 30 maggio | 2006 | 30 agosto | 2006 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/new/fr/unesco/resources/publications/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 2004 2879

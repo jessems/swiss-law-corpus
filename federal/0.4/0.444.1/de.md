@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Übereinkommen vom 14. November 1970 über die Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr, Ausfuhr und Übereignung von Kulturgut"
 lang: "de"
-version: "2018-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20180425/de/xml/fedlex-data-admin-ch-eli-cc-2004-357-20180425-de-xml-2.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20230215/de/xml/fedlex-data-admin-ch-eli-cc-2004-357-20230215-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 3. Oktober 2003
 
 In Kraft getreten für die Schweiz am 3. Januar 2004
 
-(Stand am 25. April 2018)
+(Stand am 15. Februar 2023)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen <br>für Erziehung, Wissenschaft und Kultur,
 
@@ -239,7 +239,7 @@ Dieses ist der verbindliche Wortlaut des Übereinkommens, das von der Generalkon
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 25. April 2018
+Geltungsbereich am 15. Februar 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -282,6 +282,7 @@ Geltungsbereich am 25. April 2018
 | Ecuador | 24. März | 1971 | 24. April | 1972 |
 | El Salvador | 20. Februar | 1978 | 20. Mai | 1978 |
 | Estland | 27. Oktober | 1995 | 27. Januar | 1996 |
+| Eswatini | 30. Oktober | 2012 | 30. Januar | 2013 |
 | Finnland* | 14. Juni | 1999 | 14. September | 1999 |
 | Frankreich* | 7. Januar | 1997 | 7. April | 1997 |
 | Gabun | 29. August | 2003 | 29. November | 2003 |
@@ -299,6 +300,7 @@ Geltungsbereich am 25. April 2018
 | Island | 9. November | 2004 B | 9. Februar | 2005 |
 | Italien | 2. Oktober | 1978 | 2. Januar | 1979 |
 | Japan | 9. September | 2002 | 9. Dezember | 2002 |
+| Jemen | 3. Juni | 2019 | 3. September | 2019 |
 | Jordanien | 15. März | 1974 | 15. Juni | 1974 |
 | Kambodscha | 26. September | 1972 | 26. Dezember | 1972 |
 | Kamerun | 24. Mai | 1972 | 24. August | 1972 |
@@ -307,6 +309,7 @@ Geltungsbereich am 25. April 2018
 | Katar | 20. April | 1977 | 20. Juli | 1977 |
 | Kirgisistan | 3. Juli | 1995 | 3. Oktober | 1995 |
 | Kolumbien | 24. Mai | 1988 | 24. August | 1988 |
+| Komoren | 17. März | 2021 | 17. Juni | 2021 |
 | Kongo (Kinshasa) | 23. September | 1974 | 23. Dezember | 1974 |
 | Korea (Nord-) | 13. Mai | 1983 | 13. August | 1983 |
 | Korea (Süd-) | 14. Februar | 1983 | 14. Mai | 1983 |
@@ -315,16 +318,17 @@ Geltungsbereich am 25. April 2018
 | Kuwait | 22. Juni | 1972 | 22. September | 1972 |
 | Laos | 22. Dezember | 2015 | 22. März | 2016 |
 | Lesotho | 17. Juli | 2013 | 17. Oktober | 2013 |
+| Lettland | 21. Januar | 2019 | 21. April | 2019 |
 | Libanon | 25. August | 1972 | 25. November | 1972 |
 | Libyen | 9. Januar | 1973 | 9. April | 1973 |
 | Litauen | 27. Juli | 1998 | 27. Oktober | 1998 |
 | Luxemburg | 3. Februar | 2015 | 3. Mai | 2015 |
 | Madagaskar | 21. Juni | 1989 | 21. September | 1989 |
+| Malawi | 7. Juli | 2022 | 7. Oktober | 2022 |
 | Mali | 6. April | 1987 | 6. Juli | 1987 |
 | Marokko | 3. Februar | 2003 | 3. Mai | 2003 |
 | Mauretanien | 27. April | 1977 | 27. Juli | 1977 |
 | Mauritius | 27. Februar | 1978 | 27. Mai | 1978 |
-| Mazedonien | 30. April | 1997 N | 17. November | 1991 |
 | Mexiko* | 4. Oktober | 1972 | 4. Januar | 1973 |
 | Moldau* | 14. September | 2007 | 14. Dezember | 2007 |
 | Monaco* | 25. August | 2017 | 25. November | 2017 |
@@ -332,11 +336,12 @@ Geltungsbereich am 25. April 2018
 | Montenegro | 26. April | 2007 N | 3. Juni | 2006 |
 | Myanmar | 5. September | 2013 | 5. Dezember | 2013 |
 | Nepal | 23. Juni | 1976 | 23. September | 1976 |
-| Neuseeland <sup>a</sup>* | 1. Februar | 2007 B | 1. Mai | 2007 |
+| Neuseeland* <sup>a</sup> | 1. Februar | 2007 B | 1. Mai | 2007 |
 | Nicaragua | 19. April | 1977 | 19. Juli | 1977 |
 | Niederlande | 17. Juli | 2009 | 17. Oktober | 2009 |
 | Niger | 16. Oktober | 1972 | 16. Januar | 1973 |
 | Nigeria | 24. Januar | 1972 | 24. April | 1972 |
+| Nordmazedonien | 30. April | 1997 N | 17. November | 1991 |
 | Norwegen | 16. Februar | 2007 | 16. Mai | 2007 |
 | Oman | 2. Juni | 1978 | 2. September | 1978 |
 | Österreich | 15. Juli | 2015 | 15. Oktober | 2015 |
@@ -363,15 +368,16 @@ Geltungsbereich am 25. April 2018
 | Spanien | 10. Januar | 1986 | 10. April | 1986 |
 | Sri Lanka | 7. April | 1981 | 7. Juli | 1981 |
 | Südafrika | 18. Dezember | 2003 | 18. März | 2004 |
-| Swasiland | 30. Oktober | 2012 | 30. Januar | 2013 |
 | Syrien | 21. Februar | 1975 | 21. Mai | 1975 |
 | Tadschikistan | 28. August | 1992 N | 9. September | 1991 |
 | Tansania | 2. August | 1977 | 2. November | 1977 |
+| Togo | 19. November | 2018 | 19. Februar | 2019 |
 | Tschad | 17. Juni | 2008 | 17. September | 2008 |
 | Tschechische Republik | 26. März | 1993 N | 1. Januar | 1993 |
 | Tunesien | 10. März | 1975 | 10. Juni | 1975 |
 | Türkei | 21. April | 1981 | 21. Juli | 1981 |
-| Ukraine* | 28. April | 1988 | 28. Juli | 1988 |
+| Turkmenistan | 1. Juni | 2022 | 1. September | 2022 |
+| Ukraine | 28. April | 1988 | 28. Juli | 1988 |
 | Ungarn* | 23. Oktober | 1978 | 23. Januar | 1979 |
 | Uruguay | 9. August | 1977 | 9. November | 1977 |
 | Usbekistan | 15. März | 1996 | 15. Juni | 1996 |
@@ -382,7 +388,7 @@ Geltungsbereich am 25. April 2018
 | Vietnam | 20. September | 2005 B | 20. Dezember | 2005 |
 | Zentralafrikanische Republik | 1. Februar | 1972 | 1. Mai | 1972 |
 | Zypern | 19. Oktober | 1979 | 19. Januar | 1980 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/new/fr/unesco/resources/publications/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 - [tab]
 
