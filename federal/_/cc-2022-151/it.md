@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2023-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230125/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230125-it-xml-4.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230215/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230215-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 25 gennaio 2023)
+del 4 marzo 2022 (Stato 15 febbraio 2023) (Stato 15 febbraio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1107,7 +1107,8 @@ L’articolo 12*b* capoversi 1 e 2 non si applica:
   al trasporto di petrolio greggio e di prodotti petroliferi per un periodo di 90 giorni dopo una modifica dell’allegato 28 né alla fornitura di assistenza tecnica, di servizi di intermediazione e di servizi finanziari né alla concessione di mezzi finanziari in relazione con tale trasporto, se:
   - 1. le attività menzionate sono svolte sulla base di un contratto concluso prima della modifica dell’allegato 28, e
   - 2. il prezzo di acquisto non supera il limite massimo fissato nell’allegato 28 alla data di conclusione di tale contratto;
-- [tab] d.[^201] al trasporto di petrolio greggio della voce di tariffa doganale 2709 00 originario della Federazione Russa o proveniente dalla Federazione Russa caricato su una nave nel porto di carico prima del 16 dicembre 2022 e scaricato nel porto di destinazione finale prima del 19 gennaio 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28.[^202]
+- [tab] d.[^201] al trasporto di petrolio greggio della voce di tariffa doganale 2709 00 originario della Federazione Russa o proveniente dalla Federazione Russa caricato su una nave nel porto di carico prima del 16 dicembre 2022 e scaricato nel porto di destinazione finale prima del 19 gennaio 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28;
+- e.[^202] agli scambi, all’intermediazione e al trasporto di prodotti petroliferi della voce di tariffa doganale 2710 originari della Federazione Russa o provenienti dalla Federazione Russa caricati su una nave nel porto di carico prima del 15 febbraio 2023 e scaricati nel porto di destinazione finale prima dell’11 aprile 2023 e il cui prezzo di acquisto supera il limite massimo fissato nell’allegato 28.[^203]
 
 <sup>26</sup>
 
@@ -1115,12 +1116,12 @@ L’articolo 24*a* capoverso 1 non si applica:
 
 - a. all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-57347 nell’ambito di contratti eseguiti entro il 4 febbraio 2023;
 - b. alle transazioni concordate in via contrattuale dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-57347 prima del 24 novembre 2022 ed eseguite entro il 4 febbraio 2023;
-- c.[^203] all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-59958 nell’ambito di contratti eseguiti entro il 26 aprile 2023;
-- d.[^204] alle transazioni concordate in via contrattuale dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-59958 prima del 25 gennaio 2023 ed eseguite entro il 26 aprile 2023.[^205]
+- c.[^204] all’accettazione dei pagamenti dovuti dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-59958 nell’ambito di contratti eseguiti entro il 26 aprile 2023;
+- d.[^205] alle transazioni concordate in via contrattuale dall’organizzazione menzionata nell’allegato 15 al numero SSID 175-59958 prima del 25 gennaio 2023 ed eseguite entro il 26 aprile 2023.[^206]
 
-<sup>27</sup> L’articolo 28*e* capoverso 1<sup>bis</sup> non si applica alla fornitura dei servizi necessari per porre fine entro il 4 febbraio 2023 ai contratti stipulati prima del 24 novembre 2022 incompatibili con l’articolo 28*e*.[^206]
+<sup>27</sup> L’articolo 28*e* capoverso 1<sup>bis</sup> non si applica alla fornitura dei servizi necessari per porre fine entro il 4 febbraio 2023 ai contratti stipulati prima del 24 novembre 2022 incompatibili con l’articolo 28*e*.[^207]
 
-<sup>28</sup> L’articolo 28*e* capoverso 1<sup>ter</sup> non si applica alla fornitura dei servizi necessari per porre fine entro il 24 febbraio 2023 ai contratti stipulati prima del 25 gennaio 2023 incompatibili con l’articolo 28*e*.[^207]
+<sup>28</sup> L’articolo 28*e* capoverso 1<sup>ter</sup> non si applica alla fornitura dei servizi necessari per porre fine entro il 24 febbraio 2023 ai contratti stipulati prima del 25 gennaio 2023 incompatibili con l’articolo 28*e*.[^208]
 
 ###### Art. 36 Entrata in vigore
 
@@ -1130,13 +1131,13 @@ Allegato 1
 
 (art. 5 cpv. 1 e 2)
 
-# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^208]
+# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^209]
 
 Allegato 2
 
 (art. 35 cpv. 4)
 
-# Destinatari finali secondo l’articolo 35 capoverso 4[^209]
+# Destinatari finali secondo l’articolo 35 capoverso 4[^210]
 
 Allegato 3
 
@@ -1440,49 +1441,49 @@ Allegato 8
 
 (art. 15 cpv. 1 e 4, 29 cpv. 1)
 
-# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^210]
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^211]
 
 Allegato 9
 
 (art. 18 cpv. 1 lett. a e b, 19 cpv. 3 lett. c)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^211]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^212]
 
 Allegato 10
 
 (art. 18 cpv. 2 lett. a e b)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^212]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^213]
 
 Allegato 11
 
 (art. 18 cpv. 2 lett. a e b)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^213]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^214]
 
 Allegato 12
 
 (art. 18 cpv. 3 lett. a)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^214]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^215]
 
 Allegato 13
 
 (art. 18 cpv. 3 lett. a)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^215]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^216]
 
 Allegato 14
 
 (art. 27)
 
-# Banche e altre organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica finanziaria[^216]
+# Banche e altre organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica finanziaria[^217]
 
 Allegato 15
 
 (art. 24*a* cpv. 1 lett. a)
 
-# Banche e altre organizzazioni soggette al divieto di transazioni[^217]
+# Banche e altre organizzazioni soggette al divieto di transazioni[^218]
 
 Allegato 16
 
@@ -2284,7 +2285,7 @@ Allegato 23
 
 (art. 11*a* cpv. 1)
 
-# Beni per il rafforzamento dell’industria[^218]
+# Beni per il rafforzamento dell’industria[^219]
 
 Allegato 24
 
@@ -2301,7 +2302,7 @@ Allegato 25
 
 (art. 29*b*)
 
-# Media russi[^219]
+# Media russi[^220]
 
 Allegato 26
 
@@ -2328,13 +2329,41 @@ Allegato 27
 
 Allegato 28
 
-(art. 12*b*cpv. 3 e 4 lett. b)
+(art. 12*b*cpv. 3 e 4 lett. b nonché art. 35 cpv. 25 lett. c–e)
 
 # Limiti massimi di prezzo per petrolio e prodotti petroliferi
 
 | Voce di tariffa doganale | Designazione | Prezzo al barile (USD) |
 |---|---|---|
 | 2709 00 | Oli greggi di petrolio o di minerali bituminosi | 60 |
+|  | Oli di petrolio o di minerali bituminosi (diversi dagli oli greggi) e preparazioni non nominate né comprese altrove, contenenti in peso 70 % o più di oli di petrolio o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, contenenti biodiesel, diversi dai residui di oli |  |
+| 2710 12 | Oli leggeri e preparazioni |  |
+|  | destinati a essere utilizzati come carburante |  |
+| 2710 12 11 | Benzina e sue frazioni | 100 |
+| 2710 12 12 | White spirit | 100 |
+| 2710 12 19 | Altri | 100 |
+|  | destinati ad altri usi |  |
+| 2710 12 91 | Benzina e sue frazioni | 45 |
+| 2710 12 92 | White spirit | 45 |
+| 2710 12 99 | Altri | 45 |
+| 2710 19 | Altri |  |
+|  | destinati a essere utilizzati come carburante |  |
+| 2710 19 11 | Petrolio | 100 |
+| 2710 19 12 | Olio diesel | 100 |
+| 2710 19 19 | Altri | 100 |
+|  | destinati ad altri usi |  |
+| 2710 19 91 | Petrolio | 100 |
+| 2710 19 92 | Oli per il riscaldamento | 45 |
+| 2710 19 93 | Distillati di oli minerali di cui meno del 20 % in volume distilla prima di 300 °C, non miscelati | 45 |
+| 2710 19 94 | Distillati di oli minerali di cui meno del 20 % in volume distilla prima di 300 °C, miscelati | 45 |
+| 2710 19 95 | Grassi minerali lubrificanti | 45 |
+| 2710 19 99 | Altri distillati e prodotti | 45 |
+|  | Oli di petrolio o di minerali bituminosi (diversi dagli oli greggi) e preparazioni non nominate né comprese altrove, contenenti in peso 70 % o più di oli di petrolio o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, contenenti biodiesel, diversi dai residui di oli |  |
+| 2710 20 10 | Destinati a essere utilizzati come carburante | 100 |
+| 2710 20 90 | Destinati ad altri usi | 45 |
+|  | Residui di oli |  |
+| 2710 91 00 | Contenenti dei difenili policlorurati (PCB), dei trifenili policlorurati (PCT) o dei difenili polibromati (PBB) | 45 |
+| 2710 99 00 | Altri | 45 |
 
 Allegato 29
 
@@ -2570,21 +2599,22 @@ Allegato 30
 [^199]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^200]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 16 dic. 2022 alle ore 18.00 (RU 2022 824).
 [^201]: Introdotta dal n. I dell’O del 16 dic. 2022 (RU 2022 824). Nuovo testo giusta il n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^202]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^203]: Introdotta dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^202]: Introdotta dal n. I dell’O del 15 feb. 2023, in vigore dal 15 feb. 2023 alle ore 18.00 (RU 2023 71).
+[^203]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^204]: Introdotta dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^205]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^205]: Introdotta dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
 [^206]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^207]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^208]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/31 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^209]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^210]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/833 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^211]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^207]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
+[^208]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
+[^209]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/31 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^210]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^211]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/71 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^212]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^213]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^214]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^215]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^216]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^217]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^218]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/31 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^219]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^217]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^218]: Questo allegato non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/708 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^219]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/31 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^220]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/71 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
