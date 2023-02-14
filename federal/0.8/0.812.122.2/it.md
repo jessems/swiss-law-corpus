@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convenzione internazionale del 19 ottobre 2005 contro il doping nello sport (con allegato e appendici)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2009-95-20230101-it-xml-3.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20230215/it/xml/fedlex-data-admin-ch-eli-cc-2009-95-20230215-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale<br>contro il doping nello sport
 
 Conclusa a Parigi il 19 ottobre 2005<br>Approvata dall’Assemblea federale il 13 giugno 2008[^1]<br>Ratificata dalla Svizzera con strumenti depositati il 23 ottobre 2008<br>Entrata in vigore per la Svizzera il 1° dicembre 2008
 
-(Stato 1° gennaio 2023)
+(Stato 15 febbraio 2023)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’Educazione, la Scienza e la Cultura (qui di seguito denominata «UNESCO»), riunita a Parigi dal 3 al 21 ottobre 2005 in occasione della 33° sessione,
 
@@ -427,9 +427,9 @@ Allegato II
 
 # Standard e procedura per la concessione di autorizzazioni d’uso a fini terapeutici (AUT)[^5]
 
-Campo d’applicazione il 13 giugno 2018
+Campo d’applicazione il 15 febbraio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 31 dicembre | 2006 A | 1° febbraio | 2007 |
 | Algeria | 29 dicembre | 2006 | 1° febbraio | 2007 |
@@ -488,6 +488,7 @@ Campo d’applicazione il 13 giugno 2018
 | Emirati Arabi Uniti | 4 agosto | 2009 A | 1° ottobre | 2009 |
 | Eritrea | 19 agosto | 2008 | 1° ottobre | 2008 |
 | Estonia | 17 agosto | 2007 | 1° ottobre | 2007 |
+| Eswatini | 13 dicembre | 2010 | 1° febbraio | 2011 |
 | Etiopia | 30 luglio | 2008 | 1° settembre | 2008 |
 | Figi | 17 novembre | 2010 | 1° gennaio | 2011 |
 | Filippine | 17 marzo | 2010 | 1° maggio | 2010 |
@@ -516,7 +517,6 @@ Campo d’applicazione il 13 giugno 2018
 | Iraq | 22 gennaio | 2013 | 1° marzo | 2013 |
 | Irlanda | 18 luglio | 2008 | 1° settembre | 2008 |
 | Islanda | 10 febbraio | 2006 A | 1° febbraio | 2007 |
-| Isole Cook | 15 febbraio | 2006 A | 1° febbraio | 2007 |
 | Israele | 26 gennaio | 2012 A | 1° marzo | 2012 |
 | Italia | 27 febbraio | 2008 | 1° aprile | 2008 |
 | Kazakistan | 8 febbraio | 2010 | 1° aprile | 2010 |
@@ -527,11 +527,12 @@ Campo d’applicazione il 13 giugno 2018
 | Laos | 23 gennaio | 2017 A | 1° marzo | 2017 |
 | Lesotho | 31 luglio | 2012 A | 1° settembre | 2012 |
 | Lettonia | 10 aprile | 2006 A | 1° febbraio | 2007 |
+| Libano | 10 novembre | 2020 A | 1° gennaio | 2021 |
 | Liberia | 6 ottobre | 2011 | 1° dicembre | 2011 |
 | Libia | 30 maggio | 2007 | 1° luglio | 2007 |
 | Lituania | 2 agosto | 2006 | 1° febbraio | 2007 |
 | Lussemburgo | 11 dicembre | 2006 | 1° febbraio | 2007 |
-| Macedonia | 9 ottobre | 2008 | 1° dicembre | 2008 |
+| Macedonia del Nord | 9 ottobre | 2008 | 1° dicembre | 2008 |
 | Madagascar | 31 ottobre | 2014 | 1° dicembre | 2014 |
 | Malawi | 19 marzo | 2009 | 1° maggio | 2009 |
 | Malaysia | 20 dicembre | 2006 | 1° febbraio | 2007 |
@@ -540,6 +541,7 @@ Campo d’applicazione il 13 giugno 2018
 | Malta | 6 dicembre | 2011 | 1° febbraio | 2012 |
 | Marocco | 15 aprile | 2009 | 1° giugno | 2009 |
 | Marshall, Isole | 3 giugno | 2010 | 1° agosto | 2010 |
+| Mauritania | 15 novembre | 2019 | 1° gennaio | 2020 |
 | Maurizio | 6 luglio | 2006 | 1° febbraio | 2007 |
 | Messico | 11 aprile | 2007 | 1° giugno | 2007 |
 | Moldova | 19 febbraio | 2008 | 1° aprile | 2008 |
@@ -556,11 +558,12 @@ Campo d’applicazione il 13 giugno 2018
 | Nigeria | 24 febbraio | 2006 | 1° febbraio | 2007 |
 | Norvegia | 13 gennaio | 2006 | 1° febbraio | 2007 |
 | Nuova Zelanda <sup>b</sup> | 23 dicembre | 2005 | 1° febbraio | 2007 |
+| Isole Cook | 15 febbraio | 2006 A | 1° febbraio | 2007 |
 | Oman | 9 luglio | 2007 | 1° settembre | 2007 |
 | Paesi Bassi | 1° gennaio | 1000 | 1° gennaio | 1000 |
 | Aruba | 17 novembre | 2006 | 1° febbraio | 2007 |
 | Curaçao | 12 maggio | 2009 | 12 maggio | 2009 |
-| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 12 maggio | 2009 | 12 maggio | 2009 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 12 maggio | 2009 | 12 maggio | 2009 |
 | Sint Maarten | 12 maggio | 2009 | 12 maggio | 2009 |
 | Pakistan | 4 febbraio | 2008 | 1° aprile | 2008 |
 | Palau | 23 settembre | 2008 A | 1° novembre | 2008 |
@@ -589,6 +592,7 @@ Campo d’applicazione il 13 giugno 2018
 | Salomone, Isole | 22 giugno | 2015 | 1° agosto | 2015 |
 | Samoa | 8 agosto | 2007 | 1° ottobre | 2007 |
 | San Marino | 22 febbraio | 2010 A | 1° aprile | 2010 |
+| São Tomé e Príncipe | 16 ottobre | 2020 | 1° dicembre | 2020 |
 | Seicelle | 5 luglio | 2006 | 1° febbraio | 2007 |
 | Senegal | 29 aprile | 2008 | 1° giugno | 2008 |
 | Serbia | 19 giugno | 2009 | 1° agosto | 2009 |
@@ -606,10 +610,10 @@ Campo d’applicazione il 13 giugno 2018
 | Suriname | 20 luglio | 2009 A | 1° settembre | 2009 |
 | Svezia | 9 novembre | 2005 | 1° febbraio | 2007 |
 | Svizzera | 23 ottobre | 2008 A | 1° dicembre | 2008 |
-| Swaziland | 13 dicembre | 2010 | 1° febbraio | 2011 |
 | Tagikistan | 30 marzo | 2012 | 1° maggio | 2012 |
 | Tanzania | 29 agosto | 2017 | 1° ottobre | 2017 |
 | Thailandia | 15 gennaio | 2007 | 1° marzo | 2007 |
+| Timor-Leste | 11 marzo | 2019 A | 1° maggio | 2019 |
 | Togo | 3 dicembre | 2009 | 1° febbraio | 2010 |
 | Tonga | 14 giugno | 2010 | 1° agosto | 2010 |
 | Trinidad e Tobago | 9 marzo | 2007 A | 1° maggio | 2007 |
@@ -628,7 +632,7 @@ Campo d’applicazione il 13 giugno 2018
 | Yemen | 23 marzo | 2017 | 1° maggio | 2017 |
 | Zambia | 2 dicembre | 2008 A | 1° febbraio | 2009 |
 | Zimbabwe | 13 dicembre | 2011 | 1° febbraio | 2012 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org («Legal Instruments») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alla Groenlandia e alle Isole Faeröer.<sup>b</sup> La Conv. non si applica a Tokelau |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alla Groenlandia e alle Isole Faeröer.<sup>b</sup> La Conv. non si applica a Tokelau |  |  |  |  |
 
 [^1]: RU 2009 519
 [^2]: Le appendici 1 e 3 non sono pubblicate nella RU. Possono essere consultate al sito Internet dell’UNESCO: www.unesco.de > mediathek > dokumente > unesco > unesco-uebereinkommen
