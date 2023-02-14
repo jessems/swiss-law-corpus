@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230101-it-xml-4.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230215/it/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230215-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’approvvigionamento elettrico
 
 (OAEl)
 
-del 14 marzo 2008 (Stato 1° gennaio 2023)
+del 14 marzo 2008 (Stato 15 febbraio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -217,7 +217,7 @@ Nel conto dei costi devono essere esposte separatamente tutte le voci necessarie
 - c. costi d’esercizio delle reti;
 - d. costi delle reti di livello superiore;
 - e. costi delle prestazioni di servizio relative al sistema;
-- e<sup>bis</sup>.[^28] i costi in relazione alla riserva di energia idroelettrica secondo l’ordinanza del 7 settembre 2022[^29] sulla costituzione di una riserva di energia idroelettrica (OREI);
+- e<sup>bis</sup>.[^28] i costi in relazione alla riserva di energia elettrica secondo l’ordinanza del 25 gennaio 2023[^29] sulla riserva invernale (OREI);
 - f. costi per la metrologia e l’informazione;
 - f<sup>bis</sup>.[^30] costi per sistemi di misurazione intelligenti;
 - g. costi amministrativi;
@@ -457,7 +457,7 @@ I costi di tali misure sono computabili fino a un importo massimo dell’1 per c
 La società nazionale di rete fattura individualmente:
 
 - a. ai gestori di rete e ai consumatori finali direttamente allacciati alla rete di trasporto i costi per la compensazione delle perdite di energia e la fornitura di energia reattiva da essi generati;
-- b.[^73] ai gruppi di bilancio i costi per l’energia di compensazione, comprese le quote della potenza messa in riserva per la regolazione secondaria e terziaria, per la gestione del programma previsionale e per la riserva di energia idroelettrica secondo l’OREI[^74] da essi generati;
+- b.[^73] ai gruppi di bilancio i costi per l’energia di compensazione, comprese le quote della potenza messa in riserva per la regolazione secondaria e terziaria, e per la gestione del programma previsionale nonché i prelievi dalla riserva di energia elettrica secondo l’OREI[^74];
 - c. a chi ha generato ricavi minori per l’utilizzazione transfrontaliera della rete il corrispondente importo. Il DATEC può prevedere regole derogatorie per la concessione di eccezioni di cui all’articolo 17 capoverso 6 LAEl.
 
 <sup>2</sup>
@@ -465,7 +465,7 @@ La società nazionale di rete fattura individualmente:
 Ai gestori di rete e ai consumatori finali direttamente allacciati alla rete di trasporto la società nazionale di rete fattura, proporzionalmente all’energia elettrica ricevuta dai consumatori finali, i seguenti costi:
 
 - a.[^75] i costi per la gestione del sistema e dei dati di misurazione, la capacità di partenza senza alimentazione di rete e la capacità di servizio isolato dei generatori di energia elettrica, il mantenimento della tensione, la regolazione primaria e le quote della potenza messa in riserva per la regolazione secondaria e terziaria, che non possono essere attribuiti ad un gruppo di bilancio. La ElCom fissa ogni anno l’importo massimo;
-- a<sup>bis</sup>.[^76] i costi in relazione alla riserva di energia idroelettrica secondo l’OREI;
+- a<sup>bis</sup>.[^76] i costi in relazione alla riserva di energia elettrica secondo l’OREI;
 - b.[^77] i costi per i potenziamenti della rete necessari all’immissione di energia elettrica proveniente dagli impianti secondo gli articoli 15 e 19 LEne[^78];
 - c.[^79] ...
 
@@ -938,7 +938,7 @@ Allegato 2
 [^25]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2021 (RU 2019 1381).
 [^26]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2021 (RU 2019 1381).
 [^27]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^28]: Introdotta dall’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
+[^28]: Introdotta dall’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica (RU 2022 514). Nuovo testo giusta l’all. n. II 2 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2026 (RU 2023 43).
 [^29]: RS 734.722
 [^30]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
 [^31]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
@@ -983,10 +983,10 @@ Allegato 2
 [^70]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
 [^71]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
 [^72]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^73]: Nuovo testo giusta l’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
+[^73]: Nuovo testo giusta l’all. n. II 2 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2026 (RU 2023 43).
 [^74]: RS 734.722
 [^75]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-[^76]: Introdotta dall’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica, in vigore dal 1° ott. 2022 al 30 giu. 2025 (RU 2022 514).
+[^76]: Introdotta dall’art. 12 dell’O del 7 set. 2022 sulla costituzione di una riserva di energia idroelettrica (RU 2022 514). Nuovo testo giusta l’all. n. II 2 dell’O del 25 gen. 2023 sulla riserva invernale, in vigore dal 15 feb. 2023 al 31 dic. 2026 (RU 2023 43).
 [^77]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
 [^78]: RS 730.0
 [^79]: Abrogata dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
