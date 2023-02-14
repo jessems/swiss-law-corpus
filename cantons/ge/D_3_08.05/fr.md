@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224676/fr"
+version: "2023-02-15"
+source: "https://www.lexfind.ch/tolv/225764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progressi
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 15 février 2023
 
 Règlement relatif à la
 compensation des effets de la
@@ -49,17 +49,17 @@ Chapitre II
 
 Adaptation quadriennale des montants légaux
 
-Art. 3
+Art. 3(3)
 Adaptation 2021
-Les montants prévus aux articles 14, alinéa 3, lettre a, 27, lettre m, 29, alinéa 2, 31, lettre d, 35, 36, 36A, 36B,
+Les montants prévus aux articles 14, alinéa 3, lettre a, 27, lettre o, 29, alinéa 2, 31, lettre d, 35, 36, 36A, 36B,
 39, 40, 47, lettre h, et 58 de la loi sont adaptés au renchérissement pour l'année fiscale 2021; sont applicables,
 dès cette même année, les montants mentionnés aux articles 4 à 15 du présent règlement.
 Art. 4
 Imposition d'après la dépense (art. 14 de la loi)
 Le montant minimal de la dépense prévu à l'article 14, alinéa 3, lettre a, de la loi s'élève à 404 651 francs.
-Art. 5
+Art. 5(3)
 Revenus exonérés (art. 27 de la loi)
-Le montant maximal de l'exonération de la solde des sapeurs-pompiers de milice prévu à l'article 27, lettre m,
+Le montant maximal de l'exonération de la solde des sapeurs-pompiers de milice prévu à l'article 27, lettre o,
 de la loi s'élève à 9 052 francs.
 Art. 6
 Déductions liées à l'exercice d'une activité lucrative dépendante (art. 29 de la loi)
@@ -126,7 +126,7 @@ l'assurance-invalidité (art. 40 de la loi)
 1 La déduction pour bénéficiaires de rentes de l'assurance-vieillesse et survivants ou de l'assurance-invalidité
 prévue à l'article 40 de la loi est adaptée selon les alinéas suivants.
 Déduction selon l'article 40, alinéa 1, de la loi
-2 Pour les époux vivant en ménage commun visés à l'article 40, alinéa 1, 1re et 2e phrases, de la loi, le montant
+2 Pour les époux vivant en ménage commun visés à l'article 40, alinéa 1, 1 re et 2e phrases, de la loi, le montant
 maximal de la déduction s'élève, respectivement, à 10 146 francs ou 11 668 francs. La déduction est octroyée
 pour autant que le revenu net avant la déduction prévue à l'article 37 de la loi n'excède pas 93 341 francs, et
 décroît comme suit :
@@ -748,6 +748,7 @@ rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progressi
 17/1 (tableau), 17/2 (tableau)
 2. n.t. : 1, chap. III, 16 (tableau),
 17/1 (tableau), 17/2 (tableau)
+3. n.t. : 3, 5
 
 13.10.2021
 
@@ -756,5 +757,9 @@ rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progressi
 12.10.2022
 
 01.01.2023
+
+08.02.2023
+
+15.02.2023
 
 Source SILGENEVE PUBLIC, 5
