@@ -4,8 +4,8 @@ sr: "0.444.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/101"
 title: "Convenzione del 2 novembre 2001 sulla protezione del patrimonio culturale subacqueo"
 lang: "it"
-version: "2020-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/101/20200125/it/xml/fedlex-data-admin-ch-eli-cc-2020-101-20200125-it-xml-2.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/101/20230215/it/xml/fedlex-data-admin-ch-eli-cc-2020-101-20230215-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ format: "akn"
 
 Convenzione <br>sulla protezione del patrimonio culturale subacqueo
 
-Conclusa a Parigi il 2 novembre 2001
+Conclusa a Parigi il 2 novembre 2001<br>Approvata dall’Assemblea federale il 21 giugno 2019[^1]<br>Strumento di ratifica depositato dalla Svizzera il 25 ottobre 2019<br>Entrata in vigore per la Svizzera il 25 gennaio 2020
 
-Approvata dall’Assemblea federale il 21 giugno 2019[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 25 ottobre 2019
-
-Entrata in vigore per la Svizzera il 25 gennaio 2020
-
-(Stato 25 gennaio 2020)
+(Stato 15 febbraio 2023)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -526,7 +520,7 @@ La presente Regola non può essere interpretata nel senso d’impedire:
 - a) reso pubblico non appena possibile, tenendo conto della complessità del progetto e del carattere di riservatezza e di delicatezza delle informazioni; e
 - b) depositato presso archivi pubblici pertinenti.
 
-Campo d’applicazione il 25 novembre 2019
+Campo d’applicazione il 15 febbraio 2023
 
 | Stati contraenti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -550,6 +544,7 @@ Campo d’applicazione il 25 novembre 2019
 | Cuba<sup>*</sup> | 26 maggio | 2008 | 2 gennaio | 2009 |
 | Ecuador | 1 dicembre | 2006 | 2 gennaio | 2009 |
 | Egitto | 30 agosto | 2017 | 30 novembre | 2017 |
+| Estonia<sup>*</sup> | 2 novembre | 2020 | 2 febbraio | 2021 |
 | Francia | 7 febbraio | 2013 | 7 maggio | 2013 |
 | Gabun | 1° febbraio | 2010 | 1° maggio | 2010 |
 | Ghana | 20 gennaio | 2016 | 20 aprile | 2016 |
@@ -557,6 +552,7 @@ Campo d’applicazione il 25 novembre 2019
 | Giordania | 2 dicembre | 2009 | 2 marzo | 2010 |
 | Grenada | 15 gennaio | 2009 | 15 aprile | 2009 |
 | Guatemala<sup>*</sup> | 3 novembre | 2015 | 3 febbraio | 2016 |
+| Guinea | 13 luglio | 2021 | 13 ottobre | 2021 |
 | Guinea-Bissau | 7 marzo | 2016 | 7 giugno | 2016 |
 | Guyana | 28 aprile | 2014 | 28 luglio | 2014 |
 | Haiti | 9 novembre | 2009 | 9 febbraio | 2010 |
@@ -568,20 +564,29 @@ Campo d’applicazione il 25 novembre 2019
 | Libia | 23 giugno | 2005 | 2 gennaio | 2009 |
 | Lituania | 12 giugno | 2006 | 2 gennaio | 2009 |
 | Madagascar | 19 gennaio | 2015 | 19 aprile | 2015 |
+| Malawi | 7 luglio | 2022 | 7 ottobre | 2022 |
+| Mali | 2 marzo | 2021 | 2 giugno | 2021 |
+| Malta | 7 aprile | 2021 | 7 luglio | 2021 |
 | Marocco | 20 giugno | 2011 | 20 settembre | 2011 |
 | Messico | 5 luglio | 2006 | 2 gennaio | 2009 |
 | Micronesia | 19 aprile | 2018 | 19 luglio | 2018 |
 | Montenegro | 18 luglio | 2008 | 1° febbraio | 2009 |
 | Namibia | 9 marzo | 2011 | 9 giugno | 2011 |
 | Nigeria | 21 ottobre | 2005 | 2 gennaio | 2009 |
+| Nuova Zelanda |  |  |  |  |
+| Niue | 15 novembre | 2019 | 15 febbraio | 2020 |
+| Oman | 10 giugno | 2020 | 10 settembre | 2020 |
 | Palestina | 8 dicembre | 2011 | 8 marzo | 2012 |
 | Panama<sup>*</sup> | 20 maggio | 2003 | 2 gennaio | 2009 |
 | Paraguay | 7 settembre | 2006 | 2 gennaio | 2009 |
+| Polonia | 18 maggio | 2021 | 18 agosto | 2021 |
 | Portogallo<sup>*</sup> | 21 settembre | 2006 | 2 gennaio | 2009 |
+| Repubblica Dominicana | 22 luglio | 2021 | 22 ottobre | 2021 |
 | Romania | 31 luglio | 2007 | 2 gennaio | 2009 |
 | Saint Kitts e Nevis | 3 dicembre | 2009 | 3 marzo | 2010 |
 | Saint Vincent e Grenadine | 8 novembre | 2010 | 8 febbraio | 2011 |
 | Santa Lucia | 1° febbraio | 2007 | 2 gennaio | 2009 |
+| Senegal | 15 settembre | 2020 | 15 dicembre | 2020 |
 | Slovacchia | 11 marzo | 2009 | 11 giugno | 2009 |
 | Slovenia | 18 settembre | 2008 | 2 gennaio | 2009 |
 | Spagna | 6 giugno | 2005 | 2 gennaio | 2009 |
@@ -592,7 +597,7 @@ Campo d’applicazione il 25 novembre 2019
 | Tunisia | 15 gennaio | 2009 | 15 aprile | 2009 |
 | Ucraina<sup>*</sup> | 27 dicembre | 2006 | 2 gennaio | 2009 |
 | Ungheria | 19 marzo | 2014 | 19 giugno | 2014 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): http://unesco.org/new/fr/unesco/resources/publications/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazione
 
