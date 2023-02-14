@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2023-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230125/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230125-fr-xml-4.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230215/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230215-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 25 janvier 2023)
+du 4 mars 2022 (État le 15 février 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1107,7 +1107,8 @@ L’art. 12*b*, al. 1 et 2, ne s’applique pas:
   au transport de pétrole brut ou de produits pétroliers effectué dans les 90 jours suivant une modification de l’annexe 28 ni à la fourniture d’une assistance technique, de services de courtage ou de services financiers ou à l’octroi de moyens financiers en lien avec ce transport, pour autant que:
   - 1. les activités visées soient fondées sur un contrat conclu avant la modification de l’annexe 28, et que
   - 2. le prix d’achat à la date de la conclusion du contrat n’ait pas excédé le prix-plafond fixé à l’annexe 28;
-- d.[^197] au transport de pétrole brut de la position tarifaire 2709 00 originaire ou provenant de la Fédération de Russie qui a été chargé à bord d’un navire au port de chargement avant le 16 décembre 2022 et déchargé au port de destination finale avant le 19 janvier 2023 et dont le prix d’achat excède le prix-plafond fixé à l’annexe 28.[^198]
+- d.[^197] au transport de pétrole brut de la position tarifaire 2709 00 originaire ou provenant de la Fédération de Russie qui a été chargé à bord d’un navire au port de chargement avant le 16 décembre 2022 et déchargé au port de destination finale avant le 19 janvier 2023 et dont le prix d’achat excède le prix-plafond fixé à l’annexe 28;
+- e.[^198] au commerce, au courtage et au transport de produits pétroliers de la position tarifaire 2710 originaires ou provenant de la Fédération de Russie qui ont été chargés à bord d’un navire au port de chargement avant le 15 février 2023 et déchargés au port de destination finale avant le 11 avril 2023 et dont le prix d’achat excède le prix-plafond fixé à l’annexe 28.[^199]
 
 <sup>26</sup>
 
@@ -1115,12 +1116,12 @@ L’art. 24*a*, al. 1, ne s’applique pas:
 
 - a. à la réception de paiements dus par l’entité visée à l’annexe 15 sous le numéro SSID 175-57347, sur la base d’un contrat exécuté jusqu’au 4 février 2023;
 - b. aux transactions régies par un contrat conclu avant le 24 novembre 2022 avec l’entité visée à l’annexe 15 sous le numéro SSID 175-57347 et exécuté jusqu’au 4 février 2023;
-- c.[^199] à la réception de paiements dus par l’entité visée à l’annexe 15 sous le numéro SSID 175-59958, sur la base d’un contrat exécuté jusqu’au 26 avril 2023;
-- d.[^200] aux transactions régies par un contrat conclu avant le 25 janvier 2023 avec l’entité visée à l’annexe 15 sous le numéro SSID 175-59958 et exécuté jusqu’au 26 avril 2023.[^201]
+- c.[^200] à la réception de paiements dus par l’entité visée à l’annexe 15 sous le numéro SSID 175-59958, sur la base d’un contrat exécuté jusqu’au 26 avril 2023;
+- d.[^201] aux transactions régies par un contrat conclu avant le 25 janvier 2023 avec l’entité visée à l’annexe 15 sous le numéro SSID 175-59958 et exécuté jusqu’au 26 avril 2023.[^202]
 
-<sup>27</sup> L’art. 28*e*, al. 1<sup>bis</sup>, ne s’applique pas à la fourniture de services nécessaires pour mettre fin, au plus tard le 4 février 2023, aux contrats conclus avant le 24 novembre 2022 qui ne sont pas conformes aux dispositions dudit article.[^202]
+<sup>27</sup> L’art. 28*e*, al. 1<sup>bis</sup>, ne s’applique pas à la fourniture de services nécessaires pour mettre fin, au plus tard le 4 février 2023, aux contrats conclus avant le 24 novembre 2022 qui ne sont pas conformes aux dispositions dudit article.[^203]
 
-<sup>28</sup> L’art. 28*e*, al. 1<sup>ter</sup>, ne s’applique pas à la fourniture de services nécessaires pour mettre fin, au plus tard le 24 février 2023, aux contrats conclus avant le 25 janvier 2023 qui ne sont pas conformes aux dispositions dudit article.[^203]
+<sup>28</sup> L’art. 28*e*, al. 1<sup>ter</sup>, ne s’applique pas à la fourniture de services nécessaires pour mettre fin, au plus tard le 24 février 2023, aux contrats conclus avant le 25 janvier 2023 qui ne sont pas conformes aux dispositions dudit article.[^204]
 
 ###### Art. 36 Entrée en vigueur
 
@@ -1130,13 +1131,13 @@ Annexe 1
 
 (art. 5, al. 1 et 2)
 
-# Biens destinés à un renforcement militaire et technologique ou au développement du secteur de la défense et de la sécurité<sup>[^204]</sup>
+# Biens destinés à un renforcement militaire et technologique ou au développement du secteur de la défense et de la sécurité<sup>[^205]</sup>
 
 Annexe 2
 
 (art. 35, al. 4)
 
-# Destinataire final selon l’art. 35, al. 4<sup>[^205]</sup>
+# Destinataire final selon l’art. 35, al. 4<sup>[^206]</sup>
 
 Annexe 3
 
@@ -1441,49 +1442,49 @@ Annexe 8
 
 (art. 15, al. 1 et 4, et 29, al. 1)
 
-# Personnes physiques visées par les restrictions financières et l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^206]
+# Personnes physiques visées par les restrictions financières et l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^207]
 
 Annexe 9
 
 (art. 18, al. 1, let. a et b, et 19, al. 3, let. c)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^207]
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^208]
 
 Annexe 10
 
 (art. 18, al. 2, let. a et b)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^208]
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^209]
 
 Annexe 11
 
 (art. 18, al. 2, let. a et b)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier<sup>[^209]</sup>
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier<sup>[^210]</sup>
 
 Annexe 12
 
 (art. 18, al. 3, let. a)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^210]
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^211]
 
 Annexe 13
 
 (art. 18, al. 3, let. a)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^211]
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^212]
 
 Annexe 14
 
 (art. 27)
 
-# Banques et autres entités soumises à l’interdiction de fourniture de services spécialisés de messagerie financière[^212]
+# Banques et autres entités soumises à l’interdiction de fourniture de services spécialisés de messagerie financière[^213]
 
 Annexe 15
 
 (art. 24*a*, al. 1, let. a)
 
-# Banques et autres entités soumises à des interdictions de transactions<sup>[^213]</sup>
+# Banques et autres entités soumises à des interdictions de transactions<sup>[^214]</sup>
 
 Annexe 16
 
@@ -2292,7 +2293,7 @@ Annexe 23
 
 (art. 11*a*, al. 1)
 
-# Biens destinés au renforcement de l’industrie<sup>[^214]</sup>
+# Biens destinés au renforcement de l’industrie<sup>[^215]</sup>
 
 Annexe 24
 
@@ -2309,7 +2310,7 @@ Annexe 25
 
 (art. 29*b*)
 
-# Médias russes[^215]
+# Médias russes[^216]
 
 Annexe 26
 
@@ -2336,13 +2337,41 @@ Annexe 27
 
 Annexe 28
 
-(art. 12*b*, al. 3 et 4, let. b)
+(art. 12*b*, al. 3 et 4, let. b, et 35, al. 25, let. c à e)
 
 # Prix-plafond du pétrole et des produits pétroliers
 
 | Position tarifaire | Désignation | Prix du baril (USD) |
 |---|---|---|
 | 2709 00 | Huiles brutes de pétrole ou de minéraux bitumineux | 60 |
+|  | Huiles de pétrole ou de minéraux bitumineux, autres que les huiles brutes; préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base; déchets d’huiles |  |
+| 2710 12 | Huiles légères et préparations |  |
+|  | destinées à être utilisées comme carburant |  |
+| 2710 12 11 | essence et ses fractions | 100 |
+| 2710 12 12 | white spirit | 100 |
+| 2710 12 19 | autres | 100 |
+|  | destinées à d’autres usages |  |
+| 2710 12 91 | essence et ses fractions | 45 |
+| 2710 12 92 | white spirit | 45 |
+| 2710 12 99 | autres | 45 |
+| 2710 19 | autres |  |
+|  | destinées à être utilisées comme carburant |  |
+| 2710 19 11 | pétrole | 100 |
+| 2710 19 12 | huile diesel | 100 |
+| 2710 19 19 | autres | 100 |
+|  | destinées à d’autres usages |  |
+| 2710 19 91 | pétrole | 100 |
+| 2710 19 92 | huiles pour le chauffage | 45 |
+| 2710 19 93 | distillats d’huiles minérales dont moins de 20 % vol distillent avant 300 °C, non mélangés | 45 |
+| 2710 19 94 | distillats d’huiles minérales dont moins de 20 % vol distillent avant 300 °C, mélangés | 45 |
+| 2710 19 95 | graisses minérales de graissage | 45 |
+| 2710 19 99 | autres distillats et produits | 45 |
+|  | Huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base, contenant du biodiesel, autres que les déchets d’huiles |  |
+| 2710 20 10 | destinées à être utilisées comme carburant | 100 |
+| 2710 20 90 | destinées à d’autres usages | 45 |
+|  | déchets d’huiles |  |
+| 2710 91 00 | contenant des diphényles polychlorés (PCB), des terphényles polychlorés (PCT) ou des diphényles polybromés (PBB) | 45 |
+| 2710 99 00 | autres | 45 |
 
 Annexe 29
 
@@ -2587,21 +2616,22 @@ Vanadium
 [^195]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
 [^196]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 16 déc. 2022 à 18 heures (RO 2022 824).
 [^197]: Introduite par le ch. I de l’O du 16 déc. 2022 (RO 2022 824). Nouvelle teneur selon le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
-[^198]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
-[^199]: Introduite par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
+[^198]: Introduite par le ch. I de l’O du 15 fév. 2023, en vigueur depuis le 15 fév. 2023 à 18 heures (RO 2023 71).
+[^199]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
 [^200]: Introduite par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
-[^201]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
+[^201]: Introduite par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
 [^202]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
-[^203]: Introduit par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
-[^204]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/31 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^205]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^206]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/833 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^207]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^203]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
+[^204]: Introduit par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
+[^205]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/31 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^206]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^207]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/71 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^208]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^209]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^210]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^211]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^212]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^213]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/708 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^214]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/31 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^215]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^213]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^214]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/708 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^215]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/31 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^216]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/71 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
