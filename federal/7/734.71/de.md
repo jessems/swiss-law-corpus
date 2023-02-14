@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230101-de-xml-4.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230215/de/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230215-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Stromversorgungsverordnung
 
 (StromVV)
 
-vom 14. März 2008 (Stand am 1. Januar 2023)
+vom 14. März 2008 (Stand am 15. Februar 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -217,7 +217,7 @@ In der Kostenrechnung müssen alle für die Berechnung der anrechenbaren Kosten 
 - c. Betriebskosten der Netze;
 - d. Kosten der Netze höherer Netzebenen;
 - e. Kosten der Systemdienstleistungen;
-- e<sup>bis</sup>.[^27] die Kosten im Zusammenhang mit der Wasserkraftreserve gemäss der Verordnung vom 7. September 2022[^28] über die Errichtung einer Wasserkraftreserve (WResV);
+- e<sup>bis</sup>.[^27] die Kosten im Zusammenhang mit Stromreserve gemäss der Winterreserveverordnung vom 25. Januar 2023[^28] (WResV);
 - f. Kosten für das Mess- und Informationswesen;
 - f<sup>bis</sup>.[^29] Kosten für intelligente Messsysteme;
 - g. Verwaltungskosten;
@@ -457,7 +457,7 @@ Die Kosten solcher Massnahmen gelten bis zu einem Betrag von höchstens 1 Prozen
 Die nationale Netzgesellschaft stellt individuell in Rechnung:
 
 - a. den Netzbetreibern und den direkt am Übertragungsnetz angeschlossenen Endverbrauchern die Kosten für den Ausgleich von Wirkverlusten und die Lieferung von Blindenergie, die sie verursacht haben;
-- b.[^72] den Bilanzgruppen die verursachten Kosten für die Ausgleichsenergie, inklusive der Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, für das Fahrplanmanagement und für die Wasserkraftreserve gemäss WResV[^73];
+- b.[^72] den Bilanzgruppen die verursachten Kosten für die Ausgleichsenergie, inklusive der Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, und für das Fahrplanmanagement sowie die Bezüge aus der Stromreserve gemäss WResV[^73];
 - c. den Verursachern von Mindererlösen für die grenzüberschreitende Netznutzung den entsprechenden Betrag. Das UVEK kann für die Gewährung von Ausnahmen nach Artikel 17 Absatz 6 StromVG abweichende Regeln vorsehen.
 
 <sup>2</sup>
@@ -465,7 +465,7 @@ Die nationale Netzgesellschaft stellt individuell in Rechnung:
 Sie stellt den Netzbetreibern und den am Übertragungsnetz direkt angeschlossenen Endverbrauchern entsprechend der bezogenen elektrischen Energie der Endverbraucher folgende Kosten in Rechnung:
 
 - a.[^74] die Kosten für Systemmanagement, Messdatenmanagement, Schwarzstart- und Inselbetriebsfähigkeit von Erzeugern, Spannungshaltung, Primärregelung und die Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, welche nicht einer Bilanzgruppe zugeordnet werden können. Die ElCom legt jährlich den Höchstbetrag fest;
-- a<sup>bis</sup>.[^75] die Kosten im Zusammenhang mit der Wasserkraftreserve gemäss WResV;
+- a<sup>bis</sup>.[^75] die Kosten im Zusammenhang mit der Stromreserve gemäss WResV;
 - b.[^76] die Kosten für notwendige Netzverstärkungen zur Einspeisung von elektrischer Energie aus Anlagen nach den Artikeln 15 und 19 EnG[^77].
 - c.[^78] …
 
@@ -933,7 +933,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^24]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2021 (AS 2019 1381).
 [^25]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2021 (AS 2019 1381).
 [^26]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
-[^27]: Eingefügt durch Art. 12 der V vom 7. Sept. 2022 über die Errichtung einer Wasserkraftreserve, in Kraft vom 1. Okt. 2022 bis zum 30. Juni 2025 (AS 2022 514).
+[^27]: Eingefügt durch Art. 12 der V vom 7. Sept. 2022 über die Errichtung einer Wasserkraftreserve (AS 2022 514). Fassung gemäss Anhang Ziff. II 2 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
 [^28]: SR 734.722
 [^29]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
 [^30]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
@@ -978,10 +978,10 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^69]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
 [^70]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
 [^71]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1381).
-[^72]: Fassung gemäss Art. 12 der V vom 7. Sept. 2022 über die Errichtung einer Wasserkraftreserve, in Kraft vom 1. Okt. 2022 bis zum 30. Juni 2025 (AS 2022 514).
+[^72]: Fassung gemäss Anhang Ziff. II 2 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
 [^73]: SR 734.722
 [^74]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6467).
-[^75]: Eingefügt durch Art. 12 der V vom 7. Sept. 2022 über die Errichtung einer Wasserkraftreserve, in Kraft vom 1. Okt. 2022 bis zum 30. Juni 2025 (AS 2022 514).
+[^75]: Eingefügt durch Art. 12 der V vom 7. Sept. 2022 über die Errichtung einer Wasserkraftreserve (AS 2022 514). Fassung gemäss Anhang Ziff. II 2 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
 [^76]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7109).
 [^77]: SR 730.0
 [^78]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7109).
