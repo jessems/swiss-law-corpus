@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230101-fr-xml-4.xml"
+version: "2023-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230215/fr/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230215-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’approvisionnement en électricité
 
 (OApEl)
 
-du 14 mars 2008 (État le 1<sup>er</sup> janvier 2023)
+du 14 mars 2008 (État le 15 février 2023)
 
 Le Conseil fédéral suisse,
 
@@ -217,7 +217,7 @@ Cette comptabilité doit faire apparaître séparément tous les postes nécessa
 - c. les coûts d’exploitation des réseaux;
 - d. les coûts des réseaux des niveaux supérieurs;
 - e. les coûts des services-système;
-- e<sup>bis</sup>.[^27] les coûts liés à la réserve hydroélectrique visée dans l’ordonnance du 7 septembre 2022 sur l’instauration d’une réserve hydroélectrique (OIRH)[^28];
+- e<sup>bis</sup>.[^27] les coûts liés à la réserve d’électricité visée par l’ordonnance du 25 janvier 2023 sur une réserve d’hiver (OIRH)[^28];
 - f. les coûts des systèmes de mesure et d’information;
 - f<sup>bis</sup>.[^29] les coûts des systèmes de mesure intelligents;
 - g. les coûts administratifs;
@@ -455,7 +455,7 @@ Les coûts imputables de telles mesures peuvent aller jusqu’à 1 % au maximum 
 La société nationale du réseau de transport facture individuellement:
 
 - a. aux gestionnaires de réseau et aux consommateurs finaux raccordés directement au réseau de transport, les coûts de compensation des pertes et de fourniture d’énergie réactive qu’ils ont occasionnés;
-- b.[^72] aux groupes-bilan, les coûts occasionnés pour l’énergie d’ajustement, y compris les parts de réserve de puissance pour les réglages secondaire et tertiaire, pour la gestion du programme prévisionnel et pour la réserve hydroélectrique visée dans l’OIRH[^73];
+- b.[^72] aux groupes-bilan, les coûts occasionnés pour l’énergie d’ajustement, y compris les parts de réserve de puissance pour les réglages secondaire et tertiaire, pour la gestion du programme prévisionnel et pour l’énergie soutirée de la réserve d’électricité visée par l’OIRH[^73];
 - c. à ceux qui ont occasionné des manques à gagner dans l’utilisation transfrontalière du réseau, le montant correspondant. Le DETEC peut prévoir des règles dérogatoires pour l’octroi des exceptions visées à l’art. 17, al. 6, LApEl.
 
 <sup>2</sup>
@@ -463,7 +463,7 @@ La société nationale du réseau de transport facture individuellement:
 Elle facture aux gestionnaires de réseau et aux consommateurs finaux raccordés directement au réseau de transport, en proportion de l’énergie électrique soutirée par les consommateurs finaux:
 
 - a.[^74] les coûts de gestion des systèmes, de gestion des mesures, de capacité de démarrage autonome et de fonctionnement en îlotage des équipements producteurs, de maintien de la tension, de réglage primaire, ainsi que les parts de réserve de puissance pour les réglages secondaire et tertiaire qui ne peuvent être imputés à un groupe-bilan. Leur montant maximum est fixé chaque année par l’ElCom;
-- a<sup>bis</sup>.[^75] les coûts liés à la réserve hydroélectrique visée dans l’OIRH;
+- a<sup>bis</sup>.[^75] les coûts liés à la réserve d’électricité visée dans l’OIRH;
 - b.[^76] les coûts des renforcements du réseau nécessaires à l’injection d’énergie électrique provenant des installations visées aux art. 15 et 19 LEne[^77];
 - c.[^78] …
 
@@ -929,7 +929,7 @@ Annexe 2
 [^24]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2021 (RO 2019 1381).
 [^25]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2021 (RO 2019 1381).
 [^26]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1381).
-[^27]: Introduite par l’art. 12 de l’O du 7 sept. 2022 sur l’instauration d’une réserve hydroélectrique, en vigueur du 1er oct. 2022 au 30 juin 2025 (RO 2022 514).
+[^27]: Introduite par l’art. 12 de l’O du 7 sept. 2022 sur l’instauration d’une réserve hydroélectrique (RO 2022 514). Nouvelle teneur selon l’annexe ch. II 2 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
 [^28]: RS 734.722
 [^29]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7109).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7109).
@@ -974,10 +974,10 @@ Annexe 2
 [^69]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1381).
 [^70]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1381).
 [^71]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1381).
-[^72]: Nouvelle teneur selon l’art. 12 de l’O du 7 sept. 2022 sur l’instauration d’une réserve hydroélectrique, en vigueur du 1er oct. 2022 au 30 juin 2025 (RO 2022 514).
+[^72]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
 [^73]: RS 734.722
 [^74]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6467).
-[^75]: Introduite par l’art. 12 de l’O du 7 sept. 2022 sur l’instauration d’une réserve hydroélectrique, en vigueur du 1er oct. 2022 au 30 juin 2025 (RO 2022 514).
+[^75]: Introduite par l’art. 12 de l’O du 7 sept. 2022 sur l’instauration d’une réserve hydroélectrique (RO 2022 514). Nouvelle teneur selon l’annexe ch. II 2 de l’O du 25 janv. 2023 sur une réserve d’hiver, en vigueur du 15 fév. 2023 au 31 déc. 2026 (RO 2023 43).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7109).
 [^77]: RS 730.0
 [^78]: Abrogée par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7109).
