@@ -4,8 +4,8 @@ sr: "412.101.221.89"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/851"
 title: "Verordnung des SBFI vom 5. November 2012 über die berufliche Grundbildung Anlagen- und Apparatebauerin/Anlagen- und Apparatebauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2012-851-20180101-de-xml-3.xml"
+version: "2023-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20230217/de/xml/fedlex-data-admin-ch-eli-cc-2012-851-20230217-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Anlagen- und Apparatebauerin/<br>Anlagen- und Apparatebauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 5. November 2012 (Stand am 1. Januar 2018)
+vom 5. November 2012 (Stand am 17. Februar 2023)
 
 | 44727 | Anlagen- und Apparatebauerin EFZ/ Anlagen- und Apparatebauer EFZ Constructrice d’appareils industriels CFC/ Constructeur d’appareils industriels CFC Costruttrice d’impianti e apparecchi AFC/ Costruttore d’impianti e apparecchi AFC |
 |---|---|
@@ -22,7 +22,7 @@ Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
 gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:*[^4]*
+verordnet:[^4]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -248,9 +248,9 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
 - a. Teilprüfung, im Umfang von 11 Stunden. Dieser Qualifikationsbereich wird gegen Ende des zweiten Bildungsjahres geprüft. Geprüft werden grundlegende Berufsarbeiten. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 24–80 Stunden oder als vorgegebene praktische Arbeit (VPA) im Umfang von 12–16 Stunden. Die zuständige kantonale Behörde entscheidet über die Prüfungsform. Dieser Qualifikationsbereich prüft eine Handlungskompetenz der Schwerpunktausbildung und wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+- b.[^7] Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 24–80 Stunden oder als vorgegebene praktische Arbeit (VPA) im Umfang von 12–16 Stunden. Die zuständige kantonale Behörde entscheidet über die Prüfungsform. Dieser Qualifikationsbereich prüft eine Handlungskompetenz der Schwerpunktausbildung und wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - c. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt.
-- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -349,8 +349,8 @@ Sie hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 28. März 2002[^8] über die Ausbildung und die Lehrabschlussprüfung der Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin;
-- b. der Lehrplan vom 28. März 2002[^9] für den beruflichen Unterricht der Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin.
+- a. das Reglement vom 28. März 2002[^9] über die Ausbildung und die Lehrabschlussprüfung der Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin;
+- b. der Lehrplan vom 28. März 2002[^10] für den beruflichen Unterricht der Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 18. März 2002 über die Einführungskurse für Anlagen- und Apparatebauer/Anlagen- und Apparatebauerin wird widerrufen.
 
@@ -374,6 +374,7 @@ Es werden aufgehoben:
 [^4]: Fassung gemäss Ziff. I 138 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^5]: Fassung gemäss Ziff. II 138 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: SR 412.101.241
-[^8]: BBl 2002 7350
+[^7]: Die Berichtigung vom 17. Febr. 2023 betrifft nur den italienischen Text (AS 2023 76).
+[^8]: SR 412.101.241
 [^9]: BBl 2002 7350
+[^10]: BBl 2002 7350
