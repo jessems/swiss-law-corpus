@@ -4,16 +4,16 @@ sr: "412.101.221.89"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/851"
 title: "Ordonnance du SEFRI du 5 novembre 2012 sur la formation professionnelle initiale de constructrice/constructeur d'appareils industriels avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-851-20180101-fr-xml-3.xml"
+version: "2023-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/851/20230217/fr/xml/fedlex-data-admin-ch-eli-cc-2012-851-20230217-fr-xml-3.xml"
 format: "akn"
 ---
 
 412.101.221.89
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de constructrice d’appareils industriels/ constructeur d’appareils industriels <br>avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de constructrice d’appareils industriels/ constructeur d’appareils industriels <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 5 novembre 2012 (Etat le 1<sup>er</sup> janvier 2018)
+du 5 novembre 2012 (État le 17 février 2023)
 
 | 44727 | Constructrice d’appareils industriels CFC/ Constructeur d’appareils industriels CFC Anlagen- und Apparatebauerin EFZ/ Anlagen- und Apparatebauer EFZ Costruttrice d’impianti e apparecchi AFC/ Costruttore d’impianti e apparecchi AFC |
 |---|---|
@@ -22,7 +22,7 @@ Le Secrétariat d’État à la formation, à la recherche et à l’innovation 
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:*[^5]*
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -241,16 +241,16 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification avec examen final
 
-<sup>1</sup> La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
+<sup>1</sup>
 
-a. examen partiel d’une durée de 11 heures. Ce domaine de qualification est évalué vers la fin de la deuxième année de formation. L’examen partiel porte sur les travaux professionnels de base. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
-b. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à 80 heures ou sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide de la forme de l’examen. Ce domaine de qualification porte sur une compétence opérationnelle de la formation approfondie et est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
-
+- a. examen partiel d’une durée de 11 heures. Ce domaine de qualification est évalué vers la fin de la deuxième année de formation. L’examen partiel porte sur les travaux professionnels de base. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+- b.[^8] travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à 80 heures ou sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. L’autorité cantonale compétente décide de la forme de l’examen. Ce domaine de qualification porte sur une compétence opérationnelle de la formation approfondie et est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - c. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit uniquement un examen écrit;
-- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 - [tab] <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
 ###### Art. 19 Conditions de réussite, calcul et pondération des notes
@@ -347,8 +347,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 28 mars 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur d’appareils industriels[^9];
-- b. le programme d’enseignement professionnel du 28 mars 2002 pour les constructeurs d’appareils industriels[^10].
+- a. le règlement du 28 mars 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur d’appareils industriels[^10];
+- b. le programme d’enseignement professionnel du 28 mars 2002 pour les constructeurs d’appareils industriels[^11].
 
 <sup>2</sup> L’approbation du règlement du 18 mars 2002 concernant les cours d’introduction pour les constructeurs d’appareils industriels est révoquée.
 
@@ -373,6 +373,7 @@ Sont abrogés:
 [^5]: Nouvelle teneur selon le ch. I 138 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^6]: Nouvelle teneur selon le ch. II 138 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: RS 412.101.241
-[^8]: RS 412.101.241
-[^9]: FF 2002 6834
+[^8]: Erratum du 17 fév. 2023, ne concerne que le texte italien (RO 2023 76).
+[^9]: RS 412.101.241
 [^10]: FF 2002 6834
+[^11]: FF 2002 6834
