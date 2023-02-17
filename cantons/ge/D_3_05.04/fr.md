@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224710/fr"
+version: "2023-02-18"
+source: "https://www.lexfind.ch/tolv/225807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi g�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 18 février 2023
 
 Règlement d’application de
 diverses dispositions de la loi
@@ -27,13 +27,16 @@ du 30 décembre 1958
 (Entrée en vigueur : 1er avril 1959)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 15 de la loi générale sur les contributions publiques, du 9 novembre 1887 (ci-après : la loi),
+vu la loi générale sur les contributions publiques, du 9 novembre 1887 (ci-après : la loi);
+vu l'article 3, alinéa 2, de la loi de procédure fiscale, du 4 octobre 2001, (258)
 arrête :
 
 1re partie
+
+(258)
+
 Chapitre I
 
-Impôts cantonaux
 (171)
 
 [Art. 1, 2, 3, 4](171)
@@ -52,20 +55,9 @@ Chapitre III
 
 Chapitre IV
 
-(11)
+(258)
 
-Contrôle de l’impôt
-
-Art. 10(11) Attributions et compétences
-1 En application notamment des articles 333 à 337 de la loi, les contrôleurs de l’impôt :
-a) procèdent au contrôle des déclarations d’impôt qui leur sont transmises à cet effet;
-b) demandent directement et sous leur signature tous renseignements et documents utiles à leur mission;
-c) se mettent en communication directement avec les contribuables, leurs ayants droit, leur mandataire ou
-représentant légal, soit verbalement, soit par écrit; convoquent personnellement les intéressés, leur
-réclament toutes les pièces et preuves permettant de vérifier l’exactitude des déclarations soumises au
-contrôle.
-2 Le contrôleur-juriste et les contrôleurs d’impôt ont qualité pour recevoir les témoignages dont parle l’article
-309 du code pénal suisse, du 21 décembre 1937, et pour en dresser procès-verbal.
+Art. 10(258)
 Art. 11(173)
 
 2e partie
@@ -81,18 +73,6 @@ Le taux de la part privilégiée est déterminé en fonction de l’échelle sui
 Indice de capacité
 financière
 
-Part
-privilégiée
-
-Indice de capacité
-financière
-
-Part
-privilégiée
-
-Source SILGENEVE PUBLIC, 1
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 150 points et
 plus
 moins de
@@ -100,6 +80,39 @@ moins de
 140 points
 130 points
 120 points
+
+Part
+privilégiée
+
+Indice de capacité
+financière
+
+20%
+
+moins de
+
+25%
+26%
+27%
+28%
+
+77 points
+76 points
+75 points
+74 points
+73 points
+
+Part
+privilégiée
+
+53%
+54%
+55%
+56%
+57%
+Source SILGENEVE PUBLIC, 1
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 110 points
 100 points
 99 points
@@ -125,42 +138,6 @@ moins de
 79 points
 78 points
 
-20%
-
-moins de
-77 points
-76 points
-75 points
-74 points
-73 points
-72 points
-71 points
-70 points
-69 points
-68 points
-67 points
-66 points
-65 points
-64 points
-63 points
-62 points
-61 points
-60 points
-59 points
-58 points
-57 points
-56 points
-55 points
-54 points
-53 points
-52 points
-51 points
-50 points
-
-25%
-26%
-27%
-28%
 29%
 30%
 31%
@@ -186,11 +163,30 @@ moins de
 51%
 52%
 
-53%
-54%
-55%
-56%
-57%
+72 points
+71 points
+70 points
+69 points
+68 points
+67 points
+66 points
+65 points
+64 points
+63 points
+62 points
+61 points
+60 points
+59 points
+58 points
+57 points
+56 points
+55 points
+54 points
+53 points
+52 points
+51 points
+50 points
+
 58%
 59%
 60%
@@ -236,6 +232,13 @@ est la suivante pour l'année 2023 :
 8.
 9.
 10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
 
 Aire-la-Ville
 Anières
@@ -247,6 +250,13 @@ Bernex
 Carouge
 Cartigny
 Céligny
+Chancy
+Chêne-Bougeries
+Chêne-Bourg
+Choulex
+Collex-Bossy
+Collonge-Bellerive
+Cologny
 
 80%
 20%
@@ -257,6 +267,13 @@ Céligny
 80%
 27%
 70%
+20%
+80%
+20%
+77%
+34%
+80%
+20%
 20%
 
 24.
@@ -269,6 +286,13 @@ Céligny
 31.
 32.
 33.
+34.
+35.
+36.
+37.
+38.
+39.
+40.
 
 Gy
 Hermance
@@ -280,6 +304,13 @@ Meyrin
 Onex
 Perly-Certoux
 Plan-les-Ouates
+Pregny-Chambésy
+Presinge
+Puplinge
+Russin
+Satigny
+Soral
+Thônex
 
 64%
 44%
@@ -291,77 +322,6 @@ Plan-les-Ouates
 80%
 66%
 20%
-Source SILGENEVE PUBLIC, 2
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-
-Chancy
-Chêne-Bougeries
-Chêne-Bourg
-Choulex
-Collex-Bossy
-Collonge-Bellerive
-Cologny
-Confignon
-Corsier
-Dardagny
-Genève
-Genthod
-Grand-Saconnex
-
-80%
-20%
-77%
-34%
-80%
-20%
-20%
-77%
-26%
-80%
-28%
-20%
-44%
-
-34.
-35.
-36.
-37.
-38.
-39.
-40.
-41.
-42.
-43.
-44.
-45.
-
-Pregny-Chambésy
-Presinge
-Puplinge
-Russin
-Satigny
-Soral
-Thônex
-Troinex
-Vandœuvres
-Vernier
-Versoix
-Veyrier
-
 20%
 32%
 78%
@@ -369,6 +329,42 @@ Veyrier
 28%
 80%
 71%
+Source SILGENEVE PUBLIC, 2
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+18.
+19.
+20.
+21.
+22.
+23.
+
+Confignon
+Corsier
+Dardagny
+Genève
+Genthod
+Grand-Saconnex
+
+77%
+26%
+80%
+28%
+20%
+44%
+
+41.
+42.
+43.
+44.
+45.
+
+Troinex
+Vandœuvres
+Vernier
+Versoix
+Veyrier
+
 51%
 20%
 80%
@@ -423,13 +419,6 @@ N°
 
 Groupes professionnels
 
-Chiffre des
-affaires
-(‰)
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 1. Location de locaux meublés et d'emplacements
 publicitaires et affermage de locaux (meublés et
 non meublés) et d'emplacements publicitaires
@@ -442,14 +431,33 @@ b) s/vente de voyages
 4.
 (235)
 5.
-(213)
+
+Chiffre des
+affaires
+(‰)
+
+3,6(251)
+1,9
+0,2(244)
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 6.
-7. Appareils et fournitures médicales
-8. Architectes et géomètres
-(235)
+7.
+8.
 9.
-10. Journalistes et écrivains
-11. Assurances
+10.
+11.
+
+(213)
+
+Appareils et fournitures médicales
+Architectes et géomètres
+(235)
+
+Journalistes et écrivains
+Assurances
 agents, experts en sinistre :
 a). s/commissions et remboursements de frais
 compagnies, succursales et agences en régie :
@@ -511,10 +519,17 @@ commerce de gros)
 (108)
 36.
 37. Chauffage et climatisation
-
-3,6(251)
-1,9
-0,2(244)
+38. Chaussures, maroquinerie, sellerie (réparation et
+vente)
+39. Chenils, pensions pour animaux, zoos
+40. Laboratoires d'analyse, instituts de radiologie
+(124)
+41.
+42. Cinémas
+43. Cliniques
+44. Combustibles solides et liquides, énergie (détail)
+45. Produits pétroliers et autres énergies :
+importateurs, grossistes et réseaux de distribution
 
 1,2(244)
 2,8(251)
@@ -542,47 +557,76 @@ commerce de gros)
 0,4(240)
 1,1(240)
 0,8(235)
+1,4(251)
+0,7(251)
+2,5(244)
+1,1(244)
+2,1(235)
+0,2(251)
+0,6(251)
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-38. Chaussures, maroquinerie, sellerie (réparation et
-vente)
-39. Chenils, pensions pour animaux, zoos
-40. Laboratoires d'analyse, instituts de radiologie
-(124)
-41.
-42. Cinémas
-43. Cliniques
-44. Combustibles solides et liquides, énergie (détail)
-45. Produits pétroliers et autres énergies :
-importateurs, grossistes et réseaux de distribution
-46. Comptables et fiduciaires
-47. Commissaires-priseurs
-(108)
+46.
+47.
 48.
-49. Coutelleries, articles de ménage
-(235)
+49.
 50.
-51. Artisanat : bois, poterie, céramique, etc.
-(235)
+51.
 52.
-53. Travaux de secrétariat, traductions et bureaux
+53.
+
+Comptables et fiduciaires
+Commissaires-priseurs
+
+0,9(244)
+3,7(251)
+
+Coutelleries, articles de ménage
+
+0,2(240)
+
+Artisanat : bois, poterie, céramique, etc.
+
+0,4(251)
+
+Travaux de secrétariat, traductions et bureaux
 d'adresses
 (108)
+
+1,4(251)
+
 54.
-55. Matières premières : commerce de gros
-(124)
+55.
 56.
-(114)
 57.
-(221)
 58.
-59. Droits d’auteur
-(108)
+59.
 60.
-61. Ecoles privées
-62. Editions, livres, journaux (fabrication et vente)
-63. Electricité
+61.
+62.
+63.
+
+Matières premières : commerce de gros
+
+0,1(240)
+
+(108)
+
+(235)
+
+(235)
+
+(124)
+(114)
+(221)
+
+Droits d’auteur
+(108)
+
+Ecoles privées
+Editions, livres, journaux (fabrication et vente)
+Electricité
 a). installation et détail, appareils
 électroménagers
 b). fabrication et gros
@@ -626,20 +670,17 @@ gros)
 (133)
 84.
 85. Imprimerie, arts graphiques et divers
-
-1,4(251)
-0,7(251)
-2,5(244)
-1,1(244)
-2,1(235)
-0,2(251)
-0,6(251)
-0,9(244)
-3,7(251)
-0,2(240)
-0,4(251)
-1,4(251)
-0,1(240)
+86. Industries métallurgiques
+87. Ingénieurs, agents de brevets, bureaux techniques
+et géologues
+(114)
+88.
+89. Instituts d'éducation physique, fitness
+90. Jeux automatiques, salons de jeux
+91. Jouets, articles de bazars
+(213)
+92.
+93. Location de matériels divers
 
 0,7(251)
 0,8(251)
@@ -665,20 +706,15 @@ gros)
 1,3(253)
 
 0,8(251)
+1,7(257)
+1,3(248)
+1,2(248)
+0,3(248)
+0,6(238)
+0,7(257)
 Source SILGENEVE PUBLIC, 5
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-86. Industries métallurgiques
-87. Ingénieurs, agents de brevets, bureaux techniques
-et géologues
-(114)
-88.
-89. Instituts d'éducation physique, fitness
-90. Jeux automatiques, salons de jeux
-91. Jouets, articles de bazars
-(213)
-92.
-93. Location de matériels divers
 94. Matériel de bureau et informatique (vente, location
 et entretien)
 95. Magasins d’assortiments et grands magasins
@@ -746,13 +782,19 @@ médicaments (fabrication et grossistes)
 a) physiothérapeutes
 b) autres
 135. Psychologues et professions assimilées
+136. Publicité, communication et affichage (s/chiffres
+d'affaires et honoraires)
+(114)
+137.
+138. Appareils et supports audio et visuels
+139. Ramoneurs
+140. Régies et agences immobilières (s/commissions
+de régie et honoraires)
+(108)
+141.
+(114)
+142.
 
-1,7(257)
-1,3(248)
-1,2(248)
-0,3(248)
-0,6(238)
-0,7(257)
 0,5(248)
 0,3(253)
 0,3(257)
@@ -784,25 +826,14 @@ b) autres
 1,8
 1,3(257)
 2,8(257)
+1,3(248)
+0,3(248)
+4,6(253)
+1,7(257)
+
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-136. Publicité, communication et affichage (s/chiffres
-d'affaires et honoraires)
-1,3(248)
-(114)
-137.
-138. Appareils et supports audio et visuels
-0,3(248)
-139. Ramoneurs
-4,6(253)
-140. Régies et agences immobilières (s/commissions
-de régie et honoraires)
-1,7(257)
-(108)
-141.
-(114)
-142.
 143. Renseignements, conseils commerciaux
 et autres services
 1,5(238)
@@ -879,13 +910,9 @@ selon le coefficient applicable aux « intérêts actifs ».(164)
 Art. 12C(251) Intensité de rendement
 Lors de la détermination de l’intensité de rendement au sens de l’article 307B, alinéa 4, de la loi, les principes
 suivants sont appliqués :
-
-Source SILGENEVE PUBLIC, 7
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 a) les charges fiscales directes et indirectes, les charges financières, sauf celles des entreprises à caractère
 financier, les amortissements et la constitution de provisions non justifiés par l’usage commercial, ne sont
-pas des charges retenues pour la détermination du résultat net d’exploitation; (216)
+pas des charges retenues pour la détermination du résultat net d’exploitation;(216)
 b) les produits financiers, sauf ceux des entreprises à caractère financier, et les produits provenant de la
 dissolution de réserves ou de provisions non justifiées par l’usage commercial, ne sont pas des produits
 retenus pour la détermination du résultat net d’exploitation;
@@ -893,6 +920,9 @@ c) les disparités comptables propres à la forme juridique particulière de cha
 est notamment tenu compte d’une charge forfaitaire correspondant à la rémunération du propriétaire
 d’entreprise, qui travaille dans celle-ci et qui ne comptabilise pas son salaire.
 Art. 12D(251) Echelonnement des coefficients
+Source SILGENEVE PUBLIC, 7
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 Pour l’échelonnement prévu à l’article 307B, alinéa 7, de la loi, le coefficient d’un groupe professionnel
 correspond au rapport :
 6‰
@@ -947,14 +977,8 @@ Les personnes régulièrement assistées par les institutions de bienfaisance pr
 ou étrangères, domiciliées à Genève, qui ont pour but l’assistance des indigents, sont exemptées de la taxe
 personnelle conformément à l’article 377, lettre d, de la loi.
 Art. 27
-
 Chômeurs
-
-Source SILGENEVE PUBLIC, 8
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 1 Les contribuables qui ont chômé plus de 6 mois dans une année et qui n’ont pas d’autres ressources que leur
-
 salaire et les allocations diverses de chômage ou de crise peuvent demander l’exonération de la taxe
 personnelle pour ladite année.
 2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances
@@ -965,6 +989,9 @@ renouvellement du permis.
 4 Dans ce cas, si la période de chômage se prolonge au-delà de 6 mois, il en est tenu compte lors du
 renouvellement du permis l’année suivante; les dispenses de paiement sont accordées par le département des
 finances et des ressources humaines(245).
+Source SILGENEVE PUBLIC, 8
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 
 Chapitre II
 
@@ -1020,9 +1047,6 @@ une institution d’aide aux infirmes et que son revenu imposable ne dépasse pa
 des infrastructures(245).
 2 Les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de handicap
 utilisés pour exercer les activités régies par la loi sur les taxis et les voitures de transport avec chauffeur, du
-Source SILGENEVE PUBLIC, 9
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 28 janvier 2022, sont exonérés de l’impôt sur les véhicules à moteur pour une durée limitée. La durée
 d'exonération doit permettre de compenser le montant afférent à l'adaptation du véhicule. (255)
 3 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les
@@ -1032,11 +1056,15 @@ exclusivement pour l’activité foraine.(255)
 détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice d’une exonération s’appliquant depuis
 la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années
 suivantes. Le département des infrastructures (245) est chargé d’établir un récapitulatif annuel des actions
-engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève. (255)
+engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.(255)
 5 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la
 valeur fixée par arrêté du Conseil d’Etat.(255)
+Source SILGENEVE PUBLIC, 9
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 6 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat. (255)
 7 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être
+
 formulée par l’importateur, en fournissant les données nécessaires. (255)
 8 Sous l’égide du département des infrastructures (245), il est institué un groupe de travail chargé d’étudier la
 préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
@@ -1080,9 +1108,6 @@ Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un
 service de contrôle. La puissance fiscale est calculée selon la formule suivante : 1 kW = 1,36 CV. Lorsque la
-Source SILGENEVE PUBLIC, 10
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 puissance en kW n’est pas connue, la puissance déterminante est la puissance en chevaux fixée par le
 constructeur ou un service de contrôle.(136)
 2 L’imposition d’un bateau à moteur qui peut être muni de plusieurs moteurs de puissances différentes est
@@ -1094,6 +1119,9 @@ navigation dans les eaux suisses, du 8 novembre 1978.(218)
 5 Le poids déterminant est celui du bateau entièrement équipé et prêt à naviguer, muni des accessoires usuels.
 6 Lorsqu’un bateau peut être imposé selon plusieurs barèmes différents, le barème applicable est celui qui,
 dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
+Source SILGENEVE PUBLIC, 10
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 Art. 43(193) Non-paiement de l’impôt
 1 Le supplément pour frais de rappel d’impôt s’élève à 10 francs par bordereau.
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
@@ -1106,7 +1134,7 @@ Chapitre IV
 
 (125)
 
-[Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57](125)
+[Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
 
 Chapitre V
 
@@ -1148,9 +1176,6 @@ frais fixés par l’arrêté du Conseil d’Etat du 11 mars 1938, du 24 décemb
 13° règlement de la commission cantonale de recours en matière d’impôts cantonaux et communaux, du 19
 mars 1955;
 14° arrêté du 22 février 1929 : émolument pour recours en matière d’impôts écartés;
-Source SILGENEVE PUBLIC, 11
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 15° arrêté du 9 décembre 1933 (escompte de 2%);
 16° arrêté du 18 janvier 1938 (exemption de la taxe personnelle pour les institutions de bienfaisance);
 17° arrêté du 18 janvier 1938 (exemption de la taxe personnelle pour les chômeurs);
@@ -1163,6 +1188,9 @@ empruntent la voie publique et relatif à la perception d’une taxe annuelle, d
 22° arrêté fixant la taxe annuelle pour les voitures d’instructeur, du 21 avril 1950;
 23° règlement du 6 octobre 1958, exemptant les véhicules spéciaux d’infirmes de la taxe sur les véhicules à
 moteur;
+Source SILGENEVE PUBLIC, 11
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
 24° arrêté relatif à la perception d’un émolument administratif pour la délivrance de duplicata de reçus de
 taxe sur les chiens, du 22 août 1945;
 25° règlement du 15 février 1957, relatif à l’émolument et aux frais de publication concernant le remplacement
@@ -1208,6 +1236,17 @@ première partie (1-4, 4A-4B)
 21. n. : 2A; n.t. : 2/5
 22. n.t. : 12/2
 23. n.t. : 52/1b
+24. n.t. : 22;
+a. : 18/1 in fine, 21 in fine, 23/1 phr. 2,
+55/1 in fine, 55/2
+25. n.t. : 2/4; a. : 2/5
+26. n. : chap. I de la deuxième partie,
+chap. II de la deuxième partie (12A-12C);
+n.t. : 13, 15/1
+27. n.t. : 24
+28. a. : 24
+29. n.t. : 5
+30. n.t. : 2/2
 
 Date
 d'adoption
@@ -1268,26 +1307,33 @@ vigueur
 17.12.1968
 14.03.1969
 01.04.1969
+22.04.1969
 
 01.01.1968
 01.01.1968
 24.12.1968
 20.03.1969
 10.04.1969
+29.04.1969
+
+05.12.1969
+12.12.1969
+
+01.01.1970
+01.01.1970
+
+16.01.1970
+23.06.1970
+09.10.1970
+17.11.1970
+
+01.01.1970
+04.07.1970
+01.01.1971
+01.01.1971
 Source SILGENEVE PUBLIC, 12
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-24. n.t. : 22;
-a. : 18/1 in fine, 21 in fine, 23/1 phr. 2,
-55/1 in fine, 55/2
-25. n.t. : 2/4; a. : 2/5
-26. n. : chap. I de la deuxième partie,
-chap. II de la deuxième partie (12A-12C);
-n.t. : 13, 15/1
-27. n.t. : 24
-28. a. : 24
-29. n.t. : 5
-30. n.t. : 2/2
 31. n.t. : 12/2
 32. n.t. : 55
 33. n. : 2/5
@@ -1332,30 +1378,23 @@ a. : 12A/13
 64. n. : 25A-25B;
 n.t. : troisième partie,
 chap. I de la troisième partie, 14/1a,
+chap. III de la troisième partie, 25;
+a. : 13A
+65. n.t. : 11B-11C
+66. n.t. : 2/2
+67. n.t. : 5A
+68. n. : 25C; n.t. : 25/2, 25A
+69. n. : 5B;
+n.t. : chap. II de la première partie,
+5A (note);
+a. : chap. IIA de la première partie
+70. n. : 25A/2-4; a. : 25C
 
-22.04.1969
-
-29.04.1969
-
-05.12.1969
-12.12.1969
-
-01.01.1970
-01.01.1970
-
-16.01.1970
-23.06.1970
-09.10.1970
-17.11.1970
 23.02.1971
 01.06.1971
 18.08.1971
 16.11.1971
 
-01.01.1970
-04.07.1970
-01.01.1971
-01.01.1971
 01.01.1971
 21.06.1971
 26.08.1971
@@ -1427,20 +1466,24 @@ chap. I de la troisième partie, 14/1a,
 01.01.1978
 01.01.1979
 
+13.09.1978
+25.10.1978
+22.11.1978
+07.02.1979
+23.05.1979
+
+01.01.1979
+01.01.1979
+01.01.1979
+01.01.1979
+01.01.1979
+
+04.07.1979
+
+12.07.1979
 Source SILGENEVE PUBLIC, 13
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-chap. III de la troisième partie, 25;
-a. : 13A
-65. n.t. : 11B-11C
-66. n.t. : 2/2
-67. n.t. : 5A
-68. n. : 25C; n.t. : 25/2, 25A
-69. n. : 5B;
-n.t. : chap. II de la première partie,
-5A (note);
-a. : chap. IIA de la première partie
-70. n. : 25A/2-4; a. : 25C
 71. a. : chap. V de la première partie, 11
 72. n.t. : 11B-11C
 73. n.t. : 5A
@@ -1485,20 +1528,17 @@ n.t. : 11C, 12
 107. n.t. : 12A/1 (n° : 163)
 108. n. : 13A;
 n.t. : 12A/1 (n° : 3, 5, 7-8, 12-13, 17-19,
+21-25, 27, 30, 37-38, 40, 44-45, 50, 52,
+58, 62, 63a-b, 64, 67-68, 70-71, 76, 7879, 81, 85-86, 127), 12A/2-5, 13;
+a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60,
+63c, 74-75, 77, 97, 106, 118, 141, 161,
+166), 12A/6-12, 12B-12C
+109. a. : 11
+110. n. : 5C
+111. n.t. : 5A
+112. n. : 9E; n.t. : 9D
+113. n.t. : 2/2
 
-13.09.1978
-25.10.1978
-22.11.1978
-07.02.1979
-23.05.1979
-
-01.01.1979
-01.01.1979
-01.01.1979
-01.01.1979
-01.01.1979
-
-04.07.1979
 08.08.1979
 05.09.1979
 21.11.1979
@@ -1520,7 +1560,6 @@ n.t. : 12A/1 (n° : 3, 5, 7-8, 12-13, 17-19,
 08.06.1983
 17.08.1983
 
-12.07.1979
 18.08.1979
 01.01.1980
 01.01.1980
@@ -1585,19 +1624,21 @@ n.t. : 12A/1 (n° : 3, 5, 7-8, 12-13, 17-19,
 01.01.1986
 01.01.1985
 01.01.1986
+
+21.05.1986
+09.07.1986
+06.10.1986
+05.11.1986
+05.11.1986
+
+01.01.1986
+17.07.1986
+01.01.1987
+13.11.1986
+01.01.1987
 Source SILGENEVE PUBLIC, 14
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-21-25, 27, 30, 37-38, 40, 44-45, 50, 52,
-58, 62, 63a-b, 64, 67-68, 70-71, 76, 7879, 81, 85-86, 127), 12A/2-5, 13;
-a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60,
-63c, 74-75, 77, 97, 106, 118, 141, 161,
-166), 12A/6-12, 12B-12C
-109. a. : 11
-110. n. : 5C
-111. n.t. : 5A
-112. n. : 9E; n.t. : 9D
-113. n.t. : 2/2
 114. n. : 12A/1 (n° : 49, 97);
 n.t. : 12A/1 (n° : 44, 63, 89-91, 93-94,
 96, 98-100, 103-104, 109, 112-113,
@@ -1641,19 +1682,18 @@ a. : 12A/1 (n° : 1c-d, 84, 133, 134c)
 140. n.t. : 2/2
 141. n. : 11;
 n.t. : chap. V de la première partie
+142. n. : 12A/1 (n° : 77);
+n.t. : 12A/1 (n° : 3-9, 12-14, 22-25, 27,
+29-30, 37-38, 40, 44, 49, 52, 58-59, 6263, 66, 70-71, 76, 78-79, 85);
+a. : 12A/1 (n° : 19, 21)
+143. n.t. : 11C, 12
+144. n.t. : 11
+145. n.t. : 2/2
+146. n.t. : 5A
+147. n.t. : 12A/1 (n° : 89-100, 102-104, 110111, 114-115, 117, 119-120, 122-127,
 
-21.05.1986
-09.07.1986
-06.10.1986
-05.11.1986
-05.11.1986
 08.12.1986
 
-01.01.1986
-17.07.1986
-01.01.1987
-13.11.1986
-01.01.1987
 01.01.1987
 
 14.01.1987
@@ -1720,18 +1760,25 @@ n.t. : chap. V de la première partie
 01.01.1990
 01.01.1990
 
+27.11.1989
+
+01.01.1990
+
+05.09.1990
+31.10.1990
+31.10.1990
+21.11.1990
+03.12.1990
+
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+
 Source SILGENEVE PUBLIC, 15
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-142. n. : 12A/1 (n° : 77);
-n.t. : 12A/1 (n° : 3-9, 12-14, 22-25, 27,
-29-30, 37-38, 40, 44, 49, 52, 58-59, 6263, 66, 70-71, 76, 78-79, 85);
-a. : 12A/1 (n° : 19, 21)
-143. n.t. : 11C, 12
-144. n.t. : 11
-145. n.t. : 2/2
-146. n.t. : 5A
-147. n.t. : 12A/1 (n° : 89-100, 102-104, 110111, 114-115, 117, 119-120, 122-127,
 129-131, 134, 138-140, 146-147, 151,
 153, 163, 165, 168)
 148. n. : 41/4; n.t. : 36A
@@ -1775,22 +1822,15 @@ n.t. : 12A/1 (n° : 3-9, 12, 14, 23-25, 27,
 a. : chap. V de la première partie, 11
 174. n.t. : 11C, 12
 175. n.t. : 5A
-
-27.11.1989
-
-01.01.1990
-
-05.09.1990
-31.10.1990
-31.10.1990
-21.11.1990
-03.12.1990
-
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
+176. n.t. : 12A/1 (n° : 1a-c, 2, 10, 11a-d, 1518, 20, 22, 28, 31a-c, 32, 34, 39, 42-43,
+45-47, 50, 53, 55, 61, 65, 68a-b, 69, 7273, 80-83, 85)
+177. n.t. : 12A/1 (n° : 11d, 15b)
+178. n.t. : 11C, 12
+179. n.t. : 5A
+180. n.t. : 12A/1 (n° : 86-87, 100, 103-105,
+107-110, 112, 130, 143-148, 150,
+155-156, 159-160, 162, 164, 169)
+181. n.t. : 11C, 12
 
 10.12.1990
 16.09.1991
@@ -1862,21 +1902,28 @@ a. : chap. V de la première partie, 11
 
 18.09.1995
 25.09.1995
+08.11.1995
 
 01.01.1996
 01.01.1996
+01.01.1996
+
+14.02.1996
+30.10.1996
+18.12.1996
+18.12.1996
+
+01.01.1996
+01.01.1997
+01.01.1997
+01.01.1997
+
+22.10.1997
+
+01.01.1998
 Source SILGENEVE PUBLIC, 16
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-176. n.t. : 12A/1 (n° : 1a-c, 2, 10, 11a-d, 1518, 20, 22, 28, 31a-c, 32, 34, 39, 42-43,
-45-47, 50, 53, 55, 61, 65, 68a-b, 69, 7273, 80-83, 85)
-177. n.t. : 12A/1 (n° : 11d, 15b)
-178. n.t. : 11C, 12
-179. n.t. : 5A
-180. n.t. : 12A/1 (n° : 86-87, 100, 103-105,
-107-110, 112, 130, 143-148, 150,
-155-156, 159-160, 162, 164, 169)
-181. n.t. : 11C, 12
 182. n.t. : 5A
 183. n.t. : 12A/1 (n° : 3-9, 11-15, 23-25, 2730, 37-38, 40, 44, 49, 51-52, 58-59, 6264, 66-67, 70-71, 76-79, 85)
 184. n.t. : 11C, 12
@@ -1917,26 +1964,22 @@ a. : 12A/1 (n° : 1b)
 206. n.t. : 11C, 12
 207. n.t. : 12A/1 (n° : 11c, 12, 15, 23-25,
 27a, 29, 37, 40, 49, 51, 52, 58, 62, 66,
+70, 71, 76);
+a. : 12A/1 (n° : 27b)
+208. n.t. : rectification selon 7C/1, B 2 05
+(30, 32, 40, 41, 44, 45, 45A)
+209. n.t. : 11C, 12
+210. n.t. : 12A/1 (n° : 28, 93, 94, 96, 98,
+101, 102, 111, 113, 115, 117, 119, 120,
+123, 124, 125, 126, 127, 131a, 135,
+143, 153, 154)
+211. n. : 27A, 28A, (d. : 29A >> 29B) 29A;
+n.t. : 28, 29
+212. n.t. : 11C, 12
 
-08.11.1995
-
-01.01.1996
-
-14.02.1996
-30.10.1996
-18.12.1996
-18.12.1996
-
-01.01.1996
-01.01.1997
-01.01.1997
-01.01.1997
-
-22.10.1997
 12.11.1997
 08.12.1997
 
-01.01.1998
 01.01.1998
 01.01.1998
 
@@ -2010,21 +2053,26 @@ a. : 12A/1 (n° : 1b)
 01.01.2006
 01.01.2006
 
+28.02.2006
+
+28.02.2006
+
+29.11.2006
+20.12.2006
+
+01.01.2007
+01.01.2007
+
+05.09.2007
+
+01.01.2008
+
+21.11.2007
+
+01.01.2008
 Source SILGENEVE PUBLIC, 17
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-70, 71, 76);
-a. : 12A/1 (n° : 27b)
-208. n.t. : rectification selon 7C/1, B 2 05
-(30, 32, 40, 41, 44, 45, 45A)
-209. n.t. : 11C, 12
-210. n.t. : 12A/1 (n° : 28, 93, 94, 96, 98,
-101, 102, 111, 113, 115, 117, 119, 120,
-123, 124, 125, 126, 127, 131a, 135,
-143, 153, 154)
-211. n. : 27A, 28A, (d. : 29A >> 29B) 29A;
-n.t. : 28, 29
-212. n.t. : 11C, 12
 213. n. : 13 (note);
 n.t. : 12A/1 (n° : 3, 5, 7, 8, 9, 11b, 12a,
 14, 15, 16, 31a, 31b, 34, 42, 44, 47,
@@ -2071,25 +2119,21 @@ n.t. : 12A/1 (n° : 86, 87, 89, 90, 91, 93,
 169);
 a. : 12A/1 (n° : 123, 126, 136c)
 226. n.t. : 11C, 12
+227. n.t. : 12A/1 (n° : 3, 7, 17, 40, 42, 46,
+52, 66a, 80)
+228. n.t. : 28, 29, 29A; a. : 27A, 28A
+229. n.t. : rectification selon 7C/1, B 2 05
+(30, 32/1, 32/3, 32/7, 40)
+230. n.t. : Remplacement de « service de
+protection de l’air » par « service de
+l’air, du bruit et des rayonnements non
+ionisants » : 32/7c
+231. n.t. : 11C, 12
+232. n.t. : 12A/1 (n° : 53, 55, 87, 89, 90, 94,
+98, 102, 105, 108, 122, 136a, 136b,
 
-28.02.2006
-
-28.02.2006
-
-29.11.2006
-20.12.2006
-
-01.01.2007
-01.01.2007
-
-05.09.2007
-
-01.01.2008
-
-21.11.2007
 17.12.2007
 
-01.01.2008
 01.01.2008
 
 11.11.2008
@@ -2131,24 +2175,30 @@ a. : 12A/1 (n° : 123, 126, 136c)
 01.01.2011
 
 16.11.2011
+21.12.2011
 
 01.01.2012
+01.01.2012
+
+30.05.2012
+03.09.2012
+
+01.01.2012
+03.09.2012
+
+07.11.2012
+
+14.11.2012
+
+28.11.2012
+19.12.2012
+
+01.01.2013
+01.01.2013
 
 Source SILGENEVE PUBLIC, 18
 
 rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-227. n.t. : 12A/1 (n° : 3, 7, 17, 40, 42, 46,
-52, 66a, 80)
-228. n.t. : 28, 29, 29A; a. : 27A, 28A
-229. n.t. : rectification selon 7C/1, B 2 05
-(30, 32/1, 32/3, 32/7, 40)
-230. n.t. : Remplacement de « service de
-protection de l’air » par « service de
-l’air, du bruit et des rayonnements non
-ionisants » : 32/7c
-231. n.t. : 11C, 12
-232. n.t. : 12A/1 (n° : 53, 55, 87, 89, 90, 94,
-98, 102, 105, 108, 122, 136a, 136b,
 138, 145, 147, 148, 162, 163, 165);
 a. : 12A/1 (n° : 119)
 233. n.t. : rectification selon 7C/1, B 2 05
@@ -2195,26 +2245,16 @@ n.t. : 12B/1 (n° : 1, 8, 10, 11, 16, 29, 38,
 39, 44, 45, 47, 51, 53, 59, 61, 64, 68,
 69, 85, 150)
 252. n.t. : 11C, 12
-
-21.12.2011
-
-01.01.2012
-
-30.05.2012
-03.09.2012
-
-01.01.2012
-03.09.2012
-
-07.11.2012
-
-14.11.2012
-
-28.11.2012
-19.12.2012
-
-01.01.2013
-01.01.2013
+253. n.t. : 12B/1 (n° : 81, 95, 99, 104, 110,
+115, 117, 124, 125, 139, 146, 153, 154,
+160, 164);
+a. : 12B/1 (n° : 120)
+254. n.t. : 11C, 12
+255. n. : (d. : 32/2-7 >> 32/3-8) 32/2
+256. n.t. : 11C, 12
+257. n.t. : 12B/1 (n° : 86, 93, 96, 100, 111,
+113, 134, 135, 140, 151, 155, 156, 157,
+159, 169)
 
 04.03.2013
 
@@ -2277,24 +2317,9 @@ n.t. : 12B/1 (n° : 1, 8, 10, 11, 16, 29, 38,
 01.01.2020
 
 25.11.2020
-
-01.01.2021
-Source SILGENEVE PUBLIC, 19
-
-rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
-253. n.t. : 12B/1 (n° : 81, 95, 99, 104, 110,
-115, 117, 124, 125, 139, 146, 153, 154,
-160, 164);
-a. : 12B/1 (n° : 120)
-254. n.t. : 11C, 12
-255. n. : (d. : 32/2-7 >> 32/3-8) 32/2
-256. n.t. : 11C, 12
-257. n.t. : 12B/1 (n° : 86, 93, 96, 100, 111,
-113, 134, 135, 140, 151, 155, 156, 157,
-159, 169)
-
 16.12.2020
 
+01.01.2021
 01.01.2021
 
 10.11.2021
@@ -2306,5 +2331,16 @@ a. : 12B/1 (n° : 120)
 01.11.2022
 01.01.2023
 01.01.2023
+
+Source SILGENEVE PUBLIC, 19
+
+rsGE D 3 05.04: Règlement d’application de diverses dispositions de la loi générale sur les ...
+258. n.t. : cons.;
+a. : 1re partie, chap. IV de la 1re partie,
+10
+
+15.02.2023
+
+18.02.2023
 
 Source SILGENEVE PUBLIC, 20
