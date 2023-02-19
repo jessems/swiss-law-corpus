@@ -1,211 +1,91 @@
 ---
 jurisdiction: "BS"
 number: "BeE 390.880"
-title: "Ordnung über das Bestattungs- und Friedhofwesen in der Gemeinde Bettingen"
+title: "Ordnung über die Bestattungen in der Gemeinde Bettingen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/223238/de"
+version: "2023-02-20"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20390.880/versions/5835/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5095"
-format: "pdf"
+format: "lexwork"
 ---
 
 BeE 390.880
 
-Friedhofordnung
+Ordnung über die Bestattungen in der Gemeinde Bettingen
 
-Ordnung über das Bestattungs- und Friedhofwesen in der Gemeinde
-Bettingen
-Vom 11. Dezember 1984 (Stand 1. Juli 2008)
+(Bestattungsordnung)
+
+Vom 13. Dezember 2022 (Stand 20. Februar 2023)
+
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
-gestützt auf den Vertrag zwischen dem Kanton Basel-Stadt einerseits und der Einwohnergemeinde
-Bettingen anderseits betreffend den Gottesacker Bettingen vom 16. März / 12. April 1983 1), auf Antrag des Gemeinderates, beschliesst folgende Ordnung über das Bestattungs- und Friedhofwesen in der
-Gemeinde Bettingen:
 
-I. Zuständigkeit
-§ 1
-Der Gemeinderat ist zuständig für Betrieb und Unterhalt des Gottesackers Bettingen. Er übt die un mittelbare Aufsicht über die Gestaltung und die ästhetischen Belange des Friedhofes aus und erlässt
-die nötigen Ausführungsbestimmungen.
-2
-Die kantonalen Institutionen (Sanitätsdepartement 2), Friedhofamt, Zivilstandsamt) sind zuständig für
-das gesamte Bestattungswesen gemäss der kantonalen Gesetzgebung.
-1
+gestützt auf § 8 Abs. 2 des Bestattungsgesetzes (BestG) vom 11. März 2020 [^1] und den Vertrag zwischen dem Kanton Basel-Stadt einerseits und der Einwohnergemeinde Bettingen anderseits betreffend den Gottesacker Bettingen vom 1./13. Februar 2012 [^2],
 
-II. Anmeldung der Todesfälle
-§ 2
-Jeder Todesfall ist unverzüglich dem kantonalen Zivilstandsamt zu melden unter Vorlage der ärztli chen Todesbescheinigung und von Ausweispapieren des Verstorbenen (Familienbüchlein, Niederlassungsbewilligung oder Aufenthaltsbewilligung).
-1
+beschliesst:
 
-III. Bestattungsarten und Beisetzungsstätten
-§ 3
-1
+###### § 1 Anwendbare Vorschriften und zuständige Behörde
 
-Bestattungsarten
+<sup>1</sup> Soweit die vorliegende Ordnung nichts Abweichendes bestimmt, richtet sich das Friedhofwesen nach den kantonalen Vorschriften.
 
-Als Bestattungsarten kommen auf dem Gottesacker Bettingen in Betracht:
-a)
-die Erdbestattung (Beisetzung der eingesargten Leiche in einem Erdgrab);
-b)
-die Feuerbestattung (Einäscherung der eingesargten Leiche und Beisetzung der in einer
-Urne verwahrten Asche in einem Urnengrab).
+<sup>2</sup> Der Gemeinderat ist für den Vollzug der Bestimmungen über das Friedhofwesen zuständig, soweit dieser nicht dem Kanton übertragen wurde.
 
-Ausnahmsweise kann die Gemeindepräsidentin oder der Gemeindepräsident die Beisetzung einer
-Urne ausserhalb des Friedhofs gestatten, wenn der Nachweis einer pietätvollen Ruhestätte erbracht
-wird. Ein entsprechendes Gesuch hat schriftlich, mit Begründung und Angaben zur vorgesehenen Ruhestätte zu erfolgen. 3)
-3
-Ausnahmsweise kann die Gemeindepräsidentin oder der Gemeindepräsident die Bewilligung erteilen,
-die Asche einer verstorbenen Person an einem geeigneten Ort in Bettingen zu verstreuen, soweit es
-ethisch verantwortbar ist und die Pietät gewahrt bleibt. Voraussetzung dafür ist, dass die verstorbene
-Person eine entsprechende, begründete letztwillige Verfügung hinterlassen hat oder dass die Angehörigen wichtige Gründe dafür glaubhaft machen können. Entsprechende Bewilligungen sind restriktiv zu
-erteilen. 4)
-2
+###### § 2 Bestattungsarten
 
-1)
-2)
-3)
-4)
+<sup>1</sup> Auf dem Friedhof Bettingen werden folgende Bestattungsarten durchgeführt:
 
-BeE 390.860.
-§1 Abs. 2: Jetzt Gesundheitsdepartement.
-§ 3 Abs. 2 beigefügt durch GVB vom 22. 4. 2008 (wirksam seit 1. 7. 2008).
-§ 3 Abs. 3 beigefügt durch GVB vom 22. 4. 2008 (wirksam seit 1. 7. 2008).
+- a) Erdbestattung: Sargbeisetzung im Reihengrab;
+- b) Feuerbestattung: Urnenbeisetzung im Reihengrab, im Gemeinschaftsgrab oder im naturnahen Bestattungsfeld.
 
-1
+###### § 3 Grabarten
 
-BeE 390.880
+<sup>1</sup> Auf dem Friedhof Bettingen bestehen folgende Grabarten:
 
-Friedhofordnung
+- a) Reihengräber für die Sargbeisetzung;
+- b) Reihengräber für die Urnenbeisetzung;
+- c) Gemeinschaftsgrab für die Urnenbeisetzung;
+- d) naturnahes Bestattungsfeld für die Urnenbeisetzung.
 
-Die Wahl der Bestattungsart kann dem kantonalen Bestattungsamt unter Beachtung von § 5 des
-kantonalen Bestattungsgesetzes mitgeteilt werden. 5)
-4
+###### § 4 Unentgeltliche Bestattung
 
-§ 4
-1
+<sup>1</sup> Anspruch auf unentgeltliche Bestattung auf dem Friedhof Bettingen hat:
 
-Beisetzungsstätten
+- a) wer im Zeitpunkt des Todes Wohnsitz in Bettingen hatte;
+- b) wer auf dem Gemeindegebiet verstorben ist;
+- c) wer das Bürgerrecht von Bettingen und im Kanton Basel-Stadt Wohnsitz hatte;
+- d) Eltern, die ihren Wohnsitz in Bettingen haben oder das Bürgerrecht von Bettingen und Wohnsitz im Kanton Basel-Stadt haben, für ihre totgeborenen oder fehlgeborenen Kinder nach Art. 9 und 9a der Zivilstandsverordnung vom 28. April 2004.
 
-Folgende Arten von Beisetzungsstätten werden abgegeben:
-a)
-Reihengräber für eingesargte Leichen;
-b)
-Reihenurnengräber für Urnen eingeäscherter Leichen.
+<sup>2</sup> Die unentgeltliche Bestattung umfasst die nach kantonalem Recht vorgesehenen Leistungen.
 
-Familienbeisetzungsstätten und Einzelgräber werden nicht abgegeben.
-Die Zuteilung der Beisetzungsstätten auf den einzelnen jeweils in Benützung stehenden Abteilungen
-des Gottesackers erfolgt durch den Gemeinderat.
-2
-3
+###### § 5 Entgeltliche Bestattung
 
-§ 5
+<sup>1</sup> Auf Gesuch der Angehörigen oder anderer nahestehender Personen kann auf dem Friedhof Bettingen bestattet werden:
 
-Benützungsdauer der Beisetzungsstätten
+- a) wer das Bürgerrecht von Bettingen und Wohnsitz ausserhalb des Kantons Basel-Stadt hatte;
+- b) wessen Angehörige Wohnsitz in Bettingen haben;
+- c) wer sonst eine besonders enge Beziehung zu Bettingen hatte.
 
-Das Recht zur Benützung einer Beisetzungsstätte erstreckt sich auf die Dauer eines Turnus von nor malerweise zwanzig Jahren.
-2
-Der Gemeinderat kann bei Raummangel, und wenn dagegen keine sanitarischen Bedenken bestehen,
-den zwanzigjährigen Turnus für den ganzen Gottesacker oder Teile desselben abkürzen. Die Abkürzung des Turnus gibt den Angehörigen keinen Anspruch auf Entschädigung.
-1
+<sup>2</sup> Über Gesuche entscheidet im Einzelfall der Gemeinderat.
 
-§ 6
+<sup>3</sup> Für Bestattungen nach Abs. 1 werden Gebühren erhoben. Diese richten sich nach dem Vertrag zwischen dem Kanton Basel-Stadt einerseits und der Einwohnergemeinde Bettingen anderseits betreffend den Gottesacker Bettingen vom 1./13. Februar 2012. Ergänzend richten sich die Gebühren nach der Verordnung über Gebühren im Bestattungswesen vom 14. Dezember 2004.
 
-Publikation der Räumung von Grabfeldern
+*Schlussbestimmung*
 
-Jede beabsichtigte Räumung des Gottesackers oder eines Teils desselben ist rechtzeitig zu publizie ren und den Angehörigen eine angemessene Frist zur Wegnahme der Grabdenkmäler, Pflanzen usw.
-zu setzen.
-2
-Nach Ablauf dieser Frist ist die Gemeinde befugt, die Beisetzungsstätten abräumen zu lassen und
-über die nicht weggenommenen Grabdenkmäler, Pflanzen usw. zu verfügen.
-1
+Diese Ordnung ist zu publizieren; sie bedarf der Genehmigung durch den Regierungsrat des Kantons Basel-Stadt und tritt am fünften Tag nach der Publikation der Genehmigung in Kraft. [^3]Auf den gleichen Zeitpunkt wird die Ordnung über das Bestattungs- und Friedhofswesen in der Gemeinde Bettingen vom 11. Dezember 1984 aufgehoben.
 
-§ 7
+KB 28.12.2022
 
-Denkmäler und Ausschmückung der Beisetzungsstätten
+# Änderungstabelle - Nach Beschluss
 
-Zur Aufstellung von Denkmälern auf den Beisetzungsstätten bedarf es einer Bewilligung des
-Gemeinderates. Der Bewilligungsbehörde ist mit dem Gesuch eine Zeichnung des aufzustellenden
-Denkmals mit Angabe seiner Masse und des zu verwendenden Materials vorzulegen. Die Erteilung
-dieser Bewilligung ist kostenlos.
-2
-Die Anpflanzung und der gärtnerische Unterhalt der Beisetzungsstätten sind Sache der Angehörigen.
-Die Gemeinde kann jedoch die Anpflanzung und den Unterhalt von Beisetzungsstätten auf Wunsch
-der Angehörigen gegen volle Entschädigung übernehmen.
-3
-Vernachlässigte Beisetzungsstätten können von der Gemeinde abgeräumt und angesät oder auf andere Weise bepflanzt werden.
-4
-Im Übrigen gelten für Form, Grösse und Material der Denkmäler sowie für die Anpflanzung und den
-gärtnerischen Unterhalt der Beisetzungsstätten die Bestimmungen der kantonalen Friedhofordnung
-vom 19. Februar 1980 6).
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.12.2022 | 20.02.2023 | Erlass | Erstfassung | KB 28.12.2022 |
 
-IV. Die Bestattung
-§ 8
-1
+# Änderungstabelle - Nach Artikel
 
-5)
-6)
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.12.2022 | 20.02.2023 | Erstfassung | KB 28.12.2022 |
 
-Unentgeltliche Bestattung
-
-Auf dem Gottesacker Bettingen werden unentgeltlich bestattet:
-a)
-Leichen und Aschenurnen aller im Gemeindegebiet verstorbenen Personen;
-b)
-Leichen und Aschenurnen aller im Gemeindegebiet wohnhaften Bürger, Niedergelassenen und Aufenthalter sowie deren mit ihnen in Hausgemeinschaft lebenden Angehörigen,
-auch wenn sie auswärts gestorben sind;
-§ 3 Abs. 4: Durch Einfügen der Abs. 2 und 3 durch GVB vom 22. 4. 2008 (wirksam seit 1. 7. 2008) wurde der bisherige Abs. 2 zu Abs. 4.
-§ 7 Abs. 4: Diese Ordnung ist aufgehoben. Massgebend ist jetzt die Friedhofordnung vom 18. 6. 2013 (SG 390.110).
-
-2
-
-BeE 390.880
-
-Friedhofordnung
-
-c)
-
-§ 9
-1
-
-Leichen und Aschenurnen vorübergehend ausserhalb des Gemeindegebietes wohnhaft
-gewesener auswärts verstorbener Gemeindebürger, deren Familie oder nächste Angehörige in der Gemeinde wohnen.
-Umfang der unentgeltlichen Bestattung
-
-Die unentgeltliche Bestattung umfasst die nach kantonalem Recht vorgesehenen Leistungen.
-
-§ 10
-
-Entgeltliche Bestattung
-
-1
-
-Gegen die in § 11 festgesetzten Gebühren werden bestattet:
-a)
-Leichen und Aschenurnen auswärts wohnhaft gewesener Bettinger Bürger;
-b)
-auswärts Verstorbene, die in einer engen Beziehung zur Gemeinde gestanden haben; hierüber entscheidet im Einzelfall der Gemeinderat.
-
-2
-
-Vorbehalten bleibt die Zustimmung des Sanitätsdepartementes 7).
-
-§ 11 8)
-
-Gebühren für die Bestattung Auswärtiger
-
-Der Gemeinderat Bettingen regelt die Gebühren für die Bestattung Auswärtiger in einem separaten
-Reglement. Grundsätzlich sind diese Gebühren kostendeckend auszugestalten.
-1
-
-V. Inkrafttreten
-§ 12
-Diese Ordnung wird nach der Genehmigung durch die Gemeindeversammlung sofort wirksam; sie ist
-zu publizieren.
-1
-
-7)
-8)
-
-§ 10 Abs. 2: Jetzt Gesundheitsdepartement.
-§ 11 in der Fassung des GVB vom 22. 4. 2008 (wirksam seit 1. 7. 2008).
-
-3
+[^1]: SG 390.100.
+[^2]: BeE 390.860.
+[^3]: Vom Regierungsrat genehmigt am: 24. Januar 2023.
