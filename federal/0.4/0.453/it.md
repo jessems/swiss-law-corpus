@@ -4,8 +4,8 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Convenzione del 3 marzo 1973 sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (con All. 1-4)"
 lang: "it"
-version: "2020-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20200225/it/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20200225-it-xml-2.xml"
+version: "2023-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20230223/it/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20230223-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 9 luglio 1974
 
 Entrata in vigore per la Svizzera il 1° luglio 1975
 
-(Stato 25 febbraio 2020)
+(Stato 23 febbraio 2023)
 
 Gli Stati contraenti
 
@@ -453,21 +453,1948 @@ Fatto a Washington il tre marzo millenovecentosettantatre.
 
 Allegati I–III
 
-Spiegazioni1.Le specie figuranti nei presenti Allegati sono indicate:a. con il nome della specie; oppureb. con l’insieme delle specie di un grado tassonomico superiore o di una parte designata del detto grado.2.L’abbreviazione «spp.» serve per designare tutte le specie di un grado tassonomico superiore.3.Gli altri riferimenti ai gradi tassonomici superiori alle specie sono dati unicamente a titolo informativo o per fini di classificazione.4.Le abbreviazioni seguenti sono utilizzate per i gradi tassonomici vegetali inferiori alla specie:a. «ssp.» serve per designare una sottospecie;b. «var(s).» serve per designare una (o più) varietà.5.L’abbreviazione «p.e.» serve per designare le specie verosimilmente estinte.6.Conformemente alle disposizioni dell’articolo I paragrafo b) capoverso (iii) della Convenzione, il segno (#) seguito da un numero posto dopo il nome di una specie o del grado tassonomico superiore di cui all’Allegato II serve a designare, come indicato qui di seguito, le parti o i prodotti di detta specie o di detto grado tassonomico superiore rientranti nel campo d’applicazione della Convenzione:#1 designa tutte le parti e i prodotti, esclusi:a) i semi, le spore e i pollini (masse polliniche comprese),b) le colture di piantine o di tessuti *in vitro*, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili,c) i fiori recisi di piante riprodotte artificialmente, ed) i frutti, loro parti o prodotti, di piante del genere *Vanilla* riprodotte artificialmente;#2 designa tutte le parti e i prodotti, esclusi:a) i semi e i pollini, nonchéb) i prodotti finiti e imballati, pronti per la vendita al dettaglio;#3 designa radici intere o tranciate e parti di radici, eccetto le parti lavorate e i prodotti lavorati derivati come polveri, pillole, estratti, tonici, infusioni e merce confezionata;#4 designa tutte le parti e i prodotti, esclusi: a) i semi (compresi i baccelli dei semi di Orchideaceae), le spore e i pollini (masse polliniche comprese); questa eccezione non vale per i semi di Cactaceae spp. esportati dal Messico e per i semi di *Beccariophoenix madagascariensis* e di *Dypsis decaryi* esportati dal Madagascar,b) le piantine o le colture di tessuti *in vitro*, in terreni solidi o liquidi, trasportate in contenitori sterili,c) i fiori recisi di piante riprodotte artificialmente,d) i frutti, nonché loro parti e prodotti, di piante del genere *Vanilla* (Orchidaceae) riprodotte naturalmente o artificialmente e della famiglia delle Cactaceae,e) i fusti, i fiori nonché loro parti e prodotti di piante riprodotte naturalmente o artificialmente del genere *Opuntia*, sottogenere *Opuntia*e *S**e**lenicereus* (Cactaceae), ef) prodotti finiti di *Aloe ferox* ed *Euphorbia antisyphilitica* che sono imballati e pronti a essere spediti per la vendita al dettaglio;#5 designa i tronchi, il legname segato e i fogli da impiallacciatura;#6 designa i tronchi, il legname segato, i fogli da impiallacciatura e il compensato;#7 designa i tronchi, i trucioli, le polveri e gli estratti;#8 designa tutte le parti sotterranee (radici e rizomi) intere, parziali e polverizzate;#9 designa tutte le parti e i prodotti, eccetto quelli recanti l’etichetta *«Produced from Hoodia spp. material obtained through controlled harv**e**sting and production under the terms of an agreement with the rele**vant CITES Management Authority of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]»* [prodotto con materiale derivato da Hoodia spp. ottenuto mediante raccolta e produzione controllate in virtù di un accordo stipulato con la competente autorità d’esecuzione della CITES di [Botswana in base all’accordo n. BW/xxxxxx] [Namibia in base all’accordo n. NA/xxxxxx] [Sudafrica in base all’accordo n. ZA/xxxxxx];#10 designa i tronchi, il legname segato e i fogli da impiallacciatura, inclusi i prodotti in legno non finiti destinati alla fabbricazione di archetti per strumenti ad arco;#11 designa i tronchi, il legname segato, i fogli da impiallacciatura, il compensato, le polveri e gli estratti; i prodotti finiti elaborati a partire da tali estratti, compresi i profumi, non sono interessati da questa annotazione;#12 designa tronchi, legname segato, fogli da impiallacciatura, compensato ed eterici estratti. I prodotti finiti che contengono tali estratti, compresi i profumi, sono esclusi da questa annotazione;#13 designa la polpa (nota anche come «endosperma» o «copra») e tutti i prodotti che ne sono derivati;#14 designare parti e prodotti, esclusi:a) semi e pollini,b) colture di piantine o di tessuti in vitro, in mezzi solidi o liquidi, trasportate in contenitori sterili,c) frutti,d) foglie,e) polveri esauste di legno di agar, compresa la polvere compressa in tutte le sue forme, ef) prodotti finiti imballati e pronti per la vendita al dettaglio; questa deroga non riguarda trucioli di legno, perle, rosari e articoli intagliati.#15 designa tutte le parti e i prodotti derivati, eccetto: a) foglie, fiori, polline, frutti e semi, b) prodotti di legno finiti delle specie di legno elencate fino a un peso massimo di 10kg per spedizione,c) strumenti musicali finiti, parti e accessori finiti di strumenti musicali,d) parti e prodotti derivati di *Dalbergia cochinchinensis* considerati nell’annotazione #4, e) parti e prodotti derivati di *Dalbergia* spp. originari e esportati dal Messico, considerati nell’annotazione #6; #16 designa semi, frutti e oli.#17 designa i tronchi, il legname segato, i fogli da impiallacciatura, il compensato e il legno lavorato[^6];7.Le specie e i gradi tassonomici superiori di FLORA di cui all’Allegato I non sono provvisti di alcuna annotazione indicante che i relativi ibridi sottostanno alle disposizioni dell’Articolo III della Convenzione. Gli ibridi riprodotti artificialmente da una o più specie o da uno o più gradi tassonomici menzionati possono pertanto essere commercializzati con un documento certificante la riproduzione artificiale. Inoltre, i semi e i pollini (masse polliniche comprese), nonché i fiori recisi, le colture di piantine o di tessuti *in vitro* di questi ibridi, in mezzi solidi o liquidi e trasportati in contenitori sterili, non sottostanno alle disposizioni della Convenzione.8.Riserve della Svizzera:La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche minacciate di estinzione iscritte negli Allegati II e III:a) Riserve relative all’Allegato IIFAUNA*in vigore dal*AvesPSITTACIFORMESCacatuidaeEolophus roseicapillus06.06.1981PsittacidaeAgapornis spp.06.06.1981Amazona aestiva06.06.1981Myiopsitta monachus06.06.1981ReptiliaSAURIALacertidaePodarcis lilfordi22.10.1987Podarcis pityusensis22.10.1987FLORAAPOCYNACEAEHoodia spp.12.01.2005tutte le parti e tutti i prodotti ad eccezione di quelli recanti un’etichetta menzionante «Produced from *Ho**o**dia* spp. material obtained through controlled harvesting and production in collaboration under the terms of an agreement with the relevant CITES Management Authoritiy of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]». Prodotto a partire da esemplari di *Hoodia* spp. prelevati e prodotti in modo controllato nel rispetto di un accordo con l’organo di gestione CITES interessato [del Botswana secondo l’accordo n. BW/xxxxxx], [della Namibia secondo l’accordo n. NA/xxxxxx] o [del Sudafrica secondo l’accordo n. ZA/xxxxxx].ASPARAGACEAE*Beaucarnea* spp.02.01.2017b) Riserve relative all’Allegato IIIFAUNA*in vigore dal*MammaliaCARNIVORACanidaeCanis aureus21.03.1989Vulpes vulpes griffithi21.03.1989Vulpes vulpes montana21.03.1989Vulpes vulpes pusilla21.03.1989MustelidaeMartes foina intermedia21.03.1989Mustela altaica21.03.1989Mustela erminea ferghanae21.03.1989Mustela kathiah21.03.1989Mustela sibirica21.03.1989Allegato IAllegato IIAllegato IIIFaunaChordataMammaliaArtiodactylaAntilocapridaeAntilocapra americana(soltanto le popolazioni del Messico)BovidaeAddax nasomaculatusAmmotragus lerviaAntilope cervicapra (Nepal, Pakistan)Boselaphus tragocamelus (Pakistan)Bos gaurus[^7]Bos mutus[^8]Bos sauveliBubalus arnee[^9] (Nepal)Bubalus depressicornisBubalus mindorensisBubalus quarlesiBudorcas taxicolorCapra caucasicaStambecco del CaucasoCapra falconeriCapra hircus aegagrus[^10] (Pakistan)Capra sibirica (Pakistan)Capricornis milneedwardsiiCapricornis rubidusCapricornis sumatraensisCapricornis tharCephalophus brookeiCephalophus dorsalisCephalophus jentinkiCephalophus ogilbyiCephalophus silvicultorCephalophus zebraDamaliscus pygargus pygargusGazella benettii (Pakistan)Gazella cuvieriGazella dorcas (Algeria, Tunisia)Gazella leptocerosHippotragus niger varianiKobus lecheNaemorhedus baileyiNaemorhedus caudatusNaemorhedus goralNaemorhedus griseusNanger damaOryx dammahOryx leucoryxOvis ammonOvis arabicaOvis bochariensisOvis canadensis(soltanto la popolazione del Messico)Ovis colliumOvis cyclocerosOvis darwiniOvis gmelini(soltanto la popolazione di Cipro)Ovis hodgsoniiOvis jubataOvis kareliniOvis nigrimontanaOvis poliiOvis punjabiensisOvis severtzoviOvis vigneiPantholops hodgsoniiPhilantomba monticolaPseudois nayaur (Pakistan)Pseudoryx nghetinhensisRupicapra pyrenaica ornataCamoscio d’AbruzzoSaiga borealis[^11]Saiga tatarica[^12]Tetracerus quadricornis (Nepal)CamelidaeLama guanicoeVicugna vicugna(escluse le popolazioni di: Argentina [le popolazioni delle province di Jujuy, Catamarca e Salta, e le popolazioni in semi-cattività delle province di Jujuy, Salta, Catamarca, La Rioja e San Juan]; Bolivia [l’intera popolazione]; Cile [popolazioni delle regioni di Tarapacá, Arica e Parinacota]; Ecuador [l’intera popolazione] e Perù <br>[l’intera popolazione])VigognaVicugna vicugna[^13](soltanto le popolazioni di: Argentina [le popolazioni delle province di Jujuy, Catamarca e Salta, e le popolazioni in semi-cattività delle province di Jujuy, Salta, Catamarca, La Rioja e San Juan]; Bolivia [l’intera popolazione]; Cile [popolazioni delle regioni di Tarapacá, Arica e Parinacota]; Ecuador [l’intera popolazione] e Perù [l’intera popolazione]; le altre popolazioni sono incluse nell’allegato I)VigognaCervidaeAxis calamianensisAxis kuhliiAxis porcinus (Pakistan)(ad eccezione delle sottospecie elencate nell’allegato I)Axis porcinus annamiticusBlastocerus dichotomusCervus elaphus bactrianusCervus elaphus barbarus (Algeria, Tunisia)Cervus elaphus hangluDama dama mesopotamicaHippocamelus spp.Mazama temama cerasina (Guatemala)Muntiacus crinifronsMuntiacus vuquangensisOdocoileus virginianus mayensis (Guatemala)Ozotoceros bezoarticusPudu mephistophilesPudu pudaRucervus duvauceliiRucervus eldiiGiraffidae (giraffe)Giraffa camelopardalis HippopotamidaeHexaprotodon liberiensisHippopotamus amphibiusMoschidaeMoschus spp.(soltanto le popolazioni di Afghanistan, Bhutan, India, Myanmar, Nepal e Pakistan)Moschus spp.(escluse le popolazioni di Afghanistan, Bhutan, India, Myanmar, Nepal e Pakistan)SuidaeBabyrousa babyrussaBabyrousa bolabatuensisBabyrousa celebensisBabyrousa togeanensisSus salvaniusTayassuidaeTayassuidae[^14]Catagonus wagneriCarnivoraAiluridaeAilurus fulgensCanidaeCanis aureus (India)Canis lupus(soltanto le popolazioni di Bhutan, India, Nepal e Pakistan; esclusi la forma addomesticata e il dingo, denominati*Canis lupus familiaris* e *Canis lupus dingo*)LupoCanis lupus(escluse le popolazioni di Bhutan, India, Nepal e Pakistan; esclusi la forma addomesticata e il dingo, denominati*Canis lupus familiaris* e *Canis lupus dingo*)Cerdocyon thousChrysocyon brachyurusCuon alpinusLycalopex culpaeusLycalopex fulvipesLycalopex griseusLycalopex gymnocercusSpeothos venaticusVulpes bengalensis (India)Vulpes canaVulpes vulpes griffithi (India)Vulpes vulpes montana (India)Vulpes vulpes pusilla (India)Vulpes zerdaEupleridae Cryptoprocta feroxEupleres goudotiiFossa fossanaFelidae Felidae [^15](ad eccezione delle specie elencate nell’allegato I)Acinonyx jubatus[^16]Caracal caracal(soltanto la popolazione dell’Asia)Catopuma temminckiiFelis nigripesHerpailurus yagouaroundi(soltanto le popolazioni dell’America centrale e settentrionale)Leopardus geoffroyiLeopardus guttulusLeopardus jacobitaLeopardus pardalisLeopardus tigrinusLeopardus wiediiLynx pardinusNeofelis diardiNeofelis nebulosaPanthera leo[^17](popolazione africane)Panthera leo (Soltanto le populazioni del India)Panthera oncaPanthera pardusPanthera tigrisPanthera unicaPardofelis marmorataPrionailurus bengalensis bengalensis(soltanto le popolazioni di Bangladesh, India e Thailandia)Prionailurus planicepsPrionailurus rubiginosus(soltanto le popolazioni dell’India)Puma concolor (soltanto le popolazioni delCosta Rica e Panama)Herpestidae Herpestes edwardsi (India, Pakistan)Herpestes fuscus (India)Herpestes javanicus (Pakistan)Herpestes javanicus auropunctatus (India)Herpestes smithii (India)Herpestes urva (India)Herpestes vitticollis (India)Hyaenidae Hyaena hyaena (Pakistan)Proteles cristata (Botswana)Mephitidae Conepatus humboldtiiMustelidae Lutrinae Lutrinae Aonyx capensis microdon(soltanto le popolazioni di Camerun e Nigeria)Aonyx cinereaEnhydra lutris nereisLontra felinaLontra longicaudisLontra provocaxLutra lutraLutra nipponLutrogale perspicillataPteronura brasiliensisMustelinae Eira barbara (Honduras)Martes flavigula (India)Martes foina intermedia (India)Martes gwatkinsii (India)Mellivora capensis (Botswana)Mustela altaica (India)Mustela erminea ferghanae (India)Mustela kathiah (India)Mustela nigripesMustela sibirica (India)Odobenidae Odobenus rosmarus (Canada)Otariidae Arctocephalus spp.Arctocephalus townsendiPhocidae Mirounga leoninaMonachus spp.Procyonidae Nasua narica (Honduras)Nasua nasua solitaria (Uruguay)Potos flavus (Honduras)Ursidae OrsiUrsidae (ad eccezione delle specie elencate nell’allegato I)Ailuropoda melanoleucaHelarctos malayanusMelursus ursinusTremarctos ornatusUrsus arctos(soltanto le popolazioni di Bhutan, Cina, Messico e Mongolia)Ursus arctos isabellinusUrsus thibetanusViverridae Arctictis binturong (India)Civettictis civetta (Botswana)Cynogale bennettiiHemigalus derbyanusPaguma larvata (India)Paradoxurus hermaphroditus (India)Paradoxurus jerdoni (India)Prionodon linsangPrionodon pardicolorViverra civettina (India)Viverra zibetha (India)Viverricula indica (India)Cetacea Cetaceae[^18](ad eccezione delle specie elencate nell’allegato I)Balaenidae Balaena mysticetusEubalaena spp.Balaenopteridae Balaenoptera acutorostrata(escluse le popolazioni della Groenlandia occidentale)Balaenoptera bonaerensisBalaenoptera borealiBalaenoptera edeniBalaenoptera musculusBalaenoptera omuraiBalaenoptera physalusMegaptera novaeangliaeDelphinidae Orcaella brevirostrisOrcaella heinsohniSotalia spp.Sousa spp.Eschrichtiidae Balena grigiaEschrichtius robustusIniidae Lipotes vexilliferNeobalaenidae Caperea marginataPhocoenidae Neophocaena phocaenoidesPhocoena sinusPhyseteridae Physeter macrocephalusPlatanistidae Platanista spp.Ziphiidae Berardius spp.Hyperoodon spp.Chiroptera Phyllostomidae Platyrrhinus lineatus (Uruguay)Pteropodidae Volpi volanti o PteroptiAcerodon spp.(ad eccezione delle specie elencate nell’allegato I)Acerodon jubatusPteropus spp.(ad eccezione delle specie elencate nell’allegato I e escluso il *Pteropus bru**n**neus*)Volpi volanti o PteropiPterotus insularisPteropo delle isole TrukPteropus loochoensisPteropus mariannusPteropus molossinusPteropus pelewensisPteropus pilosusPteropus samoensisPteropus tonganusPteropus ualanusPteropus yapensisCingulata Dasypodidae *Cabassous tatouay* (Uruguay)*Chaetophractus nationi*[^19]*Priodontes maximus*Dasyuromorphia Dasyuridae Topi marsupiali Sminthopsis longicaudataTopo marsupiale dalla coda lungaSminthopsis psammophilaTopo marsupiale delle sabbieDiprotodontia Macropodidae Canguri, uallabiDendrolagus inustusDendrolagus ursinusLagorchestes hirsutusLagostrophus fasciatusOnychogalea fraenataUallabi dalla brigliePhalangeridae CuschiPhalanger intercastellanusCusco orientalePhalanger mimicusCusco meridionale o grigioPhalanger orientalisFalangero lanosoSpilocuscus kraemeriSpilocuscus maculatusFalangero o cusco macchiatoSpilocuscus papuensisPotoroidae Ratti canguri, BettongeBettongia spp.BettongeVombatidae VombatiLasiorhinus krefftiiLagomorpha Leporidae Caprolagus hispidusRomerolagus diaziMonotremata Tachyglossidae Zaglossus spp.Peramelemorphia Peramelidae PeramelePerameles bougainvilleThylacomyidae BilbiMacrotis lagotPerissodactyla Equidae Equus africanus[^20]Equus grevyiEquus hemionusEquus hemionus hemionusEquus hemionus khurEquus kiangEquus przewalskiiEquus zebra hartmannaeEquus zebra zebraRhinocerotidae Rhinocerotidae (ad eccezione delle sottospecie elencate nell’allegato II)Ceratotherium simum simum[^21](soltanto le popolazioni di Eswatini e Sudafrica)Tapiridae Tapiridae (ad eccezione delle specie elencate nell’allegato II)Tapirus terrestrisPholidota Manidae PangoliniManis spp.[^22](ad eccezione delle specie elencate nell’allegato I)Manis crassicaudataPangolino indianoManis culionensisPangolino delle FilippineManis giganteaPangolino giganteManis javanicaPangolino del BorneoManis pentadactylaPangolino cineseManis temminckiiPangolino di Temminck o del CapoManis tetradactylaPangolino dalla coda lungaManis tricuspisPangolino arboreo o tricuspidePilosa Bradypodidae Bradypus pygmaeusBradypus variegatesMyrmecophagidae Myrmecophaga tridactylaTamandua mexicana (Guatemala)PRIMATES PRIMATES Atelidae Alouatta coibensisAlouatta palliataAlouatta pigraAteles geoffroyi frontatusAteles geoffroyi panamensisBrachyteles arachnoidesBrachyteles hypoxanthusOreonax flavicaudaCebidae Callimico goeldiiCallithrix auritaCallithrix flavicepsLeontopithecus spp.Saguinus bicolorSaguinus geoffroyiSaguinus leucopusSaguinus martinsiSaguinus oedipusSaimiri oerstediiCercopithecidaeCercocebus galeritusCercopithecus dianaCercopithecus rolowayMacaca silenusMacaca sylvanusMandrillus leucophaeusMandrillus sphinxNasalis larvatusPiliocolobus kirkiiPiliocolobus rufomitratusPresbytis potenzianiPygathrix spp.Rhinopithecus spp.Semnopithecus ajaxSemnopithecus dussumieriSemnopithecus entellusSemnopithecus hectorSemnopithecus hypoleucosSemnopithecus priamSemnopithecus schistaceusSimias concolorTrachypithecus geeiTrachypithecus pileatusTrachypithecus shortridgeiCheirogaleidae Cheirogaleidae Daubentoniidae Daubentonia madagascariensisHominidae Gorilla beringeiGorilla gorillaPan spp.Pongo abeliiPongo pygmaeusHylobatidae Hylobatidae Indriidae Indriidae Lemuridae LemuridaeLepilemuridae Lepilemuridae Lorisidae Nycticebus spp.Pithecidae Cacajao spp.Chiropotes albinasusProboscidea Elephantidae Elephas maximusLoxodonta africana(escluse le popolazioni di Botswana, Namibia, Sudafrica e Zimbabwe)Elefante africanoLoxodonta africana(soltanto le popolazioni di Botswana, Namibia, Sudafrica e Zimbabwe)[^23]Elefante africanoRodentia Chinchillidae Chinchilla spp.[^24]CuniculidaeCuniculus paca (Honduras)Dasyproctidae Dasyprocta punctata (Honduras)Erethizontidae Sphiggurus mexicanus (Honduras)Sphiggurus spinosus (Uruguay)Muridae Leporillus conditorPseudomys fieldi praeconisXeromys myoidesZyzomys pedunculatusSciuridae Cynomys mexicanusMarmota caudata (India)Marmota himalayana (India)Ratufa spp.Scandentia Tupaiidae Tupaiidae Sirenia Dugongidae Dugong dugonTrichechidae Manati o LamantiniTrichechus inunguisTrichechus manatusTrichechus senegalensisAVES ANSERIFORMES Anatidae Anas aucklandicaAnas bernieriAnas chlorotisAnas formosaAnas laysanensisAnas nesiotisBranta canadensis leucopareiaBranta ruficollisBranta sandvicensisCairina scutulataCoscoroba coscorobaCygnus melanocoryphusDendrocygna arboreaDendrocygna autumnalis (Honduras)Dendrocygna bicolor (Honduras)Oxyura leucocephalaRhodonessa caryophyllacea p.e.Sarkidiornis melanotosAPODIFORMES Trochilidae Trochilidae Glaucis dohrniiCHARADRIIFORMES Burhinidae Burhinus bistriatus (Guatemala)Laridae Larus relictusScolopacidae Numenius borealisNumenius tenuirostrisTringa guttiferCICONIIFORMES Balaenicipitidae Balaeniceps rexCiconiidae Ciconia boycianaCiconia nigraJabiru mycteriaMycteria cinereaPhoenicopteridae Phoenicopteridae Threskiornithidae Eudocimus ruberGeronticus calvusGeronticus eremitaNipponia nipponPlatalea leucorodiaCOLUMBIFORMES Columbidae Caloenas nicobaricaDucula mindorensisGallicolumba luzonicaGoura spp.Nesoenas mayeri (Maurizio)CORACIIFORMES Bucerotidae Aceros spp.Aceros nipalensisAnorrhinus spp.Anthracoceros spp.Berenicornis spp.Buceros spp.Buceros bicornisPenelopides spp.Rhinoplax vigilRhyticeros spp.Rhyticeros subruficollisCUCULIFORMES Musophagidae Tauraco spp.FALCONIFORMES FALCONIFORMES (tutte le specie, esclusi il *Caracara lutosa* e la famiglia degli avvoltoi del nuovo mondo)Accipitridae Aquila adalbertiAquila heliacaChondrohierax uncinatus wilsoniiHaliaeetus albicillaHarpia harpyjaPithecophaga jefferyiCathartidae Gymnogyps californianusSarcoramphus papa (Honduras)Vultur gryphusFalconidae Falco araeusFalco juggerFalco newtoni(soltanto le popolazioni delle Seychelles)Falco pelegrinoidesFalco peregrinusFalco punctatusFalco rusticolusGALLIFORMES Cracidae Crax alberti (Colombia)Crax blumenbachiiCrax daubentoni (Colombia)Crax globulosa (Colombia)Crax rubra (Colombia, Guatemala, Honduras)Mitu mituOreophasis derbianusOrtalis vetula (Guatemala, Honduras)Pauxi pauxi (Colombia)Penelope albipennisPenelope purpurascens (Honduras)Penelopina nigra (Guatemala)Pipile jacutingaPipile pipileMegapodiidae Macrocephalon maleoPhasianidae Argusianus argusCatreus wallichiiColinus virginianus ridgwayiCrossoptilon crossoptilonCrossoptilon mantchuricumGallus sonneratiiIthaginis cruentusLophophorus impejanusLophophorus lhuysiiLophophorus sclateriLophura leucomelanos (Pakistan)Lophura edwardsiLophura swinhoiiMeleagris ocellata (Guatemala)Pavo cristatus (Pakistan)Pavo muticusPolyplectron bicalcaratumPolyplectron germainiPolyplectron malacensePolyplectron napoleonisPolyplectron schleiermacheriPucrasia macrolopha (Pakistan)Rheinardia ocellataSyrmaticus elliotiSyrmaticus humiaeSyrmaticus mikadoSyrmaticus reevesiiTetraogallus caspiusTetraogallus tibetanusTragopan blythiiTragopan cabotiTragopan melanocephalusTragopan satyra (Nepal)Tragopan satiroTympanuchus cupido attwateriTetraone di prateria di AttwaterGRUIFORMES Gruidae Balearica pavoninaGruidae(ad eccezione delle specie elencate nell’allegato I)Grus americanaGrus canadensis nesiotesGrus canadensis pullaGrus japonensisGrus leucogeranusGrus monachaGrus nigricollisGrus vipioOtididae Otididae (ad eccezione delle specie elencate nell’allegato I)Ardeotis nigricepsChlamydotis macqueeniiChlamydotis undulataHoubaropsis bengalensisRallidae Gallirallus sylvestrisRhynochetidae Rhynochetos jubatusPasseriformes Atrichornithidae Atrichornis clamosusCotingidae Cephalopterus ornatus (Colombia)Cephalopterus penduliger (Colombia)Cotinga maculataRupicola spp.Xipholena atropurpureaEmberizidae Gubernatrix cristataParoaria capitataParoaria coronataTangara fastuosaEstrildidae Amandava formosaLonchura oryzivoraPoephila cincta cinctaFringillidae Carduelis cucullataCarduelis yarrelliiHirundinidae Pseudochelidon sirintaraeIcteridae Xanthopsar flavusMeliphagidae Lichenostomus melanops cassidixMuscicapidae Acrocephalus rodericanus (Maurizio)Cyornis ruckiiDasyornis broadbenti litoralisDasyornis longirostrisGarrulax canorusGarrulax taewanusLeiothrix argentaurisLeiothrix luteaLiocichla omeiensisPicathartes gymnocephalusPicathartes oreasTerpsiphone bourbonnensis (Maurizio)Paradisaeidae Paradisaeidae Pittidae Pitta guajanaPitta gurneyiPitta kochiPitta nymphaPycnonotidae Pycnonotus zeylanicusSturnidae Gracula religiosaLeucopsar rothschildiZosteropidae Zosterops albogularisPELECANIFORMES Fregatidae Fregata andrewsiPelecanidae Pelecanus crispusSulidae Papasula abbottiPICIFORMES Capitonidae Semnornis ramphastinus (Colombia)Picidae PicchiDryocopus javensis richardsiRamphastidae Baillonius bailloni (Argentina)Pteroglossus aracariPteroglossus castanotis (Argentina)Pteroglossus viridisRamphastos dicolorus (Argentina)Ramphastos sulfuratusRamphastos tocoRamphastos tucanusRamphastos vitellinusSelenidera maculirostris (Argentina)PODICIPEDIFORMES Podicipedidae Podilymbus gigasPROCELLARIIFORMES Diomedeidae Phoebastria albatrusPSITTACIFORMES PSITTACIFORMES (escluse le specie *Agapornis roseicollis,**Melopsittacus**undulatus, Nymphicus**hollandicus* e *Psittacula krameri*)Cacatuidae Cacatua galeritaCacatua goffinianaCacatua haematuropygiaCacatua moluccensisCacatua sulphureaEolophus roseicapillusProbosciger aterrimusLoriidae Eos histrioVini ultramarinaPsittacidae Agapornis spp.Amazona aestivaAmazona arausiacaAmazona auropalliataAmazona barbadensisAmazona brasiliensisAmazona finschiAmazona guildingiiAmazona imperialisAmazona leucocephalaAmazona oratrixAmazona pretreiAmazona rhodocorythaAmazona tucumanaAmazona versicolorAmazona vinaceaAmazona viridigenalisAmazona vittataAnodorhynchus spp.Ara ambiguusAra glaucogularisAra macaoAra militarisAra rubrogenysAratinga spp.Cyanoliseus patagonusCyanopsitta spixiiCyanoramphus cookiiCyanoramphus forbesi Cyanoramphus novaezelandiaeCyanoramphus saissetiCyclopsitta diphthalma coxeniEunymphicus cornutusGeopsittacus occidentalis p.e.Guarouba guaroubaMyiopsitta monachusNandayus nendayNeophema chrysogasterOgnorhynchus icterotisPezoporus wallicusPionopsitta pileataPlatycercus eximiusPoicephalus senegalusPrimolius couloniPrimolius maracanaPsephotus chrysopterygiusPsephotus dissimilisPsephotus pulcherrimus p.e.Psittacula echoPsittacus erithacusPapagallo cenerinoPyrrhura cruentataRhynchopsitta spp.Strigops habroptilusRHEIFORMES Rheidae Pterocnemia pennata(esclusa la popolazione dell’Argentina)Pterocnemia pennata pennata(soltanto la popolazione dell’Argentina)Rhea americanaSPHENISCIFORMES Spheniscidae Spheniscus demersusSpheniscus humboldtiSTRIGIFORMES STRIGIFORMES (escluso lo *Sceloglaux albifacies*)Strigidae Heteroglaux blewittiMimizuku gurneyiNinox natalisTytonidae Tyto soumagneiSTRUTHIONIFORMES Struthionidae Struthio camelus(soltanto le popolazioni di Algeria, Burkina Faso, Camerun, Ciad, Mali, Marocco, Mauritania, Niger, Nigeria, Repubblica centrafricana, Senegal e Sudan)TINAMIFORMES Tinamidae Tinamus solitariusTROGONIFORMES Trogonidae Pharomachrus mocinnoReptilia RettiliCROCODYLIA CROCODYLIA Alligatoridae Alligator sinesiCaiman crocodilus apaporiensisCaiman latirostris(esclusa la popolazione dell’Argentina)Melanosuchus niger[^25](esclusa la popolazione di Ecuador e Brasile)Crocodylidae Crocodylus acutus(ad eccezione della popolazione del distretto di gestione integrata delle mangrovie di Bahia de Cispata, Tinajones, La Balsa e zone circostanti, del Dipartimento di Córdoba, Colombia, e della popolazione di Cuba e Messico, che sono incluse nell’allegato II )Crocodylus acutus (Messico)[^26]Crocodylus cataphractusCrocodylus intermediusCrocodylus mindorensisCrocodylus moreletii(ad eccezione della popolazione del Belize che figura nell’allegato II con quota zero per gli esemplari selvatici scambiati a fini commerciali, e della popolazione del Messico, inclusa nell’allegato II)Crocodylus niloticus(ad eccezione delle popolazioni di Botswana, Egitto [soggette a quota zero per gli esemplari selvatici scambiati a fini commerciali], Etiopia, Kenya, Madagascar, Malawi, Mozambico, Namibia, Sudafrica, Uganda, Repubblica unita di Tanzania [soggetta a quota annua di esportazione di non oltre 1600 esemplari selvatici compresi trofei di caccia, oltre agli esemplari allevati], Zambia e Zimbabwe; queste popolazioni sono incluse nell’allegato II)Crocodylus palustrisCrocodylus porosus (ad eccezione delle popolazioni di Australia, Indonesia, Malaysia [cattura di animali selvatici limitata allo stato di Sarawak; quota zero per gli esemplari selvatici per gli altri stati malesi (Sabah e Malaysia peninsulare); nessuna modifica alla quota zero se non approvata dalle parti della convenzione CITES] e Papua Nuova Guinea, che sono incluse nell’allegato II)Crocodylus rhombiferCrocodylus siamensisOsteolaemus tetraspisTomistoma schlegeliiGavialidae Gavialis gangeticusRhynchocephalia Sphenodontidae Sphenodon spp.Sauria Agamidae AgamidiCeratophora spp.Ceratophora aspera[^27]Ceratophora erdeleniCeratophora karuCeratophora stoddartii[^28]Ceratophora tennentiiCophotis ceylanica Cophotis dumbaraLyriocephalus scutatus[^29]Saara spp.Uromastyx spp.Anguidae Lucertole alligatoreAbronia spp.[^30](ad eccezione delle specie incluse nell’allegato I) Abronia anzutoiAbronia campbelliAbronia fimbrataAbronia frostiAbronia meledonaChamaeleonidae CamaleontiArchaius spp.Bradypodion spp.(ad eccezione delle specie elencate nell’allegato I)Brookesia spp.Brookesia perarmataCalumma spp.Chamaeleo spp.Furcifer spp.Kinyongia spp.Nadzikambia spp.Rhampholeon spp.Rieppeleon spp.Trioceros spp.Cordylidae Cordylus spp.EublepharidaeGoniurosaurus spp. (Cina, Vietnam, escluse le specie indigene del Giappone)Gekkonidae GechiCnemaspis psychedelicaDactylocnemis spp.(Nouvelle-Zélande)Gekko geckoGonatodes daudiniHoplodactylus spp. (Nuova Zelanda)Lygodactylus williamsiMokopirirakau spp. (Nouvelle-Zélande)Nactus serpensinsulaGeco dell’Isola SerpenteNaultinus spp.Paroedura androyensisParoedura masobePhelsuma spp.Gechi diurni o FelsumeRhoptropella spp.Sphaerodactylus armasi (Cuba)Sphaerodactylus celicara (Cuba)Sphaerodactylus dimorphicus (Cuba)Sphaerodactylus intermedius (Cuba)Sphaerodactylus nigropunctatus alayoi (Cuba)Sphaerodactylus nigropunctatus granti (Cuba)Sphaerodactylus nigropunctatus lissodesmus (Cuba)Sphaerodactylus nigropunctatus ocujal (Cuba)Sphaerodactylus nigropunctatus strategus (Cuba)Sphaerodactylus notatus atactus (Cuba)Sphaerodactylus oliveri (Cuba)Sphaerodactylus pimienta (Cuba)Sphaerodactylus ruibali (Cuba)Toropuku spp. (Nouvelle-Zélande)Tukutuku spp. (Nouvelle-Zélande)Uroplatus spp.Gechi coda a fogliaWoodworthia spp. (Nouvelle-Zélande)Helodermatidae Heloderma spp.Heloderma horridum charlesbogertiIguanidae Amblyrhynchus cristatusBrachylophus spp.Conolophus spp.Ctenosaura spp.Cyclura spp.Iguana spp.Phrynosoma blainviliiPhrynosoma cerroensePhrynosoma coronatumPhrynosoma wigginsiSauromalus variusLacertidae Gallotia simonyiPodarcis lilfordiPodarcis pityusensis**Lanthanotidae** Lanthanotidae[^31]Polychrotidae AnolesAnolis agueroi (Cuba)Anolis baracoa (Cuba)Anolis barbatus (Cuba)Anolis chamaeleonides (Cuba)Anolis equestris (Cuba)Anolis guamuhaya (Cuba)Anolis luteogularis (Cuba)Anolis pigmaequestris (Cuba)Anolis purcus (Cuba)Scincidae Corucia zebrataTeiidae Crocodilurus amazonicusDracaena spp.Tupinambis spp.Varanidae Varanus spp.Varanus bengalensisVaranus flavescensVaranus griseusVaranus komodoensisVaranus nebulosusXenosauridae Shinisaurus crocodilurusSERPENTES SerpentiBoidae Boidae Acrantophis spp.Boa constrictor occidentalisEpicrates inornatusEpicrates monensisEpicrates subflavusSanzinia madagascariensisBolyeriidae Bolyeriidae Bolyeria multocarinataCasarea dussumieriColubridae Atretium schistosum (India)Cerberus rhynchops (India)Clelia cleliaCyclagras gigasElachistodon westermanniPtyas mucosusXenochrophis piscator (India)Elapidae Hoplocephalus bungaroidesMicrurus diastema (Honduras)Micrurus nigrocinctus (Honduras)Naja atraNaja kaouthiaNaja mandalayensisNaja najaNaja oxianaNaja philippinensisNaja sagittiferaNaja samarensisNaja siamensisNaja sputatrixNaja sumatranaOphiophagus hannahLoxocemidae Loxocemidae Pythonidae Pythonidae Python molurus molurusTropidophiidae Tropidophiidae Viperidae Atheris desaixiBitis worthingtoniCrotalus durissus (Honduras)Daboia russelii (India)Pseudocerastes urarachnoidesTrimeresurus mangshanensisCrotalo di MangshanVipera ursinii(soltanto le popolazioni dell’Europa, esclusa l’area dell’ex Unione Sovietica)Vipera wagneriTESTUDINES Carettochelyidae Carettochelys insculptaChelidae Chelodina mccordi[^32]Pseudemydura umbrinaCheloniidae Cheloniidae Chelydridae Chelydra serpentina (USA)Macroclemys temminckii (USA)Dermatemydidae Dermatemys mawiiDermochelyidae Dermochelys coriaceaEmydidae Tartarughe scatola, tartarughe acquaticheClemmys guttataTestuggine palustre punteggiataEmydoidea blandingiiTartaruga di BlandingGlyptemys insculptaGlyptemys muhlenbergiiGraptemys spp. (USA)Malaclemys terrapinTerrapene spp.Terrapene coahuilaGeoemydidae Batagur affinisBatagur baskaTartaruga fluviale indianaBatagur borneoensis[^33]Batagur dhongokaBatagur kachugaBatagur trivittata[^34]Cuora spp.[^35](ad eccezione delle specie elencate nell’allegato I)Tartarughe scatole asiaticheCuora bourretiCuora picturataCyclemys spp.Tartarughe foglia asiaticheGeoclemys hamiltoniiTartaruga di HamiltonGeoemyda japonicaGeoemyda spengleriTartaruga foglia a petto neroHardella thurjiiTartaruga di fiume incoronataHeosemys annandalii[^36]Heosemys depressa[^37]Heosemys grandisTartaruga palustre asiatica giganteHeosemys spinosaTartaruga spinosaLeucocephalon yuwonoiMalayemys macrocephalaMalaemys subtrijugaMauremys annamensisMauremys iversoni (Cina)Mauremys japonicaTestuggine del GiapponeMauremys megalocephala (Cina)Testuggine palustre cinese a capo grossoMauremys muticaTestuggine palustre asiatica giallaMauremys nigricansMauremys pritchardi (Cina)Mauremys reevesii (Cina)Mauremys sinensis (Cina)Melanochelys tricarinataMelanochelys trijugaTartaruga nera indianaMorenia ocellataMorenia petersiNotochelys platynotaOcadia glyphistoma (Cina)Ocadia philippeni (Cina)Orlitia borneensis[^38]Pangshura spp.Pangshura tectaTartaruga a tetto dell’IndiaSacalia bealeiSacalia pseudocellata (Cina)Sacalia quadriocellataSiebenrockiella crassicollisSiebenrockiella leytensisVijayachelys silvaticaPlatysternidae Platisterno capogrossoPlatysternia spp.Podocnemididae Erymnochelys madagascariensisPodocnemide del MadagascarPeltocephalus dumerilianusPodocnemis spp.Testudinidae TestugginiTestudinidae[^39]Astrochelys radiataAstrochelys yniphoraChelonoidis nigraGeochelone elegansGeochelone platynotaTestuggine stellata del MyanmarGopherus flavomarginatusMalacochersus tornieriPsammobates geometricusPyxis arachnoidesPyxis planicaudaTestudo kleinmanniTrionychidae Amyda cartilagineaTartaruga dal guscio molle asiaticaApalone ferox (USA)Apalone mutica (USA)Apalone spinifera [USA (ad eccezione delle sottospecie incluse nell’allegato I)]Apalone spinifera atraTartaruga dal guscio molle neraChitra spp.Chitra chitraChitra vandijkiCyclanorbis elegansCyclanorbis senegalensisCycloderma aubryiCycloderma frenatumDogania subplanaTartaruga dal guscio molle della MalesiaLissemys ceylonensisLissemys punctataTartaruga alata indianaLissemys scutataNilssonia formosaTartaruga dal guscio molle pavonina del MyanmarNilssonia gangeticusTartaruga dal guscio molle del GangeNilssonia hurumNilssonia leithiiTartaruga dal guscio molle di LeithNilssonia nigricansPalea steindachneriTartaruga dal guscio molle dal collo caruncolatoPelochelys spp.Pelodiscus axenariaPelodiscus maackiiPelodiscus parviformisRafetus euphraticusRafetus swinhoeiTartaruga dal guscio molle gigante dello Yang‑TzeTrionyx triunguisAmphibia AnfibiAnura Rane e rospiAromobatidae Rane arboricole cripticheAllobates femoralisAllobates hodliAllobates myersiAllobates rufulusAllobates zaparoBufonidae RospiAltiphrynoides spp.Amietophrynus superciliarisAtelopus zetekiIncilius periglenesRospo doratoNectophrynoides spp.Rospi vivipari africaniNimbaphrynoides spp.Calyptocephalellidae Calyptocephalella gayi (Chile)Dendrobatidae Adelphobates spp.Ameerega spp.Andinobates spp.Dendrobates spp.DendrobatidiEpipedobates spp.Exidobates spp.Hyloxalus azureiventrisMinyobates spp.Oophaga spp.Phyllobates spp.FillobatiRanitomeya spp.Dicroglossidae RanidiEuphlyctis hexadactylusHoplobatrachus tigerinusHylidaeAgalychnis spp.Mantellidae Mantella spp.Microhylidae Dyscophus antongiliiRana pomodoroDyscophus guinetiDyscophus insularisScaphiophryne gottlebeiScaphiophryne boriboryScaphiophryne marmoratScaphiophryne spinosaMyobatrachidae Rheobatrachus spp. (esclusi il *Rheobatrachus silus* e il *Rheobatrachus vitellinus*)TelmatobiidaeTelmatobius culeusCAUDATA Ambystomatidae Ambystoma dumeriliiAmbystoma mexicanumCryptobranchidae Salamandre gigantiAndrias spp.Salamandre gigantiCryptobranchus alleganiensis(Stati Uniti)Salamandra alligatoreHynobiidae Salamandre asiaticheHynobius amjiensis (Cina)Salamandridae Echinotriton chinhaiensisEchinotriton maxiquadratusNeurergus kaiseriParamesotriton spp.Salamandra algira (Algerien)Tylototriton spp.Elasmobranchii Squali e razzeCARCHARHINIFORMES Carcharhinidae Squali requiemCarcharhinus falciformisSqualo setosoCarcharhinus longimanusSqualo longimanusSphyrnidae Squali martelloSphyrna lewini (Costa Rica)Squalo martello smerlatoSphyrna mokarranSqualo martello maggioreSphyrna zygaenaLAMNIFORMES Alopiidae Squali lamniformi*Alopias*spp.Squali lamniformiCetorhinidae Cetorhinus maximusLamnidae Squali bianchiCarcharodon carchariasSqualo biancoIsurus oxyrinchusMako pinna cortaIsurus paucusMako pinna lungaLamna nasusSmeriglioMYLIOBATIFORMESMyliobatidaeManta spp.Mobula spp.PotamotrygonidaeParatrygon aiereba (Colombia)Potamotrygon spp. (Brasile)Potamotrygon constellata(Colombia)Potamotrygon magdalenae(Colombia)Potamotrygon motoro(Colombia)Potamotrygon orbignyi (Colombia)Potamotrygon schroederi (Colombia)Potamotrygon scobina (Colombia)Potamotrygon yepezi (Colombia)ORECTOLOBIFORMES Rhincodontidae Squali balenaRhincodon typusSqualo balenaPRISTIFORMES SägerochenPristidaeRHINOPRISTIFORMESGlaucostegidaeGlaucostegus spp.RhinidaeRhinidae Rajiformes Actinopterygii ACIPENSERIFORMES ACIPENSERIFORMES(escluse le specie nell’allegato I) Acipenseridae Acipenser brevirostrumAcipenser sturioANGUILLIFORMES Anguillidae Anguilla anguillaCYPRINIFORMES Catostomidae Chasmistes cujusCyprinidae Caecobarbus geertsiProbarbus jullieniOSTEOGLOSSIFORMES Arapaimidae Arapaima gigasArapaima, PiracucùOsteoglossidae Scleropages aureusScleropages formosus(comprende la nuova specie descritta di recente *Scleropages inscriptus*)Scleropage asiaticoScleropages legendreiScleropages macrocephalusPERCIFORMES Labridae Cheilinus undulatusPomacanthidaeHolacanthus clarionensisPesce angelo di ClarionSciaenidae Totoaba macdonaldiSILURIFORMES LoricariidaeHypancistrus zebra (Brasile)Pesce gatto zebraPangasiidae Pangasianodon gigasSYNGNATHIFORMES Syngnathidae Hippocampus spp.Sarcopterygii CERATODONTIFORMES Ceratodontidae Neoceratodus forsteriCOELACANTHIFORMES Latimeriidae Latimeria spp.EchinodermataHolothuroidea ASPIDOCHIROTIDAHolothuriidaeHolothuria (Microthele) fuscogilva[^40]Holothuria (Microthele) nobilis[^41]Holothuria (Microthele) whitmaei[^42]Stichopodidae Isostichopus fuscus (Ecuador)ArthropodaArachnida ARANEAE Theraphosidae Aphonopelma albicepsAphonopelma pallidumBrachypelma spp.Poecilotheria spp.SCORPIONES Scorpionidae Pandinus camerounensisPandinus dictatorPandinus gambiensisPandinus imperatorPandinus roeseliInsecta COLEOPTERA Dynastidae Dynastes satanasLucanidae Colophon spp. (Sudafrica)LEPIDOPTERA FarfalleNymphalidae Agrias amydon boliviensis (Bolivia)Morpho godartii lachaumei (Bolivia)Prepona praeneste buckleyana (Bolivia)Papilionidae Ornitottere e PapilionidiAchillides chikae chikae (Papilio chikae)Achillides chikae hermeliAtrophaneura jophonAtrophaneura pandiyanaBhutanitis spp.Ornithoptera spp.Ornithoptera alexandraePapilio homerusPapilio di OmeroPapilio hospitonMacaone di SardegnaParides burchellanusParnassius apolloTeinopalpus spp.Trogonoptera spp.Troides spp.AnnelidaHirudinoidea ARHYNCHOBDELLIDA Hirudinidae Hirudo medicinalisHirudo verbenaMolluscaBivalvia MYTILOIDA Mytilidae Lithophaga lithophagaUNIONIDA Unionidae Conradilla caelataCyprogenia abertiDromus dromasEpioblasma curtisiEpioblasma florentinaEpioblasma sampsoniEpioblasma sulcata perobliquaEpioblasma torulosa gubernaculumEpioblasma torulosa rangianaEpioblasma torulosa torulosaEpioblasma turgidulaEpioblasma walkeriFusconaia cuneolusFusconaia edgarianaLampsilis higginsiiLampsilis orbiculata orbiculataLampsilis saturaLampsilis virescensPlethobasus cicatricosusPlethobasus cooperianusPleurobema clavaPleurobema plenumPotamilus capaxQuadrula intermediaQuadrula sparsaToxolasma cylindrellaUnio nicklinianaUnio tampicoensis tecomatensisVillosa trabalisVENEROIDA Tridacnidae Tridacnidae CephalopodaNAUTILIDANautilidae Gastropoda CepolidaePolymita spp.Archaeogastropoda MESOGASTROPODA Strombidae Strombus gigasSTYLOMMATOPHORA Achatinellidae Achatinella spp.Camaenidae Papustyla pulcherrimaCnidariaAnthozoa ANTIPTHARIA ANTIPATHARIAGORGONACEAECorallidae Corallium elatius (Cina)Corallium japonicum (Cina)Corallium konjoi (Cina)Corallium secundum (Cina)HELIOPORACEAE Helioporidae Helioporidae[^43]SCLERACTINIA SCLERACTINIA[^44]STOLONIFERA Tubiporidae Tubiporidae[^45]Hydrozoa MILLEPORINA Milleporidae Milleporidae[^46]STYLASTERINAStylasteridae Stylasteridae[^47]Flora (Piante)Agavaceae Agave parvifloraAgave victoriae‑reginae #4Nolina interrata(incluse tutte le parti e i prodotti, e in particolare i semi)Yucca queretaroensisAmaryllidaceae Galanthus spp. #4Sternbergia spp. #4Anacardiaceae Operculicarya decaryiOperculicarya hyphaenoidesOperculicarya pachypusApocynaceae Hoodia spp. #9Pachypodium spp. #4Pachypodium ambongensePachypodium baronii (comprende la var. windsorii)Pachypodium decaryiRauvolfia serpentina #2Araliaceae Panax ginseng #3(soltanto la popolazione della Russia)Panax quinquefolius #3Araucariaceae Araucaria araucanaAsparagaceaeBeaucarnea spp.Piede d’elefanteBerberidaceae Podophyllum hexandrum #2Bromeliaceae Tillandsia harrisii #4Tillandsia kammii #4Tillandsia xerographica #4Cactaceae Cactaceae.[^48] #4, esclusi Pereskia spp., <br>Pereskiopsis spp. e Quiabentia spp., comrpesi, tra gli altri, Peyote (Lophophora williamsii), San Pedro (Echinopsis pachanoi), regina della notte (Selenicereus grandiflorus), fico d’India o nopal (Opuntia spp.), Pitaya (Hylocereus spp., Selenicereus spp.), «palos de agua», «rainsticks» o «bastoni della pioggia» (Corryocactus spp., Echinopsis spp., Eulychnia spp.)Ariocarpus spp.Astrophytum asteriasAztekium ritteriCoryphantha werdermanniiDiscocactus spp.Discocactus horstiiEchinocereus ferreiranus ssp. LindsayorumEchinocereus schmolliiEscobaria minimaEscobaria sneediiMammillaria pectinifera <br>(incluso ssp. Solisioides)Melocactus conoideusMelocactus deinacanthusMelocactus glaucescensMelocactus paucispinusObregonia denegriiPachycereus militarisPediocactus bradyiPediocactus knowltoniiPediocactus paradineiPediocactus peeblesianusPediocactus sileriPelecyphora spp.Sclerocactus blaineiSclerocactus brevihamatus ssp. tobuschiiSclerocactus brevispinusSclerocactus cloveraeSclerocactus erectocentrusSclerocactus glaucusSclerocactus mariposensisSclerocactus mesae‑verdaeSclerocactus nyensisSclerocactus papyracanthusSclerocactus pubispinusSclerocactus sileriSclerocactus wetlandicusSclerocactus wrightiaeStrombocactus spp.Turbinicarpus spp.Uebelmannia spp.Caryocaraceae Caryocar costaricense #4Compositae (Asteraceae) AsteraceeSaussurea costus *(nota anche come*S. lappa, Aucklandia lappa *o*A. costus*)*Lappa BardenaCucurbitaceae Zygosicyos pubescensZygosicyos tripartitusCupressaceae Fitzroya cupressoidesPilgerodendron uviferumWiddringtonia whyteiCyatheaceae Cyathea spp. #4Cycadaceae Cycadaceae #4Cycas beddomeiDicksoniaceae Cibotium barometz #4Dicksonia spp. #4(popolazioni d’America)Didiereaceae Didieraceae #4Dioscoreaceae Dioscorea deltoidea #4Droseraceae Dionaea muscipula #4Ebenaceae EbaniDiospyros spp #5(Popolazioni del Madagascar)Euphorbiaceae Euphorbia spp.[^49] #4(soltanto le specie succulente che figuravano nell’edizione aggiornata di «The CITES Checklist of Succulent Euphorbia Taxa»); comprende, tra le altre, *E. antisyphilitica*Euphorbia ambovombensisEuphorbia capsaintemariensisEuphorbia cremersii (comprende la forma *virid**i**folia* e la var. *rakotozafyi*)Euphorbia cylindrifolia (comprende la ssp. *tuberifera*)Euphorbia decaryi (comprende le vars. *ampanihyensis, robinsonii* e *spirosticha*)Euphorbia francoisiiEuphorbia moratii(comprende le vars. *antsingiensis, bemarahensis* e *multiflora*)Euphorbia parvicyathophoraEuphorbia quartziticolaEuphorbia tulearensisFagaceae Faggi, QuerceQuercus mongolica #5 (Federazione russa)Fouquieriaceae Fouquieria columnaris #4Fouquieria fascicolataFouquieria purpusiiGnetaceae Gnetum montanum #1 (Nepal)Juglandaceae Oreomunnea pterocarpa #4Lauraceae Aniba rosaeodora #12Leguminosae (Fabaceae) LeguminoseDalbergia spp. #15(ad eccezione delle specie incluse nell’allegato I)Dalbergia nigraPalissandro brasilianoDipteryx panamensis (Costa Rica, Nicaragua)AlmendroGuibourtia demeusei #15Guibourtia pellegriniana #15Guibourtia tessmanii #15Paubrasilia echinata #10Pericopsis elata #17Platymiscium parviflorum #4Pterocarpus erinaceusPterocarpus santalinus #7Pterocarpus tinctorius #6Senna meridionalisLiliaceae (Aloaceae) Aloe spp. #4(esclusa *Aloe vera,* chiamata anche *Aloe barb**a**densis*e prodotti finiti di*Aloe ferox –*Aloe del Capo che sono imballati e pronti a essere spediti per la vendita al dettaglio) Aloe albidaAloe albifloraAloe alfrediiAloe bakeriAloe bellatulaAloe calcairophilaAloe compressa (comprende le vars. *paucituberculata,**rugosquamosa* e *schistophila*)Aloe delphinensisAloe descoingsiiAloe fragilisAloe haworthioides (comprende la var. *aurantiaca*)Aloe helenaeAloe laeta (comprende la var. *maniaensis*)Aloe parallelifoliaAloe parvulaAloe pillansiiAloe polyphyllaAloe rauhiiAloe suzannaeAloe versicolorAloe vossiiMagnoliaceae Magnolia liliifera var. obovata #1 (Nepal)MalvaceaeAdansonia granididieri #16BaobabMeliaceae Mogani, CedriCedrela[^50] spp.[soltanto le popolazioni neotropicali (America centrale e settentrionale)]Cedrela fissilis[^51] #5 (Bolivia, Brasile) Cedrela lilloi[^52] #5 (Bolivia, Brasile)Cedrela odorata[^53] #5 (Bolivia, Brasile, Colombia, Guatemala, Perù)Cedro spagnoloSwietenia humilis #4Swietenia macrophylla #6[soltanto le popolazioni neotropicali (America centrale e settentrionale)]Swietenia mahagoni #5Nepenthaceae Nepenthes spp. #4Nepenthes khasianaNepenthes rajahOleaceae Olivi, FrassiniFraxinus mandshurica #5(Federazione russa)Orchidaceae OrchideeOrchidaceae[^54] #4comprende, tra le altre, il salepAerangis ellisii[^55]Cattleya jongheana[^56] Cattleya lobata[^57]Dendrobium cruentum[^58]Mexipedium xerophyticum[^59]Paphiopedilum spp.[^60]Peristeria elata[^61]Phragmipedium spp.[^62]Renanthera imschootiana[^63]Orobanchaceae Cistanche deserticola #4Palmae (Arecaceae) PalmeBeccariophoenix madagascariensis #4Dypsis decasyi #4Dypsis decipiensLemurophoenix halleuxiiLodoicea maldivica #13 (Seychelles)Cocco di mare (noce delle Seychelles)Marojejya darianiiRavenea louveliiRavenea rivularisSatranala decussilvaeVoanioala gerardiiPapaveraceae Meconopsis regia #1 (Nepal)Passifloraceae Adenia firingalavensisAdenia olaboensisAdenia subsessilifolia**Pedaliaceae** Familia delle pedaliaceeUncarina grandidieriUncarina stelluliferaPinaceae Abies guatemalensisPinus koraiensis #5 (Russia)Podocarpaceae Podocarpus neriifolius #1 (Nepal)Podocarpus parlatoreiPortulacaceae Anacampseros spp. #4Avonia spp. #4Lewisia serrata #4Primulaceae Cyclamen[^64] spp. #4Ranunculaceae Adonis vernalis #2Hydrastis canadensis #8Rosaceae Prunus africana #4Rubiaceae Balmea stormiaeSantalaceae Osyris lanceolata #2(Popolazioni di Burundi, Etiopia, Kenya, Ruanda, Uganda e Repubblica Unita della Tanzania)Sarraceniaceae Sarracenia spp. #4(ad eccezione delle specie elencate nell’allegato I)Sarracenia oreophilaSarracenia rubra ssp. alabamensisSarracenia rubra ssp. jonesiiScrophulariaceae Picrorhiza kurrooa #2 (eccetto Picrorhiza scrophulariiflora)Stangeriaceae Bowenia spp. #4Stangeria eriopusTaxaceae Taxus chinensis comprese le sottospecie #2Taxus cuspidata comprese le sottospecie[^65] #2Taxus fuana comprese le sottospecie #2Taxus sumatrana comprese le sottospecie #2Taxus wallichiana #2Thymelaeaceae (Aquilariaceae)Aquilaria spp. #14Legno di agarGonystylus spp. #4RaminoGyrinops spp. #14Legno di agarTrochodendraceae Tetracentron sinense #1 (Nepal)Valerianaceae Nardostachys grandiflora #2VitaceaeCyphostemma elephantopusCyphostemma lazaCyphostemma montagnaciiWelwitschiaceae Welwitschia mirabilis #4Zamiaceae Zamiaceae #4(ad eccezione delle specie elencate nell’allegato I)Ceratozamia spp.Encephalartos spp.Microcycas calocomaZamia restrepoiZingiberaceae Hedychium philippinense #4Siphonochilus aethiopicus(popolazioni del Mozambico, Sudafrica, Swaziland e Zimbabwe)Zygophyllaceae *Bulnesia sarmientoi*#11 Palo Santo, Lignum vitae del Paraguay, guaiacoGuaiacum spp. #2
+Spiegazioni
+
+1. Le specie figuranti nei presenti Allegati sono indicate:
+
+- a. con il nome della specie; oppure
+- b. con l’insieme delle specie di un grado tassonomico superiore o di una parte designata del detto grado.
+
+2. L’abbreviazione «spp.» serve per designare tutte le specie di un grado tassonomico superiore.
+
+3. Gli altri riferimenti ai gradi tassonomici superiori alle specie sono dati unicamente a titolo informativo o per fini di classificazione.
+
+4. Le abbreviazioni seguenti sono utilizzate per i gradi tassonomici vegetali inferiori alla specie:
+
+- a. «ssp.» serve per designare una sottospecie;
+- b. «var(s).» serve per designare una (o più) varietà.
+
+5. L’abbreviazione «p.e.» serve per designare le specie verosimilmente estinte.
+
+6. Conformemente alle disposizioni dell’articolo I paragrafo b) capoverso (iii) della Convenzione, il segno (#) seguito da un numero posto dopo il nome di una specie o del grado tassonomico superiore di cui all’Allegato II serve a designare, come indicato qui di seguito, le parti o i prodotti di detta specie o di detto grado tassonomico superiore rientranti nel campo d’applicazione della Convenzione:
+
+- #1
+  designa tutte le parti e i prodotti, esclusi:
+  - a) i semi, le spore e i pollini (masse polliniche comprese),
+  - b) le colture di piantine o di tessuti *in vitro* trasportate in contenitori sterili,
+  - c) i fiori recisi di piante riprodotte artificialmente, e
+  - d) i frutti, loro parti o prodotti, di piante del genere *Vanilla* riprodotte artificialmente;
+- #2
+  designa tutte le parti e i prodotti, esclusi:
+  - a) i semi e i pollini, nonché
+  - b) i prodotti finiti e imballati, pronti per la vendita al dettaglio;
+- #3 designa radici intere o tranciate e parti di radici, eccetto le parti lavorate e i prodotti lavorati derivati come polveri, pillole, estratti, tonici, infusioni e merce confezionata;
+- #4
+  designa tutte le parti e i prodotti, esclusi:
+  - a) i semi (compresi i baccelli dei semi di Orchideaceae), le spore e i pollini (masse polliniche comprese); questa eccezione non vale per i semi di Cactaceae spp. esportati dal Messico e per i semi di *Beccariophoenix madagascariensis* e di *Dypsis decaryi* esportati dal Madagascar,
+  - b) le piantine o le colture di tessuti *in vitro* trasportate in contenitori sterili,
+  - c) i fiori recisi di piante riprodotte artificialmente,
+  - d) i frutti, nonché loro parti e prodotti, di piante del genere *Vanilla* (Orchidaceae) riprodotte naturalmente o artificialmente e della famiglia delle Cactaceae,
+  - e) i fusti, i fiori nonché loro parti e prodotti di piante riprodotte naturalmente o artificialmente del genere *Opuntia*, sottogenere *Opuntia*e*Selenicereus* (Cactaceae),
+  - f) prodotti finiti di *Aloe ferox* ed *Euphorbia antisyphilitica* che sono imballati e pronti a essere spediti per la vendita al dettaglio, e
+  - g) prodotti cosmetici finiti, imballati e pronti a essere spediti per la vendita al dettaglio che contengono parti e prodotti delle seguenti specie di orchidee ottenute mediante riproduzione artificiale: *Bletilla striata, Cycnoches cooperi, Gastrodia elata, Phalaenopsis amabilis*oder*Phalaenopsis lobbii;*
+- #5 designa i tronchi, il legname segato e i fogli da impiallacciatura;
+- #6 designa i tronchi, il legname segato, i fogli da impiallacciatura e il compensato;
+- #7 designa i tronchi, i trucioli, le polveri e gli estratti;
+- #8 designa tutte le parti sotterranee (radici e rizomi) intere, parziali e polverizzate;
+- #9 designa tutte le parti e i prodotti, eccetto quelli recanti l’etichetta *«Produced from Hoodia spp. material obtained through controlled harvesting and production under the terms of an agreement with the rele**vant CITES Management Authority of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]»* [prodotto con materiale derivato da Hoodia spp. ottenuto mediante raccolta e produzione controllate in virtù di un accordo stipulato con la competente autorità d’esecuzione della CITES di [Botswana in base all’accordo n. BW/xxxxxx] [Namibia in base all’accordo n. NA/xxxxxx] [Sudafrica in base all’accordo n. ZA/xxxxxx];
+- #10 designa tutte le parti, i prodotti e i prodotti finiti, eccetto le riesportazioni di strumenti musicali finiti e le parti e gli accessori finiti di strumenti musicali;
+- #11 designa i tronchi, il legname segato, i fogli da impiallacciatura, il compensato, le polveri e gli estratti. I prodotti finiti elaborati a partire da tali estratti, compresi i profumi, non sono interessati da questa annotazione;
+- #12 designa tronchi, legname segato, fogli da impiallacciatura, compensato ed eterici estratti. I prodotti finiti che contengono tali estratti, compresi i profumi, sono esclusi da questa annotazione;
+- #13 designa la polpa (nota anche come «endosperma» o «copra») e tutti i prodotti che ne sono derivati;
+- #14
+  designare parti e prodotti, esclusi:
+  - a) semi e pollini,
+  - b) colture di piantine o di tessuti *in vitro* trasportate in contenitori sterili,
+  - c) frutti,
+  - d) foglie,
+  - e) polveri esauste di legno di agar, compresa la polvere compressa in tutte le sue forme, e
+  - f) prodotti finiti imballati e pronti per la vendita al dettaglio; questa deroga non riguarda trucioli di legno, perle, rosari e articoli intagliati;
+- #15
+  designa tutte le parti e i prodotti derivati, eccetto:
+  - a) foglie, fiori, polline, frutti e semi,
+  - b) prodotti di legno finiti delle specie di legno elencate fino a un peso massimo di 10 kg per spedizione,
+  - c) strumenti musicali finiti, parti e accessori finiti di strumenti musicali,
+  - d) parti e prodotti derivati di *Dalbergia cochinchinensis* considerati nell’annotazione #4,
+  - e) parti e prodotti derivati di *Dalbergia* spp. originari e esportati dal Messico, considerati nell’annotazione #6;
+- #16 designa semi, frutti e oli;
+- #17 designa i tronchi, il legname segato, i fogli da impiallacciatura, il compensato e il legno lavorato[^6].
+
+7. Le specie e i gradi tassonomici superiori di FLORA di cui all’Allegato I non sono provvisti di alcuna annotazione indicante che i relativi ibridi sottostanno alle disposizioni dell’Articolo III della Convenzione. Gli ibridi riprodotti artificialmente da una o più specie o da uno o più gradi tassonomici menzionati possono pertanto essere commercializzati con un documento certificante la riproduzione artificiale. Inoltre, i semi e i pollini (masse polliniche comprese), nonché i fiori recisi, le colture di piantine o di tessuti *in vitro* di questi ibridi, in mezzi solidi o liquidi e trasportati in contenitori sterili, non sottostanno alle disposizioni della Convenzione.
+
+8. Riserve della Svizzera:
+
+La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche minacciate di estinzione iscritte negli Allegati II e III:
+
+- a) Riserve relative all’Allegato II
+
+| FAUNA |  | *in vigore dal* |
+|---|---|---|
+| Aves |  |  |
+| PSITTACIFORMES |  |  |
+| Cacatuidae | Eolophus roseicapillus | 06.06.1981 |
+| Psittacidae |  |  |
+|  | Agapornis spp. | 06.06.1981 |
+|  | Amazona aestiva | 06.06.1981 |
+|  | Myiopsitta monachus | 06.06.1981 |
+| Reptilia |  |  |
+| SAURIA |  |  |
+| Lacertidae | Podarcis lilfordi | 22.10.1987 |
+|  | Podarcis pityusensis | 22.10.1987 |
+| FLORA |  |  |
+| APOCYNACEAE | Hoodia spp. | 12.01.2005 |
+|  | tutte le parti e tutti i prodotti ad eccezione di quelli recanti un’etichetta menzionante «Produced from *Hoodia* spp. material obtained through controlled harvesting and production in collaboration under the terms of an agreement with the relevant CITES Management Authoritiy of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]». Prodotto a partire da esemplari di *Hoodia* spp. prelevati e prodotti in modo controllato nel rispetto di un accordo con l’organo di gestione CITES interessato [del Botswana secondo l’accordo n. BW/xxxxxx], [della Namibia secondo l’accordo n. NA/xxxxxx] o [del Sudafrica secondo l’accordo n. ZA/xxxxxx]. |  |
+| ASPARAGACEAE | *Beaucarnea* spp. | 02.01.2017 |
+
+- b) Riserve relative all’Allegato III
+
+| FAUNA |  | *in vigore dal* |
+|---|---|---|
+| Mammalia |  |  |
+| CARNIVORA |  |  |
+| Canidae | Canis aureus | 21.03.1989 |
+|  | Vulpes vulpes griffithi | 21.03.1989 |
+|  | Vulpes vulpes montana | 21.03.1989 |
+|  | Vulpes vulpes pusilla | 21.03.1989 |
+| Mustelidae | Martes foina intermedia | 21.03.1989 |
+|  | Mustela altaica | 21.03.1989 |
+|  | Mustela erminea ferghanae | 21.03.1989 |
+|  | Mustela kathiah | 21.03.1989 |
+|  | Mustela sibirica | 21.03.1989 |
+
+| Allegato I | Allegato II | Allegato III |
+|---|---|---|
+| Fauna |  |  |
+| Chordata |  |  |
+| Mammalia |  |  |
+| Artiodactyla |  |  |
+| Antilocapridae |  |  |
+| Antilocapra americana (soltanto le popolazioni del Messico) |  |  |
+| Bovidae |  |  |
+| Addax nasomaculatus |  |  |
+|  | Ammotragus lervia |  |
+|  |  | Antilope cervicapra (Nepal, Pakistan) |
+|  |  | Boselaphus tragocamelus (Pakistan) |
+| Bos gaurus[^7] |  |  |
+| Bos mutus[^8] |  |  |
+| Bos sauveli |  |  |
+|  |  | Bubalus arnee[^9] (Nepal) |
+| Bubalus depressicornis |  |  |
+| Bubalus mindorensis |  |  |
+| Bubalus quarlesi |  |  |
+|  | Budorcas taxicolor |  |
+|  | Capra caucasica Stambecco del Caucaso |  |
+| Capra falconeri |  |  |
+|  |  | Capra hircus aegagrus[^10] (Pakistan) |
+|  |  | Capra sibirica (Pakistan) |
+| Capricornis milneedwardsii |  |  |
+| Capricornis rubidus |  |  |
+| Capricornis sumatraensis |  |  |
+| Capricornis thar |  |  |
+|  | Cephalophus brookei |  |
+|  | Cephalophus dorsalis |  |
+| Cephalophus jentinki |  |  |
+|  | Cephalophus ogilbyi |  |
+|  | Cephalophus silvicultor |  |
+|  | Cephalophus zebra |  |
+|  | Damaliscus pygargus pygargus |  |
+|  |  | Gazella benettii (Pakistan) |
+| Gazella cuvieri |  |  |
+|  |  | Gazella dorcas (Algeria, Tunisia) |
+| Gazella leptoceros |  |  |
+| Hippotragus niger variani |  |  |
+|  | Kobus leche |  |
+| Naemorhedus baileyi |  |  |
+| Naemorhedus caudatus |  |  |
+| Naemorhedus goral |  |  |
+| Naemorhedus griseus |  |  |
+| Nanger dama |  |  |
+| Oryx dammah |  |  |
+| Oryx leucoryx |  |  |
+|  | Ovis ammon |  |
+|  | Ovis arabica |  |
+|  | Ovis bochariensis |  |
+|  | Ovis canadensis (soltanto la popolazione del Messico) |  |
+|  | Ovis collium |  |
+|  | Ovis cycloceros |  |
+|  | Ovis darwini |  |
+| Ovis gmelini (soltanto la popolazione di Cipro) |  |  |
+| Ovis hodgsonii |  |  |
+|  | Ovis jubata |  |
+|  | Ovis karelini |  |
+| Ovis nigrimontana |  |  |
+|  | Ovis polii |  |
+|  | Ovis punjabiensis |  |
+|  | Ovis severtzovi |  |
+| Ovis vignei |  |  |
+| Pantholops hodgsonii |  |  |
+|  | Philantomba monticola |  |
+|  |  | Pseudois nayaur (Pakistan) |
+| Pseudoryx nghetinhensis |  |  |
+|  | Rupicapra pyrenaica ornata Camoscio d’Abruzzo |  |
+|  | Saiga borealis[^11] |  |
+|  | Saiga tatarica[^12] |  |
+|  |  | Tetracerus quadricornis (Nepal) |
+| Camelidae |  |  |
+|  | Lama guanicoe |  |
+| Vicugna vicugna (escluse le popolazioni di: Argentina [le popolazioni delle province di Jujuy, Catamarca e Salta, e le popolazioni in semi-cattività delle province di Jujuy, Salta, Catamarca, La Rioja e San Juan]; Bolivia [l’intera popolazione]; Cile [popolazioni delle regioni di Tarapacá, Arica e Parinacota]; Ecuador [l’intera popolazione] e Perù <br>[l’intera popolazione]) Vigogna |  |  |
+|  | Vicugna vicugna[^13] (soltanto le popolazioni di: Argentina [le popolazioni delle province di Jujuy, Catamarca e Salta, e le popolazioni in semi-cattività delle province di Jujuy, Salta, Catamarca, La Rioja e San Juan]; Bolivia [l’intera popolazione]; Cile [popolazioni delle regioni di Tarapacá, Arica e Parinacota]; Ecuador [l’intera popolazione] e Perù [l’intera popolazione]; le altre popolazioni sono incluse nell’allegato I) Vigogna |  |
+| Cervidae |  |  |
+| Axis calamianensis |  |  |
+| Axis kuhlii |  |  |
+|  |  | Axis porcinus (Pakistan) (ad eccezione delle sottospecie elencate nell’allegato I) |
+| Axis porcinus annamiticus |  |  |
+| Blastocerus dichotomus |  |  |
+|  | Cervus elaphus bactrianus |  |
+|  |  | Cervus elaphus barbarus (Algeria, Tunisia) |
+| Cervus elaphus hanglu |  |  |
+| Dama dama mesopotamica |  |  |
+| Hippocamelus spp. |  |  |
+|  |  | Mazama temama cerasina (Guatemala) |
+| Muntiacus crinifrons |  |  |
+| Muntiacus vuquangensis |  |  |
+|  |  | Odocoileus virginianus mayensis (Guatemala) |
+| Ozotoceros bezoarticus |  |  |
+|  | Pudu mephistophiles |  |
+| Pudu puda |  |  |
+| Rucervus duvaucelii |  |  |
+| Rucervus eldii |  |  |
+| Giraffidae (giraffe) |  |  |
+|  | Giraffa camelopardalis |  |
+| Hippopotamidae |  |  |
+|  | Hexaprotodon liberiensis |  |
+|  | Hippopotamus amphibius |  |
+| Moschidae |  |  |
+| Moschus spp. (soltanto le popolazioni di Afghanistan, Bhutan, India, Myanmar, Nepal e Pakistan) |  |  |
+|  | Moschus spp. (escluse le popolazioni di Afghanistan, Bhutan, India, Myanmar, Nepal e Pakistan) |  |
+| Suidae |  |  |
+| Babyrousa babyrussa |  |  |
+| Babyrousa bolabatuensis |  |  |
+| Babyrousa celebensis |  |  |
+| Babyrousa togeanensis |  |  |
+| Sus salvanius |  |  |
+| Tayassuidae |  |  |
+|  | Tayassuidae spp.[^14] |  |
+| Catagonus wagneri |  |  |
+| Carnivora |  |  |
+| Ailuridae |  |  |
+| Ailurus fulgens |  |  |
+| Canidae |  |  |
+|  |  | Canis aureus (India) |
+| Canis lupus (soltanto le popolazioni di Bhutan, India, Nepal e Pakistan; esclusi la forma addomesticata e il dingo, denominati *Canis lupus familiaris* e *Canis lupus dingo*) Lupo |  |  |
+|  | Canis lupus (escluse le popolazioni di Bhutan, India, Nepal e Pakistan; esclusi la forma addomesticata e il dingo, denominati *Canis lupus familiaris* e *Canis lupus dingo*) |  |
+|  | Cerdocyon thous |  |
+|  | Chrysocyon brachyurus |  |
+|  | Cuon alpinus |  |
+|  | Lycalopex culpaeus |  |
+|  | Lycalopex fulvipes |  |
+|  | Lycalopex griseus |  |
+|  | Lycalopex gymnocercus |  |
+| Speothos venaticus |  |  |
+|  |  | Vulpes bengalensis (India) |
+|  | Vulpes cana |  |
+|  |  | Vulpes vulpes griffithi (India) |
+|  |  | Vulpes vulpes montana (India) |
+|  |  | Vulpes vulpes pusilla (India) |
+|  | Vulpes zerda |  |
+| Eupleridae |  |  |
+|  | Cryptoprocta ferox |  |
+|  | Eupleres goudotii |  |
+|  | Fossa fossana |  |
+| Felidae |  |  |
+|  | Felidae spp.[^15] (ad eccezione delle specie elencate nell’allegato I) |  |
+| Acinonyx jubatus[^16] |  |  |
+| Caracal caracal (soltanto la popolazione dell’Asia) |  |  |
+| Catopuma temminckii |  |  |
+| Felis nigripes |  |  |
+| Herpailurus yagouaroundi (soltanto le popolazioni dell’America centrale e settentrionale) |  |  |
+| Leopardus geoffroyi |  |  |
+| Leopardus guttulus |  |  |
+| Leopardus jacobita |  |  |
+| Leopardus pardalis |  |  |
+| Leopardus tigrinus |  |  |
+| Leopardus wiedii |  |  |
+| Lynx pardinus |  |  |
+| Neofelis diardi |  |  |
+| Neofelis nebulosa |  |  |
+|  | Panthera leo[^17] (popolazioni africane) |  |
+| Panthera leo (Soltanto le popolazioni dell’India) |  |  |
+| Panthera onca |  |  |
+| Panthera pardus |  |  |
+| Panthera tigris |  |  |
+| Panthera unica |  |  |
+| Pardofelis marmorata |  |  |
+| Prionailurus bengalensis bengalensis (soltanto le popolazioni di Bangladesh, India e Thailandia) |  |  |
+| Prionailurus planiceps |  |  |
+| Prionailurus rubiginosus (soltanto le popolazioni dell’India) |  |  |
+| Puma concolor (soltanto le popolazioni di Costa Rica e Panama) |  |  |
+| Herpestidae |  |  |
+|  |  | Herpestes edwardsi (India, Pakistan) |
+|  |  | Herpestes fuscus (India) |
+|  |  | Herpestes javanicus (Pakistan) |
+|  |  | Herpestes javanicus auropunctatus (India) |
+|  |  | Herpestes smithii (India) |
+|  |  | Herpestes urva (India) |
+|  |  | Herpestes vitticollis (India) |
+| Hyaenidae |  |  |
+|  |  | Hyaena hyaena (Pakistan) |
+|  |  | Proteles cristata (Botswana) |
+| Mephitidae |  |  |
+|  | Conepatus humboldtii |  |
+| Mustelidae |  |  |
+| Lutrinae |  |  |
+|  | Lutrinae spp. |  |
+| Aonyx capensis microdon (soltanto le popolazioni di Camerun e Nigeria) |  |  |
+| Aonyx cinerea |  |  |
+| Enhydra lutris nereis |  |  |
+| Lontra felina |  |  |
+| Lontra longicaudis |  |  |
+| Lontra provocax |  |  |
+| Lutra lutra |  |  |
+| Lutra nippon |  |  |
+| Lutrogale perspicillata |  |  |
+| Pteronura brasiliensis |  |  |
+| Mustelinae |  |  |
+|  |  | Eira barbara (Honduras) |
+|  |  | Martes flavigula (India) |
+|  |  | Martes foina intermedia (India) |
+|  |  | Martes gwatkinsii (India) |
+|  |  | Mellivora capensis (Botswana) |
+|  |  | Mustela altaica (India) |
+|  |  | Mustela erminea ferghanae (India) |
+|  |  | Mustela kathiah (India) |
+| Mustela nigripes |  |  |
+|  |  | Mustela sibirica (India) |
+| Odobenidae |  |  |
+|  |  | Odobenus rosmarus (Canada) |
+| Otariidae |  |  |
+|  | Arctocephalus spp. |  |
+| Arctocephalus townsendi |  |  |
+| Phocidae |  |  |
+|  | Mirounga leonina |  |
+| Monachus spp. |  |  |
+| Procyonidae |  |  |
+|  |  | Nasua narica (Honduras) |
+|  |  | Nasua nasua solitaria (Uruguay) |
+|  |  | Potos flavus (Honduras) |
+| Ursidae Orsi |  |  |
+|  | Ursidae spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+| Ailuropoda melanoleuca |  |  |
+| Helarctos malayanus |  |  |
+| Melursus ursinus |  |  |
+| Tremarctos ornatus |  |  |
+| Ursus arctos (soltanto le popolazioni di Bhutan, Cina, Messico e Mongolia) |  |  |
+| Ursus arctos isabellinus |  |  |
+| Ursus thibetanus |  |  |
+| Viverridae |  |  |
+|  |  | Arctictis binturong (India) |
+|  |  | Civettictis civetta (Botswana) |
+|  | Cynogale bennettii |  |
+|  | Hemigalus derbyanus |  |
+|  |  | Paguma larvata (India) |
+|  |  | Paradoxurus hermaphroditus (India) |
+|  |  | Paradoxurus jerdoni (India) |
+|  | Prionodon linsang |  |
+| Prionodon pardicolor |  |  |
+|  |  | Viverra civettina (India) |
+|  |  | Viverra zibetha (India) |
+|  |  | Viverricula indica (India) |
+| Cetacea |  |  |
+|  | Cetaceae spp.[^18] (ad eccezione delle specie elencate nell’allegato I) |  |
+| Balaenidae |  |  |
+| Balaena mysticetus |  |  |
+| Eubalaena spp. |  |  |
+| Balaenopteridae |  |  |
+| Balaenoptera acutorostrata (escluse le popolazioni della Groenlandia occidentale) |  |  |
+| Balaenoptera bonaerensis |  |  |
+| Balaenoptera boreali |  |  |
+| Balaenoptera edeni |  |  |
+| Balaenoptera musculus |  |  |
+| Balaenoptera omurai |  |  |
+| Balaenoptera physalus |  |  |
+| Megaptera novaeangliae |  |  |
+| Delphinidae |  |  |
+| Orcaella brevirostris |  |  |
+| Orcaella heinsohni |  |  |
+| Sotalia spp. |  |  |
+| Sousa spp. |  |  |
+| Eschrichtiidae Balena grigia |  |  |
+| Eschrichtius robustus |  |  |
+| Iniidae |  |  |
+| Lipotes vexillifer |  |  |
+| Neobalaenidae |  |  |
+| Caperea marginata |  |  |
+| Phocoenidae |  |  |
+| Neophocaena phocaenoides |  |  |
+| Phocoena sinus |  |  |
+| Physeteridae |  |  |
+| Physeter macrocephalus |  |  |
+| Platanistidae |  |  |
+| Platanista spp. |  |  |
+| Ziphiidae |  |  |
+| Berardius spp. |  |  |
+| Hyperoodon spp. |  |  |
+| Chiroptera |  |  |
+| Phyllostomidae |  |  |
+|  |  | Platyrrhinus lineatus (Uruguay) |
+| Pteropodidae Volpi volanti o Pteropti |  |  |
+|  | Acerodon spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+| Acerodon jubatus |  |  |
+|  | Pteropus spp. (ad eccezione delle specie elencate nell’allegato I e escluso il *Pteropus brunneus*) Volpi volanti o Pteropi |  |
+| Pterotus insularis Pteropo delle isole Truk |  |  |
+| Pteropus loochoensis |  |  |
+| Pteropus mariannus |  |  |
+| Pteropus molossinus |  |  |
+| Pteropus pelewensis |  |  |
+| Pteropus pilosus |  |  |
+| Pteropus samoensis |  |  |
+| Pteropus tonganus |  |  |
+| Pteropus ualanus |  |  |
+| Pteropus yapensis |  |  |
+| Cingulata |  |  |
+| Dasypodidae |  |  |
+|  |  | *Cabassous tatouay* (Uruguay) |
+|  | *Chaetophractus nationi*[^19] |  |
+| *Priodontes maximus* |  |  |
+| Dasyuromorphia |  |  |
+| Dasyuridae Topi marsupiali |  |  |
+| Sminthopsis longicaudata Topo marsupiale dalla coda lunga |  |  |
+| Sminthopsis psammophila Topo marsupiale delle sabbie |  |  |
+| Diprotodontia |  |  |
+| Macropodidae Canguri, uallabi |  |  |
+|  | Dendrolagus inustus |  |
+|  | Dendrolagus ursinus |  |
+| Lagorchestes hirsutus |  |  |
+| Lagostrophus fasciatus |  |  |
+| Onychogalea fraenata Uallabi dalle briglie |  |  |
+| Phalangeridae Cuschi |  |  |
+|  | Phalanger intercastellanus Cusco orientale |  |
+|  | Phalanger mimicus Cusco meridionale o grigio |  |
+|  | Phalanger orientalis Falangero lanoso |  |
+|  | Spilocuscus kraemeri |  |
+|  | Spilocuscus maculatus Falangero o cusco macchiato |  |
+|  | Spilocuscus papuensis |  |
+| Potoroidae Ratti canguri, Bettonge |  |  |
+| Bettongia spp. Bettonge |  |  |
+| Vombatidae Vombati |  |  |
+| Lasiorhinus krefftii |  |  |
+| Lagomorpha |  |  |
+| Leporidae |  |  |
+| Caprolagus hispidus |  |  |
+| Romerolagus diazi |  |  |
+| Monotremata |  |  |
+| Tachyglossidae |  |  |
+|  | Zaglossus spp. |  |
+| Peramelemorphia |  |  |
+| Peramelidae Peramele |  |  |
+| Perameles bougainville |  |  |
+| Thylacomyidae Bilbi |  |  |
+| Macrotis lagot |  |  |
+| Perissodactyla |  |  |
+| Equidae |  |  |
+| Equus africanus[^20] |  |  |
+| Equus grevyi |  |  |
+|  | Equus hemionus |  |
+| Equus hemionus hemionus |  |  |
+| Equus hemionus khur |  |  |
+|  | Equus kiang |  |
+| Equus przewalskii |  |  |
+|  | Equus zebra hartmannae |  |
+|  | Equus zebra zebra |  |
+| Rhinocerotidae |  |  |
+| Rhinocerotidae spp. (ad eccezione delle sottospecie elencate nell’allegato II) |  |  |
+|  | Ceratotherium simum simum[^21] (soltanto le popolazioni di Eswatini, Namibia[^22] e Sudafrica) |  |
+| Tapiridae |  |  |
+| Tapiridae spp. (ad eccezione delle specie elencate <br>nell’allegato II) |  |  |
+|  | Tapirus terrestris |  |
+| Pholidota |  |  |
+| Manidae Pangolini |  |  |
+|  | Manis spp.[^23] (ad eccezione delle specie elencate nell’allegato I) |  |
+| Manis crassicaudata Pangolino indiano |  |  |
+| Manis culionensis Pangolino delle Filippine |  |  |
+| Manis gigantea Pangolino gigante |  |  |
+| Manis javanica Pangolino del Borneo |  |  |
+| Manis pentadactyla Pangolino cinese |  |  |
+| Manis temminckii Pangolino di Temminck o del Capo |  |  |
+| Manis tetradactyla Pangolino dalla coda lunga |  |  |
+| Manis tricuspis Pangolino arboreo o tricuspide |  |  |
+| Pilosa |  |  |
+| Bradypodidae |  |  |
+|  | Bradypus pygmaeus |  |
+|  | Bradypus variegates |  |
+| Myrmecophagidae |  |  |
+|  | Myrmecophaga tridactyla |  |
+|  |  | Tamandua mexicana (Guatemala) |
+| PRIMATES |  |  |
+|  | PRIMATES |  |
+| Atelidae |  |  |
+| Alouatta palliata |  |  |
+| Alouatta pigra |  |  |
+| Ateles geoffroyi frontatus |  |  |
+| Ateles geoffroyi panamensis |  |  |
+| Brachyteles arachnoides |  |  |
+| Brachyteles hypoxanthus |  |  |
+| Oreonax flavicauda |  |  |
+| Cebidae |  |  |
+| Callimico goeldii |  |  |
+| Callithrix aurita |  |  |
+| Callithrix flaviceps |  |  |
+| Leontopithecus spp. |  |  |
+| Saguinus bicolor |  |  |
+| Saguinus geoffroyi |  |  |
+| Saguinus leucopus |  |  |
+| Saguinus martinsi |  |  |
+| Saguinus oedipus |  |  |
+| Saimiri oerstedii |  |  |
+| Cercopithecidae |  |  |
+| Cercocebus galeritus |  |  |
+| Cercopithecus diana |  |  |
+| Cercopithecus roloway |  |  |
+| Macaca silenus |  |  |
+| Macaca sylvanus |  |  |
+| Mandrillus leucophaeus |  |  |
+| Mandrillus sphinx |  |  |
+| Nasalis larvatus |  |  |
+| Piliocolobus kirkii |  |  |
+| Piliocolobus rufomitratus |  |  |
+| Presbytis potenziani |  |  |
+| Pygathrix spp. |  |  |
+| Rhinopithecus spp. |  |  |
+| Semnopithecus ajax |  |  |
+| Semnopithecus dussumieri |  |  |
+| Semnopithecus entellus |  |  |
+| Semnopithecus hector |  |  |
+| Semnopithecus hypoleucos |  |  |
+| Semnopithecus priam |  |  |
+| Semnopithecus schistaceus |  |  |
+| Simias concolor |  |  |
+| Trachypithecus geei |  |  |
+| Trachypithecus pileatus |  |  |
+| Trachypithecus shortridgei |  |  |
+| Cheirogaleidae |  |  |
+| Cheirogaleidae spp. |  |  |
+| Daubentoniidae |  |  |
+| Daubentonia madagascariensis |  |  |
+| Hominidae |  |  |
+| Gorilla beringei |  |  |
+| Gorilla gorilla |  |  |
+| Pan spp. |  |  |
+| Pongo abelii |  |  |
+| Pongo pygmaeus Pongo tapanuliensis |  |  |
+| Hylobatidae |  |  |
+| Hylobatidae spp. |  |  |
+| Indriidae |  |  |
+| Indriidae spp. |  |  |
+| Lemuridae |  |  |
+| Lemuridae spp. |  |  |
+| Lepilemuridae |  |  |
+| Lepilemuridae spp. |  |  |
+| Lorisidae |  |  |
+| Nycticebus spp. |  |  |
+| Pithecidae |  |  |
+| Cacajao spp. |  |  |
+| Chiropotes albinasus |  |  |
+| Proboscidea |  |  |
+| Elephantidae |  |  |
+| Elephas maximus |  |  |
+| Loxodonta africana (escluse le popolazioni di Botswana, Namibia, Sudafrica e Zimbabwe) Elefante africano |  |  |
+|  | Loxodonta africana (soltanto le popolazioni di Botswana, <br>Namibia, Sudafrica e Zimbabwe)[^24] Elefante africano |  |
+| Rodentia |  |  |
+| Chinchillidae |  |  |
+| Chinchilla spp.[^25] |  |  |
+| Cuniculidae |  |  |
+|  |  | Cuniculus paca (Honduras) |
+| Dasyproctidae |  |  |
+|  |  | Dasyprocta punctata (Honduras) |
+| Erethizontidae |  |  |
+|  |  | Sphiggurus mexicanus (Honduras) |
+|  |  | Sphiggurus spinosus (Uruguay) |
+| Muridae |  |  |
+|  | Leporillus conditor |  |
+|  | Pseudomys fieldi praeconis |  |
+|  | Xeromys myoides |  |
+|  | Zyzomys pedunculatus |  |
+| Sciuridae |  |  |
+|  | Cynomys mexicanus |  |
+|  |  | Marmota caudata (India) |
+|  |  | Marmota himalayana (India) |
+|  | Ratufa spp. |  |
+| Scandentia |  |  |
+| Tupaiidae |  |  |
+|  | Tupaiidae spp. |  |
+| Sirenia |  |  |
+| Dugongidae |  |  |
+| Dugong dugon |  |  |
+| Trichechidae Manati o Lamantini |  |  |
+| Trichechus inunguis |  |  |
+| Trichechus manatus |  |  |
+| Trichechus senegalensis |  |  |
+| AVES |  |  |
+| ANSERIFORMES |  |  |
+| Anatidae |  |  |
+| Anas aucklandica |  |  |
+|  | Anas bernieri |  |
+| Anas chlorotis |  |  |
+|  | Anas formosa |  |
+| Anas laysanensis |  |  |
+| Anas nesiotis |  |  |
+|  | Branta canadensis leucopareia |  |
+|  | Branta ruficollis |  |
+| Branta sandvicensis |  |  |
+| Cairina scutulata |  |  |
+|  | Coscoroba coscoroba |  |
+|  | Cygnus melanocoryphus |  |
+|  | Dendrocygna arborea |  |
+|  |  | Dendrocygna autumnalis (Honduras) |
+|  |  | Dendrocygna bicolor (Honduras) |
+|  | Oxyura leucocephala |  |
+| Rhodonessa caryophyllacea p.e. |  |  |
+|  | Sarkidiornis melanotos |  |
+| APODIFORMES |  |  |
+| Trochilidae |  |  |
+|  | Trochilidae spp. |  |
+| Glaucis dohrnii |  |  |
+| CHARADRIIFORMES |  |  |
+| Burhinidae |  |  |
+|  |  | Burhinus bistriatus (Guatemala) |
+| Laridae |  |  |
+| Larus relictus |  |  |
+| Scolopacidae |  |  |
+| Numenius borealis |  |  |
+| Numenius tenuirostris |  |  |
+| Tringa guttifer |  |  |
+| CICONIIFORMES |  |  |
+| Balaenicipitidae |  |  |
+|  | Balaeniceps rex |  |
+| Ciconiidae |  |  |
+| Ciconia boyciana |  |  |
+|  | Ciconia nigra |  |
+| Jabiru mycteria |  |  |
+| Mycteria cinerea |  |  |
+| Phoenicopteridae |  |  |
+|  | Phoenicopteridae spp. |  |
+| Threskiornithidae |  |  |
+|  | Eudocimus ruber |  |
+|  | Geronticus calvus |  |
+| Geronticus eremita |  |  |
+| Nipponia nippon |  |  |
+|  | Platalea leucorodia |  |
+| COLUMBIFORMES |  |  |
+| Columbidae |  |  |
+| Caloenas nicobarica |  |  |
+| Ducula mindorensis |  |  |
+|  | Gallicolumba luzonica |  |
+|  | Goura spp. |  |
+|  |  | Nesoenas mayeri (Maurizio) |
+| CORACIIFORMES |  |  |
+| Bucerotidae |  |  |
+|  | Aceros spp. |  |
+| Aceros nipalensis |  |  |
+|  | Anorrhinus spp. |  |
+|  | Anthracoceros spp. |  |
+|  | Berenicornis spp. |  |
+|  | Buceros spp. |  |
+| Buceros bicornis |  |  |
+|  | Penelopides spp. |  |
+| Rhinoplax vigil |  |  |
+|  | Rhyticeros spp. |  |
+| Rhyticeros subruficollis |  |  |
+| CUCULIFORMES |  |  |
+| Musophagidae |  |  |
+|  | Tauraco spp. |  |
+| FALCONIFORMES |  |  |
+|  | FALCONIFORMES (tutte le specie, esclusi il *Caracara lutosa* e la famiglia degli avvoltoi del nuovo mondo) |  |
+| Accipitridae |  |  |
+| Aquila adalberti |  |  |
+| Aquila heliaca |  |  |
+| Chondrohierax wilsonii |  |  |
+| Haliaeetus albicilla |  |  |
+| Harpia harpyja |  |  |
+| Pithecophaga jefferyi |  |  |
+| Cathartidae |  |  |
+| Gymnogyps californianus |  |  |
+|  |  | Sarcoramphus papa (Honduras) |
+| Vultur gryphus |  |  |
+| Falconidae |  |  |
+| Falco araeus |  |  |
+| Falco jugger |  |  |
+| Falco newtoni (soltanto le popolazioni delle Seychelles) |  |  |
+| Falco peregrinus |  |  |
+| Falco punctatus |  |  |
+| Falco rusticolus |  |  |
+| GALLIFORMES |  |  |
+| Cracidae |  |  |
+|  |  | Crax alberti (Colombia) |
+| Crax blumenbachii |  |  |
+|  |  | Crax daubentoni (Colombia) |
+|  |  | Crax globulosa (Colombia) |
+|  |  | Crax rubra (Colombia, Guatemala, Honduras) |
+| Mitu mitu |  |  |
+| Oreophasis derbianus |  |  |
+|  |  | Ortalis vetula (Guatemala, Honduras) |
+|  |  | Pauxi pauxi (Colombia) |
+| Penelope albipennis |  |  |
+|  |  | Penelope purpurascens (Honduras) |
+|  |  | Penelopina nigra (Guatemala) |
+| Pipile jacutinga |  |  |
+| Pipile pipile |  |  |
+| Megapodiidae |  |  |
+| Macrocephalon maleo |  |  |
+| Phasianidae |  |  |
+|  | Argusianus argus |  |
+| Catreus wallichii |  |  |
+| Colinus virginianus ridgwayi |  |  |
+| Crossoptilon crossoptilon |  |  |
+| Crossoptilon mantchuricum |  |  |
+|  | Gallus sonneratii |  |
+|  | Ithaginis cruentus |  |
+| Lophophorus impejanus |  |  |
+| Lophophorus lhuysii |  |  |
+| Lophophorus sclateri |  |  |
+|  |  | Lophura leucomelanos (Pakistan) |
+| Lophura edwardsi |  |  |
+| Lophura swinhoii |  |  |
+|  |  | Meleagris ocellata (Guatemala) |
+|  |  | Pavo cristatus (Pakistan) |
+|  | Pavo muticus |  |
+|  | Polyplectron bicalcaratum |  |
+|  | Polyplectron germaini |  |
+|  | Polyplectron malacense |  |
+| Polyplectron napoleonis |  |  |
+|  | Polyplectron schleiermacheri |  |
+|  |  | Pucrasia macrolopha (Pakistan) |
+| Rheinardia ocellata |  |  |
+| Syrmaticus ellioti |  |  |
+| Syrmaticus humiae |  |  |
+| Syrmaticus mikado |  |  |
+|  | Syrmaticus reevesii |  |
+| Tetraogallus caspius |  |  |
+| Tetraogallus tibetanus |  |  |
+| Tragopan blythii |  |  |
+| Tragopan caboti |  |  |
+| Tragopan melanocephalus |  |  |
+|  |  | Tragopan satyra (Nepal) Tragopan satiro |
+|  | Tympanuchus cupido attwateri Tetraone di prateria di Attwater |  |
+| GRUIFORMES |  |  |
+| Gruidae |  |  |
+| Antigone canadensis nesiotes |  |  |
+| Antigone canaensis pulla |  |  |
+| Antigone vipio |  |  |
+| Balearica pavonina |  |  |
+|  | Gruidae spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+| Grus americana |  |  |
+| Grus japonensis |  |  |
+| Grus monacha |  |  |
+| Grus nigricollis |  |  |
+| Leucogeranus leucogeranus |  |  |
+| Otididae |  |  |
+|  | Otididae spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+| Ardeotis nigriceps |  |  |
+| Chlamydotis macqueenii |  |  |
+| Chlamydotis undulata |  |  |
+| Houbaropsis bengalensis |  |  |
+| Rallidae |  |  |
+| Hypotaenidia sylvestris |  |  |
+| Rhynochetidae |  |  |
+| Rhynochetos jubatus |  |  |
+| PASSERIFORMES |  |  |
+| Alaudidae |  |  |
+|  |  | *Alauda arvensis* (Ucraina) Allodola |
+|  |  | *Galerida cristata* (Ucraina) Cappellaccia |
+|  |  | *Lullula arborea*(Ucraina) Tottavilla |
+|  |  | *Malanocorypha calandra*(Ucraina) Calandra |
+| Atrichornithidae |  |  |
+| Atrichornis clamosus |  |  |
+| Cotingidae |  |  |
+|  |  | Cephalopterus ornatus (Colombia) |
+|  |  | Cephalopterus penduliger (Colombia) |
+| Cotinga maculata |  |  |
+|  | Rupicola spp. |  |
+| Xipholena atropurpurea |  |  |
+| Emberizidae |  |  |
+|  |  | Emberiza citrinella (Ucraina) Zigolo giallo |
+|  |  | Emberiza hortulana (Ucraina) Ortolano |
+|  | Gubernatrix cristata |  |
+|  |  | Melopyrrha nigra (Cuba) |
+|  | Paroaria capitata |  |
+|  | Paroaria coronata |  |
+|  | Tangara fastuosa | Tiaris canorus (Cuba) |
+| Estrildidae |  |  |
+|  | Amandava formosa |  |
+|  | Lonchura oryzivora |  |
+|  | Poephila cincta cincta |  |
+| Fringillidae |  |  |
+|  |  | Caduelis cannabina (Ucraina) Fanello |
+|  |  | Carduelis carduelis (Ucraina) Cardellino |
+| Carduelis cucullata |  |  |
+|  |  | Carduelis flammea (Ucraina) Organetto |
+|  |  | Carduelis hornemanni (Ucraina) Organetto artico |
+|  |  | Carduelis spinus (Ucraina) Lucherino |
+|  | Carduelis yarrellii |  |
+|  |  | Carpodacus erythrinus (Ucraina) Ciuffolotto scarlatto |
+|  |  | Loxia curvirostra (Ucraina) Crociere |
+|  |  | Pyrrhula pyrrhula (Ucraina) Ciuffolotto |
+|  |  | Serinus serinus (Ucraina) Verzellino |
+| Hirundinidae |  |  |
+| Pseudochelidon sirintarae |  |  |
+| Icteridae |  |  |
+| Xanthopsar flavus |  |  |
+| Meliphagidae |  |  |
+|  | Lichenostomus melanops cassidix |  |
+| Muscicapidae |  |  |
+|  | Copsychus malabaricus | Acrocephalus rodericanus (Maurizio) |
+|  | Cyornis ruckii |  |
+|  | Dasyornis broadbenti litoralis |  |
+|  | Dasyornis longirostris |  |
+|  |  | Erithacus rubecula (Ucraina) Pettirosso |
+|  |  | Ficedula parva (Ucraina) Pigliamosche pettirosso |
+|  |  | Hippolais icterina (Ucraina) Canapino maggiore |
+|  | Garrulax canorus |  |
+|  | Garrulax taewanus |  |
+|  | Leiothrix argentauris |  |
+|  | Leiothrix lutea |  |
+|  | Liocichla omeiensis |  |
+|  |  | Luscinia luscinia (Ucraina) Usignolo maggiore |
+|  |  | Luscinia megarhynchos (Ucraina) Usignolo |
+|  |  | Luscinia svecica (Ucraina) Pettazzurro |
+|  |  | Monticola saxatilis (Ucraina) Codirossone |
+| Picathartes gymnocephalus |  |  |
+| Picathartes oreas |  |  |
+|  |  | Sylvia atricapilla (Ucraina) Capinera |
+|  |  | Sylvia borin (Ucraina) Beccafico |
+|  |  | Sylvia curruca (Ucraina) Bigiarella |
+|  |  | Sylvia nisoria (Ucraina) Bigia padovana |
+|  |  | Terpsiphone bourbonnensis (Maurizio) |
+|  |  | Turdus merula (Ucraina) Merlo |
+|  |  | Turdus philomelos (Ucraina) Tordo bottaccio |
+| Oriolidae |  |  |
+|  |  | Oriolus oriolus (Ucraina) Rigogolo |
+| Paradisaeidae |  |  |
+|  | Paradisaeidae spp. |  |
+| Paridae |  |  |
+|  |  | Parus ater (Ucraina) Cincia mora |
+| Pittidae |  |  |
+|  | Pitta guajana |  |
+| Pitta gurneyi |  |  |
+| Pitta kochi |  |  |
+|  | Pitta nympha |  |
+| Pycnonotidae |  |  |
+| Pycnonotus zeylanicus[^26] | [^27] |  |
+| Sturnidae |  |  |
+|  | Gracula religiosa |  |
+| Leucopsar rothschildi |  |  |
+| Troglodytidae |  |  |
+|  |  | Troglodytes troglodytes (Ucraina) Scricciolo |
+| Zosteropidae |  |  |
+| Zosterops albogularis |  |  |
+| PELECANIFORMES |  |  |
+| Fregatidae |  |  |
+| Fregata andrewsi |  |  |
+| Pelecanidae |  |  |
+| Pelecanus crispus |  |  |
+| Sulidae |  |  |
+| Papasula abbotti |  |  |
+| PICIFORMES |  |  |
+| Capitonidae |  |  |
+|  |  | Semnornis ramphastinus (Colombia) |
+| Picidae Picchi |  |  |
+| Dryocopus javensis richardsi |  |  |
+| Ramphastidae |  |  |
+|  |  | Baillonius bailloni (Argentina) |
+|  | Pteroglossus aracari |  |
+|  |  | Pteroglossus castanotis (Argentina) |
+|  | Pteroglossus viridis |  |
+|  |  | Ramphastos dicolorus (Argentina) |
+|  | Ramphastos sulfuratus |  |
+|  | Ramphastos toco |  |
+|  | Ramphastos tucanus |  |
+|  | Ramphastos vitellinus |  |
+|  |  | Selenidera maculirostris (Argentina) |
+| PODICIPEDIFORMES |  |  |
+| Podicipedidae |  |  |
+| Podilymbus gigas |  |  |
+| PROCELLARIIFORMES |  |  |
+| Diomedeidae |  |  |
+|  | Phoebastria albatrus |  |
+| PSITTACIFORMES |  |  |
+|  | PSITTACIFORMES (escluse le specie *Agapornis roseicollis,**Melopsittacus**undulatus, Nymphicus**hollandicus* e *Psittacula krameri*) |  |
+| Cacatuidae |  |  |
+|  | Cacatua galerita |  |
+| Cacatua goffiniana |  |  |
+| Cacatua haematuropygia |  |  |
+| Cacatua moluccensis |  |  |
+| Cacatua sulphurea |  |  |
+|  | Eolophus roseicapillus |  |
+| Probosciger aterrimus |  |  |
+| Loriidae |  |  |
+| Eos histrio |  |  |
+| Vini ultramarina |  |  |
+| Psittacidae |  |  |
+|  | Agapornis spp. |  |
+|  | Amazona aestiva |  |
+| Amazona arausiaca |  |  |
+| Amazona auropalliata |  |  |
+| Amazona barbadensis |  |  |
+| Amazona brasiliensis |  |  |
+| Amazona finschi |  |  |
+| Amazona guildingii |  |  |
+| Amazona imperialis |  |  |
+| Amazona leucocephala |  |  |
+| Amazona oratrix |  |  |
+| Amazona pretrei |  |  |
+| Amazona rhodocorytha |  |  |
+| Amazona tucumana |  |  |
+| Amazona versicolor |  |  |
+| Amazona vinacea |  |  |
+| Amazona viridigenalis |  |  |
+| Amazona vittata |  |  |
+| Anodorhynchus spp. |  |  |
+| Ara ambiguus |  |  |
+| Ara glaucogularis |  |  |
+| Ara macao |  |  |
+| Ara militaris |  |  |
+| Ara rubrogenys |  |  |
+|  | Aratinga spp. |  |
+|  | Cyanoliseus patagonus |  |
+| Cyanopsitta spixii |  |  |
+| Cyanoramphus cookii |  |  |
+| Cyanoramphus forbesi |  |  |
+| Cyanoramphus novaezelandiae |  |  |
+| Cyanoramphus saisseti |  |  |
+| Cyclopsitta diphthalma coxeni |  |  |
+| Eunymphicus cornutus |  |  |
+| Geopsittacus occidentalis p.e. |  |  |
+| Guarouba guarouba |  |  |
+|  | Myiopsitta monachus |  |
+|  | Nandayus nenday |  |
+| Neophema chrysogaster |  |  |
+| Ognorhynchus icterotis |  |  |
+| Pezoporus flaviventris |  |  |
+| Pezoporus occidentalis |  |  |
+| Pezoporus wallicus |  |  |
+| Pionopsitta pileata |  |  |
+|  | Platycercus eximius |  |
+|  | Poicephalus senegalus |  |
+| Primolius couloni |  |  |
+| Primolius maracana |  |  |
+| Psephotellus chrysopterygius |  |  |
+| Psephotellus dissimilis |  |  |
+| Psephotellus pulcherrimus p.e. |  |  |
+| Psittacula echo |  |  |
+| Psittacus erithacus Pappagallo cenerino |  |  |
+| Pyrrhura cruentata |  |  |
+| Rhynchopsitta spp. |  |  |
+| Strigops habroptilus |  |  |
+| RHEIFORMES |  |  |
+| Rheidae |  |  |
+| Pterocnemia pennata (esclusa la popolazione dell’Argentina) |  |  |
+|  | Pterocnemia pennata pennata (soltanto la popolazione dell’Argentina) |  |
+|  | Rhea americana |  |
+| SPHENISCIFORMES |  |  |
+| Spheniscidae |  |  |
+|  | Spheniscus demersus |  |
+| Spheniscus humboldti |  |  |
+| STRIGIFORMES |  |  |
+|  | STRIGIFORMES (escluso lo *Sceloglaux albifacies*) |  |
+| Strigidae |  |  |
+| Heteroglaux blewitti |  |  |
+| Mimizuku gurneyi |  |  |
+| Ninox natalis |  |  |
+| Tytonidae |  |  |
+| Tyto soumagnei |  |  |
+| STRUTHIONIFORMES |  |  |
+| Struthionidae |  |  |
+| Struthio camelus (soltanto le popolazioni di Algeria, Burkina Faso, Camerun, Ciad, Mali, Marocco, Mauritania, Niger, Nigeria, Repubblica centrafricana, Senegal e Sudan) |  |  |
+| TINAMIFORMES |  |  |
+| Tinamidae |  |  |
+| Tinamus solitarius |  |  |
+| TROGONIFORMES |  |  |
+| Trogonidae |  |  |
+| Pharomachrus mocinno |  |  |
+| Reptilia Rettili |  |  |
+| CROCODYLIA |  |  |
+|  | CROCODYLIA |  |
+| Alligatoridae |  |  |
+| Alligator sinesi |  |  |
+| Caiman crocodilus apaporiensis |  |  |
+| Caiman latirostris (esclusa la popolazione dell’Argentina<br>e del Brasile) | Caiman latirostris (popolazione dell’Argentina e del Brasile[^28]) |  |
+| Melanosuchus niger[^29] (esclusa la popolazione di Ecuador e Brasile) |  |  |
+| Crocodylidae |  |  |
+| Crocodylus acutus (ad eccezione della popolazione del distretto di gestione integrata delle mangrovie di Bahia de Cispata, Tinajones, La Balsa e zone circostanti, del Dipartimento di Córdoba, Colombia, e della popolazione di Cuba e Messico, che sono incluse nell’allegato II) |  |  |
+|  | Crocodylus acutus (Messico)[^30] |  |
+| Crocodylus cataphractus |  |  |
+| Crocodylus intermedius |  |  |
+| Crocodylus mindorensis |  |  |
+| Crocodylus moreletii (ad eccezione della popolazione del Belize che figura nell’allegato II con quota zero per gli esemplari selvatici scambiati a fini commerciali, e della popolazione del Messico, inclusa nell’allegato II) |  |  |
+| Crocodylus niloticus (ad eccezione delle popolazioni di Botswana, Egitto [soggette a quota zero per gli esemplari selvatici scambiati a fini commerciali], Etiopia, Kenya, Madagascar, Malawi, Mozambico, Namibia, Sudafrica, Uganda, Repubblica unita di Tanzania [soggetta a quota annua di esportazione di non oltre 1600 esemplari selvatici compresi trofei di caccia, oltre agli esemplari allevati], Zambia e Zimbabwe; queste popolazioni sono incluse nell’allegato II) |  |  |
+| Crocodylus palustris |  |  |
+| Crocodylus porosus (ad eccezione delle popolazioni di Australia, Indonesia, Malaysia [cattura di animali selvatici limitata allo stato di Sarawak; quota zero per gli esemplari selvatici per gli altri stati malesi <br>(Sabah e Malaysia peninsulare); nessuna modifica alla quota zero se non approvata dalle parti della convenzione CITES], Filippine [soltanto la popolazione delle isole di Palawan] e Papua Nuova Guinea, che sono incluse nell’allegato II) | Crocodylus porosus Filippine [vale soltanto per la popolazione delle isole di Palawan[^31]] |  |
+| Crocodylus rhombifer |  |  |
+| Crocodylus siamensis |  |  |
+| Osteolaemus tetraspis |  |  |
+| Tomistoma schlegelii |  |  |
+| Gavialidae |  |  |
+| Gavialis gangeticus |  |  |
+| RHYNCHOCEPHALIA |  |  |
+| Sphenodontidae |  |  |
+| Sphenodon spp. |  |  |
+| Sauria |  |  |
+| Agamidae Agamidi |  |  |
+|  |  | *Calotes ceylonensis*(Sri Lanka) |
+|  |  | *Calotes desilvai* (Sri Lanka) |
+|  |  | *Calotes liocephalus* (Sri Lanka) |
+|  |  | *Calotes liolepis*(Sri Lanka) |
+|  |  | *Calotes nigrilabris*(Sri Lanka) |
+|  |  | *Calotes pethiyagodai*(Sri Lanka) |
+|  |  | *Calotes ceylonensis*(Sri Lanka) |
+|  | Ceratophora aspera[^32] |  |
+| Ceratophora erdeleni |  |  |
+| Ceratophora karu |  |  |
+|  | Ceratophora stoddartii[^33] |  |
+| Ceratophora tennentii |  |  |
+| Cophotis ceylanica |  |  |
+| Cophotis dumbara |  |  |
+|  |  | Ctenophorus spp. (Australia) |
+|  |  | Intellagama spp. (Australia) |
+|  | Lyriocephalus scutatus[^34]<br>Physignathus cocincinus |  |
+|  | Saara spp. | Tympanocryptis spp. (Australia) |
+|  | Uromastyx spp. |  |
+| Anguidae Lucertole alligatore |  |  |
+|  | Abronia spp.[^35] (ad eccezione delle specie incluse nell’allegato I) |  |
+| Abronia anzutoi |  |  |
+| Abronia campbelli |  |  |
+| Abronia fimbrata |  |  |
+| Abronia frosti |  |  |
+| Abronia meledona |  |  |
+| Chamaeleonidae Camaleonti |  |  |
+|  | Archaius spp. |  |
+|  | Bradypodion spp. (ad eccezione delle specie elencate nell’allegato.I) |  |
+|  | Brookesia spp. |  |
+| Brookesia perarmata |  |  |
+|  | Calumma spp. |  |
+|  | Chamaeleo spp. |  |
+|  | Furcifer spp. |  |
+|  | Kinyongia spp. |  |
+|  | Nadzikambia spp. |  |
+|  | Rhampholeon spp. |  |
+|  | Rieppeleon spp. |  |
+|  | Trioceros spp. |  |
+| Cordylidae |  |  |
+|  | Cordylus spp. |  |
+| Eublepharidae |  |  |
+|  | Goniurosaurus spp. (escluse le specie indigene del Giappone) |  |
+|  |  | Goniurosaurus kuroiwae[^36] (Giappone) |
+|  |  | Goniurosaurus orientalis[^37] (Giappone) |
+|  |  | Goniurosaurus sengokui[^38] (Giappone) |
+|  |  | Goniurosaurus splendens[^39] (Giappone) |
+|  |  | Goniurosaurus toyamai[^40] (Giappone) |
+|  |  | Goniurosaurus yamashinae[^41] (Giappone) |
+| Gekkonidae Gechi |  |  |
+|  |  | *Carphodactylus* spp. (Australia) |
+| Cnemaspis psychedelica |  |  |
+|  | Cyrtodactylus jeyporensis |  |
+|  |  | Dactylocnemis spp.(Nuova Zelanda) |
+|  | Gekko gecko |  |
+| Gonatodes daudini |  |  |
+|  |  | Hoplodactylus spp. (Nuova Zelanda) |
+| Lygodactylus williamsi |  |  |
+|  |  | Mokopirirakau spp. (Nuova Zelanda) |
+|  | Nactus serpensinsula Geco dell’Isola Serpente |  |
+|  | Naultinus spp. |  |
+|  |  | Nephrus spp. (Australia) |
+|  |  | Orraya spp. (Australia) |
+|  | Paroedura androyensis |  |
+|  | Paroedura masobe |  |
+|  | Phelsuma spp. Gechi diurni o Felsume |  |
+|  |  | Phyllurus spp. (Australia) |
+|  | Rhoptropella spp. |  |
+|  |  | Saltuarius spp. (Australia) |
+|  |  | Sphaerodactylus armasi (Cuba) |
+|  |  | Sphaerodactylus celicara (Cuba |
+|  |  | Sphaerodactylus dimorphicus (Cuba) |
+|  |  | Sphaerodactylus intermedius (Cuba) |
+|  |  | Sphaerodactylus nigropunctatus alayoi (Cuba) |
+|  |  | Sphaerodactylus nigropunctatus granti (Cuba) |
+|  |  | Sphaerodactylus nigropunctatus lissodesmus (Cuba) |
+|  |  | Sphaerodactylus nigropunctatus ocujal (Cuba) |
+|  |  | Sphaerodactylus nigropunctatus strategus (Cuba) |
+|  |  | Sphaerodactylus notatus atactus (Cuba) |
+|  |  | Sphaerodactylus oliveri (Cuba) |
+|  |  | Sphaerodactylus pimienta (Cuba) |
+|  |  | Sphaerodactylus ruibali (Cuba) |
+|  |  | Strophurus spp. (Australia) |
+|  | Tarentola chazaliae |  |
+|  |  | Toropuku spp. (Nuova Zelanda) |
+|  |  | Tukutuku spp. (Nuova Zelanda) |
+|  |  | Underwoodisaurus spp. (Australia) |
+|  | Uroplatus spp. Gechi coda a foglia |  |
+|  |  | Uvidicolus spp. (Australia) |
+|  |  | Woodworthia spp. (Nuova Zelanda) |
+| Helodermatidae |  |  |
+|  | Heloderma spp. |  |
+| Heloderma horridum charlesbogerti |  |  |
+| Iguanidae |  |  |
+|  | Amblyrhynchus cristatus |  |
+| Brachylophus spp. |  |  |
+|  | Conolophus spp. |  |
+|  | Ctenosaura spp. |  |
+| Cyclura spp. |  |  |
+|  | Iguana spp. |  |
+| **Phrynosomatidae** |  |  |
+|  | Phrynosoma spp. |  |
+| Sauromalus varius |  |  |
+| Lacertidae |  |  |
+| Gallotia simonyi |  |  |
+|  | Podarcis lilfordi |  |
+|  | Podarcis pityusensis |  |
+| **Lanthanotidae** |  |  |
+|  | Lanthanotidae spp.[^42] |  |
+| Polychrotidae Anoles |  |  |
+|  |  | Anolis agueroi (Cuba) |
+|  |  | Anolis baracoa (Cuba |
+|  |  | Anolis barbatus (Cuba) |
+|  |  | Anolis chamaeleonides (Cuba) |
+|  |  | Anolis equestris (Cuba) |
+|  |  | Anolis guamuhaya (Cuba) |
+|  |  | Anolis luteogularis (Cuba) |
+|  |  | Anolis pigmaequestris (Cuba) |
+|  |  | Anolis purcus (Cuba) |
+| Scincidae |  |  |
+|  | Corucia zebrata |  |
+|  |  | Egernia spp. (Australia) |
+| Tiliqua adelaidensis |  |  |
+|  |  | Tiliqua multifasciata (Australia) |
+|  |  | Tiliqua nigrolutea (Australia) |
+|  |  | Tiliqua occipitalis (Australia) |
+|  |  | Tiliqua rugosa (Australia) |
+|  |  | Tiliqua scincoides intermedia (Australia) |
+|  |  | Tiliqua scincoides scincoides (Australia) |
+| Teiidae |  |  |
+|  | Crocodilurus amazonicus |  |
+|  | Dracaena spp. |  |
+|  | Tupinambis spp. |  |
+| Varanidae |  |  |
+|  | Varanus spp. |  |
+| Varanus bengalensis |  |  |
+| Varanus flavescens |  |  |
+| Varanus griseus |  |  |
+| Varanus komodoensis |  |  |
+| Varanus nebulosus |  |  |
+| Xenosauridae |  |  |
+| Shinisaurus crocodilurus |  |  |
+| SERPENTES Serpenti |  |  |
+| Boidae |  |  |
+|  | Boidae spp. |  |
+| Acrantophis spp. |  |  |
+| Boa constrictor occidentalis |  |  |
+|  | Chilabothrus inornatus |  |
+| Chilabothrus monensis |  |  |
+| Chilabothrus subflavus |  |  |
+| Sanzinia madagascariensis |  |  |
+| Bolyeriidae |  |  |
+|  | Bolyeriidae spp. |  |
+| Bolyeria multocarinata |  |  |
+| Casarea dussumieri |  |  |
+| Colubridae |  |  |
+|  |  | Atretium schistosum (India) |
+|  |  | Cerberus rhynchops (India) |
+|  | Clelia clelia |  |
+|  | Cyclagras gigas |  |
+|  | Elachistodon westermanni |  |
+|  | Ptyas mucosus |  |
+|  |  | Xenochrophis piscator (India) |
+| Elapidae |  |  |
+|  | Hoplocephalus bungaroides |  |
+|  |  | Micrurus diastema (Honduras) |
+|  |  | Micrurus nigrocinctus (Honduras) |
+|  | Naja atra |  |
+|  | Naja kaouthia |  |
+|  | Naja mandalayensis |  |
+|  | Naja naja |  |
+|  | Naja oxiana |  |
+|  | Naja philippinensis |  |
+|  | Naja sagittifera |  |
+|  | Naja samarensis |  |
+|  | Naja siamensis |  |
+|  | Naja sputatrix |  |
+|  | Naja sumatrana |  |
+|  | Ophiophagus hannah |  |
+| Loxocemidae |  |  |
+|  | Loxocemidae spp. |  |
+| Pythonidae |  |  |
+|  | Pythonidae spp. |  |
+| Python molurus |  |  |
+| Tropidophiidae |  |  |
+|  | Tropidophiidae spp. |  |
+| Viperidae |  |  |
+|  | Atheris desaixi |  |
+|  | Bitis worthingtoni |  |
+|  |  | Crotalus durissus (Honduras) |
+|  |  | Daboia russelii (India) |
+|  |  | Daboia palaestinae (Israele) |
+|  | Montivipera wagneri |  |
+|  | Protobothrops mangshanensis Crotalo di Mangshan |  |
+|  | Pseudocerastes urarachnoides |  |
+| Vipera ursinii (soltanto le popolazioni dell’Europa, <br>esclusa l’area dell’ex Unione Sovietica) |  |  |
+| TESTUDINES |  |  |
+| Carettochelyidae |  |  |
+|  | Carettochelys insculpta |  |
+| Chelidae |  |  |
+|  | Chelodina mccordi[^43] |  |
+|  | Chelus fimbriata |  |
+|  | Chelus orinocensis |  |
+| Pseudemydura umbrina |  |  |
+| Cheloniidae |  |  |
+| Cheloniidae spp. |  |  |
+| Chelydridae |  |  |
+|  | Chelydra serpentina |  |
+|  | Macroclemys temminckii |  |
+| Dermatemydidae |  |  |
+|  | Dermatemys mawii |  |
+| Dermochelyidae |  |  |
+| Dermochelys coriacea |  |  |
+| Emydidae Tartarughe scatola, tartarughe acquatiche |  |  |
+|  | Clemmys guttata Testuggine palustre punteggiata |  |
+|  |  | Emys orbicularis (Ucraina) Testuggine palustre europea |
+|  | Emydoidea blandingii Tartaruga di Blanding |  |
+|  | Glyptemys insculpta |  |
+| Glyptemys muhlenbergii |  |  |
+|  |  | Graptemys spp. [USA (ad eccezione delle specie elencate nell’allegato II)] |
+|  | Graptemys barbouri |  |
+|  | Graptemys ernesti |  |
+|  | Graptemys gibbonsi |  |
+|  | Graptemys pearlensis |  |
+|  | Graptemys pulchra |  |
+|  | Malaclemys terrapin |  |
+|  | Terrapene spp. |  |
+| Terrapene coahuila |  |  |
+| Geoemydidae |  |  |
+| Batagur affinis |  |  |
+| Batagur baska Tartaruga fluviale indiana |  |  |
+|  | Batagur borneoensis[^44] |  |
+|  | Batagur dhongoka |  |
+| Batagur kachuga |  |  |
+|  | Batagur trivittata[^45] |  |
+|  | Cuora spp.[^46] (ad eccezione delle specie elencate nell’allegato I) Tartarughe scatole asiatiche |  |
+| Cuora bourreti |  |  |
+| Cuora galbinifrons |  |  |
+| Cuora picturata |  |  |
+|  | Cyclemys spp. Tartarughe foglia asiatiche |  |
+| Geoclemys hamiltonii Tartaruga di Hamilton |  |  |
+|  | Geoemyda japonica |  |
+|  | Geoemyda spengleri Tartaruga foglia a petto nero |  |
+|  | Hardella thurjii Tartaruga di fiume incoronata |  |
+|  | Heosemys annandalii[^47] |  |
+|  | Heosemys depressa[^48] |  |
+|  | Heosemys grandis Tartaruga palustre asiatica gigante |  |
+|  | Heosemys spinosa Tartaruga spinosa |  |
+|  | Leucocephalon yuwonoi |  |
+|  | Malayemys khoratenis |  |
+|  | Malayemys macrocephala |  |
+|  | Malaemys subtrijuga |  |
+| Mauremys annamensis |  |  |
+|  |  | Mauremys iversoni (Cina) |
+|  | Mauremys japonica Testuggine del Giappone |  |
+|  |  | Mauremys megalocephala (Cina) Testuggine palustre cinese a capo grosso |
+|  | Mauremys mutica Testuggine palustre asiatica gialla |  |
+|  | Mauremys nigricans |  |
+|  |  | Mauremys pritchardi (Cina) |
+|  |  | Mauremys reevesii (Cina) |
+|  |  | Mauremys sinensis (Cina) |
+| Melanochelys tricarinata |  |  |
+|  | Melanochelys trijuga Tartaruga nera indiana |  |
+| Morenia ocellata |  |  |
+|  | Morenia petersi |  |
+|  | Notochelys platynota |  |
+|  |  | Ocadia glyphistoma (Cina) |
+|  |  | Ocadia philippeni (Cina) |
+|  | Orlitia borneensis[^49] |  |
+|  | Pangshura spp. |  |
+| Pangshura tecta Tartaruga a tetto dell’India |  |  |
+|  | Rhinoclemmys spp. Tartarughe terrestri americane |  |
+|  | Sacalia bealei |  |
+|  |  | Sacalia pseudocellata (Cina) |
+|  | Sacalia quadriocellata |  |
+|  | Siebenrockiella crassicollis |  |
+|  | Siebenrockiella leytensis |  |
+|  | Vijayachelys silvatica |  |
+| **Kinosternidae** |  |  |
+|  | Claudius angustatus Tartaruga del fango |  |
+|  | Kinosternon spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+| Kinosternon cora |  |  |
+| Kinosternon vogti |  |  |
+|  | Staurotypus salvinii |  |
+|  | Staurotypus triporcatus |  |
+|  | Sternotherus spp. |  |
+| Platysternidae Platisterno capogrosso |  |  |
+| Platysternidae spp. |  |  |
+| Podocnemididae |  |  |
+|  | Erymnochelys madagascariensis Podocnemide del Madagascar |  |
+|  | Peltocephalus dumerilianus |  |
+|  | Podocnemis spp. |  |
+| Testudinidae Testuggini |  |  |
+|  | Testudinidae spp.[^50] |  |
+| Astrochelys radiata |  |  |
+| Astrochelys yniphora |  |  |
+| Chelonoidis nigra |  |  |
+| Geochelone elegans |  |  |
+| Geochelone platynota Testuggine stellata del Myanmar |  |  |
+| Gopherus flavomarginatus |  |  |
+| Malacochersus tornieri |  |  |
+| Psammobates geometricus |  |  |
+| Pyxis arachnoides |  |  |
+| Pyxis planicauda |  |  |
+| Testudo kleinmanni |  |  |
+| Trionychidae |  |  |
+|  | Amyda cartilaginea Tartaruga dal guscio molle asiatica |  |
+|  | Apalone spp. (ad eccezione delle sottospecie elencate nell’allegato I) Tartarughe dal guscio molle |  |
+| Apalone spinifera atra Tartaruga dal guscio molle nera |  |  |
+|  | Chitra spp. |  |
+| Chitra chitra |  |  |
+| Chitra vandijki |  |  |
+|  | Cyclanorbis elegans |  |
+|  | Cyclanorbis senegalensis |  |
+|  | Cycloderma aubryi |  |
+|  | Cycloderma frenatum |  |
+|  | Dogania subplana Tartaruga dal guscio molle della Malesia |  |
+|  | Lissemys ceylonensis |  |
+|  | Lissemys punctata Tartaruga alata indiana |  |
+|  | Lissemys scutata |  |
+|  | Nilssonia formosa Tartaruga dal guscio molle pavonina del Myanmar |  |
+| Nilssonia gangeticus Tartaruga dal guscio molle del Gange |  |  |
+| Nilssonia hurum |  |  |
+| Nilssonia leithii Tartaruga dal guscio molle di Leith |  |  |
+| Nilssonia nigricans |  |  |
+|  | Palea steindachneri Tartaruga dal guscio molle dal collo caruncolato |  |
+|  | Pelochelys spp. |  |
+|  | Pelodiscus axenaria |  |
+|  | Pelodiscus maackii |  |
+|  | Pelodiscus parviformis |  |
+|  | Rafetus euphraticus |  |
+|  | Rafetus swinhoei Tartaruga dal guscio molle gigante dello Yang‑Tze |  |
+|  | Trionyx triunguis |  |
+| Amphibia Anfibi |  |  |
+| Anura Rane e rospi |  |  |
+| Aromobatidae Rane arboricole criptiche |  |  |
+|  | Allobates femoralis |  |
+|  | Allobates hodli |  |
+|  | Allobates myersi |  |
+|  | Allobates rufulus |  |
+|  | Allobates zaparo |  |
+| Bufonidae Rospi |  |  |
+| Altiphrynoides spp. |  |  |
+| Atelopus zeteki |  |  |
+| Incilius periglenes Rospo dorato |  |  |
+| Nectophrynoides spp. Rospi vivipari africani |  |  |
+| Nimbaphrynoides spp. |  |  |
+| Sclerophrys channingi |  |  |
+| Sclerophrys superciliaris |  |  |
+| Calyptocephalellidae |  |  |
+|  |  | Calyptocephalella gayi (Cile) |
+| **Centrolenidae** | Centrolenidae spp. |  |
+| Dendrobatidae |  |  |
+|  | Adelphobates spp. |  |
+|  | Ameerega spp. |  |
+|  | Andinobates spp. |  |
+|  | Dendrobates spp. Dendrobatidi |  |
+|  | Epipedobates spp. |  |
+|  | Exidobates spp. |  |
+|  | Hyloxalus azureiventris |  |
+|  | Minyobates spp. |  |
+|  | Oophaga spp. |  |
+|  | Paruwrobates andinus |  |
+|  | Paruwrobates erythromos |  |
+|  | Phyllobates spp. Fillobati |  |
+|  | Ranitomeya spp. |  |
+| Dicroglossidae Ranidi |  |  |
+|  | Euphlyctis hexadactylus |  |
+|  | Hoplobatrachus tigerinus |  |
+| Hylidae |  |  |
+|  | Agalychnis spp.[^51] |  |
+| Mantellidae |  |  |
+|  | Mantella spp. |  |
+| Microhylidae |  |  |
+|  | Dyscophus antongilii Rana pomodoro |  |
+|  | Dyscophus guineti |  |
+|  | Dyscophus insularis |  |
+|  | Scaphiophryne gottlebei |  |
+|  | Scaphiophryne boribory |  |
+|  | Scaphiophryne marmorat |  |
+|  | Scaphiophryne spinosa |  |
+| Myobatrachidae |  |  |
+|  | Rheobatrachus spp. (esclusi il *Rheobatrachus silus* e il *Rheobatrachus vitellinus*) |  |
+| Telmatobiidae |  |  |
+| Telmatobius culeus |  |  |
+| CAUDATA |  |  |
+| Ambystomatidae |  |  |
+|  | Ambystoma dumerilii |  |
+|  | Ambystoma mexicanum |  |
+| Cryptobranchidae Salamandre giganti |  |  |
+| Andrias spp. Salamandre giganti |  |  |
+|  |  | Cryptobranchus alleganiensis (Stati Uniti) Salamandra alligatore |
+| Hynobiidae Salamandre asiatiche |  |  |
+|  |  | Hynobius amjiensis (Cina) |
+| Salamandridae |  |  |
+|  |  | Echinotriton andersoni[^52] (Giappone) |
+|  | Echinotriton chinhaiensis |  |
+|  | Echinotriton maxiquadratus |  |
+|  | Laotriton laoensis[^53] |  |
+| Neurergus kaiseri |  |  |
+|  | Paramesotriton spp. |  |
+|  |  | Salamandra algira (Algeria) |
+|  | Tylototriton spp. |  |
+| Elasmobranchii Squali e razze |  |  |
+| CARCHARHINIFORMES |  |  |
+| Carcharhinidae Squali requiem | *Carcharhinidae*spp.[^54] |  |
+|  | Carcharhinus falciformis[^55] Squalo setoso |  |
+|  | Carcharhinus longimanus[^56] Squalo longimanus |  |
+| Sphyrnidae Squali martello |  |  |
+|  | *Sphyrnidae*spp. |  |
+| LAMNIFORMES |  |  |
+| Alopiidae Squali lamniformi |  |  |
+|  | *Alopias*spp. Squali lamniformi |  |
+| Cetorhinidae |  |  |
+|  | Cetorhinus maximus |  |
+| Lamnidae Squali bianchi |  |  |
+|  | Carcharodon carcharias Squalo bianco |  |
+|  | Isurus oxyrinchus |  |
+|  | Mako pinna corta |  |
+|  | Isurus paucus Mako pinna lunga |  |
+|  | Lamna nasus Smeriglio |  |
+| MYLIOBATIFORMES |  |  |
+| Myliobatidae |  |  |
+|  | Mobula spp. |  |
+| Potamotrygonidae |  |  |
+|  |  | Paratrygon aiereba (Colombia) |
+|  |  | Potamotrygon spp. (Brasile, ad eccezione delle specie elencate nell’allegato II) |
+|  | Potamotrygon albimaculata |  |
+|  |  | Potamotrygon constellata (Colombia) |
+|  | Potamotrygon henlei |  |
+|  | Potamotrygon jabuti |  |
+|  | Potamotrygon leopoldi |  |
+|  |  | Potamotrygon magdalenae (Colombia) |
+|  | Potamotrygon marquesi |  |
+|  |  | Potamotrygon motoro (Colombia) |
+|  |  | Potamotrygon orbignyi (Colombia) |
+|  |  | Potamotrygon schroederi (Colombia) |
+|  |  | Potamotrygon scobina (Colombia) |
+|  | Potamotrygon signata |  |
+|  | Potamotrygon wallacei |  |
+|  |  | Potamotrygon yepezi (Colombia) |
+| ORECTOLOBIFORMES |  |  |
+| Rhincodontidae Squali balena |  |  |
+|  | Rhincodon typus Squalo balena |  |
+| PRISTIFORMES Pesci sega |  |  |
+| Pristidae spp. |  |  |
+| RHINOPRISTIFORMES |  |  |
+| Glaucostegidae |  |  |
+|  | Glaucostegus spp. |  |
+| Rhinidae Pesci violino |  |  |
+|  | Rhinidae spp. |  |
+| **Rhinobatidae** Pesci chitarra |  |  |
+|  | Rhinobatidae spp. |  |
+| Rajiformes |  |  |
+| Actinopterygii |  |  |
+| ACIPENSERIFORMES |  |  |
+|  | ACIPENSERIFORMES (escluse le specie elencate nell’allegato I) |  |
+| Acipenseridae |  |  |
+| Acipenser brevirostrum |  |  |
+| Acipenser sturio |  |  |
+| ANGUILLIFORMES |  |  |
+| Anguillidae |  |  |
+|  | Anguilla anguilla |  |
+| CYPRINIFORMES |  |  |
+| Catostomidae |  |  |
+| Chasmistes cujus |  |  |
+| Cyprinidae |  |  |
+|  | Caecobarbus geertsi |  |
+| Probarbus jullieni |  |  |
+| OSTEOGLOSSIFORMES |  |  |
+| Arapaimidae |  |  |
+|  | Arapaima gigas Arapaima, Piracucù |  |
+| Osteoglossidae |  |  |
+| Scleropages aureus |  |  |
+| Scleropages formosus (comprende la nuova specie descritta di recente *Scleropages inscriptus*) Scleropage asiatico |  |  |
+| Scleropages legendrei |  |  |
+| Scleropages macrocephalus |  |  |
+| PERCIFORMES |  |  |
+| Labridae |  |  |
+|  | Cheilinus undulatus |  |
+| Pomacanthidae |  |  |
+|  | Holacanthus clarionensis Pesce angelo di Clarion |  |
+|  |  | Holocanthus limbaughi (Francia) |
+| Sciaenidae |  |  |
+| Totoaba macdonaldi |  |  |
+| SILURIFORMES |  |  |
+| Loricariidae |  |  |
+|  | Hypancistrus zebra[^57] Pesce gatto zebra |  |
+| Pangasiidae |  |  |
+| Pangasianodon gigas |  |  |
+| SYNGNATHIFORMES |  |  |
+| Syngnathidae |  |  |
+|  | Hippocampus spp. |  |
+| Sarcopterygii |  |  |
+| CERATODONTIFORMES |  |  |
+| Ceratodontidae |  |  |
+|  | Neoceratodus forsteri |  |
+| COELACANTHIFORMES |  |  |
+| Latimeriidae |  |  |
+| Latimeria spp. |  |  |
+| Echinodermata |  |  |
+| Holothuroidea |  |  |
+| ASPIDOCHIROTIDA |  |  |
+| Holothuriidae |  |  |
+|  | Holothuria (Microthele) fuscogilva |  |
+|  | Holothuria (Microthele) nobilis |  |
+|  | Holothuria (Microthele) whitmaei |  |
+| Stichopodidae |  |  |
+|  |  | Isostichopus fuscus (Ecuador) |
+|  | Thelenota spp.[^58] |  |
+| Arthropoda |  |  |
+| Arachnida |  |  |
+| ARANEAE |  |  |
+| Theraphosidae |  |  |
+|  | Aphonopelma pallidum |  |
+|  | Brachypelma spp. |  |
+|  |  | Caribena versicolor (UE) |
+|  | Poecilotheria spp. |  |
+|  | Sericopelma angustum |  |
+|  | Sericopelma embrithes |  |
+|  | Tliltocatl spp. |  |
+| SCORPIONES |  |  |
+| Scorpionidae |  |  |
+|  | Pandinus camerounensis |  |
+|  | Pandinus dictator |  |
+|  | Pandinus gambiensis |  |
+|  | Pandinus imperator |  |
+|  | Pandinus roeseli |  |
+| Insecta |  |  |
+| COLEOPTERA |  |  |
+| Dynastidae |  |  |
+|  | Dynastes satanas |  |
+| Lucanidae |  |  |
+|  |  | Colophon spp. (Sudafrica) |
+| LEPIDOPTERA Farfalle |  |  |
+| Nymphalidae |  |  |
+|  |  | Agrias amydon boliviensis (Bolivia) |
+|  |  | Morpho godartii lachaumei (Bolivia) |
+|  |  | Prepona praeneste buckleyana (Bolivia) |
+| Papilionidae Ornitottere e Papilionidi |  |  |
+| Achillides chikae chikae (Papilio chikae) |  |  |
+| Achillides chikae hermeli |  |  |
+|  | Atrophaneura jophon |  |
+|  | Atrophaneura pandiyana |  |
+|  | Bhutanitis spp. |  |
+|  | Ornithoptera spp. |  |
+| Ornithoptera alexandrae |  |  |
+| Papilio homerus Papilio di Omero |  |  |
+|  | Papilio hospiton Macaone di Sardegna |  |
+| Parides burchellanus |  |  |
+|  | Parnassius apollo |  |
+|  | Teinopalpus spp. |  |
+|  | Trogonoptera spp. |  |
+|  | Troides spp. |  |
+| Annelida |  |  |
+| Hirudinoidea |  |  |
+| ARHYNCHOBDELLIDA |  |  |
+| Hirudinidae |  |  |
+|  | Hirudo medicinalis |  |
+|  | Hirudo verbena |  |
+| Mollusca |  |  |
+| Bivalvia |  |  |
+| MYTILOIDA |  |  |
+| Mytilidae |  |  |
+|  | Lithophaga lithophaga |  |
+| UNIONIDA |  |  |
+| Unionidae |  |  |
+| Conradilla caelata |  |  |
+|  | Cyprogenia aberti |  |
+| Dromus dromas |  |  |
+| Epioblasma curtisi |  |  |
+| Epioblasma florentina |  |  |
+| Epioblasma sampsoni |  |  |
+| Epioblasma sulcata perobliqua |  |  |
+| Epioblasma torulosa gubernaculum |  |  |
+|  | Epioblasma torulosa rangiana |  |
+| Epioblasma torulosa torulosa |  |  |
+| Epioblasma turgidula |  |  |
+| Epioblasma walkeri |  |  |
+| Fusconaia cuneolus |  |  |
+| Fusconaia edgariana |  |  |
+| Lampsilis higginsii |  |  |
+| Lampsilis orbiculata orbiculata |  |  |
+| Lampsilis satura |  |  |
+| Lampsilis virescens |  |  |
+| Plethobasus cicatricosus |  |  |
+| Plethobasus cooperianus |  |  |
+|  | Pleurobema clava |  |
+| Pleurobema plenum |  |  |
+| Potamilus capax |  |  |
+| Quadrula intermedia |  |  |
+| Quadrula sparsa |  |  |
+| Toxolasma cylindrella |  |  |
+| Unio nickliniana |  |  |
+| Unio tampicoensis tecomatensis |  |  |
+| Villosa trabalis |  |  |
+| VENEROIDA |  |  |
+| Tridacnidae |  |  |
+|  | Tridacnidae spp. |  |
+| Cephalopoda |  |  |
+| NAUTILIDA |  |  |
+|  | Nautilidae spp. |  |
+| Gastropoda |  |  |
+| Cepolidae |  |  |
+| Polymita spp. |  |  |
+| Archaeogastropoda |  |  |
+| MESOGASTROPODA |  |  |
+| Strombidae |  |  |
+|  | Strombus gigas |  |
+| STYLOMMATOPHORA |  |  |
+| Achatinellidae |  |  |
+| Achatinella spp. |  |  |
+| Camaenidae |  |  |
+|  | Papustyla pulcherrima |  |
+| Cnidaria |  |  |
+| Anthozoa |  |  |
+| ANTIPTHARIA |  |  |
+|  | ANTIPATHARIA spp. |  |
+| GORGONACEAE |  |  |
+| Corallidae |  |  |
+|  |  | Corallium elatius (Cina) |
+|  |  | Corallium japonicum (Cina) |
+|  |  | Corallium konjoi (Cina) |
+|  |  | Corallium secundum (Cina) |
+| HELIOPORACEAE |  |  |
+| Helioporidae |  |  |
+|  | Helioporidae spp.[^59] |  |
+| SCLERACTINIA |  |  |
+|  | SCLERACTINIA spp.[^60] |  |
+| STOLONIFERA |  |  |
+| Tubiporidae |  |  |
+|  | Tubiporidae spp.[^61] |  |
+| Hydrozoa |  |  |
+| MILLEPORINA |  |  |
+| Milleporidae |  |  |
+|  | Milleporidae spp.[^62] |  |
+| STYLASTERINA |  |  |
+| Stylasteridae |  |  |
+|  | Stylasteridae spp.[^63] |  |
+| Flora (Piante) |  |  |
+| Agavaceae |  |  |
+| Agave parviflora |  |  |
+|  | Agave victoriae‑reginae #4 |  |
+|  | Nolina interrata (incluse tutte le parti e i prodotti, <br>e in particolare i semi) |  |
+|  | Yucca queretaroensis |  |
+| **Aizoaceae** |  |  |
+|  |  | Conophytum spp. (Sudafrica) |
+|  |  | Mestokleama tuberosum (Sudafrica) |
+| Amaryllidaceae |  |  |
+|  | Galanthus spp. #4 |  |
+|  | Sternbergia spp. #4 |  |
+| Anacardiaceae |  |  |
+|  | Operculicarya decaryi |  |
+|  | Operculicarya hyphaenoides |  |
+|  | Operculicarya pachypus |  |
+| Apocynaceae |  |  |
+|  | Hoodia spp. #9 |  |
+|  | Pachypodium spp. #4 |  |
+| Pachypodium ambongense |  |  |
+| Pachypodium baronii (comprende la var. windsorii) |  |  |
+| Pachypodium decaryi |  |  |
+|  |  | Raphionacme zeyheri spp. (Sudafrica) |
+|  | Rauvolfia serpentina #2 |  |
+| Araliaceae |  |  |
+|  | Panax ginseng #3 (soltanto la popolazione della Russia) |  |
+|  | Panax quinquefolius #3 |  |
+| Araucariaceae |  |  |
+| Araucaria araucana |  |  |
+| Asparagaceae |  |  |
+|  | Beaucarnea spp. Piede d’elefante |  |
+| Berberidaceae |  |  |
+|  | Podophyllum hexandrum #2 |  |
+| **Bignoniaceae** |  |  |
+|  | Handroanthus spp.[^64] #17 |  |
+|  | Roseodendron spp.[^65] #17 |  |
+|  | Tabebuia spp.[^66] #17 |  |
+| Bromeliaceae |  |  |
+|  | Tillandsia harrisii #4 |  |
+|  | Tillandsia kammii #4 |  |
+|  | Tillandsia xerographica #4 |  |
+| Cactaceae |  |  |
+|  | Cactaceae spp.[^67] #4, esclusi Pereskia spp., <br>Pereskiopsis spp. e Quiabentia spp., compresi, tra gli altri, Peyote (Lophophora williamsii), San Pedro (Echinopsis pachanoi), regina della notte (Selenicereus grandiflorus), fico d’India o nopal (Opuntia spp.), Pitaya (Hylocereus spp., Selenicereus spp.), «palos de agua», «rainsticks» o «bastoni della pioggia» (Corryocactus spp., Echinopsis spp., Eulychnia spp.) |  |
+| Ariocarpus spp. |  |  |
+| Astrophytum asterias |  |  |
+| Aztekium ritteri |  |  |
+| Coryphantha werdermannii |  |  |
+| Discocactus spp. |  |  |
+| Discocactus horstii |  |  |
+| Echinocereus ferreiranus ssp. Lindsayorum |  |  |
+| Echinocereus schmollii |  |  |
+| Escobaria minima |  |  |
+| Escobaria sneedii |  |  |
+| Mammillaria pectinifera <br>(incluso ssp. Solisioides) |  |  |
+| Melocactus conoideus |  |  |
+| Melocactus deinacanthus |  |  |
+| Melocactus glaucescens |  |  |
+| Melocactus paucispinus |  |  |
+| Obregonia denegrii |  |  |
+| Pachycereus militaris |  |  |
+| Pediocactus bradyi |  |  |
+| Pediocactus knowltonii |  |  |
+| Pediocactus paradinei |  |  |
+| Pediocactus peeblesianus |  |  |
+| Pediocactus sileri |  |  |
+| Pelecyphora spp. |  |  |
+| Sclerocactus blainei |  |  |
+| Sclerocactus brevihamatus ssp. tobuschii |  |  |
+| Sclerocactus brevispinus |  |  |
+| Sclerocactus cloverae |  |  |
+| Sclerocactus erectocentrus |  |  |
+| Sclerocactus glaucus |  |  |
+| Sclerocactus mariposensis |  |  |
+| Sclerocactus mesae‑verdae |  |  |
+| Sclerocactus nyensis |  |  |
+| Sclerocactus papyracanthus |  |  |
+| Sclerocactus pubispinus |  |  |
+| Sclerocactus sileri |  |  |
+| Sclerocactus wetlandicus |  |  |
+| Sclerocactus wrightiae |  |  |
+| Strombocactus spp. |  |  |
+| Turbinicarpus spp. |  |  |
+| Uebelmannia spp. |  |  |
+| Caryocaraceae |  |  |
+|  | Caryocar costaricense #4 |  |
+| Compositae (Asteraceae) |  |  |
+|  |  | *Crassothonna cacalioides*(Sudafrica) |
+|  |  | *Crassothonna clavifolia*(Sudafrica) |
+|  |  | *Othonna armiana*(Sudafrica)*)* |
+|  |  | *Othonna euphorbioides*(Sudafrica) |
+|  |  | *Othonna retrorsa*(Sudafrica) |
+| Saussurea costus <br>(nota anche come S. lappa, Aucklandia lappa <br>o A. costus) Lappa Bardena |  |  |
+| **Crassulaceae** |  |  |
+|  | Rhodiola spp. #2 Rodiola rosea |  |
+|  |  | Tylecodon bodleyae (Sudafrica) |
+|  |  | Tylecodon nolteei (Sudafrica) |
+|  |  | Tylecodon reticulatus (Sudafrica) |
+| Cucurbitaceae |  |  |
+|  | Zygosicyos pubescens |  |
+|  | Zygosicyos tripartitus |  |
+| Cupressaceae |  |  |
+| Fitzroya cupressoides |  |  |
+| Pilgerodendron uviferum |  |  |
+|  | Widdringtonia whytei |  |
+| Cyatheaceae |  |  |
+|  | Cyathea spp. #4 |  |
+| Cycadaceae |  |  |
+|  | Cycadaceae spp. #4 |  |
+| Cycas beddomei |  |  |
+| Dicksoniaceae |  |  |
+|  | Cibotium barometz #4 |  |
+|  | Dicksonia spp. #4 (popolazioni d’America) |  |
+| Didiereaceae |  |  |
+|  | Didieraceaespp. #4 |  |
+| Dioscoreaceae |  |  |
+|  | Dioscorea deltoidea #4 |  |
+| Droseraceae |  |  |
+|  | Dionaea muscipula #4 |  |
+| Ebenaceae Ebani |  |  |
+|  | Diospyros spp #5 (Popolazioni del Madagascar) |  |
+| Euphorbiaceae |  |  |
+|  | Euphorbia spp.[^68] #4 (soltanto le specie succulente che figuravano nell’edizione aggiornata di «The CITES Checklist of Succulent Euphorbia Taxa»); comprende, tra le altre, *E. antisyphilitica* |  |
+| Euphorbia ambovombensis |  |  |
+| Euphorbia capsaintemariensis |  |  |
+| Euphorbia cremersii (comprende la forma *viridifolia* e la var. *rakotozafyi*) |  |  |
+| Euphorbia cylindrifolia (comprende la ssp. *tuberifera*) |  |  |
+| Euphorbia decaryi (comprende le vars. *ampanihyensis, robinsonii* e *spirosticha*) |  |  |
+| Euphorbia francoisii |  |  |
+| Euphorbia moratii (comprende le vars. *antsingiensis, bemarahensis* e *multiflora*) |  |  |
+| Euphorbia parvicyathophora |  |  |
+| Euphorbia quartziticola |  |  |
+| Euphorbia tulearensis |  |  |
+| Fagaceae Faggi, Querce |  |  |
+|  |  | Quercus mongolica #5 (Federazione russa) |
+| Fouquieriaceae |  |  |
+|  | Fouquieria columnaris #4 |  |
+| Fouquieria fascicolata |  |  |
+| Fouquieria purpusii |  |  |
+| **Geraniaceae** |  |  |
+|  |  | Monsonia herrei (Sudafrica) |
+|  |  | Monsonia multifida (Sudafrica) |
+|  |  | Monsonia patersonii (Sudafrica) |
+|  |  | Pelargonium crassicaule (Sudafrica) |
+|  |  | Pelargonium triste (Sudafrica) |
+| Gnetaceae |  |  |
+|  |  | Gnetum montanum #1 (Nepal) |
+| Juglandaceae |  |  |
+|  | Oreomunnea pterocarpa #4 |  |
+| Lauraceae |  |  |
+|  | Aniba rosaeodora #12 |  |
+| Leguminosae (Fabaceae) Leguminose |  |  |
+|  | *Afzelia*spp. #17<br>(riguarda soltanto le popolazioni africane)<br>Mogano africano |  |
+|  | Dalbergia spp. #15 (ad eccezione delle specie incluse nell’allegato I) |  |
+| Dalbergia nigra Palissandro brasiliano |  |  |
+|  |  | Dipteryx panamensis[^69] (Costa Rica, Nicaragua) Almendro |
+|  | Dipteryx spp.[^70] #17 |  |
+|  | Guibourtia demeusei #15 |  |
+|  | Guibourtia pellegriniana #15 |  |
+|  | Guibourtia tessmanii #15 |  |
+|  | Paubrasilia echinata #10 |  |
+|  | Pericopsis elata #17 |  |
+|  | Platymiscium parviflorum #4 |  |
+|  | Pterocarpus santalinus #7 |  |
+|  | Pterocarpus spp. #17 (riguarda soltanto le popolazioni africane) |  |
+|  | Senna meridionalis |  |
+| Liliaceae (Aloaceae) |  |  |
+|  | Aloe spp. #4 (esclusa *Aloe vera,* chiamata anche *Aloe**barbadensis* e prodotti finiti di*Aloe ferox –*Aloe del Capo che sono imballati e pronti a essere spediti per la vendita al dettaglio) |  |
+| Aloe albida |  |  |
+| Aloe albiflora |  |  |
+| Aloe alfredii |  |  |
+| Aloe bakeri |  |  |
+| Aloe bellatula |  |  |
+| Aloe calcairophila |  |  |
+| Aloe compressa (comprende le vars. *paucituberculata, rugosquamosa* e *schistophila*) |  |  |
+| Aloe delphinensis |  |  |
+| Aloe descoingsii |  |  |
+| Aloe fragilis |  |  |
+| Aloe haworthioides (comprende la var. *aurantiaca*) |  |  |
+| Aloe helenae |  |  |
+| Aloe laeta (comprende la var. *maniaensis*) |  |  |
+| Aloe parallelifolia |  |  |
+| Aloe parvula |  |  |
+| Aloe pillansii |  |  |
+| Aloe polyphylla |  |  |
+| Aloe rauhii |  |  |
+| Aloe suzannae |  |  |
+| Aloe versicolor |  |  |
+| Aloe vossii |  |  |
+| Magnoliaceae |  |  |
+|  |  | Magnolia liliifera var. obovata #1 (Nepal) |
+| Malvaceae |  |  |
+|  | Adansonia granididieri #16 Baobab |  |
+| Meliaceae Mogani, Cedri |  |  |
+|  | Cedrela spp. #6 [soltanto le popolazioni neotropicali <br>(America centrale e meridionale)] |  |
+|  | Khaya spp. #17 (riguarda soltanto le popolazioni africane)<br>Mogano africano |  |
+|  | Swietenia humilis #4 |  |
+|  | Swietenia macrophylla #6 [soltanto le popolazioni neotropicali <br>(America centrale e meridionale)] |  |
+|  | Swietenia mahagoni #5 |  |
+| Nepenthaceae |  |  |
+|  | Nepenthes spp. #4 |  |
+| Nepenthes khasiana |  |  |
+| Nepenthes rajah |  |  |
+| Oleaceae Olivi, Frassini |  |  |
+|  |  | Fraxinus mandshurica #5 (Federazione russa) |
+| Orchidaceae Orchidee |  |  |
+|  | Orchidaceae spp.[^71] #4 comprende, tra le altre, il salep |  |
+| Aerangis ellisii[^72] |  |  |
+| Cattleya jongheana[^73] |  |  |
+| Cattleya lobata[^74] |  |  |
+| Dendrobium cruentum[^75] |  |  |
+| Mexipedium xerophyticum[^76] |  |  |
+| Paphiopedilum spp.[^77] |  |  |
+| Peristeria elata[^78] |  |  |
+| Phragmipedium spp.[^79] |  |  |
+| Renanthera imschootiana[^80] |  |  |
+| Orobanchaceae |  |  |
+|  | Cistanche deserticola #4 |  |
+| Palmae (Arecaceae) Palme |  |  |
+|  | Beccariophoenix madagascariensis #4 |  |
+|  | Dypsis decasyi #4 |  |
+| Dypsis decipiens |  |  |
+|  | Lemurophoenix halleuxii |  |
+|  |  | Lodoicea maldivica #13 (Seychelles) Cocco di mare (noce delle Seychelles) |
+|  | Marojejya darianii |  |
+|  | Ravenea louvelii |  |
+|  | Ravenea rivularis |  |
+|  | Satranala decussilvae |  |
+|  | Voanioala gerardii |  |
+| Papaveraceae |  |  |
+|  |  | Meconopsis regia #1 (Nepal) |
+| Passifloraceae |  |  |
+|  | Adenia firingalavensis |  |
+|  | Adenia olaboensis |  |
+|  |  | Adenia spinosa (Sudafrica) |
+|  | Adenia subsessilifolia |  |
+| **Pedaliaceae** Familia delle pedaliacee |  |  |
+|  | Uncarina grandidieri |  |
+|  | Uncarina stellulifera |  |
+| Pinaceae |  |  |
+| Abies guatemalensis |  |  |
+|  |  | Pinus koraiensis #5 (Russia) |
+| Podocarpaceae |  |  |
+|  |  | Podocarpus neriifolius #1 (Nepal) |
+| Podocarpus parlatorei |  |  |
+| Portulacaceae |  |  |
+|  | Anacampseros spp. #4 |  |
+|  | Avonia spp. #4 |  |
+|  | Lewisia serrata #4 |  |
+|  |  | Portulacaria pygmaea (Sudafrica) |
+| Primulaceae |  |  |
+|  | Cyclamen[^81] spp. #4 |  |
+| Ranunculaceae |  |  |
+|  | Adonis vernalis #2 |  |
+|  | Hydrastis canadensis #8 |  |
+| Rosaceae |  |  |
+|  | Prunus africana #4 |  |
+| Rubiaceae |  |  |
+| Balmea stormiae |  |  |
+| Santalaceae |  |  |
+|  | Osyris lanceolata #2 (Popolazioni di Burundi, Etiopia, Kenya, Ruanda, Uganda e Repubblica Unita della Tanzania) |  |
+| Sarraceniaceae |  |  |
+|  | Sarracenia spp. #4 (ad eccezione delle specie elencate nell’allegato I) |  |
+| Sarracenia oreophila |  |  |
+| Sarracenia rubra ssp. alabamensis |  |  |
+| Sarracenia rubra ssp. jonesii |  |  |
+| Scrophulariaceae |  |  |
+|  | Picrorhiza kurrooa #2 (eccetto Picrorhiza scrophulariiflora) |  |
+| Stangeriaceae |  |  |
+|  | Bowenia spp. #4 |  |
+| Stangeria eriopus |  |  |
+| Taxaceae |  |  |
+|  | Taxus chinensis comprese le sottospecie #2 |  |
+|  | Taxus cuspidata comprese le sottospecie[^82] #2 |  |
+|  | Taxus fuana comprese le sottospecie #2 |  |
+|  | Taxus sumatrana comprese le sottospecie #2 |  |
+|  | Taxus wallichiana #2 |  |
+| Thymelaeaceae (Aquilariaceae) |  |  |
+|  | Aquilaria spp. #14 Legno di agar |  |
+|  | Gonystylus spp. #4 Ramino |  |
+|  | Gyrinops spp. #14 Legno di agar |  |
+| Trochodendraceae |  |  |
+|  |  | Tetracentron sinense #1 (Nepal) |
+| Valerianaceae |  |  |
+|  | Nardostachys grandiflora #2 |  |
+| Vitaceae |  |  |
+|  | Cyphostemma elephantopus |  |
+|  | Cyphostemma laza |  |
+|  | Cyphostemma montagnacii |  |
+| Welwitschiaceae |  |  |
+|  | Welwitschia mirabilis #4 |  |
+| Zamiaceae |  |  |
+|  | Zamiaceae spp.#4 (ad eccezione delle specie elencate nell’allegato I) |  |
+| Ceratozamia spp. |  |  |
+| Encephalartos spp. |  |  |
+| Microcycas calocoma |  |  |
+| Zamia restrepoi |  |  |
+| Zingiberaceae |  |  |
+|  | Hedychium philippinense #4 |  |
+|  | Siphonochilus aethiopicus (popolazioni del Mozambico, Sudafrica, <br>Swaziland [Eswatini] e Zimbabwe) |  |
+| Zygophyllaceae |  |  |
+|  | *Bulnesia sarmientoi*#11 Palo Santo, Lignum vitae del Paraguay, guaiaco |  |
+|  | Guaiacum spp. #2 |  |
 
 Allegato IV
 
 # Convenzione sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione
 
-|  |  | Permesso d’esportazione n°:..................... |
+|  |  | Permesso d’esportazione n°:………………… |
 |---|---|---|
-| Paese esportatore: ................................ |  | Valido sino: (data) ................................... |
+| Paese esportatore: ………………………….. |  | Valido sino: (data) …………………………….. |
 
-Permesso rilasciato a: ..................................................................................................
+Permesso rilasciato a: ……………………………………………………………………………………..
 
-- indirizzo: .........................................................................................................
+- indirizzo: ……………………………………………………………………………………………
 
-che dichiara di conoscere i disposti della Convenzione, per l’esportazione di: ...........
+che dichiara di conoscere i disposti della Convenzione, per l’esportazione di: ………..
 
 (esemplare(i), o parte(i) o prodotti(i) di esemplare(i)*
 
@@ -476,22 +2403,22 @@ che dichiara di conoscere i disposti della Convenzione, per l’esportazione di:
 |  | Allegato II:** |
 |  | Allegato III della Convenzione come precisato qui sotto:** |
 
-(allevato in cattività o coltivato in: .........................................................................)**
+(allevato in cattività o coltivato in: ……………………………………………………………….)**
 
-Questo(i) esemplare(i) è (sono) spedito(i) a: ...............................................................
+Questo(i) esemplare(i) è (sono) spedito(i) a: ………………………………………………………
 
-| indirizzo: .............................................. |  | Paese: ....................................................... |
+| indirizzo: ………………………………………. |  | Paese: ………………………………………………. |
 |---|---|---|
-| ............................................................... |  |  |
-| ............................................................... |  |  |
-| a: ........................................................... |  | il: .............................................................. |
+| ……………………………………………………… |  |  |
+| ……………………………………………………… |  |  |
+| a: ………………………………………………….. |  | il: …………………………………………………….. |
 
-| ............................................................... |  |  |
+| ……………………………………………………… |  |  |
 |---|---|---|
 | (firma del titolare del permesso) |  |  |
-| a: ........................................................... |  | il: .............................................................. |
+| a: ………………………………………………….. |  | il: …………………………………………………….. |
 
-|  |  | .................................................................. |
+|  |  | ………………………………………………………… |
 |---|---|---|
 |  |  | (bollo e firma dell’organo di gestione che rilascia il permesso) |
 
@@ -522,32 +2449,32 @@ Timbri dell’autorità d’ispezione:
 
 Campo d’applicazione della Convenzione il 24 aprile 2017
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 30 ottobre | 1985 A | 28 gennaio | 1986 |
 | Albania | 27 giugno | 2003 A | 25 settembre | 2003 |
 | Algeria | 23 novembre | 1983 A | 21 febbraio | 1984 |
 | Angola | 2 ottobre | 2013 A | 31 dicembre | 2013 |
 | Antigua e Barbuda | 8 luglio | 1997 A | 6 ottobre | 1997 |
-| Arabia Saudita<sup>*</sup> | 12 marzo | 1996 A | 10 giugno | 1996 |
-| Argentina<sup>*</sup> | 8 gennaio | 1981 | 8 aprile | 1981 |
+| Arabia Saudita* | 12 marzo | 1996 A | 10 giugno | 1996 |
+| Argentina* | 8 gennaio | 1981 | 8 aprile | 1981 |
 | Armenia | 23 ottobre | 2008 A | 21 gennaio | 2009 |
 | Australia | 29 luglio | 1976 | 27 ottobre | 1976 |
-| Austria<sup>*</sup> | 27 gennaio | 1982 A | 27 aprile | 1982 |
+| Austria* | 27 gennaio | 1982 A | 27 aprile | 1982 |
 | Azerbaigian | 23 novembre | 1998 A | 21 febbraio | 1999 |
 | Bahamas | 20 giugno | 1979 A | 18 settembre | 1979 |
 | Bahrein | 19 agosto | 2012 A | 17 novembre | 2012 |
 | Bangladesh | 20 novembre | 1981 | 18 febbraio | 1982 |
 | Barbados | 9 dicembre | 1992 A | 9 marzo | 1993 |
 | Belarus | 10 agosto | 1995 A | 8 novembre | 1995 |
-| Belgio<sup>*</sup> | 3 ottobre | 1983 | 1° gennaio | 1984 |
+| Belgio* | 3 ottobre | 1983 | 1° gennaio | 1984 |
 | Belize | 19 agosto | 1986 S | 21 settembre | 1981 |
 | Benin | 28 febbraio | 1984 A | 28 maggio | 1984 |
 | Bhutan | 15 agosto | 2002 A | 13 novembre | 2002 |
 | Bolivia | 6 luglio | 1979 | 4 ottobre | 1979 |
 | Bosnia ed Erzegovina | 21 gennaio | 2009 A | 21 aprile | 2009 |
 | Botswana | 14 novembre | 1977 A | 12 febbraio | 1978 |
-| Brasile<sup>*</sup> | 6 agosto | 1975 | 4 novembre | 1975 |
+| Brasile* | 6 agosto | 1975 | 4 novembre | 1975 |
 | Brunei | 4 maggio | 1990 A | 2 agosto | 1990 |
 | Bulgaria | 16 gennaio | 1991 A | 16 aprile | 1991 |
 | Burkina Faso | 13 ottobre | 1989 A | 11 gennaio | 1990 |
@@ -556,10 +2483,10 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Camerun | 5 giugno | 1981 A | 3 settembre | 1981 |
 | Canada | 10 aprile | 1975 | 9 luglio | 1975 |
 | Capo Verde | 10 agosto | 2005 A | 8 novembre | 2005 |
-| Ceca, Repubblica<sup>*</sup> | 14 aprile | 1993 S | 1° gennaio | 1993 |
+| Ceca, Repubblica* | 14 aprile | 1993 S | 1° gennaio | 1993 |
 | Ciad | 2 febbraio | 1989 A | 3 maggio | 1989 |
 | Cile | 14 febbraio | 1975 | 1° luglio | 1975 |
-| Cina<sup>*</sup> | 8 gennaio | 1981 A | 8 aprile | 1981 |
+| Cina* | 8 gennaio | 1981 A | 8 aprile | 1981 |
 | Hong Kong <sup>a</sup> | 9 giugno | 1997 | 1° luglio | 1997 |
 | Macao <sup>b</sup> | 6 dicembre | 1999 | 20 dicembre | 1999 |
 | Cipro | 18 ottobre | 1974 | 1° luglio | 1975 |
@@ -567,37 +2494,38 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Comore | 23 novembre | 1994 A | 21 febbraio | 1995 |
 | Congo (Brazzaville) | 31 gennaio | 1983 A | 1° maggio | 1983 |
 | Congo (Kinshasa) | 20 luglio | 1976 A | 18 ottobre | 1976 |
-| Corea (Sud)<sup>*</sup> | 9 luglio | 1993 A | 7 ottobre | 1993 |
+| Corea (Sud)* | 9 luglio | 1993 A | 7 ottobre | 1993 |
 | Costa Rica | 30 giugno | 1975 | 28 settembre | 1975 |
 | Croazia | 14 marzo | 2000 A | 12 giugno | 2000 |
-| Cuba<sup>*</sup> | 20 aprile | 1990 A | 19 luglio | 1990 |
+| Cuba* | 20 aprile | 1990 A | 19 luglio | 1990 |
 | Côte d’Ivoire | 21 novembre | 1994 A | 19 febbraio | 1995 |
-| Danimarca<sup>*</sup> | 26 luglio | 1977 | 24 ottobre | 1977 |
-| Groenlandia<sup>*</sup> | 26 luglio | 1977 | 24 ottobre | 1977 |
-| Isole Faeröer<sup>*</sup> | 26 luglio | 1977 | 24 ottobre | 1977 |
+| Danimarca* | 26 luglio | 1977 | 24 ottobre | 1977 |
+| Groenlandia* | 26 luglio | 1977 | 24 ottobre | 1977 |
+| Isole Faeröer* | 26 luglio | 1977 | 24 ottobre | 1977 |
 | Dominica | 4 agosto | 1995 A | 2 novembre | 1995 |
 | Dominicana Repubblica | 17 dicembre | 1986 A | 17 marzo | 1987 |
 | Ecuador | 11 febbraio | 1975 | 1° luglio | 1975 |
 | Egitto | 4 gennaio | 1978 | 4 aprile | 1978 |
 | El Salvador | 30 aprile | 1987 A | 29 luglio | 1987 |
-| Emirati Arabi Uniti<sup>*</sup> | 8 febbraio | 1990 A | 9 maggio | 1990 |
+| Emirati Arabi Uniti* | 8 febbraio | 1990 A | 9 maggio | 1990 |
 | Eritrea | 24 ottobre | 1994 A | 22 gennaio | 1995 |
-| Estonia<sup>*</sup> | 22 luglio | 1992 A | 20 ottobre | 1992 |
+| Estonia* | 22 luglio | 1992 A | 20 ottobre | 1992 |
+| Eswatini | 26 febbraio | 1997 A | 27 maggio | 1997 |
 | Etiopia | 5 aprile | 1989 A | 4 luglio | 1989 |
 | Figi | 30 settembre | 1997 A | 29 dicembre | 1997 |
-| Filippine<sup>*</sup> | 18 agosto | 1981 | 16 novembre | 1981 |
-| Finlandia<sup>*</sup> | 10 maggio | 1976 A | 8 agosto | 1976 |
-| Francia<sup>*</sup> | 11 maggio | 1978 | 9 agosto | 1978 |
+| Filippine* | 18 agosto | 1981 | 16 novembre | 1981 |
+| Finlandia* | 10 maggio | 1976 A | 8 agosto | 1976 |
+| Francia* | 11 maggio | 1978 | 9 agosto | 1978 |
 | Gabon | 13 febbraio | 1989 A | 14 maggio | 1989 |
 | Gambia | 26 agosto | 1977 A | 24 novembre | 1977 |
 | Georgia | 13 settembre | 1996 A | 12 dicembre | 1996 |
-| Germania<sup>*</sup> | 22 marzo | 1976 | 20 giugno | 1976 |
+| Germania* | 22 marzo | 1976 | 20 giugno | 1976 |
 | Ghana | 14 novembre | 1975 | 12 febbraio | 1976 |
 | Giamaica | 23 aprile | 1997 A | 22 luglio | 1997 |
-| Giappone<sup>*</sup> | 6 agosto | 1980 | 4 novembre | 1980 |
+| Giappone* | 6 agosto | 1980 | 4 novembre | 1980 |
 | Gibuti | 7 febbraio | 1992 A | 7 maggio | 1992 |
 | Giordania | 14 dicembre | 1978 A | 14 marzo | 1979 |
-| Grecia<sup>*</sup> | 8 ottobre | 1992 A | 6 gennaio | 1993 |
+| Grecia* | 8 ottobre | 1992 A | 6 gennaio | 1993 |
 | Grenada | 30 agosto | 1999 A | 28 novembre | 1999 |
 | Guatemala | 7 novembre | 1979 | 5 febbraio | 1980 |
 | Guinea | 21 settembre | 1981 A | 20 dicembre | 1981 |
@@ -606,33 +2534,33 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Guyana | 27 maggio | 1977 A | 25 agosto | 1977 |
 | Honduras | 15 marzo | 1985 A | 13 giugno | 1985 |
 | India | 20 luglio | 1976 | 18 ottobre | 1976 |
-| Indonesia<sup>*</sup> | 28 dicembre | 1978 A | 28 marzo | 1979 |
+| Indonesia* | 28 dicembre | 1978 A | 28 marzo | 1979 |
 | Iran | 3 agosto | 1976 | 1° novembre | 1976 |
 | Iraq | 5 febbraio | 2014 A | 6 maggio | 2014 |
-| Irlanda<sup>*</sup> | 8 gennaio | 2002 | 8 aprile | 2002 |
-| Islanda<sup>*</sup> | 3 gennaio | 2000 A | 2 aprile | 2000 |
+| Irlanda* | 8 gennaio | 2002 | 8 aprile | 2002 |
+| Islanda* | 3 gennaio | 2000 A | 2 aprile | 2000 |
 | Israele | 18 dicembre | 1979 | 17 marzo | 1980 |
-| Italia<sup>*</sup> | 2 ottobre | 1979 | 31 dicembre | 1979 |
+| Italia* | 2 ottobre | 1979 | 31 dicembre | 1979 |
 | Kazakstan | 20 gennaio | 2000 A | 19 aprile | 2000 |
 | Kenya | 13 dicembre | 1978 | 13 marzo | 1979 |
 | Kirghizistan | 4 giugno | 2007 A | 2 settembre | 2007 |
-| Kuwait<sup>*</sup> | 12 agosto | 2002 | 10 novembre | 2002 |
+| Kuwait* | 12 agosto | 2002 | 10 novembre | 2002 |
 | Laos | 1° marzo | 2004 A | 30 maggio | 2004 |
 | Lesotho | 1° ottobre | 2003 | 30 dicembre | 2003 |
-| Lettonia<sup>*</sup> | 11 febbraio | 1997 A | 12 maggio | 1997 |
+| Lettonia* | 11 febbraio | 1997 A | 12 maggio | 1997 |
 | Libano | 25 febbraio | 2013 | 26 maggio | 2013 |
 | Liberia | 11 marzo | 1981 A | 9 giugno | 1981 |
 | Libia | 28 gennaio | 2003 A | 28 aprile | 2003 |
-| Liechtenstein<sup>*</sup> | 30 novembre | 1979 A | 28 febbraio | 1980 |
+| Liechtenstein* | 30 novembre | 1979 A | 28 febbraio | 1980 |
 | Lituania | 10 dicembre | 2001 A | 9 marzo | 2002 |
-| Lussemburgo<sup>*</sup> | 13 dicembre | 1983 | 12 marzo | 1984 |
-| Macedonia<sup>*</sup> | 4 luglio | 2000 A | 2 ottobre | 2000 |
+| Lussemburgo* | 13 dicembre | 1983 | 12 marzo | 1984 |
+| Macedonia del Nord* | 4 luglio | 2000 A | 2 ottobre | 2000 |
 | Madagascar | 20 agosto | 1975 | 18 novembre | 1975 |
-| Malawi<sup>*</sup> | 5 febbraio | 1982 A | 6 maggio | 1982 |
+| Malawi* | 5 febbraio | 1982 A | 6 maggio | 1982 |
 | Malaysia | 20 ottobre | 1977 A | 18 gennaio | 1978 |
 | Maldive | 12 dicembre | 2012 A | 12 marzo | 2013 |
 | Mali | 18 luglio | 1994 A | 16 ottobre | 1994 |
-| Malta<sup>*</sup> | 17 aprile | 1989 A | 16 luglio | 1989 |
+| Malta* | 17 aprile | 1989 A | 16 luglio | 1989 |
 | Marocco | 16 ottobre | 1975 | 14 gennaio | 1976 |
 | Mauritania | 13 marzo | 1998 | 11 giugno | 1998 |
 | Maurizio | 28 aprile | 1975 | 27 luglio | 1975 |
@@ -643,29 +2571,29 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Montenegro | 26 marzo | 2007 S | 3 giugno | 2006 |
 | Mozambico | 25 marzo | 1981 A | 23 giugno | 1981 |
 | Myanmar | 13 giugno | 1997 A | 11 settembre | 1997 |
-| Namibia<sup>*</sup> | 18 dicembre | 1990 A | 18 marzo | 1991 |
+| Namibia* | 18 dicembre | 1990 A | 18 marzo | 1991 |
 | Nepal | 18 giugno | 1975 A | 16 settembre | 1975 |
 | Nicaragua | 6 agosto | 1977 A | 4 novembre | 1977 |
 | Niger | 8 settembre | 1975 | 7 dicembre | 1975 |
 | Nigeria | 9 maggio | 1974 | 1° luglio | 1975 |
-| Norvegia<sup>*</sup> | 27 luglio | 1976 | 25 ottobre | 1976 |
-| Nuova Zelanda<sup>*</sup> <sup>c</sup> | 10 maggio | 1989 A | 8 agosto | 1989 |
+| Norvegia* | 27 luglio | 1976 | 25 ottobre | 1976 |
+| Nuova Zelanda* <sup>c</sup> | 10 maggio | 1989 A | 8 agosto | 1989 |
 | Oman | 19 marzo | 2008 A | 17 giugno | 2008 |
-| Paesi Bassi<sup>*</sup> | 19 aprile | 1984 | 18 luglio | 1984 |
+| Paesi Bassi* | 19 aprile | 1984 | 18 luglio | 1984 |
 | Aruba | 29 dicembre | 1994 | 29 marzo | 1995 |
 | Curaçao | 7 aprile | 1999 | 6 giugno | 1999 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 7 aprile | 1999 | 6 giugno | 1999 |
 | Sint Maarten | 7 aprile | 1999 | 6 giugno | 1999 |
 | Pakistan | 20 aprile | 1976 A | 19 luglio | 1976 |
-| Palau<sup>*</sup> | 16 aprile | 2004 A | 15 luglio | 2004 |
+| Palau* | 16 aprile | 2004 A | 15 luglio | 2004 |
 | Panama | 17 agosto | 1978 | 15 novembre | 1978 |
 | Papua Nuova Guinea | 12 dicembre | 1975 A | 11 marzo | 1976 |
 | Paraguay | 15 novembre | 1976 | 13 febbraio | 1977 |
 | Perù | 27 giugno | 1975 | 25 settembre | 1975 |
-| Polonia<sup>*</sup> | 12 dicembre | 1989 | 12 marzo | 1990 |
-| Portogallo<sup>*</sup> | 11 dicembre | 1980 | 11 marzo | 1981 |
-| Qatar<sup>*</sup> | 8 maggio | 2001 A | 6 agosto | 2001 |
-| Regno Unito<sup>*</sup> | 2 agosto | 1976 | 31 ottobre | 1976 |
+| Polonia* | 12 dicembre | 1989 | 12 marzo | 1990 |
+| Portogallo* | 11 dicembre | 1980 | 11 marzo | 1981 |
+| Qatar* | 8 maggio | 2001 A | 6 agosto | 2001 |
+| Regno Unito* | 2 agosto | 1976 | 31 ottobre | 1976 |
 | Anguilla | 27 febbraio | 2014 | 27 febbraio | 2014 |
 | Bermuda | 2 agosto | 1976 A | 31 ottobre | 1976 |
 | Gibilterra | 2 agosto | 1976 A | 31 ottobre | 1976 |
@@ -681,11 +2609,11 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | gruppo Pitcairn (Ducie, Oeno,<br> Henderson e Pitcairn) | 2 agosto | 1976 A | 31 ottobre | 1976 |
 | Rep. Centrafricana | 27 agosto | 1980 A | 25 novembre | 1980 |
 | Romania | 18 agosto | 1994 A | 16 novembre | 1994 |
-| Russia<sup>*</sup> | 9 settembre | 1976 | 8 dicembre | 1976 |
+| Russia* | 9 settembre | 1976 | 8 dicembre | 1976 |
 | Ruanda | 20 ottobre | 1980 A | 18 gennaio | 1981 |
 | Saint Kitts e Nevis | 14 febbraio | 1994 A | 15 maggio | 1994 |
 | Saint Lucia | 15 dicembre | 1982 A | 15 marzo | 1983 |
-| Saint Vincent e Grenadine<sup>*</sup> | 30 novembre | 1988 A | 28 febbraio | 1989 |
+| Saint Vincent e Grenadine* | 30 novembre | 1988 A | 28 febbraio | 1989 |
 | Salomone, Isole | 26 marzo | 2007 A | 24 giugno | 2007 |
 | Samoa | 9 novembre | 2004 A | 7 febbraio | 2005 |
 | San Marino | 22 luglio | 2005 A | 20 ottobre | 2005 |
@@ -695,19 +2623,18 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Serbia | 27 febbraio | 2002 A | 28 maggio | 2002 |
 | Sierra Leone | 28 ottobre | 1994 A | 26 gennaio | 1995 |
 | Singapore | 30 novembre | 1986 A | 28 febbraio | 1987 |
-| Siria<sup>*</sup> | 30 aprile | 2003 A | 29 luglio | 2003 |
-| Slovacchia<sup>*</sup> | 2 marzo | 1993 S | 1° gennaio | 1993 |
+| Siria* | 30 aprile | 2003 A | 29 luglio | 2003 |
+| Slovacchia* | 2 marzo | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 24 gennaio | 2000 A | 23 aprile | 2000 |
 | Somalia | 2 dicembre | 1985 A | 2 marzo | 1986 |
-| Spagna<sup>*</sup> | 30 maggio | 1986 A | 28 agosto | 1986 |
+| Spagna* | 30 maggio | 1986 A | 28 agosto | 1986 |
 | Sri Lanka | 4 maggio | 1979 A | 2 agosto | 1979 |
-| Stati Uniti<sup>*</sup> | 14 gennaio | 1974 | 1° luglio | 1975 |
-| Sudafrica<sup>*</sup> | 15 luglio | 1975 | 13 ottobre | 1975 |
+| Stati Uniti* | 14 gennaio | 1974 | 1° luglio | 1975 |
+| Sudafrica* | 15 luglio | 1975 | 13 ottobre | 1975 |
 | Sudan | 26 ottobre | 1982 | 24 gennaio | 1983 |
-| Suriname<sup>*</sup> | 17 novembre | 1980 A | 15 febbraio | 1981 |
-| Svezia<sup>*</sup> | 20 agosto | 1974 | 1° luglio | 1975 |
-| Svizzera<sup>*</sup> | 9 luglio | 1974 | 1° luglio | 1975 |
-| Swaziland | 26 febbraio | 1997 A | 27 maggio | 1997 |
+| Suriname* | 17 novembre | 1980 A | 15 febbraio | 1981 |
+| Svezia* | 20 agosto | 1974 | 1° luglio | 1975 |
+| Svizzera* | 9 luglio | 1974 | 1° luglio | 1975 |
 | Tagikistan | 31 dicembre | 2015 | 30 marzo | 2016 |
 | Tanzania | 29 novembre | 1979 | 27 febbraio | 1980 |
 | Thailandia | 21 gennaio | 1983 | 21 aprile | 1983 |
@@ -718,7 +2645,7 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Turchia | 23 settembre | 1996 A | 22 dicembre | 1996 |
 | Ucraina | 30 dicembre | 1999 A | 29 marzo | 2000 |
 | Uganda | 18 luglio | 1991 A | 16 ottobre | 1991 |
-| Ungheria<sup>*</sup> | 29 maggio | 1985 A | 27 agosto | 1985 |
+| Ungheria* | 29 maggio | 1985 A | 27 agosto | 1985 |
 | Unione europea* | 9 aprile | 2015 | 8 luglio | 2015 |
 | Uruguay | 2 aprile | 1975 | 1° luglio | 1975 |
 | Uzbekistan | 10 luglio | 1997 A | 8 ottobre | 1997 |
@@ -728,11 +2655,11 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Yemen | 5 maggio | 1997 A | 3 agosto | 1997 |
 | Zambia | 24 novembre | 1980 A | 22 febbraio | 1981 |
 | Zimbabwe | 19 maggio | 1981 A | 17 agosto | 1981 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet della CITES: www.cites.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 31 ott. 1976 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Dal 22 apr. 1987 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 22 nov. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>c</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet della CITES: www.cites.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 31 ott. 1976 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Dal 22 apr. 1987 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una<br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 22 nov. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>c</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
-# Campo d’applicazione dell’emendamento dell’articolo XI numero 3 lettera a il 24 aprile 2017[^66]
+Campo d’applicazione dell’emendamento dell’articolo XI numero 3 lettera a il 24 aprile 2017
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Africa del Sud | 1° ottobre | 1982 | 13 aprile | 1987 |
 | Albania | 27 giugno | 2003 | 25 settembre | 2003 |
@@ -780,6 +2707,7 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Emirati arabi uniti | 8 febbraio | 1990 | 9 maggio | 1990 |
 | Eritrea | 24 ottobrre | 1994 | 22 gennaio | 1995 |
 | Estonia | 22 luglio | 1992 | 20 ottobre | 1992 |
+| Eswatini | 26 febbraio | 1997 A | 27 maggio | 1997 |
 | Etiopia | 5 aprile | 1989 | 4 luglio | 1989 |
 | Figi | 30 settembre | 1997 | 29 dicembre | 1997 |
 | Finlandia | 5 aprile | 1983 | 13 aprile | 1987 |
@@ -815,7 +2743,7 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Liechtenstein | 21 aprile | 1980 | 13 aprile | 1987 |
 | Lituania | 10 dicembre | 2001 | 9 marzo | 2002 |
 | Lussemburgo | 29 agosto | 1989 | 28 ottobre | 1989 |
-| Macedonia | 4 luglio | 2000 | 2 ottobre | 2000 |
+| Macedonia del Nord | 4 luglio | 2000 | 2 ottobre | 2000 |
 | Madagascar | 11 marzo | 1983 | 13 aprile | 1987 |
 | Maldive | 12 dicembre | 2012 | 12 marzo | 2013 |
 | Mali | 18 luglio | 1994 | 16 ottobre | 1994 |
@@ -884,7 +2812,6 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Suriname | 17 agosto | 1981 | 13 aprile | 1987 |
 | Svezia | 25 febbraio | 1980 | 13 aprile | 1987 |
 | Svizzera | 23 febbraio | 1981 | 13 aprile | 1987 |
-| Swaziland | 26 febbraio | 1997 | 27 maggio | 1997 |
 | Tagikistan | 31 dicembre | 2015 | 30 marzo | 2016 |
 | Togo | 5 gennaio | 1981 | 13 aprile | 1987 |
 | Tonga | 22 luglio | 2016 | 20 ottobre | 2016 |
@@ -902,9 +2829,11 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 | Yemen | 5 maggio | 1997 | 3 agosto | 1997 |
 | Zimbabwe | 14 luglio | 1981 | 13 aprile | 1987 |
 
-## Campo d’applicazione dell’emendamento dell’articolo XXI <br>il 24 aprile 2017[^67]
+Campo d’applicazione dell’emendamento dell’articolo XXI
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+il 24 aprile 2017
+
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Antigua e Barbuda | 8 luglio | 1997 | 29 novembre | 2013 |
 | Argentina | 19 dicembre | 1990 | 29 novembre | 2013 |
@@ -1033,14 +2962,14 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 [^3]: Nuovo testo giusta l’emendamento del 22 giu. 1979, approvato dall’AF l’11 dic. 1980 ed entrato in vigore per la Svizzera il 13 apr. 1987 (RU 1987 1009, 1982 801). Vedi anche il campo d’applicazione di detto emendamento alla fine del presente testo.
 [^4]: Nuovo testo giusta l’emendamento del 30 apr. 1983, approvato dall’AF 28 set. 1994 ed emtrato in vigore per la Svizzera il 29 nov. 2013 (RU 2013 4103; FF 1994 II 351).
 [^5]: RS 0.120
-[^6]: Secondo il codice HS Code 44.09 il legno lavorato viene definito nel modo seguente: legno (incl. escl. liste e tavolette per parquet, non riunite), profilato lungo uno o più bordi, estremità o superfici (con incastri semplici, scanalato, sagomato a forma di battente, con limbelli, smussato, con incastri a V, con modanature, arrotondamenti o simili), anche piallato, levigato o incollato con giunture alle estremità.
+[^6]: Secondo il codice HS Code 44.09 il legno lavorato viene definito nel modo seguente: legno (incl. liste e tavolette per parquet, non riunite), profilato lungo uno o più bordi, estremità o superfici (con incastri semplici, scanalato, sagomato a forma di battente, con limbelli, smussato, con incastri a V, con modanature, arrotondamenti o simili), anche piallato, levigato o incollato con giunture alle estremità.
 [^7]: Gli esemplari della forma domestica, chiamata Bos frontalis, non sottostanno alle disposizioni della Conv.
 [^8]: Gli esemplari della forma domestica, chiamata Bos grunniens, non sottostanno alle disposizioni della Conv.
 [^9]: Gli esemplari della forma domestica, chiamata Bubalus bubalis, non sottostanno alle disposizioni della Conv.
 [^10]: Gli esemplari della forma domestica non sottostanno alle disposizioni della Conv.
 [^11]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
 [^12]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^13]: Al fine esclusivo di permettere il commercio internazionale di fibre di vigogna (Vicugna vicugna) e dei prodotti derivati, solo nel caso in cui le fibre provengono dalla tosatura di vigogne vive. La commercializzazione dei prodotti derivati dalle fibre è consentita solo se si osservano le disposizioni elencate di seguito: a) qualunque persona fisica o giuridica che lavora le fibre di vigogna per produrre tessuti o indumenti deve richiedere un’autorizzazione all’autorità pertinente del Paese d’origine [Paese d’origine: uno degli Stati nei quali vive la specie in questione, vale a dire: Argentina, Bolivia, Cile, Ecuador e Peru] per utilizzare la dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE]» adottato dai Paesi d’origine della specie che sono firmatari del «Convenio para la Conservación y Manejo de la Vicuña»; b) i tessuti o gli indumenti commercializzati devono essere contrassegnati o identificati osservando le disposizioni in appresso: i) per il commercio internazionale di tessuti prodotti a partire da fibre di lana tosata da vigogne vive, sia che il tessuto venga prodotto all’interno oppure all’esterno dei Paesi nei quali questi animali vivono, devono essere apposti la dicitura, il marchio o il logo affinché il Paese d’origine possa essere identificato. La dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE]» ha il formato riportato di seguito: La dicitura, il marchio o il logo devono essere apposti sul retro del tessuto. Inoltre le cimose del tessuto devono portare la dicitura VICUÑA [PAESE D’ORIGINE]; ii) per il commercio internazionale di indumenti prodotti a partire da fibre di lana tosata da vigogne vive, sia che l’indumento venga prodotto all’interno oppure all’esterno dei Paesi nei quali vivono questi animali, devono essere apposti la dicitura, il marchio o il logo di cui al paragrafo b), i). Ciascun indumento deve essere fornito di un’etichetta dove compaiono la dicitura, il marchio o il logo di cui al paragrafo b), i). Se gli indumenti sono prodotti al di fuori del Paese d’origine, deve essere indicato anche il nome dello Stato dove sono stati prodotti, in aggiunta alla dicitura, al marchio o al logo di cui al paragrafo b), i); c) per il commercio internazionale di prodotti artigianali fabbricati a partire da fibre tosate da vigogne vive e prodotti all’interno dei Paesi nei quali vivono questi animali devono essere apposti la dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE] – ARTESANÍA» nel formato riportato di seguito: d) se per la produzione dei tessuti o degli indumenti vengono utilizzate fibre di lana tosata da vigogne vive provenienti da diversi Paesi d’origine, è necessario utilizzare la dicitura, il marchio o il logo per ciascun Paese d’origine come illustrato ai paragrafi b), i) e ii); e) tutti gli altri esemplari sono considerati come appartenenti alle specie elencate nell’appendice I e il loro commercio è disciplinato in conformità delle relative norme.
+[^13]: Al fine esclusivo di permettere il commercio internazionale di fibre di vigogna (Vicugna vicugna) e dei prodotti derivati, solo nel caso in cui le fibre provengono dalla tosatura di vigogne vive. La commercializzazione dei prodotti derivati dalle fibre è consentita solo se si osservano le disposizioni elencate di seguito: a) qualunque persona fisica o giuridica che lavora le fibre di vigogna per produrre tessuti o indumenti deve richiedere un’autorizzazione all’autorità pertinente del Paese d’origine [Paese d’origine: uno degli Stati nei quali vive la specie in questione, vale a dire: Argentina, Bolivia, Cile, Ecuador e Peru] per utilizzare la dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE]» adottato dai Paesi d’origine della specie che sono firmatari del «Convenio para la Conservación y Manejo de la Vicuña»; b) i tessuti o gli indumenti commercializzati devono essere contrassegnati o identificati osservando le disposizioni in appresso: i) per il commercio internazionale di tessuti prodotti a partire da fibre di lana tosata da vigogne vive, sia che il tessuto venga prodotto all’interno oppure all’esterno dei Paesi nei quali questi animali vivono, devono essere apposti la dicitura, il marchio o il logo affinché il Paese d’origine possa essere identificato. La dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE]» ha il formato riportato di seguito: La dicitura, il marchio o il logo devono essere apposti sul retro del tessuto. Inoltre le cimose del tessuto devono portare la dicitura VICUÑA [PAESE D’ORIGINE], ii) per il commercio internazionale di indumenti prodotti a partire da fibre di lana tosata da vigogne vive, sia che l’indumento venga prodotto all’interno oppure all’esterno dei Paesi nei quali vivono questi animali, devono essere apposti la dicitura, il marchio o il logo di cui al paragrafo b), i). Ciascun indumento deve essere fornito di un’etichetta dove compaiono la dicitura, il marchio o il logo di cui al paragrafo b), i). Se gli indumenti sono prodotti al di fuori del Paese d’origine, deve essere indicato anche il nome dello Stato dove sono stati prodotti, in aggiunta alla dicitura, al marchio o al logo di cui al paragrafo b), i); c) per il commercio internazionale di prodotti artigianali fabbricati a partire da fibre tosate da vigogne vive e prodotti all’interno dei Paesi nei quali vivono questi animali devono essere apposti la dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE] – ARTESANÍA» nel formato riportato di seguito: d) se per la produzione dei tessuti o degli indumenti vengono utilizzate fibre di lana tosata da vigogne vive provenienti da diversi Paesi d’origine, è necessario utilizzare la dicitura, il marchio o il logo per ciascun Paese d’origine come illustrato ai paragrafi b), i) e ii); e) tutti gli altri esemplari sono considerati come appartenenti alle specie elencate nell’appendice I e il loro commercio è disciplinato in conformità delle relative norme.
 [^14]: Escluse le popolazioni di Pecari tajacu di Messico e Stati Uniti.
 [^15]: Gli esemplari della forma domestica non sottostanno alle disposizioni della Conv.
 [^16]: Sono state stabilite le seguenti quote di esportazione annue per gli esemplari vivi e i trofei di caccia: – Botswana 5 – Namibia 150 – Zimbabwe 50 Il commercio di tali esemplari sottostà alle disposizioni dell’art. III della Conv.
@@ -1049,49 +2978,64 @@ Campo d’applicazione della Convenzione il 24 aprile 2017
 [^19]: È stata fissata una quota di esportazione annua pari a zero. Tutti gli esemplari sono considerati appartenenti all’Allegato I e il loro commercio è regolamentato di conseguenza.
 [^20]: Gli esemplari della forma domestica, chiamata Equus asinus, non sottostanno alle disposizioni della Conv.
 [^21]: Al solo scopo di permettere il commercio internazionale di animali vivi destinati a sistemazioni adeguate e accettabili e di trofei di caccia. Tutti gli altri esemplari sono considerati appartenenti a specie incluse nell’Allegato I e il loro commercio è regolamentato di conseguenza.
-[^22]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Manis crassicaudata, Manis javanica e Manis pentadactyla prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^23]: Esclusivamente al fine di permettere il commercio di: a) trofei di caccia, a scopo non commerciale; b) animali vivi destinati a sistemazioni adeguate e accettabili secondo la «Resolution Conf. 11.20» (Rev. CoP17) per Zimbabwe e Botswana, e per progetti di conservazione della specie in situ per Namibia e Sudafrica; c) pelli; d) pelami; e) oggetti in pelle a scopo commerciale e non commerciale per Botswana, Namibia e Sudafrica e a scopo non commerciale per lo Zimbabwe; f) «Ekipas» singolarmente contrassegnati e certificati, inseriti in gioielli lavorati, a scopo non commerciale per la Namibia, e oggetti intagliati in avorio, a scopo non commerciale per lo Zimbabwe; g) avorio grezzo registrato (per Botswana, Namibia, Sudafrica e Zimbabwe: parti di zanne e zanne intere) alle seguenti condizioni: i) soltanto le scorte registrate di proprietà del governo (eccetto l’avorio confiscato e quello di origine sconosciuta); ii) soltanto a partner commerciali che, in base alle verifiche del Segretariato e in accordo con il comitato permanente, dispongano di una normativa nazionale e di controlli sul commercio interno tali da garantire che l’avorio importato non sarà riesportato e che saranno osservate le disposizioni della Ris. Conf.10.10 (Rev. CoP 17) in materia di lavorazione e commercio interni; iii) non prima che il Segretariato abbia verificato i Paesi importatori e le scorte registrate di proprietà del governo; iv) avorio grezzo, esportato in base alla vendita limitata di scorte registrate di proprietà del governo, approvata dalla 14a Conferenza degli Stati parte, vale a dire 20 000 kg per il Botswana, 10 000 kg per la Namibia e 30 000 kg per il Sudafrica; v) oltre alle quantità stabilite alla 12a Conferenza degli Stati parte per Botswana, Namibia, Sudafrica e Zimbabwe, l’avorio di proprietà del governo, registrato entro il 31 gen. 2007 e controllato dal Segretariato, può essere commercializzato e spedito insieme all’avorio di cui alla lettera g) iv), in una sola volta per destinazione, sotto la stretta supervisione del Segretariato; vi) i proventi del commercio sono destinati esclusivamente alla salvaguardia degli elefanti e a programmi di sviluppo della popolazione in zone adiacenti all’areale degli elefanti; vii) le quantità supplementari di cui alla lettera g v. possono essere commercializzate soltanto dopo che il Comitato permanente ha appurato che le suddette condizioni sono soddisfatte; e Su proposta del Segretariato, il Comitato permanente può decidere di far cessare parzialmente o interamente il commercio qualora i Paesi importatori o esportatori non rispettassero le disposizioni pertinenti o qualora il commercio avesse effetti pregiudizievoli per le popolazioni di elefanti. Tutti gli altri esemplari sono considerati appartenenti a specie incluse nell’All. I e il loro commercio è regolamentato di conseguenza.
-[^24]: Gli esemplari delle forme domestiche non sottostanno alle disposizioni della Conv.
-[^25]: È stata fissata una quota pari a zero per la popolazione dell’Ecuador nell’Allegato II, fino all’approvazione di una quota annua da parte del Segretariato e dell’IUCN/SSC Crocodile Specialist Group.
-[^26]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^27]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^22]: Riguarda soltanto il commercio internazionale con animali vivi per progetti di conservazione della specie in situ e soltanto all’interno dell’areale di distribuzione naturale e storico del Ceratotherium simum in Africa.
+[^23]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Manis crassicaudata, Manis javanica e Manis pentadactyla prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^24]: Esclusivamente al fine di permettere il commercio di: a) trofei di caccia, a scopo non commerciale; b) animali vivi destinati a sistemazioni adeguate e accettabili secondo la «Resolution Conf. 11.20» (Rev. CoP17) per Zimbabwe e Botswana, e per progetti di conservazione della specie in situ per Namibia e Sudafrica; c) pelli; d) pelami; e) oggetti in pelle a scopo commerciale e non commerciale per Botswana, Namibia e Sudafrica e a scopo non commerciale per lo Zimbabwe; f) «Ekipas» singolarmente contrassegnati e certificati, inseriti in gioielli lavorati, a scopo non commerciale per la Namibia, e oggetti intagliati in avorio, a scopo non commerciale per lo Zimbabwe; g) avorio grezzo registrato (per Botswana, Namibia, Sudafrica e Zimbabwe: parti di zanne e zanne intere) alle seguenti condizioni: i) soltanto le scorte registrate di proprietà del governo (eccetto l’avorio confiscato e quello di origine sconosciuta), ii) soltanto a partner commerciali che, in base alle verifiche del Segretariato e in accordo con il comitato permanente, dispongano di una normativa nazionale e di controlli sul commercio interno tali da garantire che l’avorio importato non sarà riesportato e che saranno osservate le disposizioni della Ris. Conf.10.10 (Rev. CoP 17) in materia di lavorazione e commercio interni, iii) non prima che il Segretariato abbia verificato i Paesi importatori e le scorte registrate di proprietà del governo, iv) avorio grezzo, esportato in base alla vendita limitata di scorte registrate di proprietà del governo, approvata dalla 14a Conferenza degli Stati parte, vale a dire 20 000 kg per il Botswana, 10 000 kg per la Namibia e 30 000 kg per il Sudafrica, v) oltre alle quantità stabilite alla 12a Conferenza degli Stati parte per Botswana, Namibia, Sudafrica e Zimbabwe, l’avorio di proprietà del governo, registrato entro il 31 gen. 2007 e controllato dal Segretariato, può essere commercializzato e spedito insieme all’avorio di cui alla lettera g) iv), in una sola volta per destinazione, sotto la stretta supervisione del Segretariato, vi) i proventi del commercio sono destinati esclusivamente alla salvaguardia degli elefanti e a programmi di sviluppo della popolazione in zone adiacenti all’areale degli elefanti, vii) le quantità supplementari di cui alla lettera g v. possono essere commercializzate soltanto dopo che il Comitato permanente ha appurato che le suddette condizioni sono soddisfatte; e h) dopo la 14a Conferenza degli Stati parte non sarà presentata alcuna ulteriore proposta di commercio autorizzato di avorio proveniente da popolazioni dell’All. II prima di nove anni dalla data della vendita unica di cui alle lettere g) i), g) ii), g) iii), g) vi) e g) vii). Inoltre, tali ulteriori proposte saranno trattate in conformità alle decisioni 14.77 e 14.88. Su proposta del Segretariato, il Comitato permanente può decidere di far cessare parzialmente o interamente il commercio qualora i Paesi importatori o esportatori non rispettassero le disposizioni pertinenti o qualora il commercio avesse effetti pregiudizievoli per le popolazioni di elefanti. Tutti gli altri esemplari sono considerati appartenenti a specie incluse nell’All. I e il loro commercio è regolamentato di conseguenza.
+[^25]: Gli esemplari delle forme domestiche non sottostanno alle disposizioni della Conv.
+[^26]: Entra in vigore con un ritardo di 12 mesi, ovvero il 26 nov. 2023.
+[^27]: Resta in vigore fino al 25 nov. 2023.
 [^28]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^29]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^30]: È stata fissanta una quota pari a zero per gli esemplari selvatici di Abronia aurita, A. gaiophantasma, A. montecristoi, A. salvadorensis et A. vasconcelosii
-[^31]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^29]: È stata fissata una quota pari a zero per la popolazione dell’Ecuador nell’Allegato II, fino all’approvazione di una quota annua da parte del Segretariato e dell’IUCN/SSC Crocodile Specialist Group.
+[^30]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^31]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
 [^32]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
 [^33]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
 [^34]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^35]: È stata fissata una quota di esportazione annua pari a zero per Cuora aurocapitata, C. flavomarginata, C. galbinifrons, C. mccordi, C. mouhotii, C. pani, C. trifasciata, C. yunnanensis e C. zhoui per gli esemplari prelevati dall’ambiente selvatici a fini prevalentemente commerciali.
-[^36]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^37]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^38]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^39]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Geochelone sulcata prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^40]: Entra in vigore con un ritardo di 12 mesi, ovvero il 28 ago. 2019.
-[^41]: Entra in vigore con un ritardo di 12 mesi, ovvero il 28 ago. 2019.
-[^42]: Entra in vigore con un ritardo di 12 mesi, ovvero il 28 ago. 2019.
-[^43]: Comprende solo la specie Heliopora coerulea. I coralli fossili non sottostanno alle disposizioni della Conv.
-[^44]: I coralli fossili non sottostanno alle disposizioni della Conv.
-[^45]: I coralli fossili non sottostanno alle disposizioni della Conv.
-[^46]: I coralli fossili non sottostanno alle disposizioni della Conv.
-[^47]: I coralli fossili non sottostanno alle disposizioni della Conv.
-[^48]: Gli esemplari dei seguenti ibridi e/o cultivar, riprodotti artificialmente, non sottostanno alle disposizioni della Conv.: – Hatiora x graeseri – Schlumbergera x buckleyi – Schlumbergera russelliana x Schlumbergera truncata – Schlumbergera orssichiana x Schlumbergera truncata – Schlumbergera opuntioides x Schlumbergera truncata – Schlumbergera truncata (cultivar) – Cactaceae spp. varietà senza clorofilla, innestate sui seguenti portainnesti: Harrisia «Jusbertii», Hylocerus trigonus oppure Hylocerus undatus – Opuntia microdasys (cultivar)
-[^49]: Gli esemplari dei seguenti ibridi, cultivar e varietà, riprodotti artificialmente, non sottostanno alle disposizioni della Conv.: – cultivar di Euphorbia trigona; – forme crestate (pettinate) e varietà cromatiche di Euphorbia lactea, innestate su portainnesti di E. neriifolia riprodotti artificialmente; – cultivar di Euphorbia «Milii» (compresa E. x lomi = E. milii x E. lophogona), trasportate in lotti di almeno 100 esemplari e univocamente riconoscibili come esemplari riprodotti artificialmente.
-[^50]: Entra in vigore con un ritardo di 12 mesi, ovvero il 28 ago. 2020
-[^51]: Resta in vigore fino al 28 ago. 2020.
-[^52]: Resta in vigore fino al 28 ago. 2020.
-[^53]: Resta in vigore fino al 28 ago. 2020.
-[^54]: Gli ibridi di Cymbidium, Dendrobium, Phalaenopsis e Vanda, riprodotti artificialmente, non sottostanno alle disposizioni della Conv. e se sono soddisfatte le condizioni a) e b): a) si può facilmente riconoscere che gli esemplari sono stati riprodotti artificialmente e non vi è alcun segno di origine selvatica (es. danni di natura meccanica, forte disidratazione derivante da raccolta, crescita irregolare, dimensione e forma eterogenee rispetto al grado tassonomico di un lotto, alghe o altri epifilli aderenti alle foglie, o lesioni causate da insetti o altri organismi); e b) i) se il trasporto è effettuato quando gli esemplari non hanno ancora raggiunto la fioritura, la spedizione deve consistere di almeno 20 esemplari per ibrido, imballati in singoli contenitori (es. cartoni, scatole, casse o scaffali di container CC); le piante in ogni contenitore devono presentare un elevato grado di uniformità ed essere in buono stato; la spedizione deve essere accompagnata da documenti (es. fattura) in cui sia chiaramente riportato il numero di piante di ciascun ibrido, o ii) se gli esemplari sono trasportati in fase di fioritura, vale a dire con almeno un fiore sbocciato per esemplare, non è prevista una quantità minima per ibrido, ma gli esemplari devono essere pronti per la vendita al dettaglio, cioè provvisti per esempio di un’etichetta o contenuti in imballaggi su cui venga riportato il nome dell’ibrido e il Paese in cui è avvenuta la fase finale della lavorazione. Questi dati devono essere ben visibili, per poter essere facilmente controllati. Le piante che non rispondono chiaramente a tali requisiti devono essere accompagnate da documenti CITES validi.
-[^55]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^56]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^57]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^58]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^59]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^60]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^61]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^62]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^63]: Le colture di piantine o di tessuti in vitro, in terreni nutritivi solidi o liquidi, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^64]: Gli esemplari riprodotti artificialmente di cultivar di Cyclamen persicum non sottostanno alle disposizioni della Conv. Tuttavia, tale deroga non riguarda gli esemplari trasportati come tuberi dormienti.
-[^65]: Gli esemplari vivi di ibridi riprodotti artificialmente (es. Taxus x media) e i cultivar in vaso o in altri piccoli contenitori non sottostanno alle disposizioni della Conv. se la spedizione è accompagnata da un’etichetta o da un documento che indichi il nome degli ibridi o dei cultivar e che rechi la dicitura «riprodotto artificialmente».
-[^66]: RU 1989 312, 1990 1373, 1991 2097, 1993 1279, 2004 3715, 2005 2617, 2009 2655 e 2017 2897. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.eda.admin.ch/vertraege).
-[^67]: RU 2013 4103 e 2017 2897 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.eda.admin.ch/vertraege).
+[^35]: È stata fissata una quota pari a zero per gli esemplari selvatici di Abronia aurita, A. gaiophantasma, A. montecristoi, A. salvadorensis e A. vasconcelosii.
+[^36]: Escluse le parti e i derivati, diversi dalle uova
+[^37]: Escluse le parti e i derivati, diversi dalle uova
+[^38]: Escluse le parti e i derivati, diversi dalle uova
+[^39]: Escluse le parti e i derivati, diversi dalle uova
+[^40]: Escluse le parti e i derivati, diversi dalle uova
+[^41]: Escluse le parti e i derivati, diversi dalle uova
+[^42]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
+[^43]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^44]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^45]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^46]: È stata fissata una quota di esportazione annua pari a zero per Cuora aurocapitata, C. flavomarginata, C. mccordi, C. mouhotii, C. pani, C. trifasciata, C. yunnanensis e C. zhoui per gli esemplari prelevati dall’ambiente selvatici a fini prevalentemente commerciali.
+[^47]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^48]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^49]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^50]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Geochelone sulcata prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^51]: È stata fissata una quota di esportazione pari a zero per gli esemplari di Agalychnis lemur prelevati dall’ambiente selvatico a fini commerciali.
+[^52]: Escluse le parti e i derivati, diversi dalle uova
+[^53]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
+[^54]: Entra in vigore con un ritardo di 12 mesi, ovvero il 26 nov. 2023.
+[^55]: Resta in vigore fino al 25 nov. 2023.
+[^56]: Resta in vigore fino al 25 nov. 2023.
+[^57]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
+[^58]: Entra in vigore con un ritardo di 18 mesi, ovvero il 26 mag. 2024.
+[^59]: Comprende solo la specie Heliopora coerulea. I coralli fossili non sottostanno alle disposizioni della Conv.
+[^60]: I coralli fossili non sottostanno alle disposizioni della Conv.
+[^61]: I coralli fossili non sottostanno alle disposizioni della Conv.
+[^62]: I coralli fossili non sottostanno alle disposizioni della Conv.
+[^63]: I coralli fossili non sottostanno alle disposizioni della Conv.
+[^64]: Entra in vigore con un ritardo di 24 mesi, ovvero il 26 nov. 2024.
+[^65]: Entra in vigore con un ritardo di 24 mesi, ovvero il 26 nov. 2024.
+[^66]: Entra in vigore con un ritardo di 24 mesi, ovvero il 26 nov. 2024.
+[^67]: Gli esemplari dei seguenti ibridi e/o cultivar, riprodotti artificialmente, non sottostanno alle disposizioni della Conv.: – Hatiora x graeseri – Schlumbergera x buckleyi – Schlumbergera russelliana x Schlumbergera truncata – Schlumbergera orssichiana x Schlumbergera truncata – Schlumbergera opuntioides x Schlumbergera truncata – Schlumbergera truncata (cultivar) – Cactaceae spp. varietà senza clorofilla, innestate sui seguenti portainnesti: Harrisia «Jusbertii», Hylocerus trigonus oppure Hylocerus undatus – Opuntia microdasys (cultivar)
+[^68]: Gli esemplari dei seguenti ibridi, cultivar e varietà, riprodotti artificialmente, non sottostanno alle disposizioni della Conv.: – cultivar di Euphorbia trigona; – forme crestate (pettinate) e varietà cromatiche di Euphorbia lactea, innestate su portainnesti di E. neriifolia riprodotti artificialmente; – cultivar di Euphorbia «Milii» (compresa E. x lomi = E. milii x E. lophogona), trasportate in lotti di almeno 100 esemplari e univocamente riconoscibili come esemplari riprodotti artificialmente.
+[^69]: Resta in vigore fino al 25 nov. 2024.
+[^70]: Entra in vigore con un ritardo di 24 mesi, ovvero il 26 nov. 2024.
+[^71]: Gli ibridi di Cymbidium, Dendrobium, Phalaenopsis e Vanda, riprodotti artificialmente, non sottostanno alle disposizioni della Conv. e se sono soddisfatte le condizioni a) e b): a) si può facilmente riconoscere che gli esemplari sono stati riprodotti artificialmente e non vi è alcun segno di origine selvatica (es. danni di natura meccanica, forte disidratazione derivante da raccolta, crescita irregolare, dimensione e forma eterogenee rispetto al grado tassonomico di un lotto, alghe o altri epifilli aderenti alle foglie, o lesioni causate da insetti o altri organismi); e b) i) se il trasporto è effettuato quando gli esemplari non hanno ancora raggiunto la fioritura, la spedizione deve consistere di almeno 20 esemplari per ibrido, imballati in singoli contenitori (es. cartoni, scatole, casse o scaffali di container CC); le piante in ogni contenitore devono presentare un elevato grado di uniformità ed essere in buono stato; la spedizione deve essere accompagnata da documenti (es. fattura) in cui sia chiaramente riportato il numero di piante di ciascun ibrido, o ii) se gli esemplari sono trasportati in fase di fioritura, vale a dire con almeno un fiore sbocciato per esemplare, non è prevista una quantità minima per ibrido, ma gli esemplari devono essere pronti per la vendita al dettaglio, cioè provvisti per esempio di un’etichetta o contenuti in imballaggi su cui venga riportato il nome dell’ibrido e il Paese in cui è avvenuta la fase finale della lavorazione. Questi dati devono essere ben visibili, per poter essere facilmente controllati. Le piante che non rispondono chiaramente a tali requisiti devono essere accompagnate da documenti CITES validi.
+[^72]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^73]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^74]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^75]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^76]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^77]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^78]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^79]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^80]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
+[^81]: Gli esemplari riprodotti artificialmente di cultivar di Cyclamen persicum non sottostanno alle disposizioni della Conv. Tuttavia, tale deroga non riguarda gli esemplari trasportati come tuberi dormienti.
+[^82]: Gli esemplari vivi di ibridi riprodotti artificialmente (es. Taxus x media) e i cultivar in vaso o in altri piccoli contenitori non sottostanno alle disposizioni della Conv. se la spedizione è accompagnata da un’etichetta o da un documento che indichi il nome degli ibridi o dei cultivar e che rechi la dicitura «riprodotto artificialmente».
