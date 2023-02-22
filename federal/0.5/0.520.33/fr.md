@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2020-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20200429/fr/xml/fedlex-data-admin-ch-eli-cc-2005-29-20200429-fr-xml-2.xml"
+version: "2023-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20230223/fr/xml/fedlex-data-admin-ch-eli-cc-2005-29-20230223-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 9 juillet 2004
 
 Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(Etat le 29 avril 2020)
+(État le 23 février 2023)
 
 Les Parties,
 
@@ -495,7 +495,7 @@ Fait à La Haye, le 26 mars 1999, en un seul exemplaire qui sera déposé dans l
 
 (Suivent les signatures)
 
-Champ d’application le 29 avril 2020
+Champ d’application le 23 février 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -513,6 +513,7 @@ Champ d’application le 29 avril 2020
 | Belgique* | 13 octobre | 2010 | 13 janvier | 2011 |
 | Bénin | 17 avril | 2012 A | 17 juillet | 2012 |
 | Bosnie et Herzégovine | 22 mai | 2009 A | 22 août | 2009 |
+| Botswana | 19 novembre | 2021 A | 19 février | 2022 |
 | Brésil | 23 septembre | 2005 A | 23 décembre | 2005 |
 | Bulgarie | 14 juin | 2000 | 9 mars | 2004 |
 | Burkina Faso | 5 février | 2018 A | 5 mai | 2018 |
@@ -540,10 +541,12 @@ Champ d’application le 29 avril 2020
 | Honduras | 26 janvier | 2003 A | 9 mars | 2004 |
 | Hongrie | 26 octobre | 2005 | 26 janvier | 2006 |
 | Iran* | 24 mai | 2005 A | 24 août | 2005 |
+| Iraq | 6 avril | 2022 A | 6 juillet | 2022 |
 | Irlande | 17 mai | 2018 A | 17 août | 2018 |
 | Italie | 10 juillet | 2009 | 10 octobre | 2009 |
 | Japon | 10 septembre | 2007 | 10 décembre | 2007 |
 | Jordanie | 5 mai | 2009 A | 5 août | 2009 |
+| Liban | 8 octobre | 2020 A | 8 janvier | 2021 |
 | Libye | 20 juillet | 2001 A | 9 mars | 2004 |
 | Liechtenstein | 31 janvier | 2017 A | 30 avril | 2017 |
 | Lituanie | 13 mars | 2002 A | 9 mars | 2004 |
@@ -564,7 +567,7 @@ Champ d’application le 29 avril 2020
 | Panama | 8 mars | 2001 A | 9 mars | 2004 |
 | Paraguay | 9 novembre | 2004 A | 9 février | 2005 |
 | Pays-Bas | 30 janvier | 2007 | 30 avril | 2007 |
-| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 janvier | 2011 | 10 janvier | 2011 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 janvier | 2011 |
 | Pérou | 24 mai | 2005 | 24 août | 2005 |
 | Pologne | 3 janvier | 2012 A | 3 avril | 2012 |
 | Portugal | 9 avril | 2018 A | 9 juillet | 2018 |
@@ -581,8 +584,9 @@ Champ d’application le 29 avril 2020
 | Tadjikistan | 21 février | 2006 A | 21 mai | 2006 |
 | Togo | 24 janvier | 2017 A | 24 avril | 2017 |
 | Turkménistan | 22 janvier | 2018 A | 22 avril | 2018 |
+| Ukraine* <sup>a</sup> | 30 juin | 2020 A | 30 juin | 2020 |
 | Uruguay | 3 janvier | 2007 A | 3 avril | 2007 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique ni aux Îles Féroé ni au Groenland.<sup>b</sup>Adhésion avec application à effet immédiat selon art. 44 du protocole.<sup>c</sup> Le protocole ne s’applique pas à Tokélaou.[tab] |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique ni aux Îles Féroé ni au Groenland.<sup>b</sup> Adhésion avec application à effet immédiat selon art. 44 du protocole.<sup>c</sup> Le protocole ne s’applique pas à Tokélaou. |  |  |  |  |
 
 [^1]: RO 2005 147
 [^2]: RS 0.520.3

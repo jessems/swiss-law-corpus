@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2020-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20200429/de/xml/fedlex-data-admin-ch-eli-cc-2005-29-20200429-de-xml-2.xml"
+version: "2023-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20230223/de/xml/fedlex-data-admin-ch-eli-cc-2005-29-20230223-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2005**149; BBl **2003** 6091
 
 Übersetzung
 
-Zweites Protokoll <br>zum Haager Abkommen von 1954 für den Schutz <br>von Kulturgut bei bewaffneten Konflikten**<sup>[^1]</sup>**
+Zweites Protokoll <br>zum Haager Abkommen von 1954 für den Schutz <br>von Kulturgut bei bewaffneten Konflikten<sup>[^1]</sup>
 
 Abgeschlossen in Den Haag am 26. März 1999
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004
 
 In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-(Stand am 29. April 2020)
+(Stand am 23. Februar 2023)
 
 Die Vertragsparteien,
 
@@ -37,7 +37,7 @@ in dem Wunsch, den Hohen Vertragsparteien des Abkommens eine Möglichkeit zu bie
 
 in der Erwägung, dass die Vorschriften über den Schutz von Kulturgut bei bewaffneten Konflikten die Entwicklungen des Völkerrechts widerspiegeln sollen;
 
-in Bekräftigung des Grundsatzes, dass die Sätze des Völkergewohnheitsrechts weiterhin für Fragen gelten, die in diesem Protokoll nicht geregelt sind
+in Bekräftigung des Grundsatzes, dass die Sätze des Völkergewohnheitsrechts weiterhin für Fragen gelten, die in diesem Protokoll nicht geregelt sind;
 
 sind wie folgt übereingekommen:
 
@@ -45,7 +45,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. 1 Begriffsbestimmungen
 
-Im Sinne dieses Protokolls bedeutet
+Im Sinne dieses Protokolls bedeutet:
 
 - a) «Vertragspartei» einen Staat, der Vertragspartei dieses Protokolls ist;
 - b) «Kulturgut» Kulturgut im Sinne des Artikels 1 des Abkommens;
@@ -71,7 +71,7 @@ Dieses Protokoll ergänzt das Abkommen in den Beziehungen zwischen den Vertragsp
 
 ###### Art. 4 Verhältnis von Kapitel 3 zu anderen Bestimmungen <br>des Abkommens und dieses Protokolls
 
-Die Anwendung des Kapitels 3 dieses Protokolls berührt nicht
+Die Anwendung des Kapitels 3 dieses Protokolls berührt nicht:
 
 - a) die Anwendung des Kapitels I des Abkommens und des Kapitels 2 dieses Protokolls;
 - b) die Anwendung des Kapitels II des Abkommens, ausser dass zwischen den Vertragsparteien dieses Protokolls oder zwischen einer Vertragspartei und einem Staat, der dieses Protokoll nach Artikel 3 Absatz 2 annimmt und anwendet, nur die Bestimmungen über verstärkten Schutz Anwendung finden, wenn Kulturgut sowohl Sonderschutz als auch verstärkter Schutz gewährt wurde.
@@ -84,10 +84,11 @@ Die nach Artikel 3 des Abkommens in Friedenszeiten getroffenen Vorbereitungsmass
 
 ###### Art. 6 Respektierung des Kulturguts
 
-Um die Respektierung des Kulturguts nach Artikel 4 des Abkommens zu gewährleisten,
+Um die Respektierung des Kulturguts nach Artikel 4 des Abkommens zu gewährleisten:
 
-- a) kann, wenn eine feindselige Handlung gegen Kulturgut gerichtet werden soll, eine Abweichung von den Verpflichtungen auf Grund der zwingenden militärischen Notwendigkeit nach Artikel 4 Absatz 2 des Abkommens nur geltend gemacht werden, sofern und solange
-  - i) dieses Kulturgut durch seine Funktion zu einem militärischen Ziel gemacht worden ist und
+- a)
+  kann, wenn eine feindselige Handlung gegen Kulturgut gerichtet werden soll, eine Abweichung von den Verpflichtungen auf Grund der zwingenden militärischen Notwendigkeit nach Artikel 4 Absatz 2 des Abkommens nur geltend gemacht werden, sofern und solange:
+  - i) dieses Kulturgut durch seine Funktion zu einem militärischen Ziel gemacht worden ist, und
   - ii) keine andere praktische Möglichkeit besteht, einen vergleichbaren militärischen Vorteil zu erlangen, wie er sich bietet, wenn eine feindselige Handlung gegen dieses Ziel gerichtet wird;
 - b) kann, wenn Kulturgut für Zwecke verwendet werden soll, die es möglicherweise der Zerstörung oder Beschädigung aussetzen, eine Abweichung von den Verpflichtungen auf Grund der zwingenden militärischen Notwendigkeit nach Artikel 4 Absatz 2 des Abkommens nur geltend gemacht werden, sofern und solange keine Möglichkeit besteht, zwischen dieser Verwendung des Kulturguts und einer anderen praktisch möglichen Methode zur Erlangung eines vergleichbaren militärischen Vorteils zu wählen;
 - c) ist die Entscheidung, eine zwingende militärische Notwendigkeit geltend zu machen, nur vom Kommandanten einer militärischen Einheit zu treffen, die der Grösse nach einem Bataillon oder einer höheren Einheit oder, wenn die Umstände nichts anderes erlauben, einer kleineren Einheit entspricht;
@@ -95,18 +96,19 @@ Um die Respektierung des Kulturguts nach Artikel 4 des Abkommens zu gewährleist
 
 ###### Art. 7 Vorsichtsmassnahmen beim Angriff
 
-Unbeschadet der durch das humanitäre Völkerrecht erforderlichen anderen Vorsichtsmassnahmen bei der Durchführung militärischer Operationen hat jede an einem Konflikt beteiligte Vertragspartei
+Unbeschadet der durch das humanitäre Völkerrecht erforderlichen anderen Vorsichtsmassnahmen bei der Durchführung militärischer Operationen hat jede an einem Konflikt beteiligte Vertragspartei:
 
 - a) alles praktisch Mögliche zu tun, um sicherzugehen, dass die Angriffsziele kein nach Artikel 4 des Abkommens geschütztes Kulturgut darstellen;
 - b) bei der Wahl der Angriffsmittel und -methoden alle praktisch möglichen Vorsichtsmassnahmen zu treffen, um eine damit verbundene Beschädigung von nach Artikel 4 des Abkommens geschütztem Kulturgut zu vermeiden und in jedem Fall auf ein Mindestmass zu beschränken;
-- c) von jedem Angriff Abstand zu nehmen, bei dem damit zu rechnen ist, dass er auch eine Beschädigung von nach Artikel 4 des Abkommens geschütztem Kulturgut verursacht, die in keinem Verhältnis zu dem erwarteten konkreten und unmittelbaren militärischen Vorteil steht, und
-- d) einen Angriff endgültig oder vorläufig einzustellen, wenn sich erweist,
-  - i) dass das Ziel nach Artikel 4 des Abkommens geschütztes Kulturgut darstellt;
+- c) von jedem Angriff Abstand zu nehmen, bei dem damit zu rechnen ist, dass er auch eine Beschädigung von nach Artikel 4 des Abkommens geschütztem Kulturgut verursacht, die in keinem Verhältnis zu dem erwarteten konkreten und unmittelbaren militärischen Vorteil steht; und
+- d)
+  einen Angriff endgültig oder vorläufig einzustellen, wenn sich erweist:
+  - i) dass das Ziel nach Artikel 4 des Abkommens geschütztes Kulturgut darstellt,
   - ii) dass damit zu rechnen ist, dass der Angriff auch eine Beschädigung von nach Artikel 4 des Abkommens geschütztem Kulturgut verursacht, die in keinem Verhältnis zu dem erwarteten konkreten und unmittelbaren militärischen Vorteil steht.
 
 ###### Art. 8 Vorsichtsmassnahmen gegen die Wirkungen von Feindseligkeiten
 
-Soweit dies praktisch irgend möglich ist, werden die an einem Konflikt beteiligten Vertragsparteien
+Soweit dies praktisch irgend möglich ist, werden die an einem Konflikt beteiligten Vertragsparteien:
 
 - a) bewegliches Kulturgut aus der Umgebung militärischer Ziele entfernen oder für angemessenen Schutz an Ort und Stelle sorgen;
 - b) es vermeiden, militärische Ziele in der Nähe von Kulturgut anzulegen.
@@ -163,16 +165,21 @@ Die an einem Konflikt beteiligten Vertragsparteien gewährleisten die Unverletzl
 
 ###### Art. 13 Verlust des verstärkten Schutzes
 
-<sup>(1)</sup> Kulturgut unter verstärktem Schutz verliert diesen nur,
+<sup>(1)</sup>
 
-- a) sofern der Schutz nach Artikel 14 ausgesetzt oder aufgehoben wird oder
+Kulturgut unter verstärktem Schutz verliert diesen nur:
+
+- a) sofern der Schutz nach Artikel 14 ausgesetzt oder aufgehoben wird; oder
 - b) sofern und solange das Gut auf Grund seiner Verwendung ein militärisches Ziel geworden ist.
 
-<sup>(2)</sup> Unter den Umständen des Absatzes 1 Buchstabe b darf das Gut nur dann Ziel eines Angriffs sein,
+<sup>(2)</sup>
+
+Unter den Umständen des Absatzes 1 Buchstabe b darf das Gut nur dann Ziel eines Angriffs sein:
 
 - a) wenn der Angriff das einzige praktisch mögliche Mittel ist, die in Absatz 1 Buchstabe b bezeichnete Verwendung zu unterbinden;
 - b) wenn bei der Wahl der Angriffsmittel und -methoden alle praktisch möglichen Vorsichtsmassnahmen getroffen werden, um diese Verwendung zu unterbinden und eine Beschädigung des Kulturguts zu vermeiden oder in jedem Fall auf ein Mindestmass zu beschränken;
-- c) wenn – sofern die Umstände es nicht auf Grund der Erfordernisse der unmittelbaren Selbstverteidigung verbieten –
+- c)
+  wenn – sofern die Umstände es nicht auf Grund der Erfordernisse der unmittelbaren Selbstverteidigung verbieten – :
   - i) der Angriff auf der höchsten Befehlsebene angeordnet wird,
   - ii) eine wirksame Warnung an die gegnerischen Streitkräfte vorausgegangen ist, in der die Beendigung der in Absatz 1 Buchstabe b bezeichneten Verwendung verlangt wird, und
   - iii) den gegnerischen Streitkräften ausreichend Zeit eingeräumt wird, die Verwendung aufzugeben.
@@ -191,12 +198,14 @@ Die an einem Konflikt beteiligten Vertragsparteien gewährleisten die Unverletzl
 
 ###### Art. 15 Schwere Verstösse gegen dieses Protokoll
 
-<sup>(1)</sup> Eine Straftat im Sinne dieses Protokolls begeht, wer vorsätzlich und unter Verstoss gegen das Abkommen oder dieses Protokoll
+<sup>(1)</sup>
+
+Eine Straftat im Sinne dieses Protokolls begeht, wer vorsätzlich und unter Verstoss gegen das Abkommen oder dieses Protokoll:
 
 - a) Kulturgut unter verstärktem Schutz zum Ziel eines Angriffs macht;
 - b) Kulturgut unter verstärktem Schutz oder seine unmittelbare Umgebung zur Unterstützung militärischer Handlungen verwendet;
 - c) Kulturgut, das nach dem Abkommen und diesem Protokoll geschützt ist, in grossem Ausmass zerstört oder sich aneignet;
-- d) Kulturgut, das nach dem Abkommen und diesem Protokoll geschützt ist, zum Ziel eines Angriffs macht oder
+- d) Kulturgut, das nach dem Abkommen und diesem Protokoll geschützt ist, zum Ziel eines Angriffs macht; oder
 - e) Kulturgut, das nach dem Abkommen geschützt ist, stiehlt, plündert, unterschlägt oder böswillig beschädigt.
 
 <sup>(2)</sup> Jede Vertragspartei trifft die notwendigen Massnahmen, um die in diesem Artikel genannten Straftaten nach innerstaatlichem Recht als Straftaten zu umschreiben und um diese Straftaten mit angemessenen Strafen zu bedrohen. Dabei beachten die Vertragsparteien allgemeine Rechtsgrundsätze und das Völkerrecht einschliesslich der Vorschriften, welche die individuelle strafrechtliche Verantwortlichkeit auf Personen ausdehnen, welche die Handlung nicht unmittelbar verübt haben.
@@ -211,7 +220,9 @@ Unbeschadet des Absatzes 2 trifft jede Vertragspartei die notwendigen gesetzgebe
 - b) wenn die verdächtige Person eine Angehörige dieses Staates ist;
 - c) wenn sich bei den in Artikel 15 Absatz 1 Buchstaben a–c genannten Straftaten die verdächtige Person in ihrem Hoheitsgebiet befindet.
 
-<sup>(2)</sup> Im Hinblick auf die Ausübung der Gerichtsbarkeit und unbeschadet des Artikels 28 des Abkommens
+<sup>(2)</sup>
+
+Im Hinblick auf die Ausübung der Gerichtsbarkeit und unbeschadet des Artikels 28 des Abkommens:
 
 - a) schliesst dieses Protokoll weder aus, dass nach anwendbarem innerstaatlichen Recht oder Völkerrecht individuelle strafrechtliche Verantwortlichkeit begründet oder Gerichtsbarkeit ausgeübt wird, noch berührt es die Ausübung der Gerichtsbarkeit nach dem Völkergewohnheitsrecht;
 - b) entsteht für die Mitglieder der Streitkräfte und die Angehörigen eines Nichtvertragsstaats, mit Ausnahme derjenigen seiner Staatsangehörigen, die in den Streitkräften eines Vertragsstaats Dienst tun, nach diesem Protokoll keine individuelle strafrechtliche Verantwortlichkeit, und macht dieses Protokoll es nicht zur Pflicht, die Gerichtsbarkeit über solche Personen zu begründen oder sie auszuliefern; dies gilt nicht, wenn ein Staat, der nicht Vertragspartei dieses Protokolls ist, dessen Bestimmungen nach Artikel 3 Absatz 2 annimmt und anwendet.
@@ -341,23 +352,26 @@ Dem Ausschuss steht das Sekretariat der UNESCO zur Seite, das die Dokumentation 
 
 Hiermit wird ein Fonds für die folgenden Zwecke errichtet:
 
-- a) Bereitstellung finanzieller oder anderer Hilfe zur Unterstützung von vorbereitenden und sonstigen Massnahmen, die in Friedenszeiten unter anderem nach Artikel 5, Artikel 10 Buchstabe b und Artikel 30 getroffen werden, und
+- a) Bereitstellung finanzieller oder anderer Hilfe zur Unterstützung von vorbereitenden und sonstigen Massnahmen, die in Friedenszeiten unter anderem nach Artikel 5, Artikel 10 Buchstabe b und Artikel 30 getroffen werden; und
 - b) Bereitstellung finanzieller oder anderer Hilfe im Zusammenhang mit Notfallmassnahmen oder vorläufigen oder sonstigen Massnahmen, die getroffen werden, um Kulturgut während eines bewaffneten Konflikts oder während der Bergung und Sicherung unmittelbar nach Ende der Feindseligkeiten unter anderem nach Artikel 8 Buchstabe a zu schützen.
 
 <sup>(2)</sup> Der Fonds stellt ein Treuhandvermögen im Sinne der Finanzordnung der UNESCO dar.
 
 <sup>(3)</sup> Die Auszahlungen aus dem Fonds werden nur für die vom Ausschuss nach den Richtlinien im Sinne des Artikels 23 Absatz 3 Buchstabe c beschlossenen Zwecke verwendet. Der Ausschuss kann Beiträge entgegennehmen, die nur für ein bestimmtes Programm oder Vorhaben verwendet werden sollen, sofern er die Durchführung dieses Programms oder Vorhabens beschlossen hat.
 
-<sup>(4)</sup> Die Mittel des Fonds bestehen aus
+<sup>(4)</sup>
+
+Die Mittel des Fonds bestehen aus:
 
 - a) freiwilligen Beiträgen der Vertragsparteien;
-- b) Beiträgen, Spenden oder Vermächtnissen
+- b)
+  Beiträgen, Spenden oder Vermächtnissen:
   - i) anderer Staaten,
   - ii) der UNESCO oder anderer Organisationen des Systems der Vereinten Nationen,
-  - iii) sonstiger zwischenstaatlicher oder nichtstaatlicher Organisationen und
+  - iii) sonstiger zwischenstaatlicher oder nichtstaatlicher Organisationen, und
   - iv) von Einrichtungen des öffentlichen oder privaten Rechts oder von Einzelpersonen;
 - c) den für den Fonds anfallenden Zinsen;
-- d) Mitteln, die durch Sammlungen und Einnahmen aus Veranstaltungen zu Gunsten des Fonds aufgebracht werden, und
+- d) Mitteln, die durch Sammlungen und Einnahmen aus Veranstaltungen zu Gunsten des Fonds aufgebracht werden; und
 - e) allen sonstigen Mitteln, die durch die auf den Fonds anzuwendenden Richtlinien genehmigt sind.
 
 # Kapitel 7: Verbreitung von Informationen und internationale Unterstützung
@@ -368,7 +382,9 @@ Hiermit wird ein Fonds für die folgenden Zwecke errichtet:
 
 <sup>(2)</sup> Die Vertragsparteien verbreiten dieses Protokoll so weit wie möglich, und zwar sowohl in Friedenszeiten als auch in Zeiten eines bewaffneten Konflikts.
 
-<sup>(3)</sup> Die militärischen oder zivilen Dienststellen, die in Zeiten eines bewaffneten Konflikts Verantwortlichkeiten bei der Anwendung dieses Protokolls zu übernehmen haben, müssen mit seinem Wortlaut voll und ganz vertraut sein. Zu diesem Zweck werden die Vertragsparteien gegebenenfalls
+<sup>(3)</sup>
+
+Die militärischen oder zivilen Dienststellen, die in Zeiten eines bewaffneten Konflikts Verantwortlichkeiten bei der Anwendung dieses Protokolls zu übernehmen haben, müssen mit seinem Wortlaut voll und ganz vertraut sein. Zu diesem Zweck werden die Vertragsparteien gegebenenfalls:
 
 - a) Richtlinien und Anweisungen zum Schutz von Kulturgut in ihre Militärvorschriften aufnehmen;
 - b) in Zusammenarbeit mit der UNESCO und einschlägigen staatlichen und nichtstaatlichen Organisationen Ausbildungs- und Erziehungsprogramme in Friedenszeiten entwickeln und durchführen;
@@ -479,7 +495,7 @@ Geschehen zu Den Haag am 26. März 1999 in einer Urschrift, die im Archiv der UN
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 29. April 2020
+Geltungsbereich am 23. Februar 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -495,6 +511,7 @@ Geltungsbereich am 29. April 2020
 | Belgien* | 13. Oktober | 2010 | 13. Januar | 2011 |
 | Benin | 17. April | 2012 B | 17. Juli | 2012 |
 | Bosnien und Herzegowina | 22. Mai | 2009 B | 22. August | 2009 |
+| Botsuana | 19. November | 2021 B | 19. Februar | 2022 |
 | Brasilien | 23. September | 2005 B | 23. Dezember | 2005 |
 | Bulgarien | 14. Juni | 2000 | 9. März | 2004 |
 | Burkina Faso | 5. Februar | 2018 B | 5. Mai | 2018 |
@@ -514,6 +531,7 @@ Geltungsbereich am 29. April 2020
 | Griechenland | 20. April | 2005 | 20. Juli | 2005 |
 | Guatemala | 4. Februar | 2005 B | 4. Mai | 2005 |
 | Honduras | 26. Januar | 2003 B | 9. März | 2004 |
+| Irak | 6. April | 2022 B | 6. Juli | 2022 |
 | Iran* | 24. Mai | 2005 B | 24. August | 2005 |
 | Irland | 17. Mai | 2018 B | 17. August | 2018 |
 | Italien | 10. Juli | 2009 | 10. Oktober | 2009 |
@@ -524,6 +542,7 @@ Geltungsbereich am 29. April 2020
 | Katar | 4. September | 2000 | 9. März | 2004 |
 | Kolumbien | 24. November | 2010 | 24. Februar | 2011 |
 | Kroatien | 8. Februar | 2006 | 8. Mai | 2006 |
+| Libanon | 8. Oktober | 2020 B | 8. Januar | 2021 |
 | Libyen | 20. Juli | 2001 B | 9. März | 2004 |
 | Liechtenstein | 31. Januar | 2017 B | 30. April | 2017 |
 | Litauen | 13. März | 2002 B | 9. März | 2004 |
@@ -536,7 +555,7 @@ Geltungsbereich am 29. April 2020
 | Neuseeland <sup>c</sup> | 23. Oktober | 2013 B | 23. Januar | 2014 |
 | Nicaragua | 1. Juni | 2001 B | 9. März | 2004 |
 | Niederlande | 30. Januar | 2007 | 30. April | 2007 |
-| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Januar | 2011 | 10. Januar | 2011 |
+| Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Januar | 2011 |
 | Niger | 16. Juni | 2006 B | 16. September | 2006 |
 | Nigeria | 21. Oktober | 2005 | 21. Januar | 2006 |
 | Nordmazedonien | 19. April | 2002 | 9. März | 2004 |
@@ -562,11 +581,12 @@ Geltungsbereich am 29. April 2020
 | Togo | 24. Januar | 2017 B | 24. April | 2017 |
 | Tschechische Republik | 8. Juni | 2007 B | 8. September | 2007 |
 | Turkmenistan | 22. Januar | 2018 B | 22. April | 2018 |
+| Ukraine* <sup>b</sup> | 30. Juni | 2020 B | 30. Juni | 2020 |
 | Ungarn | 26. Oktober | 2005 | 26. Januar | 2006 |
 | Uruguay | 3. Januar | 2007 B | 3. April | 2007 |
 | Vereinigtes Königreich* | 12. September | 2017 B | 12. Dezember | 2017 |
 | Zypern | 16. Mai | 2001 | 9. März | 2004 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland.<sup>b</sup> Beitritt mit sofortiger Anwendung gemäss Art. 44 des Protokolls.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland.<sup>b</sup> Beitritt mit sofortiger Wirkung gemäss Art. 44 des Protokolls.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: Titel für Deutschland: «Zweites Protokoll zur Haager Konvention von 1954 zum Schutz von Kulturgut bei bewaffneten Konflikten».
 [^2]: AS 2005 147
