@@ -4,28 +4,22 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2020-04-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20200429/it/xml/fedlex-data-admin-ch-eli-cc-2005-29-20200429-it-xml-2.xml"
+version: "2023-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20230223/it/xml/fedlex-data-admin-ch-eli-cc-2005-29-20230223-it-xml-6.xml"
 format: "akn"
 ---
 
 0.520.33
 
-RU **2005** 149; FF **2003** 5299
+<sup></sup>RU **2005** 149; FF **2003** 5299
 
 Traduzione
 
 Secondo Protocollo<br>relativo alla Convenzione dell’Aia del 1954 per<br>la protezione dei beni culturali in caso di conflitto armato
 
-Concluso all’Aia il 26 marzo 1999
+Concluso all’Aia il 26 marzo 1999<br>Approvato dall’Assemblea federale il 19 marzo 2004[^1]<br>Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004<br>Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-Approvato dall’Assemblea federale il 19 marzo 2004[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004
-
-Entrato in vigore per la Svizzera il 9 ottobre 2004
-
-(Stato 29 aprile 2020)
+(Stato 23 gennaio 2023)
 
 Le Parti,
 
@@ -495,7 +489,7 @@ Fatto all’Aia, il 26 marzo 1999, in un solo esemplare che sarà depositato nel
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 aprile 2020
+Campo d’applicazione il 23 febbraio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -503,14 +497,15 @@ Campo d’applicazione il 29 aprile 2020
 | Arabia Saudita | 6 novembre | 2007 A | 6 febbraio | 2008 |
 | Argentina | 7 gennaio | 2002 A | 9 marzo | 2004 |
 | Armenia | 18 maggio | 2006 | 18 agosto | 2006 |
-| Austria<sup>*</sup> | 1° marzo | 2002 | 9 marzo | 2004 |
-| Azerbaigian<sup>*</sup> | 17 aprile | 2001 A | 9 marzo | 2004 |
+| Austria* | 1° marzo | 2002 | 9 marzo | 2004 |
+| Azerbaigian* | 17 aprile | 2001 A | 9 marzo | 2004 |
 | Bahrein | 26 agosto | 2008 A | 26 novembre | 2008 |
 | Barbados | 2 ottobre | 2008 A | 2 gennaio | 2009 |
 | Belarus | 13 dicembre | 2000 | 9 marzo | 2004 |
-| Belgio<sup>*</sup> | 13 ottobre | 2010 | 13 gennaio | 2011 |
+| Belgio* | 13 ottobre | 2010 | 13 gennaio | 2011 |
 | Benin | 17 aprile | 2012 A | 17 luglio | 2012 |
 | Bosnia ed Erzegovina | 22 maggio | 2009 A | 22 agosto | 2009 |
+| Botswana | 19 novembre | 2021 A | 19 febbraio | 2022 |
 | Brasile | 23 settembre | 2005 A | 23 dicembre | 2005 |
 | Bulgaria | 14 giugno | 2000 | 9 marzo | 2004 |
 | Burkina Faso | 5 febbraio | 2018 A | 5 maggio | 2018 |
@@ -529,7 +524,7 @@ Campo d’applicazione il 29 aprile 2020
 | El Salvador | 27 marzo | 2002 A | 9 marzo | 2004 |
 | Estonia | 17 gennaio | 2005 | 17 aprile | 2005 |
 | Finlandia | 27 agosto | 2004 | 27 novembre | 2004 |
-| Francia<sup>*</sup> | 20 marzo | 2017 | 20 giugno | 2017 |
+| Francia* | 20 marzo | 2017 | 20 giugno | 2017 |
 | Gabon | 29 agosto | 2003 A | 9 marzo | 2004 |
 | Georgia | 13 settembre | 2010 A | 13 dicembre | 2010 |
 | Germania | 25 novembre | 2009 | 25 febbraio | 2010 |
@@ -540,14 +535,16 @@ Campo d’applicazione il 29 aprile 2020
 | Guatemala | 4 febbraio | 2005 A | 4 maggio | 2005 |
 | Guinea equatoriale | 19 novembre | 2003 A | 9 marzo | 2004 |
 | Honduras | 26 gennaio | 2003 A | 9 marzo | 2004 |
-| Iran<sup>*</sup> | 24 maggio | 2005 A | 24 agosto | 2005 |
+| Iran* | 24 maggio | 2005 A | 24 agosto | 2005 |
+| Iraq | 6 aprile | 2022 A | 6 luglio | 2022 |
 | Irlanda | 17 maggio | 2018 A | 17 agosto | 2018 |
 | Italia | 10 luglio | 2009 | 10 ottobre | 2009 |
+| Libano | 8 ottobre | 2020 A | 8 gennaio | 2021 |
 | Libia | 20 luglio | 2001 A | 9 marzo | 2004 |
 | Liechtenstein | 31 gennaio | 2017 A | 30 aprile | 2017 |
 | Lituania | 13 marzo | 2002 A | 9 marzo | 2004 |
 | Lussemburgo | 30 giugno | 2005 | 30 settembre | 2005 |
-| Macedonia | 19 aprile | 2002 | 9 marzo | 2004 |
+| Macedonia del Nord | 19 aprile | 2002 | 9 marzo | 2004 |
 | Madagascar | 3 luglio | 2018 | 3 ottobre | 2018 |
 | Mali <sup>b</sup> | 15 novembre | 2012 A | 15 novembre | 2012 |
 | Marocco | 5 dicembre | 2013 | 5 marzo | 2014 |
@@ -560,7 +557,7 @@ Campo d’applicazione il 29 aprile 2020
 | Nuova Zelanda <sup>c</sup> | 23 ottobre | 2013 A | 23 gennaio | 2014 |
 | Oman | 16 maggio | 2011 | 16 agosto | 2011 |
 | Paesi Bassi | 30 gennaio | 2007 | 30 aprile | 2007 |
-| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 10 gennaio | 2011 | 10 gennaio | 2011 |
+| Parte caraibica <br>(Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 gennaio | 2011 |
 | Palestina | 22 marzo | 2012 A | 22 giugno | 2012 |
 | Panama | 8 marzo | 2001 A | 9 marzo | 2004 |
 | Portogallo | 9 aprile | 2018 A | 9 luglio | 2018 |
@@ -568,7 +565,7 @@ Campo d’applicazione il 29 aprile 2020
 | Perù | 24 maggio | 2005 | 24 agosto | 2005 |
 | Polonia | 3 gennaio | 2012 A | 3 aprile | 2012 |
 | Qatar | 4 settembre | 2000 | 9 marzo | 2004 |
-| Regno Unito<sup>*</sup> | 12 settembre | 2017 A | 12 dicembre | 2017 |
+| Regno Unito* | 12 settembre | 2017 A | 12 dicembre | 2017 |
 | Romania | 7 agosto | 2006 | 7 novembre | 2006 |
 | Serbia | 2 settembre | 1999 A | 9 marzo | 2004 |
 | Slovacchia | 11 febbraio | 2004 | 11 maggio | 2004 |
@@ -580,14 +577,10 @@ Campo d’applicazione il 29 aprile 2020
 | Tagikistan | 21 febbraio | 2006 A | 21 maggio | 2006 |
 | Togo | 24 gennaio | 2017 A | 24 aprile | 2017 |
 | Turkmenistan | 22 gennaio | 2018 A | 22 aprile | 2018 |
+| Ucraina* <sup>b</sup> | 30 giugno | 2020 A | 30 giugno | 2020 |
 | Ungheria | 26 ottobre | 2005 | 26 gennaio | 2006 |
 | Uruguay | 3 gennaio | 2007 A | 3 aprile | 2007 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/ > Français > Ressources > Documents, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Prot. non si applica alle Isole Féroé e alla Groenlandia. |  |  |  |  |
-| <sup>b</sup> Adesione con applicazione che da effetto immediato nel senso dell’art. 44 del Prot. |  |  |  |  |
-| <sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
-
-- [tab]
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org > Français > Ressources > Documents, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica alle Isole Féroé e alla Groenlandia.<sup>b</sup> Adesione con applicazione che da effetto immediato nel senso dell’art. 44 del Prot.<sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 2005 147
 [^2]: RS 0.520.3
