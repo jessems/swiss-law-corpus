@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2022-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20221014/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20221014-it-xml-3.xml"
+version: "2023-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20230223/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20230223-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo str
 
 Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016<br>Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018<br>Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 14 ottobre 2022)
+(Stato 23 febbraio 2023)
 
 Traduzione
 
@@ -89,7 +89,7 @@ Dopo l’articolo 2I del Protocollo è inserito il seguente articolo:
 
 6. Ciascuna Parte che produce delle sostanze appartenenti al gruppo I dell’Allegato C o delle sostanze dell’Allegato F assicura che, per il periodo di dodici mesi che inizia il 1º gennaio 2020, e per ogni successivo periodo di dodici mesi, le sue emissioni di sostanze appartenenti al gruppo II dell’Allegato F, generate da ciascun impianto che produce sostanze appartenenti al gruppo I dell’Allegato C o All’allegato F sono distrutte nella misura del possibile avvalendosi di tecnologie approvate dalle Parti nel corso dello stesso periodo di dodici mesi.
 
-7. Ciascuna Parte garantisce che la distruzione delle sostanze appartenenti al gruppo II dell’Allegato F generate da impianti che producono sostanze appartenenti al gruppo I dell’Allegato C o all’Allegato F avviene unicamente ricorrendo alle tecnologie approvate dalle Parti. »
+7. Ciascuna Parte garantisce che la distruzione delle sostanze appartenenti al gruppo II dell’Allegato F generate da impianti che producono sostanze appartenenti al gruppo I dell’Allegato C o all’Allegato F avviene unicamente ricorrendo alle tecnologie approvate dalle Parti.»
 
 Art. 3
 
@@ -194,7 +194,7 @@ All’articolo 10 del Protocollo, dopo il paragrafo 1 è aggiunto il testo segue
 
 Art. 17
 
-*All’articolo 17 del Protocollo, la parte di frase:* «2A a 2I» *è sostituita dalla se**guente:* «2A a 2J »
+*All’articolo 17 del Protocollo, la parte di frase:* «2A a 2I» *è sostituita dalla se**guente:* «2A a 2J»
 
 Allegato A
 
@@ -316,7 +316,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 14 ottobre 2022
+Campo d’applicazione il 23 febbraio 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -332,9 +332,11 @@ Campo d’applicazione il 14 ottobre 2022
 | Belgio | 4 giugno | 2018 | 1° gennaio | 2019 |
 | Benin | 19 marzo | 2018 | 1° gennaio | 2019 |
 | Bhutan | 27 settembre | 2019 | 26 dicembre | 2019 |
+| Bielorussia | 3 novembre | 2022 | 1° febbraio | 2023 |
 | Bolivia | 9 ottobre | 2020 | 7 gennaio | 2021 |
 | Bosnia ed Erzegovina | 26 maggio | 2021 | 24 agosto | 2021 |
 | Botswana | 19 settembre | 2020 | 18 dicembre | 2020 |
+| Brasile | 19 ottobre | 2022 | 17 gennaio | 2023 |
 | Bulgaria | 1° maggio | 2018 | 1° gennaio | 2019 |
 | Burkina Faso | 26 luglio | 2018 | 1° gennaio | 2019 |
 | Burundi | 26 marzo | 2021 | 24 giugno | 2021 |
@@ -345,14 +347,15 @@ Campo d’applicazione il 14 ottobre 2022
 | Ceca, Repubblica | 27 settembre | 2018 | 1° gennaio | 2019 |
 | Ciad | 26 marzo | 2019 | 24 giugno | 2019 |
 | Cile | 19 settembre | 2017 | 1° gennaio | 2019 |
-| Cina<sup>*</sup> | 17 giugno | 2021 | 15 settembre | 2021 |
+| Cina* | 17 giugno | 2021 | 15 settembre | 2021 |
 | Macao | 17 giugno | 2021 | 15 settembre | 2021 |
-| Cipro<sup>**</sup> | 22 luglio | 2019 | 20 ottobre | 2019 |
+| Cipro** | 22 luglio | 2019 | 20 ottobre | 2019 |
 | Colombia | 25 febbraio | 2021 | 26 maggio | 2021 |
 | Comore | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Congo (Brazzaville) | 16 giugno | 2022 | 14 settembre | 2022 |
 | Cook, Isole | 22 agosto | 2019 | 20 novembre | 2019 |
 | Corea (Nord) | 21 settembre | 2017 | 1° gennaio | 2019 |
+| Corea (Sud) | 19 gennaio | 2023 | 19 aprile | 2023 |
 | Costa Rica | 23 maggio | 2018 | 1° gennaio | 2019 |
 | Côte d’Ivoire | 29 novembre | 2017 | 1° gennaio | 2019 |
 | Croazia | 6 dicembre | 2018 | 1° gennaio | 2019 |
@@ -360,10 +363,12 @@ Campo d’applicazione il 14 ottobre 2022
 | Danimarca <sup>a</sup> | 6 dicembre | 2018 | 1° gennaio | 2019 |
 | Ecuador | 22 gennaio | 2018 | 1° gennaio | 2019 |
 | El Salvador | 13 settembre | 2021 | 12 dicembre | 2021 |
+| Eritrea | 7 febbraio | 2023 | 8 maggio | 2023 |
 | Estonia | 27 settembre | 2018 | 1° gennaio | 2019 |
 | Eswatini | 24 novembre | 2020 | 22 febbraio | 2021 |
 | Etiopia | 5 luglio | 2019 | 3 ottobre | 2019 |
 | Figi | 16 giugno | 2020 | 14 settembre | 2020 |
+| Filippine | 3 novembre | 2022 | 1° febbraio | 2023 |
 | Finlandia | 14 novembre | 2017 | 1° gennaio | 2019 |
 | Francia | 29 marzo | 2018 | 1° gennaio | 2019 |
 | Gabon | 28 febbraio | 2018 | 1° gennaio | 2019 |
@@ -372,11 +377,12 @@ Campo d’applicazione il 14 ottobre 2022
 | Ghana | 2 agosto | 2019 | 31 ottobre | 2019 |
 | Giappone | 18 dicembre | 2018 | 1° gennaio | 2019 |
 | Giordania | 16 ottobre | 2019 | 14 gennaio | 2020 |
-| Grecia | 5 ottobre | 2018 | 1° gennaio | 2019 |
+| Grecia* | 5 ottobre | 2018 | 1° gennaio | 2019 |
 | Grenada | 29 maggio | 2018 | 1° gennaio | 2019 |
 | Guinea-Bissau | 22 ottobre | 2018 | 1° gennaio | 2019 |
 | Honduras | 28 gennaio | 2019 | 28 aprile | 2019 |
 | India | 27 settembre | 2021 | 26 dicembre | 2021 |
+| Indonesia | 14 dicembre | 2022 | 14 marzo | 2023 |
 | Irlanda | 12 marzo | 2018 | 1° gennaio | 2019 |
 | Islanda | 25 gennaio | 2021 | 25 aprile | 2021 |
 | Isole Marshall | 15 maggio | 2017 | 1° gennaio | 2019 |
@@ -405,6 +411,7 @@ Campo d’applicazione il 14 ottobre 2022
 | Montenegro | 23 aprile | 2019 | 22 luglio | 2019 |
 | Mozambico | 16 gennaio | 2020 | 15 aprile | 2020 |
 | Namibia | 16 maggio | 2019 | 14 agosto | 2019 |
+| Nauru | 3 novembre | 2022 | 1° febbraio | 2023 |
 | Nicaragua | 30 settembre | 2020 | 29 dicembre | 2020 |
 | Niger | 29 agosto | 2018 | 1° gennaio | 2019 |
 | Nigeria | 20 dicembre | 2018 | 1° gennaio | 2019 |
@@ -425,6 +432,7 @@ Campo d’applicazione il 14 ottobre 2022
 | Romania | 1° luglio | 2020 | 29 settembre | 2020 |
 | Ruanda | 23 maggio | 2017 | 1° gennaio | 2019 |
 | Russia | 3 ottobre | 2020 | 1o gennaio | 2021 |
+| Saint Vincent e Grenadine | 7 novembre | 2022 | 5 febbraio | 3023 |
 | Samoa | 23 marzo | 2018 | 1° gennaio | 2019 |
 | San Marino | 20 ottobre | 2020 | 18 gennaio | 2021 |
 | Santa Lucia | 2 novembre | 2021 | 31 gennaio | 2022 |
@@ -439,6 +447,7 @@ Campo d’applicazione il 14 ottobre 2022
 | Slovacchia | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Slovenia | 7 dicembre | 2018 | 1° gennaio | 2019 |
 | Sri Lanka | 28 settembre | 2018 | 1° gennaio | 2019 |
+| Stati Uniti | 31 ottobre | 2022 | 29 gennaio | 2023 |
 | Sudafrica | 1° agosto | 2019 | 30 ottobre | 2019 |
 | Svezia | 17 novembre | 2017 | 1° gennaio | 2019 |
 | Svizzera | 7 novembre | 2018 | 1° gennaio | 2019 |
@@ -456,9 +465,11 @@ Campo d’applicazione il 14 ottobre 2022
 | Unione europea* | 27 settembre | 2018 | 1° gennaio | 2019 |
 | Uruguay | 12 settembre | 2018 | 1° gennaio | 2019 |
 | Vanuatu | 20 aprile | 2018 | 1° gennaio | 2019 |
+| Venezuela | 5 dicembre | 2022 | 5 marzo | 2023 |
 | Vietnam | 27 settembre | 2019 | 26 dicembre | 2019 |
 | Zambia | 15 marzo | 2021 | 13 giugno | 2021 |
-| * Riserve e dichiarazioni.** Obiezioni.Le Riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
+| Zimbabwe | 18 ottobre | 2022 | 16 gennaio | 2023 |
+| * Riserve e dichiarazioni.** Obiezioni.Le Riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org/ o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4

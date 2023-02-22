@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2022-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20221014/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20221014-de-xml-3.xml"
+version: "2023-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20230223/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20230223-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 14. Oktober 2022)
+(Stand am 23. Februar 2023)
 
 Übersetzung
 
@@ -318,7 +318,7 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. Oktober 2022
+Geltungsbereich am 23. Februar 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
@@ -331,17 +331,19 @@ Geltungsbereich am 14. Oktober 2022
 | Australien | 27. Oktober | 2017 | 1. Januar | 2019 |
 | Bangladesch | 8. Juni | 2020 | 6. September | 2020 |
 | Barbados | 19. April | 2018 | 1. Januar | 2019 |
+| Belarus | 3. November | 2022 | 1. Februar | 2023 |
 | Belgien | 4. Juni | 2018 | 1. Januar | 2019 |
 | Benin | 19. März | 2018 | 1. Januar | 2019 |
 | Bhutan | 27. September | 2019 | 26. Dezember | 2019 |
 | Bolivien | 9. Oktober | 2020 | 7. Januar | 2021 |
 | Bosnien und Herzegowina | 26. Mai | 2021 | 24. August | 2021 |
 | Botsuana | 19. September | 2020 | 18. Dezember | 2020 |
+| Brasilien | 19. Oktober | 2022 | 17. Januar | 2023 |
 | Bulgarien | 1. Mai | 2018 | 1. Januar | 2019 |
 | Burkina Faso | 26. Juli | 2018 | 1. Januar | 2019 |
 | Burundi | 26. März | 2021 | 24. Juni | 2021 |
 | Chile | 19. September | 2017 | 1. Januar | 2019 |
-| China<sup>*</sup> | 17. Juni | 2021 | 15. September | 2021 |
+| China* | 17. Juni | 2021 | 15. September | 2021 |
 | Macau | 17. Juni | 2021 | 15. September | 2021 |
 | Cook-Inseln | 22. August | 2019 | 20. November | 2019 |
 | Costa Rica | 23. Mai | 2018 | 1. Januar | 2019 |
@@ -351,6 +353,7 @@ Geltungsbereich am 14. Oktober 2022
 | Dominikanische Republik | 14. April | 2021 | 13. Juli | 2021 |
 | Ecuador | 22. Januar | 2018 | 1. Januar | 2019 |
 | El Salvador | 13. September | 2021 | 12. Dezember | 2021 |
+| Eritrea | 7. Februar | 2023 | 8. Mai | 2023 |
 | Estland | 27. September | 2018 | 1. Januar | 2019 |
 | Eswatini | 24. November | 2020 | 22. Februar | 2021 |
 | Europäische Union* | 27. September | 2018 | 1. Januar | 2019 |
@@ -361,11 +364,12 @@ Geltungsbereich am 14. Oktober 2022
 | Gambia | 5. Mai | 2021 | 3. August | 2021 |
 | Ghana | 2. August | 2019 | 31. Oktober | 2019 |
 | Grenada | 29. Mai | 2018 | 1. Januar | 2019 |
-| Griechenland | 5. Oktober | 2018 | 1. Januar | 2019 |
+| Griechenland* | 5. Oktober | 2018 | 1. Januar | 2019 |
 | Guinea-Bissau | 22. Oktober | 2018 | 1. Januar | 2019 |
 | Heiliger Stuhl* | 17. Juni | 2020 B | 15. September | 2020 |
 | Honduras | 28. Januar | 2019 | 28. April | 2019 |
 | Indien | 27. September | 2021 | 26. Dezember | 2021 |
+| Indonesien | 14. Dezember | 2022 | 14. März | 2023 |
 | Irland | 12. März | 2018 | 1. Januar | 2019 |
 | Island | 25. Januar | 2021 | 25. April | 2021 |
 | Italien | 25. Mai | 2022 | 23. August | 2022 |
@@ -381,6 +385,7 @@ Geltungsbereich am 14. Oktober 2022
 | Komoren | 16. November | 2017 | 1. Januar | 2019 |
 | Kongo (Brazzaville) | 16. Juni | 2022 | 14. September | 2022 |
 | Korea (Nord-) | 21. September | 2017 | 1. Januar | 2019 |
+| Korea (Süd-) | 19. Januar | 2023 | 19. April | 2023 |
 | Kroatien | 6. Dezember | 2018 | 1. Januar | 2019 |
 | Kuba | 20. Juni | 2019 | 18. September | 2019 |
 | Laos | 16. November | 2017 | 1. Januar | 2019 |
@@ -404,6 +409,7 @@ Geltungsbereich am 14. Oktober 2022
 | Montenegro | 23. April | 2019 | 22. Juli | 2019 |
 | Mosambik | 16. Januar | 2020 | 15. April | 2020 |
 | Namibia | 16. Mai | 2019 | 14. August | 2019 |
+| Nauru | 3. November | 2022 | 1. Februar | 2023 |
 | Neuseeland <sup>b</sup> | 3. Oktober | 2019 | 1. Januar | 2020 |
 | Nicaragua | 30. September | 2020 | 29. Dezember | 2020 |
 | Niederlande | 8. Februar | 2018 | 1. Januar | 2019 |
@@ -417,6 +423,7 @@ Geltungsbereich am 14. Oktober 2022
 | Panama | 28. September | 2018 | 1. Januar | 2019 |
 | Paraguay | 1. November | 2018 | 1. Januar | 2019 |
 | Peru | 7. August | 2019 | 5. November | 2019 |
+| Philippinen | 3. November | 2022 | 1. Februar | 2023 |
 | Polen | 7. Januar | 2019 | 7. April | 2019 |
 | Portugal | 17. Juli | 2018 | 1. Januar | 2019 |
 | Ruanda | 23. Mai | 2017 | 1. Januar | 2019 |
@@ -433,11 +440,13 @@ Geltungsbereich am 14. Oktober 2022
 | Serbien | 8. Oktober | 2021 | 6. Januar | 2022 |
 | Seychellen | 20. August | 2019 | 18. November | 2019 |
 | Sierra Leone | 15. Juni | 2020 | 13. September | 2020 |
+| Simbabwe | 18. Oktober | 2022 | 16. Januar | 2023 |
 | Singapur | 1. Juni | 2022 | 30. August | 2022 |
 | Slowakei | 16. November | 2017 | 1. Januar | 2019 |
 | Slowenien | 7. Dezember | 2018 | 1. Januar | 2019 |
 | Sri Lanka | 28. September | 2018 | 1. Januar | 2019 |
 | St. Lucia | 2. November | 2021 | 31. Januar | 2022 |
+| St. Vincent und die Grenadinen | 7. November | 2022 | 5. Februar | 3023 |
 | Südafrika | 1. August | 2019 | 30. Oktober | 2019 |
 | Syrien | 5. April | 2021 | 4. Juli | 2021 |
 | Tadschikistan | 29. Juni | 2022 | 27. September | 2022 |
@@ -455,11 +464,13 @@ Geltungsbereich am 14. Oktober 2022
 | Ungarn | 14. September | 2018 | 1. Januar | 2019 |
 | Uruguay | 12. September | 2018 | 1. Januar | 2019 |
 | Vanuatu | 20. April | 2018 | 1. Januar | 2019 |
+| Venezuela | 5. Dezember | 2022 | 5. März | 2023 |
 | Vereinigtes Königreich | 14. November | 2017 | 1. Januar | 2019 |
 | Gibraltar | 18. Oktober | 2019 | 18. Oktober | 2019 |
 | Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
+| Vereinigte Staaten | 31. Oktober | 2022 | 29. Januar | 2023 |
 | Vietnam | 27. September | 2019 | 26. Dezember | 2019 |
-| Zypern<sup>**</sup> | 22. Juli | 2019 | 20. Oktober | 2019 |
+| Zypern** | 22. Juli | 2019 | 20. Oktober | 2019 |
 | * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Organisation <br>der Vereinten Nationen (UNO): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: SR 0.814.021

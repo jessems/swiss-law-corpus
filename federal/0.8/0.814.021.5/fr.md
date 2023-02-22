@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2022-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20221014/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20221014-fr-xml-3.xml"
+version: "2023-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20230223/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20230223-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(État le 14 octobre 2022)
+(État le 23 février 2023)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application 14 octobre 2022
+Champ d’application le 23 février 2023
 
 | états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -334,12 +334,14 @@ Champ d’application 14 octobre 2022
 | Autriche | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Bangladesh | 8 juin | 2020 | 6 septembre | 2020 |
 | Barbade | 19 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Bélarus | 3 novembre | 2022 | 1<sup>er</sup> février | 2023 |
 | Belgique | 4 juin | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Bénin | 19 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Bhoutan | 27 septembre | 2019 | 26 décembre | 2019 |
 | Bolivie | 9 octobre | 2020 | 7 janvier | 2021 |
 | Bosnie et Herzégovine | 26 mai | 2021 | 24 août | 2021 |
 | Botswana | 19 septembre | 2020 | 18 décembre | 2020 |
+| Brésil | 19 octobre | 2022 | 17 janvier | 2023 |
 | Bulgarie | 1<sup>er</sup> mai | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Burkina Faso | 26 juillet | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Burundi | 26 mars | 2021 | 24 juin | 2021 |
@@ -348,13 +350,14 @@ Champ d’application 14 octobre 2022
 | Canada | 3 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Cap-Vert | 28 octobre | 2020 | 26 janvier | 2021 |
 | Chili | 19 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
-| Chine<sup>*</sup> | 17 juin | 2021 | 15 septembre | 2021 |
+| Chine* | 17 juin | 2021 | 15 septembre | 2021 |
 | Macao | 17 juin | 2021 | 15 septembre | 2021 |
-| Chypre<sup>**</sup> | 22 juillet | 2019 | 20 octobre | 2019 |
+| Chypre** | 22 juillet | 2019 | 20 octobre | 2019 |
 | Colombie | 25 février | 2021 | 26 mai | 2021 |
 | Comores | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Congo (Brazzaville) | 16 juin | 2022 | 14 septembre | 2022 |
 | Corée (Nord) | 21 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Corée (Sud) | 19 janvier | 2023 | 19 avril | 2023 |
 | Costa Rica | 23 mai | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Côte d’Ivoire | 29 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Croatie | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -362,8 +365,10 @@ Champ d’application 14 octobre 2022
 | Danemark <sup>a</sup> | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | El Salvador | 13 septembre | 2021 | 12 décembre | 2021 |
 | équateur | 22 janvier | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Érythrée | 7 février | 2023 | 8 mai | 2023 |
 | Estonie | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Eswatini | 24 novembre | 2020 | 22 février | 2021 |
+| États-Unis | 31 octobre | 2022 | 29 janvier | 2023 |
 | éthiopie | 5 juillet | 2019 | 3 octobre | 2019 |
 | Fidji | 16 juin | 2020 | 14 septembre | 2020 |
 | Finlande | 14 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -371,7 +376,7 @@ Champ d’application 14 octobre 2022
 | Gabon | 28 février | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Gambie | 5 mai | 2021 | 3 août | 2021 |
 | Ghana | 2 août | 2019 | 31 octobre | 2019 |
-| Grèce | 5 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Grèce* | 5 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Grenade | 29 mai | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Guinée-Bissau | 22 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Hongrie | 14 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -380,6 +385,7 @@ Champ d’application 14 octobre 2022
 | Îles Marshall | 15 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Îles Salomon | 23 mai | 2022 | 21 août | 2022 |
 | Inde | 27 septembre | 2021 | 26 décembre | 2021 |
+| Indonésie | 14 décembre | 2022 | 14 mars | 2023 |
 | Irlande | 12 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Islande | 25 janvier | 2021 | 25 avril | 2021 |
 | Italie | 25 mai | 2022 | 23 août | 2022 |
@@ -408,6 +414,7 @@ Champ d’application 14 octobre 2022
 | Monténégro | 23 avril | 2019 | 22 juillet | 2019 |
 | Mozambique | 16 janvier | 2020 | 15 avril | 2020 |
 | Namibie | 16 mai | 2019 | 14 août | 2019 |
+| Nauru | 3 novembre | 2022 | 1<sup>er</sup> février | 2023 |
 | Nicaragua | 30 septembre | 2020 | 29 décembre | 2020 |
 | Niger | 29 août | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Nigéria | 20 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -420,6 +427,7 @@ Champ d’application 14 octobre 2022
 | Paraguay | 1<sup>er</sup> novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Pays-Bas | 8 février | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Pérou | 7 août | 2019 | 5 novembre | 2019 |
+| Philippines | 3 novembre | 2022 | 1<sup>er</sup> février | 2023 |
 | Pologne | 7 janvier | 2019 | 7 avril | 2019 |
 | Portugal | 17 juillet | 2018 | 1<sup>er</sup> janvier | 2019 |
 | République dominicaine | 14 avril | 2021 | 13 juillet | 2021 |
@@ -433,6 +441,7 @@ Champ d’application 14 octobre 2022
 | Samoa | 23 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Saint-Marin | 20 octobre | 2020 | 18 janvier | 2021 |
 | Saint-Siège* | 17 juin | 2020 A | 15 septembre | 2020 |
+| Saint-Vincent-et-les Grenadines | 7 novembre | 2022 | 5 février | 3023 |
 | Sainte-Lucie | 2 novembre | 2021 | 31 janvier | 2022 |
 | Sao Tomé-et-Principe | 4 octobre | 2019 | 2 janvier | 2020 |
 | Sénégal | 31 août | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -459,9 +468,11 @@ Champ d’application 14 octobre 2022
 | Union européenne* | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Uruguay | 12 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Vanuatu | 20 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Venezuela | 5 décembre | 2022 | 5 mars | 2023 |
 | Vietnam | 27 septembre | 2019 | 26 décembre | 2019 |
 | Zambie | 15 mars | 2021 | 13 juin | 2021 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.** Objections.Les objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
+| Zimbabwe | 18 octobre | 2022 | 16 janvier | 2023 |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4
