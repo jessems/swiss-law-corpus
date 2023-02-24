@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.9"
 title: "Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131.9/versions/3110/show_as_json"
+version: "2023-02-25"
+source: "https://bl.clex.ch/api/de/texts_of_law/131.9/versions/3573/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3209"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz
 
-Vom 05.03.2021 (Stand 01.01.2022)
+Vom 14.06.2022 (Stand 25.02.2023)
 
-Der Grosse Rat des Kantons Bern, der Kantonsrat des Kantons Solothurn, der Grosse Rat des Kantons Basel-Stadt, der Landrat des Kantons Basel-Landschaft und der Grosse Rat des Kantons Aargau
+Der Grosse Rat des Kantons Bern, der Kantonsrat des Kantons Solothurn, der Grosse Rat des Kantons Basel-Stadt, der Landrat des Kantons Basel-Landschaft, der Grosse Rat des Kantons Aargau und das Parlament des Kantons Jura
 
 vereinbaren:
 
@@ -27,7 +27,7 @@ vereinbaren:
 
 ###### § 2 Zusammensetzung
 
-<sup>1</sup> Die IPK setzt sich aus den Präsidentinnen oder Präsidenten, den Vizepräsidentinnen oder Vizepräsidenten, den auf Ende des vergangenen Amtsjahres abgetretenen Präsidentinnen oder Präsidenten sowie je 3 ständigen Mitgliedern der 5 Kantonsparlamente zusammen.
+<sup>1</sup> Die IPK setzt sich aus den Präsidentinnen oder Präsidenten, den 1. Vizepräsidentinnen oder Vizepräsidenten sowie je 3 ständigen Mitgliedern der 6 Kantonsparlamente zusammen.
 
 <sup>2</sup> Die ständigen Mitglieder werden von den einzelnen Kantonsparlamenten gewählt.
 
@@ -39,7 +39,7 @@ vereinbaren:
 
 ###### § 4 Vorsitz
 
-<sup>1</sup> Der Vorsitz der IPK wechselt alle 2 Jahre per 1. Januar in folgendem Turnus: Solothurn, Basel-Landschaft, Aargau, Basel-Stadt, Bern.
+<sup>1</sup> Der Vorsitz der IPK wechselt alle 2 Jahre per 1. Januar in folgendem Turnus: Solothurn, Basel-Landschaft, Aargau, Basel-Stadt, Jura, Bern.
 
 <sup>2</sup> Der oder die Vorsitzende der IPK präsidiert gleichzeitig den Arbeitsausschuss. Die Wahl erfolgt durch die IPK.
 
@@ -59,7 +59,7 @@ vereinbaren:
 
 <sup>1</sup> Die Landeskanzlei des Kantons Basel-Landschaft, die auch das Sekretariat der NWRK betreut, führt das Sekretariat der IPK.
 
-<sup>2</sup> Das Sekretariat hat für einen reibungslosen Informationsaustausch zwischen der NWRK und der IPK zu sorgen.
+<sup>2</sup> Das Sekretariat hat für einen reibungslosen Informationsaustausch zwischen der IPK, anderen interparlamentarischen Organisationen, insbesondere der Interkantonalen Legislativkonferenz (ILK), sowie der NWRK zu sorgen.
 
 ###### § 8 Kosten
 
@@ -67,28 +67,30 @@ vereinbaren:
 
 <sup>2</sup> Die NWRK legt die Beträge, die für jeden Kanton gleich hoch sind, jährlich fest.
 
-###### § 9 Inkrafttreten
+###### § 9 Sprache
 
-<sup>1</sup> Diese Vereinbarung wird nach der Genehmigung durch alle beteiligten Kantonsparlamente wirksam.[^1]
+<sup>1</sup> Die Referate und Voten an den Tagungen werden simultan übersetzt. Die Einladungen zu den Tagungen und die Erklärungen werden zweisprachig abgefasst; bei anderen Dokumenten mit öffentlichem Charakter kann dies ebenfalls erfolgen.
 
-<sup>2</sup> Sie ersetzt die Vereinbarung vom 7. Dezember 1978.
+<sup>2</sup> Die IPK erstattet dem ausrichtenden Kanton die Kosten für die Simultanübersetzungen an den Tagungen bis zu einem Betrag von maximal 1 Jahresbeitrag eines Mitgliedkantons.
 
-GS 2021.086
+<sup>3</sup> Die Korrespondenz des Sekretariats erfolgt in deutscher Sprache.
+
+<sup>4</sup> Französischsprachige Mitglieder der Konferenz können sich der französischen Sprache bedienen.
+
+GS 2023.023
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9743)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12807)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| 05.03.2021 | 01.01.2022 | Erlass | Erstfassung | GS 2021.086 |
+| 14.06.2022 | 25.02.2023 | Erlass | Erstfassung | GS 2023.023 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| Erlass | 05.03.2021 | 01.01.2022 | Erstfassung | GS 2021.086 |
-
-[^1]: BE: Genehmigt durch den Grossen Rat am 6. September 2021; SO: genehmigt durch den Kantonsrat am 7. Juli 2021; BS: genehmigt durch den Grossen Rat am 23. Juni 2021; BL: genehmigt durch den Landrat am 24. Juni 2021; AG: genehmigt durch den Grossen Rat am 31. August 2021. Gemäss Schreiben der IPK NWCH vom 21. September 2021 auf den 1. Januar 2022 in Kraft gesetzt.
+| Erlass | 14.06.2022 | 25.02.2023 | Erstfassung | GS 2023.023 |
