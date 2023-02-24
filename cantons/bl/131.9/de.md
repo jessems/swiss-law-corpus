@@ -3,215 +3,94 @@ jurisdiction: "BL"
 number: "131.9"
 title: "Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/221802/de"
+version: "2023-02-25"
+source: "https://bl.clex.ch/api/de/texts_of_law/131.9/versions/3573/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3209"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 131.9
 
-Vereinbarung über die Interparlamentarische Konferenz
-der Nordwestschweiz
-Vom 5. März 2021 (Stand 1. Januar 2022)
-Der Grosse Rat des Kantons Bern, der Kantonsrat des Kantons Solothurn, der
-Grosse Rat des Kantons Basel-Stadt, der Landrat des Kantons Basel-Landschaft und der Grosse Rat des Kantons Aargau
+Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz
+
+Vom 14.06.2022 (Stand 25.02.2023)
+
+Der Grosse Rat des Kantons Bern, der Kantonsrat des Kantons Solothurn, der Grosse Rat des Kantons Basel-Stadt, der Landrat des Kantons Basel-Landschaft, der Grosse Rat des Kantons Aargau und das Parlament des Kantons Jura
+
 vereinbaren:
-§ 1
-Zweck
-1
-Die Interparlamentarische Konferenz der Nordwestschweiz (IPK) bezweckt,
-die gegenseitige Information der nordwestschweizerischen Kantonsparlamente
-zu fördern und regionale Fragen zu begleiten und zu beraten. Hierfür werden
-thematische Tagungen organisiert.
-2
-Sie kann sich öffentlich zu aktuellen Themen äussern und Erklärungen, im
-Besonderen zuhanden der Nordwestschweizer Kantonsparlamente, der Nordwestschweizer Kantonsregierungen und der Nordwestschweizer Regierungskonferenz (NWRK), abgeben.
-§ 2
-Zusammensetzung
-1
-Die IPK setzt sich aus den Präsidentinnen oder Präsidenten, den Vizepräsidentinnen oder Vizepräsidenten, den auf Ende des vergangenen Amtsjahres
-abgetretenen Präsidentinnen oder Präsidenten sowie je 3 ständigen Mitgliedern der 5 Kantonsparlamente zusammen.
-2
-Die ständigen Mitglieder werden von den einzelnen Kantonsparlamenten
-gewählt.
-§ 3
-Arbeitsausschuss
-1
-Die ständigen Mitglieder der IPK bilden den Arbeitsausschuss.
-2
-Der Arbeitsausschuss bereitet namentlich die Jahrestagung und die Erklärungen vor.
-§ 4
-Vorsitz
-1
-Der Vorsitz der IPK wechselt alle 2 Jahre per 1. Januar in folgendem Turnus:
-Solothurn, Basel-Landschaft, Aargau, Basel-Stadt, Bern.
-2
-Der oder die Vorsitzende der IPK präsidiert gleichzeitig den Arbeitsausschuss. Die Wahl erfolgt durch die IPK.
-* Änderungstabellen am Schluss des Erlasses
 
-GS 2021.086
+###### § 1 Zweck
 
-2
+<sup>1</sup> Die Interparlamentarische Konferenz der Nordwestschweiz (IPK) bezweckt, die gegenseitige Information der nordwestschweizerischen Kantonsparlamente zu fördern und regionale Fragen zu begleiten und zu beraten. Hierfür werden thematische Tagungen organisiert.
 
-131.9
+<sup>2</sup> Sie kann sich öffentlich zu aktuellen Themen äussern und Erklärungen, im Besonderen zuhanden der Nordwestschweizer Kantonsparlamente, der Nordwestschweizer Kantonsregierungen und der Nordwestschweizer Regierungskonferenz (NWRK), abgeben.
 
-§ 5
-Tagungen
-1
-Es findet jährlich eine Tagung der IPK statt, in der Regel jeweils am letzten
-Freitag im Oktober.
-2
-Sie steht allen Mitgliedern der angeschlossenen Kantonsparlamente offen.
-§ 6
-Erklärungen
-1
-Der Arbeitsausschuss legt die Erklärungen der IPK zur Beschlussfassung vor.
-2
-Die IPK beschliesst die Erklärungen mit einer 2/3-Mehrheit, wobei aus jedem
-Kanton mindestens 2 befürwortende Stimmen nötig sind.
-§ 7
-Sekretariat
-1
-Die Landeskanzlei des Kantons Basel-Landschaft, die auch das Sekretariat
-der NWRK betreut, führt das Sekretariat der IPK.
-2
-Das Sekretariat hat für einen reibungslosen Informationsaustausch zwischen
-der NWRK und der IPK zu sorgen.
-§ 8
-Kosten
-1
-Zur Deckung der Sekretariatskosten für die IPK und die NWRK entrichten die
-Konferenzkantone jährliche Pauschalbeiträge an den Kanton Basel-Landschaft.
-2
-Die NWRK legt die Beträge, die für jeden Kanton gleich hoch sind, jährlich
-fest.
-§ 9
-Inkrafttreten
-1
-Diese Vereinbarung wird nach der Genehmigung durch alle beteiligten
-Kantonsparlamente wirksam.1)
-2
-Sie ersetzt die Vereinbarung vom 7. Dezember 1978.
+###### § 2 Zusammensetzung
 
-1) BE: Genehmigt durch den Grossen Rat am 6. September 2021; SO: genehmigt durch den Kantonsrat am 7. Juli 2021;
-BS: genehmigt durch den Grossen Rat am 23. Juni 2021; BL: genehmigt durch den Landrat am 24. Juni 2021; AG: genehmigt durch den Grossen Rat am 31. August 2021. Gemäss Schreiben der IPK NWCH vom 21. September 2021 auf
-den 1. Januar 2022 in Kraft gesetzt.
+<sup>1</sup> Die IPK setzt sich aus den Präsidentinnen oder Präsidenten, den 1. Vizepräsidentinnen oder Vizepräsidenten sowie je 3 ständigen Mitgliedern der 6 Kantonsparlamente zusammen.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die ständigen Mitglieder werden von den einzelnen Kantonsparlamenten gewählt.
 
-GS 2021.086
+###### § 3 Arbeitsausschuss
 
-131.9
+<sup>1</sup> Die ständigen Mitglieder der IPK bilden den Arbeitsausschuss.
 
-3
+<sup>2</sup> Der Arbeitsausschuss bereitet namentlich die Jahrestagung und die Erklärungen vor.
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+###### § 4 Vorsitz
 
-Inkraft seit
+<sup>1</sup> Der Vorsitz der IPK wechselt alle 2 Jahre per 1. Januar in folgendem Turnus: Solothurn, Basel-Landschaft, Aargau, Basel-Stadt, Jura, Bern.
 
-Element
+<sup>2</sup> Der oder die Vorsitzende der IPK präsidiert gleichzeitig den Arbeitsausschuss. Die Wahl erfolgt durch die IPK.
 
-Wirkung
+###### § 5 Tagungen
 
-Publiziert mit
+<sup>1</sup> Es findet jährlich eine Tagung der IPK statt, in der Regel jeweils am letzten Freitag im Oktober.
 
-05.03.2021
+<sup>2</sup> Sie steht allen Mitgliedern der angeschlossenen Kantonsparlamente offen.
 
-01.01.2022
+###### § 6 Erklärungen
 
-Erlass
+<sup>1</sup> Der Arbeitsausschuss legt die Erklärungen der IPK zur Beschlussfassung vor.
 
-Erstfassung
+<sup>2</sup> Die IPK beschliesst die Erklärungen mit einer 2/3-Mehrheit, wobei aus jedem Kanton mindestens 2 befürwortende Stimmen nötig sind.
 
-GS 2021.086
+###### § 7 Sekretariat
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Landeskanzlei des Kantons Basel-Landschaft, die auch das Sekretariat der NWRK betreut, führt das Sekretariat der IPK.
 
-GS 2021.086
+<sup>2</sup> Das Sekretariat hat für einen reibungslosen Informationsaustausch zwischen der IPK, anderen interparlamentarischen Organisationen, insbesondere der Interkantonalen Legislativkonferenz (ILK), sowie der NWRK zu sorgen.
 
-131.9
+###### § 8 Kosten
 
-4
+<sup>1</sup> Zur Deckung der Sekretariatskosten für die IPK und die NWRK entrichten die Konferenzkantone jährliche Pauschalbeiträge an den Kanton Basel-Landschaft.
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>2</sup> Die NWRK legt die Beträge, die für jeden Kanton gleich hoch sind, jährlich fest.
 
-Beschlussdatum
+###### § 9 Sprache
 
-Inkraft seit
+<sup>1</sup> Die Referate und Voten an den Tagungen werden simultan übersetzt. Die Einladungen zu den Tagungen und die Erklärungen werden zweisprachig abgefasst; bei anderen Dokumenten mit öffentlichem Charakter kann dies ebenfalls erfolgen.
 
-Wirkung
+<sup>2</sup> Die IPK erstattet dem ausrichtenden Kanton die Kosten für die Simultanübersetzungen an den Tagungen bis zu einem Betrag von maximal 1 Jahresbeitrag eines Mitgliedkantons.
 
-Publiziert mit
+<sup>3</sup> Die Korrespondenz des Sekretariats erfolgt in deutscher Sprache.
 
-Erlass
+<sup>4</sup> Französischsprachige Mitglieder der Konferenz können sich der französischen Sprache bedienen.
 
-05.03.2021
+GS 2023.023
 
-01.01.2022
+# Anhänge
 
-Erstfassung
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12807)
 
-GS 2021.086
+# Änderungstabelle - Nach Beschlussdatum
 
-* Änderungstabellen am Schluss des Erlasses
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 14.06.2022 | 25.02.2023 | Erlass | Erstfassung | GS 2023.023 |
 
-GS 2021.086
+# Änderungstabelle - Nach Paragraf
 
-Vademecum SGS 131.9
-
-Erlasstitel
-
-Vereinbarung über die Interparlamentarische Konferenz der
-Nordwestschweiz
-
-SGS-Nr.
-
-131.9
-
-GS-Nr.
-
-2021.086
-
-Erlassdatum
-
-05.03.2021 (BL: 2021/224, Revision Vereinbarung IPK NWCH)
-
-In Kraft seit
-
-01.01.2022
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit Bemerkungen
-
-Mit diesem Erlass aufgehoben wurde:
-Erlasstitel
-
-Vereinbarung über die Interparlamentarische Konferenz der
-Nordwestschweiz
-
-GS-Nr.
-
-26.881
-
-Erlassdatum
-
-05.06.1978 (1978/649, Abschluss Vereinbarung IPK NWCH)
-
-Dauer
-
-07.12.1978–31.12.2021
-
-1/1
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 14.06.2022 | 25.02.2023 | Erstfassung | GS 2023.023 |
