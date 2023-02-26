@@ -4,36 +4,32 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Übereinkommen vom 12. November 1974 über die Registrierung von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20200706/de/xml/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20200706-de-xml-2.xml"
+version: "2023-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20230227/de/xml/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20230227-de-xml-10.xml"
 format: "akn"
 ---
 
 0.790.3
 
-[^1]AS Übersetzung
+AS **1978** 240; BBl **1977** II 385
+
+Übersetzung
 
 Übereinkommen <br>über die Registrierung von in den Weltraum gestarteten Gegenständen
 
-Abgeschlossen in New York am 12. November 1974
+Abgeschlossen in New York am 12. November 1974<br>Von der Bundesversammlung genehmigt am 5. Dezember 1977[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 15. Februar 1978<br>In Kraft getreten für die Schweiz am 15. Februar 1978
 
-Von der Bundesversammlung genehmigt am 5. Dezember 1977[^2]
-
-Schweizerische Ratifikationsurkunde hinterlegt am 15. Februar 1978
-
-In Kraft getreten für die Schweiz am 15. Februar 1978
-
-(Stand am 6. Juli 2020)
+(Stand am 27. Februar 2023)
 
 Die Vertragsstaaten,
 
 In Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken,
 
-Eingedenk dessen, dass der Vertrag vom 27. Januar 1967[^3] über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper bestimmt, dass die Staaten für ihre nationalen Tätigkeiten im Weltraum völkerrechtlich verantwortlich sind, und auf den Staat Bezug nimmt, in dessen Register ein in den Weltraum gestarteter Gegenstand eingetragen ist,
+Eingedenk dessen, dass der Vertrag vom 27. Januar 1967[^2] über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper bestimmt, dass die Staaten für ihre nationalen Tätigkeiten im Weltraum völkerrechtlich verantwortlich sind, und auf den Staat Bezug nimmt, in dessen Register ein in den Weltraum gestarteter Gegenstand eingetragen ist,
 
-Eingedenk auch dessen, dass das Übereinkommen vom 22. April 1968[^4] über die Rettung und Rückführung von Raumfahrern sowie die Rückgabe von in den Weltraum gestarteten Gegenständen vorsieht, dass eine Startbehörde auf Ersuchen vor der Rückgabe eines von ihr in den Weltraum gestarteten Gegenstands, der jenseits der für die Startbehörde massgebenden Gebietsgrenzen aufgefunden wird, Erkennungsmerkmale mitzuteilen hat,
+Eingedenk auch dessen, dass das Übereinkommen vom 22. April 1968[^3] über die Rettung und Rückführung von Raumfahrern sowie die Rückgabe von in den Weltraum gestarteten Gegenständen vorsieht, dass eine Startbehörde auf Ersuchen vor der Rückgabe eines von ihr in den Weltraum gestarteten Gegenstands, der jenseits der für die Startbehörde massgebenden Gebietsgrenzen aufgefunden wird, Erkennungsmerkmale mitzuteilen hat,
 
-Eingedenk ferner dessen, dass das Übereinkommen vom 29. März 1972[^5] über die völkerrechtliche Haftung für Schäden durch Weltraumgegenstände völkerrechtliche Regeln und Verfahren hinsichtlich der Haftung der Startstaaten für durch ihre Weltraumgegenstände verursachte Schäden festlegt,
+Eingedenk ferner dessen, dass das Übereinkommen vom 29. März 1972[^4] über die völkerrechtliche Haftung für Schäden durch Weltraumgegenstände völkerrechtliche Regeln und Verfahren hinsichtlich der Haftung der Startstaaten für durch ihre Weltraumgegenstände verursachte Schäden festlegt,
 
 In dem Wunsch, angesichts des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper die nationale Registrierung von in den Weltraum gestarteten Gegenständen durch die Startstaaten vorzusehen,
 
@@ -60,7 +56,7 @@ Im Sinne dieses Übereinkommens
 
 <sup>1</sup>  Wird ein Weltraumgegenstand in eine Erdumlaufbahn oder darüber hinaus gestartet, so registriert der Startstaat den Weltraumgegenstand durch eine Eintragung in ein entsprechendes von ihm zu führendes Register. Der Startstaat benachrichtigt den Generalsekretär der Vereinten Nationen von der Einrichtung dieses Registers.
 
-<sup>2</sup>  Gibt es in Bezug auf einen solchen Weltraumgegenstand zwei oder mehr Startstaaten, so legen sie gemeinsam fest, welcher von ihnen den Gegenstand in Übereinstimmung mit Absatz 1 registriert, wobei Artikel VIII des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper[^6] zu berücksichtigen ist; entsprechende Übereinkünfte, die zwischen den Startstaaten hinsichtlich Hoheitsgewalt und Kontrolle über den Weltraumgegenstand und dessen Besatzung geschlossen worden sind oder künftig geschlossen werden, bleiben unberührt.
+<sup>2</sup>  Gibt es in Bezug auf einen solchen Weltraumgegenstand zwei oder mehr Startstaaten, so legen sie gemeinsam fest, welcher von ihnen den Gegenstand in Übereinstimmung mit Absatz 1 registriert, wobei Artikel VIII des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper[^5] zu berücksichtigen ist; entsprechende Übereinkünfte, die zwischen den Startstaaten hinsichtlich Hoheitsgewalt und Kontrolle über den Weltraumgegenstand und dessen Besatzung geschlossen worden sind oder künftig geschlossen werden, bleiben unberührt.
 
 <sup>3</sup>  Der Inhalt des Registers und die Bedingungen, unter denen es geführt wird, werden vom jeweiligen Registerstaat bestimmt.
 
@@ -101,7 +97,7 @@ Hat die Anwendung der Bestimmungen dieses Übereinkommens es einem Vertragsstaat
 
 ###### Art. VII
 
-<sup>1</sup>  In diesem Übereinkommen, mit Ausnahme der Artikel VIII bis XII, gelten Bezugnahmen auf Staaten als Bezugnahmen auf jede internationale zwischenstaatliche Organisation, die Tätigkeiten im Weltraum ausübt, sofern sie erklärt, dass sie die Rechte und Pflichten aus diesem Übereinkommen annimmt, und sofern die Mehrheit der Mitgliedstaaten der Organisation Vertragsstaaten dieses Übereinkommens und des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper[^7] sind.
+<sup>1</sup>  In diesem Übereinkommen, mit Ausnahme der Artikel VIII bis XII, gelten Bezugnahmen auf Staaten als Bezugnahmen auf jede internationale zwischenstaatliche Organisation, die Tätigkeiten im Weltraum ausübt, sofern sie erklärt, dass sie die Rechte und Pflichten aus diesem Übereinkommen annimmt, und sofern die Mehrheit der Mitgliedstaaten der Organisation Vertragsstaaten dieses Übereinkommens und des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper[^6] sind.
 
 <sup>2</sup>  Mitgliedstaaten einer solchen Organisation, die Vertragsstaaten dieses Übereinkommens sind, unternehmen alle geeigneten Schritte, um sicherzustellen, dass die Organisation eine Erklärung nach Absatz 1 abgibt.
 
@@ -137,7 +133,7 @@ Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. Juli 2020
+Geltungsbereich am 27. Februar 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -146,6 +142,7 @@ Geltungsbereich am 6. Juli 2020
 | Argentinien | 5. Mai | 1993 | 5. Mai | 1993 |
 | Armenien | 19. Januar | 2018 B | 19. Januar | 2018 |
 | Australien | 11. März | 1986 B | 11. März | 1986 |
+| Bahrain | 6. Juli | 2021 B | 6. Juli | 2021 |
 | Belarus | 26. Januar | 1978 | 26. Januar | 1978 |
 | Belgien | 24. Februar | 1977 | 24. Februar | 1977 |
 | Brasilien | 17. März | 2006 B | 17. März | 2006 |
@@ -156,12 +153,13 @@ Geltungsbereich am 6. Juli 2020
 | Costa Rica | 14. Oktober | 2010 B | 14. Oktober | 2010 |
 | Dänemark | 1. April | 1977 | 1. April | 1977 |
 | Deutschland | 16. Oktober | 1979 | 16. Oktober | 1979 |
+| Dschibuti | 14. Juli | 2022 B | 14. Juli | 2022 |
 | EUMETSAT | 10. Juli | 1997 | 10. Juli | 1997 |
-| Europäische Fernmeldesatelliten-Organisation (EUTELSAT) | 10. Juni | 2014 | 10. Juni | 2014 |
+| Europäische Fernmeldesatelliten-<br>Organisation (EUTELSAT) | 10. Juni | 2014 | 10. Juni | 2014 |
 | Europäische Weltraum-<br>Organisation (ESA) | 2. Januar | 1979 | 2. Januar | 1979 |
 | Finnland | 15. Januar | 2018 B | 15. Januar | 2018 |
 | Frankreich | 17. Dezember | 1975 | 15. September | 1976 |
-| Griechenland | 27. Mai | 2003 | 27. Mai | 2003 |
+| Griechenland | 27. Mai | 2003 B | 27. Mai | 2003 |
 | Indien | 18. Januar | 1982 B | 18. Januar | 1982 |
 | Indonesien | 16. Juli | 1997 B | 16. Juli | 1997 |
 | Italien | 8. Dezember | 2005 B | 8. Dezember | 2005 |
@@ -178,6 +176,7 @@ Geltungsbereich am 6. Juli 2020
 | Libyen | 8. Januar | 2010 B | 8. Januar | 2010 |
 | Liechtenstein | 26. Februar | 1999 B | 26. Februar | 1999 |
 | Litauen | 8. März | 2013 B | 8. März | 2013 |
+| Luxemburg | 27. Januar | 2021 B | 27. Januar | 2021 |
 | Marokko | 19. September | 2012 B | 19. September | 2012 |
 | Mexiko | 1. März | 1977 | 1. März | 1977 |
 | Mongolei | 10. April | 1985 | 10. April | 1985 |
@@ -192,11 +191,14 @@ Geltungsbereich am 6. Juli 2020
 | Niger | 22. Dezember | 1976 | 22. Dezember | 1976 |
 | Nigeria | 6. Juli | 2009 B | 6. Juli | 2009 |
 | Norwegen | 28. Juni | 1995 B | 28. Juni | 1995 |
+| Oman | 10. Februar | 2022 B | 10. Februar | 2022 |
 | Österreich | 6. März | 1980 | 6. März | 1980 |
 | Pakistan | 27. Februar | 1986 | 27. Februar | 1986 |
+| Paraguay | 19. Januar | 2023 B | 19. Januar | 2023 |
 | Peru | 21. März | 1979 B | 21. März | 1979 |
 | Polen | 22. November | 1978 | 22. November | 1978 |
 | Portugal | 2. November | 2018 B | 2. November | 2018 |
+| Rumänien | 9. Februar | 2023 B | 9. Februar | 2023 |
 | Russland | 13. Januar | 1978 | 13. Januar | 1978 |
 | Saudi-Arabien | 18. Juli | 2012 B | 18. Juli | 2012 |
 | Schweden | 9. Juni | 1976 | 15. September | 1976 |
@@ -220,16 +222,11 @@ Geltungsbereich am 6. Juli 2020
 | Anguilla | 30. März | 1978 | 30. März | 1978 |
 | Gebiete unter territorialer <br> Souveränität des Vereinigten <br> Königreichs | 30. März | 1978 | 30. März | 1978 |
 | Zypern** | 6. Juli | 1978 B | 6. Juli | 1978 |
-| * [tab]Vorbehalte und Erklärungen |  |  |  |  |
-| ** Einwendungen <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Vom 30. März 1978 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong. |  |  |  |  |
-| <sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
-| <sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * [tab]Vorbehalte und Erklärungen** Einwendungen <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 30. März 1978 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: AS 1978 240; BBl 1977 II 385
-[^2]: AS 1978 239
-[^3]: SR 0.790
-[^4]: SR 0.790.1
-[^5]: SR 0.790.2
+[^1]: AS 1978 239
+[^2]: SR 0.790
+[^3]: SR 0.790.1
+[^4]: SR 0.790.2
+[^5]: SR 0.790
 [^6]: SR 0.790
-[^7]: SR 0.790

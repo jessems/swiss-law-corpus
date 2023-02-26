@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convention du 12 novembre 1974 sur l'immatriculation des objets lancés dans l'espace extra-atmosphérique"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20200706/fr/xml/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20200706-fr-xml-2.xml"
+version: "2023-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20230227/fr/xml/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20230227-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 février 1978
 
 Entrée en vigueur pour la Suisse le 15 février 1978
 
-(Etat le 6 juillet 2020)
+(État le 27 février 2023)
 
 Les États parties à la présente Convention,
 
@@ -137,9 +137,9 @@ La présente Convention dont les textes anglais, arabe, chinois, espagnol, fran�
 
 *En foi de quoi*les soussignés, dûment habilités à cet effet par leurs gouvernements respectifs, ont signé la présente Convention, ouverte à la signature à New York, le quatorze janvier mil neuf cent soixante‑quinze.
 
-(*Suivent les signatures*)
+(Suivent les signatures)
 
-Champ d’application le 6 juillet 2020
+Champ d’application le 27 février 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -153,6 +153,7 @@ Champ d’application le 6 juillet 2020
 | Arménie | 19 janvier | 2018 A | 19 janvier | 2018 |
 | Australie | 11 mars | 1986 A | 11 mars | 1986 |
 | Autriche | 6 mars | 1980 | 6 mars | 1980 |
+| Bahreïn | 6 juillet | 2021 A | 6 juillet | 2021 |
 | Bélarus | 26 janvier | 1978 | 26 janvier | 1978 |
 | Belgique | 24 février | 1977 | 24 février | 1977 |
 | Brésil | 17 mars | 2006 A | 17 mars | 2006 |
@@ -168,13 +169,13 @@ Champ d’application le 6 juillet 2020
 | Costa Rica | 14 octobre | 2010 A | 14 octobre | 2010 |
 | Cuba | 10 avril | 1978 A | 10 avril | 1978 |
 | Danemark | 1<sup>er</sup> avril | 1977 | 1<sup>er</sup> avril | 1977 |
+| Djibouti | 14 juillet | 2022 A | 14 juillet | 2022 |
 | Émirats arabes unis | 7 novembre | 2000 A | 7 novembre | 2000 |
 | Espagne | 20 décembre | 1978 A | 20 décembre | 1978 |
 | États-Unis | 15 septembre | 1976 | 15 septembre | 1976 |
-| EUMETSAT | 10 juillet | 1997 | 10 juillet | 1997 |
 | Finlande | 15 janvier | 2018 A | 15 janvier | 2018 |
 | France | 17 décembre | 1975 | 15 septembre | 1976 |
-| Grèce | 27 mai | 2003 | 27 mai | 2003 |
+| Grèce | 27 mai | 2003 A | 27 mai | 2003 |
 | Hongrie | 26 octobre | 1977 | 26 octobre | 1977 |
 | Inde | 18 janvier | 1982 A | 18 janvier | 1982 |
 | Indonésie | 16 juillet | 1997 A | 16 juillet | 1997 |
@@ -186,6 +187,7 @@ Champ d’application le 6 juillet 2020
 | Libye | 8 janvier | 2010 A | 8 janvier | 2010 |
 | Liechtenstein | 26 février | 1999 A | 26 février | 1999 |
 | Lituanie | 8 mars | 2013 A | 8 mars | 2013 |
+| Luxembourg | 27 janvier | 2021 A | 27 janvier | 2021 |
 | Maroc | 19 septembre | 2012 A | 19 septembre | 2012 |
 | Mexique | 1<sup>er</sup> mars | 1977 | 1<sup>er</sup> mars | 1977 |
 | Mongolie | 10 avril | 1985 | 10 avril | 1985 |
@@ -195,8 +197,11 @@ Champ d’application le 6 juillet 2020
 | Nigéria | 6 juillet | 2009 A | 6 juillet | 2009 |
 | Norvège | 28 juin | 1995 A | 28 juin | 1995 |
 | Nouvelle-Zélande <sup>b</sup> | 23 janvier | 2018 A | 23 janvier | 2018 |
+| Oman | 10 février | 2022 A | 10 février | 2022 |
 | Organisation européenne de télécommunications par satellite (EUTELSAT) | 10 juin | 2014 | 10 juin | 2014 |
+| Organisation européenne pour l'exploitation de satellites météorologiques (EUMETSAT) | 10 juillet | 1997 | 10 juillet | 1997 |
 | Pakistan | 27 février | 1986 | 27 février | 1986 |
+| Paraguay | 19 janvier | 2023 A | 19 janvier | 2023 |
 | Pays-Bas <sup>c</sup> | 26 janvier | 1981 A | 26 janvier | 1981 |
 | Aruba | 26 janvier | 1981 | 26 janvier | 1981 |
 | Curaçao | 26 janvier | 1981 | 26 janvier | 1981 |
@@ -207,6 +212,7 @@ Champ d’application le 6 juillet 2020
 | Portugal | 2 novembre | 2018 A | 2 novembre | 2018 |
 | Qatar | 14 mars | 2012 A | 14 mars | 2012 |
 | République tchèque | 22 février | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Roumanie | 9 février | 2023 A | 9 février | 2023 |
 | Royaume-Uni | 30 mars | 1978 | 30 mars | 1978 |
 | Anguilla | 30 mars | 1978 | 30 mars | 1978 |
 | Territoires sous la souveraineté territoriale du Royaume-Uni | 30 mars | 1978 | 30 mars | 1978 |
@@ -222,10 +228,7 @@ Champ d’application le 6 juillet 2020
 | Ukraine | 14 septembre | 1977 | 14 septembre | 1977 |
 | Uruguay | 18 août | 1977 A | 18 août | 1977 |
 | Venezuela | 3 novembre | 2016 A | 3 novembre | 2016 |
-| * Réserves et déclarations** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Du 30 mars 1978 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d'extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup> La Convention ne s’applique pas aux Tokélaou. |  |  |  |  |
-| <sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 30 mars 1978 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d'extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> La Convention ne s’applique pas aux Tokélaou.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 de l’AF du 5 déc. 1977 (RO 1978 239)
 [^2]: RS 0.790
