@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenziun dals 20 da november 1989 davart ils dretgs da l'uffant"
 lang: "rm"
-version: "2016-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20161025/rm/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20161025-rm-xml-2.xml"
+version: "2023-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20230227/rm/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20230227-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,25 +13,19 @@ format: "akn"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-Translaziun*[^1]*
+Translaziun
 
 Convenziun<br>davart ils dretgs da l’uffant
 
-Concludida a New York ils 20 da november 1989
+Concludida a New York ils 20 da november 1989<br>Approvada da l’Assamblea federala ils 13 da december 1996[^1]<br>Document da ratificaziun deposità da la Svizra ils 24 da favrer 1997<br>Entrada en vigur per la Svizra ils 26 da mars 1997
 
-Approvada da l’Assamblea federala ils 13 da december 1996[^2]
-
-Document da ratificaziun deposità da la Svizra ils 24 da favrer 1997
-
-Entrada en vigur per la Svizra ils 26 da mars 1997
-
-(Versiun dals 25 da october 2016)
+(Versiun dals 27 da favrer 2023)
 
 *Preambel*
 
 Ils stadis participants da questa Convenziun,
 
-considerond che la renconuschientscha da la dignitad inerenta a tut ils commembers da la societad umana tant sco l’egualitad ed il caracter inalienabel da lur dretgs èn tenor ils princips proclamads en la Charta da las Naziuns Unidas[^3] il fundament da la libertad, da la giustia e da la pasch sin il mund,
+considerond che la renconuschientscha da la dignitad inerenta a tut ils commembers da la societad umana tant sco l’egualitad ed il caracter inalienabel da lur dretgs èn tenor ils princips proclamads en la Charta da las Naziuns Unidas[^2] il fundament da la libertad, da la giustia e da la pasch sin il mund,
 
 sa regurdond ch’ils pievels da las Naziuns Unidas han confermà en la Charta lur confidenza en ils dretgs fundamentals tant sco en la dignitad ed en la valur da l’uman e ch’els han decidì da promover il progress social e da crear meglras cundiziuns da viver en ina libertad pli gronda,
 
@@ -45,9 +39,9 @@ renconuschend che l’uffant duess crescher si – per pudair sviluppar cumplain
 
 considerond ch’igl è impurtant da preparar cumplainamain l’uffant ad ina vita individuala en la societad e da l’educar en il spiert dals ideals proclamads en la Charta da las Naziuns Unidas ed en spezial en in spiert da pasch, da dignitad, da toleranza, da libertad, d’egualitad e da solidaritad,
 
-sa regurdond che la necessitad da dar a l’uffant ina protecziun speziala è vegnida exprimida en la Decleraziun da Genevra da l’onn 1924 davart ils dretgs da l’uffant ed en la Decleraziun dals dretgs da l’uffant ch’è vegnida acceptada da l’Assamblea generala ils 20 da november 1959 ed en la Decleraziun universala dals dretgs umans e renconuschida en il Patg internaziunal davart ils dretgs civils e politics[^4] (en spezial en ils artitgels 23 e 24), en il Patg internaziunal davart ils dretgs economics, socials e culturals[^5] (en spezial en l’artitgel 10) sco er en ils statuts ed en ils documents relevants da las organisaziuns spezialisadas e d’autras organisaziuns internaziunalas che s’occupan dal bainstar da l’uffant,
+sa regurdond che la necessitad da dar a l’uffant ina protecziun speziala è vegnida exprimida en la Decleraziun da Genevra da l’onn 1924 davart ils dretgs da l’uffant ed en la Decleraziun dals dretgs da l’uffant ch’è vegnida acceptada da l’Assamblea generala ils 20 da november 1959 ed en la Decleraziun universala dals dretgs umans e renconuschida en il Patg internaziunal davart ils dretgs civils e politics[^3] (en spezial en ils artitgels 23 e 24), en il Patg internaziunal davart ils dretgs economics, socials e culturals[^4] (en spezial en l’artitgel 10) sco er en ils statuts ed en ils documents relevants da las organisaziuns spezialisadas e d’autras organisaziuns internaziunalas che s’occupan dal bainstar da l’uffant,
 
-sa regurdond da la formulaziun en la Decleraziun dals dretgs da l’uffant che «l’uffant basegna pervi da sia madirezza corporala e spiertala mancanta ina protecziun speziala ed in’assistenza particulara, surtut ina protecziun giuridica adequata avant e suenter la naschientscha»,
+sa regurdond da la formulaziun en la Decleraziun dals dretgs da l’uffant che «l’uffant basegna pervia da sia madirezza corporala e spiertala mancanta ina protecziun speziala ed in’assistenza particulara, surtut ina protecziun giuridica adequata avant e suenter la naschientscha»,
 
 renviond a las disposiziuns da la Decleraziun davart ils princips socials e giuridics per la protecziun e per il bainstar dals uffants, cun in resguard spezial dal plazzament en ina famiglia da tgira e da l’adopziun sin plaun naziunal ed internaziunal, a las Reglas da las Naziuns Unidas davart las normas minimalas per la giurisdicziun per giuvenils (Reglas da Beijing) e da la Decleraziun davart la protecziun da las dunnas e dals uffants en situaziuns d’urgenza ed en conflicts armads,
 
@@ -369,7 +363,7 @@ Per quest intent e resguardond las disposiziuns respectivas da las convenziuns i
   che mintga uffant che vegn suspectà u inculpà d’avair violà il dretg penal haja il dretg da las suandantas garanzias minimalas:
   - i) da valair sco innocent fin che la culpa è cumprovada en moda legala,
   - ii) da vegnir infurmà immediatamain e directamain davart las inculpaziuns ch’èn vegnidas fatgas cunter el, eventualmain tras ses geniturs u tras ses avugà, e da survegnir in’assistenza giuridica u in’autra assistenza adattada per preparar e per effectuar sia defensiun,
-  - iii) da laschar decider sia chaussa immediatamain d’ina autoritad cumpetenta u d’ina dretgira cumpetenta, independenta ed imparziala, en ina procedura gista tenor la lescha, e quai en preschientscha d’ina assistenza giuridica u d’ina autra assistenza adattada ed en preschientscha da ses geniturs u da ses avugà, sche quai na vegn betg considerà sco nuschaivel per ses bainstar surtut pervi da sia vegliadetgna u pervi da sia situaziun,
+  - iii) da laschar decider sia chaussa immediatamain d’ina autoritad cumpetenta u d’ina dretgira cumpetenta, independenta ed imparziala, en ina procedura gista tenor la lescha, e quai en preschientscha d’ina assistenza giuridica u d’ina autra assistenza adattada ed en preschientscha da ses geniturs u da ses avugà, sche quai na vegn betg considerà sco nuschaivel per ses bainstar surtut pervia da sia vegliadetgna u pervia da sia situaziun,
   - iv) da betg vegnir sfurzà d’agir sco perditga e d’admetter sia culpa sco er d’interrogar u da laschar interrogar las perditgas d’accusaziun e d’obtegnair la cumpariziun e l’interrogaziun da las perditgas da distgargia sut las medemas cundiziuns,
   - v) da laschar controllar, en cas ch’el vegn chattà culpaivel d’avair violà il dretg penal, la decisiun e tut las mesiras ch’èn vegnidas decretadas tenor la lescha tras in’autoritad cumpetenta surordinada u tras ina dretgira superiura cumpetenta independenta ed imparziala,
   - vi) da pretender la consultaziun gratuita d’in interpret, sche l’uffant n’enclegia betg u na discurra betg la lingua dal process,
@@ -401,7 +395,7 @@ Ils stadis participants s’obligheschan d’intermediar activamain ils princips
 
 <sup>(1)</sup> Per controllar ils progress ch’ils stadis participants han fatg en l’execuziun da las obligaziuns ch’els han surpiglià ratifitgond questa Convenziun, vegn instituì in Comité per ils dretgs da l’uffant che ha las incumbensas definidas qua sutvart.
 
-<sup>(2)</sup> Il Comité sa cumpona da deschdotg expertas ed experts che han ina gronda reputaziun morala e cumpetenzas renconuschidas en il sectur che vegn reglà da questa Convenziun. Ils commembers dal Comité vegnan tschernids dals stadis participants or dal ravugl da lur populaziun burgaisa e sa participeschan en agen num; la tscherna ha lieu tegnend quint d’ina repartiziun geografica duaivla e dals sistems giuridics principals.<sup>[^6]</sup>
+<sup>(2)</sup> Il Comité sa cumpona da deschdotg expertas ed experts che han ina gronda reputaziun morala e cumpetenzas renconuschidas en il sectur che vegn reglà da questa Convenziun. Ils commembers dal Comité vegnan tschernids dals stadis participants or dal ravugl da lur populaziun burgaisa e sa participeschan en agen num; la tscherna ha lieu tegnend quint d’ina repartiziun geografica duaivla e dals sistems giuridics principals.<sup>[^5]</sup>
 
 <sup>(3)</sup> Ils commembers dal Comité vegnan elegids tras scrutini secret or d’ina glista da persunas ch’èn vegnidas nominadas dals stadis participants. Mintga stadi participant po nominar ina burgaisa u in burgais.
 
@@ -505,7 +499,7 @@ Concludida a New York ils 20 da november 1989.
 
 (I suondan las suttascripziuns)
 
-Champ d’applicaziun da la Convenziun ils 25 october 2016
+Champ d’applicaziun ils 27 da favrer 2023
 
 | Stadis participants | Ratificaziun Participaziun (P) Decleraziun da successiun (S) |  | Entrada en vigur |  |
 |---|---|---|---|---|
@@ -519,30 +513,30 @@ Champ d’applicaziun da la Convenziun ils 25 october 2016
 | Arabia Saudita* | 26 da schaner | 1996 P | 25 da favrer | 1996 |
 | Argentina* | 4 da december | 1990 | 3 da schaner | 1991 |
 | Armenia | 23 da zercladur | 1993 P | 23 da fanadur | 1993 |
-| Aserbeidschan | 13 d’avust | 1992 P | 12 da settember | 1992 |
+| Aserbaidschan | 13 d’avust | 1992 P | 12 da settember | 1992 |
 | Australia* | 17 da december | 1990 | 16 da schaner | 1991 |
 | Austria** | 6 d’avust | 1992 | 5 da settember | 1992 |
 | Bahamas* | 20 da favrer | 1991 | 22 da mars | 1991 |
 | Bahrain | 13 da favrer | 1992 P | 14 da mars | 1992 |
 | Bangladesch* | 3 d’avust | 1990 | 2 da settember | 1990 |
 | Barbados | 9 d’october | 1990 | 8 da november | 1990 |
-| Bielorussia | 1. d’october | 1990 | 31 d’october | 1990 |
+| Belarus | 1. d’october | 1990 | 31 d’october | 1990 |
 | Belgia* ** | 16 da december | 1991 | 15 da schaner | 1992 |
 | Belize | 2 da matg | 1990 | 2 da settember | 1990 |
 | Benin | 3 d’avust | 1990 | 2 da settember | 1990 |
-| Butan | 1. d’avust | 1990 | 2 da settember | 1990 |
 | Bolivia | 26 da zercladur | 1990 | 2 da settember | 1990 |
 | Bosnia ed Erzegovina | 1. da settember | 1993 S | 6 da mars | 1992 |
-| Botsuana* | 14 da mars | 1995 P | 13 d’avrigl | 1995 |
+| Botsuana | 14 da mars | 1995 P | 13 d’avrigl | 1995 |
 | Brasilia | 24 da settember | 1990 | 24 d’october | 1990 |
 | Brunei* | 27 da december | 1995 P | 26 da schaner | 1996 |
 | Bulgaria** | 3 da zercladur | 1991 | 3 da fanadur | 1991 |
 | Burkina Faso | 31 d’avust | 1990 | 30 da settember | 1990 |
 | Burundi | 19 d’october | 1990 | 18 da november | 1990 |
+| Butan | 1. d’avust | 1990 | 2 da settember | 1990 |
 | Cambodscha | 15 d’october | 1992 P | 14 da november | 1992 |
 | Camerun | 11 da schaner | 1993 | 10 da favrer | 1993 |
 | Canada* | 13 da december | 1991 | 12 da schaner | 1992 |
-| Cap verd | 4 da zercladur | 1992 P | 4 da fanadur | 1992 |
+| Cap Verd | 4 da zercladur | 1992 P | 4 da fanadur | 1992 |
 | Chile | 13 d’avust | 1990 | 12 da settember | 1990 |
 | China* | 2 da mars | 1992 | 1. d’avrigl | 1992 |
 | [tab] Hongkong <sup>a</sup> | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
@@ -554,19 +548,20 @@ Champ d’applicaziun da la Convenziun ils 25 october 2016
 | Congo (Kinshasa) | 27 da settember | 1990 | 27 d’october | 1990 |
 | Corea (dal Nord) | 21 da settember | 1990 | 21 d’october | 1990 |
 | Corea (dal Sid)* | 20 da november | 1991 | 20 da december | 1991 |
-| Costa Rica | 21 d’avust | 1990 | 20 da settember | 1990 |
 | Costa d’Ivur | 4 da favrer | 1991 | 6 da mars | 1991 |
+| Costa Rica | 21 d’avust | 1990 | 20 da settember | 1990 |
 | Croazia | 12 d’october | 1992 S | 8 d’october | 1991 |
 | Cuba* | 21 d’avust | 1991 | 20 da settember | 1991 |
 | Danemarc* ** | 19 da fanadur | 1991 | 18 d’avust | 1991 |
 | Dominica | 13 da mars | 1991 | 12 d’avrigl | 1991 |
 | Dschibuti* | 6 da december | 1990 | 5 da schaner | 1991 |
 | Ecuador | 23 da mars | 1990 | 2 da settember | 1990 |
-| Emirats Arabs Unids* | 3 da schaner | 1997 P | 2 da favrer | 1997 |
-| Egipta* | 6 da fanadur | 1990 | 2 da settember | 1990 |
+| Egipta | 6 da fanadur | 1990 | 2 da settember | 1990 |
 | El Salvador | 10 da fanadur | 1990 | 2 da settember | 1990 |
+| Emirats Arabs Unids* | 3 da schaner | 1997 P | 2 da favrer | 1997 |
 | Eritrea | 3 d’avust | 1994 | 2 da settember | 1994 |
 | Estonia | 21 d’october | 1991 P | 20 da november | 1991 |
+| Eswatini* | 7 da settember | 1995 | 7 d’october | 1995 |
 | Etiopia | 14 da matg | 1991 P | 13 da zercladur | 1991 |
 | Fidschi | 13 d’avust | 1993 | 12 da settember | 1993 |
 | Filippinas | 21 d’avust | 1990 | 20 da settember | 1990 |
@@ -583,28 +578,27 @@ Champ d’applicaziun da la Convenziun ils 25 october 2016
 | Grezia | 11 da matg | 1993 | 10 da zercladur | 1993 |
 | Guatemala | 6 da zercladur | 1990 | 2 da settember | 1990 |
 | Guinea | 13 da fanadur | 1990 P | 2 da settember | 1990 |
-| Guinea-Bissau | 20 d’avust | 1990 | 19 da settember | 1990 |
 | Guinea Equatoriala | 15 da zercladur | 1992 P | 15 da fanadur | 1992 |
-| Gujana | 14 da schaner | 1991 | 13 da favrer | 1991 |
+| Guinea-Bissau | 20 d’avust | 1990 | 19 da settember | 1990 |
+| Guyana | 14 da schaner | 1991 | 13 da favrer | 1991 |
 | Haiti | 8 da zercladur | 1995 | 8 da fanadur | 1995 |
 | Honduras | 10 d’avust | 1990 | 9 da settember | 1990 |
 | India* | 11 da december | 1992 P | 10 da schaner | 1993 |
 | Indonesia | 5 da settember | 1990 | 5 d’october | 1990 |
+| Inslas Marshall | 4 d’october | 1993 | 3 da november | 1993 |
+| Inslas Salomon | 10 d’avrigl | 1995 P | 10 da matg | 1995 |
 | Irac* | 15 da zercladur | 1994 P | 15 da fanadur | 1994 |
 | Iran* | 13 da fanadur | 1994 | 12 d’avust | 1994 |
 | Irlanda** | 28 da settember | 1992 | 28 d’october | 1992 |
 | Islanda* | 28 d’october | 1992 | 27 da november | 1992 |
+| Israel | 3 d’october | 1991 | 2 da november | 1991 |
 | Italia** | 5 da settember | 1991 | 5 d’october | 1991 |
-| Inslas da Cook* | 6 da zercladur | 1997 P | 6 da fanadur | 1997 |
-| Inslas da Marshall | 4 d’october | 1993 | 3 da november | 1993 |
-| Inslas da Salomon | 10 d’avrigl | 1995 P | 10 da matg | 1995 |
-| Israel* | 3 d’october | 1991 | 2 da november | 1991 |
 | Jemen | 1. da matg | 1991 | 31 da matg | 1991 |
 | Jordania* | 24 da matg | 1991 | 23 da zercladur | 1991 |
 | Kasachstan | 12 d’avust | 1994 | 11 da settember | 1994 |
 | Katar* | 3 d’avrigl | 1995 | 3 da matg | 1995 |
 | Kenia | 30 da fanadur | 1990 | 2 da settember | 1990 |
-| Kirghisistan | 7 d’october | 1994 P | 6 da november | 1994 |
+| Kirghistan | 7 d’october | 1994 P | 6 da november | 1994 |
 | Kiribati* | 11 da december | 1995 P | 10 da schaner | 1996 |
 | Kuwait* | 21 d’october | 1991 | 20 da november | 1991 |
 | Laos | 8 da matg | 1991 P | 7 da zercladur | 1991 |
@@ -616,16 +610,16 @@ Champ d’applicaziun da la Convenziun ils 25 october 2016
 | Liechtenstein* | 22 da december | 1995 | 21 da schaner | 1996 |
 | Lituania | 31 da schaner | 1992 P | 1. da mars | 1992 |
 | Luxemburg* | 7 da mars | 1994 | 6 d’avrigl | 1994 |
+| Macedonia dal Nord | 2 da december | 1993 S | 17 da settember | 1991 |
 | Madagascar | 19 da mars | 1991 | 18 d’avrigl | 1991 |
-| Malawi | 2 da schaner | 1991 P | 1. da favrer | 1991 |
 | Malaisia* | 17 da favrer | 1995 P | 19 da mars | 1995 |
+| Malawi | 2 da schaner | 1991 P | 1. da favrer | 1991 |
 | Maledivas* | 11 da favrer | 1991 | 13 da mars | 1991 |
 | Mali* | 20 da settember | 1990 | 20 d’october | 1990 |
 | Malta | 30 da settember | 1990 | 30 d’october | 1990 |
 | Maroc* | 21 da zercladur | 1993 | 21 da fanadur | 1993 |
 | Mauretania | 16 da matg | 1991 | 15 da zercladur | 1991 |
 | Mauritius | 26 da fanadur | 1990 P | 2 da settember | 1990 |
-| Macedonia | 2 da december | 1993 S | 17 da settember | 1991 |
 | Mexico | 21 da settember | 1990 | 21 d’october | 1990 |
 | Micronesia | 5 da matg | 1993 P | 4 da zercladur | 1993 |
 | Moldavia** | 26 da schaner | 1993 P | 25 da favrer | 1993 |
@@ -637,18 +631,19 @@ Champ d’applicaziun da la Convenziun ils 25 october 2016
 | Namibia | 30 da settember | 1990 | 30 d’october | 1990 |
 | Nauru | 27 da fanadur | 1994 P | 26 d’avust | 1994 |
 | Nepal | 14 da settember | 1990 | 14 d’october | 1990 |
-| Nova Zelanda* | 6 d’avrigl | 1993 | 6 da matg | 1993 |
 | Nicaragua | 5 d’october | 1990 | 4 da november | 1990 |
 | Niger | 30 da settember | 1990 | 30 d’october | 1990 |
 | Nigeria | 19 d’avrigl | 1991 | 19 da matg | 1991 |
-| Niue | 20 da december | 1995 P | 19 da schaner | 1996 |
 | Norvegia** | 8 da schaner | 1991 | 7 da favrer | 1991 |
+| Nova Zelanda* | 6 d’avrigl | 1993 | 6 da matg | 1993 |
+| Inslas Cook* | 6 da zercladur | 1997 P | 6 da fanadur | 1997 |
+| Niue | 20 da december | 1995 P | 19 da schaner | 1996 |
 | Oman* | 9 da december | 1996 P | 8 da schaner | 1997 |
-| Pajais bass* ** | 6 da favrer | 1995 | 8 da mars | 1995 |
-| [tab] Aruba* | [tab]18 da december | [tab]2000 | [tab]18 da december | [tab]2000 |
-| [tab] Curaçao* | [tab]17 da december | [tab]1997 | [tab]17 da december | [tab]1997 |
-| [tab] Territoris caribics (Bonaire, <br> Sint Eustatius e Saba) | [tab]17 da december | [tab]1997 | [tab]17 da december | [tab]1997 |
-| [tab] Sint Maarten* | [tab]17 da december | [tab]1997 | [tab]17 da december | [tab]1997 |
+| Pajais Bass* ** | 6 da favrer | 1995 | 8 da mars | 1995 |
+| Aruba* | [tab]18 da december | [tab]2000 | [tab]18 da december | [tab]2000 |
+| Curaçao* | [tab]17 da december | [tab]1997 | [tab]17 da december | [tab]1997 |
+| Sint Maarten* | [tab]17 da december | [tab]1997 | [tab]17 da december | [tab]1997 |
+| Territoris caribics (Bonaire,<br> Sint Eustatius e Saba)* | [tab]17 da december | [tab]1997 | [tab]17 da december | [tab]1997 |
 | Pakistan | 12 da november | 1990 | 12 da december | 1990 |
 | Palau | 4 d’avust | 1995 P | 3 da settember | 1995 |
 | Palestina | 2 d’avrigl | 2014 P | 2 da matg | 2014 |
@@ -659,80 +654,83 @@ Champ d’applicaziun da la Convenziun ils 25 october 2016
 | Pologna* ** | 7 da zercladur | 1991 | 7 da fanadur | 1991 |
 | Portugal* ** | 21 da settember | 1990 | 21 d’october | 1990 |
 | Reginavel Unì* ** | 16 da december | 1991 | 15 da schaner | 1992 |
-| [tab] Anguilla* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Bermudas* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Inslas Virginas Britannicas* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Inslas da Falkland* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Insla da Man* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Jersey | [tab]29 d’avrigl | [tab]2014 | [tab]29 d’avrigl | [tab]2014 |
-| [tab] Inslas da Cayman* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Montserrat* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Inslas da Pitcairn (Ducie, Oeno,<br> Henderson e Pitcairn)* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Sontg’Elena e territoris <br> dependents (Ascension <br> e Tristan da Cunha)* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
-| [tab] Inslas da Turcs e da Caicos* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Alderney | 4 da november | 2020 | 4 da november | 2020 |
+| Anguilla* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Bermudas* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Guernsey | 4 da november | 2020 | 4 da november | 2020 |
+| Insla Man* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Inslas Cayman* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Inslas Falkland* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Inslas Pitcairn (Ducie, Oeno,<br> Henderson e Pitcairn)* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Inslas Turcs e Caicos* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Inslas Virginas Britannicas* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Jersey | [tab]29 d’avrigl | [tab]2014 | [tab]29 d’avrigl | [tab]2014 |
+| Montserrat* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
+| Sontg’Elena e territoris<br> dependents (Ascension<br> e Tristan da Cunha)* | [tab] 7 da settember | [tab]1994 | [tab] 7 da settember | [tab]1994 |
 | Republica Centralafricana | 23 d’avrigl | 1992 | 23 da matg | 1992 |
 | Republica Dominicana | 11 da zercladur | 1991 | 11 da fanadur | 1991 |
 | Republica Tscheca* ** | 22 da favrer | 1993 S | 1. da schaner | 1993 |
 | Ruanda | 24 da schaner | 1991 | 23 da favrer | 1991 |
 | Rumenia** | 28 da settember | 1990 | 28 d’october | 1990 |
 | Russia | 16 d’avust | 1990 | 15 da settember | 1990 |
-| Saint Kitts e Nevis | 24 da fanadur | 1990 | 2 da settember | 1990 |
-| Saint Lucia | 16 da zercladur | 1993 | 16 da fanadur | 1993 |
-| Saint Vincent e las Grenadinas | 26 d’october | 1993 | 25 da november | 1993 |
 | Sambia | 6 da december | 1991 | 5 da schaner | 1992 |
 | Samoa* | 29 da november | 1994 | 29 da december | 1994 |
-| San Marino | 25 da november | 1991 P | 25 da december | 1991 |
-| São Tomé e Principe | 14 da matg | 1991 P | 13 da zercladur | 1991 |
+| São Tomé e Príncipe | 14 da matg | 1991 P | 13 da zercladur | 1991 |
 | Senegal | 31 da fanadur | 1990 | 2 da settember | 1990 |
 | Serbia | 12 da mars | 2001 S | 27 d’avrigl | 1992 |
 | Seychellas | 7 da settember | 1990 P | 7 d’october | 1990 |
+| Sierra Leone | 18 da zercladur | 1990 | 2 da settember | 1990 |
 | Simbabwe | 11 da settember | 1990 | 11 d’october | 1990 |
 | Singapur* | 5 d’october | 1995 P | 4 da november | 1995 |
 | Siria* | 15 da fanadur | 1993 | 14 d’avust | 1993 |
 | Slovachia* ** | 28 da matg | 1993 S | 1. da schaner | 1993 |
 | Slovenia* | 6 da fanadur | 1992 S | 25 da zercladur | 1991 |
-| Spagna* | 6 da december | 1990 | 5 da schaner | 1991 |
-| Sontga Sedia* | 20 d’avrigl | 1990 | 2 da settember | 1990 |
-| Sierra Leone | 18 da zercladur | 1990 | 2 da settember | 1990 |
 | Somalia* | 1. d’october | 2015 | 31 d’october | 2015 |
+| Son Cristof e Nevis | 24 da fanadur | 1990 | 2 da settember | 1990 |
+| Son Marin | 25 da november | 1991 P | 25 da december | 1991 |
+| Son Vincenz e las Grenadinas | 26 d’october | 1993 | 25 da november | 1993 |
+| Sontga Lucia | 16 da zercladur | 1993 | 16 da fanadur | 1993 |
+| Sontga Sedia* | 20 d’avrigl | 1990 | 2 da settember | 1990 |
+| Spagna* | 6 da december | 1990 | 5 da schaner | 1991 |
 | Sri Lanka | 12 da fanadur | 1991 | 11 d’avust | 1991 |
 | Sudan | 3 d’avust | 1990 | 2 da settember | 1990 |
+| Sudan dal Sid | 23 da schaner | 2015 P | 22 da favrer | 2015 |
 | Surinam | 1. da mars | 1993 | 31 da mars | 1993 |
 | Svezia** | 29 da zercladur | 1990 | 2 da settember | 1990 |
 | Svizra* ** | 24 da favrer | 1997 | 26 da mars | 1997 |
-| Swaziland* | 7 da settember | 1995 | 7 d’october | 1995 |
 | Tadschikistan | 26 d’october | 1993 P | 25 da november | 1993 |
-| Tansania | 10 da zercladur | 1991 | 10 da fanadur | 1991 |
 | Tailanda* | 27 da mars | 1992 P | 26 d’avrigl | 1992 |
-| Timor da l’Ost | 16 d’avrigl | 2003 P | 16 da matg | 2003 |
+| Tansania | 10 da zercladur | 1991 | 10 da fanadur | 1991 |
+| Timor-Leste | 16 d’avrigl | 2003 P | 16 da matg | 2003 |
+| Tirchia* | 4 d’avrigl | 1995 | 4 da matg | 1995 |
 | Togo | 1. d’avust | 1990 | 2 da settember | 1990 |
 | Tonga | 6 da november | 1995 P | 6 da december | 1995 |
 | Trinidad e Tobago | 5 da december | 1991 | 4 da schaner | 1992 |
 | Tschad | 2 d’october | 1990 | 1. da november | 1990 |
 | Tunesia* | 30 da schaner | 1992 | 29 da favrer | 1992 |
-| Tirchia* | 4 d’avrigl | 1995 | 4 da matg | 1995 |
 | Turkmenistan | 20 da settember | 1993 P | 20 d’october | 1993 |
 | Tuvalu | 22 da settember | 1995 P | 22 d’october | 1995 |
-| Uganda | 17 d’avust | 1990 | 16 da settember | 1990 |
 | Ucraina | 28 d’avust | 1991 | 27 da settember | 1991 |
+| Uganda | 17 d’avust | 1990 | 16 da settember | 1990 |
 | Ungaria** | 7 d’october | 1991 | 6 da november | 1991 |
 | Uruguai* | 20 da november | 1990 | 20 da december | 1990 |
 | Usbekistan | 29 da zercladur | 1994 P | 29 da fanadur | 1994 |
 | Vanuatu | 7 da fanadur | 1993 | 6 d’avust | 1993 |
 | Venezuela* | 13 da settember | 1990 | 13 d’october | 1990 |
 | Vietnam | 28 da favrer | 1990 | 2 da settember | 1990 |
-| * Resalvas e decleraziuns.** Objecziuns vesair qua sutvart.Las resalvas, decleraziuns ed objecziuns na vegnan betg publitgadas en la CULF, cun excepziun da las resalvas e decleraziuns da la Svizra. Ils texts franzos ed englais pon vegnir consultads sin la pagina d’internet da las Naziuns Unidas (http://untreaty.un.org) u vegnir retratgs tar la Direcziun da dretg internaziunal public, Secziun dals contracts internaziunals, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Fin ils 30 da zercladur 1997 è la Convenziun stada applitgabla a Hongkong sin basa d’ina decleraziun d’extensiun da la Gronda Britannia. Dapi il 1. da fanadur 1997 è Hongkong ina regiun administrativa speziala (RAS) da la Republica populara da la China. Sin basa da la decleraziun chinaisa-britannica dals 19 da december 1984 restan quellas convenziuns, ch’eran applitgablas a Hongkong avant la restituziun a la Republica populara da la China, applitgablas er en la RAS. |  |  |  |  |
+| * Resalvas e decleraziuns. |  |  |  |  |
+| ** Objecziuns.Las resalvas, las decleraziuns e las objecziuns na vegnan betg publitgadas en la AS, cun excepziun da las resalvas e las decleraziuns da la Svizra. Ils texts franzos ed englais pon vegnir consultads sin la pagina d’internet da las Naziuns Unidas (http://treaties.un.org/) u vegnir retratgs tar la Direcziun da dretg internaziunal public, Secziun Contracts internaziunals, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Fin ils 30 da zercladur 1997 è la Convenziun stada applitgabla a Hongkong sin basa d’ina decleraziun d’extensiun da la Gronda Britannia. Dapi il 1. da fanadur 1997 è Hongkong ina regiun administrativa speziala (RAS) da la Republica Populara da la China. Sin basa da la decleraziun chinaisa-britannica dals 19 da december 1984 restan quellas convenziuns, ch’eran applitgablas a Hongkong avant la restituziun a la Republica Populara da la China, applitgablas er en la RAS. |  |  |  |  |
 
 Resalvas e decleraziuns
 
-Svizra**[^7]**
+Svizra[^6]
 
 La Svizra renda explicitamain attent a l’obligaziun da mintga stadi d’applitgar las normas dal dretg internaziunal umanitar e dal dretg naziunal, tant enavant che quels garanteschan a l’uffant ina meglra protecziun ed assistenza en conflicts armads.
 
-Artitgel 5*[^8]*
+Artitgel 5[^7]
 
-Artitgel 7*[^9]*
+Artitgel 7[^8]
 
 Artitgel 10 alinea 1
 
@@ -746,54 +744,71 @@ Artitgel 40
 
 Resalvada resta la procedura penala svizra per giuvenils che na garantescha ni in dretg nuncundiziunà ad in assistent ni la separaziun organisatorica e persunala tranter las autoritads d’inquisiziun e las autoritads da giudicament.
 
-…[^10]
+…[^9]
 
-…[^11]
+…[^10]
 
 Champ d’applicaziun da la midada dals 4 da zercladur 2014
 
 | Stadis participants | Ratificaziun Decleraziun da successiun (S) |  | Entrada en vigur |  |
 |---|---|---|---|---|
-| Egipta | 28 da december | 1998 | 18 da november | 2002 |
+| Africa dal Sid | 5 d’avust | 1997 | 18 da november | 2002 |
 | Algeria | 21 da schaner | 1998 | 18 da november | 2002 |
 | Andorra | 17 da schaner | 1997 | 18 da november | 2002 |
+| Arabia Saudita | 30 da zercladur | 1997 | 18 da november | 2002 |
 | Argentina | 2 da mars | 1999 | 18 da november | 2002 |
-| Etiopia | 15 d’avrigl | 1998 | 18 da november | 2002 |
+| Austria | 1. da favrer | 2002 | 18 da november | 2002 |
 | Bahamas | 23 d’october | 2001 | 18 da november | 2002 |
 | Bahrain | 13 da zercladur | 2000 | 18 da november | 2002 |
 | Bangladesch | 23 d’avrigl | 1997 | 18 da november | 2002 |
-| Bielorussia | 23 da settember | 2003 | 23 da settember | 2003 |
+| Belarus | 23 da settember | 2003 | 23 da settember | 2003 |
 | Belgia | 29 da zercladur | 2004 | 29 da zercladur | 2004 |
 | Belize | 15 da december | 2000 | 18 da november | 2002 |
-| Butan | 17 da mars | 1999 | 18 da november | 2002 |
 | Bolivia | 15 da mars | 1999 | 18 da november | 2002 |
 | Botsuana | 6 da mars | 2002 | 18 da november | 2002 |
 | Brasilia | 26 da favrer | 1998 | 18 da november | 2002 |
 | Brunei | 28 da zercladur | 2000 | 18 da november | 2002 |
 | Bulgaria | 25 da zercladur | 1999 | 18 da november | 2002 |
 | Burkina Faso | 26 da fanadur | 1999 | 18 da november | 2002 |
+| Butan | 17 da mars | 1999 | 18 da november | 2002 |
+| Cambodscha | 12 d’avust | 1997 | 18 da november | 2002 |
+| Camerun | 5 d’october | 2001 | 18 da november | 2002 |
+| Canada | 17 da settember | 1997 | 18 da november | 2002 |
 | Chile | 19 d’avust | 1997 | 18 da november | 2002 |
 | China | 10 da fanadur | 2002 | 18 da november | 2002 |
-| Costa Rica | 12 da favrer | 1997 | 18 da november | 2002 |
+| Cipra | 20 da settember | 2001 | 18 da november | 2002 |
+| Columbia | 31 da schaner | 1997 | 18 da november | 2002 |
+| Congo (Brazzaville) | 28 da favrer | 2000 | 18 da november | 2002 |
+| Corea (dal Nord) | 23 da favrer | 2000 | 18 da november | 2002 |
+| Corea (dal Sid) | 3 da favrer | 1999 | 18 da november | 2002 |
 | Costa d’Ivur | 25 da settember | 2001 | 18 da november | 2002 |
+| Costa Rica | 12 da favrer | 1997 | 18 da november | 2002 |
+| Croazia | 26 da matg | 1998 | 18 da november | 2002 |
+| Cuba | 23 d’october | 1996 | 18 da november | 2002 |
 | Danemarc | 10 da settember | 1996 | 18 da november | 2002 |
-| Germania | 25 da zercladur | 1997 | 18 da november | 2002 |
 | Dominica | 5 da fanadur | 2001 | 18 da november | 2002 |
 | Dschibuti | 21 da settember | 2001 | 18 da november | 2002 |
 | Ecuador | 25 da favrer | 1998 | 18 da november | 2002 |
+| Egipta | 28 da december | 1998 | 18 da november | 2002 |
+| Emirats Arabs Unids | 11 da november | 1997 | 18 da november | 2002 |
 | Estonia | 6 da december | 2000 | 18 da november | 2002 |
+| Eswatini | 17 da schaner | 2002 | 18 da november | 2002 |
+| Etiopia | 15 d’avrigl | 1998 | 18 da november | 2002 |
 | Fidschi | 20 d’avust | 1997 | 18 da november | 2002 |
+| Filippinas | 14 da schaner | 1998 | 18 da november | 2002 |
 | Finlanda | 3 da schaner | 1997 | 18 da november | 2002 |
 | Frantscha | 20 da zercladur | 1997 | 18 da november | 2002 |
 | Georgia | 11 d’avrigl | 2000 | 18 da november | 2002 |
+| Germania | 25 da zercladur | 1997 | 18 da november | 2002 |
 | Ghana | 3 da favrer | 2011 | 3 da favrer | 2011 |
+| Giamaica | 6 d’avrigl | 1998 | 18 da november | 2002 |
+| Giapun | 12 da zercladur | 2003 | 12 da zercladur | 2003 |
 | Grenada | 20 da matg | 1999 | 18 da november | 2002 |
 | Grezia | 23 da settember | 1997 | 18 da november | 2002 |
 | Guatemala | 26 da december | 2002 | 26 da december | 2002 |
 | Guinea | 14 da matg | 1999 | 18 da november | 2002 |
-| Gujana | 15 da settember | 1998 | 18 da november | 2002 |
+| Guyana | 15 da settember | 1998 | 18 da november | 2002 |
 | Haiti | 20 da december | 2000 | 18 da november | 2002 |
-| Sontga Sedia | 15 d’avust | 1996 | 18 da november | 2002 |
 | Indonesia | 17 da december | 1998 | 18 da november | 2002 |
 | Irac | 31 da december | 2001 | 18 da november | 2002 |
 | Iran | 13 da november | 2001 | 18 da november | 2002 |
@@ -801,23 +816,12 @@ Champ d’applicaziun da la midada dals 4 da zercladur 2014
 | Islanda | 14 da schaner | 2000 | 18 da november | 2002 |
 | Israel | 27 da december | 1999 | 18 da november | 2002 |
 | Italia | 14 da settember | 1999 | 18 da november | 2002 |
-| Giamaica | 6 d’avrigl | 1998 | 18 da november | 2002 |
-| Giapun | 12 da zercladur | 2003 | 12 da zercladur | 2003 |
 | Jemen | 3 d’avrigl | 1997 | 18 da november | 2002 |
 | Jordania | 24 da settember | 2002 | 18 da november | 2002 |
-| Cambodscha | 12 d’avust | 1997 | 18 da november | 2002 |
-| Camerun | 5 d’october | 2001 | 18 da november | 2002 |
-| Canada | 17 da settember | 1997 | 18 da november | 2002 |
 | Katar | 5 da matg | 1999 | 18 da november | 2002 |
 | Kenia | 12 da favrer | 2003 | 12 da favrer | 2003 |
-| Kirghisistan | 31 da matg | 2000 | 18 da november | 2002 |
+| Kirghistan | 31 da matg | 2000 | 18 da november | 2002 |
 | Kiribati | 9 da settember | 2002 | 18 da november | 2002 |
-| Columbia | 31 da schaner | 1997 | 18 da november | 2002 |
-| Congo (Brazzaville) | 28 da favrer | 2000 | 18 da november | 2002 |
-| Corea (dal Nord) | 23 da favrer | 2000 | 18 da november | 2002 |
-| Corea (dal Sid) | 3 da favrer | 1999 | 18 da november | 2002 |
-| Croazia | 26 da matg | 1998 | 18 da november | 2002 |
-| Cuba | 23 d’october | 1996 | 18 da november | 2002 |
 | Kuwait | 9 da matg | 2003 | 9 da matg | 2003 |
 | Laos | 22 da settember | 1997 | 18 da november | 2002 |
 | Lesotho | 12 da november | 2001 | 18 da november | 2002 |
@@ -826,14 +830,14 @@ Champ d’applicaziun da la midada dals 4 da zercladur 2014
 | Liechtenstein | 21 da schaner | 2000 | 18 da november | 2002 |
 | Lituania | 27 da mars | 2002 | 18 da november | 2002 |
 | Luxemburg | 11 da fanadur | 2000 | 18 da november | 2002 |
+| Macedonia dal Nord | 16 d’october | 1996 | 18 da november | 2002 |
 | Malaisia | 19 d’avust | 2002 | 18 da november | 2002 |
-| Maldivas | 2 da november | 1998 | 18 da november | 2002 |
+| Maledivas | 2 da november | 1998 | 18 da november | 2002 |
 | Mali | 4 da mars | 1999 | 18 da november | 2002 |
 | Malta | 1. da matg | 1997 | 18 da november | 2002 |
 | Maroc | 27 da schaner | 1997 | 18 da november | 2002 |
 | Mauretania | 20 d’avust | 1999 | 18 da november | 2002 |
 | Mauritius | 25 d’avust | 1999 | 18 da november | 2002 |
-| Macedonia | 16 d’october | 1996 | 18 da november | 2002 |
 | Mexico | 22 da settember | 1997 | 18 da november | 2002 |
 | Moldavia | 30 da schaner | 1998 | 18 da november | 2002 |
 | Monaco | 26 da matg | 1999 | 18 da november | 2002 |
@@ -842,73 +846,66 @@ Champ d’applicaziun da la midada dals 4 da zercladur 2014
 | Mosambic | 4 da mars | 1999 | 18 da november | 2002 |
 | Myanmar | 9 da zercladur | 2000 | 18 da november | 2002 |
 | Namibia | 11 da december | 2001 | 18 da november | 2002 |
-| Nova Zelanda <sup>a</sup> | 16 da zercladur | 2000 | 18 da november | 2002 |
 | Nicaragua | 23 da schaner | 2003 | 23 da schaner | 2003 |
-| Pajais bass | 4 da december | 1996 | 18 da november | 2002 |
-| [tab]Aruba | 18 da december | 2000 | 18 da november | 2002 |
-| Curaçao | 4 da december | 1996 | 18 da november | 2002 |
-| Territoris caribics (Bonaire, <br> Sint Eustatius e Saba) | 4 da december | 1996 | 18 da november | 2002 |
-| Sint Maarten | 4 da december | 1996 | 18 da november | 2002 |
 | Niger | 24 d’october | 2001 | 18 da november | 2002 |
 | Norvegia | 24 da favrer | 2000 | 18 da november | 2002 |
+| Nova Zelanda <sup>a</sup> | 16 da zercladur | 2000 | 18 da november | 2002 |
 | Oman | 16 d’october | 2002 | 18 da november | 2002 |
-| Austria | 1. da favrer | 2002 | 18 da november | 2002 |
+| Pajais Bass | 4 da december | 1996 | 18 da november | 2002 |
+| Aruba | 18 da december | 2000 | 18 da november | 2002 |
+| Curaçao | 4 da december | 1996 | 18 da november | 2002 |
+| Sint Maarten | 4 da december | 1996 | 18 da november | 2002 |
+| Territoris caribics (Bonaire,<br> Sint Eustatius e Saba) | 4 da december | 1996 | 18 da november | 2002 |
 | Pakistan | 19 da schaner | 2000 | 18 da november | 2002 |
 | Palau | 26 d’avrigl | 2002 | 18 da november | 2002 |
 | Panama | 5 da november | 1996 | 18 da november | 2002 |
 | Paraguai | 12 da december | 2003 | 12 da december | 2003 |
 | Peru | 26 da schaner | 2000 | 18 da november | 2002 |
-| Filippinas | 14 da schaner | 1998 | 18 da november | 2002 |
 | Pologna | 2 da settember | 1999 | 18 da november | 2002 |
 | Portugal | 29 da zercladur | 1998 | 18 da november | 2002 |
+| Reginavel Unì | 17 da fanadur | 1997 | 18 da november | 2002 |
+| Republica Tscheca | 23 da matg | 2000 | 18 da november | 2002 |
 | Ruanda | 19 da settember | 2001 | 18 da november | 2002 |
 | Rumenia | 3 d’october | 2002 | 18 da november | 2002 |
 | Russia | 1. da matg | 1998 | 18 da november | 2002 |
 | Sambia | 9 d’avust | 2000 | 18 da november | 2002 |
 | Samoa | 22 da mars | 2002 | 18 da november | 2002 |
-| San Marino | 10 d’october | 2000 | 18 da november | 2002 |
-| Arabia Saudita | 30 da zercladur | 1997 | 18 da november | 2002 |
-| Svezia | 17 d’october | 1996 | 18 da november | 2002 |
-| Svizra | 2 da december | 1997 | 18 da november | 2002 |
 | Senegal | 5 da november | 2003 | 5 da november | 2003 |
 | Serbia | 4 d’october | 2001 | 18 da november | 2002 |
 | Sierra Leone | 27 da november | 2001 | 18 da november | 2002 |
 | Simbabwe | 27 d’avust | 2002 | 18 da november | 2002 |
 | Singapur | 29 da mars | 2000 | 18 da november | 2002 |
+| Siria | 16 da zercladur | 2000 | 18 da november | 2002 |
 | Slovachia | 29 da fanadur | 1999 | 18 da november | 2002 |
+| Son Marin | 10 d’october | 2000 | 18 da november | 2002 |
+| Sontga Sedia | 15 d’avust | 1996 | 18 da november | 2002 |
 | Spagna | 13 da schaner | 1998 | 18 da november | 2002 |
 | Sri Lanka | 29 da favrer | 2000 | 18 da november | 2002 |
-| Africa dal Sid | 5 d’avust | 1997 | 18 da november | 2002 |
 | Sudan | 9 d’avrigl | 2001 | 18 da november | 2002 |
 | Surinam | 23 da matg | 2002 | 18 da november | 2002 |
-| Swaziland | 17 da schaner | 2002 | 18 da november | 2002 |
-| Siria | 16 da zercladur | 2000 | 18 da november | 2002 |
+| Svezia | 17 d’october | 1996 | 18 da november | 2002 |
+| Svizra | 2 da december | 1997 | 18 da november | 2002 |
 | Tailanda | 30 d’avrigl | 1998 | 18 da november | 2002 |
+| Tirchia | 9 da december | 1999 | 18 da november | 2002 |
 | Togo | 19 da zercladur | 1996 | 18 da november | 2002 |
 | Trinidad e Tobago | 1. da november | 1996 | 18 da november | 2002 |
 | Tschad | 16 da matg | 2002 | 18 da november | 2002 |
-| Republica Tscheca | 23 da matg | 2000 | 18 da november | 2002 |
 | Tunesia | 29 da mars | 2001 | 18 da november | 2002 |
-| Tirchia | 9 da december | 1999 | 18 da november | 2002 |
-| Uganda | 27 da zercladur | 1997 | 18 da november | 2002 |
 | Ucraina | 3 da fanadur | 2003 |  |  |
+| Uganda | 27 da zercladur | 1997 | 18 da november | 2002 |
 | Uruguai | 17 da favrer | 1999 | 18 da november | 2002 |
 | Usbekistan | 25 d’avrigl | 1997 | 18 da november | 2002 |
 | Venezuela | 2 da november | 1998 | 18 da november | 2002 |
-| Emirats Arabs Unids | 11 da november | 1997 | 18 da november | 2002 |
-| Reginavel Unì | 17 da fanadur | 1997 | 18 da november | 2002 |
 | Vietnam | 11 da schaner | 2000 | 18 da november | 2002 |
-| Cipra | 20 da settember | 2001 | 18 da november | 2002 |
-| <sup>a</sup>La midada na vala betg per Tokelau. |  |  |  |  |
+| <sup>a</sup> La midada na vala betg per Tokelau. |  |  |  |  |
 
-[^1]: AS 1998 2055; BBl 1994 V 1 Text original franzos.
-[^2]: AS 1998 2053
-[^3]: SR 0.120
-[^4]: SR 0.103.2
-[^5]: SR 0.103.1
-[^6]: Versiun tenor la midada dals 12 da dec. 1995, en vigur dapi ils 18 da nov. 2002 (AS 2007 4095)
-[^7]: Art. 1 al. 1 dal COF dals 13 da dec. 1996 (AS 1998 2053).
-[^8]: AS 2004 3877
+[^1]: AS 1998 2055; BBL 1994 V 1 AS 1998 2053
+[^2]: SR 0.120
+[^3]: SR 0.103.2
+[^4]: SR 0.103.1
+[^5]: Versiun tenor la midada dals 12 da dec. 1995, en vigur dapi ils 18 da nov. 2002 (AS 2007 4095)
+[^6]: Art. 1 al. 1 dal COF dals 13 da dec. 1996 (AS 1998 2053).
+[^7]: AS 2004 3877
+[^8]: AS 2007 3839
 [^9]: AS 2007 3839
-[^10]: AS 2007 3839
-[^11]: AS 2004 339 813
+[^10]: AS 2004 339 813
