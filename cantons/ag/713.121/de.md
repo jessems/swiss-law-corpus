@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.121"
 title: "Bauverordnung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219299/de"
+version: "2023-02-27"
+source: "https://www.lexfind.ch/tolv/226377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1539"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.121
 
 Bauverordnung (BauV)
-Vom 25. Mai 2011 (Stand 1. Juli 2022)
+Vom 25. Mai 2011 (Stand 27. Februar 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 15 des Bundesgesetzes über Zweitwohnungen (Zweitwohnungsgesetz, ZWG) vom 20. März 2015 1), § 91 Abs. 2bis der Kantonsverfassung, die §§ 17
@@ -33,6 +33,8 @@ b)
 Massnahmen der Siedlungsentwicklung,
 c)
 Massnahmen zur Gestaltung des Verkehrsablaufs (Parkleitsystem) und der Parkierung (Bereitstellung, Begrenzung und Bewirtschaftung von Parkfeldern),
+d)
+Massnahmen zur Aufwertung von Strassenräumen,
 
 1)
 2)
@@ -50,10 +52,8 @@ SAR 271.200
 1
 
 713.121
-d)
 e)
 
-Massnahmen zur Aufwertung von Strassenräumen,
 Massnahmen der Landschaftsentwicklung (Naherholung, Agglomerationspärke, Umsetzung der Landschaftsentwicklungsprogramme),
 f)
 Energieplanung und Massnahmen zur Nutzung leitungsgebundener Energien,
@@ -156,8 +156,7 @@ d)
 Bepflanzung,
 e)
 gestalterische Integration in Landschaft und Ortsbild.
-2
-Verkehrsanordnungen werden gemäss den strassenverkehrsrechtlichen Verfahrensbestimmungen erlassen. Sind sie Beschlussteil eines Strassenbauprojekts oder eines
+2 Verkehrsanordnungen werden gemäss den strassenverkehrsrechtlichen Verfahrensbestimmungen erlassen. Sind sie Beschlussteil eines Strassenbauprojekts oder eines
 Erschliessungsplans, ist darauf ausdrücklich hinzuweisen.
 § 6
 Strassenlinien
@@ -275,8 +274,7 @@ Wohnen entstehen.
 Arbeits- und Öffnungszeiten beschränkt sind.
 3 Als stark störend gelten insbesondere Betriebe, die ein hohes Mass an quartierunüblichem Verkehr verursachen.
 § 15d * Verkaufsfläche
-1
-Die Verkaufsfläche (Nettoladenfläche) ist die der Kundschaft zugängliche Fläche
+1 Die Verkaufsfläche (Nettoladenfläche) ist die der Kundschaft zugängliche Fläche
 samt den Flächen für Gestelle, Auslagen und dergleichen, aber ohne Sanitärräume,
 Flächen für die Verkehrserschliessung und dergleichen.
 
@@ -323,8 +321,7 @@ Grundflächen von Terrasse und zurückversetzter Gebäudeeinheit mindestens 1:3 
 1 Als Hang gilt eine Neigung des massgebenden Terrains von mehr als 10 %.
 § 18
 Mehrfamilienhäuser
-1
-Als Mehrfamilienhäuser gelten Gebäude mit vier und mehr Wohneinheiten. Einfamilienhausüberbauungen wie Reihenhäuser und zusammengebaute Gebäude ohne gemeinsamen Haupteingang fallen nicht darunter.
+1 Als Mehrfamilienhäuser gelten Gebäude mit vier und mehr Wohneinheiten. Einfamilienhausüberbauungen wie Reihenhäuser und zusammengebaute Gebäude ohne gemeinsamen Haupteingang fallen nicht darunter.
 2 Terrassenhäuser mit vier und mehr Wohneinheiten gelten als Mehrfamilienhäuser,
 wenn sie Teil einer Arealüberbauung sind.
 § 19
@@ -530,7 +527,7 @@ die Modernisierung von Gebäuden, die 1990 oder später bewilligt worden sind, w
 die Gebäude den MINERGIE-P®-Standard erreichen. Für früher bewilligte Gebäude
 genügt es, wenn sie mit der Modernisierung den MINERGIE®-Standard erhalten. Die
 Beurteilung erfolgt gemäss dem «Nutzungsreglement Marke MINERGIE®» und dem
-«Produktreglement Minergie-Gebäudestandards», beide Stand Januar 2021. 1) *
+«Produktreglement Minergie-Gebäudestandards», beide Stand Januar 2022. 1) *
 2 Für Gebäude einer Arealüberbauung, die den MINERGIE-P®-Standard erreichen,
 wird zusätzlich zum Nutzungsbonus für Arealüberbauungen ein Nutzungsbonus von
 5 % gewährt.
@@ -539,7 +536,7 @@ Nutzungsziffer zulassen, wird kein zusätzlicher Nutzungsbonus gewährt.
 
 1)
 
-Die Reglemente sind veröffentlicht unter: www.minergie.ch > Zertifizieren > MINERGIE ®
+Die Reglemente sind veröffentlicht unter: www.minergie.ch > Zertifizieren > MINERGIE®
 bzw. MINERGIE-P® > Arbeitsdokumente: Grundlagen. Sie sind einsehbar beim Departement Bau, Verkehr und Umwelt.
 
 13
@@ -568,17 +565,16 @@ lichte Höhe für Dachgeschosse: 2,40 m auf einer Fläche von mindestens 5 m²,
 c)
 Fensterfläche: 1/10 der Bodenfläche; die Fenster müssen direkt ins Freie führen. Bei Dachflächenfenstern kann die Fensterfläche (Lüftungsöffnung) bis auf
 1/15 der nutzbaren Bodenfläche (siehe § 32 Abs. 2 lit. a Ziff. 6) reduziert werden.
-2 Neue Mehrfamilienhäuser müssen Nebenräume mit folgenden Mindestgrössen aufweisen:
-a)
-im Estrich oder auf gleichem Geschoss wie die Wohnung: 4 m² pro Wohnung
-und
-b)
-im Keller: 4 m² für eine 1-Zimmer-Wohnung, 1 m² zusätzlich für jedes weitere
-Zimmer.
+2 Die Mindestfläche der Nebenräume in neuen Mehrfamilienhäusern beträgt *
+a) * für Ein- und Zweizimmerwohnungen 5 m²,
+b) * für grössere Wohnungen 8 m².
 § 36b * Vogelfreundliches Bauen mit Glas
 1 Bei zusammenhängenden Glasflächen von mehr als 5 m² sind Massnahmen gegen
 Vogelkollisionen zu prüfen.
-
+§ 36c * Schutz vor Hochwasser
+1 Für Bauten und Anlagen in durch Hochwasser oder Oberflächenabfluss gefährdetem
+Gebiet ist nachzuweisen, dass angemessene Schutzmassnahmen getroffen sowie Abflusswege und -höhen des Wassers nicht so beeinflusst werden, dass sich für Dritte
+nachteilige Auswirkungen ergeben.
 1)
 
 14
@@ -586,11 +582,9 @@ Vogelkollisionen zu prüfen.
 Energiegesetz (EnG) vom 30. September 2016 (SR 730.0)
 
 713.121
-§ 36c * Schutz vor Hochwasser
-1 Für Bauten und Anlagen in durch Hochwasser oder Oberflächenabfluss gefährdetem
-Gebiet ist nachzuweisen, dass angemessene Schutzmassnahmen getroffen sowie Abflusswege und -höhen des Wassers nicht so beeinflusst werden, dass sich für Dritte
-nachteilige Auswirkungen ergeben.
-2 Die Schutzmassnahmen sind mindestens auf ein 100-jährliches Ereignis auszurichten.
+2 Die Schutzmassnahmen sind mindestens auf ein 100-jährliches Ereignis auszurich-
+
+ten.
 
 6. Hindernisfreies Bauen
 § 37
@@ -604,10 +598,9 @@ Vollgeschoss stufenlos zugänglich, kann die Erschliessung der übrigen Geschoss
 die Voraussetzung erfüllt ist, dass bei Bedarf eine nachträgliche hindernisfreie Erschliessung aller Geschosse möglich ist.
 § 38
 Verhältnismässiger Aufwand (§ 53 BauG)
-1 Bei der Erneuerung von Bauten und Anlagen kann eine hindernisfreie Bauweise nur
-soweit verlangt werden, als der Aufwand dafür nicht mehr beträgt als
-a)
-5 % des Gebäudeversicherungswerts vor der Erneuerung,
+1 Bei der Erneuerung von Bauten und Anlagen kann eine hindernisfreie Bauweise
+nicht verlangt werden, soweit der Aufwand dafür mehr beträgt als *
+a) * 5 % des Gebäudeversicherungswerts beziehungsweise des Neuwerts der Anlage vor der Erneuerung oder
 b)
 20 % der Erneuerungskosten. Als solche gelten die voraussichtlichen Baukosten ohne besondere Massnahmen für Behinderte. Als Baukosten gelten die Kosten ohne Vorbereitungsarbeiten (Abbruch- und Räumungsarbeiten), Umgebungsarbeiten, Nebenkosten (Gebühren und dergleichen) und Ausstattung
 (Möblierung und dergleichen).
@@ -615,8 +608,16 @@ b)
 7. Arealüberbauungen
 § 39
 Arealüberbauungen (§§ 46, 50 BauG)
-1
-Wenn die Gemeinde nichts anderes festlegt, sind Arealüberbauungen in allen Bauzonen zulässig. Die Gemeinden können Minimalwerte für benötigte Landflächen festlegen.
+1 Wenn die Gemeinde nichts anderes festlegt, sind Arealüberbauungen in allen Bauzonen zulässig. Die Gemeinden können Minimalwerte für benötigte Landflächen festlegen.
+2 Bewilligungsvoraussetzungen für Arealüberbauungen sind
+a)
+haushälterische Nutzung des Bodens,
+b)
+gute architektonische Gestaltung der Bauten, Anlagen und Freiräume,
+c)
+gute Einordnung in das Orts-, Quartier- und Landschaftsbild,
+d)
+sorgfältige und rationelle Erschliessung und gemeinsame Autoabstellanlagen,
 
 1)
 
@@ -625,19 +626,7 @@ Die SIA-Normen können bezogen werden bei www.webnorm.ch.
 15
 
 713.121
-2 Bewilligungsvoraussetzungen für Arealüberbauungen sind
-
-a)
-b)
-c)
-d)
-e) *
-
-haushälterische Nutzung des Bodens,
-gute architektonische Gestaltung der Bauten, Anlagen und Freiräume,
-gute Einordnung in das Orts-, Quartier- und Landschaftsbild,
-sorgfältige und rationelle Erschliessung und gemeinsame Autoabstellanlagen,
-energieeffiziente Gebäude, die
+e) * energieeffiziente Gebäude, die
 1.
 den MINERGIE®-Standard erreichen oder
 2. * höchstens 80 % des zulässigen Heizwärmebedarfs gemäss § 5 Abs. 4 der
@@ -664,81 +653,84 @@ unabhängige Fachperson mit der Ausarbeitung einer Stellungnahme darüber, ob di
 Arealüberbauung eine gesamthaft bessere Lösung als die Regelbauweise ermöglicht.
 Die Stellungnahme ist mit dem Baugesuch aufzulegen.
 
-1)
-
-16
-
-SAR 773.211
-
-713.121
 8. Strassen und Parkfelder
 § 41
 Beschaffenheit von Strassen und Grundstückzufahrten (§§ 92, 113 BauG)
 1 Für die Beurteilung der Beschaffenheit öffentlicher Strassen gelten als Richtlinien
 die Normen des Schweizerischen Verbands der Strassen- und Verkehrsfachleute
-(VSS) 1) *
+(VSS) 2) *
 a) * VSS 40 040b «Projektierung, Grundlagen; Strassentypen» vom 31. März
-2019, 2)
+2019, 3)
 b) * VSS 40 042 «Projektierung, Grundlagen; Strassentyp: Hauptverkehrsstrassen»
-vom 31. März 2019, 3)
-c) * VSS 40 043 «Projektierung, Grundlagen; Strassentyp: Verbindungsstrassen»
 vom 31. März 2019, 4)
+c) * VSS 40 043 «Projektierung, Grundlagen; Strassentyp: Verbindungsstrassen»
+vom 31. März 2019, 5)
+
+1)
+2)
+3)
+4)
+5)
+
+16
+
+SAR 773.211
+Die VSS-Normen können bezogen werden bei www.vss.ch.
+Die Norm ist identisch mit der Norm SN 640 040b vom April 1992.
+Die Norm ist identisch mit der Norm SN 640 042 vom April 1992.
+Die Norm ist identisch mit der Norm SN 640 043 vom April 1992.
+
+713.121
 d) * VSS 40 044 «Projektierung, Grundlagen; Strassentyp: Sammelstrassen» vom
-31. März 2019, 5)
+31. März 2019, 1)
 e) * VSS 40 045 «Projektierung, Grundlagen; Strassentyp: Erschliessungsstrassen»
-vom 31. März 2019, 6)
+vom 31. März 2019, 2)
 f)
 SN 640 070 «Fussgängerverkehr; Grundnorm» vom Dezember 2008,
 g) * VSS 40 200a «Geometrisches Normalprofil; Allgemeine Grundsätze, Begriffe
-und Elemente» vom 31. März 2019, 7)
+und Elemente» vom 31. März 2019, 3)
 h) * VSS 40 201 «Geometrisches Normalprofil; Grundabmessungen und
-Lichtraumprofil der Verkehrsteilnehmer» vom 31. März 2019, 8)
+Lichtraumprofil der Verkehrsteilnehmer» vom 31. März 2019, 4)
 i) * VSS 40 202 «Geometrisches Normalprofil; Erarbeitung» vom 31. März
-2019, 9)
-j) * VSS 40 271a «Kontrolle der Befahrbarkeit» vom 31. März 2019, 10)
-2
-Für die Gestaltung von Grundstückzufahrten gilt als Richtlinie die Norm
-VSS 40 050 «Grundstückzufahrten» vom 31. März 2019. 11) *
-
-1)
-
-Die VSS-Normen können bezogen werden bei www.vss.ch.
-Die Norm ist identisch mit der Norm SN 640 040b vom April 1992.
-3)
-Die Norm ist identisch mit der Norm SN 640 042 vom April 1992.
-4)
-Die Norm ist identisch mit der Norm SN 640 043 vom April 1992.
-5)
-Die Norm ist identisch mit der Norm SN 640 044 vom April 1992.
-6)
-Die Norm ist identisch mit der Norm SN 640 045 vom April 1992.
-7)
-Die Norm ist identisch mit der Norm SN 640 200a vom Juni 2003.
-8)
-Die Norm ist identisch mit der Norm SN 640 201 vom Oktober 1992.
-9)
-Die Norm ist identisch mit der Norm SN 640 202 vom Oktober 1992.
-10)
-Die Norm ist identisch mit der Norm SN 640 271a vom August 1990.
-11)
-Die Norm ist identisch mit der Norm SN 640 050 vom Mai 1993.
-2)
-
-17
-
-713.121
+2019, 5)
+j) * VSS 40 271a «Kontrolle der Befahrbarkeit» vom 31. März 2019, 6)
+2 Für die Gestaltung von Grundstückzufahrten gilt als Richtlinie die Norm
+VSS 40 050 «Grundstückzufahrten» vom 31. März 2019. 7) *
 § 42
 Sichtzonen (§ 110 BauG)
-1 Für die Beurteilung der Sichtzonen gilt als Richtlinie das «Merkblatt Sicht im Strassenraum» des Departements Bau, Verkehr und Umwelt vom 1. Februar 2021. 1) *
+1 Für die Beurteilung der Sichtzonen gilt als Richtlinie das «Merkblatt Sicht im Strassenraum» des Departements Bau, Verkehr und Umwelt vom 1. Februar 2021. 8) *
 2 In den Sichtzonen muss eine freie Sicht in einer Höhe von 60 cm bis 3 m gewährleistet sein. Einzelne, die Sicht nicht hemmende Bäume, Stangen und Masten sind
 innerhalb der Sichtzonen zugelassen. *
 3 Für Sichtzonen bei Einmündungen von Gemeinde- und Privatstrassen und von Privatausfahrten in Kantonsstrassen setzt die Gemeinde die dauernde Freihaltung durch.
 Für die Freihaltung von Sichtzonen bei Einmündungen und Kreuzungen von Kantonsstrassen unter sich ist der Kanton zuständig.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+Die Norm ist identisch mit der Norm SN 640 044 vom April 1992.
+Die Norm ist identisch mit der Norm SN 640 045 vom April 1992.
+Die Norm ist identisch mit der Norm SN 640 200a vom Juni 2003.
+Die Norm ist identisch mit der Norm SN 640 201 vom Oktober 1992.
+Die Norm ist identisch mit der Norm SN 640 202 vom Oktober 1992.
+Die Norm ist identisch mit der Norm SN 640 271a vom August 1990.
+Die Norm ist identisch mit der Norm SN 640 050 vom Mai 1993.
+Das Merkblatt und Erläuterungen dazu sind veröffentlicht unter www.ag.ch/tiefbau > Strasseninfrastruktur > Integrales Management-System IMS > Einstieg ins IMS > 408 Verkehrstechnik/Verkehrssicherheit > Merkblatt Sicht im Strassenraum 408.104 / Erläuterungen Sicht
+im Strassenraum 408.105
+
+17
+
+713.121
 § 43
 Parkfelderzahl (§ 56 BauG)
 1 Für die Berechnung der Parkfelderzahl von Personenwagen gilt die Norm
 VSS 40 281 «Parkieren; Angebot an Parkfeldern für Personenwagen» vom 31. März
-2019. 2) Das vereinfachte Verfahren gemäss der Norm findet Anwendung für *
+2019. 1) Das vereinfachte Verfahren gemäss der Norm findet Anwendung für *
 a)
 Wohnnutzungen,
 b)
@@ -753,23 +745,7 @@ nach vergleichbaren Berechnungsgrundlagen, wie zum Beispiel nachweislichen Erfah
 der erforderlichen Parkfelderzahl in einer ersten Annäherung vom Standort-Typ D der
 Norm ausgegangen, wenn nicht aufgrund der zentralen Lage, der Erschliessung mit
 öffentlichem Verkehr und der Nutzung offensichtlich ein anderer Standort-Typ vorliegt.
-4 Für Velos und Mofas gilt als Richtlinie die Norm VSS 40 065 «Parkieren; Bedarfsermittlung und Standortwahl von Veloparkierungsanlagen» vom 31. März 2019. 3) *
-
-1)
-
-2)
-
-3)
-
-18
-
-Das Merkblatt und Erläuterungen dazu sind veröffentlicht unter www.ag.ch/tiefbau > Strasseninfrastruktur > Integrales Management-System IMS > Einstieg ins IMS > 408 Verkehrstechnik/Verkehrssicherheit > Merkblatt Sicht im Strassenraum 408.104 / Erläuterungen Sicht
-im Strassenraum 408.105
-Die Norm ist identisch mit der Norm SN 640 281 vom 1. Februar 2006. Sie kann bezogen
-werden bei www.vss.ch.
-Die Norm ist identisch mit der Norm SN 640 065 vom August 2011. Sie kann bezogen werden bei www.vss.ch.
-
-713.121
+4 Für Velos und Mofas gilt als Richtlinie die Norm VSS 40 065 «Parkieren; Bedarfsermittlung und Standortwahl von Veloparkierungsanlagen» vom 31. März 2019. 2) *
 § 43a * Autoarmes Wohnen
 1 Bei speziellen örtlichen Verhältnissen kann für autoarmes Wohnen ein geringeres
 Parkfelder-Angebot als gemäss den Richtwerten festgelegt werden, wenn in einem
@@ -781,10 +757,28 @@ Grundbuch anzumerken.
 § 44
 Gestaltung
 1 Für die technische Gestaltung der Parkfelder und Verkehrsflächen gilt als Richtlinie
-die Norm VSS 40 291a «Parkieren; Anordnung und Geometrie der Parkierungsanlagen» vom 31. März 2019. 1) *
-2 Für Parkierungsanlagen von Velos und Mofas gilt als Richtlinie die Norm
+die Norm VSS 40 291a «Parkieren; Anordnung und Geometrie der Parkierungsanlagen» vom 31. März 2019. 3) *
+
+1)
+
+2)
+
+3)
+
+18
+
+Die Norm ist identisch mit der Norm SN 640 281 vom 1. Februar 2006. Sie kann bezogen
+werden bei www.vss.ch.
+Die Norm ist identisch mit der Norm SN 640 065 vom August 2011. Sie kann bezogen werden bei www.vss.ch.
+Die Norm ist identisch mit der Norm SN 640 291a vom 1. Februar 2006. Sie kann bezogen
+werden bei www.vss.ch.
+
+713.121
+2 Für
+
+Parkierungsanlagen von Velos und Mofas gilt als Richtlinie die Norm
 VSS 40 066 «Parkieren; Projektierung von Veloparkierungsanlagen» vom 31. März
-2019. 2) *
+2019. 1) *
 § 45
 Grössere Parkierungsanlagen (§ 56 BauG)
 1 Als grössere Parkierungsanlagen gelten Anlagen, deren Gesamtfläche (Parkfelder
@@ -794,7 +788,8 @@ bis 4'000 m² nicht grösser sein als 2'000 m²,
 b)
 über 4'000 m² nicht grösser sein als die Hälfte der Gesamtfläche, höchstens aber
 7'500 m².
-2 Die Vorschrift gilt nicht für bestehende Parkierungsanlagen, die gesamthaft um
+2
+Die Vorschrift gilt nicht für bestehende Parkierungsanlagen, die gesamthaft um
 höchstens 500 m² ebenerdig erweitert werden.
 § 46
 Baureife (§ 32 BauG)
@@ -805,21 +800,8 @@ die Kapazitäten des Strassennetzes ausreichen.
 2 Als Grundlage für den Nachweis dienen Erfahrungswerte, erhobene Verkehrsdaten
 oder die Verkehrsdaten des periodisch aktualisierten kantonalen Verkehrsmodells, das
 auf den Siedlungsdaten, dem Verkehrsangebot und den Gesetzmässigkeiten des Mobilitätsverhaltens beruht.
-
-1)
-
-2)
-
-Die Norm ist identisch mit der Norm SN 640 291a vom 1. Februar 2006. Sie kann bezogen
-werden bei www.vss.ch.
-Die Norm ist identisch mit der Norm SN 640 066 vom August 2011. Sie kann bezogen werden bei www.vss.ch.
-
-19
-
-713.121
-3 Massnahmen zur Begrenzung des Verkehrsaufkommens des Bauprojekts sind ver-
-
-bindlich zu regeln.
+3
+Massnahmen zur Begrenzung des Verkehrsaufkommens des Bauprojekts sind verbindlich zu regeln.
 § 47
 Bewilligungspflichtige Benutzung öffentlicher Strassen (§ 103 BauG)
 1 Eine über den Gemeingebrauch hinausgehende bewilligungspflichtige Benutzung
@@ -835,7 +817,15 @@ Nutzungen, die aufgrund ihrer Intensität nicht mehr bestimmungsgemäss oder
 nicht mehr gemeinverträglich sind.
 2 Die Bewilligungsbehörde kann eine den Strassenkörper möglichst schonende Ausführung der Bauten und Anlagen nach dem neusten Stand der Technik verlangen.
 Dasselbe gilt für andere Arten der Benutzung.
+1)
+
+Die Norm ist identisch mit der Norm SN 640 066 vom August 2011. Sie kann bezogen werden bei www.vss.ch.
+
+19
+
+713.121
 3 Erfolgt die Beurteilung ausserhalb eines Baubewilligungsverfahrens, sind Gesuche
+
 für bewilligungspflichtige Nutzungen von Kantonsstrassen bei der Kreisingenieurin
 oder dem Kreisingenieur einzureichen.
 
@@ -861,12 +851,7 @@ verfestigte Laufhöfe und Trockenplätze bis zu 300 m² Fläche ohne Hartbelag
 für die Rindvieh- und Pferdehaltung bei landwirtschaftlichen Betrieben,
 e)
 Wanderwagen für Bienen bis zu einer Aufstelldauer von 8 Monaten am gleichen Ort sowie freistehende Magazin- oder andere Beuten für maximal 12 Bienenvölker,
-20
-
-713.121
-f) *
-
-Fahnenstangen, Verkehrssignale, Strassentafeln, Vermessungszeichen, einzelne Pfähle und Stangen, Messeinrichtungen, Hydranten und dergleichen,
+f) * Fahnenstangen, Verkehrssignale, Strassentafeln, Vermessungszeichen, einzelne Pfähle und Stangen, Messeinrichtungen, Hydranten und dergleichen,
 g)
 Satellitenempfangsanlagen für Radio und Fernsehen mit einer Fläche bis zu
 0,5 m²,
@@ -885,6 +870,10 @@ vorliegt,
 c)
 Anlagen der Garten- und Aussenraumgestaltung wie Fusswege, Treppen, Brunnen, Feuerstellen und Gartencheminées, Pflanzentröge, künstlerische Plastiken
 sowie Teiche mit einer Fläche bis rund 10 m²,
+
+20
+
+713.121
 d) * Kleinstbauten mit einer Grundfläche bis 5 m² und einer Gesamthöhe bis 2,50 m,
 wenn allfällige Immissionen nur minim sind, wie zum Beispiel Gerätehäuschen
 und Fahrradunterstände,
@@ -898,7 +887,8 @@ einzelne bewohnte Mobilheime und Wohnwagen. Während der Nichtbetriebszeit dürf
 rechtmässigen Abstellflächen ohne zeitliche Beschränkung abgestellt
 werden. Pflichtparkfelder dürfen nicht benutzt werden.
 3 Keiner Baubewilligung bedürfen unbeleuchtete temporäre Strassenreklamen mit einer Fläche bis 3,50 m², die innerorts und bis 100 m ausserorts aufgestellt werden. Sie
-müssen die Anforderungen an die Verkehrssicherheit gemäss dem «Merkblatt Wahl, Abstimmungs- und andere temporäre Plakate» des Departements Bau, Verkehr und
+müssen die Anforderungen an die Verkehrssicherheit gemäss dem «Merkblatt Wahl-,
+Abstimmungs- und andere temporäre Plakate» des Departements Bau, Verkehr und
 Umwelt vom 1. April 2021 1) erfüllen und dürfen bei *
 a)
 Wahlplakaten während maximal acht Wochen vor dem Wahlsonntag aufgestellt
@@ -909,24 +899,30 @@ c)
 anderen Plakaten während maximal sechs Wochen vor dem Beginn der Veranstaltung aufgestellt und müssen spätestens sieben Tage danach entfernt werden.
 4 Die oben aufgeführten Bauvorhaben sind baubewilligungspflichtig, wenn Nutzungsvorschriften für Schutzzonen dies bestimmen oder öffentlich-rechtliche Vorschriften,
 insbesondere Abstandsvorschriften, nicht eingehalten werden. *
+5
+Eine Nutzung, die erhebliche Auswirkungen auf die Umwelt hat, ist baubewilligungspflichtig, auch wenn die Nutzung selbst nur kurz dauert.
+§ 49a * Solaranlagen (Art. 18a RPG 2) und 32a RPV 3))
+1 Solaranlagen auf Gebäuden in Industrie-, Arbeits- und Gewerbezonen sind baubewilligungsfrei, auch wenn sie auf Schrägdächern bei paralleler Anordnung zur Dachfläche diese im rechten Winkel um mehr als 20 cm und auf Flachdächern die
+Dachrandkante um mehr als 1 m überragen. Die übrigen Voraussetzungen der Bundesgesetzgebung an die genügende Anpassung gelten unverändert. *
+2 Solaranlagen auf Gebäuden unter Substanzschutz oder in Zonen mit erhöhten Anforderungen an das Orts- und Landschaftsbild, namentlich Weilerzonen mit Ortsbild
+von nationaler Bedeutung, Dorf-, Altstadt- oder Kernzonen, bedürfen einer Baubewilligung.
 
 1)
+2)
+
+3)
 
 Die Richtlinie ist veröffentlicht unter www.ag.ch/baubewilligungen.
+Bundesgesetz über die Raumplanung (Raumplanungsgesetz, RPG) vom 22. Juni 1979
+(SR 700)
+Raumplanungsverordnung (RPV) vom 28. Juni 2000 (SR 700.1)
 
 21
 
 713.121
-5 Eine Nutzung, die erhebliche Auswirkungen auf die Umwelt hat, ist baubewilli-
-
-gungspflichtig, auch wenn die Nutzung selbst nur kurz dauert.
-§ 49a * Solaranlagen (Art. 18a RPG 1) und 32a RPV 2))
-1 Solaranlagen auf Gebäuden in Industrie-, Arbeits- und Gewerbezonen sind baubewilligungsfrei, auch wenn sie die Dachfläche im rechten Winkel um mehr als 20 cm
-überragen.
-2 Solaranlagen auf Gebäuden unter Substanzschutz oder in Zonen mit erhöhten Anforderungen an das Orts- und Landschaftsbild, namentlich Weilerzonen mit Ortsbild
-von nationaler Bedeutung, Dorf-, Altstadt- oder Kernzonen, bedürfen einer Baubewilligung.
 3 Baubewilligungsfreie Solaranlagen sind dem Gemeinderat mit einem kantonalen
-Formular 3) zu melden. Bei Baubewilligungspflicht ist das kantonale Formular zusammen mit dem Baugesuch einzureichen. *
+
+Formular 1) zu melden. Bei Baubewilligungspflicht ist das kantonale Formular zusammen mit dem Baugesuch einzureichen. *
 4 Baubewilligungsfreie Solaranlagen dürfen ausgeführt werden, wenn die Behörde innert 30 Tagen nach Eingang der Meldung keine Einwände erhebt.
 § 50
 Vereinfachtes Baubewilligungsverfahren (§ 61 BauG)
@@ -939,20 +935,6 @@ Bauten und Anlagen. Liegen sie ausserhalb Bauzonen oder in der Umgebung
 eines geschützten Baudenkmals, ist eine kantonale Zustimmung nötig,
 c) * …
 
-1)
-
-2)
-3)
-
-22
-
-Bundesgesetz über die Raumplanung (Raumplanungsgesetz, RPG) vom 22. Juni 1979
-(SR 700)
-Raumplanungsverordnung (RPV) vom 28. Juni 2000 (SR 700.1)
-Im Internet unter: www.ag.ch/energie > Bauen & Energie > Vollzugshilfen und Formulare >
-Formular zur Erfassung von Solaranlagen
-
-713.121
 11. Baugesuch, Baubewilligung und Baukontrolle
 § 51
 Inhalt des Gesuchs (§ 60 BauG)
@@ -964,13 +946,26 @@ b)
 eine Konformitätserklärung zur erdbebengerechten Bauweise von Neu- und Erweiterungsbauten sowie von Umbauten mit Eingriff in die Tragstruktur,
 c) * für Einrichtungen der Langzeitpflege, die gemäss Pflegegesetz (PflG) vom
 26. Juni 2007 bewilligungspflichtig sind, ein Nachweis vom Departement Gesundheit und Soziales über die Einhaltung der §§ 8 Abs. 7 beziehungsweise 24
-Abs. 2 lit. d der Pflegeverordnung (PflV) vom 21. November 2012 1), falls eine
+Abs. 2 lit. d der Pflegeverordnung (PflV) vom 21. November 2012 2), falls eine
 entsprechende Vorprüfung des Projekts durchgeführt wurde.
 1bis Die Baugesuchspläne sind vermasst mit Angabe des Massstabs und vorzugsweise
 mit Darstellung des Massstabsbalkens einzureichen. *
 2 Die Gemeinden bieten entsprechende Formulare an. Die Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt gibt den Gemeinden Formulare
 für die kantonalen und eidgenössischen Bewilligungen und Zustimmungen ab.
+
+1)
+
+2)
+
+22
+
+Im Internet unter: www.ag.ch/energie > Bauen & Energie > Vollzugshilfen und Formulare >
+Formular zur Erfassung von Solaranlagen
+SAR 301.215
+
+713.121
 3 Wo es die Beurteilung eines Gesuchs erfordert, können der Gemeinderat und die
+
 Abteilung für Baubewilligungen weitere Unterlagen wie einen Grundrissplan auf der
 Grundlage eines beglaubigten Auszugs der amtlichen Vermessung, Detailpläne,
 Lärmnachweis, Fotomontagen, Modelle, Berechnungen und Schattendiagramme verlangen.
@@ -987,15 +982,7 @@ Vorhaben eine vereinfachte Eingabe gestatten.
 Projektänderungen (§§ 60, 61 BauG)
 1 Geringfügige Abweichungen von den bewilligten Plänen können vom Gemeinderat,
 gegebenenfalls mit Zustimmung der Abteilung für Baubewilligungen, formlos bewilligt werden. Die Abweichungen sind in den Plänen zu vermerken.
-1)
-
-SAR 301.215
-
-23
-
-713.121
 2 Für grössere Änderungen gilt das vereinfachte oder das ordentliche Verfahren.
-
 § 53
 Bauprofile (§ 60 BauG)
 1 Die Bauprofile publikationspflichtiger Bauvorhaben müssen Höhen, Umrisse, Dachneigung, Erdgeschosskote und Terrainveränderungen erkennen lassen. In ausserordentlichen Fällen kann der Gemeinderat für die Profilierung abweichende Anordnungen erlassen oder Erleichterungen gestatten.
@@ -1009,14 +996,19 @@ und enthält das Baugesuch alle für die Beurteilung notwendigen zusätzlichen G
 und Unterlagen, ist es im amtlichen Publikationsorgan der Gemeinde zu veröffentlichen. Ein mit einem Baugesuch verbundenes Rodungsgesuch ist zusätzlich im kantonalen Amtsblatt zu publizieren. Weitere Publikationsvorschriften bleiben vorbehalten.
 2 Der Gemeinderat teilt den Eigentümerinnen und Eigentümern, die nicht in der Gemeinde wohnen oder ihren Sitz haben, deren Grundstücke aber direkt an das Baugrundstück angrenzen, die öffentliche Auflage vorgängig schriftlich mit, wenn dies
 ohne Verzögerung und Erschwerung des Verfahrens möglich ist.
+23
+
+713.121
 3 Die Publikation und die schriftliche Mitteilung haben zu enthalten
+
 a)
-Name und Adresse der Bauherrschaft,
 b)
-Lage des Baugrundstücks (Adresse, Flurname oder dergleichen),
 c)
-Umschreibung des Vorhabens,
 d)
+
+Name und Adresse der Bauherrschaft,
+Lage des Baugrundstücks (Adresse, Flurname oder dergleichen),
+Umschreibung des Vorhabens,
 Gesuche für weitere Bewilligungen und Zustimmungen kantonaler oder eidgenössischer Behörden,
 e)
 Ort und Zeit der öffentlichen Auflage,
@@ -1027,10 +1019,6 @@ innert welcher Frist diese erhoben werden können.
 können, ohne vorgängige Profilierung und Publikation abweisen. Verlangt die Bauherrschaft innert 30 Tagen seit Zustellung des Entscheids das ordentliche Verfahren,
 lässt der Gemeinderat das Gesuch nachträglich profilieren sowie publizieren und entscheidet neu.
 5 Ist für das Baugesuch eine kantonale Zustimmung nötig, stellt es die Gemeinde zusammen mit einer vorläufigen Stellungnahme über die Einhaltung der Bauvorschriften dem Kanton zu.
-
-24
-
-713.121
 § 55
 
 Kantonale und eidgenössische Bewilligungen und Zustimmungen
@@ -1049,7 +1037,13 @@ der kantonalen oder der eidgenössischen Behörde.
 Geltungsdauer von Vorentscheid und Baubewilligung (§ 65 BauG)
 1 Der Vorentscheid verliert seine Gültigkeit, wenn nicht innert zwei Jahren seit seiner
 Rechtskraft das definitive Baugesuch eingereicht wird.
-2 Die Baubewilligung verliert ihre Gültigkeit, wenn nicht innert zwei Jahren seit
+
+24
+
+713.121
+2 Die Baubewilligung verliert ihre Gültigkeit, wenn
+
+nicht innert zwei Jahren seit
 Rechtskraft mit den Bauarbeiten begonnen wird.
 3 Der Bau beginnt mit den Aushubarbeiten. Ist kein Aushub notwendig, stellt jede für
 sich allein baubewilligungspflichtige Massnahme den Baubeginn dar.
@@ -1062,10 +1056,6 @@ Erdgeschosskote markiert sein muss,
 b)
 das bevorstehende Eindecken von Leitungsgräben (Wasser- und Energieversorgung, Kanalisation), das bevorstehende Versetzen von Tanks und bei Zivilschutzräumen das Verlegen der Armierung vor dem Zuschalen der Wände und
 vor dem Einbringen des Betons für die Decke,
-
-25
-
-713.121
 c)
 die Fertigstellung der Feuerungsanlagen und die Beendigung des Rohbaus,
 d) * die Beendigung der Bauten und Anlagen vor ihrer Benutzung. Die Bauherrschaft und die für das Projekt verantwortliche Person bestätigen schriftlich, dass
@@ -1086,16 +1076,17 @@ Bundesgesetzes über Zweitwohnungen.
 Einwendungsverfahren (§ 4 BauG)
 1 Einwendungen müssen einen Antrag und eine Begründung enthalten. Auf Einwendungen, die diesen Anforderungen nicht entsprechen und innert Nachfrist nicht verbessert werden, ist nicht einzutreten.
 2 Die Anträge können später nicht mehr erweitert werden.
+
+25
+
+713.121
 § 61
 Rechtsmittel
 1 Gegen Entscheide des Gemeinderats in Anwendung der Baugesetzgebung kann innert 30 Tagen seit Zustellung beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden, soweit keine andere Behörde als zuständig erklärt wird.
 2 Beruht der Entscheid des Gemeinderats auf einem Teilentscheid eines Departements
 und richtet sich ein Beschwerdeantrag gegen diesen Teilentscheid, ist der Regierungsrat zuständig.
-3 Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. Wer sich am Beschwerdeverfahren nicht mit eigenen Anträgen beteiligt hat, kann den Beschwerdeentscheid nicht anfechten.
+3 Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. *
 
-26
-
-713.121
 13. Schluss- und Übergangsbestimmungen
 § 62
 Inkrafttreten
@@ -1108,22 +1099,22 @@ a) * Baugesuche, die im Zeitpunkt des Inkrafttretens dieser Verordnung oder der
 b)
 kommunale Nutzungsplanentwürfe, die die Gemeinde vor Inkrafttreten der
 Verordnung zur Vorprüfung eingereicht hat.
-2 Kommunale Nutzungspläne, die der Kanton vor dem 1. Januar 2010 vorgeprüft hat
+2
+Kommunale Nutzungspläne, die der Kanton vor dem 1. Januar 2010 vorgeprüft hat
 und bis Ende Februar 2010 publiziert worden sind, werden nach dem Recht zum Zeitpunkt der Vorprüfung beurteilt.
 3 § 24 Abs. 1bis (Dachdurchbrüche) ist anwendbar, wenn die Gemeinde nach Inkrafttreten dieser Bestimmung eine Revision des Allgemeinen Nutzungsplans zur Vorprüfung eingereicht hat, die Revision rechtsgültig geworden ist und die Gemeinde die
 Baubegriffe der IVHB übernommen hat. Bis dies erfolgt ist, gilt § 16 Abs. 1 ABauV
 gemäss Anhang 3. *
 § 64
 Altrechtliche Nutzungspläne
-1
-Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
+1 Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
 nach Inkraftsetzung dieser Verordnung an die neuen Baubegriffe und Messweisen der
 IVHB an. Solange eine Anpassung nicht erfolgt ist, gelten anstelle der Bestimmungen
 im Titel 3 (Baubegriffe und Messweisen) die Bestimmungen der Allgemeinen Verordnung zum Baugesetz (ABauV) vom 23. Februar 1994, wie sie im Anhang 3 aufgeführt sind.
 1bis Sondernutzungspläne, die nach dem 1. Januar 2022 öffentlich aufgelegt werden,
 müssen mit der Regelung der IVHB konform sein. *
 
-27
+26
 
 713.121
 2 Ist eine Anpassung erfolgt und haben die Gemeinden nichts anderes festlegt, gelten
@@ -1144,11 +1135,11 @@ DR. HOFMANN
 Staatsschreiber
 DR. GRÜNENFELDER
 
-28
+27
 
 713.121
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 04.07.2012
 21.11.2012
 21.11.2012
@@ -1213,6 +1204,8 @@ Beschluss
 25.08.2021
 25.08.2021
 25.08.2021
+
+28
 
 Inkrafttreten
 01.09.2012
@@ -1478,10 +1471,8 @@ AGS Fundstelle
 2021/12-25
 2021/12-25
 
-29
-
 713.121
-Beschluss
+Beschlussdatum
 25.08.2021
 25.08.2021
 25.08.2021
@@ -1519,8 +1510,14 @@ Beschluss
 25.08.2021
 10.11.2021
 18.05.2022
-
-30
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
 
 Inkrafttreten
 01.11.2021
@@ -1560,6 +1557,14 @@ Inkrafttreten
 01.11.2021
 01.01.2022
 01.07.2022
+27.02.2023
+27.02.2023
+27.02.2023
+27.02.2023
+27.02.2023
+27.02.2023
+27.02.2023
+27.02.2023
 
 Element
 § 36a
@@ -1599,6 +1604,14 @@ Element
 § 64 Abs. 1bis
 § 48
 § 51 Abs. 1bis
+§ 35 Abs. 1
+§ 36a Abs. 2
+§ 36a Abs. 2, lit. a)
+§ 36a Abs. 2, lit. b)
+§ 38 Abs. 1
+§ 38 Abs. 1, lit. a)
+§ 49a Abs. 1
+§ 61 Abs. 3
 
 Änderung
 eingefügt
@@ -1638,6 +1651,14 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2021/12-25
@@ -1677,6 +1698,16 @@ AGS Fundstelle
 2021/12-25
 2021/18-21
 2022/12-08
+2023/03-04
+2023/03-04
+2023/03-04
+2023/03-04
+2023/03-04
+2023/03-04
+2023/03-04
+2023/03-04
+
+29
 
 713.121
 Änderungstabelle - Nach Paragraph
@@ -1725,28 +1756,30 @@ Titel 2ter
 § 25 Abs. 1bis
 § 34 Abs. 1
 § 35 Abs. 1
+§ 35 Abs. 1
 § 36
 § 36
 § 36 Abs. 1
 Titel 5bis
 § 36a
+§ 36a Abs. 2
+§ 36a Abs. 2, lit. a)
+§ 36a Abs. 2, lit. b)
 § 36b
 § 36c
 § 37 Abs. 1
+§ 38 Abs. 1
+§ 38 Abs. 1, lit. a)
 § 39 Abs. 2, lit. e)
 § 39 Abs. 2, lit. e), 2.
 § 39 Abs. 2, lit. e), 2.
 § 41 Abs. 1
 § 41 Abs. 1, lit. a)
 § 41 Abs. 1, lit. b)
-§ 41 Abs. 1, lit. c)
-§ 41 Abs. 1, lit. d)
-§ 41 Abs. 1, lit. e)
-§ 41 Abs. 1, lit. g)
-§ 41 Abs. 1, lit. h)
-§ 41 Abs. 1, lit. i)
 
-Beschluss
+30
+
+Beschlussdatum
 25.08.2021
 25.08.2021
 25.08.2021
@@ -1791,24 +1824,24 @@ Beschluss
 29.10.2014
 25.08.2021
 25.08.2021
+11.01.2023
 29.10.2014
 25.08.2021
 29.10.2014
 25.08.2021
 25.08.2021
+11.01.2023
+11.01.2023
+11.01.2023
 25.08.2021
 25.08.2021
 29.10.2014
+11.01.2023
+11.01.2023
 25.08.2021
 04.07.2012
 25.08.2021
 29.10.2014
-25.08.2021
-25.08.2021
-25.08.2021
-25.08.2021
-25.08.2021
-25.08.2021
 25.08.2021
 25.08.2021
 
@@ -1857,24 +1890,24 @@ Inkrafttreten
 01.01.2015
 01.11.2021
 01.11.2021
+27.02.2023
 01.01.2015
 01.11.2021
 01.01.2015
 01.11.2021
 01.11.2021
+27.02.2023
+27.02.2023
+27.02.2023
 01.11.2021
 01.11.2021
 01.01.2015
+27.02.2023
+27.02.2023
 01.11.2021
 01.09.2012
 01.11.2021
 01.01.2015
-01.11.2021
-01.11.2021
-01.11.2021
-01.11.2021
-01.11.2021
-01.11.2021
 01.11.2021
 01.11.2021
 
@@ -1923,17 +1956,17 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1989,31 +2022,35 @@ AGS Fundstelle
 2014/6-10
 2021/12-25
 2021/12-25
+2023/03-04
 2014/6-10
 2021/12-25
 2014/6-10
 2021/12-25
 2021/12-25
+2023/03-04
+2023/03-04
+2023/03-04
 2021/12-25
 2021/12-25
 2014/6-10
+2023/03-04
+2023/03-04
 2021/12-25
 2012/5-13
 2021/12-25
 2014/6-10
 2021/12-25
 2021/12-25
-2021/12-25
-2021/12-25
-2021/12-25
-2021/12-25
-2021/12-25
-2021/12-25
-
-31
 
 713.121
 Element
+§ 41 Abs. 1, lit. c)
+§ 41 Abs. 1, lit. d)
+§ 41 Abs. 1, lit. e)
+§ 41 Abs. 1, lit. g)
+§ 41 Abs. 1, lit. h)
+§ 41 Abs. 1, lit. i)
 § 41 Abs. 1, lit. j)
 § 41 Abs. 2
 § 42 Abs. 1
@@ -2038,6 +2075,7 @@ Element
 § 49 Abs. 3
 § 49 Abs. 4
 § 49a
+§ 49a Abs. 1
 § 49a Abs. 3
 § 50 Abs. 1, lit. c)
 § 51 Abs. 1
@@ -2047,14 +2085,19 @@ Element
 § 51 Abs. 1bis
 § 58 Abs. 1, lit. d)
 § 59a
+§ 61 Abs. 3
 § 63 Abs. 1, lit. a)
 § 63 Abs. 3
 § 64 Abs. 1bis
 Anhang 03
 
-32
-
-Beschluss
+Beschlussdatum
+25.08.2021
+25.08.2021
+25.08.2021
+25.08.2021
+25.08.2021
+25.08.2021
 25.08.2021
 25.08.2021
 29.10.2014
@@ -2079,6 +2122,7 @@ Beschluss
 25.08.2021
 25.08.2021
 29.10.2014
+11.01.2023
 25.08.2021
 29.10.2014
 21.11.2012
@@ -2088,12 +2132,19 @@ Beschluss
 18.05.2022
 25.08.2021
 25.08.2021
+11.01.2023
 25.08.2021
 29.10.2014
 25.08.2021
 29.10.2014
 
 Inkrafttreten
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.11.2021
 01.11.2021
 01.01.2015
@@ -2118,6 +2169,7 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.01.2015
+27.02.2023
 01.11.2021
 01.01.2015
 01.01.2013
@@ -2127,6 +2179,7 @@ Inkrafttreten
 01.07.2022
 01.11.2021
 01.11.2021
+27.02.2023
 01.11.2021
 01.01.2015
 01.11.2021
@@ -2142,6 +2195,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2158,6 +2217,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2166,12 +2226,19 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
 Inhalt geändert
 
 AGS Fundstelle
+2021/12-25
+2021/12-25
+2021/12-25
+2021/12-25
+2021/12-25
+2021/12-25
 2021/12-25
 2021/12-25
 2014/6-10
@@ -2196,6 +2263,7 @@ AGS Fundstelle
 2021/12-25
 2021/12-25
 2014/6-10
+2023/03-04
 2021/12-25
 2014/6-10
 2012/7-36
@@ -2205,10 +2273,13 @@ AGS Fundstelle
 2022/12-08
 2021/12-25
 2021/12-25
+2023/03-04
 2021/12-25
 2014/6-10
 2021/12-25
 2014/6-10
+
+31
 
 Anhang 1
 
