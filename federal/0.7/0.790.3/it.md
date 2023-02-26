@@ -4,26 +4,22 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convenzione del 12 novembre 1974 sull'immatricolazione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20200706/it/xml/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20200706-it-xml-2.xml"
+version: "2023-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20230227/it/xml/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20230227-it-xml-10.xml"
 format: "akn"
 ---
 
 0.790.3
 
+RU **1978**240; FF **1977**II 345
+
 Traduzione
 
 Convenzione<br>sull’immatricolazione degli oggetti lanciati<br>nello spazio extra-atmosferico
 
-Conchiusa a New York il 12 novembre 1974
+Conchiusa a New York il 12 novembre 1974<br>Approvata dall’Assemblea federale il 5 dicembre 1977[^1]<br>Ratificata con strumento depositato dalla Svizzera il 15 febbraio 1978<br>Entrata in vigore per la Svizzera il 15 febbraio 1978
 
-Approvata dall’Assemblea federale il 5 dicembre 1977[^1]
-
-Ratificata con strumento depositato dalla Svizzera il 15 febbraio 1978
-
-Entrata in vigore per la Svizzera il 15 febbraio 1978
-
-(Stato 6 luglio 2020)
+(Stato 27 febbraio 2023)
 
 Gli Stati partecipi della presente Convenzione,
 
@@ -137,9 +133,9 @@ La presente Convenzione, i cui testi inglesi, arabo, cinese, spagnolo, francese 
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 luglio 2020
+Campo d’applicazione il 27 febbraio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Agenzia Spaziale Europea (ESA) | 2 gennaio | 1979 | 2 gennaio | 1979 |
 | Algeria | 9 marzo | 2007 A | 9 marzo | 2007 |
@@ -149,6 +145,7 @@ Campo d’applicazione il 6 luglio 2020
 | Armenia | 19 gennaio | 2018 A | 19 gennaio | 2018 |
 | Australia | 11 marzo | 1986 A | 11 marzo | 1986 |
 | Austria | 6 marzo | 1980 | 6 marzo | 1980 |
+| Bahrein | 6 luglio | 2021 A | 6 luglio | 2021 |
 | Belarus | 26 gennaio | 1978 | 26 gennaio | 1978 |
 | Belgio | 24 febbraio | 1977 | 24 febbraio | 1977 |
 | Brasile | 17 marzo | 2006 A | 17 marzo | 2006 |
@@ -159,9 +156,9 @@ Campo d’applicazione il 6 luglio 2020
 | Cina | 12 dicembre | 1988 A | 12 dicembre | 1988 |
 | Hong Kong <sup>a</sup> | 6 giugno | 1997 A | 1° luglio | 1997 |
 | Cipro<sup>**</sup> | 6 luglio | 1978 A | 6 luglio | 1978 |
-| Corea (Sud) | 14 ottobre | 1981 A | 14 otto+bre | 1981 |
-| Corea (Nord) | 10 marzo | 2009 A | 10 marzo | 2009 |
 | Colombia | 10 gennaio | 2014 A | 10 gennaio | 2014 |
+| Corea (Nord) | 10 marzo | 2009 A | 10 marzo | 2009 |
+| Corea (Sud) | 14 ottobre | 1981 A | 14 otto+bre | 1981 |
 | Costa Rica | 14 ottobre | 2010 A | 14 ottobre | 2010 |
 | Cuba | 10 aprile | 1978 A | 10 aprile | 1978 |
 | Danimarca | 1° aprile | 1977 | 1° aprile | 1977 |
@@ -171,6 +168,7 @@ Campo d’applicazione il 6 luglio 2020
 | Francia | 17 dicembre | 1975 | 15 settembre | 1976 |
 | Germania | 16 ottobre | 1979 | 16 ottobre | 1979 |
 | Giappone | 20 giugno | 1983 A | 20 giugno | 1983 |
+| Gibuti | 14 luglio | 2022 A | 14 luglio | 2022 |
 | Grecia | 27 maggio | 2003 A | 27 maggio | 2003 |
 | India | 18 gennaio | 1982 A | 18 gennaio | 1982 |
 | Indonesia | 16 luglio | 1997 A | 16 luglio | 1997 |
@@ -181,6 +179,7 @@ Campo d’applicazione il 6 luglio 2020
 | Libia | 8 gennaio | 2010 A | 8 gennaio | 2010 |
 | Liechtenstein | 26 febbraio | 1999 A | 26 febbraio | 1999 |
 | Lituania | 8 marzo | 2013 A | 8 marzo | 2013 |
+| Lussemburgo | 27 gennaio | 2021 A | 27 gennaio | 2021 |
 | Marocco | 19 settembre | 2012 A | 19 settembre | 2012 |
 | Messico | 1° marzo | 1977 | 1° marzo | 1977 |
 | Mongolia | 10 aprile | 1985 | 10 aprile | 1985 |
@@ -190,13 +189,15 @@ Campo d’applicazione il 6 luglio 2020
 | Nigeria | 6 luglio | 2009 A | 6 luglio | 2009 |
 | Norvegia | 28 giugno | 1995 A | 28 giugno | 1995 |
 | Nuova Zelanda <sup>b</sup> | 23 gennaio | 2018 A | 23 gennaio | 2018 |
+| Oman | 10 febbraio | 2022 A | 10 febbraio | 2022 |
 | Organizzazione europea per le telecomunicazioni a mezzo satellite (EUTELSAT) | 10 giugno | 2014 | 10 giugno | 2014 |
 | Paesi Bassi <sup>c</sup> |  |  |  |  |
 | Aruba | 26 gennaio | 1981 | 26 gennaio | 1981 |
 | Curaçao | 26 gennaio | 1981 | 26 gennaio | 1981 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 26 gennaio | 1981 | 26 gennaio | 1981 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 26 gennaio | 1981 | 26 gennaio | 1981 |
 | Sint Maarten | 26 gennaio | 1981 | 26 gennaio | 1981 |
 | Pakistan | 27 febbraio | 1986 | 27 febbraio | 1986 |
+| Paraguay | 19 gennaio | 2023 A | 19 gennaio | 2023 |
 | Perù | 21 marzo | 1979 A | 21 marzo | 1979 |
 | Polonia | 22 novembre | 1978 | 22 novembre | 1978 |
 | Portogallo | 2 novembre | 2018 A | 2 novembre | 2018 |
@@ -204,6 +205,7 @@ Campo d’applicazione il 6 luglio 2020
 | Regno Unito | 30 marzo | 1978 | 30 marzo | 1978 |
 | Anguilla | 30 marzo | 1978 | 30 marzo | 1978 |
 | Territori sotto la sovranità <br> territoriale del Regno Unito | 30 marzo | 1978 | 30 marzo | 1978 |
+| Romania | 9 febbraio | 2023 A | 9 febbraio | 2023 |
 | Russia | 13 gennaio | 1978 | 13 gennaio | 1978 |
 | Saint Vincent e Grenadine | 27 aprile | 1999 S | 27 ottobre | 1979 |
 | Seicelle | 28 dicembre | 1977 A | 28 dicembre | 1977 |
@@ -220,12 +222,9 @@ Campo d’applicazione il 6 luglio 2020
 | Ungheria | 26 ottobre | 1977 | 26 ottobre | 1977 |
 | Uruguay | 18 agosto | 1977 A | 18 agosto | 1977 |
 | Venezuela | 3 novembre | 2016 A | 3 novembre | 2016 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Dal 30 mar. 1978 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
-| <sup>c</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 30 mar. 1978 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> La Conv. non si applica a Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
-[^1]: RU 1978 240; FF 1977 II 345 RU 1978 239
+[^1]: RU 1978 239
 [^2]: RS 0.790
 [^3]: RS 0.790.1
 [^4]: RS 0.790.2
