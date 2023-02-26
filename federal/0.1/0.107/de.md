@@ -4,26 +4,28 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2016-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20161025/de/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20161025-de-xml-2.xml"
+version: "2023-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20230227/de/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20230227-de-xml-4.xml"
 format: "akn"
 ---
 
 0.107
 
-Übersetzung*[^1]*
+<sup></sup>AS **1998** 2055; BBl **1994** V 1
+
+Übersetzung
 
 Übereinkommen<br>über die Rechte des Kindes
 
-Abgeschlossen in New York am 20. November 1989 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1996[^2] <br>Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997 <br>In Kraft getreten für die Schweiz am 26. März 1997
+Abgeschlossen in New York am 20. November 1989 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1996[^1] <br>Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997 <br>In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 25. Oktober 2016)
+(Stand am 27. Februar 2023)
 
 *Präambel*
 
 Die Vertragsstaaten dieses Übereinkommens –
 
-in der Erwägung, dass nach den in der Charta der Vereinten Nationen[^3] verkündeten Grundsätzen die Anerkennung der allen Mitgliedern der menschlichen Gesellschaft innewohnenden Würde und der Gleichheit und Unveräusserlichkeit ihrer Rechte die Grundlage von Freiheit, Gerechtigkeit und Frieden in der Welt bildet,
+in der Erwägung, dass nach den in der Charta der Vereinten Nationen[^2] verkündeten Grundsätzen die Anerkennung der allen Mitgliedern der menschlichen Gesellschaft innewohnenden Würde und der Gleichheit und Unveräusserlichkeit ihrer Rechte die Grundlage von Freiheit, Gerechtigkeit und Frieden in der Welt bildet,
 
 eingedenk dessen, dass die Völker der Vereinten Nationen in der Charta ihren Glauben an die Grundrechte und an Würde und Wert des Menschen bekräftigt und beschlossen haben, den sozialen Fortschritt und bessere Lebensbedingungen in grösserer Freiheit zu fördern,
 
@@ -37,7 +39,7 @@ in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner P
 
 in der Erwägung, dass das Kind umfassend auf ein individuelles Leben in der Gesellschaft vorbereitet und im Geist der in der Charta der Vereinten Nationen verkündeten Ideale und insbesondere im Geist des Friedens, der Würde, der Toleranz, der Freiheit, der Gleichheit und der Solidarität erzogen werden sollte,
 
-eingedenk dessen, dass die Notwendigkeit, dem Kind besonderen Schutz zu gewähren, in der Genfer Erklärung von 1924 über die Rechte des Kindes und in der von der Generalversammlung am 20. November 1959 angenommenen Erklärung der Rechte des Kindes ausgesprochen und in der Allgemeinen Erklärung der Menschenrechte, im Internationalen Pakt über bürgerliche und politische Rechte[^4] (insbesondere in den Artikeln 23 und 24), im Internationalen Pakt über wirtschaftliche, soziale und kulturelle Rechte[^5] (insbesondere in Artikel 10) sowie in den Satzungen und den in Betracht kommenden Dokumenten der Sonderorganisationen und anderen internationalen Organisationen, die sich mit dem Wohl des Kindes befassen, anerkannt worden ist,
+eingedenk dessen, dass die Notwendigkeit, dem Kind besonderen Schutz zu gewähren, in der Genfer Erklärung von 1924 über die Rechte des Kindes und in der von der Generalversammlung am 20. November 1959 angenommenen Erklärung der Rechte des Kindes ausgesprochen und in der Allgemeinen Erklärung der Menschenrechte, im Internationalen Pakt über bürgerliche und politische Rechte[^3] (insbesondere in den Artikeln 23 und 24), im Internationalen Pakt über wirtschaftliche, soziale und kulturelle Rechte[^4] (insbesondere in Artikel 10) sowie in den Satzungen und den in Betracht kommenden Dokumenten der Sonderorganisationen und anderen internationalen Organisationen, die sich mit dem Wohl des Kindes befassen, anerkannt worden ist,
 
 eingedenk dessen, dass, wie in der Erklärung der Rechte des Kindes ausgeführt ist, «das Kind wegen seiner mangelnden körperlichen und geistigen Reife besonderen Schutzes und besonderer Fürsorge, insbesondere eines angemessenen rechtlichen Schutzes vor und nach der Geburt, bedarf»,
 
@@ -393,7 +395,7 @@ Die Vertragsstaaten verpflichten sich, die Grundsätze und Bestimmungen dieses �
 
 <sup>(1)</sup> Zur Prüfung der Fortschritte, welche die Vertragsstaaten bei der Erfüllung der in diesem Übereinkommen eingegangenen Verpflichtungen gemacht haben, wird ein Ausschuss für die Rechte des Kindes eingesetzt, der die nachstehend festgelegten Aufgaben wahrnimmt.
 
-<sup>(2)</sup> Der Ausschuss besteht aus achtzehn Sachverständigen von hohem sittlichen Ansehen und anerkannter Sachkenntnis auf dem von diesem Übereinkommen erfassten Gebiet. Die Mitglieder des Ausschusses werden von den Vertragsstaaten unter ihren Staatsangehörigen ausgewählt und sind in persönlicher Eigenschaft tätig, wobei auf eine gerechte geographische Verteilung zu achten ist sowie die hauptsächlichen Rechtssysteme zu berücksichtigen sind.[^6]
+<sup>(2)</sup> Der Ausschuss besteht aus achtzehn Sachverständigen von hohem sittlichen Ansehen und anerkannter Sachkenntnis auf dem von diesem Übereinkommen erfassten Gebiet. Die Mitglieder des Ausschusses werden von den Vertragsstaaten unter ihren Staatsangehörigen ausgewählt und sind in persönlicher Eigenschaft tätig, wobei auf eine gerechte geographische Verteilung zu achten ist sowie die hauptsächlichen Rechtssysteme zu berücksichtigen sind.[^5]
 
 <sup>(3)</sup> Die Mitglieder des Ausschusses werden in geheimer Wahl aus einer Liste von Personen gewählt, die von den Vertragsstaaten vorgeschlagen worden sind. Jeder Vertragsstaat kann einen seiner eigenen Staatsangehörigen vorschlagen.
 
@@ -497,12 +499,12 @@ Abgeschlossen in New York am 20. November 1989.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Übereinkommens am 25. Oktober 2016
+Geltungsbereich am 27. Februar 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan* | 28. März | 1994 | 27. April | 1994 |
-| Ägypten* | 6. Juli | 1990 | 2. September | 1990 |
+| Ägypten | 6. Juli | 1990 | 2. September | 1990 |
 | Albanien | 27. Februar | 1992 | 28. März | 1992 |
 | Algerien* | 16. April | 1993 | 16. Mai | 1993 |
 | Andorra* | 2. Januar | 1996 | 1. Februar | 1996 |
@@ -525,7 +527,7 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | Bhutan | 1. August | 1990 | 2. September | 1990 |
 | Bolivien | 26. Juni | 1990 | 2. September | 1990 |
 | Bosnien und Herzegowina | 1. September | 1993 N | 6. März | 1992 |
-| Botsuana* | 14. März | 1995 B | 13. April | 1995 |
+| Botsuana | 14. März | 1995 B | 13. April | 1995 |
 | Brasilien | 24. September | 1990 | 24. Oktober | 1990 |
 | Brunei* | 27. Dezember | 1995 B | 26. Januar | 1996 |
 | Bulgarien** | 3. Juni | 1991 | 3. Juli | 1991 |
@@ -535,7 +537,6 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | China* | 2. März | 1992 | 1. April | 1992 |
 | [tab] Hongkong <sup>a</sup> | [tab] 7. September | [tab]1994 | [tab] 7. September | [tab]1994 |
 | [tab] Macau | [tab]19. Oktober | [tab]1999 | [tab]20. Dezember | [tab]1999 |
-| Cook-Inseln* | 6. Juni | 1997 B | 6. Juli | 1997 |
 | Costa Rica | 21. August | 1990 | 20. September | 1990 |
 | Côte d’Ivoire | 4. Februar | 1991 | 6. März | 1991 |
 | Dänemark* ** | 19. Juli | 1991 | 18. August | 1991 |
@@ -547,6 +548,7 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | El Salvador | 10. Juli | 1990 | 2. September | 1990 |
 | Eritrea | 3. August | 1994 | 2. September | 1994 |
 | Estland | 21. Oktober | 1991 B | 20. November | 1991 |
+| Eswatini* | 7. September | 1995 | 7. Oktober | 1995 |
 | Fidschi | 13. August | 1993 | 12. September | 1993 |
 | Finnland** | 20. Juni | 1991 | 20. Juli | 1991 |
 | Frankreich* ** | 7. August | 1990 | 6. September | 1990 |
@@ -612,7 +614,6 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | Marshallinseln | 4. Oktober | 1993 | 3. November | 1993 |
 | Mauretanien | 16. Mai | 1991 | 15. Juni | 1991 |
 | Mauritius | 26. Juli | 1990 B | 2. September | 1990 |
-| Mazedonien | 2. Dezember | 1993 N | 17. September | 1991 |
 | Mexiko | 21. September | 1990 | 21. Oktober | 1990 |
 | Mikronesien | 5. Mai | 1993 B | 4. Juni | 1993 |
 | Moldau** | 26. Januar | 1993 B | 25. Februar | 1993 |
@@ -625,6 +626,8 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | Nauru | 27. Juli | 1994 B | 26. August | 1994 |
 | Nepal | 14. September | 1990 | 14. Oktober | 1990 |
 | Neuseeland* | 6. April | 1993 | 6. Mai | 1993 |
+| Cook-Inseln* | 6. Juni | 1997 B | 6. Juli | 1997 |
+| Niue | 20. Dezember | 1995 B | 19. Januar | 1996 |
 | Nicaragua | 5. Oktober | 1990 | 4. November | 1990 |
 | Niederlande* ** | 6. Februar | 1995 | 8. März | 1995 |
 | Aruba* | [tab]18. Dezember | [tab]2000 | [tab]18. Dezember | [tab]2000 |
@@ -633,7 +636,7 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | Sint Maarten* | [tab]17. Dezember | [tab]1997 | [tab]17. Dezember | [tab]1997 |
 | Niger | 30. September | 1990 | 30. Oktober | 1990 |
 | Nigeria | 19. April | 1991 | 19. Mai | 1991 |
-| Niue | 20. Dezember | 1995 B | 19. Januar | 1996 |
+| Nordmazedonien | 2. Dezember | 1993 N | 17. September | 1991 |
 | Norwegen** | 8. Januar | 1991 | 7. Februar | 1991 |
 | Oman* | 9. Dezember | 1996 B | 8. Januar | 1997 |
 | Österreich** | 6. August | 1992 | 5. September | 1992 |
@@ -676,7 +679,6 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | Sudan | 3. August | 1990 | 2. September | 1990 |
 | Südsudan | 23. Januar | 2015 B | 22. Februar | 2015 |
 | Suriname | 1. März | 1993 | 31. März | 1993 |
-| Swasiland* | 7. September | 1995 | 7. Oktober | 1995 |
 | Syrien* | 15. Juli | 1993 | 14. August | 1993 |
 | Tadschikistan | 26. Oktober | 1993 B | 25. November | 1993 |
 | Tansania | 10. Juni | 1991 | 10. Juli | 1991 |
@@ -700,10 +702,12 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | Venezuela* | 13. September | 1990 | 13. Oktober | 1990 |
 | Vereinigte Arabische Emirate* | 3. Januar | 1997 B | 2. Februar | 1997 |
 | Vereinigtes Königreich* ** | 16. Dezember | 1991 | 15. Januar | 1992 |
+| Alderney | 4. November | 2020 | 4. November | 2020 |
 | Anguilla* | [tab] 7. September | [tab]1994 | [tab] 7. September | [tab]1994 |
 | Bermudas* | [tab] 7. September | [tab]1994 | [tab] 7. September | [tab]1994 |
 | Britische Jungferninseln* | [tab] 7. September | [tab]1994 | [tab] 7. September | [tab]1994 |
 | Falklandinseln* | [tab] 7. September | [tab]1994 | [tab] 7. September | [tab]1994 |
+| Guernsey | 4. November | 2020 | 4. November | 2020 |
 | Insel Man* | [tab] 7. September | [tab]1994 | [tab] 7. September | [tab]1994 |
 | Jersey | [tab]29. April | [tab]2014 | [tab]29. April | [tab]2014 |
 | Kaimaninseln* | [tab] 7. September | [tab]1994 | [tab] 7. September | [tab]1994 |
@@ -714,19 +718,17 @@ Geltungsbereich des Übereinkommens am 25. Oktober 2016
 | Vietnam | 28. Februar | 1990 | 2. September | 1990 |
 | Zentralafrikanische Republik | 23. April | 1992 | 23. Mai | 1992 |
 | Zypern | 7. Februar | 1991 | 9. März | 1991 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| ** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehungserklärung Grossbritanniens in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepubik China. Aufgrund der chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der Rückgabe an die Volksrepublik China in Hongkong anwendbar waren, auch in der SAR anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehungserklärung Grossbritanniens in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepubik China. Aufgrund der chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der Rückgabe an die Volksrepublik China in Hongkong anwendbar waren, auch in der SAR anwendbar. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-**Schweiz**[^7]
+**Schweiz**[^6]
 
 Die Schweiz weist ausdrücklich auf die Pflicht eines jeden Staates hin, die Normen des humanitären Völkerrechts und des innerstaatlichen Rechts anzuwenden, soweit diese für das Kind einen besseren Schutz und Beistand in bewaffneten Konflikten gewährleisten.
 
-Artikel 5*[^8]*
+Artikel 5[^7]
 
-Artikel 7*[^9]*
+Artikel 7[^8]
 
 Artikel 10 Absatz 1
 
@@ -740,9 +742,9 @@ Artikel 40
 
 Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen Anspruch auf einen Beistand noch die organisatorische und personelle Trennung zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
 
-…[^10]
+…[^9]
 
-…[^11]
+…[^10]
 
 Geltungsbereich der Änderung am 4. Juni 2014
 
@@ -776,6 +778,7 @@ Geltungsbereich der Änderung am 4. Juni 2014
 | Dschibuti | 21. September | 2001 | 18. November | 2002 |
 | Ecuador | 25. Februar | 1998 | 18. November | 2002 |
 | Estland | 6. Dezember | 2000 | 18. November | 2002 |
+| Eswatini | 17. Januar | 2002 | 18. November | 2002 |
 | Fidschi | 20. August | 1997 | 18. November | 2002 |
 | Finnland | 3. Januar | 1997 | 18. November | 2002 |
 | Frankreich | 20. Juni | 1997 | 18. November | 2002 |
@@ -827,7 +830,6 @@ Geltungsbereich der Änderung am 4. Juni 2014
 | Marokko | 27. Januar | 1997 | 18. November | 2002 |
 | Mauretanien | 20. August | 1999 | 18. November | 2002 |
 | Mauritius | 25. August | 1999 | 18. November | 2002 |
-| Mazedonien | 16. Oktober | 1996 | 18. November | 2002 |
 | Mexiko | 22. September | 1997 | 18. November | 2002 |
 | Moldau | 30. Januar | 1998 | 18. November | 2002 |
 | Monaco | 26. Mai | 1999 | 18. November | 2002 |
@@ -844,6 +846,7 @@ Geltungsbereich der Änderung am 4. Juni 2014
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 4. Dezember | 1996 | 18. November | 2002 |
 | Sint Maarten | 4. Dezember | 1996 | 18. November | 2002 |
 | Niger | 24. Oktober | 2001 | 18. November | 2002 |
+| Nordmazedonien | 16. Oktober | 1996 | 18. November | 2002 |
 | Norwegen | 24. Februar | 2000 | 18. November | 2002 |
 | Oman | 16. Oktober | 2002 | 18. November | 2002 |
 | Österreich | 1. Februar | 2002 | 18. November | 2002 |
@@ -875,7 +878,6 @@ Geltungsbereich der Änderung am 4. Juni 2014
 | Südafrika | 5. August | 1997 | 18. November | 2002 |
 | Sudan | 9. April | 2001 | 18. November | 2002 |
 | Suriname | 23. Mai | 2002 | 18. November | 2002 |
-| Swasiland | 17. Januar | 2002 | 18. November | 2002 |
 | Syrien | 16. Juni | 2000 | 18. November | 2002 |
 | Thailand | 30. April | 1998 | 18. November | 2002 |
 | Togo | 19. Juni | 1996 | 18. November | 2002 |
@@ -895,14 +897,13 @@ Geltungsbereich der Änderung am 4. Juni 2014
 | Zypern | 20. September | 2001 | 18. November | 2002 |
 | <sup>a</sup> Die Änderung gilt nicht für Tokelau. |  |  |  |  |
 
-[^1]: AS 1998 2055; BBl 1994 V 1 Übersetzung des französischen Originaltexts.
-[^2]: AS 1998 2053
-[^3]: SR 0.120
-[^4]: SR 0.103.2
-[^5]: SR 0.103.1
-[^6]: Fassung gemäss der Änd. vom 12. Dez. 1995, in Kraft seit 18. Nov. 2002 (AS 2007 4095).
-[^7]: Art. 1 Abs. 1 des BB vom 13. Dez. 1996 (AS 1998 2053)
-[^8]: AS 2004 3877
+[^1]: AS 1998 2053
+[^2]: SR 0.120
+[^3]: SR 0.103.2
+[^4]: SR 0.103.1
+[^5]: Fassung gemäss der Änd. vom 12. Dez. 1995, in Kraft seit 18. Nov. 2002 (AS 2007 4095).
+[^6]: Art. 1 Abs. 1 des BB vom 13. Dez. 1996 (AS 1998 2053)
+[^7]: AS 2004 3877
+[^8]: AS 2007 3839
 [^9]: AS 2007 3839
-[^10]: AS 2007 3839
-[^11]: AS 2004 339 813
+[^10]: AS 2004 339 813

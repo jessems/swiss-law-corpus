@@ -4,26 +4,28 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2016-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20161025/it/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20161025-it-xml-2.xml"
+version: "2023-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20230227/it/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20230227-it-xml-4.xml"
 format: "akn"
 ---
 
 0.107
 
-Traduzione*[^1]*
+<sup></sup>RU **1998** 2055; FF **1994** V 1
+
+Traduzione
 
 Convenzione<br>sui diritti del fanciullo
 
-Conclusa a Nuova York il 20 novembre 1989<br>Approvata dall’Assemblea federale il 13 dicembre 1996[^2]<br>Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997<br>Entrata in vigore per la Svizzera il 26 marzo 1997
+Conclusa a Nuova York il 20 novembre 1989<br>Approvata dall’Assemblea federale il 13 dicembre 1996[^1]<br>Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997<br>Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 25 ottobre 2016)
+(Stato 27 febbraio 2023)
 
 *Preambolo*
 
 Gli Stati parti alla presente Convenzione
 
-Considerato che, in conformità con i principi proclamati nello Statuto delle Nazioni Unite[^3], il riconoscimento della dignità inerente a tutti i membri della famiglia umana nonché l’uguaglianza ed il carattere inalienabile dei loro diritti sono le fondamenta della libertà, della giustizia e della pace nel mondo;
+Considerato che, in conformità con i principi proclamati nello Statuto delle Nazioni Unite[^2], il riconoscimento della dignità inerente a tutti i membri della famiglia umana nonché l’uguaglianza ed il carattere inalienabile dei loro diritti sono le fondamenta della libertà, della giustizia e della pace nel mondo;
 
 Tenendo presente che i popoli delle Nazioni Unite hanno ribadito nello Statuto la loro fede nei diritti fondamentali dell’uomo e nella dignità e nel valore della persona umana ed hanno risolto di favorire il progresso sociale e di instaurare migliori condizioni di vita in una maggiore libertà;
 
@@ -37,7 +39,7 @@ Riconoscendo che il fanciullo, ai fini dello sviluppo armonioso e completo della
 
 In considerazione del fatto che occorre preparare pienamente il fanciullo ad avere una sua vita individuale nella Società, ed educarlo nello spirito degli ideali proclamati nello Statuto delle Nazioni Unite, in particolare in uno spirito di pace, di dignità, di tolleranza, di libertà, di uguaglianza e di solidarietà;
 
-Tenendo presente che la necessità di concedere una protezione speciale al fanciullo è stata enunciata nella Dichiarazione di Ginevra del 1924 sui diritti del fanciullo e nella Dichiarazione dei Diritti del Fanciullo adottata dall’Assemblea Generale il 20 novembre 1959 e riconosciuta nella Dichiarazione Universale dei Diritti dell’Uomo, nel Patto internazionale relativo ai diritti civili e politici[^4] (in particolare negli articoli 23 e 24), nel Patto internazionale relativo ai diritti economici, sociali e culturali[^5] (in particolare all’articolo 10) e negli Statuti e strumenti pertinenti delle Istituzioni specializzate e delle Organizzazioni internazionali che si preoccupano del benessere del fanciullo;
+Tenendo presente che la necessità di concedere una protezione speciale al fanciullo è stata enunciata nella Dichiarazione di Ginevra del 1924 sui diritti del fanciullo e nella Dichiarazione dei Diritti del Fanciullo adottata dall’Assemblea Generale il 20 novembre 1959 e riconosciuta nella Dichiarazione Universale dei Diritti dell’Uomo, nel Patto internazionale relativo ai diritti civili e politici[^3] (in particolare negli articoli 23 e 24), nel Patto internazionale relativo ai diritti economici, sociali e culturali[^4] (in particolare all’articolo 10) e negli Statuti e strumenti pertinenti delle Istituzioni specializzate e delle Organizzazioni internazionali che si preoccupano del benessere del fanciullo;
 
 Tenendo presente che, come indicato nella Dichiarazione dei Diritti dell’Uomo, «il fanciullo, a causa della sua mancanza di maturità fisica ed intellettuale», necessita di una protezione e di cure particolari, ivi compresa una protezione legale appropriata, sia prima che dopo la nascita;
 
@@ -393,7 +395,7 @@ Gli Stati parti si impegnano a far largamente conoscere i principi e le disposiz
 
 <sup>1.</sup> Al fine di esaminare i progressi compiuti dagli Stati parti nell’esecuzione degli obblighi da essi contratti in base alla presente Convenzione, è istituito un Comitato dei Diritti del Fanciullo che adempie alle funzioni definite in appresso.
 
-<sup>2.</sup> Il Comitato si compone di diciotto esperti di alta moralità ed in possesso di una competenza riconosciuta nel settore oggetto della presente Convenzione. I suoi membri sono eletti dagli Stati parti tra i loro cittadini e partecipano a titolo personale, secondo il criterio di un’equa ripartizione geografica ed in considerazione dei principali ordinamenti giuridici.[^6]
+<sup>2.</sup> Il Comitato si compone di diciotto esperti di alta moralità ed in possesso di una competenza riconosciuta nel settore oggetto della presente Convenzione. I suoi membri sono eletti dagli Stati parti tra i loro cittadini e partecipano a titolo personale, secondo il criterio di un’equa ripartizione geografica ed in considerazione dei principali ordinamenti giuridici.[^5]
 
 <sup>3.</sup> I membri del Comitato sono eletti a scrutinio segreto su una lista di persone designate dagli Stati parti. Ciascuno Stato parte può designare un candidato tra i suoi cittadini.
 
@@ -497,7 +499,7 @@ Fatto a New York, il 20 novembre 1989.
 
 (Seguono le firme)
 
-Campo d’applicazione della Convenzione il 25 ottobre 2016
+Campo d’applicazione della Convenzione il 27 febbraio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -524,7 +526,7 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 | Bhutan | 1° agosto | 1990 | 2 settembre | 1990 |
 | Bolivia | 26 giugno | 1990 | 2 settembre | 1990 |
 | Bosnia ed Erzegovina | 1° settembre | 1993 S | 6 marzo | 1992 |
-| Botswana* | 14 marzo | 1995 A | 13 aprile | 1995 |
+| Botswana | 14 marzo | 1995 A | 13 aprile | 1995 |
 | Brasile | 24 settembre | 1990 | 24 ottobre | 1990 |
 | Brunei* | 27 dicembre | 1995 A | 26 gennaio | 1996 |
 | Bulgaria** | 3 giugno | 1991 | 3 luglio | 1991 |
@@ -555,11 +557,12 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 | Dominica | 13 marzo | 1991 | 12 aprile | 1991 |
 | Dominicana, Repubblica | 11 giugno | 1991 | 11 luglio | 1991 |
 | Ecuador | 23 marzo | 1990 | 2 settembre | 1990 |
-| Egitto* | 6 luglio | 1990 | 2 settembre | 1990 |
+| Egitto | 6 luglio | 1990 | 2 settembre | 1990 |
 | El Salvador | 10 luglio | 1990 | 2 settembre | 1990 |
 | Emirati Arabi Uniti* | 3 gennaio | 1997 A | 2 febbraio | 1997 |
 | Eritrea | 3 agosto | 1994 | 2 settembre | 1994 |
 | Estonia | 21 ottobre | 1991 A | 20 novembre | 1991 |
+| Eswatini* | 7 settembre | 1995 | 7 ottobre | 1995 |
 | Etiopia | 14 maggio | 1991 A | 13 giugno | 1991 |
 | Figi | 13 agosto | 1993 | 12 settembre | 1993 |
 | Filippine | 21 agosto | 1990 | 20 settembre | 1990 |
@@ -589,7 +592,6 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 | Iraq* | 15 giugno | 1994 A | 15 luglio | 1994 |
 | Irlanda** | 28 settembre | 1992 | 28 ottobre | 1992 |
 | Islanda* | 28 ottobre | 1992 | 27 novembre | 1992 |
-| Isole Cook* | 6 giugno | 1997 A | 6 luglio | 1997 |
 | Isole Marshall | 4 ottobre | 1993 | 3 novembre | 1993 |
 | Israele* | 3 ottobre | 1991 | 2 novembre | 1991 |
 | Italia** | 5 settembre | 1991 | 5 ottobre | 1991 |
@@ -607,7 +609,7 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 | Liechtenstein* | 22 dicembre | 1995 | 21 gennaio | 1996 |
 | Lituania | 31 gennaio | 1992 A | 1° marzo | 1992 |
 | Lussemburgo* | 7 marzo | 1994 | 6 aprile | 1994 |
-| Macedonia | 2 dicembre | 1993 S | 17 novembre | 1991 |
+| Macedonia del Nord | 2 dicembre | 1993 S | 17 novembre | 1991 |
 | Madagascar | 19 marzo | 1991 | 18 aprile | 1991 |
 | Malawi | 2 gennaio | 1991 A | 1° febbraio | 1991 |
 | Malaysia* | 17 febbraio | 1995 A | 19 marzo | 1995 |
@@ -631,14 +633,15 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 | Nicaragua | 5 ottobre | 1990 | 4 novembre | 1990 |
 | Niger | 30 settembre | 1990 | 30 ottobre | 1990 |
 | Nigeria | 19 aprile | 1991 | 19 maggio | 1991 |
-| Niue | 20 dicembre | 1995 A | 19 gennaio | 1996 |
 | Norvegia** | 8 gennaio | 1991 | 7 febbraio | 1991 |
 | Nuova Zelanda* | 6 aprile | 1993 | 6 maggio | 1993 |
+| Isole Cook* | 6 giugno | 1997 A | 6 luglio | 1997 |
+| Niue | 20 dicembre | 1995 A | 19 gennaio | 1996 |
 | Oman* | 9 dicembre | 1996 A | 8 gennaio | 1997 |
 | Paesi Bassi* ** | 6 febbraio | 1995 | 8 marzo | 1995 |
 | Aruba* | 18 dicembre | 2000 | 18 dicembre | 2000 |
 | Curaçao* | 17 dicembre | 1997 | 17 dicembre | 1997 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)* | 17 dicembre | 1997 | 17 dicembre | 1997 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba)* | 17 dicembre | 1997 | 17 dicembre | 1997 |
 | Sint Maarten* | 17 dicembre | 1997 | 17 dicembre | 1997 |
 | Pakistan | 12 novembre | 1990 | 12 dicembre | 1990 |
 | Palau | 4 agosto | 1995 A | 3 settembre | 1995 |
@@ -651,8 +654,10 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 | Portogallo* ** | 21 settembre | 1990 | 21 ottobre | 1990 |
 | Qatar* | 3 aprile | 1995 | 3 maggio | 1995 |
 | Regno Unito* ** | 16 dicembre | 1991 | 15 gennaio | 1992 |
+| Alderney | 4 novembre | 2020 | 4 novembre | 2020 |
 | Anguilla* | 7 settembre | 1994 | 7 settembre | 1994 |
 | Bermuda* | 7 settembre | 1994 | 7 settembre | 1994 |
+| Guernesey | 4 novembre | 2020 | 4 novembre | 2020 |
 | Isola di Man* | 7 settembre | 1994 | 7 settembre | 1994 |
 | Isole Caimane* | 7 settembre | 1994 | 7 settembre | 1994 |
 | Isole Falkland* | 7 settembre | 1994 | 7 settembre | 1994 |
@@ -661,7 +666,7 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 | Jersey | 29 aprile | 2014 | 29 aprile | 2014 |
 | Montserrat* | 7 settembre | 1994 | 7 settembre | 1994 |
 | Sant’Elena e dipendenze<br> (Ascension e Tristan da<br> Cunha)* | 7 settembre | 1994 | 7 settembre | 1994 |
-| gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn)* | 7 settembre | 1994 | 7 settembre | 1994 |
+| gruppo Pitcairn (Ducie,<br> Oeno, Henderson e Pitcairn)* | 7 settembre | 1994 | 7 settembre | 1994 |
 | Rep. Centrafricana | 23 aprile | 1992 | 23 maggio | 1992 |
 | Romania** | 28 settembre | 1990 | 28 ottobre | 1990 |
 | Ruanda | 24 gennaio | 1991 | 23 febbraio | 1991 |
@@ -691,7 +696,6 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 | Suriname | 1° marzo | 1993 | 31 marzo | 1993 |
 | Svezia** | 29 giugno | 1990 | 2 settembre | 1990 |
 | Svizzera* ** | 24 febbraio | 1997 | 26 marzo | 1997 |
-| Swaziland* | 7 settembre | 1995 | 7 ottobre | 1995 |
 | Tagikistan | 26 ottobre | 1993 A | 25 novembre | 1993 |
 | Tanzania | 10 giugno | 1991 | 10 luglio | 1991 |
 | Thailandia* | 27 marzo | 1992 A | 26 aprile | 1992 |
@@ -720,13 +724,13 @@ Campo d’applicazione della Convenzione il 25 ottobre 2016
 
 Riserve e dichiarazioni
 
-**Svizzera**[^7]
+**Svizzera**[^6]
 
 La Svizzera rinvia espressamente al dovere di ogni Stato di applicare le norme del diritto internazionale umanitario e del diritto nazionale, nella misura in cui garantiscano maggiore protezione ed assistenza al fanciullo nei conflitti armati.
 
-Articolo 5*[^8]*
+Articolo 5[^7]
 
-Articolo 7*[^9]*
+Articolo 7[^8]
 
 Articolo 10 paragrafo 1:
 
@@ -740,9 +744,9 @@ Articolo 40:
 
 È fatta salva la procedura penale minorile svizzera, la quale non garantisce né il diritto incondizionato a un’assistenza né la separazione, a livello personale e organizzativo, fra l’autorità istruttoria e l’autorità giudicante.
 
-…[^10]
+…[^9]
 
-…[^11]
+…[^10]
 
 Campo d’applicazione dell’emendamento il 4 giugno 2014
 
@@ -788,6 +792,7 @@ Campo d’applicazione dell’emendamento il 4 giugno 2014
 | Egitto | 28 dicembre | 1998 | 18 novembre | 2002 |
 | Emirati Arabi Uniti | 11 novembre | 1997 | 18 novembre | 2002 |
 | Estonia | 6 dicembre | 2000 | 18 novembre | 2002 |
+| Eswatini | 17 gennaio | 2002 | 18 novembre | 2002 |
 | Etiopia | 15 aprile | 1998 | 18 novembre | 2002 |
 | Figi | 20 agosto | 1997 | 18 novembre | 2002 |
 | Filippine | 14 gennaio | 1998 | 18 novembre | 2002 |
@@ -824,7 +829,7 @@ Campo d’applicazione dell’emendamento il 4 giugno 2014
 | Liechtenstein | 21 gennaio | 2000 | 18 novembre | 2002 |
 | Lituania | 27 marzo | 2002 | 18 novembre | 2002 |
 | Lussemburgo | 11 luglio | 2000 | 18 novembre | 2002 |
-| Macedonia | 16 ottobre | 1996 | 18 novembre | 2002 |
+| Macedonia del Nord | 16 ottobre | 1996 | 18 novembre | 2002 |
 | Malaysia | 19 agosto | 2002 | 18 novembre | 2002 |
 | Maldive | 2 novembre | 1998 | 18 novembre | 2002 |
 | Mali | 4 marzo | 1999 | 18 novembre | 2002 |
@@ -843,13 +848,13 @@ Campo d’applicazione dell’emendamento il 4 giugno 2014
 | Nicaragua | 23 gennaio | 2003 | 23 gennaio | 2003 |
 | Niger | 24 ottobre | 2001 | 18 novembre | 2002 |
 | Norvegia | 24 febbraio | 2000 | 18 novembre | 2002 |
-| Nuova Zelanda<sup>a</sup> | 16 giugno | 2000 | 18 novembre | 2002 |
+| Nuova Zelanda <sup>a</sup> | 16 giugno | 2000 | 18 novembre | 2002 |
 | Oman | 16 ottobre | 2002 | 18 novembre | 2002 |
 | Paesi Bassi <sup>a</sup> | 4 dicembre | 1996 | 18 novembre | 2002 |
 | Antille Olandesi | 4 dicembre | 1996 | 18 novembre | 2002 |
 | Aruba | 18 dicembre | 2000 | 18 novembre | 2002 |
 | Curaçao | 4 dicembre | 1996 | 18 novembre | 2002 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 4 dicembre | 1996 | 18 novembre | 2002 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 4 dicembre | 1996 | 18 novembre | 2002 |
 | Sint Maarten | 4 dicembre | 1996 | 18 novembre | 2002 |
 | Pakistan | 19 gennaio | 2000 | 18 novembre | 2002 |
 | Palau | 26 aprile | 2002 | 18 novembre | 2002 |
@@ -879,7 +884,6 @@ Campo d’applicazione dell’emendamento il 4 giugno 2014
 | Suriname | 23 maggio | 2002 | 18 novembre | 2002 |
 | Svezia | 17 ottobre | 1996 | 18 novembre | 2002 |
 | Svizzera | 2 dicembre | 1997 | 18 novembre | 2002 |
-| Swaziland | 17 gennaio | 2002 | 18 novembre | 2002 |
 | Thailandia | 30 aprile | 1998 | 18 novembre | 2002 |
 | Togo | 19 giugno | 1996 | 18 novembre | 2002 |
 | Trinidad e Tobago | 1° novembre | 1996 | 18 novembre | 2002 |
@@ -896,14 +900,13 @@ Campo d’applicazione dell’emendamento il 4 giugno 2014
 | Zimbabwe | 27 agosto | 2002 | 18 novembre | 2002 |
 | <sup>a</sup> L’emendamento non vale per il Tokelau. |  |  |  |  |
 
-[^1]: RU 1998 2055; FF 1994 V 1 Dal testo originale francese.
-[^2]: RU 1998 2053
-[^3]: RS 0.120
-[^4]: RS 0.103.2
-[^5]: RS 0.103.1
-[^6]: Nuovo testo giusta la Dec. del 12 dic. 1995, in vigore il 18 nov. 2002 (RU 2007 4095).
-[^7]: Art. 1 cpv. 1 del DF del 13 dic. 1996 (RU 1998 2053).
-[^8]: RU 2004 3877
+[^1]: RU 1998 2053
+[^2]: RS 0.120
+[^3]: RS 0.103.2
+[^4]: RS 0.103.1
+[^5]: Nuovo testo giusta la Dec. del 12 dic. 1995, in vigore il 18 nov. 2002 (RU 2007 4095).
+[^6]: Art. 1 cpv. 1 del DF del 13 dic. 1996 (RU 1998 2053).
+[^7]: RU 2004 3877
+[^8]: RU 2007 3839
 [^9]: RU 2007 3839
-[^10]: RU 2007 3839
-[^11]: RU 2004 339 813
+[^10]: RU 2004 339 813
