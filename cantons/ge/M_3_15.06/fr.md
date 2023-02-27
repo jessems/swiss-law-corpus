@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 15.06"
 title: "Règlement concernant l’estivage"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218926/fr"
+version: "2023-02-28"
+source: "https://www.lexfind.ch/tolv/226394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31672"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 3 15.06: Règlement concernant l’estivage (REstiv)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 28 février 2023
 
 Règlement concernant l’estivage
 (REstiv)
@@ -111,8 +111,8 @@ de l’alpage du bétail (notamment séquestre, retour du bétail, quarantaine, 
 cas supportés par l’autorité cantonale.
 Art. 15
 Signalement des animaux
-1 La liste des animaux franchissant la frontière avec signalement de ceux-ci doit être remise aux agents des
-douanes.(5)
+1 La liste des animaux franchissant la frontière avec signalement de ceux-ci doit être remise aux membres
+autorisés de l’Office fédéral de la douane et de la sécurité des frontières (14).
 2 Un double de cette liste doit se trouver au chalet à la disposition du vétérinaire de contrôle.
 3 A la demande de l'autorité, les données et les documents d'accompagnement relatifs à la banque de données
 sur le trafic des animaux (BDTA), les certificats TRACES, ainsi que l'attestation d'analyses négatives à la
@@ -174,7 +174,7 @@ destination.
 Art. 26
 Gale du mouton
 1 Le certificat TRACES ne peut être obtenu que sur présentation d'un certificat vétérinaire attestant que, avant
-la montée, les moutons ont été traités contre cette maladie par un bain antiparasitaire. (5)
+la montée, les moutons ont été traités contre cette maladie par un bain antiparasitaire.(5)
 2 Ce bain doit être répété au retour des animaux en plaine.
 Art. 27
 Varron
@@ -216,9 +216,9 @@ Retour en Suisse
 1 Les animaux qui rentrent en Suisse doivent être accompagnés d’une attestation délivrée par le maire faisant
 connaître si le pâturage d’où les animaux proviennent, est compris ou non, dans un périmètre infecté.
 2 Les passages en douane sont admis aux jours et aux heures fixés par l’Office fédéral de la sécurité alimentaire
-et des affaires vétérinaires(10), d’entente avec l’administration des douanes. Le vétérinaire de frontière doit être
-renseigné par les intéressés sur les jours et heures de passage des animaux; il visite ceux-ci contre remise de
-l’attestation prévue à l’alinéa 1.
+et des affaires vétérinaires(10), d’entente avec l’Office fédéral de la douane et de la sécurité des frontières (14). Le
+vétérinaire de frontière doit être renseigné par les intéressés sur les jours et heures de passage des animaux;
+il visite ceux-ci contre remise de l’attestation prévue à l’alinéa 1.
 3 Le passavant original établi par le vétérinaire de frontière est remis dans les 24 heures à l’inspecteur du bétail
 du lieu de destination ou, le cas échéant, à l’administration de l’abattoir.
 4 En fin de pacage, les troupeaux ramenés en Suisse sont accompagnés des certificats d’estivage déchargés.
@@ -245,7 +245,7 @@ d'indemnités et de subventions diverses).
 Art. 37(5) Application
 1 Le département de la sécurité, de la population et de la santé (13) est chargé de l'application du présent
 règlement.
-2 Demeurent réservées les dispositions de la loi fédérale du 1 er juillet 1966 sur les épizooties.
+2 Demeurent réservées les dispositions de la loi fédérale du 1er juillet 1966 sur les épizooties.
 Art. 38
 
 Clause abrogatoire
@@ -285,6 +285,8 @@ a. : 17, 18, 20, 28
 37/1)
 13. n.t. : rectification selon 7C/1, B 2 05 (36,
 37/1)
+14. n.t. : rectification selon 7C/1, B 2 05
+(15/1, 33/2)
 
 Date
 d'adoption
@@ -341,5 +343,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+28.02.2023
+
+28.02.2023
 
 Source SILGENEVE PUBLIC, 5
