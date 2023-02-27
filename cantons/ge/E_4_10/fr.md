@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2022-03-26"
-source: "https://www.lexfind.ch/tolv/220716/fr"
+version: "2023-02-28"
+source: "https://www.lexfind.ch/tolv/232385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédé
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 mars 2022
+Dernières modifications au 28 février 2023
 
 Loi d’application du code pénal
 suisse et d’autres lois fédérales
@@ -191,10 +191,10 @@ des conditions d’un traitement thérapeutique institutionnel (art. 64b, al. 2,
 c) s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution,
 apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64,
 alinéa 1, CP, lorsque :
-1° l’autorité d’exécution ne peut se prononcer de manière catégorique sur cette question (art. 75a, al. 1, et
-art. 90, al. 4bis, CP), ou
-2° le Tribunal d’application des peines et des mesures le requiert (art. 75a, al. 1, lettre a, et art. 90, al. 4bis,
-CP).(11)
+1° l’autorité d’exécution ne peut se prononcer de manière catégorique sur cette question (art. 75a, al. 1,
+et art. 90, al. 4bis, CP), ou
+2° le Tribunal d’application des peines et des mesures le requiert (art. 75a, al. 1, lettre a, et art. 90, al.
+4bis, CP).(11)
 2 La commission entend le condamné. Elle peut toutefois renoncer à son audition en motivant ce choix.
 3 La commission est composée :
 a) de 3 magistrats du Ministère public, désignés par le procureur général;
@@ -326,15 +326,15 @@ Chapitre II
 
 Dispositions générales de procédure
 
-Art. 10A(4) Activités de la police, des agents de la police municipale et des membres du Corps des
-gardes-frontière
+Art. 10A(4) Activités de la police, des agents de la police municipale et des membres autorisés de
+l’Office fédéral de la douane et de la sécurité des frontières(18)
 En matière de procédure pénale, sont régies par le code de procédure pénale les activités (art. 15 CPP) :
 a) de la police, au sens de la loi sur la police, du 9 septembre 2014(12);
 b) des agents de la police municipale, au sens et dans les limites de la loi sur les agents de la police
 municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20
 février 2009;
-c) des membres du Corps des gardes-frontière, dans les limites posées par un accord liant à cet effet le
-Conseil d'Etat, le Ministère public et l'administration fédérale des douanes.
+c) des membres autorisés de l’Office fédéral de la douane et de la sécurité des frontières(18), dans les limites
+posées par un accord liant à cet effet le Conseil d'Etat, le Ministère public et l’office précité (18).
 Art. 11
 Autorités administratives compétentes en matière de contraventions
 1 Le service des contraventions est compétent pour poursuivre et juger les contraventions (art. 17, al. 1, CPP).
@@ -676,8 +676,8 @@ cantonal supplétif (art. 439, al. 1, CPP).(11)
 
 Titre IV
 
-Application de la loi fédérale régissant la condition pénale des mineurs
-(DPMin)
+Application de la loi fédérale régissant la condition pénale des
+mineurs (DPMin)
 
 Art. 44
 Juge du Tribunal des mineurs
@@ -1244,6 +1244,8 @@ a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c
 16. n. : 33/3
 17. n. : 2/3, 5/2c, 5/2da, 5/2ia, 32/2, 83A;
 n.t. : 1/1h, 83
+18. n.t. : rectification selon 7C/1, B 2 05
+(10A (note), 10A/c)
 
 27.05.2011
 
@@ -1278,10 +1280,11 @@ n.t. : 1/1h, 83
 01.05.2016
 09.04.2016
 01.01.2017
-
 01.01.2018
+
 15.04.2017
 
+01.01.2018
 15.04.2017
 
 30.08.2018
@@ -1299,5 +1302,9 @@ n.t. : 1/1h, 83
 
 26.03.2022
 22.05.2021
+
+28.02.2023
+
+28.02.2023
 
 Source SILGENEVE PUBLIC, 18
