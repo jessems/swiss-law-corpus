@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2022-11-15"
-source: "https://www.lexfind.ch/tolv/222743/fr"
+version: "2023-02-28"
+source: "https://www.lexfind.ch/tolv/226397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE H 1 05: Loi d’application de la législation fédérale sur la circulatio
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 novembre 2022
+Dernières modifications au 28 février 2023
 
 Loi d’application de la législation
 fédérale sur la circulation
@@ -211,8 +211,9 @@ marquage TAXI, lorsqu’ils transportent effectivement une ou plusieurs personne
 souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale.
 2 Le département fixe les conditions d’octroi de la concession et sa durée.
 Art. 8B(28) Véhicules de police
-Les véhicules sérigraphiés de la police cantonale, des polices municipales, du corps des gardes-frontière et de
-la police des transports sont autorisés à utiliser les voies réservées aux bus.
+Les véhicules sérigraphiés de la police cantonale, des polices municipales, de l’Office fédéral de la douane et
+de la sécurité des frontières(45) et de la police des transports sont autorisés à utiliser les voies réservées aux
+bus.
 Art. 8C(28) Véhicules des services du feu
 Les véhicules des services du feu (pompiers) sont autorisés à utiliser les voies réservées aux bus.
 Art. 8D(42) Véhicules du service d’ambulances
@@ -257,13 +258,14 @@ impliquées dans un accident, notamment les tests préliminaires, l’usage de l
 des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
 a) le Ministère public;
 b) tout policier(37).
-2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver
-la compétence pour ordonner les mesures précitées à des policiers (37) titulaires d’un grade ou d’une fonction
-déterminés.
+
 Source SILGENEVE PUBLIC, 4
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver
 
+la compétence pour ordonner les mesures précitées à des policiers (37) titulaires d’un grade ou d’une fonction
+déterminés.
 Art. 11(36) Enlèvement, saisie et mise en fourrière
 Sont enlevés, saisis ou mis en fourrière :
 a) les véhicules sans moteur devant être munis de plaques de contrôle et qui en sont dépourvus stationnés
@@ -324,13 +326,16 @@ Section 1(41)
 
 Conseil des déplacements
 
-Art. 13(41) Composition
-Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière
-équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en désigne le président.
-Art. 14(41) Rôle
+Art. 13(41)
+
+Composition
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière
+équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en désigne le président.
+Art. 14(41) Rôle
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un
 avis à la demande du département ou formule des propositions sur les questions importantes intéressant le
 domaine de la circulation.
@@ -393,14 +398,16 @@ Conseil d'Etat sont transmis d'office à la commission cantonale de recours en m
 Toutefois, le Conseil d'Etat reste saisi si toutes les parties en font la demande et que la cause est en état d'être
 jugée; l'arrêté par lequel il tranche le recours est alors sujet à recours au Tribunal administratif.
 Modifications du 21 septembre 2018
+
+Source SILGENEVE PUBLIC, 6
+
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
 2 Tout projet de réglementation locale du trafic sur réseau de quartier non structurant au sens de l’article 2A
+
 ayant déjà fait l’objet d’une enquête publique avant le 1 er janvier 2019 doit suivre la procédure relative aux voies
 publiques cantonales.(38)
 3 Pendant une période de 3 ans à compter de l’entrée en vigueur de la loi 12268, du 21 septembre 2018, le
 préavis du département tel que prévu à l’article 5, alinéa 3, revêt un caractère liant. A l’échéance de ces 3 ans,
-Source SILGENEVE PUBLIC, 6
-
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
 le Conseil d’Etat peut décider par voie de règlement et après consultation des communes, de prolonger le
 caractère liant du préavis pour une durée de 3 ans.(38)
 
@@ -453,12 +460,6 @@ du chap. II) section 3 du chap. II,
 29. n.t. : 9
 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3
 31. n. : 2/3
-32. n.t. : rectification selon 7C/1, B 2 05
-(cons., 1)
-33. n.t. : 7B/2, 7C/1
-34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3
-35. n.t. : rectification selon 216A/3a, B 1 01
-(7B/2, 7B/3)
 
 Date
 d'adoption
@@ -543,25 +544,22 @@ vigueur
 27.08.2015
 28.01.2016
 18.03.2016
-15.05.2016
 
 07.02.2015
 01.08.2015
 31.10.2015
 30.03.2016
 01.01.2017
-15.05.2016
 
-05.06.2016
-23.09.2016
-13.10.2016
-
-02.07.2016
-19.11.2016
-13.10.2016
 Source SILGENEVE PUBLIC, 7
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+32. n.t. : rectification selon 7C/1, B 2 05
+(cons., 1)
+33. n.t. : 7B/2, 7C/1
+34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3
+35. n.t. : rectification selon 216A/3a, B 1 01
+(7B/2, 7B/3)
 36. n. : 11A; n.t. : 11
 37. n.t. : rectification selon 7C/1, B 2 05
 (10/1b, 10/2, 12/1)
@@ -580,6 +578,19 @@ du chap. V >> sections 1-2 du chap. V),
 42. n. : 8G; n.t. : 8D, 8F
 43. n. : 8H
 44. n.t. : rectification selon 7C/1, B 2 05 (6B)
+45. n.t. : rectification selon 7C/1, B 2 05 (8B)
+
+15.05.2016
+
+15.05.2016
+
+05.06.2016
+23.09.2016
+13.10.2016
+
+02.07.2016
+19.11.2016
+13.10.2016
 
 24.02.2017
 15.04.2017
@@ -604,9 +615,11 @@ du chap. V >> sections 1-2 du chap. V),
 03.09.2021
 28.01.2022
 15.11.2022
+28.02.2023
 
 06.11.2021
 26.03.2022
 15.11.2022
+28.02.2023
 
 Source SILGENEVE PUBLIC, 8
