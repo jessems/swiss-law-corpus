@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218933/fr"
+version: "2023-02-28"
+source: "https://www.lexfind.ch/tolv/226395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
 
-rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
+rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des animaux (RaLPA)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 28 février 2023
 
 Règlement d'application de la loi
 fédérale sur la protection des
@@ -54,7 +54,7 @@ Art. 1
 Autorités compétentes
 Le département de la sécurité, de la population et de la santé(9) et le département du territoire(6) sont compétents
 pour l'application de la loi fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral
-de l’intérieur(2) et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires(5) relatives à la protection
+de l’intérieur(2) et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5) relatives à la protection
 des animaux, et du présent règlement.
 Art. 2
 Autorités d'exécution
@@ -73,7 +73,7 @@ matière d'expérimentation animale et d'animaux génétiquement modifiés ainsi
 qui en découlent, sous réserve des dispositions fédérales et cantonales.
 Source SILGENEVE PUBLIC, 1
 
-rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
+rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des animaux (RaLPA)
 3 Dans tous les autres cas, le service de la consommation et des affaires vétérinaires est chargé de l'exécution
 
 de la législation sur la protection des animaux, de l'octroi ou du refus des autorisations qui en découlent et de
@@ -140,7 +140,7 @@ Composition
 2 Le Conseil d'Etat désigne 7 membres :
 Source SILGENEVE PUBLIC, 2
 
-rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
+rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des animaux (RaLPA)
 a) 1 représentant de l'Université de Genève;
 b) 1 représentant des laboratoires privés;
 c) 1 spécialiste des méthodes alternatives;
@@ -206,7 +206,7 @@ de compagnie et des animaux sauvages, les refuges et les pensions d'animaux ains
 d'animaux conformément aux exigences de la loi fédérale et de l'ordonnance fédérale en vigueur.
 Source SILGENEVE PUBLIC, 3
 
-rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
+rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des animaux (RaLPA)
 2 La commission cantonale pour la protection des animaux peut contrôler les établissements mentionnés à
 
 l'article 5, alinéa 3, lettre c, conformément au planning annuel des contrôles soumis par son président à
@@ -247,7 +247,7 @@ fédérale sont également soumis à émolument.
 Art. 12(4) Assistance des agents publics
 Dans l'exécution de sa tâche, le service de la consommation et des affaires vétérinaires peut se faire assister
 de la police cantonale, des agents de la police municipale et des agents de l’office cantonal de l'agriculture et
-de la nature(7) ainsi que des préposés de l'administration fédérale des douanes.
+de la nature(7) ainsi que des membres autorisés de l’Office fédéral de la douane et de la sécurité des frontières (10).
 Art. 13
 Constatation des infractions
 Les agents de la force publique et tout autre fonctionnaire ayant mandat de veiller à l'observation de la législation
@@ -270,10 +270,9 @@ Les décisions prises en application de la législation sur la protection des an
 Art. 17
 
 Communication
-
 Source SILGENEVE PUBLIC, 4
 
-rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des ...
+rsGE M 3 50.02: Règlement d'application de la loi fédérale sur la protection des animaux (RaLPA)
 Les jugements pénaux et les arrêts administratifs rendus en vertu de la législation fédérale sur la protection des
 animaux doivent être communiqués au Ministère public de la Confédération, à l'Office fédéral de la sécurité
 alimentaire et des affaires vétérinaires(5) et au service de la consommation et des affaires vétérinaires.
@@ -308,6 +307,7 @@ Modifications :
 5/2a, 8/1, 8/3, 8/4, 12)
 8. n.t. : rectification selon 7C/1, B 2 05 (1)
 9. n.t. : rectification selon 7C/1, B 2 05 (1)
+10. n.t. : rectification selon 7C/1, B 2 05 (12)
 
 Date
 d'adoption
@@ -341,8 +341,10 @@ vigueur
 
 14.05.2019
 31.08.2021
+28.02.2023
 
 14.05.2019
 31.08.2021
+28.02.2023
 
 Source SILGENEVE PUBLIC, 5
