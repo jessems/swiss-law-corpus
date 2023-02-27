@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2022-11-25"
-source: "https://www.lexfind.ch/tolv/223508/de"
+version: "2023-02-28"
+source: "https://www.lexfind.ch/tolv/226399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 25. November 2022)
+vom 4. Juli 2017 (Stand 28. Februar 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -98,6 +98,8 @@ Dierikon *
 Roggliswil *
 Dagmersellen *
 Schenkon *
+Vitznau *
+Pfaffnau *
 
 4. März 2018
 9. März 2018
@@ -118,6 +120,8 @@ Schenkon *
 15. Februar 2022
 17. Februar 2022
 26. September 2021
+13. Februar 2022
+5. Juli 2022
 
 3. Juli 2018
 19. März 2019
@@ -138,6 +142,8 @@ Schenkon *
 20. September 2022
 18. Oktober 2022
 25. November 2022
+28. Februar 2023
+28. Februar 2023
 
 Nr. 736a
 
@@ -196,6 +202,10 @@ Ziff. 1 Abs. 1, Tabelle,
 "Dagmersellen"
 Ziff. 1 Abs. 1, Tabelle,
 "Schenkon"
+Ziff. 1 Abs. 1, Tabelle,
+"Vitznau"
+Ziff. 1 Abs. 1, Tabelle,
+"Pfaffnau"
 
 21.11.2017
 
@@ -358,6 +368,22 @@ G 2022-059
 eingefügt
 
 G 2022-073
+
+28.02.2023
+
+28.02.2023
+
+eingefügt
+
+G 2023-023
+
+28.02.2023
+
+28.02.2023
+
+eingefügt
+
+G 2023-024
 
 4
 
@@ -530,6 +556,22 @@ G 2022-059
 
 25.11.2022
 
+eingefügt
+
+G 2022-073
+
+28.02.2023
+
+28.02.2023
+
+eingefügt
+
+G 2023-023
+
+28.02.2023
+
+28.02.2023
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -570,6 +612,10 @@ Ziff. 1 Abs. 1, Tabelle,
 "Dagmersellen"
 Ziff. 1 Abs. 1, Tabelle,
 "Schenkon"
+Ziff. 1 Abs. 1, Tabelle,
+"Vitznau"
+Ziff. 1 Abs. 1, Tabelle,
+"Pfaffnau"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -577,4 +623,4 @@ G 2017-103
 
 eingefügt
 
-G 2022-073
+G 2023-024
