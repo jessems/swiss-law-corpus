@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.2"
 title: "Direktionsverordnung über die Jagdprüfung"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/100378/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19582"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Jagdprüfung (JDV)
-vom 18.05.2004 (Stand 01.10.2018)
+vom 18.05.2004 (Stand 01.03.2023)
 
 Die Volkswirtschaftsdirektion des Kantons Bern,
 gestützt auf Artikel 34 Absatz 3 des Gesetzes vom 25. März 2002 über Jagd
@@ -43,14 +43,13 @@ Das Jagdinspektorat anerkennt geeignete Institutionen, welche den Kandidatinnen 
 nach Absatz 1 Buchstaben a und b anbieten.
 3
 
-1)
-
 Es führt eine Liste der anerkannten Institutionen.
 
 BSG 922.11
 BSG 922.111
 * Änderungstabellen am Schluss des Erlasses
 04-040
+1)
 2)
 
 922.111.2
@@ -73,19 +72,18 @@ Prüfungsgebühren
 Die Prüfungsgebühr beträgt 350 Franken und wird vom Jagdinspektorat in
 Rechung gestellt. Zusätzlich wird an der praktischen Prüfung ein Standgeld
 von 100 Franken erhoben. *
-2
-
 Für Wiederholungen beträgt die Prüfungsgebühr 100 Franken je Prüfungsteil.
 Zusätzlich wird bei der Wiederholung der praktischen Prüfung ein Standgeld
 von 100 Franken erhoben. *
+2
 
 2 Jagdprüfungskommission
 Art. 4
 Wahl der Kommission
 1
-Die Volkswirtschaftsdirektion wählt für eine Amtsdauer von vier Jahren eine
-Jagdprüfungskommission. Ersatzwahlen werden für den Rest der Amtsdauer
-vorgenommen.
+Die Wirtschafts-, Energie- und Umweltdirektion wählt für eine Amtsdauer von
+vier Jahren eine Jagdprüfungskommission. Ersatzwahlen werden für den Rest
+der Amtsdauer vorgenommen. *
 Art. 5
 Aufgaben
 1
@@ -110,15 +108,16 @@ und für jeden halben Prüfungstag ein Taggeld von 60 Franken.
 
 922.111.2
 
-2
-
 Die übrigen Spesen, Taggelder und Entschädigungen richten sich nach der
 Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen
 der Mitglieder staatlicher Kommissionen1).
+2
+
 3
 
 Die Präsidentin oder der Präsident der Jagdprüfungskommission bezieht eine
-jährliche Pauschalentschädigung, deren Höhe von der Volkswirtschaftsdirektion im Einvernehmen mit der Finanzdirektion festgelegt wird.
+jährliche Pauschalentschädigung, deren Höhe von der Wirtschafts-, Energieund Umweltdirektion im Einvernehmen mit der Finanzdirektion festgelegt
+wird. *
 
 3 Prüfung
 Art. 8
@@ -126,10 +125,10 @@ Prüfungsziel
 1
 Mit der Jagdprüfung soll festgestellt werden, ob die Kandidatin oder der Kandidat durch persönliche Erfahrung, gezielte jagdliche Ausbildung und Studium
 der Fachliteratur über die erforderliche jagdliche Eignung verfügt.
-2
-
 Die bestandene Jagdprüfung berechtigt zum Erwerb einer Jagdbewilligung im
 Kanton Bern.
+2
+
 Art. 9
 Prüfungsfächer
 1
@@ -173,10 +172,10 @@ Waffen und die Mindestanforderungen des Prüfungsschiessens fest.
 2
 
 Anhang 2 dieser Verordnung legt das Programm des Fachs Schätzen von Distanzen fest. *
-3
-
 Der sichere Umgang mit der Waffe wird im Rahmen des Prüfungsschiessens
 geprüft. *
+3
+
 4
 
 Das Prüfungsschiessen und das Schätzen von Distanzen können am gleichen Tag je einmal wiederholt werden. *
@@ -191,11 +190,11 @@ Ausschluss von der Prüfung
 Bei ungebührlichem oder unredlichem Verhalten, insbesondere bei Verwendung unerlaubter Hilfsmittel kann die Präsidentin oder der Präsident der Jagdprüfungskommission oder ihre oder seine Stellvertretung die fehlbare Kandidatin oder den fehlbaren Kandidaten von der Prüfung ausschliessen. Die Prüfung
 gilt in diesem Fall als nicht bestanden und kann nicht nach Artikel 11 Absatz 4
 wiederholt werden. *
-2
-
 Wer an der praktischen Prüfung gegen die Sicherheitsbestimmungen gemäss
 Anhang 1 verstösst, wird von der Prüfungsexpertin oder vom Prüfungsexperten, die oder der für den entsprechenden Posten verantwortlich ist, unverzüglich von der Prüfung ausgeschlossen. Die Prüfung gilt in diesem Fall als nicht
 bestanden und kann nicht nach Artikel 11 Absatz 4 wiederholt werden. *
+2
+
 3
 
 In besonders schweren Fällen kann die Jagdprüfungskommission die fehlbare
@@ -205,7 +204,6 @@ Art. 14
 Prüfungsnoten
 1
 Für alle Noten gilt folgende Skala:
-
 6 = sehr gut
 
 3 = ungenügend
@@ -216,9 +214,9 @@ Für alle Noten gilt folgende Skala:
 
 5
 
-922.111.2
-
 4 = genügend
+
+922.111.2
 
 1 = sehr schwach
 
@@ -237,12 +235,9 @@ kein Fach mit der Note 1 oder höchstens ein Fach mit der Note 2 bewertet
 wurde.
 2
 Die praktische Prüfung gilt als bestanden, wenn
-a*
+a * die Anforderungen im Fach Schätzen von Distanzen und
 b
-
-die Anforderungen im Fach Schätzen von Distanzen und
 die Schiessanforderungen nach Anhang 1 dieser Verordnung erfüllt wurden.
-
 Art. 16
 Prüfungswiederholung
 1
@@ -251,9 +246,9 @@ Die theoretische Prüfung kann nur einmal pro Jahr abgelegt werden. *
 
 Abgesehen von der Wiederholungsmöglichkeit nach Artikel 11 Absatz 4 kann
 auch die praktische Prüfung nur einmal pro Jahr abgelegt werden. *
+In den Folgejahren wird eine vollständig bestandene theoretische oder praktische Prüfung angerechnet. *
 3
 
-In den Folgejahren wird eine vollständig bestandene theoretische oder praktische Prüfung angerechnet. *
 Art. 17
 Prüfungsergebnis
 1
@@ -295,10 +290,10 @@ Kandidatinnen und Kandidaten, die sich für die Prüfung 2005 angemeldet haben, 
 15. Januar 2005 eine Bescheinigung über 100 seit dem Jahr 2002 geleistete
 Hegestunden einreichen. Der Nachweis über den Besuch der Ausbildungstage
 gemäss Artikel 1 Absatz 1 Buchstabe b entfällt.
-3
-
 Kandidatinnen und Kandidaten, die sich für die Prüfung 2006 angemeldet haben, werden zur Prüfung zugelassen, wenn sie dem Jagdinspektorat bis zum
 15. Januar 2006 eine Bescheinigung im Sinne von Artikel 2 Absatz 1 einreichen.
+3
+
 Art. 21
 Prüfungswiederholung
 1
@@ -391,7 +386,7 @@ den einzelnen Posten sind die Waffen entladen zu tragen. Bei Repetierern ist
 der Verschluss offen und Kipplaufgewehre sind gebrochen. Mit der geladenen
 Waffe darf die Schiessposition nicht verlassen werden. Schüsse dürfen nur gezielt auf das vorgesehene Ziel abgegeben werden. Nach dem letzten Posten
 sowie nach dem Schrotschiessen ist eine Entladekontrolle durchzuführen. Die
-Expertin oder der Experte vor Ort überwacht die Einhaltung der Sicherheitsbe stimmungen und verfügt bei einem Verstoss den Prüfungsausschluss gemäss
+Expertin oder der Experte vor Ort überwacht die Einhaltung der Sicherheitsbestimmungen und verfügt bei einem Verstoss den Prüfungsausschluss gemäss
 Artikel 13 Absatz 3.
 Art. A1-4
 1
@@ -434,19 +429,18 @@ T1 Übergangsbestimmungen der Änderung vom 28. Dezember
 Art. T1-1
 1
 In den Prüfungsjahren 2010 und 2011 werden sowohl der Ausbildungstag
-«Pirschgang mit jagdlichem Schiessen» als auch der Ausbildungstag «Schiesssicherheitskurs» als Ausbildungsmodul anerkannt.
-2
-
+«Pirschgang mit jagdlichem Schiessen» als auch der Ausbildungstag
+«Schiesssicherheitskurs» als Ausbildungsmodul anerkannt.
 Im Prüfungsjahr 2010 können bei der Prüfung der Waffenhandhabung sowohl
 das Kugelgewehr «Mauser 98» als auch das Kugelgewehr «Strasser-Repetierer» eingesetzt werden.
+2
 
 T2 Übergangsbestimmungen der Änderung vom 21. August 2018 *
 Art. T2-1 *
 1
 Kandidatinnen und Kandidaten, welche die Ausbildung für die Jagdprüfung
 vor dem 1. Oktober 2018 begonnen haben, werden auch ohne den Ausweis
-über den Besuch des Ausbildungsmoduls zum Thema Wildbrethygiene gemäss
-Artikel 1 Absatz 1 Buchstabe b zur Prüfung zugelassen.
+über den Besuch des Ausbildungsmoduls zum Thema Wildbrethygiene gemäss Artikel 1 Absatz 1 Buchstabe b zur Prüfung zugelassen.
 
 Bern, 18. Mai 2004
 
@@ -481,6 +475,8 @@ Beschluss
 21.08.2018
 21.08.2018
 21.08.2018
+29.08.2022
+29.08.2022
 
 Inkrafttreten
 01.08.2004
@@ -506,6 +502,8 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.10.2018
+01.03.2023
+01.03.2023
 
 Element
 Erlass
@@ -531,6 +529,8 @@ Art. 1 Abs. 1, b
 Art. 2 Abs. 1
 Titel T2
 Art. T2-1
+Art. 4 Abs. 1
+Art. 7 Abs. 3
 
 Änderung
 Erstfassung
@@ -556,6 +556,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 04-040
@@ -563,6 +565,8 @@ BAG-Fundstelle
 18-057
 18-057
 18-057
+22-092
+22-092
 
 11
 
@@ -576,6 +580,8 @@ Art. 1 Abs. 1, b
 Art. 2 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 2
+Art. 4 Abs. 1
+Art. 7 Abs. 3
 Art. 9 Abs. 1, b, 1.
 Art. 9 Abs. 1, b, 3.
 Art. 11 Abs. 2
@@ -601,6 +607,8 @@ Beschluss
 21.08.2018
 25.10.2006
 25.10.2006
+29.08.2022
+29.08.2022
 08.06.2016
 08.06.2016
 08.06.2016
@@ -626,6 +634,8 @@ Inkrafttreten
 01.10.2018
 01.02.2007
 01.02.2007
+01.03.2023
+01.03.2023
 01.05.2017
 01.05.2017
 01.05.2017
@@ -646,6 +656,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -673,5 +685,7 @@ BAG-Fundstelle
 04-040
 18-057
 18-057
+22-092
+22-092
 18-057
 18-057

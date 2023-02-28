@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.2"
 title: "Direktionsverordnung über die Jagdprüfung"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/100378/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226443/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19582"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur l'examen de chasse (ODEC)
-du 18.05.2004 (état au 01.10.2018)
+du 18.05.2004 (état au 01.03.2023)
 
 La Direction de l’économie publique du canton de Berne,
 vu l’article 34, alinéa 3 de la loi du 25 mars 2002 sur la chasse et la protection
@@ -48,14 +48,13 @@ candidats et candidates des filières de formation leur permettant de réunir le
 conditions prévues par l’alinéa 1, lettres a et b.
 3
 
-1)
-
 Elle tient une liste des institutions reconnues.
 
 RSB 922.11
 RSB 922.111
 * Tableaux des modifications à la fin du document
 04-040
+1)
 2)
 
 922.111.2
@@ -79,17 +78,18 @@ Emoluments d’examen
 L’émolument d’examen est de 350 francs et est facturé par l’Inspection de la
 chasse. Une taxe de stand de 100 francs est de plus perçue lors de l’examen
 pratique. *
-2
-
 En cas de répétitions, l’émolument d’examen est de 100 francs par partie
 d’examen. Une taxe de stand de 100 francs est de plus perçue lors de la répé tition de l’examen pratique. *
+2
 
 2 Commission d’examen de chasse
 Art. 4
 Nomination de la commission
 1
-La Direction de l’économie publique nomme une commission d’examen de
-chasse pour une période de fonction de quatre ans. Les nominations de remplacement sont valables pour le reste de la période de fonction.
+La Direction de l’économie, de l'énergie et de l'environnement nomme une
+commission d’examen de chasse pour une période de fonction de quatre ans.
+Les nominations de remplacement sont valables pour le reste de la période de
+fonction. *
 Art. 5
 Tâches
 1
@@ -119,11 +119,11 @@ par demi-jour d’examen.
 Les autres indemnités sont versées conformément à l’ordonnance du 2 juillet
 1980 concernant les indemnités journalières et de déplacement des membres
 des commissions cantonales.1)
-3
-
 Le président ou la présidente de la commission d’examen de chasse reçoit
 une indemnité forfaitaire annuelle dont le montant est fixé par la Direction de
-l’économie publique, d’entente avec la Direction des finances.
+l’économie, de l'énergie et de l'environnement, d’entente avec la Direction des
+finances. *
+3
 
 3 Examen
 Art. 8
@@ -193,12 +193,12 @@ Exclusion de l’examen
 En cas de comportement inconvenant ou déloyal, notamment en cas d’utilisation de moyens illicites, le président ou la présidente de la commission d’examen de chasse ou son suppléant ou sa suppléante peut exclure de l’examen le
 candidat ou la candidate coupable. L’examen est dans ce cas considéré
 comme non réussi et ne peut être répété au sens de l’article 11, alinéa 4. *
-2
-
 Durant l’examen pratique, l’expert ou l’experte responsable du poste concerné exclut immédiatement tout candidat ou toute candidate qui contrevient aux
 dispositions relatives à la sécurité inscrites à l’annexe 1. Dans ce cas, l’examen
 est considéré comme non réussi et ne peut être répété au sens de l’article 11,
 alinéa 4. *
+2
+
 3
 
 Dans des cas particulièrement graves, la commission d’examen de chasse
@@ -207,7 +207,6 @@ Art. 14
 Notes d’examen
 1
 Le barème ci-après s’applique à toutes les notes:
-
 6 = très bien
 
 3 = insuffisant
@@ -241,12 +240,9 @@ le candidat ou la candidate ne s’est pas vu attribuer la note 1 dans une
 branche ou n’a pas obtenu plus d’une fois la note 2.
 2
 L’examen pratique est réputé réussi lorsque le candidat ou la candidate a satisfait aux exigences posées
-a*
+a * pour la branche « estimation des distances » et
 b
-
-pour la branche « estimation des distances » et
 pour le tir figurant dans l’annexe 1 de la présente ordonnance.
-
 Art. 16
 Répétition de l’examen
 1
@@ -254,10 +250,10 @@ L’examen théorique ne peut être passé qu’une fois par an. *
 2
 
 L’examen pratique ne peut également être passé qu’une fois par an. La répétition du tir d’examen au sens de l’article 11, alinéa 4 est réservée. *
-3
-
 Un examen théorique ou pratique entièrement réussi sera pris en compte les
 années suivantes. *
+3
+
 Art. 17
 Résultat de l’examen
 1
@@ -277,9 +273,9 @@ que le lieu et la date de l’examen.
 
 6
 
+Le certificat d’examen de chasse doit être signé par le président ou la présidente de la commission de chasse ainsi que par un autre membre.
 2
 
-Le certificat d’examen de chasse doit être signé par le président ou la présidente de la commission de chasse ainsi que par un autre membre.
 3
 
 Il a une validité illimitée.
@@ -297,12 +293,12 @@ Les candidats et les candidates qui se sont inscrits selon l’ancien droit pour
 l’examen en 2005 ou 2006 sont réputés inscrits pour cet examen s’ils se sont
 acquittés de l’émolument d’examen prévu par l’ancien droit. Ils paient en plus
 un émolument de stand de 100 francs lors de l’examen pratique.
-2
-
 Les candidats et les candidates qui se sont inscrits pour l’examen en 2005
 seront admis à l’examen s’ils présentent à l’Inspection de la chasse, jusqu’au
 15 janvier 2005, une attestation certifiant qu’ils ont accompli 100 heures au service de la protection de la faune sauvage depuis 2002. Il n’est pas nécessaire
 d’apporter la preuve qu’ils ont suivi les journées d’instruction au sens de l’article 1, alinéa 1, lettre b.
+2
+
 3
 
 Les candidats et les candidates qui se sont inscrits pour l’examen en 2006
@@ -314,10 +310,10 @@ Répétition de l’examen
 Les personnes qui n’ont pas réussi l’examen de chasse selon l’ancien droit
 doivent remplir les conditions selon l’article 1 pour pouvoir s’inscrire à l’examen
 à partir du 1er août 2004.
-2
-
 Les délais d’interdiction d’inscription à l’examen de chasse selon l’ancien droit
 ne doivent plus être observés.
+2
+
 Art. 22
 Abrogation de règlements
 1
@@ -401,7 +397,7 @@ coup de feu d’essai n’est autorisé.
 
 Art. A1-3 3. Dispositions de sécurité
 1
-Un contrôle des canons et de la sûreté doit toujours être effectué en toute vi sibilité juste avant de charger l’arme au premier poste et avant de procéder à
+Un contrôle des canons et de la sûreté doit toujours être effectué en toute visibilité juste avant de charger l’arme au premier poste et avant de procéder à
 un tir à grenaille. Les armes doivent être déchargées avant d’être transportées
 d’un poste à l’autre. Pour les armes à répétition, la culasse doit être ouverte et
 les armes à canon basculant doivent être ouvertes (cassées). Il est interdit de
@@ -453,11 +449,10 @@ Art. T1-1
 1
 Durant les années d'examen 2010 et 2011, les journées de formation «parcours de chasse avec tir» et «tir et sécurité» sont reconnues comme modules
 de formation.
-2
-
 Durant l'année d'examen 2010, on peut utiliser la carabine à balle «Mauser
 98» ou la carabine à répétition «Strasser» pour l'examen du maniement des
 armes.
+2
 
 T2 Dispositions transitoires de la modification du 21 août 2018 *
 Art. T2-1 *
@@ -499,6 +494,8 @@ Décision
 21.08.2018
 21.08.2018
 21.08.2018
+29.08.2022
+29.08.2022
 
 Entrée en vigueur
 01.08.2004
@@ -524,6 +521,8 @@ Entrée en vigueur
 01.10.2018
 01.10.2018
 01.10.2018
+01.03.2023
+01.03.2023
 
 Elément
 
@@ -554,6 +553,8 @@ Art. 1 al. 1, b
 Art. 2 al. 1
 Titre T2
 Art. T2-1
+Art. 4 al. 1
+Art. 7 al. 3
 
 première version
 modifié
@@ -578,12 +579,16 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 
 04-040
 18-057
 18-057
 18-057
 18-057
+22-092
+22-092
 
 11
 
@@ -600,6 +605,8 @@ Art. 1 al. 1, b
 Art. 2 al. 1
 Art. 3 al. 1
 Art. 3 al. 2
+Art. 4 al. 1
+Art. 7 al. 3
 Art. 9 al. 1, b, 1.
 Art. 9 al. 1, b, 3.
 Art. 11 al. 2
@@ -624,6 +631,8 @@ Art. T2-1
 21.08.2018
 25.10.2006
 25.10.2006
+29.08.2022
+29.08.2022
 08.06.2016
 08.06.2016
 08.06.2016
@@ -649,6 +658,8 @@ Entrée en vigueur
 01.10.2018
 01.02.2007
 01.02.2007
+01.03.2023
+01.03.2023
 01.05.2017
 01.05.2017
 01.05.2017
@@ -678,6 +689,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -698,5 +711,7 @@ introduit
 04-040
 18-057
 18-057
+22-092
+22-092
 18-057
 18-057
