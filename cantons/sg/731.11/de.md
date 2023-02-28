@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.11"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208994/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14688"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Planungs- und Baugesetz
-vom 27. Juni 2017 (Stand 1. Oktober 2021)
+vom 27. Juni 2017 (Stand 1. März 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -199,8 +199,7 @@ SR 702.1.
 Art. 14
 
 Kostenbeteiligung der politischen Gemeinde an der Sicherung und
-Untersuchung von archäologischen Denkmälern (Art. 125 Abs. 3
-PBG)
+Untersuchung von archäologischen Denkmälern (Art. 125 Abs. 3 PBG)
 
 Als grössere Bauvorhaben gelten solche mit Baukosten von wenigstens 2 Mio.
 Franken.
@@ -372,11 +371,34 @@ Plänen vor der Ausführung und lässt die Abweichungen bewilligen.
 6
 
 731.11
+4. Rechtsmittel*
+Art. 25*
+
+(4.4.)
+
+Rekurs und Beschwerde bei Entscheiden zur Beseitigung oder Beeinträchtigung von Schutzobjekten von nationaler oder kantonaler Bedeutung (Art. 157a PBG)
+
+Das Amt für Kultur ist zuständige Stelle für die Erhebung von Rekursen gegen
+Entscheide der politischen Gemeinden zur Beseitigung oder Beeinträchtigung von
+Schutzobjekten von nationaler oder kantonaler Bedeutung nach Art. 122 Abs. 3
+PBG und die Erhebung von Beschwerden gegen diesbezügliche Entscheide des zuständigen Departementes.
+1
+
+7
+
+731.11
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
 Art. 3
+Art. 3, Abs. 2
+Art. 5, Abs. 1
+Art. 20, Abs. 2
+Art. 21, Abs. 1
+Art. 24, Abs. 2
+Gliederungstitel 4.4.
+Art. 25
 
 Änderungstyp
 Grunderlass
@@ -386,12 +408,8 @@ geändert
 geändert
 geändert
 geändert
-
-Art. 3, Abs. 2
-Art. 5, Abs. 1
-Art. 20, Abs. 2
-Art. 21, Abs. 1
-Art. 24, Abs. 2
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2017-050
@@ -408,18 +426,24 @@ Erlassdatum Vollzugsbeginn
 2021-066
 2021-066
 2021-066
+2022-075
+2022-075
 
 03.07.2018
 29.06.2021
 29.06.2021
 29.06.2021
 29.06.2021
+13.12.2022
+13.12.2022
 
 01.07.2018
 01.10.2021
 01.10.2021
 01.10.2021
 01.10.2021
+01.03.2023
+01.03.2023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
@@ -434,18 +458,26 @@ Art. 3
 29.06.2021
 29.06.2021
 29.06.2021
+13.12.2022
+13.12.2022
+
+8
 
 01.07.2018
 01.10.2021
 01.10.2021
 01.10.2021
 01.10.2021
+01.03.2023
+01.03.2023
 
 Art. 3, Abs. 2
 Art. 5, Abs. 1
 Art. 20, Abs. 2
 Art. 21, Abs. 1
 Art. 24, Abs. 2
+Gliederungstitel 4.4.
+Art. 25
 
 Änderungstyp
 Grunderlass
@@ -455,6 +487,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2017-050
@@ -464,8 +498,8 @@ nGS-Fundstelle
 2021-066
 2021-066
 2021-066
-
-7
+2022-075
+2022-075
 
 731.11
 Anhang 1
