@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.10"
 title: "Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223726/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23713"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Zürich besteht aufgrund des Wortes Gottes, das im Evangelium von
 Jesus Christus Gestalt gefunden hat.
 2 Sie führt die von Huldrych Zwingli und Heinrich Bullinger begonnene Reformation weiter.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 1
 
@@ -116,14 +116,14 @@ der Welt.
 a. Grundsatz
 2 Sie unterhält Beziehungen zu anderen reformierten Kirchen.
 3 Sie setzt sich für den Zusammenhalt des schweizerischen Protestantismus ein.
-Art. 10 Die Landeskirche ist Mitglied des Schweizerischen Evan- b. Schweizerischer
-gelischen Kirchenbundes SEK.
+Art. 10 Die Landeskirche ist Mitglied der Evangelisch-reformier- b. Evangelischreformierte
+ten Kirche Schweiz EKS34.
 
-Evangelischer
-Kirchenbund
+Kirche Schweiz
+EKS34
 
-Art. 11 Die Landeskirche ist durch den Schweizerischen Evange- c. In Europa
-lischen Kirchenbund verbunden mit der Gemeinschaft Evangelischer und weltweit
+Art. 11 Die Landeskirche ist durch die Evangelisch-reformierte c. In Europa
+Kirche Schweiz EKS34 verbunden mit der Gemeinschaft Evangelischer und weltweit
 Kirchen in Europa GEKE, der Konferenz Europäischer Kirchen KEK,
 dem Reformierten Weltbund RWB und dem Ökumenischen Rat der
 Kirchen ÖRK.
@@ -141,10 +141,10 @@ weltweiten
 2 Sie arbeitet mit den schweizerischen Missionswerken zusammen,
 Bezug
 namentlich mit mission 21.
-3 Sie unterstützt insbesondere das Hilfswerk der Evangelischen
-Kirchen Schweiz HEKS sowie Brot für alle BFA als Werke des Schweizerischen Evangelischen Kirchenbundes.
+3 Sie unterstützt insbesondere das Hilfswerk der Evangelischen Kirchen Schweiz HEKS als Werk der Evangelisch-reformierten Kirche
+Schweiz.34
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 3
 
@@ -248,7 +248,7 @@ Information und den Datenschutz8 besteht oder wenn eine besondere
 Vorschrift dies vorsieht.26
 2 Diese Verpflichtung bleibt nach Beendigung des Amts- und Dienstverhältnisses sowie der freiwilligen Mitarbeit bestehen.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 5
 
@@ -270,7 +270,8 @@ des Amtsgeheimnisses befugt, untereinander Informationen, Personendaten und beso
 a. den weiteren kantonalen kirchlichen Körperschaften sowie ihren
 Kirchgemeinden und Pfarrämtern,
 b. dem Kanton, den politischen Gemeinden und den Schulgemeinden,
-c. den Mitgliedskirchen des Schweizerischen Evangelischen Kirchenbundes sowie ihren Kirchgemeinden und Pfarrämtern.
+c. den Mitgliedskirchen der Evangelisch-reformierten Kirche Schweiz
+EKS34 sowie ihren Kirchgemeinden und Pfarrämtern.
 4 Der Kirchenrat regelt die Einzelheiten in einer Verordnung. Er
 kann diese gemeinsam mit den weiteren kantonalen kirchlichen Körperschaften erlassen.
 
@@ -335,7 +336,7 @@ Art. 28 Der Kirchenrat fördert Bestrebungen zur Gewinnung Gewinnung
 von Mitgliedern
 von Mitgliedern der Landeskirche.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 7
 
@@ -422,7 +423,7 @@ gliedern
 Gestaltung des Gottesdienstes ab.
 3 Sie beziehen bei der Gestaltung von Gottesdiensten nach Möglichkeit Gemeindeglieder mit ein.
 4 Pfarrerinnen und Pfarrer tragen in der Regel den Talar.
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 9
 
@@ -524,7 +525,7 @@ gefeiert.
 Sie feiert im Abendmahl die Gemeinschaft mit Jesus Christus und
 erfährt die Kraft der Versöhnung mit Gott und untereinander.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 11
 
@@ -607,20 +608,20 @@ am Leben der Kirche ein.
 b. Kirchliche Trauung
 Art. 57 1 Die kirchliche Trauung ist ein Gottesdienst.
 Bedeutung
-2 In diesem bekräftigt das Brautpaar vor Gott und der Gemeinde
-sein Ja zueinander und bittet um den Segen Gottes.
+2 In diesem bekräftigt das Ehepaar vor Gott und der Gemeinde sein
+Ja zueinander und bittet um den Segen Gottes.34
 3 Der kirchlichen Trauung geht die zivile Eheschliessung voraus.
 Art. 58 1 Mitglieder der Landeskirche sind berechtigt, sich durch Anrecht
 eine Pfarrerin oder einen Pfarrer der Landeskirche trauen zu lassen.
-2 Pfarrerinnen und Pfarrer einer Kirchgemeinde sind zur Übernahme einer Trauung verpflichtet, wenn die Braut oder der Bräutigam
-Mitglied dieser Kirchgemeinde ist und die gottesdienstliche Feier dort
-oder in der näheren Umgebung stattfindet. In allen anderen Fällen
-übernehmen sie Trauungen im Rahmen ihrer Möglichkeiten oder sind
-behilflich bei der Suche einer Vertretung.
+2 Pfarrerinnen und Pfarrer einer Kirchgemeinde sind zur Übernahme
+einer Trauung verpflichtet, wenn ein Teil des Ehepaares Mitglied dieser Kirchgemeinde ist und die gottesdienstliche Feier dort oder in der
+näheren Umgebung stattfindet. In allen anderen Fällen übernehmen
+sie Trauungen im Rahmen ihrer Möglichkeiten oder sind behilflich bei
+der Suche einer Vertretung.34
 3 Pfarrerinnen und Pfarrer, die auswärts eine Trauung übernehmen,
 verständigen sich im Voraus mit dem Pfarramt am Ort der Trauung.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 13
 
@@ -630,8 +631,8 @@ Ort
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 Art. 59 1 Die Trauung findet in einer Kirche statt. Die Pfarrerin
-oder der Pfarrer kann die Trauung auf Anfrage des Brautpaares an
-einem anderen Ort durchführen.26
+oder der Pfarrer kann die Trauung auf Anfrage des Ehepaares an einem
+anderen Ort durchführen.34
 2 Bei der Wahl eines anderen Ortes ist der Bedeutung und der
 Würde des Gottesdienstes Rechnung zu tragen.
 c. Kirchliche Abdankung
@@ -708,7 +709,7 @@ den Pfarrerinnen und Pfarrern.
 4 Der Kirchenrat setzt sich für den Zugang der Kirchgemeinden zu
 fachlichem diakonischem Handeln ein.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 15
 
@@ -717,21 +718,18 @@ Orte
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
-Art. 67 1 Die Kirchgemeinden verantworten das diakonische Handeln am Ort und in übergemeindlicher Zusammenarbeit. Sie richten
+Art. 6734 1 Die Kirchgemeinden verantworten das diakonische Handeln am Ort und in übergemeindlicher Zusammenarbeit. Sie richten
 sich dabei nach den örtlichen und regionalen Erfordernissen sowie
 nach den Beschlüssen der Kirchensynode. Der Kirchenrat unterstützt
 die Kirchgemeinden im Wahrnehmen ihrer diakonischen Aufgaben.
 2 Die Landeskirche trägt regionale und gesamtkirchliche Aufgaben
 mit und fördert entsprechende Projekte und Werke.
-3 Landeskirche und Kirchgemeinden tragen namentlich mit an der
-Bürgschafts- und Darlehensgenossenschaft BüDa als Institution der
-Landeskirche.
-4 Landeskirche und Kirchgemeinden können diakonische Aufgaben
+3 Landeskirche und Kirchgemeinden können diakonische Aufgaben
 in ökumenischer Zusammenarbeit sowie in Partnerschaft mit staatlichen oder privaten Fachstellen und Institutionen wahrnehmen.
-5 Landeskirche und Kirchgemeinden setzen sich ein für Aufgaben
+4 Landeskirche und Kirchgemeinden setzen sich ein für Aufgaben
 und Projekte weltweiter Diakonie, insbesondere in Zusammenarbeit
-mit dem Hilfswerk der Evangelischen Kirchen Schweiz HEKS, mit
-Brot für alle BFA und mit mission 21.
+mit dem Hilfswerk der Evangelischen Kirchen Schweiz HEKS und mit
+mission 21.
 
 C. Seelsorge
 Auftrag
@@ -789,7 +787,7 @@ Art. 73 1 Kirchgemeinden und Landeskirche fördern die Zusam- Unterstützung
 menarbeit zwischen Kirche und Schule.
 2 Sie setzen sich für den schulischen Religionsunterricht ein.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 17
 
@@ -879,7 +877,7 @@ Art. 85 1 Die Landeskirche fördert die Herausgabe und Verbrei- Theologischer
 tung der Zürcher Bibel und von Publikationen insbesondere aus den Verlag Zürich
 Bereichen Theologie, Kirchengeschichte, Religionspädagogik, Spiritualität und Lebensgestaltung.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 19
 
@@ -966,7 +964,7 @@ Grundsatz
 führen Archive. Die Kirchensynode und ihre Kommissionen sowie die
 Rekurskommission übergeben ihre Akten dem Kirchenrat zur Archivierung.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 21
 
@@ -1056,7 +1054,7 @@ Art. 105 1 Der Kirchenrat sorgt für Aus- und Weiterbildungsmög- Angestellte
 lichkeiten für die Angestellten der Kirchgemeinden und der Landeskirche.
 2 Er fördert die Zusammenarbeit mit privaten und staatlichen Ausbildungsinstitutionen zur Aus- und Weiterbildung kirchlicher Angestellter.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 23
 
@@ -1137,7 +1135,7 @@ Aufgaben und Pflichten:
 a. Gottesdienst, Abendmahl, Taufe und Konfirmation,
 b. Trauungen und Abdankungen,
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 25
 
@@ -1145,20 +1143,21 @@ b. Trauungen und Abdankungen,
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
-c. Seelsorge,
-d. diakonische Aufgaben, soweit diese nicht von Sozialdiakoninnen
+c.
+d.
+
+Seelsorge,
+diakonische Aufgaben, soweit diese nicht von Sozialdiakoninnen
 und Sozialdiakonen wahrgenommen werden,
 e. Gestaltung von und Mitwirkung in religionspädagogischen Angeboten sowie Bildungsarbeit mit Erwachsenen,
-f. Vertretung von Anliegen der Landeskirche, des Schweizerischen
-Evangelischen Kirchenbundes und seiner Werke, der Missionswerke
-und der Ökumene,
-g. Betreuung des Pfarrarchivs und der kirchlichen Register sowie
-Beurkundung von Taufen, Konfirmationen, Trauungen und Abdankungen,
+f.34 Vertretung von Anliegen der Landeskirche, der Evangelisch-reformierten Kirche Schweiz, des Hilfswerks der Evangelischen Kirchen
+Schweiz HEKS, der Missionswerke und der Ökumene,
+g. Betreuung des Pfarrarchivs und der kirchlichen Register sowie Beurkundung von Taufen, Konfirmationen, Trauungen und Abdankungen,
 h. Weiterbildung im Blick auf die Selbst-, Sozial- und Fachkompetenz.
 2 Pfarrerinnen und Pfarrer stellen die Erreichbarkeit des Pfarramtes sicher. Bei Abwesenheit sorgen sie für eine Stellvertretung.
 3 Pfarrerinnen und Pfarrer können eine Amtshandlung, die sie in
 Gewissensnot bringt, nach Rücksprache mit der Dekanin oder dem
-Dekan ablehnen. Diese sorgen für eine Stellvertretung.
+Dekan ablehnen. Diese oder dieser sorgt für eine Stellvertretung.34
 Zusammenarbeit
 a. Pfarrkonvent
 
@@ -1220,7 +1219,7 @@ gelten die Bestimmungen über das Gemeindepfarramt.
 Art. 12026 1 Jede Kirchgemeinde teilt die ihr gemäss Art. 117 zuge- Aufteilung
 wiesenen Stellenprozente so auf, dass die Stellenpensen der Pfarrerin- von Pfarrstellen
 nen und Pfarrer in der Regel mindestens je 30% betragen.
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 27
 
@@ -1306,7 +1305,7 @@ der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre
 Zulassung zum Kirchendienst13 das Wahlfähigkeitszeugnis erhalten
 hat und ordiniert worden ist oder
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 29
 
@@ -1398,7 +1397,7 @@ der Kirchgemeinde in der Aufgabenerfüllung und nehmen die durch Kirchgemeindesc
 die Kirchenpflege übertragenen Aufgaben wahr.
 Art. 138 Sekretariatsangestellte übernehmen administrative Auf- Sekretariatsgaben in der Kirchgemeinde. Sie besorgen die Kirchgemeindeverwal- angestellte
 tung.
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 31
 
@@ -1481,7 +1480,7 @@ wenn sie Pflichtverletzungen oder Missstände feststellen. Liegen diese
 ausserhalb ihrer Zuständigkeit, so erstatten sie der zuständigen Stelle
 Meldung.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 33
 
@@ -1543,6 +1542,8 @@ ten die Bestimmungen des Gemeindegesetzes6 über den Zusammen- im Bestand
 schluss von politischen Gemeinden sinngemäss, soweit die Kirchen- a. Zusammenschluss
 ordnung keine abweichenden Bestimmungen enthält.
 2 Die Stimmberechtigten jeder beteiligten Kirchgemeinde beschliessen den Vertrag über den Zusammenschluss an der Urne. Der Zusammenschluss bedarf der Zustimmung in jeder beteiligten Kirchgemeinde.
+Vorbehalten bleibt der Zusammenschluss durch die Kirchensynode nach
+Anhörung der betreffenden Kirchgemeinden und Kirchgemeindeverbände gemäss Art. 151 Abs. 2.34
 3 Die Stimmberechtigten der beteiligten Kirchgemeinden beschliessen nach Massgabe von Art. 153 Abs. 2 über die Kirchgemeindeordnung der zusammengeschlossenen Kirchgemeinde, sofern der Vertrag
 über den Zusammenschluss nicht einen Beschluss der Gesamtheit der
 Stimmberechtigten der beteiligten Kirchgemeinden an der Urne vorschreibt.
@@ -1559,12 +1560,8 @@ Landeskirche wahr.
 und des übergeordneten Rechts selbstständig.
 Art. 15326 1 Die Kirchgemeinden regeln ihre Organisation und die KirchgemeindeZuständigkeit ihrer Organe im Rahmen des übergeordneten Rechts in ordnung
 einer Kirchgemeindeordnung.
-2 Erlass und Änderungen der Kirchgemeindeordnung werden von
-den Stimmberechtigten an der Urne beschlossen, sofern nicht
-a. die Kirchgemeindeordnung die Abstimmung in der Kirchgemeindeversammlung vorsieht,
-b. in Kirchgemeinden mit einem Kirchgemeindeparlament dieses
-unter Vorbehalt des fakultativen Referendums entscheidet.
-1. 1. 23 - 119
+
+1. 4. 23 - 120
 
 35
 
@@ -1572,6 +1569,11 @@ unter Vorbehalt des fakultativen Referendums entscheidet.
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
+2 Erlass und Änderungen der Kirchgemeindeordnung werden von
+den Stimmberechtigten an der Urne beschlossen, sofern nicht
+a. die Kirchgemeindeordnung die Abstimmung in der Kirchgemeindeversammlung vorsieht,
+b. in Kirchgemeinden mit einem Kirchgemeindeparlament dieses
+unter Vorbehalt des fakultativen Referendums entscheidet.
 3 Die Kirchgemeindeordnung unterliegt der Genehmigung des Kirchenrates. Diese wird erteilt, wenn die Kirchgemeindeordnung dem
 übergeordneten Recht entspricht. Die Genehmigung ist Voraussetzung für das Inkrafttreten der Kirchgemeindeordnung.
 
@@ -1609,17 +1611,17 @@ Art. 15726 1 Der Kirchgemeindeversammlung kommen namentlich zu:
 a. Entgegennahme des Jahresberichtes der Kirchenpflege und Aussprache über den Stand des kirchlichen Lebens,
 b. Abnahme der Jahresrechnung,
 c. Festlegung von Budget und Steuerfuss,
-d. Wahl der zusätzlichen Mitglieder sowie der Präsidentin oder des
-Präsidenten der Pfarrwahlkommission,
-e. Geschäfte von Oberbehörden, die ihr durch die Kirchenpflege
-unterbreitet werden,
-f. Übernahme neuer Gemeindeaufgaben und Bestimmung der zuständigen Organe,
 36
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 181.10
 
+d. Wahl der zusätzlichen Mitglieder sowie der Präsidentin oder des
+Präsidenten der Pfarrwahlkommission,
+e. Geschäfte von Oberbehörden, die ihr durch die Kirchenpflege
+unterbreitet werden,
+f. Übernahme neuer Gemeindeaufgaben und Bestimmung der zuständigen Organe,
 g. weitere ihr durch die Kirchgemeindeordnung oder durch Kirchgemeindebeschluss vorbehaltene oder von der Kirchenpflege vorgelegte Geschäfte.
 2 Soweit eine Urnenabstimmung nicht ausgeschlossen ist, kann in
 der Kirchgemeindeversammlung ein Drittel der anwesenden Stimmberechtigten verlangen, dass über einen Beschluss nachträglich an der
@@ -1648,18 +1650,19 @@ Versammlungen
 Anliegen zu freien Versammlungen einladen.
 2 Beschlüsse solcher Versammlungen haben die Wirkung von Anregungen.
 
-C. Kirchgemeindeparlament25
-Art. 158 a25 1 Die Kirchgemeinden können anstelle der Kirchge- Bestand
-meindeversammlung ein Kirchgemeindeparlament einführen.
-2 Die Kirchgemeindeordnung legt die Zahl der Mitglieder fest.
-
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 37
 
 181.10
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+C. Kirchgemeindeparlament25
+Bestand
+
+Art. 158 a25 1 Die Kirchgemeinden können anstelle der Kirchgemeindeversammlung ein Kirchgemeindeparlament einführen.
+2 Die Kirchgemeindeordnung legt die Zahl der Mitglieder fest.
 
 Öffentlichkeit
 der Verhandlungen
@@ -1704,14 +1707,14 @@ Kirchgemeinde tätig sind oder in deren Dienst stehen, mit den tiefsten
 Stimmenzahlen ungültig. Haben weitere Personen das absolute Mehr
 erreicht, so rücken diese in der Reihenfolge des erzielten Resultates
 nach.
-4 Können im Verfahren gemäss Abs. 3 nicht alle Sitze besetzt werden, so findet für die freien Sitze ein zweiter Wahlgang statt. Abs. 3 ist
-sinngemäss anwendbar.
-
 38
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 181.10
+
+4 Können im Verfahren gemäss Abs. 3 nicht alle Sitze besetzt werden, so findet für die freien Sitze ein zweiter Wahlgang statt. Abs. 3 ist
+sinngemäss anwendbar.
 
 Art. 158 f25 1 Lehnt eine Person die Wahl ab, so gilt diejenige Per- d. Nicht besetzte
 son als gewählt, die unter den gewählten, aber als überzählig aus- Stellen
@@ -1738,11 +1741,8 @@ Kirchgemeindeversammlung vorsieht.
 2 Bei Erneuerungswahlen ist die stille Wahl ausgeschlossen.
 3 Die Kirchgemeindeordnung kann für die Mitglieder der Kirchenpflege auf den politischen Wohnsitz in der Kirchgemeinde verzichten.
 4 Eine Person kann gleichzeitig nur einer Kirchenpflege angehören.
-5 Die Wahl der Kirchenpflege richtet sich
-a. bei der Wahl an der Urne nach den Bestimmungen des Gesetzes
-über die politischen Rechte7 über Mehrheitswahlen an der Urne,
-b. bei der Wahl durch die Kirchgemeindeversammlung nach den Bestimmungen des Gemeindegesetzes6 und der Kirchenordnung.
-1. 1. 23 - 119
+
+1. 4. 23 - 120
 
 39
 
@@ -1750,6 +1750,12 @@ b. bei der Wahl durch die Kirchgemeindeversammlung nach den Bestimmungen des Gem
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
+5
+
+Die Wahl der Kirchenpflege richtet sich
+a. bei der Wahl an der Urne nach den Bestimmungen des Gesetzes
+über die politischen Rechte7 über Mehrheitswahlen an der Urne,
+b. bei der Wahl durch die Kirchgemeindeversammlung nach den Bestimmungen des Gemeindegesetzes6 und der Kirchenordnung.
 Bekanntgabe
 der Wahl
 
@@ -1787,6 +1793,13 @@ Allgemeinen
 Art. 16326 1 Die Kirchenpflege erfüllt ihre Aufgaben auf der
 Grundlage des Evangeliums mit Blick auf die ganze Kirchgemeinde
 und die Landeskirche.
+
+40
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
+
 2 Sie besorgt die Aufgaben, die ihr durch das übergeordnete Recht
 und die Kirchgemeindeordnung übertragen und keiner anderen Behörde oder keinem anderen Organ zugewiesen sind, namentlich
 a. Vertretung der Kirchgemeinde nach aussen,
@@ -1795,12 +1808,6 @@ der Zuständigkeit der Kirchgemeindeversammlung oder des Kirchgemeindeparlamente
 c. Beschlussfassung über Legislaturziele und Arbeitsschwerpunkte,
 d. Beschlussfassung über Anstellungen,
 e. Personalführung,
-40
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-181.10
-
 f. Verabschiedung von Budget und Jahresrechnung zuhanden der
 Kirchgemeindeversammlung oder des Kirchgemeindeparlamentes,
 g. Erlass und Nachführung des Finanzplanes und des Stellenplanes,
@@ -1814,16 +1821,25 @@ Förderung der Beziehungen in der Ökumene und zu anderen Glaubensgemeinschaften
 4 Die Aufgabenübertragung an Mitglieder und Ausschüsse der
 Kirchenpflege, an Kommissionen sowie an Pfarrerinnen, Pfarrer und
 Angestellte richtet sich nach dem Gemeindegesetz6.
-Art. 164 Die Kirchenpflege führt die Aufsicht über
+
+Art. 164 1 Die Kirchenpflege führt die Aufsicht über
+b. Aufsicht
 a. das kirchliche Leben in der Gemeinde,
 b. die Amtsführung der Pfarrerinnen und Pfarrer,
 c. die Aufgabenerfüllung durch Angestellte und Freiwillige.
-
-b. Aufsicht
-
+2 Art. 223 b über die Administrativuntersuchung ist sinngemäss anwendbar.33
 Art. 165 1 Die Kirchenpflege erstattet der Kirchgemeindever- c. Berichtsammlung oder dem Kirchgemeindeparlament und der weiteren Öf- erstattung und
 fentlichkeit jährlich Bericht über ihre Tätigkeit und das kirchliche Ge- Öffentlichkeitsarbeit
 meindeleben.26
+
+1. 4. 23 - 120
+
+41
+
+181.10
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
 2 Sie stellt dem Kirchenrat alle Unterlagen und Angaben zur Verfügung, die dieser für die Planung und Erfüllung der Aufgaben der
 Landeskirche sowie für die Berichterstattung gemäss Kirchengesetz10
 benötigt. Sie gibt dem Kirchenrat namentlich Rechenschaft über die
@@ -1834,18 +1850,11 @@ Pfarrer, Angestellten und Freiwilligen.
 Bezirkskirchenpflege und den Kirchenrat über wesentliche Gemeindeangelegenheiten.
 
 E.26 Rechnungsprüfungskommission
-Art. 166 1 Die Rechnungsprüfungskommission ist zuständig für Funktion und
-Zusammendie Kontrolle des Finanzhaushaltes der Kirchgemeinde.
-setzung
+Funktion und
+Zusammensetzung
 
-1. 1. 23 - 119
-
-41
-
-181.10
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
+Art. 166 1 Die Rechnungsprüfungskommission ist zuständig für
+die Kontrolle des Finanzhaushaltes der Kirchgemeinde.
 2 Sie besteht aus fünf Mitgliedern, einschliesslich der Präsidentin
 oder des Präsidenten. In Kirchgemeinden mit einem Kirchgemeindeparlament kann die Kirchgemeindeordnung mehr als fünf Mitglieder
 vorsehen.26
@@ -1871,19 +1880,7 @@ Aufgaben
 
 Art. 16926 1 Die Rechnungsprüfungskommission besorgt die Aufgaben, die ihr das Gemeindegesetz6 zuweist, und jene Aufgaben, die in
 der Finanzverordnung11 vorgesehen sind.
-2 Sie nimmt in Kirchgemeinden mit einem Kirchgemeindeparlament und, soweit dies die Kirchgemeindeordnung vorsieht, in Kirchgemeinden mit einer Kirchgemeindeversammlung die Geschäftsprüfung wahr.
-
-F.26 Pfarrwahlkommission, Kommissionen und Arbeitsgruppen
-Pfarrwahlkommission
-
-Art. 17026 1 Die Kirchgemeinde bestellt zur Vorbereitung einer
-Pfarrwahl eine Pfarrwahlkommission. Diese unterbreitet der Kirchenpflege zuhanden der Stimmberechtigten der Kirchgemeinde einen
-Wahlvorschlag.
-2 Die Pfarrwahlkommission setzt sich aus den Mitgliedern der Kirchenpflege und den von der Kirchgemeindeversammlung oder vom
-Kirchgemeindeparlament zugewählten Mitgliedern zusammen. Die
-Kirchenpflege kann aus ihren Reihen eine Vertretung bestimmen,
-welche die Aufgaben der Kirchenpflege in der Pfarrwahlkommission
-wahrnimmt.
+2 . . .35
 
 42
 
@@ -1891,11 +1888,19 @@ Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 181.10
 
+F.26 Pfarrwahlkommission, Kommissionen und Arbeitsgruppen
+Art. 17026 1 Die Kirchgemeinde bestellt zur Vorbereitung einer PfarrwahlPfarrwahl eine Pfarrwahlkommission. Diese unterbreitet der Kirchen- kommission
+pflege zuhanden der Stimmberechtigten der Kirchgemeinde einen
+Wahlvorschlag.
+2 Die Pfarrwahlkommission setzt sich aus den Mitgliedern der Kirchenpflege und den von der Kirchgemeindeversammlung oder vom
+Kirchgemeindeparlament zugewählten Mitgliedern zusammen. Die
+Kirchenpflege kann aus ihren Reihen eine Vertretung bestimmen,
+welche die Aufgaben der Kirchenpflege in der Pfarrwahlkommission
+wahrnimmt.
 3 Die Kirchgemeindeversammlung oder das Kirchgemeindeparlament bestimmt die Zahl der zugewählten Mitglieder und die Präsidentin oder den Präsidenten der Pfarrwahlkommission. Die Zahl der zugewählten Mitglieder darf die Zahl aller Mitglieder der Kirchenpflege
 nicht übersteigen.
 4 Pfarrerinnen und Pfarrer, die in einer Kirchgemeinde pfarramtlich tätig sind, sowie Angestellte einer Kirchgemeinde sind nicht in die
 Pfarrwahlkommission dieser Kirchgemeinde wählbar.
-
 Art. 17126 1 Die Kirchenpflege kann für bestimmte Aufgaben und Kommissionen
 Sachbereiche Kommissionen und zur Bearbeitung einzelner Geschäfte und
 Arbeitsgruppen
@@ -1913,6 +1918,15 @@ konvent
 und den Freiwilligen der Kirchgemeinde. Er stellt den Informationsaustausch sicher. Er unterstützt den sorgsamen Umgang mit den zur
 Verfügung stehenden Mitteln, eine zielorientierte Arbeitsweise und
 die Qualitätsentwicklung der kirchgemeindlichen Arbeit.
+
+1. 4. 23 - 120
+
+43
+
+181.10
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
 4 Im Weiteren kommen dem Gemeindekonvent folgende Aufgaben zu:
 a. Erfüllung von Aufgaben gemäss den Aufträgen der Kirchenpflege,
 b. Mitarbeit bei der Entwicklung von Legislaturzielen und Arbeitsschwerpunkten,
@@ -1921,14 +1935,6 @@ d. Erörterung von Fragen des Gemeindelebens,
 e. Wahlvorschlag für die Konventsleitung zuhanden der Kirchenpflege.
 5 Im Rahmen seiner Aufgaben kann der Gemeindekonvent der
 Kirchenpflege oder dem Pfarrkonvent Anträge unterbreiten.
-
-1. 1. 23 - 119
-
-43
-
-181.10
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 b. Konventsleitung
 
@@ -1963,48 +1969,122 @@ Schulgemeinden
 Art. 176 Die Kirchgemeinden pflegen die Zusammenarbeit mit
 den politischen Gemeinden und den Schulgemeinden.
 
-H.26 Kirchgemeinschaften
-Bestand
-
-Art. 177 1 Die Zusammenschlüsse von französisch-, italienischund spanischsprachigen Mitgliedern einer Mitgliedskirche des Schweizerischen Evangelischen Kirchenbundes bilden die Kirchgemeinschaften der Landeskirche.
-2 Die Kirchgemeinschaften sind im Anhang zur Kirchenordnung
-aufgeführt.
-3 Die Namensänderung, Neubildung, Vereinigung und Auflösung
-von Kirchgemeinschaften erfolgt durch Beschluss der Kirchensynode
-auf Gesuch der betreffenden Kirchgemeinschaften oder nach deren
-Anhörung.
-4 Die Mitglieder der Kirchgemeinschaften bleiben mit allen Rechten und Pflichten Mitglieder der Kirchgemeinde an ihrem Wohnsitz.
-
 44
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 181.10
 
-Art. 178 1 Die Kirchgemeinschaften erstrecken sich über das Organisation
-ganze Gebiet der Landeskirche.
-2 Die Kirchgemeinschaften besitzen als Körperschaften der Landeskirche eigene Rechtspersönlichkeit. Sie verfügen über die Organe
-einer Kirchgemeinde. Sie geben sich ein Statut, das der Genehmigung
-des Kirchenrates unterliegt.
-3 Die Kirchgemeinschaften decken ihre Ausgaben durch Beiträge
+H.26 Kirchgemeinschaften
+Art. 17734 1 Evangelisch-reformierte Gemeinschaften können dem Anerkennung
+Kirchenrat mit Beschluss der Mehrheit ihrer Mitglieder die Anerken- a. Verfahren
+nung als Kirchgemeinschaft beantragen.
+2 Die Kirchensynode entscheidet über die Anerkennung von Kirchgemeinschaften.
+Art. 177 a33 1 Eine evangelisch-reformierte Gemeinschaft muss, da- b. Voraussetzungen
+mit sie als Kirchgemeinschaft anerkannt werden kann,
+a. während mindestens vier Jahren auf dem Gebiet der Landeskirche
+gewirkt haben,
+b. mindestens 150 Mitglieder zählen, die zu einem überwiegenden Teil
+Mitglieder der Landeskirche und im Übrigen Mitglieder einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz sind,
+c. die theologischen und rechtlichen Grundlagen der Landeskirche, wie
+sie sich in der Kirchenordnung finden, ausdrücklich anerkennen,
+d. seit mindestens vier Jahren demokratisch organisiert sein sowie über
+ihre Tätigkeit und ihre Finanzen öffentlich Rechenschaft ablegen,
+e. sich über das Gebiet mehrerer Kirchgemeinden der Landeskirche
+erstrecken und
+f. ihren Sitz im Gebiet der Landeskirche haben.
+2 Erfüllt eine evangelisch-reformierte Gemeinschaft die Voraussetzungen gemäss Abs. 1, kann ihr die Anerkennung als Kirchgemeinschaft
+erteilt werden, wenn sie für die Landeskirche bedeutsam ist, weil sie
+zur sprachlichen oder lebensweltlichen Vielfalt der Landeskirche oder
+zur Bildung kirchlicher Gemeinschaft auf der Ebene der Landeskirche
+beiträgt.
+Art. 17834 1 Kirchgemeinschaften besitzen als Körperschaften der c. Wirkungen
+Landeskirche eigene Rechtspersönlichkeit.
+2 Sie verfügen über die Behörden und Organe einer Kirchgemeinde.
+3 Sie geben sich ein Statut, das der Genehmigung des Kirchenrates
+unterliegt.
+4 Die Kirchgemeinschaften decken ihre Ausgaben durch Beiträge
 der Landeskirche und freiwillige Zuwendungen.
-4 Im Übrigen sind auf die Kirchgemeinschaften die Bestimmungen
+5 Im Übrigen sind auf die Kirchgemeinschaften die Bestimmungen
 über die Kirchgemeinden sinngemäss anwendbar. Der Kirchenrat kann
 Ausnahmen vorsehen.
-Art. 179 Der Kirchenrat regelt durch Vertrag mit den Kirch- Zusammenarbeit
-gemeinschaften namentlich
+
+1. 4. 23 - 120
+
+45
+
+181.10
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+d. Pfarramt
+
+Art. 178 a33 Für das Pfarramt einer Kirchgemeinschaft gelten die
+Bestimmungen über das Pfarramt in einer Kirchgemeinde.
+
+Mitgliedschaft
+a. Aufnahme
+
+Art. 178 b33 1 Als Mitglied einer Kirchgemeinschaft gilt jede Person, die Mitglied einer Mitgliedskirche der Evangelisch-reformierten
+Kirche Schweiz ist und ihren Beitritt zur betreffenden Kirchgemeinschaft erklärt hat.
+2 Die Mitglieder einer Kirchgemeinschaft bleiben mit allen Rechten und Pflichten Mitglieder der Kirchgemeinde an ihrem Wohnsitz.
+3 Wer in eine Kirchgemeinschaft aufgenommen werden will, wendet sich an eine Pfarrerin oder einen Pfarrer der Kirchgemeinschaft.
+Diese führen mit der beitrittswilligen Person ein Aufnahmegespräch.
+Sie vollziehen aufgrund einer schriftlichen Erklärung der beitrittswilligen Person die Aufnahme und teilen dies der Kirchgemeinschaft unverzüglich mit.
+4 Beitrittswillige Personen, die keiner Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz angehören, treten vor der Aufnahme
+in eine Kirchgemeinschaft der Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz an ihrem Wohnsitz bei.
+
+b. Austritt,
+Nichtzugehörigkeit
+
+Art. 178 c33 1 Der Austritt und die Nichtzugehörigkeit sind gegenüber der Kirchgemeinschaft schriftlich zu erklären. Diese bestätigt der
+betreffenden Person den Austritt und teilt dies der Kirchgemeinde am
+Wohnsitz mit, sofern es sich gleichzeitig um einen Austritt aus der Landeskirche handelt.
+2 Mit dem Austritt aus einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz endet auch die Mitgliedschaft in einer Kirchgemeinschaft.
+
+Vertragliche
+Regelung
+
+Art. 179 Der Kirchenrat regelt durch Vertrag mit den Kirchgemeinschaften namentlich34
 a. die Zuweisung zu einem kirchlichen Bezirk,
 b. die Ausgestaltung der Zusammenarbeit mit der Landeskirche,
-c. die Leistungen der Landeskirche,
-d. die Finanzierung des Unterhalts von Liegenschaften der Kirchgemeinschaften und die Verfügungsbefugnisse über diese Liegenschaften.
+c. die finanziellen Leistungen der Landeskirche,
+d. die Finanzierung des Unterhalts von Liegenschaften der Kirchgemeinschaften und die Verfügungsbefugnisse über diese Liegenschaften,
+e. die Folgen des Verzichts auf die Anerkennung gemäss Art. 179 a.
+
+Verzicht
+
+Art. 179 a33 1 Eine Kirchgemeinschaft kann mit Beschluss ihrer
+Mitglieder jederzeit auf die Anerkennung als Kirchgemeinschaft verzichten.
+2 Der Kirchenrat bestimmt den Zeitpunkt, in dem der Verzicht wirksam wird, im Einvernehmen mit der Kirchgemeinschaft.
+46
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
+
+Art. 179 b33 1 Der Kirchensynode kann auf Antrag des Kirchen- Entzug
+rates einer Kirchgemeinschaft die Anerkennung entziehen, wenn sie
+a. in schwerwiegender Weise gegen die gesetzlichen Bestimmungen
+verstösst,
+b. die Voraussetzungen für die Anerkennung auch nach Ansetzung
+einer Frist zur Behebung des Mangels nicht mehr erfüllt.
+2 Der Kirchenrat entscheidet über die Folgen des Entzugs der Anerkennung.
 
 3. Abschnitt: Kirchlicher Bezirk
 A. Grundlagen
-Art. 180 Die kirchlichen Bezirke umfassen die Kirchgemeinden Einteilung
-in den Bezirken des Kantons.
+Art. 18034 1 Die kirchlichen Bezirke umfassen die Kirchgemeinden Einteilung
+in den Bezirken des Kantons. Vorbehalten bleibt die abweichende Zuweisung gemäss Art. 151 Abs. 2.
+2 Der Kirchenrat legt den Bestand und die Grenzen der Kapitel
+fest.
 Art. 18126 1 Organe der kirchlichen Bezirke sind die Bezirkskir- Organe
 chenpflegen.
 2 Weitere Organe der kirchlichen Bezirke sind die Pfarrkapitel, Diakonatskapitel, Kirchenmusikkapitel und Katechetikkapitel.
+Art. 181 a33 1 Die Dekaninnen und Dekane versammeln sich auf KapitelsEinladung des Kirchenrates in der Konferenz der Dekaninnen und De- konferenzen
+kane.
+2 Die Präsidentinnen und Präsidenten der Diakonats-, Kirchenmusikund Katechetikkapitel versammeln sich auf Einladung des Kirchenrates
+je in der Konferenz ihrer Präsidien.
+3 Der Kirchenrat regelt die Organisation und die Aufgaben der Konferenzen.
 
 B. Bezirkskirchenpflege
 Art. 182 1 Die Bezirkskirchenpflege fördert und beaufsichtigt das Funktion und
@@ -2013,9 +2093,9 @@ setzung
 2 Sie besteht aus mindestens fünf Mitgliedern, einschliesslich der
 Präsidentin oder des Präsidenten. Der Kirchenrat setzt die Mitgliederzahl der Bezirkskirchenpflegen fest.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
-45
+47
 
 181.10
 
@@ -2057,16 +2137,19 @@ Art. 185 1 Für die Organisation und Geschäftsführung der Bezirkskirchenpflege
 die fachliche und administrative Unterstützung der Bezirkskirchenpflegen in einer Verordnung.
 4 Die Landeskirche trägt den Aufwand der Bezirkskirchenpflegen.
 
-46
+Aufgaben
+
+Art. 186 Der Bezirkskirchenpflege kommen unter Vorbehalt der
+Zuständigkeit des Bezirksrates namentlich folgende Aufgaben zu:
+a. Pflege der Beziehungen zu den Kirchgemeinden, insbesondere zu
+den Kirchenpflegen, Pfarrerinnen, Pfarrern und Angestellten,
+
+48
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 181.10
 
-Art. 186 Der Bezirkskirchenpflege kommen unter Vorbehalt der Aufgaben
-Zuständigkeit des Bezirksrates namentlich folgende Aufgaben zu:
-a. Pflege der Beziehungen zu den Kirchgemeinden, insbesondere zu
-den Kirchenpflegen, Pfarrerinnen, Pfarrern und Angestellten,
 b.26 Aufsicht über die Kirchgemeinden, Kirchgemeinschaften und
 Kirchgemeindeverbände, ihre Behörden und Organe sowie über
 Pfarrerinnen, Pfarrer und Angestellte hinsichtlich der Amtsführung und der Erfüllung ihrer Aufgaben,
@@ -2100,22 +2183,22 @@ glieder des Ministeriums mit Wohnsitz im Bezirk.
 2 Mitglieder des Ministeriums mit Wohnsitz im Bezirk, die im
 Dienst der Landeskirche oder einer mit dieser verbundenen Institution stehen und ihren Tätigkeitsschwerpunkt ausserhalb des Bezirkes
 haben, nehmen dort Einsitz in das Pfarrkapitel. Über Ausnahmen entscheidet der Kirchenrat.
-1. 1. 23 - 119
+Art. 18834 1 Das Pfarrkapitel konstituiert sich auf Einladung der Konstituierung
+Dekanin oder des Dekans binnen dreier Monate seit Beginn der Amtsdauer der Pfarrerinnen und Pfarrer.
+1. 4. 23 - 120
 
-47
+49
 
 181.10
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
-Konstituierung
-
-Art. 188 1 Das Pfarrkapitel konstituiert sich auf Einladung der
-Dekanin oder des Dekans binnen dreier Monate seit Beginn der Amtsdauer der Pfarrerinnen und Pfarrer.
-2 Es wählt aus seiner Mitte im geheimen Verfahren gemäss
-Art. 157 b Abs. 2 den Vorstand, bestehend aus der Dekanin oder dem
-Dekan und mindestens zwei weiteren Mitgliedern.26
-3 Die Mitglieder des Vorstandes müssen im Pfarrkapitel stimmberechtigt sein.
+2 Es wählt aus seiner Mitte im geheimen Verfahren gemäss Art. 157 b
+Abs. 2 den Vorstand, mindestens bestehend aus der Dekanin oder dem
+Dekan und zwei weiteren Mitgliedern.
+3 Nehmen zwei Personen die Aufgaben der Dekanin oder des Dekans gemeinsam wahr, bestimmt der Vorstand die geschäftsführende
+Dekanin oder den geschäftsführenden Dekan und die Zuständigkeiten.
+4 Die Mitglieder des Vorstandes müssen im Pfarrkapitel stimmberechtigt sein.
 
 Versammlungen
 
@@ -2157,56 +2240,65 @@ Gottesdienstes durch ein Mitglied des Kirchenrates im Amt eingesetzt.
 b. Aufgaben
 
 Art. 192 1 Den Dekaninnen und Dekanen kommen namentlich zu:
-a. Installation von Pfarrerinnen und Pfarrern sowie deren Einführung in die besonderen Verhältnisse ihrer Gemeinde und der Landeskirche,
+a. Installation von Pfarrerinnen und Pfarrern sowie deren Einführung
+in die besonderen Verhältnisse ihrer Gemeinde und der Landeskirche,
 b. Begleitung, Beratung und Förderung der Mitglieder des Pfarrkapitels,
-c. in Zusammenarbeit mit der Bezirkskirchenpflege Vermittlung bei
-Spannungen,
-48
+
+50
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 181.10
 
+c.
+
+in Zusammenarbeit mit der Bezirkskirchenpflege Vermittlung bei
+Spannungen,
 d. Förderung der Zusammenarbeit zwischen den Mitgliedern des
 Pfarrkapitels,
-e. Vertretung des Kirchenrates im Pfarrkapitel und im Bezirk in
-Belangen des Pfarramtes,
-f. Teilnahme an der Dekanenkonferenz und Vertretung der Anliegen
-des Pfarrkapitels in der Dekanenkonferenz,
+e. Vertretung des Kirchenrates im Pfarrkapitel und im Bezirk in Belangen des Pfarramtes,
+f.34 Teilnahme an der Konferenz der Dekaninnen und Dekane sowie
+Vertretung der Anliegen des Pfarrkapitels in dieser Konferenz,
 g. Berichterstattung an den Kirchenrat.
 2 Dekaninnen und Dekane sind im Rahmen ihrer Aufgaben befugt,
 Anweisungen zu erteilen und die Mitglieder des Pfarrkapitels zu
 ermahnen.
-Art. 193 1 Dekaninnen und Dekane, die im Dienst der Landes- c. Entlastung
-kirche stehen, können in ihrer Tätigkeit zeitlich entlastet werden.
-2 Sind sie teilzeitlich tätig oder stehen sie im Dienst einer mit der
-Landeskirche verbundenen Institution, so kann ihnen oder der Institution eine Entschädigung ausgerichtet werden.
+Art. 19334 1 Dekaninnen und Dekane sowie ihre Stellvertreterin- c. Entlastung
+nen und Stellvertreter können in ihrer Tätigkeit entlastet werden, sofern
+sie im Dienst der Landeskirche stehen.
+2 Stehen sie im Dienst einer mit der Landeskirche verbundenen Institution oder sind sie teilzeitlich tätig, kann ihnen oder der Institution
+anstelle der Entlastung eine Entschädigung ausgerichtet werden.
 3 Der Kirchenrat setzt die Entlastung oder Entschädigung fest.
 
 D. Diakonatskapitel
-Art. 194 1 Sozialdiakoninnen und Sozialdiakone, die im Dienst Zusammeneiner Kirchgemeinde, eines Kirchgemeindeverbandes, der Landeskir- setzung und
-che oder einer mit dieser verbundenen Institution stehen, sind Mitglie- Bestand
-der eines Diakonatskapitels.26
+Art. 194 1 Sozialdiakoninnen und Sozialdiakone, die im Dienst Zusammeneiner Kirchgemeinde, eines Kirchgemeindeverbandes, der Landeskir- setzung
+che oder einer mit dieser verbundenen Institution stehen, sind Mitglieder eines Diakonatskapitels.26
 2 Die Zugehörigkeit richtet sich nach dem Ort der Tätigkeit.
-3 Entsprechend den Bezirken des Kantons bestehen die Diakonatskapitel Zürich, Winterthur-Andelfingen, Bülach-Dielsdorf-Dietikon,
-Uster-Pfäffikon-Hinwil und Meilen-Horgen-Affoltern.
-Art. 195 1 Das Diakonatskapitel konstituiert sich auf Einladung Konstituierung
+3 . . .35
+Art. 19534 1 Das Diakonatskapitel konstituiert sich auf Einladung Konstituierung
 der Präsidentin oder des Präsidenten im Anschluss an die Erneuerungswahlen der Kirchenpflegen bis spätestens zum Ende des betreffenden Jahres.
-2 Es wählt aus seiner Mitte im geheimen Verfahren gemäss
-Art. 157 b Abs. 2 den Vorstand, bestehend aus der Präsidentin oder
-dem Präsidenten und mindestens zwei weiteren Mitgliedern.26
-3 Die Mitglieder des Vorstandes müssen im Diakonatskapitel stimmberechtigt sein.
-Art. 19626 1 Das Diakonatskapitel versammelt sich auf Einladung Versammlungen
-der Präsidentin oder des Präsidenten oder auf Begehren von einem
-Fünftel der stimmberechtigten Mitglieder.
-1. 1. 23 - 119
+2 Es wählt aus seiner Mitte im geheimen Verfahren gemäss Art. 157 b
+Abs. 2 den Vorstand, mindestens bestehend aus der Präsidentin oder
+dem Präsidenten und zwei weiteren Mitgliedern.
+3 Nehmen zwei Personen die Aufgaben der Präsidentin oder des
+Präsidenten gemeinsam wahr, bestimmt der Vorstand die geschäftsführende Präsidentin oder den geschäftsführenden Präsidenten und die
+Zuständigkeiten.
 
-49
+1. 4. 23 - 120
+
+51
 
 181.10
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
+4 Die Mitglieder des Vorstandes müssen im Diakonatskapitel stimmberechtigt sein.
+
+Versammlungen
+
+Art. 19626 1 Das Diakonatskapitel versammelt sich auf Einladung
+der Präsidentin oder des Präsidenten oder auf Begehren von einem
+Fünftel der stimmberechtigten Mitglieder.
 2 Mitglieder, die mit einem Stellenpensum von insgesamt mindestens 30% im Dienst einer Kirchgemeinde, eines Kirchgemeindeverbandes, der Landeskirche oder einer mit dieser verbundenen Institution
 stehen, sind zur Teilnahme an den Kapitelsversammlungen verpflichtet.
 3 Stimm- und wahlberechtigt in den Kapitelsversammlungen sind
@@ -2249,33 +2341,28 @@ e. Teilnahme an der Konferenz der Diakonatskapitelspräsidien und
 Vertretung der Anliegen des Diakonatskapitels in dieser Konferenz,
 f.
 Berichterstattung an den Kirchenrat.
-
-c. Entlastung
-
-Art. 20026 1 Präsidentinnen und Präsidenten der Diakonatskapitel,
-die im Dienst einer Kirchgemeinde, eines Kirchgemeindeverbandes
-oder der Landeskirche stehen, können in ihrer beruflichen Tätigkeit
-zeitlich entlastet werden.
-
-50
+52
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 181.10
 
-2 Sind sie teilzeitlich tätig oder stehen sie im Dienst einer Kirchgemeinde, eines Kirchgemeindeverbandes oder einer mit der Landeskirche verbundenen Institution, so kann anstelle der zeitlichen Entlastung eine Entschädigung gewährt werden.
+Art. 20034 1 Präsidentinnen und Präsidenten der Diakonatskapitel c. Entlastung
+können in ihrer beruflichen Tätigkeit zeitlich entlastet werden, sofern
+sie im Dienst einer Kirchgemeinde, eines Kirchgemeindeverbandes oder
+der Landeskirche stehen.
+2 Stehen sie im Dienst einer Kirchgemeinde, eines Kirchgemeindeverbandes oder einer mit der Landeskirche verbundenen Institution
+oder sind sie teilzeitlich tätig, kann ihnen, der Kirchgemeinde, dem
+Kirchgemeindeverband oder der Institution anstelle der Entlastung eine
+Entschädigung ausgerichtet werden.
 3 Der Kirchenrat regelt in Absprache mit der Kirchgemeinde, dem
 Kirchgemeindeverband oder der Institution die Einzelheiten.
 
 E. Kirchenmusikkapitel und Katechetikkapitel25
-Art. 200 a25 1 Kirchenmusikerinnen und Kirchenmusiker sowie ZusammenKatechetinnen und Katecheten, die im Dienst einer Kirchgemeinde, setzung,
-und
-eines Kirchgemeindeverbandes, der Landeskirche oder einer mit die- Bestand
-Teilnahmeser verbundenen Institution stehen, sind Mitglieder eines Kirchenmusik- pflicht
-kapitels beziehungsweise eines Katechetikkapitels.
-2 Der Kirchenrat legt den Bestand der Kirchenmusikkapitel und
-der Katechetikkapitel fest.
-3 Mitglieder, die mit einem Stellenpensum von insgesamt mindestens 20% im Dienst einer Kirchgemeinde, eines Kirchgemeindeverbandes, der Landeskirche oder einer mit dieser verbundenen Institution
+Art. 200 a34 1 Kirchenmusikerinnen und Kirchenmusiker sowie ZusammenKatechetinnen und Katecheten, die im Dienst einer Kirchgemeinde, setzung und
+eines Kirchgemeindeverbandes, der Landeskirche oder einer mit die- Teilnahmepflicht
+ser verbundenen Institution stehen, sind Mitglieder eines Kirchenmusikkapitels beziehungsweise eines Katechetikkapitels.
+2 Mitglieder, die mit einem Stellenpensum von insgesamt mindestens 20% im Dienst einer Kirchgemeinde, eines Kirchgemeindeverbandes, der Landeskirche oder einer mit dieser verbundenen Institution
 stehen, sind zur Teilnahme an den Kapitelsversammlungen verpflichtet.
 Art. 200 b25 Die Organisation und die Aufgaben der Kirchen- Anwendbares
 musikkapitels und der Katechetikkapitels richten sich nach den für die Recht
@@ -2286,25 +2373,26 @@ und 3 sowie 197–200 sind sinngemäss anwendbar.
 Art. 201 Organe der Landeskirche sind die Gesamtheit der Stimm- Organe
 berechtigten, die Kirchensynode, der Kirchenrat und die Rekurskommission.
 
-A. Gesamtheit der Stimmberechtigten
-Art. 202 1 Die Gesamtheit der Stimmberechtigten wählt in den Funktion und
-Synodalwahlkreisen die Mitglieder der Kirchensynode und entschei- Zusammendet über die ihr gemäss Kirchenordnung zu unterbreitenden Vorlagen. setzung
+1. 4. 23 - 120
 
-1. 1. 23 - 119
-
-51
+53
 
 181.10
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
+A. Gesamtheit der Stimmberechtigten
+Funktion und
+Zusammensetzung
+
+Art. 202 1 Die Gesamtheit der Stimmberechtigten wählt in den
+Synodalwahlkreisen die Mitglieder der Kirchensynode und entscheidet über die ihr gemäss Kirchenordnung zu unterbreitenden Vorlagen.
 2 Sie setzt sich aus den stimmberechtigten Mitgliedern der Landeskirche zusammen.
 
 Initiative
 
-Art. 203 1 Mit einer Initiative können der Erlass, die Aufhebung
-oder die Änderung von Bestimmungen der Kirchenordnung verlangt
-werden.
+Art. 203 1 Mit einer Initiative kann der Erlass, die Aufhebung oder
+die Änderung von Bestimmungen der Kirchenordnung verlangt werden.34
 2 Initiativen sind in der Form des ausgearbeiteten Entwurfs oder
 der allgemeinen Anregung abzufassen. Initiativen auf Gesamtrevision
 der Kirchenordnung sind nur in der Form der allgemeinen Anregung
@@ -2325,12 +2413,33 @@ Stimmberechtigten betreffen.
 Fakultatives
 Referendum
 
-Art. 20526 1 Dem fakultativen Referendum unterstehen
-a. vorbehältlich Art. 204 lit. b Teilrevisionen der Kirchenordnung,
+a.
+
+b.
+
+c.
+d.
+e.
+f.
+
+54
+
+Art. 20526 1 Dem fakultativen Referendum unterstehen34
+vorbehältlich Art. 204 lit. b Teilrevisionen der Kirchenordnung,
 ausgenommen Änderungen im Anhang der Kirchenordnung aufgrund von Beschlüssen gemäss Art. 151 Abs. 2 und 3,
-b. die Verordnungen gemäss Art. 28 a Abs. 2, 99 Abs. 2 und 233 Abs. 1
-sowie Beschlüsse der Kirchensynode gemäss Art. 151 c,
-c. Beschlüsse der Kirchensynode über neue einmalige Ausgaben von
+die Verordnung über die im Mitgliederregister zu erfassenden Identifikatoren und Merkmale der Mitglieder der Landeskirche gemäss
+Art. 28 a Abs. 2,
+die Personalverordnung12 gemäss Art. 99 Abs. 2,
+die Finanzverordnung11 gemäss Art. 233 Abs. 1,
+Beschlüsse der Kirchensynode über die Aufteilung von Kirchgemeinden gemäss Art. 151 c,
+das Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum
+Kirchendienst13 gemäss Art. 102,
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
+
+g. Beschlüsse der Kirchensynode über neue einmalige Ausgaben von
 mehr als 4 Mio. Franken und neue jährlich wiederkehrende Ausgaben von mehr als 400 000 Franken, ausgenommen Beschlüsse
 gemäss Art. 215 lit. b.
 2 Das Referendum können ergreifen
@@ -2338,16 +2447,8 @@ a. ein Drittel der Mitglieder der Kirchensynode,
 b. zwölf Kirchgemeinden durch Beschluss der Kirchenpflege,
 c. 1000 Stimmberechtigte.
 3 Die Kirchensynode kann von sich aus ihre Beschlüsse dem fakultativen Referendum oder der Volksabstimmung unterstellen.
-
-Verfahren
-
-Art. 206 Initiative und Referendum sind dem Kirchenrat einzureichen. Im Übrigen ist das kantonale Recht sinngemäss anwendbar.
-
-52
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-181.10
+Art. 206 Initiative und Referendum sind dem Kirchenrat einzu- Verfahren
+reichen. Im Übrigen ist das kantonale Recht sinngemäss anwendbar.
 
 B. Kirchensynode
 Art. 207 1 Die Kirchensynode übt im Zusammenwirken mit der Funktion und
@@ -2371,25 +2472,30 @@ sinngemäss Anwendung.
 Art. 21026 1 Die Wahl der Kirchensynode erfolgt im Verfahren Wahlverfahren
 der Mehrheitswahl an der Urne. Bei Erneuerungswahlen ist die stille
 Wahl ausgeschlossen.
+
+1. 4. 23 - 120
+
+55
+
+181.10
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
 2 Die Kirchgemeinschaften wählen ihre Vertretung in der Kirchgemeindeversammlung.
 3 Die Mehrheit der Vertreterinnen und Vertreter eines Wahlkreises darf nicht als Pfarrerin, Pfarrer, Angestellte oder Angestellter im
 Dienst einer Kirchgemeinde, eines Kirchgemeindeverbandes oder der
 Landeskirche stehen.
 4 Die Kirchensynode regelt das Wahlverfahren in einer Verordnung.
-Art. 211 1 Die Mitglieder der Kirchensynode leisten im Anschluss Amtsgelübde
+
+Amtsgelübde
+
+Art. 211 1 Die Mitglieder der Kirchensynode leisten im Anschluss
 an die Erwahrung der Wahl das Amtsgelübde mit den Worten:
 «Ich gelobe vor Gott, meinen Pflichten als Mitglied der Kirchensynode gewissenhaft nachzukommen, der Landeskirche in der
 Erfüllung ihres Auftrages zu dienen und so die Sache Jesu Christi
 nach Kräften mit Gottes Hilfe zu fördern.»
 2 Die Mitglieder der Kirchensynode bestätigen das Amtsgelübde
 mit den Worten «Ich gelobe es».
-1. 1. 23 - 119
-
-53
-
-181.10
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 Konstituierung
 
@@ -2418,6 +2524,13 @@ a. Beschlussfassung über Bibelübersetzung, Liturgie und Gesangbuch,
 b. Erlass und Änderung der Kirchenordnung und von Beschlüssen,
 die für alle Kirchgemeinden verbindlich sind,
 c. Erlass und Genehmigung von Verordnungen, sofern die Kirchenordnung dies vorsieht,
+
+56
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
+
 d. Stellungnahme zur Änderung von Bestimmungen der Kantonsverfassung, welche die Landeskirche betreffen, und zu Revisionen
 des Kirchengesetzes10,
 e. Kenntnisnahme der Legislaturziele des Kirchenrates,
@@ -2429,58 +2542,61 @@ i. Aufsicht über die Geschäftsführung des Kirchenrates und der
 Rekurskommission sowie Abnahme der Jahresberichte,
 j. Stellungnahme zu Fragen theologischer und kirchlicher sowie ethischer und gesellschaftlicher Natur durch öffentliche Erklärungen,
 k. Beratung und Beschlussfassung über weitere vom Kirchenrat vorgelegte Geschäfte.
+a.
 
-54
+b.
 
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-181.10
+c.
+d.
+e.
 
 Art. 21526 Die Kirchensynode ist zuständig für
 b. Finanzen
-a. die Beschlussfassung über Ausgaben oder entsprechende Einnahmeausfälle, welche die Zuständigkeit des Kirchenrates überschreiten,
+die Beschlussfassung über Ausgaben oder entsprechende Einnahmeausfälle, welche die Zuständigkeit des Kirchenrates überschreiten,
 unter Vorbehalt von Art. 205 Abs. 1 lit. c,
-b. die Festsetzung des Rahmenkredites für die Zuteilung von Pfarrstellenpensen jeweils auf die Amtsdauer der Pfarrerinnen und
+die Festsetzung des Rahmenkredites für die Zuteilung von Pfarrstellenpensen jeweils auf die Amtsdauer der Pfarrerinnen und
 Pfarrer,
-c. die Festsetzung des Budgets der Landeskirche sowie des Beitragssatzes für die Beiträge der Kirchgemeinden an die Landeskirche,
-d. die jährliche Kenntnisnahme des Finanzplanes der Landeskirche,
-e. die Prüfung und Genehmigung der Rechnungen der Landeskirche
+die Festsetzung des Budgets der Landeskirche sowie des Beitragssatzes für die Beiträge der Kirchgemeinden an die Landeskirche,
+die jährliche Kenntnisnahme des Finanzplanes der Landeskirche,
+die Prüfung und Genehmigung der Rechnungen der Landeskirche
 und ihrer Fonds.
+
 Art. 216 Die Kirchensynode wählt
 c. Wahlen
-a. auf Amtsdauer
+a.34 auf Amtsdauer
 1. die Kirchenratspräsidentin oder den Kirchenratspräsidenten
 und die weiteren Mitglieder des Kirchenrates,
 2. die Mitglieder der Rekurskommission,
-3. die Abgeordneten für die Abgeordnetenversammlung des
-Schweizerischen Evangelischen Kirchenbundes,
-4. auf Vorschlag des Kirchenrates die kirchliche Ombudsperson
-und deren Stellvertreterin oder Stellvertreter,
+3. die Mitglieder und Ersatzleute für die Synode der Evangelischreformierten Kirche Schweiz,
 b. die Synodalpredigerin oder den Synodalprediger.
 
-C. Kirchenrat
-Art. 21726 1 Der Kirchenrat ist die oberste leitende und vollzie- Funktion und
-hende Behörde der Landeskirche. Er nimmt diesen Dienst in theolo- Zusammensetzung
-gisch-geistlicher Verantwortung wahr.
-2 Der Kirchenrat besteht aus der Kirchenratspräsidentin oder dem
-Kirchenratspräsidenten im Vollamt und sechs nebenamtlichen Mitgliedern.
-3 Die Mitgliedschaft im Kirchenrat ist unvereinbar mit
-a. der Mitgliedschaft in einer Kirchenpflege, einem Kirchgemeindeparlament, einer Rechnungsprüfungskommission und einer Pfarrwahlkommission,
-b. der Mitgliedschaft in Behörden und Organen sowie Kommissionen
-gemäss Art. 171 Abs. 1 eines Kirchgemeindeverbandes,
-c. der Mitgliedschaft in einer Bezirkskirchenpflege und im Vorstand
-eines Kapitels gemäss Art. 181 Abs. 2,
+1. 4. 23 - 120
 
-1. 1. 23 - 119
-
-55
+57
 
 181.10
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
+C. Kirchenrat
+Funktion und
+Zusammensetzung
+
+Art. 21726 1 Der Kirchenrat ist die oberste leitende und vollziehende Behörde der Landeskirche. Er nimmt diesen Dienst in theologisch-geistlicher Verantwortung wahr.
+2 Der Kirchenrat besteht aus der Kirchenratspräsidentin oder dem
+Kirchenratspräsidenten im Vollamt und sechs nebenamtlichen Mitgliedern.
+3 Die Mitgliedschaft im Kirchenrat ist unvereinbar mit
+34
+a. der Mitgliedschaft in einem Kirchgemeindeparlament, in einer Kirchenpflege, in der Rechnungsprüfungs- oder Geschäftsprüfungskommission einer Kirchgemeinde, in einer Pfarrwahlkommission,
+in unterstellten oder eigenständigen Kommissionen gemäss Gemeindegesetz6 in einer Kirchgemeinde und in Kommissionen gemäss Art. 171 Abs. 1,
+b.34 der Mitgliedschaft im Vorstand, in der Delegiertenversammlung,
+in der Rechnungsprüfungs- oder Geschäftsprüfungskommission, in
+unterstellten oder eigenständigen Kommissionen gemäss Gemeindegesetz6 und in Kommissionen gemäss Art. 171 Abs. 1 eines Kirchgemeindeverbandes,
+c. der Mitgliedschaft in einer Bezirkskirchenpflege und im Vorstand
+eines Kapitels gemäss Art. 181 Abs. 2,
 d. der Mitgliedschaft in der Kirchensynode und der Rekurskommission,
 e. einer Anstellung in einem Pfarramt in Institutionen, einem Pfarramt mit gemischter Trägerschaft und einem Pfarramt der Gesamtkirchlichen Dienste sowie bei den Gesamtkirchlichen Diensten.
+
 Amtsgelübde
 
 Art. 218 1 Nach ihrer Wahl leisten die Mitglieder des Kirchenrates vor der Kirchensynode oder deren Büro das Amtsgelübde mit
@@ -2490,19 +2606,20 @@ Kräften mit Gottes Hilfe zu fördern.»
 2 Die Mitglieder des Kirchenrates bestätigen das Amtsgelübde mit
 den Worten «Ich gelobe es».
 
-Konstituierung
+58
 
-Art. 219 1 Der Kirchenrat konstituiert sich mit Ausnahme der
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
+
+Art. 219 1 Der Kirchenrat konstituiert sich mit Ausnahme der Konstituierung
 Präsidentin oder des Präsidenten selber.
 2 Die Kirchenratsschreiberin oder der Kirchenratsschreiber nimmt
 an den Sitzungen des Kirchenrates mit beratender Stimme und Antragsrecht teil.
 3 Der Kirchenrat gibt sich eine Geschäftsordnung.
-
+Art. 220 1 Der Kirchenrat besorgt die Angelegenheiten der Lan- Aufgaben
+deskirche, sofern nicht eine andere Behörde oder ein anderes Organ a. Allgemeine
 Aufgaben
-a. Allgemeine
-Aufgaben
-
-Art. 220 1 Der Kirchenrat besorgt die Angelegenheiten der Landeskirche, sofern nicht eine andere Behörde oder ein anderes Organ
 zuständig ist.
 2 Dem Kirchenrat kommen namentlich folgende Aufgaben zu:
 a. Herausgabe der Zürcher Bibel, der Zürcher Liturgie sowie kirchlicher Gesang- und Lehrbücher,
@@ -2516,15 +2633,7 @@ g. Wahl der Kirchenratsschreiberin oder des Kirchenratsschreibers
 auf Amtsdauer,
 h. Empfehlungen zuhanden der Kirchgemeinden für den Einsatz
 personeller und finanzieller Mittel in den kirchlichen Handlungsfeldern,
-56
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-181.10
-
-i.
-
-Vorschlagsrecht für die Ernennung von Mitgliedern des Ministeriums der Landeskirche zu Armeeseelsorgerinnen und Armeeseelsorgern,
+i. Vorschlagsrecht für die Ernennung von Mitgliedern des Ministeriums der Landeskirche zu Armeeseelsorgerinnen und Armeeseelsorgern,
 j. Ernennung von Abordnungen und Vertretungen des Kirchenrates,
 k. Personalverantwortung für die Pfarrerinnen und Pfarrer,
 l. Aufsicht über die kirchlichen Bezirke, ihre Behörden und Organe,
@@ -2533,10 +2642,21 @@ Kirchgemeindeverbände, ihre Behörden und Organe sowie über
 die Gemeindepfarrämter und die Angestellten der Kirchgemeinden,
 n. Aufsicht über die selbstständigen, aufgrund des Zivilgesetzbuches14
 zur Förderung von Aufgaben der Landeskirche geschaffenen kirchlichen Stiftungen,
+
+1. 4. 23 - 120
+
+59
+
+181.10
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
 o. Stellungnahme zu Fragen theologischer und kirchlicher sowie ethischer und gesellschaftlicher Natur durch öffentliche Erklärungen,
 p. Beurteilung von Rekursen gegen erstinstanzliche Anordnungen
 der Bezirkskirchenpflegen und gegen Rekursentscheide der Bezirkskirchenpflegen, sofern der Weiterzug an die Rekurskommission oder an das kantonale Verwaltungsgericht ausgeschlossen ist.
-Art. 22126 1 Der Kirchenrat beschliesst in eigener Zuständigkeit b. Finanzen
+b. Finanzen
+
+Art. 22126 1 Der Kirchenrat beschliesst in eigener Zuständigkeit
 über
 a. gebundene Ausgaben,
 b. Ausgaben oder entsprechende Einnahmeausfälle im Rahmen des
@@ -2551,15 +2671,6 @@ im Einzelnen bewilligten Betrages.
 2 Der Kirchenrat kann Ausgaben und Einnahmeausfälle gemäss
 Abs. 1 lit. c und d bis zu einem jährlichen Höchstbetrag von insgesamt
 2 Mio. Franken bewilligen.
-
-1. 1. 23 - 119
-
-57
-
-181.10
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
 3 Der Kirchenrat kann nach Massgabe der Finanzverordnung Darlehen aufnehmen und gewähren sowie Liegenschaften kaufen und verkaufen.
 4 Er verwaltet den Finanzausgleich gemäss den Bestimmungen der
 Finanzverordnung.
@@ -2571,25 +2682,55 @@ Information
 Art. 222 1 Der Kirchenrat erstattet der Kirchensynode jährlich
 Bericht über die Tätigkeit der Landeskirche und unterbreitet die Jahresrechnung. Der Jahresbericht wird der Öffentlichkeit zur Kenntnis
 gebracht.
+
+60
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
+
 2 Der Kirchenrat besorgt gemäss Kirchengesetz10 die Berichterstattung gegenüber dem Kanton, insbesondere über die Verwendung der
 Kostenbeiträge und der Erträge aus den Kirchensteuern der juristischen Personen sowie über die Wirksamkeit der Tätigkeitsprogramme.
 3 Er informiert die Öffentlichkeit über wesentliche Angelegenheiten der Landeskirche.
 
-Delegation
-von Aufgaben
-
-Art. 223 1 Der Kirchenrat kann durch die Geschäftsordnung
-bestimmte Sachbereiche zur selbstständigen Besorgung seinen Mitgliedern, der Kirchenratsschreiberin oder dem Kirchenratsschreiber
+Art. 223 1 Der Kirchenrat kann durch die Geschäftsordnung Delegation
+bestimmte Sachbereiche zur selbstständigen Besorgung seinen Mit- von Aufgaben
+gliedern, der Kirchenratsschreiberin oder dem Kirchenratsschreiber
 übertragen.
 2 Er kann für bestimmte Sachbereiche Kommissionen und zur
 Bearbeitung einzelner Geschäfte Arbeitsgruppen bestellen oder Fachleute beiziehen. Er legt Aufträge und Befugnisse fest.
+Art. 223 a33 1 Der Kirchenrat veranlasst in ausserordentlichen La- Notstand
+gen oder bei schwerwiegenden Ereignissen alles, was erforderlich ist,
+um das kirchliche Leben aufrechtzuerhalten sowie die Aufgabenerfüllung durch die Landeskirche und ihre Kirchgemeinden zu gewährleisten.
+2 Der Kirchenrat kann, unmittelbar gestützt auf diese Bestimmung,
+auch ohne gesetzliche Grundlage Verordnungen erlassen und Anordnungen treffen, um eingetretenen oder unmittelbar drohenden schweren Störungen gemäss Abs. 1 zu begegnen.
+3 Verordnungen und Anordnungen gemäss Abs. 2 unterbreitet er
+binnen dreier Monate der Kirchensynode zur Genehmigung. Sie fallen
+spätestens ein Jahr nach ihrem Inkrafttreten dahin.
+Art. 223 b33 1 Der Kirchenrat kann eine Administrativuntersuchung Administrativuntersuchung
+einleiten, wenn in seinem Zuständigkeitsbereich
+a. erhebliche Mängel vorliegen oder schwerwiegende Pflichtverletzungen begangen wurden,
+b. ein entsprechender Verdacht besteht.
+2 Wer eine Administrativuntersuchung führt, ist berechtigt,
+a. die für die Sicherstellung des Untersuchungszwecks erforderlichen
+Daten, einschliesslich Personendaten und besonderer Personendaten, zu bearbeiten und
+b. diese Daten an Behörden, die mit der Administrativuntersuchung
+zusammenhängende straf- und verwaltungsrechtliche Verfahren führen, weiterzuleiten.
+3 Der Kirchenrat regelt die Einzelheiten.
 
+1. 4. 23 - 120
+
+61
+
+181.10
 Entlassung
 aus dem Amt
 oder Dienst,
 Einstellung
 im Amt oder
 Dienst26
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 Art. 224 1 Der Kirchenrat kann Mitglieder der Organe von Kirchgemeinden und Kirchgemeindeverbänden, der Bezirkskirchenpflegen
 und der Vorstände von Kapiteln gemäss Art. 181 Abs. 2 aus dem Amt
@@ -2599,34 +2740,47 @@ die rechtlichen Vorschriften missachten oder gegen sie ein Strafverfahren eingel
 3 Vorsorgliche Massnahmen richten sich nach den Bestimmungen
 des Verwaltungsrechtspflegegesetzes9 und der Personalverordnung.
 
-58
+D. Rekurskommission
+Funktion und
+Zusammensetzung
+
+Art. 225 1 Die Rekurskommission behandelt Rechtsstreitigkeiten,
+die ihr durch die Kirchenordnung zum Entscheid zugewiesen werden.
+2 Sie besteht aus sechs Mitgliedern.
+3 Die Mitgliedschaft in der Rekurskommission ist mit jedem anderen Amt und jeder Anstellung in der Landeskirche unvereinbar.
+
+Konstituierung
+
+Art. 226 1 Die Rekurskommission konstituiert sich selber.
+2 Sie erledigt Streitigkeiten in Dreierbesetzung.
+3 Sie gibt sich eine Geschäftsordnung und bestellt ihr Sekretariat.
+
+Richterliche
+Unabhängigkeit
+
+Art. 227 1 Die Rekurskommission ist in ihrer rechtsprechenden
+Tätigkeit unabhängig und nur dem Recht verpflichtet.
+2 Entscheide der Rekurskommission können nur von einem übergeordneten Gericht nach Massgabe der gesetzlichen Bestimmungen
+aufgehoben oder geändert werden.
+
+Zuständigkeit
+und Aufgaben
+
+Art. 22826 1 Die Rekurskommission beurteilt Rekurse gegen
+Rekursentscheide der Bezirkskirchenpflegen,
+Rekursentscheide des Kirchenrates über erstinstanzliche Anordnungen der Bezirkskirchenpflegen,
+c. Erlasse und erstinstanzliche Anordnungen des Kirchenrates,
+d.33 erstinstanzliche Anordnungen staatlicher Organe, die anstelle des
+Kirchenrates als wahlleitende Behörde handeln.
+a.
+b.
+
+62
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
 181.10
 
-D. Rekurskommission
-Art. 225 1 Die Rekurskommission behandelt Rechtsstreitigkeiten, Funktion und
-die ihr durch die Kirchenordnung zum Entscheid zugewiesen werden. Zusammensetzung
-2 Sie besteht aus sechs Mitgliedern.
-3 Die Mitgliedschaft in der Rekurskommission ist mit jedem anderen Amt und jeder Anstellung in der Landeskirche unvereinbar.
-Art. 226 1 Die Rekurskommission konstituiert sich selber.
-2 Sie erledigt Streitigkeiten in Dreierbesetzung.
-3 Sie gibt sich eine Geschäftsordnung und bestellt ihr Sekretariat.
-
-Konstituierung
-
-Art. 227 1 Die Rekurskommission ist in ihrer rechtsprechenden Richterliche
-Unabhängigkeit
-Tätigkeit unabhängig und nur dem Recht verpflichtet.
-2 Entscheide der Rekurskommission können nur von einem übergeordneten Gericht nach Massgabe der gesetzlichen Bestimmungen
-aufgehoben oder geändert werden.
-Art. 22826 1 Die Rekurskommission beurteilt Rekurse gegen
-Zuständigkeit
-und Aufgaben
-a. Rekursentscheide der Bezirkskirchenpflegen,
-b. Rekursentscheide des Kirchenrates über erstinstanzliche Anordnungen der Bezirkskirchenpflegen,
-c. Erlasse und erstinstanzliche Anordnungen des Kirchenrates.
 2 Kann die Rekurskommission für die Behandlung eines Geschäftes nicht gemäss Art. 226 Abs. 2 besetzt werden, so überweist sie dieses
 dem Verwaltungsgericht zum Entscheid.
 3 Gegen Beschlüsse der Kirchensynode und ihrer Organe steht die
@@ -2637,36 +2791,33 @@ unterliegen.
 Erlasse und erstinstanzliche Anordnungen des Kirchenrates mit vorwiegend politischem Charakter sind der Rekurs an die Rekurskommission und die Beschwerde an das Verwaltungsgericht unzulässig.
 5 Die Rekurskommission erstattet der Kirchensynode jährlich
 Bericht über ihre Tätigkeit.
+
 Art. 229 1 Das Verfahren vor der Rekurskommission richtet sich Verfahren
 nach den Bestimmungen des Verwaltungsrechtspflegegesetzes9 über
 das Beschwerdeverfahren vor Verwaltungsgericht.
 2 Die Vernehmlassungsfrist im Rahmen eines Rekurses ist in der
 Regel gleich lang wie die Rekursfrist. Sie kann in begründeten Fällen
 erstreckt werden.25
-1. 1. 23 - 119
 
-59
+E. Ombudsstelle34
+Art. 23034 1 Die kantonale Ombudsstelle erfüllt die Aufgaben der Grundsatz
+Ombudsstelle der Landeskirche.
+2 Sie ist im Rahmen des Verwaltungsrechtspflegegesetzes9 für alle
+Angelegenheiten der Landeskirche und der Kirchgemeinden zuständig.
+Art. 231 1 Die Ombudsstelle ist unabhängig.34
+Unabhängigkeit
+2 Die Tätigkeit als Ombudsperson ist mit jedem anderen Amt und
+jeder Anstellung in der Landeskirche unvereinbar.
+Art. 23234 Die Landeskirche trägt die Kosten für das Tätigwerden Kosten
+der kantonalen Ombudsstelle für die Kirchgemeinden.
+
+1. 4. 23 - 120
+
+63
 
 181.10
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-E. Kirchliche Ombudsstelle
-Grundsatz
-
-Art. 230 1 Die kantonale Ombudsstelle amtet in Angelegenheiten der kirchlichen Bezirke und der Landeskirche.
-2 Die kirchliche Ombudsstelle amtet unter Vorbehalt der Zuständigkeit der kantonalen Ombudsstelle in Angelegenheiten der Kirchgemeinden und Kirchgemeindeverbände.
-
-Unabhängigkeit
-
-Art. 231 1 Die kirchliche Ombudsstelle ist unabhängig.
-2 Die Tätigkeit als Ombudsperson ist mit jedem anderen Amt und
-jeder Anstellung in der Landeskirche unvereinbar.
-
-Organisation
-
-Art. 232 Die Kirchensynode regelt in einer Verordnung die Aufgaben, das Verfahren und die Organisation der Ombudsstelle sowie
-die Entschädigung der Ombudsperson.
 
 5. Teil: Finanzen und Liegenschaften
 Finanzhaushalt
@@ -2701,29 +2852,32 @@ Finanzausgleich
 
 Art. 236 1 Der Finanzausgleich schafft die Voraussetzung dafür,
 dass die Kirchgemeinden ihren Auftrag gemäss Kirchenordnung erfüllen können.
-
-60
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-181.10
-
 2 Er sorgt für eine ausgewogene Steuerbelastung unter den Kirchgemeinden.
 3 Die Finanzverordnung regelt die Einzelheiten.
 
-Art. 237 1 Der Kirchenrat erlässt Vorgaben für die Rechnungs- Rechnungsführung und
-führung und Rechnungsprüfung in den Kirchgemeinden.
-Rechnungs2 Er erstellt die Gesamtrechnung der Kirchgemeinden und der
-prüfung
+Rechnungsführung und
+Rechnungsprüfung
+
+Art. 237 1 Der Kirchenrat erlässt Vorgaben für die Rechnungsführung und Rechnungsprüfung in den Kirchgemeinden.
+2 Er erstellt die Gesamtrechnung der Kirchgemeinden und der
 Landeskirche.
-Art. 238 1 Die Kirchenpflegen erheben die Kollekten gemäss Kollekten und
+
+Kollekten und
 Sammlungen
+
+Art. 238 1 Die Kirchenpflegen erheben die Kollekten gemäss
 Kirchenordnung.
 2 Sie führen die vom Kirchenrat angeordneten Kollekten und
 Sammlungen durch. Im Übrigen entscheiden sie über die Verwendung
 der Kollekten selber.
 3 Solche Mittel dürfen nicht für Ausgaben verwendet werden, die
 durch Steuern oder andere Mittel zu decken sind.
+
+64
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
 
 2. Abschnitt: Finanzen der Landeskirche
 Art. 239 Die Landeskirche finanziert sich durch
@@ -2743,39 +2897,39 @@ c. des von der Kirchensynode festgesetzten Beitragssatzes.
 3 Die Kirchensynode legt den Beitragssatz so fest, dass bei einem
 wirtschaftlichen Mitteleinsatz ein mittelfristig ausgeglichener Finanzhaushalt der Landeskirche erreicht wird.
 Art. 241 Die Landeskirche verwendet ihre Mittel für
-a. Beiträge an die Kirchgemeinden,
-b. die Löhne der Pfarrerinnen und Pfarrer,
-c. Dienste, Institutionen und Aufgaben der Landeskirche,
-
-1. 1. 23 - 119
-
 Mittelverwendung
-
-61
-
-181.10
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-d. die Behörden und Organe der Landeskirche und der kirchlichen
+Beiträge an die Kirchgemeinden,
+die Löhne der Pfarrerinnen und Pfarrer,
+Dienste, Institutionen und Aufgaben der Landeskirche,
+die Behörden und Organe der Landeskirche und der kirchlichen
 Bezirke,
-e. Beiträge an den Schweizerischen Evangelischen Kirchenbund und
-seine Hilfswerke sowie an weitere Institutionen und Werke.
-Fonds
+e.34 Beiträge an die Evangelisch-reformierte Kirche Schweiz, das Hilfswerk der Evangelischen Kirchen Schweiz HEKS sowie an weitere
+Institutionen und Werke.
+a.
+b.
+c.
+d.
 
-Art. 242 1 Die Landeskirche verfügt über Fonds für kirchliche
+Art. 242 1 Die Landeskirche verfügt über Fonds für kirchliche Fonds
 Zwecke.
 2 Der Kirchenrat verwaltet und verwendet solche Fonds gemäss
 den jeweiligen Vorschriften.
 
 3. Abschnitt: Liegenschaften in den Kirchgemeinden
-Erstellung
-und Unterhalt
-
-Art. 24326 1 Die Kirchgemeinden sind zuständig für den Bau, den
-Unterhalt und die Nutzung von Kirchen, Kirchgemeindehäusern, Pfarrhäusern, Pfarrwohnungen und weiteren kirchlichen Liegenschaften,
+Art. 24326 1 Die Kirchgemeinden sind zuständig für den Bau, den Erstellung
+Unterhalt und die Nutzung von Kirchen, Kirchgemeindehäusern, Pfarr- und Unterhalt
+häusern, Pfarrwohnungen und weiteren kirchlichen Liegenschaften,
 sofern nicht aufgrund besonderer Rechtsverhältnisse der Kanton oder
 Dritte zuständig sind.
+
+1. 4. 23 - 120
+
+65
+
+181.10
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
 2 Der Kirchenrat führt zuhanden der Finanzplanung der Landeskirche ein Verzeichnis der kirchlichen Liegenschaften der Kirchgemeinden. Er erhebt den Raum- und Unterhaltsbedarf.
 3 Der Kirchenrat kann Vorschriften für den Bau, den Unterhalt
 und die Nutzung kirchlicher Liegenschaften sowie für den Raumbedarf der Kirchgemeinden erlassen.
@@ -2807,16 +2961,14 @@ Art. 246 Das Grossmünster, das Fraumünster und die Kirche
 St. Peter in Zürich stehen der Kirchensynode und dem Kirchenrat für
 Gottesdienste und kirchliche Veranstaltungen unentgeltlich zur Verfügung.
 
-62
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-181.10
-
-Art. 24726 1 Jede Kirchgemeinde ist Eigentümerin mindestens eines AmtswohnunPfarrhauses oder einer Pfarrwohnung. Der Kirchenrat kann Ausnahmen gen und Amtsräume der
-bewilligen.
+Amtswohnungen und Amtsräume der
 Pfarrerinnen
-2 Die Kirchgemeinde stellt Pfarrerinnen und Pfarrern, die in dieser und Pfarrer
+und Pfarrer
+
+Art. 24726 1 Jede Kirchgemeinde ist Eigentümerin mindestens eines
+Pfarrhauses oder einer Pfarrwohnung. Der Kirchenrat kann Ausnahmen
+bewilligen.
+2 Die Kirchgemeinde stellt Pfarrerinnen und Pfarrern, die in dieser
 Kirchgemeinde auf ein Stellenpensum von mindestens 50% gewählt
 sind, ein Pfarrhaus oder eine Pfarrwohnung zur Verfügung.
 3 Die Kirchgemeinde stellt Pfarrerinnen oder Pfarrern Amtsräume
@@ -2827,6 +2979,12 @@ Pfarrwohnung keine Amtsräume aufweist.
 4 Der Kirchenrat regelt die Einzelheiten bezüglich Pfarrhaus, Pfarrwohnung und Amtsräume in einer Verordnung. Er setzt insbesondere
 die von Pfarrerinnen und Pfarrern zu leistende Entschädigung für die
 Nutzung von Pfarrhaus oder Pfarrwohnung fest.
+
+66
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
 
 6. Teil: Übergangs- und Schlussbestimmungen
 Art. 248 1 Vorhaben mindestens einer Kirchgemeinde, welche Abweichungen
@@ -2845,39 +3003,30 @@ synode und Kirchenrat sind bis zum Inkrafttreten der in dieser Kirchenordnung vo
 die Bestimmungen dieser Kirchenordnung sowie abweichende Beschlüsse von Kirchensynode und Kirchenrat.
 Art. 250 1 Kirchgemeindeordnungen sowie weitere Erlasse und b. KirchgemeinAnordnungen der Kirchgemeinden, Kirchgemeindeverbände und Kirch- den und Kirchgemeinschaften bleiben anwendbar, soweit sie nicht dieser Kirchen- gemeinschaften
 ordnung und ihren Ausführungsbestimmungen widersprechen.
+2 Kirchgemeinden, Kirchgemeindeverbände und Kirchgemeinschaften passen ihre Kirchgemeindeordnungen, Statuten, Erlasse und Anordnungen binnen dreier Jahre nach Inkrafttreten dieser Kirchenordnung
+an.
+Art. 251 Behörden und Organe bleiben im Amt, bis die Amts- Amtsdauer
+dauer nach bisherigem Recht abgelaufen ist. Der Kirchenrat bestimmt
+den Zeitpunkt der Erneuerungswahlen.
+Art. 252 Die Vereinigung der kirchlichen Bezirke Zürich links Bezirk und
+der Limmat und Zürich rechts der Limmat gemäss Art. 180 dieser Kir- Diakonatschenordnung sowie die Neugliederung der Diakonatskapitel gemäss kapitel Zürich
+Art. 194 dieser Kirchenordnung erfolgen auf den 1. Juli 2011.
+Art. 253 1 Pfarrerinnen und Pfarrer, deren Amtsdauer mit Inkraft- Arbeitstreten des Kirchengesetzes10 geendet hat, treten in den Stand der Stell- verhältnis von
+Pfarrerinnen
+vertretung gemäss Art. 121 dieser Kirchenordnung.
+und Pfarrern
+2 Die Wahl der Pfarrerinnen und Pfarrer für die neue Amtsdauer
+erfolgt an der Urne nach den Bestimmungen des Gesetzes über die
+politischen Rechte7 betreffend die Bestätigungswahl. Der Kirchenrat
+bestimmt deren Zeitpunkt und regelt die Einzelheiten des Verfahrens.
+1. 4. 23 - 120
 
-1. 1. 23 - 119
-
-63
+67
 
 181.10
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
-2 Kirchgemeinden, Kirchgemeindeverbände und Kirchgemeinschaften passen ihre Kirchgemeindeordnungen, Statuten, Erlasse und Anordnungen binnen dreier Jahre nach Inkrafttreten dieser Kirchenordnung
-an.
-
-Amtsdauer
-
-Art. 251 Behörden und Organe bleiben im Amt, bis die Amtsdauer nach bisherigem Recht abgelaufen ist. Der Kirchenrat bestimmt
-den Zeitpunkt der Erneuerungswahlen.
-
-Bezirk und
-Diakonatskapitel Zürich
-
-Art. 252 Die Vereinigung der kirchlichen Bezirke Zürich links
-der Limmat und Zürich rechts der Limmat gemäss Art. 180 dieser Kirchenordnung sowie die Neugliederung der Diakonatskapitel gemäss
-Art. 194 dieser Kirchenordnung erfolgen auf den 1. Juli 2011.
-
-Arbeitsverhältnis von
-Pfarrerinnen
-und Pfarrern
-
-Art. 253 1 Pfarrerinnen und Pfarrer, deren Amtsdauer mit Inkrafttreten des Kirchengesetzes10 geendet hat, treten in den Stand der Stellvertretung gemäss Art. 121 dieser Kirchenordnung.
-2 Die Wahl der Pfarrerinnen und Pfarrer für die neue Amtsdauer
-erfolgt an der Urne nach den Bestimmungen des Gesetzes über die
-politischen Rechte7 betreffend die Bestätigungswahl. Der Kirchenrat
-bestimmt deren Zeitpunkt und regelt die Einzelheiten des Verfahrens.
 3 Der Kirchenrat legt den Beginn der neuen Amtsdauer fest. Sie
 endet am 30. Juni 2016.
 4 Auf Beginn dieser Amtsdauer erfolgt die Anstellung von Pfarrerinnen und Pfarrern in Institutionen gemäss Art. 127 dieser Kirchenordnung.
@@ -2894,13 +3043,6 @@ Jahres nach Inkrafttreten dieser Änderung der Kirchenordnung um.
 II. Die oder der Vorsitzende des Pfarrkonventes und die Vertretung des Pfarrkonventes in der Kirchenpflege gemäss Art. 114 Abs. 3
 lit. b werden binnen sechs Monaten nach dem Inkrafttreten dieser Änderung der Kirchenordnung für den Rest der Amtsdauer 2016–2020
 der Pfarrerinnen und Pfarrer bestimmt.
-
-64
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-181.10
-
 III. Die Pfarrdienstordnung gemäss Art. 115 Abs. 1 und die Geschäftsordnung gemäss Art. 162 Abs. 5 sind binnen eines Jahres nach
 Inkrafttreten dieser Änderung der Kirchenordnung zu erlassen. Im
 Übrigen gilt für die Kirchgemeindeordnungen, Statuten, Erlasse und
@@ -2913,6 +3055,12 @@ b. Kirchgemeinden, die nicht mehr als 2000 Mitglieder zählen, verfügen im Pfar
 1. von 901 bis 1500 Mitglieder über 80 Stellenprozent,
 2. von 1501 bis 2000 Mitglieder über 100 Stellenprozent.
 c. Pro Anzahl Mitglieder, die der Hälfte des mittleren landeskirchlichen Quorums entspricht, werden 5 Stellenprozent gewährt.
+68
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
+
 VI. Die Kirchensynode fasst erstmals für die Amtsdauer 2024–2028
 der Pfarrerinnen und Pfarrer gemäss Art. 116 Abs. 4 und 117 Abs. 2
 Beschluss.
@@ -2932,14 +3080,6 @@ a. Art. 151 a Abs. 2, wenn der Vertrag über den Zusammenschluss
 von den Stimmberechtigten bereits beschlossen ist,
 b. Art. 151 a Abs. 3, wenn die Kirchgemeindeordnung der zusammengeschlossenen Kirchgemeinde von den Stimmberechtigten oder
 vom Kirchgemeindeparlament bereits beschlossen ist.
-1. 1. 23 - 119
-
-65
-
-181.10
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
 IX. Art. 170 Abs. 2 ist auf Pfarrwahlkommissionen anwendbar, die
 nach dem Inkrafttreten dieser Änderung der Kirchenordnung eingesetzt werden.
 X. Die Bezirkskirchenpflegen erlassen binnen eines Jahres nach
@@ -2952,6 +3092,22 @@ XIII. Art. 217 Abs. 3 lit. a–c und e sind erstmals auf die Neuwahl des
 Kirchenrates für die Amtsdauer 2019–2023 anwendbar.
 XIV. Auf im Zeitpunkt des Inkrafttretens dieser Änderung der Kirchenordnung hängige Verfahren finden Art. 228 Abs. 1 lit. c sowie
 Abs. 3 und 4 keine Anwendung.
+
+1. 4. 23 - 120
+
+69
+
+181.10
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+Übergangsbestimmungen zur Änderung vom 12. Juli 2022
+(OS 78, 57)
+I. Die gemäss Art. 177 Abs. 1 der Kirchenordnung in der Fassung
+vom 17. März 2009 bestehenden Kirchgemeinschaften der Landeskirche
+gelten als anerkannt.
+II. Die Festlegung der Kapitel gemäss Art. 180 Abs. 2 kann erstmals auf den 1. Juli 2024 erfolgen. Im Übrigen regelt der Kirchenrat die
+Einzelheiten.
 
 1
 
@@ -2970,17 +3126,7 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 13 LS 181.41.
 14 SR 210.
 15 SR 311.0.
-2
-
-66
-
-Evangelisch-reformierte Landeskirche – Kirchenordnung
-
-181.10
-
-16
-
-Fassung gemäss B vom 5. Januar 2010 (OS 65, 516). In Kraft seit 1. September
+16 Fassung gemäss B vom 5. Januar 2010 (OS 65, 516). In Kraft seit 1. September
 2010.
 17 Fassung gemäss B vom 26. November 2013 (OS 69, 598; ABl 2013-11-29). In
 Kraft seit 1. Januar 2015.
@@ -2990,7 +3136,17 @@ seit 1. Januar 2015.
 Kraft seit 1. April 2016.
 20 Fassung gemäss B vom 13. Juni 2017 (OS 72, 576; ABl 2017-06-16). In Kraft
 seit 1. Januar 2018.
-21 Fassung gemäss B vom 13. Juni 2017 (OS 72, 576; ABl 2017-06-16). In Kraft
+2
+
+70
+
+Evangelisch-reformierte Landeskirche – Kirchenordnung
+
+181.10
+
+21
+
+Fassung gemäss B vom 13. Juni 2017 (OS 72, 576; ABl 2017-06-16). In Kraft
 seit 1. Juli 2018.
 22 Fassung gemäss B vom 28. November 2017 (OS 73, 168; ABl 2017-12-01). In
 Kraft seit 1. Juli 2018.
@@ -3014,9 +3170,15 @@ Kraft seit 1. Januar 2022.
 seit 1. Juli 2022.
 32 Fassung gemäss B vom 27. September 2022 (OS 77, 555; ABl 2022-09-30). In
 Kraft seit 1. Januar 2023.
-1. 1. 23 - 119
+33 Eingefügt durch B vom 12. Juli 2022 (OS 78, 57; ABl 2022-07-15). In Kraft seit
+1. März 2023.
+34 Fassung gemäss B vom 12. Juli 2022 (OS 78, 57; ABl 2022-07-15). In Kraft seit
+1. März 2023.
+35 Aufgehoben durch B vom 12. Juli 2022 (OS 78, 57; ABl 2022-07-15). In Kraft
+seit 1. März 2023.
+1. 4. 23 - 120
 
-67
+71
 
 181.10
 
@@ -3094,7 +3256,7 @@ Uster
 Volketswil
 Wangen-Brüttisellen
 
-68
+72
 
 Evangelisch-reformierte Landeskirche – Kirchenordnung
 
@@ -3176,9 +3338,9 @@ Steinmaur-Neerach
 Wehntal15
 Weiach
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
-69
+73
 
 181.10
 Bezirk Dietikon24
@@ -3198,4 +3360,4 @@ Eglise évangélique réformée zurichoise de langue française
 Chiesa Evangelica di Lingua Italiana di Zurigo
 Iglesia Evangélica Hispana del Cantón de Zúrich
 
-70
+74
