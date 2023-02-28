@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/511"
 title: "Ordinanza del 15 agosto 2018 sull'integrazione degli stranieri (OIntS)"
 short: "OIntS"
 lang: "it"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20190501/it/xml/fedlex-data-admin-ch-eli-cc-2018-511-20190501-it-xml-2.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20230301/it/xml/fedlex-data-admin-ch-eli-cc-2018-511-20230301-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’integrazione degli stranieri
 
 (OIntS)
 
-del 15 agosto 2018 (Stato 1° maggio 2019)
+del 15 agosto 2018 (Stato 1° marzo 2023)
 
 Il Consiglio federale svizzero,
 
@@ -193,19 +193,21 @@ In merito alla promozione della prima integrazione dei rifugiati riconosciuti e 
 
 <sup>2</sup> La somma forfettaria si basa sull’indice nazionale dei prezzi al consumo al 31 ottobre 2018. Alla fine di ogni anno la SEM adatta a tale indice la somma per l’anno civile seguente.
 
+<sup>2bis</sup> Per le persone ammesse provvisoriamente, i rifugiati riconosciuti e le persone bisognose di protezione titolari di un permesso di dimora che in precedenza hanno beneficiato di una protezione provvisoria senza permesso di dimora, la somma forfettaria per persona è ridotta in ragione dell’importo delle prestazioni già corrisposte nel quadro di programmi della Confederazione per misure di sostegno a favore della persona in questione.[^9]
+
 <sup>3</sup> La SEM versa la somma forfettaria sulla base di accordi di programma a favore dei programmi cantonali d’integrazione.
 
 <sup>4</sup> Versa la somma forfettaria ai Cantoni due volte l’anno in virtù del numero di decisioni effettive riguardanti persone di cui al capoverso 1; sono determinanti le cifre della banca dati Finanziamento Asilo.
 
 <sup>5</sup> I Cantoni possono impiegare la somma forfettaria anche per misure ai sensi dell’articolo 14*a* capoverso 3 lettere c ed e volte a promuovere l’integrazione dei richiedenti l’asilo oggetto di una procedura ampliata.
 
-<sup>6</sup> I Cantoni possono impiegare la somma forfettaria anche per misure d’integrazione a favore di persone ammesse provvisoriamente, rifugiati riconosciuti e persone bisognose di protezione titolari di un permesso di dimora, attuate nelle strutture ordinarie dell’aiuto sociale cantonale e considerate alla stregua di prestazioni assistenziali secondo l’articolo 3 della legge federale del 24 giugno 1977[^9] sull’assistenza.
+<sup>6</sup> I Cantoni possono impiegare la somma forfettaria anche per misure d’integrazione a favore di persone ammesse provvisoriamente, rifugiati riconosciuti e persone bisognose di protezione titolari di un permesso di dimora, attuate nelle strutture ordinarie dell’aiuto sociale cantonale e considerate alla stregua di prestazioni assistenziali secondo l’articolo 3 della legge federale del 24 giugno 1977[^10] sull’assistenza.
 
 ###### Art. 16 Altri contributi a favore dei programmi cantonali d’integrazione (art. 58 cpv. 2 LStrI)
 
 <sup>1</sup> Dopo aver sentito i Cantoni, il DFGP stabilisce la ripartizione dei contributi finanziari secondo l’articolo 58 capoverso 3 LStrI che sono stati versati ai Cantoni a favore dei programmi cantonali d’integrazione.
 
-<sup>2</sup> La SEM versa i contributi sulla base di un accordo di programma secondo l’articolo 20*a*LSu[^10]. In via eccezionale è possibile prevedere i contributi anche in accordi di prestazione o concederli mediante decisione.
+<sup>2</sup> La SEM versa i contributi sulla base di un accordo di programma secondo l’articolo 20*a*LSu[^11]. In via eccezionale è possibile prevedere i contributi anche in accordi di prestazione o concederli mediante decisione.
 
 <sup>3</sup> Le spese dei Cantoni per finanziare i programmi cantonali d’integrazione devono corrispondere almeno all’importo del contributo federale secondo l’articolo 58 capoverso 3 LStrI.
 
@@ -215,7 +217,7 @@ In merito alla promozione della prima integrazione dei rifugiati riconosciuti e 
 
 <sup>2</sup> Nel quadro dei programmi cantonali d’integrazione, i Cantoni possono versare un finanziamento iniziale per promuovere innovazioni nelle strutture ordinarie. In linea di principio le istituzioni delle strutture ordinarie partecipano alle spese almeno in parti uguali.
 
-<sup>2bis</sup> Nel quadro di programmi cantonali d’integrazione i Cantoni possono finanziare misure per l’ulteriore sviluppo concettuale e qualitativo dei programmi nonché le loro valutazioni allo scopo di assicurare il raggiungimento degli obiettivi strategici.[^11]
+<sup>2bis</sup> Nel quadro di programmi cantonali d’integrazione i Cantoni possono finanziare misure per l’ulteriore sviluppo concettuale e qualitativo dei programmi nonché le loro valutazioni allo scopo di assicurare il raggiungimento degli obiettivi strategici.[^12]
 
 <sup>3</sup> Non sono computabili i compiti amministrativi di carattere generale, in particolare i compiti dei servizi competenti per questioni inerenti all’integrazione nonché dei servizi che fungono da interlocutori cantonali per le questioni inerenti all’integrazione secondo gli articoli 4 e 5.
 
@@ -232,7 +234,7 @@ I rapporti illustrano in particolare:
 - c. gli indicatori importanti riguardanti le misure attuate;
 - d. il coordinamento delle misure cantonali d’integrazione, nonché la collaborazione dei servizi e delle organizzazioni competenti per le questioni inerenti all’integrazione.
 
-<sup>3</sup> La SEM svolge una funzione di controllo in base a una strategia di vigilanza finanziaria sui programmi cantonali d’integrazione orientata alla gestione dei rischi. Sono applicabili le disposizioni della LSu[^12].
+<sup>3</sup> La SEM svolge una funzione di controllo in base a una strategia di vigilanza finanziaria sui programmi cantonali d’integrazione orientata alla gestione dei rischi. Sono applicabili le disposizioni della LSu[^13].
 
 <sup>4</sup> Ogni Cantone deve disporre di una strategia di vigilanza finanziaria sul proprio programma cantonale d’integrazione orientata alla gestione dei rischi. Informa la SEM in merito alla propria attività di vigilanza finanziaria.
 
@@ -304,9 +306,9 @@ I membri della CFM sono tenuti a tutelare il segreto sulle loro deliberazioni.
 
 <sup>2</sup> Mette a disposizione della CFM una segreteria indipendente.
 
-# Sezione 6: Disposizioni finali[^13]
+# Sezione 6: Disposizioni finali[^14]
 
-###### Art. 29a[^14] Disposizione transitoria della modifica del 10 aprile 2019
+###### Art. 29a[^15] Disposizione transitoria della modifica del 10 aprile 2019
 
 <sup>1</sup> Per le decisioni emesse dopo il 1° maggio 2019, la SEM versa la totalità della somma forfettaria di 18 000 franchi per persona di cui all’articolo 15 capoverso 1, a condizione che gli accordi di programma in essere siano integrati con le misure volte a promuovere la prima integrazione (art. 14*a* cpv. 3) nel quadro di un accordo aggiuntivo da concludersi entro il 30 novembre 2019. In assenza di un accordo aggiuntivo continua a essere versata una somma forfettaria a favore dell’integrazione dell’importo di 6000 franchi.
 
@@ -318,7 +320,7 @@ I membri della CFM sono tenuti a tutelare il segreto sulle loro deliberazioni.
 
 ###### Art. 30 Abrogazione di un altro atto normativo
 
-L’ordinanza del 24 ottobre 2007[^15] sull’integrazione degli stranieri è abrogata.
+L’ordinanza del 24 ottobre 2007[^16] sull’integrazione degli stranieri è abrogata.
 
 ###### Art. 31
 
@@ -332,10 +334,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^6]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
 [^7]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
 [^8]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
-[^9]: RS 851.1
-[^10]: RS 616.1
-[^11]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
-[^12]: RS 616.1
-[^13]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
-[^14]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
-[^15]: [RU 2007 5551, 2013 5351, 2017 6543, 2018 745]
+[^9]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 1° mar. 2023 (RU 2023 46).
+[^10]: RS 851.1
+[^11]: RS 616.1
+[^12]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
+[^13]: RS 616.1
+[^14]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
+[^15]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1229).
+[^16]: [RU 2007 5551, 2013 5351, 2017 6543, 2018 745]
