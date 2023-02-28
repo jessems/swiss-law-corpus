@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.010"
 title: "Dekret über die Aufgaben der Direktionen und der Staatskanzlei und die Direktionsbezeichnungen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/213530/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24141"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Dekret
 über die Aufgaben der Direktionen und der Staatskanzlei und die
 Direktionsbezeichnungen (ADSD)
-vom 11.09.2019 (Stand 01.01.2020)
+vom 11.09.2019 (Stand 01.03.2023)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz,
@@ -56,7 +56,6 @@ f
 g
 h
 i
-1)
 
 wirtschaftliche Entwicklung,
 Arbeitsmarkt,
@@ -71,6 +70,7 @@ Natur- und Bodenschutz,
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 19-052
+1)
 
 152.010
 k
@@ -181,15 +181,14 @@ Die Finanzdirektion erfüllt die ihr zugeteilten Aufgaben auf folgenden Gebieten
 a
 b
 c
-d
-e
+d*
 
 Finanzhaushalt,
 Personal,
 Steuern,
-Informations- und Kommunikationstechnologie,
-Organisationsentwicklung.
-
+Steuerung des Einsatzes der Informations- und Telekommunikationstechnologie (ICT) und ICT-Grundversorgung,
+e * Organisationsentwicklung,
+f * Informationssicherheit.
 Art. 7
 Bildungs- und Kulturdirektion
 1
@@ -208,21 +207,21 @@ a
 b
 c
 d
-e
-f
 
 Hochbau und Immobilien,
 Strassen- und Wasserbau,
 öffentlicher Verkehr,
 Wassernutzung und Gewässerregulierung,
-Gewässerschutz,
-Abfall,
 
 152.010
+e
+f
 g
 
 4
 
+Gewässerschutz,
+Abfall,
 Baubeschwerden.
 
 Art. 9
@@ -238,7 +237,8 @@ e
 f
 g
 h
-i
+i*
+k*
 
 politische Planung,
 politische Rechte,
@@ -248,7 +248,9 @@ Sprachen,
 begleitende Rechtsetzung,
 bernjurassische Angelegenheiten,
 Gleichstellung von Frau und Mann,
-Archivierung.
+Archivierung,
+Steuerung der Digitalisierung der Verwaltung, in Zusammenarbeit mit der
+Finanzdirektion.
 
 Art. 10
 Gesetzestechnischer Nachvollzug
@@ -260,9 +262,8 @@ Art. 11
 Inkrafttreten
 1
 Dieses Dekret tritt am 1. Januar 2020 in Kraft.
-2
-
 Der Regierungsrat bestimmt den Zeitpunkt der Anwendung von Artikel 3 Absatz 1 Buchstabe c.1)
+2
 
 Bern, 11. September 2019
 
@@ -281,18 +282,43 @@ Der Generalsekretär: Trees
 Änderungstabelle - nach Beschluss
 Beschluss
 11.09.2019
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
 
 Inkrafttreten
 01.01.2020
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Element
 Erlass
+Art. 6 Abs. 1, d
+Art. 6 Abs. 1, e
+Art. 6 Abs. 1, f
+Art. 9 Abs. 1, i
+Art. 9 Abs. 1, k
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
 19-052
+23-005
+23-005
+23-005
+23-005
+23-005
 
 152.010
 
@@ -301,15 +327,40 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 6 Abs. 1, d
+Art. 6 Abs. 1, e
+Art. 6 Abs. 1, f
+Art. 9 Abs. 1, i
+Art. 9 Abs. 1, k
 
 Beschluss
 11.09.2019
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
 
 Inkrafttreten
 01.01.2020
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
 19-052
+23-005
+23-005
+23-005
+23-005
+23-005

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.010"
 title: "Dekret über die Aufgaben der Direktionen und der Staatskanzlei und die Direktionsbezeichnungen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/213530/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24141"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Décret
 sur les tâches des Directions et de la Chancellerie d’Etat et sur la
 désignation des Directions (DTDD)
-du 11.09.2019 (état au 01.01.2020)
+du 11.09.2019 (état au 01.03.2023)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 21, alinéa 1 de la loi du 20 juin 1995 sur l’organisation du Conseilexécutif et de l’administration (loi d’organisation, LOCA)1),
@@ -56,7 +56,6 @@ f
 g
 h
 i
-1)
 
 du développement économique,
 du marché de l’emploi,
@@ -71,6 +70,7 @@ de la protection de la nature et du sol,
 RSB 152.01
 * Tableaux des modifications à la fin du document
 19-052
+1)
 
 152.010
 k
@@ -184,15 +184,14 @@ domaines
 a
 b
 c
-d
-e
+d*
 
 des finances cantonales,
 du personnel,
 des impôts,
-des technologies de l’information et de la communication,
-du développement de l’organisation de l’administration.
-
+du pilotage de l'utilisation des technologies de l’information et de la communication (TIC) ainsi que de la fourniture des prestations TIC de base,
+e * du développement de l’organisation de l'administration,
+f * de la sécurité de l'information.
 Art. 7
 Direction de l’instruction publique et de la culture
 1
@@ -213,21 +212,21 @@ sont attribuées dans les domaines
 a
 b
 c
-d
-e
 
 du parc immobilier,
 de la construction des routes et de l’aménagement des eaux,
 des transports publics,
-de l’utilisation et de la régulation des eaux,
-de la protection des eaux,
 
 152.010
+d
+e
 f
 g
 
 4
 
+de l’utilisation et de la régulation des eaux,
+de la protection des eaux,
 des déchets,
 des recours en matière de construction.
 
@@ -244,7 +243,8 @@ e
 f
 g
 h
-i
+i*
+k*
 
 de la planification politique,
 des droits politiques,
@@ -254,7 +254,9 @@ des langues,
 de l’accompagnement législatif,
 des affaires du Jura bernois,
 de l’égalité entre la femme et l’homme,
-des archives.
+des archives,
+du pilotage de la numérisation de l'administration, en collaboration avec la
+Direction des finances.
 
 Art. 10
 Adaptation de la législation
@@ -265,10 +267,9 @@ Art. 11
 Entrée en vigueur
 1
 Le présent décret entre en vigueur le 1er janvier 2020.
-2
-
 Le Conseil-exécutif fixe la date d’entrée en vigueur de l’article 3, alinéa 1,
 lettre c.1)
+2
 
 Berne, le 11 septembre 2019
 
@@ -287,9 +288,19 @@ le secrétaire général: Trees
 Tableau des modifications par date de décision
 Décision
 11.09.2019
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
 
 Entrée en vigueur
 01.01.2020
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Elément
 
@@ -298,10 +309,25 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 6 al. 1, d
+Art. 6 al. 1, e
+Art. 6 al. 1, f
+Art. 9 al. 1, i
+Art. 9 al. 1, k
 
 première version
+modifié
+modifié
+introduit
+modifié
+introduit
 
 19-052
+23-005
+23-005
+23-005
+23-005
+23-005
 
 152.010
 
@@ -313,16 +339,41 @@ Elément
 Décision
 
 Texte législatif
+Art. 6 al. 1, d
+Art. 6 al. 1, e
+Art. 6 al. 1, f
+Art. 9 al. 1, i
+Art. 9 al. 1, k
 
 11.09.2019
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
 
 Entrée en vigueur
 01.01.2020
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+introduit
+modifié
+introduit
 
 19-052
+23-005
+23-005
+23-005
+23-005
+23-005
