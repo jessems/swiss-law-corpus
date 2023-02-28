@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224342/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/244332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Gebührentarif
 (GebT)
-vom 17. September 2019 (Stand 1. Januar 2023)
+vom 17. September 2019 (Stand 1. März 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 12 und 26 der Gebührenverordnung vom 24. Juni 2019,
 beschliesst:
@@ -59,9 +59,8 @@ Die Gebühren für Bescheinigungen betragen, soweit dieser Erlass keine
 andere Vorschrift enthält, zwischen 5.-- und 50.--.
 1
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
 1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 172.513
 Art. 6
@@ -412,8 +411,7 @@ Liegt der Kaufpreis über 2'000'000.-- beträgt die Gebühr 1'000.-- zuzüglich
 1
 
 Für weitere Verfügungen beim Vollzug des Bewilligungsgesetzes (BewG,
-SR 211.412.41), insbesondere Feststellungsverfügungen nach Art. 18
-BewG, betragen die Gebühren 100.-- bis 1'000.--.
+SR 211.412.41), insbesondere Feststellungsverfügungen nach Art. 18 BewG, betragen die Gebühren 100.-- bis 1'000.--.
 2
 
 Art. 13
@@ -633,8 +631,7 @@ an die Staatsanwaltschaft und die Kindes- und
 Erwachsenenschutzbehörde
 500.-Polizeilicher Gewahrsam
 4.1
-Gewahrsam, insbesondere Ausnüchterung,
-ohne Verpflegung: pro Tag
+Gewahrsam, insbesondere Ausnüchterung, ohne Verpflegung: pro Tag
 200.-4.2
 Gewahrsam mit Verpflegung: pro Tag
 300.-Verwaltungsaufträge
@@ -814,11 +811,17 @@ Verlängerung für ein weiteres Jahr
 10.-umfangreiche Abklärungen
 nach Aufwand
 
+Art. 18a * Ausländerrechtliche Gebühren bei Höchstbeträgen des Bundesrechts
+Der Kanton erhebt die Höchstbeträge nach der eidg. Verordnung über die
+Gebühren zum Ausländer- und Integrationsgesetz, soweit dieser Beschluss
+nichts anderes vorsieht.
+1
+
 Art. 19
 
 Aufenthalt von ausländischen Personen
 
-Die Gebühren für Bewilligungen und andere Verfügungen über den Aufenthalt von ausländischen Personen (Ausländerverordnung) betragen:
+Die Gebühren für Bewilligungen und andere Verfügungen über den Aufenthalt von ausländischen Personen betragen: *
 1
 
 1.
@@ -829,9 +832,6 @@ Die Gebühren für Bewilligungen und andere Verfügungen über den Aufenthalt vo
 6.
 7.
 8.
-9.
-10.
-11.
 
 Provisorische Bewilligung
 20.-- bis 70.-Androhung der Ausweisung
@@ -841,9 +841,21 @@ Provisorische Bewilligung
 20.-- bis 70.-Verwarnung
 bis 250.-andere Verfügung
 60.-- bis 1'000.-Eintrag einer Anmeldung, Zivilstands- oder Adressänderung
-10.-- bis 20.-Bestätigungen, Prüfung Verpflichtungserklärung
-20.-- bis 70.-Erteilung von schriftlichen Auskünften
-10.-- bis 70.-Umfangreiche Abklärungen
+10.-- bis 20.-9.
+Bestätigungen, Prüfung Verpflichtungserklärung
+20.-- bis 70.-10.
+Erteilung von schriftlichen Auskünften
+10.-- bis 70.-10a * Verlängerung Ausweis N (Asylsuchende) und S
+(Schutzbedürftige), sofern ein Familienmitglied erwerbstätig ist
+40.-13
+
+172.513
+11.
+
+Kanton Appenzell Innerrhoden
+
+Umfangreiche Abklärungen
+
 nach Aufwand
 
 Für besonders aufwändige Verrichtungen kann die Gebühr angemessen
@@ -858,12 +870,6 @@ Die Gebühren für Arbeitsbewilligungen von ausländischen Personen (Ausländerv
 1
 
 1.
-
-Jahresaufenthaltsbewilligung (pro Einheit)
-
-150.-13
-
-172.513
 2.
 3.
 4.
@@ -871,9 +877,8 @@ Jahresaufenthaltsbewilligung (pro Einheit)
 6.
 7.
 
-Kanton Appenzell Innerrhoden
-
-Praktikantinnen und Praktikanten, Aupairs, andere
+Jahresaufenthaltsbewilligung (pro Einheit)
+150.-Praktikantinnen und Praktikanten, Aupairs, andere
 Kurzaufenthaltsbewilligungen
 60.-- bis 150.-4-Monats-Bewilligungen
 35.-- bis 70.-Bewilligungen für Grenzgängerinnen und Grenzgänger 35.-- bis 70.-Ersatzgesuche
@@ -901,12 +906,18 @@ Die Gebühr für Grundstückschätzungen (Verordnung über die Grundstückschät
 
 1.
 
+14
+
+Erstmalige Schätzungen eines Grundstücks einschliesslich Erlass
+von Anzeigen und Mitteilungen: 1‰ des Verkehrswerts des Schätzobjekts bis 700'000.-- zuzüglich 0,2‰ des darüberliegenden Verkehrswerts, mindestens 60.-- höchstens 1'000.--;
+
+Kanton Appenzell Innerrhoden
 2.
 
 3.
 
-Erstmalige Schätzungen eines Grundstücks einschliesslich Erlass
-von Anzeigen und Mitteilungen: 1‰ des Verkehrswerts des Schätzobjekts bis 700'000.-- zuzüglich 0,2‰ des darüberliegenden Verkehrswerts, mindestens 60.-- höchstens 1'000.--;
+172.513
+
 Nachschätzungen von Um- oder Erweiterungsbauten oder Neuschätzung auf Begehren der Eigentümerin oder des Eigentümers: 1‰ der
 Differenz bis 700'000.-- zuzüglich 0,2‰ des darüberliegenden Betrags, mindestens 60.--, höchstens 1'000.--;
 Neuüberprüfung von Schätzungen von Amtes wegen,
@@ -917,12 +928,7 @@ zutreffen
 Die Gebühr für schriftliche Auskünfte oder Auszüge aus dem Schätzungskataster beträgt 10.-- bis 30.--.
 2
 
-14
-
-Kanton Appenzell Innerrhoden
 Art. 22
-
-172.513
 
 Schulwesen
 
@@ -960,10 +966,6 @@ Die Gebühren nach der Baugesetzgebung betragen:
 3.
 4.
 
-5.
-
-6.
-
 Ausnahmebewilligungen (Art. 77 BauG
 60.-- bis 2'000.-andere Entscheide, Verfügungen und Bewilligungen in
 Bausachen (Art. 90 BauG)
@@ -972,6 +974,16 @@ Grossbauten oder ungenügender Baueingaben erforderlich sind
 nach Aufwand
 Umweltverträglichkeitsprüfungen und -berichte, Augenscheine, Baukontrollen, Erstellung von Gutachten, Expertisen und dergleichen durch Amtsstellen oder Beauftragte
 nach Aufwand
+15
+
+172.513
+5.
+
+6.
+7.
+
+Kanton Appenzell Innerrhoden
+
 Fachkommission Heimatschutz und Fachkommission Denkmalpflege
 (Art. 65 Abs. 7 BauG)
 5.1
@@ -980,16 +992,7 @@ Begutachtungen
 Augenscheine, Gutachten, umfangreiche Abklärungen und dergleichen durch die Fachkommissionen oder ihre Beauftragten
 nach Aufwand
 Schätzungen der Schätzungskommission für die Bestimmung des Marktwerts des gesetzlichen Kaufsrechts (Art. 7a und 87 BauV)
-200.-- bis 2'000.--
-
-15
-
-172.513
-7.
-
-Kanton Appenzell Innerrhoden
-
-Aussenreklamen (StKB über Aussenreklamen und Anschlagstellen)
+200.-- bis 2'000.-Aussenreklamen (StKB über Aussenreklamen und Anschlagstellen)
 7.1
 Bewilligung von Gesuchen von Personen mit
 Wohnsitz ausserhalb des Kantons Appenzell
@@ -1028,12 +1031,6 @@ Die Gebühren beim Vollzug des Gesundheitsgesetzes und der Ausführungserlasse d
 
 1.
 
-2.
-
-3.
-4.
-5.
-
 16
 
 Erteilung, Verweigerung und Entzug von Berufsausübungsbewilligungen, ohne Inspektion
@@ -1042,17 +1039,24 @@ bei medizinischen Berufen
 500.-- bis 2'000.-1.2
 bei anderen Berufen des Gesundheitswesens
 200.-- bis
-1'500.-Erteilung, Verweigerung und Entzug von Bewilligungen
+1'500.--
+
+Kanton Appenzell Innerrhoden
+2.
+
+3.
+4.
+5.
+
+172.513
+
+Erteilung, Verweigerung und Entzug von Bewilligungen
 zum Betrieb privater Einrichtungen der Gesundheitsversorgung und von Wohn- und Pflegeeinrichtungen,
 ohne Inspektion
 500.-- bis 2'500.-Inspektion der Praxen und der Infrastruktur bewilligungspflichtiger Gesundheitsfachpersonen und Betriebe
 200.-- bis 1'000.-Verlängerung von befristeten Bewilligungen
 100.-- bis 1'500.-Verfügungen über Disziplinarmassnahmen
 200.-- bis 1'000.--
-
-Kanton Appenzell Innerrhoden
-
-172.513
 
 Die Gebühr für die Aufbewahrung von Krankengeschichten durch den
 Kanton oder von ihm Beauftragte beträgt:
@@ -1101,6 +1105,12 @@ Bewilligung für die Abgabe von Arzneimitteln und Tierarzneimitteln im Detailhan
 150.-- bis
 1'000.--
 
+17
+
+172.513
+
+Kanton Appenzell Innerrhoden
+
 Die Gebühren für den Vollzug der Krankenversicherungsgesetzgebung betragen: *
 5
 
@@ -1112,12 +1122,8 @@ zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
 200.-- bis 2'000.-Inspektionen
 200.-- bis 3'000.--
 
-17
-
-172.513
 Art. 28
 
-Kanton Appenzell Innerrhoden
 Arbeitsgesetzgebung
 
 Die Gebühren beim Vollzug des Arbeitsgesetzes (Art. 1 Vollzugsverordnung zum Arbeitsgesetz) betragen:
@@ -1165,7 +1171,6 @@ Die Gebühren beim Vollzug der Gesetzgebung über die Landwirtschaft
 1.
 
 2.
-3.
 
 18
 
@@ -1177,19 +1182,23 @@ Nachkontrollen
 nach Aufwand
 Milchwirtschaft: Kontroll- und Laborkosten (Hemmstoffe)
 gebührenfrei
+
+172.513
+
+Kanton Appenzell Innerrhoden
+3.
+
 Bodenrechtskommission
 3.1
 Kommissionsentscheide (Art. 3 Abs. 1 EG
 BGBB)
-30.-- bis 500.-3.2
+3.2
 Präsidialentscheide (Art. 3 Abs. 2 BGBB):
-60.-- bis 300.--
 
-Kanton Appenzell Innerrhoden
 Art. 30
 1
 
-172.513
+30.-- bis 500.-60.-- bis 300.--
 
 Alpgesetz
 
@@ -1249,18 +1258,20 @@ ganze Prüfung
 Teilprüfung
 200.-- bis 500.--
 
+19
+
+172.513
+
+Kanton Appenzell Innerrhoden
+
 Die Gebühren der Jagdprüfung sind mit der Anmeldung bei der Landesbuchhaltung einzuzahlen. Sie können Kandidatinnen oder Kandidaten, die
 nicht zur Prüfung zugelassen werden oder aus entschuldbaren Gründen
 nicht zur Prüfung antreten, auf Gesuch ganz oder teilweise rückerstattet
 werden.
 2
 
-19
-
-172.513
 Art. 33
 
-Kanton Appenzell Innerrhoden
 Fischerei
 
 Die Gebühren beim Vollzug der Gesetzgebung über die Fischerei betragen:
@@ -1304,8 +1315,6 @@ Die amtlichen Reiseauslagen werden pauschal entschädigt (Art. 6 EichgebV) bei E
 
 2. *
 
-3. *
-
 20
 
 von Tanksäulen
@@ -1320,17 +1329,22 @@ je Betrieb mit 10 oder mehr Zapfhähnen mit
 von Abgasmessgeräten
 a. *
 je Betrieb mit 1 Gerät mit
+
+45.-55.-65.-75.-40.--
+
+Kanton Appenzell Innerrhoden
+
+3. *
+
+172.513
+
 b. *
 je Betrieb mit 2 oder mehr Geräten mit
 c. *
 Graufilterzuschlag
 von anderen Messmitteln: je Betrieb mit
 
-45.-55.-65.-75.-40.-55.-40.-15.--
-
-Kanton Appenzell Innerrhoden
-
-172.513
+55.-40.-15.--
 
 Die amtlichen Auslagen im Eichwesen für die Reise und für den Transport
 von Gewichten zur Eichung und die Kontrollen von Waagen mit einer Wiegefähigkeit bis 2000 kg werden pauschal entschädigt. Sind in einem Betrieb
@@ -1375,8 +1389,8 @@ Dieser Standeskommissionsbeschluss tritt am 1. Januar 2020 in Kraft.
 
 Kanton Appenzell Innerrhoden
 
-Änderungstabelle – Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle – Nach Beschluss
+Beschluss
 
 Inkrafttreten
 
@@ -1623,6 +1637,36 @@ geändert
 
 2022-34
 
+14.02.2023
+
+01.03.2023
+
+Art. 18a
+
+eingefügt
+
+2023-3
+
+14.02.2023
+
+01.03.2023
+
+Art. 19 Abs. 1
+
+geändert
+
+2023-3
+
+14.02.2023
+
+01.03.2023
+
+Art. 19 Abs. 1, 10a
+
+eingefügt
+
+2023-3
+
 22
 
 172.513
@@ -1632,7 +1676,7 @@ Kanton Appenzell Innerrhoden
 Änderungstabelle – Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkrafttreten
 
@@ -1649,6 +1693,36 @@ Erlass
 Erstfassung
 
 2019-23
+
+Art. 18a
+
+14.02.2023
+
+01.03.2023
+
+eingefügt
+
+2023-3
+
+Art. 19 Abs. 1
+
+14.02.2023
+
+01.03.2023
+
+geändert
+
+2023-3
+
+Art. 19 Abs. 1, 10a
+
+14.02.2023
+
+01.03.2023
+
+eingefügt
+
+2023-3
 
 Art. 27 Abs. 5
 
@@ -1878,3 +1952,9 @@ geändert
 2020-18
 
 23
+
+172.513
+
+24
+
+Kanton Appenzell Innerrhoden
