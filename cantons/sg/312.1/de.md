@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.1"
 title: "Verordnung über die Ausübung von Berufen der Gesundheitspflege"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.1/versions/3165/show_as_json"
+version: "2023-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.1/versions/3437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16262"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausübung von Berufen der Gesundheitspflege
 
 (VBG)
 
-vom 21.06.2011 (Stand 01.06.2021)
+vom 21.06.2011 (Stand 01.03.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -96,15 +96,25 @@ als Verordnung:[^2]
 
 <sup>2</sup> Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie mit Bedingungen und Auflagen verbunden werden.
 
-###### Art. 7 b) Unselbständige Tätigkeit und Tätigkeit unter Aufsicht
+###### Art. 7 b) Unselbständige Tätigkeit\*
 
-<sup>1</sup> Keiner Bewilligung bedarf, wer einen Beruf der Gesundheitspflege unselbständig oder unter Aufsicht ausübt, soweit nicht besondere Bestimmungen eine Bewilligungspflicht festlegen.
+<sup>1</sup> Keiner Bewilligung bedarf, wer einen Beruf der Gesundheitspflege unselbständig ausübt, soweit nicht besondere Bestimmungen eine Bewilligungspflicht festlegen.\*
 
 <sup>2</sup> Zur unselbständigen Tätigkeit ist berechtigt, wer die Voraussetzungen für die selbständige Berufsausübung erfüllt.
 
-<sup>3</sup> Zur Tätigkeit unter Aufsicht ist berechtigt, wer über eine kantonal anerkannte Ausbildung im entsprechenden Fachbereich verfügt. Art. 22 der Verordnung über die medizinischen Berufe vom 21. Juni 2011[^4] wird sachgemäss angewendet.
+<sup>3</sup> …\*
 
-<sup>4</sup> Die Bestimmungen der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011[^5] bleiben vorbehalten.
+<sup>4</sup> Die Bestimmungen der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011[^4] bleiben vorbehalten.
+
+###### Art. 7a\* c) Tätigkeit unter Aufsicht
+
+<sup>1</sup> Keiner Bewilligung bedarf, wer einen Beruf der Gesundheitspflege unter Aufsicht ausübt, wenn:
+
+- a) die Tätigkeit als praktischer Teil einer Ausbildung ausgeübt wird;
+- b) die Ausbildungsstätte Vorgaben für die praktische Tätigkeit festgesetzt hat und deren Einhaltung kontrolliert;
+- c) der Abschluss der Ausbildung zur selbständigen Ausübung eines Berufs der Gesundheitspflege befähigt.
+
+<sup>2</sup> Vorbehalten bleiben besondere Bestimmungen, die eine Bewilligungspflicht festlegen.
 
 ###### Art. 8 Gesuch
 
@@ -166,14 +176,14 @@ als Verordnung:[^2]
 <sup>1</sup> Wer einen Beruf der Gesundheitspflege ausübt:
 
 - a) weist die Patientin oder den Patienten einer Ärztin oder einem Arzt zu, wenn Komplikationen auftreten oder der Verdacht auf Krankheiten besteht, die eine medizinische Abklärung oder Behandlung erfordern;
-- b) benachrichtigt die Kantonsärztin oder den Kantonsarzt, wenn Anhaltspunkte für eine meldepflichtige Krankheit[^6] bestehen;
+- b) benachrichtigt die Kantonsärztin oder den Kantonsarzt, wenn Anhaltspunkte für eine meldepflichtige Krankheit[^5] bestehen;
 - c) informiert die Patientin oder den Patienten, wenn diese oder dieser keinen Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung geltend machen kann.
 
 ###### Art. 17 b) Schweigepflicht
 
 <sup>1</sup> Wer einen Beruf der Gesundheitspflege ausübt, bewahrt Stillschweigen über Geheimnisse, die ihr oder ihm infolge des Berufs anvertraut worden sind, oder die sie oder er in dessen Ausübung wahrgenommen hat.
 
-<sup>2</sup> Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^7] wird sinngemäss angewendet.
+<sup>2</sup> Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^6] wird sinngemäss angewendet.
 
 ###### Art. 18 c) Aufzeichnungen
 
@@ -181,7 +191,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Aufzeichnungen enthalten Angaben über die Patientin oder den Patienten sowie über Zeitraum und Art der Behandlung.
 
-<sup>3</sup> Sie werden während zehn Jahren aufbewahrt. Die Bestimmungen von Art. 15 der Verordnung über die Ausübung der medizinischen Berufe vom 21. Juni 2011[^8] gelten sachgemäss.
+<sup>3</sup> Sie werden während zehn Jahren aufbewahrt. Die Bestimmungen von Art. 15 der Verordnung über die Ausübung der medizinischen Berufe vom 21. Juni 2011[^7] gelten sachgemäss.
 
 ## (3.2.) 2. Besondere Bestimmungen
 
@@ -210,7 +220,7 @@ als Verordnung:[^2]
 
 ###### Art. 22 Fähigkeitsnachweis
 
-<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Physiotherapeutin oder Physiotherapeut setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 47 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^9] voraus.
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Physiotherapeutin oder Physiotherapeut setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 47 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^8] voraus.
 
 ###### Art. 23 Tätigkeit
 
@@ -231,7 +241,7 @@ als Verordnung:[^2]
 
 ###### Art. 25 Fähigkeitsnachweis
 
-<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Ergotherapeutin oder Ergotherapeut setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 48 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^10] voraus.
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Ergotherapeutin oder Ergotherapeut setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 48 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^9] voraus.
 
 ###### Art. 26 Tätigkeit
 
@@ -241,7 +251,7 @@ als Verordnung:[^2]
 
 ###### Art. 27 Fähigkeitsnachweis
 
-<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Hebamme oder Entbindungspfleger setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 45 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^11] voraus.
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Hebamme oder Entbindungspfleger setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 45 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^10] voraus.
 
 ###### Art. 28 Tätigkeit a) Grundsatz
 
@@ -270,7 +280,7 @@ als Verordnung:[^2]
 
 ###### Art. 32 Fähigkeitsnachweis a) Grundsatz
 
-<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Pflegefachperson setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 49 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^12] voraus.
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Pflegefachperson setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 49 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^11] voraus.
 
 ###### Art. 33 b) Ausnahme
 
@@ -281,7 +291,7 @@ als Verordnung:[^2]
 
 ###### Art. 34 Tätigkeit
 
-<sup>1</sup> Pflegefachpersonen nehmen nach Art. 7 Abs. 2 der eidgenössischen Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^13] Massnahmen der Abklärung und Beratung, der Untersuchung und der Behandlung sowie der Grundpflege vor.
+<sup>1</sup> Pflegefachpersonen nehmen nach Art. 7 Abs. 2 der eidgenössischen Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^12] Massnahmen der Abklärung und Beratung, der Untersuchung und der Behandlung sowie der Grundpflege vor.
 
 ### (3.2.7.) g) Psychotherapeutin und Psychotherapeut
 
@@ -289,7 +299,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Psychotherapeutin oder Psychotherapeut setzt als Fähigkeitsnachweis voraus:
 
-- a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^14] beitragsberechtigten oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^15] akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
+- a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^13] beitragsberechtigten oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^14] akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
 - b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
 - c) eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende praktische klinische Tätigkeit in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen und Erwachsenen;
 - d) eine Weiterbildung zur Psychotherapeutin oder zum Psychotherapeuten, die auf einer wissenschaftlich anerkannten Psychotherapiemethode beruht, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die Weiterbildung hat die vertiefte Anwendung der gewählten Methoden auf die eigene Person sowie auf andere Personen unter fachlicher Kontrolle zu umfassen.
@@ -335,7 +345,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Psychologin oder Psychologe setzt als Fähigkeitsnachweis voraus:
 
-- a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^16] beitragsberechtigten oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^17] akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
+- a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^15] beitragsberechtigten oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^16] akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
 - b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
 - c) eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende praktische klinische Tätigkeit in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen und Erwachsenen.
 
@@ -457,7 +467,7 @@ als Verordnung:[^2]
 
 ###### Art. 54 Fähigkeitsnachweis
 
-<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Logopädin oder Logopäde setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 50 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^18] voraus.
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Logopädin oder Logopäde setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 50 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^17] voraus.
 
 ###### Art. 55 Tätigkeit
 
@@ -480,11 +490,11 @@ als Verordnung:[^2]
 
 ###### Art. 58 Fähigkeitsnachweis
 
-<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Ernährungsberaterin oder Ernährungsberater setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 50a der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^19] voraus.
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Ernährungsberaterin oder Ernährungsberater setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 50a der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^18] voraus.
 
 ###### Art. 59 Tätigkeit
 
-<sup>1</sup> Ernährungsberaterin und Ernährungsberater beraten auf ärztliche Anordnung hin oder in ärztlichem Auftrag Patientinnen und Patienten, die unter den in Art. 9b Abs. 1 der eidgenössischen Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^20] aufgeführten Krankheiten leiden.
+<sup>1</sup> Ernährungsberaterin und Ernährungsberater beraten auf ärztliche Anordnung hin oder in ärztlichem Auftrag Patientinnen und Patienten, die unter den in Art. 9b Abs. 1 der eidgenössischen Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^19] aufgeführten Krankheiten leiden.
 
 ### (3.2.17.) q) Rettungssanitäterin und Rettungssanitäter
 
@@ -498,13 +508,13 @@ als Verordnung:[^2]
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 62 [^21]
+###### Art. 62 [^20]
 
-###### Art. 63 [^22]
+###### Art. 63 [^21]
 
 ###### Art. 64 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Ausübung von Berufen der Gesundheitspflege vom 2. Februar 1982[^23] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Ausübung von Berufen der Gesundheitspflege vom 2. Februar 1982[^22] wird aufgehoben.
 
 ###### Art. 65 Übergangsbestimmungen a) Erteilte Bewilligungen
 
@@ -527,6 +537,10 @@ nGS 46–91
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–91 | 21.06.2011 | 01.09.2011 |
+| Art. 7 | Artikeltitel geändert | 2022-078 | 20.12.2022 | 01.03.2023 |
+| Art. 7, Abs. 1 | geändert | 2022-078 | 20.12.2022 | 01.03.2023 |
+| Art. 7, Abs. 3 | aufgehoben | 2022-078 | 20.12.2022 | 01.03.2023 |
+| Art. 7a | eingefügt | 2022-078 | 20.12.2022 | 01.03.2023 |
 | Art. 8, Abs. 2 | geändert | 2020-041 | 11.05.2021 | 01.06.2021 |
 | Art. 8, Abs. 2, a) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
 | Art. 8, Abs. 2, b) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
@@ -547,27 +561,30 @@ nGS 46–91
 | 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2, d) | aufgehoben | 2020-041 |
 | 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2, e) | aufgehoben | 2020-041 |
 | 11.05.2021 | 01.06.2021 | Art. 8, Abs. 3 | geändert | 2020-041 |
+| 20.12.2022 | 01.03.2023 | Art. 7 | Artikeltitel geändert | 2022-078 |
+| 20.12.2022 | 01.03.2023 | Art. 7, Abs. 1 | geändert | 2022-078 |
+| 20.12.2022 | 01.03.2023 | Art. 7, Abs. 3 | aufgehoben | 2022-078 |
+| 20.12.2022 | 01.03.2023 | Art. 7a | eingefügt | 2022-078 |
 
 [^1]: sGS 311.1.
 [^2]: Abgekürzt VBG. Im Amtsblatt veröffentlicht am 8. August 2011, ABl 2011, 1992 ff.; in Vollzug ab 1. September2011.
 [^3]: sGS 312.0.
-[^4]: sGS 312.0.
-[^5]: sGS 325.11.
-[^6]: Verordnung vom 13. Januar 1999 über die Meldung übertragbarer Krankheiten des Menschen, SR 818.141.1.
-[^7]: SR 311.0.
-[^8]: sGS 312.0.
+[^4]: sGS 325.11.
+[^5]: Verordnung vom 13. Januar 1999 über die Meldung übertragbarer Krankheiten des Menschen, SR 818.141.1.
+[^6]: SR 311.0.
+[^7]: sGS 312.0.
+[^8]: SR 832.102.
 [^9]: SR 832.102.
 [^10]: SR 832.102.
 [^11]: SR 832.102.
-[^12]: SR 832.102.
-[^13]: SR 832.112.31.
-[^14]: SR 414.20.
-[^15]: SR 414.71.
-[^16]: SR 414.20.
-[^17]: SR 414.71.
+[^12]: SR 832.112.31.
+[^13]: SR 414.20.
+[^14]: SR 414.71.
+[^15]: SR 414.20.
+[^16]: SR 414.71.
+[^17]: SR 832.102.
 [^18]: SR 832.102.
-[^19]: SR 832.102.
-[^20]: SR 832.112.31.
+[^19]: SR 832.112.31.
+[^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^23]: nGS 44–79 (sGS 312.1).
+[^22]: nGS 44–79 (sGS 312.1).
