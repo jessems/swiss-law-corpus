@@ -3,1160 +3,541 @@ jurisdiction: "VS"
 number: "823.1"
 title: "Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193054/fr"
+version: "2023-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/823.1/versions/3183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18647"
-format: "pdf"
+format: "lexwork"
 ---
 
 823.1
 
-Loi
-d'application de la loi fédérale sur les
-travailleurs détachés et de la loi fédérale sur
-le travail au noir
+Loi<br>d'application de la loi fédérale sur les travailleurs détachés et de la loi fédérale sur le travail au noir
+
 (LALDétLTN)
-du 12.05.2016 (état 01.01.2021)
+
+du 12.05.2016 (état 01.03.2023)
 
 Le Grand Conseil du canton du Valais
-vu la loi fédérale sur les mesures d'accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les
-contrats-types de travail du 8 octobre 1999 (Loi sur les travailleurs détachés, LDét) et son ordonnance du 21 mai 2003 (Odét);
+
+vu la loi fédérale sur les mesures d'accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail du 8 octobre 1999 (Loi sur les travailleurs détachés, LDét) et son ordonnance du 21 mai 2003 (Odét);
+
 vu la loi fédérale concernant des mesures en matière de lutte contre le travail au noir du 17 juin 2005 (Loi sur le travail au noir, LTN) et son ordonnance du 6 septembre 2006 (OTN);
+
 vu les articles 360a, 360b et 360c du Code suisse des obligations (CO);
+
 vu la loi cantonale sur le travail du 12 mai 2016;
+
 sur proposition du Conseil d'Etat,
-ordonne: 1)
 
-1 Dispositions générales
-Art. 1
+ordonne:[^1]
 
-But
+# 1 Dispositions générales
 
-La présente loi a pour but l'application des prescriptions fédérales en matière de travailleurs détachés et de lutte contre le travail au noir.
-1
+###### Art. 1 But
 
-2
+<sup>1</sup> La présente loi a pour but l'application des prescriptions fédérales en matière de travailleurs détachés et de lutte contre le travail au noir.
 
-Elle vise en particulier à:
+<sup>2</sup> Elle vise en particulier à:
 
-a)
+- a) assurer la prévention en matière de travail au noir et de dumping salarial et social;
+- b) mettre en oeuvre l'observation du marché du travail indigène et le contrôle du respect des contrats-types de travail comprenant des salaires minimaux obligatoires;
+- c) lutter contre le travail au noir et le dumping salarial et social;
+- d) coordonner les différentes activités des organes de contrôle dans le domaine du marché du travail;
+- e) protéger les entreprises et leurs collaborateurs contre la concurrence déloyale.
 
-assurer la prévention en matière de travail au noir et de dumping salarial et social;
+## 1.1 Organes compétents
 
-1)
+###### Art. 2 Conseil d'Etat
 
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Le Conseil d'Etat surveille l'exécution des prescriptions fédérales en matière de travailleurs détachés et de lutte contre le travail au noir.
 
-1
+<sup>2</sup> Il édicte les dispositions d'exécution et exerce en particulier les compétences suivantes:
 
-823.1
-b)
+- a) il institue la Commission tripartite cantonale (ci-après: Commission), dont il précise la composition, l'organisation, le fonctionnement et les tâches;
+- b) il désigne les services compétents pour l'application de la présente loi;
+- c) il approuve les objectifs et les priorités ainsi que les plans d'action définis par la Commission;
+- d) il conclut des accords de prestations avec l'autorité fédérale compétente;
+- e) il règle les modalités de collaboration avec les organes paritaires qui en font la demande;
+- f) il peut, dans le cadre de conventions collectives de travail étendues, déléguer des compétences de contrôles sur le terrain à des tiers; les auxiliaires engagés pour ces tâches sont assermentés par le Conseil d'Etat.
 
-c)
-d)
-e)
+###### Art. 3 Commission tripartite cantonale
 
-mettre en oeuvre l'observation du marché du travail indigène et le
-contrôle du respect des contrats-types de travail comprenant des salaires minimaux obligatoires;
-lutter contre le travail au noir et le dumping salarial et social;
-coordonner les différentes activités des organes de contrôle dans le
-domaine du marché du travail;
-protéger les entreprises et leurs collaborateurs contre la concurrence
-déloyale.
+<sup>1</sup> La Commission comprend, en nombre égal, des représentants des employeurs, des travailleurs et des représentants de l'Etat.
 
-1.1 Organes compétents
-Art. 2
+<sup>2</sup> Elle est chargée de l'observation du marché du travail, au sens de l'article 360b CO.
 
-Conseil d'Etat
+<sup>3</sup> Elle exerce la surveillance en matière d'application des lois fédérales sur les travailleurs détachés et sur le travail au noir. En particulier, elle:
 
-Le Conseil d'Etat surveille l'exécution des prescriptions fédérales en matière de travailleurs détachés et de lutte contre le travail au noir.
-1
+- a) élabore périodiquement un plan d'action et en fixe les objectifs et les priorités en matière de contrôle en tenant compte des recommandations fédérales;
+- b) met sur pied des campagnes de sensibilisation et d'information;
+- c) coordonne les activités d'observation du marché du travail.
 
-Il édicte les dispositions d'exécution et exerce en particulier les compétences suivantes:
-2
+<sup>4</sup> Elle est dotée d'un bureau exécutif représentatif de ses membres y siégeant et d'un secrétariat assuré par le Service de protection des travailleurs et des relations du travail (ci-après: Service).
 
-a)
+<sup>5</sup> Elle peut avoir recours à des experts permanents et non permanents.
 
-b)
-c)
-d)
-e)
-f)
+###### Art. 4 Organe cantonal de contrôle et de sanction
 
-il institue la Commission tripartite cantonale (ci-après: Commission),
-dont il précise la composition, l'organisation, le fonctionnement et les
-tâches;
-il désigne les services compétents pour l'application de la présente
-loi;
-il approuve les objectifs et les priorités ainsi que les plans d'action définis par la Commission;
-il conclut des accords de prestations avec l'autorité fédérale compétente;
-il règle les modalités de collaboration avec les organes paritaires qui
-en font la demande;
-il peut, dans le cadre de conventions collectives de travail étendues,
-déléguer des compétences de contrôles sur le terrain à des tiers; les
-auxiliaires engagés pour ces tâches sont assermentés par le Conseil
-d'Etat.
+<sup>1</sup> Le Service est l'organe cantonal de contrôle et de sanction au sens de la LDét et de la LTN.
 
-Art. 3
+<sup>2</sup> Il rend compte périodiquement au Conseil d'Etat et à la Confédération de ses activités.
 
-Commission tripartite cantonale
+<sup>3</sup> L'ensemble des compétences de contrôle dévolues au Service sont exercées par l'Inspection cantonale de l'emploi (ci-après: Inspection de l'emploi), laquelle:
 
-La Commission comprend, en nombre égal, des représentants des employeurs, des travailleurs et des représentants de l'Etat.
-1
+- a) \* procède aux contrôles et enquêtes, spontanément ou sur la base d’informations reçues;
+- b) \* établit les rapports de contrôle et d'enquête et les transmet aux autorités spéciales compétentes;
+- c) \* transmet au Ministère public, dans le cadre de l'application de la LTN, les dossiers relatifs aux infractions poursuivies d'office.
 
-Elle est chargée de l'observation du marché du travail, au sens de l'article
-360b CO.
-2
+<sup>4</sup> La loi fixant le statut des employés de l'Etat du Valais régit le statut des inspecteurs de l'emploi. Ceux-ci sont assermentés par le Conseil d'Etat, qui peut déléguer cette tâche au Département dont dépend le Service (ci-après: Département).
 
-2
+<sup>5</sup> Dans les secteurs économiques régis par une CCT étendue, le Service transmet les annonces des travailleurs détachés aux commissions professionnelles paritaires concernées ou à toute entité désignée par elles. \*
 
-823.1
-Elle exerce la surveillance en matière d'application des lois fédérales sur
-les travailleurs détachés et sur le travail au noir. En particulier, elle:
-3
+<sup>6</sup> Le Conseil d’Etat règle les exigences posées à l’endroit des inspecteurs de l’emploi, notamment les formations et les compétences professionnelles dont ils doivent bénéficier. \*
 
-a)
+###### Art. 4a \* Moyen de contrôle individuel informatisé \*
 
-b)
-c)
+<sup>1</sup> L’Etat établit, dans certains secteurs et professions, en accord avec les partenaires sociaux, un moyen de contrôle individuel informatisé permettant de vérifier de manière facilitée que les travailleurs et leur employeur respectent les conditions cumulatives prévues aux lettres a à e de l'alinéa 2 du présent article. \*
 
-élabore périodiquement un plan d'action et en fixe les objectifs et les
-priorités en matière de contrôle en tenant compte des recommandations fédérales;
-met sur pied des campagnes de sensibilisation et d'information;
-coordonne les activités d'observation du marché du travail.
+<sup>2</sup> Le moyen de contrôle individuel est octroyé aux travailleurs engagés auprès d’entités IDE au sens de la loi fédérale sur le numéro d’identification des entreprises (LIDE) qui: \*
 
-Elle est dotée d'un bureau exécutif représentatif de ses membres y siégeant et d'un secrétariat assuré par le Service de protection des travailleurs
-et des relations du travail (ci-après: Service).
-4
+- a) \* respectent les dispositions relatives à la protection des travailleurs, les conditions de travail au sens de l’article 8 LcAIMP et les obligations en matière d’annonce et d’autorisation mentionnées dans la loi fédérale sur le travail au noir et la loi fédérale sur les travailleurs détachés;
+- b) \* sont à jour avec le décompte auprès des caisses sociales fédérales et cantonales obligatoires;
+- c) \* ne font pas l’objet de poursuites pour des montants dus en lien avec des salaires ou cotisations impayés;
+- d) \* n’ont pas fait, elles-mêmes ou l’un de ses organes, l’objet d’une condamnation, d’une sanction, en lien avec la LDét ou en matière d’annonce et d’autorisation mentionnées dans la LTN, prononcée par une autorité pour une infraction ou une violation de la loi commise dans les 5 ans précédant le dépôt de la demande d’octroi du moyen de contrôle;
+- e) \* n’ont pas fait elles-mêmes l'objet d’une décision d’exclusion des marchés publics toujours en force prononcée pour non-respect de l'article 44 alinéa 2 lettre f ou g AIMP.
 
-5
+<sup>3</sup> Ce n’est que lorsque les conditions visées à l'alinéa précédent sont cumulativement remplies que le moyen de contrôle individuel peut être délivré aux travailleurs. Le respect de ces conditions est vérifié à échéances régulières et tout non-respect à l’une des conditions peut constituer un motif de retrait. \*
 
-Elle peut avoir recours à des experts permanents et non permanents.
+<sup>4</sup> Tout travailleur est tenu de présenter le moyen de contrôle individuel sur demande d’une personne autorisée, notamment des inspecteurs agissant au nom de l’Etat, des contrôleurs agissant pour les commissions professionnelles paritaires (ci-après: CPP), du maître d’œuvre et, en cas de sous-traitance, de l’entrepreneur contractant. \*
 
-Art. 4
+- a) \* …
+- b) \* …
+- c) \* …
 
-Organe cantonal de contrôle et de sanction
+<sup>5</sup> L’Etat s’assure que le moyen de contrôle individuel informatisé réponde aux exigences de sécurité de l’information. A ce titre, les données y afférentes sont hébergées en Suisse sous la responsabilité de l’Administration cantonale valaisanne qui en assure le traitement. \*
 
-Le Service est l'organe cantonal de contrôle et de sanction au sens de la
-LDét et de la LTN.
-1
+<sup>6</sup> Les dispositions cantonales en matière de protection des données, de conservation des données et d’archivage demeurent réservées. \*
 
-Il rend compte périodiquement au Conseil d'Etat et à la Confédération de
-ses activités.
-2
+<sup>7</sup> … \*
 
-L'ensemble des compétences de contrôle dévolues au Service sont exercées par l'Inspection cantonale de l'emploi (ci-après: Inspection de l'emploi), laquelle:
-3
+<sup>8</sup> … \*
 
-a) * procède aux contrôles et enquêtes, spontanément ou sur la base d’informations reçues;
-b) * établit les rapports de contrôle et d'enquête et les transmet aux autorités spéciales compétentes;
-c) * transmet au Ministère public, dans le cadre de l'application de la LTN,
-les dossiers relatifs aux infractions poursuivies d'office.
-La loi fixant le statut des employés de l'Etat du Valais régit le statut des
-inspecteurs de l'emploi. Ceux-ci sont assermentés par le Conseil d'Etat, qui
-peut déléguer cette tâche au Département dont dépend le Service (ciaprès: Département).
-4
+<sup>9</sup> … \*
 
-Dans les secteurs économiques régis par une CCT étendue, le Service
-transmet les annonces des travailleurs détachés aux commissions professionnelles paritaires concernées ou à toute entité désignée par elles. *
-5
+###### Art. 4b \* Compétences relatives au moyen de contrôle individuel informatisé
 
-Le Conseil d’Etat règle les exigences posées à l’endroit des inspecteurs
-de l’emploi, notamment les formations et les compétences professionnelles
-dont ils doivent bénéficier. *
-6
+<sup>1</sup> Le Conseil d’Etat s’assure du bon fonctionnement du moyen de contrôle individuel informatisé. A ce titre, il délègue au Département la signature de conventions prévoyant le financement du système. Demeurent réservés les frais de tiers.
 
-3
+<sup>2</sup> Le Département, par le Service:
 
-823.1
-Art. 4a *
+- a) est autorisé à collecter auprès de la CPP, des organismes et services de l’Etat et de la Confédération concernés et traiter les données des entreprises identifiées au travers de leur numéro IDE. Le cas échéant, l’entreprise fournit les données au format adéquat;
+- b) est autorisé à collecter auprès de la CPP, des organismes et services de l’Etat et de la Confédération concernés et traiter les données des travailleurs identifiés au travers du numéro AVS ou du numéro Symic (système d'information central sur la migration). Le cas échéant, l’entreprise fournit les données au format adéquat;
+- c) est autorisé à transmettre à tout éditeur de moyens de contrôle individuel habilité à utiliser le numéro AVS de manière systématique, la synthèse des données collectées et traitées de travailleurs, identifiés au travers de leur numéro AVS, ainsi que des entreprises;
+- d) prend toutes les décisions en lien avec les procédures d'octroi, de suspension et de retrait du moyen de contrôle individuel;
+- e) s’assure initialement, puis à échéances régulières, en collaboration avec la CPP, les organismes et les services de l’Etat et de la Confédération concernés, que les entreprises requérantes, ainsi que leurs travailleurs, respectent les conditions prévues à l’article 4a alinéa 2 de la présente loi. Le cas échéant, l’entreprise fournit les données au format adéquat;
+- f) s'assure de l’actualité et de la véracité des données;
+- g) tient à jour une liste publique des entités IDE bénéficiaires et la met à disposition de manière permanente sur internet;
+- h) peut percevoir une taxe annuelle pour les contrôles périodiques et la tenue à jour des données des entités IDE bénéficiaires.
 
-Moyens de contrôle individuels informatisés
+<sup>3</sup> Les CPP, les organismes et services de l'Etat et de la Confédération concernés sont tenus de transmettre au Service, sans frais ni émolument, les informations nécessaires au contrôle des entreprises bénéficiaires ou souhaitant bénéficier du moyen de contrôle individuel informatisé.
 
-Le Conseil d’Etat peut autoriser un ou plusieurs exploitants privés, qui en
-font la demande, à introduire un dispositif d’identification des travailleurs,
-notamment sous forme de cartes ou de badges individuels.
-1
+<sup>4</sup> Les CPP ou le Service:
 
-Ces moyens de contrôle visent à vérifier de manière facilitée si les personnes contrôlées et leur employeur respectent les conditions de travail et
-de salaires qui leur sont applicables.
-2
+- a) sont chargés de délivrer le moyen de contrôle individuel;
+- b) sont responsables de tenir à jour en permanence la liste des entités IDE bénéficiaires pour chaque secteur professionnel considéré, ainsi que la liste nominative des travailleurs concernés;
+- c) peuvent percevoir un émolument pour la délivrance du moyen de contrôle individuel;
+- d) peuvent déléguer ces tâches à un organisme agréé désigné par eux-mêmes.
 
-Les données y afférentes sont exclusivement hébergées auprès de l’Administration cantonale valaisanne, afin de garantir le respect des droits de
-la personnalité des travailleurs concernés et de la législation en matière de
-protection des données.
-3
+<sup>5</sup> Sont réglés par voie d’ordonnance:
 
-Toute demande particulière portant sur l’octroi de ces moyens de contrôle
-à une personne ou à une entreprise doit être transmise au Service pour validation, lequel s’assurera, initialement, puis à échéances régulières, en collaboration avec la commission professionnelle paritaire, les institutions d’assurances sociales et les services compétents que la personne ou l’entreprise requérante et ses travailleurs:
-4
+- a) les secteurs et professions concernés prévus à l'article 4a alinéa 1;
+- b) la procédure d’octroi du moyen de contrôle individuel;
+- c) la procédure de suspension du moyen de contrôle individuel, de son retrait et leurs conséquences;
+- d) les données de contrôle ainsi gérées et leurs détails techniques (modèle de données);
+- e) les conditions et la procédure auxquelles l’accès, l’enregistrement et la transmission des données sont autorisés par l’Etat, les CPP et les organismes concernés;
+- f) les outils permettant les contrôles sur le terrain;
+- g) la liste et les compétences des personnes autorisées au sens de l’article 4a alinéa 4 de la présente loi;
+- h) les modalités de tenue de la liste publique des entreprises bénéficiaires;
+- i) la liste des organismes agréés au sens de l’alinéa 4 lettre d (ainsi que les conditions de délégation);
+- j) le montant des émoluments et taxes prévus aux alinéas 2 et 4.
 
-a)
+###### Art. 4c \* Partenariat relatif au moyen de contrôle individuel informatisé
 
-b)
-c)
+<sup>1</sup> L’Etat, les associations de CPP et les CPP à titre individuel (ci-après: les membres) créent une association au sens des articles 60 et suivants du Code civil suisse en vue de la mise à disposition et de l'évolution de l’outil informatique permettant l’exploitation du moyen de contrôle individuel.
 
-respectent les dispositions afférentes aux conditions de travail et de
-salaires qui lui sont applicables, en particulier des dispositions applicables au sens des conventions collectives de travail;
-sont affiliés aux assurances sociales obligatoires et surobligatoires qui
-les concernent et versent les charges qui en découlent;
-disposent, cas échéant, des autorisations de travail nécessaires.
+<sup>2</sup> Dite association est dépositaire des droits de gestion et d’évolution sur l’outil informatique mis à disposition par l’Etat du Valais et en assume le pilotage et la maintenance.
 
-Ce n’est que lorsque ces conditions sont cumulativement remplies que le
-ou les moyens de contrôle sollicités pourront être délivrés au requérant ou
-à ses travailleurs. Toute infraction à l’une des conditions prévues à l’alinéa
-4 du présent article pourra constituer un motif de retrait.
-5
+<sup>3</sup> Les membres définissent dans les statuts l’organisation et le fonctionnement de l’association ainsi que son mode de financement. Les statuts sont soumis à l'approbation du Conseil d’Etat.
 
-L’exploitant privé du système est responsable de tenir à jour en permanence la liste des entreprises bénéficiaires pour chaque secteur professionnel considéré, ainsi que la liste nominative des travailleurs concernés. Le
-Service, en charge d’avaliser les demandes d’inscription et les décisions de
-retrait, ainsi que de veiller à l’actualité et à la véracité des données, y a accès en permanence.
-6
+###### Art. 5 Organe d'observation du marché du travail
 
-Le Service peut percevoir des émoluments pour les procédures d’autorisation et d’octroi des dispositifs d’identification. Ces émoluments couvrent
-au maximum les frais du Service concernant la mise en place et l’exploitation du système. Le Département est habilité à signer des conventions prévoyant le financement du système. Demeurent réservés les frais de tiers.
-7
+<sup>1</sup> De manière générale, la Commission délègue ses compétences d'analyse, notamment économétrique, de données en matière d'observation du marché du travail, au Service de l'industrie, du commerce et du travail, qui assume ces tâches par l'Observatoire valaisan de l'emploi.
 
-4
+###### Art. 6 Organes paritaires
 
-823.1
-Les dispositions cantonales en matière de protection des données, de
-conservation des données et d’archivage demeurent réservées.
-8
+<sup>1</sup> Les commissions professionnelles paritaires sont compétentes pour l'exécution des tâches qui leur sont expressément dévolues par la loi fédérale sur les travailleurs détachés et par les dispositions étendues des conventions collectives de travail. \*
 
-9
+<sup>2</sup> Dans ces domaines, elles sont autorisées à enregistrer des informations relatives à des demandes de contrôle, notamment par le biais de supports informatiques, et à photographier avec des moyens usuels l’activité déployée sur le lieu de travail et les documents d'identité des personnes contrôlées, dans le respect des principes de finalité et de proportionnalité. \*
 
-Sont réglés par voie d’ordonnance:
+<sup>3</sup> Ces données peuvent être conservées sur un support informatique pour une durée maximale de 5 ans à partir du jour du contrôle, ou jusqu’au moment où l’exécution d’une sanction arrive à son terme, puis sont détruites. Seuls les contrôleurs des commissions professionnelles paritaires et les membres de ces dernières en charge de leur traitement y ont accès, sous réserve de l’alinéa 4. Ils sont tenus de manière générale et illimitée dans le temps, envers tous les tiers non concernés, au secret professionnel et à l'obligation de confidentialité en ce qui concerne toutes les informations, données et résultats d'enquête obtenus dans le cadre du contrôle ou d'un autre contexte. \*
 
-a)
-b)
-c)
+<sup>4</sup> Les commissions professionnelles paritaires, ou toute entité désignée par elles, sont tenues de transmettre sans délai: \*
 
-d)
-e)
+- a) au Service et à la Caisse nationale suisse d’assurance en cas d’accidents les informations émanant de tiers qui relèvent des compétences exclusives de ces organes d’exécution;
+- b) au Service un rapport circonstancié sur les contrôles effectués, accompagné des pièces justificatives utiles, afin qu'il puisse, le cas échéant, prononcer les mesures et sanctions administratives adéquates.
 
-les procédures fixées aux alinéas 1 et 4 à 6 du présent article et le
-mode de financement décrit à l'alinéa 7;
-le périmètre exact et les détails techniques (modèle de données) des
-données de contrôle ainsi gérées;
-les conditions et la procédure auxquelles l’enregistrement, l’accès et
-la transmission des données sont autorisés par l’exploitant privé et les
-organes de contrôle;
-les conditions et la procédure de retrait des moyens de reconnaissance à un bénéficiaire et ses conséquences;
-les modalités de partenariat avec les fournisseurs de données et les
-organes en charge des contrôles.
+<sup>5</sup> Le Conseil d'Etat ou, par voie de délégation, le Département règle les modalités de la collaboration entre le Service et les commissions professionnelles paritaires et les entités désignées par elle. \*
 
-Art. 5
+###### Art. 6a \* Protection des données
 
-Organe d'observation du marché du travail
+<sup>1</sup> Quel que soit le domaine dans lequel ils sont appelés à intervenir, tous les organes de contrôle impliqués dans la mise en œuvre de la présente loi doivent traiter de manière absolument confidentielle la source de toute information leur signalant une infraction présumée et devront s'abstenir d’en révéler la provenance aux personnes contrôlées.
 
-De manière générale, la Commission délègue ses compétences d'analyse, notamment économétrique, de données en matière d'observation du
-marché du travail, au Service de l'industrie, du commerce et du travail, qui
-assume ces tâches par l'Observatoire valaisan de l'emploi.
-1
+<sup>2</sup> Le Conseil d'Etat règle les exigences en matière de transmission aux autorités pénales, de conservation et de destruction du matériel recueilli.
 
-Art. 6
+<sup>3</sup> Les organes paritaires sont, pour le surplus, soumis aux dispositions de la loi fédérale sur la protection des données, le Service étant lui soumis à celles de la loi cantonale sur l’information du public, la protection des données et l’archivage, ainsi qu’aux articles 7 et 17 LTN.
 
-Organes paritaires
+## 1.2 Collaboration
 
-Les commissions professionnelles paritaires sont compétentes pour l'exécution des tâches qui leur sont expressément dévolues par la loi fédérale
-sur les travailleurs détachés et par les dispositions étendues des conventions collectives de travail. *
-1
+###### Art. 7 Organes de contrôle
 
-Dans ces domaines, elles sont autorisées à enregistrer des informations
-relatives à des demandes de contrôle, notamment par le biais de supports
-informatiques, et à photographier avec des moyens usuels l’activité déployée sur le lieu de travail et les documents d'identité des personnes
-contrôlées, dans le respect des principes de finalité et de proportionnalité. *
-2
+<sup>1</sup> La Commission veille à la coordination des différents organes de contrôle, afin d'éviter des doublons et de ne pas surcharger ni perturber le fonctionnement des entreprises.
 
-5
+<sup>2</sup> Les polices cantonales et communales sont habilitées à effectuer tout contrôle qui leur semble nécessaire. Elles communiquent immédiatement au Service le résultat de leurs investigations.
 
-823.1
-Ces données peuvent être conservées sur un support informatique pour
-une durée maximale de 5 ans à partir du jour du contrôle, ou jusqu’au mo ment où l’exécution d’une sanction arrive à son terme, puis sont détruites.
-Seuls les contrôleurs des commissions professionnelles paritaires et les
-membres de ces dernières en charge de leur traitement y ont accès, sous
-réserve de l’alinéa 4. Ils sont tenus de manière générale et illimitée dans le
-temps, envers tous les tiers non concernés, au secret professionnel et à
-l'obligation de confidentialité en ce qui concerne toutes les informations,
-données et résultats d'enquête obtenus dans le cadre du contrôle ou d'un
-autre contexte. *
-3
+###### Art. 8 Autres collaborations
 
-Les commissions professionnelles paritaires, ou toute entité désignée par
-elles, sont tenues de transmettre sans délai: *
-4
+<sup>1</sup> Les organes de contrôle collaborent avec les autorités fédérales, cantonales et communales compétentes, notamment celles en matière d'inspection du travail, de marché du travail et d'assurance-chômage, d'emploi, de police, d'asile, de police des étrangers, d'état-civil et en matière fiscale, ainsi qu'avec les autorités fédérales et cantonales et les organisations privées chargées de l'exécution de la législation relative aux assurances.
 
-a)
+###### Art. 9 Devoir de renseigner
 
-b)
+<sup>1</sup> L'employeur ou tout tiers concerné est tenu de fournir au Service tous les renseignements et documents requis, sous peine des sanctions prévues par la LDét et la LTN.
 
-au Service et à la Caisse nationale suisse d’assurance en cas d’accidents les informations émanant de tiers qui relèvent des compétences exclusives de ces organes d’exécution;
-au Service un rapport circonstancié sur les contrôles effectués, accompagné des pièces justificatives utiles, afin qu'il puisse, le cas
-échéant, prononcer les mesures et sanctions administratives adéquates.
+<sup>2</sup> La procédure est définie par la législation fédérale.
 
-Le Conseil d'Etat ou, par voie de délégation, le Département règle les modalités de la collaboration entre le Service et les commissions professionnelles paritaires et les entités désignées par elle. *
-5
+<sup>3</sup> Le Département est l'organe compétent pour connaître des litiges découlant de l'exécution de contrôles par la Commission, au sens de l'article 360b alinéa 5 CO.
 
-Art. 6a *
+<sup>4</sup> Le refus d'obtempérer est passible de la sanction prévue par le droit fédéral.
 
-Protection des données
+# 2 Mesures d'accompagnement aux Accords bilatéraux relatifs à la libre circulation des personnes
 
-Quel que soit le domaine dans lequel ils sont appelés à intervenir, tous les
-organes de contrôle impliqués dans la mise en œuvre de la présente loi
-doivent traiter de manière absolument confidentielle la source de toute information leur signalant une infraction présumée et devront s'abstenir d’en
-révéler la provenance aux personnes contrôlées.
-1
+###### Art. 10 Observation du marché du travail
 
-Le Conseil d'Etat règle les exigences en matière de transmission aux autorités pénales, de conservation et de destruction du matériel recueilli.
-2
+<sup>1</sup> La Commission fait appel aux ressources du Service et du Service de l'industrie, du commerce et du travail.
 
-Les organes paritaires sont, pour le surplus, soumis aux dispositions de la
-loi fédérale sur la protection des données, le Service étant lui soumis à
-celles de la loi cantonale sur l’information du public, la protection des données et l’archivage, ainsi qu’aux articles 7 et 17 LTN.
-3
+<sup>2</sup> Le Service a pour mission de recueillir, par les soins de l'inspection de l'emploi et de sa section des relations du travail, toute information utile, principalement auprès des employeurs et des commissions professionnelles paritaires, respectivement des partenaires sociaux et des organisations professionnelles.
 
-6
+<sup>3</sup> Le Service de l'industrie, du commerce et du travail, par les soins de l'Observatoire valaisan de l'emploi, a en particulier pour mission:
 
-823.1
-1.2 Collaboration
-Art. 7
+- a) sur mandat de la Commission, de réaliser les enquêtes relatives aux conditions de salaire prévalant dans les différents secteurs économiques ou branches professionnelles;
+- b) d'assurer la coordination et l'échange régulier des différentes sources d'information disponibles dans les domaines observés;
+- c) de livrer les informations nécessaires à l'élaboration, par la Commission, des propositions d'adoption, de modification ou d'abrogation de contrats-types de travail comprenant des salaires minimaux obligatoires;
+- d) de présenter régulièrement le résultat de ses travaux à la Commission.
 
-Organes de contrôle
+###### Art. 11 Protection des données
 
-La Commission veille à la coordination des différents organes de contrôle,
-afin d'éviter des doublons et de ne pas surcharger ni perturber le fonctionnement des entreprises.
-1
+<sup>1</sup> Les données recueillies à des fins statistiques ne peuvent être utilisées dans aucun autre but. Il est interdit de communiquer à quiconque les renseignements individuels à disposition ou des résultats qui permettent l'identification ou la déduction d'informations sur la situation des personnes physiques ou morales concernées.
 
-Les polices cantonales et communales sont habilitées à effectuer tout
-contrôle qui leur semble nécessaire. Elles communiquent immédiatement
-au Service le résultat de leurs investigations.
-2
+<sup>2</sup> Les membres de la Commission et les collaborateurs de l'Observatoire ou du Service qui les assistent ne sont autorisés à échanger entre eux que les informations strictement nécessaires à l'accomplissement de leurs tâches légales, dans le respect des exigences de la loi sur l'information du public, la protection des données et l'archivage (LIPDA). Ils sont soumis pour le surplus au secret statistique, en sus du secret de fonction.
 
-Art. 8
+###### Art. 12 Sous-enchère
 
-Autres collaborations
+<sup>1</sup> La Commission définit les cas de sous-enchère et les problèmes liés à l'utilisation des diplômes et certificats, en particulier lorsque les conditions de salaires et de travail sont inférieures de manière significative à l'usage moyen dans un secteur particulier ou encore inférieures à un accord collectif ou à un contrat-type de travail existant.
 
-Les organes de contrôle collaborent avec les autorités fédérales, cantonales et communales compétentes, notamment celles en matière d'inspection du travail, de marché du travail et d'assurance-chômage, d'emploi, de
-police, d'asile, de police des étrangers, d'état-civil et en matière fiscale, ainsi qu'avec les autorités fédérales et cantonales et les organisations privées
-chargées de l'exécution de la législation relative aux assurances.
-1
+<sup>2</sup> Elle définit par voie de directive la notion d'abus et la méthode permettant de définir les salaires usuels et le constat de sous-enchère abusive et répétée.
 
-Art. 9
+<sup>3</sup> En cas de sous-enchère salariale abusive et répétée au sein d'une branche économique ou d'une profession, la Commission procède conformément à l'article 360b alinéa 3 CO et à l'article 1a de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail.
 
-Devoir de renseigner
+<sup>4</sup> Lorsqu'il n'existe pas de convention collective de travail contenant des dispositions relatives aux salaires minimaux pouvant être étendues et que la tentative de trouver un accord avec les employeurs concernés n'aboutit pas dans un délai de deux mois, la Commission peut proposer au Conseil d'Etat d'édicter un contrat-type de travail d'une durée limitée prévoyant des salaires minimaux contraignants, au sens de l'article 360a CO.
 
-L'employeur ou tout tiers concerné est tenu de fournir au Service tous les
-renseignements et documents requis, sous peine des sanctions prévues
-par la LDét et la LTN.
-1
+<sup>5</sup> Le Service transmet à l'autorité fédérale compétente tout contrat-type édicté en application de l'article 360a CO.
 
-2
+# 3 Lutte contre le travail au noir
 
-La procédure est définie par la législation fédérale.
+###### Art. 13 Objet du contrôle
 
-Le Département est l'organe compétent pour connaître des litiges découlant de l'exécution de contrôles par la Commission, au sens de l'article
-360b alinéa 5 CO.
-3
+<sup>1</sup> Le contrôle en matière de lutte contre le travail au noir vise notamment à détecter et à sanctionner: \*
 
-Le refus d'obtempérer est passible de la sanction prévue par le droit fédéral.
-4
+- a) l'occupation de travailleurs non déclarés aux assurances sociales obligatoires;
+- b) l'exécution non déclarée de travaux par des travailleurs percevant des prestations de l'assurance-chômage, d'une autre assurance sociale ou de l'aide sociale;
+- c) l'indépendance fictive;
+- d) l'occupation de travailleurs étrangers en infraction aux dispositions du droit des étrangers;
+- e) \* l’emploi de travailleurs soumis à l’impôt à la source non annoncés aux autorités fiscales;
+- f) \* les travaux exécutés par un indépendant qui ne déclare pas aux autorités fiscales tout ou partie de son salaire, respectivement de son revenu.
 
-2 Mesures d'accompagnement aux Accords bilatéraux relatifs à
-la libre circulation des personnes
-Art. 10
+###### Art. 13a \* Demandes de contrôle
 
-Observation du marché du travail
+<sup>1</sup> L’Inspection de l’emploi est autorisée à collecter des informations émanant de tiers en lien avec des soupçons de travail au noir, notamment par le biais d’une permanence téléphonique ou de supports informatiques.
 
-La Commission fait appel aux ressources du Service et du Service de l'industrie, du commerce et du travail.
-1
+<sup>2</sup> Ces informations sont enregistrées dans une base de données informatique accessible exclusivement au personnel dédié au traitement de ces données et à sa hiérarchie, l’alinéa 4 demeurant réservé.
 
-7
+<sup>3</sup> Le choix d’ouvrir ou non une enquête, suite à une information, est fondé sur les principes de finalité et de proportionnalité.
 
-823.1
-Le Service a pour mission de recueillir, par les soins de l'inspection de
-l'emploi et de sa section des relations du travail, toute information utile,
-principalement auprès des employeurs et des commissions professionnelles paritaires, respectivement des partenaires sociaux et des organisations professionnelles.
-2
+<sup>4</sup> L’Inspection de l’emploi est autorisée à échanger avec les autorités et institutions compétentes les informations relatives à des infractions présumées qui les concernent directement, au sens de la législation fédérale et de l’article 21 alinéa 5 de la loi sur le personnel de l'Etat du Valais.
 
-Le Service de l'industrie, du commerce et du travail, par les soins de l'Observatoire valaisan de l'emploi, a en particulier pour mission:
-3
+###### Art. 13b \* Processus d'enquête et contrôle
 
-a)
+<sup>1</sup> En sus des attributions définies à l’article 7 LTN, lorsque des indices laissent présumer l’existence d’infractions, les inspecteurs de l’emploi sont autorisés à:
 
-b)
-c)
+- a) procéder à des enquêtes préliminaires auprès des institutions d’assurances et des services concernés, afin de connaître la situation d’un employeur ou d’une personne;
+- b) mener des enquêtes préalables visant à localiser un lieu de travail présumé et à identifier la nature des activités déployées et le nombre de personnes concernées;
+- c) observer à son insu une personne ou une entreprise spécifique aux conditions définies à l’article 13c de la présente loi;
+- d) lors d’un contrôle sur place, photographier avec des moyens usuels l’activité déployée sur le lieu de travail et les documents d’identité des personnes présentes;
+- e) procéder à l’audition des employeurs et des personnes faisant l’objet du contrôle ou concernées par la situation examinée;
+- f) requérir des employeurs et des personnes contrôlées, la transmission des pièces nécessaires à l’administration des preuves.
 
-d)
+###### Art. 13c \* Enquêtes préliminaires et observations
 
-sur mandat de la Commission, de réaliser les enquêtes relatives aux
-conditions de salaire prévalant dans les différents secteurs économiques ou branches professionnelles;
-d'assurer la coordination et l'échange régulier des différentes sources
-d'information disponibles dans les domaines observés;
-de livrer les informations nécessaires à l'élaboration, par la Commission, des propositions d'adoption, de modification ou d'abrogation de
-contrats-types de travail comprenant des salaires minimaux obligatoires;
-de présenter régulièrement le résultat de ses travaux à la Commission.
+<sup>1</sup> Les inspecteurs de l’emploi sont autorisés, sur la base d’une décision d’ouverture d’enquête prise par le Chef de l’Inspection de l’emploi ou son remplaçant, sur la base du résultat des enquêtes préliminaire et préalable, à observer à son insu une personne ou une entreprise déterminée soupçonnée d’agir en infraction au sens de la LTN et de l’article 13 de la présente loi, aux conditions cumulatives suivantes:
 
-Art. 11
+- a) l’Inspection de l’emploi dispose d’indices concrets laissant présumer que la personne en question exerce une activité au noir ou que l’entreprise considérée emploie des travailleurs au noir;
+- b) sans mesure d’observation, les mesures d’instruction n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
 
-Protection des données
+<sup>2</sup> S’il s’agit d’un assuré qui perçoit ou tente de percevoir indûment une prestation, ils en informent la ou les institutions concernées. La mise en œuvre des articles 43a et 43b LPGA est réservée.
 
-Les données recueillies à des fins statistiques ne peuvent être utilisées
-dans aucun autre but. Il est interdit de communiquer à quiconque les ren seignements individuels à disposition ou des résultats qui permettent l'identification ou la déduction d'informations sur la situation des personnes phy siques ou morales concernées.
-1
+<sup>3</sup> La personne ou l’entreprise observée ne peut faire l’objet d’une collecte de données et/ou d’un enregistrement visuel qu'aux conditions cumulatives suivantes:
 
-Les membres de la Commission et les collaborateurs de l'Observatoire ou
-du Service qui les assistent ne sont autorisés à échanger entre eux que les
-informations strictement nécessaires à l'accomplissement de leurs tâches
-légales, dans le respect des exigences de la loi sur l'information du public,
-la protection des données et l'archivage (LIPDA). Ils sont soumis pour le
-surplus au secret statistique, en sus du secret de fonction.
-2
+- a) ces derniers portent exclusivement sur une ou plusieurs situations définies à l’article 13 de la présente loi;
+- b) la personne ou l’entreprise soupçonnée se trouve dans un lieu librement accessible ou un établissement public, ou encore dans un lieu visible depuis un lieu librement accessible.
 
-Art. 12
+<sup>4</sup> Les inspecteurs de l’emploi ne doivent pas influencer le comportement des personnes sur lesquelles ils enquêtent.
 
-Sous-enchère
+<sup>5</sup> Une observation peut avoir lieu sur 30 jours civils consécutifs ou isolés au maximum au cours d’une période de six mois consécutifs à compter du premier jour d’observation, dans le respect des principes de finalité et de proportionnalité. Ce délai peut être prolongé à titre exceptionnel, sur décision du Chef du Département dont dépend le Service, pour une durée identique, si des raisons valables le justifient.
 
-La Commission définit les cas de sous-enchère et les problèmes liés à
-l'utilisation des diplômes et certificats, en particulier lorsque les conditions
-de salaires et de travail sont inférieures de manière significative à l'usage
-moyen dans un secteur particulier ou encore inférieures à un accord collectif ou à un contrat-type de travail existant.
-1
+<sup>6</sup> Au plus tard lors de la clôture de l’enquête, l’Inspection de l’emploi communique à la personne qui a été observée les motifs, le mode et la durée de l'observation.
 
-8
+<sup>7</sup> La communication est différée ou il y est renoncé aux conditions suivantes:
 
-823.1
-Elle définit par voie de directive la notion d'abus et la méthode permettant
-de définir les salaires usuels et le constat de sous-enchère abusive et répétée.
-2
+- a) des intérêts publics ou privés prépondérants doivent être protégés de manière indispensable;
+- b) les informations recueillies ne sont pas utilisées à titre de preuves.
 
-En cas de sous-enchère salariale abusive et répétée au sein d'une
-branche économique ou d'une profession, la Commission procède conformément à l'article 360b alinéa 3 CO et à l'article 1a de la loi fédérale per mettant d'étendre le champ d'application de la convention collective de travail.
-3
+<sup>8</sup> Lorsqu’il y est renoncé, les données recueillies sont immédiatement détruites.
 
-Lorsqu'il n'existe pas de convention collective de travail contenant des dispositions relatives aux salaires minimaux pouvant être étendues et que la
-tentative de trouver un accord avec les employeurs concernés n'aboutit pas
-dans un délai de deux mois, la Commission peut proposer au Conseil d'Etat
-d'édicter un contrat-type de travail d'une durée limitée prévoyant des salaires minimaux contraignants, au sens de l'article 360a CO.
-4
+###### Art. 13d \* Autorisation de recours à des instruments techniques de localisation
 
-Le Service transmet à l'autorité fédérale compétente tout contrat-type
-édicté en application de l'article 360a CO.
-5
+<sup>1</sup> Lorsque le Service envisage d’ordonner une mesure d’observation avec des instruments techniques de localisation, il adresse au Tribunal des mesures de contrainte une demande contenant:
 
-3 Lutte contre le travail au noir
-Art. 13
+- a) l’indication du but spécifique de la mesure d’observation;
+- b) les données relatives aux entreprise ou aux personnes concernées par la mesure d’observation;
+- c) les modalités prévues de la mesure d’observation;
+- d) la justification de la nécessité du recours aux instruments techniques ainsi que les raisons pour lesquelles, sans le recours à ces instruments, les mesures d’instruction sont restées vaines, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles;
+- e) l’indication du début et de la fin de la mesure d’observation et le délai dans lequel elle doit être mise en œuvre;
+- f) les pièces essentielles au traitement de la demande.
 
-Objet du contrôle
+<sup>2</sup> Le juge statue dans les 5 jours ouvrables à compter de la réception de la demande du Service en indiquant brièvement les motifs; il peut confier cette tâche à un autre juge.
 
-Le contrôle en matière de lutte contre le travail au noir vise notamment à
-détecter et à sanctionner: *
-1
+<sup>3</sup> Il peut autoriser l’observation à titre provisoire, assortir l’autorisation de conditions ou encore demander que le dossier soit complété ou que d’autres éclaircissements soient apportés.
 
-a)
+###### Art. 13e \* Auditions des personnes et entreprises contrôlées
 
-l'occupation de travailleurs non déclarés aux assurances sociales obligatoires;
-b)
-l'exécution non déclarée de travaux par des travailleurs percevant des
-prestations de l'assurance-chômage, d'une autre assurance sociale
-ou de l'aide sociale;
-c)
-l'indépendance fictive;
-d)
-l'occupation de travailleurs étrangers en infraction aux dispositions du
-droit des étrangers;
-e) * l’emploi de travailleurs soumis à l’impôt à la source non annoncés aux
-autorités fiscales;
-f) * les travaux exécutés par un indépendant qui ne déclare pas aux autorités fiscales tout ou partie de son salaire, respectivement de son revenu.
+<sup>1</sup> Suite à un contrôle sur le lieu de travail et/ou à une enquête préliminaire et/ou préalable, lorsque des éléments recueillis permettent d’objectiver des infractions présumées, les inspecteurs de l’emploi peuvent convoquer aux fins d'audition la ou les personnes concernées.
 
-9
+<sup>2</sup> Lors de son audition, la personne suspectée de travailler au noir ou d’employer un ou plusieurs travailleurs au noir est informée du motif et des soupçons d’infractions la concernant.
 
-823.1
-Art. 13a * Demandes de contrôle
-L’Inspection de l’emploi est autorisée à collecter des informations émanant de tiers en lien avec des soupçons de travail au noir, notamment par
-le biais d’une permanence téléphonique ou de supports informatiques.
-1
+<sup>3</sup> A l’issue de son audition, la personne entendue signe le procès-verbal d’audition et en reçoit une copie.
 
-Ces informations sont enregistrées dans une base de données informatique accessible exclusivement au personnel dédié au traitement de ces
-données et à sa hiérarchie, l’alinéa 4 demeurant réservé.
-2
+<sup>4</sup> La personne convoquée à une audition qui, sans motif valable, ne s’y présente pas, peut faire l’objet d’une sanction pour violation de l’obligation de collaborer, au sens de l’article 18 LTN.
 
-Le choix d’ouvrir ou non une enquête, suite à une information, est fondé
-sur les principes de finalité et de proportionnalité.
-3
+###### Art. 14 Résultats des contrôles
 
-L’Inspection de l’emploi est autorisée à échanger avec les autorités et institutions compétentes les informations relatives à des infractions présumées qui les concernent directement, au sens de la législation fédérale et
-de l’article 21 alinéa 5 de la loi sur le personnel de l'Etat du Valais.
-4
+<sup>1</sup> Aux fins de mise en oeuvre des dispositions de l'article 13 LTN, les autorités spéciales et de poursuite pénale, au sens de la LTN, adressent au Service copie des décisions prises sur la base des informations qui leur ont été communiquées par l'organe cantonal de contrôle, une institution d'assurance sociale ou la Police.
 
-Art. 13b * Processus d'enquête et contrôle
-En sus des attributions définies à l’article 7 LTN, lorsque des indices
-laissent présumer l’existence d’infractions, les inspecteurs de l’emploi sont
-autorisés à:
-1
+<sup>2</sup> Le Service est légitimé à recevoir et à transmettre aux autorités et services compétents les données nécessaires à la mise en oeuvre de l'article 13 LTN.
 
-a)
+# 4 Sanctions et mesures administratives
 
-b)
+###### Art. 15 Amendes et exclusion
 
-c)
-d)
+<sup>1</sup> En tant qu'organe cantonal de contrôle et de sanction, le Service: \*
 
-e)
-f)
+- a) prononce les sanctions prévues par la LDét et la LTN;
+- b) peut, en cas d'infractions plus graves ou en cas de non-paiement des amendes entrées en force à la suite d'infractions à la LDét, interdire à l'employeur étranger concerné d'offrir ses services en Suisse pour une période définie;
+- c) met les frais de contrôle à la charge de l'employeur, respectivement de l'indépendant contrevenant.
 
-10
+<sup>2</sup> En cas de violation manifeste des dispositions relatives à l'annonce de travailleurs détachés découlant de la LDét ou de travailleurs indépendants découlant de l'ordonnance fédérale sur l'introduction de la libre circulation des personnes, l'Inspection de l'emploi encaisse une garantie destinée à couvrir le montant présumé de l'amende et des frais de contrôle. \*
 
-procéder à des enquêtes préliminaires auprès des institutions d’assurances et des services concernés, afin de connaître la situation d’un
-employeur ou d’une personne;
-mener des enquêtes préalables visant à localiser un lieu de travail
-présumé et à identifier la nature des activités déployées et le nombre
-de personnes concernées;
-observer à son insu une personne ou une entreprise spécifique aux
-conditions définies à l’article 13c de la présente loi;
-lors d’un contrôle sur place, photographier avec des moyens usuels
-l’activité déployée sur le lieu de travail et les documents d’identité des
-personnes présentes;
-procéder à l’audition des employeurs et des personnes faisant l’objet
-du contrôle ou concernées par la situation examinée;
-requérir des employeurs et des personnes contrôlées, la transmission
-des pièces nécessaires à l’administration des preuves.
+<sup>3</sup> Sous réserve des dispositions fédérales, les dispositions du chapitre 7 de la loi cantonale sur le travail sont applicables pour le surplus.
 
-823.1
-Art. 13c * Enquêtes préliminaires et observations
-Les inspecteurs de l’emploi sont autorisés, sur la base d’une décision
-d’ouverture d’enquête prise par le Chef de l’Inspection de l’emploi ou son
-remplaçant, sur la base du résultat des enquêtes préliminaire et préalable,
-à observer à son insu une personne ou une entreprise déterminée soupçonnée d’agir en infraction au sens de la LTN et de l’article 13 de la pré sente loi, aux conditions cumulatives suivantes:
-1
+<sup>4</sup> En cas de non-paiement d'une amende fondée sur la LTN, le Service peut requérir de l'autorité compétente sa conversion en une peine privative de liberté de substitution.
 
-a)
+###### Art. 15a \* Suspension des travaux
 
-b)
+<sup>1</sup> En cas de contrôle en application de la législation fédérale sur le travail au noir, si la personne ou l'entreprise s’oppose au contrôle ou refuse de collaborer à l'établissement des faits, le Service peut ordonner la suspension immédiate de l'activité déployée par cette personne ou cette entreprise sur le lieu de travail considéré.
 
-l’Inspection de l’emploi dispose d’indices concrets laissant présumer
-que la personne en question exerce une activité au noir ou que l’entreprise considérée emploie des travailleurs au noir;
-sans mesure d’observation, les mesures d’instruction n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+<sup>2</sup> Lors de contrôles effectués dans le cadre d’un marché public, le Service informe sans délai l’adjudicateur afin qu’il suspende sans délai les travaux qu’une entreprise réalise sur le chantier en question, en particulier lorsque:
 
-S’il s’agit d’un assuré qui perçoit ou tente de percevoir indûment une prestation, ils en informent la ou les institutions concernées. La mise en œuvre
-des articles 43a et 43b LPGA est réservée.
-2
+- a) l’entreprise emploie un ou plusieurs travailleurs étrangers dépourvus d’une autorisation de travail en Suisse ou refuse de faire connaître l’identité de travailleurs qui se sont enfuis lors du contrôle;
+- b) l’Inspection de l’emploi ne peut établir que l’entreprise ou l’indépendant est affilié aux assurances sociales obligatoires ou surobligatoires au sens des dispositions étendues des conventions collectives de travail;
+- c) il est établi que l’entreprise prélève les cotisations d’assurances sociales et l’impôt à la source sur les salaires de ses employés, mais ne les reverse pas aux institutions concernées;
+- d) l’entreprise ou l’indépendant n’est pas annoncé en qualité de sous-traitant ou œuvre en tant que sous-traitant d’un sous-traitant.
 
-La personne ou l’entreprise observée ne peut faire l’objet d’une collecte
-de données et/ou d’un enregistrement visuel qu'aux conditions cumulatives
-suivantes:
-3
+<sup>3</sup> S’il estime que les conditions prévues aux alinéas 1 ou 2 sont remplies, le Service (al. 1), respectivement l'adjudicateur (al. 2) rend sans délai une décision de suspension de l’activité de l’entreprise ou de l’indépendant sur le lieu de travail considéré. Dans sa décision, il avise l’entreprise ou l’indépendant que la mesure de contrainte pourra être levée lorsqu’il aura pu constater que les causes ayant justifié la suspension de l’activité ont disparu. La levée de la suspension fait également l’objet d’une décision du Service, respectivement de l'adjudicateur.
 
-a)
-b)
+<sup>4</sup> En cas de suspension, le Service, respectivement l'adjudicateur communique sa décision au maître d'ouvrage et au maître d’œuvre.
 
-ces derniers portent exclusivement sur une ou plusieurs situations définies à l’article 13 de la présente loi;
-la personne ou l’entreprise soupçonnée se trouve dans un lieu librement accessible ou un établissement public, ou encore dans un lieu
-visible depuis un lieu librement accessible.
+<sup>5</sup> Les autorités compétentes, notamment les polices cantonale et communales, peuvent être appelées à collaborer à l’application des mesures de contrainte administrative.
 
-Les inspecteurs de l’emploi ne doivent pas influencer le comportement
-des personnes sur lesquelles ils enquêtent.
-4
+<sup>6</sup> La décision de suspension peut faire l’objet d’un recours auprès du Tribunal cantonal dans un délai de 10 jours. Celui-ci n’a pas effet suspensif. Les mesures et sanctions administratives peuvent être cumulées.
 
-Une observation peut avoir lieu sur 30 jours civils consécutifs ou isolés au
-maximum au cours d’une période de six mois consécutifs à compter du
-premier jour d’observation, dans le respect des principes de finalité et de
-proportionnalité. Ce délai peut être prolongé à titre exceptionnel, sur décision du Chef du Département dont dépend le Service, pour une durée identique, si des raisons valables le justifient.
-5
+<sup>7</sup> En cas de non-respect de la décision du Service, respectivement de l'adjudicateur, le responsable de l’entreprise ou l’indépendant concerné peut faire l’objet d’une dénonciation pénale.
 
-Au plus tard lors de la clôture de l’enquête, l’Inspection de l’emploi communique à la personne qui a été observée les motifs, le mode et la durée
-de l'observation.
-6
+<sup>8</sup> Le Conseil d’Etat définit par voie d’ordonnance les modalités de mise en œuvre de la présente disposition.
 
-La communication est différée ou il y est renoncé aux conditions suivantes:
-7
+###### Art. 16 Marchés publics et aides financières
 
-a)
+<sup>1</sup> Le Service prononce les sanctions prévues par l'article 13 LTN.
 
-des intérêts publics ou privés prépondérants doivent être protégés de
-manière indispensable;
-11
+<sup>2</sup> Les sanctions entrées en force sont communiquées à l'autorité fédérale compétente, en vue de leur publication sur l'Internet.
 
-823.1
-b)
+<sup>3</sup> Les autorités adjudicatrices de marchés publics et celles octroyant des subventions ou des aides financières sont tenues de vérifier qu'aucune sanction entrée en force n'existe à l'encontre du bénéficiaire.
 
-les informations recueillies ne sont pas utilisées à titre de preuves.
+<sup>4</sup> Sur la base d'une décision du Service, les autorités concernées mettent en oeuvre sans délai les sanctions nécessaires.
 
-Lorsqu’il y est renoncé, les données recueillies sont immédiatement détruites.
-8
+###### Art. 17 Devoir de diligence et responsabilité solidaire
 
-Art. 13d * Autorisation de recours à des instruments techniques de localisation
-Lorsque le Service envisage d’ordonner une mesure d’observation avec
-des instruments techniques de localisation, il adresse au Tribunal des mesures de contrainte une demande contenant:
-1
+<sup>1</sup> Le Service est compétent pour examiner si l'entrepreneur contractant a rempli son devoir de diligence, au sens des dispositions des articles 5 de la LDét et 8c de son ordonnance d'application.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> En cas de violation du devoir de diligence, le Service prononce les sanctions prévues par la loi.
 
-e)
-f)
+###### Art. 18 Droits de constatation
 
-l’indication du but spécifique de la mesure d’observation;
-les données relatives aux entreprise ou aux personnes concernées
-par la mesure d’observation;
-les modalités prévues de la mesure d’observation;
-la justification de la nécessité du recours aux instruments techniques
-ainsi que les raisons pour lesquelles, sans le recours à ces instruments, les mesures d’instruction sont restées vaines, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles;
-l’indication du début et de la fin de la mesure d’observation et le délai
-dans lequel elle doit être mise en œuvre;
-les pièces essentielles au traitement de la demande.
+<sup>1</sup> Les organisations qui ont pour tâche, en vertu de leurs statuts, de défendre les intérêts sociaux et économiques des travailleurs ou des employeurs ont qualité pour agir en constatation d'une infraction à la LDét.
 
-Le juge statue dans les 5 jours ouvrables à compter de la réception de la
-demande du Service en indiquant brièvement les motifs; il peut confier
-cette tâche à un autre juge.
-2
+<sup>2</sup> Lorsqu'un travailleur a quitté le territoire suisse suite à une violation du droit en matière de police des étrangers, les organisations de défense des travailleurs ont, en vertu de l'article 15 LTN, qualité pour agir en constatation des droits découlant du contrat de travail qu'un travailleur pourrait faire valoir à l'encontre de son employeur.
 
-Il peut autoriser l’observation à titre provisoire, assortir l’autorisation de
-conditions ou encore demander que le dossier soit complété ou que
-d’autres éclaircissements soient apportés.
-3
+<sup>3</sup> Les actions en constatation de droit susmentionnées relèvent du Tribunal du travail, la procédure applicable étant le Code de procédure civile et la loi cantonale sur le travail.
 
-Art. 13e * Auditions des personnes et entreprises contrôlées
-Suite à un contrôle sur le lieu de travail et/ou à une enquête préliminaire
-et/ou préalable, lorsque des éléments recueillis permettent d’objectiver des
-infractions présumées, les inspecteurs de l’emploi peuvent convoquer aux
-fins d'audition la ou les personnes concernées.
-1
+# 5 Financement
 
-Lors de son audition, la personne suspectée de travailler au noir ou d’employer un ou plusieurs travailleurs au noir est informée du motif et des
-soupçons d’infractions la concernant.
-2
+###### Art. 19 Frais
 
-12
+<sup>1</sup> Le canton supporte les frais découlant du fonctionnement de la Commission. Le Conseil d'Etat fixe le montant des indemnités et des frais de déplacement pris en compte.
 
-823.1
-A l’issue de son audition, la personne entendue signe le procès-verbal
-d’audition et en reçoit une copie.
-3
+<sup>2</sup> Le canton supporte les frais de l'Inspection de l'emploi dans la mesure où ceux-ci ne sont pas couverts par le produit des amendes et des frais de contrôle et par les subventions fédérales. Le Conseil d'Etat fixe le tarif pour les activités des personnes chargées des contrôles.
 
-La personne convoquée à une audition qui, sans motif valable, ne s’y présente pas, peut faire l’objet d’une sanction pour violation de l’obligation de
-collaborer, au sens de l’article 18 LTN.
-4
+<sup>3</sup> Dans le cadre d'éventuelles conventions de collaboration avec des organes paritaires, ces derniers défraient l'Etat pour l'activité effectivement déployée pour leur compte, selon les accords spécifiques conclus.
 
-Art. 14
+###### Art. 20 Indemnisation des partenaires sociaux
 
-Résultats des contrôles
+<sup>1</sup> Les commissions professionnelles paritaires, ou les organes désignés par elles, agissant pour le compte des partenaires sociaux signataires d'une convention collective de travail déclarée de force obligatoire ont droit à l'indemnisation des frais qu'entraîne pour eux l'application de la LDét en sus de l'exécution normale de la convention collective de travail étendue, pour autant que cette activité dépasse celle habituellement exécutée dans le cadre du contrôle de la convention collective de travail.
 
-Aux fins de mise en oeuvre des dispositions de l'article 13 LTN, les autorités spéciales et de poursuite pénale, au sens de la LTN, adressent au Service copie des décisions prises sur la base des informations qui leur ont été
-communiquées par l'organe cantonal de contrôle, une institution d'assurance sociale ou la Police.
-1
+<sup>2</sup> Le montant et les modalités de l'indemnisation sont fixés par la Confédération, respectivement par le Conseil d'Etat.
 
-Le Service est légitimé à recevoir et à transmettre aux autorités et services compétents les données nécessaires à la mise en oeuvre de l'article
-13 LTN.
-2
+<sup>3</sup> Demeure réservé l'article 19 alinéa 3 de la présente loi.
 
-4 Sanctions et mesures administratives
-Art. 15
-1
+# 6 Dispositions transitoires et finales
 
-Amendes et exclusion
+###### Art. 21 Dispositions d'exécution et transitoires
 
-En tant qu'organe cantonal de contrôle et de sanction, le Service: *
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 
-a)
-b)
+###### Art. 22 Abrogation
 
-c)
+<sup>1</sup> La loi d'application de la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (Ldét) et de la loi fédérale concernant les mesures en matière de lutte contre le travail au noir (LTN) est abrogée.
 
-prononce les sanctions prévues par la LDét et la LTN;
-peut, en cas d'infractions plus graves ou en cas de non-paiement des
-amendes entrées en force à la suite d'infractions à la LDét, interdire à
-l'employeur étranger concerné d'offrir ses services en Suisse pour
-une période définie;
-met les frais de contrôle à la charge de l'employeur, respectivement
-de l'indépendant contrevenant.
+###### Art. 23 Entrée en vigueur
 
-En cas de violation manifeste des dispositions relatives à l'annonce de travailleurs détachés découlant de la LDét ou de travailleurs indépendants découlant de l'ordonnance fédérale sur l'introduction de la libre circulation des
-personnes, l'Inspection de l'emploi encaisse une garantie destinée à couvrir
-le montant présumé de l'amende et des frais de contrôle. *
-2
+<sup>1</sup> La présente loi, édictée en application du droit fédéral, n'est pas soumise au référendum facultatif.
 
-Sous réserve des dispositions fédérales, les dispositions du chapitre 7 de
-la loi cantonale sur le travail sont applicables pour le surplus.
-3
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-13
+RCV BO/Abl. 23/2016, 39/2016
 
-823.1
-En cas de non-paiement d'une amende fondée sur la LTN, le Service peut
-requérir de l'autorité compétente sa conversion en une peine privative de liberté de substitution.
-4
+# Tableau des modifications par date de décision
 
-Art. 15a * Suspension des travaux
-En cas de contrôle en application de la législation fédérale sur le travail au
-noir, si la personne ou l'entreprise s’oppose au contrôle ou refuse de collaborer à l'établissement des faits, le Service peut ordonner la suspension
-immédiate de l'activité déployée par cette personne ou cette entreprise sur
-le lieu de travail considéré.
-1
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.05.2016 | 01.10.2016 | Acte législatif | première version | BO/Abl. 23/2016, 39/2016 |
+| 12.03.2020 | 01.01.2021 | Art. 4 al. 3, a) | modifié | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4 al. 3, b) | modifié | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4 al. 3, c) | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4 al. 5 | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4 al. 6 | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4a | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 al. 1 | modifié | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 al. 2 | modifié | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 al. 3 | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 al. 4 | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 al. 5 | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6a | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13 al. 1 | modifié | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13 al. 1, e) | modifié | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13 al. 1, f) | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13a | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13b | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13c | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13d | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13e | introduit | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 15 al. 1 | modifié | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 15 al. 2 | modifié | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 15a | introduit | RO/AGS 2020-133 |
+| 15.12.2022 | 01.03.2023 | Art. 4a | titre modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 1 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, a) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, b) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, c) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, d) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, e) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 3 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 4 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 4, a) | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 4, b) | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 4, c) | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 5 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 6 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 7 | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 8 | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 9 | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4b | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4c | introduit | RO/AGS 2023-024 |
 
-Lors de contrôles effectués dans le cadre d’un marché public, le Service
-informe sans délai l’adjudicateur afin qu’il suspende sans délai les travaux
-qu’une entreprise réalise sur le chantier en question, en particulier lorsque:
-2
+# Tableau des modifications par disposition
 
-a)
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.05.2016 | 01.10.2016 | première version | BO/Abl. 23/2016, 39/2016 |
+| Art. 4 al. 3, a) | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
+| Art. 4 al. 3, b) | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
+| Art. 4 al. 3, c) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 4 al. 5 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 4 al. 6 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 4a | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 4a | 15.12.2022 | 01.03.2023 | titre modifié | RO/AGS 2023-024 |
+| Art. 4a al. 1 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 2 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 2, a) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 2, b) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 2, c) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 2, d) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 2, e) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 3 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 4 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 4, a) | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 4, b) | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 4, c) | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 5 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 6 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 7 | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 8 | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 9 | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4b | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4c | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 6 al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
+| Art. 6 al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
+| Art. 6 al. 3 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 6 al. 4 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 6 al. 5 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 6a | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 13 al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
+| Art. 13 al. 1, e) | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
+| Art. 13 al. 1, f) | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 13a | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 13b | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 13c | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 13d | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 13e | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 15 al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
+| Art. 15 al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
+| Art. 15a | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
 
-b)
-
-c)
-
-d)
-
-l’entreprise emploie un ou plusieurs travailleurs étrangers dépourvus
-d’une autorisation de travail en Suisse ou refuse de faire connaître
-l’identité de travailleurs qui se sont enfuis lors du contrôle;
-l’Inspection de l’emploi ne peut établir que l’entreprise ou l’indépendant est affilié aux assurances sociales obligatoires ou surobligatoires
-au sens des dispositions étendues des conventions collectives de travail;
-il est établi que l’entreprise prélève les cotisations d’assurances sociales et l’impôt à la source sur les salaires de ses employés, mais ne
-les reverse pas aux institutions concernées;
-l’entreprise ou l’indépendant n’est pas annoncé en qualité de soustraitant ou œuvre en tant que sous-traitant d’un sous-traitant.
-
-S’il estime que les conditions prévues aux alinéas 1 ou 2 sont remplies, le
-Service (al. 1), respectivement l'adjudicateur (al. 2) rend sans délai une décision de suspension de l’activité de l’entreprise ou de l’indépendant sur le
-lieu de travail considéré. Dans sa décision, il avise l’entreprise ou l’indépendant que la mesure de contrainte pourra être levée lorsqu’il aura pu consta ter que les causes ayant justifié la suspension de l’activité ont disparu. La
-levée de la suspension fait également l’objet d’une décision du Service, respectivement de l'adjudicateur.
-3
-
-En cas de suspension, le Service, respectivement l'adjudicateur communique sa décision au maître d'ouvrage et au maître d’œuvre.
-4
-
-Les autorités compétentes, notamment les polices cantonale et communales, peuvent être appelées à collaborer à l’application des mesures de
-contrainte administrative.
-5
-
-14
-
-823.1
-La décision de suspension peut faire l’objet d’un recours auprès du Tribunal cantonal dans un délai de 10 jours. Celui-ci n’a pas effet suspensif. Les
-mesures et sanctions administratives peuvent être cumulées.
-6
-
-En cas de non-respect de la décision du Service, respectivement de l'adjudicateur, le responsable de l’entreprise ou l’indépendant concerné peut
-faire l’objet d’une dénonciation pénale.
-7
-
-Le Conseil d’Etat définit par voie d’ordonnance les modalités de mise en
-œuvre de la présente disposition.
-8
-
-Art. 16
-1
-
-Marchés publics et aides financières
-
-Le Service prononce les sanctions prévues par l'article 13 LTN.
-
-Les sanctions entrées en force sont communiquées à l'autorité fédérale
-compétente, en vue de leur publication sur l'Internet.
-2
-
-Les autorités adjudicatrices de marchés publics et celles octroyant des
-subventions ou des aides financières sont tenues de vérifier qu'aucune
-sanction entrée en force n'existe à l'encontre du bénéficiaire.
-3
-
-Sur la base d'une décision du Service, les autorités concernées mettent
-en oeuvre sans délai les sanctions nécessaires.
-4
-
-Art. 17
-
-Devoir de diligence et responsabilité solidaire
-
-Le Service est compétent pour examiner si l'entrepreneur contractant a
-rempli son devoir de diligence, au sens des dispositions des articles 5 de la
-LDét et 8c de son ordonnance d'application.
-1
-
-En cas de violation du devoir de diligence, le Service prononce les sanctions prévues par la loi.
-2
-
-Art. 18
-
-Droits de constatation
-
-Les organisations qui ont pour tâche, en vertu de leurs statuts, de défendre les intérêts sociaux et économiques des travailleurs ou des employeurs ont qualité pour agir en constatation d'une infraction à la LDét.
-1
-
-Lorsqu'un travailleur a quitté le territoire suisse suite à une violation du
-droit en matière de police des étrangers, les organisations de défense des
-travailleurs ont, en vertu de l'article 15 LTN, qualité pour agir en constatation des droits découlant du contrat de travail qu'un travailleur pourrait faire
-valoir à l'encontre de son employeur.
-2
-
-15
-
-823.1
-Les actions en constatation de droit susmentionnées relèvent du Tribunal
-du travail, la procédure applicable étant le Code de procédure civile et la loi
-cantonale sur le travail.
-3
-
-5 Financement
-Art. 19
-
-Frais
-
-Le canton supporte les frais découlant du fonctionnement de la Commission. Le Conseil d'Etat fixe le montant des indemnités et des frais de déplacement pris en compte.
-1
-
-Le canton supporte les frais de l'Inspection de l'emploi dans la mesure où
-ceux-ci ne sont pas couverts par le produit des amendes et des frais de
-contrôle et par les subventions fédérales. Le Conseil d'Etat fixe le tarif pour
-les activités des personnes chargées des contrôles.
-2
-
-Dans le cadre d'éventuelles conventions de collaboration avec des organes paritaires, ces derniers défraient l'Etat pour l'activité effectivement
-déployée pour leur compte, selon les accords spécifiques conclus.
-3
-
-Art. 20
-
-Indemnisation des partenaires sociaux
-
-Les commissions professionnelles paritaires, ou les organes désignés par
-elles, agissant pour le compte des partenaires sociaux signataires d'une
-convention collective de travail déclarée de force obligatoire ont droit à l'indemnisation des frais qu'entraîne pour eux l'application de la LDét en sus
-de l'exécution normale de la convention collective de travail étendue, pour
-autant que cette activité dépasse celle habituellement exécutée dans le
-cadre du contrôle de la convention collective de travail.
-1
-
-Le montant et les modalités de l'indemnisation sont fixés par la Confédération, respectivement par le Conseil d'Etat.
-2
-
-3
-
-Demeure réservé l'article 19 alinéa 3 de la présente loi.
-
-6 Dispositions transitoires et finales
-Art. 21
-
-Dispositions d'exécution et transitoires
-
-Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la
-présente loi.
-1
-
-16
-
-823.1
-Art. 22
-
-Abrogation
-
-La loi d'application de la loi fédérale sur les conditions minimales de travail
-et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (Ldét) et de la loi fédérale concernant les mesures en matière de lutte contre le travail au noir (LTN) est abrogée.
-1
-
-Art. 23
-
-Entrée en vigueur
-
-La présente loi, édictée en application du droit fédéral, n'est pas soumise
-au référendum facultatif.
-1
-
-2
-
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-
-17
-
-823.1
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-12.05.2016
-
-Entrée en
-vigueur
-01.10.2016
-
-Acte législatif
-
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Art. 4 al. 3, a)
-Art. 4 al. 3, b)
-Art. 4 al. 3, c)
-Art. 4 al. 5
-Art. 4 al. 6
-Art. 4a
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 6 al. 4
-Art. 6 al. 5
-Art. 6a
-Art. 13 al. 1
-Art. 13 al. 1, e)
-Art. 13 al. 1, f)
-Art. 13a
-Art. 13b
-Art. 13c
-Art. 13d
-Art. 13e
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15a
-
-première
-version
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-
-BO/Abl. 23/2016,
-39/2016
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-
-18
-
-823.1
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-12.05.2016
-
-Entrée en
-vigueur
-01.10.2016
-
-Art. 4 al. 3, a)
-Art. 4 al. 3, b)
-Art. 4 al. 3, c)
-Art. 4 al. 5
-Art. 4 al. 6
-Art. 4a
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 6 al. 3
-Art. 6 al. 4
-Art. 6 al. 5
-Art. 6a
-Art. 13 al. 1
-Art. 13 al. 1, e)
-Art. 13 al. 1, f)
-Art. 13a
-Art. 13b
-Art. 13c
-Art. 13d
-Art. 13e
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15a
-
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Modification
-
-Source publication
-
-première
-version
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-
-BO/Abl. 23/2016,
-39/2016
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-
-19
+[^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

@@ -3,1165 +3,541 @@ jurisdiction: "VS"
 number: "823.1"
 title: "Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193054/de"
+version: "2023-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/823.1/versions/3183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18647"
-format: "pdf"
+format: "lexwork"
 ---
 
 823.1
 
-Ausführungsgesetz zum Entsendegesetz und
-zum Bundesgesetz gegen die Schwarzarbeit
+Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit
+
 (AGEntsGBGSA)
-vom 12.05.2016 (Stand 01.01.2021)
+
+vom 12.05.2016 (Stand 01.03.2023)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen das Bundesgesetz über die flankierenden Massnahmen bei
-entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle
-der in Normalarbeitsverträgen vorgesehenen Mindestlöhne vom 8. Oktober
-1999 (Entsendegesetz, EntsG) und seine Verordnung vom 21. Mai 2003
-(EntsV);
-eingesehen das Bundesgesetz über Massnahmen zur Bekämpfung der
-Schwarzarbeit vom 17. Juni 2005 (Bundesgesetz gegen die Schwarzarbeit,
-BGSA) und seine Verordnung vom 6. September 2006 (VOSA);
+
+eingesehen das Bundesgesetz über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne vom 8. Oktober 1999 (Entsendegesetz, EntsG) und seine Verordnung vom 21. Mai 2003 (EntsV);
+
+eingesehen das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (Bundesgesetz gegen die Schwarzarbeit, BGSA) und seine Verordnung vom 6. September 2006 (VOSA);
+
 eingesehen die Artikel 360a, 360b und 360c des Schweizerischen Obligationenrechts (OR);
+
 eingesehen das kantonale Arbeitsgesetz vom 12. Mai 2016;
+
 auf Antrag des Staatsrates,
-verordnet: 1)
 
-1 Allgemeine Bestimmungen
-Art. 1
+verordnet:[^1]
 
-Zweck
+# 1 Allgemeine Bestimmungen
 
-Das vorliegende Gesetz bezweckt die Anwendung der Bundesvorschriften
-im Bereich der entsandten Arbeitnehmer und der Bekämpfung der
-Schwarzarbeit.
-1
+###### Art. 1 Zweck
 
-2
+<sup>1</sup> Das vorliegende Gesetz bezweckt die Anwendung der Bundesvorschriften im Bereich der entsandten Arbeitnehmer und der Bekämpfung der Schwarzarbeit.
 
-Es bezweckt im Besonderen:
+<sup>2</sup> Es bezweckt im Besonderen:
 
-a)
+- a) die Prävention im Bereich der Schwarzarbeit sowie des Lohn- und Sozialdumpings;
+- b) die Umsetzung der Beobachtung des einheimischen Arbeitsmarkts und die Kontrolle der Einhaltung der Normalarbeitsverträge mit zwingendem Mindestlohn;
+- c) die Bekämpfung der Schwarzarbeit sowie des Lohn- und Sozialdumpings;
+- d) die Koordination der verschiedenen Tätigkeiten der Kontrollorgane im Bereich des Arbeitsmarkts;
+- e) den Schutz der Unternehmer und ihrer Arbeitnehmer vor unlauterem Wettbewerb.
 
-die Prävention im Bereich der Schwarzarbeit sowie des Lohn- und
-Sozialdumpings;
+## 1.1 Zuständige Organe
 
-1)
+###### Art. 2 Staatsrat
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Der Staatsrat überwacht den Vollzug der Bundesvorschriften im Bereich der entsandten Arbeitnehmer und der Bekämpfung der Schwarzarbeit.
 
-1
+<sup>2</sup> Er erlässt die Vollzugsbestimmungen und übt im Besonderen die folgenden Kompetenzen aus:
 
-823.1
-b)
+- a) er setzt die kantonale tripartite Kommission (nachfolgend: Kommission) ein und bestimmt deren Zusammensetzung, Organisation, Funktionsweise und Aufgaben;
+- b) er bezeichnet die für die Anwendung des vorliegenden Gesetzes zuständigen Dienststellen;
+- c) er genehmigt die von der Kommission gesetzten Ziele und Prioritäten sowie die von dieser festgelegten Aktionspläne;
+- d) er schliesst Leistungsvereinbarungen mit der zuständigen Bundesbehörde ab;
+- e) er regelt die Einzelheiten der Zusammenarbeit mit den paritätischen Organen, die eine solche verlangen;
+- f) er kann, im Rahmen von allgemeinverbindlich erklärten Gesamtarbeitsverträgen, Kompetenzen für die Kontrollen vor Ort an Dritte delegieren; die hierfür angestellten Hilfskräfte werden vom Staatsrat vereidigt.
 
-c)
-d)
-e)
+###### Art. 3 Kantonale tripartite Kommission
 
-die Umsetzung der Beobachtung des einheimischen Arbeitsmarkts
-und die Kontrolle der Einhaltung der Normalarbeitsverträge mit zwingendem Mindestlohn;
-die Bekämpfung der Schwarzarbeit sowie des Lohn- und Sozialdumpings;
-die Koordination der verschiedenen Tätigkeiten der Kontrollorgane im
-Bereich des Arbeitsmarkts;
-den Schutz der Unternehmer und ihrer Arbeitnehmer vor unlauterem
-Wettbewerb.
+<sup>1</sup> Die Kommission setzt sich aus einer gleichen Zahl von Arbeitgeber- und Arbeitnehmervertretern sowie Vertretern des Staates zusammen.
 
-1.1 Zuständige Organe
-Art. 2
+<sup>2</sup> Sie beobachtet den Arbeitsmarkt im Sinne von Artikel 360b OR.
 
-Staatsrat
+<sup>3</sup> Sie übt die Aufsicht über die Anwendung der Bundesgesetze über die entsandten Arbeitnehmer und über die Schwarzarbeit aus. Im Besonderen erfüllt sie folgende Aufgaben:
 
-Der Staatsrat überwacht den Vollzug der Bundesvorschriften im Bereich
-der entsandten Arbeitnehmer und der Bekämpfung der Schwarzarbeit.
-1
+- a) sie erarbeitet periodisch einen Aktionsplan und legt darin unter Berücksichtigung der Empfehlungen des Bundes die Ziele und Prioritäten im Bereich der Kontrollen fest;
+- b) sie organisiert Sensibilisierungs- und Informationskampagnen;
+- c) sie koordiniert die Arbeitsmarktbeobachtung.
 
-Er erlässt die Vollzugsbestimmungen und übt im Besonderen die folgenden Kompetenzen aus:
-2
+<sup>4</sup> Sie ist mit einem Exekutivbüro ausgestattet, in dem die Parteien repräsentativ vertreten sind, sowie mit einem Sekretariat, das die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse (nachstehend: Dienststelle) besorgt.
 
-a)
+<sup>5</sup> Sie kann ständige oder nichtständige Experten hinzuziehen.
 
-b)
-c)
-d)
-e)
-f)
+###### Art. 4 Kantonales Kontroll- und Sanktionsorgan
 
-er setzt die kantonale tripartite Kommission (nachfolgend: Kommission) ein und bestimmt deren Zusammensetzung, Organisation, Funktionsweise und Aufgaben;
-er bezeichnet die für die Anwendung des vorliegenden Gesetzes zuständigen Dienststellen;
-er genehmigt die von der Kommission gesetzten Ziele und Prioritäten
-sowie die von dieser festgelegten Aktionspläne;
-er schliesst Leistungsvereinbarungen mit der zuständigen Bundesbehörde ab;
-er regelt die Einzelheiten der Zusammenarbeit mit den paritätischen
-Organen, die eine solche verlangen;
-er kann, im Rahmen von allgemeinverbindlich erklärten Gesamtarbeitsverträgen, Kompetenzen für die Kontrollen vor Ort an Dritte delegieren; die hierfür angestellten Hilfskräfte werden vom Staatsrat vereidigt.
+<sup>1</sup> Die Dienststelle ist das kantonale Kontroll- und Sanktionsorgan im Sinne des EntsG und des BGSA.
 
-Art. 3
+<sup>2</sup> Sie erstattet dem Staatsrat und dem Bund periodisch Bericht über ihre Tätigkeit.
 
-Kantonale tripartite Kommission
+<sup>3</sup> Sämtliche Kontrollen, für welche die Dienststelle zuständig ist, werden von der kantonalen Beschäftigungsinspektion (nachstehend: Beschäftigungsinspektion) ausgeführt. Diese:
 
-Die Kommission setzt sich aus einer gleichen Zahl von Arbeitgeber- und
-Arbeitnehmervertretern sowie Vertretern des Staates zusammen.
-1
+- a) \* führt spontan oder gestützt auf erhaltene Informationen Kontrollen und Ermittlungen durch;
+- b) \* erstellt Kontroll- und Ermittlungsberichte und übermittelt diese den zuständigen Fachbehörden;
+- c) \* übermittelt der Staatsanwaltschaft im Rahmen der Anwendung des BGSA die Unterlagen zu Straftaten, die von Amtes wegen verfolgt werden.
 
-2
+<sup>4</sup> Das Gesetz über das Personal des Staates Wallis regelt den Status der Beschäftigungsinspektoren. Diese werden vom Staatsrat vereidigt, der diese Aufgabe an das Departement delegieren kann, dem die Dienststelle angegliedert ist (nachstehend: Departement).
 
-2
+<sup>5</sup> In den Wirtschaftsbereichen mit einem allgemein verbindlichen Gesamtarbeitsvertrag stellt die Dienststelle die Meldungen der entsandten Arbeitnehmer den betreffenden paritätischen Berufskommissionen oder den von diesen bezeichneten Einheiten zu. \*
 
-Sie beobachtet den Arbeitsmarkt im Sinne von Artikel 360b OR.
+<sup>6</sup> Der Staatsrat regelt die Anforderungen an die Beschäftigungsinspektoren, namentlich in Bezug auf die Ausbildungen und fachlichen Kompetenzen, über die sie verfügen müssen. \*
 
-823.1
-Sie übt die Aufsicht über die Anwendung der Bundesgesetze über die entsandten Arbeitnehmer und über die Schwarzarbeit aus. Im Besonderen erfüllt sie folgende Aufgaben:
-3
+###### Art. 4a \* Individuelles elektronisches Kontrollinstrument \*
 
-a)
+<sup>1</sup> Der Kanton richtet in bestimmten Branchen und Berufen nach Absprache mit den Sozialpartnern ein individuelles elektronisches Kontrollinstrument ein, um die Überprüfung der Einhaltung der kumulativen Bedingungen von Buchstabe a bis e von Absatz 2 des vorliegenden Artikels durch die Arbeitnehmer und ihre Arbeitgeber zu erleichtern. \*
 
-b)
-c)
+<sup>2</sup> Das individuelle Kontrollinstrument wird Arbeitnehmern gewährt, die bei UID-Einheiten im Sinne des Bundesgesetzes über die Unternehmens-Identifikationsnummer (UIDG) (nachfolgend: Unternehmen) angestellt sind, die: \*
 
-sie erarbeitet periodisch einen Aktionsplan und legt darin unter Berücksichtigung der Empfehlungen des Bundes die Ziele und Prioritäten im Bereich der Kontrollen fest;
-sie organisiert Sensibilisierungs- und Informationskampagnen;
-sie koordiniert die Arbeitsmarktbeobachtung.
+- a) \* die Bestimmungen über den Arbeitnehmerschutz, die Arbeitsbedingungen im Sinne von Artikel 8 kGIVöB und die Melde- und Bewilligungspflichten des eidgenössischen Entsendegesetzes einhalten;
+- b) \* mit den Abrechnungen der obligatorischen Sozialkassen auf Bundes- und Kantonsebene auf dem neusten Stand sind;
+- c) \* nicht wegen ausstehender Löhne oder Beiträge betrieben worden sind;
+- d) \* weder selbst noch eines ihrer Organe in den 5 Jahren vor Einreichung des Antrags auf ein Kontrollinstrument von einer Behörde wegen einer Straftat oder eines Gesetzesverstosses im Zusammenhang mit dem EntsG oder den im BGSA genannten Melde- und Bewilligungspflichten verurteilt oder bestraft worden sind;
+- e) \* nicht durch einen noch rechtskräftigen Beschluss wegen Nichteinhaltung von Artikel 44 Absatz 2 Buchstabe f oder g IVöB vom öffentlichen Beschaffungswesen ausgeschlossen wurden.
 
-Sie ist mit einem Exekutivbüro ausgestattet, in dem die Parteien repräsentativ vertreten sind, sowie mit einem Sekretariat, das die Dienststelle für
-Arbeitnehmerschutz und Arbeitsverhältnisse (nachstehend: Dienststelle)
-besorgt.
-4
-
-5
-
-Sie kann ständige oder nichtständige Experten hinzuziehen.
-
-Art. 4
-
-Kantonales Kontroll- und Sanktionsorgan
+<sup>3</sup> Das individuelle Kontrollinstrument darf den Arbeitnehmern nur ausgehändigt werden, wenn die Bedingungen im vorstehenden Absatz kumulativ erfüllt sind. Die Einhaltung der Bedingungen wird in regelmässigen Abständen überprüft und jede Nichteinhaltung der Bedingungen kann den Entzug zur Folge haben. \*
 
-Die Dienststelle ist das kantonale Kontroll- und Sanktionsorgan im Sinne
-des EntsG und des BGSA.
-1
+<sup>4</sup> Jeder Arbeitnehmer ist verpflichtet, das individuelle Kontrollinstrument auf Verlangen berechtigten Personen vorzulegen, insbesondere den für den Kanton tätigen Inspektoren, den für die paritätischen Berufskommissionen (nachfolgend: PBK) tätigen Kontrolleuren, dem Bauherrn und, im Falle der Vergabe von Unteraufträgen, dem Erstunternehmer. \*
 
-Sie erstattet dem Staatsrat und dem Bund periodisch Bericht über ihre Tätigkeit.
-2
+- a) \* …
+- b) \* …
+- c) \* …
 
-Sämtliche Kontrollen, für welche die Dienststelle zuständig ist, werden von
-der kantonalen Beschäftigungsinspektion (nachstehend: Beschäftigungsinspektion) ausgeführt. Diese:
-3
+<sup>5</sup> Der Kanton stellt sicher, dass das individuelle elektronische Kontrollinstrument den Anforderungen der Informationssicherheit genügt. Zu diesem Zweck werden die diesbezüglichen Daten unter der Verantwortung der Walliser Kantonsverwaltung in der Schweiz gehostet, die deren Bearbeitung sicherstellt. \*
 
-a) * führt spontan oder gestützt auf erhaltene Informationen Kontrollen
-und Ermittlungen durch;
-b) * erstellt Kontroll- und Ermittlungsberichte und übermittelt diese den zuständigen Fachbehörden;
-c) * übermittelt der Staatsanwaltschaft im Rahmen der Anwendung des
-BGSA die Unterlagen zu Straftaten, die von Amtes wegen verfolgt
-werden.
-Das Gesetz über das Personal des Staates Wallis regelt den Status der
-Beschäftigungsinspektoren. Diese werden vom Staatsrat vereidigt, der diese Aufgabe an das Departement delegieren kann, dem die Dienststelle
-angegliedert ist (nachstehend: Departement).
-4
-
-In den Wirtschaftsbereichen mit einem allgemein verbindlichen Gesamtarbeitsvertrag stellt die Dienststelle die Meldungen der entsandten Arbeitnehmer den betreffenden paritätischen Berufskommissionen oder den von diesen bezeichneten Einheiten zu. *
-5
+<sup>6</sup> Vorbehalten bleiben die kantonalen Bestimmungen über den Datenschutz, die Datenaufbewahrung und die Archivierung. \*
 
-3
+<sup>7</sup> … \*
 
-823.1
-Der Staatsrat regelt die Anforderungen an die Beschäftigungsinspektoren,
-namentlich in Bezug auf die Ausbildungen und fachlichen Kompetenzen,
-über die sie verfügen müssen. *
-6
+<sup>8</sup> … \*
 
-Art. 4a *
+<sup>9</sup> … \*
 
-Individuelle elektronische Kontrollinstrumente
+###### Art. 4b \* Kompetenzen in Bezug auf das individuelle elektronische Kontrollinstrument
 
-Der Staatsrat kann einem oder mehreren privaten Betreibern, die einen
-entsprechenden Antrag stellen, bewilligen, ein System zur Identifizierung
-von Arbeitnehmern, namentlich in Form von persönlichen Ausweisen oder
-Badges, einzuführen.
-1
+<sup>1</sup> Der Staatsrat stellt sicher, dass das individuelle elektronische Kontrollinstrument ordnungsgemäss funktioniert. Zu diesem Zweck überträgt er dem Departement die Unterzeichnung von Vereinbarungen, welche die Finanzierung des Systems vorsehen. Vorbehalten bleiben Drittkosten.
 
-Mit diesen Kontrollinstrumenten soll vereinfacht überprüft werden, ob die
-kontrollierten Personen und ihr Arbeitgeber die spezifischen Arbeits- und
-Lohnbedingungen einhalten.
-2
+<sup>2</sup> Das Departement, durch die Dienststelle:
 
-Die diesbezüglichen Daten werden ausschliesslich bei der Walliser
-Kantonsverwaltung gehostet, um den Persönlichkeitsschutz der betreffenden Arbeitnehmer und die Einhaltung der Datenschutzgesetzgebung zu
-gewährleisten.
-3
-
-Jede Einzelanfrage zur Bewilligung dieser Kontrollinstrumente für eine
-Person oder ein Unternehmen ist der Dienststelle zur Validierung zu unterbreiten. Diese stellt zu Beginn und danach in regelmässigen Abständen in
-Zusammenarbeit mit der paritätischen Berufskommission, den Sozialversicherungen und den zuständigen Dienststellen sicher, dass die antragstellende Person oder das antragstellende Unternehmen und deren Arbeitnehmer:
-4
-
-a)
+- a) ist befugt, Daten von Unternehmen, die über ihre UID-Nummer identifiziert werden, bei der PBK, den betroffenen kantonalen und eidgenössischen Einrichtungen und Dienststellen zu erheben und zu verarbeiten. Bei Bedarf stellt das Unternehmen die Daten in einem geeigneten Format zur Verfügung;
+- b) ist befugt, die Daten der Arbeitnehmer, die über die AHV-Nummer oder die ZEMIS-Nummer (Zentrales Migrationsinformationssystem) identifiziert werden, bei der PBK, den betroffenen kantonalen und eidgenössischen Einrichtungen und Dienststellen zu erheben und zu verarbeiten. Bei Bedarf stellt das Unternehmen die Daten in einem geeigneten Format zur Verfügung;
+- c) ist befugt, jedem Herausgeber von individuellen Kontrollinstrumenten, der berechtigt ist, die AHV-Nummer systematisch zu verwenden, die Zusammenfassung der erfassten und bearbeiteten Daten der Arbeitnehmer, die über ihre AHV-Nummer identifiziert werden, sowie der Unternehmen weiterzugeben;
+- d) trifft alle Entscheide im Zusammenhang mit den Verfahren zur Erteilung, Suspendierung und zum Entzug des individuellen Kontrollinstruments;
+- e) stellt anfänglich und dann in regelmässigen Abständen in Zusammenarbeit mit der PBK, den betroffenen kantonalen und eidgenössischen Einrichtungen und Dienststellen sicher, dass die antragstellenden Unternehmen sowie ihre Arbeitnehmer die in Artikel 4a Absatz 2 dieses Gesetzes vorgesehenen Bedingungen erfüllen. Bei Bedarf stellt das Unternehmen die Daten in einem geeigneten Format zur Verfügung;
+- f) stellt die Aktualität und Richtigkeit der Daten sicher;
+- g) führt eine öffentliche Liste der begünstigten UID-Einheiten und stellt sie dauerhaft im Internet zur Verfügung;
+- h) kann eine jährliche Gebühr für die periodischen Kontrollen und die Aktualisierung der begünstigten UID-Einheiten erheben.
 
-b)
+<sup>3</sup> Die PBKs und die betroffenen kantonalen und eidgenössischen Einrichtungen und Dienststellen sind verpflichtet, der Dienststelle ohne Kosten und Gebühren die Informationen zu übermitteln, die für die Kontrolle der begünstigten Unternehmen, die das individuelle elektronische Kontrollinstrument in Anspruch nehmen oder in Anspruch nehmen wollen, erforderlich sind.
 
-c)
+<sup>4</sup> Die PBKs oder die Dienststelle:
 
-die Bestimmungen zu ihren spezifischen Arbeits- und Lohnbedingungen, insbesondere die anwendbaren Bestimmungen im Sinne der Gesamtarbeitsverträge, einhalten;
-den obligatorischen oder überobligatorischen Sozialversicherungen,
-die sie betreffen, angeschlossen sind und die entsprechenden Beiträge leisten;
-gegebenenfalls über die nötigen Arbeitsbewilligungen verfügen.
+- a) sind für die Ausstellung des individuellen Kontrollinstruments zuständig;
+- b) sind dafür zuständig, die Liste der begünstigten UID-Einheiten für jeden Berufssektor sowie die Namensliste der betroffenen Arbeitnehmer ständig auf dem neuesten Stand zu halten;
+- c) können für die Ausstellung des individuellen Kontrollinstruments eine Gebühr erheben;
+- d) können diese Aufgaben an eine von ihnen selbst benannte anerkannte Stelle delegieren.
 
-Nur wenn diese Bedingungen kumulativ erfüllt sind, können dem Antragsteller oder dessen Arbeitnehmern die beantragten Kontrollinstrumente
-ausgehändigt werden. Jede Widerhandlung gegen eine der Bedingungen
-aus Absatz 4 des vorliegenden Artikels kann einen Entzug zur Folge haben.
-5
+<sup>5</sup> Auf dem Verordnungsweg geregelt werden:
 
-4
+- a) die betroffenen Branchen und Berufe gemäss Artikel 4a Absatz 1;
+- b) das Verfahren für die Erteilung des individuellen Kontrollinstruments;
+- c) das Verfahren zur Suspendierung des individuellen Kontrollinstruments, dessen Entzug und die entsprechenden Folgen;
+- d) die so verwalteten Kontrolldaten und ihre technischen Einzelheiten (Datenmodell);
+- e) die Bedingungen und das Verfahren, unter denen der Zugriff, die Speicherung und die Übermittlung von Daten durch den Kanton, die PBKs und die betroffenen Einrichtungen genehmigt werden;
+- f) die Instrumente, die eine Kontrolle vor Ort ermöglichen;
+- g) die Liste und die Kompetenzen der befugten Personen im Sinne von Artikel 4a Absatz 4 dieses Gesetzes;
+- h) die Modalitäten für die Führung einer öffentlichen Liste der begünstigten Unternehmen;
+- i) die Liste der zugelassenen Stellen im Sinne von Absatz 4 Buchstabe d (sowie die Bedingungen für die Übertragung);
+- j) die Höhe der in den Absätzen 2 und 4 vorgesehenen Gebühren und Abgaben.
 
-823.1
-Der private Systembetreiber ist dafür zuständig, die Liste der betroffenen
-Betriebe jedes berücksichtigten Berufssektors sowie die Namensliste der
-betroffenen Arbeitnehmer ständig nachzuführen. Die Dienststelle, die für
-die Genehmigung der Eintragungsanfragen und Entzugsentscheide sowie
-für die Gewährleistung des neusten Stands und die Richtigkeit der Daten
-zuständig ist, hat konstant Zugriff auf die Liste.
-6
+###### Art. 4c \* Partnerschaft in Bezug auf das individuelle elektronische Kontrollinstrument
 
-Die Dienststelle kann für die Bewilligungsverfahren und für die Erteilung
-von persönlichen Ausweisen Gebühren erheben. Diese Gebühren decken
-maximal die Kosten der Dienstleistung im Zusammenhang mit der Errichtung und dem Betrieb des Systems. Das Departement ist befugt, Verträge
-zu unterzeichnen, die die Finanzierung des Systems vorsehen. Gebühren
-von Dritten bleiben vorbehalten.
-7
+<sup>1</sup> Der Kanton, die Verbände der PBKs und die einzelnen PBKs (nachfolgend die Mitglieder) gründen einen Verein im Sinne von Artikel 60 fortfolgende des Schweizerischen Zivilgesetzbuches für die Bereitstellung und die Weiterentwicklung des IT-Tools, mit dem das individuelle Kontrollinstrument betrieben werden kann.
 
-Die kantonalen Bestimmungen über Datenschutz, Datenspeicherung und
-Archivierung bleiben vorbehalten.
-8
+<sup>2</sup> Dieser Verein ist Verwahrer der Verwaltungs- und Entwicklungsrechte an dem vom Kanton Wallis zur Verfügung gestellten IT-Tool und übernimmt dessen Steuerung und Wartung.
 
-9
+<sup>3</sup> Die Mitglieder legen in den Statuten die Organisation und die Funktionsweise des Vereins sowie die Art der Finanzierung des Instruments fest. Die Statuten unterliegen der Genehmigung durch den Staatsrat.
 
-Folgendes wird auf dem Verordnungsweg geregelt:
+###### Art. 5 Organ zur Beobachtung des Arbeitsmarktes
 
-a)
-b)
-c)
+<sup>1</sup> In der Regel delegiert die Kommission ihre Kompetenzen zur Datenanalyse, insbesondere ökonometrische, im Bereich Beobachtung des Arbeitsmarkts an die Dienststelle für Industrie, Handel und Arbeit, welche diese Aufgaben durch die Arbeitsmarktbeobachtung Wallis erfüllt.
 
-d)
-e)
+###### Art. 6 Paritätische Organe
 
-die Verfahren gemäss den Absätzen 1 und 4 bis 6 des vorliegenden
-Artikels und der Art der Finanzierung gemäss Absatz 7;
-der genaue Umfang und die technischen Details (Datenmodell) der
-damit generierten Kontrolldaten;
-die Bedingungen und das Verfahren, gemäss welchen/welchem der
-private Betreiber und die Kontrollorgane die Datenspeicherung, den
-Datentransfer und den Datenzugriff bewilligen;
-die Bedingungen und das Verfahren, um einem Begünstigten die Anerkennung zu entziehen sowie die Folgen dieses Entzugs;
-die Einzelheiten der Partnerschaft mit den Datenlieferanten und den
-für die Kontrollen zuständigen Stellen.
+<sup>1</sup> Die paritätischen Berufskommissionen sind für die Erfüllung der ihnen ausdrücklich durch das Entsendegesetz und durch die Bestimmungen eines allgemein verbindlich erklärten Gesamtarbeitsvertrags übertragenen Aufgaben zuständig. \*
 
-Art. 5
+<sup>2</sup> In diesen Bereichen sind sie dazu befugt, Informationen über Anfragen um Kontrollen zu speichern, namentlich auf elektronischen Datenträgern, und mit den üblichen Mitteln die Tätigkeit am Arbeitsort und die Ausweise der kontrollierten Personen zu fotografieren, wobei die Grundsätze der Zweckbindung und der Verhältnismässigkeit einzuhalten sind. \*
 
-Organ zur Beobachtung des Arbeitsmarktes
+<sup>3</sup> Diese Daten können auf einem elektronischen Datenträger während maximal 5 Jahren ab dem Tag der Kontrolle oder bis der Vollzug einer Sanktion abgeschlossen ist, aufbewahrt werden und werden danach vernichtet. Einzig die Kontrolleure der paritätischen Berufskommissionen und die für die Datenbearbeitung zuständigen Mitglieder dieser Kommissionen haben Zugriff darauf, unter Vorbehalt von Absatz 4. Sie unterliegen gegenüber allen unbeteiligten Dritten einer generellen und zeitlich unbeschränkten Verschwiegenheits- und Geheimhaltungspflicht bezüglich aller im Rahmen der Kontrolle oder im weiteren Zusammenhang erlangten Informationen, Daten und Untersuchungsergebnisse. \*
 
-In der Regel delegiert die Kommission ihre Kompetenzen zur Datenanalyse, insbesondere ökonometrische, im Bereich Beobachtung des Arbeitsmarkts an die Dienststelle für Industrie, Handel und Arbeit, welche diese
-Aufgaben durch die Arbeitsmarktbeobachtung Wallis erfüllt.
-1
+<sup>4</sup> Die paritätischen Berufskommissionen oder die von ihnen bezeichneten Einheiten müssen: \*
 
-Art. 6
+- a) der Dienststelle und der Schweizerischen Unfallversicherungsanstalt unverzüglich die Informationen Dritter, die ausschliesslich in den Kompetenzbereich dieser Vollzugsorgane fallen, übermitteln;
+- b) der Dienststelle unverzüglich einen ausführlichen Bericht über die durchgeführten Kontrollen, begleitet von sachdienlichen Unterlagen, übermitteln, damit sie gegebenenfalls Administrativmassnahmen aussprechen und geeignete Sanktionen verhängen kann.
 
-Paritätische Organe
+<sup>5</sup> Der Staatsrat oder durch Delegation das Departement regelt die Einzelheiten der Zusammenarbeit zwischen der Dienststelle und den paritätischen Berufskommissionen und den von diesen bezeichneten Einheiten. \*
 
-Die paritätischen Berufskommissionen sind für die Erfüllung der ihnen
-ausdrücklich durch das Entsendegesetz und durch die Bestimmungen eines allgemein verbindlich erklärten Gesamtarbeitsvertrags übertragenen
-Aufgaben zuständig. *
-1
+###### Art. 6a \* Datenschutz
 
-5
+<sup>1</sup> Unabhängig vom Bereich, in dem sie intervenieren sollen, müssen alle in den Vollzug des vorliegenden Gesetzes involvierten Kontrollorgane jegliche Informationsquelle, die ihnen eine mutmassliche strafbare Handlung meldet, absolut vertraulich behandeln und dürfen den kontrollierten Personen die Herkunft dieser Meldung keinesfalls bekanntgeben.
 
-823.1
-In diesen Bereichen sind sie dazu befugt, Informationen über Anfragen
-um Kontrollen zu speichern, namentlich auf elektronischen Datenträgern,
-und mit den üblichen Mitteln die Tätigkeit am Arbeitsort und die Ausweise
-der kontrollierten Personen zu fotografieren, wobei die Grundsätze der
-Zweckbindung und der Verhältnismässigkeit einzuhalten sind. *
-2
+<sup>2</sup> Der Staatsrat regelt die Anforderungen bezüglich Übermittlung des gesammelten Materials an die Strafbehörden sowie dessen Aufbewahrung und Vernichtung.
 
-Diese Daten können auf einem elektronischen Datenträger während maximal 5 Jahren ab dem Tag der Kontrolle oder bis der Vollzug einer Sanktion
-abgeschlossen ist, aufbewahrt werden und werden danach vernichtet. Einzig die Kontrolleure der paritätischen Berufskommissionen und die für die
-Datenbearbeitung zuständigen Mitglieder dieser Kommissionen haben Zugriff darauf, unter Vorbehalt von Absatz 4. Sie unterliegen gegenüber allen
-unbeteiligten Dritten einer generellen und zeitlich unbeschränkten Verschwiegenheits- und Geheimhaltungspflicht bezüglich aller im Rahmen der
-Kontrolle oder im weiteren Zusammenhang erlangten Informationen, Daten
-und Untersuchungsergebnisse. *
-3
+<sup>3</sup> Die paritätischen Organe unterstehen darüber hinaus den Bestimmungen des Bundesgesetzes über den Datenschutz und die Dienststelle untersteht den Bestimmungen des kantonalen Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung sowie den Artikeln 7 und 17 BGSA.
 
-Die paritätischen Berufskommissionen oder die von ihnen bezeichneten
-Einheiten müssen: *
-4
+## 1.2 Zusammenarbeit
 
-a)
+###### Art. 7 Kontrollorgane
 
-b)
+<sup>1</sup> Die Kommission sorgt für die Koordination der verschiedenen Kontrollorgane, um Doppelspurigkeiten zu vermeiden und den Betriebsablauf weder zu belasten noch zu stören.
 
-der Dienststelle und der Schweizerischen Unfallversicherungsanstalt
-unverzüglich die Informationen Dritter, die ausschliesslich in den
-Kompetenzbereich dieser Vollzugsorgane fallen, übermitteln;
-der Dienststelle unverzüglich einen ausführlichen Bericht über die
-durchgeführten Kontrollen, begleitet von sachdienlichen Unterlagen,
-übermitteln, damit sie gegebenenfalls Administrativmassnahmen aussprechen und geeignete Sanktionen verhängen kann.
+<sup>2</sup> Die Kantons- und Gemeindepolizeien sind befugt, die ihnen nötig erscheinenden Kontrollen durchzuführen. Sie teilen der Dienststelle die Ergebnisse ihrer Untersuchungen unverzüglich mit.
 
-Der Staatsrat oder durch Delegation das Departement regelt die Einzelheiten der Zusammenarbeit zwischen der Dienststelle und den paritätischen Berufskommissionen und den von diesen bezeichneten Einheiten. *
-5
+###### Art. 8 Andere Zusammenarbeit
 
-Art. 6a *
+<sup>1</sup> Die Kontrollorgane arbeiten mit den zuständigen Behörden des Bundes, der Kantone und der Gemeinden, insbesondere in Sachen Arbeitsinspektion, Arbeitsmarkt und Arbeitslosenversicherung, Beschäftigung, Polizei, Asylwesen, Ausländerpolizei, Zivilstand und Steuerwesen, sowie mit den Behörden des Bundes und der Kantone und den privaten Organisationen, die für den Vollzug der Versicherungsgesetzgebung zuständig sind, zusammen.
 
-Datenschutz
+###### Art. 9 Auskunftspflicht
 
-Unabhängig vom Bereich, in dem sie intervenieren sollen, müssen alle in
-den Vollzug des vorliegenden Gesetzes involvierten Kontrollorgane jegliche
-Informationsquelle, die ihnen eine mutmassliche strafbare Handlung meldet, absolut vertraulich behandeln und dürfen den kontrollierten Personen
-die Herkunft dieser Meldung keinesfalls bekanntgeben.
-1
+<sup>1</sup> Der Arbeitgeber oder jeder betroffene Dritte muss der Dienststelle unter Strafandrohung gemäss EntsG und BGSA alle verlangten Auskünfte erteilen und Dokumente übergeben.
 
-Der Staatsrat regelt die Anforderungen bezüglich Übermittlung des gesammelten Materials an die Strafbehörden sowie dessen Aufbewahrung
-und Vernichtung.
-2
+<sup>2</sup> Das Verfahren wird durch die eidgenössische Gesetzgebung festgelegt.
 
-6
+<sup>3</sup> Das Departement ist das zuständige Organ für Streitfälle betreffend die Durchführung von Kontrollen durch die Kommission gemäss Artikel 360b Absatz 5 OR.
 
-823.1
-Die paritätischen Organe unterstehen darüber hinaus den Bestimmungen
-des Bundesgesetzes über den Datenschutz und die Dienststelle untersteht
-den Bestimmungen des kantonalen Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung sowie den Artikeln 7 und
-17 BGSA.
-3
+<sup>4</sup> Die Nichtbefolgung ist nach Bundesrecht strafbar.
 
-1.2 Zusammenarbeit
-Art. 7
+# 2 Flankierende Massnahmen zur Personenfreizügigkeit
 
-Kontrollorgane
+###### Art. 10 Arbeitsmarktbeobachtung
 
-Die Kommission sorgt für die Koordination der verschiedenen Kontrollorgane, um Doppelspurigkeiten zu vermeiden und den Betriebsablauf weder
-zu belasten noch zu stören.
-1
+<sup>1</sup> Die Kommission greift auf die Ressourcen der Dienststelle und der Dienststelle für Industrie, Handel und Arbeit zurück.
 
-Die Kantons- und Gemeindepolizeien sind befugt, die ihnen nötig erscheinenden Kontrollen durchzuführen. Sie teilen der Dienststelle die Ergebnisse
-ihrer Untersuchungen unverzüglich mit.
-2
+<sup>2</sup> Die Dienststelle hat die Aufgabe, durch die Beschäftigungsinspektion und ihre Sektion Arbeitsbeziehungen alle nützlichen Informationen, hauptsächlich von den Arbeitgebern und den paritätischen Berufskommissionen beziehungsweise den Sozialpartnern und den Berufsorganisationen, zusammenzutragen.
 
-Art. 8
+<sup>3</sup> Die Dienststelle für Industrie, Handel und Arbeit, durch die Arbeitsmarktbeobachtung Wallis, hat insbesondere folgende Aufgaben:
 
-Andere Zusammenarbeit
+- a) im Auftrag der Kommission die in verschiedenen Wirtschaftssektoren oder Berufsbranchen vorherrschenden Lohnbedingungen untersuchen;
+- b) die Koordination und den regelmässigen Austausch der verfügbaren Informationsquellen der beobachteten Bereiche sicherstellen;
+- c) die notwendigen Informationen liefern, damit die Kommission Vorschläge zur Annahme, Änderung oder Aufhebung von Normalarbeitsverträgen mit zwingendem Mindestlohn ausarbeiten kann;
+- d) die Ergebnisse ihrer Arbeit regelmässig der Kommission präsentieren.
 
-Die Kontrollorgane arbeiten mit den zuständigen Behörden des Bundes,
-der Kantone und der Gemeinden, insbesondere in Sachen Arbeitsinspektion, Arbeitsmarkt und Arbeitslosenversicherung, Beschäftigung, Polizei,
-Asylwesen, Ausländerpolizei, Zivilstand und Steuerwesen, sowie mit den
-Behörden des Bundes und der Kantone und den privaten Organisationen,
-die für den Vollzug der Versicherungsgesetzgebung zuständig sind, zusammen.
-1
+###### Art. 11 Datenschutz
 
-Art. 9
+<sup>1</sup> Es ist untersagt, die zu statistischen Zwecken erhobenen Daten anderweitig zu verwenden. Es ist verboten, die verfügbaren individuellen Angaben oder Ergebnisse, welche die Identifizierung oder die Ableitung von Informationen zur Situation betroffener natürlicher oder juristischer Personen ermöglichen, Dritten mitzuteilen.
 
-Auskunftspflicht
+<sup>2</sup> Die Mitglieder der Kommission und die Mitarbeiter der Arbeitsmarktbeobachtung oder der Dienststelle, die sie unterstützen, dürfen nur jene Informationen untereinander austauschen, die für die Erfüllung ihrer gesetzlichen Aufgaben absolut notwendig sind und dies unter Beachtung der Vorgaben des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA). Zusätzlich zum Amtsgeheimnis unterstehen sie der statistischen Geheimhaltungspflicht.
 
-Der Arbeitgeber oder jeder betroffene Dritte muss der Dienststelle unter
-Strafandrohung gemäss EntsG und BGSA alle verlangten Auskünfte erteilen und Dokumente übergeben.
-1
+###### Art. 12 Unterbietung
 
-2
+<sup>1</sup> Die Kommission bestimmt, in welchen Fällen eine Unterbietung oder Probleme im Zusammenhang mit der Verwendung von Diplomen und Zertifikaten vorliegen, insbesondere wenn die Lohn- und Arbeitsbedingungen deutlich unter den üblichen Branchenbedingungen liegen oder unter jenen eines Gesamt-, Kollektiv- oder Normalarbeitsvertrags.
 
-Das Verfahren wird durch die eidgenössische Gesetzgebung festgelegt.
+<sup>2</sup> Sie bestimmt per Richtlinie den Begriff des Missbrauchs und die Methode zur Festlegung der üblichen Löhne und zur Feststellung der missbräuchlichen und wiederholten Unterbietung.
 
-Das Departement ist das zuständige Organ für Streitfälle betreffend die
-Durchführung von Kontrollen durch die Kommission gemäss Artikel 360b
-Absatz 5 OR.
-3
+<sup>3</sup> Bei missbräuchlicher und wiederholter Lohnunterbietung in einem Wirtschaftszweig oder in einem Beruf geht die Kommission gemäss Artikel 360b Absatz 3 OR und Artikel 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vor.
 
-4
+<sup>4</sup> Wenn kein Gesamtarbeitsvertrag mit Bestimmungen über Mindestlöhne vorliegt, der allgemeingültig erklärt werden kann, und wenn der Versuch, mit den betroffenen Arbeitgebern innert zweimonatiger Frist eine Einigung zu erreichen, fehlgeschlagen ist, kann die Kommission dem Staatsrat vorschlagen, einen befristeten Normalarbeitsvertrag zu erlassen, der gemäss Artikel 360a OR zwingende Mindestlöhne vorsieht.
 
-Die Nichtbefolgung ist nach Bundesrecht strafbar.
+<sup>5</sup> Die Dienststelle übermittelt der zuständigen Bundesbehörde die Normalarbeitsverträge, die sie in Anwendung von Artikel 360a OR erlässt.
 
-7
+# 3 Bekämpfung der Schwarzarbeit
 
-823.1
-2 Flankierende Massnahmen zur Personenfreizügigkeit
-Art. 10
+###### Art. 13 Gegenstand der Kontrolle
 
-Arbeitsmarktbeobachtung
+<sup>1</sup> Die Kontrolle im Bereich der Bekämpfung der Schwarzarbeit bezweckt namentlich die Aufdeckung und Bestrafung folgender Verstösse: \*
 
-Die Kommission greift auf die Ressourcen der Dienststelle und der Dienststelle für Industrie, Handel und Arbeit zurück.
-1
+- a) die Beschäftigung von Arbeitnehmern, die nicht bei den obligatorischen Sozialversicherungen angemeldet sind;
+- b) die nicht deklarierte Ausführung von Arbeiten durch Arbeitnehmer, die Leistungen von der Arbeitslosenversicherung, einer anderen Sozialversicherung oder der Sozialhilfe erhalten;
+- c) die Scheinselbstständigkeit;
+- d) die Beschäftigung von ausländischen Arbeitnehmern, die gegen die Bestimmungen des Ausländerrechts verstossen;
+- e) \* die Beschäftigung von Arbeitnehmern, die der Quellensteuer unterstehen, die nicht bei den Steuerbehörden angemeldet sind;
+- f) \* die von einem Selbstständigerwerbenden, der seinen Lohn oder sein Einkommen den Steuerbehörden nicht oder nur teilweise deklariert, ausgeführten Arbeiten.
 
-Die Dienststelle hat die Aufgabe, durch die Beschäftigungsinspektion und
-ihre Sektion Arbeitsbeziehungen alle nützlichen Informationen, hauptsächlich von den Arbeitgebern und den paritätischen Berufskommissionen beziehungsweise den Sozialpartnern und den Berufsorganisationen, zusammenzutragen.
-2
+###### Art. 13a \* Verlangen von Kontrollen
 
-Die Dienststelle für Industrie, Handel und Arbeit, durch die Arbeitsmarktbeobachtung Wallis, hat insbesondere folgende Aufgaben:
-3
+<sup>1</sup> Die Beschäftigungsinspektion ist befugt, Informationen von Dritten im Zusammenhang mit dem Verdacht auf Schwarzarbeit zu sammeln, namentlich über eine Pikett-Hotline oder elektronische Datenträger.
 
-a)
+<sup>2</sup> Diese Informationen werden in einer Computerdatenbank abgespeichert, auf die ausschliesslich das für die Bearbeitung dieser Daten zuständige Personal und dessen Vorgesetzte Zugriff haben, wobei Absatz 4 vorbehalten bleibt.
 
-b)
-c)
+<sup>3</sup> Die Entscheidung, infolge einer Information eine Ermittlung durchzuführen oder nicht, basiert auf den Grundsätzen der Zweckbindung und der Verhältnismässigkeit.
 
-d)
+<sup>4</sup> Die Beschäftigungsinspektion ist befugt, mit den zuständigen Behörden und Institutionen die Informationen über mutmassliche Vergehen, die diese direkt betreffen, im Sinne der Bundesgesetzgebung und von Artikel 21 Absatz 5 des Gesetzes über das Personal des Staates Wallis auszutauschen.
 
-im Auftrag der Kommission die in verschiedenen Wirtschaftssektoren
-oder Berufsbranchen vorherrschenden Lohnbedingungen untersuchen;
-die Koordination und den regelmässigen Austausch der verfügbaren
-Informationsquellen der beobachteten Bereiche sicherstellen;
-die notwendigen Informationen liefern, damit die Kommission Vorschläge zur Annahme, Änderung oder Aufhebung von Normalarbeitsverträgen mit zwingendem Mindestlohn ausarbeiten kann;
-die Ergebnisse ihrer Arbeit regelmässig der Kommission präsentieren.
+###### Art. 13b \* Vorgehen bei Ermittlungen und Kontrollen
 
-Art. 11
+<sup>1</sup> Zusätzlich zu den Kompetenzen gemäss Artikel 7 BGSA sind die Beschäftigungsinspektoren, wenn Hinweise auf eine strafbare Handlung bestehen, dazu befugt:
 
-Datenschutz
+- a) bei den Sozialversicherungen und den betreffenden Dienststellen Vorabklärungen anzustellen, um die Situation eines Arbeitgebers oder einer Person in Erfahrung zu bringen;
+- b) Vorabklärungen durchzuführen, um einen mutmasslichen Arbeitsort ausfindig zu machen sowie die Art der ausgeübten Tätigkeiten und die Zahl der betroffenen Personen zu bestimmen;
+- c) eine spezifische Person oder ein spezifisches Unternehmen ohne deren oder dessen Wissen zu den Bedingungen gemäss Artikel 13c zu observieren;
+- d) bei einer Kontrolle vor Ort mit den üblichen Mitteln die Tätigkeit am Arbeitsort und die Ausweise der anwesenden Personen zu fotografieren;
+- e) die kontrollierten oder von der überprüften Situation betroffenen Arbeitgeber und Personen einzuvernehmen;
+- f) von den kontrollierten Arbeitgebern und Personen zu verlangen, dass sie die notwendigen Unterlagen zur Beweiserhebung übermitteln.
 
-Es ist untersagt, die zu statistischen Zwecken erhobenen Daten anderweitig zu verwenden. Es ist verboten, die verfügbaren individuellen Angaben
-oder Ergebnisse, welche die Identifizierung oder die Ableitung von Informationen zur Situation betroffener natürlicher oder juristischer Personen
-ermöglichen, Dritten mitzuteilen.
-1
+###### Art. 13c \* Vorermittlungen und Observationen
 
-Die Mitglieder der Kommission und die Mitarbeiter der Arbeitsmarktbeobachtung oder der Dienststelle, die sie unterstützen, dürfen nur jene Informationen untereinander austauschen, die für die Erfüllung ihrer gesetzlichen Aufgaben absolut notwendig sind und dies unter Beachtung der Vorgaben des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA). Zusätzlich zum Amtsgeheimnis unterstehen sie der statistischen Geheimhaltungspflicht.
-2
+<sup>1</sup> Die Beschäftigungsinspektoren sind dazu befugt, gestützt auf einen Entscheid zur Eröffnung der Untersuchung des Chefs der Beschäftigungsinspektion oder von dessen Stellvertreter, gestützt auf das Ergebnis der Vorabklärungen und Vorermittlungen, eine Person oder ein Unternehmen, die/das verdächtigt wird, im Sinne des BGSA und von Artikel 13 unrechtmässig zu handeln, ohne ihr/sein Wissen zu observieren. Dies unter folgenden kumulativen Bedingungen:
 
-8
+- a) die Beschäftigungsinspektion verfügt über konkrete Anhaltspunkte, die vermuten lassen, dass die fragliche Person Schwarzarbeit nachgeht oder das fragliche Unternehmen Schwarzarbeiter beschäftigt;
+- b) ohne Observation wäre die Aussicht auf eine erfolgreiche Ermittlung gering oder die Ermittlung würde unverhältnismässig erschwert werden.
 
-823.1
-Art. 12
+<sup>2</sup> Wenn es sich um einen Versicherten handelt, der unberechtigterweise eine Leistung bezieht oder zu beziehen versucht, setzen sie die betreffenden Institutionen davon in Kenntnis. Die Umsetzung der Artikel 43a und 43b ATSG bleibt vorbehalten.
 
-Unterbietung
+<sup>3</sup> Über die observierte Person oder das observierte Unternehmen können nur Daten beschafft und/oder Bildaufzeichnungen gemacht werden, wenn folgende kumulative Voraussetzungen erfüllt sind:
 
-Die Kommission bestimmt, in welchen Fällen eine Unterbietung oder Probleme im Zusammenhang mit der Verwendung von Diplomen und Zertifikaten vorliegen, insbesondere wenn die Lohn- und Arbeitsbedingungen deutlich unter den üblichen Branchenbedingungen liegen oder unter jenen eines
-Gesamt-, Kollektiv- oder Normalarbeitsvertrags.
-1
+- a) sie beziehen sich ausschliesslich auf eine Situation oder mehrere Situationen gemäss Artikel 13;
+- b) die verdächtigte Person oder das verdächtigte Unternehmen befindet sich an einem frei zugänglichen Ort oder in einer öffentlichen Einrichtung oder auch an einem Ort, der von einem frei zugänglichen Ort aus einsehbar ist.
 
-Sie bestimmt per Richtlinie den Begriff des Missbrauchs und die Methode
-zur Festlegung der üblichen Löhne und zur Feststellung der missbräuchlichen und wiederholten Unterbietung.
-2
+<sup>4</sup> Die Beschäftigungsinspektoren dürfen das Verhalten der Personen, über die sie Ermittlungen anstellen, nicht beeinflussen.
 
-Bei missbräuchlicher und wiederholter Lohnunterbietung in einem
-Wirtschaftszweig oder in einem Beruf geht die Kommission gemäss Artikel
-360b Absatz 3 OR und Artikel 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vor.
-3
+<sup>5</sup> Eine Observation kann an höchstens 30 Kalendertagen innerhalb von sechs aufeinanderfolgenden Monaten ab dem ersten Observationstag stattfinden, unter Berücksichtigung der Grundsätze der Zweckbindung und der Verhältnismässigkeit. Dieser Zeitraum kann ausnahmsweise auf Entscheid des Vorstehers des Departements, dem die Dienststelle angegliedert ist, um die gleiche Dauer verlängert werden, wenn hinreichende Gründe dafür bestehen.
 
-Wenn kein Gesamtarbeitsvertrag mit Bestimmungen über Mindestlöhne
-vorliegt, der allgemeingültig erklärt werden kann, und wenn der Versuch,
-mit den betroffenen Arbeitgebern innert zweimonatiger Frist eine Einigung
-zu erreichen, fehlgeschlagen ist, kann die Kommission dem Staatsrat vorschlagen, einen befristeten Normalarbeitsvertrag zu erlassen, der gemäss
-Artikel 360a OR zwingende Mindestlöhne vorsieht.
-4
+<sup>6</sup> Spätestens beim Abschluss der Ermittlung teilt die Beschäftigungsinspektion der Person, die observiert wurde, die Gründe für die Observation, ihre Art und Dauer mit.
 
-Die Dienststelle übermittelt der zuständigen Bundesbehörde die Normalarbeitsverträge, die sie in Anwendung von Artikel 360a OR erlässt.
-5
+<sup>7</sup> Diese Mitteilung wird verschoben oder es wird darauf verzichtet, wenn eine der folgenden Bedingungen erfüllt ist:
 
-3 Bekämpfung der Schwarzarbeit
-Art. 13
+- a) überwiegende öffentliche oder private Interessen müssen unbedingt geschützt werden;
+- b) die beschafften Informationen werden nicht als Beweise verwendet.
 
-Gegenstand der Kontrolle
+<sup>8</sup> Wird auf eine Mitteilung verzichtet, so werden die gesammelten Daten sofort vernichtet.
 
-Die Kontrolle im Bereich der Bekämpfung der Schwarzarbeit bezweckt namentlich die Aufdeckung und Bestrafung folgender Verstösse: *
-1
+###### Art. 13d \* Bewilligung zur Inanspruchnahme technischer Instrumente zur Standortbestimmung
 
-a)
+<sup>1</sup> Beabsichtigt die Dienststelle, eine Observation mit technischen Instrumenten zur Standortbestimmung anzuordnen, unterbreitet sie dem Zwangsmassnahmengericht einen Antrag mit:
 
-die Beschäftigung von Arbeitnehmern, die nicht bei den obligatorischen Sozialversicherungen angemeldet sind;
-b)
-die nicht deklarierte Ausführung von Arbeiten durch Arbeitnehmer, die
-Leistungen von der Arbeitslosenversicherung, einer anderen Sozialversicherung oder der Sozialhilfe erhalten;
-c)
-die Scheinselbstständigkeit;
-d)
-die Beschäftigung von ausländischen Arbeitnehmern, die gegen die
-Bestimmungen des Ausländerrechts verstossen;
-e) * die Beschäftigung von Arbeitnehmern, die der Quellensteuer unterstehen, die nicht bei den Steuerbehörden angemeldet sind;
-9
+- a) der Angabe des spezifischen Ziels der Observation;
+- b) den Angaben zu den von der Observation betroffenen Unternehmen oder Personen;
+- c) den vorgesehenen Observationsmodalitäten;
+- d) der Begründung der Notwendigkeit des Einsatzes technischer Instrumente und der Erläuterung, warum bisherige Abklärungen ohne diese Instrumente erfolglos waren, aussichtslos wären oder unverhältnismässig erschwert würden;
+- e) der Angabe von Beginn und Ende der Observation sowie der Frist, innerhalb der sie durchzuführen ist;
+- f) den für die Behandlung des Antrags wesentlichen Akten.
 
-823.1
-f) *
+<sup>2</sup> Der Richter entscheidet innerhalb von fünf Arbeitstagen nach Erhalt mit kurzer Begründung über den Antrag der Dienststelle; er kann diese Aufgabe einem anderen Richter übertragen.
 
-die von einem Selbstständigerwerbenden, der seinen Lohn oder sein
-Einkommen den Steuerbehörden nicht oder nur teilweise deklariert,
-ausgeführten Arbeiten.
+<sup>3</sup> Er kann die Genehmigung für die Observation befristen oder mit Auflagen erteilen oder eine Ergänzung der Akten oder weitere Informationen verlangen.
 
-Art. 13a * Verlangen von Kontrollen
-Die Beschäftigungsinspektion ist befugt, Informationen von Dritten im Zusammenhang mit dem Verdacht auf Schwarzarbeit zu sammeln, namentlich
-über eine Pikett-Hotline oder elektronische Datenträger.
-1
+###### Art. 13e \* Einvernahmen der kontrollierten Personen und Unternehmen
 
-Diese Informationen werden in einer Computerdatenbank abgespeichert,
-auf die ausschliesslich das für die Bearbeitung dieser Daten zuständige
-Personal und dessen Vorgesetzte Zugriff haben, wobei Absatz 4 vorbehalten bleibt.
-2
+<sup>1</sup> Infolge einer Kontrolle am Arbeitsplatz und/oder einer Vorabklärung und/oder Vorermittlung können die Beschäftigungsinspektoren die betroffene Person oder die betroffenen Personen zu einer Einvernahme einberufen, wenn sich anhand der zusammengetragenen Elemente mutmassliche strafbare Handlungen nachweisen lassen.
 
-Die Entscheidung, infolge einer Information eine Ermittlung durchzuführen
-oder nicht, basiert auf den Grundsätzen der Zweckbindung und der Verhältnismässigkeit.
-3
+<sup>2</sup> Bei der Einvernahme wird die der Schwarzarbeit verdächtigte Person oder der Arbeitgeber eines Schwarzarbeiters oder mehrerer Schwarzarbeiter über den Grund und den Straftatverdacht informiert.
 
-Die Beschäftigungsinspektion ist befugt, mit den zuständigen Behörden
-und Institutionen die Informationen über mutmassliche Vergehen, die diese
-direkt betreffen, im Sinne der Bundesgesetzgebung und von Artikel 21 Absatz 5 des Gesetzes über das Personal des Staates Wallis auszutauschen.
-4
+<sup>3</sup> Nach ihrer Einvernahme unterzeichnet die vernommene Person das Einvernahmeprotokoll und erhält eine Kopie davon.
 
-Art. 13b * Vorgehen bei Ermittlungen und Kontrollen
-Zusätzlich zu den Kompetenzen gemäss Artikel 7 BGSA sind die Beschäftigungsinspektoren, wenn Hinweise auf eine strafbare Handlung bestehen,
-dazu befugt:
-1
+<sup>4</sup> Die zu einer Einvernahme vorgeladene Person, die ohne triftigen Grund nicht zur Einvernahme erscheint, kann Gegenstand einer Sanktion wegen Verletzung der Mitwirkungspflicht im Sinne von Artikel 18 BGSA bilden.
 
-a)
+###### Art. 14 Ergebnis der Kontrollen
 
-b)
+<sup>1</sup> Zur Umsetzung der Bestimmungen von Artikel 13 BGSA stellen die zuständigen Behörden und die Strafbehörden gemäss BGSA der Dienststelle Kopien der Entscheide zu, die sie auf der Grundlage der ihnen vom kantonalen Kontrollorgan, von einer Sozialversicherungsanstalt oder von der Polizei mitgeteilten Informationen gefällt haben.
 
-c)
+<sup>2</sup> Die Dienststelle ist befugt, die für die Umsetzung von Artikel 13 BGSA erforderlichen Informationen entgegenzunehmen und an die zuständigen Behörden und Dienststellen weiterzuleiten.
 
-d)
+# 4 Sanktionen und administrative Massnahmen
 
-e)
+###### Art. 15 Bussen und Ausschluss
 
-10
+<sup>1</sup> Die Dienststelle, als kantonales Kontroll- und Sanktionsorgan: \*
 
-bei den Sozialversicherungen und den betreffenden Dienststellen Vorabklärungen anzustellen, um die Situation eines Arbeitgebers oder einer Person in Erfahrung zu bringen;
-Vorabklärungen durchzuführen, um einen mutmasslichen Arbeitsort
-ausfindig zu machen sowie die Art der ausgeübten Tätigkeiten und die
-Zahl der betroffenen Personen zu bestimmen;
-eine spezifische Person oder ein spezifisches Unternehmen ohne deren oder dessen Wissen zu den Bedingungen gemäss Artikel 13c zu
-observieren;
-bei einer Kontrolle vor Ort mit den üblichen Mitteln die Tätigkeit am
-Arbeitsort und die Ausweise der anwesenden Personen zu fotografieren;
-die kontrollierten oder von der überprüften Situation betroffenen
-Arbeitgeber und Personen einzuvernehmen;
+- a) spricht die Sanktionen aus, die im EntsG und im BGSA vorgesehen sind;
+- b) kann bei schwerwiegenden Verstössen oder bei Nichtbezahlung rechtskräftiger Bussen infolge von Verstössen gegen das EntsG dem betreffenden ausländischen Arbeitgeber verbieten, während einer bestimmten Zeit in der Schweiz seine Dienste anzubieten;
+- c) auferlegt dem fehlbaren Arbeitgeber beziehungsweise Selbstständigerwerbenden die Kontrollkosten.
 
-823.1
-f)
+<sup>2</sup> Im Fall offensichtlicher Verletzung der Bestimmungen über die Meldung entsandter Arbeitnehmer gemäss EntsG oder selbstständiger Arbeitnehmer gemäss der eidgenössischen Verordnung über die Einführung des freien Personenverkehrs kassiert die Beschäftigungsinspektion eine Kaution ein, die zur Deckung des mutmasslichen Bussenbetrags und der Kontrollkosten bestimmt ist. \*
 
-von den kontrollierten Arbeitgebern und Personen zu verlangen, dass
-sie die notwendigen Unterlagen zur Beweiserhebung übermitteln.
+<sup>3</sup> Im Übrigen gelten unter Vorbehalt der Bundesbestimmungen die Bestimmungen des 7. Kapitels des kantonalen Arbeitsgesetzes.
 
-Art. 13c * Vorermittlungen und Observationen
-Die Beschäftigungsinspektoren sind dazu befugt, gestützt auf einen Entscheid zur Eröffnung der Untersuchung des Chefs der Beschäftigungsinspektion oder von dessen Stellvertreter, gestützt auf das Ergebnis der Vorabklärungen und Vorermittlungen, eine Person oder ein Unternehmen,
-die/das verdächtigt wird, im Sinne des BGSA und von Artikel 13 unrechtmässig zu handeln, ohne ihr/sein Wissen zu observieren. Dies unter folgenden kumulativen Bedingungen:
-1
+<sup>4</sup> Bei Nichtbezahlung einer auf das BGSA gestützten Busse kann die Dienststelle von der zuständigen Behörde die Umwandlung in eine Ersatzfreiheitsstrafe beantragen.
 
-a)
+###### Art. 15a \* Arbeitsunterbruch
 
-b)
+<sup>1</sup> Im Falle einer Kontrolle in Anwendung der Bundesgesetzgebung über die Schwarzarbeit kann die Dienststelle den sofortigen Arbeitsunterbruch dieser Person oder dieses Unternehmens am betreffenden Arbeitsplatz anordnen, wenn sich die Person oder das Unternehmen der Kontrolle widersetzt oder sich weigert, an der Ermittlung des Sachverhalts mitzuwirken.
 
-die Beschäftigungsinspektion verfügt über konkrete Anhaltspunkte,
-die vermuten lassen, dass die fragliche Person Schwarzarbeit nachgeht oder das fragliche Unternehmen Schwarzarbeiter beschäftigt;
-ohne Observation wäre die Aussicht auf eine erfolgreiche Ermittlung
-gering oder die Ermittlung würde unverhältnismässig erschwert werden.
+<sup>2</sup> Bei Kontrollen im Rahmen eines öffentlichen Auftrags informiert die Dienststelle unverzüglich den Auftraggeber, damit dieser den sofortigen Arbeitsunterbruch eines Unternehmens am betreffenden Arbeitsort anordnet, insbesondere wenn:
 
-Wenn es sich um einen Versicherten handelt, der unberechtigterweise
-eine Leistung bezieht oder zu beziehen versucht, setzen sie die betreffenden Institutionen davon in Kenntnis. Die Umsetzung der Artikel 43a und 43b
-ATSG bleibt vorbehalten.
-2
+- a) das Unternehmen einen ausländischen Arbeitnehmer oder mehrere ausländische Arbeitnehmer ohne Arbeitsbewilligung in der Schweiz beschäftigt oder sich weigert, die Identität von Arbeitnehmern, die bei der Kontrolle geflüchtet sind, bekannt zu geben;
+- b) die Beschäftigungsinspektion nicht feststellen kann, dass das Unternehmen oder der Selbstständigerwerbende den obligatorischen oder überobligatorischen Sozialversicherungen im Sinne der erweiterten Bestimmungen der Gesamtarbeitsverträge angeschlossen ist;
+- c) feststeht, dass das Unternehmen die Sozialversicherungsbeiträge und die Quellensteuer auf den Löhnen seiner Angestellten erhebt, sie aber nicht an die betroffenen Institutionen entrichtet;
+- d) das Unternehmen oder der Selbstständigerwerbende nicht als Subunternehmer gemeldet ist oder als Subunternehmer eines Subunternehmers arbeitet.
 
-Über die observierte Person oder das observierte Unternehmen können
-nur Daten beschafft und/oder Bildaufzeichnungen gemacht werden, wenn
-folgende kumulative Voraussetzungen erfüllt sind:
-3
+<sup>3</sup> Ist die Dienststelle der Ansicht, dass die in Absatz 1 oder 2 vorgesehenen Bedingungen erfüllt sind, erlässt sie (Abs. 1) beziehungsweise der Auftraggeber (Abs. 2) unverzüglich eine Verfügung zum Arbeitsunterbruch des Unternehmens oder des Selbstständigerwerbenden am betreffenden Arbeitsort. In ihrer Verfügung setzt sie oder er das Unternehmen oder den Selbstständigerwerbenden darüber in Kenntnis, dass das Zwangsmassnahme aufgehoben werden kann, sobald sie oder er feststellen konnte, dass die Gründe, die zum Arbeitsunterbruch geführt haben, beseitigt sind. Die Aufhebung des Arbeitsunterbruchs ist ebenfalls Gegenstand einer Verfügung der Dienststelle beziehungsweise des Auftraggebers.
 
-a)
-b)
+<sup>4</sup> Bei Arbeitsunterbruch eröffnet die Dienststelle ihre Verfügung dem Auftraggeber und dem Bauherrn, beziehungsweise der Auftraggeber seine Verfügung dem Bauherrn.
 
-sie beziehen sich ausschliesslich auf eine Situation oder mehrere Situationen gemäss Artikel 13;
-die verdächtigte Person oder das verdächtigte Unternehmen befindet
-sich an einem frei zugänglichen Ort oder in einer öffentlichen Einrichtung oder auch an einem Ort, der von einem frei zugänglichen Ort
-aus einsehbar ist.
+<sup>5</sup> Die zuständigen Behörden, namentlich die Kantonspolizei und die Gemeindepolizeien, können für die Anwendung der administrativen Zwangsmassnahmen zur Mitarbeit hinzugezogen werden.
 
-Die Beschäftigungsinspektoren dürfen das Verhalten der Personen, über
-die sie Ermittlungen anstellen, nicht beeinflussen.
-4
+<sup>6</sup> Gegen die Verfügung zum Arbeitsunterbruch kann innert einer Frist von 10 Tagen beim Kantonsgericht Beschwerde eingereicht werden. Diese hat keine aufschiebende Wirkung. Die Sanktionen und Administrativmassnahmen können kumuliert werden.
 
-Eine Observation kann an höchstens 30 Kalendertagen innerhalb von
-sechs aufeinanderfolgenden Monaten ab dem ersten Observationstag
-stattfinden, unter Berücksichtigung der Grundsätze der Zweckbindung und
-der Verhältnismässigkeit. Dieser Zeitraum kann ausnahmsweise auf Entscheid des Vorstehers des Departements, dem die Dienststelle angegliedert ist, um die gleiche Dauer verlängert werden, wenn hinreichende Gründe dafür bestehen.
-5
+<sup>7</sup> Wird die Verfügung der Dienststelle beziehungsweise des Auftraggebers missachtet, kann gegen den betreffenden Unternehmensleiter oder Selbstständigerwerbenden Strafanzeige erstattet werden.
 
-11
+<sup>8</sup> Der Staatsrat regelt auf dem Verordnungsweg die Modalitäten zur Umsetzung der vorliegenden Bestimmung.
 
-823.1
-Spätestens beim Abschluss der Ermittlung teilt die Beschäftigungsinspektion der Person, die observiert wurde, die Gründe für die Observation, ihre
-Art und Dauer mit.
-6
+###### Art. 16 Öffentliches Beschaffungswesen und Finanzhilfen
 
-Diese Mitteilung wird verschoben oder es wird darauf verzichtet, wenn
-eine der folgenden Bedingungen erfüllt ist:
-7
+<sup>1</sup> Die Dienststelle spricht die in Artikel 13 BGSA vorgesehenen Sanktionen aus.
 
-a)
-b)
+<sup>2</sup> Die rechtskräftigen Sanktionen werden der zuständigen Bundesbehörde zur Publikation im Internet mitgeteilt.
 
-überwiegende öffentliche oder private Interessen müssen unbedingt
-geschützt werden;
-die beschafften Informationen werden nicht als Beweise verwendet.
+<sup>3</sup> Die auftraggebenden Behörden im öffentlichen Beschaffungswesen und jene, die Subventionen oder Finanzhilfen zusprechen, müssen kontrollieren, dass gegen die Begünstigten keine rechtskräftige Sanktion vorliegt.
 
-Wird auf eine Mitteilung verzichtet, so werden die gesammelten Daten sofort vernichtet.
-8
+<sup>4</sup> Aufgrund eines Entscheids der Dienststelle setzen die zuständigen Behörden ohne weitere Frist die notwendigen Sanktionen um.
 
-Art. 13d * Bewilligung zur Inanspruchnahme technischer Instrumente zur
-Standortbestimmung
-Beabsichtigt die Dienststelle, eine Observation mit technischen Instrumenten zur Standortbestimmung anzuordnen, unterbreitet sie dem Zwangsmassnahmengericht einen Antrag mit:
-1
+###### Art. 17 Sorgfaltspflicht und Solidarhaftung
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Die Dienststelle ist dafür zuständig zu untersuchen, ob der Erstunternehmer seine Sorgfaltspflicht gemäss den Bestimmungen von Artikel 5 EntsG und Artikel 8c der entsprechenden Verordnung erfüllt hat.
 
-e)
-f)
+<sup>2</sup> Bei Verletzung der Sorgfaltspflicht spricht die Dienststelle die gesetzlich vorgesehenen Sanktionen aus.
 
-der Angabe des spezifischen Ziels der Observation;
-den Angaben zu den von der Observation betroffenen Unternehmen
-oder Personen;
-den vorgesehenen Observationsmodalitäten;
-der Begründung der Notwendigkeit des Einsatzes technischer Instrumente und der Erläuterung, warum bisherige Abklärungen ohne diese
-Instrumente erfolglos waren, aussichtslos wären oder unverhältnismässig erschwert würden;
-der Angabe von Beginn und Ende der Observation sowie der Frist, innerhalb der sie durchzuführen ist;
-den für die Behandlung des Antrags wesentlichen Akten.
+###### Art. 18 Feststellungsansprüche
 
-Der Richter entscheidet innerhalb von fünf Arbeitstagen nach Erhalt mit
-kurzer Begründung über den Antrag der Dienststelle; er kann diese Aufgabe einem anderen Richter übertragen.
-2
+<sup>1</sup> Die Organisationen, die nach ihren Statuten die sozialen und wirtschaftlichen Interessen der Arbeitnehmer oder Arbeitgeber wahren, haben ein selbstständiges Klagerecht auf Feststellung einer Verletzung des EntsG.
 
-Er kann die Genehmigung für die Observation befristen oder mit Auflagen
-erteilen oder eine Ergänzung der Akten oder weitere Informationen verlangen.
-3
+<sup>2</sup> Hat ein Arbeitnehmer die Schweiz wegen Verletzung des Ausländerrechts verlassen, haben die Gewerkschaften gestützt auf Artikel 15 BGSA ein Klagerecht auf Feststellung der Ansprüche, die der Arbeitnehmer aus einem Arbeitsverhältnis gegen den Arbeitgeber hätte geltend machen können.
 
-12
+<sup>3</sup> Die oben erwähnten Feststellungsklagen fallen in die Zuständigkeit des Arbeitsgerichts. Das Verfahren richtet sich nach der Zivilprozessordnung und dem kantonalen Arbeitsgesetz.
 
-823.1
-Art. 13e * Einvernahmen der kontrollierten Personen und Unternehmen
-Infolge einer Kontrolle am Arbeitsplatz und/oder einer Vorabklärung
-und/oder Vorermittlung können die Beschäftigungsinspektoren die betroffene Person oder die betroffenen Personen zu einer Einvernahme einberufen, wenn sich anhand der zusammengetragenen Elemente mutmassliche
-strafbare Handlungen nachweisen lassen.
-1
+# 5 Finanzierung
 
-Bei der Einvernahme wird die der Schwarzarbeit verdächtigte Person oder
-der Arbeitgeber eines Schwarzarbeiters oder mehrerer Schwarzarbeiter
-über den Grund und den Straftatverdacht informiert.
-2
+###### Art. 19 Kosten
 
-Nach ihrer Einvernahme unterzeichnet die vernommene Person das Einvernahmeprotokoll und erhält eine Kopie davon.
-3
+<sup>1</sup> Der Kanton trägt die Betriebskosten der Kommission. Der Staatsrat setzt den Betrag der Entschädigungen und der anrechenbaren Reisespesen fest.
 
-Die zu einer Einvernahme vorgeladene Person, die ohne triftigen Grund
-nicht zur Einvernahme erscheint, kann Gegenstand einer Sanktion wegen
-Verletzung der Mitwirkungspflicht im Sinne von Artikel 18 BGSA bilden.
-4
+<sup>2</sup> Der Kanton trägt die Kosten der Beschäftigungsinspektion, sofern diese nicht durch die eingezogenen Bussen- und Kontrollkostenbeträge sowie durch die Bundesbeiträge gedeckt sind. Der Staatsrat setzt den Tarif für die Tätigkeiten der mit den Kontrollen betrauten Personen fest.
 
-Art. 14
+<sup>3</sup> Im Rahmen allfälliger Leistungsabkommen mit paritätischen Organen entschädigen diese den Staat gemäss den abgeschlossenen spezifischen Vereinbarungen für die tatsächlich zu ihren Gunsten erbrachten Leistungen.
 
-Ergebnis der Kontrollen
+###### Art. 20 Entschädigung der Sozialpartner
 
-Zur Umsetzung der Bestimmungen von Artikel 13 BGSA stellen die zuständigen Behörden und die Strafbehörden gemäss BGSA der Dienststelle
-Kopien der Entscheide zu, die sie auf der Grundlage der ihnen vom kanto nalen Kontrollorgan, von einer Sozialversicherungsanstalt oder von der Polizei mitgeteilten Informationen gefällt haben.
-1
+<sup>1</sup> Die paritätischen Berufskommissionen oder die von ihnen bezeichneten Organe, die für die Sozialpartner, Vertragspartei eines allgemeinverbindlich erklärten Gesamtarbeitsvertrags, tätig sind, haben Anspruch auf eine Entschädigung der Kosten, die ihnen aus dem Vollzug des EntsG zusätzlich zum üblichen Vollzug des Gesamtarbeitsvertrags entstehen, sofern diese Tätigkeit den Rahmen der üblichen Kontrolltätigkeit im Zusammenhang mit dem Gesamtarbeitsvertrag überschreitet.
 
-Die Dienststelle ist befugt, die für die Umsetzung von Artikel 13 BGSA erforderlichen Informationen entgegenzunehmen und an die zuständigen Behörden und Dienststellen weiterzuleiten.
-2
+<sup>2</sup> Der Betrag und die Modalitäten der Entschädigung werden vom Bund beziehungsweise vom Staatsrat festgelegt.
 
-4 Sanktionen und administrative Massnahmen
-Art. 15
-1
+<sup>3</sup> Vorbehalten bleibt Artikel 19 Absatz 3 des vorliegenden Gesetzes.
 
-Bussen und Ausschluss
+# 6 Übergangs- und Schlussbestimmungen
 
-Die Dienststelle, als kantonales Kontroll- und Sanktionsorgan: *
+###### Art. 21 Übergangs- und Schlussbestimmungen
 
-a)
-b)
+<sup>1</sup> Der Staatsrat erlässt die zur Anwendung des vorliegenden Gesetzes notwendigen Bestimmungen.
 
-spricht die Sanktionen aus, die im EntsG und im BGSA vorgesehen
-sind;
-kann bei schwerwiegenden Verstössen oder bei Nichtbezahlung
-rechtskräftiger Bussen infolge von Verstössen gegen das EntsG dem
-betreffenden ausländischen Arbeitgeber verbieten, während einer bestimmten Zeit in der Schweiz seine Dienste anzubieten;
+###### Art. 22 Aufhebung
 
-13
+<sup>1</sup> Das Ausführungsgesetz zum Bundesgesetz über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (EntsG) und zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA) wird aufgehoben.
 
-823.1
-c)
+###### Art. 23 Inkrafttreten
 
-auferlegt dem fehlbaren Arbeitgeber beziehungsweise Selbstständigerwerbenden die Kontrollkosten.
+<sup>1</sup> Das vorliegende Gesetz, das in Ausführung von Bundesrecht erlassen wird, untersteht nicht dem fakultativen Referendum.
 
-Im Fall offensichtlicher Verletzung der Bestimmungen über die Meldung
-entsandter Arbeitnehmer gemäss EntsG oder selbstständiger Arbeitnehmer
-gemäss der eidgenössischen Verordnung über die Einführung des freien
-Personenverkehrs kassiert die Beschäftigungsinspektion eine Kaution ein,
-die zur Deckung des mutmasslichen Bussenbetrags und der Kontrollkosten
-bestimmt ist. *
-2
+<sup>2</sup> Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
 
-Im Übrigen gelten unter Vorbehalt der Bundesbestimmungen die Bestimmungen des 7. Kapitels des kantonalen Arbeitsgesetzes.
-3
+CSW BO/Abl. 23/2016, 39/2016
 
-Bei Nichtbezahlung einer auf das BGSA gestützten Busse kann die
-Dienststelle von der zuständigen Behörde die Umwandlung in eine Ersatzfreiheitsstrafe beantragen.
-4
+# Änderungstabelle - Nach Beschluss
 
-Art. 15a * Arbeitsunterbruch
-Im Falle einer Kontrolle in Anwendung der Bundesgesetzgebung über die
-Schwarzarbeit kann die Dienststelle den sofortigen Arbeitsunterbruch dieser
-Person oder dieses Unternehmens am betreffenden Arbeitsplatz anordnen,
-wenn sich die Person oder das Unternehmen der Kontrolle widersetzt oder
-sich weigert, an der Ermittlung des Sachverhalts mitzuwirken.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 12.05.2016 | 01.10.2016 | Erlass | Erstfassung | BO/Abl. 23/2016, 39/2016 |
+| 12.03.2020 | 01.01.2021 | Art. 4 Abs. 3, a) | geändert | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4 Abs. 3, b) | geändert | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4 Abs. 3, c) | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4 Abs. 5 | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4 Abs. 6 | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 4a | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 Abs. 1 | geändert | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 Abs. 2 | geändert | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 Abs. 3 | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 Abs. 4 | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6 Abs. 5 | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 6a | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13 Abs. 1 | geändert | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13 Abs. 1, e) | geändert | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13 Abs. 1, f) | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13a | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13b | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13c | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13d | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 13e | eingefügt | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 15 Abs. 1 | geändert | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 15 Abs. 2 | geändert | RO/AGS 2020-133 |
+| 12.03.2020 | 01.01.2021 | Art. 15a | eingefügt | RO/AGS 2020-133 |
+| 15.12.2022 | 01.03.2023 | Art. 4a | Titel geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 1 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, a) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, b) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, c) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, d) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, e) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 3 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 4 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 4, a) | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 4, b) | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 4, c) | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 5 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 6 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 7 | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 8 | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 9 | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4b | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4c | eingefügt | RO/AGS 2023-024 |
 
-Bei Kontrollen im Rahmen eines öffentlichen Auftrags informiert die
-Dienststelle unverzüglich den Auftraggeber, damit dieser den sofortigen
-Arbeitsunterbruch eines Unternehmens am betreffenden Arbeitsort anordnet, insbesondere wenn:
-2
+# Änderungstabelle - Nach Artikel
 
-a)
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 12.05.2016 | 01.10.2016 | Erstfassung | BO/Abl. 23/2016, 39/2016 |
+| Art. 4 Abs. 3, a) | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
+| Art. 4 Abs. 3, b) | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
+| Art. 4 Abs. 3, c) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 4 Abs. 5 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 4 Abs. 6 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 4a | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 4a | 15.12.2022 | 01.03.2023 | Titel geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 1 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 2 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, a) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, b) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, c) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, d) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, e) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 3 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 4 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 4, a) | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 4, b) | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 4, c) | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 5 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 6 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 7 | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 8 | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 9 | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4b | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4c | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 6 Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
+| Art. 6 Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
+| Art. 6 Abs. 3 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 6 Abs. 4 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 6 Abs. 5 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 6a | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 13 Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
+| Art. 13 Abs. 1, e) | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
+| Art. 13 Abs. 1, f) | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 13a | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 13b | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 13c | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 13d | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 13e | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 15 Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
+| Art. 15 Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
+| Art. 15a | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
 
-b)
-
-c)
-
-d)
-
-14
-
-das Unternehmen einen ausländischen Arbeitnehmer oder mehrere
-ausländische Arbeitnehmer ohne Arbeitsbewilligung in der Schweiz
-beschäftigt oder sich weigert, die Identität von Arbeitnehmern, die bei
-der Kontrolle geflüchtet sind, bekannt zu geben;
-die Beschäftigungsinspektion nicht feststellen kann, dass das Unternehmen oder der Selbstständigerwerbende den obligatorischen oder
-überobligatorischen Sozialversicherungen im Sinne der erweiterten
-Bestimmungen der Gesamtarbeitsverträge angeschlossen ist;
-feststeht, dass das Unternehmen die Sozialversicherungsbeiträge
-und die Quellensteuer auf den Löhnen seiner Angestellten erhebt, sie
-aber nicht an die betroffenen Institutionen entrichtet;
-das Unternehmen oder der Selbstständigerwerbende nicht als Subunternehmer gemeldet ist oder als Subunternehmer eines Subunternehmers arbeitet.
-
-823.1
-Ist die Dienststelle der Ansicht, dass die in Absatz 1 oder 2 vorgesehenen
-Bedingungen erfüllt sind, erlässt sie (Abs. 1) beziehungsweise der Auftraggeber (Abs. 2) unverzüglich eine Verfügung zum Arbeitsunterbruch des Unternehmens oder des Selbstständigerwerbenden am betreffenden Arbeitsort. In ihrer Verfügung setzt sie oder er das Unternehmen oder den Selbstständigerwerbenden darüber in Kenntnis, dass das Zwangsmassnahme
-aufgehoben werden kann, sobald sie oder er feststellen konnte, dass die
-Gründe, die zum Arbeitsunterbruch geführt haben, beseitigt sind. Die Aufhebung des Arbeitsunterbruchs ist ebenfalls Gegenstand einer Verfügung
-der Dienststelle beziehungsweise des Auftraggebers.
-3
-
-Bei Arbeitsunterbruch eröffnet die Dienststelle ihre Verfügung dem Auftraggeber und dem Bauherrn, beziehungsweise der Auftraggeber seine
-Verfügung dem Bauherrn.
-4
-
-Die zuständigen Behörden, namentlich die Kantonspolizei und die
-Gemeindepolizeien, können für die Anwendung der administrativen
-Zwangsmassnahmen zur Mitarbeit hinzugezogen werden.
-5
-
-Gegen die Verfügung zum Arbeitsunterbruch kann innert einer Frist von
-10 Tagen beim Kantonsgericht Beschwerde eingereicht werden. Diese hat
-keine aufschiebende Wirkung. Die Sanktionen und Administrativmassnahmen können kumuliert werden.
-6
-
-Wird die Verfügung der Dienststelle beziehungsweise des Auftraggebers
-missachtet, kann gegen den betreffenden Unternehmensleiter oder Selbstständigerwerbenden Strafanzeige erstattet werden.
-7
-
-Der Staatsrat regelt auf dem Verordnungsweg die Modalitäten zur Umsetzung der vorliegenden Bestimmung.
-8
-
-Art. 16
-
-Öffentliches Beschaffungswesen und Finanzhilfen
-
-Die Dienststelle spricht die in Artikel 13 BGSA vorgesehenen Sanktionen
-aus.
-1
-
-Die rechtskräftigen Sanktionen werden der zuständigen Bundesbehörde
-zur Publikation im Internet mitgeteilt.
-2
-
-Die auftraggebenden Behörden im öffentlichen Beschaffungswesen und
-jene, die Subventionen oder Finanzhilfen zusprechen, müssen kontrollieren, dass gegen die Begünstigten keine rechtskräftige Sanktion vorliegt.
-3
-
-Aufgrund eines Entscheids der Dienststelle setzen die zuständigen Behörden ohne weitere Frist die notwendigen Sanktionen um.
-4
-
-15
-
-823.1
-Art. 17
-
-Sorgfaltspflicht und Solidarhaftung
-
-Die Dienststelle ist dafür zuständig zu untersuchen, ob der Erstunternehmer seine Sorgfaltspflicht gemäss den Bestimmungen von Artikel 5 EntsG
-und Artikel 8c der entsprechenden Verordnung erfüllt hat.
-1
-
-Bei Verletzung der Sorgfaltspflicht spricht die Dienststelle die gesetzlich
-vorgesehenen Sanktionen aus.
-2
-
-Art. 18
-
-Feststellungsansprüche
-
-Die Organisationen, die nach ihren Statuten die sozialen und wirtschaftlichen Interessen der Arbeitnehmer oder Arbeitgeber wahren, haben ein
-selbstständiges Klagerecht auf Feststellung einer Verletzung des EntsG.
-1
-
-Hat ein Arbeitnehmer die Schweiz wegen Verletzung des Ausländerrechts
-verlassen, haben die Gewerkschaften gestützt auf Artikel 15 BGSA ein Klagerecht auf Feststellung der Ansprüche, die der Arbeitnehmer aus einem
-Arbeitsverhältnis gegen den Arbeitgeber hätte geltend machen können.
-2
-
-Die oben erwähnten Feststellungsklagen fallen in die Zuständigkeit des
-Arbeitsgerichts. Das Verfahren richtet sich nach der Zivilprozessordnung
-und dem kantonalen Arbeitsgesetz.
-3
-
-5 Finanzierung
-Art. 19
-
-Kosten
-
-Der Kanton trägt die Betriebskosten der Kommission. Der Staatsrat setzt
-den Betrag der Entschädigungen und der anrechenbaren Reisespesen fest.
-1
-
-Der Kanton trägt die Kosten der Beschäftigungsinspektion, sofern diese
-nicht durch die eingezogenen Bussen- und Kontrollkostenbeträge sowie
-durch die Bundesbeiträge gedeckt sind. Der Staatsrat setzt den Tarif für die
-Tätigkeiten der mit den Kontrollen betrauten Personen fest.
-2
-
-Im Rahmen allfälliger Leistungsabkommen mit paritätischen Organen entschädigen diese den Staat gemäss den abgeschlossenen spezifischen Vereinbarungen für die tatsächlich zu ihren Gunsten erbrachten Leistungen.
-3
-
-16
-
-823.1
-Art. 20
-
-Entschädigung der Sozialpartner
-
-Die paritätischen Berufskommissionen oder die von ihnen bezeichneten
-Organe, die für die Sozialpartner, Vertragspartei eines allgemeinverbindlich
-erklärten Gesamtarbeitsvertrags, tätig sind, haben Anspruch auf eine Entschädigung der Kosten, die ihnen aus dem Vollzug des EntsG zusätzlich
-zum üblichen Vollzug des Gesamtarbeitsvertrags entstehen, sofern diese
-Tätigkeit den Rahmen der üblichen Kontrolltätigkeit im Zusammenhang mit
-dem Gesamtarbeitsvertrag überschreitet.
-1
-
-Der Betrag und die Modalitäten der Entschädigung werden vom Bund beziehungsweise vom Staatsrat festgelegt.
-2
-
-3
-
-Vorbehalten bleibt Artikel 19 Absatz 3 des vorliegenden Gesetzes.
-
-6 Übergangs- und Schlussbestimmungen
-Art. 21
-
-Übergangs- und Schlussbestimmungen
-
-Der Staatsrat erlässt die zur Anwendung des vorliegenden Gesetzes notwendigen Bestimmungen.
-1
-
-Art. 22
-
-Aufhebung
-
-Das Ausführungsgesetz zum Bundesgesetz über die minimalen Arbeitsund Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und
-Arbeitnehmer und flankierende Massnahmen (EntsG) und zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA) wird
-aufgehoben.
-1
-
-Art. 23
-
-Inkrafttreten
-
-Das vorliegende Gesetz, das in Ausführung von Bundesrecht erlassen
-wird, untersteht nicht dem fakultativen Referendum.
-1
-
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
-2
-
-17
-
-823.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-12.05.2016
-
-Inkrafttreten
-01.10.2016
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Art. 4 Abs. 3, a)
-Art. 4 Abs. 3, b)
-Art. 4 Abs. 3, c)
-Art. 4 Abs. 5
-Art. 4 Abs. 6
-Art. 4a
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 6 Abs. 5
-Art. 6a
-Art. 13 Abs. 1
-Art. 13 Abs. 1, e)
-Art. 13 Abs. 1, f)
-Art. 13a
-Art. 13b
-Art. 13c
-Art. 13d
-Art. 13e
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 15a
-
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-
-18
-
-Quelle Publikation
-BO/Abl. 23/2016,
-39/2016
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-
-823.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-12.05.2016
-
-Inkrafttreten
-01.10.2016
-
-Änderung
-Erstfassung
-
-Art. 4 Abs. 3, a)
-Art. 4 Abs. 3, b)
-Art. 4 Abs. 3, c)
-Art. 4 Abs. 5
-Art. 4 Abs. 6
-Art. 4a
-Art. 6 Abs. 1
-Art. 6 Abs. 2
-Art. 6 Abs. 3
-Art. 6 Abs. 4
-Art. 6 Abs. 5
-Art. 6a
-Art. 13 Abs. 1
-Art. 13 Abs. 1, e)
-Art. 13 Abs. 1, f)
-Art. 13a
-Art. 13b
-Art. 13c
-Art. 13d
-Art. 13e
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 15a
-
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-12.03.2020
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 23/2016,
-39/2016
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-RO/AGS 2020-133
-
-19
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
