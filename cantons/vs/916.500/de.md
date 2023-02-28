@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss über die Sömmerung 2022"
+title: "Beschluss über die Sömmerung 2023"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214652/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/227636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,14 +12,13 @@ format: "pdf"
 916.500
 
 Beschluss
-über die Sömmerung 2022
-vom 09.03.2022 (Stand 01.03.2022)
+über die Sömmerung 2023
+vom 14.03.2023 (Stand 01.03.2023)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (Lebensmittelgesetz, LMG);
+eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 (Lebensmittelgesetz, LMG);
 eingesehen das Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991 (Gewässerschutzgesetz, GSchG);
-eingesehen den Artikel 32 Absatz 1 der Verordnung zum Bundesgesetz
-über die Bekämpfung von Tierseuchen vom 27. Juni 1995 (TSV);
+eingesehen den Artikel 32 Absatz 1 der eidgenössischen Tierseuchenverordnung vom 27. Juni 1995 (TSV);
 eingesehen die Artikel 69, 77, 78 und 101 der eidgenössischen Tierschutzverordnung vom 23. April 2008 (TSchV);
 auf Antrag des für die Gesundheit zuständigen Departements,
 beschliesst:
@@ -92,7 +91,7 @@ a)
 b)
 2
 
-das Datum;
+das Datum der Übergabe;
 der Handelsname;
 
 916.500
@@ -151,7 +150,6 @@ Jeder Sömmerungsbetrieb muss einen verantwortlichen Tierhalter bezeichnen. Der 
 a)
 
 b)
-
 c)
 
 d)
@@ -231,7 +229,7 @@ Die Eigentümer von Equiden (Pferde, Esel, Maultiere, Maulesel und Ponys)
 müssen das Verstellen ihrer Tiere auf Sömmerungsbetriebe der TVD über
 das Portal www.agate.ch melden, sofern die Tiere länger als 30 Tage auf
 dem Sömmerungsbetrieb bleiben. Bei Fragen hilft der Agate-Helpdesk unter
-info@agatehelpdesk.ch oder Tel. 0848 222 400 weiter.
+info@agatehelpdesk.ch oder unter Tel. 0848 222 400 weiter.
 1
 
 Art. 9
@@ -240,8 +238,8 @@ Melden von Adressänderungen an die Hundedatenbank
 
 Die Halter von Hunden tragen für die Dauer des Alpaufenthaltes in der
 Hundedatenbank Amicus (www.amicus.ch) die Adresse der Alpe ein. Dafür
-vorgesehen ist ein Feld, in welchem temporäre Adressen eingetragen werden können. Bei Fragen hilft der Helpdesk von Amicus weiter Tel. 0848 777
-100.
+vorgesehen ist ein Feld, in welchem temporäre Adressen eingetragen werden können. Bei Fragen hilft der Helpdesk von Amicus weiter unter Tel.
+0848 777 100.
 1
 
 5
@@ -278,7 +276,6 @@ den Veterinärdiensten des Bestimmungsortes abzusprechen. Das Gesundheitszeugnis
 3
 
 a)
-
 b)
 c)
 
@@ -378,7 +375,7 @@ e)
 8
 
 Datum des Abtransportes;
-Anzahl der Rinder und Kennzeichnung (Ohrmarke);
+Anzahl der Rinder und Kennzeichnung (Nummer der Ohrmarke);
 Anschrift des Bestimmungsbetriebes;
 Zulassungsnummer des Transportunternehmens (bei Transportstrecken über 50km);
 Bestätigung des Amtstierarztes, die Rinder innerhalb von 48 Stunden
@@ -412,8 +409,8 @@ und Weise dieser Kontrolle wird durch das kantonale Veterinäramt festgelegt.
 
 Im gegenseitigen Einverständnis können Grenzkantone mit den Veterinärbehörden des Nachbarlandes Vereinfachungen des Verfahrens vereinbaren.
 Dies betrifft insbesondere den Ort der amtstierärztlichen Untersuchung im
-Herkunfts- sowie im Bestimmungsland (evt. Untersuchung in Sammelstellen
-anstatt auf dem Herkunftsbetrieb).
+Herkunfts- sowie im Bestimmungsland (evtl. Untersuchung in Sammelstellen
+anstatt auf dem Herkunftsbetrieb sowohl im Herkunfts- als auch im Bestimmungsland).
 2
 
 Der Tierhalter meldet den Zugang von Tieren der Rindergattung an die
@@ -431,14 +428,14 @@ Blauzungenkrankheit geimpft wurden, müssen mittels Blutuntersuchung auf
 das Vorhandensein von Blauzungenvirus untersucht werden.
 5
 
+9
+
+916.500
 Besondere Massnahmen für den Grenzweidegang in Vorarlberg (Österreich): Alle Rinder werden einer Untersuchung auf bovine Tuberkulose mittels Hauttuberkulintest unterzogen. Die Untersuchung findet frühestens 8
 Wochen nach der Rückkehr in die Schweiz statt. Die Rinder unterliegen bis
 zum Vorliegen des Untersuchungsresultates einer Verbringungssperre.
 6
 
-9
-
-916.500
 Art. 14
 
 Begleitdokument nach Artikel 12 TSV
@@ -454,7 +451,7 @@ Bewilligung für den grenzüberschreitenden Transport
 Wirbeltiere dürfen nur von Transportunternehmen befördert werden, die
 über eine Bewilligung nach Artikel 170 der Tierschutzverordnung (TSchV)
 verfügen. Inhaltlich und formal sind neben den Schweizer Vorschriften sämtliche im Einzelfall anwendbaren Vorgaben der Verordnung EG 1/2005 einzuhalten. Keine Bewilligung ist nötig, wenn Landwirte ihre eigenen Tiere in
-eigenen Fahrzeugen über maximal 50 km transportieren.
+eigenen Fahrzeugen über maximal 50 Kilometer transportieren.
 1
 
 4 Bestimmungen über die einzelnen Tiergattungen
@@ -482,15 +479,15 @@ Der während der Sömmerung verantwortliche Tierhalter muss jeden Abort
 von Tieren der Rindergattung dem delegierten Tierarzt melden.
 1
 
+10
+
+916.500
 Tiere, welche Anzeichen von Verwerfen zeigen oder bereits verworfen haben, sind sofort von der Herde abzusondern. Die Tiere sind so lange von der
 Herde abgesondert zu halten, bis die tierärztliche Untersuchung abgeschlossen ist.
 2
 
-10
-
-916.500
 Vorhandenes Abortmaterial (Frucht, Nachgeburt) ist vom Alppersonal für
-eine Probenentnahme durch einen Tierarzt/eine Tierärztin zu suchen, sicherzustellen und aufzubewahren. Das Alppersonal hat alle unter den gegebenen Umständen zumutbaren Vorsichtsmassnahmen gegen eine Weiterverbreitung zu treffen,insbesondere die Frucht und die Nachgeburt nach deren Untersuchung vorschriftsgemäss zu entsorgen. Verunreinigte Gerätschaften sind nach jedem Gebrauch, das Tier sowie dessen Standplatz
+eine Probenentnahme durch einen Tierarzt/eine Tierärztin zu suchen, sicherzustellen und aufzubewahren. Das Alppersonal hat alle unter den gegebenen Umständen zumutbaren Vorsichtsmassnahmen gegen eine Weiterverbreitung zu treffen, insbesondere die Frucht und die Nachgeburt nach deren Untersuchung vorschriftsgemäss zu entsorgen. Verunreinigte Gerätschaften sind nach jedem Gebrauch, das Tier sowie dessen Standplatz
 mehrmals gründlich zu reinigen.
 3
 
@@ -529,13 +526,13 @@ dem vorgesehenen Datum der Sömmerung erfolgen. Tierärztliche Zeugnisse mit ein
 dürfen nicht angenommen werden.
 2
 
+11
+
+916.500
 Die Tiere gemäss Absatz 2 dieses Artikels, müssen im Fall eines Abortes
 den Sömmerungsbetrieb verlassen.
 3
 
-11
-
-916.500
 Im Zweifelsfall hat der mit der Kontrolle beauftragte Tierarzt das Recht und
 die Pflicht, mit Hilfe des verantwortlichen Alppersonals, eine neue Untersuchung durchzuführen.
 4
@@ -600,28 +597,46 @@ Gemäss Artikel 30 AGTSchG, gelten nur solche Hunde als Herdenschutzhunde, welch
 Vertrag aufgeführt sind.
 1
 
-Herdenschutzhunde unterstehen ausschliesslich den Bestimmungen des
-Bundesrechts, d.h. insbesondere den Richtlinien des BAFUs.
+Andere Nutzhunde nach Artikel 69 TSchV können für die Bewachung und
+den Schutz von Nutztieren eingesetzt werden, nachdem sie durch einen von
+der kantonalen Fachstelle für Herdenschutz organisierten Test nachgewiesen haben, dass ihr Verhalten keine objektive Bedrohung für die öffentliche
+Sicherheit darstellt und sie zum weitgehend selbstständigen Schutz von Tieren befähigt sind.
 2
 
-Der Hundehalter im Sinne der Tierschutzgesetzgebung ist die Person, welche den Anspruch hat, über ein Tier länger als vorübergehend zu verfügen.
-Personen, die während mehreren Wochen die Verantwortung für ein Tier haben, gelten als Tierhalter. Für die Herdenschutzhunde gilt während der Sömmerung der Verantwortliche der Alpe als Hundehalter.
+Herdenschutzhunde, die nach Absatz 1 anerkannt sind, sind ausschliesslich den Bestimmungen des Bundesrechts unterstellt d.h. insbesondere den
+vom BAFU erlassenen Weisungen.
 3
 
-Die strategische Gruppe für Herdenschutz ist die zuständige kantonale
-Stelle, sie steht unter der Leitung des kantonalen Herdenschutzbeauftragten
-und besteht mindestens aus:
+Der Hundehalter im Sinne der Tierschutzgesetzgebung ist die Person, welche den Anspruch hat über ein Tier länger als vorübergehend zu verfügen.
+Personen, die während mehreren Wochen die Verantwortung für ein Tier haben, gelten als Tierhalter. Für die Hunde im Sinne der Absätze 1 und 2 gilt
+während der Sömmerung der Verantwortliche der Alpe als Hundehalter.
 4
+
+Die kantonale Kommission für Herdenschutzhunde ist das zuständige
+kantonale Organ für die nach Absatz 1 anerkannten Herdenschutzhunde, sie
+steht unter der Leitung des kantonalen Herdenschutzbeauftragten und besteht mindestens aus:
+5
 
 a)
 b)
 c)
+d)
 
-dem kantonalen Herdenschutzbeauftragten (DLW, Amt für Landwirtschaftszentrum Visp);
-einem Vertreter des Veterinäramtes (Dienststelle für Verbraucherschutz und Veterinärwesen, DVSV);
-einem Vertreter der Dienstelle für Jagd, Fischerei und Wildtiere
-(DJFW).
+dem kantonalen Herdenschutzbeauftragten (DLW, Landwirtschaftszentrum Visp);
+einem Vertreter des Veterinäramtes (Vetamt, Dienststelle für Verbraucherschutz und Veterinärwesen, DVSV);
+einem Vertreter der Dienststelle für Jagd, Fischerei und Wildtiere
+(DJFW);
+ein Vertreter der Vereinigung «Walliser Wanderwege» (Valrando).
 
+Vorfälle, die durch geprüfte, im Sinne von Absatz 2, Nutzhunde verursacht
+werden, werden vom Vetamt nach Artikel 39 AGTSchG behandelt. In diesen
+Fällen ist der Halter nach Artikel 77 TSchV dafür verantwortlich, dass sein
+Hund weder Menschen noch Tiere gefährdet.
+6
+
+13
+
+916.500
 Art. 24
 
 Informationen für Spaziergänger
@@ -645,13 +660,10 @@ Anweisungen zum richtigen Verhalten der Spaziergänger bei Begegnung mit dem Her
 eine oder mehrere Telefonnummern, die man bei Problemen anrufen
 kann.
 
-13
-
-916.500
 Art. 25
 
 Massnahmen bei Fällen von Aggressivität, bei verdächtigem
-oder unangemessenem Verhalten
+oder unangemessenem Verhalten eines anerkannten Herdenschutzhundes im Sinne von Absatz 1
 
 Wird ein Vorfall oder ein unangemessenens Verhalten gegenüber Menschen oder Tieren gemeldet, so trifft die zuständige Stelle nach der Beurteilung der Situation geeignete Massnahmen.
 1
@@ -664,7 +676,7 @@ a)
 b)
 c)
 
-nach Beissvorfällen zur Beurteilung des Einsatzzwecks;
+nach Beissvorfällen zur Beurteilung des Einsatzzwecks von Herdenschutzhunden (HSH);
 nach Beschwerden über das Wildern/Streunen oder Lärm;
 bei Beschwerden über ihre Haltungsbedingungen.
 
@@ -675,6 +687,9 @@ getragen.
 Wenn es die Situation erfordert, kann das Veterinäramt dringende Sicherheitsmassnahmen anordnen, bis die zuständige Stelle einen Entscheid getroffen hat.
 4
 
+14
+
+916.500
 6 Plätze für mobile Melkstände
 Art. 26
 
@@ -691,15 +706,12 @@ die an mindestens 7 aufeinanderfolgenden Tagen am gleichen Ort aufgestellt sind.
 Art. 27
 1
 
+Definition
+
 Ein Platz für einen mobilen Melkstand umfasst zwei Zonen:
 
 a)
-
 b)
-
-14
-
-Definition
 
 der Melkplatz umfasst die Fläche des Platzes, auf dem die Melkanlage
 aufgestellt ist, plus die Fläche bis zum Abstand von 3 Metern um die
@@ -707,7 +719,6 @@ aufgestellt ist, plus die Fläche bis zum Abstand von 3 Metern um die
 der Warteraum grenzt an den Melkplatz an und ist der Ort, an dem die
 Kühe vor dem Melken versammelt werden.
 
-916.500
 Art. 28
 
 Melkplatz
@@ -734,6 +745,9 @@ Es müssen Vorkehrungen getroffen werden, damit der Boden nicht morastig und nic
 nicht tiefer als bis zum Kronsaum der Klauen im Boden einsinken.
 1
 
+15
+
+916.500
 Ausscheidungen dürfen keine Gefahr für die Gewässerqualität darstellen,
 auch nicht bei starken Regenfällen (Abfluss oder Versickerung).
 2
@@ -761,9 +775,6 @@ Sie muss darauf achten, dass die Lebensmittel nicht verderben und dass
 sie hygienisch bearbeitet werden.
 3
 
-15
-
-916.500
 Sie achtet auf die Einhaltung der Vorschriften der Verordnung des EDI
 über die Hygiene in der Milchproduktion, im Besonderen:
 4
@@ -790,22 +801,27 @@ eidgenössischen Tierseuchengesetz oder nach Artikel 28 AGTSchG mit
 Busse bestraft. Vorbehalten sind Forderungen Dritter.
 2
 
+16
+
+916.500
 Der Kantonstierarzt sowie der Kantonschemiker (Abschnitt 7) sind mit der
 Ausführung der vorliegenden Vorschriften beauftragt. Sie sind ermächtigt, in
 Dringlichkeitsfällen, alle ihnen notwendig erscheinenden Massnahmen zur
 Ausführung dieses Beschlusses zu treffen.
 3
 
-16
+17
 
 916.500
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-09.03.2022
+14.03.2023
+
+18
 
 Inkrafttreten
-01.03.2022
+01.03.2023
 
 Element
 Erlass
@@ -814,9 +830,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2022-012
-
-17
+RO/AGS 2023-036
 
 916.500
 
@@ -824,16 +838,16 @@ RO/AGS 2022-012
 Element
 Erlass
 
-18
-
 Beschluss
-09.03.2022
+14.03.2023
 
 Inkrafttreten
-01.03.2022
+01.03.2023
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2022-012
+RO/AGS 2023-036
+
+19

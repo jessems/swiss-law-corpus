@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss über die Sömmerung 2022"
+title: "Beschluss über die Sömmerung 2023"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214652/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/227636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 916.500
 
 Arrêté
-concernant l'estivage 2022
-du 09.03.2022 (état 01.03.2022)
+concernant l'estivage 2023
+du 14.03.2023 (état 01.03.2023)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les denrées alimentaires et les objets usuels du 20 juin
@@ -57,7 +57,7 @@ sur la protection des animaux (LALPA). Elle peut en dernier ressort faire appel 
 procéder au tir des animaux concernés.
 4
 
-Obligation d'inscrire les médicaments vétérinaires dans un registre. Selon
+Obligation d'inscrire les médicaments vétérinaires dans un registre: Selon
 l'ordonnance sur les médicaments vétérinaires (OMédV), presque tous les
 médicaments vétérinaires administrés à des animaux de rente doivent être
 inscrits dans un registre (tous les médicaments remis sur ordonnance, tous
@@ -164,7 +164,6 @@ points suivants:
 a)
 
 b)
-
 c)
 
 d)
@@ -222,8 +221,7 @@ exploitations de pâturages communautaires ou estivés à l'étranger doivent
 Si le détenteur d’animaux responsable de l’exploitation d’estivage n’a pas
 encore reçu son login personnel pour accéder au portail www.agate.ch, il
 peut le demander au helpdesk par écrit en envoyant un courrier électronique
-à info@agatehelpdesk.ch ou par téléphone en composant le numéro de tél.
-0848 222 400.
+à info@agatehelpdesk.ch ou par téléphone au numéro de tél. 0848 222 400.
 2
 
 Art. 7
@@ -235,7 +233,7 @@ Les entrées de porcs sur les exploitations d’estivage doivent être notifiée
 à la BDTA via le portail internet www.agate.ch ou au moyen d’une carte de
 notification. Ces cartes peuvent être commandées au helpdesk Agate par
 courrier électronique à envoyer à info@agatehelpdesk.ch ou par téléphone
-en composant le numéro 0848 222 400.
+au numéro de tél. 0848 222 400.
 1
 
 Les informations pour s’identifier et accéder au site www.agate.ch peuvent
@@ -251,8 +249,8 @@ Les propriétaires d'équidés (chevaux, ânes, mulets, bardots et poneys)
 doivent notifier à la BDTA les déplacements de leurs animaux de l’exploitation d’origine à l’exploitation d'estivage. La notification à la BDTA doit se
 faire en utilisant le portail www.agate.ch. Ces déplacements doivent être notifiés à la BDTA à condition que les animaux restent plus de 30 jours sur
 l’exploitation d’estivage. Si vous avez des questions, veuillez-vous adresser
-au helpdesk d'Agate info@agatehelpdesk.ch ou composer le numéro de tél.
-0848 222 400.
+au helpdesk d'Agate info@agatehelpdesk.ch ou par téléphone au numéro
+de tél. 0848 222 400.
 1
 
 5
@@ -265,8 +263,8 @@ Notification des changements d'adresse à la banque de données sur les chiens
 Les détenteurs de chiens inscrivent l’adresse de l’alpage dans la banque
 de données sur les chiens Amicus (www.amicus.ch) pour la durée du séjour
 à l’alpage. Un champ est prévu à cet effet et permet de saisir les adresses
-temporaires. Le helpdesk d’Amicus répondra aux questions au numéro 0848
-777 100.
+temporaires. Le helpdesk d’Amicus répondra aux questions au numéro de
+tél. 0848 777 100.
 1
 
 3 Prescription d'estivage applicables au pacage frontalier
@@ -305,10 +303,8 @@ journalier doit comporter les informations suivantes:
 3
 
 a)
-
 b)
 c)
-
 d)
 e)
 f)
@@ -548,10 +544,11 @@ Art. 19
 
 Diarrhée virale bovine (BVD)
 
-Dans les exploitations de pâturage ou exploitations d'estivage (au sens des
-art. 7 à 9 de l'ordonnance sur la terminologie agricole et la reconnaissance
-des formes d’exploitation; ordonnance sur la terminologie agricole, OTerm)
-dans lesquelles sont détenus des bovins provenant de diverses unités d'élevage ou dans laquelle des contacts avec des bovins d'autres unités d'élevage sont possibles:
+Dans les exploitations de pâturage ou exploitations d'estivage (art. 7 à 9 de
+l'ordonnance sur la terminologie agricole et la reconnaissance des formes
+d’exploitation; ordonnance sur la terminologie agricole, OTerm) dans lesquelles sont détenus des bovins provenant de diverses unités d'élevage ou
+dans laquelle des contacts avec des bovins d'autres unités d'élevage sont
+possibles:
 1
 
 a)
@@ -600,7 +597,7 @@ les génisses âgées de 4 ans et plus, sont exclues d’un alpage commun.
 5
 
 Pour une vache une durée de gestation de 283 +/- 21 jours peut être considérée comme normale. Un vêlage avant terme, (gestation de moins de 262
-jours) et dont le veau survit c'est à dire qu'il atteint l'âge de 10 jours au
+jours) et dont le veau survit c'est-à-dire qu'il atteint l'âge de 10 jours au
 moins, peut être considéré comme un vêlage normal. Une attestation vétérinaire est alors exigée.
 6
 
@@ -645,7 +642,7 @@ Tout avortement doit être annoncé au vétérinaire délégué.
 13
 
 916.500
-5 Chiens de protecion de troupeaux
+5 Chiens de protection de troupeaux
 Art. 23
 
 Définition et organisation
@@ -654,31 +651,49 @@ Conformément à l’article 30 LALPA seuls sont considérés chiens de protecti
 reconnue.
 1
 
-Les chiens de protection des troupeaux sont exclusivement soumis aux
-dispositions du droit fédéral; c'est-à-dire notamment aux directives émises
-par l'OFEV.
+D’autres chiens utilitaires au sens de l’article 69 OPAn peuvent être engagés pour la garde et la protection des animaux de rente après avoir prouvé
+par un test organisé par le service cantonal spécialisé pour la protection des
+troupeaux que leur comportement ne représente pas une menace objective
+pour la sécurité publique et sont habilités à protéger des animaux de manière largement autonome.
 2
 
-Le détenteur au sens de la législation sur la protection des animaux est la
-personne qui détient le pouvoir de disposer d'un animal plus que temporairement. Les personnes qui assurent pendant plusieurs semaines la responsabilité d'un animal sont considérées comme détenteurs. Pour les chiens de
-protection de troupeaux, est considéré comme détenteur pendant l'estivage
-le responsable de l'alpage.
+Les chiens de protection des troupeaux reconnus selon l’alinéa 1 sont exclusivement soumis aux dispositions du droit fédéral; c’est-à-dire notamment
+aux directives émises par l’OFEV.
 3
 
-Le groupe stratégique sur la protection des troupeaux est l'organe cantonal
-compétent, il est placé sous la direction du responsable cantonal pour la
-protection des troupeaux et se compose au minimum de:
+Le détenteur au sens de la législation sur la protection des animaux est la
+personne qui détient le pouvoir de disposer d’un animal plus que temporairement. Les personnes qui assurent pendant plusieurs semaines la responsabilité d’un animal sont considérées comme détenteurs. Pour les chiens au
+sens des alinéas 1 et 2, est considéré comme détenteur pendant l’estivage
+le responsable de l’alpage.
 4
+
+La commission cantonale pour les chiens de protection des troupeaux est
+l’organe cantonal compétent pour les chiens de protection reconnus au sens
+de l’alinéa 1, il est placé sous la direction du responsable cantonal pour la
+protection des troupeaux et se compose au minimum de:
+5
 
 a)
 b)
 c)
+d)
 
-le responsable cantonal pour la protection des troupeaux (SCA, Landwirtschaftszentrum Visp);
+le responsable cantonal pour la protection des troupeaux (SCA, Landwirtschaftzentrum Visp);
 un représentant de l'Office vétérinaire cantonal (Ovet, Service de la
 consommation et affaires vétérinaires, SCAV);
-un représentant du Service de la chasse, pêche et faune (SCPF).
+un représentant du Service de la chasse, pêche et faune (SCPF);
+un représentant de l'association valaisanne de la randonnée (Valrando).
 
+Les incidents qui seraient provoqués par des chiens utilitaires testés au
+sens de l'alinéa 2 sont traités par l'Ovet selon l'article 39 LALPA. Dans ces
+cas, leur détenteur est responsable conformément à l'article 77 OPAn de
+faire en sorte que leur chien ne mette pas en danger des êtres humains ou
+des animaux.
+6
+
+14
+
+916.500
 Art. 24
 
 Information des promeneurs
@@ -695,17 +710,14 @@ a)
 b)
 c)
 
-14
-
 des données sur la présence de chiens: le nombre, leur localisation
 sur l'alpage (zone approximative);
 des indications sur l'attitude à adopter par les promeneurs;
 un ou plusieurs numéros de téléphone en cas de problème.
 
-916.500
 Art. 25
 
-Mesures en cas d'agression, de comportement suspect ou inadéquat
+Mesures en cas d'agression, de comportement suspect ou inadéquat d'un chien de protection reconnu au sens de l'alinéa 1
 
 Lors de l'annonce d'un incident ou d'un comportement inadéquat avec des
 personnes ou des animaux, l'organe compétent prend les mesures appropriées après évaluation de la situation.
@@ -719,7 +731,8 @@ a)
 b)
 c)
 
-après un cas de morsure, pour apprécier le but de l'utilisation du CPT;
+après un cas de morsure, pour apprécier le but de l'utilisation des
+chiens de protection de troupeaux (CPT);
 après une plainte pour chasse/divagation ou pour nuisance sonore;
 lors de plainte sur leurs conditions de détention.
 
@@ -740,6 +753,9 @@ la production laitière dans toute zone aménagée pour ces infrastructures et
 de garantir la protection des eaux.
 1
 
+15
+
+916.500
 Les zones d'estivage concernées sont toutes celles qui utilisent les traites
 mobiles stationnant au moins 7 jours de suite sur la même place.
 2
@@ -760,9 +776,6 @@ de 3 mètres sur tout le pourtour depuis le bord extérieur de l’installation 
 l’aire d’attente qui est attenante à l’aire de traite et où se tiennent les
 vaches en attendant leur tour pour la traite.
 
-15
-
-916.500
 Art. 28
 
 Aire de traite
@@ -790,6 +803,9 @@ Les excréments ne doivent pas représenter un danger pour la qualité des
 eaux, même en cas de fortes précipitations (ruissellement ou percolation).
 2
 
+16
+
+916.500
 7 Personne garante de la mise en oeuvre des bonnes pratiques
 lors de la production des denrées alimentaires d'origine animale
 Art. 30
@@ -808,9 +824,6 @@ pour maîtriser les dangers d’atteinte à la santé humaine.
 Elle doit veiller à ce que les denrées alimentaires ne subissent pas d'altération préjudiciable et à une manipulation hygiénique de ces dernières.
 3
 
-16
-
-916.500
 Elle veille au respect des prescriptions de l’ordonnance du DFI réglant l'hygiène dans la production laitière (OHyPL), notamment:
 4
 
@@ -846,14 +859,14 @@ présent arrêté.
 916.500
 
 Tableau des modifications par date de décision
-Décision
-09.03.2022
+Adoption
+14.03.2023
 
 18
 
 Entrée en
 vigueur
-01.03.2022
+01.03.2023
 
 Elément
 
@@ -866,22 +879,22 @@ Acte législatif
 première
 version
 
-RO/AGS 2022-012
+RO/AGS 2023-036
 
 916.500
 
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
 
 Acte législatif
 
-09.03.2022
+14.03.2023
 
 Entrée en
 vigueur
-01.03.2022
+01.03.2023
 
 Modification
 
@@ -890,6 +903,6 @@ Source publication
 première
 version
 
-RO/AGS 2022-012
+RO/AGS 2023-036
 
 19
