@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/511"
 title: "Ordonnance du 15 août 2018 sur l'intégration des étrangers (OIE)"
 short: "OIE"
 lang: "fr"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20190501/fr/xml/fedlex-data-admin-ch-eli-cc-2018-511-20190501-fr-xml-2.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20230301/fr/xml/fedlex-data-admin-ch-eli-cc-2018-511-20230301-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’intégration des étrangers
 
 (OIE)
 
-du 15 août 2018 (Etat le 1<sup>er</sup> mai 2019)
+du 15 août 2018 (État le 1<sup>er</sup> mars 2023)
 
 Le Conseil fédéral suisse,
 
@@ -73,7 +73,7 @@ Dans le cadre de la collaboration interinstitutionnelle, ils coopèrent avec les
 
 ###### Art. 5 Coordination entre la Confédération et les cantons (art. 56, al. 4, LEI)
 
-<sup>1</sup> Le SEM et les services cantonaux chargés des contacts avec le SEM pour les questions d’intégration s’assistent mutuellement dans l’accomplissement de leurs tâches. Ils procèdent régulièrement à des échanges de vues et d’expérience. Ils y associent, dans la mesure du possible, les communes et d’autres acteurs.
+Le SEM et les services cantonaux chargés des contacts avec le SEM pour les questions d’intégration s’assistent mutuellement dans l’accomplissement de leurs tâches. Ils procèdent régulièrement à des échanges de vues et d’expérience. Ils y associent, dans la mesure du possible, les communes et d’autres acteurs.
 
 ###### Art. 6 Bénéficiaires de l’encouragement de l’intégration (art. 53a LEI)
 
@@ -193,19 +193,21 @@ En ce qui concerne l’encouragement de la première intégration des réfugiés
 
 <sup>2</sup> Le forfait se calcule sur la base de l’indice suisse des prix à la consommation au 31 octobre 2018. À la fin de chaque année, le SEM adapte, pour l’année civile suivante, le forfait à cet indice.
 
+<sup>2bis</sup> Le forfait en faveur d’une personne admise à titre provisoire, d’un réfugié reconnu ou d’une personne à protéger titulaire d’une autorisation de séjour après avoir bénéficié d’une protection temporaire sans autorisation de séjour est réduit à concurrence du montant versé pour l’intéressé dans le cadre de mesures de soutien financées par des programmes de la Confédération.[^9]
+
 <sup>3</sup> Le SEM verse le forfait sur la base d’une convention-programme en faveur des programmes d’intégration cantonaux.
 
 <sup>4</sup> Il verse le forfait aux cantons deux fois par année sur la base du nombre de décisions effectives concernant les personnes visées à l’al. 1; les chiffres qui figurent dans la banque de données sur le financement de l’asile sont déterminants.
 
 <sup>5</sup> Les cantons peuvent également utiliser le forfait pour financer des mesures visées à l’art. 14*a*, al. 3, let. c et e, visant à encourager l’intégration des requérants d’asile dont la demande est traitée en procédure étendue.
 
-<sup>6</sup> Ils peuvent également utiliser le forfait pour financer des mesures d’intégration en faveur de personnes admises à titre provisoire, de réfugiés reconnus et de personnes à protéger titulaires d’une autorisation de séjour lorsque ces mesures sont mises en œuvre dans les structures ordinaires de l’aide sociale cantonale et qu’elles sont considérées comme des prestations d’assistance au sens de l’art. 3 de la loi fédérale du 24 juin 1977 en matière d’assistance[^9].
+<sup>6</sup> Ils peuvent également utiliser le forfait pour financer des mesures d’intégration en faveur de personnes admises à titre provisoire, de réfugiés reconnus et de personnes à protéger titulaires d’une autorisation de séjour lorsque ces mesures sont mises en œuvre dans les structures ordinaires de l’aide sociale cantonale et qu’elles sont considérées comme des prestations d’assistance au sens de l’art. 3 de la loi fédérale du 24 juin 1977 en matière d’assistance[^10].
 
 ###### Art. 16 Autres contributions en faveur de programmes d’intégration cantonaux (art. 58, al. 3, LEI)
 
 <sup>1</sup> Le DFJP fixe, après consultation des cantons, la répartition des contributions financières visées à l’art. 58, al. 3, LEI qu’il verse aux cantons en faveur des programmes d’intégration cantonaux.
 
-<sup>2</sup> Le SEM verse les contributions sur la base d’une convention-programme au sens de l’art. 20*a* LSu[^10]. À titre exceptionnel, les contributions peuvent aussi être prévues dans une convention de prestations ou octroyées par voie de décision.
+<sup>2</sup> Le SEM verse les contributions sur la base d’une convention-programme au sens de l’art. 20*a* LSu[^11]. À titre exceptionnel, les contributions peuvent aussi être prévues dans une convention de prestations ou octroyées par voie de décision.
 
 <sup>3</sup> Les dépenses des cantons pour financer les programmes d’intégration cantonaux doivent correspondre au moins au montant de la contribution fédérale visée à l’art. 58, al. 3, LEI.
 
@@ -215,7 +217,7 @@ En ce qui concerne l’encouragement de la première intégration des réfugiés
 
 <sup>2</sup> Dans le cadre des programmes d’intégration cantonaux, les cantons peuvent apporter un financement initial en vue de promouvoir l’innovation au sein des structures ordinaires. Les institutions de ces dernières participent aux frais dans une mesure au moins équivalente.
 
-<sup>2bis</sup> Dans le cadre des programmes d’intégration cantonaux et afin de garantir la réalisation des objectifs stratégiques, les cantons peuvent financer des mesures visant à évaluer ces programmes et à les développer sur les plans conceptuel et qualitatif.[^11]
+<sup>2bis</sup> Dans le cadre des programmes d’intégration cantonaux et afin de garantir la réalisation des objectifs stratégiques, les cantons peuvent financer des mesures visant à évaluer ces programmes et à les développer sur les plans conceptuel et qualitatif.[^12]
 
 <sup>3</sup> Ne sont pas prises en compte les tâches administratives d’ordre général, notamment les tâches, visées aux art. 4 et 5, des services responsables des questions d’intégration dans les cantons et des services cantonaux chargés des contacts avec le SEM pour les questions d’intégration.
 
@@ -232,7 +234,7 @@ Le compte rendu porte notamment sur:
 - c. les indicateurs clés relatifs aux mesures;
 - d. la coordination des mesures cantonales d’intégration et la collaboration entre les services et organisations chargés des questions d’intégration.
 
-<sup>3</sup> Le SEM exerce sa fonction de contrôle en se fondant sur une stratégie de surveillance financière des programmes d’intégration cantonaux qui est axée sur les risques. La surveillance financière est régie par les dispositions de la LSu[^12].
+<sup>3</sup> Le SEM exerce sa fonction de contrôle en se fondant sur une stratégie de surveillance financière des programmes d’intégration cantonaux qui est axée sur les risques. La surveillance financière est régie par les dispositions de la LSu[^13].
 
 <sup>4</sup> Chaque canton doit disposer d’une stratégie de surveillance financière de son programme d’intégration axée sur les risques. Il informe le SEM de ses activités en matière de surveillance financière.
 
@@ -306,7 +308,7 @@ Les membres de la CFM sont tenus d’observer le secret sur leurs délibération
 
 # Section 6 Dispositions finales
 
-###### Art. 29a[^13] Disposition transitoire relative à la modification du 10 avril 2019
+###### Art. 29a[^14] Disposition transitoire relative à la modification du 10 avril 2019
 
 <sup>1</sup> Le SEM verse le forfait complet de 18 000 francs par personne visé à l’art. 15, al. 1, pour les décisions rendues après le 1<sup>er</sup> mai 2019, lorsque les conventions-programmes existantes ont été complétées par les mesures d’encouragement de la première intégration (art. 14*a*, al. 3) et conclues sous forme d’une convention additionnelle d’ici au 30 novembre 2019. Sans convention additionnelle, le forfait d’intégration de 6000 francs continue d’être versé.
 
@@ -318,7 +320,7 @@ Les membres de la CFM sont tenus d’observer le secret sur leurs délibération
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance du 24 octobre 2007 sur l’intégration des étrangers[^14] est abrogée.
+L’ordonnance du 24 octobre 2007 sur l’intégration des étrangers[^15] est abrogée.
 
 ###### Art. 31 Entrée en vigueur
 
@@ -332,9 +334,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^6]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1229).
 [^7]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1229).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1229).
-[^9]: RS 851.1
-[^10]: RS 616.1
-[^11]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1229).
-[^12]: RS 616.1
-[^13]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1229).
-[^14]: [RO 2007 5551, 2013 5351, 2017 6543, 2018 745]
+[^9]: Introduit par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 1er mars 2023 (RO 2023 46).
+[^10]: RS 851.1
+[^11]: RS 616.1
+[^12]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1229).
+[^13]: RS 616.1
+[^14]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1229).
+[^15]: [RO 2007 5551, 2013 5351, 2017 6543, 2018 745]
