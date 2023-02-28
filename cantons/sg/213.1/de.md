@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2021-08-03"
-source: "https://www.lexfind.ch/tolv/208619/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/238245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 213.1
 
 Volksschulgesetz
-vom 13. Januar 1983 (Stand 3. August 2021)
+vom 13. Januar 1983 (Stand 1. März 2023)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 23. Juni 19811 Kenntnis genommen und
@@ -96,7 +96,7 @@ Art. 4
 
 Schulträger
 
-Die politischen Gemeinden 5 und die Schulgemeinden sind Träger der öffentlichen Volksschule.*
+Die politischen Gemeinden5 und die Schulgemeinden sind Träger der öffentlichen Volksschule.*
 1
 
 Führt eine Schulgemeinde nur einen Teil der Volksschule, so konstituiert sie sich
@@ -196,7 +196,6 @@ Art. 11
 Schulanlagen
 
 Der Schulträger beschafft und unterhält die notwendigen Schulanlagen.*
-
 sGS 151.2.
 
 3
@@ -366,30 +365,25 @@ Die Gebühr richtet sich nach Art. 12a des Bundesgesetzes über die Kulturförde
 2
 
 Art. 21
-
-Lehrmittel
-a) Bezeichnung
-
 1
 
-Der Bildungsrat bezeichnet die obligatorischen Lehrmittel.*
+Lehrmittel
+a) Qualitätskriterien und Empfehlung*
 
+Der Bildungsrat legt Qualitätskriterien für Lehrmittel fest.*
+
+Die Schulträger empfehlen Lehrmittel auf Grundlage der Qualitätskriterien nach
+Abs. 1 dieser Bestimmung. Sie sprechen sich in geeigneter Weise untereinander ab
+und beziehen die fachliche Einschätzung des zuständigen Departementes in ihre
+Entscheidungsfindung mit ein.*
 2
-
-Er kann weitere Lehrmittel empfehlen.*
 
 Art. 22*
 
-b) Abgabe
-1. durch den Kanton*
+b) Entwicklung und Abgabe durch den Kanton*
 
-Der Kanton gibt den Schulträgern und den Trägern anerkannter privater Sonderschulen die obligatorischen und die empfohlenen Lehrmittel ab.*
+Der Kanton kann Lehrmittel entwickeln und diese den Schulträgern unentgeltlich abgeben.*
 1
-
-Der Kanton und der Schulträger tragen die Kosten der abgegebenen Lehrmittel je
-zur Hälfte. Für Lehrmittel, die der Kanton den Trägern anerkannter privater
-Sonderschulen abgibt, trägt der Kanton die Kosten vollumfänglich.*
-2
 
 8
 
@@ -398,11 +392,20 @@ Sonderschulen abgibt, trägt der Kanton die Kosten vollumfänglich.*
 SR 442.1.
 
 213.1
+Für Lehrmittel, die der Kanton den Trägern anerkannter privater Sonderschulen
+abgibt, trägt er die Kosten.*
+2
+
+Für die Erstellung, den Einkauf und die Abgabe von Lehrmitteln führt der
+Kanton eine eigene Rechnung auf Vollkostenbasis. Gewinn und Verlust werden
+auf die nächste Rechnung vorgetragen.*
+3
+
 Art. 23
 
-2. durch den Schulträger*
+c) Bestimmung und Abgabe durch den Schulträger*
 
-Der Schulträger stellt weitere Lehrmittel und das Verbrauchsmaterial zur Verfügung.*
+Der Schulträger bestimmt die Lehrmittel und stellt diese und das Verbrauchsmaterial zur Verfügung. Er trägt hierfür die Kosten.*
 1
 
 Der Rat kann für Fächer und Kurse, deren Durchführung einen ausserordentlichen Materialaufwand erfordert, von den Eltern einen Beitrag an die Kosten verlangen.*
@@ -410,14 +413,7 @@ Der Rat kann für Fächer und Kurse, deren Durchführung einen ausserordentliche
 
 Art. 23bis*
 
-c) eigene Rechnung
-
-Für die Erstellung, den Einkauf und die Abgabe von Lehrmitteln in seinem Zuständigkeitsbereich führt der Kanton eine eigene Rechnung auf Vollkostenbasis.
-1
-
-2
-
-Gewinn und Verlust werden auf die nächste Rechnung vorgetragen.
+…
 
 Art. 24
 
@@ -460,13 +456,13 @@ b) in den Regelklassen der Realschule 16 bis 24 Schülerinnen und Schüler;
 c) in den Kleinklassen 10 bis 15 Schülerinnen und Schüler.
 1
 
+7
+
+213.1
 Von der Zahl der Schülerinnen und Schüler nach Abs. 1 dieser Bestimmung
 kann aus organisatorischen oder pädagogischen Gründen abgewichen werden.*
 2
 
-7
-
-213.1
 Die Regierung erlässt Vorschriften über:
 1. die Zahl der Schülerinnen und Schüler im Kindergarten;
 2. ausgleichende Massnahmen für Klassen, in denen die Höchstzahl nach Abs. 1
@@ -529,12 +525,12 @@ a)* die Notenwerte für die Beurteilung der Leistung je Unterrichtsbereich;
 b)* die Bewertung des Arbeits-, Lern- und Sozialverhaltens.
 2
 
-Der Bildungsrat bestimmt durch Reglement den Zeitraum, auf den sich die Beurteilung der Leistung je Unterrichtsbereich und die Bewertung des Arbeits-, Lernund Sozialverhaltens beziehen.*
-3
-
 8
 
 213.1
+Der Bildungsrat bestimmt durch Reglement den Zeitraum, auf den sich die Beurteilung der Leistung je Unterrichtsbereich und die Bewertung des Arbeits-, Lernund Sozialverhaltens beziehen.*
+3
+
 Art. 31
 
 Beförderung und Übertritt
@@ -556,7 +552,7 @@ Art. 31bis*
 Überspringen einer Klasse
 
 Der Rat kann ausserordentlich begabte und sozial reife Schülerinnen und Schüler
-mit Zustimmung der Eltern und nach Anhören der Lehrperson eine Klasse über springen lassen.*
+mit Zustimmung der Eltern und nach Anhören der Lehrperson eine Klasse überspringen lassen.*
 1
 
 2
@@ -635,7 +631,7 @@ Art. 35*
 Kindeswohl und Verhältnismässigkeit10
 a) allgemein*
 
-Sonderpädagogische Massnahmen orientieren sich am Bedarf der Kinder in Erfüllung des Erziehungs- und Bildungsauftrags, 11 unter Berücksichtigung des Aufwandes von Schulträger und Kanton.*
+Sonderpädagogische Massnahmen orientieren sich am Bedarf der Kinder in Erfüllung des Erziehungs- und Bildungsauftrags,11 unter Berücksichtigung des Aufwandes von Schulträger und Kanton.*
 1
 
 9
@@ -703,7 +699,7 @@ fortgesetzte Sonderschulung nach der Schulpflicht.
 
 Verfügt der Rat den Besuch einer Sonderschule, bestimmt er nach Absprache mit
 den Eltern und der Sonderschule die geeignete Sonderschule. Lehnen die Eltern
-eine stationäre Unterbringung ab und erachtet er diese als im dringenden Inter esse des Kindes liegend, ersucht er die Kindes- und Erwachsenenschutzbehörde,
+eine stationäre Unterbringung ab und erachtet er diese als im dringenden Interesse des Kindes liegend, ersucht er die Kindes- und Erwachsenenschutzbehörde,
 die stationäre Unterbringung anzuordnen.*
 2
 
@@ -748,7 +744,7 @@ a)* die weiteren Grundlagen der Sonderpädagogik in fachlich-pädagogischer und
 organisatorisch-betrieblicher Hinsicht;
 b)* die Grundlagen der Förderkonzepte und Förderplanungen des Schulträgers
 und der Sonderschulen;
-c)* wirkungsorientierte Instrumente zur Überwachung und Steuerung der sonderpädagogischen Massnahmen. Ausgaben des Schulträgers für sonderpädagogische Massnahmen sind gebunden, 15 wenn sie die Vorgaben der Instrumente einhalten oder im Einzelfall ausgewiesen16 sind;
+c)* wirkungsorientierte Instrumente zur Überwachung und Steuerung der sonderpädagogischen Massnahmen. Ausgaben des Schulträgers für sonderpädagogische Massnahmen sind gebunden,15 wenn sie die Vorgaben der Instrumente einhalten oder im Einzelfall ausgewiesen16 sind;
 d)* die Grundlagen für die Tätigkeit der zentralen Abklärungsstelle;
 e)* den Berufsauftrag von Lehrpersonen und schulischem Fachpersonal;
 f)* Voraussetzungen und Verfahren zur Bewilligung des ausnahmsweisen Besuchs einer ausserkantonalen Sonderschule.
@@ -820,7 +816,7 @@ b) private Sonderschulen
 Die anerkannten privaten Sonderschulen führen die Sonderschulung durch.*
 
 Das zuständige Departement kann eine private Sonderschule nach Massgabe des
-Versorgungskonzeptes für den Sonderschulunterricht 18 anerkennen.*
+Versorgungskonzeptes für den Sonderschulunterricht18 anerkennen.*
 2
 
 17
@@ -1142,7 +1138,7 @@ Art. 55bis*
 Besondere Unterrichts- und Betreuungsstätte
 a) Besuch
 
-Der Rat kann mit Zustimmung der zuständigen Stelle des Kantons für Schülerinnen und Schüler, die von der Schule ausgeschlossen wurden, den Besuch der be sonderen Unterrichts- und Betreuungsstätte vorsehen.*
+Der Rat kann mit Zustimmung der zuständigen Stelle des Kantons für Schülerinnen und Schüler, die von der Schule ausgeschlossen wurden, den Besuch der besonderen Unterrichts- und Betreuungsstätte vorsehen.*
 1
 
 Er benachrichtigt die Kindes- und Erwachsenenschutzbehörde. Diese verfügt, ob
@@ -1476,6 +1472,11 @@ b) die Altersentlastung an Stelle der längeren Ferien für das Staatspersonal i
 zunehmenden Alter.
 2
 
+Der Anspruch auf bezahlte Stillzeit richtet sich sachgemäss nach Art. 60 Abs. 2
+der eidgenössischen Verordnung 1 zum Arbeitsgesetz vom 10. Mai 200025. Den
+Bezug der bezahlten Stillzeit regelt der Schulträger.*
+3
+
 Art. 78ter*
 
 Berufsauftrag
@@ -1497,15 +1498,19 @@ Art. 78quater* 2. Gewichtung
 Das Reglement des Bildungsrates:*
 a) bestimmt Bandbreiten und empfiehlt Standards für die Gewichtung der
 Arbeitsfelder;
-b) bestimmt für das Arbeitsfeld Unterricht die Arbeitszeit je Lektion;
-c)* kann den Rat ermächtigen, Lehrpersonen mit einem Beschäftigungsgrad von
-weniger als 30 Prozent von den Arbeitsfeldern Schülerinnen und Schüler oder
-Schule zu befreien.
 1
+
+25
+
+SR 822.111.
 
 23
 
 213.1
+b) bestimmt für das Arbeitsfeld Unterricht die Arbeitszeit je Lektion;
+c)* kann den Rat ermächtigen, Lehrpersonen mit einem Beschäftigungsgrad von
+weniger als 30 Prozent von den Arbeitsfeldern Schülerinnen und Schüler oder
+Schule zu befreien.
 Art. 78quinquies* b) zusätzlicher Unterricht
 Der Rat kann die Lehrperson verpflichten, im Arbeitsfeld Unterricht vorübergehend zusätzlichen Unterricht zu erteilen, soweit eine zumutbare Unterrichtsplanung oder ein ordnungsgemässer Schulbetrieb dies erfordert.*
 1
@@ -1549,6 +1554,9 @@ Ergeben sich erhebliche Nachteile für die Schule, so kann der Rat die Bewilligu
 verweigern oder entziehen.*
 2
 
+24
+
+213.1
 b) Personalrechtliche Massnahmen*
 Art. 81*
 
@@ -1557,7 +1565,7 @@ Art. 81*
 Grundsatz
 
 Für personalrechtliche Massnahmen wird das Personalgesetz vom 25. Januar
-201125 sachgemäss angewendet.
+201126 sachgemäss angewendet.
 1
 
 Art. 82*
@@ -1568,13 +1576,6 @@ Art. 83*
 
 …
 
-25
-
-24
-
-sGS 143.1.
-
-213.1
 Art. 84*
 
 …
@@ -1594,7 +1595,7 @@ Art. 86bis*
 
 Grundsatz
 
-Für die Streiterledigung wird das Personalgesetz vom 25. Januar 2011 26 sachgemäss angewendet, soweit dieses Gesetz nichts Besonderes bestimmt.
+Für die Streiterledigung wird das Personalgesetz vom 25. Januar 201127 sachgemäss angewendet, soweit dieses Gesetz nichts Besonderes bestimmt.
 1
 
 Art. 86ter*
@@ -1604,7 +1605,7 @@ a) Schlichtungsstelle
 
 Führt die Schlichtungsstelle in Personalsachen ein Schlichtungsverfahren für eine
 Lehrperson nach diesem Gesetz durch, gehören ihr neben der oder dem Vorsitzenden oder der oder dem stellvertretenden Vorsitzenden an:
-a)* je ein von den Organen der Mitverantwortung, die vom Bildungsrat bezeichnet wurden,27 bezeichnetes Mitglied und Ersatzmitglied;
+a)* je ein von den Organen der Mitverantwortung, die vom Bildungsrat bezeichnet wurden,28 bezeichnetes Mitglied und Ersatzmitglied;
 b)* je ein vom Bildungsrat bezeichnetes Mitglied und Ersatzmitglied als Vertretung der Schulträger.
 1
 
@@ -1613,6 +1614,17 @@ Die Feststellung, dass sich die Vertragsparteien geeinigt haben oder das Schlich
 Departement eröffnet.
 1
 
+26
+27
+28
+
+sGS 143.1.
+sGS 143.1.
+Art. 87 Abs. 1 Bst. b des Volksschulgesetzes, sGS 213.1.
+
+25
+
+213.1
 c) Mitverantwortung
 Art. 87
 
@@ -1630,15 +1642,6 @@ b)* weitere vom Bildungsrat bezeichnete Vereinigungen.
 
 Die Konvente versammeln sich jährlich wenigstens einmal.
 
-26
-27
-
-sGS 143.1.
-Art. 87 Abs. 1 Bst. b des Volksschulgesetzes, sGS 213.1.
-
-25
-
-213.1
 Sie organisieren sich selbst. Sie können die Durchführung der Versammlungen
 einer Organisation der Lehrpersonen des privaten Rechts übertragen.
 3
@@ -1686,36 +1689,32 @@ Sie können dem Bildungsrat zu Geschäften der Stufe oder der Fachrichtung Antr�
 Der Bildungsrat bestimmt die Zusammensetzung der pädagogischen Kommissionen und stellt ein Pflichtenheft auf.*
 3
 
+26
+
+213.1
 Art. 91
 
 Teilnahme an Sitzungen des Rates*
 
 An den Sitzungen von Rat und Kommissionen mit schulrätlichen Befugnissen
-nimmt wenigstens eine von den Lehrpersonen gewählte Vertretung 28 mit beratender Stimme teil. Die Gemeindeordnung kann die Teilnahme weiterer Lehrpersonen vorsehen.*
+nimmt wenigstens eine von den Lehrpersonen gewählte Vertretung29 mit beratender Stimme teil. Die Gemeindeordnung kann die Teilnahme weiterer Lehrpersonen vorsehen.*
 1
 
 Die Lehrpersonen sind wie die Behördemitglieder zur Verschwiegenheit verpflichtet.
 2
 
-28
-
-26
-
-Geändert in sachgemässer Anwendung von Abschnitt l Ziff. 2 des X. Nachtrags.
-
-213.1
-Der Ausstand richtet sich nach dem Gesetz über die Verwaltungsrechtspflege 29.
+Der Ausstand richtet sich nach dem Gesetz über die Verwaltungsrechtspflege30.
 Rat und Kommissionen mit schulrätlichen Befugnissen können den Ausstand ausserdem verlangen, wenn schutzwürdige Interessen es erfordern.*
 3
 
-4. Fachlehrpersonen30 für sonderpädagogische Massnahmen*
+4. Fachlehrpersonen31 für sonderpädagogische Massnahmen*
 Art. 91bis*
 
 (5.4.)
 
 Anwendbares Recht
 
-Für die Fachlehrpersonen31 für sonderpädagogische Massnahmen werden die
+Für die Fachlehrpersonen32 für sonderpädagogische Massnahmen werden die
 Vorschriften dieses Gesetzes über die Lehrpersonen sachgemäss angewendet, soweit dieses Gesetz keine besonderen Bestimmungen enthält.*
 1
 
@@ -1740,6 +1739,20 @@ der Lehrpersonen sind gebunden, soweit der Personalpool eingehalten ist.*
 
 Der Rat erstattet dem zuständigen Departement Bericht.*
 
+29
+30
+31
+32
+
+Geändert in sachgemässer Anwendung von Abschnitt l Ziff. 2 des X. Nachtrags.
+sGS 951.1.
+Geändert in sachgemässer Anwendung von Abschnitt I Ziff. 2 des X. Nachtrags.
+Geändert in sachgemässer Anwendung von Abschnitt l Ziff.2 des X. Nachtrags.
+
+27
+
+213.1
+
 VI. Eltern
 Art. 92
 
@@ -1758,17 +1771,6 @@ Die Schule informiert in geeigneter Weise über wichtige Schulangelegenheiten,
 sind.
 2
 
-29
-30
-31
-
-sGS 951.1.
-Geändert in sachgemässer Anwendung von Abschnitt I Ziff. 2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung von Abschnitt l Ziff.2 des X. Nachtrags.
-
-27
-
-213.1
 Art. 93
 
 b) Lehrperson und Eltern
@@ -1818,6 +1820,9 @@ Sie können das Kind an höchstens zwei Halbtagen je Schuljahr durch schriftlich
 Mitteilung an die Lehrperson vom Unterricht befreien.*
 2
 
+28
+
+213.1
 Art. 96bis*
 
 Mitwirkungspflicht
@@ -1832,9 +1837,6 @@ c)* halten das Kind zur Wahrung des Schulfriedens, zur Befolgung der Schulordnun
 
 a)
 
-28
-
-213.1
 Art. 97*
 
 Ordnungsbusse
@@ -1879,21 +1881,23 @@ b) den Schulbesuch.
 
 2. Bildungsrat*
 Art. 100*
+1
 
 (7.2.)
 
 Stellung und Aufgaben
 
-1
-
 Der Bildungsrat leitet und beaufsichtigt die Volksschule.*
 
+29
+
+213.1
 2
 
 …*
 
 Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm
-die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung 32 sowie des
+die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung 33 sowie des
 Erziehungs- und Bildungsauftrags nach Art. 3 dieses Gesetzes.*
 2bis
 
@@ -1901,13 +1905,6 @@ Er arbeitet zusammen mit den zuständigen Stellen des Kantons und den Schulträg
 nehmen von den Berichten Kenntnis.*
 3
 
-32
-
-Art. 10 KV, sGS 111.1.
-
-29
-
-213.1
 4
 
 Er erlässt ein Geschäftsreglement.*
@@ -1923,13 +1920,13 @@ Vollendung des 70. Altersjahres.
 
 Art. 101
 
-Präsidentin oder Präsident und Sekretärin oder Sekretär33
+Präsidentin oder Präsident und Sekretärin oder Sekretär34
 
-Die Vorsteherin oder der Vorsteher 34 des zuständigen Departementes 35 gehört
-dem Bildungsrat von Amtes wegen als Präsidentin oder Präsident 36 an.*
+Die Vorsteherin oder der Vorsteher35 des zuständigen Departementes36 gehört
+dem Bildungsrat von Amtes wegen als Präsidentin oder Präsident37 an.*
 1
 
-Die Generalsekretärin oder der Generalsekretär 37 des zuständigen Departementes38 nimmt an den Sitzungen als Sekretärin oder Sekretär 39 mit beratender Stimme
+Die Generalsekretärin oder der Generalsekretär38 des zuständigen Departementes39 nimmt an den Sitzungen als Sekretärin oder Sekretär40 mit beratender Stimme
 teil.
 2
 
@@ -1945,6 +1942,27 @@ Der Bildungsrat kann für besondere Aufgaben Fachkommissionen bestellen.*
 
 Er stellt Pflichtenhefte auf.
 
+33
+34
+35
+36
+37
+38
+39
+40
+
+30
+
+Art. 10 KV, sGS 111.1.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+
+213.1
 3. Departement
 Art. 103*
 
@@ -1952,7 +1970,7 @@ Art. 103*
 
 Stellung und Aufgaben
 
-Das zuständige Departement40 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.
+Das zuständige Departement41 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.
 1
 
 4. Regionale Schulaufsicht*
@@ -1968,29 +1986,6 @@ Art. 106*
 
 …
 
-33
-34
-35
-36
-37
-38
-39
-40
-
-30
-
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Bildungsdepartement; Art. 23 lit. a GeschR, sGS 143.3.
-
-(7.4.)
-
-213.1
 Art. 107*
 
 …
@@ -2009,6 +2004,8 @@ Art. 110*
 
 4bis. Rekursstellen Volksschule*
 
+(7.4.)
+
 (7.4bis.)
 
 Art. 110bis* Organisation
@@ -2018,13 +2015,29 @@ Der Bildungsrat wählt vier Rekursstellen Volksschule und bestimmt deren Einzugs
 Eine Rekursstelle Volksschule besteht aus fünf nebenamtlich tätigen Mitgliedern.
 Wenigstens ein Mitglied verfügt über ein juristisches Studium mit Lizentiats- oder
 Master-Abschluss nach Art. 7 Abs. 1 Bst. a des eidgenössischen Anwaltsgesetzes
-vom 23. Juni 200041.
+vom 23. Juni 200042.
 2
+
+Die Amtsdauer beginnt am 1. September des Jahres, in dem die kantonale
+Amtsdauer nach dem Gesetz über die Amtsdauer vom 8. Januar 200443 beginnt,
+und beträgt vier Jahre.*
+2bis
 
 3
 
 Die Amtszeit endet spätestens mit Vollendung des 70. Altersjahres.*
 
+41
+42
+43
+
+Bildungsdepartement; Art. 23 lit. a GeschR, sGS 143.3.
+SR 935.61.
+sGS 117.1.
+
+31
+
+213.1
 Art. 110ter* Unvereinbarkeit
 Die Mitglieder der Rekursstelle Volksschule gehören weder dem Rat, der Verwaltung noch dem Lehrkörper eines Schulträgers im Einzugsgebiet an.*
 1
@@ -2052,13 +2065,6 @@ Der Rat organisiert und führt die Schule.*
 Er erfüllt die Aufgaben des Schulträgers, die nicht durch Gesetz, Gemeindeordnung, Reglement oder Vereinbarung anderen Organen übertragen sind.*
 2
 
-41
-
-SR 935.61.
-
-31
-
-213.1
 3
 
 Er erlässt ein Führungs- und Qualitätskonzept.
@@ -2101,6 +2107,9 @@ Die Gemeindeordnung oder das Reglement bestimmt die Zuständigkeit der
 Schulleitungen.
 2
 
+32
+
+213.1
 An den Sitzungen von Rat und Kommissionen mit schulrätlichen Befugnissen
 nimmt eine vom Rat bezeichnete Vertretung der Schulleitungen mit beratender
 Stimme teil.*
@@ -2124,9 +2133,6 @@ Jahr. Wer nach dem Abschluss noch schulpflichtig ist, tritt in die öffentliche
 Schule am Ort über, wo er sich aufhält.
 3
 
-32
-
-213.1
 Art. 114quater* Organisation und Finanzierung
 1
 
@@ -2138,10 +2144,10 @@ Der Bildungsrat erlässt, die Regierung genehmigt den Lehrplan.*
 
 Der Schulträger trägt die Kosten. Sie kann:*
 a) von den Eltern Jugendlicher, die das 17. Altersjahr noch nicht vollendet haben, einen Beitrag an die Kosten der Verpflegung verlangen;
-b) von Interessentinnen und Interessenten 42, die das 17. Altersjahr vollendet haben, ein angemessenes Schulgeld verlangen.
+b) von Interessentinnen und Interessenten44, die das 17. Altersjahr vollendet haben, ein angemessenes Schulgeld verlangen.
 3
 
-VIII. Privatunterricht43
+VIII. Privatunterricht45
 Art. 115
 
 (8.)
@@ -2151,6 +2157,15 @@ Aufsicht
 Privatschulen, die schulpflichtige Kinder unterrichten, unterstehen wie die öffentlichen Schulen der Aufsicht des Kantons.*
 1
 
+44
+45
+
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Art. 3 Bst. a KV, sGS 111.1.
+
+33
+
+213.1
 Art. 116
 
 Bewilligung
@@ -2184,15 +2199,6 @@ aufhalten, kann die Bewilligung ausnahmsweise auch erteilt werden, wenn die
 Gleichwertigkeit des Unterrichts nicht vollständig gewährleistet ist.
 1
 
-42
-43
-
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Art. 3 Bst. a KV, sGS 111.1.
-
-33
-
-213.1
 Der Bildungsrat kann durch Reglement die Zulassung von Schülerinnen und
 Schülern einer besonderen Kommission übertragen und zeitlich beschränken.*
 2
@@ -2220,13 +2226,16 @@ Anwendung von Art. 62 dieses Gesetzes. Sie kann die Lehrbewilligung befristen.*
 
 Art. 121*
 
+34
+
 …
 
+213.1
 Art. 122
 
 Meldepflicht
 
-Die Inhaberin oder der Inhaber 44 der Privatschule meldet Eintritt und Austritt
+Die Inhaberin oder der Inhaber46 der Privatschule meldet Eintritt und Austritt
 von Schülerinnen oder Schülern innert vierzehn Tagen dem zuständigen Rat am
 Wohnsitz der Eltern.*
 1
@@ -2250,18 +2259,8 @@ Art. 124
 
 Private Sonderschulen
 
-Für private Sonderschulen, die Kantonsbeiträge erhalten, bleiben besondere gesetzliche Vorschriften45 vorbehalten.*
+Für private Sonderschulen, die Kantonsbeiträge erhalten, bleiben besondere gesetzliche Vorschriften47 vorbehalten.*
 1
-
-44
-45
-
-34
-
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-SoG, sGS 213.95.
-
-213.1
 
 IX. Verwaltungsverfahren und Rechtspflege
 Art. 125
@@ -2271,7 +2270,7 @@ Art. 125
 Grundsatz
 
 Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über die
-Verwaltungsrechtspflege46, soweit dieses Gesetz nichts anderes bestimmt.
+Verwaltungsrechtspflege48, soweit dieses Gesetz nichts anderes bestimmt.
 1
 
 Art. 126*
@@ -2287,6 +2286,17 @@ Verfügungen und Entscheide von Kommissionen mit schulrätlichen Befugnissen
 sind Verfügungen und Entscheiden des Rates gleichgestellt.*
 1
 
+46
+47
+48
+
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+SoG, sGS 213.95.
+sGS 951.1.
+
+35
+
+213.1
 Art. 128*
 
 Zuständigkeit
@@ -2318,13 +2328,6 @@ h) Disziplinarmassnahmen der Lehrperson, ausgenommen die Anmerkung einer
 Beanstandung im Zeugnis.
 1
 
-46
-
-sGS 951.1.
-
-35
-
-213.1
 Art. 129bis* …
 Art. 130*
 
@@ -2342,6 +2345,10 @@ e) Kontakt zu den Eltern und Ordnungsstrafen.
 2
 
 …
+
+36
+
+213.1
 
 X. Schlussbestimmungen
 Art. 131*
@@ -2363,52 +2370,58 @@ Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes erforder
 
 Art. 133
 
-47
+49
 
 Art. 134
 
-48
+50
 
 Art. 135
 
-49
+51
 
 Art. 136
 
-50
+52
 
 Art. 137
 
-51
+53
 
-47
-48
-49
-50
-51
-
-36
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Überholt durch Art. 36 FAG, nGS 37–72 (sGS 813.1); Randtitel siehe nGS 18–9.
-Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18–9.
-
-213.1
 Art. 138
 
-52
+54
 
 Art. 139
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a) das Erziehungsgesetz vom 7. April 1952;53
-b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945.54
+a) das Erziehungsgesetz vom 7. April 1952;55
+b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945.56
 1
 
+49
+50
+51
+52
+53
+54
+55
+56
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Überholt durch Art. 36 FAG, nGS 37–72 (sGS 813.1); Randtitel siehe nGS 18–9.
+Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18–9.
+Überholt durch III. NG zum VRP; Randtitel siehe nGS 26–84.
+nGS 8, 1; nGS 9, 859 (sGS 211.1).
+bGS 1, 462 (sGS 214.1).
+
+37
+
+213.1
 Art. 140
 
 Übergangsbestimmungen
@@ -2447,26 +2460,11 @@ Gewählte Lehrpersonen, die vor Vollzugsbeginn dieses Gesetzes ohne die entsprec
 dürfen weiterhin unterrichten.
 1
 
-Sie können vom zuständigen Departement 55 zum Besuch besonderer Kurse verpflichtet werden.
+Sie können vom zuständigen Departement57 zum Besuch besonderer Kurse verpflichtet werden.
 2
 
-3 56
+3 58
 
-52
-53
-54
-55
-56
-
-Überholt durch III. NG zum VRP; Randtitel siehe nGS 26–84.
-nGS 8, 1; nGS 9, 859 (sGS 211.1).
-bGS 1, 462 (sGS 214.1).
-Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-Abs. 3 überholt durch VI. NG zum LBG und II. NG.
-
-37
-
-213.1
 Art. 144
 
 e) Privatschulen
@@ -2486,6 +2484,15 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.*
 
+57
+58
+
+38
+
+Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+Abs. 3 überholt durch VI. NG zum LBG und II. NG.
+
+213.1
 Art. 146*
 
 Übergangsbestimmung des XX. Nachtrags vom 13. Juni 2018
@@ -2494,18 +2501,18 @@ Gestützt auf Art. 9 Abs. 2 dieses Erlasses von der Regierung erteilte Bewilligu
 Gültigkeit.
 1
 
-Übergangsbestimmung des XII. Nachtrags vom 26. Juni 201257
+Übergangsbestimmung des XII. Nachtrags vom 26. Juni 201259
 III.
 Die Amtsdauer 2008/2012 der regionalen Schulaufsicht dauert bis 31. August
 2012.
 Die Amtsdauer 2012/2016 der Rekursstellen Volksschule beginnt am 1. September
 2012.
 
-57
-
-38
+59
 
 nGS 47–85.
+
+39
 
 213.1
 
@@ -2551,6 +2558,8 @@ Art. 16, Abs. 2
 Art. 17
 Art. 17, Abs. 3
 
+40
+
 Änderungstyp
 Grunderlass
 eingefügt
@@ -2718,8 +2727,6 @@ keine Angabe
 keine Angabe
 01.06.2020
 
-39
-
 213.1
 Bestimmung
 Art. 17, Abs. 3
@@ -2740,32 +2747,28 @@ Art. 20, Abs. 1
 Art. 20, Abs. 1, a)
 Art. 20bis
 Art. 20bis, Abs. 1
+Art. 21
 Art. 21, Abs. 1
+Art. 21, Abs. 1
+Art. 21, Abs. 2
 Art. 21, Abs. 2
 Art. 22
 Art. 22
+Art. 22
+Art. 22, Abs. 1
 Art. 22, Abs. 1
 Art. 22, Abs. 1
 Art. 22, Abs. 1
 Art. 22, Abs. 2
+Art. 22, Abs. 2
+Art. 22, Abs. 3
 Art. 23
+Art. 23
+Art. 23, Abs. 1
 Art. 23, Abs. 1
 Art. 23, Abs. 1
 Art. 23, Abs. 2
 Art. 23bis
-Art. 24, Abs. 1
-Art. 24, Abs. 2
-Art. 25, Abs. 1
-Art. 26, Abs. 1
-Art. 27
-Art. 27, Abs. 2
-Art. 28, Abs. 2
-Art. 28, Abs. 3
-Art. 28, Abs. 3
-Art. 29
-Art. 29, Abs. 1
-
-40
 
 Änderungstyp
 geändert
@@ -2786,30 +2789,28 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
 Artikeltitel geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
+geändert
+Artikeltitel geändert
 Artikeltitel geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
+eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 
 nGS-Fundstelle
 2020-095
@@ -2830,10 +2831,7 @@ nGS-Fundstelle
 2019-045
 2018-043
 2019-045
-2019-045
-30–71
-47–114
-2020-095
+2023-051
 
 Erlassdatum
 04.08.2020
@@ -2854,10 +2852,7 @@ Erlassdatum
 14.08.2018
 15.08.2017
 14.08.2018
-14.08.2018
-22.06.1995
-26.06.2012
-04.08.2020
+08.08.2023
 
 Vollzugsbeginn
 01.08.2021
@@ -2878,79 +2873,102 @@ keine Angabe
 01.06.2020
 01.08.2018
 01.06.2020
+01.01.2023
+
+2019-045
+2023-051
+30–71
+2023-051
+47–114
+2020-095
+
+14.08.2018
+08.08.2023
+22.06.1995
+08.08.2023
+26.06.2012
+04.08.2020
+
 01.06.2020
+01.01.2023
 keine Angabe
+01.01.2023
 01.01.2013
 01.08.2021
 
+2023-051
+
+08.08.2023
+
+01.01.2023
+
 2019-045
 2020-094
 2020-095
+2023-051
 2020-094
+2023-051
+2023-051
 2019-045
 
 14.08.2018
 04.08.2020
 04.08.2020
+08.08.2023
 04.08.2020
+08.08.2023
+08.08.2023
 14.08.2018
 
 01.06.2020
 01.01.2021
 01.08.2021
+01.01.2023
 01.01.2021
+01.01.2023
+01.01.2023
 01.06.2020
+
+2023-051
+
+08.08.2023
+
+01.01.2023
 
 30–71
 2019-045
+2023-051
 2019-045
 2020-094
-2019-045
-2019-045
-2019-045
-2019-045
-43–85
-2015-057
-2019-045
-31–27
-2020-095
-30–71
-30–71
 
 22.06.1995
 14.08.2018
+08.08.2023
 14.08.2018
 04.08.2020
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-31.07.2007
-18.11.2014
-14.08.2018
-09.11.1995
-04.08.2020
-22.06.1995
-22.06.1995
 
 keine Angabe
 01.06.2020
+01.01.2023
 01.06.2020
 01.01.2021
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-keine Angabe
-01.08.2015
-01.06.2020
-keine Angabe
-01.08.2021
-keine Angabe
-keine Angabe
+
+41
 
 213.1
 Bestimmung
+Art. 23bis
+Art. 24, Abs. 1
+Art. 24, Abs. 2
+Art. 25, Abs. 1
+Art. 26, Abs. 1
+Art. 27
+Art. 27, Abs. 2
+Art. 28, Abs. 2
+Art. 28, Abs. 3
+Art. 28, Abs. 3
+Art. 29
+Art. 29, Abs. 1
 Art. 29, Abs. 1
 Art. 29, Abs. 1
 Art. 29, Abs. 1
@@ -2981,19 +2999,22 @@ Art. 33, Abs. 3
 Gliederungstitel 3.3.
 Art. 34
 Art. 34
-Art. 34, Abs. 1
-Art. 34, Abs. 1, a)
-Art. 34, Abs. 1, b)
-Art. 34, Abs. 1, c)
-Art. 34, Abs. 2
-Art. 34, Abs. 3
-Art. 34bis
-Art. 34bis
-Art. 34bis
-Art. 34bis, Abs. 1
-Art. 34bis, Abs. 2
+
+42
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3024,19 +3045,20 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2023-051
+2019-045
+2019-045
+2019-045
+2019-045
+43–85
+2015-057
+2019-045
+31–27
+2020-095
+30–71
+30–71
 31–27
 2019-044
 2019-045
@@ -3050,6 +3072,18 @@ nGS-Fundstelle
 2017-056
 
 Erlassdatum
+08.08.2023
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+31.07.2007
+18.11.2014
+14.08.2018
+09.11.1995
+04.08.2020
+22.06.1995
+22.06.1995
 09.11.1995
 13.06.2018
 14.08.2018
@@ -3063,6 +3097,18 @@ Erlassdatum
 15.08.2017
 
 Vollzugsbeginn
+01.01.2023
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+keine Angabe
+01.08.2015
+01.06.2020
+keine Angabe
+01.08.2021
+keine Angabe
+keine Angabe
 keine Angabe
 01.08.2019
 01.06.2020
@@ -3135,49 +3181,19 @@ keine Angabe
 keine Angabe
 01.01.2015
 
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-28–38
-39–54
-2014-061
-
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-14.01.1993
-19.06.2003
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-keine Angabe
-keine Angabe
-01.01.2015
-
-2014-061
-2014-061
-
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-
-41
-
 213.1
 Bestimmung
+Art. 34, Abs. 1
+Art. 34, Abs. 1, a)
+Art. 34, Abs. 1, b)
+Art. 34, Abs. 1, c)
+Art. 34, Abs. 2
+Art. 34, Abs. 3
+Art. 34bis
+Art. 34bis
+Art. 34bis
+Art. 34bis, Abs. 1
+Art. 34bis, Abs. 2
 Art. 34bis, Abs. 2, a)
 Art. 34bis, Abs. 2, b)
 Art. 34bis, Abs. 2, c)
@@ -3207,21 +3223,19 @@ Art. 36, Abs. 2
 Art. 36, Abs. 2
 Art. 36, Abs. 3
 Art. 36bis
-Art. 36bis, Abs. 1
-Art. 36bis, Abs. 2
-Gliederungstitel 3.4
-Art. 37
-Art. 37
-Art. 37, Abs. 1
-Art. 37, Abs. 2
-Art. 37, Abs. 2, a)
-Art. 37, Abs. 2, b)
-Art. 37, Abs. 2, b)
-Art. 37, Abs. 2, c)
-
-42
 
 Änderungstyp
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3249,17 +3263,6 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 
@@ -3267,6 +3270,10 @@ nGS-Fundstelle
 2014-061
 2014-061
 2014-061
+2014-061
+2014-061
+2014-061
+28–38
 39–54
 2014-061
 
@@ -3274,10 +3281,42 @@ Erlassdatum
 19.11.2013
 19.11.2013
 19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+14.01.1993
 19.06.2003
 19.11.2013
 
 Vollzugsbeginn
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+keine Angabe
+keine Angabe
+01.01.2015
+
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+39–54
+2014-061
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.06.2003
+19.11.2013
+
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3344,11 +3383,6 @@ keine Angabe
 2019-045
 2014-061
 2014-061
-2019-045
-2019-045
-2014-061
-30–71
-2014-061
 
 19.11.2013
 19.11.2013
@@ -3358,11 +3392,6 @@ keine Angabe
 19.11.2013
 14.08.2018
 19.11.2013
-19.11.2013
-14.08.2018
-14.08.2018
-19.11.2013
-22.06.1995
 19.11.2013
 
 01.01.2015
@@ -3374,35 +3403,22 @@ keine Angabe
 01.06.2020
 01.01.2015
 01.01.2015
-01.06.2020
-01.06.2020
-01.01.2015
-keine Angabe
-01.01.2015
 
-2014-061
-2014-061
-2014-061
-2014-061
-2019-045
-2014-061
-
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-14.08.2018
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.06.2020
-01.01.2015
+43
 
 213.1
 Bestimmung
+Art. 36bis, Abs. 1
+Art. 36bis, Abs. 2
+Gliederungstitel 3.4
+Art. 37
+Art. 37
+Art. 37, Abs. 1
+Art. 37, Abs. 2
+Art. 37, Abs. 2, a)
+Art. 37, Abs. 2, b)
+Art. 37, Abs. 2, b)
+Art. 37, Abs. 2, c)
 Art. 37, Abs. 2, c)
 Art. 37, Abs. 2, d)
 Art. 37, Abs. 2, e)
@@ -3432,20 +3448,22 @@ Art. 39ter
 Art. 40
 Art. 40
 Art. 40, Abs. 1
-Art. 40, Abs. 1
-Art. 40, Abs. 1
-Art. 40bis
-Art. 40bis, Abs. 1, b)
-Art. 40ter
-Art. 40quater
-Art. 41, Abs. 1
-Art. 41, Abs. 2
-Art. 42
-Art. 43
-Art. 43, Abs. 1
+
+44
 
 Änderungstyp
 geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3472,21 +3490,36 @@ geändert
 eingefügt
 eingefügt
 geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
 Artikeltitel geändert
 geändert
 
 nGS-Fundstelle
+2019-045
+2019-045
+2014-061
+30–71
+2014-061
+
+Erlassdatum
+14.08.2018
+14.08.2018
+19.11.2013
+22.06.1995
+19.11.2013
+
+Vollzugsbeginn
+01.06.2020
+01.06.2020
+01.01.2015
+keine Angabe
+01.01.2015
+
+2014-061
+2014-061
+2014-061
+2014-061
+2019-045
+2014-061
 2019-045
 2014-061
 2014-061
@@ -3498,7 +3531,12 @@ nGS-Fundstelle
 47–149
 2014-061
 
-Erlassdatum
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+14.08.2018
+19.11.2013
 14.08.2018
 19.11.2013
 19.11.2013
@@ -3510,7 +3548,12 @@ Erlassdatum
 24.04.2012
 19.11.2013
 
-Vollzugsbeginn
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.06.2020
+01.01.2015
 01.06.2020
 01.01.2015
 01.01.2015
@@ -3586,51 +3629,24 @@ keine Angabe
 01.01.2015
 
 2014-061
-2019-045
-2020-095
-2014-061
-2019-045
-2014-061
-2014-061
-2019-045
-2019-045
-42–115
-2014-061
-
-19.11.2013
-14.08.2018
-04.08.2020
-19.11.2013
-14.08.2018
-19.11.2013
-19.11.2013
-14.08.2018
-14.08.2018
-23.09.2007
-19.11.2013
-
-01.01.2015
-01.06.2020
-01.08.2021
-01.01.2015
-01.06.2020
-01.01.2015
-01.01.2015
-01.06.2020
-01.06.2020
-keine Angabe
-01.01.2015
-
-2014-061
 
 19.11.2013
 
 01.01.2015
-
-43
 
 213.1
 Bestimmung
+Art. 40, Abs. 1
+Art. 40, Abs. 1
+Art. 40bis
+Art. 40bis, Abs. 1, b)
+Art. 40ter
+Art. 40quater
+Art. 41, Abs. 1
+Art. 41, Abs. 2
+Art. 42
+Art. 43
+Art. 43, Abs. 1
 Art. 43, Abs. 1
 Art. 43, Abs. 2
 Art. 43, Abs. 2
@@ -3662,23 +3678,21 @@ Art. 54bis, Abs. 3
 Art. 55
 Art. 55, Abs. 2
 Art. 55bis
-Art. 55bis
-Art. 55bis, Abs. 1
-Art. 55bis, Abs. 1
-Art. 55ter
-Art. 55ter, Abs. 1
-Art. 55ter, Abs. 1
-Art. 55ter, Abs. 2
-Art. 56
-Art. 56, Abs. 1
-Art. 57
-Art. 57
-
-44
 
 Änderungstyp
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -3708,19 +3722,44 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
+2019-045
+2020-095
+2014-061
+2019-045
+2014-061
+2014-061
+2019-045
+2019-045
+42–115
+2014-061
+
+Erlassdatum
+14.08.2018
+04.08.2020
+19.11.2013
+14.08.2018
+19.11.2013
+19.11.2013
+14.08.2018
+14.08.2018
+23.09.2007
+19.11.2013
+
+Vollzugsbeginn
+01.06.2020
+01.08.2021
+01.01.2015
+01.06.2020
+01.01.2015
+01.01.2015
+01.06.2020
+01.06.2020
+keine Angabe
+01.01.2015
+
+2014-061
 2019-045
 2014-061
 2019-045
@@ -3745,7 +3784,7 @@ nGS-Fundstelle
 47–54
 2019-024
 
-Erlassdatum
+19.11.2013
 14.08.2018
 19.11.2013
 14.08.2018
@@ -3770,7 +3809,7 @@ Erlassdatum
 31.01.2012
 29.01.2019
 
-Vollzugsbeginn
+01.01.2015
 01.06.2020
 01.01.2015
 01.06.2020
@@ -3803,17 +3842,6 @@ keine Angabe
 37–3
 2019-045
 37–3
-47–149
-2019-045
-2020-095
-37–3
-2019-045
-2020-095
-2019-045
-30–71
-2015-057
-30–71
-2015-057
 
 29.01.2019
 29.01.2019
@@ -3823,17 +3851,6 @@ keine Angabe
 08.11.2001
 14.08.2018
 08.11.2001
-24.04.2012
-14.08.2018
-04.08.2020
-08.11.2001
-14.08.2018
-04.08.2020
-14.08.2018
-22.06.1995
-18.11.2014
-22.06.1995
-18.11.2014
 
 01.04.2019
 01.04.2019
@@ -3843,20 +3860,22 @@ keine Angabe
 keine Angabe
 01.06.2020
 keine Angabe
-01.01.2013
-01.06.2020
-01.08.2021
-keine Angabe
-01.06.2020
-01.08.2021
-01.06.2020
-keine Angabe
-01.08.2015
-keine Angabe
-01.08.2015
+
+45
 
 213.1
 Bestimmung
+Art. 55bis
+Art. 55bis, Abs. 1
+Art. 55bis, Abs. 1
+Art. 55ter
+Art. 55ter, Abs. 1
+Art. 55ter, Abs. 1
+Art. 55ter, Abs. 2
+Art. 56
+Art. 56, Abs. 1
+Art. 57
+Art. 57
 Art. 57, Abs. 1
 Art. 58
 Art. 58
@@ -3886,21 +3905,23 @@ Art. 62
 Art. 62
 Art. 62bis
 Art. 62bis, Abs. 2
-Gliederungstitel 5.2.
-Art. 63, Abs. 2
-Art. 64
-Art. 64
-Art. 64, Abs. 1
-Art. 64, Abs. 1
-Art. 64, Abs. 2
-Art. 64, Abs. 2
-Art. 65
-Art. 66
-Art. 67
+
+46
 
 Änderungstyp
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -3928,29 +3949,54 @@ geändert
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+47–149
+2019-045
+2020-095
+37–3
+2019-045
+2020-095
+2019-045
+30–71
 2015-057
 30–71
 2015-057
 
 Erlassdatum
+24.04.2012
+14.08.2018
+04.08.2020
+08.11.2001
+14.08.2018
+04.08.2020
+14.08.2018
+22.06.1995
 18.11.2014
 22.06.1995
 18.11.2014
 
 Vollzugsbeginn
+01.01.2013
+01.06.2020
+01.08.2021
+keine Angabe
+01.06.2020
+01.08.2021
+01.06.2020
+keine Angabe
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-057
+30–71
+2015-057
+
+18.11.2014
+22.06.1995
+18.11.2014
+
 01.08.2015
 keine Angabe
 01.08.2015
@@ -4020,10 +4066,6 @@ keine Angabe
 2015-057
 41–39
 2019-045
-47–31
-2019-045
-47–31
-2015-057
 
 18.11.2014
 14.08.2018
@@ -4036,10 +4078,6 @@ keine Angabe
 18.11.2014
 19.04.2006
 14.08.2018
-25.01.2012
-14.08.2018
-25.01.2012
-18.11.2014
 
 01.08.2015
 01.06.2020
@@ -4052,39 +4090,20 @@ keine Angabe
 01.08.2015
 keine Angabe
 01.06.2020
-keine Angabe
-01.06.2020
-keine Angabe
-01.08.2015
-
-2015-057
-2019-045
-48–3
-2015-057
-33–57
-33–57
-33–57
-
-18.11.2014
-14.08.2018
-27.11.2012
-18.11.2014
-18.06.1998
-18.06.1998
-18.06.1998
-
-01.08.2015
-01.06.2020
-27.11.2012
-01.08.2015
-keine Angabe
-keine Angabe
-keine Angabe
-
-45
 
 213.1
 Bestimmung
+Gliederungstitel 5.2.
+Art. 63, Abs. 2
+Art. 64
+Art. 64
+Art. 64, Abs. 1
+Art. 64, Abs. 1
+Art. 64, Abs. 2
+Art. 64, Abs. 2
+Art. 65
+Art. 66
+Art. 67
 Art. 67bis
 Art. 67bis
 Art. 67bis
@@ -4114,22 +4133,20 @@ Art. 74bis
 Art. 75
 Art. 76, Abs. 1
 Art. 76, Abs. 2
-Art. 77
-Art. 77
-Art. 77
-Art. 77bis
-Art. 77bis
-Art. 78
-Art. 78bis
-Art. 78ter
-Art. 78ter, Abs. 2
-Art. 78quater
-Art. 78quater, Abs. 1
-
-46
 
 Änderungstyp
 geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 Artikeltitel geändert
 Artikeltitel geändert
 geändert
@@ -4157,27 +4174,54 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
 47–31
+2019-045
+47–31
 2015-057
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 25.01.2012
-keine Angabe
+14.08.2018
+25.01.2012
 18.11.2014
+
+Vollzugsbeginn
+keine Angabe
+01.06.2020
+keine Angabe
+01.08.2015
+
+2015-057
+2019-045
+48–3
+2015-057
+33–57
+33–57
+33–57
+47–31
+2015-057
+
+18.11.2014
+14.08.2018
+27.11.2012
+18.11.2014
+18.06.1998
+18.06.1998
+18.06.1998
+25.01.2012
+18.11.2014
+
+01.08.2015
+01.06.2020
+27.11.2012
+01.08.2015
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.08.2015
 
 2019-045
@@ -4230,17 +4274,6 @@ keine Angabe
 47–31
 30–71
 2019-045
-33–57
-43–85
-2015-057
-33–57
-2015-057
-2015-057
-2015-057
-2015-057
-2019-045
-2015-057
-2019-045
 
 14.08.2018
 18.11.2014
@@ -4261,17 +4294,6 @@ keine Angabe
 25.01.2012
 25.01.2012
 22.06.1996
-14.08.2018
-18.06.1998
-31.07.2007
-18.11.2014
-18.06.1998
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-14.08.2018
-18.11.2014
 14.08.2018
 
 01.06.2020
@@ -4294,20 +4316,23 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.06.2020
-keine Angabe
-keine Angabe
-01.08.2015
-keine Angabe
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.06.2020
-01.08.2015
-01.06.2020
+
+47
 
 213.1
 Bestimmung
+Art. 77
+Art. 77
+Art. 77
+Art. 77bis
+Art. 77bis
+Art. 78
+Art. 78bis
+Art. 78bis, Abs. 3
+Art. 78ter
+Art. 78ter, Abs. 2
+Art. 78quater
+Art. 78quater, Abs. 1
 Art. 78quater, Abs. 1, c)
 Art. 78quinquies
 Art. 78quinquies, Abs. 1
@@ -4339,21 +4364,23 @@ Art. 88, Abs. 3
 Art. 89, Abs. 2
 Art. 90, Abs. 1
 Art. 90, Abs. 2
-Art. 90, Abs. 3
-Art. 91
-Art. 91, Abs. 1
-Art. 91, Abs. 3
-Gliederungstitel 5.4.
-Gliederungstitel 5.4.
-Gliederungstitel 5.4.
-Art. 91bis
-Art. 91bis, Abs. 1
-Art. 91bis, Abs. 1
-Art. 91ter
-Art. 91ter
+
+48
 
 Änderungstyp
 geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -4383,21 +4410,21 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
+33–57
+43–85
+2015-057
+33–57
+2015-057
+2015-057
+2015-057
+2023-006
+2015-057
+2019-045
+2015-057
+2019-045
 2019-045
 2015-057
 2019-045
@@ -4429,10 +4456,20 @@ nGS-Fundstelle
 2019-045
 2019-045
 2019-045
-2019-045
-2019-045
 
 Erlassdatum
+18.06.1998
+31.07.2007
+18.11.2014
+18.06.1998
+18.11.2014
+18.11.2014
+18.11.2014
+24.01.2023
+18.11.2014
+14.08.2018
+18.11.2014
+14.08.2018
 14.08.2018
 18.11.2014
 14.08.2018
@@ -4464,10 +4501,20 @@ Erlassdatum
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
-14.08.2018
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.08.2015
+keine Angabe
+01.08.2015
+01.08.2015
+01.08.2015
+01.03.2023
+01.08.2015
+01.06.2020
+01.08.2015
+01.06.2020
 01.06.2020
 01.08.2015
 01.06.2020
@@ -4499,46 +4546,21 @@ keine Angabe
 01.06.2020
 01.06.2020
 01.06.2020
-01.06.2020
-01.06.2020
-
-2019-045
-2019-045
-33–57
-39–54
-2015-057
-33–57
-39–54
-2015-057
-33–57
-39–54
-
-14.08.2018
-14.08.2018
-18.06.1998
-19.06.2003
-18.11.2014
-18.06.1998
-19.06.2003
-18.11.2014
-18.06.1998
-19.06.2003
-
-01.06.2020
-01.06.2020
-keine Angabe
-keine Angabe
-01.08.2015
-keine Angabe
-keine Angabe
-01.08.2015
-keine Angabe
-keine Angabe
-
-47
 
 213.1
 Bestimmung
+Art. 90, Abs. 3
+Art. 91
+Art. 91, Abs. 1
+Art. 91, Abs. 3
+Gliederungstitel 5.4.
+Gliederungstitel 5.4.
+Gliederungstitel 5.4.
+Art. 91bis
+Art. 91bis, Abs. 1
+Art. 91bis, Abs. 1
+Art. 91ter
+Art. 91ter
 Art. 91ter
 Art. 91quater
 Art. 91quater
@@ -4570,22 +4592,20 @@ Art. 98, Abs. 3
 Art. 99
 Gliederungstitel 7.2.
 Art. 100
-Art. 100, Abs. 1
-Art. 100, Abs. 2
-Art. 100, Abs. 2bis
-Art. 100, Abs. 3
-Art. 100, Abs. 3
-Art. 100, Abs. 4
-Art. 100bis
-Art. 101, Abs. 1
-Art. 101, Abs. 1
-Art. 102, Abs. 1
-Art. 103
-Gliederungstitel 7.4.
-
-48
 
 Änderungstyp
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -4614,23 +4634,30 @@ geändert
 geändert
 eingefügt
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+2019-045
+2019-045
+
+Erlassdatum Vollzugsbeginn
+14.08.2018
+01.06.2020
+14.08.2018
+01.06.2020
+
+2019-045
+2019-045
+33–57
+39–54
+2015-057
+33–57
+39–54
+2015-057
+33–57
+39–54
 2015-057
 33–57
 39–54
@@ -4662,20 +4689,17 @@ nGS-Fundstelle
 30–71
 2019-045
 47–85
-2019-045
-2019-045
-2019-045
-2019-045
-2020-095
-2019-045
-2019-045
-30–71
-2019-045
-2019-045
-30–71
-39–53
 
-Erlassdatum
+14.08.2018
+14.08.2018
+18.06.1998
+19.06.2003
+18.11.2014
+18.06.1998
+19.06.2003
+18.11.2014
+18.06.1998
+19.06.2003
 18.11.2014
 18.06.1998
 19.06.2003
@@ -4707,20 +4731,17 @@ Erlassdatum
 22.06.1995
 14.08.2018
 26.06.2012
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-04.08.2020
-14.08.2018
-14.08.2018
-22.06.1995
-14.08.2018
-14.08.2018
-22.06.1995
-08.01.2004
 
-Vollzugsbeginn
+01.06.2020
+01.06.2020
+keine Angabe
+keine Angabe
+01.08.2015
+keine Angabe
+keine Angabe
+01.08.2015
+keine Angabe
+keine Angabe
 01.08.2015
 keine Angabe
 keine Angabe
@@ -4752,21 +4773,23 @@ keine Angabe
 keine Angabe
 01.06.2020
 keine Angabe
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.08.2021
-01.06.2020
-01.06.2020
-keine Angabe
-01.06.2020
-01.06.2020
-keine Angabe
-keine Angabe
+
+49
 
 213.1
 Bestimmung
+Art. 100, Abs. 1
+Art. 100, Abs. 2
+Art. 100, Abs. 2bis
+Art. 100, Abs. 3
+Art. 100, Abs. 3
+Art. 100, Abs. 4
+Art. 100bis
+Art. 101, Abs. 1
+Art. 101, Abs. 1
+Art. 102, Abs. 1
+Art. 103
+Gliederungstitel 7.4.
 Art. 104
 Art. 105
 Art. 106
@@ -4777,6 +4800,7 @@ Art. 110
 Gliederungstitel 7.4bis.
 Art. 110bis
 Art. 110bis, Abs. 1
+Art. 110bis, Abs. 2bis
 Art. 110bis, Abs. 3
 Art. 110ter
 Art. 110ter, Abs. 1
@@ -4797,21 +4821,22 @@ Art. 114bis, Abs. 1
 Art. 114bis, Abs. 1
 Art. 114bis, Abs. 3
 Gliederungstitel 7bis.
-Art. 114ter
-Art. 114ter
-Art. 114ter, Abs. 1
-Art. 114ter, Abs. 2
-Art. 114quater
-Art. 114quater, Abs. 1
-Art. 114quater, Abs. 2
-Art. 114quater, Abs. 3
-Art. 115, Abs. 1
-Art. 116, Abs. 1
-Art. 117, Abs. 1
-Art. 117, Abs. 2
-Art. 118, Abs. 2
+
+50
 
 Änderungstyp
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4824,6 +4849,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -4842,21 +4868,20 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2019-045
+2019-045
+2019-045
+2019-045
+2020-095
+2019-045
+2019-045
+30–71
+2019-045
+2019-045
+30–71
+39–53
 47–85
 47–85
 47–85
@@ -4867,6 +4892,7 @@ nGS-Fundstelle
 39–53
 47–85
 2019-045
+2023-007
 2019-045
 47–85
 2019-045
@@ -4887,21 +4913,20 @@ nGS-Fundstelle
 2020-095
 2019-045
 37–3
-37–3
-39–53
-2019-045
-2020-095
-39–53
-2020-095
-2019-045
-2019-045
-2020-095
-2019-045
-30–71
-2019-045
-2019-045
 
 Erlassdatum
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+04.08.2020
+14.08.2018
+14.08.2018
+22.06.1995
+14.08.2018
+14.08.2018
+22.06.1995
+08.01.2004
 26.06.2012
 26.06.2012
 26.06.2012
@@ -4912,6 +4937,7 @@ Erlassdatum
 08.01.2004
 26.06.2012
 14.08.2018
+24.01.2023
 14.08.2018
 26.06.2012
 14.08.2018
@@ -4932,21 +4958,20 @@ Erlassdatum
 04.08.2020
 14.08.2018
 08.11.2001
-08.11.2001
-08.01.2004
-14.08.2018
-04.08.2020
-08.01.2004
-04.08.2020
-14.08.2018
-14.08.2018
-04.08.2020
-14.08.2018
-22.06.1995
-14.08.2018
-14.08.2018
 
 Vollzugsbeginn
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.08.2021
+01.06.2020
+01.06.2020
+keine Angabe
+01.06.2020
+01.06.2020
+keine Angabe
+keine Angabe
 keine Angabe
 01.09.2012
 keine Angabe
@@ -4957,6 +4982,7 @@ keine Angabe
 keine Angabe
 01.09.2012
 01.06.2020
+01.03.2023
 01.06.2020
 01.09.2012
 01.06.2020
@@ -4977,24 +5003,22 @@ keine Angabe
 01.08.2021
 01.06.2020
 keine Angabe
-keine Angabe
-keine Angabe
-01.06.2020
-01.08.2021
-keine Angabe
-01.08.2021
-01.06.2020
-01.06.2020
-01.08.2021
-01.06.2020
-keine Angabe
-01.06.2020
-01.06.2020
-
-49
 
 213.1
 Bestimmung
+Art. 114ter
+Art. 114ter
+Art. 114ter, Abs. 1
+Art. 114ter, Abs. 2
+Art. 114quater
+Art. 114quater, Abs. 1
+Art. 114quater, Abs. 2
+Art. 114quater, Abs. 3
+Art. 115, Abs. 1
+Art. 116, Abs. 1
+Art. 117, Abs. 1
+Art. 117, Abs. 2
+Art. 118, Abs. 2
 Art. 119, Abs. 1
 Art. 120
 Art. 120, Abs. 2
@@ -5024,10 +5048,21 @@ Art. 132
 Art. 140
 Art. 141, Abs. 1
 Art. 144, Abs. 1
-Art. 145, Abs. 1
-Art. 146
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5057,10 +5092,21 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
+37–3
+39–53
+2019-045
+2020-095
+39–53
+2020-095
+2019-045
+2019-045
+2020-095
+2019-045
+30–71
+2019-045
+2019-045
 2019-045
 30–71
 31–27
@@ -5083,6 +5129,19 @@ nGS-Fundstelle
 2019-045
 
 Erlassdatum
+08.11.2001
+08.01.2004
+14.08.2018
+04.08.2020
+08.01.2004
+04.08.2020
+14.08.2018
+14.08.2018
+04.08.2020
+14.08.2018
+22.06.1995
+14.08.2018
+14.08.2018
 14.08.2018
 22.06.1995
 09.11.1995
@@ -5105,6 +5164,19 @@ Erlassdatum
 14.08.2018
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.06.2020
+01.08.2021
+keine Angabe
+01.08.2021
+01.06.2020
+01.06.2020
+01.08.2021
+01.06.2020
+keine Angabe
+01.06.2020
+01.06.2020
 01.06.2020
 keine Angabe
 keine Angabe
@@ -5152,34 +5224,33 @@ keine Angabe
 
 2019-045
 2019-045
+
+14.08.2018
+14.08.2018
+
+01.06.2020
+01.06.2020
+
+51
+
+213.1
+Bestimmung
+Art. 145, Abs. 1
+Art. 146
+
+Änderungstyp
+geändert
+eingefügt
+
+nGS-Fundstelle
 30–71
 2019-044
 
-14.08.2018
-14.08.2018
+Erlassdatum Vollzugsbeginn
 22.06.1995
-13.06.2018
-
-01.06.2020
-01.06.2020
 keine Angabe
+13.06.2018
 01.08.2019
-
-Änderungstyp
-Grunderlass
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-18–9
-28–38
-30–71
-30–71
-30–71
-30–71
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -5189,11 +5260,73 @@ Erlassdatum
 22.06.1995
 22.06.1995
 22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
 
-50
+52
 
 Vollzugsbeginn
 16.04.1983
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -5207,99 +5340,6 @@ Art. 98, Abs. 3
 Art. 4, Abs. 2
 Art. 5
 Art. 8, Abs. 3
-
-213.1
-Erlassdatum
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-09.11.1995
-09.11.1995
-09.11.1995
-22.06.1996
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Art. 9
 Art. 10
 Art. 14
@@ -5331,20 +5371,14 @@ Art. 96, Abs. 2
 Gliederungstitel 7.1.
 Art. 98, Abs. 1
 Art. 98, Abs. 2
-Art. 99
-Art. 101, Abs. 1
-Art. 103
-Art. 117, Abs. 1
-Art. 120
-Art. 123, Abs. 2
-Art. 132
-Art. 145, Abs. 1
-Art. 28, Abs. 3
-Art. 29, Abs. 1
-Art. 120, Abs. 2
-Art. 76, Abs. 1
 
 Änderungstyp
+Grunderlass
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5376,20 +5410,10 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+18–9
+28–38
 30–71
 30–71
 30–71
@@ -5425,19 +5449,21 @@ nGS-Fundstelle
 30–71
 30–71
 30–71
-30–71
-30–71
-30–71
-30–71
-31–27
-31–27
-31–27
-30–71
-
-51
 
 213.1
 Erlassdatum
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+22.06.1995
+09.11.1995
+09.11.1995
+09.11.1995
+22.06.1996
 18.06.1998
 18.06.1998
 18.06.1998
@@ -5469,20 +5495,6 @@ Erlassdatum
 19.06.2003
 19.06.2003
 19.06.2003
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-29.06.2004
-19.04.2006
-21.05.2006
-21.11.2006
-21.11.2006
-
-52
 
 Vollzugsbeginn
 keine Angabe
@@ -5530,6 +5542,18 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 99
+Art. 101, Abs. 1
+Art. 103
+Art. 117, Abs. 1
+Art. 120
+Art. 123, Abs. 2
+Art. 132
+Art. 145, Abs. 1
+Art. 28, Abs. 3
+Art. 29, Abs. 1
+Art. 120, Abs. 2
+Art. 76, Abs. 1
 Art. 61, Abs. 3
 Art. 65
 Art. 66
@@ -5561,20 +5585,20 @@ Gliederungstitel 5.4.
 Art. 91bis, Abs. 1
 Art. 91ter
 Art. 91quater
-Gliederungstitel 7.
-Gliederungstitel 7.4.
-Gliederungstitel 7.4bis.
-Gliederungstitel 7.6.
-Art. 114bis
-Art. 114ter
-Art. 114quater
-Art. 31bis
-Art. 62bis
-Art. 9bis
-Art. 53bis
-Art. 131
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -5605,21 +5629,21 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
 geändert
 
 nGS-Fundstelle
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+31–27
+31–27
+31–27
+30–71
 33–57
 33–57
 33–57
@@ -5651,21 +5675,23 @@ nGS-Fundstelle
 39–54
 39–54
 39–54
-39–53
-39–53
-39–53
-39–53
-39–53
-39–53
-39–53
-39–53
-41–39
-42–64
-42–6
-42–30
+
+53
 
 213.1
 Erlassdatum
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+29.06.2004
+19.04.2006
+21.05.2006
+21.11.2006
+21.11.2006
 31.07.2007
 31.07.2007
 31.07.2007
@@ -5697,18 +5723,8 @@ Erlassdatum
 25.01.2012
 25.01.2012
 25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-31.01.2012
-24.04.2012
-24.04.2012
-24.04.2012
-26.06.2012
-26.06.2012
+
+54
 
 Vollzugsbeginn
 keine Angabe
@@ -5749,13 +5765,25 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 
 Bestimmung
+Gliederungstitel 7.
+Gliederungstitel 7.4.
+Gliederungstitel 7.4bis.
+Gliederungstitel 7.6.
+Art. 114bis
+Art. 114ter
+Art. 114quater
+Art. 31bis
+Art. 62bis
+Art. 9bis
+Art. 53bis
+Art. 131
 Art. 2
 Art. 8, Abs. 1
 Art. 13
@@ -5787,22 +5815,22 @@ Gliederungstitel 5.3.2.
 Art. 81
 Art. 82
 Art. 84
-Art. 85
-Art. 86
-Gliederungstitel 5.3.2bis.
-Art. 86bis
-Art. 86ter
-Art. 86quater
-Art. 53ter
-Art. 38
-Art. 50
-Art. 55bis
-Art. 22
-Art. 49
 
 Änderungstyp
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -5832,20 +5860,20 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+39–53
+39–53
+39–53
+39–53
+39–53
+39–53
+39–53
+39–53
+41–39
+42–64
+42–6
+42–30
 43–85
 43–85
 43–85
@@ -5877,23 +5905,21 @@ nGS-Fundstelle
 47–31
 47–31
 47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–54
-47–149
-47–149
-47–149
-47–114
-47–85
-
-53
 
 213.1
 Erlassdatum
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+31.01.2012
+24.04.2012
+24.04.2012
+24.04.2012
+26.06.2012
+26.06.2012
 26.06.2012
 26.06.2012
 26.06.2012
@@ -5922,6 +5948,18 @@ Erlassdatum
 Vollzugsbeginn
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
 01.09.2012
 keine Angabe
 keine Angabe
@@ -5946,6 +5984,18 @@ keine Angabe
 01.01.2015
 
 Bestimmung
+Art. 85
+Art. 86
+Gliederungstitel 5.3.2bis.
+Art. 86bis
+Art. 86ter
+Art. 86quater
+Art. 53ter
+Art. 38
+Art. 50
+Art. 55bis
+Art. 22
+Art. 49
 Art. 100
 Art. 104
 Art. 105
@@ -5977,9 +6027,7 @@ Art. 34
 19.11.2013
 19.11.2013
 19.11.2013
-19.11.2013
 
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -5993,44 +6041,20 @@ Art. 34, Abs. 1, b)
 Art. 34, Abs. 1, c)
 Art. 34, Abs. 2
 Art. 34, Abs. 3
-Art. 34bis
-
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Art. 34bis, Abs. 1
-Art. 34bis, Abs. 2
-Art. 34bis, Abs. 2, a)
-Art. 34bis, Abs. 2, b)
-Art. 34bis, Abs. 2, c)
-Art. 35
-
-19.11.2013
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-
-Art. 35, Abs. 1
-Art. 35, Abs. 2
-Art. 35, Abs. 3
-
-54
 
 Änderungstyp
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -6061,18 +6085,20 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–54
+47–149
+47–149
+47–149
+47–114
+47–85
 47–85
 47–85
 47–85
@@ -6103,22 +6129,50 @@ nGS-Fundstelle
 2014-061
 2014-061
 2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
+
+55
 
 213.1
 Erlassdatum Vollzugsbeginn Bestimmung
 19.11.2013
 01.01.2015
+Art. 34bis
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Art. 34bis, Abs. 1
+Art. 34bis, Abs. 2
+Art. 34bis, Abs. 2, a)
+Art. 34bis, Abs. 2, b)
+Art. 34bis, Abs. 2, c)
+Art. 35
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Art. 35, Abs. 1
+Art. 35, Abs. 2
+Art. 35, Abs. 3
 Art. 35bis
+
 19.11.2013
 19.11.2013
 19.11.2013
@@ -6212,43 +6266,19 @@ Art. 37bis
 Art. 37ter
 Art. 38
 
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Art. 38, Abs. 1
-Art. 38, Abs. 2
-Art. 38, Abs. 2, a)
-Art. 38, Abs. 2, b)
-Art. 39
-
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Art. 39, Abs. 1
-Art. 39, Abs. 2
-Art. 39bis
-Art. 39ter
-Art. 40
+56
 
 Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
@@ -6275,16 +6305,6 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 Artikeltitel geändert
@@ -6330,8 +6350,6 @@ nGS-Fundstelle
 2014-061
 2014-061
 
-55
-
 213.1
 Erlassdatum
 19.11.2013
@@ -6348,6 +6366,42 @@ Vollzugsbeginn
 01.01.2015
 
 Bestimmung
+Art. 38, Abs. 1
+Art. 38, Abs. 2
+Art. 38, Abs. 2, a)
+Art. 38, Abs. 2, b)
+Art. 39
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Art. 39, Abs. 1
+Art. 39, Abs. 2
+Art. 39bis
+Art. 39ter
+Art. 40
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
 Art. 40, Abs. 1
 Art. 40bis
 Art. 40ter
@@ -6431,16 +6485,100 @@ Art. 60
 
 18.11.2014
 18.11.2014
-18.11.2014
 
-01.08.2015
 01.08.2015
 01.08.2015
 
 Art. 60, Abs. 1
 Art. 60, Abs. 2
-Art. 61
 
+Änderungstyp
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Artikeltitel geändert
+aufgehoben
+geändert
+
+nGS-Fundstelle
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2015-076
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+
+57
+
+213.1
+Erlassdatum Vollzugsbeginn Bestimmung
+18.11.2014
+01.08.2015
+Art. 61
 18.11.2014
 18.11.2014
 18.11.2014
@@ -6471,91 +6609,12 @@ Art. 64, Abs. 1
 Art. 64, Abs. 2
 Art. 67bis
 
-56
-
-Änderungstyp
-geändert
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-Artikeltitel geändert
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Artikeltitel geändert
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-aufgehoben
-Artikeltitel geändert
-
-nGS-Fundstelle
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2015-076
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-2015-057
-
-213.1
-Erlassdatum Vollzugsbeginn Bestimmung
 18.11.2014
+
 01.08.2015
+
 Art. 68
+
 18.11.2014
 
 01.08.2015
@@ -6635,17 +6694,6 @@ Art. 30
 15.08.2017
 30.01.2018
 30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-13.06.2018
-13.06.2018
-13.06.2018
-13.06.2018
-13.06.2018
 
 01.08.2017
 01.08.2017
@@ -6654,17 +6702,6 @@ Art. 30
 01.08.2017
 01.08.2018
 01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
 
 Art. 30, Abs. 1
 Art. 30, Abs. 2
@@ -6673,20 +6710,20 @@ Art. 30, Abs. 2, b)
 Art. 30, Abs. 3
 Art. 49bis
 Art. 54bis
-Art. 92, Abs. 1
-Art. 96bis, Abs. 1
-Art. 96bis, Abs. 1, b)
-Art. 96bis, Abs. 1, c)
-Art. 97, Abs. 1
-Art. 131, Abs. 1
-Art. 5
-Art. 9, Abs. 2
-Art. 29, Abs. 1
-Art. 29, Abs. 2
-Art. 29, Abs. 3
+
+58
 
 Änderungstyp
 Artikeltitel geändert
+geändert
+geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+Artikeltitel geändert
 Artikeltitel geändert
 eingefügt
 aufgehoben
@@ -6715,20 +6752,18 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
 eingefügt
 
 nGS-Fundstelle
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
 2015-057
 2015-057
 2015-057
@@ -6759,22 +6794,20 @@ nGS-Fundstelle
 2017-056
 2018-044
 2018-044
-2018-044
-2018-044
-2018-044
-2018-044
-2018-044
-2018-044
-2019-044
-2019-044
-2019-044
-2019-044
-2019-044
-
-57
 
 213.1
 Erlassdatum
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
 13.06.2018
 13.06.2018
 13.06.2018
@@ -6788,6 +6821,17 @@ Erlassdatum
 14.08.2018
 
 Vollzugsbeginn
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -6801,6 +6845,17 @@ Vollzugsbeginn
 01.06.2020
 
 Bestimmung
+Art. 92, Abs. 1
+Art. 96bis, Abs. 1
+Art. 96bis, Abs. 1, b)
+Art. 96bis, Abs. 1, c)
+Art. 97, Abs. 1
+Art. 131, Abs. 1
+Art. 5
+Art. 9, Abs. 2
+Art. 29, Abs. 1
+Art. 29, Abs. 2
+Art. 29, Abs. 3
 Art. 29, Abs. 4
 Art. 29, Abs. 5
 Art. 146
@@ -6834,9 +6889,6 @@ Art. 10
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
 
 01.06.2020
 01.06.2020
@@ -6846,9 +6898,6 @@ Art. 10
 01.06.2020
 01.06.2020
 01.01.2019
-01.06.2020
-01.06.2020
-01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
@@ -6884,37 +6933,19 @@ Art. 19bis, Abs. 2
 Art. 20, Abs. 1
 Art. 20, Abs. 1, a)
 Art. 20bis, Abs. 1
-Art. 21, Abs. 1
-Art. 22, Abs. 1
-Art. 23
-
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-
-Art. 23, Abs. 1
-Art. 23, Abs. 2
-Art. 24, Abs. 1
-Art. 24, Abs. 2
-Art. 25, Abs. 1
-Art. 26, Abs. 1
-Art. 28, Abs. 2
-
-58
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -6940,16 +6971,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -6959,6 +6980,17 @@ geändert
 geändert
 
 nGS-Fundstelle
+2018-044
+2018-044
+2018-044
+2018-044
+2018-044
+2018-044
+2019-044
+2019-044
+2019-044
+2019-044
+2019-044
 2019-044
 2019-044
 2019-044
@@ -6991,33 +7023,11 @@ nGS-Fundstelle
 2019-045
 2019-045
 2019-045
-2019-045
-2019-045
-2019-045
-2019-045
-2019-045
-2019-045
-2019-045
-2019-045
-2019-045
-2019-045
+
+59
 
 213.1
 Erlassdatum
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
 14.08.2018
 14.08.2018
 14.08.2018
@@ -7026,6 +7036,47 @@ Vollzugsbeginn
 01.06.2020
 01.06.2020
 01.06.2020
+
+Bestimmung
+Art. 21, Abs. 1
+Art. 22, Abs. 1
+Art. 23
+
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
@@ -7041,7 +7092,13 @@ Vollzugsbeginn
 01.06.2020
 01.06.2020
 
-Bestimmung
+Art. 23, Abs. 1
+Art. 23, Abs. 2
+Art. 24, Abs. 1
+Art. 24, Abs. 2
+Art. 25, Abs. 1
+Art. 26, Abs. 1
+Art. 28, Abs. 2
 Art. 29, Abs. 1
 Art. 29, Abs. 5
 Art. 30, Abs. 1
@@ -7075,29 +7132,7 @@ Art. 38
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
 
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
@@ -7129,19 +7164,20 @@ Art. 49, Abs. 1
 Art. 53, Abs. 1
 Art. 53, Abs. 2
 Art. 53, Abs. 3
-Art. 53bis, Abs. 1
-Art. 53bis, Abs. 2, 2.
-Art. 54bis, Abs. 2
-Art. 54bis, Abs. 3
-Art. 55, Abs. 2
-Art. 55bis, Abs. 1
-Art. 55ter, Abs. 1
-Art. 55ter, Abs. 2
-Art. 60, Abs. 2
-Art. 61, Abs. 1
-Art. 61, Abs. 3
+
+60
 
 Änderungstyp
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -7159,17 +7195,6 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -7229,12 +7254,20 @@ nGS-Fundstelle
 2019-045
 2019-045
 2019-045
-2019-045
-
-59
 
 213.1
 Erlassdatum
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
 14.08.2018
 14.08.2018
 14.08.2018
@@ -7245,8 +7278,30 @@ Vollzugsbeginn
 01.06.2020
 01.06.2020
 01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
+Art. 53bis, Abs. 1
+Art. 53bis, Abs. 2, 2.
+Art. 54bis, Abs. 2
+Art. 54bis, Abs. 3
+Art. 55, Abs. 2
+Art. 55bis, Abs. 1
+Art. 55ter, Abs. 1
+Art. 55ter, Abs. 2
+Art. 60, Abs. 2
+Art. 61, Abs. 1
+Art. 61, Abs. 3
 Art. 62bis, Abs. 2
 Art. 63, Abs. 2
 Art. 64, Abs. 1
@@ -7330,29 +7385,7 @@ Art. 91
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
 
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
-01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
@@ -7360,37 +7393,11 @@ Art. 91
 Art. 91, Abs. 1
 Art. 91, Abs. 3
 Art. 91quinquies, Abs. 1
-Art. 91quinquies, Abs. 2
-Art. 91quinquies, Abs. 3
-Art. 94, Abs. 1
-Art. 95, Abs. 2
-Art. 97, Abs. 1
-Art. 97, Abs. 2
-Art. 98, Abs. 2
-Art. 98, Abs. 3
-Gliederungstitel 7.2.
-Art. 100, Abs. 1
-Art. 100, Abs. 2
-
-60
 
 Änderungstyp
 geändert
 geändert
 geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -7413,10 +7420,23 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 geändert
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2019-045
@@ -7462,8 +7482,21 @@ nGS-Fundstelle
 2019-045
 2019-045
 
+61
+
 213.1
 Erlassdatum
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
 14.08.2018
 14.08.2018
 14.08.2018
@@ -7526,8 +7559,30 @@ Vollzugsbeginn
 01.06.2020
 01.06.2020
 01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
+Art. 91quinquies, Abs. 2
+Art. 91quinquies, Abs. 3
+Art. 94, Abs. 1
+Art. 95, Abs. 2
+Art. 97, Abs. 1
+Art. 97, Abs. 2
+Art. 98, Abs. 2
+Art. 98, Abs. 3
+Gliederungstitel 7.2.
+Art. 100, Abs. 1
+Art. 100, Abs. 2
 Art. 100, Abs. 2bis
 Art. 100, Abs. 3
 Art. 100, Abs. 4
@@ -7561,86 +7616,57 @@ Art. 130
 
 14.08.2018
 14.08.2018
-14.08.2018
-14.08.2018
 
-01.06.2020
-01.06.2020
 01.06.2020
 01.06.2020
 
 Art. 130, Abs. 1
 Art. 130, Abs. 1, d)
-Art. 131, Abs. 1
-Art. 140
 
-14.08.2018
-14.08.2018
-29.01.2019
-
-01.06.2020
-01.06.2020
-01.04.2019
-
-Art. 141, Abs. 1
-Art. 144, Abs. 1
-Art. 53ter
-
-29.01.2019
-29.01.2019
-04.08.2020
-04.08.2020
-
-01.04.2019
-01.04.2019
-01.08.2021
-01.08.2021
-
-Art. 53ter, Abs. 1
-Art. 53ter, Abs. 2
-Art. 1, Abs. 2
-Art. 17, Abs. 3
+62
 
 Änderungstyp
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-Artikeltitel geändert
 geändert
 aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
 geändert
 geändert
 
@@ -7681,19 +7707,52 @@ nGS-Fundstelle
 2019-045
 2019-045
 2019-045
-2019-024
-2019-024
-2019-024
-2020-095
-2020-095
-
-61
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
 
 213.1
 Erlassdatum Vollzugsbeginn Bestimmung
+14.08.2018
+01.06.2020
+Art. 131, Abs. 1
+14.08.2018
+01.06.2020
+Art. 140
+14.08.2018
+14.08.2018
+29.01.2019
+
+01.06.2020
+01.06.2020
+01.04.2019
+
+Art. 141, Abs. 1
+Art. 144, Abs. 1
+Art. 53ter
+
+29.01.2019
+29.01.2019
 04.08.2020
+04.08.2020
+04.08.2020
+
+01.04.2019
+01.04.2019
 01.08.2021
+01.08.2021
+01.08.2021
+
+Art. 53ter, Abs. 1
+Art. 53ter, Abs. 2
+Art. 1, Abs. 2
+Art. 17, Abs. 3
 Art. 22
+
 04.08.2020
 04.08.2020
 04.08.2020
@@ -7717,11 +7776,12 @@ Art. 22
 04.08.2020
 04.08.2020
 03.08.2021
+24.01.2023
+24.01.2023
+08.08.2023
 
-62
-
-01.08.2021
 01.01.2021
+01.08.2021
 01.01.2021
 01.01.2021
 01.08.2021
@@ -7743,6 +7803,9 @@ Art. 22
 01.08.2021
 01.08.2021
 03.08.2021
+01.03.2023
+01.03.2023
+01.01.2023
 
 Art. 22, Abs. 1
 Art. 22, Abs. 1
@@ -7767,8 +7830,38 @@ Art. 115, Abs. 1
 Art. 120, Abs. 2
 Art. 124, Abs. 1
 Art. 35bis, Abs. 3
+Art. 78bis, Abs. 3
+Art. 110bis, Abs. 2bis
+Art. 21
+
+08.08.2023
+08.08.2023
+08.08.2023
+
+01.01.2023
+01.01.2023
+01.01.2023
+
+Art. 21, Abs. 1
+Art. 21, Abs. 2
+Art. 22
+
+08.08.2023
+
+01.01.2023
+
+Art. 22, Abs. 1
 
 Änderungstyp
+geändert
+Artikeltitel geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -7793,11 +7886,27 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
 
 nGS-Fundstelle
+2019-045
+2019-045
+2019-045
+2019-045
+2019-024
+2019-024
+2019-024
+2020-095
 2020-095
 2020-095
 2020-094
+2020-095
 2020-094
 2020-094
 2020-095
@@ -7819,3 +7928,53 @@ nGS-Fundstelle
 2020-095
 2020-095
 2021-070
+2023-006
+2023-007
+2023-051
+2023-051
+2023-051
+2023-051
+2023-051
+
+63
+
+213.1
+Erlassdatum
+08.08.2023
+08.08.2023
+08.08.2023
+
+Vollzugsbeginn
+01.01.2023
+01.01.2023
+01.01.2023
+
+Bestimmung
+Art. 22, Abs. 2
+Art. 22, Abs. 3
+Art. 23
+
+08.08.2023
+08.08.2023
+
+01.01.2023
+01.01.2023
+
+Art. 23, Abs. 1
+Art. 23bis
+
+64
+
+Änderungstyp
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+2023-051
+2023-051
+2023-051
+2023-051
+2023-051
