@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/5117/show_as_json"
+version: "2023-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/5853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 1. Januar 2021)
+Vom 21. September 2011 (Stand 1. März 2023)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -330,6 +330,8 @@ beschliesst:
 <sup>4</sup> Von der Schweigepflicht gegenüber den zuständigen Behörden, einer Inkassostelle und einer allfälligen Rechtsvertretung ist im Rahmen der erforderlichen Angaben befreit, wer zur Durchsetzung oder Abwehr von Forderungen den Rechtsweg beschreiten muss.
 
 <sup>5</sup> Schweigeverpflichtete sind gegenüber den zuständigen Behörden von der Schweigepflicht befreit, wenn begründete Zweifel an der Urteilsfähigkeit einer Patientin oder eines Patienten bestehen, medizinische Massnahmen dringend erforderlich sind und die Zustimmung einer vertretungsberechtigten Person nicht erlangt werden kann. \*
+
+<sup>6</sup> Fachpersonen im Gesundheitswesen sowie deren Hilfspersonen haben gegenüber der für das Bedrohungsmanagement zuständigen Stelle ein Melderecht gemäss § 61a Abs. 1 und ein Auskunftsrecht gemäss § 61b Abs. 3 lit. m des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996, wenn eine Person konkret Gewalt androht, Gewaltbereitschaft erkennen lässt oder diese in anderer Weise in Aussicht stellt, die geeignet ist, die physische, psychische oder sexuelle Integrität Dritter ernsthaft zu gefährden. \*
 
 ## V.7. Meldepflicht
 
@@ -845,6 +847,7 @@ KB 24.09.2011
 | 11.12.2019 | 01.07.2020 | § 64a | eingefügt | KB 14.12.2019 |
 | 11.12.2019 | 01.07.2020 | § 64b | eingefügt | KB 14.12.2019 |
 | 11.12.2019 | 01.03.2020 | § 69a | eingefügt | KB 14.12.2019 |
+| 19.05.2021 | 01.03.2023 | § 27 Abs. 6 | eingefügt | KB 22.05.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -883,6 +886,7 @@ KB 24.09.2011
 | § 27 Abs. 3, lit. c<sup>ter</sup>) | 11.12.2019 | 01.03.2020 | eingefügt | KB 14.12.2019 |
 | § 27 Abs. 3, lit. j<sup>bis</sup>) | 11.12.2019 | 01.03.2020 | eingefügt | KB 14.12.2019 |
 | § 27 Abs. 5 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 27 Abs. 6 | 19.05.2021 | 01.03.2023 | eingefügt | KB 22.05.2021 |
 | Titel VI.1. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 30 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 30 Abs. 1 | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
