@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "36"
 title: "Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/36/versions/3814/show_as_json"
+version: "2023-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/36/versions/4054/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10224"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Organisation, die Führung und die Kontrolle der kantona
 
 (Organisationsverordnung, OV)
 
-vom 04.07.2017 (Stand 01.09.2021)
+vom 04.07.2017 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -243,18 +243,45 @@ beschliesst:
 
 <sup>2</sup> In Beschwerdeverfahren vor Gerichten nimmt das sachlich zuständige Departement Stellung, soweit der Regierungsrat nichts anderes anordnet.
 
-# 7 Meldungen von Verwaltungsmitarbeiterinnen und ‑mitarbeitern
+# 7 Meldungen von kantonalen Angestellten \*
 
 ###### § 22
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Verwaltung können Meldung gemäss § 46a Absatz 1 des Personalgesetzes[^7] erstatten:
+<sup>1</sup> Die kantonalen Angestellten können Meldung gemäss § 46a Absatz 1 des Personalgesetzes[^7] erstatten: \*
 
 - a. ihren Vorgesetzten,
-- b. dem Aufsichtsorgan über das Organ, dem der Mitarbeiter oder die Mitarbeiterin angehört.
+- b. \* dem Aufsichtsorgan über das Organ, dem der Mitarbeiter oder die Mitarbeiterin angehört,
+- c. \* der Anlaufstelle in Verwaltungsangelegenheiten für kantonale Angestellte.
 
-<sup>2</sup> Der oder die Vorgesetzte oder das Aufsichtsorgan nimmt die Meldung zur Prüfung entgegen.
+<sup>2</sup> Der oder die Vorgesetzte, das Aufsichtsorgan oder die Anlaufstelle nimmt die Meldung zur Prüfung entgegen. Für Meldungen bedarf es keiner Entbindung von der Geheimhaltungspflicht. \*
 
 <sup>3</sup> Wer Meldung erstattet, darf weder direkt noch indirekt benachteiligt werden.
+
+# 7a Anlaufstelle in Verwaltungsangelegenheiten für kantonale Angestellte \*
+
+###### § 22a \* Anlaufstelle
+
+<sup>1</sup> Der Regierungsrat ernennt als Anlaufstelle in Verwaltungsangelegenheiten für kantonale Angestellte eine verwaltungsexterne Fachperson als Beauftragten oder Beauftragte.
+
+<sup>2</sup> Der oder die Beauftragte übt die Funktion auf der Grundlage einer öffentlich-rechtlichen Vereinbarung fachlich selbständig und unabhängig aus. Die Staatskanzlei regelt die Einzelheiten.
+
+<sup>3</sup> Der oder die Beauftragte darf in keinem öffentlich-rechtlichen Arbeitsverhältnis mit dem Kanton Luzern stehen und keine leitende Funktion in einer politischen Partei oder bei einem Interessenverband ausüben.
+
+<sup>4</sup> Er oder sie erstattet dem Regierungsrat jährlich Bericht.
+
+###### § 22b \* Meldungen
+
+<sup>1</sup> Dem oder der Beauftragten können von kantonalen Angestellten Missstände, wie Verstösse gegen Gesetze oder Verordnungen, oder andere Unregelmässigkeiten sowie Mängel und Risiken in der Tätigkeit der Departemente, der Staatskanzlei und der Dienststellen gemeldet werden. Meldungen aus der Bevölkerung nimmt der oder die Beauftragte nicht entgegen.
+
+<sup>2</sup> Die Meldungen können mündlich oder schriftlich erstattet werden.
+
+<sup>3</sup> Der oder die Beauftragte behandelt die eingehenden Meldungen und die Daten der meldenden Personen vertraulich und ist zu Verschwiegenheit im Sinn von § 52 des Personalgesetzes[^8] verpflichtet. Insbesondere gibt er oder sie die Namen der meldenden Personen ohne deren Einverständnis nicht bekannt und stellt sicher, dass keine Rückschlüsse auf diese möglich sind.
+
+<sup>4</sup> Der oder die Beauftragte kann der meldenden Person zum weiteren Vorgehen Rat erteilen und den gemeldeten Sachverhalt im Hinblick auf Rechtmässigkeit und Angemessenheit sowie auf Befolgung der übrigen Grundsätze gemäss den §§ 21, 21a und 21b des Organisationsgesetzes[^9] abklären. Ein Anspruch auf Abklärung besteht nicht.
+
+<sup>5</sup> Der oder die Beauftragte kann den Departementen, der Staatskanzlei und den Dienststellen Anregungen geben und, sofern er oder sie eine Massnahme als notwendig erachtet, eine schriftliche Empfehlung abgeben. Das Departement, die Staatskanzlei oder die Dienststelle hat die Anregungen und Empfehlungen zu prüfen und den oder die Beauftragte in der Regel innert Monatsfrist über deren Behandlung zu informieren.
+
+<sup>6</sup> Der oder die Beauftragte kann der meldenden Person Auskunft über die Behandlung ihrer Meldung geben.
 
 # 8 Liste der geplanten Verordnungsänderungen
 
@@ -276,6 +303,14 @@ G 2017-086
 | § 13a | 23.08.2021 | 01.09.2021 | eingefügt | G 2021-056 |
 | § 13b | 23.08.2021 | 01.09.2021 | eingefügt | G 2021-056 |
 | § 13c | 23.08.2021 | 01.09.2021 | eingefügt | G 2021-056 |
+| Titel 7 | 07.02.2023 | 01.03.2023 | geändert | G 2023-020 |
+| § 22 Abs. 1 | 07.02.2023 | 01.03.2023 | geändert | G 2023-020 |
+| § 22 Abs. 1, b. | 07.02.2023 | 01.03.2023 | geändert | G 2023-020 |
+| § 22 Abs. 1, c. | 07.02.2023 | 01.03.2023 | eingefügt | G 2023-020 |
+| § 22 Abs. 2 | 07.02.2023 | 01.03.2023 | geändert | G 2023-020 |
+| Titel 7a | 07.02.2023 | 01.03.2023 | eingefügt | G 2023-020 |
+| § 22a | 07.02.2023 | 01.03.2023 | eingefügt | G 2023-020 |
+| § 22b | 07.02.2023 | 01.03.2023 | eingefügt | G 2023-020 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -289,6 +324,14 @@ G 2017-086
 | 23.08.2021 | 01.09.2021 | § 13a | eingefügt | G 2021-056 |
 | 23.08.2021 | 01.09.2021 | § 13b | eingefügt | G 2021-056 |
 | 23.08.2021 | 01.09.2021 | § 13c | eingefügt | G 2021-056 |
+| 07.02.2023 | 01.03.2023 | Titel 7 | geändert | G 2023-020 |
+| 07.02.2023 | 01.03.2023 | § 22 Abs. 1 | geändert | G 2023-020 |
+| 07.02.2023 | 01.03.2023 | § 22 Abs. 1, b. | geändert | G 2023-020 |
+| 07.02.2023 | 01.03.2023 | § 22 Abs. 1, c. | eingefügt | G 2023-020 |
+| 07.02.2023 | 01.03.2023 | § 22 Abs. 2 | geändert | G 2023-020 |
+| 07.02.2023 | 01.03.2023 | Titel 7a | eingefügt | G 2023-020 |
+| 07.02.2023 | 01.03.2023 | § 22a | eingefügt | G 2023-020 |
+| 07.02.2023 | 01.03.2023 | § 22b | eingefügt | G 2023-020 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 37
@@ -297,3 +340,5 @@ G 2017-086
 [^5]: SRL Nr. 20
 [^6]: SRL Nr. 37a
 [^7]: SRL Nr. 51
+[^8]: SRL Nr. 51
+[^9]: SRL Nr. 20
