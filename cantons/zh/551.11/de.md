@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/551.11-115.html"
+version: "2023-03-01"
+source: "https://zh.odat.ch/cc/551.11-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -77,7 +77,7 @@ Die Kantonspolizei zieht zur Erfüllung folgender Aufgaben Hilfskräfte bei:
 
 <sup>1</sup> Als Aspirantin oder Aspirant für das Polizeikorps kann aufgenommen werden, wer[^6]
 
-- 1. bei Bewerbungseingang das 20. Altersjahr zurückgelegt und das 35. Altersjahr noch nicht vollendet hat,
+- 1. [^11] bei Bewerbungseingang das 20. Altersjahr zurückgelegt und das 40. Altersjahr noch nicht vollendet hat,
 - 2. das schweizerische Bürgerrecht und einen guten Leumund besitzt,
 - 3. eine Berufslehre mit eidgenössischem Fähigkeitsausweis oder eine gleichwertige Ausbildung erfolgreich abgeschlossen hat,
 - 4. die charakterlichen, geistigen und körperlichen Voraussetzungen für den Dienst im Polizeikorps erfüllt.
@@ -88,11 +88,11 @@ Die Kantonspolizei zieht zur Erfüllung folgender Aufgaben Hilfskräfte bei:
 
 Die Anstellung als Aspirantin oder Aspirant erfolgt durch das Polizeikommando.
 
-###### § 10[^11] Ausbildung
+###### § 10[^12] Ausbildung
 
 Die Aspirantinnen und Aspiranten für das Polizeikorps absolvieren die Zürcher Polizeischule ZHPS (Polizeischule).
 
-###### § 11[^11] Aufnahme in das Polizeikorps
+###### § 11[^12] Aufnahme in das Polizeikorps
 
 Wer die Polizeischule und die eidgenössische Berufsprüfung als Polizistin oder Polizist erfolgreich absolviert hat, wird durch Verfügung des Polizeikommandos unter Vorbehalt der Leistung des Gelübdes als Polizistin oder Polizist in das Polizeikorps aufgenommen.
 
@@ -118,7 +118,7 @@ Der Regierungsrat legt den Einreihungsplan für die Angehörigen des Polizeikorp
 
 Bei der Schaffung neuer und bei wesentlicher Änderung des Aufgabeninhalts bestehender Funktionen ist der Stellenwert nach den im Rahmen des Projekts «Stellenbewertung Kantonspolizei» gültigen Grundsätzen und Richtlinien zu ermitteln.
 
-###### § 16[^12] Beförderung
+###### § 16[^13] Beförderung
 
 Als Beförderung gilt die Verleihung eines höheren Dienstgrades.
 
@@ -163,13 +163,13 @@ Das Polizeikommando setzt die Schichtung der Arbeitszeit fest.
 
 Den Angehörigen der Kantonspolizei wird die nötige Dienstkleidung auf Staatskosten abgegeben. Die Abgabe der Waffen und der übrigen Ausrüstung erfolgt leihweise.
 
-###### § 24a[^13] Namensschilder
+###### § 24a[^14] Namensschilder
 
 Die Angehörigen der Kantonspolizei in Uniform tragen auf den dafür vorgesehenen Kleidungsstücken Namensschilder. Davon ausgenommen sind Einsätze im unfriedlichen Ordnungsdienst und Einsätze von Interventionseinheiten. Die Kommandantin oder der Kommandant kann weitere Ausnahmen festlegen.
 
 ###### § 25 Dienstreglement
 
-Der Regierungsrat erlässt ein Dienstreglement über die Grundsätze der Polizeiorganisation und der Ausübung des Polizeidienstes[^14].
+Der Regierungsrat erlässt ein Dienstreglement über die Grundsätze der Polizeiorganisation und der Ausübung des Polizeidienstes[^15].
 
 # III. Schlussbestimmungen
 
@@ -183,7 +183,7 @@ Soweit diese Verordnung keine Vorschriften enthält, ist das allgemeine Personal
 
 ###### § 28 Inkrafttreten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung tritt, vorbehältlich der Genehmigung durch den Kantonsrat[^15], auf den 1. Juli 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt, vorbehältlich der Genehmigung durch den Kantonsrat[^16], auf den 1. Juli 1999 in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz betreffend das Kantonspolizeikorps vom 8. Mai 1974 aufgehoben.
 
@@ -207,8 +207,9 @@ Soweit diese Verordnung keine Vorschriften enthält, ist das allgemeine Personal
 [^8]: Eingefügt durch RRB vom 27. Oktober 2021 (OS 76, 605; ABl 2021-11-05). In Kraft seit 1. Januar 2022.
 [^9]: SR 142.20.
 [^10]: SR 748.01.
-[^11]: Fassung gemäss RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842). In Kraft seit 1. April 2012.
-[^12]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 133; ABl 2010, 3075). In Kraft seit 1. März 2011.
-[^13]: Eingefügt durch RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842). In Kraft seit 1. April 2012.
-[^14]: LS 551.111.
-[^15]: Vom Kantonsrat am 8. November 1999 genehmigt.
+[^11]: Fassung gemäss RRB vom 14. Dezember 2022 (OS 78, 78; ABl 2021-11-05). In Kraft seit 1. März 2023.
+[^12]: Fassung gemäss RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842). In Kraft seit 1. April 2012.
+[^13]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 133; ABl 2010, 3075). In Kraft seit 1. März 2011.
+[^14]: Eingefügt durch RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842). In Kraft seit 1. April 2012.
+[^15]: LS 551.111.
+[^16]: Vom Kantonsrat am 8. November 1999 genehmigt.
