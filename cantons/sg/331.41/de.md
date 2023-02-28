@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224467/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/230012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 20. Juni 2017 (Stand 1. Januar 2023)
+vom 20. Juni 2017 (Stand 1. März 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -64,9 +64,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -100,6 +102,7 @@ Vollzugsbeginn
 2021-076
 2022-027
 2022-058
+2023-018
 2019-023
 2021-023
 
@@ -110,6 +113,7 @@ Vollzugsbeginn
 07.09.2021
 22.03.2022
 15.11.2022
+28.02.2023
 18.12.2018
 15.12.2020
 
@@ -120,6 +124,7 @@ Vollzugsbeginn
 01.01.2022
 01.04.2022
 01.01.2023
+01.03.2023
 01.01.2019
 01.01.2021
 
@@ -170,14 +175,17 @@ Anhang 2
 07.09.2021
 22.03.2022
 15.11.2022
+28.02.2023
 
 01.01.2022
 01.01.2022
 01.04.2022
 01.01.2023
+01.03.2023
 
 Anhang 1
 Anhang 2
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -197,6 +205,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
@@ -212,10 +221,11 @@ nGS-Fundstelle
 2021-076
 2022-027
 2022-058
+2023-018
 
 1
 
-Geändert durch IX. Nachtrag vom 15. November 2022, nGS 2022-058.
+Geändert durch X. Nachtrag vom 28. Februar 2023, nGS 2023-018.
 
 Hals-NasenOhren
 
@@ -1373,114 +1383,139 @@ Leistungsbereich
 Hôpitaux Universitaires
 de Genève
 
-331.41
-
-e)
-
-Kantonsspital Graubünden
-
-e)
-
-s)
-
-Hôpitaux Universitaires
-de Genève
-
-Inselspital
-Klinik Lengg
-
-d)
-
-Universitätskinderspital
-Zürich
-
-d)
-
-Klinik Hirslanden Zürich p)
-
-s)
-
-Universitätsspital Zürich
-Hirslanden Klinik am
-Rosenberg
-Berit Klinik Wattwil
-Geburtshaus St.Gallen GmbH
-Rosenklinik
-Thurklinik
-x)
-
-a)
-
-Spital Walenstadt
-Hirslanden Klinik
-Stephanshorn
-Geriatrische Klinik h)
-Ostschweizer Kinderspital
-Spitalregion Fürstenland
-Toggenburg
-Spital Linth
-Spitalregion Rheintal
-Werdenberg Sarganserland
-
 Akutgeriatrie Kompetenzzentrum
 
 Palliative Care Kompetenzzentrum
 
 Sonderisolierstation
 
-GER
-
 ISO
 
-Kinderchirurgie
 KINC
+
+GER
+
+Kinderchirurgie
+
+KINM
 
 PAL
 
 Kindermedizin
-KINM
+
+BES
 
 Basis-Kinderchirurgie/-medizin
 
 Bewachungsstation
-BES
 
-KINBM
-Querschnittsbereiche
-
-Ausgedehnte Verbrennungen (IVHSM)
 UNF2
 
-Unfallchirurgie (Polytrauma)
+x)
+
+Universitätsspital Zürich
+s)
+
+d)
+
+d)
+
+Universitätskinderspital
+Zürich
+
+KINBM
+
+Ausgedehnte Verbrennungen (IVHSM)
+
+UNF1.1
+
+a)
+
+e)
+
+e)
+
+Kantonsspital Graubünden
+
+Querschnittsbereiche
+
+y)
 
 Spezialisierte Unfallchirurgie (Schädel-HirnTrauma)
 
+f)
+
+y)
+
+Unfallchirurgie (Polytrauma)
+
 Nuklearmedizin
+
 NUK1
 
 UNF1
 
-UNF1.1
+Kantonsspital St.Gallen
+
 Schwere
 Verletzungen
 
 Radio-Onkologie
+
 RAO1
-(Radio-)
-Onkologie
 
 Bezeichnung
 
 Onkologie
 
 Kürzel
-Leistungsbereich
 
 ONK1
 
-f)
+Spital Walenstadt
 
-Kantonsspital St.Gallen
+(Radio-)
+Onkologie
+
+Leistungsbereich
+
+Hôpitaux Universitaires
+de Genève
+s)
+
+331.41
+
+Inselspital
+
+Klinik Lengg
+
+Klinik Hirslanden Zürich p)
+
+Hirslanden Klinik am
+Rosenberg
+
+Berit Klinik Wattwil
+
+Geburtshaus St.Gallen GmbH
+
+Rosenklinik
+
+Thurklinik
+
+Hirslanden Klinik
+Stephanshorn
+
+Geriatrische Klinik h)
+
+Ostschweizer Kinderspital
+
+Spitalregion Fürstenland
+Toggenburg
+
+Spital Linth
+
+Spitalregion Rheintal
+Werdenberg Sarganserland
 
 331.41
 Die kantonale Spitalliste steht im Bereich der hochspezialisierten Medizin unter dem Vorbehalt abweichender vollstreckbarer Zuteilungsentscheide durch die Interkantonale Vereinbarung über die hochspezialisierte Medizin (sGS 326.311; abgekürzt IVHSM). Für die
@@ -1526,6 +1561,9 @@ w)
 Beschränkt auf Frauen und Neugeborene aus dem Wahlkreis Sarganserland
 x)
 Beschränkt auf die Behandlung von Kindern und Jugendlichen ab 8 Jahren
+y)
+Einschliesslich Behandlung von Schwerverletzten mit einem Schweregrad ≥ 20 Punkte des Injury Severity Score (ISS)
+oder mit Schädel-Hirn-Trauma mit einem Abbreviated Injury Score (AIS) ≥ 3 (IVHSM)
 
 331.41
 Spitalstandorte der innerkantonalen Leistungserbringer
