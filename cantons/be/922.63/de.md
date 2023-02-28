@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.63"
 title: "Verordnung über den Wildtierschutz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/202010/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19570"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Wildtierschutz (WTSchV)
-vom 26.02.2003 (Stand 01.08.2020)
+vom 26.02.2003 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 2 und Artikel 34 des Gesetzes vom 25. März
@@ -36,10 +36,9 @@ zu bewahren.
 Das Jagdinspektorat informiert die Bevölkerung über die Lebensweise der
 Wildtiere, ihre Bedürfnisse und ihre Ansprüche an die Umwelt sowie über die
 Auswirkungen von störenden Einflüssen.
-3
-
 Es nimmt als kantonale Fachstelle im Rahmen von Bewilligungs- und Mitberichtsverfahren zu Vorhaben Stellung, welche die Wildtiere betreffen, und berät
 Behörden und Private.
+3
 
 1.2 Wildschutzgebiete
 Art. 2
@@ -47,19 +46,18 @@ Begriff und Errichtung
 1
 Wildschutzgebiete sind ausreichend bemessene Lebensräume von besonderer wildtierökologischer Bedeutung zum Schutz der Wildtiere vor Störung.
 
-1)
-
 BSG 922.11
 * Änderungstabellen am Schluss des Erlasses
 03-30
+1)
 
 922.63
 
 2
 
+Unter den Begriff Wildschutzgebiet von entsprechender Bedeutung fallen unter Vorbehalt besonderer Bestimmungen
 2
 
-Unter den Begriff Wildschutzgebiet von entsprechender Bedeutung fallen unter Vorbehalt besonderer Bestimmungen
 a–b *
 …
 c * kantonale Vogelschutzgebiete,
@@ -104,10 +102,10 @@ bereits aus dem übergeordneten Recht des Bundes oder aus Schutzbeschlüssen des
 
 Jagdverbote kann nur der Kanton aussprechen. *
 
-4
-
 Die Massnahmen zum Schutz der Wildtiere vor Störung sind anzupassen,
 wenn sie infolge veränderter Verhältnisse nicht mehr sinnvoll erscheinen.
+4
+
 5
 
 Im Gelände sichtbare Vorkehrungen der Betreiberinnen und Betreiber von
@@ -133,10 +131,10 @@ Wildschäden erforderlich sind.
 2
 
 Zu Abschüssen berechtigt sind die Wildhüterinnen und Wildhüter sowie Personen mit entsprechender Spezialbewilligung.
-3
-
 Für das Tragen von Waffen in Wildschutzgebieten mit Jagdverbot für alle
 Wildtiere gelten die Vorschriften des Bundes für die eidgenössischen Jagdbanngebiete sinngemäss.
+3
+
 Art. 6
 Veranstaltungen und Anlässe
 1
@@ -169,10 +167,10 @@ Das unbeaufsichtigte Laufenlassen von Hunden ist verboten.
 
 4
 
-2
-
 Hunde dürfen abseits von Häusern, im Feld oder im Wald nur dann frei laufen
 gelassen werden, wenn
+2
+
 a
 b
 
@@ -200,10 +198,10 @@ müssen.
 2
 Die Bewilligung kann verweigert werden, wenn Pflanzen beeinträchtigt oder
 Wildtiere erheblich gestört werden oder das Gebiet durch andere Veranstaltungen bereits stark beansprucht ist.
-3
-
 Während der Brut- und Aufzuchtzeit sind Veranstaltungen ohne Bewilligung
 gestattet, wenn sie im Siedlungsraum oder entlang von Strassen und befahrbaren Wegen stattfinden oder wenn die Hunde an der Leine geführt werden.
+3
+
 Art. 9
 Erlegen von Hunden und verwilderten Hauskatzen
 1
@@ -216,14 +214,44 @@ beim Jagen angetroffen werden,
 trotz Verwarnung oder Anzeige der Besitzerin oder des Besitzers wiederholt abseits von Häusern und ohne Begleitperson angetroffen werden.
 2
 Der Abschuss von gestatteten Jagdhunden ist nur ausserhalb der Jagdzeit erlaubt.
-3
-
 Die Wildhüterinnen und Wildhüter sind berechtigt, verwilderte Hauskatzen im
 Walde und abseits von bewohnten Gebäuden zu erlegen.
+3
 
 5
 
 922.63
+
+1.4 Störung von Wildtieren durch Zäune und Netze *
+Art. 9a *
+Zäune und Netze
+1
+Wer Zäune verwendet, muss diese ihrem Zweck entsprechend fachgerecht
+auswählen und aufstellen sowie regelmässig kontrollieren und unterhalten.
+2
+
+Permanente feste Zäune dürfen den Wildwechsel (Austritt des Wildes) nicht
+übermässig erschweren.
+3
+
+Mobile Weidenetze dürfen nur als temporäre Zäune verwendet werden.
+
+4
+
+Sie sind bei Nichtgebrauch innert drei Wochen zu entfernen. Wird die Fläche
+während der Vegetationszeit erneut beweidet, entfällt diese Pflicht.
+Art. 9b *
+Behördliches Entfernen von Zäunen und Netzen
+1
+Das Jagdinspektorat ordnet das Entfernen an
+a
+b
+
+von Zäunen, die für Wildtiere gefährlich sind,
+von mobilen Weidenetzen, die bei Nichtgebrauch nicht fristgerecht entfernt werden.
+2
+Beschwerden gegen Verfügungen des Jagdinspektorats gemäss Absatz 1
+kommt keine aufschiebende Wirkung zu, sofern in der Verfügung nichts anderes angeordnet wird.
 
 2 Vernetzung der Lebensräume
 Art. 10
@@ -239,10 +267,13 @@ Sicherung des Zwecks von Wildquerungen
 Der Kanton oder die Gemeinden sorgen im Zugangsbereich von Bauwerken
 für die Wildquerung mit geeigneten kommunalen oder kantonalen Festlegungen dafür, dass die Funktion der Bauwerke durch spätere Bauten, Anlagen,
 Einrichtungen oder Bewirtschaftungsweisen nicht beeinträchtigt wird.
-2
-
 Als Zugangsbereich gilt auf beiden Seiten des Bauwerkes ein Halbkreis mit
 einem Radius, der mindestens der vierfachen Breite der Wildquerung entspricht und in keinem Fall kleiner ist als 100 Meter.
+2
+
+922.63
+
+6
 
 3 Wildtierhaltungen
 Art. 12
@@ -262,10 +293,6 @@ einzureichen. *
 Muss ein Anlass oder eine Veranstaltung, die Wald betrifft, auch vom Forstdienst bewilligt werden, koordiniert das Amt für Landwirtschaft und Natur die
 Verfahren und fällt einen Gesamtentscheid. *
 
-922.63
-
-6
-
 5 Übergangs- und Schlussbestimmungen
 Art. 14
 Übergangsbestimmung
@@ -273,9 +300,9 @@ Art. 14
 Das Amt für Landwirtschaft und Natur kann Wildschutzgebiete bezeichnen, in
 denen Veranstaltungen und Anlässe gemäss Artikel 6 bis auf weiteres ohne
 Bewilligung zulässig sind. *
+Spätestens bei der nächsten Revision der Schutzbestimmungen eines Gebietes ist über die Aufhebung der Bewilligungspflicht definitiv zu entscheiden.
 2
 
-Spätestens bei der nächsten Revision der Schutzbestimmungen eines Gebietes ist über die Aufhebung der Bewilligungspflicht definitiv zu entscheiden.
 Art. 15
 Änderung eines Erlasses
 1
@@ -291,21 +318,23 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2003 in Kraft.
 
+1)
+
+BSG 921.111
+
+7
 Bern, 26. Februar 2003
 
+922.63
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch-Balmer
 Der Staatsschreiber: Nuspliger
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 26. März 2003.
 
-1)
-
-BSG 921.111
-
-7
-
 922.63
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -336,6 +365,9 @@ Beschluss
 18.03.2020
 18.03.2020
 18.03.2020
+07.09.2022
+07.09.2022
+07.09.2022
 
 Inkrafttreten
 01.05.2003
@@ -365,6 +397,9 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.03.2023
+01.03.2023
+01.03.2023
 
 Element
 Erlass
@@ -394,6 +429,9 @@ Anhang 2
 Art. 3 Abs. 1, d
 Anhang 1
 Anhang 2
+Titel 1.4
+Art. 9a
+Art. 9b
 
 Änderung
 Erstfassung
@@ -423,6 +461,9 @@ Inhalt geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 03-30
@@ -452,10 +493,13 @@ BAG-Fundstelle
 20-037
 20-037
 20-037
+22-091
+22-091
+22-091
+
+9
 
 922.63
-
-8
 
 Änderungstabelle - nach Artikel
 Element
@@ -477,6 +521,9 @@ Art. 4 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 8 Abs. 1
+Titel 1.4
+Art. 9a
+Art. 9b
 Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 14 Abs. 1
@@ -506,6 +553,9 @@ Beschluss
 22.10.2003
 22.11.2017
 22.10.2003
+07.09.2022
+07.09.2022
+07.09.2022
 22.10.2003
 22.10.2003
 22.10.2003
@@ -535,6 +585,9 @@ Inkrafttreten
 01.01.2004
 01.04.2018
 01.01.2004
+01.03.2023
+01.03.2023
+01.03.2023
 01.01.2004
 01.01.2004
 01.01.2004
@@ -564,6 +617,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -593,6 +649,9 @@ BAG-Fundstelle
 03-97
 18-011
 03-97
+22-091
+22-091
+22-091
 03-97
 03-97
 03-97

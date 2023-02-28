@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.63"
 title: "Verordnung über den Wildtierschutz"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/202010/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19570"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection de la faune sauvage (OPFS)
-du 26.02.2003 (état au 01.08.2020)
+du 26.02.2003 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 21, alinéa 2 et l'article 34 de la loi du 25 mars 2002 sur la chasse et
@@ -35,11 +35,10 @@ des animaux sauvages concernés et de les protéger dûment contre les dérangem
 L'Inspection de la chasse informe la population sur le mode de vie de la faune
 sauvage, ses besoins et ses exigences en matière d'environnement ainsi que
 sur les effets des dérangements.
-3
-
 En tant que service cantonal spécialisé, elle prend position, dans le cadre de
 procédures d'autorisation et de corapport, sur des projets qui touchent la faune
 sauvage et conseille les autorités et les particuliers.
+3
 
 1.2 Zones de protection de la faune sauvage
 Art. 2
@@ -49,19 +48,18 @@ Les zones de protection de la faune sauvage sont des biotopes d'importance
 particulière sur le plan de l'écologie de la faune sauvage et suffisamment
 grands pour protéger cette dernière contre les dérangements.
 
-1)
-
 RSB 922.11
 * Tableaux des modifications à la fin du document
 03-30
+1)
 
 922.63
 
 2
 
+Entrent dans la notion des zones de protection de la faune sauvage d'importance correspondante, sous réserve de prescriptions particulières:
 2
 
-Entrent dans la notion des zones de protection de la faune sauvage d'importance correspondante, sous réserve de prescriptions particulières:
 a–b *
 …
 c * les réserves ornithologiques cantonales,
@@ -103,22 +101,22 @@ dans une zone de protection particulière sont décrites dans l'annexe 2, pour
 autant qu'elles ne découlent pas du droit fédéral ou d'arrêtés de protection du
 Conseil-exécutif.
 3
-4
 
 Le canton est seul habilité à édicter des interdictions de chasser. *
 
 Les mesures de protection de la faune sauvage contre les dérangements
 doivent être adaptées lorsqu'elles ne paraissent plus appropriées en raison
 d'un changement des conditions.
+4
 
 3
 
 922.63
 
-5
-
 Les dispositifs de protection de la faune sauvage mis en place par les exploitants et exploitantes d'installations à câble et visibles sur le terrain doivent être
 respectés. *
+5
+
 Art. 3a *
 Mesures préventives
 1
@@ -142,10 +140,10 @@ la faune sauvage.
 2
 
 Les gardes-faune et les personnes titulaires d'une autorisation spéciale correspondante sont autorisés à tirer.
-3
-
 Les prescriptions de la Confédération relatives aux aux districts francs s'appliquent par analogie au port d'armes dans des zones de protection de la faune
 sauvage caractérisées par une interdiction totale de chasser.
+3
+
 Art. 6
 Manifestations
 1
@@ -238,15 +236,53 @@ dehors de la période de chasse.
 Les gardes-faune sont autorisés à tirer des chats harets dans les forêts et à
 l'écart de maisons habitées.
 
+1.4 Dérangement de la faune sauvage par des clôtures et des filets *
+Art. 9a *
+Clôtures et filets
+1
+Quiconque utilise des clôtures doit les choisir et les poser dans les règles de
+l'art et conformément à leur affectation, ainsi que les contrôler et les remettre
+en état régulièrement.
+Les clôtures permanentes fixes ne doivent pas entraver excessivement le
+passage des animaux sauvages allant au gagnage.
+2
+
+3
+
+Les filets de pâturage mobiles ne doivent être utilisés qu'en guise de clôtures
+temporaires.
+Ils doivent être retirés dans les trois semaines s'ils ne sont plus utilisés. Cette
+obligation tombe s'il est prévu de réutiliser la surface concernée pour le pacage
+durant la période de végétation.
+4
+
+Art. 9b *
+Retrait de clôtures et de filets ordonné par les autorités
+1
+L'Inspection de la chasse ordonne le retrait
+a
+b
+
+de clôtures dangereuses pour la faune sauvage;
+de filets de pâturage mobiles non utilisés qui n'ont pas été retirés dans le
+délai prescrit.
+2
+Les recours contre les décisions de l'Inspection de la chasse édictées en vertu de l'alinéa 1 n'ont pas d'effet suspensif, sauf si ces dernières ordonnent le
+contraire.
+
 2 Mise en réseau des biotopes
 Art. 10
 Perméabilité des voies de communication
 1
 Le canton et les communes veillent à la perméabilité suffisante des voies de
 communication pour les animaux sauvages.
+Ils veillent à ce que cette perméabilité soit incluse tôt dans la phase de planification des voies de communication.
 2
 
-Ils veillent à ce que cette perméabilité soit incluse tôt dans la phase de planification des voies de communication.
+922.63
+
+6
+
 Art. 11
 Garantie de la fonction des passages à faune
 1
@@ -269,15 +305,9 @@ Art. 13
 1
 Les demandes contenant toutes les informations nécessaires doivent être envoyées à l'Office de l'agriculture et de la nature au plus tard trois mois avant la
 date d'exécution prévue. *
-
-922.63
-
-6
-
-2
-
 Lorsqu'une manifestation qui concerne la forêt doit aussi être autorisée par le
 Service forestier, l'Office de l'agriculture et de la nature coordonne les procédures et prend une décision globale. *
+2
 
 5 Dispositions transitoires et dispositions finales
 Art. 14
@@ -289,6 +319,11 @@ peuvent avoir lieu jusqu'à nouvel ordre sans autorisation. *
 2
 
 Il y aura lieu de statuer définitivement sur la suppression du régime de l'autorisation, au plus tard lors de la prochaine révision des dispositions de protection d'une zone.
+
+7
+
+922.63
+
 Art. 15
 Modification d'un acte législatif
 1
@@ -316,9 +351,9 @@ l'énergie et de la communication le 26 mars 2003.
 
 RSB 921.111
 
-7
-
 922.63
+
+8
 
 Tableau des modifications par date de décision
 Décision
@@ -349,6 +384,9 @@ Décision
 18.03.2020
 18.03.2020
 18.03.2020
+07.09.2022
+07.09.2022
+07.09.2022
 
 Entrée en vigueur
 01.05.2003
@@ -378,6 +416,9 @@ Entrée en vigueur
 01.08.2020
 01.08.2020
 01.08.2020
+01.03.2023
+01.03.2023
+01.03.2023
 
 Elément
 
@@ -412,6 +453,9 @@ Annexe 2
 Art. 3 al. 1, d
 Annexe 1
 Annexe 2
+Titre 1.4
+Art. 9a
+Art. 9b
 
 première version
 modifié
@@ -440,6 +484,9 @@ Contenu modifié
 modifié
 Contenu modifié
 Contenu modifié
+introduit
+introduit
+introduit
 
 03-30
 03-97
@@ -468,10 +515,13 @@ Contenu modifié
 20-037
 20-037
 20-037
+22-091
+22-091
+22-091
+
+9
 
 922.63
-
-8
 
 Tableau des modifications par disposition
 Elément
@@ -496,6 +546,9 @@ Art. 4 al. 1
 Art. 6 al. 1
 Art. 6 al. 1
 Art. 8 al. 1
+Titre 1.4
+Art. 9a
+Art. 9b
 Art. 13 al. 1
 Art. 13 al. 2
 Art. 14 al. 1
@@ -524,6 +577,9 @@ Annexe 2
 22.10.2003
 22.11.2017
 22.10.2003
+07.09.2022
+07.09.2022
+07.09.2022
 22.10.2003
 22.10.2003
 22.10.2003
@@ -553,6 +609,9 @@ Entrée en vigueur
 01.01.2004
 01.04.2018
 01.01.2004
+01.03.2023
+01.03.2023
+01.03.2023
 01.01.2004
 01.01.2004
 01.01.2004
@@ -585,6 +644,9 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -613,6 +675,9 @@ Contenu modifié
 03-97
 18-011
 03-97
+22-091
+22-091
+22-091
 03-97
 03-97
 03-97
