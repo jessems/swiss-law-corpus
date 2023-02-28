@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.1"
 title: "Gesetz über die Gesetzessammlung und das Amtsblatt"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/220889/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/227542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13163"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Gesetzessammlung und das Amtsblatt
 (Publikationsgesetz, kPublG)
-vom 26. Mai 2000 (Stand 1. Januar 2020)
+vom 26. Mai 2000 (Stand 1. März 2023)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 1968 1),
 beschliesst:
@@ -146,8 +146,7 @@ Art. 7
 
 Abgabe von Erlassen aus der elektronischen Gesetzesdatenbank
 
-Ein jährlich nachgeführter Ausdruck der elektronischen Gesetzesdatenbank, einschliesslich der Erlasse und Vereinbarungen, die durch Verweisung gemäss Art. 11 dieses Gesetzes veröffentlicht wurden, liegt bei der
-Staatskanzlei zur Einsicht auf. *
+Die Staatskanzlei gewährt kostenlos Einsicht in die elektronische Gesetzesdatenbank. Ein jährlicher Sicherheitsausdruck der elektronischen Gesetzesdatenbank wird im Staatsarchiv hinterlegt. *
 1
 
 Aus der elektronischen Gesetzesdatenbank können gegen Kostenersatz
@@ -164,13 +163,13 @@ Die Staatskanzlei veröffentlicht die elektronische Gesetzesdatenbank
 online im Internet. *
 3
 
-3
-
-131.1
 Die mechanische oder elektronische Übernahme von Erlassen aus der
 elektronischen Gesetzesdatenbank und deren Verwertung in unveränderter Form bedarf einer Bewilligung der Staatskanzlei.
 4
 
+3
+
+131.1
 5
 
 …*
@@ -213,9 +212,6 @@ Inkrafttreten oder Vollzug sind nicht an die Veröffentlichung im Amtsblatt
 gebunden; diese ist jedoch sobald als möglich nachzuholen.
 2
 
-4
-
-131.1
 Art. 11 *
 
 Publikation durch Verweisung
@@ -228,9 +224,14 @@ b.
 technischer Natur sind und sich nur an Fachleute wenden;
 c.
 in einem anderen Format veröffentlicht werden müssen;
-d.
-ein Gesetz dies anordnet.
 1
+
+4
+
+131.1
+d.
+
+ein Gesetz dies anordnet.
 
 Die Publikation einer interkantonalen Vereinbarung oder eines Erlasses
 einer interkantonalen Organisation kann ausserdem auf die Angabe von
@@ -268,9 +269,6 @@ feststeht, dass dem Entscheid der erlassenden Behörde der richtige Wortlaut zug
 ausging.
 3
 
-5
-
-131.1
 Versehen sind der Staatskanzlei zu melden. Diese prüft, ob die Voraussetzungen für die Veröffentlichung einer formellen Berichtigung erfüllt
 sind.
 4
@@ -285,6 +283,9 @@ der parlamentarischen Beratungen wiedergeben, so ordnet die Redaktionskommission
 machen.
 1
 
+5
+
+131.1
 Über wesentliche Berichtigungen erfolgt eine Mitteilung an die Mitglieder
 des Kantonsrats.
 2
@@ -318,9 +319,6 @@ Für die Berichtigung von Erlassen des Kantonsrats, die formale Fehler
 oder Formulierungen enthalten, die nicht das Ergebnis der parlamentarischen Beratungen wiedergeben, gilt Art. 11b dieses Gesetzes.
 1
 
-6
-
-131.1
 Art. 11e *
 
 Entfernung von Rechtstexten
@@ -334,6 +332,9 @@ b.
 Rechtstexte, die mangels Publikationspflicht nicht weiter in der amtlichen Gesetzessammlung veröffentlicht werden müssen.
 1
 
+6
+
+131.1
 4. Amtsblatt *
 Art. 12 *
 
@@ -352,7 +353,8 @@ Person gezeichnet sein. *
 3
 
 Die Herausgabe und/oder die Herstellung des Amtsblatts können vom
-Regierungsrat durch Vertrag Dritten übertragen werden.
+Regierungsrat durch Vertrag Dritten übertragen werden. Es wird auf der
+Webseite des Kantons aufgeschaltet. *
 4
 
 Art. 13 *
@@ -370,9 +372,6 @@ ihrer Anzeigen verantwortlich.
 Der Regierungsrat kann die Redaktion des amtlichen Teils und/oder Anzeigengeschäfts vertraglich Dritten übertragen.
 3
 
-7
-
-131.1
 Art. 14 *
 
 Datenübernahme
@@ -382,6 +381,9 @@ der Staatskanzlei. Für kommerzielle Verwertungen kann eine Abgeltung
 verlangt werden.
 1
 
+7
+
+131.1
 Art. 15 *
 
 Gebühren, Preise und Anzeigebedingungen
@@ -420,6 +422,15 @@ d.
 ... 5)
 1
 
+Art. 17
+
+Vollzugsbestimmungen
+
+Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
+Vorschriften durch Verordnung. Er kann diese Verordnungsbefugnis an
+den Regierungsrat weiter übertragen.
+1
+
 2)
 3)
 4)
@@ -434,15 +445,6 @@ Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
 kann unter OGS 2000, 32 konsultiert werden
 
 131.1
-Art. 17
-
-Vollzugsbestimmungen
-
-Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Vorschriften durch Verordnung. Er kann diese Verordnungsbefugnis an
-den Regierungsrat weiter übertragen.
-1
-
 Art. 18
 
 Inkrafttreten
@@ -464,7 +466,12 @@ von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 3. und OGS 2010, 41),
 - Nachtrag vom 28. Juni 2019 (OGS 2019, 31), Botschaft und Vorlage
 des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai
-und 28. Juni 2019 (22.19.04), in Kraft seit 1. Januar 2020 (OGS 2019, 40)
+und 28. Juni 2019 (22.19.04), in Kraft seit 1. Januar 2020 (OGS 2019,
+40),
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS
+2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022,
+Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022
+(22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
 6)
 
@@ -474,9 +481,10 @@ Vom Regierungsrat auf 1. Januar 2001, Art. 1 und 11 rückwirkend auf 1. Januar
 
 131.1
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussda- Inkrafttreten
-tum
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -518,6 +526,45 @@ Fundstelle
 21.05.2010
 21.05.2010
 28.06.2019
+01.12.2022
+01.12.2022
+
+01.01.2001
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.01.2009
+01.01.2009
+01.01.2010
+01.01.2011
+01.01.2020
+01.03.2023
+01.03.2023
 
 Erlass
 Art. 12
@@ -553,6 +600,8 @@ Art. 13 Abs. 1
 Art. 12 Abs. 3
 Art. 13 Abs. 1
 Art. 11 Abs. 2
+Art. 7 Abs. 1
+Art. 12 Abs. 4
 
 Erstfassung
 totalrevidiert
@@ -580,6 +629,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -623,51 +674,19 @@ OGS 2008, 98
 OGS 2010, 33
 OGS 2010, 33
 OGS 2019, 31
+OGS 2022, 29
+OGS 2022, 29
 
 10
-
-01.01.2001
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2011
-01.01.2020
 
 131.1
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -681,6 +700,7 @@ Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, h.
 Art. 4 Abs. 2
 Art. 5
+Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 3
@@ -701,6 +721,7 @@ Art. 12
 Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12 Abs. 3
+Art. 12 Abs. 4
 Art. 13
 Art. 13 Abs. 1
 Art. 13 Abs. 1
@@ -717,6 +738,7 @@ Titel 5.
 15.03.2007
 15.03.2007
 15.03.2007
+01.12.2022
 15.03.2007
 15.03.2007
 15.03.2007
@@ -736,12 +758,50 @@ Titel 5.
 15.03.2007
 25.11.2008
 21.05.2010
+01.12.2022
 02.12.2004
 25.11.2008
 21.05.2010
 02.12.2004
 02.12.2004
 15.03.2007
+
+01.01.2001
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.03.2023
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.01.2020
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.01.2005
+01.08.2007
+01.01.2009
+01.01.2010
+01.03.2023
+01.01.2005
+01.01.2009
+01.01.2011
+01.01.2005
+01.01.2005
+01.08.2007
 
 Erstfassung
 totalrevidiert
@@ -751,6 +811,7 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -771,6 +832,7 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -787,6 +849,7 @@ OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
+OGS 2022, 29
 OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
@@ -806,46 +869,12 @@ OGS 2004, 73
 OGS 2007, 13
 OGS 2008, 98
 OGS 2010, 33
+OGS 2022, 29
 OGS 2004, 73
 OGS 2008, 98
 OGS 2010, 33
 OGS 2004, 73
 OGS 2004, 73
 OGS 2007, 13
-
-01.01.2001
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.01.2020
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.01.2005
-01.08.2007
-01.01.2009
-01.01.2010
-01.01.2005
-01.01.2009
-01.01.2011
-01.01.2005
-01.01.2005
-01.08.2007
 
 11
