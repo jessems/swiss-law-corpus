@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "975.6"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2004-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/975.6/versions/1676/show_as_json"
+version: "2023-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/975.6/versions/1787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13158"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentliche Beschaffungswesen
 
 (Submissionsgesetz, SubmG)
 
-vom 27.11.2003 (Stand 01.02.2004)
+vom 27.11.2003 (Stand 01.03.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann Änderungen der IVöB, soweit sie nicht grundlegender Natur sind, zustimmen.
 
-<sup>3</sup> Er regelt die Einzelheiten des öffentlichen Beschaffungswesens in Ausführungsbestimmungen.
+<sup>3</sup> Er regelt die Einzelheiten des öffentlichen Beschaffungswesens in Ausführungsbestimmungen. Er kann eingereichte Unterlagen vom Geltungsbereich des Gesetzes über das Öffentlichkeitsprinzip ausnehmen. \*
 
 ###### Art. 2 Schwellenwerte
 
@@ -120,6 +120,16 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^11] Es unterliegt dem fakultativen Referendum.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2003, 48
+
+Urprüngliches Inkrafttreten: 1. Februar 2004
+
+geändert durch
+
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
+
 OGS 2003, 48
 
 # Änderungstabelle - Nach Beschluss
@@ -127,12 +137,14 @@ OGS 2003, 48
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.11.2003 | 01.02.2004 | Erlass | Erstfassung | OGS 2003, 48 |
+| 01.12.2022 | 01.03.2023 | Art. 1 Abs. 3 | geändert | OGS 2022, 29 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.11.2003 | 01.02.2004 | Erstfassung | OGS 2003, 48 |
+| Art. 1 Abs. 3 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 
 [^1]: SR 943.02
 [^2]: GDB 975.61
