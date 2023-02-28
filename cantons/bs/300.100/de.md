@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/222943/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/240382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Gesundheitsgesetz
 
 Gesundheitsgesetz
 (GesG)
-Vom 21. September 2011 (Stand 1. Januar 2021)
+Vom 21. September 2011 (Stand 1. März 2023)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf die §§ 26–28 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den
-Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15. Juni 2011, 2)
+Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15. Juni 2011, *
 beschliesst:
 
 I. Gegenstand, Geltungsbereich und Zweck
@@ -35,10 +35,10 @@ mit Privaten sowie die Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit.
 1
 
 II. Organisation
-II.1. Regierungsrat 3)
+II.1. Regierungsrat 2)
 § 2
 Der Regierungsrat hat die Aufsicht über das Gesundheitswesen.
-Er ist zuständig für den Vollzug des kantonalen, eidgenössischen und internationalen Gesundheits rechts.
+Er ist zuständig für den Vollzug des kantonalen, eidgenössischen und internationalen Gesundheitsrechts.
 1
 2
 
@@ -54,7 +54,6 @@ II.3. Gesundheitspolizeiliche Funktionsträgerinnen und Funktionsträger
 
 1)
 2)
-3)
 
 Die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger sind:
 a)
@@ -64,7 +63,6 @@ Kantonszahnärztin oder Kantonszahnarzt;
 c)
 Kantonsapothekerin oder Kantonsapotheker;
 SG 111.100.
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 
 1
@@ -86,21 +84,21 @@ II.4. Übertragung von Vollzugsaufgaben
 § 5
 Vollzugsaufgaben können im Gesundheitswesen tätigen Personen und Organisationen des öffentlichen oder des privaten Rechts übertragen werden, die nicht der kantonalen Verwaltung angehören.
 Verfügungen können beim zuständigen Departement vorbehältlich anderer Verfahrensbestimmungen
-mit Rekurs im Sinne des Gesetzes betreffend die Organisation des Regierungsrates und der Verwal tung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 angefochten werden.
+mit Rekurs im Sinne des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 angefochten werden.
 1
 
 II.5. Ethikkommission
 § 6
-Der Regierungsrat setzt eine unabhängige Ethikkommission gemäss Art. 54 Abs. 1 des Bundesgesetzes über die Forschung am Menschen (Humanforschungsgesetz, HFG) vom 30. September 2011 ein. 4)
+Der Regierungsrat setzt eine unabhängige Ethikkommission gemäss Art. 54 Abs. 1 des Bundesgesetzes über die Forschung am Menschen (Humanforschungsgesetz, HFG) vom 30. September 2011 ein. *
 2
 Der Regierungsrat strebt kantonsübergreifende Trägerschaften an.
 3
-… 5)
+…*
 4
-… 6)
+…*
 5
 Die Ethikkommission ist die unabhängige Instanz nach Art. 13 Abs. 4 des Bundesgesetzes über die
-Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004. 7)
+Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004. *
 1
 
 III. Institutionen
@@ -111,7 +109,7 @@ Der Kanton gewährleistet und finanziert die stationäre und die ambulante Behan
 Der Regierungsrat bestellt bedarfsgerecht gemeinwirtschaftliche Leistungen.
 1
 
-§ 7a 8)
+§ 7a *
 Der Kanton fördert tagesklinische Angebote von Spitälern zugunsten von Personen mit Wohnsitz im
 Kanton Basel-Stadt mit dem Ziel der Vermeidung von stationären Behandlungen.
 2
@@ -124,17 +122,11 @@ Der Regierungsrat legt die Voraussetzungen für die Beitragsausrichtung und die 
 fest.
 1
 
-4)
-5)
-6)
-7)
-8)
-
-§ 6 Abs. 1 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-§ 6 Abs. 3 aufgehoben durch GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-§ 6 Abs. 4 aufgehoben durch GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-§ 6 Abs. 5 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-Eingefügt am 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
+III.2. Pflegeheime
+§ 8
+Der Kanton sorgt in Zusammenarbeit mit privaten Institutionen für ein bedarfsgerechtes Angebot an
+Pflegeplätzen.
+1
 
 2
 
@@ -142,12 +134,7 @@ Gesundheitsgesetz
 
 300.100
 
-III.2. Pflegeheime
-§ 8
-Der Kanton sorgt in Zusammenarbeit mit privaten Institutionen für ein bedarfsgerechtes Angebot an
-Pflegeplätzen.
-1bis
-Der Kanton ist zuständig für die Feststellung der für einen Heimeintritt erforderlichen Pflegebedürftigkeit von Personen mit Wohnsitz im Kanton Basel-Stadt. 9)
+Der Kanton ist zuständig für die Feststellung der für einen Heimeintritt erforderlichen Pflegebedürftigkeit von Personen mit Wohnsitz im Kanton Basel-Stadt. *
 2
 Der Kanton entrichtet Beiträge an die Kosten der Pflege nach Massgabe des Sozialversicherungsrechts des Bundes.
 3
@@ -157,7 +144,7 @@ Der Regierungsrat bestellt bedarfsgerecht gemeinwirtschaftliche Leistungen.
 5
 Auf der Pflegeheimliste aufgeführte Pflegeheime sind zur Aufnahme von pflegebedürftigen Personen
 mit Wohnsitz im Kanton Basel-Stadt verpflichtet.
-1
+1bis
 
 III.3. Spitalexterne Gesundheits- und Krankenpflege
 § 9
@@ -205,17 +192,7 @@ Er kann mit den Zahnärztegesellschaften Tarife für wirtschaftlich schwächer g
 Wohnsitz im Kanton Basel-Stadt vereinbaren.
 1
 
-9)
-
-Eingefügt am 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-
-3
-
-Gesundheitsgesetz
-
 § 12
-
-300.100
 
 Zahnkliniken
 
@@ -225,7 +202,13 @@ Basistarif bildet der Zahnarzttarif nach dem Bundesgesetz über die Unfallversic
 20. März 1981. Wirtschaftlich schwächer gestellte Personen mit Wohnsitz im Kanton Basel-Stadt erhalten unter Berücksichtigung ihrer finanziellen Verhältnisse eine Reduktion.
 1
 
+3
+
+Gesundheitsgesetz
+
 § 13
+
+300.100
 
 Leistungen für Kinder und Jugendliche
 
@@ -249,7 +232,7 @@ Der Regierungsrat regelt mit den Einwohnergemeinden Bettingen und Riehen die Auf
 Kostenverteilung zwischen dem Kanton und den Einwohnergemeinden im Bereich der Pflegeheime,
 der spitalexternen Gesundheits- und Krankenpflege sowie der Beiträge an die Pflege zu Hause.
 2
-Für Kinder und Jugendliche, deren Eltern Wohnsitz in den Einwohnergemeinden Bettingen und Riehen haben, sorgen diese für die entsprechende Zahnpflege. 10)
+Für Kinder und Jugendliche, deren Eltern Wohnsitz in den Einwohnergemeinden Bettingen und Riehen haben, sorgen diese für die entsprechende Zahnpflege. 3)
 1
 
 IV. Rechte der Patientinnen und Patienten
@@ -277,7 +260,15 @@ die Einzelheiten in einer Hausordnung.
 
 Das Beschwerderecht ist gewährleistet.
 
-10)
+IV.2. Palliative Behandlung
+§ 16
+Patientinnen und Patienten haben ein Recht auf eine ihrem Zustand angemessene Betreuung, Pflege
+und Begleitung sowie auf grösstmögliche Linderung ihrer Leiden und Schmerzen.
+2
+Die Ärztin oder der Arzt lindert Leiden und Schmerzen bei Patientinnen und Patienten am Lebensende, auch wenn dies zu einer Beeinflussung der Lebensdauer führen kann.
+1
+
+3)
 
 § 14 Abs. 2: Siehe hiezu Vertrag (Leistungsvereinbarung) zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Bettingen sowie der
 Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom 29./28./22. 1. 2013 und Leistungsvereinbarung (Vertrag)
@@ -291,18 +282,10 @@ Gesundheitsgesetz
 
 300.100
 
-IV.2. Palliative Behandlung
-§ 16
-Patientinnen und Patienten haben ein Recht auf eine ihrem Zustand angemessene Betreuung, Pflege
-und Begleitung sowie auf grösstmögliche Linderung ihrer Leiden und Schmerzen.
-2
-Die Ärztin oder der Arzt lindert Leiden und Schmerzen bei Patientinnen und Patienten am Lebensende, auch wenn dies zu einer Beeinflussung der Lebensdauer führen kann.
-1
-
 IV.3. Besonderheiten bei Urteilsunfähigkeit
 § 17
 Bei Urteilsunfähigkeit entscheidet nach vorangegangener Aufklärung die Vertretung nach dem mutmasslichen Willen und dem Interesse der Patientin oder des Patienten. Die urteilsunfähige Person wird
-in geeigneter Form in die Entscheidfindung einbezogen. 11)
+in geeigneter Form in die Entscheidfindung einbezogen. *
 2
 In dringenden Situationen entscheiden die behandelnden Ärztinnen und Ärzte nach dem mutmassli chen Willen und den Interessen der Patientin oder des Patienten.
 3
@@ -321,42 +304,21 @@ angesichts des Leidens der Patientin oder des Patienten eine weitere Lebenserhal
 nicht zumutbar ist.
 1
 
-IV.5. Einwilligung bei Einbezug in die Ausbildung 12)
+IV.5. Einwilligung bei Einbezug in die Ausbildung *
 § 19
 Patientinnen und Patienten dürfen nur nach vorangegangener Aufklärung und mit ihrer jederzeit frei
-widerrufbaren Einwilligung in die Aus-, Weiter- und Fortbildung einbezogen werden. 13)
+widerrufbaren Einwilligung in die Aus-, Weiter- und Fortbildung einbezogen werden. *
 2
 Urteilsunfähige Personen dürfen in die Aus-, Weiter- und Fortbildung nur einbezogen werden, wenn
 gleichwertige Erkenntnisse nicht mit urteilsfähigen Personen gewonnen werden können. Lässt das
-Aus-, Weiter- oder Fortbildungsvorhaben keinen unmittelbaren Nutzen für die urteilsunfähigen Personen erwarten, so dürfen die Risiken und Belastungen nur minimal sein. 14)
+Aus-, Weiter- oder Fortbildungsvorhaben keinen unmittelbaren Nutzen für die urteilsunfähigen Personen erwarten, so dürfen die Risiken und Belastungen nur minimal sein. *
 3
-… 15)
+…*
 1
 
 IV.6. Obduktion
 § 20
-1
-
 Eine Obduktion ist zulässig, wenn ihr die verstorbene Person zugestimmt hat.
-
-11)
-12)
-13)
-14)
-15)
-
-Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
-Titel IV.5. in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-§ 19 Abs. 1 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-§ 19 Abs. 2 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-§ 19 Abs. 3 aufgehoben durch GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-
-5
-
-Gesundheitsgesetz
-
-300.100
-
 Hat sich die verstorbene Person betreffend eine Obduktion nicht geäussert, ist die von ihr bezeichnete
 Person oder sind die nächsten Angehörigen entscheidungsbefugt.
 3
@@ -367,8 +329,15 @@ Vorbehalten bleibt die behördlich angeordnete Obduktion zur Feststellung einer 
 oder zur Feststellung der Identität der verstorbenen Person.
 5
 Die anatomische Sektion oder die Herstellung anatomischer Präparate zu Aus-, Weiter- und Fortbildungszwecken ist zulässig, wenn die verstorbene Person ihren Körper ausdrücklich hierzu vermacht
-hat. 16)
+hat. *
+1
 2
+
+5
+
+Gesundheitsgesetz
+
+300.100
 
 V. Fachpersonen im Gesundheitswesen
 V.1. Grundsatz
@@ -384,16 +353,16 @@ umfasst.
 2
 Sie haben ihren Beruf sorgfältig und gewissenhaft und nach den anerkannten Regeln ihres Berufszweiges auszuüben. Sie tragen den individuellen Bedürfnissen der zu behandelnden, betreuenden und
 zu pflegenden Personen Rechnung. Sie berücksichtigen insbesondere die besonderen Bedürfnisse von
-Menschen mit Behinderungen. 17)
+Menschen mit Behinderungen. *
 3
 Sie haben sich regelmässig fortzubilden.
 1
 
-V.3. Fachpersonen mit Bewilligung zur Berufsausübung 18)
+V.3. Fachpersonen mit Bewilligung zur Berufsausübung *
 § 23
 1
 
-Personen mit einer Bewilligung gemäss § 30 verfügen: 19)
+Personen mit einer Bewilligung gemäss § 30 verfügen: *
 a)
 über ein angemessenes Qualitätssicherungssystem;
 b)
@@ -405,15 +374,20 @@ der Tätigkeit verbundenen Risiken.
 
 Der Regierungsrat kann für die einzelnen Berufe und Tätigkeiten besondere Vorschriften erlassen.
 
-16)
-17)
-18)
-19)
+V.4. Berufspflichten für universitäre Medizinalpersonen, Psychotherapeutinnen und
+Psychotherapeuten sowie Gesundheitsfachpersonen nach dem Bundesgesetz über die
+Gesundheitsberufe *
+§ 24
+Für universitäre Medizinalpersonen, Psychotherapeutinnen und Psychotherapeuten sowie Gesundheitsfachpersonen nach dem Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz,
+GesBG) vom 30. September 2016 gelten Art. 40 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006, Art. 27 des Bundesgesetzes über die
+Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011 und Art. 16 GesBG. *
+1
 
-§ 20 Abs. 5 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 13.0984).
-Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
+V.5. Notfalldienst
+§ 25
+In eigener fachlicher Verantwortung sowie in ambulanten Einrichtungen oder Apotheken unter fachlicher Aufsicht tätige Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und Tierärzte sind verpflichtet, Notfalldienst zu leisten. Ausgenommen sind in
+Spitälern tätige universitäre Medizinalpersonen. *
+1
 
 6
 
@@ -421,27 +395,13 @@ Gesundheitsgesetz
 
 300.100
 
-V.4. Berufspflichten für universitäre Medizinalpersonen, Psychotherapeutinnen und
-Psychotherapeuten sowie Gesundheitsfachpersonen nach dem Bundesgesetz über die
-Gesundheitsberufe 20)
-§ 24
-Für universitäre Medizinalpersonen, Psychotherapeutinnen und Psychotherapeuten sowie Gesundheitsfachpersonen nach dem Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz,
-GesBG) vom 30. September 2016 gelten Art. 40 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006, Art. 27 des Bundesgesetzes über die
-Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011 und Art. 16 GesBG. 21)
-1
-
-V.5. Notfalldienst
-§ 25
-In eigener fachlicher Verantwortung sowie in ambulanten Einrichtungen oder Apotheken unter fachlicher Aufsicht tätige Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und Tierärzte sind verpflichtet, Notfalldienst zu leisten. Ausgenommen sind in
-Spitälern tätige universitäre Medizinalpersonen. 22)
-2
 Die Notfalldienste sind durch die Berufsverbände zu organisieren. Ist der Notfalldienst ungenügend,
 verfügt das zuständige Departement die erforderlichen Massnahmen.
 3
-Die Berufsverbände können mit Verfügung vom Notfalldienst entbinden. Bei einer Entbindung verpflichten sie sowohl Mitglieder als auch Nichtmitglieder zu zweckgebundenen Ersatzabgaben. 23)
+Die Berufsverbände können mit Verfügung vom Notfalldienst entbinden. Bei einer Entbindung verpflichten sie sowohl Mitglieder als auch Nichtmitglieder zu zweckgebundenen Ersatzabgaben. *
 4
 Die jährliche Abgabe beträgt zwischen CHF 1'000 und CHF 6'000. Sie ist abhängig von der Anzahl
-nicht geleisteter Einsätze. Sie kann in folgenden Fällen um die Hälfte reduziert werden: 24)
+nicht geleisteter Einsätze. Sie kann in folgenden Fällen um die Hälfte reduziert werden: *
 a)
 Krankheits- oder unfallbedingte Verhinderung, welche die Notfalldienstleistung übermässig erschwert oder verunmöglicht;
 b)
@@ -451,7 +411,7 @@ Erreichen einer durch die Berufsverbände zu bestimmenden Altersgrenze;
 d)
 bei Alleinerziehung von Kindern, bis zur Vollendung des 7. Altersjahres des jüngsten
 Kindes.
-1
+2
 
 V.6. Schweigepflicht
 § 26
@@ -474,44 +434,23 @@ Pflicht zur Auskunft, Mitteilung oder Meldung hat.
 2
 Die Einwilligung zur Erteilung von erforderlichen medizinischen Angaben an Weiterbehandelnde
 und an nächste Angehörige wird vermutet.
-1
-
-20)
-21)
-22)
-23)
-24)
-
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-§ 25 Abs. 3 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2013, publiziert am 21. 12. 2013; Geschäftsnr. 13.0984).
-§ 25 Abs. 4 beigefügt durch GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2013, publiziert am 21. 12. 2013; Geschäftsnr. 13.0984).
-
-7
-
-Gesundheitsgesetz
-
-300.100
-
+3
 Auskünfte an die Strafbehörden dürfen erteilt werden, sofern der Verdacht auf Erfüllung eines der
-folgenden Straftatbestände besteht: 25)
+folgenden Straftatbestände besteht: *
 a)
 Tötungsdelikte;
-bis 26)
-a )
+abis) *
 qualifizierte einfache Körperverletzung;
 b)
 schwere Körperverletzung;
-bis 27)
-b )
+bbis) *
 Verstümmelung weiblicher Genitalien;
 c)
 Aussetzung und Gefährdung des Lebens;
-bis 28)
-c )
+cbis) *
 Raufhandel und Angriff;
-cter) 29)
+ter
+c )*
 Verabreichen gesundheitsgefährdender Stoffe an Kinder;
 d)
 Unterlassung der Nothilfe;
@@ -527,19 +466,29 @@ i)
 Geiselnahme;
 j)
 strafbare Handlungen gegen die sexuelle Integrität;
-bis 30)
-j )
+bis
+j )*
 Brandstiftung und Verursachung einer Explosion;
 k)
 Verbreiten menschlicher Krankheiten.
-3
+1
 
 Von der Schweigepflicht gegenüber den zuständigen Behörden, einer Inkassostelle und einer allfälligen Rechtsvertretung ist im Rahmen der erforderlichen Angaben befreit, wer zur Durchsetzung oder
 Abwehr von Forderungen den Rechtsweg beschreiten muss.
-5
-Schweigeverpflichtete sind gegenüber den zuständigen Behörden von der Schweigepflicht befreit,
-wenn begründete Zweifel an der Urteilsfähigkeit einer Patientin oder eines Patienten bestehen, medizinische Massnahmen dringend erforderlich sind und die Zustimmung einer vertretungsberechtigten Person nicht erlangt werden kann. 31)
 4
+
+7
+
+Gesundheitsgesetz
+
+300.100
+
+Schweigeverpflichtete sind gegenüber den zuständigen Behörden von der Schweigepflicht befreit,
+wenn begründete Zweifel an der Urteilsfähigkeit einer Patientin oder eines Patienten bestehen, medizinische Massnahmen dringend erforderlich sind und die Zustimmung einer vertretungsberechtigten Person nicht erlangt werden kann. *
+6
+Fachpersonen im Gesundheitswesen sowie deren Hilfspersonen haben gegenüber der für das Bedrohungsmanagement zuständigen Stelle ein Melderecht gemäss § 61a Abs. 1 und ein Auskunftsrecht gemäss § 61b Abs. 3 lit. m des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizei gesetz, PolG) vom 13. November 1996, wenn eine Person konkret Gewalt androht, Gewaltbereitschaft
+erkennen lässt oder diese in anderer Weise in Aussicht stellt, die geeignet ist, die physische, psychische oder sexuelle Integrität Dritter ernsthaft zu gefährden. *
+5
 
 V.7. Meldepflicht
 § 28
@@ -560,51 +509,27 @@ Die Patientinnen und Patienten haben das Recht auf eine Kopie der Dokumentation,
 schutzwürdigen Interessen Dritter entgegenstehen.
 1
 
-25)
-26)
-27)
-28)
-29)
-30)
-31)
-
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Eingefügt am 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Eingefügt am 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Eingefügt am 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Eingefügt am 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Eingefügt am 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-
-8
-
-Gesundheitsgesetz
-
-300.100
-
 VI. Bewilligungspflichten
-VI.1. Bewilligung zur Berufsausübung 32)
+VI.1. Bewilligung zur Berufsausübung *
 § 30
 
 Bewilligungspflicht
 
-Die Ausübung der folgenden Berufe und Tätigkeiten in eigener fachlicher Verantwortung bedarf einer Bewilligung des zuständigen Departements: 33)
-a) 34)
+Die Ausübung der folgenden Berufe und Tätigkeiten in eigener fachlicher Verantwortung bedarf einer Bewilligung des zuständigen Departements: *
+a) *
 universitäre Medizinalberufe gemäss Art. 2 MedBG;
-bis 35)
-a )
+bis
+a )*
 Psychologieberufe gemäss PsyG;
-ater) 36)
+ater) *
 Gesundheitsberufe gemäss GesBG;
-37)
-b)
+b) *
 Berufe und Tätigkeiten in den Gebieten Dentalhygiene, Drogerie, Logopädie, medizinische Massage, Podologie, Zahntechnik, Zahnprothetik sowie des Rettungswesens;
-c) 38)
+c) *
 Führen eines medizinischen Laboratoriums;
-39)
-d)
+d) *
 nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten;
-e) 40)
+e) *
 Erbringen von medizinischen Ferndienstleistungen vom Kanton Basel-Stadt aus.
 1
 
@@ -617,10 +542,16 @@ Der Regierungsrat kann einzelne Berufe und Tätigkeiten von der Bewilligungspfli
 Bewilligungsgesuch
 
 Für die Erteilung einer Bewilligung zur Berufsausübung ist ein Gesuch spätestens zwei Monate vor
-der Aufnahme der Tätigkeit schriftlich beim zuständigen Departement einzureichen. 41)
+der Aufnahme der Tätigkeit schriftlich beim zuständigen Departement einzureichen. *
 1
 
+8
+
+Gesundheitsgesetz
+
 § 32
+
+300.100
 
 Bewilligungsvoraussetzungen
 
@@ -633,11 +564,11 @@ b)
 vertrauenswürdig ist;
 c)
 physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
-bis 42)
-c )
+bis
+c )*
 vorbehältlich anderer bundesrechtlicher Regelungen über die notwendigen Kenntnisse der
 deutschen Sprache verfügt;
-d) 43)
+d) *
 nachweist, dass die unter fachlicher Aufsicht tätigen Fachpersonen im Sinne von § 30
 Abs. 1 die Voraussetzungen gemäss Bst. a bis cbis erfüllen.
 
@@ -655,50 +586,14 @@ Bewilligungen werden unbefristet erteilt.
 Die Bewilligung erlischt:
 a)
 mit dem Tod der Inhaberin oder des Inhabers;
-b) 44)
+b) *
 mit Aufgabe der bewilligten Berufsausübung; der Regierungsrat kann Ausnahmen vorsehen;
 c)
 mit Verlegung der Berufsausübung in einen anderen Kanton oder ins Ausland;
 d)
 wenn innerhalb von zwölf Monaten nach Erteilung der Bewilligung die Berufsausübung
 nicht aufgenommen wurde;
-
-32)
-33)
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-43)
-44)
-
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Eingefügt am 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Eingefügt am 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-
-9
-
-Gesundheitsgesetz
-
-e) 45)
-
-300.100
-
+e) *
 mit dem Vollenden des 70. Altersjahres; weist die Bewilligungsinhaberin oder der Bewilligungsinhaber durch ein ärztliches Zeugnis nach, dass sie oder er physisch und psychisch
 weiterhin zur Berufsausübung fähig ist, kann die Bewilligung jeweils um zwei Jahre verlängert werden.
 
@@ -721,7 +616,7 @@ Bewilligungsentzug
 Die Bewilligung wird entzogen, wenn ihre Voraussetzungen nicht mehr erfüllt sind oder nachträglich
 Tatsachen festgestellt werden, aufgrund derer die Bewilligung hätte verweigert werden müssen.
 2
-Das Vorliegen der Bewilligungsvoraussetzungen gemäss § 32 Abs. 1 Bst. c und d wird vom zuständi gen Departement regelmässig überprüft.
+Das Vorliegen der Bewilligungsvoraussetzungen gemäss § 32 Abs. 1 Bst. c und d wird vom zuständigen Departement regelmässig überprüft.
 1
 
 § 35
@@ -730,8 +625,14 @@ Meldepflicht
 
 Personen mit universitären Medizinalberufen, Psychologieberufen oder Gesundheitsberufen nach
 GesBG haben sich vor Aufnahme der Tätigkeit im Sinne von Art. 35 Abs. 2 MedBG, Art. 23 Abs. 2
-PsyG oder Art. 15 Abs. 2 GesBG im Kanton Basel-Stadt beim zuständigen Departement zu melden. 46)
+PsyG oder Art. 15 Abs. 2 GesBG im Kanton Basel-Stadt beim zuständigen Departement zu melden. *
 1
+
+9
+
+Gesundheitsgesetz
+
+300.100
 
 VI.2. Betriebe
 § 36
@@ -779,19 +680,7 @@ e)
 das Vorliegen einer Haftpflichtversicherung oder einer anderen, gleichwertigen Sicherheit
 zur Deckung der Ersatzansprüche der Geschädigten und der Rückgriffsansprüche Dritter
 aus den mit der Tätigkeit verbundenen Risiken ist nachgewiesen.
-45)
-46)
-
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-
-10
-
-Gesundheitsgesetz
-
 § 37
-
-300.100
 
 Besondere Voraussetzung Spitäler und Pflegeheime
 
@@ -810,7 +699,7 @@ anbietet, die Betriebsbewilligung, sofern zusätzlich mindestens eine für Pfleg
 
 Besondere Voraussetzung ambulante Einrichtungen
 
-Das zuständige Departement erteilt einer ambulanten Einrichtung die Betriebsbewilligung, sofern zusätzlich die Behandlung durch Fachpersonen im Sinne von § 32 Abs. 1 Bst. d gewährleistet ist.
+Das zuständige Departement erteilt einer ambulanten Einrichtung die Betriebsbewilligung, sofern zu sätzlich die Behandlung durch Fachpersonen im Sinne von § 32 Abs. 1 Bst. d gewährleistet ist.
 1
 
 § 40
@@ -824,7 +713,13 @@ die fachgerechte Durchführung von Geburten durch Geburtshelferinnen und Geburts
 b)
 Vorkehrungen zur Einleitung von Massnahmen im medizinischen Notfall getroffen worden sind.
 
+10
+
+Gesundheitsgesetz
+
 § 41
+
+300.100
 
 Besondere Voraussetzung medizinische Ferndienstleistungen
 
@@ -843,10 +738,10 @@ Bst. d erfüllt.
 
 § 43
 
-Fachpersonen 47)
+Fachpersonen *
 
 Das zuständige Departement erteilt einem Betrieb die Bewilligung, wenn die im Betrieb tätigen
-Fachpersonen im Sinne von § 30 Abs. 1 die Voraussetzungen gemäss § 32 Abs. 1 Bst. a bis c bis erfüllen. 48)
+Fachpersonen im Sinne von § 30 Abs. 1 die Voraussetzungen gemäss § 32 Abs. 1 Bst. a bis c bis erfüllen. *
 2
 § 33 Abs. 2 Bst. e gilt sinngemäss.
 1
@@ -869,21 +764,7 @@ Bewilligungen werden unbefristet erteilt.
 Die Bewilligung erlischt, wenn:
 a)
 der Betrieb im Kanton aufgegeben wird;
-
-47)
-48)
-
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-
-11
-
-Gesundheitsgesetz
-
 b)
-
-300.100
-
 innerhalb von zwölf Monaten nach Erteilung der Bewilligung der Betrieb nicht aufgenommen wurde.
 
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber erstattet dem zuständigen Departement
@@ -911,6 +792,12 @@ Eine Bewilligung kann mit Einschränkungen fachlicher, zeitlicher und räumliche
 Kantons ergibt oder für die Sicherung einer qualitativ hochstehenden und zuverlässigen Gesundheitsversorgung erforderlich ist.
 1
 
+11
+
+Gesundheitsgesetz
+
+300.100
+
 VI.4. Nicht bewilligungspflichtige Tätigkeiten
 § 48
 Zum Schutz der öffentlichen Gesundheit kann das zuständige Departement im Einzelfall die Ausübung nicht bewilligungspflichtiger Tätigkeiten, welche die Gesundheit beeinträchtigen können, mit
@@ -933,20 +820,14 @@ Zum Schutz der Bevölkerung vor gesundheitlichen Schäden können das zuständig
 oder die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger bei zeitlicher Dringlichkeit Massnahmen ergreifen, um eingetretene oder unmittelbar drohende schwere Störungen abzuwenden.
 1
 
-12
-
-Gesundheitsgesetz
-
-300.100
-
-VII.2. Bekämpfung übertragbarer Krankheiten und Hygiene 49)
+VII.2. Bekämpfung übertragbarer Krankheiten und Hygiene *
 § 51
 Das zuständige Departement oder die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger ergreifen die erforderlichen Massnahmen im Sinne des Bundesgesetzes über die Bekämpfung
 übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 sowie des
-Tierseuchengesetzes (TSG) vom 1. Juli 1966. 50)
+Tierseuchengesetzes (TSG) vom 1. Juli 1966. *
 1
 
-§ 51a 51)
+§ 51a *
 Das zuständige Departement sowie die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger können bei Verdacht auf hygienische Missstände oder Schädlinge in Liegenschaften sowie
 auf der Allmend entsprechende Kontrollen vor Ort durchführen.
 2
@@ -956,12 +837,18 @@ Schädlingsbekämpfung in Liegenschaften sowie auf der Allmend ergreifen. Sie k�
 Der Regierungsrat kann weitere Vorschriften erlassen.
 1
 
+12
+
+Gesundheitsgesetz
+
+300.100
+
 VII.3. Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung
 § 52
 In eigener fachlicher Verantwortung tätige Geburtshelferinnen und Geburtshelfer, ambulante Einrichtungen der Geburtshilfe oder Geburtshäuser haben Anspruch auf Ausrichtung von Inkonvenienzentschädigungen für von ihnen geleitete ambulante Geburten und ambulante Wochenbettbetreuungen,
-welche Gebärende mit Wohnsitz im Kanton Basel-Stadt betreffen. 52)
+welche Gebärende mit Wohnsitz im Kanton Basel-Stadt betreffen. *
 2
-Entschädigungen für ambulante Geburten und ambulante Wochenbettbetreuungen, welche Gebärende mit Wohnsitz in den Einwohnergemeinden Bettingen und Riehen betreffen, werden von diesen ausgerichtet. 53)
+Entschädigungen für ambulante Geburten und ambulante Wochenbettbetreuungen, welche Gebärende mit Wohnsitz in den Einwohnergemeinden Bettingen und Riehen betreffen, werden von diesen ausgerichtet. *
 1
 
 VII.4. Werbung
@@ -977,24 +864,6 @@ Drogerien im Rahmen ihrer Abgabekompetenzen berechtigt.
 2
 Ausnahmen vom Verbot der Selbstdispensation regelt der Regierungsrat.
 1
-
-49)
-50)
-51)
-52)
-53)
-
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Eingefügt am 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Fassung vom 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-
-13
-
-Gesundheitsgesetz
-
-300.100
 
 VII.6. Verursacherprinzip
 § 55
@@ -1020,6 +889,12 @@ die Selbsthilfe zu fördern;
 f)
 die Aus-, Weiter- und Fortbildung von Fachpersonen und weiteren in der Gesundheitsförderung und Prävention tätigen Personen zu fördern.
 1
+
+13
+
+Gesundheitsgesetz
+
+300.100
 
 VII.8. Missbrauch und Abhängigkeit
 § 57
@@ -1053,19 +928,13 @@ Der Regierungsrat regelt die zu bearbeitenden Personendaten und Zugriffsrechte. 
 der Teilnahme ist gewährleistet.
 1
 
-14
-
-Gesundheitsgesetz
-
 § 60
-
-300.100
 
 Krebsregister
 
-Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton vorbe hältlich bundesrechtlicher Bewilligungen ein Krebsregister. Er strebt kantonsübergreifende Trägerschaften an.
+Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton vorbehältlich bundesrechtlicher Bewilligungen ein Krebsregister. Er strebt kantonsübergreifende Trägerschaften an.
 2
-Das kantonale Krebsregister gibt den Früherkennungsprogrammen auf Anfrage folgende für die Qualitätssicherung erforderliche Daten bekannt: 54)
+Das kantonale Krebsregister gibt den Früherkennungsprogrammen auf Anfrage folgende für die Qualitätssicherung erforderliche Daten bekannt: *
 a)
 Name und Vorname der in der Zeitspanne zwischen zwei Screening-Zeitpunkten erkrankten Personen;
 b)
@@ -1082,22 +951,28 @@ g)
 Daten zur Erstbehandlung.
 1
 
-Die Bekanntgabe der Daten gemäss Abs. 2 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und in eine Bekanntgabe ausdrücklich eingewilligt hat. 55)
+Die Bekanntgabe der Daten gemäss Abs. 2 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und in eine Bekanntgabe ausdrücklich eingewilligt hat. *
 3
+
+14
+
+Gesundheitsgesetz
+
+300.100
 
 VII.11. Auflagen und Bedingungen
 § 61
 Der Regierungsrat kann Leistungsaufträge mit Auflagen und Bedingungen verbinden.
 Er kann Auskünfte verlangen und in Unterlagen Einsicht nehmen.
 3
-Gegenüber Dritten und anderen Behörden ist der Regierungsrat zur Wahrung der Geschäftsgeheim nisse verpflichtet.
+Gegenüber Dritten und anderen Behörden ist der Regierungsrat zur Wahrung der Geschäftsgeheimnisse verpflichtet.
 1
 2
 
 VIII. Disziplinarmassnahmen und Strafbestimmungen
 VIII.1. Disziplinarmassnahmen
 § 62
-Bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes oder von Ausführungsbestimmungen zu diesem Gesetz kann das zuständige Departement folgende Disziplinarmassnahmen anord nen:
+Bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes oder von Ausführungsbestimmungen zu diesem Gesetz kann das zuständige Departement folgende Disziplinarmassnahmen anordnen:
 a)
 Verwarnung;
 b)
@@ -1118,38 +993,25 @@ Eine Busse kann zusätzlich zu einem Verbot der Berufsausübung verhängt werden
 4
 Das zuständige Departement kann die Berufsausübung während eines Disziplinarverfahrens
 einschränken, mit Auflagen oder Bedingungen verbinden oder untersagen.
-2
-
-54)
-55)
-
-Eingefügt am 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Eingefügt am 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-
-15
-
-Gesundheitsgesetz
-
-300.100
-
+5
 Bei Verdacht auf schwerwiegende Verletzungen der Berufspflichten ist das zuständige Departement
 berechtigt, von den zuständigen Berufsorganisationen sachdienliche Informationen einzuholen und
 diesen zu erteilen.
-5
+2
 
 VIII.2. Strafbestimmungen
 § 63
-1
 
 Grundsatz
+
+1
 
 Mit Busse bis zu CHF 50'000 wird bestraft, wer vorsätzlich:
 a)
 ohne Bewilligung eine bewilligungspflichtige Tätigkeit ausübt;
 b)
 ohne Bewilligung einen bewilligungspflichtigen Betrieb führt;
-56)
-c)
+c) *
 Personen Aufgaben überträgt, die deren berufliche Qualifikationen übersteigen;
 d)
 Meldepflichten nach § 28 verletzt;
@@ -1166,15 +1028,21 @@ i)
 gegen eine unter Hinweis auf die Strafdrohung dieser Vorschrift erlassene rechtskräftige
 Verfügung verstösst.
 
+2
+
 Anstiftung, Versuch und Gehilfenschaft sind strafbar.
+15
+
+Gesundheitsgesetz
+
+300.100
+
 Wer fahrlässig handelt, wird mit Busse bis zu CHF 10'000 bestraft. In leichten Fällen kann von einer
 Bestrafung Umgang genommen werden.
 4
 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurteilung beträgt die Bus se mindestens CHF 10'000.
 5
-Die urteilende Behörde kann Gegenstände, die zu einer verbotenen Handlung gedient haben oder
-dazu bestimmt waren, einziehen. 57)
-2
+Die urteilende Behörde kann Gegenstände, die zu einer verbotenen Handlung gedient haben oder dazu bestimmt waren, einziehen. *
 3
 
 § 64
@@ -1194,20 +1062,8 @@ Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlic
 Abs. 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafterinnen oder Gesellschafter, tatsächlich leitenden Personen oder Liquidatorinnen oder Liquidatoren angewendet.
 1
 
-56)
-57)
-
-Fassung vom 6. Dezember 2017, in Kraft seit 1. Mai 2018 (KB 09.12.2017)
-Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-
-16
-
-Gesundheitsgesetz
-
-§ 64a 58)
+§ 64a *
 1
-
-300.100
 
 Verkaufsverbot von Tabakwaren an Minderjährige
 
@@ -1223,7 +1079,7 @@ Verkauf an Minderjährige verunmöglichen.
 Für die vom zuständigen Departement durchzuführenden Kontrollen können Testkäufe durch Minderjährige vorgenommen werden.
 2
 
-§ 64b 59)
+§ 64b *
 
 Plakatwerbung für Alkohol und Tabakwaren auf privatem Grund
 
@@ -1231,7 +1087,7 @@ Mit Busse wird bestraft, wer Plakatwerbung für alkoholische Getränke, Wein und
 Grund einsehbarem privatem Grund anbringt oder anbringen lässt.
 1
 
-§ 64c 60)
+§ 64c *
 
 Hygienische Missstände und Schädlingsbekämpfung
 
@@ -1243,8 +1099,14 @@ IX. Vollzugsbestimmungen
 Der Regierungsrat regelt die Einzelheiten. Er erlässt die zum Vollzug dieses Gesetzes sowie des Bundesrechts erforderlichen Verordnungen.
 1
 
+16
+
+Gesundheitsgesetz
+
+300.100
+
 X. Statistik und Bericht über die Gesundheit der Bevölkerung sowie die
-Prämienentwicklung 61)
+Prämienentwicklung *
 X.1. Statistik
 § 66
 Der Regierungsrat regelt nach anerkannten Normen die Erhebung, die Analyse und die Veröffentlichung der statistischen Daten und der weiteren Indikatoren, die zur Erstellung und Evaluation der
@@ -1252,35 +1114,12 @@ kantonalen Gesundheitsplanung und zur Beurteilung der Qualität der medizinische
 der Pflege benötigt werden.
 1
 
-X.2. Berichterstattung 62)
+X.2. Berichterstattung *
 § 67
-Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt das zuständige Departement regelmässig zu veröffentlichende Berichte über die Versorgung und die Gesundheit der Bevölkerung 63)
-1
-
-58)
-59)
-60)
-61)
-62)
-63)
-
-Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019) und am 11. Dezember 2019, in Kraft seit 1. Juli 2020 (KB
-14.12.2019)
-Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019) und am 11. Dezember 2019, in Kraft seit 1. Juli 2020 (KB
-14.12.2019)
-Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-Titel in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
-Titel in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
-§ 67 Abs. 1 in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
-
-17
-
-Gesundheitsgesetz
-
-300.100
-
-Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten. 64)
+Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt das zuständige Departement regelmässig zu veröffentlichende Berichte über die Versorgung und die Gesundheit der Bevölkerung *
 2
+Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten. *
+1
 
 XI. Übergangs- und Schlussbestimmungen
 XI.1. Bestehende Erlasse
@@ -1296,7 +1135,7 @@ XI.2. Bestehende Bewilligungen
 Vor Wirksamkeit dieses Gesetzes erteilte Bewilligungen bleiben gültig.
 Sie sind innert fünf Jahren nach Wirksamkeit dieses Gesetzes dessen Erfordernissen anzupassen.
 
-§ 69a 65)
+§ 69a *
 Für die Bewilligungspflicht von Berufen und Tätigkeiten in eigener fachlicher Verantwortung gemäss § 30 gelten die Übergangsbestimmungen gemäss Art. 34 GesBG.
 1
 
@@ -1315,21 +1154,1666 @@ d)
 Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegegesetz) vom 8. Dezember 1993;
 e)
 Gesetz betreffend die Jugendzahnpflege vom 8. November 1962;
+17
+
+Gesundheitsgesetz
+
 f)
+g)
+
+300.100
+
 Gesetz betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexgesetz) vom
 5. Juni 1991;
-g)
 Spitalgesetz vom 26. März 1981.
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der Regierungsrat bestimmt nach
-Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 66)
+Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 4)
 
-64)
-65)
-66)
+4)
 
-§ 67 Abs. 2 beigefügt durch GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
-Eingefügt am 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
 Wirksam seit 1. 1. 2012.
 
 18
+
+300.100
+
+Gesundheitsgesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.09.2011
+
+01.01.2012
+
+Erlass
+
+Erstfassung
+
+KB 24.09.2011
+
+19.12.2013
+
+01.01.2014
+
+§ 6 Abs. 1
+
+geändert
+
+-
+
+19.12.2013
+
+01.01.2014
+
+§ 6 Abs. 3
+
+aufgehoben
+
+-
+
+19.12.2013
+
+01.01.2014
+
+§ 6 Abs. 4
+
+aufgehoben
+
+-
+
+19.12.2013
+
+01.01.2014
+
+§ 6 Abs. 5
+
+geändert
+
+-
+
+19.12.2013
+
+01.01.2014
+
+Titel IV.5.
+
+geändert
+
+-
+
+19.12.2013
+
+01.01.2014
+
+§ 19 Abs. 1
+
+geändert
+
+-
+
+19.12.2013
+
+01.01.2014
+
+§ 19 Abs. 2
+
+geändert
+
+-
+
+19.12.2013
+
+01.01.2014
+
+§ 19 Abs. 3
+
+aufgehoben
+
+-
+
+19.12.2013
+
+01.01.2014
+
+§ 20 Abs. 5
+
+geändert
+
+-
+
+19.12.2013
+
+01.01.2013
+
+§ 25 Abs. 3
+
+geändert
+
+-
+
+19.12.2013
+
+01.01.2013
+
+§ 25 Abs. 4
+
+eingefügt
+
+-
+
+10.12.2014
+
+10.05.2015
+
+Titel X.
+
+geändert
+
+-
+
+10.12.2014
+
+10.05.2015
+
+Titel X.2.
+
+geändert
+
+-
+
+10.12.2014
+
+10.05.2015
+
+§ 67 Abs. 1
+
+geändert
+
+-
+
+10.12.2014
+
+10.05.2015
+
+§ 67 Abs. 2
+
+eingefügt
+
+-
+
+06.12.2017
+
+01.05.2018
+
+Ingress
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 7a
+
+eingefügt
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 8 Abs. 1
+
+eingefügt
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+Titel V.3.
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 23 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+Titel V.4.
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 24 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 25 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 27 Abs. 3
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 27 Abs. 3, lit. bbis)
+
+eingefügt
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 27 Abs. 5
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+Titel VI.1.
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 30 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 30 Abs. 1, lit. a)
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 30 Abs. 1, lit. abis)
+
+eingefügt
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 30 Abs. 1, lit. b)
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 30 Abs. 1, lit. c)
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 30 Abs. 1, lit. d)
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 30 Abs. 1, lit. e)
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 31 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 32 Abs. 1, lit. cbis)
+
+eingefügt
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 32 Abs. 1, lit. d)
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 33 Abs. 2, lit. b)
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 33 Abs. 2, lit. e)
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 35 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 43
+
+Titel geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 43 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+Titel VII.2.
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 51 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 51a
+
+eingefügt
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 52 Abs. 1
+
+geändert
+
+KB 09.12.2017
+
+bis
+
+19
+
+300.100
+
+Gesundheitsgesetz
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+06.12.2017
+
+01.05.2018
+
+§ 52 Abs. 2
+
+geändert
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 60 Abs. 2
+
+eingefügt
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 60 Abs. 3
+
+eingefügt
+
+KB 09.12.2017
+
+06.12.2017
+
+01.05.2018
+
+§ 63 Abs. 1, lit. c)
+
+geändert
+
+KB 09.12.2017
+
+13.02.2019
+
+01.07.2020
+
+§ 63 Abs. 5
+
+eingefügt
+
+KB 16.02.2019
+
+13.02.2019
+
+01.07.2020
+
+§ 64c
+
+eingefügt
+
+KB 16.02.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 17 Abs. 1
+
+geändert
+
+KB 19.10.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 22 Abs. 2
+
+geändert
+
+KB 19.10.2019
+
+11.12.2019
+
+01.03.2020
+
+Titel V.4.
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 24 Abs. 1
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 25 Abs. 1
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 27 Abs. 3
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 27 Abs. 3, lit. a )
+
+eingefügt
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 27 Abs. 3, lit. cbis)
+
+eingefügt
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+ter
+
+§ 27 Abs. 3, lit. c )
+
+eingefügt
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 27 Abs. 3, lit. jbis)
+
+eingefügt
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 30 Abs. 1
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 30 Abs. 1, lit. a)
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 30 Abs. 1, lit. a )
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 30 Abs. 1, lit. ater)
+
+eingefügt
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 30 Abs. 1, lit. b)
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 30 Abs. 1, lit. c)
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 30 Abs. 1, lit. d)
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 30 Abs. 1, lit. e)
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 32 Abs. 1, lit. d)
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 35 Abs. 1
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 52 Abs. 1
+
+geändert
+
+KB 14.12.2019
+
+11.12.2019
+
+01.07.2020
+
+§ 64a
+
+eingefügt
+
+KB 14.12.2019
+
+11.12.2019
+
+01.07.2020
+
+§ 64b
+
+eingefügt
+
+KB 14.12.2019
+
+11.12.2019
+
+01.03.2020
+
+§ 69a
+
+eingefügt
+
+KB 14.12.2019
+
+19.05.2021
+
+01.03.2023
+
+§ 27 Abs. 6
+
+eingefügt
+
+KB 22.05.2021
+
+bis
+
+bis
+
+20
+
+300.100
+
+Gesundheitsgesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+21.09.2011
+
+01.01.2012
+
+Erstfassung
+
+KB 24.09.2011
+
+Ingress
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 6 Abs. 1
+
+19.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 6 Abs. 3
+
+19.12.2013
+
+01.01.2014
+
+aufgehoben
+
+-
+
+§ 6 Abs. 4
+
+19.12.2013
+
+01.01.2014
+
+aufgehoben
+
+-
+
+§ 6 Abs. 5
+
+19.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 7a
+
+06.12.2017
+
+01.05.2018
+
+eingefügt
+
+KB 09.12.2017
+
+§ 8 Abs. 1bis
+
+06.12.2017
+
+01.05.2018
+
+eingefügt
+
+KB 09.12.2017
+
+§ 17 Abs. 1
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 19.10.2019
+
+Titel IV.5.
+
+19.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 19 Abs. 1
+
+19.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 19 Abs. 2
+
+19.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 19 Abs. 3
+
+19.12.2013
+
+01.01.2014
+
+aufgehoben
+
+-
+
+§ 20 Abs. 5
+
+19.12.2013
+
+01.01.2014
+
+geändert
+
+-
+
+§ 22 Abs. 2
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 19.10.2019
+
+Titel V.3.
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 23 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+Titel V.4.
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+Titel V.4.
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 24 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 24 Abs. 1
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 25 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 25 Abs. 1
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 25 Abs. 3
+
+19.12.2013
+
+01.01.2013
+
+geändert
+
+-
+
+§ 25 Abs. 4
+
+19.12.2013
+
+01.01.2013
+
+eingefügt
+
+-
+
+§ 27 Abs. 3
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 27 Abs. 3
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 27 Abs. 3, lit. abis)
+
+11.12.2019
+
+01.03.2020
+
+eingefügt
+
+KB 14.12.2019
+
+bis
+
+§ 27 Abs. 3, lit. b )
+
+06.12.2017
+
+01.05.2018
+
+eingefügt
+
+KB 09.12.2017
+
+§ 27 Abs. 3, lit. cbis)
+
+11.12.2019
+
+01.03.2020
+
+eingefügt
+
+KB 14.12.2019
+
+§ 27 Abs. 3, lit. cter)
+
+11.12.2019
+
+01.03.2020
+
+eingefügt
+
+KB 14.12.2019
+
+§ 27 Abs. 3, lit. j )
+
+11.12.2019
+
+01.03.2020
+
+eingefügt
+
+KB 14.12.2019
+
+§ 27 Abs. 5
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 27 Abs. 6
+
+19.05.2021
+
+01.03.2023
+
+eingefügt
+
+KB 22.05.2021
+
+Titel VI.1.
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 30 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 30 Abs. 1
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 30 Abs. 1, lit. a)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 30 Abs. 1, lit. a)
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 30 Abs. 1, lit. a )
+
+06.12.2017
+
+01.05.2018
+
+eingefügt
+
+KB 09.12.2017
+
+§ 30 Abs. 1, lit. abis)
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+ter
+
+§ 30 Abs. 1, lit. a )
+
+11.12.2019
+
+01.03.2020
+
+eingefügt
+
+KB 14.12.2019
+
+§ 30 Abs. 1, lit. b)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 30 Abs. 1, lit. b)
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 30 Abs. 1, lit. c)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 30 Abs. 1, lit. c)
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 30 Abs. 1, lit. d)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+bis
+
+bis
+
+21
+
+300.100
+
+Gesundheitsgesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 30 Abs. 1, lit. d)
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 30 Abs. 1, lit. e)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 30 Abs. 1, lit. e)
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 31 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+bis
+
+§ 32 Abs. 1, lit. c )
+
+06.12.2017
+
+01.05.2018
+
+eingefügt
+
+KB 09.12.2017
+
+§ 32 Abs. 1, lit. d)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 32 Abs. 1, lit. d)
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 33 Abs. 2, lit. b)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 33 Abs. 2, lit. e)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 35 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 35 Abs. 1
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 43
+
+06.12.2017
+
+01.05.2018
+
+Titel geändert
+
+KB 09.12.2017
+
+§ 43 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+Titel VII.2.
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 51 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 51a
+
+06.12.2017
+
+01.05.2018
+
+eingefügt
+
+KB 09.12.2017
+
+§ 52 Abs. 1
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 52 Abs. 1
+
+11.12.2019
+
+01.03.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 52 Abs. 2
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 60 Abs. 2
+
+06.12.2017
+
+01.05.2018
+
+eingefügt
+
+KB 09.12.2017
+
+§ 60 Abs. 3
+
+06.12.2017
+
+01.05.2018
+
+eingefügt
+
+KB 09.12.2017
+
+§ 63 Abs. 1, lit. c)
+
+06.12.2017
+
+01.05.2018
+
+geändert
+
+KB 09.12.2017
+
+§ 63 Abs. 5
+
+13.02.2019
+
+01.07.2020
+
+eingefügt
+
+KB 16.02.2019
+
+§ 64a
+
+11.12.2019
+
+01.07.2020
+
+eingefügt
+
+KB 14.12.2019
+
+§ 64b
+
+11.12.2019
+
+01.07.2020
+
+eingefügt
+
+KB 14.12.2019
+
+§ 64c
+
+13.02.2019
+
+01.07.2020
+
+eingefügt
+
+KB 16.02.2019
+
+Titel X.
+
+10.12.2014
+
+10.05.2015
+
+geändert
+
+-
+
+Titel X.2.
+
+10.12.2014
+
+10.05.2015
+
+geändert
+
+-
+
+§ 67 Abs. 1
+
+10.12.2014
+
+10.05.2015
+
+geändert
+
+-
+
+§ 67 Abs. 2
+
+10.12.2014
+
+10.05.2015
+
+eingefügt
+
+-
+
+§ 69a
+
+11.12.2019
+
+01.03.2020
+
+eingefügt
+
+KB 14.12.2019
+
+22
