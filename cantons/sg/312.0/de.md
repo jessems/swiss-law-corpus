@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.0"
 title: "Verordnung über die Ausübung der medizinischen Berufe"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.0/versions/3166/show_as_json"
+version: "2023-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.0/versions/3436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13885"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausübung der medizinischen Berufe
 
 (VMB)
 
-vom 21.06.2011 (Stand 01.06.2021)
+vom 21.06.2011 (Stand 01.03.2023)
 
 Die Regierung des Kantons St.Gallen
 
@@ -82,7 +82,12 @@ als Verordnung:[^3]
 <sup>1</sup> Keiner Bewilligung bedarf, wer:
 
 - a) in öffentlichen Einrichtungen tätig ist;
-- b) in Einrichtungen nach Art. 5 der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011[^5] tätig ist.
+- b)\* in Einrichtungen nach Art. 5 der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011[^5] tätig ist;
+- c)\* die klinische Ausbildung als Teil der universitären Ausbildung absolviert.
+
+<sup>2</sup> Die Voraussetzungen nach Art. 26 Abs. 1 und 2 dieses Erlasses gelten auch für ordentliche Assistenzen, die nach Abs. 1 dieser Bestimmung von der Bewilligungspflicht ausgenommen sind.\*
+
+<sup>3</sup> Die Ausnahmen von der Bewilligungspflicht gelten nicht für die ausserordentliche Assistenz nach Art. 26a dieses Erlasses.\*
 
 ###### Art. 7 Gesuch
 
@@ -224,15 +229,23 @@ als Verordnung:[^3]
 
 <sup>2</sup> Der Tierärztin oder dem Tierarzt wird die Bewilligung für die Stellvertretung erteilt, wenn die Stellvertreterin oder der Stellvertreter ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.
 
-###### Art. 26 b) Assistenz
+###### Art. 26 b) ordentliche Assistenz\*
 
-<sup>1</sup> Der Ärztin und dem Arzt sowie der Chiropraktorin und dem Chiropraktor wird die Bewilligung für die Assistenz erteilt, wenn die Assistentin oder der Assistent ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt und sich im entsprechenden Fachbereich in Weiterbildung befindet.
+<sup>1</sup> Der Ärztin und dem Arzt sowie der Chiropraktorin und dem Chiropraktor wird die Bewilligung für die ordentliche Assistenz erteilt, wenn die Assistentin oder der Assistent ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt und sich im entsprechenden Fachbereich in Weiterbildung befindet.\*
 
-<sup>2</sup> Der Zahnärztin und dem Zahnarzt sowie der Tierärztin und dem Tierarzt wird die Bewilligung für die Assistenz erteilt, wenn die Assistentin oder der Assistent ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.
+<sup>2</sup> Der Zahnärztin und dem Zahnarzt sowie der Tierärztin und dem Tierarzt wird die Bewilligung für die ordentliche Assistenz erteilt, wenn die Assistentin oder der Assistent ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.\*
 
 <sup>3</sup> Die Bewilligung wird befristet.
 
-<sup>4</sup> Für jede Vollzeitstelle werden höchstens zwei Assistenzstellen bewilligt.
+<sup>4</sup> Für jede Vollzeitstelle werden höchstens 400 Stellenprozente ordentliche Assistenz bewilligt. Vorbehalten bleiben Einschränkungen aufgrund der Bundesgesetzgebung über die Krankenversicherung.[^11]\*
+
+###### Art. 26a\* c) ausserordentliche Assistenz
+
+<sup>1</sup> Die ausserordentliche Assistenz dient der direkten Zulassung zur eidgenössischen Prüfung in Humanmedizin nach den Richtlinien der eidgenössischen Medizinalberufekommission[^12] für Personen, die keinen schweizerischen Studienabschluss in Humanmedizin haben.
+
+<sup>2</sup> Einer Person, die als Ärztin oder Arzt im Register nach Art. 51 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006[^13] eingetragen ist, aber kein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt, kann die Bewilligung für eine ausserordentliche Assistenz erteilt werden.
+
+<sup>3</sup> Die ausserordentliche Assistenz wird auf die Dauer der klinischen Tätigkeit beschränkt, die für die Zulassung nach Abs. 1 dieser Bestimmung erforderlich ist. Der geplante Beschäftigungsgrad wird berücksichtigt.
 
 ###### Art. 27 Verweigerung und Entzug
 
@@ -240,29 +253,29 @@ als Verordnung:[^3]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 28 [^11]
+###### Art. 28 [^14]
 
-###### Art. 29 [^12]
+###### Art. 29 [^15]
 
-###### Art. 30 [^13]
+###### Art. 30 [^16]
 
-###### Art. 31 [^14]
+###### Art. 31 [^17]
 
-###### Art. 32 [^15]
+###### Art. 32 [^18]
 
-###### Art. 33 [^16]
+###### Art. 33 [^19]
 
-###### Art. 34 [^17]
+###### Art. 34 [^20]
 
-###### Art. 35 [^18]
+###### Art. 35 [^21]
 
-###### Art. 36 [^19]
+###### Art. 36 [^22]
 
-###### Art. 37 [^20]
+###### Art. 37 [^23]
 
 ###### Art. 38 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 1981[^21] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 1981[^24] wird aufgehoben.
 
 ###### Art. 39 Übergangsbestimmung
 
@@ -279,6 +292,10 @@ nGS 46–90
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–90 | 21.06.2011 | 01.09.2011 |
+| Art. 6, Abs. 1, b) | geändert | 2022-077 | 20.12.2022 | 01.03.2023 |
+| Art. 6, Abs. 1, c) | eingefügt | 2022-077 | 20.12.2022 | 01.03.2023 |
+| Art. 6, Abs. 2 | eingefügt | 2022-077 | 20.12.2022 | 01.03.2023 |
+| Art. 6, Abs. 3 | eingefügt | 2022-077 | 20.12.2022 | 01.03.2023 |
 | Art. 7, Abs. 2 | geändert | 2021-042 | 11.05.2021 | 01.06.2021 |
 | Art. 7, Abs. 2, a) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
 | Art. 7, Abs. 2, b) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
@@ -287,6 +304,11 @@ nGS 46–90
 | Art. 7, Abs. 2, e) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
 | Art. 7, Abs. 3 | geändert | 2021-042 | 11.05.2021 | 01.06.2021 |
 | Art. 8, Abs. 2 | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 26 | Artikeltitel geändert | 2022-077 | 20.12.2022 | 01.03.2023 |
+| Art. 26, Abs. 1 | geändert | 2022-077 | 20.12.2022 | 01.03.2023 |
+| Art. 26, Abs. 2 | geändert | 2022-077 | 20.12.2022 | 01.03.2023 |
+| Art. 26, Abs. 4 | geändert | 2022-077 | 20.12.2022 | 01.03.2023 |
+| Art. 26a | eingefügt | 2022-077 | 20.12.2022 | 01.03.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -301,6 +323,15 @@ nGS 46–90
 | 11.05.2021 | 01.06.2021 | Art. 7, Abs. 2, e) | aufgehoben | 2021-042 |
 | 11.05.2021 | 01.06.2021 | Art. 7, Abs. 3 | geändert | 2021-042 |
 | 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2 | aufgehoben | 2021-042 |
+| 20.12.2022 | 01.03.2023 | Art. 6, Abs. 1, b) | geändert | 2022-077 |
+| 20.12.2022 | 01.03.2023 | Art. 6, Abs. 1, c) | eingefügt | 2022-077 |
+| 20.12.2022 | 01.03.2023 | Art. 6, Abs. 2 | eingefügt | 2022-077 |
+| 20.12.2022 | 01.03.2023 | Art. 6, Abs. 3 | eingefügt | 2022-077 |
+| 20.12.2022 | 01.03.2023 | Art. 26 | Artikeltitel geändert | 2022-077 |
+| 20.12.2022 | 01.03.2023 | Art. 26, Abs. 1 | geändert | 2022-077 |
+| 20.12.2022 | 01.03.2023 | Art. 26, Abs. 2 | geändert | 2022-077 |
+| 20.12.2022 | 01.03.2023 | Art. 26, Abs. 4 | geändert | 2022-077 |
+| 20.12.2022 | 01.03.2023 | Art. 26a | eingefügt | 2022-077 |
 
 [^1]: SR 811.11.
 [^2]: sGS 311.1.
@@ -312,9 +343,9 @@ nGS 46–90
 [^8]: SR 818.141.1.
 [^9]: SR 311.0.
 [^10]: sGS 314.3.
-[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: SR 832.1.
+[^12]: Art. 49 f. MedBG.
+[^13]: SR 811.11; abgekürzt MedBG.
 [^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -322,4 +353,7 @@ nGS 46–90
 [^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^21]: nGS 27–49 (sGS 312.0).
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^24]: nGS 27–49 (sGS 312.0).
