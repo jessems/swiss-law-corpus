@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "160"
 title: "Gesetz über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/160/versions/2926/show_as_json"
+version: "2023-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/160/versions/4052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10742"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Finanzhaushalt der Gemeinden
 
 (FHGG)
 
-vom 20.06.2016 (Stand 01.01.2018)
+vom 20.06.2016 (Stand 01.03.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 <sup>2</sup> Der Entwurf des Budgets ist Bestandteil des Aufgaben- und Finanzplans und entspricht dessen erstem Planjahr.
 
-<sup>3</sup> In Gemeinden, in denen die Stimmberechtigten ihre Befugnisse im Urnenverfahren ausüben, führt der Gemeinderat vorgängig eine Orientierungsveranstaltung durch.
+<sup>3</sup> In Gemeinden, in denen die Stimmberechtigten ihre Befugnisse im Urnenverfahren ausüben, führt der Gemeinderat vorgängig eine Orientierungsveranstaltung durch. In ausserordentlichen Situationen gemäss § 18 Absatz 2<sup>bis</sup> des Stimmrechtsgesetzes vom 25. Oktober 1988 informiert der Gemeinderat die Stimmberechtigten mit einem erläuternden Bericht. \*
 
 ###### § 11 Inhalt
 
@@ -670,12 +670,14 @@ G 2016 173
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.06.2016 | 01.01.2018 | Erstfassung | G 2016 173 |
+| § 10 Abs. 3 | 28.11.2022 | 01.03.2023 | geändert | G 2023-019 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 20.06.2016 | 01.01.2018 | Erlass | Erstfassung | G 2016 173 |
+| 28.11.2022 | 01.03.2023 | § 10 Abs. 3 | geändert | G 2023-019 |
 
 [^1]: vgl. Geschäft B 14-2015 unter www.kantonsrat.lu.ch
 [^2]: SRL Nr. 170
