@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/220496/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
 
 770.11
 Energiereglement (EnR)
-vom 05.11.2019 (Fassung in Kraft getreten am 01.07.2022)
+vom 05.11.2019 (Fassung in Kraft getreten am 01.03.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Energiegesetz des Bundes vom 30. September 2016 (EnG);
@@ -1102,43 +1102,12 @@ Diese Massnahme kann nicht mit anderen Fördermassnahmen zur Verbesserung der Ge
 3
 
 Art. 52
-Neubau Minergie-P (M-016 HFM 2015)
-1
-Das Gebäude ist förderberechtigt, wenn es über ein Minergie-P-Zertifikat
-verfügt.
-2
-Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
-Erreichter Standard
 
-Einfamilienhaus
+…
 
-Mehrfamilienhaus
+Art. 53
 
-Nicht-Wohnbau
-
-Minergie-P
-
-75 Fr./m² EBF
-
-40 Fr./m² EBF
-
-30 Fr./m² EBF
-
-Zusatzbeitrag Minergie-A
-
-10 Fr./m² EBF
-
-10 Fr./m² EBF
-
-10 Fr./m² EBF
-
-Zusatzbeitrag ECO
-
-5 Fr./m² EBF
-
-5 Fr./m² EBF
-
-5 Fr./m² EBF
+…
 
 2)
 
@@ -1149,28 +1118,6 @@ Anmerkung des Autors: EBF = Energiebezugsfläche.
 770.11
 
 Energie – R
-
-Art. 53
-Neubau GEAK A/A (M-017 HFM 2015)
-1
-Das Gebäude ist förderberechtigt, wenn es über einen GEAK der Effizienzklasse A für die Gebäudehülle und die Gesamtenergieeffizienz verfügt.
-2
-Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
-Erreichter Standard
-
-Einfamilienhaus
-
-Mehrfamilienhaus
-
-Nicht-Wohnbau
-
-GEAK A/A
-
-65 Fr./m² EBF
-
-35 Fr./m² EBF
-
-25 Fr./m² EBF
 
 Art. 54
 
@@ -1201,28 +1148,27 @@ eines Ein- oder Mehrfamilienhauses, einschliesslich Stockwerkeigentum, ausrüste
 b) Die Nennleistung pro Ladestation muss mindestens 11 kW betragen.
 c) Der technische Anschluss der Anlage muss vom Verteilnetzbetreiber
 genehmigt werden.
-24
-
-770.11
-
-Energie – R
-
-d)
-
-Die Ladestation wird allein mit Strom aus erneuerbaren Energiequellen
+d) Die Ladestation wird allein mit Strom aus erneuerbaren Energiequellen
 betrieben. Der Strom wird vor Ort erzeugt oder beim Elektrizitätsversorgungsunternehmen erworben.
 e) Die Anlage muss kontrolliert und mit einem Sicherheitsnachweis im
 Sinne der Verordnung des Bundesrats vom 7. November 2001 über
 elektrische Niederspannungsinstallationen (NIV) zum Betrieb freigegeben werden.
 f)
 Pro Wohneinheit kann nur eine Ladestation gefördert werden.
-2
+24
+
+770.11
+
+Energie – R
+
 Die Finanzhilfe wird nach den folgenden Grundsätzen festgelegt:
 a) 500 Franken für eine Ladestation an einem neuen Parkplatz;
 b) 1000 Franken für eine Ladestation an einem bestehenden Parkplatz.
 3
 Die Massnahme gilt bis spätestens am 31. Dezember 2023 oder bis die dafür
 bereitgestellten Mittel aufgebraucht sind.
+2
+
 Art. 54b Gebäudeenergieausweis der Kantone Plus (GEAK® Plus)
 1
 Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
@@ -1241,6 +1187,15 @@ Bei mehreren Gebäude-Identifikationsnummern (eidgenössischer Gebäudeidentifik
 Die Finanzhilfe wird nach den folgenden Grundsätzen festgelegt:
 a) 1000 Franken für ein Einfamilienhaus;
 b) 1500 Franken für alle anderen Gebäudekategorien.
+3
+Die Massnahme gilt bis spätestens am 31. Dezember 2024 oder bis die dafür
+bereitgestellten Mittel aufgebraucht sind.
+Art. 55
+Besondere Vorhaben
+1
+Der Staatsrat ist befugt, gestützt auf eine Analyse und einen Bericht des
+Amts über die Gewährung von Finanzhilfen für besondere Vorhaben zu entscheiden, die für die Umsetzung der energiepolitischen Ziele des Kantons
+von besonderem Interesse sind.
 
 25
 
@@ -1248,16 +1203,6 @@ b) 1500 Franken für alle anderen Gebäudekategorien.
 
 Energie – R
 
-Die Massnahme gilt bis spätestens am 31. Dezember 2024 oder bis die dafür
-bereitgestellten Mittel aufgebraucht sind.
-3
-
-Art. 55
-Besondere Vorhaben
-1
-Der Staatsrat ist befugt, gestützt auf eine Analyse und einen Bericht des
-Amts über die Gewährung von Finanzhilfen für besondere Vorhaben zu entscheiden, die für die Umsetzung der energiepolitischen Ziele des Kantons
-von besonderem Interesse sind.
 Art. 56
 Entscheidungsverfahren
 1
@@ -1278,20 +1223,34 @@ im Rahmen der im Staatshaushalt zur Verfügung stehenden Mittel ausgeführt.
 6
 Die Beitragsempfänger sind während fünf Jahren nach Inbetriebnahme der
 Anlagen verpflichtet, auf Verlangen des Amts Betriebsbilanzen für diese Anlagen vorzulegen.
+Art. 56a Höchstbetrag der Finanzhilfen
+1
+Die Finanzhilfe für die Massnahmen nach Buchstaben a-h beträgt höchstens
+100'000 Franken pro Massnahme.
+a) M-01 (Art. 42);
+b) M-03 (Art. 44);
+c) M-04 (Art. 45);
+d) M-06 (Art. 47);
+e) M-07 (Art. 48);
+f)
+M-10 (Art. 50);
+g) M-12 (Art. 51);
+h) M-18 (Art. 54).
 Art. 57
 Analyse der Effizienz der Fördermassnahmen
 1
 Das Amt legt dem Staatsrat alle zwei Jahre einen Bericht über die Effizienz
 der laufenden Fördermassnahmen vor.
-2
-Gestützt auf den vom Amt erstellten Bericht beurteilt der Staatsrat, ob unter
-Berücksichtigung der verfügbaren finanziellen Mittel und der zu erreichenden energiepolitischen Ziele eine Anpassung der Fördermassnahmen erforderlich ist.
 
 26
 
 770.11
 
 Energie – R
+
+Gestützt auf den vom Amt erstellten Bericht beurteilt der Staatsrat, ob unter
+Berücksichtigung der verfügbaren finanziellen Mittel und der zu erreichenden energiepolitischen Ziele eine Anpassung der Fördermassnahmen erforderlich ist.
+2
 
 13
 
@@ -1332,6 +1291,11 @@ Art. A2-1
 1
 Der gewichtete Energiebedarf pro Jahr für Heizung, Warmwasser, Lüftung
 und Klimatisierung in Neubauten darf die folgenden Grenzwerte nicht überschreiten:
+27
+
+770.11
+
+Energie – R
 Gebäudekategorie
 
 Bezeichnung
@@ -1355,17 +1319,6 @@ III
 Verwaltung
 
 40 kWh/m²
-
-27
-
-770.11
-
-Energie – R
-Gebäudekategorie
-
-Bezeichnung
-
-Grenzwert EHWLK
 
 IV
 
@@ -1469,19 +1422,7 @@ mind. 2 % der EBF
 
 (⊠) (⊠) (⊠) (⊠) ⊠
 
-3.
-
-U-Wert opake Bauteile gegen aussen:
-0,15 W/(m²·K); U-Wert Fenster: 1,00
-W/(m²·K);
-
-⊠
-
 28
-
-⊠
-
-⊠
 
 E
 
@@ -1507,6 +1448,18 @@ E
 F
 
 G
+
+3.
+
+U-Wert opake Bauteile gegen aussen:
+0,15 W/(m²·K); U-Wert Fenster: 1,00
+W/(m²·K);
+
+⊠
+
+⊠
+
+⊠
 
 4.
 
@@ -1545,8 +1498,6 @@ Art. A3-2
 1
 Zusätzliche Bedingungen:
 a) Die Jahresarbeitszahl für gasbetriebene Wärmepumpen muss mindestens 1,4 betragen.
-b) Der Wirkungsgrad der Wärmerückgewinnung bei einer kontrollierten
-Wohnungslüftung muss mindestens 80 % betragen.
 
 29
 
@@ -1554,10 +1505,13 @@ Wohnungslüftung muss mindestens 80 % betragen.
 
 Energie – R
 
+b)
 c)
 
 A4
 
+Der Wirkungsgrad der Wärmerückgewinnung bei einer kontrollierten
+Wohnungslüftung muss mindestens 80 % betragen.
 Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA, oder
 erneuerbaren Energien, sofern der fossile Anteil höchstens 30 % beträgt.
 ANHANG 4 – Standardlösungen für den Wärmeerzeugerersatz
@@ -1583,8 +1537,6 @@ b) Anschluss an ein Fernwärmenetz, dessen Hauptenergiequelle erneuerbar ist;
 c) Wärmepumpenboiler, der an die Heizanlage angeschlossen ist, und eine
 Photovoltaikanlage. Bedingung: Leistung der Photovoltaikanlage ≥ 5
 Wp/m² Energiebezugsfläche;
-d) Mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger mit bivalent betriebenem fossilem Spitzenlastkessel – Bedingung: Der Grundlast-Wärmeerzeuger wird mit erneuerbaren Energien
-betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und deckt mindestens 50 % des Wärmebedarfs;
 
 30
 
@@ -1592,10 +1544,14 @@ betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und d
 
 Energie – R
 
+d)
+
 e)
 f)
 g)
 
+Mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger mit bivalent betriebenem fossilem Spitzenlastkessel – Bedingung: Der Grundlast-Wärmeerzeuger wird mit erneuerbaren Energien
+betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und deckt mindestens 50 % des Wärmebedarfs;
 Einbau einer Wärmepumpe für Heizung und Wassererwärmung;
 Einbau einer automatischen Holzfeuerung für Heizung und Wassererwärmung;
 Bezug von erneuerbaren gasförmigen oder flüssigen Brennstoffen mithilfe von Zertifikaten. Diese Ersatzlösung ist nur zulässig, wenn die Bedingungen nach Artikel A4-3 erfüllt sind.
@@ -1617,6 +1573,13 @@ Energiebezugsfläche (m²) × 100 kWh (pro m² und pro Jahr) × 20 Jahre × 0,4*
 * Die 100 kWh entsprechen dem voraussichtlichen jährlichen Energiebedarf
 für Heizung und Wassererwärmung. Der Faktor von 0,4 entspricht dem erforderlichen Anteil an erneuerbaren Energien (20 %) dividiert durch den
 Gewichtungsfaktor (0,5).
+
+31
+
+770.11
+
+Energie – R
+
 A5
 
 ANHANG 5 – Minimale Dämmstärken bei Wassererwärmern
@@ -1625,12 +1588,6 @@ und Warmwasser- und Wärmespeichern (Art. 17 Abs. 1)
 Art. A5-1
 1
 Wassererwärmer und Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen Anforderungen bestehen, müssen bezüglich allseitiger Wärmedämmung die folgenden Dämmstärken einhalten:
-
-31
-
-770.11
-
-Energie – R
 Speicherinhalt in Litern Dämmstärke
 
 Dämmstärke
@@ -1739,6 +1696,11 @@ Art. A7-1
 1
 Bei erdverlegten Leitungen dürfen die folgenden Werte nicht überschritten
 werden:
+32
+
+770.11
+
+Energie – R
 DN
 
 Zoll
@@ -1786,18 +1748,6 @@ Flexible Rohre sowie Doppelrohre
 0,22 W/(m·K)
 
 0,27 W/(m·K)
-32
-
-770.11
-
-Energie – R
-DN
-
-Zoll
-
-Starre Rohre
-
-Flexible Rohre sowie Doppelrohre
 
 65
 
@@ -1865,51 +1815,81 @@ Beschluss
 05.11.2019
 14.06.2022
 14.06.2022
+14.02.2023
+14.02.2023
+14.02.2023
 
 Berührtes Element
 Erlass
 Art. 54a
 Art. 54b
+Art. 52
+Art. 53
+Art. 56a
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+eingefügt
 
 Inkrafttreten
 01.01.2020
 01.07.2022
 01.07.2022
+01.03.2023
+01.03.2023
+01.03.2023
 
 Quelle (ASF seit 2002)
 2019_095
 2022_071
 2022_071
+2023_018
+2023_018
+2023_018
 
 Inkrafttreten
 01.01.2020
+01.03.2023
+01.03.2023
 01.07.2022
 01.07.2022
+01.03.2023
 
 Quelle (ASF seit 2002)
 2019_095
+2023_018
+2023_018
 2022_071
 2022_071
+2023_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 52
+Art. 53
 Art. 54a
 Art. 54b
+Art. 56a
 
 Änderungstyp
 Grunderlass
+aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 
 Beschluss
 05.11.2019
+14.02.2023
+14.02.2023
 14.06.2022
 14.06.2022
+14.02.2023
 
 34
