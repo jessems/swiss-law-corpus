@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.66"
 title: "Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle"
 lang: "de"
-version: "2017-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.66/versions/7448/show_as_json"
+version: "2023-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.66/versions/7741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6207"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle
 
-vom 28.03.2017 (Fassung in Kraft getreten am 01.05.2017)
+vom 28.03.2017 (Fassung in Kraft getreten am 01.03.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -58,7 +58,7 @@ beschliesst:
   -  Alpakas über 2-jährig:
 - h) Geflügel
   -  Truthühner und Gänse jeden Alters:
-  -  Junghennen, Junghähne und Küken (ohne Mastpoulets): Fr.
+  -  Junghennen, Junghähne und Küken (ohne Mastpoulets):
   -  Legehennen, Zuchthennen und -hähne (Lege- und Mastlinien):
   -  Mastpoulets jeden Alters
   -  Standardrasse:
@@ -104,9 +104,61 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 28.03.2017 | Erlass | Grunderlass | 01.05.2017 | 2017_029 |
+| 28.02.2023 | Art. 1 Abs. 1, a), 1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, a), 2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, a), 3. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, b), 1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, b), 2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, c), 1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, c), 2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, c), 3. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, d), 1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, d), 2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, e), 1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, e), 2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, f), 1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, f), 2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, g), 1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, g), 2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, g), 3. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, g), 4. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, h), 1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, h), 2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, h), 3. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, h), 4.1. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, h), 4.2. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, h), 5. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, h), 6. | geändert | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 Abs. 1, i) | geändert | 01.03.2023 | 2023_020 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.03.2017 | 01.05.2017 | 2017_029 |
+| Art. 1 Abs. 1, a), 1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, a), 2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, a), 3. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, b), 1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, b), 2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, c), 1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, c), 2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, c), 3. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, d), 1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, d), 2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, e), 1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, e), 2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, f), 1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, f), 2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, g), 1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, g), 2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, g), 3. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, g), 4. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, h), 1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, h), 2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, h), 3. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, h), 4.1. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, h), 4.2. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, h), 5. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, h), 6. | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 Abs. 1, i) | geändert | 28.02.2023 | 01.03.2023 | 2023_020 |

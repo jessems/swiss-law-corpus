@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.66"
 title: "Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle"
 lang: "fr"
-version: "2017-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.66/versions/7448/show_as_json"
+version: "2023-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.66/versions/7741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6207"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les primes et les taxes pour l'élimination des déchets animaux
 
-du 28.03.2017 (version entrée en vigueur le 01.05.2017)
+du 28.03.2017 (version entrée en vigueur le 01.03.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -34,7 +34,7 @@ Arrête:
 - a) Espèce bovine
   -  animaux jusqu'à 160 jours:
   -  animaux de plus de 160 jours jusqu'à 730 jours:
-  -  animaux de plus de 730 jours: Fr.
+  -  animaux de plus de 730 jours:
 - b) Espèce chevaline
   -  équidés jusqu'à 30 mois ainsi que poneys, petits chevaux et ânes:
   -  chevaux, mulets et bardots de plus de 30 mois:
@@ -57,7 +57,7 @@ Arrête:
   -  alpagas de moins de 2 ans:
   -  alpagas de plus de 2 ans:
 - h) Volaille
-  -  dindes et oies de tout âge: Fr.
+  -  dindes et oies de tout âge:
   -  poulettes, jeunes coqs et poussins (sans les poulets de chair):
   -  poules pondeuses, poules et coqs d'élevage (souches de ponte et de chair):
   -  poulets de chair de tout âge
@@ -104,9 +104,61 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 28.03.2017 | Acte | acte de base | 01.05.2017 | 2017_029 |
+| 28.02.2023 | Art. 1 al. 1, a), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, a), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, a), 3. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, b), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, b), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, c), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, c), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, c), 3. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, d), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, d), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, e), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, e), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, f), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, f), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, g), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, g), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, g), 3. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, g), 4. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 3. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 4.1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 4.2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 5. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 6. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, i) | modifié | 01.03.2023 | 2023_020 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 28.03.2017 | 01.05.2017 | 2017_029 |
+| Art. 1 al. 1, a), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, a), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, a), 3. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, b), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, b), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, c), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, c), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, c), 3. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, d), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, d), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, e), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, e), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, f), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, f), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, g), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, g), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, g), 3. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, g), 4. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 3. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 4.1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 4.2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 5. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 6. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, i) | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
