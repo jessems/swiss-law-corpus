@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "823.1"
 title: "Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/823.1/versions/2790/show_as_json"
+version: "2023-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/823.1/versions/3183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18647"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur les travailleurs détachés et de 
 
 (LALDétLTN)
 
-du 12.05.2016 (état 01.01.2021)
+du 12.05.2016 (état 01.03.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -94,35 +94,80 @@ ordonne:[^1]
 
 <sup>6</sup> Le Conseil d’Etat règle les exigences posées à l’endroit des inspecteurs de l’emploi, notamment les formations et les compétences professionnelles dont ils doivent bénéficier. \*
 
-###### Art. 4a \* Moyens de contrôle individuels informatisés
+###### Art. 4a \* Moyen de contrôle individuel informatisé \*
 
-<sup>1</sup> Le Conseil d’Etat peut autoriser un ou plusieurs exploitants privés, qui en font la demande, à introduire un dispositif d’identification des travailleurs, notamment sous forme de cartes ou de badges individuels.
+<sup>1</sup> L’Etat établit, dans certains secteurs et professions, en accord avec les partenaires sociaux, un moyen de contrôle individuel informatisé permettant de vérifier de manière facilitée que les travailleurs et leur employeur respectent les conditions cumulatives prévues aux lettres a à e de l'alinéa 2 du présent article. \*
 
-<sup>2</sup> Ces moyens de contrôle visent à vérifier de manière facilitée si les personnes contrôlées et leur employeur respectent les conditions de travail et de salaires qui leur sont applicables.
+<sup>2</sup> Le moyen de contrôle individuel est octroyé aux travailleurs engagés auprès d’entités IDE au sens de la loi fédérale sur le numéro d’identification des entreprises (LIDE) qui: \*
 
-<sup>3</sup> Les données y afférentes sont exclusivement hébergées auprès de l’Administration cantonale valaisanne, afin de garantir le respect des droits de la personnalité des travailleurs concernés et de la législation en matière de protection des données.
+- a) \* respectent les dispositions relatives à la protection des travailleurs, les conditions de travail au sens de l’article 8 LcAIMP et les obligations en matière d’annonce et d’autorisation mentionnées dans la loi fédérale sur le travail au noir et la loi fédérale sur les travailleurs détachés;
+- b) \* sont à jour avec le décompte auprès des caisses sociales fédérales et cantonales obligatoires;
+- c) \* ne font pas l’objet de poursuites pour des montants dus en lien avec des salaires ou cotisations impayés;
+- d) \* n’ont pas fait, elles-mêmes ou l’un de ses organes, l’objet d’une condamnation, d’une sanction, en lien avec la LDét ou en matière d’annonce et d’autorisation mentionnées dans la LTN, prononcée par une autorité pour une infraction ou une violation de la loi commise dans les 5 ans précédant le dépôt de la demande d’octroi du moyen de contrôle;
+- e) \* n’ont pas fait elles-mêmes l'objet d’une décision d’exclusion des marchés publics toujours en force prononcée pour non-respect de l'article 44 alinéa 2 lettre f ou g AIMP.
 
-<sup>4</sup> Toute demande particulière portant sur l’octroi de ces moyens de contrôle à une personne ou à une entreprise doit être transmise au Service pour validation, lequel s’assurera, initialement, puis à échéances régulières, en collaboration avec la commission professionnelle paritaire, les institutions d’assurances sociales et les services compétents que la personne ou l’entreprise requérante et ses travailleurs:
+<sup>3</sup> Ce n’est que lorsque les conditions visées à l'alinéa précédent sont cumulativement remplies que le moyen de contrôle individuel peut être délivré aux travailleurs. Le respect de ces conditions est vérifié à échéances régulières et tout non-respect à l’une des conditions peut constituer un motif de retrait. \*
 
-- a) respectent les dispositions afférentes aux conditions de travail et de salaires qui lui sont applicables, en particulier des dispositions applicables au sens des conventions collectives de travail;
-- b) sont affiliés aux assurances sociales obligatoires et surobligatoires qui les concernent et versent les charges qui en découlent;
-- c) disposent, cas échéant, des autorisations de travail nécessaires.
+<sup>4</sup> Tout travailleur est tenu de présenter le moyen de contrôle individuel sur demande d’une personne autorisée, notamment des inspecteurs agissant au nom de l’Etat, des contrôleurs agissant pour les commissions professionnelles paritaires (ci-après: CPP), du maître d’œuvre et, en cas de sous-traitance, de l’entrepreneur contractant. \*
 
-<sup>5</sup> Ce n’est que lorsque ces conditions sont cumulativement remplies que le ou les moyens de contrôle sollicités pourront être délivrés au requérant ou à ses travailleurs. Toute infraction à l’une des conditions prévues à l’alinéa 4 du présent article pourra constituer un motif de retrait.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>6</sup> L’exploitant privé du système est responsable de tenir à jour en permanence la liste des entreprises bénéficiaires pour chaque secteur professionnel considéré, ainsi que la liste nominative des travailleurs concernés. Le Service, en charge d’avaliser les demandes d’inscription et les décisions de retrait, ainsi que de veiller à l’actualité et à la véracité des données, y a accès en permanence.
+<sup>5</sup> L’Etat s’assure que le moyen de contrôle individuel informatisé réponde aux exigences de sécurité de l’information. A ce titre, les données y afférentes sont hébergées en Suisse sous la responsabilité de l’Administration cantonale valaisanne qui en assure le traitement. \*
 
-<sup>7</sup> Le Service peut percevoir des émoluments pour les procédures d’autorisation et d’octroi des dispositifs d’identification. Ces émoluments couvrent au maximum les frais du Service concernant la mise en place et l’exploitation du système. Le Département est habilité à signer des conventions prévoyant le financement du système. Demeurent réservés les frais de tiers.
+<sup>6</sup> Les dispositions cantonales en matière de protection des données, de conservation des données et d’archivage demeurent réservées. \*
 
-<sup>8</sup> Les dispositions cantonales en matière de protection des données, de conservation des données et d’archivage demeurent réservées.
+<sup>7</sup> … \*
 
-<sup>9</sup> Sont réglés par voie d’ordonnance:
+<sup>8</sup> … \*
 
-- a) les procédures fixées aux alinéas 1 et 4 à 6 du présent article et le mode de financement décrit à l'alinéa 7;
-- b) le périmètre exact et les détails techniques (modèle de données) des données de contrôle ainsi gérées;
-- c) les conditions et la procédure auxquelles l’enregistrement, l’accès et la transmission des données sont autorisés par l’exploitant privé et les organes de contrôle;
-- d) les conditions et la procédure de retrait des moyens de reconnaissance à un bénéficiaire et ses conséquences;
-- e) les modalités de partenariat avec les fournisseurs de données et les organes en charge des contrôles.
+<sup>9</sup> … \*
+
+###### Art. 4b \* Compétences relatives au moyen de contrôle individuel informatisé
+
+<sup>1</sup> Le Conseil d’Etat s’assure du bon fonctionnement du moyen de contrôle individuel informatisé. A ce titre, il délègue au Département la signature de conventions prévoyant le financement du système. Demeurent réservés les frais de tiers.
+
+<sup>2</sup> Le Département, par le Service:
+
+- a) est autorisé à collecter auprès de la CPP, des organismes et services de l’Etat et de la Confédération concernés et traiter les données des entreprises identifiées au travers de leur numéro IDE. Le cas échéant, l’entreprise fournit les données au format adéquat;
+- b) est autorisé à collecter auprès de la CPP, des organismes et services de l’Etat et de la Confédération concernés et traiter les données des travailleurs identifiés au travers du numéro AVS ou du numéro Symic (système d'information central sur la migration). Le cas échéant, l’entreprise fournit les données au format adéquat;
+- c) est autorisé à transmettre à tout éditeur de moyens de contrôle individuel habilité à utiliser le numéro AVS de manière systématique, la synthèse des données collectées et traitées de travailleurs, identifiés au travers de leur numéro AVS, ainsi que des entreprises;
+- d) prend toutes les décisions en lien avec les procédures d'octroi, de suspension et de retrait du moyen de contrôle individuel;
+- e) s’assure initialement, puis à échéances régulières, en collaboration avec la CPP, les organismes et les services de l’Etat et de la Confédération concernés, que les entreprises requérantes, ainsi que leurs travailleurs, respectent les conditions prévues à l’article 4a alinéa 2 de la présente loi. Le cas échéant, l’entreprise fournit les données au format adéquat;
+- f) s'assure de l’actualité et de la véracité des données;
+- g) tient à jour une liste publique des entités IDE bénéficiaires et la met à disposition de manière permanente sur internet;
+- h) peut percevoir une taxe annuelle pour les contrôles périodiques et la tenue à jour des données des entités IDE bénéficiaires.
+
+<sup>3</sup> Les CPP, les organismes et services de l'Etat et de la Confédération concernés sont tenus de transmettre au Service, sans frais ni émolument, les informations nécessaires au contrôle des entreprises bénéficiaires ou souhaitant bénéficier du moyen de contrôle individuel informatisé.
+
+<sup>4</sup> Les CPP ou le Service:
+
+- a) sont chargés de délivrer le moyen de contrôle individuel;
+- b) sont responsables de tenir à jour en permanence la liste des entités IDE bénéficiaires pour chaque secteur professionnel considéré, ainsi que la liste nominative des travailleurs concernés;
+- c) peuvent percevoir un émolument pour la délivrance du moyen de contrôle individuel;
+- d) peuvent déléguer ces tâches à un organisme agréé désigné par eux-mêmes.
+
+<sup>5</sup> Sont réglés par voie d’ordonnance:
+
+- a) les secteurs et professions concernés prévus à l'article 4a alinéa 1;
+- b) la procédure d’octroi du moyen de contrôle individuel;
+- c) la procédure de suspension du moyen de contrôle individuel, de son retrait et leurs conséquences;
+- d) les données de contrôle ainsi gérées et leurs détails techniques (modèle de données);
+- e) les conditions et la procédure auxquelles l’accès, l’enregistrement et la transmission des données sont autorisés par l’Etat, les CPP et les organismes concernés;
+- f) les outils permettant les contrôles sur le terrain;
+- g) la liste et les compétences des personnes autorisées au sens de l’article 4a alinéa 4 de la présente loi;
+- h) les modalités de tenue de la liste publique des entreprises bénéficiaires;
+- i) la liste des organismes agréés au sens de l’alinéa 4 lettre d (ainsi que les conditions de délégation);
+- j) le montant des émoluments et taxes prévus aux alinéas 2 et 4.
+
+###### Art. 4c \* Partenariat relatif au moyen de contrôle individuel informatisé
+
+<sup>1</sup> L’Etat, les associations de CPP et les CPP à titre individuel (ci-après: les membres) créent une association au sens des articles 60 et suivants du Code civil suisse en vue de la mise à disposition et de l'évolution de l’outil informatique permettant l’exploitation du moyen de contrôle individuel.
+
+<sup>2</sup> Dite association est dépositaire des droits de gestion et d’évolution sur l’outil informatique mis à disposition par l’Etat du Valais et en assume le pilotage et la maintenance.
+
+<sup>3</sup> Les membres définissent dans les statuts l’organisation et le fonctionnement de l’association ainsi que son mode de financement. Les statuts sont soumis à l'approbation du Conseil d’Etat.
 
 ###### Art. 5 Organe d'observation du marché du travail
 
@@ -425,6 +470,26 @@ RCV BO/Abl. 23/2016, 39/2016
 | 12.03.2020 | 01.01.2021 | Art. 15 al. 1 | modifié | RO/AGS 2020-133 |
 | 12.03.2020 | 01.01.2021 | Art. 15 al. 2 | modifié | RO/AGS 2020-133 |
 | 12.03.2020 | 01.01.2021 | Art. 15a | introduit | RO/AGS 2020-133 |
+| 15.12.2022 | 01.03.2023 | Art. 4a | titre modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 1 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, a) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, b) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, c) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, d) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 2, e) | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 3 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 4 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 4, a) | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 4, b) | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 4, c) | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 5 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 6 | modifié | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 7 | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 8 | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a al. 9 | abrogé | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4b | introduit | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4c | introduit | RO/AGS 2023-024 |
 
 # Tableau des modifications par disposition
 
@@ -437,6 +502,26 @@ RCV BO/Abl. 23/2016, 39/2016
 | Art. 4 al. 5 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
 | Art. 4 al. 6 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
 | Art. 4a | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |
+| Art. 4a | 15.12.2022 | 01.03.2023 | titre modifié | RO/AGS 2023-024 |
+| Art. 4a al. 1 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 2 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 2, a) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 2, b) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 2, c) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 2, d) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 2, e) | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4a al. 3 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 4 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 4, a) | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 4, b) | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 4, c) | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 5 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 6 | 15.12.2022 | 01.03.2023 | modifié | RO/AGS 2023-024 |
+| Art. 4a al. 7 | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 8 | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4a al. 9 | 15.12.2022 | 01.03.2023 | abrogé | RO/AGS 2023-024 |
+| Art. 4b | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
+| Art. 4c | 15.12.2022 | 01.03.2023 | introduit | RO/AGS 2023-024 |
 | Art. 6 al. 1 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
 | Art. 6 al. 2 | 12.03.2020 | 01.01.2021 | modifié | RO/AGS 2020-133 |
 | Art. 6 al. 3 | 12.03.2020 | 01.01.2021 | introduit | RO/AGS 2020-133 |

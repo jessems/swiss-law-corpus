@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "823.1"
 title: "Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/823.1/versions/2790/show_as_json"
+version: "2023-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/823.1/versions/3183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18647"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbe
 
 (AGEntsGBGSA)
 
-vom 12.05.2016 (Stand 01.01.2021)
+vom 12.05.2016 (Stand 01.03.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -94,35 +94,80 @@ verordnet:[^1]
 
 <sup>6</sup> Der Staatsrat regelt die Anforderungen an die Beschäftigungsinspektoren, namentlich in Bezug auf die Ausbildungen und fachlichen Kompetenzen, über die sie verfügen müssen. \*
 
-###### Art. 4a \* Individuelle elektronische Kontrollinstrumente
+###### Art. 4a \* Individuelles elektronisches Kontrollinstrument \*
 
-<sup>1</sup> Der Staatsrat kann einem oder mehreren privaten Betreibern, die einen entsprechenden Antrag stellen, bewilligen, ein System zur Identifizierung von Arbeitnehmern, namentlich in Form von persönlichen Ausweisen oder Badges, einzuführen.
+<sup>1</sup> Der Kanton richtet in bestimmten Branchen und Berufen nach Absprache mit den Sozialpartnern ein individuelles elektronisches Kontrollinstrument ein, um die Überprüfung der Einhaltung der kumulativen Bedingungen von Buchstabe a bis e von Absatz 2 des vorliegenden Artikels durch die Arbeitnehmer und ihre Arbeitgeber zu erleichtern. \*
 
-<sup>2</sup> Mit diesen Kontrollinstrumenten soll vereinfacht überprüft werden, ob die kontrollierten Personen und ihr Arbeitgeber die spezifischen Arbeits- und Lohnbedingungen einhalten.
+<sup>2</sup> Das individuelle Kontrollinstrument wird Arbeitnehmern gewährt, die bei UID-Einheiten im Sinne des Bundesgesetzes über die Unternehmens-Identifikationsnummer (UIDG) (nachfolgend: Unternehmen) angestellt sind, die: \*
 
-<sup>3</sup> Die diesbezüglichen Daten werden ausschliesslich bei der Walliser Kantonsverwaltung gehostet, um den Persönlichkeitsschutz der betreffenden Arbeitnehmer und die Einhaltung der Datenschutzgesetzgebung zu gewährleisten.
+- a) \* die Bestimmungen über den Arbeitnehmerschutz, die Arbeitsbedingungen im Sinne von Artikel 8 kGIVöB und die Melde- und Bewilligungspflichten des eidgenössischen Entsendegesetzes einhalten;
+- b) \* mit den Abrechnungen der obligatorischen Sozialkassen auf Bundes- und Kantonsebene auf dem neusten Stand sind;
+- c) \* nicht wegen ausstehender Löhne oder Beiträge betrieben worden sind;
+- d) \* weder selbst noch eines ihrer Organe in den 5 Jahren vor Einreichung des Antrags auf ein Kontrollinstrument von einer Behörde wegen einer Straftat oder eines Gesetzesverstosses im Zusammenhang mit dem EntsG oder den im BGSA genannten Melde- und Bewilligungspflichten verurteilt oder bestraft worden sind;
+- e) \* nicht durch einen noch rechtskräftigen Beschluss wegen Nichteinhaltung von Artikel 44 Absatz 2 Buchstabe f oder g IVöB vom öffentlichen Beschaffungswesen ausgeschlossen wurden.
 
-<sup>4</sup> Jede Einzelanfrage zur Bewilligung dieser Kontrollinstrumente für eine Person oder ein Unternehmen ist der Dienststelle zur Validierung zu unterbreiten. Diese stellt zu Beginn und danach in regelmässigen Abständen in Zusammenarbeit mit der paritätischen Berufskommission, den Sozialversicherungen und den zuständigen Dienststellen sicher, dass die antragstellende Person oder das antragstellende Unternehmen und deren Arbeitnehmer:
+<sup>3</sup> Das individuelle Kontrollinstrument darf den Arbeitnehmern nur ausgehändigt werden, wenn die Bedingungen im vorstehenden Absatz kumulativ erfüllt sind. Die Einhaltung der Bedingungen wird in regelmässigen Abständen überprüft und jede Nichteinhaltung der Bedingungen kann den Entzug zur Folge haben. \*
 
-- a) die Bestimmungen zu ihren spezifischen Arbeits- und Lohnbedingungen, insbesondere die anwendbaren Bestimmungen im Sinne der Gesamtarbeitsverträge, einhalten;
-- b) den obligatorischen oder überobligatorischen Sozialversicherungen, die sie betreffen, angeschlossen sind und die entsprechenden Beiträge leisten;
-- c) gegebenenfalls über die nötigen Arbeitsbewilligungen verfügen.
+<sup>4</sup> Jeder Arbeitnehmer ist verpflichtet, das individuelle Kontrollinstrument auf Verlangen berechtigten Personen vorzulegen, insbesondere den für den Kanton tätigen Inspektoren, den für die paritätischen Berufskommissionen (nachfolgend: PBK) tätigen Kontrolleuren, dem Bauherrn und, im Falle der Vergabe von Unteraufträgen, dem Erstunternehmer. \*
 
-<sup>5</sup> Nur wenn diese Bedingungen kumulativ erfüllt sind, können dem Antragsteller oder dessen Arbeitnehmern die beantragten Kontrollinstrumente ausgehändigt werden. Jede Widerhandlung gegen eine der Bedingungen aus Absatz 4 des vorliegenden Artikels kann einen Entzug zur Folge haben.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>6</sup> Der private Systembetreiber ist dafür zuständig, die Liste der betroffenen Betriebe jedes berücksichtigten Berufssektors sowie die Namensliste der betroffenen Arbeitnehmer ständig nachzuführen. Die Dienststelle, die für die Genehmigung der Eintragungsanfragen und Entzugsentscheide sowie für die Gewährleistung des neusten Stands und die Richtigkeit der Daten zuständig ist, hat konstant Zugriff auf die Liste.
+<sup>5</sup> Der Kanton stellt sicher, dass das individuelle elektronische Kontrollinstrument den Anforderungen der Informationssicherheit genügt. Zu diesem Zweck werden die diesbezüglichen Daten unter der Verantwortung der Walliser Kantonsverwaltung in der Schweiz gehostet, die deren Bearbeitung sicherstellt. \*
 
-<sup>7</sup> Die Dienststelle kann für die Bewilligungsverfahren und für die Erteilung von persönlichen Ausweisen Gebühren erheben. Diese Gebühren decken maximal die Kosten der Dienstleistung im Zusammenhang mit der Errichtung und dem Betrieb des Systems. Das Departement ist befugt, Verträge zu unterzeichnen, die die Finanzierung des Systems vorsehen. Gebühren von Dritten bleiben vorbehalten.
+<sup>6</sup> Vorbehalten bleiben die kantonalen Bestimmungen über den Datenschutz, die Datenaufbewahrung und die Archivierung. \*
 
-<sup>8</sup> Die kantonalen Bestimmungen über Datenschutz, Datenspeicherung und Archivierung bleiben vorbehalten.
+<sup>7</sup> … \*
 
-<sup>9</sup> Folgendes wird auf dem Verordnungsweg geregelt:
+<sup>8</sup> … \*
 
-- a) die Verfahren gemäss den Absätzen 1 und 4 bis 6 des vorliegenden Artikels und der Art der Finanzierung gemäss Absatz 7;
-- b) der genaue Umfang und die technischen Details (Datenmodell) der damit generierten Kontrolldaten;
-- c) die Bedingungen und das Verfahren, gemäss welchen/welchem der private Betreiber und die Kontrollorgane die Datenspeicherung, den Datentransfer und den Datenzugriff bewilligen;
-- d) die Bedingungen und das Verfahren, um einem Begünstigten die Anerkennung zu entziehen sowie die Folgen dieses Entzugs;
-- e) die Einzelheiten der Partnerschaft mit den Datenlieferanten und den für die Kontrollen zuständigen Stellen.
+<sup>9</sup> … \*
+
+###### Art. 4b \* Kompetenzen in Bezug auf das individuelle elektronische Kontrollinstrument
+
+<sup>1</sup> Der Staatsrat stellt sicher, dass das individuelle elektronische Kontrollinstrument ordnungsgemäss funktioniert. Zu diesem Zweck überträgt er dem Departement die Unterzeichnung von Vereinbarungen, welche die Finanzierung des Systems vorsehen. Vorbehalten bleiben Drittkosten.
+
+<sup>2</sup> Das Departement, durch die Dienststelle:
+
+- a) ist befugt, Daten von Unternehmen, die über ihre UID-Nummer identifiziert werden, bei der PBK, den betroffenen kantonalen und eidgenössischen Einrichtungen und Dienststellen zu erheben und zu verarbeiten. Bei Bedarf stellt das Unternehmen die Daten in einem geeigneten Format zur Verfügung;
+- b) ist befugt, die Daten der Arbeitnehmer, die über die AHV-Nummer oder die ZEMIS-Nummer (Zentrales Migrationsinformationssystem) identifiziert werden, bei der PBK, den betroffenen kantonalen und eidgenössischen Einrichtungen und Dienststellen zu erheben und zu verarbeiten. Bei Bedarf stellt das Unternehmen die Daten in einem geeigneten Format zur Verfügung;
+- c) ist befugt, jedem Herausgeber von individuellen Kontrollinstrumenten, der berechtigt ist, die AHV-Nummer systematisch zu verwenden, die Zusammenfassung der erfassten und bearbeiteten Daten der Arbeitnehmer, die über ihre AHV-Nummer identifiziert werden, sowie der Unternehmen weiterzugeben;
+- d) trifft alle Entscheide im Zusammenhang mit den Verfahren zur Erteilung, Suspendierung und zum Entzug des individuellen Kontrollinstruments;
+- e) stellt anfänglich und dann in regelmässigen Abständen in Zusammenarbeit mit der PBK, den betroffenen kantonalen und eidgenössischen Einrichtungen und Dienststellen sicher, dass die antragstellenden Unternehmen sowie ihre Arbeitnehmer die in Artikel 4a Absatz 2 dieses Gesetzes vorgesehenen Bedingungen erfüllen. Bei Bedarf stellt das Unternehmen die Daten in einem geeigneten Format zur Verfügung;
+- f) stellt die Aktualität und Richtigkeit der Daten sicher;
+- g) führt eine öffentliche Liste der begünstigten UID-Einheiten und stellt sie dauerhaft im Internet zur Verfügung;
+- h) kann eine jährliche Gebühr für die periodischen Kontrollen und die Aktualisierung der begünstigten UID-Einheiten erheben.
+
+<sup>3</sup> Die PBKs und die betroffenen kantonalen und eidgenössischen Einrichtungen und Dienststellen sind verpflichtet, der Dienststelle ohne Kosten und Gebühren die Informationen zu übermitteln, die für die Kontrolle der begünstigten Unternehmen, die das individuelle elektronische Kontrollinstrument in Anspruch nehmen oder in Anspruch nehmen wollen, erforderlich sind.
+
+<sup>4</sup> Die PBKs oder die Dienststelle:
+
+- a) sind für die Ausstellung des individuellen Kontrollinstruments zuständig;
+- b) sind dafür zuständig, die Liste der begünstigten UID-Einheiten für jeden Berufssektor sowie die Namensliste der betroffenen Arbeitnehmer ständig auf dem neuesten Stand zu halten;
+- c) können für die Ausstellung des individuellen Kontrollinstruments eine Gebühr erheben;
+- d) können diese Aufgaben an eine von ihnen selbst benannte anerkannte Stelle delegieren.
+
+<sup>5</sup> Auf dem Verordnungsweg geregelt werden:
+
+- a) die betroffenen Branchen und Berufe gemäss Artikel 4a Absatz 1;
+- b) das Verfahren für die Erteilung des individuellen Kontrollinstruments;
+- c) das Verfahren zur Suspendierung des individuellen Kontrollinstruments, dessen Entzug und die entsprechenden Folgen;
+- d) die so verwalteten Kontrolldaten und ihre technischen Einzelheiten (Datenmodell);
+- e) die Bedingungen und das Verfahren, unter denen der Zugriff, die Speicherung und die Übermittlung von Daten durch den Kanton, die PBKs und die betroffenen Einrichtungen genehmigt werden;
+- f) die Instrumente, die eine Kontrolle vor Ort ermöglichen;
+- g) die Liste und die Kompetenzen der befugten Personen im Sinne von Artikel 4a Absatz 4 dieses Gesetzes;
+- h) die Modalitäten für die Führung einer öffentlichen Liste der begünstigten Unternehmen;
+- i) die Liste der zugelassenen Stellen im Sinne von Absatz 4 Buchstabe d (sowie die Bedingungen für die Übertragung);
+- j) die Höhe der in den Absätzen 2 und 4 vorgesehenen Gebühren und Abgaben.
+
+###### Art. 4c \* Partnerschaft in Bezug auf das individuelle elektronische Kontrollinstrument
+
+<sup>1</sup> Der Kanton, die Verbände der PBKs und die einzelnen PBKs (nachfolgend die Mitglieder) gründen einen Verein im Sinne von Artikel 60 fortfolgende des Schweizerischen Zivilgesetzbuches für die Bereitstellung und die Weiterentwicklung des IT-Tools, mit dem das individuelle Kontrollinstrument betrieben werden kann.
+
+<sup>2</sup> Dieser Verein ist Verwahrer der Verwaltungs- und Entwicklungsrechte an dem vom Kanton Wallis zur Verfügung gestellten IT-Tool und übernimmt dessen Steuerung und Wartung.
+
+<sup>3</sup> Die Mitglieder legen in den Statuten die Organisation und die Funktionsweise des Vereins sowie die Art der Finanzierung des Instruments fest. Die Statuten unterliegen der Genehmigung durch den Staatsrat.
 
 ###### Art. 5 Organ zur Beobachtung des Arbeitsmarktes
 
@@ -425,6 +470,26 @@ CSW BO/Abl. 23/2016, 39/2016
 | 12.03.2020 | 01.01.2021 | Art. 15 Abs. 1 | geändert | RO/AGS 2020-133 |
 | 12.03.2020 | 01.01.2021 | Art. 15 Abs. 2 | geändert | RO/AGS 2020-133 |
 | 12.03.2020 | 01.01.2021 | Art. 15a | eingefügt | RO/AGS 2020-133 |
+| 15.12.2022 | 01.03.2023 | Art. 4a | Titel geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 1 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, a) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, b) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, c) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, d) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 2, e) | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 3 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 4 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 4, a) | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 4, b) | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 4, c) | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 5 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 6 | geändert | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 7 | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 8 | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4a Abs. 9 | aufgehoben | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4b | eingefügt | RO/AGS 2023-024 |
+| 15.12.2022 | 01.03.2023 | Art. 4c | eingefügt | RO/AGS 2023-024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -437,6 +502,26 @@ CSW BO/Abl. 23/2016, 39/2016
 | Art. 4 Abs. 5 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
 | Art. 4 Abs. 6 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
 | Art. 4a | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 4a | 15.12.2022 | 01.03.2023 | Titel geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 1 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 2 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, a) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, b) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, c) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, d) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 2, e) | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4a Abs. 3 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 4 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 4, a) | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 4, b) | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 4, c) | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 5 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 6 | 15.12.2022 | 01.03.2023 | geändert | RO/AGS 2023-024 |
+| Art. 4a Abs. 7 | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 8 | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4a Abs. 9 | 15.12.2022 | 01.03.2023 | aufgehoben | RO/AGS 2023-024 |
+| Art. 4b | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
+| Art. 4c | 15.12.2022 | 01.03.2023 | eingefügt | RO/AGS 2023-024 |
 | Art. 6 Abs. 1 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
 | Art. 6 Abs. 2 | 12.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-133 |
 | Art. 6 Abs. 3 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
