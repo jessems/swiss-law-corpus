@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/3396/show_as_json"
+version: "2023-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/3473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 05.07.2016 (Stand 01.10.2022)
+vom 05.07.2016 (Stand 01.03.2023)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -1206,7 +1206,9 @@ als Gesetz:[^2]
 
 <sup>2</sup> Grundeigentümerinnen oder Grundeigentümer können unter Schutz gestellte Objekte einschliesslich deren Umgebung unter Wahrung des Schutzziels für zeitgemässe Bedürfnisse umnutzen und entsprechend anpassen.
 
-<sup>3</sup> Unter Schutz gestellte Objekte dürfen nur beseitigt oder beeinträchtigt werden, wenn ein gewichtiges das Interesse an der Erhaltung überwiegendes Bedürfnis nachgewiesen wird. Bei Schutzobjekten von nationaler oder kantonaler Bedeutung ist die Zustimmung der zuständigen kantonalen Stelle erforderlich.
+<sup>3</sup> Unter Schutz gestellte Objekte dürfen nur beseitigt oder beeinträchtigt werden, wenn ein gewichtiges, das Interesse an der Erhaltung überwiegendes Bedürfnis nachgewiesen wird.\*
+
+<sup>4</sup> Die zuständige Stelle der politischen Gemeinde bezieht die zuständige kantonale Stelle bei Entscheiden nach Abs. 3 dieser Bestimmung rechtzeitig in das Verfahren ein, wenn Objekte von nationaler oder kantonaler Bedeutung betroffen sind. Sie eröffnet der zuständigen kantonalen Stelle ihre entsprechenden Entscheide.\*
 
 ###### Art. 123 c) Sicherungsmassnahmen
 
@@ -1517,6 +1519,10 @@ als Gesetz:[^2]
 
 <sup>2</sup> Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^22] wird in einer gesonderten Verfügung gleichzeitig mit dem Entscheid über die Baubewilligung entschieden.
 
+###### Art. 157a\* Rekurs- und Beschwerdeberechtigung bei Entscheiden zur Beseitigung oder Beeinträchtigung von Schutzobjekten von nationaler oder kantonaler Bedeutung
+
+<sup>1</sup> Die zuständige kantonale Stelle kann gegen Entscheide der politischen Gemeinden zur Beseitigung oder Beeinträchtigung von Schutzobjekten von nationaler oder kantonaler Bedeutung nach Art. 122 Abs. 3 dieses Erlasses Rekurs nach Art. 40 ff. des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^23] und gegen diesbezügliche Entscheide des zuständigen Departementes Beschwerde nach Art. 59<sup>bis</sup> des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^24] erheben.
+
 ## (4.4) IV. Vollzug und Strafen
 
 ### (4.4.1) 1. Vollzug
@@ -1565,25 +1571,25 @@ als Gesetz:[^2]
 
 # (5.) E. Schlussbestimmungen
 
-###### Art. 163 [^23]
+###### Art. 163 [^25]
 
-###### Art. 164 [^24]
+###### Art. 164 [^26]
 
-###### Art. 165 [^25]
+###### Art. 165 [^27]
 
-###### Art. 166 [^26]
+###### Art. 166 [^28]
 
-###### Art. 167 [^27]
+###### Art. 167 [^29]
 
-###### Art. 168 [^28]
+###### Art. 168 [^30]
 
-###### Art. 169 [^29]
+###### Art. 169 [^31]
 
-###### Art. 170 [^30]
+###### Art. 170 [^32]
 
-###### Art. 171 [^31]
+###### Art. 171 [^33]
 
-###### Art. 172 [^32]
+###### Art. 172 [^34]
 
 ###### Art. 173 Übergangsbestimmungen a) Baubewilligungsverfahren
 
@@ -1593,7 +1599,7 @@ als Gesetz:[^2]
 
 ###### Art. 174 b) Planerlassverfahren
 
-<sup>1</sup> Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^33] bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
+<sup>1</sup> Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^35] bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
 
 ###### Art. 175 c) Rahmennutzungspläne
 
@@ -1622,7 +1628,7 @@ als Gesetz:[^2]
 
 <sup>3</sup> Nach Ablauf der Frist kann das zuständige Departement anstelle der politischen Gemeinde Schutzinventare erlassen. Die Bestimmungen über das Verfahren für den Erlass der kantonalen Sondernutzungspläne werden sachgemäss angewendet.
 
-###### Art. 177 [^34]
+###### Art. 177 [^36]
 
 nGS 2017-049
 
@@ -1677,11 +1683,14 @@ nGS 2017-049
 | Art. 110 | Artikeltitel geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 110, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 117, Abs. 2 | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
+| Art. 122, Abs. 3 | geändert | 2023-004 | 15.11.2022 | 01.03.2023 |
+| Art. 122, Abs. 4 | eingefügt | 2023-004 | 15.11.2022 | 01.03.2023 |
 | Art. 127, Abs. 2 | eingefügt | 2017-059 | 15.08.2017 | 01.01.2018 |
 | Art. 139, Abs. 1, a) | geändert | 2019-028 | 14.08.2018 | 01.06.2019 |
 | Art. 148, Abs. 3 | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 157, Abs. 1 | geändert | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 157, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
+| Art. 157a | eingefügt | 2023-004 | 15.11.2022 | 01.03.2023 |
 | Art. 162, Abs. 1, d) | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
 | Art. 175a | eingefügt | 2020-065 | 21.07.2020 | 01.09.2020 |
 
@@ -1743,6 +1752,9 @@ nGS 2017-049
 | 09.08.2022 | 01.10.2022 | Art. 148, Abs. 3 | eingefügt | 2022-045 |
 | 09.08.2022 | 01.10.2022 | Art. 157, Abs. 1 | geändert | 2022-045 |
 | 09.08.2022 | 01.10.2022 | Art. 157, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 |
+| 15.11.2022 | 01.03.2023 | Art. 122, Abs. 3 | geändert | 2023-004 |
+| 15.11.2022 | 01.03.2023 | Art. 122, Abs. 4 | eingefügt | 2023-004 |
+| 15.11.2022 | 01.03.2023 | Art. 157a | eingefügt | 2023-004 |
 
 [^1]: ABl 2015, 2399 ff.
 [^2]: Abgekürzt PBG. Vom Kantonsrat erlassen am 27. April 2016; nach unbenützter Referendumsfrist rechtsgültig geworden am 5.Juli 2016; in Vollzug ab 1. Oktober 2017.
@@ -1766,8 +1778,8 @@ nGS 2017-049
 [^20]: sGS 951.1.
 [^21]: SR 210.
 [^22]: SR 210.
-[^23]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
-[^24]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^23]: sGS 951.1.
+[^24]: sGS 951.1.
 [^25]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^26]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^27]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
@@ -1775,6 +1787,8 @@ nGS 2017-049
 [^29]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^30]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^31]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
-[^32]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-[^33]: sGS 731.1.
-[^34]: Der Vollzugsbeginn wird nicht aufgeführt.
+[^32]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^33]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^34]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^35]: sGS 731.1.
+[^36]: Der Vollzugsbeginn wird nicht aufgeführt.
