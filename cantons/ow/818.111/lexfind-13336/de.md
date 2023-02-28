@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.111"
 title: "Ausführungsbestimmungen zum Veterinärgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/818.111/versions/1696/show_as_json"
+version: "2023-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/818.111/versions/1789/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>zum Veterinärgesetz
 
 (AB VetG)
 
-vom 11.01.2011 (Stand 01.01.2016)
+vom 11.01.2011 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -97,9 +97,9 @@ hat dies innert 30 Tagen dem Kantonstierarzt oder der Kantonstierärztin schrift
 
 ###### Art. 8 Inkasso der Beiträge
 
-<sup>1</sup> Die Beiträge der Tierhalter und der Tierhalterinnen werden in der Regel mit den landwirtschaftlichen Direktzahlungen verrechnet. Falls dies nicht möglich ist, werden Beiträge, die mehr als Fr. 20.– betragen, in Rechnung gestellt.
+<sup>1</sup> Die Beiträge der Tierhalter und der Tierhalterinnen werden in der Regel mit den landwirtschaftlichen Direktzahlungen verrechnet. Falls dies nicht möglich ist, werden Beiträge ab Fr. 20.– in Rechnung gestellt. \*
 
-<sup>2</sup> Die Beiträge der Bienenhalter und Bienenhalterinnen werden durch den Bienenzüchterverein Obwalden eingezogen, auch wenn sie weniger als Fr. 20.– betragen.
+<sup>2</sup> … \*
 
 # 5. Schlussbestimmungen
 
@@ -115,7 +115,8 @@ Ursprüngliches Inkrafttreten: 1. Januar 2011
 
 geändert durch:
 
-- Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 69)
+- Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 69),
+- Nachtrag vom 24. Januar 2023, in Kraft seit 1.März 2023 (OGS 2023, 4)
 
 OGS 2011, 4
 
@@ -125,6 +126,8 @@ OGS 2011, 4
 |---|---|---|---|---|
 | 11.01.2011 | 01.01.2011 | Erlass | Erstfassung | OGS 2011, 4 |
 | 01.12.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | OGS 2015, 69 |
+| 24.01.2023 | 01.03.2023 | Art. 8 Abs. 1 | geändert | OGS 2023, 4 |
+| 24.01.2023 | 01.03.2023 | Art. 8 Abs. 2 | aufgehoben | OGS 2023, 4 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -132,6 +135,8 @@ OGS 2011, 4
 |---|---|---|---|---|
 | Erlass | 11.01.2011 | 01.01.2011 | Erstfassung | OGS 2011, 4 |
 | Art. 3 Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | OGS 2015, 69 |
+| Art. 8 Abs. 1 | 24.01.2023 | 01.03.2023 | geändert | OGS 2023, 4 |
+| Art. 8 Abs. 2 | 24.01.2023 | 01.03.2023 | aufgehoben | OGS 2023, 4 |
 
 [^1]: GDB 818.1
 [^2]: SR 916.40 (Art. 32)
