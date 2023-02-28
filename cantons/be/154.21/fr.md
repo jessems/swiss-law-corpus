@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224213/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2023)
+du 22.02.1995 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -5328,7 +5328,7 @@ selon le temps requis
 154.21-A2B
 
 Annexe 2B: Emoluments de l'Office de l'agriculture et de la nature (OAN)
-(état au 01.10.2022)
+(état au 01.03.2023)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
 4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
@@ -5766,6 +5766,7 @@ zones de protection de la faune sauvage
 11.13
 11.14
 11.15
+11.16
 12.
 12.1
 12.1.1
@@ -5788,6 +5789,7 @@ sociétés
 Renseignements sur les effectifs d'animaux sauvages et leurs conditions d'habitat,
 pour des services externes à l'administration, lors de projets en tous genres
 (planifications, projets de construction ou de recherches, etc.)
+Dérogation pour la chasse au terrier
 Protection de la nature
 Autorisations dans le domaine de la protection de la nature
 Réserves naturelles
@@ -5796,7 +5798,6 @@ Suppression de la végétation des rives
 Protection des biotopes
 Protection des espèces (autorisations pour des buts lucratifs)
 a champignons
-b mousses, fruits, herbes médicinales, etc.
 
 100 à 1000
 
@@ -5815,12 +5816,12 @@ b mousses, fruits, herbes médicinales, etc.
 50 à 200
 selon le
 temps requis
+50
 
 200 à 2000
 300 à 3000
 200 à 2000
 200 à 2000
-200 à 300
 200 à 300
 
 5
@@ -5831,6 +5832,7 @@ temps requis
 12.3.1
 12.3.2
 
+b mousses, fruits, herbes médicinales, etc.
 c racines de gentianes
 Capture et garde d'animaux
 Autorisations en faveur d'organisations privées pour la protection de la nature ou à des
@@ -5882,6 +5884,7 @@ de fécondation
 12.2.1
 
 Points
+200 à 300
 200 à 300
 200 à 1500
 0 à 300

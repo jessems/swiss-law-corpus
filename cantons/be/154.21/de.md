@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224213/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2023)
+vom 22.02.1995 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -5230,7 +5230,7 @@ nach Zeitaufwand
 
 Anhang 2B: Gebührentarif des Amtes für Landwirtschaft und Natur
 (LANAT)
-(Stand 01.10.2022)
+(Stand 01.03.2023)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -5265,25 +5265,24 @@ Bildungswesen
 ...
 Duplikate von Zeugnissen und Diplomen
 Direktzahlungen
-Ordentlicher Vollzug der agrarpolitischen Massnahmen inkl. ordentliche
-Ausrichtung der landwirtschaftlichen Beiträge und Direktzahlungen
+Ordentlicher Vollzug der agrarpolitischen Massnahmen inkl. ordentliche Ausrichtung der landwirtschaftlichen Beiträge und Direktzahlungen
 Ausserordentlicher Vollzug der agrarpolitischen Massnahmen
 a…
 b…
 c…
-Bearbeitungsgebühr für die Erhebung zusätzlicher Daten bei unvollständiger
-oder fehlerhafter Deklaration im Rahmen der Agrardatenerhebung
-Gebühr für den Zusatzaufwand bei nicht eingehaltenen Nachfristen zur
-Deklaration von Agrardaten
+Bearbeitungsgebühr für die Erhebung zusätzlicher Daten bei unvollständiger oder fehlerhafter Deklaration im Rahmen der Agrardatenerhebung
+Gebühr für den Zusatzaufwand bei nicht eingehaltenen Nachfristen zur Deklaration von Agrardaten
 Kanzleigebühren (Dokumente, schriftliche Auskünfte, Drucksachen etc.)
 Sonderbewilligungen
 Anerkennung von Betriebsformen
 Betriebsanerkennung ohne Abklärungen vor Ort
 Betriebsanerkennung mit Abklärungen vor Ort
-Anerkennung von Betriebsgemeinschaften oder Betriebszweiggemeinschaften pro beteiligter Betrieb
-Auflösung von Betriebsgemeinschaften oder Betriebszweiggemeinschaften
+Anerkennung von Betriebsgemeinschaften oder Betriebszweiggemeinschaften
 pro beteiligter Betrieb
-Anerkennung der überbetrieblichen Erfüllung des ÖLN (Verträge) pro beteiligter Betrieb
+Auflösung von Betriebsgemeinschaften oder Betriebszweiggemeinschaften pro
+beteiligter Betrieb
+Anerkennung der überbetrieblichen Erfüllung des ÖLN (Verträge) pro beteiligter
+Betrieb
 Anpassung des Normalbesatzes
 
 50 bis 100
@@ -5308,16 +5307,16 @@ Einrichten der temporären oder permanenten Weitergabe von Daten
 Weitergabe von Daten nach definiertem Muster
 Spezial-Auswertung von Daten nach Vorgabe
 
-nach Zeitaufwand und
-betrieblichen Mehrkosten
+nach Zeitaufwand
+und betrieblichen
+Mehrkosten
 
 2
 
 154.21-A2B
 Taxpunkte
-
 3.
-3.13.17
+3.1-3.17
 4.
 4.1
 4.2
@@ -5358,8 +5357,7 @@ Pacht, Raumplanung und Bodenschutz
 Verfügungen betreffend Pachtzinse
 Verfügungen betreffend die parzellenweise Verpachtung
 Verfügungen betreffend kürzere Pachtdauer
-Ertragswert- und Pachtzinsschätzungen sowie andere Gutachten in
-Pachtangelegenheiten (gemäss Aufwandrapport der Schätzer/Berater)
+Ertragswert- und Pachtzinsschätzungen sowie andere Gutachten in Pachtangelegenheiten (gemäss Aufwandrapport der Schätzer/Berater)
 
 100 bis 500
 50 bis 200
@@ -5390,20 +5388,17 @@ Pflanzenschutz
 ...
 ...
 Erteilung der Fachbewilligung an Landwirtinnen und Landwirte, Gärtnerinnen
-und Gärtner und in speziellen Bereichen gemäss der Bundesgesetzgebung
-über die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im
-Gartenbau
+und Gärtner und in speziellen Bereichen gemäss der Bundesgesetzgebung über
+die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im Gartenbau
 Sonderbewilligungen für Pflanzenschutzmassnahmen gemäss Anhang 1 der
 Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)1
 Landwirtschaftliches Beratungswesen
-Die nachfolgende Gebührenregelung gilt für die Beratungsleistungen aller
-Verwaltungseinheiten des LANAT, soweit in den vorstehenden Ziffern keine
-Sonderregelung getroffen wurde.
+Die nachfolgende Gebührenregelung gilt für die Beratungsleistungen aller Verwaltungseinheiten des LANAT, soweit in den vorstehenden Ziffern keine Sonderregelung getroffen wurde.
 Gruppenberatung
 Weiterbildungskurse, Seminarien, Erfahrungsgruppen, Interessengruppen,
 Workshops usw.; je nach Aufwand und öffentlichem Interesse am Bildungsangebot pro Lektion/Stunde
-Die Kursgebühren können bis auf 50 Taxpunkte je Lektion/Stunde erhöht
-werden, wenn
+Die Kursgebühren können bis auf 50 Taxpunkte je Lektion/Stunde erhöht werden, wenn
+a auswärtige Referentinnen und Referenten beigezogen werden,
 
 SR 910.13
 
@@ -5422,8 +5417,23 @@ Taxpunkte
 
 9.2
 
+b eine aufwendige Infrastruktur erforderlich ist,
+c sonstige Mehraufwendungen erfolgen.
+Die Kosten für Kursmaterialien gehen zulasten der Teilnehmenden.
+Informationsveranstaltungen für die Gesamtheit der Landwirtinnen und Landwirte über agrarpolitische Entwicklungen
+Einzelberatung:
+Die nachfolgende Gebührenregelung gilt für die Beratungsleistungen aller Verwaltungseinheiten des LANAT, soweit in den vorstehenden Ziffern keine Sonderregelung getroffen wurde.
+
 9.2.1
+
+Der Stundenansatz für Beratungsleistungen aller Verwaltungseinheiten des LANAT beträgt vorbehältlich Ziffer 9.2.2 grundsätzlich
+
 9.2.2
+
+a Wenn die Beratungsleistung für die Landwirtinnen und Landwirte von hohem
+öffentlichem Interesse ist und der Umsetzung der agrarpolitischen Ziele dient,
+so beträgt der Stundenansatz
+b Ist die Beratungsleistung für die Landwirtinnen und Landwirte von überwiegend privatem Interesse, so kann der Stundenansatz erhöht werden bis auf
 
 10.
 10.1
@@ -5451,24 +5461,8 @@ Taxpunkte
 10.6.1
 10.6.2
 10.7
+10.7.1
 
-a auswärtige Referentinnen und Referenten beigezogen werden,
-b eine aufwendige Infrastruktur erforderlich ist,
-c sonstige Mehraufwendungen erfolgen.
-Die Kosten für Kursmaterialien gehen zulasten der Teilnehmenden.
-Informationsveranstaltungen für die Gesamtheit der Landwirtinnen und
-Landwirte über agrarpolitische Entwicklungen
-Einzelberatung:
-Die nachfolgende Gebührenregelung gilt für die Beratungsleistungen aller
-Verwaltungseinheiten des LANAT, soweit in den vorstehenden Ziffern keine
-Sonderregelung getroffen wurde.
-Der Stundenansatz für Beratungsleistungen aller Verwaltungseinheiten des
-LANAT beträgt vorbehältlich Ziffer 9.2.2 grundsätzlich
-a Wenn die Beratungsleistung für die Landwirtinnen und Landwirte von
-hohem öffentlichem Interesse ist und der Umsetzung der agrarpolitischen
-Ziele dient, so beträgt der Stundenansatz
-b Ist die Beratungsleistung für die Landwirtinnen und Landwirte von überwiegend privatem Interesse, so kann der Stundenansatz erhöht werden bis
-auf
 Fischerei
 Gebühren für den Fang von Wassertieren
 Bewilligung für den Fang von Krebsen in kantonalen Fischgewässern
@@ -5495,6 +5489,7 @@ Bewilligungen für Spülreglemente und Stauabsenkungen
 Auslagen für fischereitechnische Massnahmen
 Für Arbeiten, die durch Dritte verursacht oder in Auftrag gegeben werden.
 Bewirtschaftung kantonaler Fischgewässer durch die kantonale Fischereiaufsicht im Auftrag Dritter
+…
 …
 
 gebührenfrei
@@ -5528,8 +5523,6 @@ nach Zeitaufwand
 
 154.21-A2B
 Taxpunkte
-
-10.7.1
 10.8
 10.8.1
 10.9
@@ -5553,6 +5546,7 @@ Taxpunkte
 11.13
 11.14
 11.15
+11.16
 12.
 12.1
 12.1.1
@@ -5564,7 +5558,6 @@ Taxpunkte
 12.1.6
 12.1.7
 
-…
 Standort- und landesfremde Arten, Rassen und Varietäten
 Bearbeiten von Gesuchen
 …
@@ -5579,21 +5572,19 @@ Ersatz von Jagdbewilligungen, Abschusskontrollen oder Wildmarken
 Mahngebühr für das nicht fristgerechte Einsenden der Abschusskontrolle
 Bewilligung für Prüfungen und andere Veranstaltungen mit Hunden
 Jagdbedingte Nachsuchehilfe durch die Wildhut
-Bewilligung für sportliche Veranstaltungen und sonstige gesellschaftliche
-Veranstaltungen in Wildschutzgebieten
+Bewilligung für sportliche Veranstaltungen und sonstige gesellschaftliche Veranstaltungen in Wildschutzgebieten
 ...
-Einfache Mitberichte im Bereich Wildschutz und Lebensraumerhaltung
-(Aufwand bis 2 Std.)
+Einfache Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Aufwand
+bis 2 Std.)
 Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Aufwand bis 6
 Std./ Feldbegehung)
-Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Aufwändige
-Stellungnahmen, wiederholte Mitberichte und Besprechungen)
+Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Aufwändige Stellungnahmen, wiederholte Mitberichte und Besprechungen)
 Nachträgliche Änderung von Jagdpatentkategorien
-Bestätigung für erlittene Fahrzeugschäden bei Fahrzeugkollisionen mit
-Tieren
+Bestätigung für erlittene Fahrzeugschäden bei Fahrzeugkollisionen mit Tieren
 Vorträge, Exkursionen und Führungen im Auftrag von Schulen, Vereinen und
 Gesellschaften
 Auskünfte über Wildtierbestände und deren Lebensraumsituation an verwaltungsexterne Stellen bei Projekten aller Art (Planungen, Bau- oder Forschungsvorhaben usw.)
+Ausnahmebewilligung für Baujagd
 Naturschutz
 Bewilligungen im Bereich Naturschutz
 Naturschutzgebiete
@@ -5605,8 +5596,7 @@ a Pilze
 b Moose, Früchte, Heilkräuter usw.
 c Enzianwurzeln
 Fangen und Halten von Tieren
-Naturschutzbewilligungen für zielverwandte Privatorganisationen oder zu
-wissenschaftlichen Zwecken
+Naturschutzbewilligungen für zielverwandte Privatorganisationen oder zu wissenschaftlichen Zwecken
 
 100 bis 1000
 
@@ -5626,6 +5616,7 @@ wissenschaftlichen Zwecken
 70
 50 bis 200
 nach Zeitaufwand
+50
 
 200 bis 2000
 300 bis 3000
@@ -5641,7 +5632,6 @@ nach Zeitaufwand
 
 154.21-A2B
 Taxpunkte
-
 12.1.8
 12.1.9
 12.2
@@ -5657,13 +5647,12 @@ Taxpunkte
 13.
 13.1
 
-Gesuche für Eingriffe in Biodiversitätsförderflächen gemäss Artikel 57 und
-Anhang 4 DZV
-Gesuche für Investitionsbeiträge im Rahmen der Landschaftsqualitätsbeiträge gemäss Artikel 63 DZV
+Gesuche für Eingriffe in Biodiversitätsförderflächen gemäss Artikel 57 und Anhang 4 DZV
+Gesuche für Investitionsbeiträge im Rahmen der Landschaftsqualitätsbeiträge
+gemäss Artikel 63 DZV
 Kontrollmassnahmen im Bereich Umweltschutz
 Überprüfung/Kontrolle gemäss der Bundesgesetzgebung über die Reduktion
-von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen,
-Zubereitungen und Gegenständen
+von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen
 Mitberichte im Bereich des Umweltschutzes und des Naturschutzes
 Einfacher Mitbericht (< 1 Stunde Bearbeitungsaufwand)
 Mitbericht mit mittlerem Aufwand (Voraktenstudium, Feldbegehung)
@@ -5686,7 +5675,6 @@ nach Zeitaufwand
 gebührenfrei
 nach Zeitaufwand
 nach Zeitaufwand
-
 gebührenfrei
 
 1
