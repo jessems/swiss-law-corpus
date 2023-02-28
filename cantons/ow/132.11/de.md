@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.11"
 title: "Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/220910/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/227659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13462"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Geschäftsordnung
 des Kantonsrats
 (GO KR)
-vom 21. April 2005 (Stand 1. Juli 2012)
+vom 21. April 2005 (Stand 1. März 2023)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 65 des Kantonsratsgesetzes vom 21. April 20051),
 beschliesst:
@@ -292,8 +292,9 @@ b. Aufzeichnung
 
 Die Verhandlungen des Kantonsrats werden elektronisch aufgezeichnet.
 
-Die elektronische Aufzeichnung dient der Protokollierung und ist nicht öffentlich. Sie wird zu archivischen Zwecken aufbewahrt. Die Ratsleitung
-kann in begründeten Fällen eine Abklärung oder Einsichtnahme gestatten.
+Die elektronische Aufzeichnung dient der Protokollierung. Sie wird zu archivischen Zwecken aufbewahrt und unterliegt nicht dem Gesetz über das
+Öffentlichkeitsprinzip. Die Ratsleitung kann in begründeten Fällen eine
+Abklärung oder Einsichtnahme gestatten. *
 2
 
 Die Aufzeichnungen über Beratungen unter Ausschluss der Öffentlichkeit gemäss Art. 12 des Kantonsratsgesetzes sind nach der Protokollierung zu löschen.
@@ -365,7 +366,8 @@ Art. 23
 
 b. Einsichtgabe
 
-Die Kommissionsprotokolle sind unter Vorbehalt von Absatz 2 und 3 vertraulich. Sie werden, sofern die Kommission nicht anders beschliesst, zugestellt:
+Die Kommissionsprotokolle sind vertraulich. Sie werden, sofern die
+Kommission nicht anders beschliesst, zugestellt: *
 a.
 den Mitgliedern der vorberatenden Kommission;
 b.
@@ -377,16 +379,14 @@ der Staatskanzlei zuhanden der Gesetzesmaterialien und der
 Kantonsratsakten.
 1
 
-Die Staatskanzlei kann nach Abschluss der Beratungen des Kantonsrats
-Dritten Einsicht in Kommissionsprotokolle gewähren, soweit ein Interesse
-im Rahmen der parlamentarischen Arbeit, der Rechtsanwendung oder der
-Wissenschaft glaubhaft gemacht wird. Bei Anständen entscheidet das
-Ratspräsidium.
+Nach Abschluss der Beratungen des Kantonsrats bzw. nach Abschluss
+der Kommissionsarbeit kann Dritten nach Massgabe des Gesetzes über
+das Öffentlichkeitsprinzip Einsicht in die amtlichen Dokumente der Kommissionen gewährt werden. Für die Rechtsanwendung können die Protokolle der vorberatenden Kommission zu einem Erlass veröffentlicht werden. *
 2
 
 3
 
-Mit der Rechtsgültigkeit der Erlasse entfällt die Vertraulichkeit.
+…*
 
 4. Verhandlungsordnung
 4.1. Kantonsratssitzungen
@@ -949,7 +949,11 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2005, 28
 geändert durch
 - Nachtrag zum Gesetz über den Kantonsrat (Kantonsratsgesetz) vom 15.
-März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27)
+März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27),
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS
+2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022,
+Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022
+(22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
 3)
 
@@ -958,9 +962,10 @@ Vom Regierungsrat auf 30. Juni 2006 in Kraft gesetzt
 
 132.11
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussda- Inkrafttreten
-tum
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -976,35 +981,10 @@ Fundstelle
 15.03.2012
 15.03.2012
 15.03.2012
-
-Erlass
-Art. 25a
-Art. 28 Abs. 4
-Art. 30 Abs. 5
-Art. 30 Abs. 6
-Art. 50 Abs. 4
-Art. 53 Abs. 3
-Art. 53 Abs. 4
-
-Erstfassung
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-
-OGS 2005, 28
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-OGS 2012, 15
-
-18
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
 
 30.06.2006
 01.07.2012
@@ -1014,20 +994,70 @@ OGS 2012, 15
 01.07.2012
 01.07.2012
 01.07.2012
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+
+Erlass
+Art. 25a
+Art. 28 Abs. 4
+Art. 30 Abs. 5
+Art. 30 Abs. 6
+Art. 50 Abs. 4
+Art. 53 Abs. 3
+Art. 53 Abs. 4
+Art. 19 Abs. 2
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+
+Erstfassung
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+OGS 2005, 28
+OGS 2012, 15
+OGS 2012, 15
+OGS 2012, 15
+OGS 2012, 15
+OGS 2012, 15
+OGS 2012, 15
+OGS 2012, 15
+OGS 2022, 29
+OGS 2022, 29
+OGS 2022, 29
+OGS 2022, 29
+
+18
 
 132.11
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
 Fundstelle
 
 Erlass
+Art. 19 Abs. 2
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
 Art. 25a
 Art. 28 Abs. 4
 Art. 30 Abs. 5
@@ -1037,6 +1067,10 @@ Art. 53 Abs. 3
 Art. 53 Abs. 4
 
 21.04.2005
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
 15.03.2012
 15.03.2012
 15.03.2012
@@ -1045,7 +1079,24 @@ Art. 53 Abs. 4
 15.03.2012
 15.03.2012
 
+30.06.2006
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2012
+
 Erstfassung
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -1055,6 +1106,10 @@ geändert
 geändert
 
 OGS 2005, 28
+OGS 2022, 29
+OGS 2022, 29
+OGS 2022, 29
+OGS 2022, 29
 OGS 2012, 15
 OGS 2012, 15
 OGS 2012, 15
@@ -1062,14 +1117,5 @@ OGS 2012, 15
 OGS 2012, 15
 OGS 2012, 15
 OGS 2012, 15
-
-30.06.2006
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
 
 19
