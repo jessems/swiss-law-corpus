@@ -3,225 +3,162 @@ jurisdiction: "FR"
 number: "914.10.66"
 title: "Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/215299/fr"
+version: "2023-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.66/versions/7741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6207"
-format: "pdf"
+format: "lexwork"
 ---
 
 914.10.66
-Ordonnance fixant les primes et les taxes pour l'élimination
-des déchets animaux
-du 28.03.2017 (version entrée en vigueur le 01.05.2017)
+
+Ordonnance fixant les primes et les taxes pour l'élimination des déchets animaux
+
+du 28.03.2017 (version entrée en vigueur le 01.03.2023)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 13 de la loi du 22 mai 1997 d'application de la législation fédérale
-sur l'élimination des déchets animaux;
-Vu l'ordonnance du 3 novembre 2003 d'exécution de la loi sur l'assurance des
-animaux de rente;
+
+Vu l'article 13 de la loi du 22 mai 1997 d'application de la législation fédérale sur l'élimination des déchets animaux;
+
+Vu l'ordonnance du 3 novembre 2003 d'exécution de la loi sur l'assurance des animaux de rente;
+
 Vu le préavis du 24 février 2017 de la commission administrative de l'Etablissement d'assurance des animaux de rente (ci-après: Sanima);
+
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
 Arrête:
-Art. 1
-Animaux assurés auprès de Sanima
-1
-Les primes d'élimination dues par les détenteurs d'animaux assurés obligatoirement auprès de Sanima sont fixées comme il suit (par animal):
-a) Espèce bovine
-1.
-animaux jusqu'à 160 jours:
-Fr. 2.30
-2.
-animaux de plus de 160 jours jusqu'à 730 jours:
-Fr. 3.45
-3.
-animaux de plus de 730 jours: Fr.
-5.25
-b) Espèce chevaline
-1.
-équidés jusqu'à 30 mois ainsi que poneys, petits
-chevaux et ânes:
-Fr. 3.30
-2.
-chevaux, mulets et bardots de plus de 30 mois:
-Fr. 6.60
-c) Espèce porcine
-1.
-truies (y compris les porcelets non sevrés):
-Fr. 6.00
-2.
-porcelets sevrés (9 à 25 kg):
-Fr. 1.20
-3.
-autres porcs:
-Fr. 1.20
 
-1
+###### Art. 1 Animaux assurés auprès de Sanima
 
-Elimination des déchets animaux, primes et taxes – O
+<sup>1</sup> Les primes d'élimination dues par les détenteurs d'animaux assurés obligatoirement auprès de Sanima sont fixées comme il suit (par animal):
 
-d)
+- a) Espèce bovine
+  -  animaux jusqu'à 160 jours:
+  -  animaux de plus de 160 jours jusqu'à 730 jours:
+  -  animaux de plus de 730 jours:
+- b) Espèce chevaline
+  -  équidés jusqu'à 30 mois ainsi que poneys, petits chevaux et ânes:
+  -  chevaux, mulets et bardots de plus de 30 mois:
+- c) Espèce porcine
+  -  truies (y compris les porcelets non sevrés):
+  -  porcelets sevrés (9 à 25 kg):
+  -  autres porcs:
+- d) Espèce ovine
+  -  agneaux de moins de 1 an:
+  -  brebis et béliers de plus de 1 an:
+- e) Espèce caprine
+  -  chevreaux de moins de 1 an et chèvres naines:
+  -  chèvres et boucs de plus de 1 an:
+- f) Daims et cerfs rouges détenus en enclos
+  -  daims de tout âge:
+  -  cerfs rouges de tout âge:
+- g) Lamas et alpagas
+  -  lamas de moins de 2 ans:
+  -  lamas de plus de 2 ans:
+  -  alpagas de moins de 2 ans:
+  -  alpagas de plus de 2 ans:
+- h) Volaille
+  -  dindes et oies de tout âge:
+  -  poulettes, jeunes coqs et poussins (sans les poulets de chair):
+  -  poules pondeuses, poules et coqs d'élevage (souches de ponte et de chair):
+  -  poulets de chair de tout âge
+  -  race Standard:
+  -  race à croissance lente:
+  -  cailles:
+  -  autre volaille domestique (volaille détenue en captivité):
+- i) Poissons élevés en pisciculture, par 100 kg:
 
-e)
+###### Art. 2 Autres animaux
 
-f)
+<sup>1</sup> Pour les autres animaux (p.ex. bisons, autruches, etc.), la taxe d'élimination est calculée sur la base du poids effectif des déchets animaux livrés aux centres collecteurs.
 
-g)
+<sup>2</sup> La taxe d'élimination s'élève à 0.60 Fr./kg.
 
-h)
+###### Art. 3 Déchets d'abattage
 
-i)
+<sup>1</sup> La taxe d'élimination des déchets d'abattage et des os (également ceux qui proviennent d'abattages d'urgence) est calculée sur la base du poids effectif livré aux centres collecteurs.
 
-Espèce ovine
-1.
-agneaux de moins de 1 an:
-2.
-brebis et béliers de plus de 1 an:
-Espèce caprine
-1.
-chevreaux de moins de 1 an et chèvres naines:
-2.
-chèvres et boucs de plus de 1 an:
-Daims et cerfs rouges détenus en enclos
-1.
-daims de tout âge:
-2.
-cerfs rouges de tout âge:
-Lamas et alpagas
-1.
-lamas de moins de 2 ans:
-2.
-lamas de plus de 2 ans:
-3.
-alpagas de moins de 2 ans:
-4.
-alpagas de plus de 2 ans:
-Volaille
-1.
-dindes et oies de tout âge: Fr.
-2.
-poulettes, jeunes coqs et poussins (sans les poulets de chair):
-3.
-poules pondeuses, poules et coqs d'élevage
-(souches de ponte et de chair):
-4.
-poulets de chair de tout âge
-4.1. race Standard:
-4.2. race à croissance lente:
-5.
-cailles:
-6.
-autre volaille domestique (volaille détenue en
-captivité):
-Poissons élevés en pisciculture, par 100 kg:
+<sup>2</sup> La taxe d'élimination s'élève à 0.60 Fr./kg.
 
-914.10.66
-Fr. 0.65
-Fr. 1.65
-Fr. 0.50
-Fr. 1.40
-Fr. 1.50
-Fr. 2.00
-Fr. 1.50
-Fr. 2.50
-Fr. 1.00
-Fr. 1.50
-0.088
-Fr. 0.022
-Fr. 0.044
-Fr. 0.044
-Fr. 0.022
-Fr. 0.022
-Fr. 0.044
-Fr. 2.75
+###### Art. 4 Exemption
 
-Art. 2
-Autres animaux
-1
-Pour les autres animaux (p.ex. bisons, autruches, etc.), la taxe d'élimination
-est calculée sur la base du poids effectif des déchets animaux livrés aux
-centres collecteurs.
-2
-La taxe d'élimination s'élève à 0.60 Fr./kg.
+<sup>1</sup> Aucune taxe d'élimination n'est due pour les cadavres par les détenteurs de chiens ou d'autres petits animaux de compagnie ni pour les animaux sauvages indigènes.
 
-2
+###### Art. 5 Déchets animaux provenant d'un autre canton
 
-Elimination des déchets animaux, primes et taxes – O
+<sup>1</sup> Pour tous les déchets provenant d'un autre canton, la taxe d'élimination est calculée sur la base du poids effectif livré aux centres collecteurs.
 
-914.10.66
+<sup>2</sup> La taxe d'élimination s'élève à 0.80 Fr./kg.
 
-Art. 3
-Déchets d'abattage
-1
-La taxe d'élimination des déchets d'abattage et des os (également ceux qui
-proviennent d'abattages d'urgence) est calculée sur la base du poids effectif livré aux centres collecteurs.
-2
-La taxe d'élimination s'élève à 0.60 Fr./kg.
-Art. 4
-Exemption
-1
-Aucune taxe d'élimination n'est due pour les cadavres par les détenteurs de
-chiens ou d'autres petits animaux de compagnie ni pour les animaux sauvages
-indigènes.
-Art. 5
-Déchets animaux provenant d'un autre canton
-1
-Pour tous les déchets provenant d'un autre canton, la taxe d'élimination est
-calculée sur la base du poids effectif livré aux centres collecteurs.
-2
-La taxe d'élimination s'élève à 0.80 Fr./kg.
-Art. 6
-Abrogation
-1
-L'ordonnance du 16 avril 2013 fixant les primes et les taxes pour l'élimination des déchets animaux (RSF 914.10.66) est abrogée.
-Art. 7
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er mai 2017.
+###### Art. 6 Abrogation
 
-3
+<sup>1</sup> L'ordonnance du 16 avril 2013 fixant les primes et les taxes pour l'élimination des déchets animaux (RSF 914.10.66) est abrogée.
 
-914.10.66
+###### Art. 7 Entrée en vigueur
 
-Elimination des déchets animaux, primes et taxes – O
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-28.03.2017
-
-Acte
-
-Type de
-modification
-acte de base
-
-Entrée en
-vigueur
-01.05.2017
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.05.2017
-
-Source (ROF depuis 2002)
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
 
 2017_029
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 28.03.2017 | Acte | acte de base | 01.05.2017 | 2017_029 |
+| 28.02.2023 | Art. 1 al. 1, a), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, a), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, a), 3. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, b), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, b), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, c), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, c), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, c), 3. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, d), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, d), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, e), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, e), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, f), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, f), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, g), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, g), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, g), 3. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, g), 4. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 3. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 4.1. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 4.2. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 5. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, h), 6. | modifié | 01.03.2023 | 2023_020 |
+| 28.02.2023 | Art. 1 al. 1, i) | modifié | 01.03.2023 | 2023_020 |
 
-Adoption
-28.03.2017
+# Tableau des modifications – Par article
 
-4
-
-2017_029
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 28.03.2017 | 01.05.2017 | 2017_029 |
+| Art. 1 al. 1, a), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, a), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, a), 3. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, b), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, b), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, c), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, c), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, c), 3. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, d), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, d), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, e), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, e), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, f), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, f), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, g), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, g), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, g), 3. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, g), 4. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 3. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 4.1. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 4.2. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 5. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, h), 6. | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
+| Art. 1 al. 1, i) | modifié | 28.02.2023 | 01.03.2023 | 2023_020 |
