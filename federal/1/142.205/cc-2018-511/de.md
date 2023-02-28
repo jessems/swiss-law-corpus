@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/511"
 title: "Verordnung vom 15. August 2018 über die Integration von Ausländerinnen und Ausländern (VIntA)"
 short: "VIntA"
 lang: "de"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20190501/de/xml/fedlex-data-admin-ch-eli-cc-2018-511-20190501-de-xml-2.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20230301/de/xml/fedlex-data-admin-ch-eli-cc-2018-511-20230301-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Integration von Ausländerinnen und Ausländern
 
 (VIntA)
 
-vom 15. August 2018 (Stand am 1. Mai 2019)
+vom 15. August 2018 (Stand am 1. März 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -193,19 +193,21 @@ Im Hinblick auf die Förderung der Erstintegration von anerkannten Flüchtlingen
 
 <sup>2</sup> Die Pauschale basiert auf dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2018. Das SEM passt diese Pauschale jeweils per Ende des Jahres für das folgende Kalenderjahr an diesen Index an.
 
+<sup>2bis</sup> Bei vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung, denen zuvor vorübergehender Schutz ohne Aufenthaltsbewilligung gewährt wurde, wird die Pauschale pro Person um die Beiträge gekürzt, die im Rahmen von Programmen des Bundes für Unterstützungsmassnahmen zugunsten dieser Person ausbezahlt wurden.[^9]
+
 <sup>3</sup> Das SEM richtet die Pauschale auf der Grundlage der Programmvereinbarungen zugunsten der kantonalen Integrationsprogramme aus.
 
 <sup>4</sup> Es richtet den Kantonen die Pauschale gestützt auf die Zahl der effektiven Entscheide betreffend Personen nach Absatz 1 zweimal jährlich aus; massgebend sind die Zahlen aus der Datenbank Finanzierung Asyl.
 
 <sup>5</sup> Die Kantone können die Pauschale auch für Massnahmen nach Artikel 14*a* Absatz 3 Buchstaben c und e zur Förderung der Integration von Asylsuchenden einsetzen, deren Gesuch im erweiterten Verfahren behandelt wird.
 
-<sup>6</sup> Sie können die Pauschale auch für Integrationsmassnahmen zugunsten von vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung einsetzen, die im Rahmen der Regelstrukturen der kantonalen Sozialhilfe umgesetzt werden und als Unterstützungen im Sinne von Artikel 3 des Zuständigkeitsgesetzes vom 24. Juni 1977[^9] gelten.
+<sup>6</sup> Sie können die Pauschale auch für Integrationsmassnahmen zugunsten von vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung einsetzen, die im Rahmen der Regelstrukturen der kantonalen Sozialhilfe umgesetzt werden und als Unterstützungen im Sinne von Artikel 3 des Zuständigkeitsgesetzes vom 24. Juni 1977[^10] gelten.
 
 ###### Art. 16 Übrige Beiträge zugunsten kantonaler Integrationsprogramme (Art. 58 Abs. 3 AIG)
 
 <sup>1</sup> Das EJPD legt nach Anhörung der Kantone die Verteilung derjenigen finanziellen Beiträge nach Artikel 58 Absatz 3 AIG fest, die zugunsten der kantonalen Integrationsprogramme an die Kantone ausgerichtet werden.
 
-<sup>2</sup> Das SEM richtet die Beiträge auf der Grundlage einer Programmvereinbarung nach Artikel 20*a*SuG[^10] aus. Ausnahmsweise können die Beiträge auch in Leistungsvereinbarungen vorgesehen oder durch Verfügung gewährt werden.
+<sup>2</sup> Das SEM richtet die Beiträge auf der Grundlage einer Programmvereinbarung nach Artikel 20*a*SuG[^11] aus. Ausnahmsweise können die Beiträge auch in Leistungsvereinbarungen vorgesehen oder durch Verfügung gewährt werden.
 
 <sup>3</sup> Die jeweiligen Aufwendungen der Kantone für die kantonalen Integrationsprogramme müssen mindestens der Höhe des Bundesbeitrags nach Artikel 58 Absatz 3 AIG entsprechen.
 
@@ -215,7 +217,7 @@ Im Hinblick auf die Förderung der Erstintegration von anerkannten Flüchtlingen
 
 <sup>2</sup> Die Kantone können im Rahmen von kantonalen Integrationsprogrammen Anschubfinanzierungen zur Förderung von Innovationen in den Regelstrukturen leisten. Die Institutionen der Regelstrukturen beteiligen sich grundsätzlich zu mindestens gleichen Teilen an den Kosten.
 
-<sup>2bis</sup> Die Kantone können im Rahmen von kantonalen Integrationsprogrammen Massnahmen zur konzeptionellen und qualitativen Weiterentwicklung der Programme sowie deren Evaluationen finanzieren, um die Erreichung der strategischen Ziele sicherzustellen.[^11]
+<sup>2bis</sup> Die Kantone können im Rahmen von kantonalen Integrationsprogrammen Massnahmen zur konzeptionellen und qualitativen Weiterentwicklung der Programme sowie deren Evaluationen finanzieren, um die Erreichung der strategischen Ziele sicherzustellen.[^12]
 
 <sup>3</sup> Nicht anrechenbar sind allgemeine Verwaltungsaufgaben, namentlich die Aufgaben der für Integrationsfragen zuständigen Stellen sowie der kantonalen Ansprechstellen für Integrationsfragen nach den Artikeln 4 und 5.
 
@@ -232,7 +234,7 @@ Die Berichterstattung beinhaltet namentlich:
 - c. die wichtigen Kennzahlen zu den umgesetzten Massnahmen;
 - d. die Koordination der kantonalen Integrationsmassnahmen sowie die Zusammenarbeit der für Integrationsfragen zuständigen Stellen und Organisationen.
 
-<sup>3</sup> Das SEM übt seine Kontrollfunktion gestützt auf ein Konzept zu einer risikoorientierten Finanzaufsicht über die kantonalen Integrationsprogramme aus. Dieses richtet sich nach den Bestimmungen des SuG[^12].
+<sup>3</sup> Das SEM übt seine Kontrollfunktion gestützt auf ein Konzept zu einer risikoorientierten Finanzaufsicht über die kantonalen Integrationsprogramme aus. Dieses richtet sich nach den Bestimmungen des SuG[^13].
 
 <sup>4</sup> Jeder Kanton muss über ein Konzept zu einer risikoorientierten Finanzaufsicht über sein kantonales Integrationsprogramm verfügen. Er informiert das SEM über seine Finanzaufsichtstätigkeit.
 
@@ -306,7 +308,7 @@ Die Mitglieder der EKM unterstehen bezüglich ihrer Beratungen der Geheimhaltung
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 29a[^13] Übergangsbestimmung zur Änderung vom 10. April 2019
+###### Art. 29a[^14] Übergangsbestimmung zur Änderung vom 10. April 2019
 
 <sup>1</sup> Das SEM richtet die volle Pauschale von 18 000 Franken für die nach dem 1. Mai 2019 ergangenen Entscheide pro Person nach Artikel 15 Absatz 1 aus, wenn die bestehenden Programmvereinbarungen mit den Massnahmen zur Förderung der Erstintegration (Art. 14*a* Abs. 3) bis spätestens 30. November 2019 ergänzt und mittels einer Zusatzvereinbarung abgeschlossen worden sind. Ohne Zusatzvereinbarung wird weiterhin eine Integrationspauschale von 6000 Franken ausbezahlt.
 
@@ -318,7 +320,7 @@ Die Mitglieder der EKM unterstehen bezüglich ihrer Beratungen der Geheimhaltung
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 24. Oktober 2007[^14] über die Integration von Ausländerinnen und Ausländern wird aufgehoben.
+Die Verordnung vom 24. Oktober 2007[^15] über die Integration von Ausländerinnen und Ausländern wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -332,9 +334,10 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^6]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
 [^7]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
 [^8]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
-[^9]: SR 851.1
-[^10]: SR 616.1
-[^11]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
-[^12]: SR 616.1
-[^13]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
-[^14]: [AS 2007 5551; 2013 5351; 2017 6543; 2018 745]
+[^9]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 1. März 2023 (AS 2023 46).
+[^10]: SR 851.1
+[^11]: SR 616.1
+[^12]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^13]: SR 616.1
+[^14]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^15]: [AS 2007 5551; 2013 5351; 2017 6543; 2018 745]
