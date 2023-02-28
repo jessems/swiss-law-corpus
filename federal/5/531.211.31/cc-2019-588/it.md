@@ -4,16 +4,16 @@ sr: "531.211.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/588"
 title: "Ordinanza del DEFR del 7 ottobre 2019 concernente la liberazione di scorte obbligatorie di antiinfettivi"
 lang: "it"
-version: "2020-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/588/20201115/it/xml/fedlex-data-admin-ch-eli-cc-2019-588-20201115-it-xml-2.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/588/20230301/it/xml/fedlex-data-admin-ch-eli-cc-2019-588-20230301-it-xml-3.xml"
 format: "akn"
 ---
 
 531.211.31
 
-Ordinanza del DEFR<br>concernente la liberazione di scorte obbligatorie di antiinfettivi**[^1]**
+Ordinanza del DEFR<br>concernente la liberazione di scorte obbligatorie di antiinfettivi[^1]
 
-del 7 ottobre 2019 (Stato 15 novembre 2020)
+del 7 ottobre 2019 (Stato 1° marzo 2023)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -25,9 +25,9 @@ ordina:
 
 La presente ordinanza si applica ai seguenti antiinfettivi:
 
-| Codice-ATC[^4] | Principio attivo | Osservazioni |
+| Codice ATC[^4] | Principio attivo | Osservazioni |
 |---|---|---|
-| J01 | antibiotici per uso sistemico | forme parenterali |
+| J01 | antibiotici per uso sistemico | forme di ogni tipo |
 | J02 | antimicotici per uso sistemico | forme parenterali |
 
 ###### Art. 2 Quantità massima
@@ -80,7 +80,7 @@ La presente ordinanza entra in vigore il 1° novembre 2019.
 
 [^1]: Nuovo testo giusta il n. I dell’O del DEFR del 12 ott. 2020, in vigore dal 15 nov. 2020 (RU 2020 4543).
 [^2]: RS 531.11
-[^3]: Nuovo testo giusta il n. I dell’O del DEFR del 12 ott. 2020, in vigore dal 15 nov. 2020 (RU 2020 4543).
+[^3]: Nuovo testo giusta il n. I dell’O del DEFR del 13 feb. 2023, in vigore dal 1° mar. 2023 (RU 2023 81).
 [^4]: Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito del Collaborating Centre for Drug Statistics Methodology dell’Organizzazione mondiale della sanità (OMS) all’indirizzo seguente: www.whocc.no > ATC/DDD Index.
 [^5]: RS 531
 [^6]: RS 531

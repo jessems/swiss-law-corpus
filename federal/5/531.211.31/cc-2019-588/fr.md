@@ -4,16 +4,16 @@ sr: "531.211.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/588"
 title: "Ordonnance du DEFR du 7 octobre 2019 sur la libération de de réserves obligatoires d'anti-infectieux"
 lang: "fr"
-version: "2020-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/588/20201115/fr/xml/fedlex-data-admin-ch-eli-cc-2019-588-20201115-fr-xml-2.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/588/20230301/fr/xml/fedlex-data-admin-ch-eli-cc-2019-588-20230301-fr-xml-3.xml"
 format: "akn"
 ---
 
 531.211.31
 
-Ordonnance du DEFR<br>sur la libération de réserves obligatoires <br>d’anti-infectieux**<sup>[^1]</sup>**
+Ordonnance du DEFR<br>sur la libération de réserves obligatoires <br>d’anti-infectieux<sup>[^1]</sup>
 
-du 7 octobre 2019 (Etat le 15 novembre 2020)
+du 7 octobre 2019 (État le 1<sup>er</sup> mars 2023)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -27,8 +27,8 @@ La présente ordonnance s’applique aux anti-infectieux suivants:
 
 | Code ATC[^4] | Principe actif | Remarque |
 |---|---|---|
-| J01 | antibiotiques à usage systémique | administration parentérale |
-| J02 | antimycotiques à usage systémique | administration parentérale |
+| J01 | Antibiotiques à usage systémique | Toutes les voies d’administration |
+| J02 | Antimycotiques à usage systémique | Administration parentérale |
 
 ###### Art. 2 Quantité maximale
 
@@ -80,7 +80,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2019.
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DEFR du 12 oct. 2020, en vigueur depuis le 15 nov. 2020 (RO 2020 4543).
 [^2]: RS 531.11
-[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 12 oct. 2020, en vigueur depuis le 15 nov. 2020 (RO 2020 4543).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 13 fév. 2023, en vigueur depuis le 1er mars 2023 (RO 2023 81).
 [^4]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’Organisation mondiale de la santé (OMS) pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
 [^5]: RS 531
 [^6]: RS 531
