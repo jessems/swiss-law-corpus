@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "822.0.21"
 title: "Verordnung über die Liste der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/221318/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/262153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
 
 822.0.21
 Verordnung über die Liste der Spitäler und Geburtshäuser
-vom 31.03.2015 (Fassung in Kraft getreten am 01.09.2022)
+vom 31.03.2015 (Fassung in Kraft getreten am 01.03.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung, namentlich die Artikel 39 und 41;
@@ -36,15 +36,15 @@ Akutpflege
 1
 Folgende Einrichtungen werden für die Erbringung von Leistungen in der
 Akutpflege zugelassen:
-a) freiburger spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
-Murten und Billens;
+a) freiburger spital (HFR), Standorte Freiburg, Tafers, Riaz und Meyriez–
+Murten;
 b) Dalerspital, Freiburg;
 c) Clinique Générale, Freiburg;
 d) Interkantonales Spital der Broye (HIB), Standort Payerne;
 e) Geburtshaus Le Petit Prince, Villars-sur-Glâne;
 f)
 Hôpital neuchâtelois (HNE);
-g) Klinik Bethesda, Tschugg;
+g) Rehaklinik Tschugg AG, Tschugg;
 1
 
 822.0.21
@@ -61,18 +61,19 @@ Der Umfang der Leistungsaufträge wird in Anhang 1 definiert.
 Art. 3
 Spezialisierte Palliative Care
 1
-Das freiburger Spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
-Murten und Billens, wird für die Erbringung von Leistungen der spezialisierten Palliative Care zugelassen.
+Das freiburger Spital (HFR), Standorte Freiburg, Tafers, Riaz und Meyriez–
+Murten, wird für die Erbringung von Leistungen der spezialisierten Palliative
+Care zugelassen.
 Art. 4
 Rehabilitation
 1
 Folgende Einrichtungen werden für die Erbringung von Leistungen in der
 Rehabilitation zugelassen:
-a) freiburger spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
-Murten und Billens;
+a) freiburger spital (HFR), Standorte Freiburg, Tafers, Riaz und Meyriez–
+Murten;
 b) Interkantonales Spital der Broye (HIB), Standort Estavayer-le-Lac;
 c) Berner Klinik, Montana;
-d) Klinik Bethesda, Tschugg;
+d) Rehaklinik Tschugg AG, Tschugg;
 e) Institution de Lavigny, Lavigny;
 f)
 Schweizer Paraplegiker-Zentrum, Nottwil;
@@ -86,8 +87,8 @@ Psychiatrie
 Folgende Einrichtungen werden für die Erbringung von Leistungen in der
 Psychiatrie zugelassen:
 a) Freiburger Netzwerk für psychische Gesundheit (FNPG);
-b) freiburger Spital (HFR), Standorte Freiburg, Tafers, Riaz, Meyriez–
-Murten und Billens;
+b) freiburger Spital (HFR), Standorte Freiburg, Tafers, Riaz und Meyriez–
+Murten;
 c) Privatklinik Meiringen, Meiringen;
 d) Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup;
 e) Universitäre Psychiatrische Dienste Bern (UPD), Bern.
@@ -131,6 +132,12 @@ Beschluss
 30.08.2022
 30.08.2022
 30.08.2022
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
 
 Berührtes Element
 Erlass
@@ -138,6 +145,12 @@ Anhang 1
 Art. 5 Abs. 1, d)
 Art. 5 Abs. 1, e)
 Anhang 3
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, g)
+Art. 3 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, d)
+Art. 5 Abs. 1, b)
 
 Änderungstyp
 Grunderlass
@@ -145,6 +158,12 @@ Inhalt geändert
 geändert
 eingefügt
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.04.2015
@@ -152,6 +171,12 @@ Inkrafttreten
 01.09.2022
 01.09.2022
 01.09.2022
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Quelle (ASF seit 2002)
 2015_033
@@ -159,9 +184,21 @@ Quelle (ASF seit 2002)
 2022_093
 2022_093
 2022_093
+2023_026
+2023_026
+2023_026
+2023_026
+2023_026
+2023_026
 
 Inkrafttreten
 01.04.2015
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 01.09.2022
 01.09.2022
 01.01.2017
@@ -169,6 +206,12 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2015_033
+2023_026
+2023_026
+2023_026
+2023_026
+2023_026
+2023_026
 2022_093
 2022_093
 2016_156
@@ -177,6 +220,12 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, g)
+Art. 3 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, d)
+Art. 5 Abs. 1, b)
 Art. 5 Abs. 1, d)
 Art. 5 Abs. 1, e)
 Anhang 1
@@ -185,12 +234,24 @@ Anhang 3
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
 
 Beschluss
 31.03.2015
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
 30.08.2022
 30.08.2022
 05.12.2016
@@ -239,6 +300,11 @@ HNO1.2.1
 Erweiterte Nasenchirurgie, Nebenhöhlen
 (interdisziplinäre Schädelbasischirurgie)
 
+HNO1.3
+
+Mittelohrchirurgie (Tympanoplastik, Mastoidchirurgie, Osikuloplastik
+inkl. Stapesoperationen)
+
 Hals-Nasen-Ohren
 
 1
@@ -259,7 +325,7 @@ CHUV
 
 Basispaket für elektive Leistungserbringer
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 BPE
 
@@ -297,14 +363,6 @@ Neurochirurgie
 Neurologie
 
 Ophthalmologie
-
-Schild- und Nebenschilddrüsenchirurgie
-
-KIE1
-
-Kieferchirurgie
-
-NCH1
 
 Kraniale Neurochirurgie
 
@@ -352,32 +410,43 @@ AUG1
 
 Ophtalmologie
 
+AUG1.1
+
+Strabologie
+
+AUG1.2
+
+Orbita, Lider, Tränenwege
+
 2
 
 HUG
+
+Kieferchirurgie
+
+NCH1
+
+Inselspital
+
+Schild- und Nebenschilddrüsenchirurgie
+
+KIE1
+
+CHUV
 
 Cochlea-Implantate (IVHSM)
 
 HNO2
 
-Inselspital
+HNE
 
 Erweiterte Ohrchirurgie mit Innenohr und/oder Duraeröffnung
 
 HNO1.3.2
 
-CHUV
-
-HNO1.3.1
-
-HNE
-
-Mittelohrchirurgie (Tympanoplastik, Mastoidchirurgie, Osikuloplastik
-inkl. Stapesoperationen)
-
 Petit Prince
 
-HNO1.3
+HNO1.3.1
 
 HIB
 
@@ -394,17 +463,11 @@ HFR
 
 Leistungsbereiche
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
 Liste der Spitäler und Geburtshäuser – V
-
-Glaskörper/Netzhautprobleme
-
-Endokrinologie
-
-END1
 
 Endokrinologie
 
@@ -458,6 +521,14 @@ HAE2
 
 Lymphome niedriger Malignität und chronische Leukämie
 
+HAE3
+
+Myeloproliferative Erkrankungen / Myelodysplastische Syndrome
+
+HAE4
+
+Autologe Blutstammzelltransplantation
+
 Viszeralchirurgie
 
 Hämatologie
@@ -466,31 +537,29 @@ Hämatologie
 
 HUG
 
+END1
+
+Inselspital
+
+Glaskörper/Netzhautprobleme
+
+Endokrinologie
+
+CHUV
+
 Katarakt
 
 AUG1.5
 
-Inselspital
+HNE
 
 Spezialisierte Vordersegmentchirurgie
 
 AUG1.4
 
-CHUV
-
-Orbita, Lider, Tränenwege
-
-AUG1.3
-
-HNE
-
-Strabologie
-
-AUG1.2
-
 Petit Prince
 
-AUG1.1
+AUG1.3
 
 HIB
 
@@ -507,7 +576,7 @@ HFR
 
 Leistungsbereiche
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
@@ -516,14 +585,6 @@ Liste der Spitäler und Geburtshäuser – V
 Gefässe
 
 Herz
-
-Interventionen periphere Gefässe (arteriell)
-
-GEF2
-
-Gefässchirurgie intraabdominale Gefässe
-
-ANG2
 
 Interventionen intraabdominale Gefässe
 
@@ -571,35 +632,43 @@ HER1.1.4
 
 Offene Eingriffe an der Aortenklappe
 
+HER1.1.5
+
+Offene Eingriffe an der Mitralklappe
+
+KAR1
+
+Kardiologie (inkl. Schrittmacher)
+
 4
 
 HUG
+
+Gefässchirurgie intraabdominale Gefässe
+
+ANG2
+
+Inselspital
+
+Interventionen periphere Gefässe (arteriell)
+
+GEF2
+
+CHUV
 
 Gefässchirurgie periphere Gefässe (arteriell)
 
 ANG1
 
-Inselspital
+HNE
 
 Allogene Blutstammzelltransplantation (IVHSM)
 
 GEF1
 
-CHUV
-
-Autologe Blutstammzelltransplantation
-
-HAE5
-
-HNE
-
-Myeloproliferative Erkrankungen / Myelodysplastische Syndrome
-
-HAE4
-
 Petit Prince
 
-HAE3
+HAE5
 
 HIB
 
@@ -616,19 +685,11 @@ HFR
 
 Leistungsbereiche
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
 Liste der Spitäler und Geburtshäuser – V
-
-Elektrophysiologie (Ablationen)
-
-KAR1.3
-
-Implantierbarer Cardioverter Defibrillator / CRT
-
-Nephrologie
 
 NEP1
 
@@ -680,37 +741,45 @@ PNE1
 
 Pneumologie
 
+PNE1.1
+
+Pneumologie mit spez. Beatmungstherapie
+
+PNE1.2
+
+Abklärung zur oder Status nach Lungentransplantation
+
 Pneumologie
 
 5
 
 HUG
 
+Implantierbarer Cardioverter Defibrillator / CRT
+
+Nephrologie
+
+Inselspital
+
+Elektrophysiologie (Ablationen)
+
+KAR1.3
+
+CHUV
+
 Interventionelle Kardiologie (Spezialeingriffe)
 
 KAR1.2
 
-Inselspital
+HNE
 
 Interventionelle Kardiologie (Koronareingriffe)
 
 KAR1.1.1
 
-CHUV
-
-Kardiologie (inkl. Schrittmacher)
-
-KAR1.1
-
-HNE
-
-Offene Eingriffe an der Mitralklappe
-
-KAR1
-
 Petit Prince
 
-HER1.1.5
+KAR1.1
 
 HIB
 
@@ -727,7 +796,7 @@ HFR
 
 Leistungsbereiche
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
@@ -738,14 +807,6 @@ Thoraxchirurgie
 Transplantationen
 
 Orthopädie
-
-Thoraxchirurgie
-
-THO1.1
-
-Maligne Neoplasien des Atmungssystems (kurative Resektion)
-
-THO1.2
 
 Mediastinaleingriffe
 
@@ -793,35 +854,43 @@ BEW4
 
 Arthroskopie der Schulter und des Ellbogens
 
+BEW5
+
+Arthroskopie des Knies
+
+BEW6
+
+Rekonstruktion obere Extremität
+
 6
 
 HUG
+
+Maligne Neoplasien des Atmungssystems (kurative Resektion)
+
+THO1.2
+
+Inselspital
+
+Thoraxchirurgie
+
+THO1.1
+
+CHUV
 
 Polysomnographie
 
 THO1
 
-Inselspital
+HNE
 
 Cystische Fibrose u. Primäre Pulmonale Hypertonie (kompl. Diagn.)
 
 PNE2
 
-CHUV
-
-Abklärung zur oder Status nach Lungentransplantation
-
-PNE1.3
-
-HNE
-
-Pneumologie mit spez. Beatmungstherapie
-
-PNE1.2
-
 Petit Prince
 
-PNE1.1
+PNE1.3
 
 HIB
 
@@ -838,7 +907,7 @@ HFR
 
 Leistungsbereiche
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
@@ -848,14 +917,6 @@ Rheumatologie
 Gynäkologie
 
 Geburtshilfe
-
-Spezialisierte Wirbelsäulenchirurgie
-
-BEW9
-
-Knochentumore
-
-BEW10
 
 Plexuschirurgie
 
@@ -903,35 +964,43 @@ GEBH
 
 Geburtshäuser (ab 37. SSW)
 
+GEB1
+
+Grundversorgung Geburtshilfe (ab 34. SSW und ≥ 2000 g)
+
+GEB1.1
+
+Geburtshilfe (ab 32. SSW und ≥ 1250 g)
+
 7
 
 HUG
+
+Knochentumore
+
+BEW10
+
+Inselspital
+
+Spezialisierte Wirbelsäulenchirurgie
+
+BEW9
+
+CHUV
 
 Wirbelsäulenchirurgie
 
 BEW8.1
 
-Inselspital
+HNE
 
 Rekonstruktion untere Extremität
 
 BEW8
 
-CHUV
-
-Rekonstruktion obere Extremität
-
-BEW7
-
-HNE
-
-Arthroskopie des Knies
-
-BEW6
-
 Petit Prince
 
-BEW5
+BEW7
 
 HIB
 
@@ -948,7 +1017,7 @@ HFR
 
 Leistungsbereiche
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
@@ -956,13 +1025,6 @@ Liste der Spitäler und Geburtshäuser – V
 
 Neugeborene
 
-Neonatologie (ab GA 32 0/7 SSW und GG 1250 g)
-
-NEO1.1.1
-
-Spezialisierte Neonatologie (ab GA 28 0/7 SSW und GG 1000 g)
-
-NEO1.1.1.1 Hochspezialisierte Neonatologie (GA < 28 0/7 SSW und GG < 1000 g)
 (Radio-)Onkologie
 
 Schwere Verletzungen
@@ -1014,31 +1076,31 @@ Krisenstation
 
 HUG
 
+Spezialisierte Neonatologie (ab GA 28 0/7 SSW und GG 1000 g)
+
+NEO1.1.1.1 Hochspezialisierte Neonatologie (GA < 28 0/7 SSW und GG < 1000 g)
+
+Inselspital
+
+Neonatologie (ab GA 32 0/7 SSW und GG 1250 g)
+
+NEO1.1.1
+
+CHUV
+
 Grundversorgung Neugeborene (ab GA 34 0/7 SSW und GG 2000 g)
 
 NEO1.1
 
-Inselspital
+HNE
 
 Spezialisierte Geburtshilfe
 
 NEO1
 
-CHUV
-
-Geburtshilfe (ab 32. SSW und ≥ 1250 g)
-
-GEB1.1.1
-
-HNE
-
-Grundversorgung Geburtshilfe (ab 34. SSW und ≥ 2000 g)
-
-GEB1.1
-
 Petit Prince
 
-GEB1
+GEB1.1.1
 
 HIB
 
@@ -1055,7 +1117,7 @@ HFR
 
 Leistungsbereiche
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
@@ -1077,8 +1139,11 @@ HIB
 Berner
 Klinik
 
-Klinik
-Bethesda
+Rehaklinik
+Institution
+Tschugg
+de Lavigny
+AG
 
 Polyvalent geriatrisch
 Muskuloskelettal
@@ -1089,9 +1154,6 @@ Pulmonal
 Paraplegiologisch
 
 1
-
-Institution
-de Lavigny
 
 ParaplegikerZentrum
 

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.21"
 title: "Verordnung über die Liste der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/221318/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/262153/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 822.0.21
 Ordonnance fixant la liste des hôpitaux et des maisons de
 naissance
-du 31.03.2015 (version entrée en vigueur le 01.09.2022)
+du 31.03.2015 (version entrée en vigueur le 01.03.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie, notamment les
@@ -34,15 +34,15 @@ Art. 2
 Soins somatiques aigus
 1
 Les établissements suivants sont admis à fournir des prestations en soins somatiques aigus:
-a) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
-Morat et Billens;
+a) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz et Meyriez–
+Morat;
 b) Hôpital Daler, Fribourg;
 c) Clinique Générale, Fribourg;
 d) Hôpital intercantonal de la Broye (HIB), site de Payerne;
 e) Maison de naissance Le Petit Prince, Villars-sur-Glâne;
 f)
 Hôpital neuchâtelois (HNE);
-g) Klinik Bethesda, Tschugg;
+g) Rehaklinik Tschugg AG, Tschugg;
 1
 
 Liste des hôpitaux et des maisons de naissance – O
@@ -59,16 +59,17 @@ L'étendue des mandats de prestations est définie à l'annexe 1.
 Art. 3
 Soins palliatifs spécialisés
 1
-L'hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–Morat et Billens, est admis à fournir des prestations en soins palliatifs spécialisés.
+L'hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz et Meyriez–
+Morat, est admis à fournir des prestations en soins palliatifs spécialisés.
 Art. 4
 Réadaptation
 1
 Les établissements suivants sont admis à fournir des prestations en réadaptation:
-a) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
-Morat et Billens;
+a) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz et Meyriez–
+Morat;
 b) Hôpital intercantonal de la Broye (HIB), site d'Estavayer-le-Lac;
 c) Clinique Bernoise, Montana;
-d) Klinik Bethesda, Tschugg;
+d) Rehaklinik Tschugg AG, Tschugg;
 e) Institution de Lavigny, Lavigny;
 f)
 Centre suisse de paraplégiques, Nottwil;
@@ -81,8 +82,8 @@ Psychiatrie
 1
 Les établissements suivants sont admis à fournir des prestations en psychiatrie:
 a) Réseau fribourgeois de soins en santé mentale (RFSM);
-b) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
-Morat et Billens;
+b) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz et Meyriez–
+Morat;
 c) Privatklinik Meiringen, Meiringen;
 d) Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup;
 e) Universitäre Psychiatrische Dienste Bern (UPD) AG, Berne.
@@ -131,12 +132,24 @@ Elément touché
 30.08.2022
 30.08.2022
 30.08.2022
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
 
 Acte
 Annexe 1
 Art. 5 al. 1, d)
 Art. 5 al. 1, e)
 Annexe 3
+Art. 2 al. 1, a)
+Art. 2 al. 1, g)
+Art. 3 al. 1
+Art. 4 al. 1, a)
+Art. 4 al. 1, d)
+Art. 5 al. 1, b)
 
 Type de
 modification
@@ -145,6 +158,12 @@ contenu modifié
 modifié
 introduit
 contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -153,12 +172,24 @@ vigueur
 01.09.2022
 01.09.2022
 01.09.2022
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.04.2015
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 01.09.2022
 01.09.2022
 01.01.2017
@@ -171,10 +202,22 @@ Source (ROF depuis 2002)
 2022_093
 2022_093
 2022_093
+2023_026
+2023_026
+2023_026
+2023_026
+2023_026
+2023_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1, a)
+Art. 2 al. 1, g)
+Art. 3 al. 1
+Art. 4 al. 1, a)
+Art. 4 al. 1, d)
+Art. 5 al. 1, b)
 Art. 5 al. 1, d)
 Art. 5 al. 1, e)
 Annexe 1
@@ -184,12 +227,24 @@ Type de
 modification
 acte de base
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 contenu modifié
 contenu modifié
 
 Adoption
 31.03.2015
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
+28.02.2023
 30.08.2022
 30.08.2022
 05.12.2016
@@ -198,6 +253,12 @@ Adoption
 4
 
 2015_033
+2023_026
+2023_026
+2023_026
+2023_026
+2023_026
+2023_026
 2022_093
 2022_093
 2016_156
@@ -205,9 +266,11 @@ Adoption
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
 ANNEXE 1
+
+DER1
 
 Dermatologie (y c. vénéréologie)
 
@@ -223,7 +286,7 @@ DER2
 
 Traitement des plaies
 
-HNO1
+Oto-rhino-laryngologie HNO1
 
 Oto-rhino-laryngologie (chirurgie ORL)
 
@@ -244,32 +307,28 @@ HNO1.2.1
 Chirurgie élargie du nez et des sinus avec ouverture de la dure-mère
 (chirurgie interdisciplinaire de la base du crâne)
 
-Oto-rhino-laryngologie
-
 1
 
 HUG
 
-DER1
-
-Hôpital de l’Ile
-
 Dermatologie
 
-CHUV
+Hôpital de l’ Ile
 
 Paquet de base programmé
 
-Klinik Bethesda
+CHUV
 
 BPE
+
+Rehaklinik Tschugg AG
+
+Paquet de base
+programmé
 
 HNE
 
 Paquet de base
-
-Paquet de base
-programmé
 
 Petit Prince
 
@@ -299,10 +358,6 @@ Neurochirurgie
 Neurologie
 
 Ophtalmologie
-
-Chirurgie de la thyroïde et des parathyroïdes
-
-KIE1
 
 Chirurgie maxillaire
 
@@ -358,32 +413,36 @@ Ophtalmologie
 
 HUG
 
+Chirurgie de la thyroïde et des parathyroïdes
+
+KIE1
+
+Hôpital de l’ Ile
+
 Implants cochléaires (CIMHS)
 
 HNO2
 
-Hôpital de l’Ile
+CHUV
 
 Chirurgie élargie de l'oreille interne et/ou ouverture de la dure-mère
 
 HNO1.3.2
 
-CHUV
+HNE
 
 HNO1.3.1
 
-HNE
+Petit Prince
 
 Chirurgie de l'oreille moyenne (tympanoplasie, chirurgie
 mastoïdienne, ossiculoplastie, y c. chirurgie stapédienne)
 
-Petit Prince
-
-HNO1.3
-
 HIB
 
 Désignations
+
+HNO1.3
 
 Clinique Générale
 
@@ -397,11 +456,13 @@ HFR
 Domaines
 de prestations
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
+
+AUG1.5
 
 Affections du corps vitré, de la cornée
 
@@ -466,35 +527,33 @@ Hématologie
 
 HUG
 
+Hôpital de l’ Ile
+
 Cataracte
 
-AUG1.5
-
-Hôpital de l’Ile
+CHUV
 
 Chirurgie spécialisée du segment antérieur
 
 AUG1.4
 
-CHUV
+HNE
 
 Orbite, paupières, voies lacrymales
 
 AUG1.3
 
-HNE
+Petit Prince
 
 Strabologie
 
 AUG1.2
 
-Petit Prince
-
-AUG1.1
-
 HIB
 
 Désignations
+
+AUG1.1
 
 Clinique Générale
 
@@ -508,17 +567,15 @@ HFR
 Domaines
 de prestations
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
 Vaisseaux
 
 Cœur
-
-GEF1
 
 Chirurgie vasculaire périphérique (artérielle)
 
@@ -565,34 +622,36 @@ Chirurgie cardiaque simple
 
 HUG
 
+GEF1
+
+Hôpital de l’ Ile
+
 Transplantation allogénique de cellules souches hématopoïétiques
 (CIMHS)
 
-Hôpital de l’Ile
+CHUV
 
 Transplantation autologue de cellules souches hématopoïétiques
 
 HAE5
 
-CHUV
+HNE
 
 Affections myéloprolifératives et syndromes myélodysplasiques
 
 HAE4
 
-HNE
+Petit Prince
 
 Lymphomes indolents et leucémies chroniques
 
 HAE3
 
-Petit Prince
-
-HAE2
-
 HIB
 
 Désignations
+
+HAE2
 
 Clinique Générale
 
@@ -606,15 +665,11 @@ HFR
 Domaines
 de prestations
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
-
-Chirurgie et interventions sur l'aorte thoracique
-
-HER1.1.4
+Liste des hôpitaux et des maisons de naissance – O
 
 Chirurgie de la valve aortique
 
@@ -671,31 +726,35 @@ Cystectomie radicale
 
 HUG
 
+Chirurgie et interventions sur l'aorte thoracique
+
+HER1.1.4
+
+Hôpital de l’ Ile
+
 Chirurgie cardiaque congénitale complexe
 
 HER1.1.3
 
-Hôpital de l’Ile
+CHUV
 
 Chirurgie coronarienne (PAC)
 
 HER1.1.2
 
-CHUV
+HNE
 
 HER1.1.1
 
-HNE
-
-Chirurgie cardiaque et chirurgie vasculaire avec machine cœurpoumons (sans chirurgie coronarienne)
-
 Petit Prince
 
-HER1.1
+Chirurgie cardiaque et chirurgie vasculaire avec machine cœurpoumons (sans chirurgie coronarienne)
 
 HIB
 
 Désignations
+
+HER1.1
 
 Clinique Générale
 
@@ -709,21 +768,17 @@ HFR
 Domaines
 de prestations
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
 Pneumologie
 
 Chirurgie thoracique
 
 Transplantations
-
-Plastie reconstructive de l’urètre
-
-URO1.1.7
 
 Implantation d’un sphincter urinaire artificiel
 
@@ -776,32 +831,36 @@ Transplantations pulmonaires (CIMHS)
 
 HUG
 
+Plastie reconstructive de l’urètre
+
+URO1.1.7
+
+Hôpital de l’ Ile
+
 Plastie reconstructive de la jonction pyélo-urétérale
 
 URO1.1.6
 
-Hôpital de l’Ile
+CHUV
 
 Surrénalectomie isolée
 
 URO1.1.5
 
-CHUV
+HNE
 
 URO1.1.4
 
-HNE
+Petit Prince
 
 Chirurgie complexe des reins (néphrectomie pour tumeur et résection
 partielle du rein)
 
-Petit Prince
-
-URO1.1.3
-
 HIB
 
 Désignations
+
+URO1.1.3
 
 Clinique Générale
 
@@ -815,15 +874,13 @@ HFR
 Domaines
 de prestations
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
 Orthopédie
-
-Rhumatologie
 
 Transplantation de rate
 
@@ -875,43 +932,39 @@ BEW11
 
 Réimplantations
 
-RHE1
-
-Rhumatologie
-
 7
 
 HUG
 
-Transplantations intestinales
-
 TPL7
 
-Hôpital de l’Ile
+Hôpital de l’ Ile
+
+Transplantations intestinales
+
+CHUV
 
 Transplantations rénales (CIMHS)
 
 TPL6
 
-CHUV
+HNE
 
 Transplantations pancréatiques (CIMHS)
 
 TPL5
 
-HNE
+Petit Prince
 
 Transplantations hépatiques (CIMHS)
 
 TPL4
 
-Petit Prince
-
-TPL3
-
 HIB
 
 Désignations
+
+TPL3
 
 Clinique Générale
 
@@ -925,17 +978,22 @@ HFR
 Domaines
 de prestations
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
+Rhumatologie
 Gynécologie
 
 Obstétrique
 
 Nouveau-nés
+
+Néoplasmes malins du col de l’utérus
+
+GYN1.3
 
 Néoplasmes malins du corps utérin
 
@@ -953,15 +1011,15 @@ Interventions liées à la transsexualité
 
 GEBH
 
-Maisons de naissance (à partir de la 37e semaine)
+Maisons de naissance (à partir de la 37 e semaine)
 
 GEB1
 
-Soins de base en obstétrique (à partir de la 34e semaine et ≥ 2000 g)
+Soins de base en obstétrique (à partir de la 34 e semaine et ≥ 2000 g)
 
 GEB1.1
 
-Obstétrique (à partir de la 32e semaine et ≥ 1250 g)
+Obstétrique (à partir de la 32 e semaine et ≥ 1250 g)
 
 GEB1.1.1
 
@@ -981,22 +1039,15 @@ NEO1.1.1
 Néonatologie spécialisée
 (dès âge gestationnel 28 0/7 SA et PN 1000 g)
 
-NEO1.1.1.1 Néonatologie très spécialisée
-(âge gestationnel < 28 0/7 SA et PN < 1000 g)
-
 8
 
 HUG
 
-Néoplasmes malins du col de l’utérus
+GYN1.2
 
-GYN1.3
-
-Hôpital de l’Ile
+Hôpital de l’ Ile
 
 Néoplasmes malins de la vulve et du vagin
-
-GYN1.2
 
 CHUV
 
@@ -1012,11 +1063,15 @@ GYN1
 
 Petit Prince
 
+Rhumatologie
+
 RHE2
 
 HIB
 
 Désignations
+
+RHE1
 
 Clinique Générale
 
@@ -1030,11 +1085,11 @@ HFR
 Domaines
 de prestations
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
 (Radio-)oncologie
 
@@ -1042,6 +1097,24 @@ Traumatismes graves
 
 Domaines
 pluridisciplinaires
+
+ONK1
+
+Oncologie
+
+RAO1
+
+Radio-oncologie
+
+NUK1
+
+Médecine nucléaire
+
+UNF1
+
+Chirurgie d’urgence (polytraumatismes)
+
+UNF1.1
 
 Chirurgie d’urgence spécialisée (traumatismes cranio-cérébraux)
 
@@ -1070,35 +1143,20 @@ Unité de crise
 
 HUG
 
-Chirurgie d’urgence (polytraumatismes)
-
-UNF1.1
-
-Hôpital de l’Ile
-
-Médecine nucléaire
-
-UNF1
+Hôpital de l’ Ile
 
 CHUV
 
-Radio-oncologie
-
-NUK1
-
 HNE
 
-Oncologie
-
-RAO1
-
 Petit Prince
-
-ONK1
 
 HIB
 
 Désignations
+
+NEO1.1.1.1 Néonatologie très spécialisée
+(âge gestationnel < 28 0/7 SA et PN < 1000 g)
 
 Clinique Générale
 
@@ -1112,15 +1170,15 @@ HFR
 Domaines
 de prestations
 
-Klinik Bethesda
+Rehaklinik Tschugg AG
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
 822.0.21
 
-Liste des hôpitaux et des maisons de naissance - O
+Liste des hôpitaux et des maisons de naissance – O
 
 ANNEXE 2
 Liste de mandats de prestations pour la réadaptation (art. 4 al. 2)
@@ -1134,8 +1192,11 @@ HIB
 Clinique
 Bernoise
 
-Klinik
-Bethesda
+Rehaklinik
+Institution
+Tschugg
+de Lavigny
+AG
 
 Polyvalente gériatrique
 Musculo-squelettique
@@ -1146,9 +1207,6 @@ Pulmonaire
 Paraplégique
 
 1
-
-Institution
-de Lavigny
 
 Centre suisse
 de paraplégiques
@@ -1166,6 +1224,7 @@ Liste des hôpitaux et des maisons de naissance – O
 
 ANNEXE 3
 Liste de mandats de prestations pour la psychiatrie (art. 5 al. 2)
+
 RFSM
 
 HFR
