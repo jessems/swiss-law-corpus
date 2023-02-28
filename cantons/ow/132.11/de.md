@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.11"
 title: "Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2012-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/132.11/versions/1657/show_as_json"
+version: "2023-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/132.11/versions/1785/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13462"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung<br>des Kantonsrats
 
 (GO KR)
 
-vom 21.04.2005 (Stand 01.07.2012)
+vom 21.04.2005 (Stand 01.03.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -162,7 +162,7 @@ beschliesst:
 
 <sup>1</sup> Die Verhandlungen des Kantonsrats werden elektronisch aufgezeichnet.
 
-<sup>2</sup> Die elektronische Aufzeichnung dient der Protokollierung und ist nicht öffentlich. Sie wird zu archivischen Zwecken aufbewahrt. Die Ratsleitung kann in begründeten Fällen eine Abklärung oder Einsichtnahme gestatten.
+<sup>2</sup> Die elektronische Aufzeichnung dient der Protokollierung. Sie wird zu archivischen Zwecken aufbewahrt und unterliegt nicht dem Gesetz über das Öffentlichkeitsprinzip. Die Ratsleitung kann in begründeten Fällen eine Abklärung oder Einsichtnahme gestatten. \*
 
 <sup>3</sup> Die Aufzeichnungen über Beratungen unter Ausschluss der Öffentlichkeit gemäss Art. 12 des Kantonsratsgesetzes sind nach der Protokollierung zu löschen.
 
@@ -196,16 +196,16 @@ beschliesst:
 
 ###### Art. 23 b. Einsichtgabe
 
-<sup>1</sup> Die Kommissionsprotokolle sind unter Vorbehalt von Absatz 2 und 3 vertraulich. Sie werden, sofern die Kommission nicht anders beschliesst, zugestellt:
+<sup>1</sup> Die Kommissionsprotokolle sind vertraulich. Sie werden, sofern die Kommission nicht anders beschliesst, zugestellt: \*
 
 - a. den Mitgliedern der vorberatenden Kommission;
 - b. dem zuständigen Departement;
 - c. den Fraktionspräsidien auf Verlangen;
 - d. der Staatskanzlei zuhanden der Gesetzesmaterialien und der Kantonsratsakten.
 
-<sup>2</sup> Die Staatskanzlei kann nach Abschluss der Beratungen des Kantonsrats Dritten Einsicht in Kommissionsprotokolle gewähren, soweit ein Interesse im Rahmen der parlamentarischen Arbeit, der Rechtsanwendung oder der Wissenschaft glaubhaft gemacht wird. Bei Anständen entscheidet das Ratspräsidium.
+<sup>2</sup> Nach Abschluss der Beratungen des Kantonsrats bzw. nach Abschluss der Kommissionsarbeit kann Dritten nach Massgabe des Gesetzes über das Öffentlichkeitsprinzip Einsicht in die amtlichen Dokumente der Kommissionen gewährt werden. Für die Rechtsanwendung können die Protokolle der vorberatenden Kommission zu einem Erlass veröffentlicht werden. \*
 
-<sup>3</sup> Mit der Rechtsgültigkeit der Erlasse entfällt die Vertraulichkeit.
+<sup>3</sup> … \*
 
 # 4. Verhandlungsordnung
 
@@ -490,7 +490,8 @@ Ursprüngliche Fundstelle: OGS 2005, 28
 
 geändert durch
 
-- Nachtrag zum Gesetz über den Kantonsrat (Kantonsratsgesetz) vom 15. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27)
+- Nachtrag zum Gesetz über den Kantonsrat (Kantonsratsgesetz) vom 15. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27),
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
 OGS 2005, 28
 
@@ -506,12 +507,20 @@ OGS 2005, 28
 | 15.03.2012 | 01.07.2012 | Art. 50 Abs. 4 | eingefügt | OGS 2012, 15 |
 | 15.03.2012 | 01.07.2012 | Art. 53 Abs. 3 | geändert | OGS 2012, 15 |
 | 15.03.2012 | 01.07.2012 | Art. 53 Abs. 4 | geändert | OGS 2012, 15 |
+| 01.12.2022 | 01.03.2023 | Art. 19 Abs. 2 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 23 Abs. 1 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 23 Abs. 2 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 23 Abs. 3 | aufgehoben | OGS 2022, 29 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2005 | 30.06.2006 | Erstfassung | OGS 2005, 28 |
+| Art. 19 Abs. 2 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
+| Art. 23 Abs. 1 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
+| Art. 23 Abs. 2 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
+| Art. 23 Abs. 3 | 01.12.2022 | 01.03.2023 | aufgehoben | OGS 2022, 29 |
 | Art. 25a | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
 | Art. 28 Abs. 4 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
 | Art. 30 Abs. 5 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
