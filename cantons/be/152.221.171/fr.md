@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224174/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/253399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des finances (Ordonnance
 d'organisation FIN, OO FIN)
-du 18.10.1995 (état au 01.01.2023)
+du 18.10.1995 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
-sur proposition de la Direction des finances,
+vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1),
+sur proposition de la Direction des finances, *
 arrête:
 
 1 Tâches de la Direction des finances
@@ -42,10 +42,12 @@ les finances;
 f * élabore le budget et le plan intégré «mission-financement»;
 g * est responsable des aspects matériels et techniques de la gestion financière, et établit le rapport de gestion, les comptes du groupe ainsi que
 l’extrapolation correspondante;
+
+1)
+
 RSB 152.01
 * Tableaux des modifications à la fin du document
 95-84
-1)
 
 152.221.171
 
@@ -67,8 +69,7 @@ des ressources, de leur exécution et des rapports y relatifs, ainsi que de
 la gestion des risques.
 
 2 Structure
-Art. 2
-Secrétariat général et offices
+Art. 2 Secrétariat général et offices
 1
 La Direction des finances comprend le Secrétariat général (SG FIN) et les offices suivants figurant en annexe:
 a
@@ -93,8 +94,7 @@ b * encaissement des impôts.
 
 152.221.171
 
-Art. 3
-Entreprises et institutions
+Art. 3 Entreprises et institutions
 1
 La Direction des finances gère les participations du canton qui lui sont attribuées dans des entreprises et institutions, en particulier les participations cantonales dans la Banque cantonale bernoise SA (BCBE), la Bedag Informatique
 SA et la Caisse de pension bernoise (CPB). *
@@ -107,8 +107,7 @@ toutes les questions essentielles et présente les propositions nécessaires. *
 
 …*
 
-Art. 4
-Commissions
+Art. 4 Commissions
 1
 Les commissions permanentes suivantes, instituées par la législation spéciale, sont attribuées à la Direction des finances:
 a * la commission d’évaluation,
@@ -120,14 +119,13 @@ Le Conseil-exécutif et la Direction des finances peuvent instituer d'autres
 commissions consultatives non permanentes.
 
 3 Conduite
-Art. 5
-Directeur ou directrice
+Art. 5 Directeur ou directrice
 1
 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
 pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation ou le règlement de la Direction.
-Il ou elle édicte le règlement de la Direction et y règle les détails de l'organisation de celle-ci, en particulier *
 2
 
+Il ou elle édicte le règlement de la Direction et y règle les détails de l'organisation de celle-ci, en particulier *
 a * la subdivision du Secrétariat général et des offices en autres unités administratives (sections, etc.),
 b * l’attribution des tâches aux unités administratives,
 c
@@ -143,12 +141,11 @@ de la Direction.
 
 4
 
-Il ou elle édicte les descriptifs des postes de tous les collaborateurs et collaboratrices qui lui sont directement subordonnés et approuve les règlements au
-sens de l'article 6, 2e alinéa.
 3
 
-Art. 6
-Chefs d'office
+Il ou elle édicte les descriptifs des postes de tous les collaborateurs et collaboratrices qui lui sont directement subordonnés et approuve les règlements au
+sens de l'article 6, 2e alinéa.
+Art. 6 Chefs d'office
 1
 Le secrétaire général ou la secrétaire générale et les chefs des offices et des
 unités administratives qui leur sont assimilées veillent à l'accomplissement des
@@ -159,13 +156,13 @@ Ils fixent par écrit les tâches, les compétences et les responsabilités de l
 collaborateurs et collaboratrices et définissent l'organisation et la marche des
 affaires de leur unité administrative dans un règlement qui complète, dans la
 mesure requise, celui de la Direction.
-Les présentes dispositions s’appliquent par analogie aux chefs et cheffes des
-unités administratives au sein du Secrétariat général et des offices. *
 3
 
+Les présentes dispositions s’appliquent par analogie aux chefs et cheffes des
+unités administratives au sein du Secrétariat général et des offices. *
+
 4 Tâches des unités administratives
-Art. 7
-Secrétariat général (SG FIN)
+Art. 7 Secrétariat général (SG FIN)
 1
 Le Secrétariat général
 a
@@ -222,8 +219,7 @@ q * assume pour les offices et pour lui-même le rôle de bénéficiaire des pre
 r * s’occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs ainsi que de la
 gestion des risques.
-Art. 8 *
-Administration des finances (AF)
+Art. 8 * Administration des finances (AF)
 1
 L'Administration des finances
 a
@@ -293,8 +289,7 @@ la gestion des risques.
 
 152.221.171
 
-Art. 9
-Intendance des impôts (ICI)
+Art. 9 Intendance des impôts (ICI)
 1
 L'intendance des impôts
 a
@@ -345,8 +340,7 @@ et les contribuables.
 
 8
 
-Art. 10
-Office du personnel (OP)
+Art. 10 Office du personnel (OP)
 1
 L'Office du personnel
 a
@@ -395,11 +389,10 @@ relatives à la carrière, à la gestion et à la collaboration.
 
 152.221.171
 
-L'agence du personnel cantonal de la Caisse de compensation est administrativement subordonnée à l'Office du personnel.
 2
 
-Art. 11 *
-Office d’informatique et d’organisation (OIO)
+L'agence du personnel cantonal de la Caisse de compensation est administrativement subordonnée à l'Office du personnel.
+Art. 11 * Office d’informatique et d’organisation (OIO)
 1
 L'OIO assume les tâches interdirectionnelles dans les domaines suivants,
 pour autant que la législation spéciale ne les confie pas à d'autres services: *
@@ -410,16 +403,13 @@ d–q *
 …
 2
 Il assume les tâches qui lui sont conférées par la législation spéciale, notamment *
-a
-
-dans le domaine des TIC: conformément à l'ordonnance du 24 janvier
-2018 sur les technologies de l'information et de la communication de l'administration (OTIC)1),
+a * dans le domaine de la numérisation et des TIC: conformément à l'ordonnance du 11 janvier 2023 sur l'administration numérique (OAN)2),
 b
 dans le domaine des marchés publics: conformément à l'ordonnance du
-5 novembre 2014 sur l’organisation des marchés publics (OOMP)2),
+5 novembre 2014 sur l’organisation des marchés publics (OOMP)3),
 c * dans le domaine des registres officiels: conformément à la loi du 10 mars
-2020 sur les fichiers centralisés de données personnelles (LFDP) 3) et à
-l'ordonnance du 20 janvier 2021 sur la plate-forme des systèmes des registres communaux (O GERES)4).
+2020 sur les fichiers centralisés de données personnelles (LFDP) 4) et à
+l'ordonnance du 20 janvier 2021 sur la plate-forme des systèmes des registres communaux (O GERES)5).
 3
 Il assume en outre les tâches suivantes: *
 a
@@ -434,23 +424,82 @@ Il se charge, dans son domaine d'activité, de la planification, de l'exécution
 de la gestion des risques.
 Il collabore, dans son domaine d'activité, avec d'autres autorités et collectivités publiques, et représente le canton dans des organisations spécialisées.
 
-Art. 12–13 *
-
-1)
+Art. 11a *
+Services TIC de base
+1
+L'OIO assure la fourniture des services TIC de base. A cette fin, il
+a
 2)
 3)
 4)
+5)
 
-RSB 152.042
+recense les exigences et conçoit les prestations;
+RSB 109.111
 RSB 731.22
 RSB 152.05
 RSB 152.051
 
-…
-
 152.221.171
 
 10
+
+b
+c
+
+pilote et coordonne les prestataires;
+garantit la protection de base de la sécurité de l'information pour les services TIC de base.
+2
+Il achète
+a
+b
+
+de manière centralisée les prestations pour les services TIC de base et
+pour les applications de groupe,
+en principe les prestations d'exploitation auprès de prestataires externes,
+à l'exception de l'assistance de premier niveau.
+
+Art. 11b *
+Assistance
+1
+L'OIO assiste le pilotage et les organes TIC interdirectionnels de l'administration numérique. A cette fin, il
+a
+
+documente les normes et l’architecture d’entreprise des autorités cantonales et poursuit leur développement;
+b
+gère les portefeuilles d'applications, de projets et de prestations TIC pour
+l’administration cantonale.
+2
+Il assiste les utilisatrices et les utilisateurs des TIC en leur fournissant des informations, des formations et l'assistance de premier niveau, via son centre de
+services ainsi que sur place.
+Art. 11c *
+Autres prestations
+1
+L'OIO tient des fichiers centralisés de données personnelles pour que les autorités puissent accomplir leurs tâches, pour autant que la législation spéciale
+le prévoie.
+2
+
+Il fournit d'autres prestations TIC à des unités administratives ainsi qu'à
+d'autres organisations cantonales ou communales chargées de tâches publiques sur la base de conventions de prestations ou de contrats de droit public.
+Art. 11d *
+Autres tâches
+1
+L'OIO met en œuvre la législation sur l'harmonisation des registres officiels.
+2
+
+Sur mandat d'autorités cantonales ou communales, il peut publier des logiciels libres ou des données ouvertes (art. 26 de la loi du 7 mars 2022 sur l'administration numérique [LAN])6) ou soutenir les autorités à ce titre.
+3
+
+Il édicte des instructions techniques sur l'utilisation des prestations qu'il fournit.
+6)
+
+RSB 109.1
+
+11
+Art. 12–13 *
+
+152.221.171
+…
 
 5 Personnel
 Art. 14
@@ -476,9 +525,9 @@ Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-11
-
 152.221.171
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -699,7 +748,7 @@ modifié
 05-35
 05-35
 
-152.221.171
+13
 Décision
 27.04.2005
 27.04.2005
@@ -746,7 +795,7 @@ Décision
 20.01.2021
 10.03.2021
 
-12
+152.221.171
 Entrée en vigueur
 01.07.2005
 01.07.2005
@@ -934,19 +983,31 @@ modifié
 21-006
 21-026
 
-13
+152.221.171
 Décision
 16.11.2022
 16.11.2022
 16.11.2022
 16.11.2022
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
 
-152.221.171
+14
 Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Elément
 
@@ -958,20 +1019,38 @@ Art. 1 al. 1, e
 Art. 1 al. 1, f
 Art. 7 al. 1, p
 Art. 8 al. 1, b
+Préambule
+Art. 11 al. 2, a
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
 
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
 
 22-099
 22-099
 22-099
 22-099
+23-006
+23-006
+23-006
+23-006
+23-006
+23-006
+
+15
 
 152.221.171
-
-14
 
 Tableau des modifications par disposition
 Elément
@@ -979,6 +1058,7 @@ Elément
 Décision
 
 Texte législatif
+Préambule
 Art. 1 al. 1, b
 Art. 1 al. 1, d
 Art. 1 al. 1, e
@@ -1018,9 +1098,9 @@ Art. 7 al. 1, q
 Art. 7 al. 1, q
 Art. 7 al. 1, r
 Art. 8
-Art. 8 al. 1, b
 
 18.10.1995
+11.01.2023
 20.10.2004
 27.04.2005
 27.04.2005
@@ -1060,10 +1140,10 @@ Art. 8 al. 1, b
 24.01.2018
 27.04.2005
 27.04.2005
-16.11.2022
 
 Entrée en vigueur
 01.01.1996
+01.03.2023
 01.01.2005
 01.07.2005
 01.07.2005
@@ -1103,7 +1183,6 @@ Entrée en vigueur
 01.03.2018
 01.07.2005
 01.07.2005
-01.01.2023
 
 Modification
 
@@ -1123,6 +1202,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -1148,10 +1228,10 @@ modifié
 introduit
 modifié
 introduit
-modifié
 modifié
 
 95-84
+23-006
 04-86
 05-35
 05-35
@@ -1191,16 +1271,16 @@ modifié
 18-012
 05-35
 05-35
-22-099
-
-15
 
 152.221.171
+
+16
 
 Elément
 
 Décision
 
+Art. 8 al. 1, b
 Art. 8 al. 1, m
 Art. 8 al. 1, p
 Art. 9 al. 1, b
@@ -1243,9 +1323,9 @@ Art. 11 al. 1, o
 Art. 11 al. 1, p
 Art. 11 al. 1, q
 Art. 11 al. 2
-Art. 11 al. 2, c
-Art. 11 al. 3
+Art. 11 al. 2, a
 
+16.11.2022
 24.01.2018
 05.11.2014
 27.04.2005
@@ -1288,10 +1368,10 @@ Art. 11 al. 3
 24.01.2018
 24.01.2018
 24.01.2018
-20.01.2021
-24.01.2018
+11.01.2023
 
 Entrée en vigueur
+01.01.2023
 01.03.2018
 01.01.2015
 01.07.2005
@@ -1334,8 +1414,7 @@ Entrée en vigueur
 01.03.2018
 01.03.2018
 01.03.2018
-01.03.2021
-01.03.2018
+01.03.2023
 
 Modification
 
@@ -1366,6 +1445,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -1384,8 +1464,8 @@ abrogé
 abrogé
 introduit
 modifié
-introduit
 
+22-099
 18-012
 14-109
 05-35
@@ -1428,28 +1508,45 @@ introduit
 18-012
 18-012
 18-012
-21-006
-18-012
+23-006
+
+17
 
 152.221.171
-
-16
 
 Elément
 
 Décision
 
+Art. 11 al. 2, c
+Art. 11 al. 3
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
 Art. 12
 Art. 13
 Art. 14 al. 1, c
 Annexe 1
 
+20.01.2021
+24.01.2018
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
 20.10.2004
 01.11.2000
 20.10.2004
 27.04.2005
 
 Entrée en vigueur
+01.03.2021
+01.03.2018
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 01.01.2005
 01.01.2001
 01.01.2005
@@ -1459,11 +1556,23 @@ Modification
 
 Référence ROB
 
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 abrogé
 abrogé
 modifié
 Contenu modifié
 
+21-006
+18-012
+23-006
+23-006
+23-006
+23-006
 04-86
 00-116
 04-86

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224174/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/253399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN; OrV FIN)
-vom 18.10.1995 (Stand 01.01.2023)
+vom 18.10.1995 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
-Verwaltung1) (Organisationsgesetz, OrG),
-auf Antrag der Finanzdirektion,
+Verwaltung (Organisationsgesetz, OrG)1),
+auf Antrag der Finanzdirektion, *
 beschliesst:
 
 1 Aufgaben der Finanzdirektion
@@ -40,10 +40,11 @@ betreffen, vorgängig den Mitbericht nach Massgabe der Finanzhaushaltsgesetzgebu
 f * erarbeitet das Budget sowie den Aufgaben- und Finanzplan;
 g * ist verantwortlich für die fachliche und systemtechnische Haushaltsführung und erarbeitet den Geschäftsbericht, die Konzernrechnung sowie die
 entsprechende Hochrechnung;
+1)
+
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 95-84
-1)
 
 152.221.171
 
@@ -65,8 +66,7 @@ den Organen der interkantonalen Zusammenarbeit;
 q * besorgt in ihrem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
 
 2 Gliederung
-Art. 2
-Generalsekretariat und Ämter
+Art. 2 Generalsekretariat und Ämter
 1
 Die Finanzdirektion gliedert sich gemäss Anhang in das Generalsekretariat
 (GS FIN) und folgende Ämter:
@@ -88,8 +88,7 @@ Zentralverwaltung gebildet:
 a
 Steuerveranlagung,
 b * Steuerinkasso.
-Art. 3
-Unternehmen und Institutionen
+Art. 3 Unternehmen und Institutionen
 1
 Die Finanzdirektion betreut die ihr zugeteilten Beteiligungen des Kantons an
 Unternehmen und Institutionen, insbesondere die Beteiligungen des Kantons
@@ -100,17 +99,16 @@ Bernischen Pensionskasse (BPK). *
 
 152.221.171
 
+2
+
 Sie vertritt den Kanton gegenüber diesen Unternehmen und Institutionen in
 allen Belangen. Sie sorgt für die rechtzeitige Information des Regierungsrates
 über wesentliche Fragen und stellt die notwendigen Anträge. *
-2
-
 3
 
 …*
 
-Art. 4
-Kommissionen
+Art. 4 Kommissionen
 1
 Der Finanzdirektion sind die folgenden, durch die besondere Gesetzgebung
 eingesetzten ständigen Kommissionen zugeordnet:
@@ -122,8 +120,7 @@ die sechs Gültschätzungskommissionen.
 Der Regierungsrat und die Finanzdirektion können weitere, nichtständige beratende Kommissionen einsetzen.
 
 3 Führung
-Art. 5
-Direktorin oder Direktor
+Art. 5 Direktorin oder Direktor
 1
 Die Direktorin oder der Direktor führt die Finanzdirektion und entscheidet alle
 Fragen im Aufgabengebiet der Finanzdirektion, soweit die Entscheidungsbefugnis nicht durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat, einem Amt oder einer anderen Organisationseinheit übertragen ist.
@@ -149,8 +146,7 @@ die Reglemente gemäss Artikel 6 Absatz 2.
 
 4
 
-Art. 6
-Vorsteherinnen und Vorsteher
+Art. 6 Vorsteherinnen und Vorsteher
 1
 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und
 Vorsteher der Ämter und der ihnen gleichgestellten Organisationseinheiten sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion
@@ -159,13 +155,13 @@ und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen.
 
 Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen
 und Mitarbeiter schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung der Ergänzung bedarf.
-Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Organisationseinheiten innerhalb des Generalsekretariates und der
-Ämter. *
 3
 
+Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Organisationseinheiten innerhalb des Generalsekretariates und der
+Ämter. *
+
 4 Aufgaben der Organisationseinheiten
-Art. 7
-Generalsekretariat (GS FIN)
+Art. 7 Generalsekretariat (GS FIN)
 1
 Das Generalsekretariat
 a
@@ -219,8 +215,7 @@ q * nimmt für die Ämter und sich die Rolle der Leistungsbezügerin für die
 Leistungen der Informations- und Telekommunikationstechnik (ICT) des
 KAIO ein;
 r * besorgt in seinem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
-Art. 8 *
-Finanzverwaltung (FV)
+Art. 8 * Finanzverwaltung (FV)
 1
 Die Finanzverwaltung
 a
@@ -277,8 +272,7 @@ koordiniert die statistischen Belange des Kantons, stellt die Zusammenarbeit mit
 führt ein kantonales Statistikregister und erstellt die Finanzstatistik;
 s
 besorgt in ihrem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
-Art. 9
-Steuerverwaltung (SV)
+Art. 9 Steuerverwaltung (SV)
 1
 Die Steuerverwaltung
 a
@@ -319,8 +313,7 @@ p * besorgt in ihrem Geschäftskreis die Planung, den Vollzug und das Berichtswe
 2
 Die Steuerverwaltung verkehrt direkt mit anderen Steuerbehörden und den
 Steuerpflichtigen.
-Art. 10
-Personalamt (PA)
+Art. 10 Personalamt (PA)
 1
 Das Personalamt
 a
@@ -365,8 +358,7 @@ Führung und Zusammenarbeit.
 2
 Die Zweigstelle Kantonspersonal der Ausgleichskasse ist administrativ dem
 Personalamt unterstellt.
-Art. 11 *
-Amt für Informatik und Organisation (KAIO)
+Art. 11 * Amt für Informatik und Organisation (KAIO)
 1
 Das KAIO nimmt die direktionsübergreifenden Aufgaben in den folgenden Bereichen wahr, soweit die besondere Gesetzgebung sie nicht anderen Stellen
 zuweist: *
@@ -380,19 +372,16 @@ d–q *
 
 152.221.171
 
-Es erfüllt die ihm in der besonderen Gesetzgebung zugewiesenen Aufgaben,
-namentlich *
 2
 
-a
-
-im Bereich ICT: gemäss der Verordnung vom 24. Januar 2018 über die
-Informations-und Telekommunikationstechnik der Verwaltung (ICTV)1),
+Es erfüllt die ihm in der besonderen Gesetzgebung zugewiesenen Aufgaben,
+namentlich *
+a * im Bereich Digitalisierung und ICT: gemäss der Verordnung vom 11. Januar 2023 über die digitale Verwaltung (DVV)2),
 b
-im Bereich des öffentlichen Beschaffungswesens: gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)2),
+im Bereich des öffentlichen Beschaffungswesens: gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)3),
 c * im Bereich der amtlichen Register: gemäss dem Gesetz vom 10. März
-2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)3) und der Verordnung vom 20. Januar 2021
-über die Gemeinderegistersysteme-Plattform (GERES V)4).
+2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)4) und der Verordnung vom 20. Januar 2021
+über die Gemeinderegistersysteme-Plattform (GERES V)5).
 3
 Zudem erfüllt es folgende Aufgaben: *
 a
@@ -406,9 +395,84 @@ Es besorgt in seinem Geschäftskreis die Planung, den Vollzug und das
 Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
 Es arbeitet in seinem Aufgabengebiet mit anderen Behörden und Gemeinwesen zusammen und vertritt den Kanton in Fachorganisationen.
 
+Art. 11a *
+ICT-Grundversorgung
+1
+Das KAIO stellt die ICT-Grundversorgung sicher. Dazu
+a
+b
+
+erhebt es die Anforderungen und konzipiert die Leistungen,
+steuert und koordiniert es die Leistungserbringerinnen und Leistungserbringer,
+c
+gewährleistet es den Informationssicherheitsgrundschutz für die ICTGrundversorgung.
+2
+Es beschafft
+a
+b
+
+2)
+3)
+4)
+5)
+
+zentral Leistungen für die ICT-Grundversorgung und für Konzernapplikationen,
+Betriebsleistungen grundsätzlich bei externen Anbieterinnen und Anbietern, mit Ausnahme des Supports der ersten Ebene.
+BSG 109.111
+BSG 731.22
+BSG 152.05
+BSG 152.051
+
+152.221.171
+
+10
+
+Art. 11b *
+Unterstützung
+1
+Das KAIO unterstützt die Steuerung und die interdirektionalen Gremien der
+digitalen Verwaltung. Dazu
+a
+
+dokumentiert es die Standards und die Unternehmensarchitektur der
+kantonalen Behörden und entwickelt sie weiter,
+b
+führt es das Portfolio der ICT-Applikationen, -Projekte und -Leistungen der
+Kantonsverwaltung.
+2
+Es unterstützt die Anwenderinnen und Anwender der ICT mit Informationen,
+Schulung und Support der ersten Ebene über einen Service Desk sowie vor
+Ort.
+Art. 11c *
+Weitere Leistungen
+1
+Das KAIO führt zentrale elektronische Personendatensammlungen für die
+Aufgabenerfüllung der Behörden, soweit die besondere Gesetzgebung dies
+vorsieht.
+2
+
+Es erbringt weitere digitale Leistungen für Organisationseinheiten der Verwaltung sowie andere kantonale oder kommunale Trägerinnen und Träger öffentlicher Aufgaben auf der Basis von Leistungsvereinbarungen oder öffentlichrechtlichen Verträgen.
+Art. 11d *
+Weitere Aufgaben
+1
+Das KAIO setzt die Gesetzgebung über die Harmonisierung amtlicher Register um.
+2
+
+Es kann im Auftrag kantonaler oder kommunaler Behörden Open-SourceSoftware oder Open Data (Art. 26 des Gesetzes vom 7. März 2022 über die digitale Verwaltung [DVG]6)) veröffentlichen oder die Behörden dabei unterstützen.
+3
+
+Es erlässt fachliche Weisungen zur Nutzung der von ihm vermittelten Leistungen.
 Art. 12–13 *
 
+6)
+
+BSG 109.1
+
 …
+
+11
+
+152.221.171
 
 5 Personal
 Art. 14
@@ -422,20 +486,6 @@ c * vier Amtsvorsteherinnen oder Amtsvorsteher.
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
-1)
-2)
-3)
-4)
-
-BSG 152.042
-BSG 731.22
-BSG 152.05
-BSG 152.051
-
-152.221.171
-
-10
-
 6 Schlussbestimmung
 Art. 15
 1
@@ -447,9 +497,9 @@ Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
 
-11
-
 152.221.171
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -672,7 +722,7 @@ BAG-Fundstelle
 05-35
 05-35
 
-152.221.171
+13
 Beschluss
 27.04.2005
 27.04.2005
@@ -720,7 +770,7 @@ Beschluss
 16.11.2022
 16.11.2022
 
-12
+152.221.171
 Inkrafttreten
 01.07.2005
 01.07.2005
@@ -909,35 +959,66 @@ BAG-Fundstelle
 22-099
 22-099
 
-13
+152.221.171
 Beschluss
 16.11.2022
 16.11.2022
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
 
-152.221.171
+14
 Inkrafttreten
 01.01.2023
 01.01.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Element
 Art. 7 Abs. 1, p
 Art. 8 Abs. 1, b
+Ingress
+Art. 11 Abs. 2, a
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
 
 Änderung
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 22-099
 22-099
+23-006
+23-006
+23-006
+23-006
+23-006
+23-006
+
+15
 
 152.221.171
-
-14
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 1 Abs. 1, b
 Art. 1 Abs. 1, d
 Art. 1 Abs. 1, e
@@ -978,10 +1059,10 @@ Art. 7 Abs. 1, q
 Art. 7 Abs. 1, r
 Art. 8
 Art. 8 Abs. 1, b
-Art. 8 Abs. 1, m
 
 Beschluss
 18.10.1995
+11.01.2023
 20.10.2004
 27.04.2005
 27.04.2005
@@ -1022,10 +1103,10 @@ Beschluss
 27.04.2005
 27.04.2005
 16.11.2022
-24.01.2018
 
 Inkrafttreten
 01.01.1996
+01.03.2023
 01.01.2005
 01.07.2005
 01.07.2005
@@ -1066,7 +1147,6 @@ Inkrafttreten
 01.07.2005
 01.07.2005
 01.01.2023
-01.03.2018
 
 Änderung
 Erstfassung
@@ -1083,6 +1163,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1108,12 +1189,12 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 geändert
 
 BAG-Fundstelle
 95-84
+23-006
 04-86
 05-35
 05-35
@@ -1154,10 +1235,10 @@ BAG-Fundstelle
 05-35
 05-35
 22-099
-18-012
 
-15
+152.221.171
 Element
+Art. 8 Abs. 1, m
 Art. 8 Abs. 1, p
 Art. 9 Abs. 1, b
 Art. 9 Abs. 1, c
@@ -1199,13 +1280,13 @@ Art. 11 Abs. 1, o
 Art. 11 Abs. 1, p
 Art. 11 Abs. 1, q
 Art. 11 Abs. 2
+Art. 11 Abs. 2, a
 Art. 11 Abs. 2, c
 Art. 11 Abs. 3
-Art. 12
-Art. 13
 
-152.221.171
+16
 Beschluss
+24.01.2018
 05.11.2014
 27.04.2005
 27.04.2005
@@ -1247,12 +1328,12 @@ Beschluss
 24.01.2018
 24.01.2018
 24.01.2018
+11.01.2023
 20.01.2021
 24.01.2018
-20.10.2004
-01.11.2000
 
 Inkrafttreten
+01.03.2018
 01.01.2015
 01.07.2005
 01.07.2005
@@ -1294,10 +1375,9 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2018
+01.03.2023
 01.03.2021
 01.03.2018
-01.01.2005
-01.01.2001
 
 Änderung
 geändert
@@ -1324,6 +1404,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1342,11 +1423,11 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+18-012
 14-109
 05-35
 05-35
@@ -1388,30 +1469,59 @@ BAG-Fundstelle
 18-012
 18-012
 18-012
+23-006
 21-006
 18-012
-04-86
-00-116
 
-152.221.171
+17
 Element
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
+Art. 12
+Art. 13
 Art. 14 Abs. 1, c
 Anhang 1
 
-16
+152.221.171
 Beschluss
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
+20.10.2004
+01.11.2000
 20.10.2004
 27.04.2005
 
 Inkrafttreten
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.01.2005
+01.01.2001
 01.01.2005
 01.07.2005
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 geändert
 Inhalt geändert
 
 BAG-Fundstelle
+23-006
+23-006
+23-006
+23-006
+04-86
+00-116
 04-86
 05-35
 
