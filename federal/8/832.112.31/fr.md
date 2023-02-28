@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20230101-fr-xml-7.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20230301/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20230301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)[^1]
 
-du 29 septembre 1995 (État le 1<sup>er</sup> janvier 2023)
+du 29 septembre 1995 (État le 1<sup>er</sup> mars 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1709,5 +1709,5 @@ Annexe 4
 [^307]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
 [^308]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
 [^309]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi..
-[^310]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/858 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^310]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/75 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^311]: Cette annexe n’est pas publiée au RO. La liste peut être consultée sur le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Médicaments.
