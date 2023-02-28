@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.1"
 title: "Verordnung über die Ausübung von Berufen der Gesundheitspflege"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206716/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16262"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Ausübung von Berufen der Gesundheitspflege
-vom 21. Juni 2011 (Stand 1. Juni 2021)
+vom 21. Juni 2011 (Stand 1. März 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -142,41 +142,54 @@ Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumliche
 
 Art. 7
 
-b) Unselbständige Tätigkeit und Tätigkeit unter Aufsicht
+b) Unselbständige Tätigkeit*
 
 Keiner Bewilligung bedarf, wer einen Beruf der Gesundheitspflege unselbständig
-oder unter Aufsicht ausübt, soweit nicht besondere Bestimmungen eine Bewilligungspflicht festlegen.
+ausübt, soweit nicht besondere Bestimmungen eine Bewilligungspflicht festlegen.*
 1
 
 Zur unselbständigen Tätigkeit ist berechtigt, wer die Voraussetzungen für die
 selbständige Berufsausübung erfüllt.
 2
 
-Zur Tätigkeit unter Aufsicht ist berechtigt, wer über eine kantonal anerkannte
-Ausbildung im entsprechenden Fachbereich verfügt. Art. 22 der Verordnung über
-die medizinischen Berufe vom 21. Juni 20114 wird sachgemäss angewendet.
 3
 
+…*
+
 Die Bestimmungen der Verordnung über den Betrieb privater Einrichtungen der
-Gesundheitspflege vom 21. Juni 20115 bleiben vorbehalten.
+Gesundheitspflege vom 21. Juni 20114 bleiben vorbehalten.
 4
 
-Art. 8
+Art. 7a*
+
+c) Tätigkeit unter Aufsicht
+
+Keiner Bewilligung bedarf, wer einen Beruf der Gesundheitspflege unter Aufsicht
+ausübt, wenn:
+a) die Tätigkeit als praktischer Teil einer Ausbildung ausgeübt wird;
+b) die Ausbildungsstätte Vorgaben für die praktische Tätigkeit festgesetzt hat
+und deren Einhaltung kontrolliert;
+c) der Abschluss der Ausbildung zur selbständigen Ausübung eines Berufs der
+Gesundheitspflege befähigt.
 1
 
 4
-5
 
-Gesuch
-
-Das Gesuch um Erteilung der Bewilligung ist der Vollzugsbehörde einzureichen.
-
-sGS 312.0.
 sGS 325.11.
 
 3
 
 312.1
+Vorbehalten bleiben besondere Bestimmungen, die eine Bewilligungspflicht festlegen.
+2
+
+Art. 8
+1
+
+Gesuch
+
+Das Gesuch um Erteilung der Bewilligung ist der Vollzugsbehörde einzureichen.
+
 Es enthält alle Angaben, die für die Prüfung der Bewilligungsvoraussetzungen benötigt werden.*
 a)* …
 b)* …
@@ -215,6 +228,10 @@ Mitteilungspflicht
 Wer die Praxis eröffnet, verlegt oder aufgibt, teilt die Änderung der Vollzugsbehörde innert 30 Tagen nach deren Eintritt mit.
 1
 
+4
+
+312.1
+
 III. Berufsausübung
 1. Allgemeine Bestimmungen
 Art. 12
@@ -230,9 +247,6 @@ b) beachtet die berufsspezifischen Sorgfaltspflichten;
 c) arbeitet nach den anerkannten Grundsätzen des Berufs und der Ethik.
 1
 
-4
-
-312.1
 Art. 13
 
 Berufsbezeichnung
@@ -269,11 +283,18 @@ a) weist die Patientin oder den Patienten einer Ärztin oder einem Arzt zu, wenn
 Komplikationen auftreten oder der Verdacht auf Krankheiten besteht, die
 eine medizinische Abklärung oder Behandlung erfordern;
 b) benachrichtigt die Kantonsärztin oder den Kantonsarzt, wenn Anhaltspunkte
-für eine meldepflichtige Krankheit6 bestehen;
+für eine meldepflichtige Krankheit5 bestehen;
 c) informiert die Patientin oder den Patienten, wenn diese oder dieser keinen
 Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung geltend machen kann.
 1
 
+5
+
+Verordnung vom 13. Januar 1999 über die Meldung übertragbarer Krankheiten des Menschen, SR 818.141.1.
+
+5
+
+312.1
 Art. 17
 
 b) Schweigepflicht
@@ -283,19 +304,10 @@ oder er in dessen Ausübung wahrgenommen hat.
 1
 
 Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321 des
-Schweizerischen Strafgesetzbuches vom 21. Dezember 19377 wird sinngemäss
+Schweizerischen Strafgesetzbuches vom 21. Dezember 19376 wird sinngemäss
 angewendet.
 2
 
-6
-7
-
-Verordnung vom 13. Januar 1999 über die Meldung übertragbarer Krankheiten des Menschen, SR 818.141.1.
-SR 311.0.
-
-5
-
-312.1
 Art. 18
 
 c) Aufzeichnungen
@@ -309,7 +321,7 @@ sowie über Zeitraum und Art der Behandlung.
 2
 
 Sie werden während zehn Jahren aufbewahrt. Die Bestimmungen von Art. 15 der
-Verordnung über die Ausübung der medizinischen Berufe vom 21. Juni 20118 gelten sachgemäss.
+Verordnung über die Ausübung der medizinischen Berufe vom 21. Juni 20117 gelten sachgemäss.
 3
 
 2. Besondere Bestimmungen
@@ -343,6 +355,15 @@ a) nimmt keine anderen Interventionen vor;
 b) wendet keine radiologischen Verfahren an.
 2
 
+6
+7
+
+6
+
+SR 311.0.
+sGS 312.0.
+
+312.1
 b) Drogistin und Drogist
 Art. 21
 
@@ -353,13 +374,6 @@ Fähigkeitsnachweis
 Die Bewilligung zur Ausübung des Berufs als Drogistin oder Drogist setzt als Fähigkeitsnachweis ein eidgenössisches oder eidgenössisch anerkanntes Diplom einer höheren Fachschule voraus.
 1
 
-8
-
-6
-
-sGS 312.0.
-
-312.1
 c) Physiotherapeutin und Physiotherapeut
 Art. 22
 
@@ -369,7 +383,7 @@ Fähigkeitsnachweis
 
 Die Bewilligung zur Ausübung des Berufs als Physiotherapeutin oder Physiotherapeut setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach
 Art. 47 der eidgenössischen Verordnung über die Krankenversicherung (KVV)
-vom 27. Juni 19959 voraus.
+vom 27. Juni 19958 voraus.
 1
 
 Art. 23
@@ -401,9 +415,18 @@ Fähigkeitsnachweis
 
 Die Bewilligung zur Ausübung des Berufs als Ergotherapeutin oder Ergotherapeut setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 48
 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom
-27. Juni 199510 voraus.
+27. Juni 19959 voraus.
 1
 
+8
+9
+
+SR 832.102.
+SR 832.102.
+
+7
+
+312.1
 Art. 26
 
 Tätigkeit
@@ -412,15 +435,6 @@ Ergotherapeutin und Ergotherapeut führen nach ärztlicher Anordnung an körperl
 darauf ausgerichtet sind, deren körperliche und geistige Selbständigkeit zu verbessern oder zu erhalten.
 1
 
-9
-10
-
-SR 832.102.
-SR 832.102.
-
-7
-
-312.1
 e) Hebamme und Entbindungspfleger
 Art. 27
 
@@ -431,7 +445,7 @@ Fähigkeitsnachweis
 Die Bewilligung zur Ausübung des Berufs als Hebamme oder Entbindungspfleger
 setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 45 der
 eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni
-199511 voraus.
+199510 voraus.
 1
 
 Art. 28
@@ -466,6 +480,13 @@ Jahre nicht mehr ausgeübt haben, nehmen diesen wieder auf, nachdem sie einen
 von der Vollzugsbehörde festgelegten Fortbildungskurs besucht haben.
 1
 
+10
+
+8
+
+SR 832.102.
+
+312.1
 Art. 31
 
 Fortbildung
@@ -473,13 +494,6 @@ Fortbildung
 Hebammen und Entbindungspfleger, die ihren Beruf im Kanton ausüben, besuchen die durch die Vollzugsbehörde festgelegten Fortbildungskurse.
 1
 
-11
-
-8
-
-SR 832.102.
-
-312.1
 f) Pflegefachpersonen
 Art. 32
 
@@ -488,7 +502,7 @@ Art. 32
 Fähigkeitsnachweis
 a) Grundsatz
 
-Die Bewilligung zur Ausübung des Berufs als Pflegefachperson setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 49 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 199512 voraus.
+Die Bewilligung zur Ausübung des Berufs als Pflegefachperson setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 49 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 199511 voraus.
 1
 
 Art. 33
@@ -506,11 +520,20 @@ Art. 34
 Tätigkeit
 
 Pflegefachpersonen nehmen nach Art. 7 Abs. 2 der eidgenössischen Verordnung
-des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 199513 Massnahmen
+des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 199512 Massnahmen
 der Abklärung und Beratung, der Untersuchung und der Behandlung sowie der
 Grundpflege vor.
 1
 
+11
+12
+
+SR 832.102.
+SR 832.112.31.
+
+9
+
+312.1
 g) Psychotherapeutin und Psychotherapeut
 Art. 35
 
@@ -519,34 +542,19 @@ Art. 35
 Fähigkeitsnachweis
 
 Die Bewilligung zur Ausübung des Berufs als Psychotherapeutin oder Psychotherapeut setzt als Fähigkeitsnachweis voraus:
-a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 199914 beitragsberechtigten oder nach
-dem Fachhochschulgesetz vom 6. Oktober 199515 akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
+a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 199913 beitragsberechtigten oder nach
+dem Fachhochschulgesetz vom 6. Oktober 199514 akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
 b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter
 Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
-1
-
-12
-13
-14
-15
-
-SR 832.102.
-SR 832.112.31.
-SR 414.20.
-SR 414.71.
-
-9
-
-312.1
-c)
-
-eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende praktische klinische Tätigkeit in direktem,
+c) eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende praktische klinische Tätigkeit in direktem,
 fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen
 und Erwachsenen;
 d) eine Weiterbildung zur Psychotherapeutin oder zum Psychotherapeuten, die
 auf einer wissenschaftlich anerkannten Psychotherapiemethode beruht, deren
 Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die Weiterbildung hat die vertiefte Anwendung der gewählten Methoden auf die eigene
 Person sowie auf andere Personen unter fachlicher Kontrolle zu umfassen.
+1
+
 Art. 36
 
 Tätigkeit
@@ -573,6 +581,15 @@ Die Bewilligung wird für längstens fünf Jahre erteilt. Sie kann entzogen werd
 wenn die Tätigkeit zu Beanstandungen Anlass gibt.
 3
 
+13
+14
+
+10
+
+SR 414.20.
+SR 414.71.
+
+312.1
 Art. 38
 
 b) Durchführung
@@ -595,14 +612,11 @@ Fachkommission Psychologie und Psychotherapie
 
 Die Fachkommission Psychologie und Psychotherapie besteht aus sechs Mitgliedern. Ihr gehören an:
 a) eine Vertreterin oder ein Vertreter der Vollzugsbehörde;
-1
-
-10
-
-312.1
 b) zwei Fachärztinnen oder Fachärzte für Psychiatrie und Psychotherapie;
 c) zwei Psychotherapeutinnen oder Psychotherapeuten;
 d) zwei klinische Psychologinnen oder zwei klinische Psychologen.
+1
+
 Die Vollzugsbehörde wählt die Kommissionsmitglieder nach Anhören der
 kantonalen Berufsorganisationen und legt den Vorsitz fest.
 2
@@ -623,15 +637,24 @@ Fähigkeitsnachweis
 
 Die Bewilligung zur Ausübung des Berufs als Psychologin oder Psychologe setzt
 als Fähigkeitsnachweis voraus:
-a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 199916 beitragsberechtigten oder nach
-dem Fachhochschulgesetz vom 6. Oktober 199517 akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
+a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 199915 beitragsberechtigten oder nach
+dem Fachhochschulgesetz vom 6. Oktober 199516 akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
+1
+
+15
+16
+
+SR 414.20.
+SR 414.71.
+
+11
+
+312.1
 b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter
 Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
 c) eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende praktische klinische Tätigkeit in direktem,
 fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen
 und Erwachsenen.
-1
-
 Art. 41
 
 Tätigkeit
@@ -644,15 +667,6 @@ seelischen Gesundheitsstörungen berechtigt.
 
 Sie üben keine therapeutischen Tätigkeiten aus.
 
-16
-17
-
-SR 414.20.
-SR 414.71.
-
-11
-
-312.1
 Art. 42
 
 Anhörung Fachkommission Psychologie und Psychotherapie
@@ -683,6 +697,9 @@ b) führen technische Arbeiten aus, welche die Zahnärztin oder der Zahnarzt zuw
 Zahntechnikerin und Zahntechniker nehmen keine Verrichtungen an Patientinnen und Patienten vor.
 2
 
+12
+
+312.1
 j) Dentalhygienikerin und Dentalhygieniker
 Art. 45
 
@@ -708,16 +725,9 @@ c) führen das Bleaching an vitalen Zähnen durch;
 d) beraten Patientinnen und Patienten über orale Gesundheit und Prophylaxe
 und leiten diese zu entsprechenden Massnahmen der Gesundheitsförderung
 an;
+e) wenden die von der Kantonsapothekerin oder vom Kantonsapotheker bezeichneten Arzneimittel an;
+f) betreiben die allgemeine zahnmedizinische Diagnostik.
 1
-
-12
-
-312.1
-e)
-f)
-
-wenden die von der Kantonsapothekerin oder vom Kantonsapotheker bezeichneten Arzneimittel an;
-betreiben die allgemeine zahnmedizinische Diagnostik.
 
 Dentalhygienikerin und Dentalhygieniker sprechen sich bei medizinischen Risikopatientinnen und -patienten vor der Behandlung mit der Zahnärztin oder dem
 Zahnarzt oder der Ärztin oder dem Arzt ab.
@@ -737,6 +747,9 @@ Steht die Dentalhygienikerin oder der Dentalhygieniker unter zahnärztlicher
 Aufsicht und Verantwortung, kann die Vollzugsbehörde bei Vorliegen eines entsprechenden Fähigkeitsnachweises Ausnahmebewilligungen für Lokal- und Oberflächenanästhesieanwendungen erteilen.
 2
 
+13
+
+312.1
 k) Augenoptikerin und Augenoptiker
 Art. 48
 
@@ -771,9 +784,6 @@ a) ein eidgenössisches oder eidgenössisch anerkanntes Fähigkeitszeugnis;
 b) die eidgenössische höhere Fachprüfung.
 1
 
-13
-
-312.1
 Art. 50
 
 Tätigkeit
@@ -786,6 +796,7 @@ d) betreiben Fuss- und Unterschenkelmassage sowie Fussgymnastik.
 1
 
 m) Therapeutin und Therapeut der Komplementär- und Alternativmedizin
+
 (3.2.13.)
 
 Art. 51
@@ -795,13 +806,16 @@ Fähigkeitsnachweis
 Die Bewilligung zur Ausübung des Berufs als Therapeutin oder Therapeut der
 Komplementär- und Alternativmedizin setzt als Fähigkeitsnachweis voraus:
 a) die bestandene eidgenössische höhere Fachprüfung im Berufsfeld der Alternativmedizin;
+1
+
+14
+
+312.1
 b) die bestandene Prüfung der Schulprüfungs- und Anerkennungskommission
 der Naturärztevereinigung der Schweiz;
 c) die bestandene Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
 d) die bestandene Prüfung beim Verein schweizer homöopathie prüfung;
 e) die Registrierung beim Erfahrungsmedizinischen Register.
-1
-
 Die Vollzugsbehörde kann weitere Qualitätslabel oder Prüfungen von gesamtschweizerisch tätigen Institutionen oder Verbänden anerkennen.
 2
 
@@ -826,15 +840,9 @@ b) geburtshilfliche Verrichtungen;
 c) Manipulationen an der Wirbelsäule;
 d) Injektionen;
 e) venöse und arterielle Blutentnahmen;
-1
-
-14
-
-312.1
-f)
-
-Behandlungen von Geschlechtskrankheiten und anderen übertragbaren
+f) Behandlungen von Geschlechtskrankheiten und anderen übertragbaren
 Krankheiten.
+1
 
 n) Logopädin und Logopäde
 Art. 54
@@ -844,7 +852,7 @@ Art. 54
 Fähigkeitsnachweis
 
 Die Bewilligung zur Ausübung des Berufs als Logopädin oder Logopäde setzt als
-Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 50 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 199518
+Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 50 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 199517
 voraus.
 1
 
@@ -855,9 +863,16 @@ Tätigkeit
 Logopädin und Logopäde:
 a) behandeln Patientinnen und Patienten mit komplexen Sprach-, Sprech-,
 Stimm- oder Schluckstörungen;
-b) beraten die Angehörigen von Patientinnen und Patienten.
 1
 
+17
+
+SR 832.102.
+
+15
+
+312.1
+b) beraten die Angehörigen von Patientinnen und Patienten.
 o) Medizinische Masseurin und Medizinischer Masseur
 Art. 56
 
@@ -887,18 +902,9 @@ Fähigkeitsnachweis
 
 Die Bewilligung zur Ausübung des Berufs als Ernährungsberaterin oder Ernährungsberater setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach
 Art. 50a der eidgenössischen Verordnung über die Krankenversicherung (KVV)
-vom 27. Juni 199519 voraus.
+vom 27. Juni 199518 voraus.
 1
 
-18
-19
-
-SR 832.102.
-SR 832.102.
-
-15
-
-312.1
 Art. 59
 
 Tätigkeit
@@ -907,9 +913,18 @@ Ernährungsberaterin und Ernährungsberater beraten auf ärztliche Anordnung
 hin oder in ärztlichem Auftrag Patientinnen und Patienten, die unter den in
 Art. 9b Abs. 1 der eidgenössischen Verordnung des EDI über Leistungen in der
 obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung,
-KLV) vom 29. September 199520 aufgeführten Krankheiten leiden.
+KLV) vom 29. September 199519 aufgeführten Krankheiten leiden.
 1
 
+18
+19
+
+16
+
+SR 832.102.
+SR 832.112.31.
+
+312.1
 q) Rettungssanitäterin und Rettungssanitäter
 Art. 60
 
@@ -934,11 +949,11 @@ sowie Sekundärtransporte durch.
 IV. Schlussbestimmungen
 Art. 62
 
-21
+20
 
 Art. 63
 
-22
+21
 
 Art. 64
 
@@ -947,7 +962,7 @@ Aufhebung bisherigen Rechts
 (4.)
 
 Die Verordnung über die Ausübung von Berufen der Gesundheitspflege vom
-2. Februar 198223 wird aufgehoben.
+2. Februar 198222 wird aufgehoben.
 1
 
 Art. 65
@@ -959,19 +974,6 @@ Die vor Vollzugsbeginn dieser Verordnung erteilten Bewilligungen gelten bis zu
 deren Ablauf.
 1
 
-20
-21
-22
-23
-
-16
-
-SR 832.112.31.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 44–79 (sGS 312.1).
-
-312.1
 Art. 66
 
 b) Bisher nicht bewilligungspflichtige Berufe
@@ -980,6 +982,17 @@ Wer weiterhin selbständig einen neu der Bewilligungspflicht unterstellten Beruf
 ausüben will, ersucht innert dreier Monate nach Vollzugsbeginn dieser Verordnung bei der Vollzugsbehörde um Erteilung der Bewilligung nach.
 1
 
+20
+21
+22
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 44–79 (sGS 312.1).
+
+17
+
+312.1
 Die Vollzugsbehörde kann die Bewilligung bei langjähriger und klagloser Berufsausübung erteilen, auch wenn die Ausbildung den Vorschriften dieser Verordnung nicht entspricht.
 2
 
@@ -990,13 +1003,17 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. September 2011 angewendet.
 
-17
+18
 
 312.1
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 7
+Art. 7, Abs. 1
+Art. 7, Abs. 3
+Art. 7a
 Art. 8, Abs. 2
 Art. 8, Abs. 2, a)
 Art. 8, Abs. 2, b)
@@ -1007,6 +1024,10 @@ Art. 8, Abs. 3
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1017,53 +1038,46 @@ geändert
 
 nGS-Fundstelle
 46–91
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
+2022-078
 
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 21.06.2011
-11.05.2021
-11.05.2021
-11.05.2021
-11.05.2021
-11.05.2021
-11.05.2021
-11.05.2021
-
-Vollzugsbeginn
 01.09.2011
-01.06.2021
-01.06.2021
-01.06.2021
-01.06.2021
-01.06.2021
-01.06.2021
-01.06.2021
+20.12.2022
+01.03.2023
 
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
+2022-078
+2022-078
+2022-078
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
 
-nGS-Fundstelle
-46–91
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
-2020-041
+20.12.2022
+20.12.2022
+20.12.2022
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+
+01.03.2023
+01.03.2023
+01.03.2023
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1075,8 +1089,7 @@ Erlassdatum
 11.05.2021
 11.05.2021
 11.05.2021
-
-18
+20.12.2022
 
 Vollzugsbeginn
 01.09.2011
@@ -1087,6 +1100,7 @@ Vollzugsbeginn
 01.06.2021
 01.06.2021
 01.06.2021
+01.03.2023
 
 Bestimmung
 Erlass
@@ -1097,3 +1111,46 @@ Art. 8, Abs. 2, c)
 Art. 8, Abs. 2, d)
 Art. 8, Abs. 2, e)
 Art. 8, Abs. 3
+Art. 7
+
+20.12.2022
+20.12.2022
+20.12.2022
+
+01.03.2023
+01.03.2023
+01.03.2023
+
+Art. 7, Abs. 1
+Art. 7, Abs. 3
+Art. 7a
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
+46–91
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
+2022-078
+2022-078
+2022-078
+2022-078
+
+19
