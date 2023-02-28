@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224754/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2023)
+vom 4. Januar 2011 (Stand 1. März 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -396,6 +396,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 5
@@ -448,6 +449,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -474,6 +476,7 @@ nGS-Fundstelle
 2021-049
 2021-085
 2022-059
+2022-075
 2015-020
 2018-001
 2015-019
@@ -495,6 +498,7 @@ Erlassdatum
 15.06.2021
 16.11.2021
 22.11.2022
+13.12.2022
 03.02.2015
 05.12.2017
 27.01.2015
@@ -516,6 +520,7 @@ Vollzugsbeginn
 21.06.2021
 01.12.2021
 01.12.2022
+01.03.2023
 01.01.2015
 01.01.2018
 01.01.2015
@@ -588,22 +593,12 @@ Vollzugsbeginn
 20.01.2022
 01.01.2023
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-04.01.2011
-01.02.2011
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-46–2
-
 5
 
 141.41
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+04.01.2011
 11.06.2013
 08.10.2013
 03.12.2013
@@ -630,6 +625,7 @@ Erlassdatum
 05.12.2017
 
 Vollzugsbeginn
+01.02.2011
 01.07.2013
 01.11.2013
 01.01.2014
@@ -656,6 +652,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Erlass
 Anhang 3
 Anhang 7
 Anhang 2
@@ -705,9 +702,6 @@ Art. 6
 05.12.2017
 19.06.2018
 30.10.2018
-11.12.2018
-16.04.2019
-16.04.2019
 
 01.01.2018
 01.01.2018
@@ -721,9 +715,6 @@ Art. 6
 01.01.2018
 01.07.2018
 01.01.2019
-01.01.2019
-01.06.2019
-01.06.2019
 
 Art. 6, Abs. 1
 Art. 6a
@@ -737,13 +728,11 @@ Anhang 7
 Anhang 8
 Anhang 3
 Anhang 3
-Anhang 3
-Anhang 3
-Anhang 7
 
 6
 
 Änderungstyp
+Grunderlass
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -773,9 +762,6 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -788,11 +774,12 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+46–2
 2013-001
 2013-016
 2014-020
-2015-041
 2015-042
+2015-041
 2015-019
 2015-020
 2016-001
@@ -818,8 +805,8 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
-2018-017
 2018-001
+2018-017
 2018-001
 2018-001
 2018-001
@@ -827,12 +814,12 @@ nGS-Fundstelle
 2018-001
 2018-052
 2019-002
-2019-020
-2019-036
-2019-036
 
 141.41
 Erlassdatum
+11.12.2018
+16.04.2019
+16.04.2019
 18.06.2019
 18.06.2019
 03.12.2019
@@ -859,6 +846,9 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+01.01.2019
+01.06.2019
+01.06.2019
 01.08.2019
 01.08.2019
 01.01.2020
@@ -885,6 +875,9 @@ Vollzugsbeginn
 01.10.2021
 
 Bestimmung
+Anhang 3
+Anhang 3
+Anhang 7
 Anhang 3
 Anhang 3
 Anhang 8
@@ -917,6 +910,7 @@ Anhang 6
 18.01.2022
 28.06.2022
 22.11.2022
+13.12.2022
 20.12.2022
 
 01.08.2021
@@ -926,6 +920,7 @@ Anhang 6
 20.01.2022
 01.09.2022
 01.12.2022
+01.03.2023
 01.01.2023
 
 Anhang 5
@@ -935,9 +930,13 @@ Anhang 3
 Anhang 8
 Anhang 2
 Anhang 3
+Anhang 3
 Anhang 8
 
 Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -970,8 +969,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2019-020
+2019-036
+2019-036
 2019-048
 2019-047
 2019-089
@@ -1003,6 +1006,7 @@ nGS-Fundstelle
 2022-005
 2022-041
 2022-059
+2022-075
 2022-081
 
 7
@@ -4207,9 +4211,50 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-DI.B.05.0215
+Erhebung von
+Rekursen und
+Beschwerden im
+Zusammenhang mit
+Baudenkmälern
+
+Art. 25 der
+Verordnung
+zum Planungsund Baugesetz
+
+Leiterin oder Leiter
+der Abteilung
+Denkmalpflege
+
+DI.B.05.01.01 Amt für
+16
+Kultur
+
+12	Eingefügt durch XXI. Nachtrag vom 16. November 2021, nGS 2021-085.
+13 Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+14	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
+15	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+16	Eingefügt durch Abschnitt II des II. Nachtrags zur V zum Planungs- und Baugesetz vom
+13. Dezember 2022, nGS 2022-075 (sGS 731.11).
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+DI.B.05.0217
 
 Amt für Kultur
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
 Massnahmen und
 Art. 10 Bst. d
@@ -4226,29 +4271,26 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-12	Eingefügt durch XXI. Nachtrag vom 16. November 2021, nGS 2021-085.
-13 Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
-14	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
-vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
-15	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+DI.B.05.02.01 Amt für
+18
+Kultur
 
-141.41
+Erhebung von
+Rekursen und
+Beschwerden im
+Zusammenhang mit
+archäologischen
+Denkmälern
 
-Nr.
+Art. 25 der
+Verordnung
+zum Planungsund Baugesetz
 
-Zuständige
-Dienststelle
+Leiterin oder Leiter
+der Abteilung
+Archäologie
 
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-DI.B.05.0316
+DI.B.05.0319
 
 …
 
@@ -4258,7 +4300,7 @@ DI.B.05.0316
 
 …
 
-DI.B.05.04 17
+DI.B.05.04 20
 
 Amt für Kultur
 
@@ -4276,7 +4318,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.05 17
+DI.B.05.05 20
 
 Amt für Kultur
 
@@ -4294,7 +4336,31 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.06 17
+17	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+18	Eingefügt durch Abschnitt II des II. Nachtrags zur V zum Planungs- und Baugesetz vom
+13. Dezember 2022, nGS 2022-075 (sGS 731.11).
+19	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048 (sGS 277.12).
+20	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048 (sGS 277.12).
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+DI.B.05.06 21
 
 Amt für Kultur
 
@@ -4315,7 +4381,7 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturerbe
 
-DI.B.05.0718
+DI.B.05.0722
 
 Amt für Kultur
 
@@ -4335,11 +4401,9 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturförderung
 
-16	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+21	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
 2019-048 (sGS 277.12).
-17	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048 (sGS 277.12).
-18	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
+22	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
 2019-047.
 
 141.41
