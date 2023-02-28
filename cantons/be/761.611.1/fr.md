@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.611.1"
 title: "Verordnung über die Besteuerung der Strassenfahrzeuge und den Bezug von Forderungen durch das Strassenverkehrs- und Schifffahrtsamt"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/202064/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/253767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l’imposition des véhicules routiers et la facturation par l’office
 compétent * (Ordonnance sur l’imposition des véhicules routiers, OIV)
-du 28.10.1998 (état au 01.07.2016)
+du 28.10.1998 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12d, 17, 19 et 21 de la loi du 12 mars 1998 sur l’imposition des
@@ -32,12 +32,11 @@ routière.
 2
 
 Les dispositions portant sur les délais et les termes de paiement, l’octroi de
-facilités de paiement, la remise et l’élimination de créances, le taux d’intérêt et
-la facturation en ligne s’appliquent à toutes les créances relevant de la compétence de l’Office de la circulation routière et de la navigation (OCRN).
+facilités de paiement, la remise et l’élimination de créances, ainsi que le taux
+d’intérêt s’appliquent à toutes les créances relevant de la compétence de l’Office de la circulation routière et de la navigation (OCRN). *
 
 2 Définition
-Art. 2
-Tricycles et quadricycles à moteur *
+Art. 2 Tricycles et quadricycles à moteur *
 1
 Les véhicules à moteur légers, de petite envergure et à trois roues, qui ne
 sont pas considérés comme des motocycles légers ou comme des voitures automobiles au sens de l'ordonnance concernant les exigences techniques requises pour les véhicules routiers (OETV), sont réputés voitures automobiles
@@ -56,8 +55,7 @@ RSB 620.0
 
 2
 
-Art. 2a *
-Véhicules à propulsion électrique munis de batteries
+Art. 2a * Véhicules à propulsion électrique munis de batteries
 1
 Sont considérés comme des véhicules à propulsion électrique munis de batteries uniquement les véhicules à carburant «E» selon la réception par type.
 2
@@ -66,21 +64,18 @@ Les véhicules à propulsion électrique munis de batteries à autonomie prolong
 taxe en fonction de la catégorie d’efficacité énergétique correspondante.
 
 3 Compétence et procédure
-Art. 3
-Autorité de perception
+Art. 3 Autorité de perception
 1
 L'autorité de perception est l'Office de la circulation routière et de la navigation.
 2
 
 L'encaissement des taxes par voie légale est régie par la loi fédérale sur la
 poursuite pour dettes et la faillite et est effectué par l'autorité de perception locale de l'Intendance cantonale des impôts.
-Art. 3a *
-Taxation forfaitaire
+Art. 3a * Taxation forfaitaire
 1
 L’autorité de perception peut convenir avec les détenteurs ou détentrices
 concernés d’une taxe forfaitaire pour les parcs de véhicules dont le lieu de stationnement ne peut être déterminé qu’au prix d’un travail administratif très important en raison de l’utilisation de ces véhicules au plan intercantonal ou international.
-Art. 4
-Taxation ordinaire *
+Art. 4 Taxation ordinaire *
 1
 Les taxes sont facturées pour toute la période après le début de la période de
 taxation ou pour le reste de la période après la mise en circulation d'un véhicule. Elles sont échues à la date de notification de la taxation.
@@ -90,8 +85,7 @@ Les taxes cantonales et les redevances fédérales sur la circulation routière
 peuvent faire l'objet d'une taxation semestrielle si la personne assujettie à la
 taxation le demande. Un émolument est perçu pour la facturation semestrielle
 des taxes cantonales.
-Art. 4a *
-Mesures particulières de perception
+Art. 4a * Mesures particulières de perception
 1
 L’autorité de perception peut refuser les prestations qui concernent l’admission d’un véhicule à la circulation routière aussi longtemps que des taxes ou
 des émoluments liés à un véhicule du détenteur ou de la détentrice n’ont pas
@@ -106,8 +100,7 @@ des émoluments liés à un véhicule du détenteur ou de la détentrice n’ont
 Le Système d’information financier (FIS) fournit au système d’administration
 de la circulation routière et de la navigation (SUSA) l’information relative à l’état
 du compte indispensable pour déterminer la solvabilité de la personne concernée et en assure la mise à jour régulière.
-Art. 5 *
-Révision de la taxation
+Art. 5 * Révision de la taxation
 1
 Si les plaques de contrôle sont déposées avant la fin de la période de taxation, les taxes versées sont créditées à partir du jour du dépôt des plaques et
 sont remboursées sur demande ou compensées avec des créances existantes.
@@ -120,16 +113,14 @@ Art. 6–7 *
 
 …
 
-Art. 8 *
-Délais de paiement
+Art. 8 * Délais de paiement
 1
 L’autorité de perception fixe les délais et les termes de paiement.
 2
 
 Elle peut exiger que les prestations soient payées en espèces ou qu’une
 avance de frais soit versée.
-Art. 9
-Facilités de paiement
+Art. 9 Facilités de paiement
 1
 L’autorité de perception peut accorder des facilités de paiement. *
 2
@@ -153,15 +144,13 @@ Si des poursuites ont été engagées pour une créance pour laquelle des facili
 
 4
 
-Art. 10
-Renonciation
+Art. 10 Renonciation
 1
 L'autorité de perception peut renoncer à des créances en cas d'assainissements effectués dans le cadre de concordats extra-judiciaires. *
 2
 
-Au surplus, la renonciation est régie par les dispositions de la loi sur les finances1).
-Art. 11
-Elimination
+Au surplus, la renonciation est régie par les dispositions de la loi sur les finances3).
+Art. 11 Elimination
 1
 Les créances doivent être éliminées par l’autorité de perception: *
 a
@@ -183,8 +172,7 @@ si une poursuite ne peut pas être engagée en raison de départ à l'étranger
 ou de méconnaissance du lieu de séjour de la personne assujettie;
 si la créance est éteinte.
 
-Art. 12
-Intérêts moratoires et rémunératoires
+Art. 12 Intérêts moratoires et rémunératoires
 1
 L’intérêt moratoire n’est perçu qu’à partir du moment où le recouvrement par
 voie légale est possible. *
@@ -197,14 +185,17 @@ pas la période de taxation en cours. *
 Le taux des intérêts moratoires et des intérêts rémunératoires correspond au
 taux d'intérêt fixé par le Conseil-exécutif pour les impôts directs de l'année de
 taxation concernée.
-Art. 12a * Facturation en ligne
+Art. 12a *
+
+…
+
+Art. 12b *
+Transmission des données
 1
-L’OCRN peut, sur demande de la personne concernée, procéder à une facturation en ligne.
-2
+L’OCRN peut transmettre le contenu nécessaire des factures ainsi que leurs
+justificatifs aux instituts financiers chargés de la facturation en ligne.
 
-Il veille à pouvoir attester de la notification. Si la facturation en ligne est refu sée ou n’est pas honorée dans le délai, le rappel se fait par courrier postal.
-
-1)
+3)
 
 Abrogée par L du 26.3.2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
 
@@ -212,14 +203,6 @@ Abrogée par L du 26.3.2002 sur le pilotage des finances et des prestations (LFP
 
 761.611.1
 
-3
-
-Il n’existe pas de droit à la facturation en ligne. L’autorité de perception peut
-en exclure quiconque, sans devoir invoquer de motifs.
-Art. 12b * Transmission des données
-1
-L’OCRN peut transmettre le contenu nécessaire des factures ainsi que leurs
-justificatifs aux instituts financiers chargés de la facturation en ligne.
 2
 
 Sont exclus de la transmission les justificatifs pouvant permettre de déduire
@@ -227,17 +210,15 @@ des faits qui concernent des données personnelles particulièrement dignes de
 protection.
 
 4 Exonérations de la taxe cantonale
-Art. 13
-Exonérations de la taxe fixées d'office
+Art. 13 Exonérations de la taxe fixées d'office
 1
-Les exonérations de la taxe conformes à l'article 3, 2 e alinéa, lettres a et b de
-la loi sur l'imposition des véhicules routiers 1) sont fixées d'office dans le cadre
+Les exonérations de la taxe conformes à l'article 3, 2e alinéa, lettres a et b de
+la loi sur l'imposition des véhicules routiers4) sont fixées d'office dans le cadre
 de la procédure d'immatriculation.
-Art. 14
-Véhicules de la Confédération
+Art. 14 Véhicules de la Confédération
 1
 L’ordonnance du 23 février 2005 concernant les véhicules automobiles de la
-Confédération et leurs conducteurs (OVCC) 2) désigne les véhicules automobiles de la Confédération. *
+Confédération et leurs conducteurs (OVCC)5) désigne les véhicules automobiles de la Confédération. *
 2
 
 Les véhicules routiers de la Confédération sont taxés pour leur utilisation hors
@@ -249,19 +230,22 @@ La taxe normale doit être versée pour les voitures de la Confédération utili
 
 …*
 
-Art. 15 *
-Invalidité
+Art. 15 * Invalidité
 1
 Les conditions d’une exonération des taxes sur la circulation routière selon
-l’article 3, alinéa 2, lettre d de la loi du 12 mars 1998 sur l’imposition des véhicules routiers (LIV)3) sont considérées comme remplies en présence d’une déficience motrice, dans le sens où
+l’article 3, alinéa 2, lettre d de la loi du 12 mars 1998 sur l’imposition des véhicules routiers (LIV)6) sont considérées comme remplies en présence d’une déficience motrice, dans le sens où
 a
+b
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 une motilité normale est pratiquement impossible sans recours à des
 moyens auxiliaires ou sans l’aide d’une autre personne; ou que
+la personne concernée est, en raison de son type de handicap, tributaire
+d’un véhicule à moteur pour mener une vie sociale au quotidien et entretenir des contacts sociaux réguliers.
+
 RSB 761.611
 RS 514.31
 RSB 761.611
@@ -270,11 +254,8 @@ RSB 761.611
 
 6
 
-b
-
-la personne concernée est, en raison de son type de handicap, tributaire
-d’un véhicule à moteur pour mener une vie sociale au quotidien et entretenir des contacts sociaux réguliers.
 2
+
 L’autorité de perception constate sur demande l’exonération. Le requérant ou
 la requérante prouve que les conditions requises sont remplies par un certificat
 médical qualifié attestant une déficience motrice au sens de l’alinéa 1 ou par
@@ -286,34 +267,35 @@ contacts.
 En cas de manque de substance dans le certificat médical qualifié ou de
 doute quant aux conditions requises pour l'exonération des taxes sur la circulation routière, l'autorité de perception peut exiger un examen et un rapport par
 un autre médecin. *
-Art. 15a * Ménage commun
+Art. 15a *
+Ménage commun
 1
 Si, pour cause d’invalidité, une personne est tributaire d’un véhicule à moteur
-sans en être elle-même détentrice, un véhicule à moteur du même ménage
-sera, sur demande, exonéré des taxes si les conditions prévues à l’article 15
-sont remplies.
+sans en être elle-même détentrice, un véhicule à moteur du même ménage sera, sur demande, exonéré des taxes si les conditions prévues à l’article 15 sont
+remplies.
 2
 
 Il y a ménage commun avec la personne exonérée des taxes sur la circulation
 routière en cas de
 a
-b*
-c*
-
 logement commun,
-logement séparé dans le même bâtiment,
-logement dans un autre bâtiment sis sur la même parcelle ou sur une parcelle voisine.
+b * logement séparé dans le même bâtiment,
+c * logement dans un autre bâtiment sis sur la même parcelle ou sur une parcelle voisine.
 3
 Il y a ménage commun en cas de vie majoritairement commune, effective et
 attestée, d’au moins 180 jours par an, dans les conditions énoncées à l’alinéa
 2. L’annonce formelle par le dépôt de documents auprès de la commune n’est
 pas suffisante, pas plus que la résidence en fin de semaine ou pendant les vacances. *
-Art. 16
-Trafic de ligne
+Art. 16 Trafic de ligne
 1
-Sur demande, les détenteurs et détentrices de véhicules mentionnés à l'article 3, 2e alinéa, lettre c de la loi sur l'imposition des véhicules routiers 1) sont
-exonérés de la taxe pour autant qu'ils les utilisent dans le trafic de ligne. L'ar ticle 14, 4e alinéa de la présente ordonnance est réservé.
-1)
+Sur demande, les détenteurs et détentrices de véhicules mentionnés à l'article 3, 2e alinéa, lettre c de la loi sur l'imposition des véhicules routiers 7) sont
+exonérés de la taxe pour autant qu'ils les utilisent dans le trafic de ligne. L'article 14, 4e alinéa de la présente ordonnance est réservé.
+2
+
+Les véhicules qui, outre le trafic de ligne, sont utilisés pour d'autres courses,
+sont soumis à une taxe calculée proportionnellement au nombre de kilomètres
+parcourus en dehors du trafic de ligne.
+7)
 
 RSB 761.611
 
@@ -321,18 +303,12 @@ RSB 761.611
 
 761.611.1
 
-2
-
-Les véhicules qui, outre le trafic de ligne, sont utilisés pour d'autres courses,
-sont soumis à une taxe calculée proportionnellement au nombre de kilomètres
-parcourus en dehors du trafic de ligne.
 3
 
 Si le rapport entre les kilomètres parcourus en dehors du trafic de ligne et les
 kilomètres parcourus dans le trafic de ligne est de dix pour cent ou moins, la
 taxe n'est pas perçue.
-Art. 17
-Entrée en vigueur de l'exonération
+Art. 17 Entrée en vigueur de l'exonération
 1
 Les exonérations de la taxe accordées sans demande préalable déploient
 leurs effets dès l'immatriculation du véhicule.
@@ -342,28 +318,30 @@ Les exonérations de la taxe accordées sur demande préalable déploient leurs
 effets sitôt que les conditions requises sont remplies. Une exonération de la
 taxe n'est cependant accordée au plus tôt qu'à partir de la période de taxation
 durant laquelle la demande a été présentée.
-Art. 18 *
-Contrôle
+Art. 18 * Contrôle
 1
 Les conditions requises pour l’exonération de la taxe sont périodiquement réexaminées par l’Office de la circulation routière et de la navigation. Hormis le
 réexamen périodique, un contrôle intégral est également possible, notamment
 au moment de fournir des prestations liées à l’admission de véhicules à la circulation routière.
-Art. 19
-Demandes
+Art. 19 Demandes
 1
 Les demandes selon l'article 3, 2e alinéa, lettre c de la loi sur l'imposition des
-véhicules routiers1) doivent contenir les données complètes du détenteur ou de
+véhicules routiers8) doivent contenir les données complètes du détenteur ou de
 la détentrice du véhicule, de la personne requérante et du véhicule concerné.
 Les demandes et attestations, y compris l'attestation certifiant l'appartenance
 du véhicule à la catégorie des véhicules concessionnaires, doivent être présentées par écrit lors de l'immatriculation du véhicule.
 2
 
-Les demandes selon l'article 3, 2 e alinéa, lettre d de la loi sur l'imposition des
+Les demandes selon l'article 3, 2e alinéa, lettre d de la loi sur l'imposition des
 véhicules routiers doivent contenir les données complètes du détenteur ou de
 la détentrice du véhicule ou de la personne requérante et du véhicule concerné. Les demandes et attestations sont présentées par écrit lors de l'immatriculation du véhicule. L'exonération de la taxe est accordée pour un seul véhicule
 pour la période d'exonération fixée.
-
-1)
+Art. 20 Moyens de preuve complémentaires
+1
+L'Office de la circulation routière et de la navigation est habilité, dans le cadre
+de la procédure d'examen et de contrôle, à solliciter des informations ou des
+documents supplémentaires auprès du requérant ou de la requérante.
+8)
 
 RSB 761.611
 
@@ -371,15 +349,8 @@ RSB 761.611
 
 8
 
-Art. 20
-Moyens de preuve complémentaires
-1
-L'Office de la circulation routière et de la navigation est habilité, dans le cadre
-de la procédure d'examen et de contrôle, à solliciter des informations ou des
-documents supplémentaires auprès du requérant ou de la requérante.
-Art. 21
-
-Coopération de la personne requérante ou de la personne détentrice du véhicule
+Art. 21 Coopération de la personne requérante ou de la personne détentrice
+du véhicule
 1
 Le traitement d'une requête ne peut se faire que lorsque le détenteur ou la
 détentrice du véhicule ou la personne requérante a fourni tous les documents
@@ -387,9 +358,8 @@ requis par la présente ordonnance ou demandés par l'Office de la circulation
 routière et de la navigation.
 2
 
-Les détenteurs et détentrices de véhicules qui n’annoncent pas un fait important pour la modification de la taxation sont soumis aux conséquences juridiques prévues par l’article 18 de la loi sur l’imposition des véhicules routiers1). *
-Art. 22
-Participation des autorités
+Les détenteurs et détentrices de véhicules qui n’annoncent pas un fait important pour la modification de la taxation sont soumis aux conséquences juridiques prévues par l’article 18 de la loi sur l’imposition des véhicules routiers9). *
+Art. 22 Participation des autorités
 1
 L'Office de la circulation routière et de la navigation est habilité à solliciter auprès des directions et des offices compétents les documents nécessaires à
 l'exécution de la loi sur l'imposition des véhicules routiers.
@@ -410,41 +380,48 @@ Si les taxes cantonales annuelles sur la circulation routière excèdent 100 000
 francs, un rabais de 20 pour cent est accordé sur le montant excédentaire.
 3
 
-Les rabais sont restitués après le début de chaque nouvelle période de taxa tion. *
+Les rabais sont restitués après le début de chaque nouvelle période de taxation. *
 
-1)
+5a Imposition selon l’efficacité énergétique et la charge
+environnementale *
+Art. 23a *
+Catégories d’efficacité
+1
+L’imposition des voitures de tourisme selon l’efficacité énergétique et la
+charge environnementale se fonde sur les catégories d’efficacité A à G de l’ordonnance fédérale du 7 décembre 1998 sur l’énergie (OEne)10).
+9)
+10)
 
 RSB 761.611
+RS 730.01
 
 9
 
 761.611.1
 
-5a Imposition selon l’efficacité énergétique et la charge
-environnementale *
-Art. 23a * Catégories d’efficacité
-1
-L’imposition des voitures de tourisme selon l’efficacité énergétique et la
-charge environnementale se fonde sur les catégories d’efficacité A à G de l’ordonnance fédérale du 7 décembre 1998 sur l’énergie (OEne) 1).
 2
 
 Le calcul de la taxe se fonde sur la catégorie d’efficacité à laquelle appartient
 le véhicule le jour de sa première mise en circulation. Les adaptations ultérieures des catégories d’efficacité par la Confédération n’ont aucune influence
 sur la taxation de véhicules déjà en circulation.
-Art. 23b * Attribution à deux catégories différentes
+Art. 23b *
+Attribution à deux catégories différentes
 1
 Lorsqu’un véhicule appartient à deux catégories de véhicule, la taxe est calculée en fonction de la catégorie d’efficacité de la voiture de tourisme.
-Art. 23c * Changement de catégorie de véhicule
+Art. 23c *
+Changement de catégorie de véhicule
 1
 Si un véhicule déjà en circulation est nouvellement attribué à la catégorie
 «voiture de tourisme» ou si une voiture de tourisme change de catégorie de véhicule, le montant de la taxe est réévalué.
-Art. 23d * Bonifications
+Art. 23d *
+Bonifications
 1
 Si le véhicule change de détenteur ou de détentrice au cours de la période de
 bonification ou qu’il est nouvellement soumis à la taxation cantonale bernoise
 suite à un changement de canton, la bonification est accordée au prorata, au
 maximum à partir de la date de l’immatriculation jusqu’à échéance de la période de bonification prévue par la législation.
-Art. 23e * Révocation et restitution de bonifications
+Art. 23e *
+Révocation et restitution de bonifications
 1
 Si elle constate qu’une bonification a été accordée à tort parce que des changements apportés au véhicule ont une influence négative considérable sur les
 caractéristiques de consommation et d’émissions de ce type de véhicule, l’autorité de perception révoque les bonifications et en exige la restitution.
@@ -454,28 +431,23 @@ Si le détenteur ou la détentrice du véhicule ne peut pas établir de manière
 fiable à quel moment précis les modifications techniques ont été apportées au
 véhicule, la restitution porte sur la somme totale des bonifications accordées,
 indépendamment de la date d’exécution de ces modifications.
-1)
 
-RS 730.01
+6 Dispositions finales
+Art. 24 Abrogation d'un acte législatif
+1
+L'ordonnance du 22 février 1989 sur les exonérations de la taxe en matière
+de circulation routière (OET) est abrogée.
 
 761.611.1
 
 10
 
-6 Dispositions finales
-Art. 24
-Abrogation d'un acte législatif
-1
-L'ordonnance du 22 février 1989 sur les exonérations de la taxe en matière
-de circulation routière (OET) est abrogée.
-Art. 25
-Modification d'un acte législatif
+Art. 25 Modification d'un acte législatif
 1
 L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale1), annexe V B «Emoluments de l'Office de la circulation routière et de
-la navigation (OCRN)», est modifiée comme suit:
-Art. 26
-Entrée en vigueur
+cantonale11), annexe V B «Emoluments de l'Office de la circulation routière et
+de la navigation (OCRN)», est modifiée comme suit:
+Art. 26 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
@@ -494,30 +466,26 @@ a lieu à partir du 1er janvier 2013. La date de la première mise en circulatio
 
 Les voitures de tourisme dont la première mise en circulation a lieu entre le
 1er juin 2011 et le 31 décembre 2012 et qui respectent les exigences prévues
-par les catégories d'efficacité A et B en vigueur le 1 er janvier 2012 bénéficient
+par les catégories d'efficacité A et B en vigueur le 1er janvier 2012 bénéficient
 d'une bonification pour les périodes de taxation 2013, 2014 et 2015.
 
 Berne, le 28 octobre 1998
-
-1)
-
-RSB 154.21
 
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-11
-
-761.611.1
-
 La modification du 16.12.2009 (ROB 10-9), entrée en vigueur prévue le
 01.01.2011, a été abrogée le 01.12.2010 par la modification du 20.10.2010
 (ROB 10-82).
 
-761.611.1
+11)
 
-12
+RSB 154.21
+
+11
+
+761.611.1
 
 Tableau des modifications par date de décision
 Décision
@@ -737,7 +705,7 @@ introduit
 12-102
 12-102
 
-13
+761.611.1
 Décision
 31.10.2012
 31.10.2012
@@ -745,8 +713,10 @@ Décision
 18.09.2013
 18.09.2013
 16.03.2016
+11.01.2023
+11.01.2023
 
-761.611.1
+12
 Entrée en vigueur
 01.01.2013
 01.01.2013
@@ -754,6 +724,8 @@ Entrée en vigueur
 28.10.2013
 28.10.2013
 01.07.2016
+01.03.2023
+01.03.2023
 
 Elément
 
@@ -767,6 +739,8 @@ Art. 15a al. 2, b
 Art. 15a al. 2, c
 Art. 15a al. 3
 Art. 15 al. 3
+Art. 1 al. 2
+Art. 12a
 
 introduit
 introduit
@@ -774,6 +748,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
 
 12-102
 12-102
@@ -781,10 +757,12 @@ modifié
 13-75
 13-75
 16-027
+23-006
+23-006
+
+13
 
 761.611.1
-
-14
 
 Tableau des modifications par disposition
 Elément
@@ -806,6 +784,7 @@ Texte législatif
 Titre de l'acte législatif
 Préambule
 Art. 1
+Art. 1 al. 2
 Art. 2
 Art. 2a
 Art. 3a
@@ -824,6 +803,7 @@ Art. 11 al. 1
 Art. 12 al. 1
 Art. 12 al. 2
 Art. 12a
+Art. 12a
 Art. 12b
 Art. 14 al. 1
 Art. 14 al. 4
@@ -840,8 +820,6 @@ Art. 21 al. 2
 Art. 23 al. 3
 Titre 5a
 Art. 23a
-Art. 23b
-Art. 23c
 
 première version
 modifié
@@ -851,6 +829,7 @@ modifié
 
 31.10.2012
 21.09.2011
+11.01.2023
 31.10.2012
 31.10.2012
 28.02.2007
@@ -869,6 +848,7 @@ modifié
 21.09.2011
 21.09.2011
 21.09.2011
+11.01.2023
 21.09.2011
 28.02.2007
 31.10.2012
@@ -885,11 +865,10 @@ modifié
 21.09.2011
 31.10.2012
 31.10.2012
-31.10.2012
-31.10.2012
 
 01.01.2013
 01.12.2011
+01.03.2023
 01.01.2013
 01.01.2013
 01.06.2007
@@ -908,6 +887,7 @@ modifié
 01.12.2011
 01.12.2011
 01.12.2011
+01.03.2023
 01.12.2011
 01.06.2007
 01.01.2013
@@ -924,9 +904,8 @@ modifié
 01.12.2011
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
 
+modifié
 modifié
 modifié
 titre modifié
@@ -947,6 +926,7 @@ modifié
 modifié
 modifié
 introduit
+abrogé
 introduit
 modifié
 abrogé
@@ -963,11 +943,10 @@ modifié
 modifié
 introduit
 introduit
-introduit
-introduit
 
 12-102
 11-110
+23-006
 12-102
 12-102
 07-37
@@ -986,6 +965,7 @@ introduit
 11-110
 11-110
 11-110
+23-006
 11-110
 07-37
 12-102
@@ -1002,17 +982,17 @@ introduit
 11-110
 12-102
 12-102
-12-102
-12-102
-
-15
 
 761.611.1
+
+14
 
 Elément
 
 Décision
 
+Art. 23b
+Art. 23c
 Art. 23d
 Art. 23e
 Titre T1
@@ -1022,12 +1002,16 @@ Art. T2-1
 
 31.10.2012
 31.10.2012
+31.10.2012
+31.10.2012
 28.04.2010
 28.04.2010
 31.10.2012
 31.10.2012
 
 Entrée en vigueur
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2011
@@ -1045,7 +1029,11 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 
+12-102
+12-102
 12-102
 12-102
 10-38
