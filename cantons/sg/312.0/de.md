@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.0"
 title: "Verordnung über die Ausübung der medizinischen Berufe"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206714/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/238242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13885"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Ausübung der medizinischen Berufe
-vom 21. Juni 2011 (Stand 1. Juni 2021)
+vom 21. Juni 2011 (Stand 1. März 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -109,7 +109,7 @@ Art. 5
 Bewilligungspflicht
 a) Grundsatz
 
-Wer einen medizinischen Beruf ausübt, bedarf der Bewilligung. 4
+Wer einen medizinischen Beruf ausübt, bedarf der Bewilligung.4
 
 Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie mit Bedingungen und Auflagen verbunden werden.
 2
@@ -127,8 +127,16 @@ b) Ausnahme
 
 Keiner Bewilligung bedarf, wer:
 a) in öffentlichen Einrichtungen tätig ist;
-b) in Einrichtungen nach Art. 5 der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 20115 tätig ist.
+b)* in Einrichtungen nach Art. 5 der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 20115 tätig ist;
+c)* die klinische Ausbildung als Teil der universitären Ausbildung absolviert.
 1
+
+Die Voraussetzungen nach Art. 26 Abs. 1 und 2 dieses Erlasses gelten auch für
+ordentliche Assistenzen, die nach Abs. 1 dieser Bestimmung von der Bewilligungspflicht ausgenommen sind.*
+2
+
+Die Ausnahmen von der Bewilligungspflicht gelten nicht für die ausserordentliche Assistenz nach Art. 26a dieses Erlasses.*
+3
 
 Art. 7
 1
@@ -161,8 +169,17 @@ Tätigkeit schriftlich Meldung.
 
 2
 
+5
+6
+
 …*
 
+sGS 325.11.
+SR 811.11
+
+3
+
+312.0
 Die Vollzugsbehörde bescheinigt das Vorliegen der Voraussetzungen für die zeitlich begrenzte selbständige Berufsausübung.
 3
 
@@ -174,15 +191,6 @@ Wer das 70. Altersjahr vollendet hat und den medizinischen Beruf weiterhin ausü
 Nachweis der physischen und psychischen Gesundheit ein.
 1
 
-5
-6
-
-sGS 325.11.
-SR 811.11
-
-3
-
-312.0
 Art. 10
 
 Mitteilungspflicht
@@ -227,6 +235,9 @@ seiner Standesorganisation.
 Die Standesorganisation regelt den Notfalldienst durch Reglement und legt dieses der Vollzugsbehörde zur Kenntnis vor.
 2
 
+4
+
+312.0
 Art. 14
 
 Krankengeschichte
@@ -241,13 +252,10 @@ Die Krankengeschichte gibt Auskunft über Diagnose, Behandlung und verordnete He
 Art. 15
 1
 
-4
-
 b) Aufbewahrung
 
 Die Krankengeschichte wird während wenigstens zehn Jahren aufbewahrt.
 
-312.0
 Die Vollzugsbehörde kann in begründeten Fällen die amtliche Aufbewahrung
 verfügen.
 2
@@ -282,6 +290,15 @@ Verordnung über die Meldung übertragbarer Krankheiten des Menschen
 2. weitere Feststellungen von besonderem gesundheitspolizeilichem Interesse.
 1
 
+7
+8
+
+SR 818.141.1.
+SR 818.141.1.
+
+5
+
+312.0
 b)Zahnärztin und Zahnarzt
 Art. 18
 
@@ -305,17 +322,6 @@ Schweizerischen Strafgesetzbuches vom 21. Dezember 19379 wird sachgemäss
 angewendet.
 1
 
-7
-8
-9
-
-SR 818.141.1.
-SR 818.141.1.
-SR 311.0.
-
-5
-
-312.0
 d) Apothekerin und Apotheker
 Art. 20
 
@@ -351,6 +357,15 @@ Die aufsichtspflichtige Medizinalperson überträgt ausschliesslich Verrichtunge
 zu deren Ausführung sie selbst berechtigt ist und die nicht ihre persönliche Berufsausübung erfordern.
 2
 
+9
+10
+
+6
+
+SR 311.0.
+sGS 314.3.
+
+312.0
 Sie überwacht die Assistenztätigkeit und stellt sicher, dass die Assistentin oder
 der Assistent die übertragenen Aufgaben beherrscht.
 3
@@ -372,21 +387,14 @@ Zuständigkeit
 Die Bewilligung erteilt:
 a) die Kantonsärztin oder der Kantonsarzt für Stellvertretung und Assistenz von
 Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren;
-1
-
-10
-
-6
-
-sGS 314.3.
-
-312.0
 b) die Kantonsapothekerin oder der Kantonsapotheker für Stellvertretung von
 Apothekerinnen und Apothekern;
 c) die Kantonszahnärztin oder der Kantonszahnarzt für Stellvertretung und
 Assistenz von Zahnärztinnen und Zahnärzten;
 d) die Kantonstierärztin oder der Kantonstierarzt für Stellvertretung und
 Assistenz von Tierärztinnen und Tierärzten.
+1
+
 Art. 25
 
 Voraussetzungen
@@ -402,26 +410,44 @@ Der Tierärztin oder dem Tierarzt wird die Bewilligung für die Stellvertretung 
 
 Art. 26
 
-b) Assistenz
+b) ordentliche Assistenz*
 
 Der Ärztin und dem Arzt sowie der Chiropraktorin und dem Chiropraktor wird
-die Bewilligung für die Assistenz erteilt, wenn die Assistentin oder der Assistent
-ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt und sich im
-entsprechenden Fachbereich in Weiterbildung befindet.
+die Bewilligung für die ordentliche Assistenz erteilt, wenn die Assistentin oder der
+Assistent ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt und
+sich im entsprechenden Fachbereich in Weiterbildung befindet.*
 1
 
 Der Zahnärztin und dem Zahnarzt sowie der Tierärztin und dem Tierarzt wird
-die Bewilligung für die Assistenz erteilt, wenn die Assistentin oder der Assistent
-ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.
+die Bewilligung für die ordentliche Assistenz erteilt, wenn die Assistentin oder der
+Assistent ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.*
 2
 
 3
 
 Die Bewilligung wird befristet.
+7
 
+312.0
+Für jede Vollzeitstelle werden höchstens 400 Stellenprozente ordentliche
+Assistenz bewilligt. Vorbehalten bleiben Einschränkungen aufgrund der Bundesgesetzgebung über die Krankenversicherung.11*
 4
 
-Für jede Vollzeitstelle werden höchstens zwei Assistenzstellen bewilligt.
+Art. 26a*
+
+c) ausserordentliche Assistenz
+
+Die ausserordentliche Assistenz dient der direkten Zulassung zur eidgenössischen Prüfung in Humanmedizin nach den Richtlinien der eidgenössischen Medizinalberufekommission12 für Personen, die keinen schweizerischen Studienabschluss in Humanmedizin haben.
+1
+
+Einer Person, die als Ärztin oder Arzt im Register nach Art. 51 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006 13 eingetragen ist,
+aber kein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt, kann
+die Bewilligung für eine ausserordentliche Assistenz erteilt werden.
+2
+
+Die ausserordentliche Assistenz wird auf die Dauer der klinischen Tätigkeit beschränkt, die für die Zulassung nach Abs. 1 dieser Bestimmung erforderlich ist.
+Der geplante Beschäftigungsgrad wird berücksichtigt.
+3
 
 Art. 27
 
@@ -433,58 +459,71 @@ oder entzogen werden, wenn wiederholt oder in schwerer Weise Aufsichtspflichten 
 
 V. Schlussbestimmungen
 Art. 28
-11
-
-(5.)
-
-11
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-7
-
-312.0
-Art. 29
-
-12
-
-Art. 30
-
-13
-
-Art. 31
 
 14
 
-Art. 32
+Art. 29
 
 15
 
-Art. 33
+Art. 30
 
 16
 
-Art. 34
+Art. 31
 
 17
 
-Art. 35
+11
+12
+13
+14
+15
+16
+17
+
+8
+
+SR 832.1.
+Art. 49 f. MedBG.
+SR 811.11; abgekürzt MedBG.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+(5.)
+
+312.0
+Art. 32
 
 18
 
-Art. 36
+Art. 33
 
 19
 
-Art. 37
+Art. 34
 
 20
+
+Art. 35
+
+21
+
+Art. 36
+
+22
+
+Art. 37
+
+23
 
 Art. 38
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 198121 wird aufgehoben.
+Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 198124 wird aufgehoben.
 1
 
 Art. 39
@@ -497,26 +536,18 @@ Die vor Vollzugsbeginn dieses Erlasses erteilten Bewilligungen gelten bis zu der
 Art. 40
 1
 
+Vollzugsbeginn
+
 Dieser Erlass wird ab 1. September 2011 angewendet.
 
-12
-13
-14
-15
-16
-17
 18
 19
 20
 21
+22
+23
+24
 
-8
-
-Vollzugsbeginn
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -525,11 +556,17 @@ Vollzugsbeginn
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 27–49 (sGS 312.0).
 
+9
+
 312.0
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 6, Abs. 1, b)
+Art. 6, Abs. 1, c)
+Art. 6, Abs. 2
+Art. 6, Abs. 3
 Art. 7, Abs. 2
 Art. 7, Abs. 2, a)
 Art. 7, Abs. 2, b)
@@ -538,10 +575,19 @@ Art. 7, Abs. 2, d)
 Art. 7, Abs. 2, e)
 Art. 7, Abs. 3
 Art. 8, Abs. 2
+Art. 26
+Art. 26, Abs. 1
+Art. 26, Abs. 2
+Art. 26, Abs. 4
+Art. 26a
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -549,9 +595,18 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 46–90
+2022-077
+2022-077
+2022-077
+2022-077
 2021-042
 2021-042
 2021-042
@@ -560,9 +615,14 @@ nGS-Fundstelle
 2021-042
 2021-042
 2021-042
+2022-077
 
 Erlassdatum
 21.06.2011
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
 11.05.2021
 11.05.2021
 11.05.2021
@@ -571,9 +631,14 @@ Erlassdatum
 11.05.2021
 11.05.2021
 11.05.2021
+20.12.2022
 
 Vollzugsbeginn
 01.09.2011
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 01.06.2021
 01.06.2021
 01.06.2021
@@ -582,28 +647,22 @@ Vollzugsbeginn
 01.06.2021
 01.06.2021
 01.06.2021
+01.03.2023
 
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
+2022-077
+2022-077
+2022-077
+2022-077
 
-nGS-Fundstelle
-46–90
-2021-042
-2021-042
-2021-042
-2021-042
-2021-042
-2021-042
-2021-042
-2021-042
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -616,6 +675,11 @@ Erlassdatum
 11.05.2021
 11.05.2021
 11.05.2021
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
+20.12.2022
 
 Vollzugsbeginn
 01.09.2011
@@ -627,6 +691,11 @@ Vollzugsbeginn
 01.06.2021
 01.06.2021
 01.06.2021
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Bestimmung
 Erlass
@@ -638,5 +707,74 @@ Art. 7, Abs. 2, d)
 Art. 7, Abs. 2, e)
 Art. 7, Abs. 3
 Art. 8, Abs. 2
+Art. 6, Abs. 1, b)
+Art. 6, Abs. 1, c)
+Art. 6, Abs. 2
+Art. 6, Abs. 3
+Art. 26
 
-9
+20.12.2022
+20.12.2022
+
+01.03.2023
+01.03.2023
+
+Art. 26, Abs. 1
+Art. 26, Abs. 2
+
+10
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+
+nGS-Fundstelle
+46–90
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2022-077
+2022-077
+2022-077
+2022-077
+2022-077
+2022-077
+2022-077
+
+312.0
+Erlassdatum Vollzugsbeginn Bestimmung
+20.12.2022
+01.03.2023
+Art. 26, Abs. 4
+20.12.2022
+01.03.2023
+Art. 26a
+
+Änderungstyp
+geändert
+eingefügt
+
+nGS-Fundstelle
+2022-077
+2022-077
+
+11
