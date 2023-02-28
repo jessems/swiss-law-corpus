@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "181.110"
 title: "Regolamento di applicazione della legge organica comunale"
 lang: "it"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/220782/it"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226425/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22359"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 di applicazione della legge organica comunale
 (RALOC)1
-(del 30 giugno 1987)
+del 30 giugno 1987 (stato 1° marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l’art. 218 della legge organica comunale del 10 marzo 1987 (LOC),2
@@ -102,7 +102,7 @@ quest’ultime:11
 Competenze secondo l’art. 13 cpv. 1 lett. e), g), h), l) LOC
 Limite di delega
 Abitanti del Comune
-Importo massimo di Regolamento
+Importo massimo di regolamento
 per oggetto in fr.
 fino a 1’000
 30’000.-da 1’000 a 5’000
@@ -121,7 +121,7 @@ massima della
 dalla convenzione
 convenzione
 in fr.
-Fino a 1’000
+fino a 1’000
 25’000.-2 anni
 da 1’000 a 5’000
 30’000.-2 anni
@@ -137,28 +137,28 @@ oltre 50’000
 complessivo stabilito dal regolamento comunale, avuto riguardo dei seguenti criteri:12
 Abitanti del Comune
 Importo massimo di
-Regolamento in fr.
 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 Nota marginale modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
 10 Art. introdotto dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 640.
 11 Frase modificata dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82; precedente modifica: BU 2009,
 374.
-12 Cpv. modificato dal R 27.2.2019; in vigore dal 1.7.2019 - BU 2019, 82.
+12 Cpv. modificato dal R 25.1.2023; in vigore dal 1.3.2023 - BU 2023, 23; precedente modifica: BU 2019,
+82.
 8
 9
 
 2
 
 181.110
-Fino a 1’000
-Da 1’000 a 5'000
-Da 5’000 a 10’000
-Da 10’000 a 20’000
-Da 20’000 a 50’000
-Oltre 50’000
-
-15’000.-30’000.-40’000.-60’000.-80’000.-100’000.--
-
+regolamento in fr.
+fino a 1’000
+30’000.-da 1’000 a 5'000
+60’000.-da 5’000 a 10’000
+100’000.-da 10’000 a 20’000
+150’000.-da 20’000 a 50’000
+200’000.-oltre 50’000
+250’000.-Le nuove spese vanno evidenziate nel messaggio municipale sui conti consuntivi dell'esercizio in
+cui sono state fatte e vanno motivate con una descrizione dettagliata.
 Ufficio presidenziale: designazione e funzionamento
 (art. 23 e 48 LOC)13
 1In caso di assenza del presidente, lo stesso è supplito da un vice–presidente e, in
@@ -202,7 +202,6 @@ di adozione o modifica di regolamenti comunali la votazione finale sui singoli a
 supplita dal voto finale sul complesso.19
 Elezione dei delegati negli enti esterni - Voto segreto
 (art. 13, 29, 30, 31a, 60, 61 LOC)
-
 Nota marginale modificata dal R 25.5.2022; in vigore dal 1.9.2022 - BU 2022, 136.
 Cpv. modificato dal R 25.5.2022; in vigore dal 1.9.2022 - BU 2022, 136.
 15 Nota marginale modificata dal R 22.1.2020; in vigore dal 1.4.2020 - BU 2020, 21.
