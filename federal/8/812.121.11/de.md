@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2022-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20220930/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20220930-de-xml-3.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230301/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230301-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Verzeichnisse der Betäubungsmittel, <br>psycho
 
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
 
-vom 30. Mai 2011 (Stand am 30. September 2022)
+vom 30. Mai 2011 (Stand am 1. März 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -147,6 +147,7 @@ Anhang 1
 | **Bromazepam** | 7611746170006 | b |
 | **4-Brom-2,5-dimethoxyamphetamin** (DOB)<br>[(±)-Isomer] | 7611746137009 | d |
 | **4-Brom-2,5-dimethoxyphenylethylamin** (2C-B) | 7611746350002 | d |
+| **Brorphin****<br>**1-[1-[1-(4-Bromphenyl)ethyl]-piperidin-4-yl]-1,3-dihydro-2H-imidazol-2-on | 7611746013464 | d |
 | **Brotizolam** | 7611746226000 | b |
 | **Buprenorphin** | 7611746017004 | a |
 | **Butalbital** | 7611746171003 | b |
@@ -185,6 +186,7 @@ Anhang 1
 | **2C-I** siehe unter 2,5-Dimethoxy-4-iodo-phenethylamin | 7611746137023 | d |
 | **Clobazam** | 7611746175001 | b |
 | **Clonazepam** | 7611746176008 | b |
+| **Clonazolam****<br>**6-(2-Chlorphenyl)-1-methyl-8-nitro-4H-s-triazol- <br>(4,3-a)-(1,4)-benzodiazepin | 7611746957850 | b |
 | **Clonitazen** | 7611746019008 | a |
 | **Clorazepat** | 7611746224006 | b |
 | **Clotiazepam** | 7611746177005 | b |
@@ -210,6 +212,7 @@ Anhang 1
 | **2C-T-2****<br>**siehe unter 4-Ethylthio-2,5-dimethoxyphenethylamin | 7611746137016 | d |
 | **2C-T-7**siehe unter 2,5-Dimethoxy-4-(n)-propylthiophenethylamin | 7611746138013 | d |
 | **CUMYL-4CN-BINACA****,**1-(4-Cyanobutyl)-N-(2-phenylpropan-2-yl)indazol-3-carboxamid | 7611746943266 | d |
+| **Cumyl-Pegaclon****<br>**5-Pentyl-2-(2-phenylpropan-2-yl)-2,5-dihydro-1H-<br>pyrido[4,3-b]indol-1-on | 7611746013624 | d |
 | **Cyclobarbital** | 7611746179009 | b |
 | **Cyclopropylfentanyl****,**N-Phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]cyclopropancarboxamid | 7611746943297 | d |
 | **Delorazepam** | 7611746180005 | b |
@@ -224,6 +227,7 @@ Anhang 1
 | **Diamorphin** siehe unter Heroin | 7611746050001 | d |
 | **Diampromid** | 7611746029007 | a |
 | **Diazepam** | 7611746181002 | b |
+| **Diclazepam****<br>**7-Chlor-5-(2-chlorphenyl)-1,3-dihydro-1-methyl-2H-1,4-benzodiazepin-2-on | 7611746013600 | b |
 | **Didehydro-9,10-N,N-diethyl-methyl-6-ergolin-carboxamid-8****β** siehe unter Lysergsäurediethylamid | 7611746143000 | d |
 | **3-(2-Diethylaminoethyl)-indol****<br>**siehe unter N,N-Diethyltryptamin | 7611746135005 | d |
 | **N,N-Diethyllysergamid****<br>**siehe unter Lysergsäurediethylamid | 7611746143000 | d |
@@ -261,6 +265,7 @@ Anhang 1
 | **Dimethylthiambuten** | 7611746030003 | a |
 | **N,N-Dimethyltryptamin**(DMT) | 7611746297000 | d |
 | **Dioxaphetylbutyrat** | 7611746037002 | a |
+| **Diphenidin**<br>1-(1,2-Diphenylethyl)piperidin | 7611746013938 | d |
 | **Diphenoxylat** | 7611746038009 | a |
 | **Dipipanon** | 7611746039006 | a |
 | **DMA** siehe unter 2,5-Dimethoxyamphetamin | 7611746136002 | d |
@@ -297,11 +302,13 @@ Anhang 1
 | **Etorphin** | 7611746045007 | a |
 | **Etoxeridin** | 7611746046004 | a |
 | **Etryptamin** | 7611746227007 | d |
+| **Eutylon****<br>**1-(1,3-Benzodioxol-5-yl)-2-(ethylamino)butan-1-on | 7611746946199 | d |
 | **Fencamfamin** | 7611746187004 | b |
 | **Fenetyllin** | 7611746120001 | a |
 | **Fenproporex** | 7611746188001 | b |
 | **Fentanyl** | 7611746047001 | a |
 | **Flualprazolam****,**8-Chlor-6-(2-fluorphenyl)-1-methyl-4H-[1,2,4]triazol[4,3-a][1,4]benzodiazepin | 7611746943402 | d |
+| **Flubromazolam****<br>**8-Brom-6-(2-fluorphenyl)-1-methyl-4H-<br>[1,2,4]triazol[4,3-a][1,4]benzodiazepin | 7611746013617 | b |
 | **Fludiazepam** | 7611746189008 | b |
 | **Flunitrazepam** | 7611746190004 | b |
 | **4-Fluorbutyrylfentanyl, Parafluorbutyrylfentanyl****,**N-(4-Fluorphenyl)-N-[1-(2-phenylethyl)piperidin-4-yl]butanamid | 7611746943327 | d |
@@ -337,6 +344,7 @@ Anhang 1
 | **Hydroxypethidin** | 7611746056003 | a |
 | **Ibogain** | 7611746235002 | d |
 | **Isomethadon** | 7611746057000 | a |
+| **Isotonitazen****<br>**N,N-diethyl-2-(2-(4-isopropoxybenzyl)-5-nitro-1H-benzo[d]imidazol-1-yl)ethan-1-amin | 7611746948322 | d |
 | **JWH-018, 1-Pentyl-3-(1-Naphthoyl)indol** | 7611746990925 | d |
 | **JWH-019, 1-Hexyl-3-(1-Naphthoyl)indol** | 7611746990918 | d |
 | **JWH-073, 1-Butyl-3-(1-Naphthoyl)indol** | 7611746990901 | d |
@@ -377,6 +385,7 @@ Anhang 1
 | **4F-MDMB-BINACA (4F-MDMB-BUTINACA),**Methyl-2-{[1-(4-fluorbutyl)-1H-indazol-3-carbonyl]amino}-3,3-dimethylbutanoat | 7611746943365 | d |
 | **MDMB-CHMICA,**Methyl N-{[1-(cyclohexylmethyl)-1H-indol-3-yl]carbonyl}-3-methyl-L-valinat | 7611746958062 | d |
 | **5F-MDMB-PICA (****5F-MDMB-2201)****,****<br>**Methyl-2-{[1-(5-fluorpentyl)-1H-indol-3-carbonyl]amino}-3,3-dimethylbutanoat | 7611746943204 | d |
+| MDMB-4en-PINACA<br>Methyl-2-[1-(pent-4-en-1-yl)-1H-indazol-3-<br>carboxamido]-3,3-dimethylbutanoat | 7611746013785 | d |
 | **5F-MDMB-PINACA, 5F-ADB,** Methyl-2-[1-(5-fluorpentyl)-1H-indazol-3-carboxamid]-3,3-dimethylbutanoat | 7611746941231 | d |
 | **MDPV**siehe unter 3,4-Methylenedioxypyrovaleron | 7611746990970 | d |
 | **4-MEC,**4-Methylethcathinon, 2-Ethylamino-1-(4-methylphenyl)propan-1-on | 7611746958093 | d |
@@ -400,6 +409,7 @@ Anhang 1
 | **Methoxyacetylfentanyl****,**2-Methoxy-N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]acetamid | 7611746943303 | d |
 | **para-Methoxyamphetamin****<br>**siehe unter Paramethoxyamphetamin (PMA) | 7611746150008 | d |
 | **5-Methoxy-3,4-methylendioxyamphetamin** (MMDA) | 7611746145004 | d |
+| **3-Methoxyphencyclidin****<br>**1-[1-(3-Methoxyphenyl)cyclohexyl]-piperidin, <br>3-MeO-PCP | 7611746013921 | d |
 | **2-(2-Methoxyphenyl)-1-(1-pentylindol-3-yl)ethanon**siehe unter JWH-250 | 7611746990895 | d |
 | **2-Methylamino-1-(3,4-methylenedioxyphenyl)butan-1-on**(Butylon) | 7611746990994 | d |
 | **2-(Methylamino)-1-phenylpropan-1-on** <br>siehe unter Methcathinon | 7611746331001 | d |
@@ -424,6 +434,7 @@ Anhang 1
 | **alpha-Methylthiofentanyl** | 7611746071006 | a |
 | **3-Methylthiofentanyl** | 7611746072003 | a |
 | **Methyprylon** | 7611746206002 | b |
+| **Metonitazen****<br>**N,N-Diethyl-2-(2-(4- methoxybenzyl)-5-nitro-1H-benzo[d]imidazol-1-yl)ethan-1-amin | 7611746948483 | d |
 | **Metopon** | 7611746073000 | a |
 | **Midazolam** | 7611746207009 | b |
 | **Mitragynin** | 7611746958154 | a |
@@ -537,6 +548,7 @@ Anhang 1
 | **Racemorphan****<br>***Dextrorphan untersteht nicht der Kontrolle* | 7611746111009 | a |
 | **Rauchopium und die bei seiner Herstellung oder****<br>seinem Gebrauch entstehenden Rückstände** | 7611746131007 | d |
 | **Remifentanil** | 7611746340003 | a |
+| **Remimazolam** | 7611746013761 | b |
 | **Rolicyclidin** (PHP, PCPY) | 7611746153009 | d |
 | **Salvia divinorum** | 7611746271000 | d |
 | **Salvinorin A** | 7611746965428 | d |
@@ -568,6 +580,7 @@ Anhang 1
 | **Tilidin** [(±)-Isomer; trans] | 7611746116004 | a |
 | **TMA** siehe unter 3,4,5-Trimethoxyamphetamin | 7611746156000 | d |
 | **TMA-2** siehe unter 2,4,5-Trimethoxyamphetamin | 7611746136019 | d |
+| **Tramadol****<br>**Von der Kontrolle ausgenommen sind verwendungsfertige Arzneimittel. Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses b sind für die Herstellung und den eigenen, anschliessenden Inlandhandel oder Export von der Kontrolle ausgenommen. | 7611746013778 | b |
 | **Triazolam** | 7611746222002 | b |
 | **Trichocereus pachanoi** siehe unter San Pedro | 7611746372004 | d |
 | **Trifluoromethylphenylpiperazin**(TFMPP) | 7611746991014 | d |
@@ -799,12 +812,14 @@ Anhang 3
 | **Chlordiazepoxid** | 7611746174004 | b |
 | **Clobazam** | 7611746175001 | b |
 | **Clonazepam** | 7611746176008 | b |
+| **Clonazolam****<br>**6-(2-Chlorphenyl)-1-methyl-8-nitro-4H-s-triazol- <br>(4,3-a)-(1,4)-benzodiazepin | 7611746957850 | b |
 | **Clorazepat** | 7611746224006 | b |
 | **Clotiazepam** | 7611746177005 | b |
 | **Cloxazolam** | 7611746178002 | b |
 | **Cyclobarbital** | 7611746179009 | b |
 | **Delorazepam** | 7611746180005 | b |
 | **Diazepam** | 7611746181002 | b |
+| **Diclazepam****<br>**7-Chlor-5-(2-chlorphenyl)-1,3-dihydro-1-methyl-2H-1,4-benzodiazepin-2-on | 7611746013600 | b |
 | **Diethylpropion** siehe unter Amfepramon | 7611746167006 | b |
 | **Estazolam** | 7611746182009 | b |
 | **Ethchlorvynol** | 7611746183006 | b |
@@ -815,6 +830,7 @@ Anhang 3
 | **Etilamfetamin** [(+)-Isomer] | 7611746186007 | b |
 | **Fencamfamin** | 7611746187004 | b |
 | **Fenproporex** | 7611746188001 | b |
+| **Flubromazolam****<br>**8-Brom-6-(2-fluorphenyl)-1-methyl-4H-<br>[1,2,4]triazol[4,3-a][1,4]benzodiazepin | 7611746013617 | b |
 | **Fludiazepam** | 7611746189008 | b |
 | **Flunitrazepam** | 7611746190004 | b |
 | **Flurazepam** | 7611746191001 | b |
@@ -854,12 +870,14 @@ Anhang 3
 | **Pipradol** | 7611746217008 | b |
 | **Prazepam** | 7611746218005 | b |
 | **Pyrovaleron** | 7611746219002 | b |
+| **Remimazolam** | 7611746013761 | b |
 | **Secbutabarbital** | 7611746231004 | b |
 | **Secobarbital** | 7611746128137 | b |
 | **SPA** siehe unter Lefetamin | 7611746196006 | b |
 | **Temazepam** | 7611746220008 | b |
 | **Tetrabamat** | 7611746998358 | b |
 | **Tetrazepam** | 7611746221005 | b |
+| **Tramadol****<br>**Von der Kontrolle ausgenommen sind verwendungsfertige Arzneimittel. Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses b sind für die Herstellung und den eigenen, anschliessenden Inlandhandel oder Export von der Kontrolle ausgenommen. | 7611746013778 | b |
 | **Triazolam** | 7611746222002 | b |
 | **Vinylbital** | 7611746223009 | b |
 | **Zolpidem** | 7611746360001 | b |
@@ -909,6 +927,7 @@ Anhang 5
 | **Brolamfetamin** siehe unter <br>4-Brom-2,5-dimethoxyamphetamin | 7611746137009 | d |
 | **4-Brom-2,5-dimethoxyamphetamin** (DOB) <br>[(±)-Isomer] | 7611746137009 | d |
 | **4-Brom-2,5-dimethoxyphenylethylamin** (2C-B) | 7611746350002 | d |
+| **Brorphin****<br>**1-[1-[1-(4-Bromphenyl)ethyl]-piperidin-4-yl]-1,3-dihydro-2H-imidazol-2-on | 7611746013464 | d |
 | **1-Butyl-3-(1-Naphthoyl)indol**siehe unter JWH-073 | 7611746990901 | d |
 | **Butylon**siehe unter 2-Methylamino-1-(3,4-methylenedioxyphenyl)butan-1-on | 7611746990994 | d |
 | **Butyrfentanyl,**Butanoylfentanyl,N-Phenyl-N-(1-(2-Phenylethyl)-4-piperidinyl)-butanamid | 7611746958673 | d |
@@ -942,6 +961,7 @@ Anhang 5
 | **2C-T-2** siehe unter <br>4-Ethylthio-2,5-dimethoxyphenethylamin | 7611746137016 | d |
 | **2C-T-7** siehe unter <br>2,5-Dimethoxy-4-(n)-propylthiophenethylamin | 7611746138013 | d |
 | **CUMYL-4CN-BINACA****,**1-(4-Cyanobutyl)-N-(2-phenylpropan-2-yl)indazol-3-carboxamid | 7611746943266 | d |
+| **Cumyl-Pegaclon****<br>**5-Pentyl-2-(2-phenylpropan-2-yl)-2,5-dihydro-1H-<br>pyrido[4,3-b]indol-1-on | 7611746013624 | d |
 | **Cyclopropylfentanyl****,**N-Phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]cyclopropancarboxamid | 7611746943297 | d |
 | **DET** siehe unter N,N-Diethyltryptamin | 7611746135005 | d |
 | **Diacetylmorphin** siehe unter Heroin | 7611746050001 | d |
@@ -968,6 +988,7 @@ Anhang 5
 | **5-(1,1-Dimethyloctyl)-2-[3-hydroxy-cyclohexyl]-phenol**siehe unter CP 47,497-C8-Homologes | 7611746990949 | d |
 | **3-[4-(1,1-Dimethyloctyl)-2-hydroxyphenyl]-cyclohexanol**siehe unter CP 47,497-C8-Homologes | 7611746990949 | d |
 | **N,N-Dimethyltryptamin**(DMT) | 7611746297000 | d |
+| **Diphenidin**<br>1-(1,2-Diphenylethyl)piperidin | 7611746013938 | d |
 | **DMA** siehe unter 2,5-Dimethoxyamphetamin | 7611746136002 | d |
 | **DMHP** siehe unter Dimethylheptyltetrahydrocannabinol | 7611746141006 | d |
 | **DMT** siehe unter N,N-Dimethyltryptamin | 7611746297000 | d |
@@ -988,6 +1009,7 @@ Anhang 5
 | **4-Ethylthio-2,5-dimethoxyphenethylamin** (2C-T-2) | 7611746137016 | d |
 | **Eticyclidin** (PCE) | 7611746140009 | d |
 | **Etryptamin** | 7611746227007 | d |
+| **Eutylon****<br>**1-(1,3-Benzodioxol-5-yl)-2-(ethylamino)butan-1-on | 7611746946199 | d |
 | **Flualprazolam****,**8-Chlor-6-(2-fluorphenyl)-1-methyl-4H-[1,2,4]triazol[4,3-a][1,4]benzodiazepin | 7611746943402 | d |
 | **4-Fluorbutyrylfentanyl, Parafluorbutyrylfentanyl****,****<br>**N-(4-Fluorphenyl)-N-[1-(2-phenylethyl)piperidin-4-yl]butanamid | 7611746943327 | d |
 | **2-Fluorfentanyl, Ortho-fluorfentanyl****,****<br>**N-(2-Fluorphenyl)-N-[1-(2-phenylethyl)piperidin-4-yl]propanamid | 7611746943310 | d |
@@ -1006,6 +1028,7 @@ Anhang 5
 | **N-Hydroxy-MDA** siehe unter <br>N-Hydroxy-3,4-methylendioxyamphetamin | 7611746142003 | d |
 | **N-Hydroxy-3,4-methylendioxyamphetamin** <br>(N-Hydroxy-MDA) | 7611746142003 | d |
 | **Ibogain** | 7611746235002 | d |
+| **Isotonitazen****<br>**N,N-diethyl-2-(2-(4-isopropoxybenzyl)-5-nitro-1H-benzo[d]imidazol-1-yl)ethan-1-amin | 7611746948322 | d |
 | **JWH-018, 1-Pentyl-3-(1-Naphthoyl)indol** | 7611746990925 | d |
 | **JWH-019, 1-Hexyl-3-(1-Naphthoyl)indol** | 7611746990918 | d |
 | **JWH-073, 1-Butyl-3-(1-Naphthoyl)indol** | 7611746990901 | d |
@@ -1023,6 +1046,7 @@ Anhang 5
 | **4F-MDMB-BINACA (4F-MDMB-BUTINACA),**Methyl-2-{[1-(4-fluorbutyl)-1H-indazol-3-carbonyl]amino}-3,3-dimethylbutanoat | 7611746943365 | d |
 | **MDMB-CHMICA,**Methyl N-{[1-(cyclohexylmethyl)-1H-indol-3-yl]carbonyl}-3-methyl-L-valinat | 7611746958062 | d |
 | **5F-MDMB-PICA (****5F-MDMB-2201)****,****<br>**Methyl-2-{[1-(5-fluorpentyl)-1H-indol-3-carbonyl]amino}-3,3-dimethylbutanoat | 7611746943204 | d |
+| MDMB-4en-PINACA<br>Methyl-2-[1-(pent-4-en-1-yl)-1H-indazol-3-<br>carboxamido]-3,3-dimethylbutanoat | 7611746013785 | d |
 | **5F-MDMB-PINACA****, 5F-ADB,**Methyl-2-[1-(5-fluorpentyl)-1H-indazol-3-carboxamid]-3,3-dimethylbutanoat | 7611746941231 | d |
 | **MDPV**siehe unter 3,4-Methylenedioxypyrovaleron | 7611746990970 | d |
 | **4-MEC,**4-Methylethcathinon, 2-Ethylamino-1-(4-methylphenyl)propan-1-on | 7611746958093 | d |
@@ -1034,6 +1058,7 @@ Anhang 5
 | **Methoxyacetylfentanyl****,**2-Methoxy-N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]acetamid | 7611746943303 | d |
 | **para-Methoxyamphetamin**siehe unter Paramethoxyamphetamin (PMA) | 7611746150008 | d |
 | **5-Methoxy-3,4-methylendioxyamphetamin** (MMDA) | 7611746145004 | d |
+| **3-Methoxyphencyclidin****<br>**1-[1-(3-Methoxyphenyl)cyclohexyl]-piperidin, <br>3-MeO-PCP | 7611746013921 | d |
 | **2-(2-Methoxyphenyl)-1-(1-pentylindol-3-yl)ethanon**siehe unter JWH-250 | 7611746990895 | d |
 | **2-Methylamino-1-(3,4-methylenedioxyphenyl)butan-1-on**(Butylon) | 7611746990994 | d |
 | **2-(Methylamino)-1-phenylpropan-1-on** <br>siehe unter Methcathinon | 7611746331001 | d |
@@ -1049,6 +1074,7 @@ Anhang 5
 | **Methylon**siehe unter 3,4-Methylenedioxymethcathinon | 7611746990987 | d |
 | **1-(4-Methylphenyl)-2-methylaminopropan-1-on****<br>**siehe unter 4-Methylmethcathinon | 7611746991007 | d |
 | **4-Methylthioamphetamin**(4-MTA) | 7611746354000 | d |
+| **Metonitazen****<br>**N,N-Diethyl-2-(2-(4- methoxybenzyl)-5-nitro-1H-benzo[d]imidazol-1-yl)ethan-1-amin | 7611746948483 | d |
 | **MMDA** siehe unter <br>5-Methoxy-3,4-methylendioxyamphetamin | 7611746145004 | d |
 | **MT-45,**1-Cyclohexyl-4-(1,2-diphenylethyl)piperazin | 7611746958130 | d |
 | **4-MTA** siehe unter 4-Methylthioamphetamin | 7611746354000 | d |
@@ -1309,9 +1335,7 @@ Anhang 6
 | 103 | 4-Methoxyphencyclidin |
 |  | 4-MeO-PCP |
 |  | 1-[1-(4-Methoxyphenyl)cyclohexyl]-piperidin |
-| 104 | 3-Methoxyphencyclidin |
-|  | 3-MeO-PCP |
-|  | 1-[1-(3-Methoxyphenyl)cyclohexyl]-piperidin |
+| 104 | … |
 | 105 | Indanylaminopropan |
 |  | IAP |
 |  | 1-(2,3-Dihydro-1H-inden-5-yl)propan-2-amin |
@@ -1373,11 +1397,11 @@ Anhang 6
 | 131 | Jede Substanz, deren Struktur abgeleitet wird von Substanzen, die unter Nummer 130 dieses Verzeichnisses beschrieben sind, durch Substitution am Stickstoffatom der Aminogruppe mit einer Benzylgruppe, unabhängig davon, ob diese im Phenylring der Benzylgruppe in irgendeiner Art substituiert ist. Ausgenommen sind kontrollierte Substanzen der Verzeichnisse a, b, d und f. Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 132 | NM2AI N-Methyl-2-aminoindan N-Methyl-2-indanamin |
 | 133 | Nitracain 3-Diethylamino-2,2-dimethylpropyl-4-nitrobenzoat Von der Kontrolle ausgenommen ist die industrielle Verwendung in Forschung und Entwicklung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
-| 134 | Diclazepam 7-Chlor-5-(2-chlorphenyl)-1,3-dihydro-1-methyl-2H-1,4-benzodiazepin-2-on Von der Kontrolle ausgenommen ist die industrielle Verwendung in Forschung und Entwicklung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 134 | … |
 | 135 | Pyrazolam 8-Brom-1-methyl-6-(2-pyridinyl)-4H-[1,2,4]triazol[4,3-a][1,4]benzo-diazepin Von der Kontrolle ausgenommen ist die industrielle Verwendung in Forschung und Entwicklung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 136 | Flubromazepam 7-Brom-5-(2-fluorphenyl)-1,3-dihydro-2H-1,4-benzodiazepin-2-on Von der Kontrolle ausgenommen ist die industrielle Verwendung in Forschung und Entwicklung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 137 | bk-2C-B 2-Amino-1-(4-brom-2,5-dimethoxyphenyl)ethanon |
-| 138 | Diphenidin 1-(1,2-Diphenylethyl)piperidin |
+| 138 | … |
 | 139 | Methoxphenidin 1-[1-(2-Methoxyphenyl)-2-phenylethyl]piperidin |
 | 140 | EAM-2201 (4-Ethyl-1-naphthalinyl)[1-(5-fluorpentyl)-1H-indol-3-yl]methanon 3-(4-Ethyl-1-naphthoyl)-1-(5-fluorpentyl)-1H-indol |
 | 141 | FUB-PB-22 Chinolin-​8-​yl-​1-​(4-​fluorbenzyl)-​1H-​indol-​3-​carboxylat |
@@ -1415,7 +1439,7 @@ Anhang 6
 | 173 | … |
 | 174 | EG-018 3-(1-Naphthoyl)-1-pentylcarbazol |
 | 175 | Deschloretizolam 2-Ethyl-9-methyl-4-phenyl-6H-thien[3,2-f][1,2,4]triazol[4,3-a][1,4]diazepin Von der Kontrolle ausgenommen ist die industrielle Verwendung in Forschung und Entwicklung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
-| 176 | Flubromazolam 8-Brom-6-(2-fluorphenyl)-1-methyl-4H-[1,2,4]triazol[4,3-a][1,4]benzodiazepin Von der Kontrolle ausgenommen ist die industrielle Verwendung in Forschung und Entwicklung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 176 | … |
 | 177 | Fladrafinil 2-{[Bis(4-fluorphenyl)methyl]sulfinyl}-N-hydroxyacetamid Von der Kontrolle ausgenommen ist die industrielle Verwendung in Forschung und Entwicklung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 178 | HDMP-28 Methylnaphthidat Methyl-2-naphthyl-2-piperidinylacetat |
 | 179 | … |
@@ -1440,7 +1464,7 @@ Anhang 6
 | 198 | Isopropylphenidat Propan-2-yl-2-phenyl-2-(piperidin-2-yl)acetat IPH |
 | 199 | 4-Methylmethylphenidat Methyl-2-(4-methylphenyl)-2-(piperidin-2-yl)acetate 4-MeTMP 4-MMPH |
 | 200 | 3-MeO-PCMO 4-[1-(3-Methoxyphenyl)cyclohexyl]morpholin |
-| 201 | Clonazolam 6-(2-Chlorphenyl)-1-methyl-8-nitro-4H-s-triazol- (4,3-a)-(1,4)-benzodiazepin Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 201 | … |
 | 202 | … |
 | 203 | Nifoxipam 5-(2-Fluorphenyl)-3-hydroxy-7-nitro-1,3-dihydro-2H-1,4-benzodiazepin-2‑on Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 | 204 | … |
@@ -1463,7 +1487,7 @@ Anhang 6
 | 221 | 5F-APP-PICA PX-1 N-(1-Amino-1-oxo-3-phenylpropan-2-yl)-1-(5-fluorpentyl)-1H-indol-3-carboxamid |
 | 222 | ADB-PINACA N-[1-(Aminocarbonyl)-2,2-dimethylpropyl]-1-pentyl-1H-indazol-3-carboxamid |
 | 223 | N-Cumyl-4CN-B7AICA N-Cumyl-(4-cyanobutyl)-7-azaindol-3-carboxamid |
-| 224 | Cumyl-Pegaclon 5-Pentyl-2-(2-phenylpropan-2-yl)-2,5-dihydro-1H-pyrido[4,3-b]indol-1-on |
+| 224 | … |
 | 225 | … |
 | 226 | Benzylfentanyl N-(1-Benzylpiperidin-4-yl)-N-phenylpropanamid |
 | 227 | … |
@@ -1512,7 +1536,7 @@ Anhang 6
 | 270 | 5-MeO-N,N-DiBT 5-Methoxy-N,N-diisobutyltryptamin |
 | 271 | Morphodrol α,​α-​Diphenyl-​3-​morpholinylmethanol |
 | 272 | 5F-EDMB-PINACA Ethyl-2-[1-(5-fluorpentyl)-1H-indazol-3-carboxamido]-3,3-dimethylbutanoat |
-| 273 | MDMB-4en-PINACA Methyl-2-[1-(pent-4-en-1-yl)-1H-indazol-3-carboxamido]-3,3-dimethylbutanoat |
+| 273 | … |
 | 274 | FUB-144 [1-(4-Fluorbenzyl)-1H-indol-3-yl](2,2,3,3-tetramethylcyclopropyl)methanon |
 | 275 | ACHMINACA N-(Adamantan-1-yl)-1-(cyclohexylmethyl)-1H-indazol-3-carboxamid |
 | 276 | MMB-022 MMB-4en-PICA Methyl-2-[1-(pent-4-en-1-yl)-1H-indol-3-carboxamido]-3-methylbutanoat |
@@ -1566,6 +1590,9 @@ Anhang 7
 | 24 | 2-Methyl-3-[3’,4’-(Methylendioxy)phenyl]oxirancarbonsäure-methylester |
 | 25 | 2-Methyl-3-[3’,4’-(Methylendioxy)phenyl]oxirancarbonsäure |
 | 26 | **Methyl-alpha-phenylacetoacetat (Methyl-alpha-acetylphenylacetat, MAPA, Methyl 3-oxo-2-phenylbutanoat)** |
+| 27 | N-Phenyl-4-piperidinamin (4-AP, 4-anilinopiperidin) |
+| 28 | tert-butyl 4-(phenylamino)piperidin-1-carboxylat <br>(1-boc-4-anilinopiperidin, 1-boc-4-AP) |
+| 29 | Norfentanyl (N-phenyl-N-(piperidin-4-yl)propionamid) |
 | 100 | Pseudoephedrinhaltige Präparate Von der Kontrolle ausgenommen sind Präparate, wenn sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 50mg Pseudoephedrin enthalten. |
 | 101 | Ephedrinhaltige Präparate Von der Kontrolle ausgenommen sind Präparate, wenn sie einen oder mehrere andere Bestandteile (Wirk- oder Hilfsstoff) und als Base berechnet je Einnahme-Einheit nicht mehr als 15mg Ephedrin oder in nicht abgeteilter Form höchstens 10mg/ml Ephedrin enthalten. |
 | 102 | Chlorephedrin Von der Kontrolle ausgenommen sind Unternehmen mit einer Betriebsbewilligung zum Umgang mit kontrollierten Substanzen des Verzeichnisses f. |
