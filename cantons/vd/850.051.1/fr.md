@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.051.1"
 title: "RÈGLEMENT d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/225593/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/256431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22130"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 28.02.2023 (Actuelle)
-Document généré le : 07.02.2023
+Entrée en vigueur dès le 01.03.2023 jusqu'au 28.02.2026 (Actuelle)
+Document généré le : 05.12.2025
 
 RÈGLEMENT
 850.051.1
@@ -1540,18 +1540,18 @@ Art. 57
 
 entre en vigueur le 1er janvier 2006.
 
-Annexes 3, 4, 5, 6
+Annexes 3, 4, 5, 6, 10
 1. Bareme RI
-
-3
-4
-5
-6
 
 Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
 Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+5
 Modifié par le règlement du 16.05.2012 entré en vigueur le 01.01.2013
+6
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+10 Modifié par le règlement du 01.02.2023 entré en vigueur le 01.03.2023
+3
+4
 
 21
 
@@ -1560,54 +1560,49 @@ Bareme RI
 BAREME RI
 FORFAIT : entretien et intégration sociale
 Taille du ménage
-
 Forfait par mois
-
 1 personne
-
-1'110.--
-
+1'138.
 2 personnes
 
-1'700.--
+1'743.-
 
 3 personnes
 
-2'070.--
+2'122.-
 
 4 personnes
 
-2'375.--
+2'434.-
 
 5 personnes
 
-2'660.--
+2'727.-
 
 6 personnes
 
-2'910.--
+2'983.-
 
 7 personnes
 
-3'160.--
+3'239.-
 
 personne supplémentaire
 
-+ 250.--
++ 256.-
 
-Supplément de Fr. 200.-- par personne dès la troisième personne âgée de 16 ans révolus dans le ménage (art. 22 al. 1, let. b et 28).
-
+Supplément de Fr. 205.- par personne dès la troisième personne âgée de 16 ans révolus dans le ménage (art. 22 al. 1, let. b et 28).
 FORFAIT : frais particuliers
-Fr. 50.-- pour une personne seule
-Fr. 65.-- pour un couple
-Fr. 65.-- pour une famille monoparentale
+Fr. 52.- pour une personne seule
+Fr. 67.- pour un couple
+Fr. 67.- pour une famille monoparentale
 FORFAIT : entretien jeunes adultes 18-25 ans (art. 31 al. 2bis LASV)
-Fr. 789.-Supplément forfaitaire Fr. 197.—
+Fr. 809.Supplément forfaitaire Fr. 202.-
 
 LOYER : les montants régionaux maximum admis sont les suivants :
 
-Jeune 18-25 ans seul
-ou en colocation
+Jeune 18-25 ans seul ou
+en colocation
 (art. 31 LASV al. 2 bis
 LASV)
 Régions
@@ -1629,24 +1624,29 @@ Personne seule
 
 Ménage
 
-Fr.
-
 1 pers.
-Fr.
 
 2 pers.
-Fr.
 
 3 pers.
-Fr.
 
 4 pers.
-Fr.
 
 5 pers. et +
+
 Fr.
 
-680.charges en comprises
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+697.charges en comprises
 
 936.charges en sus
 
@@ -1658,7 +1658,7 @@ Fr.
 
 2'019.charges en sus
 
-650.charges en comprises
+666.charges en comprises
 
 842.charges en sus
 
@@ -1670,7 +1670,7 @@ Fr.
 
 1'870.charges en sus
 
-570.charges en comprises
+584.charges en comprises
 
 787.charges en sus
 
