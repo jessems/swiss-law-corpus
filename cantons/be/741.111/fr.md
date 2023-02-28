@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225309/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/253557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l’énergie (OCEn)
-du 26.10.2011 (état au 01.01.2023)
+du 26.10.2011 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 60, alinéa 2 de la loi fédérale du 30 septembre 2016 sur l’énergie
@@ -26,72 +26,72 @@ sur proposition de la Direction des travaux publics, des transports et de l'éne
 arrête:
 
 1 Généralités
-Art. 1
-Notions
+Art. 1 Notions
 1
 Sont considérés comme des bâtiments ou des constructions les ouvrages de
 facture artificielle, établis sur des fondations ou reposant sur le sol et appelés à
 durer, qui forment un espace aussi clos que possible destiné à abriter les personnes, les animaux ou les choses des effets extérieurs, notamment ceux liés
 aux conditions météorologiques, et qui sont chauffés, ventilés, refroidis ou humidifiés. Les constructions mobilières sont comprises dans cette définition,
-dans la mesure où elles requièrent un permis de construire au sens de la légis lation sur les constructions.
+dans la mesure où elles requièrent un permis de construire au sens de la législation sur les constructions.
 2
 
 Sont considérés comme nouvelles constructions les nouveaux bâtiments ainsi
 que les constructions annexes, les surélévations et les transformations s’apparentant à la construction d’un nouveau bâtiment telles que l’évacuation de murs
 intérieurs et de dalles ou d’autres travaux semblables.
+3
+
 Est considérée comme transformation toute modification d’un bâtiment ou
 d’une partie d’un bâtiment lorsqu’elle a des répercussions sur l’utilisation de
 l’énergie.
-3
+1)
 
 RS 730.0
 RSB 741.1
 * Tableaux des modifications à la fin du document
 11-126
-1)
 2)
 
 741.111
 
 2
 
+4
+
 Est considérée comme changement d’affectation toute modification des
 conditions normales d’utilisation au sens de la norme SIA 380/1 «Besoins de
 chaleur pour le chauffage» (édition 2016)3) qui a une incidence sur la différence
 de température mesurée au niveau de l’enveloppe thermique du bâtiment. *
-4
-
 5
 
 Sont considérées comme installations techniques du bâtiment toutes les installations de production, de commande et de distribution de chaleur, de froid,
 d’eau chaude, d'électricité et d’air à l'intérieur et autour d'un bâtiment. Les installations techniques du bâtiment comprennent également les installations
 techniques des piscines. *
-Sont considérés comme piscines en plein air les bassins d’une contenance
-de plus de huit mètres cubes qui ne sont pas situés dans un local fermé.
 6
 
+Sont considérés comme piscines en plein air les bassins d’une contenance
+de plus de huit mètres cubes qui ne sont pas situés dans un local fermé.
 7
 
 Sont considérées comme éclairages les installations mobiles ou fixes telles
 que les éclairages intérieurs, les éclairages de rues, les réclames lumineuses,
 les luminaires des vitrines et les éclairages d’objets, d’installations de loisirs ou
 de terrains de sport. *
-Sont considérés comme bâtiments d’habitation les ouvrages des deux premières catégories de bâtiments indiquées dans la norme SIA 380/1 «Besoins
-de chaleur pour le chauffage» (édition 2016), annexe A. *
 8
 
+Sont considérés comme bâtiments d’habitation les ouvrages des deux premières catégories de bâtiments indiquées dans la norme SIA 380/1 «Besoins
+de chaleur pour le chauffage» (édition 2016), annexe A. *
 9
 
 Au surplus, les définitions de la norme SIA 380/1 «Besoins de chaleur pour le
 chauffage» (édition 2016) sont applicables. *
-Art. 2
-Niveau des connaissances techniques
+Art. 2 Niveau des connaissances techniques
 1
 Les mesures au sens de la présente ordonnance doivent être planifiées et
 réalisées en fonction du niveau des connaissances techniques.
+2
+
 Sauf disposition contraire de la présente ordonnance, le niveau des connaissances techniques correspond aux exigences et aux modes de calcul indiqués
 dans les normes, les fiches techniques, les aides à l’application et les recommandations en vigueur établies par les associations professionnelles, la Conférence des directeurs cantonaux de l’énergie et la Conférence des services cantonaux de l’énergie. *
-2
 
 3)
 
@@ -103,9 +103,7 @@ SN 520 380/1
 
 2 Planification énergétique
 2.1 Plans directeurs de l’énergie des communes et des régions
-Art. 3
-
-Plan directeur communal de l’énergie
+Art. 3 Plan directeur communal de l’énergie
 1. Contenu
 1
 Le plan directeur communal de l’énergie doit contenir
@@ -124,7 +122,7 @@ particularités locales pour l’ensemble du territoire communal ainsi que le ca
 Le plan directeur communal de l’énergie
 
 a * fixe les buts et les principes de l’approvisionnement en énergie des communes et les harmonise avec le développement territorial, en tenant
-compte des buts climatiques conformément à l'article 31a de la Constitution cantonale (ConstC)1), des buts de la LCEn, de la stratégie énergétique et de la planification de niveau supérieur en matière d’énergie et de
+compte des buts climatiques conformément à l'article 31a de la Constitution cantonale (ConstC)4), des buts de la LCEn, de la stratégie énergétique et de la planification de niveau supérieur en matière d’énergie et de
 développement territorial;
 b * énonce des principes en matière de climat et d’énergie relatifs au développement du milieu bâti;
 c * établit le bilan de la consommation d’énergie et de l’utilisation de l’énergie
@@ -141,7 +139,7 @@ g
 détermine des sites prioritaires pour les installations énergétiques d’une
 certaine importance ainsi que des installations de distribution pour les
 agents énergétiques de réseau qui sont grandes ou importantes.
-1)
+4)
 
 RSB 101.1
 
@@ -149,8 +147,7 @@ RSB 101.1
 
 4
 
-Art. 4
-2. Ordre de priorité des agents énergétiques
+Art. 4 2. Ordre de priorité des agents énergétiques
 1
 Dans les zones d’approvisionnement prioritaires au sens de l'article 3, alinéa
 3, lettre f, un seul agent énergétique peut en règle générale être déterminé. *
@@ -171,29 +168,24 @@ existent déjà;
 quatrième priorité: agents énergétiques renouvelables régionaux;
 cinquième priorité: chaleur de l’environnement qui n’est pas d’origine locale.
 
-Art. 5
-Plan directeur régional de l’énergie
+Art. 5 Plan directeur régional de l’énergie
 1
 Le plan directeur régional de l’énergie au sens de l’article 11 LCEn doit répondre aux mêmes exigences de contenu que le plan directeur communal de
 l’énergie.
-Art. 6
-Forme
+Art. 6 Forme
 1
 Les plans directeurs de l’énergie se composent d’une carte et de fiches de
 mesures, qui sont liées à la carte par des renvois croisés.
-La mise en page est conforme aux modèles de l’Office des affaires communales et de l’organisation du territoire.
 2
 
-Art. 7
-Procédure
+La mise en page est conforme aux modèles de l’Office des affaires communales et de l’organisation du territoire.
+Art. 7 Procédure
 1
 L’Office des affaires communales et de l’organisation du territoire consulte
 l’Office de l’environnement et de l’énergie pour la procédure d’examen préalable et d’approbation. *
 
 2.2 Plans d’affectation communaux *
-Art. 8 *
-
-…
+Art. 8 * …
 
 5
 
@@ -218,13 +210,13 @@ la cheminée.
 2
 Parmi les parties essentielles d'une installation centrale de production d'eau
 chaude figurent le chauffe-eau et le corps de chauffe électrique.
-L'obligation de raccordement ne s'applique pas si la chaleur fournie provient à
-plus de 25 pour cent d'énergies fossiles.
 3
 
+L'obligation de raccordement ne s'applique pas si la chaleur fournie provient à
+plus de 25 pour cent d'énergies fossiles.
+
 3 Energie de réseau
-Art. 9
-Coopération et subsidiarité dans l’exécution
+Art. 9 Coopération et subsidiarité dans l’exécution
 1
 Pour l’exécution de la législation sur l’approvisionnement en électricité, le
 canton collabore avec les entreprises d’approvisionnement en énergie concernées et les communes ainsi que, dans la mesure où cela s’avère nécessaire,
@@ -232,35 +224,32 @@ avec les cantons voisins.
 2
 
 Si les gestionnaires de réseau, les consommateurs finaux et les producteurs
-d’électricité ne parviennent pas à régler un différend, l’Office de l’environnement et de l’énergie tranche par voie de décision dans les limites de ses com pétences. *
-Art. 10
-Procédure
+d’électricité ne parviennent pas à régler un différend, l’Office de l’environnement et de l’énergie tranche par voie de décision dans les limites de ses compétences. *
+Art. 10 Procédure
 1
 L’Office de l’environnement et de l’énergie notifie sa décision portant sur la
 définition et l’attribution des zones de desserte et sur l’attribution des mandats
 de prestations au gestionnaire de réseau, au propriétaire du réseau et aux
 communes concernées. *
+2
+
 Avant qu’un mandat de prestations ne soit défini, attribué et adjugé pour la
 première fois et en cas de modification, l’Office de l’environnement et de l’énergie consulte toutes les entreprises d’approvisionnement en énergie et toutes
 les communes concernées. *
-2
 
 741.111
 
 6
 
-Art. 11
-Cadastre des zones de desserte
+Art. 11 Cadastre des zones de desserte
 1
 L’Office de l’environnement et de l’énergie établit un cadastre des zones de
 desserte permettant d’identifier le gestionnaire de réseau à qui une zone de
 desserte a été attribuée ainsi que le propriétaire du réseau. Le cadastre est public. *
-Art. 12
-Obligation en matière d’information
+Art. 12 Obligation en matière d’information
 1
 Le gestionnaire de réseau et le propriétaire de réseau communiquent à l’Office de l’environnement et de l’énergie les changements des conditions de propriété ou de gestion planifiés ou prévisibles et font éventuellement une proposition pour modifier la définition et l’attribution des zones de desserte. *
-Art. 13
-Obligation en matière de tolérance
+Art. 13 Obligation en matière de tolérance
 1
 Si le propriétaire n’exploite pas lui-même son réseau, il est tenu de tolérer
 toutes les mesures prises par le gestionnaire de réseau pour garantir l’approvisionnement de base, la sécurité de l’approvisionnement et l’exécution des
@@ -269,8 +258,7 @@ mandats de prestations.
 4 Utilisation de l’énergie
 4.1 Exigences minimales en matière d’utilisation de l’énergie
 4.1.1 Isolation thermique des bâtiments
-Art. 14
-Isolation thermique contre le froid
+Art. 14 Isolation thermique contre le froid
 1
 La preuve d’une isolation thermique contre le froid suffisante est fournie dans
 une des procédures suivantes; ces procédures sont définies dans la norme SIA
@@ -291,29 +279,27 @@ de la puissance de chauffage spécifique: les modes de calcul et les exigences f
 
 741.111
 
+2
+
 En cas de transformation ou de changement d’affectation, le calcul des besoins en chaleur pour le chauffage doit prendre en considération tous les locaux comprenant des éléments de construction touchés par la transformation
 ou le changement d’affectation. Les locaux qui ne sont pas touchés par la
 transformation ou le changement d’affectation peuvent être intégrés dans le
 calcul. Dans le calcul des besoins en chaleur pour le chauffage, la valeur limite
 des performances ponctuelles des éléments de construction isolés fixée explicitement ou implicitement dans les permis de construire accordés antérieurement ne peut pas être dépassée.
-2
-
 3
 
 Les exigences en matière d’isolation thermique contre le froid concernant les
 locaux frigorifiques, les serres et les halles gonflables sont réservées.
-Art. 15
-Données climatiques
+Art. 15 Données climatiques
 1
 Les besoins en chaleur pour le chauffage sont déterminés sur la base des
 données climatiques de la station de Berne Liebefeld pour les bâtiments situés
 à moins de 800 m d’altitude, et sur la base de celles de la station d’Adelboden
 pour les bâtiments situés à 800 m d’altitude ou plus. *
-La variation des données climatiques ne doit pas être répercutée sur les valeurs limites des performances ponctuelles.
 2
 
-Art. 16
-Isolation thermique contre la chaleur
+La variation des données climatiques ne doit pas être répercutée sur les valeurs limites des performances ponctuelles.
+Art. 16 Isolation thermique contre la chaleur
 1
 Pour tous les locaux, les exigences relatives au taux de transmission d’énergie globale (coefficient g) de la protection solaire doivent être maintenues au
 niveau des connaissances techniques.
@@ -322,8 +308,7 @@ niveau des connaissances techniques.
 Pour les locaux refroidis ou les locaux pour lesquels un refroidissement est
 nécessaire ou souhaitable, les exigences relatives aux commandes des dispositifs de protection solaire et à la résistance au vent de ces derniers doivent
 elles aussi être maintenues au niveau des connaissances techniques.
-Art. 17
-Allégements et dispenses
+Art. 17 Allégements et dispenses
 1
 Sur demande, un allégement des exigences en matière d’isolation thermique
 contre le froid indiquées à l’article 14 peut être accordé pour
@@ -362,13 +347,11 @@ dès lors sous le coup de l’article 16, alinéa 1;
 projets pour lesquels un mode de calcul reconnu montre que la consommation d’énergie n’augmentera pas et que le confort est garanti;
 constructions mobilières.
 
-Art. 18
-Serres et halles gonflables chauffées
+Art. 18 Serres et halles gonflables chauffées
 1
 Les serres et les halles gonflables chauffées doivent être isolées en fonction
 du niveau des connaissances techniques.
-Art. 19
-Locaux frigorifiques
+Art. 19 Locaux frigorifiques
 1
 Dans le cas des locaux frigorifiques refroidis à moins de 8 °C, l’apport de chaleur moyen à travers les éléments constituant l’enveloppe du local ne doit pas
 dépasser cinq watts par mètre carré par zone de température.
@@ -391,8 +374,7 @@ coefficient de transmission thermique (coefficient U) moyen inférieur ou égal 
 0,15W/m²K.
 
 4.1.2 Installations techniques du bâtiment et éclairage *
-Art. 20
-Chaudières
+Art. 20 Chaudières
 1
 Les chaudières alimentées par des combustibles fossiles doivent utiliser la
 chaleur de condensation. *
@@ -401,12 +383,13 @@ chaleur de condensation. *
 
 741.111
 
+2
+
 Si, lors du remplacement d’une chaudière ayant une température de sécurité
 supérieure à 110 °C, il n’est pas possible techniquement d’utiliser la chaleur de
 condensation, les exigences de l’alinéa 1 ne s’appliquent pas. *
-2
-
-Art. 20a * Remplacement de générateurs de chaleur
+Art. 20a *
+Remplacement de générateurs de chaleur
 1
 Les dispositions relatives au remplacement d'un générateur de chaleur destiné au chauffage d'un bâtiment au sens de l'article 40a, alinéa 3 LCEn s'appliquent à tous les bâtiments utilisés comme habitation, administration, école,
 pour le commerce ou comme restaurant selon la norme SIA 380/1 «Besoins de
@@ -414,10 +397,10 @@ chaleur pour le chauffage» (édition 2016).
 2
 
 Est considéré comme remplacement d'un générateur de chaleur le remplacement de la chaudière, du brûleur, de la cheminée ou de la citerne à mazout.
-Les exigences visées à l'article 40a, alinéa 2 LCEn sont considérées comme
-remplies
 3
 
+Les exigences visées à l'article 40a, alinéa 2 LCEn sont considérées comme
+remplies
 a
 
 si l'une des solutions standard de l'annexe 4 est mise en œuvre dans les
@@ -433,28 +416,27 @@ d'une garantie d'origine est utilisée.
 4
 Le gaz est considéré comme renouvelable s'il provient exclusivement d'énergies renouvelables ou s'il a été produit uniquement avec des énergies renouvelables. Est imputable la part de gaz renouvelable utilisée en plus du produit
 standard du fournisseur de gaz.
-Il incombe au fournisseur d'énergie d'assurer et de garantir l'approvisionnement en gaz selon les termes du contrat pendant la durée de l'utilisation du générateur de chaleur.
 5
 
-Art. 20b * Chaleur à distance
+Il incombe au fournisseur d'énergie d'assurer et de garantir l'approvisionnement en gaz selon les termes du contrat pendant la durée de l'utilisation du générateur de chaleur.
+Art. 20b *
+Chaleur à distance
 1
 L'exploitant du réseau de chaleur à distance est tenu d'indiquer quelle est la
 part de chaleur issue d'énergies fossiles.
-Art. 21
+Art. 21 Chauffe-eau et accumulateurs
 1
 …*
-
-Chauffe-eau et accumulateurs
 
 741.111
 
 10
 
+2
+
 Les chauffe-eau seront conçus pour une température de service maximale de
 60 °C. Font exception les chauffe-eau dont la température doit être plus élevée
 pour des raisons d’exploitation ou d’hygiène.
-2
-
 3
 
 L’eau chaude des bâtiments d’habitation, des écoles, des restaurants, des
@@ -464,13 +446,12 @@ d’autres gros consommateurs d’eau chaude est chauffée au moins à 50 pour
 cent au moyen d’une énergie renouvelable telle que l’énergie solaire (capteurs
 solaires), la géothermie, l’énergie du bois, un chauffage à distance ou au
 moyen de rejets de chaleur qui ne peuvent pas être utilisés autrement. *
-Dans les bâtiments d’habitation, le montage d’un nouveau chauffage électrique direct pour l’eau chaude n’est autorisé que si, *
 4
 
+Dans les bâtiments d’habitation, le montage d’un nouveau chauffage électrique direct pour l’eau chaude n’est autorisé que si, *
 a * pendant la période de chauffage, l’eau chaude est chauffée ou préchauffée avec le générateur de chaleur utilisé pour le chauffage des locaux, ou
 b * si elle est chauffée au moins à 50 pour cent avec des énergies renouvelables ou des rejets de chaleur inutilisables autrement.
 Art. 21a *
-
 Obligation de remplacement des chauffe-eau électriques centralisés existants
 1
 Sont exemptés de l'obligation de remplacement des chauffe-eau électriques
@@ -485,8 +466,7 @@ Art. 22–26 *
 
 …
 
-Art. 27
-Refroidissement, humidification et déshumidification
+Art. 27 Refroidissement, humidification et déshumidification
 1
 Les installations de refroidissement, d’humidification ou de déshumidification
 sont admissibles dans les bâtiments existants *
@@ -506,53 +486,52 @@ c * qu'une installation photovoltaïque est mise en place pour autoproduire du
 courant couvrant la puissance électrique nécessaire.
 2
 …*
-Art. 27a * Réclames lumineuses et luminaires des vitrines
+Art. 27a *
+Réclames lumineuses et luminaires des vitrines
 1
 Les réclames lumineuses ainsi que les luminaires des vitrines, des monuments et autres attractions, qu'ils soient nouveaux ou existants, doivent être
 équipés de systèmes d’allumage, d’extinction et de minuterie.
 2
 
 Les éclairages doivent être éteints entre 22h00 et 6h00 s'ils ne sont pas nécessaires pour des raisons d’exploitation ou de sécurité.
-Art. 28
-
-Valeurs limites des besoins en électricité des dispositifs d'éclairage *
+Art. 28 Valeurs limites des besoins en électricité des dispositifs d'éclairage *
 1
 Dans le cas de nouveaux bâtiments, de transformations et de changements
 d’affectation impliquant une surface de référence énergétique de plus de
 1000 mètres carrés, le respect des valeurs limites des besoins annuels en
 électricité pour l’éclairage (E’Li) indiquées dans la norme SIA 387/4 «Électricité
-dans les bâtiments – Éclairage : calcul et exigences» (édition 2017) 1) doit être
+dans les bâtiments – Éclairage : calcul et exigences» (édition 2017)5) doit être
 prouvé. Cette disposition n’est pas applicable aux bâtiments d’habitation. *
-S’il est démontré que la valeur cible de la puissance spécifique pour l’éclairage (pLi) est respectée, il est possible de renoncer à prouver le respect de la
-valeur limite des besoins annuels en électricité pour l’éclairage. *
 2
 
+S’il est démontré que la valeur cible de la puissance spécifique pour l’éclairage (pLi) est respectée, il est possible de renoncer à prouver le respect de la
+valeur limite des besoins annuels en électricité pour l’éclairage. *
 3–4
 
 …*
 
-Art. 28a * Installations de domotique pour les nouveaux bâtiments
+Art. 28a *
+Installations de domotique pour les nouveaux bâtiments
 1
 Les nouveaux bâtiments des catégories III à XII selon la norme SIA
 380/1 «Besoins de chaleur pour le chauffage» (édition 2016), annexe A, comportant au moins 5000 mètres carrés de surface de référence énergétique
 doivent être équipés d’installations de domotique. *
+2
 
-1)
+Les installations de domotique doivent assurer les fonctionnalités de surveillance suivantes:
+a
+5)
 
+saisie des données relatives à la consommation d’énergie, par agent
+énergétique principal,
 SN 565 387/4
 
 741.111
 
 12
 
-Les installations de domotique doivent assurer les fonctionnalités de surveillance suivantes:
-2
-
-a
-
-saisie des données relatives à la consommation d’énergie, par agent
-énergétique principal,
 b
+
 détermination des coefficients de performance énergétique des pompes à
 chaleur et des machines frigorifiques,
 c
@@ -574,32 +553,33 @@ mois ou semaine et
 jour; les données doivent être collectées au moins sur une période durant
 l’utilisation du bâtiment et une période hors de son utilisation.
 
-Art. 28b * Optimisation de l’exploitation
+Art. 28b *
+Optimisation de l’exploitation
 1
 L’exploitation des installations techniques doit être optimisée au cours des
 trois années qui suivent la mise en service, puis tous les cinq ans.
+2
+
 L’obligation d’optimiser l’exploitation est applicable aux bâtiments des catégories III à XII selon la norme SIA 380/1 «Besoins de chaleur pour le chauffage»
 (édition 2016), annexe A, dont la consommation d’électricité est supérieure à
 200'000 kilowattheures par an. *
-2
-
 3
 
 L’optimisation d’une exploitation implique le contrôle des valeurs de consigne
 et d’utilisation des installations de chauffage, de ventilation, de climatisation, de
 réfrigération, des installations sanitaires, ainsi que des systèmes électriques et
 des dispositifs d’automation. Si nécessaire, les installations doivent être réinitialisées.
+4
+
 L’exécution de l’optimisation de l’exploitation doit faire l’objet d’un rapport qui
 devra également contenir une indication concernant l’évolution de la consommation d’énergie. Ce rapport doit être conservé durant dix ans. Sur demande, il
 doit être présenté aux autorités compétentes.
-4
 
 13
 
 741.111
 
-Art. 29
-Bâtiments ou unités d’habitation occupés par intermittence
+Art. 29 Bâtiments ou unités d’habitation occupés par intermittence
 1
 Les nouveaux bâtiments et les nouvelles unités d’habitation qui ne sont occupés que par intermittence tels que les logements de vacances doivent être
 équipés d’appareils permettant d’en abaisser la température ambiante au niveau de protection contre le gel automatiquement ou au moyen d’une commande à distance (p. ex. par téléphone, Internet ou SMS) en dehors des périodes d’occupation.
@@ -611,8 +591,7 @@ que par intermittence.
 
 4.1.3 Efficacité énergétique globale pondérée dans le cas des
 nouveaux bâtiments *
-Art. 30
-Efficacité énergétique globale pondérée *
+Art. 30 Efficacité énergétique globale pondérée *
 1
 Concernant les nouveaux bâtiments, les exigences figurant à l’annexe 7 sont
 applicables à l'efficacité énergétique globale pondérée au sens de l'article 42,
@@ -621,10 +600,10 @@ alinéas 1 et 2 LCEn pour le chauffage, la production d’eau chaude, la ventila
 
 Les exigences doivent être remplies au moyen de mesures prises sur le
 site. *
-Les exigences de l'alinéa 2 ne s'appliquent pas aux constructions pour lesquelles il est prouvé et mentionné au registre foncier que l'énergie renouvelable
-utilisée provient d'un regroupement pour la consommation propre. *
 2a
 
+Les exigences de l'alinéa 2 ne s'appliquent pas aux constructions pour lesquelles il est prouvé et mentionné au registre foncier que l'énergie renouvelable
+utilisée provient d'un regroupement pour la consommation propre. *
 3
 
 Les exigences de l’alinéa 1 ne s’appliquent pas aux agrandissements de bâtiments considérés comme de nouvelles constructions au sens de l’article 1, alinéa 2, dont la surface de référence énergétique *
@@ -635,8 +614,7 @@ est inférieure à 50 mètres carrés ou
 représente au maximum 20 pour cent de la surface de référence énergétique de la partie existante du bâtiment sans pour autant dépasser 1000
 mètres carrés.
 
-Art. 31
-Règles de calcul *
+Art. 31 Règles de calcul *
 1
 Le calcul de l'efficacité énergétique globale pondérée au sens de l'article
 42 LCEn est régi par l’annexe 7. *
@@ -645,10 +623,10 @@ Le calcul de l'efficacité énergétique globale pondérée au sens de l'article
 
 14
 
-L’électricité issue d’une propre production renouvelable ou d'installations de
-couplage chaleur-force est prise en compte dans le calcul de l'efficacité énergétique globale pondérée. *
 2
 
+L’électricité issue d’une propre production renouvelable ou d'installations de
+couplage chaleur-force est prise en compte dans le calcul de l'efficacité énergétique globale pondérée. *
 2a
 
 La somme de l'énergie autoproduite renouvelable imputable à l'efficacité
@@ -658,23 +636,21 @@ pour cent de l'injection dans le réseau * facteur de pondération. *
 3
 
 Pour la pondération des agents énergétiques, les facteurs de pondération nationaux selon l’annexe 7 sont applicables. *
-Art. 31a * Obligation d’utiliser l’énergie solaire pour les bâtiments
+Art. 31a *
+Obligation d’utiliser l’énergie solaire pour les bâtiments
 1
 En vertu de l'article 45a LEne, il est obligatoire d’utiliser l’énergie solaire dans
 les nouveaux bâtiments d’une surface déterminante de construction supérieure
-à 300 mètres carrés et d’équiper à cet effet au moins dix pour cent de la sur face déterminante de construction d'installations solaires photovoltaïques ou
+à 300 mètres carrés et d’équiper à cet effet au moins dix pour cent de la surface déterminante de construction d'installations solaires photovoltaïques ou
 thermiques.
-Des dérogations à l'obligation d'utiliser l'énergie solaire au sens de l'alinéa 1
-peuvent être accordées si la mise en place d’installations solaires photovoltaïques ou thermiques est disproportionnée du point de vue économique.
 2
 
-Art. 32 *
-
-…*
+Des dérogations à l'obligation d'utiliser l'énergie solaire au sens de l'alinéa 1
+peuvent être accordées si la mise en place d’installations solaires photovoltaïques ou thermiques est disproportionnée du point de vue économique.
+Art. 32 * … *
 
 4.1.4 Décompte individuel des frais de chauffage et d’eau chaude
-Art. 33
-Obligation en matière d’équipement
+Art. 33 Obligation en matière d’équipement
 1
 Les installations de chauffage et les installations d’alimentation en eau
 chaude doivent être pourvues d’appareils permettant de mesurer la consommation de chaque unité d’occupation
@@ -695,13 +671,12 @@ système d’émission de chaleur de l’unité d’occupation adjacente est de
 
 741.111
 
+3
+
 Dans le cas de groupes de bâtiments existants raccordés à une installation
 centralisée de production de chaleur, chaque bâtiment doit être équipé d’un appareil de mesure de la consommation de chaleur pour le chauffage et la production d’eau chaude, lorsqu’au moins 75 pour cent de l’enveloppe d’un des
 bâtiments est transformée pour répondre aux exigences minimales.
-3
-
-Art. 34
-Décompte
+Art. 34 Décompte
 1
 Seuls les appareils reconnus conformes par l’Institut fédéral de métrologie
 (METAS) peuvent servir à l’établissement des décomptes. *
@@ -709,8 +684,7 @@ Seuls les appareils reconnus conformes par l’Institut fédéral de métrologie
 
 La clé de répartition des frais doit respecter les principes formulés dans le
 modèle de décompte de l’Office fédéral de l’énergie.
-Art. 35
-Exemption
+Art. 35 Exemption
 1
 L’obligation d’installer des appareils de mesure de la consommation et l’obligation d’établir un décompte ne s’appliquent pas
 a
@@ -722,48 +696,42 @@ nécessaire à la production d’eau chaude) ne dépasse pas 20 watts par
 mètre carré de surface de référence énergétique.
 
 4.1.5 Autres dérogations aux exigences minimales
-Art. 36
-Couplage chaleur-force
+Art. 36 Couplage chaleur-force
 1
 Les installations de production de chaleur d’une puissance thermique inférieure à deux mégawatts alimentées en énergies fossiles ne doivent pas être
 conçues comme installations de couplage chaleur-force.
-Art. 37
-
-Utilisation de chaleur par les installations de production d’électricité
+Art. 37 Utilisation de chaleur par les installations de production d’électricité
 1
 Il est admissible de construire des installations de production d’électricité à
 utiliser en situation d’urgence et de les exploiter pour des essais ne dépassant
 pas 50 heures par an sans utiliser la chaleur générée par leur exploitation.
-Art. 38
-Chauffages électriques fixes à résistances
+Art. 38 Chauffages électriques fixes à résistances
 1
 L’interdiction d’utiliser des chauffages électriques fixes à résistances au sens
 de l’article 40, alinéa 2 LCEn ne s’applique pas
 a
+b
 
 aux postes de travail individuels situés dans un local non chauffé ou insuffisamment chauffé ni
+aux chauffages de secours au sens des alinéas 2 et 3.
 
 741.111
 
 16
 
-b
-
-aux chauffages de secours au sens des alinéas 2 et 3.
-Dans les cas de pompes à chaleur, des chauffages de secours peuvent être
-utilisés lorsque la température extérieure est inférieure à la température servant au dimensionnement.
 2
 
+Dans les cas de pompes à chaleur, des chauffages de secours peuvent être
+utilisés lorsque la température extérieure est inférieure à la température servant au dimensionnement.
 3
 
 Dans les cas de chauffages à bois alimentés manuellement, l’utilisation de
 chauffages de secours est admissible jusqu’à une couverture de 50 pour cent
 de la puissance nécessaire.
-Si le chauffage principal ne permet pas de produire toute la puissance nécessaire, un chauffage électrique à résistances n’est pas considéré comme chauffage de secours.
 4
 
-Art. 39
-Chauffages à l’extérieur
+Si le chauffage principal ne permet pas de produire toute la puissance nécessaire, un chauffage électrique à résistances n’est pas considéré comme chauffage de secours.
+Art. 39 Chauffages à l’extérieur
 1
 Les chauffages mobiles placés à l’extérieur ne sont pas soumis aux exigences de l’article 48 LCEn lorsque leur exploitation est nécessaire et qu'il
 n'est pas possible d'utiliser des systèmes correspondant au niveau des
@@ -780,14 +748,14 @@ Art. 40
 Les nouveaux bâtiments qui tombent sous le coup de l’article 52, alinéa 3
 LCEn doivent respecter au moins les exigences du standard Minergie-P
 conformément au Règlement d’utilisation du produit MINERGIE-P de la
-marque MINERGIE.1) *
+marque MINERGIE.6) *
 2
 
 Lorsque des bâtiments tombant sous le coup de l’article 52, alinéa 3 LCEn
 sont entièrement rénovés, ils doivent respecter au minimum les exigences du
 standard Minergie conformément au Règlement d’utilisation de la marque MINERGIE. *
 
-1)
+6)
 
 www.minergie.ch
 
@@ -796,8 +764,7 @@ www.minergie.ch
 741.111
 
 4.3 Gros consommateurs
-Art. 41
-Réglementation contractuelle
+Art. 41 Réglementation contractuelle
 1
 La Direction de l'économie, de l'énergie et de l'environnement peut convenir
 d’objectifs en termes de consommation à moyen ou à long terme avec des
@@ -824,8 +791,7 @@ la durée sur laquelle il porte.
 3
 La Direction de l'économie, de l'énergie et de l'environnement peut résilier le
 contrat par voie de décision si les objectifs de consommation ne sont pas atteints. *
-Art. 42
-Exemption
+Art. 42 Exemption
 1
 Durant la période de validité du contrat, les gros consommateurs peuvent être
 exemptés des dispositions suivantes de la LCEn et de la présente ordonnance:
@@ -865,42 +831,37 @@ q * article 30 OCEn (efficacité énergétique globale pondérée).
 5 Encouragement
 5.1 Subventions cantonales
 5.1.1 Dispositions de la législation spéciale
-Art. 43
-Subventions cantonales pour la planification énergétique
+Art. 43 Subventions cantonales pour la planification énergétique
 1
 L’octroi de subventions cantonales pour les plans directeurs de l’énergie communaux et régionaux au sens de l’article 57, alinéas 1 et 2, lettre a LCEn est
 régi par les dispositions de l’ordonnance du 10 juin 1998 sur l’aide financière
 du canton aux mesures prises et aux indemnités versées dans le cadre de
-l’aménagement du territoire (ordonnance sur le financement de l’aménagement, OFA)1).
-Art. 44
-Subventions cantonales à des coopératives de cautionnement
+l’aménagement du territoire (ordonnance sur le financement de l’aménagement, OFA)7).
+Art. 44 Subventions cantonales à des coopératives de cautionnement
 1
 Les subventions cantonales destinées à des coopératives de cautionnement
 pour l’adaptation de bâtiments sur le plan énergétique au sens de l’article 60
 LCEn sont régies par des dispositions spéciales du Conseil-exécutif.
 
 5.1.2 Dispositions générales
-Art. 45
-Forme des subventions cantonales
+Art. 45 Forme des subventions cantonales
 1
 Les subventions cantonales sont versées sous forme de subventions à fonds
 perdu.
-Art. 46
-Bénéficiaires des subventions cantonales
+Art. 46 Bénéficiaires des subventions cantonales
 1
 Les communes, les régions d’aménagement, les conférences régionales, les
 groupements de communes, d’autres personnes morales et des personnes
 physiques peuvent bénéficier des subventions cantonales.
-Aucune subvention n’est accordée pour les bâtiments et installations qui sont
-entièrement ou majoritairement propriété de la Confédération ou du canton.
 2
 
-Art. 47
-Forme et contenu des demandes
+Aucune subvention n’est accordée pour les bâtiments et installations qui sont
+entièrement ou majoritairement propriété de la Confédération ou du canton.
+Art. 47 Forme et contenu des demandes
 1
-Les demandes de subventions cantonales doivent être déposées sous forme
-écrite ou transmises par voie électronique. *
-1)
+…*
+
+7)
 
 RSB 706.111
 
@@ -908,22 +869,21 @@ RSB 706.111
 
 741.111
 
+2
+
 Les demandes d’aides financières au sens des articles 56, alinéa 1, 58 et 59
 LCEn doivent contenir toutes les indications et tous les documents nécessaires
 à l’examen des exigences légales et techniques ainsi que des conditions d’exploitation.
-2
-
 3
 
 S’il existe un formulaire officiel pour une catégorie de subvention, il doit être
 utilisé pour le dépôt de la demande.
+4
+
 Les propriétaires qui demandent des aides financières au sens de l'article 58,
 alinéa 1, lettre b LCEn ont l’obligation de fournir, pour le versement de la subvention, le CECB du bâtiment en question, pour autant qu’un CECB puisse être
 établi pour cette catégorie de bâtiment. *
-4
-
-Art. 48
-Compétence et délais
+Art. 48 Compétence et délais
 1
 Les demandes de subventions cantonales doivent être déposées auprès de
 l’Office de l’environnement et de l’énergie. *
@@ -931,23 +891,21 @@ l’Office de l’environnement et de l’énergie. *
 
 Elles doivent être déposées avant le début des travaux ou de l’exécution de la
 mesure. Les demandes déposées après coup sont irrecevables.
-Art. 49
-Garantie de subvention
+Art. 49 Garantie de subvention
 1
 L’autorité compétente pour l’autorisation de dépenses indique dans la garantie de subvention les coûts imputables, les travaux donnant droit à une subvention et le taux de subventionnement applicable. Les conditions et charges définies par l'autorité compétente, en vigueur au moment du dépôt de la demande,
 s'appliquent. *
-Art. 50
-Versement
+Art. 50 Versement
 1
 Les subventions cantonales ne sont versées que sur la base d’un décompte
 complet.
-Les aides financières sont versées en fonction des ressources financières
-disponibles.
 2
 
+Les aides financières sont versées en fonction des ressources financières
+disponibles.
+
 5.1.3 Information, perfectionnement et centres de conseil en énergie
-Art. 51
-Information
+Art. 51 Information
 1
 Des aides financières peuvent être accordées pour des manifestations de
 tiers servant à sensibiliser et à motiver la population, et pour des campagnes
@@ -957,15 +915,12 @@ d’information neutres en termes de promotion de produits.
 
 20
 
-Art. 52
-Formation et perfectionnement
+Art. 52 Formation et perfectionnement
 1
 Les cours de formation et de perfectionnement organisés par des tiers pour
 les spécialistes du domaine de l’énergie, par exemple pour les spécialistes du
 domaine du bâtiment et de la technique du bâtiment, ainsi que pour les autorités compétentes en matière de construction, peuvent bénéficier d’aides financières.
-Art. 53
-
-Centres de conseil en énergie
+Art. 53 Centres de conseil en énergie
 1. Indemnités
 1
 Le canton octroie des indemnités aux centres de conseil en énergie si ces
@@ -974,12 +929,11 @@ derniers remplissent les exigences des articles 54 et 55.
 
 Le Conseil-exécutif fixe périodiquement les montants forfaitaires.
 
-L’Office de l’environnement et de l’énergie peut conclure un contrat de prestations portant sur les indemnités et les tâches avec les régions d’aménagement
-et les conférences régionales. L’approbation de l’autorité compétente pour autoriser la dépense est réservée. *
 3
 
-Art. 54
-2. Tâches et exigences de qualité
+L’Office de l’environnement et de l’énergie peut conclure un contrat de prestations portant sur les indemnités et les tâches avec les régions d’aménagement
+et les conférences régionales. L’approbation de l’autorité compétente pour autoriser la dépense est réservée. *
+Art. 54 2. Tâches et exigences de qualité
 1
 Les centres de conseil en énergie conseillent les personnes privées, les entreprises et les communes pour toute question relative à l’énergie et soutiennent la Confédération et le canton dans leurs campagnes d’information.
 2
@@ -1008,16 +962,14 @@ aux frais peut être facturée si l’activité de conseil est menée sur place.
 
 741.111
 
-Art. 55
-3. Garantie de qualité
+Art. 55 3. Garantie de qualité
 1
 Une fois par an, les régions d’aménagement ou les conférences régionales
 fournissent à l’Office de l’environnement et de l’énergie les documents indiqués
 dans les conventions de prestations. *
 
 5.1.4 Utilisation de l’énergie
-Art. 56
-Coûts imputables
+Art. 56 Coûts imputables
 1
 Pour les examens préalables portant sur la réalisation d’installations de production d’énergie ou sur la réalisation de réseaux de distribution d’énergies renouvelables ou de rejets de chaleur, les frais de l’étude de faisabilité sont
 considérés comme imputables. Les dépenses du mandant ou de la mandante
@@ -1025,13 +977,11 @@ ne sont pas imputables.
 2
 
 Des aides financières ne sont allouées que lorsque les installations de production d’énergie ou les réseaux de distribution sont conformes aux planifications communales ou régionales en matière d’énergie.
-Art. 57
-Coûts d’investissements
+Art. 57 Coûts d’investissements
 1
 Les coûts d’investissements pour la réalisation ou le remplacement d’installations destinées à produire, distribuer ou utiliser des énergies renouvelables ou
 des rejets de chaleur, ou pour l’amélioration de l’efficacité énergétique se composent des coûts de planification, de livraison et d’exécution.
-Art. 58
-Bâtiments particulièrement efficaces sur le plan énergétique
+Art. 58 Bâtiments particulièrement efficaces sur le plan énergétique
 1
 Sont considérés comme particulièrement efficaces sur le plan énergétique au
 sens de l’article 58, alinéa 2 LCEn
@@ -1044,8 +994,7 @@ les bâtiments existants qui, après une rénovation complète au niveau
 énergétique, font partie au moins de la deuxième meilleure classe d’efficacité du CECB en ce qui concerne l’enveloppe du bâtiment et l’efficacité
 énergétique.
 
-Art. 59
-Adaptation des bâtiments et information sur les aides financières
+Art. 59 Adaptation des bâtiments et information sur les aides financières
 1
 Les aides financières pour l’adaptation des bâtiments au sens de l’article 59
 LCEn sont allouées s’il en résulte une amélioration d’au moins deux classes
@@ -1055,36 +1004,32 @@ d’efficacité selon le CECB en ce qui concerne l’enveloppe du bâtiment et l
 
 22
 
+2
+
 Sur demande écrite, l’Office de l’environnement et de l’énergie fournit des
 renseignements aux locataires qui souhaitent savoir si l’objet qu’ils louent bénéficie d’une promesse de garantie d’aide financière ou a bénéficié d’une aide
 financière et quel en est le montant. *
-2
 
 6 Exécution
-Art. 60
-Service compétent
+Art. 60 Service compétent
 1
 Le service de la Direction de l'économie, de l'énergie et de l'environnement
 qui est compétent pour exécuter la législation en matière d’énergie est l’Office
 de l’environnement et de l’énergie. *
-Art. 61
-Justificatif du respect des exigences minimales
+Art. 61 Justificatif du respect des exigences minimales
 1
 Le respect des exigences minimales doit être démontré dans le cadre de la
 procédure d’octroi du permis de construire. S’il existe un formulaire officiel relatif à l’obligation de fournir un justificatif, il doit être utilisé.
-Art. 62
-Exemptions
+Art. 62 Exemptions
 1
 Quiconque se prévaut, lors d’un projet soumis à l’octroi du permis de
 construire, de bénéficier de conditions d’exemption au sens des articles 17, alinéa 2, 20, alinéa 2, 21a, 30, alinéa 3, 35 et 36 à 39, doit prouver que ces
 conditions sont remplies dans le cadre de la procédure d’octroi du permis de
 construire. *
-Art. 63
-Allègements
+Art. 63 Allègements
 1
 Les demandes d’allègements au sens de l’article 17, alinéa 1 doivent être justifiées. Les autorités d’octroi du permis de construire statuent sur les demandes.
-Art. 64
-Dérogations
+Art. 64 Dérogations
 1
 L’Office de l’environnement et de l’énergie statue sur les demandes de dérogations *
 a
@@ -1099,44 +1044,43 @@ d * à l'obligation d'utiliser l'énergie solaire au sens de l'article 31a.
 
 741.111
 
+2
+
 S’agissant des demandes de dérogation au sens de l’article 38 LCEn, l’Office
 de l’environnement et de l’énergie consulte le Service cantonal des monuments
 historiques. *
-2
 
 7 Dispositions transitoires et dispositions finales
-Art. 65
-Modification d’actes législatifs
+Art. 65 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
 2.
 
 Ordonnance du 10 juin 1998 sur l’aide financière du canton aux mesures
-prises et aux indemnités versées dans le cadre de l’aménagement du territoire (ordonnance sur le financement de l’aménagement, OFA): 1)
+prises et aux indemnités versées dans le cadre de l’aménagement du territoire (ordonnance sur le financement de l’aménagement, OFA):8)
 Ordonnance du 25 mai 2011 sur les notions et les méthodes de mesure
-dans le domaine de la construction (ONMC): 2)
+dans le domaine de la construction (ONMC):9)
 
-Art. 66
-Abrogation d’un acte législatif
+Art. 66 Abrogation d’un acte législatif
 1
 L’ordonnance cantonale du 13 janvier 2003 sur l’énergie (OCEn) (RSB
 741.111) est abrogée.
-Art. 67
-Entrée en vigueur
+Art. 67 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 T1 Dispositions transitoires de la modification du 16.11.2022 *
-Art. T1-1 * Disposition transitoire relative à l'article T1-3 LCEn
+Art. T1-1 *
+Disposition transitoire relative à l'article T1-3 LCEn
 1
 Lors de la conversion du besoin en énergie pondéré en efficacité énergétique
 globale pondérée, il convient d'appliquer le même pourcentage de réduction.
 
 Berne, le 26 octobre 2011
 
-1)
-2)
+8)
+9)
 
 RSB 706.111
 RSB 721.3
@@ -1923,12 +1867,15 @@ Annexe 7
 
 16.11.2022
 16.11.2022
+11.01.2023
 
 01.01.2023
 01.01.2023
+01.03.2023
 
 Annexe 8
 Annexe 9
+Art. 47 al. 1
 
 modifié
 modifié
@@ -1951,12 +1898,14 @@ Titre et contenu
 modifiés
 abrogé
 abrogé
+abrogé
 
 22-097
 22-097
 22-097
 22-097
 22-097
+23-006
 
 741.111
 
@@ -2456,6 +2405,7 @@ Art. 42 al. 1, p
 Art. 42 al. 1, q
 Art. 42 al. 1, q
 Art. 47 al. 1
+Art. 47 al. 1
 Art. 47 al. 4
 Art. 48 al. 1
 Art. 49 al. 1
@@ -2471,7 +2421,6 @@ Art. 59 al. 2
 Art. 60 al. 1
 Art. 62 al. 1
 Art. 64 al. 1
-Art. 64 al. 1, c
 
 18.05.2016
 16.11.2022
@@ -2501,6 +2450,7 @@ Art. 64 al. 1, c
 18.05.2016
 16.11.2022
 18.05.2016
+11.01.2023
 16.11.2022
 17.02.2021
 16.11.2022
@@ -2516,7 +2466,6 @@ Art. 64 al. 1, c
 17.02.2021
 16.11.2022
 17.02.2021
-16.11.2022
 
 Entrée en vigueur
 01.09.2016
@@ -2547,6 +2496,7 @@ Entrée en vigueur
 01.09.2016
 01.01.2023
 01.09.2016
+01.03.2023
 01.01.2023
 01.04.2021
 01.01.2023
@@ -2562,7 +2512,6 @@ Entrée en vigueur
 01.04.2021
 01.01.2023
 01.04.2021
-01.01.2023
 
 Modification
 
@@ -2596,6 +2545,7 @@ introduit
 introduit
 modifié
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -2607,7 +2557,6 @@ abrogé
 abrogé
 abrogé
 abrogé
-modifié
 modifié
 modifié
 modifié
@@ -2641,6 +2590,7 @@ modifié
 16-037
 22-097
 16-037
+23-006
 22-097
 21-016
 22-097
@@ -2656,7 +2606,6 @@ modifié
 21-016
 22-097
 21-016
-22-097
 
 31
 
@@ -2666,6 +2615,7 @@ Elément
 
 Décision
 
+Art. 64 al. 1, c
 Art. 64 al. 1, d
 Art. 64 al. 2
 Titre T1
@@ -2677,6 +2627,7 @@ Annexe 3
 Annexe 4
 
 16.11.2022
+16.11.2022
 17.02.2021
 16.11.2022
 16.11.2022
@@ -2687,6 +2638,7 @@ Annexe 4
 16.11.2022
 
 Entrée en vigueur
+01.01.2023
 01.01.2023
 01.04.2021
 01.01.2023
@@ -2737,6 +2689,7 @@ Modification
 
 Référence ROB
 
+modifié
 introduit
 modifié
 introduit
@@ -2759,6 +2712,7 @@ abrogé
 introduit
 abrogé
 
+22-097
 22-097
 21-016
 22-097

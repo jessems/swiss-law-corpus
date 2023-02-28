@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225309/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/253557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 741.111
 
 Kantonale Energieverordnung (KEnV)
-vom 26.10.2011 (Stand 01.01.2023)
+vom 26.10.2011 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 60 Absatz 2 des eidgenössischen Energiegesetzes vom 30.
@@ -26,8 +26,7 @@ auf Antrag der Bau-, Verkehrs- und Energiedirektion, *
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Begriffe
+Art. 1 Begriffe
 1
 Als Gebäude oder Baute gelten im Erdboden eingelassene oder darauf stehende, künstlich geschaffene, auf Dauer angelegte bauliche Einrichtungen, die
 einen Raum zum Schutz von Menschen, Tieren oder Sachen gegen äussere,
@@ -38,13 +37,15 @@ sofern sie nach der Baugesetzgebung eine Baubewilligung benötigen.
 
 Als Neubauten gelten neue Gebäude sowie Anbauten, Aufstockungen und
 neubauartige Umbauten, wie Auskernungen und dergleichen.
-Als Umbau gilt jede bauliche Veränderung von Gebäuden oder Gebäudeteilen, wenn dadurch die Energienutzung beeinflusst wird.
 3
 
+Als Umbau gilt jede bauliche Veränderung von Gebäuden oder Gebäudeteilen, wenn dadurch die Energienutzung beeinflusst wird.
 4
 
 Als Umnutzung gilt jede Änderung der Standardnutzung gemäss SIA-Norm
-380/1 «Heizwärmebedarf», Ausgabe 2016 3), die eine Änderung der Temperaturdifferenz in der thermischen Gebäudehülle bewirkt. *
+380/1 «Heizwärmebedarf», Ausgabe 20163), die eine Änderung der Temperaturdifferenz in der thermischen Gebäudehülle bewirkt. *
+
+1)
 
 SR 730.0
 BSG 741.1
@@ -52,33 +53,31 @@ BSG 741.1
 SN 520 380/1
 * Änderungstabellen am Schluss des Erlasses
 11-126
-1)
 2)
 
 741.111
 
 2
 
+5
+
 Als gebäudetechnische Anlagen gelten alle Anlagen, die in und um Gebäude
 Wärme, Kälte, Warmwasser, Elektrizität und Raumluft aufbereiten, steuern
 oder verteilen. Zu den gebäudetechnischen Anlagen zählt auch die Schwimmbadtechnik. *
-5
-
 6
 
 Als Freiluftbäder gelten Wasserbecken ausserhalb von geschlossenen Räumen mit einem Inhalt von mehr als acht Kubikmetern.
-Als Beleuchtungen gelten mobile oder stationäre Anlagen wie Raumbeleuchtungen, Strassenbeleuchtungen, Leuchtreklamen, Schaufensterbeleuchtungen,
-Objektbeleuchtungen oder Beleuchtungen von Freizeitanlagen und Sportplätzen. *
 7
 
+Als Beleuchtungen gelten mobile oder stationäre Anlagen wie Raumbeleuchtungen, Strassenbeleuchtungen, Leuchtreklamen, Schaufensterbeleuchtungen,
+Objektbeleuchtungen oder Beleuchtungen von Freizeitanlagen und Sportplätzen. *
 8
 
 Als Wohnbauten gelten die ersten beiden Gebäudekategorien nach der SIANorm 380/1, «Heizwärmebedarf», Ausgabe 2016, Anhang A. *
-Im Übrigen gelten die Begriffsdefinitionen der SIA-Norm 380/1 «Heizwärmebedarf», Ausgabe 2016. *
 9
 
-Art. 2
-Stand der Technik
+Im Übrigen gelten die Begriffsdefinitionen der SIA-Norm 380/1 «Heizwärmebedarf», Ausgabe 2016. *
+Art. 2 Stand der Technik
 1
 Die Massnahmen nach dieser Verordnung sind nach dem Stand der Technik
 zu planen und auszuführen.
@@ -91,9 +90,7 @@ Konferenz Kantonaler Energiedirektoren und der Konferenz Kantonaler Energiefachs
 
 2 Energieplanung
 2.1 Kommunale und regionale Richtpläne Energie
-Art. 3
-
-Kommunaler Richtplan Energie
+Art. 3 Kommunaler Richtplan Energie
 1. Inhalt
 1
 Im kommunalen Richtplan Energie sind
@@ -109,17 +106,17 @@ die vorhandenen lokalen Nutzungspotenziale erneuerbarer Energien aufzuzeigen.
 
 741.111
 
-Der kommunale Richtplan Energie trifft für das ganze Gemeindegebiet räumlich differenzierte Festlegungen und bestimmt den zeitlichen Rahmen für ihre
-Umsetzung.
 2
 
+Der kommunale Richtplan Energie trifft für das ganze Gemeindegebiet räumlich differenzierte Festlegungen und bestimmt den zeitlichen Rahmen für ihre
+Umsetzung.
 3
 
 Der kommunale Richtplan Energie
 
 a * definiert Ziele und Grundsätze für die kommunale Energieversorgung in
 Abstimmung mit der räumlichen Entwicklung, unter Berücksichtigung der
-Klimaziele gemäss Artikel 31a der Kantonsverfassung (KV) 1), der Ziele
+Klimaziele gemäss Artikel 31a der Kantonsverfassung (KV) 4), der Ziele
 des KEnG, der Energiestrategie und der übergeordneten Energie- und
 Raumplanung,
 b * formuliert klima- und energierelevante Grundsätze für die Siedlungsentwicklung,
@@ -137,8 +134,7 @@ Verteilungs- und Nutzungssysteme fest und
 g
 legt prioritäre Standorte für grössere Energieanlagen sowie grosse oder
 wichtige Verteilinfrastrukturen für leitungsgebundene Energieträger fest.
-Art. 4
-2. Priorisierung der Energieträger
+Art. 4 2. Priorisierung der Energieträger
 1
 In prioritären Versorgungsgebieten gemäss Artikel 3 Absatz 3 Buchstabe f
 darf in der Regel nur ein Energieträger festgelegt werden. *
@@ -152,7 +148,7 @@ Es gilt folgende Prioritätenordnung: *
 4.
 5.
 
-1)
+4)
 
 Erste Priorität: Ortsgebundene, hochwertige Abwärme,
 Zweite Priorität: Ortsgebundene, niederwertige Abwärme und Umweltwärme,
@@ -166,12 +162,10 @@ BSG 101.1
 
 4
 
-Art. 5
-Regionaler Richtplan Energie
+Art. 5 Regionaler Richtplan Energie
 1
 Für den regionalen Richtplan Energie nach Artikel 11 KEnG gelten sinngemäss die gleichen inhaltlichen Anforderungen wie für den kommunalen Richtplan Energie.
-Art. 6
-Form
+Art. 6 Form
 1
 Die Richtpläne Energie bestehen aus einer Karte und Massnahmenblättern,
 die durch wechselseitige Verweisungen miteinander verbunden sind.
@@ -179,17 +173,13 @@ die durch wechselseitige Verweisungen miteinander verbunden sind.
 
 Die Darstellung richtet sich nach den Mustern des Amtes für Gemeinden und
 Raumordnung.
-Art. 7
-Verfahren
+Art. 7 Verfahren
 1
 Das Amt für Gemeinden und Raumordnung hört das Amt für Umwelt und
 Energie im Vorprüfungs- und Genehmigungsverfahren an. *
 
 2.2 Kommunale Nutzungspläne *
-Art. 8 *
-
-…
-
+Art. 8 * …
 Art. 8a *
 1
 Als wesentliche Teile im Sinne von Artikel 13 Absatz 1 Buchstabe a KEnG
@@ -209,17 +199,17 @@ e
 der Kamin.
 2
 Zu den wesentlichen Teilen einer zentralen Anlage zur Warmwasseraufbereitung gehören der Wassererwärmer und der Elektroeinsatz.
+3
+
 Keine Anschlusspflicht ist gegeben, wenn die gelieferte Wärme zu mehr als
 25 Prozent fossil erzeugt wird.
-3
 
 5
 
 741.111
 
 3 Leitungsgebundene Energie
-Art. 9
-Kooperation und Subsidiarität im Vollzug
+Art. 9 Kooperation und Subsidiarität im Vollzug
 1
 Der Kanton arbeitet beim Vollzug der Gesetzgebung über die Stromversorgung mit den betroffenen Energieversorgungsunternehmen, den Gemeinden
 und soweit nötig mit den Nachbarkantonen zusammen.
@@ -228,28 +218,24 @@ und soweit nötig mit den Nachbarkantonen zusammen.
 Können sich Netzbetreiber, Endverbraucherinnen, Endverbraucher, Elektrizitätserzeugerinnen und Elektrizitätserzeuger über eine Streitfrage nicht einigen,
 entscheidet das Amt für Umwelt und Energie im Rahmen seiner Zuständigkeit
 über die Streitfrage mit Verfügung. *
-Art. 10
-Verfahren
+Art. 10 Verfahren
 1
 Das Amt für Umwelt und Energie eröffnet seine Verfügung betreffend Bezeichnung und Zuteilung der Netzgebiete und Erteilung von Leistungsaufträgen
 dem Netzbetreiber, dem Netzeigentümer und den betroffenen Gemeinden. *
-Vor der erstmaligen Bezeichnung, Zuteilung und Erteilung eines Leistungsauftrags und bei einer Änderung hört das Amt für Umwelt und Energie alle
-betroffenen Energieversorgungsunternehmen und Gemeinden an. *
 2
 
-Art. 11
-Kataster der Netzgebiete
+Vor der erstmaligen Bezeichnung, Zuteilung und Erteilung eines Leistungsauftrags und bei einer Änderung hört das Amt für Umwelt und Energie alle
+betroffenen Energieversorgungsunternehmen und Gemeinden an. *
+Art. 11 Kataster der Netzgebiete
 1
 Das Amt für Umwelt und Energie führt einen Kataster der Netzgebiete, aus
 dem ersichtlich ist, welchen Netzbetreibern die Gebiete zugeteilt sind und wer
 in diesen Gebieten das Eigentum am Netz hat. Der Kataster ist öffentlich. *
-Art. 12
-Mitteilungspflicht
+Art. 12 Mitteilungspflicht
 1
 Die Netzbetreiber und Netzeigentümer teilen dem Amt für Umwelt und Energie geplante oder absehbare Änderungen der Eigentums- oder Betriebsverhältnisse mit und stellen gegebenenfalls Antrag zur Änderung der Bezeichnung
 und Zuteilung der Netzgebiete. *
-Art. 13
-Duldungspflicht
+Art. 13 Duldungspflicht
 1
 Betreibt der Netzeigentümer sein Netz nicht selber, so hat er die Pflicht, alle
 Massnahmen des Netzbetreibers zu dulden, die der Erfüllung der Grundversorgung, der Versorgungssicherheit und der Leistungsaufträge dienen.
@@ -261,8 +247,7 @@ Massnahmen des Netzbetreibers zu dulden, die der Erfüllung der Grundversorgung,
 4 Energienutzung
 4.1 Minimalanforderungen an die Energienutzung
 4.1.1 Wärmeschutz von Gebäuden
-Art. 14
-Winterlicher Wärmeschutz
+Art. 14 Winterlicher Wärmeschutz
 1
 Der Nachweis eines ausreichenden winterlichen Wärmeschutzes wird mit einem der folgenden, in der SIA-Norm 380/1 «Heizwärmebedarf», Ausgabe
 2016, definierten Verfahren erbracht: *
@@ -280,12 +265,11 @@ sind. Die vom Umbau oder der Umnutzung nicht betroffenen Räume können in
 den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf den
 Grenzwert nicht überschreiten, der in früher erteilten Baubewilligungen direkt
 oder indirekt über Einzelanforderungen verlangt wurde.
-Die Anforderungen an den winterlichen Wärmeschutz für Kühlräume,
-Gewächshäuser und Traglufthallen bleiben vorbehalten.
 3
 
-Art. 15
-Klimadaten
+Die Anforderungen an den winterlichen Wärmeschutz für Kühlräume,
+Gewächshäuser und Traglufthallen bleiben vorbehalten.
+Art. 15 Klimadaten
 1
 Beim Systemnachweis sind für Höhenlagen unter 800 Meter über Meer die
 Daten der Klimastation Bern Liebefeld, für Höhenlagen ab 800 Meter über
@@ -293,8 +277,7 @@ Meer diejenigen der Station Adelboden zu verwenden. *
 2
 
 Bei den Einzelanforderungen muss keine Klimakorrektur vorgenommen werden.
-Art. 16
-Sommerlicher Wärmeschutz
+Art. 16 Sommerlicher Wärmeschutz
 1
 Bei allen Räumen sind die Anforderungen an den Gesamtenergiedurchlassgrad (g-Wert) des Sonnenschutzes nach dem Stand der Technik einzuhalten.
 
@@ -302,13 +285,12 @@ Bei allen Räumen sind die Anforderungen an den Gesamtenergiedurchlassgrad (g-We
 
 741.111
 
+2
+
 Bei gekühlten Räumen oder bei Räumen, bei denen eine Kühlung notwendig
 oder erwünscht ist, sind zusätzlich die Anforderungen an die Steuerung und die
 Windfestigkeit des Sonnenschutzes nach dem Stand der Technik einzuhalten.
-2
-
-Art. 17
-Erleichterungen und Befreiung
+Art. 17 Erleichterungen und Befreiung
 1
 Auf Gesuch hin können Erleichterungen vom winterlichen Wärmeschutz nach
 Artikel 14 gewährt werden bei
@@ -340,19 +322,17 @@ Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen
 wird, dass kein erhöhter Energieverbrauch auftreten wird und die Behaglichkeit gewährleistet ist,
 Fahrnisbauten.
 
-Art. 18
-Beheizte Gewächshäuser und Traglufthallen
+Art. 18 Beheizte Gewächshäuser und Traglufthallen
 1
 Beheizte Gewächshäuser und Traglufthallen sind nach dem Stand der Technik zu dämmen.
-Art. 19
-Kühlräume
+Art. 19 Kühlräume
 1
 Bei Kühlräumen, die unter 8 °C gekühlt werden, darf der mittlere Wärmezufluss durch die umschliessenden Bauteile pro Temperaturzone fünf Watt pro
 Quadratmeter nicht überschreiten.
-Für die Berechnung ist von der Auslegungstemperatur des Kühlraums und
-den folgenden Umgebungstemperaturen auszugehen:
 2
 
+Für die Berechnung ist von der Auslegungstemperatur des Kühlraums und
+den folgenden Umgebungstemperaturen auszugehen:
 a
 b
 
@@ -370,8 +350,7 @@ Für Kühlräume mit weniger als 30 Kubikmeter Nutzvolumen sind die Anforderunge
 3
 
 4.1.2 Gebäudetechnische Anlagen und Beleuchtung *
-Art. 20
-Heizkessel
+Art. 20 Heizkessel
 1
 Mit fossilen Brennstoffen betriebene Heizkessel müssen die Kondensationswärme ausnützen. *
 2
@@ -379,13 +358,14 @@ Mit fossilen Brennstoffen betriebene Heizkessel müssen die Kondensationswärme 
 Ist beim Ersatz eines Heizkessels mit einer Absicherungstemperatur von über
 110 °C die Ausnützung der Kondensationswärme technisch nicht möglich, ist
 dieser von der Anforderung nach Absatz 1 befreit. *
-Art. 20a * Ersatz von Wärmeerzeugern
+Art. 20a *
+Ersatz von Wärmeerzeugern
 1
 Beim Ersatz eines Wärmeerzeugers zur Gebäudebeheizung nach Artikel 40a
 Absatz 3 KEnG sind alle Gebäude, die zum Wohnen, als Verwaltung, als Schule, zum Verkauf oder als Restaurant nach der SIA-Norm 380/1 «Heizwärmebedarf», Ausgabe 2016, genutzt werden, betroffen.
-Als Ersatz eines Wärmeerzeugers gilt, wenn entweder der Kessel, der Brenner, der Kamin oder der Öltank ersetzt werden.
 2
 
+Als Ersatz eines Wärmeerzeugers gilt, wenn entweder der Kessel, der Brenner, der Kamin oder der Öltank ersetzt werden.
 3
 
 Die Anforderungen nach Artikel 40a Absatz 2 KEnG werden erfüllt
@@ -412,24 +392,22 @@ Für die vertragliche Sicherstellung und Gewährleistung des Gasbezugs während 
 
 741.111
 
-Art. 20b * Fernwärme
+Art. 20b *
+Fernwärme
 1
 Der Fernwärmebetreiber ist verpflichtet, den Anteil fossil erzeugter Wärme
 auszuweisen.
-Art. 21
+Art. 21 Wassererwärmer und Wärmespeicher
 1
 …*
-
-Wassererwärmer und Wärmespeicher
-
 2
 
 Wassererwärmer sind für eine Betriebstemperatur von höchstens 60 °C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder hygienischen Gründen höher sein muss.
+3
+
 Das Warmwasser in neuen Wohnbauten, Schulen, Restaurants, Spitälern,
 Sportbauten, Hallenbädern gemäss der SIA-Norm 380/1, «Heizwärmebedarf»
 und weiteren grossen Warmwasserverbrauchern muss zu mindestens 50 Prozent mit erneuerbarer Energie wie Sonnenenergie (Sonnenkollektoren), Geothermie, Holzenergie, Fernwärme oder mit nicht anders nutzbarer Abwärme erwärmt werden. *
-3
-
 4
 
 Der Neueinbau einer direkt-elektrischen Erwärmung des Warmwassers ist in
@@ -439,7 +417,6 @@ die Raumheizung erwärmt oder vorgewärmt wird oder
 b * das Warmwasser zu mindestens 50 Prozent mit erneuerbarer Energie
 oder nicht anders nutzbarer Abwärme erwärmt wird.
 Art. 21a *
-
 Ersatzpflicht von bestehenden zentralen Elektro-Wassererwärmern
 1
 Von der Ersatzpflicht für zentrale Elektro-Wassererwärmer gemäss Artikel T11 KEnG sind befreit:
@@ -458,8 +435,7 @@ Art. 22–26 *
 
 10
 
-Art. 27
-Kühlen, Be- und Entfeuchten
+Art. 27 Kühlen, Be- und Entfeuchten
 1
 Anlagen zur Kühlung, Befeuchtung oder Entfeuchtung sind in bestehenden
 Bauten zulässig, *
@@ -471,21 +447,21 @@ c * eine Photovoltaikanlage zur Eigenstromerzeugung installiert wird, die den
 elektrischen Leistungsbedarf abdeckt.
 2
 …*
-Art. 27a * Leuchtreklamen und Schaufensterbeleuchtungen
+Art. 27a *
+Leuchtreklamen und Schaufensterbeleuchtungen
 1
 Neue und bestehende Leuchtreklamen, Schaufensterbeleuchtungen sowie
 Beleuchtungen von Sehenswürdigkeiten sind mit Einschalt-, Ausschalt- und
 Zeitsteuerungselementen auszurüsten.
-Die Beleuchtungen sind zwischen 22.00 und 06.00 Uhr auszuschalten, sofern
-sie nicht aus betrieblichen oder Sicherheitsgründen erforderlich sind.
 2
 
-Art. 28
-Grenzwerte für den Elektrizitätsbedarf von Beleuchtungen *
+Die Beleuchtungen sind zwischen 22.00 und 06.00 Uhr auszuschalten, sofern
+sie nicht aus betrieblichen oder Sicherheitsgründen erforderlich sind.
+Art. 28 Grenzwerte für den Elektrizitätsbedarf von Beleuchtungen *
 1
 Für neue Gebäude, Umbauten und Umnutzungen mit einer Energiebezugsfläche von mehr als 1000 Quadratmetern muss die Einhaltung der Grenzwerte für
 den jährlichen Elektrizitätsbedarf für Beleuchtung (E’Li) nach der SIA-Norm
-387/4 «Elektrizität in Gebäuden-Beleuchtung: Berechnung und Anforderungen», Ausgabe 20171), nachgewiesen werden. Vom Nachweis ausgenommen
+387/4 «Elektrizität in Gebäuden-Beleuchtung: Berechnung und Anforderungen», Ausgabe 20175), nachgewiesen werden. Vom Nachweis ausgenommen
 sind Wohnbauten. *
 2
 
@@ -497,7 +473,7 @@ werden. *
 
 …*
 
-1)
+5)
 
 SN 565 387/4
 
@@ -505,7 +481,8 @@ SN 565 387/4
 
 741.111
 
-Art. 28a * Gebäudeautomation bei Neubauten
+Art. 28a *
+Gebäudeautomation bei Neubauten
 1
 Neubauten der Gebäudekategorien III bis XII nach der SIA-Norm 380/1
 «Heizwärmebedarf», Ausgabe 2016, Anhang A, deren Energiebezugsfläche
@@ -539,7 +516,8 @@ Monat oder Woche und
 Tag; pro Tag müssen die Daten mindestens während und ausserhalb der
 Nutzungszeit erhoben werden.
 
-Art. 28b * Betriebsoptimierung
+Art. 28b *
+Betriebsoptimierung
 1
 Der Betrieb der gebäudetechnischen Anlagen ist innerhalb von drei Jahren
 nach Inbetriebsetzung und danach alle fünf Jahre zu optimieren.
@@ -549,21 +527,21 @@ Die Pflicht zur Betriebsoptimierung gilt für Bauten der Gebäudekategorien III
 bis XII nach der SIA-Norm 380/1 «Heizwärmebedarf», Ausgabe 2016, Anhang
 A, mit einem Elektrizitätsverbrauch von mehr als 200‘000 Kilowattstunden pro
 Jahr. *
+3
+
 Die Betriebsoptimierung umfasst die Überprüfung der Einstell- und Verbrauchswerte der Anlagen für Heizung, Lüftung, Klima, Kälte, Sanitär, Elektro
 und Gebäudeautomation. Gegebenenfalls sind die Anlagen neu einzustellen.
-3
 
 741.111
 
 12
 
+4
+
 Die Durchführung der Betriebsoptimierung ist in einem Bericht festzuhalten.
 Dieser muss die Entwicklung des Energieverbrauchs aufzeigen. Er ist während
 zehn Jahren aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen.
-4
-
-Art. 29
-Zeitweise belegte Gebäude oder Wohneinheiten
+Art. 29 Zeitweise belegte Gebäude oder Wohneinheiten
 1
 Neubauten oder neue Wohneinheiten, die nur zeitweise belegt sein werden,
 wie Ferienwohnungen, sind mit Geräten auszurüsten, mit denen sich die
@@ -573,8 +551,7 @@ Raumtemperatur ausserhalb der Belegzeit automatisch oder mit Fernbedienung (z. B
 Absatz 1 gilt auch bei der Gesamterneuerung des Heizsystems von bestehenden, nur zeitweise belegten Gebäuden oder Wohneinheiten.
 
 4.1.3 Gewichtete Gesamtenergieeffizienz bei Neubauten *
-Art. 30
-Gewichtete Gesamtenergieeffizienz *
+Art. 30 Gewichtete Gesamtenergieeffizienz *
 1
 Für Neubauten gelten für die Deckung der gewichteten Gesamtenergieeffizienz nach Artikel 42 Absatz 1 und 2 KEnG für Heizung, Warmwasser, Lüftung,
 Klimatisierung, Beleuchtung, Geräte und allgemeine Gebäudetechnik die Anforderungen nach Anhang 7. *
@@ -586,18 +563,17 @@ Die Anforderungen müssen mit Massnahmen am Standort erfüllt werden. *
 
 Von den Anforderungen nach Absatz 2 ausgenommen sind Bauten, bei denen der Bezug von erneuerbarer Energie aus einem Zusammenschluss zum
 Eigenverbrauch nachgewiesen und im Grundbuch angemerkt wird. *
-Erweiterungen von bestehenden Gebäuden, die als Neubauten im Sinne von
-Artikel 1 Absatz 2 gelten, sind von den Anforderungen gemäss Absatz 1 befreit, wenn die neu geschaffene Energiebezugsfläche *
 3
 
+Erweiterungen von bestehenden Gebäuden, die als Neubauten im Sinne von
+Artikel 1 Absatz 2 gelten, sind von den Anforderungen gemäss Absatz 1 befreit, wenn die neu geschaffene Energiebezugsfläche *
 a
 b
 
 weniger als 50 Quadratmeter oder
 maximal 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr als 1000 Quadratmeter beträgt.
 
-Art. 31
-Berechnungsregeln *
+Art. 31 Berechnungsregeln *
 1
 Die Berechnung der gewichteten Gesamtenergieeffizienz gemäss Artikel 42
 KEnG richtet sich nach Anhang 7. *
@@ -609,15 +585,16 @@ Elektrizität aus erneuerbarer Eigenstromerzeugung oder aus Wärmekraftkopplungs
 
 741.111
 
-Die Summe der anrechenbaren Eigenenergieerzeugung von erneuerbarer
-Energie an die gewichtete Gesamtenergieeffizienz beträgt: *
 2a
 
+Die Summe der anrechenbaren Eigenenergieerzeugung von erneuerbarer
+Energie an die gewichtete Gesamtenergieeffizienz beträgt: *
 100 Prozent Eigenverbrauch * Gewichtungsfaktor + 40 Prozent Netzeinspeisung * Gewichtungsfaktor.
-Für die Gewichtung der Energieträger gelten die nationalen Gewichtungsfaktoren gemäss Anhang 7. *
 3
 
-Art. 31a * Pflicht zur Nutzung der Sonnenenergie bei Gebäuden
+Für die Gewichtung der Energieträger gelten die nationalen Gewichtungsfaktoren gemäss Anhang 7. *
+Art. 31a *
+Pflicht zur Nutzung der Sonnenenergie bei Gebäuden
 1
 Bei Neubauten mit einer anrechenbaren Gebäudefläche von mehr als 300
 Quadratmetern besteht gemäss Artikel 45a EnG die Pflicht, Sonnenenergie zu
@@ -626,13 +603,10 @@ Photovoltaik- oder Solarthermieanlagen auszurüsten sind.
 2
 
 Von der Pflicht zur Nutzung der Sonnenenergie nach Absatz 1 können Ausnahmen erteilt werden, wenn die Erstellung einer Photovoltaik- oder Solarthermieanlage wirtschaftlich unverhältnismässig ist.
-Art. 32 *
-
-…*
+Art. 32 * … *
 
 4.1.4 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-Art. 33
-Ausrüstungspflicht
+Art. 33 Ausrüstungspflicht
 1
 Heizungsanlagen und Warmwasserversorgungen sind mit Geräten zur Ermittlung des Verbrauchs jeder Nutzeinheit auszurüsten
 a
@@ -644,13 +618,12 @@ bei der Gesamterneuerung des Heizungs- oder Warmwassersystems.
 Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und der
 angrenzenden Nutzeinheit ein Wärmedurchgangskoeffizient (U-Wert) von
 höchstens 0,7 W/m²K zulässig.
+3
+
 Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit den
 Geräten zur Erfassung des Wärmeverbrauchs für Heizung und Warmwasser
 pro Gebäude auszurüsten, wenn mindestens 75 Prozent der Gebäudehülle eines der Gebäude an die Minimalanforderungen angepasst wird.
-3
-
-Art. 34
-Abrechnung
+Art. 34 Abrechnung
 1
 Für die Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Eidgenössische Institut für Metrologie METAS anerkannt ist. *
 
@@ -658,12 +631,11 @@ Für die Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität d
 
 14
 
-Für die Verteilung der Kosten sind die Grundsätze des Abrechnungsmodells
-des Bundesamtes für Energie einzuhalten.
 2
 
-Art. 35
-Befreiung
+Für die Verteilung der Kosten sind die Grundsätze des Abrechnungsmodells
+des Bundesamtes für Energie einzuhalten.
+Art. 35 Befreiung
 1
 Von der Ausrüstungs- und Abrechnungspflicht befreit sind
 a
@@ -673,20 +645,15 @@ Nutzeinheiten sowie
 b * Heizungsanlagen, deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) 20 Watt pro Quadratmeter Energiebezugsfläche nicht übersteigt.
 
 4.1.5 Weitere Befreiungen von den Minimalanforderungen
-Art. 36
-Wärmekraftkopplung
+Art. 36 Wärmekraftkopplung
 1
-Wärmeerzeugungsanlagen, die mit fossiler Energie betrieben werden und
-eine thermische Leistung von weniger als zwei Megawatt aufweisen, müssen
+Wärmeerzeugungsanlagen, die mit fossiler Energie betrieben werden und eine thermische Leistung von weniger als zwei Megawatt aufweisen, müssen
 nicht als Wärmekraftkopplungsanlagen ausgestaltet werden.
-Art. 37
-Wärmenutzung bei Elektrizitätserzeugungsanlagen
+Art. 37 Wärmenutzung bei Elektrizitätserzeugungsanlagen
 1
 Die Erstellung von Elektrizitätserzeugungsanlagen zur Notstromerzeugung
-sowie deren Betrieb für Probeläufe von höchstens 50 Stunden pro Jahr ist
-ohne Nutzung der im Betrieb entstehenden Wärme zulässig.
-Art. 38
-Ortsfeste elektrische Widerstandsheizungen
+sowie deren Betrieb für Probeläufe von höchstens 50 Stunden pro Jahr ist ohne Nutzung der im Betrieb entstehenden Wärme zulässig.
+Art. 38 Ortsfeste elektrische Widerstandsheizungen
 1
 Vom Verbot ortsfester elektrischer Widerstandsheizungen nach Artikel 40 Absatz 2 KEnG befreit sind
 a
@@ -697,10 +664,10 @@ die Notheizungen nach den Absätzen 2 und 3.
 2
 Bei Wärmepumpen dürfen Notheizungen bei Aussentemperaturen unter der
 Auslegetemperatur eingesetzt werden.
-Bei handbeschickten Holzheizungen sind Notheizungen bis zu einer Leistung
-von 50 Prozent des Leistungsbedarfs zulässig.
 3
 
+Bei handbeschickten Holzheizungen sind Notheizungen bis zu einer Leistung
+von 50 Prozent des Leistungsbedarfs zulässig.
 4
 
 Wenn die Hauptheizung nicht den ganzen Leistungsbedarf decken kann, gilt
@@ -710,8 +677,7 @@ eine zusätzliche elektrische Widerstandsheizung nicht als Notheizung.
 
 741.111
 
-Art. 39
-Heizungen im Freien
+Art. 39 Heizungen im Freien
 1
 Mobile Heizungen im Freien sind von den Anforderungen gemäss Artikel 48
 KEnG befreit, wenn deren Betrieb erforderlich ist und keine dem Stand der
@@ -726,15 +692,14 @@ im Interesse des Gastgewerbes.
 Art. 40
 1
 Für Neubauten, die unter Artikel 52 Absatz 3 KEnG fallen, gelten mindestens
-die Anforderungen des Minergie-P-Standards gemäss dem Reglement zur Nutzung des Produkts MINERGIE-P der Marke MINERGIE.1) *
+die Anforderungen des Minergie-P-Standards gemäss dem Reglement zur Nutzung des Produkts MINERGIE-P der Marke MINERGIE.6) *
 2
 
 Für Gesamtrenovationen von bestehenden Gebäuden, die unter Artikel 52
 Absatz 3 KEnG fallen, gelten mindestens die Anforderungen des MinergieStandards gemäss dem Reglement zur Nutzung der Marke MINERGIE. *
 
 4.3 Grossverbraucher
-Art. 41
-Vertragliche Regelung
+Art. 41 Vertragliche Regelung
 1
 Die Wirtschafts-, Energie- und Umweltdirektion kann im Rahmen der vom Regierungsrat vorgegebenen Ziele mit einzelnen oder mit Gruppen von Grossverbrauchern mittel- und langfristige Verbrauchsziele vereinbaren. Sie berücksichtigt dabei die Effizienz des Energieeinsatzes zum Zeitpunkt der Zielfestlegung
 und die absehbare technische und wirtschaftliche Entwicklung der Verbraucher. *
@@ -756,7 +721,7 @@ Vertragsdauer.
 3
 Die Wirtschafts-, Energie- und Umweltdirektion kann den Vertrag durch Verfügung kündigen, wenn die Verbrauchsziele nicht erreicht werden. *
 
-1)
+6)
 
 www.minergie.ch
 
@@ -764,8 +729,7 @@ www.minergie.ch
 
 16
 
-Art. 42
-Befreiung
+Art. 42 Befreiung
 1
 Für die Dauer des Vertrags können die Grossverbraucher von der Einhaltung
 folgender Bestimmungen des KEnG und dieser Verordnung entbunden werden:
@@ -798,19 +762,17 @@ q * Artikel 30 KEnV (Gewichtete Gesamtenergieeffizienz).
 5 Förderung
 5.1 Staatsbeiträge
 5.1.1 Spezialgesetzliche Bestimmungen
-Art. 43
-Staatsbeiträge an die Energieplanung
+Art. 43 Staatsbeiträge an die Energieplanung
 1
 Staatsbeiträge für kommunale und regionale Richtpläne Energie nach Artikel
 57 Absatz 1 und Absatz 2 Buchstabe a KEnG werden nach den Bestimmungen
-der Verordnung vom 10. Juni 1998 über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV)1) gewährt.
-Art. 44
-Staatsbeiträge an Bürgschaftsgenossenschaften
+der Verordnung vom 10. Juni 1998 über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV)7) gewährt.
+Art. 44 Staatsbeiträge an Bürgschaftsgenossenschaften
 1
 Staatsbeiträge an Bürgschaftsgenossenschaften für energietechnische Gebäudeanpassungen nach Artikel 60 KEnG richten sich nach den besonderen
 Bestimmungen des Regierungsrats.
 
-1)
+7)
 
 BSG 706.111
 
@@ -819,48 +781,43 @@ BSG 706.111
 741.111
 
 5.1.2 Allgemeine Bestimmungen
-Art. 45
-Form der Staatsbeiträge
+Art. 45 Form der Staatsbeiträge
 1
 Die Staatsbeiträge werden als nichtrückzahlbare Beiträge (Beiträge à fonds
 perdu) ausgerichtet.
-Art. 46
-Empfängerinnen der Staatsbeiträge
+Art. 46 Empfängerinnen der Staatsbeiträge
 1
 Empfängerinnen und Empfänger von Staatsbeiträgen können Gemeinden,
 Planungsregionen, Regionalkonferenzen, Gemeindeverbindungen, andere juristische Personen oder natürliche Personen sein.
 2
 
 Für Gebäude und Anlagen, die ganz oder mehrheitlich im Eigentum des Bundes oder des Kantons stehen, werden keine Beiträge gewährt.
-Art. 47
-Form und Inhalt der Gesuche
+Art. 47 Form und Inhalt der Gesuche
 1
-Die Gesuche um Staatsbeiträge sind schriftlich oder elektronisch einzureichen. *
+…*
+2
+
 Gesuche um Finanzhilfen nach den Artikeln 56 Absatz 1, 58 und 59 KEnG
 haben alle für die Überprüfung der gesetzlichen, technischen und betrieblichen
 Voraussetzungen erforderlichen Angaben und Unterlagen zu enthalten.
-2
-
 3
 
 Besteht für eine Beitragskategorie ein amtliches Formular, ist dieses für die
 Gesuchseingabe zu verwenden.
+4
+
 Eigentümerinnen und Eigentümer, die Finanzhilfen nach Artikel 58 Absatz 1
 Buchstabe b KEnG beantragen, haben für die Auszahlung des Beitrags den
 GEAK für das bestehende Gebäude einzureichen, soweit der GEAK für diese
 Gebäudekategorie zur Verfügung steht. *
-4
-
-Art. 48
-Zuständigkeit und Termine
+Art. 48 Zuständigkeit und Termine
 1
 Gesuche um Staatsbeiträge sind beim Amt für Umwelt und Energie einzureichen. *
 2
 
 Sie sind vor Baubeginn oder Durchführung der Massnahme einzureichen. Auf
 später eingereichte Gesuche wird nicht eingetreten.
-Art. 49
-Beitragszusicherung
+Art. 49 Beitragszusicherung
 1
 Die für die Bewilligung der Ausgabe zuständige Behörde setzt in der Beitragszusicherung die anrechenbaren Kosten, die beitragsberechtigten Arbeiten und
 den anwendbaren Beitragssatz fest. Es gelten dabei die durch die zuständige
@@ -871,8 +828,7 @@ des Gesuchs. *
 
 18
 
-Art. 50
-Auszahlung
+Art. 50 Auszahlung
 1
 Staatsbeiträge werden nur aufgrund von vollständigen Abrechnungsunterlagen ausbezahlt.
 2
@@ -881,20 +837,16 @@ Finanzhilfen werden im Rahmen der zur Verfügung stehenden finanziellen
 Mittel ausbezahlt.
 
 5.1.3 Information, Weiterbildung und Energieberatungsstellen
-Art. 51
-Information
+Art. 51 Information
 1
 Für Veranstaltungen Dritter zur Sensibilisierung und Motivation der Bevölkerung sowie für produktneutrale Informationen können Finanzhilfen gewährt
 werden.
-Art. 52
-Aus- und Weiterbildung
+Art. 52 Aus- und Weiterbildung
 1
 Veranstaltungen Dritter zur Aus- und Weiterbildung von Berufsfachleuten im
 Energiebereich, wie Fachleuten aus Hochbau und Gebäudetechnik, sowie von
 Baubehörden können mit Finanzhilfen unterstützt werden.
-Art. 53
-
-Energieberatungsstellen
+Art. 53 Energieberatungsstellen
 1. Abgeltungen
 1
 Der Kanton gewährt Abgeltungen für die Energieberatungsstellen, falls diese
@@ -906,8 +858,7 @@ Der Regierungsrat legt periodisch die Höhe der Pauschalbeiträge fest.
 3
 
 Das Amt für Umwelt und Energie kann mit den Planungsregionen und Regionalkonferenzen einen Leistungsvertrag über Abgeltungen und Aufgaben abschliessen. Vorbehalten bleibt die Zustimmung der für die Bewilligung der Ausgabe zuständigen Behörde. *
-Art. 54
-2. Aufgaben und Qualitätsanforderungen
+Art. 54 2. Aufgaben und Qualitätsanforderungen
 1
 Die Energieberatungsstellen beraten Privatpersonen, Unternehmen und
 Gemeinden in allen Energiefragen und unterstützen Bund und Kanton bei Informationskampagnen.
@@ -926,40 +877,36 @@ Personen, die für die Energieberatungsstelle im Auftragsverhältnis beratend t�
 
 741.111
 
+3
+
 Weitere Inhalte werden in den Leistungsvereinbarungen zwischen dem Amt
 für Umwelt und Energie und den Planungsregionen oder Regionalkonferenzen
 festgelegt. *
-3
-
 4
 
 Sie bieten die Beratungen in der Regel kostenlos an. Für Beratungen vor Ort
 kann ein Unkostenbeitrag in Rechnung gestellt werden.
-Art. 55
-3. Qualitätssicherung
+Art. 55 3. Qualitätssicherung
 1
 Die Planungsregionen oder Regionalkonferenzen reichen dem Amt für Umwelt und Energie jährlich die in den Leistungsvereinbarungen bestimmten Unterlagen ein. *
 
 5.1.4 Energienutzung
-Art. 56
-Anrechenbare Kosten
+Art. 56 Anrechenbare Kosten
 1
 Bei Voruntersuchungen zur Errichtung von Energieerzeugungsanlagen oder
 Verteilnetzen für erneuerbare Energien oder Abwärme gelten die Kosten für
 Machbarkeitsstudien als anrechenbar. Aufwendungen der Auftraggeberinnen
 und Auftraggeber selbst sind nicht anrechenbar.
-Finanzhilfen werden nur gewährt, wenn die Energieerzeugungsanlagen oder
-Verteilnetze nicht im Widerspruch zur kommunalen und regionalen Energieplanung stehen.
 2
 
-Art. 57
-Anlagekosten
+Finanzhilfen werden nur gewährt, wenn die Energieerzeugungsanlagen oder
+Verteilnetze nicht im Widerspruch zur kommunalen und regionalen Energieplanung stehen.
+Art. 57 Anlagekosten
 1
 Die Anlagekosten für die Erstellung oder den Ersatz von Anlagen zur Gewinnung, Verteilung und Nutzung von erneuerbaren Energien oder Abwärme und
 für die Erhöhung der Energieeffizienz setzen sich aus den Kosten für Planung,
 Lieferung und Ausführung zusammen.
-Art. 58
-Besonders energieeffiziente Gebäude
+Art. 58 Besonders energieeffiziente Gebäude
 1
 Als besonders energieeffizient im Sinne von Artikel 58 Absatz 2 KEnG gelten:
 a
@@ -973,8 +920,7 @@ Erneuerung hinsichtlich Gebäudehülle und Gesamtenergieeffizienz mindestens zur
 
 20
 
-Art. 59
-Gebäudeanpassung und Information über Finanzhilfen
+Art. 59 Gebäudeanpassung und Information über Finanzhilfen
 1
 Finanzhilfen an Gebäudeanpassungen nach Artikel 59 KEnG werden
 gewährt, wenn eine Verbesserung um mindestens zwei Effizienzklassen des
@@ -985,29 +931,24 @@ Das Amt für Umwelt und Energie erteilt Mieterinnen und Mietern auf schriftliche
 Mietobjekt zugesichert oder ausbezahlt worden sind. *
 
 6 Vollzug
-Art. 60
-Zuständige Stelle
+Art. 60 Zuständige Stelle
 1
 Zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion für den
 Vollzug der Energiegesetzgebung ist das Amt für Umwelt und Energie. *
-Art. 61
-Nachweis der Einhaltung der Minimalanforderungen
+Art. 61 Nachweis der Einhaltung der Minimalanforderungen
 1
 Die Einhaltung der Minimalanforderungen ist im Baubewilligungsverfahren
 nachzuweisen. Besteht für die Nachweispflicht ein amtliches Formular, ist dieses für den Nachweis zu verwenden.
-Art. 62
-Befreiungen
+Art. 62 Befreiungen
 1
 Wer sich bei einem baubewilligungspflichtigen Bauvorhaben auf Befreiungstatbestände nach Artikel 17 Absatz 2, 20 Absatz 2, 21a, 30 Absatz 3, 35 und
 36 bis 39 beruft, hat im Baubewilligungsverfahren nachzuweisen, dass diese
 erfüllt sind. *
-Art. 63
-Erleichterungen
+Art. 63 Erleichterungen
 1
 Gesuche um Erleichterungen nach Artikel 17 Absatz 1 sind zu begründen.
 Die Baubewilligungsbehörde entscheidet über die Gesuche.
-Art. 64
-Ausnahmen
+Art. 64 Ausnahmen
 1
 Das Amt für Umwelt und Energie entscheidet über Ausnahmen *
 a
@@ -1025,36 +966,34 @@ und Energie die kantonale Denkmalpflege an. *
 741.111
 
 7 Übergangs- und Schlussbestimmungen
-Art. 65
-Änderung von Erlassen
+Art. 65 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 2.
 
 Verordnung vom 10. Juni 1998 über die Leistungen des Kantons an
-Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV):1)
-Verordnung vom 25. Mai 2011 über die Begriffe und Messweisen im Bauwesen (BMBV):2)
+Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV):8)
+Verordnung vom 25. Mai 2011 über die Begriffe und Messweisen im Bauwesen (BMBV):9)
 
-Art. 66
-Aufhebung eines Erlasses
+Art. 66 Aufhebung eines Erlasses
 1
 Die kantonale Energieverordnung vom 13. Januar 2003 (BSG 741.111) wird
 aufgehoben.
-Art. 67
-Inkrafttreten
+Art. 67 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 T1 Übergangsbestimmungen der Änderung vom 16.11.2022 *
-Art. T1-1 * Übergangsbestimmung zu Artikel T1-3 KEnG
+Art. T1-1 *
+Übergangsbestimmung zu Artikel T1-3 KEnG
 1
 Für die Umrechnung vom gewichteten Energiebedarf zur gewichteten Gesamtenergieeffizienz ist die gleiche prozentuale Reduktion anzuwenden.
 
 Bern, 26. Oktober 2011
 
-1)
-2)
+8)
+9)
 
 BSG 706.111
 BSG 721.3
@@ -1819,12 +1758,15 @@ Anhang 7
 
 16.11.2022
 16.11.2022
+11.01.2023
 
 01.01.2023
 01.01.2023
+01.03.2023
 
 Anhang 8
 Anhang 9
+Art. 47 Abs. 1
 
 Änderung
 aufgehoben
@@ -1845,6 +1787,7 @@ Name und Inhalt
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 22-097
@@ -1863,6 +1806,7 @@ BAG-Fundstelle
 22-097
 22-097
 22-097
+23-006
 
 741.111
 
@@ -2354,6 +2298,7 @@ Art. 42 Abs. 1, p
 Art. 42 Abs. 1, q
 Art. 42 Abs. 1, q
 Art. 47 Abs. 1
+Art. 47 Abs. 1
 Art. 47 Abs. 4
 Art. 48 Abs. 1
 Art. 49 Abs. 1
@@ -2372,7 +2317,6 @@ Art. 64 Abs. 1
 Art. 64 Abs. 1, c
 Art. 64 Abs. 1, d
 Art. 64 Abs. 2
-Titel T1
 
 28
 Beschluss
@@ -2402,6 +2346,7 @@ Beschluss
 18.05.2016
 16.11.2022
 18.05.2016
+11.01.2023
 16.11.2022
 17.02.2021
 16.11.2022
@@ -2420,7 +2365,6 @@ Beschluss
 16.11.2022
 16.11.2022
 17.02.2021
-16.11.2022
 
 Inkrafttreten
 01.09.2016
@@ -2449,6 +2393,7 @@ Inkrafttreten
 01.09.2016
 01.01.2023
 01.09.2016
+01.03.2023
 01.01.2023
 01.04.2021
 01.01.2023
@@ -2467,7 +2412,6 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.04.2021
-01.01.2023
 
 Änderung
 geändert
@@ -2496,6 +2440,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -2514,7 +2459,6 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 BAG-Fundstelle
 16-037
@@ -2543,6 +2487,7 @@ BAG-Fundstelle
 16-037
 22-097
 16-037
+23-006
 22-097
 21-016
 22-097
@@ -2561,13 +2506,13 @@ BAG-Fundstelle
 22-097
 22-097
 21-016
-22-097
 
 29
 
 741.111
 
 Element
+Titel T1
 Art. T1-1
 Anhang 1
 Anhang 2
@@ -2577,6 +2522,7 @@ Anhang 4
 
 Beschluss
 16.11.2022
+16.11.2022
 18.05.2016
 18.05.2016
 18.05.2016
@@ -2584,6 +2530,7 @@ Beschluss
 16.11.2022
 
 Inkrafttreten
+01.01.2023
 01.01.2023
 01.09.2016
 01.09.2016
@@ -2629,6 +2576,7 @@ Anhang 9
 
 Änderung
 eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2648,6 +2596,7 @@ eingefügt
 aufgehoben
 
 BAG-Fundstelle
+22-097
 22-097
 16-037
 16-037
