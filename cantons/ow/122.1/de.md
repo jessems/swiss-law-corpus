@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "122.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/122.1/versions/1647/show_as_json"
+version: "2023-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/122.1/versions/1781/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Ausübung der politischen Rechte \*
 
 (Abstimmungsgesetz, AG)
 
-vom 17.02.1974 (Stand 01.01.2018)
+vom 17.02.1974 (Stand 01.03.2023)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -627,7 +627,7 @@ als Gesetz:
 
 <sup>5</sup> Hat eine stimmberechtigte Person mehrmals unterschrieben, so wird nur eine Unterschrift bescheinigt.
 
-<sup>6</sup> Die Unterschriftenlisten sind vertraulich zu behandeln.
+<sup>6</sup> Die Unterschriftenlisten sind vertraulich zu behandeln und unterliegen nicht dem Gesetz über das Öffentlichkeitsprinzip. \*
 
 ###### Art. 53h \* Zustandekommen, Gültigkeit a. im Kanton
 
@@ -761,7 +761,8 @@ geändert durch:
 - Nachtrag vom 3. Dezember 2009, von der Bundeskanzlei genehmigt am 13. Januar 2010, in Kraft seit 1. Februar 2010 (OGS 2009, 53),
 - Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
 - Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6),
-- Nachtrag vom 30. Juni 2017, Botschaft und Vorlage des Regierungsrats vom 4. April 2017, Kantonsratssitzungen vom 31. Mai und 30. Juni 2017 (22.17.02), von der Bundeskanzlei genehmigt am 15. August 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 42 und 56)
+- Nachtrag vom 30. Juni 2017, Botschaft und Vorlage des Regierungsrats vom 4. April 2017, Kantonsratssitzungen vom 31. Mai und 30. Juni 2017 (22.17.02), von der Bundeskanzlei genehmigt am 15. August 2017, in Kraft seit 1. Januar 2018 (OGS 2017, 42 und 56),
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
 OGS 1976, 4
 
@@ -987,6 +988,7 @@ OGS 1976, 4
 | 30.06.2017 | 01.01.2018 | Art. 54a Abs. 1, c. | eingefügt | OGS 2017, 42 |
 | 30.06.2017 | 01.01.2018 | Art. 54a Abs. 2 | eingefügt | OGS 2017, 42 |
 | 30.06.2017 | 01.01.2018 | Art. 54a Abs. 3 | eingefügt | OGS 2017, 42 |
+| 01.12.2022 | 01.03.2023 | Art. 53g Abs. 6 | geändert | OGS 2022, 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1183,6 +1185,7 @@ OGS 1976, 4
 | Art. 53f | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
 | Art. 53g | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
 | Art. 53g Abs. 1 | 15.03.2001 | 01.05.2001 | geändert | OGS 2001, 20 |
+| Art. 53g Abs. 6 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 53h | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
 | Art. 53h Abs. 1 | 23.10.2003 | 01.01.2004 | geändert | OGS 2003, 37 |
 | Art. 53i | 22.04.1999 | 01.06.1999 | eingefügt | OGS 1999, 75 |
