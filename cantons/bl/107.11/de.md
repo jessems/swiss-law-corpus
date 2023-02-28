@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "107.11"
 title: "Kantonale Statistikverordnung"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/221944/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/248483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3799"
 format: "pdf"
 ---
@@ -14,24 +14,19 @@ format: "pdf"
 107.11
 
 Kantonale Statistikverordnung
-Vom 17. Juni 2008 (Stand 1. Juni 2022)
+Vom 17. Juni 2008 (Stand 1. März 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841),
+17. Mai 19841) und das kantonale Statistikgesetz vom 21. Februar 20082), *
 beschliesst:
 § 1
 Vollzug
 1
-Diese
-Verordnung
-regelt
-den
-Vollzug
-des
-Kantonalen Statistikgesetzes vom 21. Februar 20082) (kurz: Gesetz).
+Diese Verordnung regelt den Vollzug des kantonalen Statistikgesetzes vom
+21. Februar 20083) (kurz: Gesetz).
 2
-Das Statistische Amt (kurz: Amt) ist zuständig für den Vollzug des Kantonalen
-Statistikgesetzes sowie dieser Verordnung.
+Das Amt für Daten und Statistik (kurz: Amt) ist zuständig für den Vollzug des
+kantonalen Statistikgesetzes sowie dieser Verordnung.
 3
 Das Amt:
 a.
@@ -52,8 +47,9 @@ Sie werden transparent dargestellt und insbesondere mit Angaben zum Geltungsbere
 Statistikregister
 1
 Das Amt führt als Statistikregister gemäss § 6 des Gesetzes das Bodenpreisregister. *
-1) GS 29.276, SGS 100
-2) GS 36.685, SGS 107
+1) SGS 100
+2) SGS 107
+3) SGS 107
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -73,6 +69,7 @@ c. * Bodenpreisstatistik;
 d. * Energiestatistik;
 e. * …
 f. * …
+g. * * Statistik der Checks in der Volksschule.
 2
 Es führt die folgenden vom Bund angeordneten Statistiktätigkeiten durch und
 erweitert sie mit kantonalen Statistischen Erhebungen: *
@@ -90,9 +87,7 @@ a.
 Krankenhausstatistik;
 b.
 Medizinische Statistik;
-*
-c.
-Statistik der sozialmedizinischen Institutionen;
+c. * Statistik der sozialmedizinischen Institutionen;
 d. * Spitexstatistik;
 e. * Sozialhilfestatistik;
 f. * Statistik der Bildungsabschlüsse.
@@ -109,7 +104,6 @@ Die Verbreitung von Statistikergebnissen erfolgt durch periodische Veröffentlic
 Dienstleistungen für Dritte
 1
 Das Amt kann für Dritte statistische Auswertungs-, Analyse- und Beratungstätigkeiten ausführen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0691
@@ -120,7 +114,7 @@ GS 36.0691
 
 Der Arbeitsaufwand für statistische Auswertungs-, Analyse-, und Beratungstätigkeiten ist bis zu 1 Stunde kostenlos. *
 3
-Für jede weitere Stunde wird eine Aufwandsentschädigung von CHF 150 in
+Für jede weitere Stunde wird eine Aufwandsentschädigung von CHF 150.– in
 Rechnung gestellt. *
 4
 Das Amt teilt dem oder der Dritten mit, wenn der Arbeitsaufwand voraussichtlich mehr als 1 Stunde betragen wird, und nennt die ungefähren Kosten. *
@@ -132,19 +126,19 @@ gewähren oder von der Erhebung einer Gebühr absehen. *
 § 7
 Änderung der Dienstordnung der Finanz- und Kirchendirektion
 1
-Die Dienstordnung vom 21. Dezember 19993) der Finanz- und Kirchendirektion wird wie folgt geändert: ... 4)
+Die Dienstordnung der Finanz- und Kirchendirektion vom 21. Dezember 1999
+wird wie folgt geändert: ...4)
 § 8
 Aufhebung der Dienstordnung des Statistischen Amtes
 1
-Die Dienstordnung vom 12. Oktober 1999 5) des Statistischen Amtes wird aufgehoben.
+Die Dienstordnung des Statistischen Amtes vom 12. Oktober 19995) wird aufgehoben.
 § 9
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. September 2008 in Kraft.
 
-3) GS 33.996, SGS 142.11
 4) GS 36.693
-5) GS 33.787, SGS 142.12
+5) GS 33.787
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -154,8 +148,8 @@ GS 36.0691
 
 4
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -179,7 +173,7 @@ GS 36.0691
 
 01.02.2017
 
-§ 1 Abs. 3, lit. c.
+§ 1 Abs. 3, Bst. c.
 
 geändert
 
@@ -209,7 +203,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 1, lit. a.
+§ 4 Abs. 1, Bst. a.
 
 geändert
 
@@ -219,7 +213,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 1, lit. b.
+§ 4 Abs. 1, Bst. b.
 
 geändert
 
@@ -229,7 +223,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 1, lit. c.
+§ 4 Abs. 1, Bst. c.
 
 geändert
 
@@ -239,7 +233,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 1, lit. d.
+§ 4 Abs. 1, Bst. d.
 
 geändert
 
@@ -249,7 +243,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 1, lit. e.
+§ 4 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -259,7 +253,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 1, lit. f.
+§ 4 Abs. 1, Bst. f.
 
 aufgehoben
 
@@ -279,7 +273,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 2, lit. a.
+§ 4 Abs. 2, Bst. a.
 
 geändert
 
@@ -289,7 +283,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 2, lit. b.
+§ 4 Abs. 2, Bst. b.
 
 geändert
 
@@ -299,7 +293,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 2, lit. c.
+§ 4 Abs. 2, Bst. c.
 
 geändert
 
@@ -309,7 +303,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 2, lit. d.
+§ 4 Abs. 2, Bst. d.
 
 geändert
 
@@ -319,7 +313,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 2, lit. e.
+§ 4 Abs. 2, Bst. e.
 
 geändert
 
@@ -329,7 +323,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 2, lit. f.
+§ 4 Abs. 2, Bst. f.
 
 geändert
 
@@ -339,7 +333,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 2, lit. g.
+§ 4 Abs. 2, Bst. g.
 
 geändert
 
@@ -349,7 +343,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 2, lit. h.
+§ 4 Abs. 2, Bst. h.
 
 eingefügt
 
@@ -369,7 +363,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 3, lit. c.
+§ 4 Abs. 3, Bst. c.
 
 geändert
 
@@ -379,7 +373,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 3, lit. d.
+§ 4 Abs. 3, Bst. d.
 
 eingefügt
 
@@ -389,7 +383,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 3, lit. e.
+§ 4 Abs. 3, Bst. e.
 
 eingefügt
 
@@ -399,7 +393,7 @@ GS 2017.006
 
 01.02.2017
 
-§ 4 Abs. 3, lit. f.
+§ 4 Abs. 3, Bst. f.
 
 eingefügt
 
@@ -494,6 +488,36 @@ Anhang 1
 Inhalt geändert
 
 GS 2022.051
+
+07.02.2023
+
+01.03.2023
+
+Ingress
+
+geändert
+
+GS 2023.012
+
+07.02.2023
+
+01.03.2023
+
+§ 4 Abs. 1, Bst. g. *
+
+eingefügt
+
+GS 2023.012
+
+07.02.2023
+
+01.03.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.012
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -506,7 +530,7 @@ GS 36.0691
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -524,7 +548,17 @@ Erstfassung
 
 GS 36.0691
 
-§ 1 Abs. 3, lit. c.
+Ingress
+
+07.02.2023
+
+01.03.2023
+
+geändert
+
+GS 2023.012
+
+§ 1 Abs. 3, Bst. c.
 
 17.01.2017
 
@@ -554,7 +588,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 1, lit. a.
+§ 4 Abs. 1, Bst. a.
 
 17.01.2017
 
@@ -564,7 +598,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 1, lit. b.
+§ 4 Abs. 1, Bst. b.
 
 17.01.2017
 
@@ -574,7 +608,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 1, lit. c.
+§ 4 Abs. 1, Bst. c.
 
 17.01.2017
 
@@ -584,7 +618,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 1, lit. d.
+§ 4 Abs. 1, Bst. d.
 
 17.01.2017
 
@@ -594,7 +628,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 1, lit. e.
+§ 4 Abs. 1, Bst. e.
 
 17.01.2017
 
@@ -604,7 +638,7 @@ aufgehoben
 
 GS 2017.006
 
-§ 4 Abs. 1, lit. f.
+§ 4 Abs. 1, Bst. f.
 
 17.01.2017
 
@@ -613,6 +647,16 @@ GS 2017.006
 aufgehoben
 
 GS 2017.006
+
+§ 4 Abs. 1, Bst. g. *
+
+07.02.2023
+
+01.03.2023
+
+eingefügt
+
+GS 2023.012
 
 § 4 Abs. 2
 
@@ -624,7 +668,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 2, lit. a.
+§ 4 Abs. 2, Bst. a.
 
 17.01.2017
 
@@ -634,7 +678,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 2, lit. b.
+§ 4 Abs. 2, Bst. b.
 
 17.01.2017
 
@@ -644,7 +688,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 2, lit. c.
+§ 4 Abs. 2, Bst. c.
 
 17.01.2017
 
@@ -654,7 +698,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 2, lit. d.
+§ 4 Abs. 2, Bst. d.
 
 17.01.2017
 
@@ -664,7 +708,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 2, lit. e.
+§ 4 Abs. 2, Bst. e.
 
 17.01.2017
 
@@ -674,7 +718,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 2, lit. f.
+§ 4 Abs. 2, Bst. f.
 
 17.01.2017
 
@@ -684,7 +728,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 2, lit. g.
+§ 4 Abs. 2, Bst. g.
 
 17.01.2017
 
@@ -694,7 +738,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 2, lit. h.
+§ 4 Abs. 2, Bst. h.
 
 17.01.2017
 
@@ -714,7 +758,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 3, lit. c.
+§ 4 Abs. 3, Bst. c.
 
 17.01.2017
 
@@ -724,7 +768,7 @@ geändert
 
 GS 2017.006
 
-§ 4 Abs. 3, lit. d.
+§ 4 Abs. 3, Bst. d.
 
 17.01.2017
 
@@ -734,7 +778,7 @@ eingefügt
 
 GS 2017.006
 
-§ 4 Abs. 3, lit. e.
+§ 4 Abs. 3, Bst. e.
 
 17.01.2017
 
@@ -744,7 +788,7 @@ eingefügt
 
 GS 2017.006
 
-§ 4 Abs. 3, lit. f.
+§ 4 Abs. 3, Bst. f.
 
 17.01.2017
 
@@ -843,6 +887,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2022.051
+
+Anhang 1
+
+07.02.2023
+
+01.03.2023
+
+Inhalt geändert
+
+GS 2023.012
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -859,7 +913,7 @@ Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
 Periodizität:
-Referenz Kanton
+Referenz Kanton:
 
 Staatssteuern: Anzahl Steuerpflichtige (natürliche und juristische
 Personen), deren Steuerfaktoren (Einkommen und Vermögen
@@ -883,7 +937,7 @@ Referenzperiode:
 Kalenderjahr
 Periodizität:
 Jährlich
-Referenz Kanton
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 1 Bst. b
 c. Bodenpreisstatistik
 Erhebungsgegenstand:
@@ -892,7 +946,7 @@ Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
 Periodizität:
-Referenz Kanton
+Referenz Kanton:
 d. Energiestatistik
 Erhebungsgegenstand:
 Art der Erhebung:
@@ -900,7 +954,7 @@ Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
 Periodizität:
-Referenz Kanton
+Referenz Kanton:
 
 Freihandkauf: Fläche und Preis von bebauten und unbebauten
 Grundstücken sowie ausgewählte Merkmale zum Erwerber und
@@ -920,10 +974,24 @@ Kalenderjahr
 2-jährlich
 SGS 490: § 3 Abs. 2 Bst. c; SGS 107.11: § 4 Abs. 1 Bst. d
 
-1/5
+1/6
 
 SGS 107.11 – Anhang 1
 
+g. Statistik der Checks in der Volksschule
+Teilnehmende Personen und Ergebnisse der kantonalen LeisErhebungsgegentungstests (Checks)
+stand:
+Art der Erhebung:
+Vollerhebung
+Datenbeschaffung bei: Institut für Bildungsevaluation der Universität Zürich
+Auskunftspflicht:
+Ja
+Referenzperiode:
+Kalenderjahr
+Periodizität:
+Jährlich
+Referenz Kanton:
+SGS 107.11: § 4 Abs. 1 Bst. g
 2. Vom Bund angeordnete Statistiktätigkeiten, erweitert um kantonale Statistische Erhebungen (§ 4 Abs. 2)
 a. Staatsfinanzstatistik
 Erhebungsgegenstand:
@@ -932,8 +1000,8 @@ Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
 Periodizität:
-Referenz Kanton
-Referenz Bund
+Referenz Kanton:
+Referenz Bund:
 
 Staatsrechnung und Staatsbudget
 Vollerhebung, funktionale Verschlüsselung
@@ -956,9 +1024,9 @@ Referenzperiode:
 Kalenderjahr
 Periodizität:
 Jährlich
-Referenz Kanton
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. b
-Referenz Bund
+Referenz Bund:
 SR 431.012.1: Anhang 137
 c. Bevölkerungsstatistik
 Erhebungsgegenstand:
@@ -967,13 +1035,13 @@ Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
 Periodizität:
-Referenz Kanton
-Referenz Bund
+Referenz Kanton:
+Referenz Bund:
 
 Bevölkerungsbestand sowie Bevölkerungsbewegungen nach
 ausgewählten Merkmalen
 Registererhebung: Kantonales Personenregister arbo
-Statistisches Amt, Fachstelle Register, Kanton Basel-Landschaft
+Amt für Daten und Statistik, Fachstelle Register, Kanton BaselLandschaft
 Ja
 Stichtag
 Quartalsweise
@@ -988,40 +1056,38 @@ Merkmalen
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Bildungsinstitutionen
-Auskunftspflicht:
-Ja
-Referenzperiode:
-Stichtag 1. November
-Periodizität:
-Jährlich
-Referenz Kanton
-SGS 107.11: § 4 Abs. 2 Bst. d
-Referenz Bund
-SR 431.012.1: Anhang 69
-e. Statistik des Schulpersonals
-ErhebungsgegenSchulpersonal nach ausgewählten Merkmalen der Bildungsinstistand:
-tutionen aller Bildungsstufen vom Kindergarten bis zur Tertiärstufe (ohne Hochschulen)
-
-2/5
+2/6
 
 SGS 107.11 – Anhang 1
 
-Art der Erhebung:
-Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
 Periodizität:
-Referenz Kanton
-Referenz Bund
+Referenz Kanton:
+Referenz Bund:
 
-Vollerhebung (Kantonale und kommunale Schulen: Registererhebung, Kantonales Personalamt)
-Bildungsinstitutionen; Personalamt, Kanton Basel-Landschaft
 Ja
 Stichtag 1. November
 Jährlich
-SGS 107.11: § 4 Abs. 2 Bst. e
-SR 431.012.1: Anhang 71
+SGS 107.11: § 4 Abs. 2 Bst. d
+SR 431.012.1: Anhang 69
 
+e. Statistik des Schulpersonals
+ErhebungsgegenSchulpersonal nach ausgewählten Merkmalen der Bildungsinstistand:
+tutionen aller Bildungsstufen vom Kindergarten bis zur Tertiärstufe (ohne Hochschulen)
+Art der Erhebung:
+Vollerhebung (Kantonale und kommunale Schulen: Registererhebung, Kantonales Personalamt)
+Datenbeschaffung bei: Bildungsinstitutionen; Personalamt, Kanton Basel-Landschaft
+Auskunftspflicht:
+Ja
+Referenzperiode:
+Stichtag 1. November
+Periodizität:
+Jährlich
+Referenz Kanton:
+SGS 107.11: § 4 Abs. 2 Bst. e
+Referenz Bund:
+SR 431.012.1: Anhang 71
 f. Gebäude- und Wohnungsstatistik
 ErhebungsgegenGebäude und Wohnungen nach ausgewählten Merkmalen
 stand:
@@ -1034,9 +1100,9 @@ Referenzperiode:
 Stichtag
 Periodizität:
 Jährlich
-Referenz Kanton
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. f
-Referenz Bund
+Referenz Bund:
 SR 431.012.1: Anhang 100
 g. Bau- und Wohnbaustatistik
 ErhebungsgegenAnzahl, Kosten und Merkmale der geplanten, der im Bau befindlistand:
@@ -1051,9 +1117,9 @@ Referenzperiode:
 Stichtag
 Periodizität:
 Quartalsweise
-Referenz Kanton
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. g
-Referenz Bund
+Referenz Bund:
 SR 431.012.1: Anhang 41
 h. Statistik der leerstehenden Wohnungen und Geschäftslokale
 ErhebungsgegenAnzahl und Merkmale leerstehender Wohnungen und Einfamilistand:
@@ -1067,30 +1133,33 @@ Referenzperiode:
 Stichtag 1. Juni
 Periodizität:
 Jährlich
-Referenz Kanton
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 2 Bst. h
-Referenz Bund
+Referenz Bund:
 SR 431.012.1: Anhang 43
+3/6
+
+SGS 107.11 – Anhang 1
+
+4/6
+
+SGS 107.11 – Anhang 1
+
 3. Vom Bund angeordnete Statistiktätigkeiten (§ 4 Abs. 3)
 a. Krankenhausstatistik
 Erhebungsgegenstand:
 Art der Erhebung:
 Datenbeschaffung bei:
+Auskunftspflicht:
+Referenzperiode:
+Periodizität:
+Referenz Kanton:
+Referenz Bund:
 
 Betriebe nach Rechtsform, Art der Tätigkeit, Einrichtung und Ausstattung, Betten, Pflegetage und Austritte, Anzahl und Struktur
 der Beschäftigten, Finanzbuchhaltung, Kostenrechnung
 Vollerhebung
 Krankenhäuser und Geburtshäuser
-3/5
-
-SGS 107.11 – Anhang 1
-
-Auskunftspflicht:
-Referenzperiode:
-Periodizität:
-Referenz Kanton
-Referenz Bund
-
 Ja
 Kalenderjahr
 Jährlich
@@ -1111,9 +1180,9 @@ Referenzperiode:
 Kalenderjahr
 Periodizität:
 Jährlich
-Referenz Kanton
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 3 Bst. b
-Referenz Bund
+Referenz Bund:
 SR 431.012.1: Anhang 62
 c. Statistik der sozialmedizinischen Institutionen
 ErhebungsgegenBetriebe nach Rechtsform, verfügbare Plätze, Anzahl und Strukstand:
@@ -1129,9 +1198,9 @@ Referenzperiode:
 Kalenderjahr
 Periodizität:
 Jährlich
-Referenz Kanton
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 3 Bst. c
-Referenz Bund
+Referenz Bund:
 SR 431.012.1: Anhang 58
 d. Spitexstatistik
 Erhebungsgegenstand:
@@ -1140,23 +1209,33 @@ Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
 Periodizität:
-Referenz Kanton
-Referenz Bund
-e. Sozialhilfestatistik
-Erhebungsgegenstand:
-Art der Erhebung:
-Datenbeschaffung bei:
-Auskunftspflicht:
+Referenz Kanton:
+Referenz Bund:
 
 Rechtsform, Angebot und Tätigkeitsgebiet, Anzahl und Struktur
 der Beschäftigten und der Klient/innen, Betriebsbuchhaltung
 Vollerhebung
-Organisationen, Betriebe und selbstständig erwerbende Pflegefachfrauen und -männer, die Hilfe und Pflege zuhause anbieten
+Organisationen, Betriebe und selbstständigerwerbende Pflegefachfrauen und -männer, die Hilfe und Pflege zuhause anbieten
 Ja
 Kalenderjahr
 Jährlich
 SGS 107.11: § 4 Abs. 3 Bst. d
 SR 431.012.1: Anhang 60
+
+5/6
+
+SGS 107.11 – Anhang 1
+
+e. Sozialhilfestatistik
+Erhebungsgegenstand:
+Art der Erhebung:
+Datenbeschaffung bei:
+Auskunftspflicht:
+Referenzperiode:
+Periodizität:
+Referenz Kanton:
+Referenz Bund:
+
 Zahl der Sozialhilfeempfängerinnen und -empfänger, die Art der
 bezogenen bedarfsabhängigen Sozialleistungen, die Dauer des
 Bezugs sowie die Familienstruktur der Leistungsempfangenden
@@ -1164,15 +1243,6 @@ Vollerhebung
 Gemeinden; Kantonales Sozialamt, Kanton Basel-Landschaft
 (Alimentenbevorschussung)
 Ja
-4/5
-
-SGS 107.11 – Anhang 1
-
-Referenzperiode:
-Periodizität:
-Referenz Kanton
-Referenz Bund
-
 Kalenderjahr
 Jährlich
 SGS 107.11: § 4 Abs. 3 Bst. e
@@ -1190,9 +1260,9 @@ Referenzperiode:
 Kalenderjahr
 Periodizität:
 Jährlich
-Referenz Kanton
+Referenz Kanton:
 SGS 107.11: § 4 Abs. 3 Bst. f
-Referenz Bund
+Referenz Bund:
 SR 431.012.1: Anhang 70
 
-5/5
+6/6
