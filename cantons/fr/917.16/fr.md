@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8568/show_as_json"
+version: "2023-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant les subventions cantonales en faveur d'améliorations foncières
 
-du 19.12.1995 (version entrée en vigueur le 01.01.2022)
+du 19.12.1995 (version entrée en vigueur le 01.03.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -81,16 +81,18 @@ Arrête:
 
 <sup>1</sup> Les entreprises d'améliorations foncières énumérées ci-après peuvent être subventionnées, jusqu'à concurrence des taux et des montants forfaitaires suivants (abréviations: Pl signifie «plaine», Pc signifie «préalpine des collines», M signifie «montagne»):
 
-- a) Remaniements parcellaires: régions Pl, 28 %; régions Pc + M1, 30 %; régions M2 à M4, 32 %. Un supplément maximal de 3 points de pourcentage peut être attribué exceptionnellement, notamment si le financement de l'entreprise représente une charge extraordinaire par rapport à la région considérée. Avant de se prononcer, le Conseil d'Etat prend l'avis de la Commission pour l'amélioration des structures en agriculture.
-- b) Constructions rurales, excepté les bâtiments et les équipements destinés à la transformation, au stockage et à la commercialisation de produits agricoles régionaux: en région Pc et M1 à M4, forfait de 104 % du forfait fédéral; en région Pl, forfait de 59 % du forfait fédéral prévu en région Pc.
+- a) Remaniements parcellaires: régions Pl, 28 %; régions Pc + M1, 30 %; régions M2 à M4, 32 %. Un supplément maximal de 3 points de pourcentage peut être attribué exceptionnellement, notamment si le financement de l'entreprise représente une charge extraordinaire par rapport à la région considérée. Avant de se prononcer, le Conseil d'Etat prend l'avis de la Commission pour l'amélioration des structures en agriculture;
+- b) Constructions rurales, excepté les bâtiments et les équipements destinés à la transformation, au stockage et à la commercialisation de produits agricoles régionaux: en région Pc et M1 à M4, forfait de 104 % du forfait fédéral; en région Pl, forfait de 59 % du forfait fédéral prévu en région Pc;
 - c) Chemins:
-  -  Chemins d'alpage: régions Pc + M1, 27 %; régions M2 à M4, 30 %.
+  -  Chemins d'alpage: régions Pc + M1, 27 %; régions M2 à M4, 30 %;
   -  Chemins d'accès à des fermes et chemins d'exploitation avec groupement volontaire de parcelles ou sans groupement lorsque celui-ci n'est pas nécessaire:
   -  mesures individuelles: régions Pl, 20 %; régions Pc + M1, 23 %; régions M2 à M4, 26 %;
-  -  mesures collectives: régions Pl, 25 %; régions Pc + M1, 27 %; régions M2 à M4, 30 %.
-  -  Chemins d'alpage et chemins d'accès à des fermes réalisés dans des circonstances exceptionnelles (coûts très élevés et moyens financiers très faibles du maître de l'ouvrage): régions Pl, 30 %; régions Pc + M1, 40 %; régions M2 à M4, 45 %.
+  -  mesures collectives: régions Pl, 25 %; régions Pc + M1, 27 %; régions M2 à M4, 30 %;
+  -  Chemins d'alpage et chemins d'accès à des fermes réalisés dans des circonstances exceptionnelles (coûts très élevés et moyens financiers très faibles du maître de l'ouvrage): régions Pl, 30 %; régions Pc + M1, 40 %; régions M2 à M4, 45 %;
   -  …
-- d) Projet d'entreprise à buts multiples: taux de 68 %; le taux de 68 % est un taux maximal qui tient compte de l'aide accordée sur la base d'autres dispositions légales fédérales ou cantonales.
+- c1) Irrigations: 35 %. L'octroi de la subvention est subordonné pour chaque projet à l'élaboration et à la mise en place d'un concept d'efficience de l'utilisation de l'eau et de protection des sols;
+- c2) Approvisionnements en eau des alpages: 35 %;
+- d) Projet d'entreprise à buts multiples: taux de 68 %; le taux de 68 % est un taux maximal qui tient compte de l'aide accordée sur la base d'autres dispositions légales fédérales ou cantonales;
 - e) Autres entreprises d'améliorations structurelles reconnues par la Confédération et ne figurant pas sous les lettres a à d:
   -  mesures collectives d'envergure et projets de développement régional: taux de 80 % du taux fédéral;
   -  autres mesures collectives: taux de 90 % du taux fédéral;
@@ -184,6 +186,9 @@ BL/AGS 1995 f 639 / d 637
 | 02.03.2021 | Art. 7 al. 3 | introduit | 01.04.2021 | 2021_030 |
 | 14.12.2021 | Art. 2 al. 3 | modifié | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 4a al. 1 | modifié | 01.01.2022 | 2021_186 |
+| 14.02.2023 | Art. 6 al. 1 | modifié | 01.03.2023 | 2023_017 |
+| 14.02.2023 | Art. 6 al. 1, c1) | introduit | 01.03.2023 | 2023_017 |
+| 14.02.2023 | Art. 6 al. 1, c2) | introduit | 01.03.2023 | 2023_017 |
 
 # Tableau des modifications – Par article
 
@@ -206,6 +211,9 @@ BL/AGS 1995 f 639 / d 637
 | Art. 6 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 6 | modifié | 15.01.2008 | 01.01.2008 | 2008_003 |
 | Art. 6 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 6 al. 1 | modifié | 14.02.2023 | 01.03.2023 | 2023_017 |
+| Art. 6 al. 1, c1) | introduit | 14.02.2023 | 01.03.2023 | 2023_017 |
+| Art. 6 al. 1, c2) | introduit | 14.02.2023 | 01.03.2023 | 2023_017 |
 | Art. 7 | modifié | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 7 | modifié | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 7 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |

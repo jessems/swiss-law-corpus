@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8568/show_as_json"
+version: "2023-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Kantonsbeiträge an die Bodenverbesserungen
 
-vom 19.12.1995 (Fassung in Kraft getreten am 01.01.2022)
+vom 19.12.1995 (Fassung in Kraft getreten am 01.03.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -79,18 +79,20 @@ beschliesst:
 
 ###### Art. 6
 
-<sup>1</sup> An die unten aufgeführten Bodenverbesserungsunternehmen können Beiträge bis zu den folgenden Höchstsätzen und Pauschalbeträgen ausgerichtet werden (Abkürzungen: Tz bedeutet "Talgebiet", VHz "Voralpine Hügelzone" und Bz bedeutet "Bergzone"):
+<sup>1</sup> An die unten aufgeführten Bodenverbesserungsunternehmen können Beiträge bis zu den folgenden Höchstsätzen und Pauschalbeträgen ausgerichtet werden (Abkürzungen: Tz bedeutet «Talgebiet», VHz «Voralpine Hügelzone» und Bz bedeutet «Bergzone»):
 
-- a) Güterzusammenlegungen: Tz, 28 %; VHz + Bz 1, 30 %; Bz 2–4, 32 %. Ausnahmsweise kann ein Zuschlag von max. 3 Prozentpunkten gewährt werden, insbesondere wenn die Finanzierung des Unternehmens eine ausserordentliche Belastung für die entsprechende Region darstellt. Bevor sich der Staatsrat dazu äussert, holt er die Stellungnahme der Kommission für die Strukturverbesserungen in der Landwirtschaft ein.
-- b) Landwirtschaftliche Hochbauten mit Ausnahme von Bauten und Einrichtungen zur Aufbereitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse: in der VHz und Bz 1–4, Pauschale von 104 % des Pauschalbeitrags des Bundes; in der Tz, Pauschale von 59 % des für die VHz vorgesehenen Pauschalbeitrags des Bundes.
+- a) Güterzusammenlegungen: Tz, 28 %; VHz + Bz 1, 30 %; Bz 2–4, 32 %. Ausnahmsweise kann ein Zuschlag von max. 3 Prozentpunkten gewährt werden, insbesondere wenn die Finanzierung des Unternehmens eine ausserordentliche Belastung für die entsprechende Region darstellt. Bevor sich der Staatsrat dazu äussert, holt er die Stellungnahme der Kommission für die Strukturverbesserungen in der Landwirtschaft ein;
+- b) Landwirtschaftliche Hochbauten mit Ausnahme von Bauten und Einrichtungen zur Aufbereitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse: in der VHz und Bz 1–4, Pauschale von 104 % des Pauschalbeitrags des Bundes; in der Tz, Pauschale von 59 % des für die VHz vorgesehenen Pauschalbeitrags des Bundes;
 - c) Wege:
-  -  Alpwege: VHz + Bz 1, 27 %; Bz 2-4, 30 %.
+  -  Alpwege: VHz + Bz 1, 27 %; Bz 2-4, 30 %;
   -  Hofzufahrten und Güterwege in Zusammenhang mit einer freiwilligen Flurbereinigung oder, falls nicht nötig, ohne eine solche
   -  einzelbetriebliche Massnahmen: Tz, 20 %; VHz + Bz 1, 23 %; Bz 2-4, 26 %;
-  -  gemeinschaftliche Massnahmen: Tz: 25 %; VHz + Bz 1, 27 %; Bz 2-4, 30 %.
-  -  Alpwege und Hofzufahrten bei aussergewöhnlichen Umständen (sehr hohe Kosten und beschränkte finanzielle Mittel der Bauherrschaft): Tz, 30 %; VHz + Bz 1, 40 %; Bz 2-4, 45 %.
+  -  gemeinschaftliche Massnahmen: Tz: 25 %; VHz + Bz 1, 27 %; Bz 2-4, 30 %;
+  -  Alpwege und Hofzufahrten bei aussergewöhnlichen Umständen (sehr hohe Kosten und beschränkte finanzielle Mittel der Bauherrschaft): Tz, 30 %; VHz + Bz 1, 40 %; Bz 2-4, 45 %;
   -  …
-- d) Projekt für Mehrzweckunternehmen: Satz von 68 %; der Satz von 68 % ist ein Höchstsatz, der der aufgrund anderer eidgenössischer oder kantonaler Gesetzesbestimmungen gewährten Hilfe Rechnung trägt.
+- c1) Bewässerungen: 35 %. Ein Beitrag für ein Projekt ist jeweils an die Bedingung geknüpft, dass ein Konzept für eine effiziente Wassernutzung und den Bodenschutz ausgearbeitet und umgesetzt wird;
+- c2) Wasserversorgungen von Alpen: 35 %;
+- d) Projekt für Mehrzweckunternehmen: Satz von 68 %; der Satz von 68 % ist ein Höchstsatz, der der aufgrund anderer eidgenössischer oder kantonaler Gesetzesbestimmungen gewährten Hilfe Rechnung trägt;
 - e) Weitere vom Bund anerkannte Bodenverbesserungsunternehmen, die nicht in den Buchstaben a–d aufgeführt sind:
   -  umfassende gemeinschaftliche Massnahmen und Projekte zur regionalen Entwicklung: Satz von 80 % des Satzes des Bundes;
   -  übrige gemeinschaftliche Massnahmen: Satz von 90 % des Satzes des Bundes;
@@ -184,6 +186,9 @@ BL/AGS 1995 f 639 / d 637
 | 02.03.2021 | Art. 7 Abs. 3 | eingefügt | 01.04.2021 | 2021_030 |
 | 14.12.2021 | Art. 2 Abs. 3 | geändert | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 4a Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.02.2023 | Art. 6 Abs. 1 | geändert | 01.03.2023 | 2023_017 |
+| 14.02.2023 | Art. 6 Abs. 1, c1) | eingefügt | 01.03.2023 | 2023_017 |
+| 14.02.2023 | Art. 6 Abs. 1, c2) | eingefügt | 01.03.2023 | 2023_017 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -206,6 +211,9 @@ BL/AGS 1995 f 639 / d 637
 | Art. 6 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 6 | geändert | 15.01.2008 | 01.01.2008 | 2008_003 |
 | Art. 6 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 6 Abs. 1 | geändert | 14.02.2023 | 01.03.2023 | 2023_017 |
+| Art. 6 Abs. 1, c1) | eingefügt | 14.02.2023 | 01.03.2023 | 2023_017 |
+| Art. 6 Abs. 1, c2) | eingefügt | 14.02.2023 | 01.03.2023 | 2023_017 |
 | Art. 7 | geändert | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 7 | geändert | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 7 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
