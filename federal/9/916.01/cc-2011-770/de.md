@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20230201-de-xml-5.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20230301/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20230301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Februar 2023)
+vom 26. Oktober 2011 (Stand am 1. März 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -2758,7 +2758,9 @@ Anhang 3
 | 14.2 | Veredelungskartoffeln | **9250** |
 | 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2023: 1. bis 31. Januar 2023 | **5000** |
 | 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2023: 1. Februar bis 30. Juni 2023 | **13 000** |
+| 14.2.3 | Vorübergehende Erhöhung des Teilzollkontingents für 2023: 1. März bis 30. Juni 2023 | **15****500** |
 | 14.3 | Speisekartoffeln | **6500** |
+| 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2023: 1. März bis 15. Juli 2023 | **6000** |
 | 14.4 | Kartoffelprodukte, davon: | **4000** |
 | 14.4.1 | Warenkategorie Halbfabrikate | **1000** |
 | 14.4.2 | Warenkategorie Fertigprodukte | **3000** |
