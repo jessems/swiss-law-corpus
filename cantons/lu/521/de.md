@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2022-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4033/show_as_json"
+version: "2023-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung<br>für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz
 
-vom 13.06.2014 (Stand 01.01.2022)
+vom 13.06.2014 (Stand 01.03.2023)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
@@ -483,7 +483,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 - a.
   -  für den Bachelor of Science in Business Administration: eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Wirtschaft und Dienstleistungen in Verbindung mit einer kaufmännischen Grundbildung,
   -  für den Bachelor of Science in Business Psychology: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
-  -  für den Bachelor of Science in Mobility, Data Science and Economics: eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Technik, Architektur und Life Sciences oder Wirtschaft und Dienstleistungen in Verbindung mit einer technischen oder kaufmännischen Grundbildung,
+  -  für den Bachelor of Science in Mobility, Data Science and Economics: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
 - b. eine eidgenössisch anerkannte Berufsmaturität ohne Grundbildung im jeweiligen Fachbereich und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 - c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 - d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
@@ -685,6 +685,7 @@ G 2014 299
 | Art. 39 Abs. 2 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. 43a | 14.06.2018 | 01.08.2018 | eingefügt | G 2018-042 |
 | Art. A2-1 | 29.03.2020 | 01.03.2021 | geändert | G 2021-020 |
+| Art. A2-1 Abs. 1, a., 3. | 29.03.2023 | 01.03.2023 | geändert | G 2023-034 |
 | Titel A2a | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-1 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
@@ -737,6 +738,7 @@ G 2014 299
 | 25.11.2021 | 01.01.2022 | Art. 26 | aufgehoben | G 2021-089 |
 | 25.11.2021 | 01.01.2022 | Art. A4-1 Abs. 1 | geändert | G 2021-089 |
 | 25.11.2021 | 01.01.2022 | Art. A5-1 Abs. 1, d. | geändert | G 2021-089 |
+| 29.03.2023 | 01.03.2023 | Art. A2-1 Abs. 1, a., 3. | geändert | G 2023-034 |
 
 [^1]: SRL Nr. 520
 [^2]: SR 151.3. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
