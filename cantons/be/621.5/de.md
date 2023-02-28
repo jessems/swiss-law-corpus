@@ -3,203 +3,132 @@ jurisdiction: "BE"
 number: "621.5"
 title: "Verordnung über die Statistik"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110944/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/253625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20679"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die Statistik \* (Statistikverordnung, StatV)
 
-621.5
-
-Verordnung
-über die Statistik * (Statistikverordnung, StatV)
-vom 26.03.1997 (Stand 01.01.2009)
+vom 26.03.1997 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 77 Absatz 1 Buchstabe q des Gesetzes vom 26. März 2002
-über die Steuerung von Finanzen und Leistungen (FLG) 1), *
+
+gestützt auf Artikel 77 Absatz 1 Buchstabe q des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)[^1], \*
+
 beschliesst:
-Art. 1
-Zweck
-1
-Diese Verordnung bezweckt,
-a
-b
-c
 
-dem Regierungsrat, seinen Direktionen und der Staatskanzlei die statistischen Grundlagen bereitzustellen, die sie zur Erfüllung ihrer Aufgaben benötigen;
-die Organisation und Zuständigkeiten bei der Erhebung und Erstellung
-von Statistiken durch kantonale Stellen zu regeln;
-die Information über die statistischen Ergebnisse zu gewährleisten.
+###### Art. 1 Zweck
 
-Art. 2
-Geltungsbereich
-1
-Diese Verordnung gilt für alle statistischen Arbeiten, die die kantonalen Behörden und die Verwaltung einschliesslich der Anstalten ohne Rechtspersönlichkeit vornehmen.
-Art. 3
-Organisation
-1
-Der Kanton erhebt die statistischen Grundlagen, die er zur Erfüllung seiner
-Aufgaben benötigt, dezentral durch die fachlich zuständigen kantonalen Stellen.
-2
+<sup>1</sup> Diese Verordnung bezweckt,
 
-Zur Koordination der statistischen Arbeiten verschiedener kantonaler Stellen
-wird eine Statistikkonferenz eingesetzt. Sie ist der Ressourcenkonferenz unterstellt.
-3
+- a dem Regierungsrat, seinen Direktionen und der Staatskanzlei die statistischen Grundlagen bereitzustellen, die sie zur Erfüllung ihrer Aufgaben benötigen;
+- b die Organisation und Zuständigkeiten bei der Erhebung und Erstellung von Statistiken durch kantonale Stellen zu regeln;
+- c die Information über die statistischen Ergebnisse zu gewährleisten.
 
-Auskünfte über die Führung von Statistiken sowie die Vermittlung fachtechnischer Unterstützung obliegen der von der Finanzdirektion geführten Statistikstelle. Inhaltliche Auskünfte und Informationen obliegen derjenigen kantonalen
-Stelle, welche die Statistik führt.
-1)
+###### Art. 2 Geltungsbereich
 
-BSG 620.0
-* Änderungstabellen am Schluss des Erlasses
-97-36
+<sup>1</sup> Diese Verordnung gilt für alle statistischen Arbeiten, die die kantonalen Behörden und die Verwaltung einschliesslich der Anstalten ohne Rechtspersönlichkeit vornehmen.
 
-621.5
+###### Art. 3 Organisation
 
-2
+<sup>1</sup> Der Kanton erhebt die statistischen Grundlagen, die er zur Erfüllung seiner Aufgaben benötigt, dezentral durch die fachlich zuständigen kantonalen Stellen.
 
-Art. 4
-Kantonale Stellen
-1
-Die fachlich zuständigen kantonalen Stellen erheben die für die Erstellung einer Statistik notwendigen Daten und werten sie aus. Sie sind für die Qualitätssicherung verantwortlich.
-2
+<sup>2</sup> Zur Koordination der statistischen Arbeiten verschiedener kantonaler Stellen wird eine Fachgruppe Statistik eingesetzt. Sie ist der Konferenz digitale Verwaltung und ICT unterstellt. \*
 
-Die kantonalen Stellen koordinieren ihre statistischen Arbeiten soweit nötig
-mit anderen Stellen ausserhalb der Kantonsverwaltung, die Statistiken erstellen.
-3
+<sup>3</sup> Auskünfte über die Führung von Statistiken sowie die Vermittlung fachtechnischer Unterstützung obliegen der von der Finanzdirektion geführten Koordinationsstelle Statistik. Inhaltliche Auskünfte und Informationen obliegen derjenigen kantonalen Stelle, welche die Statistik führt. \*
 
-Soweit nicht eine gesetzliche Verpflichtung dazu besteht, bestimmen der Regierungsrat, die Direktionen und die Staatskanzlei, welche Statistiken sie zur
-Erfüllung ihrer Aufgaben benötigen.
-Art. 5
-Statistikkonferenz
-1
-Die Statistikkonferenz setzt sich aus je einem Mitglied der Direktionen, der
-Staatskanzlei, der Finanzkontrolle, der Statistikstelle sowie der Finanzverwaltung zusammen. Sie wird von der Finanzverwalterin oder vom Finanzverwalter
-geleitet.
-2
+###### Art. 4 Kantonale Stellen
 
-Die Statistikkonferenz koordiniert die Erhebung von statistischen Grundlagen,
-denen direktionsübergreifende oder besondere Bedeutung zukommt.
-3
+<sup>1</sup> Die fachlich zuständigen kantonalen Stellen erheben die für die Erstellung einer Statistik notwendigen Daten und werten sie aus. Sie sind für die Qualitätssicherung verantwortlich.
 
-a
-b
-c
-d
+<sup>2</sup> Die kantonalen Stellen koordinieren ihre statistischen Arbeiten soweit nötig mit anderen Stellen ausserhalb der Kantonsverwaltung, die Statistiken erstellen.
 
-Die Statistikkonferenz kann der Ressourcenkonferenz
-Empfehlungen zur Verbesserung der Qualität und der Vergleichbarkeit
-von Statistiken sowie zur Koordination des EDV-Einsatzes abgeben;
-Vorschläge für neue oder zu erweiternde Statistiken machen;
-Statistikkonzepte beantragen;
-für vom Bund angeordnete direktionsübergreifende Erhebungen den Einsatz temporärer Fachkräfte beantragen.
+<sup>3</sup> Soweit nicht eine gesetzliche Verpflichtung dazu besteht, bestimmen der Regierungsrat, die Direktionen und die Staatskanzlei, welche Statistiken sie zur Erfüllung ihrer Aufgaben benötigen.
 
-Art. 6
-Statistikstelle
-1
-Die von der Statistikstelle zu erteilenden Auskünfte sowie deren fachtechnische Vermittlertätigkeit richten sich nach den in Artikel 3 Absatz 3 festgelegten
-Grundsätzen.
-2
+###### Art. 5 Fachgruppe Statistik \*
 
-a
-b
+<sup>1</sup> Die Fachgruppe Statistik \*
 
-Zu diesem Zweck
-führt sie ein Verzeichnis der von den kantonalen Stellen aufbereiteten Statistiken;
-unterhält und vermittelt sie die nötigen Kontakte zwischen den kantonalen
-Stellen und den um Auskunft ersuchenden Personen;
+- a \* setzt sich aus je einem Mitglied der Direktionen, der Staatskanzlei, der Finanzkontrolle, der Koordinationsstelle Statistik und der Finanzverwaltung zusammen,
+- b \* wird von der Finanzverwalterin oder vom Finanzverwalter geleitet,
+- c \* koordiniert die Erhebung von statistischen Grundlagen, denen direktionsübergreifende oder besondere Bedeutung zukommt,
+- d \* ist das verwaltungsweite Koordinations- und Konzeptgremium für das Fachgebiet der Statistik,
+- e \* ist eine Fachgruppe gemäss Artikel 19 der Verordnung vom 11. Januar 2023 über die digitale Verwaltung (DVV)[^2].
 
-3
+<sup>2–3</sup> … \*
 
-621.5
+###### Art. 6 Koordinationsstelle Statistik \*
 
-c
+<sup>1</sup> Die von der Koordinationsstelle Statistik zu erteilenden Auskünfte sowie deren fachtechnische Vermittlertätigkeit richten sich nach den in Artikel 3 Absatz 3 festgelegten Grundsätzen. \*
 
-kann sie im Einverständnis mit der auskunftsersuchenden Stelle Dritte zur
-fachtechnischen Beratung beiziehen. Die daraus entstehenden Kosten
-hat die auskunftsersuchende Stelle zu tragen.
-3
-Für ausserordentliche Leistungen der Statistikstelle können Gebühren nach
-den Ansätzen der Gebührenverordnung erhoben werden.
-Art. 7
-Vertretung des Kantons Bern
-1
-Im Bereich Statistik vertritt die Finanzdirektion den Kanton Bern in den offiziellen Gremien des Bundes und der regionalen Verbände. Die zuständigen kantonalen Stellen gemäss Artikel 4 vertreten den Kanton in den Begleit- und Expertengruppen.
-Art. 8
-Datenschutz
-1
-Der Schutz vor missbräuchlicher Bearbeitung von Personendaten durch
-kantonale Stellen richtet sich nach der Gesetzgebung über den Datenschutz.
-Art. 9
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Juni 1997 in Kraft.
+<sup>2</sup> Zu diesem Zweck
 
-Bern, 26. März 1997
+- a führt sie ein Verzeichnis der von den kantonalen Stellen aufbereiteten Statistiken;
+- b unterhält und vermittelt sie die nötigen Kontakte zwischen den kantonalen Stellen und den um Auskunft ersuchenden Personen;
+- c kann sie im Einverständnis mit der auskunftsersuchenden Stelle Dritte zur fachtechnischen Beratung beiziehen. Die daraus entstehenden Kosten hat die auskunftsersuchende Stelle zu tragen.
 
-Im Namen des Regierungsrates
-Der Präsident: Lauri
-Der Staatsschreiber: Nuspliger
+<sup>3</sup> Für ausserordentliche Leistungen der Koordinationsstelle Statistik können Gebühren nach den Ansätzen der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)[^3] erhoben werden. \*
 
-621.5
+###### Art. 7 Vertretung des Kantons Bern
 
-4
+<sup>1</sup> Im Bereich Statistik vertritt die Finanzdirektion den Kanton Bern in den offiziellen Gremien des Bundes und der regionalen Verbände. Die zuständigen kantonalen Stellen gemäss Artikel 4 vertreten den Kanton in den Begleit- und Expertengruppen.
+
+###### Art. 8 Datenschutz
+
+<sup>1</sup> Der Schutz vor missbräuchlicher Bearbeitung von Personendaten durch kantonale Stellen richtet sich nach der Gesetzgebung über den Datenschutz.
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juni 1997 in Kraft.
+
+Bern, 26. März 1997 Im Namen des Regierungsrates Der Präsident: Lauri Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-26.03.1997
-29.10.2008
-29.10.2008
 
-Inkrafttreten
-01.06.1997
-01.01.2009
-01.01.2009
-
-Element
-Erlass
-Erlasstitel
-Ingress
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-BAG-Fundstelle
-97-36
-08-124
-08-124
-
-5
-
-621.5
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 26.03.1997 | 01.06.1997 | Erlass | Erstfassung | 97-36 |
+| 29.10.2008 | 01.01.2009 | Erlasstitel | geändert | 08-124 |
+| 29.10.2008 | 01.01.2009 | Ingress | geändert | 08-124 |
+| 11.01.2023 | 01.03.2023 | Art. 3 Abs. 2 | geändert | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 3 Abs. 3 | geändert | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 | Titel geändert | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 Abs. 1 | geändert | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 Abs. 1, a | eingefügt | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 Abs. 1, b | eingefügt | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 Abs. 1, c | eingefügt | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 Abs. 1, d | eingefügt | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 Abs. 1, e | eingefügt | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 Abs. 2 | aufgehoben | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 5 Abs. 3 | aufgehoben | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 6 | Titel geändert | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 6 Abs. 1 | geändert | 23-006 |
+| 11.01.2023 | 01.03.2023 | Art. 6 Abs. 3 | geändert | 23-006 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
 
-Beschluss
-26.03.1997
-29.10.2008
-29.10.2008
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.03.1997 | 01.06.1997 | Erstfassung | 97-36 |
+| Erlasstitel | 29.10.2008 | 01.01.2009 | geändert | 08-124 |
+| Ingress | 29.10.2008 | 01.01.2009 | geändert | 08-124 |
+| Art. 3 Abs. 2 | 11.01.2023 | 01.03.2023 | geändert | 23-006 |
+| Art. 3 Abs. 3 | 11.01.2023 | 01.03.2023 | geändert | 23-006 |
+| Art. 5 | 11.01.2023 | 01.03.2023 | Titel geändert | 23-006 |
+| Art. 5 Abs. 1 | 11.01.2023 | 01.03.2023 | geändert | 23-006 |
+| Art. 5 Abs. 1, a | 11.01.2023 | 01.03.2023 | eingefügt | 23-006 |
+| Art. 5 Abs. 1, b | 11.01.2023 | 01.03.2023 | eingefügt | 23-006 |
+| Art. 5 Abs. 1, c | 11.01.2023 | 01.03.2023 | eingefügt | 23-006 |
+| Art. 5 Abs. 1, d | 11.01.2023 | 01.03.2023 | eingefügt | 23-006 |
+| Art. 5 Abs. 1, e | 11.01.2023 | 01.03.2023 | eingefügt | 23-006 |
+| Art. 5 Abs. 2 | 11.01.2023 | 01.03.2023 | aufgehoben | 23-006 |
+| Art. 5 Abs. 3 | 11.01.2023 | 01.03.2023 | aufgehoben | 23-006 |
+| Art. 6 | 11.01.2023 | 01.03.2023 | Titel geändert | 23-006 |
+| Art. 6 Abs. 1 | 11.01.2023 | 01.03.2023 | geändert | 23-006 |
+| Art. 6 Abs. 3 | 11.01.2023 | 01.03.2023 | geändert | 23-006 |
 
-Inkrafttreten
-01.06.1997
-01.01.2009
-01.01.2009
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-BAG-Fundstelle
-97-36
-08-124
-08-124
+[^1]: BSG 620.0
+[^2]: BSG 109.111
+[^3]: BSG 154.21
