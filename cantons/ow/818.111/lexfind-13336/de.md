@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.111"
 title: "Ausführungsbestimmungen zum Veterinärgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/221104/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/236908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13336"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 zum Veterinärgesetz
 (AB VetG)
-vom 11. Januar 2011 (Stand 1. Januar 2016)
+vom 11. Januar 2011 (Stand 1. März 2023)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 1 Buchstabe b des Veterinärgesetzes vom 2. Dezember 20101),
 beschliesst:
@@ -22,13 +22,15 @@ Art. 1
 
 Grundsatz
 
-Die Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen
-richten sich nach der Bundesgesetzgebung2).
 1
 
+Die Entschädigungen für Tierverluste aus seuchenpolizeilichen Gründen
+richten sich nach der Bundesgesetzgebung2).
 Art. 2
 
 Ausschluss oder Herabsetzung der Entschädigung bei Tierverlusten
+
+1
 
 Die Entschädigung für Tierverluste wird über die Ausschluss- und Herabsetzungsgründe gemäss Bundesgesetzgebung hinaus durch den
 Kantonstierarzt oder die Kantonstierärztin verweigert oder herabgesetzt,
@@ -43,8 +45,6 @@ c.
 bei umgestandenen oder geschlachteten Tieren Unterlagen zur Sicherung der Diagnose, wie tierärztliche Befunde, Sektionsberichte,
 Laborbefunde oder für die Schätzung nötigen Unterlagen bezüglich
 Abstammung, Milchleistung, Trächtigkeit usw. nicht oder nur teilweise vorliegen;
-1
-
 1)
 2)
 
@@ -63,13 +63,15 @@ Art. 3
 
 Datenbank für die Registrierung
 
-Die Identitas AG registriert in der Datenbank AMICUS als kantonale
-Stelle die mit Mikrochip gekennzeichneten Hunde von im Kanton Obwalden wohnhaften Hundehaltern und Hundehalterinnen gemäss den Artikeln 16, 17 und 18 TSV3). *
 1
 
+Die Identitas AG registriert in der Datenbank AMICUS als kantonale
+Stelle die mit Mikrochip gekennzeichneten Hunde von im Kanton Obwalden wohnhaften Hundehaltern und Hundehalterinnen gemäss den Artikeln 16, 17 und 18 TSV3). *
 Art. 4
 
 Massnahmen bei Hunden
+
+1
 
 Der Kantonstierarzt oder die Kantonstierärztin ordnet die erforderlichen
 Massnahmen an, wenn:
@@ -81,7 +83,7 @@ c.
 ein schwerwiegender Verdacht einer Bedrohung besteht;
 d.
 Verhaltensauffälligkeiten festgestellt werden.
-1
+2
 
 Der Kantonstierarzt oder die Kantonstierärztin kann insbesondere:
 a.
@@ -97,18 +99,15 @@ e.
 den Besuch eines Erziehungskurses für Hunde anordnen;
 f.
 in schwerwiegenden Fällen die Hundehaltung verbieten oder die Beseitigung des Hundes anordnen.
-2
-
 3. Tiergesundheitsberufe
 Art. 5
+1
 
 Meldepflicht
 
 Wer im Kanton Obwalden gewerbsmässig folgende Tätigkeiten ausübt:
 a.
 Klauenpfleger oder Klauenpflegerin;
-1
-
 3)
 
 2
@@ -124,14 +123,16 @@ Tierhomöopath oder Tierhomöopathin,
 
 hat dies innert 30 Tagen dem Kantonstierarzt oder der Kantonstierärztin
 schriftlich zu melden.
-Der Kantonstierarzt oder die Kantonstierärztin kann bei Beanstandungen
-weitere Angaben verlangen.
 2
 
+Der Kantonstierarzt oder die Kantonstierärztin kann bei Beanstandungen
+weitere Angaben verlangen.
 4. Finanzierung der Tierseuchenbekämpfung
 Art. 6
 
 Kostenübernahme durch die Tierhalterin oder den Tierhalter
+
+1
 
 Die Kosten der Tierseuchenbekämpfung werden durch den Kantonstierarzt oder die Kantonstierärztin bis zu 80 Prozent dem Tierhalter oder der
 Tierhalterin übertragen, wenn:
@@ -148,11 +149,11 @@ der Tierhalterin, wie Export, Import, Ausstellungen und Märkte, Viehhandel, Bet
 e.
 der Tierhalter oder die Tierhalterin seuchenpolizeiliche Anordnungen
 missachtet, seine bzw. ihre Meldepflicht nicht befolgt, oder eine Seuche in anderer Weise mitverschuldet hat.
-1
-
 Art. 7
 
 Beiträge der Tierhalter und Tierhalterinnen
+
+1
 
 Von den Tierhaltern und den Tierhalterinnen werden jährlich folgende
 Beiträge erhoben (Beträge in Fr.):
@@ -162,49 +163,48 @@ je Grosseinheit
 b.
 Bienen, je Volk
 1.50
-1
-
 Art. 8
 
 Inkasso der Beiträge
 
-Die Beiträge der Tierhalter und der Tierhalterinnen werden in der Regel
-mit den landwirtschaftlichen Direktzahlungen verrechnet. Falls dies nicht
-möglich ist, werden Beiträge, die mehr als Fr. 20.– betragen, in Rechnung
-gestellt.
 1
 
+Die Beiträge der Tierhalter und der Tierhalterinnen werden in der Regel
+mit den landwirtschaftlichen Direktzahlungen verrechnet. Falls dies nicht
+möglich ist, werden Beiträge ab Fr. 20.– in Rechnung gestellt. *
 3
 
 818.111
-Die Beiträge der Bienenhalter und Bienenhalterinnen werden durch den
-Bienenzüchterverein Obwalden eingezogen, auch wenn sie weniger als
-Fr. 20.– betragen.
 2
+
+…*
 
 5. Schlussbestimmungen
 Art. 9
 
 Inkrafttreten
 
+1
+
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
 2011 in Kraft.
-1
 
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2011, 4
 Ursprüngliches Inkrafttreten: 1. Januar 2011
 geändert durch:
 - Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS
-2015, 69)
+2015, 69),
+- Nachtrag vom 24. Januar 2023, in Kraft seit 1.März 2023 (OGS 2023, 4)
 
 4
 
 818.111
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussda- Inkrafttreten
-tum
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -214,18 +214,28 @@ Fundstelle
 
 11.01.2011
 01.12.2015
-
-Erlass
-Art. 3 Abs. 1
-
-Erstfassung
-geändert
-
-OGS 2011, 4
-OGS 2015, 69
+24.01.2023
+24.01.2023
 
 01.01.2011
 01.01.2016
+01.03.2023
+01.03.2023
+
+Erlass
+Art. 3 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+
+Erstfassung
+geändert
+geändert
+aufgehoben
+
+OGS 2011, 4
+OGS 2015, 69
+OGS 2023, 4
+OGS 2023, 4
 
 5
 
@@ -234,8 +244,9 @@ OGS 2015, 69
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -243,17 +254,27 @@ Fundstelle
 
 Erlass
 Art. 3 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 11.01.2011
 01.12.2015
-
-Erstfassung
-geändert
-
-OGS 2011, 4
-OGS 2015, 69
-
-6
+24.01.2023
+24.01.2023
 
 01.01.2011
 01.01.2016
+01.03.2023
+01.03.2023
+
+Erstfassung
+geändert
+geändert
+aufgehoben
+
+OGS 2011, 4
+OGS 2015, 69
+OGS 2023, 4
+OGS 2023, 4
+
+6
