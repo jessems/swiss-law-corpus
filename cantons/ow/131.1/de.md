@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.1"
 title: "Gesetz über die Gesetzessammlung und das Amtsblatt"
 lang: "de"
-version: "2020-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/131.1/versions/1654/show_as_json"
+version: "2023-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/131.1/versions/1783/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13163"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gesetzessammlung und das Amtsblatt
 
 (Publikationsgesetz, kPublG)
 
-vom 26.05.2000 (Stand 01.01.2020)
+vom 26.05.2000 (Stand 01.03.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -82,7 +82,7 @@ beschliesst:
 
 ###### Art. 7 Abgabe von Erlassen aus der elektronischen Gesetzesdatenbank
 
-<sup>1</sup> Ein jährlich nachgeführter Ausdruck der elektronischen Gesetzesdatenbank, einschliesslich der Erlasse und Vereinbarungen, die durch Verweisung gemäss Art. 11 dieses Gesetzes veröffentlicht wurden, liegt bei der Staatskanzlei zur Einsicht auf. \*
+<sup>1</sup> Die Staatskanzlei gewährt kostenlos Einsicht in die elektronische Gesetzesdatenbank. Ein jährlicher Sicherheitsausdruck der elektronischen Gesetzesdatenbank wird im Staatsarchiv hinterlegt. \*
 
 <sup>2</sup> Aus der elektronischen Gesetzesdatenbank können gegen Kostenersatz bei der Staatskanzlei bezogen werden: \*
 
@@ -182,7 +182,7 @@ beschliesst:
 
 <sup>3</sup> Im Amtsblatt des Kantons können private Anzeigen natürlicher und juristischer Personen aufgenommen werden. Es besteht kein Anspruch auf Aufnahme. Aufgenommene Anzeigen und Aufrufe politischen Inhalts müssen durch den Namen einer verantwortlichen natürlichen oder juristischen Person gezeichnet sein. \*
 
-<sup>4</sup> Die Herausgabe und/oder die Herstellung des Amtsblatts können vom Regierungsrat durch Vertrag Dritten übertragen werden.
+<sup>4</sup> Die Herausgabe und/oder die Herstellung des Amtsblatts können vom Regierungsrat durch Vertrag Dritten übertragen werden. Es wird auf der Webseite des Kantons aufgeschaltet. \*
 
 ###### Art. 13 \* Redaktion
 
@@ -233,7 +233,8 @@ geändert durch:
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25),
 - die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 3. und OGS 2010, 41),
-- Nachtrag vom 28. Juni 2019 (OGS 2019, 31), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.04), in Kraft seit 1. Januar 2020 (OGS 2019, 40)
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 31), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.04), in Kraft seit 1. Januar 2020 (OGS 2019, 40),
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
 OGS 2000, 32
 
@@ -275,6 +276,8 @@ OGS 2000, 32
 | 21.05.2010 | 01.01.2010 | Art. 12 Abs. 3 | geändert | OGS 2010, 33 |
 | 21.05.2010 | 01.01.2011 | Art. 13 Abs. 1 | geändert | OGS 2010, 33 |
 | 28.06.2019 | 01.01.2020 | Art. 11 Abs. 2 | geändert | OGS 2019, 31 |
+| 01.12.2022 | 01.03.2023 | Art. 7 Abs. 1 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 12 Abs. 4 | geändert | OGS 2022, 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -289,6 +292,7 @@ OGS 2000, 32
 | Art. 4 Abs. 2 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 5 | 15.03.2007 | 01.08.2007 | totalrevidiert | OGS 2007, 13 |
 | Art. 7 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 7 Abs. 1 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 7 Abs. 2 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 7 Abs. 3 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 7 Abs. 5 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
@@ -308,6 +312,7 @@ OGS 2000, 32
 | Art. 12 Abs. 2 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 12 Abs. 3 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 12 Abs. 3 | 21.05.2010 | 01.01.2010 | geändert | OGS 2010, 33 |
+| Art. 12 Abs. 4 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 13 | 02.12.2004 | 01.01.2005 | totalrevidiert | OGS 2004, 73 |
 | Art. 13 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 13 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
