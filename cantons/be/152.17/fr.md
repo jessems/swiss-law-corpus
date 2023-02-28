@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.17"
 title: "Verordnung über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu Regierungsratsgeschäften"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/132583/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23615"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur la classification, la publication et l'archivage des documents relatifs
 aux affaires du Conseil-exécutif (Ordonnance sur la classification,
 OCACE)
-du 13.03.2013 (état au 01.01.2019)
+du 13.03.2013 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 36, alinéa 1 de la loi du 2 novembre 1993 sur l’information du public
@@ -38,11 +38,8 @@ l’accès du public à ceux-ci.
 
 Dans les limites de la législation sur la protection de l’information et sur la protection des données, elle garantit l’accès du public aux documents relatifs aux
 affaires du Conseil-exécutif et assure la protection des informations non destinées au public, notamment des données personnelles, et la protection du principe de collégialité.
-3
-
 Constituent une affaire du Conseil-exécutif tous les arrêtés du Conseil-exécutif, les documents qui servent à justifier les propositions et les autres documents éventuels qui concernent l’affaire.
-
-1)
+3
 
 RSB 107.1
 RSB 152.01
@@ -52,6 +49,7 @@ RSB 152.04
 RSB 108.1
 * Tableaux des modifications à la fin du document
 13-19
+1)
 2)
 
 152.17
@@ -153,36 +151,37 @@ mais dont le contenu n’est pas publiable en raison d’intérêts dignes de pr
 Les documents qui servent à motiver la proposition faite au Conseil-exécutif
 et à forger l’avis de ses membres sont en principe classés au minimum dans la
 catégorie «interne» et ne sont pas publiés. En font en particulier partie la fiche
-signalétique signée par le membre du Conseil-exécutif compétent, les éventuelles lettres d’accompagnement et l’ensemble des documents du corapport.
-3
-
+signalétique approuvée par le membre du Conseil-exécutif compétent, les
+éventuelles lettres d’accompagnement et l’ensemble des documents du corapport. *
 La classification de documents dans la catégorie «interne» tient compte des
 principes de la législation sur l’information et la protection des données.
+3
+
 Art. 6
 Documents non classifiés
 1
 Les documents relatifs aux affaires du Conseil-exécutif non classifiés ou dont
 la classification, limitée dans le temps, est échue sont publics.
+
+152.17
+
+4
+
 Art. 7
 Compétences
 1
 Les Directions et la Chancellerie d’Etat sont responsables de la classification
 et du marquage des documents relatifs aux affaires du Conseil-exécutif dans
 leurs domaines de compétences respectifs. Elles proposent au Conseil-exécutif un marquage approprié des documents.
-
-152.17
-
-4
-
 2
 
 Elles définissent leurs compétences de classification dans leur règlement et
 enseignent les règles de traitement des documents relatifs aux affaires du
 Conseil-exécutif classifiés aux personnes qui y ont accès.
-3
-
 Si plusieurs Directions présentent une proposition conjointe, sa classification
 incombe à la Direction en charge.
+3
+
 Art. 8
 Prescriptions de traitement
 1
@@ -197,8 +196,7 @@ aux personnes suivantes: *
 a * les membres du Conseil-exécutif,
 b * le chancelier ou la chancelière.
 3
-Les documents et affaires du Conseil-exécutif classés confidentiels sont remis
-au format électronique à l’aide d’un système respectant les mesures de sécurité informatique appropriées aux personnes suivantes: *
+Les documents et affaires du Conseil-exécutif classés confidentiels sont remis au format électronique à l’aide d’un système respectant les mesures de sécurité informatique appropriées aux personnes suivantes: *
 a*
 b*
 c*
@@ -220,23 +218,23 @@ a
 b
 c
 d
-e
-f
 
 les membres du Conseil-exécutif,
 les secrétaires généraux ou secrétaires générales,
 le chancelier ou la chancelière,
 le chef ou la cheffe de l'Office de la communication,
-le responsable ou la responsable des affaires du Conseil-exécutif et du
-Grand Conseil,
-le chef ou la cheffe du Service central de traduction.
 
 5
 
 152.17
 
-4
+e
 
+le responsable ou la responsable des affaires du Conseil-exécutif et du
+Grand Conseil,
+f
+le chef ou la cheffe du Service central de traduction.
+4
 L'établissement de documents et d'affaires du Conseil-exécutif classés secrets ou confidentiels, leur communication et leur mise à disposition doivent
 être limités au strict minimum. Les personnes habilitées à les recevoir les
 transmettent avec retenue et sous leur propre responsabilité. *
@@ -247,9 +245,8 @@ les limites de la législation sur la protection des données, être traités, t
 et conservés dans la mesure où la préparation et le suivi des affaires du
 Conseil-exécutif l'exigent. Les autorités compétentes au sens de l’article 7
 fixent la répartition et les droits d’accès dans leurs domaines de responsabilités. *
-6
-
 La Chancellerie d’Etat peut fixer des prescriptions de traitement supplémentaires dans des instructions internes.
+6
 
 3 Publication et consultation
 Art. 9
@@ -275,17 +272,17 @@ Délai de communicabilité
 1
 Lorsque le contenu de documents non classifiés est digne de protection pour
 une durée définie après la décision, un délai de communicabilité doit être prévu.
+
+152.17
+
+6
+
 Art. 11
 Protection des données
 1
 Avant la classification de documents relatifs aux affaires du Conseil-exécutif
 contenant des données personnelles, les services compétents au sens de l’article 7 vérifient si la publication sur Internet pourrait engendrer un risque particulier pour les personnes concernées. Il sera renoncé à la publication si une
 personne concernée rend préalablement vraisemblable un intérêt privé ou public prépondérant qui s’y oppose.
-
-152.17
-
-6
-
 2
 
 Les personnes concernées peuvent faire valoir leurs droits au sens des articles 13 et 20 ss LCPD, notamment le droit de blocage, le droit d’accès et le
@@ -294,12 +291,12 @@ Art. 12
 Compétences
 1
 La publication sur Internet est du ressort de la Chancellerie d’Etat.
-2
-
 Les Directions sont responsables de la préparation, pour leur publication sur
 Internet, des documents relatifs aux affaires du Conseil-exécutif qui relèvent de
 leurs domaines de compétences. Elles mettent les documents à disposition de
 la Chancellerie d’Etat au format électronique.
+2
+
 Art. 13
 Consultation
 1
@@ -319,12 +316,21 @@ Enregistrement
 1
 La Chancellerie d’Etat enregistre les affaires et les documents confidentiels et
 internes dans des systèmes électroniques prévus à cet effet.
-2
+
+1)
+
+RSB 107.111
+
+7
+
+152.17
 
 Elle édicte des instructions sur les mesures organisationnelles et techniques
 nécessaires à la protection des informations classifiées. Elle tient notamment
 compte des articles 4 et suivants de l’ordonnance du 22 octobre 2008 sur la
 protection des données (OPD)2).
+2
+
 Art. 15
 Archivage
 1
@@ -334,15 +340,6 @@ Conseil-exécutif sur support papier, à l’exception des arrêtés classés se
 
 La conservation permanente des arrêtés du Conseil-exécutif est régie par la
 législation sur l’archivage.
-1)
-2)
-
-RSB 107.111
-RSB 152.040.1
-
-7
-
-152.17
 
 5 Dispositions finales
 Art. 16
@@ -352,9 +349,9 @@ Les textes législatifs suivants sont modifiés:
 1.
 2.
 
-Ordonnance du 26 juin 1996 sur les procédures de consultation et de corapport (OPC)2)):
+Ordonnance du 26 juin 1996 sur les procédures de consultation et de corapport (OPC)3)):
 Ordonnance du 18 octobre 1995 sur l’organisation du Conseil-exécutif
-(Ordonnance d’organisation CE; OO CE)3):
+(Ordonnance d’organisation CE; OO CE)4):
 
 Art. 17
 Abrogation d’un acte législatif
@@ -370,7 +367,9 @@ Berne, le 13 mars 2013
 
 2)
 3)
+4)
 
+RSB 152.040.1
 RSB 152.025
 RSB 152.11
 
@@ -400,6 +399,7 @@ Décision
 21.11.2018
 21.11.2018
 21.11.2018
+11.01.2023
 
 Entrée en vigueur
 01.10.2013
@@ -418,6 +418,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.03.2023
 
 Elément
 
@@ -441,6 +442,7 @@ Art. 8 al. 3, f
 Art. 8 al. 3a
 Art. 8 al. 4
 Art. 8 al. 5
+Art. 5 al. 2
 
 première version
 modifié
@@ -456,6 +458,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 modifié
 modifié
 
@@ -475,6 +478,7 @@ modifié
 18-094
 18-094
 18-094
+23-006
 
 9
 
@@ -487,6 +491,7 @@ Décision
 
 Texte législatif
 Préambule
+Art. 5 al. 2
 Art. 8 al. 1
 Art. 8 al. 2
 Art. 8 al. 2, a
@@ -504,6 +509,7 @@ Art. 8 al. 5
 
 13.03.2013
 21.11.2018
+11.01.2023
 21.11.2018
 21.11.2018
 21.11.2018
@@ -522,6 +528,7 @@ Art. 8 al. 5
 Entrée en vigueur
 01.10.2013
 01.01.2019
+01.03.2023
 01.01.2019
 01.01.2019
 01.01.2019
@@ -545,6 +552,7 @@ première version
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -560,6 +568,7 @@ modifié
 
 13-19
 18-094
+23-006
 18-094
 18-094
 18-094
