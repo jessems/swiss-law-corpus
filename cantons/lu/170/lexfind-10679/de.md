@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "170"
 title: "Gesetz über die Korporationen"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/170/versions/3158/show_as_json"
+version: "2023-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/170/versions/4053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Korporationen
 
-vom 09.12.2013 (Stand 01.01.2018)
+vom 09.12.2013 (Stand 01.03.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -143,6 +143,8 @@ beschliesst:
 <sup>1</sup> Die Stimmberechtigten sind das oberste Organ der Korporation.
 
 <sup>2</sup> Soweit sie es in ihrem Reglement nicht anders geregelt haben, führen die Korporationen die Wahlen und Abstimmungen im Versammlungsverfahren durch.
+
+<sup>2<sup>bis</sup></sup> Kann bei einer Katastrophe, in einer Notlage oder in einer vergleichbaren Situation wegen einer unmittelbar drohenden schweren Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung oder der öffentlichen Gesundheit eine Versammlung nicht ordnungsgemäss durchgeführt werden, so kann der Korporationsrat eine Abstimmung oder eine Wahl im Urnenverfahren anordnen. \*
 
 <sup>3</sup> Die Stimmberechtigung und das Verfahren richten sich nach dem Stimmrechtsgesetz vom 25. Oktober 1988[^2].
 
@@ -763,6 +765,7 @@ K 2013 3767 | G 2014 53
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 09.12.2013 | 01.07.2014 | Erstfassung | K 2013 3767 \| G 2014 53 |
+| § 16 Abs. 2<sup>bis</sup> | 28.11.2022 | 01.03.2023 | eingefügt | G 2023-019 |
 | § 49 Abs. 3 | 20.06.2016 | 01.01.2018 | geändert | 2016 173 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -771,6 +774,7 @@ K 2013 3767 | G 2014 53
 |---|---|---|---|---|
 | 09.12.2013 | 01.07.2014 | Erlass | Erstfassung | K 2013 3767 \| G 2014 53 |
 | 20.06.2016 | 01.01.2018 | § 49 Abs. 3 | geändert | 2016 173 |
+| 28.11.2022 | 01.03.2023 | § 16 Abs. 2<sup>bis</sup> | eingefügt | G 2023-019 |
 
 [^1]: KR 2013 1722
 [^2]: SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
