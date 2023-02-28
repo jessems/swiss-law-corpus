@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.1"
 title: "Gesetz über den Kantonsrat"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/132.1/versions/1652/show_as_json"
+version: "2023-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/132.1/versions/1784/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13595"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Kantonsrat
 
 (Kantonsratsgesetz, KRG)
 
-vom 21.04.2005 (Stand 01.01.2018)
+vom 21.04.2005 (Stand 01.03.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -270,7 +270,7 @@ beschliesst:
 
 <sup>1</sup> Die Kommissionsberatungen dienen der freien Meinungsbildung.
 
-<sup>2</sup> Nicht bekannt gegeben werden dürfen:
+<sup>2</sup> Bis zur Beschlussfassung durch den Kantonsrat bzw. bis zum Abschluss der Kommissionsarbeit dürfen nicht bekannt gegeben werden: \*
 
 - a. dem Amtsgeheimnis unterstehende Gegenstände der Kommissionsberatungen;
 - b. die Urheber einzelner Meinungsäusserungen.
@@ -628,6 +628,8 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat erlässt zum Vollzug dieses Gesetzes eine Geschäftsordnung. Er regelt insbesondere den allgemeinen Ratsbetrieb, die Verfahrensordnung und die Protokollführung.
 
+<sup>2</sup> Er kann die Einsicht in amtliche Dokumente einschränken. \*
+
 ###### Art. 66 Änderung bisherigen Rechts
 
 <sup>1</sup> ...[^7]
@@ -654,7 +656,8 @@ geändert durch:
 - Nachtrag vom 15. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 15 und 27),
 - das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
 - Gesetz über die Anpassungen im Anschluss an die Evaluation der Justizreform (Rechtspflegebehörden) vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 54 und 2015, 6),
-- Nachtrag zum Bürgerrechtsgesetz vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018
+- Nachtrag zum Bürgerrechtsgesetz vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018,
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
 OGS 2005, 27
 
@@ -690,6 +693,8 @@ OGS 2005, 27
 | 31.05.2017 | 01.01.2018 | Art. 30 Abs. 1, a. | geändert | OGS 2017, 32 |
 | 31.05.2017 | 01.01.2018 | Art. 30 Abs. 1, b. | geändert | OGS 2017, 32 |
 | 31.05.2017 | 01.01.2018 | Art. 30 Abs. 1, f. | aufgehoben | OGS 2017, 32 |
+| 01.12.2022 | 01.03.2023 | Art. 28 Abs. 2 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 65 Abs. 2 | eingefügt | OGS 2022, 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -703,6 +708,7 @@ OGS 2005, 27
 | Art. 23 Abs. 1, d. | 26.06.2009 | 01.07.2009 | eingefügt | OGS 2009, 34 |
 | Art. 23 Abs. 3 | 15.03.2012 | 01.07.2012 | geändert | OGS 2012, 15 |
 | Art. 23 Abs. 4 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
+| Art. 28 Abs. 2 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 29 Abs. 1, e. | 11.03.2010 | 01.01.2012 | geändert | OGS 2010, 13 |
 | Art. 30 Abs. 1, a. | 25.01.2008 | 01.11.2008 | geändert | OGS 2008, 14 |
 | Art. 30 Abs. 1, a. | 11.03.2010 | 01.01.2012 | geändert | OGS 2010, 13 |
@@ -723,6 +729,7 @@ OGS 2005, 27
 | Art. 56 Abs. 4 | 15.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 15 |
 | Art. 61 Abs. 2 | 11.03.2010 | 01.01.2012 | geändert | OGS 2010, 13 |
 | Art. 61 Abs. 2 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 54 |
+| Art. 65 Abs. 2 | 01.12.2022 | 01.03.2023 | eingefügt | OGS 2022, 29 |
 
 [^1]: GDB 101.0
 [^2]: GDB 130.4
