@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2023-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/2121/show_as_json"
+version: "2023-03-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/2206/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GebT)
 
-vom 17.09.2019 (Stand 01.01.2023)
+vom 17.09.2019 (Stand 01.03.2023)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -357,9 +357,13 @@ beschliesst:
 - 7. Lebensbescheinigung
 - 8. umfangreiche Abklärungen
 
+###### Art. 18a \* Ausländerrechtliche Gebühren bei Höchstbeträgen des Bundesrechts
+
+<sup>1</sup> Der Kanton erhebt die Höchstbeträge nach der eidg. Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz, soweit dieser Beschluss nichts anderes vorsieht.
+
 ###### Art. 19 Aufenthalt von ausländischen Personen
 
-<sup>1</sup> Die Gebühren für Bewilligungen und andere Verfügungen über den Aufenthalt von ausländischen Personen (Ausländerverordnung) betragen:
+<sup>1</sup> Die Gebühren für Bewilligungen und andere Verfügungen über den Aufenthalt von ausländischen Personen betragen: \*
 
 - 1. Provisorische Bewilligung
 - 2. Androhung der Ausweisung
@@ -371,6 +375,7 @@ beschliesst:
 - 8. Eintrag einer Anmeldung, Zivilstands- oder Adressänderung
 - 9. Bestätigungen, Prüfung Verpflichtungserklärung
 - 10. Erteilung von schriftlichen Auskünften
+- 10a \* Verlängerung Ausweis N (Asylsuchende) und S (Schutzbedürftige), sofern ein Familienmitglied erwerbstätig ist
 - 11. Umfangreiche Abklärungen
 
 <sup>2</sup> Für besonders aufwändige Verrichtungen kann die Gebühr angemessen erhöht werden.
@@ -613,12 +618,18 @@ cGS 2019-23
 | 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 6. | geändert | 2022-34 |
 | 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 7. | geändert | 2022-34 |
 | 13.09.2022 | 01.01.2023 | Art. 35 Abs. 2, 8. | geändert | 2022-34 |
+| 14.02.2023 | 01.03.2023 | Art. 18a | eingefügt | 2023-3 |
+| 14.02.2023 | 01.03.2023 | Art. 19 Abs. 1 | geändert | 2023-3 |
+| 14.02.2023 | 01.03.2023 | Art. 19 Abs. 1, 10a | eingefügt | 2023-3 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 17.09.2019 | 01.01.2020 | Erstfassung | 2019-23 |
+| Art. 18a | 14.02.2023 | 01.03.2023 | eingefügt | 2023-3 |
+| Art. 19 Abs. 1 | 14.02.2023 | 01.03.2023 | geändert | 2023-3 |
+| Art. 19 Abs. 1, 10a | 14.02.2023 | 01.03.2023 | eingefügt | 2023-3 |
 | Art. 27 Abs. 5 | 21.12.2021 | 01.01.2022 | eingefügt | 2021-48 |
 | Art. 35 Abs. 1 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
 | Art. 35 Abs. 1, 1. | 13.09.2022 | 01.01.2023 | geändert | 2022-34 |
