@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211890/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ ten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 3 Die Kommandantin oder der Kommandant und die ihr oder ihm
 direkt unterstellten Offizierinnen und Offiziere bilden das Polizeikommando.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 1
 
@@ -89,8 +89,8 @@ Aspirantinnen
 und Aspiranten
 
 § 8. 1 Als Aspirantin oder Aspirant für das Polizeikorps kann aufgenommen werden, wer8
-1. bei Bewerbungseingang das 20. Altersjahr zurückgelegt und das
-35. Altersjahr noch nicht vollendet hat,
+1.16 bei Bewerbungseingang das 20. Altersjahr zurückgelegt und das
+40. Altersjahr noch nicht vollendet hat,
 
 2
 
@@ -98,7 +98,9 @@ Kantonspolizeiverordnung (KapoV)
 
 551.11
 
-2. das schweizerische Bürgerrecht und einen guten Leumund besitzt,
+2.
+
+das schweizerische Bürgerrecht und einen guten Leumund besitzt,
 3. eine Berufslehre mit eidgenössischem Fähigkeitsausweis oder eine
 gleichwertige Ausbildung erfolgreich abgeschlossen hat,
 4. die charakterlichen, geistigen und körperlichen Voraussetzungen
@@ -128,7 +130,7 @@ und Verordnungen ohne Ansehen der Person zu verzeigen, überhaupt Eure Verpflich
 2 Das Gelübde wird durch Handschlag und die Worte «Ich gelobe
 es» geleistet.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 3
 
@@ -230,7 +232,7 @@ bisherigen
 Rechts
 betreffend das Kantonspolizeikorps vom 8. Mai 1974 aufgehoben.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 5
 
@@ -270,6 +272,8 @@ Kraft seit 1. März 2021.
 Kraft seit 1. Januar 2022.
 15 Fassung gemäss RRB vom 27. Oktober 2021 (OS 76, 605; ABl 2021-11-05). In
 Kraft seit 1. Januar 2022.
+16 Fassung gemäss RRB vom 14. Dezember 2022 (OS 78, 78; ABl 2021-11-05). In
+Kraft seit 1. März 2023.
 2
 
 6
