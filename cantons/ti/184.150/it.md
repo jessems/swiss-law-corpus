@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "184.150"
 title: "Regolamento sulla gestione finanziaria e sulla contabilità dei comuni"
 lang: "it"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215032/it"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226424/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19675"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla gestione finanziaria e sulla contabilità dei comuni
 (RGFCC)
-(del 22 maggio 2019)
+del 22 maggio 2019 (stato 1° marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge organica comunale del 10 marzo 1987 (LOC),
@@ -191,15 +191,15 @@ Allestimento
 Art. 19
 accompagnato con un messaggio municipale con la giustificazione delle proposte.
 2Al messaggio sul preventivo va allegata la documentazione prevista per la presentazione del
-consuntivo all’art. 22, limitatamente alle lettere a - e opportunamente adattate.
+consuntivo all’art. 22, limitatamente alle lettere a - d, opportunamente adattate.3
 3Spese e ricavi prevedibili, compresi interessi e ammortamenti derivanti da investimenti non ancora
 votati, per i quali al momento della presentazione del preventivo manca ancora la necessaria base
-
+Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+3 Cpv. modificato dal R 25.1.2023; in vigore dal 1.3.2023 - BU 2023, 23.
 1
 2
 
-Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
 3
 
 184.150
@@ -227,7 +227,7 @@ accompagnato da un messaggio municipale che deve fornire informazioni sulle prin
 rispetto al preventivo; in particolare deve evidenziare e giustificare i sorpassi di credito delle singole
 voci.
 2Il messaggio deve dare indicazioni anche sul bilancio, nonché sul conto degli investimenti con
-particolare riguardo alle opere terminate e liquidate nell’anno in esame.3
+particolare riguardo alle opere terminate e liquidate nell’anno in esame.4
 Documentazione da allegare
 (art. 173 cpv. 2 LOC)
 1Al messaggio sul consuntivo va allegata la seguente documentazione:
@@ -242,7 +242,7 @@ c) la ricapitolazione per genere di conto a 4 cifre, con totali a 3 e a 2 cifre 
 del conto degli investimenti e del bilancio, con i confronti come alla lettera b);
 d) la ricapitolazione per dicasteri del conto economico e del conto degli investimenti con i subtotali
 fino all’ultimo grado di suddivisione ed i confronti come alla lettera b);
-e) la tabella dei cespiti;
+e) la tabella riassuntiva dei cespiti;5
 f) la tabella del controllo dei crediti di investimento, con in particolare gli importi utilizzati e ancora
 da utilizzare e, se possibile, una previsione di consuntivo;
 g) la tabella dei debiti;
@@ -251,7 +251,7 @@ i)
 l’elenco degli impegni eventuali;
 j)
 la tabella delle partecipazioni;
-k) …;4
+k) …;6
 l)
 il conto dei flussi dei mezzi liquidi per il fondo «liquidità e piazzamenti a breve termine» (no.
 100);
@@ -263,22 +263,22 @@ o) un’analisi finanziaria con il calcolo dei seguenti indicatori finanziari:
 – quota delle spese per interessi
 – debito pubblico netto I pro capite
 – quota degli investimenti
-– quota di capitale proprio;
-3
-4
-
-4
-
 Cpv. introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-Lett. abrogata dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+Lett. modificata dal R 25.1.2023; in vigore dal 1.3.2023 - BU 2023, 23.
+6 Lett. abrogata dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+4
+5
+
+4
 
 184.150
-p)
-
+– quota di capitale proprio;
 eventuali indicazioni supplementari che permettano una migliore valutazione dello stato del
 patrimonio, delle finanze e delle entrate, nonché dei rischi finanziari (contratti leasing finanziario
 non attivati, ecc.).
 2Il regolamento comunale può prevedere altri allegati.
+p)
+
 Capitolo sesto
 Crediti di investimento
 Messaggi relativi a investimenti rilevanti
@@ -297,7 +297,7 @@ Il termine dell’art. 13 cpv. 3 LOC è rispettato se entro la sua scadenza iniz
 del credito.
 Credito quadro
 (art. 175 LOC)
-Art. 265 1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
+Art. 267 1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
 programma generale la cui realizzazione è attuabile a tappe, quali la costruzione e/o la
 manutenzione straordinaria di strade, di sistemi di evacuazione e smaltimento delle acque, di
 impianti di approvvigionamento idrico, elettrico o del gas o di altre opere strutturali, come pure
@@ -330,13 +330,13 @@ secondo le regole dell’art. 176 cpv. 2 e 3 LOC.
 Capitolo settimo
 Moltiplicatore di imposta
 Disavanzo di bilancio
-(art. 159 cpv. 3 e 178 cpv. 2 LOC)
-5
+7
 
 Art. modificato dal R 5.2.2020; in vigore dal 1.4.2020 - BU 2020, 32.
 5
 
 184.150
+(art. 159 cpv. 3 e 178 cpv. 2 LOC)
 1In presenza di un disavanzo di bilancio, in occasione dell’approvazione del prossimo
 Art. 29
 preventivo, il moltiplicatore di imposta deve essere fissato in modo che il preventivo stesso preveda
@@ -346,7 +346,6 @@ l’ammortamento di un quarto del disavanzo di bilancio cumulato.
 dovrà essere pari ad almeno un terzo dello stesso, e così di seguito.
 3Per il calcolo dei precedenti capoversi fa stato l’ultimo gettito di imposta cantonale base accertato;
 il moltiplicatore è arrotondato al punto intero.
-
 Giustificazione delle proposte di modifica
 (art. 177 cpv. 3 LOC)
 Art. 30
@@ -401,6 +400,7 @@ un interesse analogo al tasso mediamente corrisposto dal comune sui suoi debiti 
 6
 
 184.150
+
 Rapporti con il comune - Deroghe al principio di causalità
 (art. 192e cpv. 3 LOC)
 1Una partecipazione finanziaria del comune alla gestione di un servizio assunto tramite
@@ -455,13 +455,11 @@ Il regolamento sulla gestione finanziaria e sulla contabilità dei comuni del 30
 Entrata in vigore
 Art. 41
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
-il 1° luglio 2019.6
+il 1° luglio 2019.
 Pubblicato nel BU 2019, 172.
-Allegato 17
-6
-7
+Allegato 18
+8
 
-Entrata in vigore: 1° luglio 2019 - BU 2019, 172.
 Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
 7
 
@@ -512,17 +510,13 @@ b) strade e piazze
 
 40 - 50
 
-- manufatti in legno o altri
-elementi naturali
+- manufatti in legno o altri elementi naturali
 
 4%
 
 5%
 
 20 - 25
-
-d) altre opere del genio civile
-(valutazione caso per caso)
 
 2%
 
@@ -564,14 +558,15 @@ d) altre opere del genio civile
 
 c) sistemazione corsi d’acqua e laghi
 
+d) altre opere del genio civile
+(valutazione caso per caso)
 e) depurazione acque:
 
 f)
 
-opere di protezione dalle
-valanghe
-
 2%
+
+opere di protezione dalle valanghe
 
 50
 
@@ -620,19 +615,17 @@ veicoli speciali
 
 5 - 15
 
-m) materiale informatico
-(HW e SW)
-
 20%
 
 25%
 
 4-5
 
-n) spese di pianificazione
-(PR, PGS, ecc.)
+m) materiale informatico (HW e SW)
 
 10%
+
+n) spese di pianificazione (PR, PGS, ecc.)
 
 10
 
@@ -647,7 +640,7 @@ q) contributi per investimenti di terzi
 
 secondo la durata di utilizzo del bene finanziato
 
-Allegato 28
+Allegato 29
 Tassi di ammortamento su investimenti del settore dell’approvvigionamento idrico
 (art. 17 cpv. 6)
 
@@ -657,13 +650,16 @@ distribuzione, condotte
 b) armature idrauliche: serbatoi, stazioni di pompaggio,
 camere di rottura e di distribuzione
 c) istallazioni di trattamento e disinfezione dell’acqua
-d) apparecchiatura di misurazione (inclusi contatori),
-di comando e di regolazione
+d) apparecchiatura di misurazione (inclusi contatori), di
+comando e di regolazione
 e) materiale informatico (HW e SW) e di telecomunicazione
 f) terreni non edificati
 g) mobili, veicoli, macchinari, attrezzature
-
-8
+h) studi e progetti generali (PGA)
+i) concessioni e diritti
+l) altre spese attivate
+m) opere dismesse e diritti giunti a scadenza
+9
 
 8
 
@@ -688,26 +684,20 @@ utilizzo (anni)
 15
 
 20%
-1%
-12,5%
-
 5
+1%
 100
+12,5%
 8
-
-Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
-
-184.150
-h) studi e progetti generali (PGA)
-i) concessioni e diritti
-l) altre spese attivate
-m) opere dismesse e diritti giunti a scadenza
-
 20%
 5
 secondo la loro durata
 secondo la loro durata
 azzeramento immediato
+
+Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+
+184.150
 del valore residuo
 
 9
