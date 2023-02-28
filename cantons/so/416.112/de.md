@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/5143/show_as_json"
+version: "2023-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/5320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsbildung
 
 (VBB)
 
-Vom 11.11.2008 (Stand 01.01.2022)
+Vom 11.11.2008 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -55,7 +55,7 @@ beschliesst:
 
 ###### § 3 Lehrwerkstätten und Lehrateliers (§ 7 GBB)
 
-<sup>1</sup> Das Zeitzentrum Uhrmacherschule Grenchen, als Teil des Berufsbildungszentrums BBZ Solothurn-Grenchen, führt eine Lehrwerkstätte.
+<sup>1</sup> Das ZeitZentrum Uhrmacherschule Grenchen, als Leistungsbereich des Berufsbildungszentrums BBZ Solothurn-Grenchen, führt eine Lehrwerkstätte.\*
 
 <sup>2</sup> Die Schule für Mode und Gestalten wird im Sinne eines Lehrateliers geführt. Sie ist dem Berufsbildungszentrum BBZ Olten eingegliedert.
 
@@ -158,20 +158,20 @@ beschliesst:
 
 <sup>3</sup> Dem Berufsbildungszentrum BBZ Solothurn-Grenchen mit Standorten in Solothurn und Grenchen gehören folgende Leistungsbereiche an:
 
-- a) die Gewerblich-Industrielle Berufsfachschule Solothurn;
-- b) die Gewerblich-Industrielle Berufsfachschule Grenchen;
-- c)\* die Kaufmännische Berufsfachschule Solothurn;
-- d) das Zeitzentrum (Uhrmacherschule) Grenchen;
-- e) das Erwachsenenbildungszentrum Solothurn-Grenchen.
+- a)\* die Gewerblich-Industrielle Berufsfachschule (GIBS) Solothurn;
+- b)\* die Gewerblich-Industrielle Berufsfachschule (GIBS) Grenchen;
+- c)\* die Kaufmännische Berufsfachschule (KBS) Solothurn;
+- d)\* das ZeitZentrum Uhrmacherschule Grenchen (ZZ GR);
+- e)\* das Erwachsenenbildungszentrum (EBZ) Solothurn-Grenchen.
 - f)\* …
 
 <sup>4</sup> Dem Berufsbildungszentrum BBZ Olten mit Standort in Olten gehören folgende Leistungsbereiche an:
 
-- a) die Gewerblich-Industrielle Berufsfachschule Olten;
-- b) die Kaufmännische Berufsfachschule Olten;
-- c) das Erwachsenenbildungszentrum Olten;
-- d)\* die Gesundheitlich-soziale Berufsfachschule Olten;
-- e)\* die Höhere Fachschule Pflege Olten.
+- a)\* die Gewerblich-Industrielle Berufsfachschule (GIBS) Olten;
+- b)\* die Kaufmännische Berufsfachschule (KBS) Olten;
+- c)\* das Erwachsenenbildungszentrum (EBZ) Olten;
+- d)\* die Gesundheitlich-Soziale Berufsfachschule (GSBS) Olten;
+- e)\* die Höhere Fachschule Pflege (HF Pflege) Olten.
 
 <sup>5</sup> …\*
 
@@ -230,8 +230,8 @@ beschliesst:
 <sup>1</sup> Leitungen der Leistungsbereiche sind
 
 - a) in den Berufsfachschulen: Rektoren oder Rektorinnen;
-- b)\* in den höheren Fachschulen und den Erwachsenenbildungs- und Weiterbildungszentren: Schulleiter oder Schulleiterinnen;
-- c)\* im BZ-GS: Rektor oder Rektorin.
+- b)\* in der höheren Fachschule und den Erwachsenenbildungszentren: Schulleiter oder Schulleiterinnen.
+- c)\* …
 
 <sup>2</sup> Die Leitungen der Leistungsbereiche
 
@@ -407,7 +407,7 @@ beschliesst:
 
 <sup>3</sup> Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch entscheidet das Amt.
 
-<sup>4</sup> Die Kurse werden durch Beiträge des Bundes, des Kantons und der Teilnehmenden finanziert.
+<sup>4</sup> …\*
 
 ###### § 40 Übertragung an Dritte
 
@@ -446,7 +446,8 @@ beschliesst:
 - a) dient der Information und Beratung Jugendlicher und Erwachsener sowie beteiligter Dritter (Erziehungsberechtigte, Lehrpersonen) im Zusammenhang mit der Wahl des Berufes, der Ausbildung, der Laufbahn und der Weiterbildung;
 - b) unterstützt die Lehrpersonen der Sekundarstufe I und II im Berufs- und Studienwahlunterricht der Lernenden;
 - c)\* hilft Jugendlichen und Erwachsenen bei der Zusammenstellung von Lernleistungen und Kompetenznachweisen;
-- d)\* führt die Fachstelle Case Management Berufsbildung (Fachstelle CM BB).
+- d)\* führt die Fachstelle Case Management Berufsbildung (Fachstelle CM BB);
+- e)\* führt die Fachstelle Berufsabschluss für Erwachsene (Fachstelle BAE).
 
 <sup>2</sup> Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und Bildungsinstitutionen aller Stufen zusammen.
 
@@ -462,6 +463,18 @@ beschliesst:
 <sup>2</sup> Sie sorgt über institutionelle Grenzen hinweg für ein planmässiges und koordiniertes Vorgehen mit dem Ziel, einen Abschluss auf der Sekundarstufe II herbeizuführen.
 
 <sup>3</sup> Das Angebot der Fachstelle CM BB richtet sich an Jugendliche ab dem zweiten Sekundarschuljahr und an Erwachsene bis zum 25. Altersjahr.
+
+###### § 45<sup>ter</sup>\* Fachstelle BAE
+
+<sup>1</sup> Die Fachstelle BAE unterstützt Erwachsene, die nachträglich eine berufliche Grundbildung abschliessen möchten, mit folgenden Massnahmen:
+
+- a) Beratung hinsichtlich des Zielberufes;
+- b) Information über den optimalen Weg zu einem erfolgreichen Abschluss;
+- c) Begleitung vor und während der Qualifikationsverfahren.
+
+<sup>2</sup> Sie informiert Betriebe, Institutionen und Wirtschaftsverbände über die Möglichkeiten des Berufsabschlusses für Erwachsene.
+
+<sup>3</sup> Das Angebot der Fachstelle BAE richtet sich an erwachsene Arbeitnehmende mit Berufserfahrung.
 
 ###### § 46 Beratungs- und Informationszentren (§ 42 GBB)
 
@@ -504,11 +517,11 @@ beschliesst:
 
 <sup>3</sup> Das Departement kann bei Bedarf ergänzende Kommissionen als Konsultativorgane einsetzen, die insbesondere die Zusammenarbeit mit der Wirtschaft fördern und unterstützen.
 
-###### § 51 Expertenkommissionen der höheren Fachschulen (§§ 25 und 46 GBB)
+###### § 51 Expertenkommission der höheren Fachschule (§§ 25 und 46 Abs. 3 GBB)\*
 
-<sup>1</sup> Der Regierungsrat setzt für die Aufsicht über die höheren Fachschulen je eine Expertenkommission ein.
+<sup>1</sup> Der Regierungsrat setzt für die Aufsicht über die HF Pflege eine Expertenkommission ein.\*
 
-<sup>2</sup> Die Expertenkommissionen üben die Aufsicht über die Abschluss- und Zwischenprüfungen aus.
+<sup>2</sup> Die Expertenkommission übt die Aufsicht über die Abschluss- und Zwischenprüfungen aus.\*
 
 ###### § 52 Beschwerdekommission der Berufsbildung (§ 49 GBB)
 
@@ -542,9 +555,9 @@ beschliesst:
 
 ###### § 57 Beiträge an die Ausbildungen von Berufsbildnerinnen und Berufsbildnern (§ 54 GBB)
 
-<sup>1</sup> Vom Kanton anerkannte Anbieter von Berufsbildnerkursen werden mit 300 Franken je teilnehmende Person aus Lehrbetrieben mit Standort im Kanton aus der Pauschale des Bundes entlastet.\*
+<sup>1</sup> Vom Kanton anerkannte Anbieter und Anbieterinnen von Berufsbildnerkursen werden mit maximal 7.50 Franken pro Lektion je teilnehmende Person mit Wohnsitz im Kanton oder aus Unternehmen mit Standort im Kanton aus der Pauschale des Bundes entlastet.\*
 
-<sup>2</sup> Beim Besuch eines ausserkantonalen Kurses von Teilnehmenden aus Lehrbetrieben mit Standort im Kanton entscheidet das Amt über den Subventionsbeitrag; dieser soll 300 Franken je teilnehmende Person nicht übersteigen.\*
+<sup>2</sup> …\*
 
 ###### § 58 Kosten von Prüfungen und anderen Qualifikationsverfahren (§ 56 GBB)
 
@@ -564,7 +577,7 @@ beschliesst:
 
 <sup>4</sup> Den kantonalen höheren Fachschulen werden 25 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.\*
 
-<sup>5</sup> Bereiten berufsorientierte Weiterbildungsangebote der kantonalen Berufsbildungszentren auf Berufs- oder höhere Fachprüfungen vor, werden für die Teilnehmenden aus dem Kanton Beiträge nach dem massgebenden interkantonalen Abkommen geleistet.
+<sup>5</sup> …\*
 
 ###### § 60 Investitionsbeiträge (§ 58 GBB)
 
@@ -644,6 +657,29 @@ GS 103, 136
 | 21.09.2021 | 01.01.2022 | § 48 Abs. 1, a) | eingefügt | GS 2021, 41 |
 | 21.09.2021 | 01.01.2022 | § 48 Abs. 1, b) | eingefügt | GS 2021, 41 |
 | 21.09.2021 | 01.01.2022 | § 48 Abs. 3 | geändert | GS 2021, 41 |
+| 31.01.2023 | 01.03.2023 | § 3 Abs. 1 | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 3, a) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 3, b) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 3, c) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 3, d) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 3, e) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 4, a) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 4, b) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 4, c) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 4, d) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 16 Abs. 4, e) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 22 Abs. 1, b) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 22 Abs. 1, c) | aufgehoben | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 39 Abs. 4 | aufgehoben | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 45 Abs. 1, d) | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 45 Abs. 1, e) | eingefügt | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 45<sup>ter</sup> | eingefügt | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 51 | Sachüberschrift geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 51 Abs. 1 | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 51 Abs. 2 | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 57 Abs. 1 | geändert | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 57 Abs. 2 | aufgehoben | GS 2023, 6 |
+| 31.01.2023 | 01.03.2023 | § 59 Abs. 5 | aufgehoben | GS 2023, 6 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -651,38 +687,61 @@ GS 103, 136
 |---|---|---|---|---|
 | Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | GS 103, 136 |
 | § 1<sup>bis</sup> | 21.02.2017 | 01.05.2017 | eingefügt | GS 2017, 3 |
+| § 3 Abs. 1 | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
+| § 16 Abs. 3, a) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
+| § 16 Abs. 3, b) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
 | § 16 Abs. 3, c) | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 47 |
+| § 16 Abs. 3, c) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
+| § 16 Abs. 3, d) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
+| § 16 Abs. 3, e) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
 | § 16 Abs. 3, f) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 54 |
+| § 16 Abs. 4, a) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
+| § 16 Abs. 4, b) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
+| § 16 Abs. 4, c) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
 | § 16 Abs. 4, d) | 29.01.2013 | 01.08.2013 | eingefügt | GS 2013, 3 |
 | § 16 Abs. 4, d) | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 47 |
+| § 16 Abs. 4, d) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
 | § 16 Abs. 4, e) | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
+| § 16 Abs. 4, e) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
 | § 16 Abs. 5 | 29.01.2013 | 01.08.2013 | aufgehoben | GS 2013, 3 |
 | § 22 Abs. 1, b) | 29.01.2013 | 01.08.2013 | geändert | GS 2013, 3 |
+| § 22 Abs. 1, b) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
 | § 22 Abs. 1, c) | 29.01.2013 | 01.08.2013 | eingefügt | GS 2013, 3 |
+| § 22 Abs. 1, c) | 31.01.2023 | 01.03.2023 | aufgehoben | GS 2023, 6 |
 | § 24<sup>bis</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
 | § 24<sup>ter</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
 | § 31<sup>bis</sup> | 05.03.2013 | 01.01.2014 | eingefügt | GS 2013, 8 |
 | § 31<sup>bis</sup> | 26.09.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 47 |
 | § 31<sup>bis</sup> Abs. 1 | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 47 |
+| § 39 Abs. 4 | 31.01.2023 | 01.03.2023 | aufgehoben | GS 2023, 6 |
 | § 45 Abs. 1, c) | 26.09.2017 | 01.01.2018 | geändert | GS 2017, 47 |
 | § 45 Abs. 1, d) | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
+| § 45 Abs. 1, d) | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
+| § 45 Abs. 1, e) | 31.01.2023 | 01.03.2023 | eingefügt | GS 2023, 6 |
 | § 45<sup>bis</sup> | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
+| § 45<sup>ter</sup> | 31.01.2023 | 01.03.2023 | eingefügt | GS 2023, 6 |
 | § 47 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 48 Abs. 1 | 21.09.2021 | 01.01.2022 | geändert | GS 2021, 41 |
 | § 48 Abs. 1, a) | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 41 |
 | § 48 Abs. 1, b) | 21.09.2021 | 01.01.2022 | eingefügt | GS 2021, 41 |
 | § 48 Abs. 3 | 21.09.2021 | 01.01.2022 | geändert | GS 2021, 41 |
 | § 48 Abs. 4 | 26.09.2017 | 01.01.2018 | eingefügt | GS 2017, 47 |
+| § 51 | 31.01.2023 | 01.03.2023 | Sachüberschrift geändert | GS 2023, 6 |
+| § 51 Abs. 1 | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
+| § 51 Abs. 2 | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
 | § 53 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 54 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 54 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 55 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 56 Abs. 3 | 26.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 47 |
 | § 57 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 57 Abs. 1 | 31.01.2023 | 01.03.2023 | geändert | GS 2023, 6 |
 | § 57 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 57 Abs. 2 | 31.01.2023 | 01.03.2023 | aufgehoben | GS 2023, 6 |
 | § 58 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 59 Abs. 3 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 59 Abs. 4 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
+| § 59 Abs. 5 | 31.01.2023 | 01.03.2023 | aufgehoben | GS 2023, 6 |
 
 [^1]: BGS 416.111.
 [^2]: BGS 416.111.
