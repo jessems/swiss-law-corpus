@@ -4,16 +4,16 @@ sr: "531.211.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/588"
 title: "Verordnung des WBF vom 7. Oktober 2019 über die Pflichtlagerfreigabe von Antiinfektiva"
 lang: "de"
-version: "2020-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/588/20201115/de/xml/fedlex-data-admin-ch-eli-cc-2019-588-20201115-de-xml-2.xml"
+version: "2023-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/588/20230301/de/xml/fedlex-data-admin-ch-eli-cc-2019-588-20230301-de-xml-3.xml"
 format: "akn"
 ---
 
 531.211.31
 
-Verordnung des WBF<br>über die Pflichtlagerfreigabe von Antiinfektiva**[^1]**
+Verordnung des WBF<br>über die Pflichtlagerfreigabe von Antiinfektiva[^1]
 
-vom 7. Oktober 2019 (Stand am 15. November 2020)
+vom 7. Oktober 2019 (Stand am 1. März 2023)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -27,7 +27,7 @@ Diese Verordnung gilt für folgende Antiinfektiva:
 
 | ATC-Code[^4] | Wirkstoff | Bemerkung |
 |---|---|---|
-| J01 | Antibiotika zur systemischen Anwendung | Parenterale Applikationen |
+| J01 | Antibiotika zur systemischen Anwendung | Alle Applikationen |
 | J02 | Antimykotika zur systemischen Anwendung | Parenterale Applikationen |
 
 ###### Art. 2 Höchstmenge
@@ -80,7 +80,7 @@ Diese Verordnung tritt am 1. November 2019 in Kraft.
 
 [^1]: Fassung gemäss Ziff. I der V des WBF vom 12. Okt. 2020, in Kraft seit 15. Nov. 2020 (AS 2020 4543).
 [^2]: SR 531.11
-[^3]: Fassung gemäss Ziff. I der V des WBF vom 12. Okt. 2020, in Kraft seit 15. Nov. 2020 (AS 2020 4543).
+[^3]: Fassung gemäss Ziff. I der V des WBF vom 13. Febr. 2023, in Kraft seit 1. März 2023 (AS 2023 81).
 [^4]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Website des Collaborating Centre for Drug Statistics Methodology der Weltgesundheitsorganisation (WHO) unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
 [^5]: SR 531
 [^6]: SR 531
