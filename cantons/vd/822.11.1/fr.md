@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/226557/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 jusqu'au 28.02.2023 (Passée)
+Entrée en vigueur dès le 01.03.2023 (Actuelle)
 Document généré le : 07.03.2023
 
 RÈGLEMENT
@@ -721,11 +721,11 @@ fin de chaque trimestre de l'année civile.
 
 Art. 10j
 
-Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8, 10, 12, 13
+Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8, 10, 12, 13, 15
 
 1 Le taux de cotisation prélevé sur les indemnités de chômage, ainsi que sur les prestations versées au
 
-titre de l'APGM, est fixé à 1.8%.
+titre de l'APGM, est fixé à 2.8%.
 
 Art. 10k
 
@@ -763,6 +763,19 @@ fournies. Ces tarifs sont déterminés par une convention conclue entre le SDE e
 l'organisme exerçant la fonction de médecin-conseil. A défaut de convention, le Conseil d'Etat fixe les
 tarifs par arrêté.
 
+Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
+Modifié par le règlement du 19.06.2013 entré en vigueur le 01.08.2013
+8
+Modifié par le règlement du 28.10.2015 entré en vigueur le 01.01.2016
+10 Modifié par le règlement du 08.03.2017 entré en vigueur le 01.04.2017
+12 Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+13 Modifié par le règlement du 10.11.2021 entré en vigueur le 01.01.2022
+15 Modifié par le règlement du 01.03.2023 entré en vigueur le 01.03.2023
+6
+7
+
+10
+
 Art. 10l
 
 Responsabilité de la gestion du fonds cantonal d'assurance perte de gain (Art. 19p
@@ -771,18 +784,6 @@ LEmp) 6
 1 Le SDE est responsable de la gestion administrative et financière du fonds cantonal d'assurance perte
 
 de gain.
-
-Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
-Modifié par le règlement du 19.06.2013 entré en vigueur le 01.08.2013
-8
-Modifié par le règlement du 28.10.2015 entré en vigueur le 01.01.2016
-10 Modifié par le règlement du 08.03.2017 entré en vigueur le 01.04.2017
-12 Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
-13 Modifié par le règlement du 10.11.2021 entré en vigueur le 01.01.2022
-6
-7
-
-10
 
 Section IV
 Art. 10m
@@ -830,6 +831,10 @@ Collaboration SPAS-SDE (Art. 22 LEmp)
 1 Le Service de prévoyance et d'aide sociales (ci-après : SPAS) et le SDE instituent un Comité de
 
 direction compétent, en particulier, pour :
+
+6
+4
+
 a.
 
 définir les modalités de collaboration, en particulier les échanges de données, entre le SPAS et le
@@ -844,18 +849,15 @@ c.
 soutenir et coordonner la formation commune aux assistants sociaux et aux conseillers en
 personnel.
 
-2 Le Comité de direction est composé de représentants des deux services. Les chefs du SPAS et du
-
-SDE décident de la composition et définissent les modalités de fonctionnement et de décision du
-Comité de direction.
-
-6
-4
-
 Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
 Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
 
 11
+
+2 Le Comité de direction est composé de représentants des deux services. Les chefs du SPAS et du
+
+SDE décident de la composition et définissent les modalités de fonctionnement et de décision du
+Comité de direction.
 
 Section Ibis
 Art. 12a
@@ -924,15 +926,16 @@ professionnelle.
 
 d'octroi du RI et qui n'ont le droit ni aux indemnités de l'assurance-chômage, ni aux prestations selon
 l'article 59d LACI[C] , peuvent bénéficier des mesures cantonales d'insertion professionnelle.
-[C] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
-
-d’insolvabilité (RS 837.0)
 
 4
 
 Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
 
 12
+
+[C] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+
+d’insolvabilité (RS 837.0)
 
 Art. 14
 
