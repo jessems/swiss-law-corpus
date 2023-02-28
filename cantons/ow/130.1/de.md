@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/130.1/versions/1650/show_as_json"
+version: "2023-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/130.1/versions/1782/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 08.06.1997 (Stand 01.01.2020)
+vom 08.06.1997 (Stand 01.03.2023)
 
 Das Volk des Kantons Obwalden,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### Art. 3 Information
 
-<sup>1</sup> Die Staatsverwaltung informiert von sich aus oder auf Anfrage über ihre Tätigkeit, soweit keine öffentliche oder schützenswerte private Interessen entgegenstehen.
+<sup>1</sup> Die Staatsverwaltung informiert von sich aus über ihre Tätigkeit, soweit keine öffentliche oder schützenswerte private Interessen entgegenstehen. \*
 
 ## 1.2. Verhältnis zum Kantonsrat
 
@@ -205,7 +205,7 @@ beschliesst:
 
 <sup>1</sup> Wer im Staatsdienst steht, unterliegt dem Amtsgeheimnis.
 
-<sup>2</sup> Geheimzuhalten sind Angelegenheiten, die ihrer Natur nach oder nach besonderer Vorschrift geheim sind.
+<sup>2</sup> Geheimzuhalten sind Angelegenheiten, die ihrer Natur nach oder nach besonderer Vorschrift geheim sind. Vorbehalten bleiben die Bestimmungen des Gesetzes über das Öffentlichkeitsprinzip. \*
 
 <sup>3</sup> Das Amtsgeheimnis besteht nach der Auflösung des Dienstverhältnisses weiter.
 
@@ -552,7 +552,8 @@ geändert durch:
 - Art. 105 und 106 des Finanzhaushaltsgesetzes vom 11. März 2010, in Kraft seit 1. Januar 2012 (OGS 2010, 13 und 20)
 - das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
 - Nachtrag vom 17. Dezember 2018 (OGS 2018, 44), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.08), in Kraft seit 1. Januar 2019 (OGS 2019, 3),
-- Nachtrag vom 28. Juni 2019 (OGS 2019, 30), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.03) , in Kraft seit 1. Januar 2020 (OGS 2019, 40)
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 30), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.03) , in Kraft seit 1. Januar 2020 (OGS 2019, 40),
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
 OGS 1997, 83
 
@@ -613,6 +614,8 @@ OGS 1997, 83
 | 17.12.2018 | 01.01.2019 | Art. 59 Abs. 1, b. | geändert | OGS 2018, 44 |
 | 17.12.2018 | 01.01.2019 | Art. 59 Abs. 1, c. | aufgehoben | OGS 2018, 44 |
 | 28.06.2019 | 01.01.2020 | Art. 64 Abs. 1 | geändert | OGS 2019, 30 |
+| 01.12.2022 | 01.03.2023 | Art. 3 Abs. 1 | geändert | OGS 2022, 29 |
+| 01.12.2022 | 01.03.2023 | Art. 36 Abs. 2 | geändert | OGS 2022, 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -621,6 +624,7 @@ OGS 1997, 83
 | Erlass | 08.06.1997 | 01.07.1997 | Erstfassung | OGS 1997, 83 |
 | Art. 1 Abs. 4 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 1 Abs. 4 | 25.01.2008 | 01.11.2008 | geändert | OGS 2008, 14 und 93 |
+| Art. 3 Abs. 1 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 6 Abs. 2 | 21.04.2005 | 30.06.2006 | aufgehoben | OGS 2005, 27 |
 | Art. 6 Abs. 3 | 21.04.2005 | 30.06.2006 | aufgehoben | OGS 2005, 27 |
 | Art. 7 Abs. 1 | 21.04.2005 | 30.06.2006 | geändert | OGS 2005, 27 |
@@ -653,6 +657,7 @@ OGS 1997, 83
 | Art. 34 Abs. 2 | 23.10.2003 | 01.01.2004 | aufgehoben | OGS 2003, 37 |
 | Art. 34 Abs. 3 | 29.11.1998 | 29.11.1998 | aufgehoben | OGS 1999, 49 |
 | Art. 35 | 21.04.2005 | 30.06.2006 | aufgehoben | OGS 2005, 27 |
+| Art. 36 Abs. 2 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 41 Abs. 1 | 11.03.2010 | 01.01.2012 | geändert | OGS 2010, 13 |
 | Art. 41 Abs. 3 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 41 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
