@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224163/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.01.2023)
+du 18.05.2005 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -3148,8 +3148,9 @@ Art. 164
 Résultats
 1
 Les principaux résultats de l’entretien d'évaluation périodique sont consignés
-par écrit. Pour certifier qu'ils en ont pris connaissance, les participants et participantes à l’entretien les signent ou les entérinent dans un document numérique propre à constituer une preuve fiable. *
-Ils sont conservés sous forme physique ou électronique dans le dossier personnel tenu par le service du personnel compétent. *
+par écrit. Les participantes et participants à l’entretien confirment avoir pris
+connaissance des résultats. *
+Les résultats sont conservés dans le dossier personnel du service du personnel compétent. *
 1a
 
 2
@@ -3335,7 +3336,7 @@ Art. 177
 Préparation et remise de l’engagement
 1
 L’unité administrative qui présente la demande établit le contrat portant sur
-l’octroi d’une contribution ou d’un congé ainsi que sur l’obligation de rembourser, et en remet une copie signée à l’Office du personnel.
+l’octroi d’une contribution ou d’un congé ainsi que sur l’obligation de rembourser, et en remet une copie à l’Office du personnel. *
 
 69
 
@@ -3792,11 +3793,9 @@ l’encaissement.
 Art. 207
 Voie de service
 1
-Sauf disposition contraire, les communications écrites ou électroniques entre
-les agents et agentes, les offices et les Directions ou la Chancellerie d’Etat se
-font par la voie de service. Pour les questions de personnel, les agents et
-agentes peuvent s'adresser directement au service du personnel des Directions, de la Chancellerie d’Etat, des unités administratives autonomes et des
-offices.
+Sauf disposition contraire, les communications entre les agents et agentes,
+les offices et les Directions ou la Chancellerie d’Etat se font par la voie de service. Pour les questions de personnel, les agents et agentes peuvent s'adresser directement au service du personnel des Directions, de la Chancellerie
+d’Etat, des unités administratives autonomes et des offices. *
 Art. 208
 Obligation d’aviser l’Office du personnel
 1
@@ -6388,8 +6387,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.06.2014
 01.06.2014
@@ -8609,10 +8608,13 @@ Annexe 2
 Annexe 3
 
 23.11.2022
+11.01.2023
 
 01.01.2023
+01.03.2023
 
 Annexe 4
+Art. 164 al. 1
 
 introduit
 modifié
@@ -8657,14 +8659,46 @@ Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
+modifié
 
 22-110
 22-110
 22-110
+23-006
 
 107
+Décision
+11.01.2023
+11.01.2023
+11.01.2023
 
 153.011.1
+Entrée en vigueur
+01.03.2023
+01.03.2023
+01.03.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 164 al. 1a
+Art. 177 al. 1
+Art. 207 al. 1
+
+modifié
+modifié
+modifié
+
+23-006
+23-006
+23-006
+
+153.011.1
+
+108
 
 Tableau des modifications par disposition
 Elément
@@ -8886,9 +8920,9 @@ titre modifié
 22-037
 17-057
 
-153.011.1
+109
 
-108
+153.011.1
 
 Elément
 
@@ -9124,9 +9158,9 @@ modifié
 08-114
 06-100
 
-109
-
 153.011.1
+
+110
 
 Elément
 
@@ -9362,9 +9396,9 @@ modifié
 22-110
 22-110
 
-153.011.1
+111
 
-110
+153.011.1
 
 Elément
 
@@ -9600,9 +9634,9 @@ modifié
 06-100
 16-084
 
-111
-
 153.011.1
+
+112
 
 Elément
 
@@ -9838,9 +9872,9 @@ modifié
 10-65
 14-28
 
-153.011.1
+113
 
-112
+153.011.1
 
 Elément
 
@@ -10076,9 +10110,9 @@ modifié
 14-96
 20-117
 
-113
-
 153.011.1
+
+114
 
 Elément
 
@@ -10314,9 +10348,9 @@ introduit
 08-114
 08-114
 
-153.011.1
+115
 
-114
+153.011.1
 
 Elément
 
@@ -10552,9 +10586,9 @@ modifié
 15-85
 17-057
 
-115
-
 153.011.1
+
+116
 
 Elément
 
@@ -10790,9 +10824,9 @@ modifié
 19-066
 22-110
 
-153.011.1
+117
 
-116
+153.011.1
 
 Elément
 
@@ -11028,9 +11062,9 @@ modifié
 06-100
 14-96
 
-117
-
 153.011.1
+
+118
 
 Elément
 
@@ -11266,9 +11300,9 @@ modifié
 19-066
 22-100
 
-153.011.1
+119
 
-118
+153.011.1
 
 Elément
 
@@ -11504,9 +11538,9 @@ titre modifié
 08-114
 12-93
 
-119
-
 153.011.1
+
+120
 
 Elément
 
@@ -11742,9 +11776,9 @@ modifié
 06-100
 22-110
 
-153.011.1
+121
 
-120
+153.011.1
 
 Elément
 
@@ -11793,7 +11827,7 @@ Art. 163 al. 2, c
 Art. 164 al. 1
 Art. 164 al. 1
 Art. 164 al. 1
-Art. 164 al. 1a
+Art. 164 al. 1
 
 13.09.2006
 11.11.2020
@@ -11838,7 +11872,7 @@ Art. 164 al. 1a
 09.11.2016
 11.11.2020
 23.11.2022
-11.11.2020
+11.01.2023
 
 Entrée en vigueur
 01.01.2007
@@ -11884,7 +11918,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2021
 01.01.2023
-01.01.2021
+01.03.2023
 
 Modification
 
@@ -11933,7 +11967,7 @@ modifié
 modifié
 modifié
 modifié
-introduit
+modifié
 
 06-100
 20-117
@@ -11978,16 +12012,18 @@ introduit
 16-084
 20-117
 22-110
-20-117
-
-121
+23-006
 
 153.011.1
+
+122
 
 Elément
 
 Décision
 
+Art. 164 al. 1a
+Art. 164 al. 1a
 Art. 164 al. 1a
 Art. 165 al. 1
 Art. 167 al. 1
@@ -12013,6 +12049,7 @@ Art. 175a al. 2
 Art. 175a al. 2, a
 Art. 175a al. 2, b
 Art. 176 al. 1
+Art. 177 al. 1
 Art. 178 al. 1
 Art. 178 al. 1a
 Art. 178 al. 2
@@ -12029,11 +12066,10 @@ Art. 181 al. 1
 Art. 181 al. 1
 Art. 181 al. 1, a
 Art. 181 al. 1, b
-Art. 182 al. 1
-Art. 185
-Art. 185 al. 1
 
+11.11.2020
 23.11.2022
+11.01.2023
 09.11.2016
 18.08.2010
 15.10.2008
@@ -12058,6 +12094,7 @@ Art. 185 al. 1
 06.11.2019
 06.11.2019
 15.10.2008
+11.01.2023
 17.10.2012
 23.11.2022
 17.10.2012
@@ -12074,12 +12111,11 @@ Art. 185 al. 1
 23.11.2022
 23.11.2022
 23.11.2022
-23.11.2022
-15.10.2008
-15.10.2008
 
 Entrée en vigueur
+01.01.2021
 01.01.2023
+01.03.2023
 01.01.2017
 01.01.2011
 01.01.2009
@@ -12104,6 +12140,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2009
+01.03.2023
 01.01.2013
 01.01.2023
 01.01.2013
@@ -12120,14 +12157,13 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
-01.01.2023
-01.01.2009
-01.01.2009
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -12154,6 +12190,7 @@ introduit
 introduit
 modifié
 modifié
+modifié
 introduit
 modifié
 introduit
@@ -12169,11 +12206,10 @@ modifié
 modifié
 introduit
 introduit
-modifié
-titre modifié
-modifié
 
+20-117
 22-110
+23-006
 16-084
 10-65
 08-114
@@ -12198,6 +12234,7 @@ modifié
 19-066
 19-066
 08-114
+23-006
 12-93
 22-110
 12-93
@@ -12214,18 +12251,18 @@ modifié
 22-110
 22-110
 22-110
-22-110
-08-114
-08-114
+
+123
 
 153.011.1
-
-122
 
 Elément
 
 Décision
 
+Art. 182 al. 1
+Art. 185
+Art. 185 al. 1
 Art. 185 al. 2
 Art. 185 al. 3
 Art. 187
@@ -12267,10 +12304,10 @@ Art. 196 al. 1, c
 Art. 196 al. 1, c
 Art. 196 al. 1, c
 Art. 196 al. 1, c
-Art. 196 al. 1, d
-Art. 196 al. 1, d
-Art. 196 al. 1, d
 
+23.11.2022
+15.10.2008
+15.10.2008
 15.10.2008
 23.11.2022
 15.10.2008
@@ -12312,11 +12349,11 @@ Art. 196 al. 1, d
 18.08.2010
 22.10.2014
 06.11.2019
-15.10.2008
-18.08.2010
-22.10.2014
 
 Entrée en vigueur
+01.01.2023
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2023
 01.01.2009
@@ -12358,14 +12395,14 @@ Entrée en vigueur
 01.01.2011
 01.01.2015
 01.01.2020
-01.01.2009
-01.01.2011
-01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
+titre modifié
+modifié
 introduit
 modifié
 abrogé
@@ -12406,11 +12443,11 @@ modifié
 introduit
 introduit
 modifié
-abrogé
-introduit
-introduit
 abrogé
 
+22-110
+08-114
+08-114
 08-114
 22-110
 08-114
@@ -12452,18 +12489,18 @@ abrogé
 10-65
 14-96
 19-066
-08-114
-10-65
-14-96
-
-123
 
 153.011.1
+
+124
 
 Elément
 
 Décision
 
+Art. 196 al. 1, d
+Art. 196 al. 1, d
+Art. 196 al. 1, d
 Art. 196 al. 1, e
 Art. 197 al. 1
 Art. 197 al. 1
@@ -12491,6 +12528,7 @@ Art. 204 al. 3, c
 Art. 204 al. 3, d
 Art. 204 al. 3, e
 Art. 204 al. 4
+Art. 207 al. 1
 Art. 209 al. 1
 Art. 209 al. 2
 Art. 209 al. 2, a
@@ -12504,11 +12542,10 @@ Art. 209 al. 2, f
 Art. 209 al. 2, g
 Art. 209 al. 3
 Art. 209 al. 3
-Art. 209 al. 4
-Art. 210 al. 1
-Art. 210 al. 1
-Art. 211 al. 1
 
+15.10.2008
+18.08.2010
+22.10.2014
 22.10.2014
 18.08.2010
 22.10.2014
@@ -12536,6 +12573,7 @@ Art. 211 al. 1
 09.11.2016
 09.11.2016
 13.09.2006
+11.01.2023
 15.10.2008
 15.10.2008
 15.10.2008
@@ -12549,12 +12587,11 @@ Art. 211 al. 1
 15.10.2008
 13.09.2006
 15.10.2008
-15.10.2008
-15.10.2008
-23.11.2022
-15.10.2008
 
 Entrée en vigueur
+01.01.2009
+01.01.2011
+01.01.2015
 01.01.2015
 01.01.2011
 01.01.2015
@@ -12582,6 +12619,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2007
+01.03.2023
 01.01.2009
 01.01.2009
 01.01.2009
@@ -12595,15 +12633,14 @@ Entrée en vigueur
 01.01.2009
 01.01.2007
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2023
-01.01.2009
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+abrogé
 modifié
 modifié
 modifié
@@ -12633,6 +12670,7 @@ abrogé
 abrogé
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -12642,13 +12680,12 @@ abrogé
 introduit
 abrogé
 introduit
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 
+08-114
+10-65
+14-96
 14-96
 10-65
 14-96
@@ -12676,6 +12713,7 @@ modifié
 16-084
 16-084
 06-100
+23-006
 08-114
 08-114
 08-114
@@ -12689,14 +12727,10 @@ modifié
 08-114
 06-100
 08-114
-08-114
-08-114
-22-110
-08-114
+
+125
 
 153.011.1
-
-124
 
 Elément
 
@@ -12706,6 +12740,10 @@ Modification
 
 Référence ROB
 
+15.10.2008
+15.10.2008
+23.11.2022
+15.10.2008
 18.08.2010
 06.11.2019
 15.10.2008
@@ -12739,6 +12777,10 @@ Référence ROB
 09.11.2016
 
 Entrée en vigueur
+01.01.2009
+01.01.2009
+01.01.2023
+01.01.2009
 01.01.2011
 01.01.2020
 01.01.2009
@@ -12771,6 +12813,10 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 
+Art. 209 al. 4
+Art. 210 al. 1
+Art. 210 al. 1
+Art. 211 al. 1
 Art. 211 al. 1
 Art. 211 al. 1
 Art. 211 al. 2
@@ -12809,11 +12855,11 @@ Titre T7
 Art. T7-1
 Titre T8
 Art. T8-1
-Titre T9
-Art. T9-1
-Annexe 1
-Annexe 1
 
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -12846,6 +12892,10 @@ introduit
 introduit
 introduit
 
+08-114
+08-114
+22-110
+08-114
 10-65
 19-066
 08-114
@@ -12892,10 +12942,6 @@ introduit
 11.11.2020
 06.04.2022
 06.04.2022
-23.11.2022
-23.11.2022
-26.10.2005
-22.02.2006
 
 01.01.2020
 01.01.2020
@@ -12903,10 +12949,6 @@ introduit
 01.01.2021
 01.05.2022
 01.05.2022
-01.01.2023
-01.01.2023
-01.01.2006
-01.01.2006
 
 introduit
 introduit
@@ -12914,10 +12956,6 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-Contenu modifié
-Contenu modifié
 
 19-066
 19-066
@@ -12925,19 +12963,19 @@ Contenu modifié
 20-117
 22-037
 22-037
-22-110
-22-110
-05-129
-06-34
-
-125
 
 153.011.1
+
+126
 
 Elément
 
 Décision
 
+Titre T9
+Art. T9-1
+Annexe 1
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -12958,6 +12996,10 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+23.11.2022
+23.11.2022
+26.10.2005
+22.02.2006
 24.05.2006
 16.05.2007
 28.11.2007
@@ -12979,6 +13021,10 @@ Annexe 1
 09.11.2016
 
 Entrée en vigueur
+01.01.2023
+01.01.2023
+01.01.2006
+01.01.2006
 01.08.2006
 01.08.2007
 01.03.2008
@@ -13057,24 +13103,19 @@ Annexe 3
 01.01.2023
 
 Annexe 4
-Annexe 4
-Annexe 4
-Annexe 4
 
 28.11.2007
-18.08.2010
-09.11.2016
-23.11.2022
 
 01.03.2008
-01.01.2011
-01.01.2017
-01.01.2023
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -13115,10 +13156,11 @@ Contenu modifié
 Titre et contenu
 modifiés
 introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+22-110
+22-110
+05-129
+06-34
 06-69
 07-61
 08-10
@@ -13155,6 +13197,36 @@ Contenu modifié
 22-110
 22-110
 08-10
+
+127
+
+153.011.1
+
+Elément
+
+Décision
+
+Annexe 4
+Annexe 4
+Annexe 4
+
+18.08.2010
+09.11.2016
+23.11.2022
+
+Entrée en vigueur
+01.01.2011
+01.01.2017
+01.01.2023
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
 10-65
 16-084
 22-110

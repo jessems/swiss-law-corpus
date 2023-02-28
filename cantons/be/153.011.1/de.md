@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224163/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.011.1
 
 Personalverordnung (PV)
-vom 18.05.2005 (Stand 01.01.2023)
+vom 18.05.2005 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 109 Absatz 1 des Personalgesetzes vom 16. September
@@ -3002,10 +3002,9 @@ Art. 164
 Ergebnisse
 1
 Die wesentlichen Ergebnisse des Mitarbeitergesprächs werden schriftlich
-festgehalten. Sie sind von den Gesprächspartnerinnen und -partnern im Sinne
-der Kenntnisnahme zu unterzeichnen oder in einem beweissicheren elektronischen Dokument zu bestätigen. *
-Sie werden beim zuständigen Personaldienst physisch oder elektronisch im
-Personaldossier abgelegt. *
+festgehalten. Die Gesprächspartnerinnen und -partner bestätigen die Kenntnisnahme der Ergebnisse. *
+Die Ergebnisse werden beim zuständigen Personaldienst im Personaldossier
+abgelegt. *
 1a
 
 2
@@ -3177,7 +3176,7 @@ angeordnet ist.
 Art. 177
 Ausfertigung und Einreichung der Verpflichtung
 1
-Die Antrag stellende Organisationseinheit fertigt den Vertrag über die Gewährung eines Beitrags und von Urlaub sowie über die Rückerstattungsverpflichtung aus und leitet eine unterzeichnete Kopie an das Personalamt weiter.
+Die Antrag stellende Organisationseinheit fertigt den Vertrag über die Gewährung eines Beitrags und von Urlaub sowie über die Rückerstattungsverpflichtung aus und leitet eine Kopie des abgeschlossenen Vertrags an das Personalamt weiter. *
 Art. 178
 Entstehen der Rückzahlungspflicht
 1
@@ -3593,7 +3592,9 @@ sicher.
 Art. 207
 Dienstweg
 1
-Wo nichts anderes bestimmt ist, hat der schriftliche oder elektronische Verkehr zwischen den Mitarbeiterinnen und Mitarbeitern, den Ämtern und den Direktionen und der Staatskanzlei auf dem Dienstweg zu erfolgen. In Personalfragen können sich die Mitarbeiterinnen und Mitarbeiter direkt an die Personaldienste der Direktionen, der Staatskanzlei, der selbstständigen Organisationseinheiten und der Ämter wenden.
+Wo nichts anderes bestimmt ist, hat der Verkehr zwischen den Mitarbeiterinnen und Mitarbeitern, den Ämtern und den Direktionen und der Staatskanzlei
+auf dem Dienstweg zu erfolgen. In Personalfragen können sich die Mitarbeiterinnen und Mitarbeiter direkt an die Personaldienste der Direktionen, der
+Staatskanzlei, der selbstständigen Organisationseinheiten und der Ämter wenden. *
 Art. 208
 Mitteilungspflicht an das Personalamt
 1
@@ -6170,8 +6171,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.06.2014
 01.06.2014
@@ -8332,10 +8333,22 @@ Anhang 2
 Anhang 3
 
 23.11.2022
+11.01.2023
+11.01.2023
+11.01.2023
+11.01.2023
 
 01.01.2023
+01.03.2023
+01.03.2023
+01.03.2023
+01.03.2023
 
 Anhang 4
+Art. 164 Abs. 1
+Art. 164 Abs. 1a
+Art. 177 Abs. 1
+Art. 207 Abs. 1
 
 Änderung
 eingefügt
@@ -8366,6 +8379,10 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 22-110
@@ -8394,6 +8411,10 @@ BAG-Fundstelle
 22-110
 22-110
 22-110
+23-006
+23-006
+23-006
+23-006
 
 153.011.1
 
@@ -11497,6 +11518,8 @@ Art. 163 Abs. 2, c
 Art. 164 Abs. 1
 Art. 164 Abs. 1
 Art. 164 Abs. 1
+Art. 164 Abs. 1
+Art. 164 Abs. 1a
 Art. 164 Abs. 1a
 Art. 164 Abs. 1a
 Art. 165 Abs. 1
@@ -11509,8 +11532,6 @@ Art. 169 Abs. 4
 Art. 171 Abs. 1
 Art. 171 Abs. 2
 Art. 172 Abs. 1
-Art. 172 Abs. 2
-Art. 175 Abs. 2
 
 153.011.1
 Beschluss
@@ -11545,8 +11566,10 @@ Beschluss
 09.11.2016
 11.11.2020
 23.11.2022
+11.01.2023
 11.11.2020
 23.11.2022
+11.01.2023
 09.11.2016
 18.08.2010
 15.10.2008
@@ -11557,8 +11580,6 @@ Beschluss
 17.10.2012
 17.10.2012
 13.09.2006
-13.09.2006
-06.11.2019
 
 Inkrafttreten
 01.01.2007
@@ -11592,8 +11613,10 @@ Inkrafttreten
 01.01.2017
 01.01.2021
 01.01.2023
+01.03.2023
 01.01.2021
 01.01.2023
+01.03.2023
 01.01.2017
 01.01.2011
 01.01.2009
@@ -11604,8 +11627,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2007
-01.01.2007
-01.01.2020
 
 Änderung
 eingefügt
@@ -11639,19 +11660,19 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -11686,8 +11707,10 @@ BAG-Fundstelle
 16-084
 20-117
 22-110
+23-006
 20-117
 22-110
+23-006
 16-084
 10-65
 08-114
@@ -11698,11 +11721,11 @@ BAG-Fundstelle
 12-93
 12-93
 06-100
-06-100
-19-066
 
 153.011.1
 Element
+Art. 172 Abs. 2
+Art. 175 Abs. 2
 Art. 175 Abs. 2, a
 Art. 175 Abs. 2, b
 Art. 175 Abs. 2, c
@@ -11717,6 +11740,7 @@ a
 Art. 175a Abs. 2,
 b
 Art. 176 Abs. 1
+Art. 177 Abs. 1
 Art. 178 Abs. 1
 Art. 178 Abs. 1a
 Art. 178 Abs. 2
@@ -11745,12 +11769,11 @@ Art. 191a Abs. 2
 Art. 191a Abs. 3
 Art. 192 Abs. 1
 Art. 192 Abs. 2
-Art. 193 Abs. 1
-Art. 194 Abs. 1
-Art. 194 Abs. 2
 
 118
 Beschluss
+13.09.2006
+06.11.2019
 06.11.2019
 13.09.2006
 13.09.2006
@@ -11763,6 +11786,8 @@ Beschluss
 06.11.2019
 
 Inkrafttreten
+01.01.2007
+01.01.2020
 01.01.2020
 01.01.2007
 01.01.2007
@@ -11775,6 +11800,8 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -11787,6 +11814,8 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+06-100
+19-066
 19-066
 06-100
 06-100
@@ -11807,6 +11836,7 @@ eingefügt
 19-066
 
 15.10.2008
+11.01.2023
 17.10.2012
 23.11.2022
 17.10.2012
@@ -11833,13 +11863,11 @@ eingefügt
 13.09.2006
 23.11.2022
 23.11.2022
-15.10.2008
-15.10.2008
-15.10.2008
 15.10.2008
 15.10.2008
 
 01.01.2009
+01.03.2023
 01.01.2013
 01.01.2023
 01.01.2013
@@ -11866,12 +11894,10 @@ eingefügt
 01.01.2007
 01.01.2023
 01.01.2023
-01.01.2009
-01.01.2009
-01.01.2009
 01.01.2009
 01.01.2009
 
+geändert
 geändert
 geändert
 eingefügt
@@ -11901,11 +11927,9 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
 
 08-114
+23-006
 12-93
 22-110
 12-93
@@ -11932,14 +11956,14 @@ geändert
 06-100
 22-110
 22-110
-08-114
-08-114
-08-114
 08-114
 08-114
 
 119
 Element
+Art. 193 Abs. 1
+Art. 194 Abs. 1
+Art. 194 Abs. 2
 Art. 194 Abs. 4
 Art. 194 Abs. 5
 Art. 194a
@@ -11982,12 +12006,12 @@ Art. 197 Abs. 3
 Art. 197 Abs. 3
 Art. 197 Abs. 4
 Art. 197 Abs. 4
-Art. 197 Abs. 5
-Art. 197 Abs. 6
-Art. 197 Abs. 7
 
 153.011.1
 Beschluss
+15.10.2008
+15.10.2008
+15.10.2008
 15.10.2008
 15.10.2008
 15.10.2008
@@ -12030,11 +12054,11 @@ Beschluss
 28.10.2015
 15.10.2008
 06.11.2019
-15.10.2008
-15.10.2008
-15.10.2008
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -12077,13 +12101,13 @@ Inkrafttreten
 01.01.2016
 01.01.2009
 01.01.2020
-01.01.2009
-01.01.2009
-01.01.2009
 
 Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -12124,11 +12148,11 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+08-114
+08-114
+08-114
 08-114
 08-114
 08-114
@@ -12171,12 +12195,12 @@ BAG-Fundstelle
 15-85
 08-114
 19-066
-08-114
-08-114
-08-114
 
 153.011.1
 Element
+Art. 197 Abs. 5
+Art. 197 Abs. 6
+Art. 197 Abs. 7
 Art. 200 Abs. 1
 Art. 200 Abs. 2
 Art. 201
@@ -12191,6 +12215,7 @@ Art. 204 Abs. 3, c
 Art. 204 Abs. 3, d
 Art. 204 Abs. 3, e
 Art. 204 Abs. 4
+Art. 207 Abs. 1
 Art. 209 Abs. 1
 Art. 209 Abs. 2
 Art. 209 Abs. 2, a
@@ -12218,13 +12243,12 @@ Art. 211 Abs. 2, b
 Art. 211 Abs. 2, c
 Art. 211 Abs. 2, c
 Art. 211 Abs. 2, d
-Art. 211 Abs. 2, e
-Art. 211 Abs. 3
-Art. 211 Abs. 4
-Art. 211 Abs. 5
 
 120
 Beschluss
+15.10.2008
+15.10.2008
+15.10.2008
 09.11.2016
 09.11.2016
 18.08.2010
@@ -12239,6 +12263,7 @@ Beschluss
 09.11.2016
 09.11.2016
 13.09.2006
+11.01.2023
 15.10.2008
 15.10.2008
 15.10.2008
@@ -12266,12 +12291,11 @@ Beschluss
 18.08.2010
 06.11.2019
 19.02.2014
-19.02.2014
-15.10.2008
-15.10.2008
-15.10.2008
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2017
 01.01.2017
 01.01.2011
@@ -12286,6 +12310,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2007
+01.03.2023
 01.01.2009
 01.01.2009
 01.01.2009
@@ -12313,12 +12338,11 @@ Inkrafttreten
 01.01.2011
 01.01.2020
 01.06.2014
-01.06.2014
-01.01.2009
-01.01.2009
-01.01.2009
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 Titel geändert
@@ -12335,6 +12359,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -12357,15 +12382,14 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+08-114
+08-114
+08-114
 16-084
 16-084
 10-65
@@ -12380,6 +12404,7 @@ BAG-Fundstelle
 16-084
 16-084
 06-100
+23-006
 08-114
 08-114
 08-114
@@ -12407,13 +12432,13 @@ BAG-Fundstelle
 10-65
 19-066
 14-28
-14-28
-08-114
-08-114
-08-114
 
 121
 Element
+Art. 211 Abs. 2, e
+Art. 211 Abs. 3
+Art. 211 Abs. 4
+Art. 211 Abs. 5
 Art. 211 Abs. 6
 Art. 211 Abs. 6
 Art. 211 Abs. 7
@@ -12453,13 +12478,13 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
 
 153.011.1
 Beschluss
+19.02.2014
+15.10.2008
+15.10.2008
+15.10.2008
 15.10.2008
 23.03.2011
 18.08.2010
@@ -12479,6 +12504,10 @@ Beschluss
 09.11.2016
 
 Inkrafttreten
+01.06.2014
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.06.2011
 01.01.2011
@@ -12498,6 +12527,10 @@ Inkrafttreten
 01.01.2017
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -12517,6 +12550,10 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+14-28
+08-114
+08-114
+08-114
 08-114
 11-33
 10-65
@@ -12564,10 +12601,6 @@ eingefügt
 26.10.2011
 17.10.2012
 17.10.2012
-19.02.2014
-22.10.2014
-29.10.2014
-28.10.2015
 
 01.01.2020
 01.01.2020
@@ -12590,10 +12623,6 @@ eingefügt
 01.01.2012
 01.01.2013
 01.01.2012
-01.06.2014
-01.01.2014
-01.01.2015
-01.01.2016
 
 eingefügt
 eingefügt
@@ -12603,10 +12632,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -12642,10 +12667,6 @@ Inhalt geändert
 11-129
 12-93
 12-93
-14-28
-14-96
-14-100
-15-85
 
 153.011.1
 
@@ -12656,14 +12677,26 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 
 Beschluss
+19.02.2014
+22.10.2014
+29.10.2014
+28.10.2015
 20.01.2016
 08.06.2016
 26.10.2016
 09.11.2016
 
 Inkrafttreten
+01.06.2014
+01.01.2014
+01.01.2015
+01.01.2016
 01.03.2016
 01.08.2016
 01.01.2017
@@ -12745,6 +12778,10 @@ Anhang 4
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -12772,6 +12809,10 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-28
+14-96
+14-100
+15-85
 16-007
 16-042
 16-070
