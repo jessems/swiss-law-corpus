@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.1"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.1/versions/1722/show_as_json"
+version: "2023-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.1/versions/1786/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13864"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsgesetz
 
 (FHG)
 
-vom 11.03.2010 (Stand 01.01.2021)
+vom 11.03.2010 (Stand 01.03.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -986,7 +986,7 @@ Sie führen dazu die notwendigen Kontrollen.
 
 ###### Art. 87 Berichterstattung
 
-<sup>1</sup> Über die Prüfungen werden schriftliche Berichte erstellt.
+<sup>1</sup> Über die Prüfungen werden schriftliche Berichte erstellt. Diese unterliegen nicht dem Gesetz über das Öffentlichkeitsprinzip. \*
 
 <sup>2</sup> Bei Beanstandungen von erheblicher Bedeutung unterrichtet die Finanzkontrolle die zuständige Departementsvorsteherin oder den zuständigen Departementsvorsteher bzw. das Obergerichtspräsidium sowie das Finanzdepartement. Die Finanzkontrolle kann in ihrem Bericht Anträge stellen.
 
@@ -1159,7 +1159,8 @@ geändert durch:
 - Nachtrag vom 26. Januar 2012, Botschaft und Vorlage des Regierungsrats vom 18. Oktober 2011, Kantonsratsprotokoll vom 1. Dezember 2011 und 26. Januar 2012 (22.11.06), in Kraft seit 1. März 2012 (OGS 2012, 6 und 12),
 - Nachtrag vom 23. April 2015, Botschaft und Vorlage des Regierungsrats vom 27. Januar 2015, Kantonsratsprotokoll vom 12. März und 23. April 2015 (22.15.01), in Kraft seit 1. Juli 2015 (OGS 2015, 19 und 31),
 - Nachtrag vom 17. Dezember 2018 (OGS 2018, 47, OGS 2019, 24), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratsprotokoll vom 5. und 17. Dezember 2018 (22.18.10), angenommen an der Volksabstimmung vom 19. Mai 2019 (OGS 2019, 11, OGS 2019, 24 bis 26), in Kraft seit 1. Januar 2019 (OGS 2019, 27),
-- Nachtrag vom 22. Oktober 2020 (OGS 2020, 44), Botschaft und Vorlage des Regierungsrats vom 30. Juni 2020 (22.20.05), Kantonsratsprotokoll vom 10. September 2020 und 22. Oktober 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 50)
+- Nachtrag vom 22. Oktober 2020 (OGS 2020, 44), Botschaft und Vorlage des Regierungsrats vom 30. Juni 2020 (22.20.05), Kantonsratsprotokoll vom 10. September 2020 und 22. Oktober 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 50),
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
 
 OGS 2010, 13
 
@@ -1292,6 +1293,7 @@ OGS 2010, 13
 | 22.10.2020 | 01.01.2021 | Art. 58 Abs. 1 | geändert | OGS 2020, 44 |
 | 22.10.2020 | 01.01.2021 | Art. 71 Abs. 3 | geändert | OGS 2020, 44 |
 | 22.10.2020 | 01.01.2021 | Art. 103a Abs. 2 | geändert | OGS 2020, 44 |
+| 01.12.2022 | 01.03.2023 | Art. 87 Abs. 1 | geändert | OGS 2022, 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1404,6 +1406,7 @@ OGS 2010, 13
 | Art. 74 Abs. 2, a. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 74 Abs. 2, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 74 Abs. 4 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 87 Abs. 1 | 01.12.2022 | 01.03.2023 | geändert | OGS 2022, 29 |
 | Art. 94 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 94 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 99 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
