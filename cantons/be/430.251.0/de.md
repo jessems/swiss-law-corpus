@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224181/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.01.2023)
+vom 28.03.2007 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -794,7 +794,7 @@ Die Schulleitung bewilligt bezahlte Kurzurlaube im Einzelfall wie folgt: *
 a * bis zu drei Arbeitstage pro Ereignis wegen plötzlicher Erkrankung einer
 oder eines nahen Familienangehörigen, höchstens aber zehn Arbeitstage
 pro Schuljahr,
-a1 * bis zu vier Arbeitstage pro Ereignis wegen des Todes einer oder eines nahen Familienagehörigen,
+a1 * bis zu vier Arbeitstage pro Ereignis wegen des Todes einer oder eines nahen Familienangehörigen,
 b * ein Arbeitstag pro Schuljahr wegen eigener Heirat oder eigenen Wohnungswechsels,
 c * im Rahmen der benötigten Zeit wegen anderer dringender privater oder
 familiärer Verpflichtungen, die sich nicht ausserhalb der Unterrichtszeit erledigen lassen,
@@ -1027,12 +1027,11 @@ Art. 65
 Dokumentation und Ablage der Ergebnisse
 1
 Das Ergebnis der Zielüberprüfung sowie die neu vereinbarten Ziele und
-Massnahmen werden schriftlich festgehalten. Sie sind von den am Gespräch
-beteiligten Personen im Sinne der Kenntnisnahme zu unterzeichnen oder in einem beweissicheren elektronischen Dokument zu bestätigen. *
+Massnahmen werden schriftlich festgehalten. Die Gesprächspartnerinnen und partner bestätigen die Kenntnisnahme der Ergebnisse. *
 2
 
-Sie werden beim zuständigen Personaldienst physisch oder elektronisch im
-Personaldossier abgelegt. *
+Die Ergebnisse werden beim zuständigen Personaldienst im Personaldossier
+abgelegt. *
 Art. 66
 Vorgehen bei Differenzen
 1
@@ -1058,14 +1057,15 @@ im Selbststudium.
 Sie kann auch schulintern von den Schulleitungen und von den Kollegien geplant und durchgeführt werden.
 2
 
-23
-
-430.251.0
-
 Art. 68
 Obligatorische Weiterbildungsveranstaltungen
 1
 Die Bildungs- und Kulturdirektion kann Weiterbildungsveranstaltungen als obligatorisch erklären. *
+
+23
+
+430.251.0
+
 Art. 69
 Nachweis der Weiterbildung
 1
@@ -1109,20 +1109,19 @@ Art. 72
 1
 Für die übrigen Weiterbildungsveranstaltungen kann der Kanton je nach
 Massgabe des dienstlichen Interesses die Kosten für die Veranstaltungen sowie allfällige Stellvertretungskosten ganz oder teilweise übernehmen.
+Die Bildungs- und Kulturdirektion kann für übrige Weiterbildungsveranstaltungen die Kostenübernahme direkt mit einer Institution vereinbaren, welche die
+entsprechenden Weiterbildungsveranstaltungen anbietet. *
+2
 
 430.251.0
 
 24
 
-Die Bildungs- und Kulturdirektion kann für übrige Weiterbildungsveranstaltungen die Kostenübernahme direkt mit einer Institution vereinbaren, welche die
-entsprechenden Weiterbildungsveranstaltungen anbietet. *
-2
-
-3
-
 Besteht keine Vereinbarung gemäss Absatz 2, können Lehrkräfte an Schulen
 gemäss Artikel 2 Absatz 1 Buchstaben a bis c LAG ein Gesuch um ganze oder
 teilweise Übernahme der Kosten einreichen, wobei dem Gesuch die Stellungnahme der Schulleitung beizulegen ist: *
+3
+
 a * im deutschsprachigen Kantonsteil unterrichtende Lehrkräfte nach dem
 Besuch der Veranstaltung beim Amt für Kindergarten, Volksschule und
 Beratung und
@@ -1131,13 +1130,12 @@ Besuch der Veranstaltung bei der Pädagogischen Hochschule der Kantone Bern, Jur
 4
 Die Schulleitung kann für Weiterbildungsveranstaltungen des Lehrerkollegiums ein Gesuch um Übernahme der Kosten bei den in Absatz 3 genannten
 Stellen einreichen. *
-5
-
 Bei Lehrkräften an Schulen gemäss Artikel 2 Absatz 1 Buchstaben e, g und h
 LAG, die Weiterbildungsveranstaltungen besuchen, für die keine Vereinbarung
 gemäss Absatz 2 besteht, entscheiden die Schulleitungen je nach Massgabe
 des dienstlichen Interesses über die ganze oder teilweise Übernahme der
 Kosten. *
+5
 
 7.2.2a Rückzahlungspflicht an Schulen der Sekundarstufe II und
 höheren Fachschulen *
@@ -1147,19 +1145,19 @@ Werden an die Kosten von Weiterbildungen Beiträge von über 3000 Franken
 geleistet oder wird ein bezahlter Urlaub von insgesamt mehr als zehn Arbeitstagen gewährt, hat sich die Lehrkraft an Schulen gemäss Artikel 2 Absatz 1
 Buchstaben e bis h LAG vor der Veranstaltung schriftlich zur Rückzahlung der
 Aufwendungen zu verpflichten.
-2
-
 Die Artikel 176 und 178a bis 182 PV sind sinngemäss anwendbar. Für die Befreiung von der Rückzahlungspflicht sowie Berechnung und Rechnungsstellung
 gemäss den Artikeln 181 und 182 PV ist das Amt für zentrale Dienste der Bil dungs- und Kulturdirektion zuständig. *
+2
 
-25
-
-430.251.0
+3
 
 Die Rückzahlungspflicht entsteht, wenn die betroffene Lehrkraft die Ausbildung aus privaten Gründen abbricht oder während der Ausbildung oder nach
 deren Abschluss innerhalb einer bestimmten Frist die Lehrtätigkeit an einer der
 Lehreranstellungsgesetzgebung unterstellten Schule beendet.
-3
+
+25
+
+430.251.0
 
 7.2.3 Bildungsurlaub
 Art. 73
@@ -1198,20 +1196,19 @@ Die Kommission für Bildungsurlaube für den deutschsprachigen Kantonsteil
 beantragt dem Amt für Kindergarten, Volksschule und Beratung die Bewilligung
 oder Ablehnung der Gesuche um Bildungsurlaube von im deutschsprachigen
 Kantonsteil unterrichtenden Lehrkräften der Volksschule. *
+Die zuständige Abteilung des Mittelschul- und Berufsbildungsamtes verfügt
+die Bewilligung oder Ablehnung der Gesuche um Bildungsurlaube von Lehrkräften der Sekundarstufe II und der höheren Fachschulen, die im deutschsprachigen Kantonsteil unterrichten. *
+2
 
 430.251.0
 
 26
 
-Die zuständige Abteilung des Mittelschul- und Berufsbildungsamtes verfügt
-die Bewilligung oder Ablehnung der Gesuche um Bildungsurlaube von Lehrkräften der Sekundarstufe II und der höheren Fachschulen, die im deutschsprachigen Kantonsteil unterrichten. *
-2
-
-3
-
 Die Kommission für Bildungsurlaube für den französischsprachigen Kantonsteil beantragt der französischsprachigen Abteilung des Amtes für Kindergarten,
 Volksschule und Beratung oder der zuständigen Abteilung des Mittelschul- und
 Berufsbildungsamtes die Bewilligung oder Ablehnung der Gesuche um Bildungsurlaube von im französischsprachigen Kantonsteil unterrichtenden Lehrkräften. *
+3
+
 Art. 76
 Berichterstattung
 1
@@ -1226,25 +1223,24 @@ Art. 78
 Stellvertretung
 1
 Eine qualifizierte Stellvertretung muss sichergestellt sein.
+2
+
 Die Stellvertretungskosten für Lehrkräfte, denen ein Bildungsurlaub gewährt
 worden ist, unterliegen der Lastenverteilung, soweit die Aufwendungen durch
 Lehrkräfte der Volksschule verursacht werden. *
-2
-
 Art. 79
 Verpflichtung zum Schuldienst
 1
 Lehrkräfte, die vor Ablauf von drei Jahren nach dem Bildungsurlaub den bernischen Schuldienst verlassen, haben für jedes nicht vollendete Schuljahr die
 Urlaubskosten im Umfang von einem Drittel zurückzuerstatten. Vorbehalten
 bleiben der Austritt infolge Krankheit, Unfall oder Kündigung durch die Anstellungsbehörde.
+Die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der
+Bildungs- und Kulturdirektion kann den Rückerstattungsanspruch mit der Lohnforderung verrechnen, soweit dadurch nicht ins betreibungsrechtliche Existenzminimum eingegriffen wird. *
+2
 
 27
 
 430.251.0
-
-Die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der
-Bildungs- und Kulturdirektion kann den Rückerstattungsanspruch mit der Lohnforderung verrechnen, soweit dadurch nicht ins betreibungsrechtliche Existenzminimum eingegriffen wird. *
-2
 
 Art. 80
 
@@ -1288,17 +1284,17 @@ Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg.
 4
 Die Präsidentin oder der Präsident der jeweiligen Kommission wird von der
 Bildungs- und Kulturdirektion bestimmt. *
-
-430.251.0
-
-28
-
 Art. 81
 2 Amtsdauer und Wiederwählbarkeit
 1
 Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre. Die Mitglieder
 der deutsch- und der französischsprachigen Kommission können für zwei volle
 Amtsdauern gewählt werden.
+
+430.251.0
+
+28
+
 Art. 82
 3 Sitzungen und Beschlüsse
 1
@@ -1330,15 +1326,7 @@ Rechnung gestellt.
 
 3
 
-1)
-
 Die Artikel 200 und 201 PV kommen sinngemäss zur Anwendung.
-
-BSG 152.256
-
-29
-
-430.251.0
 
 8.2 Nebenbeschäftigung
 Art. 85
@@ -1346,29 +1334,38 @@ Grundsatz
 1
 Die Lehrkräfte dürfen keine ehrenamtlichen oder entschädigten Nebenbeschäftigungen ausüben, die eine geregelte und sorgfältige Erfüllung des
 Berufsauftrags beeinträchtigen.
-2
+
+1)
+
+BSG 152.256
+
+29
+
+430.251.0
 
 Eine Beeinträchtigung liegt insbesondere vor, wenn ein Interessenkonflikt besteht oder die Lehrkraft dauernd oder erheblich beansprucht wird. Untersagt
 sind ebenfalls Nebenbeschäftigungen, die mit der Tätigkeit als Lehrkraft nicht
 vereinbar sind.
-Die Lehrkräfte sind verpflichtet, der Anstellungsbehörde alle entschädigten
-Nebenbeschäftigungen zu melden sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht begründen können. Einer gesetzlichen Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht offenzulegen.
+2
+
 3
 
+Die Lehrkräfte sind verpflichtet, der Anstellungsbehörde alle entschädigten
+Nebenbeschäftigungen zu melden sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht begründen können. Einer gesetzlichen Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht offenzulegen.
 Art. 86
 Bewilligungspflicht
 1
 Meldepflichtige Nebenbeschäftigungen müssen durch die Anstellungsbehörde
 bewilligt werden. Vorbehalten bleiben Absatz 2 und Artikel 87.
-2
-
 Für meldepflichtige Nebenbeschäftigungen von Lehrkräften mit kleinen Pensen ist keine Bewilligung erforderlich, wenn sich die Nebenbeschäftigung und
 die Erfüllung des Berufsauftrags zusammen im Rahmen der Jahresarbeitszeit
 bewegen und kein Interessenkonflikt besteht.
-Ändern sich Art oder Umfang einer bewilligten Nebenbeschäftigung erheblich,
-muss eine neue Bewilligung eingeholt werden.
+2
+
 3
 
+Ändern sich Art oder Umfang einer bewilligten Nebenbeschäftigung erheblich,
+muss eine neue Bewilligung eingeholt werden.
 Art. 87
 Generell erlaubte Nebenbeschäftigungen
 1
@@ -3389,6 +3386,8 @@ Beschluss
 23.11.2022
 23.11.2022
 23.11.2022
+11.01.2023
+11.01.2023
 
 44
 Inkrafttreten
@@ -3415,6 +3414,8 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2023
+01.03.2023
 
 Element
 Art. 95 Abs. 1
@@ -3440,6 +3441,8 @@ Art. 49 Abs. 4
 Art. 49a
 Art. 64 Abs. 1
 Anhang 3A
+Art. 65 Abs. 1
+Art. 65 Abs. 2
 
 Änderung
 geändert
@@ -3465,6 +3468,8 @@ geändert
 eingefügt
 geändert
 Inhalt geändert
+geändert
+geändert
 
 BAG-Fundstelle
 21-067
@@ -3490,6 +3495,8 @@ BAG-Fundstelle
 22-110
 22-110
 22-110
+23-006
+23-006
 
 45
 
@@ -4448,6 +4455,8 @@ Art. 61 Abs. 1
 Art. 61 Abs. 1
 Art. 64 Abs. 1
 Art. 65 Abs. 1
+Art. 65 Abs. 1
+Art. 65 Abs. 2
 Art. 65 Abs. 2
 Art. 66 Abs. 1
 Art. 66 Abs. 2, a
@@ -4472,8 +4481,6 @@ Art. 72 Abs. 4
 Art. 72 Abs. 5
 Titel 7.2.2a
 Art. 72a
-Art. 72a Abs. 2
-Art. 73 Abs. 1
 
 430.251.0
 Beschluss
@@ -4496,7 +4503,9 @@ Beschluss
 26.02.2014
 23.11.2022
 11.11.2020
+11.01.2023
 11.11.2020
+11.01.2023
 03.03.2010
 03.03.2010
 10.01.2013
@@ -4520,8 +4529,6 @@ Beschluss
 26.02.2014
 26.02.2014
 26.02.2014
-01.09.2021
-01.09.2021
 
 Inkrafttreten
 01.01.2023
@@ -4543,7 +4550,9 @@ Inkrafttreten
 01.08.2014
 01.01.2023
 01.01.2021
+01.03.2023
 01.01.2021
+01.03.2023
 01.08.2010
 01.08.2010
 01.08.2013
@@ -4567,8 +4576,6 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
-01.11.2021
-01.11.2021
 
 Änderung
 geändert
@@ -4590,32 +4597,32 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-geändert
-geändert
+eingefügt
 
 BAG-Fundstelle
 22-110
@@ -4637,7 +4644,9 @@ BAG-Fundstelle
 14-31
 22-110
 20-117
+23-006
 20-117
+23-006
 10-27
 10-27
 13-9
@@ -4661,11 +4670,11 @@ BAG-Fundstelle
 14-31
 14-31
 14-31
-21-067
-21-067
 
 430.251.0
 Element
+Art. 72a Abs. 2
+Art. 73 Abs. 1
 Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 3
@@ -4709,11 +4718,11 @@ Art. 91 Abs. 3
 Art. 92
 Art. 92 Abs. 1
 Art. 92 Abs. 2
-Art. 92 Abs. 2
-Art. 92 Abs. 3
 
 50
 Beschluss
+01.09.2021
+01.09.2021
 10.01.2013
 01.09.2021
 01.09.2021
@@ -4757,10 +4766,10 @@ Beschluss
 26.02.2014
 26.02.2014
 10.01.2013
-26.02.2014
-26.02.2014
 
 Inkrafttreten
+01.11.2021
+01.11.2021
 01.08.2013
 01.11.2021
 01.11.2021
@@ -4804,10 +4813,10 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2013
-01.08.2015
-01.08.2015
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4851,10 +4860,10 @@ geändert
 Titel geändert
 geändert
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
+21-067
+21-067
 13-9
 21-067
 21-067
@@ -4898,11 +4907,11 @@ BAG-Fundstelle
 14-31
 14-31
 13-9
-14-31
-14-31
 
 51
 Element
+Art. 92 Abs. 2
+Art. 92 Abs. 3
 Art. 92 Abs. 3
 Titel 9.2b
 Titel 9.2b
@@ -4946,11 +4955,11 @@ Titel T3
 Art. T3-1
 Art. T3-2
 Anhang 1
-Anhang 1
-Anhang 1
 
 430.251.0
 Beschluss
+26.02.2014
+26.02.2014
 01.09.2021
 26.02.2014
 05.07.2017
@@ -4994,10 +5003,10 @@ Beschluss
 06.04.2022
 06.04.2022
 08.04.2009
-03.03.2010
-26.02.2014
 
 Inkrafttreten
+01.08.2015
+01.08.2015
 01.11.2021
 01.08.2015
 01.08.2017
@@ -5041,10 +5050,10 @@ Inkrafttreten
 01.05.2022
 01.05.2022
 01.08.2009
-01.08.2010
-01.08.2014
 
 Änderung
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -5088,10 +5097,10 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+14-31
+14-31
 21-067
 14-31
 17-036
@@ -5135,11 +5144,11 @@ BAG-Fundstelle
 22-037
 22-037
 09-46
-10-27
-14-31
 
 430.251.0
 Element
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -5166,6 +5175,8 @@ Anhang 4
 
 52
 Beschluss
+03.03.2010
+26.02.2014
 26.10.2016
 15.02.2017
 30.05.2018
@@ -5191,6 +5202,8 @@ Beschluss
 19.09.2018
 
 Inkrafttreten
+01.08.2010
+01.08.2014
 01.08.2017
 01.08.2017
 01.08.2018
@@ -5220,6 +5233,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -5241,6 +5256,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-27
+14-31
 16-071
 17-010
 18-044
