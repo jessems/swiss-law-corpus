@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/7"
 title: "Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe"
 lang: "de"
-version: "2018-11-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/7/versions/2054/show_as_json"
+version: "2023-03-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/7/versions/2418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6879"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahme
 
 (VSMO)
 
-Vom 21.03.2006 (Stand 01.11.2018)
+Vom 21.03.2006 (Stand 01.03.2023)
 
 Der Regierungsrat,
 
@@ -39,32 +39,19 @@ verordnet:
 
 <sup>3</sup> … \*
 
-###### Art. 3 \* Abteilung Verwaltungspolizei
+###### Art. 3 \* …
 
-<sup>1</sup> Die Abteilung Verwaltungspolizei ist im Erwachsenenstrafrecht zuständig für:
+###### Art. 4 \* Abteilung Justizvollzug \*
 
-- a. \* die Entscheide über die bedingte Entlassung von zu Freiheitsstrafe verurteilten Personen (Art. 86–89 StGB);
-- b. \* die Entscheide über die bedingte Entlassung aus bzw. über die Aufhebung von stationären therapeutischen Massnahmen gegenüber abhängigen Tätern (Art. 60 i.V.m. Art. 62–62d StGB) oder gegenüber jungen Erwachsenen (Art. 61 i.V.m. Art. 62–62d StGB);
-- c. die Entscheide beim Vollzug des Berufsverbots, die das StGB der zuständigen Behörde zuweist (Art. 67 und 67a StGB); sie sorgt für Mitteilungen und Vollzugsaufträge an die betroffenen Stellen;
-- d.–e. \* …
-- f. die Entscheide über den Unterbruch des Strafvollzugs (Art. 92 StGB);
-- g. die Entscheide über das Tragen von Vollzugskosten gemäss Artikel 30a EG StGB.
+<sup>1</sup> Die Abteilung Justizvollzug ist für den Vollzug der rechtskräftigen Entscheide und Beschlüsse im Erwachsenenstrafrecht besorgt, soweit nicht eine andere Verwaltungsstelle zuständig ist. \*
 
-<sup>2</sup> … \*
-
-###### Art. 4 \* Fachstelle Justizvollzug
-
-<sup>1</sup> Die Fachstelle Justizvollzug ist für den Vollzug der rechtskräftigen Entscheide und Beschlüsse im Erwachsenenstrafrecht besorgt, soweit nicht eine andere Verwaltungsstelle zuständig ist. \*
-
-<sup>2</sup> Sie ist insbesondere zuständig für Anordnungen und Verfügungen im Zusammenhang mit der ambulanten Behandlung nach den Artikeln 63–63b StGB, soweit sie nicht dem Gericht vorbehalten sind. Sie kann für einzelne Aufgaben sowie für die fachliche Beratung und Begleitung sowie die Kontrolle den kantonalen Sozialdienst beiziehen und diesem Vollzugsaufträge erteilen.
+<sup>2</sup> Sie ist insbesondere zuständig für Anordnungen und Verfügungen im Zusammenhang mit dem Vollzug der ambulanten Behandlung nach den Artikeln 63–63b StGB, soweit sie nicht dem Gericht vorbehalten sind. Sie kann für einzelne Aufgaben sowie für die fachliche Beratung und Begleitung sowie die Kontrolle den kantonalen Sozialdienst beiziehen und diesem Vollzugsaufträge erteilen. \*
 
 <sup>2a</sup> Sie nimmt die Aufgaben der kantonalen Einweisungsbehörde wahr. \*
 
-<sup>2b</sup> Sie holt vor Vollzugsöffnungen gegenüber Personen, die wegen eines gemeingefährlichen Delikts verurteilt worden sind, vorgängig die Zustimmung der Abteilung Verwaltungspolizei ein. Vorbehalten ist die Zuständigkeit des Departements für die bedingte Entlassung gegenüber verurteilten Personen gemäss Artikel 2 Absatz 2. \*
+<sup>2b–3</sup> … \*
 
-<sup>3</sup> Sie leitet das Kantonsgefängnis Glarus, übt die Aufsicht über das Personal sowie die Haftlokalitäten aus und erteilt den Gefangenenbetreuern die nötigen Anweisungen. Sie kann generelle Weisungen über den Gefängnisbetrieb erlassen. \*
-
-<sup>4</sup> Sie bereitet die Entscheide der Abteilung Verwaltungspolizei gemäss Artikel 3 vor. Namentlich holt sie zu diesem Zweck die notwendigen Stellungnahmen ein und gewährt das rechtliche Gehör.
+<sup>4</sup> Sie bereitet die Entscheide des Departements Sicherheit und Justiz gemäss Artikel 2 vor. Namentlich holt sie zu diesem Zweck die notwendigen Stellungnahmen ein und gewährt das rechtliche Gehör. \*
 
 ###### Art. 4a \* Kantonspolizei
 
@@ -86,16 +73,15 @@ verordnet:
 
 <sup>1</sup> Die Sozialen Dienste sind die zuständige kantonale Verwaltungsbehörde im Sinne der Kantonalen Opferhilfeverordnung. \*
 
-###### Art. 7 \* Soziale Dienste des Kantons Glarus \*
+###### Art. 7 \* Abteilung Soziale Dienste des Kantons Glarus \*
 
-<sup>1</sup> Der kantonale Sozialdienst ist insbesondere zuständig für:
+<sup>1</sup> Die Abteilung Soziale Dienste ist insbesondere zuständig für: \*
 
-- a. den Bewährungsdienst (Art. 93 und 376 StGB);
-- b. die Kontrolle von Weisungen (Art. 95 StGB);
+- a.–b. \* …
 - c. \* die freiwillig in Anspruch genommene soziale Betreuung während der Dauer des Strafverfahrens und des Strafvollzugs (Art. 96 StGB) im Kantonsgefängnis Glarus;
-- d. \* den Vollzug der Aufsicht und der persönlichen Betreuung (Art. 12 und 13 JStG), soweit es nicht eine Änderung (Art. 18 JStG) oder eine Beendigung der Massnahme (Art. 19 JStG) betrifft.
+- d. \* …
 
-<sup>2</sup> Die Sozialen Dienste des Kantons Glarus können von der Staats- und Jugendanwaltschaft für den Vollzug der rechtskräftigen Entscheide im Bereich der Jugendstrafrechtspflege sowie zur Beratung, Mitwirkung und Erfüllung entsprechender Abklärungs- und Begleitungsaufträge beigezogen werden (Art. 9 und 17 JStG, Art. 42 Abs. 2 JStPO). Sie unterstützen die Fachstelle Justizvollzug sowie die Staats- und Jugendanwaltschaft bei der Platzierung von Erwachsenen und Jugendlichen in geeigneten Anstalten. \*
+<sup>2</sup> Die Abteilung Soziale Dienste des Kantons Glarus unterstützt die Staats- und Jugendanwaltschaft sowie die Abteilung Justizvollzug auf deren Gesuch hin im Rahmen der Amtshilfe. \*
 
 # 2. Vollzugsverfahren bei Erwachsenen \*
 
@@ -103,17 +89,17 @@ verordnet:
 
 ###### Art. 8 \* Besprechung, Vollzugsplanung
 
-<sup>1</sup> Die Fachstelle Justizvollzug bespricht mit der verurteilten Person einen bevorstehenden Straf- und Massnahmenvollzug, wenn es die verurteilte Person beantragt. \*
+<sup>1</sup> Die Abteilung Justizvollzug bespricht mit der verurteilten Person einen bevorstehenden Straf- und Massnahmenvollzug, wenn es die verurteilte Person beantragt. \*
 
-<sup>2</sup> Die Fachstelle Justizvollzug koordiniert die Planung des Vollzuges von längerfristigen Strafen und Massnahmen nach Massgabe der Richtlinien der Ostschweizer Strafvollzugskommission (einsehbar bei der Fachstelle Justizvollzug). Sie kann dafür den kantonalen Sozialdienst oder andere Fachstellen beratend beiziehen, insbesondere für Risikoeinschätzungen und die Entlassungsvorbereitung. \*
+<sup>2</sup> Die Abteilung Justizvollzug koordiniert die Planung des Vollzuges von längerfristigen Strafen und Massnahmen nach Massgabe der Richtlinien der Ostschweizer Strafvollzugskommission. Sie kann dafür den kantonalen Sozialdienst oder andere Fachstellen beratend beiziehen, insbesondere für Risikoeinschätzungen und die Entlassungsvorbereitung. \*
 
 ###### Art. 9 \* Einweisung
 
-<sup>1</sup> Die Fachstelle Justizvollzug verfügt den Antritt einer unbedingten oder teilbedingten Freiheitsstrafe, einer freiheitsentziehenden strafrechtlichen Massnahme oder einer besonderen Vollzugsform. \*
+<sup>1</sup> Die Abteilung Justizvollzug verfügt den Antritt einer unbedingten oder teilbedingten Freiheitsstrafe, einer freiheitsentziehenden strafrechtlichen Massnahme oder einer besonderen Vollzugsform. \*
 
 <sup>1a</sup> Die Verfügung enthält das Urteilsdispositiv, die erforderlichen Angaben in örtlicher und zeitlicher Hinsicht sowie allfällige Bedingungen und Auflagen. \*
 
-<sup>2</sup> Der Vollzug von unbedingten Freiheitsstrafen bis zu sechs Monaten, von Ersatzfreiheitsstrafen bis zu sechs Monaten (Art. 36 StGB), des Arbeitsexternats (Art. 77a Abs. 1 und 2 StGB) und der Halbgefangenschaft (Art. 77b StGB) erfolgt in der Regel im Kantonsgefängnis Glarus, soweit sich dieses dafür eignet. \*
+<sup>2</sup> … \*
 
 <sup>2a</sup> Der Vollzug kann auch in geeigneten, anerkannten privaten Einrichtungen vollzogen werden, namentlich in Bezug auf das Wohn- und Arbeitsexternat. \*
 
@@ -123,9 +109,9 @@ verordnet:
 
 ###### Art. 10 \* Strafunterbrechung, Verlegung
 
-<sup>1</sup> Die Abteilung Verwaltungspolizei entscheidet über Begehren um Unterbrechung eines Straf- und Massnahmenvollzugs aus wichtigen Gründen (Art. 92 StGB). Über Gesuche von Personen im vorzeitigen Straf- oder Massnahmenvollzug bezüglich Unterbrechung oder Entlassung aus dem Vollzug entscheidet die Verfahrensleitung. \*
+<sup>1</sup> Die Abteilung Justizvollzug entscheidet über Begehren um Unterbrechung eines Straf- und Massnahmenvollzugs aus wichtigen Gründen (Art. 92 StGB). Über Gesuche von Personen im vorzeitigen Straf- oder Massnahmenvollzug bezüglich Unterbrechung oder Entlassung aus dem Vollzug entscheidet die Verfahrensleitung. \*
 
-<sup>2</sup> Die Fachstelle Justizvollzug kann eine verurteilte Person zur Fortsetzung des Straf- oder Massnahmenvollzugs in eine andere Vollzugsanstalt, psychiatrische Klinik oder anerkannte private Institution verlegen, wenn:
+<sup>2</sup> Die Abteilung Justizvollzug kann eine verurteilte Person zur Fortsetzung des Straf- oder Massnahmenvollzugs in eine andere Vollzugsanstalt, psychiatrische Klinik oder anerkannte private Institution verlegen, wenn: \*
 
 - a. ihr Zustand oder ihr Verhalten es notwendig macht;
 - b. ihre Behandlung es notwendig macht oder
@@ -133,11 +119,11 @@ verordnet:
 
 ###### Art. 11 \* Ausgang, Urlaub
 
-<sup>1</sup> Die Fachstelle Justizvollzug gewährt im Rahmen von Artikel 84 Absatz 6, Artikel 75a StGB und der entsprechenden Richtlinien der Ostschweizerischen Strafvollzugskommission Ausgang sowie Sach-, Beziehungs- und Sonderurlaub. Die Ablehnung eines Gesuchs wird der eingewiesenen Person kurz begründet.
+<sup>1</sup> Die Abteilung Justizvollzug gewährt im Rahmen von Artikel 84 Absatz 6, Artikel 75a StGB und der entsprechenden Richtlinien der Ostschweizerischen Strafvollzugskommission Ausgang sowie Sach-, Beziehungs- und Sonderurlaub. Die Ablehnung eines Gesuchs wird der eingewiesenen Person kurz begründet. \*
 
-<sup>2</sup> Die Fachstelle Justizvollzug kann sich die Befugnis zur Bewilligung von Ausgang und Urlaub bei Einweisungen in ausserkantonale Vollzugseinrichtungen vorbehalten, ansonsten sie als delegiert gilt. \*
+<sup>2</sup> Die Abteilung Justizvollzug kann sich die Befugnis zur Bewilligung von Ausgang und Urlaub bei Einweisungen in ausserkantonale Vollzugseinrichtungen vorbehalten, ansonsten sie als delegiert gilt. \*
 
-<sup>3</sup> Bei Personen, die ihre Strafe oder Massnahme vorzeitig angetreten haben, kann Ausgang oder Urlaub nur bewilligt werden, wenn die zuständige Verfahrensleitung zustimmt bzw. keinen Einspruch erhebt. Zuständig für das Einholen der Zustimmung ist die Einweisungsbehörde. \*
+<sup>3</sup> Bei Personen, die ihre Strafe oder Massnahme vorzeitig angetreten haben, kann Ausgang oder Urlaub nur bewilligt werden, wenn die zuständige Verfahrensleitung zustimmt bzw. keinen Einspruch erhebt. Zuständig für das Einholen der Zustimmung ist die Abteilung Justizvollzug. \*
 
 ###### Art. 12 \* Arbeitsentgelt
 
@@ -151,9 +137,7 @@ verordnet:
 
 <sup>1</sup> Die bedingte Entlassung wird auf Gesuch der verurteilten Person oder von Amtes wegen geprüft. Die Vollzugseinrichtung macht die verurteilte Person rechtzeitig darauf aufmerksam, dass sie ein Gesuch um bedingte Entlassung bei der zuständigen Behörde einreichen kann; sie reicht einen Führungsbericht ein und stellt einen Antrag. Den Verzicht auf ein solches Gesuch muss die verurteilte Person schriftlich bestätigen.
 
-<sup>2</sup> Die Fachstelle Justizvollzug nimmt in der Regel vor der Anordnung von Bewährungshilfe mit dem Bewährungsdienst Rücksprache über die Modalitäten. \*
-
-<sup>3</sup> … \*
+<sup>2–3</sup> … \*
 
 ###### Art. 13a \* Antrag auf Rückversetzung
 
@@ -163,27 +147,27 @@ verordnet:
 
 ###### Art. 14 \* Grundsätze der Durchführung
 
-<sup>1</sup> Die Fachstelle Justizvollzug bestimmt nach Massgabe der Richtlinien der Ostschweizerischen Strafvollzugskommission die Art und Form der zu leistenden gemeinnützigen Arbeit. Sie kann Vorschläge der verurteilten Person berücksichtigen. \*
+<sup>1</sup> Die Abteilung Justizvollzug bestimmt nach Massgabe der Richtlinien der Ostschweizerischen Strafvollzugskommission die Art und Form der zu leistenden gemeinnützigen Arbeit. Sie kann Vorschläge der verurteilten Person berücksichtigen. \*
 
-<sup>1a</sup> Bei teilbedingten Strafen ist die Gesamtdauer der Strafe (bedingter und unbedingter Teil) massgeblich. \*
+<sup>1a</sup> … \*
 
-<sup>2</sup> Die Fachstelle Justizvollzug bestimmt insbesondere den Vollzugsbeginn sowie den Zeitraum, innert welchem die verurteilte Person die gemeinnützige Arbeit zu leisten hat. Pro Woche sind in der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die gemeinnützige Arbeit kann neben der normalen Arbeitszeit geleistet werden, z. B. am Wochenende, am Abend oder während der Ferien, wobei die gesetzlich bestimmte Höchstarbeitszeit auch überschritten werden darf. \*
+<sup>2</sup> Die Abteilung Justizvollzug bestimmt insbesondere den Vollzugsbeginn sowie den Zeitraum, innert welchem die verurteilte Person die gemeinnützige Arbeit zu leisten hat. Pro Woche sind in der Regel mindestens acht Stunden gemeinnützige Arbeit zu leisten. Die gemeinnützige Arbeit kann neben der normalen Arbeitszeit geleistet werden, z. B. am Wochenende, am Abend oder während der Ferien, wobei die gesetzlich bestimmte Höchstarbeitszeit auch überschritten werden darf. \*
 
 <sup>3</sup> Die verurteilte Person hat die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit selbst zu tragen, namentlich die Kosten für die Deckung einer Unfall- und Haftpflichtversicherung, den Arbeitsweg und die Verpflegung, andernfalls die gemeinnützige Arbeit nicht bewilligt wird. \*
 
-<sup>4</sup> Die Fachstelle Justizvollzug ordnet eine soziale Begleitung durch die Bewährungshilfe nur an, wenn sich aus dem Vollzugsverlauf konkrete Hinweise für einen besonderen Unterstützungsbedarf ergeben. \*
+<sup>4</sup> Die Abteilung Justizvollzug ordnet eine soziale Begleitung durch die Bewährungshilfe nur an, wenn sich aus dem Vollzugsverlauf konkrete Hinweise für einen besonderen Unterstützungsbedarf ergeben. \*
 
 ###### Art. 15 \* Verfahren
 
-<sup>1</sup> Die Fachstelle Justizvollzug fordert die verurteilte Person auf, sich innert Frist mit einer geeigneten Institution über die Modalitäten der Ableistung der gemeinnützigen Arbeit zu einigen. Die Fachstelle stellt der verurteilten Person eine Liste mit geeigneten Institutionen zur Verfügung. \*
+<sup>1</sup> Die Abteilung Justizvollzug fordert die verurteilte Person auf, sich innert Frist mit einer geeigneten Institution über die Modalitäten der Ableistung der gemeinnützigen Arbeit zu einigen. Die Abteilung stellt der verurteilten Person eine Liste mit geeigneten Institutionen zur Verfügung. \*
 
-<sup>1a</sup> Die für den Einzug von Bussen und Geldstrafen zuständigen kantonalen Inkassostellen leiten ein Gesuch der verurteilten Person um Bewilligung von gemeinnütziger Arbeit an die Fachstelle Justizvollzug weiter, und geben den offenen Bussen- oder Geldstrafenbetrag sowie während des Vollzugs nachträglich geleistete Zahlungen an. \*
+<sup>1a</sup> Die für den Einzug von Bussen und Geldstrafen zuständigen kantonalen Inkassostellen leiten ein Gesuch der verurteilten Person um Bewilligung von gemeinnütziger Arbeit an die Abteilung Justizvollzug weiter, und geben den offenen Bussen- oder Geldstrafenbetrag sowie während des Vollzugs nachträglich geleistete Zahlungen an. \*
 
-<sup>2</sup> Die Fachstelle Justizvollzug erlässt eine Verfügung über die Ableistung der gemeinnützigen Arbeit, nötigenfalls auch ohne vorgängige Einigung der Vertragspartner, wenn die Arbeit gebende Institution mit der Beschäftigung der verurteilten Person einverstanden ist. \*
+<sup>2</sup> Die Abteilung Justizvollzug erlässt eine Verfügung über die Ableistung der gemeinnützigen Arbeit, nötigenfalls auch ohne vorgängige Einigung der Vertragspartner, wenn die Arbeit gebende Institution mit der Beschäftigung der verurteilten Person einverstanden ist. \*
 
-<sup>3</sup> Die Fachstelle Justizvollzug kann den Einsatz unter Auflagen und Bedingungen sowie im Einzelfall ausnahmsweise zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
+<sup>3</sup> Die Abteilung Justizvollzug kann den Einsatz unter Auflagen und Bedingungen sowie im Einzelfall ausnahmsweise zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist. \*
 
-<sup>3a</sup> Die Fachstelle Justizvollzug informiert die Inkassostellen über die Bewilligung oder Ablehnung, einen Abbruch oder den Abschluss der gemeinnützigen Arbeit. \*
+<sup>3a</sup> Die Abteilung Justizvollzug informiert die Inkassostellen über die Bewilligung oder Ablehnung, einen Abbruch oder den Abschluss der gemeinnützigen Arbeit. \*
 
 ###### Art. 16 \* …
 
@@ -195,7 +179,7 @@ verordnet:
 
 ###### Art. 17 \* Abbruch
 
-<sup>1</sup> Die Fachstelle Justizvollzug bricht die gemeinnützige Arbeit namentlich ab, wenn die verurteilte Person: \*
+<sup>1</sup> Die Abteilung Justizvollzug bricht die gemeinnützige Arbeit namentlich ab, wenn die verurteilte Person: \*
 
 - a. auf die Weiterführung der gemeinnützigen Arbeit verzichtet;
 - b. den Einsatzplan mit der Institution trotz Mahnung nicht einhält;
@@ -226,19 +210,19 @@ verordnet:
 
 ###### Art. 19 \* Verfahren
 
-<sup>1</sup> Die verurteilte Person hat innert 30 Tagen nach Rechtskraft des Urteils bei der Fachstelle Justizvollzug ein Gesuch um Bewilligung der Halbgefangenschaft zu stellen; bei Vorliegen wichtiger Gründe tritt die Fachstelle auch auf später eingereichte Gesuche ein. Die verurteilte Person hat mit dem Gesuch insbesondere eine Bestätigung des Arbeitgebers, einen Ausweis für eine selbstständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und mit Arbeits- bzw. Unterrichtszeiten einzureichen. Die Fachstelle Justizvollzug kann weitere Nachweise über die Erfüllung der rechtlichen Zulassungsvoraussetzungen verlangen. \*
+<sup>1</sup> Die verurteilte Person hat innert 30 Tagen nach Rechtskraft des Urteils bei der Abteilung Justizvollzug ein Gesuch um Bewilligung der Halbgefangenschaft zu stellen; bei Vorliegen wichtiger Gründe tritt die Abteilung auch auf später eingereichte Gesuche ein. Die verurteilte Person hat mit dem Gesuch insbesondere eine Bestätigung des Arbeitgebers, einen Ausweis für eine selbstständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und mit Arbeits- bzw. Unterrichtszeiten einzureichen. Die Abteilung Justizvollzug kann weitere Nachweise über die Erfüllung der rechtlichen Zulassungsvoraussetzungen verlangen. \*
 
-<sup>2</sup> Die Fachstelle Justizvollzug entscheidet über das Gesuch. Die Bewilligung kann mit Auflagen oder Bedingungen versehen werden. \*
+<sup>2</sup> Sie kann die Bewilligung mit Auflagen oder Bedingungen versehen. \*
 
-<sup>3</sup> Die Fachstelle Justizvollzug legt den Termin des Strafantritts fest und bestimmt unter Berücksichtigung des Wohn- und Arbeits- oder Ausbildungsortes den Vollzugsort.
+<sup>3</sup> Die Abteilung Justizvollzug legt den Termin des Strafantritts fest und bestimmt unter Berücksichtigung des Wohn- und Arbeits- oder Ausbildungsortes den Vollzugsort. \*
 
 ###### Art. 20 \* Kostgeld, Transportkosten, Versicherung
 
 <sup>1</sup> Die verurteilte Person behält ihren Arbeitserwerb. Sie hat während der Dauer der Halbgefangenschaft einen Kostenbeitrag an den Vollzug zu entrichten, das sich nach dem Kostgeld-Tarif des Ostschweizerischen Strafvollzugskonkordates richtet. Für jede nicht im Kantonsgefängnis Glarus eingenommene Hauptmahlzeit und für jedes Frühstück reduziert sich das Kostgeld um den vom Departement Sicherheit und Justiz festgelegten Betrag. \*
 
-<sup>2</sup> Die von der Fachstelle Justizvollzug im Einzelfall festgelegten Barvorschüsse sind bei Strafantritt für eine Woche und in der Folge wöchentlich im Voraus zu entrichten.
+<sup>2</sup> Die von der Abteilung Justizvollzug im Einzelfall festgelegten Barvorschüsse sind bei Strafantritt für eine Woche und in der Folge wöchentlich im Voraus zu entrichten. \*
 
-<sup>3</sup> Die Fachstelle Justizvollzug kann den Kostenbeitrag auf Gesuch der verurteilten Person für eine gewisse Zeit stunden sowie ganz oder teilweise erlassen, wenn sie ihre unverschuldete Notlage nachweist, insbesondere wenn ansonsten die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde. \*
+<sup>3</sup> Die Abteilung Justizvollzug kann den Kostenbeitrag auf Gesuch der verurteilten Person für eine gewisse Zeit stunden sowie ganz oder teilweise erlassen, wenn sie ihre unverschuldete Notlage nachweist, insbesondere wenn ansonsten die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde. \*
 
 <sup>4</sup> Die Transportkosten von der Vollzugseinrichtung zum Arbeitsplatz und zurück gehen zulasten der verurteilten Person.
 
@@ -258,11 +242,11 @@ verordnet:
 
 <sup>2</sup> Ärztliche und zahnärztliche Behandlungen haben während der auswärts verbrachten Zeit zu erfolgen. Der Gefängnisarzt wird nur in Notfällen beigezogen.
 
-<sup>3</sup> Für die notwendige Betreuung der verurteilten Person (insbesondere bei längerer Halbgefangenschaft) sorgen die Gefangenenbetreuer und auf Gesuch der verurteilten Person hin bei Bedarf eine Fachperson der kantonalen sozialen Dienste oder der Bewährungshilfe. \*
+<sup>3</sup> Für die notwendige Betreuung der verurteilten Person (insbesondere bei längerer Halbgefangenschaft) sorgen die Gefangenenbetreuer und auf Gesuch der verurteilten Person hin bei Bedarf eine Fachperson der Abteilung Soziale Dienste oder der Bewährungshilfe. \*
 
 ###### Art. 23 \* Abbruch
 
-<sup>1</sup> Die Fachstelle Justizvollzug kann die Halbgefangenschaft nach vorausgegangener Ermahnung abbrechen und den Normalvollzug anordnen, wenn die Bewilligungsvoraussetzungen nach Artikel 18 nicht mehr erfüllt sind, bei mangelndem Wohlverhalten in der Vollzugseinrichtung, bei einem Verlust der Arbeits- oder Ausbildungsstelle oder bei einem Missbrauch der Halbgefangenschaft. \*
+<sup>1</sup> Die Abteilung Justizvollzug kann die Halbgefangenschaft nach vorausgegangener Ermahnung abbrechen und den Normalvollzug anordnen, wenn die Bewilligungsvoraussetzungen nach Artikel 18 nicht mehr erfüllt sind, bei mangelndem Wohlverhalten in der Vollzugseinrichtung, bei einem Verlust der Arbeits- oder Ausbildungsstelle oder bei einem Missbrauch der Halbgefangenschaft. \*
 
 <sup>2</sup> Als Missbrauch der Halbgefangenschaft gelten insbesondere:
 
@@ -285,15 +269,15 @@ verordnet:
 
 <sup>2</sup> Die eingewiesene Person kann während des Normalvollzugs einzeln oder in Gruppen bei einem Arbeitgeber ausserhalb der Anstalt beschäftigt werden, wenn die nötige Betreuung und Kontrolle gewährleistet sind. Sie muss dem Einsatz zustimmen. Sie bleibt während der Arbeitseinsätze dem Vollzugsregime und der Disziplinargewalt der Vollzugseinrichtung unterstellt. \*
 
-<sup>2a</sup> Anstelle des Arbeits- oder Wohnexternates kann die Fachstelle Justizvollzug der verurteilten Person für die Dauer von drei bis zwölf Monaten unter bestimmten Voraussetzungen auf Gesuch hin die elektronische Überwachung bewilligen. \*
+<sup>2a</sup> Anstelle des Arbeits- oder Wohnexternates kann die Abteilung Justizvollzug der verurteilten Person für die Dauer von drei bis zwölf Monaten unter bestimmten Voraussetzungen auf Gesuch hin die elektronische Überwachung bewilligen. \*
 
 <sup>3</sup> Für den Massnahmenvollzug gelten die nachstehenden Bestimmungen sinngemäss.
 
 ###### Art. 25 \* Bewilligungszuständigkeiten
 
-<sup>1</sup> Die Fachstelle Justizvollzug entscheidet über die Bewilligung und den Abbruch des Arbeitsexternats und des Wohnexternats und bestimmt den Vollzugsort. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
+<sup>1</sup> Die Abteilung Justizvollzug entscheidet über die Bewilligung und den Abbruch des Arbeitsexternats und des Wohnexternats und bestimmt den Vollzugsort. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren. \*
 
-<sup>2</sup> Die Vollzugseinrichtung entscheidet über den Einsatz der eingewiesenen Person bei einem privaten oder öffentlichen Arbeitgeber. Die Fachstelle Justizvollzug kann sich diese Kompetenz vorbehalten.
+<sup>2</sup> Die Vollzugseinrichtung entscheidet über den Einsatz der eingewiesenen Person bei einem privaten oder öffentlichen Arbeitgeber. Die Abteilung Justizvollzug kann sich diese Kompetenz vorbehalten. \*
 
 <sup>3</sup> Die Bewilligung des Arbeitsexternats, des Wohnexternats, der elektronischen Überwachung und der Beschäftigung bei einem Arbeitgeber kann mit Bedingungen und Auflagen verbunden werden, insbesondere auch mit der Pflicht zur Erfüllung finanzieller Verpflichtungen. \*
 
@@ -305,7 +289,7 @@ verordnet:
 
 ###### Art. 27 \* Disziplinarwesen beim Arbeits- oder Wohnexternat
 
-<sup>1</sup> Die Vollzugseinrichtung meldet der Fachstelle Justizvollzug unverzüglich Unregelmässigkeiten, insbesondere wenn die eingewiesene Person der Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, die Hausordnung oder besondere Anordnungen und Weisungen schwerwiegend oder wiederholt verstösst. Die Fachstelle Justizvollzug entscheidet über die Rückversetzung in den Normalvollzug.
+<sup>1</sup> Die Vollzugseinrichtung meldet der Abteilung Justizvollzug unverzüglich Unregelmässigkeiten, insbesondere wenn die eingewiesene Person der Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, die Hausordnung oder besondere Anordnungen und Weisungen schwerwiegend oder wiederholt verstösst. Die Abteilung Justizvollzug entscheidet über die Rückversetzung in den Normalvollzug. \*
 
 ## 2.5. … \*
 
@@ -327,7 +311,7 @@ verordnet:
 - h. die verurteilte Person für die Dauer des Vollzugs eine Privathaftpflichtversicherung nachweisen kann;
 - i. keine überwiegenden schutzwürdigen Interessen von Drittpersonen gegen den Vollzug durch elektronische Überwachung sprechen.
 
-<sup>2</sup> Die Fachstelle Justizvollzug bezeichnet gestützt auf die Richtlinien der Ostschweizerischen Strafvollzugskommission die mit dem Gesuch einzureichenden Unterlagen und Nachweise.
+<sup>2</sup> Die Abteilung Justizvollzug bezeichnet gestützt auf die Richtlinien der Ostschweizerischen Strafvollzugskommission die mit dem Gesuch einzureichenden Unterlagen und Nachweise. \*
 
 <sup>3</sup> Für die Zulassung ist bei teilbedingten Freiheitsstrafen in zeitlicher Hinsicht die Gesamtdauer der Strafe (bedingter und unbedingter Teil) massgeblich.
 
@@ -342,19 +326,19 @@ verordnet:
 
 <sup>3</sup> Der verurteilten Person steht pro Arbeitstag ein Zeitfenster von höchstens 14 Stunden zur Verfügung für Arbeit, Beschäftigung oder Ausbildung, Freizeit, Einkäufe, Arztbesuche oder Behördengänge sowie die Teilnahme an Therapien.
 
-<sup>4</sup> An arbeits- oder ausbildungsfreien Tagen, namentlich an Samstagen, Sonntagen und Feiertagen, kann die Fachstelle Justizvollzug der verurteilten Person nach Massgabe der Richtlinien der Ostschweizerischen Strafvollzugskommission weitere freie Zeit gewähren.
+<sup>4</sup> An arbeits- oder ausbildungsfreien Tagen, namentlich an Samstagen, Sonntagen und Feiertagen, kann die Abteilung Justizvollzug der verurteilten Person nach Massgabe der Richtlinien der Ostschweizerischen Strafvollzugskommission weitere freie Zeit gewähren. \*
 
 ###### Art. 29c \* Kostenbeteiligung, Transportkosten
 
 <sup>1</sup> Die verurteilte Person behält ihren Arbeitserwerb. Sie hat während der Dauer der elektronischen Überwachung einen Kostenbeitrag an den Vollzug zu entrichten, der sich nach dem Kostgeld-Tarif des Ostschweizerischen Strafvollzugskonkordates richtet.
 
-<sup>2</sup> Die von der Fachstelle Justizvollzug festgelegten Vorschüsse sind periodisch gemäss den im Vollzugsplan festgelegten Bedingungen zu entrichten.
+<sup>2</sup> Die von der Abteilung Justizvollzug festgelegten Vorschüsse sind periodisch gemäss den im Vollzugsplan festgelegten Bedingungen zu entrichten. \*
 
-<sup>3</sup> Die Fachstelle Justizvollzug kann den Kostenbeitrag auf Gesuch der verurteilten Person für eine gewisse Zeit stunden sowie ganz oder teilweise erlassen, wenn sie ihre unverschuldete Notlage nachweist, insbesondere wenn ansonsten die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde.
+<sup>3</sup> Die Abteilung Justizvollzug kann den Kostenbeitrag auf Gesuch der verurteilten Person für eine gewisse Zeit stunden sowie ganz oder teilweise erlassen, wenn sie ihre unverschuldete Notlage nachweist, insbesondere wenn ansonsten die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde. \*
 
 ###### Art. 29d \* Abbruch
 
-<sup>1</sup> Die Fachstelle Justizvollzug kann die elektronische Überwachung, in der Regel nach vorgängiger Ermahnung, abbrechen und den Normalvollzug oder den Vollzug in Halbgefangenschaft anordnen, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind, bei mangelndem Wohlverhalten während des Vollzugs, bei einem Verlust der Arbeits- oder Ausbildungsstelle oder bei einem Missbrauch dieser besonderen Vollzugsform.
+<sup>1</sup> Die Abteilung Justizvollzug kann die elektronische Überwachung, in der Regel nach vorgängiger Ermahnung, abbrechen und den Normalvollzug oder den Vollzug in Halbgefangenschaft anordnen, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind, bei mangelndem Wohlverhalten während des Vollzugs, bei einem Verlust der Arbeits- oder Ausbildungsstelle oder bei einem Missbrauch dieser besonderen Vollzugsform. \*
 
 <sup>2</sup> Als Missbrauch der elektronischen Überwachung gelten insbesondere:
 
@@ -372,13 +356,17 @@ verordnet:
 
 <sup>5</sup> Eine Weiterverbüssung der Strafe erfolgt nach einem Abbruch der elektronischen Überwachung im offenen oder geschlossenen Normalvollzug oder in Halbgefangenschaft. Verzichtet die verurteilte Person freiwillig auf die elektronische Überwachung, ist die Halbgefangenschaft in der Regel ausgeschlossen.
 
-# 3. Befreiung von der ärztlichen Schweigepflicht \*
+# 3. Befreiung von der ärztlichen Schweigepflicht, Datenaustausch \*
 
 ###### Art. 29e \* Amtliche Aufklärungspflicht
 
-<sup>1</sup> Die Fachstelle Justizvollzug klärt eine verurteilte Person darüber auf, dass ein beauftragter Therapeut oder eine beauftragte Therapeutin oder die mit der Durchführung einer stationären oder ambulanten Massnahme beauftragte Einrichtung den zuständigen Vollzugsbehörden gegenüber berichterstattungs- und informationspflichtig ist, sowie namentlich in Bezug auf die Erreichung der Behandlungsziele und den Behandlungsverlauf von der ärztlichen Schweigepflicht entbunden ist.
+<sup>1</sup> Die Abteilung Justizvollzug klärt eine verurteilte Person darüber auf, dass ein beauftragter Therapeut oder eine beauftragte Therapeutin oder die mit der Durchführung einer stationären oder ambulanten Massnahme beauftragte Einrichtung den zuständigen Vollzugsbehörden gegenüber berichterstattungs- und informationspflichtig ist, sowie namentlich in Bezug auf die Erreichung der Behandlungsziele und den Behandlungsverlauf von der ärztlichen Schweigepflicht entbunden ist. \*
 
 <sup>2</sup> Sie informiert die Therapeutin oder den Therapeuten über die Befreiung von der ärztlichen Schweigepflicht im Behandlungsauftrag.
+
+###### Art. 29f \* Datenaustausch
+
+<sup>1</sup> Die Abteilung Justizvollzug (inklusive Bewährungshilfe) sowie die Abteilung Soziale Dienste sind berechtigt, Personendaten und besonders schützenswerte Personendaten untereinander sowie mit anderen staatlichen Behörden der Kantone oder des Bundes auszutauschen, soweit eine solche Bekanntgabe rechtlich vorgesehen oder sie für die Erfüllung einer gesetzlichen Aufgabe geeignet und erforderlich ist.
 
 ###### Art. 30 \* Inkrafttreten
 
@@ -533,6 +521,58 @@ SBE IX/7 346
 | 23.10.2018 | 01.11.2018 | Art. 29d | eingefügt | SBE 2018 35 |
 | 23.10.2018 | 01.11.2018 | Titel 3. | eingefügt | SBE 2018 35 |
 | 23.10.2018 | 01.11.2018 | Art. 29e | eingefügt | SBE 2018 35 |
+| 28.03.2023 | 01.03.2023 | Art. 3 | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 4 | Sachüberschrift geänd. | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 4 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 4 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 4 Abs. 2b | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 4 Abs. 3 | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 4 Abs. 4 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 7 | Sachüberschrift geänd. | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 7 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 7 Abs. 1, a. | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 7 Abs. 1, b. | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 7 Abs. 1, d. | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 7 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 8 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 8 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 9 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 9 Abs. 2 | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 10 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 10 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 11 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 11 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 11 Abs. 3 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 13 Abs. 2 | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 14 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 14 Abs. 1a | aufgehoben | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 14 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 14 Abs. 4 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 15 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 15 Abs. 1a | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 15 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 15 Abs. 3 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 15 Abs. 3a | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 17 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 19 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 19 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 19 Abs. 3 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 20 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 20 Abs. 3 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 22 Abs. 3 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 23 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 24 Abs. 2a | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 25 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 25 Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 27 Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 29a Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 29b Abs. 4 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 29c Abs. 2 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 29c Abs. 3 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 29d Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Titel 3. | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 29e Abs. 1 | geändert | SBE 2023 11 |
+| 28.03.2023 | 01.03.2023 | Art. 29f | eingefügt | SBE 2023 11 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -548,16 +588,23 @@ SBE IX/7 346
 | Art. 2 Abs. 3 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 2 Abs. 3 | 30.11.2010 | 01.01.2011 | aufgehoben | SBE XI/8 519 |
 | Art. 3 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
+| Art. 3 | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
 | Art. 3 Abs. 1, a. | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 3 Abs. 1, b. | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 3 Abs. 1, d. | 30.11.2010 | 01.01.2011 | aufgehoben | SBE XI/8 519 |
 | Art. 3 Abs. 1, e. | 23.10.2018 | 01.11.2018 | aufgehoben | SBE 2018 35 |
 | Art. 3 Abs. 2 | 30.11.2010 | 01.01.2011 | aufgehoben | SBE XI/8 519 |
 | Art. 4 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
+| Art. 4 | 28.03.2023 | 01.03.2023 | Sachüberschrift geänd. | SBE 2023 11 |
 | Art. 4 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
+| Art. 4 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
+| Art. 4 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 4 Abs. 2a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
 | Art. 4 Abs. 2b | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 4 Abs. 2b | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
 | Art. 4 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 4 Abs. 3 | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
+| Art. 4 Abs. 4 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 4a | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 4a Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 4b | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
@@ -567,29 +614,44 @@ SBE IX/7 346
 | Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 7 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
 | Art. 7 | 30.11.2010 | 01.01.2011 | Sachüberschrift geänd. | SBE XI/8 519 |
+| Art. 7 | 28.03.2023 | 01.03.2023 | Sachüberschrift geänd. | SBE 2023 11 |
+| Art. 7 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
+| Art. 7 Abs. 1, a. | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
+| Art. 7 Abs. 1, b. | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
 | Art. 7 Abs. 1, c. | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 7 Abs. 1, d. | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 7 Abs. 1, d. | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
 | Art. 7 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
+| Art. 7 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Titel 2. | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Titel 2.1. | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 8 | 06.02.2007 | 01.01.2007 | totalrevidiert | SBE X/4 175 |
 | Art. 8 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 8 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 8 Abs. 2 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 8 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 9 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 9 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 9 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 9 Abs. 1a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
 | Art. 9 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
 | Art. 9 Abs. 2 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 9 Abs. 2 | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
 | Art. 9 Abs. 2a | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 27 |
 | Art. 9 Abs. 2b | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
 | Art. 9 Abs. 3 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
 | Art. 9 Abs. 3 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 27 |
 | Art. 10 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 10 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 10 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
+| Art. 10 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 11 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
+| Art. 11 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 11 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
 | Art. 11 Abs. 2 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 11 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 11 Abs. 3 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 11 Abs. 3 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 12 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 12 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
 | Art. 12 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
@@ -598,21 +660,31 @@ SBE IX/7 346
 | Art. 13 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 13 | 23.10.2018 | 01.11.2018 | Sachüberschrift geänd. | SBE 2018 35 |
 | Art. 13 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
+| Art. 13 Abs. 2 | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
 | Art. 13 Abs. 3 | 23.10.2018 | 01.11.2018 | aufgehoben | SBE 2018 35 |
 | Art. 13a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
 | Titel 2.2. | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 14 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 14 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 14 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 14 Abs. 1a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 14 Abs. 1a | 28.03.2023 | 01.03.2023 | aufgehoben | SBE 2023 11 |
 | Art. 14 Abs. 2 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 14 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 14 Abs. 3 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 14 Abs. 4 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 14 Abs. 4 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 15 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 15 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
+| Art. 15 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 15 Abs. 1a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 15 Abs. 1a | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 15 Abs. 2 | 30.11.2010 | 01.01.2011 | geändert | SBE XI/8 519 |
 | Art. 15 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
+| Art. 15 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
+| Art. 15 Abs. 3 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 15 Abs. 3a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 15 Abs. 3a | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 16 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 16 | 23.10.2018 | 01.11.2018 | aufgehoben | SBE 2018 35 |
 | Art. 16 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
@@ -620,6 +692,7 @@ SBE IX/7 346
 | Art. 16a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
 | Art. 17 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 17 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 17 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 17 Abs. 1, c. | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 17 Abs. 2 | 23.10.2018 | 01.11.2018 | aufgehoben | SBE 2018 35 |
 | Art. 17 Abs. 2a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
@@ -635,10 +708,15 @@ SBE IX/7 346
 | Art. 18 Abs. 3 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 19 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 19 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 19 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 19 Abs. 2 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 19 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
+| Art. 19 Abs. 3 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 20 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 20 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 20 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 20 Abs. 3 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 20 Abs. 3 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 21 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 21 Abs. 1a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
 | Art. 21 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |
@@ -650,8 +728,10 @@ SBE IX/7 346
 | Art. 22 | 23.10.2018 | 01.11.2018 | Sachüberschrift geänd. | SBE 2018 35 |
 | Art. 22 Abs. 1 | 23.10.2018 | 01.11.2018 | aufgehoben | SBE 2018 35 |
 | Art. 22 Abs. 3 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 22 Abs. 3 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 23 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 23 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
+| Art. 23 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 23 Abs. 2, a. | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 23 Abs. 2, e. | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 23 Abs. 3 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
@@ -662,11 +742,15 @@ SBE IX/7 346
 | Art. 24 Abs. 1 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 24 Abs. 2 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 24 Abs. 2a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 24 Abs. 2a | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 25 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
+| Art. 25 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
+| Art. 25 Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 25 Abs. 3 | 23.10.2018 | 01.11.2018 | geändert | SBE 2018 35 |
 | Art. 26 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Art. 26 Abs. 2 | 23.10.2018 | 01.11.2018 | aufgehoben | SBE 2018 35 |
 | Art. 27 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
+| Art. 27 Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Titel 2.5. | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 | Titel 2.5. | 23.10.2018 | 01.11.2018 | aufgehoben | SBE 2018 35 |
 | Art. 28 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
@@ -675,11 +759,19 @@ SBE IX/7 346
 | Art. 29 | 23.10.2018 | 01.11.2018 | aufgehoben | SBE 2018 35 |
 | Titel 2.6. | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
 | Art. 29a | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 29a Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 29b | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 29b Abs. 4 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 29c | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 29c Abs. 2 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
+| Art. 29c Abs. 3 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 29d | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 29d Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Titel 3. | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Titel 3. | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
 | Art. 29e | 23.10.2018 | 01.11.2018 | eingefügt | SBE 2018 35 |
+| Art. 29e Abs. 1 | 28.03.2023 | 01.03.2023 | geändert | SBE 2023 11 |
+| Art. 29f | 28.03.2023 | 01.03.2023 | eingefügt | SBE 2023 11 |
 | Art. 30 | 06.02.2007 | 01.01.2007 | eingefügt | SBE X/4 175 |
 
 [^1]: GS I A/1/1
