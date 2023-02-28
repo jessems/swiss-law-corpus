@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221430/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/238288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 731.1
 
 Planungs- und Baugesetz
-vom 5. Juli 2016 (Stand 1. Oktober 2022)
+vom 5. Juli 2016 (Stand 1. März 2023)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 30. Juni 20151 Kenntnis genommen und
@@ -1595,7 +1595,7 @@ vorschreiben. Diese bezeichnet das Verhältnis der anrechenbaren Grünfläche zu
 anrechenbaren Grundstücksfläche.
 1
 
-Als anrechenbare Grünfläche gelten natürliche oder bepflanzte Bodenflächen eines Grundstücks, die nicht versiegelt sind. Die politische Gemeinde kann im Rah mennutzungsplan festlegen, dass die Dachbegrünung angerechnet werden kann.
+Als anrechenbare Grünfläche gelten natürliche oder bepflanzte Bodenflächen eines Grundstücks, die nicht versiegelt sind. Die politische Gemeinde kann im Rahmennutzungsplan festlegen, dass die Dachbegrünung angerechnet werden kann.
 2
 
 Art. 88
@@ -1634,7 +1634,7 @@ Art. 90
 
 Gewässerraum und Gewässerabstand*
 
-Die politische Gemeinde legt in der kommunalen Nutzungsplanung den Gewässerraum nach der Bundesgesetzgebung über den Gewässerschutz 13 fest.*
+Die politische Gemeinde legt in der kommunalen Nutzungsplanung den Gewässerraum nach der Bundesgesetzgebung über den Gewässerschutz13 fest.*
 1
 
 Die für die Festlegung des Gewässerraums massgebliche Uferlinie liegt am:*
@@ -2154,7 +2154,7 @@ c) die Information der Öffentlichkeit über den Natur- und Landschaftsschutz.
 1
 
 Beiträge an Massnahmen zur Bewahrung und Überlieferung von Bau- und
-archäologischen Denkmälern richten sich nach den Bestimmungen des Kulturerbegesetzes vom 15. August 2017 15 und des Kulturförderungsgesetzes vom 15. August 201716.*
+archäologischen Denkmälern richten sich nach den Bestimmungen des Kulturerbegesetzes vom 15. August 201715 und des Kulturförderungsgesetzes vom 15. August 201716.*
 2
 
 3
@@ -2255,10 +2255,15 @@ Objekte einschliesslich deren Umgebung unter Wahrung des Schutzziels für zeitge
 2
 
 Unter Schutz gestellte Objekte dürfen nur beseitigt oder beeinträchtigt werden,
-wenn ein gewichtiges das Interesse an der Erhaltung überwiegendes Bedürfnis
-nachgewiesen wird. Bei Schutzobjekten von nationaler oder kantonaler Bedeutung
-ist die Zustimmung der zuständigen kantonalen Stelle erforderlich.
+wenn ein gewichtiges, das Interesse an der Erhaltung überwiegendes Bedürfnis
+nachgewiesen wird.*
 3
+
+Die zuständige Stelle der politischen Gemeinde bezieht die zuständige kantonale
+Stelle bei Entscheiden nach Abs. 3 dieser Bestimmung rechtzeitig in das Verfahren
+ein, wenn Objekte von nationaler oder kantonaler Bedeutung betroffen sind. Sie
+eröffnet der zuständigen kantonalen Stelle ihre entsprechenden Entscheide.*
+4
 
 Art. 123
 
@@ -2299,6 +2304,9 @@ archäologischen Denkmals ausgelöst haben, zur Übernahme eines Kostenanteils
 von höchstens 50 Prozent verpflichten.
 3
 
+39
+
+731.1
 Art. 126
 
 b) Duldungspflicht
@@ -2306,13 +2314,10 @@ b) Duldungspflicht
 Grundeigentümerinnen oder Grundeigentümer und Bauberechtigte:
 a) dürfen archäologische Funde und Fundstellen, auf die sie gestossen sind, bis
 zum Eintreffen der zuständigen kantonalen Stelle in keiner Weise verändern;
-1
-
-39
-
-731.1
 b) dulden Sicherungs- und Untersuchungsmassnahmen im Zusammenhang mit
 auf dem Grundstück befindlichen archäologischen Fundstellen und archäologischen Denkmälern.
+1
+
 Berechtigte Nutzungsinteressen von Grundeigentümerinnen oder Grundeigentümern und Bauberechtigten werden von der zuständigen kantonalen Stelle angemessen berücksichtigt.
 2
 
@@ -2354,6 +2359,9 @@ Objekte, die nach den Bestimmungen des Bundesrechts unter Schutz stehen, sind
 von Gesetzes wegen geschützt.
 4
 
+40
+
+731.1
 Art. 129
 
 Eigentumsbeschränkungen
@@ -2362,9 +2370,6 @@ Schutzzonenvorschriften sowie Schutzverordnungen und Schutzverfügungen legen Ei
 zuständige Gemeindebehörde trifft bei Missachtung die nötigen Massnahmen.
 1
 
-40
-
-731.1
 Schutzobjekte dürfen nur beeinträchtigt oder beseitigt werden, wenn ein gewichtiges das Interesse an der Erhaltung überwiegendes Bedürfnis nachgewiesen wird.
 Die Verursacherin oder der Verursacher leistet angemessenen Realersatz.
 2
@@ -2415,17 +2420,17 @@ oder einer Anlage die Mitwirkung von Stellen des Kantons erfordert;
 b) weist das Gesuch im Rahmen ihrer Zuständigkeit ab, wenn die Baute oder die
 Anlage offensichtlich nicht bewilligt werden kann;
 c) sorgt dafür, dass Verfügungen oder Stellungnahmen fristgerecht vorliegen;
-d) sorgt für die Bereinigung, falls sie Widersprüche feststellt. Sie entscheidet,
-wenn keine Einigung erzielt wird.
 1
-
-Die koordinierten Verfügungen oder Stellungnahmen der kantonalen Stellen
-sind für die politische Gemeinde verbindlich.
-2
 
 41
 
 731.1
+d) sorgt für die Bereinigung, falls sie Widersprüche feststellt. Sie entscheidet,
+wenn keine Einigung erzielt wird.
+Die koordinierten Verfügungen oder Stellungnahmen der kantonalen Stellen
+sind für die politische Gemeinde verbindlich.
+2
+
 Der Gesamtentscheid kann angefochten werden:
 a) beim zuständigen Departement, dem die federführende kantonale Stelle angehört;
 b) beim Verwaltungsgericht, wenn das zuständige Departement, dem die federführende kantonale Stelle angehört, entschieden oder am Verfahren mitgewirkt hat. Vor Verwaltungsgericht können alle Mängel des angefochtenen
@@ -2456,8 +2461,6 @@ Anlage offensichtlich nicht bewilligt werden kann;
 c) leitet die Gesuchsunterlagen mit einer ersten kurzen Stellungnahme an die federführende kantonale Stelle;
 d) sorgt für die öffentliche Auflage;
 e) leitet die Einsprachen sowie die Stellungnahme von Gesuchstellerin oder Gesuchsteller an die federführende kantonale Stelle weiter, soweit sie in die Zuständigkeit des Kantons fallen;
-f) entscheidet im eigenen Zuständigkeitsbereich und eröffnet die Verfügung als
-Gesamtentscheid.
 1
 
 17
@@ -2467,6 +2470,11 @@ Gesamtentscheid.
 sGS 735.1.
 
 731.1
+f)
+
+entscheidet im eigenen Zuständigkeitsbereich und eröffnet die Verfügung als
+Gesamtentscheid.
+
 Art. 134
 
 Duldungspflicht und Gewährung des Zutrittsrechts
@@ -2513,15 +2521,13 @@ fest installierte Kinderspielgeräte, Gartencheminées sowie auf wenigstens zwei
 Seiten offene und ungedeckte Gartensitzplätze;
 c) Mauern und Einfriedungen von weniger als 1,20 m Höhe längs Gemeindestrassen, Wegen und Plätzen sowie von weniger als 1,80 m Höhe längs
 Grundstücksgrenzen, wenn ihnen nicht die Funktion als Stützmauer zukommt;
-d) Terrainveränderungen von weniger als 0,50 m Höhe und 100 m² Fläche;
 2
 
 43
 
 731.1
-e)
-
-das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen ausserhalb bewilligter Camping- und Abstellplätze von weniger als drei Monaten je
+d) Terrainveränderungen von weniger als 0,50 m Höhe und 100 m² Fläche;
+e) das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen ausserhalb bewilligter Camping- und Abstellplätze von weniger als drei Monaten je
 Kalenderjahr;
 f) mobile Bauten und Anlagen wie Festhütten, Zelte, Verpflegungs- und Verkaufsstätten, Tribünen und dergleichen während höchstens drei Monaten je
 Kalenderjahr;
@@ -2864,6 +2870,22 @@ a)
 Entscheid über die Baubewilligung entschieden.
 2
 
+22
+
+SR 210.
+
+49
+
+731.1
+Art. 157a* Rekurs- und Beschwerdeberechtigung bei Entscheiden zur Beseitigung
+oder Beeinträchtigung von Schutzobjekten von nationaler oder kantonaler Bedeutung
+Die zuständige kantonale Stelle kann gegen Entscheide der politischen Gemeinden zur Beseitigung oder Beeinträchtigung von Schutzobjekten von nationaler
+oder kantonaler Bedeutung nach Art. 122 Abs. 3 dieses Erlasses Rekurs nach
+Art. 40 ff. des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196523 und
+gegen diesbezügliche Entscheide des zuständigen Departementes Beschwerde nach
+Art. 59bis des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196524 erheben.
+1
+
 IV. Vollzug und Strafen
 1. Vollzug
 Art. 158
@@ -2876,13 +2898,6 @@ Zuständigkeit
 Die politische Gemeinde ist für Anordnung und Vollzug von Zwangsmassnahmen zuständig.
 1
 
-22
-
-SR 210.
-
-49
-
-731.1
 Art. 159
 
 Verwaltungszwang
@@ -2905,6 +2920,15 @@ Für das Wiederherstellungsverfahren werden die Vorschriften dieses Erlasses
 über das Baubewilligungsverfahren sachgemäss angewendet.
 3
 
+23
+24
+
+50
+
+sGS 951.1.
+sGS 951.1.
+
+731.1
 Art. 160
 
 b) Kostenvorschuss und gesetzliches Grundpfandrecht
@@ -2943,85 +2967,65 @@ Strafbestimmung
 Mit Busse bis Fr. 30 000.– wird bestraft, wer vorsätzlich oder fahrlässig:
 a) ohne Bewilligung der zuständigen Behörde bewilligungspflichtige Bauten oder
 Anlagen erstellt, verändert, abbricht oder nutzt;
-1
-
-50
-
-731.1
 b) ohne Bewilligung der zuständigen Behörde von bewilligten Projekten abweicht oder Bedingungen und Auflagen von Baubewilligungen verletzt;
 c) gegen Schutzverordnungen oder öffentlich-rechtliche Eigentumsbeschränkungen verstösst, die im Interesse des Natur- und Heimatschutzes erlassen
 oder verfügt wurden;
 d)* ohne Zustimmung der zuständigen kantonalen Stelle archäologische Arbeiten
 ausführt.
+1
 
 E. Schlussbestimmungen
 Art. 163
 
-23
+25
 
 Art. 164
 
-24
-
-Art. 165
-
-25
-
-Art. 166
-
 26
 
-Art. 167
-
-27
-
-Art. 168
-
-28
-
-Art. 169
-
-29
-
-Art. 170
-
-30
-
-Art. 171
-
-31
-
-Art. 172
-
-32
-
-23
-24
 25
 26
-27
-28
-29
-30
-31
-32
 
 (5.)
 
 Die Änderung bisherigen Rechts wird nicht aufgeführt.
 Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
 
 51
 
 731.1
+Art. 165
+
+27
+
+Art. 166
+
+28
+
+Art. 167
+
+29
+
+Art. 168
+
+30
+
+Art. 169
+
+31
+
+Art. 170
+
+32
+
+Art. 171
+
+33
+
+Art. 172
+
+34
+
 Art. 173
 
 Übergangsbestimmungen
@@ -3038,9 +3042,32 @@ Art. 174
 b) Planerlassverfahren
 
 Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom
-6. Juni 197233 bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
+6. Juni 197235 bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
 1
 
+27
+28
+29
+30
+31
+32
+33
+34
+35
+
+52
+
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+sGS 731.1.
+
+731.1
 Art. 175
 
 c) Rahmennutzungspläne
@@ -3070,19 +3097,9 @@ Rechtsgrundlage dienen für:
 a) kommunale Rahmennutzungspläne, die noch nicht an diesen Erlass angepasst
 worden sind;
 b) Änderungen der Rahmennutzungsplanung jener politischen Gemeinden, deren Rahmennutzungsplan noch nicht an diesen Erlass angepasst worden ist;
-1
-
-33
-
-52
-
-sGS 731.1.
-
-731.1
-c)
-
-Sondernutzungspläne wie Überbauungs-, Gestaltungs-, Deponie- und Abbaupläne, die unter Geltung des Baugesetzes vom 6. Juni 1972 erlassen und nicht
+c) Sondernutzungspläne wie Überbauungs-, Gestaltungs-, Deponie- und Abbaupläne, die unter Geltung des Baugesetzes vom 6. Juni 1972 erlassen und nicht
 an diesen Erlass angepasst worden sind.
+1
 
 Art. 176
 
@@ -3101,15 +3118,18 @@ Gemeinde Schutzinventare erlassen. Die Bestimmungen über das Verfahren für
 den Erlass der kantonalen Sondernutzungspläne werden sachgemäss angewendet.
 3
 
+53
+
+731.1
 Art. 177
 
-34
+36
 
-34
+54
+
+36
 
 Der Vollzugsbeginn wird nicht aufgeführt.
-
-53
 
 731.1
 
@@ -3155,8 +3175,6 @@ Art. 90, Abs. 1
 Art. 90, Abs. 1bis
 Art. 92, Abs. 1
 
-54
-
 Änderungstyp
 Grunderlass
 geändert
@@ -3324,6 +3342,8 @@ Vollzugsbeginn
 01.10.2022
 01.10.2022
 
+55
+
 731.1
 Bestimmung
 Art. 92, Abs. 1bis
@@ -3334,11 +3354,14 @@ Art. 109, Abs. 1
 Art. 110
 Art. 110, Abs. 1
 Art. 117, Abs. 2
+Art. 122, Abs. 3
+Art. 122, Abs. 4
 Art. 127, Abs. 2
 Art. 139, Abs. 1, a)
 Art. 148, Abs. 3
 Art. 157, Abs. 1
 Art. 157, Abs. 1bis
+Art. 157a
 Art. 162, Abs. 1, d)
 Art. 175a
 
@@ -3351,10 +3374,13 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -3388,31 +3414,40 @@ Vollzugsbeginn
 
 2022-045
 2017-059
+2023-004
+2023-004
 2017-059
 2019-028
 2022-045
 2022-045
 2022-045
+2023-004
 2017-059
 2020-065
 
 09.08.2022
 15.08.2017
+15.11.2022
+15.11.2022
 15.08.2017
 14.08.2018
 09.08.2022
 09.08.2022
 09.08.2022
+15.11.2022
 15.08.2017
 21.07.2020
 
 01.10.2022
 01.01.2018
+01.03.2023
+01.03.2023
 01.01.2018
 01.06.2019
 01.10.2022
 01.10.2022
 01.10.2022
+01.03.2023
 01.01.2018
 01.09.2020
 
@@ -3437,9 +3472,8 @@ Erlassdatum
 09.08.2022
 09.08.2022
 09.08.2022
-09.08.2022
-09.08.2022
-09.08.2022
+
+56
 
 Vollzugsbeginn
 01.10.2017
@@ -3448,9 +3482,6 @@ Vollzugsbeginn
 01.01.2018
 01.06.2019
 01.09.2020
-01.10.2022
-01.10.2022
-01.10.2022
 01.10.2022
 01.10.2022
 01.10.2022
@@ -3485,9 +3516,6 @@ Art. 36, Abs. 1, a)
 Art. 36, Abs. 1, b)
 Art. 36, Abs. 1, c)
 Art. 37, Abs. 1
-Art. 38, Abs. 1
-Art. 38, Abs. 3
-Art. 41, Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -3509,9 +3537,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
 2017-049
@@ -3533,14 +3558,12 @@ nGS-Fundstelle
 2022-045
 2022-045
 2022-045
-2022-045
-2022-045
-2022-045
-
-55
 
 731.1
 Erlassdatum
+09.08.2022
+09.08.2022
+09.08.2022
 09.08.2022
 09.08.2022
 09.08.2022
@@ -3581,8 +3604,14 @@ Vollzugsbeginn
 01.10.2022
 01.10.2022
 01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
 
 Bestimmung
+Art. 38, Abs. 1
+Art. 38, Abs. 3
+Art. 41, Abs. 4
 Art. 50, Abs. 1, a)
 Art. 76a
 Art. 77, Abs. 1
@@ -3640,22 +3669,32 @@ Art. 110
 09.08.2022
 09.08.2022
 09.08.2022
+15.11.2022
+15.11.2022
+15.11.2022
 
 01.10.2022
 01.10.2022
 01.10.2022
 01.10.2022
+01.03.2023
+01.03.2023
+01.03.2023
 
 Art. 110, Abs. 1
 Art. 148, Abs. 3
 Art. 157, Abs. 1
 Art. 157, Abs. 1bis
-
-56
+Art. 122, Abs. 3
+Art. 122, Abs. 4
+Art. 157a
 
 Änderungstyp
 geändert
 eingefügt
+aufgehoben
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -3685,6 +3724,9 @@ Artikeltitel geändert
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -3720,3 +3762,11 @@ nGS-Fundstelle
 2022-045
 2022-045
 2022-045
+2022-045
+2022-045
+2022-045
+2023-004
+2023-004
+2023-004
+
+57
