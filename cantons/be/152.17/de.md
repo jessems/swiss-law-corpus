@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.17"
 title: "Verordnung über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu Regierungsratsgeschäften"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/132583/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23615"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Klassifizierung, die Veröffentlichung und die Archivierung von
 Dokumenten zu Regierungsratsgeschäften (Klassifizierungsverordnung,
 KRGV)
-vom 13.03.2013 (Stand 01.01.2019)
+vom 13.03.2013 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 Absatz 1 des Gesetzes vom 2. November 1993 über die
@@ -37,13 +37,10 @@ regelt den Zugang der Öffentlichkeit zu den Dokumenten.
 2
 
 Sie gewährleistet im Rahmen der Informations- und Datenschutzgesetzgebung den Zugang der Öffentlichkeit zu Dokumenten zu Regierungsratsgeschäften, den Schutz von nicht für die Öffentlichkeit bestimmten Informationen, namentlich von Personendaten, sowie den Schutz des Kollegialitätsprinzips.
-3
-
 Das Regierungsratsgeschäft umfasst alle Beschlüsse des Regierungsrates,
 die Dokumente, die der Begründung der Anträge dienen, und die allfälligen
 weiteren zum Geschäft gehörigen Dokumente.
-
-1)
+3
 
 BSG 107.1
 BSG 152.01
@@ -53,6 +50,7 @@ BSG 152.04
 BSG 108.1
 * Änderungstabellen am Schluss des Erlasses
 13-19
+1)
 2)
 
 152.17
@@ -88,8 +86,8 @@ a
 die Kenntnisnahme durch Unberechtigte die künftige Entscheidfindung
 des Regierungsrates schwerwiegend beeinträchtigen könnte,
 b
-die Kenntnisnahme durch Unberechtigte die öffentliche Sicherheit oder die
-Sicherheit Einzelner schwerwiegend beeinträchtigen könnte,
+die Kenntnisnahme durch Unberechtigte die öffentliche Sicherheit oder
+die Sicherheit Einzelner schwerwiegend beeinträchtigen könnte,
 c
 die Dokumente börsenkursrelevante Informationen über Unternehmen
 enthalten, an denen der Kanton beteiligt ist, oder
@@ -147,11 +145,11 @@ Interne Dokumente
 Als «Intern» werden Dokumente zu Regierungsratsgeschäften klassifiziert,
 die weder als «Geheim» noch als «Vertraulich» klassifiziert werden müssen,
 deren Inhalt jedoch aufgrund schutzwürdiger Interessen nicht für die Veröffentlichung bestimmt oder geeignet ist.
-2
-
 Dokumente, die der Begründung des Antrags an den Regierungsrat und der
 Meinungsbildung im Regierungsrat dienen, gelten grundsätzlich zumindest als
-«Intern» klassifiziert und werden nicht öffentlich bekannt gemacht. Dazu gehören insbesondere das vom zuständigen Regierungsmitglied unterzeichnete Begleitblatt, allfällige Begleitschreiben sowie sämtliche Mitberichtsdokumente.
+«Intern» klassifiziert und werden nicht öffentlich bekannt gemacht. Dazu gehören insbesondere das vom zuständigen Regierungsmitglied genehmigte Begleitblatt, allfällige Begleitschreiben sowie sämtliche Mitberichtsdokumente. *
+2
+
 3
 
 Bei der Klassifizierung als «Intern» ist den Grundsätzen der Informations- und
@@ -174,9 +172,9 @@ Die Direktionen und die Staatskanzlei sind für die Klassifizierung und Kennzeic
 Die Direktionen und die Staatskanzlei legen die interne Zuständigkeit für die
 Klassifizierung fest und sorgen für die Einführung und Instruktion der Personen
 mit Zugang zu klassifizierten Dokumenten zu Regierungsratsgeschäften.
+Stellen mehrere Direktionen gemeinsam Antrag, so ist die federführende Direktion für die Klassifizierung zuständig.
 3
 
-Stellen mehrere Direktionen gemeinsam Antrag, so ist die federführende Direktion für die Klassifizierung zuständig.
 Art. 8
 Bearbeitungsvorschriften
 1
@@ -208,8 +206,8 @@ der Leiterin oder des Leiters des Amts für Kommunikation und
 aller Mitarbeiterinnen und Mitarbeiter, die zur Vor- und Nachbereitung der
 Regierungsratssitzung durch die Direktionen oder die Staatskanzlei berechtigt sind.
 3a
-Die als «Vertraulich» klassifizierten Dokumente und Regierungsratsgeschäfte
-nach Absatz 3 können unter der Bezeichnung «Vertraulich/Kleiner Verteiler» lediglich zuhanden der folgenden Personen zugestellt werden: *
+Die als «Vertraulich» klassifizierten Dokumente und Regierungsratsgeschäfte nach Absatz 3 können unter der Bezeichnung «Vertraulich/Kleiner Verteiler»
+lediglich zuhanden der folgenden Personen zugestellt werden: *
 a
 b
 
@@ -238,9 +236,8 @@ eigener Verantwortung. *
 Als «Intern» klassifizierte Dokumente und Regierungsratsgeschäfte dürfen im
 Rahmen der Datenschutzgesetzgebung in dem für die Vor- und Nachbearbeitung der Regierungsratsgeschäfte notwendigen Rahmen bearbeitet, übermittelt
 und aufbewahrt werden. Die zuständigen Stellen nach Artikel 7 legen die Verteilung und die Zugriffsberechtigungen für ihre Verantwortungsbereiche fest. *
-6
-
 Die Staatskanzlei kann weitere Bearbeitungsvorschriften in verwaltungsinternen Weisungen festlegen.
+6
 
 3 Bekanntgabe und Akteneinsicht
 Art. 9
@@ -250,8 +247,9 @@ Nicht klassifizierte Dokumente zu Regierungsratsgeschäften werden nach der
 Beschlussfassung im Internet öffentlich zugänglich gemacht.
 2
 
-Der Regierungsrat kann auf Antrag der zuständigen Direktion oder der Staatskanzlei anordnen, dass ein als «Vertraulich» oder «Intern» klassifizierter Regierungsratsbeschluss und weitere dazugehörige Dokumente im Internet öffentlich
-zugänglich gemacht werden, wenn
+Der Regierungsrat kann auf Antrag der zuständigen Direktion oder der
+Staatskanzlei anordnen, dass ein als «Vertraulich» oder «Intern» klassifizierter
+Regierungsratsbeschluss und weitere dazugehörige Dokumente im Internet öffentlich zugänglich gemacht werden, wenn
 a
 b
 c
@@ -286,11 +284,11 @@ Art. 12
 Zuständigkeiten
 1
 Die Staatskanzlei ist für die Bekanntgabe im Internet zuständig.
-2
-
 Die Direktionen sind verantwortlich für die Aufbereitung der Dokumente zu
 Regierungsratsgeschäften aus ihren jeweiligen Zuständigkeitsbereichen für die
 Bekanntgabe im Internet. Sie stellen der Staatskanzlei die Dokumente elektronisch zur Verfügung.
+2
+
 Art. 13
 Akteneinsicht
 1
@@ -306,11 +304,11 @@ Art. 14
 Speicherung
 1
 Die Staatskanzlei speichert die als «Vertraulich» und als «Intern» klassifizierten Geschäfte und Dokumente in dazu bestimmten Informatiksystemen.
-2
-
 Sie erlässt Weisungen über die zum Schutz klassifizierter Informationen notwendigen organisatorischen und technischen Massnahmen. Sie berücksichtigt
 namentlich die Artikel 4 ff. der Datenschutzverordnung vom 22. Oktober 2008
 (DSV)2).
+2
+
 1)
 2)
 
@@ -338,8 +336,8 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Verordnung vom 26. Juni 1996 über das Vernehmlassungs- und das Mitberichtsverfahren (VMV)1):
-Verordnung vom 18. Oktober 1995 über die Organisation des Regierungsrates (Organisationsverordnung RR; OrV RR)2):
+Verordnung vom 26. Juni 1996 über das Vernehmlassungs- und das Mitberichtsverfahren (VMV)3):
+Verordnung vom 18. Oktober 1995 über die Organisation des Regierungsrates (Organisationsverordnung RR; OrV RR)4):
 
 Art. 17
 Aufhebung eines Erlasses
@@ -353,8 +351,8 @@ Diese Verordnung tritt am 1. Oktober 2013 in Kraft.
 
 Bern, 13. März 2013
 
-1)
-2)
+3)
+4)
 
 BSG 152.025
 BSG 152.11
@@ -385,6 +383,7 @@ Beschluss
 21.11.2018
 21.11.2018
 21.11.2018
+11.01.2023
 
 Inkrafttreten
 01.10.2013
@@ -403,6 +402,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.03.2023
 
 Element
 Erlass
@@ -421,6 +421,7 @@ Art. 8 Abs. 3, f
 Art. 8 Abs. 3a
 Art. 8 Abs. 4
 Art. 8 Abs. 5
+Art. 5 Abs. 2
 
 Änderung
 Erstfassung
@@ -437,6 +438,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 
@@ -457,6 +459,7 @@ BAG-Fundstelle
 18-094
 18-094
 18-094
+23-006
 
 9
 
@@ -466,6 +469,7 @@ BAG-Fundstelle
 Element
 Erlass
 Ingress
+Art. 5 Abs. 2
 Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 8 Abs. 2, a
@@ -484,6 +488,7 @@ Art. 8 Abs. 5
 Beschluss
 13.03.2013
 21.11.2018
+11.01.2023
 21.11.2018
 21.11.2018
 21.11.2018
@@ -502,6 +507,7 @@ Beschluss
 Inkrafttreten
 01.10.2013
 01.01.2019
+01.03.2023
 01.01.2019
 01.01.2019
 01.01.2019
@@ -522,6 +528,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -538,6 +545,7 @@ geändert
 BAG-Fundstelle
 13-19
 18-094
+23-006
 18-094
 18-094
 18-094
