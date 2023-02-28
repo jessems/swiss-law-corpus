@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224145/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le personnel (LPers)
-du 16.09.2004 (état au 01.01.2023)
+du 16.09.2004 (état au 01.03.2023)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -1896,6 +1896,9 @@ exigé d’eux qu’ils le supportent seuls.
 
 La personne qui a subi une atteinte à son intégrité corporelle ou une atteinte
 grave à sa personnalité a droit à une réparation morale équitable.
+Les alinéas 2 et 3 ne s'appliquent pas à l'indisponibilité de prestations numériques au sens de l'article 4, alinéa 3, lettre c de la loi du 7 mars 2022 sur l'ad ministration numérique (LAN)1). *
+4
+
 Art. 101
 
 Responsabilité d’organisations ou de personnes extérieures à
@@ -1905,53 +1908,56 @@ Les organisations publiques soumises au droit cantonal et les organisations
 privées ou les personnes qui sont directement chargées d’accomplir des
 tâches cantonales publiques répondent du dommage causé à des tiers par
 leurs organes ou leurs employés en raison d’un acte illicite commis dans l’exécution de ces tâches.
+2
+
 Si le dommage dont répond une organisation ou une personne conformément
 à l’alinéa 1 n’est pas couvert, le canton en répond. La créance de la personne
 lésée est cédée au canton pour ce montant.
-2
-
 Art. 102
 Prétention récursoire
 1
 Les personnes responsables ne peuvent pas être poursuivies directement par
 des tiers.
-2
+1)
 
-Le canton ou les organisations publiques qui ont réparé le dommage disposent d’une prétention récursoire pour ce montant contre les personnes responsables, pour autant que l’acte dommageable ait été commis intentionnellement ou par négligence grave.
+RSB 109.1
 
 39
 
 153.01
 
-Lorsque plusieurs personnes responsables ont causé ensemble le dommage,
-elles répondent proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
+Le canton ou les organisations publiques qui ont réparé le dommage disposent d’une prétention récursoire pour ce montant contre les personnes responsables, pour autant que l’acte dommageable ait été commis intentionnellement ou par négligence grave.
+2
+
 3
 
-4
-
+Lorsque plusieurs personnes responsables ont causé ensemble le dommage,
+elles répondent proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
 Le canton ou l’organisation publique concernée peut renoncer totalement ou
 partiellement à exercer ses droits envers les personnes responsables si cela
 s’avère justifié compte tenu des circonstances. Il ou elle prendra en particulier
 en considération les circonstances dans lesquelles le dommage est survenu, le
 comportement dont ont jusque-là fait preuve les personnes responsables ainsi
 que la situation financière de celles-ci si elle est difficile.
+4
+
 Art. 103
 Responsabilité
 1
 Les personnes responsables répondent du dommage qu’elles causent intentionnellement ou par négligence grave vis-à-vis du canton ou de l’organisation
 publique qui les emploie.
-Lorsque plusieurs personnes responsables ont causé ensemble le dommage,
-elles répondent proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
 2
 
-3
-
+Lorsque plusieurs personnes responsables ont causé ensemble le dommage,
+elles répondent proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
 Le canton ou l’organisation publique concernée peut renoncer totalement ou
 partiellement à exercer ses droits envers les personnes responsables si cela
 s’avère justifié compte tenu des circonstances. Il ou elle prendra en particulier
 en considération les circonstances dans lesquelles le dommage est survenu, le
 comportement dont ont jusque-là fait preuve les personnes responsables ainsi
 que la situation financière de celles-ci si elle est difficile.
+3
+
 Art. 104 *
 
 Procédure
@@ -1959,21 +1965,18 @@ Procédure
 1
 La Direction chargée du domaine dont relèvent les faits motivant les prétentions statue par voie de décision sur les prétentions contestées qui sont dirigées contre le canton et concernent des dommages-intérêts ou une indemnité
 à titre de réparation morale.
-La demande de dommages-intérêts ou d’indemnité à titre de réparation morale dûment motivée doit être adressée par écrit et en double exemplaire à la
-Direction compétente.
 2
 
-3
-
-Au surplus, la procédure et les voies de droit sont régies par les dispositions
-de la loi sur la procédure et la juridiction administratives (LPJA) 1).
-1)
-
-RSB 155.21
+La demande de dommages-intérêts ou d’indemnité à titre de réparation morale dûment motivée doit être adressée par écrit et en double exemplaire à la
+Direction compétente.
 
 153.01
 
 40
+
+Au surplus, la procédure et les voies de droit sont régies par les dispositions
+de la loi sur la procédure et la juridiction administratives (LPJA) 1).
+3
 
 Art. 104a * 2. en cas de prétentions contre des organisations ou des personnes extérieures à l’administration cantonale
 1
@@ -1986,7 +1989,7 @@ La décision est susceptible de recours devant le Tribunal administratif conform
 Les prétentions concernant des dommages-intérêts ou une indemnité à titre
 de réparation morale qui sont dirigées contre les hôpitaux et les maisons de
 naissance répertoriés situés dans le canton ou contre les services de sauvetage autorisés à pratiquer dans le canton font l’objet d’une action devant le tribunal régional. La procédure est régie par le code de procédure civile du 19
-décembre 2008 (CPC)1). *
+décembre 2008 (CPC)2). *
 3
 
 Art. 104b * 3. en cas de prétentions contre le canton résultant de l’activité officielle de membres d’autorité à titre principal
@@ -2009,7 +2012,9 @@ Les dispositions du Code suisse des obligations s’appliquent en tant que droit
 cantonal supplétif.
 
 1)
+2)
 
+RSB 155.21
 RS 272
 
 41
@@ -3231,6 +3236,7 @@ Décision
 10.03.2021
 10.03.2021
 07.03.2022
+07.03.2022
 
 153.01
 Entrée en vigueur
@@ -3272,6 +3278,7 @@ Entrée en vigueur
 01.05.2021
 01.05.2021
 01.01.2023
+01.03.2023
 
 Elément
 
@@ -3317,6 +3324,7 @@ Art. 27a al. 3
 Art. 35 al. 2
 Art. 107 al. 2, c
 Art. 50a al. 1
+Art. 100 al. 4
 
 introduit
 introduit
@@ -3356,6 +3364,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 14-24
 14-24
@@ -3395,6 +3404,7 @@ modifié
 21-026
 21-026
 22-086
+23-004
 
 153.01
 
@@ -4122,6 +4132,7 @@ Titre 4.5
 Art. 93a
 Art. 98
 Art. 98 al. 3
+Art. 100 al. 4
 Art. 104
 Art. 104
 Art. 104a
@@ -4161,6 +4172,7 @@ Art. T3-1
 02.04.2008
 02.04.2008
 02.04.2008
+07.03.2022
 10.04.2008
 10.04.2008
 10.04.2008
@@ -4201,6 +4213,7 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
+01.03.2023
 01.01.2009
 01.01.2009
 01.01.2009
@@ -4244,6 +4257,7 @@ modifié
 introduit
 titre modifié
 introduit
+introduit
 modifié
 titre modifié
 introduit
@@ -4283,6 +4297,7 @@ introduit
 08-108
 08-108
 08-108
+23-004
 08-109
 08-109
 08-109

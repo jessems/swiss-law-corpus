@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224145/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.01
 
 Personalgesetz (PG)
-vom 16.09.2004 (Stand 01.01.2023)
+vom 16.09.2004 (Stand 01.03.2023)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -1771,6 +1771,10 @@ werden kann, den Schaden selber zu tragen.
 3
 
 Für Verletzungen der körperlichen Integrität und schwere Persönlichkeitsverletzungen haben die Geschädigten Anspruch auf eine angemessene Genugtuung.
+Die Absätze 2 und 3 gelten nicht für die Nichtverfügbarkeit von digitalen Leistungen gemäss Artikel 4 Absatz 3 Buchstabe c des Gesetzes vom 7. März
+2022 über die digitale Verwaltung (DVG)1). *
+4
+
 Art. 101
 
 Haftung von Organisationen oder Personen ausserhalb der
@@ -1778,25 +1782,30 @@ Kantonsverwaltung
 1
 Öffentliche Organisationen des kantonalen Rechts und private Organisationen oder Personen, die unmittelbar mit kantonalen öffentlichen Aufgaben
 betraut sind, haften für den Schaden, den ihre Organe oder Angestellten in Erfüllung ihrer Aufgabe Dritten widerrechtlich zugefügt haben.
-Wird ein Schaden, für den eine Organisation oder eine Person gemäss Absatz 1 haftet, nicht gedeckt, steht der Kanton für den Ausfall ein. In diesem Umfang geht die Forderung der Geschädigten auf den Kanton über.
 2
 
+Wird ein Schaden, für den eine Organisation oder eine Person gemäss Absatz 1 haftet, nicht gedeckt, steht der Kanton für den Ausfall ein. In diesem Umfang geht die Forderung der Geschädigten auf den Kanton über.
 Art. 102
 Rückgriff
 1
 Die verantwortlichen Personen können von Dritten nicht belangt werden.
-2
 
-Dem Kanton oder der öffentlichen Organisation steht für die den Dritten geleisteten Entschädigungen der Rückgriff auf die verantwortlichen Personen zu,
-sofern diese den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
-Mehrere verantwortliche Personen haften gegenüber dem Kanton oder der öffentlichen Organisation anteilsmässig nach dem Grad ihres Verschuldens,
-wenn sie den Schaden gemeinsam verursacht haben.
-3
+1)
+
+BSG 109.1
 
 37
 
 153.01
 
+Dem Kanton oder der öffentlichen Organisation steht für die den Dritten geleisteten Entschädigungen der Rückgriff auf die verantwortlichen Personen zu,
+sofern diese den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
+2
+
+3
+
+Mehrere verantwortliche Personen haften gegenüber dem Kanton oder der öffentlichen Organisation anteilsmässig nach dem Grad ihres Verschuldens,
+wenn sie den Schaden gemeinsam verursacht haben.
 Der Kanton oder die öffentliche Organisation kann auf die Ansprüche gegenüber den verantwortlichen Personen ganz oder teilweise verzichten, wenn es
 nach den Umständen gerechtfertigt erscheint. Dabei sind insbesondere die
 Entstehung der Schädigung, das bisherige Verhalten und eine allfällige finanzielle Notlage der Betroffenen zu berücksichtigen.
@@ -1827,6 +1836,10 @@ Die Begehren auf Schadenersatz oder Genugtuung sind der zuständigen Direktion s
 Im Übrigen richten sich das Verfahren und die Rechtspflege nach den Bestimmungen des VRPG.
 3
 
+153.01
+
+38
+
 Art. 104a * 2. bei Ansprüchen gegen Organisationen oder Personen ausserhalb der Kantonsverwaltung
 1
 Hat sich der anspruchsbegründende Sachverhalt im Rahmen der Aufgabenerfüllung einer Organisation oder Person gemäss Artikel 101 ereignet, so sind
@@ -1836,11 +1849,6 @@ oder Person zu richten. Diese erlässt eine Verfügung.
 
 Gegen die Verfügung kann beim Verwaltungsgericht Beschwerde nach den
 Vorschriften des VRPG geführt werden.
-
-153.01
-
-38
-
 Ansprüche auf Schadenersatz oder Genugtuung gegen die im Kanton gelegenen Listenspitäler und Listengeburtshäuser sowie gegen die im Kanton zugelassenen Rettungsdienste sind durch Klage beim Regionalgericht geltend zu
 machen. Das Verfahren richtet sich nach der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)1). *
 3
@@ -1868,28 +1876,30 @@ Art. 106
 Aufsichtsrechtliche Anzeige
 1
 Mitarbeiterinnen und Mitarbeiter können wegen ungesetzlicher oder unangemessener Behandlung durch Vorgesetzte oder Arbeitskolleginnen und -kollegen an die Aufsichtsbehörde gelangen.
-2
 
-Bevor die Betroffenen eine Anzeige einreichen, ersuchen sie in der Regel um
-eine persönliche Aussprache mit ihren Vorgesetzten. Die Anzeige ist schriftlich
-einzureichen und zu begründen.
-Die Erledigung der Anzeige ist zu begründen. Das Verfahren ist kostenlos. Es
-werden keine Parteikosten gesprochen.
-3
-
-Art. 107
-Verfügung
-1
-Unter Vorbehalt anders lautender Vorschriften dieses Gesetzes oder besonderer Gesetze erlässt der Arbeitgeber eine Verfügung, wenn bei Streitigkeiten
-aus dem Arbeitsverhältnis keine Einigung zu Stande kommt.
 1)
 
 SR 272
 
 39
-2
 
 153.01
+
+Bevor die Betroffenen eine Anzeige einreichen, ersuchen sie in der Regel um
+eine persönliche Aussprache mit ihren Vorgesetzten. Die Anzeige ist schriftlich
+einzureichen und zu begründen.
+2
+
+3
+
+Die Erledigung der Anzeige ist zu begründen. Das Verfahren ist kostenlos. Es
+werden keine Parteikosten gesprochen.
+Art. 107
+Verfügung
+1
+Unter Vorbehalt anders lautender Vorschriften dieses Gesetzes oder besonderer Gesetze erlässt der Arbeitgeber eine Verfügung, wenn bei Streitigkeiten
+aus dem Arbeitsverhältnis keine Einigung zu Stande kommt.
+2
 
 Soweit dieses Gesetz nichts anderes bestimmt, verfügt
 
@@ -1921,6 +1931,11 @@ Art. 109
 Verordnung des Regierungsrates
 1
 Der Regierungsrat erlässt die Ausführungsbestimmungen.
+
+153.01
+
+40
+
 Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind,
 ganz oder teilweise an die zuständige Direktion oder die Staatskanzlei, an eine
 selbstständige öffentlich-rechtliche Anstalt, an das Obergericht oder an das
@@ -1935,11 +1950,7 @@ Der Regierungsrat kann, statt eine Verordnung zu erlassen, einen öffentlichrech
 
 Gegenstand des GAV kann alles sein, was in der Regelungskompetenz des
 Regierungsrates liegt.
-
-153.01
 3
-
-40
 
 Der GAV enthält zudem Bestimmungen über
 
@@ -1974,6 +1985,11 @@ Bisherige BPK–Sonderleistungen
 Für bei Inkrafttreten dieses Gesetzes bereits laufende Sonderrenten der BPK
 gelten weiterhin die bisherigen Anspruchsvoraussetzungen des vollendeten 45.
 Lebensjahres bei mindestens 15 Beitragsjahren.
+
+41
+
+153.01
+
 Bei Inkrafttreten dieses Gesetzes laufende Renten, welche auf Grund der gestützt auf Artikel 15 Absatz 2 des Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG1)) erlassenen Sonderregelungen zugesprochen
 worden sind, werden unter den bisherigen Voraussetzungen weiterhin ausgerichtet.
 2
@@ -1983,14 +1999,6 @@ Finanzielle Leistungen an nebenamtlich Tätige
 1
 Bis zum Erlass einer Regelung gemäss Artikel 80 werden die nebenamtlich
 tätigen Personen gemäss den bisherigen Vorschriften entschädigt
-1)
-
-BSG 430.250
-
-41
-
-153.01
-
 Art. 114
 Hängige Verfahren
 1
@@ -2011,6 +2019,14 @@ die besonderen Verhältnisse erfordern.
 4 Der Regierungsrat sorgt nach Rücksprache mit den Personalverbänden bei
 der Zuteilung der für den individuellen Gehaltsaufstieg zur Verfügung stehenden Mittel für eine ausgewogene Berücksichtigung von Erfahrung und Leistung.
 5 Der Regierungsrat regelt das Nähere durch Verordnung. Er erlässt insbesondere Regeln für die Anrechnung der Erfahrung und für die systematische Beurteilung der Leistung der Mitarbeiterinnen und Mitarbeiter.
+1)
+
+BSG 430.250
+
+153.01
+
+42
+
 Für den Fall, dass der am 16. April 2004 eingereichte «Volksvorschlag für ein
 gerechtes Lohnsystem» abgelehnt und die vom Grossen Rat am 20. November
 2003 verabschiedete Änderung des Gesetzes vom 5. November 1992 über das
@@ -2019,11 +2035,6 @@ gerechtes Lohnsystem» abgelehnt und die vom Grossen Rat am 20. November
 
 1 Der Aufstieg vom Grundgehalt zum maximalen Gehalt erfolgt mittels Gehaltsstufen. Der Regierungsrat legt den Wert der Gehaltsstufen durch Verordnung
 fest.
-
-153.01
-
-42
-
 2 Der Gehaltsaufstieg stützt sich auf die Leistungs- und Verhaltensbeurteilung
 nach Artikel 48. Überdies kann eine für die Ausübung der Funktion dienliche
 Fort- und Weiterbildung für den Gehaltsaufstieg berücksichtigt werden.
@@ -2050,48 +2061,35 @@ Art. 117
 Folgende Erlasse werden geändert:
 1.
 2.
-3.
-4.
-5.
-6.
 1)
 2)
-3)
-4)
-5)
-
-6)
 
 Publikationsgesetz vom 18. Januar 1993 (PuG)1):
 Einführungsgesetz vom 16. November 1998 zum Bundesgesetz über die
 Gleichstellung von Frau und Mann (EG GIG)2):
-Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) 3):
-Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 4):
-Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
-Zivil- und Strafsachen (GOG)5):
-Gemeindegesetz vom 16. März 1998 (GG)6):
 BSG 103.1
 BSG 152.072
-Aufgehoben durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41
-BSG 155.21
-Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
-Staatsanwaltschaft; BSG 161.1
-BSG 170.11
 
 43
 
 153.01
 
-7.
-8.
+3.
+4.
+5.
 
-Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 1):
-Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung
-der Schiffe (Schifffahrtsgesetz):2)
+Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) 1):
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 2):
+Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
+Zivil- und Strafsachen (GOG)3):
+6. Gemeindegesetz vom 16. März 1998 (GG)4):
+7. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 5):
+8. Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung
+der Schiffe (Schifffahrtsgesetz):6)
 9. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und
-Arbeitnehmer (KZG)3):
-10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)4):
-11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)5):
+Arbeitnehmer (KZG)7):
+10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)8):
+11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)9):
 Art. 118
 Aufhebung von Erlassen
 1
@@ -2102,6 +2100,17 @@ Folgende Erlasse werden aufgehoben:
 4.
 5.
 
+1)
+2)
+3)
+
+4)
+5)
+6)
+7)
+8)
+9)
+
 Gesetz vom 5. November 1992 über das öffentliche Dienstrecht (Personalgesetz, PG) (BSG 153.01)
 Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV) (BSG 153.011.1)
 Verordnung vom 5. Mai 1999 über die Stellenvermittlung für das Personal
@@ -2111,35 +2120,32 @@ Dekret vom 8. November 1995 über Gehalt und Zulagen des Personals
 der bernischen Kantonsverwaltung (Gehaltsdekret) (153.311)
 Gehaltsverordnung vom 26. Juni 1996 (GehV) (BSG 153.311.1)
 
+Aufgehoben durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41
+BSG 155.21
+Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1
+BSG 170.11
+BSG 410.11
+BSG 767.1
+Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71
+BSG 841.11
+BSG 841.21
+
+153.01
+
+44
+
 Art. 119
 Veröffentlichung
 1
 Die Bekanntgabe gemäss Artikel 54 des Gesetzes vom 5. Mai 1980 über die
-politischen Rechte (GPR)6) erfolgt nach der Erwahrung des Ergebnisses der
+politischen Rechte (GPR)3) erfolgt nach der Erwahrung des Ergebnisses der
 Volksabstimmung zum «Volksvorschlag für ein gerechtes Lohnsystem» (Art. 18
 GPR).
 Art. 120
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Juli 2005 in Kraft.
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-BSG 410.11
-BSG 767.1
-Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71
-BSG 841.11
-BSG 841.21
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-
-153.01
-
-44
 
 T1 Übergangsbestimmungen der Änderung vom 02.04.2008 *
 Art. T1-1 *
@@ -2172,6 +2178,13 @@ Art. T2-1 *
 Das neue Recht findet Anwendung auf alle Ansprüche auf Schadenersatz
 oder Genugtuung gegen die im Kanton gelegenen Listenspitäler und Listengeburtshäuser sowie gegen die im Kanton zugelassenen Rettungsdienste, über
 die zum Zeitpunkt des Inkrafttretens dieser Änderung noch nicht verfügt worden ist.
+3)
+
+Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+
+45
+
+153.01
 
 T3 Übergangsbestimmungen der Änderung vom 07.03.2018 *
 Art. T3-1 * Evaluation
@@ -2180,10 +2193,6 @@ Der Regierungsrat evaluiert innerhalb von drei Jahren ab Inkrafttreten die
 Auswirkungen von Artikel 57a auf die betroffenen Funktionen und erstellt dem
 Grossen Rat einen entsprechenden Bericht, beinhaltend ebenso einen Antrag
 über eine allfällige Erweiterung des Anwendungsbereichs der Vertrauensarbeitszeit auf weitere Funktionen oder Gehaltsklassen.
-
-45
-
-153.01
 
 A1 Anhang 1: zu Artikel 69
 Art. A1-1
@@ -2253,6 +2262,14 @@ Grundgehalt
 
 61'099.35
 
+153.01
+
+46
+
+Gehaltsklasse
+
+Grundgehalt
+
 15
 
 63'791.00
@@ -2272,14 +2289,6 @@ Grundgehalt
 19
 
 77'077.65
-
-153.01
-
-46
-
-Gehaltsklasse
-
-Grundgehalt
 
 20
 
@@ -3067,6 +3076,7 @@ Beschluss
 10.03.2021
 10.03.2021
 07.03.2022
+07.03.2022
 
 50
 Inkrafttreten
@@ -3105,6 +3115,7 @@ Inkrafttreten
 01.05.2021
 01.05.2021
 01.01.2023
+01.03.2023
 
 Element
 Art. 50a
@@ -3142,6 +3153,7 @@ Art. 27a Abs. 3
 Art. 35 Abs. 2
 Art. 107 Abs. 2, c
 Art. 50a Abs. 1
+Art. 100 Abs. 4
 
 Änderung
 eingefügt
@@ -3179,6 +3191,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 14-71
@@ -3216,6 +3229,7 @@ BAG-Fundstelle
 21-026
 21-026
 22-086
+23-004
 
 51
 
@@ -3933,6 +3947,7 @@ Titel 4.5
 Art. 93a
 Art. 98
 Art. 98 Abs. 3
+Art. 100 Abs. 4
 Art. 104
 Art. 104
 Art. 104a
@@ -3971,6 +3986,7 @@ Beschluss
 02.04.2008
 02.04.2008
 02.04.2008
+07.03.2022
 10.04.2008
 10.04.2008
 10.04.2008
@@ -4008,6 +4024,7 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.03.2023
 01.01.2009
 01.01.2009
 01.01.2009
@@ -4044,6 +4061,7 @@ eingefügt
 geändert
 eingefügt
 Titel geändert
+eingefügt
 eingefügt
 geändert
 Titel geändert
@@ -4082,6 +4100,7 @@ BAG-Fundstelle
 08-108
 08-108
 08-108
+23-004
 08-109
 08-109
 08-109
