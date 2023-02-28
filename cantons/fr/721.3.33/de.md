@@ -1,0 +1,81 @@
+---
+jurisdiction: "FR"
+number: "721.3.33"
+title: "Verordnung über das Sonderwaldreservat Tourbière du Niremont in der Gemeinde Semsales"
+lang: "de"
+version: "2023-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.33/versions/7851/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/34433"
+format: "lexwork"
+---
+
+721.3.33
+
+Verordnung über das Sonderwaldreservat Tourbière du Niremont in der Gemeinde Semsales
+
+vom 07.11.2023 (Fassung in Kraft getreten am 01.03.2023)
+
+Der Staatsrat des Kantons Freiburg
+
+gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG);
+
+gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald (WaG);
+
+gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen (WSG);
+
+gestützt auf den Dienstbarkeitsvertrag vom 30. Juni 2023 mit dem Landbesitzer über das Sonderwaldreservat Tourbière du Niremont;
+
+in Erwägung:
+
+Es handelt sich um einen stufigen, wenig fruchtbaren Wald, der sich zu einem grossen Teil in einer Moorlandschaft von nationaler Bedeutung befindet. Im Zentrum liegt ein Hochmoor von nationaler Bedeutung. Der Wald umfasst eine beachtenswerte Pflanzengesellschaft: Torfmoos-Fichtenwald. Das vorhandene Alt- und Totholz spielt für die Biodiversität eine wichtige Rolle.
+
+Zwischen dem Eigentümer des entsprechenden Waldes und der Direktion der Institutionen und der Land- und Forstwirtschaft wurde ein Dienstbarkeitsvertrag über 50 Jahre abgeschlossen.
+
+An seiner Sitzung vom 28. März 2023 hat der Staatsrat eine grundsätzlich positive Stellungnahme zur Bildung dieses Waldreservats abgegeben.
+
+Auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
+
+beschliesst:
+
+###### Art. 1
+
+<sup>1</sup> Der Wald, der sich im Perimeter des am 31. Januar 2022 vom Amt für Wald und Natur erstellten Plans im Massstab 1:5000 befindet, wird zum Sonderwaldreservat erklärt (siehe Anhang 1).
+
+<sup>2</sup> Der Plan des Perimeters ist Bestandteil dieser Verordnung und kann beim Amt für Wald und Natur eingesehen werden.
+
+<sup>3</sup> Das Waldreservat bleibt für die Dauer von 50 Jahren ab dem 1. März 2023 bestehen.
+
+<sup>4</sup> Der Dienstbarkeitsvertrag vom 30. Juni 2023 zwischen dem Waldeigentümer und der Direktion der Institutionen und der Land- und Forstwirtschaft wird genehmigt.
+
+###### Art. 2
+
+<sup>1</sup> Innerhalb des Reservats sind nur Massnahmen zum Erhalt des Waldlebensraums und des Hochmoors gemäss dem Regenerations-Konzept von 2019 erlaubt. Die Erstellung von Bauten und Anlagen ist verboten.
+
+<sup>2</sup> Folgende Eingriffe und Tätigkeiten sind jedoch weiterhin möglich:
+
+- a) Fällen von Bäumen oder Entfernen von Ästen entlang des Fusswegs, falls es für die Sicherheit nötig ist;
+- b) Entfernen von Bäumen oder Ästen, die auf Weiden gefallen sind oder bald fallen könnten; dieses Holz wird in das Waldreservat geschafft und dort auf dem Boden belassen;
+- c) Eingriffe im Falle von Borkenkäferkalamitäten im Waldreservat, sofern dadurch benachbarte Wälder bedroht werden; solche Eingriffe müssen vom Amt für Wald und Natur genehmigt werden; gefälltes Holz wird am Boden liegengelassen, nachdem es ausgeästet und allenfalls entrindet wurde;
+- d) Ausüben der Jagd, Sammeln von Pilzen und Wandern unter Vorbehalt der einschlägigen Gesetzgebung.
+
+# A1 ANHANG 1 – Sonderwaldreservat Tourbière du Niremont (Art. 1)
+
+###### Art. A1-1
+
+<sup>1</sup> Plan des Perimeters:
+
+[Bild]
+
+2023_092
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 07.11.2023 | Erlass | Grunderlass | 01.03.2023 | 2023_092 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 07.11.2023 | 01.03.2023 | 2023_092 |
