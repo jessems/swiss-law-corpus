@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224181/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.01.2023)
+du 28.03.2007 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -1094,14 +1094,13 @@ Art. 65
 Documentation et archivage des résultats
 1
 Les résultats de l’examen des objectifs ainsi que les nouveaux objectifs et
-mesures convenus sont consignés par écrit. Les personnes participant à l’entretien doivent les signer ou les entériner dans un document électronique probant pour confirmer qu’elles en ont pris connaissance. *
+mesures convenus sont consignés par écrit. Les personnes participant à l’entretien confirment avoir pris connaissance des résultats. *
+Les résultats sont conservés dans le dossier personnel du service du personnel compétent. *
+2
 
 23
 
 430.251.0
-
-Ils sont conservés sous forme physique ou électronique dans le dossier personnel du service du personnel compétent. *
-2
 
 Art. 66
 Procédure en cas de désaccord
@@ -1144,13 +1143,12 @@ Preuve de la formation continue
 1
 Les membres du corps enseignant sont tenus de justifier de leur formation
 continue à la direction d’école.
+Sur demande, la direction d’école renseigne l’autorité d’engagement et l’inspection scolaire sur la formation continue du corps enseignant de l’école obligatoire. *
+2
 
 430.251.0
 
 24
-
-Sur demande, la direction d’école renseigne l’autorité d’engagement et l’inspection scolaire sur la formation continue du corps enseignant de l’école obligatoire. *
-2
 
 Art. 70
 Autorisation obligatoire
@@ -1193,26 +1191,27 @@ d’éventuels remplacements.
 La Direction de l’instruction publique et de la culture peut convenir de la prise
 en charge des coûts d’autres cours de formation continue directement avec
 l’institution qui les propose. *
-
-25
-
-430.251.0
-
 En l’absence de convention au sens de l’alinéa 2, les membres du corps enseignant des écoles visées à l’article 2, alinéa 1, lettres a à c LSE peuvent déposer une demande de prise en charge partielle ou totale des coûts, le préavis
 de la direction d’école devant être joint à la demande: *
 3
 
 a * auprès de l’Office de l’école obligatoire et du conseil, après avoir suivi la
 formation, s’ils enseignent dans la partie germanophone du canton et
+
+25
+
+430.251.0
+
 b * auprès de la Haute école pédagogique des cantons de Berne, du Jura et
 de Neuchâtel, avant la formation, s’ils enseignent dans la partie francophone du canton.
 4
 La direction d’école peut déposer une demande de prise en charge des coûts
 auprès des instances visées à l’alinéa 3 pour des cours de formation continue
 destinés au collège des enseignants et des enseignantes. *
+5
+
 Pour les membres du corps enseignant des écoles visées à l’article 2, alinéa
 1, lettres e, g et h LSE qui fréquentent des manifestations de formation continue pour lesquelles il n’existe aucune convention au sens de l’alinéa 2, les directions d’école statuent selon l’intérêt du service sur la prise en charge partielle ou totale des coûts. *
-5
 
 7.2.2a Obligation de rembourser dans les écoles du degré secondaire II
 et dans les écoles supérieures *
@@ -1222,19 +1221,18 @@ Toute personne enseignant dans un établissement visé à l’article 2, alinéa
 lettres e à h LSE qui reçoit une contribution de plus de 3000 francs aux coûts
 d’une formation continue ou se voit accorder un congé payé totalisant plus de
 dix jours ouvrés s’engage par écrit, avant le début de la formation, à rembourser ces dépenses.
+2
+
 Les articles 176 et 178a à 182 OPers s’appliquent par analogie. L’Office des
 services centralisés de la Direction de l’instruction publique et de la culture est
 compétent pour statuer sur une dispense de l’obligation de rembourser ainsi
 que sur le calcul et la facturation conformément aux articles 181 et 182
 OPers. *
-2
-
-3
-
 L’obligation de rembourser naît lorsque l’enseignant ou l’enseignante concernée interrompt sa formation pour des raisons personnelles ou interrompt son
 activité d’enseignement dans une école soumise à la législation sur le statut du
 corps enseignant au cours de sa formation ou dans un délai déterminé après
 celle-ci.
+3
 
 430.251.0
 
@@ -3501,6 +3499,8 @@ Décision
 23.11.2022
 23.11.2022
 23.11.2022
+11.01.2023
+11.01.2023
 
 46
 Entrée en vigueur
@@ -3534,6 +3534,8 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2023
+01.03.2023
 
 Elément
 
@@ -3571,6 +3573,8 @@ Art. 49 al. 4
 Art. 49a
 Art. 64 al. 1
 Annexe 3A
+Art. 65 al. 1
+Art. 65 al. 2
 
 modifié
 modifié
@@ -3602,6 +3606,8 @@ modifié
 introduit
 modifié
 Contenu modifié
+modifié
+modifié
 
 21-067
 21-067
@@ -3633,6 +3639,8 @@ Contenu modifié
 22-110
 22-110
 22-110
+23-006
+23-006
 
 47
 
@@ -4603,6 +4611,8 @@ Art. 61 al. 1
 Art. 61 al. 1
 Art. 64 al. 1
 Art. 65 al. 1
+Art. 65 al. 1
+Art. 65 al. 2
 Art. 65 al. 2
 Art. 66 al. 1
 Art. 66 al. 2, a
@@ -4622,8 +4632,6 @@ Art. 72 al. 3
 Art. 72 al. 3
 Art. 72 al. 3, a
 Art. 72 al. 3, a
-Art. 72 al. 3, b
-Art. 72 al. 4
 
 23.11.2022
 11.11.2020
@@ -4648,7 +4656,9 @@ Art. 72 al. 4
 26.02.2014
 23.11.2022
 11.11.2020
+11.01.2023
 11.11.2020
+11.01.2023
 03.03.2010
 03.03.2010
 10.01.2013
@@ -4667,8 +4677,6 @@ Art. 72 al. 4
 01.09.2021
 03.03.2010
 01.09.2021
-03.03.2010
-03.03.2010
 
 Entrée en vigueur
 01.01.2023
@@ -4694,7 +4702,9 @@ Entrée en vigueur
 01.08.2014
 01.01.2023
 01.01.2021
+01.03.2023
 01.01.2021
+01.03.2023
 01.08.2010
 01.08.2010
 01.08.2013
@@ -4713,8 +4723,6 @@ Entrée en vigueur
 01.11.2021
 01.08.2010
 01.11.2021
-01.08.2010
-01.08.2010
 
 Modification
 
@@ -4743,8 +4751,8 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -4788,7 +4796,9 @@ modifié
 14-31
 22-110
 20-117
+23-006
 20-117
+23-006
 10-27
 10-27
 13-9
@@ -4807,8 +4817,6 @@ modifié
 21-067
 10-27
 21-067
-10-27
-10-27
 
 430.251.0
 
@@ -4818,6 +4826,8 @@ Elément
 
 Décision
 
+Art. 72 al. 3, b
+Art. 72 al. 4
 Art. 72 al. 5
 Titre 7.2.2a
 Art. 72a
@@ -4860,9 +4870,9 @@ Art. 91 al. 1
 Art. 91 al. 1
 Art. 91 al. 1
 Art. 91 al. 2
-Art. 91 al. 2
-Art. 91 al. 3
 
+03.03.2010
+03.03.2010
 26.02.2014
 26.02.2014
 26.02.2014
@@ -4905,10 +4915,10 @@ Art. 91 al. 3
 10.01.2013
 26.02.2014
 10.01.2013
-26.02.2014
-01.09.2021
 
 Entrée en vigueur
+01.08.2010
+01.08.2010
 01.08.2014
 01.08.2014
 01.08.2014
@@ -4951,13 +4961,13 @@ Entrée en vigueur
 01.08.2013
 01.08.2015
 01.08.2013
-01.08.2015
-01.11.2021
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 introduit
 introduit
@@ -5000,9 +5010,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
+10-27
+10-27
 14-31
 14-31
 14-31
@@ -5045,8 +5055,6 @@ modifié
 13-9
 14-31
 13-9
-14-31
-21-067
 
 53
 
@@ -5056,6 +5064,8 @@ Elément
 
 Décision
 
+Art. 91 al. 2
+Art. 91 al. 3
 Art. 91 al. 3
 Art. 92
 Art. 92 al. 1
@@ -5098,9 +5108,9 @@ Art. T2-1 al. 1
 Art. T2-1 al. 2
 Art. T2-1 al. 3
 Art. T2-1 al. 4
-Art. T2-1 al. 5
-Art. T2-1 al. 6
 
+26.02.2014
+01.09.2021
 10.11.2021
 26.02.2014
 26.02.2014
@@ -5143,10 +5153,10 @@ Art. T2-1 al. 6
 26.02.2014
 26.02.2014
 26.02.2014
-26.02.2014
-26.02.2014
 
 Entrée en vigueur
+01.08.2015
+01.11.2021
 01.01.2022
 01.08.2015
 01.08.2015
@@ -5189,13 +5199,13 @@ Entrée en vigueur
 01.08.2015
 01.08.2015
 01.08.2014
-01.08.2014
-01.08.2014
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -5238,9 +5248,9 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
 
+14-31
+21-067
 21-114
 14-31
 14-31
@@ -5283,8 +5293,6 @@ introduit
 14-31
 14-31
 14-31
-14-31
-14-31
 
 430.251.0
 
@@ -5294,6 +5302,8 @@ Elément
 
 Décision
 
+Art. T2-1 al. 5
+Art. T2-1 al. 6
 Art. T2-1 al. 7
 Titre T3
 Art. T3-1
@@ -5326,6 +5336,8 @@ Annexe 4
 Annexe 4
 
 26.02.2014
+26.02.2014
+26.02.2014
 06.04.2022
 06.04.2022
 06.04.2022
@@ -5357,6 +5369,8 @@ Annexe 4
 19.09.2018
 
 Entrée en vigueur
+01.08.2014
+01.08.2014
 01.08.2014
 01.05.2022
 01.05.2022
@@ -5396,6 +5410,8 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -5423,6 +5439,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+14-31
+14-31
 14-31
 22-037
 22-037
