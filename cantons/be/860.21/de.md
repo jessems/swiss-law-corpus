@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.21"
 title: "Verordnung über die sozialen Leistungsangebote"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224204/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33702"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die sozialen Leistungsangebote (SLV)
-vom 24.11.2021 (Stand 01.01.2023)
+vom 24.11.2021 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 8 Absatz 3, Artikel 16 Absatz 2, Artikel 19 Absatz 3, Artikel 20 Absatz 3, Artikel 29 Absatz 2, Artikel 80 Absatz 3, Artikel 83 Absatz 4,
@@ -1724,7 +1724,7 @@ Jahres-Reporting zur Zielerreichung.
 In den Leistungsverträgen können abweichende Regelungen getroffen werden.
 3
 
-Die Datenlieferung erfolgt elektronisch und gestützt auf Artikel 114 SLG.
+Die Datenlieferung erfolgt gestützt auf Artikel 114 SLG. *
 
 4
 
@@ -1850,6 +1850,7 @@ Inkrafttreten
 19.10.2022
 19.10.2022
 19.10.2022
+11.01.2023
 
 01.01.2023
 01.01.2023
@@ -1857,6 +1858,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2023
 
 Element
 Erlass
@@ -1894,6 +1896,7 @@ Art. 30 Abs. 2, 3.
 Art. 30 Abs. 3, 1.
 Art. 30 Abs. 3, 2.
 Art. 30 Abs. 3, 3.
+Art. 87 Abs. 3
 
 Änderung
 Erstfassung
@@ -1961,6 +1964,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 22-087
 22-087
@@ -1968,6 +1972,7 @@ geändert
 22-087
 22-087
 22-087
+23-006
 
 860.21
 
@@ -2010,6 +2015,7 @@ Art. 30 Abs. 2, 3.
 Art. 30 Abs. 3, 1.
 Art. 30 Abs. 3, 2.
 Art. 30 Abs. 3, 3.
+Art. 87 Abs. 3
 
 Beschluss
 24.11.2021
@@ -2137,6 +2143,7 @@ geändert
 19.10.2022
 19.10.2022
 19.10.2022
+11.01.2023
 
 01.01.2023
 01.01.2023
@@ -2144,6 +2151,7 @@ geändert
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2023
 
 geändert
 geändert
@@ -2151,6 +2159,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 22-087
 22-087
@@ -2158,3 +2167,4 @@ geändert
 22-087
 22-087
 22-087
+23-006

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.21"
 title: "Verordnung über die sozialen Leistungsangebote"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224204/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226452/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33702"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les programmes d’action sociale (OPASoc)
-du 24.11.2021 (état au 01.01.2023)
+du 24.11.2021 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 8, alinéa 3, l’article 16, alinéa 2, l’article 19, alinéa 3, l’article 20, alinéa 3, l’article 29, alinéa 2, l’article 80, alinéa 3, l’article 83, alinéa 4, l’article 84, alinéa 4, l’article 85, alinéa 5, l’article 89, alinéa 2, l’article 92, alinéa 2,
@@ -1784,7 +1784,8 @@ rapport annuel sur la réalisation des objectifs.
 Une réglementation différente peut être convenue dans les contrats de prestations.
 3
 
-Les données sont remises en vertu de l’article 114 LPASoc, par voie électronique.
+Les données sont remises en vertu de l’article 114 LPASoc. *
+
 Le service compétent de la DSSI peut relever d’autres données si celles-ci
 sont nécessaires à l’accomplissement des tâches prévues à l’article 114, alinéa 1 LPASoc.
 4
@@ -1867,6 +1868,7 @@ Décision
 19.10.2022
 19.10.2022
 19.10.2022
+11.01.2023
 
 Entrée en vigueur
 01.01.2022
@@ -1895,6 +1897,7 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2023
 
 Elément
 
@@ -1928,8 +1931,10 @@ Art. 30 al. 2, 3.
 Art. 30 al. 3, 1.
 Art. 30 al. 3, 2.
 Art. 30 al. 3, 3.
+Art. 87 al. 3
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -1982,6 +1987,7 @@ modifié
 22-087
 22-087
 22-087
+23-006
 
 860.21
 
@@ -2018,6 +2024,7 @@ Art. 30 al. 2, 3.
 Art. 30 al. 3, 1.
 Art. 30 al. 3, 2.
 Art. 30 al. 3, 3.
+Art. 87 al. 3
 
 24.11.2021
 19.10.2022
@@ -2045,6 +2052,7 @@ Art. 30 al. 3, 3.
 19.10.2022
 19.10.2022
 19.10.2022
+11.01.2023
 
 Entrée en vigueur
 01.01.2022
@@ -2073,12 +2081,14 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.03.2023
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -2131,3 +2141,4 @@ modifié
 22-087
 22-087
 22-087
+23-006
