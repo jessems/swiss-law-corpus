@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2022-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.11/versions/7506/show_as_json"
+version: "2023-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.11/versions/7731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'énergie
 
 (REn)
 
-du 05.11.2019 (version entrée en vigueur le 01.07.2022)
+du 05.11.2019 (version entrée en vigueur le 01.03.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -618,27 +618,9 @@ Arrête:
 
 <sup>3</sup> Une combinaison de cette mesure avec d'autres mesures d'encouragement du présent règlement destinées à l'amélioration de l'enveloppe des bâtiments n'est pas possible.
 
-###### Art. 52 Nouvelle construction Minergie-P (M-016 ModEnHa 2015)
+###### Art. 52 …
 
-<sup>1</sup> Pour que la mesure soit subventionnable, le certificat Minergie-P doit être fourni pour le bâtiment.
-
-<sup>2</sup> L'aide financière est fixée selon les principes suivants:
-
-| Standard atteint | Maison individuelle | Immeuble collectif | Bâtiment non-habitat |
-|---|---|---|---|
-| Minergie-P | 75 Fr./m² SRE | 40 Fr./m² SRE | 30 Fr./m² SRE |
-| Bonus-A | 10 Fr./m² SRE | 10 Fr./m² SRE | 10 Fr./m² SRE |
-| Bonus-ECO | 5 Fr./m² SRE | 5 Fr./m² SRE | 5 Fr./m² SRE |
-
-###### Art. 53 Nouvelle construction CECB A/A (M-017 ModEnHa 2015)
-
-<sup>1</sup> Pour que la mesure soit subventionnable, le certificat CECB A pour l'enveloppe et pour l'efficacité énergétique globale doit être fourni pour le bâtiment.
-
-<sup>2</sup> L'aide financière est fixée selon les principes suivants:
-
-| Standard atteint | Maison individuelle | Immeuble collectif | Bâtiment non-habitat |
-|---|---|---|---|
-| CECB A/A | 65 Fr./m² SRE | 35 Fr./m² SRE | 25 Fr./m² SRE |
+###### Art. 53 …
 
 ###### Art. 54 Nouvelle construction/extension du réseau de chauffage, nouvelle construction/extension de l'installation de production de chaleur (M-018 ModEnHa 2015)
 
@@ -708,6 +690,19 @@ Arrête:
 <sup>5</sup> Les aides financières ne sont versées qu'après réception et contrôle, par le Service, du décompte détaillé et, pour les installations de chauffage au bois, de l'attestation de conformité à l'ordonnance fédérale sur la protection de l'air (OPair), établie par le Service de l'environnement. Les versements se font dans les limites des disponibilités budgétaires de l'Etat.
 
 <sup>6</sup> A la demande du Service, et pendant les cinq années qui suivent la date de mise en service, les bénéficiaires d'une aide financière peuvent être tenus de présenter les bilans d'exploitation des installations.
+
+###### Art. 56a Plafond des aides
+
+<sup>1</sup> L'aide pour les mesures mentionnées aux lettres a à h du présent alinéa est plafonnée à 100'000 francs par mesure.
+
+- a) M-01 (art. 42);
+- b) M-03 (art. 44);
+- c) M-04 (art. 45);
+- d) M-06 (art. 47);
+- e) M-07 (art. 48);
+- f) M-10 (art. 50);
+- g) M-12 (art. 51);
+- h) M-18 (art. 54).
 
 ###### Art. 57 Analyse de l'efficacité des mesures d'encouragement
 
@@ -904,14 +899,20 @@ G = Producteur de chaleur à combustibles fossiles
 | 05.11.2019 | Acte | acte de base | 01.01.2020 | 2019_095 |
 | 14.06.2022 | Art. 54a | introduit | 01.07.2022 | 2022_071 |
 | 14.06.2022 | Art. 54b | introduit | 01.07.2022 | 2022_071 |
+| 14.02.2023 | Art. 52 | abrogé | 01.03.2023 | 2023_018 |
+| 14.02.2023 | Art. 53 | abrogé | 01.03.2023 | 2023_018 |
+| 14.02.2023 | Art. 56a | introduit | 01.03.2023 | 2023_018 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.11.2019 | 01.01.2020 | 2019_095 |
+| Art. 52 | abrogé | 14.02.2023 | 01.03.2023 | 2023_018 |
+| Art. 53 | abrogé | 14.02.2023 | 01.03.2023 | 2023_018 |
 | Art. 54a | introduit | 14.06.2022 | 01.07.2022 | 2022_071 |
 | Art. 54b | introduit | 14.06.2022 | 01.07.2022 | 2022_071 |
+| Art. 56a | introduit | 14.02.2023 | 01.03.2023 | 2023_018 |
 
 [^1]: Note d'auteur: Modèle d'encouragement harmonisé des cantons, approuvé le 21 août 2015 par la Conférence des directeurs cantonaux de l'énergie.
 [^2]: Note d'auteur: SRE = surface de référence énergétique.
