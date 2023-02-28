@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/225221/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/229902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Studienordnung
 für die Ausbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 13. Juni 2014 (Stand 1. Januar 2022)
+vom 13. Juni 2014 (Stand 1. März 2023)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 20111,
@@ -895,9 +895,8 @@ für den Bachelor of Science in Business Administration: eine eidgenössisch
 anerkannte Berufsmaturität mit Ausrichtung Wirtschaft und Dienstleistungen in Verbindung mit einer kaufmännischen Grundbildung,
 2.
 für den Bachelor of Science in Business Psychology: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
-3.
-für den Bachelor of Science in Mobility, Data Science and Economics: eine
-eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Technik, Architektur und Life Sciences oder Wirtschaft und Dienstleistungen in Verbindung mit einer technischen oder kaufmännischen Grundbildung,
+3. * für den Bachelor of Science in Mobility, Data Science and Economics: eine
+eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
 1
 
 18
@@ -1284,6 +1283,7 @@ Art. 33 Abs. 1, f.
 Art. 39 Abs. 2
 Art. 43a
 Art. A2-1
+Art. A2-1 Abs. 1, a., 3.
 Titel A2a
 Art. A2a-1
 Art. A2a-1
@@ -1319,6 +1319,7 @@ Beschlussdatum
 18.06.2020
 14.06.2018
 29.03.2020
+29.03.2023
 01.09.2016
 01.09.2016
 18.06.2020
@@ -1354,6 +1355,7 @@ Inkrafttreten
 01.09.2020
 01.08.2018
 01.03.2021
+01.03.2023
 01.09.2016
 01.09.2016
 01.09.2020
@@ -1388,6 +1390,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1424,6 +1427,7 @@ G 2018-042
 G 2020-048
 G 2018-042
 G 2021-020
+G 2023-034
 G 2016 239
 G 2016 239
 G 2020-048
@@ -1478,6 +1482,7 @@ Beschlussdatum
 25.11.2021
 25.11.2021
 25.11.2021
+29.03.2023
 
 Inkrafttreten
 01.09.2014
@@ -1513,6 +1518,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2023
 
 Element
 Erlass
@@ -1548,6 +1554,7 @@ Art. A4-1a
 Art. 26
 Art. A4-1 Abs. 1
 Art. A5-1 Abs. 1, d.
+Art. A2-1 Abs. 1, a., 3.
 
 Änderung
 Erstfassung
@@ -1581,6 +1588,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -1618,3 +1626,4 @@ G 2020-048
 G 2021-089
 G 2021-089
 G 2021-089
+G 2023-034
