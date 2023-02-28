@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211740/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. Januar 2022)
+vom 27. November 2009 (Stand 1. März 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -67,13 +67,12 @@ Legislaturperiode in einem Mehrjahresprogramm eine vierjährige Leistungsplanung
 Diese ist durch den Regierungsrat zu beschliessen.
 1
 
-2
-
 Im Mehrjahresprogramm werden die mittelfristigen Entwicklungsschwerpunkte und
 Leistungsziele bestimmt, um die Aktualität, die Richtigkeit und die Vollständigkeit der
 Register sicherzustellen sowie die technischen Voraussetzungen für den Aufbau und den
 Betrieb der kantonalen Register festzulegen, und die geplanten Finanzierungsbeiträge
 des Kantons festgehalten.
+2
 
 § 3
 
@@ -88,8 +87,6 @@ Zugriff auf die kantonalen Register
 Die berechtigten Stellen sowie der Inhalt und die Modalitäten der Zugriffsberechtigung
 auf die Daten der kantonalen Register werden in den Anhängen 1–3 bezeichnet.
 1
-
-2
 
 Es werden die folgenden Zugriffsberechtigungen unterschieden:
 a.
@@ -109,21 +106,21 @@ g.
 Abonnement: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement.
 3
 Jeder Stelle wird für jedes einzelne Register eine je spezifische Kombination von Zugriffsberechtigungen gemäss Absatz 2 erteilt.
-4
+2
 
 Die Nutzung von Schnittstellen zum automatischen Datenaustausch (z.B. WebServices) setzt die Zugriffsberechtigungen «Export» und «Abonnement» voraus.
+4
 
 Nr. 25a
 
 3
 
-5
-
 Die Zugriffsberechtigungen werden individuell für jene Personen vergeben, die innerhalb der Stelle mit der Erfüllung der entsprechenden gesetzlich verankerten Aufgabe beauftragt sind.
-6
+5
 
 Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung der Vorschriften über den Datenschutz,
 insbesondere von § 5a des Kantonalen Datenschutzgesetzes vom 2. Juli 1990 4, der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen. *
+6
 
 § 5
 
@@ -131,11 +128,10 @@ Gebühren
 Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 20075 zur Anwendung.
 1
 
-2
-
 Stellen, die gemäss den §§ 1–3 zur Datenlieferung verpflichtet und gleichzeitig in den
 Anhängen 1–3 als zugriffsberechtigt aufgeführt sind, sind für diejenigen Register, an
 welche sie Daten liefern müssen, von der Gebühr befreit.
+2
 
 § 6
 
@@ -147,20 +143,19 @@ Die Gemeinden übermitteln der Schweizerischen Post nach den Weisungen der zentr
 
 Kosten der Erstzuweisung des EWID
 
-1
-
 Die durch die Schweizerische Post in Rechnung gestellten Kosten für die Erstzuweisung des EWID werden gemäss § 22 des Registergesetzes zur Hälfte vom Kanton getragen.
-2
+1
 
 Der Kanton übernimmt dabei von den durch die Schweizerische Post in Rechnung gestellten Kosten die Grundpauschale für alle Gemeinden sowie variable Kosten in Form
 eines fixen Betrages pro Person in Mehrfamilienhäusern.
-3
+2
 
 Die Gemeinden tragen die für ihre Gemeinde entstehenden variablen Kosten, die nicht
 durch den Beitrag des Kantons gedeckt werden.
-4
+3
 
 Die zentrale Statistikstelle des Kantons stellt den Gemeinden die von ihnen zu tragenden Kosten in Rechnung.
+4
 
 4
 5
@@ -178,12 +173,11 @@ Abgeltung
 Der Kanton trägt die Kosten der zentralen Statistikstelle für die Aufgaben der Registerharmonisierung und der Führung der kantonalen Register, soweit diese nicht durch Gebühren gedeckt werden.
 1
 
-2
-
 Die Leistungsvereinbarung berücksichtigt bei der Abgeltung insbesondere die Kosten
 für den laufenden Betrieb sowie die Kosten für die Optimierung der Einwohnerregister
 und der kantonalen Register sowie die dafür erforderliche Koordination und Beratung
 von Verwaltungsorganen des Bundes, der Kantone, der Gemeinden und von Dritten.
+2
 
 § 8
 1
@@ -203,6 +197,7 @@ Erlass
 § 4 Abs. 6
 § 4 Abs. 6
 § 7a
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -237,6 +232,7 @@ Beschlussdatum
 10.12.2019
 21.07.2020
 30.11.2021
+10.02.2023
 11.11.2014
 11.12.2018
 10.12.2019
@@ -262,6 +258,7 @@ Inkrafttreten
 01.01.2020
 27.07.2020
 01.01.2022
+01.03.2023
 01.01.2015
 01.01.2019
 01.01.2020
@@ -278,6 +275,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -312,6 +310,7 @@ G 2018-101
 G 2019-074
 G 2020-067
 G 2021-086
+G 2023-021
 G 2014 374
 G 2018-101
 G 2019-074
@@ -350,6 +349,7 @@ Beschlussdatum
 30.11.2021
 30.11.2021
 30.11.2021
+10.02.2023
 
 Inkrafttreten
 01.01.2010
@@ -375,6 +375,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2023
 
 Element
 Erlass
@@ -400,6 +401,7 @@ Anhang 1
 Anhang 1
 Anhang 2
 Anhang 3
+Anhang 1
 
 Änderung
 Erstfassung
@@ -422,6 +424,7 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -450,9 +453,10 @@ G 2021-055
 G 2021-086
 G 2021-086
 G 2021-086
+G 2023-021
 
 Anhang 1
-(Stand 01.01.2022)
+(Stand 01.03.2023)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -1018,6 +1022,11 @@ Konfessionswechsel
 
 A1-3 Zugriffsberechtigung Stellen
 Stellen
+Lustat Statistik Luzern
+
+Zentrale Statistikstelle und registerführende Stelle
+
+Gemeinden
 
 Merkmalsgruppe
 
@@ -1161,12 +1170,6 @@ X
 
 X
 
-Lustat Statistik Luzern
-
-Zentrale Statistikstelle und registerführende Stelle
-
-Gemeinden
-
 Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
 DS Landwirtschaft und Wald
@@ -1253,6 +1256,14 @@ X
 
 –
 
+KT
+
+X
+
+X
+
+X
+
 DS Berufs- und Weiterbildung: Fachstelle Stipendien
 
 M2
@@ -1261,10 +1272,7 @@ X
 
 –
 
-Bildungs- und Kulturdepartement
-DS Volksschulbildung
-
-Finanzdepartement
+–
 
 KT
 
@@ -1274,7 +1282,10 @@ X
 
 X
 
-–
+Bildungs- und Kulturdepartement
+DS Volksschulbildung
+
+Finanzdepartement
 
 A, B, D,
 E, F
@@ -1283,14 +1294,6 @@ E, F
 A, B, D,
 E, F
 B bis F
-
-KT
-
-X
-
-X
-
-X
 
 DS Finanzen
 
@@ -1470,17 +1473,17 @@ X
 
 –
 
-M6
+M2
 
 –
 
-–
+X
 
-–
+X
 
 A, B, D,
 E, F
-B, E
+B, C, E
 
 KT
 
@@ -1571,6 +1574,8 @@ X
 X
 
 Sozialversicherungszentrum: IV-Stelle Luzern
+Sozialversicherungszentrum: Geschäftsfeld Personal und
+Dienste
 Sozialversicherungszentrum, Geschäftsfeld Wirtschaft
 und Arbeit: Arbeitsämter (RAV)
 Sozialversicherungszentrum, Geschäftsfeld Wirtschaft
@@ -1589,6 +1594,24 @@ X
 X
 
 A bis F
+
+KT
+
+X
+
+X
+
+X
+
+M2
+
+X
+
+X
+
+X
+
+B bis F
 
 KT
 
@@ -1738,7 +1761,7 @@ X
 
 X
 
-B bis E
+A bis E
 
 KT
 
@@ -1788,7 +1811,17 @@ X
 
 X
 
+Justiz- und Sicherheitsdepartement
+Departementssekretariat: Anlaufstelle
+Bedrohungsmanagement
+
+KT
+
+X
+
 DS Militär, Zivilschutz und Justizvollzug: Zivilschutz
+DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
+Bewährungsdienste
 
 M7
 
@@ -1808,17 +1841,6 @@ X
 
 X
 
-Justiz- und Sicherheitsdepartement
-Departementssekretariat: Anlaufstelle
-Bedrohungsmanagement
-
-KT
-
-X
-
-DS Militär, Zivilschutz und Justizvollzug: Vollzugs- und
-Bewährungsdienste
-
 M2
 
 –
@@ -1837,32 +1859,47 @@ X
 
 –
 
+DS Handelsregister und Staatsarchiv: Handelsregister
+
 M5
-M2
 
 –
-X
 
 –
-X
 
-–
 –
 
 B
+
+KT
+
+X
+
+–
+
+–
+
+Staatsanwaltschaft
+
+M2
+
+X
+
+X
+
+–
+
 A, B, E
 
 KT
-KT
 
 X
+
 X
 
-–
 X
 
-–
-X
+Gebäudeversicherung Luzern
 
 M7
 
@@ -1882,6 +1919,7 @@ KT
 
 –
 
+Gerichte
 Kantonsgericht
 
 M2
@@ -1981,11 +2019,6 @@ KT
 –
 
 –
-
-DS Handelsregister und Staatsarchiv: Handelsregister
-Staatsanwaltschaft
-Gebäudeversicherung Luzern
-Gerichte
 
 – = keine Berechtigung
 
