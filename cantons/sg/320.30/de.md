@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.30"
 title: "Statut der Spitalverbunde des Kantons St.Gallen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.30/versions/3050/show_as_json"
+version: "2023-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.30/versions/3447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16694"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut<br>der Spitalverbunde des Kantons St.Gallen
 
 (SSV)
 
-vom 11.05.2006 (Stand 01.01.2021)
+vom 11.05.2006 (Stand 01.03.2023)
 
 Der Verwaltungsrat der Spitalverbunde des Kantons St.Gallen
 
@@ -31,10 +31,10 @@ als Statut:[^2]
 
 <sup>1</sup> Nach dem Gesetz über die Spitalverbunde vom 22. September 2002[^3] bestehen vier öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit und mit dem Recht auf Selbstverwaltung (Spitalverbunde), nämlich:
 
-- a) das Kantonsspital St.Gallen mit den Betriebsstätten Kantonsspital St.Gallen, Spital Rorschach und Spital Flawil mit Sitz in St.Gallen;
-- b) die Spitalregion Rheintal Werdenberg Sarganserland mit den Betriebstätten Spital Altstätten, Spital Grabs und Spital Walenstadt mit Sitz in Rebstein;
+- a)\* das Kantonsspital St.Gallen mit der Betriebsstätte Kantonsspital St.Gallen mit Sitz in St.Gallen;
+- b)\* die Spitalregion Rheintal Werdenberg Sarganserland mit den Betriebstätten Spital Altstätten und Spital Grabs mit Sitz in Rebstein;
 - c) das Spital Linth mit der Betriebsstätte Spital Linth in Uznach mit Sitz in Uznach;
-- d) die Spitalregion Fürstenland Toggenburg mit den Betriebsstätten Spital Wattwil und Spital Wil mit Sitz in Wil.
+- d)\* die Spitalregion Fürstenland Toggenburg mit der Betriebsstätte Spital Wil mit Sitz in Wil.
 
 ###### Art. 2 Geltungsbereich des Statuts
 
@@ -485,6 +485,9 @@ nGS 41-52
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 41-52 | 11.05.2006 | 01.01.2006 |
+| Art. 1, Abs. 1, a) | geändert | 2023-013 | 16.12.2022 | 01.03.2023 |
+| Art. 1, Abs. 1, b) | geändert | 2023-013 | 16.12.2022 | 01.03.2023 |
+| Art. 1, Abs. 1, d) | geändert | 2023-013 | 16.12.2022 | 01.03.2023 |
 | Art. 3, Abs. 3 | eingefügt | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 4 | aufgehoben | 2017-061 | 06.04.2017 | 01.10.2017 |
 | Art. 4a | eingefügt | 2016-078 | 27.05.2016 | 01.06.2016 |
@@ -737,6 +740,9 @@ nGS 41-52
 | 24.09.2020 | 01.01.2021 | Art. 18e, Abs. 1, d) | eingefügt | 2020-096 |
 | 24.09.2020 | 01.01.2021 | Art. 18e, Abs. 2 | aufgehoben | 2020-096 |
 | 24.09.2020 | 01.01.2021 | Art. 20a, Abs. 1 | geändert | 2020-096 |
+| 16.12.2022 | 01.03.2023 | Art. 1, Abs. 1, a) | geändert | 2023-013 |
+| 16.12.2022 | 01.03.2023 | Art. 1, Abs. 1, b) | geändert | 2023-013 |
+| 16.12.2022 | 01.03.2023 | Art. 1, Abs. 1, d) | geändert | 2023-013 |
 
 [^1]: sGS 320.2.
 [^2]: Abgekürzt SSV. Von der Regierung genehmigt am 23. Mai 2006; in Vollzug ab 1. Januar 2006.
