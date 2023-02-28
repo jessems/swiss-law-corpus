@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211473/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/242606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la péréquation financière et la compensation des charges (OPFC)
-du 22.08.2001 (état au 01.01.2022)
+du 22.08.2001 (état au 01.03.2023)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi du 27 novembre 2000 sur la péréquation financière et la
@@ -87,7 +87,7 @@ Offre de transports
 1
 L'offre de transports d'une commune est définie conformément à l'ordonnance
 du 23 août 1995 sur la participation des communes aux coûts des transports
-publics (OPCTP)1).
+publics (OPCTP)2).
 
 2 Péréquation financière
 Art. 8
@@ -111,7 +111,7 @@ péréquation financière s’élève à 1,25 pour mille. *
 L'Administration des finances arrête les prestations compensatoires et les
 prestations complémentaires chaque année à la fin du mois de septembre au
 plus tard.
-1)
+2)
 
 RSB 762.415
 
@@ -152,7 +152,7 @@ Art. 12
 Prestation complémentaire liée à la superficie
 1
 Une prestation complémentaire est versée aux communes dont la superficie
-par habitant représente plus de 80 pour cent de la médiane de toutes les com munes. *
+par habitant représente plus de 80 pour cent de la médiane de toutes les communes. *
 2
 
 La valeur déterminante est la superficie totale selon la Statistique suisse de la
@@ -284,7 +284,7 @@ compensée avec le deuxième acompte de l’année suivante. *
 L'Office des services centralisés de la Direction de l'instruction publique et de
 la culture arrête les parts des communes pour la compensation des charges
 des traitements du corps enseignant au plus tard à la fin du mois d’octobre de
-l’année durant laquelle prend fin l’année scolaire considérée. 1) *
+l’année durant laquelle prend fin l’année scolaire considérée.3) *
 3
 
 L’Office des assurances sociales arrête les parts des communes pour la compensation des charges des prestations complémentaires et des allocations familiales en faveur des personnes sans activité lucrative au plus tard à la fin du
@@ -312,7 +312,7 @@ en fonction du nombre d’élèves. Les enfants fréquentant un établissement p
 
 La répartition s’effectue pour chaque degré scolaire en distinguant les coûts
 de l’enseignement ordinaire et les coûts des mesures de pédagogie spécialisée ordinaires et des mesures de soutien. *
-1)
+3)
 
 En vigueur dès le 1.8.2012
 
@@ -353,7 +353,7 @@ Le calcul est réalisé selon la formule E présentée en annexe.
 Art. 17c * c Indice social scolaire
 1
 L’indice social scolaire correspond à celui défini à l’annexe 3 de l’ordonnance
-du 19 septembre 2007 régissant les mesures de pédagogie spécialisée ordinaires et les mesures de soutien relevant de l’offre ordinaire de l’école obligatoire (OMO)1). *
+du 19 septembre 2007 régissant les mesures de pédagogie spécialisée ordinaires et les mesures de soutien relevant de l’offre ordinaire de l’école obligatoire (OMO)4). *
 Art. 17d * d Réglementation dérogatoire
 1
 Si les coûts imputables à une commune au sens de l’article 24, alinéa 6 LPFC
@@ -365,7 +365,7 @@ L’augmentation de la participation cantonale peut être autorisée, en particu
 a
 b
 
-1)
+4)
 
 la commune gère sa propre école du fait de sa situation au sein de la région linguistique;
 la commune présente une longueur des routes par habitant au sens de
@@ -428,7 +428,7 @@ La dotation minimale est réduite de manière linéaire dès lors que la moyenne
 des indicateurs se situe entre -1,60 et -3,00. *
 4
 
-Le calcul des indicateurs, de la moyenne des indicateurs et du facteur de ré duction est réalisé selon la formule F présentée en annexe. *
+Le calcul des indicateurs, de la moyenne des indicateurs et du facteur de réduction est réalisé selon la formule F présentée en annexe. *
 Art. 20
 
 Refus d’octroyer la prestation complémentaire géo-topographique *
@@ -490,8 +490,8 @@ Art. 26
 Statistique financière des communes
 1
 Les communes remettent à l’Administration des finances les données de
-leurs comptes annuels (compte de fonctionnement, compte des investissements et bilan) sous forme de fichier électronique, avec une copie imprimée de
-l’original des comptes communaux, au plus tard à la fin du mois de juin de l’année suivante. *
+leurs comptes annuels (compte de fonctionnement, compte des investissements et bilan) sous forme de fichier électronique, avec une copie de l’original
+des comptes communaux, au plus tard à la fin du mois de juin de l’année suivante. *
 2
 
 Si des modifications par rapport aux données fournies interviennent lors de
@@ -508,7 +508,7 @@ nouvelle charge fiscale résultant des impôts cantonaux et communaux. Il expose
 2
 
 Lorsqu'il est compétent pour les arrêter conformément à l'article 44, alinéa 3
-LPFC1), le conseil communal présente le budget et la quotité d'impôt aux citoyens et citoyennes afin qu'ils en prennent connaissance. Il les informe conformément à l'alinéa 1.
+LPFC5), le conseil communal présente le budget et la quotité d'impôt aux citoyens et citoyennes afin qu'ils en prennent connaissance. Il les informe conformément à l'alinéa 1.
 Art. 28
 Réglementation des cas spéciaux
 1
@@ -516,7 +516,7 @@ Les versements et les perceptions des prestations relevant de la réglementation
 le 30 novembre de la première année d'application de la LPFC, une fois pour
 toutes pour la durée de validité totale de cette réglementation, sous réserve de
 l'alinéa 2.
-1)
+5)
 
 RSB 631.1
 
@@ -547,7 +547,7 @@ des routes cantonales. *
 Art. 29
 Impôts annuels résultant du passage à la taxation fiscale annuelle
 1
-Les impôts annuels visés à l'article 273 de la loi du 21 mai 2000 sur les impôts (LI)1) , qui résultent du passage à la taxation fiscale annuelle, sont considérés comme des impôts communaux ordinaires au sens de l'article 2.
+Les impôts annuels visés à l'article 273 de la loi du 21 mai 2000 sur les impôts (LI)6) , qui résultent du passage à la taxation fiscale annuelle, sont considérés comme des impôts communaux ordinaires au sens de l'article 2.
 Art. 30
 Détermination de la population résidante pour l'année 2001
 1
@@ -562,24 +562,24 @@ Les actes législatifs suivants sont modifiés:
 3.
 4.
 
-1)
-2)
-3)
-4)
-5)
+6)
 
-Ordonnance du 29 juin 1983 sur les rives des lacs et des rivières: 2)
-Ordonnance du 15 novembre 1989 sur l'aménagement des eaux: 3)
+Ordonnance du 29 juin 1983 sur les rives des lacs et des rivières:7)
+Ordonnance du 15 novembre 1989 sur l'aménagement des eaux:8)
 Ordonnance du 23 août 1995 sur la participation des communes aux
-coûts des transports publics (OPCTP):4)
+coûts des transports publics (OPCTP):9)
 Ordonnance cantonale du 24 mars 1999 sur la protection des eaux
-(OPE):5)
+(OPE):10)
 
 RSB 661.11
 RSB 704.111
+8)
 RSB 751.111.1
+9)
 RSB 762.415
+10)
 RSB 821.1
+7)
 
 631.111
 
@@ -952,8 +952,8 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
 01.08.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.08.2012
@@ -1133,6 +1133,7 @@ Décision
 10.11.2021
 10.11.2021
 10.11.2021
+11.01.2023
 
 16
 Entrée en vigueur
@@ -1161,6 +1162,7 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2023
 
 Elément
 
@@ -1193,6 +1195,7 @@ Art. 17a al. 2
 Art. 17a al. 3
 Art. 17a al. 4
 Art. 17c al. 1
+Art. 26 al. 1
 
 modifié
 introduit
@@ -1204,6 +1207,7 @@ modifié
 introduit
 abrogé
 Contenu modifié
+modifié
 modifié
 modifié
 modifié
@@ -1245,6 +1249,7 @@ modifié
 21-114
 21-114
 21-114
+23-006
 
 17
 
@@ -1730,6 +1735,7 @@ Art. 24 al. 2
 Art. 24 al. 2, a
 Art. 24 al. 3
 Art. 26 al. 1
+Art. 26 al. 1
 Art. 28 al. 3
 Titre T1
 Art. T1-1
@@ -1756,6 +1762,7 @@ Annexe 1
 26.10.2011
 26.10.2011
 26.10.2011
+11.01.2023
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1783,6 +1790,7 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.03.2023
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1813,6 +1821,7 @@ modifié
 modifié
 introduit
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -1839,6 +1848,7 @@ Contenu modifié
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
+23-006
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12

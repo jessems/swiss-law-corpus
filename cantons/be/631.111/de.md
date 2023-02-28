@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211473/de"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/242606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Finanz- und Lastenausgleich (FILAV)
-vom 22.08.2001 (Stand 01.01.2022)
+vom 22.08.2001 (Stand 01.03.2023)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Gesetzes vom 27. November 2000 über den Finanzund Lastenausgleich (FILAG1)),
@@ -84,7 +84,7 @@ Verkehrsangebot
 1
 Das Verkehrsangebot einer Gemeinde wird gemäss der Verordnung vom 23.
 August 1995 über die Beiträge der Gemeinden an die Kosten des öffentlichen
-Verkehrs (KBV)1) bestimmt.
+Verkehrs (KBV)2) bestimmt.
 
 2 Finanzausgleich
 Art. 8
@@ -105,7 +105,7 @@ Der für den Vollzug des Finanzausgleichs massgebende harmonisierte Liegenschaft
 5
 
 Die Finanzverwaltung verfügt die Ausgleichsleistungen und Zuschüsse jährlich bis Ende September.
-1)
+2)
 
 BSG 762.415
 
@@ -257,11 +257,11 @@ Schlussabrechnung erfolgt mit der zweiten Akontozahlung des Folgejahres. *
 
 Das Amt für zentrale Dienste der Bildungs- und Kulturdirektion verfügt die
 Gemeindeanteile für den Lastenausgleich Lehrergehälter bis spätestens Ende
-Oktober des Jahres, in dem das abzurechnende Schuljahr zu Ende geht. 1) *
+Oktober des Jahres, in dem das abzurechnende Schuljahr zu Ende geht.3) *
 3
 
 Das Amt für Sozialversicherungen verfügt die Gemeindeanteile für die Lastenausgleiche Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige bis spätestens Ende Mai des Folgejahres. *
-1)
+3)
 
 In Kraft am 1.8.2012
 
@@ -329,7 +329,7 @@ Die Berechnung erfolgt gemäss der im Anhang wiedergegebenen Formel E.
 Art. 17c * 3. Schulsozialindex
 1
 Der Schulsozialindex entspricht demjenigen nach Anhang 3 der Verordnung
-vom 19. September 2007 über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot (VMR)1). *
+vom 19. September 2007 über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot (VMR)4). *
 Art. 17d * Ausnahmeregelung
 1
 Betragen die Aufwendungen einer Gemeinde gemäss Artikel 24 Absatz 6 FILAG unter Einschluss der Gehaltskostenanteile gemäss Artikel 24b und 24e FILAG mehr als 400 Franken pro Einwohner, kann die Bildungs- und Kulturdirektion den Kantonsanteil erhöhen. *
@@ -364,7 +364,7 @@ Für die sich im laufenden Jahr aus der Abrechnung des Lastenausgleichs
 Fürsorge voraussichtlich ergebenden Guthaben der Gemeinden bzw. Forderungen des Kantons sind bis Ende Juni Akontozahlungen zu leisten. Diese betragen maximal zwei Drittel des letzten Guthabens bzw. der letzten Forderung.
 Die Ermittlung des Guthabens bzw. der Forderung erfolgt durch das Amt für Integration und Soziales. *
 
-1)
+4)
 
 BSG 432.271.1
 
@@ -460,7 +460,8 @@ Art. 26
 Gemeindefinanzstatistik
 1
 Die Gemeinden liefern der Finanzverwaltung die Daten der Jahresrechnung
-(Laufende Rechnung, Investitionsrechnung, Bestandesrechnung) als elektronische Datei sowie eine Kopie der gedruckten Original-Gemeinderechnung jeweils laufend bis spätestens Ende Juni des darauffolgenden Jahres. *
+(Laufende Rechnung, Investitionsrechnung, Bestandesrechnung) als elektronische Datei sowie eine Kopie der Original-Gemeinderechnung jeweils laufend
+bis spätestens Ende Juni des darauffolgenden Jahres. *
 
 631.111
 
@@ -482,7 +483,7 @@ auf.
 2
 
 Der Gemeinderat unterbreitet den Voranschlag und die Steueranlage den
-Stimmberechtigten zur Kenntnisnahme, falls er gemäss Artikel 44 Absatz 3 FI LAG1) für die Festlegung zuständig ist. Er informiert die Stimmberechtigten im
+Stimmberechtigten zur Kenntnisnahme, falls er gemäss Artikel 44 Absatz 3 FILAG5) für die Festlegung zuständig ist. Er informiert die Stimmberechtigten im
 Sinne von Absatz 1.
 Art. 28
 Sonderfallregelungen
@@ -506,7 +507,7 @@ Zentrumslasten gemäss Artikel 9 Absatz 1 Buchstabe b .
 Der Wegfall der Investitionsbeiträge der Gemeinden an die Kantonsstrassen
 wird bei der Berechnung der Sonderfallregelungen nicht berücksichtigt. *
 
-1)
+5)
 
 BSG 631.1
 
@@ -518,7 +519,7 @@ Art. 29
 Jahressteuern infolge Übergang zur jährlichen Veranlagung
 1
 Jahressteuern gemäss Artikel 273 des Steuergesetzes vom 21. Mai 2000
-(StG)1), welche sich aus dem Übergang zur jährlichen Veranlagung ergeben,
+(StG)6), welche sich aus dem Übergang zur jährlichen Veranlagung ergeben,
 gelten als ordentliche Gemeindesteuern im Sinne von Artikel 2.
 Art. 30
 Ermittlung der Wohnbevölkerung für das Jahr 2001
@@ -535,11 +536,11 @@ Folgende Erlasse werden geändert:
 3.
 4.
 
-Verordnung vom 29. Juni 1983 über See- und Flussufer2):
-Wasserbauverordnung vom 15. November 19893):
+Verordnung vom 29. Juni 1983 über See- und Flussufer7):
+Wasserbauverordnung vom 15. November 19898):
 Verordnung vom 23. August 1995 über die Beiträge der Gemeinden an
-die Kosten des öffentlichen Verkehrs4):
-Kantonale Gewässerschutzverordnung vom 24. März 19995):
+die Kosten des öffentlichen Verkehrs9):
+Kantonale Gewässerschutzverordnung vom 24. März 199910):
 
 Art. 32
 Aufhebung eines Erlasses
@@ -557,17 +558,17 @@ Art. T1-1 *
 Zur Umstellung der Abrechnungsperiode auf das Schuljahr erstellt das Amt
 für zentrale Dienste der Erziehungsdirektion für den Lastenausgleich Lehrergehälter eine zusätzliche Abrechnung per 31. Juli 2012.
 
-1)
-2)
-3)
-4)
-5)
+6)
 
 BSG 661.11
 BSG 704.111
+8)
 BSG 751.111.1
+9)
 BSG 762.415
+10)
 BSG 821.1
+7)
 
 631.111
 
@@ -918,8 +919,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
 01.08.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.08.2012
@@ -1099,6 +1100,7 @@ Beschluss
 10.11.2021
 10.11.2021
 10.11.2021
+11.01.2023
 
 631.111
 Inkrafttreten
@@ -1125,6 +1127,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2023
 
 Element
 Art. T3-1
@@ -1150,6 +1153,7 @@ Art. 17a Abs. 2
 Art. 17a Abs. 3
 Art. 17a Abs. 4
 Art. 17c Abs. 1
+Art. 26 Abs. 1
 
 Änderung
 eingefügt
@@ -1160,6 +1164,7 @@ geändert
 eingefügt
 aufgehoben
 Inhalt geändert
+geändert
 geändert
 geändert
 geändert
@@ -1200,6 +1205,7 @@ BAG-Fundstelle
 21-114
 21-114
 21-114
+23-006
 
 631.111
 
@@ -1677,6 +1683,7 @@ Art. 24 Abs. 2
 Art. 24 Abs. 2, a
 Art. 24 Abs. 3
 Art. 26 Abs. 1
+Art. 26 Abs. 1
 Art. 28 Abs. 3
 Titel T1
 Art. T1-1
@@ -1703,6 +1710,7 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
+11.01.2023
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1728,6 +1736,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.03.2023
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1752,6 +1761,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1778,6 +1788,7 @@ BAG-Fundstelle
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
+23-006
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
