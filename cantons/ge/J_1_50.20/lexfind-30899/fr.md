@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.20"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur du gros oeuvre"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224709/fr"
+version: "2023-03-01"
+source: "https://www.lexfind.ch/tolv/226484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30899"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.20: Contrat-type de travail avec salaires minimaux impératifs pour 
 
 Source SILGENEVE PUBLIC
 
-Nouveau CTT
+Dernières modifications au 1er mars 2023
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -113,75 +113,75 @@ a) Travaux du secteur principal de la
 construction
 – Chef d’équipe (classe CE)
 
-35,45
+36,00
 
-6 240
+6 340
 
 – Ouvrier qualifié de la construction avec
 certificat professionnel (classe Q)
 
-32,90
+33,50
 
-5 793
+5 893
 
 – Ouvrier qualifié de la construction
 (classe A)
 
-31,70
+32,30
 
-5 584
+5 684
 
 – Ouvrier qualifié de la construction avec
 connaissances professionnelles (classe
 B)
 
-29,95
+30,50
 
-5 272
+5 372
 
 – Ouvrier de la construction (classe C)
 
-26,75
+27,30
 
-4 708
+4 808
 
 – Chef d’équipe (classe CE)
 
-36,90
+37,50
 
-6 497
+6 597
 
 – Ouvrier qualifié de la construction avec
 certificat professionnel (classe Q)
 
-32,90
+33,50
 
-5 793
+5 893
 
 – Ouvrier qualifié de la construction
 (classe A)
 
-31,70
+32,30
 
-5 584
+5 684
 
 – Ouvrier qualifié de la construction avec
 connaissances professionnelles (classe
 B)
 
-29,95
+30,50
 
-5 272
+5 372
 
 – Ouvrier de la construction (classe C)
 
-26,75
+27,30
 
-4 708
+4 808
 
-35,45
+36,00
 
-6 240
+6 340
 
 b) Travaux souterrains
 
@@ -194,64 +194,64 @@ rsGE J 1 50.20: Contrat-type de travail avec salaires minimaux impératifs pour 
 – Ouvrier qualifié de la construction avec
 certificat professionnel (classe Q)
 
-32,45
+33,05
 
-5 713
+5 813
 
 – Ouvrier qualifié de la construction
 (classe A)
 
-31,30
+31,85
 
-5 508
+5 608
 
 – Ouvrier qualifié de la construction avec
 connaissances professionnelles (classe
 B)
 
-29,20
+29,75
 
-5 138
+5 238
 
 – Ouvrier de la construction (classe C)
 
-26,35
+26,90
 
-4 637
+4 737
 
 – Chef d’équipe (classe CE)
 
-38,35
+39,00
 
-6 497
+6 597
 
 – Ouvrier qualifié de la construction avec
 certificat professionnel (classe Q)
 
-34,20
+34,85
 
-5 793
+5 893
 
 – Ouvrier qualifié de la construction
 (classe A)
 
-32,95
+33,60
 
-5 584
+5 684
 
 – Ouvrier qualifié de la construction avec
 connaissances professionnelles (classe
 B)
 
-31,10
+31,75
 
-5 272
+5 372
 
 – Ouvrier de la construction (classe C)
 
-27,80
+28,40
 
-4 708
+4 808
 
 – 1re année d’apprentissage
 
@@ -273,7 +273,7 @@ B)
 
 16,00
 
-2 902
+2 902(1)
 
 d) Sciage de béton
 
@@ -368,7 +368,7 @@ Travailleur porteur d'une AFP
 d’aide-maçon AFP ou d'assistantconstructeur de routes ou d'un titre
 équivalent.
 Travailleur qualifié de la
-construction sans attestations
+construction sans attestation
 professionnelle, mais :
 – en possession d’une attestation
 de cours jugée équivalente; ou
@@ -427,7 +427,8 @@ impératifs pour le secteur du
 gros œuvre
 a. contrat-type édicté par la Chambre des
 relations collectives de travail
-Modification : néant
+Modification :
+1. n.t. : 2/1
 
 Date
 d'adoption
@@ -438,5 +439,9 @@ vigueur
 15.12.2022
 
 01.01.2023
+
+10.02.2023
+
+01.03.2023
 
 Source SILGENEVE PUBLIC, 5
