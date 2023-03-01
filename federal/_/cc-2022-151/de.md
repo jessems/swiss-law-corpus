@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2023-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230224/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230224-de-xml-3.xml"
+version: "2023-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230302/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230302-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 24. Februar 2023)
+vom 4. März 2022 (Stand am 2. März 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -721,7 +721,7 @@ Das Verbot nach Absatz 1 gilt nicht für:
   Transaktionen, die getätigt werden:
   - 1. zur Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung im Zusammenhang mit der Situation in der Ukraine durch öffentliche Stellen oder Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten, oder
   - 2. zur Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes;
-  - d.[^123] Transaktionen im Zusammenhang mit der Bereitstellung von Fernmelde- oder Rechenzentrumsdiensten oder von Diensten und Ausrüstungen, die für den Betrieb, die Wartung und die Sicherheit der Fernmeldedienste erforderlich sind, einschliesslich der Bereitstellung von Firewalls und von Callcenter-Diensten, für eine Bank, ein Unternehmen oder eine Organisation nach Anhang 15;
+- d.[^123] Transaktionen im Zusammenhang mit der Bereitstellung von Fernmelde- oder Rechenzentrumsdiensten oder von Diensten und Ausrüstungen, die für den Betrieb, die Wartung und die Sicherheit der Fernmeldedienste erforderlich sind, einschliesslich der Bereitstellung von Firewalls und von Callcenter-Diensten, für eine Bank, ein Unternehmen oder eine Organisation nach Anhang 15;
 - e.[^124] Transaktionen, die unmittelbar oder mittelbar erforderlich sind für den Kauf, die Einfuhr oder den Transport von Erdöl, einschliesslich raffinierter Erdölerzeugnisse, aus oder durch die Russische Föderation;
 - f.[^125] Transaktionen, die erforderlich sind für den Kauf, die Einfuhr oder den Transport von pharmazeutischen Erzeugnissen, Medizinprodukten sowie landwirtschaftlichen Erzeugnissen und Lebensmitteln, einschliesslich Weizen und Düngemitteln;
 - g.[^126] Transaktionen, die erforderlich sind zur Gewährleistung des Zugangs zu Gerichts-, Verwaltungs- oder Schiedsverfahren in der Schweiz oder einem EWR-Mitgliedstaat oder für die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz oder einem EWR-Mitgliedstaat.
@@ -2044,35 +2044,23 @@ Anhang 19
 | ex | 3811 29 | – andere Antioxidantien |
 | ex | 3811 90 | Antioxidantien für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten Antistatika-Additive Antistatika-Additive für Schmieröle: |
 | ex | 3811 21 | – Erdöle enthaltend |
-| – Erdöle enthaltend |  |  |
 | ex | 3811 29 | – andere |
-| – andere |  |  |
 | ex | 3811 90 | Antistatika-Additive für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten: Korrosionsschutzmittel Korrosionsschutzmittel für Schmieröle: |
 | ex | 3811 21 | – Erdöle enthaltend |
-| – Erdöle enthaltend |  |  |
 | ex | 3811 29 | – andere |
-| – andere |  |  |
 | ex | 3811 90 | Korrosionsschutzmittel für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten Frostschutzmittel für Treibstoffanlagen (Fuel System Icing Inhibitors) Frostschutzmittel für Treibstoffanlagen zur Verwendung in Schmierölen: |
 | ex | 3811 21 | – Erdöle enthaltend |
-| – Erdöle enthaltend |  |  |
 | ex | 3811 29 | – andere |
-| – andere |  |  |
 | ex | 3811 90 | Frostschutzmittel für Treibstoffanlagen für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten: Metallschutzmittel Metallschutzmittel für Schmieröle |
 | ex | 3811 21 | – Erdöle enthaltend |
-| – Erdöle enthaltend |  |  |
 | ex | 3811 29 | – andere |
-| – andere |  |  |
 | ex | 3811 90 | Metallschutzmittel für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten Biozidadditive Biozidadditive für Schmieröle: |
 | ex | 3811 21 | – Erdöle enthaltend |
-| – Erdöle enthaltend |  |  |
 | ex | 3811 29 | – andere |
-| – andere |  |  |
 | ex | 3811 90 | Biozidadditive für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten Thermostabilitätsverbesserer Thermostabilitätsverbesserer für Schmieröle: |
 | ex | 3811 21 | – Erdöle enthaltend |
-| – Erdöle enthaltend |  |  |
-|  | ex 3811 29 | – andere |
-| – andere |  |  |
-|  | ex 3811 90 | Thermostabilitätsverbesserer für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten |
+| ex | 3811 29 | – andere |
+| ex | 3811 90 | Thermostabilitätsverbesserer für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten |
 
 Anhang 20
 
@@ -2637,7 +2625,7 @@ Vanadium
 [^208]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
 [^209]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/31 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^210]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^211]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/71 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^211]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/100 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^212]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^213]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^214]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
