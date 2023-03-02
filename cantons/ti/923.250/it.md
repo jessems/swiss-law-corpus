@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "923.250"
 title: "Decreto esecutivo concernente le zone di protezione pesca 2019-2024"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223629/it"
+version: "2023-03-03"
+source: "https://www.lexfind.ch/tolv/226523/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20538"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 923.250
 Decreto esecutivo
 concernente le zone di protezione pesca 2019-2024
-del 24 ottobre 2018 (stato 1° gennaio 2023)
+del 24 ottobre 2018 (stato 3 marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti
@@ -160,10 +160,10 @@ Ascona (Via Fenaro), per un'estensione di 200m dalla riva.
 5. Isole di Brissago: all’interno della fascia di lago di 250 m attorno alle Isole di Brissago.
 6. Golfo di Locarno: dal trampolino del lido di Locarno alla foce del riale Ramnosa, per
 un'estensione di 200m dalla riva.
-7. Brissago: dal porto vecchio di Brissago (lato ovest) fino alla foce del riale subito a nord della
-zona Miralago, per un'estensione di 200m dalla riva.
+7. Brissago: dal porto vecchio di Brissago (lato ovest) fino all’angolo est dello stabile principale
+della Clinica Hildebrand, per un’estensione di 200 m dalla riva.5
 8. Gambarogno: dalla foce del riale della Valle di Gerra (a Gerra Gambarogno) alla foce del
-riale della Valle di Cedullo (a San Nazzaro), per un'estensione di 200m dalla riva.5
+riale della Valle di Cedullo (a San Nazzaro), per un'estensione di 200m dalla riva.6
 
 Art. 2
 Le zone di protezione permanenti sono di regola segnalate mediante cartelli indicatori
@@ -174,6 +174,8 @@ gennaio 2019.
 Pubblicato nel BU 2018, 391.
 
 5
+6
 
+N. modificato dal DE 1.3.2023; in vigore dal 3.3.2023 - BU 2023, 46.
 Cpv. modificato dal DE 26.10.2022; in vigore dal 1.1.2023 - BU 2022, 259.
 3
