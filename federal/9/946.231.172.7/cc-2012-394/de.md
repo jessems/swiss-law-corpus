@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2022-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220928/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220928-de-xml-5.xml"
+version: "2023-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20230303/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20230303-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Syrien
 
-vom 8. Juni 2012 (Stand am 28. September 2022)
+vom 8. Juni 2012 (Stand am 3. März 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -98,16 +98,16 @@ Es ist verboten, Erdöl und Erdölprodukte nach Anhang 2:
 Die Verbote nach den Absätzen 1 und 2 gelten nicht für:
 
 - a. den Kauf von Erdöl und Erdölprodukten, die vor dem 24. September 2011 aus Syrien ausgeführt wurden;
-- b.
+- b.[^8]
   den Kauf und den Transport von Erdölprodukten zur:
-  - 1. Erbringung humanitärer Hilfe und Unterstützung der Zivilbevölkerung in Syrien durch öffentliche Stellen sowie Unternehmen und Organisationen, die dafür Beiträge des Bundes erhalten,
-  - 2. Ausübung der amtlichen Tätigkeiten von diplomatischen und konsularischen Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.[^8]
+  - 1. Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung in Syrien durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten,
+  - 2. Ausübung amtlicher Tätigkeiten diplomatischer und konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.[^9]
 
 <sup>4</sup> Es ist verboten, syrischen Personen oder Organisationen, die an der Exploration, Förderung oder Raffination von Erdöl beteiligt sind, Darlehen oder Kredite zu gewähren. Ausgenommen sind Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
 
 <sup>5</sup> Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die an der Exploration, Förderung oder Raffination von Erdöl beteiligt sind, zu erwerben oder auszuweiten und mit ihnen Jointventures zu gründen. Ausgenommen sind Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
 
-<sup>6</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA zur Erfüllung humanitärer Zwecke Ausnahmen von den Verboten nach den Absätzen 1, 2, 4 und 5 bewilligen.[^9]
+<sup>6</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA zur Erfüllung humanitärer Zwecke Ausnahmen von den Verboten nach den Absätzen 1, 2, 4 und 5 bewilligen.[^10]
 
 ###### Art. 4 Verbote betreffend Ausrüstung und Technologie zur Erschliessung und Förderung von Erdöl und Erdgas, zur Raffination von Erdöl und zur Verflüssigung von Erdgas
 
@@ -115,9 +115,9 @@ Die Verbote nach den Absätzen 1 und 2 gelten nicht für:
 
 <sup>2</sup> Es ist verboten, im Zusammenhang mit Tätigkeiten nach Absatz 1 technische Hilfe oder Vermittlungsdienste zu erbringen oder Finanzmittel bereitzustellen.
 
-<sup>3</sup> Zur Erfüllung bestehender Verträge oder humanitärer Zwecke kann das SECO nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen.[^10]
+<sup>3</sup> Zur Erfüllung bestehender Verträge oder humanitärer Zwecke kann das SECO nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen.[^11]
 
-###### Art. 4a[^11] Verbote betreffend Flugturbinenkraftstoffe und Kraftstoffzusätze
+###### Art. 4a[^12] Verbote betreffend Flugturbinenkraftstoffe und Kraftstoffzusätze
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Flugturbinenkraftstoffen und Kraftstoffzusätzen nach Anhang 10 an syrische Personen oder Organisationen oder zur Verwendung in Syrien sind verboten.
 
@@ -140,14 +140,14 @@ Die Verbote nach den Absätzen 1 und 2 gelten nicht für Erzeugnisse nach Anhang
 
 <sup>3</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung und Technologie nach Anhang 4 zur Verwendung für den Bau von neuen Kraftwerken zur Stromerzeugung nach Syrien sind verboten.
 
-<sup>4</sup> Die Erbringung von technischer und finanzieller Hilfe sowie die Bereitstellung von Versicherungen und Rückversicherungen im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr und der Durchfuhr von Ausrüstung und Technologie nach Anhang 4 ist verboten.[^12]
+<sup>4</sup> Die Erbringung von technischer und finanzieller Hilfe sowie die Bereitstellung von Versicherungen und Rückversicherungen im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr und der Durchfuhr von Ausrüstung und Technologie nach Anhang 4 ist verboten.[^13]
 
 <sup>5</sup>
 
 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen bewilligen:
 
 - a. von den Verboten nach den Absätzen 2–4 zur Erfüllung bestehender Verträge;
-- b. von den Verboten nach den Absätzen 1–4 zur Erfüllung humanitärer Zwecke.[^13]
+- b. von den Verboten nach den Absätzen 1–4 zur Erfüllung humanitärer Zwecke.[^14]
 
 ###### Art. 6 Verbote betreffend Ausrüstung, Technologie und Software <br>zu Überwachungszwecken
 
@@ -175,7 +175,7 @@ Es ist verboten:
 
 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Luxusgütern nach Anhang 8 nach Syrien sind verboten.
 
-###### Art. 9a[^14] Verbote betreffend Kulturgüter
+###### Art. 9a[^15] Verbote betreffend Kulturgüter
 
 <sup>1</sup>
 
@@ -190,7 +190,7 @@ Verboten sind die Ein-, Aus- und Durchfuhr, der Verkauf, der Vertrieb, die Vermi
 
 Das Verbot nach Absatz 1 gilt nicht, wenn nachgewiesen werden kann, dass:
 
-- a.[^15] die Kulturgüter vor dem 15. März 2011 aus Syrien ausgeführt wurden;
+- a.[^16] die Kulturgüter vor dem 15. März 2011 aus Syrien ausgeführt wurden;
 - b. die Kulturgüter der rechtmässigen Eigentümerin oder dem rechtmässigen Eigentümer in Syrien auf sichere Weise zurückgegeben werden.
 
 # 3. Abschnitt: Sperrung von Vermögenswerten und Bereitstellungsverbot
@@ -199,14 +199,16 @@ Das Verbot nach Absatz 1 gilt nicht, wenn nachgewiesen werden kann, dass:
 
 <sup>1</sup> Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kontrolle der natürlichen Personen, Unternehmen oder Organisationen nach Anhang 7 befinden, sind gesperrt.
 
-<sup>2</sup> Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder diesen Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen. Das Verbot gilt nicht für den Kauf und den Transport von Erdölprodukten für Zwecke nach Artikel 3 Absatz 3 Buchstabe b.[^16]
+<sup>2</sup> Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.[^17]
 
 <sup>2bis</sup>
 
-Das SECO kann Ausnahmen von dem Verbot nach Absatz 2 bewilligen für Finanztransaktionen, die notwendig sind:
+Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder die Bereitstellung von Geldern oder wirtschaftlichen Ressourcen erforderlich ist:
 
-- a. zur Erbringung humanitärer Hilfe oder zur Unterstützung der Zivilbevölkerung in Syrien durch öffentliche Stellen oder durch Unternehmen oder Organisationen, die dafür Beiträge des Bundes erhalten;
-- b. zur Ausübung der amtlichen Tätigkeiten von diplomatischen oder konsularischen Vertretungen der Schweiz oder zur Erfüllung offizieller Missionen des Bundes.[^17]
+- a. zur Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung in Syrien durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten; oder
+- b. zur Ausübung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.[^18]
+
+<sup>2ter</sup> Das SECO kann Ausnahmen von den Verboten nach Absatz 2 bewilligen, um die Durchführung humanitärer Aktivitäten oder die Unterstützung der Zivilbevölkerung in Syrien zu ermöglichen.[^19]
 
 <sup>3</sup>
 
@@ -216,13 +218,13 @@ Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermög
 - b. Erfüllung bestehender Verträge;
 - c. Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind; oder
 - d. Wahrung schweizerischer Interessen;
-- e.[^18]
+- e.[^20]
   finanziellen Unterstützung syrischer Staatsbürger, die nicht in Anhang 7 aufgeführt sind und die in der Schweiz:
   - 1. eine allgemeine oder berufliche Ausbildung durchlaufen, oder
   - 2. in der akademischen Forschung tätig sind;
-- f.[^19] Verwendung für humanitäre Zwecke;
-- g.[^20] Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
-- h.[^21] Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
+- f.[^21] Verwendung für humanitäre Zwecke;
+- g.[^22] Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
+- h.[^23] Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
 
 <sup>4</sup>
 
@@ -232,7 +234,7 @@ Das SECO kann die Freigabe von gesperrten Geldern und wirtschaftlichen Ressource
 - b. die Bedienung von Handelskrediten;
 - c. die Erfüllung von Handelsverträgen, sofern die Zahlung nicht zu einer nach dieser Verordnung verbotenen Aktivität beiträgt.
 
-<sup>5</sup> Das SECO bewilligt Ausnahmen nach den Absätzen 3 und 4 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD).
+<sup>5</sup> Es bewilligt Ausnahmen nach den Absätzen 2<sup>ter</sup>, 3 und 4 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD).[^24]
 
 ###### Art. 11 Verbote betreffend die Europäische Investitionsbank
 
@@ -253,7 +255,7 @@ Es ist verboten, staatliche oder staatlich garantierte syrische Anleihen, die na
 
 <sup>3</sup> Es ist verboten, eine in Absatz 1 genannte Person oder Organisation bei der Ausgabe von staatlichen oder staatlich garantierten Anleihen durch Vermittlungsdienste, Werbung oder sonstige Dienstleistungen im Zusammenhang mit diesen Anleihen zu unterstützen.
 
-###### Art. 12a[^22] Beschränkung der finanziellen Unterstützung des Handels
+###### Art. 12a[^25] Beschränkung der finanziellen Unterstützung des Handels
 
 <sup>1</sup> Die Schweizerische Exportrisikoversicherung geht keine mittel- und langfristigen Verpflichtungen zur Deckung von Geschäften mit Syrien ein.
 
@@ -277,7 +279,7 @@ Syrischen Banken ist es verboten:
 - a. eine Vertretung zu eröffnen oder eine Zweigniederlassung oder Tochtergesellschaft zu gründen;
 - b. eine Beteiligung oder ein sonstiges Eigentumsrecht an einer Bank zu erwerben.
 
-###### Art. 13a[^23] Ausnahmen zu humanitären Zwecken
+###### Art. 13a[^26] Ausnahmen zu humanitären Zwecken
 
 Das SECO kann zur Erfüllung humanitärer Zwecke nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Artikeln <br>12–13 bewilligen.
 
@@ -300,7 +302,7 @@ Es ist verboten, Versicherungen und Rückversicherungen abzuschliessen, zu verl�
 
 # 4. Abschnitt: Weitere Beschränkungen
 
-###### Art. 15[^24] Verbote betreffend den Luftverkehr
+###### Art. 15[^27] Verbote betreffend den Luftverkehr
 
 <sup>1</sup> Schweizer Flughäfen sind für alle von der Syrian Arab Airlines durchgeführten Flüge gesperrt.
 
@@ -308,7 +310,7 @@ Es ist verboten, Versicherungen und Rückversicherungen abzuschliessen, zu verl�
 
 <sup>3</sup> Flüge zu humanitären Zwecken sind gestattet.
 
-###### Art. 16[^25] Verbot der Erfüllung bestimmter Forderungen
+###### Art. 16[^28] Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung direkt oder indirekt verhindert oder beeinträchtigt wurde; dieses Verbot gilt für Forderungen:
 
@@ -323,7 +325,7 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM)[^26] kann Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM)[^29] kann Ausnahmen gewähren:
 
 - a. aus erwiesenen humanitären Gründen;
 - b. zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend Syrien; oder
@@ -331,7 +333,7 @@ Das Staatssekretariat für Migration (SEM)[^26] kann Ausnahmen gewähren:
 
 # 5. Abschnitt: Vollzug und Strafbestimmungen
 
-###### Art. 18[^27] Kontrolle und Vollzug
+###### Art. 18[^30] Kontrolle und Vollzug
 
 <sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 2–9, 10–14 und 16.
 
@@ -341,7 +343,7 @@ Das Staatssekretariat für Migration (SEM)[^26] kann Ausnahmen gewähren:
 
 <sup>4</sup> Das Bundesamt für Kultur überwacht den Vollzug der Zwangsmassnahmen nach Artikel 9*a*.
 
-<sup>5</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^28].
+<sup>5</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^31].
 
 <sup>6</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
@@ -359,15 +361,15 @@ Das Staatssekretariat für Migration (SEM)[^26] kann Ausnahmen gewähren:
 
 <sup>3</sup> Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^29]
+# 6. Abschnitt: Veröffentlichung und Schlussbestimmungen[^32]
 
-###### Art. 20a[^30] Veröffentlichung
+###### Art. 20a[^33] Veröffentlichung
 
 Der Inhalt von Anhang 7 wird in der Amtlichen Sammlung des Bundesrechts (AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 2011[^31] über Massnahmen gegenüber Syrien wird aufgehoben.
+Die Verordnung vom 18. Mai 2011[^34] über Massnahmen gegenüber Syrien wird aufgehoben.
 
 ###### Art. 22 Inkrafttreten
 
@@ -379,7 +381,7 @@ Anhang 1
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^32] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^33] (GKV)[^34] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^35] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^36] (GKV)[^37] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -770,7 +772,7 @@ Anhang 7
 
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^35]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^38]
 
 Anhang 8
 
@@ -869,31 +871,34 @@ Anhang 10
 [^5]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
 [^6]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^7]: Eingefügt durch Ziff. I der V vom 1. Juni 2018, in Kraft seit 1. Juni 2018 um 18.00 Uhr (AS 2018 2231).
-[^8]: Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 10. März 2017 (AS 2017 705).
-[^9]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^10]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^11]: Eingefügt durch Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
-[^12]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
-[^13]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^14]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^15]: Fassung gemäss Ziff. I der V vom 22. April 2015, in Kraft seit 22. April 2015 (AS 2015 1219).
-[^16]: Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 10. März 2017 (AS 2017 705).
-[^17]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 15. Nov. 2019 (AS 2019 3429).
-[^18]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
-[^19]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^20]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^8]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^9]: Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 10. März 2017 (AS 2017 705).
+[^10]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^11]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^12]: Eingefügt durch Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
+[^13]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
+[^14]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^15]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^16]: Fassung gemäss Ziff. I der V vom 22. April 2015, in Kraft seit 22. April 2015 (AS 2015 1219).
+[^17]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^18]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019 (AS 2019 3429). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^19]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^20]: Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
 [^21]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^22]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
 [^23]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^24]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
-[^25]: Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
-[^26]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^27]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
-[^28]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^29]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^30]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^31]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^32]: SR 514.511
-[^33]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^34]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
-[^35]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/536 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^24]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 3. März 2023 um 18.00 Uhr (AS 2023 109).
+[^25]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^26]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^27]: Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012 (AS 2013 55).
+[^28]: Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015 (AS 2015 639).
+[^29]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^30]: Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014 (AS 2015 45).
+[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^32]: Fassung gemäss Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^33]: Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^34]: [AS 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^35]: SR 514.511
+[^36]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^37]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^38]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/536 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
