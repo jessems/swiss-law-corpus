@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/585"
 title: "Verordnung vom 23. September 2022 über genetische Untersuchungen beim Menschen (GUMV)"
 short: "GUMV"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/585/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2022-585-20221201-de-xml-4.xml"
+version: "2023-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/585/20230303/de/xml/fedlex-data-admin-ch-eli-cc-2022-585-20230303-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über genetische Untersuchungen beim Menschen
 
 (GUMV)
 
-vom 23. September 2022 (Stand am 1. Dezember 2022)
+vom 23. September 2022 (Stand am 3. März 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -753,7 +753,7 @@ Für genetische Untersuchungen im medizinischen Bereich, die nicht im Zusammenha
 
 <sup>1</sup> Für genetische Untersuchungen ausserhalb des medizinischen Bereichs zur Abklärung von nicht erblichen Eigenschaften gelten die Artikel 3–15, 33 und 56–58 GUMG.
 
-<sup>2</sup> Ist vor der Veranlassung der Untersuchung unklar, ob es sich um eine erbliche Eigenschaft des Erbguts handelt, so gelten das 1., 2., 4. und 8. Kapitel GUMG.
+<sup>2</sup> Ist vor der Veranlassung der Untersuchung unklar, ob es sich um eine erbliche Eigenschaft des Erbguts handelt, so gelten das 1., 3., 4. und 8. Kapitel GUMG.[^14]
 
 # 5. Kapitel: Genetische Untersuchungen im Zusammenhang mit Bluttransfusionen und Transplantationen (Art. 2 Abs. 2 GUMG)
 
@@ -809,11 +809,11 @@ Die Eidgenössische Kommission für genetische Untersuchungen beim Menschen setz
 
 <sup>3</sup> Für übrige Leistungen wird die Gebühr nach dem Zeitaufwand bemessen. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis und Funktionsstufe der ausführenden Person 90–200 Franken.
 
-<sup>4</sup> Die Gebühr für die Beurteilung der Gleichwertigkeit eines Titels, einschliesslich des Entscheids nach Artikel 12 Absatz 4, richtet sich nach Artikel 54*a* Absätze 2 und 3 der Verordnung vom 27. Juni 1995[^14] über die Krankenversicherung.
+<sup>4</sup> Die Gebühr für die Beurteilung der Gleichwertigkeit eines Titels, einschliesslich des Entscheids nach Artikel 12 Absatz 4, richtet sich nach Artikel 54*a* Absätze 2 und 3 der Verordnung vom 27. Juni 1995[^15] über die Krankenversicherung.
 
-<sup>5</sup> Die Gebühren für die Tätigkeit der SAS im Rahmen dieser Verordnung richten sich nach der Verordnung vom 10. März 2006[^15] über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung.
+<sup>5</sup> Die Gebühren für die Tätigkeit der SAS im Rahmen dieser Verordnung richten sich nach der Verordnung vom 10. März 2006[^16] über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung.
 
-<sup>6</sup> Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004[^16].
+<sup>6</sup> Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004[^17].
 
 ###### Art. 69 Veröffentlichungvon Informationen zum Vollzugdurch das BAG
 
@@ -909,12 +909,12 @@ Anhang 2
 
 # Normen für das Qualitätsmanagementsystem der Laboratorien
 
-1. Das Qualitätsmanagementsystem nach den Artikeln 9 Absatz 2 Buchstabe a und 28 Absatz 1 muss die Vorgaben einer der folgenden Normen[^17] erfüllen:
+1. Das Qualitätsmanagementsystem nach den Artikeln 9 Absatz 2 Buchstabe a und 28 Absatz 1 muss die Vorgaben einer der folgenden Normen[^18] erfüllen:
 
 - a. SN EN ISO/IEC 17025:2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien;
 - b. SN EN ISO 15189:2012, Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz.
 
-2. Das Qualitätsmanagementsystem nach Artikel 41 muss die Vorgaben der Norm SN EN ISO/IEC 17025:2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien[^18], erfüllen.
+2. Das Qualitätsmanagementsystem nach Artikel 41 muss die Vorgaben der Norm SN EN ISO/IEC 17025:2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien[^19], erfüllen.
 
 Anhang 3
 
@@ -1002,7 +1002,7 @@ Das Laboratorium legt die Verantwortlichkeiten, Befugnisse und Arbeitsbeziehunge
 
 5.4 Das Laboratorium gewährleistet die Kennzeichnung, die Aufbewahrung, den Schutz, die Sicherung, die Archivierung, die Wiederauffindbarkeit, die Aufbewahrungsfrist und die Vernichtung der Aufzeichnungen und Proben.
 
-## 6. Gewährleistung der Vertraulichkeit von genetische Daten
+## 6. Gewährleistung der Vertraulichkeit von genetischen Daten
 
 Systeme, die verwendet werden, um genetische Daten zu bearbeiten, insbesondere zu erfassen, aufzuzeichnen, aufzubewahren oder bekanntzugeben, werden vor ihrer Einführung vom Laboratorium auf ihre Funktionsfähigkeit und Schwachstellen hin bewertet.
 
@@ -1049,14 +1049,14 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 14. Februar 2007[^19] über genetische Untersuchungen beim Menschen;
-- 2. Verordnung des EDI vom 14. Februar 2007[^20] über genetische Untersuchungen beim Menschen.
+- 1. Verordnung vom 14. Februar 2007[^20] über genetische Untersuchungen beim Menschen;
+- 2. Verordnung des EDI vom 14. Februar 2007[^21] über genetische Untersuchungen beim Menschen.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^21]
+…[^22]
 
 [^1]: SR 810.12
 [^2]: SR 810.11
@@ -1071,11 +1071,12 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^11]: SR 810.122.2
 [^12]: SR 946.512
 [^13]: SR 818.101.32
-[^14]: SR 832.102
-[^15]: SR 946.513.7
-[^16]: SR 172.041.1
-[^17]: Der Text dieser Normen kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Die Normen können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^14]: Berichtigung vom 3. März 2023 (AS 2023 101).
+[^15]: SR 832.102
+[^16]: SR 946.513.7
+[^17]: SR 172.041.1
 [^18]: Der Text dieser Normen kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Die Normen können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
-[^19]: [AS 2007 651; 2010 3829; 2011 5227 Ziff. I 2.6; 2016 4917, 4927 Ziff. III; 2017 3651 Beilage; 2019 155 Anhang Ziff. 3]
-[^20]: [AS 2007 665; 2009 2803; 2010 3833; 2012 5051; 2016 4919]
-[^21]: Die Änderungen können unter AS 2022 585 konsultiert werden.
+[^19]: Der Text dieser Normen kann kostenlos an einem der vier Standorte der Schweizerischen Normen-Vereinigung (SNV) eingesehen werden. Die Normen können gegen Bezahlung bezogen werden bei der SNV, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^20]: [AS 2007 651; 2010 3829; 2011 5227 Ziff. I 2.6; 2016 4917, 4927 Ziff. III; 2017 3651 Beilage; 2019 155 Anhang Ziff. 3]
+[^21]: [AS 2007 665; 2009 2803; 2010 3833; 2012 5051; 2016 4919]
+[^22]: Die Änderungen können unter AS 2022 585 konsultiert werden.
