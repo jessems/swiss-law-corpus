@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/585"
 title: "Ordonnance du 23 septembre 2022 sur l’analyse génétique humaine (OAGH)"
 short: "OAGH"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/585/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2022-585-20221201-fr-xml-4.xml"
+version: "2023-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/585/20230303/fr/xml/fedlex-data-admin-ch-eli-cc-2022-585-20230303-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur l’analyse génétique humaine
 
 (OAGH)
 
-du 23 septembre 2022 (État le 1<sup>er</sup> décembre 2022)
+du 23 septembre 2022 (État le 3 mars 2023)
 
 Le Conseil fédéral suisse,
 
@@ -753,7 +753,7 @@ Les analyses génétiques réalisées dans le domaine médical non oncologique a
 
 <sup>1</sup> Les analyses génétiques réalisées en dehors du domaine médical afin de déterminer des caractéristiques non héréditaires sont régies par les art. 3 à 15, 33 et 56 à 58 LAGH.
 
-<sup>2</sup> Lorsque, avant de prescrire l’analyse, il n’est pas clairement établi si cette dernière porte ou non sur une caractéristique héréditaire du patrimoine génétique, les chap. 1, 2, 4 et 8 LAGH s’appliquent.
+<sup>2</sup> Lorsque, avant de prescrire l’analyse, il n’est pas clairement établi si cette dernière porte ou non sur une caractéristique héréditaire du patrimoine génétique, les chap. 1, 3, 4 et 8 LAGH s’appliquent.[^14]
 
 # Chapitre 5 Analyses génétiques réalisées dans le cadre de transfusions sanguines et de transplantations (art. 2, al. 2, LAGH)
 
@@ -809,11 +809,11 @@ La Commission fédérale pour l’analyse génétique humaine se compose de pers
 
 <sup>3</sup> Pour les autres prestations, les émoluments sont établis en fonction du temps nécessaire. Selon les connaissances spécialisées requises et le niveau de fonction de la personne réalisant la prestation, le tarif horaire est compris entre 90 et 200 francs.
 
-<sup>4</sup> Les émoluments pour évaluer l’équivalence d’un titre, y compris la décision au sens de l’art. 12, al. 4, se fondent sur l’art 54*a*, al. 2 et 3 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^14].
+<sup>4</sup> Les émoluments pour évaluer l’équivalence d’un titre, y compris la décision au sens de l’art. 12, al. 4, se fondent sur l’art 54*a*, al. 2 et 3 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^15].
 
-<sup>5</sup> Les émoluments pour les activités du SAS prévues par la présente ordonnance sont régis par l’ordonnance du 10 mars 2006 sur les émoluments du Secrétariat d’État à l’économie dans le domaine de l’accréditation[^15].
+<sup>5</sup> Les émoluments pour les activités du SAS prévues par la présente ordonnance sont régis par l’ordonnance du 10 mars 2006 sur les émoluments du Secrétariat d’État à l’économie dans le domaine de l’accréditation[^16].
 
-<sup>6</sup> Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^16] est applicable.
+<sup>6</sup> Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^17] est applicable.
 
 ###### Art. 69 Publication d’informations relatives à l’exécution par l’OFSP
 
@@ -909,12 +909,12 @@ Annexe 2
 
 # Normes pour le système de gestion de la qualité dans les laboratoires
 
-1. Le système de gestion de la qualité au sens de l’art. 9, al. 2, let. a, et 28, al. 1, doit être conforme à l’une des normes suivantes[^17]:
+1. Le système de gestion de la qualité au sens de l’art. 9, al. 2, let. a, et 28, al. 1, doit être conforme à l’une des normes suivantes[^18]:
 
 - a. SN EN ISO/CEI 17025:2018, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais;
 - b. SN EN ISO 15189:2012, Laboratoires d’analyses de biologie médicale – Exigences concernant la qualité et la compétence.
 
-2. Le système de gestion de la qualité au sens de l’art. 41 doit remplir les exigences de la norme SN EN ISO/CEI 17025:2018, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais[^18].
+2. Le système de gestion de la qualité au sens de l’art. 41 doit remplir les exigences de la norme SN EN ISO/CEI 17025:2018, Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais[^19].
 
 Annexe 3
 
@@ -1049,14 +1049,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 14 février 2007 sur l’analyse génétique humaine[^19];
-- 2. l’ordonnance du DFI du 14 février 2007 sur l’analyse génétique humaine[^20].
+- 1. l’ordonnance du 14 février 2007 sur l’analyse génétique humaine[^20];
+- 2. l’ordonnance du DFI du 14 février 2007 sur l’analyse génétique humaine[^21].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^21]
+...[^22]
 
 [^1]: RS 810.12
 [^2]: RS 810.11
@@ -1071,11 +1071,12 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^11]: RS 810.122.2
 [^12]: RS 946.512
 [^13]: RS 818.101.32
-[^14]: RS 832.102
-[^15]: RS 946.513.7
-[^16]: RS 172.041.1
-[^17]: Ces normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent aussi être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^14]: Erratum du 3 mars 2023 (RO 2023 101).
+[^15]: RS 832.102
+[^16]: RS 946.513.7
+[^17]: RS 172.041.1
 [^18]: Ces normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent aussi être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^19]: [RO 2007 651; 2010 3829; 2011 5227 ch. I 2.6; 2016 4917, 4927 ch. III; 2017 3651 app.; 2019 155 annexe ch. 3]
-[^20]: [RO 2007 665; 2009 2803; 2010 3833; 2012 5051; 2016 4919]
-[^21]: Les mod. peuvent être consultées au RO 2022 585.
+[^19]: Ces normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent aussi être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^20]: [RO 2007 651; 2010 3829; 2011 5227 ch. I 2.6; 2016 4917, 4927 ch. III; 2017 3651 app.; 2019 155 annexe ch. 3]
+[^21]: [RO 2007 665; 2009 2803; 2010 3833; 2012 5051; 2016 4919]
+[^22]: Les mod. peuvent être consultées au RO 2022 585.

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/585"
 title: "Ordinanza del 23 settembre 2022 concernente gli esami genetici sull’essere umano (OEGU)"
 short: "OEGU"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/585/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2022-585-20221201-it-xml-4.xml"
+version: "2023-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/585/20230303/it/xml/fedlex-data-admin-ch-eli-cc-2022-585-20230303-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente gli esami genetici sull’essere umano
 
 (OEGU)
 
-del 23 settembre 2022 (Stato 1° dicembre 2022)
+del 23 settembre 2022 (Stato 3 marzo 2023) (Stato 3 marzo 2023)
 
 Il Consiglio federale svizzero,
 
@@ -749,7 +749,7 @@ Agli esami genetici in ambito medico che non sono legati a una malattia tumorale
 
 <sup>1</sup> Agli esami genetici al di fuori dell’ambito medico volti a determinare caratteristiche non ereditarie si applicano gli articoli 3–15, 33 e 56–58 LEGU.
 
-<sup>2</sup> Se prima della prescrizione dell’esame non è chiaro se si tratti di una caratteristica ereditaria del patrimonio genetico si applicano i capitoli 1, 2, 4 e 8 LEGU.
+<sup>2</sup> Se prima della prescrizione dell’esame non è chiaro se si tratti di una caratteristica ereditaria del patrimonio genetico si applicano i capitoli 1, 3, 4 e 8 LEGU.[^14]
 
 # Capitolo 5: Esami genetici nell’ambito di trasfusioni di sangue e di trapianti (art. 2 cpv. 2 LEGU)
 
@@ -805,11 +805,11 @@ La Commissione federale per gli esami genetici sull’essere umano è composta d
 
 <sup>3</sup> Per le altre prestazioni l’emolumento è calcolato in funzione del tempo impiegato. La tariffa oraria è compresa fra 90 e 200 franchi a seconda delle conoscenze specifiche richieste e della classe di funzione della persona incaricata.
 
-<sup>4</sup> L’emolumento per la valutazione dell’equivalenza di un titolo, compresa la decisione di cui all’articolo 12 capoverso 4, è disciplinato dall’articolo 54*a* capoversi 2 e 3 dell’ordinanza del 27 giugno 1995[^14] sull’assicurazione malattie.
+<sup>4</sup> L’emolumento per la valutazione dell’equivalenza di un titolo, compresa la decisione di cui all’articolo 12 capoverso 4, è disciplinato dall’articolo 54*a* capoversi 2 e 3 dell’ordinanza del 27 giugno 1995[^15] sull’assicurazione malattie.
 
-<sup>5</sup> Gli emolumenti per l’attività del SAS nell’ambito della presente ordinanza sono disciplinati dall’ordinanza del 10 marzo 2006[^15] sugli emolumenti della Segreteria di Stato dell’economia nel campo dell’accreditamento.
+<sup>5</sup> Gli emolumenti per l’attività del SAS nell’ambito della presente ordinanza sono disciplinati dall’ordinanza del 10 marzo 2006[^16] sugli emolumenti della Segreteria di Stato dell’economia nel campo dell’accreditamento.
 
-<sup>6</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^16] sugli emolumenti.
+<sup>6</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^17] sugli emolumenti.
 
 ###### Art. 69 Pubblicazione di informazioni relative all’esecuzione da parte dell’UFSP
 
@@ -905,12 +905,12 @@ Allegato 2
 
 # Norme per il sistema di gestione della qualità dei laboratori
 
-1. Il sistema di gestione della qualità di cui agli articoli 9 capoverso 2 lettera a e 28 capoverso 1 deve adempiere le disposizioni di una delle seguenti norme[^17]:
+1. Il sistema di gestione della qualità di cui agli articoli 9 capoverso 2 lettera a e 28 capoverso 1 deve adempiere le disposizioni di una delle seguenti norme[^18]:
 
 - a. SN EN ISO/IEC 17025:2018, Requisiti generali per la competenza dei laboratori di prova e di taratura;
 - b. SN EN ISO 15189:2012, Laboratori medici – Requisiti riguardanti la qualità e la competenza.
 
-2. Il sistema di gestione della qualità di cui all’articolo 41 deve adempiere le disposizioni della norma SN EN ISO/IEC 17025:2018, Requisiti generali per la competenza dei laboratori di prova e di taratura[^18].
+2. Il sistema di gestione della qualità di cui all’articolo 41 deve adempiere le disposizioni della norma SN EN ISO/IEC 17025:2018, Requisiti generali per la competenza dei laboratori di prova e di taratura[^19].
 
 Allegato 3
 
@@ -1045,14 +1045,14 @@ I
 
 Gli atti normativi qui appresso sono abrogati:
 
-- 1. ordinanza del 14 febbraio 2007[^19] sugli esami genetici sull’essere umano;
-- 2. ordinanza del DFI del 14 febbraio 2007[^20] sugli esami genetici sull’essere umano.
+- 1. ordinanza del 14 febbraio 2007[^20] sugli esami genetici sull’essere umano;
+- 2. ordinanza del DFI del 14 febbraio 2007[^21] sugli esami genetici sull’essere umano.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^21]
+...[^22]
 
 [^1]: RS 810.12
 [^2]: RS 810.11
@@ -1067,11 +1067,12 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^11]: RS 818.101.32
 [^12]: RS 946.512
 [^13]: RS 818.101.32
-[^14]: RS 832.102
-[^15]: RS 946.513.7
-[^16]: RS 172.041.1
-[^17]: Il testo di queste norme può essere consultato gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Le norme possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^14]: Correzione del 3 mar. 2023 (RU 2023 101).
+[^15]: RS 832.102
+[^16]: RS 946.513.7
+[^17]: RS 172.041.1
 [^18]: Il testo di queste norme può essere consultato gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Le norme possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^19]: [RU 2007 651, 2010 3829, 2011 5227 I 2.6 , 2016 4917 4927 III, 2017 3651 appendice, 2019 155 all. n. 3]
-[^20]: [RU 2007 665, 2009 2803, 2010 3833, 2012 5051, 2016 4919]
-[^21]: Le mod. possono essere consultate alla RU 2022 585.
+[^19]: Il testo di queste norme può essere consultato gratuitamente presso una delle quattro sedi dell’Associazione svizzera di normalizzazione (SNV). Le norme possono essere ottenute a pagamento presso la SNV, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^20]: [RU 2007 651, 2010 3829, 2011 5227 I 2.6 , 2016 4917 4927 III, 2017 3651 appendice, 2019 155 all. n. 3]
+[^21]: [RU 2007 665, 2009 2803, 2010 3833, 2012 5051, 2016 4919]
+[^22]: Le mod. possono essere consultate alla RU 2022 585.
