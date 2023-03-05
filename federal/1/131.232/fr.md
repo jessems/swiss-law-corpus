@@ -4,8 +4,8 @@ sr: "131.232"
 eli: "https://fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga"
 title: "Constitution du canton du Valais, du 8 mars 1907"
 lang: "fr"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20200311/fr/xml/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20200311-fr-xml-3.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20230306/fr/xml/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20230306-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Constitution <br>du Canton du Valais
 
-du 8 mars 1907 (Etat le 11 mars 2020)[^1]
+du 8 mars 1907 (État le 6 mars 2023)[^1]
 
 Au nom de Dieu tout-puissant!
 
@@ -113,6 +113,10 @@ Le droit de pétition est garanti. La loi en règle l’exercice.
 
 L’État édicte des prescriptions concernant la protection ouvrière et assurant la liberté du travail.
 
+###### Art. 14a[^7]
+
+L’État édicte des prescriptions relatives à la protection contre les grands prédateurs ainsi qu’à la limitation et à la régulation de leur effectif. La promotion de la population des grands prédateurs est interdite.
+
 ###### Art. 15
 
 L’État encourage et subventionne dans la mesure de ses ressources financières:
@@ -147,7 +151,7 @@ L’État fonde ou soutient par des subsides les établissements d’éducation 
 
 La participation financière de l’État dans les cas prévus aux art. 15, 16, 17, 18 et 19 est réglée par des lois spéciales.
 
-###### Art. 21[^7]
+###### Art. 21[^8]
 
 <sup>1</sup> L’État, les communes et les associations de communes dotées de la personnalité juridique de droit public répondent à l’égard des tiers des actes de leurs agents.
 
@@ -169,11 +173,11 @@ Les dépenses de l’État sont couvertes:
 - d. par les indemnités, subventions et répartitions fédérales;
 - e. par les impôts.
 
-###### Art. 24[^8]
+###### Art. 24[^9]
 
 Les impôts de l’État et des communes sont fixés par la loi. Celle-ci consacrera le principe de la progression et l’exemption d’un certain minimum d’existence.
 
-###### Art. 25[^9]
+###### Art. 25[^10]
 
 <sup>1</sup> Le budget de l’État doit présenter un excédent de revenus et un excédent de financement assurant des investissements et participations aux investissements de tiers nécessaires au développement harmonieux du canton et permettant de garantir l’amortissement d’un éventuel découvert au bilan, ainsi qu’un amortissement de la dette.
 
@@ -218,23 +222,23 @@ Les impôts de l’État et des communes sont fixés par la loi. Celle-ci consac
 Sont Valaisans:
 
 - a. les ressortissants, par droit de naissance, d’une commune du canton;
-- b. ceux à qui la naturalisation a été octroyée conformément à la législation cantonale.[^10]
+- b. ceux à qui la naturalisation a été octroyée conformément à la législation cantonale.[^11]
 
-<sup>2</sup> à <sup>4</sup> …[^11]
+<sup>2</sup> à <sup>4</sup> …[^12]
 
-###### Art. 29[^12]
+###### Art. 29[^13]
 
 Tout citoyen du canton peut acquérir le droit de cité dans d’autres communes municipales, aux conditions fixées par la loi.
 
 # Titre IV Exercice des droits populaires
 
-###### Art. 30[^13]
+###### Art. 30[^14]
 
 <sup>1</sup> Outre les compétences en matière d’élections, de votations et de référendum obligatoire en matière constitutionnelle, les citoyens jouissent des droits d’initiative et de référendum facultatif.
 
 <sup>2</sup> La loi règle l’exercice de ces droits ainsi que les procédures de consultation et d’information des citoyens.
 
-## Chapitre I[^14] Droit de référendum
+## Chapitre I[^15] Droit de référendum
 
 ###### Art. 31
 
@@ -263,7 +267,7 @@ Ne sont pas soumises au vote du peuple:
 
 <sup>2</sup> Les décrets sont mis en vigueur immédiatement. Ils sont soumis au vote du peuple dans l’année qui suit, si trois mille citoyens actifs ou la majorité du Grand Conseil le demandent. S’ils n’ont pas été ratifiés, ils perdent leur validité et ne peuvent être renouvelés.
 
-## Chapitre II[^15] Droit d’initiative
+## Chapitre II[^16] Droit d’initiative
 
 ###### Art. 33
 
@@ -321,7 +325,7 @@ Les pouvoirs publics sont:
 - b. le pouvoir exécutif et administratif;
 - c. le pouvoir judiciaire.
 
-## Chapitre I[^16] Pouvoir législatif
+## Chapitre I[^17] Pouvoir législatif
 
 ### A. Attributions
 
@@ -337,13 +341,13 @@ Les pouvoirs publics sont:
 
 <sup>2</sup> Il approuve les traités, les concordats et les conventions, sous réserve des compétences du peuple et du Conseil d’État.
 
-<sup>3</sup> Il exerce les droits réservés aux cantons par les art. 86, 89, 89<sup>bis</sup> et 93 de la constitution fédérale[^17] et répond aux consultations de la Confédération en matière d’installations atomiques.
+<sup>3</sup> Il exerce les droits réservés aux cantons par les art. 86, 89, 89<sup>bis</sup> et 93 de la constitution fédérale[^18] et répond aux consultations de la Confédération en matière d’installations atomiques.
 
 ###### Art. 39
 
 <sup>1</sup> Le Grand Conseil statue sur la validité des élections de ses membres.
 
-<sup>2</sup> Il élit le Tribunal cantonal, son président et son vice‑président ainsi que les membres du Bureau du Ministère public.[^18]
+<sup>2</sup> Il élit le Tribunal cantonal, son président et son vice‑président ainsi que les membres du Bureau du Ministère public.[^19]
 
 ###### Art. 40
 
@@ -387,8 +391,8 @@ Le Grand Conseil a notamment les attributions suivantes:
 
 Le Grand Conseil s’assemble de plein droit:
 
-- a.[^19] en session constitutive le septième lundi qui suit son renouvellement intégral;
-- b.[^20] en sessions ordinaires, aux échéances fixées par la loi.
+- a.[^20] en session constitutive le septième lundi qui suit son renouvellement intégral;
+- b.[^21] en sessions ordinaires, aux échéances fixées par la loi.
 
 <sup>2</sup>
 
@@ -398,7 +402,7 @@ Le Grand Conseil s’assemble en sessions extraordinaires:
 - b. sur l’invitation du Conseil d’État;
 - c. quand vingt députés le demandent en indiquant les objets à traiter.
 
-###### Art. 45[^21]
+###### Art. 45[^22]
 
 <sup>1</sup> Le Grand Conseil élit pour un an un président et deux vice-présidents.
 
@@ -424,7 +428,7 @@ Le Grand Conseil s’assemble en sessions extraordinaires:
 
 <sup>2</sup> Il peut toutefois décider le huis clos lorsque les circonstances l’exigent.
 
-###### Art. 49[^22]
+###### Art. 49[^23]
 
 <sup>1</sup> Les projets de loi et de décret font l’objet de deux lectures.
 
@@ -448,11 +452,11 @@ Le Grand Conseil s’assemble en sessions extraordinaires:
 
 <sup>2</sup> La loi définit ces droits et en règle l’exercice.
 
-## Chapitre II Pouvoir exécutif[^23]
+## Chapitre II Pouvoir exécutif[^24]
 
-### A. Élection[^24]
+### A. Élection[^25]
 
-###### Art. 52[^25]
+###### Art. 52[^26]
 
 <sup>1</sup> Le pouvoir exécutif et administratif est confié à un Conseil d’État composé de 5 membres.
 
@@ -464,9 +468,9 @@ Le Grand Conseil s’assemble en sessions extraordinaires:
 
 <sup>5</sup> Il est pourvu à toute vacance au Conseil d’État dans les soixante jours, à moins que le renouvellement intégral n’intervienne dans les quatre mois.
 
-<sup>6</sup> La nomination des membres du Conseil d’État a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit.[^26] Dans ce cas, le résultat de la première opération et l’avis de la reprise des opérations seront publiés immédiatement.[^27]
+<sup>6</sup> La nomination des membres du Conseil d’État a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit.[^27] Dans ce cas, le résultat de la première opération et l’avis de la reprise des opérations seront publiés immédiatement.[^28]
 
-<sup>7</sup> Si tous les membres à élire ne réunissent pas la majorité au premier tour de scrutin, il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus grand nombre de voix, alors même qu’ils n’auraient pas obtenu la majorité absolue. Toutefois, si, au deuxième tour, le nombre de sièges à repourvoir correspond au nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L’élection tacite s’applique également au premier tour des scrutins de remplacement lorsqu’il n’y a qu’un seul candidat et un seul poste à repourvoir.[^28]
+<sup>7</sup> Si tous les membres à élire ne réunissent pas la majorité au premier tour de scrutin, il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus grand nombre de voix, alors même qu’ils n’auraient pas obtenu la majorité absolue. Toutefois, si, au deuxième tour, le nombre de sièges à repourvoir correspond au nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L’élection tacite s’applique également au premier tour des scrutins de remplacement lorsqu’il n’y a qu’un seul candidat et un seul poste à repourvoir.[^29]
 
 <sup>8</sup> Si le nombre des citoyens qui ont obtenu la majorité absolue dépasse celui des citoyens à élire, ceux qui ont obtenu le plus grand nombre de voix sont nommés.
 
@@ -474,7 +478,7 @@ Le Grand Conseil s’assemble en sessions extraordinaires:
 
 <sup>10</sup> En cas d’égalité de suffrages, le sort décide.
 
-### B.[^29] Organisation et attributions
+### B.[^30] Organisation et attributions
 
 ###### Art. 53
 
@@ -539,7 +543,7 @@ Le Conseil d’État exerce notamment les compétences administratives suivantes
 
 <sup>1</sup> Le pouvoir judiciaire est indépendant.
 
-<sup>2</sup> et <sup>3</sup> …[^30]
+<sup>2</sup> et <sup>3</sup> …[^31]
 
 ###### Art. 61
 
@@ -577,7 +581,7 @@ Il peut être institué, par voie législative, un tribunal de commerce et un ou
 
 <sup>2</sup> Cette Cour et ce Tribunal sont organisés par des lois spéciales.
 
-###### Art. 65a[^31]
+###### Art. 65a[^32]
 
 <sup>1</sup> Le Conseil de la magistrature est une autorité indépendante de surveillance de la Justice.
 
@@ -624,7 +628,7 @@ Pour le surplus, la loi fixe:
 
 La loi détermine l’organisation et les autres attributions de ce Conseil.
 
-## Chapitre II[^32] Régime communal
+## Chapitre II[^33] Régime communal
 
 ### A. Dispositions générales
 
@@ -679,7 +683,7 @@ Il y a dans chaque commune:
 
 <sup>2</sup> Les règlements élaborés par les communes doivent être homologués par le Conseil d’État.
 
-<sup>3</sup> La loi peut prévoir que des projets importants des communes soient soumis à l’homologation ou à l’approbation du Conseil d’État.[^33]
+<sup>3</sup> La loi peut prévoir que des projets importants des communes soient soumis à l’homologation ou à l’approbation du Conseil d’État.[^34]
 
 <sup>4</sup> La loi fixe les modalités de l’homologation.
 
@@ -689,7 +693,7 @@ Sont considérées comme communes:
 
 - a. les communes municipales;
 - b. les communes bourgeoisiales;
-- c.[^34] …
+- c.[^35] …
 
 ### B. Communes municipales
 
@@ -712,7 +716,7 @@ Dans les communes sans conseil général, l’assemblée primaire décide notamm
 - a. des règlements communaux, sauf exceptions fixées dans la loi;
 - b. des projets importants de vente, d’octroi de droits réels restreints, d’échange, de bail, d’aliénation de capitaux, de prêt, d’emprunt, de cautionnement, d’octroi et de transfert de concessions hydrauliques;
 - c. des dépenses nouvelles de caractère non obligatoire dont le montant est fixé par la loi;
-- d. du budget et des comptes.[^35]
+- d. du budget et des comptes.[^36]
 
 <sup>4</sup> Dans les autres communes, le conseil général remplace l’assemblée primaire dont il a au moins les mêmes compétences, sauf en matière électorale.
 
@@ -728,7 +732,7 @@ Le conseil municipal a les attributions suivantes:
 - b. il élabore et applique les règlements communaux;
 - c. il fait exécuter la législation cantonale;
 - d. il nomme les employés;
-- e.[^36] il élabore le projet de budget.
+- e.[^37] il élabore le projet de budget.
 - f. il établit les comptes.
 
 <sup>2</sup> Dans les communes sans conseil bourgeoisial, le conseil municipal en remplit les fonctions.
@@ -753,11 +757,11 @@ La commune bourgeoisiale est une collectivité de droit public chargée de réal
 
 ### D. …
 
-###### Art. 83[^37]
+###### Art. 83[^38]
 
 # Titre VII Mode d’élection, conditions d’éligibilité, durée des fonctions publiques
 
-###### Art. 84[^38]
+###### Art. 84[^39]
 
 <sup>1</sup> Le Grand Conseil se compose de 130 députés et d’autant de suppléants répartis entre les districts et élus directement par le peuple.
 
@@ -779,13 +783,13 @@ Le chiffre total de la population suisse de résidence est divisé par 130. Le q
 
 <sup>2</sup> Le président et le vice-président du Conseil d’État sont soumis à la réélection toutes les années. Le président n’est pas immédiatement rééligible.
 
-###### Art. 85a [^39]
+###### Art. 85a [^40]
 
-<sup>1</sup> Les députés au Conseil des États sont nommés directement par le peuple lors des élections pour le renouvellement ordinaire du Conseil national. Ces élections se font avec le système majoritaire dans tout le Canton formant un seul arrondissement électoral.[^40]
+<sup>1</sup> Les députés au Conseil des États sont nommés directement par le peuple lors des élections pour le renouvellement ordinaire du Conseil national. Ces élections se font avec le système majoritaire dans tout le Canton formant un seul arrondissement électoral.[^41]
 
-<sup>2</sup> La nomination des députés au Conseil des États a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit.[^41] Dans ce cas, le résultat de la première opération et l’avis de la reprise des opérations seront publiés immédiatement.[^42]
+<sup>2</sup> La nomination des députés au Conseil des États a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit.[^42] Dans ce cas, le résultat de la première opération et l’avis de la reprise des opérations seront publiés immédiatement.[^43]
 
-<sup>3</sup> Si tous les députés ne réunissent pas la majorité absolue au premier tour de scrutin, il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus grand nombre de voix, alors même qu’ils n’auraient pas obtenu la majorité absolue. Toutefois, si, au deuxième tour, le nombre des députés à élire correspond au nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L’élection tacite s’applique également au premier tour des scrutins de remplacement lorsqu’il n’y a qu’un seul candidat et un seul poste à repourvoir.[^43]
+<sup>3</sup> Si tous les députés ne réunissent pas la majorité absolue au premier tour de scrutin, il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus grand nombre de voix, alors même qu’ils n’auraient pas obtenu la majorité absolue. Toutefois, si, au deuxième tour, le nombre des députés à élire correspond au nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L’élection tacite s’applique également au premier tour des scrutins de remplacement lorsqu’il n’y a qu’un seul candidat et un seul poste à repourvoir.[^44]
 
 <sup>4</sup> Si le nombre des citoyens qui ont obtenu la majorité absolue dépasse celui des citoyens à élire, ceux qui ont obtenu le plus grand nombre de voix sont nommés.
 
@@ -797,7 +801,7 @@ Le chiffre total de la population suisse de résidence est divisé par 130. Le q
 
 <sup>2</sup> Le Grand Conseil nouvellement élu entre en fonction à l’ouverture de la session constitutive.
 
-###### Art. 87[^44]
+###### Art. 87[^45]
 
 <sup>1</sup> Les membres du conseil général sont élus par le corps électoral selon le système proportionnel.
 
@@ -807,19 +811,19 @@ Le chiffre total de la population suisse de résidence est divisé par 130. Le q
 
 <sup>4</sup> La loi fixe les modalités d’élection et la date du scrutin.
 
-###### Art. 88[^45]
+###### Art. 88[^46]
 
 <sup>1</sup> Les citoyens et citoyennes exercent leurs droits politiques à l’âge de 18 ans révolus.
 
 <sup>2</sup> Tout électeur et toute électrice est éligible aux fonctions publiques.
 
-###### Art. 89[^46]
+###### Art. 89[^47]
 
-<sup>1</sup> …[^47]
+<sup>1</sup> …[^48]
 
 <sup>2</sup> Le citoyen ne peut voter que dans une seule commune municipale et bourgeoisiale.
 
-###### Art. 90[^48]
+###### Art. 90[^49]
 
 <sup>1</sup> La loi règle les incompatibilités.
 
@@ -838,17 +842,17 @@ Elle veille notamment à éviter que:
 
 <sup>5</sup> Un seul membre du Conseil d’État peut siéger aux chambres fédérales.
 
-###### Art. 91[^49]
+###### Art. 91[^50]
 
 ###### Art. 92
 
 Les cas d’exclusion du droit de vote et du droit d’éligibilité sont déterminés par la législation fédérale et cantonale.
 
-###### Art. 93 à 99[^50]
+###### Art. 93 à 99[^51]
 
-# Titre VIII Révision de la Constitution[^51]
+# Titre VIII Révision de la Constitution[^52]
 
-###### Art. 100[^52]
+###### Art. 100[^53]
 
 <sup>1</sup> Six mille citoyens actifs peuvent demander la révision totale ou partielle de la Constitution.
 
@@ -864,7 +868,7 @@ Le Grand Conseil constate la nullité de l’initiative qui:
 - d. n’entre pas dans le domaine de la Constitution;
 - e. est irréalisable.
 
-###### Art. 101[^53]
+###### Art. 101[^54]
 
 <sup>1</sup> L’initiative conçue en termes généraux est soumise au vote du peuple, avec un préavis du Grand Conseil.
 
@@ -876,7 +880,7 @@ Le Grand Conseil constate la nullité de l’initiative qui:
 
 <sup>5</sup> Le peuple décide en même temps si, en cas de vote affirmatif, la révision totale doit être faite par le Grand Conseil ou par une constituante.
 
-###### Art. 102[^54]
+###### Art. 102[^55]
 
 <sup>1</sup> La révision partielle de la Constitution peut être demandée sous la forme d’un projet rédigé de toutes pièces.
 
@@ -900,7 +904,7 @@ Lorsque le Grand Conseil adopte un contre-projet, les citoyens sont invités à 
 
 <sup>3</sup> Les élections à la Constituante se font sur la même base que les élections au Grand Conseil. Aucune des incompatibilités prévues pour ces dernières ne leur est applicable.
 
-###### Art. 104[^55]
+###### Art. 104[^56]
 
 <sup>1</sup> Le Grand Conseil peut aussi, de sa propre initiative, réviser la constitution.
 
@@ -922,7 +926,7 @@ La majorité absolue des citoyens ayant pris part au vote décide dans les votat
 
 <sup>2</sup> Les signatures qui appuient la demande sont données par commune et la capacité électorale des signataires doit être attestée par le président de la commune. Celui-ci doit également s’assurer de l’authenticité des signatures qui lui paraîtraient suspectes.
 
-# Titre IX[^56] Dispositions transitoires (droits populaires et pouvoirs publics, incompatibilités)
+# Titre IX[^57] Dispositions transitoires (droits populaires et pouvoirs publics, incompatibilités)
 
 ###### Art. 108
 
@@ -1308,6 +1312,8 @@ Pouvoirs, autorités
 - – responsabilité 21, 50, 53
 - – surveillance 40, 55<sup>2</sup>
 
+Prédateurs 14*a*
+
 Préfet
 
 - – généralités 59
@@ -1380,7 +1386,6 @@ Système proportionnel
 
 - – au conseil général 87
 - – au conseil municipal et bourgeoisial 87
-- [tab]
 
 **Travail** protection 14
 
@@ -1404,53 +1409,54 @@ Tribunaux
 [^4]: Accepté en votation populaire du 10 juin 1990, en vigueur depuis le 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
 [^5]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
 [^6]: Accepté en votation populaire du 13 juin 1999, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 7, 1048).
-[^7]: Accepté en votation populaire du 26 sept. 1976, en vigueur depuis le 1er janv. 1977. Garantie de l’Ass. féd. du 23 juin 1977 (FF 1977 II 1004 art. 1 ch. 5 234).
-[^8]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; Bulletin Officiel du canton du Valais, BO, 1921 10). Garantie de l’Ass. féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
-[^9]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 4 2999).
-[^10]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
-[^11]: Abrogés en votation populaire du 11 mars 2007, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
-[^12]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
-[^13]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^7]: Accepté en votation populaire du 28 nov. 2021, en vigueur depuis le 1er mai 2023. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 5; 2022 2963)).
+[^8]: Accepté en votation populaire du 26 sept. 1976, en vigueur depuis le 1er janv. 1977. Garantie de l’Ass. féd. du 23 juin 1977 (FF 1977 II 1004 art. 1 ch. 5 234).
+[^9]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; Bulletin Officiel du canton du Valais, BO, 1921 10). Garantie de l’Ass. féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
+[^10]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 4 2999).
+[^11]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
+[^12]: Abrogés en votation populaire du 11 mars 2007, avec effet au 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
+[^13]: Accepté en votation populaire du 11 mars 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 10, 2007 7197).
 [^14]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
 [^15]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
 [^16]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-[^17]: [RS 1 3; RO 1949 II 1614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avr. 1999 (RS 101).
-[^18]: Accepté en votation populaire du 25 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 3, 2017 5481).
-[^19]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
-[^20]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
+[^17]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^18]: [RS 1 3; RO 1949 II 1614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avr. 1999 (RS 101).
+[^19]: Accepté en votation populaire du 25 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 3, 2017 5481).
+[^20]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
 [^21]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
 [^22]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
-[^23]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^23]: Accepté en votation populaire du 24 sept. 2000, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 11 déc. 2001 (FF 2001 6190 art. 1 ch. 7, 4659).
 [^24]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-[^25]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; BO 1921 10). Garantie de l’Ass. féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
-[^26]: Phrase acceptée en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
-[^27]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+[^25]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^26]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; BO 1921 10). Garantie de l’Ass. féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
+[^27]: Phrase acceptée en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
 [^28]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
-[^29]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-[^30]: Abrogés en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-[^31]: Accepté en votation populaire du 25 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 3, 2017 5481).
-[^32]: Accepté en votation populaire du 28 sept. 1975, en vigueur depuis le 1er fév. 1981. Garantie de l’Ass. féd. du 24 juin 1976 (FF 1976 II 1025 art. 1 ch. 2 565).
-[^33]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
-[^34]: Abrogé en votation populaire du 10 juin 1990, avec effet au 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
-[^35]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
+[^29]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+[^30]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^31]: Abrogés en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^32]: Accepté en votation populaire du 25 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 3, 2017 5481).
+[^33]: Accepté en votation populaire du 28 sept. 1975, en vigueur depuis le 1er fév. 1981. Garantie de l’Ass. féd. du 24 juin 1976 (FF 1976 II 1025 art. 1 ch. 2 565).
+[^34]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
+[^35]: Abrogé en votation populaire du 10 juin 1990, avec effet au 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
 [^36]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
-[^37]: Abrogé en votation populaire du 10 juin 1990, avec effet au 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
-[^38]: Accepté en votation populaire du 9 juin 1985, en vigueur depuis le 1er janv. 1987. Garantie de l’Ass. féd. du 21 mars 1986 (FF 1986 I 866 art. 1 ch. 5 113).
-[^39]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; BO 1921 10). Garantie de l’Ass féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
-[^40]: Accepté en votation populaire du 11 mars 1934, en vigueur depuis le 6 juil. 1934 (T. XXXIV 76). Garantie de l’Ass. féd. du 22 juin 1934 (RO 50 508; FF 1934 I 977).
-[^41]: Phrase acceptée en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
-[^42]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+[^37]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er fév. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 6 2715).
+[^38]: Abrogé en votation populaire du 10 juin 1990, avec effet au 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
+[^39]: Accepté en votation populaire du 9 juin 1985, en vigueur depuis le 1er janv. 1987. Garantie de l’Ass. féd. du 21 mars 1986 (FF 1986 I 866 art. 1 ch. 5 113).
+[^40]: Accepté en votation populaire du 26 déc. 1920, en vigueur depuis le 7 janv. 1921 (T. XXVII 119; BO 1921 10). Garantie de l’Ass féd. du 17 fév. 1921 (RO 37 142; FF 1921 I 143).
+[^41]: Accepté en votation populaire du 11 mars 1934, en vigueur depuis le 6 juil. 1934 (T. XXXIV 76). Garantie de l’Ass. féd. du 22 juin 1934 (RO 50 508; FF 1934 I 977).
+[^42]: Phrase acceptée en votation populaire du 19 mai 2019, en vigueur depuis le 1er nov. 2020. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 4, 139).
 [^43]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
-[^44]: Accepté en votation populaire du 21 oct. 2007, en vigueur depuis le 1er avril 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 3 1265).
-[^45]: Accepté en votation populaire du 2 juin 1991, en vigueur depuis le 16 août 1991. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 196 art. 1 ch. 5, III 1113).
-[^46]: Accepté en votation populaire du 10 juin 1990, en vigeur depuis le 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
-[^47]: Abrogé en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-[^48]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-[^49]: Abrogé en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-[^50]: Abrogés en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
-[^51]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^44]: Accepté en votation populaire du 21 janv. 1996, en vigueur depuis le 1er fév. 1997. Garantie de l’Ass. féd. du 5 juin 1997 (FF 1997 III 874 art. 1 ch. 5, I 1327).
+[^45]: Accepté en votation populaire du 21 oct. 2007, en vigueur depuis le 1er avril 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 3 1265).
+[^46]: Accepté en votation populaire du 2 juin 1991, en vigueur depuis le 16 août 1991. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 196 art. 1 ch. 5, III 1113).
+[^47]: Accepté en votation populaire du 10 juin 1990, en vigeur depuis le 1er août 1993. Garantie de l’Ass. féd. du 3 oct. 1991 (FF 1991 IV 194 art. 1 ch. 7 II 1541).
+[^48]: Abrogé en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^49]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^50]: Abrogé en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^51]: Abrogés en votation populaire du 24 oct. 1993, avec effet au 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
 [^52]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
 [^53]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
 [^54]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
 [^55]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
 [^56]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
+[^57]: Accepté en votation populaire du 24 oct. 1993, en vigueur depuis le 1er juin 1994. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 5, I 957).
