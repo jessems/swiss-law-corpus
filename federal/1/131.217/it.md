@@ -4,8 +4,8 @@ sr: "131.217"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga"
 title: "Costituzione del Cantone di Glarona, del 1<sup>o</sup> maggio 1988"
 lang: "it"
-version: "2022-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20220922/it/xml/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20220922-it-xml-3.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20230306/it/xml/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20230306-it-xml-12.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Glarona
 
-del 1° maggio 1988 (Stato 22 settembre 2022)
+del 1° maggio 1988 (Stato 6 marzo 2023)[^2]
 
 **Preambolo**
 
@@ -33,7 +33,7 @@ si è dato la presente Costituzione:
 
 <sup>1</sup> Il Cantone di Glarona è un Cantone della Confederazione Svizzera.
 
-<sup>2</sup> Il potere dello Stato discende dal Popolo. Il Popolo lo esercita direttamente nella Landsgemeinde, nelle assemblee comunali o alle urne, e indirettamente tramite le autorità e i pubblici dipendenti che ha eletto.[^2]
+<sup>2</sup> Il potere dello Stato discende dal Popolo. Il Popolo lo esercita direttamente nella Landsgemeinde, nelle assemblee comunali o alle urne, e indirettamente tramite le autorità e i pubblici dipendenti che ha eletto.[^3]
 
 <sup>3</sup> La Costituzione e tutte le altre parti dell’ordinamento giuridico del Cantone sono subordinate al diritto federale.
 
@@ -133,9 +133,9 @@ Qualsiasi attività dello Stato dev’essere conforme al diritto e proporzionata
 
 ###### Art. 18 Responsabilità dello Stato
 
-<sup>1</sup> Il Cantone, i Comuni e gli altri enti incaricati di compiti pubblici rispondono dei danni causati illecitamente dalle persone che agiscono per essi. La legge disciplina i particolari, segnatamente l’estensione della responsabilità, l’applicabilità di altre norme in materia di responsabilità e il regresso contro i responsabili.[^3]
+<sup>1</sup> Il Cantone, i Comuni e gli altri enti incaricati di compiti pubblici rispondono dei danni causati illecitamente dalle persone che agiscono per essi. La legge disciplina i particolari, segnatamente l’estensione della responsabilità, l’applicabilità di altre norme in materia di responsabilità e il regresso contro i responsabili.[^4]
 
-<sup>2</sup> e<sup>3</sup>[^4]
+<sup>2</sup> e<sup>3</sup>[^5]
 
 ###### Art. 19 Irretroattività
 
@@ -147,11 +147,11 @@ Le normative con effetto retroattivo non possono imporre nuovi oneri al singolo.
 
 <sup>1</sup> La cittadinanza cantonale costituisce il fondamento da cui scaturiscono tutti i diritti e doveri di un cittadino della Confederazione, del Cantone e del Comune.
 
-<sup>2</sup> La cittadinanza cantonale è indissociabile da quella comunale.[^5]
+<sup>2</sup> La cittadinanza cantonale è indissociabile da quella comunale.[^6]
 
-<sup>3</sup> ...<sup>[^6]</sup>
+<sup>3</sup> ...<sup>[^7]</sup>
 
-<sup>4</sup> La legge disciplina l’acquisto e la perdita della cittadinanza cantonale e comunale.[^7]
+<sup>4</sup> La legge disciplina l’acquisto e la perdita della cittadinanza cantonale e comunale.[^8]
 
 ## Sezione 4: Doveri civici
 
@@ -163,7 +163,7 @@ Le normative con effetto retroattivo non possono imporre nuovi oneri al singolo.
 
 # Capitolo 2: Compiti pubblici e ordinamento finanziario
 
-## Sezione 1: Protezione dell’ambiente e assetto territoriale
+## Sezione 1: Protezione dell’ambiente e del clima e assetto territoriale[^9]
 
 ###### Art. 22 Protezione dell’ambiente
 
@@ -172,6 +172,14 @@ Le normative con effetto retroattivo non possono imporre nuovi oneri al singolo.
 <sup>2</sup> Nei limiti del diritto federale, il Cantone e i Comuni emanano prescrizioni e prendono provvedimenti a tutela dell’essere umano e del suo ambiente.
 
 <sup>3</sup> Essi preservano la bellezza e le caratteristiche del paesaggio e dei siti, nonché dei monumenti naturali e culturali.
+
+###### Art. 22a[^10] Protezione del clima
+
+<sup>1</sup> Il Cantone e i Comuni si adoperano per limitare i cambiamenti climatici e i loro effetti nocivi. Contribuiscono a raggiungere gli obiettivi climatici del Cantone e della Confederazione e gli obiettivi sanciti negli accordi internazionali vincolanti per la Svizzera.
+
+<sup>2</sup> Provvedono affinché siano adottate le misure appropriate. Le misure volte alla protezione del clima devono essere compatibili con le esigenze ambientali, sociali ed economiche.
+
+<sup>3</sup> Prevedono incentivi finanziari per il raggiungimento degli obiettivi climatici.
 
 ###### Art. 23 Pianificazione del territorio
 
@@ -199,7 +207,7 @@ Il Cantone e i Comuni garantiscono l’ordine e la sicurezza pubblici.
 
 <sup>1</sup> Il Cantone e i Comuni promuovono la sicurezza sociale e il benessere generale.
 
-<sup>2</sup> L’aiuto sociale dello Stato deve rafforzare la responsabilità personale e l’autoaiuto.[^8]
+<sup>2</sup> L’aiuto sociale dello Stato deve rafforzare la responsabilità personale e l’autoaiuto.[^11]
 
 <sup>3</sup> Il Cantone esercita la vigilanza sulle opere sociali nei limiti fissati dal diritto federale.
 
@@ -215,9 +223,9 @@ Il Cantone e i Comuni possono completare le prestazioni della Confederazione in 
 
 <sup>3</sup> Il Cantone e i Comuni possono prendere provvedimenti intesi a procurare lavoro.
 
-###### Art. 29[^9] Assistenza sociale e tutele
+###### Art. 29[^12] Assistenza sociale e tutele
 
-<sup>1</sup> L’assistenza sociale e le tutele sono di competenza del Cantone. I Comuni sostengono il Cantone nell’adempimento di questi compiti per quanto necessario per svolgerli in modo efficace e finanziariamente vantaggioso.[^10]
+<sup>1</sup> L’assistenza sociale e le tutele sono di competenza del Cantone. I Comuni sostengono il Cantone nell’adempimento di questi compiti per quanto necessario per svolgerli in modo efficace e finanziariamente vantaggioso.[^13]
 
 <sup>2</sup> La legge disciplina la vigilanza del Cantone sulle istituzioni di assistenza sociale, segnatamente sugli istituti di degenza.
 
@@ -239,17 +247,17 @@ Il Cantone può promuovere la costruzione di abitazioni o accordare agevolazioni
 
 <sup>3</sup> Il Cantone disciplina il settore delle professioni mediche e la polizia sanitaria.
 
-<sup>4</sup> ...[^11]
+<sup>4</sup> ...[^14]
 
 ###### Art. 33 Ospedali e ricoveri
 
-<sup>1</sup> Il Cantone garantisce l’esercizio di un ospedale ubicato in territorio glaronese (ospedale cantonale). La legge disciplina le prestazioni che devono essere fornite dall’ospedale cantonale e la forma giuridica.[^12]
+<sup>1</sup> Il Cantone garantisce l’esercizio di un ospedale ubicato in territorio glaronese (ospedale cantonale). La legge disciplina le prestazioni che devono essere fornite dall’ospedale cantonale e la forma giuridica.[^15]
 
-<sup>2</sup> I Comuni provvedono affinché le persone anziane possano essere debitamente assistite in istituti di degenza.[^13]
+<sup>2</sup> Il Cantone garantisce le cure sanitarie ambulatoriali e stazionarie.[^16]
 
-<sup>3</sup> Essi possono gestire ricoveri e case di cura per le persone anziane o affidarne la gestione a terzi.[^14]
+<sup>3</sup> *...*[^17]
 
-<sup>4</sup> La legge disciplina la vigilanza.[^15]
+<sup>4</sup> La legge disciplina la vigilanza.[^18]
 
 ## Sezione 5: Protezione della famiglia
 
@@ -287,13 +295,13 @@ In materia scolastica, il Cantone assume in particolare i compiti seguenti:
 
 - a. gestisce une scuola cantonale;
 - b. gestisce e promuove scuole professionali e corsi di aggiornamento;
-- c.[^16] promuove l’istruzione musicale extrascolastica.
+- c.[^19] promuove l’istruzione musicale extrascolastica.
 
 <sup>4</sup> Il Cantone può delegare certi compiti in materia di formazione professionale a imprese private, ad associazioni economiche e professionali o ad altre organizzazioni.
 
 <sup>5</sup> Esso agevola la formazione mediante borse di studio e provvedimenti sociali.
 
-###### Art. 38[^17] Asili nido
+###### Art. 38[^20] Asili nido
 
 Il Cantone disciplina la gestione degli asili nido.
 
@@ -301,7 +309,7 @@ Il Cantone disciplina la gestione degli asili nido.
 
 <sup>1</sup> I fanciulli disabili fisici o mentali ricevono gratuitamente un’educazione e una formazione adeguate.
 
-<sup>2</sup> Il Cantone sostiene o gestisce scuole speciali e case di educazione.[^18]
+<sup>2</sup> Il Cantone sostiene o gestisce scuole speciali e case di educazione.[^21]
 
 <sup>3</sup> La legge disciplina la vigilanza del Cantone sulle scuole speciali e sulle case di educazione.
 
@@ -383,19 +391,19 @@ Tutti i contribuenti devono partecipare secondo i loro mezzi e la loro capacità
 
 ###### Art. 52 Gestione finanziaria
 
-<sup>1</sup> Il Cantone, i Comuni e gli altri enti di diritto pubblico devono gestire le loro finanze secondo i principi della legalità, dell’equilibrio budgetario, della parsimonia, dell’urgenza, della redditività, della causalità, della compensazione dei vantaggi, della ricerca dell’efficienza, del conseguimento degli obiettivi prefissi e del divieto della destinazione vincolata delle imposte generali, eccettuata l’imposta sulle costruzioni.[^19]
+<sup>1</sup> Il Cantone, i Comuni e gli altri enti di diritto pubblico devono gestire le loro finanze secondo i principi della legalità, dell’equilibrio budgetario, della parsimonia, dell’urgenza, della redditività, della causalità, della compensazione dei vantaggi, della ricerca dell’efficienza, del conseguimento degli obiettivi prefissi e del divieto della destinazione vincolata delle imposte generali, eccettuata l’imposta sulle costruzioni.[^22]
 
 <sup>2</sup> La legge precisa le attribuzioni in materia di spese.
 
-<sup>3</sup> Essa determina l’estensione dei controlli delle finanze da parte di organi indipendenti e ne disciplina l’esecuzione.[^20]
+<sup>3</sup> Essa determina l’estensione dei controlli delle finanze da parte di organi indipendenti e ne disciplina l’esecuzione.[^23]
 
-<sup>4</sup> Il Cantone e i Comuni allestiscono pianificazioni finanziarie.[^21]
+<sup>4</sup> Il Cantone e i Comuni allestiscono pianificazioni finanziarie.[^24]
 
-###### Art. 53 Preventivo e consuntivo[^22]
+###### Art. 53 Preventivo e consuntivo[^25]
 
-<sup>1</sup> Il preventivo espone i probabili proventi e gli introiti nonché le spese e le uscite autorizzate del periodo contabile.[^23]
+<sup>1</sup> Il preventivo espone i probabili proventi e gli introiti nonché le spese e le uscite autorizzate del periodo contabile.[^26]
 
-<sup>2</sup> Il consuntivo espone tutti i proventi e gli introiti nonché le spese e le uscite e indica la situazione patrimoniale alla fine del periodo contabile.[^24]
+<sup>2</sup> Il consuntivo espone tutti i proventi e gli introiti nonché le spese e le uscite e indica la situazione patrimoniale alla fine del periodo contabile.[^27]
 
 <sup>3</sup> In materia contabile si applica il principio di pubblicità.
 
@@ -405,13 +413,13 @@ Tutti i contribuenti devono partecipare secondo i loro mezzi e la loro capacità
 
 <sup>2</sup> Nei progetti, esse devono fornire indicazioni e formulare proposte in merito.
 
-###### Art. 55[^25] Prestazioni cantonali e comunali per l’adempimento dei compiti
+###### Art. 55[^28] Prestazioni cantonali e comunali per l’adempimento dei compiti
 
 <sup>1</sup> Per sostenere i Comuni nell’adempimento dei loro compiti, il Cantone versa ai Comuni, conformemente alla legge, aiuti finanziari a destinazione vincolata e indennità.
 
 <sup>2</sup> La legge può obbligare i Comuni a prestazioni valutabili in denaro per l’adempimento di compiti d’interesse comune del Cantone e dei Comuni.
 
-###### Art. 55a[^26] Perequazione finanziaria
+###### Art. 55a[^29] Perequazione finanziaria
 
 La perequazione finanziaria consiste in una compensazione delle risorse e in una compensazione degli oneri. I Comuni finanziano la compensazione delle risorse; il Cantone, la compensazione degli oneri. La legge disciplina i particolari.
 
@@ -421,7 +429,7 @@ La perequazione finanziaria consiste in una compensazione delle risorse e in una
 
 ###### Art. 56 Condizioni del diritto di voto
 
-<sup>1</sup> Hanno diritto di voto nel Cantone e nel Comune i cittadini svizzeri d’ambo i sessi che vi sono domiciliati e che hanno compiuto i 16 anni.[^27]
+<sup>1</sup> Hanno diritto di voto nel Cantone e nel Comune i cittadini svizzeri d’ambo i sessi che vi sono domiciliati e che hanno compiuto i 16 anni.[^30]
 
 <sup>2</sup> È escluso dal diritto di voto chi è interdetto per infermità o debolezza mentali.
 
@@ -433,7 +441,7 @@ La perequazione finanziaria consiste in una compensazione delle risorse e in una
 
 In materia cantonale, l’avente diritto di voto ha il diritto di:
 
-- a.[^28] partecipare, come elettore e, a partire dall’età di 18 anni compiuti, anche come candidato, alle elezioni nella Landsgemeinde o alle urne;
+- a.[^31] partecipare, come elettore e, a partire dall’età di 18 anni compiuti, anche come candidato, alle elezioni nella Landsgemeinde o alle urne;
 - b. presentare proposte a destinazione della Landsgemeinde;
 - c. partecipare alla discussione, formulare proposte e votare nella Landsgemeinde;
 - d. pronunciarsi alle urne sul parere che il Cantone indirizza alla Confederazione in merito alla costruzione d’impianti nucleari sul territorio del Cantone di Glarona e dei Cantoni limitrofi.
@@ -442,29 +450,29 @@ In materia cantonale, l’avente diritto di voto ha il diritto di:
 
 In materia comunale, l’avente diritto di voto ha il diritto di:
 
-- a.[^29] partecipare, come elettore e, a partire dall’età di 18 anni compiuti, anche come candidato, alle elezioni nell’Assemblea comunale o alle urne;
+- a.[^32] partecipare, come elettore e, a partire dall’età di 18 anni compiuti, anche come candidato, alle elezioni nell’Assemblea comunale o alle urne;
 - b. formulare proposte a destinazione dell’Assemblea comunale;
 - c. partecipare alla discussione nell’Assemblea comunale, nonché alle votazioni nell’Assemblea comunale o alle urne.
 
 ###### Art. 58 Proposte per il memoriale della Landsgemeinde
 
-<sup>1</sup> Gli aventi diritto di voto hanno il diritto, da soli o insieme con altri aventi diritto di voto, di presentare in ogni tempo proposte a destinazione della Landsgemeinde.[^30] I Comuni e gli Esecutivi comunali dispongono dello stesso diritto.[^31]
+<sup>1</sup> Gli aventi diritto di voto hanno il diritto, da soli o insieme con altri aventi diritto di voto, di presentare in ogni tempo proposte a destinazione della Landsgemeinde.[^33] I Comuni e gli Esecutivi comunali dispongono dello stesso diritto.[^34]
 
-<sup>2</sup> Una proposta per il memoriale può concernere qualsiasi oggetto di competenza della Landsgemeinde.[^32]
+<sup>2</sup> Una proposta per il memoriale può concernere qualsiasi oggetto di competenza della Landsgemeinde.[^35]
 
-<sup>3</sup> ...[^33]
+<sup>3</sup> ...[^36]
 
-<sup>4</sup> Se la proposta viola il principio dell’unità della forma o della materia o è contraria al diritto superiore o è inattuabile, il Gran Consiglio la dichiara inammissibile in tutto o in parte.[^34]
+<sup>4</sup> Se la proposta viola il principio dell’unità della forma o della materia o è contraria al diritto superiore o è inattuabile, il Gran Consiglio la dichiara inammissibile in tutto o in parte.[^37]
 
 <sup>5</sup> La proposta deve avere un oggetto chiaramente definito, contenere una motivazione ed essere firmata dagli autori.
 
-<sup>6</sup> ....[^35]
+<sup>6</sup> ....[^38]
 
 ###### Art. 59 Trattazione delle proposte per il memoriale
 
-<sup>1</sup> ...[^36]
+<sup>1</sup> ...[^39]
 
-<sup>2</sup> Il Gran Consiglio pronuncia sull’ammissibilità giuridica delle proposte e decide circa la loro rilevanza. Sono rilevanti le proposte ammissibili che raccolgono almeno dieci voti.[^37]
+<sup>2</sup> Il Gran Consiglio pronuncia sull’ammissibilità giuridica delle proposte e decide circa la loro rilevanza. Sono rilevanti le proposte ammissibili che raccolgono almeno dieci voti.[^40]
 
 <sup>3</sup> Il Gran Consiglio sottopone le proposte per il memoriale il più tardi alla seconda Landsgemeinde dopo la decisione relativa alla loro rilevanza.
 
@@ -488,11 +496,11 @@ La Landsgemeinde è l’assemblea degli abitanti del Cantone aventi diritto di v
 
 <sup>2</sup> Le proposte per il memoriale che il Gran Consiglio ha dichiarato irrilevanti sono menzionate separatamente, senza preavviso.
 
-<sup>3</sup> Con il memoriale sono sottoposti per conoscenza alla Landsgemeinde il conto annuale, il rapporto finanziario e il preventivo.[^38]
+<sup>3</sup> ...[^41]
 
-<sup>4</sup> Il memoriale della Landsgemeinde è distribuito in un numero sufficiente di esemplari agli aventi diritto di voto almeno quattro settimane prima della Landsgemeinde.[^39]
+<sup>4</sup> Il memoriale della Landsgemeinde è distribuito in un numero sufficiente di esemplari agli aventi diritto di voto almeno quattro settimane prima della Landsgemeinde.[^42]
 
-<sup>5</sup> ...[^40]
+<sup>5</sup> ...[^43]
 
 ###### Art. 63 Convocazione
 
@@ -502,7 +510,7 @@ La Landsgemeinde è l’assemblea degli abitanti del Cantone aventi diritto di v
 
 <sup>3</sup> Una Landsgemeinde straordinaria si svolge allorché la Landsgemeinde lo decida, allorché almeno 2000 aventi diritto di voto lo chiedano indicando gli oggetti da trattare o allorché il Gran Consiglio convochi gli aventi diritto di voto per trattare affari urgenti.
 
-<sup>4</sup> ...[^41]
+<sup>4</sup> ...[^44]
 
 <sup>5</sup> Il Consiglio di Stato può prendere provvedimenti per agevolare la partecipazione alla Landsgemeinde, in particolare per gli aventi diritto di voto che risiedono in Comuni discosti.
 
@@ -545,10 +553,10 @@ La Landsgemeinde è l’assemblea degli abitanti del Cantone aventi diritto di v
 La Landsgemeinde elegge:
 
 - a. il landamano e il vicelandamano;
-- b.[^42] i presidenti dei tribunali, i vicepresidenti a tempo parziale e gli altri giudici;
-- c.[^43] ...
+- b.[^45] i presidenti dei tribunali, i vicepresidenti a tempo parziale e gli altri giudici;
+- c.[^46] ...
 
-###### Art. 69[^44] Legislazione e competenze materiali
+###### Art. 69[^47] Legislazione e competenze materiali
 
 <sup>1</sup> La Landsgemeinde è competente per modificare la presente Costituzione. Emana inoltre sotto forma di legge tutte le disposizioni fondamentali e importanti.
 
@@ -586,11 +594,11 @@ Gli aventi diritto di voto eleggono alle urne i due deputati al Consiglio degli 
 
 I poteri legislativo, esecutivo e giudiziario sono, quanto al principio, separati.
 
-###### Art. 74[^45] Eleggibilità
+###### Art. 74[^48] Eleggibilità
 
-<sup>1</sup> Sono eleggibili al Gran Consiglio, al Consiglio di Stato, alla carica di giudice, al Consiglio degli Stati o a membro di altre autorità cantonali o comunali gli aventi diritto di voto che hanno compiuto i 18 anni.[^46]
+<sup>1</sup> Sono eleggibili al Gran Consiglio, al Consiglio di Stato, alla carica di giudice, al Consiglio degli Stati o a membro di altre autorità cantonali o comunali gli aventi diritto di voto che hanno compiuto i 18 anni.[^49]
 
-<sup>1a</sup> Per i presidenti dei tribunali e i vicepresidenti a tempo parziale, studi di diritto completi con ottenimento di una licenza o di un diploma di master rilasciati da un’università svizzera sono una condizione di eleggibilità.[^47]
+<sup>1a</sup> Per i presidenti dei tribunali e i vicepresidenti a tempo parziale, studi di diritto completi con ottenimento di una licenza o di un diploma di master rilasciati da un’università svizzera sono una condizione di eleggibilità.[^50]
 
 <sup>2</sup> Per determinate autorità, la legge può prevedere ulteriori condizioni di eleggibilità.
 
@@ -598,21 +606,21 @@ I poteri legislativo, esecutivo e giudiziario sono, quanto al principio, separat
 
 ###### Art. 75 Incompatibilità
 
-<sup>1</sup> I membri del Consiglio di Stato, i membri dei tribunali e i pubblici dipendenti del Cantone designati dalla legge non possono far parte del Gran Consiglio.[^48]
+<sup>1</sup> I membri del Consiglio di Stato, i membri dei tribunali e i pubblici dipendenti del Cantone designati dalla legge non possono far parte del Gran Consiglio.[^51]
 
-<sup>2</sup> I membri del Consiglio di Stato non possono svolgere funzioni giudiziarie. Non possono nemmeno essere membri di un’autorità comunale o delle Camere federali, né essere pubblici dipendenti o insegnanti del Cantone o di un Comune. La legge disciplina i casi di incompatibilità fra la carica in Consiglio di Stato e altre occupazioni accessorie.[^49]
+<sup>2</sup> I membri del Consiglio di Stato non possono svolgere funzioni giudiziarie. Non possono nemmeno essere membri di un’autorità comunale o delle Camere federali, né essere pubblici dipendenti o insegnanti del Cantone o di un Comune. La legge disciplina i casi di incompatibilità fra la carica in Consiglio di Stato e altre occupazioni accessorie.[^52]
 
-<sup>3</sup> I membri del Tribunale amministrativo non possono far parte di un’altra autorità cantonale, né essere pubblici dipendenti del Cantone. Non possono nemmeno essere membri di un’autorità comunale.[^50]
+<sup>3</sup> I membri del Tribunale amministrativo non possono far parte di un’altra autorità cantonale, né essere pubblici dipendenti del Cantone. Non possono nemmeno essere membri di un’autorità comunale.[^53]
 
-<sup>4</sup> I membri delle commissioni amministrative non possono essere pubblici dipendenti del Cantone. La legge può prevedere ulteriori incompatibilità per singole commissioni di ricorso.[^51]
+<sup>4</sup> I membri delle commissioni amministrative non possono essere pubblici dipendenti del Cantone. La legge può prevedere ulteriori incompatibilità per singole commissioni di ricorso.[^54]
 
 <sup>5</sup> La legge determina quali attività sono incompatibili con i compiti di un’autorità giudiziaria o di perseguimento penale.
 
 ###### Art. 76 Esclusione per parentela
 
-<sup>1</sup> Genitori e figli, fratelli e sorelle, coniugi, partner in unione domestica registrata, avi e abbiatici, cognati e cognate, nonché suoceri e suocere e loro generi e nuore non possono far parte della stessa autorità cantonale o comunale.[^52]
+<sup>1</sup> Genitori e figli, fratelli e sorelle, coniugi, partner in unione domestica registrata, avi e abbiatici, cognati e cognate, nonché suoceri e suocere e loro generi e nuore non possono far parte della stessa autorità cantonale o comunale.[^55]
 
-<sup>2</sup> Questa disposizione non si applica al Gran Consiglio e ai parlamenti comunali.[^53]
+<sup>2</sup> Questa disposizione non si applica al Gran Consiglio e ai parlamenti comunali.[^56]
 
 ###### Art. 77 Astensione obbligatoria
 
@@ -620,17 +628,17 @@ I poteri legislativo, esecutivo e giudiziario sono, quanto al principio, separat
 
 <sup>2</sup> Sono salve le disposizioni di legge più severe.
 
-###### Art. 78[^54] Durata del mandato e rielezione
+###### Art. 78[^57] Durata del mandato e rielezione
 
 <sup>1</sup> La durata del mandato dei membri delle autorità e dei pubblici dipendenti cantonali e comunali nominati per il periodo amministrativo è di quattro anni.
 
-<sup>2</sup> Essa [La durata del mandato] comincia a decorrere il 1° luglio, con le eccezioni seguenti: per il Gran Consiglio, comincia a decorrere il giorno della seduta costitutiva; per i membri del Consiglio di Stato, il giorno della Landsgemeinde. La durata del mandato dei deputati al Consiglio degli Stati comincia a decorrere il giorno della seduta costitutiva dopo il rinnovo integrale del Consiglio nazionale.[^55]
+<sup>2</sup> Essa [La durata del mandato] comincia a decorrere il 1° luglio, con le eccezioni seguenti: per il Gran Consiglio, comincia a decorrere il giorno della seduta costitutiva; per i membri del Consiglio di Stato, il giorno della Landsgemeinde. La durata del mandato dei deputati al Consiglio degli Stati comincia a decorrere il giorno della seduta costitutiva dopo il rinnovo integrale del Consiglio nazionale.[^58]
 
 <sup>3</sup> Alla scadenza del mandato, la rielezione è possibile.
 
 <sup>4</sup> Sono salve le disposizioni relative al landamano, al vicelandamano, al presidente e al vicepresidente del Gran Consiglio.
 
-<sup>5</sup> I membri del Consiglio di Stato, i due deputati al Consiglio degli Stati, nonché i presidenti di tribunale e gli altri giudici devono lasciare le loro funzioni per la Landsgemeinde che segue il giorno in cui compiono i 65 anni, rispettivamente alla fine di giugno.[^56]
+<sup>5</sup> I membri del Consiglio di Stato, i due deputati al Consiglio degli Stati, nonché i presidenti di tribunale e gli altri giudici devono lasciare le loro funzioni per la Landsgemeinde che segue il giorno in cui compiono i 65 anni, rispettivamente alla fine di giugno.[^59]
 
 ###### Art. 79 Numero legale
 
@@ -654,7 +662,7 @@ Le autorità informano tempestivamente gli aventi diritto di voto sugli oggetti 
 
 ###### Art. 82 Statuto e compiti del Gran Consiglio
 
-<sup>1</sup> Il Gran Consiglio è il Parlamento del Cantone. Si compone di 60 membri.[^57]
+<sup>1</sup> Il Gran Consiglio è il Parlamento del Cantone. Si compone di 60 membri.[^60]
 
 <sup>2</sup> Il Gran Consiglio è la suprema autorità cantonale di vigilanza sul governo, sull’amministrazione e sui tribunali.
 
@@ -662,7 +670,7 @@ Le autorità informano tempestivamente gli aventi diritto di voto sugli oggetti 
 
 <sup>4</sup> Il Gran Consiglio emana ordinanze, decisioni amministrative e decisioni finanziarie e risolve sulle pianificazioni di base o di obbligatorietà generale.
 
-###### Art. 83[^58] Ufficio del Gran Consiglio
+###### Art. 83[^61] Ufficio del Gran Consiglio
 
 Il Gran Consiglio elegge ogni anno al suo interno il presidente, il vicepresidente e gli altri membri del proprio Ufficio.
 
@@ -680,21 +688,21 @@ Il Gran Consiglio elegge ogni anno al suo interno il presidente, il vicepresiden
 
 <sup>3</sup> Sedute a porte chiuse possono tenersi soltanto se i due terzi dei membri presenti lo decidano a scrutinio segreto.
 
-###### Art. 86 Ordinanze del Gran Consiglio[^59]
+###### Art. 86 Ordinanze del Gran Consiglio[^62]
 
-<sup>1</sup> Il Gran Consiglio disciplina mediante ordinanza la propria organizzazione, le proprie sedute, la procedura di deliberazione, l’elezione e l’organizzazione delle commissioni, nonché i diritti e gli obblighi dei propri membri.[^60]
+<sup>1</sup> Il Gran Consiglio disciplina mediante ordinanza la propria organizzazione, le proprie sedute, la procedura di deliberazione, l’elezione e l’organizzazione delle commissioni, nonché i diritti e gli obblighi dei propri membri.[^63]
 
 <sup>2</sup> Le modifiche costituzionali, le leggi e le ordinanze sono oggetto di duplice lettura.
 
 <sup>3</sup> I membri del Gran Consiglio deliberano e votano senza istruzioni.
 
-###### Art. 86a[^61] Diritto all’informazione
+###### Art. 86a[^64] Diritto all’informazione
 
-<sup>1</sup> Nell’ambito delle sue incombenze parlamentari, ogni membro del Gran Consiglio può esigere dai dipartimenti, dalla cancelleria dello Stato, dagli altri enti incaricati di compiti amministrativi e dai tribunali informazioni concernenti questioni giuridiche o tecniche non sottostanti al segreto d’ufficio.[^62]
+<sup>1</sup> Nell’ambito delle sue incombenze parlamentari, ogni membro del Gran Consiglio può esigere dai dipartimenti, dalla cancelleria dello Stato, dagli altri enti incaricati di compiti amministrativi e dai tribunali informazioni concernenti questioni giuridiche o tecniche non sottostanti al segreto d’ufficio.[^65]
 
-<sup>2</sup> Le commissioni del Gran Consiglio ottengono informazioni e visione degli atti per quanto necessario all’adempimento dei loro compiti. In casi motivati, il Consiglio di Stato può svincolare dal segreto d’ufficio singoli suoi membri, pubblici dipendenti cantonali o insegnanti cantonali. Parimenti, la Commissione amministrativa dei tribunali può, in casi motivati, svincolare dal segreto d’ufficio singoli membri o dipendenti di un tribunale per questioni inerenti all’amministrazione giudiziaria.[^63]
+<sup>2</sup> Le commissioni del Gran Consiglio ottengono informazioni e visione degli atti per quanto necessario all’adempimento dei loro compiti. In casi motivati, il Consiglio di Stato può svincolare dal segreto d’ufficio singoli suoi membri, pubblici dipendenti cantonali o insegnanti cantonali. Parimenti, la Commissione amministrativa dei tribunali può, in casi motivati, svincolare dal segreto d’ufficio singoli membri o dipendenti di un tribunale per questioni inerenti all’amministrazione giudiziaria.[^66]
 
-<sup>3</sup> Se, per far luce su avvenimenti di grande portata, il Gran Consiglio istituisce una commissione d’inchiesta, questa può procurarsi tutte le informazioni necessarie dal Consiglio di Stato, dai tribunali, per le questioni inerenti all’amministrazione giudiziaria, e dalle autorità comunali, per le questioni inerenti alla collaborazione tra Cantone e Comuni. I membri delle autorità e i pubblici dipendenti e insegnanti del Cantone e dei Comuni sono tenuti a informarla anche su accertamenti che sottostanno al segreto d’ufficio. I privati possono essere interpellati conformemente alla legge sulla giurisdizione amministrativa.[^64]
+<sup>3</sup> Se, per far luce su avvenimenti di grande portata, il Gran Consiglio istituisce una commissione d’inchiesta, questa può procurarsi tutte le informazioni necessarie dal Consiglio di Stato, dai tribunali, per le questioni inerenti all’amministrazione giudiziaria, e dalle autorità comunali, per le questioni inerenti alla collaborazione tra Cantone e Comuni. I membri delle autorità e i pubblici dipendenti e insegnanti del Cantone e dei Comuni sono tenuti a informarla anche su accertamenti che sottostanno al segreto d’ufficio. I privati possono essere interpellati conformemente alla legge sulla giurisdizione amministrativa.[^67]
 
 ###### Art. 87 Partecipazione del Consiglio di Stato
 
@@ -702,11 +710,11 @@ I membri del Consiglio di Stato partecipano a titolo consultivo alle sedute del 
 
 ###### Art. 88 Attribuzioni in materia elettorale
 
-<sup>1</sup> Il Gran Consiglio elegge i membri delle autorità e delle commissioni e i pubblici dipendenti cantonali, per quanto la legislazione lo preveda; inoltre, nomina i comandanti dei battaglioni cantonali.[^65]
+<sup>1</sup> Il Gran Consiglio elegge i membri delle autorità e delle commissioni e i pubblici dipendenti cantonali, per quanto la legislazione lo preveda; inoltre, nomina i comandanti dei battaglioni cantonali.[^68]
 
-<sup>2</sup> Il Gran Consiglio è altresì competente per eleggere i procuratori pubblici e i magistrati dei minorenni, nonché il difensore d’ufficio. In seguito, designa il primo procuratore pubblico.[^66]
+<sup>2</sup> Il Gran Consiglio è altresì competente per eleggere i procuratori pubblici e i magistrati dei minorenni, nonché il difensore d’ufficio. In seguito, designa il primo procuratore pubblico.[^69]
 
-###### Art. 89[^67] Attività normativa
+###### Art. 89[^70] Attività normativa
 
 Il Gran Consiglio è competente per:
 
@@ -721,8 +729,8 @@ Il Gran Consiglio è competente per:
 
 Spetta al Gran Consiglio:
 
-- a.[^68] allestire il preventivo, esaminare e approvare il conto annuale e approvare il piano finanziario;
-- b.[^69] decidere tutte le spese uniche di non oltre 1 milione di franchi destinate a un medesimo scopo e liberamente determinabili, nonché tutte le spese ricorrenti di non oltre 200 000 franchi annui destinate a un medesimo scopo e liberamente determinabili;
+- a.[^71] allestire il preventivo, esaminare e approvare il conto annuale e prendere atto del piano integrato dei compiti e delle finanze;
+- b.[^72] decidere tutte le spese uniche di non oltre 1 milione di franchi destinate a un medesimo scopo e liberamente determinabili, nonché tutte le spese ricorrenti di non oltre 200 000 franchi annui destinate a un medesimo scopo e liberamente determinabili;
 - c. acquistare fondi a trattative private, a titolo di investimento o a titolo previdenziale, se il prezzo è di oltre 600 000 franchi, ma non supera i 5 000 000 di franchi;
 - d. decidere l’assunzione e il rinnovo di prestiti a lungo termine.
 
@@ -735,11 +743,11 @@ Incombe al Gran Consiglio:
 - c. esercitare l’alta vigilanza sul Consiglio di Stato, sull’amministrazione cantonale e sui tribunali, in particolare esaminando e approvando il rapporto di gestione;
 - d. decidere in merito ai piani d’importanza fondamentale o di obbligatorietà generale, nonché in merito alle direttive relative alla pianificazione delle costruzioni, delle opere e degli istituti cantonali;
 - e. rilasciare le concessioni, per quanto la legge non disponga altrimenti;
-- f.[^70] stabilire le rimunerazioni e le diarie, nonché le prestazioni delle assicurazioni sociali per i membri delle autorità, per i pubblici dipendenti del Cantone e per gli insegnanti del Cantone e dei Comuni;
+- f.[^73] stabilire le rimunerazioni e le diarie, nonché le prestazioni delle assicurazioni sociali per i membri delle autorità, per i pubblici dipendenti del Cantone e per gli insegnanti del Cantone e dei Comuni;
 - g. pronunciare sui conflitti di competenza tra il Consiglio di Stato e i tribunali;
 - h. esercitare il diritto di grazia nei casi previsti dalla legge;
 - i. ordinare la mobilitazione delle truppe cantonali quando l’ordine pubblico nel Cantone sia turbato o quando incomba un pericolo dall’esterno;
-- k.[^71] ...
+- k.[^74] ...
 
 ###### Art. 92 Partecipazione in ambito federale
 
@@ -747,7 +755,7 @@ Il Gran Consiglio può, in nome del Cantone, partecipare alla vita politica fede
 
 - a. presentando un’iniziativa cantonale;
 - b. chiedendo il referendum insieme con altri Cantoni;
-- c.[^72] ...
+- c.[^75] ...
 
 ###### Art. 93 Delega di attribuzioni
 
@@ -757,7 +765,7 @@ Il Gran Consiglio può delegare le sue attribuzioni al Consiglio di Stato per qu
 
 ### Sottosezione 1: Consiglio di Stato
 
-###### Art. 94[^73] Statuto e compiti del Consiglio di Stato
+###### Art. 94[^76] Statuto e compiti del Consiglio di Stato
 
 <sup>1</sup> Il Consiglio di Stato è l’autorità direttoriale e la suprema autorità esecutiva del Cantone. Si compone di cinque membri che esercitano la loro funzione a titolo di attività principale.
 
@@ -765,7 +773,7 @@ Il Gran Consiglio può delegare le sue attribuzioni al Consiglio di Stato per qu
 
 <sup>3</sup> Il Consiglio di Stato dirige l’amministrazione cantonale, partecipa all’attività normativa cantonale e federale, opera nell’ambito dell’esecuzione delle leggi e della giustizia amministrativa, vigila, conformemente alla legge, sui Comuni e sugli altri enti incaricati di compiti pubblici e provvede affinché sia assicurato il contatto tra le autorità e il pubblico.
 
-###### Art. 95[^74] Sistema collegiale e dipartimentale
+###### Art. 95[^77] Sistema collegiale e dipartimentale
 
 <sup>1</sup> Il Consiglio di Stato prende collegialmente le decisioni importanti e di principio.
 
@@ -781,7 +789,7 @@ Il Gran Consiglio può delegare le sue attribuzioni al Consiglio di Stato per qu
 
 <sup>3</sup> In caso d’impedimento è sostituito dal vicelandamano.
 
-###### Art. 97[^75] Elezione del landamano e del vicelandamano
+###### Art. 97[^78] Elezione del landamano e del vicelandamano
 
 <sup>1</sup> Il landamano e il vicelandamano sono eletti per un biennio dalla Landsgemeinde che li sceglie fra i membri del Consiglio di Stato. Il loro mandato comincia con la Landsgemeinde.
 
@@ -789,7 +797,7 @@ Il Gran Consiglio può delegare le sue attribuzioni al Consiglio di Stato per qu
 
 <sup>3</sup> Alla fine del biennio, il landamano uscente non può essere immediatamente rieletto, né eletto vicelandamano, e il vicelandamano uscente non può essere rieletto, ma può essere eletto landamano.
 
-###### Art. 98[^76] Attribuzioni in materia di nomine
+###### Art. 98[^79] Attribuzioni in materia di nomine
 
 Il Consiglio di Stato nomina i membri delle commissioni e le persone incaricate di compiti pubblici; nomina inoltre i pubblici dipendenti e gli insegnanti del Cantone, eccetto che la legge o un’ordinanza del Gran Consiglio deleghi questa competenza a unità amministrative subordinate al Consiglio di Stato. Sono salve le competenze del Gran Consiglio e delle autorità giudiziarie.
 
@@ -798,7 +806,7 @@ Il Consiglio di Stato nomina i membri delle commissioni e le persone incaricate 
 Il Consiglio di Stato è competente per:
 
 - a. elaborare progetti di atti legislativi e di decisioni a destinazione del Gran Consiglio e della Landsgemeinde, nonché procedere alle consultazioni in merito a tali progetti;
-- b.[^77] emanare ordinanze di esecuzione e ordinanze amministrative, nonché ordinanze per cui la Landsgemeinde o il Gran Consiglio gliene conferisca la facoltà;
+- b.[^80] emanare ordinanze di esecuzione e ordinanze amministrative, nonché ordinanze per cui la Landsgemeinde o il Gran Consiglio gliene conferisca la facoltà;
 - c. concludere, modificare o denunciare trattati intercantonali e altri trattati, per quanto non ne sia competente il Gran Consiglio o la Landsgemeinde;
 - d. emanare ordinanze e prendere decisioni in situazioni di emergenza e in altri casi urgenti, in particolare al fine di assicurare la celere attuazione del diritto federale; queste ordinanze e decisioni devono essere sottoposte quanto prima al Gran Consiglio o alla prossima Landsgemeinde.
 
@@ -806,8 +814,8 @@ Il Consiglio di Stato è competente per:
 
 Spetta al Consiglio di Stato:
 
-- a.[^78] elaborare il progetto di preventivo, tenere il conto annuale e compilare il piano finanziario;
-- b.[^79] decidere tutte le spese uniche di non oltre 200 000 franchi destinate a un medesimo scopo e liberamente determinabili, nonché tutte le spese ricorrenti di non oltre 40 000 franchi annui destinate a un medesimo scopo e liberamente determinabili;
+- a.[^81] elaborare il progetto di preventivo, tenere il conto annuale e compilare il piano finanziario;
+- b.[^82] decidere tutte le spese uniche di non oltre 200 000 franchi destinate a un medesimo scopo e liberamente determinabili, nonché tutte le spese ricorrenti di non oltre 40 000 franchi annui destinate a un medesimo scopo e liberamente determinabili;
 - c. acquistare fondi a trattative private, a titolo d’investimento o previdenziale, se il prezzo non supera i 600 000 franchi;
 - d. gestire il patrimonio del Cantone, in particolare investire i capitali dello Stato e assumere la manutenzione ordinaria degli edifici e impianti cantonali;
 - e. assumere crediti.
@@ -816,10 +824,10 @@ Spetta al Consiglio di Stato:
 
 Incombe al Consiglio di Stato:
 
-- a.[^80] eseguire la Costituzione, le leggi, le ordinanze e i trattati, per quanto non ne siano competenti altri organi;
-- b.[^81] attuare le decisioni, i decreti e le sentenze di altre autorità cantonali, per quanto non ne siano competenti altri organi;
+- a.[^83] eseguire la Costituzione, le leggi, le ordinanze e i trattati, per quanto non ne siano competenti altri organi;
+- b.[^84] attuare le decisioni, i decreti e le sentenze di altre autorità cantonali, per quanto non ne siano competenti altri organi;
 - c. dirigere e sorvegliare i servizi pubblici cantonali;
-- d.[^82] pronunciare sui ricorsi amministrativi, per quanto la legislazione lo preveda;
+- d.[^85] pronunciare sui ricorsi amministrativi, per quanto la legislazione lo preveda;
 - e. curare le relazioni con le autorità della Confederazione, degli altri Cantoni o di altri Stati;
 - f. pronunciarsi sui progetti delle autorità federali, per quanto, nel singolo caso, la competenza non sia conferita al Gran Consiglio;
 - g. proporre ricorsi e azioni a nome del Cantone;
@@ -833,7 +841,7 @@ Incombe al Consiglio di Stato:
 
 <sup>2</sup> La legge determina le linee fondamentali dell’organizzazione dell’amministrazione e disciplina la procedura amministrativa e la procedura di ricorso in materia amministrativa.
 
-###### Art. 103[^83] Organizzazione
+###### Art. 103[^86] Organizzazione
 
 <sup>1</sup> L’amministrazione cantonale si suddivide in dipartimenti. Ogni membro del Consiglio di Stato è a capo di un dipartimento. Il Consiglio di Stato ripartisce i dipartimenti fra i suoi membri e regola le supplenze.
 
@@ -843,27 +851,27 @@ Incombe al Consiglio di Stato:
 
 <sup>4</sup> La legge può delegare compiti amministrativi a organizzazioni o a persone di diritto pubblico o di diritto privato. Vanno però assicurate la tutela giurisdizionale e la vigilanza da parte del Cantone.
 
-###### Art. 104[^84] Commissioni
+###### Art. 104[^87] Commissioni
 
 <sup>1</sup> La legge, un’ordinanza o una decisione del Consiglio di Stato può istituire commissioni incaricate di prestare consulenza al Consiglio di Stato o ai dipartimenti nella preparazione degli atti normativi, nelle loro attività di pianificazione o in merito a questioni speciali.
 
 <sup>2</sup> Soltanto la legge o un’ordinanza del Gran Consiglio può delegare a una commissione competenze decisionali o di vigilanza.
 
-###### Art. 105[^85] Ordinamento della funzione pubblica
+###### Art. 105[^88] Ordinamento della funzione pubblica
 
 <sup>1</sup> La legge disciplina i diritti e gli obblighi dei membri delle autorità, dei pubblici dipendenti del Cantone e degli insegnanti del Cantone e dei Comuni.
 
 <sup>2</sup> Essa stabilisce in particolare le condizioni di nomina e le incompatibilità concernenti i pubblici dipendenti cantonali e gli insegnanti.
 
-## Sezione 3: Amministrazione della giustizia[^86]
+## Sezione 3: Amministrazione della giustizia[^89]
 
-### Sottosezione 1: Tribunali[^87]
+### Sottosezione 1: Tribunali[^90]
 
-###### Art. 106[^88]
+###### Art. 106[^91]
 
-###### Art. 107[^89]
+###### Art. 107[^92]
 
-###### Art. 107a[^90] Indipendenza del potere giudiziario
+###### Art. 107a[^93] Indipendenza del potere giudiziario
 
 <sup>1</sup> I tribunali sono indipendenti e sottostanno soltanto al diritto e alla legge.
 
@@ -873,41 +881,41 @@ Incombe al Consiglio di Stato:
 
 ###### Art. 108 Tribunale cantonale
 
-<sup>1</sup> Il Tribunale cantonale pronuncia in materia civile, penale e minorile come giurisdizione di primo grado.[^91]
+<sup>1</sup> Il Tribunale cantonale pronuncia in materia civile, penale e minorile come giurisdizione di primo grado.[^94]
 
-<sup>2</sup> È composto di due presidenti e di un numero di membri stabilito dalla legge.[^92]
+<sup>2</sup> È composto di due presidenti e di un numero di membri stabilito dalla legge.[^95]
 
-<sup>3</sup> ...[^93]
+<sup>3</sup> ...[^96]
 
-###### Art. 109[^94]
+###### Art. 109[^97]
 
-###### Art. 110[^95] Tribunale superiore
+###### Art. 110[^98] Tribunale superiore
 
 <sup>1</sup> Il Tribunale superiore pronuncia come giurisdizione cantonale di ultimo o unico grado in materia civile, penale e minorile.
 
-<sup>2</sup> È composto del presidente e di un numero di membri stabilito dalla legge.[^96]
+<sup>2</sup> È composto del presidente e di un numero di membri stabilito dalla legge.[^99]
 
-<sup>3</sup> *...*[^97]
+<sup>3</sup> *...*[^100]
 
-<sup>3a</sup> Il Tribunale superiore esercita la vigilanza sulla gestione del Tribunale cantonale.[^98]
+<sup>3a</sup> Il Tribunale superiore esercita la vigilanza sulla gestione del Tribunale cantonale.[^101]
 
-###### Art. 111[^99] Tribunale amministrativo
+###### Art. 111[^102] Tribunale amministrativo
 
-<sup>1</sup> Il Tribunale amministrativo pronuncia, come giurisdizione di primo grado o di ricorso, sulle controversie amministrative e su altre controversie di diritto pubblico.[^100]
+<sup>1</sup> Il Tribunale amministrativo pronuncia, come giurisdizione di primo grado o di ricorso, sulle controversie amministrative e su altre controversie di diritto pubblico.[^103]
 
-<sup>1a</sup> È composto del presidente e di un numero di membri stabilito dalla legge.[^101]
+<sup>1a</sup> È composto del presidente e di un numero di membri stabilito dalla legge.[^104]
 
-<sup>2</sup> ... [^102]
+<sup>2</sup> ... [^105]
 
-<sup>2a</sup> Esercita la vigilanza sulla gestione delle commissioni indipendenti.[^103]
+<sup>2a</sup> Esercita la vigilanza sulla gestione delle commissioni indipendenti.[^106]
 
-###### Art. 112[^104] Organizzazione[^105]
+###### Art. 112[^107] Organizzazione[^108]
 
 <sup>1</sup> La legge disciplina l’organizzazione e le competenze dei tribunali, nonché la procedura in sede di giudizio.
 
-<sup>2</sup> a <sup>4</sup> ...[^106]
+<sup>2</sup> a <sup>4</sup> ...[^109]
 
-### Sottosezione 2:[^107] Autorità di perseguimento penale[^108]
+### Sottosezione 2:[^110] Autorità di perseguimento penale
 
 ###### Art. 113
 
@@ -935,7 +943,7 @@ Incombe al Consiglio di Stato:
 
 <sup>1</sup> Per eseguire determinati compiti, i Comuni possono istituire consorzi con altri Comuni del Cantone o di altri Cantoni.
 
-<sup>2</sup> La convenzione istitutiva del consorzio, lo statuto consortile e le loro modifiche richiedono il consenso dei Comuni coinvolti e l’approvazione del Consiglio di Stato. Per i consorzi intercantonali, il Consiglio di Stato può concedere l’approvazione anche quando sono previste modifiche della convenzione istitutiva e dello statuto consortile decise a maggioranza di voti.[^109]
+<sup>2</sup> La convenzione istitutiva del consorzio, lo statuto consortile e le loro modifiche richiedono il consenso dei Comuni coinvolti e l’approvazione del Consiglio di Stato. Per i consorzi intercantonali, il Consiglio di Stato può concedere l’approvazione anche quando sono previste modifiche della convenzione istitutiva e dello statuto consortile decise a maggioranza di voti.[^111]
 
 <sup>3</sup> Per importanti motivi, il Consiglio di Stato può istituire consorzi e determinare il contenuto delle relative convenzioni istitutive e degli statuti consortili od obbligare i Comuni ad aderire a un consorzio. Entro 30 giorni, i Comuni coinvolti possono impugnare dinanzi al Gran Consiglio la decisione del Consiglio di Stato.
 
@@ -947,9 +955,9 @@ Incombe al Consiglio di Stato:
 
 <sup>2</sup> I Comuni e i consorzi collaborano con altri Comuni o consorzi nell’adempimento di tutti i compiti d’interesse comune.
 
-<sup>3</sup> ...[^110]
+<sup>3</sup> ...[^112]
 
-###### Art. 118[^111] Modifiche nell’effettivo e modifiche di confini
+###### Art. 118[^113] Modifiche nell’effettivo e modifiche di confini
 
 <sup>1</sup> Le modifiche relative all’effettivo dei Comuni richiedono il consenso degli aventi diritto di voto dei Comuni coinvolti e l’approvazione della Landsgemeinde.
 
@@ -957,9 +965,9 @@ Incombe al Consiglio di Stato:
 
 ###### Art. 119 Autonomia comunale
 
-<sup>1</sup> I Comuni si occupano di tutti gli affari locali che non siano di esclusiva competenza né della Confederazione, né del Cantone.[^112]
+<sup>1</sup> I Comuni si occupano di tutti gli affari locali che non siano di esclusiva competenza né della Confederazione, né del Cantone.[^114]
 
-<sup>2</sup> Per quanto la presente Costituzione e la legge non dispongano altrimenti, essi determinano da sé la propria organizzazione in un regolamento comunale, eleggono le proprie autorità, nominano i pubblici dipendenti e gli insegnanti comunali ed eseguono i propri compiti come meglio ritengono.[^113]
+<sup>2</sup> Per quanto la presente Costituzione e la legge non dispongano altrimenti, essi determinano da sé la propria organizzazione in un regolamento comunale, eleggono le proprie autorità, nominano i pubblici dipendenti e gli insegnanti comunali ed eseguono i propri compiti come meglio ritengono.[^115]
 
 ###### Art. 120 Vigilanza
 
@@ -973,25 +981,25 @@ Incombe al Consiglio di Stato:
 
 ###### Art. 121 Tutela giurisdizionale
 
-<sup>1</sup> Chiunque abbia un interesse personale degno di protezione può, nei termini legali, impugnare con ricorso al Consiglio di Stato o a un dipartimento le decisioni di ultima istanza, i decreti e gli atti normativi degli organi dei Comuni e dei consorzi. Ambo le parti possono impugnare la decisione del Consiglio di Stato o del dipartimento dinanzi al Tribunale amministrativo, conformemente alla legge.[^114]
+<sup>1</sup> Chiunque abbia un interesse personale degno di protezione può, nei termini legali, impugnare con ricorso al Consiglio di Stato o a un dipartimento le decisioni di ultima istanza, i decreti e gli atti normativi degli organi dei Comuni e dei consorzi. Ambo le parti possono impugnare la decisione del Consiglio di Stato o del dipartimento dinanzi al Tribunale amministrativo, conformemente alla legge.[^116]
 
 <sup>2</sup> In materia di elezioni e di votazioni, ogni avente diritto di voto ha diritto di ricorso, fatte salve le eccezioni previste dalla legge.
 
-## Sezione 2: Forme di Comuni[^115]
+## Sezione 2: Forme di Comuni[^117]
 
-###### Art. 122[^116] Comune unitario
+###### Art. 122[^118] Comune unitario
 
-<sup>1</sup> Il Comune assume tutti i compiti pubblici che non sono di esclusiva competenza né della Confederazione né dei Cantoni (Comuni unitari).[^117]
+<sup>1</sup> Il Comune assume tutti i compiti pubblici che non sono di esclusiva competenza né della Confederazione né dei Cantoni (Comuni unitari).[^119]
 
 <sup>2</sup> Ogni Comune comprende le persone residenti sul suo territorio.
 
 <sup>3</sup> Eccetto che la legge disponga altrimenti, il Comune si occupa segnatamente anche di tutti gli affari scolastici.
 
-###### Art. 123 a 125[^118]
+###### Art. 123 a 125[^120]
 
-###### Art. 126[^119]
+###### Art. 126[^121]
 
-###### Art. 126a[^120]
+###### Art. 126a[^122]
 
 ###### Art. 127 Parrocchia
 
@@ -1001,7 +1009,7 @@ Incombe al Consiglio di Stato:
 
 <sup>3</sup> L’organizzazione e l’amministrazione della parrocchia devono essere conformi ai principi della presente Costituzione e della legislazione sui Comuni.
 
-<sup>4</sup> Per le organizzazioni comunali di altre comunità religiose riconosciute quali enti di diritto pubblico valgono per analogia le disposizioni sulle parrocchie.[^121]
+<sup>4</sup> Per le organizzazioni comunali di altre comunità religiose riconosciute quali enti di diritto pubblico valgono per analogia le disposizioni sulle parrocchie.[^123]
 
 ## Sezione 3: Organizzazione dei Comuni
 
@@ -1012,32 +1020,32 @@ Incombe al Consiglio di Stato:
 Gli organi che ogni Comune deve necessariamente avere sono:
 
 - a. il corpo elettorale, composto degli aventi diritto di voto;
-- b.[^122] l’Esecutivo;
-- c.[^123] la Commissione della gestione o, nella parrocchia, un organo di revisione dei conti.
+- b.[^124] l’Esecutivo;
+- c.[^125] la Commissione della gestione o, nella parrocchia, un organo di revisione dei conti.
 
-<sup>2</sup> Nel Comune, l’Esecutivo è il Municipio; nella parrocchia, il Consiglio parrocchiale.[^124]
+<sup>2</sup> Nel Comune, l’Esecutivo è il Municipio; nella parrocchia, il Consiglio parrocchiale.[^126]
 
-<sup>3</sup> I Comuni possono istituire un Parlamento comunale. Il Parlamento comunale è composto di almeno 20 membri e si costituisce da sé nei limiti della legge e del regolamento comunale.[^125]
+<sup>3</sup> I Comuni possono istituire un Parlamento comunale. Il Parlamento comunale è composto di almeno 20 membri e si costituisce da sé nei limiti della legge e del regolamento comunale.[^127]
 
 ###### Art. 129 Diritto di proposta
 
-<sup>1</sup> Ogni avente diritto di voto ha il diritto di presentare in ogni tempo all’Esecutivo comunale, a destinazione del corpo elettorale, proposte relative a oggetti di competenza di quest’ultimo.[^126]
+<sup>1</sup> Ogni avente diritto di voto ha il diritto di presentare in ogni tempo all’Esecutivo comunale, a destinazione del corpo elettorale, proposte relative a oggetti di competenza di quest’ultimo.[^128]
 
 <sup>2</sup> La legge disciplina l’ammissibilità, la forma e il modo di trattazione delle proposte.
 
 ###### Art. 130 Assemblea comunale, elezioni e votazioni alle urne
 
-<sup>1</sup> Gli aventi diritto di voto esercitano di norma il loro diritto di voto nell’Assemblea comunale; l’Assemblea comunale si riunisce secondo i bisogni, ma almeno una volta all’anno.[^127]
+<sup>1</sup> Gli aventi diritto di voto esercitano di norma il loro diritto di voto nell’Assemblea comunale; l’Assemblea comunale si riunisce secondo i bisogni, ma almeno una volta all’anno.[^129]
 
-<sup>2</sup> Un’Assemblea comunale straordinaria si svolge allorché l’Esecutivo comunale lo decida, allorché il numero di aventi diritto di voto stabilito dalla legge lo chieda indicando gli affari da trattare o allorché il Consiglio di Stato lo ordini.[^128]
+<sup>2</sup> Un’Assemblea comunale straordinaria si svolge allorché l’Esecutivo comunale lo decida, allorché il numero di aventi diritto di voto stabilito dalla legge lo chieda indicando gli affari da trattare o allorché il Consiglio di Stato lo ordini.[^130]
 
 <sup>3</sup> La legge o il regolamento comunale può, per determinati affari, prevedere l’elezione o la votazione alle urne. L’Assemblea comunale può eccezionalmente decidere che un’elezione o una votazione alle urne avvenga anche in altri casi.
 
-<sup>4</sup> I membri del Parlamento comunale sono eletti alle urne, secondo il sistema proporzionale; la legge stabilisce i circondari elettorali. [^129]
+<sup>4</sup> I membri del Parlamento comunale sono eletti alle urne, secondo il sistema proporzionale; la legge stabilisce i circondari elettorali. [^131]
 
-<sup>5</sup> Il sindaco e i membri del Municipio sono eletti alle urne, secondo il sistema maggioritario.[^130]
+<sup>5</sup> Il sindaco e i membri del Municipio sono eletti alle urne, secondo il sistema maggioritario.[^132]
 
-<sup>6</sup> La legge stabilisce le competenze e le procedure elettorali per le altre elezioni.[^131]
+<sup>6</sup> La legge stabilisce le competenze e le procedure elettorali per le altre elezioni.[^133]
 
 ###### Art. 131 Attribuzioni del corpo elettorale
 
@@ -1045,13 +1053,13 @@ Gli organi che ogni Comune deve necessariamente avere sono:
 
 Il corpo elettorale è in particolare competente per:
 
-- a.[^132] eleggere il presidente e i membri dell’Esecutivo comunale;
-- b.[^133] eleggere il presidente e i membri della Commissione della gestione o l’organo di revisione dei conti;
-- c.[^134] eleggere i membri delle altre autorità comunali e delle commissioni, nonché i pubblici dipendenti, eccetto che questa competenza sia delegata all’Esecutivo comunale;
+- a.[^134] eleggere il presidente e i membri dell’Esecutivo comunale;
+- b.[^135] eleggere il presidente e i membri della Commissione della gestione o l’organo di revisione dei conti;
+- c.[^136] eleggere i membri delle altre autorità comunali e delle commissioni, nonché i pubblici dipendenti, eccetto che questa competenza sia delegata all’Esecutivo comunale;
 - d. emanare il regolamento comunale;
 - e. emanare le altre prescrizioni comunali, eccetto che questa competenza sia, per determinati affari, delegata all’Esecutivo comunale;
-- f.[^135] allestire il preventivo;
-- g.[^136] approvare i conti del Comune e i relativi rapporti della Commissione della gestione o dell’organo di revisione dei conti;
+- f.[^137] allestire il preventivo;
+- g.[^138] approvare i conti del Comune e i relativi rapporti della Commissione della gestione o dell’organo di revisione dei conti;
 - h. decidere in materia di spese, nonché di acquisto, alienazione e aggravio di fondi, eccetto che il regolamento comunale conferisca questa competenza all’Esecutivo comunale;
 - i. stabilire l’aliquota dell’imposta comunale nei limiti fissati dalla legislazione fiscale cantonale;
 - k. decidere sull’aggregazione o sullo scioglimento del Comune e sulle modifiche di confini;
@@ -1065,13 +1073,13 @@ Nei Comuni in cui vi è un Parlamento comunale, il corpo elettorale è obbligato
 - a. eleggere i membri del Parlamento comunale;
 - b. eleggere il presidente e i membri dell’Esecutivo comunale;
 - c. emanare il regolamento comunale;
-- d. prendere le decisioni di cui al capoverso 1 lettera h, nei limiti fissati dal regolamento comunale, e le decisioni di cui al capoverso 1 lettere i, k e l.[^137]
+- d. prendere le decisioni di cui al capoverso 1 lettera h, nei limiti fissati dal regolamento comunale, e le decisioni di cui al capoverso 1 lettere i, k e l.[^139]
 
-###### Art. 132[^138] Decisioni urgenti
+###### Art. 132[^140] Decisioni urgenti
 
 In casi urgenti, una decisione comunale di per sé di competenza del corpo elettorale può essere eccezionalmente presa dall’Esecutivo comunale, all’unanimità, o dal Parlamento comunale, a maggioranza assoluta, sempre che sia oggetto di un avviso pubblico e gli aventi diritto di voto, nel numero stabilito dalla legge, non chiedano poi, entro il termine impartito, che la decisione sia sottoposta come proposta alla prossima Assemblea comunale o alla prossima votazione alle urne.
 
-###### Art. 133[^139] Referendum facoltativo
+###### Art. 133[^141] Referendum facoltativo
 
 <sup>1</sup>
 
@@ -1089,7 +1097,7 @@ I Comuni in cui vi è un’Assemblea comunale possono prevedere nel regolamento 
 
 ###### Art. 134
 
-<sup>1</sup> L’istituzione di nuove corporazioni e le modifiche nell’effettivo delle medesime richiedono l’approvazione del Consiglio di Stato o di un dipartimento*.*[^140]
+<sup>1</sup> L’istituzione di nuove corporazioni e le modifiche nell’effettivo delle medesime richiedono l’approvazione del Consiglio di Stato o di un dipartimento*.*[^142]
 
 <sup>2</sup> Le corporazioni possono amministrare e utilizzare autonomamente il loro patrimonio, per quanto la legge non disponga altrimenti.
 
@@ -1187,7 +1195,7 @@ La presente Costituzione entra in vigore accettata che sia dalla Landsgemeinde.
 
 <sup>2</sup> Entro quattro anni dall’entrata in vigore della presente Costituzione, la legge o una convenzione intercomunale deve determinare quali Comuni o consorzi riprendono i compiti dei Comuni elettorali e quali autorità e servizi amministrativi sono previsti a tal fine.
 
-<sup>3</sup> ...[^141]
+<sup>3</sup> ...[^143]
 
 ###### Art. 146 Nuove normative necessarie
 
@@ -1195,7 +1203,7 @@ La presente Costituzione entra in vigore accettata che sia dalla Landsgemeinde.
 
 <sup>2</sup> Entro un anno dall’entrata in vigore della presente Costituzione, il Consiglio di Stato sottopone al Gran Consiglio un compendio delle nuove normative necessarie.
 
-# Disposizioni finali e transitorie della modifica del 7 maggio 2006[^142]
+# Disposizioni finali e transitorie della modifica del 7 maggio 2006[^144]
 
 ###### Art. 147 Entrata in vigore della modifica del 7 maggio 2006
 
@@ -1207,11 +1215,9 @@ La presente Costituzione entra in vigore accettata che sia dalla Landsgemeinde.
 
 <sup>1</sup> A partire dal 1° gennaio 2011, nel Cantone vi saranno unicamente i tre Comuni seguenti, sotto forma di Comuni unitari (riunione del Comune politico, del Comune scolastico e del Patriziato [“*Tagwen*”]):
 
-Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels e Mollis;
-
-Netstal, Riedern, Glarona e Ennenda;
-
-Mitlödi, Sool, Schwändi, Schwanden, Haslen<sup>[^143]</sup>, Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Matt, Engi e Elm.
+- Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels e Mollis;
+- Netstal, Riedern, Glarona e Ennenda;
+- Mitlödi, Sool, Schwändi, Schwanden, Haslen<sup>[^145]</sup>, Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Matt, Engi e Elm.
 
 <sup>2</sup> Rimangono salve altre aggregazioni volontarie.
 
@@ -1245,7 +1251,7 @@ Con l’entrata in vigore dell’articolo 29 capoverso 1, nel tenore del 7 maggi
 
 <sup>3</sup> La presente disposizione entra in vigore accettata che sia dalla Landsgemeinde.
 
-###### Art. 154[^144] Competenze dei nuovi Esecutivi comunali
+###### Art. 154[^146] Competenze dei nuovi Esecutivi comunali
 
 La legge può prevedere che gli Esecutivi dei tre nuovi Comuni costituiti il 1<sup>°</sup> gennaio 2011, eletti prima della fine del periodo amministrativo 2006/2010, entrino in funzione già il 1<sup>°</sup> luglio 2010, con tutti i diritti e doveri, compiti e competenze degli Esecutivi uscenti il 30 giugno 2010 dei Comuni politici, dei Patriziati (“*Tagwen*”) e dei Comuni scolastici.
 
@@ -1257,7 +1263,7 @@ La legge può prevedere che gli Esecutivi dei tre nuovi Comuni costituiti il 1<s
 
 <sup>3</sup> La presente disposizione entra in vigore accettata che sia dalla Landsgemeinde.
 
-# Disposizione transitoria relativa alla modifica del 2 maggio 2010[^145]
+# Disposizione transitoria relativa alla modifica del 2 maggio 2010[^147]
 
 Il procuratore pubblico, i due giudici istruttori e il magistrato dei minorenni attuali restano in carica fino al 31 dicembre 2010.
 
@@ -1309,6 +1315,8 @@ Aggregazioni
   - [tab] – sulle modifiche di confini 131
   - [tab] – sullo scioglimento del Comune 131
 - [tab] – di Comuni 148
+
+Ambiente 22, 46
 
 Amministrazione
 
@@ -1417,6 +1425,7 @@ Cantone
   - [tab] – culturale 40
   - [tab] – scientifica 40
 - [tab] – cure agli ammalati 32
+- [tab] – cure sanitarie ambulatoriali e stazionarie 33
 - [tab] – diritto
   - [tab] – di regalìa 4
   - [tab] – del lavoro 28
@@ -1469,6 +1478,7 @@ Cantone
   - [tab] – azioni a nome del 101
   - [tab] – ricorsi a nome del 101
 - [tab] – protezione
+  - [tab] – del clima 22*a*
   - [tab] – dell’ambiente 22
   - [tab] – della famiglia 34
 - [tab] – responsabilità del cantone per danni causati illecitamente da persone agenti per questo 18
@@ -1524,6 +1534,8 @@ Cittadinanza 20 ss
   - – del Comune 20
   - – della Confederazione 20
 
+Clima 22*a*
+
 Commissione (i)
 
 - [tab] – cantonali 104
@@ -1567,6 +1579,7 @@ Compiti
 - [tab] – istituzione di consorzi 116
 - [tab] – legislazione sui Comuni 145
 - [tab] – nomina di persone incaricate di compiti pubblici 98
+- [tab] – piano integrato dei 90
 - [tab] – prestazioni
   - [tab] – cantonali per l’adempimento di 55
   - [tab] – comunali per l’adempimento di 55
@@ -1582,7 +1595,6 @@ Comune (i) 115 ss
 - [tab] – approvvigionamento energetico 46
 - [tab] – assicurazione sociale 27
 - [tab] – assistenza
-  - [tab] – a persone anziane 33
   - [tab] – ai disoccupati 28
   - [tab] – sociale 29
 - [tab] – autonomia del 105, 119
@@ -1615,7 +1627,6 @@ Comune (i) 115 ss
 - [tab] – gestione finanziaria 52
 - [tab] – incombenze del Gran Consiglio 91
 - [tab] – incompatibilità 75
-- [tab] – istituti di degenza 33
 - [tab] – legislazione sui 145
 - [tab] – modifiche
   - [tab] – di confini dei 118
@@ -1642,6 +1653,7 @@ Comune (i) 115 ss
   - [tab] – economica 42
 - [tab] – proposte per la Landsgemeinde 58
 - [tab] – protezione
+  - [tab] – del clima 22*a*
   - [tab] – dell’ambiente 22
   - [tab] – della famiglia 34
 - [tab] – regolamento 119, 130
@@ -1775,7 +1787,6 @@ Consuntivo 53
 
 Conto annuale
 
-- [tab] – per conoscenza alla Landsgemeinde 62
 - [tab] – attribuzioni in materia finanziaria
   - [tab] – Consiglio di Stato 100
   - [tab] – Gran Consiglio 90
@@ -1897,6 +1908,7 @@ Diritto (i)
 - [tab] – principi dell’attività dello Stato 17
 - [tab] – promozione della costruzione di abitazioni 31
 - [tab] – provvedimenti a tutela
+  - [tab] – del clima 22*a*
   - [tab] – del suo ambiente 22
   - [tab] – dell’essere umano 22
 - [tab] – responsabilità
@@ -2286,7 +2298,6 @@ Progetti
 Preventivo
 
 - [tab] – e consuntivo 53
-- [tab] – per conoscenza della Landsgemeinde 62
 - [tab] – attribuzioni in materia finanziaria
   - [tab] – Consiglio di Stato 100
   - [tab] – corpo elettorale 131
@@ -2306,6 +2317,12 @@ Proporzionale
 Proprietà
 
 - [tab] – garanzia della 14
+
+Protezione
+
+– del clima 22*a*
+
+– dell’ambiente 22
 
 Pubblicità
 
@@ -2378,7 +2395,7 @@ Sede
 - [tab] – aiuto sociale dello 26
 - [tab] – autonomia delle Chiese 136
 - [tab] – Chiese 135
-- [tab] – conto di 62
+- [tab] – conto di 90
 - [tab] – diritti fondamentali su cui poggia lo 2 ss
 - [tab] – diritto dello 127
 - [tab] – investimento dei capitali dello 100
@@ -2397,7 +2414,6 @@ Territorio
 - [tab] – ospedali 33
 - [tab] – parrocchia 127
 - [tab] – pianificazione del 23
-- [tab] – ricoveri 33
 
 Tribunale (i) 107 ss
 
@@ -2434,7 +2450,6 @@ Vigilanza
   - [tab] – nel settore scolastico 37
   - [tab] – sugli ospedali 33
   - [tab] – sui
-  - – ricoveri 33
   - – tribunali 82
   - [tab] – sul
   - – Governo 82
@@ -2462,148 +2477,150 @@ Votazioni
 - [tab] – doveri civici 21
 - [tab] – tutela giurisdizionale 121
 
-[^1]: Dal testo originale tedesco.
-[^2]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^3]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^4]: Abrogati dalla Landsgemeinde del 4 mag. 2014, con effetto dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^5]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^6]: Abrogato nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^7]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^8]: Accettato nella Landsgemeinde del 7 mag. 1995, in vigore dal 1° gen. 1996. Garanzia dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 3, I 1101).
-[^9]: Accettato nella Landsgemeinde del 7 mag. 1995, in vigore dal 1° gen. 1996. Garanzia dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 3, I 1101).
-[^10]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^11]: Abrogato dalla Landsgemeinde del 4 mag. 2014, con effetto dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^12]: Accettato nella Landsgemeinde del 3 mag. 2009, in vigore dal 3 mag. 2009. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 1 1905).
-[^13]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^14]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^15]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^16]: Accettata nella Landsgemeinde del 3 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 1 1905).
-[^17]: Accettato nella Landsgemeinde del 3 mag. 2009, in vigore dal 1° ago. 2011. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 1 1905).
-[^18]: Accettato nella Landsgemeinde del 3 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 1 1905).
-[^19]: Accettata nella Landsgemeinde del 5 mag. 2019, in vigore dal 1° gen. 2020. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 2, 2020 4567).
-[^20]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^21]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^22]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^23]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^24]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^25]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^26]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011.Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^27]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^28]: Accettata nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^29]: Accettata nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^30]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^31]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^32]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^33]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^34]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^35]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^3]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^4]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^5]: Abrogati dalla Landsgemeinde del 4 mag. 2014, con effetto dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^6]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^7]: Abrogato nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^8]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^9]: Accettato nella Landsgemeinde del 1° mag. 2022, in vigore dal 1° lug. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 2; 2022 2963).
+[^10]: Accettato nella Landsgemeinde del 1° mag. 2022, in vigore dal 1° lug. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 2; 2022 2963).
+[^11]: Accettato nella Landsgemeinde del 7 mag. 1995, in vigore dal 1° gen. 1996. Garanzia dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 3, I 1101).
+[^12]: Accettato nella Landsgemeinde del 7 mag. 1995, in vigore dal 1° gen. 1996. Garanzia dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 3, I 1101).
+[^13]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^14]: Abrogato dalla Landsgemeinde del 4 mag. 2014, con effetto dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^15]: Accettato nella Landsgemeinde del 3 mag. 2009, in vigore dal 3 mag. 2009. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 1 1905).
+[^16]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° gen. 2023. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^17]: Abrogato nella Landsgemeinde del 5 set. 2021, con effetto dal 1° gen. 2023. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^18]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
+[^19]: Accettata nella Landsgemeinde del 3 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 1 1905).
+[^20]: Accettato nella Landsgemeinde del 3 mag. 2009, in vigore dal 1° ago. 2011. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 1 1905).
+[^21]: Accettato nella Landsgemeinde del 3 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 1 1905).
+[^22]: Accettata nella Landsgemeinde del 5 mag. 2019, in vigore dal 1° gen. 2020. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 2, 2020 4567).
+[^23]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^24]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^25]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^26]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^27]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^28]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^29]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011.Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^30]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
+[^31]: Accettata nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
+[^32]: Accettata nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
+[^33]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^34]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
+[^35]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
 [^36]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
 [^37]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^38]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^39]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^40]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^41]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^42]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^43]: Abrogata nella Landsgemeinde del 2 mag. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^44]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^45]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^46]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^47]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^48]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^49]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^50]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^51]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^52]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^53]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^38]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^39]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^40]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^41]: Abrogato nella Landsgemeinde del 1° mag. 2022, con effetto dal 1° lug. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 2; 2022 2963).
+[^42]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^43]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^44]: Abrogato nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^45]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^46]: Abrogata nella Landsgemeinde del 2 mag. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^47]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^48]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^49]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 6 mag. 2007. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
+[^50]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^51]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^52]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^53]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
 [^54]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^55]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^56]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^57]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2010. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 1, 2012 7501).
-[^58]: Accettato nella Landsgemeinde del 1° mag. 2005, in vigore dal 1° mag. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 1 2609).
-[^59]: Accettato nella Landsgemeinde del 1° mag. 2005, in vigore dal 1° mag. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 1 2609).
-[^60]: Accettato nella Landsgemeinde del 1° mag. 2005, in vigore dal 1° mag. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 1 2609).
-[^61]: Accettato nella Landsgemeinde del 1° mag. 1994, in vigore dal 1° lug. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 1, I 804).
-[^62]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^63]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^64]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^65]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^66]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^55]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^56]: Accettata nella Landsgemeinde del 7 mag. 2017, in vigore dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^57]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^58]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^59]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^60]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2010. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 1, 2012 7501).
+[^61]: Accettato nella Landsgemeinde del 1° mag. 2005, in vigore dal 1° mag. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 1 2609).
+[^62]: Accettato nella Landsgemeinde del 1° mag. 2005, in vigore dal 1° mag. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 1 2609).
+[^63]: Accettato nella Landsgemeinde del 1° mag. 2005, in vigore dal 1° mag. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 1 2609).
+[^64]: Accettato nella Landsgemeinde del 1° mag. 1994, in vigore dal 1° lug. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 1, I 804).
+[^65]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^66]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
 [^67]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^68]: Accettata nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^69]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^70]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^71]: Abrogata nella Landsgemeinde del 2 mag. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^72]: Abrogata nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
-[^73]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^74]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^75]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^76]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^77]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^78]: Accettata nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^79]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^80]: Accettata nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^81]: Accettata nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^82]: Accettata nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^83]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^84]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^85]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^86]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^87]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^88]: Abrogato dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^89]: Abrogato nella Landsgemeinde del 2 mag. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^90]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^91]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^92]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^93]: Abrogato dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^94]: Abrogato nella Landsgemeinde del 2 mag. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^95]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^96]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^97]: Abrogato dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^98]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^99]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^100]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^68]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^69]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^70]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^71]: Accettata nella Landsgemeinde del 1° mag. 2022, in vigore dal 1° lug. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 2; 2022 2963).
+[^72]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^73]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^74]: Abrogata nella Landsgemeinde del 2 mag. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^75]: Abrogata nella Landsgemeinde del 7 mag. 2017, con effetto dal 1° gen. 2018. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 1 cpv. 1, 2020 4567).
+[^76]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^77]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^78]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^79]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^80]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^81]: Accettata nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^82]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^83]: Accettata nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^84]: Accettata nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^85]: Accettata nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^86]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^87]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^88]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^89]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^90]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^91]: Abrogato dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^92]: Abrogato nella Landsgemeinde del 2 mag. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^93]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^94]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^95]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^96]: Abrogato dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^97]: Abrogato nella Landsgemeinde del 2 mag. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^98]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^99]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^100]: Abrogato dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
 [^101]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^102]: Abrogato dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^102]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
 [^103]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^104]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^105]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^106]: Abrogati dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^107]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^104]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^105]: Abrogato dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^106]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^107]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
 [^108]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
-[^109]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
-[^110]: Abrogato nella Landsgemeinde del 6 mag. 2007, con effetto dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
-[^111]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^112]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^113]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^114]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^115]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^116]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^117]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^118]: Abrogati nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^119]: Abrogato nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° gen. 2008. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^120]: Accettato nella Landsgemeinde del 4 mag. 2003. Garanzia dell’AF del 10 mar. 2004 (FF 2004 1203 art. 1 n. 2, 2003 7009). Abrogato nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^121]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^122]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^123]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^124]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^125]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 4 mag. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^126]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^127]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^109]: Abrogati dalla Landsgemeinde del 5 set. 2021, con effetto dal 1° lug. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^110]: Accettato nella Landsgemeinde del 5 set. 2021, in vigore dal 1° lug. 2022. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 2, 1203).
+[^111]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^112]: Abrogato nella Landsgemeinde del 6 mag. 2007, con effetto dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 2 1187).
+[^113]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^114]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^115]: Accettato nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^116]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2010. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^117]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^118]: Accettato nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^119]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^120]: Abrogati nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^121]: Abrogato nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° gen. 2008. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^122]: Accettato nella Landsgemeinde del 4 mag. 2003. Garanzia dell’AF del 10 mar. 2004 (FF 2004 1203 art. 1 n. 2, 2003 7009). Abrogato nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° gen. 2011. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^123]: Accettato nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^124]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^125]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^126]: Accettato nella Landsgemeinde del 6 mag. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^127]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 4 mag. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
 [^128]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^129]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 4 mag. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^129]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
 [^130]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^131]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^132]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^133]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2010. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^134]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
-[^135]: Accettata nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
-[^136]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^137]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 4 mag. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^138]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^139]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^140]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
-[^141]: Abrogato nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° lug. 2010. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^142]: Accettate nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011, gli art. 153 e 155 entrano in vigore il 7 mag. 2006. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
-[^143]: Poiché l’aggregazione dei Comuni politici di Nidfurn, Leuggelbach e Haslen entra in vigore il 1° lug. 2006, si giustifica che il Consiglio di Stato anticipi la relativa decisione nell’ambito della revisione in corso; «Haslen» comprende pertanto i Comuni di Nidfurn, Leuggelbach e Haslen.
-[^144]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 4 mag. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
-[^145]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).
+[^131]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 4 mag. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^132]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^133]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^134]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^135]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2010. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^136]: Accettata nella Landsgemeinde del 5 mag. 2002, in vigore dal 1° lug. 2002. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 3 2908).
+[^137]: Accettata nella Landsgemeinde del 4 mag. 2014, in vigore dal 1° set. 2014. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 3, 2015 6231).
+[^138]: Accettata nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^139]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 4 mag. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^140]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^141]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^142]: Accettato nella Landsgemeinde del 2 mag. 2004, in vigore dal 5 ott. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 1 2579).
+[^143]: Abrogato nella Landsgemeinde del 7 mag. 2006, con effetto dal 1° lug. 2010. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^144]: Accettate nella Landsgemeinde del 7 mag. 2006, in vigore dal 1° gen. 2011, gli art. 153 e 155 entrano in vigore il 7 mag. 2006. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 3 593).
+[^145]: Poiché l’aggregazione dei Comuni politici di Nidfurn, Leuggelbach e Haslen entra in vigore il 1° lug. 2006, si giustifica che il Consiglio di Stato anticipi la relativa decisione nell’ambito della revisione in corso; «Haslen» comprende pertanto i Comuni di Nidfurn, Leuggelbach e Haslen.
+[^146]: Accettato nella Landsgemeinde del 4 mag. 2008, in vigore dal 4 mag. 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 1 931).
+[^147]: Accettato nella Landsgemeinde del 2 mag. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 4 4015).

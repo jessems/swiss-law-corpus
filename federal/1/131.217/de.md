@@ -4,8 +4,8 @@ sr: "131.217"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga"
 title: "Verfassung des Kantons Glarus, vom 1. Mai 1988"
 lang: "de"
-version: "2022-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20220922/de/xml/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20220922-de-xml-3.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20230306/de/xml/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20230306-de-xml-12.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung<br>des Kantons Glarus
 
-vom 1. Mai 1988 (Stand am 22. September 2022)[^1]
+vom 1. Mai 1988 (Stand am 6. März 2023)[^1]
 
 **Präambel**
 
@@ -161,7 +161,7 @@ Rückwirkende Erlasse dürfen dem einzelnen keine neuen Belastungen auferlegen.
 
 # Zweites Kapitel: Öffentliche Aufgaben und Finanzordnung
 
-## Erster Abschnitt: Umweltschutz und Raumordnung
+## Erster Abschnitt: Umweltschutz, Klimaschutz und Raumordnung[^8]
 
 ###### Art. 22 Schutz der Umwelt
 
@@ -170,6 +170,14 @@ Rückwirkende Erlasse dürfen dem einzelnen keine neuen Belastungen auferlegen.
 <sup>2</sup> Der Kanton und die Gemeinden erlassen im Rahmen des Bundesrechts Vorschriften und treffen Massnahmen zum Schutz des Menschen und seiner Umwelt.
 
 <sup>3</sup> Sie bewahren die Schönheit und Eigenart der Landschaft und der Ortsbilder sowie der Natur- und Kulturdenkmäler.
+
+###### Art. 22a[^9] Klimaschutz
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung der Klimaveränderung und deren nachteiligen Auswirkungen ein. Sie leisten den erforderlichen Beitrag zur Erreichung der Klimaziele des Kantons, des Bundes und der für die Schweiz verbindlichen internationalen Abkommen.
+
+<sup>2</sup> Sie sorgen dafür, dass dazu geeignete Massnahmen umgesetzt werden. Die Massnahmen zum Klimaschutz sind umwelt-, sozial- und wirtschaftsverträglich auszugestalten.
+
+<sup>3</sup> Sie setzen finanzielle Anreize zur Erreichung der Klimaziele.
 
 ###### Art. 23 Raumplanung
 
@@ -197,7 +205,7 @@ Der Kanton und die Gemeinden gewährleisten die öffentliche Ordnung und Sicherh
 
 <sup>1</sup> Der Kanton und die Gemeinden fördern die soziale Sicherheit und die allgemeine Wohlfahrt.
 
-<sup>2</sup> Die öffentliche Sozialhilfe soll die persönliche Verantwortung und Selbsthilfe stärken.[^8]
+<sup>2</sup> Die öffentliche Sozialhilfe soll die persönliche Verantwortung und Selbsthilfe stärken.[^10]
 
 <sup>3</sup> Der Kanton übt im Rahmen des Bundesrechts die Aufsicht über das Sozialwesen aus.
 
@@ -213,9 +221,9 @@ Der Kanton und die Gemeinden können die Leistungen des Bundes für die soziale 
 
 <sup>3</sup> Der Kanton und die Gemeinden können Massnahmen zur Arbeitsbeschaffung treffen.
 
-###### Art. 29[^9] Sozialhilfe und Vormundschaftswesen
+###### Art. 29[^11] Sozialhilfe und Vormundschaftswesen
 
-<sup>1</sup> Die öffentliche Sozialhilfe und das Vormundschaftswesen sind Sache des Kantons. Die Gemeinden unterstützen den Kanton in der Wahrnehmung dieser Aufgaben, soweit dies für eine wirksame und kostengünstige Erfüllung dieser Aufgaben erforderlich ist.[^10]
+<sup>1</sup> Die öffentliche Sozialhilfe und das Vormundschaftswesen sind Sache des Kantons. Die Gemeinden unterstützen den Kanton in der Wahrnehmung dieser Aufgaben, soweit dies für eine wirksame und kostengünstige Erfüllung dieser Aufgaben erforderlich ist.[^12]
 
 <sup>2</sup> Das Gesetz regelt die Aufsicht des Kantons über Sozialhilfeeinrichtungen, im Besonderen über stationäre Einrichtungen.
 
@@ -237,17 +245,17 @@ Der Kanton kann den Wohnungsbau fördern oder Mietzinserleichterungen gewähren,
 
 <sup>3</sup> Der Kanton ordnet das Medizinalwesen und die Gesundheitspolizei.
 
-<sup>4</sup> …[^11]
+<sup>4</sup> …[^13]
 
 ###### Art. 33 Spitäler und Heime
 
-<sup>1</sup> Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton Glarus (Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform.[^12]
+<sup>1</sup> Der Kanton gewährleistet den Betrieb eines Spitals mit Standort im Kanton Glarus (Kantonsspital). Das Gesetz regelt die vom Kantonsspital zu erbringenden Leistungen und die Rechtsform.[^14]
 
-<sup>2</sup> Die Gemeinden sorgen für die stationäre Altersbetreuung.[^13]
+<sup>2</sup> Der Kanton gewährleistet die ambulante und stationäre Gesundheitsversorgung.[^15]
 
-<sup>3</sup> Sie können Alters- und Pflegeheime führen oder deren Führung an Dritte übertragen.[^14]
+<sup>3</sup> …[^16]
 
-<sup>4</sup> Das Gesetz regelt die Aufsicht.[^15]
+<sup>4</sup> Das Gesetz regelt die Aufsicht.[^17]
 
 ## Fünfter Abschnitt: Schutz der Familie
 
@@ -285,13 +293,13 @@ Der Kanton nimmt im Schulwesen insbesondere folgende Aufgaben wahr:
 
 - a. er führt eine Kantonsschule;
 - b. er führt und fördert Berufsschulen und Fortbildungskurse;
-- c.[^16] er fördert den ausserschulischen Musikunterricht.
+- c.[^18] er fördert den ausserschulischen Musikunterricht.
 
 <sup>4</sup> Der Kanton kann Aufgaben der Berufsbildung privaten Unternehmen, Wirtschafts- und Berufsverbänden oder andern Organisationen übertragen.
 
 <sup>5</sup> Er erleichtert die Ausbildung durch Stipendien und soziale Massnahmen.
 
-###### Art. 38[^17] Kinderhorte
+###### Art. 38[^19] Kinderhorte
 
 Der Kanton regelt die Führung der Kinderhorte.
 
@@ -299,7 +307,7 @@ Der Kanton regelt die Führung der Kinderhorte.
 
 <sup>1</sup> Geistig und körperlich behinderte Kinder erhalten unentgeltlich eine angemessene Erziehung und Ausbildung.
 
-<sup>2</sup> Der Kanton unterstützt oder führt Sonderschulen und Erziehungsheime.[^18]
+<sup>2</sup> Der Kanton unterstützt oder führt Sonderschulen und Erziehungsheime.[^20]
 
 <sup>3</sup> Das Gesetz regelt die Aufsicht des Kantons über die Sonderschulen und Erziehungsheime.
 
@@ -381,19 +389,19 @@ Alle Steuerpflichtigen haben nach ihren Mitteln und ihrer wirtschaftlichen Leist
 
 ###### Art. 52 Finanzhaushalt
 
-<sup>1</sup> Der Kanton, die Gemeinden und die andern öffentlich-rechtlichen Körperschaften müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, der Wirkungsorientierung, der Zielorientierung und des Verbots der Zweckbindung von Hauptsteuern, unter Vorbehalt der Bausteuer, führen.[^19]
+<sup>1</sup> Der Kanton, die Gemeinden und die andern öffentlich-rechtlichen Körperschaften müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, der Wirkungsorientierung, der Zielorientierung und des Verbots der Zweckbindung von Hauptsteuern, unter Vorbehalt der Bausteuer, führen.[^21]
 
 <sup>2</sup> Das Gesetz bestimmt die Einzelheiten der Ausgabenbefugnisse.
 
-<sup>3</sup> Es regelt Umfang und Durchführung von Finanzkontrollen durch unabhängige Organe.[^20]
+<sup>3</sup> Es regelt Umfang und Durchführung von Finanzkontrollen durch unabhängige Organe.[^22]
 
-<sup>4</sup> Der Kanton und die Gemeinden erstellen Finanzplanungen.[^21]
+<sup>4</sup> Der Kanton und die Gemeinden erstellen Finanzplanungen.[^23]
 
-###### Art. 53 Budget und Rechnung[^22]
+###### Art. 53 Budget und Rechnung[^24]
 
-<sup>1</sup> Das Budget enthält die voraussichtlichen Erträge und Einnahmen sowie die bewilligten Aufwände und Ausgaben der Rechnungsperiode.[^23]
+<sup>1</sup> Das Budget enthält die voraussichtlichen Erträge und Einnahmen sowie die bewilligten Aufwände und Ausgaben der Rechnungsperiode.[^25]
 
-<sup>2</sup> Die Rechnung enthält sämtliche Erträge und Einnahmen sowie Aufwände und Ausgaben und gibt die Vermögenslage auf Ende der Rechnungsperiode an.[^24]
+<sup>2</sup> Die Rechnung enthält sämtliche Erträge und Einnahmen sowie Aufwände und Ausgaben und gibt die Vermögenslage auf Ende der Rechnungsperiode an.[^26]
 
 <sup>3</sup> Im Rechnungswesen gilt der Grundsatz der Öffentlichkeit.
 
@@ -403,13 +411,13 @@ Alle Steuerpflichtigen haben nach ihren Mitteln und ihrer wirtschaftlichen Leist
 
 <sup>2</sup> Sie müssen die entsprechenden Angaben und Anträge in die Vorlagen aufnehmen.
 
-###### Art. 55[^25] Kantons- und Gemeindeleistungen an die Aufgabenerfüllung
+###### Art. 55[^27] Kantons- und Gemeindeleistungen an die Aufgabenerfüllung
 
 <sup>1</sup> Der Kanton richtet den Gemeinden zur Unterstützung ihrer Aufgaben nach Gesetz Abgeltungen und zweckgebundene Finanzhilfen aus.
 
 <sup>2</sup> Die Gemeinden können nach Gesetz zu geldwerten Leistungen an die Erfüllung gemeinsamer Aufgaben des Kantons und der Gemeinden verpflichtet werden.
 
-###### Art. 55a[^26] Finanzausgleich
+###### Art. 55a[^28] Finanzausgleich
 
 Der Finanzausgleich besteht aus dem Ressourcen- und dem Lastenausgleich. Den Ressourcenausgleich finanzieren die Gemeinden, der Lastenausgleich wird vom Kanton finanziert. Das Gesetz regelt das Nähere.
 
@@ -419,7 +427,7 @@ Der Finanzausgleich besteht aus dem Ressourcen- und dem Lastenausgleich. Den Res
 
 ###### Art. 56 Voraussetzungen des Stimmrechts
 
-<sup>1</sup> Alle Schweizer sind im Kanton und in der Gemeinde stimmberechtigt, wenn sie hier wohnhaft sind und das 16. Altersjahr zurückgelegt haben.[^27]
+<sup>1</sup> Alle Schweizer sind im Kanton und in der Gemeinde stimmberechtigt, wenn sie hier wohnhaft sind und das 16. Altersjahr zurückgelegt haben.[^29]
 
 <sup>2</sup> Ausgeschlossen vom Stimmrecht ist, wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
 
@@ -431,7 +439,7 @@ Der Finanzausgleich besteht aus dem Ressourcen- und dem Lastenausgleich. Den Res
 
 Auf kantonaler Ebene hat jeder Stimmberechtigte das Recht:
 
-- a.[^28] an der Landsgemeinde oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
+- a.[^30] an der Landsgemeinde oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
 - b. Anträge zuhanden der Landsgemeinde zu stellen;
 - c. an der Landsgemeinde zu raten, zu mindern und zu mehren;
 - d. an der Urne über Stellungnahmen des Kantons zuhanden des Bundes über die Errichtung von Atomanlagen auf dem Gebiet des Kantons Glarus und der angrenzenden Kantone abzustimmen.
@@ -440,29 +448,29 @@ Auf kantonaler Ebene hat jeder Stimmberechtigte das Recht:
 
 Auf Gemeindeebene hat jeder Stimmberechtigte das Recht:
 
-- a.[^29] an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
+- a.[^31] an der Gemeindeversammlung oder an der Urne zu wählen und, ab zurückgelegtem 18. Altersjahr, gewählt zu werden;
 - b. Anträge zuhanden der Gemeindeversammlung zu stellen;
 - c. an der Gemeindeversammlung zu raten sowie an der Gemeindeversammlung oder an der Urne abzustimmen.
 
 ###### Art. 58 Memorialsanträge
 
-<sup>1</sup> Die Stimmberechtigten haben das Recht, jederzeit zuhanden der Landsgemeinde selbstständig oder gemeinsam mit anderen Stimmberechtigten Memorialsanträge zu stellen.[^30] Dieses Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.[^31]
+<sup>1</sup> Die Stimmberechtigten haben das Recht, jederzeit zuhanden der Landsgemeinde selbstständig oder gemeinsam mit anderen Stimmberechtigten Memorialsanträge zu stellen.[^32] Dieses Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.[^33]
 
-<sup>2</sup> Ein Memorialsantrag kann jeden Gegenstand betreffen, der in die Zuständigkeit der Landsgemeinde fällt.[^32]
+<sup>2</sup> Ein Memorialsantrag kann jeden Gegenstand betreffen, der in die Zuständigkeit der Landsgemeinde fällt.[^34]
 
-<sup>3</sup> …[^33]
+<sup>3</sup> …[^35]
 
-<sup>4</sup> Verletzt der Antrag die Einheit der Form, die Einheit der Materie oder übergeordnetes Recht oder ist er undurchführbar, so erklärt ihn der Landrat für ganz oder teilweise unzulässig.[^34]
+<sup>4</sup> Verletzt der Antrag die Einheit der Form, die Einheit der Materie oder übergeordnetes Recht oder ist er undurchführbar, so erklärt ihn der Landrat für ganz oder teilweise unzulässig.[^36]
 
 <sup>5</sup> Der Antrag muss genau umschrieben, begründet und von den Antragstellern unterzeichnet sein.
 
-<sup>6</sup> …[^35]
+<sup>6</sup> …[^37]
 
 ###### Art. 59 Behandlung der Memorialsanträge
 
-<sup>1</sup> …[^36]
+<sup>1</sup> …[^38]
 
-<sup>2</sup> Der Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit. Zulässige Anträge sind erheblich, wenn sie wenigstens zehn Stimmen auf sich vereinigen.[^37]
+<sup>2</sup> Der Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit. Zulässige Anträge sind erheblich, wenn sie wenigstens zehn Stimmen auf sich vereinigen.[^39]
 
 <sup>3</sup> Der Landrat legt die Memorialsanträge nach dem Beschluss über die Erheblichkeit spätestens der übernächsten Landsgemeinde vor.
 
@@ -486,11 +494,11 @@ Die Landsgemeinde ist die Versammlung der stimmberechtigten Landeseinwohner. Sie
 
 <sup>2</sup> Die vom Landrat unerheblich erklärten Memorialsanträge werden ohne Stellungnahme gesondert aufgeführt.
 
-<sup>3</sup> Mit dem Memorial werden der Landsgemeinde die Jahresrechnung, der Finanz-bericht sowie das Budget zur Kenntnis gebracht.[^38]
+<sup>3</sup> …[^40]
 
-<sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt.[^39]
+<sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt.[^41]
 
-<sup>5</sup> …[^40]
+<sup>5</sup> …[^42]
 
 ###### Art. 63 Einberufung
 
@@ -500,7 +508,7 @@ Die Landsgemeinde ist die Versammlung der stimmberechtigten Landeseinwohner. Sie
 
 <sup>3</sup> Eine ausserordentliche Landsgemeinde findet statt, wenn die Landsgemeinde es beschliesst, wenn es mindestens 2000 Stimmberechtigte unter Angabe der zu behandelnden Gegenstände verlangen oder wenn der Landrat die Stimmberechtigten zur Behandlung dringlicher Geschäfte zusammenruft.
 
-<sup>4</sup> …[^41]
+<sup>4</sup> …[^43]
 
 <sup>5</sup> Der Regierungsrat kann Massnahmen zur Erleichterung der Teilnahme treffen, besonders für Stimmberechtigte aus entfernteren Gemeinden.
 
@@ -543,10 +551,10 @@ Die Landsgemeinde ist die Versammlung der stimmberechtigten Landeseinwohner. Sie
 Die Landsgemeinde ist zuständig für:
 
 - a. die Wahl des Landammanns und des Landesstatthalters;
-- b.[^42] die Wahl der Gerichtspräsidien, der teilamtlichen Vizepräsidien und der weiteren Richterinnen und Richter;
-- c. …[^43].
+- b.[^44] die Wahl der Gerichtspräsidien, der teilamtlichen Vizepräsidien und der weiteren Richterinnen und Richter;
+- c.[^45] …
 
-###### Art. 69[^44] Gesetzgebung und Sachbefugnisse
+###### Art. 69[^46] Gesetzgebung und Sachbefugnisse
 
 <sup>1</sup> Die Landsgemeinde ist zuständig für die Änderung der Kantonsverfassung. Sie erlässt zudem in der Form des Gesetzes alle grundlegenden und wichtigen Bestimmungen.
 
@@ -584,11 +592,11 @@ Die Stimmberechtigten wählen die beiden Mitglieder des Ständerates an der Urne
 
 Die gesetzgebende, die vollziehende und die richterliche Gewalt sind dem Grundsatz nach getrennt.
 
-###### Art. 74[^45] Wählbarkeit
+###### Art. 74[^47] Wählbarkeit
 
-<sup>1</sup> Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind wählbar als Landrat, Regierungsrat oder Richter, als Ständerat oder als Mitglied der weiteren Behörden des Kantons und der Gemeinden.[^46]
+<sup>1</sup> Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind wählbar als Landrat, Regierungsrat oder Richter, als Ständerat oder als Mitglied der weiteren Behörden des Kantons und der Gemeinden.[^48]
 
-<sup>1a</sup> Für die Gerichtspräsidien und die teilamtlichen Vizepräsidien ist zudem ein an einer Schweizer Hochschule mit einem Lizentiatoder Master abgeschlossenes Studium der Rechtswissenschaften Wählbarkeitsvoraussetzung.[^47]
+<sup>1a</sup> Für die Gerichtspräsidien und die teilamtlichen Vizepräsidien ist zudem ein an einer Schweizer Hochschule mit einem Lizentiatoder Master abgeschlossenes Studium der Rechtswissenschaften Wählbarkeitsvoraussetzung.[^49]
 
 <sup>2</sup> Das Gesetz kann für bestimmte Behörden zusätzliche Wählbarkeitsvoraussetzungen vorsehen.
 
@@ -596,21 +604,21 @@ Die gesetzgebende, die vollziehende und die richterliche Gewalt sind dem Grundsa
 
 ###### Art. 75 Unvereinbarkeiten
 
-<sup>1</sup> Die Mitglieder des Regierungsrates, der Gerichte sowie die im Gesetz bezeichneten kantonalen Angestellten können dem Landrat nicht angehören.[^48]
+<sup>1</sup> Die Mitglieder des Regierungsrates, der Gerichte sowie die im Gesetz bezeichneten kantonalen Angestellten können dem Landrat nicht angehören.[^50]
 
-<sup>2</sup> Die Mitglieder des Regierungsrates können kein Richteramt ausüben. Sie dürfen zudem weder einer Gemeindebehörde noch den eidgenössischen Räten angehören und nicht Angestellte oder Lehrpersonen des Kantons oder einer Gemeinde sein. Das Gesetz regelt die Unvereinbarkeit des Regierungsamtes mit anderweitigen Nebenbeschäftigungen.[^49]
+<sup>2</sup> Die Mitglieder des Regierungsrates können kein Richteramt ausüben. Sie dürfen zudem weder einer Gemeindebehörde noch den eidgenössischen Räten angehören und nicht Angestellte oder Lehrpersonen des Kantons oder einer Gemeinde sein. Das Gesetz regelt die Unvereinbarkeit des Regierungsamtes mit anderweitigen Nebenbeschäftigungen.[^51]
 
-<sup>3</sup> Die Mitglieder des Verwaltungsgerichtes können weder einer andern Kantonsbehörde angehören noch Angestellte des Kantons sein. Sie dürfen zudem keiner Gemeindebehörde angehören.[^50]
+<sup>3</sup> Die Mitglieder des Verwaltungsgerichtes können weder einer andern Kantonsbehörde angehören noch Angestellte des Kantons sein. Sie dürfen zudem keiner Gemeindebehörde angehören.[^52]
 
-<sup>4</sup> Die Mitglieder von Verwaltungskommissionen dürfen nicht Angestellte des Kantons sein. Durch Gesetz können für die einzelnen Rekurskommissionen weitere Unvereinbarkeiten festgelegt werden.[^51]
+<sup>4</sup> Die Mitglieder von Verwaltungskommissionen dürfen nicht Angestellte des Kantons sein. Durch Gesetz können für die einzelnen Rekurskommissionen weitere Unvereinbarkeiten festgelegt werden.[^53]
 
 <sup>5</sup> Das Gesetz bestimmt, welche Tätigkeiten mit den Aufgaben einer Gerichts- oder Strafverfolgungsbehörde unvereinbar sind.
 
 ###### Art. 76 Verwandtenausschluss
 
-<sup>1</sup> Eltern und Kinder, Geschwister, Ehegatten, eingetragene Partnerinnen oder Partner, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Kantons- oder Gemeindebehörde angehören.[^52]
+<sup>1</sup> Eltern und Kinder, Geschwister, Ehegatten, eingetragene Partnerinnen oder Partner, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Kantons- oder Gemeindebehörde angehören.[^54]
 
-<sup>2</sup> Diese Vorschrift gilt nicht für den Landrat und die Gemeindeparlamente.[^53]
+<sup>2</sup> Diese Vorschrift gilt nicht für den Landrat und die Gemeindeparlamente.[^55]
 
 ###### Art. 77 Ausstand
 
@@ -618,17 +626,17 @@ Die gesetzgebende, die vollziehende und die richterliche Gewalt sind dem Grundsa
 
 <sup>2</sup> Weitergehende gesetzliche Vorschriften bleiben vorbehalten.
 
-###### Art. 78[^54] Amtsdauer und Wiederwahl
+###### Art. 78[^56] Amtsdauer und Wiederwahl
 
 <sup>1</sup> Die Amtsdauer für die Behördenmitglieder und die auf die Amtsdauer gewählten Angestellten des Kantons und der Gemeinden beträgt vier Jahre.
 
-<sup>2</sup> Sie nimmt ihren Anfang jeweils am 1. Juli, mit folgenden Ausnahmen: Für den Landrat beginnt sie mit der konstituierenden Sitzung und für die Mitglieder des Regierungsrates an der Landsgemeinde. Die Amtsdauer der Ständeräte beginnt mit der konstituierenden Sitzung nach der Gesamterneuerung des Nationalrates.[^55]
+<sup>2</sup> Sie nimmt ihren Anfang jeweils am 1. Juli, mit folgenden Ausnahmen: Für den Landrat beginnt sie mit der konstituierenden Sitzung und für die Mitglieder des Regierungsrates an der Landsgemeinde. Die Amtsdauer der Ständeräte beginnt mit der konstituierenden Sitzung nach der Gesamterneuerung des Nationalrates.[^57]
 
 <sup>3</sup> Nach Ablauf der Amtsdauer ist die Wiederwahl zulässig.
 
 <sup>4</sup> Vorbehalten bleiben die Vorschriften für den Landammann, den Landesstatthalter sowie den Präsidenten und Vizepräsidenten des Landrates.
 
-<sup>5</sup> Die Mitglieder des Regierungsrates, die beiden Ständeräte sowie die Gerichtspräsidenten und weiteren Richter, die das 65. Altersjahr vollendet haben, scheiden auf die darauffolgende Landsgemeinde bzw. auf Ende Juni aus ihrem Amte aus.[^56]
+<sup>5</sup> Die Mitglieder des Regierungsrates, die beiden Ständeräte sowie die Gerichtspräsidenten und weiteren Richter, die das 65. Altersjahr vollendet haben, scheiden auf die darauffolgende Landsgemeinde bzw. auf Ende Juni aus ihrem Amte aus.[^58]
 
 ###### Art. 79 Beschlussfähigkeit
 
@@ -652,7 +660,7 @@ Die Behörden informieren die Stimmberechtigten fristgerecht über Abstimmungsvo
 
 ###### Art. 82 Stellung und Aufgabe des Landrates
 
-<sup>1</sup> Der Landrat ist das Parlament des Kantons. Er zählt 60 Mitglieder.[^57]
+<sup>1</sup> Der Landrat ist das Parlament des Kantons. Er zählt 60 Mitglieder.[^59]
 
 <sup>2</sup> Er ist die oberste Aufsichtsbehörde des Kantons über Regierung, Verwaltung und Gerichte.
 
@@ -660,7 +668,7 @@ Die Behörden informieren die Stimmberechtigten fristgerecht über Abstimmungsvo
 
 <sup>4</sup> Er erlässt Verordnungen, Verwaltungs- und Finanzbeschlüsse und entscheidet über grundlegende oder allgemeinverbindliche Planungen.
 
-###### Art. 83[^58] Landratsbüro
+###### Art. 83[^60] Landratsbüro
 
 Der Landrat wählt alljährlich aus seiner Mitte den Präsidenten, den Vizepräsidenten und die weiteren Mitglieder des Landratsbüros.
 
@@ -678,21 +686,21 @@ Der Landrat wählt alljährlich aus seiner Mitte den Präsidenten, den Vizepräs
 
 <sup>3</sup> Sitzungen unter Ausschluss der Öffentlichkeit sind nur zulässig, wenn zwei Drittel der anwesenden Mitglieder es in geheimer Abstimmung beschliessen.
 
-###### Art. 86 Landratsverordnung[^59]
+###### Art. 86 Landratsverordnung[^61]
 
-<sup>1</sup> Der Landrat regelt durch Verordnung seine Organisation, seine Sitzungen, das Verhandlungsverfahren, die Wahl und Organisation der Kommissionen sowie die Rechte und Pflichten der Landratsmitglieder.[^60]
+<sup>1</sup> Der Landrat regelt durch Verordnung seine Organisation, seine Sitzungen, das Verhandlungsverfahren, die Wahl und Organisation der Kommissionen sowie die Rechte und Pflichten der Landratsmitglieder.[^62]
 
 <sup>2</sup> Verfassungsänderungen, Gesetze und Verordnungen unterliegen einer zweiten Lesung.
 
 <sup>3</sup> Die Landräte verhandeln und stimmen ohne Instruktion.
 
-###### Art. 86a[^61] Informationsrechte
+###### Art. 86a[^63] Informationsrechte
 
-<sup>1</sup> Jedes Mitglied des Landrates kann für seine parlamentarischen Aufgaben von den Departementen, der Staatskanzlei und den übrigen Trägern von Verwaltungsaufgaben sowie von den Gerichten Auskünfte über Rechts- oder Sachfragen, die nicht dem Amtsgeheimnis unterliegen, erhalten.[^62]
+<sup>1</sup> Jedes Mitglied des Landrates kann für seine parlamentarischen Aufgaben von den Departementen, der Staatskanzlei und den übrigen Trägern von Verwaltungsaufgaben sowie von den Gerichten Auskünfte über Rechts- oder Sachfragen, die nicht dem Amtsgeheimnis unterliegen, erhalten.[^64]
 
-<sup>2</sup> Die Kommissionen des Landrates erhalten Auskunft oder Akteneinsicht, soweit sie diese zur Erfüllung ihrer Aufgaben benötigen. In begründeten Fällen kann der Regierungsrat einzelne seiner Mitglieder, kantonale Angestellte oder kantonale Lehrpersonen vom Amtsgeheimnis entbinden. Ebenso kann in begründeten Fällen die Verwaltungskommission der Gerichte einzelne Mitglieder oder Angestellte eines Gerichts in Fragen der Gerichtsverwaltung vom Amtsgeheimnis entbinden.[^63]
+<sup>2</sup> Die Kommissionen des Landrates erhalten Auskunft oder Akteneinsicht, soweit sie diese zur Erfüllung ihrer Aufgaben benötigen. In begründeten Fällen kann der Regierungsrat einzelne seiner Mitglieder, kantonale Angestellte oder kantonale Lehrpersonen vom Amtsgeheimnis entbinden. Ebenso kann in begründeten Fällen die Verwaltungskommission der Gerichte einzelne Mitglieder oder Angestellte eines Gerichts in Fragen der Gerichtsverwaltung vom Amtsgeheimnis entbinden.[^65]
 
-<sup>3</sup> Setzt der Landrat zur Klärung von Vorkommnissen von grosser Tragweite eine Untersuchungskommission ein, so kann diese vom Regierungsrat, in Fragen der Gerichtsverwaltung von den Gerichten oder in Fragen der Zusammenarbeit von Kanton und Gemeinden von den Gemeindebehörden sämtliche notwendigen Informationen einholen. Die Mitglieder von Behörden sowie die Angestellten und Lehrpersonen des Kantons und der Gemeinden müssen auch über Wahrnehmungen, die dem Amtsgeheimnis unterliegen, Auskunft erteilen. Private Personen können nach Massgabe des Gesetzes über die Verwaltungsrechtspflege befragt werden.[^64]
+<sup>3</sup> Setzt der Landrat zur Klärung von Vorkommnissen von grosser Tragweite eine Untersuchungskommission ein, so kann diese vom Regierungsrat, in Fragen der Gerichtsverwaltung von den Gerichten oder in Fragen der Zusammenarbeit von Kanton und Gemeinden von den Gemeindebehörden sämtliche notwendigen Informationen einholen. Die Mitglieder von Behörden sowie die Angestellten und Lehrpersonen des Kantons und der Gemeinden müssen auch über Wahrnehmungen, die dem Amtsgeheimnis unterliegen, Auskunft erteilen. Private Personen können nach Massgabe des Gesetzes über die Verwaltungsrechtspflege befragt werden.[^66]
 
 ###### Art. 87 Mitwirkung des Regierungsrates
 
@@ -700,11 +708,11 @@ Die Mitglieder des Regierungsrates nehmen an den Sitzungen des Landrates und nac
 
 ###### Art. 88 Wahlbefugnisse
 
-<sup>1</sup> Der Landrat wählt die Behörden- und Kommissionsmitglieder und die kantonalen Angestellten, soweit die Gesetzgebung es vorsieht; ferner ernennt er die Kommandanten der kantonalen Bataillone.[^65]
+<sup>1</sup> Der Landrat wählt die Behörden- und Kommissionsmitglieder und die kantonalen Angestellten, soweit die Gesetzgebung es vorsieht; ferner ernennt er die Kommandanten der kantonalen Bataillone.[^67]
 
-<sup>2</sup> Er ist im Weitern zuständig für die Wahl der Staatsanwälte und der Jugendanwälte sowie der amtlichen Verteidiger. Sodann bezeichnet er den Ersten Staatsanwalt.[^66]
+<sup>2</sup> Er ist im Weitern zuständig für die Wahl der Staatsanwälte und der Jugendanwälte sowie der amtlichen Verteidiger. Sodann bezeichnet er den Ersten Staatsanwalt.[^68]
 
-###### Art. 89[^67] Rechtsetzung
+###### Art. 89[^69] Rechtsetzung
 
 Der Landrat ist zuständig für:
 
@@ -719,8 +727,8 @@ Der Landrat ist zuständig für:
 
 Dem Landrat stehen zu:
 
-- a.[^68] die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Genehmigung des Finanzplans;
-- b.[^69] Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr nicht übersteigen;
+- a.[^70] die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Kenntnisnahme des Integrierten Aufgaben- und Finanzplans;
+- b.[^71] Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr nicht übersteigen;
 - c. der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge im Betrag von mehr als 600 000 Franken bis zu 5 000 000 Franken;
 - d. Beschlüsse über die Aufnahme und Erneuerung langfristiger Anleihen.
 
@@ -733,11 +741,11 @@ Dem Landrat obliegen:
 - c. die Oberaufsicht über den Regierungsrat, die kantonale Verwaltung und die Gerichte, insbesondere durch Prüfung und Genehmigung des Amtsberichts;
 - d. Beschlüsse über grundlegende oder allgemeinverbindliche Pläne sowie über Richtlinien für die Planung kantonaler Bauten, Werke und Anstalten;
 - e. die Erteilung von Konzessionen, soweit das Gesetz nichts anderes vorsieht;
-- f.[^70] die Festlegung der Besoldungen und Taggelder sowie der Leistungen der Sozialversicherungen für die Behördenmitglieder und Angestellten des Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden;
+- f.[^72] die Festlegung der Besoldungen und Taggelder sowie der Leistungen der Sozialversicherungen für die Behördenmitglieder und Angestellten des Kantons sowie für die Lehrpersonen des Kantons und der Gemeinden;
 - g. der Entscheid von Kompetenzstreitigkeiten zwischen dem Regierungsrat und den Gerichten;
 - h. das Recht der Begnadigung in den durch Gesetz vorgesehenen Fällen;
 - i. die Anordnung kantonaler Truppenaufgebote, wenn die öffentliche Ordnung im Kanton gestört ist oder Gefahr von aussen droht;
-- k.[^71] …
+- k.[^73] …
 
 ###### Art. 92 Mitwirkung im Bund
 
@@ -745,7 +753,7 @@ Der Landrat kann für den Kanton im Bund mitwirken, indem er insbesondere:
 
 - a. eine Standesinitiative einreicht;
 - b. zusammen mit andern Kantonen ein Standesreferendum ergreift;
-- c.[^72] …
+- c.[^74] …
 
 ###### Art. 93 Übertragung von Befugnissen
 
@@ -755,7 +763,7 @@ Der Landrat kann seine Befugnisse an den Regierungsrat übertragen, sofern die E
 
 ### Erster Unterabschnitt: Regierungsrat
 
-###### Art. 94[^73] Stellung und Aufgabe des Regierungsrates
+###### Art. 94[^75] Stellung und Aufgabe des Regierungsrates
 
 <sup>1</sup> Der Regierungsrat ist die leitende und die oberste vollziehende Behörde des Kantons. Er besteht aus fünf hauptamtlichen Mitgliedern.
 
@@ -763,7 +771,7 @@ Der Landrat kann seine Befugnisse an den Regierungsrat übertragen, sofern die E
 
 <sup>3</sup> Er führt die kantonale Verwaltung, wirkt bei der kantonalen und eidgenössischen Rechtsetzung mit, ist beim Vollzug der Gesetze und in der Verwaltungsrechtspflege tätig, beaufsichtigt nach Gesetz die Gemeinden und die anderen Träger öffentlicher Aufgaben und sorgt für die Verbindung der Behörden mit der Öffentlichkeit.
 
-###### Art. 95[^74] Kollegial- und Departementalsystem
+###### Art. 95[^76] Kollegial- und Departementalsystem
 
 <sup>1</sup> Die grundsätzlichen und wichtigen Entscheide trifft der Regierungsrat gesamthaft.
 
@@ -779,7 +787,7 @@ Der Landrat kann seine Befugnisse an den Regierungsrat übertragen, sofern die E
 
 <sup>3</sup> Der Landesstatthalter ist der Stellvertreter des Landammanns.
 
-###### Art. 97[^75] Wahl des Landammanns und des Landesstatthalters
+###### Art. 97[^77] Wahl des Landammanns und des Landesstatthalters
 
 <sup>1</sup> Der Landammann und der Landesstatthalter werden durch die Landsgemeinde aus dem Kreis der Mitglieder des Regierungsrates für zwei Jahre gewählt. Die Amtszeit beginnt mit der Landsgemeinde.
 
@@ -787,7 +795,7 @@ Der Landrat kann seine Befugnisse an den Regierungsrat übertragen, sofern die E
 
 <sup>3</sup> Der abtretende Landammann ist für die folgenden zwei Jahre weder als Landammann noch als Landesstatthalter, der abtretende Landesstatthalter nur als Landammann wählbar.
 
-###### Art. 98[^76] Wahlbefugnisse
+###### Art. 98[^78] Wahlbefugnisse
 
 Der Regierungsrat wählt die Mitglieder der Kommissionen und die mit öffentlichen Aufgaben betrauten Personen; ferner wählt er die kantonalen Angestellten und Lehrpersonen, soweit diese Befugnis nicht durch Gesetz oder landrätliche Verordnung dem Regierungsrat nachgeordneten Verwaltungseinheiten übertragen ist. Vorbehalten bleiben die Zuständigkeiten des Landrates und der Gerichtsbehörden.
 
@@ -796,7 +804,7 @@ Der Regierungsrat wählt die Mitglieder der Kommissionen und die mit öffentlich
 Der Regierungsrat ist zuständig für:
 
 - a. den Entwurf von Erlassen und Beschlüssen zuhanden des Landrates und der Landsgemeinde und die Durchführung von Vernehmlassungen hiezu;
-- b.[^77] den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde oder des Landrates;
+- b.[^79] den Erlass von Vollzugs- und Verwaltungsverordnungen sowie von Verordnungen aufgrund von Ermächtigungen der Landsgemeinde oder des Landrates;
 - c. den Abschluss, die Änderung oder die Kündigung interkantonaler Vereinbarungen und anderer Verträge, soweit nicht der Landrat oder die Landsgemeinde zuständig ist;
 - d. Verordnungen und Verfügungen in Notlagen und andern fällen zeitlicher Dringlichkeiten, insbesondere zur raschen Einführung von Bundesrecht; diese Erlasse sind sobald als möglich dem Landrat oder der nächsten Landsgemeinde vorzulegen.
 
@@ -804,8 +812,8 @@ Der Regierungsrat ist zuständig für:
 
 Dem Regierungsrat stehen zu:
 
-- a.[^78] der Entwurf des Budgets, die Führung der Jahresrechnung sowie die Aufstellung des Finanzplans;
-- b.[^79] Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 40 000 Franken im Jahr nicht übersteigen;
+- a.[^80] der Entwurf des Budgets, die Führung der Jahresrechnung sowie die Aufstellung des Finanzplans;
+- b.[^81] Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 200 000 Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 40 000 Franken im Jahr nicht übersteigen;
 - c. der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge bis zum Betrag von 600 000 Franken;
 - d. die Verwaltung des Kantons Vermögens, besonders die Anlage von Staatsgeldern sowie der ordentliche Unterhalt der kantonalen Gebäude und Einrichtungen;
 - e. die Aufnahme von Krediten.
@@ -814,10 +822,10 @@ Dem Regierungsrat stehen zu:
 
 Dem Regierungsrat obliegt es:
 
-- a.[^80] Verfassung, Gesetze, Verordnungen und Verträge zu vollziehen, soweit dafür nicht andere Organe zuständig sind;
-- b.[^81] Beschlüsse, Entscheide und Urteile anderer kantonaler Behörden zu vollstrecken, soweit dafür nicht andere Organe zuständig sind;
+- a.[^82] Verfassung, Gesetze, Verordnungen und Verträge zu vollziehen, soweit dafür nicht andere Organe zuständig sind;
+- b.[^83] Beschlüsse, Entscheide und Urteile anderer kantonaler Behörden zu vollstrecken, soweit dafür nicht andere Organe zuständig sind;
 - c. die kantonalen öffentlichen Dienste zu leiten und zu beaufsichtigen;
-- d.[^82] über Verwaltungsbeschwerden zu entscheiden, soweit die Gesetzgebung es vorsieht;
+- d.[^84] über Verwaltungsbeschwerden zu entscheiden, soweit die Gesetzgebung es vorsieht;
 - e. die Beziehungen zu den Behörden des Bundes, anderer Kantone oder Staaten wahrzunehmen;
 - f. zu Vorlagen der Bundesbehörden Stellung zu nehmen, soweit im Einzelfall die Kompetenz nicht dem Landrat übertragen ist;
 - g. im Namen des Kantons Beschwerden und Klagen zu erheben;
@@ -831,7 +839,7 @@ Dem Regierungsrat obliegt es:
 
 <sup>2</sup> Das Gesetz regelt die Grundzüge der Verwaltungsorganisation sowie das Verwaltungsverfahren und das Verwaltungsbeschwerdeverfahren.
 
-###### Art. 103[^83] Organisation
+###### Art. 103[^85] Organisation
 
 <sup>1</sup> Die kantonale Verwaltung wird in Departemente gegliedert. Jedes Mitglied des Regierungsrates steht einem Departement vor. Der Regierungsrat verteilt die Departemente unter seine Mitglieder und ordnet die Stellvertretung.
 
@@ -841,27 +849,27 @@ Dem Regierungsrat obliegt es:
 
 <sup>4</sup> Durch Gesetz können Verwaltungsaufgaben auf Organisationen und Personen des öffentlichen oder privaten Rechts übertragen werden. Dabei müssen der Rechtsschutz und die Aufsicht des Kantons sichergestellt sein.
 
-###### Art. 104[^84] Kommissionen
+###### Art. 104[^86] Kommissionen
 
 <sup>1</sup> Durch Gesetz, Verordnung oder Beschluss des Regierungsrates können Kommissionen eingesetzt werden, die den Regierungsrat oder die Departemente bei der Vorbereitung der Rechtsetzung, der Planung oder in besondern Fragen beraten.
 
 <sup>2</sup> Entscheidungs- oder Aufsichtsbefugnisse können einer Kommission nur durch Gesetz oder landrätliche Verordnung übertragen werden.
 
-###### Art. 105[^85] Dienstrecht
+###### Art. 105[^87] Dienstrecht
 
 <sup>1</sup> Das Gesetz regelt die Rechte und Pflichten der Behördenmitglieder und der Angestellten des Kantons sowie der Lehrpersonen des Kantons und der Gemeinden.
 
 <sup>2</sup> Es bestimmt insbesondere die Wahlvoraussetzungen und Unvereinbarkeiten für die kantonalen Angestellten sowie für die Lehrpersonen.
 
-## Dritter Abschnitt: Rechtspflege[^86]
+## Dritter Abschnitt: Rechtspflege[^88]
 
-### Erster Unterabschnitt: Gerichte[^87]
+### Erster Unterabschnitt: Gerichte[^89]
 
-###### Art. 106[^88]
+###### Art. 106[^90]
 
-###### Art. 107[^89]
+###### Art. 107[^91]
 
-###### Art. 107a[^90] Richterliche Unabhängigkeit
+###### Art. 107a[^92] Richterliche Unabhängigkeit
 
 <sup>1</sup> Die Gerichte sind unabhängig und nur an Recht und Gesetz gebunden.
 
@@ -871,41 +879,41 @@ Dem Regierungsrat obliegt es:
 
 ###### Art. 108 Kantonsgericht
 
-<sup>1</sup> Das Kantonsgericht urteilt in Zivil-, Straf- und Jugendstrafsachen als erste kantonale Instanz.[^91]
+<sup>1</sup> Das Kantonsgericht urteilt in Zivil-, Straf- und Jugendstrafsachen als erste kantonale Instanz.[^93]
 
-<sup>2</sup> Es besteht aus zwei Präsidien und einer durch Gesetz bestimmten Anzahl von Mitgliedern.[^92]
+<sup>2</sup> Es besteht aus zwei Präsidien und einer durch Gesetz bestimmten Anzahl von Mitgliedern.[^94]
 
-<sup>3</sup> …[^93]
+<sup>3</sup> …[^95]
 
-###### Art. 109[^94]
+###### Art. 109[^96]
 
-###### Art. 110[^95] Obergericht
+###### Art. 110[^97] Obergericht
 
 <sup>1</sup> Das Obergericht urteilt in Zivil-, Straf- und Jugendstrafsachen als letzte oder einzige kantonale Instanz.
 
-<sup>2</sup> Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl von Mitgliedern.[^96]
+<sup>2</sup> Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl von Mitgliedern.[^98]
 
-<sup>3</sup> …[^97]
+<sup>3</sup> …[^99]
 
-<sup>3a</sup> Das Obergericht übt die Aufsicht über die Geschäftsführung des Kantonsgerichts aus.[^98]
+<sup>3a</sup> Das Obergericht übt die Aufsicht über die Geschäftsführung des Kantonsgerichts aus.[^100]
 
-###### Art. 111[^99] Verwaltungsgericht
+###### Art. 111[^101] Verwaltungsgericht
 
-<sup>1</sup> Das Verwaltungsgericht urteilt in verwaltungs- und anderen öffentlich-rechtlichen Streitigkeiten als erste oder als Beschwerdeinstanz.[^100]
+<sup>1</sup> Das Verwaltungsgericht urteilt in verwaltungs- und anderen öffentlich-rechtlichen Streitigkeiten als erste oder als Beschwerdeinstanz.[^102]
 
-<sup>1a</sup> Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl von Mitgliedern.[^101]
+<sup>1a</sup> Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl von Mitgliedern.[^103]
 
-<sup>2</sup> …[^102]
+<sup>2</sup> …[^104]
 
-<sup>2a</sup> Das Verwaltungsgericht übt die Aufsicht über die Geschäftsführung der verwaltungsunabhängigen Kommissionen aus.[^103]
+<sup>2a</sup> Das Verwaltungsgericht übt die Aufsicht über die Geschäftsführung der verwaltungsunabhängigen Kommissionen aus.[^105]
 
-###### Art. 112[^104] Organisation[^105]
+###### Art. 112[^106] Organisation[^107]
 
 <sup>1</sup> Das Gesetz regelt die Organisation und die Zuständigkeiten der Gerichte sowie das Verfahren vor Gericht.
 
-<sup>2–4</sup> …[^106]
+<sup>2–4</sup> …[^108]
 
-### Zweiter Unterabschnitt:[^107] Strafverfolgungsbehörden
+### Zweiter Unterabschnitt:[^109] Strafverfolgungsbehörden
 
 ###### Art. 113
 
@@ -933,7 +941,7 @@ Aufgehoben
 
 <sup>1</sup> Gemeinden können mit andern Gemeinden innerhalb oder ausserhalb des Kantons für bestimmte Aufgaben Zweckverbände bilden.
 
-<sup>2</sup> Der Gründungsvertrag und das Organisationsstatut sowie deren Änderungen bedürfen der Zustimmung der beteiligten Gemeinden und der Genehmigung des Regierungsrates. Bei interkantonalen Zweckverbänden kann der Regierungsrat die Genehmigung auch dann erteilen, wenn Änderungen von Gründungsvertrag und Organisationsstatut durch Mehrheitsbeschluss vorgesehen sind.[^108]
+<sup>2</sup> Der Gründungsvertrag und das Organisationsstatut sowie deren Änderungen bedürfen der Zustimmung der beteiligten Gemeinden und der Genehmigung des Regierungsrates. Bei interkantonalen Zweckverbänden kann der Regierungsrat die Genehmigung auch dann erteilen, wenn Änderungen von Gründungsvertrag und Organisationsstatut durch Mehrheitsbeschluss vorgesehen sind.[^110]
 
 <sup>3</sup> Aus wichtigen Gründen kann der Regierungsrat Zweckverbände errichten und deren Gründungsvertrag und Organisationsstatut bestimmen oder Gemeinden verpflichten, einem Zweckverband beizutreten. Gegen den Entscheid des Regierungsrates können die betroffenen Gemeinden innert 30 Tagen beim Landrat Beschwerde erheben.
 
@@ -945,9 +953,9 @@ Aufgehoben
 
 <sup>2</sup> Die Gemeinden und die Zweckverbände arbeiten bei der Erfüllung aller Aufgaben, die im gemeinsamen Interesse liegen, mit andern Gemeinden oder Zweckverbänden zusammen.
 
-<sup>3</sup> …[^109]
+<sup>3</sup> …[^111]
 
-###### Art. 118[^110] Bestandes- und Grenzänderungen
+###### Art. 118[^112] Bestandes- und Grenzänderungen
 
 <sup>1</sup> Änderungen im Bestand der Gemeinden bedürfen der Zustimmung der betroffenen Stimmberechtigten und der Genehmigung durch die Landsgemeinde.
 
@@ -955,9 +963,9 @@ Aufgehoben
 
 ###### Art. 119 Gemeindeautonomie
 
-<sup>1</sup> Die Gemeinden besorgen alle örtlichen Angelegenheiten, für die weder der Bund noch der Kanton ausschliesslich zuständig sind.[^111]
+<sup>1</sup> Die Gemeinden besorgen alle örtlichen Angelegenheiten, für die weder der Bund noch der Kanton ausschliesslich zuständig sind.[^113]
 
-<sup>2</sup> Sie bestimmen, soweit Verfassung und Gesetz nichts anderes vorsehen, ihre Organisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.[^112]
+<sup>2</sup> Sie bestimmen, soweit Verfassung und Gesetz nichts anderes vorsehen, ihre Organisation durch Erlass einer Gemeindeordnung selbst, wählen ihre Behörden, Angestellten und Lehrpersonen und erfüllen ihre Aufgaben nach eigenem Ermessen.[^114]
 
 ###### Art. 120 Aufsicht
 
@@ -971,25 +979,25 @@ Aufgehoben
 
 ###### Art. 121 Rechtsschutz
 
-<sup>1</sup> Gegen letztinstanzliche Verfügungen, Beschlüsse und Erlasse von Organen der Gemeinden und Zweckverbände kann jeder, der ein eigenes schutzwürdiges Interesse hat, innert der gesetzlichen Frist beim Regierungsrat oder bei einem Departement Beschwerde erheben. Beide Parteien können den Beschwerdeentscheid nach Massgabe des Gesetzes an das Verwaltungsgericht weiterziehen.[^113]
+<sup>1</sup> Gegen letztinstanzliche Verfügungen, Beschlüsse und Erlasse von Organen der Gemeinden und Zweckverbände kann jeder, der ein eigenes schutzwürdiges Interesse hat, innert der gesetzlichen Frist beim Regierungsrat oder bei einem Departement Beschwerde erheben. Beide Parteien können den Beschwerdeentscheid nach Massgabe des Gesetzes an das Verwaltungsgericht weiterziehen.[^115]
 
 <sup>2</sup> In Wahl- und Abstimmungssachen ist jeder Stimmberechtigte unter Vorbehalt gesetzlicher Ausnahmen beschwerdeberechtigt.
 
-## Zweiter Abschnitt: Arten von Gemeinden[^114]
+## Zweiter Abschnitt: Arten von Gemeinden[^116]
 
-###### Art. 122[^115] Einheitsgemeinde
+###### Art. 122[^117] Einheitsgemeinde
 
-<sup>1</sup> Die Gemeinde nimmt alle öffentlichen Aufgaben wahr, für die weder der Bund noch der Kanton ausschliesslich zuständig sind (Einheitsgemeinden).[^116]
+<sup>1</sup> Die Gemeinde nimmt alle öffentlichen Aufgaben wahr, für die weder der Bund noch der Kanton ausschliesslich zuständig sind (Einheitsgemeinden).[^118]
 
 <sup>2</sup> Jede Gemeinde umfasst die in ihrem Gebiet wohnhaften Personen.
 
 <sup>3</sup> Die Gemeinde besorgt insbesondere auch alle Schulangelegenheiten, soweit das Gesetz nichts anderes bestimmt.
 
-###### Art. 123–125[^117]
+###### Art. 123–125[^119]
 
-###### Art. 126[^118]
+###### Art. 126[^120]
 
-###### Art. 126a[^119]
+###### Art. 126a[^121]
 
 ###### Art. 127 Kirchgemeinde
 
@@ -999,7 +1007,7 @@ Aufgehoben
 
 <sup>3</sup> Die Organisation und Verwaltung der Kirchgemeinde müssen den Grundsätzen der Kantonsverfassung und der Gemeindegesetzgebung entsprechen.
 
-<sup>4</sup> Für die kommunalen Organisationen anderer Religionsgemeinschaften, die als öffentlich-rechtliche Körperschaften anerkannt sind, gelten die Vorschriften über die Kirchgemeinden sinngemäss.[^120]
+<sup>4</sup> Für die kommunalen Organisationen anderer Religionsgemeinschaften, die als öffentlich-rechtliche Körperschaften anerkannt sind, gelten die Vorschriften über die Kirchgemeinden sinngemäss.[^122]
 
 ## Dritter Abschnitt: Organisation der Gemeinden
 
@@ -1010,32 +1018,32 @@ Aufgehoben
 Notwendige Gemeindeorgane sind:
 
 - a. die Stimmberechtigten;
-- b.[^121] die Vorsteherschaft;
-- c.[^122] die Geschäftsprüfungskommission der Gemeinde respektive ein Rechnungsprüfungsorgan einer Kirchgemeinde.
+- b.[^123] die Vorsteherschaft;
+- c.[^124] die Geschäftsprüfungskommission der Gemeinde respektive ein Rechnungsprüfungsorgan einer Kirchgemeinde.
 
-<sup>2</sup> In der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde der Kirchenrat.[^123]
+<sup>2</sup> In der Gemeinde bildet der Gemeinderat die Vorsteherschaft, in der Kirchgemeinde der Kirchenrat.[^125]
 
-<sup>3</sup> Die Gemeinden können ein Gemeindeparlament einführen. Es umfasst mindestens 20 Mitglieder und konstituiert sich im Rahmen von Gesetz und Gemeindeordnung selbst.[^124]
+<sup>3</sup> Die Gemeinden können ein Gemeindeparlament einführen. Es umfasst mindestens 20 Mitglieder und konstituiert sich im Rahmen von Gesetz und Gemeindeordnung selbst.[^126]
 
 ###### Art. 129 Antragsrecht
 
-<sup>1</sup> Jeder Stimmberechtigte hat das Recht, der Vorsteherschaft jederzeit Anträge zuhanden der Stimmberechtigten einzureichen über Gegenstände, die in deren Zuständigkeit fallen.[^125]
+<sup>1</sup> Jeder Stimmberechtigte hat das Recht, der Vorsteherschaft jederzeit Anträge zuhanden der Stimmberechtigten einzureichen über Gegenstände, die in deren Zuständigkeit fallen.[^127]
 
 <sup>2</sup> Das Gesetz regelt die Zulässigkeit, die Form und das Verfahren der Behandlung der Anträge.
 
 ###### Art. 130 Gemeindeversammlung, Urnenwahl und Urnenabstimmung
 
-<sup>1</sup> Die Stimmberechtigten üben das Stimmrecht grundsätzlich an der Gemeindeversammlung aus; diese tritt nach Bedarf, jährlich aber mindestens einmal, zusammen.[^126]
+<sup>1</sup> Die Stimmberechtigten üben das Stimmrecht grundsätzlich an der Gemeindeversammlung aus; diese tritt nach Bedarf, jährlich aber mindestens einmal, zusammen.[^128]
 
-<sup>2</sup> Eine ausserordentliche Gemeindeversammlung findet statt, wenn die Vorsteherschaft es beschliesst, wenn es von der im Gesetz bezeichneten Anzahl Stimmberechtigten, unter Angabe der zu behandelnden Geschäfte verlangt wird oder wenn der Regierungsrat eine solche anordnet.[^127]
+<sup>2</sup> Eine ausserordentliche Gemeindeversammlung findet statt, wenn die Vorsteherschaft es beschliesst, wenn es von der im Gesetz bezeichneten Anzahl Stimmberechtigten, unter Angabe der zu behandelnden Geschäfte verlangt wird oder wenn der Regierungsrat eine solche anordnet.[^129]
 
 <sup>3</sup> für bestimmte Angelegenheiten können Gesetz oder Gemeindeordnung die Urnenwahl oder Urnenabstimmung vorsehen. Die Gemeindeversammlung kann ausnahmsweise auch in andern fällen die Urnenwahl oder die Urnenabstimmung beschliessen.
 
-<sup>4</sup> Die Mitglieder des Gemeindeparlaments werden an der Urne nach dem Verhältniswahlverfahren gewählt; das Gesetz regelt die Wahlkreise.[^128]
+<sup>4</sup> Die Mitglieder des Gemeindeparlaments werden an der Urne nach dem Verhältniswahlverfahren gewählt; das Gesetz regelt die Wahlkreise.[^130]
 
-<sup>5</sup> Der Gemeindepräsident sowie die Mitglieder des Gemeinderates werden an der Urne nach dem Mehrheitswahlverfahren gewählt.[^129]
+<sup>5</sup> Der Gemeindepräsident sowie die Mitglieder des Gemeinderates werden an der Urne nach dem Mehrheitswahlverfahren gewählt.[^131]
 
-<sup>6</sup> Das Gesetz legt die Zuständigkeiten und die Wahlverfahren für die übrigen Wahlen fest.[^130]
+<sup>6</sup> Das Gesetz legt die Zuständigkeiten und die Wahlverfahren für die übrigen Wahlen fest.[^132]
 
 ###### Art. 131 Befugnisse der Stimmberechtigten
 
@@ -1043,13 +1051,13 @@ Notwendige Gemeindeorgane sind:
 
 Die Stimmberechtigten sind insbesondere zuständig für:
 
-- a.[^131] die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
-- b.[^132] die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans;
-- c.[^133] die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten, soweit diese nicht der Vorsteherschaft übertragen ist;
+- a.[^133] die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
+- b.[^134] die Wahl des Präsidenten sowie der Mitglieder der Geschäftsprüfungskommission oder die Wahl des Rechnungsprüfungsorgans;
+- c.[^135] die Wahl der übrigen Gemeindebehörden, Kommissionen und Angestellten, soweit diese nicht der Vorsteherschaft übertragen ist;
 - d. den Erlass der Gemeindeordnung;
 - e. den Erlass der übrigen Gemeindevorschriften, soweit dieser nicht in bestimmten Angelegenheiten der Vorsteherschaft übertragen ist;
-- f.[^134] die Festsetzung des Budgets;
-- g.[^135] die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
+- f.[^136] die Festsetzung des Budgets;
+- g.[^137] die Genehmigung der Gemeinderechnungen und der zugehörigen Berichte der Geschäftsprüfungskommission respektive des Rechnungsprüfungsorgans;
 - h. Ausgabenbeschlüsse und Beschlüsse über Erwerb, Veräusserung und Belastung von Grundstücken, soweit nach der Gemeindeordnung nicht die Vorsteherschaft zuständig ist;
 - i. die Festsetzung des Gemeindesteuerfusses im Rahmen der kantonalen Steuergesetzgebung;
 - k. Beschlüsse über die Vereinigung oder Auflösung der Gemeinde und über Grenzänderungen;
@@ -1063,13 +1071,13 @@ In den Gemeinden mit Gemeindeparlament sind die Stimmberechtigten obligatorisch 
 - a. die Wahl der Mitglieder des Gemeindeparlaments;
 - b. die Wahl des Präsidenten sowie der Mitglieder der Vorsteherschaft;
 - c. den Erlass der Gemeindeordnung;
-- d. Beschlüsse nach Absatz 1 Buchstabe h im Rahmen der Gemeindeordnung sowie die Beschlüsse nach Absatz 1 Buchstaben i, k und l.[^136]
+- d. Beschlüsse nach Absatz 1 Buchstabe h im Rahmen der Gemeindeordnung sowie die Beschlüsse nach Absatz 1 Buchstaben i, k und l.[^138]
 
-###### Art. 132[^137] Dringliche Beschlussfassung
+###### Art. 132[^139] Dringliche Beschlussfassung
 
 Ein in die Zuständigkeit der Stimmberechtigten fallender Beschluss der Gemeinde kann in dringlichen Fällen ausnahmsweise stillschweigend gefasst werden, wenn der einstimmig gefasste Beschluss der Vorsteherschaft oder der mit absoluter Mehrheit gefasste Beschluss des Gemeindeparlaments öffentlich kundgemacht wird und wenn danach nicht die vom Gesetz bezeichnete Anzahl Stimmberechtigte innert Frist verlangt, dass der Beschluss als Antrag an die nächste Gemeindeversammlung oder die nächste Urnenabstimmung gelangt.
 
-###### Art. 133[^138] Fakultatives Referendum
+###### Art. 133[^140] Fakultatives Referendum
 
 <sup>1</sup>
 
@@ -1087,7 +1095,7 @@ Gemeinden mit Gemeindeversammlung können in der Gemeindeordnung vorsehen, dass 
 
 ###### Art. 134
 
-<sup>1</sup> Die Errichtung neuer Korporationen und Änderungen im Bestand derselben bedürfen der Genehmigung des Regierungsrates oder eines Departementes.[^139]
+<sup>1</sup> Die Errichtung neuer Korporationen und Änderungen im Bestand derselben bedürfen der Genehmigung des Regierungsrates oder eines Departementes.[^141]
 
 <sup>2</sup> Die Korporationen können ihr Vermögen selbständig verwalten und nutzen, soweit das Gesetz nichts anderes vorsieht.
 
@@ -1185,7 +1193,7 @@ Diese Verfassung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
 <sup>2</sup> Durch Gesetz oder durch Vereinbarung zwischen den Gemeinden ist innerhalb von vier Jahren nach Inkrafttreten dieser Verfassung zu bestimmen, welche Gemeinden oder Zweckverbände die Aufgaben der Wahlgemeinden übernehmen und welche Behörden und Amtsstellen dafür vorgesehen sind.
 
-<sup>3</sup> …[^140]
+<sup>3</sup> …[^142]
 
 ###### Art. 146 Erforderliche Rechtsetzung
 
@@ -1193,7 +1201,7 @@ Diese Verfassung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
 <sup>2</sup> Der Regierungsrat legt dem Landrat innert Jahresfrist nach Inkrafttreten der Verfassung eine Übersicht über die erforderliche Rechtsetzung vor.
 
-# Schluss- und Übergangsbestimmungen zur Änderung <br>vom 7. Mai 2006[^141]
+# Schluss- und Übergangsbestimmungen zur Änderung <br>vom 7. Mai 2006[^143]
 
 ###### Art. 147 Inkrafttreten der Änderungen vom 7. Mai 2006
 
@@ -1207,7 +1215,7 @@ Diese Verfassung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
 - Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels und Mollis;
 - Netstal, Riedern, Glarus und Ennenda;
-- Mitlödi, Sool, Schwändi, Schwanden, Haslen[^142], Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Matt, Engi und Elm.
+- Mitlödi, Sool, Schwändi, Schwanden, Haslen[^144], Luchsingen, Betschwanden, Rüti, Braunwald, Linthal, Matt, Engi und Elm.
 
 <sup>2</sup> Vorbehalten bleiben weitere freiwillige Zusammenschlüsse.
 
@@ -1241,7 +1249,7 @@ Mit Inkrafttreten von Artikel 29 Absatz 1 in der Fassung vom 7. Mai 2006 werden 
 
 <sup>3</sup> Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-###### Art. 154[^143] Zuständigkeiten der neuen Vorsteherschaften
+###### Art. 154[^145] Zuständigkeiten der neuen Vorsteherschaften
 
 Das Gesetz kann bestimmen, dass die vor Ende der Amtsdauer 2006/2010 gewählten Vorsteherschaften der drei am 1. Januar 2011 neu entstehenden Gemeinden bereits am 1. Juli 2010 in alle Rechte und Pflichten, Aufgaben und Zuständigkeiten der am 30. Juni 2010 ausscheidenden Gemeinde-, Tagwen- und Schulvorsteherschaften eintreten.
 
@@ -1253,7 +1261,7 @@ Das Gesetz kann bestimmen, dass die vor Ende der Amtsdauer 2006/2010 gewählten 
 
 <sup>3</sup> Diese Bestimmung tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 2. Mai 2010[^144]
+# Übergangsbestimmung zur Änderung vom 2. Mai 2010[^146]
 
 Der bisherige Staatsanwalt und die beiden Verhörrichter sowie die Jugendanwältin bleiben über ihre Amtsdauer hinaus bis zum 31. Dezember 2010 im Amt.
 
@@ -1299,7 +1307,7 @@ Die Zahlen verweisen auf Artikel der Verfassung
 
 **Abgaben**50
 
-**Altersbetreuung**, stationäre 33<sup>2</sup>
+**Altersbetreuung** 33<sup>2</sup>
 
 **Amtsblatt** 62, 65
 
@@ -1337,6 +1345,7 @@ Angestellte
   - – Sachversicherung 94
   - – Verwaltung 94, 101
 - – über die Strafverfolgungsbehörden 114<sup>1</sup>
+- [tab] **Aufgabenplanung**90<sup>a</sup>
 
 **Ausgaben** (Kompetenzen)
 
@@ -1379,7 +1388,7 @@ Beschlussfassung, dringliche 132
 
 Bestandesänderungen, von Gemeinden 118
 
-Budget 53, 62<sup>3</sup>, 90<sup>a</sup>, 100<sup>a</sup>, 131<sup>f</sup>
+Budget 53, 90<sup>a</sup>, 100<sup>a</sup>, 131<sup>f</sup>
 
 Bund
 
@@ -1525,6 +1534,8 @@ Kantonsverfassung
 
 **Kirchgemeinde** 127, 128
 
+**Klimaschutz**22*a*
+
 **Kommissionen** 84, 88, 104, 131
 
 **Kompetenzstreitigkeiten** 91<sup>g</sup>
@@ -1649,7 +1660,7 @@ Politische Rechte
 
 **Raumplanung** 23
 
-**Rechnung**53, 62<sup>3</sup>, 90<sup>a</sup>
+**Rechnung**53, 90<sup>a</sup>
 
 **Rechtsetzung** s.
 
@@ -1869,140 +1880,142 @@ Wirtschaft
 [^5]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
 [^6]: Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
 [^7]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^8]: Angenommen an der Landsgemeinde vom 7. Mai 1995, in Kraft seit 1. Jan. 1996. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 3, I 1301).
-[^9]: Angenommen an der Landsgemeinde vom 7. Mai 1995, in Kraft seit 1. Jan. 1996. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 3, I 1301).
-[^10]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^11]: Aufgehoben an der Landsgemeinde vom 4. Mai 2014, mit Wirkung seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
-[^12]: Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 3. Mai 2009. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
-[^13]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
-[^14]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
-[^15]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
-[^16]: Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
-[^17]: Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Aug. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
+[^8]: Angenommen an der Landsgemeinde vom 1. Mai 2022, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 2; 2022 2963).
+[^9]: Angenommen an der Landsgemeinde vom 1. Mai 2022, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 2; 2022 2963).
+[^10]: Angenommen an der Landsgemeinde vom 7. Mai 1995, in Kraft seit 1. Jan. 1996. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 3, I 1301).
+[^11]: Angenommen an der Landsgemeinde vom 7. Mai 1995, in Kraft seit 1. Jan. 1996. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 3, I 1301).
+[^12]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^13]: Aufgehoben an der Landsgemeinde vom 4. Mai 2014, mit Wirkung seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^14]: Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 3. Mai 2009. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
+[^15]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Jan. 2023. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^16]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Jan. 2023. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^17]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
 [^18]: Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
-[^19]: Angenommen an der Landsgemeinde vom 5. Mai 2019, in Kraft seit 1. Jan. 2020. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 2; 2020 5111).
-[^20]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^21]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^22]: Angenommer an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
-[^23]: Angenommer an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014, Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
-[^24]: Angenommer an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014, Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
-[^25]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^26]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^27]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
-[^28]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
+[^19]: Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Aug. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
+[^20]: Angenommen an der Landsgemeinde vom 3. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
+[^21]: Angenommen an der Landsgemeinde vom 5. Mai 2019, in Kraft seit 1. Jan. 2020. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 2; 2020 5111).
+[^22]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^23]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^24]: Angenommer an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^25]: Angenommer an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014, Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^26]: Angenommer an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014, Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^27]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^28]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
 [^29]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
-[^30]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
+[^30]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
 [^31]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
 [^32]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^33]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
+[^33]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
 [^34]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
 [^35]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^36]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^37]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^38]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^36]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
+[^37]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
+[^38]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
 [^39]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^40]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^41]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^42]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^43]: Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^44]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^45]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^46]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
-[^47]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^48]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^49]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^50]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^40]: Aufgehoben an der Landsgemeinde vom 1. Mai 2022, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 2; 2022 2963).
+[^41]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
+[^42]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
+[^43]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
+[^44]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^45]: Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^46]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
+[^47]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^48]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 6. Mai 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
+[^49]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^50]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
 [^51]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^52]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^53]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^54]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^55]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^56]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^57]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 1; 2012 8513).
-[^58]: Angenommen an der Landsgemeinde vom 1. Mai 2005, in Kraft seit 1. Mai 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1, 2813).
-[^59]: Angenommen an der Landsgemeinde vom 1. Mai 2005, in Kraft seit 1. Mai 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1, 2813).
+[^52]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^53]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^54]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^55]: Angenommen an der Landsgemeinde vom 7. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
+[^56]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^57]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^58]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^59]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 1; 2012 8513).
 [^60]: Angenommen an der Landsgemeinde vom 1. Mai 2005, in Kraft seit 1. Mai 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1, 2813).
-[^61]: Angenommen an der Landsgemeinde vom 1. Mai 1994, in Kraft seit 1. Juli 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 1, I 969).
-[^62]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^63]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^64]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
+[^61]: Angenommen an der Landsgemeinde vom 1. Mai 2005, in Kraft seit 1. Mai 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1, 2813).
+[^62]: Angenommen an der Landsgemeinde vom 1. Mai 2005, in Kraft seit 1. Mai 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 1, 2813).
+[^63]: Angenommen an der Landsgemeinde vom 1. Mai 1994, in Kraft seit 1. Juli 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 1, I 969).
+[^64]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
 [^65]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^66]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^66]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
 [^67]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^68]: Angenommer an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014, Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^68]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
 [^69]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^70]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^71]: Aufgehoben an der Landsgemeinde vom 3. Mai 2009, mit Wirkung seit 1. Jan. 2010. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
-[^72]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
-[^73]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^74]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^70]: Angenommen an der Landsgemeinde vom 1. Mai 2022, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 2; 2022 2963).
+[^71]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
+[^72]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
+[^73]: Aufgehoben an der Landsgemeinde vom 3. Mai 2009, mit Wirkung seit 1. Jan. 2010. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 1, 2153).
+[^74]: Aufgehoben an der Landsgemeinde vom 7. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 1 Ziff. 1; 2020 5111).
 [^75]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^76]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^77]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^78]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^76]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^77]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^78]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
 [^79]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^80]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^81]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^80]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^81]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
 [^82]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
 [^83]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
 [^84]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^85]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^86]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^87]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^88]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^89]: Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^90]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^91]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^85]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^86]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^87]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
+[^88]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^89]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^90]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^91]: Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
 [^92]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^93]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^94]: Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^95]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^96]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^97]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^93]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^94]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^95]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^96]: Aufgehoben an der Landsgemeinde vom 2. Mai 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^97]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
 [^98]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^99]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^99]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
 [^100]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^101]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^102]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^101]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^102]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
 [^103]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^104]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^104]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
 [^105]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^106]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^106]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
 [^107]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
-[^108]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
-[^109]: Aufgehoben an der Landsgemeinde vom 6. Mai 2007, mit Wirkung seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
-[^110]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^111]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
-[^112]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^113]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^114]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^115]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^116]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
-[^117]: Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^118]: Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2; 2003 8087). Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^119]: Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2; 2003 8087). Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^120]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
-[^121]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^122]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^123]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^124]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^125]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^126]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^108]: Aufgehoben an der Landsgemeinde vom 5. Sept 2021, mit Wirkung seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^109]: Angenommen an der Landsgemeinde vom 5. Sept 2021, in Kraft seit 1. Juli 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 2, 1203).
+[^110]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 2. Mai 2010. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^111]: Aufgehoben an der Landsgemeinde vom 6. Mai 2007, mit Wirkung seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 2, 1417).
+[^112]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^113]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^114]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
+[^115]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^116]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^117]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^118]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^119]: Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^120]: Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^121]: Angenommen an der Landsgemeinde vom 4. Mai 2003. Gewährleistungsbeschluss vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 2; 2003 8087). Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^122]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
+[^123]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^124]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^125]: Angenommen an der Landsgemeinde vom 6. Mai 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^126]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
 [^127]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^128]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^128]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
 [^129]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^130]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^130]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
 [^131]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^132]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^133]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
-[^134]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
-[^135]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^136]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^132]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^133]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^134]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2010. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^135]: Angenommen an der Landsgemeinde vom 5. Mai 2002, in Kraft seit 1. Juli 2002. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 3, 3388).
+[^136]: Angenommen an der Landsgemeinde vom 4. Mai 2014, in Kraft seit 1. Sept. 2014. Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 3; 2015 7615).
 [^137]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^138]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^139]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
-[^140]: Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Juli 2010. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^141]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011; mit Ausnahme der Art. 153 und 155, in Kraft seit 7. Mai 2006. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
-[^142]: Der Zusammenschluss der Ortsgemeinden Nidfurn, Leuggelbach und Haslen tritt am 1. Juli 2006 in Kraft. Es rechtfertigt sich, dass der Landrat dies im Zuge der vorliegenden Bereinigung vorwegnimmt; «Haslen» umfasst also die Gemeinden Nidfurn, Leuggelbach und Haslen.
-[^143]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
-[^144]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
+[^138]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^139]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^140]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^141]: Angenommen an der Landsgemeinde vom 2. Mai 2004, in Kraft seit 5. Okt. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 1, 2891).
+[^142]: Aufgehoben an der Landsgemeinde vom 7. Mai 2006, mit Wirkung seit 1. Juli 2010. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^143]: Angenommen an der Landsgemeinde vom 7. Mai 2006, in Kraft seit 1. Jan. 2011; mit Ausnahme der Art. 153 und 155, in Kraft seit 7. Mai 2006. Gewährleistungsbeschluss vom 18. Juni 2007 (BBl 2007 4933 Art. 1 Ziff. 3, 629).
+[^144]: Der Zusammenschluss der Ortsgemeinden Nidfurn, Leuggelbach und Haslen tritt am 1. Juli 2006 in Kraft. Es rechtfertigt sich, dass der Landrat dies im Zuge der vorliegenden Bereinigung vorwegnimmt; «Haslen» umfasst also die Gemeinden Nidfurn, Leuggelbach und Haslen.
+[^145]: Angenommen an der Landsgemeinde vom 4. Mai 2008, in Kraft seit 4. Mai 2008. Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 1, 1191).
+[^146]: Angenommen an der Landsgemeinde vom 2. Mai 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 4, 4467).
