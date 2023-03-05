@@ -4,18 +4,18 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Costituzione del Cantone di Zurigo, del 27 febbraio 2005"
 lang: "it"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20220316/it/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20220316-it-xml-2.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230306/it/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230306-it-xml-5.xml"
 format: "akn"
 ---
 
 131.211
 
-Traduzione
+Traduzione[^1]
 
 Costituzione<br>del Cantone di Zurigo
 
-del 27 febbraio 2005 (Stato 16 marzo 2022)[^1]
+del 27 febbraio 2005 (Stato 6 marzo 2023)[^2]
 
 **Preambolo**
 
@@ -107,7 +107,7 @@ La dignità umana è intangibile.
 
 ###### Art. 10
 
-<sup>1</sup> I diritti dell’uomo e i diritti fondamentali sono garantiti conformemente alla Costituzione federale[^2], agli accordi internazionali vincolanti per la Svizzera e alla presente Costituzione.
+<sup>1</sup> I diritti dell’uomo e i diritti fondamentali sono garantiti conformemente alla Costituzione federale[^3], agli accordi internazionali vincolanti per la Svizzera e alla presente Costituzione.
 
 <sup>2</sup> Le disposizioni della Costituzione federale concernenti l’attuazione e la limitazione dei diritti fondamentali si applicano anche ai diritti fondamentali sanciti dal diritto cantonale.
 
@@ -177,7 +177,7 @@ Ognuno ha il diritto di consultare i documenti ufficiali, per quanto interessi p
 
 ###### Art. 19
 
-<sup>1</sup> Gli obiettivi sociali della Costituzione federale[^3] sono anche obiettivi sociali del Cantone e dei Comuni.
+<sup>1</sup> Gli obiettivi sociali della Costituzione federale[^4] sono anche obiettivi sociali del Cantone e dei Comuni.
 
 <sup>2</sup>
 
@@ -342,7 +342,7 @@ Su domanda, sono sottoposti al voto del Popolo:
 - a. le leggi, le loro modifiche e la loro abrogazione;
 - b. i trattati intercantonali e internazionali il cui contenuto ha rango di legge;
 - c. i decreti del Gran Consiglio che per legge sottostanno a referendum;
-- d.[^4]
+- d.[^5]
   i decreti del Gran Consiglio vertenti su:
   - 1. nuove spese uniche superiori a 4 milioni di franchi,
   - 2. nuove spese ricorrenti superiori a 400 000 franchi annui;
@@ -374,7 +374,7 @@ In vista di una votazione popolare, il Gran Consiglio può eccezionalmente decid
 
 <sup>2</sup> Se non si procede alla votazione popolare, fa stato il progetto principale adottato dal Gran Consiglio.
 
-###### Art. 35[^5]
+###### Art. 35[^6]
 
 ### Testi concorrenti
 
@@ -582,14 +582,14 @@ Il Gran Consiglio delibera a maggioranza semplice su:
 - a. il bilancio di previsione;
 - b. l’aliquota dell’imposta cantonale;
 - c. l’approvazione del conto di Stato;
-- d.[^6] l’alienazione a fini pubblici di valori patrimoniali per un importo superiore a 4 milioni di franchi.
+- d.[^7] l’alienazione a fini pubblici di valori patrimoniali per un importo superiore a 4 milioni di franchi.
 
 <sup>2</sup>
 
 Richiedono l’approvazione della maggioranza di tutti i membri del Gran Consiglio:
 
-- a.[^7] le nuove spese uniche superiori a 4 milioni di franchi;
-- b.[^8] le nuove spese ricorrenti superiori a 400 000 franchi annui;
+- a.[^8] le nuove spese uniche superiori a 4 milioni di franchi;
+- b.[^9] le nuove spese ricorrenti superiori a 400 000 franchi annui;
 - c. le decisioni nell’ambito delle deliberazioni sul bilancio di previsione che comportino per il Cantone un onere finanziario maggiore di quello preventivato dal Consiglio di Stato;
 - d. le disposizioni concernenti sussidi statali o contributi alla perequazione finanziaria che potessero comportare spese supplementari.
 
@@ -713,11 +713,11 @@ I membri del Consiglio di Stato hanno voto consultivo e diritto di proposta nei 
 
 Nei limiti del bilancio di previsione esso decide circa:
 
-- a.[^9] nuove spese uniche non superiori a 4 milioni di franchi;
-- b.[^10] nuove spese ricorrenti non superiori a 400 000 franchi annui;
+- a.[^10] nuove spese uniche non superiori a 4 milioni di franchi;
+- b.[^11] nuove spese ricorrenti non superiori a 400 000 franchi annui;
 - c. spese vincolate.
 
-<sup>3</sup> Decide circa l’alienazione a fini pubblici di valori patrimoniali per un importo non superiore a 4 milioni di franchi.[^11]
+<sup>3</sup> Decide circa l’alienazione a fini pubblici di valori patrimoniali per un importo non superiore a 4 milioni di franchi.[^12]
 
 ### Collaborazione intercantonale e internazionale
 
@@ -781,7 +781,7 @@ Il Consiglio di Stato:
 
 <sup>1</sup> L’organizzazione giudiziaria e la procedura garantiscono una giustizia affidabile e celere.
 
-<sup>2</sup> I tribunali cantonali supremi sono il Tribunale d’appello, il Tribunale amministrativo e il Tribunale delle assicurazioni sociali[^12].
+<sup>2</sup> I tribunali cantonali supremi sono il Tribunale d’appello, il Tribunale amministrativo e il Tribunale delle assicurazioni sociali[^13].
 
 ### Elezione
 
@@ -795,11 +795,11 @@ Il Consiglio di Stato:
 
 ###### Art. 76
 
-<sup>1</sup> Per le cause civili e penali la legge prevede due gradi di giudizio. In casi motivati la legge prevede eccezioni se il diritto federale ammette il giudizio in istanza cantonale unica[^13].
+<sup>1</sup> Per le cause civili e penali la legge prevede due gradi di giudizio. In casi motivati la legge prevede eccezioni se il diritto federale ammette il giudizio in istanza cantonale unica[^14].
 
 <sup>2</sup> L’autorità di secondo grado esamina in piena cognizione se l’autorità inferiore abbia applicato correttamente il diritto. Per quanto concerne l’accertamento dei fatti, deve quanto meno poter correggere gli errori manifesti.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^15]
 
 ### Giustizia amministrativa
 
@@ -1084,6 +1084,16 @@ Il Cantone e i Comuni provvedono a un’occupazione razionale del territorio, a 
 
 <sup>3</sup> Il Cantone e i Comuni possono promuovere l’applicazione di tecnologie ecologicamente sostenibili.
 
+### Clima
+
+###### Art. 102a[^16]
+
+<sup>1</sup> Il Cantone e i Comuni si adoperano per limitare i cambiamenti climatici e i loro effetti. Tengono conto degli obiettivi della Confederazione e degli accordi internazionali vincolanti per la Svizzera. Le misure che adottano sono volte segnatamente a ridurre le emissioni di gas serra al fine di raggiungere la neutralità climatica.
+
+<sup>2</sup> Provvedono affinché misure idonee siano adottate segnatamente nell’ambito dello sviluppo degli insediamenti, nonché in quello degli edifici, dei trasporti, dell’agricoltura e della silvicoltura, come pure nei settori dell’industria e dell’artigianato.
+
+<sup>3</sup> Possono promuovere lo sviluppo e l’impiego di tecnologie, materiali e processi che contribuiscono alla protezione del clima e all’adattamento ai cambiamenti climatici.
+
 ### Protezione della natura e del patrimonio
 
 ###### Art. 103
@@ -1100,7 +1110,7 @@ Il Cantone e i Comuni provvedono a un’occupazione razionale del territorio, a 
 
 <sup>2</sup> Il Cantone esercita la sovranità sulle strade appartenenti allo Stato.
 
-<sup>2bis</sup> Il Cantone provvede all’efficienza della rete di strade cantonali per il traffico privato motorizzato. Una riduzione dell’efficienza su singoli tratti deve essere quanto meno compensata nella rete stradale circostante.[^15]
+<sup>2bis</sup> Il Cantone provvede all’efficienza della rete di strade cantonali per il traffico privato motorizzato. Una riduzione dell’efficienza su singoli tratti deve essere quanto meno compensata nella rete stradale circostante.[^17]
 
 <sup>3</sup> Il Cantone e i Comuni promuovono il trasporto pubblico delle persone sull’intero territorio cantonale.
 
@@ -1571,6 +1581,8 @@ Bilancio
 - [tab] – elaborazione di un progetto di 68
 - [tab] – principi del 122
 
+Cambiamenti climatic 102*a*
+
 Cantone
 
 - [tab] – adeguata rappresentanza d’ambo i sessi 40
@@ -1715,6 +1727,10 @@ Cittadinanza 20 ss
 - [tab] – condizioni della cittadinanza cantonale 20
 - [tab] – perdita della 20
 
+Clima
+
+- [tab] – protezione del 102*a*
+
 Commissione (i)
 
 - [tab] – adeguata rappresentanza dei sessi nelle commissioni
@@ -1755,6 +1771,7 @@ Compiti 100 ss
   - [tab] – lavoro 107
   - [tab] – ordine pubblico 100
   - [tab] – perfezionamento professionale 119
+  - [tab] – protezione del clima 102*a*
   - [tab] – protezione del patrimonio 103
   - [tab] – protezione dell’ambiente 102
   - [tab] – protezione della natura 103
@@ -1824,6 +1841,7 @@ Comune (i) 83 ss
   - [tab] – lavoro 107
   - [tab] – ordine pubblico 100
   - [tab] – perfezionamento professionale 119
+  - [tab] – protezione del clima 102*a*
   - [tab] – protezione del patrimonio 103
   - [tab] – protezione dell’ambiente 102
   - [tab] – protezione della natura 103
@@ -2546,18 +2564,20 @@ Voto
   - [tab] – obbligatorio 32
   - [tab] – revisione della Costituzione cantonale 132
 
-[^1]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
-[^2]: RS 101
+[^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
 [^3]: RS 101
-[^4]: Accettata nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
-[^5]: Abrogato nella votazione popolare del 23 set. 2012, con effetto dal 1° mag. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 1 3183).
-[^6]: Accettata nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
+[^4]: RS 101
+[^5]: Accettata nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
+[^6]: Abrogato nella votazione popolare del 23 set. 2012, con effetto dal 1° mag. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 1 3183).
 [^7]: Accettata nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
 [^8]: Accettata nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
 [^9]: Accettata nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
 [^10]: Accettata nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
-[^11]: Accettato nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
-[^12]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
+[^11]: Accettata nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
+[^12]: Accettato nella votazione popolare del 7 mar. 2021, in vigore dal 1° gen. 2022. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 1; 2021 2904).
 [^13]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
-[^14]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
-[^15]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° feb. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 1 3161).
+[^14]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
+[^15]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
+[^16]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° nov. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 1; 2022 2963).
+[^17]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° feb. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 1 3161).
