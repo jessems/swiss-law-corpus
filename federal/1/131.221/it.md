@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Costituzione del Cantone di Soletta, dell'8 giugno 1986"
 lang: "it"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20160303/it/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20160303-it-xml-2.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20230306/it/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20230306-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Soletta
 
-dell’8 giugno 1986 (Stato 3 marzo 2016)[^2]
+dell’8 giugno 1986 (Stato 6 marzo 2023)[^2]
 
 Il Popolo del Cantone di Soletta,
 
@@ -894,9 +894,11 @@ Il Cantone può emanare una legge sui mezzi di comunicazione sociale che promuov
 
 ###### Art. 105 Scuole pubbliche
 
-<sup>1</sup> I Comuni politici istituiscono e gestiscono le scuole di base, ad eccezione degli istituti pedagogici speciali; la scuola d’infanzia è parte integrante della scuola di base. Il Cantone partecipa alle spese.[^63]
+<sup>1</sup> I Comuni politici istituiscono e gestiscono le scuole di base; la scuola d’infanzia è parte integrante della scuola di base.[^63] Il Cantone partecipa alle spese.[^64]
 
-<sup>2</sup> Il Cantone istituisce e gestisce gli istituti pedagogici speciali e le altre scuole pubbliche.[^64]
+<sup>2</sup> Il Cantone istituisce e gestisce gli istituti pedagogici speciali. Può gestire altre offerte cantonali a livello di scuola di base. La legge disciplina i particolari.[^65]
+
+<sup>2bis</sup> Il Cantone istituisce e gestisce le altre scuole pubbliche. La legge disciplina i loro compiti e la loro organizzazione.[^66]
 
 ###### Art. 106 Formazione professionale e perfezionamento
 
@@ -928,7 +930,7 @@ Il Cantone rimuove o riduce le difficoltà d’ordine economico, geografico o d�
 
 Il Cantone accorda sussidi alla formazione.
 
-###### Art. 111[^65]
+###### Art. 111[^67]
 
 ###### Art. 112 Istruzione civica
 
@@ -960,7 +962,7 @@ i caratteristici.
 
 Il Cantone e i Comuni assicurano un approvvigionamento con acqua potabile e industriale che soddisfi al fabbisogno idrico regionale.
 
-###### Art. 117[^66] Approvvigionamento energetico
+###### Art. 117[^68] Approvvigionamento energetico
 
 <sup>1</sup> Il Cantone e i Comuni possono prendere provvedimenti per assicurare un approvvigionamento energetico che promuova lo sviluppo economico, che sia rispettoso dell’ambiente, sicuro e gestito in modo economico.
 
@@ -996,7 +998,7 @@ Il Cantone disciplina le costruzioni in vista di proteggere l’essere umano e l
 
 <sup>4</sup> Il Cantone impronta agli obiettivi della politica economica e sociale cantonale le sue proprie attività che rivestano un’importanza economica.
 
-<sup>5</sup> Esso prende provvedimenti per limitare quanto possibile la densità normativa e l’onere amministrativo per le imprese, segnatamente le piccole e medie imprese (PMI).[^67]
+<sup>5</sup> Esso prende provvedimenti per limitare quanto possibile la densità normativa e l’onere amministrativo per le imprese, segnatamente le piccole e medie imprese (PMI).[^69]
 
 ###### Art. 122 Agricoltura
 
@@ -1026,7 +1028,7 @@ Il Cantone esercita la sovranità sulle cose pubbliche. Ne disciplina in partico
 
 <sup>2</sup> Le regalìe conferiscono al Cantone il diritto esclusivo di esercitare e sfruttare economicamente l’attività di cui si tratta. Il Cantone può esercitare esso stesso questi diritti o delegarli a terzi.
 
-###### Art. 127[^68]
+###### Art. 127[^70]
 
 ###### Art. 128 Prescrizioni di polizia economica
 
@@ -1079,7 +1081,7 @@ Il Cantone può riscuotere le seguenti imposte:
 - i. la tassa sui natanti;
 - k. l’imposta sulle donazioni;
 - l. la tassa sui cani,
-- m.[^69] imposta sull’esercizio di ristoranti, take-away, tavole calde e strutture alberghiere, sul commercio di bevande alcoliche nonché sull’esercizio della prostituzione.
+- m.[^71] imposta sull’esercizio di ristoranti, take-away, tavole calde e strutture alberghiere, sul commercio di bevande alcoliche nonché sull’esercizio della prostituzione.
 
 <sup>2</sup> Imposte a destinazione vincolata possono essere riscosse soltanto finché sono necessarie.
 
@@ -1087,9 +1089,9 @@ Il Cantone può riscuotere le seguenti imposte:
 
 ###### Art. 133 Principi per la riscossione delle imposte
 
-<sup>1</sup> Tutti i contribuenti sono tenuti a partecipare alle spese del Cantone proporzionalmente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.[^70] Occorre preservare la volontà produttiva del singolo e l’efficienza dell’economia.
+<sup>1</sup> Tutti i contribuenti sono tenuti a partecipare alle spese del Cantone proporzionalmente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.[^72] Occorre preservare la volontà produttiva del singolo e l’efficienza dell’economia.
 
-<sup>2</sup> Le imposte delle persone fisiche devono essere calcolate in modo da non comportare oneri supplementari importanti in caso di matrimonio; sono fatti salvi gli sgravi fiscali di cui all’articolo 134.[^71]
+<sup>2</sup> Le imposte delle persone fisiche devono essere calcolate in modo da non comportare oneri supplementari importanti in caso di matrimonio; sono fatti salvi gli sgravi fiscali di cui all’articolo 134.[^73]
 
 <sup>3</sup> Nell’imposizione del reddito e della sostanza devono essere applicati i principi di un’adeguata progressività. Questi principi possono essere applicati anche ad altre imposte. La progressione a freddo dev’essere compensata periodicamente.
 
@@ -1156,7 +1158,7 @@ La presente Costituzione entra in vigore il 1° gennaio 1988.
 
 ###### Art. 141 Abrogazioni
 
-<sup>1</sup> La Costituzione del Cantone di Soletta del 23 ottobre 1887[^72] è abrogata. I suoi articoli 24, 26, 27 e 28 rimangono tuttavia applicabili a titolo transitorio, ma al massimo fino al rinnovo integrale del Gran Consiglio nel 1993.
+<sup>1</sup> La Costituzione del Cantone di Soletta del 23 ottobre 1887[^74] è abrogata. I suoi articoli 24, 26, 27 e 28 rimangono tuttavia applicabili a titolo transitorio, ma al massimo fino al rinnovo integrale del Gran Consiglio nel 1993.
 
 <sup>2</sup> Le disposizioni del diritto attualmente in vigore il cui contenuto risulti contrario alla presente Costituzione sono abrogate.
 
@@ -1199,7 +1201,7 @@ Fino all’adattamento della legge sull’organizzazione giudiziaria, non posson
 - a. i parenti consanguinei e gli affini in linea retta, o collaterale fino al terzo grado compreso;
 - b. i coniugi, nonché mogli e mariti di fratelli e sorelle.
 
-###### Art. 149[^73] Privatizzazione della Banca cantonale
+###### Art. 149[^75] Privatizzazione della Banca cantonale
 
 <sup>1</sup> La Banca cantonale solettese è trasformata in una società anonima di diritto privato cui il Cantone può partecipare soltanto come azionista minoritario. Il Consiglio di Stato prende definitivamente tutte le decisioni necessarie.
 
@@ -2344,7 +2346,7 @@ Voto
   - [tab] – consultivo 70, 70<sup>bis</sup>
   - [tab] – del Popolo 32
 
-[^1]: Dal testo originale tedesco.
+[^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
 [^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
 [^3]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 24 ott. 2002. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 4 3177).
 [^4]: Accettato nella votazione popolare del 16 mag. 2004, in vigore dall’8 mar. 2005. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
@@ -2406,14 +2408,16 @@ Voto
 [^60]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
 [^61]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° ago. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 2 2579).
 [^62]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° ago. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 2 2579).
-[^63]: Accettato nella votazione popolare del 14 apr. 2013, in vigore dal 1° gen. 2014. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 4 3183).
+[^63]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° ago. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 3; 2022 2963).
 [^64]: Accettato nella votazione popolare del 14 apr. 2013, in vigore dal 1° gen. 2014. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 4 3183).
-[^65]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° ago. 2012. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
-[^66]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 7 lug. 2015. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 3, 2014 7845).
-[^67]: Accettato nella votazione popolare dell’11 mar. 2009, in vigore dall’11 mar. 2009. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
-[^68]: Abrogato nella votazione popolare del 4 dic. 1994, con effetto dal 16 dic. 1994. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
-[^69]: La lett. m non é ancora in vigore. Accettato in votazione popolare dell’8 mar. 2015. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 4, 2015 6231).
-[^70]: Accettato nella votazione popolare del 12 giu. 1994, in vigore dal 12 mag. 1995. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 2, I 804).
-[^71]: Accettato nella votazione popolare del 25 set. 1988, in vigore dal 21 giu. 1989. Garanzia dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 4, I 457).
-[^72]: Raccolta ufficiale delle leggi e delle ordinanze del Canton Soletta [GS 60 47]
-[^73]: Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 14 mar. 1996. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
+[^65]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° ago. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 3; 2022 2963).
+[^66]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° ago. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 3; 2022 2963).
+[^67]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° ago. 2012. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
+[^68]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 7 lug. 2015. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 3, 2014 7845).
+[^69]: Accettato nella votazione popolare dell’11 mar. 2009, in vigore dall’11 mar. 2009. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
+[^70]: Abrogato nella votazione popolare del 4 dic. 1994, con effetto dal 16 dic. 1994. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
+[^71]: La lett. m non é ancora in vigore. Accettato in votazione popolare dell’8 mar. 2015. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 4, 2015 6231).
+[^72]: Accettato nella votazione popolare del 12 giu. 1994, in vigore dal 12 mag. 1995. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 2, I 804).
+[^73]: Accettato nella votazione popolare del 25 set. 1988, in vigore dal 21 giu. 1989. Garanzia dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 4, I 457).
+[^74]: Raccolta ufficiale delle leggi e delle ordinanze del Canton Soletta [GS 60 47]
+[^75]: Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 14 mar. 1996. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
